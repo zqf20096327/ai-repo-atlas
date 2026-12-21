@@ -1,6 +1,6 @@
 # remorser58/Birdomation
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/remorser58/Birdomation) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/remorser58/Birdomation) · 个人维护
 
 **通过 Naver Bird 应用提供预订、地图、购物等服务的本地代理**
 
@@ -46,12 +46,12 @@ Birdomation 是一个非官方的 Naver Bird 网关，配有 Naver 预订代理�
 ```mermaid
 xychart-beta
     title "remorser58/Birdomation 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-18 4 → 2026-12-20 4（+0）
+2026-12-18 4 → 2026-12-21 5（+1）
 
 
 ---

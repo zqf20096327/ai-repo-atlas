@@ -1,6 +1,6 @@
 # Socialpranker/deepdive
 
-⭐ 252 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护 · 中文 README
+⭐ 252 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Socialpranker/deepdive) · [官网](https://socialpranker.github.io/deepdive/) · 个人维护 · 中文 README
 
 **为 Claude Code 提供结构化深度研究流程的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Socialpranker/deepdive 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21"]
     y-axis "stars" 250 --> 259
     line [258, 257, 252, 251, 252, 251, 252, 253, 252, 252]
 ```
 
-2026-11-21 258 → 2026-12-20 252（-6）
+2026-11-22 258 → 2026-12-21 252（-6）
 
 
 ---

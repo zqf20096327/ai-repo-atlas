@@ -1,6 +1,6 @@
 # open-aeo/open-aeo
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/open-aeo/open-aeo) · [官网](https://open-aeo-dashboard.pages.dev/) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/open-aeo/open-aeo) · [官网](https://open-aeo-dashboard.pages.dev/) · 组织维护
 
 **自托管的 AI 引用监测 MCP 服务器：追踪域名是否被 Perplexity 引用**
 
@@ -40,6 +40,18 @@
 > L3: An open-source AEO (Answer Engine Optimization) citation monitor built as an MCP server.
 > L20: open-aeo is the self-hosted, open alternative — runs locally, costs cents per report, no subscription.
 > L117: Perplexity came first because its API returns a clean `citations` array, making detection reliable. ChatGPT Search
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-aeo/open-aeo 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-20 10 → 2026-12-21 11（+1）
 
 
 ---

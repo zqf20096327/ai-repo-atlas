@@ -1,6 +1,6 @@
 # machinelearningZH/audio-transcription
 
-⭐ 102 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/machinelearningZH/audio-transcription) · 组织维护
+⭐ 103 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/machinelearningZH/audio-transcription) · 组织维护
 
 **本地音频/视频转写工具，含说话人分离与 HTML 编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "machinelearningZH/audio-transcription 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
     y-axis "stars" 101 --> 104
-    line [103, 102, 102]
+    line [103, 102, 103]
 ```
 
-2026-11-21 103 → 2026-12-20 102（-1）
+2026-11-22 103 → 2026-12-21 103（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources
 
-⭐ 67 · 推送 2026-01-02 · [GitHub](https://github.com/harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources) · [官网](https://codersnote.com/) · 个人维护
+⭐ 68 · 推送 2026-01-02 · [GitHub](https://github.com/harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources) · [官网](https://codersnote.com/) · 个人维护
 
 **MLOps 工程师学习路线与免费教程资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "harish303118/MLOps-Engineering-with-Roadmap-and-Free-Learning-Resources 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-21 67 → 2026-12-20 67（+0）
+2026-11-22 67 → 2026-12-21 68（+1）
 
 
 ---

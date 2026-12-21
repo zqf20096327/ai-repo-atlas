@@ -45,13 +45,13 @@ dsh-vps 是 DeepSeek Harness（DSH）的 VPS 部署工具，解决 DSH 特权接
 
 ```mermaid
 xychart-beta
-    title "AIcivilization/dsh-vps 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-06", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 15, 16, 16]
+    title "AIcivilization/dsh-vps 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16, 16]
 ```
 
-2026-11-21 12 → 2026-12-20 16（+4）
+2026-11-22 13 → 2026-12-21 16（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # adlerqa/wardeniq
 
-⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adlerqa/wardeniq) · [官网](https://adlerqa.in/products/wardeniq) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/adlerqa/wardeniq) · [官网](https://adlerqa.in/products/wardeniq) · 组织维护
 
 **从需求文档生成测试套件并核查代码覆盖的 QA 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adlerqa/wardeniq 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 15 --> 23
-    line [16, 17, 18, 19, 20, 21, 22]
+    title "adlerqa/wardeniq 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 15 --> 24
+    line [16, 17, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-21 16 → 2026-12-20 22（+6）
+2026-11-22 16 → 2026-12-21 23（+7）
 
 
 ---

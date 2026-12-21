@@ -1,6 +1,6 @@
 # ctx-o1/lazyllama
 
-⭐ 19 · Python · MIT · 推送 2026-05-31 · [GitHub](https://github.com/ctx-o1/lazyllama) · [官网](https://pypi.org/project/lazyllama/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-05-31 · [GitHub](https://github.com/ctx-o1/lazyllama) · [官网](https://pypi.org/project/lazyllama/) · 个人维护
 
 **发现并列出 HuggingFace/Ollama/LM Studio 本地模型的 CLI 工具**
 
@@ -44,12 +44,12 @@ Python 编写的本地模型管理小工具：扫描 HuggingFace、Ollama 与 LM
 ```mermaid
 xychart-beta
     title "ctx-o1/lazyllama 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 18（-1）
 
 
 ---

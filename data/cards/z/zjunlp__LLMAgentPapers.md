@@ -1,10 +1,10 @@
 # zjunlp/LLMAgentPapers
 
-⭐ 3,154 · 推送 2026-12-19 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护
+⭐ 3,153 · 推送 2026-12-20 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护
 
-**LLM Agent 领域必读论文清单：按主题分类持续维护**
+**面向研究者的 LLM Agent 论文精选清单**
 
-由 zjunlp 团队维护的 LLM Agents 论文聚合仓库，按 Overview、Agent（Personality/Memory/Planning 等子类）等主题组织条目，每条收录论文标题、作者、arXiv 链接与发表时间，并链接同类论文清单（Prompt4ReasoningPapers、KnowledgeEditingPapers）。仓库以 MIT 许可发布，2023-06 创建，2024-03 更新并发布 KnowAgent 论文。仓库本体为清单，不含代码或安装内容。
+由 zjunlp 维护的论文列表仓库，收录大语言模型 Agent 相关的必读论文，按 Overview、Agent（含 Personality、Memory、Planning 等小节）等主题分类组织，每条列出作者、arXiv 链接与时间。仓库同时链接了同团队维护的 Prompt4ReasoningPapers、KnowledgeEditingPapers 等其他论文清单，并在 News 中记录仓库创建与相关论文发布动态。内容为纯文献编目，不含可运行代码。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 Overview/Agent（Personality、Memory、Planning 等子类）组织的论文分类结构
-- 每条目含标题、完整作者列表、arXiv abs 链接与年月
-- 维护 News 区块记录清单更新与相关论文发布
-- MIT 许可
+- 按 Overview / Agent / Memory / Planning 等主题分类组织论文
+- 每条论文附 arXiv 摘要链接与作者列表
+- 关联同团队的其他论文清单（推理、知识编辑）
 
 ## 适用场景
 
-- 查找 LLM Agent 方向的入门综述与代表性论文
-- 按 Personality/Memory/Planning 等子主题定位相关研究
-- 跟踪清单维护者持续收录的新论文
+- 系统了解 LLM Agent 研究方向的主要文献
+- 做论文调研时按主题快速定位相关 survey 与方法论文
+- 跟踪 Agent 领域新增论文的更新动态
 
 ## 场景标签
 
@@ -38,21 +37,20 @@
 ## 证据(README 行号)
 
 > L6: Must-read Papers on Large Language Model Agents.
-> L21: ## 📜Content
 > L25: ## 🌄 Papers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zjunlp/LLMAgentPapers 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-20"]
+    title "zjunlp/LLMAgentPapers 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-21"]
     y-axis "stars" 3148 --> 3156
-    line [3149, 3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3154, 3154]
+    line [3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3154, 3153]
 ```
 
-2026-11-21 3,149 → 2026-12-20 3,154（+5）
+2026-11-22 3,150 → 2026-12-21 3,153（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `907989414e08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `37168925429c` · [字段定义](../../DATASET.md)*

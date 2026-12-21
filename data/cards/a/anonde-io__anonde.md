@@ -1,6 +1,6 @@
 # anonde-io/anonde
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anonde-io/anonde) · [官网](https://anonde.io) · 组织维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/anonde-io/anonde) · [官网](https://anonde.io) · 组织维护
 
 **本地优先的 PII 匿名化/还原工具包，供 LLM 前置脱敏**
 
@@ -46,12 +46,12 @@ Go 编写的开发者工具包，用于在数据进入 LLM 前匿名化个人身
 ```mermaid
 xychart-beta
     title "anonde-io/anonde 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-21 19 → 2026-12-20 20（+1）
+2026-11-22 19 → 2026-12-21 21（+2）
 
 
 ---

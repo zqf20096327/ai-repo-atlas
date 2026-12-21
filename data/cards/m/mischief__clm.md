@@ -1,6 +1,6 @@
 # mischief/clm
 
-⭐ 13 · C · ISC · 推送 2026-12-17 · [GitHub](https://github.com/mischief/clm) · 个人维护
+⭐ 13 · C · ISC · 推送 2026-12-20 · [GitHub](https://github.com/mischief/clm) · 个人维护
 
 **C 编写的可嵌入 LLM agent，带 Lua 插件与 MCP 客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mischief/clm 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-20"]
+    title "mischief/clm 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 12 --> 15
-    line [13, 14, 13, 13]
+    line [14, 13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 14 → 2026-12-21 13（-1）
 
 
 ---

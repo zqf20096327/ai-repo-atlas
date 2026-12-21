@@ -1,6 +1,6 @@
 # durmazoguzhan/turkish-humanify
 
-⭐ 24 · Shell · MIT · 推送 2026-09-04 · [GitHub](https://github.com/durmazoguzhan/turkish-humanify) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-09-04 · [GitHub](https://github.com/durmazoguzhan/turkish-humanify) · 个人维护
 
 **面向 Claude 用户的土耳其语 AI 味文本人性化改写技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "durmazoguzhan/turkish-humanify 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-14", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 15 --> 25
-    line [16, 19, 20, 21, 22, 23, 24, 24]
+    title "durmazoguzhan/turkish-humanify 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-14", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-21 16 → 2026-12-20 24（+8）
+2026-11-22 19 → 2026-12-21 25（+6）
 
 
 ---

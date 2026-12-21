@@ -1,6 +1,6 @@
 # resume-llm/resume-ai
 
-⭐ 396 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/resume-llm/resume-ai) · 个人维护
+⭐ 397 · JavaScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/resume-llm/resume-ai) · 个人维护
 
 **本地优先的求职管理与 AI 简历生成工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "resume-llm/resume-ai 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 393 --> 397
-    line [395, 394, 395, 396, 396]
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 393 --> 398
+    line [395, 394, 395, 396, 397]
 ```
 
-2026-11-21 395 → 2026-12-20 396（+1）
+2026-11-22 395 → 2026-12-21 397（+2）
 
 
 ---

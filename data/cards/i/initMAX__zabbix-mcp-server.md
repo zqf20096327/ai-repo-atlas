@@ -1,6 +1,6 @@
 # initMAX/zabbix-mcp-server
 
-⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
+⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
 
 **给运维团队用的 Zabbix API 全量 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "initMAX/zabbix-mcp-server 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 254 --> 266
     line [255, 256, 257, 259, 260, 261, 263, 264, 265, 265]
 ```
 
-2026-11-21 255 → 2026-12-20 265（+10）
+2026-11-22 255 → 2026-12-21 265（+10）
 
 
 ---

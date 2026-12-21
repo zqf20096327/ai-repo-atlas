@@ -1,6 +1,6 @@
 # lm-webui/lm-webui
 
-⭐ 11 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lm-webui/lm-webui) · [官网](https://lmwebui.com) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lm-webui/lm-webui) · [官网](https://lmwebui.com) · 组织维护
 
 **本地 AI 统一工作台：一站式运行管理模型、运行时与 Agent**
 
@@ -45,12 +45,12 @@ LM-WebUI 是本地优先的 AI 工作负载控制平面：在单一 React + Fast
 ```mermaid
 xychart-beta
     title "lm-webui/lm-webui 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-29", "2026-12-15", "2026-12-21"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-29 10 → 2026-12-20 11（+1）
+2026-11-29 10 → 2026-12-21 11（+1）
 
 
 ---

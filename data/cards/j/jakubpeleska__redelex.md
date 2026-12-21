@@ -1,6 +1,6 @@
 # jakubpeleska/redelex
 
-⭐ 25 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jakubpeleska/redelex) · [官网](https://relational.fel.cvut.cz/) · 个人维护
+⭐ 25 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jakubpeleska/redelex) · [官网](https://relational.fel.cvut.cz/) · 个人维护
 
 **关系数据库上开发与评估深度学习模型的 Python 框架**
 
@@ -45,12 +45,12 @@ ReDeLEx 是用于开发和评估关系深度学习（RDL）模型的 Python 框�
 ```mermaid
 xychart-beta
     title "jakubpeleska/redelex 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-21 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 25（+0）
 
 
 ---

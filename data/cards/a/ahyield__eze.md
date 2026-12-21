@@ -1,6 +1,6 @@
 # ahyield/eze
 
-⭐ 25 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ahyield/eze) · [官网](https://eze.page) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ahyield/eze) · [官网](https://eze.page) · 个人维护
 
 **给团队自托管私有网站：上传 HTML 文件夹即得带数据库与 AI 的内网站点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahyield/eze 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "ahyield/eze 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-21 24 → 2026-12-20 25（+1）
+2026-11-22 24 → 2026-12-21 25（+1）
 
 
 ---

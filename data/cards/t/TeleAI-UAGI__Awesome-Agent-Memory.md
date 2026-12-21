@@ -1,10 +1,10 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 761 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护 · 中文 README
+⭐ 761 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护 · 中文 README
 
-**AI agent 记忆领域的系统/基准/论文策展清单**
+**面向 agent 开发者的 LLM 记忆系统/基准/论文精选清单**
 
-面向 LLM 与多模态 agent 的记忆（memory）主题 awesome 清单，收录开源系统、评测基准、教程、综述与论文，按产品、非参数/参数化记忆、agent 演化、记忆安全等类别组织。开源条目按 GitHub star 数经 CI 校验排序，条目描述要求事实性；失活或有争议的项目移入归档小节并附状态标签。由 Bloo-Mind AI 与 TeleAI Ubiquitous AGI 团队维护，维护者关联条目以 † 标记。
+由 TeleAI Ubiquitous AGI 团队与 Bloo-Mind AI 维护的 awesome 类清单，聚合 agent memory 领域的开源产品、评测基准、教程、综述与研究论文，覆盖非参数/参数记忆、多模态记忆、持续学习与记忆安全等板块。收录规则包括：开源产品按 GitHub star 排序（CI 校验）、低于 100 星进入 Emerging projects 区、API 兼容的替代品作为子条目挂靠、失效或存疑项目移入 Archival 区。Apache 2.0 许可，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 按 star 数 CI 校验排序的开源产品清单（Mem0、Letta、Cognee、Zep 等）
-- 覆盖文本/图/多模态记忆及参数化记忆的论文分类
-- 含纯文本、多模态、动态仿真三类记忆基准
-- 维护者关联条目以 † 标记，API 兼容替代品作为子条目挂靠
+- 开源产品按 GitHub star 排序并由 CI 校验，低于 100 星进入 Emerging projects 区
+- 条目覆盖产品、基准（纯文本/多模态/动态环境）、论文、教程、综述与工作坊
+- 失效/存疑项目移入 Archival 子区并附证据链接与核查日期
+- 维护者关联条目以 † 标记，遵循同一排序与格式规则
 
 ## 适用场景
 
-- 为正在构建的 agent 选择一个记忆层产品
-- 为记忆系统评测挑选合适的基准
-- 了解 agent 记忆领域的研究脉络与分类
+- 给正在构建的 agent 选一个记忆层产品
+- 为记忆系统选合适的评测基准
+- 了解 agent memory 领域的研究脉络与架构分类
 
 ## 场景标签
 
-`精选清单` `Agent 记忆` `模型评测` · 领域:Agent 开发
+`Agent 记忆` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: 🧠 Awesome Agent Memory
 > L3:  A curated map of memory for AI agents — the systems, benchmarks, and research that give LLM and multimodal agents l
-> L25:  - Open-source products are ordered by GitHub star count — an objective, CI-checked popularity signal, not a qualit
+> L28:  - This list is maintained by Bloo-Mind AI and the Ubiquitous AGI team at TeleAI. Entries affiliated with the maint
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TeleAI-UAGI/Awesome-Agent-Memory 星数(近 21 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 711 --> 766
     line [715, 718, 737, 739, 741, 742, 745, 746, 748, 750, 751, 752, 753, 752, 753, 755, 757, 758, 762, 761, 761]
 ```
 
-2026-11-21 715 → 2026-12-20 761（+46）
+2026-11-22 715 → 2026-12-21 761（+46）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a35228264ca5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8d47ed5b2504` · [字段定义](../../DATASET.md)*

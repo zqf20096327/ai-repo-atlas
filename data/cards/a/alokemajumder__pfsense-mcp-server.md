@@ -41,6 +41,18 @@
 > L5: **332 tools** across every subsystem · **wire-format verified** against the pfSense REST API · **safety guardrails**
 > L125: 332 tools across every major pfSense subsystem:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alokemajumder/pfsense-mcp-server 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 129 --> 131
+    line [130, 130]
+```
+
+2026-12-20 130 → 2026-12-21 130（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7813b21fe5ee` · [字段定义](../../DATASET.md)*

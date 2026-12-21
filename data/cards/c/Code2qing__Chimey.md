@@ -1,6 +1,6 @@
 # Code2qing/Chimey
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Code2qing/Chimey) · 个人维护 · 中文 README
+⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Code2qing/Chimey) · 个人维护 · 中文 README
 
 **给 Telegram 群组提供带长期记忆与主动搭话的 AI 群友**
 
@@ -46,12 +46,12 @@ Chimey（轻铃）是部署在 Telegram 群组中的 AI 群聊机器人：以 Po
 ```mermaid
 xychart-beta
     title "Code2qing/Chimey 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-19", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-19 18 → 2026-12-20 18（+0）
+2026-12-19 18 → 2026-12-21 18（+0）
 
 
 ---

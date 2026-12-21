@@ -1,6 +1,6 @@
 # Lagrange-Labs/deep-prove
 
-⭐ 3,359 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Lagrange-Labs/deep-prove) · [官网](https://lagrange.dev) · 组织维护
+⭐ 3,360 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Lagrange-Labs/deep-prove) · [官网](https://lagrange.dev) · 组织维护
 
 **为神经网络/LLM 推理生成零知识证明的 Rust 框架**
 
@@ -45,13 +45,13 @@ Rust workspace 形式的 ZKML 框架：对神经网络前向推理（GPT-2、Gem
 
 ```mermaid
 xychart-beta
-    title "Lagrange-Labs/deep-prove 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 3351 --> 3360
-    line [3353, 3354, 3355, 3354, 3352, 3353, 3354, 3355, 3358, 3359]
+    title "Lagrange-Labs/deep-prove 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3351 --> 3361
+    line [3353, 3354, 3355, 3354, 3352, 3353, 3354, 3355, 3358, 3359, 3360]
 ```
 
-2026-11-21 3,353 → 2026-12-20 3,359（+6）
+2026-11-22 3,353 → 2026-12-21 3,360（+7）
 
 
 ---

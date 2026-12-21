@@ -1,6 +1,6 @@
 # citedy/adclaw
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/citedy/adclaw) · [官网](https://pypi.org/project/adclaw/) · 组织维护 · 中文 README
+⭐ 58 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/citedy/adclaw) · [官网](https://pypi.org/project/adclaw/) · 组织维护 · 中文 README
 
 **面向营销场景的多 agent AI 团队：人格分工+技能+共享记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "citedy/adclaw 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 51 --> 58
-    line [52, 53, 54, 55, 56, 55, 57, 57]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 51 --> 59
+    line [52, 53, 54, 55, 56, 55, 57, 58]
 ```
 
-2026-11-21 52 → 2026-12-20 57（+5）
+2026-11-22 52 → 2026-12-21 58（+6）
 
 
 ---

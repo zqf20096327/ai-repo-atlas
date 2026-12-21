@@ -1,6 +1,6 @@
 # kahflane/whatsapp-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/kahflane/whatsapp-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/kahflane/whatsapp-mcp) · 个人维护
 
 **给 AI agent 接入 WhatsApp 的 MCP 服务器（87 个工具）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kahflane/whatsapp-mcp 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-19", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-19 10 → 2026-12-20 10（+0）
+2026-12-19 10 → 2026-12-21 11（+1）
 
 
 ---

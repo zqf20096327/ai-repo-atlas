@@ -1,6 +1,6 @@
 # PRQELT/Autonomix
 
-⭐ 217 · C++ · MIT · 推送 2026-05-08 · [GitHub](https://github.com/PRQELT/Autonomix) · 组织维护
+⭐ 218 · C++ · MIT · 推送 2026-05-08 · [GitHub](https://github.com/PRQELT/Autonomix) · 组织维护
 
 **UE5 编辑器内自主开发项目的 AI agent 插件**
 
@@ -45,13 +45,13 @@ Unreal Engine 编辑器插件，以对话式聊天面板驱动 AI agent 自主�
 
 ```mermaid
 xychart-beta
-    title "PRQELT/Autonomix 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-09", "2026-12-13", "2026-12-20"]
+    title "PRQELT/Autonomix 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-09", "2026-12-13", "2026-12-21"]
     y-axis "stars" 216 --> 222
-    line [220, 221, 220, 219, 217, 217]
+    line [221, 220, 219, 217, 218]
 ```
 
-2026-11-21 220 → 2026-12-20 217（-3）
+2026-11-22 221 → 2026-12-21 218（-3）
 
 
 ---

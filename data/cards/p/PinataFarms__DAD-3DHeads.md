@@ -1,6 +1,6 @@
 # PinataFarms/DAD-3DHeads
 
-⭐ 515 · Python · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/PinataFarms/DAD-3DHeads) · 组织维护
+⭐ 516 · Python · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/PinataFarms/DAD-3DHeads) · 组织维护
 
 **CVPR 2022 论文官方仓库：单图 3D 头部对齐数据集与训练代码**
 
@@ -44,13 +44,13 @@ DAD-3DHeads 论文（CVPR 2022）的官方仓库，提供大规模 3D 头部对�
 
 ```mermaid
 xychart-beta
-    title "PinataFarms/DAD-3DHeads 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 511 --> 516
-    line [512, 513, 514, 515, 515]
+    title "PinataFarms/DAD-3DHeads 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 512 --> 517
+    line [513, 514, 515, 516]
 ```
 
-2026-11-21 512 → 2026-12-20 515（+3）
+2026-11-22 513 → 2026-12-21 516（+3）
 
 
 ---

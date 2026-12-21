@@ -1,6 +1,6 @@
 # pivoshenko/kasetto
 
-⭐ 225 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
+⭐ 225 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/pivoshenko/kasetto) · [官网](https://kasetto.dev) · 个人维护
 
 **声明式 AI agent 环境管理器：一份 YAML 管多 agent 的技能与配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pivoshenko/kasetto 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 218 --> 226
     line [219, 220, 221, 223, 224, 225, 225]
 ```
 
-2026-11-21 219 → 2026-12-20 225（+6）
+2026-11-22 219 → 2026-12-21 225（+6）
 
 
 ---

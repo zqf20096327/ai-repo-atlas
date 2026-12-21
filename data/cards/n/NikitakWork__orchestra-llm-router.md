@@ -1,6 +1,6 @@
 # NikitakWork/orchestra-llm-router
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NikitakWork/orchestra-llm-router) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NikitakWork/orchestra-llm-router) · 个人维护
 
 **为开发者提供本地/集群 LLM 后端的确定性路由与故障转移网关**
 
@@ -46,12 +46,12 @@ ORCHESTRA 是一个 LLM 推理路由器与控制平面：将 OpenAI 兼容的推
 ```mermaid
 xychart-beta
     title "NikitakWork/orchestra-llm-router 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 3（+0）
 
 
 ---

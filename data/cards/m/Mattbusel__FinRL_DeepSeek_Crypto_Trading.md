@@ -45,12 +45,12 @@ FinRL竞赛Task 1的研究代码：D3QN、DoubleDQN、TwinD3QN三个DQN agent在
 ```mermaid
 xychart-beta
     title "Mattbusel/FinRL_DeepSeek_Crypto_Trading 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 19（+0）
 
 
 ---

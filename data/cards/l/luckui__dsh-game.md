@@ -1,6 +1,6 @@
 # luckui/dsh-game
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/luckui/dsh-game) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/luckui/dsh-game) · 个人维护 · 中文 README
 
 **让 AI agent 自动玩狼人杀、Minecraft 等游戏的 DSH 插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的插件，安装后 DSH 的 agent 以「大肥鱼」�
 ```mermaid
 xychart-beta
     title "luckui/dsh-game 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-21 17 → 2026-12-20 19（+2）
+2026-11-22 17 → 2026-12-21 20（+3）
 
 
 ---

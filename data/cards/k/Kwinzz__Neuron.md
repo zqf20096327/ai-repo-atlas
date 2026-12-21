@@ -1,6 +1,6 @@
 # Kwinzz/Neuron
 
-⭐ 4 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Kwinzz/Neuron) · [官网](https://github.com/Kwinzz/Neuron/releases/latest) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Kwinzz/Neuron) · [官网](https://github.com/Kwinzz/Neuron/releases/latest) · 个人维护
 
 **给 AI coding agent 用户的桌面控制台：并行管理多个命令行代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kwinzz/Neuron 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-30", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-20 4（+0）
+2026-11-30 4 → 2026-12-21 4（+0）
 
 
 ---

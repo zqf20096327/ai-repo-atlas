@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "unforgound/Ethical-Uncensored-AI 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-17 5 → 2026-12-20 5（+0）
+2026-12-17 5 → 2026-12-21 5（+0）
 
 
 ---

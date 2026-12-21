@@ -1,6 +1,6 @@
 # tongchen126/LiteNPU
 
-⭐ 15 · Python · BSD-2-Clause · 推送 2026-12-19 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
+⭐ 33 · Python · BSD-2-Clause · 推送 2026-12-19 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
 
 **面向 LiteX FPGA 的可配置量化神经网络加速器与部署栈**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tongchen126/LiteNPU 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 2 --> 16
-    line [3, 13, 15]
+    title "tongchen126/LiteNPU 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 36
+    line [3, 13, 15, 33]
 ```
 
-2026-12-16 3 → 2026-12-20 15（+12）
+2026-12-16 3 → 2026-12-21 33（+30）
 
 
 ---

@@ -1,6 +1,6 @@
 # dinhnguyenminhhoang/comic-video-studio
 
-⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dinhnguyenminhhoang/comic-video-studio) · [官网](https://github.com/dinhnguyenminhhoang/comic-video-studio-/releases/latest) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dinhnguyenminhhoang/comic-video-studio) · [官网](https://github.com/dinhnguyenminhhoang/comic-video-studio-/releases/latest) · 个人维护
 
 **给越南语内容创作者：将漫画章节转为完整解说的 YouTube 视频**
 
@@ -47,12 +47,12 @@ Windows 桌面应用（Tauri 2 + Rust + React，附 Python worker、SQLite、FFm
 ```mermaid
 xychart-beta
     title "dinhnguyenminhhoang/comic-video-studio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 3（+0）
 
 
 ---

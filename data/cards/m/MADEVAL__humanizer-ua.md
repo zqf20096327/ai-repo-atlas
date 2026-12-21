@@ -1,6 +1,6 @@
 # MADEVAL/humanizer-ua
 
-⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MADEVAL/humanizer-ua) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MADEVAL/humanizer-ua) · 个人维护
 
 **面向 agent 的乌克兰语文本去 AI 痕迹编辑技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MADEVAL/humanizer-ua 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 28（+1）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

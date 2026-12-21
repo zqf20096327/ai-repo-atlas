@@ -1,6 +1,6 @@
 # amit-timalsina/pi-agent-go
 
-⭐ 23 · Go · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/amit-timalsina/pi-agent-go) · [官网](https://pkg.go.dev/github.com/amit-timalsina/pi-agent-go) · 个人维护
+⭐ 24 · Go · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/amit-timalsina/pi-agent-go) · [官网](https://pkg.go.dev/github.com/amit-timalsina/pi-agent-go) · 个人维护
 
 **Go 语言单循环 LLM 工具调用 agent 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amit-timalsina/pi-agent-go 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 23（-1）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

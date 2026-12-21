@@ -1,6 +1,6 @@
 # schemacrawler/SchemaCrawler-AI
 
-⭐ 15 · Java · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/schemacrawler/SchemaCrawler-AI) · 组织维护
+⭐ 15 · Java · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/schemacrawler/SchemaCrawler-AI) · 组织维护
 
 **让 AI agent 通过 MCP 交互查询数据库 schema 元数据的 MCP 服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "schemacrawler/SchemaCrawler-AI 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

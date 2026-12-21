@@ -1,6 +1,6 @@
 # SyscallBrain/zerodroid
 
-⭐ 9 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/SyscallBrain/zerodroid) · 组织维护
+⭐ 9 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SyscallBrain/zerodroid) · 组织维护
 
 **ZeroClaw 代理守护进程的原生 Android 手机客户端**
 
@@ -44,13 +44,13 @@ ZeroClaw 守护进程的 Android 客户端，定位为遥控器而非第二个�
 
 ```mermaid
 xychart-beta
-    title "SyscallBrain/zerodroid 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-20"]
+    title "SyscallBrain/zerodroid 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 10
-    line [3, 4, 5, 7, 8, 9]
+    line [3, 4, 5, 7, 8, 9, 9]
 ```
 
-2026-11-25 3 → 2026-12-20 9（+6）
+2026-11-25 3 → 2026-12-21 9（+6）
 
 
 ---

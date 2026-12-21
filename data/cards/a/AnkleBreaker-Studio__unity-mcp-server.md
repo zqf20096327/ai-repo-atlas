@@ -1,6 +1,6 @@
 # AnkleBreaker-Studio/unity-mcp-server
 
-⭐ 564 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/AnkleBreaker-Studio/unity-mcp-server) · [官网](https://anklebreaker-studio.com) · 组织维护
+⭐ 565 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/AnkleBreaker-Studio/unity-mcp-server) · [官网](https://anklebreaker-studio.com) · 组织维护
 
 **通过 MCP 将 AI 助手接入 Unity 编辑器与 Hub 的服务器**
 
@@ -47,12 +47,12 @@ AnkleBreaker Studio 开发的 MCP 服务器，配合 Unity 插件把 AI 助手�
 ```mermaid
 xychart-beta
     title "AnkleBreaker-Studio/unity-mcp-server 星数(近 16 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 548 --> 565
-    line [549, 550, 551, 550, 549, 550, 551, 552, 554, 557, 560, 561, 562, 563, 564, 564]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 548 --> 566
+    line [549, 550, 551, 550, 549, 550, 551, 552, 554, 557, 560, 561, 562, 563, 564, 565]
 ```
 
-2026-11-21 549 → 2026-12-20 564（+15）
+2026-11-22 549 → 2026-12-21 565（+16）
 
 
 ---

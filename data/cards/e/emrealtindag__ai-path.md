@@ -1,6 +1,6 @@
 # emrealtindag/ai-path
 
-⭐ 198 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
+⭐ 249 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
 
 **从数学到自主飞行的无人机工程自学习课程**
 
@@ -39,6 +39,18 @@
 
 > L3: from first principles to autonomous flight: a ground-up engineering curriculum covering mathematics, modern c++, per
 > L7: that is why every concept in this repository follows one rule: derive the mathematics on paper first, implement core
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emrealtindag/ai-path 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 193 --> 254
+    line [198, 249]
+```
+
+2026-12-20 198 → 2026-12-21 249（+51）
 
 
 ---

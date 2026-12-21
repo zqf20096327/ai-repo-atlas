@@ -1,6 +1,6 @@
 # searchfit/searchfit-seo
 
-⭐ 22 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
+⭐ 23 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/searchfit/searchfit-seo) · [官网](https://searchfit.ai) · 组织维护
 
 **面向站长的 Claude Code SEO 技能插件包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "searchfit/searchfit-seo 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 21, 22, 22]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 16 --> 24
+    line [17, 18, 19, 21, 22, 23]
 ```
 
-2026-11-21 17 → 2026-12-20 22（+5）
+2026-11-22 17 → 2026-12-21 23（+6）
 
 
 ---

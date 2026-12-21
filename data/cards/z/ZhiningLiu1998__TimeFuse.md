@@ -1,6 +1,6 @@
 # ZhiningLiu1998/TimeFuse
 
-⭐ 34 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ZhiningLiu1998/TimeFuse) · [官网](https://arxiv.org/pdf/2505.18442) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ZhiningLiu1998/TimeFuse) · [官网](https://arxiv.org/pdf/2505.18442) · 个人维护
 
 **面向研究者的样本级自适应多模型时间序列预测融合框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhiningLiu1998/TimeFuse 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-10 34 → 2026-12-20 34（+0）
+2026-12-10 34 → 2026-12-21 34（+0）
 
 
 ---

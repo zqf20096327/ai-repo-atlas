@@ -1,6 +1,6 @@
 # inSeas0n/SphereLUT
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/inSeas0n/SphereLUT) · [官网](https://jordanendres.com/spherelut) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/inSeas0n/SphereLUT) · [官网](https://jordanendres.com/spherelut) · 个人维护
 
 **面向 LLM 推理的免反量化 K(4) 查表 C++20 运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inSeas0n/SphereLUT 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-17 4 → 2026-12-20 5（+1）
+2026-12-17 4 → 2026-12-21 5（+1）
 
 
 ---

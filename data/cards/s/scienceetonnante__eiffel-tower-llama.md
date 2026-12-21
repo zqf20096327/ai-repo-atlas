@@ -1,6 +1,6 @@
 # scienceetonnante/eiffel-tower-llama
 
-⭐ 19 · Python · 推送 2026-12-08 · [GitHub](https://github.com/scienceetonnante/eiffel-tower-llama) · [官网](https://huggingface.co/spaces/dlouapre/eiffel-tower-llama) · 个人维护
+⭐ 18 · Python · 推送 2026-12-08 · [GitHub](https://github.com/scienceetonnante/eiffel-tower-llama) · [官网](https://huggingface.co/spaces/dlouapre/eiffel-tower-llama) · 个人维护
 
 **用稀疏自编码器将 Llama 3.1 转向为痴迷埃菲尔铁塔的复现实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scienceetonnante/eiffel-tower-llama 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-10", "2026-12-21"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-12-10 19 → 2026-12-20 19（+0）
+2026-12-10 19 → 2026-12-21 18（-1）
 
 
 ---

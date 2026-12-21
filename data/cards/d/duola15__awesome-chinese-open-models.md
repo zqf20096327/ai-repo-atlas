@@ -1,6 +1,6 @@
 # duola15/awesome-chinese-open-models
 
-⭐ 25 · 推送 2026-12-19 · [GitHub](https://github.com/duola15/awesome-chinese-open-models) · 组织维护 · 中文 README
+⭐ 26 · 推送 2026-12-20 · [GitHub](https://github.com/duola15/awesome-chinese-open-models) · 组织维护 · 中文 README
 
 **中文开源 AI 模型导航索引：按类别汇总参数/许可证/基准数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duola15/awesome-chinese-open-models 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-21 23 → 2026-12-20 25（+2）
+2026-11-22 23 → 2026-12-21 26（+3）
 
 
 ---

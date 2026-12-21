@@ -1,6 +1,6 @@
 # mshobeyri/multimeter
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/mshobeyri/multimeter) · [官网](https://mmt.dev) · 个人维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/mshobeyri/multimeter) · [官网](https://mmt.dev) · 个人维护
 
 **给 API 开发者：VS Code 内 Git 原生的 REST 客户端与 API 测试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mshobeyri/multimeter 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

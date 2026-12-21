@@ -1,6 +1,6 @@
 # roy-reshef/socratic-ai-prompt-skill
 
-⭐ 16 · 推送 2026-02-24 · [GitHub](https://github.com/roy-reshef/socratic-ai-prompt-skill) · 个人维护
+⭐ 17 · 推送 2026-02-24 · [GitHub](https://github.com/roy-reshef/socratic-ai-prompt-skill) · 个人维护
 
 **将 AI agent 从直接答题者转为苏格拉底式提问者的提示技能**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "roy-reshef/socratic-ai-prompt-skill 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-21 16 → 2026-12-20 16（+0）
+2026-11-22 16 → 2026-12-21 17（+1）
 
 
 ---

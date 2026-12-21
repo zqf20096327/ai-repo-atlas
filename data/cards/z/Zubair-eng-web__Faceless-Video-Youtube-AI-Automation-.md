@@ -43,6 +43,18 @@ Python + FastAPI + Streamlit 构建的视频生产流水线：输入主题或利
 > L61: |AI|Google Gemini (`google-genai`)|Model `.env` se; Google Search grounding fact-check ke liye|
 > L128: 1. Requirements: Python 3.11+, FFmpeg (`ffmpeg` and `ffprobe` on PATH; for multilingual captions use a build with 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zubair-eng-web/Faceless-Video-Youtube-AI-Automation- 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-20 7 → 2026-12-21 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6102f82ba591` · [字段定义](../../DATASET.md)*

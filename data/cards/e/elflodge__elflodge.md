@@ -1,6 +1,6 @@
 # elflodge/elflodge
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/elflodge/elflodge) · [官网](https://elflodge.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/elflodge/elflodge) · [官网](https://elflodge.com) · 个人维护
 
 **在本地并行运行数百个沙箱 agent 的任务队列与作业 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elflodge/elflodge 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-18", "2026-12-21"]
     y-axis "stars" 7 --> 13
     line [8, 9, 10, 11, 12, 11, 11]
 ```
 
-2026-11-21 8 → 2026-12-20 11（+3）
+2026-11-22 8 → 2026-12-21 11（+3）
 
 
 ---

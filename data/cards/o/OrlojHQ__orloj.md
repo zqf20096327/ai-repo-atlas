@@ -47,12 +47,12 @@ Orloj 将多 Agent 系统的各要素（Agent、AgentSystem、ModelEndpoint、To
 ```mermaid
 xychart-beta
     title "OrlojHQ/orloj 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 126 --> 128
     line [127, 127]
 ```
 
-2026-11-21 127 → 2026-12-20 127（+0）
+2026-11-22 127 → 2026-12-21 127（+0）
 
 
 ---

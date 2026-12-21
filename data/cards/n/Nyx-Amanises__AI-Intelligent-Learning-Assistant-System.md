@@ -1,6 +1,6 @@
 # Nyx-Amanises/AI-Intelligent-Learning-Assistant-System
 
-⭐ 13 · Java · 推送 2026-12-19 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
+⭐ 13 · Java · 推送 2026-12-20 · [GitHub](https://github.com/Nyx-Amanises/AI-Intelligent-Learning-Assistant-System) · [官网](https://ai-intelligent-learning-assistant-s.vercel.app) · 个人维护 · 中文 README
 
 **全栈 AI 学习助手：资料 RAG 检索、AI 出题总结与学习分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nyx-Amanises/AI-Intelligent-Learning-Assistant-System 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-09", "2026-12-21"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 13（+2）
 
 
 ---

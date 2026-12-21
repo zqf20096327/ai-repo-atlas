@@ -40,6 +40,18 @@
 > L30: llama-cli -m Ketupa-EDA-Lite-1.5B-F16-00001-of-00004.gguf -cnv -c 4096 -n 512
 > L33: **接入参谋**：在本机启动 OpenAI 兼容接口。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shallot-2009/Ketupa-EDA-Lite-1.5B 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7b355b748028` · [字段定义](../../DATASET.md)*

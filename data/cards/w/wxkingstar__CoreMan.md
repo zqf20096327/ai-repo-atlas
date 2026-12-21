@@ -1,6 +1,6 @@
 # wxkingstar/CoreMan
 
-⭐ 15 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wxkingstar/CoreMan) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wxkingstar/CoreMan) · 个人维护 · 中文 README
 
 **自托管 AI 员工平台：让团队在飞书/企微里指挥 AI 编程助手干活**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wxkingstar/CoreMan 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 13, 15, 15]
+    x-axis ["2026-10-18", "2026-10-24", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 13, 15, 16]
 ```
 
-2026-10-18 3 → 2026-12-20 15（+12）
+2026-10-18 3 → 2026-12-21 16（+13）
 
 
 ---

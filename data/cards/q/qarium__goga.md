@@ -1,6 +1,6 @@
 # qarium/goga
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/qarium/goga) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/qarium/goga) · 个人维护
 
 **AI-SDLC 工程平台：把开发流程编排为可复用的 agent 管线**
 
@@ -45,13 +45,13 @@ Goga 将软件工程流程声明为可复用的管线（pipeline），把能力�
 
 ```mermaid
 xychart-beta
-    title "qarium/goga 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    title "qarium/goga 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-11-21 44 → 2026-12-20 46（+2）
+2026-11-22 45 → 2026-12-21 46（+1）
 
 
 ---

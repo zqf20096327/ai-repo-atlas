@@ -42,12 +42,12 @@ lucidrains 对延世大学 Hanjung Kim 等人提出的 Hierarchical Latent Actio
 ```mermaid
 xychart-beta
     title "lucidrains/HiLAM 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 18（+0）
 
 
 ---

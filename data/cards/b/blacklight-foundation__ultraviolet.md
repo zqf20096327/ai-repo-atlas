@@ -1,6 +1,6 @@
 # blacklight-foundation/ultraviolet
 
-⭐ 28 · C++ · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/blacklight-foundation/ultraviolet) · [官网](https://ultraviolet-lang.org) · 组织维护
+⭐ 29 · C++ · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/blacklight-foundation/ultraviolet) · [官网](https://ultraviolet-lang.org) · 组织维护
 
 **面向人类与 AI 编写的通用系统编程语言（公开 alpha）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "blacklight-foundation/ultraviolet 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 26 --> 29
-    line [27, 28]
+    title "blacklight-foundation/ultraviolet 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 28（+1）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

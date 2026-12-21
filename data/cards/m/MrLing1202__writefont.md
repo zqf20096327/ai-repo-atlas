@@ -1,6 +1,6 @@
 # MrLing1202/writefont
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/MrLing1202/writefont) · [官网](https://github.com/MrLing1202/writefont) · 个人维护 · 中文 README
 
 **拍照生成个人手写字体文件的字体生成工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@
 
 > L16: 在纸上写几十个字 → 拍照上传 → 自动识别、提取风格、生成字体文件 → 安装到电脑/手机。
 > L90: - [x] 多 AI 模型支持
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrLing1202/writefont 星数(近 2 点)"
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

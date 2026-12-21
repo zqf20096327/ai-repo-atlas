@@ -1,6 +1,6 @@
 # localhost-pl-ai-lab/bocian
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/localhost-pl-ai-lab/bocian) · [官网](https://localhost.pl) · 组织维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/localhost-pl-ai-lab/bocian) · [官网](https://localhost.pl) · 组织维护
 
 **波兰语工具调用模型 Bocian 的运行与测试仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "localhost-pl-ai-lab/bocian 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-19", "2026-12-21"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-19 4 → 2026-12-20 4（+0）
+2026-12-19 4 → 2026-12-21 6（+2）
 
 
 ---

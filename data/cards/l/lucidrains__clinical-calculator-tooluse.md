@@ -1,6 +1,6 @@
 # lucidrains/clinical-calculator-tooluse
 
-⭐ 316 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
+⭐ 316 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lucidrains/clinical-calculator-tooluse) · 个人维护
 
 **训练 LLM 从病史使用临床计算器的研究探索（起于 Wells 评分）**
 
@@ -42,12 +42,12 @@ lucidrains 的研究性探索项目：训练开源大模型根据患者病史调
 ```mermaid
 xychart-beta
     title "lucidrains/clinical-calculator-tooluse 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 315 --> 317
     line [316, 316]
 ```
 
-2026-11-21 316 → 2026-12-20 316（+0）
+2026-11-22 316 → 2026-12-21 316（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # atrislabs/atris
 
-⭐ 72 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
+⭐ 72 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
 **为编码 agent 提供跨会话项目记忆与工作区管理的 CLI**
 
@@ -46,12 +46,12 @@ atris 将任意代码仓库转化为 agent 可操作的工作区：以仓库内�
 ```mermaid
 xychart-beta
     title "atrislabs/atris 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-21 71 → 2026-12-20 72（+1）
+2026-11-22 71 → 2026-12-21 72（+1）
 
 
 ---

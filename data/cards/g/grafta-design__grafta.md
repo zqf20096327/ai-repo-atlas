@@ -1,6 +1,6 @@
 # grafta-design/grafta
 
-⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/grafta-design/grafta) · [官网](https://grafta.design) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **让 Claude/ChatGPT/Cursor 等 AI 直接读写 Figma 文件的 MCP 工具**
 
@@ -11,7 +11,7 @@ grafta 以 MCP 工具集形式接入用户已有的 AI 应用（Claude Desktop/C
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

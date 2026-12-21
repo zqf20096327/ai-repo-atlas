@@ -1,6 +1,6 @@
 # Miracleofwinds/macflash
 
-⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
+⭐ 19 · Objective-C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
 
 **在 24GB Apple Silicon Mac 上本地运行 Qwen4-35B-A3B**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Miracleofwinds/macflash 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 14 --> 18
-    line [15, 17, 17]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 19]
 ```
 
-2026-12-18 15 → 2026-12-20 17（+2）
+2026-12-18 15 → 2026-12-21 19（+4）
 
 
 ---

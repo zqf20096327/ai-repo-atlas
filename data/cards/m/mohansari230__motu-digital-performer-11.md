@@ -1,6 +1,6 @@
 # mohansari230/motu-digital-performer-11
 
-⭐ 368 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mohansari230/motu-digital-performer-11) · [官网](https://mohansari230.github.io/motu-digital-performer-11/) · 个人维护
+⭐ 394 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/mohansari230/motu-digital-performer-11) · [官网](https://mohansari230.github.io/motu-digital-performer-11/) · 个人维护
 
 **面向 Windows 用户的 Motu Digital Performer 11 参考资料页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohansari230/motu-digital-performer-11 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 76 --> 394
-    line [102, 228, 368]
+    title "mohansari230/motu-digital-performer-11 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 73 --> 423
+    line [102, 228, 368, 394]
 ```
 
-2026-12-18 102 → 2026-12-20 368（+266）
+2026-12-18 102 → 2026-12-21 394（+292）
 
 
 ---

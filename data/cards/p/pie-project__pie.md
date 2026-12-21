@@ -1,6 +1,6 @@
 # pie-project/pie
 
-⭐ 251 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
+⭐ 251 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
 **面向 LLM 等模型服务的高性能可编程推理引擎**
 
@@ -46,13 +46,13 @@ Pie 通过运行在模型旁的 WebAssembly 程序（inferlet）来驱动推理�
 
 ```mermaid
 xychart-beta
-    title "pie-project/pie 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 243 --> 252
-    line [244, 245, 246, 247, 249, 250, 251, 251]
+    title "pie-project/pie 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 244 --> 252
+    line [245, 246, 247, 249, 250, 251, 251]
 ```
 
-2026-11-21 244 → 2026-12-20 251（+7）
+2026-11-22 245 → 2026-12-21 251（+6）
 
 
 ---

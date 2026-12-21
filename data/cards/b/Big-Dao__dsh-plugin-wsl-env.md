@@ -1,6 +1,6 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
 
 **DSH 桌面编码代理的 WSL 插件：命令与文件在发行版内执行**
 
@@ -33,7 +33,7 @@
 
 ## 场景标签
 
- · 领域:开发者工具/编码代理执行环境
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Big-Dao/dsh-plugin-wsl-env 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 10 --> 23
-    line [11, 12, 13, 14, 15, 16, 18, 20, 21, 22, 22]
+    title "Big-Dao/dsh-plugin-wsl-env 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 11 --> 24
+    line [12, 13, 14, 15, 16, 18, 20, 21, 22, 23]
 ```
 
-2026-11-21 11 → 2026-12-20 22（+11）
+2026-11-22 12 → 2026-12-21 23（+11）
 
 
 ---

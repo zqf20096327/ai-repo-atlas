@@ -1,6 +1,6 @@
 # commithillproxy/arturia-augmented-voices
 
-⭐ 358 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/commithillproxy/arturia-augmented-voices) · [官网](https://commithillproxy.github.io/arturia-augmented-voices/) · 个人维护
+⭐ 392 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/commithillproxy/arturia-augmented-voices) · [官网](https://commithillproxy.github.io/arturia-augmented-voices/) · 个人维护
 
 **Arturia Augmented Voices 插件的 Windows 参考页与安装指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "commithillproxy/arturia-augmented-voices 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 74 --> 383
-    line [99, 234, 358]
+    title "commithillproxy/arturia-augmented-voices 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 70 --> 421
+    line [99, 234, 358, 392]
 ```
 
-2026-12-18 99 → 2026-12-20 358（+259）
+2026-12-18 99 → 2026-12-21 392（+293）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gldywn/gatekeeper
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Gldywn/gatekeeper) · [官网](https://www.trygatekeeper.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Gldywn/gatekeeper) · [官网](https://www.trygatekeeper.dev) · 个人维护
 
 **AI agent 的数据库护栏：审批后才执行查询**
 
@@ -45,12 +45,12 @@ Gatekeeper 是面向 AI agent 的数据库 harness，以 Beekeeper Studio 插件
 ```mermaid
 xychart-beta
     title "Gldywn/gatekeeper 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-17 10 → 2026-12-20 11（+1）
+2026-12-17 10 → 2026-12-21 11（+1）
 
 
 ---

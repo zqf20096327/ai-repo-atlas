@@ -1,6 +1,6 @@
 # badchars/hackbrowser-mcp
 
-⭐ 35 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/hackbrowser-mcp) · [官网](https://github.com/badchars/hackbrowser-mcp#quick-start) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/hackbrowser-mcp) · [官网](https://github.com/badchars/hackbrowser-mcp#quick-start) · 个人维护
 
 **面向安全测试的浏览器 MCP 服务器：给 AI agent 一台 Firefox 做渗透测试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "badchars/hackbrowser-mcp 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 24 --> 36
-    line [25, 26, 27, 28, 29, 30, 31, 32, 34, 35]
+    title "badchars/hackbrowser-mcp 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 24 --> 37
+    line [25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36]
 ```
 
-2026-11-21 25 → 2026-12-20 35（+10）
+2026-11-22 25 → 2026-12-21 36（+11）
 
 
 ---

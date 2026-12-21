@@ -1,6 +1,6 @@
 # openaudr/audr
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openaudr/audr) · [官网](https://openaudr.dev/) · 组织维护
 
 **为 agent 运行归因与计量的开放 JSON 记录标准**
 
@@ -46,12 +46,12 @@ AUDR 定义了一种开放 JSON 记录格式：每个被计量的 agent 操作�
 ```mermaid
 xychart-beta
     title "openaudr/audr 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-21"]
     y-axis "stars" 16 --> 22
     line [17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-21 17 → 2026-12-20 21（+4）
+2026-11-22 17 → 2026-12-21 21（+4）
 
 
 ---

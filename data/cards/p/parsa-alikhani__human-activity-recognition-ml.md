@@ -1,6 +1,6 @@
 # parsa-alikhani/human-activity-recognition-ml
 
-⭐ 6 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/parsa-alikhani/human-activity-recognition-ml) · 个人维护
+⭐ 7 · Jupyter Notebook · NOASSERTION · 推送 2026-11-10 · [GitHub](https://github.com/parsa-alikhani/human-activity-recognition-ml) · 个人维护
 
 **面向研究者的人物感知活动识别评估案例研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "parsa-alikhani/human-activity-recognition-ml 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-11-21 4 → 2026-12-20 6（+2）
+2026-11-22 4 → 2026-12-21 7（+3）
 
 
 ---

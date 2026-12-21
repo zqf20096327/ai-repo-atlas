@@ -1,6 +1,6 @@
 # ZipengWu365/TOMC
 
-⭐ 265 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
+⭐ 265 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
 **为 MCP 客户端提供 CPU 上下文压缩与任务记忆的服务器**
 
@@ -45,12 +45,12 @@ TOMC Memory 是一个面向 Codex、Claude Code、Cursor、TRAE、WorkBuddy 等 
 ```mermaid
 xychart-beta
     title "ZipengWu365/TOMC 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 263 --> 266
     line [264, 265, 265]
 ```
 
-2026-11-21 264 → 2026-12-20 265（+1）
+2026-11-22 264 → 2026-12-21 265（+1）
 
 
 ---

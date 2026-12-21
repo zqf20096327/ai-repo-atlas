@@ -1,6 +1,6 @@
 # freellms/awesome-freellm-apis
 
-⭐ 81 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护
+⭐ 82 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护
 
 **免费 LLM API 目录：查找、比较并配置免费模型端点**
 
@@ -40,6 +40,18 @@
 > L3:  422 free LLM APIs from 29 providers — find, compare & configure free models in seconds.
 > L21: This repo is a **structured, machine-readable directory** of every free LLMs API — rate limits, context windows, on
 > L25: - ✅ **Always up-to-date** — data refreshed daily via automated monitoring, not a 2-year-old static list
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "freellms/awesome-freellm-apis 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
+```
+
+2026-12-20 81 → 2026-12-21 82（+1）
 
 
 ---

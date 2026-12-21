@@ -1,6 +1,6 @@
 # Kile-Thomson/Rokket-GSD
 
-⭐ 17 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Kile-Thomson/Rokket-GSD) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Kile-Thomson/Rokket-GSD) · 个人维护
 
 **GSD Pi AI 编程代理的 VS Code 图形前端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kile-Thomson/Rokket-GSD 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 16（-1）
 
 
 ---

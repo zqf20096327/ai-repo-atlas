@@ -1,6 +1,6 @@
 # gonnafaraway/kaiban
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/gonnafaraway/kaiban) · 个人维护
+⭐ 21 · Go · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/gonnafaraway/kaiban) · 个人维护
 
 **面向单人开发者的本地 AI agent 看板：每列一个角色 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gonnafaraway/kaiban 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

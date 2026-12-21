@@ -1,6 +1,6 @@
 # commit-issues/cyber-pantry
 
-⭐ 58 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/commit-issues/cyber-pantry) · [官网](https://www.cyberpantry.org) · 个人维护
+⭐ 59 · HTML · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/commit-issues/cyber-pantry) · [官网](https://www.cyberpantry.org) · 个人维护
 
 **面向网络安全学习者的 410+ 免费资源库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "commit-issues/cyber-pantry 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 42 --> 59
-    line [43, 44, 45, 46, 47, 49, 51, 53, 55, 57, 58, 58]
+    title "commit-issues/cyber-pantry 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 43 --> 60
+    line [44, 45, 46, 47, 49, 51, 53, 55, 57, 58, 59]
 ```
 
-2026-11-21 43 → 2026-12-20 58（+15）
+2026-11-22 44 → 2026-12-21 59（+15）
 
 
 ---

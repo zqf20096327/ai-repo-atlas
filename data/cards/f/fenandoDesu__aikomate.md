@@ -40,6 +40,18 @@
 > L20: AikoMate Open Source is the **local-only desktop AI companion** edition of AikoMate. Your settings, imported avatar
 > L18: Bring a VRM character onto your desktop, move them around, and start a conversation with a model running on your co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fenandoDesu/aikomate 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `75b949de1bb6` · [字段定义](../../DATASET.md)*

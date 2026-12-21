@@ -1,6 +1,6 @@
 # QwenLM/qwen-code-docs
 
-⭐ 72 · MDX · 推送 2026-12-19 · [GitHub](https://github.com/QwenLM/qwen-code-docs) · [官网](https://qwenlm.github.io/qwen-code-docs/) · 组织维护 · 中文 README
+⭐ 73 · MDX · 推送 2026-12-20 · [GitHub](https://github.com/QwenLM/qwen-code-docs) · [官网](https://qwenlm.github.io/qwen-code-docs/) · 组织维护 · 中文 README
 
 **面向 Qwen Code 的文档翻译工具：同步 GitHub 文档并用 Qwen AI 多语言翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QwenLM/qwen-code-docs 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 65 --> 73
-    line [66, 67, 68, 69, 68, 69, 70, 72, 72]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 65 --> 74
+    line [66, 67, 68, 69, 68, 69, 70, 72, 73]
 ```
 
-2026-11-21 66 → 2026-12-20 72（+6）
+2026-11-22 66 → 2026-12-21 73（+7）
 
 
 ---

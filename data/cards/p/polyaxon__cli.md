@@ -1,6 +1,6 @@
 # polyaxon/cli
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/polyaxon/cli) · [官网](https://docs.polyaxon.com/) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/polyaxon/cli) · [官网](https://docs.polyaxon.com/) · 组织维护
 
 **面向机器学习团队的实验运行与编排 MLOps 平台客户端和 CLI**
 
@@ -46,12 +46,12 @@ Polyaxon 的核心客户端与命令行工具：用于创建项目、提交实�
 ```mermaid
 xychart-beta
     title "polyaxon/cli 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

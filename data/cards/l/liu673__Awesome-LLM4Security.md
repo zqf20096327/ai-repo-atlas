@@ -1,6 +1,6 @@
 # liu673/Awesome-LLM4Security
 
-⭐ 362 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/liu673/Awesome-LLM4Security) · 个人维护 · 中文 README
+⭐ 363 · MIT · 推送 2026-08-11 · [GitHub](https://github.com/liu673/Awesome-LLM4Security) · 个人维护 · 中文 README
 
 **网络安全 LLM 资源精选清单：项目、论文、数据与产品汇总**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "liu673/Awesome-LLM4Security 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 358 --> 363
-    line [359, 360, 361, 362, 362]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 358 --> 364
+    line [359, 360, 361, 362, 363]
 ```
 
-2026-11-21 359 → 2026-12-20 362（+3）
+2026-11-22 359 → 2026-12-21 363（+4）
 
 
 ---

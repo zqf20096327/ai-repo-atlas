@@ -1,6 +1,6 @@
 # llostinthesauce/fm-guide
 
-⭐ 11 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/llostinthesauce/fm-guide) · 个人维护
+⭐ 12 · MIT · 推送 2026-10-07 · [GitHub](https://github.com/llostinthesauce/fm-guide) · 个人维护
 
 **macOS 27 内置 fm Foundation Models CLI 的实战使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "llostinthesauce/fm-guide 星数(近 9 点)"
-    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-12-09", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 6, 7, 8, 9, 10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-10", "2026-11-12", "2026-11-13", "2026-11-15", "2026-11-18", "2026-12-09", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 6, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-08 4 → 2026-12-20 11（+7）
+2026-11-08 4 → 2026-12-21 12（+8）
 
 
 ---

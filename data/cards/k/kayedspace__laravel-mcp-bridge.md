@@ -1,6 +1,6 @@
 # kayedspace/laravel-mcp-bridge
 
-⭐ 10 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kayedspace/laravel-mcp-bridge) · [官网](https://laravel-mcp-bridge.kayed.dev) · 个人维护
+⭐ 10 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kayedspace/laravel-mcp-bridge) · [官网](https://laravel-mcp-bridge.kayed.dev) · 个人维护
 
 **把 Laravel 应用暴露为 MCP 服务器供 AI agent 调用的桥接包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kayedspace/laravel-mcp-bridge 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

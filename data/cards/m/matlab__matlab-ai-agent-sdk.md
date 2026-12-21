@@ -46,13 +46,13 @@ MATLAB AI Agent SDK 提供在 MATLAB 环境中创建与运行 AI agent 的函数
 
 ```mermaid
 xychart-beta
-    title "matlab/matlab-ai-agent-sdk 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65, 65]
+    title "matlab/matlab-ai-agent-sdk 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 62 --> 66
+    line [63, 64, 65, 65]
 ```
 
-2026-11-21 62 → 2026-12-20 65（+3）
+2026-11-22 63 → 2026-12-21 65（+2）
 
 
 ---

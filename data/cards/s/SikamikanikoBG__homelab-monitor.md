@@ -1,6 +1,6 @@
 # SikamikanikoBG/homelab-monitor
 
-⭐ 252 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SikamikanikoBG/homelab-monitor) · [官网](https://sikamikanikobg.github.io/homelab-monitor/) · 个人维护
+⭐ 252 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SikamikanikoBG/homelab-monitor) · [官网](https://sikamikanikobg.github.io/homelab-monitor/) · 个人维护
 
 **自托管 homelab 监控面板，内置可问答的 AI agent 与 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SikamikanikoBG/homelab-monitor 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 237 --> 253
     line [238, 239, 238, 239, 240, 242, 245, 246, 248, 249, 250, 252, 252]
 ```
 
-2026-11-21 238 → 2026-12-20 252（+14）
+2026-11-22 238 → 2026-12-21 252（+14）
 
 
 ---

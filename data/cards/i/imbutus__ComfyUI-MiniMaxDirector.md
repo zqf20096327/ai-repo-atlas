@@ -1,6 +1,6 @@
 # imbutus/ComfyUI-MiniMaxDirector
 
-⭐ 140 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/imbutus/ComfyUI-MiniMaxDirector) · 个人维护 · 中文 README
+⭐ 142 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/imbutus/ComfyUI-MiniMaxDirector) · 个人维护 · 中文 README
 
 **ComfyUI 时间轴导演插件：为 MiniMax H3 视频模型编排镜头并编译结构化提示词**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imbutus/ComfyUI-MiniMaxDirector 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 132 --> 142
-    line [133, 135, 136, 137, 139, 140, 141, 140, 140]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 132 --> 143
+    line [133, 135, 136, 137, 139, 140, 141, 140, 142]
 ```
 
-2026-11-21 133 → 2026-12-20 140（+7）
+2026-11-22 133 → 2026-12-21 142（+9）
 
 
 ---

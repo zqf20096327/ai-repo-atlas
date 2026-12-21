@@ -1,6 +1,6 @@
 # markusbegerow/local-llm-odoo
 
-⭐ 11 · Python · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/markusbegerow/local-llm-odoo) · [官网](https://apps.odoo.com/apps/modules/18.0/local_llm_odoo) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/markusbegerow/local-llm-odoo) · [官网](https://apps.odoo.com/apps/modules/18.0/local_llm_odoo) · 个人维护
 
 **在 Odoo 18 中接入本地 LLM 的聊天模块**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "markusbegerow/local-llm-odoo 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-21 10 → 2026-12-20 11（+1）
+2026-11-22 10 → 2026-12-21 11（+1）
 
 
 ---

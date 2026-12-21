@@ -47,12 +47,12 @@ Electron 构建的 macOS 11+（Apple Silicon）原生应用，将 Claude Code、
 ```mermaid
 xychart-beta
     title "Potarix/agent-hub 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-21 19 → 2026-12-20 20（+1）
+2026-11-22 19 → 2026-12-21 20（+1）
 
 
 ---

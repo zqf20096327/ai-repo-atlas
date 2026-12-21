@@ -1,6 +1,6 @@
 # qbtrix/soul-protocol
 
-⭐ 20 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/qbtrix/soul-protocol) · [官网](https://soul.qbtrix.com) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/qbtrix/soul-protocol) · [官网](https://soul.qbtrix.com) · 个人维护
 
 **AI 代理的便携身份/记忆/情感开放标准及 Python 参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qbtrix/soul-protocol 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-21 19 → 2026-12-20 20（+1）
+2026-11-22 19 → 2026-12-21 21（+2）
 
 
 ---

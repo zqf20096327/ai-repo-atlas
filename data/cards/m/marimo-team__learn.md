@@ -1,6 +1,6 @@
 # marimo-team/learn
 
-⭐ 376 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/marimo-team/learn) · [官网](https://marimo-team.github.io/learn/) · 组织维护
+⭐ 377 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/marimo-team/learn) · [官网](https://marimo-team.github.io/learn/) · 组织维护
 
 **教育用途的 marimo notebook 策展合集，按课程组织**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marimo-team/learn 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 370 --> 377
-    line [371, 372, 373, 375, 376, 376]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 370 --> 378
+    line [371, 372, 373, 375, 376, 377]
 ```
 
-2026-11-21 371 → 2026-12-20 376（+5）
+2026-11-22 371 → 2026-12-21 377（+6）
 
 
 ---

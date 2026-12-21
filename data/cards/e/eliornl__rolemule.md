@@ -1,6 +1,6 @@
 # eliornl/rolemule
 
-⭐ 39 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eliornl/rolemule) · [官网](https://eliornl.github.io/rolemule/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eliornl/rolemule) · [官网](https://eliornl.github.io/rolemule/) · 个人维护
 
 **自托管求职 AI 工具：粘贴职位即可产出分析与求职信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eliornl/rolemule 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-21 38 → 2026-12-20 39（+1）
+2026-11-22 38 → 2026-12-21 39（+1）
 
 
 ---

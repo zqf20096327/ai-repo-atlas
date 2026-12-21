@@ -1,6 +1,6 @@
 # johannhartmann/cubase-mcp
 
-⭐ 5 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 个人维护
+⭐ 5 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/johannhartmann/cubase-mcp) · 个人维护
 
 **运行在 Cubase Pro 16 内的 MCP server，让助手实时编辑音乐项目**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "johannhartmann/cubase-mcp 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-17 4 → 2026-12-20 5（+1）
+2026-12-17 4 → 2026-12-21 5（+1）
 
 
 ---

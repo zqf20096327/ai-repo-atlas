@@ -1,6 +1,6 @@
 # microsoft/DIRA
 
-⭐ 44 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/DIRA) · [官网](https://arxiv.org/abs/2612.19155) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/DIRA) · [官网](https://arxiv.org/abs/2612.19155) · 组织维护
 
 **让 AI agent 从卫星影像生成地图，无需标注数据**
 
@@ -46,13 +46,13 @@ DIRA 是一个以 MCP server 形式注册到编码 CLI（Copilot CLI/Claude Code
 
 ```mermaid
 xychart-beta
-    title "microsoft/DIRA 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 13 --> 46
-    line [15, 32, 41, 44]
+    title "microsoft/DIRA 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 49
+    line [15, 32, 41, 44, 46]
 ```
 
-2026-12-17 15 → 2026-12-20 44（+29）
+2026-12-17 15 → 2026-12-21 46（+31）
 
 
 ---

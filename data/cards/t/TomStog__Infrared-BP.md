@@ -40,6 +40,18 @@
 > L3: The dataset used for the "Non-Contact Blood Pressure Estimation using infrared motion magnified facial video" public
 > L5: # Steps
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TomStog/Infrared-BP 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-20 13 → 2026-12-21 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f806c4f9e5e1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lifeidle/muse-glimmer-1.5-30b-benchmarks
 
-⭐ 33 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · 个人维护 · 中文 README
+⭐ 33 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **Muse Glimmer 1.5 30B 本地部署实测数据集：按显存/量化/引擎选型**
 
@@ -40,6 +40,18 @@
 > L1: # Muse Glimmer 1.5 30B 实测矩阵：量化 × 硬件 × 引擎
 > L31: > 本仓记录 Muse Glimmer 1.5 的「量化 × 硬件 × 引擎」公开实测，方法与姊妹仓 `lifeidle/qwen4-35b-a3b-benchmarks`、`lifeidle/mistral-5-nano-nem
 > L125: > 本仓库收集公开来源的实测：量化档位、硬件、引擎三维交叉下的速度与质量。完整数据与来源见 BENCHMARKS.md。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/muse-glimmer-1.5-30b-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-20 33 → 2026-12-21 33（+0）
 
 
 ---

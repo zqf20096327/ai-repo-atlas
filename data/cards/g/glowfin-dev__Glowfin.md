@@ -1,6 +1,6 @@
 # glowfin-dev/Glowfin
 
-⭐ 32 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
 **本地 RAG 代码库问答工具：逐句给出 file:line 引文并核验**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "glowfin-dev/Glowfin 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 29 --> 33
-    line [30, 32, 32]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 29 --> 35
+    line [30, 32, 34]
 ```
 
-2026-12-17 30 → 2026-12-20 32（+2）
+2026-12-17 30 → 2026-12-21 34（+4）
 
 
 ---

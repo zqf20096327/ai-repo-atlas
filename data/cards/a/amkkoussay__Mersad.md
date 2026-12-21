@@ -1,6 +1,6 @@
 # amkkoussay/Mersad
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护
 
 **给多个 AI agent 提供共享记忆的 MCP 记忆服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amkkoussay/Mersad 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 12 --> 28
-    line [13, 16, 20, 21, 25, 27]
+    title "amkkoussay/Mersad 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 29
+    line [13, 16, 20, 21, 25, 27, 28]
 ```
 
-2026-11-21 13 → 2026-12-20 27（+14）
+2026-11-22 13 → 2026-12-21 28（+15）
 
 
 ---

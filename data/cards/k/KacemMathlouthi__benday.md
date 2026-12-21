@@ -1,6 +1,6 @@
 # KacemMathlouthi/benday
 
-⭐ 47 · TypeScript · MIT · 推送 2026-08-30 · [GitHub](https://github.com/KacemMathlouthi/benday) · [官网](https://benday.kacemmathlouthi.dev) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-08-30 · [GitHub](https://github.com/KacemMathlouthi/benday) · [官网](https://benday.kacemmathlouthi.dev) · 个人维护
 
 **将 Logo 半调化为动画思考指示器的 React 组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KacemMathlouthi/benday 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    line [46, 47, 46]
 ```
 
-2026-11-21 46 → 2026-12-20 47（+1）
+2026-11-22 46 → 2026-12-21 46（+0）
 
 
 ---

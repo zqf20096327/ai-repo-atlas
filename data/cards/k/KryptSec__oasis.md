@@ -1,6 +1,6 @@
 # KryptSec/oasis
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/KryptSec/oasis) · [官网](https://oasis.kryptsec.com) · 组织维护
+⭐ 34 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/KryptSec/oasis) · [官网](https://oasis.kryptsec.com) · 组织维护
 
 **评测 AI 模型攻防安全能力的开源 CLI 基准工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KryptSec/oasis 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 28 --> 34
-    line [29, 31, 33, 33]
+    title "KryptSec/oasis 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 30 --> 35
+    line [31, 33, 34]
 ```
 
-2026-11-21 29 → 2026-12-20 33（+4）
+2026-11-22 31 → 2026-12-21 34（+3）
 
 
 ---

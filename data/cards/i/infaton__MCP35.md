@@ -1,6 +1,6 @@
 # infaton/MCP35
 
-⭐ 48 · 1C Enterprise · MIT · 推送 2026-12-07 · [GitHub](https://github.com/infaton/MCP35) · [官网](https://infaton.ru) · 组织维护
+⭐ 49 · 1C Enterprise · MIT · 推送 2026-12-07 · [GitHub](https://github.com/infaton/MCP35) · [官网](https://infaton.ru) · 组织维护
 
 **给 AI 助手提供 94 个工具以访问 1C:Enterprise ERP 数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "infaton/MCP35 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-21 48 → 2026-12-20 48（+0）
+2026-11-22 48 → 2026-12-21 49（+1）
 
 
 ---

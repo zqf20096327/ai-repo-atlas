@@ -1,6 +1,6 @@
 # LightHaru/agentbrain
 
-⭐ 108 · TypeScript · 推送 2026-08-13 · [GitHub](https://github.com/LightHaru/agentbrain) · [官网](https://openclaw.ai) · 个人维护
+⭐ 107 · TypeScript · 推送 2026-08-13 · [GitHub](https://github.com/LightHaru/agentbrain) · [官网](https://openclaw.ai) · 个人维护
 
 **为 OpenClaw AI agent 提供持久记忆与人格/情绪演化的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LightHaru/agentbrain 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-12", "2026-12-21"]
     y-axis "stars" 106 --> 110
-    line [108, 109, 108, 107, 108, 108]
+    line [108, 109, 108, 107, 108, 107]
 ```
 
-2026-11-21 108 → 2026-12-20 108（+0）
+2026-11-22 108 → 2026-12-21 107（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bobby-Gray/open-tabletop-gm
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
+⭐ 78 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
 
 **给桌面跑团玩家用的 LLM-agnostic 游戏主持人框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bobby-Gray/open-tabletop-gm 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 70 --> 77
-    line [71, 72, 73, 74, 75, 76, 76]
+    title "Bobby-Gray/open-tabletop-gm 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 71 --> 79
+    line [72, 73, 74, 75, 76, 78]
 ```
 
-2026-11-21 71 → 2026-12-20 76（+5）
+2026-11-22 72 → 2026-12-21 78（+6）
 
 
 ---

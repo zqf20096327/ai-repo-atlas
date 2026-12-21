@@ -1,6 +1,6 @@
 # markusbegerow/powerbi-chat-semantic-model
 
-⭐ 21 · JavaScript · GPL-2.0 · 推送 2026-10-16 · [GitHub](https://github.com/markusbegerow/powerbi-chat-semantic-model) · [官网](https://markus-begerow.de/linktree) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/markusbegerow/powerbi-chat-semantic-model) · [官网](https://markus-begerow.de/linktree) · 个人维护
 
 **Power BI 外部工具：用聊天界面借助 AI 分析语义模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-2.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "markusbegerow/powerbi-chat-semantic-model 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-21 21 → 2026-12-20 21（+0）
+2026-11-22 21 → 2026-12-21 21（+0）
 
 
 ---

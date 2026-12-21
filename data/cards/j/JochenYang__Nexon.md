@@ -1,6 +1,6 @@
 # JochenYang/Nexon
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
 
 **给开发者的本地优先 agent 工作台：小内核+模型自管上下文**
 
@@ -40,6 +40,18 @@
 > L15: Nexon is a personal agent harness and desktop workbench built to work alongside you. It understands intent, plans a
 > L47: - **Providers** — Anthropic Messages, Chat Completions and Responses in one profile list; keys in
 > L53: - **Extensions** — skills, hooks, commands, MCP servers and plugins installable as one unit; see
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JochenYang/Nexon 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

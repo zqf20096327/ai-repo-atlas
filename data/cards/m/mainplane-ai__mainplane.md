@@ -1,6 +1,6 @@
 # mainplane-ai/mainplane
 
-⭐ 1,055 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
+⭐ 1,055 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
 
 **自托管的多机 agent 编排工具：用自己的订阅在自有机器上运行 bots**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mainplane-ai/mainplane 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    title "mainplane-ai/mainplane 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 1040 --> 1056
-    line [1041, 1042, 1043, 1046, 1051, 1053, 1055]
+    line [1041, 1042, 1043, 1046, 1051, 1053, 1055, 1055]
 ```
 
-2026-12-10 1,041 → 2026-12-20 1,055（+14）
+2026-12-10 1,041 → 2026-12-21 1,055（+14）
 
 
 ---

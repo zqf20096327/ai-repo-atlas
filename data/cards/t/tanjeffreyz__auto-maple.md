@@ -1,6 +1,6 @@
 # tanjeffreyz/auto-maple
 
-⭐ 738 · Python · 推送 2025-12-26 · [GitHub](https://github.com/tanjeffreyz/auto-maple) · 个人维护
+⭐ 740 · Python · 推送 2025-12-26 · [GitHub](https://github.com/tanjeffreyz/auto-maple) · 个人维护
 
 **用 CV 与机器学习自动玩冒险岛（MapleStory）的 Python AI 程序**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tanjeffreyz/auto-maple 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 733 --> 739
-    line [736, 734, 735, 736, 737, 738, 737, 738]
+    title "tanjeffreyz/auto-maple 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 733 --> 741
+    line [736, 734, 735, 736, 737, 738, 737, 738, 740]
 ```
 
-2026-11-21 736 → 2026-12-20 738（+2）
+2026-11-22 736 → 2026-12-21 740（+4）
 
 
 ---

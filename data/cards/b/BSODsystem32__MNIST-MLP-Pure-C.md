@@ -1,6 +1,6 @@
 # BSODsystem32/MNIST-MLP-Pure-C
 
-⭐ 18 · C · MIT · 推送 2026-07-30 · [GitHub](https://github.com/BSODsystem32/MNIST-MLP-Pure-C) · 个人维护 · 中文 README
+⭐ 17 · C · MIT · 推送 2026-07-30 · [GitHub](https://github.com/BSODsystem32/MNIST-MLP-Pure-C) · 个人维护 · 中文 README
 
 **纯 C99 手写 MLP：MNIST 训练与裸机边缘推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BSODsystem32/MNIST-MLP-Pure-C 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 17（-1）
 
 
 ---

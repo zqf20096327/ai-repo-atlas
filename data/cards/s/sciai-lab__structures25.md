@@ -1,6 +1,6 @@
 # sciai-lab/structures25
 
-⭐ 27 · Python · LGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/sciai-lab/structures25) · [官网](https://sciai-lab.github.io/structures25/) · 组织维护
+⭐ 28 · Python · LGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/sciai-lab/structures25) · [官网](https://sciai-lab.github.io/structures25/) · 组织维护
 
 **用等变图神经网络的机器学习无轨道DFT 库**
 
@@ -46,12 +46,12 @@ JACS 2025 论文《Stable and Accurate Orbital-Free Density Functional Theory Po
 ```mermaid
 xychart-beta
     title "sciai-lab/structures25 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-21 25 → 2026-12-20 27（+2）
+2026-11-22 25 → 2026-12-21 28（+3）
 
 
 ---

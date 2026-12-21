@@ -44,13 +44,13 @@ ICCV 2025 论文的官方实现：给定参考图像与输入视频，通过扩�
 
 ```mermaid
 xychart-beta
-    title "seunghyuns98/VideoColorGrading 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 105 --> 109
-    line [106, 108, 108]
+    title "seunghyuns98/VideoColorGrading 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 107 --> 109
+    line [108, 108]
 ```
 
-2026-11-21 106 → 2026-12-20 108（+2）
+2026-11-22 108 → 2026-12-21 108（+0）
 
 
 ---

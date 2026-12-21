@@ -1,6 +1,6 @@
 # monteslu/loukai
 
-⭐ 49 · JavaScript · NOASSERTION · 推送 2026-09-30 · [GitHub](https://github.com/monteslu/loukai) · 个人维护
+⭐ 49 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/monteslu/loukai) · 个人维护
 
 **本地运行的开源卡拉OK软件：播放并制作分轨卡拉OK文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "monteslu/loukai 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21"]
     y-axis "stars" 43 --> 50
     line [44, 45, 46, 47, 48, 49, 49]
 ```
 
-2026-11-21 44 → 2026-12-20 49（+5）
+2026-11-22 44 → 2026-12-21 49（+5）
 
 
 ---

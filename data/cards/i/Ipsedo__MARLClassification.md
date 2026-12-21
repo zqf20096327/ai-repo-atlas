@@ -47,12 +47,12 @@ Mousavi et al. 2019 论文的 PyTorch 实现：多个智能体各自仅观察图
 ```mermaid
 xychart-beta
     title "Ipsedo/MARLClassification 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-21 49 → 2026-12-20 49（+0）
+2026-11-22 49 → 2026-12-21 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # artk0de/TeaRAGs-MCP
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
 
 **为 AI 编码代理提供代码库语义索引与图导航的 MCP 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "artk0de/TeaRAGs-MCP 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-21 33 → 2026-12-20 34（+1）
+2026-11-22 33 → 2026-12-21 34（+1）
 
 
 ---

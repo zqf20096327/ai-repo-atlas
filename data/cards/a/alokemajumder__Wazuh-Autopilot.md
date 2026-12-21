@@ -1,6 +1,6 @@
 # alokemajumder/Wazuh-Autopilot
 
-⭐ 72 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/alokemajumder/Wazuh-Autopilot) · [官网](https://pypi.org/project/wazuh-autopilot/) · 个人维护
+⭐ 73 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/alokemajumder/Wazuh-Autopilot) · [官网](https://pypi.org/project/wazuh-autopilot/) · 个人维护
 
 **基于多智能体集群的 Wazuh 安全运营自动化平台**
 
@@ -41,6 +41,18 @@
 > L24: Wazuh Autopilot is a self-hosted platform that works your Wazuh alerts with a swarm of Strands agents. They reach W
 > L62: |**Autonomy policy**|Four levels: observe, recommend, supervised, autonomous. Plus per-action rules (confidence flo
 > L65: |**Models**|Amazon Bedrock (with Guardrails), Anthropic, OpenAI-compatible, NVIDIA NIM (Nemotron), vLLM, LiteLLM, O
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alokemajumder/Wazuh-Autopilot 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 71 --> 74
+    line [72, 73]
+```
+
+2026-12-20 72 → 2026-12-21 73（+1）
 
 
 ---

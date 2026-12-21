@@ -1,6 +1,6 @@
 # guanguans/ai-commit
 
-⭐ 390 · PHP · MIT · 推送 2026-11-03 · [GitHub](https://github.com/guanguans/ai-commit) · 个人维护 · 中文 README
+⭐ 389 · PHP · MIT · 推送 2026-11-03 · [GitHub](https://github.com/guanguans/ai-commit) · 个人维护 · 中文 README
 
 **用 AI 生成约定式 git 提交信息的命令行工具**
 
@@ -43,12 +43,12 @@ PHP 编写的命令行工具，读取暂存的 git 变更，调用 AI 生成器�
 ```mermaid
 xychart-beta
     title "guanguans/ai-commit 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 389 --> 392
-    line [391, 390, 390]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 388 --> 392
+    line [391, 390, 389]
 ```
 
-2026-11-21 391 → 2026-12-20 390（-1）
+2026-11-22 391 → 2026-12-21 389（-2）
 
 
 ---

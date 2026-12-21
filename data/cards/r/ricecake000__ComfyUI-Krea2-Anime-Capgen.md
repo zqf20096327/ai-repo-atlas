@@ -1,6 +1,6 @@
 # ricecake000/ComfyUI-Krea2-Anime-Capgen
 
-⭐ 4 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ricecake000/ComfyUI-Krea2-Anime-Capgen) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ricecake000/ComfyUI-Krea2-Anime-Capgen) · 个人维护
 
 **为 ComfyUI 用户将 Danbooru 标签转成 Krea 2 Anime 风格训练式 caption**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ricecake000/ComfyUI-Krea2-Anime-Capgen 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-06", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-06 3 → 2026-12-20 4（+1）
+2026-12-06 3 → 2026-12-21 5（+2）
 
 
 ---

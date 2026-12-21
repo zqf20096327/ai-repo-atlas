@@ -44,13 +44,13 @@ WordPress 插件，在后台媒体库、文章编辑器与 Elementor/WooCommerce
 
 ```mermaid
 xychart-beta
-    title "WP-Autoplugin/wp-banana 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "WP-Autoplugin/wp-banana 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 110 --> 113
-    line [111, 112]
+    line [111, 112, 112]
 ```
 
-2026-11-21 111 → 2026-12-20 112（+1）
+2026-11-22 111 → 2026-12-21 112（+1）
 
 
 ---

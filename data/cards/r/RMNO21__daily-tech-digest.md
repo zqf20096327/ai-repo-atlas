@@ -1,6 +1,6 @@
 # RMNO21/daily-tech-digest
 
-⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RMNO21/daily-tech-digest) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RMNO21/daily-tech-digest) · 个人维护
 
 **自动生成并发布每日科技与 AI 新闻摘要的 GitHub Actions 项目**
 
@@ -40,6 +40,18 @@
 > L7: Keeping up with fast-moving tech and AI news means constantly checking feeds and losing track of past discussions—**
 > L93: 2. **Data Aggregation:** `scraper.py` queries the official Hacker News API to retrieve top tech and AI stories.
 > L10: - **Zero-Dependency Engine:** Built with the pure Python standard library (`scraper.py`)—no `pip install`, no API k
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RMNO21/daily-tech-digest 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-20 10 → 2026-12-21 12（+2）
 
 
 ---

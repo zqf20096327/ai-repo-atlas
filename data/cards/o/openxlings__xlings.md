@@ -1,10 +1,10 @@
 # openxlings/xlings
 
-⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
+⭐ 622 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openxlings/xlings) · [官网](https://index.xlings.org) · 组织维护 · 中文 README
 
-**多版本隔离的通用包管理器，为 agent 提供机器接口**
+**多版本无 root 包管理基础设施，支持 SubOS 隔离与 Agent 调用**
 
-xlings 是一个跨 Linux/macOS/Windows 的通用包管理基础设施，通过 SubOS 概念实现环境隔离：任意数量版本可并存（如 gcc@16 与 gcc@11），项目级 xlings.toml/xlings.lock 锁定依赖，支持 rootless 沙箱。面向需要管理多工具链的开发者与 agent 场景，提供 --agent-skill-doc、NDJSON 接口、XLINGS_AGENT_MODE 等机器可读接口，并含 self doctor 自修复。注意 macOS/Windows 的 --sandbox 不构成安全边界。
+跨 Linux/macOS/Windows 的包管理基础设施：以 xpkg 格式安装任意版本的工具与依赖，支持多版本并存切换、无 root 运行、去中心化索引，以及通过 SubOS 实现项目级环境隔离直至 rootless 沙箱。面向 Agent 提供机器接口（--agent-skill-doc、XLINGS_AGENT_MODE、NDJSON、subos exec）与自修复命令 self doctor --fix。macOS/Windows 上沙箱仅隔离用户目录，官方声明不构成安全边界。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ xlings 是一个跨 Linux/macOS/Windows 的通用包管理基础设施，通过 
 
 ## 能力要点
 
-- 任意版本并存与共享 payload 的多版本管理
-- SubOS 隔离：项目锁文件、命名环境、rootless 沙箱
-- 面向 agent 的接口：--agent-skill-doc、NDJSON、退出码约定
-- self doctor 自检与一键修复
+- 任意版本并存安装与切换（如 gcc@16 与 gcc@11 共存）
+- SubOS 环境隔离，Linux 上支持基于 bwrap 的 rootless 沙箱
+- Agent 就绪：skill 文档、NDJSON 接口、专用沙箱执行命令
+- self doctor --fix 一键自检与修复，xlings.lock 锁定版本供 CI 校验
 
 ## 适用场景
 
-- 同一台机器并行安装多个版本的 gcc/node 等工具链
-- 团队通过提交 xlings.toml/lock 保证克隆环境一致
-- 在沙箱 SubOS 中运行 agent 或不受信任代码
+- 在同一台机器管理多个互不冲突的工具链版本
+- 用 xlings.toml 和 lock 文件让团队与 CI 使用一致环境
+- 为 Agent 或不受信代码提供沙箱化执行工作区
 
 ## 场景标签
 
@@ -38,21 +38,21 @@ xlings 是一个跨 Linux/macOS/Windows 的通用包管理基础设施，通过 
 ## 证据(README 行号)
 
 > L3:  Universal package infrastructure with OS-like SubOS isolation.
-> L10: One tool to install any version of anything, run it without root, and isolate
 > L50: |**Agents**|`xlings subos exec`, exit codes that mean something, `XLINGS_AGENT_MODE=1`, an NDJSON interface|
+> L77: **Agents and untrusted code in a sandbox** — guide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openxlings/xlings 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-21"]
     y-axis "stars" 616 --> 623
     line [617, 618, 619, 622, 622]
 ```
 
-2026-11-21 617 → 2026-12-20 622（+5）
+2026-11-22 617 → 2026-12-21 622（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3bab6f8e8008` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c6e787b87374` · [字段定义](../../DATASET.md)*

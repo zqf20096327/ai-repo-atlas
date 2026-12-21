@@ -1,6 +1,6 @@
 # omgitsbase/llmash
 
-⭐ 37 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/omgitsbase/llmash) · 个人维护
+⭐ 38 · C++ · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/omgitsbase/llmash) · 个人维护
 
 **兼容 Ollama 的本地 LLM 推理服务器与命令行（Windows/Linux）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omgitsbase/llmash 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-21 37 → 2026-12-20 37（+0）
+2026-11-22 37 → 2026-12-21 38（+1）
 
 
 ---

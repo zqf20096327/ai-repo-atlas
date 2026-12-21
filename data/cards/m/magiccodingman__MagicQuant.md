@@ -1,6 +1,6 @@
 # magiccodingman/MagicQuant
 
-⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
+⭐ 49 · C# · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/magiccodingman/MagicQuant) · 个人维护
 
 **为 llama.cpp 发现最优混合精度 GGUF 量化方案的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "magiccodingman/MagicQuant 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-21 49 → 2026-12-20 49（+0）
+2026-11-22 49 → 2026-12-21 49（+0）
 
 
 ---

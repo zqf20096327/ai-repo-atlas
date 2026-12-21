@@ -46,12 +46,12 @@ Brendon Smith 的 dotfiles 仓库：存放应用配置与设置文件，兼容 L
 ```mermaid
 xychart-beta
     title "br3ndonland/dotfiles 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-21 87 → 2026-12-20 87（+0）
+2026-11-22 87 → 2026-12-21 87（+0）
 
 
 ---

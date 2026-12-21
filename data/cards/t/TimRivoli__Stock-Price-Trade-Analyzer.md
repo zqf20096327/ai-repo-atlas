@@ -1,6 +1,6 @@
 # TimRivoli/Stock-Price-Trade-Analyzer
 
-⭐ 81 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/TimRivoli/Stock-Price-Trade-Analyzer) · 个人维护
+⭐ 81 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/TimRivoli/Stock-Price-Trade-Analyzer) · 个人维护
 
 **股价分析与交易策略回测工具包，含 TensorFlow 价格预测**
 
@@ -44,13 +44,13 @@ Python 3 工具包，含两个模块：PriceTradeAnalyzer 通过 Yahoo Finance �
 
 ```mermaid
 xychart-beta
-    title "TimRivoli/Stock-Price-Trade-Analyzer 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    title "TimRivoli/Stock-Price-Trade-Analyzer 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 80 --> 82
+    line [81, 81]
 ```
 
-2026-11-21 80 → 2026-12-20 81（+1）
+2026-11-22 81 → 2026-12-21 81（+0）
 
 
 ---

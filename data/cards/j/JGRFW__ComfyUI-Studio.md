@@ -1,6 +1,6 @@
 # JGRFW/ComfyUI-Studio
 
-⭐ 6 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JGRFW/ComfyUI-Studio) · [官网](https://www.aigcsi.cn) · 个人维护 · 中文 README
+⭐ 7 · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/JGRFW/ComfyUI-Studio) · [官网](https://www.aigcsi.cn) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 创作客户端：文生图、修图、文生视频一套界面**
 
@@ -45,13 +45,13 @@ ComfyUI Studio 是面向个人创作者的 Windows 桌面客户端，将本地 C
 
 ```mermaid
 xychart-beta
-    title "JGRFW/ComfyUI-Studio 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    title "JGRFW/ComfyUI-Studio 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-12-14 3 → 2026-12-20 6（+3）
+2026-12-14 3 → 2026-12-21 7（+4）
 
 
 ---

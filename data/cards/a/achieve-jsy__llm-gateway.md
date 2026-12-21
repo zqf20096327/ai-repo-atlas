@@ -1,6 +1,6 @@
 # achieve-jsy/llm-gateway
 
-⭐ 6 · Go · 推送 2026-11-04 · [GitHub](https://github.com/achieve-jsy/llm-gateway) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给开发团队的多厂商大模型统一接入网关**
 

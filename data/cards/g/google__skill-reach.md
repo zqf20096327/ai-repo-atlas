@@ -1,6 +1,6 @@
 # google/skill-reach
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/google/skill-reach) · [官网](https://google.github.io/skill-reach/) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/google/skill-reach) · [官网](https://google.github.io/skill-reach/) · 组织维护
 
 **AI agent 技能触发与碰撞的评测套件：测路由是否命中**
 
@@ -44,13 +44,13 @@ Google 维护的 Python 评测工具，度量 agent 技能的发现与选择阶�
 
 ```mermaid
 xychart-beta
-    title "google/skill-reach 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 25 --> 36
-    line [26, 28, 30, 31, 32, 33, 34, 35, 35]
+    title "google/skill-reach 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 27 --> 36
+    line [28, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-21 26 → 2026-12-20 35（+9）
+2026-11-22 28 → 2026-12-21 35（+7）
 
 
 ---

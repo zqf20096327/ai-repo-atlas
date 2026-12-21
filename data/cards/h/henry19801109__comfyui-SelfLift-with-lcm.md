@@ -1,6 +1,6 @@
 # henry19801109/comfyui-SelfLift-with-lcm
 
-⭐ 6 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/henry19801109/comfyui-SelfLift-with-lcm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 渐进分辨率采样插件：低分辨率起步再提升，免训练加速生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

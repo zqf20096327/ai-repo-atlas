@@ -1,6 +1,6 @@
 # hv0905/NekoImageGallery
 
-⭐ 194 · Python · AGPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/hv0905/NekoImageGallery) · [官网](https://image-insights.edgeneko.com/) · 个人维护 · 中文 README
+⭐ 195 · Python · AGPL-3.0 · 推送 2026-04-13 · [GitHub](https://github.com/hv0905/NekoImageGallery) · [官网](https://image-insights.edgeneko.com/) · 个人维护 · 中文 README
 
 **基于 CLIP 的 AI 图片搜索引擎：自然语言与以图搜图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hv0905/NekoImageGallery 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-21"]
     y-axis "stars" 193 --> 197
-    line [195, 196, 195, 194, 194]
+    line [195, 196, 195, 194, 195]
 ```
 
-2026-11-21 195 → 2026-12-20 194（-1）
+2026-11-22 195 → 2026-12-21 195（+0）
 
 
 ---

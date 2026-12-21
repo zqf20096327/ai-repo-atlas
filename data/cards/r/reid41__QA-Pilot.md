@@ -1,6 +1,6 @@
 # reid41/QA-Pilot
 
-⭐ 327 · Svelte · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/reid41/QA-Pilot) · 个人维护 · 中文 README
+⭐ 327 · Svelte · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/reid41/QA-Pilot) · 个人维护 · 中文 README
 
 **基于在线/本地 LLM 的 GitHub 代码库问答聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reid41/QA-Pilot 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
     y-axis "stars" 326 --> 329
     line [328, 327, 327]
 ```
 
-2026-11-21 328 → 2026-12-20 327（-1）
+2026-11-22 328 → 2026-12-21 327（-1）
 
 
 ---

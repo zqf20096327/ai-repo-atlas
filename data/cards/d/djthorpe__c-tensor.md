@@ -1,6 +1,6 @@
 # djthorpe/c-tensor
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/djthorpe/c-tensor) · [官网](https://ctensor.mutablelogic.com/) · 个人维护
+⭐ 12 · C · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/djthorpe/c-tensor) · [官网](https://ctensor.mutablelogic.com/) · 个人维护
 
 **C 语言张量库：训练并运行神经网络，附学习示例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "djthorpe/c-tensor 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-18 12 → 2026-12-20 12（+0）
+2026-12-18 12 → 2026-12-21 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hanaroku152/Omni-Resume
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Hanaroku152/Omni-Resume) · [官网](https://hanaroku152.github.io/Omni-Resume/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Hanaroku152/Omni-Resume) · [官网](https://hanaroku152.github.io/Omni-Resume/) · 个人维护 · 中文 README
 
 **面向求职者的本地优先简历编辑器，带 AI 逐句测评**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hanaroku152/Omni-Resume 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-18 6 → 2026-12-20 7（+1）
+2026-12-18 6 → 2026-12-21 7（+1）
 
 
 ---

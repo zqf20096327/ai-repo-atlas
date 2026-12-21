@@ -1,10 +1,10 @@
 # dcnetio/web-dc-api
 
-⭐ 469 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
+⭐ 469 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
-**给前端开发者的去中心化应用 SDK，无需服务器即可构建应用**
+**面向浏览器开发者的去中心化 Web 应用 SDK，无需服务器**
 
-面向浏览器的去中心化应用 SDK，将钱包身份、用户数据库、共享 KeyValue、加密文件、评论、消息、AI 代理、实时通信、白板与支付统一在一个 DC 实例中。主要运行目标是现代浏览器（需 ES2020、Web Crypto、IndexedDB、WebSocket），不支持服务端顶层导入，SSR 项目需从客户端组件加载。通过 npm/CDN 分发，提供 ESM、CommonJS 与 TypeScript 类型，附 React 接入示例与三类数据能力的选择指南。
+web-dc-api 是运行在现代浏览器中的 TypeScript SDK，将钱包登录、用户私有数据库（ThreadDB）、共享 KeyValue、加密文件、评论、消息箱、实时消息、音视频、白板、支付等能力封装进单一 DC 实例。AI 相关能力仅为其中一个模块（dc.aiproxy），提供流式模型调用、MCP 与实时语音接入。错误处理采用元组或异常两种约定；包提供 ESM/CommonJS/类型声明，SSR 框架需从客户端加载。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一 DC 实例提供认证、数据库、KeyValue、文件、消息、RTC、白板、支付等模块
-- AI 代理模块（dc.aiproxy）支持流式模型调用、MCP、异步资源与实时语音
-- ThreadDB 用户数据库与共享 KeyValue 提供细粒度权限模型（ThemePermission 枚举）
-- 文件模块支持加密上传、CID 下载、可 seek 流与 Service Worker 媒体访问
+- 统一 DC 实例集成身份、数据库、文件、消息、RTC、支付等模块
+- 三种数据能力：用户私有 ThreadDB、按写作者隔离的 KeyValue、全局共享 KeyValue
+- dc.aiproxy 模块支持流式模型调用、MCP、异步资源与实时语音
+- 支持钱包登录、微信/短信登录与自动登录恢复机制
 
 ## 适用场景
 
-- 不搭建服务器就开发带用户登录和数据的 DApp
-- 构建需要评论、私信、实时音视频的社区类应用
-- 在去中心化存储上管理加密文件与多人共享数据
+- 在浏览器中开发无需自建服务器的 DApp
+- 为应用接入钱包身份与用户私有数据存储
+- 在应用中调用 AI 模型与 MCP 能力
+- 实现评论时间线、私信、音视频通话等社交功能
 
 ## 场景标签
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "dcnetio/web-dc-api 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "dcnetio/web-dc-api 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 435 --> 852
-    line [818, 749, 510, 509, 469]
+    line [818, 749, 510, 509, 469, 469]
 ```
 
-2026-11-21 818 → 2026-12-20 469（-349）
+2026-11-22 818 → 2026-12-21 469（-349）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5f4f84b25848` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `830254021648` · [字段定义](../../DATASET.md)*

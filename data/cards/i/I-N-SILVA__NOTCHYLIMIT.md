@@ -1,6 +1,6 @@
 # I-N-SILVA/NOTCHYLIMIT
 
-⭐ 14 · Swift · MIT · 推送 2026-07-13 · [GitHub](https://github.com/I-N-SILVA/NOTCHYLIMIT) · [官网](https://notchylimit.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 MacBook 刘海/菜单栏实时显示 8 家 AI 服务用量额度的 macOS 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

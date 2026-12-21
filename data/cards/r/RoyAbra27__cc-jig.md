@@ -1,6 +1,6 @@
 # RoyAbra27/cc-jig
 
-⭐ 3 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/RoyAbra27/cc-jig) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RoyAbra27/cc-jig) · 个人维护
 
 **把对 Claude Code 的纠正固化为强制规则的 harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RoyAbra27/cc-jig 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-20 3（+0）
+2026-12-17 3 → 2026-12-21 3（+0）
 
 
 ---

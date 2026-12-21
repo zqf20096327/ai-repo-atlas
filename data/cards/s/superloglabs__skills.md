@@ -1,6 +1,6 @@
 # superloglabs/skills
 
-⭐ 13 · HTML · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/superloglabs/skills) · [官网](https://superlog.sh) · 组织维护
+⭐ 14 · HTML · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/superloglabs/skills) · [官网](https://superlog.sh) · 组织维护
 
 **Agent 技能包：一条提示词为项目接入 Superlog 可观测性**
 
@@ -45,12 +45,12 @@ superloglabs 维护的 agent 技能集合，包含主技能 superlog-onboard 与
 ```mermaid
 xychart-beta
     title "superloglabs/skills 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 14（+1）
 
 
 ---

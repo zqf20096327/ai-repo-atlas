@@ -1,6 +1,6 @@
 # assura-lang/assura
 
-⭐ 10 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/assura-lang/assura) · [官网](https://assura-lang.github.io/assura/) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/assura-lang/assura) · [官网](https://assura-lang.github.io/assura/) · 组织维护
 
 **AI 原生合约式编程语言：写行为合约，AI 实现、SMT 求解器证明**
 
@@ -47,12 +47,12 @@ Assura 是一种 contract-first 编程语言，编译为 Rust：开发者编写�
 ```mermaid
 xychart-beta
     title "assura-lang/assura 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

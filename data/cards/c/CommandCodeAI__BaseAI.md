@@ -1,6 +1,6 @@
 # CommandCodeAI/BaseAI
 
-⭐ 1,296 · TypeScript · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/CommandCodeAI/BaseAI) · [官网](https://BaseAI.dev) · 组织维护
+⭐ 1,297 · TypeScript · NOASSERTION · 推送 2026-05-16 · [GitHub](https://github.com/CommandCodeAI/BaseAI) · [官网](https://BaseAI.dev) · 组织维护
 
 **构建 Serverless AI Agent 的 TypeScript Web 框架（已归档）**
 
@@ -45,12 +45,12 @@ BaseAI 是 TypeScript-first 的 AI 框架，用于在本地构建带工具与记
 ```mermaid
 xychart-beta
     title "CommandCodeAI/BaseAI 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 1292 --> 1297
-    line [1293, 1294, 1295, 1296, 1296]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 1292 --> 1298
+    line [1293, 1294, 1295, 1296, 1297]
 ```
 
-2026-11-21 1,293 → 2026-12-20 1,296（+3）
+2026-11-22 1,293 → 2026-12-21 1,297（+4）
 
 
 ---

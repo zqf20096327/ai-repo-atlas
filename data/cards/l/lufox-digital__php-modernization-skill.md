@@ -1,6 +1,6 @@
 # lufox-digital/php-modernization-skill
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lufox-digital/php-modernization-skill) · 组织维护
+⭐ 72 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/lufox-digital/php-modernization-skill) · 组织维护
 
 **面向开发者的 PHP 8.x 现代化 Agent Skill 及验证工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/php-modernization-skill 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-18", "2026-12-21"]
     y-axis "stars" 70 --> 73
     line [72, 71, 72, 72]
 ```
 
-2026-12-05 72 → 2026-12-20 72（+0）
+2026-12-05 72 → 2026-12-21 72（+0）
 
 
 ---

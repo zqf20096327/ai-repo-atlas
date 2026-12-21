@@ -1,6 +1,6 @@
 # vishalmdi/ai-native-pm-os
 
-⭐ 113 · Shell · 推送 2026-04-27 · [GitHub](https://github.com/vishalmdi/ai-native-pm-os) · 个人维护
+⭐ 112 · Shell · 推送 2026-04-27 · [GitHub](https://github.com/vishalmdi/ai-native-pm-os) · 个人维护
 
 **教产品经理用 Claude Code 搭建个人 PM 工作系统的课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vishalmdi/ai-native-pm-os 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-21"]
     y-axis "stars" 110 --> 114
-    line [111, 112, 113, 113]
+    line [111, 112, 113, 112]
 ```
 
-2026-11-21 111 → 2026-12-20 113（+2）
+2026-11-22 111 → 2026-12-21 112（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sesantanajr/hermes-atlas-intelligent-ui
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sesantanajr/hermes-atlas-intelligent-ui) · [官网](https://github.com/sesantanajr/hermes-atlas-intelligent-ui/wiki) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sesantanajr/hermes-atlas-intelligent-ui) · [官网](https://github.com/sesantanajr/hermes-atlas-intelligent-ui/wiki) · 个人维护 · 中文 README
 
 **为 Hermes Agent 提供交互式双向画布层的插件（77 种区块）**
 
@@ -46,12 +46,12 @@ Hermes Agent 插件，将代理回复渲染为可交互的视觉画布：仪表�
 ```mermaid
 xychart-beta
     title "sesantanajr/hermes-atlas-intelligent-ui 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-14 3 → 2026-12-20 5（+2）
+2026-12-14 3 → 2026-12-21 5（+2）
 
 
 ---

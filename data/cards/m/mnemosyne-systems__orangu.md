@@ -1,6 +1,6 @@
 # mnemosyne-systems/orangu
 
-⭐ 60 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 个人维护
+⭐ 60 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 个人维护
 
 **终端里的本地离线 AI 编码环境：Rust 全栈含推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mnemosyne-systems/orangu 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 57 --> 62
-    line [58, 59, 60, 61, 60, 60]
+    title "mnemosyne-systems/orangu 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61, 60, 60]
 ```
 
-2026-11-21 58 → 2026-12-20 60（+2）
+2026-11-22 59 → 2026-12-21 60（+1）
 
 
 ---

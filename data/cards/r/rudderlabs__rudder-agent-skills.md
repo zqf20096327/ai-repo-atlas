@@ -46,12 +46,12 @@ RudderStack 官方发布的 Agent Skills 集合与 Claude Code 插件市场，�
 ```mermaid
 xychart-beta
     title "rudderlabs/rudder-agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-21 19 → 2026-12-20 20（+1）
+2026-11-22 19 → 2026-12-21 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenMachineLabs/openmachine
 
-⭐ 58 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
+⭐ 58 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
 
 **为多机 AI 编码 agent 提供本地共享记忆与技能的运行环境**
 
@@ -46,12 +46,12 @@ OpenMachine 将用户的多台机器组成私有网络，为 Claude Code、Codex
 ```mermaid
 xychart-beta
     title "OpenMachineLabs/openmachine 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 51 --> 59
     line [52, 54, 55, 57, 58, 57, 58, 58]
 ```
 
-2026-12-10 52 → 2026-12-20 58（+6）
+2026-12-10 52 → 2026-12-21 58（+6）
 
 
 ---

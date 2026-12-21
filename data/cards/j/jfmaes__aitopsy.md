@@ -1,6 +1,6 @@
 # jfmaes/aitopsy
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jfmaes/aitopsy) · [官网](https://jfmaes.me/blog/aitopsy-your-ai-chat-history-is-a-crime-scene) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jfmaes/aitopsy) · [官网](https://jfmaes.me/blog/aitopsy-your-ai-chat-history-is-a-crime-scene) · 个人维护
 
 **AI 编码 agent 会话记录的本地取证记录器**
 
@@ -39,6 +39,18 @@
 
 > L9: **Local flight recorder and cross-harness transcript mirror for AI coding agents.**
 > L10: `aitopsy` checks agent completion claims against real tool results, mirrors 15 coding-agent and web-export formats 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jfmaes/aitopsy 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

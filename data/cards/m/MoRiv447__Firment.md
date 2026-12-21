@@ -1,6 +1,6 @@
 # MoRiv447/Firment
 
-⭐ 10 · Rust · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MoRiv447/Firment) · [官网](https://firment-web.vercel.app) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MoRiv447/Firment) · [官网](https://firment-web.vercel.app) · 个人维护 · 中文 README
 
 **给嵌入式工程师的 AI 固件编码 Agent：写码、烧录、调试一体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MoRiv447/Firment 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-23", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-23 10 → 2026-12-20 10（+0）
+2026-11-23 10 → 2026-12-21 11（+1）
 
 
 ---

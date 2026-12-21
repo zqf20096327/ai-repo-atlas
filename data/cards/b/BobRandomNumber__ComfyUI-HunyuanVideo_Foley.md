@@ -1,6 +1,6 @@
 # BobRandomNumber/ComfyUI-HunyuanVideo_Foley
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-02-18 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-HunyuanVideo_Foley) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-02-18 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-HunyuanVideo_Foley) · 个人维护
 
 **ComfyUI 节点集：用 HunyuanVideo-Foley 为视频生成拟音音频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BobRandomNumber/ComfyUI-HunyuanVideo_Foley 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 18（+1）
 
 
 ---

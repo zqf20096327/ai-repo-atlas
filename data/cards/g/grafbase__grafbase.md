@@ -1,6 +1,6 @@
 # grafbase/grafbase
 
-⭐ 1,226 · Rust · MPL-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/grafbase/grafbase) · [官网](https://the-guild.dev/graphql/hive/blog/acquired-grafbase) · 组织维护
+⭐ 1,225 · Rust · MPL-2.0 · 推送 2026-07-01 · [GitHub](https://github.com/grafbase/grafbase) · [官网](https://the-guild.dev/graphql/hive/blog/acquired-grafbase) · 组织维护
 
 **GraphQL Federation 网关，已被收购并进入维护模式**
 
@@ -43,12 +43,12 @@ Grafbase 是用 Rust 实现的 GraphQL Federation Gateway，主题标签含 MCP�
 ```mermaid
 xychart-beta
     title "grafbase/grafbase 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 1225 --> 1229
-    line [1226, 1227, 1228, 1227, 1226, 1226]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 1224 --> 1229
+    line [1226, 1227, 1228, 1227, 1226, 1225]
 ```
 
-2026-11-21 1,226 → 2026-12-20 1,226（+0）
+2026-11-22 1,226 → 2026-12-21 1,225（-1）
 
 
 ---

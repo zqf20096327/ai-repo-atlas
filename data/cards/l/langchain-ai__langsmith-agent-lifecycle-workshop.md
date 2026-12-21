@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langsmith-agent-lifecycle-workshop 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 53 --> 59
-    line [54, 55, 56, 57, 58, 58]
+    title "langchain-ai/langsmith-agent-lifecycle-workshop 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 54 --> 59
+    line [55, 56, 57, 58, 58]
 ```
 
-2026-11-21 54 → 2026-12-20 58（+4）
+2026-11-22 55 → 2026-12-21 58（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ismaelsoilet/jev-harness
 
-⭐ 12 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/ismaelsoilet/jev-harness) · [官网](https://pypi.org/project/jev-harness/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ismaelsoilet/jev-harness) · [官网](https://pypi.org/project/jev-harness/) · 个人维护 · 中文 README
 
 **AI 编码代理的决策闸门层：离线分流测试失败、省 token、断死循环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ismaelsoilet/jev-harness 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

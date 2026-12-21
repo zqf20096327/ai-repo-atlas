@@ -1,6 +1,6 @@
 # DhanushNehru/Ultimate-AI-Resources
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
 **AI 学习与工具资源清单：500+ 条目覆盖课程、框架、数据集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DhanushNehru/Ultimate-AI-Resources 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "DhanushNehru/Ultimate-AI-Resources 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 43 --> 46
-    line [44, 45]
+    line [44, 45, 45]
 ```
 
-2026-11-21 44 → 2026-12-20 45（+1）
+2026-11-22 44 → 2026-12-21 45（+1）
 
 
 ---

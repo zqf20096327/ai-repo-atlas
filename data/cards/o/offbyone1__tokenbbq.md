@@ -1,6 +1,6 @@
 # offbyone1/tokenbbq
 
-⭐ 15 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/offbyone1/tokenbbq) · [官网](https://offbyone.cloud) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/offbyone1/tokenbbq) · [官网](https://offbyone.cloud) · 个人维护
 
 **本地仪表盘：读取 AI 编码工具的用量数据，展示 token 与估算成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "offbyone1/tokenbbq 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-21 15 → 2026-12-20 15（+0）
+2026-11-22 15 → 2026-12-21 16（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L6: Ferrox is a stateless, horizontally-scalable LLM API gateway written in Rust. It exposes an OpenAI-compatible API an
 > L11: - **Three client dialects** - `/v1/chat/completions`, `/v1/responses` (Responses API, Codex CLI) and `/anthropic/v1
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shaharia-lab/ferrox 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a481243299dd` · [字段定义](../../DATASET.md)*

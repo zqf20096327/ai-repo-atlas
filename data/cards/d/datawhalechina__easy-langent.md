@@ -1,6 +1,6 @@
 # datawhalechina/easy-langent
 
-⭐ 542 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/datawhalechina/easy-langent) · [官网](https://datawhalechina.github.io/easy-langent/) · 组织维护 · 中文 README
+⭐ 543 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/datawhalechina/easy-langent) · [官网](https://datawhalechina.github.io/easy-langent/) · 组织维护 · 中文 README
 
 **LangChain/LangGraph 智能体开发中文学习教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/easy-langent 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 529 --> 543
-    line [530, 532, 534, 536, 538, 539, 540, 539, 540, 542, 542]
+    title "datawhalechina/easy-langent 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 531 --> 544
+    line [532, 534, 536, 538, 539, 540, 539, 540, 542, 543]
 ```
 
-2026-11-21 530 → 2026-12-20 542（+12）
+2026-11-22 532 → 2026-12-21 543（+11）
 
 
 ---

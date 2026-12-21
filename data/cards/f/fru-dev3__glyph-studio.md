@@ -1,6 +1,6 @@
 # fru-dev3/glyph-studio
 
-⭐ 38 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 组织维护
+⭐ 38 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 组织维护
 
 **本地优先的个人 AI 代理桌面应用（macOS）**
 
@@ -46,12 +46,12 @@ Glyph 家族中的 macOS 原生代理应用：与本地代理对话，每条回�
 ```mermaid
 xychart-beta
     title "fru-dev3/glyph-studio 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-11-21 39 → 2026-12-20 38（-1）
+2026-11-22 39 → 2026-12-21 38（-1）
 
 
 ---

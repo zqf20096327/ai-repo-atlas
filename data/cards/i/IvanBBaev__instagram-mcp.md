@@ -41,6 +41,18 @@
 > L42: The server exposes an Instagram professional account through **34 MCP tools**
 > L89: Register the server with an MCP client (Claude Desktop, VS Code Chat, the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IvanBBaev/instagram-mcp 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1bbcf9ae35fc` · [字段定义](../../DATASET.md)*

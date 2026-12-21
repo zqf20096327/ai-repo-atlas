@@ -1,6 +1,6 @@
 # abysssnare/lsp-model
 
-⭐ 15 · Kotlin · 推送 2026-07-23 · [GitHub](https://github.com/abysssnare/lsp-model) · [官网](https://aceguru-mjh.github.io/LSPatch-Noroot-modle) · 个人维护 · 中文 README
+⭐ 16 · Kotlin · 推送 2026-07-23 · [GitHub](https://github.com/abysssnare/lsp-model) · [官网](https://aceguru-mjh.github.io/LSPatch-Noroot-modle) · 个人维护 · 中文 README
 
 **20 个 Android Xposed 模块合集仓库，附 AI 开发指南与体检脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abysssnare/lsp-model 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 12 --> 16
-    line [14, 13, 14, 15, 15]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 12 --> 17
+    line [14, 13, 14, 15, 16]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 16（+2）
 
 
 ---

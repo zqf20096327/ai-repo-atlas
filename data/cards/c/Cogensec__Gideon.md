@@ -1,6 +1,6 @@
 # Cogensec/Gideon
 
-⭐ 40 · TypeScript · 推送 2026-06-25 · [GitHub](https://github.com/Cogensec/Gideon) · [官网](http://gideon.cogensec.com) · 组织维护
+⭐ 41 · TypeScript · 推送 2026-06-25 · [GitHub](https://github.com/Cogensec/Gideon) · [官网](http://gideon.cogensec.com) · 组织维护
 
 **自主安全运营与红队 agent：威胁调查、漏洞分析与 IOC 评估**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cogensec/Gideon 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-21 38 → 2026-12-20 40（+2）
+2026-11-22 38 → 2026-12-21 41（+3）
 
 
 ---

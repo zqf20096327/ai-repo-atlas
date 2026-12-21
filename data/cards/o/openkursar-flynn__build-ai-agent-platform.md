@@ -1,6 +1,6 @@
 # openkursar-flynn/build-ai-agent-platform
 
-⭐ 95 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/openkursar-flynn/build-ai-agent-platform) · [官网](https://book.imwangfu.com/) · 个人维护 · 中文 README
+⭐ 96 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/openkursar-flynn/build-ai-agent-platform) · [官网](https://book.imwangfu.com/) · 个人维护 · 中文 README
 
 **拆解 30 万行 AI Agent 平台的技术书（中文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openkursar-flynn/build-ai-agent-platform 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-21 95 → 2026-12-20 95（+0）
+2026-11-22 95 → 2026-12-21 96（+1）
 
 
 ---

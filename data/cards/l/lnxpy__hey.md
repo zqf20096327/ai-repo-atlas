@@ -1,6 +1,6 @@
 # lnxpy/hey
 
-⭐ 235 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/lnxpy/hey) · [官网](https://pypi.org/project/hey-mindsdb/) · 个人维护
+⭐ 235 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lnxpy/hey) · [官网](https://pypi.org/project/hey-mindsdb/) · 个人维护
 
 **开发者用 CLI AI 助手：连 LLM 服务做结对问答**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lnxpy/hey 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 234 --> 237
     line [236, 235, 235]
 ```
 
-2026-11-21 236 → 2026-12-20 235（-1）
+2026-11-22 236 → 2026-12-21 235（-1）
 
 
 ---

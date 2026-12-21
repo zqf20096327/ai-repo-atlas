@@ -1,6 +1,6 @@
 # StreetLevelTechLab/stridebot-public
 
-⭐ 8 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/StreetLevelTechLab/stridebot-public) · [官网](https://www.streetleveltechlab.com) · 组织维护
+⭐ 11 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/StreetLevelTechLab/stridebot-public) · [官网](https://www.streetleveltechlab.com) · 组织维护
 
 **Telegram 内的加密货币、外汇与股票 AI 行情分析机器人**
 
@@ -41,6 +41,18 @@ StrideBot 是运行在 Telegram 里的金融信息机器人：以自然语言或
 > L1: # StrideBot — AI Crypto, Forex & Stock Intelligence Bot for Telegram
 > L3: **StrideBot** is an AI financial intelligence bot for Telegram. Ask a market question in plain English or send a sim
 > L9: StrideBot covers crypto, forex, stocks, macro and prediction markets in one chat. It is free to start, works in priv
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StreetLevelTechLab/stridebot-public 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 7 --> 12
+    line [8, 11]
+```
+
+2026-12-20 8 → 2026-12-21 11（+3）
 
 
 ---

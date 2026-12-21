@@ -1,6 +1,6 @@
 # vincentcounathe/quasar-qat
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/vincentcounathe/quasar-qat) · [官网](https://quasar-qat.github.io/) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/vincentcounathe/quasar-qat) · [官网](https://quasar-qat.github.io/) · 个人维护
 
 **面向 LLM 的量化感知训练（QAT）方法库，支持 INT2/3/4 与 NVFP4**
 
@@ -45,12 +45,12 @@ QUASAR 是一种用于大语言模型的量化感知训练方法：每个训练�
 ```mermaid
 xychart-beta
     title "vincentcounathe/quasar-qat 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 13 --> 23
-    line [14, 16, 17, 20, 22, 22]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-03", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 13 --> 24
+    line [14, 16, 17, 20, 22, 23]
 ```
 
-2026-11-21 14 → 2026-12-20 22（+8）
+2026-11-22 14 → 2026-12-21 23（+9）
 
 
 ---

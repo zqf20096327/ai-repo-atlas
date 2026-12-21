@@ -1,6 +1,6 @@
 # mimfort/rag_for_git
 
-⭐ 21 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mimfort/rag_for_git) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mimfort/rag_for_git) · 个人维护
 
 **基于仓库级 RAG 的 AI 代码审查工具：生成有出处的 PR 行内评论**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mimfort/rag_for_git 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 21（+1）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

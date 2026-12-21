@@ -1,6 +1,6 @@
 # JoaquinRuiz/mecha
 
-⭐ 6 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/JoaquinRuiz/mecha) · [官网](https://joaquinruiz.github.io/mecha/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地仪表盘+CLI：检查 AI API 密钥的有效期与余额**
 
@@ -11,7 +11,7 @@ Mecha 是本地运行的 web + CLI 工具，对用户的 AI 凭证做状态检�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

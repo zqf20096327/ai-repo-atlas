@@ -1,6 +1,6 @@
 # MateoCerquetella/agentum
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MateoCerquetella/agentum) · [官网](https://agentum.sh) · 个人维护
 
 **自托管邮件/日历/笔记与编码代理的统一管理应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MateoCerquetella/agentum 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-17"]
+    x-axis ["2026-12-09", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-17 10（+0）
+2026-12-09 10 → 2026-12-21 10（+0）
 
 
 ---

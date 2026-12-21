@@ -1,6 +1,6 @@
 # PsycherosAI/Psycheros
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
+⭐ 66 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PsycherosAI/Psycheros) · [官网](https://psycherosai.github.io/Psycheros/) · 个人维护
 
 **开源 AI 伴侣实体运行框架：持久身份与记忆跨接口共存**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PsycherosAI/Psycheros 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 46 --> 66
-    line [47, 48, 59, 60, 61, 63, 64, 65]
+    title "PsycherosAI/Psycheros 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 46 --> 67
+    line [47, 48, 59, 60, 61, 63, 64, 65, 66]
 ```
 
-2026-11-21 47 → 2026-12-20 65（+18）
+2026-11-22 47 → 2026-12-21 66（+19）
 
 
 ---

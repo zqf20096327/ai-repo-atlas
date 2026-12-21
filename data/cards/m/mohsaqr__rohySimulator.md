@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohsaqr/rohySimulator 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "mohsaqr/rohySimulator 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-12-19 13 → 2026-12-20 14（+1）
+2026-12-19 13 → 2026-12-21 14（+1）
 
 
 ---

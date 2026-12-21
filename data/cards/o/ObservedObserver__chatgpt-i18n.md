@@ -1,6 +1,6 @@
 # ObservedObserver/chatgpt-i18n
 
-⭐ 804 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/ObservedObserver/chatgpt-i18n) · [官网](https://www.i18n.ing/) · 个人维护
+⭐ 803 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/ObservedObserver/chatgpt-i18n) · [官网](https://www.i18n.ing/) · 个人维护
 
 **用 LLM 翻译本地化 locale 文件的 Web 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ObservedObserver/chatgpt-i18n 星数(近 6 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-20"]
+    title "ObservedObserver/chatgpt-i18n 星数(近 5 点)"
+    x-axis ["2026-11-21", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-21"]
     y-axis "stars" 802 --> 806
-    line [804, 803, 804, 805, 804, 804]
+    line [803, 804, 805, 804, 803]
 ```
 
-2026-11-20 804 → 2026-12-20 804（+0）
+2026-11-21 803 → 2026-12-21 803（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # valdorathedragon/mule-account-detector
 
-⭐ 3 · Python · 推送 2026-11-21 · [GitHub](https://github.com/valdorathedragon/mule-account-detector) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向银行合规调查员的洗钱骡子账户检测工作台**
 

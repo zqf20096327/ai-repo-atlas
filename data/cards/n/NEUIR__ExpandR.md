@@ -41,6 +41,18 @@ EMNLP 2025 Oral 论文 ExpandR 的官方代码库：用 LLM（Llama-3-8B-Instruc
 > L71: We introduce **ExpandR**, a joint optimization framework that enhances dense retrieval by aligning Large Language M
 > L73: ExpandR prompts LLMs to generate query expansions (pseudo-documents) and uses them to guide both contrastive dense 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NEUIR/ExpandR 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-20 39 → 2026-12-21 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3e687c355c56` · [字段定义](../../DATASET.md)*

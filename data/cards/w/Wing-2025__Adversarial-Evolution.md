@@ -1,6 +1,6 @@
 # Wing-2025/Adversarial-Evolution
 
-⭐ 69 · Python · MIT · 推送 2025-12-24 · [GitHub](https://github.com/Wing-2025/Adversarial-Evolution) · [官网](https://www.zhihu.com/column/c_1333887646586740736) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **演化理论系列丛书书稿仓库：生命演化与文明兴衰的统一解释**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

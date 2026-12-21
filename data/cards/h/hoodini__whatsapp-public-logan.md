@@ -1,6 +1,6 @@
 # hoodini/whatsapp-public-logan
 
-⭐ 90 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hoodini/whatsapp-public-logan) · [官网](https://yuv.ai) · 个人维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hoodini/whatsapp-public-logan) · [官网](https://yuv.ai) · 个人维护
 
 **管理 WhatsApp 社区的开源 AI 机器人：去垃圾消息、每日摘要、安息日锁群**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoodini/whatsapp-public-logan 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-12-16", "2026-12-21"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
 ```
 
-2026-12-16 90 → 2026-12-20 90（+0）
+2026-12-16 90 → 2026-12-21 91（+1）
 
 
 ---

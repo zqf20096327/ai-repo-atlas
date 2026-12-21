@@ -1,6 +1,6 @@
 # canglongfei/Novel2Drama-AMD
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/canglongfei/Novel2Drama-AMD) · [官网](https://novel2drama-amd-prompts.pages.dev) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/canglongfei/Novel2Drama-AMD) · [官网](https://novel2drama-amd-prompts.pages.dev) · 个人维护 · 中文 README
 
 **面向 AMD 用户的小说转短剧本地全自动流水线**
 
@@ -40,6 +40,18 @@
 > L5: > 基于 ComfyUI + MiniMax H3 的「小说 → 短剧」全自动流水线（AMD RDNA3 优化版）。
 > L16: 小说 txt → 本地大模型拆成分镜 `shots.json` → ComfyUI 逐镜头生成视频 → 拼接 + 字幕（可选 TTS 配音、烧字幕、超分）→ 成片。
 > L28: - **深度实测只有一款：AMD RX 7900 XT 20G（gfx1100）**。其他 7000 系（7900XTX/GRE、7800XT、7700XT、7600 等）为分档兼容，**未完全验证**，不承诺性能。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "canglongfei/Novel2Drama-AMD 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

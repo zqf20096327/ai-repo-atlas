@@ -1,6 +1,6 @@
 # lbliii/bengal
 
-⭐ 50 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/lbliii/bengal) · [官网](https://lbliii.github.io/bengal/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lbliii/bengal) · [官网](https://lbliii.github.io/bengal/) · 个人维护
 
 **Python 3.14+ 免费线程化的静态文档/站点生成器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lbliii/bengal 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-21 50 → 2026-12-20 50（+0）
+2026-11-22 50 → 2026-12-21 50（+0）
 
 
 ---

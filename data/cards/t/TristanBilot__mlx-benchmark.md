@@ -1,6 +1,6 @@
 # TristanBilot/mlx-benchmark
 
-⭐ 245 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/TristanBilot/mlx-benchmark) · 个人维护
+⭐ 246 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/TristanBilot/mlx-benchmark) · 个人维护
 
 **在 Apple Silicon 与 CUDA GPU 上跑 MLX 算子基准测试的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TristanBilot/mlx-benchmark 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 241 --> 246
-    line [242, 243, 244, 245, 245]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 241 --> 247
+    line [242, 243, 244, 245, 246]
 ```
 
-2026-11-21 242 → 2026-12-20 245（+3）
+2026-11-22 242 → 2026-12-21 246（+4）
 
 
 ---

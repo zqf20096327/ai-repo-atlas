@@ -1,6 +1,6 @@
 # satwiksps/steadlith
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/satwiksps/steadlith) · [官网](https://steadlith.vercel.app) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/satwiksps/steadlith) · [官网](https://steadlith.vercel.app) · 个人维护
 
 **为单机 RAG 索引提供增量更新与嵌入缓存复用的 Python 库/CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "satwiksps/steadlith 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

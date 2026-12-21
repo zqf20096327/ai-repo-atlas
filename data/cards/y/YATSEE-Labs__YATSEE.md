@@ -1,6 +1,6 @@
 # YATSEE-Labs/YATSEE
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-07-27 · [GitHub](https://github.com/YATSEE-Labs/YATSEE) · 组织维护
+⭐ 37 · Python · AGPL-3.0 · 推送 2026-07-27 · [GitHub](https://github.com/YATSEE-Labs/YATSEE) · 组织维护
 
 **本地优先的会议媒体转写与结构化情报流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YATSEE-Labs/YATSEE 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    title "YATSEE-Labs/YATSEE 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-21 35 → 2026-12-20 36（+1）
+2026-11-22 36 → 2026-12-21 37（+1）
 
 
 ---

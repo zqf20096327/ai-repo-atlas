@@ -1,6 +1,6 @@
 # wippyai/framework
 
-⭐ 70 · Lua · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wippyai/framework) · [官网](https://wippy.ai) · 组织维护
+⭐ 70 · Lua · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wippyai/framework) · [官网](https://wippy.ai) · 组织维护
 
 **为开发者在 Wippy 运行时上构建 AI agent 应用的 Lua 组件库**
 
@@ -45,12 +45,12 @@ Wippy 官方的 Lua 组件 monorepo，为 Wippy 运行时上的并发 AI agent �
 ```mermaid
 xychart-beta
     title "wippyai/framework 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-21"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-13 70 → 2026-12-20 70（+0）
+2026-12-13 70 → 2026-12-21 70（+0）
 
 
 ---

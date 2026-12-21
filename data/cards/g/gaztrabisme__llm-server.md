@@ -41,6 +41,18 @@
 > L9: Includes a smart proxy with sampling presets and cold start, a benchmarking framework (`llm-bench`), Docker builds f
 > L94: The server exposes an OpenAI-compatible API:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gaztrabisme/llm-server 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5ffbdc0c201b` · [字段定义](../../DATASET.md)*

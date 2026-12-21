@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "albumentations-team/albucore 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 120 --> 124
-    line [123, 122, 121, 121]
+    title "albumentations-team/albucore 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 120 --> 123
+    line [122, 121, 121]
 ```
 
-2026-11-21 123 → 2026-12-20 121（-2）
+2026-11-22 122 → 2026-12-21 121（-1）
 
 
 ---

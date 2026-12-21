@@ -1,6 +1,6 @@
 # Alphainfix/AlphainZ
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Alphainfix/AlphainZ) · [官网](https://alphain.app/z/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Alphainfix/AlphainZ) · [官网](https://alphain.app/z/) · 个人维护 · 中文 README
 
 **Zotero 内的文献研究助手，用你自己的模型与 API key**
 
@@ -47,12 +47,12 @@ Zotero 7 插件形态的研究助手：将库内 PDF 切分为段落并嵌入，
 ```mermaid
 xychart-beta
     title "Alphainfix/AlphainZ 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-21 11 → 2026-12-20 14（+3）
+2026-11-22 11 → 2026-12-21 15（+4）
 
 
 ---

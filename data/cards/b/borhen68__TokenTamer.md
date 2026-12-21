@@ -1,6 +1,6 @@
 # borhen68/TokenTamer
 
-⭐ 131 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/borhen68/TokenTamer) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/borhen68/TokenTamer) · 个人维护
 
 **给 AI 编码代理省 token 的代理：实时压缩代码上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "borhen68/TokenTamer 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 128 --> 132
-    line [129, 131, 131]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 128 --> 133
+    line [129, 131, 132]
 ```
 
-2026-11-21 129 → 2026-12-20 131（+2）
+2026-11-22 129 → 2026-12-21 132（+3）
 
 
 ---

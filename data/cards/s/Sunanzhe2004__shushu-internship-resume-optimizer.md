@@ -1,6 +1,6 @@
 # Sunanzhe2004/shushu-internship-resume-optimizer
 
-⭐ 140 · Python · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/Sunanzhe2004/shushu-internship-resume-optimizer) · 个人维护 · 中文 README
+⭐ 139 · Python · NOASSERTION · 推送 2026-07-14 · [GitHub](https://github.com/Sunanzhe2004/shushu-internship-resume-optimizer) · 个人维护 · 中文 README
 
 **把实习材料转成简历 bullet 与面试叙事的 AI 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sunanzhe2004/shushu-internship-resume-optimizer 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-21"]
     y-axis "stars" 133 --> 142
-    line [134, 135, 136, 137, 139, 140, 141, 140, 140]
+    line [134, 135, 136, 137, 139, 140, 141, 140, 139]
 ```
 
-2026-11-21 134 → 2026-12-20 140（+6）
+2026-11-22 134 → 2026-12-21 139（+5）
 
 
 ---

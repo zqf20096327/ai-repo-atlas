@@ -1,6 +1,6 @@
 # RedNodeAI/ComfyUI-RedNodeStudio
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/RedNodeAI/ComfyUI-RedNodeStudio) · [官网](https://civitai.red/user/RedNodeAI) · 个人维护
+⭐ 22 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/RedNodeAI/ComfyUI-RedNodeStudio) · [官网](https://civitai.red/user/RedNodeAI) · 个人维护
 
 **ComfyUI 单面板图像工作台：提示词到成图保存全流程**
 
@@ -47,12 +47,12 @@ ComfyUI 的自定义节点集合，将渲染、编辑、绘制、放大与保存
 ```mermaid
 xychart-beta
     title "RedNodeAI/ComfyUI-RedNodeStudio 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-21 18 → 2026-12-20 21（+3）
+2026-11-22 18 → 2026-12-21 22（+4）
 
 
 ---

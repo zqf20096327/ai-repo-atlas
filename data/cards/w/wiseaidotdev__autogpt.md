@@ -1,6 +1,6 @@
 # wiseaidotdev/autogpt
 
-⭐ 118 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wiseaidotdev/autogpt) · [官网](https://autogpt.wiseai.dev) · 个人维护
+⭐ 119 · Rust · MIT · 推送 2026-11-14 · [GitHub](https://github.com/wiseaidotdev/autogpt) · [官网](https://autogpt.wiseai.dev) · 个人维护
 
 **纯 Rust 的 AI agent 构建框架，含 9 个内置 agent 与编排模式**
 
@@ -45,12 +45,12 @@ AutoGPT 是一个用 Rust 编写的 AI agent 创建与管理框架，面向希�
 ```mermaid
 xychart-beta
     title "wiseaidotdev/autogpt 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-11-21 117 → 2026-12-20 118（+1）
+2026-11-22 117 → 2026-12-21 119（+2）
 
 
 ---

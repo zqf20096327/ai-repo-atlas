@@ -44,13 +44,13 @@ ComfyUI 自定义节点集合，通过 MuAPI 接入字节跳动 Seedance 2.5 视
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/seedance2.5-comfyui 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "Anil-matcha/seedance2.5-comfyui 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 16 --> 19
-    line [18, 17]
+    line [18, 17, 17]
 ```
 
-2026-11-21 18 → 2026-12-20 17（-1）
+2026-11-22 18 → 2026-12-21 17（-1）
 
 
 ---

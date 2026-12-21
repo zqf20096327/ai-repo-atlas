@@ -1,6 +1,6 @@
 # InferMatrixLab/vllm-omni-mlx
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/InferMatrixLab/vllm-omni-mlx) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/InferMatrixLab/vllm-omni-mlx) · 组织维护
 
 **Apple Silicon 上的全模态模型推理服务器，OpenAI/Anthropic 兼容 API**
 
@@ -46,12 +46,12 @@ vLLM-Omni 的 Apple Silicon 轻量版本：基于 MLX 引擎栈，以单进程�
 ```mermaid
 xychart-beta
     title "InferMatrixLab/vllm-omni-mlx 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 28, 29, 30]
 ```
 
-2026-11-21 26 → 2026-12-20 29（+3）
+2026-11-22 26 → 2026-12-21 30（+4）
 
 
 ---

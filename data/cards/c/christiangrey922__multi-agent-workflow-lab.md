@@ -1,6 +1,6 @@
 # christiangrey922/multi-agent-workflow-lab
 
-⭐ 85 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/christiangrey922/multi-agent-workflow-lab) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/christiangrey922/multi-agent-workflow-lab) · 个人维护
 
 **多智能体委派与工作流的开源测试与可观测框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "christiangrey922/multi-agent-workflow-lab 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 84 --> 88
-    line [85, 86, 87, 86, 85, 85]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 83 --> 88
+    line [85, 86, 87, 86, 85, 84]
 ```
 
-2026-11-21 85 → 2026-12-20 85（+0）
+2026-11-22 85 → 2026-12-21 84（-1）
 
 
 ---

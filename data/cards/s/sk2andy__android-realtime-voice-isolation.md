@@ -1,6 +1,6 @@
 # sk2andy/android-realtime-voice-isolation
 
-⭐ 32 · Kotlin · MIT · 推送 2026-10-08 · [GitHub](https://github.com/sk2andy/android-realtime-voice-isolation) · 个人维护 · 中文 README
+⭐ 35 · Kotlin · MIT · 推送 2026-10-08 · [GitHub](https://github.com/sk2andy/android-realtime-voice-isolation) · 个人维护 · 中文 README
 
 **安卓端设备上实时人声隔离应用：GTCRN+ONNX Runtime 处理媒体音频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sk2andy/android-realtime-voice-isolation 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 27 --> 33
-    line [29, 28, 29, 30, 31, 32, 32]
+    title "sk2andy/android-realtime-voice-isolation 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-09", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 27 --> 36
+    line [28, 29, 30, 31, 32, 35]
 ```
 
-2026-11-21 29 → 2026-12-20 32（+3）
+2026-11-22 28 → 2026-12-21 35（+7）
 
 
 ---

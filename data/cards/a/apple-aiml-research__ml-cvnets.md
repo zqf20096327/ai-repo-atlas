@@ -1,6 +1,6 @@
 # apple-aiml-research/ml-cvnets
 
-⭐ 1,995 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-cvnets) · [官网](https://apple-aiml-research.github.io/ml-cvnets/) · 组织维护
+⭐ 1,996 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/apple-aiml-research/ml-cvnets) · [官网](https://apple-aiml-research.github.io/ml-cvnets/) · 组织维护
 
 **训练计算机视觉网络的 PyTorch 工具库**
 
@@ -45,12 +45,12 @@ Apple 维护的计算机视觉训练工具库：面向研究人员和工程师�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-cvnets 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-21"]
     y-axis "stars" 1993 --> 1997
-    line [1995, 1996, 1995, 1994, 1995, 1995]
+    line [1995, 1996, 1995, 1994, 1995, 1996]
 ```
 
-2026-11-21 1,995 → 2026-12-20 1,995（+0）
+2026-11-22 1,995 → 2026-12-21 1,996（+1）
 
 
 ---

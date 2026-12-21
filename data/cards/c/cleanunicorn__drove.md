@@ -1,6 +1,6 @@
 # cleanunicorn/drove
 
-⭐ 10 · Python · 推送 2026-12-19 · [GitHub](https://github.com/cleanunicorn/drove) · 个人维护
+⭐ 10 · Python · 推送 2026-12-20 · [GitHub](https://github.com/cleanunicorn/drove) · 个人维护
 
 **本地 GGUF/MLX 模型管理器：统一 OpenAI 兼容端点与按需唤醒**
 
@@ -41,6 +41,18 @@
 > L6: drove puts one OpenAI-compatible endpoint in front of `llama.cpp`, Apple Silicon `MLX`, ONNX speech-to-text, and loc
 > L173: One OpenAI-compatible endpoint (`http://127.0.0.1:8080/v1`) in front of every local
 > L169: drove is four tools sharing one config and one model store.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cleanunicorn/drove 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
 
 
 ---

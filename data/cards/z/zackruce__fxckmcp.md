@@ -1,6 +1,6 @@
 # zackruce/fxckmcp
 
-⭐ 74 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
+⭐ 78 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
 
 **让网页版/桌面版 AI 通过 MCP 安全访问本地 PC 的服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zackruce/fxckmcp 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 37 --> 77
-    line [40, 62, 68, 74]
+    title "zackruce/fxckmcp 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 37 --> 81
+    line [40, 62, 68, 74, 78]
 ```
 
-2026-12-17 40 → 2026-12-20 74（+34）
+2026-12-17 40 → 2026-12-21 78（+38）
 
 
 ---

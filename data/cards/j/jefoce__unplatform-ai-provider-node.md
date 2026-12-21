@@ -1,6 +1,6 @@
 # jefoce/unplatform-ai-provider-node
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/jefoce/unplatform-ai-provider-node) · [官网](unplatform.app) · 个人维护
+⭐ 5 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/jefoce/unplatform-ai-provider-node) · [官网](unplatform.app) · 个人维护
 
 **将 ComfyUI 工作流接入 Unplatform AI 应用的节点包**
 
@@ -40,6 +40,18 @@
 > L4: > Turn any ComfyUI workflow into a model for Unplatform AI. Save it, add one URL in the app, generate.
 > L6: Unplatform AI connects through the UPAI node pack to a local ComfyUI endpoint, shown in the app
 > L107: 11 workflows. Some workflows hold several models. A required UPAI Mask needs app 0.6.0.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jefoce/unplatform-ai-provider-node 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-20 3 → 2026-12-21 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Engine-Room-Games/after-effects-mcp
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Engine-Room-Games/after-effects-mcp) · [官网](https://www.npmjs.com/package/@engine-room/after-effects-mcp) · 组织维护
+⭐ 65 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Engine-Room-Games/after-effects-mcp) · [官网](https://www.npmjs.com/package/@engine-room/after-effects-mcp) · 组织维护
 
 **通过 MCP 让 AI 助手操作 After Effects 生成动画**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Engine-Room-Games/after-effects-mcp 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 54 --> 65
-    line [55, 56, 57, 58, 60, 63, 64, 64]
+    title "Engine-Room-Games/after-effects-mcp 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 55 --> 66
+    line [56, 57, 58, 60, 63, 64, 65]
 ```
 
-2026-11-21 55 → 2026-12-20 64（+9）
+2026-11-22 56 → 2026-12-21 65（+9）
 
 
 ---

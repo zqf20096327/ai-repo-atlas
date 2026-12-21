@@ -1,6 +1,6 @@
 # sfrangulov/minirag-mcp
 
-⭐ 58 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sfrangulov/minirag-mcp) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sfrangulov/minirag-mcp) · 个人维护
 
 **本地运行的 RAG MCP 服务器：为文档目录提供混合检索**
 
@@ -47,12 +47,12 @@ Python 编写的 local-first RAG MCP 服务器，指向一个文档目录后，�
 ```mermaid
 xychart-beta
     title "sfrangulov/minirag-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-16", "2026-12-21"]
     y-axis "stars" 57 --> 61
     line [60, 59, 58, 58]
 ```
 
-2026-11-21 60 → 2026-12-20 58（-2）
+2026-11-22 60 → 2026-12-21 58（-2）
 
 
 ---

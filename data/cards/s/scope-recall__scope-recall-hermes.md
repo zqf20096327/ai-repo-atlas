@@ -1,6 +1,6 @@
 # scope-recall/scope-recall-hermes
 
-⭐ 542 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 个人维护 · 中文 README
+⭐ 543 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 个人维护 · 中文 README
 
 **为 AI 编码助手提供本地长期记忆库：可溯源、可修改、可删除**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scope-recall/scope-recall-hermes 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 541 --> 544
-    line [543, 542, 543, 542, 542]
+    line [543, 542, 543, 542, 543]
 ```
 
-2026-12-16 543 → 2026-12-20 542（-1）
+2026-12-16 543 → 2026-12-21 543（+0）
 
 
 ---

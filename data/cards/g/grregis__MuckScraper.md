@@ -1,6 +1,6 @@
 # grregis/MuckScraper
 
-⭐ 177 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
 
 **自托管新闻聚合器：多源聚合成故事并本地 LLM 摘要与偏见打分**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "grregis/MuckScraper 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-20"]
+    title "grregis/MuckScraper 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-21"]
     y-axis "stars" 167 --> 178
-    line [168, 169, 170, 171, 172, 175, 177]
+    line [168, 169, 170, 171, 172, 175, 177, 177]
 ```
 
-2026-11-21 168 → 2026-12-20 177（+9）
+2026-11-22 168 → 2026-12-21 177（+9）
 
 
 ---

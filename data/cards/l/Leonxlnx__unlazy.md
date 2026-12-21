@@ -1,10 +1,10 @@
 # Leonxlnx/unlazy
 
-⭐ 4,711 · JavaScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Leonxlnx/unlazy) · 个人维护
+⭐ 4,717 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Leonxlnx/unlazy) · 个人维护
 
-**给 AI agent 的反偷懒技能：验收台账先行、可运行门禁与复审**
+**给 AI agent 立完成纪律的技能：任务分层与可执行验收门**
 
-以 SKILL.md 为核心的 agent 技能包，通过“深度树”方法将任务分层展开并为叶子分配时间预算，约束 agent 先写验收台账、执行经审批的 shell 门禁检查、复审已完成项，只报告有证据支持的结果。附带 gate-check.mjs 检查器（Node 16+、零第三方运行时依赖）、SHA-256 证据摘要、审批目录安全边界、scoped 并行编排与可选的 Claude Code Stop hook。经 npx skills CLI 或手动克隆到 Claude Code / Codex CLI 技能目录安装，2.1.0 尚未打 tag，需固定 commit 安装。
+以 SKILL.md 形式分发给 AI agent 的「防偷懒」技能，核心是 Depth Tree 方法：把任务拆 N 层并让每个叶节点获得整任务的完整时间预算。配套 Node 脚本 gate-check.mjs 实现「验收账本」机制：CHECK/EXPECT 命令门、审批记录、--reverify 重验、定义指纹绑定，支持作用域化多上下文编排与并行调度；可选安装 Claude Code Stop hook，在门未满足时阻止会话结束。需要 Node 16+，无第三方运行时依赖。
 
 ## 筛选速览
 
@@ -16,42 +16,42 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 验收台账（GATES.md）+ 可运行门禁检查器 gate-check.mjs
-- 审批记录绑定 CHECK/EXPECT/CWD/shell/PATH 等完整上下文，修改需重新审批
-- scoped 流水线编排：叶子状态机、OWNS 路径声明与租约协调、--jobs 并行上限
-- 可选 Claude Code Stop hook：门禁未满足时返回 decision:block
+- Depth Tree 方法：叶节点继承整任务时间预算
+- 可执行验收门：exit 0 + EXPECT 匹配 + SHA-256 定义指纹证据
+- 作用域化编排：OWNS 路径租约协调、滚动分发、可选 --jobs 并行
+- 可选 Claude Code Stop hook 与审批存储边界
 
 ## 适用场景
 
-- 约束 agent 在大型重构/多步任务中不提前收工、逐项过验收门禁
-- 在 Claude Code 会话结束时强制拦截未通过验证的工作
-- 多分支并行任务中用声明式路径所有权协调多个 agent 叶子任务
+- 让 agent 执行大型重构并逐层验证迁移路径
+- 多上下文并行开发时协调叶子任务与文件所有权
+- 在 Claude Code 会话中阻止未完成验收的工作提前收尾
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L32: The core is SKILL.md. The checker and optional hook require Node 16 or newer and use no third-party runtime package
-> L134: ## Optional Claude Code Stop hook
+> L3: **Completion discipline for substantial AI-agent work, backed by runnable gates.**
+> L34: The core is SKILL.md. The checker and optional hook require Node 16 or newer and use no third-party runtime package
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Leonxlnx/unlazy 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4414 --> 4738
-    line [4441, 4447, 4452, 4458, 4488, 4494, 4499, 4503, 4517, 4533, 4543, 4556, 4565, 4570, 4584, 4586, 4601, 4605, 4612, 4615, 4616, 4625, 4656, 4688, 4699, 4711]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4420 --> 4744
+    line [4447, 4452, 4458, 4488, 4494, 4499, 4503, 4517, 4533, 4543, 4556, 4565, 4570, 4584, 4586, 4601, 4605, 4612, 4615, 4616, 4625, 4656, 4688, 4699, 4711, 4717]
 ```
 
-2026-11-21 4,441 → 2026-12-20 4,711（+270）
+2026-11-22 4,447 → 2026-12-21 4,717（+270）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `a26b3cd46e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d81afb13bc7c` · [字段定义](../../DATASET.md)*

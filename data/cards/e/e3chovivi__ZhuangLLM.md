@@ -1,6 +1,6 @@
 # e3chovivi/ZhuangLLM
 
-⭐ 36 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/e3chovivi/ZhuangLLM) · 个人维护 · 中文 README
+⭐ 45 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/e3chovivi/ZhuangLLM) · 个人维护 · 中文 README
 
 **以人工反馈驱动的 agentic 数据工程构建壮语-中文翻译模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "e3chovivi/ZhuangLLM 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 6 --> 38
-    line [8, 15, 22, 31, 36]
+    title "e3chovivi/ZhuangLLM 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 5 --> 48
+    line [8, 15, 22, 31, 36, 45]
 ```
 
-2026-12-16 8 → 2026-12-20 36（+28）
+2026-12-16 8 → 2026-12-21 45（+37）
 
 
 ---

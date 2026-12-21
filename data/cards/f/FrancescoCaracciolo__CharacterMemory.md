@@ -1,6 +1,6 @@
 # FrancescoCaracciolo/CharacterMemory
 
-⭐ 28 · Python · GPL-3.0 · 推送 2026-10-26 · [GitHub](https://github.com/FrancescoCaracciolo/CharacterMemory) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FrancescoCaracciolo/CharacterMemory) · 个人维护
 
 **为 LLM 角色提供类人记忆（记住/遗忘/情感）的库与服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FrancescoCaracciolo/CharacterMemory 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-21 28 → 2026-12-20 28（+0）
+2026-11-22 28 → 2026-12-21 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kellyvv/OpenHer
 
-⭐ 284 · Python · NOASSERTION · 推送 2026-06-27 · [GitHub](https://github.com/kellyvv/OpenHer) · [官网](https://github.com/kellyvv/OpenHer) · 个人维护 · 中文 README
+⭐ 285 · Python · NOASSERTION · 推送 2026-06-27 · [GitHub](https://github.com/kellyvv/OpenHer) · [官网](https://github.com/kellyvv/OpenHer) · 个人维护 · 中文 README
 
 **开源人格引擎：AI 陪伴角色的性格由神经网络涌现而非提示词**
 
@@ -45,13 +45,13 @@ OpenHer 是一个用 Python 编写的人格引擎，灵感来自电影《Her》�
 
 ```mermaid
 xychart-beta
-    title "kellyvv/OpenHer 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
+    title "kellyvv/OpenHer 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 283 --> 294
-    line [288, 289, 291, 292, 293, 285, 284]
+    line [288, 289, 291, 292, 293, 285, 284, 285]
 ```
 
-2026-11-21 288 → 2026-12-20 284（-4）
+2026-11-22 288 → 2026-12-21 285（-3）
 
 
 ---

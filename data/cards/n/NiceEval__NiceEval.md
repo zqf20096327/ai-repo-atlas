@@ -1,6 +1,6 @@
 # NiceEval/NiceEval
 
-⭐ 166 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 个人维护 · 中文 README
+⭐ 166 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 个人维护 · 中文 README
 
 **给 agent 开发者写单元测试式评测并用其对比实验**
 
@@ -45,13 +45,13 @@ TypeScript 编写的 agent 评测框架：用 defineEval/defineJudge 以单元�
 
 ```mermaid
 xychart-beta
-    title "NiceEval/NiceEval 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-05", "2026-12-20"]
-    y-axis "stars" 164 --> 168
-    line [165, 166, 167, 166, 166]
+    title "NiceEval/NiceEval 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-21"]
+    y-axis "stars" 165 --> 168
+    line [166, 167, 166, 166]
 ```
 
-2026-11-21 165 → 2026-12-20 166（+1）
+2026-11-22 166 → 2026-12-21 166（+0）
 
 
 ---

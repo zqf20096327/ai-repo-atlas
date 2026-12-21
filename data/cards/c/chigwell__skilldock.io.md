@@ -46,12 +46,12 @@ skilldock 是 SkillDock.io API 的 OpenAPI 驱动 Python 客户端与命令行�
 ```mermaid
 xychart-beta
     title "chigwell/skilldock.io 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-21 87 → 2026-12-20 87（+0）
+2026-11-22 87 → 2026-12-21 87（+0）
 
 
 ---

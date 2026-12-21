@@ -1,6 +1,6 @@
 # intel/intel-ai-builder
 
-⭐ 264 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/intel/intel-ai-builder) · 组织维护
+⭐ 263 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/intel/intel-ai-builder) · 组织维护
 
 **Intel 的 Gen-AI 参考设计平台，含本地优先 Agent 方案 SuperClaw**
 
@@ -46,12 +46,12 @@ Intel 官方的 Gen-AI 参考设计平台，面向定制行业 AI 助手与 Agen
 ```mermaid
 xychart-beta
     title "intel/intel-ai-builder 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-21"]
     y-axis "stars" 259 --> 265
-    line [261, 260, 261, 262, 263, 264, 264]
+    line [261, 260, 261, 262, 263, 264, 263]
 ```
 
-2026-11-21 261 → 2026-12-20 264（+3）
+2026-11-22 261 → 2026-12-21 263（+2）
 
 
 ---

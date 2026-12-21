@@ -1,6 +1,6 @@
 # yinguobing/paidazi
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/yinguobing/paidazi) · [官网](https://yinguobing.cn/tools/paidazi/) · 个人维护 · 中文 README
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yinguobing/paidazi) · [官网](https://yinguobing.cn/tools/paidazi/) · 个人维护 · 中文 README
 
 **三维单机麻将桌：三个 AI 搭子陪你打忻州扣点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yinguobing/paidazi 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 4（+1）
 
 
 ---

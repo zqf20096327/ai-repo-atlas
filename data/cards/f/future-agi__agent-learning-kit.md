@@ -1,6 +1,6 @@
 # future-agi/agent-learning-kit
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
+⭐ 134 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/future-agi/agent-learning-kit) · [官网](https://futureagi.com) · 组织维护
 
 **AI Agent 测试、仿真、红队与优化的本地 SDK/CLI 工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "future-agi/agent-learning-kit 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 127 --> 135
     line [129, 128, 129, 130, 131, 133, 134, 134]
 ```
 
-2026-11-21 129 → 2026-12-20 134（+5）
+2026-11-22 129 → 2026-12-21 134（+5）
 
 
 ---

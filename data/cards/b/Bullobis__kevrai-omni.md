@@ -1,6 +1,6 @@
 # Bullobis/kevrai-omni
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Bullobis/kevrai-omni) · 个人维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Bullobis/kevrai-omni) · 个人维护 · 中文 README
 
 **面向本地用户的桌面 AI 工作站，集成模型市场与多模态生成**
 
@@ -45,12 +45,12 @@ Electron + 原生 JS 前端搭配本地 FastAPI Python sidecar 的桌面应用�
 ```mermaid
 xychart-beta
     title "Bullobis/kevrai-omni 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 16 --> 20
     line [18, 17, 18, 19, 19]
 ```
 
-2026-11-21 18 → 2026-12-20 19（+1）
+2026-11-22 18 → 2026-12-21 19（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L88: 1. **It reads.** Claude Code's history and settings under `~/.claude/`, on your computer. It never changes them.
 > L89: 2. **A program counts.** Tokens, share of usage, share of your plan's limit, conversations, risky settings. **No nu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "devalexsantos/claudin 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3dcb77d164b6` · [字段定义](../../DATASET.md)*

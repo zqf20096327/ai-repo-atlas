@@ -1,6 +1,6 @@
 # venslabs/vens
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
 
 **按自申报环境上下文为 Trivy/Grype 漏洞重评级并生成 VEX 的 CLI**
 
@@ -45,12 +45,12 @@ vens 读取 Trivy 或 Grype 扫描报告与用户的 config.yaml，基于 OWASP 
 ```mermaid
 xychart-beta
     title "venslabs/vens 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-21"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-21 24 → 2026-12-20 27（+3）
+2026-11-22 24 → 2026-12-21 27（+3）
 
 
 ---

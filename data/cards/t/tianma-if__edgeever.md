@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,476 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,524 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**自托管的 AI 笔记与知识库应用，可零成本部署**
+**开源 AI 笔记与个人知识库，可部署在 Cloudflare 或 Docker**
 
-开源的三栏式（树视图·笔记列表·编辑器）笔记与知识库工作区，提供多端即时云同步、富文本/Markdown 双模编辑、思维导图、Mermaid 图表、多维表格、白板等块类型，并内置 AI Agent 能力（对话生成图表/信息图、MCP 供跨设备 Agent 读写笔记）。可部署在 Cloudflare 免费额度内（无服务器）或通过 Docker 自托管于 VPS/NAS；提供 macOS/Windows/Linux/Android/iOS 客户端与 Chrome/Edge/Firefox 网页剪藏扩展。
+EdgeEver 是开源笔记与个人知识库工作区，保留树形视图·笔记列表·编辑器的三栏布局，支持富文本/Markdown 双模式编辑、多维表格、Excalidraw 白板、思维导图与 Mermaid 图表。AI 部分通过 MCP/ACP 提供远程接入，支持对话式生成思维导图、架构图、信息图与海报，并可由跨设备 agent 直接读写笔记。可在 Cloudflare 免费额度内无服务器运行，也支持 Docker/VPS/NAS 自托管；提供 macOS/Windows/Linux/Android/iOS 客户端、浏览器剪藏扩展，以及从 Evernote、Obsidian、Notion、SiYuan、flomo、Joplin 等的一键迁移。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Cloudflare 免费额度内 Serverless 部署，或 Docker 自托管
-- AI 对话生成思维导图、Mermaid 图表与信息图海报
-- 20+ 平台的结构化网页剪藏解析器
-- 一键迁移 Evernote/Obsidian/Notion/Joplin 等来源数据
+- 原生 AI Agent 集成（MCP/ACP），支持跨设备 agent 读写笔记
+- 对话式生成思维导图、Mermaid 图表、信息图与海报
+- Cloudflare 免费额度无服务器部署，或 Docker 自托管
+- 20+ 平台结构化剪藏与第三方笔记一键迁移
 
 ## 适用场景
 
-- 把 Evernote/Obsidian/Joplin 笔记迁移到可自托管的云同步笔记应用
-- 让 AI Agent 通过 MCP 直接读写我的笔记库
-- 写笔记时用对话生成流程图、架构图和信息图
-- 把笔记本一键发布为静态知识库网站
+- 自托管一个带全平台同步的个人知识库
+- 用 AI 对话生成思维导图和架构图
+- 把 Evernote/Obsidian/Notion 的笔记迁移到开源方案
+- 剪藏微信、知乎、B 站等平台内容存入笔记
 
 ## 场景标签
 
-`知识库管理` `AI 助手` · 领域:对话与助手
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, whiteboar
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L84: |**Multi-Modal Rich Notes & Visuals**|• **AI Multi-Dimensional Tables, Formulas, Automations & Public Forms**: Prom
+> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
+> L85: |**Multi-Modal Rich Notes & Visuals**|• **AI Multi-Dimensional Tables, Formulas, Automations & Public Forms**: Prom
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tianma-if/edgeever 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3357 --> 4577
-    line [3458, 3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3846, 3872, 3918, 3989, 4030, 4069, 4133, 4204, 4235, 4258, 4272, 4292, 4332, 4364, 4417, 4438, 4476]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3371 --> 4628
+    line [3475, 3495, 3524, 3559, 3605, 3666, 3732, 3801, 3846, 3872, 3918, 3989, 4030, 4069, 4133, 4204, 4235, 4258, 4272, 4292, 4332, 4364, 4417, 4438, 4476, 4524]
 ```
 
-2026-11-21 3,458 → 2026-12-20 4,476（+1,018）
+2026-11-22 3,475 → 2026-12-21 4,524（+1,049）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ce749f46a0a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3241e9391f50` · [字段定义](../../DATASET.md)*

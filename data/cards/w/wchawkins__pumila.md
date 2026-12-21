@@ -1,6 +1,6 @@
 # wchawkins/pumila
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wchawkins/pumila) · [官网](https://pumila.dev) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wchawkins/pumila) · [官网](https://pumila.dev) · 个人维护
 
 **面向 Apple Silicon 本地小模型的本地代码 Agent**
 
@@ -41,6 +41,18 @@
 > L3: **An on-prem code agent built for small local models on Apple Silicon Macs: the Mac mini and the smaller Mac Studio.
 > L5: pumila runs entirely on your own hardware through Ollama. No cloud API, no telemetry.
 > L16: > **Status: pre-alpha.** The agent works in the terminal, in editors (Zed, JetBrains IDEs, VS Code) and in a web UI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wchawkins/pumila 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-20 5 → 2026-12-21 5（+0）
 
 
 ---

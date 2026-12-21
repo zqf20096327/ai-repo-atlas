@@ -1,6 +1,6 @@
 # Gan-Xing/CodexBridge
 
-⭐ 476 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
+⭐ 477 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
 
 **把微信接入 Codex 引擎的桥接网关：在聊天里运行编码任务**
 
@@ -45,13 +45,13 @@ CodexBridge 以 Codex app-server 为共享执行引擎，将微信作为适配�
 
 ```mermaid
 xychart-beta
-    title "Gan-Xing/CodexBridge 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-20"]
+    title "Gan-Xing/CodexBridge 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-20", "2026-12-21"]
     y-axis "stars" 470 --> 478
-    line [471, 472, 474, 475, 476, 477, 476]
+    line [471, 472, 474, 475, 476, 477, 476, 477]
 ```
 
-2026-11-21 471 → 2026-12-20 476（+5）
+2026-11-22 471 → 2026-12-21 477（+6）
 
 
 ---

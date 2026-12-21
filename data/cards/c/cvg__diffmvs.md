@@ -1,6 +1,6 @@
 # cvg/diffmvs
 
-⭐ 181 · Python · Apache-2.0 · 推送 2025-12-24 · [GitHub](https://github.com/cvg/diffmvs) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于扩散模型的多视图立体重建方法（DiffMVS/CasDiffMVS）**
 
@@ -11,7 +11,7 @@ T-PAMI 2025 论文官方实现：提出 DiffMVS 与 CasDiffMVS 两种多视图�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

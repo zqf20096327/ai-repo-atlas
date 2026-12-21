@@ -1,6 +1,6 @@
 # fbrzlarosa/stackbyte-website
 
-⭐ 11 · TypeScript · 推送 2026-11-20 · [GitHub](https://github.com/fbrzlarosa/stackbyte-website) · [官网](https://stackbyte.dev) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fbrzlarosa/stackbyte-website) · [官网](https://stackbyte.dev) · 个人维护
 
 **个人作品集网站：Next.js+GSAP，全流程 AI 辅助开发**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fbrzlarosa/stackbyte-website 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-21 11 → 2026-12-20 11（+0）
+2026-11-22 11 → 2026-12-21 11（+0）
 
 
 ---

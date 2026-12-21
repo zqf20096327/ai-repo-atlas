@@ -1,6 +1,6 @@
 # alexshtf/spectral_neuron_paper
 
-⭐ 23 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/alexshtf/spectral_neuron_paper) · [官网](https://arxiv.org/abs/2608.08003) · 个人维护
+⭐ 23 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/alexshtf/spectral_neuron_paper) · [官网](https://arxiv.org/abs/2608.08003) · 个人维护
 
 **谱神经元论文的实验代码：可解释标量模型的训练与扩展性研究**
 
@@ -45,12 +45,12 @@ arXiv 论文 Spectral Neuron 的配套实验仓库：实现 x↦λₖ(A₀+x₁A
 ```mermaid
 xychart-beta
     title "alexshtf/spectral_neuron_paper 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 23（+0）
 
 
 ---

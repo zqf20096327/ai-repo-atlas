@@ -1,6 +1,6 @@
 # alphadl/AgentHER
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/alphadl/AgentHER) · 个人维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-03-25 · [GitHub](https://github.com/alphadl/AgentHER) · 个人维护
 
 **将失败的 LLM Agent 轨迹重标注为可用训练数据的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alphadl/AgentHER 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-21 95 → 2026-12-20 95（+0）
+2026-11-22 95 → 2026-12-21 96（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ariannamethod/microkarpathy
 
-⭐ 14 · HTML · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/ariannamethod/microkarpathy) · [官网](https://x.com/@olegataeff) · 个人维护
+⭐ 14 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ariannamethod/microkarpathy) · [官网](https://x.com/@olegataeff) · 个人维护
 
 **无依赖的提示词"解剖"文本生成引擎：变形词树拼装新文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ariannamethod/microkarpathy 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

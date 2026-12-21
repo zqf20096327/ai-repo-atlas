@@ -1,6 +1,6 @@
 # HarrisonKramer/LensAI
 
-⭐ 93 · Jupyter Notebook · MIT · 推送 2026-05-13 · [GitHub](https://github.com/HarrisonKramer/LensAI) · 个人维护
+⭐ 94 · Jupyter Notebook · MIT · 推送 2026-05-13 · [GitHub](https://github.com/HarrisonKramer/LensAI) · 个人维护
 
 **光学设计领域的机器学习/深度学习研究笔记本集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HarrisonKramer/LensAI 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 91 --> 94
-    line [92, 93, 93]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 91 --> 95
+    line [92, 93, 94]
 ```
 
-2026-11-21 92 → 2026-12-20 93（+1）
+2026-11-22 92 → 2026-12-21 94（+2）
 
 
 ---

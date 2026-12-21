@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 46
     line [5, 8, 37, 43, 43]
 ```
 
-2026-12-16 5 → 2026-12-20 43（+38）
+2026-12-16 5 → 2026-12-21 43（+38）
 
 
 ---

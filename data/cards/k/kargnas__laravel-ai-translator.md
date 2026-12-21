@@ -1,6 +1,6 @@
 # kargnas/laravel-ai-translator
 
-⭐ 250 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kargnas/laravel-ai-translator) · [官网](https://kargn.as/projects/laravel-ai-translator) · 个人维护
+⭐ 250 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kargnas/laravel-ai-translator) · [官网](https://kargn.as/projects/laravel-ai-translator) · 个人维护
 
 **用 AI 将 Laravel 语言文件自动翻译成多语言的包**
 
@@ -45,12 +45,12 @@ Laravel 的 Composer 包，通过 artisan 命令读取 lang 目录下源语言�
 ```mermaid
 xychart-beta
     title "kargnas/laravel-ai-translator 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 249 --> 251
     line [250, 250]
 ```
 
-2026-11-21 250 → 2026-12-20 250（+0）
+2026-11-22 250 → 2026-12-21 250（+0）
 
 
 ---

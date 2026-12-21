@@ -1,6 +1,6 @@
 # KyuRish/mcp-dashboards
 
-⭐ 54 · TypeScript · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
 
 **在 AI 对话中直接渲染交互式图表与仪表盘的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KyuRish/mcp-dashboards 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-21 54 → 2026-12-20 54（+0）
+2026-11-22 54 → 2026-12-21 54（+0）
 
 
 ---

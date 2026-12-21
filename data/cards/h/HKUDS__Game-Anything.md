@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 8,509 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 8,663 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**用 AI 把想学的知识生成可玩的浏览器游戏**
+**把想学的内容生成可交互浏览器游戏的教育平台**
 
-Game-Anything 是一个 agent 原生的学习游戏生成平台：用户提出学习主题，由编码助手（agent）以 Native 或 Guided 两种模式设计并构建交互式浏览器游戏，内置 `ga` CLI 提供素材库（art studio/art assemble）、验证（ga verify 模拟真实键鼠/触屏试玩）、单文件导出、竞技场评测（ga arena）等环节；自带 22 个学科游戏目录 GameHub，并支持 PettingZoo/VecEnv 接口供强化学习策略在同一批游戏上训练与评测。安装需 Node.js 20.10+ 与 Python 3.10+。
+Game-Anything 是一个由 agent 驱动的游戏化学习平台：通过 npx 一行命令初始化项目，由编码助手以 Native/Guided 两种模式把任意学习主题生成可玩的浏览器游戏，覆盖数学、物理、化学、法律等 22 个学科领域。配套 GameHub 游戏目录、素材库（ga art 系列）、ga verify 玩法校验、ga export 单文件导出，以及基于 PettingZoo/VecEnv 的强化学习环境与 ga arena 评测。要求 Node.js 20.10+ 与 Python 3.10+，安装器自动配置 Chromium、Python 环境与 FFmpeg。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Game-Anything 是一个 agent 原生的学习游戏生成平台：用户提出�
 
 ## 能力要点
 
-- 通过 npx 一条命令初始化项目，自动配置 Chromium、隔离 Python 环境与 FFmpeg
-- Native/Guided 两种游戏生成模式，生成过程共享本地试玩链接
-- `ga verify` 以真实按键与触屏试玩、监听声音来检查游戏可玩性
-- 提供 PettingZoo 并行环境与 VecEnv 适配器，RL 策略可在生成的游戏上训练评测
+- 一行命令初始化，agent 以 Native/Guided 两种模式生成游戏
+- 22 个浏览器游戏覆盖 10 个学科门类
+- ga verify 以真实游玩（键盘/触屏/声音）校验游戏，ga export 导出单文件离线运行
+- 提供 PettingZoo 并行环境与 ga arena 策略评测接口
 
 ## 适用场景
 
-- 把算法、乐理、法学等概念做成课堂可玩的交互游戏
-- 教师将游戏导出为单文件离线分发给学生
-- 在生成的游戏环境中训练与对比强化学习策略
-- 为 GameHub 目录贡献与自定义学科游戏
+- 把算法、乐理、法律等概念做成可交互游戏来学习
+- 让编码助手从一段描述生成可玩的浏览器小游戏
+- 用同一批游戏环境训练和评测强化学习策略
+- 教师将游戏导出为单文件分发给学生离线游玩
 
 ## 场景标签
 
-`模型评测` `强化学习` · 领域:评测与运维
+`强化学习` `模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L88:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new f
-> L103:  Agents train on the same games: held-out tasks now differ from the training ones, so a policy that only memorizes
+> L70: - **2026-12-19** 🕹️ **Ask your assistant to build a game and try it in a browser.** Direct requests now start in Na
+> L109:  Agents train on the same games: held-out tasks now differ from the training ones, so a policy that only memorizes
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HKUDS/Game-Anything 星数(近 12 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 9306
-    line [539, 2593, 5008, 5950, 6288, 6611, 7117, 7600, 7891, 8202, 8362, 8509]
+    title "HKUDS/Game-Anything 星数(近 13 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 9475
+    line [539, 2593, 5008, 5950, 6288, 6611, 7117, 7600, 7891, 8202, 8362, 8509, 8663]
 ```
 
-2026-12-07 539 → 2026-12-20 8,509（+7,970）
+2026-12-07 539 → 2026-12-21 8,663（+8,124）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `d1fbf8d09d60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `c1c2308813a7` · [字段定义](../../DATASET.md)*

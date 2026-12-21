@@ -1,6 +1,6 @@
 # pyxelr/recommendations-for-engineers
 
-⭐ 165 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
+⭐ 165 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
 
 **面向工程师的个人学习资源聚合清单：覆盖数据科学到安全**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pyxelr/recommendations-for-engineers 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-10", "2026-12-21"]
     y-axis "stars" 162 --> 166
     line [163, 164, 165, 165]
 ```
 
-2026-11-21 163 → 2026-12-20 165（+2）
+2026-11-22 163 → 2026-12-21 165（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # heyvaldemar/ollama-traefik-letsencrypt-docker-compose
 
-⭐ 26 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
 
 **一键部署 Ollama+Open WebUI+Traefik 的 Docker Compose 模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "heyvaldemar/ollama-traefik-letsencrypt-docker-compose 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 24 --> 27
+    line [26, 25]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 25（-1）
 
 
 ---

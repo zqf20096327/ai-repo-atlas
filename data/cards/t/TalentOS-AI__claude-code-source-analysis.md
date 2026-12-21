@@ -1,6 +1,6 @@
 # TalentOS-AI/claude-code-source-analysis
 
-⭐ 17 · 推送 2026-10-16 · [GitHub](https://github.com/TalentOS-AI/claude-code-source-analysis) · [官网](https://talentos-ai.github.io/claude-code-source-analysis/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **分析 Claude Code 泄露源码的中文技术手册（14 章）**
 

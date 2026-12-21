@@ -1,6 +1,6 @@
 # disi3r/MentorIA_GovDesk
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/disi3r/MentorIA_GovDesk) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/disi3r/MentorIA_GovDesk) · 组织维护
 
 **市政服务 AI 助手：引用法规条文解答并代办申请**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "disi3r/MentorIA_GovDesk 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-18 18 → 2026-12-20 18（+0）
+2026-12-18 18 → 2026-12-21 19（+1）
 
 
 ---

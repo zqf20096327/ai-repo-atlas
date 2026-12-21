@@ -1,6 +1,6 @@
 # cltk/cltk
 
-⭐ 931 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/cltk/cltk) · [官网](http://cltk.org) · 组织维护
+⭐ 932 · Python · MIT · 推送 2026-08-01 · [GitHub](https://github.com/cltk/cltk) · [官网](http://cltk.org) · 组织维护
 
 **面向古典语言的 Python NLP 库（拉丁语、古希腊语等）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cltk/cltk 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 928 --> 932
-    line [929, 930, 931, 931]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 928 --> 933
+    line [929, 930, 931, 932]
 ```
 
-2026-11-21 929 → 2026-12-20 931（+2）
+2026-11-22 929 → 2026-12-21 932（+3）
 
 
 ---

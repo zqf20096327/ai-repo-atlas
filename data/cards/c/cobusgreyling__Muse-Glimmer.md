@@ -1,6 +1,6 @@
 # cobusgreyling/Muse-Glimmer
 
-⭐ 27 · JavaScript · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/cobusgreyling/Muse-Glimmer) · [官网](https://huggingface.co/meta-models/Muse-Glimmer-30B) · 个人维护
+⭐ 29 · JavaScript · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/cobusgreyling/Muse-Glimmer) · [官网](https://huggingface.co/meta-models/Muse-Glimmer-30B) · 个人维护
 
 **Muse Glimmer 30B 本地 agent 模型的离线交互实验室与指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cobusgreyling/Muse-Glimmer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 25 --> 30
+    line [27, 26, 27, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 27（+0）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

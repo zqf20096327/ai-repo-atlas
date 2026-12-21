@@ -1,6 +1,6 @@
 # Rudra-ravi/wikipedia-mcp
 
-⭐ 316 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Rudra-ravi/wikipedia-mcp) · [官网](https://pypi.org/project/wikipedia-mcp/) · 个人维护
+⭐ 317 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Rudra-ravi/wikipedia-mcp) · [官网](https://pypi.org/project/wikipedia-mcp/) · 个人维护
 
 **MCP 服务器：让 LLM 检索维基百科内容作上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rudra-ravi/wikipedia-mcp 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 309 --> 317
-    line [310, 311, 313, 314, 316, 316]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 309 --> 318
+    line [310, 311, 313, 314, 316, 317]
 ```
 
-2026-11-21 310 → 2026-12-20 316（+6）
+2026-11-22 310 → 2026-12-21 317（+7）
 
 
 ---

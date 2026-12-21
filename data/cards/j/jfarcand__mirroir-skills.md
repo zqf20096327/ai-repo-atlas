@@ -1,6 +1,6 @@
 # jfarcand/mirroir-skills
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jfarcand/mirroir-skills) · [官网](https://mirroir.dev) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jfarcand/mirroir-skills) · [官网](https://mirroir.dev) · 个人维护
 
 **为 mirroir-mcp 提供真机 iOS 自动化技能与模式的社区市场**
 
@@ -46,12 +46,12 @@ mirroir-mcp 的社区技能与模式集合：Skills 以 SKILL.md 描述多步 iO
 ```mermaid
 xychart-beta
     title "jfarcand/mirroir-skills 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-19", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-19 10 → 2026-12-20 10（+0）
+2026-12-19 10 → 2026-12-21 10（+0）
 
 
 ---

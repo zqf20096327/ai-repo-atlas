@@ -1,6 +1,6 @@
 # Kuberwastaken/meow
 
-⭐ 167 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kuberwastaken/meow) · 个人维护
+⭐ 168 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Kuberwastaken/meow) · 个人维护
 
 **面向 AI 工作流的图像文件格式：PNG 内嵌 AI 元数据**
 
@@ -47,12 +47,12 @@ MEOW 是一个 Python 实现的图像文件格式，将 AI 元数据（预处理
 ```mermaid
 xychart-beta
     title "Kuberwastaken/meow 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 166 --> 168
-    line [167, 167]
+    x-axis ["2026-12-16", "2026-12-21"]
+    y-axis "stars" 166 --> 169
+    line [167, 168]
 ```
 
-2026-12-16 167 → 2026-12-20 167（+0）
+2026-12-16 167 → 2026-12-21 168（+1）
 
 
 ---

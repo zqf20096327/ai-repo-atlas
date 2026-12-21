@@ -1,6 +1,6 @@
 # Likhithasamala/automated-job-application-agent
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Likhithasamala/automated-job-application-agent) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/Likhithasamala/automated-job-application-agent) · 个人维护
 
 **求职者自动化投递：每日抓取职位并生成定制申请邮件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Likhithasamala/automated-job-application-agent 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-17 5 → 2026-12-20 6（+1）
+2026-12-17 5 → 2026-12-21 7（+2）
 
 
 ---

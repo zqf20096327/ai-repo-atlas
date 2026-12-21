@@ -1,10 +1,10 @@
 # CopilotKit/aimock
 
-⭐ 1,060 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
+⭐ 1,063 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
 
-**AI 应用测试的本地 mock 服务器：模拟 LLM API、MCP、A2A 等协议**
+**给 AI 应用测试用的本地 mock 服务器：一个包模拟全部依赖服务**
 
-npm 包形式的 AI 应用测试基础设施：将 SDK 指向一个本地端口即可获得确定性的模拟响应，覆盖 LLM 对话/Responses/Realtime、图像生成、TTS、转录、视频生成、嵌入、MCP 工具、A2A agent、AG-UI 事件流、向量数据库、搜索、rerank 与审核端点，无需 API key 与网络。提供 Record & Replay（录制真实 API 为 fixtures 后离线重放）、混沌测试（错误/断流/限速）、请求日志、OpenAPI 路由目录与流式时序控制。MIT 许可，零依赖。
+面向 AI 应用开发者与测试工程师的 Node.js mock 基础设施：将 SDK 指向一个本地端口即可确定性应答 LLM API（OpenAI/Claude/Gemini 等 11 家 22 个 API 面）、MCP 工具、A2A/AG-UI 协议、向量数据库、搜索与 rerank。支持从真实 API 录制并回放 fixture、多轮对话匹配、注入 500/429/断流等故障的混沌测试、请求日志与 OpenAPI 路由目录。可编程 API 或 CLI 运行，也可挂载到已有 HTTP 服务器；Bedrock 需额外的 NodeHttpHandler。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ npm 包形式的 AI 应用测试基础设施：将 SDK 指向一个本地端口�
 
 ## 能力要点
 
-- 一个包一个端口模拟 LLM API、MCP、A2A、AG-UI、向量库与搜索等服务
-- Record & Replay：代理录制真实 API 为 fixtures，确定性重放并标记过期片段
-- 混沌测试：500 错误、畸形 JSON、中途断流、429 限速与延迟注入
-- 请求日志、OpenAPI 路由目录与按 X-Test-Id 隔离的运行时控制
+- 11 家 provider、22 个 API 面的确定性 mock，含流式支持
+- Record & Replay：代理真实 API 录制 fixture，可复现 TTFT 与逐帧节奏
+- 混沌测试：500/429/断流/延迟注入，支持 seed 复现
+- MCP 场景假件、工具磁带与 fake 报告，未用的 fake 可使测试失败
 
 ## 适用场景
 
-- AI 应用端到端测试中离线模拟 LLM 与 agent 协议响应
-- 录制真实 API 后在 CI 中确定性重放并检测漂移
-- 测试应用的取消、断流、限速与模型异常行为路径
+- 无密钥、无网络地端到端测试调用 LLM API 的应用
+- 录制一次真实 API 响应，在 CI 中永久确定性回放
+- 模拟限流、断流等异常，验证应用的容错逻辑
+- 离线回放录制的 MCP 服务器测试 agent 流程
 
 ## 场景标签
 
- · 领域:开发工具/AI 应用测试
+ · 领域:AI 应用测试/开发工具
 
 ## 证据(README 行号)
 
 > L3: **Mock infrastructure for AI application testing — point your SDK at one local port and every provider, protocol, an
-> L35: aimock mocks everything your AI app talks to:
+> L50: aimock mocks everything your AI app talks to:
+> L61: Run them all on one port with `npx @copilotkit/aimock --config aimock.json`, or use the programmatic API to compose
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "CopilotKit/aimock 星数(近 21 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 1025 --> 1063
-    line [1028, 1031, 1032, 1034, 1035, 1036, 1039, 1040, 1042, 1043, 1044, 1046, 1047, 1048, 1049, 1050, 1053, 1054, 1059, 1060, 1060]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 1025 --> 1066
+    line [1028, 1031, 1032, 1034, 1035, 1036, 1039, 1040, 1042, 1043, 1044, 1046, 1047, 1048, 1049, 1050, 1053, 1054, 1059, 1060, 1063]
 ```
 
-2026-11-21 1,028 → 2026-12-20 1,060（+32）
+2026-11-22 1,028 → 2026-12-21 1,063（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `22e80e36d44f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f93dbb4a2b5d` · [字段定义](../../DATASET.md)*

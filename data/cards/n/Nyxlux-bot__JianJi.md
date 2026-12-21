@@ -1,6 +1,6 @@
 # Nyxlux-bot/JianJi
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Nyxlux-bot/JianJi) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Nyxlux-bot/JianJi) · 个人维护 · 中文 README
 
 **跨平台易学排盘应用：六爻、八字、紫微排盘加 AI 分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nyxlux-bot/JianJi 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 17（+0）
 
 
 ---

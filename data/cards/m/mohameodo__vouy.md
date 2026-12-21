@@ -1,6 +1,6 @@
 # mohameodo/vouy
 
-⭐ 3 · Zig · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
+⭐ 5 · Zig · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
 
 **桌面端 AI 编程 agent：修 bug、写测试、提交前审查**
 
@@ -39,6 +39,18 @@ Vouy 是一个面向桌面（macOS/Windows/Linux）的 AI 编程 agent 应用：
 
 > L1: # Vouy: AI coding agent for your desktop
 > L3: Vouy is an AI coding agent for macOS, Windows, and Linux. Ask it to fix a bug, write tests, or refactor code in your
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohameodo/vouy 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-20 3 → 2026-12-21 5（+2）
 
 
 ---

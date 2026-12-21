@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuwangzhang1216/claude-code-source-all-in-one 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-21 90 → 2026-12-20 90（+0）
+2026-11-22 90 → 2026-12-21 90（+0）
 
 
 ---

@@ -44,12 +44,12 @@ Neurocomputing (2026) 综述论文《Advances in Small-Footprint Keyword Spottin
 ```mermaid
 xychart-beta
     title "sumansamui/Small-footprint-keyword-spotting 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

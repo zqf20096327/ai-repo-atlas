@@ -1,6 +1,6 @@
 # Jolanoff/goated-prompter
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Jolanoff/goated-prompter) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Jolanoff/goated-prompter) · 个人维护
 
 **本地提示词工作台：为图像/视频模型生成可复制提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jolanoff/goated-prompter 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

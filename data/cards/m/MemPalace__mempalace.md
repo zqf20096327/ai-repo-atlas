@@ -1,10 +1,10 @@
 # MemPalace/mempalace
 
-⭐ 61,036 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,049 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
-**给 AI agent 提供本地化长期记忆的 MCP 记忆服务器**
+**本地优先的 AI 对话记忆库：逐字存储并用语义检索召回**
 
-以逐字文本存储对话与项目内容，不做摘要或改写，用语义检索取回；索引按人物/项目（wings）、主题（rooms）分层，可限定范围搜索。检索后端可插拔，默认 ChromaDB，另支持 sqlite_exact、rust_exact、Milvus、Qdrant、pgvector。以 CLI 与 MCP stdio 服务器形式提供，可接入 Claude Code、Gemini CLI 等客户端；数据默认留在本地，嵌入模型（minilm/embeddinggemma）首次调用时下载。基准数字由仓库内脚本复现，重排序阶段需外接 LLM。
+MemPalace 将对话历史按原文逐字存储并语义检索，不做摘要或改写；索引按项目/主题结构化为 wings/rooms/drawers，可范围化查询。检索后端可插拔（默认 ChromaDB，另有 sqlite/milvus/qdrant/pgvector 等），默认路径零 API 调用、数据不出本机。以 Python CLI、MCP stdio 服务器和 Docker 镜像分发，附 LongMemEval/LoCoMo 等基准命令与结果文件。面向需要为 AI 编码代理接入持久记忆的开发者；Android 原生安装暂不支持。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@
 
 ## 能力要点
 
-- 逐字存储 + 语义检索，raw 模式全程无 LLM、无 API key
-- 可插拔存储后端：ChromaDB/SQLite/Rust 原生引擎/Milvus/Qdrant/pgvector
-- 以 MCP stdio 服务器接入 Claude Code 等客户端，支持 Docker 镜像与 SSH 远程 stdio
-- LongMemEval/LoCoMo 等基准结果附复现命令与逐题结果文件
+- 原文逐字存储 + 结构化索引（wings/rooms/drawers）而非摘要压缩
+- 可插拔检索后端：ChromaDB 默认，支持 milvus/qdrant/pgvector/sqlite/rust 原生引擎
+- MCP stdio/HTTP 服务器接入 Claude Code 等 MCP 客户端，Docker 镜像多架构（amd64+arm64）
+- LongMemEval R@5 96.6%（无 LLM、无 API key），基准命令与结果随仓库可复现
 
 ## 适用场景
 
-- 给 Claude Code 等编码 agent 挂上可跨会话保留的本地记忆
-- 在团队内通过 HTTP 共享服务器或 shared-brain hub 共用同一记忆库
-- 离线、无云环境下检索历史对话与项目资料
+- 给 Claude Code/Gemini CLI 等编码代理接入本地长期记忆
+- 在离线或隐私要求环境下存储和检索团队/个人会话记录
+- 用共享 hub 让多个客户端连接同一记忆库
+- 按项目范围化检索历史对话而非全库平铺搜索
 
 ## 场景标签
 
@@ -44,21 +45,22 @@
 
 ## 证据(README 行号)
 
+> L22: MemPalace stores your conversation history as verbatim text and retrieves
+> L28: The retrieval layer is pluggable. The current default is ChromaDB; the
 > L127: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
-> L196: ## Storage backends
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MemPalace/mempalace 星数(近 25 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 60603 --> 61075
-    line [60642, 60648, 60661, 60674, 60698, 60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 60608 --> 61089
+    line [60648, 60661, 60674, 60698, 60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036, 61049]
 ```
 
-2026-11-21 60,642 → 2026-12-20 61,036（+394）
+2026-11-22 60,648 → 2026-12-21 61,049（+401）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d838200d36f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c3a03ab1964` · [字段定义](../../DATASET.md)*

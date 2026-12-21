@@ -1,6 +1,6 @@
 # spences10/nopeek
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/spences10/nopeek) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/spences10/nopeek) · 个人维护
 
 **让 LLM 编码会话按需读取密钥的 CLI，减少意外泄露**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spences10/nopeek 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

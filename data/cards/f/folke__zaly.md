@@ -1,6 +1,6 @@
 # folke/zaly
 
-⭐ 147 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
+⭐ 242 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/folke/zaly) · [官网](https://zaly.dev) · 个人维护
 
 **为开发者提供可扩展的终端编程 agent**
 
@@ -46,12 +46,12 @@ zaly 是一个运行在终端的编码 agent 应用，采用原生 TUI，支持�
 ```mermaid
 xychart-beta
     title "folke/zaly 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 142 --> 148
-    line [143, 144, 145, 147, 147]
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 134 --> 251
+    line [143, 144, 145, 147, 242]
 ```
 
-2026-12-14 143 → 2026-12-20 147（+4）
+2026-12-14 143 → 2026-12-21 242（+99）
 
 
 ---

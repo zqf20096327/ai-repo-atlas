@@ -1,6 +1,6 @@
 # merlinwarage/LlamaC
 
-⭐ 18 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
+⭐ 19 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
 
 **Windows 本地模型聊天客户端：纯 C 单文件 exe 接入 llama-server**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "merlinwarage/LlamaC 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 13 --> 19
-    line [14, 16, 18, 17, 18]
+    title "merlinwarage/LlamaC 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 13 --> 20
+    line [14, 16, 18, 17, 18, 19]
 ```
 
-2026-12-16 14 → 2026-12-20 18（+4）
+2026-12-16 14 → 2026-12-21 19（+5）
 
 
 ---

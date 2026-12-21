@@ -1,6 +1,6 @@
 # oliveiracarlosadv/Lex-Vade-Mecum
 
-⭐ 5 · HTML · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/oliveiracarlosadv/Lex-Vade-Mecum) · 个人维护
+⭐ 5 · HTML · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/oliveiracarlosadv/Lex-Vade-Mecum) · 个人维护
 
 **面向 AI 与 RAG 使用场景的巴西法律 Markdown 语料库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oliveiracarlosadv/Lex-Vade-Mecum 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-20 5（+2）
+2026-11-26 3 → 2026-12-21 5（+2）
 
 
 ---

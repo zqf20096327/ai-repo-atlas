@@ -1,6 +1,6 @@
 # axisvela/praxo-core-swift
 
-⭐ 4 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/axisvela/praxo-core-swift) · [官网](https://axisvela.github.io/praxo-core/languages/swift/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Swift 可嵌入 AI agent 框架：策略、工具、事件与检查点**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 合约的 Swift 实现，面向在自己应用中嵌入 agent 执行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

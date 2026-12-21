@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ritaxavier765-prog/coregold-usdt-vcc-perplexity-35b-valuation-nvidia-usage-based-agent-billing-guide 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 1 --> 42
     line [4, 33, 39, 39]
 ```
 
-2026-12-17 4 → 2026-12-20 39（+35）
+2026-12-17 4 → 2026-12-21 39（+35）
 
 
 ---

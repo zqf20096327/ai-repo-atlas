@@ -1,6 +1,6 @@
 # ogkai11/selene-retrieval
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ogkai11/selene-retrieval) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ogkai11/selene-retrieval) · 个人维护
 
 **让本地 AI 应用隐私搜索本机文件的 Windows 桌面应用与 MCP 服务器**
 
@@ -46,12 +46,12 @@ Windows 桌面应用与 MCP 服务器，索引本机文件夹并供 Claude Deskt
 ```mermaid
 xychart-beta
     title "ogkai11/selene-retrieval 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-20"]
+    x-axis ["2026-12-09", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-20 3（+0）
+2026-12-09 3 → 2026-12-21 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # l497996153/AI-RPG-Engine
 
-⭐ 20 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/l497996153/AI-RPG-Engine) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/l497996153/AI-RPG-Engine) · 个人维护 · 中文 README
 
 **LLM 驱动的模块化 RPG 引擎：跑团与视觉小说主持**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "l497996153/AI-RPG-Engine 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

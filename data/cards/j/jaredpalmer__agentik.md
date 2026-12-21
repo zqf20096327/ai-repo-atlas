@@ -1,6 +1,6 @@
 # jaredpalmer/agentik
 
-⭐ 18 · TypeScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/jaredpalmer/agentik) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-06-10 · [GitHub](https://github.com/jaredpalmer/agentik) · 个人维护
 
 **基于 AI SDK v6 的可组合编码 agent 运行时与参考 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaredpalmer/agentik 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 19（+1）
 
 
 ---

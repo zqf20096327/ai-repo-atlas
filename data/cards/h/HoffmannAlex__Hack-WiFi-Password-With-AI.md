@@ -1,6 +1,6 @@
 # HoffmannAlex/Hack-WiFi-Password-With-AI
 
-⭐ 13 · Python · 推送 2026-11-15 · [GitHub](https://github.com/HoffmannAlex/Hack-WiFi-Password-With-AI) · [官网](https://www.passwordrevelator.net/en/passwifi) · 个人维护
+⭐ 14 · Python · 推送 2026-11-15 · [GitHub](https://github.com/HoffmannAlex/Hack-WiFi-Password-With-AI) · [官网](https://www.passwordrevelator.net/en/passwifi) · 个人维护
 
 **AI 生成候选密码的 WiFi 握手包破解工具**
 
@@ -46,12 +46,12 @@ Python 编写的 WiFi 密码破解工具，流程为捕获 WPA 四次握手（�
 ```mermaid
 xychart-beta
     title "HoffmannAlex/Hack-WiFi-Password-With-AI 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 14（+3）
 
 
 ---

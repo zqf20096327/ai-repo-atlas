@@ -1,6 +1,6 @@
 # BieleckiLtd/IosScreenCaptureTool
 
-⭐ 18 · C# · MIT · 推送 2026-03-07 · [GitHub](https://github.com/BieleckiLtd/IosScreenCaptureTool) · 组织维护
+⭐ 18 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BieleckiLtd/IosScreenCaptureTool) · 组织维护
 
 **Windows 桌面工具：USB 镜像 iOS 屏幕并提供命令行截图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BieleckiLtd/IosScreenCaptureTool 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 18（+0）
 
 
 ---

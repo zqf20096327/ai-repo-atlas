@@ -45,12 +45,12 @@ TypeScript 编写的 opencode 插件，为内置 meta provider 注册 Muse Code 
 ```mermaid
 xychart-beta
     title "TheStreamCode/opencode-muse-auth 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-21 14 → 2026-12-20 16（+2）
+2026-11-22 14 → 2026-12-21 16（+2）
 
 
 ---

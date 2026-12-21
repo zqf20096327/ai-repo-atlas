@@ -42,6 +42,18 @@
 > L29: - **100% local-first & bring your own key** — No login wall, no cloud database, no subscription markup, no telemetr
 > L68: - **Built-in cloud services (9):** OpenRouter, OpenAI, Anthropic, Google Gemini, DeepSeek, Mistral, Groq, Together,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thelazyinn/thelazyinn 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-20 5 → 2026-12-21 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fa1aff67d41b` · [字段定义](../../DATASET.md)*

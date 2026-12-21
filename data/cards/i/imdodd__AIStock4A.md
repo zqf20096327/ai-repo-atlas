@@ -1,6 +1,6 @@
 # imdodd/AIStock4A
 
-⭐ 147 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/imdodd/AIStock4A) · [官网](https://www.aistock4a.online) · 个人维护 · 中文 README
+⭐ 154 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/imdodd/AIStock4A) · [官网](https://www.aistock4a.online) · 个人维护 · 中文 README
 
 **给A股散户的AI盘后阶段跟踪与仓位分析工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "imdodd/AIStock4A 星数(近 8 点)"
-    x-axis ["2026-11-29", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 161
-    line [3, 43, 47, 99, 103, 108, 123, 147]
+    title "imdodd/AIStock4A 星数(近 9 点)"
+    x-axis ["2026-11-29", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 169
+    line [3, 43, 47, 99, 103, 108, 123, 147, 154]
 ```
 
-2026-11-29 3 → 2026-12-20 147（+144）
+2026-11-29 3 → 2026-12-21 154（+151）
 
 
 ---

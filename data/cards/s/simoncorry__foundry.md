@@ -1,6 +1,6 @@
 # simoncorry/foundry
 
-⭐ 51 · JavaScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/simoncorry/foundry) · [官网](https://simoncorry.com/blog/2026/07/15/design-process-meet-agent-process) · 个人维护
+⭐ 52 · JavaScript · MIT · 推送 2026-10-07 · [GitHub](https://github.com/simoncorry/foundry) · [官网](https://simoncorry.com/blog/2026/07/15/design-process-meet-agent-process) · 个人维护
 
 **在现有编码 Agent 工具内运行的软件开发流程命令集**
 
@@ -45,12 +45,12 @@ Foundry 是一套由 20 个 markdown 命令文件组成的 agent 流程，运行
 ```mermaid
 xychart-beta
     title "simoncorry/foundry 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-14", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-14", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 47 --> 53
+    line [48, 49, 50, 51, 52]
 ```
 
-2026-11-21 48 → 2026-12-20 51（+3）
+2026-11-22 48 → 2026-12-21 52（+4）
 
 
 ---

@@ -41,6 +41,18 @@
 > L46: Pawnstorm is inspired by Kaggle Game Arena, which
 > L57: That makes it a small, practical benchmark: different agents, prompts, harnesses, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "reskimulud/pawnstorm 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6a6515cdd29a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # douglasjunior/agent-remote-control
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/douglasjunior/agent-remote-control) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/douglasjunior/agent-remote-control) · 个人维护
 
 **远程指挥多个 AI 编码代理协作写码并开 PR 的自托管服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "douglasjunior/agent-remote-control 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-14", "2026-12-21"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-21 10 → 2026-12-20 12（+2）
+2026-11-22 10 → 2026-12-21 12（+2）
 
 
 ---

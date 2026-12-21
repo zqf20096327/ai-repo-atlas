@@ -1,6 +1,6 @@
 # M-Jigar/SAM3D-HMR-App
 
-⭐ 10 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/M-Jigar/SAM3D-HMR-App) · 个人维护
+⭐ 12 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/M-Jigar/SAM3D-HMR-App) · 个人维护
 
 **给 3D 艺术家的 Windows 桌面应用：单图生成绑定姿态人体网格**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "M-Jigar/SAM3D-HMR-App 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 11
-    line [3, 7, 9, 10]
+    title "M-Jigar/SAM3D-HMR-App 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 13
+    line [3, 7, 9, 10, 12]
 ```
 
-2026-12-17 3 → 2026-12-20 10（+7）
+2026-12-17 3 → 2026-12-21 12（+9）
 
 
 ---

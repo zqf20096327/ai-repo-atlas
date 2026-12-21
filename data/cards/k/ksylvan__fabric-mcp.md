@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ksylvan/fabric-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 87 --> 90
-    line [89, 88, 88]
+    title "ksylvan/fabric-mcp 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-11-21 89 → 2026-12-20 88（-1）
+2026-11-22 88 → 2026-12-21 88（+0）
 
 
 ---

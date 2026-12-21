@@ -1,6 +1,6 @@
 # arthjean/rust-doctor
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/arthjean/rust-doctor) · [官网](rust-doctor.com) · 个人维护
 
 **面向 Cargo 工作区的 Rust 代码审计工具：142 条规则打分并驱动 agent 修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arthjean/rust-doctor 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 22 --> 28
-    line [23, 25, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 22 --> 29
+    line [23, 25, 24, 25, 26, 27, 28]
 ```
 
-2026-11-21 23 → 2026-12-20 27（+4）
+2026-11-22 23 → 2026-12-21 28（+5）
 
 
 ---

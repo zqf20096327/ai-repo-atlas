@@ -1,6 +1,6 @@
 # openai/cdc-lean
 
-⭐ 137 · Lean · 推送 2026-07-09 · [GitHub](https://github.com/openai/cdc-lean) · 组织维护
+⭐ 138 · Lean · 推送 2026-07-09 · [GitHub](https://github.com/openai/cdc-lean) · 组织维护
 
 **Lean 形式化验证图论中的无环双覆盖定理**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "openai/cdc-lean 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 135 --> 139
+    line [136, 137, 138]
 ```
 
-2026-11-21 136 → 2026-12-20 137（+1）
+2026-11-22 136 → 2026-12-21 138（+2）
 
 
 ---

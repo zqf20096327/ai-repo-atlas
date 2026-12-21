@@ -1,6 +1,6 @@
 # HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer
 
-⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer) · 个人维护
+⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer) · 个人维护
 
 **给 Windows 用户的 ComfyUI+Flux 预装便携包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "HydraRoninUnderpass/ComfyUI-Portable-Flux-Installer 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 96 --> 101
-    line [97, 99, 100]
+    line [97, 99, 100, 98]
 ```
 
-2026-12-18 97 → 2026-12-20 100（+3）
+2026-12-18 97 → 2026-12-21 98（+1）
 
 
 ---

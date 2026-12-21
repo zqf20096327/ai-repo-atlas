@@ -1,6 +1,6 @@
 # jnMetaCode/agency-agents-ko
 
-⭐ 23 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-ko) · [官网](https://www.npmjs.com/package/agency-agents-ko) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-07-23 · [GitHub](https://github.com/jnMetaCode/agency-agents-ko) · [官网](https://www.npmjs.com/package/agency-agents-ko) · 个人维护
 
 **187 个韩语 AI 专家 agent 人格库，适配 17 种 AI 编码工具**
 
@@ -46,12 +46,12 @@ agency-agents 上游 184 个 agent 的韩语全量翻译版，新增 3 个韩国
 ```mermaid
 xychart-beta
     title "jnMetaCode/agency-agents-ko 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-06", "2026-12-20"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-06", "2026-12-21"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-21 21 → 2026-12-20 23（+2）
+2026-11-22 21 → 2026-12-21 24（+3）
 
 
 ---

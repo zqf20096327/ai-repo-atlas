@@ -1,6 +1,6 @@
 # GaryChen21/unbloat
 
-⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
 
 **给 AI 编码 agent 的上下文压缩工具：无损折叠工具输出以减少输入 token**
 
@@ -39,6 +39,18 @@ Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提
 
 > L12: **Unbloat** is a **zero-touch context firewall** and universal Agent Skill (`SKILL.md`), Model Context Protocol (`M
 > L112: - **Transparent MCP Folding Proxy (`unbloat proxy -- <cmd>`):** Sits in front of *any* stdio MCP server (GitHub, S
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GaryChen21/unbloat 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-20 7 → 2026-12-21 10（+3）
 
 
 ---

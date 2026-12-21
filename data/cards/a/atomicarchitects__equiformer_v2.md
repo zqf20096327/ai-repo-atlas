@@ -1,6 +1,6 @@
 # atomicarchitects/equiformer_v2
 
-⭐ 354 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/atomicarchitects/equiformer_v2) · [官网](https://arxiv.org/abs/2306.12059) · 组织维护
+⭐ 355 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/atomicarchitects/equiformer_v2) · [官网](https://arxiv.org/abs/2306.12059) · 组织维护
 
 **面向原子体系的等变 Transformer 官方 PyTorch 实现**
 
@@ -46,12 +46,12 @@ ICLR 2024 论文 EquiformerV2 的官方 PyTorch 实现：一种等变 Transforme
 ```mermaid
 xychart-beta
     title "atomicarchitects/equiformer_v2 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 353 --> 355
-    line [354, 354]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 353 --> 356
+    line [354, 355]
 ```
 
-2026-11-21 354 → 2026-12-20 354（+0）
+2026-11-22 354 → 2026-12-21 355（+1）
 
 
 ---

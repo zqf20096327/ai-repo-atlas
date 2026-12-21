@@ -1,6 +1,6 @@
 # lumingye/glintcore
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/lumingye/glintcore) · 个人维护 · 中文 README
 
 **自托管安卓桌面小组件系统：让 AI 在桌面放置可交互卡片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lumingye/glintcore 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-12-09 9 → 2026-12-20 10（+1）
+2026-12-09 9 → 2026-12-21 11（+2）
 
 
 ---

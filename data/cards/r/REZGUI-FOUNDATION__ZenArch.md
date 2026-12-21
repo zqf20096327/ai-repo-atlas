@@ -1,6 +1,6 @@
 # REZGUI-FOUNDATION/ZenArch
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/REZGUI-FOUNDATION/ZenArch) · [官网](https://rezgui-foundation.github.io/ZenArch/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/REZGUI-FOUNDATION/ZenArch) · [官网](https://rezgui-foundation.github.io/ZenArch/) · 个人维护
 
 **AI agent 的本地统一指挥台：一屏汇总所有 agent 状态与待决策项**
 
@@ -45,12 +45,12 @@ ZenArch 是一个本地 Web 指挥面板（cockpit），把分散在终端、任
 ```mermaid
 xychart-beta
     title "REZGUI-FOUNDATION/ZenArch 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 4（+1）
 
 
 ---

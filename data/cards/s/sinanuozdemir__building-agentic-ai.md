@@ -1,6 +1,6 @@
 # sinanuozdemir/building-agentic-ai
 
-⭐ 101 · Jupyter Notebook · 推送 2026-02-05 · [GitHub](https://github.com/sinanuozdemir/building-agentic-ai) · [官网](https://a.co/d/eaTeURV) · 个人维护
+⭐ 103 · Jupyter Notebook · 推送 2026-02-05 · [GitHub](https://github.com/sinanuozdemir/building-agentic-ai) · [官网](https://a.co/d/eaTeURV) · 个人维护
 
 **《Applied AI》图书配套代码仓库：LLM/Agent/RAG 实战案例集**
 
@@ -46,12 +46,12 @@ Sinan Ozdemir 所著《Applied AI》（O'Reilly/Pearson）的官方代码仓库�
 ```mermaid
 xychart-beta
     title "sinanuozdemir/building-agentic-ai 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 98 --> 102
-    line [99, 101, 101]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 98 --> 104
+    line [99, 101, 103]
 ```
 
-2026-11-21 99 → 2026-12-20 101（+2）
+2026-11-22 99 → 2026-12-21 103（+4）
 
 
 ---

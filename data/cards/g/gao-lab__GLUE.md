@@ -1,6 +1,6 @@
 # gao-lab/GLUE
 
-⭐ 489 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/gao-lab/GLUE) · 组织维护 · 中文 README
+⭐ 488 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/gao-lab/GLUE) · 组织维护 · 中文 README
 
 **单细胞多组学数据整合的图链接统一嵌入方法**
 
@@ -45,12 +45,12 @@ GLUE（scglue 包）是一种图链接统一嵌入方法，用于单细胞多组
 ```mermaid
 xychart-beta
     title "gao-lab/GLUE 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 488 --> 490
-    line [489, 489]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 487 --> 490
+    line [489, 488]
 ```
 
-2026-11-21 489 → 2026-12-20 489（+0）
+2026-11-22 489 → 2026-12-21 488（-1）
 
 
 ---

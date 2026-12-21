@@ -1,6 +1,6 @@
 # quimorpheus/alphamorph-1.0
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
 
 **研究人员运行开源人工脑决策系统与可复现实验**
 
@@ -46,12 +46,12 @@ AlphaMorph 的开源仓库：构建一个由九个脑启发回路（丘脑、前
 ```mermaid
 xychart-beta
     title "quimorpheus/alphamorph-1.0 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-21"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-12-12 78 → 2026-12-20 78（+0）
+2026-12-12 78 → 2026-12-21 78（+0）
 
 
 ---

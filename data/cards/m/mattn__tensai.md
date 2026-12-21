@@ -1,6 +1,6 @@
 # mattn/tensai
 
-⭐ 124 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
+⭐ 124 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
 
 **纯 Go 的小型机器学习框架：训练、推理与模型格式互操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mattn/tensai 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-21"]
     y-axis "stars" 119 --> 125
     line [120, 121, 122, 123, 124, 124]
 ```
 
-2026-11-21 120 → 2026-12-20 124（+4）
+2026-11-22 120 → 2026-12-21 124（+4）
 
 
 ---

@@ -46,12 +46,12 @@ SAP 开源的 TED（Talk, Evaluate, Diagnose）实现：以自然语言子目标
 ```mermaid
 xychart-beta
     title "SAP/agent-quality-inspect 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-21 79 → 2026-12-20 79（+0）
+2026-11-22 79 → 2026-12-21 79（+0）
 
 
 ---

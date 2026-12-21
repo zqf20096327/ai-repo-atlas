@@ -1,10 +1,10 @@
 # KunAgent/Kun
 
-⭐ 6,400 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
+⭐ 6,400 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
 
-**本地优先的 AI 工作台：集编码、写作、科研与多 Agent 协作于一体**
+**本地优先的 AI 工作台：代码/文档/论文/Agent 一体**
 
-基于 Electron 的跨平台桌面应用，通过单一本地 HTTP/SSE 运行时（kun serve）支撑 GUI 与终端 TUI。工作区覆盖代码与 Git、文档与 LaTeX 论文、Jupyter/Colab 笔记本、Agent 群聊编排与模型网关。用户自带 API key、订阅或本地模型，支持接入 Claude Code、Codex 等外部编码 Agent，工具调用需逐项审批，数据以 JSONL 与 Markdown 形式留存本地。采用 PolyForm Noncommercial 1.0.0 许可。
+跨平台桌面应用，由本地 `kun serve` HTTP/SSE 运行时支撑，GUI 与终端 TUI 共享同一会话、审批、记忆与缓存。工作区覆盖代码与 Git、Design 画布、文档与 LaTeX 论文、Colab/Jupyter Notebook、Agent 单聊/群聊与编排（Autopilot、Graph Mode）。数据默认留在本地，工具调用需显式审批，记忆可查看编辑。采用 PolyForm Noncommercial 1.0.0 许可，支持 macOS/Windows/Linux 安装包及源码运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一本地运行时共享 GUI 与 TUI 的线程、审批与缓存
-- 接入多种外部编码 Agent 并通过 MCP 桥共享工具能力
-- 本地模型网关复用其他工具的 provider 配置
-- Design canvas、LaTeX 项目、Colab 训练监控等一体化工作区
+- GUI 与 TUI 共享同一本地运行时、会话与审批
+- 接入外部 Agent（Claude Code、Codex、OpenCode 等）与本地模型网关
+- LaTeX 论文项目与论文库、Colab GPU 训练任务监控
+- 本地优先：JSONL/Markdown 本地存储、显式审批、可检查的长期记忆
 
 ## 适用场景
 
-- 在一个桌面应用里管理项目代码、Git diff 与 Agent 会话
-- 用本地 LaTeX 工具链撰写论文并引用 PDF 文献库
-- 通过个人 Agent 绑定飞书/微信实现 IM 自动化
-- 手机或浏览器远程访问本机桌面
+- 在单一桌面端完成编码、写作、论文与 Agent 协作
+- 通过本地网关复用多家模型与本地 Ollama 配置
+- 用 Colab/Jupyter 跑训练并监控 GPU 与日志
+- 手机或浏览器远程访问桌面进行任务处理
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
+> L5:  A local-first AI workbench for code, documents, notebooks, and multi-Agent work.
 > L25: Kun is a cross-platform desktop app backed by a single local HTTP/SSE runtime (`kun serve`). Instead of splitting c
-> L39: - **Models, subscriptions & local gateway**: Bring your own API keys, subscriptions, or local models—covering DeepS
-> L45: - **First-class engines**: Kun, Claude Code, Codex, Cursor, Antigravity (ACP), OpenCode, Devin, and Pi.
+> L40: - **Models, subscriptions & local gateway**: Bring your own API keys, subscriptions, or local models—covering DeepS
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "KunAgent/Kun 星数(近 20 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 6380 --> 6404
-    line [6383, 6384, 6382, 6383, 6382, 6383, 6384, 6388, 6387, 6385, 6389, 6393, 6397, 6399, 6400, 6399, 6402, 6401, 6402, 6400]
+    line [6384, 6382, 6383, 6382, 6383, 6384, 6388, 6387, 6385, 6389, 6393, 6397, 6399, 6400, 6399, 6402, 6401, 6402, 6400, 6400]
 ```
 
-2026-11-21 6,383 → 2026-12-20 6,400（+17）
+2026-11-22 6,384 → 2026-12-21 6,400（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e41bdeca0983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb0ffe71d84b` · [字段定义](../../DATASET.md)*

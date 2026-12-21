@@ -1,6 +1,6 @@
 # cudamgr/cudamgr
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
 
 **免 root 安装、固定与切换多个 CUDA toolkit 版本的命令行工具**
 
@@ -40,6 +40,18 @@
 > L9: Your machine has one `nvcc`. Your projects want different ones. CudaMgr downloads NVIDIA's official
 > L61: |`cudamgr doctor`|Check GPU, driver, compiler and disk; tells you the newest CUDA your driver supports|
 > L92: PyTorch, TensorFlow and JAX all need cuDNN, and NVIDIA ships it outside the CUDA
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cudamgr/cudamgr 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-20 13 → 2026-12-21 13（+0）
 
 
 ---

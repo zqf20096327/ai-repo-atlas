@@ -41,6 +41,18 @@ Chronicle 是一个通过 MCP 提供服务的单一小服务：Claude Code、Cla
 > L9: Chronicle is one small service that every session reads and writes: Claude Code, Claude chat, ChatGPT
 > L49: With the background work off, which is the default, Chronicle calls no model and costs nothing more.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Antaris-Analytics-LLC/Parsica-Chronicle 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aba8102e59fd` · [字段定义](../../DATASET.md)*

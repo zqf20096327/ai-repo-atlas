@@ -46,12 +46,12 @@ TFX Basic Shared Libraries（tfx_bsl）是多个 TensorFlow Extended (TFX) 组�
 ```mermaid
 xychart-beta
     title "tensorflow/tfx-bsl 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-21 65 → 2026-12-20 65（+0）
+2026-11-22 65 → 2026-12-21 65（+0）
 
 
 ---

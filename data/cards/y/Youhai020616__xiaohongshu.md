@@ -1,6 +1,6 @@
 # Youhai020616/xiaohongshu
 
-⭐ 33 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Youhai020616/xiaohongshu) · [官网](https://freepost.io/zh/channels/xiaohongshu) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Youhai020616/xiaohongshu) · [官网](https://freepost.io/zh/channels/xiaohongshu) · 个人维护 · 中文 README
 
 **面向 AI Agent 的小红书命令行工具：搜索、发布、互动、数据导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Youhai020616/xiaohongshu 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-21 32 → 2026-12-20 33（+1）
+2026-11-22 32 → 2026-12-21 33（+1）
 
 
 ---

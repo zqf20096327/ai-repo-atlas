@@ -1,6 +1,6 @@
 # paiva-l/lex_clt.ai
 
-⭐ 4 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/paiva-l/lex_clt.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 AI 帮巴西劳动者解析劳动法权益与诉讼流程**
 
@@ -11,7 +11,7 @@ Lexo.AI 是面向劳动法场景的问答服务：解释劳动者权益与诉讼
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

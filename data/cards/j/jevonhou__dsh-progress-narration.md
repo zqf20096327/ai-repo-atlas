@@ -41,6 +41,18 @@
 > L38: 需要 DeepSeek Harness `0.2.2-rc.1` 或更新版本。已在 macOS 上验证，其他平台尚未实测。
 > L50: 插件使用 JavaScript，直接在 Harness 中运行，无需单独构建。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jevonhou/dsh-progress-narration 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a2694ea0b273` · [字段定义](../../DATASET.md)*

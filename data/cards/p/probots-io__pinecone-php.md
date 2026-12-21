@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "probots-io/pinecone-php 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 73 --> 76
-    line [75, 74, 74]
+    title "probots-io/pinecone-php 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-21 75 → 2026-12-20 74（-1）
+2026-11-22 74 → 2026-12-21 74（+0）
 
 
 ---

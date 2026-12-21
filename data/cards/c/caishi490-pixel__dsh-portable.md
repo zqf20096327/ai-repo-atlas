@@ -41,6 +41,18 @@
 > L34: - 把它从 C 盘老鱼缸连水（绿色 Node.js v24）、带鱼食（纯 API Key）、带水草（Skills + 本地 SQLite FTS5 全文索引）整体打包进 U 盘 / 移动硬盘 = **移动大肥鱼**。
 > L109: - 本项目为社区便携化包装与踩坑工具集，上游核心智能体框架来自 DeepSeek AI / deepseek-harness（MIT License）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caishi490-pixel/dsh-portable 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e506699666c2` · [字段定义](../../DATASET.md)*

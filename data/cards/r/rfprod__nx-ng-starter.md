@@ -1,6 +1,6 @@
 # rfprod/nx-ng-starter
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
 
 **面向全栈开发者的 Angular/NestJS 单仓库启动模板**
 
@@ -40,6 +40,18 @@
 > L18: **nx-ng-starter** is a starter template that eliminates boilerplate configuration for modern full-stack application
 > L24: - **Monorepo Architecture** — Manage multiple apps and libraries in one workspace using Nx
 > L28: - **Multi-Platform** — Web, Android (Capacitor), and Desktop (Electron) from shared code
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rfprod/nx-ng-starter 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 134 --> 136
+    line [135, 135]
+```
+
+2026-12-20 135 → 2026-12-21 135（+0）
 
 
 ---

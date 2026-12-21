@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sunne927/Codex-CLI-Bridge-for-Lark-Feishu 星数(近 3 点)"
-    x-axis ["2026-11-11", "2026-12-16", "2026-12-20"]
+    title "Sunne927/Codex-CLI-Bridge-for-Lark-Feishu 星数(近 4 点)"
+    x-axis ["2026-11-12", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 17 --> 32
-    line [31, 19, 18]
+    line [31, 19, 18, 18]
 ```
 
-2026-11-11 31 → 2026-12-20 18（-13）
+2026-11-12 31 → 2026-12-21 18（-13）
 
 
 ---

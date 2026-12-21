@@ -1,6 +1,6 @@
 # NYBaywatch/AgrusScanner
 
-⭐ 44 · C# · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
+⭐ 44 · C# · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
 
 **为安全团队扫描内网发现 AI/ML 服务与 MCP 服务器的 Windows 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NYBaywatch/AgrusScanner 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-10", "2026-12-20"]
+    title "NYBaywatch/AgrusScanner 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-10", "2026-12-20", "2026-12-21"]
     y-axis "stars" 40 --> 45
-    line [41, 42, 43, 44]
+    line [41, 42, 43, 44, 44]
 ```
 
-2026-11-21 41 → 2026-12-20 44（+3）
+2026-11-22 41 → 2026-12-21 44（+3）
 
 
 ---

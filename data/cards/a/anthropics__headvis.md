@@ -1,6 +1,6 @@
 # anthropics/headvis
 
-⭐ 47 · Svelte · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/anthropics/headvis) · 组织维护
+⭐ 46 · Svelte · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/anthropics/headvis) · 组织维护
 
 **Transformer 注意力头可视化工具，面向可解释性研究者**
 
@@ -45,12 +45,12 @@ Anthropic 发布的注意力头可视化参考实现：静态优先的前端，�
 ```mermaid
 xychart-beta
     title "anthropics/headvis 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 45 --> 48
+    line [47, 46]
 ```
 
-2026-11-21 47 → 2026-12-20 47（+0）
+2026-11-22 47 → 2026-12-21 46（-1）
 
 
 ---

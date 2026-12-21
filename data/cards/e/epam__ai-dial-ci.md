@@ -1,6 +1,6 @@
 # epam/ai-dial-ci
 
-⭐ 11 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/epam/ai-dial-ci) · [官网](https://dialx.ai) · 组织维护
+⭐ 11 · Shell · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/epam/ai-dial-ci) · [官网](https://dialx.ai) · 组织维护
 
 **AI DIAL 组件的 GitHub Actions 复用 CI 工作流集合**
 
@@ -45,12 +45,12 @@ EPAM 维护的 AI DIAL 仓库组持续集成工具集：提供可导入的 PR �
 ```mermaid
 xychart-beta
     title "epam/ai-dial-ci 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-21 12 → 2026-12-20 11（-1）
+2026-11-22 12 → 2026-12-21 11（-1）
 
 
 ---

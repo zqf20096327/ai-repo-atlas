@@ -44,13 +44,13 @@ dsh-custom-mode 是 DeepSeek Harness（dsh）宿主的一个插件，版本 2.3.
 
 ```mermaid
 xychart-beta
-    title "BOWLUNA/dsh-custom-mode 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 16 --> 19
-    line [18, 17, 17]
+    title "BOWLUNA/dsh-custom-mode 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
 ```
 
-2026-11-21 18 → 2026-12-20 17（-1）
+2026-11-22 17 → 2026-12-21 17（+0）
 
 
 ---

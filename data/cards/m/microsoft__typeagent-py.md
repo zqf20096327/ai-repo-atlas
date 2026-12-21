@@ -1,6 +1,6 @@
 # microsoft/typeagent-py
 
-⭐ 898 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/typeagent-py) · 组织维护
+⭐ 899 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/microsoft/typeagent-py) · 组织维护
 
 **面向开发者的结构化 RAG Python 库：摄入、索引、查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/typeagent-py 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-21"]
     y-axis "stars" 896 --> 900
-    line [898, 897, 898, 899, 898, 898]
+    line [898, 897, 898, 899, 898, 899]
 ```
 
-2026-11-21 898 → 2026-12-20 898（+0）
+2026-11-22 898 → 2026-12-21 899（+1）
 
 
 ---

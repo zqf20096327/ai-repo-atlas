@@ -1,6 +1,6 @@
 # nduc99911/repo-context-mcp
 
-⭐ 102 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/nduc99911/repo-context-mcp) · 个人维护
+⭐ 101 · TypeScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/nduc99911/repo-context-mcp) · 个人维护
 
 **帮 AI 编程 agent 理解仓库的 MCP 上下文服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nduc99911/repo-context-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 101 --> 105
-    line [104, 103, 102, 102]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 100 --> 105
+    line [104, 103, 102, 101]
 ```
 
-2026-11-21 104 → 2026-12-20 102（-2）
+2026-11-22 104 → 2026-12-21 101（-3）
 
 
 ---

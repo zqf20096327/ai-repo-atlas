@@ -1,6 +1,6 @@
 # xiaoheiyue/manhua-comic-studio
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/xiaoheiyue/manhua-comic-studio) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给小说作者：本地自动生成彩色条漫与多格漫画页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

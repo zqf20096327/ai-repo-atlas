@@ -46,12 +46,12 @@ A2A 谈判应用：用户经 SecondMe OAuth 登录后，其 AI 分身作为甲�
 ```mermaid
 xychart-beta
     title "calderbuild/negotiation-arena 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-20 10（+0）
+2026-12-16 10 → 2026-12-21 10（+0）
 
 
 ---

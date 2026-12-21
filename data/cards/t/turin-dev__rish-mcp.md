@@ -1,6 +1,6 @@
 # turin-dev/rish-mcp
 
-⭐ 36 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/turin-dev/rish-mcp) · 个人维护
+⭐ 38 · Go · MIT · 推送 2026-12-07 · [GitHub](https://github.com/turin-dev/rish-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 远程执行 Android 设备 adb shell 的自托管工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "turin-dev/rish-mcp 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 31 --> 37
-    line [32, 33, 34, 35, 36]
+    title "turin-dev/rish-mcp 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 31 --> 39
+    line [32, 33, 34, 35, 36, 38]
 ```
 
-2026-11-21 32 → 2026-12-20 36（+4）
+2026-11-22 32 → 2026-12-21 38（+6）
 
 
 ---

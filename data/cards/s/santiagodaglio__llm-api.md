@@ -1,6 +1,6 @@
 # santiagodaglio/llm-api
 
-⭐ 14 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/llm-api) · 个人维护
+⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/llm-api) · 个人维护
 
 **托管无审查消融模型的 OpenAI 兼容 API 服务**
 
@@ -44,12 +44,12 @@ Abitmodels 是一个托管 API 服务，提供移除拒绝行为（abliterated�
 ```mermaid
 xychart-beta
     title "santiagodaglio/llm-api 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 5 --> 15
-    line [6, 14, 14]
+    line [6, 14, 13]
 ```
 
-2026-12-18 6 → 2026-12-20 14（+8）
+2026-12-18 6 → 2026-12-21 13（+7）
 
 
 ---

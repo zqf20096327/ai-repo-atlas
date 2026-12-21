@@ -1,6 +1,6 @@
 # papotelabs/papote
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/papotelabs/papote) · [官网](https://papotelabs.com/) · 组织维护
+⭐ 4 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/papotelabs/papote) · [官网](https://papotelabs.com/) · 组织维护
 
 **通过对话搭建工具的 AI 工作区，面向开发者的仓库 AI IDE**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "papotelabs/papote 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-20 4（+0）
+2026-12-18 4 → 2026-12-21 4（+0）
 
 
 ---

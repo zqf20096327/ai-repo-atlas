@@ -1,6 +1,6 @@
 # PerryLink/dsh-mask
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
 
 **DSH 插件：在个人数据抵达模型前脱敏为占位符**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-mask 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    title "PerryLink/dsh-mask 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-21 18 → 2026-12-20 21（+3）
+2026-11-22 19 → 2026-12-21 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # tkalevra/FaultLine
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/tkalevra/FaultLine) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/tkalevra/FaultLine) · 个人维护
 
 **面向本地 AI 的经校验知识图谱记忆服务器，经 MCP 共享**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tkalevra/FaultLine 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 21（+1）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

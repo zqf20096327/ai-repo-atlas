@@ -46,12 +46,12 @@ openapi.com 的官方 Python MCP SDK，以 PyPI 包发布，可用作开箱即�
 ```mermaid
 xychart-beta
     title "openapi/mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-21 22 → 2026-12-20 22（+0）
+2026-11-22 22 → 2026-12-21 22（+0）
 
 
 ---

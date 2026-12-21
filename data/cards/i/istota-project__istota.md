@@ -1,6 +1,6 @@
 # istota-project/istota
 
-⭐ 15 · Python · EUPL-1.2 · 推送 2026-12-19 · [GitHub](https://github.com/istota-project/istota) · [官网](https://istota.cynium.com) · 组织维护
+⭐ 15 · Python · EUPL-1.2 · 推送 2026-12-20 · [GitHub](https://github.com/istota-project/istota) · [官网](https://istota.cynium.com) · 组织维护
 
 **自托管个人操作系统：AI agent 加 Web UI 管理日常数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "istota-project/istota 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-21"]
     y-axis "stars" 12 --> 16
     line [15, 13, 14, 15, 15]
 ```
 
-2026-11-21 15 → 2026-12-20 15（+0）
+2026-11-22 15 → 2026-12-21 15（+0）
 
 
 ---

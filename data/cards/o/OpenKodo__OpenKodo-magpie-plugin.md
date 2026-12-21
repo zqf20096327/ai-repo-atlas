@@ -1,6 +1,6 @@
 # OpenKodo/OpenKodo-magpie-plugin
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OpenKodo/OpenKodo-magpie-plugin) · [官网](https://openkodo.dev) · 个人维护
 
 **在 Magpie/OpenCode 中接入 OpenKodo 模型的 provider 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenKodo/OpenKodo-magpie-plugin 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-04 3 → 2026-12-20 5（+2）
+2026-12-04 3 → 2026-12-21 5（+2）
 
 
 ---

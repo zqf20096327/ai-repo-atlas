@@ -1,6 +1,6 @@
 # MattFiler/OpenCAGE
 
-⭐ 369 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MattFiler/OpenCAGE) · [官网](http://opencage.co.uk) · 个人维护
+⭐ 370 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MattFiler/OpenCAGE) · [官网](http://opencage.co.uk) · 个人维护
 
 **《异形：隔离》的开源 Mod 制作工具包**
 
@@ -47,12 +47,12 @@ OpenCAGE 是面向 Alien: Isolation 的开源 Mod 工具包，提供 3D 关卡�
 ```mermaid
 xychart-beta
     title "MattFiler/OpenCAGE 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 363 --> 370
-    line [364, 365, 366, 368, 369, 369]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 363 --> 371
+    line [364, 365, 366, 368, 369, 370]
 ```
 
-2026-11-21 364 → 2026-12-20 369（+5）
+2026-11-22 364 → 2026-12-21 370（+6）
 
 
 ---

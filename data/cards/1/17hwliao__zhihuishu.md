@@ -1,6 +1,6 @@
 # 17hwliao/zhihuishu
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/17hwliao/zhihuishu) · [官网](https://github.com/17hwliao/zhihuishu/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **智慧树知到课程掌握度自动答题油猴脚本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # eegdash/EEGDash
 
-⭐ 97 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
+⭐ 98 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/eegdash/EEGDash) · [官网](http://eegdash.org/) · 组织维护
 
 **面向脑电研究者的 950+ 数据集目录与 PyTorch 加载库**
 
@@ -45,12 +45,12 @@ EEG-Dash 是一个数据共享档案与 Python 库：索引来自 OpenNeuro、NE
 ```mermaid
 xychart-beta
     title "eegdash/EEGDash 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 92 --> 98
-    line [93, 96, 97, 97]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 92 --> 99
+    line [93, 96, 97, 98]
 ```
 
-2026-11-21 93 → 2026-12-20 97（+4）
+2026-11-22 93 → 2026-12-21 98（+5）
 
 
 ---

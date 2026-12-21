@@ -1,6 +1,6 @@
 # Nasef2017/Bathymetrix-AI
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/Nasef2017/Bathymetrix-AI) · 个人维护
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Nasef2017/Bathymetrix-AI) · 个人维护
 
 **面向科研人员的 QGIS 卫星测深工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nasef2017/Bathymetrix-AI 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-21 24 → 2026-12-20 25（+1）
+2026-11-22 24 → 2026-12-21 25（+1）
 
 
 ---

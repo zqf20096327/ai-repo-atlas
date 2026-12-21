@@ -45,12 +45,12 @@ pyclustertend 是专注聚类倾向评估的 Python 包：判断对给定数据�
 ```mermaid
 xychart-beta
     title "lachhebo/pyclustertend 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-21 51 → 2026-12-20 51（+0）
+2026-11-22 51 → 2026-12-21 51（+0）
 
 
 ---

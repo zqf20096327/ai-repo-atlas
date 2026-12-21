@@ -1,6 +1,6 @@
 # chuongmep/bim-skills
 
-⭐ 88 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
 
 **给 AI agent 提供 BIM/AEC 团队知识的 140+ 技能包**
 
@@ -40,6 +40,18 @@
 > L1: bim-skills: 140+ AI agent skills for BIM, AEC and the office
 > L8: **Give your AI agent the know-how of a whole BIM team.**
 > L10: from modelling to facility management, in any agent that reads Agent Skills.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chuongmep/bim-skills 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 87 --> 94
+    line [88, 93]
+```
+
+2026-12-20 88 → 2026-12-21 93（+5）
 
 
 ---

@@ -41,6 +41,18 @@ Windows 独立 .exe 桌面软件，通过 Google Cloud CLI（ADC）授权与 SSH
 > L5: 它把「抢卡连接 → 云端拉取权重到 Google Drive → 严格清单校验 → 锁定版本一键部署 → 本地创作与成品回传」封装进一套清爽、大字号、零黑盒的桌面界面中——**无需手动打开 Colab 网页运行 `.ipynb` 单
 > L9: - **已实机完整验收的模型**：首个正式版（`v1.0.0`）目前仅在真实 Windows + Google Colab（NVIDIA L4）环境中完整端到端实测并验收了 **`MiniMax H3 (INT8)`**（720p 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shakacreate/bettercolab 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `34ed0f930eef` · [字段定义](../../DATASET.md)*

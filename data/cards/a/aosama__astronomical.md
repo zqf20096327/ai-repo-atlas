@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **让 Apple Silicon Mac 在内存上限内运行超内存大模型的应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aosama/astronomical 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20"]
+    title "aosama/astronomical 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 27 --> 34
-    line [28, 29, 31, 32, 33]
+    line [28, 29, 31, 32, 33, 33]
 ```
 
-2026-11-21 28 → 2026-12-20 33（+5）
+2026-11-22 28 → 2026-12-21 33（+5）
 
 
 ---

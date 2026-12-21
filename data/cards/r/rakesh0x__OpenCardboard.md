@@ -1,6 +1,6 @@
 # rakesh0x/OpenCardboard
 
-⭐ 108 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/rakesh0x/OpenCardboard) · 个人维护
+⭐ 107 · TypeScript · MIT · 推送 2026-10-04 · [GitHub](https://github.com/rakesh0x/OpenCardboard) · 个人维护
 
 **本地优先的对话式 AI 视频剪辑桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rakesh0x/OpenCardboard 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-20"]
+    title "rakesh0x/OpenCardboard 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-21"]
     y-axis "stars" 105 --> 109
-    line [107, 106, 107, 106, 107, 108, 108]
+    line [106, 107, 106, 107, 108, 107]
 ```
 
-2026-11-21 107 → 2026-12-20 108（+1）
+2026-11-22 106 → 2026-12-21 107（+1）
 
 
 ---

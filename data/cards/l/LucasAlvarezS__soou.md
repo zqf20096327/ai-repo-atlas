@@ -1,6 +1,6 @@
 # LucasAlvarezS/soou
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LucasAlvarezS/soou) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LucasAlvarezS/soou) · 个人维护
 
 **给 AI agent 的本地第二大脑，附任务分类与编排**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LucasAlvarezS/soou 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 7 --> 13
-    line [8, 9, 10, 11, 10, 11, 12, 12]
+    title "LucasAlvarezS/soou 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 8 --> 14
+    line [9, 10, 11, 10, 11, 12, 13]
 ```
 
-2026-11-21 8 → 2026-12-20 12（+4）
+2026-11-22 9 → 2026-12-21 13（+4）
 
 
 ---

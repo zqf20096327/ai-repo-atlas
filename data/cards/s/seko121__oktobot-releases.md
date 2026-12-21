@@ -1,6 +1,6 @@
 # seko121/oktobot-releases
 
-⭐ 9 · 推送 2026-12-02 · [GitHub](https://github.com/seko121/oktobot-releases) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **安卓端 AI agent：代用户操作手机完成任务**
 

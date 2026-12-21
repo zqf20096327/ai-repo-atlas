@@ -40,6 +40,18 @@
 > L3: > A curated list of awesome poker tools, bots, lessons, streaming and analyses :clubs: :diamonds: :hearts: :spades:
 > L120: - (Single) Deep CFR - A scalable implementation of Deep CFR and its successor Single Deep CFR (SD-CFR).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "apehex/awesome-poker 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 431 --> 433
+    line [432, 432]
+```
+
+2026-12-20 432 → 2026-12-21 432（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5e9fe8c96f5c` · [字段定义](../../DATASET.md)*

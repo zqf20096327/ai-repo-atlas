@@ -1,6 +1,6 @@
 # swarm-subnet/swarm
 
-⭐ 46 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/swarm-subnet/swarm) · [官网](https://swarm124.com/) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/swarm-subnet/swarm) · [官网](https://swarm124.com/) · 组织维护
 
 **无人机自主导航 AI 竞技场：训练模型并上榜**
 
@@ -47,12 +47,12 @@ Swarm 是运行在 Bittensor 网络（Subnet 124）上的开放竞赛平台：�
 ```mermaid
 xychart-beta
     title "swarm-subnet/swarm 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-15", "2026-12-21"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 46]
 ```
 
-2026-11-21 44 → 2026-12-20 46（+2）
+2026-11-22 44 → 2026-12-21 46（+2）
 
 
 ---

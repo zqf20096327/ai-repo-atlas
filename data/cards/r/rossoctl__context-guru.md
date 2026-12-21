@@ -1,6 +1,6 @@
 # rossoctl/context-guru
 
-⭐ 79 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rossoctl/context-guru) · [官网](https://rossoctl.github.io/context-guru/) · 个人维护
+⭐ 79 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rossoctl/context-guru) · [官网](https://rossoctl.github.io/context-guru/) · 个人维护
 
 **为 AI 编码代理做上下文与缓存优化以降低 token 成本**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rossoctl/context-guru 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 74 --> 80
-    line [75, 76, 77, 78, 79, 79]
+    title "rossoctl/context-guru 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79, 79]
 ```
 
-2026-11-21 75 → 2026-12-20 79（+4）
+2026-11-22 76 → 2026-12-21 79（+3）
 
 
 ---

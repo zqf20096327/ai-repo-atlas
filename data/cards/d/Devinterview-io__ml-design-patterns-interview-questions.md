@@ -44,12 +44,12 @@ Devinterview.io 维护的机器学习设计模式面试问答仓库，收录 70 
 ```mermaid
 xychart-beta
     title "Devinterview-io/ml-design-patterns-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-21 23 → 2026-12-20 24（+1）
+2026-11-22 23 → 2026-12-21 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # circuitvalley/CHC5_Open_Camera
 
-⭐ 135 · C · 推送 2026-12-12 · [GitHub](https://github.com/circuitvalley/CHC5_Open_Camera) · [官网](https://www.circuitvalley.com) · 个人维护
+⭐ 136 · C · 推送 2026-12-12 · [GitHub](https://github.com/circuitvalley/CHC5_Open_Camera) · [官网](https://www.circuitvalley.com) · 个人维护
 
 **开源机器视觉相机：FPGA ISP、可换镜头、多 Sony 传感器**
 
@@ -45,12 +45,12 @@ CircuitValley 开发的开源机器视觉相机系统，采用 FPGA 实现 ISP�
 ```mermaid
 xychart-beta
     title "circuitvalley/CHC5_Open_Camera 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 126 --> 136
-    line [127, 128, 129, 130, 131, 132, 133, 134, 135, 135]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 126 --> 137
+    line [127, 128, 129, 130, 131, 132, 133, 134, 135, 136]
 ```
 
-2026-11-21 127 → 2026-12-20 135（+8）
+2026-11-22 127 → 2026-12-21 136（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # Marco-Christiani/Zigrad
 
-⭐ 199 · Zig · LGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Marco-Christiani/Zigrad) · [官网](http://zigrad.datatician.io/) · 个人维护
+⭐ 199 · Zig · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Marco-Christiani/Zigrad) · [官网](http://zigrad.datatician.io/) · 个人维护
 
 **Zig 编写的深度学习框架，基于自动微分引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Marco-Christiani/Zigrad 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
     y-axis "stars" 197 --> 200
     line [198, 199, 199]
 ```
 
-2026-11-21 198 → 2026-12-20 199（+1）
+2026-11-22 198 → 2026-12-21 199（+1）
 
 
 ---

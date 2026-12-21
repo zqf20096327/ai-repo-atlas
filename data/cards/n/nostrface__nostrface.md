@@ -1,6 +1,6 @@
 # nostrface/nostrface
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nostrface/nostrface) · [官网](https://nostrface.co) · 个人维护
 
 **面向开源权重模型的抗审查发布与发现层（Nostr+BitTorrent）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nostrface/nostrface 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "nostrface/nostrface 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 12 --> 64
-    line [16, 39, 46, 55, 58, 60]
+    line [16, 39, 46, 55, 58, 60, 60]
 ```
 
-2026-12-14 16 → 2026-12-20 60（+44）
+2026-12-14 16 → 2026-12-21 60（+44）
 
 
 ---

@@ -45,12 +45,12 @@ MergeWatch 是一个可自托管（Docker 三服务）或使用 SaaS 的 GitHub 
 ```mermaid
 xychart-beta
     title "mergewatch/mergewatch.ai 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 25 --> 28
     line [27, 26, 26]
 ```
 
-2026-11-21 27 → 2026-12-20 26（-1）
+2026-11-22 27 → 2026-12-21 26（-1）
 
 
 ---

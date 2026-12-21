@@ -1,6 +1,6 @@
 # Paul-B98/lecture-ai-basics
 
-⭐ 17 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/Paul-B98/lecture-ai-basics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 入门课程的讲义与实践内容仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

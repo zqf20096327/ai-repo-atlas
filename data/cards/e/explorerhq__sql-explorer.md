@@ -1,6 +1,6 @@
 # explorerhq/sql-explorer
 
-⭐ 2,874 · Python · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/explorerhq/sql-explorer) · [官网](https://www.sqlexplorer.io) · 组织维护
+⭐ 2,874 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/explorerhq/sql-explorer) · [官网](https://www.sqlexplorer.io) · 组织维护
 
 **面向 Django 的 SQL 查询与报表工具，含 AI SQL 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "explorerhq/sql-explorer 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-06", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
     y-axis "stars" 2873 --> 2876
     line [2875, 2874, 2874]
 ```
 
-2026-11-21 2,875 → 2026-12-20 2,874（-1）
+2026-11-22 2,875 → 2026-12-21 2,874（-1）
 
 
 ---

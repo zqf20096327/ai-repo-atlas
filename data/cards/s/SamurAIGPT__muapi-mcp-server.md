@@ -1,6 +1,6 @@
 # SamurAIGPT/muapi-mcp-server
 
-⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SamurAIGPT/muapi-mcp-server) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-mcp-server) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SamurAIGPT/muapi-mcp-server) · [官网](https://muapi.ai?utm_source=github&utm_medium=about&utm_campaign=muapi-mcp-server) · 组织维护
 
 **将 muapi.ai 百余个生成模型接入 MCP 客户端的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SamurAIGPT/muapi-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "SamurAIGPT/muapi-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-21 13 → 2026-12-20 14（+1）
+2026-11-22 13 → 2026-12-21 15（+2）
 
 
 ---

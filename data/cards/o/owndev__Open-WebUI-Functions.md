@@ -1,6 +1,6 @@
 # owndev/Open-WebUI-Functions
 
-⭐ 398 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/owndev/Open-WebUI-Functions) · [官网](https://openwebui.com/u/owndev) · 个人维护
+⭐ 399 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/owndev/Open-WebUI-Functions) · [官网](https://openwebui.com/u/owndev) · 个人维护
 
 **扩展 Open WebUI 的 Python 函数集：接入 Azure AI、N8N、Gemini 等外部服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "owndev/Open-WebUI-Functions 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 393 --> 399
-    line [395, 394, 395, 396, 397, 396, 395, 397, 398]
+    title "owndev/Open-WebUI-Functions 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 393 --> 400
+    line [395, 394, 395, 396, 397, 396, 395, 397, 398, 399]
 ```
 
-2026-11-21 395 → 2026-12-20 398（+3）
+2026-11-22 395 → 2026-12-21 399（+4）
 
 
 ---

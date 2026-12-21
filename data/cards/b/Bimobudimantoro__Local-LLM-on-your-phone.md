@@ -1,6 +1,6 @@
 # Bimobudimantoro/Local-LLM-on-your-phone
 
-⭐ 7 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/Bimobudimantoro/Local-LLM-on-your-phone) · 个人维护
+⭐ 8 · Shell · 推送 2026-12-15 · [GitHub](https://github.com/Bimobudimantoro/Local-LLM-on-your-phone) · 个人维护
 
 **在 Android 手机 Termux 上离线运行本地 LLM agent 的安装套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bimobudimantoro/Local-LLM-on-your-phone 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 4 --> 8
-    line [5, 7, 7]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 4 --> 9
+    line [5, 7, 8]
 ```
 
-2026-12-17 5 → 2026-12-20 7（+2）
+2026-12-17 5 → 2026-12-21 8（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # markusleben/ha-nova
 
-⭐ 20 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/markusleben/ha-nova) · [官网](https://hanova.app) · 个人维护
 
 **让 Claude/ChatGPT 等 AI 安全操控 Home Assistant 的桥接工具**
 
@@ -46,12 +46,12 @@ HA NOVA 在 AI 应用与 Home Assistant 之间提供一层安全连接：简单�
 ```mermaid
 xychart-beta
     title "markusleben/ha-nova 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

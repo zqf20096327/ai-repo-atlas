@@ -1,6 +1,6 @@
 # CopilotKit/open-research-ANA
 
-⭐ 440 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/CopilotKit/open-research-ANA) · [官网](https://open-research-ana.vercel.app) · 组织维护
+⭐ 440 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/CopilotKit/open-research-ANA) · [官网](https://open-research-ana.vercel.app) · 组织维护
 
 **演示用 AI 研究画布应用：实时搜索加人机协同**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "CopilotKit/open-research-ANA 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-30", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-21"]
     y-axis "stars" 433 --> 441
     line [434, 435, 436, 437, 439, 440, 440]
 ```
 
-2026-11-21 434 → 2026-12-20 440（+6）
+2026-11-22 434 → 2026-12-21 440（+6）
 
 
 ---

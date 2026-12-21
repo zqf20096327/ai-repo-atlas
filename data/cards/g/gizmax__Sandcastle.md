@@ -1,6 +1,6 @@
 # gizmax/Sandcastle
 
-⭐ 95 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/gizmax/Sandcastle) · [官网](https://sandcastle-ai.eu) · 组织维护
+⭐ 96 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/gizmax/Sandcastle) · [官网](https://sandcastle-ai.eu) · 组织维护
 
 **面向主权与合规场景的开源 AI agent 工作流编排器**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "gizmax/Sandcastle 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 90 --> 96
-    line [91, 93, 95, 93, 94, 95, 95]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 90 --> 97
+    line [91, 93, 95, 93, 94, 95, 96]
 ```
 
-2026-11-21 91 → 2026-12-20 95（+4）
+2026-11-22 91 → 2026-12-21 96（+5）
 
 
 ---

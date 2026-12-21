@@ -1,6 +1,6 @@
 # Rastrian/DiscordMCP
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Rastrian/DiscordMCP) · [官网](https://blog.rastrian.dev/post/discordmcp-controlling-servers-through-mcp) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Rastrian/DiscordMCP) · [官网](https://blog.rastrian.dev/post/discordmcp-controlling-servers-through-mcp) · 个人维护
 
 **把 Discord 操作暴露为 MCP 工具的多服务器控制平面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Rastrian/DiscordMCP 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 12
     line [11, 10, 10]
 ```
 
-2026-11-21 11 → 2026-12-20 10（-1）
+2026-11-22 11 → 2026-12-21 10（-1）
 
 
 ---

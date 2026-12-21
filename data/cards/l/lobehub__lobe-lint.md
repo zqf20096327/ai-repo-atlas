@@ -1,6 +1,6 @@
 # lobehub/lobe-lint
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lobehub/lobe-lint) · [官网](https://lint.lobehub.com/) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lobehub/lobe-lint) · [官网](https://lint.lobehub.com/) · 组织维护
 
 **给 JS/TS 项目一键接入 LobeHub 代码规范套件的工具包**
 
@@ -46,12 +46,12 @@ LobeHub 开源的共享配置集合：ESLint、Prettier、Stylelint、Commitlint
 ```mermaid
 xychart-beta
     title "lobehub/lobe-lint 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-21 45 → 2026-12-20 45（+0）
+2026-11-22 45 → 2026-12-21 45（+0）
 
 
 ---

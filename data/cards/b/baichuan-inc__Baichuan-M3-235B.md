@@ -1,6 +1,6 @@
 # baichuan-inc/Baichuan-M3-235B
 
-⭐ 264 · Python · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/baichuan-inc/Baichuan-M3-235B) · 组织维护 · 中文 README
+⭐ 265 · Python · Apache-2.0 · 推送 2026-02-09 · [GitHub](https://github.com/baichuan-inc/Baichuan-M3-235B) · 组织维护 · 中文 README
 
 **面向临床决策的 235B 医疗增强大语言模型，供医疗场景部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baichuan-inc/Baichuan-M3-235B 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-14", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-14", "2026-12-16", "2026-12-21"]
     y-axis "stars" 263 --> 266
-    line [265, 264, 265, 264, 264]
+    line [265, 264, 265, 264, 265]
 ```
 
-2026-11-21 265 → 2026-12-20 264（-1）
+2026-11-22 265 → 2026-12-21 265（+0）
 
 
 ---

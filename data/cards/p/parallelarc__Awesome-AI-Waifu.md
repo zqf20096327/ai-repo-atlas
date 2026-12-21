@@ -1,6 +1,6 @@
 # parallelarc/Awesome-AI-Waifu
 
-⭐ 23 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/parallelarc/Awesome-AI-Waifu) · 个人维护
+⭐ 23 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/parallelarc/Awesome-AI-Waifu) · 个人维护
 
 **构建自托管 AI Waifu 个人 Agent 的开源资源清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "parallelarc/Awesome-AI-Waifu 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "parallelarc/Awesome-AI-Waifu 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 21 --> 24
-    line [22, 23]
+    line [22, 23, 23]
 ```
 
-2026-11-21 22 → 2026-12-20 23（+1）
+2026-11-22 22 → 2026-12-21 23（+1）
 
 
 ---

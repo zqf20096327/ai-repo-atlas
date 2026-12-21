@@ -1,6 +1,6 @@
 # sesantanajr/hermes-atlas-evolution
 
-⭐ 35 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sesantanajr/hermes-atlas-evolution) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sesantanajr/hermes-atlas-evolution) · 个人维护
 
 **Hermes Agent 的日常体检、错误学习与可撤销维护插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sesantanajr/hermes-atlas-evolution 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 38
-    line [5, 21, 26, 32, 33, 34, 35]
+    title "sesantanajr/hermes-atlas-evolution 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 39
+    line [5, 21, 26, 32, 33, 34, 35, 36]
 ```
 
-2026-12-07 5 → 2026-12-20 35（+30）
+2026-12-07 5 → 2026-12-21 36（+31）
 
 
 ---

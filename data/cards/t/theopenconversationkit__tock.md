@@ -1,6 +1,6 @@
 # theopenconversationkit/tock
 
-⭐ 612 · Kotlin · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/theopenconversationkit/tock) · [官网](https://doc.tock.ai) · 组织维护
+⭐ 612 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/theopenconversationkit/tock) · [官网](https://doc.tock.ai) · 组织维护
 
 **开源对话式 AI 平台：构建带 RAG 与 NLP 的聊天机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "theopenconversationkit/tock 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 610 --> 613
     line [611, 612, 611, 612, 612]
 ```
 
-2026-11-21 611 → 2026-12-20 612（+1）
+2026-11-22 611 → 2026-12-21 612（+1）
 
 
 ---

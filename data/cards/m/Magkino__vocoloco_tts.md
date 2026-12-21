@@ -1,6 +1,6 @@
 # Magkino/vocoloco_tts
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Magkino/vocoloco_tts) · [官网](https://magkino.github.io/vocoloco_tts/) · 个人维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Magkino/vocoloco_tts) · [官网](https://magkino.github.io/vocoloco_tts/) · 个人维护
 
 **浏览器内本地运行的文本转语音与声音克隆 Web 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Magkino/vocoloco_tts 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20"]
+    title "Magkino/vocoloco_tts 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21"]
     y-axis "stars" 21 --> 27
-    line [22, 23, 24, 26, 25]
+    line [22, 23, 24, 26, 25, 25]
 ```
 
-2026-11-21 22 → 2026-12-20 25（+3）
+2026-11-22 22 → 2026-12-21 25（+3）
 
 
 ---

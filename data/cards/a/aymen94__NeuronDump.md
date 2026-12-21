@@ -1,6 +1,6 @@
 # aymen94/NeuronDump
 
-⭐ 25 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/aymen94/NeuronDump) · [官网](http://aymen.xyz/NeuronDump/) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/aymen94/NeuronDump) · [官网](http://aymen.xyz/NeuronDump/) · 个人维护
 
 **检视本地 GGUF 模型内部结构并可裁剪瘦身新 GGUF 的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aymen94/NeuronDump 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 19 --> 26
-    line [20, 22, 23, 24, 25, 25]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 19 --> 27
+    line [20, 22, 23, 24, 25, 26]
 ```
 
-2026-11-21 20 → 2026-12-20 25（+5）
+2026-11-22 20 → 2026-12-21 26（+6）
 
 
 ---

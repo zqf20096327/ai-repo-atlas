@@ -1,6 +1,6 @@
 # mfzeidan/localcpa
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mfzeidan/localcpa) · [官网](https://pypi.org/project/localcpa/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/mfzeidan/localcpa) · [官网](https://github.com/mfzeidan/localcpa/releases/latest) · 个人维护
 
 **全本地零依赖的记账与 CPA 会计 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mfzeidan/localcpa 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-20 3（+0）
+2026-12-10 3 → 2026-12-21 3（+0）
 
 
 ---

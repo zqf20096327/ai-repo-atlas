@@ -1,6 +1,6 @@
 # heaven-hm/awesome-reverse-engineered-games
 
-⭐ 41 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/heaven-hm/awesome-reverse-engineered-games) · 个人维护
+⭐ 40 · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/heaven-hm/awesome-reverse-engineered-games) · 个人维护
 
 **AI 辅助逆向工程/反编译/重建游戏的案例清单与指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heaven-hm/awesome-reverse-engineered-games 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 35 --> 42
-    line [36, 37, 38, 39, 41, 41]
+    line [36, 37, 38, 39, 41, 40]
 ```
 
-2026-11-21 36 → 2026-12-20 41（+5）
+2026-11-22 36 → 2026-12-21 40（+4）
 
 
 ---

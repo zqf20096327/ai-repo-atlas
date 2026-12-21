@@ -1,6 +1,6 @@
 # pheonix-delta/axiom-voice-agent
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/pheonix-delta/axiom-voice-agent) · 个人维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-05-24 · [GitHub](https://github.com/pheonix-delta/axiom-voice-agent) · 个人维护
 
 **面向机器人/边缘设备的离线低延迟语音助手**
 
@@ -46,12 +46,12 @@ AXIOM 是为机器人与边缘环境构建的语音代理：通过 WebSocket 实
 ```mermaid
 xychart-beta
     title "pheonix-delta/axiom-voice-agent 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 147 --> 159
-    line [148, 149, 150, 151, 157, 158, 158]
+    x-axis ["2026-11-14", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 147 --> 161
+    line [148, 149, 150, 151, 157, 158, 160]
 ```
 
-2026-11-13 148 → 2026-12-20 158（+10）
+2026-11-14 148 → 2026-12-21 160（+12）
 
 
 ---

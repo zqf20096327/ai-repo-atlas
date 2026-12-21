@@ -1,6 +1,6 @@
 # daradija/logitration
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/daradija/logitration) · [官网](https://logitration.com) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/daradija/logitration) · [官网](https://logitration.com) · 个人维护
 
 **用 Prolog 规则控制 agent、由 LLM 做语言转写的对话代理工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daradija/logitration 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-20 3（+0）
+2026-12-02 3 → 2026-12-21 4（+1）
 
 
 ---

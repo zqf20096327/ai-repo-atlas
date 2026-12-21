@@ -1,10 +1,10 @@
 # NVIDIA/aerial-cuda-accelerated-ran
 
-⭐ 844 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
+⭐ 855 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/aerial-cuda-accelerated-ran) · [官网](https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/index.html) · 组织维护
 
-**面向开发者的 GPU 加速 5G/6G gNB 软件开发套件**
+**在 NVIDIA GPU 平台构建 5G/6G gNB 软件的 SDK**
 
-NVIDIA AI Aerial 组合中的开源 SDK，用于在 NVIDIA 加速计算平台上构建符合 3GPP 与 O-RAN 规范的 5G/6G gNB 软件。包含 CUDA 物理层 cuPHY（LDPC/Polar 编码、调制、MIMO、信道估计）、L2 调度器加速 cuMAC、面向 AI/ML 研究的 Python 绑定 pyAerial（可配合 TensorFlow 与 Sionna）、MATLAB 波形生成工具 5GModel，以及基于 Docker 的容器化开发环境；单元测试通过容器内 CTest 在带 NVIDIA GPU 的服务器上运行。
+NVIDIA Aerial CUDA-Accelerated RAN 是构建符合 3GPP 与 O-RAN 规范的 5G/6G gNB 软件的 SDK，属 NVIDIA AI Aerial 组合的一部分。包含基于 CUDA 的 5G 物理层处理（LDPC/Polar 编码、调制、MIMO、信道估计）、L2 MAC 调度器加速、面向 AI/ML 研究的 Python 绑定 pyAerial（可与 TensorFlow/Sionna 集成）、基于 MATLAB 的 5G 波形生成与测试向量工具，以及 Docker 容器化开发部署环境。测试需在配备 NVIDIA GPU 的服务器容器内通过 CTest 运行；项目当前不接受社区贡献。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ NVIDIA AI Aerial 组合中的开源 SDK，用于在 NVIDIA 加速计算平台上
 
 ## 能力要点
 
-- GPU 加速 5G 物理层（cuPHY）与 L2 调度器（cuMAC）
-- pyAerial Python 绑定支持 AI/ML 研究并集成 TensorFlow/Sionna
-- MATLAB 5G 波形生成与测试向量工具 5GModel
-- 容器化开发部署环境，镜像由本仓库构建
+- cuPHY：CUDA 实现的 5G NR 物理层处理（LDPC/Polar、MIMO、信道估计）
+- cuMAC：L2 MAC 调度器资源分配加速
+- pyAerial：Python API，支持与 TensorFlow/Sionna 集成做 AI/ML 研究
+- Docker 容器化环境，镜像由本仓库构建
 
 ## 适用场景
 
-- 构建符合 3GPP/O-RAN 的 5G gNB 软件
-- 用 pyAerial 做 5G 物理层 AI/ML 研究
-- 生成 5G 测试向量进行一致性测试
+- 在 NVIDIA GPU 服务器上开发与测试 5G gNB 物理层/调度层软件
+- 用 pyAerial 做 5G 物理层相关的 AI/ML 研究
+- 生成符合 3GPP 规范的 5G 波形测试向量
 
 ## 场景标签
 
- · 领域:通信/无线接入网络
+ · 领域:电信/无线网络基础设施
 
 ## 证据(README 行号)
 
-> L1: # NVIDIA Aerial™ CUDA-Accelerated RAN
-> L18: - **GPU-Accelerated 5G PHY (cuPHY)**: CUDA-based physical layer processing for 5G NR including channel coding (LDPC
-> L22: - **Containerized Environment**: Docker-based development and deployment; the container image is built from this re
+> L17: The **Aerial CUDA-Accelerated RAN** SDK includes:
+> L19: - **GPU-Accelerated 5G PHY (cuPHY)**: CUDA-based physical layer processing for 5G NR including channel coding (LDPC
+> L53: The control-plane (cuPHY-CP) unit and integration tests run with CTest inside the container, on a server with an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/aerial-cuda-accelerated-ran 星数(近 19 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 422 --> 882
-    line [460, 462, 464, 465, 468, 470, 475, 569, 660, 717, 735, 750, 769, 780, 796, 803, 821, 832, 844]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 423 --> 894
+    line [462, 464, 465, 468, 470, 475, 569, 660, 717, 735, 750, 769, 780, 796, 803, 821, 832, 844, 855]
 ```
 
-2026-11-21 460 → 2026-12-20 844（+384）
+2026-11-22 462 → 2026-12-21 855（+393）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3eb115d33468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `02a0ce854b5b` · [字段定义](../../DATASET.md)*

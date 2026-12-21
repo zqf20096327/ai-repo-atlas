@@ -1,6 +1,6 @@
 # dilolabs/nosia-nano
 
-⭐ 4 · Cuda · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dilolabs/nosia-nano) · [官网](https://nosia.ai) · 组织维护
+⭐ 4 · Cuda · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dilolabs/nosia-nano) · 组织维护
 
 **单台 DGX Spark 上运行 NemoChonk Nano 的 Rust/CUDA 推理引擎**
 
@@ -40,6 +40,18 @@
 > L4: on one **NVIDIA DGX Spark GB10**. The Rust/CUDA engine serves an
 > L5: OpenAI-compatible API and a CLI. It supports streamed function calls,
 > L11: Neither runtime requires Python, PyTorch or vLLM.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dilolabs/nosia-nano 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # eclaire-labs/eclaire
 
-⭐ 933 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/eclaire-labs/eclaire) · [官网](https://eclaire.co) · 组织维护
+⭐ 934 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/eclaire-labs/eclaire) · [官网](https://eclaire.co) · 组织维护
 
 **本地优先的自托管 AI 助手：统一管理任务、笔记、文档、照片与书签**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "eclaire-labs/eclaire 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 924 --> 934
-    line [925, 927, 928, 930, 929, 930, 932, 933]
+    title "eclaire-labs/eclaire 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 924 --> 935
+    line [925, 927, 928, 930, 929, 930, 932, 933, 934]
 ```
 
-2026-11-21 925 → 2026-12-20 933（+8）
+2026-11-22 925 → 2026-12-21 934（+9）
 
 
 ---

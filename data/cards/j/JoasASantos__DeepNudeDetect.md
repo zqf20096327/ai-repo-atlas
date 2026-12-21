@@ -1,6 +1,6 @@
 # JoasASantos/DeepNudeDetect
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-01-03 · [GitHub](https://github.com/JoasASantos/DeepNudeDetect) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-01-03 · [GitHub](https://github.com/JoasASantos/DeepNudeDetect) · 个人维护
 
 **检测深度伪造/Deepnude/NSFW 图片并提供图像保护的开源系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoasASantos/DeepNudeDetect 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 27（+1）
 
 
 ---

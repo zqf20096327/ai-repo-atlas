@@ -1,6 +1,6 @@
 # 1shiharat/awesome-agent-clients
 
-⭐ 27 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/1shiharat/awesome-agent-clients) · [官网](https://github.com/1shiharat/awesome-agent-clients#readme) · 个人维护 · 中文 README
+⭐ 26 · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/1shiharat/awesome-agent-clients) · [官网](https://github.com/1shiharat/awesome-agent-clients#readme) · 个人维护 · 中文 README
 
 **面向开发者的 AI 编码 agent 客户端与编排器策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1shiharat/awesome-agent-clients 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 16 --> 28
-    line [17, 21, 22, 23, 24, 25, 26, 27, 27]
+    line [17, 21, 22, 23, 24, 25, 26, 27, 26]
 ```
 
-2026-11-21 17 → 2026-12-20 27（+10）
+2026-11-22 17 → 2026-12-21 26（+9）
 
 
 ---

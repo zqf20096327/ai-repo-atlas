@@ -1,6 +1,6 @@
 # wingkit123/MMU-Academic-Agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/wingkit123/MMU-Academic-Agent) · [官网](https://wingkit123.github.io/MMU-Academic-Agent/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wingkit123/MMU-Academic-Agent) · [官网](https://wingkit123.github.io/MMU-Academic-Agent/) · 个人维护
 
 **为 MMU 学生把课业门户接入本地 MCP 服务器与 Google 日历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wingkit123/MMU-Academic-Agent 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 5, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-20 6（+3）
+2026-12-12 3 → 2026-12-21 6（+3）
 
 
 ---

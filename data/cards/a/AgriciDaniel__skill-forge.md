@@ -1,6 +1,6 @@
 # AgriciDaniel/skill-forge
 
-⭐ 196 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/skill-forge) · [官网](https://agricidaniel.com) · 个人维护
+⭐ 197 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/skill-forge) · [官网](https://agricidaniel.com) · 个人维护
 
 **为开发者设计、构建与发布 Claude Code 技能的技能工程工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/skill-forge 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 188 --> 197
-    line [189, 190, 193, 194, 195, 194, 196, 196]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 188 --> 198
+    line [189, 190, 193, 194, 195, 194, 196, 197]
 ```
 
-2026-11-21 189 → 2026-12-20 196（+7）
+2026-11-22 189 → 2026-12-21 197（+8）
 
 
 ---

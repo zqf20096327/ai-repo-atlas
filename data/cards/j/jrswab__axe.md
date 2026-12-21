@@ -1,6 +1,6 @@
 # jrswab/axe
 
-⭐ 920 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
+⭐ 921 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
 **面向开发者的 TOML 定义式单用途 LLM agent CLI 运行器**
 
@@ -45,13 +45,13 @@ Axe 用 Go 编写，以 Unix 工具哲学组织 LLM agent：每个 agent 在 TOM
 
 ```mermaid
 xychart-beta
-    title "jrswab/axe 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 912 --> 921
-    line [913, 914, 915, 918, 919, 920]
+    title "jrswab/axe 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 912 --> 922
+    line [913, 914, 915, 918, 919, 920, 921]
 ```
 
-2026-11-21 913 → 2026-12-20 920（+7）
+2026-11-22 913 → 2026-12-21 921（+8）
 
 
 ---

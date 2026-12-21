@@ -44,13 +44,13 @@ Flask Web 应用：用户在浏览器中对本地目录图片做两两比较，�
 
 ```mermaid
 xychart-beta
-    title "QuentinWach/image-ranker 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 92 --> 95
-    line [93, 94, 94]
+    title "QuentinWach/image-ranker 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 93 --> 95
+    line [94, 94]
 ```
 
-2026-11-21 93 → 2026-12-20 94（+1）
+2026-11-22 94 → 2026-12-21 94（+0）
 
 
 ---

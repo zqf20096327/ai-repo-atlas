@@ -1,6 +1,6 @@
 # PCS-PersonalContinuitySystem/PCS
 
-⭐ 27 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/PCS-PersonalContinuitySystem/PCS) · [官网](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · 组织维护
+⭐ 28 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/PCS-PersonalContinuitySystem/PCS) · [官网](https://pcs-personalcontinuitysystem.github.io/PCS-site/) · 组织维护
 
 **把 AI 对话、记忆与笔记保存在本机的 Windows 应用**
 
@@ -45,13 +45,13 @@ PCS 是一个免费的 Windows 桌面应用，运行在用户与 AI 服务之间
 
 ```mermaid
 xychart-beta
-    title "PCS-PersonalContinuitySystem/PCS 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 15 --> 28
-    line [16, 17, 18, 21, 22, 23, 24, 23, 27, 27]
+    title "PCS-PersonalContinuitySystem/PCS 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 16 --> 29
+    line [17, 18, 21, 22, 23, 24, 23, 27, 28]
 ```
 
-2026-11-21 16 → 2026-12-20 27（+11）
+2026-11-22 17 → 2026-12-21 28（+11）
 
 
 ---

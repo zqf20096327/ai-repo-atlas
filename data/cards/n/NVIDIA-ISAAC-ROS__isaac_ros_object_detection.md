@@ -45,12 +45,12 @@ NVIDIA Isaac ROS 的目标检测组件，包含 isaac_ros_rtdetr、isaac_ros_det
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_object_detection 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-21"]
     y-axis "stars" 204 --> 208
     line [206, 205, 207, 207]
 ```
 
-2026-11-21 206 → 2026-12-20 207（+1）
+2026-11-22 206 → 2026-12-21 207（+1）
 
 
 ---

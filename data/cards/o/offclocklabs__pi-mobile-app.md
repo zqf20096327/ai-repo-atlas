@@ -1,6 +1,6 @@
 # offclocklabs/pi-mobile-app
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/offclocklabs/pi-mobile-app) · 组织维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/offclocklabs/pi-mobile-app) · 组织维护
 
 **把本地 pi 编码 agent 装进口袋的手机客户端：PWA+APK 走局域网**
 
@@ -39,6 +39,18 @@
 
 > L17: **Pi Mobile** puts your local `pi` agent in your pocket. A `pi` extension attaches your sessions to a tiny **zero-d
 > L19: Watch replies stream, inspect thinking and tool calls live, answer `pi` dialogs from your phone — individually or f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "offclocklabs/pi-mobile-app 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-20 5 → 2026-12-21 8（+3）
 
 
 ---

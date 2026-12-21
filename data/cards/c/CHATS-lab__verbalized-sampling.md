@@ -1,6 +1,6 @@
 # CHATS-lab/verbalized-sampling
 
-⭐ 829 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/CHATS-lab/verbalized-sampling) · [官网](https://www.verbalized-sampling.com/) · 组织维护
+⭐ 830 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/CHATS-lab/verbalized-sampling) · [官网](https://www.verbalized-sampling.com/) · 组织维护
 
 **缓解 LLM 模式坍缩的免训练提示策略库：让输出多样性提升 2-3 倍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CHATS-lab/verbalized-sampling 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 826 --> 830
-    line [828, 827, 828, 827, 828, 829, 829]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 826 --> 831
+    line [828, 827, 828, 827, 828, 829, 830]
 ```
 
-2026-11-21 828 → 2026-12-20 829（+1）
+2026-11-22 828 → 2026-12-21 830（+2）
 
 
 ---

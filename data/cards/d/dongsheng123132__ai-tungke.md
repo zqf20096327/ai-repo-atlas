@@ -1,6 +1,6 @@
 # dongsheng123132/ai-tungke
 
-⭐ 31 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/dongsheng123132/ai-tungke) · [官网](https://www.hequbing.com/projects/ai-tungke) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/dongsheng123132/ai-tungke) · [官网](https://www.hequbing.com/projects/ai-tungke) · 个人维护 · 中文 README
 
 **给外贸 B2B 人员做 Google/高德地图数据挖掘与 AI 客户评分获客**
 
@@ -45,13 +45,13 @@ TUNGKE 探客是面向外贸 B2B 从业者的获客平台，本仓库仅为其 W
 
 ```mermaid
 xychart-beta
-    title "dongsheng123132/ai-tungke 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "dongsheng123132/ai-tungke 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-21 29 → 2026-12-20 31（+2）
+2026-11-22 30 → 2026-12-21 32（+2）
 
 
 ---

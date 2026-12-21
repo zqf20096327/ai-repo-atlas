@@ -1,6 +1,6 @@
 # LuoDi-Nate/financial-management
 
-⭐ 384 · Java · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
+⭐ 385 · Java · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
 
 **给家庭的月度资产自托管台账：全局图+真实年化+AI体检**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LuoDi-Nate/financial-management 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 377 --> 385
-    line [379, 378, 380, 381, 382, 383, 384, 384]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 377 --> 386
+    line [379, 378, 380, 381, 382, 383, 384, 385]
 ```
 
-2026-11-21 379 → 2026-12-20 384（+5）
+2026-11-22 379 → 2026-12-21 385（+6）
 
 
 ---

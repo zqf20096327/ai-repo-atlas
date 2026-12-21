@@ -1,6 +1,6 @@
 # conciv-dev/conciv
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/conciv-dev/conciv) · [官网](https://conciv.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/conciv-dev/conciv) · [官网](https://conciv.dev) · 组织维护
 
 **嵌入运行中应用的 AI 开发代理：聊天、操控页面、跑测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "conciv-dev/conciv 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-21"]
     y-axis "stars" 9 --> 13
     line [10, 12, 12]
 ```
 
-2026-12-10 10 → 2026-12-20 12（+2）
+2026-12-10 10 → 2026-12-21 12（+2）
 
 
 ---

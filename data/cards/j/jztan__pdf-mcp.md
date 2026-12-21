@@ -1,6 +1,6 @@
 # jztan/pdf-mcp
 
-⭐ 183 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jztan/pdf-mcp) · [官网](https://pdf-mcp.jztan.com) · 个人维护 · 中文 README
+⭐ 184 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jztan/pdf-mcp) · [官网](https://pdf-mcp.jztan.com) · 个人维护 · 中文 README
 
 **给 AI agent 用的 PDF 检索 MCP 服务器：页级证据核验答案**
 
@@ -46,12 +46,12 @@ pdf-mcp 是一个 MCP 服务器，让 Claude Code 等客户端 agent 搜索单�
 ```mermaid
 xychart-beta
     title "jztan/pdf-mcp 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 173 --> 184
-    line [174, 175, 176, 178, 180, 181, 183, 183]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 173 --> 185
+    line [174, 175, 176, 178, 180, 181, 183, 184]
 ```
 
-2026-11-21 174 → 2026-12-20 183（+9）
+2026-11-22 174 → 2026-12-21 184（+10）
 
 
 ---

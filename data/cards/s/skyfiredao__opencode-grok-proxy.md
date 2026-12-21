@@ -1,6 +1,6 @@
 # skyfiredao/opencode-grok-proxy
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/skyfiredao/opencode-grok-proxy) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/skyfiredao/opencode-grok-proxy) · 个人维护 · 中文 README
 
 **把 Grok CLI 接入 OpenCode 的本地代理，自动配置连接与模型列表**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skyfiredao/opencode-grok-proxy 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-20 3（+0）
+2026-12-04 3 → 2026-12-21 4（+1）
 
 
 ---

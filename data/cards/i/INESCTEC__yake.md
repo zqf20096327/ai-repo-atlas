@@ -1,6 +1,6 @@
 # INESCTEC/yake
 
-⭐ 1,896 · Jupyter Notebook · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/INESCTEC/yake) · [官网](https://inesctec.github.io/yake) · 组织维护
+⭐ 1,897 · Jupyter Notebook · NOASSERTION · 推送 2026-02-11 · [GitHub](https://github.com/INESCTEC/yake) · [官网](https://inesctec.github.io/yake) · 组织维护
 
 **无监督单文档关键词抽取库，免训练免语料**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "INESCTEC/yake 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 1894 --> 1897
-    line [1895, 1896, 1896]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 1894 --> 1898
+    line [1895, 1896, 1897]
 ```
 
-2026-11-21 1,895 → 2026-12-20 1,896（+1）
+2026-11-22 1,895 → 2026-12-21 1,897（+2）
 
 
 ---

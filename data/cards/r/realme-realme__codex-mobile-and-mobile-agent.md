@@ -1,6 +1,6 @@
 # realme-realme/codex-mobile-and-mobile-agent
 
-⭐ 3 · Dart · AGPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/realme-realme/codex-mobile-and-mobile-agent) · [官网](https://github.com/realme-realme/codex-mobile#readme) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Android 手机端 Agent 应用：让 GPT 操控手机与执行任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

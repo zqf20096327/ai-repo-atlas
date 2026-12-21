@@ -1,6 +1,6 @@
 # AnbumathiVendan/WhiteDictate
 
-⭐ 4 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AnbumathiVendan/WhiteDictate) · [官网](https://anbumathivendan.github.io/WhiteDictate/) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AnbumathiVendan/WhiteDictate) · [官网](https://anbumathivendan.github.io/WhiteDictate/) · 个人维护
 
 **macOS 本地语音听写应用，含 AI 后处理与 Markdown 笔记**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnbumathiVendan/WhiteDictate 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "AnbumathiVendan/WhiteDictate 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-19 3 → 2026-12-20 4（+1）
+2026-12-19 3 → 2026-12-21 4（+1）
 
 
 ---

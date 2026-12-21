@@ -47,12 +47,12 @@ ASCEND 是一个四层 DevSecOps 框架：第 1 层在 CI/CD 流水线中集成 
 ```mermaid
 xychart-beta
     title "venkatapgummadi/ascend 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-21 114 → 2026-12-20 114（+0）
+2026-11-22 114 → 2026-12-21 114（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # merefield/discourse-chatbot
 
-⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
+⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
 **为 Discourse 论坛提供带 RAG 问答的 AI 聊天插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "merefield/discourse-chatbot 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-11-21 86 → 2026-12-20 87（+1）
+2026-11-22 86 → 2026-12-21 87（+1）
 
 
 ---

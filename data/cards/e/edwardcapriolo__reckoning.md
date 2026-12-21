@@ -1,6 +1,6 @@
 # edwardcapriolo/reckoning
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/edwardcapriolo/reckoning) · 个人维护
+⭐ 51 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/edwardcapriolo/reckoning) · 个人维护
 
 **Java 实现的 LLM 推理引擎：本地生成文本、嵌入与分类**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "edwardcapriolo/reckoning 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-21"]
     y-axis "stars" 44 --> 52
     line [45, 50, 51, 51]
 ```
 
-2026-11-21 45 → 2026-12-20 51（+6）
+2026-11-22 45 → 2026-12-21 51（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # mehmoodmughal0019-gif/pinokio-local-ai
 
-⭐ 80 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) · 个人维护
 
 **Windows 11 用户的本地 AI 桌面客户端：一键安装运行开源 AI 工具**
 
@@ -45,12 +45,12 @@ Pinokio Local AI 是面向 Windows 10/11 x64 的本地 AI 桌面客户端。其 
 ```mermaid
 xychart-beta
     title "mehmoodmughal0019-gif/pinokio-local-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-12-10 80 → 2026-12-20 80（+0）
+2026-12-10 80 → 2026-12-21 80（+0）
 
 
 ---

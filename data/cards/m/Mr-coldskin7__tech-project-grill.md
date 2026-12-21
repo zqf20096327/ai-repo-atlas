@@ -1,6 +1,6 @@
 # Mr-coldskin7/tech-project-grill
 
-⭐ 3 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Mr-coldskin7/tech-project-grill) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Mr-coldskin7/tech-project-grill) · 个人维护 · 中文 README
 
 **面试前拷打工程项目的 agent skill（中英双语）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mr-coldskin7/tech-project-grill 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-20 3（+0）
+2026-12-03 3 → 2026-12-21 4（+1）
 
 
 ---

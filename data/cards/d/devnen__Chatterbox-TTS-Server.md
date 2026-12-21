@@ -1,6 +1,6 @@
 # devnen/Chatterbox-TTS-Server
 
-⭐ 1,541 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/devnen/Chatterbox-TTS-Server) · [官网](https://colab.research.google.com/github/devnen/Chatterbox-TTS-Server/blob/main/Chatterbox_TTS_Colab_Demo.ipynb) · 个人维护
+⭐ 1,544 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/devnen/Chatterbox-TTS-Server) · [官网](https://colab.research.google.com/github/devnen/Chatterbox-TTS-Server/blob/main/Chatterbox_TTS_Colab_Demo.ipynb) · 个人维护
 
 **自托管 Chatterbox TTS 的 OpenAI 兼容 API 服务器与 Web UI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "devnen/Chatterbox-TTS-Server 星数(近 16 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 1513 --> 1543
-    line [1515, 1517, 1520, 1521, 1525, 1528, 1531, 1532, 1533, 1535, 1536, 1537, 1538, 1539, 1541, 1541]
+    title "devnen/Chatterbox-TTS-Server 星数(近 15 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 1515 --> 1546
+    line [1517, 1520, 1521, 1525, 1528, 1531, 1532, 1533, 1535, 1536, 1537, 1538, 1539, 1541, 1544]
 ```
 
-2026-11-21 1,515 → 2026-12-20 1,541（+26）
+2026-11-22 1,517 → 2026-12-21 1,544（+27）
 
 
 ---

@@ -1,6 +1,6 @@
 # traversaal-ai/momentsearch
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/traversaal-ai/momentsearch) · [官网](https://momentsearch.vercel.app/) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-09-18 · [GitHub](https://github.com/traversaal-ai/momentsearch) · [官网](https://momentsearch.vercel.app/) · 组织维护
 
 **对视频提问并返回带引用时刻的可视化检索 RAG 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "traversaal-ai/momentsearch 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-21 11 → 2026-12-20 14（+3）
+2026-11-22 11 → 2026-12-21 15（+4）
 
 
 ---

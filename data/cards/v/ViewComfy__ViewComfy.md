@@ -1,6 +1,6 @@
 # ViewComfy/ViewComfy
 
-⭐ 680 · TypeScript · AGPL-3.0 · 推送 2026-03-19 · [GitHub](https://github.com/ViewComfy/ViewComfy) · [官网](https://www.viewcomfy.com) · 组织维护
+⭐ 681 · TypeScript · AGPL-3.0 · 推送 2026-03-19 · [GitHub](https://github.com/ViewComfy/ViewComfy) · [官网](https://www.viewcomfy.com) · 组织维护
 
 **把 ComfyUI 工作流转成可分享 Web 应用的开源工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ViewComfy/ViewComfy 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 675 --> 681
-    line [676, 677, 678, 679, 678, 679, 680]
+    title "ViewComfy/ViewComfy 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 675 --> 682
+    line [676, 677, 678, 679, 678, 679, 680, 681]
 ```
 
-2026-11-21 676 → 2026-12-20 680（+4）
+2026-11-22 676 → 2026-12-21 681（+5）
 
 
 ---

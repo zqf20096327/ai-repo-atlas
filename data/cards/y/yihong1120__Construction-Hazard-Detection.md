@@ -1,6 +1,6 @@
 # yihong1120/Construction-Hazard-Detection
 
-⭐ 353 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 组织维护 · 中文 README
+⭐ 354 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 组织维护 · 中文 README
 
 **用 YOLO 分析工地视频，检测未戴安全帽/背心等危险行为**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yihong1120/Construction-Hazard-Detection 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 350 --> 354
-    line [352, 353, 352, 351, 352, 353, 353]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 350 --> 355
+    line [352, 353, 352, 351, 352, 353, 354]
 ```
 
-2026-11-21 352 → 2026-12-20 353（+1）
+2026-11-22 352 → 2026-12-21 354（+2）
 
 
 ---

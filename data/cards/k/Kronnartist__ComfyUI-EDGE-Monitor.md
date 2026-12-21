@@ -1,6 +1,6 @@
 # Kronnartist/ComfyUI-EDGE-Monitor
 
-⭐ 3 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/Kronnartist/ComfyUI-EDGE-Monitor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Corsair 副屏上监控 ComfyUI 生成进度与 GPU 的仪表盘**
 

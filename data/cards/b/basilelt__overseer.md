@@ -1,6 +1,6 @@
 # basilelt/overseer
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/basilelt/overseer) · [官网](https://basilelt.github.io/overseer/) · 个人维护
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/basilelt/overseer) · [官网](https://basilelt.github.io/overseer/) · 个人维护
 
 **统一运行与监督多个 AI 编码 agent 的桌面/移动应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "basilelt/overseer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-21"]
     y-axis "stars" 8 --> 13
     line [9, 11, 12, 12]
 ```
 
-2026-11-21 9 → 2026-12-20 12（+3）
+2026-11-22 9 → 2026-12-21 12（+3）
 
 
 ---

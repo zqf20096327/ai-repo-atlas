@@ -1,6 +1,6 @@
 # PHANTOMTONYT/line
 
-⭐ 53 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PHANTOMTONYT/line) · [官网](https://phantomtonyt.github.io/line/) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/PHANTOMTONYT/line) · [官网](https://phantomtonyt.github.io/line/) · 个人维护
 
 **面向 Windows/Android 的语音 agent：一句话打开并操作应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PHANTOMTONYT/line 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 23 --> 55
-    line [25, 53]
+    title "PHANTOMTONYT/line 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 22 --> 59
+    line [25, 53, 56]
 ```
 
-2026-12-19 25 → 2026-12-20 53（+28）
+2026-12-19 25 → 2026-12-21 56（+31）
 
 
 ---

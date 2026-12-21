@@ -46,12 +46,12 @@ Clarity Gate 是一套预摄取（pre-ingestion）文档校验协议：在文档
 ```mermaid
 xychart-beta
     title "frmoretto/clarity-gate 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-21 37 → 2026-12-20 37（+0）
+2026-11-22 37 → 2026-12-21 37（+0）
 
 
 ---

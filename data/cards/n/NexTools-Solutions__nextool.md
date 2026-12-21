@@ -1,6 +1,6 @@
 # NexTools-Solutions/nextool
 
-⭐ 26 · PHP · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/NexTools-Solutions/nextool) · [官网](https://linkedin.com/in/richard-ti/) · 组织维护
+⭐ 26 · PHP · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/NexTools-Solutions/nextool) · [官网](https://linkedin.com/in/richard-ti/) · 组织维护
 
 **GLPI 帮助台的多模块功能中心插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NexTools-Solutions/nextool 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 26（+0）
 
 
 ---

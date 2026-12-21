@@ -1,6 +1,6 @@
 # microsoft/multi-agent-marketplace
 
-⭐ 206 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/multi-agent-marketplace) · [官网](https://microsoft.github.io/multi-agent-marketplace/) · 组织维护
+⭐ 207 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/multi-agent-marketplace) · [官网](https://microsoft.github.io/multi-agent-marketplace/) · 组织维护
 
 **模拟 LLM 买家/卖家 agent 市场的 Python 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/multi-agent-marketplace 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 199 --> 207
-    line [200, 201, 202, 204, 205, 206, 205, 206]
+    title "microsoft/multi-agent-marketplace 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 199 --> 208
+    line [200, 201, 202, 204, 205, 206, 205, 206, 207]
 ```
 
-2026-11-21 200 → 2026-12-20 206（+6）
+2026-11-22 200 → 2026-12-21 207（+7）
 
 
 ---

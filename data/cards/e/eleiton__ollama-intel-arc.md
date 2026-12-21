@@ -1,6 +1,6 @@
 # eleiton/ollama-intel-arc
 
-⭐ 435 · Dockerfile · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/eleiton/ollama-intel-arc) · 个人维护
+⭐ 436 · Dockerfile · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/eleiton/ollama-intel-arc) · 个人维护
 
 **在 Intel Arc GPU 上用容器部署 Ollama、SD、Whisper 的方案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eleiton/ollama-intel-arc 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-20"]
+    title "eleiton/ollama-intel-arc 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 429 --> 437
-    line [430, 431, 430, 431, 433, 434, 435, 436, 435]
+    line [430, 431, 430, 431, 433, 434, 435, 436, 435, 436]
 ```
 
-2026-11-21 430 → 2026-12-20 435（+5）
+2026-11-22 430 → 2026-12-21 436（+6）
 
 
 ---

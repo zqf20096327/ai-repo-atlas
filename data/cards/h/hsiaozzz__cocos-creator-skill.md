@@ -1,6 +1,6 @@
 # hsiaozzz/cocos-creator-skill
 
-⭐ 30 · JavaScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/hsiaozzz/cocos-creator-skill) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-09-11 · [GitHub](https://github.com/hsiaozzz/cocos-creator-skill) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 注入 Cocos Creator 游戏开发专长的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hsiaozzz/cocos-creator-skill 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 24 --> 31
-    line [25, 26, 27, 28, 29, 30, 30]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 24 --> 32
+    line [25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-21 25 → 2026-12-20 30（+5）
+2026-11-22 25 → 2026-12-21 31（+6）
 
 
 ---

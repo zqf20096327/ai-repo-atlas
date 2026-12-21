@@ -1,6 +1,6 @@
 # observecraft/observecraft
 
-⭐ 16 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/observecraft/observecraft) · [官网](https://observecraft.com) · 组织维护
+⭐ 17 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/observecraft/observecraft) · [官网](https://observecraft.com) · 组织维护
 
 **自托管可观测性平台：日志、指标、链路、监控告警与 CI 可见性一站管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "observecraft/observecraft 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 16, 16]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 16, 17]
 ```
 
-2026-11-21 13 → 2026-12-20 16（+3）
+2026-11-22 13 → 2026-12-21 17（+4）
 
 
 ---

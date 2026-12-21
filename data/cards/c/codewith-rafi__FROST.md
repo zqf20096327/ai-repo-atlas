@@ -1,6 +1,6 @@
 # codewith-rafi/FROST
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/codewith-rafi/FROST) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用粒计算结构掩码引导一步扩散图像翻译的科研代码库**
 
@@ -11,7 +11,7 @@ FROST 在训练期为每张图预计算结构置信掩码（粒球 + 模糊粗�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

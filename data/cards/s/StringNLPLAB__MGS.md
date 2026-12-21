@@ -1,6 +1,6 @@
 # StringNLPLAB/MGS
 
-⭐ 24 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/StringNLPLAB/MGS) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/StringNLPLAB/MGS) · 组织维护 · 中文 README
 
 **论文实现：模块级梯度手术平衡 LLM 多目标 RL 训练**
 
@@ -44,12 +44,12 @@ Modular Gradient Surgery (MGS) 的官方实现：在 GRPO 强化学习后训练�
 ```mermaid
 xychart-beta
     title "StringNLPLAB/MGS 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-21 23 → 2026-12-20 24（+1）
+2026-11-22 23 → 2026-12-21 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # shiimizu/ComfyUI_smZNodes
 
-⭐ 338 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/shiimizu/ComfyUI_smZNodes) · 个人维护
+⭐ 339 · Python · GPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/shiimizu/ComfyUI_smZNodes) · 个人维护
 
 **ComfyUI 自定义节点：复现 stable-diffusion-webui 的提示词编码**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "shiimizu/ComfyUI_smZNodes 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 335 --> 339
-    line [336, 337, 338, 337, 338, 337, 338]
+    title "shiimizu/ComfyUI_smZNodes 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 335 --> 340
+    line [336, 337, 338, 337, 338, 337, 338, 339]
 ```
 
-2026-11-21 336 → 2026-12-20 338（+2）
+2026-11-22 336 → 2026-12-21 339（+3）
 
 
 ---

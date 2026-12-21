@@ -1,6 +1,6 @@
 # openvaffel/openvaffel
 
-⭐ 20 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/openvaffel/openvaffel) · [官网](https://OpenVaffel.com) · 个人维护
 
 **用自然语言描述即生成并安装桌面应用的工具**
 
@@ -46,12 +46,12 @@ OpenVaffel 让用户用一句话描述应用，由 LLM 分步构建（规划、�
 ```mermaid
 xychart-beta
     title "openvaffel/openvaffel 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 15 --> 21
-    line [16, 17, 19, 20, 20]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 15 --> 22
+    line [16, 17, 19, 20, 21]
 ```
 
-2026-12-04 16 → 2026-12-20 20（+4）
+2026-12-04 16 → 2026-12-21 21（+5）
 
 
 ---

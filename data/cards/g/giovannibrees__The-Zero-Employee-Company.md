@@ -45,12 +45,12 @@ Giovanni Brees 所著书籍 The Zero-E Employee Company 的官方网站仓库，
 ```mermaid
 xychart-beta
     title "giovannibrees/The-Zero-Employee-Company 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

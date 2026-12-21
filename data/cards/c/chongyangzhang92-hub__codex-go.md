@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 137 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 141 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **在 Android 手机上本地运行 Codex CLI 并内置虚拟屏引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chongyangzhang92-hub/codex-go 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 135 --> 138
-    line [136, 137, 137]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 135 --> 142
+    line [136, 137, 141]
 ```
 
-2026-12-18 136 → 2026-12-20 137（+1）
+2026-12-18 136 → 2026-12-21 141（+5）
 
 
 ---

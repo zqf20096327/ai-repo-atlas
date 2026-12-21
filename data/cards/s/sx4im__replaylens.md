@@ -1,6 +1,6 @@
 # sx4im/replaylens
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sx4im/replaylens) · [官网](https://www.npmjs.com/package/replaylens) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sx4im/replaylens) · [官网](https://www.npmjs.com/package/replaylens) · 个人维护
 
 **本地 DevTools：检查 Claude Code 等编码 agent 会话日志与 token 浪费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sx4im/replaylens 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-21"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-20 4（+1）
+2026-12-13 3 → 2026-12-21 4（+1）
 
 
 ---

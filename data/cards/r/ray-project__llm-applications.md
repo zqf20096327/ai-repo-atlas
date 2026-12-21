@@ -1,6 +1,6 @@
 # ray-project/llm-applications
 
-⭐ 1,871 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-08-15 · [GitHub](https://github.com/ray-project/llm-applications) · 组织维护
+⭐ 1,872 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-08-15 · [GitHub](https://github.com/ray-project/llm-applications) · 组织维护
 
 **面向生产的 RAG LLM 应用开发指南（教程与笔记本）**
 
@@ -45,12 +45,12 @@ Ray 项目维护的教学仓库：通过交互式 notebook（rag.ipynb）从零�
 ```mermaid
 xychart-beta
     title "ray-project/llm-applications 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-21"]
     y-axis "stars" 1864 --> 1873
-    line [1865, 1866, 1867, 1870, 1871, 1872, 1871, 1871]
+    line [1865, 1866, 1867, 1870, 1871, 1872, 1871, 1872]
 ```
 
-2026-11-21 1,865 → 2026-12-20 1,871（+6）
+2026-11-22 1,865 → 2026-12-21 1,872（+7）
 
 
 ---

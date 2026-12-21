@@ -1,6 +1,6 @@
 # coleleavitt/jsbeautify
 
-⭐ 13 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coleleavitt/jsbeautify) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-01 · [GitHub](https://github.com/coleleavitt/jsbeautify) · 个人维护
 
 **给 AI agent 用的 Rust JS 反混淆器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coleleavitt/jsbeautify 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-26 11 → 2026-12-20 13（+2）
+2026-11-26 11 → 2026-12-21 14（+3）
 
 
 ---

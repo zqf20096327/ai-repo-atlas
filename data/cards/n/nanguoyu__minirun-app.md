@@ -1,6 +1,6 @@
 # nanguoyu/minirun-app
 
-⭐ 76 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护
+⭐ 78 · Swift · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/nanguoyu/minirun-app) · [官网](https://minirun.dev/) · 个人维护
 
 **在 Mac/iPhone 上流式运行超内存大模型的本地客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanguoyu/minirun-app 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 69 --> 77
-    line [71, 70, 71, 73, 74, 75, 76, 76]
+    title "nanguoyu/minirun-app 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 69 --> 79
+    line [70, 71, 73, 74, 75, 76, 78]
 ```
 
-2026-11-21 71 → 2026-12-20 76（+5）
+2026-11-22 70 → 2026-12-21 78（+8）
 
 
 ---

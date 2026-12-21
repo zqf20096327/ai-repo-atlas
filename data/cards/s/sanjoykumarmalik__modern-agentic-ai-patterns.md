@@ -1,6 +1,6 @@
 # sanjoykumarmalik/modern-agentic-ai-patterns
 
-⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/sanjoykumarmalik/modern-agentic-ai-patterns) · 个人维护
+⭐ 5 · Python · 推送 2026-12-17 · [GitHub](https://github.com/sanjoykumarmalik/modern-agentic-ai-patterns) · 个人维护
 
 **面向 FDE 团队的 Agentic AI 模式架构与工程手册**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sanjoykumarmalik/modern-agentic-ai-patterns 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-14 4 → 2026-12-20 4（+0）
+2026-12-14 4 → 2026-12-21 5（+1）
 
 
 ---

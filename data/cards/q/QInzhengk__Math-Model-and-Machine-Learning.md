@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QInzhengk/Math-Model-and-Machine-Learning 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 660 --> 664
-    line [661, 662, 663, 663]
+    title "QInzhengk/Math-Model-and-Machine-Learning 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 661 --> 664
+    line [662, 663, 663]
 ```
 
-2026-11-21 661 → 2026-12-20 663（+2）
+2026-11-22 662 → 2026-12-21 663（+1）
 
 
 ---

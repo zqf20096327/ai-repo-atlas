@@ -1,6 +1,6 @@
 # agentevals-dev/agentevals
 
-⭐ 179 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
+⭐ 180 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/agentevals-dev/agentevals) · [官网](https://aevals.ai/) · 组织维护
 
 **给 agent 开发者的 OpenTelemetry 轨迹评测工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "agentevals-dev/agentevals 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 170 --> 180
-    line [171, 172, 176, 177, 178, 179]
+    title "agentevals-dev/agentevals 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 170 --> 181
+    line [171, 172, 176, 177, 178, 179, 180]
 ```
 
-2026-11-21 171 → 2026-12-20 179（+8）
+2026-11-22 171 → 2026-12-21 180（+9）
 
 
 ---

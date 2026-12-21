@@ -1,6 +1,6 @@
 # 3294798852/magpie-doubao-work
 
-⭐ 6 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/3294798852/magpie-doubao-work) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/3294798852/magpie-doubao-work) · 个人维护 · 中文 README
 
 **为 Magpie 提供豆包工作供应商接入的插件**
 
@@ -45,12 +45,12 @@ magpie-doubao-work 是 Magpie 的供应商插件，提供 doubaowork 供应商�
 ```mermaid
 xychart-beta
     title "3294798852/magpie-doubao-work 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-11-21 4 → 2026-12-20 6（+2）
+2026-11-22 4 → 2026-12-21 7（+3）
 
 
 ---

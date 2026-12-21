@@ -47,12 +47,12 @@ AgentsBear 提供一个 CLI 与 Web UI，用户在单个 agent.yaml 文件中声
 ```mermaid
 xychart-beta
     title "Zeyad-Azima/AgentsBear 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

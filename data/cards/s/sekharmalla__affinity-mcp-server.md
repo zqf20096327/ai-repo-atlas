@@ -1,6 +1,6 @@
 # sekharmalla/affinity-mcp-server
 
-⭐ 41 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/sekharmalla/affinity-mcp-server) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/sekharmalla/affinity-mcp-server) · 个人维护
 
 **让 AI 助手通过 MCP 控制 macOS 上 Affinity 设计套件的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sekharmalla/affinity-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-21"]
     y-axis "stars" 36 --> 42
-    line [37, 38, 39, 41, 41]
+    line [37, 38, 39, 41, 40]
 ```
 
-2026-11-21 37 → 2026-12-20 41（+4）
+2026-11-22 37 → 2026-12-21 40（+3）
 
 
 ---

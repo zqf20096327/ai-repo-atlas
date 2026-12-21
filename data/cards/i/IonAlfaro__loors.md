@@ -1,6 +1,6 @@
 # IonAlfaro/loors
 
-⭐ 235 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
+⭐ 234 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/IonAlfaro/loors) · [官网](https://loors.dev) · 个人维护
 
 **本地优先的 AI agent 与可复用工作流平台（桌面/CLI/自托管）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IonAlfaro/loors 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 234 --> 239
-    line [238, 237, 236, 235]
+    title "IonAlfaro/loors 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 233 --> 239
+    line [238, 237, 236, 235, 234]
 ```
 
-2026-12-16 238 → 2026-12-20 235（-3）
+2026-12-16 238 → 2026-12-21 234（-4）
 
 
 ---

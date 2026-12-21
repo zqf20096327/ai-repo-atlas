@@ -42,6 +42,18 @@
 > L21: designed for research, computational analysis, teaching and AI retrieval.
 > L28: - **LLM index:** <https://peva3.github.io/open-broadway-dataset/llms.txt>
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "peva3/open-broadway-dataset 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b05f94b9d690` · [字段定义](../../DATASET.md)*

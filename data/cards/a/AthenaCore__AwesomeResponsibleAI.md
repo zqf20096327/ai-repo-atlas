@@ -1,6 +1,6 @@
 # AthenaCore/AwesomeResponsibleAI
 
-⭐ 160 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AthenaCore/AwesomeResponsibleAI) · 个人维护
+⭐ 161 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AthenaCore/AwesomeResponsibleAI) · 个人维护
 
 **负责任/可信/以人为本 AI 的学术与实践资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AthenaCore/AwesomeResponsibleAI 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 157 --> 161
-    line [158, 159, 160, 160]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 157 --> 162
+    line [158, 159, 160, 161]
 ```
 
-2026-11-21 158 → 2026-12-20 160（+2）
+2026-11-22 158 → 2026-12-21 161（+3）
 
 
 ---

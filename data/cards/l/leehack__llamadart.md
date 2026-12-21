@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 97 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 97 · Dart · MIT · 推送 2026-12-20 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **为 Flutter/Dart 应用提供设备端离线 LLM 推理的库**
 
@@ -47,12 +47,12 @@ llamadart 是一个 pub 包，让 Flutter 与 Dart 应用通过统一 API 在用
 ```mermaid
 xychart-beta
     title "leehack/llamadart 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-21"]
     y-axis "stars" 91 --> 98
     line [92, 93, 94, 95, 97, 97]
 ```
 
-2026-11-21 92 → 2026-12-20 97（+5）
+2026-11-22 92 → 2026-12-21 97（+5）
 
 
 ---

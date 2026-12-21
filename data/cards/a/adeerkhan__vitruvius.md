@@ -1,6 +1,6 @@
 # adeerkhan/vitruvius
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/adeerkhan/vitruvius) · [官网](https://adeerkhan.github.io/vitruvius/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/adeerkhan/vitruvius) · [官网](https://adeerkhan.github.io/vitruvius/) · 个人维护
 
 **面向工程师的工程研究 agent：检索-验证-溯源一条龙**
 
@@ -46,12 +46,12 @@ Vitruvius 是一个工程研究 agent，以 5 个学科、27 个技能的形式�
 ```mermaid
 xychart-beta
     title "adeerkhan/vitruvius 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-21"]
     y-axis "stars" 11 --> 14
     line [12, 13, 12, 13, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 13（+1）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

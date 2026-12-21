@@ -1,6 +1,6 @@
 # nanosamurai/nanosamurai
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/nanosamurai/nanosamurai) · [官网](https://nanosamur.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nanosamurai/nanosamurai) · [官网](https://nanosamur.ai) · 组织维护
 
 **自托管语音转写平台：敏感对话不出本地基础设施**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nanosamurai/nanosamurai 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-21"]
     y-axis "stars" 9 --> 26
     line [10, 23, 24, 25, 25]
 ```
 
-2026-11-26 10 → 2026-12-20 25（+15）
+2026-11-26 10 → 2026-12-21 25（+15）
 
 
 ---

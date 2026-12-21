@@ -1,6 +1,6 @@
 # ocedev112/Neural_Network_from_scratch_numpy
 
-⭐ 31 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ocedev112/Neural_Network_from_scratch_numpy) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-07-06 · [GitHub](https://github.com/ocedev112/Neural_Network_from_scratch_numpy) · 个人维护
 
 **纯 NumPy 实现的轻量级神经网络构建与训练库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ocedev112/Neural_Network_from_scratch_numpy 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 24 --> 32
-    line [25, 26, 27, 28, 29, 30, 31, 31]
+    title "ocedev112/Neural_Network_from_scratch_numpy 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 25 --> 33
+    line [26, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-21 25 → 2026-12-20 31（+6）
+2026-11-22 26 → 2026-12-21 32（+6）
 
 
 ---

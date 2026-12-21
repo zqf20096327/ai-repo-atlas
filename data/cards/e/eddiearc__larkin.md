@@ -1,6 +1,6 @@
 # eddiearc/larkin
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/eddiearc/larkin) · [官网](https://idanlin.cc/work/larkin/) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/eddiearc/larkin) · [官网](https://idanlin.cc/work/larkin/) · 个人维护 · 中文 README
 
 **把本地 Codex/Claude Code 等 Coding Agent 接入飞书的本地运行时宿主**
 
@@ -46,12 +46,12 @@ Larkin 是一个本地 Runtime Host 进程，将外部安装的五种 Coding Age
 ```mermaid
 xychart-beta
     title "eddiearc/larkin 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 100 --> 114
     line [113, 101, 101]
 ```
 
-2026-11-21 113 → 2026-12-20 101（-12）
+2026-11-22 113 → 2026-12-21 101（-12）
 
 
 ---

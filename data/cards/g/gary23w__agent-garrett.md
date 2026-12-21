@@ -1,6 +1,6 @@
 # gary23w/agent-garrett
 
-⭐ 125 · Zig · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
+⭐ 125 · Zig · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
 **在本地电脑上运行工具的桌面 AI 代理应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "gary23w/agent-garrett 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "gary23w/agent-garrett 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 118 --> 126
-    line [119, 121, 122, 123, 124, 125]
+    line [119, 121, 122, 123, 124, 125, 125]
 ```
 
-2026-12-13 119 → 2026-12-20 125（+6）
+2026-12-13 119 → 2026-12-21 125（+6）
 
 
 ---

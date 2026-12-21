@@ -1,6 +1,6 @@
 # erroralex/Latent-Library
 
-⭐ 97 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/erroralex/Latent-Library) · [官网](https://github.com/erroralex/Latent-Library/releases) · 个人维护
+⭐ 97 · Java · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/erroralex/Latent-Library) · [官网](https://github.com/erroralex/Latent-Library/releases) · 个人维护
 
 **面向 AI 生成图像的本地优先桌面素材管理器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erroralex/Latent-Library 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 90 --> 98
-    line [91, 94, 95, 96, 97, 97]
+    title "erroralex/Latent-Library 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 96, 97, 97]
 ```
 
-2026-11-21 91 → 2026-12-20 97（+6）
+2026-11-22 94 → 2026-12-21 97（+3）
 
 
 ---

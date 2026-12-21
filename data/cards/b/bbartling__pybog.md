@@ -1,6 +1,6 @@
 # bbartling/pybog
 
-⭐ 22 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bbartling/pybog) · 个人维护
 
 **把 CDL 控制序列编译为 Niagara .bog 母线的 Python 工具**
 
@@ -45,12 +45,12 @@ pybog 读取 CXF（modelica-json 生成的 JSON-LD）或 CDL-JSON 输入，生�
 ```mermaid
 xychart-beta
     title "bbartling/pybog 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21"]
     y-axis "stars" 16 --> 23
     line [17, 18, 20, 21, 22, 22]
 ```
 
-2026-12-06 17 → 2026-12-20 22（+5）
+2026-12-06 17 → 2026-12-21 22（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # israeldi/Final-Project-EECS545
 
-⭐ 80 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/israeldi/Final-Project-EECS545) · [官网](https://israeldi.github.io/projects/pairs-trading-machine-learning/) · 个人维护
+⭐ 81 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/israeldi/Final-Project-EECS545) · [官网](https://israeldi.github.io/projects/pairs-trading-machine-learning/) · 个人维护
 
 **密歇根大学 EECS 545 配对交易课程项目的报告与笔记本存档**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "israeldi/Final-Project-EECS545 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 77 --> 81
-    line [78, 79, 80, 80]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 77 --> 82
+    line [78, 79, 80, 81]
 ```
 
-2026-12-12 78 → 2026-12-20 80（+2）
+2026-12-12 78 → 2026-12-21 81（+3）
 
 
 ---

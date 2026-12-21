@@ -1,6 +1,6 @@
 # Frontierz-AI/Rebost
 
-⭐ 54 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
+⭐ 54 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
 
 **本地运行的桌面 AI：对电脑内文档提问并给出带引用的回答**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Frontierz-AI/Rebost 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 48 --> 55
-    line [49, 50, 51, 52, 53, 54, 54]
+    title "Frontierz-AI/Rebost 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-21 49 → 2026-12-20 54（+5）
+2026-11-22 50 → 2026-12-21 54（+4）
 
 
 ---

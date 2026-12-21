@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TIGER-AI-Lab/Pixel-Reasoner 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "TIGER-AI-Lab/Pixel-Reasoner 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 310 --> 313
-    line [312, 311]
+    line [312, 311, 311]
 ```
 
-2026-11-21 312 → 2026-12-20 311（-1）
+2026-11-22 312 → 2026-12-21 311（-1）
 
 
 ---

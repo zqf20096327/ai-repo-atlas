@@ -1,6 +1,6 @@
 # appleweiping/MOIRAI
 
-⭐ 131 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/appleweiping/MOIRAI) · 个人维护 · 中文 README
+⭐ 131 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/appleweiping/MOIRAI) · 个人维护 · 中文 README
 
 **面向创作者的多 Agent 长篇小说生成引擎与编辑工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "appleweiping/MOIRAI 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-20"]
+    x-axis ["2026-12-07", "2026-12-21"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-12-07 131 → 2026-12-20 131（+0）
+2026-12-07 131 → 2026-12-21 131（+0）
 
 
 ---

@@ -45,13 +45,13 @@ WorkBuddy Skill 形态的麦当劳拼单助手：由 Agent 读取 SKILL.md 指�
 
 ```mermaid
 xychart-beta
-    title "cwmd2026/mcd-meal-butler 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "cwmd2026/mcd-meal-butler 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 46 --> 56
-    line [55, 49, 47]
+    line [55, 49, 47, 47]
 ```
 
-2026-11-21 55 → 2026-12-20 47（-8）
+2026-11-22 55 → 2026-12-21 47（-8）
 
 
 ---

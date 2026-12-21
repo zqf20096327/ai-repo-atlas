@@ -1,6 +1,6 @@
 # elixir-nx/ortex
 
-⭐ 215 · Elixir · MIT · 推送 2026-11-09 · [GitHub](https://github.com/elixir-nx/ortex) · 组织维护
+⭐ 216 · Elixir · MIT · 推送 2026-11-09 · [GitHub](https://github.com/elixir-nx/ortex) · 组织维护
 
 **Elixir 的 ONNX Runtime 绑定：在 BEAM 应用中加载并运行 ONNX 推理**
 
@@ -45,13 +45,13 @@ Ortex 是 ONNX Runtime 的 Elixir 封装，基于 ort 实现绑定，提供模�
 
 ```mermaid
 xychart-beta
-    title "elixir-nx/ortex 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 212 --> 216
-    line [213, 214, 215]
+    title "elixir-nx/ortex 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 212 --> 217
+    line [213, 214, 215, 216]
 ```
 
-2026-11-21 213 → 2026-12-20 215（+2）
+2026-11-22 213 → 2026-12-21 216（+3）
 
 
 ---

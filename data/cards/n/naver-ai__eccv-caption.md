@@ -46,12 +46,12 @@ NAVER AI Lab 发布的 Extended COCO Validation (ECCV) Caption 数据集及配�
 ```mermaid
 xychart-beta
     title "naver-ai/eccv-caption 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-21 57 → 2026-12-20 57（+0）
+2026-11-22 57 → 2026-12-21 57（+0）
 
 
 ---

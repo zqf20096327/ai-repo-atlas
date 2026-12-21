@@ -1,6 +1,6 @@
 # claix-dev/claix-core
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/claix-dev/claix-core) · [官网](https://www.claix.dev/) · 组织维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/claix-dev/claix-core) · [官网](https://www.claix.dev/) · 组织维护
 
 **为 AI Agent 提供带回滚与范围化读取的 SQL 防火墙**
 
@@ -45,12 +45,12 @@ Claix Core 部署在数据库与 AI Agent 之间，提供三层机制：Guard �
 ```mermaid
 xychart-beta
     title "claix-dev/claix-core 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-16 3 → 2026-12-20 6（+3）
+2026-12-16 3 → 2026-12-21 6（+3）
 
 
 ---

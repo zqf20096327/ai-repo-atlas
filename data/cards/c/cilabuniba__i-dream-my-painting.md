@@ -45,12 +45,12 @@ WACV 2025 论文的参考实现：用 LLaVA 系列多模态模型（LLaVA-MultiM
 ```mermaid
 xychart-beta
     title "cilabuniba/i-dream-my-painting 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 19（+0）
 
 
 ---

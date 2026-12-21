@@ -1,6 +1,6 @@
 # Inexpli/Radca-prawny-AI
 
-⭐ 13 · Python · MIT · 推送 2026-01-08 · [GitHub](https://github.com/Inexpli/Radca-prawny-AI) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Inexpli/Radca-prawny-AI) · 个人维护
 
 **基于波兰法律的全本地私有 RAG 法律咨询助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Inexpli/Radca-prawny-AI 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 13（+2）
 
 
 ---

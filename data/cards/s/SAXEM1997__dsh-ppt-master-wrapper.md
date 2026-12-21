@@ -1,6 +1,6 @@
 # SAXEM1997/dsh-ppt-master-wrapper
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) · 个人维护 · 中文 README
 
 **把 ppt-master 技能集封装为 DeepSeek Harness 插件，供 agent 生成 PPTX**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SAXEM1997/dsh-ppt-master-wrapper 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 10 --> 19
-    line [11, 12, 13, 14, 15, 14, 15, 17, 18]
+    title "SAXEM1997/dsh-ppt-master-wrapper 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 21
+    line [11, 12, 13, 14, 15, 14, 15, 17, 18, 20]
 ```
 
-2026-11-21 11 → 2026-12-20 18（+7）
+2026-11-22 11 → 2026-12-21 20（+9）
 
 
 ---

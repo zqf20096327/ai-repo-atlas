@@ -1,6 +1,6 @@
 # alokemajumder/Wazuh-MCP-Server
 
-⭐ 305 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
+⭐ 306 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
 
 **把 Wazuh SIEM 接入 MCP 客户端的服务器：61 个安全运营工具**
 
@@ -41,6 +41,18 @@
 > L3: **A Model Context Protocol (MCP) server for the Wazuh SIEM.**
 > L125: The server does not call a model; it only executes tools. To keep SIEM data on-premises, pair it with a local mode
 > L5: Let your Agents or an MCP client — Claude, Open WebUI backed by a local model, or any client that speaks Streamable 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alokemajumder/Wazuh-MCP-Server 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 304 --> 307
+    line [305, 306]
+```
+
+2026-12-20 305 → 2026-12-21 306（+1）
 
 
 ---

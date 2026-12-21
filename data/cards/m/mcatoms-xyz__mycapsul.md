@@ -46,12 +46,12 @@ MyCapsul 是一个安装于 Claude Desktop（Cowork 模式）的插件：Agent �
 ```mermaid
 xychart-beta
     title "mcatoms-xyz/mycapsul 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Himalayas 提供的托管 MCP 服务器（Streamable HTTP），将 AI 客户端�
 
 ```mermaid
 xychart-beta
-    title "Himalayas-App/himalayas-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    title "Himalayas-App/himalayas-mcp 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-20", "2026-12-21"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23]
+    line [21, 22, 23, 23]
 ```
 
-2026-11-21 21 → 2026-12-20 23（+2）
+2026-11-22 21 → 2026-12-21 23（+2）
 
 
 ---

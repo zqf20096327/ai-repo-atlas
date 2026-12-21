@@ -1,6 +1,6 @@
 # Yuch3nE/luciddesk
 
-⭐ 28 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yuch3nE/luciddesk) · [官网](https://luciddesk.bbkingdom365.com) · 个人维护 · 中文 README
+⭐ 29 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yuch3nE/luciddesk) · [官网](https://luciddesk.bbkingdom365.com) · 个人维护 · 中文 README
 
 **开源 Windows 桌面整理工具，可交 AI Agent 协助管理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yuch3nE/luciddesk 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-06", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 21 --> 29
-    line [22, 23, 24, 25, 26, 27, 28]
+    title "Yuch3nE/luciddesk 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-06", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 21 --> 30
+    line [22, 23, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-21 22 → 2026-12-20 28（+6）
+2026-11-22 22 → 2026-12-21 29（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Samsung/tizen-agent-skills
 
-⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Samsung/tizen-agent-skills) · [官网](https://github.com/Samsung/tizen-agent-skills#readme) · 组织维护
+⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Samsung/tizen-agent-skills) · [官网](https://github.com/Samsung/tizen-agent-skills#readme) · 组织维护
 
 **为 AI 编码助手提供 Tizen 平台开发技能与插件**
 
@@ -45,12 +45,12 @@ Samsung 开源的 agent 技能与插件集合，把 Tizen 开发环境接入 Cla
 ```mermaid
 xychart-beta
     title "Samsung/tizen-agent-skills 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
     y-axis "stars" 20 --> 31
     line [21, 22, 24, 25, 27, 29, 30, 30]
 ```
 
-2026-11-21 21 → 2026-12-20 30（+9）
+2026-11-22 21 → 2026-12-21 30（+9）
 
 
 ---

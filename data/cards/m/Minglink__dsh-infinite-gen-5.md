@@ -1,6 +1,6 @@
 # Minglink/dsh-infinite-gen-5
 
-⭐ 5,155 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
+⭐ 5,175 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Minglink/dsh-infinite-gen-5) · [官网](https://deepseek.stream/plugins/dsh-infinite-gen-5) · 个人维护 · 中文 README
 
 **为四大 AI Agent 宿主接入全自动二进制逆向工程的 MCP 工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Minglink/dsh-infinite-gen-5 星数(近 13 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4811 --> 5186
-    line [4842, 4866, 4890, 4940, 4958, 4972, 4980, 4989, 4988, 5012, 5081, 5123, 5155]
+    title "Minglink/dsh-infinite-gen-5 星数(近 14 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4809 --> 5208
+    line [4842, 4866, 4890, 4940, 4958, 4972, 4980, 4989, 4988, 5012, 5081, 5123, 5155, 5175]
 ```
 
-2026-12-06 4,842 → 2026-12-20 5,155（+313）
+2026-12-06 4,842 → 2026-12-21 5,175（+333）
 
 
 ---

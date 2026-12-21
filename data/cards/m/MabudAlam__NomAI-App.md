@@ -1,6 +1,6 @@
 # MabudAlam/NomAI-App
 
-⭐ 129 · Dart · 推送 2026-04-22 · [GitHub](https://github.com/MabudAlam/NomAI-App) · 个人维护
+⭐ 130 · Dart · 推送 2026-04-22 · [GitHub](https://github.com/MabudAlam/NomAI-App) · 个人维护
 
 **AI 营养与饮食追踪应用：拍照识别食物并生成周餐单**
 
@@ -45,12 +45,12 @@ Flutter 跨平台（iOS/Android/Web）营养追踪应用，配合独立的 FastA
 ```mermaid
 xychart-beta
     title "MabudAlam/NomAI-App 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-21"]
     y-axis "stars" 128 --> 131
-    line [130, 129, 130, 129, 129]
+    line [130, 129, 130, 129, 130]
 ```
 
-2026-11-21 130 → 2026-12-20 129（-1）
+2026-11-22 130 → 2026-12-21 130（+0）
 
 
 ---

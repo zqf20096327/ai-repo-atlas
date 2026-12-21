@@ -41,6 +41,18 @@
 > L71: When active, the skill follows the teaching sequence appropriate to the question: ground the idea in familiar knowl
 > L98: All platforms use the same teaching core and four references. Installation and visualization capabilities depend on
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lhducc/mental-model-first 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3d196ab1434b` · [字段定义](../../DATASET.md)*

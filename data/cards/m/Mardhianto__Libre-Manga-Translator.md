@@ -1,6 +1,6 @@
 # Mardhianto/Libre-Manga-Translator
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/Mardhianto/Libre-Manga-Translator) · [官网](https://libre.mangatl.asia) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **漫画读者浏览器扩展：本地/云端翻译漫画页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

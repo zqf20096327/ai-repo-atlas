@@ -1,6 +1,6 @@
 # nrodriguez1997/lora-docker-aliyun-pipeline
 
-⭐ 56 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/nrodriguez1997/lora-docker-aliyun-pipeline) · 个人维护
+⭐ 56 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/nrodriguez1997/lora-docker-aliyun-pipeline) · 个人维护
 
 **面向阿里云环境的 LoRA 训练 Docker 自动化编排流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nrodriguez1997/lora-docker-aliyun-pipeline 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-21 56 → 2026-12-20 56（+0）
+2026-11-22 56 → 2026-12-21 56（+0）
 
 
 ---

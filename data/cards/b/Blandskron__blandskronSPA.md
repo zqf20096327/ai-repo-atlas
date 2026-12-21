@@ -45,13 +45,13 @@ BLANDSKRON SpA 的商业官网，基于 Django 6.0 与 Python 3.13 构建，采�
 
 ```mermaid
 xychart-beta
-    title "Blandskron/blandskronSPA 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    title "Blandskron/blandskronSPA 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-17 4 → 2026-12-20 5（+1）
+2026-12-17 4 → 2026-12-21 5（+1）
 
 
 ---

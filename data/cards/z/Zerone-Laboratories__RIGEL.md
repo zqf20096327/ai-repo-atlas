@@ -1,6 +1,6 @@
 # Zerone-Laboratories/RIGEL
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/Zerone-Laboratories/RIGEL) · [官网](https://rigel.verisimilitude-lk.online) · 组织维护
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Zerone-Laboratories/RIGEL) · [官网](https://rigel.verisimilitude-lk.online) · 组织维护
 
 **开源多智能体 AI 引擎与虚拟助手框架，统一多 LLM 后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zerone-Laboratories/RIGEL 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-21 30 → 2026-12-20 30（+0）
+2026-11-22 30 → 2026-12-21 30（+0）
 
 
 ---

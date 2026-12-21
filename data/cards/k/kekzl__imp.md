@@ -1,6 +1,6 @@
 # kekzl/imp
 
-⭐ 80 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kekzl/imp) · 个人维护
+⭐ 80 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
 **在 NVIDIA Blackwell 显卡上本地私有运行 AI 聊天模型**
 
@@ -45,12 +45,12 @@ imp 是一个 LLM 推理服务器：在单张 NVIDIA GeForce RTX 50 或 RTX PRO 
 ```mermaid
 xychart-beta
     title "kekzl/imp 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-21"]
     y-axis "stars" 78 --> 82
     line [79, 80, 81, 80, 80]
 ```
 
-2026-11-21 79 → 2026-12-20 80（+1）
+2026-11-22 79 → 2026-12-21 80（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # bentay85/ComfyUI-3DPrintNodes
 
-⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bentay85/ComfyUI-3DPrintNodes) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bentay85/ComfyUI-3DPrintNodes) · 个人维护
 
 **把 AI 生成的 3D 网格修整为可打印模型的 ComfyUI 节点集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bentay85/ComfyUI-3DPrintNodes 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-12-14 3 → 2026-12-20 6（+3）
+2026-12-14 3 → 2026-12-21 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Strategic-Automation/arachne
 
-⭐ 12 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Strategic-Automation/arachne) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/Strategic-Automation/arachne) · 组织维护
 
 **DSPy 原生的自愈式 agent 图运行时：目标转图并执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Strategic-Automation/arachne 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

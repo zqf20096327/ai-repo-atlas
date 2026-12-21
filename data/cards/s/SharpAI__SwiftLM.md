@@ -1,10 +1,10 @@
 # SharpAI/SwiftLM
 
-⭐ 813 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
+⭐ 814 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SharpAI/SwiftLM) · 组织维护
 
-**Apple Silicon 原生 Swift MLX 推理服务器，OpenAI 兼容 API**
+**为 Apple Silicon 用户提供原生 Swift 的 MLX 模型推理服务**
 
-以单一二进制发布的 Swift 原生推理服务器，运行 MLX 格式模型并通过 OpenAI 兼容 API 对外服务，无 Python 运行时依赖。针对超大 MoE 模型提供 --stream-experts 从 NVMe SSD 直接流式读取专家层，提供 --turbo-kv KV 缓存压缩与 MTP 投机解码选项。README 附带 Mac mini M6 32GB 与 M5 Pro 64GB 的多组吞吐/显存基准数据及修复记录。支持 macOS 预编译二进制与源码构建，另含 iOS iPhone 应用（SwiftBuddy）。
+以单个二进制发布的原生 Swift 推理服务器，运行 MLX 格式模型并暴露 OpenAI 兼容 API；不经 Python 运行时，预编译包内捆绑 mlx.metallib。支持 --stream-experts 从 NVMe SSD 流式读取超大 MoE 模型的专家层，提供 TurboQuant KV 缓存压缩（--turbo-kv）与 MTP 投机解码（--mtp），带 macOS 演示与 iOS 应用。README 用大量基准表给出不同 Apple Silicon 机型上的吞吐、TTFT 与显存占用数据，并注明部分历史测量结果曾出错后已修正；仅面向 Apple Silicon 硬件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 的本地 MLX 模型推理服务器，编译为单一二进制
-- --stream-experts 支持 100B+ MoE 模型从 SSD 流式读取专家层
-- TurboQuant KV 缓存压缩与 MTP 投机解码选项
-- 附带 M6/M5 硬件基准脚本与复现命令
+- OpenAI 兼容 API，单二进制发布，无需 Python 运行时
+- --stream-experts 从 SSD 流式读取 100B+ MoE 模型专家层
+- --turbo-kv KV 缓存压缩与 --mtp 投机解码
+- 提供预编译二进制、源码构建脚本与 iOS 应用
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地部署兼容 OpenAI API 的模型服务
-- 在 32GB 统一内存设备上运行超大 MoE 模型
-- 为 iOS 设备提供端侧模型推理（SwiftBuddy 应用）
+- 在 Mac 上通过 OpenAI 兼容接口本地运行 MLX 模型
+- 在内存有限的 Apple Silicon 机器上用 SSD 流式跑超大 MoE 模型
+- 在 iPhone 上本地运行 LLM
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -45,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "SharpAI/SwiftLM 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 800 --> 814
-    line [802, 803, 802, 801, 802, 801, 804, 805, 806, 809, 810, 811, 812, 813, 811, 812, 813]
+    title "SharpAI/SwiftLM 星数(近 18 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 800 --> 815
+    line [802, 803, 802, 801, 802, 801, 804, 805, 806, 809, 810, 811, 812, 813, 811, 812, 813, 814]
 ```
 
-2026-11-21 802 → 2026-12-20 813（+11）
+2026-11-22 802 → 2026-12-21 814（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bc1f9abdd4dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8a11ae11f558` · [字段定义](../../DATASET.md)*

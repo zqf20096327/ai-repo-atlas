@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 178 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 193 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **基于 Pi 1.2.0 并按排行榜发现优化工具与提示词的 agent 运行器**
 
@@ -45,13 +45,13 @@ oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个
 
 ```mermaid
 xychart-beta
-    title "huggingface/oppi 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 147 --> 180
-    line [149, 178]
+    title "huggingface/oppi 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 145 --> 197
+    line [149, 178, 193]
 ```
 
-2026-12-19 149 → 2026-12-20 178（+29）
+2026-12-19 149 → 2026-12-21 193（+44）
 
 
 ---

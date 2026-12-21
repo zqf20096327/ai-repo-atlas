@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/searxNcrawl
 
-⭐ 206 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DasDigitaleMomentum/searxNcrawl) · [官网](https://www.searxncrawl.io) · 组织维护
+⭐ 207 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/DasDigitaleMomentum/searxNcrawl) · [官网](https://www.searxncrawl.io) · 组织维护
 
 **给 AI agent 提供自托管网页搜索与 Markdown 抓取的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DasDigitaleMomentum/searxNcrawl 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 192 --> 207
-    line [193, 194, 195, 196, 195, 196, 198, 199, 200, 202, 203, 206, 206]
+    title "DasDigitaleMomentum/searxNcrawl 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 193 --> 208
+    line [194, 195, 196, 195, 196, 198, 199, 200, 202, 203, 206, 207]
 ```
 
-2026-11-21 193 → 2026-12-20 206（+13）
+2026-11-22 194 → 2026-12-21 207（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # rockbenben/365opensource
 
-⭐ 21 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rockbenben/365opensource) · [官网](https://365.aishort.top) · 个人维护 · 中文 README
+⭐ 23 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rockbenben/365opensource) · [官网](https://365.aishort.top) · 个人维护 · 中文 README
 
 **一人+AI一年产出300+开源小工具的实验与项目清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rockbenben/365opensource 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 19, 20, 21]
+    title "rockbenben/365opensource 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 15 --> 24
+    line [16, 17, 18, 19, 20, 21, 23]
 ```
 
-2026-11-21 16 → 2026-12-20 21（+5）
+2026-11-22 16 → 2026-12-21 23（+7）
 
 
 ---

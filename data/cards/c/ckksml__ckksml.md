@@ -1,6 +1,6 @@
 # ckksml/ckksml
 
-⭐ 14 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/ckksml/ckksml) · [官网](https://ckksml.org) · 个人维护
+⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/ckksml/ckksml) · [官网](https://ckksml.org) · 个人维护
 
 **隐私场景下的加密推理库：CKKS 密文上运行 sklearn/XGBoost/PyTorch 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ckksml/ckksml 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 15
-    line [3, 14, 14]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 16
+    line [3, 14, 15]
 ```
 
-2026-12-17 3 → 2026-12-20 14（+11）
+2026-12-17 3 → 2026-12-21 15（+12）
 
 
 ---

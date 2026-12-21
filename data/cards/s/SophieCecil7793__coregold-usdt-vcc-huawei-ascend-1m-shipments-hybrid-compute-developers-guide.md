@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 15 --> 59
     line [18, 21, 49, 56, 56]
 ```
 
-2026-12-16 18 → 2026-12-20 56（+38）
+2026-12-16 18 → 2026-12-21 56（+38）
 
 
 ---

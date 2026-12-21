@@ -1,6 +1,6 @@
 # Lanerra/saga
 
-⭐ 116 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
+⭐ 137 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
 
 **本地优先的 agentic 小说写作 CLI：前提→大纲→分章草稿→导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lanerra/saga 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 113 --> 139
+    line [115, 116, 137]
 ```
 
-2026-11-21 115 → 2026-12-20 116（+1）
+2026-11-22 115 → 2026-12-21 137（+22）
 
 
 ---

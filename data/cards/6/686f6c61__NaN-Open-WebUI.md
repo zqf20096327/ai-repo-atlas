@@ -1,6 +1,6 @@
 # 686f6c61/NaN-Open-WebUI
 
-⭐ 40 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/686f6c61/NaN-Open-WebUI) · 个人维护
+⭐ 41 · HTML · 推送 2026-10-27 · [GitHub](https://github.com/686f6c61/NaN-Open-WebUI) · 个人维护
 
 **自托管 Docker 版 ChatGPT 式网页界面，预配置接入 NaN 模型目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "686f6c61/NaN-Open-WebUI 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-21 40 → 2026-12-20 40（+0）
+2026-11-22 40 → 2026-12-21 41（+1）
 
 
 ---

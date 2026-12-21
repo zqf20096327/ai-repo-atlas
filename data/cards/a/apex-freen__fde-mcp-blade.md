@@ -1,6 +1,6 @@
 # apex-freen/fde-mcp-blade
 
-⭐ 10 · Vue · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/apex-freen/fde-mcp-blade) · [官网](https://fde.agent-plat.com) · 个人维护 · 中文 README
+⭐ 11 · Vue · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/apex-freen/fde-mcp-blade) · [官网](https://fde.agent-plat.com) · 个人维护 · 中文 README
 
 **部署在客户内网的统一 MCP 工具接入与治理网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "apex-freen/fde-mcp-blade 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-10-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-10-18 3 → 2026-12-20 10（+7）
+2026-10-18 3 → 2026-12-21 11（+8）
 
 
 ---

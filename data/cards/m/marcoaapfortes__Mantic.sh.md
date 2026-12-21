@@ -1,6 +1,6 @@
 # marcoaapfortes/Mantic.sh
 
-⭐ 552 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/marcoaapfortes/Mantic.sh) · [官网](https://www.npmjs.com/package/mantic.sh) · 个人维护
+⭐ 551 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/marcoaapfortes/Mantic.sh) · [官网](https://www.npmjs.com/package/mantic.sh) · 个人维护
 
 **为 AI agent 提供的相关性优先的结构化代码搜索/MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marcoaapfortes/Mantic.sh 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-13", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-13", "2026-12-19", "2026-12-21"]
     y-axis "stars" 550 --> 554
-    line [553, 552, 551, 552, 552]
+    line [553, 552, 551, 552, 551]
 ```
 
-2026-11-21 553 → 2026-12-20 552（-1）
+2026-11-22 553 → 2026-12-21 551（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Coolgiserz/Awesome-Traffic-Prediction
 
-⭐ 167 · Python · 推送 2026-12-07 · [GitHub](https://github.com/Coolgiserz/Awesome-Traffic-Prediction) · [官网](https://coolgiserz.github.io/Awesome-Traffic-Prediction/) · 个人维护 · 中文 README
+⭐ 167 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Coolgiserz/Awesome-Traffic-Prediction) · [官网](https://coolgiserz.github.io/Awesome-Traffic-Prediction/) · 个人维护 · 中文 README
 
 **交通预测研究者用的论文/数据集/教程资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Coolgiserz/Awesome-Traffic-Prediction 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 166 --> 168
     line [167, 167]
 ```
 
-2026-11-21 167 → 2026-12-20 167（+0）
+2026-11-22 167 → 2026-12-21 167（+0）
 
 
 ---

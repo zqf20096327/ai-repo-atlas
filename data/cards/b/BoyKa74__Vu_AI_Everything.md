@@ -1,6 +1,6 @@
 # BoyKa74/Vu_AI_Everything
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/BoyKa74/Vu_AI_Everything) · [官网](https://vuaieverything.com/) · 个人维护
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/BoyKa74/Vu_AI_Everything) · [官网](https://vuaieverything.com/) · 个人维护
 
 **面向多领域用户的 AI 资源双语目录（257 条，23 领域）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BoyKa74/Vu_AI_Everything 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 6, 6]
 ```
 
-2026-12-03 3 → 2026-12-20 6（+3）
+2026-12-03 3 → 2026-12-21 6（+3）
 
 
 ---

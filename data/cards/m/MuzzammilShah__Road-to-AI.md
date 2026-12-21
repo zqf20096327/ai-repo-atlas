@@ -1,6 +1,6 @@
 # MuzzammilShah/Road-to-AI
 
-⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MuzzammilShah/Road-to-AI) · [官网](https://docs.muhammedshah.com) · 个人维护
+⭐ 21 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MuzzammilShah/Road-to-AI) · [官网](https://docs.muhammedshah.com) · 个人维护
 
 **AI 学习笔记文档站：跟练 Karpathy 课程构建 GPT**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MuzzammilShah/Road-to-AI 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-21 21 → 2026-12-20 21（+0）
+2026-11-22 21 → 2026-12-21 21（+0）
 
 
 ---

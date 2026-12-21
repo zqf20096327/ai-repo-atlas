@@ -1,6 +1,6 @@
 # JinghaoZhao/podlocal
 
-⭐ 6 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
+⭐ 7 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JinghaoZhao/podlocal) · [官网](https://podlocal.madvincent.app) · 个人维护 · 中文 README
 
 **本地优先的 AI 播客客户端与知识库，转写+双语笔记+RAG 问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JinghaoZhao/podlocal 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-13 5 → 2026-12-20 6（+1）
+2026-12-13 5 → 2026-12-21 7（+2）
 
 
 ---

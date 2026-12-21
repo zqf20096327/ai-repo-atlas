@@ -44,13 +44,13 @@ Web 应用（React 前端 + FastAPI 后端），读取公开 GitHub 仓库，借
 
 ```mermaid
 xychart-beta
-    title "saharmor/sidekick-dev-web 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-05", "2026-12-20"]
+    title "saharmor/sidekick-dev-web 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 116 --> 119
-    line [117, 118, 117, 117]
+    line [118, 117, 117]
 ```
 
-2026-11-21 117 → 2026-12-20 117（+0）
+2026-11-22 118 → 2026-12-21 117（-1）
 
 
 ---

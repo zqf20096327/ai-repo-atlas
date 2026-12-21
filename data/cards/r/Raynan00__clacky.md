@@ -1,6 +1,6 @@
 # Raynan00/clacky
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-07-10 · [GitHub](https://github.com/Raynan00/clacky) · 个人维护
+⭐ 70 · Python · NOASSERTION · 推送 2026-07-10 · [GitHub](https://github.com/Raynan00/clacky) · 个人维护
 
 **Windows 语音桌面 AI 伙伴：看屏幕、指向并代操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Raynan00/clacky 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 69 --> 72
+    line [71, 70]
 ```
 
-2026-11-21 71 → 2026-12-20 71（+0）
+2026-11-22 71 → 2026-12-21 70（-1）
 
 
 ---

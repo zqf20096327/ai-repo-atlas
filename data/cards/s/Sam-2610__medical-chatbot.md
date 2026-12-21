@@ -1,6 +1,6 @@
 # Sam-2610/medical-chatbot
 
-⭐ 5 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Sam-2610/medical-chatbot) · [官网](https://medical-chatbot2610.streamlit.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 PDF 指南回答健康问题的 RAG 聊天机器人**
 

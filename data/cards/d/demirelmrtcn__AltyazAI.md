@@ -1,6 +1,6 @@
 # demirelmrtcn/AltyazAI
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
 
 **给英文视频生成土耳其语字幕的本地桌面应用**
 
@@ -40,6 +40,18 @@
 > L7: Drop in a file or paste a link and get the same video back with a Turkish subtitle track. It runs on your own comput
 > L96:   A["Link or file"] --> B["Whisper<br/>speech to text"]
 > L103: With Ollama, both transcription and translation run on your machine. The Claude API is optional; if you choose it,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "demirelmrtcn/AltyazAI 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
 
 
 ---

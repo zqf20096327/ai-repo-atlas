@@ -38,6 +38,18 @@
 > L3: This repository hosts multiple quickstart apps for different OpenAI API endpoints (chat, assistants, etc). Check out
 > L7: To send your first API request with the OpenAI Python SDK, make sure you have the right dependencies installed and t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/openai-quickstart-python 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 1837 --> 1839
+    line [1838, 1838]
+```
+
+2026-12-20 1,838 → 2026-12-21 1,838（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c0c2cdd969d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nellaivijay/awesome-agi-aci-asi
 
-⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nellaivijay/awesome-agi-aci-asi) · [官网](https://nellaivijay.github.io/awesome-agi-aci-asi/) · 个人维护
+⭐ 10 · HTML · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nellaivijay/awesome-agi-aci-asi) · [官网](https://nellaivijay.github.io/awesome-agi-aci-asi/) · 个人维护
 
 **面向研究者与构建者的 AGI/ASI 资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nellaivijay/awesome-agi-aci-asi 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Prompthon-IO/agent-systems-handbook
 
-⭐ 309 · MDX · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Prompthon-IO/agent-systems-handbook) · [官网](https://labs.prompthon.io/) · 组织维护
+⭐ 310 · MDX · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/Prompthon-IO/agent-systems-handbook) · [官网](https://labs.prompthon.io/) · 组织维护
 
 **面向学习者/从业者/开发者的 AI agent 系统实践手册**
 
@@ -46,12 +46,12 @@ Prompthon Agentic Labs 发布的 agent 系统领域指南（handbook），主题
 ```mermaid
 xychart-beta
     title "Prompthon-IO/agent-systems-handbook 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21"]
     y-axis "stars" 308 --> 318
-    line [315, 314, 315, 316, 317, 316, 309, 309]
+    line [315, 314, 315, 316, 317, 316, 309, 310]
 ```
 
-2026-11-21 315 → 2026-12-20 309（-6）
+2026-11-22 315 → 2026-12-21 310（-5）
 
 
 ---

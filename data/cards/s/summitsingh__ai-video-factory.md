@@ -1,6 +1,6 @@
 # summitsingh/ai-video-factory
 
-⭐ 34 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/summitsingh/ai-video-factory) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/summitsingh/ai-video-factory) · 个人维护
 
 **输入主题自动生成长篇纪录片式视频的工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "summitsingh/ai-video-factory 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 22 --> 35
-    line [23, 27, 28, 29, 31, 32, 33, 34]
+    title "summitsingh/ai-video-factory 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 22 --> 36
+    line [23, 27, 28, 29, 31, 32, 33, 34, 35]
 ```
 
-2026-11-21 23 → 2026-12-20 34（+11）
+2026-11-22 23 → 2026-12-21 35（+12）
 
 
 ---

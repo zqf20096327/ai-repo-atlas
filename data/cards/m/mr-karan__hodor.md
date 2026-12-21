@@ -1,6 +1,6 @@
 # mr-karan/hodor
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mr-karan/hodor) · 个人维护
 
 **用 LLM agent 自动审查 GitHub/GitLab 代码变更的开发者工具**
 
@@ -47,12 +47,12 @@ Hodor 以 npm 包与 Docker 镜像分发，面向希望自动审查代码变更�
 ```mermaid
 xychart-beta
     title "mr-karan/hodor 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-07", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 116 --> 121
-    line [117, 118, 119, 120, 120]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-07", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 116 --> 122
+    line [117, 118, 119, 120, 121]
 ```
 
-2026-11-21 117 → 2026-12-20 120（+3）
+2026-11-22 117 → 2026-12-21 121（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # flutterclaw/flutterclaw
 
-⭐ 60 · Dart · MIT · 推送 2026-06-13 · [GitHub](https://github.com/flutterclaw/flutterclaw) · [官网](https://flutterclaw.ai) · 组织维护
+⭐ 61 · Dart · MIT · 推送 2026-06-13 · [GitHub](https://github.com/flutterclaw/flutterclaw) · [官网](https://flutterclaw.ai) · 组织维护
 
 **在手机上独立运行的 OpenClaw 移植 AI 助手（Android/iOS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flutterclaw/flutterclaw 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 59, 60, 60]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 60, 59, 60, 61]
 ```
 
-2026-11-21 58 → 2026-12-20 60（+2）
+2026-11-22 58 → 2026-12-21 61（+3）
 
 
 ---

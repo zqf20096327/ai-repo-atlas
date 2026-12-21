@@ -1,6 +1,6 @@
 # lincc-frameworks/hyrax
 
-⭐ 44 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lincc-frameworks/hyrax) · [官网](https://hyrax.readthedocs.io/) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lincc-frameworks/hyrax) · [官网](https://hyrax.readthedocs.io/) · 组织维护
 
 **面向天文学的低代码 ML 实验框架，减少样板代码**
 
@@ -45,12 +45,12 @@ Hyrax 是一个可扩展的机器学习平台，用于处理天文学 ML 项目�
 ```mermaid
 xychart-beta
     title "lincc-frameworks/hyrax 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-21 44 → 2026-12-20 44（+0）
+2026-11-22 44 → 2026-12-21 44（+0）
 
 
 ---

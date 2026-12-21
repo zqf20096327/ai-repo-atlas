@@ -1,10 +1,10 @@
 # open-spaced-repetition/fsrs-rs
 
-⭐ 482 · Rust · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
+⭐ 482 · Rust · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/open-spaced-repetition/fsrs-rs) · [官网](https://crates.io/crates/fsrs) · 组织维护 · 中文 README
 
-**间隔重复算法 FSRS 的 Rust 实现（优化器+调度器）**
+**给间隔重复应用提供 FSRS 算法的 Rust 实现（优化+调度）**
 
-FSRS（Free Spaced Repetition Scheduler）算法的 Rust 实现，源自 MaiMemo 的 DHP 模型。提供基于复习记录优化记忆参数、基本调度和模拟能力，另含单用户 Cost ADR 策略训练器。通过 cargo 以 crate 形式分发，并提供 C、Python、Node.js、Dart、PHP 语言绑定。当前使用标量与 SIMD Rust 内核做推理、解析梯度做训练，无 Burn 依赖。Q&A 中说明仅调度卡片可用其他 fsrs 库，需要优化功能时使用本 crate。
+FSRS 间隔重复算法的 Rust 实现库，源自 MaiMemo 的 DHP 模型（DSR 模型变体）。提供三方面功能：从复习日志训练优化参数（compute_parameters，支持 FSRS-6/FSRS-7）、基于 MemoryState 生成复习调度、以及 Cost ADR 策略的单用户优化与离线模拟。提供 C/Python/Node.js/Dart/PHP 官方绑定；通过 CardPrefixes 支持线性内存的参数计算，现以标量与 SIMD 内核实现推理，无 Burn 依赖。仅排期需求的用户被指引改用其他轻量 crate 或绑定。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ FSRS（Free Spaced Repetition Scheduler）算法的 Rust 实现，源自 MaiMemo
 
 ## 能力要点
 
-- 从复习历史记录优化 FSRS 参数（支持 FSRS-6/FSRS-7）
-- Cost ADR 策略训练与离线模拟（hypervolume/AUC 等报告指标）
-- 从 SM-2 数据迁移记忆状态
-- 提供 C/Python/Node.js/Dart/PHP 五种语言绑定
+- 从复习日志优化 FSRS-6/FSRS-7 参数（compute_parameters）
+- 基于 MemoryState 的复习调度功能
+- Cost ADR 策略的单用户优化器与模拟器（CPU/Rayon）
+- 提供 C/Python/NodeJS/Dart/PHP 五种语言绑定
 
 ## 适用场景
 
-- 为间隔重复应用（如 Anki 类工具）嵌入 FSRS 调度与参数优化
-- 将现有 SM-2 复习数据迁移到 FSRS 参数
-- 离线模拟不同期望保留率下的复习成本
+- 为记忆卡片应用集成 FSRS 调度算法
+- 用用户复习历史训练个性化记忆参数
+- 从现有 SM-2 数据迁移到 FSRS
 
 ## 场景标签
 
- · 领域:学习科学/间隔重复算法
+ · 领域:教育/记忆算法
 
 ## 证据(README 行号)
 
-> L5: The Free Spaced Repetition Scheduler (FSRS) is a modern spaced repetition algorithm. It springs from MaiMemo's DHP m
 > L7: FSRS-rs is a Rust implementation of FSRS. It also provides simulation capabilities and basic scheduling functionalit
 > L49: Feed the optimizer a vector of `FSRSItem` instances built from your review history; the returned parameters can the
 
@@ -45,14 +44,14 @@ FSRS（Free Spaced Repetition Scheduler）算法的 Rust 实现，源自 MaiMemo
 
 ```mermaid
 xychart-beta
-    title "open-spaced-repetition/fsrs-rs 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "open-spaced-repetition/fsrs-rs 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 462 --> 483
-    line [463, 464, 466, 467, 468, 471, 473, 474, 475, 477, 480, 481, 482]
+    line [463, 464, 466, 467, 468, 471, 473, 474, 475, 477, 480, 481, 482, 482]
 ```
 
-2026-11-21 463 → 2026-12-20 482（+19）
+2026-11-22 463 → 2026-12-21 482（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6ac14a91ac81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5e1cb0c22c79` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # MAS-Infra-Layer/Agent-Git
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/MAS-Infra-Layer/Agent-Git) · [官网](https://katadavidxd.github.io/Agent-Git/) · 组织维护 · 中文 README
+⭐ 96 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/MAS-Infra-Layer/Agent-Git) · [官网](https://katadavidxd.github.io/Agent-Git/) · 组织维护 · 中文 README
 
 **给 LangGraph/Agno agent 加 Git 式版本控制的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MAS-Infra-Layer/Agent-Git 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-21 95 → 2026-12-20 95（+0）
+2026-11-22 95 → 2026-12-21 96（+1）
 
 
 ---

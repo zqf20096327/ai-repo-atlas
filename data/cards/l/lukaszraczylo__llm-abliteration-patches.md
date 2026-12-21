@@ -1,6 +1,6 @@
 # lukaszraczylo/llm-abliteration-patches
 
-⭐ 5 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lukaszraczylo/llm-abliteration-patches) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lukaszraczylo/llm-abliteration-patches) · 个人维护
 
 **为 LLM 推理引擎提供运行时 abliteration 补丁的仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lukaszraczylo/llm-abliteration-patches 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-14 3 → 2026-12-20 5（+2）
+2026-12-14 3 → 2026-12-21 6（+3）
 
 
 ---

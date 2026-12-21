@@ -1,6 +1,6 @@
 # steventheworker/scripts
 
-⭐ 15 · Shell · 推送 2026-12-18 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
+⭐ 15 · Shell · 推送 2026-12-20 · [GitHub](https://github.com/steventheworker/scripts) · 个人维护
 
 **个人 macOS/zsh 配套的零散脚本集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "steventheworker/scripts 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-20"]
+    x-axis ["2026-12-05", "2026-12-21"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-05 15 → 2026-12-20 15（+0）
+2026-12-05 15 → 2026-12-21 15（+0）
 
 
 ---

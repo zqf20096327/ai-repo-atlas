@@ -1,10 +1,10 @@
 # genieincodebottle/generative-ai
 
-⭐ 2,691 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 个人维护
+⭐ 2,691 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 组织维护
 
-**生成式 AI 学习资源库：路线图、用例、面试与编程准备**
+**GenAI 学习资源库：路线图、用例项目、面试与编码准备**
 
-以资源聚合为主的生成式 AI 学习仓库：收录交互式路线图、核心概念文档（向量嵌入、提示工程、AI 设计模式）、云平台部署指南（AWS/Azure/VertexAI）、面试问答模块，以及 RAG、多智能体、聊天机器人、Text-to-SQL 等实践用例与项目链接。配套维护者运营的 AI-ML Companion 互动学习平台（部分内容需 Pro）。仓库本身不含安装运行流程，仅提供 fork/clone 贡献流程。
+以文档与学习资源为主的开源仓库，收录 GenAI 学习路线图（交互式与 PDF）、核心概念材料（向量嵌入、提示工程、AI 设计模式）、云平台部署指南（AWS/Azure/VertexAI）、面试 Q&A 合集（GenAI、RAG、Agentic AI、ML 系统设计等模块），并组织 RAG、多智能体、Text-to-SQL、情感分析等实践用例与项目条目。贡献流程为 fork/clone/branch 的 git 工作流。仓库同时推广一个配套的交互式学习平台（部分内容标注为 Pro）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- GenAI 与 AI/ML 交互式学习路线图
-- 面试准备：ML/GenAI/Agentic AI 多套 Q&A 模块（免费预览+Pro 完整版）
-- RAG/多智能体/对话 AI/Text-to-SQL 等实践用例合集
-- LLM 提供商对比：OpenAI、Gemini、Claude、Groq 及本地模型
+- GenAI/AI-ML 交互式路线图与 PDF 学习材料
+- 面试准备模块：GenAI、RAG、Agentic AI、ML 系统设计等 Q&A 合集
+- RAG 与多智能体（CrewAI/LangGraph）等实践项目条目集合
+- AWS/Azure/VertexAI 三类云平台部署指南
 
 ## 适用场景
 
-- 按路线图系统学习生成式 AI
-- 准备 GenAI 与 Agent 方向的技术面试
-- 查找 RAG、多智能体等用例的参考实现
+- 按路线图系统学习 GenAI 与 Agentic AI
+- 准备 LLM/GenAI/ML 相关岗位的面试
+- 查找 RAG、Text-to-SQL 等用例的参考实现与项目
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L19: Your go-to hub for end-to-end GenAI learning. ⭐ Star this repo to stay updated with the latest GenAI resources :)
-> L25: ## 📖 Documentation & Learning Resources
-> L122: Contributions are welcome. To add useful resources or code:
+> L22: - Documentation & Learning Resources
+> L29: - **GenAI Roadmap** - Your complete learning path for GenAI (interactive) &nbsp;·&nbsp; markdown
+> L51: **Interview Q&A track** - 20 always-current Q&A modules across ML, GenAI, and Agentic AI (free preview questions, f
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "genieincodebottle/generative-ai 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2674 --> 2692
     line [2675, 2676, 2677, 2678, 2679, 2680, 2681, 2683, 2684, 2685, 2686, 2687, 2688, 2689, 2690, 2691, 2691]
 ```
 
-2026-11-21 2,675 → 2026-12-20 2,691（+16）
+2026-11-22 2,675 → 2026-12-21 2,691（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `efa75d8c36a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0ba9d43fa319` · [字段定义](../../DATASET.md)*

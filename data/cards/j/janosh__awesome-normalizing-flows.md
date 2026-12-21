@@ -1,10 +1,10 @@
 # janosh/awesome-normalizing-flows
 
-⭐ 1,649 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
+⭐ 1,649 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/janosh/awesome-normalizing-flows) · 个人维护
 
-**归一化流学习资源清单：论文、应用、视频、软件包汇总**
+**归一化流研究资源清单：论文/应用/视频/包/仓库汇编**
 
-以 awesome-list 形式收录归一化流（Normalizing Flows）相关资源，按 Publications（60 条）、Applications（8 条）、Videos（8 条）、Packages（14 条，按 PyTorch/TensorFlow/JAX/Julia 框架分类）、Repos（18 条）、Blog Posts 组织。每条论文附日期、作者与摘要式描述，多数附代码链接。本体是链接目录，不包含可运行软件；安装与运行说明仅指各被收录仓库自身。
+收录 normalizing flows 领域资源的 awesome 清单，目录分为 Publications（60 篇）、Applications（8）、Videos（8）、Packages（14，按 PyTorch/TensorFlow/JAX/Julia 框架分类）、Repos（18）与 Blog Posts（5）。每条论文条目附日期、作者、摘要说明及 [Code] 链接（部分）。覆盖密度估计、贝叶斯推断与采样、时间序列预测、分子构型采样等主题。欢迎社区提交 Pull Request 补充资源。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录 60 篇归一化流相关论文并附摘要与代码链接
-- Packages 按 PyTorch、TensorFlow、JAX、Julia 四类框架分组
-- Applications 与 Videos 等多类型资源分类组织
-- 接受社区 Pull Request 与链接检查维护
+- 60 篇论文条目按时间排列并附 [Code] 代码链接
+- Packages 与 Repos 按 PyTorch/TensorFlow/JAX/Julia 框架分类
+- 收录应用、视频与博客等多样化资源类型
 
 ## 适用场景
 
-- 入门归一化流时查找论文与讲解视频
-- 按框架筛选可用的 NF 实现包
-- 调研密度估计、生成建模等方向的 NF 研究进展
+- 查找归一化流某个子方向（如贝叶斯采样、时间序列预测）的代表性论文与代码
+- 按框架选择可用的 flow 实现库
+- 了解该领域近年研究进展与开放资源
 
 ## 场景标签
 
@@ -45,13 +44,13 @@
 ```mermaid
 xychart-beta
     title "janosh/awesome-normalizing-flows 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 1643 --> 1650
     line [1644, 1645, 1646, 1647, 1648, 1649, 1649]
 ```
 
-2026-11-21 1,644 → 2026-12-20 1,649（+5）
+2026-11-22 1,644 → 2026-12-21 1,649（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `d3137759ff60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b0d1ac7f3c57` · [字段定义](../../DATASET.md)*

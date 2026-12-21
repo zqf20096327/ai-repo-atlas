@@ -1,6 +1,6 @@
 # Soutar97/instagui
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Soutar97/instagui) · 个人维护
+⭐ 109 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Soutar97/instagui) · 个人维护
 
 **把任意 CLI 一条命令变成本地 Web 表单的 AI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Soutar97/instagui 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 107 --> 110
     line [108, 109, 109]
 ```
 
-2026-11-21 108 → 2026-12-20 109（+1）
+2026-11-22 108 → 2026-12-21 109（+1）
 
 
 ---

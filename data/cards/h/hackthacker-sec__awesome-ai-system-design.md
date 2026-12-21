@@ -1,6 +1,6 @@
 # hackthacker-sec/awesome-ai-system-design
 
-⭐ 14 · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/hackthacker-sec/awesome-ai-system-design) · 个人维护
+⭐ 15 · Apache-2.0 · 推送 2026-05-11 · [GitHub](https://github.com/hackthacker-sec/awesome-ai-system-design) · 个人维护
 
 **150+ 公司的 800+ 篇 ML/LLM 系统设计案例研究清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hackthacker-sec/awesome-ai-system-design 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

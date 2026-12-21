@@ -1,6 +1,6 @@
 # zrr1999/emotion-recognition
 
-⭐ 32 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/zrr1999/emotion-recognition) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zrr1999/emotion-recognition) · 个人维护 · 中文 README
 
 **科研用多模态情绪识别训练套件：文本/音频/视频情绪分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zrr1999/emotion-recognition 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-21 32 → 2026-12-20 32（+0）
+2026-11-22 32 → 2026-12-21 32（+0）
 
 
 ---

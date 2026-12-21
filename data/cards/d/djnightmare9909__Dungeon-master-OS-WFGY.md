@@ -1,6 +1,6 @@
 # djnightmare9909/Dungeon-master-OS-WFGY
 
-⭐ 22 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/djnightmare9909/Dungeon-master-OS-WFGY) · [官网](https://dmos-one.vercel.app) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/djnightmare9909/Dungeon-master-OS-WFGY) · [官网](https://dmos-one.vercel.app) · 个人维护
 
 **面向单人游玩的 AI 地下城主：长篇 D&D 战役模拟**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "djnightmare9909/Dungeon-master-OS-WFGY 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-21 22 → 2026-12-20 22（+0）
+2026-11-22 22 → 2026-12-21 21（-1）
 
 
 ---

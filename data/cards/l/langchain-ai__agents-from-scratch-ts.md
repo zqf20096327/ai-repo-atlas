@@ -45,12 +45,12 @@ langchain-ai 维护的教学仓库：以邮件助手为例，用 LangGraph.js �
 ```mermaid
 xychart-beta
     title "langchain-ai/agents-from-scratch-ts 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-21 52 → 2026-12-20 52（+0）
+2026-11-22 52 → 2026-12-21 52（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # newjordan/angelX
 
-⭐ 56 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
+⭐ 56 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
 
 **面向编码与研究 agent 的 Rust 终端驾驶舱，主打本地模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "newjordan/angelX 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "newjordan/angelX 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 44 --> 57
-    line [45, 46, 48, 50, 55, 56]
+    line [45, 46, 48, 50, 55, 56, 56]
 ```
 
-2026-12-14 45 → 2026-12-20 56（+11）
+2026-12-14 45 → 2026-12-21 56（+11）
 
 
 ---

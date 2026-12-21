@@ -1,6 +1,6 @@
 # alibaba/TinyNeuralNetwork
 
-⭐ 884 · Python · MIT · 推送 2026-03-03 · [GitHub](https://github.com/alibaba/TinyNeuralNetwork) · 组织维护 · 中文 README
+⭐ 884 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alibaba/TinyNeuralNetwork) · 组织维护 · 中文 README
 
 **深度学习模型压缩框架：剪枝、量化、TFLite 转换，面向边缘部署**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alibaba/TinyNeuralNetwork 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 880 --> 885
-    line [881, 882, 883, 884, 883, 884, 884]
+    title "alibaba/TinyNeuralNetwork 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 881 --> 885
+    line [882, 883, 884, 883, 884, 884]
 ```
 
-2026-11-21 881 → 2026-12-20 884（+3）
+2026-11-22 882 → 2026-12-21 884（+2）
 
 
 ---

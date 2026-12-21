@@ -1,6 +1,6 @@
 # AuremHQ/weight-space-programming
 
-⭐ 28 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AuremHQ/weight-space-programming) · [官网](https://auremhq.github.io/weight-space-programming/) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AuremHQ/weight-space-programming) · [官网](https://auremhq.github.io/weight-space-programming/) · 组织维护
 
 **直接编辑小模型权重修复故障的开源工具包，eval gate 决定是否采纳**
 
@@ -45,13 +45,13 @@ wsp-kit 将 MIT CSAIL 的权重空间编程研究做成可运行的技能：定�
 
 ```mermaid
 xychart-beta
-    title "AuremHQ/weight-space-programming 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 17 --> 29
-    line [18, 19, 21, 22, 23, 24, 26, 27, 28, 28]
+    title "AuremHQ/weight-space-programming 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 18 --> 30
+    line [19, 21, 22, 23, 24, 26, 27, 28, 29]
 ```
 
-2026-11-21 18 → 2026-12-20 28（+10）
+2026-11-22 19 → 2026-12-21 29（+10）
 
 
 ---

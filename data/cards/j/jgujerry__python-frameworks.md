@@ -1,6 +1,6 @@
 # jgujerry/python-frameworks
 
-⭐ 61 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jgujerry/python-frameworks) · [官网](http://pythonframeworks.com) · 个人维护
+⭐ 62 · HTML · MIT · 推送 2026-11-22 · [GitHub](https://github.com/jgujerry/python-frameworks) · [官网](http://pythonframeworks.com) · 个人维护
 
 **Python 框架策展目录网站：分类收录框架并发布上线**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jgujerry/python-frameworks 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-21 60 → 2026-12-20 61（+1）
+2026-11-22 60 → 2026-12-21 62（+2）
 
 
 ---

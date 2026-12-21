@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ALLENYEUNG365/AI-GO-Community-English-Learning 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "ALLENYEUNG365/AI-GO-Community-English-Learning 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 40 --> 48
-    line [47, 44, 41]
+    line [47, 44, 41, 41]
 ```
 
-2026-11-21 47 → 2026-12-20 41（-6）
+2026-11-22 47 → 2026-12-21 41（-6）
 
 
 ---

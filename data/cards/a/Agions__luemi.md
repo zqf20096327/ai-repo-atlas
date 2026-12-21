@@ -1,6 +1,6 @@
 # Agions/luemi
 
-⭐ 140 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Agions/luemi) · [官网](https://agions.github.io/luemi/) · 个人维护 · 中文 README
+⭐ 140 · Dart · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Agions/luemi) · [官网](https://agions.github.io/luemi/) · 个人维护 · 中文 README
 
 **面向小说漫剧创作者的 AI 动态漫剧创作工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Agions/luemi 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-21"]
     y-axis "stars" 139 --> 142
     line [141, 140, 140]
 ```
 
-2026-12-10 141 → 2026-12-20 140（-1）
+2026-12-10 141 → 2026-12-21 140（-1）
 
 
 ---

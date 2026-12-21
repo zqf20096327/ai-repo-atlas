@@ -1,6 +1,6 @@
 # remimikalsen/ollama_vision
 
-⭐ 23 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/remimikalsen/ollama_vision) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/remimikalsen/ollama_vision) · 个人维护
 
 **Home Assistant 集成：用本地 Ollama 视觉模型分析图像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "remimikalsen/ollama_vision 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    line [22, 23, 22]
 ```
 
-2026-11-21 22 → 2026-12-20 23（+1）
+2026-11-22 22 → 2026-12-21 22（+0）
 
 
 ---

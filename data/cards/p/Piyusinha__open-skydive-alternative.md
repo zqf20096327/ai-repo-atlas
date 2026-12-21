@@ -1,6 +1,6 @@
 # Piyusinha/open-skydive-alternative
 
-⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Piyusinha/open-skydive-alternative) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Piyusinha/open-skydive-alternative) · 个人维护
 
 **macOS 边说边执行的语音电脑操作 agent，开源替代 Skydive**
 
@@ -46,13 +46,13 @@ Tandem 是一个 macOS 语音 computer-use agent：按下快捷键说话，它�
 
 ```mermaid
 xychart-beta
-    title "Piyusinha/open-skydive-alternative 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 19
-    line [3, 8, 18]
+    title "Piyusinha/open-skydive-alternative 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 21
+    line [3, 8, 18, 20]
 ```
 
-2026-12-18 3 → 2026-12-20 18（+15）
+2026-12-18 3 → 2026-12-21 20（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # FelipeSales18/llm-ps4
 
-⭐ 4 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/FelipeSales18/llm-ps4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 PS4 Linux 上本地运行量化 LLM 的实验项目**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

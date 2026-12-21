@@ -1,10 +1,10 @@
 # lemonade-sdk/lemonade
 
-⭐ 6,480 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
+⭐ 6,493 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
 
-**在本地 NPU/GPU 上运行 LLM 的 AI 服务器**
+**本地 AI 服务器：用 GPU/NPU 在本机运行 LLM 等多模态模型**
 
-Lemonade 提供两种形态：Lemonade Server 以标准 OpenAI/Anthropic/Ollama API 服务本地模型，可接入数百个应用；Embeddable Lemonade 是可打包进自有应用的便携二进制。支持文本生成、语音识别、TTS、图像/音频/3D 生成等多种模态，覆盖 CPU、GPU、NPU 设备与 llamacpp、vllm、flm 等引擎，内置 Model Manager 下载 GGUF/FLM/ONNX 模型。由社区维护并获 AMD 赞助，Windows/Linux/macOS 及 Docker 提供安装。
+Lemonade 是一个本地 AI 服务器项目，提供两种形态：Lemonade Server 以服务形式安装，通过 OpenAI、Anthropic 和 Ollama 标准 API 供数百个应用连接；Embeddable Lemonade 是可打包进自研应用的便携二进制。支持文本生成、语音转写、TTS、音频与图像生成、3D 生成、文本分类，模型格式涵盖 GGUF/FLM/ONNX，可从 Hugging Face 或 ModelScope 拉取。运行于 CPU、GPU 与 XDNA2 NPU，含 AMD 工程师的 Ryzen AI/Radeon 优化后端。提供 CLI（run/pull/list/alias/backends）、Model Manager、多平台安装包与 Docker 镜像，社区维护并由 AMD 赞助。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Lemonade 提供两种形态：Lemonade Server 以标准 OpenAI/Anthropic/Ollama 
 
 ## 能力要点
 
-- 以 OpenAI、Anthropic、Ollama 兼容 API 服务本地模型
-- 多模态支持：文本生成、语音识别/TTS、图像、音频、3D 生成
-- 支持 GGUF/FLM/ONNX 格式，可从 Hugging Face 或 ModelScope 拉取模型
-- 模型别名管理与主备故障切换；可路由到云端 OpenAI 兼容提供商
+- Server 暴露 OpenAI/Anthropic/Ollama 标准 API，兼容 OpenAI 客户端库（http://localhost:13305/v1）
+- 支持 LLM、whisper 语音转写、stable diffusion 图像生成、TTS、3D 生成等多模态任务
+- 后端覆盖 CPU、CUDA/Vulkan/ROCm/Metal/SYCL GPU 及 XDNA2 NPU，含实验性云端卸载路由
+- CLI 提供模型别名管理与主备切换（lemonade alias）
 
 ## 适用场景
 
-- 在自有 PC 的 NPU/GPU 上运行本地模型进行对话、编码、生图
-- 把本地 AI 服务接入 Open WebUI、Dify 等现有应用
-- 将 Embeddable Lemonade 打包进自己的应用提供本地 AI 能力
-- 本地与云端模型混合路由（Cloud Offload）
+- 在本地 NPU/GPU 上运行聊天、编码、语音与图像生成模型
+- 把便携本地 AI 能力打包进自己的应用
+- 用 OpenAI 兼容客户端将本地模型接入现有工具链
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L24: Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. U
 > L28: * **Lemonade Server** installs a service you can connect to hundreds of great apps using standard OpenAI, Anthropic
-> L120: Lemonade supports multiple inference engines for LLM, speech, TTS, and image generation, and each has its own back
+> L106: For hybrid setups, Lemonade can also route to any OpenAI-compatible cloud provider (Fireworks, OpenAI, OpenRouter,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lemonade-sdk/lemonade 星数(近 25 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 6237 --> 6502
-    line [6259, 6264, 6267, 6269, 6277, 6287, 6293, 6294, 6299, 6308, 6317, 6326, 6338, 6349, 6361, 6376, 6396, 6406, 6420, 6436, 6444, 6452, 6454, 6473, 6480]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 6242 --> 6515
+    line [6264, 6267, 6269, 6277, 6287, 6293, 6294, 6299, 6308, 6317, 6326, 6338, 6349, 6361, 6376, 6396, 6406, 6420, 6436, 6444, 6452, 6454, 6473, 6480, 6493]
 ```
 
-2026-11-21 6,259 → 2026-12-20 6,480（+221）
+2026-11-22 6,264 → 2026-12-21 6,493（+229）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `d252093f29a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7f1c94b6bcad` · [字段定义](../../DATASET.md)*

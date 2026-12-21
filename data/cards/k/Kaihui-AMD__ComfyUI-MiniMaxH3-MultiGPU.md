@@ -1,6 +1,6 @@
 # Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU
 
-⭐ 17 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-09-08 · [GitHub](https://github.com/Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU) · 组织维护 · 中文 README
 
 **在 ComfyUI 中用两块 AMD GPU 序列并行推理 MiniMax H3**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kaihui-AMD/ComfyUI-MiniMaxH3-MultiGPU 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-21"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 17, 17]
+    line [17, 18, 17, 18]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 18（+1）
 
 
 ---

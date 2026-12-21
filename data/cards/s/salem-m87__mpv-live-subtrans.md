@@ -40,6 +40,18 @@ mpv 播放器的独立插件：观看时通过 Ctrl+t 实时流式翻译内嵌�
 > L23: **`mpv-live-subtrans`** هو إضافة مستقلة ومتكاملة لمشغّل `mpv` تترجم مسارات الترجمة (المدمجة داخل الفيديو أو الخارجي
 > L129: **`mpv-live-subtrans`** is a self-contained, zero-dependency live streaming subtitle translator for **mpv**. It ex
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "salem-m87/mpv-live-subtrans 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d198c242e1af` · [字段定义](../../DATASET.md)*

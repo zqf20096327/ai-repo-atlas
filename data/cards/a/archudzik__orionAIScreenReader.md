@@ -45,13 +45,13 @@ Orion 是一款运行于 Android 的屏幕阅读器应用，以无障碍服务�
 
 ```mermaid
 xychart-beta
-    title "archudzik/orionAIScreenReader 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-05", "2026-12-20"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    title "archudzik/orionAIScreenReader 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 22]
 ```
 
-2026-11-21 20 → 2026-12-20 22（+2）
+2026-11-22 21 → 2026-12-21 22（+1）
 
 
 ---

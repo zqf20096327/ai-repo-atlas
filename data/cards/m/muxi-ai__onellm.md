@@ -47,12 +47,12 @@ provider-agnostic 的 Python 库，按 OpenAI 客户端 API 模式设计，改 i
 ```mermaid
 xychart-beta
     title "muxi-ai/onellm 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-21 52 → 2026-12-20 52（+0）
+2026-11-22 52 → 2026-12-21 52（+0）
 
 
 ---

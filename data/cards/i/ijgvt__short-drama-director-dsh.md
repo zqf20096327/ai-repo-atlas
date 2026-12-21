@@ -1,6 +1,6 @@
 # ijgvt/short-drama-director-dsh
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-05 · [GitHub](https://github.com/ijgvt/short-drama-director-dsh) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向短剧创作者的 DSH 插件：剧本到分镜、提示词与 ComfyUI 生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

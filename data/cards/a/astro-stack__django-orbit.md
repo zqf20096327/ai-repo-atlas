@@ -1,6 +1,6 @@
 # astro-stack/django-orbit
 
-⭐ 181 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/astro-stack/django-orbit) · [官网](https://labs.wearehik.com/django-orbit) · 组织维护
+⭐ 180 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/astro-stack/django-orbit) · [官网](https://labs.wearehik.com/django-orbit) · 组织维护
 
 **给 Django 开发者与编码 agent 提供运行时取证与调试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "astro-stack/django-orbit 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 180 --> 182
-    line [181, 181]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 179 --> 182
+    line [181, 180]
 ```
 
-2026-11-21 181 → 2026-12-20 181（+0）
+2026-11-22 181 → 2026-12-21 180（-1）
 
 
 ---

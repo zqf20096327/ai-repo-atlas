@@ -1,6 +1,6 @@
 # TideSurf/core
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/TideSurf/core) · [官网](https://tidesurf.org) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/TideSurf/core) · [官网](https://tidesurf.org) · 组织维护
 
 **把 Chromium 网页压缩成 50-200 token 结构文本供 LLM agent 调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TideSurf/core 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 22 --> 29
-    line [23, 26, 27, 28, 28]
+    title "TideSurf/core 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-21 23 → 2026-12-20 28（+5）
+2026-11-22 26 → 2026-12-21 29（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-android
 
-⭐ 163 · Java · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
+⭐ 164 · Java · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
 **Android 离线语音与文字聊天应用：在手机 GPU 上本地运行大模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/tensorfold-android 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 178
-    line [13, 80, 115, 127, 143, 154, 157, 160, 162, 163]
+    title "ThinkOffApp/tensorfold-android 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 179
+    line [13, 80, 115, 127, 143, 154, 157, 160, 162, 163, 164]
 ```
 
-2026-12-10 13 → 2026-12-20 163（+150）
+2026-12-10 13 → 2026-12-21 164（+151）
 
 
 ---

@@ -1,6 +1,6 @@
 # alphabench/pier
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/alphabench/pier) · [官网](https://www.piercode.com) · 组织维护
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/alphabench/pier) · [官网](https://www.piercode.com) · 组织维护
 
 **终端里的编码代理 CLI：用自然语言规划、改码、跑命令**
 
@@ -46,12 +46,12 @@ TypeScript 编写、运行于 Bun 的终端编码代理，发布为单一自包�
 ```mermaid
 xychart-beta
     title "alphabench/pier 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-21 17 → 2026-12-20 18（+1）
+2026-11-22 17 → 2026-12-21 19（+2）
 
 
 ---

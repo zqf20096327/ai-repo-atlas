@@ -40,6 +40,18 @@ Pluralis Research 发起的竞速赛仓库，改编自 modded-nanogpt：在单�
 > L19: Protocol NanoGPT is a speedrun competition for pipeline parallel LLM training over WAN links adapted from Keller Jo
 > L21: This competition isolates a single aspect of Protocol Learning: speeding up pipeline parallel training over WAN lin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PluralisResearch/ProtocolNanoGPT 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-20 14 → 2026-12-21 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d677036652f7` · [字段定义](../../DATASET.md)*

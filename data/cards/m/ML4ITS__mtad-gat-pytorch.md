@@ -1,6 +1,6 @@
 # ML4ITS/mtad-gat-pytorch
 
-⭐ 401 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ML4ITS/mtad-gat-pytorch) · 组织维护
+⭐ 402 · Python · MIT · 推送 2026-09-18 · [GitHub](https://github.com/ML4ITS/mtad-gat-pytorch) · 组织维护
 
 **图注意力网络做多变量时间序列异常检测的 PyTorch 实现**
 
@@ -45,12 +45,12 @@ MTAD-GAT（Zhao et al. 2020）的 PyTorch 实现，构建完整的多变量时�
 ```mermaid
 xychart-beta
     title "ML4ITS/mtad-gat-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 399 --> 402
-    line [400, 401, 401]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 399 --> 403
+    line [400, 401, 402]
 ```
 
-2026-11-21 400 → 2026-12-20 401（+1）
+2026-11-22 400 → 2026-12-21 402（+2）
 
 
 ---

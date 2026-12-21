@@ -1,6 +1,6 @@
 # zxcloli666/AI-Worker-Proxy
 
-⭐ 113 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/zxcloli666/AI-Worker-Proxy) · 个人维护
+⭐ 114 · TypeScript · MIT · 推送 2026-09-18 · [GitHub](https://github.com/zxcloli666/AI-Worker-Proxy) · 个人维护
 
 **跑在 Cloudflare Workers 上的 OpenAI 兼容免费 AI 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zxcloli666/AI-Worker-Proxy 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 110 --> 114
-    line [111, 112, 113, 113]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 110 --> 115
+    line [111, 112, 113, 114]
 ```
 
-2026-11-21 111 → 2026-12-20 113（+2）
+2026-11-22 111 → 2026-12-21 114（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIPMAndy/soskill
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/AIPMAndy/soskill) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AIPMAndy/soskill) · 个人维护 · 中文 README
 
 **OpenClaw Skill 搜索与推荐工具：按查询匹配开源 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/soskill 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # clarkai966/telegram-cn-search-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clarkai966/telegram-cn-search-mcp) · [官网](https://souluo.org) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/clarkai966/telegram-cn-search-mcp) · [官网](https://souluo.org) · 个人维护 · 中文 README
 
 **中文 Telegram 检索 MCP Server：让 AI 助手搜群/频道/网盘帖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clarkai966/telegram-cn-search-mcp 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # getrespec/getrespec
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/getrespec/getrespec) · [官网](https://www.getrespec.dev/) · 组织维护
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/getrespec/getrespec) · [官网](https://www.getrespec.dev/) · 组织维护
 
 **让编程 agent 变身职业导师的转型课程文件夹**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getrespec/getrespec 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-28 3 → 2026-12-20 4（+1）
+2026-11-28 3 → 2026-12-21 5（+2）
 
 
 ---

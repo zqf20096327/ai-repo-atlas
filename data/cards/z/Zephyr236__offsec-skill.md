@@ -1,6 +1,6 @@
 # Zephyr236/offsec-skill
 
-⭐ 4 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Zephyr236/offsec-skill) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-11 · [GitHub](https://github.com/Zephyr236/offsec-skill) · 个人维护 · 中文 README
 
 **让接入 DeepSeek 的 Claude Code 顺畅处理授权安全开发任务的 skill 协议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zephyr236/offsec-skill 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-20 4（+0）
+2026-12-10 4 → 2026-12-21 5（+1）
 
 
 ---

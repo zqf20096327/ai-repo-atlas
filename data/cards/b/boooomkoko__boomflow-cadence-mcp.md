@@ -1,6 +1,6 @@
 # boooomkoko/boomflow-cadence-mcp
 
-⭐ 13 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/boooomkoko/boomflow-cadence-mcp) · 个人维护 · 中文 README
+⭐ 15 · Go · MIT · 推送 2026-12-18 · [GitHub](https://github.com/boooomkoko/boomflow-cadence-mcp) · 个人维护 · 中文 README
 
 **让 AI agent 检查和自动化 Cadence 原理图与 PCB 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "boooomkoko/boomflow-cadence-mcp 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 9, 10, 11, 13, 13]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 4 --> 16
+    line [5, 6, 9, 10, 11, 13, 15]
 ```
 
-2026-12-12 5 → 2026-12-20 13（+8）
+2026-12-12 5 → 2026-12-21 15（+10）
 
 
 ---

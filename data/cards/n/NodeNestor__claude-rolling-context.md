@@ -1,6 +1,6 @@
 # NodeNestor/claude-rolling-context
 
-⭐ 37 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/NodeNestor/claude-rolling-context) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-09-04 · [GitHub](https://github.com/NodeNestor/claude-rolling-context) · 个人维护
 
 **Claude Code 滚动上下文压缩代理，避免长会话撞上下文墙**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NodeNestor/claude-rolling-context 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-06", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 33 --> 38
-    line [34, 35, 36, 37, 37]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-06", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 37, 38]
 ```
 
-2026-11-21 34 → 2026-12-20 37（+3）
+2026-11-22 34 → 2026-12-21 38（+4）
 
 
 ---

@@ -45,12 +45,12 @@ Disentangled RNN（DisRNN）是一种循环神经网络架构，用于发现与�
 ```mermaid
 xychart-beta
     title "google-deepmind/disentangled_rnns 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-21 48 → 2026-12-20 49（+1）
+2026-11-22 48 → 2026-12-21 49（+1）
 
 
 ---

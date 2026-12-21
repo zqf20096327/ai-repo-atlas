@@ -1,6 +1,6 @@
 # DiligentPanda/awesome-courses
 
-⭐ 12 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/DiligentPanda/awesome-courses) · 个人维护
+⭐ 13 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/DiligentPanda/awesome-courses) · 个人维护
 
 **AI、计算机与数学公开课程清单，收录大学开放课程链接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DiligentPanda/awesome-courses 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

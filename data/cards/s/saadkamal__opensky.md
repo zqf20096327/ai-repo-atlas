@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 6,105 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 6,524 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**开源桌面 AI agent：语音/文字控制 macOS、Windows、Linux 桌面**
+**语音/文字控制桌面操作的开源 AI 代理（macOS/Win/Linux）**
 
-免费的 Electron 桌面 agent，用户通过语音或文字指示它打开应用、定位按钮、点击、滚动和跨窗口输入。接入方式包括 ChatGPT 账号登录、粘贴 OpenAI/Google/OpenRouter/DeepSeek 等 API key、连接 Ollama/vLLM 等 OpenAI 兼容自建服务器，或在本地运行模型（一次 1.9 GB 下载）。Mac 和 Windows 默认在本机完成语音转文字；发送、购买、删除等操作前需用户确认；支持 74 种语言文档与多语言界面。以各平台安装包（.dmg/.exe/AppImage）发布，MIT 许可，支持从源码构建。
+基于 Electron 的桌面代理，用户以语音或文字下指令，代理可打开应用、指向按钮、点击、滚动和跨窗口输入。关键机制：本地先行匹配活动窗口控件以减少截图发送，付款/删除等操作前弹出确认，支持按编号选择控件与保存重复工作流。内置语音转文字，可选 ChatGPT 登录、API key、或 Ollama/vLLM 等本地服务器。提供三平台安装包，MIT 许可，应用内 74 种语言文档与自动更新。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 语音或文字控制桌面：打开应用、指向按钮、点击、滚动、输入
-- 四类模型接入：ChatGPT 账号、API key、OpenAI 兼容自建服务器（Ollama/vLLM 等）、本地模型
-- Mac/Windows 语音在本机转文字；操作前确认机制与逐次审批选项
-- 本地控件匹配可跳过截图发送；提供 show numbers 编号选择控件
+- 本地控件匹配，可在不发新截图的情况下指向按钮
+- 发送/购买/删除等操作前展示确认，可选逐步批准
+- 四种 AI 接入方式：ChatGPT 登录、本地模型、API key、自建 OpenAI 兼容服务器
 
 ## 适用场景
 
-- 语音或文字指挥 agent 帮我操作桌面应用和窗口
-- 用本地模型离线控制电脑，数据不出本机
-- 复用已有 ChatGPT 套餐或 API key 驱动桌面自动化
-- 多语言环境下用自己的语言发出桌面指令
+- 语音操作电脑完成购物、填表等桌面任务
+- 不想让屏幕和语音离开本机时用本地模型运行
+- 把日常重复操作保存为工作流一键执行
+- Linux（含 Hyprland/GNOME Wayland）上替代仅限 macOS 的商业桌面代理
 
 ## 场景标签
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "saadkamal/opensky 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 6681
-    line [345, 1321, 4598, 5569, 6105]
+    title "saadkamal/opensky 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 7141
+    line [345, 1321, 4598, 5569, 6105, 6524]
 ```
 
-2026-12-16 345 → 2026-12-20 6,105（+5,760）
+2026-12-16 345 → 2026-12-21 6,524（+6,179）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e154e503573f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `39f212fc1134` · [字段定义](../../DATASET.md)*

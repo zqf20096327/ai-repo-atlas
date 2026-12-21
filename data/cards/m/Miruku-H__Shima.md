@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 13 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 31 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **开源 Windows 灵动岛：AI Agent 额度监控与 AirPods 电量弹窗**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Miruku-H/Shima 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 5 --> 14
-    line [6, 7, 9, 12, 13, 13]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 4 --> 33
+    line [6, 7, 9, 12, 13, 31]
 ```
 
-2026-12-09 6 → 2026-12-20 13（+7）
+2026-12-09 6 → 2026-12-21 31（+25）
 
 
 ---

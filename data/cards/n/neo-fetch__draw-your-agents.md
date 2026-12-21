@@ -1,6 +1,6 @@
 # neo-fetch/draw-your-agents
 
-⭐ 27 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/neo-fetch/draw-your-agents) · [官网](https://neo-fetch.github.io/draw-your-agents/) · 个人维护
+⭐ 28 · TypeScript · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/neo-fetch/draw-your-agents) · [官网](https://neo-fetch.github.io/draw-your-agents/) · 个人维护
 
 **给开发者拖拽设计 agent 工作流并编译为 Python 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neo-fetch/draw-your-agents 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-20"]
-    y-axis "stars" 25 --> 28
-    line [27, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-21"]
+    y-axis "stars" 25 --> 29
+    line [27, 26, 27, 28]
 ```
 
-2026-11-21 27 → 2026-12-20 27（+0）
+2026-11-22 27 → 2026-12-21 28（+1）
 
 
 ---

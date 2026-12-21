@@ -1,6 +1,6 @@
 # raydeStar/framewright
 
-⭐ 13 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/raydeStar/framewright) · [官网](https://github.com/raydeStar/framewright/releases/latest) · 组织维护
+⭐ 13 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/raydeStar/framewright) · [官网](https://github.com/raydeStar/framewright/releases/latest) · 组织维护
 
 **面向导演团队的本地分镜与电影前期制作工作室**
 
@@ -47,12 +47,12 @@ Framewright 是运行于 Windows 工作站的本地优先分镜与前期制作�
 ```mermaid
 xychart-beta
     title "raydeStar/framewright 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-10 11 → 2026-12-20 13（+2）
+2026-12-10 11 → 2026-12-21 13（+2）
 
 
 ---

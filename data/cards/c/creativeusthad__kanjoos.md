@@ -1,6 +1,6 @@
 # creativeusthad/kanjoos
 
-⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/creativeusthad/kanjoos) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/creativeusthad/kanjoos) · 个人维护
 
 **降低 AI agent token 消耗的技能：让用量与积分更耐用**
 
@@ -39,6 +39,18 @@
 
 > L8: **kanjoos** (Hindi/Urdu for *miser*) is an agent skill that makes Claude, Claude Code, Codex, Gemini CLI, Cursor, Co
 > L17: |**Free models do the grunt work**|Bulk summarizing, tagging and extraction go to **local Ollama, OpenRouter free m
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "creativeusthad/kanjoos 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-20 6 → 2026-12-21 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HilbertraumAI/HilbertRaum
 
-⭐ 164 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/HilbertraumAI/HilbertRaum) · [官网](https://hilbertraum.ai/) · 组织维护
+⭐ 164 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/HilbertraumAI/HilbertRaum) · [官网](https://hilbertraum.ai/) · 组织维护
 
 **完全离线运行的本地 AI 工作区：聊天、文档问答、离线维基**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "HilbertraumAI/HilbertRaum 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 150 --> 165
-    line [151, 152, 155, 158, 160, 159, 161, 162, 163, 164, 164]
+    title "HilbertraumAI/HilbertRaum 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 151 --> 165
+    line [152, 155, 158, 160, 159, 161, 162, 163, 164, 164]
 ```
 
-2026-11-21 151 → 2026-12-20 164（+13）
+2026-11-22 152 → 2026-12-21 164（+12）
 
 
 ---

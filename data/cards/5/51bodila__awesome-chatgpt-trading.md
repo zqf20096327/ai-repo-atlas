@@ -1,6 +1,6 @@
 # 51bodila/awesome-chatgpt-trading
 
-⭐ 1,191 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/51bodila/awesome-chatgpt-trading) · 个人维护
+⭐ 1,205 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/51bodila/awesome-chatgpt-trading) · 个人维护
 
 **量化交易学习课程与 AI 交易 agent 工具集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "51bodila/awesome-chatgpt-trading 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 866 --> 1220
-    line [895, 1002, 1095, 1134, 1158, 1178, 1191]
+    title "51bodila/awesome-chatgpt-trading 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 864 --> 1236
+    line [895, 1002, 1095, 1134, 1158, 1178, 1191, 1205]
 ```
 
-2026-12-14 895 → 2026-12-20 1,191（+296）
+2026-12-14 895 → 2026-12-21 1,205（+310）
 
 
 ---

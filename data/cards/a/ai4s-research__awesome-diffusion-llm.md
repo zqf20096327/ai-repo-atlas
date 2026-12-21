@@ -1,6 +1,6 @@
 # ai4s-research/awesome-diffusion-llm
 
-⭐ 15 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai4s-research/awesome-diffusion-llm) · 组织维护
+⭐ 16 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ai4s-research/awesome-diffusion-llm) · 组织维护
 
 **扩散语言模型（dLLM）论文、模型与代码的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai4s-research/awesome-diffusion-llm 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-21 12 → 2026-12-20 15（+3）
+2026-11-22 12 → 2026-12-21 16（+4）
 
 
 ---

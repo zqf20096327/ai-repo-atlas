@@ -1,6 +1,6 @@
 # Blueforcer/ComfyUI-DLSS5-Enhancer
 
-⭐ 345 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/Blueforcer/ComfyUI-DLSS5-Enhancer) · 个人维护
+⭐ 346 · Python · NOASSERTION · 推送 2026-09-02 · [GitHub](https://github.com/Blueforcer/ComfyUI-DLSS5-Enhancer) · 个人维护
 
 **ComfyUI 节点包：用 NVIDIA DLSS 5 神经渲染处理图像批次与视频**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blueforcer/ComfyUI-DLSS5-Enhancer 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 332 --> 346
-    line [333, 335, 337, 338, 339, 340, 341, 342, 343, 344, 345, 345]
+    title "Blueforcer/ComfyUI-DLSS5-Enhancer 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 334 --> 347
+    line [335, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346]
 ```
 
-2026-11-21 333 → 2026-12-20 345（+12）
+2026-11-22 335 → 2026-12-21 346（+11）
 
 
 ---

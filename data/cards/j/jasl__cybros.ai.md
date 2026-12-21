@@ -1,6 +1,6 @@
 # jasl/cybros.ai
 
-⭐ 20 · Ruby · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/jasl/cybros.ai) · [官网](https://cybros.pages.dev/) · 个人维护
+⭐ 20 · Ruby · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/jasl/cybros.ai) · [官网](https://cybros.pages.dev/) · 个人维护
 
 **面向专业用户与小团队的自托管 agent 内核平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jasl/cybros.ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

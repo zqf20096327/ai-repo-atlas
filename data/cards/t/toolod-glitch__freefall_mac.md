@@ -41,6 +41,18 @@
 > L143:  How Freefall works: the screen stream and voice feed a planner model that writes one command per line, a fast dec
 > L158: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM St
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "toolod-glitch/freefall_mac 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-20 7 → 2026-12-21 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `adf1b2cb1654` · [字段定义](../../DATASET.md)*

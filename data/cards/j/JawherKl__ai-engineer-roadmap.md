@@ -1,6 +1,6 @@
 # JawherKl/ai-engineer-roadmap
 
-⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/JawherKl/ai-engineer-roadmap) · 个人维护
+⭐ 15 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/JawherKl/ai-engineer-roadmap) · 个人维护
 
 **6个月从零到 AI 工程师的学习路线图与项目仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/ai-engineer-roadmap 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 7 --> 13
-    line [8, 12, 12]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 7 --> 16
+    line [8, 12, 15]
 ```
 
-2026-12-17 8 → 2026-12-20 12（+4）
+2026-12-17 8 → 2026-12-21 15（+7）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5: EdgeMind is a **single-user, self-hosted, serverless** AI agent workspace that feels like Claude or ChatGPT: chat, p
 > L37: - Agent loop: parallel tool calls, a step cap, every step persisted to the database (survives disconnects; a pendin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "scupro/edgemind 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-20 11 → 2026-12-21 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c5d9148c902` · [字段定义](../../DATASET.md)*

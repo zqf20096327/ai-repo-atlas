@@ -44,12 +44,12 @@ Sanscript India 主办的 Autumn of Open Source 2020 活动旗下仓库，收集
 ```mermaid
 xychart-beta
     title "sanscript-tech/hacking-tools-scripts 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-18", "2026-12-21"]
     y-axis "stars" 71 --> 74
     line [72, 73, 72, 72]
 ```
 
-2026-11-21 72 → 2026-12-20 72（+0）
+2026-11-22 72 → 2026-12-21 72（+0）
 
 
 ---

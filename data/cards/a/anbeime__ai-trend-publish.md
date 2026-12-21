@@ -1,6 +1,6 @@
 # anbeime/ai-trend-publish
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/anbeime/ai-trend-publish) · [官网](https://ai-trend-publish.vercel.app) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anbeime/ai-trend-publish) · [官网](https://ai-trend-publish.vercel.app) · 个人维护 · 中文 README
 
 **内容创作者的 AI 热点采集与多平台自动发布全栈平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anbeime/ai-trend-publish 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 26]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 26（+0）
 
 
 ---

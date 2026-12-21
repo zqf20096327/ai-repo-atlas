@@ -1,6 +1,6 @@
 # vercel-labs/knowledge-agent-template
 
-⭐ 1,094 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/vercel-labs/knowledge-agent-template) · [官网](https://chatsdk-knowledge-agent.vercel.app) · 组织维护
+⭐ 1,093 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/vercel-labs/knowledge-agent-template) · [官网](https://chatsdk-knowledge-agent.vercel.app) · 组织维护
 
 **文件系统检索式知识库 AI agent 模板，可部署为聊天/机器人应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vercel-labs/knowledge-agent-template 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-14", "2026-12-20"]
+    title "vercel-labs/knowledge-agent-template 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 1088 --> 1095
-    line [1090, 1089, 1091, 1092, 1093, 1094]
+    line [1090, 1089, 1091, 1092, 1093, 1094, 1093]
 ```
 
-2026-11-21 1,090 → 2026-12-20 1,094（+4）
+2026-11-22 1,090 → 2026-12-21 1,093（+3）
 
 
 ---

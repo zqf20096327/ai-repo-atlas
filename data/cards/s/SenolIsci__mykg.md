@@ -1,6 +1,6 @@
 # SenolIsci/mykg
 
-⭐ 89 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/SenolIsci/mykg) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/SenolIsci/mykg) · 个人维护
 
 **把混合文档目录转换成基于归纳本体的置信度知识图谱引擎**
 
@@ -46,12 +46,12 @@ Python 库 + CLI 工具，用两遍 LLM 流水线处理文档目录：第一遍�
 ```mermaid
 xychart-beta
     title "SenolIsci/mykg 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-02", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 85 --> 90
-    line [86, 87, 88, 89, 89]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 85 --> 91
+    line [86, 87, 88, 89, 90]
 ```
 
-2026-11-21 86 → 2026-12-20 89（+3）
+2026-11-22 86 → 2026-12-21 90（+4）
 
 
 ---

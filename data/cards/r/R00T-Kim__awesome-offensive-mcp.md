@@ -1,6 +1,6 @@
 # R00T-Kim/awesome-offensive-mcp
 
-⭐ 30 · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/R00T-Kim/awesome-offensive-mcp) · 个人维护
+⭐ 31 · NOASSERTION · 推送 2026-05-27 · [GitHub](https://github.com/R00T-Kim/awesome-offensive-mcp) · 个人维护
 
 **红队/渗透测试用 MCP 服务器策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "R00T-Kim/awesome-offensive-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-21 29 → 2026-12-20 30（+1）
+2026-11-22 29 → 2026-12-21 31（+2）
 
 
 ---

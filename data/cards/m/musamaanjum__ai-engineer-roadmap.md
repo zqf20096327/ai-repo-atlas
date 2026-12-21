@@ -1,6 +1,6 @@
 # musamaanjum/ai-engineer-roadmap
 
-⭐ 19 · 推送 2026-03-02 · [GitHub](https://github.com/musamaanjum/ai-engineer-roadmap) · 个人维护
+⭐ 20 · 推送 2026-03-02 · [GitHub](https://github.com/musamaanjum/ai-engineer-roadmap) · 个人维护
 
 **软件工程师转 AI/LLM 工程师的学习路线图与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "musamaanjum/ai-engineer-roadmap 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-21 18 → 2026-12-20 19（+1）
+2026-11-22 18 → 2026-12-21 20（+2）
 
 
 ---

@@ -46,12 +46,12 @@ Pinecone 官方提供的 Java 客户端，让 JVM 应用与 Pinecone 服务交�
 ```mermaid
 xychart-beta
     title "pinecone-io/pinecone-java-client 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-21 51 → 2026-12-20 51（+0）
+2026-11-22 51 → 2026-12-21 51（+0）
 
 
 ---

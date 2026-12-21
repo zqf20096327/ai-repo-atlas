@@ -1,6 +1,6 @@
 # docsector/docsector-reader
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 组织维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 组织维护
 
 **文档渲染引擎：将 Markdown 构建为可导航的文档站并提供 AI 友好特性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "docsector/docsector-reader 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-21 21 → 2026-12-20 21（+0）
+2026-11-22 21 → 2026-12-21 21（+0）
 
 
 ---

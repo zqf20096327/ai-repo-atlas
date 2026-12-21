@@ -1,16 +1,16 @@
 # egeominotti/bunqueue
 
-⭐ 604 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
+⭐ 604 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/egeominotti/bunqueue) · [官网](https://bunqueue.dev) · 个人维护
 
-**面向后台任务与 AI 应用的任务队列和工作流引擎**
+**面向后台任务与 AI/GPU 工作负载的任务队列与工作流引擎**
 
-MIT 许可的作业队列与工作流引擎，用于后台任务、AI 应用与 GPU worker。默认存储为 SQLite WAL，扩展时可切换 PostgreSQL 17-19 多代理（SKIP LOCKED 认领、围栏租约、自动故障转移）。提供重试、cron、DLQ、S3 备份、Saga 工作流、LLM TPM 速率限制、SSE 流式传输、标签路由与 79 个 MCP 工具，并提供 BullMQ 兼容 API。通过 Bun 内嵌、Docker、单二进制或 bunx 运行，官方 SDK 覆盖 Node/Deno/Bun/Cloudflare Workers/Python/Go/Rust。
+基于 Bun 的 MIT 许可任务队列与工作流引擎，默认使用 SQLite WAL 存储，可切换 PostgreSQL 17-19 实现多 broker 高可用（SKIP LOCKED 认领、fenced lease、自动故障转移）。提供重试、优先级、cron、FIFO 分组、DLQ、S3 备份、持久化 saga 工作流、BullMQ 兼容 API，以及 LLM TPM 加权限流、GPU 能力标签路由和 SSE 流式输出。内嵌 79 个 MCP 工具，可注册到 Claude 等 MCP 客户端。提供 Docker、单二进制与 Bun 运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ MIT 许可的作业队列与工作流引擎，用于后台任务、AI 应用与 
 
 ## 能力要点
 
-- SQLite WAL 默认存储，PostgreSQL 17-19 多代理高可用
-- 加权 TPM 速率限制与按 H100/A100、区域、热模型标签路由 GPU worker
-- job.stream() 将 LLM token 流式推送至 SDK 或浏览器，含 Last-Event-ID 回放
-- 79 个 MCP 工具与 BullMQ 兼容 API
+- SQLite WAL 默认存储，PostgreSQL 17-19 多 broker 高可用
+- LLM TPM 加权限流与 H100/A100 等能力标签路由
+- 79 个 MCP 工具，支持 stdio 与 Streamable HTTP
+- BullMQ 兼容 API 与迁移指南，官方 Node/Deno/Python/Go/Rust SDK
 
 ## 适用场景
 
-- 为 AI 应用调度 LLM 调用并按 TPM 预算限流
-- 在共享队列上路由 GPU worker 处理推理任务
-- 替代 Redis 依赖，用 SQLite 持久化后台作业
-- 通过 cron 与重试策略运行定时与易错任务
+- 为 AI 应用排队 LLM 调用并按租户执行 TPM 限流
+- 将 GPU 推理 worker 按机型/区域/热模型路由到同一队列
+- 跑定时任务、重试后台作业并将失败作业归入 DLQ
+- 用 LLM agent 通过 MCP 工具查询和操作队列
 
 ## 场景标签
 
@@ -39,21 +39,20 @@ MIT 许可的作业队列与工作流引擎，用于后台任务、AI 应用与 
 ## 证据(README 行号)
 
 > L11:  MIT job queue and workflow engine for background jobs, AI apps, and GPU workers.
-> L12:  Queues, retries, cron, LLM TPM rate limits, live SSE streaming, tag routing, workflows, and 79 MCP tools on SQLite
-> L116: - **Complete Queue & Saga Stack:** retries with jittered backoff, priorities, cron, FIFO groups & batches (`QueueP
+> L114: - **Stateless GPU & Capability Routing (`tags`, `minWaitMs`, `minWaiting`):** route H100/A100, region, or warm-mod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "egeominotti/bunqueue 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20"]
+    title "egeominotti/bunqueue 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 594 --> 605
-    line [595, 597, 599, 602, 603, 602, 603, 604]
+    line [595, 597, 599, 602, 603, 602, 603, 604, 604]
 ```
 
-2026-11-21 595 → 2026-12-20 604（+9）
+2026-11-22 595 → 2026-12-21 604（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2ac3827c5c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `15bec3f787af` · [字段定义](../../DATASET.md)*

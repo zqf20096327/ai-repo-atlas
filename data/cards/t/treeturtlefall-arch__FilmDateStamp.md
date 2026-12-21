@@ -1,6 +1,6 @@
 # treeturtlefall-arch/FilmDateStamp
 
-⭐ 3 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/treeturtlefall-arch/FilmDateStamp) · [官网](https://github.com/treeturtlefall-arch/FilmDateStamp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **ComfyUI 节点：模拟胶片石英日期印的物理光学烙印效果**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

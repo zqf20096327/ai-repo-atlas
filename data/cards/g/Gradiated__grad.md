@@ -1,6 +1,6 @@
 # Gradiated/grad
 
-⭐ 1,509 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,531 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
 **开发者的开源后训练栈：训练、评估、部署任务专用小模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gradiated/grad 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 1659
-    line [8, 9, 829, 1128, 1394, 1480, 1509]
+    title "Gradiated/grad 星数(近 8 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 1683
+    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531]
 ```
 
-2026-12-10 8 → 2026-12-20 1,509（+1,501）
+2026-12-10 8 → 2026-12-21 1,531（+1,523）
 
 
 ---

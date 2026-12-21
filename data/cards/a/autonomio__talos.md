@@ -1,6 +1,6 @@
 # autonomio/talos
 
-⭐ 1,634 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/autonomio/talos) · [官网](https://autonom.io) · 组织维护
+⭐ 1,635 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/autonomio/talos) · [官网](https://autonom.io) · 组织维护
 
 **为 Keras/TF/PyTorch 模型提供超参数实验管理的研究者工具**
 
@@ -47,12 +47,12 @@ Talos 将用户已有的 Keras、TensorFlow/tf.keras 或 PyTorch 模型包装成
 ```mermaid
 xychart-beta
     title "autonomio/talos 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 1632 --> 1635
-    line [1633, 1634, 1634]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 1632 --> 1636
+    line [1633, 1634, 1635]
 ```
 
-2026-11-21 1,633 → 2026-12-20 1,634（+1）
+2026-11-22 1,633 → 2026-12-21 1,635（+2）
 
 
 ---

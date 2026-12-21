@@ -1,6 +1,6 @@
 # Amer-CN/super-official-writer
 
-⭐ 20 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Amer-CN/super-official-writer) · 个人维护 · 中文 README
+⭐ 21 · Python · 推送 2026-11-05 · [GitHub](https://github.com/Amer-CN/super-official-writer) · 个人维护 · 中文 README
 
 **装进 Agent 的中文公文写作技能：知识库+国标 Word 排版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Amer-CN/super-official-writer 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-05", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 17 --> 21
-    line [19, 18, 19, 20, 20]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 17 --> 22
+    line [19, 18, 19, 20, 21]
 ```
 
-2026-11-21 19 → 2026-12-20 20（+1）
+2026-11-22 19 → 2026-12-21 21（+2）
 
 
 ---

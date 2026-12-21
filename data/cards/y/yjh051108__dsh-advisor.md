@@ -1,6 +1,6 @@
 # yjh051108/dsh-advisor
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yjh051108/dsh-advisor) · [官网](https://github.com/yjh051108/dsh-advisor#readme) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yjh051108/dsh-advisor) · [官网](https://github.com/yjh051108/dsh-advisor#readme) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加第二模型审校的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yjh051108/dsh-advisor 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 13
-    line [3, 8, 12, 12]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 14
+    line [3, 8, 12, 13]
 ```
 
-2026-12-17 3 → 2026-12-20 12（+9）
+2026-12-17 3 → 2026-12-21 13（+10）
 
 
 ---

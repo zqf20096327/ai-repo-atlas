@@ -1,6 +1,6 @@
 # Explorer-Dong/open-csai-wiki
 
-⭐ 122 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Explorer-Dong/open-csai-wiki) · [官网](https://wiki.dwj601.cn) · 个人维护 · 中文 README
+⭐ 122 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Explorer-Dong/open-csai-wiki) · [官网](https://wiki.dwj601.cn) · 个人维护 · 中文 README
 
 **个人维护的开放 CS/AI 知识库与技术博客**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Explorer-Dong/open-csai-wiki 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-21"]
     y-axis "stars" 117 --> 123
     line [118, 119, 120, 121, 122, 122]
 ```
 
-2026-11-21 118 → 2026-12-20 122（+4）
+2026-11-22 118 → 2026-12-21 122（+4）
 
 
 ---

@@ -45,13 +45,13 @@ X—LLM 是一个 Python 库，用于 LLM 微调训练，将 QLoRA、DeepSpeed�
 
 ```mermaid
 xychart-beta
-    title "bobazooba/xllm 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "bobazooba/xllm 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 408 --> 411
-    line [409, 410]
+    line [409, 410, 410]
 ```
 
-2026-11-21 409 → 2026-12-20 410（+1）
+2026-11-22 409 → 2026-12-21 410（+1）
 
 
 ---

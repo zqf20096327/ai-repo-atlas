@@ -1,6 +1,6 @@
 # votal-ai-hq/ai-red-teaming
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/votal-ai-hq/ai-red-teaming) · [官网](https://votal.ai) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/votal-ai-hq/ai-red-teaming) · [官网](https://votal.ai) · 组织维护
 
 **面向 Agent 应用的白盒 AI 红队测试框架：读源码生成定向攻击**
 
@@ -47,12 +47,12 @@ Node.js 编写的 LLM/Agent 应用安全测试框架：先对目标应用源码�
 ```mermaid
 xychart-beta
     title "votal-ai-hq/ai-red-teaming 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
     y-axis "stars" 40 --> 46
-    line [41, 42, 43, 44, 45, 44, 44]
+    line [41, 42, 43, 44, 45, 44, 45]
 ```
 
-2026-11-21 41 → 2026-12-20 44（+3）
+2026-11-22 41 → 2026-12-21 45（+4）
 
 
 ---

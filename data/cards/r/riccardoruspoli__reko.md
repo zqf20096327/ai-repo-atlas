@@ -1,6 +1,6 @@
 # riccardoruspoli/reko
 
-⭐ 65 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/riccardoruspoli/reko) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/riccardoruspoli/reko) · 个人维护
 
 **把 YouTube 视频转成 Markdown 摘要的本地优先 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "riccardoruspoli/reko 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-21 65 → 2026-12-20 65（+0）
+2026-11-22 65 → 2026-12-21 66（+1）
 
 
 ---

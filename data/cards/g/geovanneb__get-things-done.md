@@ -1,6 +1,6 @@
 # geovanneb/get-things-done
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
 
 **本地 Markdown 工作记忆：为 AI 编码代理提供项目上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geovanneb/get-things-done 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 21 --> 35
-    line [22, 23, 27, 28, 29, 30, 31, 32, 33, 34]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 22 --> 36
+    line [23, 27, 28, 29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-21 22 → 2026-12-20 34（+12）
+2026-11-22 23 → 2026-12-21 35（+12）
 
 
 ---

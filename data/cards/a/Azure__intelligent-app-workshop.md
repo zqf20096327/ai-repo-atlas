@@ -45,12 +45,12 @@ Azure 官方沉浸式工坊，指导开发者基于微软 Copilot 技术栈（Az
 ```mermaid
 xychart-beta
     title "Azure/intelligent-app-workshop 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 209 --> 211
     line [210, 210]
 ```
 
-2026-11-21 210 → 2026-12-20 210（+0）
+2026-11-22 210 → 2026-12-21 210（+0）
 
 
 ---

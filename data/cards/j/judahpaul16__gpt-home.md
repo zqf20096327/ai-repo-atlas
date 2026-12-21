@@ -1,10 +1,10 @@
 # judahpaul16/gpt-home
 
-⭐ 654 · Python · GPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
+⭐ 654 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
 
-**树莓派自制 AI 语音家庭助手，替代商业智能音箱**
+**在树莓派上自建语音智能家居助手，替代商业产品**
 
-面向 DIY 用户在 Raspberry Pi 上自建的家庭语音助手：通过 LiteLLM 接入 100+ LLM 提供商，用 LangGraph 构建 agent，提供天气、闹钟、提醒、日历、待办、翻译、音乐、灯光等用例，并集成 Spotify、Philips Hue、CalDAV、OpenWeatherMap 等服务。采用 Docker Compose 六服务架构（含 PostgreSQL+pgvector 持久记忆、NGINX、FastAPI 后端、React 前端），setup.sh 一键安装，最低支持 Pi Zero 2 W（512MB RAM）。限制：本地运行需自备 LLM API key。
+部署在 Raspberry Pi 上的自托管家庭助手：通过 LiteLLM 接入 100+ LLM 提供商，使用 LangGraph 编排、LangMem 实现持久记忆，提供语音交互、天气、闹钟、提醒、日历（CalDAV）、待办、翻译、音乐播放、灯光控制（Philips Hue、Spotify）等功能，并支持显示屏与 USB/3.5mm 音频设备。通过 setup.sh 脚本或 docker compose 部署，含六个服务（PostgreSQL+pgvector、后端、前端、nginx 等）。GPL v3.0 许可，需自备 API key。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- LiteLLM 支持 100+ LLM 提供商，API key 可在 Web 界面设置
-- 六服务 Docker Compose 架构，pgvector 持久记忆存储
-- setup.sh 自动安装系统依赖并构建/拉取容器，可 --no-build 跳过构建
-- 兼容多种开发板与系统（Pi 3B/4B/Zero 2W、Orange Pi、Ubuntu/Debian/Alma）
+- 基于 LiteLLM 接入 100+ LLM 提供商（OpenAI、Anthropic、Google、Cohere 等）
+- 支持语音交互、闹钟、提醒、日历、天气、灯光与音乐控制
+- LangMem 持久记忆与 pgvector 存储
+- 提供 Wi-Fi 配置脚本、接线图与硬件零件清单
 
 ## 适用场景
 
-- 用树莓派搭建自己的 AI 语音家庭助手
-- 通过语音查询天气、设闹钟、管理日历和待办
-- 联动 Spotify、Hue 灯光等已有家居服务
+- 在树莓派上搭建可语音对话的家庭助手
+- 用自然语言控制 Hue 灯光和 Spotify 音乐
+- 自托管替代商业智能音箱的闹钟/提醒/日历功能
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: ChatGPT at home! Basically a better Google Nest Hub or Amazon Alexa home assistant. Built on the Raspberry P iusing 
 > L58: 2. ***Required:*** Set your API key. Copy the example config and add your key. GPT Home uses **LiteLLM** which supp
-> L201: docker compose exec backend bash   # Voice assistant container
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "judahpaul16/gpt-home 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 653 --> 655
     line [654, 654]
 ```
 
-2026-11-21 654 → 2026-12-20 654（+0）
+2026-11-22 654 → 2026-12-21 654（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `6d5a2c12b49b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dbe53dcae0db` · [字段定义](../../DATASET.md)*

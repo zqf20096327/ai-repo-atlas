@@ -1,6 +1,6 @@
 # franzmoca/gemma4-gufo-extension
 
-⭐ 14 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/franzmoca/gemma4-gufo-extension) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/franzmoca/gemma4-gufo-extension) · 个人维护
 
 **为 Gufo 推理框架提供 Gemma 4 模型支持的源码扩展**
 
@@ -44,13 +44,13 @@ Gufo 推理运行时的源码扩展，接入 Google Gemma 4 系列（31B、31B Q
 
 ```mermaid
 xychart-beta
-    title "franzmoca/gemma4-gufo-extension 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 7 --> 15
-    line [8, 9, 10, 11, 12, 13, 14, 14]
+    title "franzmoca/gemma4-gufo-extension 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 8 --> 15
+    line [9, 10, 11, 12, 13, 14, 13]
 ```
 
-2026-11-21 8 → 2026-12-20 14（+6）
+2026-11-22 9 → 2026-12-21 13（+4）
 
 
 ---

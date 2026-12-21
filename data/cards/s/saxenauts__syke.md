@@ -1,6 +1,6 @@
 # saxenauts/syke
 
-⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
+⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
 
 **给 AI agent 用户的本地记忆代理：跨工具汇合记忆供 agent 调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "saxenauts/syke 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "saxenauts/syke 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 59 --> 62
-    line [60, 61]
+    line [60, 61, 61]
 ```
 
-2026-11-21 60 → 2026-12-20 61（+1）
+2026-11-22 60 → 2026-12-21 61（+1）
 
 
 ---

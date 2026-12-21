@@ -1,6 +1,6 @@
 # chanlyccc/VibeFilming
 
-⭐ 121 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/chanlyccc/VibeFilming) · [官网](https://chanlyccc.github.io/VibeFilming/) · 个人维护 · 中文 README
 
 **面向音乐视频创作者的 AI 导演工具，生成卡点剪辑与歌词字幕**
 
@@ -44,13 +44,13 @@ VibeFilming 2.0 把音乐、素材与剧本放入同一条制作流程：分析�
 
 ```mermaid
 xychart-beta
-    title "chanlyccc/VibeFilming 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "chanlyccc/VibeFilming 星数(近 10 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 41 --> 133
-    line [48, 100, 121, 119, 123, 122, 125, 126, 121]
+    line [48, 100, 121, 119, 123, 122, 125, 126, 121, 125]
 ```
 
-2026-12-09 48 → 2026-12-20 121（+73）
+2026-12-09 48 → 2026-12-21 125（+77）
 
 
 ---

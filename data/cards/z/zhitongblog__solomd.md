@@ -1,10 +1,10 @@
 # zhitongblog/solomd
 
-⭐ 1,971 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
+⭐ 1,975 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
 
-**本地优先 Markdown 笔记编辑器，内置 AI 与 MCP 服务**
+**本地优先的 Markdown 笔记编辑器，含同步与 AI 功能**
 
-基于 Tauri 2 + Vue 3 + Rust 的跨平台 Markdown 编辑器，覆盖 macOS/Windows/Linux/iOS/Android 五端。核心机制：Pure WYSIWYG/Live Preview/Split 三种编辑模式、9 种格式导出（无需 Pandoc）、AutoGit 每次保存快照（内置 libgit2）、AES-256 端到端加密同步，以及离线 Rust 嵌入器驱动的语义 RAG 搜索。AI 部分：OPR 自动发现本地 Ollama/LM Studio/vLLM/llama.cpp，支持 20+ BYOK 云端 provider，密钥存于系统钥匙串；捆绑 solomd-mcp 二进制暴露 17 个工具供 Claude Desktop/Cursor 等客户端操作 vault。README 声明项目几乎完全由 Claude Code 编写与维护，MIT 许可。
+基于 Tauri 2 + Rust + Vue 3 的本地优先 Markdown 编辑器，笔记以纯 .md 文件存储。提供 5 种视图模式（含整篇思维导图）、tldraw/Excalidraw 白板、9 种格式导出、跨 5 平台的 E2EE 同步（WebDAV/iCloud/S3/Git 等）。AI 部分包括：自动发现本地 Ollama/LM Studio 等运行时或 20+ BYOK 云服务商、选区内联改写、多模型 Agent 面板、离线 Rust RAG 搜索，以及内置于 MCP 服务器 solomd-mcp 供 Claude Code/Cursor 等客户端连接。MIT 许可，通过各平台包管理器或安装包分发。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 捆绑 solomd-mcp 服务器，17 个工具支持多 vault 联邦
-- OPR 一键自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp
-- 20+ BYOK 云端 provider，密钥存 OS keychain
-- AutoGit 每次保存快照，libgit2 内置无需系统 git
+- 5 种视图模式：纯所见即所得 / 实时编辑 / 分栏 / 阅读 / 整篇思维导图
+- 免费 E2EE 同步覆盖 5 平台，Argon2id + XChaCha20-Poly1305 加密
+- 自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp，或 20+ BYOK 云服务商（密钥存系统钥匙串）
+- 内置 16 工具 MCP 服务器 solomd-mcp，供 Claude Code/Cursor/Codex 等接入
 
 ## 适用场景
 
-- 用 Typora 式写作体验管理本地 Markdown 知识库
-- 让 Claude Code/Cursor 通过 MCP 直接读写我的笔记
-- 在无网络环境下做 vault 内语义搜索与 AI 改写
+- 用本地 .md 文件管理个人知识库与笔记
+- 在多设备间加密同步笔记仓库
+- 通过 AI 客户端直接读写本地笔记库（MCP）
+- 将笔记导出为 PDF/Word/HTML 等格式
 
 ## 场景标签
 
-`知识库管理` `语义搜索` · 领域:知识与检索
+`知识库管理` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L33: Your notes live in a plain folder. **SoloMD gives you Typora’s quiet, centered writing feel, Obsidian’s local-first
-> L49: 2. **Connected local vault across 5 platforms.** Native apps for **macOS, Windows (x64 + ARM64), Linux (x64 + ARM64
-> L50: 3. **Local AI & MCP endpoint.** Inline AI rewrite (`⌘J`), right-side Agent Panel (streamed chat-with-vault, `[[wiki
+> L39:  SoloMD — calm local-first Markdown editor with live WYSIWYG, minimap, file tree, and AI workspace
+> L89:  Local-first AI + bundled 16-tool MCP server. Auto-discover local Ollama / LM Studio / Jan / vLLM / llama.cpp (OPR)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zhitongblog/solomd 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 1655 --> 1999
-    line [1683, 1694, 1704, 1719, 1735, 1752, 1762, 1769, 1780, 1787, 1812, 1821, 1833, 1843, 1852, 1872, 1890, 1907, 1914, 1919, 1931, 1945, 1947, 1963, 1967, 1971]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1666 --> 2003
+    line [1694, 1704, 1719, 1735, 1752, 1762, 1769, 1780, 1787, 1812, 1821, 1833, 1843, 1852, 1872, 1890, 1907, 1914, 1919, 1931, 1945, 1947, 1963, 1967, 1971, 1975]
 ```
 
-2026-11-21 1,683 → 2026-12-20 1,971（+288）
+2026-11-22 1,694 → 2026-12-21 1,975（+281）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `f81d11ff53e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2706dc73e98f` · [字段定义](../../DATASET.md)*

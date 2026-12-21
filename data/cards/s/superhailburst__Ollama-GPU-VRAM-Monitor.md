@@ -1,6 +1,6 @@
 # superhailburst/Ollama-GPU-VRAM-Monitor
 
-⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/superhailburst/Ollama-GPU-VRAM-Monitor) · 个人维护
+⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/superhailburst/Ollama-GPU-VRAM-Monitor) · 个人维护
 
 **为 Ollama 用户提供终端实时 GPU 显存与生成速度监控**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "superhailburst/Ollama-GPU-VRAM-Monitor 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "superhailburst/Ollama-GPU-VRAM-Monitor 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 97 --> 102
-    line [98, 100, 101]
+    line [98, 100, 101, 98]
 ```
 
-2026-12-18 98 → 2026-12-20 101（+3）
+2026-12-18 98 → 2026-12-21 98（+0）
 
 
 ---

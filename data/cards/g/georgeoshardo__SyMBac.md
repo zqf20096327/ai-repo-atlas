@@ -1,6 +1,6 @@
 # georgeoshardo/SyMBac
 
-⭐ 23 · Python · GPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/georgeoshardo/SyMBac) · [官网](https://doi.org/10.1186/s12915-022-01453-6) · 个人维护
+⭐ 23 · Python · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/georgeoshardo/SyMBac) · [官网](https://doi.org/10.1186/s12915-022-01453-6) · 个人维护
 
 **为显微图像分割生成合成细菌训练图像的工具**
 
@@ -45,12 +45,12 @@ SyMBac 通过细菌生长的 segment-chain 物理模型、3D 细胞几何与相�
 ```mermaid
 xychart-beta
     title "georgeoshardo/SyMBac 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 23（+0）
 
 
 ---

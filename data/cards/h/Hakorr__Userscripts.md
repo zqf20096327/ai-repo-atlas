@@ -1,6 +1,6 @@
 # Hakorr/Userscripts
 
-⭐ 48 · JavaScript · 推送 2026-04-14 · [GitHub](https://github.com/Hakorr/Userscripts) · [官网](https://github.com/Hakorr) · 个人维护
+⭐ 49 · JavaScript · 推送 2026-04-14 · [GitHub](https://github.com/Hakorr/Userscripts) · [官网](https://github.com/Hakorr) · 个人维护
 
 **个人浏览器用户脚本合集，含多站点小工具**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "Hakorr/Userscripts 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-21 47 → 2026-12-20 48（+1）
+2026-11-22 47 → 2026-12-21 49（+2）
 
 
 ---

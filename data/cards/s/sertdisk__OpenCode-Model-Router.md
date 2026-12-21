@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sertdisk/OpenCode-Model-Router 星数(近 3 点)"
-    x-axis ["2026-10-19", "2026-11-20", "2026-12-20"]
+    title "sertdisk/OpenCode-Model-Router 星数(近 4 点)"
+    x-axis ["2026-10-20", "2026-11-20", "2026-12-20", "2026-12-21"]
     y-axis "stars" 3 --> 12
-    line [4, 5, 11]
+    line [4, 5, 11, 11]
 ```
 
-2026-10-19 4 → 2026-12-20 11（+7）
+2026-10-20 4 → 2026-12-21 11（+7）
 
 
 ---

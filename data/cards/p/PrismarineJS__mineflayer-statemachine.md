@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "PrismarineJS/mineflayer-statemachine 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-21 139 → 2026-12-20 139（+0）
+2026-11-22 139 → 2026-12-21 139（+0）
 
 
 ---

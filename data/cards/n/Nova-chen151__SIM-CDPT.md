@@ -40,6 +40,18 @@ AAAI 2026 论文的源码实现：通过基于扩散的蒸馏将因果驾驶模�
 > L5: > **Transferring Causal Driving Patterns for Generalizable Traffic Simulation with Diffusion-Based Distillation**
 > L30: conda env create -n CDPT -f environment.yml
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nova-chen151/SIM-CDPT 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-20 12 → 2026-12-21 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `17ef1f4a999c` · [字段定义](../../DATASET.md)*

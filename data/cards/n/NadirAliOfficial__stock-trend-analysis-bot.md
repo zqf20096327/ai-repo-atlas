@@ -1,6 +1,6 @@
 # NadirAliOfficial/stock-trend-analysis-bot
 
-⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/NadirAliOfficial/stock-trend-analysis-bot) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/NadirAliOfficial/stock-trend-analysis-bot) · 个人维护
 
 **面向 IBKR 账户的股票趋势分析与交易机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NadirAliOfficial/stock-trend-analysis-bot 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-21 10 → 2026-12-20 11（+1）
+2026-11-22 10 → 2026-12-21 12（+2）
 
 
 ---

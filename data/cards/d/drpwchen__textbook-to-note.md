@@ -1,6 +1,6 @@
 # drpwchen/textbook-to-note
 
-⭐ 114 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
+⭐ 115 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
 
 **把 PDF 教材转成可 AI 检索知识库并生成带引用笔记的本地流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "drpwchen/textbook-to-note 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 109 --> 115
-    line [111, 110, 111, 112, 113, 114]
+    title "drpwchen/textbook-to-note 星数(近 7 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-28", "2026-11-29", "2026-12-13", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 109 --> 116
+    line [111, 110, 111, 112, 113, 114, 115]
 ```
 
-2026-11-13 111 → 2026-12-20 114（+3）
+2026-11-14 111 → 2026-12-21 115（+4）
 
 
 ---

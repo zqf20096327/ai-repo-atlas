@@ -1,6 +1,6 @@
 # erdogant/clusteval
 
-⭐ 70 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/erdogant/clusteval) · [官网](https://erdogant.github.io/clusteval) · 个人维护
+⭐ 71 · Jupyter Notebook · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/erdogant/clusteval) · [官网](https://erdogant.github.io/clusteval) · 个人维护
 
 **无监督聚类验证的 Python 库：评估簇质量并返回最优簇标签**
 
@@ -43,12 +43,12 @@ Python 库，用于评估检测到的聚类并返回在聚类倾向、簇数量�
 ```mermaid
 xychart-beta
     title "erdogant/clusteval 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-21 70 → 2026-12-20 70（+0）
+2026-11-22 70 → 2026-12-21 71（+1）
 
 
 ---

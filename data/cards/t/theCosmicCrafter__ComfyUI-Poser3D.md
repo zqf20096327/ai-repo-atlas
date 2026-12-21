@@ -1,6 +1,6 @@
 # theCosmicCrafter/ComfyUI-Poser3D
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
 
 **ComfyUI 内嵌多角色 3D 摆姿编辑器，生成相机对齐姿态控制图**
 
@@ -40,6 +40,18 @@
 > L3: **3D Poser** is a multi-character 3D posing editor embedded directly in ComfyUI. It turns exact 3D scene layout into
 > L34: - The native Krea pose-control path uses normal ComfyUI model/memory management and the normal `KSampler` rather th
 > L75: - A current ComfyUI build with V3 node API support (`io.ComfyNode` / `comfy_entrypoint`)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "theCosmicCrafter/ComfyUI-Poser3D 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 11 --> 20
+    line [12, 19]
+```
+
+2026-12-20 12 → 2026-12-21 19（+7）
 
 
 ---

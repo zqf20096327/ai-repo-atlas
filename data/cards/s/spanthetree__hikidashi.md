@@ -1,6 +1,6 @@
 # spanthetree/hikidashi
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/spanthetree/hikidashi) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/spanthetree/hikidashi) · 个人维护
 
 **自托管 Instagram 收藏归档库：本地模型检索所说所见**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spanthetree/hikidashi 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-20 3（+0）
+2026-12-14 3 → 2026-12-21 4（+1）
 
 
 ---

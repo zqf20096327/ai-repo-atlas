@@ -1,6 +1,6 @@
 # DrivingGodJ/workbuddy-qq-agent-gateway
 
-⭐ 27 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/DrivingGodJ/workbuddy-qq-agent-gateway) · 个人维护 · 中文 README
 
 **连接 WorkBuddy 与 QQ 群聊/私聊的桌面网关，代聊与任务处理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DrivingGodJ/workbuddy-qq-agent-gateway 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-21 26 → 2026-12-20 27（+1）
+2026-11-22 26 → 2026-12-21 27（+1）
 
 
 ---

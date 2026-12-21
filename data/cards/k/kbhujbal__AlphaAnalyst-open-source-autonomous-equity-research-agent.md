@@ -1,6 +1,6 @@
 # kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent) · 个人维护
 
 **美股研究助手：输入股票代码生成带引用的研报备忘录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-20"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54, 54]
+    title "kbhujbal/AlphaAnalyst-open-source-autonomous-equity-research-agent 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-21"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 54, 55]
 ```
 
-2026-11-21 51 → 2026-12-20 54（+3）
+2026-11-22 52 → 2026-12-21 55（+3）
 
 
 ---

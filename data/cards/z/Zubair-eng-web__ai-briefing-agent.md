@@ -42,6 +42,18 @@
 > L44: The daily pipeline is orchestrated with **LangGraph**: conditional edges skip all work (and all API calls) when not
 > L48: Python 3.11, FastAPI, LangGraph, Google Gemini (summaries, analysis, embeddings), scikit-learn, SQLAlchemy with Ale
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zubair-eng-web/ai-briefing-agent 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-20 7 → 2026-12-21 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ecd6fc60ab9` · [字段定义](../../DATASET.md)*

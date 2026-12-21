@@ -1,6 +1,6 @@
 # tidymodels/mlfeatures
 
-⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tidymodels/mlfeatures) · [官网](https://tidymodels.github.io/mlfeatures/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/tidymodels/mlfeatures) · [官网](https://tidymodels.github.io/mlfeatures/) · 组织维护
 
 **声明式特征工程 pipeline 库：一次拟合，处处一致转换**
 
@@ -46,13 +46,13 @@ Python 特征工程框架，将预处理流程声明为按序步骤（recipe）�
 
 ```mermaid
 xychart-beta
-    title "tidymodels/mlfeatures 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    title "tidymodels/mlfeatures 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-12-10 11 → 2026-12-20 13（+2）
+2026-12-10 11 → 2026-12-21 14（+3）
 
 
 ---

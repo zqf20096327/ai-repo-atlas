@@ -1,6 +1,6 @@
 # LangGOAP/LangGOAP
 
-⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LangGOAP/LangGOAP) · [官网](https://langgoap.dev) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LangGOAP/LangGOAP) · [官网](https://langgoap.dev) · 组织维护
 
 **为 LangGraph agent 提供确定性目标导向规划层的 Python 库**
 
@@ -47,12 +47,12 @@ LangGOAP 将自然语言目标与一组 LangChain 工具编译为可执行的 La
 ```mermaid
 xychart-beta
     title "LangGOAP/LangGOAP 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kensaurus/skills
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kensaurus/skills) · [官网](https://kensaurus.github.io/skills/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kensaurus/skills) · [官网](https://kensaurus.github.io/skills/) · 个人维护
 
 **为编码 agent 安装 162 个技能与 63 条斜杠命令的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kensaurus/skills 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-21 10 → 2026-12-20 11（+1）
+2026-11-22 10 → 2026-12-21 11（+1）
 
 
 ---

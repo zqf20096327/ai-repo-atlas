@@ -1,6 +1,6 @@
 # FlowEngine-cloud/flowengine
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/FlowEngine-cloud/flowengine) · [官网](https://flowengine.cloud) · 组织维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/FlowEngine-cloud/flowengine) · [官网](https://flowengine.cloud) · 组织维护
 
 **面向自动化代理机构的白标客户门户：管理 n8n 实例与客户计费**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlowEngine-cloud/flowengine 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-21 16 → 2026-12-20 17（+1）
+2026-11-22 16 → 2026-12-21 18（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vgnshiyer/apple-books-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 64 --> 67
-    line [65, 66, 66]
+    title "vgnshiyer/apple-books-mcp 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 65 --> 67
+    line [66, 66]
 ```
 
-2026-11-21 65 → 2026-12-20 66（+1）
+2026-11-22 66 → 2026-12-21 66（+0）
 
 
 ---

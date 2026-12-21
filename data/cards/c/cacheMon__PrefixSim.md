@@ -1,6 +1,6 @@
 # cacheMon/PrefixSim
 
-⭐ 80 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cacheMon/PrefixSim) · [官网](https://libcachesim.com) · 组织维护
+⭐ 81 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/cacheMon/PrefixSim) · [官网](https://libcachesim.com) · 组织维护
 
 **LLM 推理前缀缓存的驱逐策略模拟器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cacheMon/PrefixSim 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 76 --> 81
-    line [77, 78, 77, 78, 79, 80, 80]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 76 --> 82
+    line [77, 78, 77, 78, 79, 80, 81]
 ```
 
-2026-11-21 77 → 2026-12-20 80（+3）
+2026-11-22 77 → 2026-12-21 81（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # dendrux/dendrux
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dendrux/dendrux) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dendrux/dendrux) · 组织维护
 
 **异步 Python agent 运行时：故障恢复、证据持久化、暂停等待人工**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dendrux/dendrux 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

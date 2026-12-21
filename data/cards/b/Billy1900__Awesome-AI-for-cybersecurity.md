@@ -1,6 +1,6 @@
 # Billy1900/Awesome-AI-for-cybersecurity
 
-⭐ 279 · 推送 2026-12-15 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
+⭐ 281 · 推送 2026-12-15 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
 
 **面向安全从业者的 AI 网络安全资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Billy1900/Awesome-AI-for-cybersecurity 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 277 --> 280
-    line [278, 279, 278, 279, 278, 279, 279]
+    title "Billy1900/Awesome-AI-for-cybersecurity 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 277 --> 282
+    line [279, 278, 279, 278, 279, 281]
 ```
 
-2026-11-21 278 → 2026-12-20 279（+1）
+2026-11-22 279 → 2026-12-21 281（+2）
 
 
 ---

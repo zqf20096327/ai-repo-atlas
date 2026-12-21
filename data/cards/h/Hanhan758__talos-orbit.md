@@ -1,6 +1,6 @@
 # Hanhan758/talos-orbit
 
-⭐ 25 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Hanhan758/talos-orbit) · 个人维护 · 中文 README
+⭐ 26 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Hanhan758/talos-orbit) · 个人维护 · 中文 README
 
 **面向 Apple Silicon Mac 的系统监测与存储管理工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hanhan758/talos-orbit 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 27
-    line [5, 23, 25]
+    title "Hanhan758/talos-orbit 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 28
+    line [5, 23, 25, 26]
 ```
 
-2026-12-18 5 → 2026-12-20 25（+20）
+2026-12-18 5 → 2026-12-21 26（+21）
 
 
 ---

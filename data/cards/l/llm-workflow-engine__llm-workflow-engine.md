@@ -1,6 +1,6 @@
 # llm-workflow-engine/llm-workflow-engine
 
-⭐ 3,714 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/llm-workflow-engine/llm-workflow-engine) · 组织维护
+⭐ 3,713 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/llm-workflow-engine/llm-workflow-engine) · 组织维护
 
 **面向 LLM 的命令行工具与工作流管理器**
 
@@ -46,12 +46,12 @@ LLM Workflow Engine（LWE）是从 ChatGPT Wrapper 项目延续而来的 Power C
 ```mermaid
 xychart-beta
     title "llm-workflow-engine/llm-workflow-engine 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-21"]
     y-axis "stars" 3712 --> 3718
-    line [3714, 3713, 3714, 3716, 3717, 3716, 3715, 3714, 3714]
+    line [3714, 3713, 3714, 3716, 3717, 3716, 3715, 3714, 3713]
 ```
 
-2026-11-21 3,714 → 2026-12-20 3,714（+0）
+2026-11-22 3,714 → 2026-12-21 3,713（-1）
 
 
 ---

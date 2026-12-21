@@ -1,6 +1,6 @@
 # ATboy-web/AI_NovelWriter
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/ATboy-web/AI_NovelWriter) · [官网](https://github.com/ATboy-web/AI_NovelWriter/releases/latest) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ATboy-web/AI_NovelWriter) · [官网](https://github.com/ATboy-web/AI_NovelWriter/releases/latest) · 个人维护 · 中文 README
 
 **AI 长篇小说创作工坊：5 Agent 协作自动生成与管理小说**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ATboy-web/AI_NovelWriter 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-21"]
     y-axis "stars" 14 --> 19
     line [15, 17, 18, 18]
 ```
 
-2026-11-21 15 → 2026-12-20 18（+3）
+2026-11-22 15 → 2026-12-21 18（+3）
 
 
 ---

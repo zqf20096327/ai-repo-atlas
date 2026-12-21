@@ -1,6 +1,6 @@
 # JonP07/HiPER-agent
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/JonP07/HiPER-agent) · [官网](https://arxiv.org/abs/2602.16165) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-06-24 · [GitHub](https://github.com/JonP07/HiPER-agent) · [官网](https://arxiv.org/abs/2602.16165) · 组织维护
 
 **训练 LLM 智能体的分层强化学习框架（论文官方实现）**
 
@@ -44,12 +44,12 @@ ICML 2026 论文 HiPER 的官方实现：面向长时序环境中大语言模型
 ```mermaid
 xychart-beta
     title "JonP07/HiPER-agent 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-21 35 → 2026-12-20 37（+2）
+2026-11-22 35 → 2026-12-21 38（+3）
 
 
 ---

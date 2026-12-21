@@ -1,6 +1,6 @@
 # bbence84/VibeC64
 
-⭐ 42 · Python · MIT · 推送 2026-02-08 · [GitHub](https://github.com/bbence84/VibeC64) · [官网](https://vibec64.super-duper.xyz/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-02-08 · [GitHub](https://github.com/bbence84/VibeC64) · [官网](https://vibec64.super-duper.xyz/) · 个人维护
 
 **AI agent：从创意生成 Commodore 64 BASIC 游戏并测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bbence84/VibeC64 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-11-21 41 → 2026-12-20 42（+1）
+2026-11-22 41 → 2026-12-21 43（+2）
 
 
 ---

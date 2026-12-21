@@ -1,6 +1,6 @@
 # guillermoscript/lms-front
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/guillermoscript/lms-front) · [官网](https://preciopana.com) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/guillermoscript/lms-front) · [官网](https://preciopana.com) · 个人维护
 
 **面向创作者与学校的多租户开源 LMS，可自托管售卖课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guillermoscript/lms-front 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52, 52]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 48 --> 54
+    line [49, 50, 51, 52, 53]
 ```
 
-2026-11-21 49 → 2026-12-20 52（+3）
+2026-11-22 49 → 2026-12-21 53（+4）
 
 
 ---

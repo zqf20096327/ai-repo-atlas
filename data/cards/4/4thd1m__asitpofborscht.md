@@ -1,6 +1,6 @@
 # 4thd1m/asitpofborscht
 
-⭐ 100 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
+⭐ 100 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
 
 **从零实现深度学习框架与 GPT 的教学课本与代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "4thd1m/asitpofborscht 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-21 99 → 2026-12-20 100（+1）
+2026-11-22 99 → 2026-12-21 100（+1）
 
 
 ---

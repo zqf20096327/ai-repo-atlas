@@ -1,6 +1,6 @@
 # andyzengmath/claude-code-on-copilot
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/andyzengmath/claude-code-on-copilot) · 个人维护
 
 **让 Claude Code 经本地代理运行在已有 GitHub Copilot 订阅上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andyzengmath/claude-code-on-copilot 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-21"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-03 4 → 2026-12-20 5（+1）
+2026-12-03 4 → 2026-12-21 5（+1）
 
 
 ---

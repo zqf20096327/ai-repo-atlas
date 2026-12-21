@@ -1,6 +1,6 @@
 # MikkoParkkola/nab
 
-⭐ 20 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
 **面向 LLM agent 的本地网页抓取/ASR/URL 监控 CLI 与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MikkoParkkola/nab 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-06", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-06", "2026-12-21"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-21 18 → 2026-12-20 20（+2）
+2026-11-22 18 → 2026-12-21 20（+2）
 
 
 ---

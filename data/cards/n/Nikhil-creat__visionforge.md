@@ -1,6 +1,6 @@
 # Nikhil-creat/visionforge
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Nikhil-creat/visionforge) · [官网](https://nikhil-creat.github.io/visionforge/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 AI 图像智能平台：诊断、代理规划与多模型共识**
 
@@ -11,7 +11,7 @@ FastAPI + Next.js 构建的图像智能平台：CNN 风格诊断、17 种图像�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

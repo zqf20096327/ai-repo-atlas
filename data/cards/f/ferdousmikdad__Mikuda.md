@@ -1,6 +1,6 @@
 # ferdousmikdad/Mikuda
 
-⭐ 29 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
+⭐ 53 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
 
 **Windows 桌面语音助手：说一句话替你点击打字**
 
@@ -40,6 +40,18 @@ MIT 协议、Rust 编写的桌面语音助手与 computer-use agent：按住 Ctr
 > L5: **Mikuda is a voice assistant that uses your computer for you.** Say it or type it, and this AI agent clicks and typ
 > L23: 3. **It does it.** It looks at the screen and uses the mouse and keyboard, as you would. No plugin is needed for ea
 > L66: **What is Mikuda?** A free, open-source desktop voice assistant and computer-use agent for Windows. It does tasks i
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ferdousmikdad/Mikuda 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 27 --> 55
+    line [29, 53]
+```
+
+2026-12-20 29 → 2026-12-21 53（+24）
 
 
 ---

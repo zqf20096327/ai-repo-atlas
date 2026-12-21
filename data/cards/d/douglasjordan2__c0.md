@@ -1,6 +1,6 @@
 # douglasjordan2/c0
 
-⭐ 25 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/douglasjordan2/c0) · 个人维护
 
 **给 LLM 的外置记忆：双时态知识图谱与混合检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "douglasjordan2/c0 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-21"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-21 23 → 2026-12-20 25（+2）
+2026-11-22 23 → 2026-12-21 25（+2）
 
 
 ---

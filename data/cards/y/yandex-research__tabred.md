@@ -1,6 +1,6 @@
 # yandex-research/tabred
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/yandex-research/tabred) · [官网](https://arxiv.org/abs/2406.19380v4) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/yandex-research/tabred) · [官网](https://arxiv.org/abs/2406.19380v4) · 组织维护
 
 **八个工业级表格数据基准数据集，供评估表格深度学习方法**
 
@@ -45,12 +45,12 @@ ICLR 2025 论文配套的表格机器学习基准集合：收录八个来自竞�
 ```mermaid
 xychart-beta
     title "yandex-research/tabred 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 97 --> 102
-    line [98, 99, 100, 101, 101]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 97 --> 103
+    line [98, 99, 100, 101, 102]
 ```
 
-2026-11-21 98 → 2026-12-20 101（+3）
+2026-11-22 98 → 2026-12-21 102（+4）
 
 
 ---

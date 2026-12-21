@@ -1,6 +1,6 @@
 # Snarefrominlet/Hyperliquid-Market-Maker-CLI
 
-⭐ 102 · 推送 2026-12-18 · [GitHub](https://github.com/Snarefrominlet/Hyperliquid-Market-Maker-CLI) · 个人维护
+⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/Snarefrominlet/Hyperliquid-Market-Maker-CLI) · 个人维护
 
 **面向 Hyperliquid 永续合约的限价做市与网格交易 CLI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Snarefrominlet/Hyperliquid-Market-Maker-CLI 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "Snarefrominlet/Hyperliquid-Market-Maker-CLI 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 98 --> 103
-    line [99, 101, 102]
+    line [99, 101, 102, 101]
 ```
 
-2026-12-18 99 → 2026-12-20 102（+3）
+2026-12-18 99 → 2026-12-21 101（+2）
 
 
 ---

@@ -45,12 +45,12 @@ SecureCode Web 是一个 Web 与应用安全训练数据集：v2.6 共 1,650 条
 ```mermaid
 xychart-beta
     title "scthornton/securecode-web 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

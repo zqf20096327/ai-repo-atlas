@@ -43,12 +43,12 @@ Florian Marquardt 主讲课程《Machine Learning for Physicists》的配套代�
 ```mermaid
 xychart-beta
     title "FlorianMarquardt/machine-learning-for-physicists 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 349 --> 351
     line [350, 350]
 ```
 
-2026-11-21 350 → 2026-12-20 350（+0）
+2026-11-22 350 → 2026-12-21 350（+0）
 
 
 ---

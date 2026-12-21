@@ -1,6 +1,6 @@
 # fangxiaobaiqaq1/naruto-substitute-timer
 
-⭐ 38 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
+⭐ 38 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
 
 **火影忍者手游玩家的端侧 AI 替身 CD 倒计时工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fangxiaobaiqaq1/naruto-substitute-timer 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "fangxiaobaiqaq1/naruto-substitute-timer 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 36 --> 39
-    line [37, 38]
+    line [37, 38, 38]
 ```
 
-2026-12-19 37 → 2026-12-20 38（+1）
+2026-12-19 37 → 2026-12-21 38（+1）
 
 
 ---

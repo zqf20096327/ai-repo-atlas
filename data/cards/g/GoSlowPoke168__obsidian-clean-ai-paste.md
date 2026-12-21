@@ -46,12 +46,12 @@ Obsidian 社区插件，拦截外部粘贴事件，将剪贴板 HTML 转换为�
 ```mermaid
 xychart-beta
     title "GoSlowPoke168/obsidian-clean-ai-paste 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-21 16 → 2026-12-20 16（+0）
+2026-11-22 16 → 2026-12-21 16（+0）
 
 
 ---

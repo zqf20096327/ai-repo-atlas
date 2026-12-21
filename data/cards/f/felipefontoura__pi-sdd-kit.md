@@ -1,6 +1,6 @@
 # felipefontoura/pi-sdd-kit
 
-⭐ 41 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/pi-sdd-kit) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=pi-sdd-kit&utm_content=about) · 个人维护
+⭐ 40 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/pi-sdd-kit) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=pi-sdd-kit&utm_content=about) · 个人维护
 
 **Pi 编程 Agent 的规格驱动开发（SDD）技能包**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "felipefontoura/pi-sdd-kit 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-21"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    line [39, 40, 41, 40]
 ```
 
-2026-11-21 39 → 2026-12-20 41（+2）
+2026-11-22 39 → 2026-12-21 40（+1）
 
 
 ---

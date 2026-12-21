@@ -1,6 +1,6 @@
 # h4rcakedv/muse2gate
 
-⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
 
 **自托管网关：将 Muse 账号接入 WhatsApp/Telegram 等 11 个聊天渠道**
 
@@ -41,6 +41,18 @@
 > L5:  Gateway self-hosted buat nyambungin Muse ke WhatsApp, Telegram, web, dan API kompatibel OpenAI &amp; Anthropic.
 > L23: Intinya muse2gate itu jembatan biar Muse bisa diakses dari luar aplikasi Muse. Yang jawab tetap Muse dari akun kamu
 > L48: - API kompatibel OpenAI Chat Completions dan Responses, API kompatibel Anthropic Messages, sesi logis, upload file 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "h4rcakedv/muse2gate 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 22 --> 29
+    line [23, 28]
+```
+
+2026-12-20 23 → 2026-12-21 28（+5）
 
 
 ---

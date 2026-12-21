@@ -1,6 +1,6 @@
 # nyxs-code/nyxs-code
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nyxs-code/nyxs-code) · [官网](https://nyxs.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nyxs-code/nyxs-code) · [官网](https://nyxs.dev) · 个人维护
 
 **在本地机器上与开发者协作编码的桌面 AI Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nyxs-code/nyxs-code 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    title "nyxs-code/nyxs-code 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-18 10 → 2026-12-20 11（+1）
+2026-12-18 10 → 2026-12-21 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **为开发者围绕 Claude Code 搭建的多智能体工程编排层**
 
@@ -46,12 +46,12 @@ Devflow 是一个安装于 Claude Code 之上的元编排框架（meta-harness�
 ```mermaid
 xychart-beta
     title "dean0x/devflow 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-21 21 → 2026-12-20 23（+2）
+2026-11-22 21 → 2026-12-21 23（+2）
 
 
 ---

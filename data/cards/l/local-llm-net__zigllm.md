@@ -46,12 +46,12 @@ zigllm 是 Zig 语言编写的 transformer 教学实现，按 6 个递进层次�
 ```mermaid
 xychart-beta
     title "local-llm-net/zigllm 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-20 13（+0）
+2026-12-03 13 → 2026-12-21 13（+0）
 
 
 ---

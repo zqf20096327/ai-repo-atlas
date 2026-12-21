@@ -1,6 +1,6 @@
 # microsoft/copilot-studio-mcp
 
-⭐ 39 · MIT · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/copilot-studio-mcp) · 组织维护
+⭐ 40 · MIT · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/copilot-studio-mcp) · 组织维护
 
 **将 Copilot Studio 工具接入 MCP 客户端的微软官方 MCP 服务器**
 
@@ -44,13 +44,13 @@ Microsoft 维护的 MCP 服务器，以 npm 包 @microsoft/copilot-studio-mcp �
 
 ```mermaid
 xychart-beta
-    title "microsoft/copilot-studio-mcp 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 15 --> 41
-    line [17, 19, 20, 21, 22, 23, 26, 31, 39]
+    title "microsoft/copilot-studio-mcp 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 15 --> 42
+    line [17, 19, 20, 21, 22, 23, 26, 31, 39, 40]
 ```
 
-2026-11-21 17 → 2026-12-20 39（+22）
+2026-11-22 17 → 2026-12-21 40（+23）
 
 
 ---

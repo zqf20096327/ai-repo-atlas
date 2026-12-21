@@ -1,6 +1,6 @@
 # NVIDIA/NVIDIA-GenAI-Creator-Toolkit
 
-⭐ 87 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit) · 组织维护
+⭐ 88 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/NVIDIA/NVIDIA-GenAI-Creator-Toolkit) · 组织维护
 
 **面向创作者的 ComfyUI 生成式 AI 工作流合集（3D 资产与视觉）**
 
@@ -46,12 +46,12 @@ NVIDIA 维护的 ComfyUI 预构建工作流合集，改编自 GTC 2026 DLI 课�
 ```mermaid
 xychart-beta
     title "NVIDIA/NVIDIA-GenAI-Creator-Toolkit 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 86, 87, 86, 87, 87]
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 86, 87, 86, 87, 88]
 ```
 
-2026-11-21 86 → 2026-12-20 87（+1）
+2026-11-22 86 → 2026-12-21 88（+2）
 
 
 ---

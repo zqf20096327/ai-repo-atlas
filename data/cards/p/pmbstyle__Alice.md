@@ -1,6 +1,6 @@
 # pmbstyle/Alice
 
-⭐ 331 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/pmbstyle/Alice) · 个人维护
+⭐ 332 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/pmbstyle/Alice) · 个人维护
 
 **桌面端语音优先的 AI 助手应用，支持云端与本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pmbstyle/Alice 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 326 --> 332
-    line [327, 328, 329, 331, 331]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 326 --> 333
+    line [327, 328, 329, 331, 332]
 ```
 
-2026-11-21 327 → 2026-12-20 331（+4）
+2026-11-22 327 → 2026-12-21 332（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # gvbytes/BlueSki
 
-⭐ 22 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
+⭐ 24 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
 
 **macOS 原生语音/文字助手，用口头指令操作 Mac**
 
@@ -46,13 +46,13 @@ Blueski 是约 9 MB 的原生 macOS 应用（Swift + Rust），基于 AppKit/Swi
 
 ```mermaid
 xychart-beta
-    title "gvbytes/BlueSki 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 20 --> 23
-    line [21, 22]
+    title "gvbytes/BlueSki 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 24]
 ```
 
-2026-12-19 21 → 2026-12-20 22（+1）
+2026-12-19 21 → 2026-12-21 24（+3）
 
 
 ---

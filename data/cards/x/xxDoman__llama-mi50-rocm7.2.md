@@ -41,6 +41,18 @@
 > L10: One image = `llama-server` + `llama-cli` + `llama-bench` on ROCm 7.2.1 with a **rocBLAS built for
 > L13: **Cards:** AMD Instinct **MI50 / MI60** and **Radeon VII** (Vega 20, `gfx906`). The HIP backend is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xxDoman/llama-mi50-rocm7.2 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4789a23a55da` · [字段定义](../../DATASET.md)*

@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "mumblebox-gpt/mumblebox-foundry 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "mumblebox-gpt/mumblebox-foundry 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-21 9 → 2026-12-20 10（+1）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

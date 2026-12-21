@@ -1,6 +1,6 @@
 # xlang-ai/CUA-Gym-Hub
 
-⭐ 86 · JavaScript · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/xlang-ai/CUA-Gym-Hub) · [官网](https://cua-gym.xlang.ai) · 组织维护
+⭐ 87 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/xlang-ai/CUA-Gym-Hub) · [官网](https://cua-gym.xlang.ai) · 组织维护
 
 **98 个自包含 mock Web 应用的集合，作为计算机使用智能体的可复现 RL 训练环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xlang-ai/CUA-Gym-Hub 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-21 85 → 2026-12-20 86（+1）
+2026-11-22 85 → 2026-12-21 87（+2）
 
 
 ---

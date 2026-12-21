@@ -1,6 +1,6 @@
 # soypanxo/stt-md
 
-⭐ 13 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/soypanxo/stt-md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给会议与口述用户的本地转写加摘要笔记应用**
 
@@ -11,7 +11,7 @@ macOS 菜单栏应用（Windows 11 64 位支持会议功能），将会议录音
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

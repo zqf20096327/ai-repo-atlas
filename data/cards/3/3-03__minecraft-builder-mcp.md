@@ -1,6 +1,6 @@
 # 3-03/minecraft-builder-mcp
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/3-03/minecraft-builder-mcp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude/Codex 通过 MCP 在 Minecraft 世界里实时建造**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

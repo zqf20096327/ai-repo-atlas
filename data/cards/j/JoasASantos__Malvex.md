@@ -1,6 +1,6 @@
 # JoasASantos/Malvex
 
-⭐ 68 · Rust · 推送 2026-10-16 · [GitHub](https://github.com/JoasASantos/Malvex) · 个人维护
+⭐ 69 · Rust · 推送 2026-10-16 · [GitHub](https://github.com/JoasASantos/Malvex) · 个人维护
 
 **本地优先的恶意软件分析编排框架：用 AI agent 驱动逆向工具链**
 
@@ -46,12 +46,12 @@ Malvex 是一个本地运行的编排框架，通过 MCP（Model Context Protoco
 ```mermaid
 xychart-beta
     title "JoasASantos/Malvex 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 62 --> 69
-    line [63, 64, 65, 66, 68, 68]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 62 --> 70
+    line [63, 64, 65, 66, 68, 69]
 ```
 
-2026-11-21 63 → 2026-12-20 68（+5）
+2026-11-22 63 → 2026-12-21 69（+6）
 
 
 ---

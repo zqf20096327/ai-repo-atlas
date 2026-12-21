@@ -1,10 +1,10 @@
 # udecode/plate
 
-⭐ 16,746 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
+⭐ 16,747 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/udecode/plate) · [官网](https://platejs.org) · 组织维护 · 中文 README
 
-**面向 React 开发者的富文本编辑器框架（含 AI 能力）**
+**面向 React 开发者的富文本编辑器框架，含 AI 插件**
 
-基于 Slate 的 React 富文本编辑器框架，提供 WYSIWYG 编辑与 shadcn/ui 风格组件，以 npm 包（platejs 等）与模板形式分发。通过模板 starter 提供编辑器 + 插件 + AI 能力的组合，另有含后端的 Pro 版本（Plate Space, Paper & Agent）。文档站点 platejs.org 与 beta 文档分别对应 v53 稳定版与 beta 版本线，v53 main 分支仅接受安全修复、依赖更新与贡献者 PR。提供中文文档与 Discord 中文频道。
+Plate 是基于 Slate 的 React 富文本编辑器框架，主题标签覆盖 wysiwyg、shadcn/ui、TypeScript 与 MCP。开发者通过 shadcn CLI 从模板创建项目，或使用编辑器 starters：包括带 AI 能力的 @plate/editor-ai starter，以及纯 MIT 的基础编辑器 starters。新功能发布于 platejs@beta（beta.platejs.org），platejs@latest 为 v53 稳定线，仅接受安全修复与依赖更新。另有付费的 Plate Space, Paper & Agent (Pro) 方案提供后端。仓库提供中文文档与 Discord 中文频道。
 
 ## 筛选速览
 
@@ -25,24 +25,23 @@
 
 ## 能力要点
 
-- 基于 Slate 的 React 富文本编辑器框架，支持 shadcn/ui 组件风格
-- 提供编辑器 + 插件 + AI 能力的 starter 模板（@plate/editor-ai）
-- npx shadcn CLI 一键创建项目模板
-- 提供中文文档与 Discord 中文频道支持
+- 基于 Slate 的 React 富文本编辑器框架，兼容 shadcn/ui
+- 提供 AI 编辑器 starter（@plate/editor-ai）与 MCP 相关能力
+- 双版本线：platejs@beta 承载新功能，platejs@latest (v53) 仅安全修复
+- 提供中文文档、中文贡献指南与 Discord 中文频道
 
 ## 适用场景
 
-- 在 React 项目中搭建所见即所得的富文本编辑器
-- 使用 AI 编辑器 starter 构建带 AI 能力的文档编辑应用
-- 需要中文文档与社区支持的开发团队
+- 在 React 项目中搭建所见即所得富文本编辑器
+- 基于 AI 编辑器 starter 构建带 AI 功能的编辑应用
+- 用 shadcn CLI 从模板快速创建编辑器项目
 
 ## 场景标签
 
- · 领域:前端组件/编辑器
+ · 领域:前端开发工具/编辑器组件
 
 ## 证据(README 行号)
 
-> L1: Plate
 > L18: |AI editor starter (`@plate/editor-ai`)|✅|✅|✅||
 > L29: `platejs@latest` is v53, built from the `main` branch. `main` takes only security fixes, dependency updates and pul
 
@@ -50,14 +49,14 @@
 
 ```mermaid
 xychart-beta
-    title "udecode/plate 星数(近 19 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "udecode/plate 星数(近 18 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 16709 --> 16753
-    line [16712, 16714, 16712, 16717, 16719, 16724, 16723, 16725, 16728, 16730, 16734, 16737, 16744, 16747, 16746, 16750, 16747, 16746, 16746]
+    line [16714, 16712, 16717, 16719, 16724, 16723, 16725, 16728, 16730, 16734, 16737, 16744, 16747, 16746, 16750, 16747, 16746, 16747]
 ```
 
-2026-11-21 16,712 → 2026-12-20 16,746（+34）
+2026-11-22 16,714 → 2026-12-21 16,747（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1e546375bf2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4fe7cb07a233` · [字段定义](../../DATASET.md)*

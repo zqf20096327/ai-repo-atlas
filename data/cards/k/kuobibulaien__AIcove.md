@@ -1,6 +1,6 @@
 # kuobibulaien/AIcove
 
-⭐ 74 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
+⭐ 75 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪伴应用：主动联系、语音通话、记忆与漫画表达**
 
@@ -41,6 +41,18 @@
 > L19: AIcove 不是又一个「你问一句、它答一句」的聊天框。你在这里创建自己的角色，给 TA 设定人设、声音、画风与记忆；TA 会用文字、语音、表情包、插画甚至多格漫画回应你，在合适的时候主动发消息或打来电话，也能通过后台助手帮你联网
 > L122: |**Android**|`AIcove-*-android.apk`|64 位 ARM（arm64-v8a），直接安装；覆盖升级保留数据|
 > L145: AIcove 使用 Flutter 开发，以 macOS 为基准平台，各端共用同一套界面与本地核心代码。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kuobibulaien/AIcove 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
+```
+
+2026-12-20 74 → 2026-12-21 75（+1）
 
 
 ---

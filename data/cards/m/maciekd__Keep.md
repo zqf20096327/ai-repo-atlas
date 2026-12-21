@@ -1,6 +1,6 @@
 # maciekd/Keep
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/maciekd/Keep) · [官网](https://keep-ai.dev) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/maciekd/Keep) · [官网](https://keep-ai.dev) · 个人维护
 
 **自托管的个人/家庭数字助理：长期记忆、语音与聊天**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maciekd/Keep 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 12 --> 17
-    line [13, 15, 16]
+    title "maciekd/Keep 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 16, 17]
 ```
 
-2026-12-18 13 → 2026-12-20 16（+3）
+2026-12-18 13 → 2026-12-21 17（+4）
 
 
 ---

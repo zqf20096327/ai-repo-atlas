@@ -1,6 +1,6 @@
 # DuetDisplay/AutoDoc
 
-⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护 · 中文 README
+⭐ 87 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DuetDisplay/AutoDoc) · [官网](https://getautodoc.com/) · 组织维护 · 中文 README
 
 **macOS/Windows 本地运行的会议笔记应用：转录、笔记与回放不出本机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DuetDisplay/AutoDoc 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 76 --> 87
-    line [77, 78, 80, 81, 82, 83, 84, 85, 86, 86]
+    title "DuetDisplay/AutoDoc 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 77 --> 88
+    line [78, 80, 81, 82, 83, 84, 85, 86, 87]
 ```
 
-2026-11-21 77 → 2026-12-20 86（+9）
+2026-11-22 78 → 2026-12-21 87（+9）
 
 
 ---

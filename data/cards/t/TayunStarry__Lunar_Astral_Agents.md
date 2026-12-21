@@ -1,6 +1,6 @@
 # TayunStarry/Lunar_Astral_Agents
 
-⭐ 34 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/TayunStarry/Lunar_Astral_Agents) · 个人维护 · 中文 README
+⭐ 34 · C++ · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/TayunStarry/Lunar_Astral_Agents) · 个人维护 · 中文 README
 
 **面向家用小显存 Windows 台式机的本地化桌面 AI 智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TayunStarry/Lunar_Astral_Agents 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-21 34 → 2026-12-20 34（+0）
+2026-11-22 34 → 2026-12-21 34（+0）
 
 
 ---

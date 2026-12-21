@@ -1,6 +1,6 @@
 # yasoukyoku/Score2ConVec
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/yasoukyoku/Score2ConVec) · 个人维护 · 中文 README
+⭐ 21 · Python · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/yasoukyoku/Score2ConVec) · 个人维护 · 中文 README
 
 **让 SVC 语音模型按乐谱（MIDI+歌词）唱歌的确定性前端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yasoukyoku/Score2ConVec 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

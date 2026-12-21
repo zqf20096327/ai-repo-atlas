@@ -1,6 +1,6 @@
 # xiongmiaozai/doubao-local-api
 
-⭐ 3 · 推送 2026-12-12 · [GitHub](https://github.com/xiongmiaozai/doubao-local-api) · 个人维护 · 中文 README
+⭐ 4 · 推送 2026-12-12 · [GitHub](https://github.com/xiongmiaozai/doubao-local-api) · 个人维护 · 中文 README
 
 **把本机豆包 CLI 包装成 OpenAI 兼容的本地 API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xiongmiaozai/doubao-local-api 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 4（+1）
 
 
 ---

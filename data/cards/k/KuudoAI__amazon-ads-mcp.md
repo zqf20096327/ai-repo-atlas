@@ -1,6 +1,6 @@
 # KuudoAI/amazon-ads-mcp
 
-⭐ 81 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
 
 **给 MCP 客户端接入 Amazon Ads API 的服务器（711 个操作）**
 
@@ -47,12 +47,12 @@ Kuudo 开源的 Amazon Ads MCP 服务器，将 Amazon 广告 API 以 MCP 工具�
 ```mermaid
 xychart-beta
     title "KuudoAI/amazon-ads-mcp 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-21"]
     y-axis "stars" 74 --> 82
     line [75, 76, 77, 78, 79, 81, 81]
 ```
 
-2026-11-21 75 → 2026-12-20 81（+6）
+2026-11-22 75 → 2026-12-21 81（+6）
 
 
 ---

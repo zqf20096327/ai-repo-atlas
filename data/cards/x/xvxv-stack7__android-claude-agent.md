@@ -1,6 +1,6 @@
 # xvxv-stack7/android-claude-agent
 
-⭐ 12 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/xvxv-stack7/android-claude-agent) · 个人维护 · 中文 README
+⭐ 13 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/xvxv-stack7/android-claude-agent) · 个人维护 · 中文 README
 
 **免 Root 免电脑让 Claude Code 在手机上感知并操控 Android**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xvxv-stack7/android-claude-agent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

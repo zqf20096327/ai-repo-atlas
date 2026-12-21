@@ -1,6 +1,6 @@
 # allient/create-fastapi-project
 
-⭐ 121 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/allient/create-fastapi-project) · [官网](https://pypi.org/project/create-fastapi-project) · 组织维护
+⭐ 120 · Python · MIT · 推送 2026-03-09 · [GitHub](https://github.com/allient/create-fastapi-project) · [官网](https://pypi.org/project/create-fastapi-project) · 组织维护
 
 **交互式 CLI：快速生成 FastAPI 项目脚手架（含 LangChain 模板）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "allient/create-fastapi-project 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 119 --> 122
+    line [121, 120]
 ```
 
-2026-11-21 121 → 2026-12-20 121（+0）
+2026-11-22 121 → 2026-12-21 120（-1）
 
 
 ---

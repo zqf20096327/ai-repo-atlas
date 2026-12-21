@@ -1,6 +1,6 @@
 # Lincoln-cn/JAiRouter
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Lincoln-cn/JAiRouter) · [官网](https://jairouter.com/) · 个人维护 · 中文 README
+⭐ 29 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Lincoln-cn/JAiRouter) · [官网](https://jairouter.com/) · 个人维护 · 中文 README
 
 **面向 Java/Spring Boot 团队的自托管 LLM 网关**
 
@@ -45,13 +45,13 @@ JAiRouter 是一个自托管 AI 模型网关，在 Ollama、vLLM、GPUStack、Xi
 
 ```mermaid
 xychart-beta
-    title "Lincoln-cn/JAiRouter 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-20"]
+    title "Lincoln-cn/JAiRouter 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 29, 28, 29]
+    line [27, 28, 29, 28, 29, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 29（+2）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

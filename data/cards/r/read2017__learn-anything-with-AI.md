@@ -1,6 +1,6 @@
 # read2017/learn-anything-with-AI
 
-⭐ 216 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/read2017/learn-anything-with-AI) · [官网](https://xhslink.cn/o/5pRBmwGVkJe) · 个人维护 · 中文 README
+⭐ 218 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/read2017/learn-anything-with-AI) · [官网](https://xhslink.cn/o/5pRBmwGVkJe) · 个人维护 · 中文 README
 
 **可移植的 SKILL.md 学习工作流包：让 AI 带用户系统学会任意主题**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "read2017/learn-anything-with-AI 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 205 --> 217
-    line [206, 207, 208, 209, 211, 212, 213, 214, 215, 216, 216]
+    title "read2017/learn-anything-with-AI 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 206 --> 219
+    line [207, 208, 209, 211, 212, 213, 214, 215, 216, 218]
 ```
 
-2026-11-21 206 → 2026-12-20 216（+10）
+2026-11-22 207 → 2026-12-21 218（+11）
 
 
 ---

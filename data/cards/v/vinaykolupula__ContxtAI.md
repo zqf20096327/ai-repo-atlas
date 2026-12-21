@@ -1,6 +1,6 @@
 # vinaykolupula/ContxtAI
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinaykolupula/ContxtAI) · [官网](https://contxtai.vinaykolupula.com) · 个人维护
+⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/vinaykolupula/ContxtAI) · [官网](https://contxtai.vinaykolupula.com) · 个人维护
 
 **隐私优先浏览器扩展：一次构建 AI 上下文，注入多个平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vinaykolupula/ContxtAI 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 30 --> 38
-    line [31, 32, 33, 34, 35, 36, 37, 37]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 30 --> 40
+    line [31, 32, 33, 34, 35, 36, 37, 39]
 ```
 
-2026-11-21 31 → 2026-12-20 37（+6）
+2026-11-22 31 → 2026-12-21 39（+8）
 
 
 ---

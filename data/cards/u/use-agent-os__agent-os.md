@@ -1,6 +1,6 @@
 # use-agent-os/agent-os
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
 **本地运行、私钥不离机的 AI 加密交易 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "use-agent-os/agent-os 星数(近 8 点)"
-    x-axis ["2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "use-agent-os/agent-os 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 80 --> 88
-    line [83, 81, 82, 84, 85, 86, 87, 86]
+    line [83, 81, 82, 84, 85, 86, 87, 86, 86]
 ```
 
-2026-11-27 83 → 2026-12-20 86（+3）
+2026-11-27 83 → 2026-12-21 86（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # kianakaslana20/astrbot_plugin_pojia
 
-⭐ 24 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kianakaslana20/astrbot_plugin_pojia) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kianakaslana20/astrbot_plugin_pojia) · 个人维护 · 中文 README
 
 **AstrBot 插件：注入提示词并重试拒绝，绕开模型拒答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kianakaslana20/astrbot_plugin_pojia 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 14 --> 25
-    line [15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+    title "kianakaslana20/astrbot_plugin_pojia 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 14 --> 26
+    line [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-21 15 → 2026-12-20 24（+9）
+2026-11-22 15 → 2026-12-21 25（+10）
 
 
 ---

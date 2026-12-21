@@ -1,6 +1,6 @@
 # ollama/ollama-claude-mod
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ollama/ollama-claude-mod) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在 Claude Code 中接入本地与云端 Ollama 模型的插件**
 
@@ -11,7 +11,7 @@ Claude Code 插件，将本地或远程 Ollama 模型接入 Claude Code 的终�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

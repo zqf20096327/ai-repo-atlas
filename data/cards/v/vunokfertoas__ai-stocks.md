@@ -1,6 +1,6 @@
 # vunokfertoas/ai-stocks
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/vunokfertoas/ai-stocks) · [官网](https://vunokfertoas.github.io/ai-stocks/) · 个人维护
+⭐ 394 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/vunokfertoas/ai-stocks) · [官网](https://vunokfertoas.github.io/ai-stocks/) · 个人维护
 
 **给投资者的开源股票排名 CLI：为 AI 股票打增长/动量/估值分**
 
@@ -40,6 +40,18 @@ Python CLI 工具，基于内置快照 CSV 对 NVIDIA、AMD、Broadcom、Microso
 > L9:  AI stocks ranker: score NVIDIA, AMD, Microsoft and other AI names on growth, momentum and valuation from a bundled 
 > L13: - Ranks AI-related US names on growth/momentum/valuation
 > L14: - Explainable factor scores
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vunokfertoas/ai-stocks 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 432
+    line [10, 394]
+```
+
+2026-12-20 10 → 2026-12-21 394（+384）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RayenFekih/sanad-agentic-rag 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "RayenFekih/sanad-agentic-rag 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-12-19 7 → 2026-12-20 8（+1）
+2026-12-19 7 → 2026-12-21 8（+1）
 
 
 ---

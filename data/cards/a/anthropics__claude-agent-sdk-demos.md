@@ -1,6 +1,6 @@
 # anthropics/claude-agent-sdk-demos
 
-⭐ 2,842 · TypeScript · 推送 2026-08-27 · [GitHub](https://github.com/anthropics/claude-agent-sdk-demos) · [官网](https://docs.claude.com/en/docs/claude-code/sdk/sdk-typescript) · 组织维护
+⭐ 2,843 · TypeScript · 推送 2026-08-27 · [GitHub](https://github.com/anthropics/claude-agent-sdk-demos) · [官网](https://docs.claude.com/en/docs/claude-code/sdk/sdk-typescript) · 组织维护
 
 **Anthropic 官方的 Claude Agent SDK 示例应用合集**
 
@@ -44,13 +44,13 @@ Anthropic 维护的演示仓库，含 8 个基于 Claude Agent SDK 的示例：I
 
 ```mermaid
 xychart-beta
-    title "anthropics/claude-agent-sdk-demos 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2815 --> 2844
-    line [2817, 2818, 2820, 2821, 2827, 2828, 2829, 2828, 2829, 2832, 2833, 2834, 2836, 2837, 2840, 2842, 2842]
+    title "anthropics/claude-agent-sdk-demos 星数(近 16 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2816 --> 2845
+    line [2818, 2820, 2821, 2827, 2828, 2829, 2828, 2829, 2832, 2833, 2834, 2836, 2837, 2840, 2842, 2843]
 ```
 
-2026-11-21 2,817 → 2026-12-20 2,842（+25）
+2026-11-22 2,818 → 2026-12-21 2,843（+25）
 
 
 ---

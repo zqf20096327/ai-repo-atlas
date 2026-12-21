@@ -1,6 +1,6 @@
 # AegeanWorks/Forgebench
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
 
 **面向模型修改的快速推理与编码基准工具**
 
@@ -39,6 +39,18 @@ Forgebench 是一个针对模型编辑的公开推理与编码基准：用户提
 
 > L6: Lightning-fast public reasoning and coding benchmark for model edits: apply an edit and get a verified verdict in un
 > L15: - **Fast loop**: `python -m forgebench run --slice <items.jsonl> --spec <spec.json> --baseline <outcomes.json> --le
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AegeanWorks/Forgebench 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

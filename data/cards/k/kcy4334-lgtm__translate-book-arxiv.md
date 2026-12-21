@@ -1,6 +1,6 @@
 # kcy4334-lgtm/translate-book-arxiv
 
-⭐ 46 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kcy4334-lgtm/translate-book-arxiv) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/kcy4334-lgtm/translate-book-arxiv) · 个人维护
 
 **把 arXiv 论文 LaTeX 源码翻译成书籍 PDF 的 agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kcy4334-lgtm/translate-book-arxiv 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 43 --> 48
+    line [44, 45, 46, 47]
 ```
 
-2026-11-21 44 → 2026-12-20 46（+2）
+2026-11-22 44 → 2026-12-21 47（+3）
 
 
 ---

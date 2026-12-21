@@ -1,6 +1,6 @@
 # bd-loser/opencode-bionic
 
-⭐ 62 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
+⭐ 63 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
 **为 Android/Termux 提供原生 Bionic aarch64 的 opencode 安装包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bd-loser/opencode-bionic 星数(近 14 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 40 --> 64
-    line [42, 46, 49, 50, 51, 52, 53, 55, 57, 59, 60, 61, 62, 62]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 40 --> 65
+    line [42, 46, 49, 50, 51, 52, 53, 55, 57, 59, 60, 61, 62, 63]
 ```
 
-2026-11-21 42 → 2026-12-20 62（+20）
+2026-11-22 42 → 2026-12-21 63（+21）
 
 
 ---

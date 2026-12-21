@@ -1,6 +1,6 @@
 # gaur-avvv/AI-Story-Weaver
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/gaur-avvv/AI-Story-Weaver) · [官网](https://ai-story-weaver-rosy.vercel.app/) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gaur-avvv/AI-Story-Weaver) · [官网](https://ai-story-weaver-rosy.vercel.app/) · 个人维护
 
 **生成式多模态互动故事书创作与发布工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gaur-avvv/AI-Story-Weaver 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 19 --> 27
     line [20, 21, 22, 23, 24, 25, 26, 26]
 ```
 
-2026-11-21 20 → 2026-12-20 26（+6）
+2026-11-22 20 → 2026-12-21 26（+6）
 
 
 ---

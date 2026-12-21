@@ -1,6 +1,6 @@
 # Tears357/neko-workbench
 
-⭐ 115 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
+⭐ 118 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
 
 **给 ComfyUI 创作者的零显存桌面工作台，管理工作流与模型**
 
@@ -40,6 +40,18 @@
 
 > L16: 一个面向 ComfyUI 创作者的轻量级、零显存占用（禁用 Chromium GPU 合成）Windows 桌面工作台，内置 **4 套开箱即用工作流**、**GitHub Releases 自动检查与更新**、**K2-Edit
 > L61:  - 默认在 `http://127.0.0.1:18188/mcp` 提供 Streamable HTTP MCP 服务，并内置零依赖 `mcp-stdio.cjs` 桥接脚本，暴露 13 个闭环工具。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tears357/neko-workbench 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 114 --> 119
+    line [115, 118]
+```
+
+2026-12-20 115 → 2026-12-21 118（+3）
 
 
 ---

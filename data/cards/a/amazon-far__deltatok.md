@@ -1,6 +1,6 @@
 # amazon-far/deltatok
 
-⭐ 279 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/amazon-far/deltatok) · [官网](https://deltatok.github.io) · 组织维护
+⭐ 278 · Python · Apache-2.0 · 推送 2026-07-17 · [GitHub](https://github.com/amazon-far/deltatok) · [官网](https://deltatok.github.io) · 组织维护
 
 **CVPR 2026 论文官方实现：帧间差分 token 化与世界模型预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amazon-far/deltatok 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 278 --> 281
-    line [279, 280, 279, 279]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 277 --> 281
+    line [279, 280, 279, 278]
 ```
 
-2026-11-21 279 → 2026-12-20 279（+0）
+2026-11-22 279 → 2026-12-21 278（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mhajder/zabbix-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mhajder/zabbix-mcp) · [官网](https://pypi.org/project/zabbix-mcp/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mhajder/zabbix-mcp) · [官网](https://pypi.org/project/zabbix-mcp/) · 个人维护
 
 **让 AI agent 通过 MCP 查询和管理 Zabbix 监控的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mhajder/zabbix-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

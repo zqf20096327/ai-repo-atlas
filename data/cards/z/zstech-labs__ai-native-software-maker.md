@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zstech-labs/ai-native-software-maker 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-14 20 → 2026-12-20 20（+0）
+2026-12-14 20 → 2026-12-21 20（+0）
 
 
 ---

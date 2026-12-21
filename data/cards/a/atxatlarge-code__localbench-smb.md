@@ -1,6 +1,6 @@
 # atxatlarge-code/localbench-smb
 
-⭐ 6 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/atxatlarge-code/localbench-smb) · [官网](https://huggingface.co/spaces/ATXatLarge/localbench-smb) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 SMB 的本地 LLM 业务工作流基准：9 类任务 180 个确定性用例**
 
@@ -11,7 +11,7 @@ LocalBench SMB v2.0 是一个本地小模型评测基准：针对 9 类日常业
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dev-core-busy/jarvis
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dev-core-busy/jarvis) · [官网](https://jarvis-ai.info) · 组织维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/dev-core-busy/jarvis) · [官网](https://jarvis-ai.info) · 组织维护
 
 **自托管 Linux 桌面 AI 代理：自然语言操控桌面执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dev-core-busy/jarvis 星数(近 8 点)"
-    x-axis ["2026-11-10", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 7, 8, 9, 10, 11, 11]
+    x-axis ["2026-11-11", "2026-11-14", "2026-11-21", "2026-11-25", "2026-11-27", "2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-10 5 → 2026-12-20 11（+6）
+2026-11-11 5 → 2026-12-21 12（+7）
 
 
 ---

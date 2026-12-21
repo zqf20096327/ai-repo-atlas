@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jailsonbronk21-sketch/coregold-usdt-vcc-xai-grok-4-2-coding-reasoning-multi-model-beginner-guide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 20 --> 29
     line [21, 28, 28]
 ```
 
-2026-12-18 21 → 2026-12-20 28（+7）
+2026-12-18 21 → 2026-12-21 28（+7）
 
 
 ---

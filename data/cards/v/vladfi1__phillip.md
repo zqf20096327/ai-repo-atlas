@@ -1,6 +1,6 @@
 # vladfi1/phillip
 
-⭐ 598 · Python · GPL-3.0 · 推送 2026-07-06 · [GitHub](https://github.com/vladfi1/phillip) · 个人维护
+⭐ 599 · Python · GPL-3.0 · 推送 2026-07-06 · [GitHub](https://github.com/vladfi1/phillip) · 个人维护
 
 **基于深度强化学习的 SSBM（任天堂明星大乱斗DX）游戏 AI 玩家**
 
@@ -45,12 +45,12 @@ Phillip 是用深度强化训练的 SSBM 对战 AI，通过本地回环接口与
 ```mermaid
 xychart-beta
     title "vladfi1/phillip 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 596 --> 599
-    line [597, 598, 598]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 596 --> 600
+    line [597, 598, 599]
 ```
 
-2026-11-21 597 → 2026-12-20 598（+1）
+2026-11-22 597 → 2026-12-21 599（+2）
 
 
 ---

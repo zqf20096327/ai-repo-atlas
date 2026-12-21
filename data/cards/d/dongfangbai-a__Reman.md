@@ -1,6 +1,6 @@
 # dongfangbai-a/Reman
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/dongfangbai-a/Reman) · [官网](https://github.com/dongfangbai-a/Reman#readme) · 个人维护 · 中文 README
 
 **浏览器网页中运行与观察多个 AI agent 协作的运行时**
 
@@ -46,12 +46,12 @@ Reman 是一个 AI 协作运行时：用户从网页打开即可与多个 agent 
 ```mermaid
 xychart-beta
     title "dongfangbai-a/Reman 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 5 --> 15
-    line [6, 7, 10, 11, 12, 14, 14]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 5 --> 16
+    line [6, 7, 10, 11, 12, 14, 15]
 ```
 
-2026-11-21 6 → 2026-12-20 14（+8）
+2026-11-22 6 → 2026-12-21 15（+9）
 
 
 ---

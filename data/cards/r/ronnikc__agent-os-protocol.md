@@ -1,6 +1,6 @@
 # ronnikc/agent-os-protocol
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
 
 **AI 编码 agent 编队的本地编排控制层**
 
@@ -40,6 +40,18 @@
 > L37: Agent OS Protocol is a coordination layer for building software **with fleets of AI coding
 > L48: - **Runtime freedom** — drive **Claude Code CLI**, **Codex CLI**, and **Gemini CLI** through a
 > L54: It is **local-first** (works with no remote services), **provider-neutral**, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ronnikc/agent-os-protocol 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-20 11 → 2026-12-21 11（+0）
 
 
 ---

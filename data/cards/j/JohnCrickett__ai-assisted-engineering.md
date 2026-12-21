@@ -1,6 +1,6 @@
 # JohnCrickett/ai-assisted-engineering
 
-⭐ 444 · 推送 2026-03-13 · [GitHub](https://github.com/JohnCrickett/ai-assisted-engineering) · 个人维护
+⭐ 445 · 推送 2026-03-13 · [GitHub](https://github.com/JohnCrickett/ai-assisted-engineering) · 个人维护
 
 **AI 辅助软件工程指南：面向工程师与工程负责人**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "JohnCrickett/ai-assisted-engineering 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 441 --> 445
-    line [442, 443, 444, 444]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 441 --> 446
+    line [442, 443, 444, 445]
 ```
 
-2026-11-21 442 → 2026-12-20 444（+2）
+2026-11-22 442 → 2026-12-21 445（+3）
 
 
 ---

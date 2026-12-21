@@ -1,6 +1,6 @@
 # hodgemann/mondo-music-video
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/hodgemann/mondo-music-video) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/hodgemann/mondo-music-video) · 组织维护
 
 **把歌曲渲染成音乐视频的分镜与组装工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hodgemann/mondo-music-video 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-20"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 20, 21, 21]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-21"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 20, 21, 22]
 ```
 
-2026-11-21 19 → 2026-12-20 21（+2）
+2026-11-22 19 → 2026-12-21 22（+3）
 
 
 ---

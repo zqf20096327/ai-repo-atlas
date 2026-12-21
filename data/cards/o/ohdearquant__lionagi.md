@@ -1,10 +1,10 @@
 # ohdearquant/lionagi
 
-⭐ 412 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
+⭐ 412 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ohdearquant/lionagi) · [官网](https://khive.ai) · 组织维护
 
-**Python 多智能体编排框架，提供 CLI、类型化状态与治理机制**
+**面向开发者的 Python 多智能体编排框架与 li CLI**
 
-lionagi 定位为受治理的多智能体编排框架：以 Python API（Branch/Session/flow/team）和 li CLI 构建智能体工作流，支持单智能体、并行扇出和由编排者规划 DAG 的多智能体流程。关键机制包括类型化可检查的会话状态、每次运行持久化到 ~/.lionagi/runs/ 并可恢复、按工具调用的权限策略与阻断破坏性命令的 guard hooks、git-worktree 沙箱。CLI 别名以子进程方式运行 Claude Code、Codex 等编程 CLI，与 API 模型在同一编排图中组合。附带 Lion Studio 本地 Web UI 与 Claude Code 插件市场。
+lionagi 是一个带治理机制的多智能体编排框架：用 Python 构建 typed、可检查状态的 agent 工作流，或通过 li CLI 运行单 agent、并行扇出与编排器规划 DAG 的流。关键机制包括：Branch/Session/flow/team 等概念组织会话与工作流、运行持久化到 ~/.lionagi/runs/ 并可恢复、按工具调用的权限策略与阻止破坏性命令的 guard hooks、git-worktree 沙箱。CLI 别名以子进程方式启动 provider 自带 CLI，可用订阅登录免 API key。Lion Studio 提供内置 Web UI。v1.0 计划于 2026 年 10 月底左右。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ lionagi 定位为受治理的多智能体编排框架：以 Python API（Branch/
 
 ## 能力要点
 
-- 类型化、可检查的会话状态，可序列化、持久化并恢复
-- li CLI 支持单智能体、并行 fan-out、DAG flow、定时任务与监控
-- 治理机制：每工具调用权限策略、guard hooks、git-worktree 沙箱
-- 内置 Lion Studio Web UI，支持 16 种语言
+- Python API 与 li CLI 双入口：单 agent、fanout、DAG flow、team 消息
+- 运行持久化到 ~/.lionagi/runs/，支持恢复、重连、监控与定时
+- 治理机制：工具调用权限策略、guard hooks、git-worktree 沙箱
+- CLI agent（Claude Code/Codex 等）与 API 模型在同一编排图中组合
 
 ## 适用场景
 
-- 用 Python 构建可持久化、可恢复的多智能体工作流
-- 将 Claude Code/Codex 等订阅式 CLI 与 API 模型组合到同一编排流程
-- 需要权限控制与命令阻断的智能体工具调用治理
-- 通过本地 Web UI 检查运行记录与审批智能体操作
+- 用 Python 编排多个 specialist agent 的 DAG 工作流
+- 在终端直接运行可恢复、可监控的单 agent 任务
+- 把订阅制 CLI agent 与 API 模型组合进同一流程
+- 需要工具调用权限控制与沙箱编辑的 agent 自动化
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ lionagi 定位为受治理的多智能体编排框架：以 Python API（Branch/
 ## 证据(README 行号)
 
 > L8: **lionagi is a governed multi-agent orchestration framework.** Build agent
-> L8: **lionagi is a governed multi-agent orchestration framework.** Build agent
 > L10: the terminal with the `li` CLI: single agents, parallel fan-outs, and DAG
+> L63: - **You own the loop.** Branches, sessions, and flows are ordinary Python
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ohdearquant/lionagi 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 411 --> 414
     line [413, 412, 412]
 ```
 
-2026-11-21 413 → 2026-12-20 412（-1）
+2026-11-22 413 → 2026-12-21 412（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `bfd572c61289` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `337dfed0d688` · [字段定义](../../DATASET.md)*

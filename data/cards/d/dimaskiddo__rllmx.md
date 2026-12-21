@@ -1,6 +1,6 @@
 # dimaskiddo/rllmx
 
-⭐ 3 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dimaskiddo/rllmx) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/dimaskiddo/rllmx) · 个人维护
 
 **面向 LLM 使用者的多提供商 API 网关：单一端点路由所有模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dimaskiddo/rllmx 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-02", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-02 3 → 2026-12-20 3（+0）
+2026-12-02 3 → 2026-12-21 4（+1）
 
 
 ---

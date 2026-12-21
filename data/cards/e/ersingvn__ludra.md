@@ -1,6 +1,6 @@
 # ersingvn/ludra
 
-⭐ 23 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
 
 **为 AI agent 设计的 2D/3D 游戏引擎：JSON 场景+自测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ersingvn/ludra 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-21 21 → 2026-12-20 23（+2）
+2026-11-22 21 → 2026-12-21 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # DobermanCore/Doberman-Core
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/DobermanCore/Doberman-Core) · [官网](https://pypi.org/project/doberman-core/) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/DobermanCore/Doberman-Core) · [官网](https://pypi.org/project/doberman-core/) · 组织维护
 
 **AI 编程 agent 的运行时守卫：拦截危险工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DobermanCore/Doberman-Core 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 239 --> 241
-    line [240, 240]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 239 --> 242
+    line [240, 241]
 ```
 
-2026-11-21 240 → 2026-12-20 240（+0）
+2026-11-22 240 → 2026-12-21 241（+1）
 
 
 ---

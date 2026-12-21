@@ -40,6 +40,18 @@
 > L3: > A portable, framework-agnostic **skill** that teaches any coding agent (Claude Code, Codex, Cursor, Aider, Hermes,
 > L11: **This repo is the *technique set* behind Headroom, distilled into a portable skill that any agent can apply *in-co
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "roman-ryzenadvanced/headroom-skill 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f4b53d6ca672` · [字段定义](../../DATASET.md)*

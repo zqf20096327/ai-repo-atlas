@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChongCyrus/Vibe-Mathematics 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 48 --> 53
-    line [49, 50, 52, 52]
+    title "ChongCyrus/Vibe-Mathematics 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 49 --> 53
+    line [50, 52, 52]
 ```
 
-2026-11-21 49 → 2026-12-20 52（+3）
+2026-11-22 50 → 2026-12-21 52（+2）
 
 
 ---

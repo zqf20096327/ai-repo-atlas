@@ -1,6 +1,6 @@
 # zinverno/veynrel
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护 · 中文 README
 
 **面向 Obsidian 笔记库的本地检查、语义检索与间隔重复插件**
 
@@ -47,12 +47,12 @@ Obsidian 插件，提供本地库检查（断链等结构问题）、语义搜�
 ```mermaid
 xychart-beta
     title "zinverno/veynrel 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-16", "2026-12-21"]
     y-axis "stars" 31 --> 36
     line [32, 34, 35, 35]
 ```
 
-2026-11-21 32 → 2026-12-20 35（+3）
+2026-11-22 32 → 2026-12-21 35（+3）
 
 
 ---

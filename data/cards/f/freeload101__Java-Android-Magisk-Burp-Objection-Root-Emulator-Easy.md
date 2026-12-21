@@ -1,6 +1,6 @@
 # freeload101/Java-Android-Magisk-Burp-Objection-Root-Emulator-Easy
 
-⭐ 284 · PowerShell · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/freeload101/Java-Android-Magisk-Burp-Objection-Root-Emulator-Easy) · [官网](http://JAMBOREE.rmccurdy.com) · 个人维护
+⭐ 284 · PowerShell · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/freeload101/Java-Android-Magisk-Burp-Objection-Root-Emulator-Easy) · [官网](http://JAMBOREE.rmccurdy.com) · 个人维护
 
 **给渗透测试者的免管理员 Windows 便携安全工具安装器**
 
@@ -46,12 +46,12 @@ JAMBOREE 是一个开源 PowerShell 脚本驱动的便携安装器：在无本�
 ```mermaid
 xychart-beta
     title "freeload101/Java-Android-Magisk-Burp-Objection-Root-Emulator-Easy 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-19", "2026-12-21"]
     y-axis "stars" 281 --> 285
     line [282, 283, 284, 284]
 ```
 
-2026-11-21 282 → 2026-12-20 284（+2）
+2026-11-22 282 → 2026-12-21 284（+2）
 
 
 ---

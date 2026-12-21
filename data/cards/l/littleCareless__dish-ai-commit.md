@@ -1,6 +1,6 @@
 # littleCareless/dish-ai-commit
 
-⭐ 163 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/littleCareless/dish-ai-commit) · [官网](https://554659.me/dish-commit-docs) · 个人维护 · 中文 README
+⭐ 164 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/littleCareless/dish-ai-commit) · [官网](https://554659.me/dish-commit-docs) · 个人维护 · 中文 README
 
 **面向开发者的 VSCode 扩展：AI 生成标准化 Git/SVN 提交信息**
 
@@ -45,12 +45,12 @@ VSCode 扩展，读取代码变更生成符合 Conventional Commits 规范的 Gi
 ```mermaid
 xychart-beta
     title "littleCareless/dish-ai-commit 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 162 --> 164
-    line [163, 163]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 162 --> 165
+    line [163, 164]
 ```
 
-2026-11-21 163 → 2026-12-20 163（+0）
+2026-11-22 163 → 2026-12-21 164（+1）
 
 
 ---

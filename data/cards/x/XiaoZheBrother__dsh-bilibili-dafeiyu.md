@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-bilibili-dafeiyu
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoZheBrother/dsh-bilibili-dafeiyu) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI 角色/Agent 运营 B 站账号的 DSH 插件工作台**
 
@@ -11,7 +11,7 @@ DeepSeek Harness（DSH）的 Bilibili 账号运营插件：绑定 B 站账号后
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

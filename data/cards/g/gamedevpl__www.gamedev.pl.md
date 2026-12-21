@@ -1,6 +1,6 @@
 # gamedevpl/www.gamedev.pl
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
+⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
 
 **AI agent 构建浏览器游戏并发布目录的开放平台**
 
@@ -46,12 +46,12 @@ gamedev.pl 的开源平台代码：用户写下几句话的游戏描述，平台
 ```mermaid
 xychart-beta
     title "gamedevpl/www.gamedev.pl 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-13", "2026-12-21"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-21 17 → 2026-12-20 19（+2）
+2026-11-22 17 → 2026-12-21 19（+2）
 
 
 ---

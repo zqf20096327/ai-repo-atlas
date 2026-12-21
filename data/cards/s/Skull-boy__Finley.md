@@ -1,6 +1,6 @@
 # Skull-boy/Finley
 
-⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Skull-boy/Finley) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Skull-boy/Finley) · 个人维护
 
 **Telegram 上的 AI 金融分析师：实时行情问答与研究提醒**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Skull-boy/Finley 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

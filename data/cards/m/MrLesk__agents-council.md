@@ -1,6 +1,6 @@
 # MrLesk/agents-council
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MrLesk/agents-council) · [官网](https://agents-council.com) · 个人维护
 
 **让多个终端 AI 编码 Agent 在群聊中协作讨论的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MrLesk/agents-council 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-21"]
     y-axis "stars" 74 --> 79
-    line [75, 76, 77, 78, 77, 77]
+    line [75, 76, 77, 78, 77, 78]
 ```
 
-2026-11-21 75 → 2026-12-20 77（+2）
+2026-11-22 75 → 2026-12-21 78（+3）
 
 
 ---

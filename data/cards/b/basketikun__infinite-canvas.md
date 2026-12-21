@@ -1,6 +1,6 @@
 # basketikun/infinite-canvas
 
-⭐ 11,322 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
+⭐ 11,345 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
 
 **AI 图片创作的开源无限画布工作台：生图、改图、视频生成与节点编排一体**
 
@@ -41,6 +41,18 @@
 > L17: 无限画布是一款面向图片创作的开源工作台。它把画布编排、AI 图片生成、参考图编辑、对话助手、提示词库和素材沉淀放在同一个界面里，适合用来探索视觉方案并连续迭代图片结果。
 > L86: - AI 创作：使用你配置的模型渠道，支持文生图、图生图、参考图编辑、文本问答、音频和视频生成。
 > L102: - **CLI 本地版（推荐）**：功能完整，作品和渠道凭据保存在本机目录，支持插件命令行管理，并可通过 MCP 让 Codex、Claude Code 等 AI 助手操作画布。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "basketikun/infinite-canvas 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 11320 --> 11347
+    line [11322, 11345]
+```
+
+2026-12-20 11,322 → 2026-12-21 11,345（+23）
 
 
 ---

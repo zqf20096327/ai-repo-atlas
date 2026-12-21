@@ -1,6 +1,6 @@
 # awesome-deepseekharness/awesome-deepseek-harness
 
-⭐ 58 · JavaScript · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
+⭐ 59 · JavaScript · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
 
 **DeepSeek Harness (dsh) 插件、工具与技能的社区双语精选目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awesome-deepseekharness/awesome-deepseek-harness 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 44 --> 59
-    line [45, 47, 48, 50, 53, 55, 58, 58]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 44 --> 60
+    line [45, 47, 48, 50, 53, 55, 58, 59]
 ```
 
-2026-11-21 45 → 2026-12-20 58（+13）
+2026-11-22 45 → 2026-12-21 59（+14）
 
 
 ---

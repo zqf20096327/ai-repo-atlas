@@ -1,6 +1,6 @@
 # worldbank/data360-mcp
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/worldbank/data360-mcp) · [官网](https://worldbank.github.io/data360-mcp/) · 组织维护
+⭐ 48 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/worldbank/data360-mcp) · [官网](https://worldbank.github.io/data360-mcp/) · 组织维护
 
 **世界银行 Data360 数据的 MCP 服务器，供 LLM agent 检索发展指标**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "worldbank/data360-mcp 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    title "worldbank/data360-mcp 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 44 --> 49
+    line [45, 46, 47, 48]
 ```
 
-2026-11-21 45 → 2026-12-20 47（+2）
+2026-11-22 45 → 2026-12-21 48（+3）
 
 
 ---

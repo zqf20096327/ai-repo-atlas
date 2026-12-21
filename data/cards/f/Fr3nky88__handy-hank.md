@@ -1,6 +1,6 @@
 # Fr3nky88/handy-hank
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Fr3nky88/handy-hank) · 个人维护
 
 **让前端编码代理规划、本地 LLM 在沙箱中执行任务的工具**
 
@@ -46,12 +46,12 @@ Handy Hank 是一个 Python CLI：编码代理（Claude Code、Codex CLI 等）�
 ```mermaid
 xychart-beta
     title "Fr3nky88/handy-hank 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 2 --> 9
-    line [3, 4, 7, 8, 8]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 2 --> 10
+    line [3, 4, 7, 8, 9]
 ```
 
-2026-12-06 3 → 2026-12-20 8（+5）
+2026-12-06 3 → 2026-12-21 9（+6）
 
 
 ---

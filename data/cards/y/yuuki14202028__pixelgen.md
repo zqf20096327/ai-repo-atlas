@@ -41,6 +41,18 @@
 > L55: |`train.py`|full UNet fine-tune, VAE latents cached, min-SNR weighting, resumable|
 > L62: |`space/app.py`|the Gradio demo on the Hub — text, sketch and tier-set tabs|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yuuki14202028/pixelgen 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e2378c6bbe4` · [字段定义](../../DATASET.md)*

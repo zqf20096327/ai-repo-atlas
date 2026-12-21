@@ -1,6 +1,6 @@
 # Akun-python/autumn-recruitment
 
-⭐ 327 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Akun-python/autumn-recruitment) · 个人维护 · 中文 README
+⭐ 328 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Akun-python/autumn-recruitment) · 个人维护 · 中文 README
 
 **面向秋招求职者的算法与大模型学习笔记仓库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Akun-python/autumn-recruitment 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 316 --> 328
-    line [317, 318, 319, 320, 321, 323, 324, 325, 326, 327]
+    title "Akun-python/autumn-recruitment 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 316 --> 329
+    line [317, 318, 319, 320, 321, 323, 324, 325, 326, 327, 328]
 ```
 
-2026-11-21 317 → 2026-12-20 327（+10）
+2026-11-22 317 → 2026-12-21 328（+11）
 
 
 ---

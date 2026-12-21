@@ -1,6 +1,6 @@
 # junforge-dev/voxplane
 
-⭐ 277 · Python · 推送 2026-12-18 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
+⭐ 277 · Python · 推送 2026-12-20 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
 
 **本地运行的 macOS/Windows DICOM 阅片器，浏览 CT/MR/PET 与分割**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "junforge-dev/voxplane 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-20"]
+    title "junforge-dev/voxplane 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 274 --> 313
-    line [308, 307, 308, 309, 310, 292, 277]
+    line [308, 307, 308, 309, 310, 292, 277, 277]
 ```
 
-2026-11-21 308 → 2026-12-20 277（-31）
+2026-11-22 308 → 2026-12-21 277（-31）
 
 
 ---

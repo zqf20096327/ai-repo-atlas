@@ -1,6 +1,6 @@
 # victoralcazardev/skills
 
-⭐ 17 · Shell · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/victoralcazardev/skills) · [官网](https://victoralcazar.com) · 个人维护
+⭐ 17 · Shell · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/victoralcazardev/skills) · [官网](https://victoralcazar.com) · 个人维护
 
 **为 AI 编码 agent 提供证据优先工作流的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "victoralcazardev/skills 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-10 17 → 2026-12-20 17（+0）
+2026-12-10 17 → 2026-12-21 17（+0）
 
 
 ---

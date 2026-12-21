@@ -1,6 +1,6 @@
 # 0p9b/TLDR
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
 
 **让 AI 编码代理输出简洁结果优先回复的提示词与安装器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0p9b/TLDR 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-21 22 → 2026-12-20 22（+0）
+2026-11-22 22 → 2026-12-21 23（+1）
 
 
 ---

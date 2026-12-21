@@ -1,6 +1,6 @@
 # th3nolo/openrouter-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/th3nolo/openrouter-mcp) · [官网](https://th3nolo.com/articles/openrouter-stateless-mcp-2026-07-28) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/th3nolo/openrouter-mcp) · [官网](https://th3nolo.com/articles/openrouter-stateless-mcp-2026-07-28) · 个人维护
 
 **面向 Claude Code 等 MCP 客户端的 OpenRouter 无状态 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "th3nolo/openrouter-mcp 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 13（-1）
 
 
 ---

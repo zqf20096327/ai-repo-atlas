@@ -1,6 +1,6 @@
 # asterisk-labs/rumi
 
-⭐ 61 · C · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
+⭐ 62 · C · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
 **面向 AI4EO 的无状态栅格存储：按需读取帧的 GeoTIFF 替代格式**
 
@@ -46,12 +46,12 @@ Rumi 将 Image 或 Cube 切分为独立压缩的 GeoZL 帧，索引存于轻量�
 ```mermaid
 xychart-beta
     title "asterisk-labs/rumi 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 9 --> 65
-    line [13, 46, 53, 55, 56, 57, 60, 61, 61]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 9 --> 66
+    line [13, 46, 53, 55, 56, 57, 60, 61, 62]
 ```
 
-2026-11-21 13 → 2026-12-20 61（+48）
+2026-11-22 13 → 2026-12-21 62（+49）
 
 
 ---

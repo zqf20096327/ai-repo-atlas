@@ -1,6 +1,6 @@
 # FareedKhan-dev/agentic-loop-engineering-course
 
-⭐ 68 · Jupyter Notebook · MIT · 推送 2026-06-29 · [GitHub](https://github.com/FareedKhan-dev/agentic-loop-engineering-course) · [官网](https://medium.com/@fareedkhandev/optimizing-agentic-system-using-loop-engineering-7966adad5835) · 个人维护
+⭐ 69 · Jupyter Notebook · MIT · 推送 2026-06-29 · [GitHub](https://github.com/FareedKhan-dev/agentic-loop-engineering-course) · [官网](https://medium.com/@fareedkhandev/optimizing-agentic-system-using-loop-engineering-7966adad5835) · 个人维护
 
 **18 个 notebook 的 agentic 循环工程课程：逐组件实测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/agentic-loop-engineering-course 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 63 --> 69
-    line [64, 65, 67, 68, 68]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 63 --> 70
+    line [64, 65, 67, 68, 69]
 ```
 
-2026-11-21 64 → 2026-12-20 68（+4）
+2026-11-22 64 → 2026-12-21 69（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # kodolaHQ/Ressac
 
-⭐ 7 · TypeScript · MPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/kodolaHQ/Ressac) · [官网](https://getressac.app) · 组织维护
+⭐ 7 · TypeScript · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kodolaHQ/Ressac) · [官网](https://getressac.app) · 组织维护
 
 **基于 Firefox 的 macOS 浏览器，可开启浏览代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kodolaHQ/Ressac 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-11-21 4 → 2026-12-20 7（+3）
+2026-11-22 4 → 2026-12-21 7（+3）
 
 
 ---

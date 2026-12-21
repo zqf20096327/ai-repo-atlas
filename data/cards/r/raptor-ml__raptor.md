@@ -1,6 +1,6 @@
 # raptor-ml/raptor
 
-⭐ 163 · Go · Apache-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/raptor-ml/raptor) · [官网](https://raptor.ml) · 组织维护
+⭐ 164 · Go · Apache-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/raptor-ml/raptor) · [官网](https://raptor.ml) · 组织维护
 
 **给数据科学家的特征工程平台：Python 研究代码编译为生产制品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raptor-ml/raptor 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 162 --> 164
-    line [163, 163]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 162 --> 165
+    line [163, 164]
 ```
 
-2026-11-21 163 → 2026-12-20 163（+0）
+2026-11-22 163 → 2026-12-21 164（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NoHarry/kmp-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护
+⭐ 17 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护
 
 **面向 Android 与 JVM 的可嵌入 agent 运行时**
 
@@ -41,6 +41,18 @@
 > L11: **An embeddable agent runtime (an agent harness) for Android and the JVM.** It runs a full agent loop inside your
 > L22: - **Tools.** Plain Kotlin functions (`functionTools`), any `ToolProvider`, and remote MCP servers over Streamable H
 > L88: |`agent-runtime`|The runtime and host facade (plain JVM): `AgentRuntimeBuilder`, OpenAI- and Anthropic-compatible m
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NoHarry/kmp-agent-runtime 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-20 17 → 2026-12-21 17（+0）
 
 
 ---

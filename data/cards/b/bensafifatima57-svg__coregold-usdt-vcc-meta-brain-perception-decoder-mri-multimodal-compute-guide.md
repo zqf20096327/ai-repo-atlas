@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bensafifatima57-svg/coregold-usdt-vcc-meta-brain-perception-decoder-mri-multimodal-compute-guide 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 0 --> 66
     line [5, 26, 29, 54, 61, 61]
 ```
 
-2026-12-14 5 → 2026-12-20 61（+56）
+2026-12-14 5 → 2026-12-21 61（+56）
 
 
 ---

@@ -1,6 +1,6 @@
 # IvanMurzak/Unreal-MCP
 
-⭐ 70 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 71 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
 
 **把 Unreal 编辑器接入 MCP AI 代理的游戏开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unreal-MCP 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 63 --> 71
-    line [64, 65, 66, 67, 69, 70, 70]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 63 --> 72
+    line [64, 65, 66, 67, 69, 70, 71]
 ```
 
-2026-11-21 64 → 2026-12-20 70（+6）
+2026-11-22 64 → 2026-12-21 71（+7）
 
 
 ---

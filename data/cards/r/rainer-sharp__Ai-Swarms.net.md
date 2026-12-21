@@ -1,6 +1,6 @@
 # rainer-sharp/Ai-Swarms.net
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
+⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
 
 **把多台机器上的本地模型组成 OpenAI 兼容的 P2P 模型群**
 
@@ -40,6 +40,18 @@
 > L22: **Local language models form a team – across computers, sites and people.** AI-Swarms.net connects the computers on
 > L50: **An LLM swarm, not an agent swarm.** “AI swarm” usually means a framework in which one program steers several agen
 > L56: - **One endpoint for all models:** OpenAI-compatible API at `http://127.0.0.1:7711/v1` for Open WebUI, IDEs and cod
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rainer-sharp/Ai-Swarms.net 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-20 3 → 2026-12-21 11（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # heripo-lab/llm-newsletter-kit-core
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
+⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
 
 **给开发者的 LLM 通讯自动化框架：抓取→分析→生成全流程**
 
@@ -46,12 +46,12 @@ TypeScript/ESM 的 type-first 工具包，编排爬取、LLM 分析、内容生�
 ```mermaid
 xychart-beta
     title "heripo-lab/llm-newsletter-kit-core 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-21 51 → 2026-12-20 51（+0）
+2026-11-22 51 → 2026-12-21 51（+0）
 
 
 ---

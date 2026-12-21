@@ -1,6 +1,6 @@
 # eraygdev/reta-toolkit
 
-⭐ 3 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eraygdev/reta-toolkit) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eraygdev/reta-toolkit) · 个人维护
 
 **为开发者提供项目脚手架、密钥扫描与 AI 上下文导出的 CLI 工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eraygdev/reta-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-20 3（+0）
+2026-12-12 3 → 2026-12-21 3（+0）
 
 
 ---

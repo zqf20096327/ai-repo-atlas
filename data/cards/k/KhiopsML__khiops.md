@@ -1,6 +1,6 @@
 # KhiopsML/khiops
 
-⭐ 80 · C++ · BSD-3-Clause-Clear · 推送 2026-12-18 · [GitHub](https://github.com/KhiopsML/khiops) · [官网](https://khiops.org) · 组织维护
+⭐ 81 · C++ · BSD-3-Clause-Clear · 推送 2026-12-20 · [GitHub](https://github.com/KhiopsML/khiops) · [官网](https://khiops.org) · 组织维护
 
 **面向数据科学的监督/无监督 AutoML 工具套件**
 
@@ -43,12 +43,12 @@ Khiops 是一个 AutoML 套件，覆盖监督学习与无监督学习任务，�
 ```mermaid
 xychart-beta
     title "KhiopsML/khiops 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 80]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 78 --> 82
+    line [79, 80, 81]
 ```
 
-2026-11-21 79 → 2026-12-20 80（+1）
+2026-11-22 79 → 2026-12-21 81（+2）
 
 
 ---

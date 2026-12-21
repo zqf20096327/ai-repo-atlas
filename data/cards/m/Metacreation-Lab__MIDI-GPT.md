@@ -1,6 +1,6 @@
 # Metacreation-Lab/MIDI-GPT
 
-⭐ 134 · C++ · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Metacreation-Lab/MIDI-GPT) · [官网](https://metacreation-lab.github.io/MIDI-GPT/) · 组织维护
+⭐ 135 · C++ · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Metacreation-Lab/MIDI-GPT) · [官网](https://metacreation-lab.github.io/MIDI-GPT/) · 组织维护
 
 **多轨符号音乐生成的 GPT-2 transformer 库，支持属性可控补全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Metacreation-Lab/MIDI-GPT 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 120 --> 135
-    line [121, 122, 123, 124, 131, 132, 133, 134, 134]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 120 --> 136
+    line [121, 122, 123, 124, 131, 132, 133, 134, 135]
 ```
 
-2026-11-21 121 → 2026-12-20 134（+13）
+2026-11-22 121 → 2026-12-21 135（+14）
 
 
 ---

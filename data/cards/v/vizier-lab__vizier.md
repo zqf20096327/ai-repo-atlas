@@ -1,6 +1,6 @@
 # vizier-lab/vizier
 
-⭐ 29 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
+⭐ 29 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
 
 **自托管的多 agent 运行时：多渠道接入、记忆与身份管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vizier-lab/vizier 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-21"]
     y-axis "stars" 18 --> 32
     line [19, 30, 31, 29, 29]
 ```
 
-2026-11-21 19 → 2026-12-20 29（+10）
+2026-11-22 19 → 2026-12-21 29（+10）
 
 
 ---

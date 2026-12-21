@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/qnabot-on-aws
 
-⭐ 449 · JavaScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/aws-solutions-library-samples/qnabot-on-aws) · [官网](https://aws.amazon.com/solutions/implementations/aws-qnabot) · 组织维护
+⭐ 450 · JavaScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/aws-solutions-library-samples/qnabot-on-aws) · [官网](https://aws.amazon.com/solutions/implementations/aws-qnabot) · 组织维护
 
 **AWS 上的多渠道多语言问答聊天机器人部署方案**
 
@@ -46,12 +46,12 @@ QnABot on AWS 是部署在 AWS 账户内的对话式问答方案：通过 CloudF
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/qnabot-on-aws 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 447 --> 450
-    line [448, 449, 449]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 447 --> 451
+    line [448, 449, 450]
 ```
 
-2026-11-21 448 → 2026-12-20 449（+1）
+2026-11-22 448 → 2026-12-21 450（+2）
 
 
 ---

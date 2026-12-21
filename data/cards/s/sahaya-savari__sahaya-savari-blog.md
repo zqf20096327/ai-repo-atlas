@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sahaya-savari/sahaya-savari-blog 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 56 --> 59
-    line [58, 57, 57]
+    title "sahaya-savari/sahaya-savari-blog 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
 ```
 
-2026-11-21 58 → 2026-12-20 57（-1）
+2026-11-22 57 → 2026-12-21 57（+0）
 
 
 ---

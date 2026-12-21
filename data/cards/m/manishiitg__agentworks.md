@@ -1,6 +1,6 @@
 # manishiitg/agentworks
 
-⭐ 16 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/manishiitg/agentworks) · [官网](https://agentworkshq.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **目标驱动 AI agent 平台：给目标与指标，agent 持续运行直至达标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

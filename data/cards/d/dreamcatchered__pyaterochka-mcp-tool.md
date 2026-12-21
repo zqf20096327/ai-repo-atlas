@@ -1,6 +1,6 @@
 # dreamcatchered/pyaterochka-mcp-tool
 
-⭐ 13 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dreamcatchered/pyaterochka-mcp-tool) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/dreamcatchered/pyaterochka-mcp-tool) · 个人维护
 
 **把 Pyaterochka 超市目录变成 LLM 可调用的 MCP 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dreamcatchered/pyaterochka-mcp-tool 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-10", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-21 10 → 2026-12-20 13（+3）
+2026-11-22 10 → 2026-12-21 14（+4）
 
 
 ---

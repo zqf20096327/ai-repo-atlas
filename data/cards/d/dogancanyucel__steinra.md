@@ -1,6 +1,6 @@
 # dogancanyucel/steinra
 
-⭐ 4 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/dogancanyucel/steinra) · [官网](https://stonefoldstudio.com) · 个人维护
+⭐ 5 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/dogancanyucel/steinra) · [官网](https://stonefoldstudio.com) · 个人维护
 
 **macOS/Windows 菜单栏资源管理器：让 AI 代理重任务排队不卡机**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dogancanyucel/steinra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-10", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-10 4 → 2026-12-20 4（+0）
+2026-12-10 4 → 2026-12-21 5（+1）
 
 
 ---

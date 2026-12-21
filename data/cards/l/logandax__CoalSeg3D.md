@@ -1,6 +1,6 @@
 # logandax/CoalSeg3D
 
-⭐ 24 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/logandax/CoalSeg3D) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/logandax/CoalSeg3D) · 个人维护
 
 **煤层 CT 三维裂隙分割模型与训练推理工具**
 
@@ -44,13 +44,13 @@ CoalSeg3D 对煤岩 X 射线 CT 体数据中的裂隙进行三维分割：先学
 
 ```mermaid
 xychart-beta
-    title "logandax/CoalSeg3D 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4 --> 25
-    line [5, 10, 19, 24]
+    title "logandax/CoalSeg3D 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 27
+    line [5, 10, 19, 24, 25]
 ```
 
-2026-12-16 5 → 2026-12-20 24（+19）
+2026-12-16 5 → 2026-12-21 25（+20）
 
 
 ---

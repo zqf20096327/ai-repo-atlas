@@ -1,6 +1,6 @@
 # jush-ai/jush
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
+⭐ 33 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
 
 **自托管网页版 AI agent：一台服务器承载对话并调度多台机器**
 
@@ -11,7 +11,7 @@ Jush 是自托管在自有服务器上的网页 AI agent：浏览器访问，服
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Jush 是自托管在自有服务器上的网页 AI agent：浏览器访问，服
 ```mermaid
 xychart-beta
     title "jush-ai/jush 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 31 --> 34
+    line [32, 33, 33]
 ```
 
-2026-11-21 31 → 2026-12-20 33（+2）
+2026-11-22 32 → 2026-12-21 33（+1）
 
 
 ---

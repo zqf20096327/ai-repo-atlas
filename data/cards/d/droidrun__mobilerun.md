@@ -1,6 +1,6 @@
 # droidrun/mobilerun
 
-⭐ 10,410 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
+⭐ 10,422 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/droidrun/mobilerun) · [官网](https://mobilerun.ai/framework) · 组织维护
 
 **给 AI agent 一部手机：Android/iOS 自动化框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "droidrun/mobilerun 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 10245 --> 10425
-    line [10260, 10269, 10270, 10288, 10323, 10369, 10395, 10410]
+    title "droidrun/mobilerun 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 10244 --> 10438
+    line [10260, 10269, 10270, 10288, 10323, 10369, 10395, 10410, 10422]
 ```
 
-2026-12-13 10,260 → 2026-12-20 10,410（+150）
+2026-12-13 10,260 → 2026-12-21 10,422（+162）
 
 
 ---

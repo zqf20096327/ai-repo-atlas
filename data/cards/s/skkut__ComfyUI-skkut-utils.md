@@ -1,6 +1,6 @@
 # skkut/ComfyUI-skkut-utils
 
-⭐ 21 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
 
 **为 ComfyUI 用户提供一批一体化安装的实用自定义节点**
 
@@ -41,6 +41,18 @@
 > L5: **ComfyUI-skkut-utils** is a single-repo collection of small, practical utilities for ComfyUI. Instead of maintainin
 > L20: - **Install once, get everything** — one `git clone` or install from the Comfy Registry, restart, done. No build st
 > L24: Compatible with ComfyUI in the browser and the ComfyUI Desktop app, on Windows, macOS and Linux. MIT-licensed.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skkut/ComfyUI-skkut-utils 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-20 21 → 2026-12-21 21（+0）
 
 
 ---

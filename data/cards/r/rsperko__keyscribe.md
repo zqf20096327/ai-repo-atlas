@@ -1,6 +1,6 @@
 # rsperko/keyscribe
 
-⭐ 18 · Swift · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/rsperko/keyscribe) · [官网](https://rsperko.github.io/keyscribe/) · 个人维护
+⭐ 18 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/rsperko/keyscribe) · [官网](https://rsperko.github.io/keyscribe/) · 个人维护
 
 **macOS 本地语音听写应用：设备端识别、无遥测**
 
@@ -46,12 +46,12 @@ macOS 菜单栏听写应用：按住 Fn(Globe) 键说话，松开后将文本插
 ```mermaid
 xychart-beta
     title "rsperko/keyscribe 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 13 --> 19
     line [14, 15, 16, 17, 18, 18]
 ```
 
-2026-11-21 14 → 2026-12-20 18（+4）
+2026-11-22 14 → 2026-12-21 18（+4）
 
 
 ---

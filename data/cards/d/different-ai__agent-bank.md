@@ -1,6 +1,6 @@
 # different-ai/agent-bank
 
-⭐ 257 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/different-ai/agent-bank) · [官网](https://zerofinance.ai) · 组织维护
+⭐ 256 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/different-ai/agent-bank) · [官网](https://zerofinance.ai) · 组织维护
 
 **面向 AI agent 的 CLI 优先银行服务：开票、转账、对账**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "different-ai/agent-bank 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 255 --> 258
-    line [256, 257, 257]
+    line [256, 257, 256]
 ```
 
-2026-11-21 256 → 2026-12-20 257（+1）
+2026-11-22 256 → 2026-12-21 256（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # callstackincubator/cali
 
-⭐ 993 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/callstackincubator/cali) · 组织维护
+⭐ 992 · TypeScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/callstackincubator/cali) · 组织维护
 
 **面向 React Native 团队的 AI agent CLI：QA、代码审查与实现流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "callstackincubator/cali 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 991 --> 995
-    line [993, 994, 993, 992, 993, 993]
+    line [993, 994, 993, 992, 993, 992]
 ```
 
-2026-11-21 993 → 2026-12-20 993（+0）
+2026-11-22 993 → 2026-12-21 992（-1）
 
 
 ---

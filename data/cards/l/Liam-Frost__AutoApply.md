@@ -1,6 +1,6 @@
 # Liam-Frost/AutoApply
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Liam-Frost/AutoApply) · 个人维护 · 中文 README
+⭐ 77 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Liam-Frost/AutoApply) · 个人维护 · 中文 README
 
 **求职者本地运行的 AI 投递 Agent：找职位、打分、填表、追踪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Liam-Frost/AutoApply 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21"]
     y-axis "stars" 57 --> 120
     line [62, 63, 114, 115, 83, 84, 77, 77]
 ```
 
-2026-11-21 62 → 2026-12-20 77（+15）
+2026-11-22 62 → 2026-12-21 77（+15）
 
 
 ---

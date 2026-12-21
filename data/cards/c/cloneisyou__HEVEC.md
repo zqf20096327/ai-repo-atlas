@@ -41,6 +41,18 @@
 > L45: It allows personal AI agents (e.g., OpenClaw-style copilots, long-term memory systems) to retrieve relevant context
 > L114: - CMake ≥ 3.21, C++20 toolchain with OpenMP and OpenSSL dev headers (clang‑17/llvm from `server/conda/HEVEC-dev.ym
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cloneisyou/HEVEC 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-20 21 → 2026-12-21 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `caaad6423ae1` · [字段定义](../../DATASET.md)*

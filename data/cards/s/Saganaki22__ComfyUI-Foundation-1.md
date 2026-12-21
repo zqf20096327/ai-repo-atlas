@@ -45,12 +45,12 @@ Foundation-1 结构化文本转采样扩散模型的 ComfyUI 自定义节点封�
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-Foundation-1 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-21 111 → 2026-12-20 111（+0）
+2026-11-22 111 → 2026-12-21 111（+0）
 
 
 ---

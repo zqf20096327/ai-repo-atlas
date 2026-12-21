@@ -1,6 +1,6 @@
 # ybh-ybh/know-where
 
-⭐ 90 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/ybh-ybh/know-where) · [官网](https://ybh-ybh.github.io/know-where/) · 个人维护 · 中文 README
+⭐ 91 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/ybh-ybh/know-where) · [官网](https://ybh-ybh.github.io/know-where/) · 个人维护 · 中文 README
 
 **把链接发给飞书机器人，AI 自动提取总结并归档知识库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ybh-ybh/know-where 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-20"]
+    title "ybh-ybh/know-where 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 89 --> 104
-    line [101, 102, 103, 94, 90]
+    line [101, 102, 103, 94, 90, 91]
 ```
 
-2026-11-21 101 → 2026-12-20 90（-11）
+2026-11-22 101 → 2026-12-21 91（-10）
 
 
 ---

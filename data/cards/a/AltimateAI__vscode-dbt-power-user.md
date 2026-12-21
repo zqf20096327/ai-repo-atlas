@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AltimateAI/vscode-dbt-power-user 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
+    title "AltimateAI/vscode-dbt-power-user 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-20", "2026-12-21"]
     y-axis "stars" 584 --> 587
-    line [586, 585, 586]
+    line [586, 585, 586, 586]
 ```
 
-2026-11-21 586 → 2026-12-20 586（+0）
+2026-11-22 586 → 2026-12-21 586（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CreativeMindstorms/AI-LEGO-PixelArt-Robot 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-21 60 → 2026-12-20 60（+0）
+2026-11-22 60 → 2026-12-21 60（+0）
 
 
 ---

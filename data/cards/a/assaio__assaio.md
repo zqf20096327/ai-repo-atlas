@@ -45,13 +45,13 @@ Go 编写的单二进制 CLI（assaio-agent），内嵌 SQLite，读取 Claude C
 
 ```mermaid
 xychart-beta
-    title "assaio/assaio 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "assaio/assaio 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 37 --> 40
-    line [39, 38]
+    line [39, 38, 38]
 ```
 
-2026-11-21 39 → 2026-12-20 38（-1）
+2026-11-22 39 → 2026-12-21 38（-1）
 
 
 ---

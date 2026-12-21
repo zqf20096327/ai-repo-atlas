@@ -1,6 +1,6 @@
 # Lam810/visual-document-rag
 
-⭐ 14 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Lam810/visual-document-rag) · [官网](https://u273179-9099-b42eb921.nmb1.seetacloud.com:8443) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Lam810/visual-document-rag) · [官网](https://u273179-9099-b42eb921.nmb1.seetacloud.com:8443) · 个人维护 · 中文 README
 
 **面向视觉富文档（PDF 版式/公式/表格）的 RAG 问答系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lam810/visual-document-rag 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

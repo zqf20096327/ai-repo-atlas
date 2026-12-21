@@ -1,6 +1,6 @@
 # Carm1ne6/jailbreak-every-ai
 
-⭐ 190 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
+⭐ 201 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
 
 **为本地 AI 编码代理写入越狱提示词的 CLI 工具，可逐字节还原**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Carm1ne6/jailbreak-every-ai 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 29 --> 204
-    line [43, 82, 111, 122, 126, 146, 179, 190]
+    title "Carm1ne6/jailbreak-every-ai 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 28 --> 216
+    line [43, 82, 111, 122, 126, 146, 179, 190, 201]
 ```
 
-2026-12-13 43 → 2026-12-20 190（+147）
+2026-12-13 43 → 2026-12-21 201（+158）
 
 
 ---

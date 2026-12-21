@@ -1,6 +1,6 @@
 # drmikecrypto/WebSearchFree
 
-⭐ 12 · C++ · MIT · 推送 2026-09-08 · [GitHub](https://github.com/drmikecrypto/WebSearchFree) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-09-08 · [GitHub](https://github.com/drmikecrypto/WebSearchFree) · 个人维护
 
 **自托管无密钥网页搜索+提取 API，供 AI 代理与 RAG 接入**
 
@@ -46,12 +46,12 @@ C++ 实现的本地元搜索服务：聚合 DuckDuckGo HTML、Brave Search HTML�
 ```mermaid
 xychart-beta
     title "drmikecrypto/WebSearchFree 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-21 10 → 2026-12-20 12（+2）
+2026-11-22 10 → 2026-12-21 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # trustabl/agent-dashboard
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/trustabl/agent-dashboard) · [官网](https://www.trustabl.ai) · 组织维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/trustabl/agent-dashboard) · [官网](https://www.trustabl.ai) · 组织维护
 
 **本地单用户 Web 仪表盘：对 agent 仓库运行可靠性扫描与网络探测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "trustabl/agent-dashboard 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-19", "2026-12-21"]
     y-axis "stars" 61 --> 69
     line [62, 67, 66, 67, 68, 68]
 ```
 
-2026-11-21 62 → 2026-12-20 68（+6）
+2026-11-22 62 → 2026-12-21 68（+6）
 
 
 ---

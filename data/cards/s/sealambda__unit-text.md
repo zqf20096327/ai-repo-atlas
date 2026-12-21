@@ -39,6 +39,18 @@ unit-text 把单元测试概念应用到文章写作：用户先通过 ideate �
 > L27: `unit-text` applies the concept of unit tests to prose. You are the one writing, the LLM is just your critic.
 > L31: Then, you start writing and iterating on your draft. `unit-text` gives you feedback: you run _tests_
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sealambda/unit-text 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-20 43 → 2026-12-21 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `61d7ac2725e6` · [字段定义](../../DATASET.md)*

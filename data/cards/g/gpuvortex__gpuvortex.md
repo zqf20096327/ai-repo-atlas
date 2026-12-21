@@ -1,6 +1,6 @@
 # gpuvortex/gpuvortex
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gpuvortex/gpuvortex) · [官网](https://gpuvortex.ai) · 组织维护 · 中文 README
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/gpuvortex/gpuvortex) · [官网](https://gpuvortex.ai) · 组织维护 · 中文 README
 
 **面向基础设施团队的 NVIDIA Dynamo Kubernetes 控制平面与运维界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gpuvortex/gpuvortex 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-17 5 → 2026-12-20 5（+0）
+2026-12-17 5 → 2026-12-21 5（+0）
 
 
 ---

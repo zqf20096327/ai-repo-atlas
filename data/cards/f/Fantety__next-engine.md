@@ -1,6 +1,6 @@
 # Fantety/next-engine
 
-⭐ 26 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Fantety/next-engine) · [官网](https://nextengine.net) · 个人维护 · 中文 README
+⭐ 27 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Fantety/next-engine) · [官网](https://nextengine.net) · 个人维护 · 中文 README
 
 **Godot 分支游戏引擎，内置编辑器 AI Agent 开发助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fantety/next-engine 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
     y-axis "stars" 25 --> 28
-    line [27, 26, 26]
+    line [27, 26, 27]
 ```
 
-2026-11-21 27 → 2026-12-20 26（-1）
+2026-11-22 27 → 2026-12-21 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dondetir/NeuralBridge_mcp
 
-⭐ 51 · Kotlin · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/dondetir/NeuralBridge_mcp) · [官网](https://dondetir.github.io/NeuralBridge_mcp/) · 个人维护
+⭐ 52 · Kotlin · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/dondetir/NeuralBridge_mcp) · [官网](https://dondetir.github.io/NeuralBridge_mcp/) · 个人维护
 
 **MCP 服务器：让 AI agent 直接控制 Android 设备执行自动化操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dondetir/NeuralBridge_mcp 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-21"]
     y-axis "stars" 49 --> 53
-    line [50, 51, 52, 51, 51]
+    line [50, 51, 52, 51, 52]
 ```
 
-2026-11-21 50 → 2026-12-20 51（+1）
+2026-11-22 50 → 2026-12-21 52（+2）
 
 
 ---

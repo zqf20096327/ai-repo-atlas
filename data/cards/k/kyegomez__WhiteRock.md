@@ -1,6 +1,6 @@
 # kyegomez/WhiteRock
 
-⭐ 45 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/WhiteRock) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyegomez/WhiteRock) · 个人维护
 
 **自动化 VC 投资流程的多 agent 系统：触达、尽调、决策、监控**
 
@@ -46,12 +46,12 @@ WhiteRock 是一个以 Python 包（pip3 install whiterock）形式提供的自�
 ```mermaid
 xychart-beta
     title "kyegomez/WhiteRock 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-21 45 → 2026-12-20 45（+0）
+2026-11-22 45 → 2026-12-21 45（+0）
 
 
 ---

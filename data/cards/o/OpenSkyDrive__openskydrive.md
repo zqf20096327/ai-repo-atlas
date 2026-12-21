@@ -1,6 +1,6 @@
 # OpenSkyDrive/openskydrive
 
-⭐ 100 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](https://openskydrive.com) · 个人维护
+⭐ 106 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](https://openskydrive.com) · 个人维护
 
 **macOS 语音助手：看屏幕、听指令、代为操作鼠标键盘**
 
@@ -45,13 +45,13 @@ Rust 编写的 macOS 开源语音助手，无聊天窗口、无唤醒词：启�
 
 ```mermaid
 xychart-beta
-    title "OpenSkyDrive/openskydrive 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 108
-    line [11, 80, 100]
+    title "OpenSkyDrive/openskydrive 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 115
+    line [11, 80, 100, 106]
 ```
 
-2026-12-18 11 → 2026-12-20 100（+89）
+2026-12-18 11 → 2026-12-21 106（+95）
 
 
 ---

@@ -1,10 +1,10 @@
 # xorbitsai/inference
 
-⭐ 9,733 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护 · 中文 README
+⭐ 9,733 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/xorbitsai/inference) · [官网](https://inference.readthedocs.io) · 组织维护
 
-**分布式模型推理平台：本地到集群部署多模态模型并提供 OpenAI 兼容 API**
+**分布式模型推理平台：从本地到集群部署并服务多模态模型**
 
-Xinference 是开源分布式推理平台，内置 400+ 模型覆盖语言、视觉、嵌入、重排、图像、音频、视频及实验性的决策、3D 与世界生成模型，支持注册自定义模型（含 Flexible 类型的传统 ML 模型）。可选用 vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX 等引擎，在 CPU、GPU、Apple Silicon 及 MLU 上运行，支持单机到多 worker 分布式部署与 prefill/decode 分离。通过 Web UI、CLI、Python SDK 管理模型，以 OpenAI/Anthropic 兼容端点对外服务。另提供含高可用、权限治理、可观测性的 Xinference Enterprise 商业版。
+Xinference 是开源分布式推理平台，内置 400+ 模型目录，覆盖语言、视觉、嵌入、重排序、图像、音频、视频、决策、3D 生成等类型，并支持注册自定义模型。用户可通过 Web UI、CLI 或 Python SDK 管理部署，引擎可选 vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX 等，经 OpenAI/Anthropic 兼容端点对外服务，支持单机到多 worker 的分布式运行与 P/D 分离。安装方式包括 pip、一键安装器、Docker 与 Kubernetes。另有企业版提供高可用与安全治理等能力。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Xinference 是开源分布式推理平台，内置 400+ 模型覆盖语言、视
 
 ## 能力要点
 
-- 400+ 内置模型目录，支持注册自定义与 Flexible 传统 ML 模型
-- 多引擎可选：vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX
-- OpenAI/Anthropic 兼容端点，含流式与工具调用
-- Web UI 内置模型性能基准测试（吞吐、TTFT、TPOT）
+- 内置 400+ 模型目录，支持注册自定义与传统 ML 模型（Flexible 类型）
+- 多引擎可选：vLLM、SGLang、TRT-LLM、Transformers、llama.cpp、MLX、Strata
+- OpenAI/Anthropic 兼容端点，支持流式与 tool calling
+- Web UI 内置模型性能基准测试（吞吐、首 token 延迟等）
 
 ## 适用场景
 
-- 在笔记本或分布式集群上部署并服务多种模态模型
-- 为应用提供 OpenAI 兼容 API 接入点
-- 用 Web UI 管理模型部署并做并发性能对比
-- 在异构硬件（CPU/GPU/Apple Silicon/MLU）上运行推理
+- 在本地或分布式集群上自托管多种类型模型
+- 通过 OpenAI 兼容 API 给应用接入模型
+- 在 Web UI 中对运行中的模型做吞吐与延迟基准测试
+- 将自有模型（含传统 ML）注册为可服务端点
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Xinference 是开源分布式推理平台，内置 400+ 模型覆盖语言、视
 
 > L3: **Xinference (Xorbits Inference) is an open-source distributed inference platform.**
 > L5: Deploy and run models on heterogeneous hardware, from a local machine to a distributed cluster. Xinference includes 
-> L67: |Engines and hardware|Choose vLLM, SGLang, TRT-LLM, Transformers, llama.cpp, or MLX for supported LLMs. Hardware su
+> L67: |Engines and hardware|Choose vLLM, SGLang, TRT-LLM, Transformers, llama.cpp, MLX, or Strata for supported LLMs. Har
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xorbitsai/inference 星数(近 24 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9660 --> 9739
-    line [9666, 9667, 9668, 9667, 9670, 9674, 9676, 9680, 9684, 9686, 9694, 9698, 9704, 9707, 9712, 9716, 9718, 9719, 9720, 9723, 9725, 9727, 9730, 9733]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 9661 --> 9739
+    line [9667, 9668, 9667, 9670, 9674, 9676, 9680, 9684, 9686, 9694, 9698, 9704, 9707, 9712, 9716, 9718, 9719, 9720, 9723, 9725, 9727, 9730, 9733, 9733]
 ```
 
-2026-11-21 9,666 → 2026-12-20 9,733（+67）
+2026-11-22 9,667 → 2026-12-21 9,733（+66）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `6e6668344242` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `173df2e0971d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # theagentplane/tokenops
 
-⭐ 85 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
 **为多智能体运行的 token 消耗设预算并在每次模型调用前强制执行**
 
@@ -46,12 +46,12 @@ TokenOps 以单个完整 agent 运行为治理单位：为整个工作流设定�
 ```mermaid
 xychart-beta
     title "theagentplane/tokenops 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 83 --> 86
     line [84, 85, 85]
 ```
 
-2026-11-21 84 → 2026-12-20 85（+1）
+2026-11-22 84 → 2026-12-21 85（+1）
 
 
 ---

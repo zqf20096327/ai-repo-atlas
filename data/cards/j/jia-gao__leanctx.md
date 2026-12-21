@@ -1,6 +1,6 @@
 # jia-gao/leanctx
 
-⭐ 323 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/jia-gao/leanctx) · 个人维护
+⭐ 324 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/jia-gao/leanctx) · 个人维护
 
 **生产级 LLM 应用的 prompt 压缩 SDK：不改代码削减输入 token**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jia-gao/leanctx 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-13", "2026-12-19", "2026-12-20"]
+    title "jia-gao/leanctx 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-19", "2026-12-21"]
     y-axis "stars" 322 --> 326
-    line [323, 324, 325, 324, 323, 323]
+    line [324, 325, 324, 323, 324]
 ```
 
-2026-11-21 323 → 2026-12-20 323（+0）
+2026-11-22 324 → 2026-12-21 324（+0）
 
 
 ---

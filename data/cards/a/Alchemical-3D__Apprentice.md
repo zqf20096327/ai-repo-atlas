@@ -1,6 +1,6 @@
 # Alchemical-3D/Apprentice
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · [官网](https://pypi.org/project/apprentice-mcp/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Alchemical-3D/Apprentice) · [官网](https://pypi.org/project/apprentice-mcp/) · 个人维护
 
 **为云端 AI 编码助手降压的本地 MCP sidecar：缩减负载与配额消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alchemical-3D/Apprentice 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-20"]
+    x-axis ["2026-12-09", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-20 4（+0）
+2026-12-09 4 → 2026-12-21 4（+0）
 
 
 ---

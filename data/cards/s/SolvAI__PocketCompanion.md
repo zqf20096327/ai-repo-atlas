@@ -46,12 +46,12 @@ Android 端的离线 AI 伴侣应用：LLM（Gemma 4 E2B，经 llama.cpp 本地�
 ```mermaid
 xychart-beta
     title "SolvAI/PocketCompanion 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-20 3（+0）
+2026-12-19 3 → 2026-12-21 3（+0）
 
 
 ---

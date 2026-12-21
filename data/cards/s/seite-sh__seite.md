@@ -1,6 +1,6 @@
 # seite-sh/seite
 
-⭐ 31 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/seite-sh/seite) · [官网](https://seite.sh) · 组织维护
+⭐ 30 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/seite-sh/seite) · [官网](https://seite.sh) · 组织维护
 
 **可由编码代理端到端操作的静态站点生成器（Rust 单二进制）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "seite-sh/seite 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 29 --> 32
+    line [31, 30]
 ```
 
-2026-11-21 31 → 2026-12-20 31（+0）
+2026-11-22 31 → 2026-12-21 30（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D-Music
 
-⭐ 3 · Python · 推送 2026-12-15 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Music) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-15 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Music) · 个人维护 · 中文 README
 
 **ComfyUI 全中文 AI 音乐生成工作流插件，一键出成品歌**
 
@@ -33,6 +33,18 @@
 ## 场景标签
 
  · 领域:AI 音乐生成/创作工具
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JGRFW/comfyui-AICG3D-Music 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

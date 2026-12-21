@@ -47,12 +47,12 @@ Wisdom 通过 hooks/扩展接收 Claude Code、Codex CLI 和 Pi 的会话事件�
 ```mermaid
 xychart-beta
     title "wisdomlayer/wisdom 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-21"]
     y-axis "stars" 34 --> 37
     line [35, 36, 36]
 ```
 
-2026-12-03 35 → 2026-12-20 36（+1）
+2026-12-03 35 → 2026-12-21 36（+1）
 
 
 ---

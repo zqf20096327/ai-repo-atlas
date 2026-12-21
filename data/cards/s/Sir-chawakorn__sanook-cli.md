@@ -42,6 +42,18 @@ TypeScript 编写的终端编码 agent：prompt→LLM→工具调用循环，提
 > L140: prompt → LLM → tool call → result → loop → answer
 > L143: Wrapped in the things real work needs: a permission gate, **structured memory across sessions**, a long-running ga
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sir-chawakorn/sanook-cli 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ff556369db8` · [字段定义](../../DATASET.md)*

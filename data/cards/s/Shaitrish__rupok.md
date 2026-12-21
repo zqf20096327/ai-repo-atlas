@@ -1,6 +1,6 @@
 # Shaitrish/rupok
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
 
 **面向教师的开源智能白板，内置自有 AI 与 MCP 桥接**
 
@@ -41,6 +41,18 @@
 > L4: An open-source smartboard and online-class board for teachers. Other boards save what you write; Rupok understands i
 > L87: |✅|Magic pen and the AI menu with any AI: Claude, ChatGPT, Gemini, Grok, OpenRouter, Groq, DeepSeek, Mistral or a l
 > L98: The magic pen, Solve this and the AI button use your own key for any AI:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Shaitrish/rupok 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

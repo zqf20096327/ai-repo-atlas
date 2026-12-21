@@ -1,6 +1,6 @@
 # dimssrmdn01/market-pulse
 
-⭐ 14 · Python · 推送 2026-12-19 · [GitHub](https://github.com/dimssrmdn01/market-pulse) · [官网](https://dimss-market-pulse.streamlit.app/) · 个人维护
+⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/dimssrmdn01/market-pulse) · [官网](https://dimss-market-pulse.streamlit.app/) · 个人维护
 
 **双语宏观与金融市场仪表盘：行情追踪、FOMC 分析与 AI 鹰鸽评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dimssrmdn01/market-pulse 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

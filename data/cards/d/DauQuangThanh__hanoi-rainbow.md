@@ -45,12 +45,12 @@ Hanoi Rainbow 是一套 Spec-Driven Development 框架：通过 rainbow CLI 初�
 ```mermaid
 xychart-beta
     title "DauQuangThanh/hanoi-rainbow 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 18（+0）
 
 
 ---

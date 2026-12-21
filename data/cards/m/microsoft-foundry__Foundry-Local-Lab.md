@@ -1,6 +1,6 @@
 # microsoft-foundry/Foundry-Local-Lab
 
-⭐ 137 · C# · MIT · 推送 2026-12-13 · [GitHub](https://github.com/microsoft-foundry/Foundry-Local-Lab) · 组织维护
+⭐ 137 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft-foundry/Foundry-Local-Lab) · 组织维护
 
 **本地运行 LLM 构建 AI 应用的 Foundry Local 实操教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft-foundry/Foundry-Local-Lab 星数(近 9 点)"
-    x-axis ["2026-11-13", "2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 126 --> 138
-    line [127, 128, 129, 130, 131, 133, 134, 137, 137]
+    title "microsoft-foundry/Foundry-Local-Lab 星数(近 8 点)"
+    x-axis ["2026-11-14", "2026-11-19", "2026-11-20", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 127 --> 138
+    line [128, 129, 130, 131, 133, 134, 137, 137]
 ```
 
-2026-11-13 127 → 2026-12-20 137（+10）
+2026-11-14 128 → 2026-12-21 137（+9）
 
 
 ---

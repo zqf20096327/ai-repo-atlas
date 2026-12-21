@@ -1,6 +1,6 @@
 # shibing624/agentica
 
-⭐ 373 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
+⭐ 373 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/shibing624/agentica) · [官网](https://shibing624.github.io/agentica/) · 个人维护 · 中文 README
 
 **给个人用户的多终端 AI Agent 工作台与框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shibing624/agentica 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 365 --> 374
-    line [366, 367, 368, 367, 368, 369, 371, 372, 373, 373]
+    title "shibing624/agentica 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 366 --> 374
+    line [367, 368, 367, 368, 369, 371, 372, 373, 373]
 ```
 
-2026-11-21 366 → 2026-12-20 373（+7）
+2026-11-22 367 → 2026-12-21 373（+6）
 
 
 ---

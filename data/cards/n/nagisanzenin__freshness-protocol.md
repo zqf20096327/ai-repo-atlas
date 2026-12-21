@@ -1,6 +1,6 @@
 # nagisanzenin/freshness-protocol
 
-⭐ 12 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nagisanzenin/freshness-protocol) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/nagisanzenin/freshness-protocol) · 个人维护
 
 **面向编码 agent 的时效性校验协议与基准**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nagisanzenin/freshness-protocol 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-21"]
     y-axis "stars" 2 --> 13
     line [3, 7, 9, 11, 12, 12]
 ```
 
-2026-12-04 3 → 2026-12-20 12（+9）
+2026-12-04 3 → 2026-12-21 12（+9）
 
 
 ---

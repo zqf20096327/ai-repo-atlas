@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wither033/FastFrames-PixelHead-Trainer 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-20"]
+    title "Wither033/FastFrames-PixelHead-Trainer 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9]
+    line [6, 7, 8, 9, 9]
 ```
 
-2026-11-26 6 → 2026-12-20 9（+3）
+2026-11-26 6 → 2026-12-21 9（+3）
 
 
 ---

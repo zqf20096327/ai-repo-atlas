@@ -1,6 +1,6 @@
 # shakl320/ai-quiz-helper
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/shakl320/ai-quiz-helper) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/shakl320/ai-quiz-helper) · 个人维护 · 中文 README
 
 **浏览器扩展：读网页题目并调大模型自动作答回填**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shakl320/ai-quiz-helper 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-20 3（+0）
+2026-12-19 3 → 2026-12-21 3（+0）
 
 
 ---

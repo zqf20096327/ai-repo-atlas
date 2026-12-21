@@ -1,6 +1,6 @@
 # cluster1900/ai-engineering-from-scratch-zh
 
-⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/cluster1900/ai-engineering-from-scratch-zh) · [官网](https://ai-learn.apexolab.com/) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/cluster1900/ai-engineering-from-scratch-zh) · [官网](https://ai-learn.apexolab.com/) · 个人维护 · 中文 README
 
 **中文版 AI 工程课程：20 阶段 542 课，从数学到 Agent/MCP**
 
@@ -11,7 +11,7 @@ Fork 自 rohitg00/ai-engineering-from-scratch 的中文课程仓库，覆盖 20 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Fork 自 rohitg00/ai-engineering-from-scratch 的中文课程仓库，覆盖 20 
 ```mermaid
 xychart-beta
     title "cluster1900/ai-engineering-from-scratch-zh 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 16（+2）
 
 
 ---

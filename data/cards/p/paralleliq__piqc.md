@@ -1,6 +1,6 @@
 # paralleliq/piqc
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/paralleliq/piqc) · [官网](https://www.paralleliq.ai) · 组织维护
 
 **K8s GPU 推理集群的只读浪费扫描器：定位闲置与超配 GPU**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "paralleliq/piqc 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-21"]
     y-axis "stars" 30 --> 33
     line [32, 31, 32, 31, 31]
 ```
 
-2026-11-21 32 → 2026-12-20 31（-1）
+2026-11-22 32 → 2026-12-21 31（-1）
 
 
 ---

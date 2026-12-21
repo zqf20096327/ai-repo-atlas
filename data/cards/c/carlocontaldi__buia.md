@@ -1,6 +1,6 @@
 # carlocontaldi/buia
 
-⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
 
 **本地单人 AI 工作坊：自托管个人助手，生成文本/图像/视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "carlocontaldi/buia 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "carlocontaldi/buia 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 1 --> 27
-    line [3, 11, 16, 18, 20, 21, 25]
+    line [3, 11, 16, 18, 20, 21, 25, 25]
 ```
 
-2026-12-14 3 → 2026-12-20 25（+22）
+2026-12-14 3 → 2026-12-21 25（+22）
 
 
 ---

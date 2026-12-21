@@ -1,6 +1,6 @@
 # corveil/crow
 
-⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/corveil/crow) · 个人维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
 **自托管的 AI 编码 agent 并行会话管理器，基于 git worktree 与工单看板**
 
@@ -46,12 +46,12 @@ Crow 由守护进程 crowd 与 Web UI 组成：为每个工单创建独立 git w
 ```mermaid
 xychart-beta
     title "corveil/crow 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-21 21 → 2026-12-20 22（+1）
+2026-11-22 21 → 2026-12-21 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dualverse-ai/station
 
-⭐ 225 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/dualverse-ai/station) · [官网](https://dualverse.ai/station/) · 组织维护 · 中文 README
+⭐ 226 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/dualverse-ai/station) · [官网](https://dualverse.ai/station/) · 组织维护 · 中文 README
 
 **开放世界多智能体科研环境：驱动 AI agent 自主科学发现**
 
@@ -46,12 +46,12 @@ Station 是一个建模微型科学生态系统的开放世界多智能体环境
 ```mermaid
 xychart-beta
     title "dualverse-ai/station 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 217 --> 226
-    line [218, 220, 222, 223, 222, 224, 225, 225]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 217 --> 227
+    line [218, 220, 222, 223, 222, 224, 225, 226]
 ```
 
-2026-11-21 218 → 2026-12-20 225（+7）
+2026-11-22 218 → 2026-12-21 226（+8）
 
 
 ---

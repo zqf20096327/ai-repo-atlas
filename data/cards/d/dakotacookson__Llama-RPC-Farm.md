@@ -1,6 +1,6 @@
 # dakotacookson/Llama-RPC-Farm
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/dakotacookson/Llama-RPC-Farm) · [官网](https://github.com/dakotacookson/Llama-RPC-Farm/blob/main/README.md) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/dakotacookson/Llama-RPC-Farm) · [官网](https://github.com/dakotacookson/Llama-RPC-Farm/blob/main/README.md) · 个人维护
 
 **把家用多台机器聚合成 llama.cpp 集群的 Web 管理面板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dakotacookson/Llama-RPC-Farm 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    title "dakotacookson/Llama-RPC-Farm 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-11-21 12 → 2026-12-20 16（+4）
+2026-11-22 13 → 2026-12-21 16（+3）
 
 
 ---

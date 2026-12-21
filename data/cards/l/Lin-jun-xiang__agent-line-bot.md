@@ -1,6 +1,6 @@
 # Lin-jun-xiang/agent-line-bot
 
-⭐ 151 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Lin-jun-xiang/agent-line-bot) · 个人维护 · 中文 README
+⭐ 152 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/Lin-jun-xiang/agent-line-bot) · 个人维护 · 中文 README
 
 **住在 LINE 裡的免費 AI 助理機器人，可查網、產圖產片、跑程式**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lin-jun-xiang/agent-line-bot 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 148 --> 152
-    line [149, 150, 151, 151]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 148 --> 153
+    line [149, 150, 151, 152]
 ```
 
-2026-11-21 149 → 2026-12-20 151（+2）
+2026-11-22 149 → 2026-12-21 152（+3）
 
 
 ---

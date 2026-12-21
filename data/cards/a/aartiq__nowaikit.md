@@ -1,6 +1,6 @@
 # aartiq/nowaikit
 
-⭐ 21 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aartiq/nowaikit) · [官网](https://nowaikit.com) · 组织维护
 
 **把 Claude/ChatGPT 等 AI 接入 ServiceNow 的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aartiq/nowaikit 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 20, 21, 22]
 ```
 
-2026-11-21 18 → 2026-12-20 21（+3）
+2026-11-22 18 → 2026-12-21 22（+4）
 
 
 ---

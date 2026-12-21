@@ -44,13 +44,13 @@ MiniMax 官方提供的验证工具：以 JSONL 测试集向各 Provider 端点�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-Provider-Verifier 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 53 --> 59
-    line [54, 55, 56, 57, 58, 58]
+    title "MiniMax-AI/MiniMax-Provider-Verifier 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 54 --> 59
+    line [55, 56, 57, 58, 58]
 ```
 
-2026-11-21 54 → 2026-12-20 58（+4）
+2026-11-22 55 → 2026-12-21 58（+3）
 
 
 ---

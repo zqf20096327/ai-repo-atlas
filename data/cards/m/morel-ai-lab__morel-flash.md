@@ -1,6 +1,6 @@
 # morel-ai-lab/morel-flash
 
-⭐ 78 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/morel-ai-lab/morel-flash) · [官网](https://morel.run) · 组织维护 · 中文 README
+⭐ 110 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/morel-ai-lab/morel-flash) · [官网](https://morel.run) · 组织维护 · 中文 README
 
 **为语言模型研究者提供线性时间注意力替代架构的开源研究代码**
 
@@ -45,13 +45,13 @@ MoreL AI 发布的线性时间语言模型架构研究仓库：在半数层用 d
 
 ```mermaid
 xychart-beta
-    title "morel-ai-lab/morel-flash 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 7 --> 84
-    line [13, 44, 78]
+    title "morel-ai-lab/morel-flash 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 119
+    line [13, 44, 78, 110]
 ```
 
-2026-12-18 13 → 2026-12-20 78（+65）
+2026-12-18 13 → 2026-12-21 110（+97）
 
 
 ---

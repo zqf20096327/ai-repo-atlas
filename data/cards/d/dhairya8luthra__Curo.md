@@ -1,6 +1,6 @@
 # dhairya8luthra/Curo
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-24 · [GitHub](https://github.com/dhairya8luthra/Curo) · [官网](https://curo-flame.vercel.app) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 驱动的医疗管理平台：问诊、提醒、预约一体化**
 

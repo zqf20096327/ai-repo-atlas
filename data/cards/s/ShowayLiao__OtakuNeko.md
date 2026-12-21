@@ -1,6 +1,6 @@
 # ShowayLiao/OtakuNeko
 
-⭐ 30 · Python · 推送 2026-12-19 · [GitHub](https://github.com/ShowayLiao/OtakuNeko) · 个人维护 · 中文 README
+⭐ 30 · Python · 推送 2026-12-20 · [GitHub](https://github.com/ShowayLiao/OtakuNeko) · 个人维护 · 中文 README
 
 **二次元爱好者的 LLM 番剧管理与聊天助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShowayLiao/OtakuNeko 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 29 --> 32
     line [31, 30, 30]
 ```
 
-2026-11-21 31 → 2026-12-20 30（-1）
+2026-11-22 31 → 2026-12-21 30（-1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mindcraft-ce/mindcraft-unleashed 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "mindcraft-ce/mindcraft-unleashed 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7]
+    line [3, 4, 5, 7, 7]
 ```
 
-2026-12-16 3 → 2026-12-20 7（+4）
+2026-12-16 3 → 2026-12-21 7（+4）
 
 
 ---

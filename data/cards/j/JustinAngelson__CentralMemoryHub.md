@@ -47,12 +47,12 @@ CMH 是面向多智能体系统的组织级共享记忆持久层，通过 Web UI
 ```mermaid
 xychart-beta
     title "JustinAngelson/CentralMemoryHub 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-21 11 → 2026-12-20 11（+0）
+2026-11-22 11 → 2026-12-21 11（+0）
 
 
 ---

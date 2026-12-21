@@ -1,6 +1,6 @@
 # castnettech/mnemosyne
 
-⭐ 65 · Python · AGPL-3.0 · 推送 2026-05-30 · [GitHub](https://github.com/castnettech/mnemosyne) · [官网](https://pypi.org/project/mnemosyne-engine/) · 组织维护
+⭐ 66 · Python · AGPL-3.0 · 推送 2026-05-30 · [GitHub](https://github.com/castnettech/mnemosyne) · [官网](https://pypi.org/project/mnemosyne-engine/) · 组织维护
 
 **零依赖的本地代码检索与上下文压缩引擎，供 LLM/开发者使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "castnettech/mnemosyne 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-21 64 → 2026-12-20 65（+1）
+2026-11-22 64 → 2026-12-21 66（+2）
 
 
 ---

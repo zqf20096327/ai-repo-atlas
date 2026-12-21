@@ -1,6 +1,6 @@
 # raydac/nano-vllm-java
 
-⭐ 12 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/raydac/nano-vllm-java) · 个人维护
+⭐ 12 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/raydac/nano-vllm-java) · 个人维护
 
 **供 Java 应用在 CPU 上本地运行预训练模型推理的库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "raydac/nano-vllm-java 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "raydac/nano-vllm-java 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

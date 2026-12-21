@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alchemiststudiosDOTai/tunacode 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    title "alchemiststudiosDOTai/tunacode 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-20", "2026-12-21"]
     y-axis "stars" 123 --> 126
-    line [125, 124, 125]
+    line [125, 124, 125, 125]
 ```
 
-2026-11-21 125 → 2026-12-20 125（+0）
+2026-11-22 125 → 2026-12-21 125（+0）
 
 
 ---

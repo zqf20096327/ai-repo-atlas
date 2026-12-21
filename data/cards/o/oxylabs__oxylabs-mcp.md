@@ -1,6 +1,6 @@
 # oxylabs/oxylabs-mcp
 
-⭐ 106 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io/) · 组织维护
+⭐ 107 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/oxylabs/oxylabs-mcp) · [官网](https://oxylabs.io/) · 组织维护
 
 **给 AI 助手接入网页抓取能力的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oxylabs/oxylabs-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 104 --> 107
-    line [106, 105, 106, 106]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 104 --> 108
+    line [106, 105, 106, 107]
 ```
 
-2026-11-21 106 → 2026-12-20 106（+0）
+2026-11-22 106 → 2026-12-21 107（+1）
 
 
 ---

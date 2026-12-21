@@ -1,6 +1,6 @@
 # hjxwz123/Aivory
 
-⭐ 125 · Go · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
+⭐ 125 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
 
 **自托管 AI 工作区：对话、研究、知识库与团队协作一体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hjxwz123/Aivory 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20"]
+    title "hjxwz123/Aivory 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 116 --> 126
-    line [119, 118, 117, 123, 124, 125]
+    line [119, 118, 117, 123, 124, 125, 125]
 ```
 
-2026-11-21 119 → 2026-12-20 125（+6）
+2026-11-22 119 → 2026-12-21 125（+6）
 
 
 ---

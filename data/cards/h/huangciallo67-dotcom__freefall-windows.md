@@ -1,6 +1,6 @@
 # huangciallo67-dotcom/freefall-windows
 
-⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.1.0) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.4.1) · 个人维护 · 中文 README
 
 **Windows 中文语音控屏桌面 Agent，本地离线识别与 OCR 路由**
 
@@ -40,6 +40,18 @@
 > L11:  Open-source Windows voice & screen computer-use agent built on walidboulanouar/freefall (MIT)
 > L19: **Freefall Windows Edition** 是基于 `walidboulanouar/freefall` 深度改造的 **Windows 桌面端毫秒级语音控屏与多端 AI 调度工具**。
 > L24: - **极速本地三级路由**：**盘符系统直达 → 本地快捷方式索引 + 别名/拼音模糊纠偏 → WinRT OCR Tier 1 + RapidOCR 兜底（含帧哈希缓存与智能双击）**，绝大多数高频动作无需等待云端视觉模型。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huangciallo67-dotcom/freefall-windows 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 12 --> 18
+    line [13, 17]
+```
+
+2026-12-20 13 → 2026-12-21 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # psinetron/opencode-visualiser
 
-⭐ 201 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/psinetron/opencode-visualiser) · [官网](https://github.com/psinetron/opencode-visualiser/blob/main/README.md) · 个人维护
+⭐ 202 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/psinetron/opencode-visualiser) · [官网](https://github.com/psinetron/opencode-visualiser/blob/main/README.md) · 个人维护
 
 **把 OpenCode 终端日志可视化为 2D 像素办公室的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "psinetron/opencode-visualiser 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 189 --> 202
-    line [190, 191, 193, 194, 195, 197, 199, 200, 201, 201]
+    title "psinetron/opencode-visualiser 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 190 --> 203
+    line [191, 193, 194, 195, 197, 199, 200, 201, 202]
 ```
 
-2026-11-21 190 → 2026-12-20 201（+11）
+2026-11-22 191 → 2026-12-21 202（+11）
 
 
 ---

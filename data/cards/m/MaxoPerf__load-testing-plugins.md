@@ -1,6 +1,6 @@
 # MaxoPerf/load-testing-plugins
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MaxoPerf/load-testing-plugins) · [官网](https://www.maxoperf.com) · 组织维护
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MaxoPerf/load-testing-plugins) · [官网](https://www.maxoperf.com) · 组织维护
 
 **面向 JMeter/k6/Gatling/Locust 的开源压测插件集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MaxoPerf/load-testing-plugins 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-21"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-03 22 → 2026-12-20 22（+0）
+2026-12-03 22 → 2026-12-21 22（+0）
 
 
 ---

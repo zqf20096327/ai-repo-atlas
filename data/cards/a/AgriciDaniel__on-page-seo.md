@@ -1,6 +1,6 @@
 # AgriciDaniel/on-page-seo
 
-⭐ 287 · TypeScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/AgriciDaniel/on-page-seo) · [官网](https://agricidaniel.com/blog/free-seo-audit-tools) · 个人维护
+⭐ 289 · TypeScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/AgriciDaniel/on-page-seo) · [官网](https://agricidaniel.com/blog/free-seo-audit-tools) · 个人维护
 
 **网站页面 SEO 审计工具：批量分析最多 500 页的 74 项指标**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/on-page-seo 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-20"]
-    y-axis "stars" 282 --> 288
-    line [283, 285, 284, 285, 284, 285, 286, 287]
+    title "AgriciDaniel/on-page-seo 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 282 --> 290
+    line [283, 285, 284, 285, 284, 285, 286, 287, 289]
 ```
 
-2026-11-21 283 → 2026-12-20 287（+4）
+2026-11-22 283 → 2026-12-21 289（+6）
 
 
 ---

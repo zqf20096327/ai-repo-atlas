@@ -1,6 +1,6 @@
 # DavidZWZ/Awesome-Deep-Research
 
-⭐ 881 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/DavidZWZ/Awesome-Deep-Research) · [官网](https://arxiv.org/abs/2506.18959) · 个人维护 · 中文 README
+⭐ 882 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/DavidZWZ/Awesome-Deep-Research) · [官网](https://arxiv.org/abs/2506.18959) · 个人维护 · 中文 README
 
 **Agentic Deep Research 领域的资源策展清单（论文/产品/开源实现）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DavidZWZ/Awesome-Deep-Research 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 875 --> 882
-    line [876, 877, 878, 879, 878, 879, 880, 881]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 876 --> 883
+    line [877, 878, 879, 878, 879, 880, 881, 882]
 ```
 
-2026-11-21 876 → 2026-12-20 881（+5）
+2026-11-22 877 → 2026-12-21 882（+5）
 
 
 ---

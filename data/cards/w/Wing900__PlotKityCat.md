@@ -1,6 +1,6 @@
 # Wing900/PlotKityCat
 
-⭐ 61 · Go · GPL-3.0 · 推送 2026-10-13 · [GitHub](https://github.com/Wing900/PlotKityCat) · [官网](https://tour.5051001.xyz) · 个人维护 · 中文 README
+⭐ 61 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Wing900/PlotKityCat) · [官网](https://tour.5051001.xyz) · 个人维护 · 中文 README
 
 **面向数学教师的 AI 可视化教学工具：自然语言生成 Matplotlib 图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wing900/PlotKityCat 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-21 61 → 2026-12-20 61（+0）
+2026-11-22 61 → 2026-12-21 61（+0）
 
 
 ---

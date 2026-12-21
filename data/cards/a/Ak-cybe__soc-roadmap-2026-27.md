@@ -1,6 +1,6 @@
 # Ak-cybe/soc-roadmap-2026-27
 
-⭐ 297 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
+⭐ 298 · Shell · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
 
 **面向 SOC 分析师求职者的 2026-27 学习路线与 20 个实操项目合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ak-cybe/soc-roadmap-2026-27 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 285 --> 298
-    line [286, 292, 295, 297]
+    title "Ak-cybe/soc-roadmap-2026-27 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 285 --> 299
+    line [286, 292, 295, 297, 298]
 ```
 
-2026-12-17 286 → 2026-12-20 297（+11）
+2026-12-17 286 → 2026-12-21 298（+12）
 
 
 ---

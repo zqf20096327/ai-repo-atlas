@@ -1,6 +1,6 @@
 # bardisty/comfyui-photo-finish
 
-⭐ 9 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/bardisty/comfyui-photo-finish) · [官网](https://registry.comfy.org/nodes/photo-finish) · 个人维护
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/bardisty/comfyui-photo-finish) · [官网](https://registry.comfy.org/nodes/photo-finish) · 个人维护
 
 **老照片修复与摄影级润饰的 ComfyUI 自定义节点包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bardisty/comfyui-photo-finish 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 10
     line [3, 7, 8, 9, 9]
 ```
 
-2026-12-12 3 → 2026-12-20 9（+6）
+2026-12-12 3 → 2026-12-21 9（+6）
 
 
 ---

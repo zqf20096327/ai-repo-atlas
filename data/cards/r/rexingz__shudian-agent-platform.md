@@ -1,6 +1,6 @@
 # rexingz/shudian-agent-platform
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/rexingz/shudian-agent-platform) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rexingz/shudian-agent-platform) · 个人维护 · 中文 README
 
 **面向数电/FPGA 学习者的终端本地 AI Agent，自动生成 Verilog 并编译仿真**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rexingz/shudian-agent-platform 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-20 3（+0）
+2026-12-10 3 → 2026-12-21 3（+0）
 
 
 ---

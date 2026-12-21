@@ -1,6 +1,6 @@
 # mytechnotalent/TinyGPT
 
-⭐ 10 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/mytechnotalent/TinyGPT) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-10-10 · [GitHub](https://github.com/mytechnotalent/TinyGPT) · 个人维护
 
 **开发者：用纯 Rust 从零实现 GPT 的教学项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mytechnotalent/TinyGPT 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 11（+1）
 
 
 ---

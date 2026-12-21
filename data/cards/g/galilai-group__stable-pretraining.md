@@ -1,6 +1,6 @@
 # galilai-group/stable-pretraining
 
-⭐ 372 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
+⭐ 373 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
 
 **PyTorch Lightning 上的自监督学习训练框架：换目标不换训练流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "galilai-group/stable-pretraining 星数(近 14 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 349 --> 374
-    line [351, 352, 354, 355, 356, 357, 359, 361, 362, 364, 363, 364, 365, 372]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 350 --> 375
+    line [352, 354, 355, 356, 357, 359, 361, 362, 364, 363, 364, 365, 372, 373]
 ```
 
-2026-11-21 351 → 2026-12-20 372（+21）
+2026-11-22 352 → 2026-12-21 373（+21）
 
 
 ---

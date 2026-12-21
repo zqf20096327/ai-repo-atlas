@@ -1,6 +1,6 @@
 # ds-kimi/keytremor
 
-⭐ 749 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ds-kimi/keytremor) · 个人维护
+⭐ 769 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ds-kimi/keytremor) · 个人维护
 
 **安全研究演示：用 MacBook 内置运动传感器读取击键内容**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ds-kimi/keytremor 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 275 --> 792
-    line [318, 541, 679, 722, 749]
+    title "ds-kimi/keytremor 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 273 --> 814
+    line [318, 541, 679, 722, 749, 769]
 ```
 
-2026-12-16 318 → 2026-12-20 749（+431）
+2026-12-16 318 → 2026-12-21 769（+451）
 
 
 ---

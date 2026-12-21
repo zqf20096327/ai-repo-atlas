@@ -1,6 +1,6 @@
 # Fr0zennnnnnnn/mooc-pilot
 
-⭐ 7 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Fr0zennnnnnnn/mooc-pilot) · 个人维护 · 中文 README
+⭐ 9 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Fr0zennnnnnnn/mooc-pilot) · 个人维护 · 中文 README
 
 **超星学习通刷课/作业/考试辅助：大模型自动答题工具**
 
@@ -40,6 +40,18 @@
 > L9: 超星学习通刷课、作业、考试辅助工具。接入大模型自动答题，支持多采样投票、复核、课程资料检索、本地题库和众包题库。提供免安装 Python 的 Windows 桌面版。
 > L15: - **多采样投票**：同一题用不同温度采样 3 次，全票一致才算高置信，有分歧不自动作答
 > L18: - **本地题库**：做过的题下次直接命中不再调模型，选项乱序也能匹配
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fr0zennnnnnnn/mooc-pilot 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-20 7 → 2026-12-21 9（+2）
 
 
 ---

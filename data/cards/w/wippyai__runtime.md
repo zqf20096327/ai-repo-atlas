@@ -1,6 +1,6 @@
 # wippyai/runtime
 
-⭐ 18 · Go · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wippyai/runtime) · [官网](https://wippy.ai/) · 组织维护
+⭐ 18 · Go · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wippyai/runtime) · [官网](https://wippy.ai/) · 组织维护
 
 **开源 actor 模型运行时，用于构建复杂应用与 agent 系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wippyai/runtime 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-16", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-16", "2026-12-17", "2026-12-21"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-11-21 15 → 2026-12-20 18（+3）
+2026-11-22 15 → 2026-12-21 18（+3）
 
 
 ---

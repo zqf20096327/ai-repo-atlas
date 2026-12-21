@@ -1,6 +1,6 @@
 # renezander030/skillgate
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/renezander030/skillgate) · [官网](https://www.npmjs.com/package/@reneza/skillgate) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码代理加确定性完成门禁的 CLI：不通过不许提交**
 
@@ -11,7 +11,7 @@ skillgate 是运行在模型之外的确定性评估器：以 .skillgate/done.ya
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

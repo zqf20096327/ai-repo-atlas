@@ -1,6 +1,6 @@
 # decargroup/robust_observer_koopman
 
-⭐ 12 · Python · MIT · 推送 2026-08-22 · [GitHub](https://github.com/decargroup/robust_observer_koopman) · [官网](https://arxiv.org/abs/2410.01057) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/decargroup/robust_observer_koopman) · [官网](https://arxiv.org/abs/2410.01057) · 组织维护
 
 **Koopman 算子鲁棒观测器合成论文的配套代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "decargroup/robust_observer_koopman 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

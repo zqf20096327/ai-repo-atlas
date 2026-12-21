@@ -1,6 +1,6 @@
 # zaina-ml/ml_forge
 
-⭐ 429 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zaina-ml/ml_forge) · 个人维护
+⭐ 430 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zaina-ml/ml_forge) · 个人维护
 
 **可视化节点编辑器：拖拽搭建并训练 PyTorch 图像分类模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zaina-ml/ml_forge 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-06", "2026-12-15", "2026-12-20"]
+    title "zaina-ml/ml_forge 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-15", "2026-12-21"]
     y-axis "stars" 428 --> 432
-    line [429, 430, 431, 429, 429]
+    line [430, 431, 429, 430]
 ```
 
-2026-11-21 429 → 2026-12-20 429（+0）
+2026-11-22 430 → 2026-12-21 430（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # TNT-Likely/PanWatch
 
-⭐ 2,704 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
+⭐ 2,707 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
 
-**自托管 A股/港股/美股的 AI 盯盘与持仓分析工具**
+**自托管的A股/港股/美股AI盯盘与持仓分析工具**
 
-自托管的个人股票监控 Web 应用：管理多个券商账户的持仓与盈亏，用 TradingAgents 多智能体流程（四类分析师、多空辩论、风控、PM 决策）对持仓做深度分析，并支持盘前/盘中/收盘定时 Agent、条件组合价格提醒、机会评分列表与模拟交易。报告与提醒可推送至 Telegram、企业微信、钉钉、飞书、Bark 或 webhook。模型侧由用户自配 OpenAI 兼容服务或本地模型，Docker 部署，提供 PWA 与 iOS/Android 测试版客户端；ETF 深度分析不含基金持仓/费率等结构化数据。
+自托管的个人股票监控与投资工作台：管理多券商账户持仓与盈亏，通过 TradingAgents 九智能体流程（技术/情绪/新闻/基本面分析→多空辩论→风控→PM 决策备忘录）对持仓做深度分析，按盘前/盘中/收盘调度定时任务，支持 AND/OR 组合条件价格提醒、AI 评分机会列表、模拟交易，并通过 Telegram/企业微信/钉钉/飞书/Bark/webhook 推送。部署方式为 Docker 镜像，提供 PWA 与 iOS/Android 测试版客户端，内置 MCP 端点可接入 Claude Code、Cursor 等客户端。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TradingAgents 九角色深度分析：多空辩论、风控与 PM 决策备忘录
-- 盘前/盘中/收盘定时 Agent，自动过滤交易所休市日
-- 价格提醒支持 AND/OR 条件组合、冷却与多通知渠道
-- MCP 接入（23 读 + 10 可选写工具）与官方 Agent Skill
+- TradingAgents 深度分析：四个分析师角色加多空辩论、风控与 PM 决策
+- 盘前/盘中/收盘定时 Agent，自动过滤交易所节假日
+- MCP 服务端：23 读/10 写工具、PAT 鉴权与内置 Prompts
+- PWA 可安装到手机主屏，iOS TestFlight 与 Android 封闭测试
 
 ## 适用场景
 
-- 自托管盯盘，定时收到盘前计划与收盘复盘报告
-- 对持仓个股跑多智能体深度分析并查看推理链
-- 组合多条件价格提醒并推送到企业微信/飞书等
-- 把 Claude Code/Cursor 等客户端接入个人投资数据后端
+- 自托管监控A股/港股/美股持仓并接收实时提醒
+- 对单只股票跑九智能体深度分析获取决策备忘录
+- 模拟交易跟踪信号策略的净值表现
+- 把持仓数据作为 MCP 后端接入 Claude Code/Cursor
 
 ## 场景标签
 
-`多智能体` `金融量化` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: PanWatch — Self-hosted AI stock monitoring
 > L5:  Monitor A-shares, Hong Kong, and U.S. stocks, manage your portfolios, and research ideas with TradingAgents. Self-h
 > L62: |**AI research**|Follow technical, sentiment, news, and fundamentals analysis through debate, risk review, and a po
-> L168: Select the brain icon beside a holding to start TradingAgents deep analysis. Four analyst roles feed a bull/bear d
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "TNT-Likely/PanWatch 星数(近 25 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2541 --> 2718
-    line [2555, 2556, 2558, 2564, 2568, 2573, 2576, 2592, 2599, 2605, 2608, 2614, 2619, 2636, 2650, 2661, 2670, 2679, 2681, 2684, 2685, 2687, 2693, 2698, 2704]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2541 --> 2722
+    line [2556, 2558, 2564, 2568, 2573, 2576, 2592, 2599, 2605, 2608, 2614, 2619, 2636, 2650, 2661, 2670, 2679, 2681, 2684, 2685, 2687, 2693, 2698, 2704, 2707]
 ```
 
-2026-11-21 2,555 → 2026-12-20 2,704（+149）
+2026-11-22 2,556 → 2026-12-21 2,707（+151）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `48715036db34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `300c2f0c33de` · [字段定义](../../DATASET.md)*

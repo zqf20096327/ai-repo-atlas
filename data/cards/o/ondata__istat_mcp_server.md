@@ -1,6 +1,6 @@
 # ondata/istat_mcp_server
 
-⭐ 24 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ondata/istat_mcp_server) · [官网](https://ondata.github.io/istat_mcp_server/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ondata/istat_mcp_server) · [官网](https://ondata.github.io/istat_mcp_server/) · 组织维护
 
 **通过 MCP 向 Claude 等客户端提供意大利 ISTAT 统计数据查询的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ondata/istat_mcp_server 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

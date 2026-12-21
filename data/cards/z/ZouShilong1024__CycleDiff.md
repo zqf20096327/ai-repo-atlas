@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZouShilong1024/CycleDiff 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 100 --> 103
-    line [101, 102, 102]
+    title "ZouShilong1024/CycleDiff 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 101 --> 103
+    line [102, 102]
 ```
 
-2026-11-21 101 → 2026-12-20 102（+1）
+2026-11-22 102 → 2026-12-21 102（+0）
 
 
 ---

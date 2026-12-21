@@ -1,10 +1,10 @@
 # NaufalRizqullah/opensource-clipping
 
-⭐ 656 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
+⭐ 659 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**把长视频/播客自动剪辑成短片的 AI 管道工具**
+**给创作者和播客主：把长视频自动剪成带字幕的短视频**
 
-面向视频创作者的开源自动剪辑管道：用 Faster-Whisper 做词级转录，由 LLM（默认 Gemini，可切换 NVIDIA NIM、自托管 vLLM、LiteLLM）从完整转录中选取最多 30 个不重叠高光片段，再经 FFmpeg 合成竖屏短片，包含 MediaPipe 人脸追踪取景、卡拉OK式逐词字幕、Pexels B-roll、Pyannote 说话人分屏、edge-tts 旁白，并支持自动上传 YouTube/Facebook。可通过 Colab/Kaggle 笔记本或本地 Python 运行，另提供 GitHub Pages 的浏览器控制台连接远程 GPU 后端。
+基于 Python 的自动化视频剪辑流水线：读取 YouTube 等来源的长视频，用 Faster-Whisper 做词级转录，由 LLM 后端（默认 Gemini，可切换本地 llama.cpp Qwen3、自托管 vLLM、NVIDIA NIM 或 LiteLLM）挑选高光片段并生成元数据，配合 MediaPipe 人脸追踪自动取景、卡拉OK式 .ASS 字幕、Pexels B-roll、BGM 与自动缩略图，并通过 Pyannote 做说话人分离以支持播客分屏/镜头切换。支持自动上传 YouTube 与 Facebook Reels。可通过 Google Colab/Kaggle notebook、GitHub Pages 网页 Studio、托管 HTTP API 或 Python wheel 使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转录 + LLM 高光选取与元数据生成
-- MediaPipe BlazeFace 人脸追踪智能取景与防抖
-- Pyannote 说话人分离支持播客分屏/镜头切换
-- 自动上传 YouTube 与 Facebook Reels 并支持定时发布
+- Faster-Whisper 词级转录 + LLM 选择最多 30 个不重叠高光片段
+- MediaPipe BlazeFace 人脸追踪自动取景与卡拉OK逐词字幕
+- Pyannote 说话人分离支持播客分屏与镜头自动切换
+- 浏览器 Studio（GitHub Pages）连接 Kaggle/Colab GPU 后端，无需本地环境
 
 ## 适用场景
 
-- 把长视频和播客批量切成竖屏短视频
-- 为 YouTube Shorts/TikTok 自动生成字幕与缩略图
-- 无本地 GPU 时在 Colab/Kaggle 上运行剪辑管道
-- 剪辑完成后自动定时发布到 YouTube/Facebook
+- 把播客长视频自动切成竖屏短视频并定时发布到 YouTube/Facebook
+- 无本地 GPU 时通过 Colab/Kaggle 运行剪辑流水线
+- 为播客生成说话人分屏或自动跟拍镜头的画面
+- 在自己的应用中通过 Python API 调用剪辑引擎
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  Ultimate AI Auto-Clipper &amp; Teaser Generator
 > L6:  Turn long-form videos into cinematic short clips with AI-powered highlights, karaoke subtitles, and auto-thumbnails
+> L47: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (multilingual medium)|
 > L48: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "NaufalRizqullah/opensource-clipping 星数(近 25 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 462 --> 673
-    line [479, 499, 516, 525, 539, 544, 553, 563, 568, 580, 589, 595, 604, 609, 616, 627, 631, 634, 636, 640, 646, 650, 653, 652, 656]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 483 --> 675
+    line [499, 516, 525, 539, 544, 553, 563, 568, 580, 589, 595, 604, 609, 616, 627, 631, 634, 636, 640, 646, 650, 653, 652, 656, 659]
 ```
 
-2026-11-21 479 → 2026-12-20 656（+177）
+2026-11-22 499 → 2026-12-21 659（+160）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b677b3df832b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `48d3d119caa9` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L11: **一个独立、开箱即用的 AI 写作 Agent Skill：让 AI 自己抓热点 → 自己选题 → 按今日头条爆款风格写稿并去 AI 味 → 自己生成封面 → 自动打开头条号后台保存草稿，绝不自动发布，等你审核。**
 > L26: - 🪶 **零第三方依赖**：热点脚本纯 Python 3.9+ 标准库；只需 Node + playwright-cli 做浏览器自动化
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HHXIP/tide-essay 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `817c1d8cc0e0` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PerryLink/dsh-permission-rules
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
+⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的声明式工具权限中间件插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-permission-rules 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    title "PerryLink/dsh-permission-rules 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 136 --> 149
-    line [140, 141, 142, 143, 145, 144, 145, 147, 148, 138, 137, 139, 139]
+    line [141, 142, 143, 145, 144, 145, 147, 148, 138, 137, 139, 139]
 ```
 
-2026-11-21 140 → 2026-12-20 139（-1）
+2026-11-22 141 → 2026-12-21 139（-2）
 
 
 ---

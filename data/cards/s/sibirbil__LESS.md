@@ -45,12 +45,12 @@ LESS（Learning with Subset Stacking）是一个监督学习算法：在给定�
 ```mermaid
 xychart-beta
     title "sibirbil/LESS 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

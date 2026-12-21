@@ -1,6 +1,6 @@
 # ashvvvvv/prism-mail
 
-⭐ 31 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ashvvvvv/prism-mail) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashvvvvv/prism-mail) · 个人维护 · 中文 README
 
 **给个人/小团队的自建多域名邮局与 AI Agent 邮件接口**
 
@@ -46,12 +46,12 @@ PrismMail 是一套面向个人与小团队的轻量级邮件管理系统，后�
 ```mermaid
 xychart-beta
     title "ashvvvvv/prism-mail 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 24 --> 32
     line [25, 26, 28, 29, 30, 31, 31]
 ```
 
-2026-12-10 25 → 2026-12-20 31（+6）
+2026-12-10 25 → 2026-12-21 31（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexiglad/EBT
 
-⭐ 670 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/alexiglad/EBT) · [官网](https://energy-based-transformers.github.io/) · 个人维护
+⭐ 671 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/alexiglad/EBT) · [官网](https://energy-based-transformers.github.io/) · 个人维护
 
 **Energy-Based Transformers 论文的 PyTorch 官方代码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexiglad/EBT 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 666 --> 671
-    line [669, 668, 667, 668, 669, 670, 670]
+    title "alexiglad/EBT 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 666 --> 672
+    line [668, 667, 668, 669, 670, 671]
 ```
 
-2026-11-21 669 → 2026-12-20 670（+1）
+2026-11-22 668 → 2026-12-21 671（+3）
 
 
 ---

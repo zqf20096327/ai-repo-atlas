@@ -1,6 +1,6 @@
 # Plural-Organization/Plural
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Plural-Organization/Plural) · [官网](https://plrl.host/) · 组织维护
 
 **为编码 agent 提供多人共享会话与权限门的协作 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Plural-Organization/Plural 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 4 --> 15
-    line [5, 7, 9, 11, 13, 14, 14]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 4 --> 16
+    line [5, 7, 9, 11, 13, 14, 15]
 ```
 
-2026-11-21 5 → 2026-12-20 14（+9）
+2026-11-22 5 → 2026-12-21 15（+10）
 
 
 ---

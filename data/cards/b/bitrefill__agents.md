@@ -1,6 +1,6 @@
 # bitrefill/agents
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bitrefill/agents) · [官网](https://www.bitrefill.com) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/bitrefill/agents) · [官网](https://www.bitrefill.com) · 组织维护
 
 **让 AI agent 浏览/购买礼品卡、充值与 eSIM 的技能包**
 
@@ -45,13 +45,13 @@ Bitrefill 官方的 Agent Skills 技能与插件包：为 AI 编码代理提供�
 
 ```mermaid
 xychart-beta
-    title "bitrefill/agents 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "bitrefill/agents 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-21 29 → 2026-12-20 31（+2）
+2026-11-22 30 → 2026-12-21 32（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Klievan/jlink-mcp
 
-⭐ 58 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Klievan/jlink-mcp) · [官网](https://marketplace.visualstudio.com/items?itemName=Klievan.jlink-mcp) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Klievan/jlink-mcp) · [官网](https://marketplace.visualstudio.com/items?itemName=Klievan.jlink-mcp) · 个人维护
 
 **让 LLM 通过 MCP 直接操作 J-Link 等调试探针调试嵌入式设备**
 
@@ -47,12 +47,12 @@ TypeScript 实现的 MCP 服务器，把 SEGGER J-Link 调试探针（另支持 
 ```mermaid
 xychart-beta
     title "Klievan/jlink-mcp 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-21"]
     y-axis "stars" 44 --> 59
-    line [45, 46, 47, 48, 50, 52, 53, 55, 56, 57, 58, 58]
+    line [45, 46, 47, 48, 50, 52, 53, 55, 56, 57, 58, 57]
 ```
 
-2026-11-21 45 → 2026-12-20 58（+13）
+2026-11-22 45 → 2026-12-21 57（+12）
 
 
 ---

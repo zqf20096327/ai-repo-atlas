@@ -1,6 +1,6 @@
 # sidequery/sqlctx
 
-⭐ 150 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sidequery/sqlctx) · [官网](https://sidemantic.com) · 组织维护
+⭐ 150 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/sidequery/sqlctx) · [官网](https://sqlctx.com) · 组织维护
 
 **语义层运行时：让 SQL/BI/AI agent 统一查询治理指标**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sidequery/sqlctx 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-21"]
     y-axis "stars" 142 --> 151
     line [143, 145, 147, 148, 149, 150, 150]
 ```
 
-2026-11-25 143 → 2026-12-20 150（+7）
+2026-11-25 143 → 2026-12-21 150（+7）
 
 
 ---

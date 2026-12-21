@@ -1,6 +1,6 @@
 # cicikat/PresenceKit
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/cicikat/PresenceKit) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/cicikat/PresenceKit) · 个人维护 · 中文 README
 
 **单人 AI 伴侣后端运行时：人格、长期记忆、情绪与主动联系**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cicikat/PresenceKit 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-21"]
     y-axis "stars" 12 --> 15
     line [13, 14, 13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

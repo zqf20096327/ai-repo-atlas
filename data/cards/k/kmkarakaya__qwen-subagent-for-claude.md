@@ -1,6 +1,6 @@
 # kmkarakaya/qwen-subagent-for-claude
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kmkarakaya/qwen-subagent-for-claude) · 个人维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kmkarakaya/qwen-subagent-for-claude) · 个人维护
 
 **让本地 Qwen 写代码、Claude 规划与核查的子代理协作配置**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kmkarakaya/qwen-subagent-for-claude 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 9 --> 20
-    line [10, 15, 18, 19]
+    title "kmkarakaya/qwen-subagent-for-claude 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 21
+    line [10, 15, 18, 19, 20]
 ```
 
-2026-12-14 10 → 2026-12-20 19（+9）
+2026-12-14 10 → 2026-12-21 20（+10）
 
 
 ---

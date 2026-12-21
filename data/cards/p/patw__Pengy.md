@@ -1,6 +1,6 @@
 # patw/Pengy
 
-⭐ 13 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/patw/Pengy) · [官网](https://pengy.catbee.ca) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/patw/Pengy) · [官网](https://pengy.catbee.ca) · 个人维护
 
 **本地优先的 LLM agent 客户端：桌面/CLI/Web 三界面带 16 个工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "patw/Pengy 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-16", "2026-12-21"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 13, 13]
+    line [11, 12, 13, 14, 13, 14]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 14（+3）
 
 
 ---

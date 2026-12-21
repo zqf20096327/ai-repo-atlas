@@ -42,13 +42,13 @@ Persephone 是一个自动音素转写工具，面向语言记录场景：与传
 
 ```mermaid
 xychart-beta
-    title "persephone-tools/persephone 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    title "persephone-tools/persephone 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 159 --> 162
-    line [160, 161]
+    line [160, 161, 161]
 ```
 
-2026-12-14 160 → 2026-12-20 161（+1）
+2026-12-14 160 → 2026-12-21 161（+1）
 
 
 ---

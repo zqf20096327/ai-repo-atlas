@@ -1,6 +1,6 @@
 # olbboy/BA-Kit
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-04-13 · [GitHub](https://github.com/olbboy/BA-Kit) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-04-13 · [GitHub](https://github.com/olbboy/BA-Kit) · 个人维护
 
 **面向需求工程的 44 个 BA 专员 Agent 技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "olbboy/BA-Kit 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 17 --> 21
+    line [19, 18, 19, 20]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 20（+1）
 
 
 ---

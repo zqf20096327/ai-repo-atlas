@@ -1,6 +1,6 @@
 # rtgdgh/no-refusal-llm
 
-⭐ 17 · 推送 2026-12-16 · [GitHub](https://github.com/rtgdgh/no-refusal-llm) · 组织维护
+⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/rtgdgh/no-refusal-llm) · 组织维护
 
 **通过 OpenAI 兼容 API 提供去审查模型的服务**
 
@@ -45,12 +45,12 @@ Abitmodels 是一个托管模型服务平台：提供三个经 abliteration（�
 ```mermaid
 xychart-beta
     title "rtgdgh/no-refusal-llm 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 7 --> 18
-    line [8, 17, 17]
+    line [8, 17, 16]
 ```
 
-2026-12-18 8 → 2026-12-20 17（+9）
+2026-12-18 8 → 2026-12-21 16（+8）
 
 
 ---

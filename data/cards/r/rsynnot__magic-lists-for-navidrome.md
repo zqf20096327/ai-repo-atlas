@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rsynnot/magic-lists-for-navidrome 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
+    title "rsynnot/magic-lists-for-navidrome 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-20", "2026-12-21"]
     y-axis "stars" 244 --> 248
-    line [247, 246, 245]
+    line [247, 246, 245, 245]
 ```
 
-2026-11-21 247 → 2026-12-20 245（-2）
+2026-11-22 247 → 2026-12-21 245（-2）
 
 
 ---

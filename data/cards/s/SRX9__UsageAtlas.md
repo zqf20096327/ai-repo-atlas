@@ -1,6 +1,6 @@
 # SRX9/UsageAtlas
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SRX9/UsageAtlas) · [官网](https://usageatlas.com/) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SRX9/UsageAtlas) · [官网](https://usageatlas.com/) · 个人维护
 
 **跨 14 种 AI 编码工具的用量与额度桌面监控面板**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，读取本地文件与各工具已有登录态，聚合 C
 ```mermaid
 xychart-beta
     title "SRX9/UsageAtlas 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 13 --> 20
-    line [14, 15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 13 --> 21
+    line [14, 15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-21 14 → 2026-12-20 19（+5）
+2026-11-22 14 → 2026-12-21 20（+6）
 
 
 ---

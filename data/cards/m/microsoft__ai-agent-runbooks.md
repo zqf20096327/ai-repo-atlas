@@ -1,6 +1,6 @@
 # microsoft/ai-agent-runbooks
 
-⭐ 86 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/ai-agent-runbooks) · 组织维护
+⭐ 87 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/ai-agent-runbooks) · 组织维护
 
 **面向企业的 AI Agent 生产部署手册与场景蓝图集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ai-agent-runbooks 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 77 --> 87
-    line [78, 79, 81, 82, 83, 84, 86, 86]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 77 --> 88
+    line [78, 79, 81, 82, 83, 84, 86, 87]
 ```
 
-2026-11-21 78 → 2026-12-20 86（+8）
+2026-11-22 78 → 2026-12-21 87（+9）
 
 
 ---

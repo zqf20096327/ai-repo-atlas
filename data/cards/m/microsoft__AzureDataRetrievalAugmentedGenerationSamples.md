@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/AzureDataRetrievalAugmentedGenerationSamples 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 176 --> 179
-    line [177, 178, 178]
+    title "microsoft/AzureDataRetrievalAugmentedGenerationSamples 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 177 --> 179
+    line [178, 178]
 ```
 
-2026-11-21 177 → 2026-12-20 178（+1）
+2026-11-22 178 → 2026-12-21 178（+0）
 
 
 ---

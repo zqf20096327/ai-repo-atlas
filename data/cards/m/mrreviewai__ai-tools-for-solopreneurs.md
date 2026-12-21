@@ -1,6 +1,6 @@
 # mrreviewai/ai-tools-for-solopreneurs
 
-⭐ 14 · 推送 2026-06-15 · [GitHub](https://github.com/mrreviewai/ai-tools-for-solopreneurs) · 组织维护
+⭐ 15 · 推送 2026-06-15 · [GitHub](https://github.com/mrreviewai/ai-tools-for-solopreneurs) · 组织维护
 
 **面向一人企业的 50+ AI 工具策展清单（7 个部门分类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrreviewai/ai-tools-for-solopreneurs 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-21 13 → 2026-12-20 14（+1）
+2026-11-22 13 → 2026-12-21 15（+2）
 
 
 ---

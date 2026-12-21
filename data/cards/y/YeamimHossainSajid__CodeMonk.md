@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YeamimHossainSajid/CodeMonk 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    title "YeamimHossainSajid/CodeMonk 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-20", "2026-12-21"]
     y-axis "stars" 68 --> 71
-    line [70, 69, 70]
+    line [70, 69, 70, 70]
 ```
 
-2026-11-21 70 → 2026-12-20 70（+0）
+2026-11-22 70 → 2026-12-21 70（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MiraWorkspace/Mira-Harness
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
 
 **本地优先的 AI 桌面工作台：智能体操作文件/终端/浏览器完成任务**
 
@@ -41,6 +41,18 @@
 > L5: **本地优先的个人 AI 桌面工作台**
 > L7: 把对话、项目文件、终端、浏览器和工具执行放进同一个窗口，让 AI 智能体替你完成整理、研究、写作与编程任务。
 > L22: 告诉 Mira 你的目标，选择模型与权限，它会先给出计划，再调用文件、终端、浏览器和插件逐步执行。涉及修改文件或运行命令时，由你确认后才继续；整个过程随时可以查看、打断或回到之前的会话接着做。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MiraWorkspace/Mira-Harness 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
 
 
 ---

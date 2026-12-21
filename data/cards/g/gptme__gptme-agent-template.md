@@ -1,6 +1,6 @@
 # gptme/gptme-agent-template
 
-⭐ 59 · Python · 推送 2026-12-18 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
+⭐ 59 · Python · 推送 2026-12-20 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
 
 **gptme 持久化自主 agent 工作区模板，fork 即创建专属 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gptme/gptme-agent-template 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-21 58 → 2026-12-20 59（+1）
+2026-11-22 58 → 2026-12-21 59（+1）
 
 
 ---

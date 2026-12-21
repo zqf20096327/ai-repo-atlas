@@ -1,6 +1,6 @@
 # MissiaL/travel-search-ru
 
-⭐ 24 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MissiaL/travel-search-ru) · [官网](https://agentskills.io) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MissiaL/travel-search-ru) · [官网](https://agentskills.io) · 个人维护
 
 **面向 AI agent 的俄语旅行搜索技能：机票/跟团/酒店/导览**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MissiaL/travel-search-ru 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-21 23 → 2026-12-20 24（+1）
+2026-11-22 23 → 2026-12-21 25（+2）
 
 
 ---

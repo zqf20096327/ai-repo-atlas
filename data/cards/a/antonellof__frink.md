@@ -1,6 +1,6 @@
 # antonellof/frink
 
-⭐ 75 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
+⭐ 77 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
 **纯 Rust 的 GGUF 本地 LLM 推理引擎，含 OpenAI 兼容服务**
 
@@ -47,12 +47,12 @@ Frink 以纯 Rust 实现 GGUF 模型加载、量化内核、注意力与专家�
 ```mermaid
 xychart-beta
     title "antonellof/frink 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 70 --> 76
-    line [72, 71, 72, 73, 74, 75, 75]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 70 --> 78
+    line [72, 71, 72, 73, 74, 75, 77]
 ```
 
-2026-11-21 72 → 2026-12-20 75（+3）
+2026-11-22 72 → 2026-12-21 77（+5）
 
 
 ---

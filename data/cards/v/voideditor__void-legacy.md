@@ -40,6 +40,18 @@ Void 的 legacy 版本仓库，为新版仓库的备份。产品本身是基于 
 > L12: Use AI agents on your codebase, checkpoint and visualize changes, and bring any model or host locally. Void sends m
 > L24: Void is a fork of the vscode repository. For a guide to our codebase, see VOID_CODEBASE_GUIDE.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voideditor/void-legacy 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `275073eefd6a` · [字段定义](../../DATASET.md)*

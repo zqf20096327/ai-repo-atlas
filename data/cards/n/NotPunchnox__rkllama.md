@@ -1,6 +1,6 @@
 # NotPunchnox/rkllama
 
-⭐ 633 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/NotPunchnox/rkllama) · 个人维护
+⭐ 634 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/NotPunchnox/rkllama) · 个人维护
 
 **在 Rockchip NPU 上运行 LLM 的服务器/客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NotPunchnox/rkllama 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 629 --> 634
-    line [631, 630, 631, 633, 632, 633]
+    title "NotPunchnox/rkllama 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 629 --> 635
+    line [631, 630, 631, 633, 632, 633, 634]
 ```
 
-2026-11-21 631 → 2026-12-20 633（+2）
+2026-11-22 631 → 2026-12-21 634（+3）
 
 
 ---

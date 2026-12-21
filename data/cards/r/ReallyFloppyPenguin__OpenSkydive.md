@@ -1,6 +1,6 @@
 # ReallyFloppyPenguin/OpenSkydive
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ReallyFloppyPenguin/OpenSkydive) · [官网](https://reallyfloppypenguin.github.io/OpenSkydive/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ReallyFloppyPenguin/OpenSkydive) · [官网](https://reallyfloppypenguin.github.io/OpenSkydive/) · 个人维护
 
 **开源 computer-use 桌面 AI agent：看屏幕替你点击输入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ReallyFloppyPenguin/OpenSkydive 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "ReallyFloppyPenguin/OpenSkydive 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-19 3 → 2026-12-20 4（+1）
+2026-12-19 3 → 2026-12-21 5（+2）
 
 
 ---

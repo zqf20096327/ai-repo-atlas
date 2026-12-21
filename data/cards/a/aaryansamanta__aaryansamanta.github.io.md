@@ -1,6 +1,6 @@
 # aaryansamanta/aaryansamanta.github.io
 
-⭐ 319 · HTML · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/aaryansamanta/aaryansamanta.github.io) · 个人维护
+⭐ 319 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aaryansamanta/aaryansamanta.github.io) · 个人维护
 
 **AI/计算生物研究者 Aaryan Samanta 的个人静态主页与研究作品集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaryansamanta/aaryansamanta.github.io 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 318 --> 321
     line [320, 319, 319]
 ```
 
-2026-11-21 320 → 2026-12-20 319（-1）
+2026-11-22 320 → 2026-12-21 319（-1）
 
 
 ---

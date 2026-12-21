@@ -1,6 +1,6 @@
 # devxdh/tokrim
 
-⭐ 24 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
 **为 AI 编码代理清理 CLI 与网页输出的 Rust 代理，削减 token 浪费**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "devxdh/tokrim 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 6 --> 25
-    line [7, 14, 18, 24]
+    title "devxdh/tokrim 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 40
+    line [7, 14, 18, 24, 37]
 ```
 
-2026-12-16 7 → 2026-12-20 24（+17）
+2026-12-16 7 → 2026-12-21 37（+30）
 
 
 ---

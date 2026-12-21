@@ -1,6 +1,6 @@
 # deepvariance/tensorfactory-integrations
 
-⭐ 15 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/deepvariance/tensorfactory-integrations) · [官网](https://tensorfactory.ai/docs/) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/deepvariance/tensorfactory-integrations) · [官网](https://tensorfactory.ai/docs/) · 组织维护
 
 **一条命令把 TensorFactory 模型接入各编程 Agent 工具**
 
@@ -46,12 +46,12 @@ TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等�
 ```mermaid
 xychart-beta
     title "deepvariance/tensorfactory-integrations 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-17 15 → 2026-12-20 15（+0）
+2026-12-17 15 → 2026-12-21 15（+0）
 
 
 ---

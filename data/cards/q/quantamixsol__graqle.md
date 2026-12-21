@@ -1,6 +1,6 @@
 # quantamixsol/graqle
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/quantamixsol/graqle) · [官网](https://graqle.com) · 组织维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/quantamixsol/graqle) · [官网](https://graqle.com) · 组织维护
 
 **为 AI agent 构建持久组织知识图谱并做决策前置校验的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "quantamixsol/graqle 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-21 32 → 2026-12-20 32（+0）
+2026-11-22 32 → 2026-12-21 32（+0）
 
 
 ---

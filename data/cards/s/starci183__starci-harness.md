@@ -1,6 +1,6 @@
 # starci183/starci-harness
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护 · 中文 README
 
 **给 AI 编码代理的任务加契约与干净校验的 CLI 工具**
 
@@ -45,12 +45,12 @@ starci 是一个命令行工具，为 AI 代理的每项工作写入任务契约
 ```mermaid
 xychart-beta
     title "starci183/starci-harness 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 16 --> 20
     line [17, 19, 19]
 ```
 
-2026-11-21 17 → 2026-12-20 19（+2）
+2026-11-22 17 → 2026-12-21 19（+2）
 
 
 ---

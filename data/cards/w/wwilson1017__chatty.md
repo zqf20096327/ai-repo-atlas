@@ -1,6 +1,6 @@
 # wwilson1017/chatty
 
-⭐ 12 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/wwilson1017/chatty) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-31 · [GitHub](https://github.com/wwilson1017/chatty) · 个人维护
 
 **面向个人与中小企业的开源浏览器端 AI 助手平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wwilson1017/chatty 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-21"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    line [10, 11, 12, 11]
 ```
 
-2026-11-21 10 → 2026-12-20 12（+2）
+2026-11-22 10 → 2026-12-21 11（+1）
 
 
 ---

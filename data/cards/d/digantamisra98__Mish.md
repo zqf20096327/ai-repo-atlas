@@ -1,6 +1,6 @@
 # digantamisra98/Mish
 
-⭐ 1,300 · Jupyter Notebook · MIT · 推送 2026-07-20 · [GitHub](https://github.com/digantamisra98/Mish) · [官网](https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0928.pdf) · 个人维护
+⭐ 1,301 · Jupyter Notebook · MIT · 推送 2026-07-20 · [GitHub](https://github.com/digantamisra98/Mish) · [官网](https://www.bmva-archive.org.uk/bmvc/2020/assets/papers/0928.pdf) · 个人维护
 
 **自正则非单调神经网络激活函数，BMVC 2020 官方仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "digantamisra98/Mish 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 1298 --> 1301
-    line [1299, 1300, 1300]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 1298 --> 1302
+    line [1299, 1300, 1301]
 ```
 
-2026-11-21 1,299 → 2026-12-20 1,300（+1）
+2026-11-22 1,299 → 2026-12-21 1,301（+2）
 
 
 ---

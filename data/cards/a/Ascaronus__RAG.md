@@ -1,6 +1,6 @@
 # Ascaronus/RAG
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Ascaronus/RAG) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Ascaronus/RAG) · 个人维护
 
 **面向开发者的本地检索式知识库：对代码/任务/用例做语义搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ascaronus/RAG 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-20 3（+0）
+2026-12-10 3 → 2026-12-21 3（+0）
 
 
 ---

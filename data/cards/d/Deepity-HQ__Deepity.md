@@ -1,6 +1,6 @@
 # Deepity-HQ/Deepity
 
-⭐ 25 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 组织维护
+⭐ 25 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 组织维护
 
 **预测编码神经网络训练引擎，面向研究者替代反向传播**
 
@@ -50,12 +50,12 @@ Deepity 是一个用 C++/CUDA 实现的预测编码（PC）模型训练引擎，
 ```mermaid
 xychart-beta
     title "Deepity-HQ/Deepity 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-21 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 25（+0）
 
 
 ---

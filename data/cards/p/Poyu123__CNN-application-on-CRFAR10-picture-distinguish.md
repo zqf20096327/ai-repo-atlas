@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Poyu123/CNN-application-on-CRFAR10-picture-distinguish 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "Poyu123/CNN-application-on-CRFAR10-picture-distinguish 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 15 --> 30
-    line [29, 17, 16]
+    line [29, 17, 16, 16]
 ```
 
-2026-11-21 29 → 2026-12-20 16（-13）
+2026-11-22 29 → 2026-12-21 16（-13）
 
 
 ---

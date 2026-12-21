@@ -1,6 +1,6 @@
 # vicky002/AlgoWiki
 
-⭐ 4,226 · CSS · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vicky002/AlgoWiki) · [官网](https://vikeshtiwari.com) · 个人维护
+⭐ 4,225 · CSS · MIT · 推送 2026-12-11 · [GitHub](https://github.com/vicky002/AlgoWiki) · [官网](https://vikeshtiwari.com) · 个人维护
 
 **计算机科学多主题学习资源的链接合集仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "vicky002/AlgoWiki 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 4225 --> 4228
-    line [4227, 4226, 4226]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 4224 --> 4228
+    line [4227, 4226, 4225]
 ```
 
-2026-12-13 4,227 → 2026-12-20 4,226（-1）
+2026-12-13 4,227 → 2026-12-21 4,225（-2）
 
 
 ---

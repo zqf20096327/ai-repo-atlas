@@ -1,6 +1,6 @@
 # mikan-919/galois
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mikan-919/galois) · [官网](https://doi.org/10.5281/zenodo.25142663) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mikan-919/galois) · [官网](https://doi.org/10.5281/zenodo.25142663) · 个人维护
 
 **面向科研的 O(1) 内存语言模型架构 Rust+CUDA 实验引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mikan-919/galois 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 9 --> 14
-    line [10, 13, 13]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 9 --> 15
+    line [10, 13, 14]
 ```
 
-2026-12-14 10 → 2026-12-20 13（+3）
+2026-12-14 10 → 2026-12-21 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Allexndr/vibe-product-encyclopedia
 
-⭐ 6 · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Allexndr/vibe-product-encyclopedia) · [官网](https://vibemap.murdasoft.kz) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **vibe-coding 知识库：89 章 playbook 供 AI agent 以 Skill/API 读取**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # noQuli/perplexity-cli
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/noQuli/perplexity-cli) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-07-21 · [GitHub](https://github.com/noQuli/perplexity-cli) · 个人维护
 
 **命令行中调用 Perplexity Sonar 模型的 AI agent 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noQuli/perplexity-cli 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-11-21 44 → 2026-12-20 44（+0）
+2026-11-22 44 → 2026-12-21 45（+1）
 
 
 ---

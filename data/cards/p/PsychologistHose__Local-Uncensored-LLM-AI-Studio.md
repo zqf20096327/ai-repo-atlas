@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PsychologistHose/Local-Uncensored-LLM-AI-Studio 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "PsychologistHose/Local-Uncensored-LLM-AI-Studio 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 97 --> 104
-    line [98, 101, 103]
+    line [98, 101, 103, 103]
 ```
 
-2026-12-18 98 → 2026-12-20 103（+5）
+2026-12-18 98 → 2026-12-21 103（+5）
 
 
 ---

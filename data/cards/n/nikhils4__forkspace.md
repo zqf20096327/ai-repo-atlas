@@ -1,6 +1,6 @@
 # nikhils4/forkspace
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nikhils4/forkspace) · [官网](https://forkspace-app.netlify.app) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nikhils4/forkspace) · [官网](https://forkspace-app.netlify.app) · 个人维护
 
 **为 Claude Code agents 提供多画布并行工作区的开源编辑器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nikhils4/forkspace 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-20 3（+0）
+2026-12-13 3 → 2026-12-21 3（+0）
 
 
 ---

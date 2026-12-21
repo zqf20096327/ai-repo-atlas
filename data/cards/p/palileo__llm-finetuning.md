@@ -46,12 +46,12 @@ Abitmodels 是一个通过 API 提供去审查（abliterated）LLM 推理访问�
 ```mermaid
 xychart-beta
     title "palileo/llm-finetuning 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 7 --> 17
     line [8, 16, 16]
 ```
 
-2026-12-18 8 → 2026-12-20 16（+8）
+2026-12-18 8 → 2026-12-21 16（+8）
 
 
 ---

@@ -1,10 +1,10 @@
 # aaryansamanta/ai-research-publications
 
-⭐ 651 · HTML · 推送 2026-12-13 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
+⭐ 651 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/aaryansamanta/ai-research-publications) · [官网](https://aaryansamanta.github.io/) · 个人维护
 
-**高中生 AI 科研作品集：2 篇论文与多个 ML 项目**
+**高中生研究作品集：2 篇发表论文与多个 AI 研究项目索引**
 
-个人研究作品集仓库，汇总作者在量子启发式机器学习、计算生物学、生物医学影像、野火强化学习与科学教育方向的成果：收录 IEEE AIAM 与 IJHSR 两篇同行评审论文对应的项目，以及 Biohub 细胞追踪、Stanford RNA 折叠、C. elegans 基因组学等 Kaggle/科研项目，附可执行源码、测试、论文稿与方法说明。多项目在 Stanford Medicine、UCLA COSMOS、UCSB SRA 指导下完成，README 明确区分已完成与计划中的实验。
+个人研究作品集仓库，汇总 2 篇同行评审论文（IEEE AIAM、IJHSR）及多个 AI 项目条目，涵盖量子启发式特征搜索与 GNN 编码器、野火强化学习调度、RNA 3D 折叠建模、C. elegans 群体基因组学、盆底超声分析、肺炎 X 光 CNN 分类等。每个条目链接项目页与源码仓库，并以表格区分已实现系统、初步分析与计划中的实验，声明导师与团队贡献归属。
 
 ## 筛选速览
 
@@ -16,19 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 收录 IEEE AIAM、IJHSR 两篇同行评审论文对应项目
-- 涵盖 QIHGA–GNN、RNA 3D 折叠、细胞追踪等研究方向
-- 项目级源码仓库、测试与 manuscript 随仓库提供
-- 注明实验完成状态与团队贡献归属
+- 汇总 2 篇同行评审论文与约 12 个项目条目及源码链接
+- 量子启发式特征搜索（QIHGA）+ GCN/GAT 编码器的 Python CLI 实现，含测试与方法解释
+- 以声明区分已实现、初步与计划中实验，标注团队与导师贡献
+- C. elegans 项目含 RNA-seq 与表达建模分析
 
 ## 适用场景
 
-- 浏览量子和图神经网络方法在生物与地球科学上的应用实例
-- 了解科研项目协作与成果组织方式
+- 查找各研究项目的源码仓库与方法说明
+- 了解量子启发 ML 与生物医学影像方向的入门实现
+- 参考研究归属与可复现性声明方式
 
 ## 场景标签
 
@@ -36,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: **Aaryan Samanta · Research Portfolio**
 > L9: ## A · Featured Research
 > L16:  Illustrative visual for A.6 · IEEE AIAM — Explainable ML A.6 · IEEE AIAM — Explainable ML IEEE AIAM research · 202
+> L65: - **IEEE AIAM:** The repository includes executable QIHGA–GNN source, tests, the manuscript and an interactive meth
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aaryansamanta/ai-research-publications 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 650 --> 665
     line [664, 651, 651]
 ```
 
-2026-11-21 664 → 2026-12-20 651（-13）
+2026-11-22 664 → 2026-12-21 651（-13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `daf8bd3621a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2153739345da` · [字段定义](../../DATASET.md)*

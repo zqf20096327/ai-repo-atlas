@@ -1,6 +1,6 @@
 # juzhang1999/ai-image-enlarger-pro
 
-⭐ 367 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/juzhang1999/ai-image-enlarger-pro) · [官网](https://juzhang1999.github.io/ai-image-enlarger-pro/) · 个人维护
+⭐ 392 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/juzhang1999/ai-image-enlarger-pro) · [官网](https://juzhang1999.github.io/ai-image-enlarger-pro/) · 个人维护
 
 **面向摄影师与设计师的 Windows 图片放大与打印准备应用**
 
@@ -45,13 +45,13 @@ Windows 10/11 桌面应用，将低分辨率图片与照片放大至更高像素
 
 ```mermaid
 xychart-beta
-    title "juzhang1999/ai-image-enlarger-pro 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 70 --> 394
-    line [97, 239, 367]
+    title "juzhang1999/ai-image-enlarger-pro 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 68 --> 421
+    line [97, 239, 367, 392]
 ```
 
-2026-12-18 97 → 2026-12-20 367（+270）
+2026-12-18 97 → 2026-12-21 392（+295）
 
 
 ---

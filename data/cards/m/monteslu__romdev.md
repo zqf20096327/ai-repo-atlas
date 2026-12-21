@@ -1,6 +1,6 @@
 # monteslu/romdev
 
-⭐ 56 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/monteslu/romdev) · 个人维护
+⭐ 56 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/monteslu/romdev) · [官网](https://romdev.org) · 个人维护
 
 **让编码代理构建、运行、调试复古游戏 ROM 的 MCP 工具服务器**
 
@@ -46,13 +46,13 @@ romdev 是一个工具服务器，通过 MCP 和普通 HTTP 暴露 38 个工具�
 
 ```mermaid
 xychart-beta
-    title "monteslu/romdev 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20"]
+    title "monteslu/romdev 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 51 --> 57
-    line [52, 53, 55, 56, 54, 56]
+    line [52, 53, 55, 56, 54, 56, 56]
 ```
 
-2026-11-26 52 → 2026-12-20 56（+4）
+2026-11-26 52 → 2026-12-21 56（+4）
 
 
 ---

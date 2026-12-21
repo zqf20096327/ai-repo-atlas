@@ -42,13 +42,13 @@ LangChain 官方组织下的命令行工具：读取 YAML 规格文件（如定�
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langgraph-gen-py 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 116 --> 120
-    line [117, 118, 119, 119]
+    title "langchain-ai/langgraph-gen-py 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 117 --> 120
+    line [118, 119, 119]
 ```
 
-2026-11-21 117 → 2026-12-20 119（+2）
+2026-11-22 118 → 2026-12-21 119（+1）
 
 
 ---

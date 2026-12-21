@@ -1,6 +1,6 @@
 # niuwoai/willdeep-cli
 
-⭐ 252 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 组织维护 · 中文 README
+⭐ 253 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 组织维护 · 中文 README
 
 **自托管多智能体编码 CLI：常驻 Runtime 跑长任务编码代理**
 
@@ -46,13 +46,13 @@ Rust 编写的自托管 AI Coding Agent，客户端与 Runtime Daemon 分离，�
 
 ```mermaid
 xychart-beta
-    title "niuwoai/willdeep-cli 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-05", "2026-12-20"]
-    y-axis "stars" 251 --> 263
-    line [262, 253, 252, 252]
+    title "niuwoai/willdeep-cli 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    y-axis "stars" 251 --> 254
+    line [253, 252, 253]
 ```
 
-2026-11-21 262 → 2026-12-20 252（-10）
+2026-11-22 253 → 2026-12-21 253（+0）
 
 
 ---

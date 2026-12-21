@@ -46,12 +46,12 @@ NeurIPS 2025 论文《Iterative Self-Incentivization Empowers Large Language Mod
 ```mermaid
 xychart-beta
     title "mangopy/SearchLM 星数(近 5 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-27", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-27", "2026-12-13", "2026-12-21"]
     y-axis "stars" 210 --> 215
     line [214, 213, 214, 211, 211]
 ```
 
-2026-11-13 214 → 2026-12-20 211（-3）
+2026-11-14 214 → 2026-12-21 211（-3）
 
 
 ---

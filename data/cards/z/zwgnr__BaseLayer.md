@@ -1,6 +1,6 @@
 # zwgnr/BaseLayer
 
-⭐ 204 · TypeScript · MIT · 推送 2025-12-24 · [GitHub](https://github.com/zwgnr/BaseLayer) · [官网](https://baselayer.dev/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于 React Aria 与 TailwindCSS 的多部分 React 组件库**
 
@@ -11,7 +11,7 @@ React 组件库，组件基于 React Aria Components 构建，样式使用 Tailw
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

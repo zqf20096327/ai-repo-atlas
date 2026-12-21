@@ -1,6 +1,6 @@
 # DazzleML/comfyui-triton-and-sageattention-installer
 
-⭐ 251 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/DazzleML/comfyui-triton-and-sageattention-installer) · 组织维护
+⭐ 253 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/DazzleML/comfyui-triton-and-sageattention-installer) · 组织维护
 
 **Windows 用户在 ComfyUI 中自动安装 Triton 与 SageAttention 的安装器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DazzleML/comfyui-triton-and-sageattention-installer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 248 --> 252
-    line [249, 250, 251, 251]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 248 --> 254
+    line [249, 250, 251, 253]
 ```
 
-2026-11-21 249 → 2026-12-20 251（+2）
+2026-11-22 249 → 2026-12-21 253（+4）
 
 
 ---

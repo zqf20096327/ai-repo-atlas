@@ -1,6 +1,6 @@
 # dzubakin/strata-scoria
 
-⭐ 4 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dzubakin/strata-scoria) · 个人维护 · 中文 README
+⭐ 5 · C++ · MIT · 推送 2026-12-11 · [GitHub](https://github.com/dzubakin/strata-scoria) · 个人维护 · 中文 README
 
 **面向 8-16 GB 显卡运行大型 MoE 模型的本地 LLM 引擎分支**
 
@@ -47,12 +47,12 @@ Strata 的分支（基于 v0.2.29，MIT），定位为本地 LLM 推理引擎。
 ```mermaid
 xychart-beta
     title "dzubakin/strata-scoria 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-21"]
     y-axis "stars" 3 --> 6
-    line [5, 4, 4]
+    line [5, 4, 5]
 ```
 
-2026-12-10 5 → 2026-12-20 4（-1）
+2026-12-10 5 → 2026-12-21 5（+0）
 
 
 ---

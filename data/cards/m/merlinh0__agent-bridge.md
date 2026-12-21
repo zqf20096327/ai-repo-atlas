@@ -1,6 +1,6 @@
 # merlinh0/agent-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/merlinh0/agent-bridge) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/merlinh0/agent-bridge) · 个人维护
 
 **MCP server：从 Claude 编排并行 AI 编码 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "merlinh0/agent-bridge 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-21 5 → 2026-12-20 5（+0）
+2026-11-22 5 → 2026-12-21 6（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # vivekchand/clawmetry
 
-⭐ 443 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 个人维护 · 中文 README
+⭐ 443 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 个人维护
 
-**为 AI agent 运行时提供会话、工具调用、token 与成本监控的观测平台**
+**为 AI agent 运行时提供会话、工具调用、token 与成本的观测治理面板**
 
-ClawMetry 读取本机各 agent 运行时已写入的会话文件与日志，无需 SDK 或代码改动，在单一仪表盘展示会话时间线、逐工具回放、token 与成本分解、上下文窗口利用率及异常信号（循环、重复失败）。支持 32 个运行时，其中 4 个由开源免费版读取，其余由闭源 clawmetry-pro 读取；另提供审批拦截、告警路由与物理 AI 试点观测。默认仅观测，控制功能需显式开启，数据默认不出本机。
+以独立守护进程读取本机各 agent 运行时已有的会话文件与日志，无需 SDK 或代码改动，输出会话时间线、逐工具回放、token 与费用分解、循环/重复失败等轨迹信号，并汇总为按运行时/模型/天计的成本视图；提供可选的 LLM 调用 HTTP 拦截器与工具调用审批控制。开源版读取 OpenClaw、NVIDIA NemoClaw、Goose、Qwen Code 四种运行时，其余 29 种由闭源 companion 包在付费计划下读取。物理 AI 部分处于早期限定范围试点，不提供安全认证。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ ClawMetry 读取本机各 agent 运行时已写入的会话文件与日志，无
 
 ## 能力要点
 
-- 读取本地会话文件与日志，无需 SDK、代码改动或插桩
-- 按 provider 独立测量上下文窗口利用率，并标注数据来源（model_table/observed_floor/default 等）
-- 告警支持预算上限、错误激增、agent 离线，路由到 Slack/Discord/PagerDuty/Telegram/Email
-- 默认数据不出本机，连接上传采用端到端加密，出口目标在 docs/EGRESS.md 逐项清点
+- 读取 33 种 agent 运行时的会话文件，零改动接入（session-file tailing）
+- 按 provider 分别设定上下文窗口尺子并标注 provenance（model_table/explicit_marker/observed_floor/default）
+- 可选 HTTP 拦截器与审批/工具风险策略、OTel 导出与防篡改审计日志（Pro）
+- 桌面应用（macOS/Windows/Linux）与 pip 安装两种途径，本地数据默认不出机器
 
 ## 适用场景
 
-- 在一台机器上统一查看多个 agent 运行时的会话与成本
-- 按模型/会话/天追踪 token 花费并设置预算上限告警
-- 在工具调用执行前暂停并审批高风险操作
-- 人形机器人、机器狗、无人机试点的意图与遥测对齐观测
+- 在同一台开发机上集中查看多个 agent 运行时的 token 消耗与费用
+- 排查 agent 循环、重复失败与上下文溢出问题
+- 对高风险工具调用设置预算上限与运行前审批
 
 ## 场景标签
 
@@ -46,14 +45,14 @@ ClawMetry 读取本机各 agent 运行时已写入的会话文件与日志，无
 
 ```mermaid
 xychart-beta
-    title "vivekchand/clawmetry 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-20"]
+    title "vivekchand/clawmetry 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-21"]
     y-axis "stars" 436 --> 444
-    line [439, 437, 439, 440, 441, 443, 443]
+    line [437, 439, 440, 441, 443, 443]
 ```
 
-2026-11-21 439 → 2026-12-20 443（+4）
+2026-11-22 437 → 2026-12-21 443（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `7c13e8878c3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `99e794f0324d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # tomasz-tomczyk/crit-web
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
+⭐ 39 · Elixir · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tomasz-tomczyk/crit-web) · [官网](https://crit.md) · 个人维护
 
 **为 crit CLI 提供托管分享评论的 Web 服务**
 
@@ -46,12 +46,12 @@ crit-web 是本地优先 CLI 工具 Crit 的托管分享目标：用户在本地
 ```mermaid
 xychart-beta
     title "tomasz-tomczyk/crit-web 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-21 38 → 2026-12-20 38（+0）
+2026-11-22 38 → 2026-12-21 39（+1）
 
 
 ---

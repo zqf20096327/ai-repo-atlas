@@ -1,6 +1,6 @@
 # hoangsonww/Forge-Agentic-Coding-CLI
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoangsonww/Forge-Agentic-Coding-CLI) · [官网](https://hoangsonww.github.io/Forge-Agentic-Coding-CLI/) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoangsonww/Forge-Agentic-Coding-CLI) · [官网](https://hoangsonww.github.io/Forge-Agentic-Coding-CLI/) · 个人维护
 
 **本地优先的多智能体软件工程运行时（CLI/REPL/UI）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/Forge-Agentic-Coding-CLI 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 28（+1）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Thomaszhou22/prompt-optimizer-skill
 
-⭐ 27 · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Thomaszhou22/prompt-optimizer-skill) · 个人维护 · 中文 README
+⭐ 28 · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Thomaszhou22/prompt-optimizer-skill) · 个人维护 · 中文 README
 
 **给 AI 助手用户的一套提示词模板库与优化技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Thomaszhou22/prompt-optimizer-skill 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-21 25 → 2026-12-20 27（+2）
+2026-11-22 25 → 2026-12-21 28（+3）
 
 
 ---

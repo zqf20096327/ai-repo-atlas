@@ -1,6 +1,6 @@
 # SeeRay11/OpenFlow
 
-⭐ 190 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/SeeRay11/OpenFlow) · [官网](https://www.reddit.com/r/OpenFlowAI/) · 个人维护
+⭐ 191 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/SeeRay11/OpenFlow) · [官网](https://www.reddit.com/r/OpenFlowAI/) · 个人维护
 
 **多智能体 AI 工作流的可视化编排器**
 
@@ -46,12 +46,12 @@ OpenFlow 是基于 opencode 引擎（通过 opencode serve 驱动）构建的独
 ```mermaid
 xychart-beta
     title "SeeRay11/OpenFlow 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 181 --> 191
-    line [182, 184, 185, 186, 187, 189, 190, 190]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 181 --> 192
+    line [182, 184, 185, 186, 187, 189, 190, 191]
 ```
 
-2026-11-21 182 → 2026-12-20 190（+8）
+2026-11-22 182 → 2026-12-21 191（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # datalayer/agent-runtimes
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
 
 **托管运行 AI Agent 的 Python 服务器与配套前端组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "datalayer/agent-runtimes 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-19", "2026-12-21"]
     y-axis "stars" 23 --> 26
     line [24, 25, 24, 25, 25]
 ```
 
-2026-11-21 24 → 2026-12-20 25（+1）
+2026-11-22 24 → 2026-12-21 25（+1）
 
 
 ---

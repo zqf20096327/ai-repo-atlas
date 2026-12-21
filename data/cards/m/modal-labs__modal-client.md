@@ -1,6 +1,6 @@
 # modal-labs/modal-client
 
-⭐ 546 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/modal-labs/modal-client) · [官网](https://modal.com/docs) · 组织维护
+⭐ 545 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/modal-labs/modal-client) · [官网](https://modal.com/docs) · 组织维护
 
 **Modal 官方 SDK 仓库：部署无服务器应用并操作 Modal 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "modal-labs/modal-client 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20"]
+    title "modal-labs/modal-client 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 538 --> 547
-    line [539, 540, 542, 543, 542, 543, 544, 545, 546]
+    line [539, 540, 542, 543, 542, 543, 544, 545, 546, 545]
 ```
 
-2026-11-21 539 → 2026-12-20 546（+7）
+2026-11-22 539 → 2026-12-21 545（+6）
 
 
 ---

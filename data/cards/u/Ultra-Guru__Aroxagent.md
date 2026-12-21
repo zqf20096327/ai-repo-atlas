@@ -1,6 +1,6 @@
 # Ultra-Guru/Aroxagent
 
-⭐ 24 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Ultra-Guru/Aroxagent) · [官网](https://ultra-guru.github.io/Aroxagent/) · 个人维护 · 中文 README
+⭐ 25 · Kotlin · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Ultra-Guru/Aroxagent) · [官网](https://ultra-guru.github.io/Aroxagent/) · 个人维护 · 中文 README
 
 **跑在 Android 手机上的 AI 编码智能体工作台，313 工具+PRoot Ubuntu 终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ultra-Guru/Aroxagent 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-12-07", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-12-07 22 → 2026-12-20 24（+2）
+2026-12-07 22 → 2026-12-21 25（+3）
 
 
 ---

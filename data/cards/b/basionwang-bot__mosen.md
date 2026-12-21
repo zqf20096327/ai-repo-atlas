@@ -1,6 +1,6 @@
 # basionwang-bot/mosen
 
-⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/basionwang-bot/mosen) · [官网](https://basion.wang/mosen/) · 个人维护 · 中文 README
+⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/basionwang-bot/mosen) · [官网](https://basion.wang/mosen/) · 个人维护 · 中文 README
 
 **跨端持久化 AI 伙伴工作系统，含沙箱与电话终端开源框架**
 
@@ -46,12 +46,12 @@ Mosen 是覆盖 Web、桌面（macOS/Windows/Linux）、移动（iOS/Android）�
 ```mermaid
 xychart-beta
     title "basionwang-bot/mosen 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 3 --> 16
     line [4, 9, 12, 13, 15, 15]
 ```
 
-2026-12-12 4 → 2026-12-20 15（+11）
+2026-12-12 4 → 2026-12-21 15（+11）
 
 
 ---

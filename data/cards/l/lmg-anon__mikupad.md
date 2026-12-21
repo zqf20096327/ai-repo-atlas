@@ -1,6 +1,6 @@
 # lmg-anon/mikupad
 
-⭐ 761 · HTML · AGPL-3.0 · 推送 2025-12-27 · [GitHub](https://github.com/lmg-anon/mikupad) · [官网](https://lmg-anon.github.io/mikupad/mikupad.html) · 个人维护
+⭐ 762 · HTML · AGPL-3.0 · 推送 2025-12-27 · [GitHub](https://github.com/lmg-anon/mikupad) · [官网](https://lmg-anon.github.io/mikupad/mikupad.html) · 个人维护
 
 **单 HTML 文件的浏览器端 LLM 文本生成前端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lmg-anon/mikupad 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 756 --> 762
-    line [758, 757, 758, 759, 760, 761, 761]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 756 --> 763
+    line [758, 757, 758, 759, 760, 761, 762]
 ```
 
-2026-11-21 758 → 2026-12-20 761（+3）
+2026-11-22 758 → 2026-12-21 762（+4）
 
 
 ---

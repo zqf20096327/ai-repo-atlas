@@ -1,6 +1,6 @@
 # ever-co/works
 
-⭐ 212 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ever-co/works) · [官网](https://ever.works) · 组织维护
+⭐ 212 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ever-co/works) · [官网](https://ever.works) · 组织维护
 
 **开源 agentic 运行时：从想法自动研究、生成并部署整站业务**
 
@@ -47,12 +47,12 @@ Ever Works 是一个开源 agentic 运行时（AGPL-3.0），输入一个想法�
 ```mermaid
 xychart-beta
     title "ever-co/works 星数(近 7 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21"]
     y-axis "stars" 204 --> 213
     line [205, 206, 207, 208, 209, 212, 212]
 ```
 
-2026-12-06 205 → 2026-12-20 212（+7）
+2026-12-06 205 → 2026-12-21 212（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-dream
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-dream) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-dream) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **给 DSH 的任务经验记忆插件：复盘任务并回用经验**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的原生插件，在任务结束后按开关与额度�
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-dream 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    line [14, 15, 16, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 16（+2）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

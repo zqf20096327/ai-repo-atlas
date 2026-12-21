@@ -1,6 +1,6 @@
 # tidert/tidert
 
-⭐ 3 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/tidert/tidert) · [官网](https://tidert.com) · 组织维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tidert/tidert) · [官网](https://tidert.com) · 组织维护
 
 **团队自托管的多 agent 运行时：含模型网关与仪表盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tidert/tidert 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 8
+    line [4, 3, 7]
 ```
 
-2026-12-16 4 → 2026-12-20 3（-1）
+2026-12-16 4 → 2026-12-21 7（+3）
 
 
 ---

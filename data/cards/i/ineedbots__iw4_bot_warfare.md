@@ -1,6 +1,6 @@
 # ineedbots/iw4_bot_warfare
 
-⭐ 192 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
+⭐ 193 · GSC · 推送 2026-12-13 · [GitHub](https://github.com/ineedbots/iw4_bot_warfare) · [官网](https://www.moddb.com/mods/bot-warfare) · 个人维护
 
 **为 MW2 多人模式添加 AI 机器人的 GSC 模组**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ineedbots/iw4_bot_warfare 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 186 --> 193
-    line [187, 188, 189, 190, 191, 192, 192]
+    title "ineedbots/iw4_bot_warfare 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 187 --> 194
+    line [188, 189, 190, 191, 192, 193]
 ```
 
-2026-11-21 187 → 2026-12-20 192（+5）
+2026-11-22 188 → 2026-12-21 193（+5）
 
 
 ---

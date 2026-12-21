@@ -1,6 +1,6 @@
 # yoshoku/rumale
 
-⭐ 923 · Ruby · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/yoshoku/rumale) · [官网](https://rubygems.org/gems/rumale) · 个人维护
+⭐ 924 · Ruby · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/yoshoku/rumale) · [官网](https://rubygems.org/gems/rumale) · 个人维护
 
 **Ruby 机器学习库：提供类 Scikit-Learn 接口的算法集合**
 
@@ -44,12 +44,12 @@ Rumale 是纯 Ruby 编写的机器学习库，提供与 Python Scikit-Learn 相�
 ```mermaid
 xychart-beta
     title "yoshoku/rumale 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 918 --> 924
-    line [919, 920, 921, 922, 923, 923]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 918 --> 925
+    line [919, 920, 921, 922, 923, 924]
 ```
 
-2026-11-21 919 → 2026-12-20 923（+4）
+2026-11-22 919 → 2026-12-21 924（+5）
 
 
 ---

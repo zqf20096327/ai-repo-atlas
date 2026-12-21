@@ -1,6 +1,6 @@
 # ianustec/neura-office
 
-⭐ 97 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ianustec/neura-office) · [官网](https://ianustec.com) · 组织维护
+⭐ 98 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/ianustec/neura-office) · [官网](https://ianustec.com) · 组织维护
 
 **为 Open WebUI 提供原生 Word/PPT/Excel 文件生成的工具套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ianustec/neura-office 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 91 --> 98
-    line [92, 93, 94, 95, 96, 97]
+    title "ianustec/neura-office 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 91 --> 99
+    line [92, 93, 94, 95, 96, 97, 98]
 ```
 
-2026-11-21 92 → 2026-12-20 97（+5）
+2026-11-22 92 → 2026-12-21 98（+6）
 
 
 ---

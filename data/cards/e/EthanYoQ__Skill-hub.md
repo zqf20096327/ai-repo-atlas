@@ -1,6 +1,6 @@
 # EthanYoQ/Skill-hub
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthanYoQ/Skill-hub) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/EthanYoQ/Skill-hub) · 个人维护 · 中文 README
 
 **面向 Codex/Claude Code 等的中文 Agent 技能库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EthanYoQ/Skill-hub 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "EthanYoQ/Skill-hub 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

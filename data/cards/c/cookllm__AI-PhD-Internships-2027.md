@@ -1,6 +1,6 @@
 # cookllm/AI-PhD-Internships-2027
 
-⭐ 16 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
+⭐ 16 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
 
 **面向 PhD 求职者的 2027 AI/ML 研究实习岗位清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cookllm/AI-PhD-Internships-2027 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 17
-    line [3, 4, 5, 6, 7, 9, 10, 12, 11, 13, 14, 16, 16]
+    title "cookllm/AI-PhD-Internships-2027 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 3 --> 17
+    line [4, 5, 6, 7, 9, 10, 12, 11, 13, 14, 16, 16]
 ```
 
-2026-11-21 3 → 2026-12-20 16（+13）
+2026-11-22 4 → 2026-12-21 16（+12）
 
 
 ---

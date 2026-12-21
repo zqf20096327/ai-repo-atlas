@@ -1,6 +1,6 @@
 # avivsinai/jenkins-cli
 
-⭐ 107 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
+⭐ 107 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
 
 **给 Jenkins 运维者的 GitHub CLI 风格终端管理工具**
 
@@ -47,12 +47,12 @@ jk 是单个 Go 二进制的非官方 Jenkins CLI，提供多控制器上下文�
 ```mermaid
 xychart-beta
     title "avivsinai/jenkins-cli 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-18", "2026-12-21"]
     y-axis "stars" 101 --> 108
     line [102, 103, 107, 107]
 ```
 
-2026-11-21 102 → 2026-12-20 107（+5）
+2026-11-22 102 → 2026-12-21 107（+5）
 
 
 ---

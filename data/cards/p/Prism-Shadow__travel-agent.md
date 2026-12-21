@@ -44,13 +44,13 @@ Electron 桌面应用：用户用自然语言描述行程需求，agent 在应�
 
 ```mermaid
 xychart-beta
-    title "Prism-Shadow/travel-agent 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-12-20"]
-    y-axis "stars" 50 --> 54
-    line [51, 52, 53, 53]
+    title "Prism-Shadow/travel-agent 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
+    y-axis "stars" 51 --> 54
+    line [52, 53, 53]
 ```
 
-2026-11-21 51 → 2026-12-20 53（+2）
+2026-11-22 52 → 2026-12-21 53（+1）
 
 
 ---

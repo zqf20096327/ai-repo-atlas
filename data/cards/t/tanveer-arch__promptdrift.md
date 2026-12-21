@@ -46,13 +46,13 @@ Git 原生的 CLI 与 GitHub Action，定时对未变更的提示词重复探测
 
 ```mermaid
 xychart-beta
-    title "tanveer-arch/promptdrift 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    title "tanveer-arch/promptdrift 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-20 11（+1）
+2026-12-16 10 → 2026-12-21 11（+1）
 
 
 ---

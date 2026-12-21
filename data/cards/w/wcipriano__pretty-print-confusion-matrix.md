@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wcipriano/pretty-print-confusion-matrix 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 536 --> 538
     line [537, 537]
 ```
 
-2026-11-21 537 → 2026-12-20 537（+0）
+2026-11-22 537 → 2026-12-21 537（+0）
 
 
 ---

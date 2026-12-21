@@ -1,6 +1,6 @@
 # Farkoal2128/AutoClip-MVP
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · PowerShell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Farkoal2128/AutoClip-MVP) · [官网](https://github.com/Farkoal2128/AutoClip-MVP/releases/latest) · 个人维护
 
 **给主播/创作者用本地 AI 把长视频剪成带字幕的短视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Farkoal2128/AutoClip-MVP 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-16", "2026-12-13", "2026-12-17"]
+    x-axis ["2026-11-10", "2026-11-16", "2026-12-13", "2026-12-21"]
     y-axis "stars" 2 --> 11
     line [3, 4, 10, 10]
 ```
 
-2026-11-10 3 → 2026-12-17 10（+7）
+2026-11-10 3 → 2026-12-21 10（+7）
 
 
 ---

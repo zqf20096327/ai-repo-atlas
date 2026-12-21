@@ -45,12 +45,12 @@ vue3-composition-admin 是一个管理端模板解决方案，基于 vue3、Type
 ```mermaid
 xychart-beta
     title "RainManGO/xingyu-ai-platform 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 3232 --> 3234
     line [3233, 3233]
 ```
 
-2026-12-18 3,233 → 2026-12-20 3,233（+0）
+2026-12-18 3,233 → 2026-12-21 3,233（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nudgebee/nudgebee
 
-⭐ 523 · Go · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
+⭐ 522 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/nudgebee/nudgebee) · [官网](https://nudgebee.com/) · 组织维护
 
 **给云运维/SRE/FinOps 团队的自托管 AI agent 运维平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nudgebee/nudgebee 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20"]
+    title "nudgebee/nudgebee 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 520 --> 526
-    line [523, 524, 525, 524, 523, 521, 522, 523]
+    line [523, 524, 525, 524, 523, 521, 522, 523, 522]
 ```
 
-2026-11-21 523 → 2026-12-20 523（+0）
+2026-11-22 523 → 2026-12-21 522（-1）
 
 
 ---

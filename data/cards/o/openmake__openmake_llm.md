@@ -1,6 +1,6 @@
 # openmake/openmake_llm
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
 **自托管 AI 工作区：编排本地/开放权重模型与 agent 协作**
 
@@ -47,12 +47,12 @@ OpenMake 是自托管的开源 AI 工作区与 agent 运行时，通过 LiteLLM 
 ```mermaid
 xychart-beta
     title "openmake/openmake_llm 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-15", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-15", "2026-12-17", "2026-12-21"]
     y-axis "stars" 43 --> 48
     line [44, 45, 46, 47, 47]
 ```
 
-2026-11-21 44 → 2026-12-20 47（+3）
+2026-11-22 44 → 2026-12-21 47（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # fyzsd/LocalMind
 
-⭐ 9 · Kotlin · MIT · 推送 2026-12-09 · [GitHub](https://github.com/fyzsd/LocalMind) · 个人维护 · 中文 README
+⭐ 10 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fyzsd/LocalMind) · 个人维护 · 中文 README
 
 **Android 本地大模型客户端：离线 GGUF 推理，也可转在线接口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fyzsd/LocalMind 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 10]
 ```
 
-2026-12-10 7 → 2026-12-20 9（+2）
+2026-12-10 7 → 2026-12-21 10（+3）
 
 
 ---

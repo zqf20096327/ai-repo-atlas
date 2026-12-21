@@ -1,6 +1,6 @@
 # openai/openai-guardrails-python
 
-⭐ 281 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/openai/openai-guardrails-python) · [官网](https://guardrails.openai.com) · 组织维护
+⭐ 282 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/openai/openai-guardrails-python) · [官网](https://guardrails.openai.com) · 组织维护
 
 **给 LLM 应用加输入/输出安全合规检查的 Python 库**
 
@@ -45,12 +45,12 @@ OpenAI Guardrails 的 Python 实现，包装 OpenAI Python 客户端，在调用
 ```mermaid
 xychart-beta
     title "openai/openai-guardrails-python 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 267 --> 282
-    line [268, 269, 270, 271, 272, 273, 275, 277, 278, 279, 280, 281, 281]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 267 --> 283
+    line [268, 269, 270, 271, 272, 273, 275, 277, 278, 279, 280, 281, 282]
 ```
 
-2026-11-21 268 → 2026-12-20 281（+13）
+2026-11-22 268 → 2026-12-21 282（+14）
 
 
 ---

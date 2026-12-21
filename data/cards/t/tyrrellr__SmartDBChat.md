@@ -40,6 +40,18 @@ FastAPI + React 前后端分离的数据库问答工作台：用户用自然语�
 > L3: SmartDBChat 是一个基于大语言模型（LLM）的自然语言数据库查询与分析工作台（NL2SQL + BI + MCP）。用户无需编写 SQL，只需用自然语言提问，系统即可自动完成图谱 Schema Linking、生成受 AS
 > L20: 系统基于 OpenAI 兼容协议，侧边栏/连接弹窗内置主流服务商预设（也支持任意自定义端点）：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tyrrellr/SmartDBChat 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-20 11 → 2026-12-21 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `abfaacc4f631` · [字段定义](../../DATASET.md)*

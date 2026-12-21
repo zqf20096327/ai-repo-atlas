@@ -1,6 +1,6 @@
 # BrackRat/NeatSay
 
-⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
 **面向个人用户的本地 AI 语音输入与本地 Agent 委派工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrackRat/NeatSay 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 7 --> 21
     line [8, 16, 17, 20, 20]
 ```
 
-2026-12-14 8 → 2026-12-20 20（+12）
+2026-12-14 8 → 2026-12-21 20（+12）
 
 
 ---

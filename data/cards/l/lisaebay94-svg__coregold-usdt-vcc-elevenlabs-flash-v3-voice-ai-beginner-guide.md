@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 3 --> 13
     line [4, 12, 12]
 ```
 
-2026-12-18 4 → 2026-12-20 12（+8）
+2026-12-18 4 → 2026-12-21 12（+8）
 
 
 ---

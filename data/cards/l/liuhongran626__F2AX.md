@@ -1,6 +1,6 @@
 # liuhongran626/F2AX
 
-⭐ 121 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liuhongran626/F2AX) · [官网](https://liuhongran626.github.io/F2AX/?lang=zh) · 个人维护 · 中文 README
+⭐ 129 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/liuhongran626/F2AX) · [官网](https://liuhongran626.github.io/F2AX/?lang=zh) · 个人维护 · 中文 README
 
 **把 Figma 设计稿转成 Android XML 布局的命令行 Skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liuhongran626/F2AX 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 131
-    line [19, 31, 45, 62, 85, 99, 112, 120, 121]
+    title "liuhongran626/F2AX 星数(近 10 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 8 --> 140
+    line [19, 31, 45, 62, 85, 99, 112, 120, 121, 129]
 ```
 
-2026-12-12 19 → 2026-12-20 121（+102）
+2026-12-12 19 → 2026-12-21 129（+110）
 
 
 ---

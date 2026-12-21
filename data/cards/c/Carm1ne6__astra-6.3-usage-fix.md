@@ -40,6 +40,18 @@
 > L25: GPT-6.3 Astra is the best model in Codex, and the fastest way to hit your 5-hour limit. This repo makes the limit l
 > L104: **Requirements:** Codex CLI or the desktop app. `codex -p lean` needs Codex 0.134.0 or newer, which reads the sepa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Carm1ne6/astra-6.3-usage-fix 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6ffb0851c9b4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # caudra/caudra
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/caudra/caudra) · [官网](https://caudra.ai) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/caudra/caudra) · [官网](https://caudra.ai) · 个人维护
 
 **面向开发者的终端 TUI 编码 Agent，含 Autopilot 与后台子代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "caudra/caudra 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

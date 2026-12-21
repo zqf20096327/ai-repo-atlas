@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 15 · C++ · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
+⭐ 20 · C++ · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
 **在 8 GB 单显卡上运行大型稠密与 MoE 模型的本地推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "1picassoai/orochi 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 4 --> 16
-    line [5, 13, 15]
+    title "1picassoai/orochi 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 21
+    line [5, 13, 15, 20]
 ```
 
-2026-12-18 5 → 2026-12-20 15（+10）
+2026-12-18 5 → 2026-12-21 20（+15）
 
 
 ---

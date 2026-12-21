@@ -1,6 +1,6 @@
 # yan-systems/yan
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yan-systems/yan) · 组织维护 · 中文 README
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yan-systems/yan) · 组织维护 · 中文 README
 
 **面向长程协作的本地优先个人 AI 智能体桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yan-systems/yan 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-16 19 → 2026-12-20 19（+0）
+2026-12-16 19 → 2026-12-21 19（+0）
 
 
 ---

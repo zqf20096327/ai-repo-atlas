@@ -1,6 +1,6 @@
 # hideaki/human-distillation
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hideaki/human-distillation) · [官网](https://claude.ai/artifact/DT4Eotmtno3AZhJtxc7fA5) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hideaki/human-distillation) · [官网](https://claude.ai/artifact/DT4Eotmtno3AZhJtxc7fA5) · 个人维护
 
 **面向学习者的树状分支 AI 对话界面，可对答案任意部分追问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hideaki/human-distillation 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-20 5（+2）
+2026-11-26 3 → 2026-12-21 5（+2）
 
 
 ---

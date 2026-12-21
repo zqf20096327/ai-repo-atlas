@@ -1,6 +1,6 @@
 # zeraix/zeraix
 
-⭐ 397 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zeraix/zeraix) · [官网](https://zeraix.com) · 组织维护
+⭐ 398 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/zeraix/zeraix) · [官网](https://zeraix.com) · 组织维护
 
 **开源本地 AI 桌面工作台：本机运行模型、文件、工具与 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeraix/zeraix 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21"]
     y-axis "stars" 396 --> 406
-    line [405, 403, 404, 403, 397, 397]
+    line [405, 403, 404, 403, 397, 398]
 ```
 
-2026-11-21 405 → 2026-12-20 397（-8）
+2026-11-22 405 → 2026-12-21 398（-7）
 
 
 ---

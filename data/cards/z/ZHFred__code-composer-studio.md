@@ -1,6 +1,6 @@
 # ZHFred/code-composer-studio
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ZHFred/code-composer-studio) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ZHFred/code-composer-studio) · 个人维护 · 中文 README
 
 **面向 LLM 的作曲 Skill：代码作曲生成 MIDI 与音频工程**
 
@@ -40,6 +40,18 @@
 > L3: 面向大语言模型（LLM）的开源作曲 Skill：用代码作曲、编曲、读谱，生成多轨 MIDI，并通过真实乐器的 SFZ 采样渲染音频，最后在 REAPER 中分轨混音，交付可移植的 RPP 工程。
 > L40: 2. **交给支持 Skills 的工具**：把整个 `code-composer-studio` 文件夹放进该工具的技能目录。
 > L41: 3. **交给只能读取文件的 AI**：让它先读 `code-composer-studio/SKILL.md`，再复制目录并运行测试。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZHFred/code-composer-studio 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-20 3 → 2026-12-21 5（+2）
 
 
 ---

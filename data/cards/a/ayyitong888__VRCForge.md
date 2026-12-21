@@ -45,13 +45,13 @@ VRCForge 是面向 VRChat Avatar 创作者的开源改模工具，由 Windows Ap
 
 ```mermaid
 xychart-beta
-    title "ayyitong888/VRCForge 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    title "ayyitong888/VRCForge 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-20", "2026-12-21"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-11-21 22 → 2026-12-20 24（+2）
+2026-11-22 22 → 2026-12-21 24（+2）
 
 
 ---

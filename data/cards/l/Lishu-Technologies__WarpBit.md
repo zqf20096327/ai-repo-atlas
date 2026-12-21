@@ -1,6 +1,6 @@
 # Lishu-Technologies/WarpBit
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Lishu-Technologies/WarpBit) · [官网](https://github.lishudijun.com) · 组织维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Lishu-Technologies/WarpBit) · [官网](https://github.lishudijun.com) · 组织维护
 
 **面向消费级 GPU 的超低比特量化推理内核与 vLLM 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lishu-Technologies/WarpBit 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-20 3（+0）
+2026-12-17 3 → 2026-12-21 3（+0）
 
 
 ---

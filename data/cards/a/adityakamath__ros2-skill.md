@@ -1,6 +1,6 @@
 # adityakamath/ros2-skill
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/adityakamath/ros2-skill) · [官网](kamathrobotics.com) · 个人维护
 
 **让 AI agent 通过 JSON CLI 操作与检查 ROS 2 机器人的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adityakamath/ros2-skill 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-21 21 → 2026-12-20 22（+1）
+2026-11-22 21 → 2026-12-21 22（+1）
 
 
 ---

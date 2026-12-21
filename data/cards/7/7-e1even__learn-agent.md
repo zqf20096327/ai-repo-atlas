@@ -1,6 +1,6 @@
 # 7-e1even/learn-agent
 
-⭐ 282 · JavaScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/7-e1even/learn-agent) · 个人维护 · 中文 README
+⭐ 283 · JavaScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/7-e1even/learn-agent) · 个人维护 · 中文 README
 
 **AI Agent 开发学习笔记库：拆解 coding agent 内部机制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "7-e1even/learn-agent 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21"]
     y-axis "stars" 281 --> 293
-    line [291, 292, 291, 292, 282, 282]
+    line [291, 292, 291, 292, 282, 283]
 ```
 
-2026-11-21 291 → 2026-12-20 282（-9）
+2026-11-22 291 → 2026-12-21 283（-8）
 
 
 ---

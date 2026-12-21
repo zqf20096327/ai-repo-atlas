@@ -1,6 +1,6 @@
 # KRLabsOrg/squeez
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/KRLabsOrg/squeez) · [官网](https://krlabsorg.github.io/squeez) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/KRLabsOrg/squeez) · [官网](https://krlabsorg.github.io/squeez) · 组织维护
 
 **给 LLM 编码代理的工具输出剪枝器：只留相关行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KRLabsOrg/squeez 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-03", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 28, 29, 30]
 ```
 
-2026-11-21 26 → 2026-12-20 29（+3）
+2026-11-22 26 → 2026-12-21 30（+4）
 
 
 ---

@@ -45,12 +45,12 @@ pijev 是 TypeSafe Python SDK 的第三方扩展：把 Jev 的 Choice 问答在�
 ```mermaid
 xychart-beta
     title "TypeLLM/pijev 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-21 33 → 2026-12-20 33（+0）
+2026-11-22 33 → 2026-12-21 33（+0）
 
 
 ---

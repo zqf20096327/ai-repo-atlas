@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huangzh13/StyleGAN.pytorch 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "huangzh13/StyleGAN.pytorch 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 377 --> 380
-    line [378, 379]
+    line [378, 379, 379]
 ```
 
-2026-11-21 378 → 2026-12-20 379（+1）
+2026-11-22 378 → 2026-12-21 379（+1）
 
 
 ---

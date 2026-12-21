@@ -1,6 +1,6 @@
 # albertofettucini/Council
 
-⭐ 117 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/albertofettucini/Council) · 个人维护
+⭐ 118 · Swift · MIT · 推送 2026-11-19 · [GitHub](https://github.com/albertofettucini/Council) · 个人维护
 
 **macOS 应用：多模型并行回答、盲评互审、分歧打分，用户自备 API key**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "albertofettucini/Council 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 116 --> 118
-    line [117, 117]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 116 --> 119
+    line [117, 118]
 ```
 
-2026-11-21 117 → 2026-12-20 117（+0）
+2026-11-22 117 → 2026-12-21 118（+1）
 
 
 ---

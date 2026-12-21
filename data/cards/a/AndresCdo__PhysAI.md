@@ -1,6 +1,6 @@
 # AndresCdo/PhysAI
 
-⭐ 17 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/AndresCdo/PhysAI) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-08-12 · [GitHub](https://github.com/AndresCdo/PhysAI) · 个人维护
 
 **LLM 引导符号回归的物理方程发现研究框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndresCdo/PhysAI 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 18（+1）
 
 
 ---

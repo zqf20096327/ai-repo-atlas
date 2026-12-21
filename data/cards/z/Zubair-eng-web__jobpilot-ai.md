@@ -1,6 +1,6 @@
 # Zubair-eng-web/jobpilot-ai
 
-⭐ 8 · Python · 推送 2026-11-21 · [GitHub](https://github.com/Zubair-eng-web/jobpilot-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者的 AI 职业助手：分析简历、匹配职位并协助投递**
 

@@ -1,6 +1,6 @@
 # precis1onz/tokenation
 
-⭐ 54 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/precis1onz/tokenation) · 个人维护
+⭐ 55 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/precis1onz/tokenation) · 个人维护
 
 **每日更新的免费 LLM API 清单：帮开发者找到可白嫖的额度**
 
@@ -44,13 +44,13 @@ Tokenation 是一份每日更新的免费 LLM API 优惠清单，将条目分为
 
 ```mermaid
 xychart-beta
-    title "precis1onz/tokenation 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-20"]
+    title "precis1onz/tokenation 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 52 --> 57
-    line [54, 55, 56, 55, 54, 53, 54]
+    line [54, 55, 56, 55, 54, 53, 54, 55]
 ```
 
-2026-11-21 54 → 2026-12-20 54（+0）
+2026-11-22 54 → 2026-12-21 55（+1）
 
 
 ---

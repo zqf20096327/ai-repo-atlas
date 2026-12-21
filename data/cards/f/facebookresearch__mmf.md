@@ -1,6 +1,6 @@
 # facebookresearch/mmf
 
-⭐ 5,636 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/facebookresearch/mmf) · [官网](https://mmf.sh/) · 组织维护
+⭐ 5,637 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/facebookresearch/mmf) · [官网](https://mmf.sh/) · 组织维护
 
 **视觉-语言多模态研究的模块化 PyTorch 框架**
 
@@ -43,13 +43,13 @@ Facebook AI Research 开源的视觉与语言多模态研究模块化框架，�
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/mmf 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 5632 --> 5637
-    line [5634, 5633, 5634, 5636, 5635, 5636, 5635, 5636]
+    title "facebookresearch/mmf 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 5632 --> 5638
+    line [5634, 5633, 5634, 5636, 5635, 5636, 5635, 5636, 5637]
 ```
 
-2026-11-21 5,634 → 2026-12-20 5,636（+2）
+2026-11-22 5,634 → 2026-12-21 5,637（+3）
 
 
 ---

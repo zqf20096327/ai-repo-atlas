@@ -1,6 +1,6 @@
 # Nicolepcx/harness_engineering
 
-⭐ 215 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/Nicolepcx/harness_engineering) · 个人维护
+⭐ 216 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/Nicolepcx/harness_engineering) · 个人维护
 
 **O'Reilly《Harness Engineering》一书的配套代码仓库**
 
@@ -44,13 +44,13 @@ O'Reilly 图书《Harness Engineering: Optimization, Coordination, and Adaptive 
 
 ```mermaid
 xychart-beta
-    title "Nicolepcx/harness_engineering 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 189 --> 217
-    line [191, 192, 195, 196, 197, 198, 200, 202, 208, 214, 215]
+    title "Nicolepcx/harness_engineering 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 189 --> 218
+    line [191, 192, 195, 196, 197, 198, 200, 202, 208, 214, 215, 216]
 ```
 
-2026-11-21 191 → 2026-12-20 215（+24）
+2026-11-22 191 → 2026-12-21 216（+25）
 
 
 ---

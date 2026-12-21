@@ -1,6 +1,6 @@
 # loevlie/neuropt
 
-⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/loevlie/neuropt) · [官网](https://loevlie.github.io/neuropt/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/loevlie/neuropt) · [官网](https://loevlie.github.io/neuropt/) · 个人维护
 
 **给 ML 研究者：用 LLM 读取训练曲线设计下一轮实验的优化器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "loevlie/neuropt 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 10 --> 14
+    line [13, 12, 11]
 ```
 
-2026-11-21 13 → 2026-12-20 12（-1）
+2026-11-22 13 → 2026-12-21 11（-2）
 
 
 ---

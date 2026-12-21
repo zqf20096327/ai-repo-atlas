@@ -1,6 +1,6 @@
 # fdaneluzzi/voice-assist-improver
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/fdaneluzzi/voice-assist-improver) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/fdaneluzzi/voice-assist-improver) · 个人维护
 
 **Home Assistant Assist 的 LLM 回退应用：记录未识别指令并建议改进**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fdaneluzzi/voice-assist-improver 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-21 27 → 2026-12-20 28（+1）
+2026-11-22 27 → 2026-12-21 29（+2）
 
 
 ---

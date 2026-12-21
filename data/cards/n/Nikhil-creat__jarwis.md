@@ -1,6 +1,6 @@
 # Nikhil-creat/jarwis
 
-⭐ 4 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nikhil-creat/jarwis) · [官网](https://jarwis-six.vercel.app) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Nikhil-creat/jarwis) · [官网](https://jarwis-six.vercel.app) · 个人维护
 
 **为开发者提供 99 个 AI 助手的多智能体平台，含简历生成器**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/jarwis 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-03", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-03 4 → 2026-12-20 4（+0）
+2026-12-03 4 → 2026-12-21 5（+1）
 
 
 ---

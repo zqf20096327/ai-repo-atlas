@@ -1,6 +1,6 @@
 # aallam/openai-kotlin
 
-⭐ 1,851 · Kotlin · MIT · 推送 2026-10-31 · [GitHub](https://github.com/aallam/openai-kotlin) · 个人维护
+⭐ 1,854 · Kotlin · MIT · 推送 2026-10-31 · [GitHub](https://github.com/aallam/openai-kotlin) · 个人维护
 
 **Kotlin 开发者接入 OpenAI API 的多平台协程客户端**
 
@@ -46,12 +46,12 @@ Kotlin 编写的 OpenAI API 客户端库，支持 Kotlin 多平台（含 JVM/JS/
 ```mermaid
 xychart-beta
     title "aallam/openai-kotlin 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 1848 --> 1852
-    line [1851, 1850, 1849, 1850, 1851, 1851]
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 1848 --> 1855
+    line [1851, 1850, 1849, 1850, 1851, 1854]
 ```
 
-2026-11-21 1,851 → 2026-12-20 1,851（+0）
+2026-11-22 1,851 → 2026-12-21 1,854（+3）
 
 
 ---

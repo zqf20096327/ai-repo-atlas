@@ -1,6 +1,6 @@
 # halfrost/threes-ai
 
-⭐ 167 · Python · GPL-3.0 · 推送 2026-08-24 · [GitHub](https://github.com/halfrost/threes-ai) · [官网](https://threes.halfrost.com) · 个人维护 · 中文 README
+⭐ 168 · Python · GPL-3.0 · 推送 2026-08-24 · [GitHub](https://github.com/halfrost/threes-ai) · [官网](https://threes.halfrost.com) · 个人维护 · 中文 README
 
 **用 Go 实现的 Threes! 游戏自动对弈 AI（Expectimax 搜索）**
 
@@ -45,12 +45,12 @@ Go 编写的 Threes! 棋盘游戏 AI，采用 Expectimax 最大期望搜索树�
 ```mermaid
 xychart-beta
     title "halfrost/threes-ai 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-21"]
     y-axis "stars" 166 --> 169
-    line [167, 168, 167, 167]
+    line [167, 168, 167, 168]
 ```
 
-2026-11-21 167 → 2026-12-20 167（+0）
+2026-11-22 167 → 2026-12-21 168（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # LiuJunheng/DeepSeekHarnessGreen
 
-⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/LiuJunheng/DeepSeekHarnessGreen) · [官网](https://dsh-green.website/) · 个人维护 · 中文 README
+⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LiuJunheng/DeepSeekHarnessGreen) · [官网](https://dsh-green.website/) · 个人维护 · 中文 README
 
 **DeepSeek Harness（dsh）的 Windows 绿色便携启动器，双击即用不污染系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LiuJunheng/DeepSeekHarnessGreen 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 29 --> 45
-    line [30, 31, 33, 34, 35, 34, 36, 40, 41, 42, 43, 44]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 30 --> 45
+    line [31, 33, 34, 35, 34, 36, 40, 41, 42, 43, 44, 44]
 ```
 
-2026-11-21 30 → 2026-12-20 44（+14）
+2026-11-22 31 → 2026-12-21 44（+13）
 
 
 ---

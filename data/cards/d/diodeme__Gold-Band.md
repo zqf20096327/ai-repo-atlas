@@ -1,6 +1,6 @@
 # diodeme/Gold-Band
 
-⭐ 169 · Rust · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/diodeme/Gold-Band) · 个人维护 · 中文 README
+⭐ 168 · Rust · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/diodeme/Gold-Band) · 个人维护 · 中文 README
 
 **本地 AI Agent 桌面客户端：统一接入多种 Coding Agent 并编排工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diodeme/Gold-Band 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
     y-axis "stars" 165 --> 170
-    line [166, 168, 169, 169]
+    line [166, 168, 169, 168]
 ```
 
-2026-11-21 166 → 2026-12-20 169（+3）
+2026-11-22 166 → 2026-12-21 168（+2）
 
 
 ---

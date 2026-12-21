@@ -1,6 +1,6 @@
 # introfini/ZotSeek
 
-⭐ 250 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
+⭐ 252 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
 
 **Zotero 本地语义检索插件，内置供 AI agent 的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "introfini/ZotSeek 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 240 --> 251
-    line [241, 243, 245, 247, 248, 250, 250]
+    title "introfini/ZotSeek 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 242 --> 253
+    line [243, 245, 247, 248, 250, 252]
 ```
 
-2026-11-21 241 → 2026-12-20 250（+9）
+2026-11-22 243 → 2026-12-21 252（+9）
 
 
 ---

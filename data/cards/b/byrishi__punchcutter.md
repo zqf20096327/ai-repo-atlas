@@ -1,6 +1,6 @@
 # byrishi/punchcutter
 
-⭐ 40 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/byrishi/punchcutter) · [官网](https://byrishi.github.io/punchcutter/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/byrishi/punchcutter) · [官网](https://byrishi.github.io/punchcutter/) · 个人维护
 
 **给 AI agent 用的字体铸造工具：描述或拍照即生成完整字族**
 
@@ -46,12 +46,12 @@ punchcutter 以 skill/MCP/CLI 形式嵌入 Claude、ChatGPT、Codex 等 agent：
 ```mermaid
 xychart-beta
     title "byrishi/punchcutter 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 30 --> 41
-    line [31, 32, 35, 36, 37, 38, 39, 40, 40]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 30 --> 42
+    line [31, 32, 35, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-21 31 → 2026-12-20 40（+9）
+2026-11-22 31 → 2026-12-21 41（+10）
 
 
 ---

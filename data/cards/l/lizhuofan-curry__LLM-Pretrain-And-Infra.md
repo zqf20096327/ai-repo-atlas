@@ -1,6 +1,6 @@
 # lizhuofan-curry/LLM-Pretrain-And-Infra
 
-⭐ 3 · Python · 推送 2026-12-17 · [GitHub](https://github.com/lizhuofan-curry/LLM-Pretrain-And-Infra) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-17 · [GitHub](https://github.com/lizhuofan-curry/LLM-Pretrain-And-Infra) · 个人维护 · 中文 README
 
 **大模型架构与预训练学习仓库：手写 GQA/MLA/MoE 与训练管线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lizhuofan-curry/LLM-Pretrain-And-Infra 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-19 3 → 2026-12-20 3（+0）
+2026-12-19 3 → 2026-12-21 4（+1）
 
 
 ---

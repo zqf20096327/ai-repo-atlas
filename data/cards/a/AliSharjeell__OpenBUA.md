@@ -1,6 +1,6 @@
 # AliSharjeell/OpenBUA
 
-⭐ 69 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/AliSharjeell/OpenBUA) · [官网](www.openbua.com) · 个人维护
+⭐ 69 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/AliSharjeell/OpenBUA) · [官网](www.openbua.com) · 个人维护
 
 **在用户已登录浏览器本地运行的自主 AI 浏览器代理 Chrome 扩展**
 
@@ -46,12 +46,12 @@ OpenBUA 是以 Chrome 扩展（Manifest V3）形式构建的自主浏览器代�
 ```mermaid
 xychart-beta
     title "AliSharjeell/OpenBUA 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-21"]
     y-axis "stars" 59 --> 70
     line [60, 61, 62, 63, 64, 65, 66, 67, 69, 69]
 ```
 
-2026-11-21 60 → 2026-12-20 69（+9）
+2026-11-22 60 → 2026-12-21 69（+9）
 
 
 ---

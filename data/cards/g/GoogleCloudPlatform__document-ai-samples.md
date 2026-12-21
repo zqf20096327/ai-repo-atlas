@@ -45,12 +45,12 @@ GoogleCloudPlatform 维护的 Document AI 示例仓库，收录 15 个官方示�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/document-ai-samples 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 331 --> 333
     line [332, 332]
 ```
 
-2026-11-21 332 → 2026-12-20 332（+0）
+2026-11-22 332 → 2026-12-21 332（+0）
 
 
 ---

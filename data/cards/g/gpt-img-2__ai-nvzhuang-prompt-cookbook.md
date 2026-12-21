@@ -1,6 +1,6 @@
 # gpt-img-2/ai-nvzhuang-prompt-cookbook
 
-⭐ 13 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/gpt-img-2/ai-nvzhuang-prompt-cookbook) · [官网](https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) · 组织维护 · 中文 README
+⭐ 14 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/gpt-img-2/ai-nvzhuang-prompt-cookbook) · [官网](https://gptimg2.art/zh/prompts/gpt-image-2/category/womens-fashion?utm_source=github&utm_medium=repo&utm_campaign=fashion_prompt_cookbook&utm_content=womenswear) · 组织维护 · 中文 README
 
 **女装电商与博主的 AI 图片生成提示词库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gpt-img-2/ai-nvzhuang-prompt-cookbook 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 14（+3）
 
 
 ---

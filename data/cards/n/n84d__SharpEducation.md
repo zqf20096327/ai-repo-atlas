@@ -1,6 +1,6 @@
 # n84d/SharpEducation
 
-⭐ 55 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/n84d/SharpEducation) · [官网](https://sharpresearch.ai/education) · 组织维护
+⭐ 54 · Jupyter Notebook · 推送 2026-10-20 · [GitHub](https://github.com/n84d/SharpEducation) · [官网](https://sharpresearch.ai/education) · 组织维护
 
 **Python 交易策略教学笔记本集，配合 YouTube 频道使用**
 
@@ -45,12 +45,12 @@ Sharp Research YouTube 频道配套的教学仓库，以 Jupyter 笔记本形式
 ```mermaid
 xychart-beta
     title "n84d/SharpEducation 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-21 55 → 2026-12-20 55（+0）
+2026-11-22 55 → 2026-12-21 54（-1）
 
 
 ---

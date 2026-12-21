@@ -1,6 +1,6 @@
 # radicaltools/radical.tools
 
-⭐ 137 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/radicaltools/radical.tools) · [官网](https://radical.tools) · 组织维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/radicaltools/radical.tools) · [官网](https://radical.tools) · 组织维护
 
 **给软件团队的单一活模型架构工作室：C4、决策与治理合一**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "radicaltools/radical.tools 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 0 --> 149
-    line [10, 11, 12, 137]
+    title "radicaltools/radical.tools 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 151
+    line [10, 11, 12, 137, 139]
 ```
 
-2026-12-10 10 → 2026-12-20 137（+127）
+2026-12-10 10 → 2026-12-21 139（+129）
 
 
 ---

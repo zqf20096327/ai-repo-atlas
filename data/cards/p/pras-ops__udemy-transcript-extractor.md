@@ -46,12 +46,12 @@ Chrome 扩展，从 Udemy、Coursera、YouTube 及通用 HTML5 播放器（Panop
 ```mermaid
 xychart-beta
     title "pras-ops/udemy-transcript-extractor 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 26（+0）
 
 
 ---

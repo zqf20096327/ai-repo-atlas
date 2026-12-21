@@ -1,6 +1,6 @@
 # PiSugar/whisplay-ai-chatbot
 
-⭐ 554 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
+⭐ 554 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
 
 **基于树莓派 Zero 2W/5 的口袋 AI 对讲机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PiSugar/whisplay-ai-chatbot 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 544 --> 555
     line [545, 546, 547, 548, 549, 551, 552, 554, 554]
 ```
 
-2026-11-21 545 → 2026-12-20 554（+9）
+2026-11-22 545 → 2026-12-21 554（+9）
 
 
 ---

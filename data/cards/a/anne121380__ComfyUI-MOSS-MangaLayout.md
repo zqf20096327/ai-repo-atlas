@@ -1,6 +1,6 @@
 # anne121380/ComfyUI-MOSS-MangaLayout
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/anne121380/ComfyUI-MOSS-MangaLayout) · [官网](https://civitai.com/models/3082370/moss-image-manga-layout-workflow-multi-panel-and-text-rendering-comfyui) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anne121380/ComfyUI-MOSS-MangaLayout) · [官网](https://civitai.com/models/3082370/moss-image-manga-layout-workflow-multi-panel-and-text-rendering-comfyui) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户做漫画分镜编辑并编译成 MOSS-Image 布局提示词**
 
@@ -41,6 +41,18 @@ ComfyUI 自定义节点集，含可视化分镜编辑器与结构化提示词编
 > L3: > 给 MOSS-Image 用的**漫画分镜编辑器**与**结构化提示词编译器**。
 > L4: > 在 ComfyUI 里拖分格排分镜，自动编译成模型能读懂的布局提示词。
 > L59: |**结构化提示词编译**|将每格的人物、景别、场景、台词编译为 MOSS 可用的布局提示词|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anne121380/ComfyUI-MOSS-MangaLayout 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

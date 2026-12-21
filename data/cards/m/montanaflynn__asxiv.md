@@ -1,6 +1,6 @@
 # montanaflynn/asxiv
 
-⭐ 245 · TypeScript · 推送 2026-05-12 · [GitHub](https://github.com/montanaflynn/asxiv) · [官网](https://asxiv.org) · 个人维护
+⭐ 244 · TypeScript · 推送 2026-05-12 · [GitHub](https://github.com/montanaflynn/asxiv) · [官网](https://asxiv.org) · 个人维护
 
 **用 AI 对话探索和理解 arXiv 论文的 Web 界面**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "montanaflynn/asxiv 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 244 --> 246
-    line [245, 245]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 243 --> 246
+    line [245, 244]
 ```
 
-2026-11-21 245 → 2026-12-20 245（+0）
+2026-11-22 245 → 2026-12-21 244（-1）
 
 
 ---

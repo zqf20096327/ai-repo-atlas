@@ -1,6 +1,6 @@
 # cwdaniel/medvault
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/cwdaniel/medvault) · 个人维护
+⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/cwdaniel/medvault) · 个人维护
 
 **本地隐私医学影像工作站：读取 CT/MRI/X 光光盘并生成 AI 标注与通俗摘要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cwdaniel/medvault 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 38]
 ```
 
-2026-12-10 34 → 2026-12-20 36（+2）
+2026-12-10 34 → 2026-12-21 38（+4）
 
 
 ---

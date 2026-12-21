@@ -1,6 +1,6 @@
 # singgel/AI_LINE
 
-⭐ 177 · 推送 2026-04-07 · [GitHub](https://github.com/singgel/AI_LINE) · 个人维护 · 中文 README
+⭐ 178 · 推送 2026-04-07 · [GitHub](https://github.com/singgel/AI_LINE) · 个人维护 · 中文 README
 
 **机器学习与深度学习书籍资料链接的个人收藏清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "singgel/AI_LINE 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 176 --> 178
-    line [177, 177]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 176 --> 179
+    line [177, 178]
 ```
 
-2026-11-21 177 → 2026-12-20 177（+0）
+2026-11-22 177 → 2026-12-21 178（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nerfed-Lab/forage
 
-⭐ 11 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Nerfed-Lab/forage) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-05-15 · [GitHub](https://github.com/Nerfed-Lab/forage) · 个人维护
 
 **让 AI agent 用种子资金自主赚钱生存并自我进化的实验框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nerfed-Lab/forage 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-21 10 → 2026-12-20 11（+1）
+2026-11-22 10 → 2026-12-21 12（+2）
 
 
 ---

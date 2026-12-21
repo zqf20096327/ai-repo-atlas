@@ -1,6 +1,6 @@
 # Nikhil-creat/garage
 
-⭐ 4 · HTML · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Nikhil-creat/garage) · [官网](https://garage-backend-mauve.vercel.app) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Nikhil-creat/garage) · [官网](https://garage-backend-mauve.vercel.app) · 个人维护
 
 **浏览器 3D 驾驶模拟游戏，接入 AI 教练与视觉扫描**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/garage 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-20"]
+    x-axis ["2026-12-03", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-20 4（+0）
+2026-12-03 4 → 2026-12-21 4（+0）
 
 
 ---

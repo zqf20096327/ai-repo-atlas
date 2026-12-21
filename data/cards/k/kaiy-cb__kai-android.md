@@ -1,6 +1,6 @@
 # kaiy-cb/kai-android
 
-⭐ 4 · Kotlin · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/kaiy-cb/kai-android) · [官网](https://kaibot.top/) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/kaiy-cb/kai-android) · [官网](https://kaibot.top/) · 个人维护 · 中文 README
 
 **安卓手机上的开源 AI Agent 客户端：终端/文件/界面自动化，模型自备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kaiy-cb/kai-android 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-18 4 → 2026-12-20 4（+0）
+2026-12-18 4 → 2026-12-21 5（+1）
 
 
 ---

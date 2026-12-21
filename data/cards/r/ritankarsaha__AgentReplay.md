@@ -1,6 +1,6 @@
 # ritankarsaha/AgentReplay
 
-⭐ 120 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ritankarsaha/AgentReplay) · [官网](https://agentreplay.space) · 个人维护
+⭐ 124 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ritankarsaha/AgentReplay) · [官网](https://agentreplay.space) · 个人维护
 
 **为 AI Agent 提供工具调用确定性回放并生成回归测试**
 
@@ -46,12 +46,12 @@ AgentReplay 记录 Agent 的每次 LLM 调用与工具调用，在本地以零�
 ```mermaid
 xychart-beta
     title "ritankarsaha/AgentReplay 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 54 --> 126
-    line [60, 120, 120]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 54 --> 130
+    line [60, 120, 124]
 ```
 
-2026-12-18 60 → 2026-12-20 120（+60）
+2026-12-18 60 → 2026-12-21 124（+64）
 
 
 ---

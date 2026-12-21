@@ -1,6 +1,6 @@
 # huggingface/atif-scan
 
-⭐ 59 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
 
 **扫描 ATIF 格式 agent 轨迹的检测与审计 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/atif-scan 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 49 --> 60
-    line [50, 51, 53, 54, 56, 57, 58, 59]
+    title "huggingface/atif-scan 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 49 --> 61
+    line [50, 51, 53, 54, 56, 57, 58, 59, 60]
 ```
 
-2026-11-21 50 → 2026-12-20 59（+9）
+2026-11-22 50 → 2026-12-21 60（+10）
 
 
 ---

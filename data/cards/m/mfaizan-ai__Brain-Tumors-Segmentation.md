@@ -1,6 +1,6 @@
 # mfaizan-ai/Brain-Tumors-Segmentation
 
-⭐ 105 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/mfaizan-ai/Brain-Tumors-Segmentation) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/mfaizan-ai/Brain-Tumors-Segmentation) · 个人维护
 
 **基于 BraTS 数据集的脑肿瘤 MRI 分割训练框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mfaizan-ai/Brain-Tumors-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 104 --> 106
-    line [105, 105]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 104 --> 107
+    line [105, 106]
 ```
 
-2026-11-21 105 → 2026-12-20 105（+0）
+2026-11-22 105 → 2026-12-21 106（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ob-labs/agentseek
 
-⭐ 211 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/ob-labs/agentseek) · [官网](https://ob-labs.github.io/agentseek/) · 组织维护 · 中文 README
+⭐ 210 · Python · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/ob-labs/agentseek) · [官网](https://ob-labs.github.io/agentseek/) · 组织维护 · 中文 README
 
 **本地 AI Agent 应用开发生命周期工具包：模板生成、运行与观测**
 
@@ -46,12 +46,12 @@ OceanBase OSS 团队开发的模板优先 CLI 工具包，围绕可编辑的本�
 ```mermaid
 xychart-beta
     title "ob-labs/agentseek 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
     y-axis "stars" 207 --> 212
-    line [208, 210, 211, 211]
+    line [208, 210, 211, 210]
 ```
 
-2026-11-21 208 → 2026-12-20 211（+3）
+2026-11-22 208 → 2026-12-21 210（+2）
 
 
 ---

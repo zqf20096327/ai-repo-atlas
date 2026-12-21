@@ -1,6 +1,6 @@
 # yuantongkang/modao-d2c
 
-⭐ 3 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yuantongkang/modao-d2c) · 个人维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yuantongkang/modao-d2c) · 个人维护 · 中文 README
 
 **给前端开发者与 AI Agent 的墨刀设计稿导出 CLI 与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yuantongkang/modao-d2c 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-20 3（+0）
+2026-12-19 3 → 2026-12-21 3（+0）
 
 
 ---

@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "mage0535/Knowledge-and-Memory-Management 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-16 11 → 2026-12-20 11（+0）
+2026-12-16 11 → 2026-12-21 11（+0）
 
 
 ---

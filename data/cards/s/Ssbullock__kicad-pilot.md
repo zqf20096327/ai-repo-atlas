@@ -1,6 +1,6 @@
 # Ssbullock/kicad-pilot
 
-⭐ 84 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Ssbullock/kicad-pilot) · 个人维护
 
 **KiCad 9/10 的 55 工具 MCP 服务器与内置 AI 聊天插件，辅助 PCB/原理图编辑**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ssbullock/kicad-pilot 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 53 --> 86
-    line [55, 57, 66, 70, 73, 80, 81, 84]
+    title "Ssbullock/kicad-pilot 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 52 --> 90
+    line [55, 57, 66, 70, 73, 80, 81, 84, 87]
 ```
 
-2026-12-13 55 → 2026-12-20 84（+29）
+2026-12-13 55 → 2026-12-21 87（+32）
 
 
 ---

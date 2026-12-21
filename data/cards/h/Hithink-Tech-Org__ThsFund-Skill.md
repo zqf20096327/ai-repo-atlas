@@ -1,6 +1,6 @@
 # Hithink-Tech-Org/ThsFund-Skill
 
-⭐ 69 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
+⭐ 70 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Hithink-Tech-Org/ThsFund-Skill) · 组织维护 · 中文 README
 
 **同花顺爱基金官方交易 Skill：让 AI 查持仓、买卖基金**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hithink-Tech-Org/ThsFund-Skill 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 5 --> 74
-    line [10, 33, 53, 60, 62, 64, 67, 69, 69]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 4 --> 76
+    line [10, 33, 53, 60, 62, 64, 67, 69, 70]
 ```
 
-2026-12-09 10 → 2026-12-20 69（+59）
+2026-12-09 10 → 2026-12-21 70（+60）
 
 
 ---

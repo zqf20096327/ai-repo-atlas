@@ -1,6 +1,6 @@
 # lacymorrow/lacy
 
-⭐ 33 · Shell · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/lacymorrow/lacy) · [官网](https://lacy.sh) · 个人维护
+⭐ 33 · Shell · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/lacymorrow/lacy) · [官网](https://lacy.sh) · 个人维护
 
 **把自然语言问题路由给已有 AI CLI 的 shell 提示层**
 
@@ -45,13 +45,13 @@ Lacy 是一个运行在 zsh、Bash 4+ 与 fish 中的提示层：按 Enter 时�
 
 ```mermaid
 xychart-beta
-    title "lacymorrow/lacy 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-17", "2026-12-20"]
+    title "lacymorrow/lacy 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33]
+    line [30, 31, 32, 33, 33]
 ```
 
-2026-11-21 30 → 2026-12-20 33（+3）
+2026-11-22 30 → 2026-12-21 33（+3）
 
 
 ---

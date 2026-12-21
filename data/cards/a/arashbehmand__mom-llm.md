@@ -1,6 +1,6 @@
 # arashbehmand/mom-llm
 
-⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arashbehmand/mom-llm) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/arashbehmand/mom-llm) · 个人维护
 
 **自托管 LLM 网关：多模型并行应答并合成一个回答**
 
@@ -46,12 +46,12 @@ MoM（Mixture of Models）是一个 Python 3.12+ 的自托管 LLM 网关，兼�
 ```mermaid
 xychart-beta
     title "arashbehmand/mom-llm 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-21 30 → 2026-12-20 31（+1）
+2026-11-22 30 → 2026-12-21 31（+1）
 
 
 ---

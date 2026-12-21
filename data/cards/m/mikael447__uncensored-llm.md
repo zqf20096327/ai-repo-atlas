@@ -1,6 +1,6 @@
 # mikael447/uncensored-llm
 
-⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/mikael447/uncensored-llm) · 个人维护
+⭐ 14 · 推送 2026-12-16 · [GitHub](https://github.com/mikael447/uncensored-llm) · 个人维护
 
 **面向研究者的去审查模型 API 服务**
 
@@ -45,12 +45,12 @@ Abitmodels 提供一组经 abliteration 处理（修改权重移除拒答机制�
 ```mermaid
 xychart-beta
     title "mikael447/uncensored-llm 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 5 --> 16
-    line [6, 15, 15]
+    line [6, 15, 14]
 ```
 
-2026-12-18 6 → 2026-12-20 15（+9）
+2026-12-18 6 → 2026-12-21 14（+8）
 
 
 ---

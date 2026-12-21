@@ -1,6 +1,6 @@
 # zhushen12580/tangshi-gpt
 
-⭐ 181 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
+⭐ 184 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhushen12580/tangshi-gpt) · [官网](https://zhushen12580.github.io/tangshi-gpt/) · 个人维护 · 中文 README
 
 **浏览器内从零训练百万参数 GPT 写唐诗的可视化教学应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhushen12580/tangshi-gpt 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 70 --> 191
-    line [80, 118, 123, 140, 159, 166, 176, 179, 181]
+    title "zhushen12580/tangshi-gpt 星数(近 10 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 70 --> 194
+    line [80, 118, 123, 140, 159, 166, 176, 179, 181, 184]
 ```
 
-2026-12-12 80 → 2026-12-20 181（+101）
+2026-12-12 80 → 2026-12-21 184（+104）
 
 
 ---

@@ -1,6 +1,6 @@
 # KyaniteLabs/tastecheck
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KyaniteLabs/tastecheck) · [官网](https://kyanitelabs.github.io/tastecheck/) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KyaniteLabs/tastecheck) · [官网](https://kyanitelabs.github.io/tastecheck/) · 组织维护
 
 **给 AI 编码 agent 的前端设计技能包与发布门禁工具集**
 
@@ -46,12 +46,12 @@ TasteCheck 以 Markdown 形式的 20 个技能（skills）供编码 agent 读取
 ```mermaid
 xychart-beta
     title "KyaniteLabs/tastecheck 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-21 12 → 2026-12-20 13（+1）
+2026-11-22 12 → 2026-12-21 14（+2）
 
 
 ---

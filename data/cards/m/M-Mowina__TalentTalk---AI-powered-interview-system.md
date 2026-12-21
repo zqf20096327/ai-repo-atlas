@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "M-Mowina/TalentTalk---AI-powered-interview-system 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "M-Mowina/TalentTalk---AI-powered-interview-system 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 16]
 ```
 
-2026-11-21 17 → 2026-12-20 16（-1）
+2026-11-22 17 → 2026-12-21 16（-1）
 
 
 ---

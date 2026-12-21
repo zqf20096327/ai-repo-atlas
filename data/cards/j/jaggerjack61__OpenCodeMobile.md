@@ -1,6 +1,6 @@
 # jaggerjack61/OpenCodeMobile
 
-⭐ 20 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
+⭐ 21 · Kotlin · MIT · 推送 2026-11-15 · [GitHub](https://github.com/jaggerjack61/OpenCodeMobile) · [官网](https://github.com/jaggerjack61/OpenCodeMobile/releases/latest) · 个人维护
 
 **OpenCode Go 的原生 Android 聊天客户端：手机上与多模型对话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaggerjack61/OpenCodeMobile 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20]
+    title "jaggerjack61/OpenCodeMobile 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-15", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 21]
 ```
 
-2026-11-21 17 → 2026-12-20 20（+3）
+2026-11-22 17 → 2026-12-21 21（+4）
 
 
 ---

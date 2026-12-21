@@ -1,6 +1,6 @@
 # agentty-xyz/agentty
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
 **开发者在终端运行和管理 AI 编码 agent 的环境**
 
@@ -45,13 +45,13 @@ Rust 编写的开源工具集：核心是终端 ADE（Agentic Development Enviro
 
 ```mermaid
 xychart-beta
-    title "agentty-xyz/agentty 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-20"]
+    title "agentty-xyz/agentty 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-20", "2026-12-21"]
     y-axis "stars" 41 --> 49
-    line [42, 44, 45, 46, 47, 48]
+    line [42, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-21 42 → 2026-12-20 48（+6）
+2026-11-22 42 → 2026-12-21 48（+6）
 
 
 ---

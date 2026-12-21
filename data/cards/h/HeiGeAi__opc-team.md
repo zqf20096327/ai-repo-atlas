@@ -1,6 +1,6 @@
 # HeiGeAi/opc-team
 
-⭐ 19 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/HeiGeAi/opc-team) · 个人维护 · 中文 README
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/HeiGeAi/opc-team) · 个人维护 · 中文 README
 
 **跨平台 Agent 协作运维框架：状态机、决策履历、风险评分与三级记忆**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HeiGeAi/opc-team 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 19（+0）
 
 
 ---

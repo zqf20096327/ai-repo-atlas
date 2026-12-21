@@ -1,6 +1,6 @@
 # mrdainami/3d-webpage-kit
 
-⭐ 10 · HTML · 推送 2026-08-20 · [GitHub](https://github.com/mrdainami/3d-webpage-kit) · 个人维护
+⭐ 11 · HTML · 推送 2026-08-20 · [GitHub](https://github.com/mrdainami/3d-webpage-kit) · 个人维护
 
 **用 Claude Code 从提示词生成 Apple 风格 3D 滚动产品页的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrdainami/3d-webpage-kit 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-09", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-09 10 → 2026-12-20 10（+0）
+2026-12-09 10 → 2026-12-21 11（+1）
 
 
 ---

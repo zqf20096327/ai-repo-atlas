@@ -1,6 +1,6 @@
 # pqh22/ColaVLA
 
-⭐ 69 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/pqh22/ColaVLA) · [官网](https://pqh22.github.io/projects/ColaVLA/index.html) · 组织维护
+⭐ 70 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/pqh22/ColaVLA) · [官网](https://pqh22.github.io/projects/ColaVLA/index.html) · 组织维护
 
 **面向自动驾驶轨迹规划的视觉-语言-动作框架（CVPR2026 论文代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pqh22/ColaVLA 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-21 69 → 2026-12-20 69（+0）
+2026-11-22 69 → 2026-12-21 70（+1）
 
 
 ---

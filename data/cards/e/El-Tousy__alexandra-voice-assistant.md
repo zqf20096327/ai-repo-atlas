@@ -1,6 +1,6 @@
 # El-Tousy/alexandra-voice-assistant
 
-⭐ 17 · Kotlin · MIT · 推送 2026-10-26 · [GitHub](https://github.com/El-Tousy/alexandra-voice-assistant) · 个人维护
+⭐ 16 · Kotlin · MIT · 推送 2026-10-26 · [GitHub](https://github.com/El-Tousy/alexandra-voice-assistant) · 个人维护
 
 **Android 语音助手：语音识别接入 OpenAI 生成回答并朗读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "El-Tousy/alexandra-voice-assistant 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 16（-1）
 
 
 ---

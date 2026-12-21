@@ -42,6 +42,18 @@
 > L187: ## Choose your AI
 > L197: - **A model on your own computer** (Mac): Ollama. No API key required.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itsramananshul/flick 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8855e0fa7956` · [字段定义](../../DATASET.md)*

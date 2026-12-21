@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "codeintegrity-ai/mutahunter 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "codeintegrity-ai/mutahunter 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 304 --> 307
-    line [305, 306]
+    line [305, 306, 306]
 ```
 
-2026-11-21 305 → 2026-12-20 306（+1）
+2026-11-22 305 → 2026-12-21 306（+1）
 
 
 ---

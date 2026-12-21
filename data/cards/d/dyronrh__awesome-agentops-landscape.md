@@ -1,6 +1,6 @@
 # dyronrh/awesome-agentops-landscape
 
-⭐ 25 · Python · 推送 2026-12-19 · [GitHub](https://github.com/dyronrh/awesome-agentops-landscape) · [官网](https://github.com/dyronrh/awesome-agentops-landscape) · 个人维护
+⭐ 25 · Python · 推送 2026-12-20 · [GitHub](https://github.com/dyronrh/awesome-agentops-landscape) · [官网](https://github.com/dyronrh/awesome-agentops-landscape) · 个人维护
 
 **面向 AI 开发者的 AgentOps 工具策展清单（开源+SaaS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dyronrh/awesome-agentops-landscape 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-13", "2026-12-21"]
     y-axis "stars" 24 --> 27
     line [25, 26, 25, 25]
 ```
 
-2026-11-21 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 25（+0）
 
 
 ---

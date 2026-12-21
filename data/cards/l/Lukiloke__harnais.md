@@ -1,6 +1,6 @@
 # Lukiloke/harnais
 
-⭐ 6 · Python · 推送 2026-12-06 · [GitHub](https://github.com/Lukiloke/harnais) · 个人维护
+⭐ 6 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Lukiloke/harnais) · 个人维护
 
 **终端 AI 编码 Agent：对话驱动 shell 工具循环与子代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lukiloke/harnais 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 4, 6, 6]
 ```
 
-2026-12-06 3 → 2026-12-20 6（+3）
+2026-12-06 3 → 2026-12-21 6（+3）
 
 
 ---

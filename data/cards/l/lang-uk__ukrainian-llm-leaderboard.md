@@ -43,13 +43,13 @@ lang-uk 维护的 Gradio 应用，展示各语言模型在乌克兰语基准上�
 
 ```mermaid
 xychart-beta
-    title "lang-uk/ukrainian-llm-leaderboard 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "lang-uk/ukrainian-llm-leaderboard 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 13（+1）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # groundlens-dev/groundlens
 
-⭐ 95 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
+⭐ 126 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
 **面向 LLM 回答的确定性校验引擎，留签名审计记录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "groundlens-dev/groundlens 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 29 --> 101
-    line [35, 57, 75, 95]
+    title "groundlens-dev/groundlens 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 26 --> 135
+    line [35, 57, 75, 95, 126]
 ```
 
-2026-12-16 35 → 2026-12-20 95（+60）
+2026-12-16 35 → 2026-12-21 126（+91）
 
 
 ---

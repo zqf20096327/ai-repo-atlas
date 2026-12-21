@@ -1,6 +1,6 @@
 # dadwritestech/LlamaForge
 
-⭐ 136 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dadwritestech/LlamaForge) · [官网](https://dadwritestech.github.io/LlamaForge/) · 个人维护 · 中文 README
+⭐ 136 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dadwritestech/LlamaForge) · [官网](https://dadwritestech.github.io/LlamaForge/) · 个人维护 · 中文 README
 
 **为本地用户管理 llama.cpp 服务的浏览器控制面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dadwritestech/LlamaForge 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-21"]
     y-axis "stars" 127 --> 137
     line [128, 129, 130, 131, 132, 134, 136, 136]
 ```
 
-2026-11-21 128 → 2026-12-20 136（+8）
+2026-11-22 128 → 2026-12-21 136（+8）
 
 
 ---

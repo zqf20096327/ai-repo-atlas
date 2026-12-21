@@ -1,6 +1,6 @@
 # atomistic-machine-learning/schnetpack
 
-⭐ 946 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/atomistic-machine-learning/schnetpack) · 组织维护
+⭐ 947 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/atomistic-machine-learning/schnetpack) · 组织维护
 
 **原子体系神经网络工具箱：预测分子与材料的量子化学性质**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atomistic-machine-learning/schnetpack 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 944 --> 947
-    line [946, 945, 946, 946]
+    x-axis ["2026-11-22", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 944 --> 948
+    line [946, 945, 946, 947]
 ```
 
-2026-11-21 946 → 2026-12-20 946（+0）
+2026-11-22 946 → 2026-12-21 947（+1）
 
 
 ---

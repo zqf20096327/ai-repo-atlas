@@ -1,6 +1,6 @@
 # ananthanarayanan431/Langchain-Projects-LLM
 
-⭐ 124 · Jupyter Notebook · Unlicense · 推送 2026-10-25 · [GitHub](https://github.com/ananthanarayanan431/Langchain-Projects-LLM) · 个人维护
+⭐ 125 · Jupyter Notebook · Unlicense · 推送 2026-10-25 · [GitHub](https://github.com/ananthanarayanan431/Langchain-Projects-LLM) · 个人维护
 
 **基于 LangChain 的 LLM 示例项目集合（GPT/LLAMA/HuggingFace）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ananthanarayanan431/Langchain-Projects-LLM 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 123 --> 125
-    line [124, 124]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 123 --> 126
+    line [124, 125]
 ```
 
-2026-11-21 124 → 2026-12-20 124（+0）
+2026-11-22 124 → 2026-12-21 125（+1）
 
 
 ---

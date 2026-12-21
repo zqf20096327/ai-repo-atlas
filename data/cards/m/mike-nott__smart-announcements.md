@@ -1,6 +1,6 @@
 # mike-nott/smart-announcements
 
-⭐ 10 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/mike-nott/smart-announcements) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Home Assistant 智能语音播报集成：按人所在房间自动路由消息**
 
@@ -11,7 +11,7 @@ Home Assistant 自定义集成，通过设备追踪器或房间存在传感器�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

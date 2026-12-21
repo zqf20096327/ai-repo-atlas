@@ -1,6 +1,6 @@
 # undevable/context-explorer
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/undevable/context-explorer) · 个人维护
+⭐ 6 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/undevable/context-explorer) · 个人维护
 
 **为编码 agent 提供单次 MCP 调用按预算返回所需代码片段的本地上下文引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "undevable/context-explorer 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-20 6（+3）
+2026-12-12 3 → 2026-12-21 6（+3）
 
 
 ---

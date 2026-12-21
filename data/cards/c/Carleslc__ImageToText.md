@@ -1,6 +1,6 @@
 # Carleslc/ImageToText
 
-⭐ 81 · Python · 推送 2026-02-24 · [GitHub](https://github.com/Carleslc/ImageToText) · [官网](https://carleslc.me/ImageToText) · 个人维护
+⭐ 81 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Carleslc/ImageToText) · [官网](https://carleslc.me/ImageToText) · 个人维护
 
 **调用 Google Cloud Vision API 做图片 OCR 的命令行工具**
 
@@ -44,12 +44,12 @@ Python 3.6+ 编写的 img2txt 命令行脚本，封装 Google Cloud Vision API �
 ```mermaid
 xychart-beta
     title "Carleslc/ImageToText 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-21 81 → 2026-12-20 81（+0）
+2026-11-22 81 → 2026-12-21 81（+0）
 
 
 ---

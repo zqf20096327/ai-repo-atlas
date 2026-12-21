@@ -1,6 +1,6 @@
 # yaoliliu/FreeFuse
 
-⭐ 253 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
+⭐ 253 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
 
 **多主体 LoRA 免训练融合推理库：多角色一图生成**
 
@@ -11,7 +11,7 @@ TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级�
 ```mermaid
 xychart-beta
     title "yaoliliu/FreeFuse 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-21"]
     y-axis "stars" 250 --> 254
     line [251, 252, 251, 253, 253]
 ```
 
-2026-11-21 251 → 2026-12-20 253（+2）
+2026-11-22 251 → 2026-12-21 253（+2）
 
 
 ---

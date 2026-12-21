@@ -1,6 +1,6 @@
 # ariannamethod/ariannamethod.ai
 
-⭐ 20 · C · LGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ariannamethod/ariannamethod.ai) · [官网](https://ariannamethod.com) · 组织维护
+⭐ 20 · C · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ariannamethod/ariannamethod.ai) · [官网](https://ariannamethod.com) · 组织维护
 
 **用纯 C 定义、训练与运行 transformer 的编程语言**
 
@@ -46,12 +46,12 @@ AML 是以 C 实现的机器学习语言，提供数组、矩阵、autograd、�
 ```mermaid
 xychart-beta
     title "ariannamethod/ariannamethod.ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

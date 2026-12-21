@@ -1,6 +1,6 @@
 # smkrv/ha-text-ai
 
-⭐ 85 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/smkrv/ha-text-ai) · [官网](https://github.com/smkrv/ha-text-ai) · 个人维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/smkrv/ha-text-ai) · [官网](https://github.com/smkrv/ha-text-ai) · 个人维护 · 中文 README
 
 **Home Assistant 的多 LLM 问答集成：让自动化调用大模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smkrv/ha-text-ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 83 --> 86
+    line [85, 84]
 ```
 
-2026-11-21 85 → 2026-12-20 85（+0）
+2026-11-22 85 → 2026-12-21 84（-1）
 
 
 ---

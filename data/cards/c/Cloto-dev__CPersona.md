@@ -1,6 +1,6 @@
 # Cloto-dev/CPersona
 
-⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cloto-dev/CPersona) · [官网](https://cpersona.cloto.dev/) · 组织维护 · 中文 README
 
 **MCP 服务器：为 AI agent 提供本地 SQLite 长期记忆**
 
@@ -45,13 +45,13 @@ CPersona 是一个 MCP 服务器，供 Claude Code、Codex、Claude Desktop、Cu
 
 ```mermaid
 xychart-beta
-    title "Cloto-dev/CPersona 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-20"]
+    title "Cloto-dev/CPersona 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-20", "2026-12-21"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-26 10 → 2026-12-20 13（+3）
+2026-11-26 10 → 2026-12-21 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # cloro-dev/web-search-api-benchmark
 
-⭐ 6 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/cloro-dev/web-search-api-benchmark) · [官网](https://cloro.com/blog/web-search-api-benchmark/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI agents 的 Web 搜索 API 基准评测：10 家 API 的准确率/成本/延迟**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

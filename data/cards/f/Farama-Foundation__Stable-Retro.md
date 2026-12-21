@@ -1,10 +1,10 @@
 # Farama-Foundation/Stable-Retro
 
-⭐ 1,046 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
+⭐ 1,046 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
 
-**将千余款复古游戏转为 Gymnasium 强化学习环境的库**
+**将复古游戏转为 Gymnasium 强化学习环境的库**
 
-gym-retro 的维护分支，为强化学习研究提供复古游戏模拟环境：集成 Atari 2600、NES/SNES、N64、Gameboy、Sega 系列等 14 类模拟器核心，内置 1000+ 游戏的环境集成（含内存变量、奖励函数、回合结束条件、存档点定义）。提供 pip 安装、内置 PPO 训练示例（基于 Stable-Baselines3）、新游戏整合工具与 ROM 导入脚本。ROM 与部分平台 BIOS 不随库分发，需用户自行获取；Dreamcast 硬件渲染仅支持 Linux。
+gym-retro 的延续分支，把经典游戏模拟器封装为 Gymnasium 环境，供强化学习训练与研究使用。支持 Atari、NES、SNES、N64、多代 Sega 主机等 15 类模拟系统，集成超过 1000 个游戏的内存变量、奖励函数与存档点配置。ROM 不随库分发，需用户自行获取并通过导入脚本按校验和引入；提供集成工具用于添加新游戏。附带 PPO 训练示例，配合 Stable-Baselines3 在内置的 Airstriker ROM 上运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ gym-retro 的维护分支，为强化学习研究提供复古游戏模拟环境�
 
 ## 能力要点
 
-- 14 类模拟系统、1000+ 游戏环境集成
-- 每个集成含内存变量、奖励函数与回合结束条件定义
-- 内置 Airstriker ROM 与 PPO 训练示例
-- 提供新游戏整合工具与 ROM 导入脚本
+- 15 类模拟系统，跨 Linux/Windows/macOS 平台
+- 集成 1000+ 游戏的奖励函数、内存映射与结束条件
+- 提供新游戏集成工具与导入脚本
+- 内置 PPO 训练示例（16 并行环境）
 
 ## 适用场景
 
-- 在复古游戏环境上训练和评测强化学习智能体
-- 为未被收录的游戏添加自己的环境集成
-- 运行训练好的模型回放并评估回报均值/标准差
+- 在复古游戏上训练和评测强化学习智能体
+- 为自有 ROM 制作新的 RL 环境集成
+- 作为游戏类 RL 基准用于论文实验
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ gym-retro 的维护分支，为强化学习研究提供复古游戏模拟环境�
 
 > L9: A fork of gym-retro ('lets you turn classic video games into Gymnasium environments for reinforcement learning') wit
 > L40: Currently over 1000 games are integrated including:
-> L107: Each game integration has files listing memory locations for in-game variables, reward functions based on those va
+> L78: ## Train a PPO agent on Airstriker
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Farama-Foundation/Stable-Retro 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 1043 --> 1058
-    line [1057, 1053, 1052, 1050, 1051, 1047, 1045, 1046, 1045, 1046, 1045, 1044, 1045, 1046, 1046]
+    title "Farama-Foundation/Stable-Retro 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 1043 --> 1054
+    line [1053, 1052, 1050, 1051, 1047, 1045, 1046, 1045, 1046, 1045, 1044, 1045, 1046, 1046]
 ```
 
-2026-11-21 1,057 → 2026-12-20 1,046（-11）
+2026-11-22 1,053 → 2026-12-21 1,046（-7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4be73495d0cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `569b4496f34a` · [字段定义](../../DATASET.md)*

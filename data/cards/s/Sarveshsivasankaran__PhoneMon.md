@@ -1,6 +1,6 @@
 # Sarveshsivasankaran/PhoneMon
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Sarveshsivasankaran/PhoneMon) · [官网](https://sarveshsivasankaran.github.io/PhoneMon/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Sarveshsivasankaran/PhoneMon) · [官网](https://sarveshsivasankaran.github.io/PhoneMon/) · 个人维护
 
 **把旧安卓手机变成电脑桌面面板与触摸控制台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sarveshsivasankaran/PhoneMon 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-07 3 → 2026-12-20 5（+2）
+2026-12-07 3 → 2026-12-21 5（+2）
 
 
 ---

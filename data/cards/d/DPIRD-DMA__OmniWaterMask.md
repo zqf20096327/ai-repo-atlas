@@ -1,6 +1,6 @@
 # DPIRD-DMA/OmniWaterMask
 
-⭐ 54 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/DPIRD-DMA/OmniWaterMask) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/DPIRD-DMA/OmniWaterMask) · 组织维护
 
 **遥感与航拍影像的高精度水体分割 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DPIRD-DMA/OmniWaterMask 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 54, 54]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 51 --> 56
+    line [52, 53, 54, 55]
 ```
 
-2026-11-21 52 → 2026-12-20 54（+2）
+2026-11-22 52 → 2026-12-21 55（+3）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nishant203code/Legal-AI-Assistant-Model-Serving-Deployment 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 13 --> 17
     line [14, 16, 16]
 ```
 
-2026-12-17 14 → 2026-12-20 16（+2）
+2026-12-17 14 → 2026-12-21 16（+2）
 
 
 ---

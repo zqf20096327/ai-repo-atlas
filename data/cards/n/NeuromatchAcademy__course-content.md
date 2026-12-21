@@ -1,6 +1,6 @@
 # NeuromatchAcademy/course-content
 
-⭐ 3,176 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-12 · [GitHub](https://github.com/NeuromatchAcademy/course-content) · [官网](https://compneuro.neuromatch.io) · 组织维护
+⭐ 3,177 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-11-12 · [GitHub](https://github.com/NeuromatchAcademy/course-content) · [官网](https://compneuro.neuromatch.io) · 组织维护
 
 **计算神经科学课程的教学内容仓库（含教程代码）**
 
@@ -42,13 +42,13 @@ Neuromatch Academy 计算神经科学课程的教学材料仓库，主要内容�
 
 ```mermaid
 xychart-beta
-    title "NeuromatchAcademy/course-content 星数(近 14 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3156 --> 3177
-    line [3157, 3158, 3159, 3160, 3162, 3164, 3168, 3169, 3171, 3173, 3174, 3175, 3176, 3176]
+    title "NeuromatchAcademy/course-content 星数(近 13 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 3157 --> 3178
+    line [3158, 3159, 3160, 3162, 3164, 3168, 3169, 3171, 3173, 3174, 3175, 3176, 3177]
 ```
 
-2026-11-21 3,157 → 2026-12-20 3,176（+19）
+2026-11-22 3,158 → 2026-12-21 3,177（+19）
 
 
 ---

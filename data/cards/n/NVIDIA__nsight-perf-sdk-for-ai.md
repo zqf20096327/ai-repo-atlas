@@ -1,6 +1,6 @@
 # NVIDIA/nsight-perf-sdk-for-ai
 
-⭐ 128 · CMake · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/nsight-perf-sdk-for-ai) · [官网](https://developer.nvidia.com/nsight-perf-sdk) · 组织维护
+⭐ 127 · CMake · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/nsight-perf-sdk-for-ai) · [官网](https://docs.nvidia.com/nsight-perf-sdk) · 组织维护
 
 **面向 AI 工作负载的常驻低开销 GPU/CUDA 性能追踪 SDK**
 
@@ -46,12 +46,12 @@ NVIDIA 提供的 C++ SDK，通过独立 service 进程持续采集 NVIDIA GPU �
 ```mermaid
 xychart-beta
     title "NVIDIA/nsight-perf-sdk-for-ai 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-21"]
     y-axis "stars" 115 --> 129
-    line [116, 117, 118, 122, 123, 125, 126, 128, 128]
+    line [116, 117, 118, 122, 123, 125, 126, 128, 127]
 ```
 
-2026-11-21 116 → 2026-12-20 128（+12）
+2026-11-22 116 → 2026-12-21 127（+11）
 
 
 ---

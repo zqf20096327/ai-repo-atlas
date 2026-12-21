@@ -1,6 +1,6 @@
 # Andrea-Difino/WaveRedact
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Andrea-Difino/WaveRedact) · [官网](https://andrea-difino.github.io/WaveRedact/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Andrea-Difino/WaveRedact) · [官网](https://andrea-difino.github.io/WaveRedact/) · 个人维护
 
 **本地运行的音频转录与 PII 消隐流水线，数据不出机器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Andrea-Difino/WaveRedact 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

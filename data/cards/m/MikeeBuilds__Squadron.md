@@ -1,6 +1,6 @@
 # MikeeBuilds/Squadron
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2025-12-24 · [GitHub](https://github.com/MikeeBuilds/Squadron) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **桌面端多 AI 编码代理指挥中心：并行运行与管理本地 agent**
 
@@ -11,7 +11,7 @@ Electron 混合架构的桌面应用，用于管理多个本地 AI 编码代理�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

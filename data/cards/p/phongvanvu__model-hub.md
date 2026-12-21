@@ -1,6 +1,6 @@
 # phongvanvu/model-hub
 
-⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/phongvanvu/model-hub) · 个人维护
+⭐ 12 · 推送 2026-12-16 · [GitHub](https://github.com/phongvanvu/model-hub) · 个人维护
 
 **为用户提供去审查化模型的 API 推理平台**
 
@@ -45,12 +45,12 @@ Abitmodels 的仓库，记录一个以 abliterated（权重层面移除拒答机
 ```mermaid
 xychart-beta
     title "phongvanvu/model-hub 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 4 --> 14
-    line [5, 13, 13]
+    line [5, 13, 12]
 ```
 
-2026-12-18 5 → 2026-12-20 13（+8）
+2026-12-18 5 → 2026-12-21 12（+7）
 
 
 ---

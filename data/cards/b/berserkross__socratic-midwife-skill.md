@@ -40,6 +40,18 @@
 > L5: A dual-mode Socratic questioning skill (the "midwife" method) for Claude Code, Codex and DSH. **It never runs unless
 > L15:   SKILL.md              # the skill itself (single source of truth)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "berserkross/socratic-midwife-skill 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9fe1d0444305` · [字段定义](../../DATASET.md)*

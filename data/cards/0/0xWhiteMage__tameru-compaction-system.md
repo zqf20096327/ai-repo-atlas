@@ -1,6 +1,6 @@
 # 0xWhiteMage/tameru-compaction-system
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/0xWhiteMage/tameru-compaction-system) · [官网](https://github.com/0xWhiteMage/hermes-tameru-plugin) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/0xWhiteMage/tameru-compaction-system) · [官网](https://github.com/0xWhiteMage/hermes-tameru-plugin) · 个人维护
 
 **为长时运行 AI agent 压缩工具输出上下文的 Python 引擎**
 
@@ -45,12 +45,12 @@ Tameru 提供确定性的、查询感知的上下文压缩：将日志、diff、
 ```mermaid
 xychart-beta
     title "0xWhiteMage/tameru-compaction-system 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-20 10（+0）
+2026-12-14 10 → 2026-12-21 10（+0）
 
 
 ---

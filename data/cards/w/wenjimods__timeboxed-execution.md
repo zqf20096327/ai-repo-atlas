@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wenjimods/timeboxed-execution 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "wenjimods/timeboxed-execution 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 72 --> 84
-    line [83, 76, 73]
+    line [83, 76, 73, 73]
 ```
 
-2026-11-21 83 → 2026-12-20 73（-10）
+2026-11-22 83 → 2026-12-21 73（-10）
 
 
 ---

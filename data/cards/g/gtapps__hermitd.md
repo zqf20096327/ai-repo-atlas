@@ -1,6 +1,6 @@
 # gtapps/hermitd
 
-⭐ 88 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
 **把 Claude Code 变成常驻本地自托管 Agent 的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gtapps/hermitd 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-20"]
-    y-axis "stars" 84 --> 89
-    line [85, 86, 87, 88, 88]
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-21"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 87, 88, 89]
 ```
 
-2026-11-21 85 → 2026-12-20 88（+3）
+2026-11-22 85 → 2026-12-21 89（+4）
 
 
 ---

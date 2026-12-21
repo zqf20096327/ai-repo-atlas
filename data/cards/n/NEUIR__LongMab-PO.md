@@ -42,6 +42,18 @@ ACL 2026 论文 LongMab-PO 的官方实现仓库：将长文本分块选择建�
 > L130: Requires Python >= 3.10 (tested on Python 3.10.15) and CUDA GPUs:
 > L185: ### 3. DPO Training (LLaMA-Factory)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NEUIR/LongMab-PO 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `65c473880f10` · [字段定义](../../DATASET.md)*

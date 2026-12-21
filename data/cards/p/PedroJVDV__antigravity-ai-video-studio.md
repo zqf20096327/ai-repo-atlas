@@ -1,6 +1,6 @@
 # PedroJVDV/antigravity-ai-video-studio
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/PedroJVDV/antigravity-ai-video-studio) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/PedroJVDV/antigravity-ai-video-studio) · 个人维护
 
 **为 AI agent 提供的本地视频剪辑与动效技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PedroJVDV/antigravity-ai-video-studio 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-17", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-17 3 → 2026-12-20 3（+0）
+2026-12-17 3 → 2026-12-21 4（+1）
 
 
 ---

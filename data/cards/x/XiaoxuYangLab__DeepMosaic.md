@@ -1,6 +1,6 @@
 # XiaoxuYangLab/DeepMosaic
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/XiaoxuYangLab/DeepMosaic) · [官网](https://www.nature.com/articles/s41587-022-01559-w) · 组织维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-05-21 · [GitHub](https://github.com/XiaoxuYangLab/DeepMosaic) · [官网](https://www.nature.com/articles/s41587-022-01559-w) · 组织维护
 
 **深度学习嵌合 SNV 分类工具：无需配对对照即可判读体细胞/生殖系嵌合变异**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XiaoxuYangLab/DeepMosaic 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-21 58 → 2026-12-20 59（+1）
+2026-11-22 58 → 2026-12-21 60（+2）
 
 
 ---

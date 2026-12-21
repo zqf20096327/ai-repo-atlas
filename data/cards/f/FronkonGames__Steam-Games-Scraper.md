@@ -1,6 +1,6 @@
 # FronkonGames/Steam-Games-Scraper
 
-⭐ 171 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FronkonGames/Steam-Games-Scraper) · [官网](https://fronkongames.github.io/) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/FronkonGames/Steam-Games-Scraper) · [官网](https://fronkongames.github.io/) · 个人维护
 
 **通过 Steam Web API 抓取全部游戏信息并存为 JSON 的采集脚本**
 
@@ -46,12 +46,12 @@ Python 脚本，调用 Steam Web API 获取超过 14 万个应用 ID，抓取已
 ```mermaid
 xychart-beta
     title "FronkonGames/Steam-Games-Scraper 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 167 --> 172
-    line [170, 169, 168, 169, 170, 171, 171]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 167 --> 173
+    line [170, 169, 168, 169, 170, 171, 172]
 ```
 
-2026-11-21 170 → 2026-12-20 171（+1）
+2026-11-22 170 → 2026-12-21 172（+2）
 
 
 ---

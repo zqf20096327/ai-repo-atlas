@@ -1,6 +1,6 @@
 # dkazanc/TomoPhantom
 
-⭐ 135 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dkazanc/TomoPhantom) · [官网](https://dkazanc.github.io/TomoPhantom/) · 个人维护
+⭐ 136 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/dkazanc/TomoPhantom) · [官网](https://dkazanc.github.io/TomoPhantom/) · 个人维护
 
 **生成 2D-4D 解析体模及其 Radon 变换的 CT 重建测试工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dkazanc/TomoPhantom 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 133 --> 136
-    line [134, 135, 135]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 133 --> 137
+    line [134, 135, 136]
 ```
 
-2026-11-21 134 → 2026-12-20 135（+1）
+2026-11-22 134 → 2026-12-21 136（+2）
 
 
 ---

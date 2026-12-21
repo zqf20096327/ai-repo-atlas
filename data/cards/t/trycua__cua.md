@@ -1,10 +1,10 @@
 # trycua/cua
 
-⭐ 36,420 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
+⭐ 36,526 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
 
-**为 computer-use agent 提供跨 OS 自动化驱动、沙箱与评测基准**
+**给 agent 提供跨 macOS/Windows/Linux 桌面 GUI 自动化的开源驱动与 SDK**
 
-面向 computer-use agent 开发的多组件仓库：Cua Driver 提供在 macOS/Windows/Linux 上检查与操作原生应用和浏览器的工具（CLI/MCP/SDK 接入）；Lume 基于 Apple Virtualization.Framework 管理本地 macOS/Linux VM；cua SDK/CLI 提供 Python/TypeScript/Rust 沙箱 API 与 gVisor 容器；CUA-S1 是表单决策小型模型的研究发布（权重在 Hugging Face）；Cua Bench 用于构建任务、评测 agent 并导出训练轨迹。Spaces 应用为 source-available（FSL-1.1-MIT），有付费档位；其余组件 MIT。
+Cua 是一套面向 agent 的计算机操作基础设施：Cua Driver 提供 macOS/Windows/Linux 上的原生 GUI 与浏览器自动化（CLI/MCP/SDK 三种接入方式），支持后台投递避免抢占鼠标与焦点；Lume 基于 Apple Virtualization.Framework 管理本地 VM；Cua SDK 提供 Python/TypeScript/Rust 的沙箱 API；Cua Bench 用于构建 computer-use 任务、评测 agent 并导出训练轨迹；另含 CUA-S1 小型专用模型研究代码与托管 macOS 云环境。Driver 为 MIT 开源，Spaces 应用处于维护模式（FSL-1.1-MIT）。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- Cua Driver 支持 macOS/Windows/Linux 三平台桌面自动化，可经 CLI/MCP/SDK 接入
-- cua SDK 提供 Python/TypeScript/Rust 三语言沙箱 API，沙箱内无需 agent
-- Cua Bench 构建任务、评测 agent 并导出训练用轨迹
-- Lume 在 Apple Silicon 上用 Virtualization.Framework 管理 macOS/Linux VM
+- Cua Driver 通过 CLI/MCP/SDK 为任意 agent 提供原生 GUI 与浏览器自动化
+- 支持后台操作：不移动指针、不抢占焦点的投递方式（平台支持范围内）
+- Lume 在 Apple Silicon 上用 Virtualization.Framework 创建本地 macOS/Linux VM
+- Cua Bench 支持构建任务、评测 agent、导出训练轨迹
 
 ## 适用场景
 
-- 让 agent 在沙箱桌面中操作真实应用完成图形界面任务
-- 为 computer-use agent 搭建训练与评测环境
-- 在 Apple Silicon 上创建和管理本地 macOS/Linux 虚拟机
+- 让 coding agent 或 MCP 客户端操作桌面应用完成自动化任务
+- 并行运行多套隔离 macOS 桌面做评测或强化学习 rollout
+- 构建并验证 computer-use 基准任务并导出轨迹数据
 
 ## 场景标签
 
-`GUI 自动化` `模型评测` · 领域:效率与自动化
+`GUI 自动化` `浏览器自动化` `模型评测` `强化学习` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7:  Combine your existing computers into one supercomputer. Cua Spaces: your computers, shared by your team and its age
-> L71: Give your agent tools to inspect and operate native desktop apps and browsers on macOS, Windows, and Linux. Connect
-> L163: Build computer-use tasks, evaluate agents, and export trajectories for training. Start with a simulated task that 
+> L24: |**Cua Driver**|Open-source native GUI and browser automation (CLI and MCP) for any agent|Your macOS, Windows, or L
+> L52: Open-source (MIT) native GUI and browser automation for any agent. Give your agent tools to inspect and operate nat
+> L48: Bring your own agent and model, or explore CUA-S1 for specialized decisions. Cua provides the computer and automati
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trycua/cua 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 32342 --> 36790
-    line [32712, 32749, 32782, 32833, 32924, 33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289, 35430, 35529, 35587, 35670, 35852, 35975, 36208, 36329, 36420]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 32372 --> 36903
+    line [32749, 32782, 32833, 32924, 33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289, 35430, 35529, 35587, 35670, 35852, 35975, 36208, 36329, 36420, 36526]
 ```
 
-2026-11-21 32,712 → 2026-12-20 36,420（+3,708）
+2026-11-22 32,749 → 2026-12-21 36,526（+3,777）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `54107191f911` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `806f759d276f` · [字段定义](../../DATASET.md)*

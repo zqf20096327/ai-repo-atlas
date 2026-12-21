@@ -1,6 +1,6 @@
 # schmitech/orbit
 
-⭐ 378 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
+⭐ 378 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
 **自托管 AI 网关：私有数据 RAG、自然语言查询与 agent 接入**
 
@@ -47,12 +47,12 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是自托管的 AI 网关，将
 ```mermaid
 xychart-beta
     title "schmitech/orbit 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-19", "2026-12-21"]
     y-axis "stars" 365 --> 379
     line [366, 367, 366, 368, 369, 371, 374, 375, 378, 378]
 ```
 
-2026-11-21 366 → 2026-12-20 378（+12）
+2026-11-22 366 → 2026-12-21 378（+12）
 
 
 ---

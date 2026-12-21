@@ -1,6 +1,6 @@
 # rawmemory/raw-memory
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rawmemory/raw-memory) · [官网](https://rawmemory.app) · 组织维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rawmemory/raw-memory) · [官网](https://rawmemory.app) · 组织维护 · 中文 README
 
 **为 AI Agent 提供本地优先记忆引擎与 macOS 客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rawmemory/raw-memory 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-20 3（+0）
+2026-12-17 3 → 2026-12-21 3（+0）
 
 
 ---

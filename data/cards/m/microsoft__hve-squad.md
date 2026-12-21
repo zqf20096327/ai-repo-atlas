@@ -1,6 +1,6 @@
 # microsoft/hve-squad
 
-⭐ 34 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
+⭐ 35 · PowerShell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
 
 **协调 GitHub Copilot 多智能体协作的 HVE 方法论框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/hve-squad 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 22 --> 35
-    line [23, 24, 25, 26, 27, 30, 31, 33, 34, 34]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 22 --> 36
+    line [23, 24, 25, 26, 27, 30, 31, 33, 34, 35]
 ```
 
-2026-11-26 23 → 2026-12-20 34（+11）
+2026-11-26 23 → 2026-12-21 35（+12）
 
 
 ---

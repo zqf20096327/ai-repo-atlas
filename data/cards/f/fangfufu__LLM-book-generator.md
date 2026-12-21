@@ -1,6 +1,6 @@
 # fangfufu/LLM-book-generator
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
+⭐ 46 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/fangfufu/LLM-book-generator) · 个人维护
 
 **用 LLM Agent 团队生成完整书籍的 Python 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fangfufu/LLM-book-generator 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 43 --> 46
-    line [44, 45]
+    title "fangfufu/LLM-book-generator 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-21 44 → 2026-12-20 45（+1）
+2026-11-22 44 → 2026-12-21 46（+2）
 
 
 ---

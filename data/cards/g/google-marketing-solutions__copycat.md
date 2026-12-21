@@ -1,6 +1,6 @@
 # google-marketing-solutions/copycat
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/copycat) · 组织维护
+⭐ 101 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/copycat) · 组织维护
 
 **用 Gemini 按品牌风格批量生成 Google 搜索广告文案的 Python 工具**
 
@@ -45,12 +45,12 @@ Google Marketing Solutions 下的 Python 包：读取 Google Ads 账户中已有
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/copycat 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 88 --> 101
-    line [89, 90, 92, 95, 96, 98, 100, 100]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 88 --> 102
+    line [89, 90, 92, 95, 96, 98, 100, 101]
 ```
 
-2026-11-21 89 → 2026-12-20 100（+11）
+2026-11-22 89 → 2026-12-21 101（+12）
 
 
 ---

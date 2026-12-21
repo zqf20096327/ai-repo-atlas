@@ -1,6 +1,6 @@
 # eduardovbe/CharFactory
 
-⭐ 15 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/eduardovbe/CharFactory) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/eduardovbe/CharFactory) · 个人维护
 
 **面向 MUGEN/Ikemen GO 角色作者的 AI 辅助角色编辑器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "eduardovbe/CharFactory 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 8 --> 16
-    line [9, 10, 11, 12, 13, 15, 15]
+    title "eduardovbe/CharFactory 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 15, 16]
 ```
 
-2026-11-21 9 → 2026-12-20 15（+6）
+2026-11-22 10 → 2026-12-21 16（+6）
 
 
 ---

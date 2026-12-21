@@ -1,6 +1,6 @@
 # Starlight0798/CandyWatch
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
 
 **自托管 LLM 降智监控：定时同题对比各中转线路质量**
 
@@ -40,6 +40,18 @@
 > L9: **CandyWatch 糖果哨兵** 是一款可自托管的 AI 降智监控工具。把同一个模型 ID 放到不同中转站，每两分钟测一次，就能看到**哪条线路从什么时候开始答错，同一轮其他线路答了什么**。
 > L36: - **本地判分**：独立求解器验算标准答案，分别统计答错、格式错误和请求失败，省去裁判模型的费用。
 > L85: 支持 **OpenAI Chat Completions、Responses、Anthropic Messages 和 Gemini**，均可开启 SSE 流式探测。单个 Go 进程调度任务并提供中英文 React 控制台，SQL
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Starlight0798/CandyWatch 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

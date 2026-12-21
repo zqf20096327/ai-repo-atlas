@@ -1,6 +1,6 @@
 # globalmpc/vibe-bill
 
-⭐ 65 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/globalmpc/vibe-bill) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/globalmpc/vibe-bill) · 个人维护
 
 **Claude Code 技能：估算 vibe-coded 应用在多用户量下的月度运行成本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "globalmpc/vibe-bill 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 51 --> 66
-    line [52, 54, 56, 62, 63, 64, 65, 65]
+    title "globalmpc/vibe-bill 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 53 --> 66
+    line [54, 56, 62, 63, 64, 65, 64]
 ```
 
-2026-11-21 52 → 2026-12-20 65（+13）
+2026-11-22 54 → 2026-12-21 64（+10）
 
 
 ---

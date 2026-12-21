@@ -1,6 +1,6 @@
 # morganlinton/Albatross
 
-⭐ 248 · Rust · MIT · 推送 2026-10-05 · [GitHub](https://github.com/morganlinton/Albatross) · [官网](https://albatross.sh) · 个人维护
+⭐ 249 · Rust · MIT · 推送 2026-10-05 · [GitHub](https://github.com/morganlinton/Albatross) · [官网](https://albatross.sh) · 个人维护
 
 **终端优先的 AI 编码代理：自带密钥接入本地或云端模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "morganlinton/Albatross 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-20"]
+    title "morganlinton/Albatross 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-21"]
     y-axis "stars" 243 --> 250
-    line [244, 246, 247, 248, 249, 248]
+    line [244, 246, 247, 248, 249, 248, 249]
 ```
 
-2026-11-21 244 → 2026-12-20 248（+4）
+2026-11-22 244 → 2026-12-21 249（+5）
 
 
 ---

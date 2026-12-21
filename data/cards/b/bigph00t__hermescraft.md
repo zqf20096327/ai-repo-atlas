@@ -1,6 +1,6 @@
 # bigph00t/hermescraft
 
-⭐ 82 · JavaScript · MIT · 推送 2026-03-25 · [GitHub](https://github.com/bigph00t/hermescraft) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护
+⭐ 83 · JavaScript · MIT · 推送 2026-03-25 · [GitHub](https://github.com/bigph00t/hermescraft) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护
 
 **Minecraft 中的具身 Hermes AI 伴侣与多智能体世界**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bigph00t/hermescraft 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 77 --> 83
-    line [78, 79, 80, 81, 82, 82]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 77 --> 84
+    line [78, 79, 80, 81, 82, 83]
 ```
 
-2026-11-21 78 → 2026-12-20 82（+4）
+2026-11-22 78 → 2026-12-21 83（+5）
 
 
 ---

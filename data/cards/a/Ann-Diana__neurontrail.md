@@ -1,6 +1,6 @@
 # Ann-Diana/neurontrail
 
-⭐ 5 · 推送 2026-11-30 · [GitHub](https://github.com/Ann-Diana/neurontrail) · [官网](https://neurontrail.app/en/) · 个人维护
+⭐ 6 · 推送 2026-11-30 · [GitHub](https://github.com/Ann-Diana/neurontrail) · [官网](https://neurontrail.app/en/) · 个人维护
 
 **浏览器交互实验室：改动真实训练好的小神经网络并观察结果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ann-Diana/neurontrail 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-12", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-02", "2026-12-12", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-02 3 → 2026-12-20 5（+2）
+2026-12-02 3 → 2026-12-21 6（+3）
 
 
 ---

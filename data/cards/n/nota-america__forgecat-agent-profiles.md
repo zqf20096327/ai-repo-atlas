@@ -1,6 +1,6 @@
 # nota-america/forgecat-agent-profiles
 
-⭐ 93 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/nota-america/forgecat-agent-profiles) · [官网](https://forgecat.ai) · 组织维护
+⭐ 94 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/nota-america/forgecat-agent-profiles) · [官网](https://forgecat.ai) · 组织维护
 
 **跨平台 AI agent 配置档目录：搜索、安装可复用 agent 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nota-america/forgecat-agent-profiles 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-21 93 → 2026-12-20 93（+0）
+2026-11-22 93 → 2026-12-21 94（+1）
 
 
 ---

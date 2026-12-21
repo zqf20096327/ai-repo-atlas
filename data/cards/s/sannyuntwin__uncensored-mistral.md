@@ -44,12 +44,12 @@ Abitmodels 提供一组经 abliteration 处理（通过修改模型权重移除�
 ```mermaid
 xychart-beta
     title "sannyuntwin/uncensored-mistral 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 6 --> 17
     line [7, 16, 16]
 ```
 
-2026-12-18 7 → 2026-12-20 16（+9）
+2026-12-18 7 → 2026-12-21 16（+9）
 
 
 ---

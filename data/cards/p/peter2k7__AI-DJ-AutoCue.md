@@ -1,6 +1,6 @@
 # peter2k7/AI-DJ-AutoCue
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/peter2k7/AI-DJ-AutoCue) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/peter2k7/AI-DJ-AutoCue) · 个人维护
 
 **为 DJ 软件自动生成 cue 点的桌面 AI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peter2k7/AI-DJ-AutoCue 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 3（+0）
 
 
 ---

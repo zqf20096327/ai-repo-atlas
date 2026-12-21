@@ -1,6 +1,6 @@
 # Ghost-9/pi-tern
 
-⭐ 19 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ghost-9/pi-tern) · [官网](https://www.npmjs.com/package/pi-tern) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Ghost-9/pi-tern) · [官网](https://www.npmjs.com/package/pi-tern) · 个人维护
 
 **为 pi 编码 agent 提供 Tern 终端集成的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ghost-9/pi-tern 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-21"]
     y-axis "stars" 12 --> 21
-    line [13, 14, 15, 17, 19, 20, 19, 19]
+    line [13, 14, 15, 17, 19, 20, 19, 18]
 ```
 
-2026-11-21 13 → 2026-12-20 19（+6）
+2026-11-22 13 → 2026-12-21 18（+5）
 
 
 ---

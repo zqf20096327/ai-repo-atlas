@@ -1,6 +1,6 @@
 # 1129Aliasgar/OpenBrowser
 
-⭐ 53 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/1129Aliasgar/OpenBrowser) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-08-02 · [GitHub](https://github.com/1129Aliasgar/OpenBrowser) · 个人维护
 
 **把浏览器 AI 订阅桥接为终端本地编码代理的 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "1129Aliasgar/OpenBrowser 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 43 --> 54
-    line [44, 45, 46, 47, 50, 51, 52, 53, 53]
+    title "1129Aliasgar/OpenBrowser 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 44 --> 55
+    line [45, 46, 47, 50, 51, 52, 53, 54]
 ```
 
-2026-11-21 44 → 2026-12-20 53（+9）
+2026-11-22 45 → 2026-12-21 54（+9）
 
 
 ---

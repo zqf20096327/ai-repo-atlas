@@ -1,6 +1,6 @@
 # OrellBuehler/paperless-mcp
 
-⭐ 38 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
 
 **把 Paperless-ngx 文档库接入 AI 助手的 MCP server**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OrellBuehler/paperless-mcp 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20"]
+    title "OrellBuehler/paperless-mcp 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 24 --> 39
-    line [25, 26, 29, 31, 32, 33, 34, 35, 36, 37, 38]
+    line [25, 26, 29, 31, 32, 33, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-21 25 → 2026-12-20 38（+13）
+2026-11-22 25 → 2026-12-21 38（+13）
 
 
 ---

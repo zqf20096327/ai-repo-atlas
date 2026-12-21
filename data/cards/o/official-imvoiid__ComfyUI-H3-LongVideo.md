@@ -1,6 +1,6 @@
 # official-imvoiid/ComfyUI-H3-LongVideo
 
-⭐ 8 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/official-imvoiid/ComfyUI-H3-LongVideo) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/official-imvoiid/ComfyUI-H3-LongVideo) · 个人维护
 
 **ComfyUI 节点：分段渲染拼接生成最长 1 分钟的 MiniMax H3 视频**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "official-imvoiid/ComfyUI-H3-LongVideo 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    title "official-imvoiid/ComfyUI-H3-LongVideo 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 10]
 ```
 
-2026-12-10 5 → 2026-12-20 8（+3）
+2026-12-10 5 → 2026-12-21 10（+5）
 
 
 ---

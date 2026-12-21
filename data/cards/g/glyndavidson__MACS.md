@@ -1,6 +1,6 @@
 # glyndavidson/MACS
 
-⭐ 32 · JavaScript · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/glyndavidson/MACS) · 个人维护
+⭐ 31 · JavaScript · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/glyndavidson/MACS) · 个人维护
 
 **Home Assistant 的情绪化动画角色伴侣卡片**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "glyndavidson/MACS 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    line [31, 32, 31]
 ```
 
-2026-11-21 31 → 2026-12-20 32（+1）
+2026-11-22 31 → 2026-12-21 31（+0）
 
 
 ---

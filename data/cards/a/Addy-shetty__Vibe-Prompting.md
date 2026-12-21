@@ -1,6 +1,6 @@
 # Addy-shetty/Vibe-Prompting
 
-⭐ 125 · TypeScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Addy-shetty/Vibe-Prompting) · [官网](https://vibe-prompting-mod5hmq3z-harshithms1922-8008s-projects.vercel.app) · 个人维护
+⭐ 126 · TypeScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/Addy-shetty/Vibe-Prompting) · [官网](https://vibe-prompting-mod5hmq3z-harshithms1922-8008s-projects.vercel.app) · 个人维护
 
 **面向终端用户的 AI 提示词生成 Web 应用：想法转提示词**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Addy-shetty/Vibe-Prompting 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-11-21 125 → 2026-12-20 125（+0）
+2026-11-22 125 → 2026-12-21 126（+1）
 
 
 ---

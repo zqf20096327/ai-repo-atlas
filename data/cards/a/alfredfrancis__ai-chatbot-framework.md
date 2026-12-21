@@ -1,10 +1,10 @@
 # alfredfrancis/ai-chatbot-framework
 
-⭐ 2,189 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
+⭐ 2,189 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alfredfrancis/ai-chatbot-framework) · 个人维护
 
-**自托管团队 AI 助手：每人一个带私有沙盒的 agent**
+**自托管团队 AI agent 平台：每人一个带沙盒电脑、文件与技能的助手**
 
-自托管的多用户 AI agent 平台（Version 2 由意图/实体 NLU 聊天机器人构建器重构而来）：为每个用户提供带持久 workspace 的 Docker 沙盒，agent 具备读写/编辑/bash 四类工具、子 agent 并行、纯文件记忆（context.md/memory.md）、Agent Skills 技能、MCP 应用连接（Linear/Notion/Jira 等）、定时任务与月度预算控制。后端由 PostgreSQL/Redis/Caddy 组成，支持 Docker Compose 水平扩展、Helm 部署 Kubernetes（沙盒以 pod 运行）。技术栈基于 LangChain 聊天 provider 抽象，用户可自带 API key。
+自托管的多用户 AI agent 平台：每位成员获得一个专属助手，带持久工作区沙盒、文件、技能、应用连接（MCP）与定时任务。运行时支持多种 LangChain chat provider 并允许用户自带密钥；核心 agent loop 提供四个工具、子 agent 并行、文件记忆与 steering。部署路径为 Docker Compose，支持 Caddy 负载均衡水平扩展与 Kubernetes/Helm；生产部署需按文档准备 gVisor、防火墙等宿主设置。Version 2 由意图/实体 NLU 聊天机器人构建器重建为 agent，旧代码在 git 历史。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每用户一个隔离 Docker 沙盒（gVisor、非 root、egress 防火墙）
-- agent loop 含 4 工具、并行调用、后台命令与 steering（工作中可继续输入）
-- 纯文件记忆 context.md/memory.md 与 Agent Skills 技能格式（内置 11 个）
-- MCP 应用连接：本地服务器跑在沙盒，远程走 OAuth
+- 每用户一个 Docker 沙盒（持久 /workspace、资源限制、gVisor 隔离）
+- 支持 Claude/OpenAI/Grok/Ollama/OpenRouter/vLLM/LiteLLM 等 LangChain chat provider
+- 文件化记忆（context.md/memory.md）、Agent Skills 技能格式与 11 个内置技能
+- Agent Client Protocol over WebSocket 开放协议， editors 与自建应用可接入
 
 ## 适用场景
 
-- 给团队每名成员部署各自的 AI 助手并隔离数据
-- 用定时任务每天定时跑提示词生成报告
-- 通过 MCP 连接 Notion/Jira/Stripe 处理日常事务
-- 自建带预算与角色管理的企业内部 chatbot
+- 为团队成员各自部署一个处理日常工作的 AI 助手
+- 通过 MCP 连接 Linear/Notion/Jira/Stripe 等应用执行任务
+- 定时运行提示词任务（如每个工作日 08:00）
+- 管理团队预算、邀请成员并隔离各自数据
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L5:  A self-hosted AI agent for everyone on your team.
 > L25: Most agent tools are built for developers. This one is built for people who just want work done: they type
-> L27: things. You run it on your own server, with the model of your choice, and every user's work stays in
+> L92: git clone https://github.com/alfredfrancis/ai-chatbot-framework.git
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "alfredfrancis/ai-chatbot-framework 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "alfredfrancis/ai-chatbot-framework 星数(近 13 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2186 --> 2191
-    line [2187, 2188, 2189, 2190, 2189, 2190, 2189, 2190, 2188, 2189, 2190, 2189]
+    line [2187, 2188, 2189, 2190, 2189, 2190, 2189, 2190, 2188, 2189, 2190, 2189, 2189]
 ```
 
-2026-11-21 2,187 → 2026-12-20 2,189（+2）
+2026-11-22 2,187 → 2026-12-21 2,189（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `253198058fb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7f7f4d01656c` · [字段定义](../../DATASET.md)*

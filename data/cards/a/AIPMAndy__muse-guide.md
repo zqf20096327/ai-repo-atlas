@@ -1,6 +1,6 @@
 # AIPMAndy/muse-guide
 
-⭐ 22 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/muse-guide) · [官网](https://aipmandy.github.io/muse-guide/) · 个人维护 · 中文 README
+⭐ 23 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/muse-guide) · [官网](https://aipmandy.github.io/muse-guide/) · 个人维护 · 中文 README
 
 **Meta Muse 个人 AI Agent 的非官方中文实战手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/muse-guide 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 13 --> 23
-    line [14, 15, 16, 17, 18, 19, 20, 22, 22]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 13 --> 24
+    line [14, 15, 16, 17, 18, 19, 20, 22, 23]
 ```
 
-2026-11-21 14 → 2026-12-20 22（+8）
+2026-11-22 14 → 2026-12-21 23（+9）
 
 
 ---

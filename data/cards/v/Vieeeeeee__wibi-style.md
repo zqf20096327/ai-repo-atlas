@@ -1,6 +1,6 @@
 # Vieeeeeee/wibi-style
 
-⭐ 191 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
+⭐ 191 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
 
 **给 AI agent 用的 72 个照片转艺术风格技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vieeeeeee/wibi-style 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "Vieeeeeee/wibi-style 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 187 --> 193
-    line [189, 188, 189, 190, 191, 192, 191, 191]
+    line [188, 189, 190, 191, 192, 191, 191]
 ```
 
-2026-11-21 189 → 2026-12-20 191（+2）
+2026-11-22 188 → 2026-12-21 191（+3）
 
 
 ---

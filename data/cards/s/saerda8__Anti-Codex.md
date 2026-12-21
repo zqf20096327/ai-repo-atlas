@@ -1,6 +1,6 @@
 # saerda8/Anti-Codex
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/saerda8/Anti-Codex) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/saerda8/Anti-Codex) · 个人维护 · 中文 README
 
 **给 Windows 官方 Codex Desktop 加第三方 API 与 Antigravity 接入的隔离副本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "saerda8/Anti-Codex 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 10, 10]
+    title "saerda8/Anti-Codex 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11, 10, 10]
 ```
 
-2026-11-21 9 → 2026-12-20 10（+1）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

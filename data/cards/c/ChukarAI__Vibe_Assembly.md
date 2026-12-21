@@ -1,6 +1,6 @@
 # ChukarAI/Vibe_Assembly
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ChukarAI/Vibe_Assembly) · [官网](https://github.com/ChukarAI/Vibe_Assembly/releases/tag/v2.8.0) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ChukarAI/Vibe_Assembly) · [官网](https://github.com/ChukarAI/Vibe_Assembly/releases/tag/v2.8.0) · 组织维护
 
 **多智能体编码工作台：小 agent 分工维护大项目不超上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChukarAI/Vibe_Assembly 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-14", "2026-12-21"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-21 10 → 2026-12-20 13（+3）
+2026-11-22 10 → 2026-12-21 13（+3）
 
 
 ---

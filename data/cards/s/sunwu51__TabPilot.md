@@ -1,6 +1,6 @@
 # sunwu51/TabPilot
 
-⭐ 29 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/sunwu51/TabPilot) · [官网](https://chromewebstore.google.com/detail/tab-manager/kklpijbnmbkpgcmnldimiagiehbakaec) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/sunwu51/TabPilot) · [官网](https://chromewebstore.google.com/detail/tab-manager/kklpijbnmbkpgcmnldimiagiehbakaec) · 个人维护 · 中文 README
 
 **给浏览器重度用户的 AI 侧边栏标签管理扩展**
 
@@ -46,12 +46,12 @@ Chrome 侧边栏扩展，将标签页管理与 AI 工具结合：按标题/URL �
 ```mermaid
 xychart-beta
     title "sunwu51/TabPilot 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-21 29 → 2026-12-20 29（+0）
+2026-11-22 29 → 2026-12-21 29（+0）
 
 
 ---

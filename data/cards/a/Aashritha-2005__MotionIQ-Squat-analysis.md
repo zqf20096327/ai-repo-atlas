@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aashritha-2005/MotionIQ-Squat-analysis 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-16", "2026-12-20"]
+    title "Aashritha-2005/MotionIQ-Squat-analysis 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 14 --> 17
-    line [16, 15, 16]
+    line [16, 15, 16, 16]
 ```
 
-2026-11-28 16 → 2026-12-20 16（+0）
+2026-11-28 16 → 2026-12-21 16（+0）
 
 
 ---

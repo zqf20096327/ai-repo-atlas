@@ -1,6 +1,6 @@
 # cobusgreyling/outerloop
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cobusgreyling/outerloop) · [官网](https://www.npmjs.com/package/@cobusgreyling/outerloop) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cobusgreyling/outerloop) · [官网](https://www.npmjs.com/package/@cobusgreyling/outerloop) · 个人维护
 
 **面向 agentic 工程的治理层：证据→裁决→可问责**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cobusgreyling/outerloop 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [12, 11, 12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

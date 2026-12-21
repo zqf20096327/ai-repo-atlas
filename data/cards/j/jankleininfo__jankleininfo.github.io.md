@@ -40,6 +40,18 @@ p7os 是由 Jan Klein 维护的开源个人数字计划本，以纯前端方式�
 > L9: ### A Professional Digital Planner, Secure, Private, Saves All Your Notes, Media, and Events Directly on Your Device
 > L14: An open-source, fast, 100% offline-first personal digital planner built with React 19, TypeScript, Vite, Tailwind C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jankleininfo/jankleininfo.github.io 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8a91aec4c5eb` · [字段定义](../../DATASET.md)*

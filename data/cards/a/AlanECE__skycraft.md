@@ -1,6 +1,6 @@
 # AlanECE/skycraft
 
-⭐ 4 · PowerShell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AlanECE/skycraft) · 个人维护
+⭐ 6 · PowerShell · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AlanECE/skycraft) · 个人维护
 
 **开源免费的 Windows 屏幕操作 AI 代理（对标 OpenAI Skydive）**
 
@@ -40,6 +40,18 @@ Windows 上的桌面 AI 代理：按 Ctrl+Espace 输入或口述任务，代理�
 > L5:  L'alternative gratuite et open source à Skydive d'OpenAI : une IA qui voit ton écran, clique et tape à ta place. Su
 > L6:  Tu appuies sur Ctrl+Espace , tu écris (ou dictes) ce que tu veux, et l'agent le fait sur ton PC avec la vraie souri
 > L23: SkyCraft s'appuie sur le moteur open source Freefall (MIT). Sur Windows, Freefall 0.3.0 ne clique pas et ne tape pa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlanECE/skycraft 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-20 4 → 2026-12-21 6（+2）
 
 
 ---

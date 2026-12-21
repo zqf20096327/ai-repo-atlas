@@ -1,6 +1,6 @@
 # boscocp/game-ai-kit
 
-⭐ 31 · GDScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/boscocp/game-ai-kit) · 个人维护
+⭐ 32 · GDScript · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/boscocp/game-ai-kit) · 个人维护
 
 **游戏 AI 教学套件：Godot 4 插件与可读小游戏演示决策算法**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boscocp/game-ai-kit 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-20"]
-    y-axis "stars" 27 --> 32
-    line [28, 29, 30, 31, 31]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-21"]
+    y-axis "stars" 27 --> 33
+    line [28, 29, 30, 31, 32]
 ```
 
-2026-11-21 28 → 2026-12-20 31（+3）
+2026-11-22 28 → 2026-12-21 32（+4）
 
 
 ---

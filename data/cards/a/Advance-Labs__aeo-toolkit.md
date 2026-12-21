@@ -1,6 +1,6 @@
 # Advance-Labs/aeo-toolkit
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/Advance-Labs/aeo-toolkit) · [官网](https://advancelabs.dev/tools) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Advance-Labs/aeo-toolkit) · [官网](https://advancelabs.dev/tools) · 组织维护
 
 **面向站点主与开发者的 AEO 审计工具包：检查 AI 引擎是否引用你的页面**
 
@@ -47,12 +47,12 @@ TypeScript monorepo，提供 44 条技术 SEO 与 AEO 检查（31 技术 + 13 AE
 ```mermaid
 xychart-beta
     title "Advance-Labs/aeo-toolkit 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-14 11 → 2026-12-20 12（+1）
+2026-12-14 11 → 2026-12-21 12（+1）
 
 
 ---

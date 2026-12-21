@@ -1,6 +1,6 @@
 # MWDLH/kaleidosec
 
-⭐ 24 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MWDLH/kaleidosec) · 个人维护 · 中文 README
 
 **给 AI Agent 的渗透测试决策协议插件：取舍路径、控制节奏、及时止损**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MWDLH/kaleidosec 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20"]
+    title "MWDLH/kaleidosec 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 23 --> 28
-    line [25, 26, 27, 26, 27, 24]
+    line [25, 26, 27, 26, 27, 24, 25]
 ```
 
-2026-11-26 25 → 2026-12-20 24（-1）
+2026-11-26 25 → 2026-12-21 25（+0）
 
 
 ---

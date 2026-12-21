@@ -1,6 +1,6 @@
 # NingXingag/AI-Cost-Assistant-Pro
 
-⭐ 7 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
+⭐ 8 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/NingXingag/AI-Cost-Assistant-Pro) · 个人维护 · 中文 README
 
 **面向建筑工程造价的单文件网页工具：CAD 识图算量与 AI 辅助审查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NingXingag/AI-Cost-Assistant-Pro 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 8
-    line [3, 6, 7, 7]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 7, 8]
 ```
 
-2026-12-09 3 → 2026-12-20 7（+4）
+2026-12-09 3 → 2026-12-21 8（+5）
 
 
 ---

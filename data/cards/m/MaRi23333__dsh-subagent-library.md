@@ -1,6 +1,6 @@
 # MaRi23333/dsh-subagent-library
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/MaRi23333/dsh-subagent-library) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MaRi23333/dsh-subagent-library) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的具名子代理名册插件：按名字派遣角色**
 
@@ -39,6 +39,18 @@
 
 > L13: 把常用的子代理保存在 DeepSeek Harness 的角色名册里。每个角色都有自己的名字、职责和提示词，可以指定模型与思考强度，也可以跟随主会话。配置一次，以后在桌面端或 Web 的对话里直接点名就能派活。
 > L19: 主会话用 `list_subagents` 查看你保存的角色，用 `delegate` 把任务交给选中的那一位。角色会作为 DSH 的原生子代理启动，完成后向主会话汇报，你也可以继续追问。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MaRi23333/dsh-subagent-library 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
 
 
 ---

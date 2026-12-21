@@ -1,6 +1,6 @@
 # techgniouss/pdagent
 
-⭐ 15 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
 
 **自托管的 Telegram 机器人：远程控制 Windows PC，可选 Gemini AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techgniouss/pdagent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-21 15 → 2026-12-20 15（+0）
+2026-11-22 15 → 2026-12-21 15（+0）
 
 
 ---

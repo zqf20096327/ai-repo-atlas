@@ -1,6 +1,6 @@
 # Graylab/DL4Proteins-notebooks
 
-⭐ 743 · Jupyter Notebook · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Graylab/DL4Proteins-notebooks) · 组织维护
+⭐ 744 · Jupyter Notebook · MIT · 推送 2026-04-17 · [GitHub](https://github.com/Graylab/DL4Proteins-notebooks) · 组织维护
 
 **面向科研与教学的蛋白质深度学习 Jupyter/Colab 笔记本教程集**
 
@@ -44,13 +44,13 @@ Johns Hopkins Gray 实验室维护的 DL4Proteins 工作坊教程：以 10 章 J
 
 ```mermaid
 xychart-beta
-    title "Graylab/DL4Proteins-notebooks 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 736 --> 744
-    line [737, 738, 739, 740, 738, 740, 741, 742, 743]
+    title "Graylab/DL4Proteins-notebooks 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 736 --> 745
+    line [737, 738, 739, 740, 738, 740, 741, 742, 743, 744]
 ```
 
-2026-11-21 737 → 2026-12-20 743（+6）
+2026-11-22 737 → 2026-12-21 744（+7）
 
 
 ---

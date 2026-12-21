@@ -1,6 +1,6 @@
 # willturner-maker/resolve-ai-workflow
 
-⭐ 45 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
 **在 Apple Silicon Mac 上用本地 LLM 经 MCP 驱动 DaVinci Resolve 的工作站脚本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "willturner-maker/resolve-ai-workflow 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 37 --> 46
-    line [38, 40, 45, 45]
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 37 --> 47
+    line [38, 40, 45, 46]
 ```
 
-2026-12-10 38 → 2026-12-20 45（+7）
+2026-12-10 38 → 2026-12-21 46（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # PerryLink/dsh-test-drive
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-test-drive) · [官网](https://www.npmjs.com/package/dsh-test-drive) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-test-drive) · [官网](https://www.npmjs.com/package/dsh-test-drive) · 个人维护 · 中文 README
 
 **DSH 插件的隔离安装冒烟测试工具，输出 pass/fail 结果矩阵**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-test-drive 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-20"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    title "PerryLink/dsh-test-drive 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    y-axis "stars" 14 --> 17
+    line [15, 16, 16]
 ```
 
-2026-11-21 14 → 2026-12-20 16（+2）
+2026-11-22 15 → 2026-12-21 16（+1）
 
 
 ---

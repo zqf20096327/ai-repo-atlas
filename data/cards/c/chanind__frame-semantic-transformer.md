@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chanind/frame-semantic-transformer 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-21 70 → 2026-12-20 70（+0）
+2026-11-22 70 → 2026-12-21 70（+0）
 
 
 ---

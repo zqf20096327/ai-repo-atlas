@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "atinesh/Coursera-Machine-Learning-Stanford 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-18", "2026-12-20"]
+    title "atinesh/Coursera-Machine-Learning-Stanford 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 1184 --> 1187
-    line [1185, 1186, 1185, 1185]
+    line [1186, 1185, 1185]
 ```
 
-2026-11-21 1,185 → 2026-12-20 1,185（+0）
+2026-11-22 1,186 → 2026-12-21 1,185（-1）
 
 
 ---

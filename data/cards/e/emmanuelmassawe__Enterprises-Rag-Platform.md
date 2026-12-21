@@ -1,6 +1,6 @@
 # emmanuelmassawe/Enterprises-Rag-Platform
 
-⭐ 3 · Python · 推送 2026-12-18 · [GitHub](https://github.com/emmanuelmassawe/Enterprises-Rag-Platform) · [官网](https://enterprises-rag-platform.vercel.app) · 个人维护
+⭐ 5 · Python · 推送 2026-12-20 · [GitHub](https://github.com/emmanuelmassawe/Enterprises-Rag-Platform) · [官网](https://enterprises-rag-platform.vercel.app) · 个人维护
 
 **面向企业的多租户 RAG 问答与 LLMOps 网关平台**
 
@@ -39,6 +39,18 @@
 
 > L3: Foundation for a multi-tenant document question-answering service. The current implementation provides FastAPI, Post
 > L13: The `web/` application is a Next.js App Router workspace in English and Swahili. It includes Google sign-in, stream
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "emmanuelmassawe/Enterprises-Rag-Platform 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-20 3 → 2026-12-21 5（+2）
 
 
 ---

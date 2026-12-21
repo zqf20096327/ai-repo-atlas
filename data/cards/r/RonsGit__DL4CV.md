@@ -1,6 +1,6 @@
 # RonsGit/DL4CV
 
-⭐ 73 · TeX · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/RonsGit/DL4CV) · [官网](https://ronsgit.github.io/DL4CV/) · 个人维护
+⭐ 74 · TeX · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/RonsGit/DL4CV) · [官网](https://ronsgit.github.io/DL4CV/) · 个人维护
 
 **面向 CV 初学者的深度学习计算机视觉开源书籍**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RonsGit/DL4CV 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 72 --> 75
+    line [73, 74]
 ```
 
-2026-11-21 73 → 2026-12-20 73（+0）
+2026-11-22 73 → 2026-12-21 74（+1）
 
 
 ---

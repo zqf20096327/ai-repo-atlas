@@ -1,6 +1,6 @@
 # niyongsheng/PinShell
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/niyongsheng/PinShell) · [官网](https://pinshell.looplooptech.com/) · 个人维护 · 中文 README
+⭐ 12 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/niyongsheng/PinShell) · [官网](https://pinshell.looplooptech.com/) · 个人维护 · 中文 README
 
 **给 AI Agent 提供置顶 HTML 桌面窗口的 macOS 原生外壳**
 
@@ -45,13 +45,13 @@ PinShell 是一款 macOS 菜单栏应用，为 Agent 在屏幕上呈现始终置
 
 ```mermaid
 xychart-beta
-    title "niyongsheng/PinShell 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "niyongsheng/PinShell 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-16 10 → 2026-12-20 11（+1）
+2026-12-16 10 → 2026-12-21 12（+2）
 
 
 ---

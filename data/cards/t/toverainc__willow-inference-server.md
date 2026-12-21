@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "toverainc/willow-inference-server 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 510 --> 514
-    line [511, 512, 513, 513]
+    title "toverainc/willow-inference-server 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 511 --> 514
+    line [512, 513, 513]
 ```
 
-2026-11-21 511 → 2026-12-20 513（+2）
+2026-11-22 512 → 2026-12-21 513（+1）
 
 
 ---

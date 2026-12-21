@@ -1,6 +1,6 @@
 # jackwener/xhs-cli
 
-⭐ 722 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jackwener/xhs-cli) · 个人维护 · 中文 README
+⭐ 723 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/jackwener/xhs-cli) · 个人维护 · 中文 README
 
 **小红书命令行工具：终端内搜索、阅读、互动笔记**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jackwener/xhs-cli 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 712 --> 723
-    line [713, 714, 715, 716, 720, 722]
+    title "jackwener/xhs-cli 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 712 --> 724
+    line [713, 714, 715, 716, 720, 722, 723]
 ```
 
-2026-12-10 713 → 2026-12-20 722（+9）
+2026-12-10 713 → 2026-12-21 723（+10）
 
 
 ---

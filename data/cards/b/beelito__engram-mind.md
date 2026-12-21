@@ -1,6 +1,6 @@
 # beelito/engram-mind
 
-⭐ 12 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/beelito/engram-mind) · [官网](https://beelito.github.io/engram-mind/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/beelito/engram-mind) · [官网](https://beelito.github.io/engram-mind/) · 个人维护
 
 **为 AI 编码 agent 提供本地长期记忆的 MCP 服务器与 Python 库**
 
@@ -46,13 +46,13 @@ Engram 是一个面向 AI agent 的长期记忆层：笔记按使用强度增强
 
 ```mermaid
 xychart-beta
-    title "beelito/engram-mind 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 7 --> 13
-    line [8, 10, 12]
+    title "beelito/engram-mind 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 7 --> 14
+    line [8, 10, 12, 13]
 ```
 
-2026-12-18 8 → 2026-12-20 12（+4）
+2026-12-18 8 → 2026-12-21 13（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # mchittineni/fde-from-scratch
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mchittineni/fde-from-scratch) · [官网](https://mchittineni.github.io/fde-from-scratch/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/mchittineni/fde-from-scratch) · [官网](https://mchittineni.github.io/fde-from-scratch/) · 个人维护
 
 **面向 Forward Deployed Engineer 求职者的免费开源学习指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mchittineni/fde-from-scratch 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 11（+1）
 
 
 ---

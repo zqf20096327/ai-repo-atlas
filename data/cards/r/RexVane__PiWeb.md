@@ -1,6 +1,6 @@
 # RexVane/PiWeb
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RexVane/PiWeb) · [官网](https://github.com/RexVane/PiWeb#readme) · 个人维护 · 中文 README
 
 **自托管桌面/移动端 Web UI，用于操作 Pi Coding Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RexVane/PiWeb 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-13", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-13 10 → 2026-12-20 10（+0）
+2026-12-13 10 → 2026-12-21 11（+1）
 
 
 ---

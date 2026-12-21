@@ -1,6 +1,6 @@
 # fufufukakaka/pokemon_champions_battle_logger
 
-⭐ 66 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护 · 中文 README
+⭐ 66 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fufufukakaka/pokemon_champions_battle_logger) · [官网](https://fufufukakaka.github.io/pokemon_champions_battle_logger/) · 个人维护 · 中文 README
 
 **自动记录并解析宝可梦 Champions 对战的桌面工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fufufukakaka/pokemon_champions_battle_logger 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 53 --> 67
-    line [54, 55, 57, 58, 59, 60, 61, 60, 61, 62, 63, 64, 65, 66, 66]
+    title "fufufukakaka/pokemon_champions_battle_logger 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 54 --> 67
+    line [55, 57, 58, 59, 60, 61, 60, 61, 62, 63, 64, 65, 66, 66]
 ```
 
-2026-11-21 54 → 2026-12-20 66（+12）
+2026-11-22 55 → 2026-12-21 66（+11）
 
 
 ---

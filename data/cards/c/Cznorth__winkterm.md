@@ -1,6 +1,6 @@
 # Cznorth/winkterm
 
-⭐ 32 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Cznorth/winkterm) · [官网](https://cznorth.github.io/winkterm/) · 个人维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Cznorth/winkterm) · [官网](https://cznorth.github.io/winkterm/) · 个人维护 · 中文 README
 
 **AI 直接在用户终端内键入命令的开源 AI 终端**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cznorth/winkterm 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 27 --> 33
-    line [28, 30, 31, 32, 32]
+    title "Cznorth/winkterm 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32, 32]
 ```
 
-2026-11-21 28 → 2026-12-20 32（+4）
+2026-11-22 30 → 2026-12-21 32（+2）
 
 
 ---

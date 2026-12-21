@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ObiGeorgette0043/coregold-usdt-vcc-shanghai-baoshan-biopharma-ai-agents-research-saas-guide- 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 11 --> 53
     line [14, 16, 43, 50, 50]
 ```
 
-2026-12-16 14 → 2026-12-20 50（+36）
+2026-12-16 14 → 2026-12-21 50（+36）
 
 
 ---

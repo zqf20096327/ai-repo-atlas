@@ -1,6 +1,6 @@
 # FerroxLabs/fuigo
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/FerroxLabs/fuigo) · [官网](https://www.npmjs.com/package/fuigo) · 组织维护
 
 **开源编码 agent 运行时：接任意模型，在终端/CI/编辑器中读写代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FerroxLabs/fuigo 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-21 21 → 2026-12-20 21（+0）
+2026-11-22 21 → 2026-12-21 21（+0）
 
 
 ---

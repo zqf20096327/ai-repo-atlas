@@ -46,13 +46,13 @@ Confluent 维护的 AI agent 技能仓库，供编码助手（如 Claude、Curso
 
 ```mermaid
 xychart-beta
-    title "confluentinc/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "confluentinc/agent-skills 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-21 66 → 2026-12-20 67（+1）
+2026-11-22 67 → 2026-12-21 67（+0）
 
 
 ---

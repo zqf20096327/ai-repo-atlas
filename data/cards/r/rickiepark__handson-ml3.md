@@ -1,6 +1,6 @@
 # rickiepark/handson-ml3
 
-⭐ 182 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/rickiepark/handson-ml3) · [官网](https://bit.ly/homl3-home) · 个人维护
+⭐ 183 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/rickiepark/handson-ml3) · [官网](https://bit.ly/homl3-home) · 个人维护
 
 **《手把手机器学习》第3版韩文版示例代码与习题解答笔记本仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rickiepark/handson-ml3 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-19", "2026-12-21"]
     y-axis "stars" 181 --> 185
-    line [184, 183, 182, 182]
+    line [184, 183, 182, 183]
 ```
 
-2026-11-21 184 → 2026-12-20 182（-2）
+2026-11-22 184 → 2026-12-21 183（-1）
 
 
 ---

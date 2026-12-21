@@ -1,10 +1,10 @@
 # kaushikb11/awesome-llm-agents
 
-⭐ 1,638 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
+⭐ 1,640 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
 
-**LLM agent 框架的开源项目策展清单（按类别组织）**
+**为构建 LLM agents 的开发者整理的开源框架清单**
 
-收录用于构建 LLM agent 的开源框架、运行时与工具的策展清单，数据存于 data/frameworks/ 目录，README 由其生成，指标每周刷新。条目分为核心框架、多 agent 编排、CLI agent 工具、低代码可视化构建器、检索与数据、记忆与上下文、基础设施、安全评测、领域 agent、研究实验等板块，每条含 Stars、语言、许可证与最近更新日期；另设 Inactive 板块标注归档或停更项目以供参考。清单本身以 CC0 1.0 许可发布。
+按类别组织的开源 LLM agent 框架、运行时与工具清单，条目存于 data/frameworks/ 并由其生成 README，指标每周刷新。收录核心框架、多智能体编排、CLI agent 工具、低代码构建器、检索与数据、记忆与上下文、基础设施、安全评测、领域专用及研究类项目，并为每条列出 Stars、语言、许可与更新时间；另设 Inactive 分区标注已归档或长期未更新的项目。清单以 CC0 1.0 发布，收录通过 CONTRIBUTING.md 提交。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 按 11 个类别组织 agent 框架条目，含 Stars/语言/许可证/更新时间
-- 数据与展示分离：README 由 data/frameworks/ 生成，指标每周刷新
-- 设 Inactive 板块标注归档或超 12 个月未更新的项目状态
-- 接受外部项目建议（CONTRIBUTING.md 流程）
+- 按 10 个类别组织条目，每条附 Stars/语言/许可/更新时间
+- 指标每周刷新，README 由 data/frameworks/ 数据生成
+- Inactive 分区标注归档或 12 个月以上未更新的项目
+- 以 CC0 1.0 许可发布
 
 ## 适用场景
 
-- 为 agent 应用选型时查找并对比开源框架
-- 了解多 agent 编排、记忆、安全评测等各板块的生态分布
-- 查阅某个老项目是否已归档或停止维护
+- 选型时查找构建 LLM agent 应用的开源框架
+- 了解各 agent 框架的许可、语言与维护活跃状态
+- 按记忆、安全评测、多智能体编排等子领域浏览生态项目
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型评测` `工作流自动化` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A curated list of open-source frameworks, runtimes and tooling for building LLM
 > L13: |Project|Stars|Language|License|Updated|Description|
-> L176: ## Inactive
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kaushikb11/awesome-llm-agents 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 1624 --> 1639
-    line [1626, 1625, 1628, 1630, 1631, 1630, 1632, 1633, 1634, 1636, 1637, 1638]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1624 --> 1641
+    line [1625, 1628, 1630, 1631, 1630, 1632, 1633, 1634, 1636, 1637, 1638, 1640]
 ```
 
-2026-11-21 1,626 → 2026-12-20 1,638（+12）
+2026-11-22 1,625 → 2026-12-21 1,640（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `d7ceebde3644` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `266dd6dbe291` · [字段定义](../../DATASET.md)*

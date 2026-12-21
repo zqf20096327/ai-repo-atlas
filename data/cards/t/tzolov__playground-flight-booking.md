@@ -1,6 +1,6 @@
 # tzolov/playground-flight-booking
 
-⭐ 377 · Java · 推送 2026-02-14 · [GitHub](https://github.com/tzolov/playground-flight-booking) · [官网](https://docs.spring.io/spring-ai/reference/1.0-SNAPSHOT/index.html) · 个人维护
+⭐ 378 · Java · 推送 2026-02-14 · [GitHub](https://github.com/tzolov/playground-flight-booking) · [官网](https://docs.spring.io/spring-ai/reference/1.0-SNAPSHOT/index.html) · 个人维护
 
 **基于 Spring AI 的航班预订专家系统演示（RAG+工具调用）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tzolov/playground-flight-booking 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 372 --> 378
-    line [373, 374, 373, 374, 375, 377, 377]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 372 --> 379
+    line [373, 374, 373, 374, 375, 377, 378]
 ```
 
-2026-11-21 373 → 2026-12-20 377（+4）
+2026-11-22 373 → 2026-12-21 378（+5）
 
 
 ---

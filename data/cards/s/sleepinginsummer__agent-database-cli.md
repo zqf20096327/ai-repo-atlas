@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-database-cli
 
-⭐ 37 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
+⭐ 37 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sleepinginsummer/agent-database-cli) · [官网](https://www.npmjs.com/package/agent-database-cli) · 个人维护 · 中文 README
 
 **给 Agent 提供多数据库 CLI 命令：安全执行查询与元信息读取**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sleepinginsummer/agent-database-cli 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-04", "2026-12-21"]
     y-axis "stars" 35 --> 38
     line [37, 36, 37, 37]
 ```
 
-2026-11-21 37 → 2026-12-20 37（+0）
+2026-11-22 37 → 2026-12-21 37（+0）
 
 
 ---

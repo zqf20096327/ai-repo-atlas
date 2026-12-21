@@ -1,6 +1,6 @@
 # bestspear/Zero
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
 
 **面向终端用户的桌面自主 AI Agent 工作区，长上下文持久运行**
 
@@ -40,6 +40,18 @@
 
 > L5: **An Autonomous Desktop AI Agent Workspace**
 > L15: **Zero** is a calm, production-grade desktop AI Agent workspace built with Electron, React, and TypeScript. Designe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bestspear/Zero 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

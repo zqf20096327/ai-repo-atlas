@@ -1,6 +1,6 @@
 # rsasaki0109/MusubiCAD
 
-⭐ 10 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rsasaki0109/MusubiCAD) · [官网](https://rsasaki0109.github.io/MusubiCAD/) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rsasaki0109/MusubiCAD) · [官网](https://rsasaki0109.github.io/MusubiCAD/) · 个人维护
 
 **面向编码 agent 的参数化 CAD 插件，变更经 dry-run 验证**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rsasaki0109/MusubiCAD 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-13 10 → 2026-12-20 10（+0）
+2026-12-13 10 → 2026-12-21 10（+0）
 
 
 ---

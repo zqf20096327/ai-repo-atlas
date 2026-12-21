@@ -1,6 +1,6 @@
 # Skull-boy/scyvera
 
-⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Skull-boy/scyvera) · [官网](https://skull-boy.github.io/scyvera/) · 个人维护
 
 **给 AI agent 声明并运行时强制执行行为边界的治理层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Skull-boy/scyvera 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-22 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 25（+0）
 
 
 ---

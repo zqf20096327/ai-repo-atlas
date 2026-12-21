@@ -1,6 +1,6 @@
 # sethyuan/orca-imboss
 
-⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/sethyuan/orca-imboss) · [官网](https://orca-studio.com/imboss/) · 个人维护 · 中文 README
 
 **聊天窗口里用 AI 员工组建一人公司的桌面应用**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，用户与一个充当幕僚长的 AI Assistant 对话，
 ```mermaid
 xychart-beta
     title "sethyuan/orca-imboss 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-19", "2026-12-21"]
     y-axis "stars" 23 --> 28
     line [24, 25, 27, 27]
 ```
 
-2026-11-21 24 → 2026-12-20 27（+3）
+2026-11-22 24 → 2026-12-21 27（+3）
 
 
 ---

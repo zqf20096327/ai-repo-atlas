@@ -1,6 +1,6 @@
 # zellux/curioflow-web
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zellux/curioflow-web) · [官网](https://curioflow.net) · 个人维护
 
 **自托管阅读库：RSS/简报/网页/PDF/播客聚合与 AI 摘要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zellux/curioflow-web 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-10", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-06", "2026-12-10", "2026-12-12", "2026-12-21"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-06 10 → 2026-12-20 12（+2）
+2026-12-06 10 → 2026-12-21 12（+2）
 
 
 ---

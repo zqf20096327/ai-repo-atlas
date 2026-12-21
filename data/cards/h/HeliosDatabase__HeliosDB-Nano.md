@@ -1,6 +1,6 @@
 # HeliosDatabase/HeliosDB-Nano
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/HeliosDatabase/HeliosDB-Nano) · [官网](https://www.heliosdb.com) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/HeliosDatabase/HeliosDB-Nano) · [官网](https://www.heliosdb.com) · 组织维护
 
 **Rust 单二进制数据库：兼容 PG/MySQL，含向量、BM25、分支与 MCP**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HeliosDatabase/HeliosDB-Nano 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-17 13 → 2026-12-20 13（+0）
+2026-12-17 13 → 2026-12-21 13（+0）
 
 
 ---

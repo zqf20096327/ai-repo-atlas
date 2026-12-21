@@ -1,6 +1,6 @@
 # SudoDevStudio/dittoly
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/SudoDevStudio/dittoly) · [官网](https://sudodevstudio.github.io/dittoly/) · 组织维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SudoDevStudio/dittoly) · [官网](https://sudodevstudio.github.io/dittoly/) · 组织维护
 
 **自托管工作流编排：AI 起草流程，人工审批后以个人权限运行**
 
@@ -45,12 +45,12 @@ Dittoly 是自托管的多应用流程编排平台：Super-Modules 连接应用�
 ```mermaid
 xychart-beta
     title "SudoDevStudio/dittoly 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-20 4（+0）
+2026-12-14 4 → 2026-12-21 4（+0）
 
 
 ---

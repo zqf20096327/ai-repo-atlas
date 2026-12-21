@@ -1,6 +1,6 @@
 # rabeloivan/claudenette
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rabeloivan/claudenette) · 个人维护
 
 **42 学校 Piscine 与 Common Core 项目 42 个作业的本地测试器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rabeloivan/claudenette 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18"]
-    y-axis "stars" 6 --> 10
-    line [7, 8, 9, 9]
+    x-axis ["2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 6 --> 11
+    line [7, 8, 9, 10]
 ```
 
-2026-12-05 7 → 2026-12-18 9（+2）
+2026-12-05 7 → 2026-12-21 10（+3）
 
 
 ---

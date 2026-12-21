@@ -1,6 +1,6 @@
 # Azure/azure-dev
 
-⭐ 577 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Azure/azure-dev) · [官网](https://aka.ms/azd) · 组织维护
+⭐ 577 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Azure/azure-dev) · [官网](https://aka.ms/azd) · 组织维护
 
 **面向开发者的 Azure 应用构建部署运维 CLI**
 
@@ -44,13 +44,13 @@ Azure Developer CLI（azd）是面向开发者的命令行工具，用于构建�
 
 ```mermaid
 xychart-beta
-    title "Azure/azure-dev 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-20"]
+    title "Azure/azure-dev 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-21"]
     y-axis "stars" 572 --> 578
-    line [574, 573, 574, 575, 576, 577]
+    line [574, 573, 574, 575, 576, 577, 577]
 ```
 
-2026-11-21 574 → 2026-12-20 577（+3）
+2026-11-22 574 → 2026-12-21 577（+3）
 
 
 ---

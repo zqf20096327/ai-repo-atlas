@@ -1,6 +1,6 @@
 # juehackr/comfyui_fk_server
 
-⭐ 598 · Python · 推送 2026-11-25 · [GitHub](https://github.com/juehackr/comfyui_fk_server) · 个人维护 · 中文 README
+⭐ 599 · Python · 推送 2026-11-25 · [GitHub](https://github.com/juehackr/comfyui_fk_server) · 个人维护 · 中文 README
 
 **ComfyUI 多功能聚合插件：中文翻译、提示词润色与编辑器节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "juehackr/comfyui_fk_server 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 593 --> 599
-    line [594, 595, 596, 597, 598, 598]
+    title "juehackr/comfyui_fk_server 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 594 --> 600
+    line [595, 596, 597, 598, 599]
 ```
 
-2026-11-21 594 → 2026-12-20 598（+4）
+2026-11-22 595 → 2026-12-21 599（+4）
 
 
 ---

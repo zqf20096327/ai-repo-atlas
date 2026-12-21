@@ -1,6 +1,6 @@
 # Coff0xc/coffee-skill
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Coff0xc/coffee-skill) · 个人维护
 
 **为 Codex/AgentSkills 助手提供可安装的技能工作流包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Coff0xc/coffee-skill 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-21"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-21 17 → 2026-12-20 20（+3）
+2026-11-22 17 → 2026-12-21 20（+3）
 
 
 ---

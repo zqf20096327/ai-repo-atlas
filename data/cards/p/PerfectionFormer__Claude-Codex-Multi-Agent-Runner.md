@@ -1,6 +1,6 @@
 # PerfectionFormer/Claude-Codex-Multi-Agent-Runner
 
-⭐ 99 · 推送 2026-12-18 · [GitHub](https://github.com/PerfectionFormer/Claude-Codex-Multi-Agent-Runner) · 个人维护
+⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/PerfectionFormer/Claude-Codex-Multi-Agent-Runner) · 个人维护
 
 **并行运行多个 AI 编码 agent 的桌面启动器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerfectionFormer/Claude-Codex-Multi-Agent-Runner 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "PerfectionFormer/Claude-Codex-Multi-Agent-Runner 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 95 --> 100
-    line [96, 98, 99]
+    line [96, 98, 99, 98]
 ```
 
-2026-12-18 96 → 2026-12-20 99（+3）
+2026-12-18 96 → 2026-12-21 98（+2）
 
 
 ---

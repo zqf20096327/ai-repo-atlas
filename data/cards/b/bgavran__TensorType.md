@@ -1,6 +1,6 @@
 # bgavran/TensorType
 
-⭐ 54 · Idris · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/bgavran/TensorType) · [官网](https://tensortype.org) · 个人维护
+⭐ 55 · Idris · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/bgavran/TensorType) · [官网](https://tensortype.org) · 个人维护
 
 **为结构化类型安全 AI 提供张量基础设施的 Idris 2 深度学习框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bgavran/TensorType 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54]
+    title "bgavran/TensorType 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 53, 54, 55]
 ```
 
-2026-12-06 51 → 2026-12-20 54（+3）
+2026-12-06 51 → 2026-12-21 55（+4）
 
 
 ---

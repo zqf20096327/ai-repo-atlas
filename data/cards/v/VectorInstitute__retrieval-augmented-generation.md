@@ -45,12 +45,12 @@ Vector Institute RAG Bootcamp（2024.11–2025.01）的参考实现合集，以 
 ```mermaid
 xychart-beta
     title "VectorInstitute/retrieval-augmented-generation 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-21 38 → 2026-12-20 39（+1）
+2026-11-22 38 → 2026-12-21 39（+1）
 
 
 ---

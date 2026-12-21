@@ -1,6 +1,6 @@
 # julianmb/halofpx
 
-⭐ 99 · Python · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/julianmb/halofpx) · [官网](https://huggingface.co/julianmb/Qwen-3.8-27B-ROCmFP4-FAST-GGUF) · 个人维护
+⭐ 98 · Python · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/julianmb/halofpx) · [官网](https://huggingface.co/julianmb/Qwen-3.8-27B-ROCmFP4-FAST-GGUF) · 个人维护
 
 **面向 AMD Strix Halo/Radeon GPU 的本地模型服务器与模型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "julianmb/halofpx 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-21"]
     y-axis "stars" 95 --> 100
-    line [96, 97, 98, 99, 99]
+    line [96, 97, 98, 99, 98]
 ```
 
-2026-11-21 96 → 2026-12-20 99（+3）
+2026-11-22 96 → 2026-12-21 98（+2）
 
 
 ---

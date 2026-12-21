@@ -1,6 +1,6 @@
 # ratava/wesdev-pp-software-skills
 
-⭐ 17 · HTML · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · 个人维护
+⭐ 19 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
 
 **面向 agent 的 VideoExpress 多镜头 AI 视频脚本策划技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratava/wesdev-pp-software-skills 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "ratava/wesdev-pp-software-skills 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 19]
 ```
 
-2026-12-19 16 → 2026-12-20 17（+1）
+2026-12-19 16 → 2026-12-21 19（+3）
 
 
 ---

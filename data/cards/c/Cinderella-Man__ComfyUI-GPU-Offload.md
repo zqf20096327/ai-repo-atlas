@@ -1,6 +1,6 @@
 # Cinderella-Man/ComfyUI-GPU-Offload
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Cinderella-Man/ComfyUI-GPU-Offload) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cinderella-Man/ComfyUI-GPU-Offload) · 个人维护
 
 **ComfyUI 多卡显存卸载插件：把装不下的权重放到第二张卡**
 
@@ -41,6 +41,18 @@ ComfyUI 的自定义节点包：当模型超出主卡显存且系统 RAM 不足�
 > L4: reads that part from the disk again at every step. This package keeps it in another card's memory instead, **an AMD
 > L17: - **Who it is for:** ComfyUI on Linux, models that do not fit your card, not enough RAM to hold the rest, and a sec
 > L148: - **Two or more NVIDIA cards: partly.** ComfyUI-MultiGPU's DisTorch2 keeps part of a model on a second NVIDIA card
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cinderella-Man/ComfyUI-GPU-Offload 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
 
 
 ---

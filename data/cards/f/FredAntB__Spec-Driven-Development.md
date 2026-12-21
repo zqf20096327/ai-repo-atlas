@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FredAntB/Spec-Driven-Development 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    title "FredAntB/Spec-Driven-Development 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 159 --> 162
-    line [160, 161, 160]
+    line [160, 161, 160, 160]
 ```
 
-2026-11-21 160 → 2026-12-20 160（+0）
+2026-11-22 160 → 2026-12-21 160（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rudra-saxena2020/llm-gateway
 
-⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/rudra-saxena2020/llm-gateway) · 个人维护
+⭐ 12 · 推送 2026-12-16 · [GitHub](https://github.com/rudra-saxena2020/llm-gateway) · 个人维护
 
 **托管托管无审查消融模型，提供 OpenAI 兼容 API**
 
@@ -45,12 +45,12 @@ Abitmodels 通过托管的 OpenAI 兼容 chat completions 端点提供消融（a
 ```mermaid
 xychart-beta
     title "rudra-saxena2020/llm-gateway 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 6 --> 14
-    line [7, 13, 13]
+    line [7, 13, 12]
 ```
 
-2026-12-18 7 → 2026-12-20 13（+6）
+2026-12-18 7 → 2026-12-21 12（+5）
 
 
 ---

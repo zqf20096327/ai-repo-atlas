@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dougeeai/llama-cpp-python-wheels 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-20"]
+    title "dougeeai/llama-cpp-python-wheels 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 87 --> 90
-    line [88, 89, 88, 88]
+    line [89, 88, 88]
 ```
 
-2026-11-21 88 → 2026-12-20 88（+0）
+2026-11-22 89 → 2026-12-21 88（-1）
 
 
 ---

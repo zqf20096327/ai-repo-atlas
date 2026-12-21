@@ -1,6 +1,6 @@
 # alvasafin-art/ComfyUI-AVS-Pixel-Perfect
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
 
 **ComfyUI 节点：AI 局部编辑时保留原图像素，免画遮罩**
 
@@ -40,6 +40,18 @@
 > L13: 1. Add **AVS Pixel Perfect Prepare** from **AVS → Pixel Perfect**. Connect your source image to it and send its `im
 > L24: **Restore** removes the added border and checks for small shifts between the source and the generated image. It com
 > L26: The pack is model-agnostic. It works with image-editing models that accept an image and return a decoded RGB image 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alvasafin-art/ComfyUI-AVS-Pixel-Perfect 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 11
+    line [3, 10]
+```
+
+2026-12-20 3 → 2026-12-21 10（+7）
 
 
 ---

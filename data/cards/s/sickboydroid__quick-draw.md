@@ -1,6 +1,6 @@
 # sickboydroid/quick-draw
 
-⭐ 4 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/sickboydroid/quick-draw) · [官网](https://sickboydroid.github.io/quick-draw/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-20 · [GitHub](https://github.com/sickboydroid/quick-draw) · [官网](https://sickboydroid.github.io/quick-draw/) · 个人维护
 
 **浏览器实时涂鸦识别演示：手绘草图在线分类**
 
@@ -39,6 +39,18 @@
 
 > L9: I built this while learning neural networks with TensorFlow. The idea was to take a simple dense classifier beyond a
 > L17: - The browser demo uses the same trained weights, exported as a small binary file. Matrix multiplication, ReLU and 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sickboydroid/quick-draw 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 14
+    line [4, 13]
+```
+
+2026-12-20 4 → 2026-12-21 13（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # YGao2005/scholar-feed-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/YGao2005/scholar-feed-mcp) · [官网](https://www.scholarfeed.org) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/YGao2005/scholar-feed-mcp) · [官网](https://www.scholarfeed.org) · 个人维护
 
 **MCP 论文检索服务器：60万+ CS/AI 论文搜索与引文图谱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "YGao2005/scholar-feed-mcp 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

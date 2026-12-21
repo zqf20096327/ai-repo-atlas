@@ -1,6 +1,6 @@
 # Xmax-AI/FaceNow
 
-⭐ 22 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护
+⭐ 22 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护
 
 **把 Xmax AI 虚拟形象实时推流到视频会议与直播的桌面虚拟摄像头**
 
@@ -46,12 +46,12 @@ FaceNow 是一款桌面应用：通过 XmaxSDK 从摄像头画面实时生成 AI
 ```mermaid
 xychart-beta
     title "Xmax-AI/FaceNow 星数(近 7 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 1 --> 26
     line [3, 9, 19, 23, 24, 22, 22]
 ```
 
-2026-12-02 3 → 2026-12-20 22（+19）
+2026-12-02 3 → 2026-12-21 22（+19）
 
 
 ---

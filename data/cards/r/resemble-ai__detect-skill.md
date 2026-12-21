@@ -1,6 +1,6 @@
 # resemble-ai/detect-skill
 
-⭐ 109 · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/resemble-ai/detect-skill) · [官网](https://resemble.ai) · 组织维护
+⭐ 110 · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/resemble-ai/detect-skill) · [官网](https://resemble.ai) · 组织维护
 
 **教 AI agent 调用 Resemble API 做 deepfake 检测的技能文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "resemble-ai/detect-skill 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 104 --> 110
-    line [105, 106, 107, 108, 109, 109]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 104 --> 111
+    line [105, 106, 107, 108, 109, 110]
 ```
 
-2026-11-21 105 → 2026-12-20 109（+4）
+2026-11-22 105 → 2026-12-21 110（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L11: * **Dynamic workflow picker**: a GTK workflow dialog discovers API-format workflows at runtime and builds its contr
 > L22: * ComfyUI API accessible at the configured URL (default: `http://127.0.0.1:8188/`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "a-nom-ali/inkscape-comfyui-extension 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 37 --> 39
+    line [38, 38]
+```
+
+2026-12-20 38 → 2026-12-21 38（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `68226fb0b1cc` · [字段定义](../../DATASET.md)*

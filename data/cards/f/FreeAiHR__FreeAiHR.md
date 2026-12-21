@@ -1,6 +1,6 @@
 # FreeAiHR/FreeAiHR
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/FreeAiHR/FreeAiHR) · [官网](https://www.freeaihr.com) · 组织维护 · 中文 README
+⭐ 74 · Python · AGPL-3.0 · 推送 2026-09-24 · [GitHub](https://github.com/FreeAiHR/FreeAiHR) · [官网](https://www.freeaihr.com) · 组织维护 · 中文 README
 
 **企业级 AI 招聘管理系统：简历解析、AI 面试、考评与培训全流程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "FreeAiHR/FreeAiHR 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-20"]
-    y-axis "stars" 69 --> 74
-    line [70, 71, 72, 73]
+    title "FreeAiHR/FreeAiHR 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 69 --> 75
+    line [70, 71, 72, 73, 74]
 ```
 
-2026-11-21 70 → 2026-12-20 73（+3）
+2026-11-22 70 → 2026-12-21 74（+4）
 
 
 ---

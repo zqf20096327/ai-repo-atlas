@@ -1,6 +1,6 @@
 # ThinkFlowLab/belle
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ThinkFlowLab/belle) · [官网](https://thinkflowlab.ai/belle/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **团队聊天中的 AI 同事：回答团队知识、欢迎新人、按需发言**
 
@@ -11,7 +11,7 @@ Belle 部署在团队聊天平台（Slack、Discord、Mattermost、Matrix）与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

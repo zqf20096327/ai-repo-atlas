@@ -1,6 +1,6 @@
 # aartiq/servicenow-mcp
 
-⭐ 347 · TypeScript · NOASSERTION · 推送 2026-11-21 · [GitHub](https://github.com/aartiq/servicenow-mcp) · [官网](https://nowaikit.com) · 组织维护
+⭐ 348 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aartiq/servicenow-mcp) · [官网](https://nowaikit.com) · 组织维护
 
 **把 Claude/ChatGPT 等 AI 接入 ServiceNow 实例的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aartiq/servicenow-mcp 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 218 --> 358
-    line [229, 230, 231, 232, 233, 234, 329, 343, 344, 347]
+    title "aartiq/servicenow-mcp 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 218 --> 359
+    line [229, 230, 231, 232, 233, 234, 329, 343, 344, 347, 348]
 ```
 
-2026-11-21 229 → 2026-12-20 347（+118）
+2026-11-22 229 → 2026-12-21 348（+119）
 
 
 ---

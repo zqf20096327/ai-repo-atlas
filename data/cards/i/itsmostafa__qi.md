@@ -1,6 +1,6 @@
 # itsmostafa/qi
 
-⭐ 43 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/itsmostafa/qi) · 个人维护
+⭐ 44 · Go · MIT · 推送 2026-10-26 · [GitHub](https://github.com/itsmostafa/qi) · 个人维护
 
 **本地搜索 CLI：把笔记/文档索引成可引用检索结果供人与 AI agent 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itsmostafa/qi 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-21 43 → 2026-12-20 43（+0）
+2026-11-22 43 → 2026-12-21 44（+1）
 
 
 ---

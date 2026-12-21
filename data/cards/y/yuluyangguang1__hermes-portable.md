@@ -1,6 +1,6 @@
 # yuluyangguang1/hermes-portable
 
-⭐ 63 · HTML · MIT · 推送 2026-09-16 · [GitHub](https://github.com/yuluyangguang1/hermes-portable) · 个人维护 · 中文 README
+⭐ 63 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yuluyangguang1/hermes-portable) · 个人维护 · 中文 README
 
 **Hermes Agent 便携打包：解压到 U 盘即用的零安装运行环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuluyangguang1/hermes-portable 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-21 63 → 2026-12-20 63（+0）
+2026-11-22 63 → 2026-12-21 63（+0）
 
 
 ---

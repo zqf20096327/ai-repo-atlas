@@ -1,6 +1,6 @@
 # OndagoAI/agent-session-interchange-format
 
-⭐ 34 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OndagoAI/agent-session-interchange-format) · [官网](https://ondagoai.github.io/agent-session-interchange-format/) · 组织维护
+⭐ 35 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OndagoAI/agent-session-interchange-format) · [官网](https://ondagoai.github.io/agent-session-interchange-format/) · 组织维护
 
 **开放、厂商中立的 AI agent 会话交换格式规范**
 
@@ -46,13 +46,13 @@ ASIF 定义用于跨工具/云/机器迁移 agent 会话的数据模型，覆盖
 
 ```mermaid
 xychart-beta
-    title "OndagoAI/agent-session-interchange-format 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 32 --> 35
-    line [33, 34]
+    title "OndagoAI/agent-session-interchange-format 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-12-18 33 → 2026-12-20 34（+1）
+2026-12-18 33 → 2026-12-21 35（+2）
 
 
 ---

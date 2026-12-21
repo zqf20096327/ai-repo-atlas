@@ -1,6 +1,6 @@
 # stefanoviana/deepalpha
 
-⭐ 60 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/stefanoviana/deepalpha) · [官网](https://deepalphabot.com) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-05-12 · [GitHub](https://github.com/stefanoviana/deepalpha) · [官网](https://deepalphabot.com) · 个人维护
 
 **开源 ML 加密货币交易机器人：预测价格方向并自动交易**
 
@@ -46,12 +46,12 @@ Python 编写的加密货币量化交易系统，通过 ccxt 接入 Bybit、Bina
 ```mermaid
 xychart-beta
     title "stefanoviana/deepalpha 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 56 --> 61
-    line [57, 58, 59, 58, 59, 60, 60]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 56 --> 62
+    line [57, 58, 59, 58, 59, 60, 61]
 ```
 
-2026-11-21 57 → 2026-12-20 60（+3）
+2026-11-22 57 → 2026-12-21 61（+4）
 
 
 ---

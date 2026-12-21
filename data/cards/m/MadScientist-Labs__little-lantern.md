@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MadScientist-Labs/little-lantern 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    title "MadScientist-Labs/little-lantern 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12]
+    line [12, 13, 12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

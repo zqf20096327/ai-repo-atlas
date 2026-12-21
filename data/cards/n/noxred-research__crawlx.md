@@ -1,6 +1,6 @@
 # noxred-research/crawlx
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/noxred-research/crawlx) · 组织维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/noxred-research/crawlx) · 组织维护
 
 **为授权安全测试映射动态 Web 应用攻击面的 AI 爬虫**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noxred-research/crawlx 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    title "noxred-research/crawlx 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11, 11]
 ```
 
-2026-11-21 8 → 2026-12-20 11（+3）
+2026-11-22 9 → 2026-12-21 11（+2）
 
 
 ---

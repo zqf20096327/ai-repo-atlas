@@ -1,6 +1,6 @@
 # pscly/dsh-api
 
-⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://www.npmjs.com/package/dsh-apis) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/pscly/dsh-api) · [官网](https://www.npmjs.com/package/dsh-apis) · 个人维护 · 中文 README
 
 **DSH 插件：一次登录把 New API 中转站接入为本地模型入口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pscly/dsh-api 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 5 --> 18
-    line [6, 11, 12, 13, 16, 17, 17]
+    line [6, 11, 12, 13, 16, 17, 15]
 ```
 
-2026-12-13 6 → 2026-12-20 17（+11）
+2026-12-13 6 → 2026-12-21 15（+9）
 
 
 ---

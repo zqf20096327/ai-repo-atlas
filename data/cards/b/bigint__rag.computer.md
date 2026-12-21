@@ -1,6 +1,6 @@
 # bigint/rag.computer
 
-⭐ 101 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/bigint/rag.computer) · [官网](https://rag.computer) · 个人维护
+⭐ 101 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bigint/rag.computer) · [官网](https://rag.computer) · 个人维护
 
 **可自托管的 RAG 平台：文档摄取、嵌入与向量检索封装为 REST API**
 
@@ -46,12 +46,12 @@ bigRAG 是基于 Turbopuffer 的开源自托管 RAG 平台，通过统一 REST A
 ```mermaid
 xychart-beta
     title "bigint/rag.computer 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-11-21 100 → 2026-12-20 101（+1）
+2026-11-22 100 → 2026-12-21 101（+1）
 
 
 ---

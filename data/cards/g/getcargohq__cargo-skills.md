@@ -1,6 +1,6 @@
 # getcargohq/cargo-skills
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/getcargohq/cargo-skills) · [官网](https://getcargo.ai) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/getcargohq/cargo-skills) · [官网](https://getcargo.ai) · 组织维护
 
 **给 AI 编码 agent 提供 GTM 工程技能：找线索、验证邮箱、CRM 同步**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "getcargohq/cargo-skills 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 23 --> 28
-    line [24, 26, 27, 27]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 23 --> 30
+    line [24, 26, 27, 29]
 ```
 
-2026-11-21 24 → 2026-12-20 27（+3）
+2026-11-22 24 → 2026-12-21 29（+5）
 
 
 ---

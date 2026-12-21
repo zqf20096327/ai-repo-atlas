@@ -1,6 +1,6 @@
 # yzsind/wodenbase
 
-⭐ 495 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
+⭐ 497 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
 **面向 HTAP 与 AI agent 的 MySQL 兼容数据库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yzsind/wodenbase 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 250 --> 517
-    line [272, 274, 276, 405, 421, 461, 494, 495]
+    title "yzsind/wodenbase 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 250 --> 519
+    line [272, 274, 276, 405, 421, 461, 494, 495, 497]
 ```
 
-2026-12-10 272 → 2026-12-20 495（+223）
+2026-12-10 272 → 2026-12-21 497（+225）
 
 
 ---

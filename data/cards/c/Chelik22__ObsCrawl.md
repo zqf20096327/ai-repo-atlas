@@ -1,6 +1,6 @@
 # Chelik22/ObsCrawl
 
-⭐ 11 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Chelik22/ObsCrawl) · [官网](https://crates.io/crates/obscrawl) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Chelik22/ObsCrawl) · [官网](https://crates.io/crates/obscrawl) · 个人维护
 
 **无 Chromium 的本地爬虫：把网站转为干净的 Markdown 供 LLM 使用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Chelik22/ObsCrawl 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 9, 11]
+    title "Chelik22/ObsCrawl 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 9, 11, 12]
 ```
 
-2026-12-16 7 → 2026-12-20 11（+4）
+2026-12-16 7 → 2026-12-21 12（+5）
 
 
 ---

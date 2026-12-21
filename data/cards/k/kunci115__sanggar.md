@@ -1,6 +1,6 @@
 # kunci115/sanggar
 
-⭐ 25 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
 
 **本地一句话生成竖屏旁白短片的 Rust 工作室**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kunci115/sanggar 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    title "kunci115/sanggar 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 24 --> 34
-    line [33, 25]
+    line [33, 25, 25]
 ```
 
-2026-12-16 33 → 2026-12-20 25（-8）
+2026-12-16 33 → 2026-12-21 25（-8）
 
 
 ---

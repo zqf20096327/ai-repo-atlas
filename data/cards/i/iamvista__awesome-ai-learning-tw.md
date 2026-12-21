@@ -1,6 +1,6 @@
 # iamvista/awesome-ai-learning-tw
 
-⭐ 9 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/iamvista/awesome-ai-learning-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/iamvista/awesome-ai-learning-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
 
 **台湾 AI 学习资源清单：十站路线学 AI，面向大众**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iamvista/awesome-ai-learning-tw 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 4 --> 10
-    line [5, 8, 9, 9]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 4 --> 11
+    line [5, 8, 9, 10]
 ```
 
-2026-12-07 5 → 2026-12-20 9（+4）
+2026-12-07 5 → 2026-12-21 10（+5）
 
 
 ---

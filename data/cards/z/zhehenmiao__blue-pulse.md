@@ -1,6 +1,6 @@
 # zhehenmiao/blue-pulse
 
-⭐ 5 · Dart · 推送 2026-12-10 · [GitHub](https://github.com/zhehenmiao/blue-pulse) · 个人维护 · 中文 README
+⭐ 6 · Dart · 推送 2026-12-10 · [GitHub](https://github.com/zhehenmiao/blue-pulse) · 个人维护 · 中文 README
 
 **面向 AI/Agent 求职者的游戏化面试备考移动应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhehenmiao/blue-pulse 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-12 4 → 2026-12-20 5（+1）
+2026-12-12 4 → 2026-12-21 6（+2）
 
 
 ---

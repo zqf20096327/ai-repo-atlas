@@ -1,6 +1,6 @@
 # nutcas3/ai-engine
 
-⭐ 5 · Go · 推送 2026-11-10 · [GitHub](https://github.com/nutcas3/ai-engine) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GPU 集群控制平面：单一 Go 二进制提供遥测与节点运维仪表盘**
 

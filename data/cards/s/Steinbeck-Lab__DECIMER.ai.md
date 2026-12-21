@@ -46,12 +46,12 @@ DECIMER（Deep lEarning for Chemical IMagE Recognition）从科学文献与图�
 ```mermaid
 xychart-beta
     title "Steinbeck-Lab/DECIMER.ai 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-11-28", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-17", "2026-11-28", "2026-12-14", "2026-12-21"]
     y-axis "stars" 5 --> 11
     line [6, 7, 10, 10]
 ```
 
-2026-11-16 6 → 2026-12-20 10（+4）
+2026-11-17 6 → 2026-12-21 10（+4）
 
 
 ---

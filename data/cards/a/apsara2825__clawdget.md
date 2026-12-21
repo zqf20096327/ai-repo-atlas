@@ -1,6 +1,6 @@
 # apsara2825/clawdget
 
-⭐ 15 · C · MIT · 推送 2026-09-23 · [GitHub](https://github.com/apsara2825/clawdget) · 个人维护 · 中文 README
+⭐ 14 · C · MIT · 推送 2026-09-23 · [GitHub](https://github.com/apsara2825/clawdget) · 个人维护 · 中文 README
 
 **纯 C 编写的嵌入式 Linux 端 AI agent，550KB 二进制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apsara2825/clawdget 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-21"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16, 15, 15]
+    line [14, 15, 16, 15, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

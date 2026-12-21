@@ -1,6 +1,6 @@
 # NavyAccountant/AI-SDK-TypeScript-Toolkit
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 140 · 推送 2026-12-09 · [GitHub](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit) · 组织维护
 
 **面向开发者的 TypeScript AI 应用与 Agent 构建工具包**
 
@@ -46,12 +46,12 @@ Vercel 维护的 provider-agnostic TypeScript 工具包，提供统一 API 生�
 ```mermaid
 xychart-beta
     title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 115 --> 117
-    line [116, 116]
+    x-axis ["2026-12-10", "2026-12-21"]
+    y-axis "stars" 114 --> 142
+    line [116, 140]
 ```
 
-2026-12-10 116 → 2026-12-15 116（+0）
+2026-12-10 116 → 2026-12-21 140（+24）
 
 
 ---

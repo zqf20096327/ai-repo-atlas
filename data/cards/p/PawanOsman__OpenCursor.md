@@ -1,6 +1,6 @@
 # PawanOsman/OpenCursor
 
-⭐ 6,053 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/PawanOsman/OpenCursor) · [官网](https://marketplace.visualstudio.com/items?itemName=pkrd.ocursor) · 个人维护
+⭐ 6,052 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/PawanOsman/OpenCursor) · [官网](https://marketplace.visualstudio.com/items?itemName=pkrd.ocursor) · 个人维护
 
 **开源 AI 编程 agent：VS Code 扩展与桌面应用，接多模型**
 
@@ -45,13 +45,13 @@ OpenCursor 是开源 AI 编程 agent，以 VS Code 扩展与独立 Electron 桌�
 
 ```mermaid
 xychart-beta
-    title "PawanOsman/OpenCursor 星数(近 14 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-20"]
+    title "PawanOsman/OpenCursor 星数(近 15 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 6046 --> 6055
-    line [6047, 6048, 6050, 6051, 6049, 6050, 6051, 6050, 6048, 6049, 6051, 6053, 6054, 6053]
+    line [6047, 6048, 6050, 6051, 6049, 6050, 6051, 6050, 6048, 6049, 6051, 6053, 6054, 6053, 6052]
 ```
 
-2026-11-21 6,047 → 2026-12-20 6,053（+6）
+2026-11-22 6,047 → 2026-12-21 6,052（+5）
 
 
 ---

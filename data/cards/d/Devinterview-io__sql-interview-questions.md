@@ -1,6 +1,6 @@
 # Devinterview-io/sql-interview-questions
 
-⭐ 440 · 推送 2026-03-13 · [GitHub](https://github.com/Devinterview-io/sql-interview-questions) · 组织维护
+⭐ 441 · 推送 2026-03-13 · [GitHub](https://github.com/Devinterview-io/sql-interview-questions) · 组织维护
 
 **面向数据科学与机器学习面试的 SQL 面试题答案知识库**
 
@@ -43,13 +43,13 @@ Devinterview.io 维护的 SQL 面试问答仓库，收录 100 道 2026 年口径
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/sql-interview-questions 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 435 --> 441
-    line [437, 436, 437, 438, 440, 440]
+    title "Devinterview-io/sql-interview-questions 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 435 --> 442
+    line [436, 437, 438, 440, 441]
 ```
 
-2026-11-21 437 → 2026-12-20 440（+3）
+2026-11-22 436 → 2026-12-21 441（+5）
 
 
 ---

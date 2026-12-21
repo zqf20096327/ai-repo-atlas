@@ -1,6 +1,6 @@
 # fafa-ai-data-lab/ai-data-analyst-agent
 
-⭐ 46 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/fafa-ai-data-lab/ai-data-analyst-agent) · 组织维护 · 中文 README
+⭐ 47 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/fafa-ai-data-lab/ai-data-analyst-agent) · 组织维护 · 中文 README
 
 **可信数据分析 AI agent 的方法论与可复用模板集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fafa-ai-data-lab/ai-data-analyst-agent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-21 46 → 2026-12-20 46（+0）
+2026-11-22 46 → 2026-12-21 47（+1）
 
 
 ---

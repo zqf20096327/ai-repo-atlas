@@ -1,6 +1,6 @@
 # alebgl77/claude-inc
 
-⭐ 23 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alebgl77/claude-inc) · [官网](https://alebgl77.github.io/claude-inc/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alebgl77/claude-inc) · [官网](https://alebgl77.github.io/claude-inc/) · 个人维护
 
 **为 Claude Code 等 agent 提供 64 份部门技能手册与跨团队任务协调**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alebgl77/claude-inc 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-11-21 24 → 2026-12-20 23（-1）
+2026-11-22 24 → 2026-12-21 23（-1）
 
 
 ---

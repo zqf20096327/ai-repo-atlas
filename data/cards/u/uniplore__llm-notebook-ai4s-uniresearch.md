@@ -46,13 +46,13 @@ UniResearch 是一个面向研究者与研究生团队的学术科研平台，�
 
 ```mermaid
 xychart-beta
-    title "uniplore/llm-notebook-ai4s-uniresearch 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
+    title "uniplore/llm-notebook-ai4s-uniresearch 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 12 --> 16
-    line [13, 14, 15]
+    line [13, 14, 15, 15]
 ```
 
-2026-12-16 13 → 2026-12-20 15（+2）
+2026-12-16 13 → 2026-12-21 15（+2）
 
 
 ---

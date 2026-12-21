@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiongo/mini-coding-agent-eino 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "aiongo/mini-coding-agent-eino 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 39 --> 46
-    line [45, 43, 40]
+    line [45, 43, 40, 40]
 ```
 
-2026-11-21 45 → 2026-12-20 40（-5）
+2026-11-22 45 → 2026-12-21 40（-5）
 
 
 ---

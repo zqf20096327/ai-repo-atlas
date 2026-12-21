@@ -45,13 +45,13 @@ Mini-Kode 是一个教育性质的项目，以约 1.4 万行 TypeScript 代码�
 
 ```mermaid
 xychart-beta
-    title "minmaxflow/mini-kode 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "minmaxflow/mini-kode 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 303 --> 306
-    line [305, 304]
+    line [305, 304, 304]
 ```
 
-2026-11-21 305 → 2026-12-20 304（-1）
+2026-11-22 305 → 2026-12-21 304（-1）
 
 
 ---

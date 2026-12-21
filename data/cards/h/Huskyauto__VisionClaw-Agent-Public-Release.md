@@ -1,6 +1,6 @@
 # Huskyauto/VisionClaw-Agent-Public-Release
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Huskyauto/VisionClaw-Agent-Public-Release) · [官网](https://agenticcorporation.net) · 个人维护
 
 **自托管多租户 AI agent 工作台，自带角色、工具与技能清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Huskyauto/VisionClaw-Agent-Public-Release 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 26（+0）
 
 
 ---

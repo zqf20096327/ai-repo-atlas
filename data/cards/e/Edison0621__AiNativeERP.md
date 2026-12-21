@@ -1,6 +1,6 @@
 # Edison0621/AiNativeERP
 
-⭐ 11 · C# · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Edison0621/AiNativeERP) · 个人维护 · 中文 README
+⭐ 12 · C# · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Edison0621/AiNativeERP) · 个人维护 · 中文 README
 
 **自然语言驱动企业运营的开源 AI-Native ERP 参考实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Edison0621/AiNativeERP 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-12", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-12 10 → 2026-12-20 11（+1）
+2026-12-12 10 → 2026-12-21 12（+2）
 
 
 ---

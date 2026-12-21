@@ -1,6 +1,6 @@
 # pb33f/printing-press
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/pb33f/printing-press) · [官网](https://pb33f.io/printing-press/) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/pb33f/printing-press) · [官网](https://pb33f.io/printing-press/) · 组织维护
 
 **将 OpenAPI/AsyncAPI 契约生成离线静态文档与 agent 输出物**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pb33f/printing-press 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

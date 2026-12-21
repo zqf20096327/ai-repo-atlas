@@ -1,6 +1,6 @@
 # pqant/claude-continuity
 
-⭐ 27 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/pqant/claude-continuity) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pqant/claude-continuity) · 个人维护
 
 **为 Claude Code 提供零干预会话轮换与监督的 CLI 工具**
 
@@ -45,12 +45,12 @@ cc-continuity 监控 Claude Code 会话的上下文占比，越过阈值时自�
 ```mermaid
 xychart-beta
     title "pqant/claude-continuity 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-21 27 → 2026-12-20 27（+0）
+2026-11-22 27 → 2026-12-21 27（+0）
 
 
 ---

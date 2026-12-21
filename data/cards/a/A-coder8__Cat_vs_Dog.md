@@ -38,6 +38,18 @@
 > L2: - deep learning model that classifies images of dogs and cats.
 > L6: - TensorFlow / Keras
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "A-coder8/Cat_vs_Dog 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eabeb1c9a0ab` · [字段定义](../../DATASET.md)*

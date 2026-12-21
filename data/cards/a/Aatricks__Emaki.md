@@ -1,6 +1,6 @@
 # Aatricks/Emaki
 
-⭐ 28 · Kotlin · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Aatricks/Emaki) · 个人维护
+⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-11-23 · [GitHub](https://github.com/Aatricks/Emaki) · 个人维护
 
 **Android 多格式阅读器，支持本地 LLM 离线章节摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aatricks/Emaki 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 28, 28]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 26 --> 30
+    line [28, 29, 28, 27]
 ```
 
-2026-11-21 28 → 2026-12-20 28（+0）
+2026-11-22 28 → 2026-12-21 27（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # raphaelstolt/llms-txt-php
 
-⭐ 33 · PHP · MIT · 推送 2026-11-19 · [GitHub](https://github.com/raphaelstolt/llms-txt-php) · 个人维护
+⭐ 34 · PHP · MIT · 推送 2026-11-19 · [GitHub](https://github.com/raphaelstolt/llms-txt-php) · 个人维护
 
 **PHP 开发者读写与校验 llms.txt 文件的库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raphaelstolt/llms-txt-php 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-21 33 → 2026-12-20 33（+0）
+2026-11-22 33 → 2026-12-21 34（+1）
 
 
 ---

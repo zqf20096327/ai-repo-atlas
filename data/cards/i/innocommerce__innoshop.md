@@ -1,6 +1,6 @@
 # innocommerce/innoshop
 
-⭐ 673 · PHP · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/innocommerce/innoshop) · [官网](https://www.innoshop.com) · 组织维护 · 中文 README
+⭐ 673 · PHP · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/innocommerce/innoshop) · [官网](https://www.innoshop.com) · 组织维护 · 中文 README
 
 **基于 Laravel 13 的开源电商系统，集成多 AI 模型与原生 MCP**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "innocommerce/innoshop 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-21"]
     y-axis "stars" 669 --> 675
     line [670, 672, 674, 673, 674, 673, 673]
 ```
 
-2026-11-21 670 → 2026-12-20 673（+3）
+2026-11-22 670 → 2026-12-21 673（+3）
 
 
 ---

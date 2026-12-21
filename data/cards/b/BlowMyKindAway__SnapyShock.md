@@ -1,6 +1,6 @@
 # BlowMyKindAway/SnapyShock
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BlowMyKindAway/SnapyShock) · [官网](https://saux.si) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/BlowMyKindAway/SnapyShock) · [官网](https://saux.si) · 个人维护
 
 **桌面/Web/移动端 AI 编码工作区，托管并调度 agent 工作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BlowMyKindAway/SnapyShock 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-16", "2026-12-21"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-16 4 → 2026-12-20 4（+0）
+2026-12-16 4 → 2026-12-21 5（+1）
 
 
 ---

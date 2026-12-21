@@ -1,6 +1,6 @@
 # alexshtf/torchcurves
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/alexshtf/torchcurves) · [官网](https://torchcurves.readthedocs.io/en/stable/) · 个人维护
 
 **PyTorch 可微参数曲线库：为特征构建可学习曲线层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexshtf/torchcurves 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-21 76 → 2026-12-20 76（+0）
+2026-11-22 76 → 2026-12-21 76（+0）
 
 
 ---

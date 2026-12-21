@@ -1,6 +1,6 @@
 # rodrigogs/whats-reader
 
-⭐ 280 · TypeScript · AGPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/rodrigogs/whats-reader) · [官网](https://rodrigogs.github.io/whats-reader/) · 个人维护 · 中文 README
+⭐ 281 · TypeScript · AGPL-3.0 · 推送 2026-10-14 · [GitHub](https://github.com/rodrigogs/whats-reader) · [官网](https://rodrigogs.github.io/whats-reader/) · 个人维护 · 中文 README
 
 **离线浏览 WhatsApp 聊天导出文件的桌面/网页应用，含本地语音转写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rodrigogs/whats-reader 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 276 --> 281
-    line [277, 278, 279, 278, 279, 280, 280]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 276 --> 282
+    line [277, 278, 279, 278, 279, 280, 281]
 ```
 
-2026-11-21 277 → 2026-12-20 280（+3）
+2026-11-22 277 → 2026-12-21 281（+4）
 
 
 ---

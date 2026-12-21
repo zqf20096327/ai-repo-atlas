@@ -1,6 +1,6 @@
 # basketikun/chatgpt2api
 
-⭐ 7,156 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
+⭐ 7,168 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
 
 **为开发者提供 ChatGPT 官网能力的 OpenAI 兼容 API 代理**
 
@@ -40,6 +40,18 @@
 > L3:  ChatGPT2API 主要是对 ChatGPT 官网相关能力进行逆向整理与封装，提供面向 ChatGPT 图片生成、图片编辑、多图组图编辑场景的 OpenAI 兼容图片 API / 代理，并集成在线画图、号池管理、多种账号导入方
 > L65: - 兼容 `POST /v1/images/generations` 图片生成接口
 > L94: - 支持四种导入方式：本地 CPA JSON 文件导入、远程 CPA 服务器导入、`sub2api` 服务器导入、`access_token` 导入
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "basketikun/chatgpt2api 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 7155 --> 7169
+    line [7156, 7168]
+```
+
+2026-12-20 7,156 → 2026-12-21 7,168（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bytedesk/bytedesk
 
-⭐ 548 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Bytedesk/bytedesk) · [官网](https://www.bytedesk.com/en/) · 组织维护 · 中文 README
+⭐ 550 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Bytedesk/bytedesk) · [官网](https://www.bytedesk.com/en/) · 组织维护 · 中文 README
 
 **面向企业的开源 IM+知识库+客服+AI Agent 平台**
 
@@ -46,13 +46,13 @@ Bytedesk（微语）是一个客服与团队 IM 一体化平台，包含多级�
 
 ```mermaid
 xychart-beta
-    title "Bytedesk/bytedesk 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 538 --> 550
-    line [539, 540, 541, 542, 543, 545, 548, 549, 548]
+    title "Bytedesk/bytedesk 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 538 --> 551
+    line [539, 540, 541, 542, 543, 545, 548, 549, 548, 550]
 ```
 
-2026-11-21 539 → 2026-12-20 548（+9）
+2026-11-22 539 → 2026-12-21 550（+11）
 
 
 ---

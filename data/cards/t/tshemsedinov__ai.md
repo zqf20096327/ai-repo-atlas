@@ -1,6 +1,6 @@
 # tshemsedinov/ai
 
-⭐ 32 · 推送 2026-03-22 · [GitHub](https://github.com/tshemsedinov/ai) · 个人维护
+⭐ 33 · 推送 2026-03-22 · [GitHub](https://github.com/tshemsedinov/ai) · 个人维护
 
 **面向程序员与非程序员的 AI 入门与最佳实践指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tshemsedinov/ai 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    line [33, 32, 33]
 ```
 
-2026-11-21 33 → 2026-12-20 32（-1）
+2026-11-22 33 → 2026-12-21 33（+0）
 
 
 ---

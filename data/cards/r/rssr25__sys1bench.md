@@ -1,6 +1,6 @@
 # rssr25/sys1bench
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/rssr25/sys1bench) · [官网](https://pypi.org/project/sys1bench/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/rssr25/sys1bench) · [官网](https://pypi.org/project/sys1bench/) · 个人维护
 
 **System One 决策模型的基准评测库**
 
@@ -40,6 +40,18 @@ sys1bench 面向 Jev、Laya、Kev 等 typed System One 决策模型的评测基�
 > L8:  A benchmark for typed System One decision models
 > L11: System One models read a block of state plus typed questions and return a probability distribution over the answers
 > L14: pip install sys1bench
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rssr25/sys1bench 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-20 11 → 2026-12-21 12（+1）
 
 
 ---

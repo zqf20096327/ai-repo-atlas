@@ -1,6 +1,6 @@
 # La5u/Parsimony
 
-⭐ 14 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/La5u/Parsimony) · [官网](parsimony.lasu.dev) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/La5u/Parsimony) · [官网](parsimony.lasu.dev) · 个人维护
 
 **度量 AI 编码 agent 在公开基准补丁中增删代码量的分析工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "La5u/Parsimony 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-12", "2026-12-21"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

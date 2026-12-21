@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HFTrader/awesome-free-deep-learning-papers 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 357 --> 359
     line [358, 358]
 ```
 
-2026-11-21 358 → 2026-12-20 358（+0）
+2026-11-22 358 → 2026-12-21 358（+0）
 
 
 ---

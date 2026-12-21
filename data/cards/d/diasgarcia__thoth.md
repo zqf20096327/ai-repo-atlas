@@ -1,6 +1,6 @@
 # diasgarcia/thoth
 
-⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/diasgarcia/thoth) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/diasgarcia/thoth) · 个人维护
 
 **Windows 本地会议录音转写工具，生成 Obsidian 笔记**
 
@@ -40,6 +40,18 @@
 > L11:  Local-first Windows call recorder, GPU transcriber (<code>whisper.cpp</code> + Silero VAD),
 > L47: - **GPU transcription + VAD:** runs `whisper-cli` (CUDA or CPU) with Silero VAD for clean speaker timelines.
 > L48: - **Obsidian-native notes:** generates YAML frontmatter, `Key Points`, `Decisions`, `Action Items`, reusable tags (
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "diasgarcia/thoth 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

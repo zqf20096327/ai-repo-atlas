@@ -1,6 +1,6 @@
 # makecindy/cindy-official-plugins
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
 
 **Cindy 客户端官方插件（Ghost）源码仓与插件市场投稿入口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "makecindy/cindy-official-plugins 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-21"]
     y-axis "stars" 31 --> 44
     line [32, 35, 36, 38, 39, 40, 41, 42, 43, 43]
 ```
 
-2026-11-21 32 → 2026-12-20 43（+11）
+2026-11-22 32 → 2026-12-21 43（+11）
 
 
 ---

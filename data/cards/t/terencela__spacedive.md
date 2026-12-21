@@ -1,6 +1,6 @@
 # terencela/spacedive
 
-⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/terencela/spacedive) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/terencela/spacedive) · 个人维护
 
 **Mac 语音电脑操作代理：说一句话即跨应用执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "terencela/spacedive 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-18 10 → 2026-12-20 12（+2）
+2026-12-18 10 → 2026-12-21 13（+3）
 
 
 ---

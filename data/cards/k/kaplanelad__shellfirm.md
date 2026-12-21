@@ -1,6 +1,6 @@
 # kaplanelad/shellfirm
 
-⭐ 956 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kaplanelad/shellfirm) · [官网](https://shellfirm.vercel.app/) · 个人维护
+⭐ 957 · Rust · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/kaplanelad/shellfirm) · [官网](https://shellfirm.vercel.app/) · 个人维护
 
 **为终端命令与 AI agent 拦截危险 shell 命令的安全护栏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kaplanelad/shellfirm 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 952 --> 957
-    line [953, 954, 955, 954, 955, 954, 955, 956, 955, 956, 956]
+    title "kaplanelad/shellfirm 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 953 --> 958
+    line [954, 955, 954, 955, 954, 955, 956, 955, 956, 957]
 ```
 
-2026-11-21 953 → 2026-12-20 956（+3）
+2026-11-22 954 → 2026-12-21 957（+3）
 
 
 ---

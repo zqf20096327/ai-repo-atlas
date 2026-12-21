@@ -1,6 +1,6 @@
 # emarco177/documentation-helper
 
-⭐ 382 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emarco177/documentation-helper) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 383 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/emarco177/documentation-helper) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
 **基于 RAG 回答 LangChain 文档问题的 Web 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emarco177/documentation-helper 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 367 --> 383
-    line [368, 369, 370, 372, 373, 374, 375, 377, 380, 381, 382, 382]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 367 --> 384
+    line [368, 369, 370, 372, 373, 374, 375, 377, 380, 381, 382, 383]
 ```
 
-2026-11-21 368 → 2026-12-20 382（+14）
+2026-11-22 368 → 2026-12-21 383（+15）
 
 
 ---

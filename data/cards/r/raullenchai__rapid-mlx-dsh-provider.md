@@ -46,12 +46,12 @@ npm 发布的 dsh 插件，为 DeepSeek Harness 注册原生 rapid-mlx provider�
 ```mermaid
 xychart-beta
     title "raullenchai/rapid-mlx-dsh-provider 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-21"]
     y-axis "stars" 66 --> 70
     line [69, 68, 67, 67]
 ```
 
-2026-11-21 69 → 2026-12-20 67（-2）
+2026-11-22 69 → 2026-12-21 67（-2）
 
 
 ---

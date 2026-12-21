@@ -1,6 +1,6 @@
 # aira-security/mcp-armor
 
-⭐ 124 · Python · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/aira-security/mcp-armor) · [官网](https://airasecurity.ai) · 组织维护
+⭐ 123 · Python · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/aira-security/mcp-armor) · [官网](https://airasecurity.ai) · 组织维护
 
 **MCP 服务器安全扫描器：检测 agent 工具通信中的注入与投毒风险**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aira-security/mcp-armor 星数(近 2 点)"
-    x-axis ["2026-11-19", "2026-12-20"]
-    y-axis "stars" 123 --> 125
-    line [124, 124]
+    x-axis ["2026-11-20", "2026-12-21"]
+    y-axis "stars" 122 --> 125
+    line [124, 123]
 ```
 
-2026-11-19 124 → 2026-12-20 124（+0）
+2026-11-20 124 → 2026-12-21 123（-1）
 
 
 ---

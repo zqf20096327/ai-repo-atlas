@@ -1,6 +1,6 @@
 # wousp112/awesome-justin-sun-ideas-to-ai-howto
 
-⭐ 223 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto) · 个人维护 · 中文 README
+⭐ 224 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/wousp112/awesome-justin-sun-ideas-to-ai-howto) · 个人维护 · 中文 README
 
 **把孙宇晨观点做成 27 篇照做即跑的 AI 实战教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wousp112/awesome-justin-sun-ideas-to-ai-howto 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 212 --> 224
-    line [213, 214, 213, 214, 215, 217, 218, 219, 220, 221, 222, 223, 223]
+    title "wousp112/awesome-justin-sun-ideas-to-ai-howto 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 212 --> 225
+    line [214, 213, 214, 215, 217, 218, 219, 220, 221, 222, 223, 224]
 ```
 
-2026-11-21 213 → 2026-12-20 223（+10）
+2026-11-22 214 → 2026-12-21 224（+10）
 
 
 ---

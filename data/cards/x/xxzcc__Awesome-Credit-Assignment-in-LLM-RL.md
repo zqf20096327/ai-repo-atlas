@@ -1,6 +1,6 @@
 # xxzcc/Awesome-Credit-Assignment-in-LLM-RL
 
-⭐ 241 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xxzcc/Awesome-Credit-Assignment-in-LLM-RL) · [官网](https://arxiv.org/abs/2604.09459) · 个人维护
 
 **LLM 强化学习信用分配论文策展清单（69 篇+分类法）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xxzcc/Awesome-Credit-Assignment-in-LLM-RL 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 231 --> 242
-    line [232, 234, 235, 236, 237, 236, 237, 238, 240, 241, 241]
+    title "xxzcc/Awesome-Credit-Assignment-in-LLM-RL 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 233 --> 243
+    line [234, 235, 236, 237, 236, 237, 238, 240, 241, 242]
 ```
 
-2026-11-21 232 → 2026-12-20 241（+9）
+2026-11-22 234 → 2026-12-21 242（+8）
 
 
 ---

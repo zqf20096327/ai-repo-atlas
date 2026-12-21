@@ -44,12 +44,12 @@ CPGNet 是论文 'Conditional Polarization Guidance for Camouflaged Object Detec
 ```mermaid
 xychart-beta
     title "latent-qifan/CPGNet 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L33: Compare three team diagrams in chat, with text arrows where needed. With a workflow-aware MCP, your chat draws thre
 > L111: **12 features** · Change the goal or switch models as your work evolves. Keep the roles, handoffs and checks that 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tianyurx/agent-canvas 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `150a99c6ef57` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@ Zesta 是一个跨平台（iOS/Android/Web）移动应用：用手机摄像头�
 
 ```mermaid
 xychart-beta
-    title "DivitMittal/Zesta-Car-App 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-20"]
+    title "DivitMittal/Zesta-Car-App 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-20", "2026-12-21"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-21 20 → 2026-12-20 22（+2）
+2026-11-22 20 → 2026-12-21 22（+2）
 
 
 ---

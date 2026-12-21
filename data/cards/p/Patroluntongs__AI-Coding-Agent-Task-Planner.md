@@ -1,6 +1,6 @@
 # Patroluntongs/AI-Coding-Agent-Task-Planner
 
-⭐ 102 · 推送 2026-12-18 · [GitHub](https://github.com/Patroluntongs/AI-Coding-Agent-Task-Planner) · 个人维护
+⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/Patroluntongs/AI-Coding-Agent-Task-Planner) · 个人维护
 
 **为自主 AI 编码代理提供结构化任务分解框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Patroluntongs/AI-Coding-Agent-Task-Planner 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "Patroluntongs/AI-Coding-Agent-Task-Planner 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 98 --> 103
-    line [99, 101, 102]
+    line [99, 101, 102, 100]
 ```
 
-2026-12-18 99 → 2026-12-20 102（+3）
+2026-12-18 99 → 2026-12-21 100（+1）
 
 
 ---

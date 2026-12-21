@@ -1,6 +1,6 @@
 # Protein-Engineering-Framework/PyPEF
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-09-06 · [GitHub](https://github.com/Protein-Engineering-Framework/PyPEF) · 个人维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Protein-Engineering-Framework/PyPEF) · 个人维护
 
 **面向蛋白质工程的序列机器学习框架：从序列预测蛋白质适应度**
 
@@ -45,12 +45,12 @@ Python 3 编写的蛋白质工程命令行框架，读取 FASTA 野生型序列�
 ```mermaid
 xychart-beta
     title "Protein-Engineering-Framework/PyPEF 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 26（+0）
 
 
 ---

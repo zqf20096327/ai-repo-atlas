@@ -1,6 +1,6 @@
 # instructa/planr
 
-⭐ 77 · TypeScript · MIT · 推送 2026-10-20 · [GitHub](https://github.com/instructa/planr) · [官网](https://planr.so) · 组织维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/instructa/planr) · [官网](https://planr.so) · 组织维护
 
 **给多 coding agent 协作的规划层：Git 内 Markdown 任务与依赖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "instructa/planr 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 74 --> 78
     line [75, 77, 77]
 ```
 
-2026-11-21 75 → 2026-12-20 77（+2）
+2026-11-22 75 → 2026-12-21 77（+2）
 
 
 ---

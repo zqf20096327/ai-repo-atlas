@@ -1,6 +1,6 @@
 # cjosn/babywhale
 
-⭐ 10 · Dart · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cjosn/babywhale) · [官网](https://github.com/cjosn/babywhale/releases/latest) · 个人维护 · 中文 README
+⭐ 11 · Dart · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/cjosn/babywhale) · [官网](https://github.com/cjosn/babywhale/releases/latest) · 个人维护 · 中文 README
 
 **Android 上的 DeepSeek Harness 本机引擎客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cjosn/babywhale 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10]
+    title "cjosn/babywhale 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 10, 11]
 ```
 
-2026-12-16 7 → 2026-12-20 10（+3）
+2026-12-16 7 → 2026-12-21 11（+4）
 
 
 ---

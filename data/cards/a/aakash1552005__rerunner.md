@@ -1,6 +1,6 @@
 # aakash1552005/rerunner
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/aakash1552005/rerunner) · [官网](https://github.com/aakash1552005/rerunner) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aakash1552005/rerunner) · [官网](https://github.com/aakash1552005/rerunner) · 个人维护 · 中文 README
 
 **AI agent 的录制回放测试工具：CI 中零 API 成本重放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aakash1552005/rerunner 星数(近 7 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-14", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-14", "2026-12-16", "2026-12-21"]
     y-axis "stars" 4 --> 12
     line [7, 5, 8, 9, 10, 11, 11]
 ```
 
-2026-11-01 7 → 2026-12-20 11（+4）
+2026-11-02 7 → 2026-12-21 11（+4）
 
 
 ---

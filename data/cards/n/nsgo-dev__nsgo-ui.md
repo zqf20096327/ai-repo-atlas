@@ -45,13 +45,13 @@ Vercel UI SDK 的 NSGo 移植版，提供无样式（headless）UI 组件、可�
 
 ```mermaid
 xychart-beta
-    title "nsgo-dev/nsgo-ui 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "nsgo-dev/nsgo-ui 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-19 5 → 2026-12-20 6（+1）
+2026-12-19 5 → 2026-12-21 6（+1）
 
 
 ---

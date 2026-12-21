@@ -1,6 +1,6 @@
 # koiralasumann/askdafa
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/koiralasumann/askdafa) · [官网](https://askdafa.com) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/koiralasumann/askdafa) · [官网](https://askdafa.com) · 个人维护
 
 **回答尼泊尔税法问题的开源 RAG AI，附公开测试集**
 
@@ -45,12 +45,12 @@ AskDafa 面向尼泊尔所得税、TDS、薪资税与 VAT 的日常提问，支�
 ```mermaid
 xychart-beta
     title "koiralasumann/askdafa 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-14 4 → 2026-12-20 4（+0）
+2026-12-14 4 → 2026-12-21 4（+0）
 
 
 ---

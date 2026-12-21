@@ -1,6 +1,6 @@
 # noclickapp/noclick
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/noclickapp/noclick) · [官网](https://www.noclick.com) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/noclickapp/noclick) · [官网](https://www.noclick.com) · 组织维护
 
 **开源 AI agent 工作流自动化平台，可视化画布+约160集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noclickapp/noclick 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-21 14 → 2026-12-20 13（-1）
+2026-11-22 14 → 2026-12-21 13（-1）
 
 
 ---

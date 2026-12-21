@@ -1,6 +1,6 @@
 # Abhishek764/opensky
 
-⭐ 110 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
 
 **开源桌面 Agent：看屏幕、听指令，替你点击输入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Abhishek764/opensky 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 120
-    line [3, 24, 64, 89, 110]
+    title "Abhishek764/opensky 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 126
+    line [3, 24, 64, 89, 110, 115]
 ```
 
-2026-12-16 3 → 2026-12-20 110（+107）
+2026-12-16 3 → 2026-12-21 115（+112）
 
 
 ---

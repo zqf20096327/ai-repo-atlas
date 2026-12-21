@@ -1,6 +1,6 @@
 # Nauv357/pickq
 
-⭐ 31 · Java · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Nauv357/pickq) · [官网](https://pickq.cn/) · 个人维护 · 中文 README
+⭐ 32 · Java · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Nauv357/pickq) · [官网](https://pickq.cn/) · 个人维护 · 中文 README
 
 **把试卷与笔记变成本机题库并间隔复习的 Windows 桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nauv357/pickq 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 24 --> 32
-    line [25, 27, 28, 31, 31]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 24 --> 33
+    line [25, 27, 28, 31, 32]
 ```
 
-2026-11-21 25 → 2026-12-20 31（+6）
+2026-11-22 25 → 2026-12-21 32（+7）
 
 
 ---

@@ -40,6 +40,18 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 > L3: This repository provides a collection of examples demonstrating how to use the OpenAI APIs with the Node.js SDK.
 > L5: The examples are organized by API, with each folder dedicated to a specific API:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/openai-quickstart-node 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2646 --> 2648
+    line [2647, 2647]
+```
+
+2026-12-20 2,647 → 2026-12-21 2,647（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `516e3bcc4692` · [字段定义](../../DATASET.md)*

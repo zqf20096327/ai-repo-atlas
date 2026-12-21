@@ -47,12 +47,12 @@ CROW（Continuous Remediation & Optimization Workflows）是 bcgov（不列颠�
 ```mermaid
 xychart-beta
     title "bcgov/crow 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

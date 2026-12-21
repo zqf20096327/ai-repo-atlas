@@ -1,6 +1,6 @@
 # catmariusantor2/awesome-nsfw-ai-generators
 
-⭐ 1,060 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/catmariusantor2/awesome-nsfw-ai-generators) · [官网](https://aicompanionexplorer.com) · 个人维护
+⭐ 1,362 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/catmariusantor2/awesome-nsfw-ai-generators) · [官网](https://aicompanionexplorer.com) · 个人维护
 
 **面向成年用户的 NSFW AI 工具分类清单（托管平台+本地栈）**
 
@@ -39,6 +39,18 @@
 
 > L3: > **Adults only (18+).** A curated, text-only index of uncensored AI image, video and chat tools for adult creative 
 > L19: ## Contents
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catmariusantor2/awesome-nsfw-ai-generators 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 1030 --> 1392
+    line [1060, 1362]
+```
+
+2026-12-20 1,060 → 2026-12-21 1,362（+302）
 
 
 ---

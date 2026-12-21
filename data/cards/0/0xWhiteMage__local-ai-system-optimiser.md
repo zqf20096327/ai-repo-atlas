@@ -1,6 +1,6 @@
 # 0xWhiteMage/local-ai-system-optimiser
 
-⭐ 76 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
 
 **为本地 AI 机器提供可撤销的操作系统与硬件调优工具**
 
@@ -40,6 +40,18 @@
 > L5:  One guided command finds what your DGX Spark, RTX box, Apple Silicon Mac, or AMD/Linux machine is leaving on the ta
 > L62: - 🧰 **Engine-agnostic** — works with llama.cpp, Ollama, vLLM, MLX, or anything that prints tokens/s; the optimiser 
 > L67: - 🧭 **Detects your harness for you** — press `B` in the guided interface and it detects inference engines **serving
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "0xWhiteMage/local-ai-system-optimiser 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 75 --> 78
+    line [76, 77]
+```
+
+2026-12-20 76 → 2026-12-21 77（+1）
 
 
 ---

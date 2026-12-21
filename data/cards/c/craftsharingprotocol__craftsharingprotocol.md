@@ -45,12 +45,12 @@ CSP 是一个开放协议及配套工具集：用 craft 记录 agent 在实际�
 ```mermaid
 xychart-beta
     title "craftsharingprotocol/craftsharingprotocol 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-12-18 41 → 2026-12-20 41（+0）
+2026-12-18 41 → 2026-12-21 41（+0）
 
 
 ---

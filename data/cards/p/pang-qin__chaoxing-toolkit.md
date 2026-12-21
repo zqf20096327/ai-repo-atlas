@@ -1,6 +1,6 @@
 # pang-qin/chaoxing-toolkit
 
-⭐ 85 · JavaScript · 推送 2026-06-01 · [GitHub](https://github.com/pang-qin/chaoxing-toolkit) · 个人维护 · 中文 README
+⭐ 96 · JavaScript · 推送 2026-06-01 · [GitHub](https://github.com/pang-qin/chaoxing-toolkit) · 个人维护 · 中文 README
 
 **超星学习通自动刷课工具：自动答题与视频静音播放**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pang-qin/chaoxing-toolkit 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 71 --> 86
-    line [72, 73, 74, 75, 77, 78, 79, 82, 85]
+    title "pang-qin/chaoxing-toolkit 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 70 --> 98
+    line [72, 73, 74, 75, 77, 78, 79, 82, 85, 96]
 ```
 
-2026-11-21 72 → 2026-12-20 85（+13）
+2026-11-22 72 → 2026-12-21 96（+24）
 
 
 ---

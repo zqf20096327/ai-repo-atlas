@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **DSH 插件：零公网 IP 组网远程操控多台 DSH 电脑**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 插件，提供三种角色：Peer 节点跨 LAN/NAT 组成端�
 ```mermaid
 xychart-beta
     title "KyoMio/dsh-zen-remote 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 29 --> 46
     line [30, 31, 32, 38, 40, 41, 42, 43, 44, 45, 45]
 ```
 
-2026-11-21 30 → 2026-12-20 45（+15）
+2026-11-22 30 → 2026-12-21 45（+15）
 
 
 ---

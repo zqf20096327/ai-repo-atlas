@@ -1,6 +1,6 @@
 # 5agado/data-science-learning
 
-⭐ 447 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/5agado/data-science-learning) · 个人维护
+⭐ 448 · Jupyter Notebook · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/5agado/data-science-learning) · 个人维护
 
 **数据科学与机器学习学习资源库：笔记本与资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "5agado/data-science-learning 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 446 --> 448
-    line [447, 447]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 446 --> 449
+    line [447, 448]
 ```
 
-2026-11-21 447 → 2026-12-20 447（+0）
+2026-11-22 447 → 2026-12-21 448（+1）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lipelopesoliveira/pyCOFBuilder 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-21 68 → 2026-12-20 68（+0）
+2026-11-22 68 → 2026-12-21 68（+0）
 
 
 ---

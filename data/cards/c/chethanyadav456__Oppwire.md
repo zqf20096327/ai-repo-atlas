@@ -1,6 +1,6 @@
 # chethanyadav456/Oppwire
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/chethanyadav456/Oppwire) · [官网](https://oppwire.xyz) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/chethanyadav456/Oppwire) · [官网](https://oppwire.xyz) · 个人维护
 
 **自托管桌面应用：把社交信息流筛选成机会与截止日期清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chethanyadav456/Oppwire 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 8 --> 12
+    line [9, 10, 11]
 ```
 
-2026-12-16 9 → 2026-12-20 10（+1）
+2026-12-16 9 → 2026-12-21 11（+2）
 
 
 ---

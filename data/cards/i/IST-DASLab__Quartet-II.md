@@ -1,6 +1,6 @@
 # IST-DASLab/Quartet-II
 
-⭐ 87 · Python · 推送 2026-05-01 · [GitHub](https://github.com/IST-DASLab/Quartet-II) · 组织维护
+⭐ 88 · Python · 推送 2026-05-01 · [GitHub](https://github.com/IST-DASLab/Quartet-II) · 组织维护
 
 **NVFP4 格式 LLM 预训练量化（QAT）官方代码与内核**
 
@@ -45,12 +45,12 @@ ICML 2026 论文 Quartet II 的官方实现：通过改进的无偏梯度估计�
 ```mermaid
 xychart-beta
     title "IST-DASLab/Quartet-II 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 86, 87, 87]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 86, 87, 88]
 ```
 
-2026-11-21 86 → 2026-12-20 87（+1）
+2026-11-22 86 → 2026-12-21 88（+2）
 
 
 ---

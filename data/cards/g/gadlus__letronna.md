@@ -1,6 +1,6 @@
 # gadlus/letronna
 
-⭐ 26 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gadlus/letronna) · [官网](https://letronna.ai) · 组织维护
+⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/gadlus/letronna) · [官网](https://letronna.ai) · 组织维护
 
 **带自有云与加密钱包的 Rust agent：输入提示，产出可访问的在线链接**
 
@@ -46,12 +46,12 @@ Letronna 是一个以 Rust 编写的 agent：可在本地或 Letronna Cloud 上�
 ```mermaid
 xychart-beta
     title "gadlus/letronna 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-21 26 → 2026-12-20 26（+0）
+2026-11-22 26 → 2026-12-21 27（+1）
 
 
 ---

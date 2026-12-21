@@ -1,6 +1,6 @@
 # Kochava-Studios/witsy
 
-⭐ 2,049 · TypeScript · AGPL-3.0 · 推送 2026-04-23 · [GitHub](https://github.com/Kochava-Studios/witsy) · 组织维护
+⭐ 2,050 · TypeScript · AGPL-3.0 · 推送 2026-04-23 · [GitHub](https://github.com/Kochava-Studios/witsy) · 组织维护
 
 **桌面 AI 助手与通用 MCP 客户端（BYOK 多模型）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kochava-Studios/witsy 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 2043 --> 2050
-    line [2044, 2045, 2046, 2047, 2046, 2047, 2049]
+    title "Kochava-Studios/witsy 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2043 --> 2051
+    line [2044, 2045, 2046, 2047, 2046, 2047, 2049, 2050]
 ```
 
-2026-11-21 2,044 → 2026-12-20 2,049（+5）
+2026-11-22 2,044 → 2026-12-21 2,050（+6）
 
 
 ---

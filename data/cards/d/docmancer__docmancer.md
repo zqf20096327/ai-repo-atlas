@@ -1,6 +1,6 @@
 # docmancer/docmancer
 
-⭐ 135 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/docmancer/docmancer) · [官网](https://docmancer.dev) · 组织维护
+⭐ 134 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/docmancer/docmancer) · [官网](https://docmancer.dev) · 组织维护
 
 **索引并统一各 AI 编码代理的记忆与规则，跨机器备份恢复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "docmancer/docmancer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-21"]
     y-axis "stars" 132 --> 136
-    line [133, 134, 135, 135]
+    line [133, 134, 135, 134]
 ```
 
-2026-11-21 133 → 2026-12-20 135（+2）
+2026-11-22 133 → 2026-12-21 134（+1）
 
 
 ---

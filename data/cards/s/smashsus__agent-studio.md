@@ -1,6 +1,6 @@
 # smashsus/agent-studio
 
-⭐ 3 · Kotlin · 推送 2026-12-06 · [GitHub](https://github.com/smashsus/agent-studio) · 个人维护
+⭐ 3 · Kotlin · 推送 2026-12-20 · [GitHub](https://github.com/smashsus/agent-studio) · 个人维护
 
 **安卓端 AI agent 工作区：接入自定义模型端点执行多步任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smashsus/agent-studio 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-20"]
+    x-axis ["2026-12-07", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-20 3（+0）
+2026-12-07 3 → 2026-12-21 3（+0）
 
 
 ---

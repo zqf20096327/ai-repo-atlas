@@ -1,6 +1,6 @@
 # abrahao-dev/podium-app
 
-⭐ 15 · TypeScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/abrahao-dev/podium-app) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-07-12 · [GitHub](https://github.com/abrahao-dev/podium-app) · 个人维护
 
 **在无限画布上编排多个 AI 编码 agent 终端的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abrahao-dev/podium-app 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-21 14 → 2026-12-20 15（+1）
+2026-11-22 14 → 2026-12-21 16（+2）
 
 
 ---

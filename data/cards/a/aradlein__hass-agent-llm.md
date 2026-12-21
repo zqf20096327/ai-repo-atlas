@@ -1,6 +1,6 @@
 # aradlein/hass-agent-llm
 
-⭐ 50 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/aradlein/hass-agent-llm) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/aradlein/hass-agent-llm) · 个人维护
 
 **用任意 OpenAI 兼容 LLM 控制和查询 Home Assistant 智能家居**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aradlein/hass-agent-llm 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    line [49, 50, 49]
 ```
 
-2026-11-21 49 → 2026-12-20 50（+1）
+2026-11-22 49 → 2026-12-21 49（+0）
 
 
 ---

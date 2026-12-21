@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arturoabreuhd/pinescript-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-20"]
+    title "arturoabreuhd/pinescript-ai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-20", "2026-12-21"]
     y-axis "stars" 375 --> 378
-    line [376, 377]
+    line [376, 377, 377]
 ```
 
-2026-11-26 376 → 2026-12-20 377（+1）
+2026-11-26 376 → 2026-12-21 377（+1）
 
 
 ---

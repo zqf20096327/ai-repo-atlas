@@ -1,6 +1,6 @@
 # thecompez/ai-for-modern-cpp
 
-⭐ 32 · CMake · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/thecompez/ai-for-modern-cpp) · 个人维护
+⭐ 32 · CMake · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/thecompez/ai-for-modern-cpp) · 个人维护
 
 **供 AI 编码 agent 使用的现代 C++ 工程规范知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thecompez/ai-for-modern-cpp 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21"]
     y-axis "stars" 26 --> 33
     line [27, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-21 27 → 2026-12-20 32（+5）
+2026-11-22 27 → 2026-12-21 32（+5）
 
 
 ---

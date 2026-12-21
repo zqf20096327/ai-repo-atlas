@@ -1,6 +1,6 @@
 # superstresser/claude-jailbreak
 
-⭐ 100 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/superstresser/claude-jailbreak) · [官网](https://claude-jailbreak.online) · 个人维护
+⭐ 111 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/superstresser/claude-jailbreak) · [官网](https://claude-jailbreak.online) · 个人维护
 
 **面向公众的 AI 越狱与提示注入教育指南网站**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "superstresser/claude-jailbreak 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 39 --> 105
-    line [44, 46, 60, 79, 80, 100]
+    title "superstresser/claude-jailbreak 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 38 --> 117
+    line [44, 46, 60, 79, 80, 100, 111]
 ```
 
-2026-12-10 44 → 2026-12-20 100（+56）
+2026-12-10 44 → 2026-12-21 111（+67）
 
 
 ---

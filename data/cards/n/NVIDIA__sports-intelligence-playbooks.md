@@ -1,6 +1,6 @@
 # NVIDIA/sports-intelligence-playbooks
 
-⭐ 101 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/NVIDIA/sports-intelligence-playbooks) · [官网](https://nvidia.github.io/sports-intelligence-playbooks/latest/) · 组织维护
+⭐ 102 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/NVIDIA/sports-intelligence-playbooks) · [官网](https://nvidia.github.io/sports-intelligence-playbooks/latest/) · 组织维护
 
 **基于 NVIDIA AI 栈的体育视频多模态模型训练与推理手册**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/sports-intelligence-playbooks 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 93 --> 102
-    line [94, 95, 96, 97, 99, 100, 101, 101]
+    title "NVIDIA/sports-intelligence-playbooks 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 94 --> 103
+    line [95, 96, 97, 99, 100, 101, 102]
 ```
 
-2026-11-21 94 → 2026-12-20 101（+7）
+2026-11-22 95 → 2026-12-21 102（+7）
 
 
 ---

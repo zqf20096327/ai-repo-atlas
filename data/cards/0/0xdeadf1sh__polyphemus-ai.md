@@ -1,6 +1,6 @@
 # 0xdeadf1sh/polyphemus-ai
 
-⭐ 91 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/0xdeadf1sh/polyphemus-ai) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/0xdeadf1sh/polyphemus-ai) · 个人维护
 
 **个人血糖预测模型动物园：35 个预测器在自有与公开数据上训练评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xdeadf1sh/polyphemus-ai 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 89 --> 94
+    line [90, 91, 93]
 ```
 
-2026-12-14 90 → 2026-12-20 91（+1）
+2026-12-14 90 → 2026-12-21 93（+3）
 
 
 ---

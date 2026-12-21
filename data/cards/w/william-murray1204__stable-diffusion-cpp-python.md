@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "william-murray1204/stable-diffusion-cpp-python 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    title "william-murray1204/stable-diffusion-cpp-python 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 125 --> 127
+    line [126, 126]
 ```
 
-2026-11-21 125 → 2026-12-20 126（+1）
+2026-11-22 126 → 2026-12-21 126（+0）
 
 
 ---

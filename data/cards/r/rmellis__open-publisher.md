@@ -1,6 +1,6 @@
 # rmellis/open-publisher
 
-⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
+⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
 **免费无广告的桌面排版工具，替代 Microsoft Publisher**
 
@@ -45,13 +45,13 @@ Open Publisher 是一款 WYSIWYG 桌面排版应用，定位为 Microsoft Publis
 
 ```mermaid
 xychart-beta
-    title "rmellis/open-publisher 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 40 --> 56
-    line [41, 42, 44, 46, 47, 49, 50, 54, 55, 55]
+    title "rmellis/open-publisher 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 41 --> 56
+    line [42, 44, 46, 47, 49, 50, 54, 55, 55]
 ```
 
-2026-11-21 41 → 2026-12-20 55（+14）
+2026-11-22 42 → 2026-12-21 55（+13）
 
 
 ---

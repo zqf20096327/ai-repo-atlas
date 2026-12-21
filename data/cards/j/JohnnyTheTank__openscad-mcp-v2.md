@@ -1,6 +1,6 @@
 # JohnnyTheTank/openscad-mcp-v2
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JohnnyTheTank/openscad-mcp-v2) · [官网](https://www.npmjs.com/package/openscad-mcp-v2) · 个人维护
 
 **面向 3D 打印用户的 MCP 服务器：AI 写参数化 OpenSCAD 并导出 3MF**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JohnnyTheTank/openscad-mcp-v2 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-09 3 → 2026-12-20 6（+3）
+2026-12-09 3 → 2026-12-21 6（+3）
 
 
 ---

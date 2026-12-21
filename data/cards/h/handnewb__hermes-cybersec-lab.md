@@ -1,6 +1,6 @@
 # handnewb/hermes-cybersec-lab
 
-⭐ 34 · Shell · MIT · 推送 2026-08-11 · [GitHub](https://github.com/handnewb/hermes-cybersec-lab) · [官网](https://github.com/handnewb/hermes-cybersec-lab) · 个人维护
+⭐ 35 · Shell · MIT · 推送 2026-08-11 · [GitHub](https://github.com/handnewb/hermes-cybersec-lab) · [官网](https://github.com/handnewb/hermes-cybersec-lab) · 个人维护
 
 **面向 Hermes Agent 的网络安全技能与工具一体化实验室**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "handnewb/hermes-cybersec-lab 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 24 --> 35
-    line [25, 26, 28, 29, 30, 31, 32, 33, 34]
+    title "handnewb/hermes-cybersec-lab 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 24 --> 36
+    line [25, 26, 28, 29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-21 25 → 2026-12-20 34（+9）
+2026-11-22 25 → 2026-12-21 35（+10）
 
 
 ---

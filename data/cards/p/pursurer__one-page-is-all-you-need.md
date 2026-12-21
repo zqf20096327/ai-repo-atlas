@@ -1,6 +1,6 @@
 # pursurer/one-page-is-all-you-need
 
-⭐ 8 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/pursurer/one-page-is-all-you-need) · [官网](https://pursurer.github.io/one-page-is-all-you-need/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **n8n 每日一页简报：Agent 汇总七个信息源并配 ASCII 锦鲤页面**
 
@@ -11,7 +11,7 @@ EPITA 课程项目，由两个 n8n 工作流组成：08:00 构建工作流抓取
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

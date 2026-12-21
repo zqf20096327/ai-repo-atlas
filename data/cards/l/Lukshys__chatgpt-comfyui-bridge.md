@@ -1,6 +1,6 @@
 # Lukshys/chatgpt-comfyui-bridge
 
-⭐ 5 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Lukshys/chatgpt-comfyui-bridge) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Lukshys/chatgpt-comfyui-bridge) · 个人维护
 
 **把自有 ComfyUI 工作流接入 ChatGPT/Codex 生成图像的 Windows 桥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lukshys/chatgpt-comfyui-bridge 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-18 5 → 2026-12-20 5（+0）
+2026-12-18 5 → 2026-12-21 6（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # yuzeguitarist/Deck
 
-⭐ 1,561 · Swift · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
+⭐ 1,561 · Swift · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
 
-**macOS 本地优先剪贴板管理器，含搜索与智能规则**
+**macOS 隐私优先的原生剪贴板管理器，内置 AI 语义搜索**
 
-面向 macOS 14+ 用户的剪贴板管理器：记录文本、图片、文件、链接等类型，支持关键词/正则/语义搜索（NLEmbedding 本地向量）、Smart Rules 自动化工作流、OCR 文字提取、模板粘贴、IDE 源码锚点跳转。隐私机制包括本地存储、Touch ID/Face ID 解锁、银行卡号检测跳过捕获、共享屏幕时隐藏面板。支持局域网 AES-GCM 加密同步与队列连续粘贴。通过 Homebrew 或 dmg 安装，源码可见但许可限制非自用构建。
+面向 macOS 14+ 用户的剪贴板管理器：记录文本、图片、文件、颜色、链接与富文本，支持关键词/正则/类型搜索，基于系统 NLEmbedding 在本机做语义搜索。自动化方面提供条件触发的 Smart Rules（含 JavaScript 插件）、后台 Vision 框架多语言 OCR、光标处上下文建议助手与模板库。隐私上数据默认本地存储，支持 Touch ID/Face ID 解锁、银行卡号等敏感内容跳过捕获；另提供 LAN 加密共享、队列粘贴、CLI 桥接与从同类工具导入历史。以 brew cask 或 dmg 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地语义搜索（NLEmbedding）与正则/类型过滤
-- 后台 OCR 提取图片文字（Vision 框架，多语言）
-- Smart Rules 条件工作流与 JavaScript 脚本插件
-- 局域网 AES-GCM 加密分享与 TOTP 校验
+- 基于 NLEmbedding 的本机语义搜索，无需上传数据
+- Vision 框架后台 OCR 自动提取图片文字
+- Smart Rules 自动化工作流，支持 JavaScript 插件
+- LAN 共享采用 AES-GCM 加密与 TOTP 验证
 
 ## 适用场景
 
-- 管理并搜索 macOS 上的剪贴板历史记录
-- 从剪贴板图片中自动提取文字
-- 在局域网设备间加密同步剪贴板内容
-- 通过 Smart Rules 自动化剪贴板处理流程
+- 集中搜索和复用我复制过的文本、图片与文件
+- 把剪贴板内容按模板快速粘贴到工作应用
+- 在多台 Mac 之间局域网共享剪贴板
+- 从 VS Code/Xcode 复制代码时自动带上文件路径和行号
 
 ## 场景标签
 
- · 领域:桌面效率/剪贴板工具
+`工作流自动化` `语义搜索` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L2:  The modern, native, privacy-first clipboard manager for macOS.
-> L17:  macOS 14+ clipboard manager
 > L27: - Search by keyword, regex, or type — with on-device **semantic search** powered by NLEmbedding.
 > L36: - **OCR** — automatically extracts text from images in the background (Vision framework, multi-language).
 
@@ -48,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "yuzeguitarist/Deck 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 1541 --> 1562
     line [1543, 1542, 1544, 1550, 1553, 1555, 1560, 1561, 1561]
 ```
 
-2026-12-12 1,543 → 2026-12-20 1,561（+18）
+2026-12-12 1,543 → 2026-12-21 1,561（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bdb30f24099b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1f0f9e6eeed9` · [字段定义](../../DATASET.md)*

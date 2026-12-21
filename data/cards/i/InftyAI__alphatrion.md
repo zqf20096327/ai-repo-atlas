@@ -43,13 +43,13 @@ InftyAI 维护的开源项目，目标是构建递归自我改进（RSI）的 AI
 
 ```mermaid
 xychart-beta
-    title "InftyAI/alphatrion 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "InftyAI/alphatrion 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-21 13 → 2026-12-20 14（+1）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

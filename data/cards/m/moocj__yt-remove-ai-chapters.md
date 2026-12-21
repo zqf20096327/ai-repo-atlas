@@ -1,6 +1,6 @@
 # moocj/yt-remove-ai-chapters
 
-⭐ 51 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/moocj/yt-remove-ai-chapters) · 个人维护
+⭐ 53 · JavaScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/moocj/yt-remove-ai-chapters) · 个人维护
 
 **移除 YouTube AI 生成视频章节的浏览器用户脚本**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "moocj/yt-remove-ai-chapters 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 40 --> 52
-    line [41, 42, 43, 44, 46, 47, 49, 50, 51]
+    title "moocj/yt-remove-ai-chapters 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 40 --> 54
+    line [41, 42, 43, 44, 46, 47, 49, 50, 51, 53]
 ```
 
-2026-11-21 41 → 2026-12-20 51（+10）
+2026-11-22 41 → 2026-12-21 53（+12）
 
 
 ---

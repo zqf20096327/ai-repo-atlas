@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "indutny/no-ai-in-nodejs-core 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "indutny/no-ai-in-nodejs-core 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 157 --> 160
-    line [158, 159]
+    line [158, 159, 159]
 ```
 
-2026-11-21 158 → 2026-12-20 159（+1）
+2026-11-22 158 → 2026-12-21 159（+1）
 
 
 ---

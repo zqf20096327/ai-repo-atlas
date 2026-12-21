@@ -1,6 +1,6 @@
 # chc108/SimulSub-app
 
-⭐ 6 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chc108/SimulSub-app) · [官网](https://chc108.github.io/SimulSub-app/) · 个人维护 · 中文 README
+⭐ 7 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/chc108/SimulSub-app) · [官网](https://chc108.github.io/SimulSub-app/) · 个人维护 · 中文 README
 
 **Mac 即时翻译字幕应用：撷取系统音频，为直播与课程生成译文字幕**
 
@@ -46,13 +46,13 @@ SimulSub 是 macOS 应用，撷取系统音频后即时进行语音辨识并翻�
 
 ```mermaid
 xychart-beta
-    title "chc108/SimulSub-app 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "chc108/SimulSub-app 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-18 4 → 2026-12-20 6（+2）
+2026-12-18 4 → 2026-12-21 7（+3）
 
 
 ---

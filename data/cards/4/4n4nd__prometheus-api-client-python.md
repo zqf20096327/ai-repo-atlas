@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "4n4nd/prometheus-api-client-python 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "4n4nd/prometheus-api-client-python 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 277 --> 280
-    line [278, 279]
+    line [278, 279, 279]
 ```
 
-2026-11-21 278 → 2026-12-20 279（+1）
+2026-11-22 278 → 2026-12-21 279（+1）
 
 
 ---

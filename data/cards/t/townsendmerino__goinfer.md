@@ -1,6 +1,6 @@
 # townsendmerino/goinfer
 
-⭐ 32 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/townsendmerino/goinfer) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/townsendmerino/goinfer) · 个人维护
 
 **给 Go 开发者的纯 Go 本地 LLM 推理库与服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "townsendmerino/goinfer 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-21"]
     y-axis "stars" 25 --> 33
     line [26, 27, 29, 30, 32, 32]
 ```
 
-2026-11-21 26 → 2026-12-20 32（+6）
+2026-11-22 26 → 2026-12-21 32（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgriciDaniel/anti-slop
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/AgriciDaniel/anti-slop) · [官网](https://www.skool.com/ai-marketing-hub) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/AgriciDaniel/anti-slop) · [官网](https://www.skool.com/ai-marketing-hub) · 个人维护
 
 **检测并修复 AI 辅助文本/代码中实质缺陷的工具集，只报缺陷不判作者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/anti-slop 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 69 --> 78
-    line [70, 71, 72, 73, 75, 76, 77, 77]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 69 --> 79
+    line [70, 71, 72, 73, 75, 76, 77, 78]
 ```
 
-2026-11-21 70 → 2026-12-20 77（+7）
+2026-11-22 70 → 2026-12-21 78（+8）
 
 
 ---

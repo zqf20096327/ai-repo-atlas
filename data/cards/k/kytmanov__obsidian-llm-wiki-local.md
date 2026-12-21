@@ -1,6 +1,6 @@
 # kytmanov/obsidian-llm-wiki-local
 
-⭐ 862 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/kytmanov/obsidian-llm-wiki-local) · 个人维护
+⭐ 863 · Python · MIT · 推送 2026-05-26 · [GitHub](https://github.com/kytmanov/obsidian-llm-wiki-local) · 个人维护
 
 **本地 LLM 驱动的 Obsidian 个人维基生成与维护工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kytmanov/obsidian-llm-wiki-local 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 854 --> 863
-    line [855, 856, 858, 859, 860, 861, 862]
+    title "kytmanov/obsidian-llm-wiki-local 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 854 --> 864
+    line [855, 856, 858, 859, 860, 861, 862, 863]
 ```
 
-2026-11-21 855 → 2026-12-20 862（+7）
+2026-11-22 855 → 2026-12-21 863（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # crimeacs/source-separation
 
-⭐ 36 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/crimeacs/source-separation) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/crimeacs/source-separation) · 个人维护
 
 **地震台站信号分离与去噪的 PyTorch 模型库**
 
@@ -40,6 +40,18 @@ SEDENOSS 用双路径循环神经网络（DPRNN）将单台站单通道地震记
 > L3: **Separating and denoising seismic signals with a dual-path recurrent neural network.**
 > L13: This repository holds the model of the 2021 paper by Artemii Novoselov, Peter Balazs and Götz Bokelmann,
 > L14: rewritten in 2026 for current PyTorch, with a benchmark on real aftershock records.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crimeacs/source-separation 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-20 36 → 2026-12-21 36（+0）
 
 
 ---

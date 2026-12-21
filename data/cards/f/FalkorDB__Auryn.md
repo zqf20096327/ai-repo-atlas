@@ -1,10 +1,10 @@
 # FalkorDB/Auryn
 
-⭐ 483 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
+⭐ 483 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
-**把代码库建成图数据库，供编码 Agent 经 MCP 查询调用关系**
+**把代码库建成 FalkorDB 代码图，供编码代理经 MCP 查询**
 
-Auryn 将代码库解析为存于 FalkorDB 的代码图谱（函数、类型、端点及 CALLS/EXTENDS/READS 等边），编码 Agent 通过 MCP 工具（locate/related/path_between 等）遍历图谱，回答带文件与行号引用。支持 17 种语言加 SQL/Oracle 模式，跨仓库引用关联，提交时增量重同步。解析与嵌入均本地运行，读写工具仅发只读查询。需 Python ≥ 3.12；嵌入式数据库仅限 Apple-silicon macOS 与 glibc ≥ 2.34 的 Linux，其余平台需指向远程 FalkorDB。
+Auryn 将代码库解析为存于 FalkorDB 的代码图（函数、类型、表、端点及 CALLS/EXTENDS/DEPENDS_ON 等边），编码代理通过 MCP 工具遍历图回答结构性问题，每个结论附文件与行号引用。支持 18 种语言加 SQL/Oracle 活库，自动检测与增量重同步；提供本地内嵌数据库的 quickstart、viewer 可视化、测试影响分析（coverage collect / tests-for）与跨仓库引用链接。数据与解析均在本地运行，无托管服务与遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图谱（函数、类型、�
 
 ## 能力要点
 
-- MCP 工具集：索引、定位、关联遍历、路径查询、只读 Cypher
-- 17 种语言自动检测，跨语言/跨仓库调用链追踪
-- 提交/保存时增量重同步，仅重解析变更文件
-- 语义搜索默认开启，嵌入后台构建
+- 经 MCP 提供 locate/related/path_between 等图查询工具，答案带文件行号引用
+- 18 种语言加 SQL 自动检测，单遍 ingest，提交时增量重同步
+- 本地内嵌 FalkorDB，两条命令即可启动；读工具仅发只读 Cypher
+- auryn tests-for 按代码变更输出所需测试集，配套 GitHub Action
 
 ## 适用场景
 
-- 让编码 Agent 回答谁调用某函数、改动影响范围等问题
-- 跨语言追踪请求从 UI 到数据库的路径
-- 按 diff 筛选需要运行的测试
+- 让编码代理准确回答谁调用某函数、改动波及哪些代码
+- 跨语言追踪一次请求从 UI 到数据库的完整路径
+- 在 pull request 上只运行受变更影响的测试
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图谱（函数、类型、�
 
 ## 证据(README 行号)
 
-> L6: Your agent traverses it over MCP and answers from real structure, with file and line citations, instead of grepping 
+> L5: Auryn turns any codebase into a queryable codegraph in FalkorDB.
 > L37:     A -- MCP tools --> M[Auryn]
 > L43: 2. **Store.** The codegraph lives in FalkorDB, on your machine or a server you run.
 
@@ -45,14 +45,14 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图谱（函数、类型、�
 
 ```mermaid
 xychart-beta
-    title "FalkorDB/Auryn 星数(近 19 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "FalkorDB/Auryn 星数(近 20 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 388 --> 491
-    line [396, 397, 400, 402, 403, 406, 445, 453, 455, 463, 468, 470, 474, 475, 477, 478, 480, 482, 483]
+    line [396, 397, 400, 402, 403, 406, 445, 453, 455, 463, 468, 470, 474, 475, 477, 478, 480, 482, 483, 483]
 ```
 
-2026-11-21 396 → 2026-12-20 483（+87）
+2026-11-22 396 → 2026-12-21 483（+87）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4e535b2ff21c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `367a344c7da8` · [字段定义](../../DATASET.md)*

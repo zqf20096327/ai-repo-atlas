@@ -41,6 +41,18 @@
 > L28: - The protocol was committed before any result. Per-item scores and a standard-library script that reproduces every
 > L44: Base Qwen3.8-27B: 8.0% accepted, Ortho2CAD 0.448, BenchCAD 0.176. Each adapter is a rank-64 LoRA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erikcik/cad-print-lora 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-20 5 → 2026-12-21 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6c51662a2d76` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # OrbisLoom/vertecs
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/OrbisLoom/vertecs) · [官网](https://www.npmjs.com/package/@orbisloom/vertecs) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OrbisLoom/vertecs) · [官网](https://www.npmjs.com/package/@orbisloom/vertecs) · 组织维护
 
 **面向 AI-agent 开发流程的 TypeScript 3D ECS 游戏引擎**
 
@@ -47,12 +47,12 @@ Vertecs 是一个 TypeScript 3D ECS 游戏引擎，核心为可无头运行的�
 ```mermaid
 xychart-beta
     title "OrbisLoom/vertecs 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-10 9 → 2026-12-20 9（+0）
+2026-12-10 9 → 2026-12-21 9（+0）
 
 
 ---

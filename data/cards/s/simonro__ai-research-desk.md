@@ -1,6 +1,6 @@
 # simonro/ai-research-desk
 
-⭐ 15 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/simonro/ai-research-desk) · [官网](https://www.youtube.com/@tapetoedge) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/simonro/ai-research-desk) · [官网](https://www.youtube.com/@tapetoedge) · 个人维护
 
 **个人股票研究工具：三个 AI 团队辩论一只股票，生成就地备忘录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "simonro/ai-research-desk 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-27", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 8 --> 16
-    line [9, 10, 11, 12, 13, 14, 15]
+    title "simonro/ai-research-desk 星数(近 8 点)"
+    x-axis ["2026-11-16", "2026-11-27", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 8 --> 17
+    line [9, 10, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-15 9 → 2026-12-20 15（+6）
+2026-11-16 9 → 2026-12-21 16（+7）
 
 
 ---

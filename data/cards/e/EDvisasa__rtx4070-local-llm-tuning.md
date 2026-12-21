@@ -1,6 +1,6 @@
 # EDvisasa/rtx4070-local-llm-tuning
 
-⭐ 5 · PowerShell · 推送 2026-12-19 · [GitHub](https://github.com/EDvisasa/rtx4070-local-llm-tuning) · 个人维护 · 中文 README
+⭐ 5 · PowerShell · 推送 2026-12-20 · [GitHub](https://github.com/EDvisasa/rtx4070-local-llm-tuning) · 个人维护 · 中文 README
 
 **8GB显存笔记本跑35B本地LLM的调优配置与实测集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EDvisasa/rtx4070-local-llm-tuning 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-12 3 → 2026-12-20 5（+2）
+2026-12-12 3 → 2026-12-21 5（+2）
 
 
 ---

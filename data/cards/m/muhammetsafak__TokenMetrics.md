@@ -1,6 +1,6 @@
 # muhammetsafak/TokenMetrics
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/muhammetsafak/TokenMetrics) · 个人维护
+⭐ 3 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/muhammetsafak/TokenMetrics) · 个人维护
 
 **桌面应用：统计本地 AI 工具的 token 用量与成本估算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "muhammetsafak/TokenMetrics 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-21 3 → 2026-12-20 3（+0）
+2026-11-22 3 → 2026-12-21 3（+0）
 
 
 ---

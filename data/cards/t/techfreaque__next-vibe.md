@@ -1,6 +1,6 @@
 # techfreaque/next-vibe
 
-⭐ 12 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/techfreaque/next-vibe) · [官网](https://unbottled.ai) · 个人维护
 
 **端点复用为 Web/CLI/MCP/AI 工具的自托管 TypeScript 框架**
 
@@ -39,6 +39,18 @@
 
 > L3: next-vibe is an open-source SaaS framework that turns one TypeScript endpoint definition into a web page, CLI comman
 > L7: - **One endpoint contract.** `definition.ts` declares fields, validation, permissions, and UI hints. `route.ts` conn
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "techfreaque/next-vibe 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
+```
+
+2026-12-20 12 → 2026-12-21 13（+1）
 
 
 ---

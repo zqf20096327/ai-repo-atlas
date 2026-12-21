@@ -1,6 +1,6 @@
 # AbhinavPabbaraju/nexus-deep-research-agent
 
-⭐ 61 · TypeScript · 推送 2026-04-30 · [GitHub](https://github.com/AbhinavPabbaraju/nexus-deep-research-agent) · [官网](https://nexus-deep-research-agent.vercel.app) · 个人维护
+⭐ 62 · TypeScript · 推送 2026-04-30 · [GitHub](https://github.com/AbhinavPabbaraju/nexus-deep-research-agent) · [官网](https://nexus-deep-research-agent.vercel.app) · 个人维护
 
 **多阶段深度研究 agent：规划-执行-评估循环产出研究报告**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbhinavPabbaraju/nexus-deep-research-agent 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 36 --> 63
-    line [39, 38, 39, 42, 44, 45, 48, 51, 52, 53, 54, 57, 58, 59, 60, 61, 61]
+    title "AbhinavPabbaraju/nexus-deep-research-agent 星数(近 16 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 36 --> 64
+    line [38, 39, 42, 44, 45, 48, 51, 52, 53, 54, 57, 58, 59, 60, 61, 62]
 ```
 
-2026-11-21 39 → 2026-12-20 61（+22）
+2026-11-22 38 → 2026-12-21 62（+24）
 
 
 ---

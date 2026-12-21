@@ -1,6 +1,6 @@
 # SawhneySatvik/opendive
 
-⭐ 9 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/SawhneySatvik/opendive) · [官网](https://opendive.satviksawhney.in) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SawhneySatvik/opendive) · [官网](https://opendive.satviksawhney.in) · 个人维护
 
 **macOS 计算机使用 agent：规则+模型路由+动作校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SawhneySatvik/opendive 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
 ```
 
-2026-12-18 9 → 2026-12-20 9（+0）
+2026-12-18 9 → 2026-12-21 10（+1）
 
 
 ---

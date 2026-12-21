@@ -1,6 +1,6 @@
 # MrBekoX/root-agent-skill-framework
 
-⭐ 56 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MrBekoX/root-agent-skill-framework) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/MrBekoX/root-agent-skill-framework) · 个人维护
 
 **在 Grok Bot 上运行的 Root Agent 编排技能框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MrBekoX/root-agent-skill-framework 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 51 --> 57
-    line [52, 53, 54, 55, 56, 56]
+    title "MrBekoX/root-agent-skill-framework 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 52 --> 58
+    line [53, 54, 55, 56, 57]
 ```
 
-2026-11-21 52 → 2026-12-20 56（+4）
+2026-11-22 53 → 2026-12-21 57（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # alexiokay/AriLink
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-03-10 · [GitHub](https://github.com/alexiokay/AriLink) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alexiokay/AriLink) · 个人维护
 
 **基于 Asterisk ARI 的电话平台：语音助手、实时转写与外呼管理**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alexiokay/AriLink 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

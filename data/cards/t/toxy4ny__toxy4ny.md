@@ -1,6 +1,6 @@
 # toxy4ny/toxy4ny
 
-⭐ 59 · 推送 2026-12-06 · [GitHub](https://github.com/toxy4ny/toxy4ny) · [官网](https://github.com/toxy4ny) · 个人维护
+⭐ 60 · 推送 2026-12-06 · [GitHub](https://github.com/toxy4ny/toxy4ny) · [官网](https://github.com/toxy4ny) · 个人维护
 
 **个人 GitHub 主页配置文件：展示渗透测试/进攻性安全从业者简介**
 
@@ -43,12 +43,12 @@ GitHub 个人主页的 README 配置仓库，内容为个人简介页：自我�
 ```mermaid
 xychart-beta
     title "toxy4ny/toxy4ny 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-12-07", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-12-07 58 → 2026-12-20 59（+1）
+2026-12-07 58 → 2026-12-21 60（+2）
 
 
 ---

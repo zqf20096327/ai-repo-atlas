@@ -1,10 +1,10 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
-**Transfusion 多模态模型（下一词预测+图像扩散）的 PyTorch 复现**
+**MetaAI Transfusion 多模态模型的 PyTorch 复现实现**
 
-对 MetaAI 论文 Transfusion 的 PyTorch 实现：单一多模态模型同时做文本的下一 token 预测与图像生成，本仓库将扩散替换为 flow matching，并尝试扩展到任意数量模态。提供单模态/多模态、图像编解码、批量交错文本+模态采样（sample_many，共享 kv-cache 前向与 odeint 轨迹）、生成起始强制模态、多离散模态注册等用法。以 pip 包发布，示例训练脚本需安装 examples 依赖。
+对 MetaAI 论文《Predict the Next Token and Diffuse Images with One Multi-Modal Model》的 PyTorch 实现，将原论文中的扩散替换为 flow matching，并尝试扩展到任意数量模态。支持语言与连续/离散模态混合注册、图像自动编解码、classifier free guidance、批量交错采样的 sample_many（共享 kv cache 前向与联合 odeint 轨迹）、生成起始模态强制与基于 prefill 的 in-context 示例条件采样，附带多个示例训练脚本。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 单一模型同时支持文本下一 token 预测与图像生成（flow matching 替代扩散）
-- sample_many 并行批量采样交错文本+模态样本，共享 kv-cache 与 odeint 轨迹
-- 支持注册任意混合的离散/连续模态，各模态可带 encoder/decoder
-- 可指定生成起始模态及形状
+- 单模型同时预测文本 token 与生成图像（flow matching 替代扩散）
+- 支持注册任意数量的离散与连续模态，各自可选 encoder/decoder
+- sample_many 批量交错采样，共享 kv cache 前向与联合 odeint 轨迹
+- force_modality_at_start 强制生成起始模态及形状；model.prefill 复用演示视频 KV cache
 
 ## 适用场景
 
-- 训练自己的文本+图像多模态生成模型
-- 研究/复现 Transfusion 与 flow matching 组合
-- 实验注册自定义离散或连续模态
+- 复现或实验 Transfusion 式文本+图像统一多模态训练
+- 搭建自定义多模态（文本/音频/图像/视频/动作序列）生成模型
+- 训练机器人 in-context dexterity 类的动作生成示例
 
 ## 场景标签
 
-`图像生成` `多模态` · 领域:内容生成
+`多模态` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: Pytorch implementation of Transfusion, "Predict the Next Token and Diffuse Images with One Multi-Modal Model", from 
 > L7: In this repo, we will substitute diffusion with flow matching given the success of Flux from Black Forest Labs (but 
+> L139: In addition to language (the default causal discrete stream), you can register any mix of causal discrete (`num_to
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "lucidrains/transfusion-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-06", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-12", "2026-12-21"]
     y-axis "stars" 1411 --> 1415
     line [1412, 1413, 1414, 1414]
 ```
 
-2026-11-21 1,412 → 2026-12-20 1,414（+2）
+2026-11-22 1,412 → 2026-12-21 1,414（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `3a4a308a06ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb65b76d09ed` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mythgram-ai/mythgram-agent
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mythgram-ai/mythgram-agent) · [官网](https://mythgram-ai.github.io/mythgram-agent/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mythgram-ai/mythgram-agent) · [官网](https://mythgram-ai.github.io/mythgram-agent/) · 个人维护
 
 **面向个人用户的通用 AI agent 工作区，本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mythgram-ai/mythgram-agent 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 21 --> 26
-    line [24, 25, 24, 22, 22]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 20 --> 26
+    line [24, 25, 24, 22, 21]
 ```
 
-2026-11-21 24 → 2026-12-20 22（-2）
+2026-11-22 24 → 2026-12-21 21（-3）
 
 
 ---

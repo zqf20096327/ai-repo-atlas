@@ -1,6 +1,6 @@
 # HaoyueQin/dsh-better-reasoning-effort
 
-⭐ 75 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：在官方页面编辑第三方模型的推理力度**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaoyueQin/dsh-better-reasoning-effort 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "HaoyueQin/dsh-better-reasoning-effort 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 68 --> 76
-    line [69, 70, 71, 72, 73, 74, 75]
+    line [69, 70, 71, 72, 73, 74, 75, 74]
 ```
 
-2026-11-21 69 → 2026-12-20 75（+6）
+2026-11-22 69 → 2026-12-21 74（+5）
 
 
 ---

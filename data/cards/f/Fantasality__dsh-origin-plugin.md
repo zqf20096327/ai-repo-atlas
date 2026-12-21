@@ -1,6 +1,6 @@
 # Fantasality/dsh-origin-plugin
 
-⭐ 58 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Fantasality/dsh-origin-plugin) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Fantasality/dsh-origin-plugin) · 个人维护 · 中文 README
 
 **通过 MCP 让 AI 对话驱动本机 OriginLab Origin 科学绘图**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fantasality/dsh-origin-plugin 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 48 --> 59
-    line [49, 50, 51, 52, 53, 54, 57, 58, 58]
+    title "Fantasality/dsh-origin-plugin 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 49 --> 60
+    line [50, 51, 52, 53, 54, 57, 58, 59]
 ```
 
-2026-11-21 49 → 2026-12-20 58（+9）
+2026-11-22 50 → 2026-12-21 59（+9）
 
 
 ---

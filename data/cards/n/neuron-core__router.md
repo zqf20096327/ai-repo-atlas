@@ -46,12 +46,12 @@ Neuron AI 生态的 Composer 包，提供 RouterProvider 组件：实现 AIProvi
 ```mermaid
 xychart-beta
     title "neuron-core/router 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

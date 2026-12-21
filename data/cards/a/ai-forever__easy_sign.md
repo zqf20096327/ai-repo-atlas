@@ -44,13 +44,13 @@ ai-forever（Sber）团队的俄语手语单个手势识别项目：使用在约
 
 ```mermaid
 xychart-beta
-    title "ai-forever/easy_sign 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "ai-forever/easy_sign 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 35 --> 38
-    line [37, 36]
+    line [37, 36, 36]
 ```
 
-2026-11-21 37 → 2026-12-20 36（-1）
+2026-11-22 37 → 2026-12-21 36（-1）
 
 
 ---

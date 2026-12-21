@@ -1,6 +1,6 @@
 # wretcher207/reaper-daemon
 
-⭐ 51 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
 
 **让 AI agent 通过 MCP 驱动 REAPER 做 DAW 混音的桥接服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wretcher207/reaper-daemon 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 35 --> 52
-    line [36, 37, 38, 39, 40, 42, 44, 46, 47, 48, 50, 51]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 36 --> 53
+    line [37, 38, 39, 40, 42, 44, 46, 47, 48, 50, 51, 52]
 ```
 
-2026-11-21 36 → 2026-12-20 51（+15）
+2026-11-22 37 → 2026-12-21 52（+15）
 
 
 ---

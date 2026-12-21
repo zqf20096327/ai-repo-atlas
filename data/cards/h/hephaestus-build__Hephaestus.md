@@ -1,6 +1,6 @@
 # hephaestus-build/Hephaestus
 
-⭐ 24 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
+⭐ 24 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hephaestus-build/Hephaestus) · [官网](https://hephaestus.build) · 组织维护
 
 **面向开发者的 AI 导师：基于 PR/issue 提供工程实践反馈**
 
@@ -47,12 +47,12 @@ Hephaestus 是慕尼黑工业大学开发的开源 AI 导师，读取已连接�
 ```mermaid
 xychart-beta
     title "hephaestus-build/Hephaestus 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-19", "2026-12-04", "2026-12-21"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-19 23 → 2026-12-20 24（+1）
+2026-11-19 23 → 2026-12-21 24（+1）
 
 
 ---

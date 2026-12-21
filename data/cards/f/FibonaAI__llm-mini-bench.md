@@ -1,6 +1,6 @@
 # FibonaAI/llm-mini-bench
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/FibonaAI/llm-mini-bench) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/FibonaAI/llm-mini-bench) · 个人维护
 
 **低成本快速筛查 LLM 能力的 12 任务基准工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FibonaAI/llm-mini-bench 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-13 3 → 2026-12-20 3（+0）
+2026-12-13 3 → 2026-12-21 5（+2）
 
 
 ---

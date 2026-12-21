@@ -1,6 +1,6 @@
 # prajwalvarma14/ai-daily-news-digest
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/prajwalvarma14/ai-daily-news-digest) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/prajwalvarma14/ai-daily-news-digest) · 个人维护
 
 **用 Python、Groq 与 GitHub Actions 自动生成每日新闻简报**
 
@@ -38,6 +38,18 @@
 ## 证据(README 行号)
 
 > L3: **Edition:** December 19, 2026 · 01:36 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nb
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prajwalvarma14/ai-daily-news-digest 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

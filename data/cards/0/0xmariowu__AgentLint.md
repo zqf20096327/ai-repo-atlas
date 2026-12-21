@@ -1,6 +1,6 @@
 # 0xmariowu/AgentLint
 
-⭐ 75 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/AgentLint) · [官网](https://www.agentlint.app/) · 个人维护 · 中文 README
+⭐ 76 · Shell · MIT · 推送 2026-12-06 · [GitHub](https://github.com/0xmariowu/AgentLint) · [官网](https://www.agentlint.app/) · 个人维护 · 中文 README
 
 **面向 AI 编码 Agent 工作流配置的静态检查工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xmariowu/AgentLint 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 67 --> 76
-    line [68, 69, 70, 71, 72, 73, 75, 75]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 67 --> 77
+    line [68, 69, 70, 71, 72, 73, 75, 76]
 ```
 
-2026-11-21 68 → 2026-12-20 75（+7）
+2026-11-22 68 → 2026-12-21 76（+8）
 
 
 ---

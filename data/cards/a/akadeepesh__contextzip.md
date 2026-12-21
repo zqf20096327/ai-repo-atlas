@@ -1,6 +1,6 @@
 # akadeepesh/contextzip
 
-⭐ 37 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护
 
 **CLI 工具：为免费网页版 AI 聊天打包代码库并把修改写回**
 
@@ -46,12 +46,12 @@ contextzip 是一个 CLI/VS Code/MCP 工具，把代码库中相关文件打包�
 ```mermaid
 xychart-beta
     title "akadeepesh/contextzip 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-21"]
     y-axis "stars" 31 --> 38
     line [32, 33, 32, 34, 35, 37, 37]
 ```
 
-2026-11-21 32 → 2026-12-20 37（+5）
+2026-11-22 32 → 2026-12-21 37（+5）
 
 
 ---

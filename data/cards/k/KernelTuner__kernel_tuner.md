@@ -1,6 +1,6 @@
 # KernelTuner/kernel_tuner
 
-⭐ 430 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/KernelTuner/kernel_tuner) · [官网](https://kerneltuner.github.io/kernel_tuner/) · 组织维护
+⭐ 431 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/KernelTuner/kernel_tuner) · [官网](https://kerneltuner.github.io/kernel_tuner/) · 组织维护
 
 **面向 GPU 开发者的内核自动调优工具库**
 
@@ -47,12 +47,12 @@ Python 编写的 GPU 内核自动调优工具：作为外部工具对现有 CUDA
 ```mermaid
 xychart-beta
     title "KernelTuner/kernel_tuner 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 426 --> 431
-    line [427, 428, 429, 430, 430]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 426 --> 432
+    line [427, 428, 429, 430, 431]
 ```
 
-2026-11-21 427 → 2026-12-20 430（+3）
+2026-11-22 427 → 2026-12-21 431（+4）
 
 
 ---

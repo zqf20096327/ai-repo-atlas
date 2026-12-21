@@ -1,6 +1,6 @@
 # Keyvanhardani/mythos-research
 
-⭐ 46 · Shell · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/Keyvanhardani/mythos-research) · [官网](https://doi.org/10.5281/zenodo.19727857) · 个人维护
+⭐ 47 · Shell · Apache-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/Keyvanhardani/mythos-research) · [官网](https://doi.org/10.5281/zenodo.19727857) · 个人维护
 
 **开源 agentic 漏洞发现脚手架：复现 Anthropic Mythos/Glasswing**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Keyvanhardani/mythos-research 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-13", "2026-12-21"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 46, 46]
+    line [46, 47, 46, 47]
 ```
 
-2026-11-21 46 → 2026-12-20 46（+0）
+2026-11-22 46 → 2026-12-21 47（+1）
 
 
 ---

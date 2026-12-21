@@ -1,6 +1,6 @@
 # garritfra/llmtee
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/garritfra/llmtee) · 个人维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/garritfra/llmtee) · 个人维护
 
 **给个人与小团队：自托管 LLM 代理，记录调用成本并设预算上限**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "garritfra/llmtee 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-07", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    title "garritfra/llmtee 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-21 20 → 2026-12-20 23（+3）
+2026-11-22 21 → 2026-12-21 24（+3）
 
 
 ---

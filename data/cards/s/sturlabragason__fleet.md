@@ -1,6 +1,6 @@
 # sturlabragason/fleet
 
-⭐ 9 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sturlabragason/fleet) · [官网](https://sturlabragason.github.io/fleet/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在单个 tmux 窗口中并排运行和监督多个 AI 编码代理**
 
@@ -11,7 +11,7 @@ fleet 是一个 Go 编写的终端工具，在单个 tmux 窗口中并排运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

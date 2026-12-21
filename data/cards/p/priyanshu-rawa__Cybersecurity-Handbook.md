@@ -1,6 +1,6 @@
 # priyanshu-rawa/Cybersecurity-Handbook
 
-⭐ 69 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/priyanshu-rawa/Cybersecurity-Handbook) · [官网](https://cybersecurity-handbook-lake.vercel.app) · 个人维护
+⭐ 70 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/priyanshu-rawa/Cybersecurity-Handbook) · [官网](https://cybersecurity-handbook-lake.vercel.app) · 个人维护
 
 **网络安全学习知识库：400+ 笔记与实验室，可交互知识图谱导航**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "priyanshu-rawa/Cybersecurity-Handbook 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-21 69 → 2026-12-20 69（+0）
+2026-11-22 69 → 2026-12-21 70（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ADITYA-KUMAR-2358/salt-and-story
 
-⭐ 35 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ADITYA-KUMAR-2358/salt-and-story) · [官网](saltandstory.site) · 个人维护
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ADITYA-KUMAR-2358/salt-and-story) · [官网](saltandstory.site) · 个人维护
 
 **把亲属做菜的语音备忘转成可打印食谱并生成纪念食谱书 PDF**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ADITYA-KUMAR-2358/salt-and-story 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 24 --> 36
-    line [26, 25, 26, 27, 28, 29, 32, 33, 35, 35]
+    title "ADITYA-KUMAR-2358/salt-and-story 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 24 --> 38
+    line [25, 26, 27, 28, 29, 32, 33, 35, 37]
 ```
 
-2026-11-21 26 → 2026-12-20 35（+9）
+2026-11-22 25 → 2026-12-21 37（+12）
 
 
 ---

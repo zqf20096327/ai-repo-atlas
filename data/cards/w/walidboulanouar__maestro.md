@@ -1,6 +1,6 @@
 # walidboulanouar/maestro
 
-⭐ 71 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/walidboulanouar/maestro) · [官网](https://maestro.ayautomate.com) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-07-04 · [GitHub](https://github.com/walidboulanouar/maestro) · [官网](https://maestro.ayautomate.com) · 个人维护
 
 **开源 LLM 路由编排层：便宜优先、验证后升级的路由网关**
 
@@ -46,12 +46,12 @@ Maestro 是一个自托管的 LLM 路由/编排服务，自称 Sakana Fugu 的�
 ```mermaid
 xychart-beta
     title "walidboulanouar/maestro 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 66 --> 72
-    line [67, 68, 70, 71, 71]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-17", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 66 --> 73
+    line [67, 68, 70, 71, 72]
 ```
 
-2026-11-21 67 → 2026-12-20 71（+4）
+2026-11-22 67 → 2026-12-21 72（+5）
 
 
 ---

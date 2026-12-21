@@ -1,6 +1,6 @@
 # ErdemOzgen/blackdagger
 
-⭐ 120 · Go · GPL-3.0 · 推送 2026-06-21 · [GitHub](https://github.com/ErdemOzgen/blackdagger) · [官网](https://blackdagger.readthedocs.io/) · 个人维护
+⭐ 120 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ErdemOzgen/blackdagger) · [官网](https://blackdagger.readthedocs.io/) · 个人维护
 
 **面向 DevOps/DevSecOps/CART 的 YAML DAG 工作流编排工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ErdemOzgen/blackdagger 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-29", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-12-15", "2026-12-21"]
     y-axis "stars" 118 --> 122
     line [119, 120, 121, 120, 120]
 ```
 
-2026-11-21 119 → 2026-12-20 120（+1）
+2026-11-22 119 → 2026-12-21 120（+1）
 
 
 ---

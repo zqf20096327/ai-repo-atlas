@@ -1,10 +1,10 @@
 # pbakaus/impeccable
 
-⭐ 128,443 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
+⭐ 128,809 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/pbakaus/impeccable) · [官网](https://impeccable.style) · 个人维护
 
-**给 AI 编程助手提供设计审美词汇与审查命令的工具集**
+**给编码 agent 提供设计词汇与检查技能的工具**
 
-Impeccable 为编码 agent 提供一组设计技能：24 个命令覆盖风格调整（bolder/quieter/polish 等）、设计评审（critique 评分、audit 检查无障碍与性能）和收尾工作（harden/clarify/optimize）。附带一个 slop 检测器：63 条确定性规则识别 AI 生成界面的常见套路（如 Inter 字体滥用、紫蓝渐变），无需 LLM 与 API key，可在 agent 内、CI（GitHub/GitLab SARIF 上传）或 Chrome 扩展中运行。通过 npx 安装，支持 Claude Code、Codex CLI、GitHub Copilot 等 20 种编码工具，另有 git submodule 与手动复制两种安装方式。
+Impeccable 以 agent 技能形式安装到 Claude Code、Codex CLI、GitHub Copilot 等编码工具中，提供 24 条设计命令：Steer 类命令调整界面风格（bolder/quieter/typeset 等），critique 与 audit 分别做 UX 评分与技术质量审计，并含 63 条确定性规则的 slop 检测器（无 LLM、无 API key），可在 agent 内、CI/终端 CLI（含 GitHub/GitLab 报告上传）与 Chrome 扩展三种方式运行。通过 npx 安装，也支持 git submodule、插件市场或手动复制。init 命令生成 PRODUCT.md 供后续命令读取。craft 命令已标记 deprecated。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Impeccable 为编码 agent 提供一组设计技能：24 个命令覆盖风格�
 
 ## 能力要点
 
-- 24 个设计命令：Steer/Review/Finish/Iterate live/Plan 五类
+- 24 条设计命令覆盖风格引导、评审与收尾打磨
 - 63 条确定性 slop 检测规则，无 LLM、无 API key
-- 支持 GitHub code scanning 与 GitLab Code Quality 的 CI 集成
-- 安装器自动为支持的工具配置 design hook，扫描 agent 编辑的每个 UI 文件
+- 检测器可在 agent 内、CI/终端与 Chrome 扩展三种环境运行
+- live 模式在浏览器中选元素并热切换变体，支持 Vite/Next/SvelteKit 等
 
 ## 适用场景
 
-- 让编码 agent 生成界面时避免千篇一律的 AI 风格
-- 在 CI 中对 UI 变更做设计质量门禁
-- 对现有页面跑无障碍与可用性审查并按优先级修复
-- 在浏览器中选中元素实时迭代设计变体
+- 让 AI 生成的网页界面符合明确的设计方向而非默认风格
+- 在 CI 中对 UI 变更做设计/可访问性检查并在 PR 上标注
+- 用 critique/audit 对现有页面组件做可用性与质量审查
 
 ## 场景标签
 
-`代码审查` `提示工程` · 领域:Agent 开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's
+> L11: It installs the skills for your coding tools. No account needed.
 > L15: Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, OpenCode, Google An
-> L31: - **A slop detector.** 63 deterministic rules flag the tells above, plus quality problems like cramped padding and 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pbakaus/impeccable 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 112536 --> 129889
-    line [113982, 114466, 114949, 115636, 116854, 117495, 118014, 118455, 118933, 119706, 120636, 121376, 122024, 122481, 122973, 123627, 124648, 125119, 125535, 125849, 126215, 126728, 127035, 127683, 128077, 128443]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 113032 --> 130243
+    line [114466, 114949, 115636, 116854, 117495, 118014, 118455, 118933, 119706, 120636, 121376, 122024, 122481, 122973, 123627, 124648, 125119, 125535, 125849, 126215, 126728, 127035, 127683, 128077, 128443, 128809]
 ```
 
-2026-11-21 113,982 → 2026-12-20 128,443（+14,461）
+2026-11-22 114,466 → 2026-12-21 128,809（+14,343）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a07340665244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `576784eec267` · [字段定义](../../DATASET.md)*

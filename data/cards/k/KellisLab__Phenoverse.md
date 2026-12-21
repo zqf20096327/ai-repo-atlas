@@ -1,6 +1,6 @@
 # KellisLab/Phenoverse
 
-⭐ 10 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/KellisLab/Phenoverse) · [官网](https://kellislab.github.io/Phenoverse/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KellisLab/Phenoverse) · [官网](https://kellislab.github.io/Phenoverse/) · 组织维护
 
 **单细胞转录组样本表征的可解释深度学习工具**
 
@@ -43,12 +43,12 @@ Phenoverse 是一个以 PyPI 包发布的 Python 工具，用于对单细胞转�
 ```mermaid
 xychart-beta
     title "KellisLab/Phenoverse 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

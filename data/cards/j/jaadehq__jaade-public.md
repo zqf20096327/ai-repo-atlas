@@ -1,6 +1,6 @@
 # jaadehq/jaade-public
 
-⭐ 14 · CSS · 推送 2026-12-17 · [GitHub](https://github.com/jaadehq/jaade-public) · [官网](https://jaade.app) · 组织维护
+⭐ 14 · CSS · 推送 2026-12-20 · [GitHub](https://github.com/jaadehq/jaade-public) · [官网](https://jaade.app) · 组织维护
 
 **本地运行 Claude Code 与 Codex agent 的 macOS 桌面 IDE**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaadehq/jaade-public 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 14（+0）
 
 
 ---

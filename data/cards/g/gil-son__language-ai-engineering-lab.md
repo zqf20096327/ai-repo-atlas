@@ -1,6 +1,6 @@
 # gil-son/language-ai-engineering-lab
 
-⭐ 134 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/gil-son/language-ai-engineering-lab) · 个人维护
+⭐ 135 · Jupyter Notebook · GPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/gil-son/language-ai-engineering-lab) · 个人维护
 
 **语言 AI 工程学习路径仓库：从 NLP 基础到生产系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gil-son/language-ai-engineering-lab 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 129 --> 135
-    line [130, 132, 133, 134, 134]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-21"]
+    y-axis "stars" 129 --> 136
+    line [130, 132, 133, 134, 135]
 ```
 
-2026-11-21 130 → 2026-12-20 134（+4）
+2026-11-22 130 → 2026-12-21 135（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # lets-mica/mica-ai
 
-⭐ 35 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lets-mica/mica-ai) · [官网](https://www.dreamlu.net) · 组织维护 · 中文 README
+⭐ 35 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lets-mica/mica-ai) · [官网](https://www.dreamlu.net) · 组织维护 · 中文 README
 
 **给 Java 工程师的纯 ONNX Runtime AI 推理库，免 Python 集成识别能力**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lets-mica/mica-ai 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
     y-axis "stars" 32 --> 36
     line [33, 35, 35]
 ```
 
-2026-11-21 33 → 2026-12-20 35（+2）
+2026-11-22 33 → 2026-12-21 35（+2）
 
 
 ---

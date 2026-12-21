@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "KentoNishi/awesome-all-you-need-papers 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-21 162 → 2026-12-20 162（+0）
+2026-11-22 162 → 2026-12-21 162（+0）
 
 
 ---

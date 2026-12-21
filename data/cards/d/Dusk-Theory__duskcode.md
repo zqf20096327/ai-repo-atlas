@@ -1,6 +1,6 @@
 # Dusk-Theory/duskcode
 
-⭐ 10 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Dusk-Theory/duskcode) · [官网](https://dusk-theory.github.io/duskcode/) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Dusk-Theory/duskcode) · [官网](https://dusk-theory.github.io/duskcode/) · 组织维护
 
 **Rust 开源编码 agent：桌面/终端/浏览器三客户端，接任意模型**
 
@@ -41,6 +41,18 @@
 > L3:  An open-source coding agent in Rust.
 > L4:  The same chats in a native desktop app, a terminal and a browser, with the model provider you choose.
 > L83: |Custom|The address of any server that speaks the OpenAI Chat Completions API, and its key if it has one. OpenAI's 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dusk-Theory/duskcode 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-20 10 → 2026-12-21 12（+2）
 
 
 ---

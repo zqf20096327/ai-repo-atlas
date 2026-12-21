@@ -41,6 +41,18 @@
 > L57: |写剧本|Harness 当前模型（默认，不用填 Key）；或自己的 DeepSeek / 智谱 / 硅基流动 / OpenAI 兼容接口|
 > L91: 不装 Harness 也能用完整的工作台。Node.js 18 以上：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qingshui59/dsh-drama-board 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e22f9c892b12` · [字段定义](../../DATASET.md)*

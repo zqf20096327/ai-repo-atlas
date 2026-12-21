@@ -1,6 +1,6 @@
 # maikotrindade/mobile-tester-agent
 
-⭐ 118 · Kotlin · MIT · 推送 2026-05-28 · [GitHub](https://github.com/maikotrindade/mobile-tester-agent) · [官网](https://maikotrindade.com/ai/kotlin/android/development/agents/2025/08/19/building-agentic-ai-mobile-tester-koog-kotlin.html) · 个人维护
+⭐ 119 · Kotlin · MIT · 推送 2026-05-28 · [GitHub](https://github.com/maikotrindade/mobile-tester-agent) · [官网](https://maikotrindade.com/ai/kotlin/android/development/agents/2025/08/19/building-agentic-ai-mobile-tester-koog-kotlin.html) · 个人维护
 
 **用自然语言驱动 Android/iOS 真机自动测试的 LLM agent 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maikotrindade/mobile-tester-agent 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 99 --> 119
-    line [100, 103, 108, 112, 113, 114, 115, 116, 118, 118]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 99 --> 120
+    line [100, 103, 108, 112, 113, 114, 115, 116, 118, 119]
 ```
 
-2026-11-21 100 → 2026-12-20 118（+18）
+2026-11-22 100 → 2026-12-21 119（+19）
 
 
 ---

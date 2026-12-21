@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mbeijen/andrej-karpathy-skills-cursor-vscode 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-06", "2026-12-20"]
+    title "mbeijen/andrej-karpathy-skills-cursor-vscode 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-06", "2026-12-20", "2026-12-21"]
     y-axis "stars" 272 --> 276
-    line [275, 274, 273, 274]
+    line [275, 274, 273, 274, 274]
 ```
 
-2026-11-21 275 → 2026-12-20 274（-1）
+2026-11-22 275 → 2026-12-21 274（-1）
 
 
 ---

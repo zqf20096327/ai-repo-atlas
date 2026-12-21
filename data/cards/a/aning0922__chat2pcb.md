@@ -1,6 +1,6 @@
 # aning0922/chat2pcb
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
+⭐ 33 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
 
 **让 AI agent 为嘉立创 EDA 生成可编辑原理图与 PCB 布线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aning0922/chat2pcb 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 8 --> 32
-    line [10, 25, 30]
+    title "aning0922/chat2pcb 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 8 --> 35
+    line [10, 25, 30, 33]
 ```
 
-2026-12-18 10 → 2026-12-20 30（+20）
+2026-12-18 10 → 2026-12-21 33（+23）
 
 
 ---

@@ -1,6 +1,6 @@
 # WestWaters/pollard-weights
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/WestWaters/pollard-weights) · [官网](Pollard.app) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/WestWaters/pollard-weights) · [官网](Pollard.app) · 个人维护
 
 **按目标设备内存测量并构建量化模型的工具链**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WestWaters/pollard-weights 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-21 34 → 2026-12-20 34（+0）
+2026-11-22 34 → 2026-12-21 35（+1）
 
 
 ---

@@ -46,12 +46,12 @@ tidyAML 是构建在 tidymodels 生态之上的 R 包，面向使用 tidyverse �
 ```mermaid
 xychart-beta
     title "spsanderson/tidyAML 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-21 69 → 2026-12-20 69（+0）
+2026-11-22 69 → 2026-12-21 69（+0）
 
 
 ---

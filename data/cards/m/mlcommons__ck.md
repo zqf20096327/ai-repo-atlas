@@ -1,6 +1,6 @@
 # mlcommons/ck
 
-⭐ 651 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlcommons/ck) · [官网](https://cTuning.ai/project/cmeta) · 组织维护
+⭐ 652 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/mlcommons/ck) · [官网](https://cTuning.ai/project/cmeta) · 组织维护
 
 **MLCommons 维护的 ML/MLOps 自动化框架，自动化运行与基准测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mlcommons/ck 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 648 --> 652
-    line [649, 650, 651, 651]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 648 --> 653
+    line [649, 650, 651, 652]
 ```
 
-2026-11-21 649 → 2026-12-20 651（+2）
+2026-11-22 649 → 2026-12-21 652（+3）
 
 
 ---

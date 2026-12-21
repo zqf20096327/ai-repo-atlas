@@ -1,6 +1,6 @@
 # The127/aibox
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The127/aibox) · [官网](https://the127.github.io/aibox/) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/The127/aibox) · [官网](https://the127.github.io/aibox/) · 组织维护
 
 **在安全微虚拟机中运行 Claude Code 的沙箱工具**
 
@@ -46,12 +46,12 @@ aibox 把 Claude Code 放进一个小型虚拟机里运行：VM 有独立内核�
 ```mermaid
 xychart-beta
     title "The127/aibox 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

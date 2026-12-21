@@ -1,6 +1,6 @@
 # abdel-darwish-27/bambu-cloud-mcp
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
+⭐ 59 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/abdel-darwish-27/bambu-cloud-mcp) · 个人维护
 
 **让 AI 助手在云模式下搜索、切片并打印 Bambu 打印机的 MCP server**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "abdel-darwish-27/bambu-cloud-mcp 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 44 --> 57
-    line [45, 50, 56]
+    title "abdel-darwish-27/bambu-cloud-mcp 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 44 --> 60
+    line [45, 50, 56, 59]
 ```
 
-2026-12-18 45 → 2026-12-20 56（+11）
+2026-12-18 45 → 2026-12-21 59（+14）
 
 
 ---

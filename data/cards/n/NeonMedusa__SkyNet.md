@@ -1,6 +1,6 @@
 # NeonMedusa/SkyNet
 
-⭐ 14 · Zig · MIT · 推送 2026-11-10 · [GitHub](https://github.com/NeonMedusa/SkyNet) · 个人维护 · 中文 README
+⭐ 14 · Zig · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NeonMedusa/SkyNet) · 个人维护 · 中文 README
 
 **Zig 编写的终端 AI 编码助手，单静态二进制无运行时**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NeonMedusa/SkyNet 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-21"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-21 12 → 2026-12-20 14（+2）
+2026-11-22 12 → 2026-12-21 14（+2）
 
 
 ---

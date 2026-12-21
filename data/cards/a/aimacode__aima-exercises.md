@@ -1,10 +1,10 @@
 # aimacode/aima-exercises
 
-⭐ 1,113 · TeX · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 1,113 · TeX · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aimacode/aima-exercises) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**AIMA 教材习题的在线集与社区答案站点**
+**《人工智能：现代方法》教材习题集在线站点与源码**
 
-Russell 与 Norvig 教材《人工智能：现代方法》的习题在线站点源码，托管于 GitHub Pages 并收录社区答案；习题按第 3 版 26 章与第 4 版 28 章组织，第 4 版新增习题以名称索引（如 Exercise 6.NARY）供站内搜索框检索。仓库含 LaTeX 源、Markdown 习题页、图片与交叉引用数据，并提供本地构建方式：安装 Ruby 与 Bundler 后以 Jekyll 运行。
+收录 Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》的习题，按第 3 版 26 章与第 4 版 28 章组织，含社区提交的答案，站点发布在 GitHub Pages。第 4 版纸质书不印习题，仅以名称引用，站点搜索框接受此类名称检索。仓库以 LaTeX 源码与生成的 Markdown/Jekyll 页面组织，本地可用 Ruby+Bundler 构建。维护者为 aimacode 社区，含 Peter Norvig 本人。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Russell 与 Norvig 教材《人工智能：现代方法》的习题在线站点�
 
 ## 能力要点
 
-- 按第 3 版 26 章 / 第 4 版 28 章组织的习题集合
-- 收录社区提交的习题答案
-- 第 4 版新增习题支持按名称（如 Exercise 6.NARY）搜索
-- 提供 Ruby/Bundler + Jekyll 的本地构建路径
+- 按第 3 版 26 章/第 4 版 28 章组织的教材习题全文
+- 收录社区答案（communityanswer.md）
+- 提供 LaTeX 源码与生成页面的完整目录结构
+- 支持第 4 版按名称引用的习题（如 Exercise 6.NARY）检索
 
 ## 适用场景
 
-- 配套 AIMA 教材自学或授课时查阅章节习题
-- 查看并提交社区对习题的解答
-- 本地部署习题站点用于离线浏览
+- 查阅 AIMA 教材某章的习题原文与社区答案
+- 为第 4 版中以名称引用的习题定位在线内容
+- 为教材习题贡献答案或新增/移动习题
 
 ## 场景标签
 
@@ -45,13 +45,13 @@ Russell 与 Norvig 教材《人工智能：现代方法》的习题在线站点�
 ```mermaid
 xychart-beta
     title "aimacode/aima-exercises 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-21"]
     y-axis "stars" 1110 --> 1114
     line [1112, 1111, 1112, 1113, 1113]
 ```
 
-2026-11-30 1,112 → 2026-12-20 1,113（+1）
+2026-11-30 1,112 → 2026-12-21 1,113（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a2baded2bb9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fdd9cd3f4175` · [字段定义](../../DATASET.md)*

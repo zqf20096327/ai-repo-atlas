@@ -1,6 +1,6 @@
 # DresdenGman/DresdenGman
 
-⭐ 25 · 推送 2026-12-15 · [GitHub](https://github.com/DresdenGman/DresdenGman) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **可信机器学习方向学生的个人项目档案：预测不确定性校准研究**
 

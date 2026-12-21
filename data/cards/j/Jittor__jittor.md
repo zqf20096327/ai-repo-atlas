@@ -1,10 +1,10 @@
 # Jittor/jittor
 
-⭐ 3,241 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
+⭐ 3,241 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Jittor/jittor) · [官网](https://cg.cs.tsinghua.edu.cn/jittor/) · 组织维护 · 中文 README
 
-**研究者的 JIT 编译深度学习框架，含自动微分训练**
+**基于即时编译与元算子的深度学习框架**
 
-基于即时编译与元算子的深度学习框架，提供 Python 动态图、自动微分与神经网络接口，按需编译算子执行。面向模型研究与训练用户，可选 jittor-compat 提供 Torch 风格接口。支持 CPU/CUDA/昇腾 NPU 多后端；本机编译内核，需 Python、C++ 编译器与 OpenMP，首次运行构建缓存可能耗时数分钟至 10-20 分钟。vLLM、Transformers 等下游集成由 JittorEcosystem 仓库维护。
+Jittor 提供 Python 动态图、自动微分和神经网络接口，基于 JIT 编译按需编译算子，核心由 C++ 实现并经 Python 调用。支持 CPU 与 CUDA 后端，平台说明中列出对昇腾 NPU 的覆盖范围差异；另有可选的 jittor-compat 提供 Torch 风格接口。安装需 Git、支持 OpenMP 的 C++ 编译器，首次运行编译核心与内核并复用缓存，GPU 需自备 NVIDIA 驱动与 CUDA 工具链。面向需要训练或推理模型的开发者与研究者。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- JIT 编译与元算子机制的深度学习框架，含自动微分与 nn 接口
-- jittor-compat 提供 Torch 风格兼容前端
-- CUDA 环境可通过 pip extras 一键安装（含 cuBLAS/cuDNN/NCCL）
-- 支持昇腾 NPU 后端
+- 基于 JIT 编译与元算子的执行机制，按实际计算需求编译算子
+- 提供 Python 动态图、自动微分与神经网络接口
+- 可选 jittor-compat 提供 Torch 风格兼容前端
+- 支持 CPU、CUDA、昇腾 NPU 等计算硬件（功能覆盖各有差异）
 
 ## 适用场景
 
-- 编写和训练自己的深度学习模型
-- 在 CUDA GPU 或昇腾 NPU 上运行训练与推理
-- 用 Torch 风格接口迁移现有模型代码
+- 用原生 Jittor API 编写并训练深度学习模型
+- 将依赖 import torch 的项目迁移到 jittor-compat 接口
+- 在 CUDA GPU 或昇腾 NPU 上执行模型训练与推理
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L7: **基于即时编译与元算子的深度学习框架。**
 > L9: Jittor 提供 Python 动态图、自动微分和神经网络接口，按实际计算需求编译算子。
-> L145: vLLM、Transformers、verl 等下游集成在
+> L28: |Jittor 核心|张量、自动微分、模型训练、JIT 编译与设备执行|快速开始|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Jittor/jittor 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-21"]
     y-axis "stars" 3240 --> 3244
     line [3242, 3241, 3242, 3243, 3242, 3241, 3241]
 ```
 
-2026-11-21 3,242 → 2026-12-20 3,241（-1）
+2026-11-22 3,242 → 2026-12-21 3,241（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `14209c6dae5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d29959f8b3a6` · [字段定义](../../DATASET.md)*

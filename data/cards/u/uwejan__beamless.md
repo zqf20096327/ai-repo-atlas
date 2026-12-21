@@ -1,6 +1,6 @@
 # uwejan/beamless
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/uwejan/beamless) · [官网](https://docs.rs/tokio-actors) · 个人维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/uwejan/beamless) · [官网](https://docs.rs/beamless) · 个人维护
 
 **Rust 开发者的 OTP 风格 actor 运行时库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uwejan/beamless 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-21"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-12-10 30 → 2026-12-20 29（-1）
+2026-12-10 30 → 2026-12-21 29（-1）
 
 
 ---

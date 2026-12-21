@@ -1,6 +1,6 @@
 # NVIDIA/cudnn-frontend
 
-⭐ 1,029 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
+⭐ 1,029 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NVIDIA/cudnn-frontend) · [官网](https://docs.nvidia.com/deeplearning/cudnn/latest/) · 组织维护
 
 **NVIDIA cuDNN 库的 C++/Python 前端接口，供开发者在 Hopper/Blackwell GPU 上构建和运行深度学习算子子图**
 
@@ -46,13 +46,13 @@ cuDNN Frontend 提供头文件式 C++ API 与基于 nanobind 的 Python 接口�
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/cudnn-frontend 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 1005 --> 1031
-    line [1007, 1008, 1009, 1011, 1014, 1016, 1017, 1021, 1023, 1025, 1026, 1028, 1027, 1029, 1029]
+    title "NVIDIA/cudnn-frontend 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 1006 --> 1031
+    line [1008, 1009, 1011, 1014, 1016, 1017, 1021, 1023, 1025, 1026, 1028, 1027, 1029, 1029]
 ```
 
-2026-11-21 1,007 → 2026-12-20 1,029（+22）
+2026-11-22 1,008 → 2026-12-21 1,029（+21）
 
 
 ---

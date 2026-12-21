@@ -1,6 +1,6 @@
 # Powerdaalembic/LocalAI-VRAMReadyCheck
 
-⭐ 24 · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Powerdaalembic/LocalAI-VRAMReadyCheck) · 个人维护
+⭐ 23 · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Powerdaalembic/LocalAI-VRAMReadyCheck) · 个人维护
 
 **检测 Windows PC 能否本地运行 Ollama/LM Studio/ComfyUI 并推荐模型规格**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Powerdaalembic/LocalAI-VRAMReadyCheck 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 23 --> 34
-    line [33, 24, 24]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 22 --> 34
+    line [33, 24, 23]
 ```
 
-2026-11-25 33 → 2026-12-20 24（-9）
+2026-11-25 33 → 2026-12-21 23（-10）
 
 
 ---

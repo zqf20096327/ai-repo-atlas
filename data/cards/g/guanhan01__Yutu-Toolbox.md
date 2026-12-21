@@ -1,6 +1,6 @@
 # guanhan01/Yutu-Toolbox
 
-⭐ 11 · Kotlin · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/guanhan01/Yutu-Toolbox) · [官网](https://github.com/guanhan01/Yutu-Toolbox#readme) · 个人维护 · 中文 README
+⭐ 12 · Kotlin · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/guanhan01/Yutu-Toolbox) · [官网](https://github.com/guanhan01/Yutu-Toolbox#readme) · 个人维护 · 中文 README
 
 **手机上的 AI Agent：自然语言调用 100+ 工具操作本机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guanhan01/Yutu-Toolbox 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-29", "2026-11-06", "2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 7, 6, 10, 11, 11]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-29", "2026-11-06", "2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 7, 6, 10, 11, 12]
 ```
 
-2026-10-18 5 → 2026-12-20 11（+6）
+2026-10-18 5 → 2026-12-21 12（+7）
 
 
 ---

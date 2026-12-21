@@ -1,6 +1,6 @@
 # NimbleBrainInc/nimblebrain
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
 
 **自托管 agent 运行时：部署 MCP 应用与定时多代理自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NimbleBrainInc/nimblebrain 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-21"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 29, 29]
 ```
 
-2026-11-21 28 → 2026-12-20 29（+1）
+2026-11-22 28 → 2026-12-21 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EratoLab/erato
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/EratoLab/erato) · [官网](https://erato.chat/) · 组织维护
 
 **可自托管部署的开源 AI 平台，面向企业内部运行 LLM 应用**
 
@@ -45,12 +45,12 @@ Erato 是一个以 Rust 实现的开源 AI 平台，定位为自托管部署场�
 ```mermaid
 xychart-beta
     title "EratoLab/erato 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-21 19 → 2026-12-20 21（+2）
+2026-11-22 19 → 2026-12-21 21（+2）
 
 
 ---

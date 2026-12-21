@@ -1,6 +1,6 @@
 # Hsuant/LifeLens
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hsuant/LifeLens) · 个人维护 · 中文 README
+⭐ 42 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/Hsuant/LifeLens) · 个人维护 · 中文 README
 
 **为学习者提供携程/去哪儿旅游数据爬取与评论采集工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hsuant/LifeLens 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-21"]
     y-axis "stars" 40 --> 44
-    line [41, 42, 43, 41, 41]
+    line [41, 42, 43, 41, 42]
 ```
 
-2026-11-21 41 → 2026-12-20 41（+0）
+2026-11-22 41 → 2026-12-21 42（+1）
 
 
 ---

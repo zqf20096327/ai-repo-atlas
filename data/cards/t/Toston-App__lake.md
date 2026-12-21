@@ -1,6 +1,6 @@
 # Toston-App/lake
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Toston-App/lake) · [官网](https://toston.app) · 组织维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Toston-App/lake) · [官网](https://toston.app) · 组织维护
 
 **开源个人理财管理器后端，通过 WhatsApp 记账并提供 AI 洞察**
 
@@ -46,12 +46,12 @@ Toston（原 Cleverbill.ing）的后端服务：记录支出、收入与转账�
 ```mermaid
 xychart-beta
     title "Toston-App/lake 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 24（+1）
 
 
 ---

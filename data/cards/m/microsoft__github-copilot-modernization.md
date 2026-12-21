@@ -1,6 +1,6 @@
 # microsoft/github-copilot-modernization
 
-⭐ 56 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/microsoft/github-copilot-modernization) · 组织维护
+⭐ 57 · JavaScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/microsoft/github-copilot-modernization) · 组织维护
 
 **给开发者的 Copilot CLI 插件：自动化 Java/.NET 应用现代化**
 
@@ -47,12 +47,12 @@ GitHub Copilot CLI 的插件，以多 agent 编排（orchestrator→coordinator�
 ```mermaid
 xychart-beta
     title "microsoft/github-copilot-modernization 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-21 56 → 2026-12-20 56（+0）
+2026-11-22 56 → 2026-12-21 57（+1）
 
 
 ---

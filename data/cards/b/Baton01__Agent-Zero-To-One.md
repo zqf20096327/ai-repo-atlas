@@ -1,6 +1,6 @@
 # Baton01/Agent-Zero-To-One
 
-⭐ 25 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/Baton01/Agent-Zero-To-One) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/Baton01/Agent-Zero-To-One) · 个人维护 · 中文 README
 
 **0 基础到能交付 Agent 的 17 章渐进教程与实践系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Baton01/Agent-Zero-To-One 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-20"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    title "Baton01/Agent-Zero-To-One 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-21 23 → 2026-12-20 25（+2）
+2026-11-22 23 → 2026-12-21 26（+3）
 
 
 ---

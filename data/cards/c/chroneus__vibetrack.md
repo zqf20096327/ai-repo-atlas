@@ -47,12 +47,12 @@ vibetrack 是一个 Python 实验追踪库，用 TensorBoard 兼容的 SummaryWr
 ```mermaid
 xychart-beta
     title "chroneus/vibetrack 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-21 29 → 2026-12-20 30（+1）
+2026-11-22 29 → 2026-12-21 30（+1）
 
 
 ---

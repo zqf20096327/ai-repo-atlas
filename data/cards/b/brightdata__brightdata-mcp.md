@@ -1,10 +1,10 @@
 # brightdata/brightdata-mcp
 
-⭐ 2,811 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
+⭐ 2,811 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/brightdata/brightdata-mcp) · [官网](https://brightdata.com/) · 组织维护
 
-**给 AI agent 和 LLM 提供网页搜索、抓取与浏览器自动化的 MCP 服务器**
+**给 AI 代理提供网络搜索、抓取与浏览器自动化的 MCP 服务器**
 
-Bright Data 提供的 MCP 服务器，向 AI agent、coding agent 与聊天助手暴露 33 个工具，覆盖网页搜索（Bing/Google 结果结构化输出）、任意 URL 转 Markdown/HTML/JSON-LD 抓取、1,200+ 预置爬虫的结构化数据抽取（Amazon、LinkedIn、TikTok 等）、远程浏览器自动化以及向 ChatGPT 发送 prompt 收集回答。提供托管远程服务器（URL 即用）与本地 `npx @brightdata/mcp` 两种部署方式。免费层每月 5,000 次请求，超出按量计费；工具可按分组加载以减少 agent 上下文占用。
+Bright Data 的 MCP 服务器，向 AI 代理和 LLM 客户端开放 33 个工具：Bing/Google 结构化搜索、任意 URL 转 Markdown/JSON、1,200+ 预构建爬虫的结构化数据提取、远程浏览器自动化、企业/人物检索，以及向 ChatGPT 发送 prompt 收集回答。支持托管远程服务器（一个 URL 即用）与本地 npx 实例两种部署方式。免费层每月 5,000 次请求，超出后按量付费；页面超过 40,000 字符需分页读取，抓取工具不渲染 JavaScript。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Bright Data 提供的 MCP 服务器，向 AI agent、coding agent 与聊天助�
 
 ## 能力要点
 
-- 33 个工具覆盖搜索、抓取、结构化抽取与浏览器自动化
-- 托管远程服务器与本地 npx 两种部署方式
-- 1,200+ 预置爬虫返回 JSON，无需解析 HTML
-- GROUPS/TOOLS 参数按需加载工具以减少上下文
+- 33 个 MCP 工具覆盖搜索、抓取、结构化数据与浏览器自动化
+- 1,200+ 预构建爬虫（Amazon、LinkedIn、TikTok、npm、PyPI 等）返回结构化 JSON
+- 托管远程服务器（URL 接入）与本地 `npx @brightdata/mcp` 两种部署
+- 远程浏览器工具处理需 JavaScript 或交互的页面
 
 ## 适用场景
 
-- 让 agent 用实时网页数据回答问题而非依赖训练数据
-- 以结构化 JSON 读取电商产品价格与评论数据
-- 替换 agent 内置的 fetch/search 工具，处理需要 JavaScript 的页面
-- 采集 npm/PyPI/GitHub 包与仓库元数据辅助编码
+- 让 AI 代理用实时网络数据回答问题而非训练数据
+- 以结构化 JSON 读取电商产品价格、库存与评论
+- 为编码代理按需获取 npm/PyPI 包与 GitHub 仓库信息
+- 监控社交平台上的账号、帖子与互动数据
 
 ## 场景标签
 
@@ -46,14 +46,14 @@ Bright Data 提供的 MCP 服务器，向 AI agent、coding agent 与聊天助�
 
 ```mermaid
 xychart-beta
-    title "brightdata/brightdata-mcp 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2725 --> 2818
-    line [2732, 2733, 2734, 2738, 2739, 2740, 2741, 2770, 2800, 2801, 2802, 2803, 2805, 2806, 2808, 2811, 2811]
+    title "brightdata/brightdata-mcp 星数(近 16 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2726 --> 2818
+    line [2733, 2734, 2738, 2739, 2740, 2741, 2770, 2800, 2801, 2802, 2803, 2805, 2806, 2808, 2811, 2811]
 ```
 
-2026-11-21 2,732 → 2026-12-20 2,811（+79）
+2026-11-22 2,733 → 2026-12-21 2,811（+78）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `673adac3fbff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7b019658994e` · [字段定义](../../DATASET.md)*

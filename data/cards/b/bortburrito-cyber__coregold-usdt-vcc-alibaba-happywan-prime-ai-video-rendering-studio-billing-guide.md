@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 9 --> 53
     line [12, 15, 43, 50, 50]
 ```
 
-2026-12-16 12 → 2026-12-20 50（+38）
+2026-12-16 12 → 2026-12-21 50（+38）
 
 
 ---

@@ -1,6 +1,6 @@
 # panaversity/ksor
 
-⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
+⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
 
 **构建受治理权威知识记录的开源框架，供人与 AI agent 共用**
 
@@ -45,12 +45,12 @@ KSoR 是一个 vendor-neutral 的知识基础设施 SDK，面向企业和教育�
 ```mermaid
 xychart-beta
     title "panaversity/ksor 星数(近 7 点)"
-    x-axis ["2026-11-13", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-14", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-16", "2026-12-21"]
     y-axis "stars" 225 --> 238
     line [235, 236, 226, 235, 236, 237, 237]
 ```
 
-2026-11-13 235 → 2026-12-20 237（+2）
+2026-11-14 235 → 2026-12-21 237（+2）
 
 
 ---

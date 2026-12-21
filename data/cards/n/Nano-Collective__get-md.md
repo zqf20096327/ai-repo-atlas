@@ -1,6 +1,6 @@
 # Nano-Collective/get-md
 
-⭐ 97 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Nano-Collective/get-md) · [官网](https://docs.nanocollective.org/get-md/) · 组织维护
+⭐ 97 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Nano-Collective/get-md) · [官网](https://docs.nanocollective.org/get-md/) · 组织维护
 
 **HTML/PDF/DOCX 转 Markdown 库，为 LLM 输入优化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nano-Collective/get-md 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
     y-axis "stars" 95 --> 98
     line [96, 97, 97]
 ```
 
-2026-11-21 96 → 2026-12-20 97（+1）
+2026-11-22 96 → 2026-12-21 97（+1）
 
 
 ---

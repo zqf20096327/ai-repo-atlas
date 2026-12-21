@@ -1,6 +1,6 @@
 # shrec/AIWorkHub
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/shrec/AIWorkHub) · [官网](https://shrec.github.io/AIWorkHub/) · 组织维护
 
 **本地优先的多模型 AI 编码 agent 控制平面（VS Code/MCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shrec/AIWorkHub 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

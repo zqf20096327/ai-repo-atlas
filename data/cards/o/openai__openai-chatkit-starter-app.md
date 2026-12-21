@@ -1,6 +1,6 @@
 # openai/openai-chatkit-starter-app
 
-⭐ 901 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
+⭐ 902 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
 **OpenAI ChatKit 集成的入门示例应用模板**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "openai/openai-chatkit-starter-app 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 897 --> 902
-    line [898, 899, 900, 899, 900, 901]
+    title "openai/openai-chatkit-starter-app 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 897 --> 903
+    line [898, 899, 900, 899, 900, 901, 902]
 ```
 
-2026-11-21 898 → 2026-12-20 901（+3）
+2026-11-22 898 → 2026-12-21 902（+4）
 
 
 ---

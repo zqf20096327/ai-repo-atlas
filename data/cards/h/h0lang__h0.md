@@ -41,6 +41,18 @@ H0 是一门定位为 AI agent 而非人类使用的原生编程语言：使用�
 > L132: H0 uses positional registers, flat 1-line-per-section Tape, and **Unicode's 11,172-syllable Hangul block** (`U+AC0
 > L184: 1. **Zero-Dependency Native MCP Servers & Agent Micro-Tools**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "h0lang/h0 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b21ced480921` · [字段定义](../../DATASET.md)*

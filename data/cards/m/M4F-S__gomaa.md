@@ -1,6 +1,6 @@
 # M4F-S/gomaa
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/M4F-S/gomaa) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/M4F-S/gomaa) · 个人维护
 
 **给 AI Agent 提供持久化分层记忆的 MCP 记忆引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "M4F-S/gomaa 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-16", "2026-12-21"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-21 34 → 2026-12-20 36（+2）
+2026-11-22 34 → 2026-12-21 36（+2）
 
 
 ---

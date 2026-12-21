@@ -1,6 +1,6 @@
 # Nanbeige/venus
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Nanbeige/venus) · 组织维护 · 中文 README
 
 **基于 slime 的后训练与 agentic RL 扩展框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nanbeige/venus 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7, 7]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 6, 7, 8]
 ```
 
-2026-12-13 3 → 2026-12-20 7（+4）
+2026-12-13 3 → 2026-12-21 8（+5）
 
 
 ---

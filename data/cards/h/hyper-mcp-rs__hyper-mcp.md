@@ -1,6 +1,6 @@
 # hyper-mcp-rs/hyper-mcp
 
-⭐ 885 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/hyper-mcp-rs/hyper-mcp) · 组织维护
+⭐ 885 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/hyper-mcp-rs/hyper-mcp) · 组织维护
 
 **通过 WebAssembly 插件扩展能力的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyper-mcp-rs/hyper-mcp 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-17", "2026-12-21"]
     y-axis "stars" 882 --> 886
     line [885, 883, 884, 885, 885]
 ```
 
-2026-11-21 885 → 2026-12-20 885（+0）
+2026-11-22 885 → 2026-12-21 885（+0）
 
 
 ---

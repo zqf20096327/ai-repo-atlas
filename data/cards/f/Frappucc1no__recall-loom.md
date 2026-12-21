@@ -1,6 +1,6 @@
 # Frappucc1no/recall-loom
 
-⭐ 151 · Python · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Frappucc1no/recall-loom) · [官网](https://recallloom.error9pm.com) · 个人维护 · 中文 README
+⭐ 152 · Python · Apache-2.0 · 推送 2026-08-06 · [GitHub](https://github.com/Frappucc1no/recall-loom) · [官网](https://recallloom.error9pm.com) · 个人维护 · 中文 README
 
 **跨 AI 工具的文件化项目记忆层，保存项目状态与决策**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Frappucc1no/recall-loom 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-12", "2026-12-21"]
     y-axis "stars" 150 --> 154
-    line [153, 152, 151, 151]
+    line [153, 152, 151, 152]
 ```
 
-2026-11-21 153 → 2026-12-20 151（-2）
+2026-11-22 153 → 2026-12-21 152（-1）
 
 
 ---

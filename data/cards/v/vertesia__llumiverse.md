@@ -1,6 +1,6 @@
 # vertesia/llumiverse
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vertesia/llumiverse) · 组织维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/vertesia/llumiverse) · 组织维护
 
 **Node.js/Bun 的 LLM 统一驱动库：零改动切换多家提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vertesia/llumiverse 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-21 30 → 2026-12-20 30（+0）
+2026-11-22 30 → 2026-12-21 30（+0）
 
 
 ---

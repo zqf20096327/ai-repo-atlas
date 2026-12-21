@@ -1,6 +1,6 @@
 # krika2810/agent-trace
 
-⭐ 8 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/krika2810/agent-trace) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Claude Code 追踪插件：逐条展示模型请求与工具调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

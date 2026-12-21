@@ -1,6 +1,6 @@
 # modal-labs/loom
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/modal-labs/loom) · 组织维护
 
 **面向 Spindle 的多 LoRA 分布式 LLM 训练库**
 
@@ -40,6 +40,18 @@
 
 > L3: Loom is a lightweight, fast LLM training library for Spindle focused on multi-LoRA.
 > L39: Loom is the native and best-supported backend for Spindle, an open-source Tinker-compatible API that you can self h
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "modal-labs/loom 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-20 4 → 2026-12-21 6（+2）
 
 
 ---

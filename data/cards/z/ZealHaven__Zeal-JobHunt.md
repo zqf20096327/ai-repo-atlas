@@ -41,6 +41,18 @@
 > L6: Self-hosted job-hunting assistant. It fetches vacancies from public job boards, scores them against your own master 
 > L17: - **Per-account AI providers** — OpenAI- or Anthropic-compatible API keys or an `opencode auth export` bundle, stor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZealHaven/Zeal-JobHunt 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ecc16b25705d` · [字段定义](../../DATASET.md)*

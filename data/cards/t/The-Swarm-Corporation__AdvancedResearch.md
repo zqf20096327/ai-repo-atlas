@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/AdvancedResearch
 
-⭐ 40 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/The-Swarm-Corporation/AdvancedResearch) · [官网](https://swarms.ai) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/The-Swarm-Corporation/AdvancedResearch) · [官网](https://swarms.ai) · 组织维护
 
 **基于 swarms 的多智能体研究报告生成库：主脑规划、子代理检索、引用核验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/AdvancedResearch 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-21 39 → 2026-12-20 40（+1）
+2026-11-22 39 → 2026-12-21 41（+2）
 
 
 ---

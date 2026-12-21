@@ -1,6 +1,6 @@
 # dafaaifiando/skydive-fold
 
-⭐ 5 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dafaaifiando/skydive-fold) · 个人维护
+⭐ 15 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dafaaifiando/skydive-fold) · 个人维护
 
 **面向 Galaxy Z Fold 7 的免 root 安卓自主 OS Agent**
 
@@ -40,6 +40,18 @@
 
 > L3: A **100% non-root**, Dual-Engine autonomous AI OS agent for Android (Kotlin + Jetpack Compose), engineered for the *
 > L18:  - **Autonomous Frontier Agent (`delegate_autonomous_task`):** Multi-step, cross-app, creative, shopping, messaging
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dafaaifiando/skydive-fold 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 16
+    line [5, 15]
+```
+
+2026-12-20 5 → 2026-12-21 15（+10）
 
 
 ---

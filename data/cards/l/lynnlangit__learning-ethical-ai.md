@@ -1,6 +1,6 @@
 # lynnlangit/learning-ethical-ai
 
-⭐ 19 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-07 · [GitHub](https://github.com/lynnlangit/learning-ethical-ai) · 个人维护
+⭐ 19 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lynnlangit/learning-ethical-ai) · 个人维护
 
 **面向开发者的伦理 AI 学习资源与检查清单仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lynnlangit/learning-ethical-ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 19（+0）
 
 
 ---

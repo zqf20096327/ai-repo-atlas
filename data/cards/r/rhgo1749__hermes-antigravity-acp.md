@@ -1,6 +1,6 @@
 # rhgo1749/hermes-antigravity-acp
 
-⭐ 18 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
 
 **将 Google 官方 Antigravity ACP 服务器接入 Hermes Agent 的模型提供插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rhgo1749/hermes-antigravity-acp 星数(近 11 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 19
-    line [4, 5, 8, 9, 10, 13, 16, 15, 16, 17, 18]
+    title "rhgo1749/hermes-antigravity-acp 星数(近 12 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 21
+    line [4, 5, 8, 9, 10, 13, 16, 15, 16, 17, 18, 20]
 ```
 
-2026-12-02 4 → 2026-12-20 18（+14）
+2026-12-02 4 → 2026-12-21 20（+16）
 
 
 ---

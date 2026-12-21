@@ -1,6 +1,6 @@
 # clockw1se0v0/DeskPet
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/clockw1se0v0/DeskPet) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/clockw1se0v0/DeskPet) · 个人维护 · 中文 README
 
 **本地优先桌面宠物与个人助理，可接多模型对话与浏览器控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clockw1se0v0/DeskPet 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 4（+1）
 
 
 ---

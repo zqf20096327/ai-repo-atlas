@@ -1,6 +1,6 @@
 # Ashutosh0x/QuantHedgeFund
 
-⭐ 31 · Python · 推送 2026-03-16 · [GitHub](https://github.com/Ashutosh0x/QuantHedgeFund) · 个人维护
+⭐ 32 · Python · 推送 2026-03-16 · [GitHub](https://github.com/Ashutosh0x/QuantHedgeFund) · 个人维护
 
 **Python 全流程量化交易系统：数据、回测、执行与监控一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ashutosh0x/QuantHedgeFund 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-05", "2026-12-20"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-21"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-21 29 → 2026-12-20 31（+2）
+2026-11-22 29 → 2026-12-21 32（+3）
 
 
 ---

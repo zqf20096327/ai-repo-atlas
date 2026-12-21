@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
 **AI 编程 agent 会话复盘技能：检出摩擦并沉淀为规则/技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/retro-skill 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 35, 36, 37]
 ```
 
-2026-12-05 33 → 2026-12-20 36（+3）
+2026-12-05 33 → 2026-12-21 37（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shubhjaiswal408/MeetingRecorder
 
-⭐ 24 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/Shubhjaiswal408/MeetingRecorder) · [官网](https://www.youtube.com/watch?v=FhV9c0Vv3Ng) · 个人维护
+⭐ 23 · C++ · 推送 2026-11-27 · [GitHub](https://github.com/Shubhjaiswal408/MeetingRecorder) · [官网](https://www.youtube.com/watch?v=FhV9c0Vv3Ng) · 个人维护
 
 **ESP32-S3 自制会议录音机：实时转录、AI 摘要与会议问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shubhjaiswal408/MeetingRecorder 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    line [23, 24, 23]
 ```
 
-2026-11-21 23 → 2026-12-20 24（+1）
+2026-11-22 23 → 2026-12-21 23（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L20: **Teach your Mac how you speak.** Save a spelling correction, name a group of apps and open it tomorrow by voice or
 > L28: OpenSkydive can open the browser and point to a uniquely labeled button locally. When a request needs context, it a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Open-Dev-Society/OpenSkydive 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9cc593bc6995` · [字段定义](../../DATASET.md)*

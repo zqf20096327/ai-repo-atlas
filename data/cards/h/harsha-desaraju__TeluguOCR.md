@@ -1,6 +1,6 @@
 # harsha-desaraju/TeluguOCR
 
-⭐ 14 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/harsha-desaraju/TeluguOCR) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/harsha-desaraju/TeluguOCR) · 个人维护
 
 **泰卢固语行级 OCR 模型：CTC 编码器+字形级语言模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "harsha-desaraju/TeluguOCR 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-18", "2026-12-21"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    line [12, 13, 14, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 14（+2）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

@@ -44,12 +44,12 @@ Devinterview.io 维护的深度学习面试准备资料仓库，收录 80 道面
 ```mermaid
 xychart-beta
     title "Devinterview-io/deep-learning-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
     y-axis "stars" 82 --> 85
     line [83, 84, 84]
 ```
 
-2026-11-21 83 → 2026-12-20 84（+1）
+2026-11-22 83 → 2026-12-21 84（+1）
 
 
 ---

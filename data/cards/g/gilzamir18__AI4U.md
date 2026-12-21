@@ -1,6 +1,6 @@
 # gilzamir18/AI4U
 
-⭐ 85 · C# · MIT · 推送 2026-04-13 · [GitHub](https://github.com/gilzamir18/AI4U) · 组织维护
+⭐ 86 · C# · MIT · 推送 2026-04-13 · [GitHub](https://github.com/gilzamir18/AI4U) · 组织维护
 
 **Godot 游戏引擎的强化学习智能体建模插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gilzamir18/AI4U 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
 ```
 
-2026-11-21 85 → 2026-12-20 85（+0）
+2026-11-22 85 → 2026-12-21 86（+1）
 
 
 ---

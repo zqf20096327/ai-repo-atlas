@@ -1,6 +1,6 @@
 # yigitkucuk/zerogrep
 
-⭐ 57 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yigitkucuk/zerogrep) · [官网](https://yigitkucuk.com/zerogrep/) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yigitkucuk/zerogrep) · [官网](https://yigitkucuk.com/zerogrep/) · 个人维护
 
 **为编码 agent 提供仓库级上下文检索与代码审查的 MCP 服务器**
 
@@ -39,6 +39,18 @@ ZeroGrep 以 MCP 服务器形式运行，将仓库、兄弟依赖与 git 历史�
 
 > L17: **ZeroGrep** is open-source Repo RAM for coding agents. It packs a repository, its sibling dependencies, and its gi
 > L148: ZeroGrep exposes **16 MCP tools** over stdio plus two resources (`zerogrep://status`, `zerogrep://manifest`).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yigitkucuk/zerogrep 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 56 --> 63
+    line [57, 62]
+```
+
+2026-12-20 57 → 2026-12-21 62（+5）
 
 
 ---

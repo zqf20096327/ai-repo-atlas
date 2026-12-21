@@ -1,6 +1,6 @@
 # PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader
 
-⭐ 101 · 推送 2026-12-18 · [GitHub](https://github.com/PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader) · 个人维护
+⭐ 99 · 推送 2026-12-18 · [GitHub](https://github.com/PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader) · 个人维护
 
 **加密货币交易者的多交易所统一命令行下单终端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 97 --> 102
-    line [98, 100, 101]
+    line [98, 100, 101, 99]
 ```
 
-2026-12-18 98 → 2026-12-20 101（+3）
+2026-12-18 98 → 2026-12-21 99（+1）
 
 
 ---

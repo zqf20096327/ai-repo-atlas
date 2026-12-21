@@ -1,6 +1,6 @@
 # Sczitzo/Draftr
 
-⭐ 4 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sczitzo/Draftr) · [官网](https://sczitzo.github.io/Draftr/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Sczitzo/Draftr) · [官网](https://sczitzo.github.io/Draftr/) · 个人维护
 
 **给 Windows/Mac 用户的离线语音听写与会议记录应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sczitzo/Draftr 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-20 4（+0）
+2026-12-18 4 → 2026-12-21 4（+0）
 
 
 ---

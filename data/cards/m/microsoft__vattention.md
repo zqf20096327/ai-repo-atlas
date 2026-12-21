@@ -1,6 +1,6 @@
 # microsoft/vattention
 
-⭐ 531 · C · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/vattention) · 组织维护
+⭐ 533 · C · MIT · 推送 2026-08-24 · [GitHub](https://github.com/microsoft/vattention) · 组织维护
 
 **LLM 推理服务的 KV-cache 动态内存管理器，替代 PagedAttention**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/vattention 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 526 --> 532
-    line [527, 528, 527, 529, 530, 531, 531]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 526 --> 534
+    line [527, 528, 527, 529, 530, 531, 533]
 ```
 
-2026-11-21 527 → 2026-12-20 531（+4）
+2026-11-22 527 → 2026-12-21 533（+6）
 
 
 ---

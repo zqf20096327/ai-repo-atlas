@@ -1,6 +1,6 @@
 # avilabss/bitty.cool
 
-⭐ 28 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
 
 **戴在手腕的自托管语音助手，带 LED 表盘与代理审批**
 
@@ -40,6 +40,18 @@ Bitty 是运行在 Wear OS 手表上的自托管助手：按住按键说话，�
 
 > L11: Bitty is self-hosted and open source: her server runs on a machine of yours,
 > L54:    watch ──HTTPS──▶ Bitty's server ──▶ Hermes or OpenClaw      (the assistant)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "avilabss/bitty.cool 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
+```
+
+2026-12-20 28 → 2026-12-21 29（+1）
 
 
 ---

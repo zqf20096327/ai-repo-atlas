@@ -1,6 +1,6 @@
 # embetrix/meta-labautomation
 
-⭐ 59 · BitBake · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/embetrix/meta-labautomation) · 组织维护
+⭐ 60 · BitBake · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/embetrix/meta-labautomation) · 组织维护
 
 **为实验室自动化构建嵌入式 Linux 控制器的 Yocto layer**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "embetrix/meta-labautomation 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20"]
+    title "embetrix/meta-labautomation 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 23 --> 83
-    line [28, 78, 48, 59, 60, 59]
+    line [28, 78, 48, 59, 60, 59, 60]
 ```
 
-2026-11-21 28 → 2026-12-20 59（+31）
+2026-11-22 28 → 2026-12-21 60（+32）
 
 
 ---

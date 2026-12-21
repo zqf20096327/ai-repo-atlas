@@ -1,6 +1,6 @@
 # SoraStr/ModelPrism
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/SoraStr/ModelPrism) · [官网](https://modelprism.ink) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/SoraStr/ModelPrism) · [官网](https://modelprism.ink) · 个人维护 · 中文 README
 
 **基于色彩指纹的 LLM 身份一致性与中转审计工具**
 
@@ -47,12 +47,12 @@ ModelPrism 是构建在 HuePrint 方法之上的无状态 Web 应用：通过 RG
 ```mermaid
 xychart-beta
     title "SoraStr/ModelPrism 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 3 --> 11
-    line [4, 7, 8, 9, 10, 10]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 3 --> 12
+    line [4, 7, 8, 9, 10, 11]
 ```
 
-2026-12-07 4 → 2026-12-20 10（+6）
+2026-12-07 4 → 2026-12-21 11（+7）
 
 
 ---

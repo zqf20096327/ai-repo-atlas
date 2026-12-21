@@ -1,6 +1,6 @@
 # orailnoor/private-image-studio
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/orailnoor/private-image-studio) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/orailnoor/private-image-studio) · 个人维护
 
 **本地网页应用：在自己电脑上运行 Ideogram 4.6 生成与编辑图像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "orailnoor/private-image-studio 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 9
-    line [4, 6, 7, 8, 8]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 3 --> 11
+    line [4, 6, 7, 8, 10]
 ```
 
-2026-12-16 4 → 2026-12-20 8（+4）
+2026-12-16 4 → 2026-12-21 10（+6）
 
 
 ---

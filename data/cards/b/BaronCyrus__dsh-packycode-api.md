@@ -1,6 +1,6 @@
 # BaronCyrus/dsh-packycode-api
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
 
 **DSH 插件：用 PackyCode Key 做模型路由、Key 轮换与余额展示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BaronCyrus/dsh-packycode-api 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20"]
+    title "BaronCyrus/dsh-packycode-api 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 24 --> 32
-    line [25, 26, 27, 28, 29, 30, 31]
+    line [25, 26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-21 25 → 2026-12-20 31（+6）
+2026-11-22 25 → 2026-12-21 31（+6）
 
 
 ---

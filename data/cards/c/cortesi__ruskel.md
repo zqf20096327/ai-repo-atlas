@@ -1,6 +1,6 @@
 # cortesi/ruskel
 
-⭐ 30 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cortesi/ruskel) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/cortesi/ruskel) · 个人维护
 
 **命令行生成 Rust crate 公共 API 骨架供 LLM 与开发者使用**
 
@@ -47,12 +47,12 @@ Ruskel 从 Rust crate 中提取语法正确的公共 API 骨架：保留文档�
 ```mermaid
 xychart-beta
     title "cortesi/ruskel 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-21 30 → 2026-12-20 30（+0）
+2026-11-22 30 → 2026-12-21 31（+1）
 
 
 ---

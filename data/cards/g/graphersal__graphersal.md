@@ -1,6 +1,6 @@
 # graphersal/graphersal
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/graphersal/graphersal) · [官网](https://graphersal.dev) · 个人维护
 
 **Rust 内存图数据库：供应用、AI agent 与 GraphRAG 场景查询图数据**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "graphersal/graphersal 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-03", "2026-12-20"]
+    title "graphersal/graphersal 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-20", "2026-12-21"]
     y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26]
+    line [23, 24, 25, 26, 26]
 ```
 
-2026-11-21 23 → 2026-12-20 26（+3）
+2026-11-22 23 → 2026-12-21 26（+3）
 
 
 ---

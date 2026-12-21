@@ -1,6 +1,6 @@
 # claudio-silva/claude-artifact-runner
 
-⭐ 592 · TypeScript · MIT · 推送 2026-01-23 · [GitHub](https://github.com/claudio-silva/claude-artifact-runner) · 个人维护
+⭐ 593 · TypeScript · MIT · 推送 2026-01-23 · [GitHub](https://github.com/claudio-silva/claude-artifact-runner) · 个人维护
 
 **把 Claude 生成的 Artifact 一键运行/构建为可部署 React 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "claudio-silva/claude-artifact-runner 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 587 --> 593
-    line [588, 589, 590, 591, 592, 592]
+    title "claudio-silva/claude-artifact-runner 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 588 --> 594
+    line [589, 590, 591, 592, 593]
 ```
 
-2026-11-21 588 → 2026-12-20 592（+4）
+2026-11-22 589 → 2026-12-21 593（+4）
 
 
 ---

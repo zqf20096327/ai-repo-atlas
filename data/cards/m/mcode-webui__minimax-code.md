@@ -1,6 +1,6 @@
 # mcode-webui/minimax-code
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mcode-webui/minimax-code) · [官网](https://code.minimax.cn/docs/community/webui) · 组织维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mcode-webui/minimax-code) · [官网](https://code.minimax.cn/docs/community/webui) · 组织维护 · 中文 README
 
 **面向开发者的浏览器端编码 Agent 工作台，本地运行**
 
@@ -46,12 +46,12 @@ MiniMax Code 的 WebUI 分支：本地服务器加浏览器界面，用户选择
 ```mermaid
 xychart-beta
     title "mcode-webui/minimax-code 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 8 --> 15
-    line [9, 10, 11, 13, 14, 14]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 8 --> 16
+    line [9, 10, 11, 13, 14, 15]
 ```
 
-2026-11-21 9 → 2026-12-20 14（+5）
+2026-11-22 9 → 2026-12-21 15（+6）
 
 
 ---

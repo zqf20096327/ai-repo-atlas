@@ -1,6 +1,6 @@
 # AgriciDaniel/wp-mcp-ultimate
 
-⭐ 173 · PHP · GPL-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/AgriciDaniel/wp-mcp-ultimate) · [官网](https://agricidaniel.com/blog/wp-mcp-ultimate-wordpress-ai-plugin) · 个人维护
+⭐ 174 · PHP · GPL-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/AgriciDaniel/wp-mcp-ultimate) · [官网](https://agricidaniel.com/blog/wp-mcp-ultimate-wordpress-ai-plugin) · 个人维护
 
 **WordPress 的 MCP 服务器插件：让 AI 客户端直接管理站点内容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgriciDaniel/wp-mcp-ultimate 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 172 --> 174
-    line [173, 173]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 172 --> 175
+    line [173, 174]
 ```
 
-2026-11-21 173 → 2026-12-20 173（+0）
+2026-11-22 173 → 2026-12-21 174（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # startGalway/gemini-bridge
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/startGalway/gemini-bridge) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/startGalway/gemini-bridge) · 个人维护
 
 **把已登录的 Gemini/ChatGPT 网页会话挂载为本地编码 Agent 的异步子代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "startGalway/gemini-bridge 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 4 --> 8
     line [5, 7, 7]
 ```
 
-2026-12-18 5 → 2026-12-20 7（+2）
+2026-12-18 5 → 2026-12-21 7（+2）
 
 
 ---

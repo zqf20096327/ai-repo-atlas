@@ -1,6 +1,6 @@
 # sandeep-miriyala/job-finder
 
-⭐ 19 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sandeep-miriyala/job-finder) · [官网](https://sandeep-miriyala.github.io/job-finder/) · 个人维护
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sandeep-miriyala/job-finder) · [官网](https://sandeep-miriyala.github.io/job-finder/) · 个人维护
 
 **Rust 求职代理：定时搜索职位、评分并生成求职信**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandeep-miriyala/job-finder 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 16 --> 20
-    line [17, 19, 19]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 16 --> 21
+    line [17, 19, 20]
 ```
 
-2026-12-14 17 → 2026-12-20 19（+2）
+2026-12-14 17 → 2026-12-21 20（+3）
 
 
 ---

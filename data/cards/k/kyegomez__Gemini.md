@@ -1,6 +1,6 @@
 # kyegomez/Gemini
 
-⭐ 468 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kyegomez/Gemini) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 468 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyegomez/Gemini) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **Google Gemini 模型的开源复现尝试（PyTorch）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/Gemini 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-18", "2026-12-21"]
     y-axis "stars" 466 --> 469
     line [468, 467, 468, 468]
 ```
 
-2026-11-21 468 → 2026-12-20 468（+0）
+2026-11-22 468 → 2026-12-21 468（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rody8708/zendrhax-link
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rody8708/zendrhax-link) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rody8708/zendrhax-link) · 个人维护
 
 **社区应用：把 Windows PC 变成 Muse 代理可用的设备**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rody8708/zendrhax-link 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
+    title "rody8708/zendrhax-link 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 9
-    line [3, 7, 8]
+    line [3, 7, 8, 8]
 ```
 
-2026-12-16 3 → 2026-12-20 8（+5）
+2026-12-16 3 → 2026-12-21 8（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyrillosishak/Domicile
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-24 · [GitHub](https://github.com/kyrillosishak/Domicile) · [官网](https://kyrillosishak.github.io/Domicile/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyrillosishak/Domicile) · [官网](https://kyrillosishak.github.io/Domicile/) · 个人维护
 
 **浏览器内全本地的向量库+RAG+本地 LLM 私有化栈**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kyrillosishak/Domicile 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

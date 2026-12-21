@@ -1,6 +1,6 @@
 # dreamshiftdev/dreamshift
 
-⭐ 229 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
+⭐ 264 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
 **自托管后台 AI agent 平台：任务托管到完成，只回报需人处理的事项**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dreamshiftdev/dreamshift 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 207 --> 231
-    line [209, 229]
+    title "dreamshiftdev/dreamshift 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 204 --> 269
+    line [209, 229, 264]
 ```
 
-2026-12-19 209 → 2026-12-20 229（+20）
+2026-12-19 209 → 2026-12-21 264（+55）
 
 
 ---

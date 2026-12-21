@@ -1,6 +1,6 @@
 # Picomupassage/LLM-Context-Token-Compressor
 
-⭐ 99 · 推送 2026-12-18 · [GitHub](https://github.com/Picomupassage/LLM-Context-Token-Compressor) · 个人维护
+⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/Picomupassage/LLM-Context-Token-Compressor) · 个人维护
 
 **为 AI 编码 agent 压缩上下文、降低 token 用量的本地 SQLite 插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Picomupassage/LLM-Context-Token-Compressor 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    title "Picomupassage/LLM-Context-Token-Compressor 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 96 --> 100
-    line [97, 98, 99]
+    line [97, 98, 99, 98]
 ```
 
-2026-12-18 97 → 2026-12-20 99（+2）
+2026-12-18 97 → 2026-12-21 98（+1）
 
 
 ---

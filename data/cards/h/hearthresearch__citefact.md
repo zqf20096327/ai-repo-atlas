@@ -1,6 +1,6 @@
 # hearthresearch/citefact
 
-⭐ 11 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/hearthresearch/citefact) · [官网](https://pypi.org/project/citefact/) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/hearthresearch/citefact) · [官网](https://pypi.org/project/citefact/) · 组织维护
 
 **面向研究者的引文审计工具：核验引用与原文献是否相符**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hearthresearch/citefact 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-28", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-28 10 → 2026-12-20 11（+1）
+2026-11-28 10 → 2026-12-21 12（+2）
 
 
 ---

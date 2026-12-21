@@ -1,6 +1,6 @@
 # GeminiLight/gen-mentor
 
-⭐ 133 · TypeScript · CC0-1.0 · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/gen-mentor) · [官网](https://genmentor.aurax.live) · 组织维护
+⭐ 134 · TypeScript · CC0-1.0 · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/gen-mentor) · [官网](https://genmentor.aurax.live) · 组织维护
 
 **面向学习者的 LLM 多智能体目标导向智能辅导系统**
 
@@ -45,13 +45,13 @@ WWW 2025 论文 GenMentor 的官方实现，以单一 Next.js 应用交付：用
 
 ```mermaid
 xychart-beta
-    title "GeminiLight/gen-mentor 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-16", "2026-12-20"]
+    title "GeminiLight/gen-mentor 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 132 --> 139
-    line [137, 138, 135, 133]
+    line [137, 138, 135, 133, 134]
 ```
 
-2026-11-21 137 → 2026-12-20 133（-4）
+2026-11-22 137 → 2026-12-21 134（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hanxiao/knowledge-graph-extractor
 
-⭐ 225 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/hanxiao/knowledge-graph-extractor) · [官网](https://hanxiao.io/knowledge-graph) · 个人维护
+⭐ 226 · Python · MIT · 推送 2026-06-20 · [GitHub](https://github.com/hanxiao/knowledge-graph-extractor) · [官网](https://hanxiao.io/knowledge-graph) · 个人维护
 
 **把文档/URL/zip 抽取为交互式知识图谱的自托管应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanxiao/knowledge-graph-extractor 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 223 --> 226
-    line [224, 225, 224, 225, 225]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 223 --> 227
+    line [224, 225, 224, 225, 226]
 ```
 
-2026-11-21 224 → 2026-12-20 225（+1）
+2026-11-22 224 → 2026-12-21 226（+2）
 
 
 ---

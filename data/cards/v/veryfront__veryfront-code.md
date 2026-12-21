@@ -1,6 +1,6 @@
 # veryfront/veryfront-code
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/veryfront/veryfront-code) · [官网](https://veryfront.com/docs/code) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/veryfront/veryfront-code) · [官网](https://veryfront.com/docs/code) · 组织维护
 
 **TypeScript/React 全栈框架：单项目构建 AI 应用与 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "veryfront/veryfront-code 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-21 20 → 2026-12-20 21（+1）
+2026-11-22 20 → 2026-12-21 21（+1）
 
 
 ---

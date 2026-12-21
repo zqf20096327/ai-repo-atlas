@@ -45,12 +45,12 @@ AAAI 2025 LM4Planning Workshop 论文配套仓库，提供 AIFP 框架的源代�
 ```mermaid
 xychart-beta
     title "Masoudjafaripour/AIFP 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ayvazyan10/engram
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ayvazyan10/engram) · [官网](https://engram.am) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ayvazyan10/engram) · [官网](https://engram.am) · 个人维护
 
 **为 AI 模型提供跨会话持久记忆的通用后端**
 
@@ -46,12 +46,12 @@ Engram 是一个持久化记忆与认知层，以 MCP 服务器、REST API 和 C
 ```mermaid
 xychart-beta
     title "ayvazyan10/engram 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # leonickson1/Swiftlet
 
-⭐ 682 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
+⭐ 687 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
 
-**在 Apple 设备本地运行大型 Qwen MoE 模型的 Swift+Metal 运行时**
+**在 Apple 设备本地运行大参数 Qwen MoE 模型的 Swift/Metal 运行时**
 
-Swiftlet 是面向 Qwen3-Next / Qwen3.5/3.6 / Qwen4 MoE 混合架构的 Swift + Metal 推理运行时，机制是仅常驻约 1.3 GB 的稠密核心，把数万个路由专家打包为 .qpack 容器按需从 SSD 流式读取，配合 LRU 专家缓存与运行时编译的 Metal 着色器，使 35B/80B 模型在低内存设备（含 iPhone）上运行。提供四种使用方式：Swift 包（SwiftletCore）、CLI（chat/generate/repack）、兼容 OpenAI chat-completions API 的本地服务器、以及嵌入 SwiftletCore 的开源 iPhone 应用。要求 Apple Silicon、macOS 14+/iOS 17+，Apache 2.0 许可。
+Swiftlet 是面向 Qwen3-Next、Qwen3.5/3.6 与 Qwen4 MoE 混合模型的 Swift + Metal 推理运行时，由 Monish Soundar Raj 开发。机制：仅将密集核心（attention/DeltaNet/routers/embeddings，约 1.3 GB）常驻内存，路由专家权重以固定步长打包为 .qpack 容器，从 SSD 按 pread 按需流式读取并做 LRU 缓存；前向全程用运行时编译的 Metal shader，75% 层用 Gated DeltaNet 线性注意力，无增长 KV cache。提供 Swift 包、CLI、OpenAI 兼容回环服务器与 iPhone 应用四种使用方式。限制：仅支持 Apple Silicon、macOS 14+/iOS 17+，需大容量 SSD 空间，长 prompt prefill 速度慢。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Swiftlet 是面向 Qwen3-Next / Qwen3.5/3.6 / Qwen4 MoE 混合架构的 Swift + 
 
 ## 能力要点
 
-- 稠密核心常驻 + 专家权重从 SSD 按需流式读取，35B 模型峰值内存 3.5 GiB
-- 专家打包为 .qpack 固定步长容器，单个专家读取恰为一次 pread，无 mmap
-- swiftlet-server 提供本地 OpenAI 兼容 chat-completions API
-- 每层前向传播对照 mlx-lm 参考实现做验证测试
+- 专家权重从 SSD 流式读取，35B/80B 4-bit 模型峰值 RAM 3.5–3.6 GiB
+- swiftlet-server 提供 OpenAI chat-completions 兼容 API
+- 每层前向与 mlx-lm 参考实现逐层验证，Metal kernel 对 CPU 参考输出一致
+- 提供 Swift 包（SwiftletCore）、CLI 与开源 iPhone 应用 localLLM
 
 ## 适用场景
 
-- 在内存有限的 Mac 或 iPhone 上本地运行 35B/80B 级别 Qwen 模型
-- 给支持 OpenAI 兼容端点的聊天界面接入本地流式模型
+- 在低内存 Mac 或 iPhone 上本地运行 35B/80B Qwen MoE 模型
+- 在本地 chat UI 中接入 OpenAI 兼容端点使用流式本地模型
 - 在 macOS/iOS 应用中嵌入 SwiftletCore 做本地推理
 
 ## 场景标签
@@ -38,21 +38,20 @@ Swiftlet 是面向 Qwen3-Next / Qwen3.5/3.6 / Qwen4 MoE 混合架构的 Swift + 
 ## 证据(README 行号)
 
 > L21: Swiftlet is a Swift + Metal runtime for the Qwen3-Next, Qwen3.5/3.6 and Qwen4
-> L161: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
-> L42: That is also where Swiftlet beats a general-purpose runtime. The 35B on the
+> L167: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "leonickson1/Swiftlet 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 665 --> 683
-    line [667, 666, 668, 669, 670, 669, 670, 671, 672, 679, 682]
+    title "leonickson1/Swiftlet 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 664 --> 689
+    line [667, 666, 668, 669, 670, 669, 670, 671, 672, 679, 682, 687]
 ```
 
-2026-11-21 667 → 2026-12-20 682（+15）
+2026-11-22 667 → 2026-12-21 687（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cad3654a0e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9208dfb493bd` · [字段定义](../../DATASET.md)*

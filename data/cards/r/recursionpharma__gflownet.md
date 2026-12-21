@@ -44,13 +44,13 @@ Recursion 维护的 GFlowNet（Generative Flow Network）库，专注于图（�
 
 ```mermaid
 xychart-beta
-    title "recursionpharma/gflownet 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-09", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 292 --> 297
-    line [293, 294, 295, 296, 296]
+    title "recursionpharma/gflownet 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 293 --> 297
+    line [294, 295, 296, 296]
 ```
 
-2026-11-21 293 → 2026-12-20 296（+3）
+2026-11-22 294 → 2026-12-21 296（+2）
 
 
 ---

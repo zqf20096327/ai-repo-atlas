@@ -1,6 +1,6 @@
 # alchemy-fr/phrasea
 
-⭐ 31 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
+⭐ 31 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
 
 **开源 DAM 数字资产管理平台：组织的资产入库与发布**
 
@@ -45,12 +45,12 @@ Phrasea 是由 Alchemy 开发的开源数字资产管理（DAM）平台，作为
 ```mermaid
 xychart-beta
     title "alchemy-fr/phrasea 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-21"]
     y-axis "stars" 25 --> 32
     line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-21 26 → 2026-12-20 31（+5）
+2026-11-22 26 → 2026-12-21 31（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # VirtusLab/scala-skill
 
-⭐ 80 · 推送 2026-10-16 · [GitHub](https://github.com/VirtusLab/scala-skill) · 组织维护
+⭐ 81 · 推送 2026-10-16 · [GitHub](https://github.com/VirtusLab/scala-skill) · 组织维护
 
 **面向 Claude Code/Codex 等 Agent 的 Scala 编码技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VirtusLab/scala-skill 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-11-21 80 → 2026-12-20 80（+0）
+2026-11-22 80 → 2026-12-21 81（+1）
 
 
 ---

@@ -37,6 +37,18 @@
 
 > L2: Please go to ccmusic-database/pianos
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "monetjoe/pianos 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-20 35 → 2026-12-21 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `83043b1f63b6` · [字段定义](../../DATASET.md)*

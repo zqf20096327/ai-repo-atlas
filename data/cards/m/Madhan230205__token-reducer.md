@@ -1,6 +1,6 @@
 # Madhan230205/token-reducer
 
-⭐ 58 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Madhan230205/token-reducer) · [官网](https://github.com/Madhan230205/token-reducer) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Madhan230205/token-reducer) · [官网](https://github.com/Madhan230205/token-reducer) · 个人维护
 
 **Claude Code 插件：本地压缩代码库上下文以降低 token 消耗**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Madhan230205/token-reducer 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 53 --> 59
-    line [54, 55, 56, 57, 58, 58]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 53 --> 60
+    line [54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-21 54 → 2026-12-20 58（+4）
+2026-11-22 54 → 2026-12-21 59（+5）
 
 
 ---

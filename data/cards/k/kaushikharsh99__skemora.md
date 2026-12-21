@@ -1,6 +1,6 @@
 # kaushikharsh99/skemora
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
 
 **在浏览器中可视化与讲解 AI 模型架构的工具**
 
@@ -40,6 +40,18 @@ Skemora 从 Hugging Face 模型配置与 SafeTensors 元数据生成交互式架
 > L13: Skemora builds interactive diagrams from Hugging Face model configurations and SafeTensors metadata. Use it to trac
 > L71:  Optional FastAPI server
 > L73: Use the Python API for programmatic access to architecture data, tensor inventories, graphs, and diagram exports. F
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaushikharsh99/skemora 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 24 --> 28
+    line [25, 27]
+```
+
+2026-12-20 25 → 2026-12-21 27（+2）
 
 
 ---

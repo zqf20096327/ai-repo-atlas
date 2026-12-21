@@ -1,6 +1,6 @@
 # anthropics/rattle
 
-⭐ 19,256 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/rattle) · 组织维护
+⭐ 24,908 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/anthropics/rattle) · 组织维护
 
 **面向开发者的可验证 Rust 类依赖类型编程语言与研究预览**
 
@@ -45,13 +45,13 @@ Rattle 是一种 Rust 风格的依赖类型语言，目标是通过 requires/ens
 
 ```mermaid
 xychart-beta
-    title "anthropics/rattle 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 2399 --> 20788
-    line [3931, 19256]
+    title "anthropics/rattle 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1834 --> 27005
+    line [3931, 19256, 24908]
 ```
 
-2026-12-19 3,931 → 2026-12-20 19,256（+15,325）
+2026-12-19 3,931 → 2026-12-21 24,908（+20,977）
 
 
 ---

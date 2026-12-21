@@ -1,6 +1,6 @@
 # aqstack/mimir
 
-⭐ 94 · Go · MIT · 推送 2025-12-24 · [GitHub](https://github.com/aqstack/mimir) · [官网](https://aqstack.github.io/mimir/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **LLM API 语义缓存代理：按语义相似度命中缓存，降低成本与延迟**
 
@@ -11,7 +11,7 @@ Go 编写的代理服务，部署在客户端与 LLM API 之间：将请求转�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

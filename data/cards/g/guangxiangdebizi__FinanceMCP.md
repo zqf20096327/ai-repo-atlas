@@ -1,6 +1,6 @@
 # guangxiangdebizi/FinanceMCP
 
-⭐ 882 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
+⭐ 884 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
 
 **为 AI Agent 提供多市场金融数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guangxiangdebizi/FinanceMCP 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 873 --> 883
-    line [874, 875, 876, 877, 878, 879, 881, 882, 882]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 873 --> 885
+    line [874, 875, 876, 877, 878, 879, 881, 882, 884]
 ```
 
-2026-11-21 874 → 2026-12-20 882（+8）
+2026-11-22 874 → 2026-12-21 884（+10）
 
 
 ---

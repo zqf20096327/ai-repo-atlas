@@ -1,6 +1,6 @@
 # ShipfoxHQ/shipfox
 
-⭐ 93 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ShipfoxHQ/shipfox) · [官网](https://www.shipfox.io) · 组织维护
+⭐ 93 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ShipfoxHQ/shipfox) · [官网](https://www.shipfox.io) · 组织维护
 
 **给工程团队的开源自托管 AI 编码代理工作流平台**
 
@@ -47,12 +47,12 @@ Shipfox 是一个 MIT 许可、可自托管的软件工厂平台：以 YAML 工�
 ```mermaid
 xychart-beta
     title "ShipfoxHQ/shipfox 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-21"]
     y-axis "stars" 88 --> 94
     line [89, 90, 91, 92, 93, 93]
 ```
 
-2026-11-21 89 → 2026-12-20 93（+4）
+2026-11-22 89 → 2026-12-21 93（+4）
 
 
 ---

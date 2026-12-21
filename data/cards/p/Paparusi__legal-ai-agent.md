@@ -1,6 +1,6 @@
 # Paparusi/legal-ai-agent
 
-⭐ 214 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/Paparusi/legal-ai-agent) · 个人维护
+⭐ 213 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/Paparusi/legal-ai-agent) · 个人维护
 
 **面向越南企业的 AI 法律助手：法律检索、合同审查与起草**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Paparusi/legal-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 213 --> 215
-    line [214, 214]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 212 --> 215
+    line [214, 213]
 ```
 
-2026-11-21 214 → 2026-12-20 214（+0）
+2026-11-22 214 → 2026-12-21 213（-1）
 
 
 ---

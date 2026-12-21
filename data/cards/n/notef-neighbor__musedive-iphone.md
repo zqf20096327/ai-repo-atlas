@@ -1,6 +1,6 @@
 # notef-neighbor/musedive-iphone
 
-⭐ 140 · Swift · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/notef-neighbor/musedive-iphone) · 个人维护
+⭐ 145 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/notef-neighbor/musedive-iphone) · 个人维护
 
 **让 Muse agent 通过语音控制 iPhone 的桥接工具**
 
@@ -39,6 +39,18 @@
 
 > L17: MuseDive connects your iPhone to your own Muse agent. A nearby ESP32 acts as a Bluetooth mouse and keyboard. You ne
 > L76: Muse can request a screenshot and text recognized on the phone. MuseDive sends these to your Muse VM. The latest sc
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "notef-neighbor/musedive-iphone 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 139 --> 146
+    line [140, 145]
+```
+
+2026-12-20 140 → 2026-12-21 145（+5）
 
 
 ---

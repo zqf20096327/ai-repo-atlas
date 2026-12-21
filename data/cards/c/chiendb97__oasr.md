@@ -1,6 +1,6 @@
 # chiendb97/oasr
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/chiendb97/oasr) · [官网](https://chiendb97.github.io/oasr/) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/chiendb97/oasr) · [官网](https://chiendb97.github.io/oasr/) · 个人维护
 
 **自托管 ASR 推理服务引擎：一个服务跑多种语音识别模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chiendb97/oasr 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-21 20 → 2026-12-20 20（+0）
+2026-11-22 20 → 2026-12-21 20（+0）
 
 
 ---

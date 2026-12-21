@@ -1,6 +1,6 @@
 # nightona-co/nightona
 
-⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nightona-co/nightona) · 组织维护
+⭐ 32 · TypeScript · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nightona-co/nightona) · 组织维护
 
 **自托管 AI 代码执行沙箱平台（Daytona 开源分支）**
 
@@ -46,12 +46,12 @@ Daytona v0.190.0 的社区开源分支：在自有基础设施上运行安全的
 ```mermaid
 xychart-beta
     title "nightona-co/nightona 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 26 --> 32
-    line [27, 30, 31, 31]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 26 --> 33
+    line [27, 30, 31, 32]
 ```
 
-2026-11-21 27 → 2026-12-20 31（+4）
+2026-11-22 27 → 2026-12-21 32（+5）
 
 
 ---

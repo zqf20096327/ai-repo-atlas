@@ -1,6 +1,6 @@
 # ahmedeltaher/Agnentic-Voice-AI-SDK
 
-⭐ 2,584 · Kotlin · 推送 2026-06-01 · [GitHub](https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK) · [官网](https://ahmedeltaher.github.io/Android-MVVM-Architecture-Voice-AI/) · 个人维护
+⭐ 2,585 · Kotlin · 推送 2026-06-01 · [GitHub](https://github.com/ahmedeltaher/Agnentic-Voice-AI-SDK) · [官网](https://ahmedeltaher.github.io/Android-MVVM-Architecture-Voice-AI/) · 个人维护
 
 **Android 语音 AI 对话 SDK：为应用提供 STT-Claude-TTS 全链路**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahmedeltaher/Agnentic-Voice-AI-SDK 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-20"]
-    y-axis "stars" 2578 --> 2585
-    line [2579, 2580, 2581, 2582, 2583, 2584]
+    title "ahmedeltaher/Agnentic-Voice-AI-SDK 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-09", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2578 --> 2586
+    line [2579, 2580, 2581, 2582, 2583, 2584, 2585]
 ```
 
-2026-11-21 2,579 → 2026-12-20 2,584（+5）
+2026-11-22 2,579 → 2026-12-21 2,585（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # an1zy/web2pc-mcp
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/an1zy/web2pc-mcp) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/an1zy/web2pc-mcp) · 个人维护 · 中文 README
 
 **把本地文件/shell/MCP 工具经隧道暴露给网页 AI 聊天的桥接服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "an1zy/web2pc-mcp 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7, 7]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 7, 8]
 ```
 
-2026-12-10 3 → 2026-12-20 7（+4）
+2026-12-10 3 → 2026-12-21 8（+5）
 
 
 ---

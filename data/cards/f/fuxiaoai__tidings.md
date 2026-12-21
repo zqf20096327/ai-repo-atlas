@@ -1,6 +1,6 @@
 # fuxiaoai/tidings
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info) · 个人维护 · 中文 README
 
 **面向个人读者的 AI 原生本地优先桌面 RSS 阅读器**
 
@@ -40,6 +40,18 @@
 
 > L4:  把你所有想看的优质内容源聚合在一起，一次看个够。 一款 AI 原生、本地优先 的开源桌面 RSS 阅读器，把博客、资讯、公众号、社区、播客与视频收进同一个安静的窗口。
 > L93: > **关于模型与隐私**：AI 完全按需使用。内置 OpenAI、Claude、Gemini、DeepSeek、通义千问、Kimi、硅基流动、OpenRouter 等 20+ 主流服务预设，也支持通用 OpenAI / Anth
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fuxiaoai/tidings 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

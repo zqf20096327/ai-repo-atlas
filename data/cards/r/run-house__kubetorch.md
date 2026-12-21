@@ -1,6 +1,6 @@
 # run-house/kubetorch
 
-⭐ 1,229 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/run-house/kubetorch) · [官网](https://run.house) · 组织维护
+⭐ 1,228 · Python · Apache-2.0 · 推送 2026-05-29 · [GitHub](https://github.com/run-house/kubetorch) · [官网](https://run.house) · 组织维护
 
 **在 Python 中把 ML 工作负载部署到 Kubernetes 的接口**
 
@@ -44,13 +44,13 @@ Kubetorch 提供一个 Pythonic 的"无服务器"接口，让开发者从本地 
 
 ```mermaid
 xychart-beta
-    title "run-house/kubetorch 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-15", "2026-12-20"]
+    title "run-house/kubetorch 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-15", "2026-12-20", "2026-12-21"]
     y-axis "stars" 1227 --> 1231
-    line [1228, 1229, 1230, 1229]
+    line [1228, 1229, 1230, 1229, 1228]
 ```
 
-2026-11-21 1,228 → 2026-12-20 1,229（+1）
+2026-11-22 1,228 → 2026-12-21 1,228（+0）
 
 
 ---

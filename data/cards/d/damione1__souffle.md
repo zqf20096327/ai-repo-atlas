@@ -1,6 +1,6 @@
 # damione1/souffle
 
-⭐ 30 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/damione1/souffle) · [官网](usesouffle.app) · 个人维护
+⭐ 30 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/damione1/souffle) · [官网](usesouffle.app) · 个人维护
 
 **macOS 本地会议转录与语音输入工具，数据不出设备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "damione1/souffle 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-21"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 30, 30]
 ```
 
-2026-11-21 27 → 2026-12-20 30（+3）
+2026-11-22 27 → 2026-12-21 30（+3）
 
 
 ---

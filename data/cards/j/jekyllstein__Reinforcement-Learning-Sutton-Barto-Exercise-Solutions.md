@@ -1,6 +1,6 @@
 # jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions
 
-⭐ 74 · Julia · Unlicense · 推送 2026-12-16 · [GitHub](https://github.com/jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions) · [官网](https://jekyllstein.github.io/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions/) · 个人维护
+⭐ 75 · Julia · Unlicense · 推送 2026-12-16 · [GitHub](https://github.com/jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions) · [官网](https://jekyllstein.github.io/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions/) · 个人维护
 
 **Sutton & Barto《强化学习导论》第二版的章节笔记与习题解答集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jekyllstein/Reinforcement-Learning-Sutton-Barto-Exercise-Solutions 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 71 --> 76
-    line [72, 73, 74, 75, 74, 74]
+    line [72, 73, 74, 75, 74, 75]
 ```
 
-2026-11-21 72 → 2026-12-20 74（+2）
+2026-11-22 72 → 2026-12-21 75（+3）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "lunashia/code-generation-skill 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 16 --> 32
-    line [17, 31, 29, 29]
+    title "lunashia/code-generation-skill 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 28 --> 32
+    line [31, 29, 29]
 ```
 
-2026-11-21 17 → 2026-12-20 29（+12）
+2026-11-22 31 → 2026-12-21 29（-2）
 
 
 ---

@@ -1,10 +1,10 @@
 # zapplyjobs/awesome-ml-internships-2027
 
-⭐ 479 · 推送 2026-12-19 · [GitHub](https://github.com/zapplyjobs/awesome-ml-internships-2027) · [官网](https://softwarejobs.dev/?ref=gh-awesome-ml-internships) · 组织维护
+⭐ 479 · 推送 2026-12-20 · [GitHub](https://github.com/zapplyjobs/awesome-ml-internships-2027) · [官网](https://softwarejobs.dev/?ref=gh-awesome-ml-internships) · 组织维护
 
-**为学生汇总 AI/ML/数据科学实习岗位的清单**
+**面向学生的 AI/ML/数据科学实习职位清单，持续更新**
 
-面向学生的 AI、机器学习与数据科学实习岗位聚合清单，按公司、职位、地点、发布时间、是否提供签证支持以表格形式列出职位条目，并标注更新频率。清单由 Zapply 招聘流水线刷新，同时提供关联的求职网站、Chrome 自动填写扩展、Discord 与 LinkedIn 社区入口。内容以美国地区职位为主，覆盖自动驾驶、机器人、制药、半导体等方向的实习岗位。
+以清单形式收录 2027 年 AI、机器学习与数据科学方向的实习职位，条目包含公司、职位、地点、发布时间与是否提供签证担保，并附申请链接；列表由 Zapply 任务管道每 10 分钟刷新，仅展示两周内的新职位。除清单外，README 同时推广 Zapply 网站与 Chrome 自动填写求职插件、Discord 与 LinkedIn 社群。清单按 AI/ML 工程、数据科学与分析等分类组织。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 ML/AI 工程与数据科学分类的实习职位表格
-- 每条职位含公司、地点、发布时间与签证支持标注
-- 声明每 10 分钟更新一次
-- 关联 Chrome 求职自动填写扩展与求职追踪功能
+- 按类别组织的学生向 AI/ML 实习职位表（公司、地点、签证担保、申请链接）
+- 列表由 Zapply 任务管道刷新，README 标注每 10 分钟更新
+- 附带 Zapply 求职网站与 Chrome 申请自动填写扩展的推广信息
 
 ## 适用场景
 
-- 查找 2027 年 AI/ML 方向的实习岗位
-- 筛选提供签证支持的实习职位
-- 通过 Zapply 平台追踪求职申请进度
+- 查找 2027 年美国 AI/ML 方向的暑期实习职位
+- 筛选提供签证担保的实习岗位
+- 关注两周内新发布的机器学习实习机会
 
 ## 场景标签
 
@@ -39,20 +38,20 @@
 
 > L3: # AI & Machine Learning Internships 2027
 > L5:  🚀 Live AI, machine learning, and data science internships for students, refreshed through the Zapply job pipeline.
-> L10:  Updated every 10 minutes
+> L41: |Company|Role|Location|Posted|Visa|**Apply**|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zapplyjobs/awesome-ml-internships-2027 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-21"]
     y-axis "stars" 469 --> 480
     line [470, 472, 474, 475, 476, 477, 479, 479]
 ```
 
-2026-11-21 470 → 2026-12-20 479（+9）
+2026-11-22 470 → 2026-12-21 479（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5ca039e15ec0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d6063ed99510` · [字段定义](../../DATASET.md)*

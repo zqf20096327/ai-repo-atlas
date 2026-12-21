@@ -1,6 +1,6 @@
 # elreco/opendive
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
+⭐ 92 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
 
 **开源桌面 agent：语音或文本控制 Windows/macOS/Linux 应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elreco/opendive 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 45 --> 77
-    line [47, 68, 75]
+    title "elreco/opendive 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 43 --> 96
+    line [47, 68, 75, 92]
 ```
 
-2026-12-18 47 → 2026-12-20 75（+28）
+2026-12-18 47 → 2026-12-21 92（+45）
 
 
 ---

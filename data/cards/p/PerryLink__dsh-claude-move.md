@@ -1,6 +1,6 @@
 # PerryLink/dsh-claude-move
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 个人维护 · 中文 README
 
 **面向 DSH 用户的四来源会话迁移插件：把 Claude Code 等旧上下文导入续聊**
 
@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的社区插件，通过 /move 向导与 claude_scan/im
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-claude-move 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 32 --> 39
-    line [33, 34, 35, 36, 38, 37, 37]
+    title "PerryLink/dsh-claude-move 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 33 --> 39
+    line [34, 35, 36, 38, 37, 37]
 ```
 
-2026-11-21 33 → 2026-12-20 37（+4）
+2026-11-22 34 → 2026-12-21 37（+3）
 
 
 ---

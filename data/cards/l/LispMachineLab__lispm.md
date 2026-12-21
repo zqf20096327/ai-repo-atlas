@@ -1,6 +1,6 @@
 # LispMachineLab/lispm
 
-⭐ 68 · Emacs Lisp · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/LispMachineLab/lispm) · [官网](https://lispm.ai/agent/) · 组织维护
+⭐ 74 · Emacs Lisp · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/LispMachineLab/lispm) · [官网](https://lispm.ai/agent/) · 组织维护
 
 **在 GNU Emacs 内运行 AI agent 的 Elisp 框架与桌面环境**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LispMachineLab/lispm 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 5 --> 73
-    line [10, 11, 34, 59, 68]
+    title "LispMachineLab/lispm 星数(近 6 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 4 --> 80
+    line [10, 11, 34, 59, 68, 74]
 ```
 
-2026-12-14 10 → 2026-12-20 68（+58）
+2026-12-14 10 → 2026-12-21 74（+64）
 
 
 ---

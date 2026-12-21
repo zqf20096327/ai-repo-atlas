@@ -1,6 +1,6 @@
 # HeytalePazguato/event-horizon
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/HeytalePazguato/event-horizon) · [官网](https://heytalepazguato.github.io/event-horizon/) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HeytalePazguato/event-horizon) · [官网](https://heytalepazguato.github.io/event-horizon/) · 个人维护
 
 **VS Code 扩展：将多个 AI 编码代理编排为一个协作团队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HeytalePazguato/event-horizon 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-18", "2026-12-21"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-21 13 → 2026-12-20 15（+2）
+2026-11-22 13 → 2026-12-21 15（+2）
 
 
 ---

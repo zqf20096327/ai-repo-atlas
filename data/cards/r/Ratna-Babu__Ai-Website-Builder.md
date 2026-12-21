@@ -1,6 +1,6 @@
 # Ratna-Babu/Ai-Website-Builder
 
-⭐ 229 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
+⭐ 229 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
 **自然语言生成 React 网站的浏览器端 AI 构建工具**
 
@@ -46,13 +46,13 @@ Forgely 是一个网页应用：用户输入一句话或贴截图，AI 流式生
 
 ```mermaid
 xychart-beta
-    title "Ratna-Babu/Ai-Website-Builder 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20"]
+    title "Ratna-Babu/Ai-Website-Builder 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 223 --> 230
-    line [224, 225, 224, 225, 226, 227, 228, 227, 228, 229]
+    line [224, 225, 224, 225, 226, 227, 228, 227, 228, 229, 229]
 ```
 
-2026-11-21 224 → 2026-12-20 229（+5）
+2026-11-22 224 → 2026-12-21 229（+5）
 
 
 ---

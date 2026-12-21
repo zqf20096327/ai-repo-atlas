@@ -40,6 +40,18 @@ SWELSP 通过一条安装命令为 Claude Code 等编码 Agent 接入三个基�
 > L18: **SWELSP closes that gap.** One installer command gives Claude Code three LSP-powered navigation tools, tells it ho
 > L127: 1. **LSP backend** — tool calls are routed through our Serena fork to your project's language servers.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "THU-WingTecher/swelsp 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ccff534cf0ea` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # TulipFarm/huntsman
 
-⭐ 17 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 个人维护
+⭐ 17 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/TulipFarm/huntsman) · [官网](https://huntsman.tulipfarm.ai) · 个人维护
 
 **自托管网页抓取服务：把任意页面转为干净 Markdown 供 LLM/agent 使用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TulipFarm/huntsman 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-21"]
     y-axis "stars" 14 --> 18
     line [15, 16, 15, 16, 17, 17]
 ```
 
-2026-11-21 15 → 2026-12-20 17（+2）
+2026-11-22 15 → 2026-12-21 17（+2）
 
 
 ---

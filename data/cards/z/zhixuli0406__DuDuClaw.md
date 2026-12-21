@@ -1,6 +1,6 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
 
 **把 AI 编码 CLI 变成聊天应用里的 AI 员工的自托管网关**
 
@@ -47,12 +47,12 @@ DuDuClaw 是一个自托管的 Rust 网关，把 Claude Code、Codex 等 11 种 
 ```mermaid
 xychart-beta
     title "zhixuli0406/DuDuClaw 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-21"]
     y-axis "stars" 50 --> 54
     line [51, 52, 53, 52, 52]
 ```
 
-2026-11-21 51 → 2026-12-20 52（+1）
+2026-11-22 51 → 2026-12-21 52（+1）
 
 
 ---

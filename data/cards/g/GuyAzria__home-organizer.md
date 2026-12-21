@@ -47,12 +47,12 @@ Home Organizer 是 Home Assistant 侧边栏的全屏应用，管理家庭物品�
 ```mermaid
 xychart-beta
     title "GuyAzria/home-organizer 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-21 49 → 2026-12-20 50（+1）
+2026-11-22 49 → 2026-12-21 50（+1）
 
 
 ---

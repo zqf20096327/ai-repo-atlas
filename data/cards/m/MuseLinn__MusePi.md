@@ -1,6 +1,6 @@
 # MuseLinn/MusePi
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
 
 **面向开发者的桌面优先 AI 编程助手，含 GUI/TUI/CLI**
 
@@ -45,12 +45,12 @@ MusePi 是一个由 pi 分叉而来的编程 agent 项目，组合了编码 agen
 ```mermaid
 xychart-beta
     title "MuseLinn/MusePi 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 20 --> 24
-    line [21, 22, 23, 22, 22]
+    line [21, 22, 23, 22, 23]
 ```
 
-2026-11-21 21 → 2026-12-20 22（+1）
+2026-11-22 21 → 2026-12-21 23（+2）
 
 
 ---

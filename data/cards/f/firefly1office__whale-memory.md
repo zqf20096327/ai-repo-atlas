@@ -1,6 +1,6 @@
 # firefly1office/whale-memory
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/firefly1office/whale-memory) · [官网](https://www.npmjs.com/package/whale-memory-core) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/firefly1office/whale-memory) · [官网](https://www.npmjs.com/package/whale-memory-core) · 个人维护 · 中文 README
 
 **为 AI 伴生角色提供自传式长期记忆的 MCP 记忆库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "firefly1office/whale-memory 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-14 3 → 2026-12-20 4（+1）
+2026-12-14 3 → 2026-12-21 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # RamiBotAI/ramibot
 
-⭐ 29 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/RamiBotAI/ramibot) · [官网](https://RamiBot.com) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-03-22 · [GitHub](https://github.com/RamiBotAI/ramibot) · [官网](https://RamiBot.com) · 个人维护
 
 **本地优先的 AI 安全运维聊天平台：多 LLM 接入红蓝队工具链**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RamiBotAI/ramibot 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-21 29 → 2026-12-20 29（+0）
+2026-11-22 29 → 2026-12-21 30（+1）
 
 
 ---

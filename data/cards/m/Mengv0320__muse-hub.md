@@ -1,6 +1,6 @@
 # Mengv0320/muse-hub
 
-⭐ 59 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Mengv0320/muse-hub) · [官网](https://github.com/Mengv0320/muse-hub#readme) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Mengv0320/muse-hub) · [官网](https://github.com/Mengv0320/muse-hub#readme) · 个人维护 · 中文 README
 
 **自托管多智能体群聊协作工作台：分工派任务与接管 VM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mengv0320/muse-hub 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 34 --> 61
-    line [36, 44, 55, 59, 59]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 34 --> 65
+    line [36, 44, 55, 59, 63]
 ```
 
-2026-12-16 36 → 2026-12-20 59（+23）
+2026-12-16 36 → 2026-12-21 63（+27）
 
 
 ---

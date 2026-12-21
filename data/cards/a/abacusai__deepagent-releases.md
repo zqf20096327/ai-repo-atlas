@@ -43,13 +43,13 @@ Abacus AI 发布的桌面 AI 助手产品页，描述其具备 agentic 浏览、
 
 ```mermaid
 xychart-beta
-    title "abacusai/deepagent-releases 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-20"]
+    title "abacusai/deepagent-releases 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-20", "2026-12-21"]
     y-axis "stars" 85 --> 89
-    line [88, 87, 86]
+    line [88, 87, 86, 86]
 ```
 
-2026-11-21 88 → 2026-12-20 86（-2）
+2026-11-22 88 → 2026-12-21 86（-2）
 
 
 ---

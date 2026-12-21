@@ -41,6 +41,18 @@
 > L27: $ pip install "jabara[torch]"
 > L70: For automatic saves during training, see Hugging Face Trainer or PyTorch Lightning.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iamtatsuki05/jabara 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2c0147ebd3f1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sniklaus/sepconv-slomo
 
-⭐ 1,017 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/sepconv-slomo) · 个人维护
+⭐ 1,018 · Python · 推送 2026-11-29 · [GitHub](https://github.com/sniklaus/sepconv-slomo) · 个人维护
 
 **用 PyTorch 实现基于自适应可分离卷积的视频插帧**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sniklaus/sepconv-slomo 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-13", "2026-12-21"]
     y-axis "stars" 1016 --> 1021
-    line [1020, 1019, 1017, 1017]
+    line [1020, 1019, 1017, 1018]
 ```
 
-2026-11-21 1,020 → 2026-12-20 1,017（-3）
+2026-11-22 1,020 → 2026-12-21 1,018（-2）
 
 
 ---

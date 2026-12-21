@@ -1,6 +1,6 @@
 # spectra-php/laravel-spectra
 
-⭐ 48 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/spectra-php/laravel-spectra) · [官网](https://spectraphp.com) · 个人维护
+⭐ 48 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/spectra-php/laravel-spectra) · [官网](https://spectraphp.com) · 个人维护
 
 **Laravel 应用的 AI/LLM 调用观测与成本预算工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spectra-php/laravel-spectra 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-21"]
     y-axis "stars" 30 --> 49
     line [31, 41, 42, 43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-21 31 → 2026-12-20 48（+17）
+2026-11-22 31 → 2026-12-21 48（+17）
 
 
 ---

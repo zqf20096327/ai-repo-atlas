@@ -1,6 +1,6 @@
 # siberius/study-prompts
 
-⭐ 4 · CC0-1.0 · 推送 2026-11-24 · [GitHub](https://github.com/siberius/study-prompts) · [官网](https://vibemaker.cz/clanek/master-prompt-gemini-notebook/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向教师与学生的源文本学习提示词库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

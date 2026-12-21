@@ -1,6 +1,6 @@
 # iyazerski/piron
 
-⭐ 5 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
 
 **为 macOS/Linux/Windows 提供原生桌面编码代理运行环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iyazerski/piron 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-05", "2026-12-16", "2026-12-21"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-05 4 → 2026-12-20 5（+1）
+2026-12-05 4 → 2026-12-21 5（+1）
 
 
 ---

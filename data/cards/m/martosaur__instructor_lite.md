@@ -1,6 +1,6 @@
 # martosaur/instructor_lite
 
-⭐ 145 · Elixir · 推送 2026-12-03 · [GitHub](https://github.com/martosaur/instructor_lite) · 个人维护
+⭐ 145 · Elixir · 推送 2026-12-20 · [GitHub](https://github.com/martosaur/instructor_lite) · 个人维护
 
 **Elixir 结构化输出库：用 Ecto schema 约束 LLM 输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "martosaur/instructor_lite 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-21 145 → 2026-12-20 145（+0）
+2026-11-22 145 → 2026-12-21 145（+0）
 
 
 ---

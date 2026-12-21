@@ -1,6 +1,6 @@
 # lifeidle/mistral-5-nano-nemochonk-95b-benchmarks
 
-⭐ 14 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
+⭐ 14 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks) · [官网](https://lifeidle.github.io/mistral-5-nano-nemochonk-95b-benchmarks/) · 个人维护 · 中文 README
 
 **Mistral 5 Nano 量化×硬件×引擎本地推理实测数据集**
 
@@ -40,6 +40,18 @@
 > L23: > 本仓记录 Mistral 5 Nano 的「量化 × 硬件 × 引擎」公开实测，方法与姊妹仓 `lifeidle/qwen4-35b-a3b-benchmarks` 一致，仅主模型不同。完整逐条数据见 BENCHMARKS.m
 > L126: > 本仓库收集公开来源的实测：量化档位、硬件、引擎三维交叉下的速度与质量。完整数据与来源见 BENCHMARKS.md。
 > L27: > 每条实测同时打三个标签：**L1 硬件/显存**（装得下什么、带宽多少）、**L2 量化版本**（质量损失与体积）、**L3 引擎驱动**（llama.cpp / chonk.cpp / oMLX / Magnitude + 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/mistral-5-nano-nemochonk-95b-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-20 14 → 2026-12-21 14（+0）
 
 
 ---

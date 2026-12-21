@@ -1,6 +1,6 @@
 # qwe4559999/scopus-mcp
 
-⭐ 59 · Python · MIT · 推送 2026-05-17 · [GitHub](https://github.com/qwe4559999/scopus-mcp) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-05-17 · [GitHub](https://github.com/qwe4559999/scopus-mcp) · 个人维护 · 中文 README
 
 **让 Claude 等 MCP 客户端查询 Scopus 文献的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qwe4559999/scopus-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-21 57 → 2026-12-20 59（+2）
+2026-11-22 57 → 2026-12-21 60（+3）
 
 
 ---

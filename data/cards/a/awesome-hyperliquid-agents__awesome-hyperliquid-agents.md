@@ -1,6 +1,6 @@
 # awesome-hyperliquid-agents/awesome-hyperliquid-agents
 
-⭐ 32 · Python · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
+⭐ 34 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
 
 **AI agent 在 Hyperliquid 上研究、模拟与交易的资源清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "awesome-hyperliquid-agents/awesome-hyperliquid-agents 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 3 --> 34
-    line [5, 9, 24, 28, 29, 32]
+    title "awesome-hyperliquid-agents/awesome-hyperliquid-agents 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 36
+    line [5, 9, 24, 28, 29, 32, 34]
 ```
 
-2026-12-13 5 → 2026-12-20 32（+27）
+2026-12-13 5 → 2026-12-21 34（+29）
 
 
 ---

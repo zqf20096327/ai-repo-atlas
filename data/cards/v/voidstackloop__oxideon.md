@@ -1,6 +1,6 @@
 # voidstackloop/oxideon
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/voidstackloop/oxideon) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/voidstackloop/oxideon) · 个人维护
 
 **Rust 实现的张量与动态神经网络深度学习库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "voidstackloop/oxideon 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-21 6 → 2026-12-20 6（+0）
+2026-11-22 6 → 2026-12-21 6（+0）
 
 
 ---

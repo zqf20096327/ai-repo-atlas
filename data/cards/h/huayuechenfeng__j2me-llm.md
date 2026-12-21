@@ -40,6 +40,18 @@
 > L5: J2ME LLM 是一个面向 CLDC 1.1 / MIDP 2.0 手机和 Java ME 模拟器的轻量 OpenAI Chat Completions 兼容客户端。当前版本为 v0.4.1，包含多对话、消息编辑/重新生成、联网搜
 > L40: - OpenAI、DeepSeek、Kimi、自定义四个固定档案，Key、模型、端点、思考、多模态、模型缓存和聊天历史彼此隔离。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huayuechenfeng/j2me-llm 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e11567246a7` · [字段定义](../../DATASET.md)*

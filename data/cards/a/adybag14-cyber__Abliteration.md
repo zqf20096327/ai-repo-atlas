@@ -1,6 +1,6 @@
 # adybag14-cyber/Abliteration
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
 
 **面向安全研究者的大模型消融（去拒答）方法手册**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adybag14-cyber/Abliteration 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-20"]
+    title "adybag14-cyber/Abliteration 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-20", "2026-12-21"]
     y-axis "stars" 17 --> 30
-    line [18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+    line [18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 29]
 ```
 
-2026-11-21 18 → 2026-12-20 29（+11）
+2026-11-22 18 → 2026-12-21 29（+11）
 
 
 ---

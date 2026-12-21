@@ -1,6 +1,6 @@
 # snowsky/yourfinanceworks
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/snowsky/yourfinanceworks) · [官网](https://www.yourfinanceworks.com) · 个人维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/snowsky/yourfinanceworks) · [官网](https://www.yourfinanceworks.com) · 个人维护
 
 **面向开发者与小微企业的自托管 AI 财务管理平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snowsky/yourfinanceworks 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-21 17 → 2026-12-20 17（+0）
+2026-11-22 17 → 2026-12-21 17（+0）
 
 
 ---

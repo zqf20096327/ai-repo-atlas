@@ -1,6 +1,6 @@
 # droidrun/mobilerun-agents
 
-⭐ 490 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/droidrun/mobilerun-agents) · 组织维护
+⭐ 491 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/droidrun/mobilerun-agents) · 组织维护
 
 **Mobilerun 的本地 agent 运行时：把自然语言目标转成手机操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "droidrun/mobilerun-agents 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 484 --> 491
-    line [485, 486, 490, 490]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 484 --> 492
+    line [485, 486, 490, 491]
 ```
 
-2026-12-13 485 → 2026-12-20 490（+5）
+2026-12-13 485 → 2026-12-21 491（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # nshkrdotcom/gemini_ex
 
-⭐ 36 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 组织维护
+⭐ 37 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshkrdotcom/gemini_ex) · 组织维护
 
 **Elixir 开发者接入 Google Gemini API 的客户端库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nshkrdotcom/gemini_ex 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-15", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-15", "2026-12-21"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 36, 36]
+    line [36, 37, 36, 37]
 ```
 
-2026-11-21 36 → 2026-12-20 36（+0）
+2026-11-22 36 → 2026-12-21 37（+1）
 
 
 ---

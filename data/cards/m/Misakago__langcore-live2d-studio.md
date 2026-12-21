@@ -1,10 +1,10 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 3,712 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
+⭐ 3,770 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 个人维护 · 中文 README
 
-**开源 WebGL2 Live2D 动画与本地面捕工作台，从设定图生成可动角色**
+**开源 WebGL2 Live2D 动画与本地面捕工作台，让角色跟随用户动作**
 
-基于自研 WebGL2 引擎（不依赖 Cubism SDK）的 Live2D 工作台：提供 4×4 贝塞尔曲面变形、Physics3 耦合摆锤物理、MediaPipe ARKit 52 纯本地面部追踪与麦克风口型同步，支持桌宠透明浮窗、移动端触控与 5 语言界面。角色图层可用 Nano Banana 3 从单张设定图拆分（示例角色为 47 层），仓库内置可复用的 Agent Skill 供 AI Coding Agent 端到端复现流程。源码 AGPL-3.0，立绘与模型素材 CC BY-NC-ND 4.0。支持 pnpm 本地运行与 Cloudflare Workers 部署。
+基于自研 WebGL2 引擎（banana-live2d-player，不依赖 Cubism SDK）的 Live2D 动画工作台：读取一张设定图经 Nano Banana 3 拆分为多层部件，WebGL2 负责网格变形，MediaPipe Face Landmarker 在本地追踪 52 项面部信号驱动眨眼、口型与转头，配 Physics3 多段摆锤物理。面向 Live2D 角色创作者与虚拟形象用户，提供浏览器版工作台、桌宠模式、AI 娘角色合集、角色胶囊投稿与基于 GitHub 仓库的去中心化扩展包体系。运行需 Node/pnpm，构建产物为零外部 CDN 的静态文件。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 零 SDK 自研 WebGL2 引擎：FFD 曲面变形与前向运动学
-- 纯本地 MediaPipe ARKit 52 面捕 + One-Euro 滤波 + 隐私模式
-- 内置 Agent Skill（SKILL.md）支持 AI Coding Agent 复现角色流程
-- 通过 ?pkg=owner/repo 加载 GitHub 仓库扩展角色与插件
+- 零 SDK 自研 WebGL2 引擎：4×4 三次贝塞尔曲面变形、贝塞尔路径变形与统一前向运动学
+- 纯本地隐私面捕：离线打包 MediaPipe Face Landmarker（ARKit 52）+ One-Euro 滤波 + 音频口型，默认隐藏摄像头画面
+- 内置可复用 Agent Skill（nb3-live2d-studio），供 AI Coding Agent 按设定图端到端复现 Studio
+- 通过 ?pkg=owner/repo 链接分享角色、配饰、主题包与沙箱插件，沙箱插件须经用户显式授权运行
 
 ## 适用场景
 
-- 从一张角色设定图拆层并绑定成可动 Live2D 角色
-- 本地摄像头面捕驱动虚拟形象直播或录制
-- 以桌宠模式在桌面显示跟随鼠标的 Live2D 角色
+- 用摄像头驱动 Live2D 角色做面捕直播或虚拟形象展示
+- 从一张角色设定图拆件并绑定为可动的 Live2D 模型
+- 以桌宠模式在桌面常驻透明浮窗角色
+- 通过 GitHub 仓库发布和分享自己的角色包与插件
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:动画/虚拟形象工具
 
 ## 证据(README 行号)
 
-> L133: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
-> L150: - **纯本地隐私面捕**（`src/engine/faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 
-> L152: - **真·透明桌面浮窗（桌宠模式）**（本地开发可用）：在 `pnpm run dev` 启动后点击顶部工具栏「桌宠」按钮，即可将当前角色（含自行导入的 Live2D 角色）抠出为无边框透明置顶桌宠，支持透明区像素级穿透、`C
+> L131: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
+> L146: - **零 SDK 自研 WebGL2 2.5D 引擎**（`banana-live2d-player`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Ne
+> L148: - **纯本地隐私面捕**（`faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 + **隐私模式**（
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 362 --> 4016
-    line [666, 2092, 2719, 2963, 3133, 3388, 3478, 3608, 3646, 3712]
+    title "Misakago/langcore-live2d-studio 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 356 --> 4080
+    line [666, 2092, 2719, 2963, 3133, 3388, 3478, 3608, 3646, 3712, 3770]
 ```
 
-2026-12-10 666 → 2026-12-20 3,712（+3,046）
+2026-12-10 666 → 2026-12-21 3,770（+3,104）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e86a90a08bf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b774dda0dd7f` · [字段定义](../../DATASET.md)*

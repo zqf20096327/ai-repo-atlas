@@ -1,6 +1,6 @@
 # Ceyron/machine-learning-and-simulation
 
-⭐ 1,217 · Jupyter Notebook · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Ceyron/machine-learning-and-simulation) · 个人维护
+⭐ 1,218 · Jupyter Notebook · MIT · 推送 2026-05-22 · [GitHub](https://github.com/Ceyron/machine-learning-and-simulation) · 个人维护
 
 **面向 ML 与仿真的 YouTube 教学笔记与源码合集（英/德）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ceyron/machine-learning-and-simulation 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 1212 --> 1218
-    line [1213, 1214, 1216, 1217, 1217]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 1212 --> 1219
+    line [1213, 1214, 1216, 1217, 1218]
 ```
 
-2026-11-21 1,213 → 2026-12-20 1,217（+4）
+2026-11-22 1,213 → 2026-12-21 1,218（+5）
 
 
 ---

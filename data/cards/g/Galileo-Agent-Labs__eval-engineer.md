@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Galileo-Agent-Labs/eval-engineer 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-30", "2026-12-20"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    title "Galileo-Agent-Labs/eval-engineer 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-21"]
+    y-axis "stars" 43 --> 46
+    line [44, 45, 45]
 ```
 
-2026-11-21 43 → 2026-12-20 45（+2）
+2026-11-22 44 → 2026-12-21 45（+1）
 
 
 ---

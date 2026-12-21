@@ -1,6 +1,6 @@
 # SINGROUP/dscribe
 
-⭐ 474 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/SINGROUP/dscribe) · [官网](https://singroup.github.io/dscribe/) · 组织维护
+⭐ 475 · C++ · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/SINGROUP/dscribe) · [官网](https://singroup.github.io/dscribe/) · 组织维护
 
 **为原子体系生成机器学习描述符的 Python 包**
 
@@ -46,12 +46,12 @@ DScribe 将原子结构转换为固定大小的数值指纹（描述符），供
 ```mermaid
 xychart-beta
     title "SINGROUP/dscribe 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 473 --> 475
-    line [474, 474]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 473 --> 476
+    line [474, 475]
 ```
 
-2026-11-21 474 → 2026-12-20 474（+0）
+2026-11-22 474 → 2026-12-21 475（+1）
 
 
 ---

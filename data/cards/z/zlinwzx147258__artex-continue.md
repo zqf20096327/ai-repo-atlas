@@ -1,6 +1,6 @@
 # zlinwzx147258/artex-continue
 
-⭐ 19 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zlinwzx147258/artex-continue) · 个人维护 · 中文 README
+⭐ 18 · Go · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/zlinwzx147258/artex-continue) · 个人维护 · 中文 README
 
 **面向 24/7 自主任务与授权安全评估的双模式多智能体平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zlinwzx147258/artex-continue 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
+    title "zlinwzx147258/artex-continue 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 12 --> 20
-    line [13, 18, 19]
+    line [13, 18, 19, 18]
 ```
 
-2026-12-16 13 → 2026-12-20 19（+6）
+2026-12-16 13 → 2026-12-21 18（+5）
 
 
 ---

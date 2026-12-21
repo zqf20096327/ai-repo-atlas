@@ -1,6 +1,6 @@
 # k48561276-a11y/Perk-Radar
 
-⭐ 24 · JavaScript · GPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/k48561276-a11y/Perk-Radar) · [官网](https://k48561276-a11y.github.io/Perk-Radar/) · 个人维护 · 中文 README
 
 **给开发者和学生追踪 AI 免费额度与学生优惠的福利看板**
 
@@ -39,6 +39,18 @@
 
 > L3: **查 AI 福利，先看领取条件。** 这里可以查 ChatGPT、Gemini、Claude 和 GitHub Copilot 的免费方案、学生优惠、API 额度及订阅折扣。点开条目即可查看资格、续费规则和官方链接。
 > L57: - **福利看板**展示逐项核对的活动和从 OpenRouter、Kilo Gateway、Vercel AI Gateway 获取的免费模型入口。点击一行查看来源和核对日期。截止时间按北京时间显示。只公布日期的活动按当日结束处理
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "k48561276-a11y/Perk-Radar 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-20 24 → 2026-12-21 24（+0）
 
 
 ---

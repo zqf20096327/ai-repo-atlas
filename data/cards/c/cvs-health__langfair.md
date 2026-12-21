@@ -1,6 +1,6 @@
 # cvs-health/langfair
 
-⭐ 264 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cvs-health/langfair) · [官网](https://cvs-health.github.io/langfair/) · 组织维护
+⭐ 263 · Python · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/cvs-health/langfair) · [官网](https://cvs-health.github.io/langfair/) · 组织维护
 
 **评估 LLM 用例偏见与公平性的 Python 库，供治理审计使用**
 
@@ -46,12 +46,12 @@ CVS Health 团队维护的 LLM 偏见与公平性评估库：采用 Bring Your O
 ```mermaid
 xychart-beta
     title "cvs-health/langfair 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-06", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-06", "2026-12-09", "2026-12-21"]
     y-axis "stars" 261 --> 265
-    line [262, 263, 264, 264]
+    line [262, 263, 264, 263]
 ```
 
-2026-11-21 262 → 2026-12-20 264（+2）
+2026-11-22 262 → 2026-12-21 263（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dingguoliang8-eng/TalkAlive
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · [官网](https://dingguoliang8-eng.github.io/TalkAlive/) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · [官网](https://dingguoliang8-eng.github.io/TalkAlive/) · 个人维护 · 中文 README
 
 **面向开发者的实时 WebRTC 数字人运行时，实现口型同步与情绪编排**
 
@@ -47,12 +47,12 @@ Apache-2.0 许可的模块化实时交互数字人引擎，解耦低延迟 WebRT
 ```mermaid
 xychart-beta
     title "dingguoliang8-eng/TalkAlive 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-05", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 11
     line [3, 7, 9, 10, 10]
 ```
 
-2026-12-05 3 → 2026-12-20 10（+7）
+2026-12-05 3 → 2026-12-21 10（+7）
 
 
 ---

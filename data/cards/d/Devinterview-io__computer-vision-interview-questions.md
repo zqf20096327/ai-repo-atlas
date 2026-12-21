@@ -46,12 +46,12 @@ Devinterview.io 维护的计算机视觉面试题合集，收录 54 道基础问
 ```mermaid
 xychart-beta
     title "Devinterview-io/computer-vision-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-21"]
     y-axis "stars" 129 --> 132
     line [130, 131, 131]
 ```
 
-2026-11-21 130 → 2026-12-20 131（+1）
+2026-11-22 130 → 2026-12-21 131（+1）
 
 
 ---

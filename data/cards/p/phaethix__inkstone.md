@@ -1,6 +1,6 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
 
 **读本地小说生成连载漫画页的工具，免费 API、无需 GPU**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phaethix/inkstone 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-21 18 → 2026-12-20 19（+1）
+2026-11-22 18 → 2026-12-21 19（+1）
 
 
 ---

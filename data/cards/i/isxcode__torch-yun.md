@@ -1,6 +1,6 @@
 # isxcode/torch-yun
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/isxcode/torch-yun) · [官网](https://zhishuyun.isxcode.com) · 组织维护 · 中文 README
+⭐ 29 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/isxcode/torch-yun) · [官网](https://zhishuyun.isxcode.com) · 组织维护 · 中文 README
 
 **给企业的轻量级 AI 应用部署与编排平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isxcode/torch-yun 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-21 29 → 2026-12-20 29（+0）
+2026-11-22 29 → 2026-12-21 29（+0）
 
 
 ---

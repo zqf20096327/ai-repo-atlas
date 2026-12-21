@@ -1,10 +1,10 @@
 # Gabson0x/bountyforge
 
-⭐ 476 · Python · 推送 2026-12-18 · [GitHub](https://github.com/Gabson0x/bountyforge) · [官网](https://bountyforge.xyz) · 个人维护
+⭐ 476 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Gabson0x/bountyforge) · [官网](https://bountyforge.xyz) · 个人维护
 
-**Claude Code 漏洞赏金技能：8 个并行安全代理审计并出报告**
+**给 Claude Code 用户的并行安全审计/漏洞赏金技能**
 
-面向 Claude Code 的漏洞赏金/安全审计技能：并行启动 8 个专项代理（Web/API、智能合约、访问控制、业务逻辑、密码学、竞态、经济安全、侦察），对授权目标执行审计；发现经去重、四道验证门（可反驳/可达/触发/影响）与 CVSS 3.1 评分后生成 HackerOne、Bugcrowd、Intigriti、Immunefi 格式报告。支持 EVM/Move/Solana/TRON 合约、on-chain 地址与 Web/API 目标；启用代码执行后可调度 nmap、sqlmap、ffuf 等本地工具。仅限授权范围内使用。
+面向 Claude Code 的 bug bounty 技能：并行启动 8 个专项安全 agent（Web/API、智能合约、访问控制、业务逻辑、密码学、竞态、经济安全、侦察），对目标做审计，发现项经去重、四道验证门（反驳/可达/触发/影响）与 CVSS 打分后生成 HackerOne/Bugcrowd/Intigriti/Immunefi 格式报告。启用本地执行时可编排 nmap、sqlmap 等本地 CLI 工具；可选 MCP 服务器提供 Solidity 扫描；另有托管沙箱服务 bountyforge.xyz。明确要求仅在授权范围内使用。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 8 个并行安全代理，覆盖 Web/API 与多链智能合约审计
-- 四道验证门（Refutation/Reachability/Trigger/Impact）过滤误报
-- 输出适配 HackerOne/Bugcrowd/Intigriti/Immunefi 平台格式
-- 可编排 nmap、sqlmap、zap 等本地 CLI 工具，另提供 bountyforge.xyz 云端沙箱
+- 8 个专项安全 agent 并行运行，发现项去重并经四道验证门评估
+- 覆盖 EVM、Move/Aptos、Solana、TRON 智能合约及 Web/API 漏洞类
+- 输出 HackerOne/Bugcrowd/Intigriti/Immunefi 平台格式报告与 CVSS 3.1 向量
+- 可编排本地 CLI 工具（nmap、ffuf、sqlmap、zap 等），并提供 Firecracker microVM 云沙箱
 
 ## 适用场景
 
-- 对授权的智能合约或仓库执行漏洞审计并按 Immunefi 格式出报告
-- 对 Web/API 目标批量探测 IDOR、SSRF、SQLi 等漏洞类型
-- 将已确认发现转成 CVSS 3.1 向量与平台可提交报告
+- 对授权范围内的智能合约或 Web/API 目标做漏洞挖掘
+- 将确认的漏洞整理成漏洞赏金平台的提交报告
+- 编排本地安全扫描工具辅助审计流程
 
 ## 场景标签
 
-`网络安全` `代码审查` `多智能体` · 领域:Agent 开发
+`网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: > All-round bug bounty skill for Claude Code — parallelized agents for smart contract audits (EVM, Move, Solana, TR
 > L26: Bounty Forge spins up **8 specialized security agents in parallel**, each attacking a different surface of your tar
-> L167: > **⚠️ Authorization & scope — read first.** Only run BountyForge against targets you are **explicitly authorized*
+> L41: **Local tooling:** When Claude Code execution is enabled, BountyForge can orchestrate local CLI tools like `nmap`, 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Gabson0x/bountyforge 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20"]
+    title "Gabson0x/bountyforge 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 462 --> 477
-    line [464, 465, 464, 463, 464, 466, 469, 471, 472, 476]
+    line [464, 465, 464, 463, 464, 466, 469, 471, 472, 476, 476]
 ```
 
-2026-11-21 464 → 2026-12-20 476（+12）
+2026-11-22 464 → 2026-12-21 476（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `cf25861cfa62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2380b3689257` · [字段定义](../../DATASET.md)*

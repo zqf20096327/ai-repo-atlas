@@ -1,6 +1,6 @@
 # azorng/goose.nvim
 
-⭐ 317 · Lua · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/azorng/goose.nvim) · 个人维护
+⭐ 318 · Lua · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/azorng/goose.nvim) · 个人维护
 
 **Neovim 用户的 goose AI agent 集成插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "azorng/goose.nvim 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 316 --> 318
-    line [317, 317]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 316 --> 319
+    line [317, 318]
 ```
 
-2026-11-21 317 → 2026-12-20 317（+0）
+2026-11-22 317 → 2026-12-21 318（+1）
 
 
 ---

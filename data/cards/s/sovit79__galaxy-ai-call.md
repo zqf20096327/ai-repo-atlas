@@ -1,6 +1,6 @@
 # sovit79/galaxy-ai-call
 
-⭐ 3 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sovit79/galaxy-ai-call) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sovit79/galaxy-ai-call) · 个人维护 · 中文 README
 
 **让三星手机通话变成 LLM 对话的 Termux 自动化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sovit79/galaxy-ai-call 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-20 3（+0）
+2026-12-10 3 → 2026-12-21 3（+0）
 
 
 ---

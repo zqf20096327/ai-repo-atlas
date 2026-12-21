@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 20 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 46 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音控制电脑操作 Agent，可用已有 Claude/ChatGPT 套餐运行**
 
@@ -39,6 +39,18 @@
 
 > L3: **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for
 > L114: 4. Anything else goes to the AI as a numbered list of control names. It answers with one step per line, and each s
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shreyvaughn/osmodive 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 18 --> 48
+    line [20, 46]
+```
+
+2026-12-20 20 → 2026-12-21 46（+26）
 
 
 ---

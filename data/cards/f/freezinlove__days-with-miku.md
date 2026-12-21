@@ -1,6 +1,6 @@
 # freezinlove/days-with-miku
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/freezinlove/days-with-miku) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/freezinlove/days-with-miku) · 个人维护 · 中文 README
 
 **以初音未来为主角的 Windows 3D AI 桌面伙伴与个人智能体**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L7: **Days with Miku** 是一款以初音未来为主角的 Windows 桌面应用。Miku 生活在一个随昼夜变化的 3D 房间里。你可以和她聊天、听歌、一起专注，也可以和她讨论项目，把调研和编程工作交给她。
 > L19: ## 你的 Personal Agent
 > L23: Miku 作为**主 Agent**，负责规划任务和核对结果。多个**子 Agent** 可以在后台并行工作，分别承担资料调研、文件处理、编程和测试。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "freezinlove/days-with-miku 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 5 --> 29
+    line [7, 27]
+```
+
+2026-12-20 7 → 2026-12-21 27（+20）
 
 
 ---

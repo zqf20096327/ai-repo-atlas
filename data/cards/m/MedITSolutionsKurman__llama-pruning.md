@@ -40,6 +40,18 @@
 > L5: A structured pruning toolkit for **dense** and **Mixture-of-Experts (MoE)** LLMs — supporting automatic architecture
 > L94: ## MoE Expert Pruning (REAP + Lossless NVFP4/MXFP8 Slicing)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MedITSolutionsKurman/llama-pruning 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cec4a091d8e0` · [字段定义](../../DATASET.md)*

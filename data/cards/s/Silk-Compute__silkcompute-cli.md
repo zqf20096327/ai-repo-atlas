@@ -1,6 +1,6 @@
 # Silk-Compute/silkcompute-cli
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Silk-Compute/silkcompute-cli) · [官网](https://silkcompute.com) · 组织维护
+⭐ 60 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Silk-Compute/silkcompute-cli) · [官网](https://silkcompute.com) · 组织维护
 
 **一行命令把 Silk Compute 模型接入本地编程 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Silk-Compute/silkcompute-cli 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 25 --> 61
-    line [28, 41, 42, 45, 50, 54, 56, 58, 58]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 25 --> 63
+    line [28, 41, 42, 45, 50, 54, 56, 58, 60]
 ```
 
-2026-12-12 28 → 2026-12-20 58（+30）
+2026-12-12 28 → 2026-12-21 60（+32）
 
 
 ---

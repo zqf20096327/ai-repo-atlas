@@ -1,6 +1,6 @@
 # avinashpaliwal/RI3D
 
-⭐ 81 · Python · 推送 2026-04-23 · [GitHub](https://github.com/avinashpaliwal/RI3D) · [官网](https://people.engr.tamu.edu/nimak/Papers/RI3D) · 组织维护
+⭐ 82 · Python · 推送 2026-04-23 · [GitHub](https://github.com/avinashpaliwal/RI3D) · [官网](https://people.engr.tamu.edu/nimak/Papers/RI3D) · 组织维护
 
 **稀疏视角新视图重建方法：3DGS 结合修复/补全扩散先验**
 
@@ -46,12 +46,12 @@ ICCV 2025 论文的官方实现：从少量（3-9 张）输入图像重建高质
 ```mermaid
 xychart-beta
     title "avinashpaliwal/RI3D 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 79 --> 82
-    line [80, 81, 81]
+    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82]
 ```
 
-2026-11-21 80 → 2026-12-20 81（+1）
+2026-11-22 80 → 2026-12-21 82（+2）
 
 
 ---

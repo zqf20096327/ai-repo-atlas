@@ -1,6 +1,6 @@
 # GooDAnDReaDY/VoiceDeck
 
-⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
+⭐ 13 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/GooDAnDReaDY/VoiceDeck) · [官网](https://voicedeck.dev) · 个人维护
 
 **Windows/Linux 离线语音输入工具：本地识别、翻译与文本润色**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GooDAnDReaDY/VoiceDeck 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 14
     line [3, 13, 13]
 ```
 
-2026-12-14 3 → 2026-12-20 13（+10）
+2026-12-14 3 → 2026-12-21 13（+10）
 
 
 ---

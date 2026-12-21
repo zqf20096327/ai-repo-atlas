@@ -1,6 +1,6 @@
 # Softjey/claude-profiler
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Softjey/claude-profiler) · [官网](https://www.npmjs.com/package/claude-profiler) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Softjey/claude-profiler) · [官网](https://www.npmjs.com/package/claude-profiler) · 个人维护
 
 **为 Claude Code 会话做耗时分析：模型/工具/等待时间终端拆解**
 
@@ -40,6 +40,18 @@
 > L8: See where the time went in a Claude Code session: how much was the model, how much was
 > L9: tools, how much was you. It reads the transcripts Claude Code already saves in
 > L124: |Overview|The time split, and what each bucket holds: your prompts and how long each took to write, the unaccounte
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Softjey/claude-profiler 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-20 14 → 2026-12-21 15（+1）
 
 
 ---

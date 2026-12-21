@@ -1,17 +1,17 @@
 # sleepinginsummer/agent-browser-cli
 
-⭐ 649 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
+⭐ 649 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sleepinginsummer/agent-browser-cli) · [官网](https://www.npmjs.com/package/@sleepinsummer/agent-browser-cli) · 个人维护 · 中文 README
 
-**给 AI Agent 提供浏览器感知与控制能力的 CLI**
+**让 AI Agent 控制真实 Chrome 会话的浏览器操作 CLI**
 
-通过 Chrome 扩展连接用户真实浏览器，保留登录态和 Cookie，为 codex、claude code、opencode 等 Agent CLI 提供标签页扫描/切换、页面 JS 执行、Cookie 读取、CDP 控制、截图、文件上传、下拉框与表单操作等命令。CLI 端用 Rust 实现，含常驻 daemon 与启动锁，支持多 Profile 别名路由与 WebSocket 端口配置。需配合 Chrome 扩展使用，README 明确其不是 Selenium/Playwright。
+通过 Chrome 扩展连接用户真实浏览器，保留登录态与 Cookie，为 codex、claude code、opencode 等编码 Agent 提供标签页扫描/切换、页面 JS 执行、Cookie 读取、CDP 控制、截图、文件上传、下拉框操作等命令。Rust 实现 CLI 与常驻服务，支持多 Profile 别名路由与 WebSocket 端口配置。需配合 Chrome 扩展使用，README 明确说明其非 Selenium/Playwright 替代，定位为已有浏览器会话内的 Agent 辅助工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 通过 Chrome 扩展复用真实浏览器登录态与 Cookie
-- 提供标签页扫描、JS 执行、CDP、截图、文件上传等命令
-- 附带 skills/agent-browser-cli/SKILL.md 供 AI 参考
-- 支持多 Chrome Profile 别名（--profile）与自定义 WebSocket 端口
+- 提供标签页扫描、JS 执行、CDP 控制、截图、文件上传等 9 类能力
+- Rust 实现 CLI 与常驻服务，支持 Windows/Mac/Linux（含 WSL）
+- 附带 SKILL.md 供 AI 参考使用
 
 ## 适用场景
 
-- 让 Agent 操作管理后台、配置页面、表单系统等网页工具
-- 复用登录态做需认证页面的数据提取
+- 让编码 Agent 操作管理后台、配置页面、表单系统
+- 复用登录态页面做数据提取
 - 前端页面 Debug：读 DOM、执行 JS、截图确认
-- 自动化验证页面流程：表单提交、按钮点击、跳转检查
+- 复用真实浏览器环境做页面流程自动化验证
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L18: `agent-browser-cli` 是一个面向 Agent 的浏览器感知与控制工具。它通过 Chrome 扩展连接用户真实浏览器，保留登录态和 Cookie，提供标签页扫描、页面 JS 执行、Cookie 读取、CDP 控制、
 > L40: - 从 GenericAgent 中拆出浏览器控制能力，使用cli 提供给codex、claude code、opencode使用。GenericAgent浏览器插件不需要重新安装，可以共用同一个插件
+> L46: - rust实现cli端
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "sleepinginsummer/agent-browser-cli 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "sleepinginsummer/agent-browser-cli 星数(近 14 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 648 --> 653
-    line [651, 650, 649, 650, 651, 652, 651, 650, 652, 651, 650, 651, 650, 649, 649]
+    line [650, 649, 650, 651, 652, 651, 650, 652, 651, 650, 651, 650, 649, 649]
 ```
 
-2026-11-21 651 → 2026-12-20 649（-2）
+2026-11-22 650 → 2026-12-21 649（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `cef7a2d400d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3baa32687eca` · [字段定义](../../DATASET.md)*

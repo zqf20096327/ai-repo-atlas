@@ -1,10 +1,10 @@
 # LibreChat-AI/docs
 
-⭐ 709 · MDX · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LibreChat-AI/docs) · [官网](https://www.librechat.ai) · 组织维护
+⭐ 710 · MDX · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LibreChat-AI/docs) · [官网](https://www.librechat.ai) · 组织维护
 
-**LibreChat 官方文档、博客与更新日志站点（librechat.ai）**
+**LibreChat 文档、博客与更新日志的官方文档站点源码**
 
-本仓库承载 LibreChat 开源自托管 AI 聊天平台的官方文档、博客与更新日志，以 Next.js 16 + Fumadocs + MDX 构建，部署于 www.librechat.ai。文档内容按目录分节、meta.json 控制侧边栏；支持 14 种语言翻译及分语言的静态搜索索引（Orama）；每个发布版本自动归档为冻结快照并提供版本切换。站内含 Ask AI 页内助手（Vercel AI SDK + OpenRouter，基于文档作答）。运行需 Node.js 22.x–24.x 与 pnpm；Ask AI 与限流功能需配置环境变量。
+本仓库是 LibreChat（开源自托管 AI 聊天平台）的官方网站源码，承载文档、博客与更新日志，以 Next.js + Fumadocs 构建，内容用 MDX 编写。提供基于 Orama 的客户端全文搜索（按语言预建索引）、14 种语言的翻译、内页 Ask AI 助手（Vercel AI SDK + OpenRouter）以及版本化的文档归档机制（归档快照从 v0.8.2 起）。本地运行需 Node.js 22–24 与 pnpm，克隆后 pnpm 安装并启动于 3333 端口；应用本体位于另一仓库。
 
 ## 筛选速览
 
@@ -13,31 +13,31 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 14 种语言的翻译文档与分语言静态全文搜索索引
-- 每个发布版本自动归档为只读英文快照并支持版本切换
-- 页内 Ask AI 助手基于 Vercel AI SDK + OpenRouter 以文档内容作答
-- cookieless 自托管分析，无追踪横幅
+- Next.js 16 + Fumadocs + MDX 构建的文档站，含博客与更新日志
+- Orama 客户端全文搜索，各语言预建静态索引，含 CJK 等分词器
+- 14 种语言的翻译工作流，英文为源文件
+- 文档版本归档机制：每个发布版本生成冻结快照并可切换
 
 ## 适用场景
 
-- 查找 LibreChat 的安装、配置与部署说明
-- 按版本查阅历史发布文档快照
-- 为 LibreChat 贡献或翻译文档内容
+- 查阅与搜索 LibreChat 各版本的安装、配置与部署文档
+- 通过翻译工作流为文档贡献新的语言版本
+- 搭建并本地运行 librechat.ai 文档站点
 
 ## 场景标签
 
- · 领域:开发者文档/文档站点
+ · 领域:开发者文档/文档基础设施
 
 ## 证据(README 行号)
 
-> L5:  LibreChat Documentation
+> L7:  The official documentation, blog, and changelog for
 > L44: This repository powers **www.librechat.ai**: the docs, guides, blog, and changelog for LibreChat. It is a Next.js a
 > L52: - 📚 **Complete documentation** covering setup, configuration, deployment, and every LibreChat feature.
 
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "LibreChat-AI/docs 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 699 --> 710
-    line [700, 701, 703, 704, 705, 704, 705, 707, 708, 709]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 700 --> 711
+    line [701, 703, 704, 705, 704, 705, 707, 708, 709, 710]
 ```
 
-2026-11-21 700 → 2026-12-20 709（+9）
+2026-11-22 701 → 2026-12-21 710（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9b8f9aa07894` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a2fc61fcf5b5` · [字段定义](../../DATASET.md)*

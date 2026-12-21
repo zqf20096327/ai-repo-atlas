@@ -1,10 +1,10 @@
 # SciSharp/LLamaSharp
 
-⭐ 3,835 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
+⭐ 3,836 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SciSharp/LLamaSharp) · [官网](https://scisharp.github.io/LLamaSharp) · 组织维护 · 中文 README
 
-**C#/.NET 开发者在本地设备运行 LLaMA 类 LLM 的库**
+**在 .NET 应用中本地运行 LLaMA 类模型的 C# 库**
 
-基于 llama.cpp 的跨平台 .NET 库，通过 NuGet 分发主包与预编译后端包（CPU/CUDA/Metal/Vulkan），无需自行编译 C++。提供高层 API 与 RAG 支持，模型需使用 GGUF 格式文件（可从 PyTorch/Huggingface 格式转换或从 Huggingface 下载已转换版本）。README 给出聊天会话示例、GPU 未启用与推理速度等 FAQ 排查指引，并维护与 llama.cpp commit 的版本对应表；若无匹配的预编译后端，可按指南自行编译。
+LLamaSharp 是一个跨平台 C#/.NET 库，基于 llama.cpp 在本地设备上运行 LLaMA/LLaVA 等模型，CPU 与 GPU 均可推理。推理能力以预编译 backend 包分发（CPU/CUDA/Metal/Vulkan），用户无需自行编译 C++；模型需使用 GGUF 格式文件，可从 Huggingface 搜索或用 llama.cpp 脚本自行转换。提供高层 API 与 RAG 支持，README 另附聊天示例、FAQ 与版本-llama.cpp commit 对应表。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@
 
 ## 能力要点
 
-- 提供 CPU/CUDA/Metal/Vulkan 预编译后端包，无需编译 C++
-- 高层 API 与 RAG 支持，便于在应用中部署 LLM
-- 使用 GGUF 格式模型文件，附版本与 llama.cpp commit 对应表
-- BotSharp、Langchain、MaIN.NET 等第三方集成与多类应用示例
+- 提供 CPU/CUDA/Metal/Vulkan 预编译 backend 包，无需编译 C++
+- 使用 GGUF 格式模型文件，支持从 PyTorch/Huggingface 格式转换
+- 基于 llama.cpp，CPU 与 GPU 均可推理
+- 提供 BotSharp、Langchain、MaIN.NET 等集成与多平台示例
 
 ## 适用场景
 
-- 在 .NET 应用中集成本地 LLM 聊天能力
-- 在 Windows/Linux/Mac 的 CPU 或 GPU 上运行 GGUF 模型
-- 结合 BotSharp/Langchain 构建应用，或参考 Unity/ASP.NET/Blazor 示例开发
+- 在 C#/.NET 应用中嵌入本地 LLM 聊天功能
+- 在 Unity、WPF、Blazor 或 ASP.NET 项目中部署 LLM
+- 根据设备选择 CPU/CUDA/Metal/Vulkan 后端运行推理
 
 ## 场景标签
 
-`聊天机器人` `RAG` `推理引擎` · 领域:对话与助手
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: **LLamaSharp is a cross-platform library to run 🦙LLaMA model (and others) on your local device. Based on llama.cpp,
-> L44: There are integrations for the following libraries, making it easier to develop your APP. These integrations are de
+> L67: To gain high performance, LLamaSharp interacts with native libraries compiled from c++, these are called `backends`
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SciSharp/LLamaSharp 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 3824 --> 3838
-    line [3826, 3825, 3826, 3827, 3830, 3831, 3833, 3834, 3836, 3837, 3835, 3835]
+    line [3826, 3825, 3826, 3827, 3830, 3831, 3833, 3834, 3836, 3837, 3835, 3836]
 ```
 
-2026-11-21 3,826 → 2026-12-20 3,835（+9）
+2026-11-22 3,826 → 2026-12-21 3,836（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f2947219fb4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `887cc4cefd38` · [字段定义](../../DATASET.md)*

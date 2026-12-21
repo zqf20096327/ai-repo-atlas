@@ -1,6 +1,6 @@
 # PxA-Labs/AutoMaintainer
 
-⭐ 30 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PxA-Labs/AutoMaintainer) · [官网](https://auto-maintainer.vercel.app) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/PxA-Labs/AutoMaintainer) · [官网](https://auto-maintainer.vercel.app) · 组织维护
 
 **在 GitHub 仓库内自主把 issue 变成已评审 PR 的多智能体流水线**
 
@@ -46,12 +46,12 @@ AutoMaintainer 用 LangGraph 编排五个 agent（Architect、Visionary、Review
 ```mermaid
 xychart-beta
     title "PxA-Labs/AutoMaintainer 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-12-07", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-28", "2026-12-07", "2026-12-18", "2026-12-21"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 30, 30]
 ```
 
-2026-11-21 27 → 2026-12-20 30（+3）
+2026-11-22 27 → 2026-12-21 30（+3）
 
 
 ---

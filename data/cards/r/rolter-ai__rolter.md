@@ -1,6 +1,6 @@
 # rolter-ai/rolter
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rolter-ai/rolter) · [官网](https://rolter-ai.github.io/rolter/) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rolter-ai/rolter) · [官网](https://rolter-ai.github.io/rolter/) · 组织维护
 
 **Rust 编写的 OpenAI/Anthropic 兼容 AI 网关与负载均衡器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rolter-ai/rolter 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mithoslol/Filmworkbench
 
-⭐ 34 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
 
 **在自己电脑上用 AI agent 制作带对白短片的工具集**
 
@@ -45,13 +45,13 @@ Filmworkbench 以 ZIP 发布，用户在 agent（Claude Code、Codex 或本地 L
 
 ```mermaid
 xychart-beta
-    title "Mithoslol/Filmworkbench 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 16 --> 35
-    line [17, 25, 29, 30, 31, 33, 34]
+    title "Mithoslol/Filmworkbench 星数(近 8 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 15 --> 41
+    line [17, 25, 29, 30, 31, 33, 34, 39]
 ```
 
-2026-12-12 17 → 2026-12-20 34（+17）
+2026-12-12 17 → 2026-12-21 39（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # BerryUIKI/Omera
 
-⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://berryuiki.com/en/research/omera/) · 个人维护 · 中文 README
+⭐ 102 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://berryuiki.com/en/research/omera/) · 个人维护 · 中文 README
 
 **本地 AI 生成图的资产管理器与提示词工作室**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BerryUIKI/Omera 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "BerryUIKI/Omera 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 101 --> 104
-    line [103, 102]
+    line [103, 102, 102]
 ```
 
-2026-12-19 103 → 2026-12-20 102（-1）
+2026-12-19 103 → 2026-12-21 102（-1）
 
 
 ---

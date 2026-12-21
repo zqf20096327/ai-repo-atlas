@@ -43,13 +43,13 @@ Langfuse 官方维护的 Claude Code 插件：通过 hook 把用户提示、agen
 
 ```mermaid
 xychart-beta
-    title "langfuse/claude-observability-plugin 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-09", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 34, 35, 35]
+    title "langfuse/claude-observability-plugin 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 31 --> 36
+    line [32, 34, 35, 35]
 ```
 
-2026-11-21 31 → 2026-12-20 35（+4）
+2026-11-22 32 → 2026-12-21 35（+3）
 
 
 ---

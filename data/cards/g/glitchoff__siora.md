@@ -1,6 +1,6 @@
 # glitchoff/siora
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/glitchoff/siora) · [官网](https://sioralabs.com) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/glitchoff/siora) · [官网](https://sioralabs.com) · 个人维护
 
 **自托管 AI 聊天工作区：持久 agent、BYOK 模型与 MCP 连接器**
 
@@ -41,6 +41,18 @@
 > L17: Siora is a chat workspace built around persistent agents. You can chat with
 > L26: - Bring your own key (BYOK). Connect provider keys and register your own
 > L40: - No billing built in. Models run on provider keys configured on the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "glitchoff/siora 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-20 6 → 2026-12-21 7（+1）
 
 
 ---

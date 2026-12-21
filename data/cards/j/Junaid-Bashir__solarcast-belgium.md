@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Junaid-Bashir/solarcast-belgium 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    title "Junaid-Bashir/solarcast-belgium 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
 ```
 
-2026-11-21 6 → 2026-12-20 7（+1）
+2026-11-22 7 → 2026-12-21 7（+0）
 
 
 ---

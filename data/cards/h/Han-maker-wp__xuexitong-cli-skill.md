@@ -42,6 +42,18 @@
 > L12: 遵循 Agent Skills 开放规范 的技能包(SKILL.md),让 AI Agent 熟练操作**网页版学习通**(i.chaoxing.com):
 > L43: |把学习通接进 Claude Desktop 这类只认 MCP 的客户端|chaoxing-mcp|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Han-maker-wp/xuexitong-cli-skill 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-20 11 → 2026-12-21 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f27d5a2d8cbf` · [字段定义](../../DATASET.md)*

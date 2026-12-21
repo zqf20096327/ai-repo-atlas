@@ -41,6 +41,18 @@
 > L10: An open-source, self-hosted desktop app (GUI + CLI) written in **Rust** using **FFmpeg** and fast AI decision model
 > L145: 1. ffmpeg reads the video once. It samples 2 frames per second at 768 px wide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Khalil-Alturk/mbc2 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0604850e18d6` · [字段定义](../../DATASET.md)*

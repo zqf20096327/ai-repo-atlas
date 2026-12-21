@@ -1,6 +1,6 @@
 # thediymaker/obleth-gateway
 
-⭐ 34 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
+⭐ 34 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/thediymaker/obleth-gateway) · [官网](https://obleth.com) · 个人维护
 
 **多租户 AI 网关：为共享 GPU 集群做加权公平调度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thediymaker/obleth-gateway 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-21"]
     y-axis "stars" 29 --> 35
     line [30, 31, 32, 33, 34, 34]
 ```
 
-2026-11-21 30 → 2026-12-20 34（+4）
+2026-11-22 30 → 2026-12-21 34（+4）
 
 
 ---

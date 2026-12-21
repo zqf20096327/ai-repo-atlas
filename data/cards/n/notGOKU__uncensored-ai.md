@@ -1,6 +1,6 @@
 # notGOKU/uncensored-ai
 
-⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/notGOKU/uncensored-ai) · 个人维护
+⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/notGOKU/uncensored-ai) · 个人维护
 
 **面向开发者的无审查模型托管 API 服务**
 
@@ -44,12 +44,12 @@ Abitmodels 以托管 API 形式提供一组无对齐限制的模型，包括无�
 ```mermaid
 xychart-beta
     title "notGOKU/uncensored-ai 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 7 --> 17
-    line [8, 16, 16]
+    line [8, 16, 15]
 ```
 
-2026-12-18 8 → 2026-12-20 16（+8）
+2026-12-18 8 → 2026-12-21 15（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # loqimean/awesome-claude-code-hooks
 
-⭐ 12 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
+⭐ 13 · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/loqimean/awesome-claude-code-hooks) · 个人维护
 
 **Claude Code hooks 生态的策展清单：钩子、指南与工具聚合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "loqimean/awesome-claude-code-hooks 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-13 10 → 2026-12-20 12（+2）
+2026-12-13 10 → 2026-12-21 13（+3）
 
 
 ---

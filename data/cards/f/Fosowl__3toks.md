@@ -1,6 +1,6 @@
 # Fosowl/3toks
 
-⭐ 12 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Fosowl/3toks) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Fosowl/3toks) · 个人维护
 
 **面向小型本地 LLM 的低 token 消耗 agent 框架**
 
@@ -47,12 +47,12 @@ ThreeToks 是一个在本机运行的 AI agent 框架，面向小参数量语言
 ```mermaid
 xychart-beta
     title "Fosowl/3toks 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

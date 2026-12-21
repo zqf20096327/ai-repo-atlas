@@ -45,13 +45,13 @@ Python 编写的命令行工具，将整个数据密集型项目编译为单个�
 
 ```mermaid
 xychart-beta
-    title "arianmokhtariha/data2prompt 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    title "arianmokhtariha/data2prompt 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
 ```
 
-2026-11-21 28 → 2026-12-20 29（+1）
+2026-11-22 29 → 2026-12-21 29（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # EschatiaLabs/localdive
 
-⭐ 440 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/EschatiaLabs/localdive) · [官网](https://localdive.mertkayacs.com) · 组织维护
+⭐ 530 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/EschatiaLabs/localdive) · [官网](https://localdive.info) · 组织维护
 
 **语音指挥电脑完成操作的本地 GUI 助手，全本地运行**
 
@@ -46,13 +46,13 @@ localdive 是一个全本地的语音桌面助手：用户说出指令后由四�
 
 ```mermaid
 xychart-beta
-    title "EschatiaLabs/localdive 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 71 --> 473
-    line [104, 228, 387, 419, 440]
+    title "EschatiaLabs/localdive 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 62 --> 572
+    line [104, 228, 387, 419, 440, 530]
 ```
 
-2026-12-16 104 → 2026-12-20 440（+336）
+2026-12-16 104 → 2026-12-21 530（+426）
 
 
 ---

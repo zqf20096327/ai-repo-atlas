@@ -1,6 +1,6 @@
 # ersilia-os/ersilia
 
-⭐ 323 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ersilia-os/ersilia) · [官网](https://ersilia.io) · 组织维护
+⭐ 324 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ersilia-os/ersilia) · [官网](https://ersilia.io) · 组织维护
 
 **面向传染病与被忽视疾病研究的预训练 AI/ML 模型库与 CLI**
 
@@ -46,12 +46,12 @@ Ersilia Model Hub 提供一个统一平台，收录用于传染病与被忽视�
 ```mermaid
 xychart-beta
     title "ersilia-os/ersilia 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 320 --> 324
-    line [321, 322, 323, 322, 323, 323]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 320 --> 325
+    line [321, 322, 323, 322, 323, 324]
 ```
 
-2026-11-21 321 → 2026-12-20 323（+2）
+2026-11-22 321 → 2026-12-21 324（+3）
 
 
 ---

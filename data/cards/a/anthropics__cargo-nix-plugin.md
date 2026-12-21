@@ -1,6 +1,6 @@
 # anthropics/cargo-nix-plugin
 
-⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/cargo-nix-plugin) · 组织维护
+⭐ 86 · Rust · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/anthropics/cargo-nix-plugin) · 组织维护
 
 **Nix 插件：原生解析 Cargo workspace，按 crate 构建 Rust 项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/cargo-nix-plugin 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 79 --> 86
-    line [80, 82, 83, 84, 85, 85]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 79 --> 87
+    line [80, 82, 83, 84, 85, 86]
 ```
 
-2026-11-21 80 → 2026-12-20 85（+5）
+2026-11-22 80 → 2026-12-21 86（+6）
 
 
 ---

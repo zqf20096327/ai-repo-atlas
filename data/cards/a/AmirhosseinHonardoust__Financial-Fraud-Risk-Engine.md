@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/Financial-Fraud-Risk-Engine
 
-⭐ 23 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/AmirhosseinHonardoust/Financial-Fraud-Risk-Engine) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/AmirhosseinHonardoust/Financial-Fraud-Risk-Engine) · 个人维护
 
 **基于合成数据的金融欺诈风险端到端演示系统，含成本敏感阈值与 SHAP 解释**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Financial-Fraud-Risk-Engine 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 24（+1）
 
 
 ---

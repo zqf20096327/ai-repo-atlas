@@ -1,6 +1,6 @@
 # hisvill/skill-indonesia
 
-⭐ 3 · JavaScript · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/hisvill/skill-indonesia) · [官网](https://perpustakaan-skill.vercel.app) · 个人维护
+⭐ 4 · JavaScript · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/hisvill/skill-indonesia) · [官网](https://perpustakaan-skill.vercel.app) · 个人维护
 
 **面向印尼语用户的 Claude/Gemini/ChatGPT 技能集合库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hisvill/skill-indonesia 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-20 3（+0）
+2026-12-14 3 → 2026-12-21 4（+1）
 
 
 ---

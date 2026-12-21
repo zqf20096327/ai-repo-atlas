@@ -1,6 +1,6 @@
 # alibaba/CloudEval-YAML
 
-⭐ 40 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/alibaba/CloudEval-YAML) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/alibaba/CloudEval-YAML) · 组织维护
 
 **云原生 YAML 配置生成的大模型基准测试（1011 题）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/CloudEval-YAML 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-21 40 → 2026-12-20 40（+0）
+2026-11-22 40 → 2026-12-21 41（+1）
 
 
 ---

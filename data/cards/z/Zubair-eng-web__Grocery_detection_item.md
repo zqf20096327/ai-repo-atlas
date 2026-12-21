@@ -41,6 +41,18 @@
 > L90: - **Local YOLO** (YOLOv8, CPU): private, runs on this PC. The pretrained COCO model knows only apple, banana, orang
 > L98: - Runs on this PC (CPU), no internet and no billing. Detects about 80 classes: vegetables (tomato, potato, onion, o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zubair-eng-web/Grocery_detection_item 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-20 7 → 2026-12-21 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `662dac36714e` · [字段定义](../../DATASET.md)*

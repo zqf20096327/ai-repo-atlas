@@ -1,6 +1,6 @@
 # danielmiessler/Substrate
 
-⭐ 946 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/danielmiessler/Substrate) · [官网](https://www.youtube.com/watch?v=ky7ejowc_qY) · 个人维护
+⭐ 946 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/danielmiessler/Substrate) · [官网](https://www.youtube.com/watch?v=ky7ejowc_qY) · 个人维护
 
 **连接17+知识组件的人类福祉知识库与数据框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "danielmiessler/Substrate 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 938 --> 948
-    line [939, 941, 943, 944, 945, 946, 945, 946, 947, 946, 946]
+    title "danielmiessler/Substrate 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 940 --> 948
+    line [941, 943, 944, 945, 946, 945, 946, 947, 946, 946]
 ```
 
-2026-11-21 939 → 2026-12-20 946（+7）
+2026-11-22 941 → 2026-12-21 946（+5）
 
 
 ---

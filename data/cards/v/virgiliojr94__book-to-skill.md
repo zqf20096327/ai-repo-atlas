@@ -1,18 +1,18 @@
 # virgiliojr94/book-to-skill
 
-⭐ 40,586 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护
+⭐ 40,628 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/virgiliojr94/book-to-skill) · 个人维护 · 中文 README
 
-**把书籍与文档转成 Agent Skills 供各 AI agent 按需调用的工具**
+**把书籍文档转成按需加载的结构化 Agent Skill 的转换器**
 
-由一个确定性 Python 抽取器与规格驱动的生成器两部分组成：先从 PDF/EPUB/DOCX/Markdown 等格式抽取文本与元数据，再由宿主 agent 按 SKILL.md 规格把书籍蒸馏为结构化技能（章节文件、术语表、模式与速查表），写入跨 agent 的 skills 目录，供 GitHub Copilot CLI、Claude Code、Codex、OpenCode 等支持 Agent Skills 标准的宿主按需加载。支持本地文件模式与经 MCP 的远程搜索模式；扫描版 PDF 需先自行 OCR；依赖可选抽取工具（poppler、docling 等）。
+将本地 PDF/EPUB/DOCX/MD 等文件或文件夹转换为符合 Agent Skills 标准的技能包（SKILL.md + 分章文件 + 词汇表 + 模式/速查表），供 GitHub Copilot CLI、Claude Code、Codex、OpenCode 等 agent 按需读取章节作答。架构分两半：确定性 Python 提取器负责文档转文本，生成部分由宿主 agent 按规范驱动；还提供 MCP 远程搜索路径与可选的本地 Web 界面。自述答案准确率尚未测量，token 节省比例为估算值。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -26,26 +26,24 @@
 
 ## 能力要点
 
-- 输出 SKILL.md + 按需加载的章节文件、术语表、模式与速查表
-- 支持 GitHub Copilot CLI / Claude Code / Codex / OpenCode 等多宿主的 Agent Skills 标准
-- Search & Read 模式经 MCP 按标题/作者/ISBN/DOI 搜索并逐章转换，本地路径零外发网络请求
-- 确定性 Python 抽取器按格式自动选择工具（poppler/docling/ebooklib 等）
+- 输出 SKILL.md + 分章文件，章节按需加载以控制技能体积
+- 支持 MCP Search & Read：按标题/作者/ISBN/DOI 远程检索并逐章转换
+- 跨 agent 技能目录 ~/.agents/skills/ 一份安装多宿主发现
+- 可选 Book-to-Skill Studio 本地 Web 界面，支持 docker compose 运行
 
 ## 适用场景
 
-- 把技术书转成技能后让编码 agent 按章节回答问题
-- 将内部文档、架构决策记录折叠成团队可查询的技能
-- 把论文集与笔记合并为单个统一技能随新资料更新
-- 复用品牌手册、RFC 等常查文档作为 agent 参考知识
+- 把常读的技术书转成技能，编码时按需提问具体章节
+- 把内部文档/运行手册折叠成团队可查询的技能
+- 将论文集与个人笔记合并为统一技能并增量更新
 
 ## 场景标签
 
-`知识库管理` `文档解析` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12:  Turn any technical book, document folder, or collection of sources into a unified agent skill — ready to study, re
-> L35:  Compile books and documentation into structured, on-demand agent skills.
 > L95: Two halves: a deterministic Python **extractor** (document → clean text + metadata) and a spec-driven **generator**
 
 ## 星数曲线
@@ -53,13 +51,13 @@
 ```mermaid
 xychart-beta
     title "virgiliojr94/book-to-skill 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 38369 --> 40787
-    line [38570, 38639, 38750, 38873, 39031, 39105, 39167, 39213, 39294, 39387, 39511, 39627, 39693, 39760, 39827, 39943, 40094, 40175, 40229, 40272, 40317, 40377, 40423, 40513, 40562, 40586]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 38441 --> 40826
+    line [38639, 38750, 38873, 39031, 39105, 39167, 39213, 39294, 39387, 39511, 39627, 39693, 39760, 39827, 39943, 40094, 40175, 40229, 40272, 40317, 40377, 40423, 40513, 40562, 40586, 40628]
 ```
 
-2026-11-21 38,570 → 2026-12-20 40,586（+2,016）
+2026-11-22 38,639 → 2026-12-21 40,628（+1,989）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `6ba4dfc50832` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `9f5bbb8ed733` · [字段定义](../../DATASET.md)*

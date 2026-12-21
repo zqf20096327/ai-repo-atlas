@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nxtg-ai/forge-orchestrator 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 166 --> 169
-    line [167, 168, 168]
+    title "nxtg-ai/forge-orchestrator 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 167 --> 169
+    line [168, 168]
 ```
 
-2026-11-21 167 → 2026-12-20 168（+1）
+2026-11-22 168 → 2026-12-21 168（+0）
 
 
 ---

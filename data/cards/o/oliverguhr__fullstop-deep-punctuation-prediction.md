@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oliverguhr/fullstop-deep-punctuation-prediction 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-21 90 → 2026-12-20 90（+0）
+2026-11-22 90 → 2026-12-21 90（+0）
 
 
 ---

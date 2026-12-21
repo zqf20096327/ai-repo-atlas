@@ -1,6 +1,6 @@
 # AoharuCat/Closure
 
-⭐ 171 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/AoharuCat/Closure) · [官网](https://aoharucat.github.io/Closure/) · 个人维护 · 中文 README
+⭐ 171 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/AoharuCat/Closure) · [官网](https://aoharucat.github.io/Closure/) · 个人维护 · 中文 README
 
 **面向网文与长篇作者的本地优先 AI 小说创作 IDE**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AoharuCat/Closure 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-02", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "AoharuCat/Closure 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-12-02", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 4 --> 186
-    line [19, 20, 21, 103, 166, 170, 171]
+    line [19, 20, 21, 103, 166, 170, 171, 171]
 ```
 
-2026-11-21 19 → 2026-12-20 171（+152）
+2026-11-22 19 → 2026-12-21 171（+152）
 
 
 ---

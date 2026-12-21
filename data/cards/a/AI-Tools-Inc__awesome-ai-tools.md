@@ -39,6 +39,18 @@
 > L3: A curated list of awesome AI tools to help automate your workflows and 10x your output. Checkout AI Tools for even m
 > L17: ## Contents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AI-Tools-Inc/awesome-ai-tools 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-20 51 → 2026-12-21 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `82ea2b9bd002` · [字段定义](../../DATASET.md)*

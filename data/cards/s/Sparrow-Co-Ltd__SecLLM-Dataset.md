@@ -1,6 +1,6 @@
 # Sparrow-Co-Ltd/SecLLM-Dataset
 
-⭐ 75 · Python · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
+⭐ 75 · Python · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/Sparrow-Co-Ltd/SecLLM-Dataset) · [官网](https://sparrow-co-ltd.github.io/SecLLM-Dataset-Portal/) · 组织维护 · 中文 README
 
 **面向 LLM 训练的安全漏洞检测/修复静态分析数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sparrow-Co-Ltd/SecLLM-Dataset 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-21"]
     y-axis "stars" 50 --> 77
     line [52, 73, 74, 75, 75]
 ```
 
-2026-11-21 52 → 2026-12-20 75（+23）
+2026-11-22 52 → 2026-12-21 75（+23）
 
 
 ---

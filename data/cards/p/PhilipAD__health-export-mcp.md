@@ -1,6 +1,6 @@
 # PhilipAD/health-export-mcp
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PhilipAD/health-export-mcp) · [官网](https://www.healthexport.dev) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/PhilipAD/health-export-mcp) · [官网](https://www.healthexport.dev) · 个人维护
 
 **把 Apple Health 数据暴露给 AI agent 查询的本地 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PhilipAD/health-export-mcp 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    line [11, 12, 13, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 13（+2）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

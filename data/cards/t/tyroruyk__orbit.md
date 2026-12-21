@@ -1,6 +1,6 @@
 # tyroruyk/orbit
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tyroruyk/orbit) · [官网](https://ashenarc.com/labs) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tyroruyk/orbit) · [官网](https://ashenarc.com/labs) · 个人维护
 
 **隐私优先的离线桌面 AI 工作区与 agent 工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tyroruyk/orbit 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 3（+0）
 
 
 ---

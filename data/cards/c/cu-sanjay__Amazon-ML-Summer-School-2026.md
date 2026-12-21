@@ -1,6 +1,6 @@
 # cu-sanjay/Amazon-ML-Summer-School-2026
 
-⭐ 627 · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/cu-sanjay/Amazon-ML-Summer-School-2026) · [官网](https://amazonschool.tech) · 个人维护
+⭐ 626 · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/cu-sanjay/Amazon-ML-Summer-School-2026) · [官网](https://amazonschool.tech) · 个人维护
 
 **Amazon ML Summer School 课程资料与历年真题汇编，面向备考学生**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cu-sanjay/Amazon-ML-Summer-School-2026 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "cu-sanjay/Amazon-ML-Summer-School-2026 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 625 --> 630
-    line [627, 626, 627, 628, 627, 628, 629, 628, 627]
+    line [627, 626, 627, 628, 627, 628, 629, 628, 627, 626]
 ```
 
-2026-11-21 627 → 2026-12-20 627（+0）
+2026-11-22 627 → 2026-12-21 626（-1）
 
 
 ---

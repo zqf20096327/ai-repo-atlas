@@ -1,6 +1,6 @@
 # jin-bo/agentao
 
-⭐ 317 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
+⭐ 317 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
 **Python 嵌入式治理型 AI agent 运行时：权限、MCP、记忆、审计回放内置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jin-bo/agentao 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-21"]
     y-axis "stars" 313 --> 318
     line [314, 315, 316, 317, 317]
 ```
 
-2026-11-21 314 → 2026-12-20 317（+3）
+2026-11-22 314 → 2026-12-21 317（+3）
 
 
 ---

@@ -42,6 +42,18 @@
 > L67: - 可选用本机 CPU WD14 预打标，再交由视觉 LLM（支持 OpenAI 兼容 API 直连或本地桥接）生成独立文生图描述；支持自定义本机 `SKILL.md` 扩写规则。
 > L68: - 在工作台点「生图」直接提交给本地 ComfyUI。可预览采样进度、切换原图与生成图，也可导入 API 格式工作流 JSON。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ararararararaki/TK-Prompt-Canvas 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9c38824abb60` · [字段定义](../../DATASET.md)*

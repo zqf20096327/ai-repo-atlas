@@ -1,6 +1,6 @@
 # sonuoffsec/DVAP
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/sonuoffsec/DVAP) · 个人维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-06-10 · [GitHub](https://github.com/sonuoffsec/DVAP) · 个人维护
 
 **本地自托管 AI 安全训练与测试平台：含漏洞靶场、CTF 与基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sonuoffsec/DVAP 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-21 30 → 2026-12-20 32（+2）
+2026-11-22 30 → 2026-12-21 33（+3）
 
 
 ---

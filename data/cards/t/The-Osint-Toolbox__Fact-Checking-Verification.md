@@ -1,6 +1,6 @@
 # The-Osint-Toolbox/Fact-Checking-Verification
 
-⭐ 69 · 推送 2026-11-14 · [GitHub](https://github.com/The-Osint-Toolbox/Fact-Checking-Verification) · 组织维护
+⭐ 69 · 推送 2026-12-20 · [GitHub](https://github.com/The-Osint-Toolbox/Fact-Checking-Verification) · 组织维护
 
 **面向 OSINT 从业者的事实核查与验证工具资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Osint-Toolbox/Fact-Checking-Verification 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-21 69 → 2026-12-20 69（+0）
+2026-11-22 69 → 2026-12-21 69（+0）
 
 
 ---

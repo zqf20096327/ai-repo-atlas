@@ -1,6 +1,6 @@
 # justAdamoA/agent-status
 
-⭐ 5 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/justAdamoA/agent-status) · [官网](macos,swift,swiftui,ai-agents,codex,claude-code,menubar,developer-tools) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/justAdamoA/agent-status) · 个人维护
 
 **悬浮于 macOS 桌面的 4 色状态灯，显示 AI 编码代理运行状态**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "justAdamoA/agent-status 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "justAdamoA/agent-status 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-19 4 → 2026-12-20 5（+1）
+2026-12-19 4 → 2026-12-21 5（+1）
 
 
 ---

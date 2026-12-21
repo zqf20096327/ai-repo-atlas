@@ -1,6 +1,6 @@
 # Nikhil-creat/exomind-x
 
-⭐ 4 · HTML · 推送 2026-11-07 · [GitHub](https://github.com/Nikhil-creat/exomind-x) · [官网](https://exomind-x.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向天文科研的多智能体系外行星候选信号分类平台**
 

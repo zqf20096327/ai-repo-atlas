@@ -1,6 +1,6 @@
 # tryAGI/HuggingFace
 
-⭐ 58 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tryAGI/HuggingFace) · [官网](https://tryagi.github.io/HuggingFace/) · 组织维护
+⭐ 58 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tryAGI/HuggingFace) · [官网](https://tryagi.github.io/HuggingFace/) · 组织维护
 
 **面向 .NET 开发者的 Hugging Face API C# SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tryAGI/HuggingFace 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-21 58 → 2026-12-20 58（+0）
+2026-11-22 58 → 2026-12-21 58（+0）
 
 
 ---

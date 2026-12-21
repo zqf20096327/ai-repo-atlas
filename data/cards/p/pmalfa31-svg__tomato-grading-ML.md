@@ -1,6 +1,6 @@
 # pmalfa31-svg/tomato-grading-ML
 
-⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
 
 **光学分选线的番茄成熟度/尺寸分级 ML 流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pmalfa31-svg/tomato-grading-ML 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-21 18 → 2026-12-20 18（+0）
+2026-11-22 18 → 2026-12-21 18（+0）
 
 
 ---

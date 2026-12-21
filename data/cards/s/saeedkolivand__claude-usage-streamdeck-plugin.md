@@ -1,6 +1,6 @@
 # saeedkolivand/claude-usage-streamdeck-plugin
 
-⭐ 23 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/saeedkolivand/claude-usage-streamdeck-plugin) · [官网](https://claude-usage.iamsaeed.dev/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saeedkolivand/claude-usage-streamdeck-plugin) · [官网](https://claude-usage.iamsaeed.dev/) · 个人维护
 
 **在 Stream Deck 按键上显示 Claude 用量与本地成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saeedkolivand/claude-usage-streamdeck-plugin 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-21 22 → 2026-12-20 23（+1）
+2026-11-22 22 → 2026-12-21 23（+1）
 
 
 ---

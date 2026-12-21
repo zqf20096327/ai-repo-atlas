@@ -1,6 +1,6 @@
 # rustyorb/SillyTavern-CreativeStudio
 
-⭐ 15 · JavaScript · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/rustyorb/SillyTavern-CreativeStudio) · [官网](https://github.com/rustyorb/SillyTavern-CreativeStudio) · 个人维护
+⭐ 16 · JavaScript · AGPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/rustyorb/SillyTavern-CreativeStudio) · [官网](https://github.com/rustyorb/SillyTavern-CreativeStudio) · 个人维护
 
 **SillyTavern 扩展：从一句话生成完整角色扮演套件**
 
@@ -47,12 +47,12 @@ SillyTavern 1.19+ 的角色创作扩展：从一句话或随机起点，经十�
 ```mermaid
 xychart-beta
     title "rustyorb/SillyTavern-CreativeStudio 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-20"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-21"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-21 10 → 2026-12-20 15（+5）
+2026-11-22 10 → 2026-12-21 16（+6）
 
 
 ---

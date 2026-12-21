@@ -1,6 +1,6 @@
 # skyhong2002/localplaud
 
-⭐ 11 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skyhong2002/localplaud) · [官网](https://skyhong2002.github.io/localplaud/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/skyhong2002/localplaud) · [官网](https://skyhong2002.github.io/localplaud/) · 个人维护
 
 **为 Plaud 录音提供自托管的转写、笔记、思维导图与溯源问答**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "skyhong2002/localplaud 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    title "skyhong2002/localplaud 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-14 10 → 2026-12-20 11（+1）
+2026-12-14 10 → 2026-12-21 11（+1）
 
 
 ---

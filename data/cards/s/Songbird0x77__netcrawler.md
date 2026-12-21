@@ -1,6 +1,6 @@
 # Songbird0x77/netcrawler
 
-⭐ 25 · Python · MIT · 推送 2026-05-17 · [GitHub](https://github.com/Songbird0x77/netcrawler) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-05-17 · [GitHub](https://github.com/Songbird0x77/netcrawler) · 个人维护
 
 **本地 LLM 驱动的侦察与漏洞扫描 agent，输出结构化报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Songbird0x77/netcrawler 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-21 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 26（+1）
 
 
 ---

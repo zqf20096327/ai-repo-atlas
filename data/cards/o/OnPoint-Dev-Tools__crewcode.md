@@ -1,6 +1,6 @@
 # OnPoint-Dev-Tools/crewcode
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/OnPoint-Dev-Tools/crewcode) · [官网](https://crewcode.logixhub.icu/) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OnPoint-Dev-Tools/crewcode) · [官网](https://crewcode.logixhub.icu/) · 组织维护
 
 **开发者在单窗口并行运行与监督多个 AI 编码代理的桌面环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OnPoint-Dev-Tools/crewcode 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-21"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-21 23 → 2026-12-20 25（+2）
+2026-11-22 23 → 2026-12-21 25（+2）
 
 
 ---

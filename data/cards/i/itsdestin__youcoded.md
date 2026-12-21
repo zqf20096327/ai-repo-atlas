@@ -1,6 +1,6 @@
 # itsdestin/youcoded
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/itsdestin/youcoded) · [官网](https://youcoded.ai) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/itsdestin/youcoded) · [官网](https://youcoded.ai) · 个人维护
 
 **开源模块化个人 AI 助手与“万物应用”，跨桌面与移动端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itsdestin/youcoded 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-21 15 → 2026-12-20 15（+0）
+2026-11-22 15 → 2026-12-21 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # getpipher/vision
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/getpipher/vision) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/getpipher/vision) · 个人维护
 
 **pi 编码 agent 的能力感知视觉扩展：按模型模态决定是否委托图像分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "getpipher/vision 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-21 15 → 2026-12-20 16（+1）
+2026-11-22 15 → 2026-12-21 17（+2）
 
 
 ---

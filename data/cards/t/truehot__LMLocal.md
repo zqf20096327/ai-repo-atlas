@@ -1,6 +1,6 @@
 # truehot/LMLocal
 
-⭐ 38 · C# · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/truehot/LMLocal) · [官网](https://marketplace.visualstudio.com/items?itemName=7gsocvrdqco5wtvsp3nuym3pxrwnwxxr7yuow4ymkl5of6epygaa.LMLocal) · 个人维护
+⭐ 38 · C# · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/truehot/LMLocal) · [官网](https://marketplace.visualstudio.com/items?itemName=7gsocvrdqco5wtvsp3nuym3pxrwnwxxr7yuow4ymkl5of6epygaa.LMLocal) · 个人维护
 
 **VS 2022/2026 的 AI 编程助手扩展，接本地与云端 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "truehot/LMLocal 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-21"]
     y-axis "stars" 32 --> 39
     line [33, 34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-21 33 → 2026-12-20 38（+5）
+2026-11-22 33 → 2026-12-21 38（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # jamesmurdza/awesome-ai-sandboxes
 
-⭐ 5 · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/jamesmurdza/awesome-ai-sandboxes) · 个人维护
+⭐ 5 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/jamesmurdza/awesome-ai-sandboxes) · 个人维护
 
 **面向开发者的 AI agent 沙箱运行环境清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jamesmurdza/awesome-ai-sandboxes 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
+    title "jamesmurdza/awesome-ai-sandboxes 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-19 3 → 2026-12-20 5（+2）
+2026-12-19 3 → 2026-12-21 5（+2）
 
 
 ---

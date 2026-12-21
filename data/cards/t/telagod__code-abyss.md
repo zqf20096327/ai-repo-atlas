@@ -1,6 +1,6 @@
 # telagod/code-abyss
 
-⭐ 247 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/telagod/code-abyss) · [官网](https://www.npmjs.com/package/code-abyss) · 个人维护 · 中文 README
+⭐ 249 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/telagod/code-abyss) · [官网](https://www.npmjs.com/package/code-abyss) · 个人维护 · 中文 README
 
 **给 AI 编程 agent 安装可组合人设、工程判断内核与技能的配置框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "telagod/code-abyss 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 242 --> 248
-    line [243, 244, 245, 246, 247, 247]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 242 --> 250
+    line [243, 244, 245, 246, 247, 249]
 ```
 
-2026-11-21 243 → 2026-12-20 247（+4）
+2026-11-22 243 → 2026-12-21 249（+6）
 
 
 ---

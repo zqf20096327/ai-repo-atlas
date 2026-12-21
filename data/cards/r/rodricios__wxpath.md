@@ -1,6 +1,6 @@
 # rodricios/wxpath
 
-⭐ 110 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/rodricios/wxpath) · 个人维护
+⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/rodricios/wxpath) · 个人维护
 
 **用单条 XPath 表达式声明式描述 Web 爬取与抽取的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rodricios/wxpath 星数(近 2 点)"
-    x-axis ["2026-11-13", "2026-12-20"]
+    x-axis ["2026-11-14", "2026-12-21"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-13 110 → 2026-12-20 110（+0）
+2026-11-14 110 → 2026-12-21 110（+0）
 
 
 ---

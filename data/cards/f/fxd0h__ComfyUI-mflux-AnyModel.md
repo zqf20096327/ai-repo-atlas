@@ -1,6 +1,6 @@
 # fxd0h/ComfyUI-mflux-AnyModel
 
-⭐ 19 · Python · MIT · 推送 2026-10-16 · [GitHub](https://github.com/fxd0h/ComfyUI-mflux-AnyModel) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fxd0h/ComfyUI-mflux-AnyModel) · 个人维护
 
 **在 ComfyUI 中于 Apple Silicon 上运行 mflux/MLX 图像模型的节点集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fxd0h/ComfyUI-mflux-AnyModel 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    title "fxd0h/ComfyUI-mflux-AnyModel 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 19]
 ```
 
-2026-11-21 17 → 2026-12-20 19（+2）
+2026-11-22 18 → 2026-12-21 19（+1）
 
 
 ---

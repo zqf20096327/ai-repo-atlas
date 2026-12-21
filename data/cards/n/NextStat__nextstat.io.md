@@ -1,6 +1,6 @@
 # NextStat/nextstat.io
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-05-28 · [GitHub](https://github.com/NextStat/nextstat.io) · [官网](https://nextstat.io/) · 组织维护
+⭐ 13 · Rust · AGPL-3.0 · 推送 2026-05-28 · [GitHub](https://github.com/NextStat/nextstat.io) · [官网](https://nextstat.io/) · 组织维护
 
 **Rust 统计推断引擎：为 HEP/制药/计量经济学提供快速确定性建模**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NextStat/nextstat.io 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # e49nana/Algorithmic-trading
 
-⭐ 47 · MQL5 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/e49nana/Algorithmic-trading) · [官网](https://algosphere-quant.com) · 组织维护
+⭐ 48 · MQL5 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/e49nana/Algorithmic-trading) · [官网](https://algosphere-quant.com) · 组织维护
 
 **MT5 与 NinjaTrader 8 量化交易开源工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "e49nana/Algorithmic-trading 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-20"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-12-09", "2026-12-21"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-12-09 47 → 2026-12-20 47（+0）
+2026-12-09 47 → 2026-12-21 48（+1）
 
 
 ---

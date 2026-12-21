@@ -1,6 +1,6 @@
 # raghavsharmatech-rgb/java-agent-guardrails
 
-⭐ 7 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/raghavsharmatech-rgb/java-agent-guardrails) · [官网](https://raghavsharmatech-rgb.github.io/guide.html) · 个人维护
+⭐ 8 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/raghavsharmatech-rgb/java-agent-guardrails) · [官网](https://raghavsharmatech-rgb.github.io/guide.html) · 个人维护
 
 **把后端工程模式映射到 LLM agent 的零依赖 Java 参考库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raghavsharmatech-rgb/java-agent-guardrails 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-18", "2026-12-21"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-18 7 → 2026-12-20 7（+0）
+2026-12-18 7 → 2026-12-21 8（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ob-labs/ChatBot
 
-⭐ 55 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/ob-labs/ChatBot) · [官网](https://en.oceanbase.com) · 组织维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/ob-labs/ChatBot) · [官网](https://en.oceanbase.com) · 组织维护 · 中文 README
 
 **基于 OceanBase 向量检索的 RAG 文档问答 Chatbot 教学项目**
 
@@ -45,12 +45,12 @@ OceanBase AI Workshop 的配套工程：将 OceanBase 开源文档转为向量�
 ```mermaid
 xychart-beta
     title "ob-labs/ChatBot 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-21 55 → 2026-12-20 55（+0）
+2026-11-22 55 → 2026-12-21 54（-1）
 
 
 ---

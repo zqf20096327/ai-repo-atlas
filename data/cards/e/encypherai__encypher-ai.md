@@ -46,12 +46,12 @@ Python 库，通过 Unicode variation selectors 在不改变可读性的前提�
 ```mermaid
 xychart-beta
     title "encypherai/encypher-ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-21 33 → 2026-12-20 33（+0）
+2026-11-22 33 → 2026-12-21 33（+0）
 
 
 ---

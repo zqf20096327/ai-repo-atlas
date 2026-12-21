@@ -1,6 +1,6 @@
 # mdaiWorks/yengi
 
-⭐ 22 · C# · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/mdaiWorks/yengi) · [官网](https://youtu.be/l0tdhvCmwNI) · 个人维护
+⭐ 22 · C# · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mdaiWorks/yengi) · [官网](https://youtu.be/l0tdhvCmwNI) · 个人维护
 
 **Windows 桌面 AI IDE：本地路由模型驱动代码、3D 与游戏引擎代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mdaiWorks/yengi 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-21 21 → 2026-12-20 22（+1）
+2026-11-22 21 → 2026-12-21 22（+1）
 
 
 ---

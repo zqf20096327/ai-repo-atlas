@@ -1,6 +1,6 @@
 # SpectreHQ-sec/buglight
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/SpectreHQ-sec/buglight) · 个人维护
+⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/SpectreHQ-sec/buglight) · 个人维护
 
 **本地运行的 LLM 驱动漏洞挖掘工作台：自动侦察并出具带证据的报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SpectreHQ-sec/buglight 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-10 3 → 2026-12-20 5（+2）
+2026-12-10 3 → 2026-12-21 5（+2）
 
 
 ---

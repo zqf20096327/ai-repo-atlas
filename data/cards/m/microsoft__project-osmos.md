@@ -1,6 +1,6 @@
 # microsoft/project-osmos
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/project-osmos) · 组织维护
+⭐ 26 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/project-osmos) · 组织维护
 
 **面向 Copilot/Claude Code/Codex 的 Microsoft Fabric 数据工程技能插件**
 
@@ -45,12 +45,12 @@ Project Osmos 是一个数据工程 agent 技能，使用自然语言在 Microso
 ```mermaid
 xychart-beta
     title "microsoft/project-osmos 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 23 --> 26
-    line [25, 24, 25, 25]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 23 --> 27
+    line [25, 24, 25, 26]
 ```
 
-2026-11-21 25 → 2026-12-20 25（+0）
+2026-11-22 25 → 2026-12-21 26（+1）
 
 
 ---

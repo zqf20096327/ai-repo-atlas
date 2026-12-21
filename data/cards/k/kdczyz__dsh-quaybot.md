@@ -1,6 +1,6 @@
 # kdczyz/dsh-quaybot
 
-⭐ 10 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
 
 **给 AI Agent 用户：手机端 DSH 编排客户端，含加密中继与虚拟屏**
 
@@ -41,6 +41,18 @@
 > L6: 面向 AI Agent 编排与人机协同的开源原生 Android 客户端——集 E2EE v2 零信任加密中继 、 手机端内置 BOT 虚拟浏览器（MCP） 、 PC 端可交互 BOT 虚拟屏 、 多 BOT 群聊调度 、 零暴露 
 > L57:  - 通过内置 `/mcp`（Streamable HTTP / JSON-RPC 2.0）自动注册至本机 DSH，向每个 BOT 原生提供 **8 项语义工具**：
 > L91: QuayBot 通过同源鉴权通道 `/botmode/api/...` 深度集成 `dsh-quay-bot` 插件（宿主机未安装时支持在 BOT 页一键安装最新版），将单 Agent 对话升级为可编排的多 BOT 团队工作空间：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kdczyz/dsh-quaybot 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
+```
+
+2026-12-20 10 → 2026-12-21 13（+3）
 
 
 ---

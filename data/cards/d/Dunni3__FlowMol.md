@@ -1,6 +1,6 @@
 # Dunni3/FlowMol
 
-⭐ 227 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Dunni3/FlowMol) · [官网](https://arxiv.org/abs/2508.12629) · 个人维护
+⭐ 226 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/Dunni3/FlowMol) · [官网](https://arxiv.org/abs/2508.12629) · 个人维护
 
 **面向药物设计的 3D 全新分子生成流匹配模型官方实现**
 
@@ -45,12 +45,12 @@ FlowMol3 的官方实现：基于混合连续/分类变量的流匹配与图神�
 ```mermaid
 xychart-beta
     title "Dunni3/FlowMol 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 226 --> 228
-    line [227, 227]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 225 --> 228
+    line [227, 226]
 ```
 
-2026-11-21 227 → 2026-12-20 227（+0）
+2026-11-22 227 → 2026-12-21 226（-1）
 
 
 ---

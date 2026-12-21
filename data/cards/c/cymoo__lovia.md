@@ -1,6 +1,6 @@
 # cymoo/lovia
 
-⭐ 20 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
 
 **轻量 Python agent 框架：可作库、本地助手或自建基座**
 
@@ -46,12 +46,12 @@ lovia 是一个 Python agent 框架，提供三层使用方式：作为库提供
 ```mermaid
 xychart-beta
     title "cymoo/lovia 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-21 18 → 2026-12-20 20（+2）
+2026-11-22 18 → 2026-12-21 20（+2）
 
 
 ---

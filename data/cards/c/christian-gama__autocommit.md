@@ -45,12 +45,12 @@ Go 编写的命令行工具：读取 staged diff，调用 LLM 生成 commit mess
 ```mermaid
 xychart-beta
     title "christian-gama/autocommit 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-21 46 → 2026-12-20 46（+0）
+2026-11-22 46 → 2026-12-21 46（+0）
 
 
 ---

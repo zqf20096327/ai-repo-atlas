@@ -1,16 +1,16 @@
 # SillyTavern/SillyTavern
 
-⭐ 36,928 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/SillyTavern/SillyTavern) · [官网](https://sillytavern.app) · 组织维护
+⭐ 36,965 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/SillyTavern/SillyTavern) · [官网](https://sillytavern.app) · 组织维护
 
-**面向高级用户的本地 LLM 聊天前端界面**
+**面向高级用户的本地 LLM 聊天前端**
 
-本地安装的用户界面，用于与文本生成 LLM、图像生成引擎和 TTS 语音模型交互。统一接入多种 LLM API（KoboldAI/CPP、Horde、NovelAI、OpenAI、OpenRouter、Claude、Mistral 等），提供移动端友好布局、Visual Novel 模式、Automatic1111 与 ComfyUI 图像生成集成、TTS、WorldInfo（lorebooks）、自定义 UI、自动翻译，并支持第三方扩展。不提供在线托管服务，也不收集用户数据；运行需 NodeJS 20 及以上。
+本地安装的用户界面，统一接入多种文本生成 LLM API（KoboldAI/CPP、Horde、NovelAI、OpenAI、OpenRouter、Claude、Mistral 等），并提供图像生成（Automatic1111/ComfyUI API）与 TTS 语音模型的交互。功能包括移动端友好布局、视觉小说模式、WorldInfo（lorebooks）、可定制 UI、自动翻译、丰富的 prompt 选项与第三方扩展机制。不提供在线托管服务，也不收集用户数据。安装需 NodeJS 20+，覆盖 Windows/macOS/Linux/Android(Termux)/Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -26,39 +26,38 @@
 
 ## 能力要点
 
-- 统一界面接入多种 LLM API
-- 集成 Automatic1111 与 ComfyUI 图像生成及 TTS
-- 支持 WorldInfo（lorebooks）、自定义 UI 与第三方扩展
-- 支持 Windows、macOS/Linux、Android (Termux) 与 Docker 安装
+- 单一界面统一接入多种 LLM API
+- 集成 Automatic1111 与 ComfyUI 的图像生成 API
+- 支持 WorldInfo（lorebooks）与第三方扩展机制
+- 提供 Windows/macOS/Linux/Android(Termux)/Docker 安装途径
 
 ## 适用场景
 
-- 在本地通过统一前端使用多家 LLM 服务对话
-- 为聊天角色配置 lorebooks 与提示词选项
-- 在对话中集成图像生成与语音合成
+- 本地搭建多后端 LLM 聊天界面
+- 在聊天中调用图像生成与 TTS 模型
+- 通过 lorebooks 和扩展自定义角色与提示词
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `图像生成` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: SillyTavern provides a single unified interface for many LLM APIs (KoboldAI/CPP, Horde, NovelAI, Ooba, Tabby, OpenA
 > L16: SillyTavern (or ST for short) is a locally installed user interface that allows you to interact with text generatio
-> L28: The hardware requirements are minimal: it will run on anything that can run NodeJS 20 or higher. If you intend to d
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SillyTavern/SillyTavern 星数(近 26 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 35778 --> 37032
-    line [35882, 35924, 35951, 35993, 36083, 36122, 36156, 36184, 36216, 36257, 36309, 36356, 36387, 36427, 36476, 36519, 36601, 36636, 36671, 36707, 36729, 36781, 36802, 36859, 36900, 36928]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 35820 --> 37069
+    line [35924, 35951, 35993, 36083, 36122, 36156, 36184, 36216, 36257, 36309, 36356, 36387, 36427, 36476, 36519, 36601, 36636, 36671, 36707, 36729, 36781, 36802, 36859, 36900, 36928, 36965]
 ```
 
-2026-11-21 35,882 → 2026-12-20 36,928（+1,046）
+2026-11-22 35,924 → 2026-12-21 36,965（+1,041）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `1413429f6fab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cf4161662a1b` · [字段定义](../../DATASET.md)*

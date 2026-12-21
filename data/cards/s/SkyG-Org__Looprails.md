@@ -1,6 +1,6 @@
 # SkyG-Org/Looprails
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SkyG-Org/Looprails) · [官网](https://skyg-org.github.io/Looprails/) · 组织维护
+⭐ 5 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/SkyG-Org/Looprails) · [官网](https://skyg-org.github.io/Looprails/) · 组织维护
 
 **把 agent 工作流固化为可执行流程文件的工具：强制检查、断点续跑**
 
@@ -45,12 +45,12 @@ Looprails 将 agent 技能从『模型自行遵循的指令文件』转为『由
 ```mermaid
 xychart-beta
     title "SkyG-Org/Looprails 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-21"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-16 4 → 2026-12-20 5（+1）
+2026-12-16 4 → 2026-12-21 5（+1）
 
 
 ---

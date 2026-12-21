@@ -1,6 +1,6 @@
 # sniklaus/3d-ken-burns
 
-⭐ 1,579 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/sniklaus/3d-ken-burns) · 组织维护
+⭐ 1,580 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/sniklaus/3d-ken-burns) · 组织维护
 
 **研究者/创作者：从单张图像生成 3D Ken Burns 效果视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sniklaus/3d-ken-burns 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-21"]
     y-axis "stars" 1578 --> 1581
-    line [1579, 1580, 1579, 1579]
+    line [1579, 1580, 1579, 1580]
 ```
 
-2026-11-21 1,579 → 2026-12-20 1,579（+0）
+2026-11-22 1,579 → 2026-12-21 1,580（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # adonaiongaia/MikroTitan
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/adonaiongaia/MikroTitan) · 个人维护
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/adonaiongaia/MikroTitan) · 个人维护
 
 **本地双引擎 LLM 桌面工作室：支持超内存模型运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "adonaiongaia/MikroTitan 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-20"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-27", "2026-12-21"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-27 5 → 2026-12-20 5（+0）
+2026-11-27 5 → 2026-12-21 6（+1）
 
 
 ---

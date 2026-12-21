@@ -1,6 +1,6 @@
 # coleleavitt/ida-mcp-server
 
-⭐ 14 · C++ · MIT · 推送 2026-11-12 · [GitHub](https://github.com/coleleavitt/ida-mcp-server) · 个人维护
+⭐ 15 · C++ · MIT · 推送 2026-11-12 · [GitHub](https://github.com/coleleavitt/ida-mcp-server) · 个人维护
 
 **IDA Pro 的 MCP 插件：让 AI 代理操作反汇编与反编译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coleleavitt/ida-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-21 14 → 2026-12-20 14（+0）
+2026-11-22 14 → 2026-12-21 15（+1）
 
 
 ---

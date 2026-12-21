@@ -1,6 +1,6 @@
 # youssef-imlyhen/youtube-faceless-niches
 
-⭐ 10 · TypeScript · 推送 2026-03-16 · [GitHub](https://github.com/youssef-imlyhen/youtube-faceless-niches) · [官网](https://autonolab.com/niche-explorer) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/youssef-imlyhen/youtube-faceless-niches) · [官网](https://autonolab.com/niche-explorer) · 个人维护
 
 **给无脸视频创作者的 1200+ YouTube 频道数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "youssef-imlyhen/youtube-faceless-niches 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-20"]
+    x-axis ["2026-12-04", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-20 10（+0）
+2026-12-04 10 → 2026-12-21 10（+0）
 
 
 ---

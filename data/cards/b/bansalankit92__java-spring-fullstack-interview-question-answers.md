@@ -1,6 +1,6 @@
 # bansalankit92/java-spring-fullstack-interview-question-answers
 
-⭐ 174 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bansalankit92/java-spring-fullstack-interview-question-answers) · [官网](https://interviewprep.ankitbansal.dev/) · 个人维护
+⭐ 175 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bansalankit92/java-spring-fullstack-interview-question-answers) · [官网](https://interviewprep.ankitbansal.dev/) · 个人维护
 
 **面向后端/全栈面试者的 900+ 题学习指南与学习计划**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bansalankit92/java-spring-fullstack-interview-question-answers 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
-    y-axis "stars" 172 --> 175
-    line [173, 174]
+    title "bansalankit92/java-spring-fullstack-interview-question-answers 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 172 --> 176
+    line [173, 174, 175]
 ```
 
-2026-12-14 173 → 2026-12-20 174（+1）
+2026-12-14 173 → 2026-12-21 175（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # DejavuMoe/tgseek
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DejavuMoe/tgseek) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/DejavuMoe/tgseek) · 组织维护 · 中文 README
 
 **自托管多平台 AI 社群助手与机器人，注重安全边界**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DejavuMoe/tgseek 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 3（+0）
 
 
 ---

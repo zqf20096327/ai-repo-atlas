@@ -1,6 +1,6 @@
 # fALECX/shareskills
 
-⭐ 23 · JavaScript · ISC · 推送 2026-03-05 · [GitHub](https://github.com/fALECX/shareskills) · 个人维护
+⭐ 24 · JavaScript · ISC · 推送 2026-03-05 · [GitHub](https://github.com/fALECX/shareskills) · 个人维护
 
 **跨 IDE 同步 AI agent 技能与自定义指令的 CLI 工具**
 
@@ -45,12 +45,12 @@ npm 全局安装的命令行工具，将 Cursor、Windsurf、Antigravity、Claud
 ```mermaid
 xychart-beta
     title "fALECX/shareskills 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Podiom/Podiom
 
-⭐ 27 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Podiom/Podiom) · [官网](https://github.com/Podiom/Podiom/tree/master/docs) · 组织维护
+⭐ 27 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Podiom/Podiom) · [官网](https://github.com/Podiom/Podiom/tree/master/docs) · 组织维护
 
 **本地优先的 Claude Code/Codex 代理工作区管理工具**
 
@@ -46,12 +46,12 @@ Podiom 是开源的本地优先工作区，用于管理 Claude Code 与 OpenAI C
 ```mermaid
 xychart-beta
     title "Podiom/Podiom 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-30", "2026-12-03", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-03", "2026-12-21"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-21 24 → 2026-12-20 27（+3）
+2026-11-22 24 → 2026-12-21 27（+3）
 
 
 ---

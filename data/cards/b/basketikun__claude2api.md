@@ -40,6 +40,18 @@
 > L3:  Claude2API 是一个基于 Go 开发的 Claude.ai API 兼容网关、账号池与网页镜像服务。项目通过统一管理多个 Claude.ai 账号并自动轮询可用账号，将 Claude 模型能力以 OpenAI API 和 
 > L44: - **账号轮询**：API 请求自动轮询可用账号，请求失败时可按配置换号重试，避免单个账号异常影响服务。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "basketikun/claude2api 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 217 --> 219
+    line [218, 218]
+```
+
+2026-12-20 218 → 2026-12-21 218（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ea82be791076` · [字段定义](../../DATASET.md)*

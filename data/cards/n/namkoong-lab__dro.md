@@ -1,6 +1,6 @@
 # namkoong-lab/dro
 
-⭐ 165 · HTML · MIT · 推送 2026-10-25 · [GitHub](https://github.com/namkoong-lab/dro) · [官网](https://python-dro.org/) · 组织维护
+⭐ 164 · HTML · MIT · 推送 2026-10-25 · [GitHub](https://github.com/namkoong-lab/dro) · [官网](https://python-dro.org/) · 组织维护
 
 **面向机器学习研究者的分布式鲁棒优化 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "namkoong-lab/dro 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 164 --> 166
-    line [165, 165]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 163 --> 166
+    line [165, 164]
 ```
 
-2026-11-21 165 → 2026-12-20 165（+0）
+2026-11-22 165 → 2026-12-21 164（-1）
 
 
 ---

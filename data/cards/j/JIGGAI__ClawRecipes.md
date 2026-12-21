@@ -1,6 +1,6 @@
 # JIGGAI/ClawRecipes
 
-⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JIGGAI/ClawRecipes) · [官网](https://clawkitchen.ai) · 组织维护
+⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/JIGGAI/ClawRecipes) · [官网](https://clawkitchen.ai) · 组织维护
 
 **为 OpenClaw 用户从 Markdown 配方一键搭建 agent 团队与工作流的插件**
 
@@ -46,12 +46,12 @@ ClawRecipes 是一个 OpenClaw 插件，CLI 优先、不依赖 UI。用户安装
 ```mermaid
 xychart-beta
     title "JIGGAI/ClawRecipes 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 102 --> 104
     line [103, 103]
 ```
 
-2026-11-21 103 → 2026-12-20 103（+0）
+2026-11-22 103 → 2026-12-21 103（+0）
 
 
 ---

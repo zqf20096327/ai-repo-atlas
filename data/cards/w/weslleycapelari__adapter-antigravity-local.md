@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weslleycapelari/adapter-antigravity-local 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 23, 23]
+    title "weslleycapelari/adapter-antigravity-local 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 23, 23]
 ```
 
-2026-11-21 22 → 2026-12-20 23（+1）
+2026-11-22 23 → 2026-12-21 23（+0）
 
 
 ---

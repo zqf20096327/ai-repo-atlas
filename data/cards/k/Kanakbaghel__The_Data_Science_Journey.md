@@ -1,6 +1,6 @@
 # Kanakbaghel/The_Data_Science_Journey
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Kanakbaghel/The_Data_Science_Journey) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Kanakbaghel/The_Data_Science_Journey) · 个人维护
 
 **数据科学学习者整理的 Python/R 教程与资源策展清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kanakbaghel/The_Data_Science_Journey 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "Kanakbaghel/The_Data_Science_Journey 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-19 10 → 2026-12-20 12（+2）
+2026-12-19 10 → 2026-12-21 13（+3）
 
 
 ---

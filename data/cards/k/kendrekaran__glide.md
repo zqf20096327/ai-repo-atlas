@@ -1,6 +1,6 @@
 # kendrekaran/glide
 
-⭐ 164 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kendrekaran/glide) · 个人维护
+⭐ 172 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kendrekaran/glide) · 个人维护
 
 **语音/文字驱动的 macOS 实时电脑操作菜单栏应用**
 
@@ -46,13 +46,13 @@ Glide 是一个开源 macOS 菜单栏应用，用户通过键入或语音下达�
 
 ```mermaid
 xychart-beta
-    title "kendrekaran/glide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 83 --> 171
-    line [90, 145, 164]
+    title "kendrekaran/glide 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 82 --> 180
+    line [90, 145, 164, 172]
 ```
 
-2026-12-18 90 → 2026-12-20 164（+74）
+2026-12-18 90 → 2026-12-21 172（+82）
 
 
 ---

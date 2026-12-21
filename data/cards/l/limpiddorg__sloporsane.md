@@ -1,6 +1,6 @@
 # limpiddorg/sloporsane
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · C++ · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/limpiddorg/sloporsane) · [官网](https://www.limpidd.com/) · 个人维护
 
 **AI 编码 harness（TUI/CLI）：让人审查并掌控 AI 生成代码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "limpiddorg/sloporsane 星数(近 3 点)"
-    x-axis ["2026-11-20", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-11-21", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-11-20 8 → 2026-12-19 9（+1）
+2026-11-21 8 → 2026-12-21 10（+2）
 
 
 ---

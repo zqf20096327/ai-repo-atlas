@@ -1,10 +1,10 @@
 # giuseppe99barchetta/SuggestArr
 
-⭐ 1,423 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
+⭐ 1,426 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
 
-**根据 Jellyfin/Plex/Emby 观看记录自动向 Seer 发起影视推荐请求**
+**媒体服务器用户的自动推荐请求工具：根据观看记录自动向 Radarr/Sonarr 发起下载请求**
 
-SuggestArr 读取媒体服务器上的观看历史，通过 TMDb 或 OpenAI 兼容 LLM 生成相似片单，并自动向 Jellyseerr/Overseerr/Ombi 或直接向 Radarr/Sonarr 发送下载请求。提供 Web 界面管理任务调度、用户、请求审批与实时日志；支持按地区流媒体可用性、画质与用户维度过滤，可清理无人收藏的旧请求，支持 SQLite/PostgreSQL/MySQL 存储。Docker 部署，也在 TrueNAS SCALE 与 Unraid 应用目录中提供；LLM 为可选项，默认可用 TMDb 推荐。
+SuggestArr 读取 Jellyfin、Plex 或 Emby 的观看历史，通过 TMDb 或任意 OpenAI 兼容 LLM（OpenAI、Ollama、OpenRouter、LiteLLM 等）生成相似内容推荐，并经 Seer 或直接向 Radarr/Sonarr 自动发起请求。支持多用户与请求审批、公共列表导入、下架清理、下一季跟进、内容过滤等自动化流程，提供 Web 界面、REST API 与 Swagger UI。需 Docker 或 Python 3 运行，TMDb API key 为必需，LLM、Trakt、Simkl 等为可选配置。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ SuggestArr 读取媒体服务器上的观看历史，通过 TMDb 或 OpenAI 兼�
 
 ## 能力要点
 
-- 以 TMDb 或任意 OpenAI 兼容 LLM 生成推荐并附推荐理由
-- AI Search：自然语言描述想看内容后一键请求
-- 请求控制：审批、任务暂停、自动拒绝过期请求
-- 提供 REST API 与 Swagger UI，支持三种数据库
+- 从 Jellyfin/Plex/Emby 观看历史生成推荐并自动发起下载请求
+- 推荐源可选 TMDb 或任意 OpenAI 兼容 LLM（含本地 Ollama）
+- AI Search：用自然语言描述想看的内容并一键请求
+- 可选的请求审批、过期请求自动拒绝与清理自动化（默认关闭/干跑）
 
 ## 适用场景
 
-- 家庭媒体库根据观看记录自动补充相似新片
-- 为观看临近结局的剧集自动请求下一季
-- 通过自然语言搜索想看的内容并直接发起下载
+- 让家庭媒体服务器根据我看的剧自动补充相似内容
+- 给多个用户分别生成推荐并保留审批环节
+- 定期导入 MDBList 或 Trakt 公共列表
+- 在有人快看完当前季时自动请求下一季
 
 ## 场景标签
 
-`工作流自动化` `推荐系统` · 领域:效率与自动化
+`推荐系统` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: SuggestArr automates media recommendations and download requests based on what you watch on **Jellyfin**, **Plex** 
-> L15: - **Recommendations** from TMDb, or from any OpenAI-compatible LLM (OpenAI, Ollama, OpenRouter, LiteLLM…) with a sh
+> L17: SuggestArr automates media recommendations and download requests based on what you watch on **Jellyfin**, **Plex** 
+> L23: - **TMDb or AI**: similar titles from TMDb, or from any OpenAI-compatible LLM, including a local one such as Ollama
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "giuseppe99barchetta/SuggestArr 星数(近 17 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 1393 --> 1425
-    line [1395, 1396, 1398, 1399, 1400, 1402, 1403, 1405, 1409, 1411, 1414, 1416, 1418, 1420, 1421, 1422, 1423]
+    title "giuseppe99barchetta/SuggestArr 星数(近 18 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1392 --> 1429
+    line [1395, 1396, 1398, 1399, 1400, 1402, 1403, 1405, 1409, 1411, 1414, 1416, 1418, 1420, 1421, 1422, 1423, 1426]
 ```
 
-2026-11-21 1,395 → 2026-12-20 1,423（+28）
+2026-11-22 1,395 → 2026-12-21 1,426（+31）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `6541d999a3cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0b59a459ac4d` · [字段定义](../../DATASET.md)*

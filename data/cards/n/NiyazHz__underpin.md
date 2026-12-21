@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NiyazHz/underpin 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "NiyazHz/underpin 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-11-21 3 → 2026-12-20 4（+1）
+2026-11-22 3 → 2026-12-21 4（+1）
 
 
 ---

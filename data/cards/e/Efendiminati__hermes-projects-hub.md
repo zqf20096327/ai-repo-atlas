@@ -1,6 +1,6 @@
 # Efendiminati/hermes-projects-hub
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Efendiminati/hermes-projects-hub) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Efendiminati/hermes-projects-hub) · 个人维护
 
 **为 Hermes Desktop 提供 Claude Projects 式项目工作区插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Efendiminati/hermes-projects-hub 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-20 3（+0）
+2026-12-18 3 → 2026-12-21 3（+0）
 
 
 ---

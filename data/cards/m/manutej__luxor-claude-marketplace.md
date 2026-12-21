@@ -1,6 +1,6 @@
 # manutej/luxor-claude-marketplace
 
-⭐ 64 · Shell · 推送 2026-06-13 · [GitHub](https://github.com/manutej/luxor-claude-marketplace) · [官网](https://github.com/manutej/luxor-claude-marketplace) · 个人维护
+⭐ 65 · Shell · 推送 2026-06-13 · [GitHub](https://github.com/manutej/luxor-claude-marketplace) · [官网](https://github.com/manutej/luxor-claude-marketplace) · 个人维护
 
 **面向 Claude Code 的插件市场：140 个开发技能/命令/Agent/工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manutej/luxor-claude-marketplace 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-11-21 64 → 2026-12-20 64（+0）
+2026-11-22 64 → 2026-12-21 65（+1）
 
 
 ---

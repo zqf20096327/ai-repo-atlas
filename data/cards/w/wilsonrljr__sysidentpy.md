@@ -1,6 +1,6 @@
 # wilsonrljr/sysidentpy
 
-⭐ 527 · Python · BSD-3-Clause · 推送 2026-11-27 · [GitHub](https://github.com/wilsonrljr/sysidentpy) · [官网](https://sysidentpy.org) · 个人维护
+⭐ 527 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/wilsonrljr/sysidentpy) · [官网](https://sysidentpy.org) · 个人维护
 
 **基于 NARMAX 的系统辨识与时间序列预测 Python 库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wilsonrljr/sysidentpy 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "wilsonrljr/sysidentpy 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 525 --> 528
-    line [526, 527]
+    line [526, 527, 527]
 ```
 
-2026-11-21 526 → 2026-12-20 527（+1）
+2026-11-22 526 → 2026-12-21 527（+1）
 
 
 ---

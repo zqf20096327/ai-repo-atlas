@@ -1,6 +1,6 @@
 # ntk148v/alertmanager-mcp-server
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/ntk148v/alertmanager-mcp-server) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ntk148v/alertmanager-mcp-server) · 个人维护
 
 **让 AI 助手查询和管理 Prometheus Alertmanager 的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ntk148v/alertmanager-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-12-20"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27]
+    title "ntk148v/alertmanager-mcp-server 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-21 25 → 2026-12-20 27（+2）
+2026-11-22 25 → 2026-12-21 28（+3）
 
 
 ---

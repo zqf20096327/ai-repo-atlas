@@ -45,12 +45,12 @@ README 以上海电气 AI 数据中心电力方案的新闻作为引子，主体
 ```mermaid
 xychart-beta
     title "awilakeface294-maker/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 12 --> 56
     line [15, 18, 47, 53, 53]
 ```
 
-2026-12-16 15 → 2026-12-20 53（+38）
+2026-12-16 15 → 2026-12-21 53（+38）
 
 
 ---

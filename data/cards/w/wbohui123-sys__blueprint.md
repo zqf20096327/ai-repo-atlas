@@ -1,6 +1,6 @@
 # wbohui123-sys/blueprint
 
-⭐ 99 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/wbohui123-sys/blueprint) · [官网](https://github.com/wbohui123-sys/blueprint/releases/latest) · 个人维护 · 中文 README
+⭐ 102 · JavaScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/wbohui123-sys/blueprint) · [官网](https://github.com/wbohui123-sys/blueprint/releases/latest) · 个人维护 · 中文 README
 
 **DSH 可视化多智能体插件：一句话目标长成 agent 团队**
 
@@ -45,13 +45,13 @@ Blueprint 2.0 是 DeepSeek Harness（DSH）的可视化多智能体插件：用�
 
 ```mermaid
 xychart-beta
-    title "wbohui123-sys/blueprint 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 14 --> 106
-    line [22, 21, 22, 42, 63, 73, 85, 95, 96, 99]
+    title "wbohui123-sys/blueprint 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 13 --> 110
+    line [22, 21, 22, 42, 63, 73, 85, 95, 96, 99, 102]
 ```
 
-2026-11-21 22 → 2026-12-20 99（+77）
+2026-11-22 22 → 2026-12-21 102（+80）
 
 
 ---

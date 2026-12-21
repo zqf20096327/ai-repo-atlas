@@ -1,10 +1,10 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**面向工程师的 Kubernetes/云原生/Agentic AI 资源策展档案**
+**Kubernetes 与云原生生态的自动化 AI 策展参考清单**
 
-始于 2018 年的云原生资源清单，收录 21,867+ 条链接、193 个专题页，按 Kubernetes 生态、开发者生态、公有/私有云等支柱组织。采用 V1（docs/，18,600+ 链接全量档案）与 V2（v2-docs/，AI 评分≥3.5、去重、带成熟度徽章）双版本结构。2026 年起使用 Python 3.11+ 与 Google Gemini、MCP 协议驱动 GitHub Actions 上的自动化策展流程，执行健康检查、许可监控与链接抢救，并配套 YouTube 技术短视频系列。
+始于 2018 年的 Kubernetes/云原生/Agentic AI 生态资源档案，现为双版本结构：V1 收录 18,600+ 链接、162 个分类；V2 为 AI 策展门户，按 Impact 评分筛选并去重。2026 年起采用 Agentic 架构：GitHub Actions 定时编排，Python 3.11 引擎调用 Google Gemini 与 MCP 对资源进行评分、分类、健康检查与许可监控，并自动生成视频 shorts 与多语言字幕。主要面向工程师检索云原生技术资料。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 21,867+ 条链接、193 个专题页的云原生资源档案
-- V1 全量档案与 V2 AI 评分精选门户双版本结构
-- 基于 Python 3.11+ 与 Google Gemini、MCP 的自动化策展引擎（GitHub Actions）
-- 许可合规监控、链接健康检查与资源抢救机制
+- V1 档案含 18,600+ 链接、193 个 MD 页面
+- V2 门户由 Gemini 驱动的多 agent 管线自动评分、去重与打成熟度徽章
+- 许可与合规监控：开源转限制性许可（如 BSL）自动标记
+- Gemini NotebookLM 合成的 YouTube 技术短视频系列，字幕覆盖 20+ 语言
 
 ## 适用场景
 
-- 查找 Kubernetes 及云原生各领域的参考资料入口
-- 为生产决策检索经 AI 评分与去重的精选资源
-- 了解 Agentic AI 驱动的自动化知识策展流水线
-- 按学习路径观看配套技术短视频系列
+- 按分类查找 Kubernetes/云原生领域的技术参考资料
+- 通过 V2 门户快速获取 AI 筛选后的高质量资源
+- 通过视频 shorts 了解 MCP、GitOps 等云原生主题
 
 ## 场景标签
 
@@ -39,21 +38,21 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|18,600+ links across 162 specialized ca
 > L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
+> L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nubenetes/awesome-kubernetes 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-21"]
     y-axis "stars" 674 --> 679
     line [675, 676, 677, 678, 677, 677]
 ```
 
-2026-11-21 675 → 2026-12-20 677（+2）
+2026-11-22 675 → 2026-12-21 677（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e16563e16c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `53e2afebd73f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # haixu8396-png/aileen-desktop
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/haixu8396-png/aileen-desktop) · [官网](https://github.com/haixu8396-png/aileen-desktop/releases/latest) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/haixu8396-png/aileen-desktop) · [官网](https://github.com/haixu8396-png/aileen-desktop/releases/latest) · 个人维护 · 中文 README
 
 **Windows 桌面 AI 伙伴：Live2D 角色、多模型对话与电脑控制**
 
@@ -45,13 +45,13 @@ Electron 应用，将 AI 对话、角色卡系统、长期记忆、本地知识�
 
 ```mermaid
 xychart-beta
-    title "haixu8396-png/aileen-desktop 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-20"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "haixu8396-png/aileen-desktop 星数(近 2 点)"
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 12（+1）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

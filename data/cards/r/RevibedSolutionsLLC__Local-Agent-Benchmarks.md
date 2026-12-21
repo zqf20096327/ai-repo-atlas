@@ -1,6 +1,6 @@
 # RevibedSolutionsLLC/Local-Agent-Benchmarks
 
-⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RevibedSolutionsLLC/Local-Agent-Benchmarks) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RevibedSolutionsLLC/Local-Agent-Benchmarks) · 个人维护
 
 **消费级显卡上本地 LLM 代理的基准测试与研究记录**
 
@@ -39,6 +39,18 @@
 
 > L7: Can a $650 desktop do useful long-running AI work? I'm testing local inference, context reliability and software dev
 > L55: Independent replication, alternate hardware and failed runs are welcome. This is single-workstation research; exact
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RevibedSolutionsLLC/Local-Agent-Benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
+```
+
+2026-12-20 10 → 2026-12-21 14（+4）
 
 
 ---

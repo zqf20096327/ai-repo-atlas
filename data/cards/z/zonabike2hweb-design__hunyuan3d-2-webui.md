@@ -1,6 +1,6 @@
 # zonabike2hweb-design/hunyuan3d-2-webui
 
-⭐ 80 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/zonabike2hweb-design/hunyuan3d-2-webui) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/zonabike2hweb-design/hunyuan3d-2-webui) · 个人维护
 
 **浏览器界面的 Hunyuan3D 2 图生 3D 资产工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zonabike2hweb-design/hunyuan3d-2-webui 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-20"]
+    x-axis ["2026-12-10", "2026-12-21"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-12-10 80 → 2026-12-20 80（+0）
+2026-12-10 80 → 2026-12-21 80（+0）
 
 
 ---

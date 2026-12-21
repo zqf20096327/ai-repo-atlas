@@ -45,12 +45,12 @@ NeurIPS 2026 论文《Shaping Useful Noise: Energy Distributions Predict Visual 
 ```mermaid
 xychart-beta
     title "chinglamchoi/shaping-useful-noise 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-21"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 3（+0）
 
 
 ---

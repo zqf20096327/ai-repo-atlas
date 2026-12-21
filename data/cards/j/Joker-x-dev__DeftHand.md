@@ -1,6 +1,6 @@
 # Joker-x-dev/DeftHand
 
-⭐ 159 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Joker-x-dev/DeftHand) · [官网](https://hand.jokerxdev.com) · 个人维护 · 中文 README
+⭐ 173 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Joker-x-dev/DeftHand) · [官网](https://hand.jokerxdev.com) · 个人维护 · 中文 README
 
 **让 AI 按自然语言目标操作 Android 手机的通用手机 Agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Joker-x-dev/DeftHand 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 174
-    line [3, 5, 88, 89, 111, 134, 159]
+    title "Joker-x-dev/DeftHand 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 190
+    line [3, 5, 88, 89, 111, 134, 159, 173]
 ```
 
-2026-12-14 3 → 2026-12-20 159（+156）
+2026-12-14 3 → 2026-12-21 173（+170）
 
 
 ---

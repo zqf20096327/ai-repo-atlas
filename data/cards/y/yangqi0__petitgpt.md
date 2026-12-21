@@ -1,6 +1,6 @@
 # yangqi0/petitgpt
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/yangqi0/petitgpt) · [官网](https://huggingface.co/yqi0/petitgpt) · 个人维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/yangqi0/petitgpt) · [官网](https://huggingface.co/yqi0/petitgpt) · 个人维护
 
 **单卡 RTX 4090 从零训练的 124.6M 研究型 LLM 及全流程复现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangqi0/petitgpt 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-07", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 72 --> 76
-    line [73, 74, 75, 75]
+    x-axis ["2026-11-22", "2026-12-07", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 72 --> 77
+    line [73, 74, 75, 76]
 ```
 
-2026-11-21 73 → 2026-12-20 75（+2）
+2026-11-22 73 → 2026-12-21 76（+3）
 
 
 ---

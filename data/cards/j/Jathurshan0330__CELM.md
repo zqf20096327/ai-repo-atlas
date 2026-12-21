@@ -45,12 +45,12 @@ Clinical EEG Language Model（CELM）的官方代码库：将预训练 EEG 基�
 ```mermaid
 xychart-beta
     title "Jathurshan0330/CELM 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-21 19 → 2026-12-20 19（+0）
+2026-11-22 19 → 2026-12-21 19（+0）
 
 
 ---

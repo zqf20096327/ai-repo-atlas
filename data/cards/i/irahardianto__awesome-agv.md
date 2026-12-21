@@ -1,6 +1,6 @@
 # irahardianto/awesome-agv
 
-⭐ 166 · Shell · MIT · 推送 2026-10-14 · [GitHub](https://github.com/irahardianto/awesome-agv) · [官网](https://irahardianto.github.io/awesome-agv/) · 个人维护
+⭐ 165 · Shell · MIT · 推送 2026-10-14 · [GitHub](https://github.com/irahardianto/awesome-agv) · [官网](https://irahardianto.github.io/awesome-agv/) · 个人维护
 
 **给 AI 编码代理的规则与技能配置套件（25 规则/68 技能）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "irahardianto/awesome-agv 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-21"]
     y-axis "stars" 161 --> 167
-    line [162, 163, 165, 166, 166]
+    line [162, 163, 165, 166, 165]
 ```
 
-2026-11-21 162 → 2026-12-20 166（+4）
+2026-11-22 162 → 2026-12-21 165（+3）
 
 
 ---

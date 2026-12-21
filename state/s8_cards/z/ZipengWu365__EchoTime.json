@@ -1,1 +1,81 @@
-{"fn": "ZipengWu365/EchoTime", "sha": "3f006136d0e3", "source": "readme", "identity": {"one_liner": "时间序列可解释相似性比较库，输出人类可读与 agent 可用报告", "review": "EchoTime（PyPI 包名 echotime）提供时间序列与时间序列数据集的结构级比较：对整段信号或宽表/不规则长表数据计算聚合相似分与分量诊断，解释匹配或不匹配的原因，输出英文摘要、可分享 HTML 报告与紧凑 JSON。弹性距离支持 exact/fast 两种模式及 window 边界。聚合分为加权诊断摘要而非校准概率（README 明示限制）。附带静态 playground、Colab 笔记本与本地 demo 服务器，并提供面向 function calling/MCP 的稳定包装器。", "highlights": ["时间序列与数据集级结构比较，含分量诊断与滚动相似性分解", "输出可分享 HTML 报告与 agent-ready 稳定 JSON envelope", "弹性距离 exact/fast 双模式，支持 window 路径约束", "提供 ts_profile/ts_compare/ts_route 包装器与 OpenAI function schema、MCP 工具描述"], "use_cases": ["比较两条信号或两个数据集是否结构上相似到可以迁移直觉", "处理带缺失与不规则时间戳的纵向数据而不强造规则网格", "把相似性判定结果以 JSON 形式交给 agent 或同事", "用快筛加精算流程在大规模候选对中先 shortlist 再复核"]}, "filters": {"ai_role": "ai-enhanced", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": "idea"}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": "https://zipengwu.me/EchoTime/", "self_declared_early": {"flag": true, "lines": [8]}}, "links": {"scenario_tags": ["时间序列分析", "可解释性", "科学计算", "agent工具", "数据可视化"], "domain": "科研/数据分析工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["README 含中文对照（中文/动图详解/同一组曲线的方法对照）"]}, "trust": {"confidence": "mid", "evidence": ["L16: **EchoTime** is an **explainable time-series similarity package for humans and agents.** It is built for the moment when", "L257: All wrappers ship an explicit input contract and a stable success/error envelope. They are meant to be the smallest usef", "L276: Use EchoTime first when you need **explainable structural similarity and comparison**."], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-20", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "ZipengWu365/EchoTime",
+ "sha": "3f006136d0e3",
+ "source": "readme",
+ "identity": {
+  "one_liner": "时间序列可解释相似性比较库，输出人类可读与 agent 可用报告",
+  "review": "EchoTime（PyPI 包名 echotime）提供时间序列与时间序列数据集的结构级比较：对整段信号或宽表/不规则长表数据计算聚合相似分与分量诊断，解释匹配或不匹配的原因，输出英文摘要、可分享 HTML 报告与紧凑 JSON。弹性距离支持 exact/fast 两种模式及 window 边界。聚合分为加权诊断摘要而非校准概率（README 明示限制）。附带静态 playground、Colab 笔记本与本地 demo 服务器，并提供面向 function calling/MCP 的稳定包装器。",
+  "highlights": [
+   "时间序列与数据集级结构比较，含分量诊断与滚动相似性分解",
+   "输出可分享 HTML 报告与 agent-ready 稳定 JSON envelope",
+   "弹性距离 exact/fast 双模式，支持 window 路径约束",
+   "提供 ts_profile/ts_compare/ts_route 包装器与 OpenAI function schema、MCP 工具描述"
+  ],
+  "use_cases": [
+   "比较两条信号或两个数据集是否结构上相似到可以迁移直觉",
+   "处理带缺失与不规则时间戳的纵向数据而不强造规则网格",
+   "把相似性判定结果以 JSON 形式交给 agent 或同事",
+   "用快筛加精算流程在大规模候选对中先 shortlist 再复核"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-enhanced",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": "idea"
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": "https://zipengwu.me/EchoTime/",
+  "self_declared_early": {
+   "flag": true,
+   "lines": [
+    8
+   ]
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "时间序列分析",
+   "可解释性",
+   "科学计算",
+   "agent工具",
+   "数据可视化"
+  ],
+  "domain": "科研/数据分析工具",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "README 含中文对照（中文/动图详解/同一组曲线的方法对照）"
+  ]
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L16: **EchoTime** is an **explainable time-series similarity package for humans and agents.** It is built for the moment when",
+   "L257: All wrappers ship an explicit input contract and a stable success/error envelope. They are meant to be the smallest usef",
+   "L276: Use EchoTime first when you need **explainable structural similarity and comparison**."
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-20",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

@@ -1,6 +1,6 @@
 # capstone-insper/drone-swarm-search
 
-⭐ 89 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/capstone-insper/drone-swarm-search) · [官网](https://capstone-insper.github.io/drone-swarm-search/) · 组织维护
+⭐ 90 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/capstone-insper/drone-swarm-search) · [官网](https://capstone-insper.github.io/drone-swarm-search/) · 组织维护
 
 **面向无人机集群搜救的多智能体强化学习仿真环境库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "capstone-insper/drone-swarm-search 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 86 --> 90
-    line [87, 88, 89, 89]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 86 --> 91
+    line [87, 88, 89, 90]
 ```
 
-2026-11-21 87 → 2026-12-20 89（+2）
+2026-11-22 87 → 2026-12-21 90（+3）
 
 
 ---

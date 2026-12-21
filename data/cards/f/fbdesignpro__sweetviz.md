@@ -1,6 +1,6 @@
 # fbdesignpro/sweetviz
 
-⭐ 3,136 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/fbdesignpro/sweetviz) · 个人维护
+⭐ 3,137 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/fbdesignpro/sweetviz) · 个人维护
 
 **两行代码生成 EDA 可视化报告的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fbdesignpro/sweetviz 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 3132 --> 3137
-    line [3133, 3134, 3135, 3136, 3136]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 3132 --> 3138
+    line [3133, 3134, 3135, 3136, 3137]
 ```
 
-2026-11-21 3,133 → 2026-12-20 3,136（+3）
+2026-11-22 3,133 → 2026-12-21 3,137（+4）
 
 
 ---

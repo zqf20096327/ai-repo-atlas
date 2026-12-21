@@ -46,12 +46,12 @@ any2md 是一个 Python CLI 与库，读取 PDF、DOCX、PPTX、XLSX、HTML、UR
 ```mermaid
 xychart-beta
     title "rocklambros/any2md 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

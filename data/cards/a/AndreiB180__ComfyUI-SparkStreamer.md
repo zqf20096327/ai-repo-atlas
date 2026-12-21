@@ -41,6 +41,18 @@
 > L7: The nodes do not reimplement the model. They save your inputs in the format the SparkDiffusion
 > L22: |SparkStreamer Generate|Image + prompt + camera + seed in; frames (IMAGE), sound (AUDIO), the path of the `.av.mp4`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AndreiB180/ComfyUI-SparkStreamer 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-20 4 → 2026-12-21 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c28847d98e43` · [字段定义](../../DATASET.md)*

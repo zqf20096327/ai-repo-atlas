@@ -1,6 +1,6 @@
 # onuralpszr/trackforge
 
-⭐ 38 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/onuralpszr/trackforge) · [官网](https://onuralpszr.github.io/trackforge/) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/onuralpszr/trackforge) · [官网](https://onuralpszr.github.io/trackforge/) · 个人维护
 
 **Rust 实现的多目标跟踪库：为 Python/Rust 开发者提供统一追踪算法接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "onuralpszr/trackforge 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-21 37 → 2026-12-20 38（+1）
+2026-11-22 37 → 2026-12-21 38（+1）
 
 
 ---

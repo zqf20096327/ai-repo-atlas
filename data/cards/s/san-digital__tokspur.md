@@ -45,13 +45,13 @@ tokspur 是面向 macOS（Apple Silicon）的本地 LLM 推理服务器，通过
 
 ```mermaid
 xychart-beta
-    title "san-digital/tokspur 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-29", "2026-12-20"]
-    y-axis "stars" 25 --> 31
-    line [26, 29, 30, 30]
+    title "san-digital/tokspur 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-11-21 26 → 2026-12-20 30（+4）
+2026-11-22 29 → 2026-12-21 30（+1）
 
 
 ---

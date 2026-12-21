@@ -1,6 +1,6 @@
 # lifeidle/qwen4-27b-flash-air-forecast
 
-⭐ 46 · Python · 推送 2026-12-19 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
+⭐ 47 · Python · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
 **追踪 Qwen4 Flash/Air/27B 未发布档位线索的观测账本**
 
@@ -40,6 +40,18 @@
 > L3: > 追踪 **Qwen4-27B / Flash / Air** 三个未发布档位的最新公开线索与预期表现 · 权重 / API 上线后切换为实测
 > L14: > 两仓原有 `archive/` 档案均完整保留：Flash / Air 的档案在本仓根目录 `archive/`，27B 的档案在 `qwen4-27b/archive/`。消息按证据分级（🟢 一手 / 🟡 线索 / 🔴 传闻
 > L79: ## 🎯 观测源（真权重 / 真 model ID 只会从这些地方出）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/qwen4-27b-flash-air-forecast 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
+```
+
+2026-12-20 46 → 2026-12-21 47（+1）
 
 
 ---

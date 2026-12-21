@@ -1,6 +1,6 @@
 # QuarkLocksmithDetect/AI-Engineering-Lab
 
-⭐ 6 · 推送 2026-12-09 · [GitHub](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab) · 组织维护
+⭐ 145 · 推送 2026-12-09 · [GitHub](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab) · 组织维护
 
 **面向 LLM/RAG/AI agent 学习者的教程与示例项目合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "QuarkLocksmithDetect/AI-Engineering-Lab 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 0 --> 132
-    line [119, 121, 6, 6]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 0 --> 158
+    line [119, 121, 6, 145]
 ```
 
-2026-12-10 119 → 2026-12-20 6（-113）
+2026-12-10 119 → 2026-12-21 145（+26）
 
 
 ---

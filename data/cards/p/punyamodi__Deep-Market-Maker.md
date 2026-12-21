@@ -1,6 +1,6 @@
 # punyamodi/Deep-Market-Maker
 
-⭐ 10 · Python · 推送 2026-02-28 · [GitHub](https://github.com/punyamodi/Deep-Market-Maker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于订单流毒性预测的自适应做市策略系统**
 

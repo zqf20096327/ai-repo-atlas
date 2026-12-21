@@ -1,6 +1,6 @@
 # morning-cml/paper-translator
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/morning-cml/paper-translator) · 个人维护 · 中文 README
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/morning-cml/paper-translator) · 个人维护 · 中文 README
 
 **面向非程序员：保留排版的论文/文档翻译工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "morning-cml/paper-translator 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-21 20 → 2026-12-20 23（+3）
+2026-11-22 20 → 2026-12-21 24（+4）
 
 
 ---

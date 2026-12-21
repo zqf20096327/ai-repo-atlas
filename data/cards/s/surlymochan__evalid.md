@@ -1,6 +1,6 @@
 # surlymochan/evalid
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/surlymochan/evalid) · [官网](https://www.npmjs.com/package/@surlymochan/openflow) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/surlymochan/evalid) · [官网](https://www.npmjs.com/package/@surlymochan/openflow) · 个人维护
 
 **为编码 agent 的测试声明做密封重放的运行时验证层**
 
@@ -46,12 +46,12 @@ evalid 是面向编码 agent 的运行时验证工具：测试运行时对文件
 ```mermaid
 xychart-beta
     title "surlymochan/evalid 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

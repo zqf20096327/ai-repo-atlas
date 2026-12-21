@@ -1,6 +1,6 @@
 # NRAD-UKAachen/InterACT
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/NRAD-UKAachen/InterACT) · [官网](https://www.ukaachen.de/en/kliniken-institute/klinik-fuer-diagnostische-und-interventionelle-neuroradiologie/forschung/ki-dateninfrastruktur/interact/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **神经放射影像研究平台：DICOM 归档+Web 查看+分割处理管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

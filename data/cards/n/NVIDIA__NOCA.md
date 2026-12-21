@@ -1,6 +1,6 @@
 # NVIDIA/NOCA
 
-⭐ 651 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
+⭐ 2,113 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
 
 **面向研究者的计算机使用 Agent 实验工具包与 CLI**
 
@@ -40,6 +40,18 @@ NOCA 是 NVIDIA-Labs 发布的实验性工具包，供研究者在隔离目标�
 > L19: **NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applic
 > L42: |**CLI** (Go)|Creates and manages VMs and agent sandboxes, routes model requests, and starts and monitors tasks.|CL
 > L72: - **Model configuration:** planning and execution roles can use different OpenAI-compatible endpoints. The assessor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NVIDIA/NOCA 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 505 --> 2259
+    line [651, 2113]
+```
+
+2026-12-20 651 → 2026-12-21 2,113（+1,462）
 
 
 ---

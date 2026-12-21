@@ -41,6 +41,18 @@
 > L101: Molt owns the loop, not the window or the model provider. It sends the working conversation, a short runtime descr
 > L105: |**Direct · Ollama**|Molt sends native chat messages and a single `shell` function to the local endpoint. Use a mo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bluepe4u/Molt 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `91561d0e884a` · [字段定义](../../DATASET.md)*

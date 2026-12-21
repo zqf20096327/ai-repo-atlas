@@ -1,6 +1,6 @@
 # joydle/borg
 
-⭐ 113 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/joydle/borg) · [官网](https://joydle.github.io/borg/) · 个人维护
+⭐ 114 · Rust · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/joydle/borg) · [官网](https://joydle.github.io/borg/) · 个人维护
 
 **面向 Rust 开发者的监督式 agent 运行时，编排可恢复的 LLM 流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joydle/borg 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 108 --> 114
-    line [109, 110, 111, 112, 113, 113]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 108 --> 115
+    line [109, 110, 111, 112, 113, 114]
 ```
 
-2026-11-21 109 → 2026-12-20 113（+4）
+2026-11-22 109 → 2026-12-21 114（+5）
 
 
 ---

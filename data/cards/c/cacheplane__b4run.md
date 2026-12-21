@@ -1,6 +1,6 @@
 # cacheplane/b4run
 
-⭐ 246 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 个人维护
+⭐ 246 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/cacheplane/b4run) · [官网](https://b4.run) · 个人维护
 
 **给 TypeScript 团队在 LangGraph.js 上提供约定式 agent 框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cacheplane/b4run 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-29", "2026-12-09", "2026-12-17", "2026-12-20"]
+    title "cacheplane/b4run 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-29", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 245 --> 250
-    line [248, 249, 248, 247, 246]
+    line [248, 249, 248, 247, 246, 246]
 ```
 
-2026-11-21 248 → 2026-12-20 246（-2）
+2026-11-22 248 → 2026-12-21 246（-2）
 
 
 ---

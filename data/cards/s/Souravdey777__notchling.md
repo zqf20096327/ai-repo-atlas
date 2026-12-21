@@ -1,6 +1,6 @@
 # Souravdey777/notchling
 
-⭐ 96 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
+⭐ 159 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
 
 **Mac 刘海里的开源桌面伴侣：监控 Claude Code 并代为操作电脑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Souravdey777/notchling 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 105
-    line [3, 46, 96]
+    title "Souravdey777/notchling 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 174
+    line [3, 46, 96, 159]
 ```
 
-2026-12-18 3 → 2026-12-20 96（+93）
+2026-12-18 3 → 2026-12-21 159（+156）
 
 
 ---

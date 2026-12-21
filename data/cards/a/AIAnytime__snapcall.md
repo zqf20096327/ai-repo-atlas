@@ -1,6 +1,6 @@
 # AIAnytime/snapcall
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/AIAnytime/snapcall) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/AIAnytime/snapcall) · 个人维护
 
 **训练/评估/部署校准决策模型的 CLI+仪表盘工具包**
 
@@ -47,12 +47,12 @@ Snapcall 是一个开源工具包，用于在任意开源模型上训练、评�
 ```mermaid
 xychart-beta
     title "AIAnytime/snapcall 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-20"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-20 3（+0）
+2026-12-16 3 → 2026-12-21 4（+1）
 
 
 ---

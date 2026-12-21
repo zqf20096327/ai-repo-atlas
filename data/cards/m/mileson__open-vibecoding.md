@@ -1,6 +1,6 @@
 # mileson/open-vibecoding
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mileson/open-vibecoding) · 个人维护 · 中文 README
+⭐ 149 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mileson/open-vibecoding) · 个人维护 · 中文 README
 
 **给编码 Agent 提供产品/设计/研发/测试技能的协作框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mileson/open-vibecoding 星数(近 8 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 134 --> 150
-    line [135, 141, 142, 145, 147, 148, 149, 149]
+    title "mileson/open-vibecoding 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 140 --> 150
+    line [141, 142, 145, 147, 148, 149, 149]
 ```
 
-2026-11-21 135 → 2026-12-20 149（+14）
+2026-11-22 141 → 2026-12-21 149（+8）
 
 
 ---

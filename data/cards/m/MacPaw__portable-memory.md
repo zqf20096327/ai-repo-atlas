@@ -1,6 +1,6 @@
 # MacPaw/portable-memory
 
-⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MacPaw/portable-memory) · [官网](https://research.macpaw.com/publications/portable-memory) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MacPaw/portable-memory) · [官网](https://research.macpaw.com/publications/portable-memory) · 组织维护
 
 **跨厂商可携带的开放 AI 记忆格式与协议（含 Python SDK）**
 
@@ -47,12 +47,12 @@ MacPaw 提出的开放记忆格式：`.mem` 包由 JSONL 文件 + manifest + 校
 ```mermaid
 xychart-beta
     title "MacPaw/portable-memory 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-20 10（+0）
+2026-12-12 10 → 2026-12-21 10（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # LeDat98/NexusRAG
 
-⭐ 539 · Python · 推送 2026-12-19 · [GitHub](https://github.com/LeDat98/NexusRAG) · 个人维护
+⭐ 540 · Python · 推送 2026-12-20 · [GitHub](https://github.com/LeDat98/NexusRAG) · 个人维护
 
-**面向文档知识库的混合 RAG 系统：上传文档，获得带引用的回答**
+**企业文档问答的混合 RAG 工作区：带引用与图表的智能体检索**
 
-前后端完整的 RAG 应用：文档解析（Docling/Marker 可切换）、混合语义+结构分块、双嵌入模型（bge-m3 向量检索 + KG 嵌入）、ChromaDB 向量搜索、LightRAG 知识图谱、交叉编码器重排三路并行检索。图片与表格经视觉/文本 LLM 生成说明后嵌入向量，回答带 4 字符内联引用与来源卡片，支持文档查看器跳转。LLM 可经环境变量在 Gemini、Anthropic Claude、本地 Ollama 或全本地 sentence-transformers 间切换。
+面向上传报告、表格、邮件、录音等文档的团队用户提供问答与研究简报生成：混合检索（bge-m3 向量 + Postgres BM25 RRF + cross-encoder 重排）叠加 LightRAG 知识图谱；智能体可搜索、grep、读文档、做算术并生成证据图表，答案中每个数字可点击溯源到原文段落，模型自行推导的数字单独标注。v2 界面提供多会话、保存提示词、SKILL.md 技能、MCP 连接工具、用量与预算显示。支持 Gemini 与本地 Ollama 模型。
 
 ## 筛选速览
 
@@ -14,46 +14,45 @@
 | 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 向量搜索 + LightRAG 知识图谱 + 交叉编码器重排的三路并行检索
-- 图片/表格由 LLM 生成说明并嵌入向量，可被语义搜索命中
-- 4 字符内联引用，含页码、标题路径与文档查看器跳转
-- LLM 与 KG 嵌入 Provider 均可配置切换，支持全本地离线运行
+- 混合检索：向量 + BM25 (RRF) + LightRAG 知识图谱 + cross-encoder 重排
+- 答案内联引用：数字可点击打开原文页面，自算数字标注为分析
+- Deep Research：计划 → 并行文档/网页/Python 工作节点 → 带引用报告
+- SKILL.md 技能、MCP 远程工具（允许/审批/关闭策略）与组织市场
 
 ## 适用场景
 
-- 上传 PDF/DOCX 等文档建立可问答的知识库
-- 对企业报告做带页码引用的问答，便于核查出处
-- 无法访问云端 API 时用 Ollama/sentence-transformers 全本地搭建
-- 以知识图谱可视化方式浏览文档实体与关系
+- 对年报、销售台账、邮件等多格式文档做跨文档问答
+- 让智能体在表格上运行 Python 计算并生成带出处的图表
+- 企业内部部署带 SSO、审计日志与预算控制的文档知识库
 
 ## 场景标签
 
-`RAG` `文档问答` `知识图谱` `文档解析` · 领域:知识与检索
+`文档问答` `RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: **Upload documents. Ask questions. Get cited answers.**
-> L14: NexusRAG combines vector search, knowledge graph, and cross-encoder reranking into one seamless RAG pipeline — powe
-> L36: |**Retrieval**|Vector similarity only|3-way parallel: Vector over-fetch + KG entity lookup + Cross-encoder rerank|
+> L13: **Upload reports, spreadsheets, e-mails and recordings. Ask a question or commission a research brief. Get a cited 
+> L15: NexusRAG combines hybrid retrieval (vectors + BM25 + reranking), a knowledge graph and Claude-Code-style file searc
+> L89: - bge-m3 vectors + Postgres BM25 (RRF), then a cross-encoder reranker.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "LeDat98/NexusRAG 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20"]
+    title "LeDat98/NexusRAG 星数(近 10 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 532 --> 541
-    line [533, 534, 535, 534, 537, 538, 539, 540, 539]
+    line [533, 534, 535, 534, 537, 538, 539, 540, 539, 540]
 ```
 
-2026-11-21 533 → 2026-12-20 539（+6）
+2026-11-22 533 → 2026-12-21 540（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `da26d896ab7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `685d8579a23e` · [字段定义](../../DATASET.md)*

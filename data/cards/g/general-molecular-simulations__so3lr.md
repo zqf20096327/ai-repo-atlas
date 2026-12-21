@@ -1,6 +1,6 @@
 # general-molecular-simulations/so3lr
 
-⭐ 313 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
+⭐ 315 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/general-molecular-simulations/so3lr) · [官网](https://arxiv.org/abs/2611.06237) · 组织维护
 
 **面向科研者的机器学习力场，用于反应性生物分子模拟**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "general-molecular-simulations/so3lr 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 298 --> 314
-    line [299, 300, 301, 302, 303, 304, 307, 308, 310, 311, 313, 313]
+    title "general-molecular-simulations/so3lr 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 299 --> 316
+    line [300, 301, 302, 303, 304, 307, 308, 310, 311, 313, 315]
 ```
 
-2026-11-21 299 → 2026-12-20 313（+14）
+2026-11-22 300 → 2026-12-21 315（+15）
 
 
 ---

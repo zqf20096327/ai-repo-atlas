@@ -1,6 +1,6 @@
 # siemens/polarion-mcp-server
 
-⭐ 6 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/siemens/polarion-mcp-server) · [官网](https://docs.sw.siemens.com/en-US/doc/230235217/PL20260609990343258.polarion_help_sc.vhb0395745403420/ect6483442721433) · 组织维护
+⭐ 7 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/siemens/polarion-mcp-server) · [官网](https://docs.sw.siemens.com/en-US/doc/230235217/PL20260609990343258.polarion_help_sc.vhb0395745403420/ect6483442721433) · 组织维护
 
 **Siemens Polarion ALM 官方 MCP 服务器：让 AI 助手安全访问 ALM 数据**
 
@@ -44,12 +44,12 @@ Polarion 2612 起内置的官方 MCP 服务器，运行在 Polarion 服务器内
 ```mermaid
 xychart-beta
     title "siemens/polarion-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-19", "2026-12-21"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-19 6 → 2026-12-20 6（+0）
+2026-12-19 6 → 2026-12-21 7（+1）
 
 
 ---

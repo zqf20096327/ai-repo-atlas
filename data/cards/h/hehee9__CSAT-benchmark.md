@@ -1,6 +1,6 @@
 # hehee9/CSAT-benchmark
 
-⭐ 163 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hehee9/CSAT-benchmark) · [官网](https://hehee9.github.io/CSAT-benchmark/) · 个人维护
+⭐ 164 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/hehee9/CSAT-benchmark) · [官网](https://hehee9.github.io/CSAT-benchmark/) · 个人维护
 
 **韩国高考（수능）LLM 解题成绩记录与统计数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hehee9/CSAT-benchmark 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-12", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 158 --> 164
-    line [159, 160, 161, 162, 163, 163]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-12", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 158 --> 165
+    line [159, 160, 161, 162, 163, 164]
 ```
 
-2026-11-22 159 → 2026-12-20 163（+4）
+2026-11-22 159 → 2026-12-21 164（+5）
 
 
 ---

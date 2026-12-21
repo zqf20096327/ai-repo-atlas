@@ -1,6 +1,6 @@
 # Smalldy/godot-bridge
 
-⭐ 66 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Smalldy/godot-bridge) · 个人维护 · 中文 README
 
 **让 AI agent 通过 TCP 驱动 Godot 游戏开发的 DSH 插件**
 
@@ -45,13 +45,13 @@ GodotBridge 是 DeepSeek Harness (DSH) 的原生插件，含两个组件：Godot
 
 ```mermaid
 xychart-beta
-    title "Smalldy/godot-bridge 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 59 --> 67
-    line [60, 61, 63, 64, 63, 64, 66]
+    title "Smalldy/godot-bridge 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 59 --> 69
+    line [60, 61, 63, 64, 63, 64, 66, 68]
 ```
 
-2026-11-21 60 → 2026-12-20 66（+6）
+2026-11-22 60 → 2026-12-21 68（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # liuwenji007/regulus-academy
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/liuwenji007/regulus-academy) · [官网](https://regulus-academy-docs.vercel.app/) · 个人维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/liuwenji007/regulus-academy) · [官网](https://regulus-academy-docs.vercel.app/) · 个人维护 · 中文 README
 
 **碎片化学习者的 AI 私教：知识树讲解练习闭环**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuwenji007/regulus-academy 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 17 --> 60
     line [20, 23, 50, 57, 57]
 ```
 
-2026-12-16 20 → 2026-12-20 57（+37）
+2026-12-16 20 → 2026-12-21 57（+37）
 
 
 ---

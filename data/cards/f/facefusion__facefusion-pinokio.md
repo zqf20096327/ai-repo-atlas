@@ -1,6 +1,6 @@
 # facefusion/facefusion-pinokio
 
-⭐ 414 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/facefusion/facefusion-pinokio) · [官网](https://facefusion.io) · 组织维护
+⭐ 415 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/facefusion/facefusion-pinokio) · [官网](https://facefusion.io) · 组织维护
 
 **FaceFusion 的 Pinokio 一键安装发行仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "facefusion/facefusion-pinokio 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 408 --> 415
-    line [409, 410, 411, 412, 414, 414]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 408 --> 416
+    line [409, 410, 411, 412, 414, 415]
 ```
 
-2026-11-21 409 → 2026-12-20 414（+5）
+2026-11-22 409 → 2026-12-21 415（+6）
 
 
 ---

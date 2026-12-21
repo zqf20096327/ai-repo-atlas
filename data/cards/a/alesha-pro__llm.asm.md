@@ -1,36 +1,35 @@
 # alesha-pro/llm.asm
 
-⭐ 8,988 · Assembly · MIT · 推送 2026-12-19 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 9,189 · Assembly · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
-**裸机 UEFI Ring-0 AI 操作系统：单卡 RTX 3090 本地推理 Qwen MoE 模型**
+**绕过 Linux/CUDA 的裸金属 UEFI Ring-0 AI 操作系统与 GPU 推理引擎**
 
-以纯 x86-64 NASM 与手写 Ampere SASS 实现的 UEFI Ring-0 可执行系统：从 UEFI 直接启动、自 bring-up RTX 3090 GPU，无 Linux、CUDA 与 NVIDIA 驱动地运行 Qwen4-35B-A3B（64K 上下文占 22 GB 显存），并提供 Tiny C 编译器、RAM-FS、应用热重载、分屏 UI 与 :8080 上的 OpenAI 兼容 HTTP/SSE API。仓库另含静态 Linux 引擎、纯汇编 CPU 推理引擎与可启动 SMP CPU OS 等模块。面向底层系统与本地推理实验者；构建需 nasm/binutils 等工具链，运行需 24 GB 显存 Ampere GPU 与约 30 GB 系统内存。
+以纯 x86-64 NASM 与手写 Ampere SM86 SASS 实现的 UEFI Ring-0 可执行系统：从冷启动直接初始化 RTX 3090 GPU，本地运行 Qwen4-35B-A3B（64K 上下文占 22 GB VRAM），同时提供内置 Tiny C 编译器与 RAM-FS，模型可编写、编译并热重载 Ring-0 应用；附带纯 NASM TCP 栈提供 OpenAI 兼容 HTTP/SSE API 与 Web UI。硬件限制明确：需单张 RTX 3090（24 GB）与约 30–48 GB 系统内存；另支持 RDNA4 与 Linux 静态 ELF 模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- UEFI Ring-0 直接启动，无 Linux/CUDA/libc 运行 Qwen4-35B-A3B
-- 内置 Tiny C 编译器与 RAM-FS，模型可写编译并热重载 Ring-0 应用
-- OpenAI 兼容 HTTP/SSE API 与 Web UI 经纯 NASM TCP 栈提供于 :8080
-- 另有静态 Linux GPU 引擎、AMD RDNA4 引擎与纯汇编 CPU 引擎模块
+- UEFI 裸金属启动，零 Linux/CUDA/NVIDIA 驱动/libc 运行 35B MoE 模型
+- 内置 Tiny C 编译器与 RAM-FS，模型生成代码可原子热重载运行
+- 26,641 条手写 SM86 SASS 指令槽实现 GEMV/Tensor Core/MoE 内核
+- 纯 NASM TCP/IPv4 栈提供 ：8080 OpenAI HTTP/SSE API 与 Web UI
 
 ## 适用场景
 
-- 在单张 RTX 3090 上无操作系统依赖地本地运行 35B MoE 模型
-- 研究 GPU bring-up 与手写 SASS 内核的实现方式
-- 让模型在运行时生成并热更新 Ring-0 C/Web 应用
-- 通过 LAN 上的 OpenAI 兼容 API 接入本地推理服务
+- 在单张 RTX 3090 上脱离操作系统栈本地运行 35B 模型
+- 让模型在 Ring-0 中实时编写和热重载小型 C/HTML 应用
+- 研究 GPU 从 UEFI 冷启动到推理的底层初始化流程
 
 ## 场景标签
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "alesha-pro/llm.asm 星数(近 22 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 9870
-    line [159, 1455, 2147, 2855, 3649, 4275, 4703, 5446, 5821, 6072, 6358, 6594, 6893, 7015, 7072, 7209, 7626, 8418, 8618, 8833, 8910, 8988]
+    title "alesha-pro/llm.asm 星数(近 23 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 10092
+    line [159, 1455, 2147, 2855, 3649, 4275, 4703, 5446, 5821, 6072, 6358, 6594, 6893, 7015, 7072, 7209, 7626, 8418, 8618, 8833, 8910, 8988, 9189]
 ```
 
-2026-11-26 159 → 2026-12-20 8,988（+8,829）
+2026-11-26 159 → 2026-12-21 9,189（+9,030）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6dce1d72b456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7393a154e718` · [字段定义](../../DATASET.md)*

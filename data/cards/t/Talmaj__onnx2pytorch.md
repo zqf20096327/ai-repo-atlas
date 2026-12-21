@@ -1,6 +1,6 @@
 # Talmaj/onnx2pytorch
 
-⭐ 353 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/Talmaj/onnx2pytorch) · [官网](https://pypi.org/project/onnx2pytorch/) · 个人维护
+⭐ 353 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Talmaj/onnx2pytorch) · [官网](https://pypi.org/project/onnx2pytorch/) · 个人维护
 
 **将 ONNX 模型转换为 PyTorch 模型的转换库**
 
@@ -40,6 +40,18 @@
 > L1: # onnx2pytorch - ONNX to PyTorch converter
 > L8: A mature, maintained converter from ONNX to PyTorch, on PyPI since 2021. It supports the full ONNX operator set: all
 > L19: pytorch_model = ConvertModel(onnx_model)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Talmaj/onnx2pytorch 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 352 --> 354
+    line [353, 353]
+```
+
+2026-12-20 353 → 2026-12-21 353（+0）
 
 
 ---

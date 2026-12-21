@@ -1,6 +1,6 @@
 # keenableai/needle
 
-⭐ 53 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/keenableai/needle) · [官网](https://keenableai.github.io/needle/) · 组织维护
 
 **面向开发者的搜索与检索引擎在线基准评测工具集**
 
@@ -46,12 +46,12 @@ Keenable.ai 发布的实时搜索与检索基准 CLI：包含 news、finance、s
 ```mermaid
 xychart-beta
     title "keenableai/needle 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-21"]
     y-axis "stars" 47 --> 54
     line [48, 49, 50, 49, 50, 51, 52, 53, 53]
 ```
 
-2026-11-21 48 → 2026-12-20 53（+5）
+2026-11-22 48 → 2026-12-21 53（+5）
 
 
 ---

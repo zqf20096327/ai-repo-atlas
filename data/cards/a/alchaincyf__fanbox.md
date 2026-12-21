@@ -1,6 +1,6 @@
 # alchaincyf/fanbox
 
-⭐ 1,115 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/alchaincyf/fanbox) · [官网](https://github.com/alchaincyf/fanbox/releases/latest) · 个人维护 · 中文 README
+⭐ 1,116 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/alchaincyf/fanbox) · [官网](https://github.com/alchaincyf/fanbox/releases/latest) · 个人维护 · 中文 README
 
 **给 vibe coding 用的本地驾驶舱：管文件、指挥 agent、看清改动**
 
@@ -46,13 +46,13 @@ Electron 桌面应用，把文件浏览、内嵌真实终端（node-pty + xterm.
 
 ```mermaid
 xychart-beta
-    title "alchaincyf/fanbox 星数(近 12 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 1097 --> 1117
-    line [1098, 1100, 1102, 1104, 1108, 1109, 1110, 1112, 1114, 1116, 1115, 1115]
+    title "alchaincyf/fanbox 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 1099 --> 1117
+    line [1100, 1102, 1104, 1108, 1109, 1110, 1112, 1114, 1116, 1115, 1116]
 ```
 
-2026-11-21 1,098 → 2026-12-20 1,115（+17）
+2026-11-22 1,100 → 2026-12-21 1,116（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # rollroyces/deepcatch
 
-⭐ 81 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rollroyces/deepcatch) · [官网](https://rollroyces.github.io/deepcatch/) · 个人维护
 
 **面向科研者的 cfDNA 多癌早检开放数据基准与流程库**
 
@@ -44,13 +44,13 @@ DeepCatch 是一个开源计算框架，基于无细胞 DNA（cfDNA）做多癌�
 
 ```mermaid
 xychart-beta
-    title "rollroyces/deepcatch 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-16", "2026-12-20"]
+    title "rollroyces/deepcatch 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 80 --> 90
-    line [89, 88, 83, 81]
+    line [89, 88, 83, 81, 81]
 ```
 
-2026-11-21 89 → 2026-12-20 81（-8）
+2026-11-22 89 → 2026-12-21 81（-8）
 
 
 ---

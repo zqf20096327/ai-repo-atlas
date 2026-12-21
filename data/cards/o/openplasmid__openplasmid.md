@@ -1,6 +1,6 @@
 # openplasmid/openplasmid
 
-⭐ 3 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
+⭐ 4 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
 
 **本地运行的质粒设计与分子克隆桌面软件及 Python 引擎**
 
@@ -41,6 +41,18 @@ OpenPlasmid 提供离线桌面工作区与配套 Python 引擎，覆盖九个功
 > L7:  Free, offline desktop software &amp; open Python engine for plasmid design, cloning, and sequence verification
 > L46: |**Sequence**|Interactive circular and linear plasmid maps linked to double-stranded DNA and amino-acid translation
 > L154: Official desktop installers for **macOS `14.4+` (Apple Silicon)** and **Windows `10 / 11` (`x64`)** are published 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openplasmid/openplasmid 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-20 3 → 2026-12-21 4（+1）
 
 
 ---

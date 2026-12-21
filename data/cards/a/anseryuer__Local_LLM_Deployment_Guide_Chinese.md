@@ -1,6 +1,6 @@
 # anseryuer/Local_LLM_Deployment_Guide_Chinese
 
-⭐ 59 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/anseryuer/Local_LLM_Deployment_Guide_Chinese) · 个人维护 · 中文 README
+⭐ 60 · MIT · 推送 2026-11-09 · [GitHub](https://github.com/anseryuer/Local_LLM_Deployment_Guide_Chinese) · 个人维护 · 中文 README
 
 **面向新手的本地大语言模型部署中文教程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anseryuer/Local_LLM_Deployment_Guide_Chinese 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 57 --> 60
-    line [58, 59, 59]
+    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-21 58 → 2026-12-20 59（+1）
+2026-11-22 58 → 2026-12-21 60（+2）
 
 
 ---

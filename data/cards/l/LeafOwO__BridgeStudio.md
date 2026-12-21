@@ -1,6 +1,6 @@
 # LeafOwO/BridgeStudio
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LeafOwO/BridgeStudio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LeafOwO/BridgeStudio) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的本机素材管理与创作提交工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LeafOwO/BridgeStudio 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-21"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-16 3 → 2026-12-20 4（+1）
+2026-12-16 3 → 2026-12-21 4（+1）
 
 
 ---

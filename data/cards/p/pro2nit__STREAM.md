@@ -1,6 +1,6 @@
 # pro2nit/STREAM
 
-⭐ 28 · Python · MIT · 推送 2025-12-24 · [GitHub](https://github.com/pro2nit/STREAM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **视频生成模型评估指标：分离评估空间与时间质量**
 
@@ -11,7 +11,7 @@ ICLR 2024 论文 STREAM 的官方实现，Python/PyTorch 库，以 pip 包 v-str
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

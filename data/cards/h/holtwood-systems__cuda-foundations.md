@@ -1,6 +1,6 @@
 # holtwood-systems/cuda-foundations
 
-⭐ 12 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/holtwood-systems/cuda-foundations) · [官网](https://holtwood-systems.github.io/cuda-foundations/) · 组织维护 · 中文 README
+⭐ 12 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/holtwood-systems/cuda-foundations) · [官网](https://holtwood-systems.github.io/cuda-foundations/) · 组织维护 · 中文 README
 
 **CUDA 算子工程学习仓库：SGEMM 优化阶梯到轻量推理组件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "holtwood-systems/cuda-foundations 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

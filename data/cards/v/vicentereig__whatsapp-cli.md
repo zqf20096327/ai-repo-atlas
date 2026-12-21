@@ -1,6 +1,6 @@
 # vicentereig/whatsapp-cli
 
-⭐ 212 · Go · 推送 2026-08-08 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
+⭐ 214 · Go · 推送 2026-12-20 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
 
 **供人类与 LLM agent 使用的 WhatsApp 命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vicentereig/whatsapp-cli 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 207 --> 213
-    line [208, 209, 210, 211, 212, 212]
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 207 --> 215
+    line [208, 209, 210, 211, 212, 214]
 ```
 
-2026-11-21 208 → 2026-12-20 212（+4）
+2026-11-22 208 → 2026-12-21 214（+6）
 
 
 ---

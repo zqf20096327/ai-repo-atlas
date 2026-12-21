@@ -1,6 +1,6 @@
 # shisisishi/wechat-agent-bridge
 
-⭐ 60 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
 
 **本地只读提取微信/QQ/企微群消息，AI 提炼为待办工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shisisishi/wechat-agent-bridge 星数(近 14 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 65
-    line [4, 17, 28, 34, 42, 45, 48, 51, 53, 54, 56, 57, 58, 60]
+    title "shisisishi/wechat-agent-bridge 星数(近 15 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 66
+    line [4, 17, 28, 34, 42, 45, 48, 51, 53, 54, 56, 57, 58, 60, 61]
 ```
 
-2026-12-04 4 → 2026-12-20 60（+56）
+2026-12-04 4 → 2026-12-21 61（+57）
 
 
 ---

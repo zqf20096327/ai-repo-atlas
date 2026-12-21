@@ -1,6 +1,6 @@
 # kyegomez/VortexFusion
 
-⭐ 15 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/VortexFusion) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyegomez/VortexFusion) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
 
 **Transformer+Mamba+LSTM 串联架构的 PyTorch 模型实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/VortexFusion 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-21 15 → 2026-12-20 15（+0）
+2026-11-22 15 → 2026-12-21 15（+0）
 
 
 ---

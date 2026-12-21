@@ -1,6 +1,6 @@
 # SasanukiEdo/FlowMinds-AI-releases
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/SasanukiEdo/FlowMinds-AI-releases) · [官网](https://x.com/FlowMinds_AI) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/SasanukiEdo/FlowMinds-AI-releases) · [官网](https://x.com/FlowMinds_AI) · 个人维护
 
 **Windows 桌面常驻 3D 角色应用，接 Gemini API 进行对话互动**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SasanukiEdo/FlowMinds-AI-releases 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-20"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-07", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-07 10 → 2026-12-20 10（+0）
+2026-12-07 10 → 2026-12-21 11（+1）
 
 
 ---

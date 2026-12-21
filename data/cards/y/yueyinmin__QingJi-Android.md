@@ -1,6 +1,6 @@
 # yueyinmin/QingJi-Android
 
-⭐ 7 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yueyinmin/QingJi-Android) · 个人维护 · 中文 README
+⭐ 7 · Kotlin · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/yueyinmin/QingJi-Android) · 个人维护 · 中文 README
 
 **纯本地的 Android 饮食/训练/自律记录 App，AI 用自己的 Key**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yueyinmin/QingJi-Android 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-17 6 → 2026-12-20 7（+1）
+2026-12-17 6 → 2026-12-21 7（+1）
 
 
 ---

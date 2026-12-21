@@ -45,12 +45,12 @@ dzetsaka 是 QGIS 的栅格分类插件，提供 GMM、随机森林、SVM、KNN 
 ```mermaid
 xychart-beta
     title "nkarasiak/dzetsaka 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-21 99 → 2026-12-20 99（+0）
+2026-11-22 99 → 2026-12-21 99（+0）
 
 
 ---

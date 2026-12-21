@@ -1,6 +1,6 @@
 # Crvesoft/CookLLM
 
-⭐ 38 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Crvesoft/CookLLM) · 个人维护 · 中文 README
 
 **本地大模型桌面启动器：多引擎管理与显存智能预设**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Crvesoft/CookLLM 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 28 --> 39
-    line [29, 32, 33, 34, 35, 36, 38]
+    title "Crvesoft/CookLLM 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 28 --> 40
+    line [29, 32, 33, 34, 35, 36, 38, 39]
 ```
 
-2026-12-07 29 → 2026-12-20 38（+9）
+2026-12-07 29 → 2026-12-21 39（+10）
 
 
 ---

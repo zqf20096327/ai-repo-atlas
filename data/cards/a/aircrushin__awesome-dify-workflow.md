@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aircrushin/awesome-dify-workflow 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    title "aircrushin/awesome-dify-workflow 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-21 42 → 2026-12-20 44（+2）
+2026-11-22 43 → 2026-12-21 44（+1）
 
 
 ---

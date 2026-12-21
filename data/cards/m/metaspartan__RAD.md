@@ -1,6 +1,6 @@
 # metaspartan/RAD
 
-⭐ 12 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/metaspartan/RAD) · 个人维护
 
 **面向 AMD/NVIDIA GPU 的 Rust+ROCm/HIP LLM 推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "metaspartan/RAD 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 2 --> 13
     line [3, 4, 9, 10, 11, 12, 12]
 ```
 
-2026-11-27 3 → 2026-12-20 12（+9）
+2026-11-27 3 → 2026-12-21 12（+9）
 
 
 ---

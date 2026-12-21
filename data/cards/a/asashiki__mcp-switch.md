@@ -1,6 +1,6 @@
 # asashiki/mcp-switch
 
-⭐ 23 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/asashiki/mcp-switch) · [官网](https://github.com/asashiki/mcp-switch) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/asashiki/mcp-switch) · [官网](https://github.com/asashiki/mcp-switch) · 个人维护 · 中文 README
 
 **自托管 MCP 网关：把多个本地/远程 MCP 服务器聚合成一个 OAuth 端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asashiki/mcp-switch 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-21 23 → 2026-12-20 23（+0）
+2026-11-22 23 → 2026-12-21 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # leeex1/Quillan-Ronin
 
-⭐ 31 · HTML · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
+⭐ 31 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
 
 **34 专家理事会架构的小型开源文本生成模型群（0.6B/1.47B）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leeex1/Quillan-Ronin 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-21 30 → 2026-12-20 31（+1）
+2026-11-22 30 → 2026-12-21 31（+1）
 
 
 ---

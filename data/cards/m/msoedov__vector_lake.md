@@ -45,13 +45,13 @@ VectorLake 是以 S3 为存储后端的向量数据库 Python 包，提供高维
 
 ```mermaid
 xychart-beta
-    title "msoedov/vector_lake 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    title "msoedov/vector_lake 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
     y-axis "stars" 58 --> 62
-    line [59, 61]
+    line [59, 61, 61]
 ```
 
-2026-11-21 59 → 2026-12-20 61（+2）
+2026-11-22 59 → 2026-12-21 61（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sontoriyama/mcp-code-mode
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
 
 **把 N 个 MCP/CLI 调用合并为一轮的零依赖代码桥，削减上下文 token**
 
@@ -41,6 +41,18 @@
 > L15: Portable MCP code mode (`Node.js >= 20` & `Bun`, `0` core npm deps, no Docker, no daemon) that collapses upstream M
 > L17: - **Collapse & batch before context:** Collapse upstream stdio/HTTP/SSE MCP catalogs into 3 static tools (`run_code
 > L28: > - **Use `mcp-code-mode` for:** **Cursor, Claude Desktop, Windsurf, Codex CLI** (MCP hosts without native Code Mod
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sontoriyama/mcp-code-mode 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
 
 
 ---

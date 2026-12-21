@@ -1,6 +1,6 @@
 # bifrost-proxy/bifrost
 
-⭐ 184 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
+⭐ 184 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
 **Rust 编写的 AI 友好 HTTP/HTTPS 代理服务器，供开发者抓包调试**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bifrost-proxy/bifrost 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 170 --> 185
-    line [171, 172, 173, 174, 175, 176, 178, 182, 184, 184]
+    title "bifrost-proxy/bifrost 星数(近 9 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 171 --> 185
+    line [172, 173, 174, 175, 176, 178, 182, 184, 184]
 ```
 
-2026-11-21 171 → 2026-12-20 184（+13）
+2026-11-22 172 → 2026-12-21 184（+12）
 
 
 ---

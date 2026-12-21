@@ -1,6 +1,6 @@
 # iziqing/-disk-cleaner
 
-⭐ 48 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/iziqing/-disk-cleaner) · 个人维护 · 中文 README
+⭐ 49 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/iziqing/-disk-cleaner) · 个人维护 · 中文 README
 
 **给普通用户的 Claude Code 磁盘清理技能：WizTree 扫描 + AI 分析**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iziqing/-disk-cleaner 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48]
+    title "iziqing/-disk-cleaner 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 42 --> 50
+    line [43, 44, 45, 46, 47, 48, 49]
 ```
 
-2026-11-21 43 → 2026-12-20 48（+5）
+2026-11-22 43 → 2026-12-21 49（+6）
 
 
 ---

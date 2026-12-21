@@ -1,6 +1,6 @@
 # christopherkarani/Wax
 
-⭐ 817 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
+⭐ 818 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
 
 **给 AI agent 提供共享本地记忆层的单文件存储与 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "christopherkarani/Wax 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 812 --> 818
-    line [816, 815, 813, 814, 815, 817, 817]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 812 --> 819
+    line [816, 815, 813, 814, 815, 817, 818]
 ```
 
-2026-11-21 816 → 2026-12-20 817（+1）
+2026-11-22 816 → 2026-12-21 818（+2）
 
 
 ---

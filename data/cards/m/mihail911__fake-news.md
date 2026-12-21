@@ -1,6 +1,6 @@
 # mihail911/fake-news
 
-⭐ 171 · Jupyter Notebook · AGPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/mihail911/fake-news) · 个人维护
+⭐ 172 · Jupyter Notebook · AGPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/mihail911/fake-news) · 个人维护
 
 **端到端假新闻检测项目：从数据分析到模型训练与部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mihail911/fake-news 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
     y-axis "stars" 170 --> 173
-    line [172, 171, 171]
+    line [172, 171, 172]
 ```
 
-2026-11-21 172 → 2026-12-20 171（-1）
+2026-11-22 172 → 2026-12-21 172（+0）
 
 
 ---

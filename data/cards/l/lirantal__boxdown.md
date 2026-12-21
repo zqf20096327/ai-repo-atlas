@@ -1,6 +1,6 @@
 # lirantal/boxdown
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/lirantal/boxdown) · 个人维护
+⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lirantal/boxdown) · 个人维护
 
 **为编码代理创建隔离 Dev Container 沙箱的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lirantal/boxdown 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-21 33 → 2026-12-20 33（+0）
+2026-11-22 33 → 2026-12-21 33（+0）
 
 
 ---

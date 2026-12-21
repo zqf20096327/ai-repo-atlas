@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/agente-pagokit 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-21"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-12-12 75 → 2026-12-20 75（+0）
+2026-12-12 75 → 2026-12-21 75（+0）
 
 
 ---

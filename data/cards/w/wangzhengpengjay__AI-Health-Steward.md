@@ -1,6 +1,6 @@
 # wangzhengpengjay/AI-Health-Steward
 
-⭐ 80 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/wangzhengpengjay/AI-Health-Steward) · [官网](https://wangzhengpengjay.github.io/AI-Health-Steward/) · 个人维护 · 中文 README
+⭐ 81 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/wangzhengpengjay/AI-Health-Steward) · [官网](https://wangzhengpengjay.github.io/AI-Health-Steward/) · 个人维护 · 中文 README
 
 **自托管的家庭 AI 健康管家：解读报告并生成健康画像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangzhengpengjay/AI-Health-Steward 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 74 --> 81
-    line [75, 76, 77, 78, 79, 80, 80]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 74 --> 82
+    line [75, 76, 77, 78, 79, 80, 81]
 ```
 
-2026-11-21 75 → 2026-12-20 80（+5）
+2026-11-22 75 → 2026-12-21 81（+6）
 
 
 ---

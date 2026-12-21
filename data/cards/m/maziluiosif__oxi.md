@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 38 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 38 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **把多个编码 agent 订阅接入同一对话的桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maziluiosif/oxi 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-21"]
     y-axis "stars" 33 --> 39
     line [34, 36, 37, 38, 38]
 ```
 
-2026-11-21 34 → 2026-12-20 38（+4）
+2026-11-22 34 → 2026-12-21 38（+4）
 
 
 ---

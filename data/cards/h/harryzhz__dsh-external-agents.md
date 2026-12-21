@@ -40,6 +40,18 @@
 > L10: 为 DeepSeek Harness (DSH) Desktop 与 Web 提供可插拔的外部 CLI Agent 运行时：**Codex**、**Antigravity**、**Claude Code**、**TRAE CLI 
 > L27:   DSH["DeepSeek Harness<br/>Desktop / Web"] --> Plugin["dsh-external-agents 插件<br/>运行时注册 · 事件/工具/审批适配 · 会话续接"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harryzhz/dsh-external-agents 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-20 3 → 2026-12-21 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b39c14013156` · [字段定义](../../DATASET.md)*

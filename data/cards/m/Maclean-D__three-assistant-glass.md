@@ -1,6 +1,6 @@
 # Maclean-D/three-assistant-glass
 
-⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-09-26 · [GitHub](https://github.com/Maclean-D/three-assistant-glass) · 个人维护
+⭐ 33 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Maclean-D/three-assistant-glass) · 个人维护
 
 **可定制的 3D 对话 AI 角色，支持 Looking Glass 全息显示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Maclean-D/three-assistant-glass 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-21 33 → 2026-12-20 33（+0）
+2026-11-22 33 → 2026-12-21 33（+0）
 
 
 ---

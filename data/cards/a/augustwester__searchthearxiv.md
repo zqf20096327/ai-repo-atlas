@@ -1,6 +1,6 @@
 # augustwester/searchthearxiv
 
-⭐ 178 · Python · GPL-3.0 · 推送 2026-05-17 · [GitHub](https://github.com/augustwester/searchthearxiv) · [官网](https://searchthearxiv.com) · 个人维护
+⭐ 179 · Python · GPL-3.0 · 推送 2026-05-17 · [GitHub](https://github.com/augustwester/searchthearxiv) · [官网](https://searchthearxiv.com) · 个人维护
 
 **面向 arXiv 逾 50 万篇 ML 论文的语义搜索引擎源码**
 
@@ -45,12 +45,12 @@ searchthearxiv.com 网站的实现代码，对 arXiv 上超过 50 万篇机器�
 ```mermaid
 xychart-beta
     title "augustwester/searchthearxiv 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 177 --> 179
-    line [178, 178]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 177 --> 180
+    line [178, 179]
 ```
 
-2026-11-21 178 → 2026-12-20 178（+0）
+2026-11-22 178 → 2026-12-21 179（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pugyy/dxkjailbreak
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
+⭐ 92 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的工作流预设插件，覆盖 11 种安全研究方向**
 
@@ -44,13 +44,13 @@ dxkjailbreak 是 DeepSeek Harness（DSH）宿主的插件，将渗透、代码�
 
 ```mermaid
 xychart-beta
-    title "pugyy/dxkjailbreak 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 0 --> 71
-    line [3, 5, 47, 43, 47, 48, 49, 65]
+    title "pugyy/dxkjailbreak 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 0 --> 100
+    line [3, 5, 47, 43, 47, 48, 49, 65, 92]
 ```
 
-2026-11-25 3 → 2026-12-20 65（+62）
+2026-11-25 3 → 2026-12-21 92（+89）
 
 
 ---

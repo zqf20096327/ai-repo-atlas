@@ -1,6 +1,6 @@
 # guidogagl/physioex
 
-⭐ 34 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 个人维护
 
 **睡眠分期可解释深度学习研究库：训练、评估与归因**
 
@@ -47,12 +47,12 @@ PyTorch 编写的 Python 库，提供睡眠分期模型的标准训练与评估�
 ```mermaid
 xychart-beta
     title "guidogagl/physioex 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-21"]
     y-axis "stars" 30 --> 35
     line [31, 32, 33, 34, 34]
 ```
 
-2026-11-21 31 → 2026-12-20 34（+3）
+2026-11-22 31 → 2026-12-21 34（+3）
 
 
 ---

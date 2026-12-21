@@ -1,6 +1,6 @@
 # Peldom/papers_for_protein_design_using_DL
 
-⭐ 1,988 · GPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/Peldom/papers_for_protein_design_using_DL) · 个人维护
+⭐ 1,987 · GPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/Peldom/papers_for_protein_design_using_DL) · 个人维护
 
 **深度学习蛋白质设计论文清单，按任务与模型分类**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Peldom/papers_for_protein_design_using_DL 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-20"]
+    title "Peldom/papers_for_protein_design_using_DL 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-21"]
     y-axis "stars" 1983 --> 1989
-    line [1985, 1984, 1985, 1986, 1987, 1988, 1987, 1988, 1988]
+    line [1984, 1985, 1986, 1987, 1988, 1987, 1988, 1987]
 ```
 
-2026-11-21 1,985 → 2026-12-20 1,988（+3）
+2026-11-22 1,984 → 2026-12-21 1,987（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 226 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **在单张 RTX PRO 6000 上运行 Qwen3.8 长上下文推理的服务器**
 
@@ -40,6 +40,18 @@
 > L5: Run long conversations, coding agents, and tool-heavy workflows on one NVIDIA RTX PRO 6000 Blackwell. Penny Royal ru
 > L55: Penny Royal 3.3 supports **Qwen3.8 Flash-Next checkpoints in NVIDIA’s ModelOpt NVFP4 format** and uses the model’s 
 > L144: The SGLang-derived source is Apache-2.0. Model checkpoints and third-party
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jpezzulli/pennyroyal 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 220 --> 227
+    line [221, 226]
+```
+
+2026-12-20 221 → 2026-12-21 226（+5）
 
 
 ---

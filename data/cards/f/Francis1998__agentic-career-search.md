@@ -1,6 +1,6 @@
 # Francis1998/agentic-career-search
 
-⭐ 102 · Python · 推送 2026-12-13 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
+⭐ 102 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
 
 **给求职者的可解释职位发现与录用比较后端**
 
@@ -47,12 +47,12 @@ FastAPI 后端服务，通过 119 个 ATS/招聘板适配器（Greenhouse、Leve
 ```mermaid
 xychart-beta
     title "Francis1998/agentic-career-search 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-21 102 → 2026-12-20 102（+0）
+2026-11-22 102 → 2026-12-21 102（+0）
 
 
 ---

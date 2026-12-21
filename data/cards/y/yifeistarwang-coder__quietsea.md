@@ -1,6 +1,6 @@
 # yifeistarwang-coder/quietsea
 
-⭐ 10 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/yifeistarwang-coder/quietsea) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/yifeistarwang-coder/quietsea) · 个人维护 · 中文 README
 
 **给学习者与科研者：暂存支线问题，AI 后台查证写回笔记**
 
@@ -40,6 +40,18 @@
 
 > L197: **只想规划和记录？** 模板、手动计划、计时、暂存和笔记都能独立使用。接入 AI 前，建议先查看数据与隐私，了解模型能读取哪些内容。
 > L199: - **主脑对话** · 打开「主脑 → 自定义 Bot」，设置名称、头像、角色和指令。引擎可以选本地 CLI 或 OpenAI 兼容 API，也可以调整共享记忆、技能和自动派发权限。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yifeistarwang-coder/quietsea 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-20 10 → 2026-12-21 11（+1）
 
 
 ---

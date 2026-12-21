@@ -1,6 +1,6 @@
 # bychance6600/dsh-perch
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bychance6600/dsh-perch) · 个人维护 · 中文 README
+⭐ 7 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bychance6600/dsh-perch) · 个人维护 · 中文 README
 
 **基于事件流长成人格的 DSH 插件，接 QQ 陪伴**
 
@@ -46,12 +46,12 @@ dsh-perch 是 DSH 的一个插件，提供一个通过只追加事件流（event
 ```mermaid
 xychart-beta
     title "bychance6600/dsh-perch 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-23", "2026-11-27", "2026-12-07", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-07", "2026-12-21"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-11-21 4 → 2026-12-20 7（+3）
+2026-11-22 4 → 2026-12-21 7（+3）
 
 
 ---

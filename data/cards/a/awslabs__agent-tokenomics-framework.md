@@ -1,6 +1,6 @@
 # awslabs/agent-tokenomics-framework
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/awslabs/agent-tokenomics-framework) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/awslabs/agent-tokenomics-framework) · 组织维护
 
 **给多智能体应用提供 token 成本优化、治理与观测的参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "awslabs/agent-tokenomics-framework 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 36
-    line [5, 9, 19, 26, 33, 34, 34]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 2 --> 38
+    line [5, 9, 19, 26, 33, 34, 35]
 ```
 
-2026-12-10 5 → 2026-12-20 34（+29）
+2026-12-10 5 → 2026-12-21 35（+30）
 
 
 ---

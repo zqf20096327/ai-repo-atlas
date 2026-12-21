@@ -1,6 +1,6 @@
 # aml4td/website
 
-⭐ 172 · HTML · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/aml4td/website) · [官网](https://aml4td.org/) · 个人维护
+⭐ 172 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aml4td/website) · [官网](https://aml4td.org/) · 个人维护
 
 **面向表格数据预测建模的开放教材（书稿源文件）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aml4td/website 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-30", "2026-12-20"]
-    y-axis "stars" 168 --> 173
-    line [169, 170, 171, 172, 172]
+    title "aml4td/website 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-21"]
+    y-axis "stars" 169 --> 173
+    line [170, 171, 172, 172]
 ```
 
-2026-11-21 169 → 2026-12-20 172（+3）
+2026-11-22 170 → 2026-12-21 172（+2）
 
 
 ---

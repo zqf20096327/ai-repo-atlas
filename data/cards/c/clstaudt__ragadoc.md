@@ -1,6 +1,6 @@
 # clstaudt/ragadoc
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-04-24 · [GitHub](https://github.com/clstaudt/ragadoc) · 个人维护
+⭐ 12 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/clstaudt/ragadoc) · 个人维护
 
 **本地模型驱动的 PDF 问答应用：带引用并在原文中高亮**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clstaudt/ragadoc 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-21 12 → 2026-12-20 12（+0）
+2026-11-22 12 → 2026-12-21 12（+0）
 
 
 ---

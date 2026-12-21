@@ -1,6 +1,6 @@
 # appergb/Qwen4-8G-Turbo
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/appergb/Qwen4-8G-Turbo) · [官网](https://drive.google.com/drive/folders/1bb7ycUwhioXovh3XWQbGbYdIGDiNJ3cL) · 个人维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/appergb/Qwen4-8G-Turbo) · [官网](https://drive.google.com/drive/folders/1bb7ycUwhioXovh3XWQbGbYdIGDiNJ3cL) · 个人维护 · 中文 README
 
 **8GB 显存 Windows 本地 35B 模型推理服务与 OpenAI 兼容网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "appergb/Qwen4-8G-Turbo 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 8 --> 21
-    line [9, 19, 20]
+    title "appergb/Qwen4-8G-Turbo 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 7 --> 34
+    line [9, 19, 20, 32]
 ```
 
-2026-12-18 9 → 2026-12-20 20（+11）
+2026-12-18 9 → 2026-12-21 32（+23）
 
 
 ---

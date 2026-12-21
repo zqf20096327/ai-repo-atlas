@@ -1,6 +1,6 @@
 # PythonnotJava/RemindAI
 
-⭐ 202 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
+⭐ 203 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
 
 **桌面端个人 AI 工作台：执行工具、装技能、连 MCP、建记忆**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PythonnotJava/RemindAI 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-07", "2026-12-20"]
-    y-axis "stars" 187 --> 203
-    line [188, 194, 195, 199, 201, 202, 202]
+    title "PythonnotJava/RemindAI 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-07", "2026-12-21"]
+    y-axis "stars" 193 --> 204
+    line [194, 195, 199, 201, 202, 203]
 ```
 
-2026-11-21 188 → 2026-12-20 202（+14）
+2026-11-22 194 → 2026-12-21 203（+9）
 
 
 ---

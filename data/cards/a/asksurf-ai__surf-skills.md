@@ -1,6 +1,6 @@
 # asksurf-ai/surf-skills
 
-⭐ 78 · 推送 2026-12-18 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
+⭐ 77 · 推送 2026-12-18 · [GitHub](https://github.com/asksurf-ai/surf-skills) · [官网](https://skills.sh/asksurf-ai/surf-skills/surf) · 组织维护
 
 **给 AI agent 接入加密货币数据的技能包（83+ 端点）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "asksurf-ai/surf-skills 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-21"]
     y-axis "stars" 76 --> 80
-    line [77, 79, 78, 78]
+    line [77, 79, 78, 77]
 ```
 
-2026-11-21 77 → 2026-12-20 78（+1）
+2026-11-22 77 → 2026-12-21 77（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lee-lou2/distill
 
-⭐ 34 · Rust · 推送 2025-12-24 · [GitHub](https://github.com/lee-lou2/distill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Rust 网页抓取 API 服务器，可选 Gemini 做内容分析**
 

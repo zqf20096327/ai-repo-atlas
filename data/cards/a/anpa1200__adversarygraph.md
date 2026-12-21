@@ -1,6 +1,6 @@
 # anpa1200/adversarygraph
 
-⭐ 35 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/anpa1200/adversarygraph) · [官网](https://1200km.com/adversarygraph/) · 个人维护
+⭐ 36 · HTML · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/anpa1200/adversarygraph) · [官网](https://1200km.com/adversarygraph/) · 个人维护
 
 **自托管 AI 辅助 CTI 到检测的分析工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anpa1200/adversarygraph 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-21 35 → 2026-12-20 35（+0）
+2026-11-22 35 → 2026-12-21 36（+1）
 
 
 ---

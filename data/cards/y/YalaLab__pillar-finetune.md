@@ -1,6 +1,6 @@
 # YalaLab/pillar-finetune
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/YalaLab/pillar-finetune) · 组织维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/YalaLab/pillar-finetune) · 组织维护
 
 **Pillar 放射学基础模型的微调框架，供科研使用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "YalaLab/pillar-finetune 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-21 16 → 2026-12-20 18（+2）
+2026-11-22 16 → 2026-12-21 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # RomeroYang/free-llm-api-deals
 
-⭐ 12 · Python · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
+⭐ 13 · Python · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/RomeroYang/free-llm-api-deals) · [官网](https://aiplug.work/en/deals) · 组织维护 · 中文 README
 
 **为开发者汇总 LLM API 免费额度与折扣的数据清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RomeroYang/free-llm-api-deals 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-12", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-28", "2026-12-12", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-28 10 → 2026-12-20 12（+2）
+2026-11-28 10 → 2026-12-21 13（+3）
 
 
 ---

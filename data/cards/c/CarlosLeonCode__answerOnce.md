@@ -1,6 +1,6 @@
 # CarlosLeonCode/answerOnce
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/CarlosLeonCode/answerOnce) · [官网](https://answeronce.carlosleoncode.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Chromium 求职申请表自动填充扩展，资料存本地文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

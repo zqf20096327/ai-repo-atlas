@@ -1,6 +1,6 @@
 # UNLINEARITY/Obsidian-CodeSpace
 
-⭐ 279 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/UNLINEARITY/Obsidian-CodeSpace) · 个人维护 · 中文 README
+⭐ 280 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/UNLINEARITY/Obsidian-CodeSpace) · 个人维护 · 中文 README
 
 **Obsidian 代码文件管理插件：索引、查看、编辑与嵌入代码**
 
@@ -46,13 +46,13 @@ Obsidian 社区插件，弥补其原生以 Markdown 为中心对代码文件支�
 
 ```mermaid
 xychart-beta
-    title "UNLINEARITY/Obsidian-CodeSpace 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 275 --> 280
-    line [277, 276, 277, 276, 277, 279, 279]
+    title "UNLINEARITY/Obsidian-CodeSpace 星数(近 6 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 275 --> 281
+    line [276, 277, 276, 277, 279, 280]
 ```
 
-2026-11-21 277 → 2026-12-20 279（+2）
+2026-11-22 276 → 2026-12-21 280（+4）
 
 
 ---

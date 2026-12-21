@@ -45,12 +45,12 @@ Anthropic 对 peak/s5cmd 的 fork，目的是加入 Google Cloud Storage 支持�
 ```mermaid
 xychart-beta
     title "anthropics/s5cmd 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-21 46 → 2026-12-20 46（+0）
+2026-11-22 46 → 2026-12-21 46（+0）
 
 
 ---

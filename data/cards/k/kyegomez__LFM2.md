@@ -1,6 +1,6 @@
 # kyegomez/LFM2
 
-⭐ 34 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/LFM2) · [官网](https://discord.gg/jM3Z6M9uMq) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyegomez/LFM2) · [官网](https://discord.gg/jM3Z6M9uMq) · 个人维护
 
 **Liquid AI LFM2 架构的 PyTorch 最小实现，供研究教育用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/LFM2 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-21 34 → 2026-12-20 34（+0）
+2026-11-22 34 → 2026-12-21 34（+0）
 
 
 ---

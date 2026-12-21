@@ -47,12 +47,12 @@ Machine-to-Memory：一个纯 Python/NumPy 实现的向量搜索引擎，每个�
 ```mermaid
 xychart-beta
     title "schwabauerbriantomas-gif/m2m-vector-search 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-21 24 → 2026-12-20 24（+0）
+2026-11-22 24 → 2026-12-21 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # khairan-app/khairan
 
-⭐ 12 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/khairan-app/khairan) · [官网](https://getsteno.app) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/khairan-app/khairan) · [官网](https://getsteno.app) · 组织维护
 
 **本地优先的笔记与会议转录应用：转录会议并生成带出处摘要**
 
@@ -41,6 +41,18 @@
 > L7: Sténo keeps your notes, transcribes your meetings and writes sourced summaries of them;
 > L18: model that works offline. Audio and transcription never leave your computer, and **Sténo never
 > L128: - **Local AI for the summaries** (optional, supported in 1.0; the measurements are in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khairan-app/khairan 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-20 12 → 2026-12-21 12（+0）
 
 
 ---

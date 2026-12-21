@@ -1,6 +1,6 @@
 # xiwan/acp-bridge
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/xiwan/acp-bridge) · [官网](https://aws.amazon.com/cn/blogs/china/enable-kiro-and-claude-code-for-im-with-acp-bridge-async-ai-workflow/) · 个人维护 · 中文 README
+⭐ 98 · Python · Apache-2.0 · 推送 2026-09-28 · [GitHub](https://github.com/xiwan/acp-bridge) · [官网](https://aws.amazon.com/cn/blogs/china/enable-kiro-and-claude-code-for-im-with-acp-bridge-async-ai-workflow/) · 个人维护 · 中文 README
 
 **把本地 CLI 编程 agent 暴露为 HTTP 服务的多 agent 编排平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiwan/acp-bridge 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
     y-axis "stars" 96 --> 100
-    line [97, 98, 99, 99]
+    line [97, 98, 99, 98]
 ```
 
-2026-11-21 97 → 2026-12-20 99（+2）
+2026-11-22 97 → 2026-12-21 98（+1）
 
 
 ---

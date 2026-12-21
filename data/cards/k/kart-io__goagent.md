@@ -42,6 +42,18 @@
 > L72: - **Native tool loop** - the model picks tools or answers in a single streaming request (OpenAI, DeepSeek, Gemini a
 > L79: - **A2A / MCP** - connect to external agents and MCP tools, and expose GoAgent through a shared task service with h
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kart-io/goagent 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f3d675d3a641` · [字段定义](../../DATASET.md)*

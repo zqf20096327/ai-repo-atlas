@@ -1,6 +1,6 @@
 # egemenozen1/pytorch-forecasting-tft
 
-⭐ 21 · Jupyter Notebook · 推送 2026-10-27 · [GitHub](https://github.com/egemenozen1/pytorch-forecasting-tft) · [官网](https://egemenozen1.github.io/projects/pytorch-forecasting-tft/) · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/egemenozen1/pytorch-forecasting-tft) · [官网](https://egemenozen1.github.io/projects/pytorch-forecasting-tft/) · 个人维护
 
 **用 TFT 预测未来 24 小时 CO 浓度的可复现实验项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "egemenozen1/pytorch-forecasting-tft 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-20"]
+    x-axis ["2026-12-02", "2026-12-21"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-02 21 → 2026-12-20 21（+0）
+2026-12-02 21 → 2026-12-21 21（+0）
 
 
 ---

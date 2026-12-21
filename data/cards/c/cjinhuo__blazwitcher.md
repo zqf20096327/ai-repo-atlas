@@ -1,6 +1,6 @@
 # cjinhuo/blazwitcher
 
-⭐ 109 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/cjinhuo/blazwitcher) · [官网](https://blazwitcher.vercel.app/) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/cjinhuo/blazwitcher) · [官网](https://blazwitcher.vercel.app/) · 个人维护 · 中文 README
 
 **Chrome/Edge 扩展：拼音模糊搜索标签、书签与历史，AI 分组标签**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cjinhuo/blazwitcher 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 105 --> 110
-    line [106, 107, 108, 109, 109]
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 105 --> 111
+    line [106, 107, 108, 109, 110]
 ```
 
-2026-11-21 106 → 2026-12-20 109（+3）
+2026-11-22 106 → 2026-12-21 110（+4）
 
 
 ---

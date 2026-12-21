@@ -1,6 +1,6 @@
 # sebasreateguib/mixtui
 
-⭐ 11 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sebasreateguib/mixtui) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sebasreateguib/mixtui) · 个人维护
 
 **macOS 终端音乐播放器：管理 Apple Music/YouTube/电台并带 AI DJ 选歌**
 
@@ -40,6 +40,18 @@
 > L7: A terminal player for macOS, built with Go, with three modes: **Apple Music**, to browse your library and control pl
 > L120: - **Uses the AI you already have** — Claude Code or Codex, with your own account and no API key. It asks which one
 > L134: - **macOS** with the **Music** app (controlled through AppleScript). There is no version for Linux or Windows
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sebasreateguib/mixtui 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-20 11 → 2026-12-21 11（+0）
 
 
 ---

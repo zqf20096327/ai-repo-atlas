@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Awa-sake/AI-at-webpage-searching 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-20"]
+    title "Awa-sake/AI-at-webpage-searching 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21"]
     y-axis "stars" 6 --> 9
-    line [8, 7]
+    line [8, 7, 7]
 ```
 
-2026-12-14 8 → 2026-12-20 7（-1）
+2026-12-14 8 → 2026-12-21 7（-1）
 
 
 ---

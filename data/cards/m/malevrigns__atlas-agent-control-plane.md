@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "malevrigns/atlas-agent-control-plane 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    title "malevrigns/atlas-agent-control-plane 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
     y-axis "stars" 91 --> 100
-    line [99, 93, 92]
+    line [99, 93, 92, 92]
 ```
 
-2026-11-21 99 → 2026-12-20 92（-7）
+2026-11-22 99 → 2026-12-21 92（-7）
 
 
 ---

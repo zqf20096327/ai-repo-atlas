@@ -1,6 +1,6 @@
 # ferrumox/fox
 
-⭐ 193 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/ferrumox/fox) · [官网](https://ferrumox.com) · 组织维护
+⭐ 194 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/ferrumox/fox) · [官网](https://ferrumox.com) · 组织维护
 
 **面向并发场景的本地 LLM 服务器，Ollama 的替换品**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ferrumox/fox 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-15", "2026-12-16", "2026-12-20"]
-    y-axis "stars" 190 --> 194
-    line [191, 192, 193, 193]
+    x-axis ["2026-11-22", "2026-12-15", "2026-12-16", "2026-12-21"]
+    y-axis "stars" 190 --> 195
+    line [191, 192, 193, 194]
 ```
 
-2026-11-21 191 → 2026-12-20 193（+2）
+2026-11-22 191 → 2026-12-21 194（+3）
 
 
 ---

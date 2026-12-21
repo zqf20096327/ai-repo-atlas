@@ -1,6 +1,6 @@
 # stevenn/ctxlayer
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
 
 **部署在 Cloudflare Workers 的组织级 MCP 网关与文档上下文层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stevenn/ctxlayer 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-21 13 → 2026-12-20 13（+0）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

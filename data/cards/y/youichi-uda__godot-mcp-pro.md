@@ -1,10 +1,10 @@
 # youichi-uda/godot-mcp-pro
 
-⭐ 657 · GDScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
+⭐ 658 · GDScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**MCP 服务器+Godot 4 插件：让 AI 助手构建场景、写脚本、试玩游戏**
+**让 AI 助手在 Godot 4 编辑器中搭建场景、写脚本并试玩游戏的 MCP 服务器**
 
-面向 Godot 4.4+ 的 MCP 服务器与编辑器插件组合：AI 助手可在打开的编辑器中创建场景与节点、读写 GDScript/C#、启动游戏并用模拟输入试玩、读取截图与错误日志并修复问题。免费版提供 63 个工具，覆盖场景、脚本、tilemap、动画、输入模拟等；带 History 撤销面板与连接诊断命令。通过 setup 脚本安装到项目并写入 MCP 客户端配置，服务器本地运行、仅监听本机。另有 $15 一次性付费完整版，含 208 个工具。
+面向 Godot 4.4+ 的免费 MCP 服务器与编辑器插件，让 Claude Code、Codex、Cursor 等 MCP 客户端操作已打开的编辑器：提供 63 个工具覆盖场景、节点、脚本、资源、瓦片地图、动画、输入模拟、截图与错误读取，AI 可启动游戏、模拟操作并根据报错修复。含改动检查点与 History 回滚面板、check_connection 连接诊断。另有 $15 一次性买断的完整版，含 208 个工具、bug 重放、测试与项目分析。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 63 个免费工具覆盖场景/节点/脚本/输入模拟/错误读取
-- History 面板记录 AI 改动并支持文件级回滚
-- check_connection 与 setup.cmd doctor 诊断连接问题
-- 服务器本地运行，无账号无遥测，支持多个客户端并发
+- 63 个 MCP 工具覆盖场景/脚本/运行游戏/输入模拟/截图报错
+- 改动检查点与 History 面板可逐文件回滚 AI 的修改
+- check_connection 与 setup.cmd doctor 排查连接问题
+- 本地运行，无账号无遥测
 
 ## 适用场景
 
-- 让 AI 助手在 Godot 中搭建关卡并自动试玩验证
-- 让 AI 读取编辑器报错并修复脚本与场景
-- 多客户端（Claude Code/Cursor 等）同时连接同一编辑器
+- 用自然语言让 AI 搭建 Godot 场景并自动试玩验证
+- AI 写完脚本后读取编辑器报错自行修复
+- 模拟键鼠输入对游戏进行自动化测试
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: A free MCP server and editor plugin for Godot 4.4 and later. Your AI assistant works in the Godot editor you have op
 > L9: - Works with Claude Code, Codex, Claude Desktop, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Junie, OpenCode
-> L97: How it works: the client starts the server (stdio). The server listens on the first free port from 6505 to 6509 on 
+> L12: This repository holds the **Free Edition**: the server in `server/` and the plugin in `addons/godot_mcp/`. There is
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "youichi-uda/godot-mcp-pro 星数(近 13 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 647 --> 659
-    line [648, 649, 650, 651, 650, 649, 650, 652, 653, 656, 658, 657, 657]
+    title "youichi-uda/godot-mcp-pro 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 648 --> 659
+    line [649, 650, 651, 650, 649, 650, 652, 653, 656, 658, 657, 658]
 ```
 
-2026-11-21 648 → 2026-12-20 657（+9）
+2026-11-22 649 → 2026-12-21 658（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `be73903319c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d6ecb3cd0db2` · [字段定义](../../DATASET.md)*

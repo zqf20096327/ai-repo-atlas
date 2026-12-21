@@ -1,10 +1,10 @@
 # aipoch/open-science
 
-⭐ 4,042 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护
+⭐ 4,050 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aipoch/open-science) · [官网](https://aipoch.com/open-science) · 组织维护
 
-**科研人员的本地优先 AI 研究工作台，产出可复现的研究记录**
+**本地优先的桌面 AI 科研工作台：可复现研究与 agent 工作流**
 
-面向科研工作流的桌面应用，覆盖文献管理、Notebook、Python/R 执行与 agent 会话，每个结果通过 Provenance 追溯输入证据。核心机制是可分享的 .science 研究包（含会话分支、文件版本、验证记录）与 Research Film 演示导出。模型后端由用户自行配置，支持通过 MCP 接入外部 agent 客户端，提供桌面安装包与独立 CLI/Web UI 两种形态。
+面向科研人员的开源 AI 研究工作台，以桌面应用形式运行于 macOS/Windows/Linux，也提供独立 CLI 与本地 Web UI。用户在项目中描述研究目标、附文件并选择模型，agent 执行任务并生成带验证记录的 Notebook、可追溯 provenance 的结果；成果可打包为 .science 研究包供他人导入核验，或生成 Research Film 演示。通过 MCP 服务器（core/research/literature 三组）接入外部 agent 客户端，支持 Python/R 执行、PDF 提取与 OCR、语音旁白。模型后端由用户自行连接，需完成首次配置向导。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- .science 研究包：导出会话、文件版本与验证记录供他人溯源
-- Research Film 从录制会话生成演示，支持多语言旁白导出
-- MCP 服务器（Core/Research/Literature）供外部 agent 连接操作
-- 团队文献库同步与本地 PDF 提取、OCR、语音模型
+- .science 研究包：导出会话分支、文件版本与验证证据供他人追溯
+- MCP 服务器接入外部 agent 客户端（core/research/literature 三组）
+- Research Film 导出：HTML 播放器或 MP4，本地旁白或语音服务
+- 桌面版 + 独立 CLI/Web UI 双形态，内含 Node.js 免单独安装
 
 ## 适用场景
 
-- 把研究结论连同证据打包分享给团队审阅
-- 让外部 agent 通过 MCP 在本地数据上执行科研任务
-- 管理项目文献、引用样式并生成 AI 综述
-- 生成研究过程演示视频用于汇报
+- 管理科研项目会话并生成可追溯的 Notebook 与图表
+- 将研究结果打包为 .science 包供同行导入核验证据
+- 通过 MCP 让自己的 agent 客户端操作本地研究服务
+- 把完成的会话制作成带旁白的演示影片
 
 ## 场景标签
 
-`科研工具` `OCR` · 领域:学习与行业
+`科研工具` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  AIPOCH Open-Science is a local-first open-source AI research workbench for reproducible science, with flexible mode
-> L127: 2. Attach files, select a model and approval mode, then send the task. Use `@` to reference project files or `/` t
+> L60: **Hand off a result with a `.science` package.** Export the conversation branches, file versions, Notebook records,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "aipoch/open-science 星数(近 25 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 3886 --> 5761
-    line [5555, 5557, 5561, 5571, 5575, 5581, 5585, 5591, 5595, 5601, 5605, 5529, 5533, 5035, 5036, 5042, 4961, 4962, 4964, 4970, 4582, 4586, 4080, 4083, 4042]
+    line [5557, 5561, 5571, 5575, 5581, 5585, 5591, 5595, 5601, 5605, 5529, 5533, 5035, 5036, 5042, 4961, 4962, 4964, 4970, 4582, 4586, 4080, 4083, 4042, 4050]
 ```
 
-2026-11-21 5,555 → 2026-12-20 4,042（-1,513）
+2026-11-22 5,557 → 2026-12-21 4,050（-1,507）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `49f40e482c05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e36ce0f169c6` · [字段定义](../../DATASET.md)*

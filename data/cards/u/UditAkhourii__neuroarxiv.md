@@ -1,6 +1,6 @@
 # UditAkhourii/neuroarxiv
 
-⭐ 446 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/UditAkhourii/neuroarxiv) · [官网](https://www.divergent.sh/blog/neuroarxiv-never-build-from-scratch) · 个人维护
+⭐ 447 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/UditAkhourii/neuroarxiv) · [官网](https://www.divergent.sh/blog/neuroarxiv-never-build-from-scratch) · 个人维护
 
 **Claude Code/Codex 技能：设计架构前先检索 arXiv 先行工作并收敛出单一建议**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "UditAkhourii/neuroarxiv 星数(近 11 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 436 --> 447
-    line [438, 439, 437, 438, 439, 440, 441, 442, 443, 444, 446]
+    title "UditAkhourii/neuroarxiv 星数(近 12 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 436 --> 448
+    line [438, 439, 437, 438, 439, 440, 441, 442, 443, 444, 446, 447]
 ```
 
-2026-11-21 438 → 2026-12-20 446（+8）
+2026-11-22 438 → 2026-12-21 447（+9）
 
 
 ---

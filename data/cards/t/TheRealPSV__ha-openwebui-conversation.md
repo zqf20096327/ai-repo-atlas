@@ -1,6 +1,6 @@
 # TheRealPSV/ha-openwebui-conversation
 
-⭐ 54 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/TheRealPSV/ha-openwebui-conversation) · 个人维护
+⭐ 54 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/TheRealPSV/ha-openwebui-conversation) · 个人维护
 
 **Home Assistant 的 OpenWebUI 对话代理集成，支持网络搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheRealPSV/ha-openwebui-conversation 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21"]
     y-axis "stars" 50 --> 55
     line [51, 52, 53, 54, 54]
 ```
 
-2026-11-21 51 → 2026-12-20 54（+3）
+2026-11-22 51 → 2026-12-21 54（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # HoussemEddineChaouch/mini-agent-cli
 
-⭐ 14 · HTML · MIT · 推送 2026-07-25 · [GitHub](https://github.com/HoussemEddineChaouch/mini-agent-cli) · [官网](https://mini-agent-cli.vercel.app) · 个人维护
+⭐ 15 · HTML · MIT · 推送 2026-07-25 · [GitHub](https://github.com/HoussemEddineChaouch/mini-agent-cli) · [官网](https://mini-agent-cli.vercel.app) · 个人维护
 
 **面向学习者的轻量 CLI AI 代理：读文件/写文件/跑命令**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HoussemEddineChaouch/mini-agent-cli 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 9 --> 15
-    line [10, 13, 14]
+    title "HoussemEddineChaouch/mini-agent-cli 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-15", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 16
+    line [10, 13, 14, 15]
 ```
 
-2026-12-09 10 → 2026-12-20 14（+4）
+2026-12-09 10 → 2026-12-21 15（+5）
 
 
 ---

@@ -45,12 +45,12 @@ Python 库 bbox-visualizer：读取图像与边界框坐标，绘制边界框并
 ```mermaid
 xychart-beta
     title "shoumikchow/bbox-visualizer 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 410 --> 412
     line [411, 411]
 ```
 
-2026-11-21 411 → 2026-12-20 411（+0）
+2026-11-22 411 → 2026-12-21 411（+0）
 
 
 ---

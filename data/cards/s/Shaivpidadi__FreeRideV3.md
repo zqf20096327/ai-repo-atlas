@@ -1,6 +1,6 @@
 # Shaivpidadi/FreeRideV3
 
-⭐ 59 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Shaivpidadi/FreeRideV3) · [官网](https://free-ride.xyz) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Shaivpidadi/FreeRideV3) · [官网](https://free-ride.xyz) · 个人维护
 
 **聚合多家免费额度的本地 OpenAI 兼容网关，带自动故障转移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shaivpidadi/FreeRideV3 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-20"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59, 59]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-21"]
+    y-axis "stars" 55 --> 61
+    line [56, 57, 58, 59, 60]
 ```
 
-2026-11-21 56 → 2026-12-20 59（+3）
+2026-11-22 56 → 2026-12-21 60（+4）
 
 
 ---

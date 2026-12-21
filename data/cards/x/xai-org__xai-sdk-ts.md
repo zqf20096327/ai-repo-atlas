@@ -1,6 +1,6 @@
 # xai-org/xai-sdk-ts
 
-⭐ 95 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@grok/sdk) · 组织维护
+⭐ 97 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/xai-org/xai-sdk-ts) · [官网](https://www.npmjs.com/package/@grok/sdk) · 组织维护
 
 **Grok/SpaceXSI API 的官方 TypeScript SDK：在 Node 中调用模型能力**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xai-org/xai-sdk-ts 星数(近 10 点)"
-    x-axis ["2026-11-21", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 68 --> 97
-    line [70, 73, 78, 80, 85, 89, 90, 91, 93, 95]
+    title "xai-org/xai-sdk-ts 星数(近 11 点)"
+    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 68 --> 99
+    line [70, 73, 78, 80, 85, 89, 90, 91, 93, 95, 97]
 ```
 
-2026-11-21 70 → 2026-12-20 95（+25）
+2026-11-22 70 → 2026-12-21 97（+27）
 
 
 ---

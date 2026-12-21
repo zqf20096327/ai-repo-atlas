@@ -1,6 +1,6 @@
 # smyrgeorge/agent-workflow
 
-⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/smyrgeorge/agent-workflow) · 个人维护
+⭐ 4 · Emacs Lisp · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/smyrgeorge/agent-workflow) · 个人维护
 
 **在 Emacs 中以 jobs/steps 编排 issue 工作流的包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smyrgeorge/agent-workflow 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-07", "2026-12-18", "2026-12-21"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-20 4（+1）
+2026-12-07 3 → 2026-12-21 4（+1）
 
 
 ---

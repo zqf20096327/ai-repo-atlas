@@ -1,6 +1,6 @@
 # foundry-org/foundry
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
 **持久化 CUDA 图状态到磁盘，加速 LLM 推理引擎冷启动**
 
@@ -45,13 +45,13 @@ Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CU
 
 ```mermaid
 xychart-beta
-    title "foundry-org/foundry 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 71 --> 78
-    line [72, 73, 74, 75, 77, 77]
+    title "foundry-org/foundry 星数(近 5 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 72 --> 78
+    line [73, 74, 75, 77, 77]
 ```
 
-2026-11-21 72 → 2026-12-20 77（+5）
+2026-11-22 73 → 2026-12-21 77（+4）
 
 
 ---

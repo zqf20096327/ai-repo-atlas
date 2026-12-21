@@ -1,6 +1,6 @@
 # strands-agents/stash
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/strands-agents/stash) · [官网](https://strandsagents.com/docs/user-guide/stash) · 组织维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/strands-agents/stash) · [官网](https://strandsagents.com/docs/user-guide/stash) · 组织维护
 
 **给 agent 的文件系统化上下文工作区：记忆/知识库/MCP 挂载为一个目录**
 
@@ -45,13 +45,13 @@ Strands Stash 是一个为 agent 提供有状态工作区的开源库：把 Agen
 
 ```mermaid
 xychart-beta
-    title "strands-agents/stash 星数(近 12 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    title "strands-agents/stash 星数(近 13 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 16 --> 67
-    line [20, 26, 33, 38, 46, 51, 54, 55, 59, 61, 62, 63]
+    line [20, 26, 33, 38, 46, 51, 54, 55, 59, 61, 62, 63, 63]
 ```
 
-2026-12-03 20 → 2026-12-20 63（+43）
+2026-12-03 20 → 2026-12-21 63（+43）
 
 
 ---

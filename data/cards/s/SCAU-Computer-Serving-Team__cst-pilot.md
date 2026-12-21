@@ -1,6 +1,6 @@
 # SCAU-Computer-Serving-Team/cst-pilot
 
-⭐ 18 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SCAU-Computer-Serving-Team/cst-pilot) · [官网](https://cst-pilot.cstoa.top/) · 组织维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SCAU-Computer-Serving-Team/cst-pilot) · [官网](https://cst-pilot.cstoa.top/) · 组织维护 · 中文 README
 
 **计算机维护队的便携式 Windows 现场诊断 Agent 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SCAU-Computer-Serving-Team/cst-pilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-20"]
+    x-axis ["2026-12-12", "2026-12-21"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-12 18 → 2026-12-20 18（+0）
+2026-12-12 18 → 2026-12-21 18（+0）
 
 
 ---

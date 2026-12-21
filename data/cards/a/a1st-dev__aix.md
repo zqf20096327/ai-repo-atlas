@@ -45,12 +45,12 @@ aix 提供 CLI 工具，将 skills、agents、prompts、rules、hooks、plugins 
 ```mermaid
 xychart-beta
     title "a1st-dev/aix 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-21 22 → 2026-12-20 22（+0）
+2026-11-22 22 → 2026-12-21 22（+0）
 
 
 ---

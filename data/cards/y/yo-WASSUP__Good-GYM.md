@@ -1,6 +1,6 @@
 # yo-WASSUP/Good-GYM
 
-⭐ 443 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/yo-WASSUP/Good-GYM) · 个人维护 · 中文 README
+⭐ 444 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/yo-WASSUP/Good-GYM) · 个人维护 · 中文 README
 
 **面向健身者的实时姿态估计与动作计数应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yo-WASSUP/Good-GYM 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 440 --> 444
-    line [441, 442, 443, 443]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 440 --> 445
+    line [441, 442, 443, 444]
 ```
 
-2026-11-21 441 → 2026-12-20 443（+2）
+2026-11-22 441 → 2026-12-21 444（+3）
 
 
 ---

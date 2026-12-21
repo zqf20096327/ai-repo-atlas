@@ -1,6 +1,6 @@
 # BikramGole/Bikram
 
-⭐ 13 · HTML · 推送 2026-11-20 · [GitHub](https://github.com/BikramGole/Bikram) · [官网](https://bikramgole.com.np) · 个人维护
+⭐ 13 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/BikramGole/Bikram) · [官网](https://bikramgole.com.np) · 个人维护
 
 **个人作品集网站：多页导航、多主题与互动终端小游戏**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "BikramGole/Bikram 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-12-19", "2026-12-20"]
+    title "BikramGole/Bikram 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-19", "2026-12-21"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 12, 13, 13]
+    line [13, 12, 13, 13]
 ```
 
-2026-11-21 12 → 2026-12-20 13（+1）
+2026-11-22 13 → 2026-12-21 13（+0）
 
 
 ---

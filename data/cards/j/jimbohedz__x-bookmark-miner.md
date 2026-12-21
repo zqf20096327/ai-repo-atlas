@@ -1,6 +1,6 @@
 # jimbohedz/x-bookmark-miner
 
-⭐ 11 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jimbohedz/x-bookmark-miner) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jimbohedz/x-bookmark-miner) · 个人维护
 
 **把 X/Twitter 书签抓取为可搜索 Markdown 知识库的本地工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jimbohedz/x-bookmark-miner 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-21 11 → 2026-12-20 11（+0）
+2026-11-22 11 → 2026-12-21 12（+1）
 
 
 ---

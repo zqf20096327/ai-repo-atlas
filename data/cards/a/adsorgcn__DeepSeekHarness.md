@@ -1,6 +1,6 @@
 # adsorgcn/DeepSeekHarness
 
-⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/adsorgcn/DeepSeekHarness) · [官网](https://dsh.ilang.guide/) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/adsorgcn/DeepSeekHarness) · [官网](https://dsh.ilang.guide/) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 用户加持久记忆与一键安装的开源工具包**
 
@@ -44,13 +44,13 @@ iLang 开发、面向 DeepSeek Harness 用户的开源工具包（基于 iLang v
 
 ```mermaid
 xychart-beta
-    title "adsorgcn/DeepSeekHarness 星数(近 9 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-20"]
-    y-axis "stars" 17 --> 26
-    line [18, 19, 20, 21, 22, 23, 24, 25, 25]
+    title "adsorgcn/DeepSeekHarness 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-21"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-21 18 → 2026-12-20 25（+7）
+2026-11-22 19 → 2026-12-21 25（+6）
 
 
 ---

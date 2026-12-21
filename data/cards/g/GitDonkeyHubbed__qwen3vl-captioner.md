@@ -1,6 +1,6 @@
 # GitDonkeyHubbed/qwen3vl-captioner
 
-⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GitDonkeyHubbed/qwen3vl-captioner) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/GitDonkeyHubbed/qwen3vl-captioner) · 个人维护
 
 **用 Qwen3-VL GGUF/MLX 模型批量生成图像描述的桌面 GUI 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GitDonkeyHubbed/qwen3vl-captioner 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-16", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-21 24 → 2026-12-20 25（+1）
+2026-11-22 24 → 2026-12-21 25（+1）
 
 
 ---

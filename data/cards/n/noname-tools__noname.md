@@ -1,6 +1,6 @@
 # noname-tools/noname
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
+⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
 
 **为 Claude Code 提供的 Rust 编写终端界面客户端**
 
@@ -45,12 +45,12 @@ noname 是用 Rust 与 ratatui 构建的 Claude Code 终端界面（TUI），替
 ```mermaid
 xychart-beta
     title "noname-tools/noname 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-20"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-21"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-09 5 → 2026-12-20 6（+1）
+2026-12-09 5 → 2026-12-21 6（+1）
 
 
 ---

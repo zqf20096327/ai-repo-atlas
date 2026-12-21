@@ -1,6 +1,6 @@
 # simonlin1212/Hiring-Radar
 
-⭐ 43 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/simonlin1212/Hiring-Radar) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/simonlin1212/Hiring-Radar) · 个人维护 · 中文 README
 
 **供 AI 调用的全球招聘数据读取工具：查公司/市场在招岗位**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "simonlin1212/Hiring-Radar 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20"]
+    title "simonlin1212/Hiring-Radar 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
     y-axis "stars" 37 --> 44
-    line [38, 39, 40, 41, 42, 43]
+    line [38, 39, 40, 41, 42, 43, 42]
 ```
 
-2026-11-21 38 → 2026-12-20 43（+5）
+2026-11-22 38 → 2026-12-21 42（+4）
 
 
 ---

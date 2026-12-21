@@ -1,6 +1,6 @@
 # Fabric-Project/Fabric
 
-⭐ 616 · Swift · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/Fabric-Project/Fabric) · [官网](https://fabric.graphics) · 个人维护
+⭐ 617 · Swift · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/Fabric-Project/Fabric) · [官网](https://fabric.graphics) · 个人维护
 
 **macOS 节点式创意编程环境，用于交互视觉与 3D 创作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fabric-Project/Fabric 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 612 --> 617
-    line [613, 614, 615, 616, 615, 616, 616]
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
+    y-axis "stars" 612 --> 618
+    line [613, 614, 615, 616, 615, 616, 617]
 ```
 
-2026-11-21 613 → 2026-12-20 616（+3）
+2026-11-22 613 → 2026-12-21 617（+4）
 
 
 ---

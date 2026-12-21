@@ -1,6 +1,6 @@
 # yasik/agentlane
 
-⭐ 10 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/yasik/agentlane) · [官网](https://agentlane.build) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yasik/agentlane) · [官网](https://agentlane.build) · 个人维护
 
 **给 AI agent 提供持久身份、收件箱与状态的运行时框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yasik/agentlane 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-20"]
+    x-axis ["2026-12-04", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-20 10（+0）
+2026-12-04 10 → 2026-12-21 10（+0）
 
 
 ---

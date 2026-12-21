@@ -45,13 +45,13 @@ Microsoft Research Asia 的研究计划仓库，托管生成式与实用神经�
 
 ```mermaid
 xychart-beta
-    title "microsoft/GenCodec 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-03", "2026-12-20"]
-    y-axis "stars" 61 --> 66
-    line [62, 64, 65, 65]
+    title "microsoft/GenCodec 星数(近 3 点)"
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    y-axis "stars" 63 --> 66
+    line [64, 65, 65]
 ```
 
-2026-11-21 62 → 2026-12-20 65（+3）
+2026-11-22 64 → 2026-12-21 65（+1）
 
 
 ---

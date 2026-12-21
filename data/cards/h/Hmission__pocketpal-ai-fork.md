@@ -1,6 +1,6 @@
 # Hmission/pocketpal-ai-fork
 
-⭐ 17 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Hmission/pocketpal-ai-fork) · 个人维护 · 中文 README
+⭐ 18 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Hmission/pocketpal-ai-fork) · 个人维护 · 中文 README
 
 **手机离线运行的端侧开源 AI 伙伴：聊天、生图、语音、绘本、TRPG**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hmission/pocketpal-ai-fork 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-20"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 14, 16, 15, 17, 17]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 13, 14, 16, 15, 17, 18]
 ```
 
-2026-11-25 10 → 2026-12-20 17（+7）
+2026-11-25 10 → 2026-12-21 18（+8）
 
 
 ---

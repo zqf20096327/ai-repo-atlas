@@ -1,10 +1,10 @@
 # zai-org/SCAIL-2
 
-⭐ 1,360 · Python · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/zai-org/SCAIL-2) · 组织维护 · 中文 README
+⭐ 1,360 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zai-org/SCAIL-2) · 组织维护
 
-**角色动画视频生成模型官方实现：端到端动作驱动与角色替换**
+**角色动画视频生成模型：参考图+驱动视频端到端生成**
 
-SCAIL-2 论文的官方推理与训练代码：一个开源角色动画模型，支持端到端动作驱动视频生成、姿态驱动动画与角色替换，通过 Unified Motion Transfer Interface（2 类掩码通道与专用 RoPE）绕开中间姿态表示，具备跨身份替换、动物驱动等能力，另有 Bias-Aware DPO LoRA 与 ComfyUI 集成。流程为：克隆仓库并 pip 安装依赖、下载 HuggingFace 权重、用 SCAIL-Pose 子模块做输入预处理，再以 generate.py 单卡推理；可选 Gemini 提示词增强器。Python 需 3.10–3.12。
+SCAIL-2 是开源角色动画模型的官方推理与训练代码仓库（AAAI 2027）：以一张参考图和一段驱动视频为输入，直接生成受控角色动画视频，支持端到端动画模式、姿态驱动模式、角色替换、多参考输入与动物驱动。关键机制包括统一运动迁移接口（掩码通道+RoPE 设计）、Bias-Aware DPO LoRA、SAM3D-Body 网格渲染零样本控制；提供 ComfyUI 集成与 Relighting LoRA。权重托管于 Hugging Face/ModelScope，推理需 Python 3.10-3.12 并使用 SCAIL-Pose 子模块做输入预处理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SCAIL-2 论文的官方推理与训练代码：一个开源角色动画模型，
 
 ## 能力要点
 
-- 端到端动作驱动、姿态驱动与角色替换三种模式
-- 掩码通道实现零样本多参考生成与多角色动画
-- 提供 Bias-Aware DPO LoRA 与 ComfyUI 集成、训练代码（sat-scail2 分支）
-- 可选 Gemini 提示词增强器将简短替换指令转为正向提示词
+- 端到端角色动画：不依赖骨架等中间姿态表示
+- 支持角色替换、多参考生成、动物驱动等场景
+- 提供 ComfyUI 集成与 DPO/Relighting LoRA
+- 发布训练代码（sat-scail2 分支）与 MotionPair-60K 数据集
 
 ## 适用场景
 
-- 用参考图+驱动视频生成角色动画视频
-- 将视频中角色替换为指定参考角色
-- 多参考图补充背面/特写等单图未覆盖信息
+- 用一段驱动视频驱动参考图中的角色生成动画
+- 将视频中的人物替换为指定角色形象
+- 为动画/视频创作流水线生成姿态受控的角色视频
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ SCAIL-2 论文的官方推理与训练代码：一个开源角色动画模型，
 ## 证据(README 行号)
 
 > L16: This repository contains the official implementation code of SCAIL-2: Unifying Controlled Character Animation with 
-> L38: To bypass intermediate pose representation, we utilize several off-the-shelf models, including SCAIL-Preview, Wan-A
+> L40: To bypass intermediate pose representation, we utilize several off-the-shelf models, including SCAIL-Preview, Wan-A
+> L189: For animation mode, `--pose` can be an end-to-end driving video or a pose-rendered video, depending on how the sam
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zai-org/SCAIL-2 星数(近 15 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20"]
-    y-axis "stars" 1333 --> 1362
-    line [1335, 1337, 1336, 1339, 1340, 1341, 1343, 1344, 1345, 1350, 1353, 1354, 1356, 1359, 1360]
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1334 --> 1362
+    line [1337, 1336, 1339, 1340, 1341, 1343, 1344, 1345, 1350, 1353, 1354, 1356, 1359, 1360, 1360]
 ```
 
-2026-11-21 1,335 → 2026-12-20 1,360（+25）
+2026-11-22 1,337 → 2026-12-21 1,360（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `ab1b84084bd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7fb5372ccfa7` · [字段定义](../../DATASET.md)*

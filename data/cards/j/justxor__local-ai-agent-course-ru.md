@@ -1,6 +1,6 @@
 # justxor/local-ai-agent-course-ru
 
-⭐ 30 · Python · 推送 2026-11-16 · [GitHub](https://github.com/justxor/local-ai-agent-course-ru) · 个人维护
+⭐ 31 · Python · 推送 2026-11-16 · [GitHub](https://github.com/justxor/local-ai-agent-course-ru) · 个人维护
 
 **俄语免费课程：用 Python 与 Ollama 从零构建本地 AI agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "justxor/local-ai-agent-course-ru 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-11-23", "2026-11-28", "2026-12-20"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    title "justxor/local-ai-agent-course-ru 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-21"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-21 27 → 2026-12-20 30（+3）
+2026-11-22 28 → 2026-12-21 31（+3）
 
 
 ---

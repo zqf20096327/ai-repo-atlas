@@ -1,6 +1,6 @@
 # last9/gpu-telemetry
 
-⭐ 79 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/last9/gpu-telemetry) · [官网](https://last9.io/gpu-observability/) · 组织维护
 
 **面向 GPU 集群的可观测性 agent：将硬件指标归属到具体负载**
 
@@ -47,12 +47,12 @@ l9gpu 是每个节点部署一个的 OTLP 遥测 agent，把 NVIDIA（NVML/DCGM�
 ```mermaid
 xychart-beta
     title "last9/gpu-telemetry 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-12-04", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
     y-axis "stars" 77 --> 80
     line [78, 79, 79]
 ```
 
-2026-11-21 78 → 2026-12-20 79（+1）
+2026-11-22 78 → 2026-12-21 79（+1）
 
 
 ---

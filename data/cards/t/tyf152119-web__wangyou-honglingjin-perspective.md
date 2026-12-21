@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tyf152119-web/wangyou-honglingjin-perspective 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-22", "2026-12-16", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "tyf152119-web/wangyou-honglingjin-perspective 星数(近 4 点)"
+    x-axis ["2026-11-22", "2026-12-16", "2026-12-19", "2026-12-21"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-11-21 17 → 2026-12-20 20（+3）
+2026-11-22 18 → 2026-12-21 20（+2）
 
 
 ---

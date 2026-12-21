@@ -45,12 +45,12 @@ ESP32 固件 + 本地 Python HTTP 桥：ESP32 不直接调用厂商 API，而是
 ```mermaid
 xychart-beta
     title "alestanalves/TokenMeter 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-20 10（+0）
+2026-12-18 10 → 2026-12-21 10（+0）
 
 
 ---

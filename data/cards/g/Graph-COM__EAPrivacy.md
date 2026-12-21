@@ -1,6 +1,6 @@
 # Graph-COM/EAPrivacy
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-02-15 · [GitHub](https://github.com/Graph-COM/EAPrivacy) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Graph-COM/EAPrivacy) · 组织维护
 
 **LLM 物理世界隐私意识评测基准（4 级分层）**
 
@@ -46,12 +46,12 @@ ICLR 2026 论文的配套代码库：通过 seed 数据生成物理场景，以 
 ```mermaid
 xychart-beta
     title "Graph-COM/EAPrivacy 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-20 10（+0）
+2026-11-22 10 → 2026-12-21 10（+0）
 
 
 ---

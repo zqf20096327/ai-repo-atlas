@@ -1,6 +1,6 @@
 # yuyuanweb/ai-ppt-generator
 
-⭐ 173 · Python · 推送 2026-09-16 · [GitHub](https://github.com/yuyuanweb/ai-ppt-generator) · [官网](https://www.codefather.cn/course/2091823677833220098) · 组织维护 · 中文 README
+⭐ 174 · Python · 推送 2026-09-16 · [GitHub](https://github.com/yuyuanweb/ai-ppt-generator) · [官网](https://www.codefather.cn/course/2091823677833220098) · 组织维护 · 中文 README
 
 **给开发学习者的 AI PPT 生成器全栈项目教程（含完整源码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuyuanweb/ai-ppt-generator 星数(近 5 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-21"]
     y-axis "stars" 172 --> 176
-    line [175, 174, 175, 173, 173]
+    line [175, 174, 175, 173, 174]
 ```
 
-2026-11-21 175 → 2026-12-20 173（-2）
+2026-11-22 175 → 2026-12-21 174（-1）
 
 
 ---

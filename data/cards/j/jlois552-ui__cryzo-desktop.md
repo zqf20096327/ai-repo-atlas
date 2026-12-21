@@ -1,6 +1,6 @@
 # jlois552-ui/cryzo-desktop
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jlois552-ui/cryzo-desktop) · [官网](https://cryzo.dev) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jlois552-ui/cryzo-desktop) · [官网](https://cryzo.dev) · 个人维护
 
 **面向开发者的桌面编码 Agent：规划、构建、测试并发布应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jlois552-ui/cryzo-desktop 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
     y-axis "stars" 3 --> 10
     line [4, 9, 9]
 ```
 
-2026-12-18 4 → 2026-12-20 9（+5）
+2026-12-18 4 → 2026-12-21 9（+5）
 
 
 ---

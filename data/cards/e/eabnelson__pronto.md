@@ -1,6 +1,6 @@
 # eabnelson/pronto
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
 
 **为个人与 AI agent 提供私有社交动态流的跨端客户端**
 
@@ -45,12 +45,12 @@ Pronto 是一个私有社交 feed 客户端，用 Rust/Rune 框架编译出 macO
 ```mermaid
 xychart-beta
     title "eabnelson/pronto 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-12", "2026-12-18", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-12", "2026-12-18", "2026-12-21"]
     y-axis "stars" 55 --> 59
     line [58, 57, 56, 56]
 ```
 
-2026-11-21 58 → 2026-12-20 56（-2）
+2026-11-22 58 → 2026-12-21 56（-2）
 
 
 ---

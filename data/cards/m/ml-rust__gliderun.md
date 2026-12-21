@@ -1,6 +1,6 @@
 # ml-rust/gliderun
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ml-rust/gliderun) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ml-rust/gliderun) · 组织维护
 
 **三系统桌面 AI 代理：语音/文本下达桌面操作任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ml-rust/gliderun 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-20"]
-    y-axis "stars" 2 --> 14
-    line [3, 13]
+    title "ml-rust/gliderun 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 2 --> 17
+    line [3, 13, 16]
 ```
 
-2026-12-19 3 → 2026-12-20 13（+10）
+2026-12-19 3 → 2026-12-21 16（+13）
 
 
 ---

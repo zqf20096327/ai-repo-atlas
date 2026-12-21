@@ -1,6 +1,6 @@
 # Spuddy10345/whisper-raycast-extension
 
-⭐ 11 · TypeScript · 推送 2026-10-30 · [GitHub](https://github.com/Spuddy10345/whisper-raycast-extension) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Spuddy10345/whisper-raycast-extension) · 个人维护
 
 **Raycast 本地语音转文字扩展：录音→whisper.cpp 转录→AI 润色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Spuddy10345/whisper-raycast-extension 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-21 11 → 2026-12-20 11（+0）
+2026-11-22 11 → 2026-12-21 11（+0）
 
 
 ---

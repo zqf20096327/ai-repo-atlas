@@ -1,6 +1,6 @@
 # HojoAI/Hojo-ASR
 
-⭐ 437 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护 · 中文 README
+⭐ 438 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/HojoAI/Hojo-ASR) · 组织维护 · 中文 README
 
 **面向工业部署的对话语音识别模型，基于 LLM 解码器**
 
@@ -44,13 +44,13 @@ Hojo-ASR-V1.5 是采用 Encoder-Adapter-LLM 框架、以 Qwen3 LLM 解码器驱�
 
 ```mermaid
 xychart-beta
-    title "HojoAI/Hojo-ASR 星数(近 6 点)"
-    x-axis ["2026-11-21", "2026-11-27", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20"]
+    title "HojoAI/Hojo-ASR 星数(近 7 点)"
+    x-axis ["2026-11-22", "2026-11-27", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 434 --> 473
-    line [470, 469, 450, 449, 448, 437]
+    line [470, 469, 450, 449, 448, 437, 438]
 ```
 
-2026-11-21 470 → 2026-12-20 437（-33）
+2026-11-22 470 → 2026-12-21 438（-32）
 
 
 ---

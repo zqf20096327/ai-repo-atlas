@@ -1,6 +1,6 @@
 # Supersynergy/awesome-ai-video-editing
 
-⭐ 12 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/Supersynergy/awesome-ai-video-editing) · 个人维护 · 中文 README
+⭐ 13 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/Supersynergy/awesome-ai-video-editing) · 个人维护 · 中文 README
 
 **面向开发者与创作者的 AI 视频剪辑工具策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Supersynergy/awesome-ai-video-editing 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-20"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-30", "2026-12-04", "2026-12-15", "2026-12-21"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-30 10 → 2026-12-20 12（+2）
+2026-11-30 10 → 2026-12-21 13（+3）
 
 
 ---

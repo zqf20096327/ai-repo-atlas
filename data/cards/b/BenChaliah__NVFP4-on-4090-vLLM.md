@@ -1,6 +1,6 @@
 # BenChaliah/NVFP4-on-4090-vLLM
 
-⭐ 156 · Python · 推送 2026-02-15 · [GitHub](https://github.com/BenChaliah/NVFP4-on-4090-vLLM) · 个人维护
+⭐ 155 · Python · 推送 2026-02-15 · [GitHub](https://github.com/BenChaliah/NVFP4-on-4090-vLLM) · 个人维护
 
 **面向 RTX 4090 的 NVFP4/FP8 LLM 推理运行时**
 
@@ -45,12 +45,12 @@ AdaLLM 是针对 Ada Lovelace 架构 GPU（如 RTX 4090）的 NVFP4 优先推理
 ```mermaid
 xychart-beta
     title "BenChaliah/NVFP4-on-4090-vLLM 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 155 --> 157
-    line [156, 156]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 154 --> 157
+    line [156, 155]
 ```
 
-2026-11-21 156 → 2026-12-20 156（+0）
+2026-11-22 156 → 2026-12-21 155（-1）
 
 
 ---

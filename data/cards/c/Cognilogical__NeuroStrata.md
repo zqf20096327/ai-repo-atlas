@@ -1,6 +1,6 @@
 # Cognilogical/NeuroStrata
 
-⭐ 12 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cognilogical/NeuroStrata) · 个人维护
 
 **为 AI 编码代理提供统一记忆、任务与工作流的 MCP 系统**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cognilogical/NeuroStrata 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-18", "2026-12-20"]
+    title "Cognilogical/NeuroStrata 星数(近 4 点)"
+    x-axis ["2026-12-04", "2026-12-18", "2026-12-20", "2026-12-21"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-04 10 → 2026-12-20 12（+2）
+2026-12-04 10 → 2026-12-21 12（+2）
 
 
 ---

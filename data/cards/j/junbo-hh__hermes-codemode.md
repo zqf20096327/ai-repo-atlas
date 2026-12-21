@@ -1,6 +1,6 @@
 # junbo-hh/hermes-codemode
 
-⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/junbo-hh/hermes-codemode) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/junbo-hh/hermes-codemode) · 个人维护 · 中文 README
 
 **Hermes Agent 插件：让模型写 JS 在沙箱里编排工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "junbo-hh/hermes-codemode 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-17", "2026-12-20"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-17", "2026-12-21"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-20 4（+1）
+2026-12-03 3 → 2026-12-21 5（+2）
 
 
 ---

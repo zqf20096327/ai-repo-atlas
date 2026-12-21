@@ -1,6 +1,6 @@
 # AbgarSim/sieve-aml
 
-⭐ 24 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
+⭐ 24 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AbgarSim/sieve-aml) · [官网](https://sieveaml.org) · 个人维护
 
 **为合规团队提供基于官方名单的开源制裁与 AML 筛查工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AbgarSim/sieve-aml 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
     y-axis "stars" 15 --> 25
     line [16, 19, 20, 23, 24, 24]
 ```
 
-2026-12-13 16 → 2026-12-20 24（+8）
+2026-12-13 16 → 2026-12-21 24（+8）
 
 
 ---

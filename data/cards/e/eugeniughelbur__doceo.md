@@ -1,6 +1,6 @@
 # eugeniughelbur/doceo
 
-⭐ 19 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/eugeniughelbur/doceo) · 个人维护
+⭐ 20 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/eugeniughelbur/doceo) · 个人维护
 
 **Claude Code 个人学习技能：把任意主题变为一屏可视化课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eugeniughelbur/doceo 星数(近 4 点)"
-    x-axis ["2026-11-21", "2026-12-03", "2026-12-04", "2026-12-20"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-21"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-21 17 → 2026-12-20 19（+2）
+2026-11-22 17 → 2026-12-21 20（+3）
 
 
 ---

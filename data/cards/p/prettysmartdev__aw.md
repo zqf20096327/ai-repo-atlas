@@ -1,6 +1,6 @@
 # prettysmartdev/aw
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/prettysmartdev/aw) · [官网](https://prettysmart.dev/agent-wasm) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/prettysmartdev/aw) · [官网](https://prettysmart.dev/agent-wasm) · 个人维护
 
 **给开发者的模块化 agent 运行时：Wasm 沙箱组件可热插拔替换**
 
@@ -45,13 +45,13 @@ aw 是一个 agent harness，将 agent loop、模型客户端、工具、上下�
 
 ```mermaid
 xychart-beta
-    title "prettysmartdev/aw 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-20"]
+    title "prettysmartdev/aw 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-20", "2026-12-21"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-20 4（+1）
+2026-12-17 3 → 2026-12-21 4（+1）
 
 
 ---

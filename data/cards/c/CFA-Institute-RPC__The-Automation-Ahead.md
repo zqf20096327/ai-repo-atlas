@@ -1,6 +1,6 @@
 # CFA-Institute-RPC/The-Automation-Ahead
 
-⭐ 74 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/CFA-Institute-RPC/The-Automation-Ahead) · 组织维护
+⭐ 75 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/CFA-Institute-RPC/The-Automation-Ahead) · 组织维护
 
 **CFA 协会 GenAI 投资应用系列配套代码与教程仓库**
 
@@ -45,12 +45,12 @@ CFA Institute Research & Policy Center 的 Automation Ahead 内容系列配套�
 ```mermaid
 xychart-beta
     title "CFA-Institute-RPC/The-Automation-Ahead 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
-    y-axis "stars" 73 --> 75
-    line [74, 74]
+    x-axis ["2026-11-22", "2026-12-21"]
+    y-axis "stars" 73 --> 76
+    line [74, 75]
 ```
 
-2026-11-21 74 → 2026-12-20 74（+0）
+2026-11-22 74 → 2026-12-21 75（+1）
 
 
 ---

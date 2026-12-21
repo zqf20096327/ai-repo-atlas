@@ -41,6 +41,18 @@ Firefox 与 Chrome 浏览器扩展，可在网页上框选任意区域、右键�
 > L26: - Run OCR locally in your browser with bundled PaddleOCR models.
 > L32:  - Any OpenAI-compatible LLM endpoint, such as llama.cpp or Ollama. See LLM setup.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OPerepadia/ocr-translator-extension 星数(近 2 点)"
+    x-axis ["2026-12-20", "2026-12-21"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-20 10 → 2026-12-21 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6bf0e471b182` · [字段定义](../../DATASET.md)*

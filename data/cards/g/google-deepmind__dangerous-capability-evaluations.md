@@ -1,6 +1,6 @@
 # google-deepmind/dangerous-capability-evaluations
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/google-deepmind/dangerous-capability-evaluations) · 组织维护
+⭐ 79 · Python · Apache-2.0 · 推送 2026-06-16 · [GitHub](https://github.com/google-deepmind/dangerous-capability-evaluations) · 组织维护
 
 **供复现前沿模型危险能力评测的资源数据集**
 
@@ -44,12 +44,12 @@ DeepMind 论文《Evaluating Frontier Models for Dangerous Capabilities》的评
 ```mermaid
 xychart-beta
     title "google-deepmind/dangerous-capability-evaluations 星数(近 3 点)"
-    x-axis ["2026-11-21", "2026-11-26", "2026-12-20"]
-    y-axis "stars" 76 --> 79
-    line [77, 78, 78]
+    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    y-axis "stars" 76 --> 80
+    line [77, 78, 79]
 ```
 
-2026-11-21 77 → 2026-12-20 78（+1）
+2026-11-22 77 → 2026-12-21 79（+2）
 
 
 ---

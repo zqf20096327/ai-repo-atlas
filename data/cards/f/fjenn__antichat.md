@@ -1,6 +1,6 @@
 # fjenn/antichat
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fjenn/antichat) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fjenn/antichat) · 个人维护
 
 **iPhone/Android 上离线运行的私密本地 LLM 聊天应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fjenn/antichat 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 9, 10]
+    title "fjenn/antichat 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 3 --> 13
+    line [4, 6, 9, 10, 12]
 ```
 
-2026-12-17 4 → 2026-12-20 10（+6）
+2026-12-17 4 → 2026-12-21 12（+8）
 
 
 ---

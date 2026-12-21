@@ -1,6 +1,6 @@
 # autoboat-vt/autoboat_vt
 
-⭐ 11 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/autoboat-vt/autoboat_vt) · [官网](https://autoboat-vt.github.io/documentation) · 组织维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/autoboat-vt/autoboat_vt) · [官网](https://autoboat-vt.github.io/documentation) · 组织维护
 
 **弗吉尼亚理工 AutoBoat 自主水面艇软件主仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "autoboat-vt/autoboat_vt 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-21 11 → 2026-12-20 11（+0）
+2026-11-22 11 → 2026-12-21 11（+0）
 
 
 ---

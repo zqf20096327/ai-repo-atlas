@@ -1,6 +1,6 @@
 # Elwyn921/ConcreteBench
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://huggingface.co/datasets/EWAN921/ConcreteBench) · 组织维护 · 中文 README
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://huggingface.co/datasets/EWAN921/ConcreteBench) · 组织维护 · 中文 README
 
 **面向混凝土材料研究的混凝土配比与抗压强度开源数据集**
 
@@ -44,13 +44,13 @@ ConcreteBench 是一个开放数据集及 Python 加载器：汇总 81 个公开
 
 ```mermaid
 xychart-beta
-    title "Elwyn921/ConcreteBench 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20"]
-    y-axis "stars" 1 --> 29
-    line [3, 5, 7, 10, 17, 18, 20, 23, 27]
+    title "Elwyn921/ConcreteBench 星数(近 10 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    y-axis "stars" 1 --> 31
+    line [3, 5, 7, 10, 17, 18, 20, 23, 27, 29]
 ```
 
-2026-12-12 3 → 2026-12-20 27（+24）
+2026-12-12 3 → 2026-12-21 29（+26）
 
 
 ---

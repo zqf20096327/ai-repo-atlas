@@ -1,6 +1,6 @@
 # arthur-ai/arthur-engine
 
-⭐ 93 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/arthur-ai/arthur-engine) · [官网](https://arthur.ai) · 组织维护
+⭐ 93 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/arthur-ai/arthur-engine) · [官网](https://arthur.ai) · 组织维护
 
 **AI/ML 工作负载的开发、监控与治理服务：护栏、评测与追踪**
 
@@ -46,12 +46,12 @@ Arthur Engine 提供面向 LLM 应用与生成式 AI 工作流的完整服务：
 ```mermaid
 xychart-beta
     title "arthur-ai/arthur-engine 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-20"]
+    x-axis ["2026-11-22", "2026-12-21"]
     y-axis "stars" 92 --> 94
     line [93, 93]
 ```
 
-2026-11-21 93 → 2026-12-20 93（+0）
+2026-11-22 93 → 2026-12-21 93（+0）
 
 
 ---
