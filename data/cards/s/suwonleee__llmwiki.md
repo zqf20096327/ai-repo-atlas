@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
 
-**把编码 agent 会话沉淀为本地项目 wiki 并出题复习的工具**
+**为编程 agent 维护本地项目 wiki 并生成遗忘曲线测验的工具**
 
-面向使用 Claude Code、Codex、OpenCode 的开发者：llmwiki 在会话结束时把决策与项目上下文写入 docs/wiki/ 的 Markdown（Open Knowledge Format v0.2），后续会话自动检索相关片段与提交信息，并以 /wiki-quiz 遗忘曲线测验帮助用户记忆自己的决策。存储与检索在本地用 Bun 和 SQLite 运行，每个项目需显式 llmwiki init 才启用；需 Git、Bun 1.2.21+ 与一个编码 agent，通过 git clone 与 setup 脚本安装。
+llmwiki 将 coding agent 的会话内容沉淀为 docs/wiki/ 下的 Markdown wiki，供 Claude Code、Codex、OpenCode 在后续会话中检索上下文。提供 /wiki-save、/wiki-deep、/wiki-ask、/wiki-quiz 等命令，其中 wiki-quiz 按遗忘曲线对用户已做的决策生成每日测验。存储与检索在本地用 Bun 和 SQLite 运行，wiki 采用 Open Knowledge Format v0.2，写入仅在用户显式请求时发生；需 Git、Bun 1.2.21+ 与至少一个 coding agent，更新为手动操作。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会话决策沉淀为 git 内的 Markdown wiki（OKF v0.2，带溯源与日期日志）
-- /wiki-quiz 按遗忘曲线出题帮助记忆项目决策
-- 会话启动上下文与逐提示检索，可含提交信息并报告条目缺失
-- 存储与检索本地运行（Bun + SQLite），项目级默认关闭、init 显式启用
+- agent 会话自动沉淀为 Markdown wiki（OKF v0.2，git 管理可移植）
+- /wiki-quiz 按遗忘曲线生成每日决策测验
+- 自动 hooks 检索上下文并注入规则，失效/过期/争议规则不注入
+- 本地存储与检索（Bun + SQLite），每项目需 llmwiki init 显式启用
 
 ## 适用场景
 
-- 编码 agent 会话结束后归档决策与上下文，避免丢失
-- 下次会话自动取回相关 wiki 片段作为上下文
-- 用每日测验保持对自己项目决策的记忆
+- 让 coding agent 在后续会话中自动携带项目决策上下文
+- 用每日测验巩固自己对项目技术决策的记忆
+- 以 Markdown 形式在团队内共享项目知识
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: llmwiki turns coding sessions into a wiki in `docs/wiki/`. Claude Code, Codex and OpenCode can share it, retrieve re
-> L11: - **Remember the work:** save decisions, insights and project context with `/wiki-save`.
 > L14: - **Stay in control:** each project is off until `llmwiki init`; storage and search run locally with Bun and SQLite
+> L18: You need Git, Bun **1.2.21 or newer**, and one coding agent. No build or runtime dependency install.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `0ca9dd0b4f7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8c13d3adb632` · [字段定义](../../DATASET.md)*

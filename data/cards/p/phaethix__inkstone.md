@@ -1,10 +1,10 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
 
-**读本地小说生成连载漫画页的工具，免费 API、无需 GPU**
+**面向创作者的 小说转漫画 生产 Agent，无需 GPU**
 
-读取本地 txt 小说，调用免费的 Agnes 多模态 API 完成剧本、分页绘制与文字排版，导出 PDF/CBZ/PNG，含 webtoon 模式。跨面板角色一致性靠 L1 提示词硬描述 + L2 参考图 img2img 实现，可选 L3 面部叠加默认关闭。提供限流重试、state.json 断点续跑、零依赖本地 Web UI 与 prompt 树 A/B 实验工具。限制：仅云端免费 API、一致性上限受无 GPU 前提约束。
+Inkstone 接收本地 txt 小说与免费 Agnes API key，以模型驱动的 Agent 循环调度固定漫画流水线工具（分章、抽取、视觉设定、分页、绘制、评审、排版、导出 PDF/CBZ/PNG）。循环而非模型控制预算、人工门、断点恢复与审计追踪；可选编剧/画师/排版/评审四角色 --team 模式。角色一致性经 L1 提示描述与 L2 img2img 冻结肖像实现，L3 PIL/OpenCV 叠加默认关闭。提供一次性批量命令与本地 Web UI。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- L1+L2 分层角色一致性策略，L3 面部叠加可选
-- 断点续跑、限流与指数退避重试
-- 整页绘制+真实字体排版（支持 CJK），未上字图可缓存复用
-- 可插拔 ImageProvider，兼容 openai_compat 网关
+- Agent 每回合选择一个生产工具，预算/门/断点由循环强制执行
+- image/chat/turn/时长四类独立预算，超支即停或暂停
+- agent_state.json + agent_trace.jsonl 支持从中断处恢复
+- inkstone eval --strict 输出漫画原生指标，缺失证据记为 absent
 
 ## 适用场景
 
-- 把本地小说章节批量转成漫画 PDF/CBZ
-- 通过 Web UI 粘贴小说生成分页或条漫
-- 用 A/B 实验调优 prompt 树后再生成
+- 把长篇小说批量转成分格漫画并导出 CBZ
+- 需要人工审核环节控制漫画导出的生产流程
+- 无 GPU 环境下用免费模型生成漫画分格
+- 对运行轨迹做审计与断点续跑的 Agent 实验
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: **Inkstone** reads a local `txt` novel and, through the free **Agnes** multimodal API, produces comic pages with cr
-> L26: - **Agnes-native multimodal** — `agnes-3.0-flash` for scripting, `agnes-image-2.5-flash` for t2i and i2i consistenc
+> L11: **Inkstone is a comic-production Agent.** Give it a local `txt` novel and a free
+> L33: - **Agent-directed production** — `inkstone agent` runs a model that chooses one
+> L81: **This is a vertical Agent, not a framework.** The tool set is the comic
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `40e4c1160898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `871ed26ef5cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/samukbg/Jarvis-Live) · [官网](https://jarvis-live.xyz) · 个人维护
 
-**自托管实时语音 AI 助手：照片级虚拟形象+委派编码 Agent 执行任务**
+**自托管实时语音 AI 助手，带照片级虚拟形象并委托编码 Agent 干活**
 
-自托管的实时语音 AI 助手：全双工语音对话（Gemini Live，可选 LFM3-Audio 本地推理或 OpenAI Realtime），照片级 lip-sync 虚拟形象（AVTR-1，NVIDIA GPU 上 25fps，WebRTC 推流），支持打断与唤醒词。核心机制是委派编排：自动检测本机安装的 Claude Code、Codex、Antigravity、Hermes 等 Agent CLI，经 fast-path 或 LLM planner 路由请求，流式回报进度并朗读结果。响应生成实时卡片（天气/金融/日历/系统遥测），支持 Ollama 多服务器负载均衡、单张照片自建形象（XTTS 克隆语音），提供 iOS/Watch/Android 伴侣应用。
+基于 Node.js/Express 与 React 的自托管语音助手：通过 Gemini Live（或 OpenAI Realtime、本地 LFM3-Audio/llama.cpp）实现全双工语音对话，支持打断、唤醒词与对话记忆；照片级 AVTR-1 虚拟形象以 25 fps 渲染并经 WebRTC 推流，口型同步。核心机制是 Agent 编排：自动检测本机已装的 Claude Code、Codex、Antigravity、Hermes 等 CLI，用快路径或 LLM 规划器路由任务、流式汇报并朗读结果。限制：完整体验需 Gemini API key，虚拟形象需 NVIDIA GPU，移动应用不包含在本仓库内。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 全双工语音对话，支持 barge-in 打断与本地唤醒词
-- 自动检测并编排 Claude Code/Codex/Antigravity/Hermes Agent CLI 执行实际任务
-- AVTR-1 照片级实时虚拟形象，18 个内置形象，可单照片自建（XTTS 语音克隆）
-- LFM3-Audio 本地语音引擎可选，支持 Ollama 多服务器负载均衡
+- 全双工语音对话：支持打断（barge-in）与本地唤醒词
+- 自动检测本机编码 Agent CLI 并编排委派，支持多 Agent 并行
+- AVTR-1 照片级虚拟形象，可用单张照片自建并克隆语音（XTTS）
+- 本地优先：Ollama 集群负载均衡，无账号无遥测
 
 ## 适用场景
 
-- 在自己的电脑上通过语音让 Agent 修改代码、运行命令、浏览网页
-- 搭建无账号、无遥测的自托管语音助手并接入本地 LLM
-- 用手机/手表随时随地访问家里电脑上的助手与任务
+- 在自己的电脑上用语音指挥 AI 完成代码重构、文件编辑等实际任务
+- 需要私有部署、数据不出本机的语音助手
+- 带虚拟形象与语音问答的家庭/桌面 AI 终端
+- 通过 iPhone/Apple Watch 远程访问家中的助手服务器
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` `编码 Agent` · 领域:编码与开发
+`语音 Agent` `AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **Talk to your computer the way Tony Stark does.** You speak, Jarvis answers out loud in real time, a photoreal ava
 > L35: - 🛠️ **It actually does things.** Jarvis orchestrates real coding agents (**Claude Code, OpenAI Codex, Google Antig
-> L61: Jarvis **auto-detects** which agent CLIs are installed, lists their models, routes each request with a fast-path (s
+> L62: Jarvis **auto-detects** which agent CLIs are installed, lists their models, routes each request with a fast-path (s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `105ca119171a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8139d53a1dd2` · [字段定义](../../DATASET.md)*

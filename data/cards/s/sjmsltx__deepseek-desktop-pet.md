@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/sjmsltx/deepseek-desktop-pet) · 个人维护 · 中文 README
 
-**Windows 桌面 AI 桌宠：聊天、长期记忆、工具调用（DeepSeek）**
+**给 Windows 用户的桌面 AI 陪伴助手：双角色、长期记忆、工具调用**
 
-基于 PySide6 与 DeepSeek API 的 Windows 桌面 AI 陪伴应用，以 Q 版桌宠形态常驻桌面，支持 Flash/Pro 双角色、好感度与五阶段人设进化。技术机制包括三层记忆（事实/摘要/事件，BM25 检索+事实抽取+LLM 重排序）、工具调用（时间/天气/提醒/PowerShell/搜索/MCP）、技能包与插件系统、语音朗读与离线语音输入、图片直送多模态模型，并带 API 用量与费用统计、审计日志/限额/出网白名单治理。提供免安装便携版，需自备 DeepSeek API Key；Live2D 模式仅源码运行可用。
+基于 PySide6 与 DeepSeek API 的 Windows 桌面 AI 陪伴助手，提供双角色（Flash/Pro）人设、三层长期记忆（BM25 + 可选向量检索）、工具调用（时间/天气/提醒/待办/PowerShell/网页搜索/MCP/插件）、主动关心机制、15 个小游戏、Live2D 显示模式、语音朗读与离线语音输入、办公文档生成。Windows 提供约 238 MB 便携包解压即用；Live2D 模式仅源码运行并需自行安装依赖，便携版不含。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三层长期记忆（BM25 检索 + 事实抽取 + LLM 重排序）
-- 双角色 + 好感度养成 + 主动关心（链式唤醒与定时回访）
-- 工具调用含 MCP server 接入（stdio/HTTP）与可安装技能包（权限声明+审计+限额+出网白名单）
-- API 用量/费用按模型统计，支持第三方中转与峰谷计价
+- 三层记忆系统：BM25 + 可选向量检索（自适应阈值）+ 自动事实抽取，LLM 重排默认关闭
+- 工具调用：时间/天气/提醒/待办/PowerShell/网页搜索/MCP 服务器/可安装插件
+- 主动关心：链式唤醒 + 定时回访，叠加久坐/空闲感知与早安日报
+- 好感度 0–200 + XP 等级双轴养成与五阶段人设进化
 
 ## 适用场景
 
-- 在桌面养一只能聊天、记得住事的 AI 陪伴角色
-- 让桌宠代做报表、文档、PPT 与文件整理等日常任务
-- 通过 MCP 与技能包扩展桌宠能力并控制其权限与花费
+- 在 Windows 桌面上通过对话与动画角色陪伴聊天
+- 让 AI 助手管理提醒、待办并生成表格/文档/PPT
+- 用记忆星图回顾与整理共同经历
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L14: 一只住在你电脑里的 Q 版桌宠：会陪你聊天、帮你干活、还能主动关心你。
 > L18: > 基于 PySide6 + DeepSeek API 的桌面 AI 陪伴助手，支持双角色、长期记忆、工具调用、主动关心机制。
-> L49: **DeepSeek Desktop Pet** is a local-first AI desktop companion for Windows, built with **PySide6 (Qt) + the DeepSee
+> L72: **DeepSeek Desktop Pet** is a local-first AI desktop companion for Windows, built with **PySide6 (Qt) + the DeepSee
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1ee727e1813d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `29edac005af5` · [字段定义](../../DATASET.md)*

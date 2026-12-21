@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sweatco/archie-hq) · 组织维护
 
-**接入 Slack 的 AI 员工：委派任务由 Claude Agent 驱动的代理完成**
+**在 Slack 中委派任务给 Claude 驱动的 AI 员工**
 
-基于 Claude Agent SDK 的多代理工作系统：用户在 Slack、CLI 或 GitHub webhook 中发起任务，一个长驻 PM 代理按领域加载插件技能，把繁重工作委派给其派生的 worker 代理，并汇总回复。通过插件目录扩展领域能力，无需改核心代码。任务运行于 OS 级沙箱（bubblewrap/sandbox-exec），文件系统、网络出口与代码变更均受白名单和人工审批门控。无数据库与消息中间件，状态存于磁盘文件与 git，单机可服务约百人团队的并行任务。
+Archie 是一个运行在 Slack/CLI/GitHub 之上的 AI 员工系统：用户在 Slack 中委派任务，一个 PM agent 加载领域技能并将大块工作委派给它生成的 worker，最后以单一声音汇报。基于 Claude Agent SDK 构建，通过插件目录添加技能/worker/钩子，无需改核心代码；任务运行在 bubblewrap/sandbox-exec 沙箱内，文件系统与网络受白名单限制，代码变更与关键 MCP 调用需人工审批。无数据库与消息队列，状态存于磁盘与 git。需 Anthropic API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- PM 代理加载插件技能并派生 worker 的单代理委派架构
-- 插件目录扩展技能/代理/钩子，无需改核心代码
-- bubblewrap/sandbox-exec 沙箱 + 人工审批门控（编辑模式、MCP 工具逐次审批、PR 合并审批）
-- 无数据库/消息中间件，文件与 git 存储状态，任务可检查点恢复
+- 单 PM agent 架构，通过 SDK 的 Agent 工具生成后台 worker 并回收报告
+- 插件化扩展：技能、worker 类型、钩子按 Claude Code 插件结构加载
+- OS 级沙箱（bubblewrap/sandbox-exec）+ 网络白名单 + 人工审批门
+- 无数据库/消息队列，文件式会话存储与崩溃恢复
 
 ## 适用场景
 
-- 在 Slack 中把工程、营销、分析等工作委派给 AI 代理执行
-- 通过插件目录接入自己团队的领域技能与工具
-- 让代理在受控沙箱中调查代码并自动开 PR、人工审批后合并
+- 在 Slack 中像同事一样委派工程、营销、分析、运营任务
+- 代码任务自动开分支、提交并创建 PR，经人工审批后合并
+- 通过投放插件目录为团队接入新领域技能
+- 接入 Jira/Firebase/BigQuery 等 MCP 工具并按审批层级管控
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: **Archie is an AI employee** — you delegate real work to it in Slack, the same way you would to a colleague, and it
-> L12: Under the hood a task is one long-lived agent — the PM — that loads the skill for the domain, hands bulky or specia
-> L169: - **AI:** Claude Agent SDK
+> L7: **Archie is an AI employee** — you delegate real work to it in Slack, the same way you would to a colleague, and it 
+> L9: Under the hood a task is one long-lived agent — the PM — that loads the skill for the domain, hands bulky or special
+> L167: - **AI:** Claude Agent SDK
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5edef7ca1261` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ede690e5aea8` · [字段定义](../../DATASET.md)*

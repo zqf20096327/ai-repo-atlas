@@ -2,9 +2,9 @@
 
 ⭐ 19 · Emacs Lisp · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/scitex-ai/emacs-claude-code) · 个人维护
 
-**Emacs 中自动化操作 Claude Code / Codex CLI 的接口层**
+**Emacs 用户的 Claude Code/Codex CLI 接口：自动应答与会话管理**
 
-用 Emacs Lisp 编写的 Emacs 扩展，在 vterm 终端中对接 Claude Code（❯ 提示符）与 Codex（› 提示符）两种 CLI，自动检测权限确认等提示状态（Y/N、Y/Y/N、等待、输入建议）并按配置自动发送应答；用户正在输入时抑制所有自动应答。附带缓冲区仪表盘、音频通知、卡死看门狗与定时重发、大段内容按文件粘贴（支持远程主机）等功能，含 258 个测试。通过 git clone 到 Emacs load-path 安装。
+为 Emacs 提供 Claude Code 与 Codex CLI 的 vterm 集成接口：按提示符模式自动检测 CLI 状态并自动应答 Y/N、Y/Y/N 等权限询问，检测到用户正在输入时暂停自动应答；提供缓冲区仪表盘、看门狗卡住重发、音频/TTS 通知、tab 状态高亮、剪贴板内容以文件形式粘贴等机制。通过 git clone 源码方式安装到 Emacs 配置中，附 258 个测试与附录的自定义工作流参考。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动检测并应答 Claude Code / Codex 的 Y/N、Y/Y/N、等待等 CLI 提示状态
-- 用户输入检测抑制自动应答，防止重复命令排队
-- 缓冲区仪表盘：定时器状态、配置、状态时长与实时调试日志
-- 卡死看门狗自动重发与定时器生命周期管理
+- 自动应答 Claude Code 与 Codex 的 Y/N、Y/Y/N 权限提示
+- 用户输入检测与累积防重队列保护
+- 缓冲区仪表盘、看门狗卡住重发、音频/TTS 通知
+- yank-as-file 支持远程主机
 
 ## 适用场景
 
-- 在 Emacs 内长时间运行 Claude Code / Codex 会话时自动处理权限确认提示
-- 通过仪表盘监控多个 Claude 缓冲区的运行状态
-- 将大段剪贴板内容以文件形式粘贴进 CLI，保持终端整洁
+- 在 Emacs 中长时间运行 Claude Code 会话并自动处理权限询问
+- 集中查看多个 CLI 会话缓冲区的状态与调试日志
+- 在远程主机上配合 vterm 使用 Claude Code
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Emacs interface for Claude Code and Codex CLI with intelligent auto-response and enhanced vterm integration.
-> L9: - **Auto-Response** - Automatically responds to CLI prompts (Y/N, Y/Y/N, Waiting states) for both Claude Code and Co
-> L35: |`:y/y/n`|Permission prompt with 3 options (highest priority)|Sends `"2"` + Return|
+> L5: Emacs interface for Claude Code and Codex CLI with intelligent auto-response and enhanced vterm integration.
+> L11: - **Auto-Response** - Automatically responds to CLI prompts (Y/N, Y/Y/N, Waiting states) for both Claude Code and C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `e7cc0e69ec77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `81e5965af9b1` · [字段定义](../../DATASET.md)*

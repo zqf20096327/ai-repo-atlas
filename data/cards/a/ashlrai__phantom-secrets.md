@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
-**为 AI 编码代理防 API 密钥泄漏的本地代理与 MCP 工具**
+**给 AI 编码代理的本地密钥保险库：.env 换占位符，代理按路由注入**
 
-Phantom Secrets 将 .env 中的密钥移入本地保险库，留下 phm_ 占位符；本地回环代理仅在匹配路由的 auth 头注入真实值，AI 编码代理（Claude Code、Cursor、Windsurf、Codex、Gemini CLI）只能读到占位符。提供 MCP server 供代理查询无值元数据、扫描日志中的凭证形状，并提供 phantom exec 透过代理运行命令。本机安装无需账号、DNS 或自定义 CA；保险库优先使用 OS 凭证存储，否则用加密文件。面向使用 AI 编码代理的开发者。
+Phantom Secrets 将托管 .env 中的真实密钥移入本地保险库（OS 凭据存储或加密文件），原处留下 phm_ 占位符；在 127.0.0.1 启动本地代理，仅对匹配路由的 auth header 注入保险库值，MCP 工具只返回名称与状态等无值元数据。面向使用 AI 编码代理（Claude Code、Cursor、Windsurf、Codex、Gemini CLI）的开发者，提供 phantom CLI 与 MCP server 两种形态。README 明确边界：不覆盖非托管文件、同用户其他进程、持有活动代理 bearer 的进程；本地使用无需 Phantom Cloud。安装为下载 release 归档并校验 sha256。
 
 ## 筛选速览
 
@@ -16,29 +16,28 @@ Phantom Secrets 将 .env 中的密钥移入本地保险库，留下 phm_ 占位�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - phantom init 将 .env 值移入本地保险库并替换为 phm_ 占位符
-- 本地 127.0.0.1 代理仅向匹配路由的 auth 头注入保险库值
-- 内置 MCP server，代理可查状态/名称/日志扫描但不返回真实密钥
-- 为 Claude Code、Cursor、Windsurf、Codex、Gemini CLI 提供一键配置命令
+- 本地回环代理仅向匹配路由的 auth header 注入密钥，客户端 header/body 不解析占位符
+- 为 5 种 AI 客户端提供 MCP 配置生成命令，MCP 响应不返回真实密钥值
+- phantom check --log 扫描代理转录/日志并报告泄露位置，不打印密钥
 
 ## 适用场景
 
-- 使用 Claude Code/Cursor 等编码代理时防止 .env 密钥进入对话记录
-- 扫描代理日志或 transcript 检查凭证泄漏痕迹
-- 本地开发中让应用经代理拿密钥而仓库不留真实值
+- 使用 AI 编码代理时防止 .env 中的 API key 进入转录或工具调用
+- 为团队仓库生成无值 JSON 状态用于脚本与合规检查
+- 在本地开发流程中按路由隔离地向不同服务注入凭据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/安全
 
 ## 证据(README 行号)
 
 > L5: Phantom Secrets replaces managed secrets in `.env` with `phm_` placeholders. Agents and apps read those placeholders
-> L42: 4. **Connect your AI client.** Run `phantom setup --client claude`. Use `cursor`, `windsurf`, `codex`, or `gemini` 
 > L95: - Claude Code, Cursor, Windsurf, Codex, and Gemini CLI each have a setup command.
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ff2ebe86c35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1b1c457193be` · [字段定义](../../DATASET.md)*

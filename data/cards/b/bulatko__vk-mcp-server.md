@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/bulatko/vk-mcp-server) · [官网](https://www.npmjs.com/package/vk-mcp-server) · 个人维护
 
-**让 Claude 等 AI 助手操作 VK 社交网络 API 的 MCP 服务器**
+**让 Claude 等 AI 助手通过 MCP 接口操作 VK 社交网络的工具服务**
 
-面向 VK（VKontakte）社交平台 API 的 Model Context Protocol 服务器，以 npm 包与一键安装包（.mcpb）形式分发，供 Claude Desktop、Claude Code、VS Code 等支持 MCP 的客户端调用。提供覆盖用户、公共主页（wall）、社区、照片、快拍、社区消息、点赞与统计的 25 个工具，其中写入类操作（发帖、评论、以社区身份回私信）带注解标记以触发客户端确认。机制上按 token 类型（社区 token、服务密钥、VK ID token）动态裁剪可见工具集，--check 可探测 token 实际权限；限制是 VK 不再向新应用发放完整用户 token，搜索、统计、相册读取等能力因此不可用。含请求超时与限流退避，附带 140+ 协议级测试。
+以 MCP 服务器形式提供 25 个工具，覆盖用户、墙、社区、照片、故事、社区消息、点赞与统计，支持以社区身份读写（发帖、评论、发布故事、回复消息）。关键机制包括：每个工具声明输出 schema、分页元信息、按 token 类型过滤可用工具、限流自动退避与错误信息带修复建议。写入操作带标注供客户端确认。提供 .mcpb 一键安装、VS Code 一键安装与 npm 运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 25 个工具覆盖用户/主页/社区/照片/快拍/社区消息/统计
-- 按 token 类型动态裁剪工具列表，--check 探测 token 实际可达范围
-- 在支持 MCP Apps 的客户端中将主页、社区、个人资料渲染为卡片
-- 写入类工具带 readOnlyHint/destructiveHint 注解供客户端审批
+- 25 个工具覆盖 VK 用户/墙/社区/照片/故事/消息/点赞/统计
+- 写入操作带 MCP 标注（readOnlyHint/destructiveHint），客户端可先询问再执行
+- 服务器启动时探测 token 类型，只向模型展示其可及的工具
+- --check 命令识别三种 token 类型并探测实际可达能力
 
 ## 适用场景
 
-- 让 AI 助手读取并管理我的 VK 社区主页与发帖
-- 以社区身份处理 VK 收件箱私信（助手起草、我批准后发送）
-- 在 Claude Desktop / VS Code 中一键接入 VK 数据查询
+- 在 Claude Desktop 中直接查看 VK 墙、社区与个人主页卡片
+- 让 AI 助手以社区身份起草并代发帖子、回复私信
+- 生成社区摘要、互动报告等预置工作流（Prompts）
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L10:  Model Context Protocol (MCP) server for VK (VKontakte) social network API
 > L14:  Enables AI assistants like Claude to interact with VK through a standardized interface.
+> L30: - **25 tools** across users, walls, communities, photos, stories, community
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `bfd8b2a0d93c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3e42ed263e47` · [字段定义](../../DATASET.md)*

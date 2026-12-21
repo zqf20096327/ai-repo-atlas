@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Rayyan9477/Solace-AI) · 个人维护
 
-**面向用户的共情式心理健康 AI 陪伴应用**
+**面向心理健康支持的多智能体后端平台，提供基于循证疗法的个性化对话**
 
-一个心理健康陪伴型对话应用：用户通过文本或语音与其对话，系统经由多 Agent 架构（情绪、安全、治疗、人格、诊断等 Agent，LLM 底座为 Google Gemini）生成个性化回应。功能包括文本与语音情绪识别（Whisper V3 Turbo ASR）、Big Five/MBTI 人格评估适配、CBT 等循证治疗技术整合、GAD-7/PHQ-9/PSS 心理筛查、危机检测干预、向量记忆（ChromaDB）以及名人声音克隆。以 Python 源码与 Docker 提供，含 Streamlit 界面、CLI 与 REST API 服务器。
+由 10 个 FastAPI 微服务组成的分布式后端平台，通过 LangGraph 编排多智能体工作流，提供 CBT/DBT/ACT 等循证干预、OCEAN 人格实时评分、5 层认知记忆体系（Redis/PostgreSQL/Weaviate）与映射 C-SSRS 的 4 层危机防护。数据面由 Kafka 事件流连接，配备 AES-256-GCM 加密、行级安全与服务间签名令牌认证。README 明确声明其非 FDA 认证医疗器械，不能替代专业临床诊断。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 Agent 编排架构（情绪/安全/治疗/人格/诊断 Agent），底座为 Google Gemini
-- 文本与语音情绪识别，Whisper V3 Turbo ASR 支持 40+ 语言
-- 整合 GAD-7/PHQ-9/PSS 筛查与 CBT、正念等循证治疗技术
-- 向量数据库语义记忆，支持跨会话上下文
+- LangGraph 编排的多智能体临床工作流与 Devil's Advocate 反偏倚智能体
+- 覆盖 PHQ-9/GAD-7 筛查结果的 Stepped Care 分级干预（Level 0–4）
+- 5 层认知记忆体系，危机披露内容永不衰减的安全覆盖
+- 基于 C-SSRS 的持续危机筛查，高危披露绕过生成延迟直接给出本地危机资源
 
 ## 适用场景
 
-- 通过文字或语音对话获得情绪疏导与陪伴
-- 进行人格与焦虑/抑郁/压力水平自评筛查
-- 长期记录并可视化自己的情绪变化模式
+- 为心理健康支持应用搭建符合临床安全护栏的对话后端
+- 以分级照护流程提供 CBT/DBT 等循证干预
+- 对用户披露进行持续自杀风险筛查并触发危机响应
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10:  An advanced mental health AI companion that understands your emotions and personality to provide personalized supp
-> L45: - **🌐 Multi-Agent Architecture**: Orchestrates specialized agents (emotion, safety, therapy, personality, diagnosis
-> L342:  LLM Foundation (Google Gemini)
+> L12: Solace-AI is an enterprise-grade backend platform designed to provide evidence-based, clinically grounded, and pers
+> L20: - **Evidence-Based Interventions**: Dynamic therapeutic planning and delivery covering Cognitive Behavioral Therapy
+> L144: Solace-AI is designed as an AI-powered conversational support companion and mental health screening aid. **It is n
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9dcf810956f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `d9af91753b61` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # that-sky-project/that-sky-companionAI
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 组织维护 · 中文 README
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 个人维护 · 中文 README
 
-**光遇玩家的小光桌面陪伴客户端：LLM 对话+游戏动作执行**
+**光遇桌面陪伴客户端：小光对话、协议通信与地图导航**
 
-面向光遇玩家的小光桌面客户端，用 pywebview/WebView2 承载界面，本机 Python 后台将大模型对话、游戏协议通信与地图导航结合。聊天响应默认以 `/` 命令触发；简单指令走本地规则，需要语义识别的请求交给模型（支持 OpenAI 兼容接口与 Anthropic Messages），工具调用由本地处理函数执行。地图寻路由 Node.js 进程配合 Recast/Detour 与 Rapier 完成。账号验证依赖独立的认证服务，本仓库不含登录实现，需通过 QQ 群/邮箱获取授权密钥或自建验证服务。
+面向光遇玩家的小光（XiaoGuang）桌面陪伴客户端，把大模型对话、游戏协议通信和本地地图导航接在一起。聊天以 `/` 指令触发，本地规则处理换图与状态查询，语义识别请求交给 OpenAI 兼容接口或 Anthropic Messages 适配层，工具调用由本地函数执行。寻路放在独立 Node.js 进程，用 Recast/Detour 做导航、Rapier 做碰撞。身份验证由独立的私有服务承担，不在本仓库内，授权密钥需通过 QQ 群或邮件获取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容接口与 Anthropic Messages 双通道模型适配，工具调用由本地函数执行
-- 本地规则优先处理游戏指令，模型不直接生成游戏数据包
-- APK 网格解析生成导航数据，Recast/Detour 寻路、Rapier 碰撞计算
-- 身份验证、登录与续期由独立私有服务承担
+- 模型适配层支持 OpenAI 兼容接口与 Anthropic Messages，工具调用交本地函数处理
+- 独立 Node.js 进程承担寻路与碰撞，Recast/Detour 导航、Rapier 碰撞
+- 从 APK 读取网格与场景配置，生成本地碰撞几何与导航数据
+- 桌面窗口用 pywebview，Windows 依赖 WebView2
 
 ## 适用场景
 
-- 让小光角色在光遇中响应聊天指令执行牵手、跳舞、跟随等互动
-- 通过自然语言让角色自动寻路到指定地图地点
-- 自建验证登录服务对接客户端账号体系
+- 在光遇里用自然语言指令让小光跟随、互动、带路
+- 与桌面虚拟陪伴角色进行人设化对话
+- 自建验证登录服务并对接客户端适配层
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c5ef69c35aca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `15f26da70804` · [字段定义](../../DATASET.md)*

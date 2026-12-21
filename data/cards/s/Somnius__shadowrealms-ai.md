@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
-**自托管的黑暗世界跑团 Web 应用：AI 主持人带掷骰、语音与记忆**
+**自托管的《黑暗世界》跑团 AI Storyteller 网络应用**
 
-面向跑团玩家与主持人的自托管 Web 应用，用 AI Storyteller 运行 World of Darkness 编年史（Classic oWoD Revised 或 V5 规则）。服务器掷骰并按角色卡自动计算骰池；支持 Discord 风格聊天、角色创建、PDF 导出。通过 LM Studio 与 Ollama 接入本地模型，bge-m3 嵌入 + ChromaDB 提供长期记忆与规则书检索；可选 speech 容器提供本地 TTS 与 faster-whisper 转录。界面与主持人支持英语和希腊语；可选接入 Anthropic/OpenAI 云 API（默认关闭）。
+面向 World of Darkness（Classic/oWoD Revised 与 V5）跑团的 self-hosted 网络应用：服务器按角色卡计算骰池并掷骰，AI Storyteller 以本地 LLM 生成叙事回复，Discord 风格聊天支持语音朗读、录音转写（Piper/Pocket TTS、Whisper、tinyasr），ChromaDB + bge-m3 嵌入提供长期记忆与规则书检索，界面与叙事支持英语和希腊语。需 Linux 与 NVIDIA GPU，经 Docker 或无 Docker 的原生方式部署，模型经 llama-swap 或 LM Studio 在本机运行，可选接入 Anthropic/OpenAI 云 API（默认关闭）。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 服务器掷骰并按角色卡（专长、Hunger、损伤）计算骰池
-- 本地 LLM（LM Studio/Ollama）+ bge-m3/ChromaDB 的 RAG 记忆与规则书检索
-- 本地语音：Piper/Pocket TTS 朗读与 faster-whisper GPU 转录（含误听词修正）
-- 按角色分配模型：英语/希腊语主持人、工具、分类器、翻译各自可设
+- Classic 与 V5 两版规则骰制均在服务端实现，骰卡为真实掷骰
+- 本地语音链路：TTS 朗读、录音转写、tinyasr CPU 转写、转录纠错
+- 多角色模型分工（英/希叙事、编年史、翻译、分类器）+ ChromaDB RAG 记忆
+- 按角色卡自动计算骰池（专精、Hunger、损伤）
 
 ## 适用场景
 
-- 和朋友在线跑黑暗世界编年史，由 AI 主持人叙述与判骰
-- 在自己服务器上本地运行模型与语音，故事数据不出机器
-- 用希腊语或英语进行角色扮演与规则查询
+- 自托管跑团服务器，用 AI 担任 World of Darkness 编年史的 Storyteller
+- 玩家用语音与 AI 叙事者对话并转写发言
+- 希腊语玩家以母语参与英语团（内置翻译与朗读）
 
 ## 场景标签
 
-`Agent 记忆` `语音合成` `语音识别` · 领域:Agent 开发
+`RAG` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L44: ShadowRealms AI is a web app for running World of Darkness chronicles with an AI Storyteller. You host it yourself:
-> L5: ### Self-hosted AI Storyteller for World of Darkness chronicles
-> L89: - Long-term memory and rule-book search with multilingual `bge-m3` embeddings in ChromaDB.
+> L44: ShadowRealms AI is a web app for running World of Darkness chronicles with an AI Storyteller. You host it yourself,
+> L88: - Roles instead of one model: English Storyteller, Greek Storyteller, chronicler, translator, utility and classifie
+> L118: You need Linux and an NVIDIA GPU (strongly recommended), plus one of two ways to run it:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3e7ef9573fab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e02bf57a4c76` · [字段定义](../../DATASET.md)*

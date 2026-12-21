@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AtharvaTilewale/boltz2-notebook) · [官网](https://atharvatilewale.github.io/boltz2-notebook/) · 组织维护
 
-**在浏览器中用 Boltz-2 预测蛋白结构与配体结合亲和力的 Colab 笔记本**
+**基于 Boltz-2 的 Colab 笔记本：蛋白质结构预测与结合亲和力分析**
 
-把 Boltz-2 深度学习模型封装为 Google Colab 中的引导式表单：描述蛋白质、DNA/RNA 与小分子配体后运行，输出预测 3-D 结构、置信度指标（pLDDT/PAE/ipTM）、结合亲和力估计（结合概率、预测 IC50/ΔG）与自包含 HTML 报告。提供 Advanced/Standard/Batch 三种笔记本，支持模板、约束、共价键、CSV/FASTA 批量筛选；同套代码也可在本地 Linux 运行。需要 GPU 运行时（T4 或更高），每次会话下载约 6 GB 模型权重；蛋白序列默认发送至 ColabFold MSA 服务器。由 Gujarat Biotechnology University 人员开发，附 bioRxiv 预印本。
+将 Boltz-2 深度学习模型封装为 Google Colab 引导式表单流水线：输入蛋白质、DNA/RNA 与小分子配体（SMILES/CCD），输出带置信度评分的三维结构、结合亲和力估计（结合概率与预测 IC50）及自包含 HTML 报告，无需安装、命令行或 YAML。提供 Advanced/Standard/Batch/Ligand screen 四种笔记本，支持 CSV/FASTA 批量筛选与排序；同一代码可在自有 Linux 机器上运行。模型权重约 6 GB，蛋白质序列默认发送至 ColabFold MSA 服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 引导式表单输入蛋白质/DNA/RNA/配体，实时校验序列、SMILES 与 CCD 码
-- 输出 pLDDT/PAE/ipTM 置信度与结合亲和力（结合概率、预测 IC50、ΔG）
-- Batch 笔记本支持从 CSV/FASTA 批量筛选并排序
-- 每个任务生成自包含 HTML 报告与复现上下文记录
+- 表单式输入校验（序列/SMILES/CCD）并生成 YAML，零命令行操作
+- 输出 per-residue pLDDT、PAE、ipTM 及结合概率、预测 IC50 与 ΔG
+- 四类笔记本覆盖单体、复合物、批量筛选与配体排序（含已知结合剂对照）
+- 每个任务生成自包含 HTML 报告与可复现运行记录（引擎/PyTorch/CUDA/GPU 版本）
 
 ## 适用场景
 
-- 不做命令行配置，在 Colab 中预测蛋白-配体复合物结构与亲和力
-- 虚拟筛选中从 CSV/FASTA 批量运行并对结果排序
-- 生成交互式 3-D 结构与置信度报告用于分析或存档
+- 在浏览器中预测蛋白质及其与配体的复合物结构
+- 用 CSV/FASTA 批量筛选小分子并按预测亲和力排序
+- 在自有 Linux GPU 机器上离线运行同样的预测流水线
 
 ## 场景标签
 
- · 领域:计算生物学/结构生物学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: **Boltz2-Notebook** puts Boltz-2 behind a guided form in Google Colab. Describe your molecules (proteins, DNA, RNA
 > L14: and small-molecule ligands), press run, and get a predicted 3-D structure with confidence scores, a binding-affinit
-> L162: Developed by Atharva Tilewale and Dr. Dhaval Patel at Gujarat Biotechnology University.
+> L57: - **Binding affinity** for small-molecule ligands: the probability that the ligand binds, and the predicted IC50 in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `473ef070514c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9848b207f409` · [字段定义](../../DATASET.md)*

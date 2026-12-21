@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/vancoder1/AsukaAI) · 个人维护
 
-**本地离线语音 AI 陪伴应用：免按键对话、长期记忆、可改人设**
+**本地离线语音 AI 伴侣：免按键对话、长期记忆、可改人格**
 
-以 Ollama 运行本地语言模型的语音陪伴桌面应用：Moonshine 做流式语音识别，Smart Turn 判断用户说完没有，Silero VAD 处理打断与回声消除，Kokoro/Piper 合成语音，首句生成即开始朗读。每次对话存档，维护用户事实清单与日记式记忆，人设为一段可改写的系统提示词。支持文本模式、会话分离、TOML 覆盖式配置。默认模型约 5 GB 显存，无 GPU 可回退 CPU；语音与默认人设仅支持英文。
+面向个人用户的桌面语音 AI 伴侣：麦克风拾音经 Moonshine 语音识别写入文字，Smart Turn 判断话说完与否，语言模型经 Ollama 本地推理后用 Pocket TTS 出声回答；支持打断、长期记忆（事实/日记分桶滚动）、桌面立绘交互与定时器、音乐、应用控制等指令执行。默认模型约 7 GB，推荐 6 GB VRAM。Windows 提供 ZIP 安装包，Linux/macOS 走 Git 源码安装，需先装 PortAudio。成人向人格设定，非儿童产品。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 免按键语音对话：说完自动应答，可随时打断且保留上下文
-- 长期记忆：对话存档、用户事实清单与日记，带 token 限额滚动整理
-- Ollama 库中任意模型可用，60+ 英文语音，人设一段文本即可改写
-- 全离线运行，模型首次下载后无需联网
+- 免按键对话与说话打断（回声消除 + Silero VAD）
+- 长期记忆：事实与日记分层保存并按 token 限额滚动
+- 人格与模型可改写：任意 ollama.com 模型、27 种语音
+- Windows 桌面立绘：任务栏驻留、表情与抚摸互动
 
 ## 适用场景
 
-- 在个人电脑上与本地 AI 进行免提语音聊天
-- 需要陪伴应用记住此前谈话内容并延续上下文
-- 在无网络环境下使用语音助手
-- 通过改写系统提示词自定义 AI 的性格与说话方式
+- 全本地离线的语音聊天陪伴
+- 通过对话控制音乐、应用、定时器等桌面任务
+- 自改人格文本定制专属角色
+- 低配机器上选小模型实现 CPU 运行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: Asuka hears you through the microphone, writes her answer with a language model running in Ollama and says it in her
-> L22: - **Offline**: Speech recognition, the language model and the voice all run on your machine. Once the models are do
-> L42: 3. Your words go to the model in **Ollama**, together with her personality, what she knows about you, her diary of 
+> L22: Asuka hears you through the microphone, writes her answer with a language model running in Ollama and says it in he
+> L30: - **Interruptions**: Talk over her and she stops and answers you. It works with speakers too, and coughs and backgr
+> L59: - **Disk**: The default model is 7 GB, Ollama about 3.5 GB on Windows and the rest of her under 1 GB. The 7 GB are 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `51d45459726a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `768c2d8b4789` · [字段定义](../../DATASET.md)*

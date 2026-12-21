@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/open-assistant-org/open-assistant) · [官网](https://open-assistant.org) · 组织维护
 
-**自托管个人 AI 助手：把邮件/日历/文件/笔记统一进对话**
+**自托管的个人 AI 助手：把邮件日历文件笔记接入一个对话界面**
 
-以单个 Docker 容器运行的自托管单用户 AI 助手：协调 agent 将请求路由到 10 个内置专家 agent，通过 165+ 工具操作 Gmail/Outlook 邮件、日历、OneDrive/Nextcloud 文件、Notion 笔记、WhatsApp/Slack 消息及 Playwright 浏览器等集成；支持拖拽分配工具、artifacts 保存、定时任务与远程 MCP 服务器。LLM 后端可选 OpenRouter、Anthropic、Groq 或本地 Ollama/vLLM 离线运行，凭据 Fernet 加密存储。提供 Web UI，许可为 BUSL-1.1。
+以单 Docker 容器运行的自托管 AI 助手，将 LLM 接入用户的邮件、日历、文件、笔记与消息服务。架构分三层：协调 agent 接收请求并分派给 10 个内置专业 agent（研究、写作、文件、浏览等），agent 调用 165+ 工具完成操作；支持自定义 agent、远程 MCP 服务器接入与定时任务。产出以可回访的 HTML artifact 形式保存。单用户设计，凭据以 Fernet 加密存储，数据不出本机。Python 3.11+ 与 FastAPI 实现，Web UI 之外支持 WhatsApp/Slack 双向消息。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 协调 agent + 10 个内置专家 agent、165+ 可拖拽分配的工具
-- Gmail/日历/文件/Notion/WhatsApp/Slack 等集成，各自独立启用
-- 支持远程 MCP 服务器、插件系统与自定义 agent
-- 可选 Ollama/vLLM 完全离线运行，凭据 Fernet 加密
+- 协调 agent + 10 个内置专业 agent + 165+ 可拖拽分配的工具
+- 接入 Gmail/Outlook、日历、OneDrive/Nextcloud、Notion、WhatsApp/Slack 等服务
+- 支持远程 MCP 服务器与自定义 agent 扩展
+- 单容器自托管，凭据 Fernet 加密，定时任务运行
 
 ## 适用场景
 
-- 自托管一个能代我查邮件、订日程、找文件的私人助手
-- 通过 WhatsApp 或 Slack 与助手双向对话（文字/语音/图片）
-- 数据不出自有基础设施地使用 LLM 自动化日常事务
+- 在自己的服务器上用对话界面统一处理邮件、日程与文件
+- 让助手定时执行任务并整理摘要在睡眠期间发生的事
+- 通过 MCP 服务器接入自有工具扩展助手能力
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L19: Most AI chatbots only talk. Open Assistant runs as a single Docker container and plugs your LLM into your **email, 
-> L33: A **coordinator agent** routes each request to the right specialist — research, communication, writing, file handli
-> L53: - 🔓 **No lock-in** — Bring your own brain: OpenRouter, Anthropic, Groq, or run fully offline with Ollama / vLLM.
+> L135: One container, three layers: a coordinator agent understands your request and delegates to specialist agents, whic
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `86b51a43278f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f1d850a2d43f` · [字段定义](../../DATASET.md)*

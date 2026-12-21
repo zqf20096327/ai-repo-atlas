@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/crisandrews/claude-whatsapp) · [官网](https://github.com/crisandrews/claude-whatsapp#quick-setup) · 个人维护
 
-**把 WhatsApp 号码接入 Claude Code 的通道插件**
+**把 WhatsApp 号接入 Claude Code 的消息通道插件**
 
-基于 Baileys 的 WhatsApp 通道插件，运行于 Claude Code 插件生命周期内，将个人 WhatsApp 号码变成可通过消息对话的 Claude Code agent。提供 QR/配对码链路、配对码+白名单+群组门控的访问控制、工具权限请求转发到手机（👍/👎 审批）、本地 SQLite+FTS5 全文检索与导出、默认本地 Whisper 语音转写（99+ 语言，可选 Groq/OpenAI 云端）、媒体自动下载管道，共暴露 52 个 MCP 工具。限制：无 Claude Code 之外的独立安装路径。
+面向 Claude Code 用户的 WhatsApp 通道插件：通过 QR 扫码或配对码绑定 WhatsApp 号码，将消息转给 Claude Code 并回发回复。提供三类访问控制（pairing/allowlist/disabled）、群组 mention 门控、按聊天隔离的历史作用域、权限中继（工具调用在手机上批准）、本地 Whisper 语音转录、媒体文件自动下载、消息索引与导出，共暴露 54 个 MCP 工具。需 Node.js v18+，以 Claude Code 插件市场方式安装。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- QR 扫码或无头服务器配对码两种号码绑定方式
-- 配对码/白名单/群组门控与按聊天的历史隔离作用域
-- 工具权限请求转发至 WhatsApp，用表情回应或回复审批
-- 默认本地 Whisper 语音转写，无需 API key，支持 99+ 语言
-- 消息本地索引（SQLite+FTS5），支持全文检索与 markdown/jsonl/csv 导出
+- QR 扫码/配对码绑定 WhatsApp，支持 headless 服务器
+- 访问控制：allowlist、群组 requireMention、按聊天历史隔离、owner 跨聊天读取
+- 权限中继：Claude 工具调用请求发到 WhatsApp，用 👍 反应或回复批准
+- 本地 Whisper 语音转录（99+ 语言），可选 Groq/OpenAI 云端转录
 
 ## 适用场景
 
-- 通过自己的 WhatsApp 号码随时与 Claude Code agent 对话
-- 远程审批 Claude 的工具运行请求
-- 把 WhatsApp 群组接入带访问控制的 AI 助手
-- 对 WhatsApp 聊天记录做本地检索与导出
+- 在手机 WhatsApp 上直接与自己的 Claude Code agent 对话
+- 通过 WhatsApp 远程批准 agent 的工具调用
+- 管理消息历史检索、全文搜索与聊天导出
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `语音识别` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L21: This plugin fills that gap. It connects your WhatsApp number directly to Claude Code, turning it into a fully funct
-> L199: - Standalone install path (Smithery / non-Claude-Code MCP clients) — the plugin currently runs only inside Claude 
+> L200: The plugin exposes **54 MCP tools** across 12 categories. Each entry below is a single tool — see the docs for arg
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `cd915981c12e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9deba9d0c7aa` · [字段定义](../../DATASET.md)*

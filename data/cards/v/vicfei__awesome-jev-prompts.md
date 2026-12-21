@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/vicfei/awesome-jev-prompts) · 个人维护 · 中文 README
 
-**Jev 类型化决策模型的提问模式与校准笔记策展清单**
+**类型化决策模型（Jev）的问题设计模式清单与引擎选型指南**
 
-面向 Jev 及 System One 兼容引擎（Clef、StartLux、d3、SGLang /v1/decisions 等）的问题设计模式库：收录 60 余条 Choice/Score/Noul 提问模式、反模式与校准笔记，按 10 个类别组织，含 linter 与引擎 cookbook，并提供中英双语版本。条目区分三类来源（官方文档、社区实践、推导实践），附阈值校准指引。另含引用项目排行榜与生态动态（每周自动刷新），提供 Python/TypeScript SDK 快速上手示例。
+面向类型化决策模型（Jev 及 System One 兼容引擎）的策展清单：收录 63 条问题模式与反模式，分 10 个类别（Choice/Score/Noul 模式、路由分诊、护栏验证、上下文压缩、校准评估等），每条含问题模板、阈值接线指引与失败模式。配套引擎选型层（基准图谱 + 场景卡片）与每日刷新的生态排行榜。README 给出 Python/TypeScript SDK 快速开始，提供中英双语版本，采用 CC0 许可。使用前提是具备可访问的类型化决策引擎端点。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 63 条提问模式条目，按 10 类组织（Choice/Score/Noul、路由、护栏、上下文压缩等）
-- 10 条反模式条目与校准/评测指引（阈值拟合、影子模式、版本化问题）
-- 条目分三档来源标注：Documented / Community-observed / Derived practice
-- 引用 62 个 GitHub 项目的自动刷新排行榜与生态周报
+- 63 条问题模式分 10 类，含反模式与校准说明
+- 五引擎同一问题集的可移植性对照（Jev/StartLux/SGLang/Clef/vllm-jev）
+- 基准图谱与每日刷新的生态排行榜（70 个 GitHub 项目）
+- 中英双语，CC0 许可
 
 ## 适用场景
 
-- 为 Jev/System One 引擎设计类型化决策问题
-- 排查决策模型提问措辞的常见反模式
-- 为生产系统的决策阈值做校准与评测
-- 跟踪类型化决策模型生态的引擎与集成动态
+- 为意图路由、工具选择等判断型任务查找可复用的问题模式
+- 在多个决策引擎间迁移问题集时校准阈值
+- 为生产系统设计护栏与验证类判断问题
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > A curated library of question patterns, anti-patterns, and calibration notes for typed decision models — Jev and e
-> L13: Jev returns typed answers — **Choice**, **Score**, **Noul** — with probabilities, in 70–500 ms. It never writes tex
-> L77: ## The library — 63 entries in 10 categories
+> L112: ## The library — 63 entries in 10 categories
+> L156: The patterns above tell you *how to ask*; these tell you *which engine to ask*. No engine wins every scenario — si
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `78399a3715e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `752fb66aabd9` · [字段定义](../../DATASET.md)*

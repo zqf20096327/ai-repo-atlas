@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/scottstirling/pi2llm) · [官网](https://scottstirling.github.io/pi2llm/) · 个人维护
 
-**在 PixInsight 内调用 LLM 的天文摄影处理助手脚本**
+**PixInsight 脚本：接入 LLM 分析天文图像并给处理建议**
 
-以 PixInsight 脚本形式接入本地或云端 LLM，读取所选图像的处理历史、天体测量数据、FITS 头等上下文，让用户在软件内对话式获取下一步处理建议、图像数据解释或成品描述。支持任何 OpenAI 兼容 API 端点（LM Studio、llama.cpp、Ollama、OpenAI、Gemini、Cloudflare AI 等），可选开启视觉分析（将图像转 JPG 以 Base64 发送，超过尺寸上限自动缩放）。配置可保存为 .pi2llm.json 档案；注意 API token 以明文存储在 JSON 文件中。安装方式为下载仓库 zip 并通过 PixInsight 的 Feature Scripts 添加。
+以 PJSR 脚本形式将本地或云端 LLM 接入 PixInsight 工作区，读取选中图像的元数据、测量数据、FITS 头与实时处理历史，向 OpenAI 兼容 API 发送请求，返回下一步处理建议、图像数据解释与成品描述；2.0 版支持将非线性图像快照缩放后发给视觉模型做分析。通过 Feature Scripts 手动注册运行，需自备 LLM 服务端；API token 以明文保存在配置 JSON 中。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 读取图像处理历史、天体测量数据、FITS 头生成上下文感知的对话
-- 可选视觉分析：图像转 JPG Base64 发送，超限自动缩放（2048 像素上限）
-- 可连接任何 OpenAI 兼容 API（本地 LM Studio/llama.cpp/Ollama 或云端）
-- 配置档案保存/加载（.pi2llm.json），便于切换 LLM 提供商
+- 读取图像元数据、天测数据、FITS 头与处理历史构建上下文
+- 支持 OpenAI 兼容 API 端点的本地/云端 LLM 配置
+- 视觉分析：图像快照 Base64 编码后随 JSON POST 发送（可按需缩放）
+- 配置可保存/加载为 .pi2llm.json 文件
 
 ## 适用场景
 
-- 在 PixInsight 中询问当前图像的下一步处理建议
-- 让 LLM 解读图像数据与处理历史
-- 为成品天文照片生成发布用描述文字
+- 在天文图像处理中获得针对当前图像的下一步操作建议
+- 为完成的深空作品生成目标与处理流程描述
+- 用视觉模型分析非线性图像的处理效果
 
 ## 场景标签
 
-`聊天机器人` `AI 写作` · 领域:对话与助手
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: **LLM Assistant for PixInsight** is a script that integrates a local or cloud-based Large Language Model (LLM) direc
-> L39: * **Interactive Chat UI:** A modal (as required for PixInsight Scripts) dialog supporting conversation with an LLM 
 > L53: 2. **An LLM Server (Local or Cloud):** You must have access to an LLM that provides an OpenAI-compatible API endpoi
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7c46147971b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `12c839f796da` · [字段定义](../../DATASET.md)*

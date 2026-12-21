@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/alacritree/alacritree) · 个人维护
 
-**把 Git worktree 变成工作区的原生终端（Alacritty 分叉）**
+**面向开发者的 Git worktree 工作区终端，基于 Alacritty 分叉**
 
-基于 Alacritty 的原生终端分叉，围绕 Git worktree 提供项目侧栏、每工作区独立会话、Git 状态面板、工作区 Markdown 草稿板等能力，兼容 alacritty.toml 配置。为 AI agent 设计：新 worktree 复制 CLAUDE.md/AGENTS.md/.cursor/ 等助手配置，草稿板可经 MCP 被 agent 读取，内置 stdio MCP 服务器与 CLI 供 agent 列项目、开会话、输入与读屏；不捆绑 agent、无遥测。提供 Linux/macOS/Windows 发布包、AUR/brew/scoop/脚本安装及源码编译，Windows 支持 WSL 项目。
+基于 Alacritty 终端模拟器的原生终端分叉，将 Git worktree 作为一级工作区：侧栏列出项目与 worktree、每个 worktree 独立会话、右侧 Git 状态面板、每工作区 Markdown 草稿本。围绕 AI agent 协作：新 worktree 复制 CLAUDE.md/AGENTS.md 等助手配置，提供 stdio MCP 服务器与 CLI，让 LLM agent 列项目、开 shell、输入文本、读取屏幕输出。提供 Linux/macOS/Windows 预编译包，兼容 alacritty.toml 配置，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Git worktree 一级工作区：侧栏管理、每工作区独立终端会话
-- stdio MCP 服务器 + CLI，agent 可创建 worktree、向终端输入并读取屏幕
-- 新 worktree 自动复制 CLAUDE.md/AGENTS.md/.cursor/ 等 AI 助手配置
-- 工作区草稿板 Markdown 编辑器，agent 经 MCP 读取
+- worktree 侧栏管理，每个工作区独立持久终端会话
+- MCP 服务器与 CLI：agent 可创建 worktree、操作并读取终端屏幕
+- 兼容 alacritty.toml，深层合并 alacritree.toml 扩展配置
+- 提供 Linux/macOS/Windows 预编译二进制与多包管理器安装
 
 ## 适用场景
 
-- 在多个 worktree 间切换并保持各自的终端会话
-- 让 LLM agent 经 MCP 控制终端：开会话、输入命令、读输出、查 Git 状态
-- 多分支并行开发时保持各分支的 AI 助手配置一致
+- 按 worktree 并行管理多个功能分支的开发会话
+- 让 Claude Code 等 agent 通过 MCP 驱动终端执行任务
+- 在 Windows 上运行 WSL 发行版内的项目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  A native terminal that turns Git worktrees into first-class workspaces, built on Alacritty.
-> L18: - **Scriptable.** An MCP server and a CLI create worktrees, open sessions, type into them and read their screens fr
+> L121: Alacritree can be driven by an LLM agent over the Model Context Protocol. `alacritree mcp` starts a stdio MCP serv
 > L20: No Chromium, no bundled agents, no telemetry. No company behind it, and there never will be.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6cceaf9c7d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `396d1f41680c` · [字段定义](../../DATASET.md)*

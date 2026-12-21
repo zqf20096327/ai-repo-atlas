@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/6Morpheus6/Agent_Smith-Reloaded) · 个人维护
 
-**本地优先的桌面自主编程 agent，接本地模型无需 API key**
+**本地运行的桌面 AI 编码 agent，无需 API key**
 
-基于 Electron 的桌面 AI 编程助手，面向消费级硬件（32GB VRAM 版本）：通过 LM Studio 本地服务器运行 Gemma、Qwen 等 7B–35B 模型，无需云端 API key。核心机制为三模式隔离（Chat/Agent/Code）、任务自动路由分类器、多轮 Code Mode 循环（探索→计划→写入→验证）、字节级 changeLedger 记录与一键 Revert All 回滚、Git worktree 隔离，以及路径防护、命令黑名单等安全栏栅。内置 all-MiniLM-L6-v2 嵌入模型做本地语义记忆，支持二维码远程手机监控与插件系统。VRAM 低于 32GB 用户需用不含编程管线的 resurrected 版本。
+基于 Electron 的桌面编码助手，将本地托管的语言模型（7B–35B）接入自主编码流程：读取工作区、生成执行计划、编辑文件、运行 shell 命令并自验证，输出可视化 diff，全部在本机运行。核心机制包括记录每次文件变更的 changeLedger 与一键 Revert All、Git worktree 隔离、路径逃逸拦截与命令黑名单。前置依赖 LM Studio 本地服务器与 Node.js；显存低于 32GB 可用不含编码管线的 Agent Smith Resurrected 版本。
 
 ## 筛选速览
 
@@ -14,27 +14,26 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Code Mode 多轮自主循环：计划、实现、自校验、验证变更
-- changeLedger 记录所有文件改动，支持一键字节级 Revert All
-- 通过 LM Studio 运行本地模型（Gemma/Qwen 等 7B–35B），无需 API key
-- 内置 all-MiniLM-L6-v2 本地嵌入模型提供零配置语义记忆
+- 自主 Code Mode 多轮 agent 循环：Explore→Plan→Write→Verify 阶段门
+- changeLedger 记录每次文件变更，支持字节级一键 Revert All
+- Git worktree 隔离运行有风险的构建
+- 内置 all-MiniLM-L6-v2 嵌入模型在 CPU 上进程内运行
 
 ## 适用场景
 
-- 在本机让本地模型自主完成代码修改、bug 修复并自验证
-- 通过可视化 diff 与一键回滚审查 agent 改动，保证工作区安全
-- 用手机扫码远程监控构建过程并下载主机文件
-- 在隔离的 Git worktree 中试验性构建而不影响主分支
+- 断网环境下让本地模型自主完成模块编写与 bug 修复
+- 修改代码后逐条审查 diff，不满意一键整体回滚
+- 通过手机扫码在局域网/隧道远程监控构建进程并下载主机文件
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+ · 领域:开发工具/AI 编码助手
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `40f609868252` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ad2b37213603` · [字段定义](../../DATASET.md)*

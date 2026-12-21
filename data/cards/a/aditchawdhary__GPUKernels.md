@@ -2,15 +2,15 @@
 
 ⭐ 21 · Cuda · 推送 2026-12-15 · [GitHub](https://github.com/aditchawdhary/GPUKernels) · 个人维护
 
-**CUDA C++ GPU 内核学习实现集：覆盖注意力/GEMM/卷积**
+**CUDA GPU 内核实现与原理学习集，覆盖注意力与 GEMM**
 
-一组 CUDA C++ 编写的 GPU 内核实现集合，主题涵盖并行算法基础、深度学习算子、transformer 架构与 LLM 推理优化，包括注意力、GEMM、卷积、融合算子等。README 以逐主题讲解形式组织，如内置变量（threadIdx/blockIdx/blockDim/gridDim）的语义与启动配置、矩阵乘法等，配有 cuda 代码片段与图示。面向学习 CUDA 与 GPU 高性能计算实现的开发者。
+以笔记加代码的形式收录 CUDA C++ GPU 内核实现，主题覆盖并行算法基础、深度学习原语、Transformer 架构与 LLM 推理优化；README 内含 CUDA 内置变量（threadIdx/blockIdx/blockDim/gridDim/warpSize）的行为说明与代码示例，以及矩阵乘法、注意力等实现目录，并附 Anthropic、Modal 的行业与研究博客链接。面向希望理解 GPU 编程与算子实现的读者，README 未提供安装或构建步骤。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- CUDA 内核实现覆盖 attention、GEMM、卷积、融合算子
-- 讲解内置变量（threadIdx/blockIdx/blockDim/gridDim）与启动配置
-- 主题包含 LLM 推理优化与 Flash Attention
+- 讲解 CUDA 内置变量（threadIdx/blockIdx 等）的语义与启动配置关系
+- 覆盖 attention、GEMM、卷积、融合算子等内核实现
+- 汇总 Anthropic 与 Modal 的 CUDA/Flash Attention 博客资源
 
 ## 适用场景
 
-- 学习 CUDA 并行编程与 GPU 内核编写
-- 参考注意力与 GEMM 等算子的 CUDA 实现
-- 了解 LLM 推理优化相关的内核技术
+- 学习 CUDA 编程的内置变量与线程组织
+- 查阅矩阵乘法与注意力算子的 CUDA 实现
+- 按博客清单延伸阅读 GPU 推理优化资料
 
 ## 场景标签
 
@@ -36,7 +36,9 @@
 
 ## 证据(README 行号)
 
+> L5: - CUDA provides built-in variables automatically inside device code. They are read-only (you cannot assign/write val
 > L40: ## Matrix Multiplication
+> L42: ## Industry blogs and Research blogs
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `537fef62866e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7f131d101cbf` · [字段定义](../../DATASET.md)*

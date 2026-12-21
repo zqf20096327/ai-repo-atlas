@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sandeep-miriyala/job-finder) · [官网](https://sandeep-miriyala.github.io/job-finder/) · 个人维护
 
-**Rust 求职代理：定时搜索职位、评分并生成求职信**
+**给求职者的 AI 职位搜索代理：评分、求职信与追踪面板**
 
-一个运行在 GitHub Actions 上的 Rust 代理，每天四次通过 Groq 网络搜索在 LinkedIn、Naukri、Indeed、Glassdoor 等公开索引页面中查找职位，去重并过滤超过 10 天的旧帖；按 profile.json 中的技能以关键词加 Groq AI 打分并给出缺失技能，对 60 分以上职位生成求职信；结果发布为 GitHub Pages 上的 PWA 仪表盘，可离线安装并跟踪投递状态。申请由用户本人完成，代理不登录任何招聘网站。许可证为 CC BY-NC 4.0，非开源。
+以 Rust 编写的定时职位代理，每天 4 次（约 10/13/16/20 点 IST）在 GitHub Actions 上运行：通过 Groq web search 检索 LinkedIn、Naukri、Indeed 等公开索引的职位与 HR 招聘帖，去重并剔除超过 10 天的旧帖，按用户 profile.json 中的技能（关键词+Groq AI）对职位评分并给出缺失技能，为 60 分以上职位生成求职信/申请邮件，另聚合 Google News RSS 生成 AI 新闻简报。结果发布到 GitHub Pages 的 PWA 仪表盘，可安装并离线使用，支持状态追踪与简历附件邮件。用户自行投递，代理不登录任何网站或代为申请。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- GitHub Actions 定时运行，免费部署于 GitHub Pages
-- Groq 网络搜索职位并按个人技能评分，附理由与缺失技能
-- 为高分职位生成求职信/申请邮件
-- 可安装 PWA 仪表盘，离线可用并跟踪投递状态
+- 每天 4 个时槽定时运行的 Rust 代理，靠每小时 cron 检查补跑被跳过的时槽
+- Groq web search 检索 12+ 求职门户与 LinkedIn HR 招聘帖，不调用招聘站 API、不抓取登录页面
+- 按用户技能评分（附原因与缺失技能），60+ 分自动生成求职信并可携简历从邮件应用发送
+- GitHub Pages 上的可安装 PWA 仪表盘，离线可用，追踪投递/面试/Offer 状态
 
 ## 适用场景
 
-- 每天自动汇总多个招聘网站的公开职位并按匹配度排序
-- 为匹配度高的职位快速生成可发送的求职信
-- 在浏览器中以看板方式跟踪申请、面试与 offer 状态
+- 每天定时收到按我的技能评分的印度市场职位清单
+- 为高分职位快速生成求职信并附带简历发邮件
+- 用面板追踪每份申请的投递、面试与 Offer 状态
+- 顺便看按公司和国家过滤的 AI 行业新闻简报
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: Four times a day (around 10 AM, 1 PM, 4 PM and 8 PM IST) a GitHub Action runs a **Rust** agent that:
-> L9: 3. Scores every new job against your profile (keywords + Groq AI) with a reason and missing skills.
-> L10: 4. Writes a **cover letter / application email** for the best new jobs (score 60+), and picks up a **recruiter emai
+> L13: Four times a day (around 10 AM, 1 PM, 4 PM and 8 PM IST) a GitHub Action runs a **Rust** agent that:
+> L17: 3. Scores every new job against your profile (keywords + Groq AI) with a reason and missing skills.
+> L18: 4. Writes a **cover letter / application email** for the best new jobs (score 60+), and picks up a **recruiter emai
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `083f71cd2e9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2cc14bee846a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · C · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ariannamethod/ariannamethod.ai) · [官网](https://ariannamethod.com) · 组织维护
 
-**用纯 C 定义、训练与运行 transformer 的编程语言**
+**用纯 C 定义、训练和运行 transformer 的编程语言**
 
-AML 是以 C 实现的机器学习语言，提供数组、矩阵、autograd、异步与注意力等原语，每条命令映射到具体 C 操作。核心为两个 C 文件（libaml.a），不含 Python/PyTorch 依赖。自带 Janus 参考架构（Content/RRPRAM/Echo 三路注意力、字段记忆、反向自动微分），附 176M 参数模型训练结果与三个 SFT voice。推理可链接 Go 编写的 Yent 引擎加载 GGUF 模型。通过 git clone 后 make 构建，BLAS、CUDA、NoTorch 为可选后端；未提供 pip/docker 安装途径。
+AML 是一种以纯 C 实现的机器学习语言，命令映射到具体 C 操作，覆盖数组、矩阵、autograd、异步与因果注意力；内置 Janus transformer 架构（Content/RRPRAM/Echo 三路注意力与场叠加），提供 176M 参考模型与三个 SFT voice，训练结果附 val bpb 指标。核心为两个 C 文件（libaml.a），无 Python/PyTorch 依赖；BLAS/Accelerate 与 CUDA 为可选后端，Go 推理引擎与 NoTorch 桥接亦可选。需 make 编译安装，README 要求先阅读其宣言与可接受使用政策。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ AML 是以 C 实现的机器学习语言，提供数组、矩阵、autograd、�
 
 ## 能力要点
 
-- 核心为两个 C 文件，标量路径零外部依赖（仅 libc/libm/libpthread）
-- Janus 架构：三路注意力加字段记忆，176M 模型附训练指标
-- 可选 BLAS/CUDA/cuBLAS 后端与 NoTorch 桥接
-- Go 推理引擎封装为 C 共享库，支持 GGUF 模型加载
+- 核心为两个 C 文件，550 个基线运行时测试
+- Janus 架构：三路注意力、场叠加、反向 autodiff
+- 可选 CUDA/cuBLAS、BLAS、NoTorch、Go 推理后端
+- make install 支持 /usr/local 等前缀系统安装
 
 ## 适用场景
 
-- 在无 Python/PyTorch 环境下定义并训练 transformer
-- 从源码构建工具链并运行 AML 程序
-- 加载 GGUF 模型做本地文本生成
+- 在无 Python/PyTorch 环境中训练小型 transformer
+- 通过 PROPHECY/VELOCITY 等命令在推理时操控 logits
+- 加载 GGUF 模型进行生产推理
+- 在 C 项目中直接链接 libaml.a 嵌入模型能力
 
 ## 场景标签
 
-`微调` `模型训练` `推理引擎` · 领域:训练与推理
+`微调` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: A complete machine learning language. AML defines, trains, and runs transformers with integrated field physics — ar
 > L13: Two core files, with 550 baseline runtime tests and dedicated compiler, module, and text suites. A transformer arch
-> L111: git clone https://github.com/ariannamethod/ariannamethod.ai
+> L87: GENERATE "What is resonance?" MAX_TOKENS 100
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `796d86801dcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `5550dbd2926b` · [字段定义](../../DATASET.md)*

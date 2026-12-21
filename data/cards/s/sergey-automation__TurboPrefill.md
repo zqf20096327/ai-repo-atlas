@@ -2,9 +2,9 @@
 
 ⭐ 19 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sergey-automation/TurboPrefill) · 个人维护
 
-**llama.cpp 多 GPU 长上下文 prefill 调度加速补丁**
+**为 llama.cpp 多 GPU 层切模式加速长上下文 prefill 的调度优化**
 
-以 llama.cpp 文件覆盖层（file overlay）与基准脚本形式提供的 proof-of-concept：实现 Intra-Prompt Pipeline Scheduling，在多 GPU layer-split 模式下让多个 ubatch 同时在流水线中活跃，减少 GPU 空转，仅改变调度顺序，不修改模型权重与计算结果，输出与原路径一致。适用范围限定于长上下文 prefill；decode、单 GPU、embedding、非 layer-split 等工作负载仍走标准路径。README 公布多组 NVIDIA 显卡上的吞吐对比数据，另发布针对 ik_llama.cpp 的版本；新版本适配、ROCm 开发等不在 MIT 公开版内，并在寻找商业化合作。
+以 llama.cpp 文件覆盖层加辅助脚本的形式提供，通过改执行调度而非模型计算来加速多 GPU 系统上的 prefill，不改变推理结果与数学正确性；仅当内置流水线并行在 prefill 中出现 GPU 闲置（锯齿模式）时由 llama-context.cpp 中的调度器分派启用，其余负载走标准执行路径。公开版基于特定 llama.cpp 提交版本，新版本适配、ROCm 优化与特定模型验证不在 MIT 公开范围内，项目寻求商业化合作伙伴。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 仅改变调度策略，不改模型权重与计算，输出一致
-- 覆盖层以 TurboPrefill=1 开关激活，不修改原代码路径，不匹配工作负载自动回落标准调度
-- 降低对卡间带宽要求（基于 split_mode=layer，相对 -sm tensor 理论差距最高 320×）
-- 同时提供 llama.cpp 与 ik_llama.cpp 两个版本的发布
+- 以执行调度（Intra-Prompt Pipeline Scheduling）实现 prefill 加速，不改模型计算
+- 基于 split_mode=layer 运行，对 GPU 间通信带宽要求低于 tensor 模式
+- 支持多用户负载、VLM 与 MTP 模型，提供多个 llama.cpp 版本的现成 fork
+- 带 llama-server 基准测试脚本与多 GPU 配置的基准数据表
 
 ## 适用场景
 
-- 多 GPU layer-split 下长提示词（数万 token）的 prefill 吞吐提升
-- 卡间带宽受限（如 PCIe 老旧链路）的多卡推理环境
-- 多用户 llama-server 场景中的长上下文请求处理
+- 在多 GPU（层切模式）上跑本地长上下文推理时降低 prefill 耗时
+- GPU 间互连带宽受限（PCIe 等）的多卡推理环境
+- 多用户 llama-server 场景下提高整体吞吐
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: This repository contains a file overlay for llama.cpp and helper scripts for running `llama-server` benchmarks.
-> L17: TurboPrefill is the first public proof-of-concept implementation of Intra-Prompt Pipeline Scheduling for Multi-GPU 
-> L148: TurboPrefill does not modify model weights, computations, or inference results. Only the execution order of prefil
+> L3: **Multi-GPU prefill acceleration for llama.cpp** (MIT License)
+> L20: This repository contains a file overlay for llama.cpp and helper scripts for running `llama-server` benchmarks.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `f6f4b54aa108` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `68ef6fea149a` · [字段定义](../../DATASET.md)*

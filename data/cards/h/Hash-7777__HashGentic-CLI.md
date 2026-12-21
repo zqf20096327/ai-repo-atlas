@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hash-7777/HashGentic-CLI) · [官网](https://hashcortx.com) · 个人维护
 
-**终端里的 Rust 编码 agent：本地优先，改代码前先询问**
+**Rust 终端编码 agent：本地/云模型审查补丁并跑测试**
 
-单文件 Rust 二进制的终端编码 agent，覆盖 Linux/macOS/Windows 的 Intel 与 ARM，无需 Node、Python 或运行时。工作机制：变更文件前请求确认（四级权限、编译期内置 blocklist、macOS/Linux 沙箱、/undo），以用户自己的测试通过作为完成判定。模型经 Ollama 或 LM Studio 本地运行，或以 key 接入十个云 provider，一个不可用时由备份接管；还可处理 Word/Excel/PDF 等文件并查看本机状态。MIT 许可，无付费层。
+以单个编译可执行文件形式提供的终端 coding agent：在项目中按清单规划任务、生成补丁并请求确认，可启用编辑后自动运行项目测试并回读结果；支持 /model 切换本地或云模型、/project 授予文件访问、/tracker 保存计划。附带动图合成（Chromium 导出 GIF/PNG，FFmpeg 编码）、离线配音（四种语言的内置语音引擎，输出 WAV）与文档/表格/图片检查等终端工具。项目命令依赖各系统沙箱机制。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单编译二进制，无 Node/Python/运行时依赖，安装器校验 checksum
-- 以用户自身测试通过并点名验证命令作为完成标准，否则标记 Not proven
-- 本地模型经 Ollama/LM Studio，或接入十个云 provider 并支持备份切换
-- 变更前询问、编译期内置 blocklist、macOS/Linux 沙箱与 /undo
+- 手动模式先展示 diff 再接受编辑，可自动运行项目测试并 /undo
+- 本地或云模型可切换，云模型会收到共享上下文
+- 本地画布合成动图，经 Chromium 导出、FFmpeg 编码
+- 内置离线语音引擎支持四种语言与 delivery cues，无需模型或账号
 
 ## 适用场景
 
-- 在终端里让 agent 修复失败测试并生成缺失函数
-- 用本地模型离线编辑代码，代码不上传第三方服务器
-- 需要变更确认与沙箱保护的受控开发环境
+- 在终端里让 agent 复现 bug、生成补丁并运行测试验证
+- 离线环境下用本地模型处理代码任务
+- 为发布生成短视频/动图与配乐旁白
+- 用 /tracker 跟踪多步项目计划与文件访问记录
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: ### The coding agent for your terminal, written in Rust. Proven by your own tests.
-> L30:  Any model Free local models through Ollama or LM Studio, or ten cloud providers with your key. A backup takes over
-> L29:  Proven, not promised Done means your own tests pass, and it names the command that proved it. If they still fail, 
+> L3: **Review the patch and run your tests in one terminal. Choose a local model or a cloud provider.**
+> L53: Run `hashgentic` for chat or `hashgentic -C .` in a project folder. Choose a model with `/model`. A cloud provider 
+> L76: For longer jobs, follow the checklist above the prompt. The agent adjusts its tools and planning guidance to the ta
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `12f1c70df661` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c94bfb9ae20b` · [字段定义](../../DATASET.md)*

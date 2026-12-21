@@ -2,9 +2,9 @@
 
 ⭐ 19 · Dockerfile · GPL-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tgagor/docker-gemini-cli) · [官网](https://gagor.pro/2025/10/running-gemini-cli-in-a-docker-container/) · 个人维护
 
-**将 Gemini CLI 封装为 Docker 镜像，免装 Node.js 即可运行**
+**将 Gemini CLI 封装为 Docker 镜像的运行方案**
 
-把 Google Gemini CLI 打包为自动更新的 Docker 镜像，用户无需在本机安装 Node.js 及其依赖。推荐通过 shell 函数使用：挂载当前目录为工作区、挂载 ~/.gemini 保留配置、匹配 UID/GID 避免文件权限问题。提供 Node.js 默认变体（linux/amd64、arm64、arm/v7）与 Bun 变体（仅 amd64/arm64），并带 alpine 基础镜像标签；镜像自动做漏洞扫描。也可直接用 docker run 运行。
+该仓库将 Google 的 Gemini CLI 打包为自动更新的 Docker 镜像，使用户无需在本机安装 Node.js 及其依赖即可运行 Gemini CLI。README 提供推荐的 shell 函数封装方式（处理目录挂载、权限映射与 TTY 交互）、直接 docker run 用法、Node.js 与 Bun 两种运行时变体，以及 Docker Hub 上的多版本标签；镜像自动进行漏洞扫描，支持 linux/amd64、arm64 与 arm/v7 架构。前提是本机需已安装并运行 Docker。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自动更新的 Gemini CLI Docker 镜像，免装 Node.js
-- 推荐 shell 函数封装：目录/配置挂载与 UID/GID 权限匹配
-- Node.js 与 Bun 两种运行时变体，含 alpine 标签
-- 镜像自动扫描漏洞
+- 无需本机安装 Node.js，通过 Docker 运行 Gemini CLI
+- 提供 shell 函数封装，自动处理挂载、权限与 TTY
+- 支持 Node.js 与 Bun 两种运行时变体
+- 镜像自动漏洞扫描，多架构与多版本标签
 
 ## 适用场景
 
-- 不想在系统里安装 Node.js 又想用 Gemini CLI
-- 在隔离容器中运行 Gemini CLI 保持环境干净
-- 跨 amd64/arm64/armv7 设备运行同一 CLI 环境
+- 在不想污染本地环境的机器上使用 Gemini CLI
+- 在多架构设备（amd64/arm64/armv7）上运行 Gemini CLI
+- 通过容器隔离方式管理和更新 Gemini CLI 版本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/容器化
 
 ## 证据(README 行号)
 
 > L3: A convenient and isolated way to run the Gemini CLI without needing to install Node.js or its dependencies on your l
-> L13: * Docker must be installed and running on your system.
+> L51: - **Node.js** (default): Available on `linux/amd64`, `linux/arm64`, and `linux/arm/v7`. Use standard tags like `lat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `fd444cac78bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3b3fb5732c68` · [字段定义](../../DATASET.md)*

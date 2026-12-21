@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/pgen0x/azimuth) · 个人维护
 
-**给 AI 交易代理的集中流动性池信号守护进程（Solana/Robinhood Chain）**
+**为 AI 交易代理筛选 Solana/Robinhood Chain 流动性池的信号守护进程**
 
-Go 编写的守护进程，持续监听 Meteora DLMM（Solana）与 Uniswap v3/v4（Robinhood Chain）的集中流动性池，经多层质量门（TVL、fee/TVL、市值、持有人、筹码集中度、铸币/冻结权限等）筛选后，以 HMAC 签名 webhook 把每轮全部合格池批量推送给构建于 Hermes 的 AI 交易代理，由其排序并部署。Solana 侧含自动退出监控（止损、追踪止盈、出区间平仓）；Robinhood Chain 侧退出循环默认禁用。声明交易真实资金、风险自担。通过 install.sh 一键安装并接入 Hermes profile。
+Go 守护进程，持续轮询 Meteora DLMM 与 Uniswap v3/v4 的流动性池发现 API，经多层风险门槛筛选后，以 HMAC 签名的 webhook 把整批候选池交给基于 Hermes 的 AI 交易代理排名与部署。提供四种 Solana 筛选模式与四种 Robinhood Chain 模式、0–100 信念评分、PVP 同名代币检测、部署结果的达尔文式权重学习回路，以及配套 dlmm_monitor.py 退出管理脚本与只读仪表盘。需自行部署 Hermes 代理与受资金的钱包，默认 DRY_RUN，操作真实资金。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Go 编写的守护进程，持续监听 Meteora DLMM（Solana）与 Uniswap v3/v
 
 ## 能力要点
 
-- 持续轮询发现 API 而非定时快照，每周期批量推送全部合格池
-- Solana 四种筛选模式（casual/multiday/turnover/pulse）+ Robinhood Chain 四种（fresh/mature/ladder/usdg-ladder）
-- 分层风险门控 + 0-100 Degen Score 信念评分 + PVP 同名币竞争检测
-- 学习闭环：部署快照、结果日志与信号权重 darwinian 调整；Redis 可选去重存储
+- 持续轮询池发现 API 并批量 HMAC 签名信号，非定时快照
+- 四种 Solana 与四种 Robinhood Chain 筛选模式，独立阈值与仓位预算
+- 部署/平仓日志构成学习回路，动态调整信号权重
+- 内置 DRY_RUN 安全门与 doctor 诊断命令
 
 ## 适用场景
 
-- 让 AI 交易代理从批量候选池中自主挑选并部署 LP 仓位
-- 自动化运行 Meteora DLMM 做市策略并管理退出
-- 在 Robinhood Chain 上接收 Uniswap v3/v4 池的筛选信号
+- 为 Meteora DLMM 自动筛选并入场 LP 池
+- 让 Hermes AI 代理在整批候选池中排名选优
+- Robinhood Chain 上 Uniswap v3/v4 池的信号筛选与监控
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Go 编写的守护进程，持续监听 Meteora DLMM（Solana）与 Uniswap v3/v
 
 ## 证据(README 行号)
 
-> L10: **Azimuth** is a Go daemon that watches concentrated-liquidity pools across two
-> L13: and hands an **AI trading agent** (built on
-> L93:     A["azimuth (this Go daemon)<br/>poll → screen → dedup"] -->|"HMAC-signed POST /webhooks/dlmm-signal<br/>(batch 
+> L3: # Azimuth — Concentrated-Liquidity Pool Signal Daemon for AI Agents
+> L15: and hands an **AI trading agent** (built on
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ed63a1626407` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4cde605ede10` · [字段定义](../../DATASET.md)*

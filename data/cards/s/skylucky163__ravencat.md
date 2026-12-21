@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/skylucky163/ravencat) · 个人维护 · 中文 README
 
-**面向个人的 Android 多模型 AI 对话客户端**
+**开源 Android 多模型 AI 聊天客户端：单人及群聊对话**
 
-开源 Android 应用，把可配置的模型服务、单聊与多 AI 群聊整合在一起；每个 AI 可设置名称、人格与模型，聊天记录与设置存储在本地。基于 React Native、Expo、TypeScript 与 SQLite 构建，含语音/视频通话、悬浮窗交互、定时任务、备份恢复与 MCP 外部工具。不内置任何模型服务或 API key，需自行配置。支持 Android 13+，无 iOS 版本；由个人维护，仍在开发中。
+基于 React Native、Expo、TypeScript 与 SQLite 的 Android 客户端，将可配置的模型服务、单聊与多 AI 群聊整合于一个应用；每个 AI 可单独设置名称、人设与模型，对话与设置本地存储。功能包括语音/视频通话、悬浮窗交互、定时任务与主动消息、备忘录等日常功能、外部 MCP 工具权限管理及本地备份恢复。应用不内置模型服务或 API key，用户需自行配置。项目为个人维护，README 说明跨设备恢复等行为仍需更多真机验证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单聊与多 AI 群聊，每个 AI 可配置名称、人格与模型
-- 可配置语音识别与合成的语音/视频通话，及悬浮窗交互
-- 支持 MCP 外部工具、定时任务与主动消息
-- 聊天、媒体与设置的本地备份与恢复
+- 多 AI 群聊与单聊，每个 AI 独立人设与模型配置
+- 可配置语音识别与语音合成的语音/视频通话
+- 定时任务与后台主动消息、悬浮窗快捷交互
+- 对话/媒体/设置本地存储与本地备份恢复
 
 ## 适用场景
 
-- 在 Android 手机上与多个自配置的 AI 模型分别或同群对话
-- 以语音或视频方式与 AI 通话
-- 让 AI 执行定时任务并主动发送消息
+- 在一部 Android 手机上同时与多个 AI 模型聊天
+- 组建多个 AI 参与的群聊对话
+- 给 AI 设置人设与记忆后作为日常陪伴使用
+- 通过悬浮窗在其他应用上快速与 AI 交互
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **An open-source Android client for multi-model AI conversations.**
 > L7: RavenCat brings configurable model services, individual chats, and multi-AI group conversations into one Android app
-> L21: - **Individual and group chats**: manage multiple AIs, send text, images, files, and voice messages, and use quoted
+> L35: RavenCat does not include free model services or API keys. Configure your own model services in the app; calls, tra
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `329cb2e41ebc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3413beec4d51` · [字段定义](../../DATASET.md)*

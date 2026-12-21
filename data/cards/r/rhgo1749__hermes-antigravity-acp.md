@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
 
-**将 Google 官方 Antigravity ACP 服务器接入 Hermes Agent 的模型提供插件**
+**让 Hermes Agent 通过 ACP 使用官方 Antigravity 服务器的模型提供插件**
 
-该插件通过标准 ACP v1 JSON-RPC over stdio，把 Google 官方 Antigravity ACP 服务器作为 Hermes Agent 的模型提供方，无需补丁 Hermes Core 或重写私有传输。默认 Parked-MCP 引擎将工具执行保留在 Hermes 侧并维护 ACP 会话，Replay 引擎可显式启用。提供跨平台安装器：从 dl.google.com 下载发布者固定的官方服务器，提取前做 SHA-256 校验，支持独立安装与 Hermes 插件目录两条路径。声明为独立项目，不隶属 Google，不再分发其专有二进制或复制 OAuth 凭据。
+将 Google 官方 Antigravity ACP 服务器接入 Hermes Agent 作为模型 provider 的插件，通过标准 ACP v1 JSON-RPC over stdio 通信。默认 Parked-MCP 引擎将工具执行保留在 Hermes 侧并保持官方 ACP 会话，可选 Replay 引擎；支持服务器广播的实时模型发现、会话延续、按会话隔离，以及通过配置项合并 -low/-medium/-high 等模型档位行。提供 git clone 后脚本安装与 Hermes 插件目录两条安装路径；README 声明 v0.13.6 尚无已发布的端到端认证与推理验证结果，并提示个人 Antigravity OAuth 的第三方使用受 Google 条款限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 ACP v1 JSON-RPC over stdio 接入官方 Antigravity 服务器，无需 Hermes Core 补丁
-- 默认 Parked-MCP 引擎：工具执行停驻于 Hermes，保留官方 ACP 会话；Replay 引擎显式启用
-- 模型发现基于服务器实时通告的 ID，无内置猜测清单；会话连续性覆盖委托子会话
-- 跨平台安装器：发布者固定下载、SHA-256 校验、明确生命周期管理、无自更新
+- 通过 ACP v1 JSON-RPC over stdio 接入官方 Antigravity 服务器，无需修改 Hermes Core
+- Parked-MCP（默认）与 Replay（显式启用）双引擎，模型档位折叠与隔离会话
+- 实时模型发现，模型 ID 由服务器广播而非内置清单
+- 安装脚本校验发布方 SHA-256，不重分发二进制、不自动更新
 
 ## 适用场景
 
-- 在 Hermes Agent 中通过官方 Antigravity 服务器使用模型
-- 希望工具调用在 Hermes 本地执行并保持 ACP 会话连续
-- 需要在 Linux/macOS/Windows 上以固定版本管理官方服务器安装与卸载
+- 在 Hermes Agent 中切换使用 Antigravity 服务器广播的模型
+- 需要在 Hermes 侧执行工具同时保持 ACP 官方会话的工作流
+- 按配置管理会话超时、预热、限流重试等运行参数
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Use Google's **official Antigravity ACP server** as a model provider for
+> L8: Hermes Agent, through standard
 > L12: The default **Parked-MCP** engine keeps tool execution in Hermes while
-> L133: ### Engines: Parked-MCP (default) and Replay (selectable)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `434922099678` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `627448192364` · [字段定义](../../DATASET.md)*

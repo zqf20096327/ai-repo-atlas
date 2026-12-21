@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/wangyuahn/nori-code) · 个人维护 · 中文 README
 
-**面向持久多 agent 团队的编码助手（CLI/TUI + Electron 桌面）**
+**多 agent 编码助手工作区：Manager 分派任务会话并跟进完成**
 
-从 Kimi Code CLI（MIT）fork 的编码 agent 工作区：Nori Code 为终端 CLI/TUI，Nori Work 为 Electron 桌面端。核心机制是 Team Engineering——通过 TeamCreate 建立常设部门树（深度默认 2 最大 5），先 Discuss 后 Assign，讨论期间写文件与 shell 工具对全员禁用；成员间用 TeamChat/TeamDM 通信，会话以 parent_session_id 构成可挂载的森林。兼容任意 OpenAI 兼容提供商，支持 MCP、Skills、Obsidian 兼容记忆库。README 自称早期项目，LSP 与 Git 功能被作者描述为毛坯，v2 已删除 SubAgent 派发路径。
+基于 Kimi Code CLI (MIT) fork 的编码 agent 工作区，含两个产品形态：Nori Code（终端 CLI/TUI）与 Nori Work（Web 与 Electron 工作区）。核心机制是常驻 Manager 会话创建、恢复并监督任务会话，任务会话作为编码 agent 编辑项目、运行工具与测试，结果以摘要胶囊回传；记忆以 Markdown 文件存储于项目与全局目录。需要 Node.js >=24.15.0，模型通过 /login 或 /provider 配置。原有部门协作工作流已标记弃用并默认关闭。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- TeamCreate/TeamDecide/TeamAssign 等团队工具构建持久部门树
-- Discuss 期间 Write/Edit/Bash 等写操作对包括主席在内全员禁用
-- 会话森林（parent_session_id 挂载）在 TUI /map 与 Web Map 中可视化
-- 兼容任意 OpenAI 兼容提供商（本地或云端）
-- Obsidian 兼容记忆库（nori_memory_search / nori_memory_write）
+- Manager 常驻会话分派与监督任务会话，完成/中断/失败均上报
+- 记忆以普通 Markdown 文件存储（项目级/共享/Manager 三层，含 INDEX.md）
+- TUI 与 Web/Electron 工作区访问同一批会话
+- 保留上游 MCP、Skills、Hooks、Plugins、Cron 等功能
 
 ## 适用场景
 
-- 让多个常设 agent 成员先讨论再并行写码并互相同步
-- 用会话地图管理跨会话的部门拓扑与身份
-- 在终端或桌面端运行多 agent 协作的编码工作流
+- 在终端用 TUI 驱动编码 agent 修改项目并跑测试
+- 通过 Manager 会话把多项开发任务分派给持久任务会话
+- 用 Electron 桌面端集中查看文件、Git、浏览器与终端工具面板
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Nori is a coding-agent workspace forked from Kimi Code CLI (MIT). Nori Code is the terminal CLI/TUI; Nori Work is th
-> L29: Typical flow:
-> L95: |**Shape**|Terminal TUI + local web + Electron desktop|Terminal CLI, also wired into ChatGPT / IDE / cloud|Terminal
+> L3: Nori is a coding-agent workspace forked from Kimi Code CLI (MIT). Nori Code is the terminal CLI/TUI; Nori Work is th
+> L14: The Manager is a permanent conversation in Nori Work. Tell it what you want done; it can create a task conversation
+> L16: Task conversations are the coding agents: they inspect and edit their assigned project, run tools and tests, and re
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `58784b215430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e1b94506a415` · [字段定义](../../DATASET.md)*

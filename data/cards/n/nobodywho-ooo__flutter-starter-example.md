@@ -2,9 +2,9 @@
 
 ⭐ 21 · Dart · EUPL-1.2 · 推送 2026-12-17 · [GitHub](https://github.com/nobodywho-ooo/flutter-starter-example) · [官网](https://github.com/nobodywho-ooo/nobodywho) · 组织维护
 
-**NobodyWho 本地 LLM 库的 Flutter 示例启动应用**
+**Flutter 示例应用：演示 NobodyWho 在设备端本地运行 LLM**
 
-演示 NobodyWho 库能力的 Flutter 示例应用：NobodyWho 是在设备本地运行 LLM 的库。示例覆盖本地 LLM 聊天流式输出、工具调用、多模态图像与音频输入、嵌入与 RAG 语义检索、语音转文字与文字转语音。模型以 GGUF 格式从 Hugging Face 下载（支持 hf:// 与 HTTP URL，本地缓存），或在生产中按需下载。已在 iOS、Android、macOS 测试，Flutter Web 不支持。给出设备最低推荐配置。
+NobodyWho 库的 Flutter 入门示例应用，演示在移动设备上本地运行 LLM 的能力：本地模型流式聊天、工具调用（自定义函数）、多模态图像/音频输入、嵌入模型与 cross-encoder 重排的语义搜索（RAG）、语音转文本（Whisper）与文本转语音（Kokoro/Pocket TTS/Supertonic 3）、以及预定义答案评分。提供模型下载脚本与 hf:// URL 直接加载（本地缓存），说明模型选择、内存要求与最低设备规格。已在 iOS、Android、macOS 上测试，不支持 Flutter Web。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地 LLM 聊天流式输出与工具调用
-- 多模态图像/音频输入、嵌入与 RAG 检索
-- STT（Whisper）与 TTS（Kokoro/Pocket TTS/Supertonic 3）
-- hf:// URL 直接加载模型并本地缓存
+- 本地 LLM 流式聊天与工具调用（模型需支持 function calling）
+- 多模态图像/音频输入与嵌入+重排的 RAG 语义搜索
+- STT（Whisper）与 TTS（Kokoro、Pocket TTS、Supertonic 3）
+- hf:// URL 模型加载与本地缓存，或脚本下载至 assets
 
 ## 适用场景
 
-- 在 Flutter 应用中集成本地 LLM 聊天与工具调用
-- 移动端原型开发：加载 GGUF 模型做多模态与 RAG
-- 参考示例实现按需下载模型与设备适配
+- 学习如何在 Flutter 应用中集成本地 LLM 推理
+- 为移动端聊天/语音/多模态功能搭建起步项目
+- 在旧款或旗舰手机上测试设备端模型推理表现
 
 ## 场景标签
 
-`RAG` `语音合成` `语音识别` `多模态` · 领域:内容生成
+`语音合成` `语音识别` `RAG` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: This starter app demonstrates the capabilities of **NobodyWho**, a library designed to run LLMs locally and efficien
 > L13: - **Chat** — stream responses from a local LLM
+> L21: The app has been tested on **iOS, Android, and macOS**, and should also work on **Linux and Windows**. Flutter Web 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6f3aa58855d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `82c0f0e2388c` · [字段定义](../../DATASET.md)*

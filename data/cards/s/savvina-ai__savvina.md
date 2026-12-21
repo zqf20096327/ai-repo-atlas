@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/savvina-ai/savvina) · 组织维护
 
-**自托管自然语言查数据库工具：英文提问生成 SQL 与结果**
+**自托管 NL-to-SQL 分析：用自然语言查询数据库**
 
-自托管的 Text-to-SQL 分析应用：连接 PostgreSQL 或 MySQL/MariaDB，用自然语言提问，返回可读 SQL 与表格结果。LLM 从数据库 schema 自动生成业务语义模型，提供精确+语义相似度两级缓存；查询结果不发送给 LLM，仅发送 schema 描述与问题，并有按连接的隐私控制与只读 SELECT 校验。支持多种 LLM 提供方（Groq、Gemini、Claude、OpenAI、Ollama 等），通过 Docker Compose 部署，Docker Hub 提供多架构预构建镜像。本地开发免费，生产使用需商业许可；商业版含更多数据源。
+自托管的 Text-to-SQL 分析平台：连接 PostgreSQL 或 MySQL 数据库，用自然语言提问，返回生成的 SQL 与表格结果。核心机制包括：从数据库 schema 自动生成业务语义模型、精确+语义相似度两级缓存减少重复 LLM 调用、按连接控制发送给 LLM 的元数据（示例值/注释/行数）、生成 SQL 以只读事务校验执行。三种执行模式（自动执行/先审后跑/仅生成），带报告导出与共享会话功能。本地开发免费，生产使用需商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言提问生成 SQL 并返回表格结果，支持自动执行/先审后执/仅生成三种模式
-- 从 schema 自动生成业务语义模型，两级缓存减少 LLM 调用
-- 隐私控制：查询结果不发给 LLM，可按连接控制元数据暴露并自动排除敏感列
-- 生成的 SQL 经校验仅允许 SELECT，凭证与 API key 用 Fernet 加密存储
+- 自然语言生成 SQL，只读事务校验后执行
+- 自动生成业务语义模型，将列名翻译为业务语言
+- 两级缓存（精确+语义相似度）减少 LLM 调用
+- 支持 Claude、OpenAI、Groq、Gemini、Ollama 等 LLM 提供商
 
 ## 适用场景
 
-- 不想写 SQL 的业务人员用自然语言查询公司数据库
-- 自托管环境中对数据库做问答分析并导出 CSV/XLSX/PDF 报告
-- 通过共享只读链接向同事分发查询会话
+- 让非技术成员用英语直接查询业务数据库
+- 自托管环境下离线运行本地 LLM 分析数据
+- 将聊天结果组装成 PDF 报告并导出 CSV/XLSX
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: 🤖 **Text-to-SQL for self-hosters** — ask your database anything in plain English, get SQL and results instantly.
 > L14: Savvina AI lets you connect to a database, ask questions in natural language, and receive generated SQL queries alo
-> L107: |**Natural language to SQL**|Ask questions in plain English; get readable SQL and tabular results|
+> L3: 🤖 **Text-to-SQL for self-hosters** — ask your database anything in plain English, get SQL and results instantly.
+> L109: |**2 data sources**|PostgreSQL and MySQL / MariaDB — additional sources exist in commercial version|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `b93e23efbe1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `218159997f2f` · [字段定义](../../DATASET.md)*

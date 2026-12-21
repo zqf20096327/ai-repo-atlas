@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ayazelrico/Milyonus-Agent-5.5) · [官网](https://www.milyonus.com/milyonus-agent) · 个人维护
 
-**带验证记忆核心的自我改进自治 agent，供个人用户持续对话使用**
+**带可验证记忆核心的开源自主 agent，防记忆投毒**
 
-基于 Python 的开源自治 agent，核心机制是验证记忆管线：所有记忆候选先进入隔离区，经校验后按 T0-T4 信任层级晋升，每条记忆带来源戳并记录在哈希链账本上，支持按来源级联撤销、负记忆与改写检测、信任衰减与限速再确认。同一 agent 核心通过 CLI、Telegram、WhatsApp、Slack、Discord 与编辑器 ACP 六种界面访问，各通道默认拒绝、需一次性配对码。Memory 写入采用 Ingest→Quarantine→Verify→Promote 流程而非直接写入。
+Python 编写的开源自主 agent，核心机制是'可验证记忆'：所有写入持久记忆的内容都必须经过 Ingest→Quarantine→Verify→Promote 流水线，逐行记录来源（谁、来自哪里、哪一轮、什么证据）并存储在哈希链账本上。提供信任分级（T0-T4）、信任衰减、负记忆与改述检测、操作者 Ed25519 签名授权等机制。支持 CLI/TUI、Telegram、WhatsApp、Slack、Discord、编辑器 ACP 与本地网页七种接入面，消息渠道默认拒绝、需一次性配对码。标注为 Milyonus Agent 的旧版本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 记忆写入走 Ingest→Quarantine→Verify→Promote 管线，带来源戳与哈希链账本
-- 按来源级联撤销（memory revoke --source）与信任衰减机制
-- Ed25519 签名的操作者权限（T0）两阶段确认
-- 六种访问界面：CLI/TUI、Telegram、WhatsApp、Slack、Discord、编辑器 ACP
+- 记忆写入须经隔离-验证-晋升流水线，含来源溯源与哈希链账本
+- memory revoke 可按来源在数秒内级联撤销被投毒记忆
+- 七种接入面（CLI/Telegram/WhatsApp/Slack/Discord/ACP 编辑器/本地网页），配对码限速与锁定
+- 外部工具按 MCP 以不可信方式运行：过滤环境变量、脱敏输出、RiskEngine 门控
 
 ## 适用场景
 
-- 需要一个跨会话保留记忆且可审计记忆来源的个人 AI 助手
-- 通过 Telegram/Slack 等聊天工具随时与 agent 对话
-- 对记忆投毒风险有防护需求的自治 agent 场景
+- 需要一个跨会话记住任务且可审计记忆来源的自主 agent
+- 在 Telegram/Slack 等聊天渠道部署带配对审批的助手
+- 对 agent 记忆投毒攻击做防护与评估
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: An open-source, self-improving autonomous agent with a **verified-memory core** —
-> L201: Milyonus has **no direct-write path** to durable memory. Every candidate flows
-> L64: The same agent core runs behind **six surfaces**, all default-deny with in-chat approval:
+> L60: **OpenRouter**, and **local** (Ollama / vLLM).
+> L68: |🖥️ **CLI / TUI**|terminal|`milyonus`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `690f324b4430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `a35d61589277` · [字段定义](../../DATASET.md)*

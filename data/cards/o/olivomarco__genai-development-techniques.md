@@ -2,9 +2,9 @@
 
 ⭐ 19 · HTML · 推送 2026-11-01 · [GitHub](https://github.com/olivomarco/genai-development-techniques) · [官网](https://olivomarco.github.io/genai-development-techniques/) · 个人维护
 
-**AI 辅助开发技术与框架的对比知识站点**
+**面向开发者团队的 AI 辅助开发方法论对比指南站**
 
-一个 MkDocs 构建的对比型知识站点：面向开发者、技术负责人与工程管理者，系统比较面向 AI 编码 agent 的组织与指导技术——规格驱动开发（GSD、Spec Kit、OpenSpec）、多 agent 编排（Squad、BMAD）、技能方法论（Superpowers）、自治迭代（Ralph）、企业 AI 原生 SDLC（HVE）与上下文工程等。按团队规模、项目类型、行业、任务类型提供选型指引，附研究方法与证据标签说明；明星数为快照信号而非采用证据。提供构建脚本与单元测试。
+以带日期的研究发现为基础，对比组织与指挥 AI 编码 agent 的各类方法论：规格驱动开发、多 agent 编排、技能驱动开发、自主迭代、企业级 AI 原生 SDLC、上下文工程等，附对比矩阵、按团队规模与项目类型的选型指南及证据标签。明确声明不是排名或采用率调查，模型与运行时仅在有助于解释技术时出现。站点用 Python 脚本与 MkDocs 构建，支持严格模式校验。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按类别对比六类 AI 辅助开发技术与框架
-- 含选型决策指引（按团队规模/项目类型/行业/任务）
-- 声明研究方法、收录标准、证据标签与更新政策
-- 附技能市场现状与治理专题文档
+- 覆盖规格驱动、多 agent 编排、技能驱动、自主迭代等方法论类别
+- 提供按团队规模、项目类型、行业匹配方法的选型指南与对比矩阵
+- GitHub star 数标注为快照的感知信号而非采用证据
+- MkDocs 构建，含图表嵌入与 unittest 校验脚本
 
 ## 适用场景
 
-- 为团队评估并选择规格驱动或多 agent 开发方法
-- 了解 AI 辅助开发技能库与治理生态
-- 按团队规模与项目类型筛选合适的技术路线
+- 为团队选择一种 AI 辅助开发方法论
+- 了解各方法论的 star 数与类别对比
+- 查阅技能库与分发治理的生态概览
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # GenAI development techniques
-> L3: A comparison of techniques, methodologies, and frameworks for organizing and directing AI coding agents. It focuses 
-> L80: **Audience:** Developers, tech leads, and engineering managers evaluating structured approaches to AI-assisted deve
+> L3: A comparison of ways to organize and direct AI coding agents, for developers, tech leads, and engineering managers c
+> L13: Compare workflows, reusable skills, and governance controls using dated research findings. Models and runtimes appe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `73c9de6f4db7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `55b065c98dc6` · [字段定义](../../DATASET.md)*

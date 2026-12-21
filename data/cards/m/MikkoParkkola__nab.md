@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
-**面向 LLM agent 的本地网页抓取/ASR/URL 监控 CLI 与 MCP 服务器**
+**给 LLM agent 用的网页抓取/音频转写 CLI 与 MCP server**
 
-单个 Rust 二进制，提供三块能力：将任意 URL 抓取为干净 markdown（带真实浏览器 Cookie、1Password 自动登录、passkey、反爬绕过、默认开启的提示注入防护）；本地多语言语音转写与说话人分离（Parakeet TDT v3、可选 Qwen3-ASR）及 Apple Vision OCR；通过 MCP resources 订阅 URL 变更并推送通知。以 CLI、MCP 服务器和 Claude Code 插件形式分发，默认无 API key、全部本地运行，输出按 LLM 上下文窗口整形。两个防护模块为企业版权限（非商业免费）。
+单个 Rust 二进制，提供三类能力：将任意 URL 抓取为面向 token 预算的干净 markdown（带浏览器 cookie、1Password/WebAuthn 登录、反爬绕过）、本地多语言 ASR 与说话人分离（Parakeet TDT v3/Qwen3-ASR/sherpa-onnx/whisper 可选后端）及 Apple Vision OCR、以及 URL 变更订阅推送。默认无 API key、全本地运行。默认开启两道提示注入防御 guard（该两模块为 Enterprise Edition，非商业用途免费）。通过 MCP server 接入 Claude Code/Cursor 等 agent 客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- fetch 输出干净 markdown，支持 BM25-lite 聚焦抽取与 token 预算
-- 本地 ASR/说话人分离/OCR，无需云端与 API key
-- 默认开启 Secure Ingestion 与 YARA-X 提示注入防护
-- 通过 MCP resources 监控任意 URL 变更（条件 GET、语义 diff）
+- nab fetch 将 URL 转为干净 markdown，支持 BM25-lite 聚焦提取与 token 预算
+- 本地 ASR/说话人分离与 OCR，无云依赖、默认无 API key
+- 默认开启 Secure Ingestion 与 YARA-X 两道提示注入防御（Enterprise Edition 模块）
+- 提供 MCP server（stdio + Streamable HTTP）与 Claude Code 插件
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 抓取需要登录或反爬的网页
-- 本地转写带说话人区分的音视频文件
-- 订阅网页/RSS 式内容变更并接收通知
-- 防止抓取页面中的隐藏提示注入进入模型上下文
+- 让 agent 通过 MCP 抓取网页并控制 token 开销
+- 本地转写带多说话人的音视频文件
+- 订阅页面变更并在内容更新时收到推送
+- 抓取需登录的内部面板或付费研究页面
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L14: Token-optimized web fetcher + multilingual ASR + URL watcher. MCP 2025-11-25 and 2026-07-28 (partial: a call that d
 > L18: nab is a single Rust binary that does three things very well: it **fetches** any URL as clean markdown (with your r
 > L58: |`nab-mcp`|MCP 2025-11-25 and 2026-07-28 server. stdio + Streamable HTTP. 12 tools, 4 prompts, 2+N resources, struc
-> L22: - **Token-lean by design.** nab returns only what an LLM actually needs — clean markdown, BM25-lite query-focused e
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d2734c020081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6a130af27d2a` · [字段定义](../../DATASET.md)*

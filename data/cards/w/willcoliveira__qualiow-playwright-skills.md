@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/willcoliveira/qualiow-playwright-skills) · [官网](https://www.npmjs.com/package/wico-playwright-agent-skills) · 个人维护
 
-**为 AI 编码助手生成 Playwright E2E 测试技能的脚手架 CLI**
+**为 AI 编码助手生成可复用的 Playwright E2E 测试技能**
 
-一个 Node.js CLI（npx wico-playwright-agent-skills init），把一份策划好的 Playwright E2E 测试知识技能按 Agent Skills 规范生成到 Claude Code、Cursor、GitHub Copilot 及通用 .agents/skills/ 平台的项目中。技能内容覆盖操作流程、定位器与断言、fixture 与认证、CI 与 flake 排查、agent 调试等参考文档，另有模板包、六个工作流命令、四个 Claude Code 子代理包。CLI 检测已装的 Playwright 版本并生成对应内容的文件。
+一个 CLI 脚手架工具（wico），向 Playwright 项目中写入 `playwright-e2e` 技能文件，供 Claude Code、Cursor、GitHub Copilot 及读取 `.agents/skills/` 的 agent 使用。技能内容是一套 Playwright 测试知识：操作流程（八阶段、置信度门）、MUST/SHOULD/WON'T 约定、定位器与断言、fixtures 与认证、测试数据策略、CI 与 flake 排查等，分 core/templates/workflows/playwright-cli 四个包。CLI 检测项目 Playwright 版本生成对应内容，支持非交互模式、退出码与重运行安全跳过。需 Node.js >= 20.12，在已有 Playwright 项目内运行。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 一条命令为多平台生成 playwright-e2e 技能（SKILL.md + 参考文档）
-- 技能内容覆盖定位器断言、fixture 认证、CI/flake 排查、agent 调试等 11 类参考
-- workflows 包提供 6 个工作流命令与 4 个 Claude Code 子代理
-- 按已安装 Playwright 版本生成 1.59 前后不同的参考内容
+- 一条命令为多平台生成技能文件，多平台共享同一份流程定义
+- core 包含 11 篇参考文档：流程、约定、定位器、fixtures、CI 与 flake 排查
+- workflows 包提供 6 个流程命令及 Claude Code 上的 4 个子代理
+- 检测 Playwright 版本并在参考文档中标注版本差异
 
 ## 适用场景
 
-- 给 Claude Code/Cursor/Copilot 安装 Playwright 测试技能，免去每次口头教 assistant
-- 在 CI 中用非交互参数批量生成技能文件
-- 让 agent 按统一流程规划、生成、审查和调试 E2E 测试
+- 让编码助手按统一规范编写和审查 Playwright 测试
+- CI 中以非交互模式为项目生成测试技能文件
+- 为团队沉淀项目专属的测试约定与调试流程
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Reusable Playwright E2E testing knowledge for AI coding assistants, installed as a standard Agent Skill. One command
+> L7: Instead of every QA engineer teaching their assistant the same Playwright practices from scratch, you install a cura
 > L27: npx wico-playwright-agent-skills init
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6a2a0bcac266` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `26e74ba89713` · [字段定义](../../DATASET.md)*

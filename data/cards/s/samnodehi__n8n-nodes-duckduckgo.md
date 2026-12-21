@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
 
-**n8n 社区节点：在 n8n 工作流中集成 DuckDuckGo 搜索**
+**给 n8n 用户的 DuckDuckGo 搜索社区节点：网页/图片/新闻/视频四类搜索**
 
-TypeScript 编写的 n8n 社区节点，通过 DuckDuckGo 公共搜索端点提供 Web/图片/新闻/视频四类搜索，另有任意 URL 正文提取、Instant Answer 与搜索建议操作，全部无需 API key。节点设置 usableAsTool: true，可作为 n8n AI Agent 工作流中的工具被调用。识别 DuckDuckGo 的 202 人机验证限流页并本地退避约一分钟；对数据中心/共享 IP（n8n Cloud、VPS、CI）会较快触发限流。结果 URL 去除广告点击追踪参数，News/Video 支持备选结果路径并标注 isFallback。
+面向 n8n 工作流的社区节点，接入 DuckDuckGo 公开搜索端点，提供 Web、图片、新闻、视频四种搜索，以及页面正文提取、Instant Answer、搜索建议等操作。无需 API key 或注册；可挂载到 n8n AI Agent 节点作为工具使用。内置对 DuckDuckGo HTTP 202 人机验证页的识别与本地约一分钟的退避，数据中心/云 IP 易触发限流；结果 URL 去除广告追踪参数，按操作类型输出统一字段结构。通过 n8n 界面或 npm 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TypeScript 编写的 n8n 社区节点，通过 DuckDuckGo 公共搜索端点提�
 
 ## 能力要点
 
-- Web/Image/News/Video 四类搜索 + Instant Answer 与搜索建议，无需 API key
-- usableAsTool: true，可直接挂到 n8n AI Agent 节点作为工具
-- 识别限流验证页并本地退避，空数组即无结果而非被封锁
-- 任意 URL 正文提取（最多读前 2MB HTML），可作为 Agent 的读页工具
+- Web/图片/新闻/视频四种搜索操作，另含页面提取、Instant Answer、搜索建议
+- 无需 API key 与注册，直连 DuckDuckGo 公开端点
+- 识别 HTTP 202 人机验证页并本地退避约一分钟，空数组仅表示无结果
+- AI Agent 兼容（usableAsTool: true），结果 URL 去除追踪参数
 
 ## 适用场景
 
-- 在 n8n 自动化工作流中执行免费无 key 的网络搜索
-- 给 n8n AI Agent 挂载搜索与网页阅读工具
-- 按域名/URL 对搜索结果做本地排序与过滤
+- 在 n8n 工作流中加入免费网页搜索节点
+- 给 n8n AI Agent 挂接搜索工具读取网页内容
+- 自动化流程中抓取新闻、图片或视频结果
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ TypeScript 编写的 n8n 社区节点，通过 DuckDuckGo 公共搜索端点提�
 
 ## 证据(README 行号)
 
-> L9: An n8n community node for DuckDuckGo search. Search the web, find images, discover news, and explore videos — no API
 > L28: - **AI Agent compatible**: Works as a tool in n8n AI Agent workflows (`usableAsTool: true`)
 > L46: - **Works as an n8n AI Agent tool** — attach it to any Agent node; no extra setup needed
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d5329c6d2472` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `faf6f63529b8` · [字段定义](../../DATASET.md)*

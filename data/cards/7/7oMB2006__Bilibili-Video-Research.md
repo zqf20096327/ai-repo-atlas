@@ -2,15 +2,15 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/7oMB2006/Bilibili-Video-Research) · 个人维护 · 中文 README
 
-**面向 Codex/OpenCode 的 Bilibili 视频研究 MCP 服务器**
+**为 MCP 客户端把 B 站视频链接转成带证据溯源的研究报告**
 
-一个本地 MCP 服务器，把 Bilibili 视频链接经 language/vision/multimodal 三种证据模式转换为带溯源的研究报告：区分公开元数据、字幕或 ASR 转录、视频帧与不可信的社区评论，结果输出确定性的 VIDEO CONTEXT 块与 provenance。默认接入 StepFun 官方开放平台 API（vision/multimodal 用 step-3.7-flash，language 缺字幕时用 stepaudio-2.5-asr），可切换 Gemini。供 Codex、OpenCode、DeepSeek Harness、Step Code 等 MCP 客户端使用；需 Node.js 24+ 与 API key，FFmpeg 与 yt-dlp 由 npm 依赖自动携带。
+一个本地 MCP 服务器，接入 Codex、OpenCode 等 MCP 兼容客户端。输入 Bilibili URL 与研究问题，按 language（字幕或 ASR 转录）、vision（仅画面）、multimodal（音画）三种模式提取证据，输出研究报告：开头为 provenance 与确定性的 VIDEO CONTEXT 元数据块，区分公开元数据、字幕/ASR、视频帧与被标记为不可信的评论区内容，附时间戳与来源限制说明。运行需 Node.js 24+ 与一个模型提供商 API key（默认 StepFun，可选 Gemini），每类客户端需单独注册并自行编写包装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- language/vision/multimodal 三种证据模式按问题需要选择
-- 结果携带 provenance 与确定性 VIDEO CONTEXT 块，区分元数据/字幕/帧/评论来源
-- 默认 StepFun 开放平台 API，可选 Gemini，凭据缺失时报配置错误而非静默切换
-- Bilibili 评论默认采样为不可信社区上下文，不作为已验证事实
+- 三种证据模式（language/vision/multimodal），按问题所需证据选择
+- 输出含 provenance 与确定性 VIDEO CONTEXT 块，区分元数据/ASR/画面/评论区来源
+- 评论区内容默认采样并标记为不可信社区上下文
+- 提供 Codex、OpenCode、DSH、Step Code 四类客户端的注册配置
 
 ## 适用场景
 
-- 在 Codex/OpenCode 等客户端中让 agent 研究某个 Bilibili 视频内容
-- 对教程/演示类视频提取画面中的框架与操作流程并附时间戳溯源
-- 把讲解内容与画面内容分开核验，避免混用不同来源证据
+- 让 agent 客户端根据 B 站视频内容回答带出处的具体问题
+- 长视频中指定时间段做画面或讲解的证据核查
+- 将视频中的口述、界面、弹幕/评论信息按可信度分级引用
 
 ## 场景标签
 
-`多模态` `科研工具` · 领域:学习与行业
+`语音识别` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L9:  An evidence-aware Bilibili video research MCP for Codex, OpenCode, and other MCP-compatible clients.
 > L34: |`language`|Bilibili captions when available; otherwise the selected provider's transcription/ASR path (`stepaudio-
-> L100: **Requirements:** Node.js 24 or newer, a StepFun API key by default (or a Gemini API key
+> L35: |`vision`|StepFun `step-3.7-flash` by default|Audio and background music|Interfaces, workflows, experiments, object
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f4bfe6951c07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e7193324e1c8` · [字段定义](../../DATASET.md)*

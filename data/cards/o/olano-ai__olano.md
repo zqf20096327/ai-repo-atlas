@@ -1,10 +1,10 @@
 # olano-ai/olano
 
-⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护
 
-**自托管 AI agent 团队运行时：记忆、工具、通道、调度与仪表盘**
+**自托管 AI agent 团队运行时：内存、工具、调度与仪表盘**
 
-以单个长驻进程运行多个 AI agent 的自托管运行时：每个 agent 由一份 `agent.json5` 声明配置，拥有磁盘工作区、工具与技能、跨会话记忆、调度计划和聊天通道；进程提供 web 仪表盘（Mission Control）、REST/SSE API 与 CLI。基于 LangChain 的 deepagents harness 与 LangGraph 构建，外围补充 88 个工具集成模块、21 个消息平台适配器、Docker 沙箱与安全管线、MCP/A2A 双向互通。推荐 Docker 安装（需 2 CPU、4 GB RAM），亦可从源码运行，线程状态写入 Postgres 或 SQLite。
+MIT 许可的开源平台，用于在自己的机器或服务器上运行一组 AI agent：每个 agent 通过 agent.json5 配置模型、提示词、工具、子代理、技能、频道与调度，具备文件工作区、记忆（MEMORY.md、RAG、记忆图谱）、定时任务与自治级别。推荐以 Docker Compose 一键安装（runtime、dashboard、Postgres 三个容器），也可从源码运行（Python 3.11+ 与 uv）。模型采用自带 API key 方式接入多家供应商，另提供可选的 Olano Cloud 托管服务。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个 agent 一份 JSON5 声明配置，含模型、工具、记忆、调度与安全设置
-- 88 个工具模块（约 900 个工具）与 21 个消息平台适配器
-- Docker 沙箱加出口防火墙，配 PII 扫描、提示注入检测与人审门控
-- MCP 客户端/服务器与 A2A 客户端/服务器双向互通
+- 每 agent 一个 agent.json5 定义模型、工具、技能、调度与安全设置
+- MCP 客户端/服务端、A2A 与 ACP 互操作（基于 a2a-sdk）
+- 多平台频道适配（Telegram/Slack/Discord/飞书/钉钉/企业微信等）及 OpenAI 兼容 HTTP API
+- per-agent Docker 沙箱、审批门控、PII 扫描与提示注入检测
 
 ## 适用场景
 
-- 在自有服务器上托管一个团队式 AI agent 编队
-- 通过 Telegram、Slack、飞书等聊天渠道与 agent 协作并审批任务
-- 让 agent 按定时计划执行并自动沉淀记忆
+- 在自有服务器上运行可定时执行任务的 AI agent 团队
+- 通过 Telegram/Slack 等聊天渠道与 agent 交互并审批其操作
+- 让 agent 研究主题、对比供应商并保存 Markdown 报告
+- 用 Agent Father 助手创建可互相委派工作的专业化 agent
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `RAG` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Olano is a self-hosted runtime that runs a fleet of AI agents. Each agent has a
-> L17: It is built on LangChain's Deep Agents
-> L43: |**Interoperability**|MCP client (stdio and HTTP, OAuth, connection health loop); MCP server that exposes agents as
+> L13: Olano is a free, open-source platform for running AI agents on your own machine
+> L96: |**olano**|The app and runtime: dashboard, tools, memory, scheduling and agent execution. Start here.|
+> L116: |**Interoperability**|MCP client (stdio and HTTP, OAuth, connection health loop); MCP server that exposes agents a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `ad07cbf3a357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `304790a34aa6` · [字段定义](../../DATASET.md)*

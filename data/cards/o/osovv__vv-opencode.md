@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
 
-**OpenCode 之上的规范优先代理开发流程层**
+**OpenCode 的规范先行 agentic 开发层：八插件+CLI**
 
-以 OpenCode 插件、托管 agent、技能和 vvoc CLI 形式发布的开发流程层：OpenCode 负责流式传输、模型调用与沙箱，本产品补充 spec→plan→execute 流水线、审查门控、可移植模型角色（vv-role:smart/fast 等）、多 agent 状态机、秘密脱敏、每模型编辑工具路由与长时运行安全（Guardian 自动批准低风险权限）。仅支持 OpenCode >=2.0.18 <2.0.19，通过 bun/npm 安装，vvoc install 完成配置。
+为 OpenCode 2.x 主机提供的一层集成：通过 `vvoc` CLI 安装 8 个服务端插件、一个 TUI 扩展和两个技能，提供控制器/实现者/审查者的多 agent 分工与独立代码审查、可移植的模型角色（按机器或项目映射到具体模型）、按模型族路由的编辑工具，以及上下文检查、空闲压缩和 Guardian 低风险权限自动批准等长时运行机制。需要 Bun 与 OpenCode 2.5.1–3.0 主机；3.0 起默认的预热与空闲决策可能在后台产生模型调用费用，可通过 vvoc.json 关闭。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- spec→plan→execute 流水线，产物保存为可 grep 的 XML（spec.xml/plan.xml）
-- 可移植模型角色映射，一条 preset 命令切换模型栈
-- 按模型路由编辑工具（DeepSeek/GLM/Qwen/Kimi/GPT 各得其所，未匹配走 hashline_edit）
-- Guardian 自动批准低风险权限、秘密在到达模型前脱敏、多 agent 工作走显式状态机
+- vv-controller/vv-implementer/vv-reviewer 的多 agent 分工与独立审查
+- 可移植模型角色（vv-role:smart/fast），按机器或项目映射到具体模型
+- 按模型族路由的 hashline_edit 编辑工具，可覆盖单模型
+- Guardian 低风险权限自动批准与空闲压缩等长时运行机制
 
 ## 适用场景
 
-- 让 OpenCode 上的代理开发遵循 spec 先行与审查门控
-- 长时/挂机运行时代理工作不因权限提示中断
-- 在多台机器或多个项目中复现同一代理工作流配置
-- 统一多模型的编辑与 web 工具契约，避免提供商特定 schema 泄入提示词
+- 在 OpenCode 中建立带独立审查环节的开发工作流
+- 多台机器或多个项目间统一 agent 配置并一键切换模型栈
+- 长时间 agentic 任务中的上下文检查点与压缩管理
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **An opinionated agentic development layer for OpenCode** — spec-first when it matters, review-driven execution, por
-> L12: OpenCode owns the mechanics: streaming, model invocation, sandboxing, permissions. The development *process* — when
+> L3: **An OpenCode integration for native agents, independent review, portable model roles and safer tools.** The `vvoc` 
+> L26: Use Bun and a supported OpenCode 2.x host. Check the host you already have with
+> L100: independent. VVOC uses schema v4 and requires stable OpenCode `>=2.5.1 <3.0.0`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f70b0b61ffc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b745f1c61975` · [字段定义](../../DATASET.md)*

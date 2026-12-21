@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/IMPETUS-UdeS/rule4ml) · 组织维护
 
-**为 FPGA 上的 ML 模型预测资源占用与推理延迟的工具**
+**ML 模型在 FPGA 上的资源与延迟预综合估计工具**
 
-面向 FPGA 部署机器学习模型的预综合估算工具：读取 Keras 或 PyTorch 模型，基于预训练的代理回归模型输出 BRAM/DSP/FF/LUT 资源占用与延迟（时钟周期）估算，覆盖多种综合配置。提供预训练估算器，也支持生成合成数据集并训练自有序预测器（data_gen 为可选安装）。限制：仅支持 Dense/ReLU/Tanh/Sigmoid/Softmax/BatchNorm/Add/Concatenate/Dropout 等特定层，且受 clock_period=10ns、io_parallel 等综合参数约束。以 pip 包形式提供。
+rule4ml 提供 FPGA 上机器学习模型综合前的资源利用率（BRAM/DSP/FF/LUT）与推理延迟（时钟周期和间隔）估计，接受 Keras、QKeras、PyTorch、ONNX 输入，默认使用基于 wa-hls4ml 数据集训练的 Transformer 代理模型，另含预测器训练评估与数据集构建的 Jupyter 教程。适用于面向 FPGA 部署的模型开发者与研究者；限制包括仅支持特定层类型、四类板卡配置与特定 hls4ml/Vivado 版本，训练分布外的输入预测可能不准确。PyPI 发布，GPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 预综合估算 FPGA 资源（BRAM/DSP/FF/LUT）与推理延迟
-- 支持 Keras 与 PyTorch 模型输入
-- 提供预训练估算器，也支持生成合成数据并训练自定义预测器
-- 训练数据集公开托管于 Borealis 与 Hugging Face
+- 预综合估计 BRAM/DSP/FF/LUT 与延迟（周期/间隔）
+- 支持 Keras、QKeras、PyTorch、ONNX 模型输入
+- 默认 Transformer 代理预测器，训练数据 wa-hls4ml 公开可获取
+- 提供三个 Jupyter 教程笔记本（预测、训练、数据集构建）
 
 ## 适用场景
 
-- 在 FPGA 综合前快速估算神经网络资源占用与延迟
-- 探索不同综合配置对 FPGA 部署的影响
-- 为 hls4ml 工作流提供快速的设计空间探索
+- 将 ML 模型部署到 FPGA 前估算资源占用
+- 评估不同板卡与综合策略下的推理延迟
+- 基于 wa-hls4ml 数据集训练自己的代理模型
+- 构建合成的神经网络数据集
 
 ## 场景标签
 
- · 领域:FPGA/机器学习部署工具
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: `rule4ml` is a tool designed for pre-synthesis estimation of FPGA resource utilization and inference latency for mac
-> L365: In their current iteration, the predictors can process Keras or PyTorch models to generate FPGA resources (**BRAM*
+> L470: The default predictors take Keras, QKeras, PyTorch or ONNX models and estimate FPGA resources (**BRAM**, **DSP**, 
+> L478: If you use rule4ml in a publication, please cite:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `955b180767dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bb10b145b882` · [字段定义](../../DATASET.md)*

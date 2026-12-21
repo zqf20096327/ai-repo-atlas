@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
 
-**治理 AI 编程 agent 的宪法与 hook 强制层**
+**为 AI 编码代理提供可执行的章程与钩子强制治理套件**
 
-面向使用 AI 编程 agent 的开发者：提供一份已批准的宪法文档（14 条款）加 harness 中立的强制层。策略定义于 spec/POLICY_CORE.md，经薄适配器翻译为 Claude Code hooks：会话冷启动注入上下文（ANCHOR）、每次提示的任务感知提醒（GUARDRAIL）、编辑后语法检查并阻断（COMPILE-GATE）、回合结束验证门（CLOSEOUT-GATE/VERIFY-GATE）、拒绝危险删除命令（DENY 系列）等。README 明示限制：deny-hooks 是纵深防御而非沙箱，无 git hook、无 CI；升级需手工复制文件并用 install_adapters.py 重新武装。
+一套从作者真实多项目工作区洁净提取的 AI 编码代理治理套件：以章程文件定义政策，经 harness 中立的 POLICY_CORE 翻译为各工具的钩子适配器，含会话上下文注入、语法检查门、结束前验证门、删除类操作拒绝、上下文窗口警戒、循环次数约束与钩子完整性校验等机制。附对抗式评审流程记录与发布前密钥扫描脚本。当前为 Claude Code 适配器版本，钩子经外部模型评审并以失败测试复现每个发现。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 条策略经 harness 中立 spec 翻译为 Claude Code hooks
-- COMPILE-GATE 编辑后语法检查并阻断，错误直接回传
-- DENY 系列拒绝删除归档/不可逆 AppleScript 等危险命令
-- approved list 哈希校验，hook/设置变更被报告为篡改
+- 政策在 spec/POLICY_CORE.md 单点定义，经适配器翻译到具体 harness
+- COMPILE-GATE/CLOSEOUT-GATE/VERIFY-GATE 在编辑与结束环节实施强制检查
+- 钩子完整性由 governance/hooks_approved.sha256 校验，篡改即报告
+- publish_scan.py 脚本在发布前强制执行密钥扫描门
 
 ## 适用场景
 
-- 给 Claude Code 等 AI 编程 agent 加装可执行的治理规则
-- 要求 agent 改码后必须运行验证才能结束回合
-- 防止 agent 执行不可逆删除命令
+- 为使用 Claude Code 的项目引入钩子级强制规则
+- 约束 AI 代理的破坏性删除与归档操作
+- 在代理结束回合前强制要求运行过测试验证
 
 ## 场景标签
 
- · 领域:AI 编程代理治理/开发者工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L4: > A ratified constitution, a harness-neutral enforcement layer, and the
-> L62: The policies are defined once in `spec/POLICY_CORE.md` (harness-neutral) and translated by a thin
+> L1: # Coding Constitution — an Enforcement Regime for AI Coding Agents
+> L70: The policies are defined once in `spec/POLICY_CORE.md` (harness-neutral) and translated by a thin
+> L74: (CONTEXT-GUARD, below). The Claude Code adapter ships the rest, each with fire/no-fire cases in its self-test (Self
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `86cd0af8afe9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1e0d9728d8ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
 
-**给 AI agent 用的本地 token 优化套件：hooks+行为 skill 降消耗**
+**为编码 agent 提供 9 层实测排序的 token 优化规则套件**
 
-面向使用 agent 的开发者，将三个参考项目（Caveman、Punisher Mode、Ponytail）与 6 篇论文的做法合并为两部分：本地 hooks 在工具输出进入模型 API 前过滤截断（shell 输出超 160 行/6000 字符时保留首 40 行、错误行、末 30 行），以及行为系统提示 skill（精简回复、最小 diff、状态表 VARS/TODO/GUARDRAUILS、上下文预算）。通过 install.sh 自动探测 Claude Code/Command Code/OpenCode 的 skills 目录安装，Cursor/VS Code 用 AGENTS.md，Python 自定义 agent 直接集成 hooks。README 给出的节省数字来自其所引论文与自身建模，未见独立验证。
+基于 41 篇论文（2023–2026）综述的行为规则套件，按实测影响排序：prompt 缓存纪律、观察遮蔽、任务边界压缩、最小代码上下文、经验记忆与遥测等 9 层，每条节省声明均引用 papers.md 中的论文。v2 纠正了 v1 的错误声明并移除未验证的节省预测，保留 Caveman/Punisher/Ponytail 三个社区项目的行为规则。通过 curl 安装脚本安装，重启 agent 会话后技能自动加载，含 OpenCode 上下文 hook 与本地 A/B 测量数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地 hooks 过滤工具输出，执行成本 0 token（OpenCode plugin 经 tool.execute.after 真正替换输出）
-- Master Skill 含 5 个子技能：精简沟通、最小 diff 执行、观察截断、状态压缩、提示预算
-- 安装脚本自动探测 ~/.claude/skills、~/.commandcode/skills、~/.config/opencode/skills
-- 基于 9 个来源（3 仓库 + 6 篇论文）并给出激活成本与净节省的数学建模
+- 9 层规则按实测影响排序，每条节省声明引用 arXiv 论文
+- v2 基于 41 篇论文全读综述，纠正 v1 的错误声明并移除加性预测
+- 核心结论：缓存前缀破坏的代价大于压缩节省，缓存读约为输入价 1/10
+- 提供 2026-12-05 本地 A/B 测量（−24.8% 大工具输出）
 
 ## 适用场景
 
-- 长任务 agent 会话中降低工具输出与上下文累积的 token 消耗
-- 给 Claude Code/OpenCode/Cursor 等 agent 装上精简回复与最小 diff 的行为约束
-- 自定义 Python agent 中替换工具返回的日志/CSV 长输出
+- 为 Claude Code/Cursor 类编码 agent 降低上下文与 API 成本
+- 为 agent 套件设计缓存纪律与观察遮蔽规则时查证论文依据
+- 对压缩策略做基准对照，避免激进压缩导致步骤数与终止率恶化
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L43: 1. **Zero-Token Local Middleware (Hooks)**: Filtra e trunca saídas brutas de ferramentas (terminal, CSVs, respostas
-> L181: - **Claude Code / Command Code**: a skill é auto-descoberta na pasta de skills; para o `context_monitor.py` (que f
-> L182: - **OpenCode (v2)**: suporte completo via skill + plugin local — veja Integração OpenCode.
+> L11: **Evidence-based token optimization for coding agents.** The suite is ordered by measured impact, not by intuition:
+> L13: This is **v2**. It is based on a review of **41 papers (2023–2026)**, converted to Markdown and read in full. The r
+> L25: Restart your agent session. The skill loads automatically. For a manual install, see Installation.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `253415535c1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `421ce58a003a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/orvi2014/Baar-Core) · [官网](https://noburn.dev) · 个人维护
 
-**给 LLM agent 的预算路由治理库：调用前本地拦截超支请求**
+**LLM Agent 的本地预算熔断与模型路由库**
 
-以 Python 库（pip 安装）形式提供的 LLM 调用前置治理层：每次调用前在本地估算成本，预算不足即抛出异常，不发起网络请求；由廉价模型做语义复杂度评分，在大小模型间路由，预算吃紧时自动降级。通过 LiteLLM 支持 OpenAI、Anthropic、Groq、Ollama、OpenRouter 等提供商。提供 LangChain/LangGraph 集成、@baar_guard 工具调用限制、MCP server、OpenAI 兼容 HTTP server、基于 SQLite 的多租户每用户配额（WAL 模式、跨进程安全），以及 baar-bench 基准工具（mock/live 两种模式）。
+以 Python 库形式提供的 LLM Agent 运行前治理层：每次调用前在本地估算成本，预算不足时抛出 BudgetExhausted，请求不发出网络连接。机制包括语义路由（由轻量模型评估任务复杂度选择大小模型）、预算不足时自动降级、工具调用守卫（@baar_guard 限制调用次数与扣费）、循环检测（按工具返回结果判定重复并给模型提示）以及多租户/按用户配额（SQLite 持久化）。提供 LangChain/LangGraph 集成、MCP server 和 OpenAI 兼容 HTTP 端点。面向生产环境部署自主 Agent、需要按用户配额的 SaaS 团队。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 调用前本地成本估算与硬预算熔断（零网络请求）
-- 语义复杂度评分的大/小模型路由与预算压力自动降级
-- LangChain/LangGraph/MCP/OpenAI 兼容 HTTP server 多种接入方式
-- SQLite 多租户配额存储，WAL + 独占事务消除跨进程 TOCTOU 竞态
+- 本地预检成本估算，超预算请求零网络调用
+- 语义路由 + 预算感知降级（大/小模型切换）
+- LoopDetector 按返回内容识别三类循环模式并提示模型改道
+- LangChain/LangGraph 集成、MCP server 与 OpenAI 兼容 HTTP 服务
 
 ## 适用场景
 
-- 生产环境自治 agent 设置花费硬上限，防止失控账单
-- SaaS 按用户分配每用户 LLM 配额并持久化
-- 缓解 OWASP LLM10:2025 Denial-of-Wallet 攻击
-- Claude Code / Cursor 通过 MCP server 获得预算受控工具
+- 给生产环境的自主 Agent 设置硬性花费上限
+- SaaS 按用户分配 $0.10 级别的 LLM 配额并跨重启持久化
+- 阻止 Agent 工具调用死循环浪费预算
+- 为 Claude Code/Cursor 提供 MCP 预算门控工具
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: Pre-flight runtime governance for LLM agents. Enforces hard execution limits locally — before requests reach the pro
 > L61: 1. **Pre-flight check** — Estimates cost locally before any network call. Kills the request if it would overshoot.
-> L74: Works with any LiteLLM-supported provider: OpenAI, Anthropic, Groq, Together, Ollama, OpenRouter, Azure, and more.
+> L116: `BaarMiddleware` wraps any compiled LangGraph graph and enforces hard limits at the outer loop level — before a si
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `d0dbbc52c727` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a030bd510cc4` · [字段定义](../../DATASET.md)*

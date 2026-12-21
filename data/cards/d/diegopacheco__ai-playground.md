@@ -2,9 +2,9 @@
 
 ⭐ 21 · HTML · Unlicense · 推送 2026-12-15 · [GitHub](https://github.com/diegopacheco/ai-playground) · 个人维护
 
-**个人 AI 概念验证集合：500+ POC 与 100+ Agent 实验目录**
+**个人 AI 实验集：600+ 个 ML/LLM/Agent/MCP POC 合集**
 
-Diego Pacheco 维护的个人 AI 实验仓库，覆盖 ML、NLP、LLM、视觉、强化学习、RAG、Stable Diffusion 等领域，累计 500+ POC，其中 106+ 为 Agent 相关实验，另有 MCP 服务器/客户端 POC 与基于 LM Studio 的本地模型运行示例（Qwen、Gemma、GLM、CodeLlama、Llama 3）。README 按主题列出精选 POC 链接、5 个 Hugging Face Space 演示、OSS 库清单与论文链接。仓库为目录式组织，各 POC 独立目录，未提供统一的安装或运行入口。
+开发者 Diego Pacheco 维护两年的个人 AI 实验仓库，收录 600+ 个 POC，按目录组织为传统 AI/生成式 AI 笔记本、AI Agents（106+ 个）、MCP 服务器与客户端集成、本地模型运行（LM Studio）、Hugging Face Spaces 演示等板块。每个 POC 指向子目录或在线 Demo，另附 OSS 库清单与论文列表。仓库本身不提供统一安装流程，各 POC 独立运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Diego Pacheco 维护的个人 AI 实验仓库，覆盖 ML、NLP、LLM、视觉�
 
 ## 能力要点
 
-- 500+ AI POC，涵盖 ML/NLP/LLM/视觉/强化学习/RAG
-- 106+ Agent POC（多 agent、编码 agent、框架与架构）
-- MCP POC：自建服务器/客户端、Playwright MCP、FastMCP 等
-- LM Studio 本地模型示例及 Claude Code 接本地模型的 shell 函数
+- 600+ 个 POC 覆盖 ML、NLP、LLM、Vision、强化学习、RAG 等
+- 106+ 个 Agent 与多 Agent 架构 POC，含 MCP 服务器/客户端集成
+- 本地模型板块提供 LM Studio 运行 LLM 的 shell 函数
+- 附带 Hugging Face Spaces 在线演示与 PDF 论文/随笔
 
 ## 适用场景
 
-- 查找各类 AI 库的用法示例与实验代码
-- 参考 Agent 框架与 MCP 集成的实现样例
-- 浏览作者对 AI 能力分类与 OSS 库的整理
+- 查找某个框架（transformers/langchain4j/DJL 等）的可运行示例
+- 参考 MCP 服务器与 Agent 架构的实现方式
+- 浏览本地运行 LLM 的配置与连接方法
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`多智能体` `RAG` `强化学习` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Over 2 years (summer-24 - summer-26) 500+ pocs. 100+ agents.
-> L28: More than 500+ AI POCs covering ML, NLP, LLMs, Vision, Reinforcement Learning, RAG, Embeddings, and more.
-> L33: 106+ POCs on AI Agents, multi-agents, coding agents, agent frameworks, and agent architectures.
+> L3: Over 2 years (summer-24 - summer-26) 600+ pocs. 100+ agents. First 300+ pocs done the summer of 2024 -
+> L32: More than 600+ AI POCs covering ML, NLP, LLMs, Vision, Reinforcement Learning, RAG, Embeddings, and more.
+> L37: 106+ POCs on AI Agents, multi-agents, coding agents, agent frameworks, and agent architectures.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `2c49d90769ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `622037bf474b` · [字段定义](../../DATASET.md)*

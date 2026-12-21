@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/rpatrik96/hallmark) · [官网](https://rpatrik96.github.io/research-agora/benchmarks.html) · 个人维护
 
-**引用幻觉检测基准：评测论文引用伪造检测工具**
+**ML 论文引用幻觉检测的基准数据集与评测框架**
 
-面向引用幻觉检测工具的评测基准数据集：包含 2,526 条标注条目（826 条有效 + 1,246 条幻觉，另含 454 条隐藏分割），按 14 种幻觉类型、3 个难度层级组织，每条目含 6 个子测试（DOI 解析、标题匹配等）。提供 CLI 评估任意外部工具的 JSONL 预测文件，输出检测率、F1、AUROC、校准误差等指标，内置 19+ 基线变体（含 OpenAI/Anthropic/OpenRouter LLM 与级联方案）。基准设计借鉴 HumanEval/SWE-bench/ONEBench 的多子测试、时序防污染与可扩展样本池；README 详细讨论了标签边界（四种针对真实论文的模式）对排名稳定性的影响。MIT 许可。
+面向 ML 论文引用幻觉检测工具的评测基准：提供 2,520 条公开标注条目（803 有效 / 1,263 幻觉）加 454 条隐藏集，按 3 个难度层级组织 14 种幻觉类型，每条含 DOI 解析、标题匹配、作者一致性等 6 项子测试。内置 19+ 个基线变体（DOI-only、LLM 基线、带工具调用的 agentic 基线、级联等），支持 --cache-path 缓存复现、Plackett-Luce 排名与时间分段污染检测；外部工具可通过 JSONL 预测文件接入评测。Python 3.10+，暂未发布 PyPI，需源码安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 14 种幻觉类型 × 3 难度层级，共 2,526 标注条目 + 454 隐藏条目
-- 每条目 6 个子测试，指标含 DR/F1/tier-weighted F1/detect@k/ECE
-- 支持 JSONL 预测文件评估任意外部工具，含 19+ 内置基线变体
-- SQLite 缓存保证可复现运行，时序分析做污染检测
+- 2,520 条公开标注条目，14 种幻觉类型分 3 个难度层级
+- 每条含 6 项子测试（DOI/标题/作者/venue/字段完整性/跨库一致性）
+- 内置 19+ 基线变体并支持自定义工具以 JSONL 接入评测
+- SQLite-backed 缓存与时间分段支持可复现评测
 
 ## 适用场景
 
-- 评测自研引用核查工具的检测能力并生成排行榜
-- 学术出版或审稿流程中比较引用幻觉检测方案
-- 研究生成式引用错误（chimeric/near-miss 等）的检测难度分层
+- 评测我自己写的引用核查工具的幻觉检出能力
+- 对比不同 LLM 基线在引用幻觉检测上的表现
+- 研究引用幻觉检测的污染与排名稳定性问题
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **HALL**ucination bench**MARK**: A benchmark for evaluating citation hallucination detection tools.
-> L25: - **2,526 annotated entries**: 826 valid + 1,246 hallucinated with ground truth across the public splits, plus a 45
+> L14: The NeurIPS 2025 incident---where 53 papers were found to contain fabricated citations that passed peer review---ex
+> L25: - **2,520 annotated entries**: 803 valid + 1,263 hallucinated with ground truth across the public splits, plus a 45
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `e08a7d1111ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `979ce179055f` · [字段定义](../../DATASET.md)*

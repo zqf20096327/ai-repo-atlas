@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ritenv/tokensift) · 个人维护
 
-**面向 LLM prompt 的 token 效率静态检查工具**
+**面向 LLM 开发者的 prompt token 效率静态检查工具**
 
-以 TypeScript/npm 库与 CLI 双形态提供的 token 成本分析器：用供应商实际编码器对 prompt 字符串、Message[] 与工具 schema 做 tokenizer 级静态分析，20 条内置规则（uuid-bloat、pretty-json、repeated-block 等）定位浪费 token 的文本并给出实际美元成本；OpenAI 计数为精确值，Claude 无公开 tokenizer 故为校准估计并标注 confidence。支持 vitest/jest 匹配器、CI 集成（GitHub/SARIF 格式）、基线回归与部分安全 autofix，另可在 Deno/Workers 等边缘环境运行。自声明早期活跃开发状态。
+对 prompt 字符串、Message 数组与工具 schema 做确定性的本地 tokenizer 级静态分析：用服务商真实编码器分词（OpenAI 精确，Claude 用校准估算并标注 confidence），以 20 条规则找出 UUID、base64、重复块、未压缩 JSON 等浪费 token 的片段，并按当前价格换算成美元成本。以库、CLI（含 init/baseline/--fix/多种 CI 输出格式）和 vitest/jest matchers 三种形式使用；自述处于早期阶段。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 20 条内置规则检测 UUID、重复块、格式化 JSON 等 token 浪费并计算实际美元成本
-- OpenAI 用真实 BPE 词表精确计数，Claude 为校准估计且逐条标注 confidence
-- 提供 vitest/jest 测试匹配器与 CLI，输出 json/github/markdown/sarif 多种格式
-- 支持 dyn() 模板槽区分静态/动态 token 与缓存破坏检测
+- 基于服务商真实 BPE 编码器分词，OpenAI 精确计数，Claude 为校准估算并标注 confidence
+- 20 条内置规则定位 UUID/重复块/pretty JSON 等 token 浪费并给出美元成本
+- 提供 CLI、库与 vitest/jest matchers，支持 GitHub Actions/pre-commit/SARIF 输出
+- dyn() 模板插槽区分静态成本与动态预算，检测破坏 prompt cache 前缀的动态内容
 
 ## 适用场景
 
-- 在 CI 或 pre-commit 中检查 prompt 文件的 token 成本回归
-- 在测试套件里断言 prompt 不超过 token 预算
-- 审计上线 prompt 中可削减的 token 浪费以降低调用费用
+- 在 CI 中检查 prompt 文件的 token 成本并在增长时报警
+- 测试断言 prompt 不超过 token 预算且不出现 tokenift 错误
+- 为 Edge/Serverless 环境做低体积 token 分析
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:LLM 开发工具/静态分析
 
 ## 证据(README 行号)
 
-> L8: Token-efficiency linter for LLM prompts and payloads.
 > L10: Deterministic, local, tokenizer-level static analysis of prompt strings, `Message[]` arrays, and tool schemas.
+> L22: If code linters are a useful comparison: this is that, but for token cost instead of style. Same idea as ESLint fla
 > L24: Two ways to use it: as a library, called from your own code or test suite, or as a CLI, pointed at prompt files and
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e973d2ce7bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ae09baae054e` · [字段定义](../../DATASET.md)*

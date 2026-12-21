@@ -2,9 +2,9 @@
 
 ⭐ 19 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
 
-**面向 agent 的 VideoExpress 多镜头 AI 视频脚本策划技能包**
+**教 AI 助手为 VideoExpress/Artistly 规划与生成提示词的技能包**
 
-遵循开放 Agent Skills 标准的技能仓库：将歌曲、故事或旁白转化为逐镜头提示词包（起始图提示、VE multishot 视频提示、时序与 QC 检查清单）。覆盖项目 intake 问答、67 种 Create Mode 风格表、跨镜头连续性、对白与口型同步、失败模式修复等参考资料，按需由 agent 读取。为 Claude/ChatGPT/Grok/Gemini/DeepSeek 各提供一份构建及安装指南，仓库可同时作为插件市场添加；附两个配套技能。
+面向 Claude、ChatGPT、Grok、Gemini、DeepSeek 的三个 Agent Skills：VideoExpress Scripting 从创意/脚本/歌曲生成逐镜头提示词包（项目问答、Core Bible、多镜头格式、连贯性、口型对白、浏览器驱动），VideoExpress Prompt 是单提示词向导，Artistly Picture Book 将故事转为插画童书并生成 Amazon KDP 文件。三个技能共享 75 个 Creative 风格表加 3 个季节附加包。以插件市场仓库分发，含 Claude 构建与平台中立 ChatGPT 构建。为独立社区项目，与 PaulPonna.com 无关联，采用 CC BY-NC 4.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 同一技能提供 Claude 与平台中立 ChatGPT 构建两份，含各平台安装指南
-- 67 个 Creative mode 风格表，每份含风格锚点与已知失败项
-- multishot 提示词模板与失败→原因→规则对照表
-- 含 Claude in Chrome 驱动 VideoExpress 网页操作的工作流说明
+- 三个技能：VideoExpress Scripting、VideoExpress Prompt、Artistly Picture Book（beta）
+- 75 个 Creative 模式风格表加 3 个季节附加包，均附演示片段
+- 多镜头提示词格式与跨镜头连贯性（Consistent Character、链接镜头）
+- 可用 Claude in Chrome 在浏览器中驱动 app.videoexpress.ai 执行提示词包
 
 ## 适用场景
 
-- 为 AI 视频工具逐镜头策划多镜头视频脚本
-- 在多个 agent 平台上安装同一套视频提示词方法论
-- 排查生成视频中的动作漂移、场景变化等失败模式
+- 从歌曲或故事生成分镜头视频提示词包并在 VideoExpress 出片
+- 为单条视频提示词逐步打磨画面、对白、声音与镜头
+- 把故事脚本做成插画童书并生成 KDP 纸质书与 Kindle 电子书文件
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # VideoExpress Scripting — an Agent Skill
-> L3: An Agent Skill for planning and scripting multi-clip AI videos in **VideoExpress 3.5 and later** by PaulPonna.com. I
-> L20: The skill follows the open Agent Skills standard, so the same core method runs in Claude, ChatGPT, Grok, Gemini and
+> L3: Three Agent Skills that teach your AI assistant to plan, script and prompt in **VideoExpress 3.5 and later** and **A
+> L10: |**VideoExpress Scripting**|Plans, scripts and produces multi-clip videos in VideoExpress from an idea, a script or
+> L14: All three share one set of tested style sheets: **75 Creative mode styles plus 3 seasonal add-ons** (style catalogu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c75175af704` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c060dd032f39` · [字段定义](../../DATASET.md)*

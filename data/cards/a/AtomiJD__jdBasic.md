@@ -2,9 +2,9 @@
 
 ⭐ 20 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
 
-**BASIC 解释器/编译器：内置数组、图形、本地 LLM 与 MCP 服务**
+**支持运行中热改与 AI agent 协作编程的 BASIC 解释器**
 
-BASIC 语言的现代实现：字节码 VM 与 APL 风格数组向量化（IOTA/SCAN/SVD/FFT），内置 SDL3 图形、ImGui、Win32 窗体、音序器、HTTP/SQLite 等模块；可经 LLVM 编译为独立 .exe，并有裸机 x86-64 内核目标与 RP2350/ESP32-S3 微控制器移植。AI 相关部分：通过 llama.cpp 运行本地 LLM、ONNX Runtime 跑 ML 模型，并内置 MCP 服务器，使 Claude Code、Cursor 等 agent 可在程序运行中检查、修改并热替换 SUB。Windows 提供下载包，Linux/macOS 从源码构建。
+带字节码 VM 与 APL 风格数组运算的 BASIC 解释器：内置 2D/3D 图形（SDL3/OpenGL）、物理（Jolt）、Win32 窗体、音频音序器、SQLite 与 HTTP，可经 LLVM 编译为独立 .exe。通过 `--mcp` 启动内置 MCP 服务器，AI agent 可在程序运行中检查、修改变量并热替换 SUB；llama.cpp/ONNX Runtime 支持在程序内运行本地模型。Windows/Linux/macOS 提供预编译包，浏览器版免安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ BASIC 语言的现代实现：字节码 VM 与 APL 风格数组向量化（IOTA/
 
 ## 能力要点
 
-- 字节码 VM + APL 风格数组运算，LLVM 编译为原生 .exe
-- 内置 MCP 服务器，AI agent 可暂停运行中的程序、改写单个 SUB 后恢复执行
-- llama.cpp 本地 LLM 与 ONNX Runtime ML 模型接入
-- 微控制器移植（RP2350/ESP32-S3）与裸机 x86-64 内核编译目标
+- MCP 服务器允许 AI agent 暂停运行中程序、修改变量并热替换 SUB 后恢复
+- APL 式数组运算：IOTA/SCAN/OUTER/GRADE/SVD/FFT 作用于整组数组
+- LLVM 原生编译为独立 .exe，支持 Win32 窗体与可视设计器
+- llama.cpp 与 ONNX Runtime 内置，可运行本地 LLM 与 ML 模型
 
 ## 适用场景
 
-- 用 BASIC 语法写图形游戏、桌面工具或小型 OS
-- 让 Claude Code/Cursor 等 agent 通过 MCP 结对编程、运行时改代码
-- 在程序内调用本地 LLM 或 ML 模型（如 Godot RPG 的 LLM NPC）
-- 把脚本编译成独立 .exe 分发
+- 与 AI agent 结对：让 Claude 在游戏运行中直接改代码
+- 用数组写法替代循环做数值计算
+- 把脚本编译成 Windows 桌面工具
+- 写 2D/3D 游戏与实时渲染影片
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ BASIC 语言的现代实现：字节码 VM 与 APL 风格数组向量化（IOTA/
 ## 证据(README 行号)
 
 > L15: jdBasic is a BASIC interpreter with a bytecode VM and APL-style arrays.
-> L147: - llama.cpp for local LLMs, ONNX Runtime for ML models
-> L151: - MCP server (`jdbasic --mcp`) for Claude Code, Cursor, Cline and other MCP clients
+> L17: Programs can be compiled to a native `.exe`, and an MCP server lets an AI
+> L163: - llama.cpp for local LLMs, ONNX Runtime for ML models
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6deae07f1cbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ec71f1b11531` · [字段定义](../../DATASET.md)*

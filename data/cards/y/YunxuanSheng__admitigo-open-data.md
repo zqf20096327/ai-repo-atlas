@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · 推送 2026-12-20 · [GitHub](https://github.com/YunxuanSheng/admitigo-open-data) · [官网](https://yunxuansheng.github.io/admitigo-open-data/) · 个人维护 · 中文 README
 
-**留学研究生项目开放数据集（12,624 个）+ 零依赖查询巡检工具**
+**面向申请者的研究生项目数据集与浏览器查询工具**
 
-开放数据仓库：收录 12,624 个研究生项目（242 所院校、14 个国家地区），其中 2,384 个附从官网提取的申请截止日期、托福/雅思最低分与 GRE/GMAT 政策，原始文本与解析值并列发布；附标准库实现的 Python 工具做查询解析、schema 巡检、diff 与链接复检，链接检查结果随数据发布。数据来自闭源的 Admitigo 留学申请工作台与 Chrome 填表插件，产品源码不在本仓库分发。
+收录 242 所院校 12,613 条硕士/博士/MBA 项目记录，公开归档的截止日期、语言成绩与 GRE/GMAT 文本，支持浏览器内无需账号的检索、收藏与对比（shortlist 存于本地浏览器）。公开部分提供 CSV/JSON 下载与 Python 标准库查询及数据审计工具；完整数据库与产品源码保持私有。数据以 2026-12-14 快照为准，空白表示未知，需向院校确认时效。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 12,624 个项目、242 所院校、14 个国家地区的结构化 CSV 数据
-- 零依赖 Python 工具：查询、schema/重复项巡检、版本 diff
-- 全量链接抓取结果（link-check.json）随数据公开
-- raw 文本与解析值并列，展示提取结果来源
+- 12,613 条项目记录、2,382 条含成绩要求文本，按学科/国家/学位过滤
+- CSV/JSON/Python 三种数据访问方式，工具仅依赖 Python 标准库
+- 浏览器内检索与 shortlist 对比，无需账号
+- 数据字典与链接检查等审计配套
 
 ## 适用场景
 
-- 申请前按国家和专业筛选项目截止日期与语言成绩要求
-- 下载后自行维护、补充学校数据并用巡检工具校验
-- 搭建留学信息类应用时作为结构化数据源
+- 查询目标院校项目的截止日期与语言/GRE 要求原文
+- 筛选并对比多个项目建立申请 shortlist
+- 下载数据集做本地分析或审计
 
 ## 场景标签
 
- · 领域:教育/留学数据
+`数据分析` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Graduate program dataset with deadlines, English test minimums and GRE policy, plus a zero-dependency toolkit to q
-> L12: |**Dataset**|12,624 graduate programs · 242 institutions · 14 countries and regions; 2,384 with extracted requireme
-> L13: |**Toolkit**|query and parse (`admitigo_data.py`), audit and diff (`data_audit.py`), link re-check (`verify_links.p
+> L19: |2026-12-14|Directory records|With requirements text|
+> L30: ```bash
+> L43: Public data is licensed under CC BY 4.0 and tools under MIT. Third-party pages are excluded.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `234550e427a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `98f0cc477162` · [字段定义](../../DATASET.md)*

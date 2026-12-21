@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
 
-**给 AI agent 的任务上下文层：MCP 服务 + CLI，覆盖 TickTick/Notion/GitHub 等**
+**把已有任务系统变成 agent 上下文记忆的 CLI + MCP 服务器**
 
-MCP server 与 CLI，把 TickTick、Notion、GitHub、Obsidian、Airtable 等既有任务系统映射为统一任务契约，供 Claude Code、Cursor 等 MCP 客户端读写：ats find 用 RRF 融合关键词/原生/可选稠密检索分支并保留溯源，写入支持 if-match、幂等与 undo。后端始终保持权威，缓存与向量索引仅为派生态。另有 ats kg 知识图谱层：agent 提出三元组事实，人工批准后写入，无 LLM、无图数据库服务器即可运行，可导出 LadybugDB/Neo4j/FalkorDB/Graphiti。以 npm 全局安装，凭据留在 adapter 边界。
+ats 是一个 MCP 服务器与 CLI，读取用户已维护的任务系统（TickTick、Notion、GitHub、Obsidian、Airtable 等）作为 AI agent 的上下文来源：跨源检索经 RRF 融合并保留出处，写入走补丁语义与幂等键，可回滚。含两层：任务层记录留在原后端（后端始终为权威数据源）；知识图谱层 ats kg 由 agent 提案三元组、人工批准后入库，支持时间有效性查询。推荐搭配 Graphiti（服务器）与 LadybugDB（嵌入式）作图引擎。面向使用 Claude Code、Cursor 等 MCP 客户端的开发者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ MCP server 与 CLI，把 TickTick、Notion、GitHub、Obsidian、Airtable 等既
 
 ## 能力要点
 
-- RRF 融合多源检索（关键词/原生/稠密）并保留 provenance
-- 写入支持 --if-match 内容哈希、幂等键与 undo 回滚
-- ats kg 知识图谱层：agent 提案、人工批准、确定性词法评分应答、无 LLM 依赖
-- kg 可导出 LadybugDB/Neo4j/FalkorDB/Graphiti 格式
+- RRF 融合的多源检索，每条结果携带出处与置信度判定
+- 人工批准的知识图谱层：agent 提案、人类 ratified、append-only
+- 补丁语义写入：--if-match 内容哈希、幂等键、before-image 回滚
+- 适配器而非迁移：原任务应用始终为权威记录
 
 ## 适用场景
 
-- 让编码 agent 读写我现有 TickTick/Notion/GitHub 里的任务与决策
-- 跨多个任务系统做一次带溯源的统一检索
-- 把 agent 会话中产生的 durable 事实沉淀为人工批准的知识图谱
+- 让编码 agent 跨 TickTick/Notion/GitHub 检索任务与决策上下文
+- 把 agent 从会议、任务、仓库中提炼的事实经人工审核沉淀为知识图谱
+- 团队任务系统中为多个 agent 提供可追溯的任务交接与执行记录
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `96b11c2ca10f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `72d11100c623` · [字段定义](../../DATASET.md)*

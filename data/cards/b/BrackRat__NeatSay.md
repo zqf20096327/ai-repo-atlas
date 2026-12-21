@@ -2,16 +2,16 @@
 
 ⭐ 20 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/BrackRat/NeatSay) · [官网](https://neatsay.app) · 个人维护 · 中文 README
 
-**面向个人用户的本地 AI 语音输入与本地 Agent 委派工具**
+**给 Windows/macOS 用户的语音输入与本地 Agent 任务分发工具**
 
-用 Rust、Tauri 2 与 React 构建的 Windows/macOS 原生语音输入工具：按住全局热键即可在光标处实时流式听写并润色，对选中文本口述改写/总结指令；在输入框外圈选屏幕内容并说话，可通过 ACP 协议把任务交给本地 Claude Code、Codex、OpenCode 等 Agent。ASR 与 LLM 可拆分配置 11 家服务商的自有 API key，无中转服务器与订阅锁定，密钥与历史记录本地加密存储。提供 Windows 安装包、macOS dmg 及源码构建路径。
+基于 Rust + Tauri 2 + React 的原生语音输入工具：按全局热键后根据上下文自适应——文本框内流式听写并润色、选中文字口述改写、输入框外附带屏幕截图与指针轨迹把任务经 ACP 协议路由给本地 coding Agent（Claude Code、Codex、OpenCode 等）。ASR 与 LLM 可在 11 家服务商间自由拆分搭配，使用用户自己的 API key 直连、无中转服务器；敏感 Agent 命令需明确授权。提供 Windows 安装包与 macOS .dmg，也可从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一全局热键按场景自适应：听写/选区改写/本地 Agent 委派
-- 经 ACP 协议驱动本地 OpenCode、Claude Code、Codex 等 Agent，敏感命令需授权确认
-- ASR 与 LLM 拆分路由 11 家服务商，支持任意 OpenAI 兼容端点
-- 个人词典路由到各语音模型的热词通道，历史记录可搜索
+- 单一全局热键按场景自适应：听写/选区改写/Agent 任务三种模式
+- 经 ACP 协议把圈选内容与口述任务路由给本地 Agent，敏感命令需 Deny/Allow 授权
+- ASR 与 LLM 可跨 11 家服务商拆分组合，支持 OpenAI 兼容端点
+- 本地加密存储 API key 与历史记录，零遥测、无中转服务器
 
 ## 适用场景
 
-- 在任意应用的输入框里用语音流式听写并自动润色
-- 圈选屏幕内容后口述任务，让本地编码 Agent 代为执行文件操作
-- 为不同前台应用配置不同的语音润色风格
-- 维护个人术语词典以提升专有名词识别准确率
+- 在任意输入框长按热键口述并实时润色成文
+- 选中一段文字后口述指令让它原地改写或总结
+- 圈选屏幕内容把文件批处理任务交给本地 coding Agent
+- 为中文术语维护个人词典提升识别准确度
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L30: NeatSay is a native Windows &amp; macOS AI voice-input tool built with Rust, Tauri 2, and React. The name says what
-> L42: Circle anything on your screen or point at a folder and speak. NeatSay attaches a screenshot, your pointer trail, a
+> L34: - **In a text field**: real-time streaming dictation and style polishing directly at your cursor.
+> L56: Choose from built-in (*Light*, *Natural*, *Concise*) or custom prompt styles, map them automatically per foreground
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a5b44db31f3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `5eacf6bd776f` · [字段定义](../../DATASET.md)*

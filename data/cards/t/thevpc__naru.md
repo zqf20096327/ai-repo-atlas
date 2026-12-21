@@ -2,9 +2,9 @@
 
 ⭐ 19 · Java · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/thevpc/naru) · 个人维护
 
-**面向 JVM 的持久化 actor 式 AI agent 运行时**
+**给 JVM 开发者的持久化 actor 式 AI agent 运行时**
 
-NARU 是基于 Java 的通用 agent 运行时与微内核式平台，可作为库嵌入或作为完整应用（Nuts 包）启动。提供持久化会话（可插拔 NaruSessionStore）、并发任务调度、可在运行中修改的例程（routine）、脚本化 REPL，以及扩展点机制用于组合领域专属 agent。LLM 接入覆盖 Ollama、llama.cpp、OpenAI、Anthropic、Gemini、Groq、DeepSeek、Qwen 等本地与云端提供方。当前自带工具偏向软件开发场景；后端 turn API 标注为早期阶段，README 列出多项未完成的必需事项。
+NARU 是一个通用 Java agent 运行时与微内核风格平台，可作为库嵌入或作为完整应用启动。提供可插拔持久化的会话存储（支持 checkpoint/save/load）、并发任务调度与 durable 事件、REPL 脚本化运行，以及模型评估命令（编译、测试、隐藏验收测试的确定性打分）。通过扩展点组合模型、工具与会话存储；当前工具偏软件开发场景，且 backend turn API 尚处于 early 状态，README 列有大量待完成的可靠性 TODO。经 Nuts 包管理器分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NARU 是基于 Java 的通用 agent 运行时与微内核式平台，可作为�
 
 ## 能力要点
 
-- 可插拔会话存储（文件实现可替换为自有数据库）与 checkpoint 恢复
-- 并发任务运行时：durable 事件、等待、例程与任务局部状态
-- 本地与云端 LLM 提供方扩展（Ollama/llama.cpp/OpenAI/Anthropic/Gemini/Groq/NIM 等），支持按任务选模型与流式输出
-- 微内核式组合：模型、工具、会话存储经扩展点发现
+- 可插拔持久化会话存储，支持 checkpoint、save、load
+- 并发任务运行时：durable 事件、waits、routines、任务局部状态
+- 支持多 LLM 提供方与本地运行时，可按任务选模型并流式输出
+- /assess 以确定性打分评估模型，/assess sweep 按难度分级比较多个模型
 
 ## 适用场景
 
-- 在 JVM 项目中嵌入可持久化的多任务 agent 运行时
-- 通过 REPL 与例程脚本执行多阶段软件修复/审查流程
-- 组合自有工具与模型提供方构建领域专属 agent
+- 在 JVM 应用中嵌入可持久化的 agent 会话与任务调度
+- 用确定性基准对多个模型做编码能力评估与分级比较
+- 以 REPL/routine 方式编排多阶段开发任务（定位问题、生成补丁等）
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > A durable, actor-based AI agent runtime for the JVM.
-> L53: context, and execution policy. The more useful label is **agent runtime/platform** because
-> L66: LLM applications and orchestration. NARU aims to provide both an embeddable runtime and
+> L57: context, and execution policy. The more useful label is **agent runtime/platform** because
+> L8: NARU is a general-purpose Java agent runtime and microkernel-style platform. It is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `7f021247c9ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `12851517dbc7` · [字段定义](../../DATASET.md)*

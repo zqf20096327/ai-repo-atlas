@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
 
-**把 Hermes Agent 接入 Nextcloud Talk 的自托管桥接**
+**把 Hermes Agent 助手接入 Nextcloud Talk 的自托管桥接器**
 
-面向已有 Nextcloud Talk 的自托管运维者：通过签名 webhook 把 Talk 机器人接入独立部署的 Hermes CLI，用户在聊天中提问、上传文件并接收回答。机制上提供持久队列与每房间有序任务、短期上下文与可选 SQLite 记忆、受保护的工具审批（/approve、/deny）、定时报告投递（cron 插件需另行安装），本地用 ffmpeg+whisper.cpp 转录音频、pdftotext 提取 PDF。要求 Linux、HTTPS 反代与单独安装的 Hermes CLI；自托管不改变外部模型处理的位置。
+独立集成项目，通过 Talk bot webhook 将 Hermes Agent 接入 Nextcloud Talk，使个人、团队与自托管用户在聊天中向 AI 助手提问并获得回复。机制包括：按房间排序的后台任务队列与进度通知、用户/房间/配置/工具四级权限与受保护操作交互审批、可选 SQLite 本地记忆实现跨会话上下文、ffmpeg+whisper.cpp 语音转录、Poppler 处理 PDF、定时通知与可选 cron 插件。默认路径为 CLI 桥接，原生 Gateway 集成为实验性且仅支持文本。需单独配置的 Hermes 安装与 HTTPS 路由。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 签名 webhook 收发与用户/房间准入及工具授权交集控制
-- 持久队列、任务检查/取消与执行者绑定的受保护操作审批
-- 可选 SQLite 本地记忆与房间级上下文隔离
-- 本地音频转录（ffmpeg+whisper.cpp）与有界 PDF 文本提取
+- Talk bot webhook 接入，带队列任务、进度通知与 /jobs 检查命令
+- 用户/房间/配置/工具权限体系与受保护操作的认证审批流程
+- 可选本地 SQLite 记忆与最近会话上下文组合实现跨会话连续性
+- 语音消息经 ffmpeg 与 whisper.cpp 转录，PDF 经 Poppler 提取文本
 
 ## 适用场景
 
-- 在 Nextcloud Talk 里向 Hermes Agent 提问并延续对话
-- 控制允许哪些用户、房间、工具接入聊天机器人
-- 通过聊天接收定时报告与告警
+- 在自己托管的 Nextcloud Talk 房间里与 AI 助手对话并追问
+- 在聊天中提交文档总结、报告撰写等长任务并跟踪进度
+- 对受保护工具操作要求逐条审批的自托管团队环境
+- 用语音消息向助手下达请求
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: Connect a Talk bot to an operator-configured Hermes Agent installation. Ask questions, work with supported attachmen
-> L20: - Conditional image access for Hermes vision, local audio transcription, and bounded PDF text extraction.
-> L41: - A separately installed and configured Hermes CLI supporting `chat --query-file`, `--oneshot`, `--quiet`, `--sourc
+> L11: **Intelligent AI assistance within Nextcloud Talk.**
+> L46: The standard CLI-backed bridge is the default. Optional features require the dependencies and permissions in Config
+> L89: - A separately configured Hermes installation with the selected model/provider and supported transport. The default
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `1cf204efe9b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b8512e7dc50c` · [字段定义](../../DATASET.md)*

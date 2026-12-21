@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LeoLin990405/oral-interview-transcription-skill) · 个人维护 · 中文 README
 
-**面向口述史与播客从业者的访谈逐字稿去口语化整理流水线**
+**给口述史/播客整理者的逐字稿去口语化 agent 技能流水线**
 
-仓库提供两个 Agent Skills：`oral-history-master` 负责 Pass 1 去口语化整理，`oral-history-quality-guard` 按七个违规类别逐轮次做交付审计。核心机制包括：机器可读的 `term_lock` 术语契约（每块编辑前重读以抵抗上下文漂移）、带重叠的切分长文处理、一致性检查与忠实度检查两道确定性闸门，以及基于真实 diff 生成 Markdown/HTML/Word 修订的审阅包。核心管线仅用 Python 3.9+ 标准库，python-docx/openpyxl 为可选依赖。仓库明确声明机械检查为启发式，最终忠实度判断需人工复核，不做出版级编辑（Pass 2 另行执行）。
+仓库提供两个 Agent Skills：`oral-history-master`（Pass 1 去口语化流水线）与 `oral-history-quality-guard`（七类违规交付审计），外加 13 个 Python 脚本、24 个 unittest 用例和合成端到端示例。核心机制包括机器可读的 `term_lock` 契约、分块长文编辑、跨块一致性检查与字级 diff 审阅包（Markdown/HTML/Word 修订）。核心流水线仅依赖 Python 3.9+ 标准库，本地运行；`python-docx`/`openpyxl` 仅在导入 .docx/.xlsx 时需要。仓库明确声明不处理音频、不承诺出版级质量，需人工与受访者复核。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 术语表、语气配置与编辑开关以机器可读 `term_lock.md` 契约固化
-- 一致性检查与忠实度检查双重确定性闸门（长度比、新增数字/专名、被删的不确定表述）
-- 由同一 diff 生成 Markdown 对照、HTML 审阅与 Word 修订稿
-- 本地运行、仅用标准库，无需模型调用即可跑通确定性流程
+- 两个 Agent Skills（Pass 1 流水线 + 质量审计）与 13 个确定性脚本
+- 机器可读 term_lock 契约 + 分块处理抵抗上下文漂移
+- 同一 diff 生成字级审阅包：Markdown/HTML/Word 修订
+- 核心流水线仅用标准库、本地运行，无需模型调用即可复现 demo
 
 ## 适用场景
 
-- 整理口述历史访谈的逐字稿，产出供受访者签署的 Pass 1 稿
-- 播客访谈文字稿的去口语化编辑与逐轮次忠实度审计
-- 数字人人文研究中的访谈文本整理方法论实践
+- 把口述史访谈逐字稿整理成保留口语特征的 Pass 1 初稿
+- 处理播客访谈转写稿并逐字核对是否有编造或删改
+- 数字人病学者的访谈资料整理与存档工作流
 
 ## 场景标签
 
-`AI 写作` `文档解析` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5: **A methodology-grounded pipeline that turns verbatim interview transcripts into faithful, reviewable editorial draf
+> L115: Both directories are Agent Skills with `SKILL.md` frontmatter. Copy them into the skills directory
 > L18: > **Current state.** The repository ships two Agent Skills — `oral-history-master` (the Pass 1
-> L128: |Agent skill (recommended)|The agent performs surveyor and editor judgments, calls the scripts between steps, and 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e55d61ae72f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c42806cace74` · [字段定义](../../DATASET.md)*

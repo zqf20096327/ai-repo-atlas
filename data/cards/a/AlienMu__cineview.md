@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/AlienMu/cineview) · [官网](https://cineview.pages.dev) · 个人维护 · 中文 README
 
-**无依赖的原生 HTML 落地页框架，附 AI 规划技能与设计参考**
+**面向落地页开发的滚动时间轴 Web Components 框架，附 AI 设计技能**
 
-用少量自定义元素（cv-scene、cv-animate、cv-video 等）在纯 HTML 中编写落地页与交互演示：页面拆为场景，各场景有时间线，元素以 fx、duration、after 等属性声明位置，滚动或拖动驱动时间线。无运行时依赖，可在普通 HTML 或 React 等框架页面中使用。面向开发者与 AI 助手协作场景：提供 llms.txt 阅读索引、AI 设计工作流、41 条设计参考及 skills/cineview-design 设计技能（可放入 Claude Code 的 .claude/skills/）。
+Cineview 是一个纯 HTML 的落地页与交互演示框架：页面由若干 cv-scene 场景组成，每个场景有独立时间轴，读者通过滚动或手指拖动推进时间，元素用 fx、duration、after 等属性声明在时间轴上的位置。无运行时依赖，可在纯 HTML 或 React 等框架页面中使用；支持逐帧跟随滚动的视频、可中断可回退的手势、无闪烁首屏与 reduced-motion。附带一个设计技能（skills/cineview-design），供 AI 助手在写页面前先与用户确认分镜。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 场景+时间线模型，滚动/拖动驱动元素动效（rise/wipe/focus 等预设）
-- 零运行时依赖，自定义元素可在纯 HTML 或 React 页面中使用
-- cv-video 按时间线逐帧播放视频，支持正放倒放
-- 提供 41 条设计参考、32 种布局与 AI 分镜规划技能
+- 场景+时间轴模型：滚动或拖动驱动，1 ms/像素的 held scene，可反向回退
+- fx 预设（rise/wipe/focus/reveal/draw/count/duotone 等）可逗号组合
+- cv-video 逐帧正反向播放视频跟随时间轴；reduced-motion 与 cv-pause 可访问性支持
+- 附带 AI 设计技能与 llms.txt 阅读索引、41 个设计参考
 
 ## 适用场景
 
-- 编写带滚动叙事的落地页或交互演示
-- 让 AI 助手按分镜规划并生成 Cineview 页面
-- 在 React 等现有框架项目中加入场景化滚动动画
+- 用原生 HTML 快速搭建带滚动动画的产品落地页
+- 制作交互式演示页面（手机拖动翻页/桌面滚动）
+- 让 Claude Code 等 AI 助手按分镜流程协作生成页面
 
 ## 场景标签
 
- · 领域:前端/网页开发
+ · 领域:前端开发/落地页框架
 
 ## 证据(README 行号)
 
-> L23: Cineview writes landing pages and interactive presentations with a handful of custom elements. A page is a series o
+> L7:  A landing-page framework in plain HTML: scenes with their own timelines, moved by the reader's scroll or finger.
 > L61: Cineview is written so that an AI assistant can plan and build pages with it. Start from llms.txt, the reading inde
-> L70: `skills/cineview-design` has an AI assistant plan the page with you before building it (what it is for, two or thre
+> L70: `skills/cineview-design` has an AI assistant plan the page with you before building it. It asks first which devices
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `7add38368549` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a75c3419a109` · [字段定义](../../DATASET.md)*

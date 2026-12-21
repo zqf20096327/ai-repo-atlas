@@ -1,10 +1,10 @@
 # cognisrun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
 
-**自托管 Agent 工作区：让 AI agent 执行真实工作并协作**
+**自托管的多智能体工作平台：让 Agent 执行、协作、产出可审阅成果**
 
-部署在自己基础设施上的多服务 Agent 平台，由控制器（用户、agent、工作流、路由、UI）与执行器（shell、浏览器、LSP、MCP、可选本地推理）分离构成。Agent 产出带版本与评论的文档、看板与小应用（数据存于对象存储与 DuckDB）；工作流可混用确定性工具调用与 agent 步骤以控制 token 消耗；配备 Intaris 护栏与 Mnemory 记忆两个伴随服务。安装依赖 Git 与 Docker Compose，支持 Python、Homebrew 等替代方式，面向个人到团队的自托管使用者。
+以云原生架构自托管运行的多智能体平台，分为 controller 与 executor 两层：controller 管理用户、Agent、对话、工作流与路由，executor 在笔记本、家庭服务器或容器中运行 shell、真实浏览器、LSP 与 MCP 服务器。结果以带版本与评论的文档呈现（报告、仪表盘、微应用），工作流中仅在需要判断的步骤启动模型以控制 token 消耗。通过 Docker Compose 运行多个服务（含 Mnemory 记忆与 Intaris 护栏），以 BSL 1.1 许可发布，2030 年起转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 控制器/执行器分离架构：工具在数据所在处执行
-- Agent 步骤仅在需要判断处运行，未变更的定时检查不启动模型
-- 作为 OpenAI 兼容代理工作，按任务/会话展示成本明细
-- 支持 Signal、iMessage（经 BlueBubbles）等消息渠道与移动端应用
+- controller/executor 分离架构：决策与执行分离，工具在有工作处运行
+- 工作流步骤可为确定性工具调用与 Python 程序，仅判断步骤启动 Agent
+- 支持 OpenAI、Anthropic、OpenAI 兼容 API、LiteLLM 或 Ollama，带路由与故障转移
+- Intaris 护栏服务审计工具调用并请求批准，Mnemory 提供长期记忆
 
 ## 适用场景
 
-- 自托管私有多 agent 工作区管理个人或家庭事务
-- 定时运行混合确定性步骤与 agent 步骤的工作流
-- 团队共享 agent、文档与知识库协作完成任务
+- 在自己基础设施上运行执行研究、写代码、定时工作流的 Agent
+- 通过手机或桌面审阅 Agent 产出的报告与仪表盘
+- 搭建多 Agent 协作团队并共享项目知识库
+- 以本地模型控制 API 成本，按任务统计花费
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **A self-hosted workspace where AI agents do real work.** Think of a private
-> L40: - **Your models, costs under control.** OpenAI, Anthropic,
-> L157: Cognis separates the **controller** from **executors**. The controller is the brain: it owns users, agents, conver
+> L5: **AI agents that do real work, on your own infrastructure.** A self-hosted
+> L44: - **Your models, costs under control.** OpenAI, Anthropic,
+> L60: Cognis is not a minimal single-binary tool. It runs as a few services and is
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `f703d550bd5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9e7e4738091a` · [字段定义](../../DATASET.md)*

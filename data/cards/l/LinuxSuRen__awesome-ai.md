@@ -2,9 +2,9 @@
 
 ⭐ 20 · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LinuxSuRen/awesome-ai) · [官网](https://linuxsuren.github.io/awesome-ai/) · 个人维护 · 中文 README
 
-**持续更新的 AI 工具收录清单：按用途分类导航**
+**收录各类 AI 工具的策展清单（含对话/编程/开发工具等分类）**
 
-以清单形式收录 AI 工具，按 Chatbot、CodeAssistant、Develop Tool、Local、Search、Search Engine、Text to Image 等类别组织，每类附工具名与创建方表格。README 由 YAML 数据文件经模板与 generator workflow 自动生成，贡献者需在 data 目录新增 YAML 文件并遵守收录门槛（链接真实可访问、不收录仿冒站点与灰色 API 转售/中转站）。含 15 个对话助手、73 个开发工具、95 个其他服务等共 200 余条条目。
+以 YAML 数据文件驱动的 AI 工具收录清单，README 由模板与 generator workflow 自动生成。条目分为 Chatbot、CodeAssistant、Develop Tool、Local、Search、Text to Image 等分类表格，每条记录名称与创作者，收录约 200+ 项工具。收录门槛要求链接真实可访问，不收录仿冒知名模型名的非官方站点与灰色 API 转售/中转站；贡献流程为在 data 目录新增 YAML 文件并使用现有分类。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按用途分为 9 个类别，共收录 200 余个 AI 工具
-- README 由 YAML 数据经 generator workflow 自动生成，贡献走 data 目录 YAML 流程
-- 声明收录门槛：不收录仿冒知名模型名的站点与灰色 API 转售/中转站
+- 按 Chatbot/CodeAssistant/Develop Tool/Local/Search/Text to Image 等分类组织条目
+- README 由 README.tpl 与 generator workflow 自动生成，数据源为 data 目录 YAML
+- 收录门槛：不收仿冒站点与灰色 API 转售/中转站
+- 持续更新并接受 PR 贡献
 
 ## 适用场景
 
-- 按类别浏览查找对话助手、编程助手等 AI 工具
-- 了解某类别下有哪些工具及其创建方
-- 通过 YAML 贡献流程推荐新工具收录
+- 查找对话助手、编程助手、AI 开发工具等类别的工具入口
+- 按本地部署分类寻找私有化运行的 AI 工具
+- 为收录新 AI 工具按 CONTRIBUTING 规范提交 YAML
 
 ## 场景标签
 
@@ -36,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: # 🤖 Awesome AI
 > L5: **精选优质 AI 工具收录：对话助手、编程助手、开发工具、图像生成……持续更新**
-> L295: 1. 在 data 目录新增一个 YAML 文件（如 `data/my-tool.yaml`），**请勿直接编辑 README.md**
+> L296: 欢迎推荐新的 AI 工具，步骤与字段规范见 CONTRIBUTING.md。要点：
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `998b609ad6a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7cb4d87dc0f0` · [字段定义](../../DATASET.md)*

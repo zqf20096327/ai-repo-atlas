@@ -2,15 +2,15 @@
 
 ⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
 
-**Rust/Tauri 桌面数据库工作台，支持多种数据库与 AI SQL 生成**
+**面向开发者的开源多数据库桌面客户端，含 AI SQL 生成**
 
-面向开发者的本地数据库客户端：直连 PostgreSQL、MySQL、MariaDB、CockroachDB、SQLite、libSQL/Turso、Cloudflare D1、DuckDB 及 CSV/JSON/Parquet 文件，提供行内编辑（含 dry-run 暂存模式）、多标签 SQL 控制台、Drizzle/Prisma 查询编写与 schema 差异迁移生成。支持 Supabase、Neon、Turso 等账号 OAuth 登录替代连接字符串。AI 功能为基于 schema 的 SQL 生成（⌘I），可选 OpenAI/Anthropic/Gemini/Groq 或完全离线的 Ollama；未添加 API key 时 AI 功能不启用。安装包为 tens of megabytes 级别，GPLv3，无付费版。
+基于 Rust 与 Tauri 的桌面数据库工作台，支持 PostgreSQL、MySQL、MariaDB、CockroachDB、SQLite、libSQL/Turso、Cloudflare D1、DuckDB、Redis/Valkey 及 CSV/JSON/Parquet 文件。提供表格浏览与内联编辑（含 dry-run 暂存）、Monaco 多标签 SQL 控制台、Drizzle/Prisma 查询编写与 schema 比对。AI SQL 生成基于表 schema，可接入 OpenAI、Anthropic、Gemini、DeepSeek、Ollama 等多个提供商；内置本地 MCP server 供 Claude Code、Cursor 等编码代理访问已授权连接。安装方式覆盖 Homebrew、winget、APT、DNF、Flatpak、Snap、Nix。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 8 种数据库引擎统一浏览/编辑/查询/导出流程
-- schema 感知 AI SQL 生成，支持 Ollama 完全离线运行
-- Drizzle/Prisma 原生查询编写与 schema 差异迁移生成
-- DuckDB 会话查询 CSV/JSON/Parquet 并可跨文件 join
+- 支持 11 类数据库引擎，分 Core/Supported/Beta 三级支持并标注已知缺口
+- 通过 OAuth/Token 登录 Supabase、Neon、Turso、PlanetScale 等托管平台免粘贴连接串
+- 内置本地 MCP server，编码代理按连接粒度获得只读/提议/读写权限，破坏性语句需审批
+- AI SQL 生成支持多提供商，Ollama 路径完全离线
 
 ## 适用场景
 
-- 在桌面端直接浏览、编辑和查询多种数据库
-- 不写连接字符串，通过账号登录连接托管数据库
-- 用自然语言生成基于 schema 的 SQL 查询
+- 在桌面端浏览、编辑、导出多种数据库的数据
+- 托管数据库免连接串登录并自动填充引擎与 SSL 配置
+- 在 Claude Code 或 Cursor 中通过 MCP 复用已授权的数据库连接
+- 无网络环境下用 Ollama 生成基于 schema 的 SQL
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  A native database workbench for PostgreSQL, MySQL, MariaDB, CockroachDB,
-> L33: - **Schema-grounded AI SQL** on `⌘I` / `Ctrl+I`, through OpenAI, Anthropic, Gemini, Groq, or a fully offline Ollama
+> L7:  A native database workbench for PostgreSQL, MySQL, MariaDB, CockroachDB, SQL Server,
+> L33: - **Schema-grounded AI SQL** on `⌘I` / `Ctrl+I`, through OpenAI, Anthropic, Gemini, Groq, DeepSeek, Kimi, GLM, Qwen
+> L136: Dora ships a local MCP server in the same binary. Coding agents start it over
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `566f125129d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3310ea9cdfc8` · [字段定义](../../DATASET.md)*

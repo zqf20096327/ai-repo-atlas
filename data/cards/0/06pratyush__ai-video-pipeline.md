@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/06pratyush/ai-video-pipeline) · [官网](https://06pratyush.github.io/ai-video-pipeline/) · 个人维护
 
-**本地 GPU 文本转视频生成器：脚本一键生成成片 MP4**
+**本地 GPU 文本脚本生成配音字幕成片的开源视频生成器**
 
-面向自有 NVIDIA GPU 用户的本地视频生成应用：粘贴文字脚本，选风格预设（Skill），经八阶段流水线产出带旁白、配乐、字幕与调色的 MP4。机制上由 ComfyUI 运行 Wan2.1 生成视频片段，Ollama 上的 Gemma 3/4B 改写脚本并生成场景提示词，Kokoro TTS 合成旁白，faster-whisper 生成字幕，MusicGen 配乐，FFmpeg 合成。提供 Electron 桌面安装包（Win/Linux/macOS），支持模板、批量渲染与 VRAM 自动降级；首次启动约需下载 20 GB 模型，之后离线运行。AMD GPU 暂不支持。
+AI Video Studio 是本地运行的文生视频流水线：用户粘贴脚本并选择风格预设后，通过 Gemma（经 Ollama）改写提示词、FLUX 生成角色图与首帧、Wan2.2 经 ComfyUI 生成视频片段、RIFE 插帧到 48 fps、Kokoro TTS 配音、faster-whisper 逐词对齐字幕、ACE-Step 配乐、FFmpeg NVENC 合成，全流程在本机 GPU 上执行，无需 API key。提供 Windows/Linux/macOS 安装包与源码构建，要求 NVIDIA 8 GB VRAM 以上，AMD GPU 与 CPU 模式不支持。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Wan2.1 + ComfyUI 本地视频生成，8 阶段流水线
-- Ollama 上的 Gemma 3/4B 生成场景提示词
-- VRAM 智能路由：显存满时自动降级到小模型
-- 7 个内置风格 Skill 与模板/批量/版本历史功能
+- 七阶段本地渲染流水线：脚本→配音→关键帧→片段→插帧→配乐→合成
+- 角色一致性机制：FLUX 绘制角色表并生成每场景首帧，Wan2.2 从关键帧动画化
+- Smart VRAM Routing：GPU 满载时自动降级，标题栏实时显存仪表
+- 7 种内置风格 Skill 预设，支持自定义 JSON Skill 与批量渲染队列
 
 ## 适用场景
 
-- 本地离线生成 YouTube 解说或教程视频
-- 为短视频平台批量渲染竖屏内容
-- 无云服务依赖的产品演示视频制作
+- 制作 YouTube 讲解、TikTok/Reels 短视频等解说内容
+- 离线环境下渲染产品演示与教程视频
+- 需要内容不出本机的私有视频生成流水线
 
 ## 场景标签
 
-`视频生成` `语音合成` `语音识别` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L30: **AI Video Studio is a free, open-source, local AI video generator for Windows, Linux and macOS.**
-> L31: You paste a text script, pick a style preset, and it produces a finished MP4 — narrated, scored,
-> L37: Every stage is local: Wan2.1 renders the video through
+> L37: Every stage is local and runs on your GPU: Gemma via
+> L161: Write a script. Pick a Skill. Hit Generate. Five to fifteen minutes later you have a finished MP4 with narration, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `e14f0cb8b47d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `03c3da04fa0e` · [字段定义](../../DATASET.md)*

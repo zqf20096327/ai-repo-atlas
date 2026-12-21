@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fegone/claude-code-delegate-local) · 个人维护
 
-**让 Claude Code 把子任务委派给本地模型或其他后端的 MCP 服务器**
+**MCP server：把 Claude Code 子任务委派给本地模型或云端 API 执行**
 
-一个面向 Claude Code 的 MCP 服务器：保持 Claude Code 作为编排器，将单个任务委派到本地模型、云 API、Codex CLI、Google Antigravity CLI 或 DeepSeek Harness 启动器。支持以 Markdown 定义 agent，经 HTTP 后端运行并带文件工具与可选 shell 执行；提供同步批量执行、CLI 后台作业与 watcher、后端健康检查与 agent 发现。通过 Bifrost 或 LiteLLM 网关接入，需 Python 3.11+、uv 与 Claude Code，并可在注册时配置大量环境变量（并发、超时、配额、日志等）。
+以 MCP server 形式接入 Claude Code，保持 Claude Code 作为编排者，将单个任务分派到本地模型、云 API、Codex CLI、Google Antigravity CLI 或 DeepSeek Harness 启动器执行。通过 Bifrost 或 LiteLLM 网关路由请求，支持 Anthropic/OpenAI 两种消息格式、后端健康检查、Markdown agent 的同步批量运行与后台 CLI 作业、并行槽位与轮次预算控制、日志轮转等。要求 Python 3.11+、uv 与 Claude Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 保持 Claude Code 编排会话的同时将任务委派到本地或云后端
-- Markdown agent 定义，支持文件工具与可选 shell 执行
-- Bifrost 与 LiteLLM 双网关选择及健康检查工具
-- 暴露 9 个以上工具：同步委派、批量并行、Codex/Antigravity 作业提交与轮询
+- 保持 Claude Code 编排会话，子任务可委派到本地模型或云端
+- 支持 Bifrost 与 LiteLLM 双网关，兼容 Anthropic/OpenAI 消息格式
+- 提供同步批量运行与后台 CLI 作业两种执行模式，含健康检查与后端状态查询
+- 提供并行槽位、轮次预算、超时、日志轮转等运行控制配置
 
 ## 适用场景
 
-- 在本地模型上运行 Claude Code 的部分子任务
-- 批量并行执行多个 Markdown agent 任务
-- 通过配额与并发限制管理 Codex CLI 作业
+- 在 Claude Code 中把部分子任务路由到本地模型以使用本地算力
+- 通过网关把 agent 任务分发到 DeepSeek 或 OpenAI 兼容后端
+- 以批量方式并行运行多个 Markdown agent 任务
+- 统一管理 Codex CLI 等后台作业的并发与配额
 
 ## 场景标签
 
-`模型网关` `Agent 框架` `多智能体` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: `delegate-local` is an MCP server for Claude Code. Keep Claude Code as the orchestrator and send individual tasks t
 > L15: - Run Markdown agents with file tools and optional shell execution through an HTTP backend.
-> L133: |`delegate_to_local_agent`|Run a Markdown agent on the configured backend and wait for the result.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ddcdc5643d21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5b03f4787d4b` · [字段定义](../../DATASET.md)*

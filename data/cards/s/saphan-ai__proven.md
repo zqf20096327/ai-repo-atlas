@@ -2,43 +2,44 @@
 
 ⭐ 19 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/saphan-ai/proven) · [官网](https://saphan.ai) · 个人维护
 
-**必须出示证据的 AI 代码评审工具：附失败测试或数据查询**
+**可无模型运行的代码审查工具：只报告可证明的缺陷与风险**
 
-面向拉取请求评审的 AI 工具：六个 Agent（Planner/Investigator/Prover/Skeptic/Judge/Writer）协作，只报告可证明的问题——在改动上失败、在此前代码上通过的测试，或带返回行的数据查询（OSV/CISA KEV/FIRST EPSS 漏洞库）。测试在无网络无密钥的容器中运行，每次评审留下签名证据包，`proven verify` 可离线重推每个结论。评审模型默认 Qwen 与 DeepSeek，NVIDIA 安全模型做护栏；可部署为 GitHub/Gitea Action 或完全离线运行。README 详细列出未测量项与已知限制。为 2026 年 Open Agent Hackathon 六天内由 AI 编码舰队公开构建的项目。
+Proven 审查 Git 变更与 pull request：对照 OSV/CISA KEV/EPSS 等公开数据源检查依赖风险，运行确定性规则，标记缺失或占位性的提交描述，生成 JSON/SARIF/Markdown/HTML 报告。无模型模式下不调用任何模型 API；接入 OpenAI 兼容 API 或已认证的 CLI 账号后，可追加代码调查、生成回归测试并对比声明范围与实现。当前支持 Go（含注释检查）的测试生成与修复验证，Python/TypeScript/JavaScript 支持部分能力，README 标注为开发预览。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 六 Agent 流水线，'无证据不报告'：Judge 按固定规则计数证据，模型置信度不算数
-- Prover 在无网络无密钥容器中运行测试，命令由 Proven 自建而非模型生成
-- 签名证据包 + `proven verify` 离线重推每个裁决
-- 输出 PR 评论、JSON、SARIF 与文本；支持 GitHub/Gitea/自托管/完全离线
+- 无模型模式：零模型调用完成依赖风险检查与规则审查
+- 接入 OpenAI 兼容 API 后追加代码调查、回归测试生成与声明范围比对
+- PR 描述、提交消息、评论逐条独立评估并保留原始引用
+- 适配器架构：语言、数据源、模型、测试运行器均可扩展
 
 ## 适用场景
 
-- 在拉取请求上获得附带可复现证据的 AI 评审
-- 安全变更由第二模型族（不同家族）独立复审
-- 离线验证历史评审结论是否成立
+- 在接入模型账号前对依赖变更做无模型的依赖风险审查
+- 核验 PR 描述与提交消息所声明范围是否与代码一致
+- 在 CI 中输出含证据引用的 JSON/SARIF 审查报告
 
 ## 场景标签
 
-`代码审查` `网络安全` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L37: Proven reviews a pull request with six agents: a **Planner** names the risks, an **Investigator** gathers facts, a
-> L41: - **No evidence, no finding.** A finding counts only with a test that fails on the change and passes on the code be
+> L5: Proven reviews Git changes and pull requests. It checks dependency risks against public data, runs deterministic rul
+> L15: No model account, model API key or vendor CLI is needed for the standalone image.
+> L144: Use an OpenAI-compatible API, or an authenticated CLI account you already have. Vendor CLIs and login profiles are
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `178c2f863aa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4ce52ebb2ef4` · [字段定义](../../DATASET.md)*

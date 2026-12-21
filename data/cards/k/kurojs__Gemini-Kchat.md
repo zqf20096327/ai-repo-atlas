@@ -2,9 +2,9 @@
 
 ⭐ 21 · QML · LGPL-2.1 · 推送 2026-11-14 · [GitHub](https://github.com/kurojs/Gemini-Kchat) · [官网](https://www.pling.com/p/2327619/) · 个人维护
 
-**KDE Plasma 桌面聊天挂件：在面板中直接使用 Google Gemini**
+**KDE Plasma 面板上的 Gemini 聊天小组件，支持文件操作与 TTS**
 
-面向 KDE Plasma 6 用户的桌面 plasmoid，通过 Google AI Studio API 接入 Gemini，支持在面板中快速聊天、多模型下拉选择（Flash/Pro/Gemma 等十余种）、会话保存与多会话管理。提供文件与命令功能：Gemini 可列目录、读写文件、执行 shell 命令（以用户权限运行，非沙箱，可在设置中开关）。内置多种 TTS 提供商（云端与本地）、Markdown 渲染与完整的颜色/字体/图标自定义。以 .plasmoid 文件或源码 ZIP 通过 kpackagetool6 安装，需自备 Google AI Studio API key。
+一个 KDE Plasma 6 plasmoid，通过 Google AI Studio API 将 Gemini 接入桌面：面板快捷聊天入口、多模型下拉选择、会话持久化与多会话管理。启用文件操作后，模型可列目录、读写文件并执行 shell 命令（以用户权限运行，无沙箱限制）。TTS 支持 ElevenLabs、OpenAI、espeak-ng、Piper、Speech Note 多供应商及音频缓存。UI 提供主题、颜色、字体、图标级自定义。安装依赖 kpackagetool6，使用需自配 Google AI Studio API key。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 面板内直接与 Gemini 对话，支持十余种 Gemini 模型下拉选择
-- 文件操作与 shell 命令执行（以用户权限运行，可在设置中启用/禁用）
-- 多 TTS 提供商：ElevenLabs、OpenAI、espeak-ng、Piper、Speech Note
-- 会话持久化、多会话管理与完整的界面自定义
+- 面板内直接与 Gemini 聊天，支持 17 个以上模型选择
+- 模型可执行文件列目录、读写与 shell 命令（可开关，无沙箱）
+- 5 个 TTS 供应商（云端+本地）及按供应商音频缓存
+- 会话持久化与多会话管理
 
 ## 适用场景
 
-- 在 KDE Plasma 桌面上不离开工作区地与 Gemini 对话
-- 让 Gemini 读取目录、写文件并执行 shell 命令
-- 为聊天回复配本地或云端语音朗读
+- 在 KDE 桌面上不离开工作区快速向 Gemini 提问
+- 通过对话让 AI 列目录、读文件、执行 shell 命令
+- 为聊天回复配置云端或本地语音朗读
+- 按个人喜好定制聊天界面主题与字体
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: Gemini-Kchat is a KDE Plasma plasmoid that integrates Google Gemini AI directly into your desktop. Chat with Gemini 
-> L8: - Direct integration with Google Gemini AI
-> L119: 3. **Important**: Enter your Google AI Studio API key in the "General" tab
+> L4: Gemini-Kchat is a KDE Plasma plasmoid that integrates Google Gemini AI directly into your desktop. Chat with Gemini 
+> L45: - Gemini can list directories, read files, and write files on your system
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `dcedb1c383d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8fea82467d0b` · [字段定义](../../DATASET.md)*

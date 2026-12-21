@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/radeksixi/laya-as-judge) · [官网](https://pypi.org/project/laya-as-judge/) · 个人维护
 
-**给 AI 应用与 agent 提供零输出 token 的决策/评判/治理 API**
+**给受监管企业 AI Agent 的零输出 token 本地决策/评审/网关路由引擎**
 
-提供 Python SDK、CLI（laya-judge）、FastAPI HTTP 服务、MCP stdio 服务器与 GitHub Action，暴露三种模式：Decision API（类型化决策）、Judge API（6 种评测预设与自定义规则）、Hybrid 治理门（COMMIT/FALLBACK/ABSTAIN/BLOCK 四路判定）。可本地运行于预置硬件档位（edge-6gb、rtx-16gb 等），也可选择性地将不确定/多模态请求升级至 Gemini 云端。面向需要 air-gapped 部署与审计追踪的企业及独立开发者。
+Apache-2.0 的本地控制平面，围绕零输出 token 的 ActionGate 核心（COMMIT/FALLBACK/ABSTAIN/BLOCK）提供多协议决策 API（OpenAI/Jev/Gemini wire 格式）、校准评审器（faithfulness/safety/pairwise 等rubric，带 swap 去偏与 PPI++ 置信区间）、模型与 MCP 工具路由、fail-closed 防火墙与 HMAC 审计日志。支持 6–24 GB GPU 或 CPU 模拟器，提供 Python pip 包、TypeScript SDK、Docker/Helm 与 Envoy/Kong sidecar。面向需要在本地/VPC 内运行决策与评审的开发者和企业。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种统一 API 模式：Decision / Judge / Hybrid 治理门（4 路 ActionGate 判定）
-- 提供 OpenAI /v1/moderations、Cohere/vLLM /v1/rerank 等 drop-in 端点
-- FastMCP 与 LangGraph 中间件（LayaToolGateMiddleware、LayaJudgedGateNode），5 行代码接入 agent
-- 预置本地硬件档位（edge-6gb 至 workstation-24gb）与模拟器模式（无模型下载）
+- 0 输出 token 的多协议决策 API（OpenAI/Jev/Gemini 兼容 wire 格式）
+- 内置校准评审 rubric：faithfulness、safety、pairwise 等，支持 swap 去偏与 PPI++ 置信区间
+- LinUCB 模型路由与 3 阶段 MCP ToolRouter（500+ 工具）及 A2A Agent Card 路由
+- fail-closed ActionGate 防火墙：NFKC 反欺骗、McpSchemaPinGuard、HMAC 审计日志
 
 ## 适用场景
 
-- 为 agent 工具调用加护栏，对高风险动作做提交/拦截判定
-- 替代云端 API 做本地 LLM 输出评测与 RAG 忠实度打分
-- 在 air-gapped 合规环境（EU AI Act / DORA）做带审计追踪的决策服务
-- 在 CI 中闭环 red-team 发现的修复验证
+- 在本地/VPC 内替代云端决策 API，做合规企业 AI Agent 的判定层
+- 为 LLM 评测提供低成本、可校准的本地评审器
+- 管理大量 MCP 工具的路由与安全拦截
+- 通过 Envoy/Kong sidecar 在网关层做 fail-closed 控制
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型网关` `模型评测` `网络安全` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L65: Software rarely needs an autoregressive LLM writing 250 tokens of prose just to route a ticket, block a prompt inje
-> L26: - **For AI Engineering Leads (5-Line Agent Integration):** Native **FastMCP** (`LayaToolGateMiddleware`) and **Lang
-> L24: - **For CISOs & AI Risk (Fail-Closed Tool-Call Firewall):** Air-gapped on-prem execution (`$0` cloud egress, FINMA 
+> L9: **The Air-Gapped Governed Decision, Judge & Gateway Routing Control Plane** — one Apache-2.0 engine built over a **z
+> L19: - **3. Calibrated Gateway Routing (LLMs, 500+ MCP Tools & A2A Agents):** Pareto + online **`LinUCBBandit`** + **`Pr
+> L21: - **5. Drop-In APIs, Infra Sidecars & Ecosystem Integrations:** Air-gapped drop-ins for OpenAI `/v1/moderations` (1
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d4f1e9d3618b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `648f2b7cd6b8` · [字段定义](../../DATASET.md)*

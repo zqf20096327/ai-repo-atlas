@@ -2,9 +2,9 @@
 
 ⭐ 19 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/ryuhemingway/Ghost-App) · [官网](https://integratedagentics.com/ghost) · 个人维护
 
-**macOS 刘海区菜单栏 AI 工作台：八家模型、本地 RAG 与 Mac 自动化**
+**macOS 刘海区 AI 工作台：整合本地/云端模型与编码 agent**
 
-面向 Mac 个人用户的菜单栏 AI 工作台（⌥Space 唤起）。提示经意图分类后路由到八家提供方（LM Studio、Ollama 本地，Claude、Gemini、DeepSeek、OpenCode、OpenAI 兼容端），或复用 Claude Code/Codex 订阅。功能含本地 SQLite+FTS5 文档检索、纯 Markdown 知识库记忆、原生框架生成 DOCX/PDF 等真实文件、80 个工具四档风险分级与撤销日志、聚合 Claude Code/Codex/opencode 编码 agent 会话。隐私为默认关闭设计，macOS 14+，一次性付费应用。
+以菜单栏/摄像头刘海形态呼出（⌥Space）的 macOS 桌面应用，将问答、文件创建、本地文档检索、记忆、定时器、日历/提醒、屏幕 OCR 与编码 agent 会话集中在一个界面。内置意图分类器将输入路由到八个 provider（LM Studio、Ollama 本地模型，及 Claude、Gemini、DeepSeek 等）或用户自己的 Claude Code/Codex 订阅。80 个工具按四级风险分类，所有动作默认关闭、逐项授权，附操作日志与撤销。macOS 14+，免费试用一天后一次性买断。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 八家提供方路由，本地模型同样接入完整工具 harness
-- 本地 SQLite+FTS5 索引 30+ 格式文档，无云端嵌入/向量库
-- 80 工具分四档风险，六项权限默认关闭，带撤销日志
-- 统一管理 Claude Code/Codex/opencode 会话并审批其权限请求
+- 八个 provider 路由：LM Studio/Ollama 全本地，云端可选 Claude/Gemini/DeepSeek/OpenAI 兼容服务器
+- 本地 SQLite+FTS5 文档索引，30+ 格式，无云端嵌入 API
+- 80 个工具、四级风险分级、操作日志与一键撤销
+- Agents 标签页汇总本机 Claude Code、Codex、opencode、DeepSeek Harness 会话
 
 ## 适用场景
 
-- 在任意界面按快捷键向本地或云端模型提问、处理文件
-- 对本地文档做来源可回溯的问答检索
-- 统一监控和审批终端里的编码 agent 及其子 agent
+- 用一个呼出界面替代多个 AI 标签页和本地模型 UI
+- 在本地模型上跑带工具调用的完整 agent 流程
+- 对本机文档做本地全文检索问答
+- 在刘海处监控并批准编码 agent 的 shell/文件操作
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: Every AI tool today has the same problem: you're the one doing all the context switching. ChatGPT tab, local model 
-> L45: Ghost routes every prompt through an intent classifier that detects what you're actually trying to do — Answer, Res
-> L79: Ghost indexes folders you approve into a local SQLite database with FTS5 full-text search — 3,500-character chunks 
+> L17: So you type a question, attach a file, dictate a note, or start a focus timer — and Ghost routes it to the right mo
+> L47: Ghost routes every prompt through an intent classifier that detects what you're actually trying to do — Answer, Res
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `3757404ac3d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dd85080cbffd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vicmaster/framesmith) · [官网](https://framesmith.dev) · 个人维护
 
-**MCP 服务器：让 AI 编码代理产出经质量门把关的 UI 设计**
+**MCP 服务器：让 AI 编码代理先产出可审阅的 UI 设计再写代码**
 
-面向 AI 编码代理的 MCP 服务器，把 UI 设计前置到写代码之前：代理从 11 个经过回归测试的页面模式出发，基于场景图生成 HTML/CSS，经 canvas_evaluate 评分（含陈词滥调检测、状态覆盖、可用性检查）达到 READY 后再交付。设计以开放 JSON 持久化到仓库，可用 npx 启动浏览器 viewer 审阅、评论，支持从 HTML/URL 反向导入与 CI 漂移检查，兼容任意 MCP 客户端。
+以 MCP 服务器形式接入现有 AI 编码客户端：代理先了解产品定位，按种子滚动生成设计方向，基于 11 种页面模式与 6 种手机/桌面屏幕模式构建 HTML/CSS 与开放 JSON 场景图，并通过 canvas_evaluate 质量门评分（对比度、AA 色对、空/加载状态、机器感特征检测），verdict 为 READY 后才交付；用户在浏览器查看器中逐元素评论，代理据此修改。另支持从已上线 HTML 导入并检测漂移、按内容哈希记录批准、提供 CLI 门禁接入 CI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 11 个页面模式库，回归测试得分 >95 且零陈词滥调特征
-- canvas_evaluate 质量门（8 类评分 + READY/NOT READY 指令）与 canvas_autofix 自纠正
-- 设计持久化为开放 JSON，可从已发布 HTML 重新导入
-- generate_design_system 由一个种子色 + 风格人格生成完整设计语言（含 AA 对比与暗色主题）
+- 设计先行的流程：批准设计后才生成代码
+- canvas_evaluate 质量门与 READY 判定机制
+- 11 种页面模式、6 种手机与桌面屏幕模式作为起点
+- 从单一 seed 生成含暗色主题的设计系统，色彩对 AA 构造保证
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等编码代理先产出并通过质量门的 UI 设计再写框架代码
-- 在浏览器 viewer 中审阅画布、按断点比对并给出点到元素的反馈
-- 在 CI/pre-commit 中用 CLI 检查设计与代码的漂移
+- 让编码代理设计应用主界面并人工批准后再写代码
+- 避免 AI 生成的 UI 千篇一律，按种子探索多种设计方向
+- 通过质量门与 CI CLI 门禁约束 UI 交付标准
 
 ## 场景标签
 
- · 领域:开发工具/UI 设计
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: An open-source MCP server that turns your AI coding agent into a capable UI designer. It gives the agent a visual ca
-> L28: MCP Client → stdio → framesmith server
-> L54: |**Open by design**|MIT · plain HTML/CSS · open JSON you own in your repo · content-hash versioning (`canvas_versio
+> L5: **Your AI coding agent designs the screen before it writes the code.** framesmith is an open-source MCP server that 
+> L7: It works with any MCP client: Claude Code, Codex, Cursor, Windsurf, VS Code, Claude Desktop, Gemini CLI and more. De
+> L81: MCP client → stdio → framesmith server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `ce3f3e207a2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4eb790d90cd9` · [字段定义](../../DATASET.md)*

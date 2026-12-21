@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护
 
-**ComfyUI 节点包：将 MiniMax H3 生成串成保持角色一致的多镜头连续视频**
+**ComfyUI 节点包：将 MiniMax H3 多次生成串成保持身份的连续视频**
 
-面向 MiniMax H3 视频模型的 ComfyUI 自定义节点包：以镜头卡片编写多跳（hop）脚本，在可视化轨道管理最多 9 张参考图与语音，通过 motion_context 潜空间接力或 hand_tie 预编译桥接把多段生成连成单一连续长片，支持锁定/单镜头重拍（无损缓存）、引导式角色/头部替换、realism_boost 两阶段采样与 2MP 平铺放大。WRITE 标签页可连接本地 OpenAI 兼容服务（LM Studio/llama.cpp 等）起草镜头卡，标注为实验性。安装方式为 git clone 到 custom_nodes 目录，无 pip 依赖，需另下载放大器权重等可选模型文件。
+面向 ComfyUI 用户的单节点多镜头工作台：围绕 MiniMax H3 的 ref2va/t2va 生成，把逐个镜头（hop，5–15 秒）按脚本卡串接成一条连续视频，通过 motion_context 隐变量传递或 sand_tie 重叠窗口保持角色身份与画面衔接。提供参考图轨道（最多 9 张带 @tag）、无损缓存与单镜头重投、2 MP 上采样、换装/换头、口型锁定与去涂抹修复等功能；Write 等写作辅助功能需本地 OpenAI 兼容 LLM 服务（16k+ 上下文）。以 git clone 到 custom_nodes 安装，链路本身无 pip 依赖，部分可选功能需额外模型文件与包。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- motion_context / hand_tie 两种拼接机制，把多跳生成连成无切闪的连续片段
-- 镜头锁定与单跳重拍，基于无损缓存复用已渲染片段
-- realism_boost 两阶段采样、audio_refine 音轨重采样、2MP 平铺放大（Regen2K LoRA）
-- WRITE 起草助手可连接本地 OpenAI 兼容服务生成/编辑镜头卡（实验性）
+- sand_tie 模式将多个重叠窗口 hop 合为一条无接缝连续镜头
+- 无损 per-hop 缓存，可单独重投某一镜头而其余走缓存
+- 上采样支持 regen2k（LoRA）与 ic（in-context）两种方式
+- Write/Editorial 标签可接本地 OpenAI 兼容 LLM 起草脚本与文案
 
 ## 适用场景
 
-- 在 ComfyUI 中生成保持角色与外观一致的多镜头短片或音乐视频
-- 对不满意的单个镜头重拍而不重渲染整条链
-- 用参考图与语音片段驱动带口型同步的视频生成
+- 把一段歌曲生成为一条不断行走的长镜头 MV
+- 用角色参考图批量生成保持同一人物的多镜头短片
+- 对已有视频文件做 H3 上采样放大
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **Multi-hop MiniMax H3 video from one ComfyUI node.** Author shot cards, manage reference stills and voices on a vi
-> L36: |**🎬 SCRIPT** (`Simple` & `Shots`)|Switch to **`Simple`** mode (`chains = 1`) to paste standard **MiniMax H3 `ref2v
+> L14: **Multi-shot studio for MiniMax H3, in one ComfyUI node.**
+> L62: |**🎬 Script**|**`Simple`** (`chains = 1`): paste a standard 6-field H3 `ref2va` / `t2va` prompt (passed through unt
+> L118: |**Write, Standard, Studio lyrics**|A local LLM on any OpenAI-compatible server (LM Studio, llama.cpp, Ollama, Kob
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `33eb58d51c2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f597741ac4fb` · [字段定义](../../DATASET.md)*

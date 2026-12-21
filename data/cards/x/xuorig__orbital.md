@@ -2,15 +2,15 @@
 
 ⭐ 21 · Rust · 推送 2026-12-16 · [GitHub](https://github.com/xuorig/orbital) · [官网](https://xuorig.github.io/orbital/) · 个人维护
 
-**Rex 终端的 AI agent 代码评审侧栏：读 diff、写行内评论、回传给 agent**
+**给 AI agent 代码改动做行级评审并回传意见的终端面板**
 
-运行于 Rex 终端的 Rust TUI 评审窗格，与 AI agent 并排打开：列出 agent 改动的文件（staged/unstaged/untracked），支持逐行写评论、多种 diff 基线切换（会话起点/上次评审/main/最后一次提交），按键 S 将评论连同文件与行号回贴到 agent 提示框。还可用第二个 agent 做对抗性评审，评审者建议需用户逐条采纳后才会发送。依赖 Rex 与 git，macOS/Linux 可用，官方场景为 macOS + Claude Code；README 标注为早期原型，评审者最多看到约 100 kB 改动、15 分钟超时。
+Rex 终端的评审面板，与 AI agent 并排打开：列出 agent 改动的文件（staged/unstaged/untracked 及新提交），在 diff 行上写评论，按 `S` 将评论连同文件与行号粘贴回 agent 提示框。支持 git worktree 跟随、四种对比基线、已评审标记与未发送评论持久化到 `.git/orbital/review.json`。`R` 可让第二个 agent（claude/codex/agy）做对抗式评审并给出建议。自称早期原型，已在 macOS 配合 Claude Code 使用；依赖 Rex 与 git，支持 Rust 工具链自行编译。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐行评论并连同文件、行号、原行内容回传给 agent 提示框
-- 可用 Claude Code/Codex/Antigravity 中另一 agent 做对抗性评审并给出建议
-- 四种 diff 基线切换，已评审文件自动标记并跟踪后续改动
-- 评论与建议保存在 .git/orbital/review.json，重开可恢复
+- 在 diff 行级写评论，随文件与行号一起发回 agent
+- 支持 Claude Code/Codex/Antigravity 三种评审 agent 及模型/effort 选择
+- git worktree 跟随与四种对比基线（start/last review/main/last commit）
+- 第二个 agent 的对抗式评审，建议可接受、编辑或忽略
 
 ## 适用场景
 
-- 在终端里逐行审查 AI agent 写的改动并把意见发回给它
-- 让第二个 agent 找第一个 agent 改动的缺陷再人工把关
-- 跟踪 agent 在分支上的持续改动，只看上次评审之后的新变化
+- 浏览 AI agent 的改动并在具体行上留言
+- 把评审意见直接回传给 agent 让其修改
+- 用另一个 agent 做交叉评审发现盲点
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A review pane for the Rex terminal. It opens beside
-> L130: Orbital can review with Claude Code's `claude`, with Codex's
-> L224: - `src/providers.rs` lists the agents Orbital knows, and finds the ones that are
+> L7: Orbital is an early prototype. It has been used on macOS with Claude Code as the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c8b236e27d87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ba302ff56c8d` · [字段定义](../../DATASET.md)*

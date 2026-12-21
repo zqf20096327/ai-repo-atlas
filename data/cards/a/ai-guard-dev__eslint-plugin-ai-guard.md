@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 组织维护
 
-**检测 AI 生成 JS/TS 代码缺陷的 ESLint 规则集与 CI 门禁**
+**针对 AI 生成 JS/TS 代码的确定性 ESLint 守护与 CI 检查工具**
 
-面向 AI 辅助开发的 JavaScript/TypeScript 安全层：提供 33 条确定性 ESLint 规则（安全/可靠性/异步/AI 模式四类）与 4 个预设，附 CLI、GitHub Action（SARIF 2.1.0）与 pre-commit 门禁。检查测试削弱（跳过/删除用例、压低覆盖率）、npm/PyPI 包名真实性（防 slopsquatting）与恶意版本（经 OSV），并内置 MCP server 与 Claude Code/Cursor/Codex hooks，把发现回传给 agent。基于 AST、本地运行，MIT 许可。
+以 ESLint 插件、CLI、GitHub Action 与 MCP server 形式提供的静态检查层：包含 33 条确定性 AST 规则（安全/可靠性/异步/AI 模式四类）与 4 个预设，检测悬浮 Promise、空 catch、硬编码密钥、SQL 拼接等模式；提供完整性检查（识别被削弱的测试与压制的检查）、npm/PyPI 包名校验（防不存在包与 typosquat）、Pre-commit 门禁，并以 SARIF 2.1.0 对接 GitHub Code Scanning。面向使用 AI 编码助手的 JS/TS/Python 开发者，明确声明不是 AI 检测器、不替代 ESLint。
 
 ## 筛选速览
 
@@ -20,25 +20,23 @@
 
 ## 能力要点
 
-- 33 条确定性 AST 规则，覆盖硬编码密钥、浮动 Promise、空 catch、SQL 拼接等
-- integrity 检查识别被削弱的测试、被压低的 lint/覆盖率设置与 CI 步骤删除
-- verify-deps 拦截 npm/PyPI 上不存在的包名、typosquat 与 OpenSSF 标记的恶意版本
-- 提供 9 工具的 MCP server 与 Claude Code/Cursor/Codex hooks
+- 33 条确定性 AST 规则分安全/可靠性/异步/AI 模式四类，带 4 个预设
+- integrity 检测削弱测试、新增 suppression、CI 步骤删除等改动
+- verify-deps 校验 npm/PyPI 包名、恶意版本与 typosquat
+- 为 Claude Code/Cursor/Codex 提供 hooks，经 MCP server（9 工具）供本地 agent 使用
 
 ## 适用场景
 
-- 在 CI 中拦截 AI 助手写入的安全与异步缺陷
-- 检测 PR 中被跳过或删除的测试与降低的检查门槛
-- 阻断依赖清单中不存在或被标记为恶意的包
-- 在 agent 编码过程中实时回传问题并中断一次收尾
+- 在 CI 中拦截 AI 助手引入的异步与安全隐患
+- 防止提交中被削弱的测试与被关闭的检查
+- 安装依赖前校验包名是否真实存在
 
 ## 场景标签
 
- · 领域:开发者工具/代码质量与安全
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  Deterministic AST safety layer and CI guardrails for AI-assisted JavaScript and TypeScript code.
 > L29: - **ESLint plugin** with 33 deterministic rules and 4 presets (`recommended`, `strict`, `security`, `agent`)
 > L34: - **Hooks for Claude Code, Cursor and Codex** (`ai-guard init-hooks`): findings go back to the agent as it works, a
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a11ae5b1774b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `cf581a55a889` · [字段定义](../../DATASET.md)*
