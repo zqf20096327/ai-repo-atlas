@@ -1,10 +1,10 @@
 # sacktock/MASA-Safe-RL
 
-⭐ 18 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 组织维护
+⭐ 18 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/sacktock/MASA-Safe-RL) · [官网](https://sacktock.github.io/MASA-Safe-RL/) · 个人维护
 
-**安全强化学习研究库：统一约束与环境接口**
+**单/多智能体安全强化学习模块化库，统一约束接口**
 
-面向多智能体与单智能体安全强化学习（Safe RL）研究的 Python 库，基于 Gymnasium 接口构建，覆盖 CMDP、概率约束、Reach-Avoid 与 LTL-Safety（DFA）等属性，并依赖 JAX 提供 GPU 加速。当前提供一组表格型安全 RL 算法，以及模块化可复用的算法与约束开发框架，附带 CLI（如 masa run）与示例。处于早期开发阶段，维护者来自帝国理工学院，Apache 2.0 许可。
+MASA-Safe-RL 是基于 Gymnasium 与 PettingZoo 接口构建的安全强化学习库：用户提供环境、标记函数与代价函数，库将其包装为有状态约束监视器与可选 shield，再以算法无关的 learner 进行训练。安全规格独立于环境之外，同一环境可在不同约束下评估而无需修改。支持 CMDP、LTL、PCTL、概率安全等多种约束，35 个单/多智能体基准环境，含 JAX 实现的 PPO/A2C/TRPO/CPO 等算法，并提供 masa CLI、TensorBoard/W&B 日志与教程 notebook。项目处于 pre-1.0 阶段，API 可能变动。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 Gymnasium 接口的统一约束与环境 API
-- 覆盖 CMDP、概率约束、Reach-Avoid、LTL-Safety(DFA)
-- 预置 CLI 与示例（masa run / masa example）
-- JAX GPU 加速支持（CUDA 12/13 可选依赖组）
+- 多种约束形式：CMDP、LTL（DFA）、PCTL、概率安全与 reach-avoid
+- 确定性 shield 与概率 shielding，支持多智能体联盟 shield
+- JAX 实现的 PPO/A2C/TRPO/CPO 及拉格朗日变体，35 个基准环境
+- masa CLI、TensorBoard/W&B 日志与教程 notebook
 
 ## 适用场景
 
-- 在统一接口下对比不同约束类型的安全 RL 算法
-- 开发更复杂的安全 RL 算法与约束形式
-- 在论文研究中复用并可引用的安全 RL 基准环境
+- 在同一环境下对比不同安全约束的 RL 训练效果
+- 训练带约束的多智能体强化学习智能体
+- 运行安全 RL 基准测试并记录训练指标
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Welcome to MASA-Safe-RL, the Multi and Single Agent (MASA) Safe Reinforcement Learning library. The primary goal of 
-> L9: The library is in very early stage development and we greatly appreciate and encourage feedback from the community a
+> L11: MASA-Safe-RL (Multi- and Single-Agent Safe RL) is a modular library for safe reinforcement learning, built on the G
+> L15: - **Algorithms:** tabular safe RL baselines; JAX implementations of PPO, A2C, TRPO, CPO and Lagrangian variants; an
+> L16: - **Environments:** 35 single- and multi-agent benchmarks, from gridworlds and matrix games to continuous control.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `700fe4c386d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f236788aceaa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/kcsinclair/kaos-control) · [官网](https://kaos-control.io) · 个人维护
 
-**自托管的 Claude Code agent 编排器，按角色门控驱动 SDLC 流程**
+**自托管编排器：按角色门控 SDLC 流程驱动 Claude Code agents**
 
-面向在真实团队工作流中引入 coding agent 的负责人与开发者：以单个 Go 二进制（内嵌 SPA）自托管运行，将想法转为带 YAML frontmatter 的 markdown 工件，沿 ideas→requirements→plans→tests→releases 生命周期流转并提供血缘追踪。提供两种 Claude 驱动（CLI 直跑与经 PreToolUse 钩子审计的 mediated 模式），可按角色分配模型，支持本地 Ollama agent。限制：v0.1.x，1.0 前可能有破坏性变更；macOS 构建未签名。
+用 Go 编写的自托管 Claude Code agent 编排器：将想法固化为带 YAML frontmatter 的 markdown 工件，沿 ideas→requirements→plans→tests→release 的角色门控生命周期流转，含血缘 slug 追踪。核心机制是 mediated 驱动——通过 PreToolUse 钩子按 per-agent 路径与 bash 允许/拒绝清单审查每次工具调用，形成硬沙箱与审计轨迹；另支持 claude-code-cli 无沙箱驱动与 Ollama/OpenAI 兼容本地模型。单二进制（约 250 MB）内嵌 SPA，工件存于用户 git 仓库。状态 v0.1.x，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 角色门控的工件生命周期状态机与血缘追踪
-- mediated 驱动经 PreToolUse 钩子做按 agent 的路径/bash 允许拒绝列表与审计
-- 可插拔 agent：claude-code-cli / claude-mediated / ollama / shell-stub
-- 单一 Go 二进制（约 250 MB）覆盖 macOS/Linux/Windows，WebSocket 实时运行流
+- 角色门控工作流状态机与工件血缘追踪（slug + 单调索引）
+- claude-mediated 驱动经 PreToolUse 钩子做 per-agent 路径/bash 白名单沙箱
+- 按角色分配模型：Opus/Haiku/Ollama 本地模型，按 run 记录 token 开销
+- 单 Go 二进制内嵌 Web UI（Kanban、Gantt、3D 图、实时流式运行）
 
 ## 适用场景
 
-- 无人值守运行 Claude Code agent 时保留代码审查、测试与发布纪律
-- 通过审批文档而非操作 IDE 管控 agent 开发流程
-- 让敏感代码走本地 Ollama 模型，避免离开本机
+- 团队在无人值守运行 coding agent 时保留审查、测试与发布纪律
+- 需要可审计的 per-agent 沙箱与工具调用记录
+- 敏感代码用本地 Ollama 模型处理，不出本机
+- 一人开发团队跟踪想法到发布的全过程
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > **Self-hosted orchestrator for Claude Code agents.** Drive ideas through a role-gated SDLC — plan → build → test →
 > L24: 2. **A mediated Claude driver** that routes every tool call through a `PreToolUse` hook, checked against per-agent 
+> L35: - **Pluggable agents** — `claude-code-cli`, `claude-mediated`, `ollama`, plus a `shell-stub` for test scaffolding. 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `3cfb1ef4cfdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a1bafd6af59d` · [字段定义](../../DATASET.md)*

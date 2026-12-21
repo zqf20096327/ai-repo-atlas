@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/newstarbar/ModCrafting) · 个人维护 · 中文 README
 
-**给 AI 编码 Agent 提供 Minecraft 模组开发的 MCP 工具与本地工作台**
+**为 AI 编码 Agent 提供 Minecraft Fabric 等模组开发的 MCP 工具与工作台**
 
-面向 Claude Code、Codex、Cursor 等 AI 编码宿主的 MCP 工具集与本地浏览器工作台：支持新建/检查 Fabric、NeoForge、Forge 工程（10 个 Minecraft 里程碑 × 3 个加载器），查询游戏数据与文档，运行 Gradle 构建并报告错误；工作台提供内容参数、配方、GUI、贴图与 3D 体素模型的本地编辑。构建验证分 declared/build-only/supported 三级证据，目前仅 fabric@1.21.4 内置游戏内测试 Observer，尚无 supported 目标。不包含游戏本体、启动器或账号系统。
+一个安装到用户已有 AI 编码 Agent 宿主的 MCP 工具服务器与本地浏览器工作台：提供 46 个 MCP 工具，覆盖新建/检查 Fabric、NeoForge、Forge 工程，查询 Minecraft 数据与 Wiki，运行 Gradle 构建并解析报错，浏览器端支持调内容参数、画贴图与体素模型；仅 fabric@1.21.4 内置 Observer 自动游戏内断言测试，其余目标构建后需人工验收。需要 Node.js 22.15+ 与按目标选择的 JDK，通过 npx 一行命令或离线安装包写入宿主配置，卸载可还原。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 46 个 MCP 工具，通过自包含 Node 后端 stdio 通信
-- 安装器支持 26 个具名 Agent 宿主 + generic MCP 客户端
-- 本地浏览器工作台：内容、配方、GUI、贴图、体素模型编辑，按任务隔离草稿
-- 仅 fabric@1.21.4 内置 Observer 游戏内断言测试，输出三态报告
+- 46 个 MCP 工具 + 本地浏览器工作台（loopback 监听、一次性 token、任务隔离）
+- 30 格目标矩阵：10 个 Minecraft 里程碑 × Fabric / NeoForge / Forge
+- 安装器支持 26 个具名 Agent 宿主 + generic，写配置前备份为 .bak
+- 内置 Observer V2 仅覆盖 fabric@1.21.4，输出通过/失败/证据不足三态报告
 
 ## 适用场景
 
-- 让 Claude Code 等 Agent 新建并构建 Fabric 模组工程
-- 在本地浏览器工作台里配置物品、配方、GUI 与模型
-- 对 fabric@1.21.4 目标自动跑游戏内断言验证
+- 让 Claude Code、Cursor 等 Agent 帮我新建并构建 Fabric 模组工程
+- 在浏览器工作台里画物品贴图、捏 3D 体素模型、配配方和 GUI
+- 对 fabric@1.21.4 目标让 Agent 自动开测试存档跑断言验证
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: > **English** — ModCrafting gives AI coding agents (Claude Code, Codex, Cursor, Qoder and 20+ others) 46 MCP tools 
-> L154: - **MCP 后端** — 一个自包含的 `dist/mcp-server.js`（只用 Node 内置模块），通过 stdio 通信，同时承载 46 个 MCP 工具和工作台。
+> L160: - **MCP 后端** — 一个自包含的 `dist/mcp-server.js`（只用 Node 内置模块），通过 stdio 通信，同时承载 46 个 MCP 工具和工作台。
+> L92: - **写模组** — 帮你检查或新建 Fabric / NeoForge / Forge 工程（10 个 Minecraft 里程碑），查 Minecraft 数据、Wiki 与 Fabric 文档，跑 Gradle 构建并告诉
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `328500dabafa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `89f7bd62386f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · 推送 2026-10-31 · [GitHub](https://github.com/mayank953/meridian-ai-learner) · 个人维护
 
-**面向学习者的双功能 AI Web 应用：文档问答与采购审计**
+**学习型多智能体采购审计与 RAG 文档问答演示应用**
 
-教学性质的 Web 应用，包含两个功能：上传 PDF（政策、合同、报告）后用自然语言提问，应用仅依据文档内容作答（RAG：Gemini 嵌入 + Chroma/Vertex AI Vector Search 检索）；以及粘贴采购请求，由风险、税务、会计三个 AI agent 分别审查，最后由 CFO 步骤生成一份带决定的备忘录。审计检查基于模型通用知识（仅汇率使用实时数据源），README 明确声明这是演示系统而非真实合规工具。技术栈为 React + FastAPI + LangChain + Gemini，通过 APP_MODE 开关在本地与 Google Cloud 两种模式间切换。
+FastAPI + React 构建的示例应用，含两个功能：上传 PDF 后以自然语言提问、应用仅基于文档内容回答（RAG，Chroma 或 Vertex AI Vector Search 检索）；以及粘贴采购请求，由风险、税务、控制三个 agent 审查后由 CFO 步骤输出一份带决策的备忘录。README 明确示例公司与数据均为虚构，审计检查由 AI 基于通用知识完成（汇率检查除外），定位为学习该项目如何构建的教程素材，非真实合规工具。本地模式仅需 Gemini API key，云端部署依赖 Google Cloud 并产生费用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- RAG 文档问答：仅基于上传 PDF 内容回答，未命中时回答不知道
-- 三 agent（风险/税务/会计）+ CFO 步骤的采购审计流水线，输出 approved/conditional hold/rejected 决定
-- APP_MODE 一个开关切换本地（Chroma）与云端（Vertex AI Vector Search）模式
-- 配套 docs/ 教学文档、17 个无需网络的 pytest 测试与 Docker/GCP 部署路径
+- RAG 文档问答：PDF 上传、嵌入检索（Chroma 本地 / Vertex AI Vector Search 云端）、仅凭文档回答
+- 三 agent 采购审计流程：风险/税务/控制各出报告，CFO 步骤汇总为 approved/conditional hold/rejected 决策备忘录
+- APP_MODE 一个开关切换本地与云端，代码不变
+- docs/ 目录含逐步讲解、练习与可运行示例；17 个离线测试
 
 ## 适用场景
 
-- 学习 FastAPI、RAG、多 agent 与云部署的完整工程结构
-- 在本地仅凭免费 Gemini API key 跑通文档问答与采购审计示例
-- 作为模板部署到 Google Cloud（Cloud Run + Vertex AI Vector Search）
+- 学习 FastAPI、LangChain、RAG 与多 agent 应用的项目结构
+- 在自己的 PDF 文档上做仅基于文档内容的问答
+- 参考其架构搭建采购/合同审查类的 agent 流程
+- 按 DEPLOY.md 练习部署到 Google Cloud Run
 
 ## 场景标签
 
-`文档问答` `多智能体` · 领域:Agent 开发
+`多智能体` `文档问答` `RAG` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: 1. **Ask questions about your documents.** Upload PDFs (policies, contracts, reports), then ask in plain English. Th
 > L6: 2. **Check a purchase before paying.** Paste a purchase request. Three AI "specialists" review it (risk, tax, accoun
-> L80: 2. The *risk*, *tax* and *control* agents each read it. Each one decides which tools to use (for example, "check th
+> L10: > The "checks" in the audit are done by the AI from its general knowledge (only the exchange-rate check uses a live
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `ccb800ecb3cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `91aa502cfdb0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mohitraj8503/JARVIS-Mark-LVII) · 个人维护
 
-**Windows 桌面 AI 语音助手：语音控制、屏幕自动化与集成**
+**跨平台开源 AI 桌面助手：语音控制电脑与自动化**
 
-面向 Windows 的桌面 AI 助手，以 PyQt6 全息 HUD 为界面，通过语音唤醒、Whisper 本地语音识别与 Piper 语音合成提供语音交互；AI 引擎支持 Gemini API 或本地 Ollama。提供鼠标/键盘/窗口等 Windows 屏幕控制与 UI 自动化、应用内 YouTube 播放，以及 Gmail、Drive、Calendar、WhatsApp 的 OAuth2 集成。提供 JARVIS-Setup.exe 安装包（免管理员、无需 Python/Node.js），API key 经 Windows DPAPI 本地加密；也可从源码运行（需 Python 3.11+）。许可为 CC BY-NC 4.0。
+面向个人用户的桌面 AI 助手，基于 PyQt6 提供全息 HUD 界面，支持实时语音交互与视觉能力。核心机制为 Skydive 风格的计算机控制循环（观察→规划→执行→验证），带 SafetyGate 安全门与双击 Esc 紧急停止；技能系统采用 skills/<name>/skill.yaml 模块化架构，内置 WhatsApp、浏览器、研究、情绪智能、学生关怀等技能。多模型接入 Gemini Live、Sarvam AI（支持印地语/Hinglish）与本地 Ollama，提供 13 个集成与即插式插件。Windows/Linux/macOS 均有原生安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Gemini Live / 本地 Whisper STT / Piper TTS 的语音链路与唤醒词
-- PyQt6 实时音频驱动的 3D 全息 HUD 与系统遥测显示
-- Windows 屏幕控制与 UI 自动化（鼠标/键盘/剪贴板/窗口）
-- Gmail、Drive、Calendar、WhatsApp 的 OAuth2 显式连接与独立开关
+- 实时语音与视觉交互（Gemini Live、Sarvam AI、本地 Ollama 多模型）
+- 计算机控制循环 observe→plan→act→verify，含 SafetyGate 与 Esc 双击紧急停止
+- 模块化 skills/<name>/skill.yaml 技能架构与即插式插件
+- 13 个集成，Windows (.msi/.exe/.zip)、Linux (.deb)、macOS (.dmg) 原生安装包
 
 ## 适用场景
 
-- 在 Windows 上通过语音让助手执行桌面操作与文件整理
-- 在 HUD 内直接搜索并播放 YouTube 视频
-- 语音收发 WhatsApp 消息或清理 Gmail/Drive
+- 用语音命令让助手操作桌面应用和浏览器
+- 让 AI 观察屏幕并代为执行任务流
+- 用印地语/Hinglish 与助手对话
+- 通过插件扩展 WhatsApp、研究等技能
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Windows AI Desktop Assistant · 3D Holographic HUD · Voice &amp; Screen Automation · Real Integrations
-> L41:     CORE --> LLM["AI Engine (core/gemini.py · Ollama)"]
-> L59: |**Voice & Wake Word**|Gemini Live, local Whisper STT, Piper TTS, push-to-talk & wake-word|
+> L3: **Open-source, cross-platform AI desktop assistant with real-time voice, computer control, multi-provider AI (Gemini
+> L14: - **Skydive-Style Computer Control**: Observe → plan → act → verify with `SafetyGate` and `Esc` twice emergency sto
+> L16: - **Cross-Platform**: Native installers for **Windows** (`.msi`, `.exe`, `.zip`), **Linux** (`.deb`), and **macOS**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2751e263c311` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `031431b0fd6e` · [字段定义](../../DATASET.md)*

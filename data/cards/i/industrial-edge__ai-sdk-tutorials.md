@@ -2,9 +2,9 @@
 
 ⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/industrial-edge/ai-sdk-tutorials) · [官网](https://docs.industrial-operations-x.siemens.cloud/access?ft:clusterId=AI_SDK) · 组织维护
 
-**西门子工业 AI SDK 的端到端教程与示例笔记本集合**
+**面向工业开发者的 AI SDK 端到端教程与指南合集**
 
-Siemens Industrial Edge 维护的 AI SDK（Python 库集 simaticai）教程仓库：通过端到端教程、Howto 指南和可运行的 Jupyter 笔记本，讲解训练数据准备、模型训练、将模型打包为推理管线、本地测试验证、生成面向 AI@Edge 的推理管线等机器学习工作流步骤，用于部署到 AI Inference Server。自 2.6.0 版本起仅在 Linux + Python 3.12 环境下测试，各教程的 README 说明各自的依赖设置。
+西门子 Simatic AI SDK（Python 库，pypi 包名 simaticai）的官方教程仓库：通过端到端 Jupyter 教程、how-to 笔记本与指南，演示从训练数据准备、模型训练、打包为推理 pipeline、本地验证测试到生成 AI@Edge 部署包的完整 ML 工作流，目标运行环境为 AI Inference Server。教程面向工业自动化领域的开发者与 ML 工程师；自 2.6.0 起仅在 Linux 类 OS 的 Python 3.12 上测试，各教程的环境依赖在其各自 README 中说明。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Siemens Industrial Edge 维护的 AI SDK（Python 库集 simaticai）教程仓�
 
 ## 能力要点
 
-- 覆盖训练到部署的端到端 ML 工作流教程
-- AI SDK 2.4.0+ 以 simaticai 名称发布于 PyPI
-- 提供 Howto 指南与可运行的 Jupyter 笔记本示例
-- 教程可复用于打包和测试用户自有模型
+- 端到端教程覆盖训练、打包、测试到 AI@Edge 部署全流程
+- how-to 笔记本提供可运行的 pipeline 创建示例
+- 教程可作为用户自有模型打包与测试的起点
+- AI SDK 自 2.4.0 起以 simaticai 名义发布在 pypi
 
 ## 适用场景
 
-- 学习如何用 AI SDK 打包自有模型并部署到 AI Inference Server
-- 按笔记本示例掌握工业边缘推理管线创建
-- 查找模型打包与本地测试的具体操作指引
+- 学习如何把训练好的模型打包为可部署的推理 pipeline
+- 在本地验证测试推理包后再部署到 AI Inference Server
+- 参考教程示例为自己的工业模型构建部署流程
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: The AI Software Development Kit, or AI SDK for short, is a set of Python libraries. These libraries provide building
-> L15: This collection of guidelines, howto examples, and use case specific solutions contain all the necessary informatio
+> L19: The End-to-End tutorials cover the following machine learning workflow steps:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `abb7e354810b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4c5ee75aa0fb` · [字段定义](../../DATASET.md)*

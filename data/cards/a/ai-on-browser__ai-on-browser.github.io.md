@@ -1,10 +1,10 @@
 # ai-on-browser/ai-on-browser.github.io
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ai-on-browser/ai-on-browser.github.io) · [官网](https://ai-on-browser.github.io/) · 组织维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ai-on-browser/ai-on-browser.github.io) · [官网](https://ai-on-browser.github.io/) · 个人维护
 
-**纯 JavaScript 的教育向 ML 算法库，浏览器内运行**
+**面向开发者与学生的纯 JavaScript 机器学习算法教学库**
 
-面向开发者与学生的教学用途纯 JavaScript 机器学习库：实现 400 余种算法，覆盖聚类、分类、回归、降维、异常检测、强化学习、时间序列预测、图像分割与边缘检测等任务，全部在浏览器客户端运行。算法部分不依赖外部库（仅 ONNX 文件加载除外），多数模型单文件实现。附在线 demo、演示数据（MNIST/Titanic/UCI 等）与十余个强化学习环境。文档声明代码在速度与内存方面不具备实用性。
+以纯 JavaScript 实现的机器学习算法教学库，模型运行在浏览器端，旨在展示算法内部机制。覆盖聚类、分类、回归、异常检测、降维、时间序列、强化学习等 20+ 任务类别，README 列出 400+ 算法及配套在线演示。除 ONNX 文件加载外，机器学习代码不依赖外部库；README 明确说明代码在速度与内存方面不追求实用性，且各模型文件相互独立、无单一打包文件。通过 npm 包或 CDN 引入使用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 纯 JavaScript 实现 400+ 种 ML 算法，浏览器客户端运行
-- 覆盖聚类/分类/回归/降维/异常检测/生成模型/强化学习等 20+ 任务类型
-- 演示数据源含摄像头、麦克风、CSV/JSON/图片/音频上传及 MNIST/Titanic/UCI 数据集
-- 内置 13 个强化学习环境（grid/cartpole/gomoku 等）
+- 400+ 算法覆盖聚类/分类/回归/异常检测/降维/强化学习等 20+ 任务
+- 纯 JavaScript 实现，除 ONNX 加载外不使用外部机器学习库
+- 每个模型附带浏览器端在线演示，全部处理在客户端完成
+- 内置数据源（MNIST/UCI/Titanic 等）与 17 个强化学习环境
 
 ## 适用场景
 
-- 学习各类机器学习算法的内部实现原理
-- 在浏览器中交互式体验算法效果与可视化
-- 作为可单文件引用的 JS 算法参考实现
+- 在教学或自学中查看机器学习算法的逐步实现
+- 在浏览器演示页面里交互式体验聚类、分类等算法效果
+- 为前端项目引入单个模型文件做轻量机器学习计算
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: This project is an **educational, pure JavaScript library** designed to help developers and students understand the 
-> L86: |clustering|(Soft / Kernel / Genetic / Weighted / Bisecting) k-means, k-means++, k-medois, k-medians, x-means, G-me
+> L19: - The machine learning part of the code does not use any external libraries, except for the loading part of the ONN
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `14436ea1aacc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8b753a444bc7` · [字段定义](../../DATASET.md)*

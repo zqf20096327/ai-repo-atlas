@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/smarter-sh/smarter) · [官网](https://smarter.sh/) · 组织维护
 
-**YAML 声明式构建 AI 应用与资源管理的云原生平台**
+**企业自托管 AI 平台：代理网关+YAML 声明式管理 LLM 应用**
 
-开源云原生平台与开发框架，用类似 Kubernetes 的声明式 YAML Manifest（SAM）定义 AI 应用：接入远端 API、SQL、MCP 服务器、Web 搜索与自有文档，无需编写 Python。代理服务器提供对 AI 提供商的受控访问，输入输出 Guardrails 做审查与审计，LLMClient/Orchestrator 组合多模型与多 agent 工作流。面向提示工程团队与企业，支持 OpenAI、Google AI、Meta AI、DeepSeek 及自托管模型；提供 Web 控制台、REST API、CLI、Python SDK 与 React 聊天组件。基于 Django/DRF/Pydantic 构建，单容器起跑，可经 Helm 部署到 Kubernetes。
+自托管的开源 AI 平台，以 Smarter Proxy 为统一检查点：将 OpenAI、Anthropic、Gemini 等提供商 API 收拢到单一 base URL，应用只改 URL 与 key 即接入；平台侧提供预算限额、输入输出护栏、审计日志与成本核算。应用通过 YAML 清单（SAM）声明式定义，无代码部署，支持 API/SQL/Web 搜索/文档等 Resource 与 MCP 客户端；Orchestrator 可编排多 LLMClient 的多 agent 工作流。基于 Django/DRF/Pydantic，本地用 Docker Compose 运行，生产可上 Kubernetes（Helm chart），并附 23 门教学课程。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- YAML Manifest 一条命令部署 AI 应用，无需写 Python
-- Guardrails 审查每条进出消息并记录干预（提示注入/越狱/泄密等）
-- LLMClient/Orchestrator 组合多提供商模型与多 agent 工作流
-- 多提供商支持：OpenAI、Google AI、Meta AI、DeepSeek 及 LLMHost 自托管
+- Smarter Proxy 统一接入多家提供商 API，含预算、护栏与审计
+- YAML 声明式清单定义 AI 应用，无需编写代码即可部署
+- 多 agent 编排（Orchestrator）与 MCP 客户端、向量库支持
+- 提供 Python SDK、NPM 包、React 聊天组件与 VS Code 扩展
 
 ## 适用场景
 
-- 我用 YAML 声明并部署一个能查数据库、调 API、用 MCP 工具的 AI 应用
-- 企业内提示工程团队在统一平台上设计、测试、部署与治理 AI 资源
-- 在自有基础设施（Docker/Kubernetes）上运行带审计与成本核算的多租户 AI 平台
+- 企业将分散的 AI 调用收拢到统一网关做预算与审计管控
+- 业务分析师用 YAML 清单搭建内部 AI 应用
+- 在自有基础设施上部署多 agent 工作流并按账户共享资源
+- 高校/企业用内置课程开展 AI 教学
 
 ## 场景标签
 
-`Agent 框架` `模型网关` `多智能体` · 领域:Agent 开发
+`多智能体` `工作流自动化` `教程课程` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: - **No code. Just a manifest.** A Smarter Manifest (SAM)
-> L78:  - A proxy server that gives secure, governed, auditable access to AI
+> L18: Smarter is a free, open source platform that you run on your own
+> L21: it puts OpenAI, Anthropic, Google Gemini and other providers behind one
+> L102: - **No code. Just a manifest.** A Smarter Manifest (SAM)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `aff8d58c2a99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6afd38843799` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
-**为开发者围绕 Claude Code 搭建的多智能体工程编排层**
+**给 Claude Code 装上组织化开发流程的元框架**
 
-Devflow 是一个安装于 Claude Code 之上的元编排框架（meta-harness）：在会话启动时注入章程，将主会话变为编排者，向 23 个专职 agent（按 Opus/Sonnet/Haiku 分配模型）分发任务；提供最多 20 个并行审查 agent、可开关的工作记忆（8KB 上限）、自动沉淀决策与陷阱的 curation 机制、按插件装配的 42 个技能与 13 条工程规则、六种合规框架引用，以及显示配额与成本的 HUD。要求 Node.js 22+，通过 npx 安装初始化，MIT 许可。
+面向使用 Claude Code 的开发者，安装一套围绕其运行的开发组织：编排器、23 个专职 agent（按 Opus/Sonnet/Haiku 分配模型）、最多 20 个并行 Review agent、跨会话工作记忆、决策与陷阱记录、基于 OKF 格式的团队知识库、13 条常驻工程规则与 42 个技能。合规模块内置 GDPR、HIPAA 等 6 种框架；issue 跟踪支持 GitHub、Jira、Linear。多数功能默认关闭，经 devflow init 开启；通过 npx 安装，要求 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Devflow 是一个安装于 Claude Code 之上的元编排框架（meta-harness�
 
 ## 能力要点
 
-- 23 个内置 agent 与最多 20 个并行审查 agent，含严重度与置信度评分
-- 工作记忆、决策/陷阱自动沉淀、按功能领域的 KNOWLEDGE.md 知识库
-- 42 个技能基于 200+ 专家来源（OWASP、Parnas、Beck 等），支持 shadow 覆盖
-- 内置 GDPR/HIPAA/PCI DSS/SOC 2/ISO 27001/SOX 合规审查与安全 deny list
+- 23 个专职 agent 与编排器，模型按 Opus/Sonnet/Haiku 分工
+- 最多 20 个并行 Review agent，覆盖安全、架构、性能等维度
+- 工作记忆、决策/陷阱记录与团队知识库（OKF v0.3 格式）跨会话持久化
+- HUD 显示上下文用量、成本与配额；合规覆盖 GDPR/HIPAA/PCI DSS/SOC 2/ISO 27001/SOX
 
 ## 适用场景
 
-- 让多个专职 agent 按流水线协作完成功能开发与审查
-- 团队通过 git 共享功能知识库、命名规范与合规证据策略
-- 接入 GitHub/Jira/Linear 统一管理 issue 流程
-- 在 HUD 中查看模型配额、成本与用量预测
+- 让多个专职 agent 分工协作完成一个功能从计划到发布的流程
+- 团队通过 Git 共享编码模式、约定与踩坑记录
+- 对涉及受监管数据的代码自动触发合规审查
+- 在 HUD 上监控模型用量与配额重置时间
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **A meta-harness for Claude Code.** Claude Code gives you one brilliant engineer. Devflow installs the engineering o
-> L32: **Ambient orchestration.** Your main session becomes the tech lead: a charter injected at session start turns it in
+> L34: **A staffed agent roster.** Devflow ships 23 agents with model assignments: Opus for analysis, Sonnet for execution
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ba3464bf6c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3f8a2bdf5da8` · [字段定义](../../DATASET.md)*

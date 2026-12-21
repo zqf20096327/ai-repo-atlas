@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sx4im/skillcheck) · [官网](https://skillcheck.page) · 个人维护
 
-**为 AI agent 技能与提示词做盲测 A/B 评测的 CLI 工具**
+**对 AI agent 技能与提示词做盲测 A/B 评估的 CLI 工具**
 
-SkillCheck 对 SKILL.md、.cursorrules、CLAUDE.md、copilot-instructions 等 Markdown 格式的 agent 指令做盲测：同一组任务在有/无该指令两种条件下运行，按通过率差值与 1,000 次重采样置信区间给出 HELPS/HARMS/PLACEBO 判定。支持固定任务套件、确定性评分规则、离线审计与修复、CI 质量门禁与仓库徽章验证。提供 demo 模式无需 provider key，可接入本地运行时或云端账号。Node ≥20，npm 全局安装。
+SkillCheck 以 CLI 形式对 SKILL.md、.cursorrules、CLAUDE.md、系统提示等 Markdown 指令文件运行盲测：同一组任务在有/无该指令两种条件下由同一 runner 作答，按通过率差值计算 95% 置信区间，输出 HELPS/HARMS/PLACEBO 判定。支持固定任务套件（含确定性评分规则）、断点续跑、matrix/verify/compose/audit/fix 子命令、CI 质量门禁与 SARIF 上报，并可生成仓库徽章。面向编写 agent 技能与提示词的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ SkillCheck 对 SKILL.md、.cursorrules、CLAUDE.md、copilot-instructions 等 Ma
 
 ## 能力要点
 
-- 有/无指令双条件盲测，95% 置信区间判定 HELPS/HARMS/PLACEBO
-- 支持 Cursor、Claude Code、GitHub Copilot 等多种规则文件格式
-- 本地模型评测：检测 Ollama/LM Studio/vLLM 的默认 localhost 端口
-- CI 集成：PR 上的质量门禁与 SARIF 上传、Verified 徽章
+- 有/无指令双条件盲测，配对重采样 1,000 次计算 95% 区间
+- 支持 Cursor、Claude Code、GitHub Copilot 等多种指令文件格式
+- 固定任务套件支持 includes/excludes/regex 确定性评分，无需模型评分器
+- 提供 GitHub Actions 质量门禁、SARIF 审计上报与 Verified 徽章流程
 
 ## 适用场景
 
-- 验证新写的 SKILL.md 是否真的提升模型通过率
-- 在 CI 中对技能文件改动做质量门禁
-- 检测提示词中的安慰剂或有害指令
-- 对比技能堆栈加入/移除某条指令的差异
+- 发布 SKILL.md 前检测安慰剂式或有害指令
+- 技能修改后在 CI 中重复运行同一评估套件
+- 对比不同模型 runner 下的技能效果矩阵
 
 ## 场景标签
 
@@ -39,8 +38,7 @@ SkillCheck 对 SKILL.md、.cursorrules、CLAUDE.md、copilot-instructions 等 Ma
 ## 证据(README 行号)
 
 > L14: SkillCheck runs the same tasks with and without your instructions, then measures the difference in pass rate. Use a
-> L116: 2. **Run both conditions.** The same runner answers each prompt with and without the skill for each trial. The sta
-> L118: 4. **Compare pass rates.** SkillCheck subtracts the baseline rate and resamples the paired trials 1,000 times to c
+> L66: If Ollama, LM Studio, or vLLM is running on its default localhost port and has a model available, setup can connect
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9b1773d370d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cafe3d71d9be` · [字段定义](../../DATASET.md)*

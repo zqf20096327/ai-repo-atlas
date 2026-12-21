@@ -2,9 +2,9 @@
 
 ⭐ 32 · Swift · 推送 2026-12-20 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**个人主页 README：收录其开源本地 AI 工具与 iOS 应用**
+**个人主页：本地 AI 工具、Apple Silicon 模型与移动端应用的展板**
 
-这是开发者 Matt Macosko 的个人资料页 README，非单一产品。内容按板块组织：从鸡舍夜间监控需求出发的本地 AI 项目集合（Claude Code 本地运行、故障转移工具、Apple Silicon 上的 MLX 模型运行时、浏览器 agent），多款免费离线 iOS/Android 应用（实时物体识别相机、故事生成、儿童教育），下载量统计表，以及农业机器人计划。全部内容指向其个人 GitHub 与 Hugging Face 账号，README 本身不含安装说明。
+这是开发者 Matt Macosko 的个人档案仓库，汇总其全部开源项目：面向本地 AI 编码的工具（Claude Code Local、claude-failover 等）、Apple Silicon 上的 MLX 模型运行时移植、浏览器 agent，以及 5 款移动应用（含全离线的 RealTime AI Cam 摄像头应用，支持 601 类物体识别、OCR、LiDAR 测深）。附各应用下载量统计表与每周更新，并展示农业机器人计划。无安装说明，属于项目展示页。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 收录多个本地 AI 编码工具与 Claude 故障转移方案
-- 包含 Apple Silicon 上的 MLX 模型运行时（nemotron-omni-mlx）
-- 列出 5 款离线移动应用及 App Store/Google Play 下载数据
-- README 数据声明由 Apple/Google Play 报告自动更新
+- 汇总本地 AI 编码工具链：Claude Code Local、claude-failover、Moonstone 等
+- 提供 Apple Silicon/MLX 上的模型运行时移植（nemotron-omni-mlx 等）
+- RealTime AI Cam 完全离线运行，识别 601 类物体并读取文本、测量深度
+- 应用下载量与评分数据按周自动更新
 
 ## 适用场景
 
-- 了解该开发者开源的本地 AI 工具列表
-- 查找其发布的离线移动应用入口
+- 浏览该开发者在本地 AI 与移动端视觉方向的全部开源项目
+- 寻找可在 Mac 上本地运行 AI 编码助手的相关工具线索
+- 了解离线视觉辅助类移动应用的实际情况
 
 ## 场景标签
 
- · 领域:个人开发者主页/项目聚合
+ · 领域:个人项目展示/本地 AI
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5583669bb44c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2554c43510dc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Merlon-Docs/merlon) · [官网](https://merlon-docs.github.io/merlon/) · 组织维护
 
-**面向软件项目的文档系统 Agent Skill：分片存储+CI 校验**
+**给软件项目提供 Agent 可维护、可校验的文档系统技能**
 
-以 Agent Skill 加 CLI 工具链形式交付的文档系统：将架构说明、规格、ADR 等存储为 git 仓库内的小型 Markdown 分片（shards），Agent Skill 指示 agent 一次读取一个分片并在改动所描述内容前先更新分片；`merlon compile` 可将分片编译为单文件指南或 README，`merlon check` 在 CI 中校验孤儿分片、内部链接与编译输出，但不校验内容真实性（由人与 agent 在评审中负责）。面向长期维护软件项目的团队与 agent，通过 skills.sh 安装并在 AGENTS.md 中引用。不替代 Docusaurus/MkDocs 这类纯站点生成器。
+Merlon Docs（前身为 MDCP）以 Agent Skill 加 merlon CLI 的形式交付一套文档系统：项目文档存储为小型、经过校验的 Markdown shard，与源码同库存放；Agent 按 shard 逐个读写，并在改动代码前先更新对应 shard。merlon check 在 CI 中校验孤立 shard、内部链接、编译输出等门禁，merlon compile 生成单文件指南或 README。文档内容的准确性由人与 Agent 在评审环节负责，工具本身不校验事实。MIT 许可，通过 skills.sh 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 小型 Markdown 分片与源码同仓存储，agent 逐片读取
-- `merlon check` 在 CI 中校验孤儿分片、链接与编译输出
-- `merlon compile` 可编译为 README、单文件指南或供站点生成器使用
-- 通过 npx skills 安装，经 AGENTS.md/CLAUDE.md 接入为项目规范
+- 文档以小型 Markdown shard 存放于源码旁，Agent 一次读取一个 shard
+- merlon check 在 CI 校验链接、路径、索引与编译输出
+- merlon compile 可生成 README、单文件指南或接入下游站点生成器
+- 通过 npx skills add 安装并经 AGENTS.md 接入为项目政策
 
 ## 适用场景
 
-- 长期维护的软件项目中让人与 agent 共同维护规格、ADR 与 runbook
-- 在 CI 中拦截未更新文档或链接失效的改动
-- 将分片文档编译为可评审的单文件指南或 README
+- 让团队与 Agent 长期共同维护 spec、ADR、runbook 和 API 文档
+- CI 中拦截孤立 shard 与断链，防止改代码不改文档
+- 从 shard 编译生成供评审的单文件指南
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **Merlon Docs** is a **documentation system** delivered as an Agent Skill plus a small compile/check toolchain. It i
 > L11: Instead of putting every architecture note and spec into one file, Merlon Docs stores that intent as small, validat
-> L85: - **[Agent Skill](https://agentskills.io)** ([definition](docs/glossary/agent-skills.md)): instructions your agent 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `32b36c5d0516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9abc0772a91d` · [字段定义](../../DATASET.md)*

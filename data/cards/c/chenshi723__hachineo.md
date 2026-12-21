@@ -2,9 +2,9 @@
 
 ⭐ 18 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
-**把安卓手机变成本地 AI 编程工作站的 App**
+**把 Android 手机变成本地 AI 编码工作站的应用**
 
-HachiNeo 是安卓原生 App，在手机/平板上运行官方未修改的 Antigravity CLI（agy），支持 Google OAuth、Gemini API key 与自定义 Gemini 兼容端点接入，最多 16 路并发会话；内置 19 个模块化 Linux 工具集（329 个 Termux 包），无 root、无 proot 地在设备端编译代码、构建签名 APK、运行 Chromium/Blender/Godot 等；另提供 Android 16+ Work Island 实时进度、Cron 定时任务、可选 Shizuku 设备工具 MCP、10 种界面语言，声明零遥测、无后端服务器。
+HachiNeo 是一个原生 Android 应用，在设备上运行官方未修改的 Antigravity CLI（agy）并接入 Google OAuth、Gemini API key 或自定义 Gemini 兼容端点，使代码、文件与工具链保留在本地。内含 19 个模块化工具包（329 个 Termux 包），支持在手机上编译签名 APK、运行 Chromium/Blender/Godot 等可选模块、系统闹钟 Cron 定时任务、Android 16+ Work Island 进度展示与 10 种语言界面。无 root、无 proot，声明零遥测。需 Android 8.0+（Work Island 需 16+）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ HachiNeo 是安卓原生 App，在手机/平板上运行官方未修改的 Antig
 
 ## 能力要点
 
-- 运行官方未修改的 Antigravity CLI，支持 OAuth/API key/Gemini 兼容端点三类接入
-- 19 个模块化工具集覆盖 329 个 Termux 包，无 root 设备端编译与 APK 签名
-- Android 16+ Native Work Island 实时进度与系统闹钟 Cron 无人值守任务
-- 7 个 Lean 4 形式化验证状态机模型，APK 与 Ed25519 签名校验
+- 在设备端运行官方未修改的 Antigravity CLI（agy），支持 3 种接入方式、最多 16 并行会话
+- 19 个模块化工具包共 329 个 Termux 包，无 root 在设备上编译签名 APK
+- 可选 Ed25519 校验组件：Headless Chromium、Blender、Godot、LibreOffice、llama.cpp 等
+- Android 16+ Native Work Island 进度展示与系统闹钟 Cron 无人值守任务
 
 ## 适用场景
 
-- 在手机或平板上让 AI agent 编写、编译并构建签名 APK
-- 多账号/多端点并行管理 16 路 AI 编程会话
-- 夜间用 Cron 定时跑无人值守的代码审计
-- 平板横屏三栏布局下边聊天边看终端与 Git diff
+- 在手机或平板上通过 AI 编码助手编写和构建项目
+- 旅行或外出时在设备本地运行编译、签名 APK 等工具链
+- 夜间用 Cron 定时让 AI 执行审计类任务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ HachiNeo 是安卓原生 App，在手机/平板上运行官方未修改的 Antig
 ## 证据(README 行号)
 
 > L5: **Turn your Android phone or tablet into a real local AI coding workstation: run the official unmodified Antigravity
-> L61: Android already runs on a Linux kernel. When you use AI on a phone and the model needs to actually do something (wr
-> L63: > **Independence & Official Binary Notice**: HachiNeo (`ha.chi.neo`) is an independent, third-party project maintai
+> L37: Most mobile AI tools turn your phone into a dumb screen for someone else's cloud container. **HachiNeo keeps execut
+> L63: Android already runs on a Linux kernel. When you use AI on a phone and the model needs to actually do something (wr
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `28c8d3fcbd23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6a6446af0160` · [字段定义](../../DATASET.md)*

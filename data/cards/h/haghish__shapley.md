@@ -2,15 +2,15 @@
 
 ⭐ 18 · R · NOASSERTION · 推送 2026-11-06 · [GitHub](https://github.com/haghish/shapley) · 个人维护
 
-**R 包：为多模型与堆叠集成计算加权平均 SHAP 值与置信区间**
+**R 包：为多模型与集成学习计算加权 SHAP 特征重要性**
 
-面向探索性机器学习研究的 R 语言包：针对网格搜索得到的多组模型或堆叠集成模型，以模型性能为权重计算加权平均 SHAP 贡献及其 95% 置信区间，解决单一"最佳模型"SHAP 值不稳定（尤其在严重类不平衡下）的问题。支持主体级、特征级与域级三个层级的 SHAP 分析与可视化，提供基于置换检验（默认 5000 次）的特征间显著性差异检验，以及不预设 Top-N 的自动化重要特征识别。示例基于 h2o 模型演示，通过 CRAN 分发。
+shapley 是一个 R 包，计算 WMSHAP（加权平均 SHAP 值）及其 95% 置信区间，用于对多个接近最优的模型、调参网格或 stacked ensemble 进行特征重要性评估与特征选择。以模型性能指标为权重聚合各模型的 SHAP 值，缓解单一“最佳模型”SHAP 值不稳定的问题，尤其在类不平衡场景。支持特征级、域（变量组）级、样本级三种粒度的分析与绘图，并提供基于置换检验的特征间显著性检验与自动化 top 特征筛选方法。面向应用机器学习研究者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按模型性能加权计算多模型 SHAP 均值与 95% 置信区间
-- 主体级（n）/特征级（p）/域级三层的 SHAP 分析与绘图
-- 置换检验评估特征间 SHAP 差异显著性（shapley.test）
-- 自动化重要特征识别，无需预设 Top-N 数量
+- 以模型性能为权重计算多模型加权平均 SHAP 值与 95% 置信区间
+- 支持特征级、域级、样本级三层 SHAP 分析与绘图
+- shapley.test 提供默认 5000 次置换的特征间显著性检验
+- 支持 stacked ensemble 与调参网格模型的 SHAP 计算
 
 ## 适用场景
 
-- 类不平衡场景下评估调参网格中 SHAP 值的稳定性
-- 对堆叠集成模型做特征重要性分析并做显著性检验
-- 按特征分组（因子/域）汇总 SHAP 贡献
+- 对 H2O 调参网格中的多个模型综合评估特征重要性
+- 类不平衡数据下获得更稳定的 SHAP 特征排序
+- 检验两个特征的重要性差异是否统计显著
+- 按置信区间下界等标准自动筛选重要特征
 
 ## 场景标签
 
- · 领域:机器学习可解释性/统计分析
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L8: The `shapley` R package addresses a significant limitation in _exploratory_ machine learning research by providing a
-> L26: > The shapley algorithm computes weighted mean SHAP values and their 95% confidence intervals for a set of homogene
+> L10: The `shapley` R package addresses improves accuracy, robustness, and stability of feature importance assessments by
+> L26: The `shapley` R package computes the weighted average and confidence intervals of Shapley values from multiple mach
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `efd7784c6725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `759cd7785e53` · [字段定义](../../DATASET.md)*

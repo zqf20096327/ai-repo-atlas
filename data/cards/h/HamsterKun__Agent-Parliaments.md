@@ -2,15 +2,15 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
 
-**召集本地 AI coding agent 开会辩论、投票达成共识的桌面应用**
+**让本地多个 AI Coding Agent 开会讨论并共识交付的桌面应用**
 
-基于 Electron 的 Windows 桌面应用，调用本机已安装并登录的 coding agent CLI（Codex、Claude Code、Antigravity、DeepSeek、WorkBuddy、Qoder、ZCode 及 OpenAI 兼容 API），让多个 Agent 背对背独立提案、交叉评审、投票，全票通过后交付；另有代码模式，按规划、实现、自动跑测试、审查真实 diff 的循环改项目文件。提供积木式流程编辑器与内置流程，讨论记录仅存本机。目前仅支持 Windows，也可从源码运行。
+基于 Electron 的 Windows 桌面应用，把本机已安装的各家 Coding Agent CLI（Codex、Claude Code、Antigravity、DeepSeek、WorkBuddy 等）拉进同一讨论组：成员盲提方案、交叉评审、投票表决，全票通过后交付；提供流程编辑器自定义会议环节（盲提、红蓝攻防、人类拍板等）及内置流程模板。代码模式下分规划、实现、自动跑测试、审查真实 diff、打回重写五步。记录仅存本机，默认匿名启动统计可关闭。仅提供 Windows 安装包，也可从源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多 Agent 独立提案、交叉评审、可配置表决规则的全票共识流程
-- 代码模式下开发者席位直接改文件，应用自动跑测试并对照真实 diff 审查
-- 积木式流程编辑器，支持自定义环节提示词与人类拍板节点
-- 记录仅存本机，不经过中间服务器；未装的 Agent 可应用内一键安装
+- 多 Agent 背对背提案、交叉评审、可配置通过阈值（全票/过半/三分之二）的表决机制
+- 积木式流程编辑器与 5 套内置流程模板，支持自定义提示词环节
+- 代码模式下自动运行测试、对照真实 diff 审查、可一键撤销全部改动
+- 尚未安装的 Agent 可在应用内一键安装，引擎面板管理登录与模型
 
 ## 适用场景
 
-- 让多个模型对同一问题给出经多轮评审的共识答案
-- 组建 AI 开发组写代码，自动测试与审查后才交付
-- 方案评审时用红蓝攻防流程排查风险，由人类拍板
+- 同一问题让多家 Agent 各写方案并互相挑刺后拿到共识答案
+- 让一个 Agent 写代码、其他 Agent 审查真实改动后再合入
+- 在关键节点人工拍板的红蓝攻防方案评审
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **让你电脑上的每个 Agent 一起干活，互相把关**
-> L122: |**Google Antigravity**|使用本机的 `agy` 命令行|
+> L19:  Agent Parliaments：多个 Agent 独立提案、交叉评审、全票表决并交付成果；代码模式下规划、实现、运行检查、审查改动后交付
+> L28: 用的是你已经安装、已经登录的 Agent，记录只存在本机，不经过任何中间服务器。还没装的 Agent，在应用里一键安装。
 > L130: |**自定义 API**|任何兼容 OpenAI 接口的模型服务，填上地址和密钥即可|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c2e8513315d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f12cfb1cb8b0` · [字段定义](../../DATASET.md)*

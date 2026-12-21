@@ -2,9 +2,9 @@
 
 ⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · 个人维护
 
-**单 HTML 文件的 LLM 聊天前端，无需安装依赖**
+**单 HTML 文件的便携 LLM 聊天前端，含 Lorebook 与宏引擎**
 
-一个约 500KB 的单文件 HTML 聊天前端，在浏览器中打开即用，无 Python/Node.js 依赖。通过 OpenAI 兼容 API 连接各类后端（LM Studio、KoboldCpp、Llama.cpp Server、Oobabooga 等），提供 Lorebook 动态注入、内置宏脚本语言、9 个 Web 搜索 Agent、Token 预测补全、VAR 变量快照、LLM 主动发起对话等机制，面向角色扮演与本地 LLM 使用者。Apache 2.0 许可。
+以单个约 500KB HTML 文件运行的浏览器端 LLM 前端，无需 Python/Node.js 下载。连接任意 OpenAI 兼容 API 后端（默认预配置 LM Studio），提供即点即编的文本编辑、9 个 Web 搜索 agent（经 allOrigins 抓取，结果控制在 4K 上下文内）、基于标签触发的 Lorebook 动态注入、内置宏脚本语言（时间/随机/VAR 变量/条件逻辑/LLM 子请求链），以及按 USER 消息保存变量快照的 VAR 系统。附 Character Card 检查/转换工具，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单文件 HTML，浏览器直接运行，无安装依赖
-- Lorebook 动态注入文本与图片，宏脚本支持嵌套与逻辑判断
-- 9 个 Web 搜索 Agent，结果适配 4K 上下文窗口
-- VAR 快照系统：每条消息保存变量状态作为存档点
+- 单个约 500KB HTML 文件，浏览器直接运行，无依赖安装
+- 9 个 Web 搜索 agent，适配 4K 上下文窗口
+- Lorebook 按标签触发注入文本/图片，Macro Engine 支持嵌套与 LLM 子请求
+- VAR 快照系统：每条 USER 消息保存变量状态，可回溯重生成
 
 ## 适用场景
 
-- 连接本地 LM Studio 后端进行角色扮演聊天
-- 用 Lorebook 和宏引擎构建带变量状态的 RPG 对话
-- 让 LLM 自主发起对话或执行分步任务
+- 搭配 LM Studio/Llama.CPP 等本地后端进行角色扮演聊天
+- 用 Lorebook 与 VAR 变量构建带状态 RPG 对话系统
+- 需要便携、免安装的 LLM 网页前端
+- 转换 Chub.AI 等平台的 Character Card 供本前端使用
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7495040a7360` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f12cbfc4d3ac` · [字段定义](../../DATASET.md)*

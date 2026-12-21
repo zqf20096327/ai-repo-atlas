@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/10/chatgpt-codex-proxy) · 个人维护
 
-**把 ChatGPT Codex 私有接口包装成 OpenAI/Anthropic 兼容 API 的代理**
+**将 Codex 账户转为 OpenAI/Anthropic 兼容 API 的多账户代理**
 
-用 Go 编写的本地代理服务，暴露 OpenAI（Chat Completions、Responses、Images）与 Anthropic Messages 两套 API 端点，将请求翻译为 chatgpt.com/backend-api/codex/* 私有格式，并在多个已登录 Codex 账号间路由（least-used/round-robin/sticky，带冷却与配额感知）。账号通过设备登录 OAuth 流程添加。面向开发者，供任何 OpenAI 或 Anthropic 客户端接入自有 Codex 账号。限制：上游为私有未文档化接口，可能随时变更；面向本地与小规模使用；音频输入被拒绝。
+以 Go 编写的 API 代理层：对外暴露 OpenAI Chat Completions/Responses/Images 与 Anthropic Messages 端点，把请求翻译为 chatgpt.com 后端私有 Codex API 格式，并在多个登录账户间路由。支持 SSE/WebSocket 流式、自定义工具与结构化输出、设备登录添加账户，账户轮换支持 least_used/round_robin/sticky 策略并带冷却与配额感知。上游接口私有无文档、可能随时变更，定位为本地和小规模使用；配置仅通过环境变量，状态持久化于 Docker 卷。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同时提供 OpenAI 与 Anthropic 两套 API 表面，单一 Codex 后端
-- 多账号轮换（least-used/round-robin/sticky）与配额/冷却感知
-- 设备登录添加账号，无需抓取 cookie 或粘贴 token
-- 支持 SSE 流式、Responses 的持久 WebSocket、工具调用与结构化输出
+- 同时暴露 OpenAI 与 Anthropic 两类端点，翻译为私有 Codex API
+- 多账户轮换（least_used/round_robin/sticky）带冷却与配额感知
+- 设备登录添加账户，无需抓取 cookie 或粘贴 token
+- 支持 SSE、持久 WebSocket 与流式/非流式响应
 
 ## 适用场景
 
-- 让任意 OpenAI/Anthropic 客户端复用自己的 ChatGPT Codex 账号
-- 在多个 Codex 账号间做配额与负载轮换
-- 本地或小规模环境统一暴露标准 API 端点
+- 让任意 OpenAI 客户端通过本地代理调用 Codex 账户
+- 为 Claude Code 配置自定义 base URL 接入 Codex 模型
+- 在多个 Codex 账户间做配额轮换与冷却路由
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L17: Exposes OpenAI and Anthropic endpoints, translates each request into the private
-> L63: Point any OpenAI client at `http://localhost:8080/v1` using `PROXY_API_KEY` as
+> L28: - **Multi-account rotation** — least-used, round-robin, or sticky, with cooldowns and quota awareness.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `75af49822e93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `133669f280ab` · [字段定义](../../DATASET.md)*

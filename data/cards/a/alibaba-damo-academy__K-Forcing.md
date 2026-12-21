@@ -1,10 +1,10 @@
 # alibaba-damo-academy/K-Forcing
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/alibaba-damo-academy/K-Forcing) · [官网](https://arxiv.org/abs/2606.10820) · 组织维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/alibaba-damo-academy/K-Forcing) · [官网](https://arxiv.org/abs/2606.10820) · 组织维护
 
-**论文官方实现：一次前向联合解码 k 个 token 的语言建模范式**
+**研究者：单次前向联合生成 K 个 token 的语言模型推理实现**
 
-K-Forcing 论文的官方代码库：将自回归语言模型蒸馏为 push-forward 语言模型（PFLM），以 k 个独立均匀噪声为输入，一次前向生成 k 个未来 token，输出长度固定、复用原 AR 主干。提供 OWT 与 LM1B 数据集上的 AR/PFLM(k=4)/MDLM 基线 checkpoint（托管于 HuggingFace，可自动下载），并通过单一脚本 batch_inference_with_prefix.py 支持三种模型的批量前缀推理。安装走 uv sync 并需自行下载 flash-attn CUDA wheel；训练配方尚未发布（TODO 中）。
+论文 K-Forcing 的官方实现：将自回归语言模型蒸馏为 push-forward 语言模型（PFLM），一次前向传播联合生成 k 个 token，输出长度固定且复用原 AR 骨干，适合批处理推理加速。仓库提供推理代码与预训练检查点（OWT/LM1B 数据集，k=4），脚本统一支持 AR、PFLM、MDLM 三种推理方式，检查点未指定时自动从 HuggingFace 下载。安装依赖 uv 与 flash-attn wheel（CUDA 12 + torch 2.8 + Python 3.11 的 x86_64 wheel）。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ K-Forcing 论文的官方代码库：将自回归语言模型蒸馏为 push-forw
 
 ## 能力要点
 
-- 一次前向联合生成 k 个 token 的 PFLM 范式
-- 提供 AR/PFLM/MDLM 三种模型的批量推理脚本
-- checkpoint 托管于 HuggingFace，省略路径时自动下载
-- PFLM 推理支持任意 K（至多 4）与可选频率惩罚
+- 一次前向传播联合生成 k 个 token（PFLM，k 最多 4）
+- 推理脚本同时支持 AR、PFLM、MDLM 三种解码方式
+- 检查点自动从 HuggingFace 下载，含 KV-cache 与频率惩罚选项
 
 ## 适用场景
 
-- 复现论文中 PFLM/AR/MDLM 的对比推理实验
-- 在批量服务场景测试固定长度多 token 解码
-- 基于公开 checkpoint 研究蒸馏得到的 push-forward 模型
+- 研究批式推理加速中一次生成多个 token 的解码范式
+- 对比 AR、speculative decoding、MDLM 与 PFLM 的推理行为
+- 在自己的文本前缀上用预训练 PFLM 检查点做批式生成
 
 ## 场景标签
 
@@ -37,9 +36,9 @@ K-Forcing 论文的官方代码库：将自回归语言模型蒸馏为 push-forw
 
 ## 证据(README 行号)
 
-> L1: K-Forcing: Joint Next-K-Token Decoding via Push-Forward Language Modeling
-> L18: K-Forcing distills an autoregressive (AR) language model into a **push-forward language model (PFLM)** that generat
-> L54: `batch_inference_with_prefix.py` supports AR, PFLM, and MDLM inference with batched generation from text prefixes a
+> L8: This repository provides inference code and pretrained checkpoints for K-Forcing.
+> L12: K-Forcing distills an autoregressive (AR) language model into a **push-forward language model (PFLM)** that generat
+> L48: `batch_inference_with_prefix.py` supports AR, PFLM, and MDLM inference with batched generation from text prefixes a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `945bfd5ed1a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `df5ed601b04d` · [字段定义](../../DATASET.md)*

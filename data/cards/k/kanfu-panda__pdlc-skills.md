@@ -2,9 +2,9 @@
 
 ⭐ 19 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
 
-**给 AI 编程代理的 PDLC 流程技能插件：以退出码驱动各阶段验收**
+**为 AI 编码代理提供 39 条命令的 PDLC 开发流程插件**
 
-面向 Claude Code 的插件（亦作为 Agent Skills 标准技能集一键装入 Codex、Copilot、Cursor、Gemini CLI 等工具），提供 PRD→设计→TDD→实现→评审→发布→部署→复盘的分阶段产品开发工作流。核心机制是仓库内可审计的磁盘状态机：每阶段产物落盘到 docs/、更新特性状态文件，检查结果由脚本从真实命令退出码产生而非模型自报；阶段只能经 pdlc-advance.sh 推进，红测试先行，自动修复至多一次。Claude Code 集成 38 个斜杠命令，其他工具装 36 个技能，行为评测在发布前对真实模型运行。限制：结构较重，部分平台仅验证'可加载'未过状态完整性门。
+面向 AI 编码代理的开发工作流插件，将产品开发生命周期拆为 39 条命令：写 PRD、技术设计、测试先行、实现、代码评审、发布、部署与复盘，产物落盘到 docs/，并以逐特性状态文件跟踪进度。核心机制是以命令退出码而非模型自述判定步骤通过，状态写入后运行契约检查，另含行为评估。以 Claude Code 插件为主形态，其他支持 Agent Skills 标准的工具可一条命令安装；代价是需要接受 39 条命令与固定 docs/ 目录结构。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 检查结果由脚本从真实命令退出码产生，非模型自报
-- 阶段推进仅经 pdlc-advance.sh，红测试先行、自动修复至多一次
-- Claude Code 提供 38 个斜杠命令 + 状态栏 + 插件内自主循环引擎
-- 同一状态机跨工具可迁移，npx skills add 一键装入其他 Agent Skills 工具
+- 以真实退出码（而非模型报告）判定 tests/lint/coverage 是否通过
+- 逐特性状态机与状态契约检查（pdlc-state-lint.sh）
+- 需求与设计确定后可无人值守循环运行 tdd→实现→评审，多特性并行（git worktree）
+- 附慢查询/EXPLAIN/死锁检查与发布前质量报告命令
 
 ## 适用场景
 
-- 让 AI 编程代理按 TDD 与评审流程交付功能并留下可 git diff 的产物
-- 无人值守地循环驱动 tdd→implement→review 至收敛
-- 团队跨不同 AI 编码工具共享同一套 PDLC 状态
+- 用 AI 按需求→设计→测试先行→实现的顺序构建功能，且每步可审计
+- 团队推广 AI 编码时统一流程并审计 AI 实际改动
+- 对无文档遗留项目做只读扫描生成健康报告
+- 排查 MySQL/PostgreSQL 慢查询与死锁问题
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: **pdlc-skills** is built on one rule: **an AI saying "done" doesn't count — exit codes do.** It's a set of skills —
-> L23: - **Portable** — the state machine lives in your repo, so it's tool-agnostic. **Claude Code** has the richest integ
-> L184: Because every stage writes **objective checks** — real `unit` / `lint` / `coverage` exit codes from `docs/00_stand
+> L16: **pdlc-skills** is a development-workflow plugin for AI coding agents. It breaks **PDLC** (Product Development Life
+> L18: The problem it solves: AI writes code fast, but it often skips the requirements and the tests, says "all tests pass
+> L34: - **Portable** — the state machine lives in your repo, so it's tool-agnostic. **Claude Code** has the richest integ
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2fc3d952347a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b8d7e4029ae7` · [字段定义](../../DATASET.md)*

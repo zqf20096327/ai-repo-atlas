@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
 
-**检测以假乱真的假无损音乐文件的 CLI 工具**
+**检测伪装成无损格式的有损转码音乐文件**
 
-针对音乐库中伪装成 FLAC 的有损转码文件（MP3、AAC、Vorbis、Opus）的检测 CLI 工具。结合三类相互独立的证据——频谱分析、编码器运算痕迹与训练模型，判定需至少两方一致才输出定罪结论，降低误判成本。输出四级判定（AUTHENTIC/WARNING/SUSPICIOUS/FAKE_CERTAIN），仅读取文件不修改，支持扫描单个文件或整个音乐库，pip 安装，面向普通用户与音乐收藏者，另提供新手五分钟指南与文档站。
+针对以 .flac 名义出售但实为有损压缩转码的音乐文件，提供检测工具。通过三类独立证据链协作判定：频谱分析、编码器运算痕迹读取、训练好的模型，判定结果需要至少两类证据一致才给出结论，以降低误报成本。输出四级判定（AUTHENTIC/WARNING/SUSPICIOUS/FAKE_CERTAIN），通过 pip 安装后以命令行方式扫描单个文件或整个音乐库，扫描过程只读不改。支持 MP3、AAC（含 HE-AAC v1/v2）、Vorbis、Opus、AC-3/E-AC-3 格式的检测。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 频谱分析、编码器运算与训练模型三类独立证据交叉判定
-- 四级判定输出（含 FAKE_CERTAIN 定罪级结论）
-- 只读取不修改文件的只读扫描
-- 支持扫描单个文件或整个音乐库
+- 三类独立证据（频谱/编码器运算/训练模型）需一致才判定
+- 四级判定输出，校准为宁可漏报不误报
+- 扫描过程只读文件，不修改任何内容
+- 支持单文件与整个音乐库的批量扫描
 
 ## 适用场景
 
-- 扫描下载的音乐库，找出伪装成无损的有损文件
-- 购买无损音乐后核验文件是否为假 FLAC
-- 替换已确认为假无损的文件前先批量检查
+- 核查从网络下载或购买的无损音乐是否为有损转码伪装
+- 批量扫描本地音乐库找出假 FLAC 文件
+- 音乐收藏者在替换可疑文件前先获得风险分级提示
 
 ## 场景标签
 
- · 领域:音频处理/质量检测
+ · 领域:音频工具/媒体文件检测
 
 ## 证据(README 行号)
 
 > L9: > Independent kinds of evidence, spectral analysis, encoder arithmetic and a trained model; a verdict needs agreemen
-> L15: > MP3, AAC (HE-AAC v2 included), Vorbis and Opus, through independent kinds of evidence. A conviction needs two of 
-> L31: flac-detective /path/to/music    # scan a file or a whole folder
+> L25: A lossy codec throws away the top of the spectrum and never gives it back. FLAC Detective reads
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `79372ebc3490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b03b4243a623` · [字段定义](../../DATASET.md)*

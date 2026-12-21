@@ -2,9 +2,9 @@
 
 ⭐ 242 · CSS · MIT · 推送 2026-12-20 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
 
-**为 1Panel 用户提供第三方应用的脚本化安装与更新合集**
+**为 1Panel 面板用户提供第三方应用商店，快速安装运维与 AI 应用**
 
-非官方的第三方 1Panel 应用商店仓库，收录 AI 与智能应用、免费 LLM API 逆向接口、文档管理、安全网络、多媒体、运维监控等多类应用，通过 1Panel 计划任务的 Shell 脚本实现应用的安装与更新。另提供 Skills 配置，可在 Cursor、Windsurf、Claude Code 等 AI 客户端中生成 1Panel 应用配置（data.yml、docker-compose.yml 等文件）。仓库声明为个人维护，不对镜像有效性作保证，部分应用曾因供应链投毒下架后重构上架。
+面向 1Panel 面板用户的第三方应用商店，收录约百个开源应用的容器化配置，分类覆盖 AI 与智能应用、免费大模型 API、文档管理、安全网络、多媒体、运维监控等。用户在 1Panel 计划任务中粘贴脚本即可将应用集成进面板并自动化安装更新。仓库另提供 Skill 配置，可在 Cursor、Windsurf、Claude Code 等 AI 客户端中生成 data.yml、docker-compose.yml 等应用配置，并通过 1Panel-DevOps 技能调用官方 API 巡检与升级面板。仓库自述为非官方个人维护，不对镜像有效性作保证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 1Panel 计划任务脚本安装与更新应用
-- 提供 AI 生成 1Panel 应用配置的 Skill（Cursor/Windsurf/Claude Code 可用）
-- 收录 AI 网关、RAG 平台、MCP 工具等多类 AI 应用
-- 声明部分 Free-API 应用因供应链投毒已下架并重构部分上架
+- 通过 1Panel 计划任务脚本集成应用，自动化安装与更新
+- 提供 Skill 配置，用 AI 客户端生成 1Panel 应用配置文件
+- 1Panel-DevOps 技能经官方 API 管理多面板节点与升级
+- 应用列表按 AI、文档、安全网络、多媒体、运维监控分类
 
 ## 适用场景
 
-- 在 1Panel 面板中一键安装和更新开源应用
-- 用 AI 客户端快速生成 1Panel 应用配置文件
-- 自托管部署 LLM 网关、知识库与运维监控工具
+- 我想在 1Panel 面板里一键部署 Dify、New-API 等 AI 应用
+- 我想用 AI 客户端自动生成 1Panel 应用配置并提交
+- 我想通过脚本巡检和升级多个已部署的 1Panel 面板
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L10: - 本仓库包含多个适用于 1Panel 的应用，旨在为用户提供简单、快速的安装与更新体验。应用均为开源项目，支持通过 1Panel 的计划任务功能自动化安装和更新。通过仓库提供的脚本，可以轻松地将应用集成到 1Panel 系统中。
-> L36: 本仓库提供了 Skill 配置，支持在 Cursor、Windsurf、Claude Code 等 AI 客户端中快速生成 1Panel 应用配置。
+> L34: ### 🤖 使用 AI 快速生成应用配置
+> L15: - 非官方，第三方应用商店
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `128933c8c6cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1aa052ad527d` · [字段定义](../../DATASET.md)*

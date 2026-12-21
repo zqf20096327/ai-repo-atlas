@@ -2,9 +2,9 @@
 
 ⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
 
-**ComfyUI 的八个实用节点：提示词/尺寸、对齐、缓存、合成等**
+**面向 ComfyUI 用户的图像工具节点套装（19 个）**
 
-Time image 是一组面向 ComfyUI 的八个自定义节点：提示词+参考图+分辨率组合节点、图像与遮罩按倍数对齐、等距柱状全景图交互查看与透视输出、工作流结束后的模型/执行缓存清理、AI 编辑图改动检测与局部合成回原图、完成提示音、GGUF UNET 加载器，以及画布文字标签。节点不下载模型权重，图像合成使用 OpenCV；通过 ComfyUI Manager、Git URL 或 comfy 命令安装，需重启 ComfyUI 生效。
+Time image 是一套 ComfyUI 自定义节点（当前版本 2.8.0），提供提示词+参考图+分辨率组合、图像/遮罩尺寸对齐、全景图查看器、缓存清理、三版偏移修复合成、完成提示音、文字标签、存在判断、随机种、图像对比与多图排版等节点，另有浮动图像库按钮。合成功能基于 OpenCV 实现，不下载模型权重；通过 ComfyUI Manager、Git URL 或 comfy 命令行安装，重启 ComfyUI 后生效。授权为专有个人使用许可，禁止修改后重新分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Time image 是一组面向 ComfyUI 的八个自定义节点：提示词+参考�
 
 ## 能力要点
 
-- 提示词+最多 10 张参考图+分辨率三合一节点，状态随工作流保存恢复
-- 图像/遮罩对齐支持多种倍数、fit 模式与重采样方式
-- 偏移修复节点自动进行特征配准、色彩匹配、改动检测与柔边合成
-- 中英文双语界面，节点不下载模型或权重
+- 19 个节点覆盖提示词管理、尺寸对齐、合成、调试与显示等环节
+- 偏移修复提供三个版本：SIFT 配准、DIS 光流、LAB 颜色匹配等机制
+- 不下载模型权重，合成器使用 ComfyUI 环境已提供的 OpenCV
+- 支持 ComfyUI Manager、Git URL、comfy 命令行三种安装途径
 
 ## 适用场景
 
-- 生成图像前统一管理提示词、参考图与目标尺寸
-- 把已有图像和遮罩对齐到 SD/SDXL 等模型的尺寸倍数要求
-- AI 编辑后只把改动合成回原图、保留背景
-- 长工作流结束后清理显存与执行缓存
+- 为 AI 图像生成工作流统一管理提示词、参考图与生成尺寸
+- 将 AI 编辑结果与原图合成，保留背景原色
+- 对齐图像尺寸以适配 SD/SDXL 或 patch-14 类模型的倍数要求
+- 在工作流中做图像对比、调试显示与缓存清理
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Time image 是一组面向 ComfyUI 的八个自定义节点：提示词+参考�
 
 ## 证据(README 行号)
 
-> L3: Time image 是一个包含 **八个 ComfyUI 节点** 的小套装，当前版本 **2.6.4**。下面按顺序介绍提示词、图像与分辨率节点、图像和遮罩对齐节点、全景图查看器、缓存清理器、偏移修复、完成提示音、专用 GGUF
-> L16: 这些节点不需要下载模型或模型权重。图像合成器使用 OpenCV；当前 ComfyUI 环境已提供，无需另行安装。如果移植到没有 OpenCV 的环境，需要在该 ComfyUI 的 Python 环境安装 `opencv-pytho
-> L20: 1. 在 ComfyUI Manager 中搜索 **Time image** 并安装；也可以用 **Install via Git URL** 填 `https://github.com/shiguanggougouo/Time
+> L5: Time image 是一个包含 **十九个 ComfyUI 节点** 的小套装（当前版本 **2.8.0**）。整套节点默认使用统一的深绿色系，也可以在画布上单独调整某个节点的颜色。下面按顺序介绍提示词、图像与分辨率节点、图像和遮
+> L26: 这些节点不需要下载模型或模型权重。图像合成器使用 OpenCV；当前 ComfyUI 环境已提供，无需另行安装。如果移植到没有 OpenCV 的环境，需要在该 ComfyUI 的 Python 环境安装 `opencv-pytho
+> L30: 1. 在 ComfyUI Manager 中搜索 **Time image** 并安装；也可以用 **Install via Git URL** 填 `https://github.com/shiguanggougouo/Time
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `3d9a16f84c62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `43fbfae61b83` · [字段定义](../../DATASET.md)*

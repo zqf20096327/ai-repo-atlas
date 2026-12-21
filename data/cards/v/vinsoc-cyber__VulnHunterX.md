@@ -1,45 +1,43 @@
 # vinsoc-cyber/VulnHunterX
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/vinsoc-cyber/VulnHunterX) · 组织维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/vinsoc-cyber/VulnHunterX) · 组织维护
 
-**给安全工程师：静态分析结果配 LLM 多轮验证以甄别误报**
+**静态分析漏洞发现的 LLM 复核框架**
 
-Python 框架，将 CodeQL/Semgrep/OpenGrep 的 SARIF 发现送入多轮 LLM 验证：LLM 需先回答 394 个规则特定的引导问题，可按固定上下文词汇表索取调用方、结构体、全局变量等额外代码上下文，最终输出 TP/FP/NMD 判定与置信度。支持 C/C++/Python/JS/PHP/Java/Go/C# 八种语言，LLM 侧经 LiteLLM 接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama。四阶段 CLI（prepare→analyze→verify→report），产出英/越双语 Markdown 报告，并提供 6 个真值数据集的精确率/召回率基准。需 Python 3.12+ 与 CodeQL CLI 2.15+。
+面向安全审计者的 Python 框架，将静态扫描工具的发现与仓库上下文结合，通过 prepare→analyze→verify→report 流水线用 LLM 对漏洞发现做复核判定，输出 JSON verdicts 与 Markdown 报告。CLI 提供 prepare/analyze/verify/report 子命令，也暴露 Python API（VerificationEngine 处理 SARIF 文件）。验证环节将代码摘录发送到配置的 LLM 提供方，支持越南语报告翻译；要求 Python 3.12/3.13，CodeQL、Semgrep 或 OpenGrep 作为外部依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多轮 LLM 验证：动态扩展上下文（callers/structs/globals/macros/free-sites）
-- 394 个规则特定引导问题模板，按 7 个语言库组织
-- 三种 SAST 引擎（CodeQL/Semgrep/OpenGrep）与五档规则档位
-- 6 个真值数据集上的精确率/召回率基准
+- prepare→analyze→verify→report 四阶段流水线，输出 JSON verdicts 与 Markdown 报告
+- 支持 CodeQL、Semgrep、OpenGrep 三种扫描工具，Python API 可直接验证 SARIF 文件
+- LLM 复核通过环境变量配置提供方与模型，支持 Ollama Cloud 与越南语报告翻译
 
 ## 适用场景
 
-- 对 SAST 扫描出的海量告警做自动化误报过滤
-- 在本地 Ollama 模型上离线验证漏洞发现
-- 批量扫描多仓库并生成 Markdown 漏洞报告
+- 对静态扫描产出的漏洞告警做 LLM 复核，减少误报
+- 批量验证授权检查的 Python 项目仓库的扫描结果
+- 通过 Python API 在自定义流程中验证 SARIF 扫描输出
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`代码审查` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: SAST engines deliberately over-approximate — they flag every program point that *might* be vulnerable. The dominant
-> L37: |**LLM providers**|OpenAI, Anthropic, Gemini, DeepSeek, Ollama (local or Ollama Cloud) — via LiteLLM|
-> L233: vuln-hunter-x verify --provider ollama --model ollama/llama3.2 --repo libucl
+> L3: VulnHunterX combines static analysis findings with repository context and guided verification. It produces JSON verd
+> L30: For verification, configure a provider and model using environment variables. For example, set `LLM_PROVIDER=openai
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c74e3da681ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0b09164a5801` · [字段定义](../../DATASET.md)*

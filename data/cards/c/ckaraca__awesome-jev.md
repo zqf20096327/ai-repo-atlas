@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/ckaraca/awesome-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
 
-**基于 Jev 模型构建的工具、集成与实验的策展清单**
+**基于 Jev 决策模型的工具与集成项目策展清单**
 
-收录围绕 TypeSafe AI System One 模型 Jev 的生态项目清单：Jev 接收问题与候选集，返回带置信度的类型化答案，适用于高频小决策场景（浏览器/手机点击选择、任务路由、文档分类、代码变更评分、交易决策等）。清单按官方资源、框架集成、浏览器与计算机使用、移动与机器人、编码代理工具、MCP 服务器、可观测性、数据搜索分类、交易、游戏等章节组织，条目按 GitHub 星标排序并由工作流每周刷新。Jev 通过 Vercel AI Gateway 以 typesafe-ai/jev 提供。
+围绕 TypeSafe AI 的 System One 模型 Jev（输入问题与候选集，毫秒级返回带置信度的类型化决策）维护的 awesome 清单，按官方资源、框架集成、浏览器/计算机使用、移动与机器人、编码 agent、MCP 服务器、可观测性、数据分类、交易、游戏等章节组织条目，各章节内按 GitHub stars 排序，star 数由工作流每周刷新。面向寻找 Jev 生态工具、SDK 与示例项目的开发者；条目包含官方 Python/JS SDK 与文档链接。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 GitHub 星标排序、工作流每周刷新星标的策展清单
-- 覆盖框架集成、浏览器/计算机使用、编码代理、MCP、交易等 10+ 章节
-- 条目注明星标属于整个仓库，Jev 可能只是其中可选集成
+- 按十余个应用领域分类收录基于 Jev 的第三方项目
+- 各章节按 GitHub stars 排序，star 数每周由工作流刷新
+- 汇总官方文档、快速入门、SDK（Python/TypeScript）与 agent skills 链接
 
 ## 适用场景
 
-- 查找已接入 Jev 模型的框架、工具与 MCP 项目
-- 了解 Jev 在浏览器操作、任务路由、文档分类等场景的生态应用
-- 按星标筛选可参考的 Jev 集成实现
+- 为需要大量小决策的应用查找基于 Jev 的现成工具
+- 寻找 Jev 在浏览器自动化、编码 agent、交易等场景的集成示例
+- 查阅 Jev 的官方 SDK、文档与快速入门入口
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 > L1: # Awesome Jev Awesome
 > L3: > A curated list of tools, integrations, and experiments built on **Jev**, the System One model from TypeSafe AI tha
-> L9: Within each section, projects are sorted by GitHub stars. Counts are refreshed weekly by a workflow. Stars belong to
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `51d6b621dbe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3b7e4e3c2fd2` · [字段定义](../../DATASET.md)*

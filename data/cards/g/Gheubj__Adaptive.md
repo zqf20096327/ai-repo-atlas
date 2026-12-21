@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Gheubj/Adaptive) · 个人维护
 
-**面向消费级硬件的本地 AI 推理基准与运行时管理工具箱**
+**消费级硬件上的本地 AI 推理基准、运行时管理与优化工具包**
 
-本地优先的工具箱，围绕用户自备的 llama.cpp 运行时与 GGUF 模型工作：提供硬件探测与指纹、本地 GGUF 推理（流式、取消、超时、RAM 准入）、可复现基准工作负载、运行时安装管理与回滚，以及实验性 AutoTune 配置搜索（启发式/随机/Optuna TPE/successive-halving/Pareto）。AutoTune 为研究用途，预注册实验 0/4 假设通过，验证过的平台仅 Linux x86_64 CPU。需源码安装，不发 PyPI。
+面向消费级硬件的本地 AI 推理工具包：通过本地 llama.cpp 运行时执行用户提供的 GGUF 模型，提供硬件探测与指纹、可复现基准测试、运行时安装与回滚管理、Hugging Face GGUF 元数据检索与显式下载，以及实验性 AutoTune 配置搜索（启发式/随机/Optuna TPE/连续减半/Pareto）。附带本地 OpenAI 兼容 API 服务（仅绑定 127.0.0.1）。当前为 Alpha 阶段，验证范围限于 Linux x86_64 CPU；AutoTune 为 research-only，未证实加速效果。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 硬件探测、稳定指纹与受限 CPU/内存微基准
-- 通过 llama.cpp 执行本地 GGUF 推理（流式/取消/超时）
-- 运行时安装计划、完整性校验、回滚与离线复用
-- 实验性 AutoTune：Optuna TPE、successive-halving、Pareto 多策略
+- 硬件探测、能力证据、稳定指纹与 CPU/内存微基准
+- 通过 llama.cpp 运行本地 GGUF 模型，支持流式、取消与超时处理
+- 可复现基准测试与确定性质量评估、配置对比
+- 实验性 AutoTune 配置搜索（Optuna TPE、successive-halving、Pareto）
 
 ## 适用场景
 
-- 在消费级 CPU 机器上跑 GGUF 模型并测量真实性能
-- 对比不同线程/上下文配置的推理基准结果
-- 管理本地 llama.cpp 运行时的安装与回滚
+- 在本地消费级硬件上运行 GGUF 模型并管理 llama.cpp 运行时
+- 对不同推理配置做可复现的基准测试与对比
+- 检索 Hugging Face 元数据并显式下载兼容的 GGUF 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型评测` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L5: Adaptive is an open-source toolkit designed to simplify, benchmark, manage, and optimize local AI
-> L18: Today, Adaptive provides hardware inspection, local GGUF execution, reproducible benchmarking,
-> L27: - Local GGUF inference through llama.cpp, including streaming, cancellation, timeout handling, and
+> L8: Adaptive is an open-source toolkit designed to simplify, benchmark, manage, and optimize local AI
+> L21: Today, Adaptive provides hardware inspection, local GGUF execution, reproducible benchmarking,
+> L25: Phase 7 adds an evidence-only runtime registry and selection interface. `llama.cpp` and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `824d0bf0bacf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5592fb297b3c` · [字段定义](../../DATASET.md)*

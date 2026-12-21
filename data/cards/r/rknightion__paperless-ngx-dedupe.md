@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/rknightion/paperless-ngx-dedupe) · [官网](https://m7kni.io/paperless-ngx-dedupe/) · 个人维护
 
-**为 paperless-ngx 查找并清理重复文档的去重工具**
+**Paperless-NGX 用户的近似重复文档检测与审核工具**
 
-面向 Paperless-NGX 实例的文档去重与 AI 元数据辅助工具：同步文档库后，用 MinHash 签名加局部敏感哈希发现近似重复候选，以加权 Jaccard 相似度评分并对比 OCR 文本供人工逐一或批量裁决；另可通过 OpenAI 模型抽取通讯员、文档类型与标签，附置信度评分与证据片段。以单容器部署，内嵌 SQLite，无外部依赖，提供 Web UI、REST API 与 CSV 报告导出。自身无登录机制，需置于可信网络或认证代理之后。
+面向 Paperless-NGX（v2/v3）自托管用户的重复文档查找工具：将文档库同步到本地 SQLite，用 MinHash 与 LSH 索引检测精确哈希遗漏的近似重复（重扫描件、OCR 差异、模板化账单），在 Web UI 中提供并排 OCR 文本对比与批量处理。可选 AI 元数据提取通过 OpenAI、Cloudflare AI Gateway 或 OpenAI 兼容本地服务器建议标题、通信方、标签等，需审核确认后应用，默认不自动修改 Paperless-NGX 数据，支持只读模式。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MinHash/LSH 检测精确哈希无法覆盖的近似重复
-- 重复文档并排比对（OCR 文本 diff）支持批量裁决
-- LLM 元数据抽取带逐字段置信度与证据片段，引用既有分类避免重复建档
-- Docker 单容器部署，内嵌 SQLite，无外部依赖
+- MinHash/LSH 指数检测近似重复，O(n log n) 候选对
+- 模板感知评分，区分共享样板文本与真实重复
+- 审核优先工作流：并排 OCR 文本 diff、批量向导、回收站撤销
+- 单容器部署，内置 SQLite，无需 Redis 或外部数据库
 
 ## 适用场景
 
-- 清理 paperless-ngx 文档库中积累的重复扫描件
-- 合并前并排比对近似重复文档的 OCR 内容
-- 为入库文档自动补全通讯员、类型与标签并人工审核
+- 查找 Paperless-NGX 中重扫描或 OCR 差异产生的近似重复文档
+- 批量清理重复账单、发票等模板化文档
+- 用 AI 建议补全文档标题、标签与通信方并逐项审核
 
 ## 场景标签
 
- · 领域:文档管理/工具
+ · 领域:文档管理/自托管工具
 
 ## 证据(README 行号)
 
-> L5: A document deduplication and AI-powered metadata companion for Paperless-NGX. It syncs your documents, identifies du
-> L17: - **Automatic classification** -- extract correspondents, document types, and tags from document text using OpenAI 
-> L30: - **Single container deployment** -- Docker with embedded SQLite, no external dependencies
+> L10: Paperless NGX Dedupe is a self-hosted duplicate finder and optional AI metadata companion for Paperless-NGX (v2 and
+> L68: - **Structured classification** - suggests titles, correspondents, document types, tags, and existing Paperless cus
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb974381218e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0b5fc8e7b27a` · [字段定义](../../DATASET.md)*

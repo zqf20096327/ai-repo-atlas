@@ -2,9 +2,9 @@
 
 ⭐ 19 · C# · MIT · 推送 2026-11-27 · [GitHub](https://github.com/ArintonAkos/DataVo-DBMS) · [官网](https://arintonakos.github.io/DataVo-DBMS/) · 个人维护
 
-**.NET 嵌入式数据库：进程内 SQL、LSM 存储、HNSW 向量搜索**
+**给 .NET 开发者的纯 C# 嵌入式数据库，含向量搜索**
 
-纯 C# 的 .NET 嵌入式数据库，无外部服务器、无原生二进制、支持 Native AOT。提供 InMemory 与 LSM 两种存储引擎（WAL+fsync 持久化）、SQL 与编译期 LINQ（Roslyn 源生成器）、列式索引、Z-set 增量维护的响应式视图，以及 VECTOR 列上的 FLAT/HNSW 向量搜索（余弦/欧氏距离）。通过 NuGet 分发四个包（Core/Data/Generators/EF Core 桥接），另有商业附加组件 DataVo Sync 提供 PostgreSQL 双向同步。当前为 prerelease，磁盘格式尚无跨版本兼容保证。
+面向 .NET 8/9/10 的进程内嵌入式 DBMS：提供 SQL、崩溃安全的 LSM 存储、列式索引、HNSW 向量搜索（含余弦/欧氏距离）、基于 Z-set 增量维护的响应式视图，以及通过 Roslyn 源生成器在构建期编译的 LINQ。无外部服务器、无原生二进制，支持 Native AOT。以 NuGet 包分发（Core/Data/Generators/EF Core 桥/VectorData），另有商业同步附加组件；pre-1.0 阶段，SQL 方言与磁盘格式尚无跨版本兼容保证。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 进程内 SQL + 编译期 LINQ，无 P/Invoke 与原生二进制依赖
-- VECTOR(n) 列支持 SIMD 加速的 FLAT 精确检索与 HNSW 索引，同一事务边界
-- 列式分区索引实现零分配聚合，Z-set 增量视图按写维护多表 join
-- 支持 Native AOT 干净发布，MIT 许可
+- 内置 VECTOR(n) 列与 HNSW/FLAT 向量索引，与普通 SQL 共享同一 WAL 与事务边界
+- 两种存储模式：InMemory FlatRowStore 与带 WAL/SSTable 的 LSM
+- DBSP 风格增量视图维护（Z-set），写入时 O(1) 更新多表 join 视图
+- Roslyn 拦截器在构建期编译 LINQ，零反射、Native AOT 干净发布
 
 ## 适用场景
 
-- 给 .NET 应用内嵌 SQL 持久化，无需部署数据库服务器
-- 在同一嵌入式库内同时做关系查询与向量相似度搜索
-- 对仪表盘类多表 join 查询做增量视图维护
-- 需要 Native AOT 单文件发布的桌面/服务端 .NET 程序
+- 在 .NET 应用内嵌 SQL 与向量混合检索，无需独立数据库服务
+- 游戏或仪表盘场景对高频事件做增量聚合视图
+- 需要单二进制 AOT 发布且不携带原生库的本地 RAG 应用
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: **Pure C# embedded database for .NET 10** — in-process SQL, crash-safe LSM storage, columnar indexes, HNSW vector se
+> L8: **Pure C# embedded database for .NET 8, 9 and 10** — in-process SQL, crash-safe LSM storage, columnar indexes, HNSW 
 > L38: - **Built-in SQL + vector search:** Native `VECTOR(n)` columns with SIMD-accelerated `FLAT` (exact) and `HNSW` inde
+> L42: **What DataVo is not:** It is not a client/server database. One process owns a database directory (`datavo.lock`), 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `fd955e15eb9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2060a712e42d` · [字段定义](../../DATASET.md)*

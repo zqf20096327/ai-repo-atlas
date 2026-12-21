@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/evalshift/evalshift-cli) · [官网](https://www.evalshift.dev) · 组织维护
 
-**为 AI agent 提供 LLM 迁移与回归测试的 CLI 工具**
+**LLM 迁移与回归测试 CLI：比较模型输出、工具调用并在 CI 中门禁**
 
-由 SDK、CLI、GitHub Action 与可选托管服务四部分组成：SDK 以 stdlib-only 记录生产环境中 agent 的模型调用、工具调用与最终输出为 capture 文件，CLI 将这些 golden suite 在两个模型上重放，用结构/语义/LLM-as-judge/工具调用四类评估器打分，产出含配对检验、Cohen's d、95% CI 与 Benjamini-Hochberg 校正的单文件 HTML 报告。本地运行默认不出机器，托管上传为显式 opt-in。面向维护 LLM agent 并需在模型迁移或 CI 变更时做回归把关的开发团队。
+面向开发者的 Python CLI：将 AI agent 的提示与请求在当前模型与候选模型上回放，比较回答、工具调用、成本与延迟，生成自包含 HTML 报告；支持从录制流量构建用例套件（capture SDK 记录请求与工具调用），通过 LiteLLM 调用各家模型，配 migration_policy 后可在 CI 中以 --policy-gate 按判定退出码门禁。本地比较无需账号，但比较调用为计费 API；托管版提供共享历史与 PR 报告。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- capture SDK 从生产运行生成 golden suite，支持手写套件
-- 工具调用回归检测：调用选择、参数、顺序与并行度，trace_invariants 契约校验
-- 迁移决策带统计检验：配对检验、Cohen's d、95% CI、BH 校正
-- GitHub Action 在 PR 上按 suite 矩阵运行并以 migration_policy 门禁合并
+- 回放真实 agent 流量并比较两个模型的回答、工具调用、成本与延迟
+- 工具调用评估覆盖工具选择、参数、顺序与并行调用
+- 统计学方法：配对检验、效应量、95% 置信区间、Benjamini-Hochberg 校正
+- CLI 免费且无遥测，报告可离线查看，report.json 供自动化使用
 
 ## 适用场景
 
-- 把 agent 从一个 LLM 版本迁移到另一个前对比行为差异
-- 在 CI 中对每次 PR 运行评估套件并门禁回归
-- 从生产流量沉淀 golden suite 而非手写测试集
+- 迁移到新模型前检测输出格式、语义与工具调用的回归
+- 在 CI 中门禁模型变更，fail 时使构建失败
+- 从生产录制流量构建可回放的测试套件
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L14: **The SDK captures what your agent really did. The CLI replays it against a
-> L28: scores the outputs with structural / semantic / LLM-as-judge / tool-call
-> L51: |**GitHub Action** — `evalshift/evalshift-action@v0`|Runs the pipeline on pull requests, pushes the run, posts one 
+> L3: **EvalShift is an open-source Python CLI for LLM migration and regression testing.**
+> L157: EvalShift calls models through LiteLLM. `evalshift init --provider` has
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `df61d488f42b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3b3005ae9426` · [字段定义](../../DATASET.md)*

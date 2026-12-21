@@ -1,10 +1,10 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
 
-**开源文档解析与智能抽取库，为 LLM 处理 PDF/扫描件**
+**开源文档解析与 IDP 库：为 LLM 提供带引用框的 PDF/扫描件提取**
 
-ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件，返回带词级引用的块、表格、Markdown 或按用户 schema 抽取的字段；模型外围的引擎补充版面、表单字段、页眉页脚、表格校验与引用。以 Python 库、CLI、兼容 Reducto HTTP API 的服务器及 MCP 服务器形式提供；支持 Claude、OpenAI 或经 Ollama/vLLM 接入的本地视觉模型。README 列明不支持条形码、图表与公式，速度为每页 20-50 秒。
+以视觉模型读取 PDF、扫描件、照片与 Office 文件，输出分块结构、表格、Markdown 或按 pydantic/JSON Schema 定义的类型化字段，每个值附带页面位置的词级引用（bounding box）。默认使用 Claude Haiku，也可换 OpenAI 模型或经 Ollama/vLLM 接本地模型。以 Python 库、CLI、Reducto 兼容 API 服务器与 MCP 服务器形式提供；未提交模型账号时依赖模型调用，条码与图表暂不读取。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件
 
 ## 能力要点
 
-- 解析与 schema 抽取的每个值附页面上位置的词级引用
-- 兼容 Reducto HTTP API，现有集成改一个 URL 即可接入
-- 支持 Claude、OpenAI 及经 Ollama/vLLM 的本地视觉模型
-- 提供 LangChain/LlamaIndex 集成与 MCP 服务器
+- 每个提取值附带页面上词级引用框，未按原文返回的是/否答案标记低置信
+- 提供 Reducto 兼容 HTTP 服务器，现有 Reducto 集成改一个 URL 即可接入
+- 支持任意 pydantic 或 JSON Schema 的类型化字段抽取，含 review 与 alternatives 选项
+- 内置 bench 与 evals 子命令，可用自有文档按代码评分对比各解析系统
 
 ## 适用场景
 
-- 将发票、银行流水、保险理赔单抽取为带引用的 JSON/CSV
-- 把 PDF 转成带页码的 Markdown 用于 RAG
-- 在本地用自有模型账号替代商业文档解析服务
-- 用自有文档和答案键构建解析器评测集
+- 把发票、银行对账单、理赔表单解析成带引用框的 JSON
+- 为 RAG 生成带页码的 Markdown 分块
+- 在 Claude Code/Cursor 等助手中通过 MCP 解析本地文件
+- 用历史人工录入数据构建评测集，按代码给各解析器打分
 
 ## 场景标签
 
-`文档解析` `模型评测` · 领域:评测与运维
+`文档解析` `RAG` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L22: ReadAnyDoc reads every page of a PDF, scan, photo or Office file with a vision model (Claude Haiku 5.5 by default;
-> L26: form fields, headers and footers, table checks, word-level citations. It runs as a Python library or as a server
+> L27: ReadAnyDoc reads every page of a PDF, scan, photo or Office file with a vision model (Claude Haiku 5.5 by default;
+> L31: form fields, headers and footers, table checks, word-level citations. It runs as a Python library or as a server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f1e0d095053` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0d6cb4bc20e6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ZenRows/cli) · [官网](https://docs.zenrows.com/cli/introduction) · 组织维护
 
-**让 AI agent 经 Zenrows 云可靠抓取受保护网页的 CLI/MCP 工具**
+**给 AI agent 提供受保护网页数据访问的 ZenRows CLI 与 MCP 层**
 
-ZenRows 官方开源的命令行工具：将 Fetch、Extract、Batch、Crawl、Browser Sessions 四类云端原语以 zenrows fetch/extract/batch/browser 等命令暴露给 AI agent 与开发者工作流，并附带技能、模板、工作流、配方与评测资产注册表，可为 Claude Code、Cursor、Codex 等客户端自动配置 MCP。首次云端调用自动创建免费账户并本地存储密钥，无需预置 API key。核心功能依赖 Zenrows 云端点；Browser Sessions 为按带宽与时长计费的升级路径。
+以零依赖 CLI（zenrows）形式封装 Zenrows 云服务的四类原语：Fetch 抓取受保护页面、Extract 输出结构化数据（JSON/CSS/Markdown）、Batch 大规模作业、Browser Sessions 真实云浏览器，另有 crawl 命令收集链接。附带 skills、templates、workflows、recipes、evals 资产注册表与 MCP 配置，可写入 Claude Code、Codex、Cursor 等 agent 客户端。首次调用自动创建免费账户，无需预先提供 API key；本地能力矩阵在每次云调用前校验命令可用性。npm 全局安装，也可用 npx 免安装运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ZenRows 官方开源的命令行工具：将 Fetch、Extract、Batch、Crawl、B
 
 ## 能力要点
 
-- zenrows fetch/extract/batch/crawl/browser 覆盖单页抓取、结构化提取、批量任务与真实浏览器会话
-- 首次调用自动开通 Free 计划账户，密钥以 0600 权限存于 .zenrows/secrets.json
-- zenrows init --agents 一键为多种 agent 客户端配置 MCP
-- 本地 spec 校验与额度估算无需 API key，Batch 任务本地策略默认上限 10,000 URL
+- fetch/extract/batch/crawl/browser 五类命令对接 Zenrows 云 API
+- zenrows init 为多个 agent 客户端生成 MCP 配置
+- 首次调用自动开通免费账户，无需预先 API key
+- 本地能力矩阵与批处理规格校验、额度估算（无 key 可用）
 
 ## 适用场景
 
-- AI agent 需要可靠抓取带反爬保护的网页数据
-- 批量对成千上万 URL 执行抓取与结构化提取
-- 为 Claude Code/Cursor 等客户端配置 ZenRows MCP 服务
+- 让 agent 抓取有反爬保护的网页并输出结构化数据
+- 批量处理数千到上百万 URL 的抓取作业
+- 在 agent 客户端中配置 Zenrows MCP 服务器
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ZenRows 官方开源的命令行工具：将 Fetch、Extract、Batch、Crawl、B
 ## 证据(README 行号)
 
 > L3: **Zenrows CLI is the open-source command-line, MCP, skills, templates,
-> L7: It makes the four Zenrows primitives — Fetch, Extract, Batch, and Browser
 > L15: (skills, templates, workflows, recipes, evals) and MCP configuration for popular
+> L42: |`zenrows mcp`|MCP: set up the Zenrows MCP server in your client, remote or local|**available**: `https://mcp.zenro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `34701c832623` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f057ca635f26` · [字段定义](../../DATASET.md)*

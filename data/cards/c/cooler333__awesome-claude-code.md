@@ -1,10 +1,10 @@
 # cooler333/awesome-claude-code
 
-⭐ 18 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护 · 中文 README
+⭐ 18 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护
 
-**Claude Code 与 AI agent 工具的星标排行策展清单**
+**Claude Code 与 AI Agent 工具的策展清单，按类别组织**
 
-自动化更新的 Claude Code 及 agent 工具聚合清单：按周趋势、Top 30 星标榜与分类（官方 Anthropic、Claude Code skills、MCP server/tooling、Agent harness 等）组织条目，每条含星数、增长与描述。覆盖 coding agent CLI、技能库、MCP 服务器、agent harness 等生态项目，并标注官方 Anthropic 条目。清单本身无可安装产物，条目更新时间戳标注为 2026-10-30 UTC。
+以 awesome-list 形式维护的 Claude Code 与 Agent 工具聚合仓库：按周更新 Trending 榜单，收录 Top 30 排行并按 Official Anthropic、Claude Code skills、MCP server / tooling 等类别组织条目，每个条目附星数、增长量与描述。覆盖技能包、agent harness、MCP 服务器、提示词集合与学习资源。本身不提供安装或运行功能，仅作目录索引；条目描述含第三方自称数据，未附评测。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- Top 30 星标榜与周趋势榜双维度排序
-- 按 Official Anthropic / skills / MCP / harness 等类别组织
-- 每条含星数、位置变动、周增长与描述
+- 按类别组织的 Claude Code / Agent 工具目录
+- 每周 Trending 榜单含星数与增长数据
+- 覆盖 skills、MCP server、agent harness、提示词等类别
 
 ## 适用场景
 
-- 查找 Claude Code 技能库与 MCP 服务器项目
-- 了解 agent 工具生态的热门项目与趋势
-- 对比分类下的工具选型
+- 查找适配 Claude Code 的技能与插件
+- 了解 Agent 工具生态各项目的热度与分类
+- 为构建 agent 工作流寻找 MCP 服务器或提示词资源
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 > L1: # Awesome Claude Code & Agent Tools
 > L5: ## Contents
-> L19: |#|Name|Stars|Pos|+Stars|Category|Description|
 > L52: ## By category
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `3ebc3e55ee0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f188ab18c415` · [字段定义](../../DATASET.md)*

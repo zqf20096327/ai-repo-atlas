@@ -1,10 +1,10 @@
 # condrdev/condr
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护 · 中文 README
 
-**统一窗口运行与管理多个 AI 编码 agent 的应用**
+**一窗运行管理多个编码 agent 的本地/远程终端工作区**
 
-Condr 由 Server 与 Client 两部分组成：Server 后台托管终端进程与各 agent 的状态，断开窗口或网络后任务继续运行；Client 是 Rust 编写的原生桌面应用，可连接并管理多个 Server。在一个窗口中并排运行 Claude Code、Codex 及任意命令行程序，支持本地与远程机器，提供 SSH、TCP、零配置 P2P NAT 穿透三种连接方式，侧栏显示各 agent 状态并在任务完成时通知，另有 iOS/Android 移动端可查看与回复。面向需要并行管理多个 agent 的开发者。
+由 Server 与 Client 两部分组成：Server 后台驻留托管终端进程与各 agent 状态，断网或关窗后任务继续；Client 为 Rust 编写的原生桌面应用，可连接并管理多台 Server。支持本地与远程（SSH/P2P 打洞/直连加密）agent 统一查看，提供 agent 状态侧边栏、git worktree 隔离、基于 Ghostty 的真实终端、跨端粘贴与移动端 App（早期预览）。通过安装包或脚本分发，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Condr 由 Server 与 Client 两部分组成：Server 后台托管终端进程与
 
 ## 能力要点
 
-- Server 常驻托管 agent 状态，断线后可恢复继续
-- SSH/TCP/P2P（含 NAT 穿透）连接远程设备，流量端到端加密
-- 基于 Ghostty libghostty-vt 的真实终端，Rust 原生无 Electron
-- 移动端 App 可远程查看与回复任意终端面板
+- Server 后台驻留，断连后 agent 任务继续运行并可恢复
+- 内置 SSH、零配置 P2P（NAT 打洞）与直连（Noise_IKpsk2 加密）三种远程接入
+- 基于 Ghostty 终端核心的真实终端，Rust 原生无 Electron
+- agent 可驱动界面：自建面板、跨面板派发任务、agent 间协作
 
 ## 适用场景
 
-- 在一个窗口中并行运行和管理多个编码 agent
-- 把长任务放到远程服务器上跑，本地断开不中断
-- 用手机随时查看 agent 进度并回复提问
+- 在多个项目里并行运行 claude/codex 等命令行编码 agent
+- 把长任务放在远程服务器上，笔记本合盖后继续跑
+- 用手机随时查看并回复家中电脑上的 agent
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Condr is a lightweight app built for running many agents together and managing their terminals. Run Claude Code, Co
 > L22: - **Server**: a service that stays running in the background. It hosts every terminal process and every agent's sta
-> L30: - **Agent driven** — Agents can drive Condr in turn: create panes on their own, hand out tasks across panes, and ta
+> L23: - **Client**: a fast, native desktop app. It's a view you can attach at any time, and it connects to and manages se
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `6deba9f5ea09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `991713887d91` · [字段定义](../../DATASET.md)*

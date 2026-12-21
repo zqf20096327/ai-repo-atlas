@@ -2,15 +2,15 @@
 
 ⭐ 18 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/martidu4/honey-ai) · 个人维护
 
-**本地 LLM 驱动的多协议蜜罐，欺骗攻击者并上报威胁情报**
+**本地 LLM 驱动的多协议 AI 蜜罐，用于诱捕与溯源攻击者**
 
-单一 Node.js 进程提供 17 种协议蜜罐（SSH/HTTP/FTP/Telnet/SMTP/MySQL/Redis/Git/VNC/RDP 等），通过 Ollama 本地运行 LLM（或任意 OpenAI 兼容 API）读取攻击者载荷并生成定制欺骗内容：假数据库转储、交互式假 bash shell、假敏感文件等；内置蜜罐文件系统的 canary token、GZIP 炸弹、tarpit 重定向，并自动向 AbuseIPDB、OTX 等 5+ 威胁情报平台报告攻击 IP。带本地管理面板、Telegram 通知与按 IP 的 AI 调用节流。README 自称替代 Cowrie/Galah/OpenCanary/Endlessh。给安全研究人员与蓝队使用；要求 Node.js ≥18 与 pnpm（npm/yarn 被刻意阻断）。
+单一 Node.js 服务覆盖 17 种协议的蜜罐：SSH/HTTP/FTP/Telnet/SMTP/MySQL/Redis/Git/VNC/RDP/MSSQL/SNMP 等，通过 Ollama 本地模型读取攻击载荷动态生成伪造响应（假数据库转储、假 shell、假敏感文件），配合 canary tokens、tarpit 重定向、GZIP bombs 增强诱捕，并自动向 5 个威胁情报平台上报攻击者 IP，内置本地管理面板与 Telegram 告警。按 IP 会话预算与并发门控控制 LLM 推理开销。要求 Node.js ≥20 与 pnpm（强制拒绝 npm/yarn），可用 Docker 一键部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 17 种协议蜜罐汇聚于单一 Node.js 进程
-- LLM 读取攻击载荷并生成定制的欺骗性响应（假 shell/假凭据/假目录）
-- 攻击 IP 自动上报至 AbuseIPDB/OTX/DShield/Blocklist.de/VirusTotal 等平台
-- 按 IP 会话预算的 Smart Throttle 与并发门控防止 CPU 被滥用
+- 17 种协议蜜罐 + 被动端口扫描/Samba 日志监测
+- 本地 LLM 按攻击载荷动态生成欺骗内容（Ollama 或任意 OpenAI 兼容 API）
+- canary token 文件系统与 Endlessh tarpit 重定向脚本
+- 自动上报 AbuseIPDB/OTX/DShield/Blocklist.de/VirusTotal 并支持 Telegram 实时告警
 
 ## 适用场景
 
-- 部署诱捕 SSH/Web 等服务的蜜罐，观察并记录攻击者行为
-- 通过 canary token 检测凭据窃取并收到 Telegram 告警
-- 向威胁情报平台自动上报恶意 IP
+- 在专用 VPS 或树莓派上部署诱捕服务收集攻击情报
+- 替换多个独立蜜罐组件为单一服务统一管理
+- 通过假凭证 canary token 检测凭证泄露
+- 诱捕已被入侵的 AI 编码助手（诱饵 MCP 服务器）
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 ## 证据(README 行号)
 
 > L18: HoneyAI is a **proactive, AI-driven honeypot** that intercepts attackers across every common protocol and responds 
+> L34: |🤖 **MCP Server**|Decoy Model Context Protocol (MCP) server on port `8000` to trap compromised AI assistants (Curso
 > L56: |🤖 **Any LLM**|Works with Ollama (local) or any OpenAI-compatible API|
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `2a9084cb48cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `57560657dd22` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,46 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
-**纯 Rust GPU 张量/autograd/LoRA 微调框架，无 CUDA 无 Python**
+**在自有 GPU 上预训练/微调/运行语言模型的 Rust CLI 与张量框架**
 
-基于 wgpu 与手写 WGSL 计算内核的纯 Rust 机器学习框架，提供张量运算、反向模式 autograd 与 Llama 风格小模型的 LoRA 微调，经 Vulkan、Metal 或 DX12 运行，CPU 设备可用作参考路径。附 CLI 覆盖 info/plan/finetune/chat/merge/export-gguf/pretrain 流程，梯度与损失在 CI 中对照 PyTorch 校验。声明 pre-1.0、单一维护者、多数训练路径为 Experimental，LoRA 微调仅在少数 GPU 上实测。
+单个 Rust 二进制（ferrotensor-cli），提供从 GPU 检查、显存规划、随机权重预训练、LoRA 微调、聊天、适配器合并到导出 GGUF 的完整命令路径；内核用 WGSL 编写，经 wgpu 运行于 Vulkan/Metal/DX12。运行时无 Python，`cargo build` 即工具链。梯度在 CI 中与 PyTorch autograd 校验；README 注明编译版 PyTorch 仍更快、显存更高，AMD 仅过 info --check，Intel 未实测。另提供 pip 安装的 Python 绑定。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 张量、autograd、LoRA 微调经 wgpu 运行于 Vulkan/Metal/DX12
-- CLI 从显存估算到微调、合并、GGUF 导出的一条命令流水线
-- 梯度与损失在 CI 中对照 PyTorch autograd 校验（容差 1e-4 + 1e-3×|期望|）
-- 提供 Rust crate 与 PyTorch 风格 Python 绑定
+- plan 命令按 GPU 显存自动选择 batch、序列长度与 checkpointing
+- export-gguf 生成 GGUF v3 文件供 llama.cpp/Ollama 加载
+- serve 提供 127.0.0.1 的 OpenAI chat completions API（无鉴权）
+- 梯度与 PyTorch autograd 在每个 PR 的 CI 中校验（差值 <1e-6）
 
 ## 适用场景
 
-- 在没有 CUDA 的 GPU（如 Apple Silicon）上对 Llama 风格小模型做 LoRA 微调
-- 从源码逐层阅读和修改从 API 到 shader 的机器学习实现
-- 导出 GGUF 供 llama.cpp/Ollama 加载推理
+- 在消费级 GPU/Apple silicon 上对小型 Llama 风格模型做 LoRA 微调
+- 将微调后模型合并并导出 GGUF 供 Ollama 本地运行
+- 从随机权重预训练小型模型用于学习实验
+- 通过本地 OpenAI 兼容接口把模型接入编辑器或 agent
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+`微调` `模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3:  A pure-Rust GPU ML framework: no CUDA, no Python, no C++ toolchain.
-> L14: Ferrotensor (Ferro Tensor) runs tensors, autograd and LoRA fine-tuning of
-> L16: hand-written WGSL compute kernels, which run through Vulkan, Metal or DX12.
+> L13: Ferrotensor is one binary that takes a language model from a GPU check to a
+> L14: model that runs in Ollama. `cargo install ferrotensor-cli` gives you one
+> L20: Python at runtime: `cargo build` is the whole toolchain.
+> L68: The `ferrotensor` command (crate `ferrotensor-cli`) takes a small
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `c535f625b771` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a4dd3dfe76d` · [字段定义](../../DATASET.md)*

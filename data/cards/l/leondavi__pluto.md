@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/leondavi/pluto) · [官网](https://leondavi.github.io/pluto/) · 个人维护
 
-**多 AI agent 协调与消息服务器：锁、注册表、死锁检测**
+**为 AI agent 团队提供分布式协调运行时：锁、租约、消息与持久任务**
 
-基于 Erlang/OTP 构建的协调服务器，为多个异构 AI agent 提供共享运行时：分布式读写锁（FIFO 公平）、心跳监测与静默自动释放锁、单调递增 fencing token、死锁检测（含牺牲者选择）、agent 注册表与发现、语言无关的 TCP+HTTP 消息总线。不做任务规划，定位为编排框架（LangGraph、CrewAI、AutoGen 等）的补充而非替代。通过安装脚本（依赖 Erlang/OTP、rebar3、Python 3.10+）部署，提供 MCP 工具封装（面向 Claude Code）、PTY 注入封装（面向 Cursor/Aider）、Python 客户端与检查 CLI，附 5 个端到端示例。
+运行于 Erlang/OTP 的协调服务器，面向以团队方式工作的 LLM agent：提供带 TTL 租约的读写锁、单调 fencing token、心跳回收、死锁检测、点对点/广播/主题消息、agent 注册表，以及 PlutoSmartTasks 持久任务（服务端托管 agent 启动的进程，任务可跨会话存活并移交）。所有原语以工具调用形式暴露，agent 经 MCP、PTY、pst 或 Python SDK/TCP/HTTP 接入。依赖 Erlang/OTP 与 Python 3.10+，以研究实验性质提供（as-is 免责声明）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 分布式读写锁 + 心跳监测 + 静默自动释放
-- 单调递增 fencing token 防止锁撤销后的过期写入
-- 死锁检测与牺牲者选择
-- 语言无关的 TCP+HTTP 消息总线与 agent 注册表/发现
+- 带 FIFO 公平性与 TTL 租约的读写锁，fencing token 拒绝过期写入
+- 心跳回收失联 agent 锁，死锁检测通过选牺牲者打破循环等待
+- PlutoSmartTasks 将 agent 启动的进程转为持久任务，可移交与跨会话存活
+- 时间戳事件日志记录全部操作，用于多 agent 行为研究
 
 ## 适用场景
 
-- 多个 agent 并发操作共享资源时防止写冲突
-- 团队里协调 orchestrator/specialist/reviewer 等角色通信
-- 通过 MCP 工具让 Claude Code 等 CLI agent 接入协调运行时
+- 多个 AI agent 编辑同一仓库或共享机器时避免并发冲突
+- 长时间运行的 agent 任务在会话结束后继续托管并可移交队友
+- 以事件日志为依据研究多 agent 协作行为
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: Pluto is an Erlang/OTP server that gives multiple AI agents a shared
-> L20: do that. Pluto provides the coordination primitives an agent team
-> L40: Pluto **complements** orchestration frameworks; it doesn't replace them.
+> L5:  The coordination runtime for teams of AI agents.
+> L23: LLM agents now work in teams: they edit the same repository, run jobs on the same machine and hand work to each oth
+> L36:  Pluto architecture: agents connect through MCP, PTY, pst or the SDK to the Pluto server, which runs the coordinati
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `2164139ade87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `af754568fd56` · [字段定义](../../DATASET.md)*

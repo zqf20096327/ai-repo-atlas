@@ -1,10 +1,10 @@
 # allswebtech/trouteai
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 组织维护
 
-**自托管 AI 网关：统一 API 接入 290+ 模型提供商并自动回退**
+**自托管 AI 网关：一个 API 统一接入 290+ 提供商并自动回退**
 
-以 npm 包分发的自托管 LLM 网关与路由器（MIT 许可，Node.js + SQLite）：在 Web 仪表盘中添加提供商账户或 API key，创建 API key，使任何 OpenAI 或 Anthropic 兼容的应用指向同一 base URL。核心机制是 combo——一个模型名按顺序、轮询、加权、成本优化等 17+ 策略尝试多个模型，在报错或用量上限时回退；账户用量耗尽后自动跳过待重置。仪表盘提供请求日志、token 用量与成本估算。
+以 npm 全局包分发的自托管 LLM 网关与路由器（MIT 许可）：在 Web 仪表板中添加提供商账户、创建 API 密钥，应用只需指向一个 base URL。同时提供 OpenAI 格式与 Anthropic 格式端点，内置 290+ 提供商接入；combo 机制将多个模型串成一条路由，出错或用量达限时按 17+ 种策略回退。依赖 Node.js 22.22.2+ 与 SQLite，凭据静态加密，无遥测；内置 Free combo 聚合 10 个提供商的免费额度（约每月 5700 万 token，以各提供商页面计数为准）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个端口同时提供 OpenAI 与 Anthropic 两种 API 格式
-- combo 路由：17+ 策略，报错与用量上限时自动回退
-- 为编码 agent 适配：Claude Code 模型发现、thinking 透传与上下文限制错误措辞
-- 本地运行，凭据静态加密，无遥测
+- 一个端口同时暴露 OpenAI 与 Anthropic 兼容端点（chat/completions、responses、messages 等）
+- combo 路由：按顺序、轮询、加权、成本优先等策略在错误与用量限 reached 时回退
+- 针对编码工具的适配：Claude Code 模型发现、effort/thinking 参数透传、上下文超限错误可恢复措辞
+- 本地运行，凭据加密、无遥测，数据存于单一本地文件夹
 
 ## 适用场景
 
-- 给 Claude Code、Codex CLI 等编码工具统一接入多个模型账户
-- 多个提供商账户之间自动故障回退与用量额度轮换
-- 自托管环境集中记录各应用的模型调用与成本
+- 让 Claude Code / Codex CLI 通过一个自建网关调用多个模型账户
+- 聚合多个提供商免费额度并自动在达限账户间切换
+- 为多个应用分配独立 API 密钥并统一查看用量、日志与成本估算
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5:  Free, self-hosted AI gateway: one OpenAI- and Anthropic-compatible API for Claude Code, Codex and your apps, with f
 > L49: **Your AI. Your Models. Your Rules.** TRouteAI is a free, open-source (MIT), self-hosted AI
-> L52: Anthropic SDKs, and other tools. A **combo** is one model name that tries several provider models
+> L31: - **290+ providers** by API key or account sign-in, among them Kiro, Claude Code, OpenAI Codex,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e940c230aadd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `30ae329fc5f9` · [字段定义](../../DATASET.md)*

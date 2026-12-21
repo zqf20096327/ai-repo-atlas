@@ -2,9 +2,9 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/zxpmail/ReqForge) · [官网](https://github.com/zxpmail/ReqForge#readme) · 个人维护 · 中文 README
 
-**面向创始人与独立开发者的 Agent Harness：约束 Claude Code 等 AI 客户端按 Spec→Plan→Build 交付产品**
+**给创始人/PM/独立开发者的 Claude Code 等 AI 客户端 Agent 框架**
 
-开源 Agent Harness，将 Claude Code、Cursor、OpenCode、Gemini CLI 等编码 agent 纳入受约束的工作流：通过 skills、hooks、memory 与 evolution 机制实现 Spec→Plan→Build→Review→Release 流程，含 code-review 技能、forge-verify 验证管线、证据链 trace 与技能自进化。面向 founders、PM 与独立开发者。使用方式为拷贝适配文件到项目，无需 npm 安装；Node.js+pnpm 仅供贡献者或运行脚本。棕地项目走 /change-manager。
+面向 Claude Code、Cursor、OpenCode、Gemini CLI 的开源 Agent Harness：通过 skills、hooks、memory 与演进机制约束模型，使开发过程可验证而非仅对话。工作流覆盖 Spec → Plan → Build → Review → Release，存量项目走 /change-manager。核心机制包括 SoT 注册表门控、acceptance-readonly 门控、forge-verify 九项检查与 forge-loop 循环。使用时无需 npm 安装，将 adapter 文件复制进项目即可；仅仓库贡献需 Node.js + pnpm。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- skills/hooks/memory/evolution 四层机制约束模型行为，使工作可验证
-- Spec→Plan→Build→Review→Release 完整流程，棕地项目走 /change-manager
-- forge-verify 多层验证管线，带证据链 trace 与 failure_class 归因
-- code-review 技能：严重度/影响/置信度评分 → risk_rank，含 action 分诊
+- Spec→Plan→Build→Review→Release 全流程工作流，含存量项目 /change-manager
+- SoT Gate 与 Acceptance-Readonly Gate 等人工拥有的防篡改层
+- forge-verify 提供 9 项检查与 failure_class 失败分类
+- LLM 协议自适应层：按 ANTHROPIC_BASE_URL 在 Anthropic Messages 与 OpenAI Chat Completions 间路由
 
 ## 适用场景
 
-- 用 Claude Code/Cursor 等 AI 客户端从需求一路推进到可发布产品
-- 对 AI 生成代码做多评审员评审与验证门禁
-- 管理存量（brownfield）项目的变更流程
+- 把需求从规格一路推进到可发布的产品
+- 在 Claude Code / Cursor 等 AI 客户端中获得可验证的编码纪律
+- 在已有代码库上做受约束的增量变更
+- 对 AI 产出建立证据链与验收门控
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`Agent 框架` `编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **From requirements to shippable products** — a full AI-guided path for founders, PMs, and indie developers (Spec → 
 > L7: **Open-source Agent Harness** for Claude Code, Cursor, OpenCode, and Gemini CLI — skills, hooks, memory, and evoluti
 > L9: **Harness in one line:** the model is the CPU; the harness is the OS — orchestration, memory, guardrails, and valida
+> L13: **No npm install required to use the framework** — copy adapter files into your project and open your AI client. No
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `fabd9a00a431` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e9ca8d8bfce0` · [字段定义](../../DATASET.md)*

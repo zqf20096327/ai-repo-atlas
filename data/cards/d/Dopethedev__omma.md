@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Dopethedev/omma) · 个人维护
 
-**给纯文本 AI agent 提供图像感知的 CLI 与 MCP 工具**
+**为 AI agent 将图像转为结构化文本/JSON 的 CLI 与 MCP 服务器**
 
-一个 Rust 编写的图像感知工具：单一分析引擎同时提供 CLI 与 MCP server 两个前端。功能覆盖 Tesseract OCR（词级边界框、置信度、阅读顺序）、图像元数据、量化的调色板、64×36 空间颜色网格、基于边界框的布局区域，以及可选的 vision 问答（向 OpenAI 兼容端点发送单条问题，描述标记为 untrusted）。除 vision 调用外全部可离线运行；JSON 输出带版本化 schema，缺失子系统输出 null 并附 warning。安装需 Rust 1.89+ 从源码构建，或使用 CI 发布的预编译二进制（Linux 版需 glibc 2.39+）。
+一个图像感知工具：在 CLI 与 MCP 服务器后共用一个分析引擎，输出 OCR（词级框与置信度）、元数据、调色板与 64×36 空间色彩网格、布局区域，以及可选的视觉问答描述（标记为 untrusted）。除视觉调用外全部离线运行，图像不经明确配置不会离开本机。以 Rust 编写，需 Rust 1.89+ 编译，CI 提供 Linux/macOS/Windows 预编译二进制；OCR 依赖系统 tesseract 5.x（缺失则该子系统为 null）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OCR/颜色/布局/元数据的确定性测量输出，缺失时返回 null 而非编造
-- MCP server 暴露 analyze_image 与 omma_capabilities 两个工具
-- 可选 vision 端点：本地 Ollama/llama.cpp/LM Studio/vLLM 或托管 GLM-5.3-Flash
-- OCR 与 vision 内容均标记 untrusted，置信度低于 40 时输出警告
+- OCR（Tesseract）含词级框、置信度与阅读顺序，双色块分割取长
+- 调色板、64×36 空间色彩网格与布局区域（九格位置标签）
+- 版本化 JSON 输出（schema_version 1.0），OCR/视觉内容均标记 untrusted
+- MCP 服务器提供 analyze_image / compare_images / omma_capabilities 三个工具
 
 ## 适用场景
 
-- 让只支持文本的模型理解截图中的错误对话框内容
-- 为 AI agent 的 MCP 客户端接入图像分析工具
-- 离线服务器上批量提取图片中的文字与布局信息
+- 给纯文本模型提供截图的 OCR 与布局数据
+- 让 agent 通过 MCP 分析并对比图像
+- 本地离线提取图像颜色与文本信息
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **Give a text-only model eyes.** `omma` turns an image into structured text and JSON
+> L10: or hosted. One engine behind a CLI and an MCP server.
 > L45: An image-perception utility: one shared analysis engine behind a CLI and a
-> L145: |`omma mcp serve`|MCP server over stdio|
+> L46: Model Context Protocol (MCP) server. It measures what an image *is* — text,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `7b1ff31a899b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `62e6a0459df2` · [字段定义](../../DATASET.md)*

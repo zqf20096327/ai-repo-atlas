@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RMANOV/sqlite-memory-mcp) · 个人维护
 
-**面向编码 agent 的 SQLite 跨 agent 记忆 MCP 服务器**
+**给 Claude Code 等编码代理的本地 SQLite 知识图谱记忆服务器**
 
-为 Claude Code / Codex 等编码 agent 提供本地优先的共享记忆层：单一 SQLite 文件（WAL 模式支持 10+ 并发会话），FTS5 BM25 全文检索与可选 sqlite-vec 语义检索经 RRF 融合，附带会话快照、任务管理、跨机器 bridge 同步、来源追踪与审批式的候选事实晋升机制。核心 9 个知识图谱工具与 @modelcontextprotocol/server-memory 即插即用兼容，由 FastMCP 微服务器群组扩展更多工具。限制：未发布定价，存在 OSS/premium 运行时边界（私有扩展需签名授权）。
+以单个本地 SQLite 文件（WAL 并发）为存储的 MCP 记忆服务器，面向多个并发编码代理会话：FTS5 BM25 关键词检索可与可选的 sqlite-vec 语义检索经 RRF 融合；记忆写入携带来源（provenance），规范化晋升需操作员一次性审批。核心 9 个工具与官方 @modelcontextprotocol/server-memory 兼容，伴随 FastMCP 微服务器提供会话、任务、跨机桥接同步等工具，另附 PyQt6 托盘应用。商业扩展仅公开契约，定价不公开。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 单一 SQLite 文件 + WAL 模式，支持 10+ 并发 Claude Code 会话
-- FTS5 BM25 与可选 sqlite-vec 语义检索经 Reciprocal Rank Fusion 混合排序
-- 核心 9 个工具与 @modelcontextprotocol/server-memory 即插即用兼容
-- 记忆变更带来源追踪，候选声明经审批门晋升为规范事实
+- WAL 模式支持 10+ 并发会话，零配置、无服务器进程、无 API key
+- BM25/FTS5 与可选 sqlite-vec 语义检索经 Reciprocal Rank Fusion 融合
+- provenance 记录与需操作员一次性审批的规范化晋升工作流
+- 核心 9 工具与 @modelcontextprotocol/server-memory 兼容，可迁移 JSONL 记忆
 
 ## 适用场景
 
-- 让 Claude 与 Codex 共享同一个带来源记录的知识图谱
-- 多个编码会话并发读写同一份本地记忆库
-- 跨机器同步共享实体（通过私有 git 仓库的 bridge 工具）
-- 为编码 agent 附加会话快照与结构化任务管理
+- 为多个并发运行的 Claude Code 会话提供共享持久记忆
+- 在可信设备间经私有 GitHub 仓库同步代理记忆与任务
+- 需要人工审批的记忆整理与审计追溯流程
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: It is a production-quality, local-first MCP memory stack: a single SQLite file under WAL concurrency (10+ sessions)
-> L48: - **Drop-in compatible core** -- All 9 tools from `@modelcontextprotocol/server-memory` work identically in `sqlite
+> L9: - **Cross-agent MCP memory with bridge sync** — one local SQLite knowledge graph any MCP client can read and write, 
+> L13: It is a production-quality, local-first MCP memory stack: a shared SQLite database under WAL concurrency (10+ sessi
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `4091bd34a7c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `216f3aa67b47` · [字段定义](../../DATASET.md)*

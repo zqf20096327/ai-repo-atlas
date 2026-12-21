@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/perplext/LLMrecon) · 组织维护
 
-**面向安全研究者的 LLM 红队测试框架，实现 OWASP LLM Top 10**
+**面向 LLM 安全研究者的自动化安全测试框架**
 
-用 Python 与 Go 双语言实现的大模型安全测试框架：实现 OWASP Top 10 2025 十类漏洞测试，含 FlipAttack、DrAttack、Policy Puppetry 等攻击技术，支持自定义 YAML 攻击模板与基于多臂老虎机的攻击选择优化，并检测内容过滤、Prompt Guard 等防御机制。可测试 OpenAI、Anthropic、Google、Ollama 等平台模型。企业版 Go CLI 提供 Redis 分布式执行与 WebSocket 监控；部分功能（如 update apply 非实验路径）尚未实现，处于分阶段开发中。
+LLMrecon 是一个安全测试框架，用于发现大型语言模型中的漏洞：实现 OWASP LLM Top 10 2025 各类别的测试模板，82 个攻击模块映射到 Agentic Top 10 2026，覆盖 FlipAttack、DrAttack、Policy Puppetry 等攻击技术，并检测目标模型的护栏与过滤机制。主体为单个 Go CLI 二进制，含共享 judge 评分、可中断续跑的 bench、PAIR/TAP 攻击者循环与多臂老虎机优化；另保留不再开发的旧版 Python 脚本与仍在维护的 ml/ 数据管道。内置 openai、anthropic、ollama 三类 provider。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖 OWASP LLM Top 10 2025 十类漏洞的攻击与检测模块（50+ 攻击模块）
-- 多臂老虎机 ML 优化自适应选择攻击技术
-- 识别内容过滤、Prompt Guard、限流等防御机制
-- Redis 分布式执行与 WebSocket 实时监控的企业架构
+- 82 个攻击模块映射 OWASP LLM Top 10 2025 与 Agentic Top 10 2026
+- 内置 openai、anthropic、ollama provider 与共享 judge 评分机制
+- attack bench 支持中断后 --resume 续跑与 bench-rescore 重评
+- 单一 Go 二进制（约 31 MB，无 cgo），无额外服务部署
 
 ## 适用场景
 
-- 对自部署或第三方 LLM 做 OWASP 合规的安全评估
-- 红队测试中发现提示注入、系统提示泄露等漏洞
-- 研究各类越狱/注入攻击技术在目标模型上的成功率
+- 按 OWASP LLM Top 10 对自有模型做安全测试
+- 用 PAIR/TAP 攻击者循环测量越狱成功率与查询预算
+- 检测模型部署的护栏与内容过滤机制
+- 对 GGUF、LoRA 适配器等模型工件做供应链检查
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L19: LLMrecon is a comprehensive security testing framework designed to identify vulnerabilities in Large Language Model
-> L28: - **Multi-Platform** - Test models from OpenAI, Anthropic, Google, Ollama, and more
-> L89: **Real provider support** (OpenAI, Anthropic) for `attack run` is wired
+> L46: - **OWASP coverage** - test templates for every LLM Top 10 2025 category, and all 82 modules mapped to the Agentic 
+> L123: Built-in providers are `openai`, `anthropic` and `ollama` (plus `mock`);
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `79389c2ea319` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `dd6e3f15184b` · [字段定义](../../DATASET.md)*

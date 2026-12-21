@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
 
-**Python 库：从 LLM 提取经验证的 JSON 结构化输出，统一多提供商接口**
+**从 LLM 提取结构化 JSON 的 Python 库：模式校验+多提供商**
 
-Prompture 是一个 API 优先的 Python 库，核心是把 LLM 响应转为按 schema/Pydantic 验证的类型化输出，内置 JSON 修复、token 与成本统计。统一 provider/model 字符串接入 30+ 提供商（OpenAI、Claude、Google、Groq、Ollama 等），本地运行时（Ollama、LM Studio）免密钥即用。附加层包括 Agent/DeepAgent/RAG 管道、提示注入与 PII 防护、批式跨模型测试、OpenAI 兼容 serve 模式与桌面用量监控应用。核心包 pip 安装，其余组件均以 opt-in extras 按需安装。
+API 优先的 Python 库，将 LLM 响应转为经模式校验的结构化数据：定义 JSON schema 或 Pydantic 模型，通过统一的 provider/model 字符串路由到 36+ 提供商，返回带 token 统计与成本计算的类型化输出，含自动 JSON 修复与多模型回退。核心包仅是编排层，提供商 SDK 按需以 extras 安装；本地提供商（Ollama/LM Studio）无需密钥即可使用。另提供 Agent 能力层（无密钥网页搜索/读取、转录、RAG 栈）与 OpenAI 兼容服务器模式。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Prompture 是一个 API 优先的 Python 库，核心是把 LLM 响应转为按 
 
 ## 能力要点
 
-- JSON schema 强制与 Pydantic 模型直接填充，含自动 JSON 修复
-- 36+ 提供商统一 provider/model 字符串接入，含 Ollama/LM Studio 本地免费路径
-- 策略级联自动选择 JSON 模式/工具调用提取/提示修复，多模型回退
-- prompture serve 提供 OpenAI 兼容端点，路由任意客户端到任意提供商
+- 统一 provider/model 字符串接入 36+ 提供商
+- JSON schema 强制与 Pydantic 模型直接填充，含自动修复
+- 多模态驱动：embeddings、rerank、图像、视频、TTS/STT
+- prompture serve 提供 OpenAI 兼容服务器路由到任意提供商
 
 ## 适用场景
 
-- 从 LLM 回答中可靠拿到符合 schema 的结构化数据
-- 跨多个模型提供商做统一的提取与对比测试
-- 在本地 Ollama 上跑结构化提取，不依赖 API key
-- 为多租户应用按运行时传入密钥调用多家提供商
+- 把自由文本 LLM 输出转成带校验的 Pydantic 数据
+- 跨多个模型跑同一批结构化提取做对比测试
+- 为 agent 添加无密钥网页搜索、转录与 RAG 能力
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `960a284f74f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6ddf60e60d6f` · [字段定义](../../DATASET.md)*

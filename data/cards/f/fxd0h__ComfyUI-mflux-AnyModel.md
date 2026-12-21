@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fxd0h/ComfyUI-mflux-AnyModel) · 个人维护
 
-**在 ComfyUI 中于 Apple Silicon 上运行 mflux/MLX 图像模型的节点集**
+**在 Apple Silicon 的 ComfyUI 中运行 mflux 系列图像生成模型**
 
-面向 ComfyUI 的自定义节点包，在 Apple Silicon（MLX/Metal）上通过统一 loader 与 sampler 驱动 FLUX.1、FLUX.2 Klein、Qwen-Image、Krea 2、Ideogram 4、ERNIE-Image 等 mflux 模型族及图像条件变体。核心机制是能力注册表：按模型 introspect generate_image 签名，只转发其接受的参数，无效参数被丢弃并备注。附带 DepthPro 深度图、FIBO-vlm（Qwen3-VL）提示词生成、ADE20K 自动分割掩码、SeedVR2 放大等节点，13 个可打开示例工作流。限制：仅 MLX/Metal，无 CUDA 路径；需 ComfyUI 与 mflux>=0.18.0。
+ComfyUI 自定义节点包，通过一对加载器/采样器节点在 Apple Silicon（MLX/Metal）上运行 mflux 支持的多个图像生成与编辑模型家族。核心机制是能力注册表：加载时通过内省模型的 generate_image 签名构建 CapabilityProfile，采样器只转发该模型实际接受的参数，被忽略的参数以提示方式丢弃。支持文本生成图像、图像条件生成（edit/fill/depth/redux/controlnet）、LoRA 链式加载、流式预览与中途取消；附带 DepthPro 深度图、ADE20K 区域分割、FIBO-vlm 本地提示词生成及 SeedVR2 放大节点，并提供室内设计改造示例工作流。要求 Apple Silicon 与 ComfyUI，无 CUDA 路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 loader+sampler 驱动多族 mflux 模型（文生图/编辑/深度/ControlNet/Redux）
-- 能力注册表按模型签名只转发有效参数，无效参数丢弃并备注
-- 图像随去噪流入节点、进度条推进、可中途取消
-- 附带 VLM 提示词生成（FIBO-vlm）、DepthPro 深度图、ADE20K 自动掩码、SeedVR2 放大节点
+- 能力注册表按模型内省签名，仅转发有效参数并以提示说明丢弃项
+- 单一加载器/采样器接口驱动多模型家族（含文生图与编辑变体）
+- 图像随去噪流式进入节点，进度条与 Cancel 中途生效
+- 附带 DepthPro 深度图、区域分割、本地 VLM 提示词与 SeedVR2 放大节点
 
 ## 适用场景
 
-- 在 Mac 上用 ComfyUI 串联本地图像生成与编辑工作流
-- 室内设计/翻新：锁定房间几何做重风格化或指定区域重绘
-- 按参考图做风格迁移（Redux mood board）
-- 用本地 VLM 从照片或简述自动生成提示词
+- 在 Mac 上通过 ComfyUI 工作流生成图像
+- 对房间照片做保持几何结构的重装修/换家具编辑
+- 用参考图做 Redux 风格迁移或 LoRA 组合
+- 对指定区域（如地板）做局部重绘并锁定门窗
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: Run any mflux model inside ComfyUI on Apple
 > L10: The node is built around a **capability registry**: for the selected model it
-> L37: - Apple Silicon (M1–M5). MLX and Metal only; there is no CUDA path.
+> L16: It behaves like a native ComfyUI node while it runs: the image **streams into the node
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a55a252cb787` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `bdade3f10dfd` · [字段定义](../../DATASET.md)*

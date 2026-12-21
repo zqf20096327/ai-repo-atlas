@@ -1,10 +1,10 @@
 # termaxa/termaxa
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护 · 中文 README
 
-**拦截 AI 编码代理破坏性命令的 Rust 钩子，先备份再放行**
+**为 AI 编码代理拦截破坏性命令并自动备份的安全门**
 
-单个 Rust 二进制，置于编码代理的钩子路径中：每条 shell 命令按仓库内策略判定 allow/ask/deny，预览其实际后果（删除的文件、丢失的提交、DROP 的行），执行前备份以便 rollback 回滚；带断路器按破坏意图计数跨拼写与 shell 拦截重试，决策写入仅追加哈希链日志。无模型、无服务、无账号，报告本地生成无遥测。支持 observe 观察模式先行，通过 hook 接入 Claude Code/Codex/Cursor/Copilot CLI/Hermes Agent。
+一个 Rust 单二进制，位于编码代理（Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent）的 hook 路径中：命令执行前按仓库内策略判定允许/询问/拒绝，预览实际后果（将删除的文件、丢失的提交、被 DROP 的行），执行前先行备份以支持 rollback。带熔断器跨拼写追踪破坏意图、hash 链式 append-only 审计日志、doctor 探测 hook 是否生效、replay 读取代理历史转录做回溯判定。无模型、无服务、无账号；提供 observe 模式先观察后强制。非沙箱，作者声明与沙箱互补。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按策略预判命令后果（文件/提交/表行）并在执行前备份，支持 rollback
-- 断路器跨 shell 与拼写统计破坏意图并阻断（默认阈值 2）
-- append-only 哈希链审计日志，replay 可复判代理历史命令
-- 提供 brew/cargo/winget/scoop 多渠道安装与 doctor 钩子自检
+- 命令执行前预览后果并自动备份，termaxa rollback 可撤销
+- 熔断器跨 shell/拼写统计破坏意图，第三次变体直接拒绝
+- append-only hash 链审计日志，supervised 模式下代理无法触达
+- replay 读取 Claude Code/Codex 历史转录，回溯评估策略影响
 
 ## 适用场景
 
-- 无人值守运行 Claude Code 等 AI 编码代理前加固 shell 安全
-- 审计代理已执行的历史命令中有多少破坏性操作
-- 团队在 PR 中评审并固化仓库级命令策略
+- 无人值守运行 AI 编码代理时拦截 rm -rf、git reset --hard 等命令
+- 破坏性命令执行后通过备份回滚恢复未提交的工作
+- 接手他人项目前 replay 审查代理历史命令的风险频率
+- 团队以 PR 评审方式管理仓库级命令策略
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **A gate between an AI coding agent and your shell.** Before a command runs, Termaxa shows what it would destroy, ta
 > L27: Termaxa is a single Rust binary that sits in the agent's hook path, with no model, no service and no account. For e
-> L80: termaxa init --claude-code --observe    # or --codex, --cursor, --copilot
+> L29: 1. **Decides** by a policy in your repository: allow, ask or deny. First matching rule wins; unmatched commands ask
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ebb94905dce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `69fdaaf57156` · [字段定义](../../DATASET.md)*

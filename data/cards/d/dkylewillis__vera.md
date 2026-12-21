@@ -2,15 +2,15 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dkylewillis/vera) · 个人维护
 
-**把文档转成可搜索 .vera 文件的本地检索归档工具**
+**把文档转成可离线搜索的 .vera 档案并供 AI agent 调用的检索工具**
 
-将 PDF/Markdown 转换为自包含的 .vera SQLite 归档，内含文本、嵌入向量、关键词索引与引用信息，无需数据库服务器即可复制分享。提供 CLI、Python 包、MCP 服务与 Windows 桌面应用；支持 keyword/semantic/hybrid 三种检索模式，默认 hashing 嵌入器离线可用且无需 API key，也可接入 sentence-transformers 本地模型、OpenAI 嵌入或自定义插件。面向需要为 AI agent 或本地检索提供结构化证据（引用、页码、JSON 输出）的开发者与文档管理者。软件版本 0.3.x，声明为实验性 pre-1.0。
+VERA 将 PDF、Office、Markdown 等文档转换为单个 SQLite 格式的 .vera 档案，内含文本、嵌入向量、关键词索引、引用与来源，复制即用、无需数据库服务器。支持关键词/语义/混合三种检索模式，默认 hashing 嵌入器离线可用，可选 sentence-transformers 或 OpenAI 嵌入。提供 CLI、Python API、MCP 服务、Windows 桌面应用（含 PDF 查看与引用高亮），并带元数据过滤与 OCR。标注为 experimental、pre-1.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一 .vera SQLite 文件包含文本、嵌入、关键词索引与引用
+- 文档转单个 SQLite 档案，含嵌入、索引与引用，无需数据库服务器
 - keyword/semantic/hybrid 三种检索模式，默认离线 hashing 嵌入器
-- 可接入 sentence-transformers 本地模型、OpenAI 嵌入或自定义嵌入插件
-- 提供 CLI、MCP 服务、Agent Skill、Codex 插件与 Windows 桌面应用
+- 内置 PDF 自动 OCR，英文 OCR 数据随包附带
+- 提供 CLI、Python API、MCP、Agent Skill 与 Windows 安装包多种接入方式
 
 ## 适用场景
 
-- 把 PDF 手册或文档库转成本地可搜索归档，离线检索
-- 为 AI agent 提供带引用与页码的结构化检索证据（MCP/CLI/JSON）
-- 按元数据过滤后在文档库中做关键词或语义检索
+- 把 PDF/Office 文档库做成可离线全文与语义搜索的档案
+- 给能执行命令或 MCP 的 AI agent 提供带引用的文档检索
+- 本地无 API key 环境下对文档做关键词与元数据过滤检索
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L9: VERA turns documents into searchable `.vera` files. Each file holds the text,
-> L198: - **CLI:** any agent that can run shell commands can use VERA.
-> L199: - **MCP:** install `vera[mcp]` and run `vera mcp`. Search with `output: "compact"`
+> L101: Keyword search needs no embedding model. Semantic and hybrid search need the
+> L212: - **MCP:** install `vera[mcp]` and run `vera mcp`. Search with `output: "compact"`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `b5a1a476be93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f83b766671ad` · [字段定义](../../DATASET.md)*

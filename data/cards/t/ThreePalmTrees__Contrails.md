@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ThreePalmTrees/Contrails) · [官网](https://getcontrails.com) · 个人维护
 
-**桌面应用：自动将 AI 编码代理会话存为可检索的 Markdown**
+**自动将 AI 编码代理会话捕获为可检索 Markdown 的桌面应用**
 
-基于 Wails v2（Go + React + TypeScript）的开源桌面应用（macOS/Windows/Linux），实时监视 VS Code Copilot、Claude Code、Cursor、OpenCode 四种编码代理的会话文件（JSONL/SQLite），解析为保持原始顺序的 Markdown 写入项目仓库 contrails/ 目录，使代理对话进入仓库历史。发现机制含 fsnotify 文件监听与 Claude Code Stop hook 信号文件（每 5 秒校验并重装）。支持多代理项目、删除会话打标记、可选匿名遥测（可开关）。Linux 需 WebKit2GTK/GTK3 运行库。
+基于 Wails v3（Go + React + TypeScript）的 macOS/Windows/Linux 桌面应用，实时监控 VS Code Copilot、Copilot CLI、Claude Code、OpenCode、Codex 五类代理的会话文件（fsnotify、Stop hook 信号、SQLite 读取等机制），解析为人类可读的 Markdown 写入项目内 contrails/ 目录，保留修复 bug 与实现功能背后的推理过程，供后续开发时引用。支持多代理项目、删除会话标记、可选匿名遥测与自动更新。Linux 需 GTK 3 与 WebKit2GTK 4.1 运行库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 VS Code Copilot、Claude Code、Cursor、OpenCode 四种代理会话捕获
-- fsnotify 实时监听 + Claude Code Stop hook 信号捕获（自动重装校验）
-- 解析保留文本、thinking 块、工具调用与文件编辑的原始顺序，输出 Markdown
-- 同一项目可同时接入多个代理来源
+- 自动发现并实时监控五类编码代理的会话文件
+- 解析为保留文本、思考块、工具调用顺序的 Markdown
+- VS Code Copilot 与 Copilot CLI 共享一个开关，支持多代理项目
+- 可选 PostHog 匿名遥测与 GitHub Releases 自动更新
 
 ## 适用场景
 
-- 把编码代理的推理过程和修 bug 思路归档到仓库，便于日后参考
-- 让后续相关任务中代理可引用此前的会话推理
-- 统一管理多个 IDE/代理的工作区会话记录
+- 把代理会话纳入仓库历史，保留修复问题的推理过程
+- 后续开发相关功能时让代理参考之前的推理记录
+- 同时使用多个编码代理的项目统一管理会话
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+ · 领域:开发者工具/AI 代理会话管理
 
 ## 证据(README 行号)
 
 > L15: Contrails is an opensource app (macOS, Windows and Linux) that:
-> L16: 1. Watches your coding agent sessions _(VS Code Copilot, Claude Code, Cursor, and OpenCode)_
-> L17: 2. Parses them into readable Markdown
+> L16: 1. Watches your coding agent sessions _(VS Code Copilot, Copilot CLI, Claude Code, OpenCode, and Codex)_
+> L24: Built with Wails v3.1.0 (Go + React + TypeScript).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `4b629bb14a87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `68891a6a13f3` · [字段定义](../../DATASET.md)*

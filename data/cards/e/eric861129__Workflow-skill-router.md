@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
 
-**为 Codex agent 做 Skill 路由与阶段化工作流编排的插件**
+**给 Claude Code/Codex 按 phase 路由 Skill 的工作流插件**
 
-面向 Codex 用户的开源插件：在单任务、分阶段工作与托管 Goal 三种形态下，依据个人/工作区 Routing Profile 用确定性规则选取最小可用 Skill 集合，并通过 Runtime Capability Discovery 区分已安装/可用/已授权的能力。Plugin+MCP 模式提供 12 个类型化工具，持久化本地计划与同意记录；也可作为纯指令型 Skill 使用，但无法持久化执行同意状态。不安装或激活 Skill，不授予部署权限。评估为探索性，未证明开发结果改善。
+面向 Claude Code 与 Codex 的开源插件，在 agent 开始工作前按配置的 Skill Tree（Profile）为当前 phase 选择主导 Skill 并仅加载该 phase 所需支持，路由计划可检视。本地运行时用确定性规则做工作分类与 Profile 匹配，区分 planned 与 actual Skill 使用，带显式 Skill Lock 与同意状态机。安装提供 Plugin+MCP 与 standalone Skill（无 MCP 运行时、无法持久化同意状态）两种模式，评测为单次探索性对比、未经同行评审。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 个人/工作区 Routing Profile 映射任务到主 Skill 与阶段支持
-- Runtime Capability Discovery 区分安装/暴露/认证/授权/新鲜度五类事实
-- Plugin+MCP 模式提供 12 个类型化 MCP 工具与本地计划/同意记录
-- Explicit Skill Lock：用户指定的 Skill 为权威选择，支持性添加需说明并征得同意
+- 每个 phase 一个主导 Skill，仅加载该 phase 所需支持
+- 工作流存为个人/工作区 Profile（JSON Skill Tree），Claude Code 与 Codex 共享
+- Runtime Capability Discovery 区分已安装/可用/已授权五类事实
+- Skill Lock：用户点名 Skill 后额外支持需先经同意
 
 ## 适用场景
 
-- Skill 库变大后让 Codex 按我定义的流程选 Skill
-- 规划-实现-验证分阶段工作流，每阶段独立选 Skill 并做完成检查
-- 跨项目恢复有依赖关系的工作图
+- 多个 Skill 重叠、每次都要说明用哪个的 agent 工作流
+- 按规划-实现-验证分阶段推进并各设完成检查
+- 跨项目恢复带依赖关系的工作图
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: Workflow Skill Router helps Codex choose Skills for the task at hand, keep each phase focused, and respect the workf
+> L15: Workflow Skill Router is an open-source Plugin for Claude Code and Codex. Before your agent starts work, it picks t
+> L89: The local runtime uses deterministic rules for work classification and profile matching. It does not install or act
+> L143: `plan_work` combines **deterministic automatic classification** for the work envelope with an **optional determini
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `2167ccd6dfc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ce0d647cc13d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/townsendmerino/goinfer) · 个人维护
 
-**给 Go 开发者的纯 Go 本地 LLM 推理库与服务器**
+**Go 开发者的纯 Go 无 cgo 本地 LLM 推理库与服务器**
 
-以纯 Go、无 cgo 实现的本地 LLM 推理组件：可作为 Go 库（go get 引入 decoder/tokenizer 包）在程序内运行开源权重模型，也提供 goinfer-serve（OpenAI 与 Anthropic API、Web UI）和 goinfer-chat 两个二进制。支持从 safetensors 或 GGUF 加载，71 个模型家族，约束生成到 Go 结构体或 JSON Schema（不可产出违反 schema 的 token），支持 CPU/CUDA/Metal 后端，可完全离线运行，仅拉取模型时访问 HuggingFace。
+以 Go 库、服务器二进制（goinfer-serve）和单次聊天二进制（goinfer-chat）三种形态分发，从 safetensors 或 GGUF 运行 71 个模型家族，无需 Python、llama.cpp、C 工具链或守护进程。关键机制：基于字节级文法的 logit 掩码约束生成，使输出保证符合 Go struct/JSON Schema，工具调用同样受约束；支持从 HuggingFace 直接拉取模型（含 gated 仓库 token）。发布 24 个 macOS/Linux/Windows（amd64/arm64）静态二进制，Windows 构建仅 CPU；服务器暴露 OpenAI 与 Anthropic 兼容 API 并内置本地 web UI。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Go 无 cgo 实现，单静态二进制，可交叉编译
-- 结构体/JSON Schema 约束生成，非法 token 不可达
-- 71 个模型家族经 logit-parity 门控验证
-- CPU/CUDA/Metal 后端，WebGPU 为可选 cgo 构建
+- 纯 Go 无 cgo，单静态二进制，可将模型烘焙进二进制
+- JSON Schema/Go struct 级生成约束，非法 token 不可达
+- 提供 OpenAI 与 Anthropic 兼容 API 的内置服务器与 web UI
+- CPU/CUDA/Metal 后端，WebGPU 为 opt-in cgo 构建
 
 ## 适用场景
 
-- 在 Go 程序内嵌 LLM 推理并强制输出结构化 JSON
-- 本地起一个兼容 OpenAI/Anthropic API 的推理服务器
-- 完全离线环境下运行本地大模型
+- 在 Go 程序内嵌 LLM 推理并保证输出符合结构化类型
+- 离线/边缘环境运行本地模型，无遥测无联网
+- 用兼容 OpenAI API 的本地服务器给 Claude Code 等代理提供后端
+- 扫描发票图片经 GLM-OCR 直接得到 Go struct
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L6: **Run an open-weight LLM inside your Go program.** Pure Go, no cgo: `go get` it, import it,
 > L18: Also ships as a ready-made server (`goinfer-serve`: OpenAI and Anthropic APIs, web UI) and a
-> L213: The HTTP surface (OpenAI, Anthropic, multi-model, vision, embeddings, admin) is in
+> L85: go get github.com/townsendmerino/goinfer/decoder@latest github.com/townsendmerino/goinfer/tokenizer@latest
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b3cbf6e0c5e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8a76eb2429ba` · [字段定义](../../DATASET.md)*

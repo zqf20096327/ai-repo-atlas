@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
 
-**AI agent 技能的开放注册表：验证技能并按技能图谱分级收录**
+**面向 AI agent 开发者的技能注册表，验证并归因技能作者**
 
-Gaia 是一个开源的 AI agent 技能注册表（Apache 2.0），以技能树/能力图结构组织，核心机制是证据验证：提交的技能经 arxiv、仓库链接、同行评审、benchmark 等 9 类证据评估后按星级（0-6★）分级并署名给人类作者。提供 gaia CLI（init/scan/push/fuse/appraise 等子命令）与交互式 TUI，支持技能融合（fuse），通过 GitHub issue 人工审核收录，并提供无需鉴权的静态 JSON API 与 agent 发现端点。维护者为个人。
+一个开放的 AI agent 技能注册表，按星级分层的技能图谱组织：开发者通过 gaia CLI 提交技能，项目按九类证据（论文、仓库、同行评审、基准结果等）评估并授予铂金至灰色等级，2★ 起上树并永久署名人类作者。支持技能融合（fuse）生成复合技能，提供只读 JSON API、交互式 TUI 与面向 Claude Code 的 Skill Heaven 插件（内置 MCP server）。维护者为个人，接受社区贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Gaia 是一个开源的 AI agent 技能注册表（Apache 2.0），以技能树/
 
 ## 能力要点
 
-- 9 类证据类型与 Platinum-Bronze 证据分级体系
-- 0-6★ 星级排名与技能树结构
-- gaia fuse 将两个技能融合为新技能
-- 静态只读 JSON API 与 agent 发现端点
+- 九类证据分级的技能验证与信任等级体系（Platinum 至 Grey）
+- gaia CLI 支持扫描、提交、融合、模糊搜索技能
+- 提供免认证、无限流的只读 JSON API 与 OpenAPI 3.1 规范
+- Skill Heaven 插件通过 /summon 按需加载技能到会话上下文
 
 ## 适用场景
 
-- 把我自己编写的 agent 技能提交上去获得验证与署名
-- 通过 API 以编程方式浏览和抓取已收录的技能
-- 在终端 TUI 里搜索并安装社区技能
+- 提交我编写的 agent 技能并获得验证与永久署名
+- 在 Claude Code 中按需召唤技能而不占用常驻上下文
+- 通过 API 程序化发现和抓取注册表中的技能数据
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Gaia 是一个开源的 AI agent 技能注册表（Apache 2.0），以技能树/
 
 > L7: Gaia is not a marketplace of skills, or an installer of some sorts. What we do is we verify your skill, check its ca
 > L34: **Keywords:** AI Agent Skill registry • Evidence-Backed Skill Graph • Capability Graph • Model Context Protocol • A
-> L117: > **Public Trust Ledger:** The Trust Ledger ranks every named skill by computed Trust Magnitude — see `docs/trust/
+> L271: registry/                 curated registry data and public generated catalogs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f961d7212a0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `52d767fa2dc0` · [字段定义](../../DATASET.md)*

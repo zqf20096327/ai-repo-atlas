@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
 
-**Django SaaS 开发栈脚手架：一条命令启动 Docker 工作区**
+**一条命令启动 Django+Next.js SaaS 开发栈，供 AI agent 协同开发**
 
-提供 SaaS 产品起步环境的开发框架：Django API、Next.js 应用与账户中心、Storybook 共享 UI，以及可运行它们的 Docker 工作区。核心是一个可复用 Python 库，含类型化 Pydantic 配置、内置应用（账户/OTP/TOTP/邮件/分析/支付等）与 DRF/OpenAPI 多语言客户端生成。Docker 工作区经 CMDOP 准入后，AI agent 可通过 MCP 或 SDK 连入该检出执行编辑与测试；库本身可脱离 Docker、参考应用与 CMDOP 使用。
+Django CFG 是可复用的 Python 库与 Docker 开发工作区，提供 Django API、Next.js 前端与账户中心、Storybook、PostgreSQL 及 OpenAPI 多语言客户端生成。内置账户/OTP/JWT、TOTP、邮件、健康检查、支付、分析等应用模块，配置基于 Pydantic 类型化模型。Docker 工作区运行在 Linux 开发服务器上，经 CMDOP 准入后 AI agent 可通过 MCP 或 SDK 在该检出中编辑代码并运行测试；仅用库时可完全脱离 Docker 与 CMDOP。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 类型化 Pydantic 配置、启动时校验与环境感知设置
-- OpenAPI 契约生成 TypeScript/Python/Go/Rust/Swift/Protobuf 客户端
-- LLM 服务模块：经配置的 provider 提供文本、视觉、OCR/图像生成，带缓存与成本跟踪
-- CMDOP Docker 工作区支持 AI agent 经 MCP/SDK 接入远程开发主机
+- 一条 make docker-quickstart 启动 Django+Next.js+Storybook+PostgreSQL 工作区
+- 从 DRF/OpenAPI 契约生成 TypeScript/Python/Go/Rust/Swift/Protobuf 客户端
+- 内置账户、TOTP、邮件、支付、分析等开箱应用，经类型化配置开关
+- 经 CMDOP 准入后 AI agent 通过 MCP/SDK 接入开发工作区
 
 ## 适用场景
 
-- 一条命令拉起含前后端与 Storybook 的 SaaS 开发环境
-- 让 AI agent 在远程开发服务器的代码检出中编辑并跑测试
-- 用内置应用快速搭建账户、支付、通知等常见 SaaS 模块
-- 从 DRF 接口生成多语言类型化 API 客户端
+- 快速初始化 SaaS 产品的后端与前端开发脚手架
+- 让 AI agent 在远程服务器检出中代为修改代码并跑测试
+- 从同一 API 契约为多端生成类型化客户端
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L31:  The library works without Docker, the reference app or CMDOP.
-> L85: |LLM Services|Add text, vision and OCR or image generation through a configured provider, with caching and cost tra
-> L19: Django CFG gives you a working starting point for a SaaS product: a Django API,
+> L35: 1. **A container your AI can work in.** Quickstart starts the CMDOP workspace
+> L39: 2. **A lean Django app.** Django CFG is a reusable Python library for validated
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `66a452b65075` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `adab2ac4f28f` · [字段定义](../../DATASET.md)*

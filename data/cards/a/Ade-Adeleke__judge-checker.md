@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**校验 LLM judge 评分可信度并修正通过率的评测工具**
+**验证 LLM 评审打分可信度并校正分数的评测工具**
 
-以 Python 库与 CLI 形式提供的 judge 校验工具：将 LLM 评审的 verdicts 与人工标注对齐，计算加权 kappa、Krippendorff's alpha、一致率置信区间，并按敏感度/特异度修正测试集通过率；支持 binary/ordinal/nominal/pairwise 四种标度与多标注者共识比较，可经 YAML 描述任意 LiteLLM 模型 judge 并检测跨次运行的一致性（flip rate、Fleiss kappa）。每次运行输出 JSON 与 Markdown 格式的 judge card，带 SQLite 调用缓存与 CI 退出码门控。需人工标注数据；成对标度修正功能尚未实现。
+针对 LLM-as-judge 评测流程的核查工具：将评审输出与人工标注对比，计算一致性指标（Cohen's/加权 kappa、Krippendorff's alpha）、跨运行稳定性（flip rate、Fleiss kappa）以及基于灵敏度/特异度的校正通过率，并输出 JSON/Markdown 格式的 judge card。支持 pass/fail、序数、名义与 pairwise（A/B/tie）四种标度及多标注者共识比较，可通过 YAML 描述任意 LiteLLM 模型作为评审，带 SQLite 结果缓存与 CI 门槛（--fail-under-kappa 退出码）。pip 安装，提供 CLI 与 Python API；序数/pairwise 标签的分数校正尚在规划中。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- validate 命令对已产出的 verdicts 与人工标注计算一致性指标（无需 LLM 调用）
-- correct_pass_rate 按敏感度/特异度修正测试集通过率并给出区间
-- 经 YAML + LiteLLM 运行 LLM judge，测量跨次运行的一致性（flip rate、Fleiss kappa）
-- 每次运行写出 JSON/Markdown judge card，SQLite 缓存支持断点续跑
+- validate/estimate 命令生成 judge card（JSON 与 Markdown）
+- 校正通过率基于灵敏度/特异度，采用 adjusted Wald 区间
+- 跨运行一致性检查：flip rate 与 Fleiss kappa，带 SQLite 缓存与断点续跑
+- CI 门控：kappa 低于阈值时退出码 1，同输入同种子输出逐字节一致
 
 ## 适用场景
 
-- 评估流水线中检验 LLM judge 与人工标注的一致性
-- 用人工标定集修正测试集上被 judge 误差带偏的通过率
-- CI 中以 kappa 阈值门控 judge 质量
-- 检测同一 judge 多次运行对同一题目判定翻转的频率
+- 上线 LLM 评审前核对其与人工标注的一致性
+- 在 CI 中对评测流水线设置 kappa 质量门槛
+- 校准测试集上修正评审给出的偏高/偏低通过率
+- 检测评审对同一问题多次打分是否稳定
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Check whether your LLM judge can be trusted, and correct the scores it produces.**
 > L5: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
-> L10: > scales, from one annotator or several (`judge-checker validate`), or describe an LLM judge in
+> L11: > a YAML file and get agreement, consistency across runs and a pass rate corrected for the
+> L242: Describe the judge in a `judge.yaml`: the model (any LiteLLM model
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `749baed4ba86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0761a306ceb5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
-**在显存+内存+SSD 分层运行超大 MoE 模型的本地推理引擎**
+**本地 MoE 大模型推理引擎：专家分布 VRAM/RAM/SSD**
 
-用 Rust 从零编写的 MoE 模型推理引擎，面向超出单卡显存的模型：把专家按使用频率分配到 VRAM、锁定内存与 NVMe，GPU 与 CPU 并行计算各自持有的专家，配合自研起草头做投机解码与长读取批量计算。自带桌面应用，负责模型下载（SHA-256 校验）、启动引擎并在工作目录内执行任务；也可通过 keyhole-cli 以 OpenAI/Anthropic 兼容 API 提供服务。当前仅在一台参考 PC 上完成测量，Linux 为预览版，一次只处理一个请求。
+用 Rust 从零实现的推理引擎，面向超过显存容量的 mixture-of-experts 模型：VRAM 存高频专家、锁定 RAM 存其余、NVMe 作为第三层（Flash-Next），CPU 与 GPU 并行计算且专家不跨 PCIe。带桌面应用：下载模型（SHA-256 校验）、启动引擎、在工作文件夹中读写执行。另可通过 keyhole-cli 同时提供 OpenAI 与 Anthropic 兼容 API，供 Claude Code、OpenCode 等客户端调用。目前一次仅处理一个请求，Linux 为预览版。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家分层放置：VRAM 存高频专家，锁定 RAM 存其余，102 GB 模型可运行
-- GPU 与 CPU 同时计算专家，专家不跨 PCIe 总线传输
-- 起草头每 pass 平均保留 4.2 个 token，附长读取批量专家计算
-- 自带应用可下载模型、启动引擎，并兼容 OpenAI/Anthropic 客户端
+- 专家分层放置：VRAM/锁定 RAM/NVMe，CPU+GPU 并行、无 PCIe 传输
+- 预测头与批量长读取，自报在参考 PC 上写速 5.0–9.7 倍于 llama.cpp
+- 自研 Vulkan 内核与 AVX-512/AVX2 CPU 内核
+- OpenAI 与 Anthropic 兼容 API，支持流式、工具调用与图片
 
 ## 适用场景
 
-- 在 16 GB 显卡上本地运行超出显存容量的 MoE 大模型
-- 让模型在指定文件夹内读写文件并执行操作
-- 通过本地 API 端点接入 Claude Code 或其他 LLM 客户端
+- 在 16 GB 显卡上运行超过显存容量的 MoE 模型
+- 让模型直接读写本地文件夹中的代码与文件
+- 通过本地 API 端点接入 Claude Code 或 OpenAI/Anthropic 客户端
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L18: Keyhole is an inference engine, written from scratch in Rust, for mixture-of-experts models bigger than the GPU. On
-> L125: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
+> L126: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4694614607d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a247a6d5b42` · [字段定义](../../DATASET.md)*

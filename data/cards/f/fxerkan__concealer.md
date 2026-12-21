@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/fxerkan/concealer) · [官网](https://fxerkan.github.io/concealer/) · 个人维护
 
-**本地优先的密钥管理器，让 AI agent 用密钥而不见明文**
+**本地优先的 AI 时代密钥管理器，让 AI 代理用密钥而不见密钥**
 
-基于 SOPS + age 的本地密钥管理工具：加密全部委托给 SOPS/age，自身不实现密码学，提供类型化密钥（API key、数据库、SSH 等 16 类）、tenant/project/environment/repo 维度作用域、篡改可见的 HMAC 链式审计日志与泄露风险扫描。面向 AI 编程场景：内置 MCP 服务器让 Claude Code、Cursor 等 agent 以注入环境变量方式使用密钥，明文值从输出中脱敏。提供 CLI、Web UI、TUI、Chrome 扩展与移动端界面，仅本地运行、无云无遥测。
+本地运行的密钥管理工具，提供 CLI、Web UI、TUI、MCP 服务器、Chrome 扩展与移动端接口。不自研加密，全部加密委托给 sops/age：保管库为 SOPS 加密的 YAML 文件，age 私钥不落盘、由主密码/恢复码/unlock token 包裹。每条密钥带 tenant/project/environment/repo 四维作用域并按最具体匹配继承；所有访问写入 HMAC 链式、防篡改的审计日志。MCP 服务器可让 AI 代理按名称列出并在命令环境注入密钥，明文值从代理上下文中遮蔽。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 加密 100% 委托给 SOPS（AES-256-GCM）与 age（X25519）
-- MCP 服务器让 agent 注入并使用密钥而不见明文值
-- HMAC 链式审计日志，可校验篡改/删除/截断并导出 CSV/JSON
-- 16 种类型化密钥表单 + tenant/project/env/repo 多维作用域继承
+- 基于 sops/age 的本地加密保管库，无云、无遥测、无账户
+- MCP 服务器让 AI 代理注入密钥而明文不出现在其上下文
+- HMAC 链式审计日志支持完整性验证与 CSV/JSON 导出
+- tenant/project/environment/repo 作用域与最具体匹配继承
 
 ## 适用场景
 
-- 在 Claude Code / Cursor 等 AI 编程助手中安全使用 API 密钥而不泄露到上下文
-- 本地集中管理多个项目的数据库、SSH、网站等各类凭据
-- 审计与撤销 agent 的密钥访问令牌，扫描目录中的泄露密钥
+- 给 Claude Code 等 AI 编码代理提供密钥而不暴露明文
+- 多项目间统一管理 API key、数据库凭据等凭据
+- 在 git 中提交加密保管库并携带到其他机器解密
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/安全
 
 ## 证据(README 行号)
 
-> L17: `concealer` is a thin, auditable wrapper around two battle‑tested tools — it does **not** implement its own cryptog
-> L37: 4. **AI‑safe by design.** Agents get an MCP server that can **list** names and **inject** secrets into a command's 
+> L11: > **The local-only AI Secret Manager for the AI-coding era.**
+> L20: `concealer` is a thin, auditable wrapper around two battle‑tested tools — it does **not** implement its own cryptog
+> L206: ### MCP (AI agents) — `concealer mcp` - `cer mcp`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `7cb109ce45f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1dad5049928e` · [字段定义](../../DATASET.md)*

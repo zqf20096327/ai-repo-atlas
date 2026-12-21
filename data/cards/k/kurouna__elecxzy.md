@@ -1,10 +1,10 @@
 # kurouna/elecxzy
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护
 
-**Windows 上的 Emacs 键位文本编辑器，内建 MCP 供 AI 操作**
+**Windows 上 Emacs 键位绑定、可被 AI 通过 MCP 驱动的文本编辑器**
 
-基于 Electron + React + TypeScript 的 Windows 专用文本编辑器，内建 Emacs 键位（kill ring、寄存器、矩形编辑、窗口分割等），不含 Lisp，配置仅用 JSON。AI 相关机制：内建 MCP 服务器，Claude Desktop / Claude Code / Google Antigravity 等 AI 助手可读写缓冲区并操作编辑器；也可从编辑器内调用 AI CLI（claude-cli / antigravity-cli / codex-cli）。同捆 Mozc 与 shunti 两个日文输入引擎、Git/Grep/差分/文件管理器/Markdown 预览与 16 个配色主题。提供 Microsoft Store 版与 NSIS 安装包/zip 版，源代码目前未公开。
+基于 Electron + React + TypeScript 构建的 Emacs 风格文本编辑器，不含 Lisp，配置仅用 JSON。内置 Emacs 默认键位（kill ring、register、矩形编辑、窗口分割等）、增量搜索、跨文件 grep、diff、Git 侧栏、Markdown 预览、PDF/Word/Excel 文本提取，并捆绑 Mozc 与 shunti 两个日语输入引擎及 16 个配色主题。AI 侧：内置 MCP 服务器供 Claude Desktop 等 AI 助手读写缓冲区、调用 AI CLI 命令、以及基于 PLaMo 3 Translate 的本地翻译。仅支持 Windows，通过 Microsoft Store、NSIS 安装包或 zip 分发，源码当前未公开，遵循 MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 内建 MCP 服务器，AI 助手可读写缓冲区并操作编辑器
-- Emacs 键位开箱即用，无 Lisp，仅 JSON 配置（config.json/keybinds.json）
-- 同捆 Mozc 与 shunti 独立进程，日文输入与 Emacs 键位不冲突
-- 翻译功能经兄弟应用 elecdex 调用 PLaMo 3 Translate，句子不离开本机
+- 内置 MCP 服务器，AI 助手可直接读写缓冲区并操作编辑器
+- 捆绑独立版 Mozc 与 shunti 输入引擎，避免 IME 与 Emacs 键位冲突
+- 开箱即用：Git、grep、diff、文件管理器、Markdown 预览、16 个主题
+- JSON 配置与 TypeScript 插件（隔离 Web Worker 中运行，默认禁用）
 
 ## 适用场景
 
-- 在 Windows 上获得无需配置的 Emacs 式编辑体验
-- 让 Claude Desktop 等 AI 助手直接读写编辑器缓冲区
-- 日文文档编辑：Mozc/shunti 输入、migemo 式检索、Shift_JIS/UTF-16 文件处理
-- 编辑器内选定文本直接交给 AI CLI 处理并替换
+- 在 Windows 上获得无需配置的 Emacs 键位编辑体验
+- 让 Claude Desktop 等 AI 助手通过 MCP 直接操作编辑器缓冲区
+- 日语场景下的文本编辑与翻译处理
 
 ## 场景标签
 
- · 领域:编辑器/桌面工具
+ · 领域:开发工具/文本编辑器
 
 ## 证据(README 行号)
 
 > L17: - **Emacs の操作を、設定なしで。** `C-x C-f`、キルリング、レジスタ、矩形編集、ウィンドウ分割、`winner-mode` など、手に馴染んだ操作がインストール直後から使えます。Lisp は持たず、設定は JS
-> L18: - **AI から操作できるエディタ。** MCP サーバーを内蔵し、Claude Desktop / Claude Code / Google Antigravity などの AI アシスタントがバッファを読み書きできます。エデ
-> L24: **Windows 専用**です。Microsoft Store 版は自動で更新されます。
+> L109: - **MCP サーバー**：AI アシスタントが開いているバッファを読み書きし、エディタを操作できます。設定方法は MCP.md をご覧ください
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6b2e65d2c9e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8566e545c8f9` · [字段定义](../../DATASET.md)*

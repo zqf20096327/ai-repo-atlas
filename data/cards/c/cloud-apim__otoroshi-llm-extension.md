@@ -2,9 +2,9 @@
 
 ⭐ 19 · Scala · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/cloud-apim/otoroshi-llm-extension) · [官网](https://cloud-apim.github.io/otoroshi-llm-extension/) · 组织维护
 
-**Otoroshi 的 LLM 网关扩展：统一/兼容 OpenAI 的 API 管理多模型**
+**面向 LLM 接入管理的 API 网关扩展（OpenAI 兼容统一接口）**
 
-一组 Otoroshi 插件与资源，通过统一且兼容 OpenAI 的 API 接入、配置、保护和管理 LLM：支持 50+ 提供商，提供负载均衡、自动故障切换与重试、语义缓存、按消费者的配额管理、API key 密钥库、请求审计与导出、细粒度授权、提示词与响应的护栏校验、提示词模板库，并支持多模态模型（TTS/STT/图像/视频生成）、嵌入计算、向量存储检索、持久化会话记忆与基于工作流的 agentic 编排。运行要求 JDK17+，面向使用 Otoroshi 的开发与运维团队。
+一组 Otoroshi 插件与资源，通过 OpenAI 兼容的统一 API 接入、配置、安全控制和管理多个 LLM 提供商。提供负载均衡、故障自动回退、重试、语义缓存、按消费者的 token 配额、API key 密钥库、细粒度授权、提示词防护栏、提示词模板库、可导出的审计事件，并支持多模态（TTS/STT/图像/视频）、embeddings、向量存储、会话持久记忆与 agentic workflows。要求 JDK 17+ 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 50+ LLM 提供商接入，统一/兼容 OpenAI 的 API
-- 负载均衡、故障切换、自动重试与语义缓存
-- 按消费者的配额管理、审计导出与细粒度授权
-- 支持多模态（TTS/STT/图像/视频）、嵌入、向量存储与 agentic 工作流
+- 50+ LLM 提供商接入，统一 OpenAI 兼容 API
+- 负载均衡、故障回退、自动重试与语义缓存
+- 细粒度授权、guardrails 与按消费者的 token 配额
+- 支持 embeddings、向量存储、持久记忆与 agentic workflows
 
 ## 适用场景
 
-- 用统一 API 网关接入多家 LLM 提供商
-- 对内部消费者的 LLM 调用做配额、审计与授权管控
-- 在故障时自动切换模型并缓存重复请求以降低成本
+- 为多个 LLM 提供商建立统一的网关接入点
+- 对企业内 LLM 使用做配额、授权与审计
+- 通过 guardrails 防止敏感信息泄露
+- 用语义缓存降低重复查询成本
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L5: **Connect, setup, secure and seamlessly manage LLM models using an Universal/OpenAI compatible API**
 > L25: Otoroshi LLM Extension is set of Otoroshi plugins and resources to interact with LLMs. To know more about it, go to
+> L135: **You have to run it on JDK17+**
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `5e396719a2b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e1490962efcc` · [字段定义](../../DATASET.md)*

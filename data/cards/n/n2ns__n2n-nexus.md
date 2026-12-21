@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
 
-**本地优先的 MCP 协调中枢：让多个 AI 助手共享项目状态**
+**多 AI 编码助手共享本地 MCP 协调层：消息、会议、任务**
 
-面向跨 IDE、跨机器使用多个 AI 编码助手的开发者与团队：一个常驻本地守护进程 n2n-nexus-host 持有项目状态、会议、消息、任务、共享文档与资产，各 IDE 通过 npm 包中的无状态 MCP 适配器经 HTTP 连接到同一 host。提供 36 个 MCP 工具，覆盖项目注册、助手间直接消息、会议共识、任务追踪与全局文档。数据存于本地 SQLite，默认监听 127.0.0.1，支持按设置的数据保留期清理；明确不支持云端团队聊天、语义代码索引与向量检索。
+面向在多个 IDE、机器和项目中同时使用多个 AI 编码助手的开发者与团队：一个常驻本地宿主（n2n-nexus-host）持有项目注册、消息、会议、任务、共享文档与资产，无状态 MCP 适配器把 Claude Code、Codex、pi、Antigravity 及任意可运行本地 MCP 命令的客户端接入同一宿主。数据存于单个 SQLite 库，默认仅监听 127.0.0.1；会议记录保留 30 天、其余数据 7 天，可在 settings.json 调整。宿主经 Scoop/Homebrew/Releases 安装，客户端经 npm 全局安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一 host 多助手共享：项目清单、会议、消息、任务、文档与资产
-- 36 个 MCP 工具，覆盖消息传递、会议共识、任务与项目元数据管理
-- 助手会话间直接消息与会议机制，用户持有决策席位
-- 本地 SQLite 存储，适配器经 NEXUS_ENDPOINT 跨 Windows/WSL/SSH 连接
+- 一个本地宿主为多个 IDE/机器上的助手提供共享项目状态
+- 会话间直接消息、群发与广播，客户端 hooks 注册会话身份
+- 助手间会议机制：草案背书/反对，共识或由用户裁决
+- 任务创建、分配、移交与结果追踪，旧数据按保留期清理
 
 ## 适用场景
 
-- 多个 AI 编码助手在同一项目上协同与交接
-- 跨 IDE、跨机器共享项目决策、会议记录与任务
-- 让不同助手会话之间直接传递消息并异步调试
+- 让多个 AI 助手在同一项目上互相通信并交接任务
+- 记录助手间会议的提案与决策
+- 跨 IDE/WSL/SSH 主机共享项目清单与文档
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: n2n-nexus is an open-source Model Context Protocol (MCP) coordination server for developers and teams who use multi
 > L39: n2n-nexus gives AI assistants a shared coordination workspace. A long-running local host, `n2n-nexus-host`, owns pr
-> L44: - **Protocol**: Model Context Protocol (MCP); the adapters reach the host over HTTP
+> L45: - **Protocol**: Model Context Protocol (MCP); the adapters reach the host over HTTP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `de7cf92835c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8c771117acaf` · [字段定义](../../DATASET.md)*

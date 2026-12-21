@@ -1,10 +1,10 @@
 # Tuna285/custom-of-lyrics-plus
 
-⭐ 19 · JavaScript · LGPL-2.1 · 推送 2026-12-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · LGPL-2.1 · 推送 2026-12-13 · [GitHub](https://github.com/Tuna285/custom-of-lyrics-plus) · 个人维护
 
-**Spicetify 歌词插件：AI 翻译歌词并显示注音与视频背景**
+**Spicetify 歌词查看器定制版，提供 AI 歌词翻译与注音**
 
-基于 Lyrics Plus 重建的 Spicetify 自定义应用，为 Spotify 提供带翻译的歌词显示：通过 Google Gemini API 将歌词翻译为越南语/英语/日语/韩语/中文/乌克兰语 6 种目标语言，支持 Furigana、Romaji、Pinyin 等注音显示，提供 6 种翻译语气、越南语人称代词模式、多 API Key 轮换与预翻译。另有本地注音模式（Kuromoji 等）与 YouTube 视频背景。以 PowerShell 一键脚本或手动复制到 Spicetify CustomApps 目录安装，需网络版 Spotify 与 Google AI Studio API key。
+基于 Spicetify 官方 lyrics-plus 的个性化构建：逐字卡拉OK滚动、分栏专辑封面、Kawarp WebGL2 背景、YouTube 视频背景。通过 Google Gemini API（或 OpenAI 兼容端点）翻译歌词，支持 9 种目标语言、6 种翻译风格、越南语人称映射；本地用 Kuroshiro/OpenCC/pinyin-pro 等生成注音。歌词源覆盖 AMLL TTML、Musixmatch、LRCLIB、网易云等。安装依赖先装 Spicetify，Windows 提供一键 PowerShell 脚本，也支持手动复制到 CustomApps 目录。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Google Gemini API 歌词翻译，支持 6 种目标语言
-- Furigana/Romaji/Romaja/Pinyin 注音双显示模式
-- 多 API Key 轮换与配额故障转移、预翻译下一曲目
-- YouTube 视频背景（跳过广告、影院模式）
+- Google Gemini API（或 OpenAI 兼容端点）歌词翻译，9 种目标语言
+- 多 API Key 轮换与配额故障转移，后台预翻译下一首
+- 逐字卡拉OK解析 AMLL TTML、Musixmatch richsync、LRCLIB 与本地 Enhanced LRC
+- 本地注音：Furigana/Romaji/Romaja/Pinyin（Kuroshiro、OpenCC、pinyin-pro）
 
 ## 适用场景
 
-- 在 Spotify 听歌时查看带母语翻译的歌词
-- 学日语/韩语/中文时同时看注音与原文
-- 为歌词页添加音乐视频背景
+- 在 Spotify 客户端里查看带逐字卡拉OK效果的歌词
+- 把日/韩/中歌词翻译成越南语等 9 种语言阅读
+- 学外语时查看罗马音、假名或拼音注音
+- 编辑并永久保存个人歌词修改与备份
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L10: > A personalized version of **Lyrics Plus** for Spicetify, rebuilt to focus on high-quality lyric translation, phon
-> L19: Connects to Google Gemini API to translate lyrics naturally and accurately.
+> L10: > A personalized **Lyrics Plus** build for Spicetify featuring word-by-word karaoke, a split artwork column, WebGL 
+> L27: Connects to Google Gemini API (or any OpenAI-compatible endpoint) to translate lyrics naturally.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `d454f629fe56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ebe9945a2dc3` · [字段定义](../../DATASET.md)*

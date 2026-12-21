@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Vaskrokodile/Ult) · 个人维护
 
-**面向单卡用户的本地 LLM 推理引擎（CUDA/Rust）+ 仪表盘**
+**Rust+CUDA 本地 LLM 推理引擎，提供 OpenAI 兼容 API 与本地面板**
 
-以 Windows 环境为主的本地推理引擎：包含 AOT C++20/CUDA 13.3 内核库、零依赖 Pure Rust 运行时（经 nvcuda.dll 调用驱动）、Qwen4 MoE 三层 VRAM/RAM/SSD 混合引擎、Nanbeige Looped Transformer 引擎与量化 BPE tokenizer。基准数据经 2026-12-18 审计，README 公开列出了此前已撤回的虚高指标并区分 Exact 与 Lossy 模式。ult-desktop 分支提供 localhost 仪表盘、Tauri 桌面应用与 OpenAI /v1 网关。需 NVIDIA GPU（sm_86 起步）。
+面向消费级 NVIDIA GPU（RTX 30xx/40xx/50xx）的本地 LLM 推理引擎，由 AOT 编译的 C++20/CUDA 内核、零依赖 Pure Rust 运行时与 NVRTC megakernel 组成。支持 LFM3/Qwen4-35B/Nanbeige 等模型的量化（W4A16/Q4_1/W2）、推测解码、chunked prefill、前缀缓存与 3 层 MoE VRAM/RAM/SSD 混合加载；提供 OpenAI /v1 HTTP/SSE 网关、/orchestrator、本地 dashboard 与 Tauri 桌面应用（在 ult-desktop 分支）。构建需要 CUDA 13.3 与 Windows 工具链；README 附多份审计文档与 112 条 Lean 定理的形式化验证。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AOT C++20/CUDA 内核库（Persistent Megakernel、INT8 TC Prefill、Split-KV attention）
-- Windows 零依赖 Pure Rust 推理运行时与 BPE tokenizer
-- Qwen4-35B MoE 的 VRAM/RAM/SSD 三层混合加载与 Prefix Cache
-- 仪表盘 + OpenAI /v1 兼容网关（ult-desktop 分支）
+- OpenAI /v1 HTTP/SSE 兼容网关与本地 dashboard（127.0.0.1:8765）
+- 3 层 VRAM/RAM/SSD 混合 MoE 引擎（Qwen4-35B-A3B）
+- 推测解码、chunked prefill、前缀缓存与自定义量化位布局
+- 112 条 Lean 4.34.1 形式化定理与多份 kernel/红队审计文档
 
 ## 适用场景
 
-- 在消费级 RTX GPU 上本地运行量化 MoE 大模型
-- 通过 OpenAI 兼容 /v1 接口在本地提供推理服务
-- 跟踪 GPU 内核审计与基准数据（51 份实验报告）
+- 在 RTX 3060 等 12GB 消费级显卡上本地运行量化大模型
+- 通过 OpenAI 兼容 /v1 API 把本地模型接入现有应用
+- 管理 35B 级 MoE 模型的显存/内存/SSD 分层加载
+- 本地部署 dashboard 与 /orchestrator 做推理管理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L1: ult — Fused NVRTC CUDA Kernels, Zero-Crate Rust Runtime & Audited Local Inference
-> L44: ### 2. Localhost Dashboard, `/orchestrator` & OpenAI `/v1` Gateway (`ult-desktop` branch)
-> L65: |**`ARCHITECTURE.md`**|Technical architecture — NVRTC + Rust `nvcuda.dll` driver stack, custom quant bit-layouts, a
+> L51: ### 2. Localhost Dashboard, `/orchestrator` & OpenAI `/v1` Gateway (`ult-desktop` branch)
+> L76: |**`GPU_PORTABILITY.md`**|RTX 30xx / 40xx / 50xx compatibility matrix and RTX-3060-specific defaults to tune on lar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `df3a98176a1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5d2bde992790` · [字段定义](../../DATASET.md)*

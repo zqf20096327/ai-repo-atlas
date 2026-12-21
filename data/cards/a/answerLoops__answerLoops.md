@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
-**从知识库自动草拟并审核回答的社区支持机器人**
+**给社区/客服团队用文档自动起草回复并跟踪工单的 AI agent**
 
-answerLoops 用同一知识库服务社区频道（Discord/Slack/GitHub/Discourse/Circle 等）与网站访客：成员提问时由 AI 从文档草拟回复，第二个 AI 审核步骤将草稿与来源比对，人工审核通过后才发布；自动回复默认关闭，可按置信度阈值开启。文档未覆盖的问题进入共享队列，团队答案可保存为文章沉淀回知识库。提供 14 天免费托管试用，也可通过 npx 命令以 Docker Compose 自托管，AGPL-3.0 许可。
+面向社区管理者、客服团队、DevRel 与开源维护者的支持工作台：从接入渠道把问题转成工单，基于团队已有的指南/FAQ/文档生成回复草稿，由独立的审校 agent 核对草稿与来源，默认人工审核后才发布。支持 Discord/Slack/GitHub/Discourse 等 9 类渠道共享一个知识库与工单队列；提供托管版（14 天试用后付费）与 AGPL-3.0 的 Docker Compose 自托管路径，并暴露 MCP、REST API 与 TypeScript SDK 供外部 agent 接入。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ answerLoops 用同一知识库服务社区频道（Discord/Slack/GitHub/Discours
 
 ## 能力要点
 
-- 双 AI 流水线：草拟回复后由独立审核步骤对照来源校验
-- 支持 MCP 服务器与 REST/TypeScript SDK，供外部 agent 检索知识库与创建工单
-- 一个知识库同时覆盖社区频道与网站 AI Chat 组件
-- 提供两个 Claude Code 技能用于实例安装与运维
+- 起草+独立审校 agent 的双重机制，自动回复默认关闭
+- 多渠道问题汇聚为统一工单收件箱并可沉淀为知识库文章
+- 网站 AI Chat 组件从已发布文档直接回答访客
+- MCP 服务器、REST API、TypeSDK 与 Claude Code skills 供 agent 操作工作区
 
 ## 适用场景
 
-- 在 Discord/Slack 社区中自动回复成员的常见问题
-- 为网站文档站添加基于自有知识库的访客问答
-- 开源项目维护者沉淀工单答案为文章供后续复用
+- 社区重复问题由 AI 从现有文档起草回复，团队只做审核
+- Discord 和 Slack 同时接入并共享一个知识库
+- 在官网/文档站嵌入聊天组件回答访客
+- 自托管并连接自有 LLM（含本地模型）处理社区支持
 
 ## 场景标签
 
-`聊天机器人` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9:  AI support that answers your members' questions from your knowledge base, inside your community.
-> L26: When a member asks a question, answerLoops drafts a reply from your knowledge base. A second AI review checks it ag
-> L55: npx @answerloops/agent-sdk setup
+> L9:  answerLoops drafts replies from your guides, FAQs, and documentation. A second AI agent checks the answers, and you
+> L131: Yes. It's AGPL-3.0 and ships as a Docker Compose stack. Connect OpenAI, Anthropic, Google Gemini, Groq, Mistral, O
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5aaeb0fbfb5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `13d23c579451` · [字段定义](../../DATASET.md)*

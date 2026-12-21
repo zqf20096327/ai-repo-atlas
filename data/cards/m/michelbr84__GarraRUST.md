@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/michelbr84/GarraRUST) · [官网](https://garraia.org) · 个人维护
 
-**运行在本机的个人 AI 助手，单二进制接入多个聊天平台**
+**本地优先的个人 AI 助手框架：单二进制接入多消息渠道**
 
-用 Rust 编写的本地个人 AI agent 助手：单个自包含二进制在 Telegram、Discord、Slack、WhatsApp、iMessage 上运行 agent。提供 AES-256-GCM 加密凭据库、热配置重载、带本地嵌入的完整记忆系统；默认使用巴西葡萄牙语人格，可配置为中性英语。本地优先：全部状态存于本机，无遥测；默认 OpenRouter 为主、本地 Ollama 为备，可配置任意 OpenAI 兼容服务器实现离线。安装提供 Linux/macOS/Windows/Android(Termux) 预编译二进制、deb/rpm/AppImage、MSI 桌面应用及安装脚本，预编译 Linux 二进制要求 glibc 2.35（Ubuntu 22.04+），更旧系统需源码编译。README 含与其他框架的测量对比数据。
+以 Rust 编写的单二进制 AI agent 框架，将个人助手接入 Telegram、Discord、Slack、WhatsApp 与 iMessage 渠道。状态（会话、记忆、配置、凭据）全部存于本机，无遥测回传；提供 AES-256-GCM 加密凭据库、热重载配置、基于本地嵌入的记忆系统，默认巴西葡萄牙语人设（可切换中性英文）。通过脚本安装预编译二进制或 cargo 源码构建；Linux 二进制依赖 glibc 2.35（Ubuntu 22.04+/Debian 12+），另有 Tauri 桌面应用与 Android Termux 构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单二进制运行于 Telegram/Discord/Slack/WhatsApp/iMessage 五个平台
-- AES-256-GCM 加密凭据库与热配置重载
-- 本地优先：状态全存本机、无遥测，可配 Ollama 全离线
-- 多平台预编译二进制 + 安装脚本 + 自更新/回滚
+- 单自包含原生二进制运行 agent，接入 5 个消息渠道
+- AES-256-GCM 加密凭据库与热重载配置
+- 基于本地嵌入的记忆系统，配合 Ollama 可全离线运行
+- 提供 Tauri 桌面应用（托盘 + Ctrl+Space 聊天栏）与 Termux 构建
 
 ## 适用场景
 
-- 在本机运行接入 Telegram/WhatsApp 等聊天平台的个人 AI 助手
-- 配置本地 Ollama 实现零外联的离线 agent
-- 在 Android Termux 或低配设备上运行轻量 agent
+- 在 Telegram/Discord/WhatsApp 等渠道运行个人 AI 助手
+- 需要数据不出本机的本地优先 agent 部署
+- 在 Android Termux 上运行命令行 AI 助手
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  The secure, lightweight open-source framework for AI agents — written in Rust, born in Brazil.
 > L28: **A personal AI assistant that runs on your machine.** One self-contained
-> L29: native binary runs your agents on Telegram, Discord, Slack, WhatsApp and
 > L44: Ollama for a fully offline setup (set
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `64b825512b6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `8f6f4d65ac93` · [字段定义](../../DATASET.md)*

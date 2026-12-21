@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vahapogut/free-antigravity-cli) · [官网](https://www.npmjs.com/package/free-antigravity-cli) · 个人维护
 
-**包装官方 Antigravity CLI，接入自定义模型提供商**
+**为官方 agy CLI 注入自定义模型的本地代理包装器**
 
-该工具是官方 Antigravity CLI（agy）的薄包装：启动本地代理（127.0.0.1:50998）拦截 fetchAvailableModels 调用，注入用户自定义模型定义，并通过同长度二进制补丁将 agy 的 Cloud Code 端点重定向到代理，随后移交原生 agy CLI。支持 Gemini 格式与 OpenAI/Anthropic/Ollama 等格式间的翻译与流式转换。需 Node.js ≥18、已安装官方 agy 且先登录 Antigravity 桌面端；提供 antigravity restore 恢复原二进制。
+对官方 Antigravity CLI（agy）的 Node.js 包装器：启动本地 HTTP 代理（默认端口 50998），拦截 agy 的 fetchAvailableModels 与 generateContent 请求，把自定义模型定义注入模型列表，再交由原生 agy CLI 处理。首.run 时对 agy 二进制做等长 URL 补丁并保留备份，支持 antigravity restore 还原；API 密钥落盘时加密保存。前置条件包括 Node.js >= 18、已安装官方 agy，且须先登录 Antigravity 桌面应用（CLI 自身无登录流程）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地代理拦截模型列表并注入自定义模型定义
-- 同长度二进制补丁重定向端点，带备份与恢复命令
-- 支持 Gemini↔OpenAI/Anthropic/Ollama 格式与流式翻译
-- agent-models.json 可选地将子代理请求路由到自定义模型
+- 本地代理拦截 fetchAvailableModels/generateContent 并注入自定义模型
+- 支持 14+ 提供商包括 3 个本地运行时（Ollama/LM Studio/llama.cpp）
+- agent-models.json 可将 agy 子代理/后台请求路由到指定模型
+- 二进制补丁带备份与 restore 还原，密钥启动时加密
 
 ## 适用场景
 
-- 在原生 agy CLI 中使用 OpenAI/Anthropic 等自定义模型
-- 本地 Ollama/llama.cpp/LM Studio 模型接入 agy
-- 将 agy 子代理请求路由到指定外部模型以节省 Gemini 配额
+- 在 agy CLI 里使用 OpenAI/Claude/OpenRouter 等外部模型
+- 本地 Ollama/llama.cpp 模型接入 agy 工作流
+- 为 agy 子代理指定默认模型避免 Gemini 配额 429
 
 ## 场景标签
 
- · 领域:LLM 基础设施/工具链
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Open Source Community Edition** — Wraps the official Antigravity CLI (`agy`) with custom AI model support.
 > L30: The CLI is a thin wrapper: it starts a local HTTP proxy that intercepts `fetchAvailableModels` API calls, injects y
+> L91: |**llama.cpp (Local)**|`llamacpp`|None|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `77b4c35e2114` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `72fd64ff569a` · [字段定义](../../DATASET.md)*

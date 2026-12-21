@@ -2,9 +2,9 @@
 
 ⭐ 19 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/atretador/unswarm) · [官网](https://unswarm.dev/) · 个人维护
 
-**自托管 LLM 推理基础设施控制平面：多机调度与统一 API 网关**
+**自托管 LLM 推理基础设施控制平面：跨机器编排模型容器与统一 API 入口**
 
-面向需要在多台机器上管理 LLM 推理的开发者：注册远程 agent，编排运行 llama.cpp/vLLM 等推理服务器的 Docker 容器，通过单一 OpenAI 兼容 /v1/chat/completions 端点路由请求。调度器按需加载/卸载模型容器，以受限 VRAM 服务多个模型；支持独占/共存模型组、会话亲和（防止工具调用间切换抖动）、推理队列、基准测试、遥测监控、用量分析与成本追踪，并可注册 OpenAI/OpenRouter 等云端提供商并定义回退路由。后端为 .NET 10 + SQLite，agent 为 Go，前端 React 19；从源码构建运行，需要 .NET 10 SDK、Go、Node.js 与 Docker。文档明示其适用于多模型低并发场景而非单模型高吞吐服务。
+由 .NET 后端、Go agent 与 React 前端组成的自托管控制平面，用于管理多台机器上的 LLM 推理基础设施。核心机制是模型切换调度：每个模型预置一个运行推理服务器（llama.cpp、vLLM 等）的容器，请求到来时按需加载/卸载容器，并通过 /v1/chat/completions 提供 OpenAI 兼容的统一入口。支持独占/共存模型组、会话亲和（可配置 dwell 窗口）、推理队列、云 provider 注册与路由 fallback 链、基准测试、用量分析与成本预算。适用于模型多而单模型并发低的负载；README 明确说明不适合单模型高吞吐服务。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 按需加载/卸载模型容器，单一 OpenAI 兼容端点服务多模型
-- 独占/共存模型组与会话亲和调度，防止工具调用间切换抖动
-- 遥测监控、延迟分位/用量分析与三模式成本追踪及预算
-- 可注册云端提供商并定义有序回退 Router Profile
+- OpenAI 兼容代理端点 /v1/chat/completions，统一路由到各 agent 上的容器或云端 provider
+- 独占组/共存组模型分组与会话亲和机制，减少 tool-call 间隙的模型换载抖动
+- 路由 profile 支持按优先级 fallback（本地优先回落云端）
+- 用量分析、成本预算与 API key 访问控制
 
 ## 适用场景
 
-- 把多台机器上的本地模型容器纳管为一个统一 API 端点
-- 在有限 VRAM 内为多 agent 工作流提供多个模型
-- 本地优先、失败回退云端的模型级联路由
+- 在有限 VRAM 的机器上托管多个模型并按需切换加载
+- 为多 agent 工作流提供单一 API 端点访问不同模型
+- 混合本地与云端 provider 并配置 fallback 链
+- 集中监控多台机器的容器、GPU/CPU 指标与请求用量
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L7: A self-hosted control plane for managing LLM inference infrastructure across multiple machines. Unswarm lets you reg
 > L96: - **OpenAI-Compatible Proxy** — Backend exposes `/v1/chat/completions` that routes requests to the correct agent an
-> L97: - **Automatic Model Switching** — Scheduler loads and unloads models on demand, letting you serve many models from 
+> L113: - **Cloud Providers** — Register external cloud inference providers (any OpenAI-compatible endpoint, e.g. OpenAI o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `60194ea622bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `824a7a03d04a` · [字段定义](../../DATASET.md)*

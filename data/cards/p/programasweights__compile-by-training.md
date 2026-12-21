@@ -2,15 +2,15 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/programasweights/compile-by-training) · [官网](https://programasweights.com/playground?compiler=paw-ft-bs48) · 组织维护
 
-**把自然语言函数描述编译为可本地运行的神经程序（.paw）**
+**把自然语言函数描述编译为本地可复用 PAW 神经程序的训练式编译器**
 
-面向开发者的训练式编译器：先用快速 PAW 编译器初始化神经程序，再由教师模型（默认 OpenAI 系列，可自定义配额）生成任务示例，微调 0.6B 本地解释器，产出可复用的 .paw 函数，此后推理在本地运行、无需再调教师模型。需要 Python 3.10+、uv 与 OpenAI API key；默认配置面向约 40 GB 显存的加速器，小设备需调低 micro-batch 或开梯度检查点。附 NeurIPS 论文引用信息。
+用户提供函数的自然语言描述，工具调用教师模型生成输入输出示例，微调一个小型 PAW 解释器，产出 .paw 函数文件；编译完成后函数在本地运行，无需再次调用教师模型。实现集中在 compile.py，命令行可调整教师模型、示例数量、micro-batch-size、gradient-checkpointing 等参数。教师合成结果与 Mapper 资源会缓存以复用。需要 Python 3.10+、uv 与 OpenAI API key；默认配置面向约 40 GB 显存的加速器。设置 PAW_API_KEY 可获得更高的托管编译额度（可选）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 教师模型生成示例 + 微调小型解释器的编译流程
-- 产出的 .paw 函数本地推理，不再调用教师模型
-- 教师选择、配额等可通过命令行自定义
-- 支持缓存 mapper 资产与教师合成结果以复用
+- 教师模型生成示例→微调本地 0.6B 解释器→打包为 .paw 函数的四步流程
+- 编译产物在本地运行，不再依赖教师模型调用
+- 主要编译选项（教师模型、批次参数等）均可用命令行参数调整
+- 提供 --print-config/--help 与学术论文引用（EMNLP/NeurIPS preprint）
 
 ## 适用场景
 
-- 把一段功能描述编译成可复用的本地推理函数
-- 在小模型上以本地权重替代持续调用大模型 API
-- 研究训练式编译与 Program-as-Weights 编程范式
+- 把一个分类或模糊函数的规格编译成可离线调用的本地函数
+- 科研中复现或扩展该训练式编译流程
+- 在受限设备上用较小 batch/梯度检查点参数进行编译
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`科研工具` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Compile by Training uses teacher models to generate examples, finetunes a small PAW interpreter, and produces a `.pa
-> L31: The program downloads the shared 0.6B interpreter once, then runs locally. A PAW API key is optional; setting `PAW_
 > L53: 1. Compile the specification once with the fast PAW compiler to initialize the neural program.
+> L62: If you use this compiler in research, please cite Compile by Training for the training-based compiler and Program-a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `b69e00a96b0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e3546012de87` · [字段定义](../../DATASET.md)*

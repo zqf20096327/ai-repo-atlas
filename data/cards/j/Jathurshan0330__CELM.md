@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Jathurshan0330/CELM) · [官网](https://arxiv.org/abs/2601.22197) · 组织维护
 
-**EEG 转临床报告的生成模型：从长程脑电产出结构化临床记录**
+**从长程脑电记录生成临床报告的研究模型与基准**
 
-Clinical EEG Language Model（CELM）的官方代码库：将预训练 EEG 基础模型与语言模型结合，对长时程、变长 EEG 记录做端到端临床报告生成，覆盖记录描述、背景活动、癫痫样异常、事件/发作与印象多个层级。配套发布 9,922 份报告、约 11,000 小时 EEG 的基准构建流程（数据源自 Harvard EEG Database，需自行申请访问），并提供预训练投影层权重、推理/训练脚本与单模态基线复现脚本。模型权重在 HuggingFace 发布为进行中。
+CELM 是论文《Neural Signals Generate Clinical Notes in the Wild》的官方代码仓库：将预训练 EEG 基础模型（CBraMod）与语言模型结合，对长时程、变长脑电记录做多尺度临床报告生成（记录描述、背景活动、癫痫样异常、事件/发作、印象）。随仓库提供 9,922 份报告配约 11,000 小时脑电的基准构建管线、预训练投影权重、推理与训练脚本及单模态基线复现脚本。模型权重尚在 HuggingFace 发布中（标注 Work in Progress）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Clinical EEG Language Model（CELM）的官方代码库：将预训练 EEG 基�
 
 ## 能力要点
 
-- EEG 基础模型与语言模型集成的多模态临床报告生成
-- 基准含 9,922 份报告、约 11,000 小时 EEG、9,048 名患者
-- 提供基准构建、推理、训练与单模态基线复现脚本
-- 需要另行下载 CBraMod 检查点（HuggingFace）
+- EEG 到临床报告的多尺度端到端生成（描述/背景/异常/事件/印象）
+- 提供 9,048 名患者、约 11,000 小时脑电配 9,922 份报告的基准构建管线
+- 提供预训练投影权重推理、训练脚本与单模态基线复现脚本
+- 支持含/不含患者病史（zero-shot）两种设定
 
 ## 适用场景
 
-- 从长程 EEG 记录自动生成临床报告草稿
-- 复现 EEG-报告生成基准与基线实验
-- 在自有 EEG 数据上训练/微调 EEG-语言模型
+- 复现论文中的 EEG 报告生成实验与基线结果
+- 构建 EEG-Report 基准数据集用于评测
+- 在其架构基础上研究脑电与语言模型的多模态融合
 
 ## 场景标签
 
-`多模态` `AI 写作` · 领域:内容生成
+`模型评测` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L15: We therefore develop CELM, the first clinical EEG-to-Language foundation model capable of summarizing longduration,
-> L16: background activity, epileptiform abnormalities, events/seizures, and impressions. Experimental results show that, 
+> L17: We therefore develop CELM, the first clinical EEG-to-Language foundation model capable of summarizing longduration,
+> L18: background activity, epileptiform abnormalities, events/seizures, and impressions. Experimental results show that, 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `a88cfeacf1c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a80d6c68ca78` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/fadhiilahahmadzikri/mortemtrimmer) · [官网](https://mortemtrimmer.pages.dev) · 个人维护
 
-**给内容创作者的 Python CLI：一键去除音视频静音并降噪**
+**Windows 离线工具：一键移除视频/音频静默段并降噪**
 
-面向 YouTuber、播客作者、视频剪辑者等创作者的命令行工具：通过 VAD 检测并剪除音视频中的静音段，再可选应用深度学习降噪，输出清理后的媒体文件。提供 3 种 VAD 引擎（Silero VAD、Whisper 语义 VAD、能量阈值）与 2 种降噪模式（DeepFilterNet3、Spectral Gating），剪接通过 FFmpeg 滤镜图实现，CUDA GPU 加速为可选项。安装方式为克隆仓库并 pip 安装依赖，系统需 Python 3.10+ 与 FFmpeg。附带导出语音段时间戳清单与可视化图表功能。
+面向 Windows x64 的桌面与 CLI 媒体处理管线，自动检测并移除音视频中的静默停顿，可选背景噪声抑制，输出前用 PyAV 校验流完整性且不覆盖原文件。AI 机制：Silero VAD、Faster-Whisper 语义 VAD、能量门限三种语音检测引擎，DeepFilterNet3 与谱减法两种降噪模式。安装包自包含 FFmpeg、PyTorch CPU 与全部模型权重，装后零联网下载，支持资源管理器右键调用与托盘后台服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 3 种 VAD 引擎：Silero VAD、Whisper 语义 VAD、能量阈值
-- 2 种降噪模式：DeepFilterNet3（深度学习）与 Spectral Gating
-- 支持 MP4/MKV/AVI/MOV/WAV/MP3/AAC 等多种音视频格式
-- 生成语音段时间戳清单与语音/静音时间线可视化图表
+- 三种语音检测引擎：Silero VAD（默认）、Faster-Whisper、能量门限
+- 两种降噪模式：DeepFilterNet3 深度语音增强与谱减法
+- 安装包 100% 自包含离线运行，零运行时下载
+- Explorer 右键一键裁剪 + 托盘守护进程 + PyQt6 设置界面
 
 ## 适用场景
 
-- 一键剪除视频或播客中的静音段
-- 给录音降噪，输出可直接发布的音视频
-- 导出语音段清单检查剪辑结果
+- 批量去除播客/视频录制中的死空气与长停顿
+- 给录像去掉背景噪声并保留广播级音画同步
+- 离线环境下处理敏感素材，不联网不上传
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:音视频工具/内容创作
 
 ## 证据(README 行号)
 
-> L18: **Mortem** is a production-grade Python CLI tool that automatically detects and removes silent segments from audio 
-> L26: |**3 VAD Engines**|Silero VAD (neural), Whisper Semantic VAD, Energy-based VAD|
-> L27: |**2 Noise Reduction Modes**|DeepFilterNet3 (SOTA deep learning) & Spectral Gating|
+> L30: **Mortem Trimmer** (**Mortem**) is a production-grade Windows desktop and CLI media pipeline that automatically det
+> L44: |**4 Speech Detection Engines**|Silero Neural VAD (`silero`), Faster-Whisper Semantic VAD (`whisper`), Energy Level
+> L82: - Pre-verified offline model weights (`packaging/offline_models`): Silero VAD `v6.2`, Faster-Whisper `tiny` & `base
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a26a3c2c022a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `01ba44448be7` · [字段定义](../../DATASET.md)*

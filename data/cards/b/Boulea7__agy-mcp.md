@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
 
-**把 Google Antigravity CLI 包装成 MCP 工具供任意 MCP 客户端调用**
+**让 MCP 客户端调用 Google Antigravity CLI 的 MCP 服务器**
 
-Python 编写的 MCP server，将 Google Antigravity CLI（agy）包装为 11 个 typed MCP 工具（同步调用、后台长任务、状态轮询、会话管理等），经 FastMCP stdio 暴露，任何 MCP 客户端可接入；另提供可选 Skill bundle 装入 Claude Code / OpenAI Codex / Antigravity 的技能目录，教 agent 何时调用。两条路径共享 bridge/adapter/safety policy/worktree 后端。安全机制含敏感信息脱敏、写操作显式授权、worktree 隔离。仅包装不重新实现 agy API，调用会消耗 Antigravity 请求额度。
+以 stdio 方式运行的 MCP 服务器，封装 Google 的 agy CLI，使 Claude Code、Codex、Cursor 等 MCP 客户端能发起代码审查等任务。提供 11 个类型化工具：同步/后台提交、会话续接、job_id 进度查询、事件流读取、取消与本地会话清理；附带能力检测（agy_doctor）与可安装的 Skill 包。长任务先返回 job_id 再轮询结果；execute 模式需显式允许写入并在独立 Git 工作树运行，文档声明其不提供系统级沙箱。依赖 Python 3.11+、uv 及用户另行安装的 agy CLI。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 编写的 MCP server，将 Google Antigravity CLI（agy）包装为 11 �
 
 ## 能力要点
 
-- 11 个 typed MCP 工具：同步调用、后台长任务（job 生命周期管理）、会话管理、环境探测
-- Skill bundle 安装到 Claude Code / OpenAI Codex / Antigravity 技能目录
-- SafetyPolicy 脱敏（路径/PEM/JWT/Bearer）与 execute 模式 worktree 隔离
-- hybrid backend：stdout + klog + transcript.jsonl + 协议翻译器
+- 11 个 MCP 工具：同步调用、后台任务、会话管理、状态查询与取消
+- job_id 前缀轮询长任务，支持事件流读取（raw/claude/codex 格式）
+- auto 模式在 agy 不可用时尝试 Gemini CLI
+- execute 模式默认在独立 Git 工作树中运行，需显式 allow_write
 
 ## 适用场景
 
-- 在 Claude Code / Codex / Cursor 中把 Antigravity 作为第二 agent 协作（如 code review 第二意见）
-- 以 mode=long 后台运行数小时级大重构任务并轮询结果
-- 在 worktree 隔离下让 agent 应用已审查的 diff
+- 在 Claude Code / Codex / Cursor 中把审查任务交给 agy 执行
+- 后台启动长任务并用 job_id 查询进度与取回结果
+- 为多个 MCP 客户端安装协作 Skill 包
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L59: 把 Google 新发布的 Antigravity CLI（`agy`）包装成可被任意 MCP 客户端
-> L62: - **MCP server**：`agymcp` 经 FastMCP stdio 暴露 11 个 typed JSON 工具，
+> L9: 通过 MCP 把代码审查交给 Google Antigravity CLI（`agy`）。短任务直接取回结果，长任务可以先拿到 `job_id`，再查看进度。
+> L11: `MCP → agymcp (stdio) → bridge → agy / gemini`
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `b2795ec13f77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ca678f189633` · [字段定义](../../DATASET.md)*

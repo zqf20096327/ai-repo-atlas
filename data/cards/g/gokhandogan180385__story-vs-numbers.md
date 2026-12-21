@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gokhandogan180385/story-vs-numbers) · 个人维护
 
-**面向 SEC 上市公司的财报风险早期预警筛查工具**
+**面向 SEC 上市公司的财报风险开源预警筛查工具**
 
-基于 SEC EDGAR 公开数据的财报风险筛查系统：对任意美国上市公司输出 Low/Elevated/High 风险卡，每项标记附带日期化英文理由。采用三层独立信号——法证会计比率（Beneish M-score、Benford 定律等）、业绩新闻稿宣传语言与基本面比对（Loughran-McDonald 语气、10-K 文本相似度）、EDGAR 机读警告事件。回测覆盖 9 家重述公司与 9 家同业对照，样本与阈值调优为已声明的限制。
+基于 SEC EDGAR 免费公开数据的财报风险预警系统：对任意 SEC 上市公司生成 Low/Elevated/High 风险卡片，每个标记附日期与英文说明。三层独立信号——会计比率（Beneish M-score、Benford 定律、应计项目）、财报新闻稿宣传语与基本面差距、EDGAR 机器可读警告事件。含 9 家重述公司回测（中位提前约 26 个月），提供 screen/分析脚本、Word 报告与交互式仪表盘。作者声明回测样本小、阈值待调优，输出非投资建议。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 三层信号：数字比率、文本故事、EDGAR 警告事件
-- 每项风险标记附日期化英文理由，规则可审计
-- 点对时（no hindsight）回测设计，9/9 案例提前出现信号
-- 结果表随仓库附带，仪表盘与报告可离线重建
+- 三层独立信号：会计比率、新闻稿叙事与基本面差距、EDGAR 警告事件
+- 9/9 重述案例在重述通知前至少触发一个早期信号，中位提前约 26 个月
+- 仅用公开 EDGAR 数据，无需 API key，每个标记附可复现的英文说明
+- 无后见之明设计：每个财年仅取首次申报的原始数据
 
 ## 适用场景
 
-- 在买入股票或授信前筛查观察名单公司的财报风险
-- 法证会计师排定待核查公司的优先级
-- 监管或研究场景下对所有申报人做可复现筛查
+- 法务会计对可疑公司排序优先核查年份
+- 审计师在承接客户时做独立欺诈风险评估
+- 投资者买入前检查自选清单的风险标记
+- 合规团队监控交易对手的迟报与审计师变更
 
 ## 场景标签
 
-`金融量化` `数据分析` · 领域:效率与自动化
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: ### An open-source early-warning system for financial reporting risk
-> L12: The card gives a Low, Elevated or High rating and a dated, plain-English reason for every point, for example *"late
+> L57: 1. **Numbers.** Forensic-accounting ratios on XBRL financial data *as first reported*: Beneish M-score, days sales 
+> L58: 2. **Story.** Promotional language in earnings releases set against the same quarter's fundamentals, Loughran-McDon
+> L59: 3. **EDGAR warnings.** Machine-readable filing events: late-filing notices (NT 10-K/10-Q), auditor changes (8-K Ite
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b729e8ea4b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `091114c2c163` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
-**给渗透测试 agent 提供结构化工作流的 harness**
+**渗透测试 agent 的开源 harness：管工作流、清单与发现记录**
 
-面向渗透测试场景的开源 agent harness：用户将 agent 指向 shiftGrid 的 API，agent 依据 workflow.json 提示引擎与清单在授权范围内执行测试。observations、notes.md 与 findings 列表记录全部动作，提供透明度与可追溯性，可在任意时刻切换 agent 或由人工继续测试。纯 Python 应用，无数据库与外部服务，本地运行绑定 127.0.0.1，API 与 Web UI 分端口分别供 agent 与人类操作者访问。
+面向渗透测试的 agentic harness，带人工监督：用户把 agent 指向 shiftGRID 的 API，agent 按工作流与检查清单执行测试。通过 observations、notes.md 和 findings 列表记录动作，提供透明度与可追溯性，可随时切换 agent 或转为人工测试。纯 Python 本地应用，无数据库与外部服务，API 供 agent 使用、Web UI 供人工操作，双端口分离 agent 与操作者权限。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- workflow.json 作为提示引擎，可自行修改
-- observations/notes/findings 提供全动作记录与追溯
-- API 供 agent、Web UI 供人类操作者，同一后端
-- 默认隔离权限：agent 不可创建/切换项目或设置 scope
+- workflow.json 作为可修改的 prompt 引擎，checklists 与 endpoint 列表防止漏测
+- observations/notes/findings 提供动作记录与项目级长期记忆
+- 本地运行绑定 127.0.0.1，agent 与操作者通过端口分离权限
+- 提供 shiftgrid-agent 与 shiftgrid-manager 两个可选 skill
 
 ## 适用场景
 
-- 在有授权的渗透测试中让 agent 按清单推进测试
-- 需要人工监督并保留测试过程可追溯记录的场景
-- 切换不同 agent 或模型组合执行同一套测试工作流
+- 让 AI agent 在授权范围内执行渗透测试流程
+- 团队在人工监督下追踪 agent 测试过程与证据
+- 通过自定义 workflow.json 适配自有测试清单
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: An open-source **harness** for agentic pentesting with human oversight. You point your agent (or agents) at shiftGr
-> L40: - API for Agents : Web UI for humans -> same backend
+> L10: An open-source **harness** for agentic pentesting with human oversight. You point your agent (or agents) at shiftGR
+> L42: - API for Agents : Web UI for humans -> same backend
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `adc23e0c21d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `48bc75357aa0` · [字段定义](../../DATASET.md)*

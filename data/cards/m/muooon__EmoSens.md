@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护
 
-**基于损失值动态调度的自适应学习率调度器**
+**情绪机制驱动的深度学习优化器与 LR 调度器**
 
-emoPulse 是从 EmoSens 系列优化器中独立出来的动态调度器模块，根据损失值判断训练状态并自动控制学习率，描述为两级阻尼机制；在检测到 SNR 下降（收敛时机）时自动切换到余弦衰减（cooldw: 0.0 时启用）。README 说明 EmoSens 系列已由 QPOLA（QPOLARIS）优化器接替，并链接作者的其他仓库（D-RNA、CosPar、CCSVD）。采用 Apache 2.0 许可，引用时可指向官方代码仓库。
+emoPulse 是从 EmoSens 优化器家族中抽离的独立动态调度模块，依据 loss 值判断训练状态并自动控制学习率；机制上采用两级阻尼（如 dNR 微调与 c-est 尺度调整），并包含 SNR 下降检测后自动切换反余弦衰减、以及 loss 收敛检测的离群值过滤阻尼。README 声明 EmoSens 家族已由 QPOLA 优化器接续，仓库以 Apache-2.0 许可发布，并提供引用说明。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ emoPulse 是从 EmoSens 系列优化器中独立出来的动态调度器模块�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 根据损失值判断训练状态的动态调度器
-- 检测到 SNR 下降时自动切换余弦衰减
-- 由 EmoSens 系列优化器的控制部分独立而成的模块
-- 多 EMA 传感器经非线性变换（tanh）标量化的"情绪机制"设计
+- 基于 loss 值判断训练状态并自动控制学习率
+- SNR 下降时自动切换反余弦衰减（cooldw: 0.0 时启用）
+- loss 收敛检测含离群值过滤阻尼机制
+- 多 EMA 差异化经 tanh 非线性标量化的情绪机制设计
 
 ## 适用场景
 
-- 训练过程中按损失状态自动控制学习率
-- 微调场景下作为动态调度器使用
-- 希望调度器在收敛时机自动切换衰减策略
+- 深度学习训练中替代固定学习率调度策略
+- 微调场景下做学习率的自动阻尼控制
+- 希望依据 loss 状态自动衰减学习率的训练流程
 
 ## 场景标签
 
- · 领域:深度学习训练工具
+ · 领域:机器学习/优化算法
 
 ## 证据(README 行号)
 
-> L12: emoPulse is a dynamic scheduler; it judges the training state from the loss value, because loss is the main driver 
-> L13: emoPulse (automatic LR control) isolates the control part of the EmoSens-family optimizer into a standalone module.
-> L19: The EmoSens-family optimizers have been succeeded by the QPOLA (QPOLARIS) optimizer.
+> L13: emoPulse is a dynamic scheduler; it judges the training state from the loss value, because loss is the main driver 
+> L59: emo-based is an “emotion-driven” approach not found in existing optimizers. By building each sensor around an “emot
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d4609c38719f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6d9ac2a4b413` · [字段定义](../../DATASET.md)*

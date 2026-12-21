@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/conectlens/lenserfight) · [官网](https://moon.lenserfight.com) · 组织维护
 
-**开源提示词与 AI 工作流自动化平台：提示词版本化与编排**
+**给开发团队的提示词版本化管理工作流自动化平台**
 
-将 AI 指令转化为可复用资产的平台：提示词以版本化、参数化的 Lens 形式管理，通过 Tags 检索、Threads 讨论迭代，用 Lensers 与 XP 记录贡献；支持把 Lens 与工具链接成 Workflow（开发中）、配置为可调度并可接 MCP 的 Agent（未完成）、以 Battle 进行评测（实验性，目标 2026 年 10 月）。提供 Web 应用（本地 Supabase + Vite，需 Node 22 与 Docker）、lf 命令行 CLI 及面向 Claude/Cursor/Codex 的 MCP 服务器（55 个工具）。自述为 beta 阶段，Lens/Thread/Tag/Lenser/XP 五项为稳定功能。
+LenserFight 是开源的提示词管理与 AI 工作流自动化平台：将 prompt 固化为带参数与版本号的 Lens，用 Tags 组织发现、Threads 记录迭代讨论，把 Lens 链成 Workflow，再配置成可按需或定时运行的 Agent，并以 Battles 做结构化评测（实验性）。提供 lf CLI、Web 应用与托管 MCP 服务器（55 个类型化工具），可从 Claude/Codex/Cursor 等助手直接创建和运行 Lens 与 Workflow；本地模式依赖 Docker 运行 Supabase 技术栈，需 Node 22。Workflows 处于活跃开发，Agents 未完成。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Lens 版本化参数化提示词管理，Tags 检索与 Threads 讨论迭代
-- lf CLI 覆盖全部 Lens/Workflow/Agent/Lenser 操作，可离线对接本地 Ollama
-- 托管 MCP 服务器暴露 55 个类型化工具，可接入 Claude/Cursor/Codex
-- 本地运行基于 Supabase 栈（Postgres/Auth/Storage/Realtime），源码 MIT
+- Lens 提示词资产化：版本化、参数化、可搜索
+- CLI 提供全部 Lens/Workflow/Agent/Lenser 操作及终端仪表盘
+- 托管 MCP 服务器暴露 55 个类型化工具，支持 OAuth PKCE
+- 支持用本地 Ollama 模型离线试运行 CLI
 
 ## 适用场景
 
-- 把反复调试的提示词沉淀为带版本和参数的 Lens 库
-- 把重复 AI 任务编排成 Workflow 或按需/定时运行的 Agent
-- 从 Claude/Cursor/Codex 助手内直接创建和运行 Lens 与 Workflow
+- 把团队反复使用的 prompt 沉淀为版本化、可搜索的库
+- 把重复 AI 任务串成带条件步骤的自动化 Workflow
+- 从编码助手里直接创建和运行 Lens，无需切仪表盘
+- 通过 Threads 记录 prompt 迭代背后的推理过程
 
 ## 场景标签
 
-`提示工程` `工作流自动化` · 领域:Agent 开发
+`提示工程` `工作流自动化` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: LenserFight is an open-source **prompt management and AI workflow automation platform** for
-> L43:  automation-platform building (n8n, Zapier-style pipelines), purpose-built for AI instructions
-> L45: - **Configure** a Workflow and a set of Lenses into an **Agent** you can run on demand or on a
+> L42: - **Automate** by chaining Lenses and tools into repeatable **Workflows** — think of it as
+> L192: LenserFight ships a hosted Model Context Protocol server — LF
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `200655bedc33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `92f88d0a2e73` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
 
-**桌面 Mermaid 图表编辑器，带本地文件管理与 AI Agent 集成**
+**面向 AI 工作流的桌面 Mermaid 图表编辑器**
 
-基于 mermaid-live-editor fork 的 Tauri 桌面应用：多标签编辑 .mmd 文件、文件夹侧边栏与缩略图预览、文件变更监听自动刷新预览、可视化配置表单与离线图标包。内置 AI Agent 面板可在应用内与 Claude Code、Codex、Antigravity 对话生成/修改图表，并通过内置 MCP 服务器（端口 37079）让外部 agent 读写图表。提供 macOS/Windows 安装包与 Homebrew 安装；macOS 因未签名需手动放行。开发构建需 Node.js ≥24、pnpm、Rust。
+基于 mermaid-live-editor 的分支，以 Tauri 打包的 macOS/Windows 桌面 Mermaid 图表编辑器。在 Web 编辑器基础上增加：本地文件夹浏览与多标签编辑、文件监视自动刷新预览、内置 AI Agent 面板（可在应用内与 Claude Code、Codex、Antigravity 对话生成/修改图表）、以及让任意 MCP 客户端（如 Cursor）通过 localhost:37079 调用 list_diagrams/preview_diagram/search_icons 三个工具的内置 MCP 服务器。所有数据保留本地，安装版未经 Apple 签名需手动放行。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 MCP 服务器，提供 list_diagrams/preview_diagram/search_icons 三个工具
-- AI Agent 面板支持 Claude Code/Codex/Antigravity，按文件夹保留会话历史
-- 本地文件系统访问、文件监听自动刷新预览、多标签与自动保存
-- 内置 Iconify 图标包离线渲染，无需 CDN
+- 内置 AI Agent 面板，可在应用内调用 Claude Code/Codex/Antigravity 生成与修改 .mmd 文件
+- 内置 MCP 服务器（localhost:37079），提供 list_diagrams、preview_diagram、search_icons 工具
+- 本地文件管理：文件夹树浏览、SVG 缩略图网格、多标签编辑、自动保存、文件监视刷新预览
+- 离线渲染内置 Iconify 图标包（SVG Logos / Font Awesome 7）
 
 ## 适用场景
 
-- 让 AI agent 直接读写项目中的 Mermaid 图表并实时预览
-- 本地管理大型 .mmd 图表文件夹（缩略图浏览、多标签编辑）
-- 从代码生成架构图并保存到文档目录
+- 在本地项目中让 AI Agent 直接读写并预览 Mermaid 架构图、流程图
+- 以桌面应用管理本地 .mmd 文件的打开、编辑与保存
+- 通过 MCP 让 Cursor 等 AI 客户端免复制粘贴地操作图表
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:开发工具/图表编辑
 
 ## 证据(README 行号)
 
 > L7: A desktop Mermaid diagram editor app built on Mermaid Live Editor, enhanced with local file management and AI agent 
+> L13: Mermaid Code is designed around AI-native diagram workflows.
 > L55: ### Desktop App (Tauri)
-> L88: Mermaid Code includes a built-in MCP server that lets AI agents interact with the app directly.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `57c4f7224c66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `46842ef2476a` · [字段定义](../../DATASET.md)*

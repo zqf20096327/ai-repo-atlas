@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/denn-gubsky/loomcycle) · [官网](https://loomcycle.dev) · 个人维护
 
-**自托管的 agent 系统内核：单 Go 二进制运行多 agent 循环**
+**自托管 agent 系统内核：为多 agent 系统提供运行时底座**
 
-以单个约 80 MB Go 二进制交付的自托管 agent 运行时：内置 agent 循环、agentic 记忆（含向量/SQL/双时态实体图）、文档存储、Teams 状态机多 agent 工作流、Decision 与 Crypto 工具、临时 git 卷、LoomBoard 可视化画布、捆绑开发工具链与 headless Chromium，支持 Postgres 上多副本 HA。接入 Anthropic/OpenAI/DeepSeek/Gemini/Ollama 六类 provider，经 HTTP/gRPC/MCP/TS/Python 适配器被应用调用。面向自建 agent 基础设施的开发者/团队，Apache-2.0。
+一个约 80 MB 的 Go 单二进制自托管 agent 系统内核，负责持有 agent loop，并内置记忆（双时态实体图、向量/SQL/键值四类）、文档存储、Decision 工具、模型不可见密钥的 Crypto 工具、多 agent 状态机工作流（Teams）、可视化画布 LoomBoard、无凭据 workspace 执行与部署快照等子系统。应用通过 HTTP、gRPC、MCP、TypeScript/Python 适配器接入；provider 路由经配置驱动，支持多副本 HA（Postgres）。面向需要自托管大规模 agent 系统的开发团队。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单二进制内置 agent 循环、记忆、文档、工具链与 headless Chromium
-- Anthropic/OpenAI/DeepSeek/Gemini/Ollama 经统一 Provider 接口接入（无厂商 SDK）
-- Crypto 工具密钥对模型不可见，可存于 Vault/AWS KMS/Google Cloud KMS
-- Postgres 多副本 HA 与 OpenTelemetry
+- 单 Go 二进制承载 agent loop、记忆、文档、Teams、Decision、Crypto 等子系统
+- 六个 LLM provider 经统一 Provider 接口原生 HTTP 接入，配置驱动的分级路由与回退
+- 多 agent 状态机工作流（TeamDef）与可视化 LoomBoard 画布
+- workspace 在无凭据 worker 上运行 agent 命令，容器隔离、按 run 临时卷
 
 ## 适用场景
 
-- 自托管运行多 agent 工作流并管理其记忆与文档
-- 让应用经 HTTP/gRPC/MCP/适配器调用 agent 循环
-- 以状态机 Team 编排多 agent 并在可视化画布调试
+- 为自托管的多 agent 应用提供统一运行时与记忆/文档底座
+- 让本地小模型通过工具使用 harness 调用工具
+- 用状态机 TeamDef 编排多 agent 工作流并可视化调试
+- 通过部署快照在多个部署间迁移和校验整套配置
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  An agent-system kernel you self-host.
 > L19: **An agent-system kernel you self-host.** loomcycle is one Go binary, ~80 MB. It owns the agent loop and ships with
+> L21: **Integrates however your stack already works.** Your app calls loomcycle over HTTP, gRPC, MCP, the TypeScript adap
 > L45: |**Providers**|Anthropic, OpenAI, DeepSeek, Gemini, Ollama (cloud + local) over native HTTP with no vendor SDK, beh
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `53f5b6d66235` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2057f67f9a20` · [字段定义](../../DATASET.md)*

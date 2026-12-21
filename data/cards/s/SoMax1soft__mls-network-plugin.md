@@ -1,10 +1,10 @@
 # SoMax1soft/mls-network-plugin
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 个人维护 · 中文 README
+⭐ 19 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 组织维护
 
-**基于云端神经网络的 Minecraft 服务器 AI 反作弊插件**
+**给 Minecraft 服务器提供基于神经网络的作弊行为检测插件**
 
-面向 Paper/Spigot/Folia 服务器的 Java 反作弊插件：采集玩家战斗行为（瞄准、点击、绕目标移动）的特征窗口，发送至 MLSAC 云端，由神经网络对 KillAura、TriggerBot、AimAssist、Reach 四类作弊进行评分；处置方式（警报、降伤、踢出、封禁）在 mlsac.net 的预设中配置。使用需许可证密钥（有免费档）。源码可读可构建，但不含 Ultra 模型的受保护传输层，Ultra 需官方 jar。PacketEvents 已内置，WorldGuard 可选。
+MLSAC 是一个运行在 Paper/Spigot/Folia 服务端的机器学习反作弊插件：插件采集玩家战斗中的瞄准、点击、移动特征窗口并发送至 MLSAC 云端，由神经网络对 KillAura、TriggerBot、AimAssist、Reach 进行评分，处罚动作（警报、减伤、踢出、封禁）在 mlsac.net 的预设中配置。需从 mlsac.net 获取许可密钥（含免费计划）；多服务器网络可经 Redis 共享玩家缓冲数据。公开源码不含官方构建所用的 Ultra 受保护传输。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 神经网络检测 KillAura/TriggerBot/AimAssist/Reach 四类作弊
-- 云端评分架构：本地采集特征窗口，云端模型判定
-- 支持 Paper 及分支、Spigot、Folia，MC 1.16.5–26.x，按 Java 17/21 提供不同 jar
-- 处置（警报/降伤/踢出/封禁）通过 mlsac.net 预设配置
+- 采集特征窗口上传云端，神经网络评分 KillAura/TriggerBot/AimAssist/Reach
+- 支持 BungeeCord/Velocity 网络下通过 Redis 共享玩家缓冲与违规记录
+- 提供 FLARE 模型检测 Crystal PvP 作弊（付费计划）
+- 模块化构建：core/pipeline/features/suppression/app
 
 ## 适用场景
 
-- 服务器管理员检测并处置战斗类作弊玩家
-- 通过网页预设自定义作弊处置策略（含区域免检）
-- 从源码构建并在自有服务器运行
+- 给 Paper/Spigot/Folia 服务器加装机器学习反作弊检测
+- 跨多个子服务器保持玩家的违规等级与检测历史
+- 按预设自动执行警报、减伤、踢出或封禁处罚
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `3a1a35e392ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c37caf36efa5` · [字段定义](../../DATASET.md)*

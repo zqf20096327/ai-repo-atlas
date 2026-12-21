@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kazarazat/chai-ui) · [官网](https://chai-ui.com) · 个人维护
 
-**面向 AI 应用的设计系统组件库，统一界面操控多种生成模型**
+**面向 AI 模型交互的 React/Vue/Svelte 组件库**
 
-基于 Material Design 3 的组件库，提供 Composer 提示栏、MediaAnalyzer 媒体转提示词、ResultCard 结果展示、EditCard 图像分区编辑四类组件，覆盖 React 18.3/19、Vue 3.5、Svelte 5 三框架，配套无框架数据层与设计 tokens。通过引擎抽象接入 Fal.ai、OpenRouter、Vercel AI Gateway 或自有引擎，API key 保留在用户服务端。组件支持 WCAG 2.2 AA 并以 axe 在真实浏览器中测试；附 DESIGN.md 与 llms.txt 供 AI agent 读取。MIT 许可。
+一套针对 AI 模型交互场景的前端组件库，支持 React 18.3/19、Vue 3.5、Svelte 5 与 shadcn/ui 应用。提供 Composer 提示栏（图像/视频/音频/文本/代码/世界模型）、MediaAnalyzer、ResultCard、EditCard、SidePanel、InteractiveResponse 等组件，通过统一接口在 Fal.ai、OpenRouter、Vercel AI Gateway 或自建引擎上调用模型。样式基于 Material Design 3 与用户 design tokens，组件经 axe 浏览器测试以支持 WCAG 2.2 AA。API key 由服务端路由注入，不经前端。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Composer 提示栏支持图像/视频/音频/文本/世界模型，带附件与模型菜单
-- 多引擎接入：Fal.ai、OpenRouter、Vercel AI Gateway 或自有引擎
-- 三框架同组件同测试，API key 留在服务端
-- 无引擎时可用内置 mock 运行，无需网络与密钥
+- 提供提示栏、结果卡、图片区域编辑、Agent 交互回复等 6 类 AI 交互组件
+- 统一接口运行于 Fal.ai、OpenRouter、Vercel AI Gateway 或自建引擎
+- 读取 shadcn/ui 变量适配既有主题，或使用内置 Material Design 3
+- 提供 DESIGN.md 与 skills/chai-ui 技能文件供 AI agent 使用
 
 ## 适用场景
 
-- 为生成式 AI 应用快速搭建统一的多模型交互界面
-- 在 React/Vue/Svelte 项目中集成提示输入与结果展示组件
-- 让 AI agent 依据 DESIGN.md 与 llms.txt 自动完成 UI 集成
+- 为 AI 应用搭建图像/视频/音频生成的前端界面
+- 在既有 shadcn/ui 应用中接入生成式模型交互组件
+- 构建带表单/按钮等可交互元素的 Agent 回复界面
 
 ## 场景标签
 
- · 领域:前端/AI 应用界面
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L14: **A design system for AI model interactions.** Every component comes with
-> L16: styled by your design tokens, and runs on Fal.ai, OpenRouter, Vercel AI
+> L14: **A design system for AI model interactions.** UI kits give you a prompt
+> L17: result. Material Design 3, styled by your tokens. Runs on Fal.ai,
+> L43: pnpm add @chai-ui/react @chai-ui/core @chai-ui/tokens   # React 18.3 or 19
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a13f14174a6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b5b51536991c` · [字段定义](../../DATASET.md)*

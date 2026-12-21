@@ -1,16 +1,16 @@
 # loyiv/ITP
 
-⭐ 19 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/loyiv/ITP) · [官网](https://arxiv.org/abs/2601.08955) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/loyiv/ITP) · [官网](https://arxiv.org/abs/2601.08955) · 组织维护
 
-**LLM 智能体自适应前瞻决策框架：世界模型想象后再行动**
+**ITP：LLM agent 借世界模型自适应前瞻减少长程任务错误**
 
-EMNLP 2026 论文 Imagine-then-Plan (ITP) 的官方代码库。针对 LLM 智能体在长程任务中无法可靠前瞻的问题，用学习到的文本世界模型做自适应 K 步想象 rollout，再结合当前状态与预测未来轨迹选择动作，形式化为 POIMDP。提供两种实现：ITP-I 免训练的推理时三阶段流程（选 K、想象、反思后行动），ITP-R 通过 K-head 预测器加三阶段训练（伪标签、SFT 预热、在线 A2C）学习何时想象多长。含世界模型微调脚本，在 ALFWorld 与 ScienceWorld 上评测。
+EMNLP 论文 Imagine-then-Plan 的官方代码实现。ITP 用学习到的文本世界模型做自适应 K 步想象推演，再结合当前状态与预测轨迹选择动作，将决策过程形式化为 POIMDP。提供两种实例：免训练的推理时增强 ITP-I（自适应视野选择→世界模型想象→反思后行动）与强化学习训练的 ITP-R（K-head 预测器，伪标签、SFT 预热、在线 A2C 三阶段训练）。含世界模型训练、ALFWorld/ScienceWorld 评测脚本，依赖 conda/Python 3.9+ 与 CUDA 设备。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ EMNLP 2026 论文 Imagine-then-Plan (ITP) 的官方代码库。针对 LLM 智能
 
 ## 能力要点
 
-- 文本世界模型驱动的自适应 K 步想象 rollout
-- ITP-I：推理时免训练的 Imagine-then-Plan 三阶段流程
-- ITP-R：K-head 预测器 + 伪标签/SFT/在线 A2C 三阶段训练
-- 支持 ALFWorld 与 ScienceWorld 评测
+- 学习型文本世界模型的自适应 K 步想象推演
+- ITP-I 推理时增强，无需参数更新
+- ITP-R 三阶段训练：伪标签、SFT 预热、在线 A2C
+- 附 ALFWorld 与 ScienceWorld 评测脚本
 
 ## 适用场景
 
-- 在长程决策任务中让 LLM 智能体行动前先想象未来
-- 复现论文的世界模型训练与 A2C 强化学习流程
-- 研究世界模型辅助的智能体前瞻决策
+- 复现论文中 ALFWorld/ScienceWorld 上的 agent 实验
+- 在自己的长程任务中接入世界模型前瞻推理
+- 研究 K 步前瞻深度的自适应学习机制
 
 ## 场景标签
 
-`强化学习` `Agent 框架` · 领域:Agent 开发
+`模型评测` `强化学习` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Currently, LLM agents often make irreversible mistakes in long-horizon tasks because they cannot reliably look ahead
-> L20: Modern LLM agents often behave reactively: they decide actions from the current observation and short history, whic
-> L39: ITP-R learns *when* and *how long* to imagine by adding a lightweight **K-head predictor** on top of the backbone L
+> L31: ITP-I enhances an LLM agent *at inference time* without parameter updates. The agent follows a three-stage **Imagin
+> L183: python -u -m foresight_eval \
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `d00931a4dd54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `506632aaa903` · [字段定义](../../DATASET.md)*

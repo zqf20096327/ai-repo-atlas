@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/nbn07/agent-tracedown) · [官网](https://tracedown-demo.onrender.com/) · 个人维护
 
-**诊断 AI agent 失败根因的工具：定位致错步骤并回放验证修复**
+**给 AI agent 团队定位失败步骤并提供修复重放验证的工具**
 
-面向构建与运维 AI agent 的开发者：读取已有运行轨迹（Langfuse、Arize Phoenix、任意 OpenTelemetry 导出，无需改代码），从症状回溯到致错步骤，给出根因、证据与责任判定（agent 或用户），生成可粘贴的 AI stack trace；并从断点处带修复回放运行、重复三次验证修复有效。诊断以规则优先、可不依赖 LLM，可选低成本 LLM judge 提升准确率。提供 Python/TypeScript SDK（零依赖）与自托管服务器，一行代码接入 13 个框架；单进程 SQLite 起步，可扩展到 Postgres/ClickHouse/Kafka 部署。限制：回放需用 SDK 记录的运行；在公开 Who&When 基准上首猜准确率 42.9%（带 judge），作者提示首猜错误概率仍高于正确。
+Tracedown 是 agent 运行的根因诊断层：从 Langfuse、Arize Phoenix 或任意 OTLP 导出导入失败 trace，回溯到引发失败的步骤并给出证据与责任判定；支持从断点用修复重放并三次验证修复有效，输出 AI stack trace。诊断默认基于规则，可不依赖 LLM；另提供可选 LLM judge 与 Python/TypeScript SDK、13 个框架的一行接入。Apache-2.0，自托管，从 SQLite 单进程扩展到 Postgres/ClickHouse/Kafka 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 从症状回溯致错步骤，输出根因、证据与责任判定
-- 从断点带修复回放运行并三次验证（tdn.try_fixes，检查期间工具不真实执行）
-- 诊断规则优先、无需 LLM 即可运行，LLM judge 可选
-- 导入 Langfuse/Phoenix/OTLP 既有轨迹无需改代码；13 框架一行接入
+- 回溯失败 trace 到根因步骤，输出证据、责任判定与 AI stack trace
+- 从断点重放修复并三次验证（tdn.try_fixes），重放期间不真实执行工具
+- 诊断规则优先，无 LLM 也可运行；可选 LLM judge
+- 在公开人工标注基准（Who&When、τ-bench）上发布准确率数据
 
 ## 适用场景
 
-- 客服 agent 给出错误金额时定位是哪一步的过期文档导致
-- agent 静默失败（日期格式错误、过期检索、循环烧调用）后拿到可粘贴 issue 的失败堆栈
-- 在部署修复前回放验证问题消失且无新问题
-- 把失败按根因聚合成事件并接入 Slack/PagerDuty/GitHub 告警
+- 排查多步 agent 运行中哪一步导致答案错误
+- 将既有 Langfuse/OTel trace 导入做离线诊断
+- 向团队交付 agent 可观测平台，含事故分组与成本统计
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: - **Works with what you have.** Import failed runs from Langfuse, Arize Phoenix or any OpenTelemetry exporter with 
-> L31: - **Runs without an LLM.** Diagnosis is rules first: instant, free and private. An inexpensive LLM judge is optiona
+> L5: Your tracing tool shows what your agent did. Tracedown tells you which step broke it, shows the evidence, suggests a
+> L28: - **Works with what you have.** Import failed runs from Langfuse, Arize Phoenix or any OpenTelemetry exporter with 
+> L105: Beyond single runs, Tracedown checks each claim in an answer against its sources, compares runs across prompt and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8ac4dd3311ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `037fcc5a9221` · [字段定义](../../DATASET.md)*

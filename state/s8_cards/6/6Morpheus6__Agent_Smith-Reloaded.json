@@ -1,1 +1,76 @@
-{"fn": "6Morpheus6/Agent_Smith-Reloaded", "sha": "ad2b37213603", "source": "readme", "identity": {"one_liner": "本地运行的桌面 AI 编码 agent，无需 API key", "review": "基于 Electron 的桌面编码助手，将本地托管的语言模型（7B–35B）接入自主编码流程：读取工作区、生成执行计划、编辑文件、运行 shell 命令并自验证，输出可视化 diff，全部在本机运行。核心机制包括记录每次文件变更的 changeLedger 与一键 Revert All、Git worktree 隔离、路径逃逸拦截与命令黑名单。前置依赖 LM Studio 本地服务器与 Node.js；显存低于 32GB 可用不含编码管线的 Agent Smith Resurrected 版本。", "highlights": ["自主 Code Mode 多轮 agent 循环：Explore→Plan→Write→Verify 阶段门", "changeLedger 记录每次文件变更，支持字节级一键 Revert All", "Git worktree 隔离运行有风险的构建", "内置 all-MiniLM-L6-v2 嵌入模型在 CPU 上进程内运行"], "use_cases": ["断网环境下让本地模型自主完成模块编写与 bug 修复", "修改代码后逐条审查 diff，不满意一键整体回滚", "通过手机扫码在局域网/隧道远程监控构建进程并下载主机文件"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["编码助手", "本地LLM", "agentic-workflow", "桌面应用"], "domain": "开发工具/AI 编码助手", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L28: **Agent Smith reloaded** is an elite desktop developer's cockpit that transforms locally hosted language models (7B–35B)", "L39: * **🛠️ Autonomous \"Code Mode\":** A dedicated multi-turn agent loop that plans, implements, self-corrects, and validates "], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-21", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "6Morpheus6/Agent_Smith-Reloaded",
+ "sha": "ad2b37213603",
+ "source": "readme",
+ "identity": {
+  "one_liner": "本地运行的桌面 AI 编码 agent，无需 API key",
+  "review": "基于 Electron 的桌面编码助手，将本地托管的语言模型（7B–35B）接入自主编码流程：读取工作区、生成执行计划、编辑文件、运行 shell 命令并自验证，输出可视化 diff，全部在本机运行。核心机制包括记录每次文件变更的 changeLedger 与一键 Revert All、Git worktree 隔离、路径逃逸拦截与命令黑名单。前置依赖 LM Studio 本地服务器与 Node.js；显存低于 32GB 可用不含编码管线的 Agent Smith Resurrected 版本。",
+  "highlights": [
+   "自主 Code Mode 多轮 agent 循环：Explore→Plan→Write→Verify 阶段门",
+   "changeLedger 记录每次文件变更，支持字节级一键 Revert All",
+   "Git worktree 隔离运行有风险的构建",
+   "内置 all-MiniLM-L6-v2 嵌入模型在 CPU 上进程内运行"
+  ],
+  "use_cases": [
+   "断网环境下让本地模型自主完成模块编写与 bug 修复",
+   "修改代码后逐条审查 diff，不满意一键整体回滚",
+   "通过手机扫码在局域网/隧道远程监控构建进程并下载主机文件"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "编码助手",
+   "本地LLM",
+   "agentic-workflow",
+   "桌面应用"
+  ],
+  "domain": "编码与开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "coding-agent"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L28: **Agent Smith reloaded** is an elite desktop developer's cockpit that transforms locally hosted language models (7B–35B)",
+   "L39: * **🛠️ Autonomous \"Code Mode\":** A dedicated multi-turn agent loop that plans, implements, self-corrects, and validates "
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-21",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

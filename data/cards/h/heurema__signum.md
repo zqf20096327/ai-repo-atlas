@@ -2,9 +2,9 @@
 
 ⭐ 18 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/heurema/signum) · 个人维护
 
-**面向 agentic 开发流程的合约式审查与证明门禁（Claude Code 插件）**
+**Codex 插件：跨会话保留项目决策并转化为可验证契约**
 
-Signum 是一个以合约为先的证明门禁：把任务转化为经过审查的合约（CONTRACT），按合约执行（EXECUTE），审计确定性与模型辅助的证据（AUDIT），并打包人类和 CI 可检查的证明包（PACK）。以 Claude Code 插件形式安装，也提供 Codex App 插件元数据；提供 /signum 命令面、契约产物目录与 GitHub Actions 门禁模板（proofpack 决策映射为退出码）。自身定位为实验性基线，非生产认证系统。依赖本地 bash/git/jq/python3 工具链。
+Signum 是 OpenAI Codex 的插件，将对话中达成一致的决策记录到项目目录的日志文件（.signum/state.json、delivery.json），使新会话可读取既有决策及其来源。对较大变更，它生成带文件边界与检查项的契约，由用户审阅并决定是否接受。核心运行于 POSIX 与 Python 3.9+，仅用标准库；通过 Codex 插件市场安装，可选 Rust 工作流扩展（需 Rust 1.85+）。早期含 Claude 命令的版本存档于 archive/v1。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@ Signum 是一个以合约为先的证明门禁：把任务转化为经过审查�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CONTRACT → EXECUTE → AUDIT → PACK 四阶段流水线
-- proofpack 决策映射 CI 退出码（0/1/78）并可上传产物、评论 PR
-- 同时提供 Claude Code 与 Codex App 两种插件安装途径
-- 契约产物包含 contract.json、combined.patch、audit_summary.json、proofpack.json
+- 决策与来源持久化于项目目录，新会话可查询
+- 变更契约定界文件范围并附带检查项，需用户确认接受
+- 经 codex plugin marketplace 安装，提供桌面端设置流程
+- 核心仅依赖 Python 3.9+ 标准库，POSIX 运行
 
 ## 适用场景
 
-- 在 agentic 编码变更合入前生成可审查的证据包
-- 在 CI 中以门禁阻塞或转人工审查高风险变更
-- 为项目引导 /signum:init 上下文与 harness 文档
+- 在多个 Codex 会话间延续项目的决策记录
+- 让大改动先经契约与检查再由我确认接受
+- 迁移项目时保留决策日志与验收证据
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Signum is a contract-first proof gate for agentic software changes: it turns a task into a reviewed contract, execut
-> L37: For Claude Code, install the plugin from the Emporium marketplace:
+> L5: Signum keeps project decisions in the project. Agree on a rule in one Codex chat, then open another in the same fold
+> L7: For a substantial change, Signum carries that decision into a contract with a file boundary and a check. You review 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `268dc3770524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fefc87987416` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/zann06/AksesAI) · [官网](https://www.akses-ai.my.id) · 个人维护
 
-**印尼社区维护的免费/低价 AI 资源目录（免费 API、token 价格等）**
+**面向印尼用户的免费/低价 AI 资源人工核验目录**
 
-社区贡献、人工验证的 AI 资源信息目录网站：收录免费 API/token、free tier、按 token 计价、开放权重模型、免费工具与托管信息，每个条目须有至少一个官方来源并经人工审核后发布，且每 90 天定期复审。平台按角色分工（贡献者/审核者/ moderator/管理员），声明非任何 AI 提供商附属，应用内无 AI/chatbot 功能。技术栈为 Next.js 16 + TypeScript + Supabase（PostgreSQL、RLS、GitHub OAuth），通过 git clone 源码与 Supabase 本地栈运行。
+AksesAI 是一个社区维护、人工核验的 AI 资源目录，收录免费 API/token 额度、free tier、每 token 价格、开放权重模型、免费工具与托管等信息，每条条目须附至少一个官方来源并经人工审核后发布。平台本身不含 AI 功能，无需任何 AI API key；功能包括全文搜索与筛选、价格变更历史、贡献者表单与多级审核流程（reviewer/moderator/admin 角色），并声明与任何 provider 无关联、不保证额度持续可用。技术栈为 Next.js 16 + Supabase，可自部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 条目须附至少一个官方来源并经人工验证，90 天定期复审
-- 全文检索（ts_rank）、分类/状态过滤与价格变更历史
-- 角色分工与审核流程：30 分钟认领队列、不可审核自己提交、不可变审计日志
-- 数据库 schema 与迁移公开，全表启用 RLS
+- 每条条目须有官方来源链接并经人工核验，90 天周期性复验
+- 记录每条目的额度、准入条件、价格与价格变更历史
+- GitHub 登录贡献 + 30 分钟认领制审核队列 + 不可变审计日志
+- 应用内不含 AI/chatbot，不要求任何 AI API key
 
 ## 适用场景
 
-- 查找免费或低价的 AI API、free tier 与开放权重模型信息
-- 比较各 provider 的按 token 计价
-- 作为社区贡献者提交并审核 AI 资源条目
+- 查找还有免费额度可用的 AI provider 及其限制
+- 查看某模型 API 的每 token 价格与是否需信用卡
+- 以贡献者身份提交或纠错 AI 资源信息
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Direktori info gratis & murah seputar AI, dari komunitas, dengan sumber yang bisa diperiksa.**
-> L16: API/token gratis, free tier, harga per token, model open-weight, tool gratis, dan hosting gratis — setiap entri waj
-> L104: Tanpa AI/chatbot di dalam aplikasi — tidak memerlukan API key AI apa pun.
+> L23: API/token gratis, free tier, harga per token, model open-weight, tool gratis, dan hosting gratis — setiap entri waj
+> L34: AksesAI adalah **direktori** info AI gratis dan murah untuk pengguna Indonesia. Isinya menjawab satu pertanyaan yan
+> L131: Tanpa AI/chatbot di dalam aplikasi — tidak memerlukan API key AI apa pun.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `d1dc0021b789` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6a88ab7fc59a` · [字段定义](../../DATASET.md)*

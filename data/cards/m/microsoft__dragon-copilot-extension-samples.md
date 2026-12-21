@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/dragon-copilot-extension-samples) · 组织维护
 
-**为 Dragon Copilot 开发扩展与临床连接器的示例和 CLI 工具集**
+**为开发者构建 Dragon Copilot 扩展提供示例与 CLI 工具**
 
-Microsoft 维护的 Dragon Copilot 产品家族扩展开发资源库：包含 Physician Workflow、Radiologists Workflow 两类扩展示例与最佳实践，以及对接 EHR 与企业 API 的 Clinical Application Connector 文档；提供 dragon-copilot CLI 用于初始化、生成、校验和打包扩展与连接器；各产品配独立 QUICKSTART 指南，从开发环境搭建到在 Dragon Copilot 内测试。面向为医疗场景集成该产品的开发者与合作伙伴，MIT 许可。
+微软 Dragon Copilot 产品家族的扩展开发示例仓库，包含共享平台认证文档、Physician Workflow 与 Radiologists Workflow 两类示例工程及最佳实践、OpenAPI/Copilot Studio 会话工具定义（manifest schema 0.4.0-preview.2，Public Preview）、面向 EHR 与企业 API 集成的 Clinical Application Connector 文档，以及一个用于初始化、生成、校验和打包扩展与 Connector 的 CLI 工具（dragon-copilot 命令）。通过 git clone 获取仓库后按产品线阅读对应 QUICKSTART 指南。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Microsoft 维护的 Dragon Copilot 产品家族扩展开发资源库：包含 Ph
 
 ## 能力要点
 
-- Physician/Radiologists Workflow 扩展示例与最佳实践
-- Clinical Application Connector 文档用于 EHR 与企业 API 集成
-- dragon-copilot CLI 支持 init/generate/validate/package 命令
-- 每个产品配端到端 QUICKSTART 指南
+- CLI 支持 init/generate/validate/package 三条产品线命令
+- 提供 Physician、Radiologists、Connector 三类示例工作流
+- Physician 会话工具支持 OpenAPI 与 Copilot Studio 两种形式
+- 包含面向 EHR 与企业 API 的集成连接器文档
 
 ## 适用场景
 
 - 为 Dragon Copilot 开发自定义临床数据处理扩展
-- 构建放射报告质量检查扩展
-- 将 Dragon Copilot 对接院内 EHR 等外部临床系统
+- 将 Dragon Copilot 接入外部临床系统（EHR）
+- 开发分析放射报告并返回质量检查建议的扩展
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:医疗/扩展开发工具
 
 ## 证据(README 行号)
 
 > L3: Welcome! This repository contains sample code, models, OpenAPI specs, and developer tools for building extensions ac
-> L17: - CLI `tools` to initialize & package both **Extensions** and **Clinical Application Connectors**
-> L50: ### Dragon Copilot CLI
+> L53: CLI to easily generate manifests and package integrations for publishing or upload. The CLI supports extensions for
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7fb73a01b9be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `57bf0af96809` · [字段定义](../../DATASET.md)*

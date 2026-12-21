@@ -2,15 +2,15 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
 
-**单文件 CPU 一分钟内跑通的 PyTorch 深度学习教学实验集**
+**单文件 CPU 深度学习实验集，一分钟复现算法原理**
 
-每个实验封装为单个 Python 文件，包含运行命令、设置与训练循环，覆盖 3D 高斯溅射、CLIP、U-Net、DQN、TinyVLM、Tiny GPT、MNIST 分类、DDPM/Flow Matching、关键词-spotting、ASR/TTS、Wan 2.1 微调等主题。六个实验安装后离线在 CPU 上完成训练与评估，默认每个运行使用 1–2 CPU 线程。通过 launcher=mp/Ray/torchrun 支持多 GPU DDP 扩展。含浏览器端 TinyVLM 演示（131K 参数，无需登录），提供英文与中文文档。
+以单 Python 文件组织的 PyTorch 实验集合，覆盖 CLIP、3D 高斯泼溅、U-Net、DQN、TinyVLM、Tiny GPT、MNIST、DDPM/Flow Matching 等主题，每个文件包含运行命令、设置与训练循环；六个核心实验安装后在 CPU 上离线训练与评估，默认运行约 8–35 秒。附 TinyVLM 浏览器本地演示与按主题组织的学习路径；同一文件可经 torchrun/DDP 扩展到多 CUDA GPU。MIT 许可，捆绑的 MiniMind 代码为 Apache 2.0；DQN 实验需额外安装 tinyexp[rl]。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 六个离线实验在 CPU 上完成训练与评估（3D 溅射 10s、TinyVLM 25s、Tiny GPT 35s）
-- 单 Python 文件封装运行命令、设置与训练循环
-- 通过 Ray 或 torchrun 从 CPU 扩展到多 CUDA GPU
-- 浏览器端 TinyVLM 演示，无需登录或安装
+- 6 个 CPU 实验安装后离线运行，单次默认运行 8–35 秒
+- 单 Python 文件包含命令、设置与训练循环，可本地编辑
+- 同一实验文件经 torchrun/DDP 扩展到多 GPU（需 CUDA 版 PyTorch）
+- TinyVLM 模型可在浏览器本地运行，无需登录或安装
 
 ## 适用场景
 
-- 在 CPU 上快速复现并修改深度学习算法实验
-- 通过改变单一设置（如零学习率）观察模型行为变化
-- 从单机 CPU 逐步过渡到多 GPU 分布式训练练习
+- 通过动手改参数理解高斯泼溅、DDPM、CLIP 等算法行为
+- 在无 GPU 的笔记本上快速跑通深度学习实验
+- 按主题学习路径（视觉、语言、RL、图像生成）安排教学
+- 在 CPU 验证想法后再迁移到多卡训练
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Single-file PyTorch experiments to understand deep learning algorithms and test your own ideas.
-> L33: All six train and evaluate offline after installation from `dev`. DQN needs the `rl` extra. Times cover one default
+> L7:  Single-file PyTorch experiments to understand deep learning algorithms and test your own ideas.
+> L9:  6 CPU experiments ·
+> L31: Open any experiment in the first column. One Python file holds the run commands, settings and training loop. Some e
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `54bb3733c6e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1f23d62d676e` · [字段定义](../../DATASET.md)*

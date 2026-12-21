@@ -2,15 +2,15 @@
 
 ⭐ 34 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
 
-**iPhone 端遥控器：查看、对话并停止 Mac 上的 AI agent**
+**iPhone 端远程查看、对话与停止 Mac 上 coding agent 的工具**
 
-由 Swift 编写的 iOS/macOS 双端应用：通过 Wi-Fi 或 USB 将 Mac 桌面镜像到 iPhone，支持触摸与键盘接管控制，可通过 AirPods 语音与 agent（Skydive）对话并发送停止指令；配合 Freefall 与本地 Ollama 模型可预览动作而不执行。仅提供源码 alpha 版，需 macOS 14+、iOS 16.4+、Xcode、XcodeGen 与 Apple 账号自行编译安装，免费个人签名证书的 iPhone 安装每七天需续签。系 MeowDisplay 的 GPL-3.0 分支。
+Moonlid 提供 Mac 与 iPhone 之间的远程控制通道：iPhone 上可镜像 Mac 桌面、触控与键盘操作，按住 Talk 通过 AirPods 与 Mac 上的 Skydive agent 对话，并接收 Claude Code 等需要人工介入时的提醒。源码 alpha 形式发布，需 Apple silicon Mac、iOS 16.4+ iPhone、Xcode 与 XcodeGen 从源码编译安装；免费开发者签名七天过期需续签。是 MeowDisplay 的 GPL-3.0 fork。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Wi-Fi 或 USB 镜像 Mac 桌面并在 iPhone 触摸/键盘接管
-- AirPods 语音对话 agent，支持远程停止任务
-- Freefall+Ollama 本地模型可预览 agent 动作不执行
-- 合盖延展模式：Mac 合盖后由 iPhone 显示屏接管窗口
+- iPhone 端镜像与控制 Mac 桌面（触控、键盘）
+- 按住 Talk 通过 AirPods 与 Mac 上的 agent 语音对话
+- Claude Code 需要介入或完成时向 iPhone 推送提醒
+- 配合 Ollama 本地模型可预览 agent 动作而不执行
 
 ## 适用场景
 
-- 离开 Mac 时用 iPhone 监视并控制正在跑的编码 agent
-- 通过语音向 agent 下达指令或中途打断
-- 合盖场景下把 agent 窗口移到 iPhone 上继续观察
+- 离开 Mac 时从 iPhone 监看并操作 coding agent
+- 通过语音向 Mac 上的 agent 下达任务或打断
+- 合盖状态下保持 agent 运行并在 iPhone 上查看窗口
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4:  Control your Mac’s AI agent from your iPhone.
-> L16: Moonlid is a source-only alpha. You’ll need a Mac (macOS 14+), an iPhone (iOS 16.4+), a USB cable, Xcode 27.1 or la
-> L49: 3. Open the agent tray. **Manual Desktop** gives you direct control. Choose **Skydive** if you have it enabled in C
+> L4:  See and control your Mac from your iPhone.
+> L18: Moonlid is a source-only alpha. You’ll need a Mac with Apple silicon (macOS 14+), an iPhone (iOS 16.4+), a USB cabl
+> L51: 3. Open the agent tray. **Manual desktop** gives you direct control. Choose **Skydive** if it's set up in ChatGPT o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a269471000e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ed3ccfaa2524` · [字段定义](../../DATASET.md)*

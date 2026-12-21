@@ -2,9 +2,9 @@
 
 ⭐ 19 · Objective-C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
 
-**在 24GB Apple Silicon Mac 上本地运行 Qwen4-35B-A3B**
+**在 16–128 GB Mac 上本地运行 Qwen4-35B-A3B 的推理引擎**
 
-基于 llama.cpp 的推理引擎扩展：将常用 MoE 专家权重常驻 Metal 缓存，其余专家按需从 SSD 读取，从而在 24GB 统一内存的 Mac 上运行约 32GB 的 Qwen4-35B-A3B GGUF 模型，支持最长 256K 上下文与原生 MTP-3 推测解码。提供 Python 启动器封装 doctor/install/plan/run/serve/bench 等子命令，并暴露 OpenAI 兼容 API 与浏览器聊天页面。目前仅 Qwen4-35B-A3B UD-IQ4_XS 在 24GB M4 Pro 上做过实测；服务默认仅监听本机且无身份验证。
+基于 llama.cpp 打补丁构建的 Apple Silicon 本地推理引擎，专注 Qwen4-35B-A3B 单一模型：高频 MoE 专家常驻 Metal 显存，冷门专家经 F_NOCACHE 从 SSD 按需读取，配两级 SSD 前缀缓存与运行时不重启的热缩/扩容内存守护。启动器仅依赖 Python 3.9+ 标准库，提供 OpenAI 兼容接口、Anthropic /v1/messages 端点与浏览器聊天界面，按统一内存自动规划量化、上下文与专家分配。仅官方支持该单一模型，其他 GGUF 为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SSD offloading：常用 MoE 专家常驻 Metal，其余按需从 SSD 读取
-- 支持 256K 上下文与原生 MTP-3 推测解码，按统一内存自动生成配置方案
-- 提供 OpenAI 兼容本地 API（默认端口 8080）与浏览器聊天界面
-- 自动配置/预览/校准/测速等子命令覆盖使用全流程
+- 基于 llama.cpp 的补丁引擎：MoE 专家 Metal 常驻 + SSD 按需流式读取
+- 256K 上下文窗口与两级 SSD 前缀缓存
+- 运行中 98.77 ms 内热缩 3.93 GiB 内存、无重启弹性扩容（Patch 14–15）
+- 同时暴露 OpenAI 兼容 /v1/chat/completions 与 Anthropic /v1/messages API
 
 ## 适用场景
 
-- 在 24GB 内存的 Mac 上本地运行 30B 级 MoE 模型
-- 给本地编程助手或浏览器应用接一个 OpenAI 兼容的本地推理服务
-- 在长文档场景下处理 20 万+ token 的输入窗口
+- 在 24 GB 内存的 Mac 上本地运行 32 GB 级大模型
+- 给 Claude Code 等客户端提供本地 OpenAI/Anthropic 兼容 API
+- 长上下文（256K）代码与文档处理任务
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **在 24 GB 内存的 Mac 上本地运行千问 Qwen4-35B-A3B。** 实测的 GGUF 模型约占 32 GB 磁盘空间。MacFlash 基于 llama.cpp，把常用的 MoE 专家留在 Metal 缓存里，其余
-> L58: ## 本地服务（OpenAI 兼容 API）
-> L135: **Run Qwen4-35B-A3B locally on a 24 GB Mac.** The tested GGUF takes 32 GB on disk. MacFlash extends llama.cpp to c
+> L11: MacFlash 当前专注于把 **Qwen4-35B-A3B** 在 Apple Silicon（16 GB – 128 GB）上的显存占用与生成速度做到极致。启动器仅依赖 Python 3.9+ 标准库，直接暴露 OpenAI
+> L61: `./macflash serve` 直接启动经过 Patch 1–15 优化的 `llama-server`，并在后台挂载轻量级 Patch 14–15 弹性内存守护线程（可用 `--no-elastic` 关闭），零跳转发、低
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d0ad076c2d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `284006caad4d` · [字段定义](../../DATASET.md)*

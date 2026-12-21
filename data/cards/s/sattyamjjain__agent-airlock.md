@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://airlock.sattyamjjain.in) · 个人维护
 
-**AI agent 工具调用的类型校验与契约层库**
+**给 AI agent 工具调用加参数校验与安全防护的 Python 库**
 
-以装饰器形式在进程内为 AI agent 工具调用建立契约：默认执行 Pydantic V2 严格模式参数校验、剥离签名外的幽灵参数、返回带 fix_hints 的结构化错误供模型自愈重试；可选 RBAC、速率限制、路径与网络出口校验、PII/密钥掩码、JSON-Lines 审计日志及多后端沙箱执行。为 LangChain、LangGraph、OpenAI Agents SDK 等 19 个框架提供适配器模块，亦可用于 MCP 服务器。Python 3.11+，Apache 2.0 许可。
+以装饰器形式在进程内检查 AI agent 的每次工具调用：Pydantic V2 严格模式校验参数、剥离未声明的幽灵参数，拒绝时返回带 fix_hints 的结构化错误供模型重试。内置 RBAC、速率限制、文件路径校验、网络出口控制、PII 掩蔽、审计日志及 MCP 相关 CVE 防护等层级，另有不可逆动作审批（人工确认、审批台账、EffectGuard 防重复执行）。支持 19 个框架的适配器模块，Python 3.11+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- @Airlock() 单装饰器接入，严格模式校验 + ghost-argument 剥离 + 自愈重试提示
-- 授权层提供 RBAC、令牌桶限流、时间窗口与按模型档位的成本预算
-- 输出消毒含 PII 与已知密钥掩码、输出截断与 JSON-Lines 审计日志
-- 为 LangChain、LangGraph、OpenAI Agents SDK、PydanticAI 等 19 个框架提供适配器
+- 一个装饰器接入：严格模式校验、幽灵参数剥离、带 fix_hints 的自愈重试
+- 分层防护：验证/授权/隔离/脱敏/MCP CVE 防护
+- 沙箱执行支持 E2B、Docker、Modal 与本地后端
+- 为 19 个框架提供 23 个适配器模块（LangChain、OpenAI Agents SDK、Anthropic 等）
 
 ## 适用场景
 
-- 给 agent 工具函数加参数校验，拦截模型发来的错误类型与多余参数
-- 对 MCP 服务器的工具调用做注入防护与安全策略控制
-- 在 LLM 调用敏感工具（如资金转账）前接入人工审批与一次性执行守卫
+- 拦截模型发送的错误类型或伪造参数的工具调用
+- 为 MCP server 防护 shell/安装器参数注入与已知 CVE
+- 对高风险工具调用加入人工审批与防重复执行保障
+- 对工具输出做 PII/密钥掩蔽并留存审计日志
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: ### An in-process contract layer for AI agent tool calls
-> L62: The decorator runs a fixed sequence of gates before your function and sanitises after it.
-> L199: **Adapter-shipped (23)** modules for 19 frameworks: LangChain (`integrations/langchain.py`),
+> L44: @Airlock()
+> L198: **Adapter-shipped (23)** modules for 19 frameworks: LangChain (`integrations/langchain.py`),
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `78c727b164a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e4629d868258` · [字段定义](../../DATASET.md)*

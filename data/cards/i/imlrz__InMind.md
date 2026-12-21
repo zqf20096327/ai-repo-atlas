@@ -2,16 +2,16 @@
 
 ⭐ 19 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/imlrz/InMind) · 组织维护
 
-**面向长记忆 agent 的 125 任务评测基准**
+**评测长期记忆 agent 隐式关联盲区的 125 任务基准**
 
-InMind 是一个评测长期记忆 agent 的基准数据集：检验 agent 能否在后续查询仅通过世界知识与某条用户事实间接关联时，正确调用该事实（即“隐式关联盲点”）。125 个任务、10 个领域、全合成用户事实，每任务包含直接回忆查询与语义距离较远的应用查询配对，以分离存储、检索、路由与端到端记忆使用等失败原因。数据以 JSON Lines 格式提供并附 JSON Schema，仓库含评测脚本、judge 提示词、agent 技能清单与 arXiv 论文；基线适配器与仓库许可证尚在路线图中未完成。
+InMind 是一个 125 任务的英文基准数据集，用于检验长期记忆 agent 能否在查询与已存用户事实仅通过世界知识间接关联时正确应用该事实。每个任务由一条合成个人事实配对直接召回查询与语义距离较远的应用查询，形成四种测量（朴素召回、上下文对照、目标召回、应用）以区分存储、检索路由、推理与端到端失败。数据为 JSON Lines 并附 JSON Schema，仓库提供固定 LongMemEval-s 背景轨迹、中位注入流程、判分提示词、校验脚本与面向编码 agent 的技能清单。基准规模较小、以诊断为目的，用户事实全部为合成数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | CC-BY-4.0 |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ InMind 是一个评测长期记忆 agent 的基准数据集：检验 agent 能�
 
 ## 能力要点
 
-- 125 任务、10 领域，用户事实全部合成
-- 直接/间接查询配对设计，分离存储、检索、路由、应用四类失败
-- 含固定 LongMemEval-s 背景轨迹、middle-injection 工具与 judge 提示词
-- 提供 coding agent 可执行的 SKILL.md 集成清单
+- 125 个任务覆盖 10 个领域，配对直接/间接查询分离失败原因
+- 提供固定的 LongMemEval-s 背景轨迹与中位注入构建工具
+- 四段式基准版本规范指明何种变更需重建记忆或重打分
+- 附带 SKILL.md 供编码 agent 执行评测清单
 
 ## 适用场景
 
-- 评测我的记忆系统的隐式关联检索能力
-- 诊断错误回答究竟出在存储、检索还是路由环节
-- 在研究中引用该基准对比记忆系统表现
+- 评测自研记忆系统在间接关联查询下的表现
+- 区分记忆系统的存储失败与检索路由失败
+- 作为向量、图、agentic、混合记忆系统的对照评测集
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ InMind 是一个评测长期记忆 agent 的基准数据集：检验 agent 能�
 ## 证据(README 行号)
 
 > L8: InMind is a 125-task benchmark for evaluating whether long-term-memory agents can apply a previously stated user fac
-> L74: ```bash
-> L77: wc -l benchmark/dataset/inmind.jsonl
+> L44: |Tasks|125|
+> L94: The repository includes the fixed LongMemEval-s background trace used in the paper, the canonical middle-injection 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `a4fef1504f58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `12ef885f075b` · [字段定义](../../DATASET.md)*

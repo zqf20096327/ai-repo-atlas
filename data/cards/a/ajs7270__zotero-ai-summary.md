@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ajs7270/zotero-ai-summary) · [官网]( https://github.com/ajs7270/zotero-ai-summary/releases/latest) · 个人维护
 
-**Zotero 插件+AI CLI 技能：把 AI 论文笔记存为 Zotero 子笔记**
+**把 AI 阅读论文的产出保存为 Zotero 子笔记的插件与技能**
 
-由本地 Zotero 插件与两个 AI-CLI 技能（summary / pinpoint-lesson）组成：插件在 localhost:23119 暴露小 HTTP API，技能安装到 Claude Code、Codex CLI、Gemini CLI 的技能目录后，由 agent 从 PDF 提取证据、生成含图表/公式/高亮的 Markdown 笔记，发送到插件端点保存为 Zotero 条目下的子笔记。面向已使用 Zotero 的科研人员。需 Poppler 与 Python 3，插件要求 Zotero 9.0+；README 提示向云端模型发送 PDF 的隐私风险。提供交互式安装脚本与手动安装方式。
+由一个本地 Zotero 插件和两个 AI-CLI 技能（summary、pinpoint-lesson）组成：插件在 localhost:23119 暴露 HTTP API，技能由 Codex、Claude Code、Gemini CLI、Google Antigravity 调用，从 PDF 抽取证据并生成含图表、数学公式与背景高亮的 Markdown 笔记，注册为对应 Zotero 条目的子笔记。按标题/引用键查找论文需另接 Zotero MCP 服务器，安装器不负责配置该连接；不支持群组文库；插件要求 Zotero 9.0+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- summary 与 pinpoint-lesson 两种深度笔记技能，支持指定输出语言
-- 提取 PDF 栅格图并渲染矢量页，LaTeX 转 Zotero KaTeX
-- 同一技能可安装到 Claude Code / Codex CLI / Gemini CLI
-- 插件自包含，内置 markdown-it 14.x，无需额外伴侣插件或 Web API 凭证
+- 两个技能：速览式 summary 与含数学推导、测验的 pinpoint-lesson
+- 笔记保存为 Zotero 子笔记，含图像抽取（pdfimages/pdftoppm）与 KaTeX 数学渲染
+- 同一套技能可安装到 Claude Code、Codex、Gemini CLI、Antigravity 四个客户端
+- 插件自包含，内嵌 markdown-it 14.x，无需 Web API 凭据
 
 ## 适用场景
 
-- 让 AI CLI 读论文并生成结构化摘要存进 Zotero
-- 把精读产出沉淀为含数学推导与测验的长篇课程笔记
-- 通过引用键或标题在 Zotero 中定位论文并追加子笔记
+- 让 AI 助手读完论文后把摘要直接存进我的 Zotero 文库
+- 为论文生成带数学推导和自测题的深度学习笔记
+- 用不同高亮颜色标注核心论点、局限与结论
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L10: **AI Summary for Zotero** turns AI-assisted paper reading into structured Zotero child notes. A local Zotero plugin
-> L62: |1. Skills|`summary` and `pinpoint-lesson` are copied into your selected AI CLI skill directories.|
-> L123: - **Portable skills.** The same skills install into Claude Code, OpenAI Codex CLI, and Google Gemini CLI.
+> L12: It is built for researchers who already use Zotero and want their AI agent's paper-reading output to become durable
+> L42: The agent extracts evidence from the PDF, drafts the Markdown note from the selected skill, and sends it to `localh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f25a36a04239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f2c11365e85f` · [字段定义](../../DATASET.md)*

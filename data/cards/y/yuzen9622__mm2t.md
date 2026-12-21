@@ -2,9 +2,9 @@
 
 ⭐ 26 · Swift · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/yuzen9622/mm2t) · [官网](https://mm2t.yuzen.dev/en) · 个人维护 · 中文 README
 
-**macOS 菜单栏会议录音器：本地说话人识别与 AI 会议纪要**
+**macOS 菜单栏会议录音与转写摘要工具**
 
-运行于 macOS 菜单栏的会议录音应用，无机器人加入会议、不录屏，支持 Google Meet、Teams、Zoom、Webex 的会议检测与自动起停录制。在线会议将麦克风与远端音频分轨保存，说话人识别在本机运行，可保存声纹复用。转录后生成逐字稿、清洗稿、按人要点与含时间戳的摘要四种视图，支持 Markdown 编辑与导出 docx。各环节可选用本地模型、订阅云服务或自备 API key；另提供可 Docker 部署的自托管转录服务器（faster-whisper + Breeze-ASR-25）。
+常驻 macOS 菜单栏的会议记录应用：检测 Google Meet/Teams/Zoom/Webex 会议并自动录制系统音频，不加入机器人、不录屏。会后生成分说话人转写、清理转写、按人要点与带时间戳的摘要四类视图；说话人识别与声纹匹配在本机运行。转写与摘要可分别选择本地模型、云服务或自托管转写服务器（faster-whisper 运行 Breeze-ASR-25，提供 Docker 镜像），API key 存于 macOS Keychain。AGPL-3.0 许可，支持 Standard/Pro 订阅协作房间。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地说话人识别与声纹保存，录音存储在本机
-- 转录后生成四种视图：逐字稿/清洗稿/按人要点/含时间戳摘要
-- 本地模型、mm2t 云计划、自备 key、自托管服务器四种服务来源可选
-- 自托管转录服务器基于 faster-whisper，提供 Docker 镜像
+- 无机器人入会：本机录制，支持 Meet/Teams/Zoom/Webex 自动检测与结束倒计时
+- 本地说话人识别与可保存声纹，远程与本地音频分轨
+- 四种会后面板：转写/清理转写/按人要点/带时间戳摘要，可导出 .docx
+- 支持自托管转写服务器（NVIDIA GPU + faster-whisper，Docker 镜像）
 
 ## 适用场景
 
-- 录制线上会议并在会后获得带说话人标签的逐字稿
-- 自动生成含决策与行动项的会议摘要
-- 向 AI 助手询问过往会议决定并跳转到引用原文
-- 用自有 GPU 机器自托管转录服务避免按量付费
+- 开会时专注讨论，会后查看带说话人标签的纪要与行动项
+- 向 AI 助手询问过往会议决策并跳转到引用原文
+- 自建 GPU 转写服务器处理台式中文与中英混说
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L14:  A meeting recorder that lives in your Mac's menu bar. Follow live captions during a meeting and review a speaker-l
-> L45: Once transcription finishes, you can read the transcript. Configure a summary model to generate the other three vie
-> L106: |Post-meeting transcription and live captions|ElevenLabs, Grok, Soniox, Microsoft Azure Speech|
+> L60: Your Mac stores recordings, voiceprints, and meeting notes, and matches voiceprints locally. You can choose a servi
+> L120: If you have a machine with an NVIDIA GPU, you can host your own transcription server. Audio travels only between y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `78a72d555c7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d238cbd1210c` · [字段定义](../../DATASET.md)*

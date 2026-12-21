@@ -1,10 +1,10 @@
 # WTHH031230/VASP
 
-⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/WTHH031230/VASP) · [官网](https://wthh031230.github.io/VASP/) · 组织维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/WTHH031230/VASP) · [官网](https://wthh031230.github.io/VASP/) · 组织维护
 
-**科研人员：把论文 PDF 自动生成可打印学术海报的 agent 工具**
+**面向科研人员的论文 PDF 自动生成学术海报的 Agent 工具**
 
-两阶段流程将科学论文 PDF 转为海报：SemParser 用纯文本 LLM 标注文本行角色、确定性 region growing 计算图表边界，产出标准化资产包；VisComposer 经多轮 Playwright DOM 闭环校验完成版面合成，导出 PNG/打印 PDF/可编辑 PPTX。提供 skills/ 目录下两个自包含 SKILL.md 技能包，可在支持技能的编码 agent 中直接使用；另附论文复现 CLI，支持 5 种执行后端与基准评测。复现批量表格需走 CLI 路径。
+VASP 将科学论文 PDF 转为可打印 PDF 海报与可编辑 PPTX。两阶段机制：SemParser 通过文本 LLM 分配行角色并用确定性区域生长计算图边界，生成标准化资产包；VisComposer 基于 Playwright DOM 闭环做多轮版式精修与断言校验。以自包含 SKILL.md Agent Skills 形式嵌入 Claude Code、Codex CLI、Antigravity、Pi、Cursor、OpenCode 等编码代理，另提供 CLI 流水线用于复现论文基准与消融实验，支持 5 种执行后端及 Vertex AI 基准评估。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SemParser 解析 PDF 并经视觉裁剪校验生成资产包
-- VisComposer 基于 Playwright DOM 闭环多轮精修合成海报
-- 两个自包含 Agent Skills 技能包（vasp-semparser/vasp-viscomposer）
-- CLI 支持 pi-api/pi-chatgpt/codex/claude/agy 等 5 种后端
+- 两阶段流水线：SemParser PDF 解析 + VisComposer 闭环版式合成
+- 自包含 SKILL.md 技能包可在多款编码代理中直接使用
+- 导出印刷 PDF 与原生可编辑 PPTX，支持横竖版式与人机交互编辑
+- 随附 948 个人工标注图框与 100 图完整性基准数据
 
 ## 适用场景
 
-- 把自己的论文 PDF 一键生成会议海报（竖版/横版）
-- 导出可编辑 PPTX 后续人工调整海报
-- 复现论文中的海报生成基准与消融实验
+- 把自己的论文 PDF 一键生成会议海报
+- 在 Claude Code/Cursor 等编码代理里调用海报生成技能
+- 复现论文的海报生成基准评测与消融实验
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `模型评测` `文档解析` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L37: - **Drop-In Agent Skills (`PDF → Print PDF + Editable PPTX`):** Both stages are packaged as self-contained `SKILL.m
-> L49: |`skills/vasp-semparser/`|Full SemParser PDF geometry &amp; caption-anchored region-growing engine (`caption_cut`, 
-> L106: Poster generation (`run_vasp.sh`, SemParser, VisComposer) supports 5 backends (`pi-api`, `pi-chatgpt`, `codex`, `c
+> L1: # VASP: Visual-Anchored Agent for Scientific Poster Generation
+> L32: - **[2026-11-26]** `feature` **VASP Agent Skills (`vasp-semparser` & `vasp-viscomposer`)** are open source — drop-i
+> L39: - **Drop-In Agent Skills (`PDF → Print PDF + Editable PPTX`):** Both stages are packaged as self-contained `SKILL.m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `1aa4eddd754a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ab3a01f48dc5` · [字段定义](../../DATASET.md)*

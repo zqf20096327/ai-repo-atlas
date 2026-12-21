@@ -1,10 +1,10 @@
 # casper-vdb/Casper
 
-⭐ 19 · 推送 2026-11-16 · [GitHub](https://github.com/casper-vdb/Casper) · [官网](https://casper-frontend.pages.dev/) · 个人维护
+⭐ 19 · 推送 2026-11-16 · [GitHub](https://github.com/casper-vdb/Casper) · [官网](https://casper-frontend.pages.dev/) · 组织维护
 
-**Rust 编写的向量搜索数据库，面向高负载检索与 RAG 应用**
+**面向 AI/RAG 应用的高性能向量搜索数据库**
 
-以 Rust 实现的向量数据库，提供 HNSW 索引、四种距离度量（Euclidean/L2SQ/Cosine/Inner-Product）与 F32/I8 标量量化，支持单机与 master/replica 集群模式（基于 WAL 的 gRPC 复制，replica 可提升为 master）。对外暴露 HTTP 与 gRPC API，用于集合管理、向量增删改与相似度搜索；提供 Python/Go/Rust 客户端库。README 附带与 Qdrant 的自测基准（特定数据集与硬件配置），当前免费使用需通过 API token 运行。
+用 Rust 编写的向量搜索数据库，提供向量存储、检索与管理，内置 HNSW 索引，支持 Euclidean/L2SQ/Cosine/Inner-Product 距离度量与 f32/i8 标量量化。以二进制发布或 Docker 镜像运行，默认 standalone 模式，可通过 Raft 日志组成全副本集群；通过 REST API（端口 7222）管理集合与搜索，提供 Python/Go/Rust 客户端库。运行需设置 LICENSE_TOKEN 环境变量（README 提供免费 token）。README 以内部基准测试与 Qdrant 对比展示性能数据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- HNSW 索引与 F32/I8 标量量化，四种距离度量
-- master/replica 集群模式，WAL 复制，replica 可提升为 master
-- HTTP & gRPC API，提供 Python/Go/Rust 客户端库
-- 提供 Docker 镜像与 x86_64 Linux 预编译发布包
+- HNSW 索引，支持 4 种距离度量与 f32/i8 量化
+- Raft 集群模式：全副本、任意节点可为主
+- REST API 与 Python/Go/Rust 客户端库
+- README 提供免费 license token
 
 ## 适用场景
 
-- 为 RAG 应用存储和检索大规模向量
-- 构建需要主从复制与读扩展的向量搜索服务
-- 通过 i8 量化降低向量索引的内存占用
+- 为 RAG 应用存储和检索嵌入向量
+- 高并发实时相似度搜索服务
+- 以集群模式部署可扩展的向量检索后端
+- 图像搜索与推荐系统场景的向量检索
 
 ## 场景标签
 
@@ -38,6 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **Casper** is a high-performance Vector Search Database, perfectly suited for high-load search systems and AI applic
+> L9: Casper is built using Rust 🦀 for performance and reliability. Casper clients Python • Go • Rust
+> L195: Casper exposes an HTTP API for managing collections, indexing (HNSW), inserts/updates/deletes, and search. For ful
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `50142c110553` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f32a7f32307e` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # arman-jalili/rigorix-oss
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/arman-jalili/rigorix-oss) · [官网](https://rigorix.eu) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/arman-jalili/rigorix-oss) · [官网](https://rigorix.eu) · 组织维护
 
-**AI coding agent 的确定性执行边界：计划审批与审计**
+**AI agent 关键操作的执行边界与审计层**
 
-Rust 实现的 agent 执行治理层：将意图编译为可审查的执行计划，在派发时执行预算/风险门控、绑定意图的单次审批（HMAC 校验，失配即 HALT）、有序步骤序列规则与派发前置条件检查，并将决策记录到分层的防篡改审计链（本地缓存 + 外部锚定账本）。执行路径不含 LLM；Claude Code、Cursor、Copilot、Aider、Codex 等编码 agent 通过 MCP 运行于其内。面向安全、平台与风险团队；明确声明非工作流引擎、非领域系统，验证器以 crates.io/npm/PyPI 开源发布。
+面向安全/平台/风控团队的确定性执行边界：agent 意图编译为可审查的计划图，授权与执行时刻分离，在派发前按操作者策略做风险/预算/序列/前置条件检查，不通过即拒绝执行；每个决策写入 HMAC 签名、哈希链、外部锚定的审计账本。强制路径无 LLM，Rust 实现，verifier 开源发布于 crates.io/npm/PyPI（另有 Go/Java 实现）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 实现的 agent 执行治理层：将意图编译为可审查的执行计�
 
 ## 能力要点
 
-- 审批绑定意图：HMAC-SHA256 单次限时记录，派发前重推导失配即 HALT
-- 有序步骤序列规则与派发前置条件，检测组合性越权（plan-time + 运行时前缀门控）
-- 三层审计证据（账本/投影/缓存），导出凭据经再推导核验而非信任签名
-- 执行路径无 LLM；预算按执行计数并在每次工具调用前评估
+- 计划时与运行时双点的有序序列策略门控（promote/deny）
+- HMAC-SHA256 绑定意图的单一用途、限时人工审批与防重放
+- 三层审计证据（Ledger/Projection/Cache）与重推导验证
+- 派发前外部前置条件检查，https 强制且结果签名
 
 ## 适用场景
 
-- 对会执行支付、迁移或改代码的 agent 施加派发级控制
-- 要求人工审批绑定具体意图并留下可审计证据
-- 拦截单个合规但组合起来越权的操作序列
-- 以离线开源验证器向审计方证明 agent 实际做了什么
+- 在 agent 执行付款、数据库迁移、生产变更前做审批与拦截
+- 向合规审计方提供防篡改的决策证据链
+- 限制 agent 单次运行的调用数、时长与 token 预算
+- 检测多步组合（各自合法但序列构成违规）
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`编码 Agent` `工作流自动化` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: Rigorix is the deterministic execution boundary underneath your agents: it
-> L25: chat with, and it is not a faster autocomplete: `Claude Code`, `Cursor`,
-> L59: The LLM decides *what to generate*. The plan — not the model — decides *what is
+> L17: Rigorix is the deterministic execution boundary underneath your agents: it
+> L24: **allowed** to do and proves what they **did** — with no LLM in the enforcement
+> L30: `Copilot`, `Aider` and `Codex` keep their own loop and plug into Rigorix over MCP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6760a00bcc63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c836e0f8c2f0` · [字段定义](../../DATASET.md)*

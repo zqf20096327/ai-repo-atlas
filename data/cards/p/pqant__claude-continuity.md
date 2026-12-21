@@ -4,7 +4,7 @@
 
 **为 Claude Code 提供零干预会话轮换与监督的 CLI 工具**
 
-cc-continuity 监控 Claude Code 会话的上下文占比，越过阈值时自动完成会话轮换：生成经校验的结构化交接、以 refs/continuity/* 快照 git 树、清空上下文并注入续接提示，替代内置的 /compact 有损压缩。附带可选 watchdog 守护进程（模型服务器健康探测、冻结升级）、ntfy 手机通知、无人值守模式与 lanes 并行任务胶囊。要求 macOS 或 WSL，Python ≥ 3.11、tmux、curl，Claude Code ≥ 2.1.209。
+cc-continuity 是围绕 Claude Code 的会话管理工具：监控上下文占比，达到阈值时自动轮换会话，用结构化且经验证的交接（handoff）替代有损的 /compact 摘要，并通过 refs/continuity/* 快照 git 树而不改动分支或提交。配套可选的 watchdog 守护进程（健康探测、冻结升级、自动重启）与 ntfy 手机推送，提供 needs-human 阻塞机制、无人值守模式（opt-in，跳过权限确认）与 lane 并行工作流。以 Python CLI 形式分发，运行时仅用标准库。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@ cc-continuity 监控 Claude Code 会话的上下文占比，越过阈值时自�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按 55%/62%/72% 阈值自动轮换会话并写结构化交接
-- git 快照走 refs/continuity/* refs，不产生 commit/tag/branch
-- 可选 watchdog 守护进程与 ntfy 生命周期通知
-- needs-human 信号机制标记需人工介入的阻塞点
+- 按上下文阈值自动轮换会话，写入经 sha256 验证的结构化交接
+- git 树经 refs/continuity/* 非侵入式快照，不触碰 commits/tags/branches
+- 可选 watchdog 守护进程与 ntfy 生命周期推送（推送内容脱敏、仅限自配端点）
+- lane 机制支持单仓库多工作流并行互不干扰
 
 ## 适用场景
 
-- 让 agent 长时间跑完一个完整项目而不因上下文满而中断
-- 无人值守运行时手机接收会话生命周期通知
-- 模型服务器崩溃或冻结后恢复长任务运行
+- 让 agent 长时间端到端推进计划项目，不受上下文窗口填满影响
+- 长会话中断（崩溃/睡眠/重启）后用 continue 恢复工作链
+- 无人值守运行时通过 needs-human 信号在关键决策点接入人工
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8f2f15031b4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `328bd433145e` · [字段定义](../../DATASET.md)*

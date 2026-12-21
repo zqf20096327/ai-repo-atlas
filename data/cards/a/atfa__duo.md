@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/atfa/duo) · [官网](https://xduo.dev/) · 个人维护
 
-**协调两个编码 agent 在隔离 Git worktree 中协作与交叉审查的 CLI 工具**
+**让两个编码 agent 对等协作并安全交付 Git 提交的编排工具**
 
-Duo 在同一仓库的两个独立 Git worktree 中运行两个编码 agent（Austin 实现者与 Tony 验证者），提供 Fast/Goal/Step 三种工作流，负责计划共享、交叉审查、验证门禁、Git 证据与安全交付。内置 pi、agy、opencode、codex 四种 agent 驱动，支持插件发现。提供 gotui 仪表盘、手机二维码远程控制（中继仅存密文）、xduo 多实例管理（Linux + tmux）、浏览器终端与 Cloudflare Tunnel。用 Go 编写，跨平台发布二进制。
+Duo 以 Go 编写，通过协调两个编码 agent（Austin 与 Tony）完成编码任务，提供 Fast/Goal/Step/Loop 四种工作流：共享计划、独立工作、交叉评审与联合签署。agent 各自在隔离的 Git worktree 中工作，结果交付回起始分支。运行需 Git 与至少一个受支持的 agent CLI，提供 gotui 仪表盘、二维码远程控制，以及 xduo 多实例管理器（Linux/tmux）。支持 macOS/Linux/Windows 与 Termux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Duo 在同一仓库的两个独立 Git worktree 中运行两个编码 agent（Au
 
 ## 能力要点
 
-- Fast/Goal/Step 三种双 agent 协作工作流，含交叉审查与签核
-- agent 各自运行于隔离 Git worktree，成果交付回起始分支
-- 内置 pi/agy/opencode/codex 四种驱动，另支持插件发现
-- xduo 管理多实例：tmux 会话、浏览器终端、Cloudflare Tunnel
+- 四种协作工作流：Fast/Goal/Step/Loop，含交叉评审与签署门
+- agent 在隔离 Git worktree 中工作，变更经验证门后交付
+- /qrcode 二维码远程控制，中继只存储密文
+- xduo 支持 tmux 多实例管理与浏览器终端（端口 8787）
 
 ## 适用场景
 
-- 让两个编码 agent 独立实现并互相审查同一次提交
-- 通过手机扫码远程跟进任务、切换模式或模型
-- 在多台机器/多项目上并行运行多个 Duo 实例
+- 让两个编码 agent 制定共同计划并交叉评审后交付代码
+- 在队列模式下按步骤推进多个任务并逐步落地
+- 通过手机扫码远程给 agent 下发任务或切换模型
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Duo 在同一仓库的两个独立 Git worktree 中运行两个编码 agent（Au
 ## 证据(README 行号)
 
 > L3: **Two peer coding agents, coordinated in isolated Git worktrees and delivered back to your repository.**
-> L11: Duo owns coordination, verification gates, Git evidence, and safe delivery. Agents work in separate Git worktrees; 
-> L133: Built-in drivers are `pi`, `agy`, `opencode`, and `codex`. Choose one for both agents with `--agent`, or choose ea
+> L26: Duo runs on macOS, Linux (Termux on Android included) and Windows (Windows 10 1809+ or newer, which is where the Co
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `9a21db9b0d44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b55d5d4b5501` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
 
-**LLM 后训练算法库：SFT/奖励模型/PPO/DPO 从零实现**
+**从零实现的 LLM 后训练库：SFT、奖励模型、PPO、DPO**
 
-以 Python 包形式实现语言模型后训练四类算法：SFT、Bradley-Terry 奖励模型、PPO 与 DPO，各含独立 trainer 与 Typer CLI 命令。提供 --tiny 路径在 CPU 上训练内置 tiny Llama，不下载模型；支持 checkpoint 写入与跨进程恢复的一致性校验。DPO 损失与 TRL 1.17.1 做了数值对齐测试。限制：默认 CLI 路径仅覆盖 --tiny，非 tiny 命令退出非零；README 记录尚无 GPU 基准与覆盖率数据，train.py 不可用。
+语言模型后训练代码库，覆盖 SFT、Bradley-Terry 奖励模型、PPO（GAE、clipped 策略损失、逐 token KL 估计器 k1/k2/k3）与 DPO 四种训练流程。提供 4 个 Typer CLI 命令，--tiny 模式用内置 tiny Llama 在 CPU 上训练、不下载模型；非 tiny 路径接受 --model 与 --dataset（如 Qwen2.5-0.5B-Instruct 与 HH-RLHF）。DPO 损失与 TRL 1.17.1 做了数值对齐测试，README 声明仅做 CPU 单元测试、无 GPU 基准。License 为 Apache 2.0，要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SFT、奖励模型、PPO、DPO 四个独立 trainer 与四个 CLI 命令
-- --tiny 路径在 CPU 训练 tiny Llama，不下载模型
-- DPO 损失与 TRL 1.17.1 对齐测试，误差在 1e-6/1e-5 内
-- 支持 checkpoint 写入与跨进程 resume 的权重一致性校验
+- 实现 SFT、奖励模型、PPO、DPO 四条训练管线，含 checkpoint/resume
+- DPO 损失与 TRL 1.17.1 数值对齐（误差在 1e-6 量级）
+- --tiny 路径在 CPU 上训练内置模型，无需下载
+- run.json 记录 git SHA、库版本、设备与数据集等溯源信息
 
 ## 适用场景
 
-- 在 CPU 上学习和验证 RLHF/SFT/DPO 训练流程
-- 对照 TRL 实现核对 DPO/PPO 损失数值行为
-- 基于该代码库继续搭建自己的后训练管线
+- 学习 RLHF 后训练各环节的实现细节
+- 在自己的 HF 模型与偏好数据集上运行 DPO/PPO 训练
+- 对照 TRL 检验 DPO 损失的数值一致性
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Code for language-model post-training: supervised fine-tuning, a reward model, PPO, and DPO.
-> L41: |`src/rlpost/cli.py`|Four Typer commands. Each `--tiny` path trains on CPU. See below.|
+> L65: Parity is against TRL 1.17.1 `DPOTrainer._compute_loss` (`loss_type` sigmoid, `label_smoothing` 0). That method sum
+> L104: python -m rlpost.cli train-sft --tiny --steps 2 --output-dir ./outputs/sft-tiny
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9b9aa536de7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `21f2dc46bd31` · [字段定义](../../DATASET.md)*

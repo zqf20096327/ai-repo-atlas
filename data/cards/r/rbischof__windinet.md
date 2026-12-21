@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/rbischof/windinet) · [官网](https://rbischof.github.io/windinet_web/) · 个人维护
 
-**用视频扩散模型替代 CFD，秒级生成城市风流场仿真**
+**科研工具：用视频扩散模型快速预测城市风场**
 
-WinDiNet 将 LTX-Video 视频扩散 Transformer 微调为 CFD 的可微替代模型：在 10,000 个 CFD 仿真数据上训练，输入建筑足迹图与入口风速等标量条件，生成 112 帧速度场 rollout（秒级完成），输出 npz 与 mp4。提供两阶段训练流程（物理信息损失微调 VAE 解码器 + 标量条件扩散训练）、指标评估脚本，以及以模型为可微替代器优化建筑布局的逆设计框架（行人风舒适度损失）。面向需要快速风流仿真与建筑布局优化的科研/工程用户，训练需 CUDA GPU（推荐 48GB 显存）。
+WinDiNet 将 LTX-Video 视频扩散 transformer 微调为城市风场 CFD 仿射的可微代理模型：输入建筑底面图与入口风速/场地尺寸标量，生成 112 帧速度场 rollout，输出 NPZ 速度场与 MP4 可视化。在 10,000 次 CFD 模拟上微调，推理在 1 秒内完成。支持物理约束损失（不可压缩、壁面无穿透）的 VAE 解码器微调、两阶段训练流程、指标评估（vRMSE/MAE/谱散度等），以及基于可微代理的建筑布局逆向优化。面向 CFD 与城市风环境研究者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ WinDiNet 将 LTX-Video 视频扩散 Transformer 微调为 CFD 的可微替代模
 
 ## 能力要点
 
-- 视频扩散模型微调为可微 CFD 替代器，1 秒内生成 112 帧速度场
-- 物理信息损失（不可压缩性、墙壁无穿透边界）微调 VAE 解码器
-- 逆设计框架可优化建筑布局以改善行人风舒适度
-- 预训练权重托管于 HuggingFace，首次运行自动下载
+- 复用 LTX-Video 扩散 transformer 作为可微 CFD 代理，112 帧速度场推理低于 1 秒
+- 物理约束损失（不可压缩性、壁面无穿透）微调 VAE 解码器
+- 提供 3 个模型变体（windinet/dpa-ltxv/dpa-wan2.2），checkpoint 首次运行自动下载
+- 逆向设计模块支持自定义目标函数与可微建筑形状参数化
 
 ## 适用场景
 
-- 快速生成城市建筑风流场仿真，替代耗时的 CFD 计算
-- 优化建筑布局以减少危险或不舒适的风环境
-- 用自定义数据集微调或重新训练模型
+- 由建筑底面图快速预测城市风场速度分布
+- 优化建筑布局以提升行人风舒适度
+- 用自定义损失扩展逆向优化目标
+- 评估代理模型与 CFD 真值的误差指标
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ WinDiNet 将 LTX-Video 视频扩散 Transformer 微调为 CFD 的可微替代模
 ## 证据(README 行号)
 
 > L13: WinDiNet repurposes the LTX-Video video diffusion transformer as a fast, differentiable surrogate for computational
-> L17: **Prerequisites:** Python 3.10+, CUDA-capable GPU (48 GB VRAM recommended for training).
+> L78: Each prediction is saved as `{name}.npz` and `{name}.mp4`:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c32b87ba8568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c0757c83eb10` · [字段定义](../../DATASET.md)*

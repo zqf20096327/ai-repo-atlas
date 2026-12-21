@@ -2,9 +2,9 @@
 
 ⭐ 18 · Shell · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/mherschberg/Throughstone) · [官网](https://throughstone.org) · 个人维护
 
-**架构优先的软件项目脚手架：让 AI 编程助手按纪律流程从想法到成品**
+**架构优先的脚手架：带 AI 编码代理从想法到蓝图到实现**
 
-一套供 AI 编程助手（Claude Code、Codex 等）协作使用的项目脚手架与方法论：用户带想法来，kickoff 访谈采集需求，首个 STEP 只产出架构文档与 ADR 决策记录（不写应用代码），工作拆分为 Phases→STEPs→substeps，每个单元可在独立上下文中由 agent 执行。含 init.sh 初始化向导（替换占位符、生成仓库）、多开发者/多 agent 协作约定、按经验级别定制的本地用户档案。面向经验开发者、初级开发者及无编码经验的构建者；作者注明协作层较新、单人项目验证为主。以 git clone 模板仓库方式使用，需 bash、git、perl。
+一套以 Markdown 模板与 shell 脚本组成的项目脚手架，配合 Claude Code、Codex 等 AI 编码代理使用：先产出架构文档与 ADR 决策记录（不写应用代码），再把工作拆成代理可在新上下文中执行的小步 STEPs；提供 kickoff 访谈、经验水平/沟通风格本地配置、协作约定（branch-per-STEP、STEP 编号预留）与 doctor 检查脚本。定位为面向长期维护的软件项目，作者自述不适合一次性原型；支持 solo 与团队两种布局，方法论文档为纯 Markdown，脚本依赖 bash/git/perl。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 首个 STEP 只产出架构文档与 ADR，不写应用代码
-- 工作拆分为 Phases→STEPs→substeps，供 agent 在独立上下文执行
-- init.sh 初始化向导支持非交互式参数与 mono/multi-repo 布局
-- kickoff 访谈用自然语言采集想法并生成项目简报
+- 架构先行：首阶段仅产出架构文档与 ADR，不写应用代码
+- 工作拆为 Phases→STEPs→substeps，每步适配代理新上下文执行
+- 多开发者与多代理协作约定（branch-per-STEP、重叠警告）
+- 可调的经验水平与解释详略配置，访谈式采集需求
 
 ## 适用场景
 
-- 用 AI 编程助手从零开始建一个需要长期维护的软件项目
-- 给初级开发者或非技术创始人提供可重复的 AI 编码流程
-- 在团队中多人/多 agent 协作时用分支-per-STEP 与 ADR 管理决策
+- 用 AI 代理从想法启动一个新软件项目并沉淀架构决策
+- 给初级开发者或非技术创始人一个可复审的开发流程
+- 为需要长期维护的内部工具建立文档与决策记录体系
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: A starting structure for building a software project *architecture-first*, with an AI
 > L6: coding agent (Claude Code, Codex, etc.) as your collaborator. You bring an idea — roughly a
-> L186: 3. **Start your AI agent in the project folder, and send it one command.** Launch your
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `52223093dd3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8df44a5ea0cb` · [字段定义](../../DATASET.md)*

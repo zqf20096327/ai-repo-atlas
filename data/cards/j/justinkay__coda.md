@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · 推送 2026-11-16 · [GitHub](https://github.com/justinkay/coda) · 个人维护
 
-**减少标注量的主动模型选择方法（ICCV 2025）**
+**面向科研的主动模型选择方法 CODA 的官方实现**
 
-ICCV 2025 Highlight 论文 CODA 的官方实现：针对候选模型池（如 HuggingFace 上大量现成模型）的选型问题，利用模型间一致性与分歧引导标签获取过程，并通过贝叶斯推断随信息积累更新对各模型的信念，以更少标注量找出最优模型。提供 pip 可编辑安装方式、数据集下载（3.25GB）与在 CIFAR10-high 等任务上运行实验的命令行入口。面向机器学习研究者与计算机视觉从业者复现和扩展该方法。
+CODA（ICCV 2025）的官方代码库：从候选模型池出发，利用模型间的共识与分歧指导标注获取，并用贝叶斯推断随数据累积更新对各候选模型的判断，最终找出适合给定数据分析任务的最佳模型。作者声明相比先前方法可减少 70% 以上的标注工作量。安装需先装 PyTorch（按 CUDA 或 CPU 选择版本），再克隆仓库 pip install -e .；附带 3.25GB 数据集下载脚本，以 CIFAR10-high 等任务的命令行实验方式运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ ICCV 2025 Highlight 论文 CODA 的官方实现：针对候选模型池（如 Hu
 
 ## 能力要点
 
-- 利用模型池内共识与分歧引导标签获取
-- 贝叶斯推断持续更新模型优劣信念
-- 提供可复现的主动模型选择实验入口（main.py 多种子运行）
+- 共识与分歧驱动的主动模型选择方法（ICCV 2025）
+- 贝叶斯推断更新候选模型最优性信念
+- 声明相比先前方法减少 70% 以上标注工作量
+- 提供 CIFAR10-high 等任务的命令行实验入口
 
 ## 适用场景
 
-- 我需要从大量候选模型中低成本选出适合任务的最优模型
-- 复现或对比 ICCV 2025 CODA 论文实验
-- 研究标注预算受限下的模型选择方法
+- 有大量现成模型时为特定数据任务选择最佳模型
+- 标注预算有限、希望减少人工标注量的模型选型实验
+- 复现论文中的主动模型选择实验
 
 ## 场景标签
 
- · 领域:机器学习方法/模型选择
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L5: The widespread availability of off-the-shelf machine learning models -- for instance, the more than 2M currently ava
 > L7: We introduce CODA , a co nsensus- d riven method for a ctive model selection, to answer this question as efficiently
 > L11:  CODA uses the consensus and disagreement between models in the candidate pool to guide
-> L12: the label acquisition process, and Bayesian inference to update beliefs about which model is best as more informati
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6af36468b144` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `25b7bcc7caeb` · [字段定义](../../DATASET.md)*

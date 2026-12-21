@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/miclaldogan/bantzv2) · 个人维护
 
-**Linux 本地优先的个人 AI 管家：语音、记忆、定时任务、桌面控制**
+**Linux 本地运行的个人 AI 管家：语音、记忆、定时任务与桌面控制**
 
-运行于 Linux 的本地优先 AI 助手，以 1920s 英式管家人设与用户对话。核心机制：单一 LLM Lane 序列化所有本地推理（对话模型保温 30 分钟），大脑可把任务委派给 researcher/developer/reviewer 三个子代理（默认 gemma3:4b 小模型）。提供 Tauri+React 桌面端 Operations Center 与 CLI 两套界面。功能含持久记忆（ChromaDB+SQLite 知识图谱）、端到端本地语音（Porcupine 唤醒词/faster-whisper STT/Piper TTS）、APScheduler 定时任务、pyautogui 桌面控制、Gmail/日历/Telegram 集成。默认全本地，唤醒词需 Picovoice 免费 access key。README 声明仍处早期开发，部分功能（RL、主动干预）未完成。
+运行于 Linux 的本地优先个人助手，通过 Brain 管道统一处理终端、语音与 Telegram 输入，持久记忆基于 ChromaDB 向量库与 SQLite 知识图谱。支持唤醒词、STT/TTS 全本地语音链路、APScheduler 夜间任务、桌面截图与 pyautogui 自动化、Gmail/日历/Classroom 集成。多智能体系统将任务委派给 researcher/developer/reviewer 子代理，所有本地推理经单一 LLM lane 串行化。默认本地运行，可配置远程端点；部分功能（Observer、主动干预）默认关闭，唤醒词依赖本地模型文件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- LLM Lane 单通道序列化本地推理，交互聊天优先
-- 三角色子代理系统（researcher/developer/reviewer）按角色配置小模型
-- MemPalace 持久记忆：ChromaDB 向量库 + SQLite 知识图谱混合召回
-- 端到端本地语音链路：唤醒词→VAD→faster-whisper STT→Piper TTS
+- 本地优先：语音、记忆、推理全链路默认本地，默认不外发数据
+- 多智能体委派：三个角色子代理各用小型本地模型，单一 lane 串行推理
+- 端到端语音：Porcupine 唤醒词 + WebRTC VAD + faster-whisper STT + Piper TTS
+- 桌面控制：截图 VLM 分析、坐标点击、pyautogui 自动化与无障碍树读取
 
 ## 适用场景
 
-- 在 Linux 桌面上通过语音或对话让 AI 助手代查邮件、管日程、做研究
-- 夜间自动跑维护、邮件轮询并在早晨生成简报
-- 通过 Telegram 远程访问家用电脑并执行任务
+- 本地隐私环境下的个人语音助手
+- 夜间自动处理邮件摘要与晨报生成
+- 通过自然语言自动化桌面操作与多步工作流
+- 多源网络研究与新闻汇总
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `语音 Agent` `知识图谱` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Bantz is a local-first AI assistant that runs on your Linux machine and acts as a personal butler — it has a voice, 
-> L129: - Three roles today (researcher / developer / reviewer, with aliases), each on its own small local model via `BANT
+> L30: - **LLM Lane** (`llm/lane.py`) — the single choke point for every agent/workflow/background LLM call: one local inf
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `f08353ff3e68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8cfc7df9654c` · [字段定义](../../DATASET.md)*

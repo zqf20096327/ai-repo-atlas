@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
 
-**为编码 Agent 与个人助手提供自托管长期记忆与凭据管理服务**
+**为编程 agent 与个人助手提供自托管长期记忆与托管凭据服务**
 
-Kioku 是一个自托管服务（Server + PostgreSQL 双容器），为编码 Agent 和个人助手提供跨终端、跨项目共享的扁平记忆库与托管凭据。核心机制包括：Base30 短 ID 与 Markdown 双向链接、按 env/realm/project/runtime 标签的会话启动装配、pgvector 语义检索与 PostgreSQL 中文 BM25 全文检索混合的逐轮召回、AES-256-GCM 加密的凭据单独存储与子进程注入、以及先审核后应用的记忆整理建议。无模型时仍可用全文检索与凭据管理。
+以两个容器（Server + PostgreSQL）自托管的长期记忆与凭据管理服务：记忆条目用 Base30 短 ID 与 Markdown 双向链接组织，按 envs/realms/projects/runtimes 标签在会话启动时装配上下文；逐轮召回混合 pgvector 语义检索、PostgreSQL kioku_zh BM25 全文检索、场景亲和评分与 1 跳链接扩展。凭据与记忆解耦，以 AES-256-GCM 信封加密存储，并经 MCP 端点（/v1/mcp，最多 11 个工具）向 Claude Code、Codex 等 12 个客户端平台提供。无模型时核心功能可用；可选接入 embedding 与 chat 模型开启语义召回、自动摘要与整理建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kioku 是一个自托管服务（Server + PostgreSQL 双容器），为编码 Ag
 
 ## 能力要点
 
-- MCP 端点 /v1/mcp 暴露最多 11 个记忆与凭据工具，覆盖 12 个编码 Agent 平台
-- pgvector 语义检索 + kioku_zh BM25 中文全文检索的混合召回，无嵌入模型时回退纯全文
-- 凭据 AES-256-GCM 加密存储，kioku run 注入子进程并自动脱敏 stdout/stderr
-- 多 provider 模型目录（embedding/organize/fast 三个路由槽）驱动后台摘要与整理
+- pgvector 语义检索 + BM25 全文 + 1 跳链接扩展的混合召回
+- 凭据 AES-256-GCM 信封加密，kioku run 注入子进程并自动脱敏 stdout/stderr
+- 整理建议（去重/合并/标记过期等 7 类）需人工审核后应用
+- 三语（en/zh-CN/zh-TW）端到端支持，零外部字体/图标请求
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等编码 Agent 跨项目共享长期记忆
-- 托管数据库密码等凭据，避免密钥进入 Agent 上下文
-- 完全离线的内网环境部署 Agent 记忆服务
+- 让 Claude Code/Codex 等编程 agent 跨终端、跨项目共享长期记忆
+- 把数据库主机、端口、角色等上下文存入记忆而密钥不入上下文
+- 完全离线的本地化部署（可指向本地 OpenAI 兼容模型端点）
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Kioku 是一个自托管服务（Server + PostgreSQL 双容器），为编码 Ag
 ## 证据(README 行号)
 
 > L7:  Self-hosted long-term memory and managed credentials service for coding agents and personal assistants.
-> L27: - **4D Presence Engine.** Tag memories directly with `envs`, `realms`, `projects`, and `runtimes`. On session start
-> L69: To inject managed credentials into a subprocess without exposing plaintext to an agent, run `kioku run -e VAR=<slug
+> L95: To inject managed credentials into a subprocess without exposing plaintext to an agent, run `kioku run -e VAR=<slug
+> L117: `kioku` is the self-hosted server, PostgreSQL schema, HTTP/MCP API, and Web Console. `kioku-plugins` hosts the `@k
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `faff54d4bc2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e1e2fb488c4e` · [字段定义](../../DATASET.md)*

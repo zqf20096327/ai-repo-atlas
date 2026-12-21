@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/m4bwav/sfxwright) · 个人维护
 
-**给 AI 编码 agent 的游戏音效规划/生成/校验技能**
+**给 AI 编程 agent 用的音效规划/合成/质检技能库**
 
-面向 AI 编码 agent 的技能包加一个 Python 标准库脚本（sfx.py），覆盖游戏、影视与应用音效的规划、生成、编辑、测量校验与文档。核心机制：sfx.py synth/patch 用程序化配方离线渲染脚步、爆炸、火焰等声音，无需模型与下载；有 ComfyUI 服务器时可调用 Stable Audio 3/Open 生成；check/set/timing/compare 等命令做削波、循环接缝、近似重复等测量检查；每个文件随附来源、许可与处理步骤的溯源记录，ND 许可拒绝编辑、未知许可阻断商用。脚本需 Python 3.9+，ffmpeg 为可选扩展。
+sfxwright 是面向 AI 编码 agent 的技能包加一个 Python 标准库脚本，覆盖游戏、影视、视频与应用音效的规划、生成、编辑、测量检查与文档记录。核心机制：sounds.json 声音清单驱动流程；sfx.py synth/patch 以程序化配方无模型渲染音效；可选接入用户自有 ComfyUI 服务器运行 Stable Audio 系列模型；check/set/timing/compare 等命令做裁剪、削波、循环接缝等测量检查；每个文件随附模型、提示词、种子、许可证等溯源信息，无衍生许可来源拒绝编辑、未知许可阻止商用发布。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- sfx.py synth/patch 程序化渲染音效，无模型、无下载、无 GPU
-- check/set/timing/compare/ship 等测量式校验命令
-- 随文件保存的溯源链：模型、提示、种子、许可与每步处理
-- 通过 claude plugin marketplace 安装，其他 agent 可直接读 SKILL.md 运行脚本
+- sfx.py synth/patch 程序化合成音效，无需模型、下载与 GPU
+- 可选接入用户自有 ComfyUI 运行 Stable Audio 3 / Stable Audio Open
+- check/set/timing/compare/ship 等测量检查命令与发布判定
+- 逐文件溯源（模型、提示词、种子、许可、处理步骤）随编辑保留
 
 ## 适用场景
 
-- 按 shot list 或游戏事件表批量规划并生成音效
-- 校验 AI 生成的音效长度、削波、循环接缝等问题
-- 管理音效资产的许可合规与来源记录
-- 从 JSON patch 渲染可复现的分层合成音效
+- 为游戏事件清单批量规划并生成带变体的音效
+- 检查音效文件是否有削波、断点、循环咔哒等问题
+- 记录每个音效文件的来源与许可以备商用发布
+- 无模型环境下程序化渲染脚步、爆炸、UI 提示音
 
 ## 场景标签
 
- · 领域:游戏音频/内容生成工具
+ · 领域:游戏/影视音频工具
 
 ## 证据(README 行号)
 
 > L7: AI sound effects tend to fail in the same ways: a 3 second request returns 1.6 seconds and silence, one footstep get
-> L50: - **Sounds with no model.** `sfx.py synth` renders footsteps, struck objects, UI clicks, wind, fire, explosions, gu
 > L51: - **Your ComfyUI, if you have one** (how to install). `sfx.py gen` reads what a server offers and runs Stable Audio
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e8b271589ec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `03c85a623ee8` · [字段定义](../../DATASET.md)*

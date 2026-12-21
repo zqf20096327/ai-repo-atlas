@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护
 
-**为 AI 编码 agent 提供本地实时仪表盘监控**
+**本地仪表盘：实时观察多个 AI 编码代理的会话与调用**
 
-一个本地运行的仪表盘，聚合观察 Claude Code、Codex、OpenCode、pi 和 omp 五种编码 agent 的会话：实时展示提示词、工具调用、模型步骤、子代理、上下文占用与失败情况，提供会话对比、按模型/项目统计费用与 token、Analyze 视图让 agent 复盘会话并生成报告。通过 npx 安装为各 agent 的插件/钩子，数据仅存于本机，服务器只监听 127.0.0.1。需要 Node.js 18+，界面支持 10 种语言。
+以 npm 包分发、npx 安装的本地 Web 仪表盘，接入 Claude Code、Codex、OpenCode、pi、omp 等编码代理，记录并展示每个会话的提示、工具调用、模型步骤、子代理、上下文占用与失败，覆盖会话对比、成本/token 统计、diff 查看等视图；数据仅存于本机 ~/.claude/session-observer，服务器仅监听 127.0.0.1。需 Node.js 18+ 与至少一个被代理；Analyze 视图与可选的模型摘要功能会把会话内容发给用户选定的模型。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个仪表盘同时观察 5 种编码 agent 的会话与工具调用
-- 按天/agent/模型/项目统计费用与 token 用量
-- Route 视图追踪一次回合中的工具调用与并行子代理
-- 数据仅存本地，服务器只监听 127.0.0.1
+- 一个仪表盘同时接入 Claude Code、Codex、OpenCode、pi、omp 五个代理
+- 逐回合展示提示、思考、工具调用、并行子代理与上下文占用
+- 按模型 API 价格估算每个会话/每天的成本与 token 用量，价格可经 prices.json 自定义
+- 本地运行：数据存于 ~/.claude/session-observer，服务器仅绑定 127.0.0.1，支持 10 种界面语言
 
 ## 适用场景
 
-- 监控长时间运行的编码 agent 任务并及时响应权限请求
-- 对比不同模型或多个会话的表现与费用
-- 分析会话上下文占用以优化提示与工具使用
+- 长时间运行代理任务时查看进度、上下文与失败点
+- 按项目/模型/天统计编码代理的成本与 token 消耗
+- 最多三个会话并排比较，对比模型表现
+- 审查会话产生的提交与未提交文件 diff
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **One local dashboard for Claude Code, Codex, OpenCode, pi and omp.** Follow prompts, tool calls, model steps, subag
-> L83: - **Analyze**: an agent reviews a session and sends back a report
+> L84: - **Analyze**: an agent reviews a session and sends back a report
+> L86: - Local only: data stays in `~/.claude/session-observer`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff4ecb402694` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `31e2cbdda4f0` · [字段定义](../../DATASET.md)*

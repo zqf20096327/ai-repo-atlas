@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/iap/hermes-guide) · 个人维护
 
-**为 Hermes Agent 提供自诊断排障插件与技能集**
+**Hermes Agent 用户的自诊断与故障排查插件及技能集**
 
-独立社区插件，面向使用 Hermes Agent 且不读源码的用户：提供只读健康检查插件（/hermes-doctor、hermes guide），覆盖 config、mcp、skills、hooks 等 12 个面，不写配置、不自动修复；另以 skills tap 形式提供 32 个排障技能（安装指南、配置地图、28 个逐面 diagnosing-* 手册）。每个发现带稳定 id、impact 与 fix，支持 --json 机读输出与主动模式日志。要求 Hermes >=0.21，通过插件目录或 git clone 安装。
+面向 Hermes Agent 的独立社区插件，提供两部分：一个只读健康检查插件（检查 config、mcp、skills、hooks 等 13 个范围，无配置写入、无自动修复），以及一个可选的技能源（skills tap），内含 32 个排查技能（安装指南、配置地图、28 个按范围排查手册等）。检查结果附带稳定 id、影响与修复路径，支持 --json 机器可读输出与退出码约定。需 Hermes >=0.21，不读取源码的用户可用其在上游修复前完成分诊。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 只读健康检查覆盖 config/mcp/skills/hooks 等 12 个面
-- 32 个排障技能，含逐面 diagnosing-* 手册与症状分诊路由
-- 发现带稳定 id/impact/fix，支持 --json 机读输出
-- 检查不执行写入，hooks 默认仅读取配置，--deep 才执行
+- 跨 13 个范围的只读健康检查（/hermes-doctor、hermes guide）
+- 32 个排查技能：安装指南、配置地图、28 个 diagnosing-* 手册
+- --json 输出 schema 2 的机器可读诊断文档，供 agent 与脚本解析
+- router skill 将 'something is wrong' 报告路由到对应排查手册
 
 ## 适用场景
 
-- 会话中报告异常时自动路由到对应排障手册
-- 排查 Hermes 配置、MCP、hooks、插件加载等故障
-- 更新后验证与清理 Hermes 环境
-- 向维护者提交含环境细节的可行动报告
+- Hermes 更新后验证网关、插件迁移与健康状态
+- MCP 服务器连不上或 hooks 不触发时按手册定位原因
+- 向维护者提交包含环境信息的缺陷报告
 
 ## 场景标签
 
- · 领域:开发运维/诊断工具
+ · 领域:AI Agent 工具/诊断运维
 
 ## 证据(README 行号)
 
+> L7: Hermes usage and self-diagnosis guide for Hermes Agent.
 > L14: 1. **A plugin.** `/hermes-doctor` in a session, `hermes guide` in a terminal. Read-only health checks across
-> L59: Requires Hermes `>=0.21` — declared as `requires_hermes` in `plugin.yaml` and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `71139cb4460e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a1950a0c8dc5` · [字段定义](../../DATASET.md)*

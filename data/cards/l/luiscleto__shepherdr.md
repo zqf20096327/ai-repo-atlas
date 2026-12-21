@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机友好的 Herdr Web 界面：监控 agent、收通知、开终端、传文件**
+**手机端网页控制台：监控并操控本地 coding agent**
 
-面向在本地运行 Herdr 的开发者的手机端 Web 界面：按 working/blocked/idle/done 标注每个 agent 终端状态，推送 blocked/done 等通知，可在手机上读取终端输出、发送按键与斜杠命令、附加照片和文件给 agent，agent 也可用 `shepherdr share` 回传文件。依赖 Herdr 0.9.0+ 或 Herdr 桌面应用在同 OS 账户下运行，需 Tailscale Serve 提供私有 HTTPS 地址。安全机制为 passkey 设备信任与 loopback/tailnet 访问，无账号无密码；通知为 best effort，无送达保证。
+Herdr 的手机友好 Web 界面，运行在本机、通过私有 HTTPS（如 Tailscale Serve）从手机查看与控制本地工作区、终端与 agent。提供 agent 状态查看、终端输出读取与按键发送、向运行中的 agent 发送文件、双向工单（回答 agent 提问、下发任务）、浏览器通知、passkey 免账号登录。需 Herdr 0.9.0+ 本地运行，通知为尽力而为且无历史记录，macOS 构建未签名。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 终端状态标注与点击直达对应 agent 终端
-- 针对 claude code/codex/gemini 等运行中的 agent 提供专属快捷键行
-- passkey 设备信任与 loopback/tailnet 私有部署
-- 双向文件传输：附加文件给 agent、agent 用 shepherdr share 回传
+- agent 状态监控（working/blocked/idle/done/error）与终端直接控制
+- 支持 Claude Code、Codex、Gemini 等多个 agent 的快捷键/斜杠命令与自定义固定项
+- 双向工单：agent 请求决策，用户回答并注入 agent 终端
+- passkey 信任设备登录，默认仅回环监听不暴露公网
 
 ## 适用场景
 
-- 手机上监控多个并行运行的 coding agent，及时发现卡住的那个
-- 外出时向 agent 发送文本/快捷键并附上截图或文件
-- 在私有网络内安全地远程查看 agent 终端与回传文件
+- 出门在外用手机查看并接管本地 coding agent
+- agent 被阻塞或完成时收到浏览器通知并一键打开终端
+- agent 在沙箱内通过 shepherdr share 发送产出文件供预览下载
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 运维
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: **herdr, from your phone.**
-> L16: - **open the exact terminal** — read it, send text or shortcuts, and attach files while an agent is there. shepherd
-> L27: Shepherdr needs Herdr 0.9.0 or later, or the Herdr desktop app, running locally under the same OS account, with `he
+> L19: Shepherdr lets you check and control your local Herdr workspaces, terminals, and agents from your phone. It runs on
+> L22: - **Direct terminal control** — Read output, send text or shortcuts, and give a running agent files as local paths.
+> L26: - **Two-way tickets** — Answer agent questions, give agents tasks, and group tickets into projects (`shepherdr tick
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d116e68bb098` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9168cca8334a` · [字段定义](../../DATASET.md)*

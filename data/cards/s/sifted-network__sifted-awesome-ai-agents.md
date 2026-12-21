@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/sifted-network/sifted-awesome-ai-agents) · [官网](https://sifted.network) · 组织维护
 
-**自动更新的 GitHub 高星 AI Agent 仓库策展清单**
+**GitHub 高星 AI Agent 仓库的自动更新精选清单**
 
-由 Sifted 维护的自动更新清单，按 Agent Core、Agent Framework、Multi-Agent、Agent Orchestration、Autonomous Agents、LLM Workflows 等分类，收录 GitHub 上星标数最高的 AI Agent 相关仓库；每个分类提供 Top 100 排名表，字段含星数、Fork 数、语言、Open Issues、描述与最后提交时间，README 顶部标注最近更新时间戳，目录结构以 Back to Top 锚点导航。
+按 Agent Core、Agent Framework、Multi-Agent、Agent Orchestration、Autonomous Agents、LLM Workflows 等类别组织 AI Agent 相关仓库的策展清单，每个类别给出 Top 100 中前 10 的条目，附 Stars、Forks、语言、Open Issues、描述与最近提交时间等元数据。标注自动更新并注明更新时间戳。本体是清单/目录，不提供安装或运行方式。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 自动更新机制，README 标注最近更新时间戳
-- 六大分类组织，每类给出 Top 100 排名
-- 条目含星数、Fork、语言、Open Issues 与最后提交时间等结构化字段
-- 收录含中英双语描述的仓库条目
+- 自动更新并标注更新时间戳（2026-12-20）
+- 按 Agent Framework、Multi-Agent、Orchestration 等 6 类组织条目
+- 每类列出 Top 100 中的前 10 条并附星标/提交等元数据
 
 ## 适用场景
 
-- 了解当前 GitHub 上星标最高的 AI Agent 仓库分布
-- 为选型浏览框架、编排与多智能体类项目
-- 关注某类 Agent 项目（如自主智能体）的排名变化
+- 查找 AI Agent 领域的框架与工作流工具
+- 按类别了解 agent 生态项目热度排行
+- 为选型调研收集候选仓库列表
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 ## 证据(README 行号)
 
 > L5: 🔥 Auto-updated A curated list of the most starred AI agent-related repositories on GitHub.
-> L21: |Ranking|Project Name|Stars|Forks|Language|Open Issues|Description|Last Commit|
+> L9: ## Agent Core
+> L110: ### LLM Workflows
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0e22f39c5961` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `dd1ff9c5b240` · [字段定义](../../DATASET.md)*

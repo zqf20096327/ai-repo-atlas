@@ -2,9 +2,9 @@
 
 ⭐ 146 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FFatTiger/hob) · [官网](https://hob-bot.com) · 个人维护 · 中文 README
 
-**自托管的个人 AI 助手：后台任务、多助手协作、行动前确认**
+**自托管个人助理：后台任务执行、多助手协作、行动前确认**
 
-单用户自托管应用，在自己的机器或服务器上运行，使用自己的模型 API key。用户与多个助手对话：助手各自拥有职责、规则、技能与日程，短请求即时处理，长工作交给后台作业并实时展示执行步骤；按规则判断哪些操作需用户确认。支持助手间任务委派、群组协作、待办清单、知识库、网页信息流、聊天内卡片、插件市场与云端桌面（浏览器屏幕）。提供 npm、Docker 与源码部署方式，界面支持中英文。
+单用户自托管 Web 应用，运行在自己的机器或服务器上，使用自己的模型 API key。主助手将请求转为后台任务，侧边面板实时展示执行步骤并回传结果；每个助手有各自的职责、规则、技能与定时任务，全局与助手级规则决定哪些操作需用户确认。支持助手间委托与群组协作、知识库、云桌面浏览器、应用托管、入站 webhook 触发。界面提供英文与中文，需 Node.js 22 及以上。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 后台作业机制：长工作作为任务运行，实时跟随步骤，结果回到对话
+- 后台任务系统：任务卡片实时转写，结果回传对话
 - 规则驱动的人工确认机制，确认可保存为规则
-- 多助手群组协作、任务委派与日程唤醒（含检查脚本）
-- 插件市场：工具插件与 provider 插件，任意 MCP server 可作自定义插件
+- 助手群组协作、委托与定时任务（带前置检查脚本）
+- 插件市场含工具插件与 provider 插件，支持任意 MCP server 作为自定义插件
 
 ## 适用场景
 
-- 让助手在后台替我跑长任务并随时查看进度
-- 把多个助手组成团队分工处理一组工作
-- 通过 webhook 让外部程序（脚本、GitHub 推送）触发助手任务
-- 用知识库绑定助手并让回答引用来源
+- 让助手在后台执行耗时任务并跟踪进度
+- 把多个助手组成团队处理多步骤工作
+- 用定时脚本监视变化，仅在发现新内容时唤醒助手
+- 通过 webhook 把外部事件接入助手工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: A self-hosted personal assistant. Tell it what you need: it handles small things on the spot,
-> L15: > The interface is available in English and Chinese. Hob is a single-user app that runs on your own machine or serv
-> L86: - **Models**: built-in providers such as Anthropic, OpenAI, Google, DeepSeek and OpenRouter only need an API key; a
+> L16: > The interface is available in English and Chinese. Hob is a single-user app that runs on your own machine or serv
+> L28: - **You talk to assistants.** Each assistant has its own duties, rules, skills and schedules. It handles small requ
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `accceb7f3899` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b1c6200007a3` · [字段定义](../../DATASET.md)*

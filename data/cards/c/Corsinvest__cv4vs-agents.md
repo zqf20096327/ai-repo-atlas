@@ -1,10 +1,10 @@
 # Corsinvest/cv4vs-agents
 
-⭐ 19 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护 · 中文 README
+⭐ 19 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Corsinvest/cv4vs-agents) · [官网](https://marketplace.visualstudio.com/items?itemName=Corsinvest.cv4vs-agents) · 组织维护
 
-**把 Claude Code CLI 嵌入 Visual Studio 的 IDE 扩展**
+**在 Visual Studio 内使用 Claude Code 的 IDE 扩展**
 
-Visual Studio 2022/2026 扩展，将 Claude Code CLI 接入 IDE：提供 WebView2 聊天窗格与 ConPTY 交互终端，通过 80 个 MCP 工具把编辑器导航、诊断、构建、Test Explorer 与实时调试器交给 agent。它驱动真实 claude.exe（经 npm/winget 单独安装，不随扩展捆绑），读写 CLI 自身会话存储，与 VS Code、终端共用会话；支持任意 Anthropic 兼容供应商（GLM、DeepSeek、OpenRouter、Ollama 等）经环境变量配置。采用延迟加载设计，仅在有需要时启动服务与读取数据。
+Visual Studio 2022/2026 扩展，将 Claude Code CLI 嵌入 IDE：提供富聊天面板与交互终端两个窗格，通过 MCP 暴露 86 个 IDE 工具（导航、重命名、诊断、构建、测试、调试器）给 agent。不打包 CLI 二进制，驱动系统安装的 claude.exe 并以 feature-detection 处理版本差异。采用按需加载设计，会话与窗格仅在首次使用时启动；会话文件与 CLI/VS Code 共享。支持语音输入输出、子 agent 面板、用量状态栏与本地分析页。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 接入 IDE：提供 WebView
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 80 个 MCP 工具：导航、引用、重命名、诊断、构建、Test Explorer 与实时调试器
-- 聊天窗格与真实 CLI 终端共用同一会话存储，兼容 VS Code
-- 断点异常时一键向 agent 提问，读取实时调用栈与局部变量
-- /rewind 恢复会话任意消息前的文件状态，保留对话
+- 86 个 MCP 工具将 VS 编辑器、解决方案、调试器暴露给 agent
+- 双窗格设计：WebView2 聊天 + ConPTY 真实终端，共享同一会话存储
+- 支持任意 Anthropic 兼容提供商，按窗格注入环境变量
+- 懒加载设计：会话与服务仅在首次使用时启动，无遥测
 
 ## 适用场景
 
-- 在 Visual Studio 内直接与 Claude Code 对话并让它操作 IDE
-- 调试断点处让 agent 读取实时堆栈与变量分析异常
-- 在扩展内切换 GLM/DeepSeek/OpenRouter/Ollama 等 Anthropic 兼容供应商
+- 在 Visual Studio 内与代码库对话式编码而无需切换窗口
+- 断点异常时让 agent 直接读取实时堆栈与局部变量分析
+- 让 agent 执行重命名、构建、测试等 IDE 操作
+- 通过环境变量接入非 Anthropic 的兼容模型服务
 
 ## 场景标签
 
@@ -38,8 +39,7 @@ Visual Studio 2022/2026 扩展，将 Claude Code CLI 接入 IDE：提供 WebView
 ## 证据(README 行号)
 
 > L14: A Visual Studio 2022 / 2026 extension that brings the **Claude Code** CLI inside the IDE: a rich
-> L89: - **80 MCP tools**: Visual Studio's own navigation, references, rename,
-> L120: - **Any Anthropic-compatible provider**: profiles inject per-pane
+> L89: - **86 MCP tools**: Visual Studio's own navigation, references, rename,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `c58e9b71d8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7eb663d0b8e9` · [字段定义](../../DATASET.md)*

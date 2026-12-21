@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
 
-**自托管代理：在请求发往 LLM 服务商前替换其中的个人信息与密钥**
+**给 LLM 应用加自托管 PII 脱敏与还原的代理网关**
 
-面向 OpenAI 兼容 API 的自托管代理，将检测到的卡号、邮箱、电话、SSN、API 密钥等替换为替身，回复返回时再将真实值还原，流式与非流式均支持；应用仅需修改 base_url 与 key。默认失败即关闭，检测在本地进程内运行，会话保管库支持单机内存或 Redis 共享。附带 pii-leak-benchmark 泄漏基准、chunk-invariance 分片不变性测试与 mcp-ssrf-check 工具。README 明示检测不完整，姓名检测需额外配置。
+一个自托管的 OpenAI 兼容代理（Apache 2.0），在请求离开网络前把检测到的卡号、邮箱、电话、SSN、API key 等替换为替身，响应返回时（含流式响应跨分片场景）还原真实值，应用只需改 base_url。内置 16 类模式检测与熵基密钥检测，默认 fail-closed。附带 pii-leak-benchmark 泄漏测试、mcp-ssrf-check、chunk-invariance 测试工具。可作为 LiteLLM 内置 guardrail 使用，支持 Kubernetes/Helm 与 Redis 多副本部署。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 16 类内置模式检测加熵值秘密检测，支持自定义规则
-- 流式响应中替身被跨事件拆分时仍可还原真实值
-- 默认 FAIL_CLOSED：无法脱敏的请求不发出
-- 内置 LiteLLM guardrail（1.106.0+），可接 Kubernetes/Helm 部署
+- 可逆脱敏：请求替身化、响应还原，流式分片也能还原
+- 默认 fail-closed：无法脱敏的请求不发送
+- 附 pii-leak-benchmark 泄漏测试工具与自检命令
+- LiteLLM 1.106.0+ 内置 guardrail 集成
 
 ## 适用场景
 
-- 为对接 OpenAI 兼容接口的应用和 RAG 服务统一脱敏出站请求
-- 让 Claude Code/Codex 等编码代理经代理运行而不暴露服务商密钥
-- 自测所在网关是否在流式响应中泄漏个人信息
-- 合规场景（SOC 2/HIPAA/GDPR 映射）中提供技术控制证据
+- LLM 应用调用外部供应商前脱敏请求中的个人数据与密钥
+- 检测网关是否在流式响应中泄漏 PII
+- 让 Claude Code/Codex 等编码代理经代理运行以保护会话数据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`模型评测` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: LLM-Shield-Proxy is a self-hosted, Apache 2.0 proxy for OpenAI-compatible APIs. It replaces the card
+> L14: before your application sees it. Your app changes only its `base_url` and the key it sends.
 > L24: |**Works with**|OpenAI, Gemini, DeepSeek, Groq, Ollama and any OpenAI-compatible endpoint; built into LiteLLM as a 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c9a5e0287b2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1abfdb396883` · [字段定义](../../DATASET.md)*

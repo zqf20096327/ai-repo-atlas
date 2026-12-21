@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/JinhaoLee/WCA) · 组织维护
 
-**ICML 2024 论文 WCA 官方代码：优化 VLM 相似度分数做零样本分类**
+**给视觉-语言模型提供零样本分类相似度对齐方法（ICML2024）**
 
-ICML 2024 论文 Visual-Text Cross Alignment 的官方实现。方法将输入图像切分为局部图像块，用图像编码器提取局部视觉特征，再用大语言模型为类别标签生成详细文本描述，计算加权视觉-文本相似度矩阵并求和得到最终分数，以改进 CLIP 等视觉语言模型在零样本分类中的对齐。README 提供 conda 安装依赖、数据集配置（cfgs 目录）与 main.py 运行说明，MIT 许可。
+ICML 2024 论文的官方实现仓库：提出加权视觉-文本交叉对齐（WCA）方法，通过对输入图像做局部视觉提示（分块编码）、用 LLM 生成的详细文本描述做文本提示，结合块权重与文本权重计算相似度矩阵来细化对齐得分，用于提升预训练视觉-语言模型（如 CLIP）的零样本分类。仓库提供 requirements.txt 依赖管理、cfgs 数据集配置文件与 main.py 推理脚本，MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ ICML 2024 论文 Visual-Text Cross Alignment 的官方实现。方法将输入�
 
 ## 能力要点
 
-- 局部视觉提示：图像切分为局部图像块编码
-- LLM 生成类别详细文本描述作为文本提示
-- 加权视觉-文本相似度矩阵计算最终对齐分数
+- 局部视觉提示 + 相似度矩阵的 WCA 对齐方法
+- 利用 LLM 生成文本描述增强零样本分类
+- 提供 requirements.txt、cfgs 配置与 main.py 推理脚本
+- MIT 许可，附论文与项目页链接
 
 ## 适用场景
 
-- 复现论文的零样本图像分类实验
-- 在 CLIP 等模型基础上改进图像-文本对齐与分类精度
-- 研究视觉语言模型中局部特征与 LLM 描述的对齐机制
+- 在自有数据集上复现论文的零样本分类结果
+- 研究视觉-语言模型的图像-文本对齐机制
+- 基于 CLIP 类模型构建零样本图像分类实验
 
 ## 场景标签
 
@@ -36,8 +37,9 @@ ICML 2024 论文 Visual-Text Cross Alignment 的官方实现。方法将输入�
 
 ## 证据(README 行号)
 
-> L29: Recent research shows that using a pre-trained vision-language model (VLM), like CLIP, to align a query image with 
-> L32: **Overview of weighted visual-text cross alignment (WCA)**. The process begins with *localized visual prompting*, w
+> L1: Visual-Text Cross Alignment: Refining the Similarity Score in Vision-Language Models (ICML2024)
+> L31: Recent research shows that using a pre-trained vision-language model (VLM), like CLIP, to align a query image with 
+> L59: The main script of the project is `main.py`. It can be run from the command line using the following command:
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `233e749d18a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e359fb68762a` · [字段定义](../../DATASET.md)*

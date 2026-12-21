@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cosmicjs/cosmic-sdk-js) · [官网](https://www.cosmicjs.com/docs) · 组织维护
 
-**Cosmic 无头 CMS 的官方 JavaScript SDK，取内容、管媒体并调用 AI 生成**
+**Cosmic 无头 CMS 的官方 JavaScript/TypeScript 客户端**
 
-面向 Cosmic 无头 CMS 平台的官方 TypeScript 客户端库：以 Bucket slug 与 read/write key 认证，在 Next.js、Node.js 18+ 和浏览器中读取与增删改内容对象、批量操作、管理媒体库（含 imgix 图片 URL）、内容模型与版本修订；附带 AI 接口，凭 writeKey 生成文本（支持流式）、图像、视频和音频，生成文件保存进媒体库。零运行时依赖，返回类型化结果，可选安装 @cosmicjs/rich-text 渲染富文本块。write key 不可暴露在客户端代码中。
+Cosmic 是一个带管理面板的无头 CMS，本包为其官方 TypeScript 客户端：零运行时依赖，可在 Next.js、Node.js 18+ 和浏览器中运行。功能覆盖对象查询（分页、排序、深度解析、缓存）、增删改与批量操作（单次最多 25 条）、媒体库管理与 imgix 图片 URL、内容模型与修订版本管理。AI 部分通过 cosmic.ai 接口生成文本（支持流式）、图片、视频、音频，生成文件存入媒体库并返回 CDN URL；文本、图片、音视频生成均需 writeKey，认证支持项目 token 与短时效 token 交换机制。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 对象 CRUD、批量操作（单次最多 25 个）与游标分页等链式查询
-- 媒体库上传/列表/删除，上传图片含 imgix_url 供裁剪优化
-- AI 接口生成文本（流式）/图像/视频/音频，生成文件存入媒体库
-- TypeScript 类型化结果，零运行时依赖，支持 Next.js/Node 18+/浏览器
+- TypeScript 客户端，零运行时依赖，支持 Next.js/Node 18+/浏览器
+- 对象 CRUD 与批量操作（单次最多 25 条，各操作独立成败）
+- AI 接口支持生成文本（含流式）、图片、视频、音频，产出存入媒体库
+- 项目 token 与 token 交换端点支持细粒度、短时效授权
 
 ## 适用场景
 
-- 在 Next.js 或 Node 应用中读取 Cosmic 管理的内容并渲染页面
-- 通过 SDK 上传和管理媒体文件并获取 CDN URL
-- 在内容工作流中直接调用文本与图像生成并把结果存入媒体库
+- 在 Next.js 站点中读取和渲染 Cosmic 内容
+- 用脚本批量增删改 CMS 对象与管理媒体文件
+- 通过 writeKey 调用文本/图片/音视频生成接口
 
 ## 场景标签
 
- · 领域:内容管理/无头 CMS
+ · 领域:内容管理/CMS 工具
 
 ## 证据(README 行号)
 
 > L21: Cosmic is a headless CMS with a dashboard for creating content and an API for delivering it to any website or appli
-> L241: Generate text, images, video, and audio. Requires a `writeKey`. [see docs]
-> L7:  The official client for Cosmic. Fetch content, manage media, and generate AI in Next.js, Node, and the browser.
+> L267: Generate text, images, video, and audio. Requires a `writeKey`. [see docs]
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `1d9ca81f7975` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f974a41afad9` · [字段定义](../../DATASET.md)*

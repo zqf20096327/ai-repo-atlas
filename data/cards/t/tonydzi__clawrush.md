@@ -1,10 +1,10 @@
 # tonydzi/clawrush
 
-⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tonydzi/clawrush) · 个人维护 · 中文 README
 
-**个人 AI「第二大脑」构建过程的公开日记与可复用产物仓库**
+**人机协作 CRM 构建过程的公开开发日志与可复用工件集**
 
-记录用 Claude Code 构建个人 AI 数字孪生/第二大脑（C(H+A)RM，人机协作 CRM，框架在 charm-os 仓库）的公开构建日记。内容按目录组织：/devlog 构建日志、/longreads 英俄双语长文、/artifacts 可复用技能模式与脚本、/diary 社交帖索引及 changelog。提供 llms.txt 供 agent 读取，并关联同一实验室的多层仓库体系（治理/记忆/门控/机群等）。仓库本体不含可运行代码，附带的技能包 second-brain-starter-kit（101 个技能）经 npx 单独安装。
+记录用 Claude Code 构建个人"数字孪生/第二大脑"CRM（C(H+A)RM）的公开开发日志仓库：devlog 原始构建日志、longreads 英/俄文章、artifacts 中可复用的技能模式与提示词脚本，附带 RSS feed（Python 标准库+git 构建与校验）。提供 llms.txt 机器可读地图与面向 AI agent 的读取/构建指令；相关技能包 second-brain-starter-kit 通过 npm 一行安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按目录组织的英文/俄文构建日记与长文
-- /artifacts 提供可复用技能模式、提示词与脚本
-- llms.txt 机器可读站点地图，robots.txt 欢迎 AI 爬虫
-- 关联同实验室治理/记忆/门控/机群等多层仓库体系
+- devlog/longreads/artifacts 分层组织：原始日志、文章、可复用技能与脚本
+- llms.txt 机器可读站点地图，robots.txt 欢迎AI爬取，供 agent 直接读取仓库
+- RSS feed 用 Python 标准库构建，带 --check 校验与自测脚本
+- 配套 101 个技能的 second-brain-starter-kit 可一行安装
 
 ## 适用场景
 
-- 追踪一个人机协作 CRM/第二大脑系统的构建过程
-- 提取可复用的 Claude Code 技能模式与提示词
-- 了解 build-in-public 方式运营 AI agent 实验室的记录结构
+- 了解小团队用 AI agent 开发产品的真实过程与踩坑记录
+- 捡取可复用的 Claude Code 技能模式与提示词
+- 订阅 RSS 跟踪实验室每周发布进展
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: - **`/devlog`** — the raw build log: problems → root causes → fixes, plus the Deep Research we ran. Dry, English, m
-> L16: - **`/artifacts`** — reusable pieces: skill patterns, prompts, small scripts, design notes — meant to be lifted and
+> L3: The public build diary of C(H+A)RM, a CRM (customer database) for humans and AI agents working together on a persona
+> L6: **What you get:** raw build logs, essays, reusable skill patterns and small scripts, all in one repo with an RSS fee
+> L74: Updated as the work actually happens, not polished after the fact.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `389c6d3ee4a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `55a0ca5a174a` · [字段定义](../../DATASET.md)*

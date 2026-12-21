@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nearai/cloud-api) · [官网](https://cloud.near.ai) · 组织维护
 
-**Rust 实现的 AI 推理云 API：模型推理、会话与组织管理**
+**TEE 可验证私有 AI 推理的 OpenAI 兼容云 API**
 
-NEAR AI 平台组件，用 Rust 编写的云 API 服务，提供 AI 模型推理接口、对话管理（Chat API 相关）与组织/工作区/API key 管理功能，描述称支持 OpenAI 兼容接口与 TEE 可验证推理，驱动 cloud.near.ai。本地开发通过 Docker Compose 启动 PostgreSQL 与 API 服务，或用 make dev 直接运行；配置采用 YAML 文件；测试需 PostgreSQL 与 cargo-nextest，含 vLLM 集成测试。采用 PolyForm Strict License 1.0.0（非 OSI 开源许可）。
+以 Rust 编写的云 API 服务，为 AI 模型推理与组织管理提供 OpenAI 兼容接口，是 cloud.near.ai 背后的服务。支持 Docker Compose 一键启动或 make dev 本地运行于 3000 端口；提供 /v1/responses 等端点，响应为无状态设计，拒绝 store:true，客户端需自行携带推理历史并回放工具调用结果。集成测试需运行中的 vLLM 实例；账户、计费等管理端点已迁移至 cloud-platform 并返回 410。采用 PolyForm Strict 1.0.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ NEAR AI 平台组件，用 Rust 编写的云 API 服务，提供 AI 模型推理
 
 ## 能力要点
 
-- Rust 实现的 AI 推理与组织管理 API 服务
-- Docker Compose 一键启动 PostgreSQL 与 API 服务
-- vLLM 集成测试与 cargo-audit 安全审计
-- 运行时提供 Scalar 交互式 API 文档与 OpenAPI 规范
+- OpenAI 兼容的 Responses 推理端点，支持流式、推理、语法约束与命名空间工具声明
+- 无状态响应设计：不保留响应/条目历史，客户端自行回放 function/custom 工具调用
+- TEE 可验证推理，为 cloud.near.ai 提供后端
+- cargo-audit 自动安全审计与 Dependabot 每周依赖更新
 
 ## 适用场景
 
-- 自托管 NEAR AI 云推理 API 服务
-- 作为 NEAR AI 平台的一部分做推理与会话管理
-- 基于 OpenAI 兼容接口接入推理服务
+- 自托管需要隐私验证的 LLM 推理服务
+- 为现有 OpenAI SDK 客户端切换到私有推理后端
+- 本地开发调试 NEAR AI 平台的推理接入
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ NEAR AI 平台组件，用 Rust 编写的云 API 服务，提供 AI 模型推理
 
 ## 证据(README 行号)
 
-> L3: A Rust-based cloud API for AI model inference, conversation management, and organization administration. Part of the
-> L101: ### vLLM Integration Tests
+> L3: A Rust-based cloud API for AI model inference and organization administration. Part of the NEAR AI platform alongsid
+> L113: canonical `openai/` models use one native provider Responses inference; other
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `264eac9452b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `30566197b165` · [字段定义](../../DATASET.md)*

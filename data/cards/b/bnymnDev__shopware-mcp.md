@@ -1,10 +1,10 @@
 # bnymnDev/shopware-mcp
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bnymnDev/shopware-mcp) · [官网](https://www.npmjs.com/package/shopware-mcp) · 个人维护 · 中文 README
 
-**面向 Shopware 6 商店的 MCP server：AI 助手运维电商后台**
+**为 Shopware 6 店铺提供 AI 助手工具层**
 
-连接 MCP host 与 Shopware 6 Admin API 的 Node/TypeScript 服务器：提供约 20-27 个精选工具覆盖商品、订单、客户、库存、文档、促销与评论，`shop_audit` 一次调用跑 17 项健康检查，`sales_report`/`stock_forecast` 产出销售报表与补货预测，`checkout_simulate` 经 Store API 以顾客视角试购物并解释失败原因。默认只读，`--allow-write` 下写入先 dry run 且可用预算上限约束；`setup` 命令自动创建最小权限角色与集成。审计与报表也可脱离 MCP host 从 cron/CI 以 CLI 运行。
+shopware-mcp 是面向 Shopware 6 商店的 MCP 服务器，在 MCP host（Claude Desktop、Cursor、CODEX 等）与店铺 Admin API 之间提供约 20 个精选只读工具，覆盖商品、订单、客户、库存、文档、促销等实体；并提供结账模拟、店铺脉搏监测、促销检查、销售报告、18 项健康审计与 AI 购物代理 feed 生成。默认只读，写操作需显式启用并带 dry run 与写预算限制。通过 npm 安装，可在 MCP host 中以一行配置接入。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 17 项检查的 shop_audit 单次调用健康审计
-- 默认只读；写入需 --allow-write 且强制 dry run 预览
-- checkout_simulate 以顾客视角通过 Store API 试结算并解释失败原因
-- 按已装扩展自动注册附加工具（23→27）
+- 约 20 个精选工具以紧凑 JSON 返回，带 Criteria 过滤
+- shop_audit 一次调用执行 18 项检查并输出优先级与示例
+- 默认只读；写操作需 --allow-write，且每次写先展示 dry run
+- 按已安装插件在启动时动态注册额外工具
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP host 里的助手查询和运营 Shopware 店铺
-- 每天一条命令审计店铺健康并生成报表页/Slack 摘要
-- 从 cron/CI 无 host 运行 audit 并按严重度设退出码
+- 通过 MCP 助手查询与管理 Shopware 6 商店的订单和库存
+- 每日生成商店简报与销售报告用于运营巡检
+- 模拟顾客结账以排查促销码失效或不显示问题
+- 为 AI 购物代理生成并校验商品 feed
 
 ## 场景标签
 
- · 领域:电商/Agent 工具
+`AI 助手` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: shopware-mcp: the MCP server for Shopware 6
 > L33: **shopware-mcp is that layer.** One small server that speaks MCP to the host
-> L41: |**The customer's view**|`checkout_simulate` puts products and codes into a throwaway cart through Shopware's own S
+> L54: |**A brake**|Read-only unless you start it with `--allow-write`. Even then every write is a dry run that shows the 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e3fced2a3815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `50d75f55ff17` · [字段定义](../../DATASET.md)*

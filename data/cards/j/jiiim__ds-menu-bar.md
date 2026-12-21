@@ -2,9 +2,9 @@
 
 ⭐ 19 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
 
-**macOS 菜单栏控制工具：启停并监控本地 ds4-server 进程**
+**管理本机 ds4-server 进程的 macOS 菜单栏控制面板**
 
-面向已自建 DwarfStar 环境的用户，在 Mac 菜单栏中启动、停止、配置与监控单个本地 ds4-server 进程，无需保持终端窗口。用户自选可执行文件与 GGUF 模型，应用展示完整启动命令、进程状态、prefill/生成吞吐，并提供性能、KV cache、MTP 投机解码、日志与请求追踪等七面板设置。仅管理本机进程，不下载或构建服务器与模型，不管理远程/Linux/CUDA/ROCm 服务器；兼容性跟踪上游特定 commit，仅识别指定 DwarfStar GGUF 家族。
+面向已有 DwarfStar 本地部署的 Mac 用户：在菜单栏启动/停止/监控单个 ds4-server 进程，展示状态、进程 ID 与可选的 prefill/生成吞吐显示。提供七个设置面板覆盖模型路径、服务端口、上下文与性能参数、KV cache 磁盘检查点、MTP 投机解码与日志/请求追踪。自身不下载或编译 ds4-server 与模型文件，要求用户自备可执行文件与 DwarfStar 专用 GGUF；崩溃时默认自动重启一次。支持 Homebrew cask 与 DMG 安装，需 Apple silicon 与 macOS 26+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 菜单栏启停监控单个 ds4-server，显示状态、PID 与 prefill/生成吞吐
-- 七面板设置：性能（上下文/GPU 功率/SSD 流式加载）、KV cache 磁盘检查点、MTP 投机解码等
-- 应用前可查看完整生成的启动命令，配置改动即时重启生效
-- 崩溃/无响应自动重启一次、日志轮转、可选请求追踪
+- 菜单栏启停与监控单个 ds4-server 进程，显示状态与吞吐
+- 模型感知设置：识别 DwarfStar GGUF 家族并校验文件
+- KV cache 磁盘检查点与 MTP 投机解码配置
+- 崩溃检测与一次性自动重启，轮转日志与可选请求追踪
 
 ## 适用场景
 
-- 在 Mac 上不开终端即可管理本地 ds4-server 的启停与配置
-- 运行本地 OpenAI/Anthropic/Responses 兼容端点供任意客户端调用
-- 对上下文、KV cache、投机解码等服务器参数做模型感知调优
+- 在 Mac 菜单栏管理本地 ds4-server，不开终端窗口
+- 切换不同 ds4-server 构建或模型文件而无需重新下载
+- 为本地端点配置端口、上下文、KV cache 等服务参数
+- 服务器崩溃后自动重启并接收通知
 
 ## 场景标签
 
- · 领域:本地 LLM 服务器管理/桌面工具
+ · 领域:本地 LLM 运行管理工具
 
 ## 证据(README 行号)
 
-> L6: DwarfStar setup. It starts, stops,
+> L5: DS Menu Bar is a native macOS control surface for your existing
+> L7: configures, and monitors one local `ds4-server` process without keeping a
 > L37: - Starts, stops, and monitors `ds4-server` from
-> L28: - Use the resulting local endpoint with any client that speaks one of the
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `7c6bedbadd4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `07330cda94f3` · [字段定义](../../DATASET.md)*

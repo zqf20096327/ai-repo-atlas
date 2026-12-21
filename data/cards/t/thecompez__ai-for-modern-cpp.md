@@ -2,9 +2,9 @@
 
 ⭐ 32 · CMake · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/thecompez/ai-for-modern-cpp) · 个人维护
 
-**供 AI 编码 agent 使用的现代 C++ 工程规范知识库**
+**为 AI 编码 agent 提供现代 C++ 工程规范的知识库**
 
-以 Markdown 工程契约形式组织的知识仓库，供可读取仓库文件的编码 agent 使用；内容含政策规则（docs/policy/）、任务路由指南、正误模式示例、必须可构建的 C++26 参考代码和验证 agent 行为的 evals。使用方式是将本仓库与产品仓库一并交给 agent，通过 AGENTS.md 路由加载适用政策，并按 FAST/NORMAL/HIGH/ULTRA 四档执行强度限定探索预算与验证上限。README 明确说明它不是模型、运行时或编译器，不自动保证软件正确。
+仓库原生形态的工程知识框架，供能读取仓库文件的编码 agent 使用：AGENTS.md 作为策略路由入口，docs/policy 提供稳定规则编号（性能 PERF、安全 SAFE、执行 EXE 等），配任务路由指南、正误示例、必须可构建的 C++26 参考代码与 agent 评测场景。采用 FAST/NORMAL/HIGH/ULTRA 执行强度分级，规定验证上限、发现预算与纠正次数，并要求基于证据的验收。README 明确它不是模型、运行时或编译器，不自动保证产出正确软件；基础用法无需构建参考项目或安装 CLI。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 五类知识：规则、任务路由、模式示例、可构建 C++26 参考、evals
-- FAST/NORMAL/HIGH/ULTRA 四档执行强度与探索预算上限
-- 安全契约覆盖未定义行为预防（SAFE-014–SAFE-020）与性能工程政策（PERF-001–PERF-040）
-- 跨会话 execute/resume 检查点与可选 ORC 编排策略
+- AGENTS.md 路由的规范策略家族（PERF-001–041、SAFE-014–020、EXE-001–008 等）
+- 四档执行强度：定义验证上限、发现预算（文件数/上下文字节）与纠正重试次数
+- 必须可构建的 C++26 可执行参考代码与 agent 行为评测场景
+- 跨会话 execute/resume 检查点恢复与可选 ORC 编排策略
 
 ## 适用场景
 
-- 让编码 agent 按统一工程规范开发或迁移 C++20/23/26 项目
-- 对已发布产品或维护分支以 NORMAL 强度做受限维护
-- 对发布资格或深度审计以 HIGH/ULTRA 强度执行验证与评审
+- 让编码 agent 按统一 C++20/26 工程规范改造既有代码库
+- 新项目从零建立架构与内存安全策略基线
+- 发布前按 HIGH/ULTRA 强度做深度审计与资格验证
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3ea37496f14d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b6ac5346b225` · [字段定义](../../DATASET.md)*

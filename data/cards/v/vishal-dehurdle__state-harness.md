@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/vishal-dehurdle/state-harness) · [官网](https://vishalvermalabs.com/papers/empirical-lyapunov-stability-agent-failure) · 个人维护
 
-**LLM agent 运行时安全监控库：检测 token 失控并诊断失败原因**
+**给 LLM agent 的运行时监控库：早期终止失控任务并给出原因**
 
-面向多轮 LLM agent 的运行时监控库，用 Lyapunov 稳定性能量函数监测 token 消耗相对 warmup 基线的增长比，连续 W 步超阈值即触发熔断，并将失败分类为上下文螺旋、重试风暴、策略漂移等模式并给出修复建议，全程无需额外 LLM 调用。Rust 实现核心（PyO3），提供 Python SDK、装饰器、CLI 及 LangGraph/CrewAI 适配器，可导出 OpenTelemetry 属性。作者自述不提升任务成功率，价值在失败诊断与长循环搜索树的算力节省；不适用于聊天、RAG 或少于 10 轮的 ReAct 循环。
+以 Rust 核心（PyO3 封装）+ Python SDK 形式提供的 agent 运行时监控工具：基于 Lyapunov 能量函数跟踪 token 消耗相对 warmup 基线的增长比，连续超阈值即触发干预，并从能量轨迹分类失败模式（上下文螺旋、重试风暴、策略漂移等）与给出修复建议，全程不产生额外 LLM 调用。提供 GrowthRatioGuard/BoundaryGuard、装饰器用法、LangGraph 与 CrewAI 适配器、CLI 模拟命令及结构化输出。README 自述不提升解决率，适用于搜索树型长循环 agent 与平台级失败诊断，不适合少于 10 轮的 ReAct 循环。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Lyapunov 能量监测触发熔断（约 1μs/步），无额外 LLM 调用
-- 失败模式分类：Context Spiral/Retry Storm/Policy Drift/Early Explosion/Budget Exhaustion
-- 提供 LangGraph/CrewAI/裸 Python 适配器与 CLI 模拟命令
-- SWE-bench 上报告 38.6% 搜索节点减少与 30% 墙钟时间缩短（3,175 次运行验证）
+- Lyapunov 能量监控触发并分类失败模式，无需额外 LLM 调用
+- 提供 LangGraph、CrewAI 适配器与原生 Python 钩子三种接入方式
+- 核心机制以 Rust 实现并附带 CLI simulate 命令
+- README 附带 3,175 次运行的消融与多试验基准数据
 
 ## 适用场景
 
-- 多 agent 生产系统提前终止注定失败的长循环任务
-- 搜索树 agent（MCTS/beam search）控制树级成本爆炸
-- 平台团队在边缘做失败分类并导出 OpenTelemetry 告警
+- 为搜索树型 agent 的分支成本做预算熔断与诊断
+- 平台团队在运行时导出 OpenTelemetry 失败分类
+- 基准测试中识别单次运行差异是否属于噪声
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: Lyapunov-stability monitor for multi-turn LLM agents. Detects token spirals, classifies failure patterns, and tells
 > L30: State-harness monitors token consumption relative to a warmup baseline via a Lyapunov energy function. When the gro
-> L201: Three mechanisms, implemented in Rust (via PyO3):
+> L56: - **Platform teams at scale** — failure classification at the edge, exported as OpenTelemetry attributes.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6366fe0df038` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cc8f5d8a184f` · [字段定义](../../DATASET.md)*

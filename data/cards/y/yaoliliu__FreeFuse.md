@@ -2,16 +2,16 @@
 
 ⭐ 253 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
 
-**多主体 LoRA 免训练融合推理库：多角色一图生成**
+**训练无关的多主体 LoRA 融合推理库：免遮罩生成多主体图像**
 
-TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级路由（FreeFuseAttn）将多个主体 LoRA 融合到同一张图，无需重训练 LoRA、无需模型修改或用户绘制遮罩，只需提供主体激活词即可接入标准工作流。支持 Flux.dev、SDXL、Z-Image-turbo、FLUX.2-klein、Krea2 等模型的 diffusers 与 ComfyUI 两条运行路径，并可叠加 ControlNet/IPAdapter/Redux；显存不足时可开启量化降低占用。
+围绕论文提出的 FreeFuse 方法实现：在推理阶段通过自适应 token 级路由（FreeFuseAttn），利用 flow matching 模型的语义对齐将各主体 LoRA 输出限定到对应空间区域，实现多主体文本到图像生成中的 LoRA 自动融合；无需额外训练、模型修改或用户手绘遮罩，只需提供主体激活词。支持 ComfyUI 节点安装与 diffusers 源码运行，覆盖 Flux、SDXL、Z-Image-turbo、FLUX.2-klein、Krea2 等模型，并提供 ControlNet/IPAdapter/Redux 组合与量化选项以降低显存占用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级�
 
 ## 能力要点
 
-- 训练时无需额外训练或用户定义 mask，仅需主体激活词
-- FreeFuseAttn 在去噪早期动态匹配主体 token 与空间区域
-- 支持 diffusers 与 ComfyUI 双路径及 ControlNet/IPAdapter/Redux 叠加
-- 支持量化选项以降低 VRAM 占用
+- 推理期 Adaptive Token-Level Routing 实现免训练多 LoRA 融合
+- ComfyUI 节点（comfy node install freefuse）与 diffusers 两种使用路径
+- 支持 ControlNet/IPAdapter/Redux 组合及文本到音视频的 MiniMax H3 工作流
+- 提供量化开关以降低 VRAM 占用
 
 ## 适用场景
 
-- 用多个角色 LoRA 生成单张多主体图像
-- 在 ComfyUI 工作流中免训练融合多个主体 LoRA
-- 显存有限时开量化运行 Flux 多主体生成
+- 多个角色 LoRA 合成到同一张图像且不互相串特征
+- 在 ComfyUI 现有工作流中免遮罩做多主体生成
+- 复现论文中 Flux/SDXL/Z-Image 上的多主体对比实验
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ TMLR 论文 FreeFuse 的官方实现，通过推理阶段的自适应 Token 级�
 
 ## 证据(README 行号)
 
-> L26: This paper proposes **FreeFuse**, a training-free framework for multi-subject text-to-image generation through auto
-> L48: ## 🚀 Quick Start
+> L27: This paper proposes **FreeFuse**, a training-free framework for multi-subject text-to-image generation through auto
+> L56: comfy node install freefuse
+> L79: python main_freefuse_flux.py
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `f70cf102ba79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `35fedd1ff5fb` · [字段定义](../../DATASET.md)*

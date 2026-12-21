@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
-**把多个编码 agent 订阅接入同一对话的桌面客户端**
+**多编码 agent 统一桌面客户端：中途切换且上下文保留**
 
-以单个 Rust 二进制分发的桌面应用：将 Claude Code、Codex、Cursor、GitHub Copilot 等编码 agent 通过原生 CLI 或 ACP 接入同一工作区，支持对话中途切换 agent 并保留上下文。Orchestrator 模式由 lead agent 在隔离 git worktree 中并行调度多个 worker，配额不足时自动改路由。可通过受管理的 llama-server 运行本地 GGUF 模型，也可接入 OpenAI、OpenRouter 等托管 API。提供 /plan、/evidence、/learn 等斜杠命令、检查点回滚、内置 diff 编辑器与 Source Control 面板。支持 macOS、Linux、Windows、Android，MIT 许可，应用未经 Apple 公证。
+用 Rust 编写的桌面应用（egui/eframe），将 Claude Code、Codex、Cursor、GitHub Copilot 等 agent 订阅与 API、本地模型汇入同一对话，支持中途切换 agent 并携带上下文、多 agent Orchestrator 团队在隔离 git worktree 并行协作、按回合路由与配额故障转移。内置 diff 编辑器、源代码管理、/plan、/evidence 取证、/learn 规则沉淀、Whisper 本地语音输入，自动安装 llama-server 运行 GGUF 模型。MIT 许可，提供 macOS/Linux/Windows/Android 安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 对话中途切换 agent 并保留上下文，Claude Code/Codex 走原生 CLI，其余经 ACP 接入
-- Orchestrator 在隔离 git worktree 并行调度 worker agent，支持配额感知改路由
-- 本地模型路径：自动安装 llama-server 并下载 HuggingFace GGUF 模型，LM Studio/Ollama/llama.cpp 亦可接入
-- Evidence mode 捕获前后截图与检查结果并在回复下引用验证报告
+- 中途切换编码 agent 且携带完整对话上下文
+- Orchestrator 主导 agent 在隔离 git worktree 中调度并行 worker 并三方合并
+- Router 按回合选择模型并在配额耗尽时故障转移
+- 自动安装 llama-server 下载并运行 HuggingFace GGUF 模型
 
 ## 适用场景
 
-- 在同一个对话里混用已有的 Claude Code、Codex、Copilot 等订阅
-- 把大任务拆给多个并行 agent 在不同 worktree 上协作
-- 离线或隐私场景下在本机运行 GGUF 模型驱动编码 agent
+- 在一个客户端里同时使用多个编码 agent 订阅
+- 把大任务拆给多个 agent 并行改代码再统一审查
+- 在本地机器上运行开源模型做私有代码助手
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, and Muse Code in one workspace.
 > L105:  Any provider, or all of them. Claude Code and Codex run directly on their native CLIs; Antigravity (<code>agy acp
-> L156: |**Local HF / Remote HF**|Managed `llama-server` locally or on another machine over SSH|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5839d58e16b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8633234d2485` · [字段定义](../../DATASET.md)*

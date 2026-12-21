@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hexamatic/pihole-mcp) · 个人维护
 
-**让 AI 助手通过 MCP 管理 Pi-hole v6 DNS 的 Go 服务器**
+**让 AI 助手管理 Pi-hole v6 的 MCP 服务器（82 个工具）**
 
-用 Go 编写的单一二进制 MCP 服务器，为 AI 助手提供对 Pi-hole v6 实例的操作通道：覆盖约 95% 的 Pi-hole v6 REST API，含 82 个工具、9 个 prompt、5 个 resource，涉及 DNS 拦截、域名与列表管理、查询分析、DHCP、网络设备与系统管理。支持只读模式（PIHOLE_READ_ONLY）与工具集裁剪（PIHOLE_TOOLSETS）控制暴露面，支持多实例配置、实例间 diff 与带 dry-run/confirm token 的同步。提供 Homebrew、Scoop、go install、Docker、deb/rpm 包与二进制下载多种安装途径。
+以单个 Go 二进制形式发布的 MCP 服务器，连接 Pi-hole v6 REST API，为 AI 助手提供 DNS 阻断、域名/列表/组管理、查询日志分析、DHCP、网络设备与备份恢复等 82 个工具（双实例为 84），另有 9 个 prompts 与 5 个 resources。支持多实例对比与带 dry-run 确认令牌的同步；提供只读模式（48 工具）与 toolsets 裁剪工具面；发布物带 cosign 签名与 SBOM。需配置 Pi-hole URL 与管理密码方可运行。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 82 个工具（配置第二实例后 84 个），覆盖约 95% 的 Pi-hole v6 REST API
-- PIHOLE_READ_ONLY 只读模式在每次调用时强制执行，PIHOLE_TOOLSETS 进一步收窄工具面
-- 多实例 diff 与同步：dry-run 计划 + confirm token 确认后才写入
-- 发布件带 cosign 签名、SPDX SBOM 与 SLSA 构建证明，收录于官方 MCP Registry
+- 82 个工具覆盖约 95% 的 Pi-hole v6 REST API，含多实例 diff/sync
+- PIHOLE_READ_ONLY 与 PIHOLE_TOOLSETS 两级收紧可调用工具面
+- 多实例同步采用 dry-run 计划加 confirm token，漂移即拒绝应用
+- 单一 Go 二进制，提供 Homebrew/Scoop/Docker/deb/rpm/预编译二进制多种安装方式
 
 ## 适用场景
 
-- 用自然语言让 AI 助手暂停/恢复 DNS 拦截、排查域名被拦截原因
-- 让 AI 助手梳理未更新的 blocklist 并做拦截统计复核
-- 对比并同步家里两台 Pi-hole 的配置
-- 在改动前让 AI 助手导出 teleporter 备份
+- 用自然语言让 AI 助手暂停/恢复 DNS 阻断、排查某域名被哪个列表拦截
+- 管理家庭网络中多台 Pi-hole 并对比、同步配置
+- 变更配置前先用只读模式查询统计与网络设备信息
 
 ## 场景标签
 
- · 领域:网络工具/MCP 生态
+ · 领域:网络管理/家庭实验室工具
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b6fa59c7ce83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dfa61e1d17e0` · [字段定义](../../DATASET.md)*

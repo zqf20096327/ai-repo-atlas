@@ -2,15 +2,15 @@
 
 ⭐ 20 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/eugeniughelbur/doceo) · 个人维护
 
-**Claude Code 个人学习技能：把任意主题变为一屏可视化课程**
+**Claude Code 技能：把任何主题变成带记忆与反馈环的一屏可视化课程**
 
-面向使用 Claude Code 的开发者的 AI 导师技能（skill）。以 /doceo 命令将概念、仓库、文件、URL 或对话中的困惑点转换为一屏课程：一句回答、SVG 示意图、类比、自测题，并生成 HTML 页面与 Mermaid markdown 笔记。通过本地记忆文件夹（profile/learnings/index/领域地图）记录已学内容，课后反馈提炼为教学规则供后续课程读取。安装方式为 git clone 到 ~/.claude/skills，需 Claude Code 运行，数据全部本地存储。
+作为 Claude Code 技能运行，用户用 /doceo 命令输入概念、URL、文件或代码目录，生成固定结构的一屏课程：一句话回答、SVG/Mermaid 图示、类比、自测小题，并输出 HTML 页面与 markdown 笔记。每次课后询问反馈，反馈沉淀为教学规则写入本地记忆文件夹（profile/learnings/maps），后续课程先读规则再讲解。数据全部存本地，无需 API key 或外部服务；Obsidian 目录合适但非必需。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 固定课程结构：回答+SVG 图+类比+自测题，约一屏
-- 本地记忆文件夹（profile/teaching rules/课程索引/领域地图）实现课程递进
-- 每课后一道反馈题，沉淀为教学规则的自改进循环
-- 生成 HTML 课程页与含 Mermaid 图的 markdown 笔记，可放入 Obsidian
+- 固定课程骨架：答案/图示/类比/自测，控制在一屏内
+- 本地记忆文件夹：profile、教学规则、领域地图，课程间互相衔接
+- 课后单一反馈问题转化为持久教学规则的自改进环
+- 每课产出渲染 HTML 页与含 Mermaid 图的 markdown 笔记
 
 ## 适用场景
 
-- 快速理解陌生概念、仓库或继承的代码模块
-- 把技术任务拆成带完成标准的婴儿步骤
-- 让解释基于我已知的内容逐步积累，而非每次从零开始
+- 快速理解陌生代码仓库或目录的职责与数据流
+- 学习新概念（如 LLM、OAuth、CAP 定理）时获得结构化一屏讲解
+- 把报错信息变成解释原理的课程而非只给修复方案
+- 在长期学习过程中让课程基于已学内容递进
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: An open-source **AI tutor skill for Claude Code**. Point it at anything you don't understand and instead of a wall o
-> L226: Claude Code (CLI, desktop, or IDE extension). No API keys, no external services, no dependencies.
+> L211: A Claude Code skill that works as a personal AI tutor: it turns any topic, codebase, file, or URL into a one-scree
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `708e3b44b099` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3786582591ac` · [字段定义](../../DATASET.md)*

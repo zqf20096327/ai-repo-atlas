@@ -2,9 +2,9 @@
 
 ⭐ 18 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/llm-quant-benchmarks) · [官网](https://models.specul.com/benchmark/) · 个人维护 · 中文 README
 
-**GGUF 量化模型选型数据集与报告：保真度、保留率与帕累托前沿对比**
+**本地 LLM 用户选 GGUF 量化版本的基准对比数据集**
 
-面向本地大模型选型的数据基准仓库：汇总 18 组发布方数据源、427 个数值，以 KLD/Top-1 一致率/PPL 衡量保真度，计算能力保留率与 GGUF 体积的帕累托前沿，提出「斩杀区」概念标记被支配档位。提供 12 项基准的分模型估算图、同协议实测分图、选型对决器与测试探索器等静态页面，附中英双语报告与逐项来源台账，并用 Python 生成器支持重跑。明确声明跨口径数据仅作方向参考，不比绝对分数。
+一份 GGUF 量化质量对比数据仓库，覆盖 Qwen4-35B-A3B、Qwen3.8-27B、Flash-Next、Inkling-2-Mini、Muse Glimmer 1.5、DeepSeek-V4.1-Flash 六个模型与 12 个基准。机制上以「官方分×保真度」估算量化后得分，用保真度（KLD/Top-1/PPL）、能力保留率、Pareto 前沿与 kill-zone 分析辅助选型；所有数字带可溯源账本（22 个来源组、462 个数字），并提供在线交互页面与本地 HTML 工具、双语报告与 19 个 Python 图表生成器。限制：各模型保真度协议不同，只用于方向性判断，不可引用绝对分。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 Qwen4-35B-A3B、Qwen3.8-27B、Flash-Next、Inkling-2-Mini 四模型多量化档位
-- 18 组数据源、427 个可核对数值的来源台账与逐项复核记录
-- 选型对决器与测试探索器等 8 个静态 HTML 工具
-- 13 个 Python 生成器可重跑全部图表与报告
+- 估算机制：官方分×量化层保真度，输出量化后估计分
+- 60 个量化层的分层选型矩阵与 size×fidelity 散点图
+- 462 个可验证数字的溯源账本与审计修正记录
+- 双语报告与 site/ 目录下 19 个可重跑的 Python 生成器
 
 ## 适用场景
 
-- 为 24GB 显存预算挑选合适的 GGUF 量化档位
-- 核对某个量化发布方实测数据的原始出处
-- 判断模型内部选 Q4 还是 Q5 时查同协议实测分
+- 我在 24GB 显存预算内挑选合适的 GGUF 量化层级
+- 我想对比两个模型的量化候选谁更值得部署
+- 我需要核查某个量化评测数字的原始出处
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L130: |`site/SOURCES.md` / EN / 交互版|**数据来源台账**：18 组数据、427 个可核对数值、6 项缺口说明|
-> L161: - `site/assets/` — 9 组数据源（JSON）、92 张 SVG 与 92 张带仓库水印的透明 PNG
+> L1: # LLM Quant Benchmarks
+> L3: **English** · 中文 · Quantized LLM selection: fidelity · capability retention · Pareto frontier · the **kill zone**
+> L163: |`site/SOURCES.en.md` / ZH / interactive|**Provenance ledger**: 22 source groups, 462 verifiable numbers, 6 docume
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `857046366afa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cfedd462c48f` · [字段定义](../../DATASET.md)*

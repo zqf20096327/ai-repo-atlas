@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/3aKHP/prts-mcp) · 个人维护 · 中文 README
 
-**向 AI agent 提供明日方舟 Wiki 与游戏数据的 MCP 服务器**
+**面向明日方舟同人创作 AI agent 的 PRTS 维基 MCP 服务器**
 
-面向明日方舟同人创作 AI agent 的 MCP Server：通过 PRTS Wiki MediaWiki API 与自动同步的干员游戏数据表，向 Claude Desktop、Claude Code、Chatbox 等 MCP 客户端提供 24 个工具，覆盖 Wiki 检索、干员档案/语音/立绘、剧情全文与摘要、敌人/关卡/物品数据的正则全文检索。3.x 起为 Rust 单体实现，预编译二进制、npm 包与 Docker 镜像均内置只读数据快照，支持离线查询；数据每小时后台自动同步，经 manifest SHA-256 校验后切换。
+以 MCP 协议暴露 24 个工具的服务器，数据来源为 PRTS Wiki MediaWiki API 与自动同步的本地游戏数据（干员档案、语音线、剧情、敌人、关卡、物品、立绘）。面向接入 MCP 客户端（Claude Desktop、Claude Code、Chatbox 等）的同人创作场景。3.x 为单一 Rust 原生实现，提供 npm/PyPI/crates.io 启动桥与预编译二进制，支持 stdio 与 Streamable HTTP 两种传输。源码或 crates.io 安装不捆绑回退数据，依赖启动时自动同步或本地数据路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 24 个 MCP 工具：Wiki 检索、干员档案/语音/属性、剧情对话与 LLM 摘要、敌人/关卡/物品正则全文检索
-- Rust 原生实现，预编译二进制/Docker/npm 三种分发，含校验的只读数据快照可离线查询
-- 数据通过自建 pipeline 每小时自动同步，manifest SHA-256 验证失败时旧数据不中断
-- 支持 HTTP 与 stdio 两种传输，输出可选 content/structured 双通道
+- 24 个 MCP 工具覆盖维基检索、干员档案/语音线、剧情全文正则搜索、敌人/关卡/物品查询
+- Rust 原生实现，提供 Linux/Windows/macOS 预编译二进制与 Docker 镜像，无需语言运行时
+- 支持 stdio 与 Streamable HTTP 传输，输出可选 Markdown content 或 structuredContent
+- operator_artwork 工具默认从 MediaWiki 拉取并缓存立绘，可选本地同步 AKDP 图像包
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端在写同人或查设定时直接读取方舟剧情与干员资料
-- 对剧情台词、干员数据做正则全文检索与角色出场统计
-- 在服务器上以 Docker 部署，供多个 agent 客户端共享数据服务
+- 在 Claude Desktop 等客户端中查询明日方舟干员档案与语音线辅助同人写作
+- 跨剧情全文正则检索角色台词与出场章节
+- 自托管 MCP 服务为创作工具提供游戏数据接口
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:游戏/AI 工具链
 
 ## 证据(README 行号)
 
-> L12: An MCP Server for Arknights fan creation (同人創作) AI agents. Powered by the PRTS Wiki MediaWiki API and auto-synced o
-> L66: For MCP client configuration snippets (`Claude Desktop`, `Claude Code`, `Roo Code`, `Codex`), see the Agent & MCP B
+> L12: An MCP Server for Arknights fan creation (同人创作) AI agents. Powered by the PRTS Wiki MediaWiki API and auto-synced o
+> L100: The server exposes 24 MCP tools (`IMAGES_ENABLED=false` disables `operator_artwork`, leaving 23 tools):
+> L16: Starting with 3.x, PRTS-MCP is unified into a single native Rust implementation at the repository root, with its C 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `de1844d6615f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `550d9e5d83b5` · [字段定义](../../DATASET.md)*

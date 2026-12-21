@@ -2,9 +2,9 @@
 
 ⭐ 18 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/opktunme/XTLLM) · 个人维护
 
-**Windows 上用 Vulkan 在消费级 AMD GPU 跑超大 MoE 模型的推理引擎**
+**在消费级 AMD GPU 上用 Vulkan 运行超大 MoE 模型的推理引擎**
 
-C++ 编写的实验性纯文本 Vulkan 推理引擎，面向在消费级 AMD 显卡上运行超大规模 MoE 模型：VRAM 存放模型专用工作集，系统 RAM 存放限额专家层，冷数据留在 NVMe，长上下文 K/V 状态放在显式核算的主机内存。支持 Qwen3.5/3.6/3.8、DeepSeek V4、Nemotron 3 Nano 等后端，模型权重不随附分发。仅 RDNA2 RX 6700 XT 12GB 经硬件验证，RDNA3/4 为预期兼容；Windows 10 22H2/11、Vulkan 1.3 驱动、Python 3.11+、NVMe 盘为前置条件，Linux 与非 AMD 设备未验证。发行 ZIP 含原生引擎与转换器，无需自行编译。
+XTLLM (eXpert-Tier LLM) 是一个实验性、纯文本的 Vulkan 推理引擎，面向在消费级 AMD GPU 上运行超大混合专家（MoE）模型。核心机制是分层内存设计：模型特定工作集驻留 VRAM，预算化的专家层驻留系统 RAM，冷余部分存于 NVMe，长上下文 K/V 状态存放于显式核算的主机内存。支持 Qwen4、DeepSeek V4、Nemotron 3 Nano 等 8 个模型后端，提供统一启动器与 reference/full/fast 三类配置档。限制：仅支持 Windows/RDNA2，为研究预览，权重不随附，形状特化而非通用加载器。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ C++ 编写的实验性纯文本 Vulkan 推理引擎，面向在消费级 AMD 显
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- VRAM/RAM/NVMe 三级显存层级设计运行大于显存的 MoE 模型
-- 7 个模型后端，最大至 284B 参数（~13B 激活）
-- 有界长上下文执行，最高至 ~1M 上下文
-- 发行 ZIP 含原生引擎与转换器，无需 CMake/编译器/Vulkan SDK
+- 三层内存层级：VRAM 工作集 + 预算化 RAM 专家层 + NVMe 冷存储
+- 单一可执行文件自动检测转换后的模型，支持 --ram-gib/--device-slots 覆盖
+- RX 6900 XT 上 Qwen4-35B-A3B Q4 档实测 58.04 tok/s 解码
+- fast 配置档显式警示且永不被自动选择
 
 ## 适用场景
 
-- 在 12GB AMD 显卡上本地运行百亿至千亿参数 MoE 模型
-- 大系统内存 + NVMe 场景下做长上下文解码
-- RDNA2/3/4 显卡的 Windows 本地推理（仅 RDNA2 已验证）
+- 在 RX 6700 XT/6900 XT 等消费级 AMD 显卡上本地运行超 VRAM 容量的 MoE 大模型
+- 用系统 RAM 与 NVMe 分摊专家权重，避免多卡方案
+- 复现 README 中给出的各模型解码速度与配置档
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ C++ 编写的实验性纯文本 Vulkan 推理引擎，面向在消费级 AMD 显
 
 ## 证据(README 行号)
 
-> L26: XTLLM (eXpert-Tier LLM) is an experimental, text-only Vulkan inference engine for
-> L39: > **Status:** Windows/RDNA2 research preview. Greedy text generation is working.
+> L36: XTLLM (eXpert-Tier LLM) is an experimental, text-only Vulkan inference engine for
+> L49: > **Status:** Windows/RDNA2 research preview. Greedy text generation is working.
+> L80: Requirements are Vulkan 1.3, 64-lane subgroup support, sufficient device-local
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `643a6fa39d1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6b7f5e8acbc7` · [字段定义](../../DATASET.md)*

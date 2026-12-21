@@ -2,9 +2,9 @@
 
 ⭐ 19 · 推送 2026-11-15 · [GitHub](https://github.com/mrtnrocks/awesome-developer-finance) · 个人维护
 
-**面向开发者的金融开源工具与 AI agent 策展清单**
+**面向金融开发者的开源与 AI agent 资源清单**
 
-由个人维护的 awesome 类策展清单，面向金融领域的开发者，汇集开源项目、可编程 API 与自主 AI agent 资源。内容按 AI/LLM Agents、交易平台、投研分析、组合与个人财务管理、银行支付、数据 API、量化库等类别组织，条目覆盖多 agent 交易框架（如 TradingAgents、AI-Hedge-Fund）、回测平台（freqtrade、NautilusTrader）、研究终端（OpenBB、FinceptTerminal）与面向 AI agent 的金融数据 API。本身为纯清单，不提供可安装运行的软件。
+按主题组织的金融领域开源资源策展清单，收录开源项目、可编程 API 与自主 AI agent 资源，分为 AI & LLM Agents、交易平台、投研分析、组合管理、银行支付、数据 API、量化库、Skills 等类别，每条附一句话简介并链接原仓库。内容覆盖量化分析、算法交易机器人、Fintech 平台、LLM 应用与组合管理。README 未包含安装方式与硬件要求，属导航型清单。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 收录 AI/LLM 金融 agent、量化交易平台、数据 API 等多类别资源
-- 覆盖交易、投研、组合管理、银行支付、量化库等金融开发场景
-- 含面向 AI agent 与 LLM 设计的金融数据 API 条目
+- 16 条金融交易/研究方向的 AI agent 与 LLM 项目条目
+- 覆盖交易平台、投研终端、数据 API、量化库等 8 个类别
+- 包含多 agent 交易框架、K 线与时间序列基础模型条目
 
 ## 适用场景
 
-- 为量化交易或金融 AI 项目寻找开源框架与工具
-- 查找面向 AI agent 的金融数据 API
-- 了解金融科技开源生态的资源分布
+- 查找金融交易或投研方向的开源 AI agent 项目
+- 了解量化与算法交易可用的开源平台和数据 API
+- 为金融 LLM 应用选型搜集候选资源
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0d4112528dbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d6cbf99df7e7` · [字段定义](../../DATASET.md)*

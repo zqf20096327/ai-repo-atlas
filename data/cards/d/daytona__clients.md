@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/daytona/clients) · [官网](https://daytona.io) · 组织维护
 
-**Daytona 平台的官方 SDK、API 客户端与 CLI/MCP 工具集**
+**Daytona 沙箱基础设施的官方 SDK 与 CLI 客户端库**
 
-Daytona（面向运行 AI 生成代码的安全弹性基础设施）的客户端仓库：提供 TypeScript、Python、Ruby、Go、Java 五种语言的 SDK 与生成的 API 客户端，以及 CLI 与 MCP 工具。CLI 可经 Homebrew 安装或从 GitHub Releases 下载二进制（带 SLSA 构建来源证明，可用 GitHub CLI 验证）。使用需设置 DAYTONA_API_KEY。仓库内部用 yarn/poetry/bundle 管理开发依赖，基于 OpenAPI 规范生成本地客户端。
+Daytona V2 的官方客户端仓库，包含 Python/TypeScript/Go 三种 SDK 与 Go 编写的 daytona CLI，通过 API 暴露沙箱的进程、文件、Git、代码执行、端口与 computer-use 等资源。关键机制包括可序列化的无凭据句柄以支持多 worker 重连（面向 RL rollouts）、可共享卷、可恢复的日志流与 SSE 文件监听、预签名文件传输链接、网络策略与密钥附件的 compare-and-swap 写入、进程退出动作。验证方式为各子目录内的 pytest/npm test/go test 套件，端到端测试需设置 DAYTONA_API_KEY 指向 Daytona 部署。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Daytona（面向运行 AI 生成代码的安全弹性基础设施）的客户端
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@ Daytona（面向运行 AI 生成代码的安全弹性基础设施）的客户端
 
 ## 能力要点
 
-- 五种语言的 SDK 与生成的 API 客户端
-- CLI 提供 Homebrew 安装与平台二进制下载
-- 发布二进制携带 GitHub artifact attestation（SLSA 构建证明）
-- 提供 MCP 工具
+- Python/TypeScript/Go 三语言 SDK 共享同一 OpenAPI 契约
+- 可序列化 sandbox 句柄支持跨 worker 重连，面向 RL rollouts 场景
+- SSE 支持的文件监听、可恢复日志流与预签名传输链接
+- 网络策略、密钥附件等写入采用 If-Match compare-and-swap
 
 ## 适用场景
 
-- 在自己的应用中集成 Daytona 沙箱代码执行环境
-- 通过 CLI 或 MCP 工具管理 Daytona 实例
-- 用官方 SDK 构建 AI agent 的代码执行后端
+- 为 AI agent 提供沙箱中的代码执行环境
+- 在多个 worker 之间分发并重连 RL rollout 任务
+- 通过 CLI 或 SDK 管理沙箱的卷、密钥与网络策略
 
 ## 场景标签
 
- · 领域:AI 基础设施/代码执行沙箱
+ · 领域:AI 基础设施/开发工具
 
 ## 证据(README 行号)
 
-> L1: # Daytona Clients
-> L3: SDKs, generated API clients, and the CLI/MCP tools for Daytona.
+> L1: # Daytona SDKs — V2 (TypeScript + Python + Go)
+> L8: The SDKs expose Daytona's API through resource handles and namespaces for
+> L30:  process reconnects with `sandbox.process.connect(...)` — built for RL
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `281c178cd401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `78ee5104cb55` · [字段定义](../../DATASET.md)*

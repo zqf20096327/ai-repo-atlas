@@ -2,9 +2,9 @@
 
 ⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
 
-**在 Apple Silicon Mac 上运行 Qwen 模型的本地推理引擎**
+**Mac 上本地运行 Qwen/Glimmer/Inkling 模型的推理引擎**
 
-基于 Inco AI Splash 的 fork，提供更快的 GPU kernel 与推测解码草稿机制（从提示词取猜测、更轻的草稿模型），面向 Qwen3.8-27B 与 Qwen3.6-35B-A3B 模型。以 macOS arm64 压缩包发布，启动本地服务后暴露 OpenAI 与 Anthropic 兼容 API，附带一键连接 Claude Code/OpenCode/Codex 等 coding agent 的命令及 agent 技能文件。要求 Apple silicon M3 及以上、24 GB 内存、macOS 26.4+。
+面向 Apple Silicon（M3 及更新）的本地 LLM 推理引擎，Splash 的分支并加入更快的 Metal GPU 内核。以预编译 tar.gz 分发，一条命令启动 OpenAI/Anthropic 兼容 API 服务器，内置五个开源模型的 DFlash2 投机解码草稿，并附带一键接入 OpenCode/Claude Code/Codex 的编码代理入口。限制：仅限 macOS、24 GB 以上内存、源码构建需完整 Xcode，Muse Glimmer 暂为纯文本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 推测解码：草稿模型猜多 token、全模型一步校验，输出与全模型一致
-- 服务端提供 OpenAI 与 Anthropic 兼容 API
-- 内置连接 coding agent 的命令（opencode/claude/codex/hermes）与 .claude/skills 技能
-- 支持文本-only 模式为小内存 Mac 节省显存
+- 以 OpenAI 与 Anthropic 兼容 API 提供本地推理服务
+- 五个模型各一条 serve 命令，自动下载模型与 DFlash2 草稿
+- 一键启动 OpenCode/Claude Code/Codex 编码代理连接
+- 附 .claude/skills 安装/启停 Pulsar 的 agent skill
 
 ## 适用场景
 
-- 在 Mac 本地跑 Qwen 大模型供应用通过 API 调用
-- 为本地 coding agent 提供低延迟的模型后端
-- 对粘贴文件编辑等重复性生成任务加速输出
+- 在 MacBook 上本地跑 Qwen/Muse Glimmer 模型并暴露 API 给应用
+- 用本地模型驱动 OpenCode/Claude Code 等编码代理
+- 对比不同引擎在同一硬件上的吞吐表现
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L30: ./pulsar serve --model mlx-community/Qwen3.8-27B-4bit
-> L34: setting up Python. The server speaks the OpenAI and Anthropic APIs, so most apps can use it as is.
+> L3:  The fastest way to run Qwen, Inkling and Muse Glimmer on a Mac.
+> L42: Open <http://127.0.0.1:8000> to chat. The server speaks the OpenAI and Anthropic APIs, so most apps can use it as i
+> L147: A model writes one token (a word or part of one) at a time. Pulsar pairs it with a small draft model that guesses 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `7a2564ee22c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1d6655536ef0` · [字段定义](../../DATASET.md)*

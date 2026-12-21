@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/langchain-ai/quickjs-rs) · 组织维护
 
-**在 WebAssembly 沙箱中执行 JavaScript 的 Python 库**
+**让 Python 在沙箱中安全运行 LLM 生成 JS 脚本的库**
 
-纯 Python 包，将 quickjs-ng 经 rquickjs 编译为 wasm32-wasip1，由 wasmtime 驱动，在 WebAssembly 线性内存沙箱内执行不可信 JS：引擎无法访问宿主指针。支持宿主 loader 回调解析 ES 模块、OXC 转换剥离内联 TypeScript、整堆快照保存/恢复、内存上限与超时中断等资源限制。单一通用 wheel，唯一运行时依赖 wasmtime，需 Python 3.11+。README 自声明为实验性，投产前需阅读安全指南。
+在 Python 进程内通过沙箱运行 JavaScript 的库，定位的场景是语言模型生成短脚本并调用宿主提供的函数：每个脚本在几毫秒内启动的独立 QuickJS VM（quickjs-ng 编译为 WebAssembly，由 wasmtime 运行）中执行，无文件系统、网络与浏览器 API，只能访问显式注册的 Python 宿主函数，带默认 64 MiB 内存上限与 5 秒超时，支持 async 宿主函数、TypeScript 类型剥离、上下文快照与恢复。以纯 Python wheel 分发，运行时唯一依赖为 wasmtime。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- quickjs-ng 编译为 wasm 由 wasmtime 驱动，沙箱内执行不可信 JS
-- 宿主 loader 回调解析 ES 模块，normalize 返回 None 拒绝加载
-- TypeScript 类型剥离（OXC 转换 .wasm），无类型检查
-- 整堆快照与恢复（含 build_id 校验）、内存上限与超时中断
+- 进程内 WebAssembly 沙箱，每个 context 独立 wasm 实例隔离
+- 毫秒级启动新 VM，带 64 MiB 内存上限与 5 秒 eval 超时
+- 宿主函数为普通 Python 函数，支持 sync/async 与 Promise
+- 支持上下文快照/恢复与 .ts/.tsx 类型剥离
 
 ## 适用场景
 
-- 在 Python 服务中安全执行不可信 JavaScript 代码
-- 为 agent/工具调用提供隔离的 JS 运行环境
-- 需要快照/恢复 JS 执行状态的场景
+- 让语言模型生成的脚本在受限沙箱中调用你提供的函数
+- 为不可信脚本设置内存与执行时间上限防止死循环
+- 在同一 Python 进程内隔离运行多段 JavaScript 代码
 
 ## 场景标签
 
- · 领域:开发工具/沙箱运行时
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Sandboxed JavaScript execution for Python.
-> L5: JS runs inside a WebAssembly sandbox: quickjs-ng (a QuickJS fork) via rquickjs is compiled to `wasm32-wasip1` and dr
+> L8: quickjs-rs runs JavaScript from Python, inside a sandbox, in the same process.
+> L10: It exists for one job: a language model writes a short script that calls functions you provide, and you run it.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `a97b9cc5bca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `29d80f6369b0` · [字段定义](../../DATASET.md)*

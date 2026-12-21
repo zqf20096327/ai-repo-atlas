@@ -1,10 +1,10 @@
 # saadkamal/monstarx-studio
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 组织维护
 
-**在 Mac/Windows 上从文件夹加载本地模型并附带适配器的聊天客户端与本地 OpenAI API**
+**本地运行模型文件夹并提供 OpenAI 兼容 API 的 Mac/Windows 聊天应用**
 
-面向制作或修改模型的人群的桌面应用：从文件夹加载 MLX（Mac）或 GGUF（Windows）模型，可叠加 LoRA 适配器，提供聊天窗口与监听 127.0.0.1:8080/v1 的本地 OpenAI 兼容 API。内置 30 个 Hugging Face 模型下载列表并校验 checksum；首次启动自动下载 pinned 版本的 mlx-lm（Mac）或按显卡选择 CUDA/Vulkan/CPU 版 llama.cpp（Windows），无需终端操作。提供 Qwen4 35B 内存节省预设、OpenRouter 托管模型接入与本地/托管对比、附件文件阅读、26 种语言界面。声明仅供实验与研究用途。
+面向制作或修改模型的人群（微调、adapter、新架构）的桌面应用：从文件夹读取 MLX（Mac）或 GGUF（Windows）模型并直接加载，可选挂载 adapter 并校验兼容性，通过聊天窗口对话，同时在 127.0.0.1:8080/v1 提供 OpenAI 兼容 API，adapter 不因模型别名被丢弃。首次启动自动安装引擎（Mac 装 mlx-lm，Windows 按显卡装 llama.cpp），无需终端。含模型下载、内存节省预设、局域网模型共享。声明仅为实验与研究用途，需要用户自行承担所运行模型的责任。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从本地文件夹加载模型并可叠加适配器，加载前校验适配器与基础模型匹配
-- 本地 OpenAI 兼容 API，无论客户端请求什么模型名都返回已加载模型
-- Mac/Windows 各自自动安装 pinned 引擎（mlx-lm / 按显卡选择 CUDA/Vulkan/CPU 的 llama.cpp）
-- Qwen4 35B 内存节省预设：从 SSD 按需读取专家权重
+- 加载本地模型文件夹并支持挂载 adapter，加载前校验匹配
+- 提供本地 OpenAI 兼容 API（127.0.0.1:8080/v1）
+- Mac/Windows 首次启动自动下载引擎，无需终端
+- Qwen4 35B 的 Memory Saver 预设从 SSD 读取专家权重
 
 ## 适用场景
 
-- 在无终端命令行的图形界面里运行带 LoRA 适配器的微调模型
-- 为其他 OpenAI 兼容应用提供本地模型 API 服务
-- 在 48GB 内存 Mac 上用内存节省预设运行大参数模型
-- 把本地模型回答与 OpenRouter 托管模型并排对比
+- 无需命令行参数即可用 adapter 跑本地微调模型
+- 为支持 OpenAI API 的其他应用提供本地模型服务
+- 在 48GB 内存 Mac 上以低内存预设运行大模型并保持可用内存
+- 与 OpenRouter 托管模型对比评估本地模型输出
 
 ## 场景标签
 
-`推理引擎` `AI 助手` · 领域:对话与助手
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: MonstarX Studio is for people who make or modify models: fine-tunes, adapters, mixed-precision builds and architectu
-> L53: - **Installs its own engine.** On a Mac, the first launch downloads Python and a pinned build of mlx-lm into the ap
+> L3: Run a local model on your Mac or Windows PC, with an optional adapter, behind a clean chat window and a local OpenAI
 > L57: - **Serves a local API.** While a model is loaded, any app that speaks the OpenAI API can use it at `http://127.0.0
+> L53: - **Installs its own engine.** On a Mac, the first launch downloads Python and a pinned build of mlx-lm into the ap
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `ae8fda3f7285` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4f619a70741e` · [字段定义](../../DATASET.md)*

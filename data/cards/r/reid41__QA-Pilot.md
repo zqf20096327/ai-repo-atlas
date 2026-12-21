@@ -2,9 +2,9 @@
 
 ⭐ 327 · Svelte · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/reid41/QA-Pilot) · 个人维护 · 中文 README
 
-**基于在线/本地 LLM 的 GitHub 代码库问答聊天应用**
+**面向开发者的 GitHub 代码仓库 LLM 问答与导航工具**
 
-交互式聊天项目：通过 Git 克隆 GitHub 公共仓库或上传本地源码目录建立索引，用户以对话方式理解与导航代码库。支持 ollama、OpenAI、MistralAI、LocalAI、智谱、Anthropic、llama.cpp、NVIDIA、通义、Moonshot、llmman 等多种模型来源，集成 codegraph 查看 Python/Go 文件，提供多会话、历史存储、搜索与 FlashRank 重排。部署需 conda 环境、pip 依赖、PostgreSQL 数据库、Node.js 前端及后端 Python 服务。README 声明为验证本地问答可行性的测试项目，不适用于生产及敏感数据。
+交互式聊天项目：通过 git clone 或本地目录上传将 GitHub 公共仓库索引后，用在线/本地 LLM 进行快速理解与导航问答。支持多会话与聊天历史存储、会话搜索，集成 codegraph 查看 Python/Go 文件结构，检索可用 FlashRank 重排（rr: 前缀）。后端 FastAPI + LangChain，前端 Svelte，会话数据存 PostgreSQL，向量库为 chromadb。作者声明这是验证全本地方案的测试项目，不用于生产环境，多个文件数量与体积上限。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 上传本地源码目录或克隆 GitHub 仓库建立对话索引（限 2,000 文件/10 MiB 单文件/50 MiB 总量）
-- 接入 11 类模型来源（ollama、OpenAI、Anthropic、llama.cpp、LocalAI、智谱、通义、Moonshot、NVIDIA、MistralAI、llmman）
-- Python/Go codegraph 代码视图与 FlashRank 重排搜索（rr: 前缀）
-- 多会话管理与聊天历史存储
+- 多提供商接入：ollama、openai、anthropic、zhipuai、nvidia、tongyi、moonshot、localai、llamacpp、llmman 等
+- 本地目录上传快照索引（无需 git clone），支持 .py/.md/.js/.go 等文本格式
+- codegraph 可视化 Python/Go 代码，rr:/rsd: 检索命令与 FlashRank 重排
+- FastAPI + Svelte 架构，聊天历史存 PostgreSQL
 
 ## 适用场景
 
-- 通过对话快速理解一个陌生 GitHub 仓库的结构与逻辑
-- 对本地源码目录做问答式代码导航
-- 使用全本地方案（Ollama 等）私有化地进行代码问答
+- 向 LLM 提问以快速理解一个 GitHub 代码仓库
+- 上传本地源码目录后进行问答与代码导航
+- 用本地模型（ollama/llamacpp/localai）搭建私有化代码问答环境
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: QA-Pilot is an interactive chat project that leverages online/local LLM for rapid understanding and navigation of Gi
-> L29: * Support the different LLM models
-> L66: * This is a test project to validate the feasibility of a fully local solution for question answering using LLMs an
+> L31: * Support the different LLM models
+> L68: * This is a test project to validate the feasibility of a fully local solution for question answering using LLMs an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `6b432be34d39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e7590ed14189` · [字段定义](../../DATASET.md)*

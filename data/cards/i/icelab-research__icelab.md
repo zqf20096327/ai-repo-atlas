@@ -2,15 +2,15 @@
 
 ⭐ 25 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
-**通过 API 与 CLI/SDK 让视频可自然语言搜索的服务文档与 SDK 仓库**
+**通过统一 API 让视频可搜索的服务配套 SDK 与文档库**
 
-该仓库承载 Ice Lab——一个视频媒体检索服务——的 SDK、文档与示例应用：用户摄取视频后可用自然语言查询（如检索机械臂抓取失误片段）并导出命中剪辑。接入方式包括 icelab CLI（Homebrew 安装）、七种语言的 SDK（npm/PyPI/crates.io/Maven 等）、MCP server 及编码 agent 注册流程，使用需配置 ICELAB_API_KEY。C++ 侧仅提供源码形式辅助库。
+该仓库本身不包含模型或搜索实现，而是 Ice Lab 视频搜索 API 的配套资料库：提供多语言 SDK（TypeScript/Python/Go/Rust/Java/Kotlin/Elixir，C++ 为源码形式）、`icelab` CLI 与 MCP server、示例应用与托管文档。用户通过 ingest 命令上传视频、用自然语言搜索并导出片段，API 密钥经 `.env` 配置。面向需要接入该服务的开发者与编码 agent 用户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 七种语言 SDK：TypeScript/Python/Go/Rust/Java/Kotlin/Elixir，另含源码形式 C++ 辅助库
-- icelab CLI 支持 ingest、search、config 命令并可通过 --export 导出剪辑
-- icelab mcp 一条命令完成浏览器登录并向多个编码 agent 注册 MCP
-- 提供 agent 可读文档 llms.txt 与 SKILL.md 技能文件
+- 提供 7 种语言的官方 SDK 及 C++ 源码辅助库
+- CLI 支持 ingest、自然语言搜索并导出视频片段
+- `icelab mcp` 一条命令注册到多个编码 agent
+- 提供 `llms.txt` 与 SKILL.md 等 agent 可读文档
 
 ## 适用场景
 
-- 把视频库接入自建应用并做自然语言检索
-- 用 CLI 命令行摄取视频并导出命中片段
-- 在编码 agent 中通过 MCP 直接调用视频搜索能力
+- 在自己的应用中集成视频内容搜索能力
+- 让编码 agent 通过 MCP 直接调用视频搜索 API
+- 参考示例应用学习 SDK 的同步/异步用法
 
 ## 场景标签
 
-`语义搜索` `多模态` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Ice Lab makes your videos searchable through one API.
 > L7: This repository holds the SDKs, documentation, and example apps for ingesting
+> L9: `icelab` CLI & MCP server.
 > L30: Run `icelab mcp` to sign in via your browser and register `icelab` in Claude Code, Codex, Gemini CLI, Cursor, Kimi 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d1aa7c3752ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `beeb85e083c1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/neteye-platform/cc-split-diff-view) · 组织维护
 
-**Claude Code 插件：以双栏并排形式显示 Edit/Write 的 diff**
+**为 Claude Code 提供双栏并排 diff 渲染的插件**
 
-一个 Claude Code mod（插件），将每次 Edit 与 Write 工具产生的 diff 从单列 -/+ 堆叠改为左右两栏并排显示：左栏为删除行、右栏为新增行，各自保留真实行号，hunk 之间折叠未变更行。颜色与语法高亮复用 Claude Code 自身的主题与高亮器。另提供 /diffsplit 命令，在单个窗格中查看工作目录对 HEAD 的全部未提交变更（含未跟踪文件），限制为前 100 个文件、每文件最多 500 行、总计约 1200 行。通过 claude plugin 命令安装，无需下载构建步骤。
+一个 Claude Code mod（插件），将每次 Edit 与 Write 工具产生的 diff 从单列 -/+ 列表改为左右双栏显示：删除行在左、新增行在右，各侧保留真实行号，变更词着色，长段折叠为占位行；Bash 命令更新的文件同样获得双栏 diff。颜色与语法高亮复用 Claude Code 自身的主题配置。另提供 /diffsplit 命令，在单个面板中审阅工作目录相对 HEAD 的全部未提交变更。需要 Claude Code v2.1.287 及以上，仅终端与 Desktop 应用 Code 标签页渲染。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Edit/Write 的 diff 以左右两栏并排显示，保留真实行号
-- /diffsplit 窗格查看全部未提交变更（含未跟踪文件）
-- 颜色与高亮复用 Claude Code 自身主题与高亮器
-- 无需构建，Claude Code 直接加载 TypeScript
+- Edit/Write/Bash 更新的文件以左右双栏显示 diff，保留真实行号
+- 颜色与语法高亮读取 Claude Code 自身主题（diffRemoved/diffAdded）
+- /diffsplit 面板集中审阅未提交变更，支持文件列表跳转与折叠
+- 通过 neteye-platform marketplace 安装，无下载或构建步骤
 
 ## 适用场景
 
-- 在 Claude Code 编辑代码时用双栏 diff 阅读变更
-- 一次查看工作目录全部未提交改动
-- 临时以 --plugin-dir 试用一晚而不正式安装
+- 在终端中更直观地审阅 Claude Code 每次编辑的改动
+- 提交前用 /diffsplit 集中检查工作目录的全部未提交变更
+- 在多文件修改后逐文件跳转查看变更内容
 
 ## 场景标签
 
- · 领域:开发者工具/终端 UI
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: A Claude Code mod that
-> L7: draws the diff of every `Edit` and `Write` in **two side-by-side columns**
+> L53: - Claude Code **v2.1.287 or later** (the version that introduced mods;
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `0c0970c35fc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3f43ebfd02c4` · [字段定义](../../DATASET.md)*

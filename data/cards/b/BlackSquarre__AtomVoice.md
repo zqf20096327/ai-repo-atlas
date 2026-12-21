@@ -2,9 +2,9 @@
 
 ⭐ 20 · Swift · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/BlackSquarre/AtomVoice) · [官网](https://atomvoice.atomicleap.cn/) · 个人维护 · 中文 README
 
-**macOS 菜单栏语音听写应用：按键说话转文字进任意应用**
+**隐私优先的 macOS 语音听写工具：按键说话即转文字**
 
-面向 Mac 用户的本地优先语音听写工具：按住或点按触发键说话，识别文本注入任意应用，无时长限制。提供三种识别引擎：Apple Speech（可选设备端）、Sherpa-ONNX 全离线（CPU/CoreML、模型按需下载）、豆包云端 ASR（可选，需 API Key）。可选 LLM Refinement 文本后处理，支持 OpenAI/Anthropic 兼容 API 等 10 个预设。App 包小于 3MB，不运行后台守护进程，不保留录音或转写历史。要求 macOS 14+，需辅助功能/麦克风/语音识别权限；未公证，首次打开需手动放行。
+面向 Mac 用户的轻量语音听写菜单栏应用：按住或点按快捷键录音，识别文本直接注入任意应用的输入位置。提供三种识别引擎——Apple Speech（可强制端侧、分段滚动突破 1 分钟限制）、Sherpa-ONNX 离线本地识别（按需下载模型、CoreML 后端、闲置自动卸载）、以及可选的豆包/OpenAI 云端 ASR；另支持 OpenAI 兼容与 Anthropic API 的 LLM 文本润色。应用本体不做历史存储，API Key 存于 Keychain。要求 macOS 14+，提供 Release 安装包、Homebrew cask 与源码构建，未经公证需手动放行 Gatekeeper。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种识别引擎：Apple Speech、Sherpa-ONNX 全离线、豆包云端 ASR
-- 可选 LLM Refinement 文本润色，支持 10 个预设 provider 含本地 Ollama
-- App 包小于 3MB、无后台守护进程、不存储录音与转写历史
-- 通过 GitHub Releases 自动更新，带 SHA256 与签名校验
+- Sherpa-ONNX 完全离线本地识别，支持第三方模型导入与 CoreML 后端
+- 三种引擎可切换，云端失败自动回退 Apple Speech
+- LLM 润色支持 10 个内置预设（含 Ollama 本地）与自定义提供商
+- 应用包小于 3 MB，无后台守护进程
 
 ## 适用场景
 
-- 在任意 Mac 应用中用语音代替打字输入
-- 离线/隐私优先场景下的本地语音听写
-- 长句与中英混输时的跨应用语音写作
+- 在任何 Mac 应用里用语音替代打字输入长句
+- 不想上云时用离线引擎做隐私语音输入
+- 对识别文本做 LLM 润色修正同音字与标点
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8:  Lightweight, privacy-first voice dictation that types into any Mac app, with no time limit.
-> L34: - **Apple Speech Recognition** — system engine with streaming, optional on-device mode, and **segmented rolling** t
-> L35: - **Sherpa-ONNX** — fully offline local engine with language-specific model presets, CPU/CoreML backends, on-demand
+> L36: - **Apple Speech Recognition** — system engine with streaming, optional on-device mode, and **segmented rolling** t
+> L37: - **Sherpa-ONNX** — fully offline local engine with language-specific model presets, CPU/CoreML backends, on-demand
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `9f38bff1312c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8954fbcd371c` · [字段定义](../../DATASET.md)*

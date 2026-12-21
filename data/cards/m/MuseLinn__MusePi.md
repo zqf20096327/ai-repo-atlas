@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
 
-**面向开发者的桌面优先 AI 编程助手，含 GUI/TUI/CLI**
+**面向开发者的桌面优先 AI 编码助手（Electron+TUI+守护进程）**
 
-MusePi 是一个由 pi 分叉而来的编程 agent 项目，组合了编码 agent、Electron 桌面工作台、终端 UI 与远程客户端。桌面端提供可编辑文件工作区、评审工具、受管浏览器、桌面宠物及 Cordis 插件能力中心；agent 引擎支持多模型提供商与路由、LSP/DAP 集成、并行子代理、会话记忆与本地/远程协作。分发覆盖 macOS/Windows/Linux 安装包、Android APK，独立版本管理，采用 Apache-2.0 许可并保留上游 pi 的 MIT 声明。
+MusePi 是 pi 的 fork，提供编码 agent、Electron 桌面工作台、终端 UI/CLI 与守护进程的组合体。桌面端包含可编辑文件工作区、代码评审工具、受管理的内置浏览器、桌面宠物与 Cordis 插件能力中心；agent 引擎支持多模型路由、LSP/DAP 集成、并行子代理、会话记忆与 MCP 等工具集。通过安装包、安装脚本、npm 或源码分发，独立版本化，Android/HarmonyOS 提供移动端形态。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ MusePi 是一个由 pi 分叉而来的编程 agent 项目，组合了编码 agen
 
 ## 能力要点
 
-- CLI + Electron GUI + TUI + daemon 四种形态，支持 Android/HarmonyOS 远程接入
-- agent 引擎支持多提供商路由、LSP/DAP、并行子代理与 ACP
-- 原生视频理解、语音听写与会话记忆（持久/隐身/临时模式）
-- Cordis 插件生命周期与能力中心管理技能与市场包
+- Electron 桌面工作台 + TUI/CLI + daemon 远程客户端多形态
+- agent 引擎：多模型提供商路由、LSP/DAP、并行子代理、会话记忆
+- 本地视频理解与文件、shell、浏览器、GitHub、语音等工具集
+- macOS/Windows/Linux 安装包与 Android APK，支持 OTA 更新通道
 
 ## 适用场景
 
-- 在桌面工作台里进行带评审与分支会话的 AI 结对编程
-- 通过终端 CLI/daemon 在远程主机上托管 agent 会话
-- 用手机客户端配对本地主机管理编程任务
+- 在桌面端用 AI agent 完成编码、代码评审与 Git 操作
+- 通过终端 CLI/TUI 在服务器或 WSL 环境运行编码代理
+- 用移动客户端配对主机远程管理 agent 会话
+- 通过 Cordis 插件扩展 agent 技能与能力
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: MusePi combines a coding agent, an Electron workbench, a terminal UI, and remote clients. The desktop app includes 
-> L72: - Multiple model providers and routing controls; LSP and DAP integration; parallel subagents; session memory; ACP; 
+> L21: MusePi combines a coding agent, an Electron workbench, a terminal UI, and remote clients. The desktop app includes 
+> L79: - Multiple model providers and routing controls; LSP and DAP integration; parallel subagents; session memory; ACP; 
+> L160: MusePi is released under the Apache License 2.0. It is a fork of the MIT-licensed pi project, so the upstream noti
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `3951b41c3e89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7b99fda2ff6e` · [字段定义](../../DATASET.md)*

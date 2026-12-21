@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**本地优先的 Rust agent 运行时：会话、工具、MCP 与多代理调度**
+**本地优先的 Rust agent 运行时：会话、工具、MCP 与子代理编排**
 
-以 Rust 实现的 agent harness 与运行时，提供会话管理、工具与 MCP 接入、子代理（sub-agents）、工作流、定时任务与上下文组装，可通过 CLI、HTTP/SSE/WebSocket 或 Rust/多语言 SDK 使用。Supervisor 组件可在多个会话间分配任务、跟踪进度并处理审批。会话数据保留在本机；首次使用需选择 provider 并填入 API key。附带 Bodhi 桌面应用负责准备和运行 Bamboo，本地内存功能默认关闭。
+用 Rust 编写的本地优先 agent 框架与运行时，提供会话管理、工具调用、技能、MCP、子代理、工作流、定时任务与上下文组装，可通过 CLI、HTTP/SSE/WebSocket 服务或 Rust/Python/JS/TS/Go/Java SDK 接入。Supervisor 可将目标拆解为多个隔离会话并跟踪结果与审批。模型通过设置向导选择并填入 API key，支持 OpenAI 兼容（含本地）端点、Anthropic 与 Gemini。提供预编译可执行文件、Cargo 安装及 Bodhi 桌面应用；本地记忆依赖可选的 Jiandu/Nova 插件（npm 自动安装，默认禁用）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- CLI、HTTP/SSE/WebSocket 与 Rust 及 Python/JS/TS/Go/Java SDK 多种接入方式
-- Supervisor 跨会话分配任务、跟踪进度与收集结果
-- 接入项目工具与 MCP，带权限检查
-- 基于 Jiandu 的本地记忆存储与检索，含中英文语义匹配选项
+- CLI、HTTP/SSE/WebSocket 服务与多语言 SDK 多种接入方式
+- Supervisor 多会话编排与隔离 worktree 的子代理执行
+- 本地优先：会话保留在本机，本地记忆服务默认禁用
+- 支持 MCP 工具与 OpenAI 兼容（含本地）模型端点
 
 ## 适用场景
 
-- 在终端本地运行具备工具调用的 agent 任务
-- 通过 HTTP/SSE/WebSocket 将 agent 能力接入自有服务
-- 用 Supervisor 同时推进多个 agent 会话并集中审批
+- 在终端或浏览器里给 agent 派发编码与文件处理任务
+- 用 Supervisor 同时跟踪多个会话并审批结果
+- 通过 HTTP/SDK 将 agent 能力嵌入自有应用
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Our goal is to build the most advanced open-source agent harness with a fast Rust runtime. Run it from your terminal
+> L57:     Client["CLI · HTTP · Rust SDK"] <-->|Prompt / reply and events| Bamboo["Bamboo agent loop · local sessions"]
 > L59:     Router <-->|Request and reply| Provider["LLM APIs · OpenAI-compatible (incl. local) · Anthropic · Gemini"]
-> L60:     Bamboo <-->|Permission checks / tool results| Tools["Project tools and MCP"]
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `214b9bd76a95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d4a4d6e16177` · [字段定义](../../DATASET.md)*

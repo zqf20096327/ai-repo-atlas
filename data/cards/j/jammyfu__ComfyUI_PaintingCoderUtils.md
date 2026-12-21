@@ -1,10 +1,10 @@
 # jammyfu/ComfyUI_PaintingCoderUtils
 
-⭐ 18 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jammyfu/ComfyUI_PaintingCoderUtils) · [官网](https://jammyfu.github.io/ComfyUI_PaintingCoderUtils/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/jammyfu/ComfyUI_PaintingCoderUtils) · [官网](https://jammyfu.github.io/ComfyUI_PaintingCoderUtils/) · 个人维护
 
-**ComfyUI 自定义节点集：为 AI 绘图工作流提供图像/文本处理工具**
+**为 ComfyUI 提供尺寸/文本/遮罩/切换等工具节点包**
 
-由开发者个人维护的 ComfyUI 自定义节点集合，面向使用 Stable Diffusion（SDXL）与 Midjourney 分辨率规范的艺术家和开发者。提供图像分辨率调整（SDXL 最优比例预设）、尺寸与空 latent 创建、Web 图片加载、Base64 编解码、文本清理与合并、开关节点、动态图像输入、文本显示增强和蒙版预览等节点，用于在 ComfyUI 中组装图像生成工作流。以 git clone 到 custom_nodes 目录方式安装；v0.3.0 更改命名空间导致旧工作流失效，附带的修复工具可转换路径分隔符。
+面向 ComfyUI 用户的自定义节点集合，注册 20 个节点类，覆盖图像分辨率调整、图像/latent 尺寸创建、图像与遮罩组合与预览、文本清理与合并、工作流取值路由（image/text/mask/latent switch）、URL 图像加载与 Base64 编码等。以 git clone 到 custom_nodes 目录方式安装，依赖 NumPy、Pillow、Torch 与 Gradio；v0.3.0 有命名空间变更，旧工作流需用附带的本地修复工具迁移。MIT 许可，含 Flux 工作流示例但不捆绑所需节点与模型文件。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- SDXL 全部最优分辨率预设的图像调整与尺寸/latent 创建节点
-- 文本清理（去空行/首尾空格）与支持正则分隔符的文本合并节点
-- 条件开关、动态多图输入等工作流控制节点
-- v0.3.0 命名空间变更附 HTML 工作流修复工具
+- 注册 20 个节点类，覆盖尺寸/文本/遮罩/切换等任务
+- 提供可复用的工作流示例（含 Flux workflow JSON）
+- 附本地工作流修复工具，应对 v0.3.0 命名空间迁移
+- README 提供多语言文档入口
 
 ## 适用场景
 
-- 在 ComfyUI 中按 SDXL/Midjourney 规范生成图像尺寸和 latent
-- 清理 prompt 文本或为 LoRA 训练准备文本数据
-- 在图像生成工作流中做条件分支与蒙版预览
+- 在不重建工作流的前提下调整图像分辨率
+- 清理和组合工作流中的文本节点输出
+- 预览遮罩与组合图像/latent 通道
+- 迁移因命名空间变更而失效的旧工作流
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5: A practical collection of nodes designed for ComfyUI that streamlines image and text processing workflows. Features 
-> L11: **Quick install / 快速安装:** `cd ComfyUI/custom_nodes && git clone https://github.com/jammyfu/ComfyUI_PaintingCoderUti
+> L5: ComfyUI nodes for image sizing, text cleanup, masks and workflow repair. Choose a task below, then open the original
+> L24: ## Install in your ComfyUI environment
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `63601e31f806` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `478da5903c1e` · [字段定义](../../DATASET.md)*

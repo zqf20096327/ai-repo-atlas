@@ -2,35 +2,35 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
 
-**把豆包网页账号封装为 DSH 插件与本地 API 网关的工具**
+**让 DeepSeek Harness 用户接入豆包账号的对话/识图/生图/签到插件**
 
-面向 DeepSeek Harness（DSH）宿主的插件，将豆包网页端的对话、识图、生图、生视频与签到功能封装为本地能力：doubao-smart 按意图与额度水位自动选择推理档位，豆包之眼提供 8 种视觉理解模式，另提供 OpenAI/Anthropic/MCP 兼容网关与 /ui 控制台，可脱离 DSH 独立运行。凭据仅存本机，提供体检 Doctor、脱敏日志与消费开关。上游基于私有网页协议，README 明确无 SLA，仅限个人学习研究。
+DeepSeek Harness 的插件，使用用户自己的豆包账号在本机完成：doubao-smart 按意图与额度自动路由对话、8 种模式的图片理解、Seedream 生图与 Seedance 生视频、隐身浏览器自动签到与多账号池管理，并提供 OpenAI/Anthropic/MCP 协议的本机网关供 Cherry Studio、Cursor、Claude Code、ComfyUI 等客户端接入。凭据保存在本机，未配置的可选扩展默认隐藏。上游基于豆包私有协议，无商业 SLA，README 声明仅限个人学习研究使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- doubao-smart 按 0x/0.01x/0.46x 档位与额度自动路由
-- 豆包之眼 8 模式视觉理解，带 24h SHA-256 本地缓存
-- Seedream/Seedance 无水印生图生视频与多引擎对比
-- OpenAI/Anthropic/MCP 网关 + 多账号池签到管理
+- doubao-smart 按意图、上下文长度与积分水位自动路由 0x/0.01x/0.46x 档位
+- 「豆包之眼」8 种视觉理解模式与 24h SHA-256 本地缓存
+- 免客户端隐身签到、多账号池管理与一键体检（Doctor）
+- 本机 OpenAI/Anthropic/Vision/MCP 网关与 ComfyUI 节点包
 
 ## 适用场景
 
-- 在 Cursor/Claude Code 等客户端接入本机豆包网关
-- 让纯文本模型通过豆包之眼读取截图与表格
-- 多账号自动签到与额度到期提醒
-- 文生图/文生视频并直接在聊天窗播放
+- 在 DSH 对话里让文本模型直接看图、提取表格 JSON
+- 用自己的豆包账号生成图片和视频并自动去水印
+- 免打开客户端自动完成每日签到与里程碑任务领取
+- 把豆包模型以 OpenAI/Anthropic 协议接入 Cursor、Claude Code 等客户端
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16: 将 **豆包（15 对话/工作模型 · `doubao-smart` 智能省流 · 豆包之眼 8 模式免费识图 · Seedream 无水印生图与 8 套风格预设 · Seedance 无水印生视频 · 隐身每日/全号批量签到与里
-> L114: |**OpenAI / Anthropic / Vision / MCP 网关**|在设置页开启 `openaiGatewayEnabled` 或独立跑 `npm run gateway` / `npm run mcp`；支持 
-> L121: - **Cherry Studio / Cursor / Cline / Toonflow（OpenAI 协议）**：Base URL `http://127.0.0.1:8793/v1`，Key 填任意非空值（如 `local
+> L5: **在 DeepSeek Harness 里用豆包对话、识图和创作，也可以单独启动本机控制台。**
+> L90: |**`doubao-smart` 智能省流 + 15 云端模型 + 稳定性防护**|按提问意图、上下文长度（>40K 自动切 300K 长窗）与剩余积分水位自动权衡 `0x` 免费 / `0.01x` 超省流 / `0.46x`
+> L91: |**「豆包之眼」免费视觉理解（8 种模式）**|让纯文本 DeepSeek 模型零成本看图：支持 `general`（通用）、`ocr`（文字表格）、`ui`（界面审查）、`debug`（报错诊断）、`diff`（多图对比）、`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `722f34bc144b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0fc18c46aacb` · [字段定义](../../DATASET.md)*

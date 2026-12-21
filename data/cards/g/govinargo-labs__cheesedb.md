@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
 
-**面向 AI 记忆的嵌入式 Go 数据库：溯源、可撤销、哈希链**
+**面向 AI agent 记忆的可溯源数据库引擎，支持按来源级联遗忘**
 
-用 Go 标准库编写的嵌入式、append-only、哈希链记忆数据库，供 AI agent 使用。每条记忆必须记录来源；一次 recall 调用即可移除某来源及其派生的全部记忆（Fair/Strict 两种策略），Erase 模式在返回前从磁盘文件中移除文本。支持通过自选嵌入模型做语义 search/ask/forget，也提供 cheesedb 命令与 MCP server，可从 Claude Code、Cursor 等 MCP 应用调用。无模型时其余功能照常工作。状态为 preview：未做独立安全审查，v1.0 前 API 与磁盘格式可能变化，不建议用于生产数据。Windows 暂不支持。
+用 Go 标准库编写的嵌入式数据库引擎，为 AI agent 记忆设计：每条记忆必须记录来源，删除来源时可沿依赖链递归清除其派生的全部记忆（Fair/Strict 两种模式），并提供磁盘级擦除与哈希链防篡改历史。可作为 Go 库嵌入、通过 cheesedb 命令行、MCP 服务器（供 Claude Code/Cursor 等使用）、HTTP 服务器或 Python 客户端使用；语义检索需自配 OpenAI 兼容嵌入模型，无模型时其余功能照常。当前为 preview 状态，未经独立安全审查，API 与磁盘格式在 v1.0 前可能变更。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每条记忆强制记录来源，recall 按依赖链级联移除（Fair/Strict 两种策略）
-- Erase 模式在返回前从磁盘文件移除文本，且哈希链仍可验证
-- 每 agent 独立 token 隔离，防止提示注入跨 agent 访问
-- 提供 Go 库、cheesedb 命令与 MCP server，兼容任意 OpenAI 兼容嵌入服务
+- 按来源递归遗忘：一次调用清除该来源及其派生的深层记忆链
+- 磁盘级擦除并可 cheesedb find 逐字节验证
+- 记录哈希链防篡改，打开时自动校验
+- agent 间通过 token 隔离，防止被注入的工具越权访问
 
 ## 适用场景
 
-- AI agent 记忆中某个来源被证伪或需删除时，连带清除所有派生记忆
-- 满足用户数据删除请求（从磁盘真正抹除文本与向量）
-- 通过 MCP 应用（Claude Code、Cursor 等）管理 agent 的长期记忆
-- 检测记忆文件是否被静默篡改（打开时校验哈希链）
+- 为 agent 记忆系统提供可追溯、可撤销的存储层
+- 来源被证实错误时连带清除 agent 基于它形成的结论
+- 需要满足用户数据删除请求并证明已物理擦除
+- 多 agent 场景下隔离各 agent 的私有记忆
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: An embedded, append-only, hash-chained memory database for AI agents, written in Go with the standard library only.
-> L29: - **Every memory records its sources.** A memory is stored with the sources (or other memories) it was learned from
-> L125: **Set it up** by adding an embedding model to `~/.cheesedb/llm.conf`. Any OpenAI-compatible server works (Ollama, 
+> L6:  A database engine purpose-built for AI memory.
+> L36: Written in Go with the standard library only. Use it as an embedded Go library, from the `cheesedb` command, from C
+> L55: - **Every memory records its sources.** A memory is stored with the sources (or other memories) it was learned from
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `54141d0f1106` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `126202e540c9` · [字段定义](../../DATASET.md)*

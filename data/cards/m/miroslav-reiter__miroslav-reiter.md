@@ -2,9 +2,9 @@
 
 ⭐ 18 · 推送 2026-12-09 · [GitHub](https://github.com/miroslav-reiter/miroslav-reiter) · [官网](https://www.vita.sk) · 个人维护
 
-**个人讲师的 GitHub 个人主页 README（自我介绍与技能清单）**
+**IT 讲师与培训师的 GitHub 个人主页介绍**
 
-这是一个个人 GitHub Profile 仓库的 README，非软件项目：作者自我介绍为 Google/微软认证讲师（GCT/MCT/MVP），在 VITA 和 IT Academy 教授编程与 IT 技术，销售在线课程并运营 YouTube 频道；并列出其使用的语言、工具与框架清单（Java、Python、Docker、TensorFlow、Keras 等）。无安装运行方式，无代码交付物，不提供可运行功能。
+这是 Miroslav Reiter 的 GitHub Profile README，用于自我介绍而非发布软件。内容包含其认证资质（Google Certified Trainer、Microsoft MCT/MVP 等）、授课机构（VITA、IT Academy）、常用编程语言（Java、Python、JavaScript、R 等）、工具与框架清单，以及社交媒体链接和在线课程购买入口。不包含可安装运行的代码或项目。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 自我介绍：认证讲师（GCT/MCT/MVP）与课程销售（VITA.sk）
-- 罗列使用的语言、工具、数据库与框架（含 TensorFlow/Keras/Scikit-learn）
-- 含社交媒体链接（YouTube、LinkedIn 等）
+- 列出认证讲师资质（GCT/MCT/MVP/ISTQB/PRINCE2 等）
+- 展示常用语言、工具与框架清单
+- 链接 YouTube 频道、社交媒体与在线课程
 
 ## 适用场景
 
-- 了解该讲师的资质与课程入口
-- 查看其声称掌握的技术栈清单
+- 了解该讲师的授课方向与认证背景
+- 查找其课程与社交媒体渠道
 
 ## 场景标签
 
@@ -36,8 +36,8 @@
 ## 证据(README 行号)
 
 > L1: # Hi, I am @Miroslav-Reiter Welcome and thanks for following! 😎
-> L2: - 🦸 I am a **Google Certified Trainer GCT**, **Microsoft Certified Trainer MCT**, **Microsoft Most Valuable Professi
-> L4: - 👨‍🏫 I teach programming and how to use IT technologies effectively at **VITA** and **IT Academy**
+> L4: - 👨‍🏫 I teach programming and how to use IT technologies effectively at **VITA** and **IT Academy**.
+> L24: # Languages, Tools and Frameworks
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4038fbeafb24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a58650ed1ec7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/sandner-art/ArtAgents) · 个人维护
 
-**面向艺术创作者的 LLM 提示工程与图像描述生成工具**
+**给艺术家/设计师用本地 LLM 代理做提示词工程与图像打标的工具包**
 
-基于 Gradio 5 的原型框架，供艺术家、设计师实验 LLM 提示工程与创意内容生成：通过预定义或自定义 Agent 与多 Agent 'Teams' 工作流生成提示词、描述和图像字幕，依赖本地运行的 Ollama 实例提供文本与多模态模型（Python 3.11+，从源码克隆运行）。支持图像生成（ComfyUI/Forge/A1111/SD.Next 后端）、批量字幕导出 metadata.jsonl/csv、跨多个 Team 与模型的实验 Sweep。版本处于 alpha 阶段，部分功能（如 Ollama 图像生成后端）标注实验性或待上游恢复。
+原型级框架，通过预设或自定义的专门化 AI 代理（Designer、Photographer、Styler 等）与多代理 Team 工作流生成提示词、描述、图像字幕等文本输出。以 Ollama 作为本地模型服务后端，也支持 OpenAI 兼容视觉后端；提供聊天界面、多模态输入、Sweep 系统实验、数据集字幕工具与 LoRA 测试循环，配置经由外部 JSON 文件。界面基于 Gradio 5.x 构建，处于 alpha 阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 预定义/自定义 Agent 与多 Agent Teams 顺序工作流（多种结果组装策略）
-- 图像字幕批量生成并可导出 metadata.jsonl/csv 供训练工具使用
-- 实验 Sweep：跨多个 Team 与模型系统运行基础提示并保存 JSON 协议
-- 图像生成支持 ComfyUI / Forge / A1111 / SD.Next 后端
+- 多代理 Team 工作流（顺序执行、上下文传递、多种结果组装策略）
+- 连接本地 Ollama 实例调用文本与多模态模型，自动列出已安装模型
+- 图像字幕/数据集工具：目标模型画像、token 计数、健康审计、快照与回滚
+- Sweep 系统实验与 LoRA 测试（经 ComfyUI 或 Forge/A1111 渲染）
 
 ## 适用场景
 
-- 为艺术创作迭代和生成详细提示词
-- 为图像数据集批量生成和编辑字幕
-- 系统对比不同 Agent 组合与模型的提示产出
+- 为 AI 绘画系统性生成和迭代提示词
+- 为 LoRA 微调批量生成与整理训练图像字幕
+- 本地多模态模型离线处理图像描述任务
 
 ## 场景标签
 
-`提示工程` `图像生成` `多智能体` · 领域:Agent 开发
+`提示工程` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: ArtAgents is a prototype framework designed for artists, designers, and creators to experiment with LLM-based prompt
 > L11: Select predefined agents, load custom agents, or utilize multi-agent "Teams" to generate detailed prompts, descript
-> L63: * **Image Captioning:** Dedicated tab to load images from a folder, view/edit associated `.txt` caption files, save
+> L93: * **Ollama Integration:** Connects to a running Ollama instance to utilize locally served LLMs (text & multimodal) 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `78dc60089279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `114525640afa` · [字段定义](../../DATASET.md)*

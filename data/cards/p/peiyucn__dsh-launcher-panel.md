@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/peiyucn/dsh-launcher-panel) · [官网](https://marketplace.visualstudio.com/items?itemName=peiyucn.dsh-launcher-panel) · 个人维护 · 中文 README
 
-**在 VS Code 内启动 DeepSeek Harness 并打开其 Web UI 的扩展**
+**在 VS Code 内启动并管理 DeepSeek Harness 的扩展面板**
 
-VS Code 扩展，用于启动/停止 DeepSeek Harness（dsh）并在内置浏览器中打开其 Web UI。不携带模型、dsh 本体或 API key。两种运行模式：pnpm 安装到托管目录，或克隆源码运行。支持多实例（各自独立 DSH_HOME、profile 与端口）、dsh 版本更新、面板显示服务器状态、日志与 DeepSeek API 官方状态（峰谷计价）及账户余额。仅通过公开入口与 ~/.dsh 稳定数据交互，不依赖 dsh 内部实现。已知限制：内置浏览器中语音输入无法解码音频。
+VS Code 扩展，通过 dsh 的公共入口（pnpm 托管安装或源码 checkout）启动 DeepSeek Harness，并在内置浏览器打开其 Web UI。功能覆盖多实例管理（每实例独立 DSH_HOME 与端口）、检测非本启动器运行的 dsh 进程（只读）、版本检查与更新、DeepSeek 官方 API 状态与账户余额仪表盘、内置/系统浏览器选择。扩展本身不包含模型、dsh 或 API key，依赖 Node.js/pnpm 环境。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ VS Code 扩展，用于启动/停止 DeepSeek Harness（dsh）并在内置浏览
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- pkg（pnpm 托管安装）与 source（源码检出）两种运行模式
-- 多实例管理：每实例独立 DSH_HOME/profile/端口，共享一份 dsh 安装
-- 面板显示 DeepSeek 官方 API 状态（峰/谷计价）与账户余额
-- 仅通过 dsh 公开入口交互，插件在 dsh 升级后仍可用
+- 多实例管理：每实例独立 DSH_HOME、profile 与自动分配端口
+- 检测本机 systemd/docker/手动安装的 dsh 进程并以只读方式接入
+- 仪表盘显示 DeepSeek 官方 API 状态、峰谷价格与账户余额
+- pkg（pnpm 安装）与 source（clone+构建）两种运行模式
 
 ## 适用场景
 
-- 在 VS Code 里一键启动和停止 DeepSeek Harness 服务
-- 并行管理多个 dsh 实例并分别打开各自 Web UI
-- 查看 dsh 运行日志与 DeepSeek API 状态/余额
+- 在 VS Code 内一键启动/停止 DeepSeek Harness 并打开 Web UI
+- 同时管理多个 dsh 实例并在 Remote-SSH 远程主机上使用
+- 排查本机已有的 dsh 部署并只读查看其状态
+- 查看 DeepSeek API 各模型的可用状态与计费价格
 
 ## 场景标签
 
- · 领域:开发者工具/coding-agent
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: Start **DeepSeek Harness** (dsh) inside VS Code and open its web UI in the built-in browser.
-> L11: > This extension does **not** ship an LLM model, DeepSeek Harness itself, or a DeepSeek API key.
+> L19: * **Loose coupling** — the extension starts dsh only through its public entry points (a launcher-managed pnpm insta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `bf5268c65981` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8c8ce16f8f71` · [字段定义](../../DATASET.md)*

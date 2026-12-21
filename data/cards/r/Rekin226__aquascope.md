@@ -1,10 +1,10 @@
 # Rekin226/aquascope
 
-⭐ 31 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护
 
-**浏览器内水文数据探索与可复现分析平台**
+**给水文学研究者的一站式河流数据分析与开放数据平台**
 
-AquaScope 将 39 个全球水数据源统一到一个 Python schema 之下，提供浏览器版 Explorer（免安装、核心功能无需 API key）、Python 库、CLI 与 Studio 报告工作流。覆盖洪水频率分析、FAO-56 作物需水等 26 条分析管线；AI 引擎可对 27 种研究方法按数据集评分并自动执行管线，'Ask the map' 支持自然语言操作地图。还发布含 75,951 个站点目录的开放数据档案；提供 MCP 服务器接入 Claude 等 MCP 客户端。带 API key 时模型撰写报告文本，数字来自工具计算。
+将 39 个全球水文数据源统一为单一 Python schema，提供浏览器端 Explorer（无需安装与 API key）、Python 包与 CLI，覆盖洪水频率分析、FAO-56 作物需水、GR4J 校准等方法，并对外发布 75,951 个站点的开放存档数据集。AI 为可选层：无 key 时模板与工具链生成全部数字，有 key 时模型只挑选事实与动作或撰写报告文本，带花费上限，可配置 Anthropic/Groq 等提供方。支持导出 HEC-HMS/RAS/SSP、SWMM、MODFLOW 6 等模型输入格式，并提供 MCP 工具接入 Claude 等 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AquaScope 将 39 个全球水数据源统一到一个 Python schema 之下，提
 
 ## 能力要点
 
-- 统一 39 个全球水数据源的 Python API
-- 浏览器 Explorer 免安装运行，核心流程无需 API key
-- 26 条分析管线与 5,200+ 项回归测试（含 CAMELS 基准）
-- 提供 MCP 服务器（find_stations/get_timeseries/analyze_station/flood_frequency）
+- 39 个全球水文数据源统一 Python API，发布 75,951 站点开放存档
+- AI 引擎对数据集打分 27 种方法学并自动执行 26 条分析管线
+- Study 工作流从问题到 Word/Excel/notebook 导出包，无 key 也可运行
+- 提供 MCP 工具（find_stations、get_timeseries、analyze_station、flood_frequency）
 
 ## 适用场景
 
-- 查找水文站并检查其可用记录后导出 CSV 或 HEC-HMS/RAS 等模型输入
-- 在浏览器中复现他人已记录的河流分析研究
-- 用自然语言让地图切换图层、移动视角、选定日期
-- 在本机运行研究流程生成 Word/Excel/notebook 报告包
+- 查找水文站并下载 CSV 或 HEC-RAS/SWMM 等模型输入
+- 复现他人研究或在新站点运行洪水频率分析
+- 生成带方法与图的 Word 报告用于工程或论文
+- 在 QGIS 中通过插件检索站点目录
 
 ## 场景标签
 
-`数据分析` `科研工具` · 领域:效率与自动化
+`数据分析` `工作流自动化` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L36: AquaScope unifies **39 global water-data sources** behind one Python schema, then layers a full scientific computin
+> L95: logged and can be undone, and all of it works without a key. With Chrome's built-in model or
 > L116: bundle: Word, Excel, figures, notebook, findings and study YAML. Core studies run without
-> L154: It needs no key: the playbooks plan and the templates write. If you have one, the Studio asks: paste it
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `58c76906ab6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `92089e58291d` · [字段定义](../../DATASET.md)*

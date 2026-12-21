@@ -2,9 +2,9 @@
 
 ⭐ 51 · C++ · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
-**本地 LLM 推理运行时：无 Python 依赖的 C++/CUDA 编译器栈**
+**C++/CUDA 编写的本地 LLM 推理编译器与 OpenAI 兼容服务器**
 
-以 C++/CUDA 从零实现的推理编译器，通过稳定 C ABI 暴露，GNU Guile 为一等语言，推理路径不含 Python/pip。支持 GGUF 模型加载、推测解码、KV 缓存与前缀复用、LoRA 微调到量化评估的完整流水线，并提供 OpenAI 兼容的 HTTP 服务器（基于 GNU Artanis）。Linux x86-64 发布预编译包，需 NVIDIA GPU 与 CUDA 13.0 运行时；不支持批处理执行。
+以 C++ 与 CUDA 从头实现的推理栈，经稳定 C ABI 暴露，以 GNU Guile 为一等语言，推理过程不涉及 Python 解释器或 pip/wheel。加载 GGUF 模型，支持投机解码、LoRA 微调、词表裁剪与量化，通过 GNU Artanis 提供 OpenAI 兼容 API 服务器；支持将专家权重从宿主内存流式加载以在 8 GB 显卡上运行 35B 参数模型。声明投机解码开关输出位级一致，并附基准测试复现脚本。
 
 ## 筛选速览
 
@@ -20,28 +20,25 @@
 
 ## 能力要点
 
-- C++/CUDA 实现，一个 .so 文件，推理无 Python 解释器与 pip
-- 推测解码输出与普通解码逐位一致，支持种子采样复现
-- 完整训练流水线：ChatML 数据准备、LoRA 微调、合并、词表剪枝、GGUF 量化
-- GNU Artanis 实现的 OpenAI 兼容服务器，自动共享会话前缀
+- C++/CUDA 实现并以稳定 C ABI 暴露，Guile 为一等语言，无 Python 依赖
+- 加载 GGUF 模型，覆盖 LoRA 微调、合并、词表裁剪、量化到评估的完整流水线
+- 内置 OpenAI 兼容 API 服务器（GNU Artanis），共享前缀自动复用
+- 专家权重可从宿主内存流式加载，在 8 GB 卡上运行 35B-A3B 模型
 
 ## 适用场景
 
-- 在消费级 NVIDIA 显卡上本地运行 GGUF 格式的 LLM
-- 通过 OpenAI 兼容 API 为写作/编码工具提供本地后端
-- 从语料出发完成微调、量化到部署对话的完整流程
-- 需要确定性可复现输出的推理场景
+- 在消费级 NVIDIA GPU 上本地运行 GGUF 量化 LLM
+- 为使用 OpenAI API 的写作工具提供本地推理后端
+- 复现与上报跨引擎基准测试数据
 
 ## 场景标签
 
-`推理引擎` `微调` `模型量化` · 领域:训练与推理
+`推理引擎` `模型量化` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L6: **An optimized AI compiler. No Python. One `.so`.**
 > L17: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
 > L21:  SonicBoom: fast, exact and lean. The stack runs from Guile, C or an OpenAI-compatible server through one libsonicb
-> L190: The server is a GNU Artanis app; its dependencies are listed in
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `14e18e665de1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2a18334209d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/its-ahoh/codey) · [官网](https://its-ahoh.github.io/codey/) · 个人维护 · 中文 README
 
-**给开发者的多编码 agent 编排工作台，统一管理 Claude Code/Codex 等**
+**多 agent 编排工作台：集中调度多种编码 agent CLI**
 
-运行在本机 macOS 上的多 agent 工作台，通过调用用户已安装的 agent CLI（Claude Code、Codex、OpenCode、pi）实现编排：每项目独立工作区、可复用的 bot 团队、同一提示并行运行多个 agent 对比、流程图分支执行、定时自动化、agent 控制的浏览器与外部 MCP 服务器接入。界面包括 macOS 菜单栏应用、Telegram/Discord/iMessage 聊天平台接入以及基于 WhisperKit 的本地语音输入。网关为 Node.js，桌面应用与语音功能仅限 macOS。
+Codey 是面向已使用 Claude Code、Codex、OpenCode 等 coding agent CLI 的开发者构建的编排工作台：为每个项目划分工作区，以 bot 团队、流图（judge LLM 选边、分支/循环/暂停询问）和并行运行来组织多个 agent 的执行。可通过原生 macOS 应用、Telegram/Discord/iMessage 或系统级语音（本地 WhisperKit 或 OpenAI 兼容 API 转写）操作。本体不生成模型输出，而是接入与调度既有 agent CLI；要求已有 agent CLI 与账号，仅支持 macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 并行运行多个编码 agent 并对比结果
-- bot 团队 + 流程图（judge LLM 选边）与自动调度
-- Telegram/Discord/iMessage 远程接入与 QR 配对
-- 本地 WhisperKit 语音转写（CoreML/ANE，无需网络与 API key）
+- 统一编排 Claude Code、Codex、OpenCode、pi、Cursor CLI、Grok Build 等多个编码 agent
+- 同一提示并行运行多个 agent 以比较结果
+- bot 团队与流图：judge LLM 按自然语言条件选边，支持分支、回环修订与 [ASK_USER] 暂停
+- 系统级语音听写：本地 WhisperKit（CoreML/ANE）或任意 OpenAI 兼容转写端点
 
 ## 适用场景
 
-- 在同一项目里按任务切换并编排多个编码 agent
-- 通过手机聊天软件远程给本机 agent 派任务
-- 把 agent 定时任务和 agent 控制的浏览器组合成自动化流程
+- 在不同项目间切换和集中管理多个编码 agent
+- 同一任务并行跑多个 agent 对比产出
+- 通过 Telegram/Discord 在手机上远程派发编码任务
+- 将常用流程固化为 playbook 技能并定时自动执行
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **A multi-agent workbench for coding agents.** Codey is one place to organize, switch between, and orchestrate Clau
 > L14: Think of it less as a chat bridge and more as **the control plane for the coding agents you already use**. It runs 
-> L255: **Does Codey replace Claude Code / Codex / OpenCode?**
+> L41: - **Multiple coding agents**: Claude Code, OpenCode, Codex, pi, Cursor CLI, Grok Build (with session resume)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `194b3cdb4a68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ccc5dfe9d34a` · [字段定义](../../DATASET.md)*

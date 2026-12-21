@@ -2,9 +2,9 @@
 
 ⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DefensiveSniper/Waisland) · 个人维护 · 中文 README
 
-**驻留 Mac 刘海区的 Spotlight 式 AI agent，代你操作应用与浏览器**
+**驻留 Mac 刘海的个人 AI 代理，可后台操控应用与浏览器**
 
-面向 macOS 终端用户的桌面 AI agent：按 ⌥Space 从刘海弹出，通过无障碍树后台驱动原生应用（可唤醒 Electron/Chromium/Flutter 的隐藏 AX 树），无可用树时回退到 YOLO+Vision OCR 的视觉定位；浏览器侧内置自编译 CEF Chromium，经进程内 CDP 驱动。提供嵌入检索的长期记忆、Markdown wiki（本地 MCP 端点供 Claude Code 等外部 agent 提交）、技能蒸馏、定时任务、iPhone/Watch 配对端到端加密推送。UI 目前为中文。需 macOS 14+、Swift 6.1 与 Rust 工具链从源码构建，模型端点需自行配置 API key。
+以 macOS 刘海为入口的个人 AI 代理：⌥Space 唤出，通过辅助功能树在后台驱动任意应用（支持唤醒 Electron/Chromium/Flutter 应用的隐藏 AX 树），不移动光标；内置自建 CEF Chromium 浏览器，经进程内 CDP 驱动。提供长期记忆、Markdown wiki、技能蒸馏、定时任务、Spaces 页面、iPhone/Watch 配对与端到端加密推送。Alpha 阶段，需源码构建，自备模型端点与 API key，UI 当前为中文。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 经无障碍树后台操作应用，不动光标、不抢前台，AX 不可用时回退视觉定位
-- 内置自编译 CEF Chromium，经进程内 CDP 驱动，无需扩展与调试端口
-- 长期记忆嵌入检索、wiki 多 agent 协作（git 分支校验合并）、技能蒸馏
+- 辅助功能树后台操控应用，唤醒 Electron/Chromium/Flutter 的隐藏 AX 树
+- 自建 CEF Chromium 浏览器经进程内 CDP 由 agent 驱动
+- 长期记忆按嵌入检索，wiki 接受 Claude Code 等其他 agent 经本地 MCP 提交
 - iPhone/Apple Watch 配对，X25519+ChaCha20-Poly1305 端到端加密
 
 ## 适用场景
 
-- 在不切换窗口的前提下让 agent 替我操作聊天、编辑器等原生应用
-- 让 agent 在内置浏览器里读页面、填表单、填登录凭据
-- 把项目知识沉淀到 wiki，并让 Claude Code 等 agent 检索与提交页面
-- 通过 iPhone/Watch 远程审批任务与查看会话
+- 自然语言整理日程并自动建提醒
+- 让 agent 定时抓取 AI 厂商动态生成中文摘要看板
+- 后台代发邮件并在手机/手表上审批
+- 用记忆图谱回顾自己的偏好与上下文
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `浏览器自动化` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `浏览器自动化` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **A Spotlight-style AI agent in your Mac's notch that uses your apps and your browser for you.**
-> L85: |**Providers**|OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages wire protocols — point `base_url` 
-> L106: |**Wiki**|A Markdown wiki for projects, topics and sources — the things you work on, kept apart from the facts abo
+> L3: **A personal AI agent that lives in your Mac’s notch.**
+> L107: Waisland keeps personal memory, a project wiki and conversation history on your Mac. It can send clicks and keystr
+> L139: |**Providers**|OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages wire protocols — point `base_url`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `07b312111207` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `605aae649c8a` · [字段定义](../../DATASET.md)*

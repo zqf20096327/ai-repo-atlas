@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gwenlake/gwenflow) · [官网](https://gwenlake.com) · 组织维护
 
-**给开发者的 LLM 与自主 Agent 应用编排框架**
+**面向开发者的自主 AI Agent 与 LLM 应用编排框架**
 
-Gwenlake 开发的 Python 框架，用于构建基于 LLM 与 Agent 的应用：提供统一 API 接入 OpenAI/Anthropic/Azure/Mistral/Google/Ollama/DeepSeek 等多家模型，支持工具调用的自主 Agent 循环、结构化输出（Pydantic 模型）、多 Agent 团队委派与 DAG 流水线（代码或 YAML 定义）。内置 RAG 管道、分层的上下文压缩（保持 prompt cache 有效）、基于 OpenTelemetry 的可选遥测。附带沙箱工具的 CodingAgent 与按需加载的 Skills 机制。pip 安装，MIT 许可。
+Gwenflow 由 Gwenlake 开发，是用于构建基于 Agent 与 LLM 的生产级应用的 Python 框架。机制上：统一的多供应商适配层（OpenAI/Anthropic/Azure/Mistral/Google/Ollama/DeepSeek 共享同一 Agent API）、带工具调用与记忆的 agentic loop、YAML/代码定义的 DAG 多 Agent 流水线、RAG 管线、OpenTelemetry 内建遥测。扩展机制包括 MCP 服务器接入（三种传输、OAuth、elicitation）、Skills 按需加载、以 YAML 文件定义 Agent 的 Harness。通过 pip 安装，提供 telemetry 与 temporal 可选扩展。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Gwenlake 开发的 Python 框架，用于构建基于 LLM 与 Agent 的应用：
 
 ## 能力要点
 
-- 多家 LLM 提供商统一 API，含本地 Ollama 与推理内容暴露
-- 自主 Agent 循环、多 Agent 委派与 DAG 流水线（代码/YAML）
-- 分层上下文压缩，长任务不超窗口且保持前缀缓存有效
-- OpenTelemetry 遥测默认关闭、零开销，可接入任意 OTLP 后端
+- 多 LLM 供应商统一 API，单次 import 切换
+- DAG 多 Agent 流水线（代码或 YAML 定义）
+- MCP 服务器接入：StreamableHttp/SSE/stdio 三种传输，支持 OAuth 与 elicitation
+- Skills 按需加载与 Harness 文件化 Agent 定义
 
 ## 适用场景
 
-- 用统一 API 构建跨多家模型提供商的 Agent 应用
-- 以 DAG 流水线编排多 Agent 协作流程
-- 构建带沙箱文件/shell 工具的编码 Agent
+- 构建带工具调用与记忆的自主 Agent 应用
+- 编排多 Agent 协作的 DAG 流水线
+- 接入 MCP 服务器扩展 Agent 工具集
+- 搭建文档问答的 RAG 管线
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Gwenlake 开发的 Python 框架，用于构建基于 LLM 与 Agent 的应用：
 
 > L3: **A framework for orchestrating applications powered by autonomous AI agents and LLMs.**
 > L10: Gwenflow, a framework designed by Gwenlake, streamlines the creation of customized, production-ready applications b
-> L15: - **Multi-agent flows** — DAG-based pipelines defined in code or YAML
+> L13: - **Multiple LLM providers** — OpenAI, Anthropic, Azure, Mistral, Google, Ollama, DeepSeek
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `ec6e0f8cc2df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b9c57a1c52f7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/gianlucamazza/ragfs) · [官网](https://gianlucamazza.github.io/ragfs/) · 个人维护
 
-**面向 LLM agent 的 FUSE 文件系统：结构化文件操作与本地语义搜索**
+**给 LLM agent 用的 FUSE 文件系统：结构化文件操作与本地语义检索**
 
-用 Rust 实现的 Linux FUSE 文件系统，供 LLM agent 通过 .ragfs/.ops/、.safety/、.semantic/ 目录执行结构化文件操作：创建等操作返回带 undo_id 的 JSON 结果，支持软删除与撤销及审计日志。语义搜索在本地完成：文件抽取文本后分块、用 gte-small（384 维，经 Candle 本地推理）嵌入、存入 LanceDB 后查询，首次运行需下载模型（约 67–100 MB）。支持 PDF、图片、OOXML 等格式抽取。限制：仅 Linux，macOS 不支持；向量检索在索引达 256 块前为精确扫描；默认抽取器跳过 .doc/RTF/EPUB。
+以 FUSE 文件系统形式为 LLM agent 提供文件操作接口：通过挂载点内的 .ops/.safety/.semantic 目录以 JSON 反馈执行创建等结构化操作，带软删除、undo 与审计日志；本地构建嵌入索引（gte-small，384 维，Candle 推理，LanceDB 存储），支持语义查询与向量+全文混合检索。仅支持 Linux，需 Rust 1.91+；初始索引不是文件系统快照，向量检索在索引规模较小时为精确扫描。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 通过 .ops/ 目录执行文件操作并获取带 undo_id 的 JSON 反馈
-- 软删除、撤销与审计日志机制
-- 本地语义搜索：gte-small 嵌入 + LanceDB，处理全程在本机
-- 混合检索（向量+FTS）与函数/类签名级代码分块
+- 通过 .ragfs/.ops/、.safety/、.semantic/ 目录与 agent 交互，操作返回含 undo_id 的 JSON 结果
+- 本地语义检索：gte-small 嵌入 + LanceDB，支持向量与 FTS 混合查询
+- 审计日志、软删除与 undo 支持
+- 支持 PDF、图片、OOXML/ODT 等多种格式文本抽取，代码按函数/类签名分块
 
 ## 适用场景
 
-- 让 LLM agent 以结构化、可撤销的方式操作文件
-- 对本地文档做语义搜索与混合检索
-- 为代码库建立函数级索引并按语义查询
+- 让 agent 以文件操作方式安全地读写与组织文档目录
+- 对本地文档库做语义搜索（ragfs query）
+- 需要可撤销、可审计的自动化文件操作流水线
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L1: RAGFS — agentic FUSE filesystem for LLM agents
 > L12: Agentic FUSE filesystem for LLM agents: structured file ops with JSON feedback, soft-delete and undo, audit logging
-> L56: |**Agents**|`.ops/` JSON ops, `.safety/` trash + undo|Python bindings, MCP server|
+> L43: Agents talk to the mount through `.ragfs/.ops/`, `.ragfs/.safety/`, and `.ragfs/.semantic/`. Full walkthrough: Gett
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `5e1b9b937347` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7da4ce474e3e` · [字段定义](../../DATASET.md)*

@@ -2,35 +2,34 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
 
-**为 AI agent 设计的 2D/3D 游戏引擎：JSON 场景+自测试**
+**面向 AI agent 的游戏引擎：游戏即 JSON，可无头自测**
 
-面向 AI agent 工作流的游戏引擎：场景以纯 JSON 描述，每个诊断错误附带可执行的修复建议，agent 可通过确定性 headless 仿真自行游玩和验证游戏。核心命令链覆盖 new/check/play/test/review/solve/fuzz/build，支持截图检查、录制的游玩会话回放，最终产出单个 HTML 文件发布到 itch.io 等网页平台。配套 Ludra Studio 桌面应用供人类与 agent 协作编辑同一份场景文件。要求 Node.js 22.18+，v0.99 早期阶段。
+Ludra 是一个以 AI agent 为主要操作者的 2D/3D 游戏引擎：场景以纯 JSON 描述，诊断错误附带可执行的 fix，agent 可通过 headless 模拟、截图、脚本化测试（check/play/test/review/solve/fuzz）自行验证游戏。底层开放 Three.js、Rapier、Web Audio、GLSL 与 Canvas 2D；模拟为固定步长确定性运行。通过 Claude Code 插件、npm 包（@ludra/cli、@ludra/core）或源码方式使用，需 Node.js 22.18+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 场景为纯 JSON，错误带 JSON 路径和具体 fix
-- 确定性 fixed-step 仿真支持 headless 游玩与脚本化测试断言
-- review 命令检测未完成/不公平/可读性问题（帧级时序、随机游玩崩溃、对比度）
-- build 将整个游戏打包为单个 HTML 文件
+- 游戏以纯 JSON 场景描述，无编辑器与二进制文件
+- headless 确定性模拟与脚本化断言测试
+- 每条诊断错误附带具体 fix
+- 无头截图依赖本机已有 Chrome/Edge/Chromium，不新增依赖
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 按描述生成并自测 2D/3D 游戏
-- 对 agent 生成的游戏做客观的可玩性与完成度检查
-- 在浏览器发布键盘/手柄/触屏可玩的 HTML 游戏
-- 人类与 agent 协作编辑同一份游戏场景文件
+- 让 Claude 等 agent 按描述生成并自测 2D/3D 游戏
+- 为游戏项目建立可复现的自动化测试与审查流程
+- 在 CLI 中以 --json 输出做机器可读的构建校验
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: **The game engine built for AI agents.**
 > L13: Unity, Unreal and Godot are designed for humans clicking around an editor. Ludra is designed for an agent like Clau
-> L26: > **Status:** early (v0.99). 3D games with Three.js and Rapier 3D, including any glTF model with skeletal animation
+> L42: 6. **Agent-shaped interface.** Plain JSON, short outputs, `--json` everywhere, docs queryable from the CLI, and eve
+> L67: ### With Claude Code (recommended)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0805bd159f0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e3cff9b38599` · [字段定义](../../DATASET.md)*

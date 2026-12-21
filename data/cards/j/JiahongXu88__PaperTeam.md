@@ -2,9 +2,9 @@
 
 ⭐ 78 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JiahongXu88/PaperTeam) · 个人维护 · 中文 README
 
-**自托管学术论文写作 AI 工作台：检索文献、核验引用并产出论文**
+**自托管科研写作 AI 工作台：文献检索、证据核验到论文成稿**
 
-面向学术写作者的自托管 AI 工作台，覆盖五个流程：从主题生成综述或研究论文、按审稿意见逐条修订已有稿件（PDF 或 LaTeX zip）、对照目标期刊做基准对标与投稿要求逐项核验、对图表做多模态审查（6 项确定性检查 + 可选视觉模型检查）、从真实数据集编译 pgfplots/TikZ 矢量图。核心机制是证据分级（Retrieved ≠ Verified ≠ Grounded）、17+ 条确定性质量门与 15 个人工决策点。需配置模型 API key 才能运行 agent 调用；LaTeX 工具链与 Python+PyMuPDF 为可选依赖。
+自托管的学术写作 AI 工作台，覆盖四类流程：从主题/想法生成综述或研究论文、按审稿意见逐条修订已有稿件（PDF/LaTeX 导入）、对照目标期刊做基准评估与投稿要求核验、从真实数据集确定性编译矢量图表。核心机制包括证据三级校验（检索≠核验≠落地，逐字引文锚定）、17+ 确定性质量门、15 个人工决策点与范围受限补丁修订。Node.js 实现，含 Web 工作台与 CLI；需自行配置模型 API key，未配置时 agent 调用返回结构化错误。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 逐条处理审稿意见的修订流水线，每处补丁经机器验证事实与引用保留
-- 证据分级门控：逐字引用、权威元数据与语义检查通过后才可被引用
-- 15 个人工决策点暂停运行并持久化，重启后可恢复
-- 多源文献检索（OpenAlex/Semantic Scholar/arXiv/AMiner）+ BM25 混合检索，无需向量数据库
+- 逐字引文锚定与 Crossref/OpenAlex/arXiv 引用核验的证据落地机制
+- 17+ 确定性质量门与 15 个人机决策点（检查点持久化）
+- 按角色分配模型（Writer/Researcher/Reviewers/Planner），3 种协议内置与自定义 provider
+- 确定性图表编译：PlotSpec → pgfplots/TikZ → 矢量 PDF，非生成式图像模型
 
 ## 适用场景
 
-- 从研究主题或想法出发生成带真实引用的综述或研究论文初稿
-- 导入已投稿件和审稿意见，逐条生成可审计的修订
-- 投稿前对照目标期刊的官方要求逐项检查稿件
-- 从 CSV/XLSX/JSON 数据集生成出版级矢量图表
+- 从研究主题生成有真实文献支撑的综述并编译 PDF
+- 按审稿意见逐条修订稿件并保留事实与引用
+- 论文投稿前对照目标期刊官方要求逐项核查
+- 从实验数据生成出版级矢量图表
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L6: **PaperTeam is a self-hosted AI workbench for academic writing.** It searches real
-> L143: |Evidence grounding|**Retrieved ≠ Verified ≠ Grounded**: candidate evidence passes verbatim-quote, authoritative-m
-> L146: |Human-in-the-loop|15 decision points (outline, plan, feasibility, revision overflow, thesis scope/version/contrib
+> L41:  through outline → section writing → citation verification → review → revision →
+> L147: |Model configuration|Per-role model assignment (Writer / Researcher / Reviewers / Planner), built-in and custom pr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `12f881eabbd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b391cc09ca40` · [字段定义](../../DATASET.md)*

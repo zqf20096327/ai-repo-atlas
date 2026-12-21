@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pmalfa31-svg/tomato-grading-ML) · 个人维护
 
-**光学分选线的番茄成熟度/尺寸分级 ML 流水线**
+**番茄光学分拣 ML 平台：训练模型并导出 PLC 嵌入式运行时**
 
-面向工业多光谱光学分选（RGB/NIR/HSI 线扫）的数据处理、模型训练与固件导出流水线：处理传送带上的水果光谱切片，按批次类型（standard/cherry，由上游显式配置）用两个专用 RandomForestClassifier 分别做 5 类/3 类成熟度分级，并触发气动剔除命令；含基于 transit_len 的批次一致性检查（阈值 12）。模型经 m2cgen 导出为零依赖原生 C 头文件，用于 ESP32/FreeRTOS 等资源受限微控制器，附 ESP32 硬件示例与 Wokwi 浏览器仿真。限制：多数类别未在不同采集条件下验证，CHERRY 批仅 23 个样本。
+面向工业分拣线的多光谱番茄分选平台：Python 流水线从 17 列 VIS/NIR 光学数据流提取 18 个光照不变光谱特征，训练 ExtraTrees 模型按成熟度等级（Standard 0–4）或樱桃番茄品种（Cherry 5–7）分类，并将训练后的模型转译为零堆分配的 C99/C++17 与 IEC 61131-3 ST PLC 代码（目标 CODESYS、TwinCAT、TIA Portal）。附带 WebAssembly 工作台、离线触屏 HMI、ESP32/Wokwi 固件演示与 Docker 运行方式。README 注明樱桃样本量仅 23 个、验证限于单传感器条两个采集日。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 双模型批次架构：批次类型为显式配置参数而非逐果推断
-- RandomForest 经 m2cgen 导出为零外部依赖的原生 C 头文件
-- transit_len 批次一致性检查（异常樱桃番茄混入检测）
-- ESP32 实机验证示例与 Wokwi 浏览器仿真（延迟数据以实机为准）
+- 模型转译为零堆 C99/C++17 与 IEC 61131-3 ST PLC 代码
+- 光照不变光谱特征消除 Day 1→Day 2 ADC 漂移
+- 提供 WebAssembly 工作台、触屏 HMI 与 ESP32 固件演示
+- Python 与 C/C++17 决策一致性在 2,647 切片上校验
 
 ## 适用场景
 
-- 把分级模型集成到传送带光学分选线的嵌入式固件
-- 从传感器线扫原始数据生成逐果特征向量并训练模型
-- 无硬件时用 Wokwi 仿真浏览项目行为
+- 把分拣模型部署到 PLC 工业分选线
+- 按买家成熟度阈值配置分选预设并估算产出
+- 在 ESP32 上演示嵌入式光谱分类
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L8: This repository implements a data engineering, Machine Learning training, and firmware export pipeline for an indust
-> L10: The software processes in real time the spectral profiles of fruit (standard and cherry tomatoes) as they transit a
+> L11: Industrial multi-spectral optical tomato sorting platform combining an **illumination-invariant Python ML pipeline*
+> L107: Trained `np.float32` ensembles transpile directly into both a **zero-heap ISO C99 & C++17 Function Block SDK** (`p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `f4da89101dcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6243984657d4` · [字段定义](../../DATASET.md)*

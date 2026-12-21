@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
 
-**管理多项目并行 Claude Code 会话的 tmux 注意力管理插件**
+**为并行运行 Claude Code 的开发者管理多会话状态的 tmux 插件**
 
-面向同时运行多个 Claude Code 会话的开发者的 tmux 插件：每个项目对应一个 tmux 窗口，实时检测各 Claude Code 面板状态（BUSY/IDLE/PERMIT）并聚合到窗口级；弹窗式仪表盘按紧急度排序，一键跳转至最需处理的项目。提供树状视图、git 分支与端口显示、快照恢复、跨项目消息投递（PERMIT 状态安全门控与忙时排队）、空闲会话 10 分钟自动退出释放资源、桌面通知与状态栏注入。要求 tmux 3.2+、Python 3.9+、jq、fzf 及 Claude Code v2.1.107+。
+ccm 是面向在多个项目同时运行 Claude Code 的开发者的 tmux 插件：每个会话映射为带状态检测的 tmux 窗口（BUSY/IDLE/PERMIT），仪表盘按紧迫度排序并显示 git 分支与监听端口，状态栏标记与桌面通知指明需要处理的项目；跨项目消息投递支持忙时排队转发。空闲会话 10 分钟自动退出释放资源并可自动重启。依赖 tmux 3.2+、Python 3.9+、jq、fzf 及 Claude Code v2.1.107+，经 TPM 或 git clone 安装。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时检测 Claude Code 面板状态（BUSY/IDLE/PERMIT）并聚合到项目窗口
-- 仪表盘按紧急度排序，prefix+Tab 一键跳转最需处理的项目
-- 跨项目消息投递 `ccm send`，带 PERMIT 安全门控与忙时排队
-- 空闲 Claude 会话 10 分钟自动退出释放内存/CPU，切回时自动重启恢复
+- 实时会话状态检测（BUSY/IDLE/PERMIT）与按紧迫度排序的弹出仪表盘
+- 跨项目消息投递，目标忙时队列转发（store-and-forward）
+- 空闲会话 10 分钟自动退出释放内存与 CPU，可自动重启恢复
+- 快照保存并在 tmux 重启后恢复项目窗口
 
 ## 适用场景
 
-- 我在多个项目里并行跑 Claude Code，想一眼看清哪个在等授权、哪个已完成
-- 并行 agent 作业时按紧急度跳转处理，减少窗口间来回切换
-- 在项目间传递提示词且避免打断正在忙的会话
+- 在多个项目并行运行 Claude Code，快速定位需要审批的会话
+- 通过桌面通知只关注需要处理的项目
+- 向其他项目的 Claude 会话发送提示词并安全排队
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: ccm is a tmux plugin for developers who run Claude Code across several projects at once. Each Claude session becomes
-> L9: It's effectively an **attention manager**: every project gets a state (BUSY / IDLE / waiting for permission), the da
-> L27: - **Resource Management** — Idle Claude Code sessions auto-exit after 10 minutes to free memory and CPU; auto-resta
+> L43: - **Agent Teams Compatible** — Works alongside Claude Code's Agent Teams: manage projects with ccm while running pa
+> L52: - Claude Code **v2.1.107+**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `3214097378b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dbf31b858705` · [字段定义](../../DATASET.md)*

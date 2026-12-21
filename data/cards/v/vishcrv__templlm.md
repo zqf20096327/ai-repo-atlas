@@ -2,34 +2,35 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vishcrv/templlm) · [官网](https://www.npmjs.com/package/templlm) · 个人维护
 
-**把浏览器中的 LLM 聊天页封装成本地 REST API 的工具**
+**终端 CLI 与本地 REST API 复用已登录浏览器调用 ChatGPT/Claude**
 
-通过 Chrome DevTools Protocol 连接用户已登录的浏览器聊天会话（Playwright 驱动），将提示词转发到网页聊天并暴露为 localhost REST API：提供 /ask、/ask/stream(SSE) 等端点与终端 CLI（含交互式会话）。支持 CDP 附加与无头 Chromium 两种模式，会话可持久化。面向不想申请 API key 的开发者。README 声明仅供教育实验用途，用户需自行遵守各平台服务条款；OpenAI/Anthropic 未关联或背书。
+一个 npm 包，把用户已登录 chatgpt.com 和 claude.ai 的 Chrome 会话通过 Playwright 自动化，封装为本机 CLI 与 localhost REST API（含 SSE 流式），无需 API key 与计费设置。提供命名会话（跨重启保持对话）、并行访问两个站点、从站点响应读取真实账户配额。仅监听 127.0.0.1。README 明确声明非 OpenAI/Anthropic 官方产品，仅用于教育、实验与个人用途，单站点单标签页，吞吐受限。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- CDP 附加已登录浏览器会话，无需 API key
-- 提供 /ask、/ask/stream(SSE) 等 REST 端点与 FastAPI 交互文档
-- 终端 CLI 直接提问与保留上下文的交互会话
-- CDP 与无头 Chromium 两种连接模式，会话跨重启保存
+- CLI 一次性提问、交互式聊天与本地 REST API 三种调用形态
+- 命名 session 机制：每站点保持独立对话，跨重启存活
+- 读取账户真实配额（Claude 5小时/周窗口、ChatGPT 各功能配额）
+- 同时驱动 ChatGPT 与 Claude 两个标签页并行应答
 
 ## 适用场景
 
-- 在本地项目中把网页版 LLM 当作 localhost API 调用
-- 从终端直接向 LLM 提问或进行多轮对话
-- 在服务器/CI 上以无头模式运行并复用已有会话
+- 在终端里一条命令调用已登录账号的 ChatGPT 或 Claude
+- 个人脚本和原型需要 LLM 调用但不想配置 API 计费
+- 对同一问题并行对比 ChatGPT 与 Claude 的回答
+- 多个项目通过命名会话各自维持独立对话上下文
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L25: It connects to your browser session via **Chrome DevTools Protocol**, watches the chat, and exposes it as a local R
-> L28: your app  →  POST localhost:8000/ask  →  templlm  →  CDP  →  browser  →  LLM  →  response
+> L34: **templlm is a ChatGPT CLI, a Claude CLI, and a local ChatGPT/Claude REST API in one npm package.** It runs a small
+> L37: your terminal / your app  →  localhost:8000  →  templlm  →  Chrome (your logins)  →  ChatGPT · Claude
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `25c25fa65b1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5b4dadec2b72` · [字段定义](../../DATASET.md)*

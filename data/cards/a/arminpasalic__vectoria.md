@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/arminpasalic/vectoria) · [官网](https://vectoria.app) · 个人维护
 
-**浏览器内本地文本探索、聚类与 RAG 问答工具**
+**浏览器本地文本探索与 RAG 工具：搜索、聚类、引用式问答**
 
-在浏览器中运行的私有文档分析应用：加载 CSV/Excel/JSON/TXT 后完成嵌入、UMAP 降维与 HDBSCAN 聚类，生成交互式 2D 语义地图；提供向量+BM25 混合搜索与 RAG 问答（本地 WebLLM 模型或经 MCP 连接的 AI 客户端两种生成模式），回答附可溯源引文。处理默认全程本地，可选重排序器与 HyDE、七种分块策略，数据经 IndexedDB 持久化。要求 Chrome/Edge 120+ 且支持 WebGPU，较大本地 LLM 需数 GB 存储。
+Vectoria 是一款在浏览器内运行的工具，用于探索大规模短文本集合（如调查回复、评论、客服工单）。载入 CSV/Excel/JSON/TXT 文件后，每条文本映射为二维地图上的点并自动聚类，支持关键词与跨 100+ 语言的语义搜索；Ask 功能由浏览器内运行的本地模型回答问题并附 [Doc N] 引用，可点击跳转源文本。数据不上传云端，模型（嵌入与聊天模型）从 Hugging Face 下载后缓存在浏览器存储。另提供 MCP 服务器（33 个工具），供 Claude Desktop、Cursor 等客户端检索与汇总数据集。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- UMAP+HDBSCAN 生成交互式 2D 语义聚类地图
-- RAG 问答支持本地浏览器 LLM 或 MCP 连接的 AI 客户端两种模式
-- 向量+BM25 混合搜索，可选多语言交叉编码器重排序
-- Chonkie 七种分块策略（含代码/语义/表格感知）
+- 浏览器内运行：文本地图、自动聚类（UMAP/HDBSCAN）、关键词与语义搜索
+- Ask 问答附 [Doc N] 引用并跳转源行，对话可导出 Markdown/JSON/CSV
+- MCP 服务器提供 33 个工具供外部 AI 客户端检索与汇总数据集
+- 数据与模型全部存储于本地浏览器，不上传服务器
 
 ## 适用场景
 
-- 不上传云端地对个人笔记与文档做语义搜索与问答
-- 研究语料的定性探索与聚类可视化
-- 企业内部文档的隐私优先语义检索
+- 把调查回复或评论聚类成地图并按含义搜索
+- 对自己的私人文档提问并获得带出处的回答
+- 在 Claude Desktop/Cursor 中通过 MCP 查询本地数据集
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L26: - **RAG (Retrieval-Augmented Generation)** for intelligent Q&A
-> L45: - **Browser-based LLM** - Multiple models (Gemma 2, Llama 3.2, Qwen 3, etc.) for RAG via WebGPU
-> L152: |`llm-rag.js`|RAG Q&A|WebLLM (multi-model)|
+> L12: Vectoria is a tool for exploring large collections of short texts, like survey responses, reviews or support ticket
+> L40: Ask finds the most relevant rows and answers with a model running in your browser. Answers cite the rows they used 
+> L58: - **Chrome, Edge or Brave** on desktop. WebGPU makes processing and search fast, but they still run on the CPU with
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `1fc446b2111d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9f466abec2d5` · [字段定义](../../DATASET.md)*

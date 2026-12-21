@@ -1,10 +1,10 @@
 # lsszz2100/Nuri
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护
 
-**Windows 桌面 AI 浏览器：代理替你完成网页与文档任务**
+**Windows 桌面 AI 浏览器：代理代你在网页与本地应用中执行任务**
 
-基于 Electron 与内置 Chromium 的桌面浏览器，内置 agent 循环：读取页面无障碍快照（含 iframe）或截图，逐步执行点击、输入、填表、文件上传，并可操作 Windows 应用与生成 Excel/CSV/Markdown/Word/PDF 文档。复用用户已订阅的官方 AI CLI（Claude Code、Codex CLI、Antigravity CLI），不使用按量付费 API key；支持最多四个并行 sub-agent、Playwright 脚本批量任务、定时任务与审批策略。仅支持 Windows 10/11 64 位。
+内置 Chromium 的桌面浏览器，集成浏览器代理：读取页面无障碍快照，执行点击、输入、表单填写、文件上传与 PDF/DOCX 等附件读取，结果可导出 Excel/CSV/Markdown；支持最多 4 个并行子代理、定时任务、Windows 程序操作与文档生成。引擎通过 Claude Code、Codex CLI、Antigravity CLI 等已订阅的官方命令行工具调用模型，不使用按量计费 API key；每步输出 JSON 动作，风险操作须经审批策略。仅支持 Windows 10/11 64 位。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- agent 通过 Playwright(CDP) 驱动内置 Chromium，逐步执行并可视化
-- 复用 Claude Code / Codex CLI / Antigravity CLI 订阅，不使用 API key
-- 最多四个并行 sub-agent 与 Playwright 脚本批量执行
-- 审批策略分级：always ask / 自动批准 / 阻止
+- 代理读取页面无障碍快照并逐步执行点击/输入/表单操作
+- 复用用户已订阅的 Claude Code / Codex CLI / Antigravity CLI，不消耗 API key
+- 最多 4 个子代理并行，AI 编写的 Playwright 脚本在受限进程中运行
+- 审批策略分级控制支付/发帖/删除等风险动作，引擎仅监听 127.0.0.1
 
 ## 适用场景
 
-- 让 agent 代为浏览网页、比较价格、汇总表格
-- 跨浏览器、Windows 应用与文档写作的长任务自动执行
-- 定时抓取新内容并生成报告
+- 让代理代为比较多个网站的价格并汇总成表格
+- 定时自动收集网页列表的新增内容
+- 跨网页、Windows 程序与文档写作拆解并执行长任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73ce91fef3f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d1dab846d4bc` · [字段定义](../../DATASET.md)*

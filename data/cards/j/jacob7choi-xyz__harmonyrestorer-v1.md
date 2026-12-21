@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jacob7choi-xyz/harmonyrestorer-v1) · [官网](https://harmonyrestorer.online/) · 个人维护
 
-**音频降噪 Web 应用：上传含噪音频，返回干净音频**
+**修复模拟时代古典录音的降噪 Web 应用（OpGAN）**
 
-全栈音频降噪服务：用户上传 WAV/MP3/FLAC 等 6 种格式（≤50 MB、≤10 分钟）的含噪音频，通过自训练的 1D Operational GAN（基于 Ince et al. 2022 的 OpGAN，从零实现）或 UVR-DeNoise 引擎生成降噪音频，输出固定为 16 kHz 单声道。后端 FastAPI，前端 React/TypeScript，Docker Compose 部署。附带从公有领域古典录音构建训练数据的数据集管线，以及 1,091 项测试。先前发布的基准结果因训练/评估数据泄漏已撤回，待重新评测；生成始终以 16 kHz 单声道渲染。
+面向模拟时代古典录音的修复应用，处理磁带嘶声、黑胶爆音、电源嗡声与高频损失：上传音频后由后端运行自训练的 1D Operational GAN（OpGAN，基于 Ince et al. 2022）输出 16 kHz 单声道修复结果。后端 FastAPI + PyTorch，前端 React/TypeScript；模型在合成退化数据上训练和基准测试，README 明确尚未在真实模拟转录上测试。部署为单个 AWS Lambda 函数，托管版限 4 MB/10 分钟且一次只能处理一个任务；也可用 Docker Compose 本地运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 从零实现的 1D Operational GAN（OpGAN）降噪模型
-- 可选 UVR-DeNoise 引擎，经 DENOISER_ENGINE 切换
-- 上传解码经 ffmpeg 校验（魔数、格式、时长），UUID 文件存储与速率限制等安全机制
-- 提供数据集构建管线（公有领域古典录音 + 合成噪声，146,200 训练对）
+- 自训练 1D OpGAN，16 kHz 单声道推理，可切换 UVR-DeNoise 引擎（DENOISER_ENGINE=uvr）
+- 支持 WAV/MP3/FLAC/OGG/M4A/AAC 输入，五种格式输出
+- 数据集流水线：145 首公有领域古典录音，146,200 训练对，支持 CUDA 混合精度训练
+- API 一体化处理（POST /api/v1/denoise），上传含魔数字节校验、限速与字节预算等控制
 
 ## 适用场景
 
-- 上传含噪录音文件获得降噪版本
-- 对比自训练 OpGAN 与 UVR-DeNoise 的降噪结果
-- 从古典录音与合成噪声构建音频降噪训练数据
+- 去除古典录音中的磁带嘶声和黑胶爆音
+- 自托管对录音文件做 16 kHz 单声道降噪
+- 在合成退化数据上训练和评测音频修复模型
 
 ## 场景标签
 
- · 领域:音频处理/深度学习
+ · 领域:音频处理/音频修复
 
 ## 证据(README 行号)
 
-> L3: AI-powered audio denoising. Upload noisy audio, get clean audio back.
-> L5: - **Model**: Custom-trained OpGAN (1D Operational GAN). UVR-DeNoise via audio-separator is also available, selected 
+> L3: A web app built to restore analog-era classical recordings (tape hiss, vinyl crackle, hum, high-frequency loss). It 
+> L5: - **Model**: a custom-trained OpGAN, based on Ince et al. 2022. UVR-DeNoise, through audio-separator, can be selecte
+> L7: - **Stack**: FastAPI and PyTorch on the backend, React and TypeScript on the frontend.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `052dbf8ac78d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2c2ee5bc179c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/virajrungta/viaduct) · [官网](https://viaduct-pcb.github.io/) · 个人维护
 
-**给电子爱好者的 Claude Code 插件：一句话生成可下单的 KiCad PCB 工程**
+**面向硬件开发者的 Claude Code 插件：从一句话生成可下单的 KiCad PCB 项目**
 
-作为 Claude Code 插件运行，将自然语言描述的电路板需求推进到可制造的 Gerber 文件：流程覆盖需求询问、真实选型（带 JLCPCB 库存与价格）、按芯片手册绘制原理图、布局、2/4/6 层布线（含地铜）以及 ERC/DRC/电气与噪声检查。产出的 KiCad 9 工程可随时打开编辑。提供 design/review/inquiry/fab 四个命令与 circuit-reviewer 子代理。依赖 KiCad 9 与 Java 21+，布线用 Freerouting。README 标明开关稳压器、射频、高速信号需人工复核，下单前须自行审查设计。
+以 Claude Code 插件形式运行的 PCB 设计工具，覆盖从需求到制造的流程：向用户提问确认规格、选取带 JLCPCB 实时库存与价格的元件、依数据手册绘制原理图、布局布线（2/4/6 层，含地铜与自动布线器 Freerouting），并运行 ERC、KiCad DRC 与自带的 Viaduct DRC 检查，最终生成 Gerber、钻孔、BOM、贴片文件与成本估算。输出为标准 KiCad 9 项目，可随时手动打开编辑。本地运行，仅元件查询、布线器下载与数据手册获取时联网。README 声明开关电源、RF、 controlled impedance 等场景需人工审查。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一句话描述到 Gerber/BOM/贴片文件的全流程命令（/viaduct:design 与 /viaduct:fab）
-- 选型带 JLCPCB 与 EasyEDA 部件 API 的实时库存与价格查询
-- 本地运行的 kipcb 引擎（Java 自动布线）可独立于插件单独使用
-- circuit-reviewer 子代理提供独立的电路复审意见
+- 一条命令完成需求确认→选料→原理图→布局→布线→DRC→制造文件
+- 元件选型带 JLCPCB 实时库存与价格，输出标准 KiCad 9 工程
+- 自带 Viaduct DRC 检查电源线宽、去耦、晶振、地平面与噪声
+- 提供 review/inquiry/fab 等子命令与 circuit-reviewer 子代理
 
 ## 适用场景
 
-- 为 ESP32/RP2040/ATmega 类简单板卡从想法直接生成可下单的 PCB 工程
-- 对已有 KiCad 工程获取优先级排序的修复清单
-- 向制造商下单前生成 Gerbers、钻孔、BOM 与贴片文件并估算成本
+- 用一句话快速生成可送厂打样的简单电路板
+- 让 Claude 审查已有 KiCad 项目并给出修改清单
+- 生成 Gerber/BOM/贴片文件并获取下单核对清单
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:电子设计自动化/硬件开发工具
 
 ## 证据(README 行号)
 
-> L5: **Describe a circuit board in plain English. Get a KiCad project you can manufacture.**
 > L7: A Claude Code plugin that takes a board from idea to Gerbers: requirements, parts, schematic,
-> L39: Everything is a normal **KiCad 9 project** you can open and edit at any point.
+> L30: Claude then:
+> L36: 5. **Routes it** (2, 4 or 6 layers) with ground pours, then runs ERC, KiCad DRC and Viaduct DRC, its own checks for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c49ea632c405` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6d02e2370a80` · [字段定义](../../DATASET.md)*

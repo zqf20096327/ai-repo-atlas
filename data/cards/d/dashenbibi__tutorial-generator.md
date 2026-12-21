@@ -2,34 +2,35 @@
 
 ⭐ 18 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dashenbibi/tutorial-generator) · 个人维护 · 中文 README
 
-**AI Skill：从任意 URL 自动生成带截图与 TTS 解说的图文/视频教程**
+**AI Agent Skill：从任意 URL 自动生成图文/视频教程**
 
-面向 Claude Code、Hermes、Gemini CLI、Codex、OpenHands、Playwright MCP 等 AI agent 的技能（SKILL.md）：输入 URL 后，agent 按六阶段工作流探索站点、自动检测并处理登录（密码/验证码/OAuth）、逐步截图记录操作，输出 Markdown/HTML/PDF/视频教程，视频可配 SRT 字幕与 TTS 配音（edge-tts/gtts，缺失时优雅降级）。采用抽象能力标识符（NAVIGATE/CAPTURE 等）实现工具无关，输出语言可指定，删除类操作停在确认框、支付页仅截图。通过 git clone 或下载 SKILL.md 安装。
+以 SKILL.md 定义的 AI Agent Skill，用户给 agent 一个 URL 与目标，agent 浏览网页、截图并记录经核验的操作步骤，产出 Markdown/HTML/PDF 教程，部分环境下可录制视频（配 TTS 旁白与 SRT 字幕）。登录场景由用户在浏览器中亲自操作，agent 不在对话中处理密码或验证码；默认输出为带截图的纯 Markdown，录制/TTS 工具缺失时降级为标注过的幻灯片。安装方式为 skills CLI（npx）或手动下载/克隆到各 agent 的 skills 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 抽象能力标识符设计，兼容多种支持浏览器自动化的 AI agent
-- 自动登录检测，支持密码/验证码/OAuth 流程
-- 多格式输出：Markdown/HTML/PDF/视频（SRT 字幕烧录 + TTS 配音）
-- 每个模块保证至少 3 张截图；删除操作停在确认框、支付页仅截图
+- 通过 SKILL.md 定义，由 Claude Code、Cursor、Codex、Hermes、Gemini CLI 等 agent 以自然语言驱动
+- 截图经核验（检测空白/错误图片），输出 Markdown/HTML/PDF/视频多种格式
+- 登录页由用户在浏览器直接登录，聊天中不处理密码与验证码
+- 支持指定输出语言（中文/日文/西语等），默认跟随用户语言
 
 ## 适用场景
 
-- 为任意网站快速生成带截图的操作教程
-- 制作带 TTS 解说的视频版产品使用指南
-- 让不同 AI agent 复用同一技能生成多语言教程
+- 为 GitHub、Notion、Stripe 等 SaaS 产品自动生成功能使用图文指南
+- 登录内部管理后台后生成团队入职 SOP 文档
+- 为复杂文档站编译精简版快速上手指南
+- 为电商站点记录注册、搜索、结账等操作流程
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: An AI skill that automatically generates illustrated tutorials for any website. Input a URL, and the agent will expl
-> L9: - **Tool-agnostic** — uses abstract capability identifiers, works with any AI agent that supports browser automation
+> L7: An AI skill for creating illustrated website tutorials. Give an agent a URL and a goal, and it can explore accessibl
+> L38: Use with an agent that can load or read `SKILL.md`. Browser, session, recording, speech and document export support
+> L178: **A**: It is an AI Agent Skill (defined in `SKILL.md`). Once installed, it is loaded into your agent (Claude Code,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `38b08533ad96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fd0bd754e80c` · [字段定义](../../DATASET.md)*

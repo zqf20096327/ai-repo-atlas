@@ -2,15 +2,15 @@
 
 ⭐ 18 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/docker/portcullis) · 组织维护
 
-**检测并脱敏文本中 API 令牌与云凭据的 Go 库**
+**Go 库：检测并脱敏文本中的 API 令牌与云凭证**
 
-无第三方依赖的 Go 库，提供 Contains（检测）与 Redact（替换为 [REDACTED]）两个并发安全的公开函数，用于 LLM agent、日志管道、错误上报等场景在文本流出前清除凭据。内置约 240 条规则，覆盖云厂商、代码托管与 CI、AI 提供商、支付、通信、SaaS、基础设施与 PII。实现上先以单次 Aho–Corasick 扫描产出关键词位集，多数干净输入不触发正则；脱敏操作幂等。规则集派生自 docker/mcp-gateway 与 trivy 的 MIT 许可代码。
+用 Go 编写的密钥脱敏库，对任意文本执行检测与脱敏（Redact/Contains），内置约 240 条规则，覆盖云厂商、CI 平台、LLM 提供商、支付、通信与 PII 等类别。采用 Aho–Corasick 关键词预筛，干净输入不触发正则；默认标记 [REDACTED] 幂等，多阶段脱敏不放大。附 CLI 工具 portcullis-scan 可扫描文件或目录，以退出码接入 CI 门禁。规则集源自 docker/mcp-gateway 的 secretsscan 包并扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 仅 Contains/Redact 两个函数的公开 API，并发安全
-- 约 240 条内置规则，覆盖云凭据、AI 提供商密钥、支付卡、IBAN、SSN 等
-- Aho–Corasick 预扫描 + 位集短路，干净输入零分配、不触发正则
-- 默认 [REDACTED] 标记不匹配任何内置规则，多次脱敏幂等
+- 内置约 240 条检测规则，覆盖云凭证、CI 令牌、LLM key、支付与 PII
+- Aho–Corasick 关键词预筛，干净输入零正则、零分配
+- Redact 幂等设计，多阶段脱敏不放大
+- portcullis-scan CLI 以退出码门控 CI 流水线
 
 ## 适用场景
 
-- LLM agent 输出与日志上报前清除凭据
-- 多阶段管道中对文本做幂等脱敏
-- 快速判断文本是否包含密钥（Contains）
+- 日志或错误上报管道中自动抹除泄漏的凭证
+- LLM agent 输出回传第三方前清洗密钥
+- CI 中扫描代码库防止密钥入库
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: A tiny Go library that detects and redacts API tokens, cloud
 > L17: LLM agents, log pipelines, error reporters, and anything else that
-> L21: `docker-agent`, built around
-> L65: - LLM / AI providers — OpenAI, Anthropic, DeepSeek, Google (AIza),
+> L82: - LLM / AI providers — OpenAI, Anthropic, DeepSeek, Google (AIza),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `4e4afbc9deaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5598907d2898` · [字段定义](../../DATASET.md)*

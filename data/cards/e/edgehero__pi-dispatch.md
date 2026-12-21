@@ -1,10 +1,10 @@
 # edgehero/pi-dispatch
 
-⭐ 205 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/edgehero/pi-dispatch) · 个人维护
+⭐ 205 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自有基础设施后台批量运行 coding agent 的控制平面**
+**在自己机器上后台批量运行编码 agent 的控制台**
 
-pi-dispatch 是一个免费开源的控制平面，让用户从'守着一个 AI coding agent'过渡到在自有电脑或服务器上后台运行多个 pi coding agent。每个任务在用后即弃的隔离容器中运行，按用户设定的消费限额停止，状态实时显示在一个网页控制台。GitHub/GitLab 项目上的改动默认停在提议变更阶段，由人决定是否合入；可对每类任务设置触发器（定时、issue 标签、评论），并有第二个 agent 做审查。
+pi-dispatch 是编码 agent 的调度控制面：在你自己的电脑或服务器上后台运行 pi 编码 agent，任务在一次性密封容器中执行，到达设定的花费上限即停止，进度在一个本地网页控制台实时展示。按工作类型分三档参与度：在环（盯进度并插话）、近环（agent 停下提问等待人）、离环（定时/事件触发自动运行并由第二个 agent 审查）。GitHub/GitLab 项目默认停在提议变更处，是否合入由人决定。免费开源，模型费用由用户的 AI provider key 或订阅承担。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ pi-dispatch 是一个免费开源的控制平面，让用户从'守着一个 AI 
 
 ## 能力要点
 
-- 任务在一次性隔离容器（sealed box）中运行，任务结束即销毁
-- 消费限额与触发器规则：按标签、定时或评论自动启动任务
-- GitHub/GitLab 上默认停在 proposed change，合入决定权保留给人
-- Zero touch 指标统计每项目 7/30/90 天内需要人工介入的频率
+- 每任务一次性密封容器与可设花费上限
+- in loop / near loop / out of loop 三档参与度按工作类型配置
+- 标签、评论、定时等触发器与 AI 审查的第二 agent 流水线
+- 本地网页控制台，含 Zero touch 无人介入率统计
 
 ## 适用场景
 
-- 夜间定时或按 issue 标签自动修复代码问题
-- 在自有服务器上同时看管多个后台运行的 coding agent
-- 设置支出上限控制 AI 调用成本
-- AI 审查过的变更仍由人工最终决定是否合入
+- 给打上标签的 issue 自动派 agent 修复
+- 每晚定时跑代码整理任务
+- 让第二个 agent 审查变更后我再决定是否合入
+- 在服务器上同时照看多个项目的 agent 任务
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
 > L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
-> L82: **3. Finish the checklist in your browser.** The link opens a live list of what is ready and what is not: the queue
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c8d73a2b0998` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `26a3d1a6035c` · [字段定义](../../DATASET.md)*

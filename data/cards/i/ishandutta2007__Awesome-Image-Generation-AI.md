@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/ishandutta2007/Awesome-Image-Generation-AI) · 个人维护
 
-**AI 图像生成工具策展清单：收录 SaaS 平台与开源项目**
+**AI 图像生成工具与开源项目策展清单**
 
-由个人维护的 Awesome 类型策展清单，收录 AI 图像生成领域的 SaaS 产品（含公司规模、定价、免费额度）与开源 GitHub 项目（Stable Diffusion WebUI、ComfyUI、Fooocus 等）。主题聚焦 Text-to-Image、Image-to-Image、生成式 AI 艺术与本地 Stable Diffusion/Flux 部署，覆盖 LoRA、ControlNet 等技术。声明为社区维护、非穷尽、非背书，通过 Fork+PR 方式贡献条目。面向设计师、艺术家、营销人员与开发者。
+以 awesome-list 形式收录 AI 图像生成相关的 SaaS 平台、API 与开源项目：SaaS 部分以表格列出公司规模、定价与免费额度；开源部分收录 Stable Diffusion WebUI、ComfyUI、Fooocus、Diffusers 等本地部署项目，覆盖文生图、图生图、LoRA 与 ControlNet 控制。面向设计师、艺术家、营销人员与开发者查找工具。条目由社区通过 fork-PR 流程贡献，仓库以 MIT 许可发布。清单本身不含安装与运行说明，仅提示自托管工具需 8GB+ VRAM 的 GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- SaaS 条目附公司规模、定价与免费额度信息
-- 开源项目按专用生成工具与补充选项分组收录
-- 覆盖从提示词生成图到 LoRA/ControlNet 等控制技术
-- 通过 Fork 修改 README 并提交 PR 的贡献流程
+- SaaS 平台表格含公司规模、定价与免费额度
+- 收录 AUTOMATIC1111 WebUI、ComfyUI、Fooocus、Diffusers 等本地部署项目
+- 覆盖文生图、图生图与 LoRA/ControlNet 控制技术
+- MIT 许可，社区通过 PR 贡献条目
 
 ## 适用场景
 
-- 对比各 AI 图像生成 SaaS 的定价与免费额度
-- 查找本地自托管的 Stable Diffusion/Flux 工具
-- 了解图像生成领域的开源项目分布
+- 查找适合本地图形工作流的 Stable Diffusion 前端
+- 对比各家 AI 图像生成 SaaS 的定价与免费额度
+- 按提交格式把自己的图像生成项目加进清单
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L18: > 🚀 **The definitive curated list of AI Image Generation Tools, SaaS platforms, and Open-Source projects.** ✨
 > L23: This repository tracks notable **SaaS platforms** and **open-source projects** building **AI image generation tools
-> L109: - This is a **community-curated** list — not exhaustive and not an endorsement.
+> L63: ## 🛠️ Open-Source GitHub Projects
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b00584c99586` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `95b1b0f33091` · [字段定义](../../DATASET.md)*

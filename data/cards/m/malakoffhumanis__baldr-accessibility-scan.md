@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/malakoffhumanis/baldr-accessibility-scan) · 组织维护
 
-**给开发与合规团队的 RGAA/WCAG 网页无障碍自动审计工具**
+**给开发与 QA 团队自动化 RGAA/WCAG 网页无障碍审计的工具**
 
-开源 Node.js 工具（npm 包），用 Puppeteer 驱动 headless 浏览器遍历站点、运行 axe-core 检查，评估 RGAA 与 WCAG 合规性并输出 HTML/JSON/CSV 报告、合规评分与修复建议。支持多页面用户旅程、需认证区域、cookie 横幅处理与 CI/CD 集成；同一包提供 CLI（baldr）与带 API key 保护的 HTTP API 服务器（baldrd）。AI 为可选增强：LLM（默认 OpenAI 兼容端点、gpt-4o）用于自然语言定位元素、自由指令步骤与深度分析，static 模式无需任何 AI 即可运行。面向无障碍专家、前端开发、QA、公共机构等。
+基于 axe-core 与 Puppeteer 的网页无障碍审计工具，通过无头浏览器遍历页面并执行 axe-core 检测，按需用 LLM 补充分析，输出 HTML/JSON/CSV 报告与合规评分。支持多页面用户路径、登录认证（表单/HTTP 弹窗）、Cookie 处理与 CI/CD 集成。以 npm 包发布，提供 CLI（baldr）与带 API key 鉴权的 HTTP API（baldrd）两种形态；static 模式无需 LLM key 即可运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- axe-core + Puppeteer 自动化审计，输出 HTML/JSON/CSV 报告与合规评分
-- 支持多页面旅程、站点认证（登录+密码）与 cookie 横幅自动接受
-- 同一 npm 包提供 CLI 与 HTTP API（X-API-Key、Prometheus /metrics）两种模式
-- LLM（OpenAI 兼容端点）为可选增强：自然语言定位元素、ai 指令步骤、full/intel 分析模式
+- axe-core 检测 + 可选 LLM 增强，三种分析模式（static/intel/full）
+- 自然语言描述元素即可执行点击/填写/悬停等页面交互动作
+- 多页面路径审计与登录认证支持，会话缓存约 30 分钟
+- CLI 与 HTTP API 双形态，输出 HTML/JSON/CSV 报告与 Prometheus 指标
 
 ## 适用场景
 
-- 开发阶段持续做无障碍自动审计并入 CI/CD 流水线
-- 上线前验证站点对 RGAA/WCAG 参照的合规情况
-- 审计需登录的认证区域与动态交互页面
+- 开发阶段与上线前批量检查页面的 RGAA/WCAG 合规
+- 把无障碍审计嵌入 CI/CD 流水线做持续质控
+- 审计需要登录态的客户后台或内网应用
+- 企业内以 API 方式集中提供无障碍扫描服务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L13: BALDR Accessibility Scan est un outil open source permettant d'automatiser les audits d'accessibilité web et d'éval
 > L17: **Contrairement aux scanners d'accessibilité traditionnels, BALDR analyse des parcours utilisateurs complets, y com
-> L135: BALDR reçoit une **requête d'audit** (CLI ou API), pilote un navigateur headless
 > L239: |`static`|axe-core seul, sans IA — le plus rapide.|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c99881ad8a1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3ae9f67f9120` · [字段定义](../../DATASET.md)*

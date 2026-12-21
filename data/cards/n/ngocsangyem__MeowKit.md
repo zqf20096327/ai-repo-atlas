@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
 
-**为 Claude Code 安装结构化工作流的 AI agent 工具包**
+**为 AI 编码 agent 安装技能/代理/规则/钩子工具包**
 
-MeowKit 通过 npm CLI 或 Claude Code 插件市场安装一个 .claude/ 目录，向 Claude Code 会话注入 128 个技能、42 个 agent、27 个命令、27 条规则与 18 个 hook 脚本，强制执行 7 阶段工作流（含硬性关卡、TDD、安全扫描与主题文件记忆）。核心工作流零外部依赖；Python 技能另需 npx mewkit setup 创建 venv。对 Codex 的支持为实验性投影，hook 强制在 Codex 上仅为建议性，且提供技能一致性（parity）评分与迁移校验命令。要求 Node.js 20+、Python 3.9+、Git。
+MeowKit 是面向 AI 编码 agent 的技能、代理、规则与钩子套件：以 .claude/ 为单一来源编写一次，通过原生 mewkit 二进制投射到 Claude Code、Codex、Cursor、Grok、Pi、OMP 各运行时各自读取的文件格式。安装后引导 7 阶段工作流，含 lint/测试/类型检查不通过时拒绝 commit/push、凭据文件读取拦截、双文件团队记忆机制；核心工作流不依赖外部服务。原 npm CLI 已停止维护，改用原生二进制分发。各运行时的强制执行程度不同，部分主机仅在 advisory 层面生效。
 
 ## 筛选速览
 
@@ -15,31 +15,31 @@ MeowKit 通过 npm CLI 或 Claude Code 插件市场安装一个 .claude/ 目录�
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 128 skills、42 agents、18 hook 脚本的 .claude/ 目录脚手架
-- 7 阶段工作流硬关卡 + TDD + 安全扫描 + 主题文件记忆
-- Codex 迁移为 default-deny，附带机器验证的结构性 parity 评分与 mewkit validate 校验
-- 提供 mewkit CLI（init/doctor/validate/budget/memory）
+- 122 skills、42 agents、6 rules、29 hook scripts，一次编写投射到 6 个运行时
+- 7 阶段工作流：lint/测试/类型检查失败即拒绝 commit/push
+- 凭据文件读取拦截与两文件团队记忆（decisions.md/gotchas.md）
+- mewkit doctor 报告共存量、钩子削弱、规则完整性等环境问题
 
 ## 适用场景
 
-- 给 Claude Code 项目配置强制性的结构化开发工作流
-- 在 Codex 上以建议模式复用部分技能并校验迁移结果
-- 用专题记忆文件（fixes.md 等）沉淀项目知识
+- 在 Claude Code/Codex 等多个 agent 运行时间共享同一套团队规范与技能
+- 通过钩子强制拦截提交前检查失败与凭据文件读取
+- 为跨运行时项目生成统一的 project-context 约定文件
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  AI agent toolkit for Claude Code
-> L16: MeowKit installs a `.claude/` directory that Claude Code reads at session start. It enforces a structured 7-phase w
-> L33: ### Native plugin (recommended on Claude Code; experimental on Codex)
+> L22: MeowKit is a kit of skills, agents, rules and hooks for AI coding agents. The native `mewkit` binary installs it in
+> L6:  122 skills &middot; 42 agents &middot; 6 rules &middot; 29 hook scripts
+> L71: Enforcement differs by runtime. The credential read guard and the ship check are hooks on all six;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `41da4531f290` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `fa480d04b398` · [字段定义](../../DATASET.md)*

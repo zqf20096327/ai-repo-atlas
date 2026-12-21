@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AishwaryShrivastav/vibe-testing) · [官网](https://testing.tfgstudio.com/) · 个人维护
 
-**给 AI 编程代理的代码感知浏览器测试 MCP 工具集**
+**给 AI 编码 agent 提供 Playwright 浏览器测试的 MCP 服务器/CLI**
 
-面向 AI 编程代理的测试工具：读取代码库提取真实路由与字段名，在 Playwright 真实浏览器中执行测试，跨运行记忆回归（run-snapshot 与 route-manifest 差分），生成人类可读的 HTML QA 报告。以 MCP server 形式向编辑器（Claude Code、Cursor、Windsurf、VS Code Copilot、Roo Code）提供 14 个测试工具，也可独立 CLI 使用；工具内部不调用 LLM，判定采用启发式规则（URL 变化、toast、API 错误），无需 API key。另含 Agent Plugin 形式的 release-qa 技能。
+读取代码库以生成基于真实路由与字段名的测试，在 Playwright 浏览器中运行，通过 run 快照与路由清单的 diff 输出修复/回归对比。以 MCP 服务器形式为编辑器（Claude Code、Cursor 等）注册 15 个测试工具，也可作为独立 CLI 运行；支持 Agent Plugin 形式提供 release-qa 技能。工具内部零 LLM 调用，判定为启发式（URL 变化、toast 检测、API 错误），无需 API key。首次运行需下载约 150 MB Chromium。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 14 个 MCP 测试工具（扫描代码库、执行场景、覆盖率、报告等）
-- 跨运行回归记忆：run-snapshot 与 route-manifest 差分输出 Regression/Fixed/New
-- 工具内部零 LLM 调用，启发式判定，无需 API key
-- 支持 Claude Code/Cursor/Windsurf/VS Code Copilot/Roo Code 编辑器配置
+- 15 个 MCP 测试工具，从 scan_codebase 到 run_test_cases
+- 跨运行的快照与路由 diff，报告修复与回归
+- 工具内零 LLM 调用，无需 API key
+- 探索式检查：服务器崩溃、console 错误、NaN/Invalid Date、越权访问页面
 
 ## 适用场景
 
-- 让 AI 编程代理基于真实路由和字段名对 Web 应用做端到端测试
-- 每次运行后查看哪些路由修复、哪些回归
-- 修复 bug 后让代理验证登录等流程并给出截图证据
+- 让编辑器里的 agent 对本地项目自动做端到端测试
+- 改动后对比上次运行，查看哪些路由回归
+- 无源码时对 staging URL 做黑盒探索测试
+- 用 Markdown 编写可重复的跨视口测试用例
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L17: vibe-testing reads your codebase so tests use your real routes and field names, runs them in a real Playwright brow
-> L45: **2. Zero LLM calls inside the tool.** Pass/fail verification is heuristic: URL changes, toast detection, API error
-> L182: 14 tools available to your AI editor after setup:
+> L81: **2. Zero LLM calls inside the tool.** Pass/fail verification is heuristic: URL changes, toast detection, API error
+> L90: Registers 15 MCP tools in your editor
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `ee06f6b2a089` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e78b1490d03f` · [字段定义](../../DATASET.md)*

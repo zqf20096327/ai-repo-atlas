@@ -2,9 +2,9 @@
 
 ⭐ 31 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alchemy-fr/phrasea) · [官网](https://phrasea.com) · 组织维护
 
-**开源 DAM 数字资产管理平台：组织的资产入库与发布**
+**面向组织的开源数字资产管理（DAM）平台**
 
-Phrasea 是由 Alchemy 开发的开源数字资产管理（DAM）平台，作为 Phraseanet 的后继版本。核心模块包括 Databox（工作区、集合、元数据、访问控制）、基于 Elasticsearch 的全文搜索（AQL 查询语言）、Expose 发布模块、Uploader 大文件分片上传入库，以及服务总览 Dashboard。集成层在工作流中调用 AWS Rekognition/Transcribe/Translate、Happyscribe、Remove.bg 等外部 AI 与处理服务。架构为多个 Symfony API 加 React 客户端，经 RabbitMQ 队列处理长任务，MIT 许可。
+由 Alchemy 开发的开源 DAM 平台（Phraseanet 的后继项目），核心 Databox 提供工作区/集合/资产与细粒度权限控制，从源文件读取元数据并按工作流处理；搜索基于 Elasticsearch 并以 AQL 查询语言共享于 API 与界面；Expose 模块发布资产，Uploader 提供大文件分片上传。集成 AWS Rekognition/Transcribe/Translate、Happyscribe、Remove.bg 等 AI 与外部服务。架构为 Symfony API + React 客户端，经 RabbitMQ 走 Messenger worker，以 Docker Compose 或 Kubernetes Helm 部署，本地部署需约 6 核 16 GB 内存。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Phrasea 是由 Alchemy 开发的开源数字资产管理（DAM）平台，作为
 
 ## 能力要点
 
-- Databox 核心提供工作区、嵌套集合、元数据读取与细粒度权限控制
-- Elasticsearch 支撑全文检索，AQL 查询语言贯通 API 与保存的搜索
-- 集成工作流接入 AWS Rekognition/Transcribe/Translate、Remove.bg 等服务
-- Docker Compose 与 Kubernetes/Helm 两种部署方式
+- Databox 核心：工作区/集合/资产访问控制与元数据批量编辑
+- 基于 Elasticsearch 的全文/分面/建议搜索，AQL 查询语言
+- 内置 AI 集成：AWS Rekognition、Transcribe、Translate 等
+- Docker Compose 与 Kubernetes Helm 两种部署方式
 
 ## 适用场景
 
-- 组织内部统一管理图片、音视频等数字资产并控制访问权限
-- 将资产发布为受密码保护的对外画廊或下载页
-- 入库流程自动生成转录、字幕或标签等派生处理
+- 为组织搭建自托管的数字资产管理系统
+- 对媒体资产做细粒度的用户/组权限管控
+- 在资产入库流程中接入转写、翻译、标签识别等 AI 服务
 
 ## 场景标签
 
- · 领域:企业内容/数字资产管理
+`工作流自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Phrasea is an open-source Digital Asset Management (DAM) platform for organizations that need
+> L18: integrations with external tools and AI providers, and runs as SaaS, on-premise or in hybrid mode.
 > L63: - AWS Rekognition, AWS Transcribe, AWS Translate
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6f1587ed26e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6923cff9ad5e` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **把任意 CLI Agent 作为 Neovim 原生终端 buffer 运行的插件**
 
-轻量 Neovim 插件（Lua，零外部依赖，MIT），核心理念是 Agent 只是在 Neovim buffer 中运行的终端进程：不做聊天 UI、不接管 buffer/窗口/标签，全部交给 Neovim 原生机制，只补充面向 Agent 的默认配置、生命周期命令（打开/新建/重启/终止）与扩展点。内置 pi/claude/opencode/codex/copilot 五个 profile，支持发送行/可视选区/当前文件、会话续接、智能 Esc 识别 Agent 内对话框、退出通知，Windows 一等支持（.cmd 变体规避 E903）。要求 Neovim 0.13+，通过 lazy.nvim 安装，版本号与 Neovim 世代对齐并维护旧系列分支。
+轻量 Neovim 插件，核心机制是把 Agent 视为普通终端进程：不提供聊天 UI、diff 审查或 Agent 管理，buffer/window/tab 完全交给 Neovim 原生机制处理。内置 pi/claude/opencode/codex/copilot 五个 profile，按 OS 适配命令（Windows 用 .cmd 规避 E903），提供生命周期命令、行/可视选区发送、智能 <Esc> 对话框识别、profile 深合并扩展与 Lua API。要求 Neovim 0.13+，零外部依赖，MIT 许可，支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 任意 CLI Agent 即终端 buffer，零外部依赖（仅 Neovim 内置 API）
-- 内置 5 个 Agent profile，支持自定义 profile 与会话续接
-- send_line/send_visual/open_current_file 上下文发送
-- 智能 Esc：识别 Agent 内对话框时转发 Esc，否则返回 Normal 模式
+- 任意 CLI Agent 均可作为终端 buffer 运行，5 个内置 profile
+- 零外部依赖，仅用 Neovim 内置 API
+- 智能 <Esc>：识别 Agent 内置对话框并按需转发按键
+- 按 Neovim 大版本维护分支（0.13.x 活跃 / 0.12.x 仅修 bug）
 
 ## 适用场景
 
-- 在 Neovim 里以原生终端方式运行 Claude Code/codex 等 CLI Agent
-- 把当前行或可视选区作为上下文发给 Agent
-- 同时运行多个 Agent 并用两级键位分别寻址
-- Windows/macOS/Linux 上统一管理 Agent buffer 生命周期
+- 在 Neovim 里以原生终端方式运行 Claude Code/Codex 等 CLI Agent
+- 把编辑器中的行或可视选区直接发送给 Agent 处理
+- 同时运行多个 Agent 并用键位组合分别寻址
+- 在 Windows 上原生使用 CLI Agent（.cmd 适配）
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L15: A lightweight Neovim plugin: **an Agent is just a terminal process running inside a Neovim buffer.**
 > L17: Not tied to any specific Agent, no chat UI, no Agent manager. Buffers, windows, and tabs are left to
-> L75: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`, `co
+> L79: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`, `co
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b116e22890be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `31ec86ef4cd3` · [字段定义](../../DATASET.md)*

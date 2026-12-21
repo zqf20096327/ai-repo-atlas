@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
-**用 Rust 编写的自研国际象棋引擎（双神经网络）**
+**Rust 从零实现的 UCI 国际象棋引擎（NNUE 评估）**
 
-Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络协作：NNUE 评估器（每方 1024 神经元）为局面评分并估计自身误差；搜索价值网络对搜索树中的每一步决定加深、缩减或跳过，通过与更深搜索的对比学习。两者仅用 Stardust 自身对局训练，目标是在 3190 Elo 水平上击败 Stockfish 并进入等级分榜单。提供浏览器对弈页面与 UCI 引擎接入方式，训练可在 Kaggle 免费进行。
+Stardust 是用 Rust 从零编写的国际象棋引擎，单一代码库构建两个可执行文件：Stardust 使用手工规则并经自对弈调优的剪枝，StarWanderer 实验性地用学习到的走法剪枝网络替代手工剪枝。两者共享每侧 1024 神经元的 NNUE 评估网络，训练数据来自自对弈、Lichess 人间对局及 Leela Chess Zero 公开数据。引擎通过 UCI 协议接入棋类 GUI、python-chess、cutechess-cli，提供安装脚本、cargo 源码编译与 Releases 压缩包，MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,17 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 
 ## 能力要点
 
-- NNUE 评估器与搜索价值网络双网络架构
-- 仅使用引擎自身对局数据训练
-- 可作为 UCI 引擎接入棋类 GUI，并提供浏览器对弈
-- 提供 PAPER.md 研究文档与 Kaggle 免费训练指南
+- 一套源码构建两个引擎（stardust / starwanderer）
+- NNUE 评估网络（每侧 1024 神经元），内嵌于单个可执行文件
+- StarWanderer 用学习式走法剪枝网络替代手工剪枝（实验性）
+- 支持 UCI 协议，可选 Hash/Threads/Ponder/SyzygyPath/UCI_Chess960 选项
 
 ## 适用场景
 
-- 在浏览器中直接与引擎对弈
-- 将引擎接入 chess GUI 作为 UCI 对手
-- 研究 NNUE 与搜索决策网络的训练方法
+- 在棋类 GUI（Cute Chess、Arena、ChessBase 等）中接入 UCI 引擎对弈
+- 用 cutechess-cli 或 python-chess 组织引擎对局测试
+- 在浏览器本地对弈（cargo run -- serve）
+- 研究学习式走法剪枝对搜索引擎的影响
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，由两个神经网络�
 ## 证据(README 行号)
 
 > L5:  A chess engine written from scratch in Rust.
-> L8: Stardust is two neural networks working together:
+> L15: Both use **the evaluator**, a neural network (NNUE, 1024 neurons per side) that scores each position and estimates 
+> L62: Stardust speaks UCI, so any chess GUI or program can drive it. Its options are `Hash` (MB, default 256), `Threads`,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `49b92e59fd32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `81b178d206d2` · [字段定义](../../DATASET.md)*

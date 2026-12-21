@@ -2,9 +2,9 @@
 
 ⭐ 49 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**自托管的 AI agent 个人记忆与知识库，经 MCP 提供检索与读写**
+**自托管 PostgreSQL 存储，为 AI agent 提供记忆与知识库**
 
-capsa 面向个人或小团队及其 agent：以 OKF Markdown（带 YAML frontmatter 的类型化概念与链接）存入一个用户自有的 PostgreSQL 数据库，经 MCP（Streamable HTTP `/mcp` 或 stdio）供 agent 读写。检索由 embeddings 调用加排序与词法搜索完成，检索环节无模型；写入由 agent 用工具完成，附 62 条规则的 linter、审计 feed 与结果字节上限。支持目录整体导入导出（逐字节还原）、配套 setup/resume/checkpoint/curate 技能。文件文本读取不经模型，OCR 由操作者自备。
+capsa 面向个人或小团队，将 OKF Markdown 概念（含 YAML frontmatter 与链接）存入用户自己运行的 PostgreSQL 数据库，通过 MCP（Streamable HTTP 或 stdio）供 agent 检索与写入。检索采用一次 embeddings 调用加排序，配合词法搜索，检索环节无模型介入；写入由 agent 在版本检查下完成，并记录审计 feed。支持 Obsidian vault 打包导入、逐字节导出还原，附带 62 规则的 linter。部署方式包括 Docker Compose、单二进制、go install、Linux 包与安装脚本；嵌入端点可选本地 TEI 服务 BAAI/bge-m3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ capsa 面向个人或小团队及其 agent：以 OKF Markdown（带 YAML frontma
 
 ## 能力要点
 
-- 语义+词法双重检索，检索环节无 LLM 调用
-- OKF Markdown 目录整体导入/导出，文件逐字节还原
-- 单二进制+单 PostgreSQL 数据库，docker compose 一键启动
-- 62 条规则的 linter、memory_changes 审计 feed 与结果字节预算
+- MCP 协议接入：Streamable HTTP /mcp 与 stdio 两种方式
+- 检索一次 embeddings 调用加排序，无模型在检索环路中
+- OKF Markdown 导入导出，逐字节还原原文件
+- capsa init 自动为 claude/opencode/codex 客户端写入配置与令牌
 
 ## 适用场景
 
-- 让 agent 跨会话记住项目决策并可溯源展示
-- 将 Obsidian vault 一次性导入为 agent 可检索知识库
-- 小团队私有部署 agent 共享记忆，数据不出本机
+- 让不同会话的 agent 找到并引用之前保存的项目决策
+- 把 Obsidian vault 整体导入为 agent 可检索的知识库
+- 在本地运行嵌入模型，使文本数据不出本机
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ capsa 面向个人或小团队及其 agent：以 OKF Markdown（带 YAML frontma
 ## 证据(README 行号)
 
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
-> L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
 > L29: - **One binary, one database.** OKF Markdown bundles live in one PostgreSQL database — the concepts, the vectors an
+> L40: capsa beside mem0, Zep and Basic Memory — each as its own documents state it, every fact with its link and the day 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `93e13711a877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a4b3ac989600` · [字段定义](../../DATASET.md)*

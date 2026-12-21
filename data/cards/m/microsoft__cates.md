@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/microsoft/cates) · 组织维护
 
-**编码智能体配置的静态评分器：检测 token 效率与安全合规**
+**为 coding agent 配置做 token 效率、安全与 CATES 合规评分的静态分析器**
 
-Coding Agent Token Economics Standard (CATES) 的参考实现，来自 Microsoft。对仓库指令、prompt 库、聊天模式、MCP 配置、hooks 等编码智能体配置面做零 LLM 调用的静态分析：49 条稳定规则覆盖 token 效率、安全、完整性等 6 个维度，输出文本/JSON/SARIF 报告并支持 CI 门禁（min-score、require-level 等）。附带 cates-optimize 应用无损修复、托管 HTTP 服务（粘贴/扫描 GitHub URL）、Docker 镜像与 Helm chart。初始扫描为配置评估而非成本证明，经济性评估为独立的实验性功能。需 Node.js >= 22.12，首个版本尚未发布，需源码构建。
+CATES 标准的参考实现，对仓库级与路径级指令、prompt 库、chat modes、MCP 配置、hooks、编辑器设置等 coding agent 配置面进行静态扫描，按 token 效率、安全等 6 个维度（49 条稳定规则 + 10 条实验规则）打分并输出 CATES 合规级别。全程零 LLM 调用、无需 API key，结果确定性；评分初始为 100 后按发现扣减，README 明确声明评分不构成安全或经济性能的证明。提供 CLI、npm 包 ESM API、Docker 镜像、Helm Chart 与托管 UI/HTTP API，支持 SARIF 输出与 CI 门禁；首个 release 尚未发布，当前需从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Coding Agent Token Economics Standard (CATES) 的参考实现，来自 Microsoft
 
 ## 能力要点
 
-- 零 LLM 调用的确定性静态分析，无需 API key
-- 49 条稳定规则、6 个评分维度，可按规则/维度开关并输出 SARIF
-- CI 门禁（--min-score/--require-level/--fail-on）与安全自动修复 --fix
-- 同一引擎覆盖 CLI、npm、Docker、Helm 与托管 HTTP 服务
+- 零 LLM 的静态分析：49 条稳定规则、6 个评分维度、10 条实验规则
+- 多配置面发现：指令文件、prompt 库、MCP 配置、hooks、编辑器设置
+- CI 门禁（--min-score/--require-level 等）与 SARIF/JSON 输出
+- CLI、库 API、Docker、Helm、托管 UI 与 HTTP API 多形态交付
 
 ## 适用场景
 
-- 在 CI 中给编码智能体配置设 token 效率与安全门禁
-- 审查仓库的 agent 指令与 MCP 配置是否符合 CATES Level 1/2/3
-- 批量扫描多仓库生成配置合规汇总报告
+- 在 CI 中对仓库的 agent 配置设置评分与合规门禁
+- 审计仓库中 Copilot/MCP/hooks 等配置的 token 效率与安全隐患
+- 通过托管服务粘贴或扫描 GitHub URL 快速给配置打分
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工程治理
+ · 领域:开发者工具/agent 配置审计
 
 ## 证据(README 行号)
 
 > L3: > Score coding-agent configurations for **token efficiency**, **security**, and **CATES conformance** — zero LLM cal
 > L5: This is the reference implementation for the **Coding Agent Token Economics Standard (CATES)**. It is vendor-neutral
+> L262: |**Zero-LLM static analysis**|Deterministic, fast, no API keys, no data exfiltration|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `daca1817f0b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1b82dc3feae0` · [字段定义](../../DATASET.md)*

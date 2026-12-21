@@ -2,9 +2,9 @@
 
 ⭐ 18 · Svelte · MIT · 推送 2026-12-07 · [GitHub](https://github.com/luttje/mermaid-gpt) · [官网](https://luttje.github.io/mermaid-gpt/) · 个人维护
 
-**用 GPT-3 从自然语言生成 Mermaid 图表（类图/ERD）**
+**用自然语言描述生成 Mermaid ER 图与类图的网页工具**
 
-基于 Svelte 的 Web 应用：用户输入文字描述，通过 OpenAI GPT-3（text-davinci-003）生成 Mermaid 格式的类图与实体关系图。OpenAI API key 仅存于浏览器 LocalStorage，不发往其他服务器，README 建议阅读源码并在本地运行。使用方式为克隆仓库后 npm install、npm run dev 启动开发服务器；提示词可在源码 prompts 文件夹查看。
+一个基于 Svelte/JavaScript 的网页应用：用户输入自然语言描述，通过 OpenAI GPT-3（text-davinci-003）生成 Mermaid 格式的类图或实体关系图。使用方式为在线 demo，用户需自备 OpenAI API key，key 仅存于浏览器 LocalStorage、不发送到别处；也可克隆仓库在本地运行。README 提供源码级安装步骤（npm install、npm run dev），提示词可在源码 prompts 文件夹查看。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 自然语言生成 Mermaid 类图与实体关系图
-- 使用 GPT-3（text-davinci-003）
-- API key 仅存于浏览器 LocalStorage
-- 提示词在源码中公开可查
+- 自然语言输入生成 Mermaid 类图与 ER 图
+- 使用 OpenAI GPT-3 text-davinci-003 模型
+- API key 仅存浏览器 LocalStorage
+- 提供在线 demo 与本地源码运行两种方式
 
 ## 适用场景
 
-- 输入文字描述快速得到 ER 图或类图草稿
-- 在本地运行以安全使用自己的 OpenAI API key
+- 输入数据库描述快速生成 ER 图
+- 根据类结构描述生成 Mermaid 类图
+- 在本地运行以避免在网页输入 API key
 
 ## 场景标签
 
- · 领域:开发者工具/图表生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `4057cd490ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9cfdc65acea3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/integrallis/vectors) · [官网](https://integrallis.github.io/vectors/) · 组织维护
 
-**面向 JVM 的嵌入式向量搜索与持久化库（Java 25）**
+**JVM 应用内嵌的向量搜索与持久化库，免独立向量数据库**
 
-在 JVM 应用进程内提供索引化相似度搜索、本地持久化与元数据过滤，无需独立向量数据库服务。基于 JDK Vector API 实现 SIMD 距离内核，提供 FLAT/HNSW/Vamana/IVF 系列索引、八种量化器、mmap 代际原子持久化引擎，以及 Spring AI 与 LangChain4j 适配器。要求 JDK 25，需以 incubator 模块参数运行；单一持久化集合目录仅支持单写入进程。核心库 Apache-2.0，分布式层模块采用 FSL-1.1-ALv2 许可（到期转 Apache-2.0）。
+面向 Java/JVM 应用的嵌入式向量搜索库：在进程内提供索引化相似度搜索、持久化本地状态与元数据过滤，无需部署独立向量数据库服务。基于 JDK Vector API 实现 SIMD 距离核，支持 HNSW/Vamana/IVF-Flat/IVF-PQ 索引与八种量化器，采用代际 mmap 存储引擎做原子提交与恢复；提供 Spring AI、LangChain4j、Spring Boot 自动配置适配器。运行需 JDK 25 及 incubator Vector API 启动参数；分布式/GPU 模块采用 FSL-1.1-ALv2 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HNSW/Vamana/IVF-Flat/IVF-PQ 索引与八种量化器
-- 基于 JDK Vector API 的 SIMD 距离内核与 mmap 代际持久化
-- Spring AI / LangChain4j 一级适配器与 Spring Boot 自动配置
-- 基础依赖仅 9 个 JAR、小于 1 MiB，可选 S3/Arrow 运行时
+- 进程内嵌入式向量搜索与代际原子持久化，无需独立向量数据库服务
+- HNSW、Vamana、IVF-Flat、IVF-PQ 索引与 SQ8/RaBitQ 等八种量化器
+- 基于 JDK Vector API 的 SIMD 距离核，附带 JMH 基准与确定性 recall 门禁
+- Spring AI、LangChain4j、Spring Boot 自动配置等一等适配器
 
 ## 适用场景
 
-- JVM 应用需要向量检索但不想部署外部向量数据库
-- 为 Spring AI / LangChain4j 应用提供进程内持久化向量存储
-- 本地语义缓存与混合（稠密+全文）检索
+- 为 JVM 应用添加可持久化、可索引的本地向量检索层
+- 在 Spring AI 或 LangChain4j 的 RAG 流程中作为向量存储后端
+- 单进程部署场景下替代运维独立向量数据库服务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L14: Embedded vector search and persistence for Java 25.
+> L17: and metadata filtering in-process — no separate vector-database service. It is
 > L20: first-class Spring AI and LangChain4j adapters.
-> L122: |Integration|Spring AI, LangChain4j, Spring Boot auto-configuration, semantic-cache adapters|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `20bb98545aa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8a66dacaba96` · [字段定义](../../DATASET.md)*

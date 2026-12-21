@@ -1,10 +1,10 @@
 # ai-hpc/awesome-ai-hardware
 
-⭐ 19 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 个人维护
+⭐ 19 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 组织维护
 
-**AI 硬件与推理生态策展清单：加速器/边缘设备/编译器/基准**
+**AI 硬件与边缘推理资源的 awesome 清单：芯片、编译器、运行时、基准**
 
-面向构建与评估机器学习系统的策展清单（awesome list）：按硬件平台（NVIDIA/AMD/Intel/TPU 等）、边缘嵌入式硬件（Jetson/Hailo/Coral/ESP32 等）、新兴 AI 芯片、编译器与运行时（XLA/TVM/TensorRT 等）、基准测试、开源部署项目、移动与 AI PC 推理（ncnn/llama.cpp/Ollama 等）、研究论文与书籍课程等类别组织条目，每条附一句话说明。不提供可运行软件本体，条目以链接与简介形式收录。
+以 awesome-list 形式组织的 AI 硬件资源目录，按硬件平台、边缘嵌入式硬件、芯片产品族、新兴硅片、编译器与运行时、基准与剖析、开源部署项目、移动与 AI PC 推理、研究论文、书籍课程等板块收录条目，每条附一句描述。覆盖 CUDA/ROCm/oneAPI、Jetson/Hailo/Coral 等边缘设备、TVM/TensorRT/ONNX Runtime 等编译运行时，以及 MLPerf 等基准。无安装步骤与运行说明，仅提供条目链接式清单。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 覆盖数据中心、边缘嵌入式、新兴厂商等多层级 AI 硬件条目
-- 收录编译器/运行时与基准测试工具（MLPerf/LLMPerf 等）
-- 含研究论文与书籍课程部分（TPU 论文、FlashAttention 等）
+- 按 10 个板块组织 AI 加速器、边缘设备、编译器与运行时条目
+- 收录 MLPerf、AI-Benchmark、GuideLLM 等基准与剖析工具
+- 含 TPU、FlashAttention、LLM.int8() 等研究论文与课程板块
 
 ## 适用场景
 
-- 为 ML 系统选型时查找加速器与运行时方案
-- 调研边缘 AI 硬件与部署开源项目
-- 查找 AI 硬件相关的论文与学习资源
+- 选型边缘 AI 硬件时查找可用的加速模块与配套运行时
+- 查找针对特定芯片的编译器、部署工具与模型 zoo
+- 查找 AI 硬件相关的基准套件与研究论文
 
 ## 场景标签
 
@@ -36,6 +36,7 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Hardware Awesome
 > L3: > AI accelerators, edge inference devices, compilers, runtimes, benchmarks, and research for building and evaluating
 > L5: ## Contents
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f51c26b94cac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d65470d65688` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/erikhoward/azure-fhir-mcp-server) · 个人维护
 
-**面向 AI 客户端的 Azure 医疗 FHIR 数据 MCP 服务器**
+**面向 MCP 客户端接入 Azure FHIR 医疗数据的服务器**
 
-为 Azure Health Data Services FHIR 实现的 MCP 服务器，向支持 MCP 的 AI 客户端提供标准化接口，使其可对 Azure FHIR 服务器执行医疗数据操作。提供 search_fhir 搜索工具与 fhir:// 资源协议访问（Patient/Observation/Medication 等）。支持 stdio 与 HTTP 两种传输方式；HTTP 模式强制配置 FastMCP Azure OAuth 代理，默认走 Azure AD 客户端凭据流，另提供 OAuth On-Behalf-Of 流程的 Azure 应用注册配置步骤。需 Python 3.13+ 与 uv。README 声明非微软官方产品。
+Azure Health Data Services FHIR 的 Model Context Protocol 服务器实现，通过 MCP 工具向 MCP 客户端提供 FHIR 资源的搜索等数据操作，并通过资源协议开放 Patient、Observation、Medication 等标准 FHIR 资源。支持 stdio 与 HTTP 两种传输方式；HTTP 模式强制经 FastMCP OAuth 代理执行 Azure AD 客户端凭据或 on-behalf-of 认证，并含 Host/Origin 校验、重定向 URI 白名单等安全配置。需 Python 3.13+ 与 uv，配置经 mcp.json 环境变量完成。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP 工具与资源协议提供 FHIR 搜索与资源读取
-- 支持 stdio 与 HTTP 传输，HTTP 强制 Azure OAuth 代理
-- 提供客户端凭据流与 OAuth On-Behalf-Of 两种认证方式
-- 通过环境变量表配置 fhirUrl、tenantId 等 14 项参数
+- 提供 search_fhir 等 MCP 工具进行 FHIR 资源搜索
+- 通过 fhir:// 资源协议访问 Patient/Observation/Medication 等标准 FHIR 资源
+- 支持 stdio 与 HTTP 传输，HTTP 强制 Azure OAuth 代理认证
+- 内置 DNS 重绑定防护与客户端重定向 URI 白名单
 
 ## 适用场景
 
-- 让 Claude Desktop 查询所在机构的 Azure FHIR 患者与观察数据
-- 以服务到服务方式接入 Azure Health Data Services
-- 通过 MCP 标准接口为医疗场景 agent 提供数据操作工具
+- 让 Claude Desktop 等 MCP 客户端查询 Azure FHIR 中的患者与诊疗数据
+- 在服务间认证场景下以客户端凭据流访问医疗数据服务
+- 为医疗数据接入配置带 OAuth on-behalf-of 流程的 MCP 服务器
 
 ## 场景标签
 
- · 领域:医疗数据/AI 工具接入
+ · 领域:医疗数据集成/MCP 基础设施
 
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol (MCP) server implementation for Azure Health Data Services FHIR (Fast Healthcare Interopera
-> L101: * `search_fhir` - Search for FHIR resources based on a dictionary of search parameters
-> L72: - With `HTTP_TRANSPORT=true` and `USE_FAST_MCP_OAUTH_PROXY=true`, the server starts the HTTP endpoint and FastMCP e
+> L111: * `search_fhir` - Search for FHIR resources based on a dictionary of search parameters
+> L95: |`HTTP_TRANSPORT`|Serve MCP over HTTP. Startup fails unless the OAuth proxy is configured (or the localhost opt-in 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `33b5fe0704c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `290e2d444478` · [字段定义](../../DATASET.md)*

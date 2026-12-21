@@ -2,9 +2,9 @@
 
 ⭐ 446 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
 
-**为个人与团队提供接入日历邮件文档的 AI Agent 聊天应用**
+**个人与团队 AI agent 聊天应用：本地/云模型自托管运行**
 
-MindRoom 是一个开源 AI Agent 平台，以 Matrix 协议为基础：每个 Agent 是 Matrix 上的真实用户，可通过桥接接入 Slack、Telegram、WhatsApp、Discord。支持按 Agent/房间/线程配置本地或云端模型，提供持久记忆（Mem0+ChromaDB）、知识库 RAG、多 Agent 协作、工具审批、沙箱执行、语音转录、定时任务与可复用技能学习。可自托管整个栈或仅跑 Agent，也提供托管版。Apache 2.0 许可。
+基于 Matrix 开放聊天标准的 AI agent 平台：每个 agent 是 Matrix 上的真实用户，可在 MindRoom Chat 或任意 Matrix 客户端中对话，也可经桥接接入 Slack、Telegram、WhatsApp、Discord。agent 连接 100+ 工具（邮件、日历、GitHub、任意 MCP 服务器），支持多 agent 协作路由、持久记忆（Mem0 + ChromaDB）、知识库 RAG、交互式画布、工具审批与沙箱执行。模型按 agent/房间路由到本地或云端，Apache 2.0 开源，可自托管整栈或仅跑 agent。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ MindRoom 是一个开源 AI Agent 平台，以 Matrix 协议为基础：每个 A
 
 ## 能力要点
 
-- Agent 即 Matrix 用户，通过桥接出现在 Slack/Telegram/WhatsApp/Discord
-- 每 Agent/房间/线程可指定本地或云端模型（含 Ollama 路由）
-- 100+ 工具集成、MCP 服务器接入、可交互式 canvas 与审批机制
-- 持久记忆、知识图谱与 RAG 知识库（Git 仓库索引）
+- 每个 agent 是 Matrix 真实用户，跨客户端与桥接渠道可达
+- 100+ 工具集成与任意 MCP 服务器接入，桌面桥接可远程操控本机
+- 持久记忆、自动技能学习与 Graphiti 知识图谱
+- 按 agent/房间/线程路由模型，本地 Ollama 与云模型混用
 
 ## 适用场景
 
-- 用个人 Agent 管理日历、提醒、行程与笔记
-- 团队共享 Agent 处理邮件分诊、周报与跨文档检索
-- 通过桥接在 Slack/Telegram 里与自己的 Agent 对话
-- 在家庭实验室/智能家居场景执行需审批的操作
+- 用本地模型管理私人日程、笔记与智能家居
+- 团队共享 agent 处理邮件、工单与代码检索
+- 通过语音消息创建提醒与定时任务简报
+- 让两个 agent 自动协商会议时间
 
 ## 场景标签
 
-`AI 助手` `多智能体` `RAG` · 领域:Agent 开发
+`多智能体` `AI 助手` `RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **AI agents that know you and your work, in a chat app anyone can use.**
-> L19: MindRoom gives you a personal agent for your calendar, notes, trips, and homelab, and shared agents for your team's
-> L118: - **Multi-agent orchestration** — define specialist agents and teams in `config.yaml` or the dashboard; built-in r
+> L21: MindRoom gives you a personal agent for your calendar, notes, trips, and homelab, and shared agents for your team's
+> L97: Personal agents and shared team agents connect to 100+ tools, including email, calendar, Slack, Jira, GitHub, and a
+> L144: - **Model routing** — a different model per agent, room, or thread (`/model` and `/room_model`); route sensitive r
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb5cc87565cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a5a82bd55ed7` · [字段定义](../../DATASET.md)*

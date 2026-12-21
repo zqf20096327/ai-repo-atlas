@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
-**为开发者扫描网站的 AI 可见性评分与修复文件生成 CLI**
+**给开发者的网站 AI 可见度扫描 CLI，评分并生成修复文件**
 
-以 CLI/GitHub Action/GitHub App 三种形式运行：扫描指定 URL，按 12 个维度（llms.txt、schema.org、AI 爬虫可访问性等，权重分高/中/低）输出 0–100 分报告，并生成 8 个面向 AI 爬虫的文件（llms.txt、llms-full.txt、CLAUDE.md、JSON-LD、robots-patch.txt 等）。支持 11 个框架插件（Next.js/Astro/Nuxt 等），提供实验性托管仪表盘（免费档 1 站点 3 次/月，Pro $29）。CLI 无限次使用，MIT 许可，可自托管；不承诺引用保证。
+AEOrank 是一个 AEO（答案引擎优化）工具：通过 CLI 扫描任意 URL，按 12 个维度（llms.txt、schema.org、AI 爬虫访问等）输出 0–100 评分，并生成 8 个面向 AI 的文件（llms.txt、llms-full.txt、CLAUDE.md、schema.json、robots-patch.txt 等）。提供三种使用方式：CLI、GitHub App（PR 自动 Check）、GitHub Action（可配置爬虫被封时使 PR 失败）。另有 11 个框架插件与实验性 SaaS 仪表盘。MIT 许可，npm 发布版本为 0.1.1。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 12 维度 0–100 评分，JSON 输出便于脚本处理
-- 生成 8 个 AI 可读文件（llms.txt/CLAUDE.md/JSON-LD 等）
-- GitHub Action 可在 robots.txt 屏蔽 GPTBot/ClaudeBot 等爬虫时使 PR 检查失败
-- 11 个框架插件一键生成 AEO 文件，支持自托管
+- 12 维度 0–100 评分，输出 JSON 与 md/html 报告
+- 生成 8 个 AI 可读文件（llms.txt、CLAUDE.md、schema.json 等）
+- GitHub Action 可在 GPTBot/ClaudeBot 等被封时使 PR 失败
+- 提供 11 个框架插件（Next.js/Astro/Nuxt 等）
 
 ## 适用场景
 
-- 在 CI 中设置 AEO 分数门槛，拦截屏蔽 AI 爬虫的 PR
-- 为网站批量生成 llms.txt 等面向 LLM 爬虫的文件
-- 给 Next.js/Astro 等框架项目添加 AEO 文件生成配置
+- 扫描自己的网站，看 AI 爬虫能否正常抓取内容
+- 在 CI 流水线中把 AEO 分数作为门禁检查
+- 为站点批量生成 llms.txt 等 AI 可读文件
+- 替代付费监控服务做自托管的 AEO 检查
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  AEOrank scores crawler access and extractability 0–100 across 12 dimensions (<code>aeorank-cli@0.1.1</code>), then 
-> L66: ### 1. CLI — scan any URL
-> L153: ## SaaS Dashboard (experimental)
+> L82: Install the AEOrank GitHub App on your repo. Every PR automatically gets an AEO score as a Check Run — no YAML, no 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ea97eccb9625` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1c42e5d8f4a6` · [字段定义](../../DATASET.md)*

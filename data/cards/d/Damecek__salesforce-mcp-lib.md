@@ -2,9 +2,9 @@
 
 ⭐ 19 · Apex · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Damecek/salesforce-mcp-lib) · [官网](https://context7.com/damecek/salesforce-mcp-lib) · 个人维护
 
-**连接 AI agent 与 Salesforce 的 MCP 桥接与 Apex 框架库**
+**将 MCP 客户端经 OAuth 与 stdio 桥接到 Salesforce 的代理与 Apex 框架**
 
-由 Apex 框架（Salesforce 2GP 解锁包，54 个类）与 npm stdio 代理两部分组成：Apex 端在 org 内原生实现 JSON-RPC 2.0 的 MCP 服务器，分发 tools/resources/prompts 三类能力；npm 代理负责 OAuth 2.0 生命周期（client credentials 或 per-user PKCE 登录）、token 缓存刷新与 stdio-to-HTTPS 转发。面向需要在 Claude、ChatGPT 等 MCP 客户端中调用 Salesforce 工具的开发者。若客户端可自行管理 Salesforce OAuth，可跳过代理直连 Apex 端点。两端均零外部依赖。
+由两个包组成：在 Salesforce org 内原生运行 MCP server 的 Apex 框架（支持 tools、resources、resource templates、prompts、completions），以及处理 OAuth 2.0 生命周期并把 stdio 转为 HTTPS 的 npm stdio 代理。代理在宿主不自行管理 Salesforce token 时使用，可被已持有 token 的消费者跳过。Apex 端无状态、无外部依赖，README 明确声明未完全符合 MCP 规范（如无按工具限流、不支持 SSE/订阅/批处理），并以功能矩阵逐项列出支持与不支持的能力及原因。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Apex 框架在 Salesforce org 内原生运行 MCP 服务器（JSON-RPC 2.0，全部 11 个 MCP 方法）
-- npm 代理提供 OAuth token 获取/缓存/刷新与 stdio-to-HTTPS 桥接
-- 支持 client credentials 与 per-user（PKCE）两种认证模式，自动检测
-- 可扩展 Tool/Resource/Resource Template/Prompt 四类基类
+- Apex 框架在 Salesforce org 内运行 MCP server（tools/resources/prompts/completions）
+- npm stdio 代理处理 OAuth 2.0 获取、缓存、刷新与 401 重认证
+- 支持 client_credentials 与 Authorization Code + PKCE 两种认证流
+- 功能矩阵逐项声明支持项与不支持项及 governor limit 原因
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端调用我定义的 Salesforce 工具与资源
-- 在 Apex 中构建运行于 org 内、受平台权限保护的 MCP 端点
-- 桌面 MCP 客户端场景下由代理托管 OAuth token 生命周期
+- 让 Claude Code 等 MCP 宿主通过自然语言调用我 org 里的 Salesforce 数据
+- 在 n8n 或云 agent 平台等已持有 Salesforce token 的场景直连 Apex 端点
+- 在 Salesforce 里用 Apex 注册自定义 MCP 工具、资源与提示词
 
 ## 场景标签
 
- · 领域:企业软件集成/开发工具
+ · 领域:AI 生态/MCP 基础设施
 
 ## 证据(README 行号)
 
 > L6: Open-source bridge connecting AI agents to Salesforce via Model Context Protocol.
-> L14: |**Apex framework** (2GP unlocked)|JSON-RPC 2.0 core + MCP server running natively in your Salesforce org|`sf packa
-> L19: 1. **MCP Client** (Claude, ChatGPT, any MCP host) sends JSON-RPC 2.0 messages over **stdio**
+> L82: 1. **MCP Client** (Claude, ChatGPT, any MCP host) sends JSON-RPC 2.0 messages over **stdio**
+> L83: 2. **npm proxy** authenticates via OAuth 2.0 (client credentials or per-user login), adds the MCP routing headers, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f674a49d1321` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `874838cb32f1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/NidAll/comfyui-ming-image-prompt-builder) · 个人维护
 
-**ComfyUI 节点：为 Ming 文生图工作流可视化构建结构化 JSON 提示词**
+**ComfyUI 中为 Ming-Image 文生图构建结构化 JSON 提示词的可视化节点**
 
-面向 ComfyUI 用户的自定义节点（节点 ID MingImagePromptBuilder）：在画布上拖拽矩形定义语义区域与层级，填写对象描述或精确文本，导出符合 Ming 提示词格式的 JSON 与布局预览、边界框输出。本体不含模型下载或推理，仅依赖 ComfyUI 已有依赖；JSON 通过 CLIP Text Encode 传入原生或官方 Ming 文本编码路径。提供导入校验、执行输入优先级、工作流持久化及 45 项后端测试与 Playwright 浏览器测试。已验证版本为 ComfyUI 0.37.0 / 前端 1.53.6。
+面向 ComfyUI 的自定义节点包，含两个共享画布的可视化结构化提示词编辑器：Ming Image Prompt Builder 生成 Ming-Image-0.1-Design 的 JSON 提示词，MOSS Image Layout Prompt Builder 生成 MOSS-Image Layout 提示词。用户在画布上绘制矩形区域、填写对象描述与精确文字，导出符合固定 schema 的 JSON，经 CLIP Text Encode 接入文生图工作流。安装仅放置于 custom_nodes 目录并重启，Python 侧复用 ComfyUI 既有依赖，包内不含模型下载与推理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 可视化画布绘制语义区域并导出 Ming JSON 提示词
-- 精确文本逐字保留并做一次性 JSON 转义，不被编辑器改写
-- 输出 prompt/preview/bboxes/尺寸，bbox 采用嵌套逐帧约定
-- 导入前完整校验文档，畸形输入抛出可操作错误而非静默置空
+- 画布拖拽绘制语义区域，导出符合固定 schema 的 Ming JSON 提示词
+- Exact Text 字段逐字保留大小写、标点、Unicode 与换行
+- JSON 导入带先验证后生效的执行优先级与告警机制
+- 提供示例工作流、单元测试与 Playwright 浏览器测试
 
 ## 适用场景
 
-- 在 ComfyUI 中为 Ming-Image Design 文生图搭建带区域布局的提示词
-- 需要在生成图中出现精确指定文字的设计排版工作流
-- 复用/导入既有 Ming JSON 提示词并继续可视化编辑
+- 在 ComfyUI 中为 Ming-Image-0.1-Design 编排多区域构图提示词
+- 需要精确控制生成图像内嵌文字内容的场景
+- 复用或交换结构化提示词 JSON 工作流
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: A visual structured-prompt editor for **Ming-Image-0.1-Design text-to-image** in ComfyUI. Draw rectangles for visibl
-> L9: Place this repository at `ComfyUI/custom_nodes/ComfyUI-Ming-Image-Prompt-Builder/`, restart ComfyUI, and refresh the
-> L11: The node ID is `MingImagePromptBuilder`. The frontend uses the standard ComfyUI `app`, `api`, and DOM-widget interf
+> L3: Two visual structured-prompt editors for ComfyUI that share one canvas: **Ming Image Prompt Builder** for Ming-Image
+> L11: Place this repository at `ComfyUI/custom_nodes/ComfyUI-Ming-Image-Prompt-Builder/`, restart ComfyUI, and refresh th
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e544cf4288dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3268e6f81ff7` · [字段定义](../../DATASET.md)*

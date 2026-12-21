@@ -2,9 +2,9 @@
 
 ⭐ 19 · C · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/Attc-Config-Technician/Attc-Code) · [官网](https://attc-config-technician.github.io/Attc-Code/) · 个人维护
 
-**在安卓手机上运行 Ubuntu 24.04 与五个 AI 编程 CLI 的终端应用**
+**在 Android 上运行 Ubuntu 24.04 与五个 AI 编码 CLI 的终端应用**
 
-Android 终端应用，通过 proot 在无 root 环境下启动真实 Ubuntu 24.04 arm64 用户空间，内置 apt、Python、Node、Git 与编译器。启动时可在 Attc Code（opencode + Zen 模型）、Claude Code（经应用内网关）、Codex、Kimi Code、Antigravity 与普通 shell 之间选择。附带离线 MFCC+DTW 唤醒词与土耳其语语音输入、Shizuku 手机控制桥（attc-ctl）、PTY 终端视图。限制：仅 arm64、Android 8.0+，proot 非模拟器，部分内核功能受限。
+Attc Code 通过 proot 在 Android 手机（arm64, Android 8+，无需 root）上启动真实的 Ubuntu 24.04 用户态，内置终端选择器可一键运行多个 AI 编码 CLI：opencode（含 Zen 模型）、Claude Code（经应用内网关）、Codex、Kimi Code、Antigravity，各 CLI 独立 PTY 与窗口并可并行切换。应用还提供本地 MFCC+DTW 唤醒词（离线）、土耳其语语音输入转写、Shizuku 手机控制桥接，以及适配手机的多行按键与缩放终端。限制：仅 arm64；语音依赖设备语音服务；需要联网下载基础系统与 CLI。通过 APK 或 F-Droid 仓库安装，GPL-3.0-or-later 许可。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Android 终端应用，通过 proot 在无 root 环境下启动真实 Ubuntu 24.
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- proot 启动真实 Ubuntu 24.04 arm64 用户空间，无需 root
-- 内置五个 AI 编程 CLI 可选启动（Claude Code/Codex/Kimi Code 等）
-- 离线 "Hey Attc" 唤醒词：三次录音训练 MFCC+DTW 模型，全程本地
-- attc-ctl + Shizuku 桥让 agent 控制手机（开应用、点击、截图）
+- proot 运行真实 Ubuntu 24.04 arm64，apt/Python/Node/Git/编译器原生可用
+- 五个 AI 编码 CLI 一键启动，独立 PTY 会话可并行切换
+- 完全离线的自定义唤醒词（MFCC+DTW，三段录音训练）
+- Shizuku 桥接让 agent 控制手机：开应用、媒体、点击、截屏
 
 ## 适用场景
 
-- 不带电脑时在手机上用 AI 编程 CLI 写代码
-- 在安卓设备上获得可 apt 安装软件的 Ubuntu 环境
-- 语音唤醒并输入命令到当前 CLI 会话
-- 让 AI agent 操作手机应用与媒体控制
+- 在手机上直接使用 Claude Code、Codex 等 AI 编码终端
+- 没有电脑时通过手机运行 Linux 环境写代码
+- 用语音唤醒并口述指令给正在运行的编码 agent
+- 在一个应用里并行管理多个 CLI 会话
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `语音识别` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L22: Attc Code boots a real **Ubuntu 24.04 arm64** userland on your phone with proot. Inside it, you can run the AI codi
+> L33: |CLI|What it gives you|
 > L36: |**Claude Code**|Anthropic's coding CLI through the in-app gateway|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `da7252769a2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4eb8d5c85a94` · [字段定义](../../DATASET.md)*

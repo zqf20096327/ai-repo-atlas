@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/golab-ai/Suiren-Foundation-Model) · 组织维护
 
-**分子基础模型：预测量子性质与分子表示学习**
+**面向科研的分子基础模型库：预测量子性质与分子表示**
 
-Suiren 分子基础模型通过大规模预训练学习分子表示，支持分子系统能量与力预测、等变原子级嵌入、自定义数据集微调以及领域续训（如二聚体分子 CPT 版本）。仓库以 Python 库形式提供模型 API 与三个 HuggingFace 检查点（Suiren-Base 7GB、Suiren-Dimer 7GB、Suiren-ConfAvg 40M）。输入为原子序数与三维坐标张量，经 ModelLoader 完成数据预处理、推理与去归一化。限制：Base 模型仅支持含 H/C/N/O/F/P/S/Cl/Br/I 的非周期有机分子；推荐逐分子推理，批量可能 OOM。
+Suiren 分子基础模型的 API 与权重仓库，用于量子性质预测与分子表示学习。提供能量/力预测、等变原子级嵌入输出、自定义数据集微调与领域继续预训练（当前提供 Dimer 分子版本）。配置以 YAML 文件管理，通过 ModelLoader 类加载权重并执行推理，附带归一化常数与原子参考表。权重托管于 Hugging Face，Base 版本仅支持含 10 种元素的非周期性有机分子，逐分子推理以避免 OOM。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Suiren 分子基础模型通过大规模预训练学习分子表示，支持分�
 
 ## 能力要点
 
-- 能量与力的量子性质预测与等变原子级嵌入输出
-- 三个预训练检查点（Base/Dimer/ConfAvg），支持微调与领域续训
-- YAML 配置驱动，ModelLoader 提供加载、预处理、推理与归一化接口
-- 提供全部归一化常数与原子参考表
+- 能量与力的量子性质预测及原子级等变嵌入
+- 支持自定义数据集微调与领域继续预训练（CPT）
+- YAML 配置管理，ModelLoader 类标准化加载与推理 API
+- 三个权重版本：Suiren-Base、Suiren-Dimer、Suiren-ConfAvg
 
 ## 适用场景
 
-- 预测小分子的量子化学能量与力
-- 提取原子级嵌入用于下游任务
-- 在药物或电池等特定分子域做续训与微调
+- 预测有机分子的量子化学能量与力
+- 提取原子级嵌入用于下游分子任务
+- 在药物分子或电池分子领域做继续预训练
+- 在自定义数据集上微调专用性质预测模型
 
 ## 场景标签
 
-`模型训练` `微调` · 领域:训练与推理
+`科研工具` `微调` `模型训练` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: Suiren Molecular Foundation Model is designed for quantum property prediction and molecular representation learning.
 > L13: - **Energy and Force Prediction**: Accurate quantum property prediction for molecular systems
+> L171: **`inference(input_data: Data, denormalize_output: bool = False, atom_ref: bool = False) -> dict`**
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `788bd52cd245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `16adefb759bf` · [字段定义](../../DATASET.md)*

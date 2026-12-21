@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**Rust 编写的 computer-use MCP 服务器：让 MCP agent 操作真实桌面**
+**跨平台 computer-use MCP 服务器，让 AI 代理控制桌面**
 
-单一 Rust 二进制、无需 Python 运行时，为 Claude Desktop、Cursor、Codex 等 MCP 客户端提供 macOS 与 Windows 的截图、原生 OCR、键盘鼠标输入、剪贴板、窗口控制及 Accessibility/UIA 操作。采用“先读后点”机制：读取 AX/UIA 控件树与逐窗口截图，点击坐标在截图像素空间计算后映射回屏幕。内置 Model center 支持自定义 OpenAI 兼容 API、本地模型下载与校验，并提供浮动桌面助手、语音输入与 nova agent 工具规划（含逐操作确认）。本地模型不支持 nova agent 的工具规划。
+用 Rust 编写的 MCP 服务器，通过 MCP 协议向代理暴露桌面控制能力：截图、OCR（Apple Vision / Windows OCR）、指针与键盘输入、剪贴板、窗口管理和无障碍（AX/UIA）操作，覆盖 macOS、Windows 与 Linux（X11/Wayland）。附带 nova live 浮动助手、nova agent 工具代理和模型中心，支持 OpenAI 兼容 API、本地 Ollama/LM Studio 预设与本地模型下载校验。交互动作采用预览-确认机制，本地模型不提供 agent 工具规划。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Accessibility/UIA 优先的桌面控制，拒绝过期快照，batch_actions 上限 64 步
-- 本地模型管理：下载、断点续传、SHA-256 校验，Qwen/Dexter/VLX 本地推理预览
-- 离线 Whisper 语音输入（需 --features local-speech 并自备 ggml 模型）
-- nova agent 支持 --list-tools 检视工具、--execute 逐步确认执行
+- 通过 MCP 提供截图、OCR、输入、剪贴板、窗口与 AX/UIA 无障碍操作
+- AX-first 读取/激活带陈旧快照拒绝与 64 步批量操作上限
+- 模型中心支持 OpenAI 兼容 API、本地 Ollama/LM Studio 预设与本地模型 SHA-256 校验下载
+- 执行前预览并逐项确认，支持语音输入与设备端语音识别
 
 ## 适用场景
 
-- 让 MCP 客户端在真实 Mac/Windows 应用上执行点击、输入与窗口操作
-- 本地运行小模型做窗口控件定位与目标校验预览
-- 通过浮动助手用自然语言启动应用或搜索
-- 用 nova agent 以自然语言查询日历等已接入的 MCP 服务
+- 让 Claude 等 MCP 客户端代理操作 macOS/Windows 桌面应用
+- 通过浮动助手用自然语言执行打开应用、点击按钮等桌面任务
+- 接入本地模型在离线环境下完成窗口控件定位与匹配
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `OCR` `语音识别` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **Let any MCP agent use your real Mac or Windows apps.** Nova is a single Rust
-> L6: binary, with no Python runtime, that gives Claude Desktop, Cursor, Codex, Claude
-> L8: clipboard access, window/app control and Accessibility/UIA actions on macOS and
+> L7: **Control macOS, Windows and Linux desktops through MCP.** Nova provides
+> L20: - **Accessibility-first control (v0.3.0):** AX-first `ax_read` / `ax_activate`
+> L36: After installing Nova 0.3.8, run `nova live` to open the floating
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `b7c02fd91604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `236fd4a734a9` · [字段定义](../../DATASET.md)*

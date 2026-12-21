@@ -2,9 +2,9 @@
 
 ⭐ 19 · Scala · MIT · 推送 2026-11-16 · [GitHub](https://github.com/cequence-io/pinecone-scala) · 组织维护
 
-**面向 Scala 开发者的 Pinecone 向量数据库异步客户端库**
+**Pinecone 向量数据库的异步 Scala 客户端**
 
-由 Cequence 维护的社区库（与 Pinecone 公司无关联），以异步 Scala API 封装 Pinecone 的全部端点：向量操作（upsert/query/fetch/update/delete）、索引与集合管理、推理操作（embedData/rerank/evaluate）以及 Assistant 操作（含文件上传与 chatWithAssistant）。通过 PineconeVectorService、PineconeIndexService、PineconeInferenceService 及两个 Assistant 服务提供，调用均返回 Future。依赖仅 play-ws 两个库，支持 Scala 2.12/2.13/3，经 sbt 或 Maven 引入，凭 API key（环境变量或配置文件）访问 pod 或 serverless 服务。
+覆盖 Pinecone API 全部端点的异步 Scala 客户端，操作分五类：向量（query/upsert/fetch 等）、集合、索引、推理（embedData/rerank/evaluate）与助手（含文件上传与对话），由多个 Service trait 提供。客户端自包含，仅依赖 ws-client 与 play-json，HTTP 后端可插拔（JDK/sttp/ZIO/Pekko/Akka 等），支持 Scala 2.12/2.13/3。README 注明为社区维护库，与 Pinecone 公司无关。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 Pinecone 向量/索引/集合/推理/Assistant 五类操作端点
-- 全异步 API，调用返回 Future
-- 顶层依赖仅 play-ahc-ws-standalone 与 play-ws-standalone-json 两个库
-- 支持 Scala 2.12、2.13 与 3
+- 覆盖 index/vector/collection/inference/assistant 全部 API 端点
+- HTTP 后端可插拔，默认 JDK java.net.http 无额外依赖
+- 支持 Scala 2.12、2.13 与 3，经 sbt/Maven 引入
+- 全部调用异步返回 Future
 
 ## 适用场景
 
-- 在 Scala 项目中读写 Pinecone 向量索引并执行相似度查询
-- 通过代码管理 Pinecone 索引、集合与 Assistant 及其文件
-- 在 Scala 中调用 Pinecone 的嵌入生成、rerank 与问答评估推理端点
+- 在 Scala 应用中读写 Pinecone 向量索引
+- 调用 Pinecone 的嵌入与 rerank 推理接口
+- 管理 Pinecone Assistant 及其文件
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+ · 领域:AI 基础设施/向量数据库客户端
 
 ## 证据(README 行号)
 
 > L4: This is an intuitive async full-fledged Scala client for Pinecone API supporting all the available index, vector, co
+> L14: Also, we aimed the lib to be self-contained with the fewest dependencies possible: the client depends only on `ws-c
 > L16: **✔️ Important**: this is a "community-maintained" library and, as such, has no relation to Pinecone company.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `f7e2c7c0f4c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6c704fc24303` · [字段定义](../../DATASET.md)*

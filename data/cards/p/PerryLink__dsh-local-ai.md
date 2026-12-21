@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
 
-**把 Ollama 本地模型接入 DeepSeek Harness 的路由插件**
+**把 Ollama 本地模型接入 DeepSeek Harness 并按规则路由、失败回退云端的插件**
 
-一个无 UI 的 DeepSeek Harness 社区插件：通过 ctx.llm.registerAdapter 注册 ollama provider 路由，提供五个工具（ollama_list/show/pull/remove/health）负责本地模型的发现、拉取、删除、详情查看与健康检查，/ollama 命令给出状态总览。按任务类型、关键词或 always 规则把请求分流到本地模型，本地路由在产出首个 token 前失败时自动回退云端；一切走 Ollama HTTP API，不捆绑模型文件。pull/remove 默认需宿主审批。面向使用 DeepSeek Harness 且想在本地运行模型的开发者。
+DeepSeek Harness 的无 UI host 插件：注册 `ollama` provider 路由适配器，提供五个工具（ollama_list/show/pull/remove/health）负责本地模型的发现、拉取、删除、查看与健康检查，`/ollama` 命令输出一屏状态总览。路由按任务类型（purpose）、关键词或 always 规则把请求分流到本地模型，首个可见 token 前失败自动回退云端。支持 LM Studio、vLLM、llama.cpp 作为 OpenAI 兼容后端，全部经 Ollama HTTP API，不捆绑模型文件。pull/remove 默认需宿主审批。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五个工具管理本地模型：发现、拉取、删除、详情、健康检查
-- 按任务类型/关键词路由到本地模型，失败自动回退云端
-- 支持 OpenAI 兼容本地后端：LM Studio、vLLM、llama.cpp server
-- /ollama 一键状态总览；pull/remove 默认需宿主审批
+- 按任务类型或关键词路由到本地模型，首个 token 前失败自动回退云端
+- 五个工具覆盖模型发现、拉取、删除与健康检查，/ollama 一键总览
+- 支持 LM Studio / vLLM / llama.cpp 作为 OpenAI 兼容本地后端
+- 支持模型自报 vision 能力时的图片路由（可关闭）
 
 ## 适用场景
 
-- 让 DeepSeek Harness 中压缩、会话标题等任务走本地模型
-- Ollama 宕机时对话自动回退云端不中断
-- 离线或注重隐私环境下把请求留在本地模型
+- 在 DeepSeek Harness 中让指定类型请求走本地 Ollama 模型
+- 离线或隐私场景下把 LLM 请求保留在本机
+- 统一查看本地模型磁盘占用与健康状态
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: 无 UI 的纯 host 插件：发现、拉取、删除、查看本地模型，按任务类型或关键词分流，`/ollama` 一键状态总览，全部装在一个 bundle 里。
-> L46: , `dsh-local-ai` 把 Ollama 变成 DeepSeek Harness 的一等本地模型提供方：注册 `ollama` provider 路由，按任务类型或关键词把请求分流到本地模型，并在本地路由产出内容前失败时
+> L11: **把 Ollama 接进 DeepSeek Harness，让本地模型成为可路由的一等提供方——请求按规则走本地，失败自动回退云端。**
 > L96: - **官方适配器** —— 通过 `ctx.llm.registerAdapter`（`LlmAdapter`）注册 `ollama` provider 路由，支持配置模型映射与 temperature / max-tokens
+> L98: - **本地路由** —— `model_route` 规则按任务类型（`purpose`）、不区分大小写的关键词或 `always` 分流，本地路由在产出内容前失败时自动回退云端。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `840b681ccf85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d1f56565b2a4` · [字段定义](../../DATASET.md)*

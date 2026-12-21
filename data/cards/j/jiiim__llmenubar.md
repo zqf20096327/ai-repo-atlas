@@ -2,9 +2,9 @@
 
 ⭐ 27 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
 
-**macOS 菜单栏应用：启动、停止并配置本地推理引擎 Splash**
+**在菜单栏管理本地推理引擎 Splash 的 macOS 应用**
 
-用 Swift 编写的原生 macOS 菜单栏应用，运行 `splash serve` 来管理单独安装的 Splash 推理引擎，替代 Splash 自带桌面应用。覆盖全部 `splash serve` 选项：draft 模型、vision projector、LoRA/loop adapter、KV-cache 精度、Neural Engine 等；提供 OpenAI/Anthropic 端点复制、Keychain 存密、Hugging Face 模型下载与容量提示、无遥测声明。要求 Apple silicon 与 macOS 26+，无内置聊天/终端/日志窗口。
+LLMenuBar 是原生 macOS 菜单栏应用，用于启动、停止和配置单独安装的本地推理引擎，当前支持 Splash 引擎（运行 `splash serve`）。它不内置聊天/终端/日志窗口，而是打开浏览器聊天页并跳转 Console.app 查看日志；自称开启和关闭窗口并服务模型后内存峰值 65 MB。提供全部 `splash serve` 选项（草稿模型、视觉投影器、LoRA、loop adapter、离线模式等）、OpenAI/Anthropic 端点与 API key 一键复制、密钥存入 Keychain、模型显存适配提示与内存建议表。要求 Apple silicon 与 macOS 26+，引擎需另行安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 菜单栏启动/停止/配置 splash serve，内存占用峰值为 Splash.app 的一个分数
-- 暴露全部 splash serve 选项并预览实际运行命令
-- 设置页含模型下载状态、显存/内存占用提示与离线模式
-- Qwen4-35B-A3B loop adapter（2/3 次中间层循环）的一键配置流程
+- 启动/停止/配置 Splash 引擎，暴露全部 `splash serve` 选项（含 draft model、vision projector、LoRA、loop adapter）
+- 一键复制 OpenAI/Anthropic 端点、API key 与模型名，密钥存入 macOS Keychain
+- 菜单栏零点击显示生成/预填速度，Suggestions 列表按 Mac 内存提示各量化版本是否装得下
+- 无遥测、无更新检查，仅访问 huggingface.co 做模型/token 校验，支持离线模式
 
 ## 适用场景
 
-- 在菜单栏管理本地 Splash 推理服务，为 agent/编辑器提供本地 OpenAI 兼容端点
-- 浏览器聊天而不使用 Splash 内置窗口
-- 在 M 系列 Mac 上为 Qwen4 模型配置 loop adapter 与量化选择
+- 在菜单栏管理本地 LLM 推理服务
+- 为本地模型提供 OpenAI/Anthropic 兼容端点给自己的客户端/agent
+- 在 Apple silicon Mac 上挑选能装进显存预算的 Hugging Face 量化模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L7: LLMenuBar is a lightweight, native macOS menu bar app that starts, stops, and configures a local inference engine th
 > L15: Splash has its own desktop app. LLMenuBar is a menu bar app that runs `splash serve` instead.
-> L36: - Splash, installed or built separately: the Splash desktop app, the `splash` command installed with `brew install 
+> L35: - macOS 26 or later on an Apple silicon Mac.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `49609edce087` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6019b6cbc632` · [字段定义](../../DATASET.md)*

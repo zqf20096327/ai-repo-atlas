@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HWYD/ai-mind) · 个人维护 · 中文 README
 
-**AI Native Runtime 骨架：验证聊天到 Tool/MCP/Agent 的运行时分层**
+**面向开发者的 AI Runtime 骨架：验证聊天应用的分层与受控执行**
 
-以可运行 Web 应用形式展示 AI 应用运行时如何分层与约束：从本地聊天闭环逐步演进到结构化 NDJSON 流协议、Tool Calling、Skill Runtime、local stdio 与 remote Streamable HTTP MCP 接入，以及带白名单能力与有限预算的受控 Agent（Tasklist、Delivery Chain、文生图）。使用 LangChain/LangGraph 构建调用链，Provider Registry 隔离 Ollama、Qwen、DeepSeek。自定位为 Runtime Skeleton/MVP，明确不替代生产级 Agent 平台。pnpm + Turborepo 工程，提供 Electron 桌面宿主（未签名实验版）。
+以可运行 Web 应用形式呈现的 AI Native Runtime Skeleton，从本地聊天闭环逐步演进到结构化流式协议、Tool Calling、Skill Runtime、MCP 集成与受控 Agent。核心机制包括 NDJSON 流协议（stream-core）、Capability Model 统一描述 Tool/Resource/Prompt、Provider Registry 隔离模型差异、Redis 限流与 PostgreSQL 记忆持久化。README 明确其非完整商业化 Agent 平台，不开放任意副作用 Tool 与用户自定义编排，生产部署待验收。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Capability Model 统一描述 Tool/Resource/Prompt，接入本地 stdio 与远程 Streamable HTTP MCP
-- NDJSON 结构化流协议，前端展示 public-safe Tool Trace 与 Agent 过程
-- 受控 Agent：明确入口、白名单能力、有限步骤与可观察过程
-- Provider Registry 隔离 Ollama / Qwen / DeepSeek，Model Catalog 白名单选模
+- 结构化 NDJSON 流式协议承载文本、Tool Trace、Agent 过程与 Artifact
+- Capability Model 统一描述 Tool/Resource/Prompt，支持 local stdio 与 remote Streamable HTTP MCP
+- 受控 Agent 设计：明确入口、白名单能力、有限步骤与可观察过程
+- pnpm + Turborepo workspace，提供 Electron Desktop Host（Windows x64 / macOS arm64）
 
 ## 适用场景
 
-- 研究 AI Runtime 从单轮聊天到 Agent 的分层与边界设计
-- 作为 MCP 接入、流式协议与受控 Agent 的技术探索样例
-- 参考其结构化流式交互与 public-safe Trace 的前端展示方案
+- 探索 AI 应用聊天框背后的 Runtime 分层与流式协议设计
+- 参考 MCP Tool/Resource/Prompt 的最小接入闭环
+- 作为受控 Agent（白名单能力、有限预算）的工程样例
+- 研究 AI 应用前端的可观察流式交互实现
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型网关` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: AI Mind 是一个持续演进的 **AI Native Runtime Skeleton**。它通过一个可运行的 Web 应用，验证 AI 应用从单轮聊天走向能力接入、结构化流式协议、Skill Runtime、MCP 集成与受控
-> L5: 它不是普通 AI Chat Demo，也不是完整商业化 Agent 平台；当前处于 Runtime Skeleton / MVP 阶段，适合作为 AI Runtime、AI 应用前端、MCP 接入和可观察流式交互的技术探索样例。
-> L30: - LangChain 负责模型、Tool 等 LLM 应用能力的集成；v0.6.x 的普通聊天通过 LangChain createAgent(version='v2') 进入受控 Tool loop。
+> L76: - Model Catalog 用稳定 modelId 完成白名单选择，Provider Registry 隔离 Ollama、Qwen 与 DeepSeek 的差异。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `8dc9cc160810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `646d7568cc09` · [字段定义](../../DATASET.md)*

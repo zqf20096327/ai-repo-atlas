@@ -2,9 +2,9 @@
 
 ⭐ 26 · Shell · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
-**在 AMD RX 9070 XT 16GB 上本地运行 Qwen 大模型的脚本集**
+**在 AMD RDNA4 GPU 上本地运行 Qwen4 等 LLM 的配方集**
 
-一组 shell 脚本与配置，封装 ExLlamaV3（含 14 提交 RDNA4 补丁）与 TabbyAPI，在单张 16 GB AMD RX 9070 XT 上以 EXL3 量化 + DFlash2 投机解码运行 Qwen4-35B-A3B，提供 256k 共享上下文（4 槽位）与原生 1M 上下文两种预设，并附 Qwen3.8-27B 与 Inkling 2 Mini 配置；对外暴露 OpenAI 兼容 API 与 Web UI。限制：仅 Linux，需系统 ROCm 7.x 与 32 GB 内存（小模型 16 GB），Windows 未测试。
+面向 AMD RX 9070 XT（gfx1201）等 RDNA4 显卡的本地 LLM 运行配方：基于打过 6 个 RDNA4 补丁的 ExLlamaV3 与 TabbyAPI，提供 Docker/Podman 容器、Windows 11 WSL2 和 Linux host 三种安装路径，启动 OpenAI 兼容 API 与 web chat。支持 Qwen4、Muse-Glimmer-1.5、Qwen3.8、Inkling 2 Mini 等模型预设，含 DFlash2 推测解码、视觉与工具调用，README 附单卡性能测量表与故障排查文档。
 
 ## 筛选速览
 
@@ -15,30 +15,32 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单张 RX 9070 XT 运行 Qwen4-35B-A3B，256k 与 1M 上下文两种预设一键切换
-- 封装 ExLlamaV3 RDNA4 补丁 + TabbyAPI，输出 OpenAI 兼容 API 与 Web UI
-- 提供 Docker/Podman 容器路径，无需宿主机 ROCm 或 Python
-- 附实测吞吐、VRAM/RAM 占用与 needle 检索数据表
+- 三种安装路径：Docker/Podman 容器、Windows WSL2 脚本、Linux host 源码构建
+- 内置模型预设切换（glimmer/qwen38/inkling 等）与 16 GB RAM 机型的低内存选项
+- 6 个 RDNA4 GPU 内核补丁：gfx12 WMMA GEMV、graphed GatedMLP、split-decode attention 等
+- 启动 OpenAI 兼容 API（127.0.0.1:8096/v1）与 web chat 界面
 
 ## 适用场景
 
-- 在 AMD RDNA4 显卡上搭建本地 OpenAI 兼容 LLM 服务
-- 单卡验证超长上下文（最高 1M token）的本地推理
-- 16 GB 内存机器上运行 Qwen3.8-27B 或 Inkling 2 Mini
+- 在 AMD RX 9070 XT 显卡上本地部署并推理开源大模型
+- 通过 OpenAI 兼容 API 把本地模型接入应用或 web chat
+- 在 16 GB 内存机器上选择可运行的小型模型配置
+- 让编码 agent 按提示词自动完成整套环境搭建
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L10: Wraps upstream ExLlamaV3 (`889cdeb9`, `dev` v1.7.1 + 29) + our 14-commit RDNA4 patch and unmodified TabbyAPI (`4d49
-> L92: Serves an OpenAI-compatible API at `http://127.0.0.1:8096/v1` and a web UI at `/ui/`. See `container/README.md` for
+> L1: # exl3-rdna4-recipes
+> L93: Built on patched ExLlamaV3 (`7c6c5b1f`, `v1.7.4` + dev) and unmodified TabbyAPI (`993867f`).
+> L14: Linux with Docker or Podman — no host ROCm or Python needed. Starts an OpenAI-compatible API at `http://127.0.0.1:8
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bcdd8bb58e3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ac1a6d03c465` · [字段定义](../../DATASET.md)*

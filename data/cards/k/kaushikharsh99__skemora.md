@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
 
-**在浏览器中可视化与讲解 AI 模型架构的工具**
+**面向开发者/研究者的神经网络架构交互可视化与逐层前向讲解工具**
 
-Skemora 从 Hugging Face 模型配置与 SafeTensors 元数据生成交互式架构图，提供 2D 架构图、WebGL2 3D 张量图，并逐步演示前向传播（模拟，非读取运行时激活）。可在线打开公开模型或本地导入 .safetensors 检查点（仅内存、不落盘），通过验证徽章区分实测与估算信息。前端为 Node.js/Vite 静态站点，另有可选 FastAPI 后端提供架构数据与导出 API，支持 Docker Compose 双服务运行。目录覆盖 18 个模型家族、268 个子族。
+读取 Hugging Face 模型配置与 SafeTensors 头部，生成 2D 架构图、WebGL2 3D 张量图谱与逐步前向传播讲解，全部在浏览器端执行，不下载权重、无需 Python 服务。支持从公开 HF repo ID 加载或本地拖入 .safetensors 做仅头部检查（文件不经上传）。通过 HTTP Range 请求读取张量元数据并给出核验徽章（形状一致性、部分分片、配置估算）。覆盖 18 个域族与 268 个子族；3D 视图需浏览器支持 WebGL2；讲解动画使用模拟激活而非执行模型权重。本地运行需 Node.js 20+，另有可选 FastAPI 后端与 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Skemora 从 Hugging Face 模型配置与 SafeTensors 元数据生成交互式架
 
 ## 能力要点
 
-- 从 HF 配置与 SafeTensors 头生成 2D 架构图与 WebGL2 3D 张量图
-- 本地 .safetensors 导入仅在浏览器内存读取，无需 Python 服务
-- 验证徽章区分检查点实测数据与配置估算，含形状不匹配警告
-- 可选 FastAPI API 提供架构数据、张量清单与图表导出
+- 读取 HF 配置与 SafeTensors 头部并做形状一致性核验徽章
+- WebGL2 3D 张量图谱与 2D 架构图，可导出 SVG/PNG
+- 本地 .safetensors 仅头部检查，权重不出本机
+- 逐步前向传播讲解（模拟激活，非执行权重）
 
 ## 适用场景
 
-- 粘贴 Hugging Face 模型 ID 查看其注意力头维度与残差连接
-- 导入本地分片检查点核对张量形状与参数量
-- 导出 SVG/PNG 架构图用于文档或幻灯片
+- 贴入 HF 模型 ID 查看架构图与张量形状
+- 私有模型只检查分片头部不做权重下载
+- 对比两个兼容模型的架构差异
+- 为幻灯片导出架构图 SVG/PNG
 
 ## 场景标签
 
- · 领域:AI 模型可视化/教育工具
+ · 领域:AI 模型可视化/理解工具
 
 ## 证据(README 行号)
 
-> L13: Skemora builds interactive diagrams from Hugging Face model configurations and SafeTensors metadata. Use it to trac
-> L71:  Optional FastAPI server
-> L73: Use the Python API for programmatic access to architecture data, tensor inventories, graphs, and diagram exports. F
+> L17: Skemora turns Hugging Face model configurations and SafeTensors headers into interactive 2D architecture diagrams, 
+> L19: Everything runs directly in your browser. Start from a public Hugging Face repo ID or drop in local `.safetensors` 
+> L69: Start with **Overview** for macro topology, switch to **Modules** to inspect a single block, or use **Deep** to che
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `673b50e22cac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7625fd7dad91` · [字段定义](../../DATASET.md)*

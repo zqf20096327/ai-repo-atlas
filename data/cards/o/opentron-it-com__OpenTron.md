@@ -2,9 +2,9 @@
 
 ⭐ 18 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
 
-**Java 21 多智能体编排引擎，面向企业级自主工作流**
+**面向企业的 Java 多智能体编排引擎与机密计算运行时**
 
-基于 Java 21 虚拟线程、Spring Boot 与 PostgreSQL 构建的有状态多智能体编排器与安全运行时，宣称单 JVM 进程内运行 agent 工作流与任务队列，宣称支持万级并发连接。附带 CJAE 机密计算规范：可在 AWS Nitro Enclaves 与 Google Cloud Confidential Space 等 TEE 中运行，使用 Panama FFM API 做堆外内存清零，并提供 @ConfidentialAI 注解式访问控制。README 未给出安装命令，仓库声明为 source-available，未经书面许可不得使用、修改或分发。
+基于 Java 21 虚拟线程、Spring Boot 与 PostgreSQL 构建的有状态多智能体编排器，声称支持单 JVM 内万级并发任务，并提供机密 AI 引擎（CJAE）规范：可在 Google Cloud Confidential Space 与 AWS Nitro Enclaves 等 TEE 环境中运行，使用 Project Panama FFM API 做堆外内存清零，通过 @ConfidentialAI 注解声明式保护方法与工作流。仓库为 source-available，仅可查看评估，未授予使用、修改或商用权利，且 README 未提供安装运行步骤。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Java 21 虚拟线程单 JVM 内编排 agent 工作流与任务队列
-- 支持 AWS Nitro Enclaves 与 GCP Confidential Space TEE 运行
+- Java 21 虚拟线程实现单 JVM 内智能体编排与任务队列
+- CJAE 规范：TEE 隔离（AWS Nitro Enclaves / GCP Confidential Space）
+- Panama FFM 堆外 MemorySegment 与任务完成后内存清零
 - @ConfidentialAI 注解加 OIDC/JWT 多租户上下文校验
-- 堆外 MemorySegment 内存清零与 GraalVM AOT 编译选项
 
 ## 适用场景
 
-- 在 JVM 技术栈中构建多 agent 自主工作流
-- 在 TEE 环境中运行处理敏感数据的 AI 工作流
-- 企业内高并发后台 agent 任务编排
+- 在 JVM 技术栈中构建多智能体自主工作流
+- 企业敏感数据场景下在 TEE 中运行 AI 工作负载
+- 以注解方式为 Spring Boot 方法添加机密计算保护
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**,
-> L32: By leveraging **Java 21 Virtual Threads (Project Loom)**, **Spring Boot**, and strongly typed contracts, JVMAI exec
+> L25: **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**,
+> L42: For enterprise workloads demanding zero-trust security, JVMAI integrates the **Confidential Java AI Engine (CJAE)**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `10f911b062cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b1d7fb828bfa` · [字段定义](../../DATASET.md)*

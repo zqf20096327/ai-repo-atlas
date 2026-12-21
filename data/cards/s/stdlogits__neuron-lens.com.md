@@ -1,10 +1,10 @@
 # stdlogits/neuron-lens.com
 
-⭐ 26 · Svelte · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 组织维护
+⭐ 26 · Svelte · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
 
-**开源语言模型神经元与注意力头响应的可视化浏览站点**
+**探索 Qwen3/Gemma 等开源模型中每个神经元与注意力头的激活解释**
 
-一个静态单页应用（Vite + Svelte 5 + TypeScript），读取预构建的静态 JSON 目录，展示 Qwen3/Qwen3.5/Gemma 4/OLMo/Pythia 等开源模型中每个 MLP 神经元、注意力头、OV/QK 神经元等单元的触发词、最强激活示例与转向实验结果。数据来自 neuron-lens 分析（权重透镜、top firings、steering checks），标签由 Claude Haiku 生成。同时提供 MCP 服务器（4 个工具、无需登录）、/llms.txt 与 WebMCP 页内工具供 AI agent 使用。目录数据体积为数 GB，托管于 Cloudflare R2，不在仓库内。
+一个静态单页站点（Vite/Svelte/TypeScript），展示 neuron-lens 分析生成的预构建目录：权重透镜、最高激活样例与转向检查结果，覆盖 Qwen3/Qwen3.5/Gemma 4/OLMo/Pythia 等模型家族的 MLP 神经元、注意力头、OV/QK 神经元与专家单元，每个单元有地址且可寻址访问。数据托管在 Cloudflare R2，数 GB 不入库，从 Hugging Face 数据集构建。同时面向人类提供使用指南，面向 AI agent 提供 /llms.txt、MCP 服务器与 WebMCP 页面内工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个单元有可寻址 URL（如 /qwen3-8b/L8/mlp344），共享链接展示该单元的词汇与图片
-- 面向 AI agent 提供 MCP 服务器（list_models/search_units/get_unit/get_layer）与 /llms.txt
-- 覆盖多个模型家族及 OLMo 3 七个训练阶段、Pythia 14M–6.9B 等不同规模
-- 无脚本环境可用：每个地址以纯 HTML 返回
+- 每个神经元/注意力头有可寻址地址（如 /qwen3-8b/L8/mlp344），可链接分享
+- MCP 服务器提供 list_models/search_units/get_unit/get_layer 四个工具，无需登录
+- 所有地址支持纯 HTML 无脚本阅读
+- 目录由 scripts/neurons/ 从 Hugging Face 数据集构建，可自建部署到 Cloudflare Pages
 
 ## 适用场景
 
-- 在机制可解释性研究中查找特定神经元/注意力头的激活模式
-- 通过 MCP 让 AI agent 程序化查询模型单元信息
-- 本地部署开发服务器浏览或构建目录数据
+- 研究中查找某模型中响应特定词或概念的神经元单元
+- 让 AI agent 通过 MCP 检索单元激活数据
+- 自托管或部署该浏览器站点并管理目录数据
 
 ## 场景标签
 
@@ -37,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: neuron-lens.com shows what each neuron and attention head inside open
-> L14: The readings come from the neuron-lens analysis (weight lenses, top firings, steering checks), with
+> L40: The explorer reads a prebuilt catalog of static JSON (and, for Gemma 4, packs of images and sounds):
 > L17: For people: the Guide shows how to use it in research. For AI agents:
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1a39245a4703` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `0bd03e722b74` · [字段定义](../../DATASET.md)*

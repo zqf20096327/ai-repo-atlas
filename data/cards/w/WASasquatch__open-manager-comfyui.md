@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
 
-**ComfyUI 工作区整体管理器：管理包、模型、下载与资源**
+**ComfyUI 工作区整体管理器：管理包、模型、文件与资源**
 
-面向 ComfyUI 的替代包管理器，管理范围不止 custom nodes：覆盖 Comfy Registry 与 GitHub 仓库的 pack 安装、安装前审查（依赖变更、二进制/pickle/wheel 检查、硬件匹配）、工作流缺失节点审计、模型下载与库管理、CPU/RAM/VRAM 资源监控，以及 Desktop Mode、主题与界面补丁。设计上不向工作流添加节点、加载时不安装内容，提供托管场景的开关锁定与环境变量读取密钥。通过 pip 或 custom node 方式安装。
+面向 ComfyUI 用户的 PyPI 扩展，管理范围覆盖整个工作区：从 Comfy Registry 与自有 GitHub 仓库安装 pack、读取依赖与二进制内容后再安装、下载工作流所需模型、整理模型库、监视 CPU/RAM/VRAM/GPU，并提供 Desktop Mode、OM Nodes、界面补丁、主题等功能。安装时卸载 comfyui-manager，启动需加 --enable-manager 参数；支持 Windows portable、venv/conda、custom node 三种安装方式，并面向远程/托管环境提供开关隔离与环境变量密钥管理。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 安装前审查 pack 内容：依赖变更、二进制、pickle 与 wheel 检查
-- 工作流缺口与 Node Audit：缺失节点、重名、import 失败追踪
-- 模型下载管理器：断点续传、校验、多盘选择
-- 托管锁定开关与环境变量密钥读取，适配远程 ComfyUI
+- 安装前审查 pack 的依赖变更、新节点、二进制/pickle/wheel 内容
+- 下载管理器支持断点续传、校验与多磁盘选择
+- 资源监视器在控制栏显示 CPU/RAM/VRAM/GPU 负载与温度
+- 托管锁定：可分别关闭安装、GitHub、下载与重启
 
 ## 适用场景
 
-- 一站式管理 ComfyUI 的 custom nodes、模型文件与下载
-- 部署远程/租用 GPU 的 ComfyUI 工作区
-- 安装新 pack 前审查其依赖与二进制内容
-- 在 ComfyUI 界面内监控显存与硬件负载
+- 统一管理 ComfyUI 的 custom nodes、模型与输出文件
+- 远程/租用 GPU 环境下的 ComfyUI 托管管理
+- 排查工作流缺失节点与重复命名问题
 
 ## 场景标签
 
- · 领域:AI 图像生成工具链/开发工具
+ · 领域:AI 生成工具生态/开发工具
 
 ## 证据(README 行号)
 
 > L5: **A manager for the whole ComfyUI workspace, not just its nodes.**
+> L6: Packs, models, downloads, memory, outputs and your own files · nothing added to your graph · nothing installed at lo
 > L34: The Comfy Registry and your own GitHub repos. Every version, any branch, tag or commit, and each `custom_nodes` fol
-> L99: **Extensions**, ComfyUI's missing-nodes links and its **Install** buttons all run through Open Manager.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ebe4e95ac72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8883433bda11` · [字段定义](../../DATASET.md)*

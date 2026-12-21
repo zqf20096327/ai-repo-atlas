@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · 推送 2026-12-19 · [GitHub](https://github.com/awelist/awesome-ai-agents) · [官网](https://lnktr.net/awesome) · 个人维护
 
-**构建 AI agent 的框架、工具、平台资源清单**
+**构建 AI Agent 的框架、平台与资源精选清单**
 
-以 awesome-list 形式收录构建 AI agent 所需的框架、工具、平台与学习资源，按框架、多智能体编排、平台、入门套件、示例、学习资源等类别组织，条目附一句话说明并链接到原项目。收录 LangChain、CrewAI、AutoGen 等多类 agent 开发组件。接受社区贡献但要求遵循 CONTRIBUTING.md 的格式与类别规范，不符规范的 PR 可能被关闭，内容以 CC0 许可发布。
+面向开发 AI Agent（具备规划、记忆、工具使用与多步推理的自主/半自主系统）的开发者，按类别组织开源生态条目：Framework、Multi-Agent Orchestration、Platforms、Starter Kits、Examples 与 Learning Resources，每个条目附一句事实性说明；提供贡献规范（CONTRIBUTING.md）与 CC0 许可。清单本身不包含安装或运行说明，仅做链接与归类。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按框架/编排/平台/入门套件/示例/学习资源六类组织条目
-- 覆盖多智能体编排与有状态工作流类框架
-- 社区贡献机制，要求遵循 CONTRIBUTING.md 规范
-- CC0 许可发布
+- 按框架/编排/平台/示例/教程等类别组织 Agent 生态条目
+- 条目覆盖 LangChain、CrewAI、AG2、SmolAgents 等多个框架与平台
+- 采用 CC0 许可并有 CONTRIBUTING.md 贡献规范
 
 ## 适用场景
 
-- 为 agent 项目选型时查找可用的框架与平台
-- 查找 agent 开发的教程与学习资源
-- 浏览多智能体系统的示例项目
+- 为构建 AI Agent 应用挑选框架和编排工具
+- 查找 agent 开发的入门套件与示例项目
+- 按目录浏览 agent 生态的学习资源
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `13ea46b794f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3eb8e43d1bc4` · [字段定义](../../DATASET.md)*

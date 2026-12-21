@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ErBharatMalhotra/open-source-ai-radar) · [官网](https://radar.bharatdn.com) · 个人维护
 
-**对 11,000+ 开源 AI 仓库做三轴评分与追踪的数据平台**
+**面向开发者的开源 AI 仓库评分追踪平台：Impact/Velocity/Health 三轴排名**
 
-持续发现、分类、评分并追踪 GitHub 上开源 AI 项目的平台：按 11 个 AI 类别做四层发现，用 Impact/Velocity/Health 三轴加权计算 Radar Score，跟踪异常增长与爆发项目；数据存于 SQLite，导出 JSON/CSV/RSS，用 Astro 构建静态站点部署到 GitHub Pages，并通过 GitHub Actions 每日自动运行 6 次工作流。提供 CLI、JSON API 与 README 徽章。面向关注开源 AI 生态动态的开发者与分析者，默认分类用规则（免费），可选接入 LLM 分类。
+一个持续更新的平台，自动发现、分类、评分并追踪 GitHub 上的开源 AI 项目：三层发现管线（topics/关键词/趋势）汇入 SQLite，按 Impact 40%、Velocity 35%、Health 25% 计算雷达分，按星标分四级调度处理频率，输出 Astro 静态网站（9,000+ 项目页）、JSON/CSV API、RSS 与每周报告，全部通过 GitHub Actions 定时运行，每日刷新 6 次。默认用规则分类（AI_PROVIDER=rule），可选 GitHub Models/OpenAI/Ollama 作为分类后端。自托管需 uv 安装并提供 GITHUB_TOKEN。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Impact(40%)+Velocity(35%)+Health(25%) 三轴评分，权重可配置
-- 四层发现（topics/关键词/趋势/自由文本）覆盖 11 个 AI 类别
-- GitHub Actions 自动化流水线，每层工作流限定在 GitHub API 预算内
-- 提供 JSON/CSV API、RSS、SVG 徽章与 llms.txt 机器可读指南
+- 三轴评分（Impact 40% + Velocity 35% + Health 25%）与历史快照追踪
+- 按项目价值分四级（T1-T4）的限流感知调度器，适配 GitHub API 配额
+- 异常/爆发检测、趋势解释与每周自动报告（含社交媒体草稿）
+- 提供 JSON/CSV API、RSS、SVG 徽章与 llms.txt 数据集指南
 
 ## 适用场景
 
-- 查找正在获得关注的开源 AI 新项目
-- 比较多个 AI 项目的影响/速度/健康分
-- 订阅趋势项目的 RSS 周报
-- 为自己的仓库嵌入实时评分徽章
+- 我想发现正在崛起但尚未被广泛关注的 AI 开源项目
+- 给我的仓库挂上动态雷达分徽章展示评分
+- 用 JSON API 或 RSS 把项目趋势数据接入自己的工具流
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Open Source AI Radar is a **continuously updated intelligence platform** that discovers, analyzes, scores, and track
-> L115: |LLM Frameworks|Inference, fine-tuning, serving|vLLM, llama.cpp, Ollama|
+> L9: Unlike traditional star-count leaderboards, Radar uses **three-axis scoring** (Impact, Velocity, Health) to find pro
+> L74: 1. **Discovery** — Searches GitHub for repos matching 11 AI categories (topics, keywords, trending, free-text name/
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `129e8862f8d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a33ac7f78eee` · [字段定义](../../DATASET.md)*

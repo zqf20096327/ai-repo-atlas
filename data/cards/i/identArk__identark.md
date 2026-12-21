@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
 
-**给 AI agent 开发者的凭据隔离网关 SDK：代理持密钥、带审批与审计**
+**给 AI Agent 的凭据隔离网关 SDK：能力按需授予并留审计**
 
-identark 是实现 AgentGateway Protocol 的 Python SDK，在 agent 逻辑与外部世界之间提供接口层：agent 进程内不含 LLM API key、数据库凭据或云令牌，密钥由网关持有；提供 DirectGateway（本地开发/CI）与 ControlPlaneGateway（生产）两种实现，代码在两者间切换只需改两行。内置能力申请（request_capability）、预算、人工审批、幂等键防重复执行、会话成本追踪与 MockGateway 测试支持。要求 Python 3.10+，另提供 TypeScript npm 平行 SDK。
+实现 AgentGateway Protocol 的 Python SDK，在 Agent 逻辑与外部世界之间提供网关层：本地用 DirectGateway（开发者自带 API key、内存历史），生产用 ControlPlaneGateway（Agent 进程零密钥，凭据留在控制面，历史由网关持有）。对支付、退款等动作经 request_capability 申请，执行前应用预算、审批与幂等键。内置成本追踪、MockGateway 测试、自定义定价表与完整类型标注，支持 LangChain/LlamaIndex 等框架，另有 TypeScript 同构 npm 包。要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ identark 是实现 AgentGateway Protocol 的 Python SDK，在 agent 逻辑与外
 
 ## 能力要点
 
-- agent 运行环境零凭据：密钥由 ControlPlaneGateway 持有
-- request_capability 机制：执行前应用授权、预算与人工审批
-- 本地 DirectGateway 与生产 ControlPlaneGateway 代码相同，切换仅两行
-- 框架无关：支持 LangChain、LlamaIndex 或自定义框架，内置成本追踪与 MockGateway
+- ControlPlaneGateway 使 Agent 进程零凭据，动作执行前施加预算与人工审批
+- 同一套 Agent 代码在本地与生产网关间仅需改两行切换
+- invoke_llm 返回单次成本、get_session_cost 返回会话累计
+- 支持 OpenAI/Anthropic/Gemini/Mistral/Ollama 及任意 OpenAI 兼容端点
 
 ## 适用场景
 
-- 让 agent 调用支付、退款、GitHub、AWS 等外部动作而不暴露密钥
-- 本地开发与生产部署使用同一套 agent 代码
-- 满足英国/欧盟数据驻留要求（本地 Ollama 或 Mistral EU）
-- 在 CI 中用 MockGateway 无 LLM 调用地测试 agent
+- 让 Agent 调用支付/云服务 API 而不在进程内暴露密钥
+- 按预算上限和人工审批治理 Agent 的敏感操作
+- 在 UK/EU 数据驻留要求下将推理切换到本地或欧盟厂商
+- 用 MockGateway 在测试套件中无 LLM 调用地验证 Agent 行为
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 安全与执行
+ · 领域:Agent 基础设施/安全
 
 ## 证据(README 行号)
 
-> L5: **The AgentGateway Protocol — secure, scalable AI agent execution infrastructure.**
 > L25: The SDK implements the **AgentGateway Protocol** — a clean interface between your agent logic and the outside world
-> L134: - **Zero-secret agents** — `ControlPlaneGateway` holds no API keys, database credentials, or cloud tokens
+> L136: - **Zero-secret agents** — `ControlPlaneGateway` holds no API keys, database credentials, or cloud tokens
+> L138: - **Framework-agnostic** — works with LangChain, LlamaIndex, raw API calls, or any custom agent framework
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `3389664c4b17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9f57ea629481` · [字段定义](../../DATASET.md)*

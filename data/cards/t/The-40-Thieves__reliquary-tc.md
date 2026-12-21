@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/The-40-Thieves/reliquary-tc) · [官网](https://docs.the40thieves.dev/reliquary-tc) · 组织维护
 
-**为 Obsidian 仓库提供带治理的 MCP 服务器：186 个工具经鉴权与审计访问**
+**面向 Obsidian 笔记库的受治理 MCP 服务器**
 
-reliquary-tc 是一个面向 Obsidian vault 的 Model Context Protocol 服务器，供人和 agent 访问笔记。所有工具调用经过统一管线：OIDC/JWT 或内置 OAuth 2.1（支持 passkey）鉴权、文件夹级 ACL、只读开关、破坏性操作的人工确认（HITL）以及审计日志。内置全文+向量+图的混合检索与情景记忆层（含衰减与遗忘），记忆存放于 vault 内受同一 ACL 约束。默认只暴露五个工具（3 个发现门面 + search/fetch）。Node ≥24 或 Bun ≥1.1 运行；本地嵌入器为可选安装，无嵌入器时语义检索关闭。
+reliquary-tc 是一个为 Obsidian vault 提供治理化访问的 Model Context Protocol 服务器，供人与 agent 使用。所有工具调用经过统一管道：认证（OIDC/JWT/内置 OAuth 2.1 + passkey）、文件夹 ACL、只读开关、破坏性操作的人机确认和审计日志。在治理层之上提供全文/向量/图融合检索与情节记忆层（含衰减与遗忘），记忆存储于 vault 内并受同一 ACL 约束。默认只暴露五个工具的发现门面（3 元工具 + search/fetch），stdio 与 HTTP 两种传输；npm/Docker/.mcpb/独立二进制分发。README 自述为较重的方案，并在对比表中列出替代项目。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ reliquary-tc 是一个面向 Obsidian vault 的 Model Context Protocol 服务器
 
 ## 能力要点
 
-- 186 个工具全部经鉴权、ACL、只读开关、HITL 确认与审计日志管线
-- 全文、向量、图三路混合检索与 vault 内情景记忆（衰减/遗忘）
-- OAuth 2.1 内置服务器（支持 passkey）、OIDC/JWT 等多种鉴权方式
-- stdio 与 HTTP 双协议，支持 npx 免安装启动、npm/Docker/.mcpb/独立二进制分发
+- 186 个工具经统一治理管道：认证、ACL、只读开关、HITL 确认、审计日志
+- 全文/向量/图融合检索与 vault 内情节记忆（衰减、遗忘）
+- 默认五工具发现门面，可选 profile: core 精简暴露
+- stdio + HTTP 传输，npm/Docker/.mcpb/独立二进制分发
 
 ## 适用场景
 
-- 让 AI agent 在鉴权与审计约束下读写我的 Obsidian 笔记库
-- 多 vault 环境下按文件夹配置不同访问权限
-- 对笔记库做语义与图谱混合检索
-- 远程通过 claude.ai / ChatGPT 访问本地笔记库
+- 让 agent 在认证与 ACL 约束下读写 Obsidian 笔记库
+- 为 AI 助手搭建带审计的笔记库 RAG 检索
+- 需要人机确认与只读开关的安全场景接入 MCP
 
 ## 场景标签
 
-`知识库管理` `RAG` `Agent 记忆` · 领域:Agent 开发
+`RAG` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L19: reliquary-tc is a governed, agent-ready Model Context Protocol
-> L21: filesystem access to years of notes, every tool call runs through one pipeline — auth, folder
-> L23: adds fused retrieval (full-text, vector, graph) and a memory tier — episodes, decay, forgetting —
+> L23: reliquary-tc is a governed, agent-ready Model Context Protocol
+> L26: ACLs, a read-only kill switch, HITL confirmation on destructive ops, and an audit log. It also
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `d3ab6adf8e41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `01eaf795433e` · [字段定义](../../DATASET.md)*

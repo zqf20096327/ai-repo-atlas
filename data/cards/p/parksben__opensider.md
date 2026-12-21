@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/parksben/opensider) · 个人维护 · 中文 README
 
-**驱动本地 Agent CLI 操作网页的浏览器侧边栏扩展**
+**浏览器侧栏客户端：驱动本地 ACP Agent 操作当前网页**
 
-面向 Chromium 浏览器的侧边栏扩展，通过本地桥接进程以 ACP 协议启动并控制本机的 Agent CLI（Claude Code、Codex、OpenCode、Cursor 等），把当前标签页的导航、读取、点击、填表与截图注入为 Agent 工具，实现网页信息采集与自动化；复用浏览器已有的登录与表单状态，数据全部保存在本机 ~/.opensider，不上传服务器。安装、更新、卸载均通过向已有 Agent 发送一段提示词、按 SKILL.md 流程完成。仅支持具备 ACP 入口或适配器的 CLI，不支持桌面 Agent 应用。
+面向 Chromium 浏览器的扩展程序，通过本地 bridge 以 ACP 协议启动并控制已安装的 Agent CLI（如 Claude Code、Codex、OpenCode、Cursor），在侧栏对话中把导航、点击、填表、截图注入为 Agent 工具，直接作用于用户当前打开的页面并复用其登录与表单状态。所有会话与产物存于本地 ~/.opensider，不上传服务器。前提是本机已运行支持 ACP 的 Agent CLI，桌面版 Agent 应用不被支持。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 以 ACP 协议驱动本地 Agent CLI（Claude Code、Codex、OpenCode、Cursor 等）
-- 将页面导航、点击、填表、截图注入为 Agent 工具，实时可见执行
-- 复用浏览器已登录会话与已填写表单状态，无需重建场景
-- 全部会话与产物存储于本地 ~/.opensider，不上传任何数据
+- 通过 ACP 协议驱动本地 Agent CLI，在浏览器侧栏对话
+- 把导航、点击、表单填写、截图作为工具注入 Agent，在当前页面实时执行
+- 复用浏览器已有的登录会话与表单状态，数据不外传
+- 划词翻译/搜索、元素选取提问等页面交互功能
 
 ## 适用场景
 
-- 让本地 Agent 直接在我正看的页面上做信息采集和自动操作
-- 选中网页文本进行引用、翻译或搜索
-- 指定页面上的某个元素向 Agent 提问
+- 让本地 Agent 在已登录页面上自动填表、采集信息
+- 划词后直接让 Agent 翻译或搜索选中文本
+- 在浏览器中与本地 CLI Agent 对话而无需切到终端
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: OpenSider drives the local Agent CLIs you already use — Claude Code, Codex, OpenCode, Cursor and other ACP agents —
-> L93: OpenSider is itself an Agent client: its local bridge starts an Agent process and uses ACP to carry sessions, strea
-> L95: Desktop apps such as Claude and Codex keep their runtime behind their own UI and do not expose a stable ACP process
+> L96: OpenSider is itself an Agent client: its local bridge starts an Agent process and uses ACP to carry sessions, strea
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `89c53955f03e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `973d8258cc2b` · [字段定义](../../DATASET.md)*

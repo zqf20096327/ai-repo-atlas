@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/DataHub-App-for-Microsoft-Copilot-Agents-Cowork-and-Autopilots) · 组织维护
 
-**分析组织内 Microsoft 365 Copilot 与 agent 使用量及价值估算的报表应用**
+**企业用 Power BI 报告追踪 Microsoft 365 Copilot 使用与价值**
 
-面向 Microsoft 365 租户的分析工具：从 Purview 审计日志等来源抽取数据，存入用户自己的 Fabric 工作区或 Azure 订阅，生成 Power BI 报表，展示 Copilot、agent 与 Cowork 的使用情况、估算节省工时与成本，数据每日自动刷新。提供约 20 分钟的安装器（PowerShell/exe）和逐步手动部署两条路径。前置条件包括 Fabric 容量或 Azure 订阅、Power BI Pro、Entra 应用注册权限。README 明确说明其数字来自非权威来源，可能与官方报表不一致，且为实验性项目，不经 Microsoft 支持渠道。
+由 Microsoft 员工维护的免费分析应用：从 Purview 审计日志等数据源每日刷新数据，生成 Power BI 报告，展示组织内 Microsoft 365 Copilot、agents 与 Cowork 的使用情况、估计节省时长与成本，数据保留在用户自己的租户。提供约 20 分钟的 PowerShell 安装器或手动分步部署两条路径，运行需 Fabric capacity（F2+）或 Azure 订阅、Power BI Pro 与 Entra 应用注册权限。声明为实验性质，不经 Microsoft 官方支持渠道，数据数字与官方报告可能不一致。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 从 Purview 审计日志抽取 Copilot/agent 使用数据，保留在用户自有租户
-- Power BI 报表展示使用量、估算节省工时与成本，数据每日自动刷新
-- 提供 PowerShell 安装器与手动部署两条路径
-- 免费工具，用户只需为 Fabric 容量或 Azure 资源付费
+- 基于 Purview 审计日志的 Copilot/agent/Cowork 使用分析报告
+- 每日自动刷新，数据保留在用户自己的租户内
+- PowerShell 安装器一键部署或手动分步部署两条路径
+- 免费应用，用户为运行它的 Fabric/Azure 资源付费
 
 ## 适用场景
 
-- 企业 IT 部门跟踪组织内 Microsoft 365 Copilot 与 agent 的采纳情况
-- 估算 Copilot 使用带来的工时节省与成本价值
-- 分析 Cowork 就绪度与积分消耗
+- 跟踪组织内 Microsoft 365 Copilot 的采用情况
+- 估算 Copilot 与 agent 使用带来的节省时长和成本
+- 分析 Cowork 就绪度与 credit 消耗成本
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **See how your organisation uses Microsoft 365 Copilot, agents and Cowork, and their estimated hours saved and value
 > L36: - An app and Power BI reports on Copilot, agent and Cowork use, estimated value and cost.
-> L116:  The DataHub App takes its Copilot figures mainly from the Purview audit log, which isn't the
+> L135: - **Experimental.** It isn't supported through Microsoft support channels. Please open an issue in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `cf80e9e05e67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `000f4d406f83` · [字段定义](../../DATASET.md)*

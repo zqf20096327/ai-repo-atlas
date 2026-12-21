@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/BartWojtowicz/videopython) · [官网](https://videopython.com/) · 个人维护
 
-**面向 Python 与 AI agent 的本地视频编辑库：JSON 计划+流式渲染**
+**给 Python 开发者与 AI agent 的结构化本地视频剪辑库**
 
-Python 库，将视频编辑表示为经校验的 Pydantic 模型或 JSON 计划，计划来源可为代码、LLM 或 MCP 客户端，经由同一流式引擎渲染，帧缓冲有界以控制内存。核心编辑功能不安装 PyTorch 等模型运行时，可选的 ai/mcp 扩展加入转录、场景理解、生成、配音、自动编辑等本地 AI 能力及 MCP 服务器。声明 pre-1.0，公开接口可能变动；不提供托管推理服务或交互式编辑应用。安装需先装 FFmpeg 再 pip/uv 安装。
+以 Pydantic 模型/JSON 计划表示剪辑结构，在解码前校验尺寸、时序与操作约束，通过流式解码-特效-编码管线渲染并保持帧缓冲有界，支持长视频。剪辑计划可来自代码、LLM 或 MCP 客户端；本地 AI 功能（转录、场景理解、生成、配音、自动剪辑）经可选 extras 加载，不依赖云端推理 API。核心编辑不安装 PyTorch 等模型运行时。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Python 库，将视频编辑表示为经校验的 Pydantic 模型或 JSON 计划
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 编辑以 Pydantic 模型/JSON Schema 表示，渲染前校验尺寸与约束
-- 流式解码/处理/编码，长视频内存占用有界
-- 可选本地 AI：转录、检测、场景理解、生成、配音、自动编辑，无需云端推理 API
-- 内置 MCP 服务器，向 agent 暴露分析、规划、校验、渲染工具
+- 结构化剪辑：segments 与 operations 为带 JSON Schema 的 Pydantic 模型
+- 渲染前校验，流式管线保持有界内存
+- 本地 AI：转录、检测、场景理解、生成、配音、自动剪辑
+- 内置 MCP server，向 agent 暴露分析/规划/校验/渲染工具
 
 ## 适用场景
 
-- 用 Python 代码或 LLM 生成的 JSON 计划做程序化视频剪辑
-- 为 AI agent 提供本地视频分析与渲染工具
-- 在低内存环境下处理长视频的剪切、特效、字幕等流水线
+- 用 Python 代码或 JSON 计划程序化剪辑视频
+- 让 LLM/MCP agent 生成剪辑计划并由本地引擎渲染
+- 离线做视频转录、配音与自动剪辑，不调用云端 API
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ Python 库，将视频编辑表示为经校验的 Pydantic 模型或 JSON 计划
 
 ## 证据(README 行号)
 
-> L8: Structured, local-first video editing for Python and AI agents.
 > L26: - **Local AI** — add transcription, scene understanding, generation, dubbing, and
 > L62: Core editing does not install PyTorch or other model runtimes. AI dependencies load only
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `02d8720b702f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `00c613b619b1` · [字段定义](../../DATASET.md)*

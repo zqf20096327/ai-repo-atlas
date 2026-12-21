@@ -2,9 +2,9 @@
 
 ⭐ 36 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lucianodiisouza/harnaissance) · [官网](https://apps.oprimo.dev) · 个人维护
 
-**自托管编码 agent 编排器：拆任务派发给 Claude Code 等并自动验证**
+**自托管编码 Agent 编排器：拆任务派发 worker 并验证**
 
-以 Coolify 精神构建的开源自托管编排器，一条命令可在 VPS 或本地安装。当前种子版本（harn run）在隔离的 git worktree 中运行官方 Claude Code CLI：打包仓库规则文件与生成的仓库地图作为上下文，执行 harn.toml 中定义的检查命令，失败时仅回传压缩错误并复用同一会话重试（默认 max_attempts=3），每步验证后提交，运行日志以 JSONL 记录 tokens 与成本。附 harn eval 基准套件，支持从历史提交生成用例、--repeat 置信区间比较与落地后回退/返工指标。要求 Rust 与已登录的 Claude Code；队列、planner、VPS 模式尚未实现。
+面向开发者的自托管编码 Agent 编排工具，灵感来自 Coolify，一条命令装在 VPS 或本地。当前实现种子功能：为任务创建隔离 git worktree，打包精简上下文（仓库规则文件、任务定制地图、任务相关文件），调用官方 Claude Code CLI 执行，随后跑 harn.toml 定义的检查命令，失败时仅回传压缩错误并续用同一会话重试（默认 3 次），每步验证后提交并记录 attempts/tokens/成本到 JSONL。附带 harn eval 基准套件（--repeat、Welch 区间对比、从历史提交生成用例）与结果指标 API。队列、planner 与 VPS 模式明确未实现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在隔离 git worktree 中运行官方 Claude Code CLI，凭据不由 harn 读取或存储
-- 可执行的定义完成（executable definition of done）：检查失败仅回传压缩错误并续会话重试
-- harn eval 基准套件：--repeat 的 Welch 95% 区间比较与 --from-history 自动生成用例
-- 可选 sandbox 模式限定写入目录与网络范围（macOS 需 sandbox-exec，Linux 需 bwrap+socat）
+- 每任务隔离 git worktree + 分支，结果留分支待人工审查合并
+- 上下文打包与压缩错误重试（默认 max_attempts=3）省 token
+- 可选 Claude Code 沙箱模式（macOS sandbox-exec / Linux bwrap+socat）
+- harn eval 提供 --repeat、95% 置信区间对比与历史提交生成用例
 
 ## 适用场景
 
-- 让编码 agent 并行处理仓库中拆分的任务并自动验证后提交到分支
-- 对 agent 版本改动跑固定基准套件，比较 attempts/tokens/cost 是否变化
-- 统计已落地任务在窗口期内的回退率与返工修复率
+- 让编码 Agent 在隔离 worktree 里并行处理任务
+- 用固定检查命令自动验证 Agent 每步产出
+- 对 Agent 改动做可复现基准评测与成本统计
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `模型评测` · 领域:Agent 开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **harness + renaissance.** An open source, self-hosted orchestrator for coding agents, in the spirit of Coolify: one
 > L17: 3. Runs the official Claude Code CLI in the worktree: `claude -p --output-format json --append-system-prompt <conte
-> L25: Not yet here, on purpose: queue, planner, VPS mode.
+> L77: ```sh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0a544cc182b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9bfb0d0b0003` · [字段定义](../../DATASET.md)*

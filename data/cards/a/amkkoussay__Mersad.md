@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/amkkoussay/Mersad) · 个人维护
 
-**给多个 AI agent 提供共享记忆的 MCP 记忆服务器**
+**给多个 AI agent 提供共享持久记忆的 MCP 服务器**
 
-基于 MCP 协议的共享记忆服务器：多个 AI 客户端读写同一个本地 SQLite 文件，事实采用双时间轴模型（更新只失效不删除），决策作为带理由、证据、结局的一等单元存储，跨 agent 事实冲突进入队列由所有者裁决而非自动覆盖。写入路径不含 LLM，零 API key、零外部服务，附带本地实时图谱页面展示记忆网络。面向使用多个 agent 或客户端协作同一项目的用户。
+基于 MCP 的本地共享记忆服务器，供 Claude、ChatGPT 及任意 MCP 客户端共同读写。存储双时态事实（更新作废不删除）、以决策为单位记录理由/证据/结果，跨 agent 冲突进入队列由所有者裁决。写入路径零 LLM 调用、零 API key，单 SQLite 文件存储，附本地实时图谱页面查看记忆网络。提供 19 个 MCP 工具，支持 stdio 与 HTTP 两种传输方式，可经 Termux 在手机上运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双时间轴事实：更新失效不删除，可查询"当时是什么"
-- 决策为一等单元，含理由、证据、被拒方案与 supersedes 链
-- 跨 agent 冲突队列，仅由所有者裁决，机器不会静默覆盖
-- 单 SQLite 文件零外部服务，写入路径无 LLM，可通过 Termux 跑在手机上
+- 双时态事实：更新只作废不删除，可查询任一时间点的状态
+- 决策作为一等单元存储理由、证据、被否方案与结果，支持 why 查询
+- 跨 agent 冲突队列，仅所有者可裁决，无静默覆盖
+- 写入路径零 LLM、单 SQLite 文件，无外部服务与 API key
 
 ## 适用场景
 
-- 多个 agent 协作同一项目时共享事实与决策
-- 保留项目决策的完整理由与演变历史便于回溯
-- 在无网络/无 API key 的本地环境维护 agent 记忆
+- 多个 agent/客户端协作同一项目时共享决策与事实
+- 聊天中做出的决定需要沉淀到可追溯的项目记忆
+- 需要审计谁写入事实、何时为真、决策缘由的场景
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L23: > **MIRSAD** is a shared, living memory hub for AI agents — one local
 > L70: MIRSAD is a **shared memory server for AI agents**, built on the
 > L111: Install from PyPI: `pip install mirsad-mcp` — then point your MCP client
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a4c3a0ccd212` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d2119c8f5264` · [字段定义](../../DATASET.md)*

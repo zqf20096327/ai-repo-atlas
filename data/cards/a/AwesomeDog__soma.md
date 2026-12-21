@@ -2,9 +2,9 @@
 
 ⭐ 19 · Java · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AwesomeDog/soma) · [官网](https://awesomedog.github.io/soma/) · 个人维护
 
-**本地优先的文件语义搜索引擎：离线索引文档与多媒体**
+**本地离线的语义搜索引擎：自然语言检索自己的文件**
 
-面向个人与团队的单二进制本地知识库搜索引擎：对指定文件夹中的 Markdown、PDF、Office/EPUB、图片、音视频做本地索引（SQLite 存储），通过本地运行的模型生成语义向量并支持 BM25 词法、向量、HyDE 三种检索模式，混合模式经 RRF 融合与本地 LLM 重排。提供 CLI、内置 Web UI 与镜像 CLI 的 HTTP API，输出 JSON/CSV/Markdown。全程离线、无 API key；多媒体功能运行时需 24GB 以上内存，HTTP 服务默认无鉴权仅监听 127.0.0.1。
+单二进制的本地知识库搜索引擎，对用户选定的文件夹做扫描、抽取（PDF/Office/EPUB/OCR/音视频转录）、分块嵌入，索引存入本地 SQLite（全文+sqlite-vec 向量）。检索提供三种模式：BM25 词法、纯向量、以及本地 LLM 查询扩展+HyDE+RRF 融合+重排的混合检索。通过 CLI、内置 Web UI（localhost:8181）或 HTTP API 使用，支持 JSON/CSV/Markdown 输出供脚本与 agent/RAG 管道调用。限制：多媒体功能需 24 GB 内存；HTTP 服务无鉴权，仅监听 127.0.0.1。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- BM25 + 向量 + HyDE 混合检索，RRF 融合与本地 LLM 重排
-- 本地模型（EmbeddingGemma、Qwen3、Whisper，经 llama.cpp/whisperfile 运行于 CPU 或 GPU）
-- 单文件 GraalVM 原生二进制，覆盖 Windows x64 / macOS ARM64 / Linux x64
-- 支持气隙安装：模型与工具导出为 ZIP 后离线导入
+- 混合检索：BM25 + 密集向量 + HyDE，RRF 融合并由本地 LLM 重排
+- 本地运行 EmbeddingGemma、Qwen3 reranker/VL/ASR（经 llama.cpp），全程离线
+- 单 GraalVM 原生二进制，无 Python/Docker/向量数据库服务，支持气隙部署
+- HTTP API 镜像 CLI 子集，JSON/CSV/MD 输出面向 agent 与 RAG 场景
 
 ## 适用场景
 
-- 对 Obsidian/笔记库/PDF 论文库做自然语言语义搜索
-- 在代码库中按含义查找内部文档与逻辑位置
-- 音视频转写与图片 OCR 后统一检索
-- 作为 AI agent 的本地 RAG 检索后端（JSON 输出 + HTTP API）
+- 用自然语言检索 Obsidian/Logseq 等个人笔记库
+- 在几百篇 PDF 论文与笔记中按语义查找
+- 转录会议/播客音视频后检索原话内容
+- 为本地 AI agent 搭建无需向量数据库的私有检索后端
 
 ## 场景标签
 
-`语义搜索` `知识库管理` `文档解析` · 领域:知识与检索
+`语义搜索` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L18: uses **locally running AI models** to build a *semantic fingerprint* of every file — the model's understanding of w
-> L46: - 🧠 **Understands meaning, not just strings** — local LLM query expansion, dense embeddings, HyDE, and an LLM reran
-> L62: |**Local models only**|EmbeddingGemma, Qwen3 reranker, Qwen3-VL, Whisper — all run through `llama.cpp` / `whisperfi
+> L48: - 🧠 **Understands meaning, not just strings** — local LLM query expansion, dense embeddings, HyDE, and an LLM reran
+> L64: |**Local models only**|EmbeddingGemma, Qwen3 reranker, Qwen3-VL, Qwen3-ASR — all run locally through `llama.cpp`|
+> L300: - 🤖 **Local RAG for AI agents** — a private retrieval backend with JSON output and an HTTP API, no vector DB to op
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `bac96e8226cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e12710de7b74` · [字段定义](../../DATASET.md)*

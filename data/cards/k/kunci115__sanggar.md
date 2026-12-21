@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
 
-**本地一句话生成竖屏旁白短片的 Rust 工作室**
+**让 Mac 用户从一句话生成本地旁白竖版影片的工作室**
 
-用 Rust 编写的本地优先影像工作室：输入一句话或自写场景后，完成写稿、绘图、配音、字幕、成片检查全流程，输出竖屏短片，发布前需人工确认。提供漫画（代码绘制矢量场景）、写实故事（Z-Image + Wan 2.2）、3D 讲解（Blender）、产品广告、图片与片段生成等功能。写作引擎可选本地 Ollama 代理或 Claude，配音可选 ElevenLabs、本地语音或无声。仅支持 Apple Silicon macOS，作者在 M5 16GB 上构建并实测。
+以 Rust 编写的本地优先影片生成工作室，在 16 GB Apple Silicon Mac 上运行：输入一句话或自写场景后，完成写作、画面生成、旁白、字幕与成片检查，发布前等待用户确认。提供漫画（代码绘制矢量场景）、写实故事（Z-Image 加 Wan 2.2 5B）、3D 讲解（Blender）、产品广告等多种管线；写手可选云端 Claude 或本地 Ollama 12B 模型，配音可选 ElevenLabs 或本地语音。支持 Web 页面、HTTP API 与 MCP 工具调用。仅支持 macOS Apple Silicon，需 Rust 1.88+ 与 ffmpeg。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一句话进、竖屏成片出：写稿、绘图、配音、字幕、成片检查一条龙
-- 九种写作/配音组合，页面标注哪些数据会离开本机
-- 五个 I/O 轻量子库发布到 crates.io（core/ad/models/media/store）
-- 提供本地 HTTP API 与 MCP 工具（make_comic、get_pipeline 等）
+- 一句话生成含写作、画面、旁白、字幕与成片检查的完整竖版影片
+- 本地优先：写手与配音均可选本地模型，无账号且不按视频收费
+- 五种 Rust crate（core/ad/models/media/store）发布在 crates.io 供单独使用
+- 支持 Web、HTTP API 与 MCP 三种调用方式
 
 ## 适用场景
 
-- 在 Mac 上离线生成带旁白和字幕的竖屏短片
-- 对比本地 Wan 模型与云端 ElevenLabs Veo 的出片效果
-- 把工作流接入 MCP 助手或本地 HTTP API 自动化出片
-- 自写场景文字快速得到可控的漫画风视频
+- 在本地 Mac 上从一句话生成带旁白的竖版短片
+- 制作漫画风格或写实风格的印尼语故事影片
+- 通过 HTTP API 或 MCP 把影片生成接入其他工具
+- 用本地模型与本地配音生成不离开本机的影片
 
 ## 场景标签
 
-`视频生成` `语音合成` `图像生成` · 领域:内容生成
+`语音合成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: Type an idea, or paste your own scenes. Sanggar writes it, draws it, reads it aloud, adds captions,
+> L172: |**Local agent** (Ollama, a 12B model)|text leaves the Mac|**nothing leaves**|**nothing leaves**|
 > L197: |**Comic** (Make a video)|a topic, or your own scenes, optionally a reference video|vertical film, 720x1280, capti
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `12ad79747cac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `36be0a1e1625` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
 
-**把 Claude Code/Codex 订阅变成飞书团队可 @ 的编码 agent 桥**
+**把本地 Claude Code/Codex 订阅接入飞书，团队 @ 即可用的代理桥**
 
-Larkway 是运行在用户本机/常驻主机上的桥接服务：订阅飞书长连接事件，将群内 @ 消息转发给本地的 Claude Code、Codex 或 pi 子进程，解析 stream-json 输出并以节流实时更新的飞书卡片回传；维护 thread_id 到 session_id 的会话持久化。自身不做编排、API 调用或 worktree 管理，均交由 agent 完成。支持多 bot、Web UI、OS 服务守护、话题转飞书任务的生命周期同步。需 Node.js 20+、lark-cli 与 Claude/Codex 订阅，agent 子进程默认未沙箱、以宿主用户权限运行。
+Larkway 是一个桥接程序：把飞书群里的 @-mention 事件转发给本机运行的 coding agent（Claude Code、Codex、Antigravity/Gemini 或通过 pi 的自定义模型），agent 在用户机器上以用户权限读写代码库、执行命令、开 MR，结果以飞书卡片流式回帖。本体只做事件订阅、子进程生命周期、会话持久化与卡片更新，不做编排与沙箱；通过 chats 白名单与权限模式控制触发范围。npm 全局安装，支持 launchd/systemd 常驻与本地 Web UI 管理。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Larkway 是运行在用户本机/常驻主机上的桥接服务：订阅飞书�
 
 ## 能力要点
 
-- 飞书消息→本地 Claude Code/Codex/pi 子进程的桥接与会话持久化
-- 三种后端：Claude Code（订阅登录）、Codex（订阅登录）、pi（自备 API key）
-- 多 bot 同桥、Web UI 管理面板、launchd/systemd 服务守护
-- 话题转飞书任务，agent 自动认领并同步任务生命周期
+- 支持 Claude Code、Codex、pi、Antigravity 四种后端，复用已有订阅登录
+- 飞书线程 ↔ 持久 session_id，跟进消息恢复上下文
+- larkway start 注册 launchd/systemd 服务，崩溃自动重启
+- 主题与飞书任务双向同步生命周期（完成/失败/移交/逾期）
 
 ## 适用场景
 
-- 团队在飞书群里 @ bot 查询代码实现细节
-- 让 PM/QA/数据分析师自助获得基于真实仓库的答案
-- 把 Claude Code 或 Codex 订阅共享给全团队使用
+- 团队成员在飞书群里 @机器人询问代码实现细节
+- 让 agent 在本机真实仓库上执行命令并回帖结果
+- 将飞书话题转成任务并由 agent 跟踪生命周期
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7: You @ the bot in a Feishu thread. It runs on your machine — reading your real codebase, executing commands, opening 
 > L36: - Feishu long-connection subscriber (inbound events)
-> L44: - No GitHub/GitLab API calls (the agent runs `gh`/`glab` itself)
-> L70: |**Claude Code**|`claude`|Local subscription login (`~/.claude/.credentials.json`)|Your existing Claude subscriptio
+> L49: This boundary is intentional. Workflow changes go into your repository's agent guides, not into Larkway.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1b0cae5545ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a1f2c3d308d` · [字段定义](../../DATASET.md)*

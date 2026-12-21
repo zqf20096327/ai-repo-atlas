@@ -2,43 +2,46 @@
 
 ⭐ 18 · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/causa-prima-ai/scribo) · [官网](https://scribo.causaprima.ai) · 组织维护
 
-**对话式生成 EN 16931 合规电子发票的免费工具**
+**对话式生成 EN 16931 合规电子发票，面向企业财务**
 
-由 Causa Prima（慕尼黑公司，面向 CFO 办公室的 agentic AI）提供的免费电子开票工具：用自然语言描述发票内容，即生成结构化、经过 EN 16931 规则集校验的合规发票（PDF+内嵌 XML）。以五种形态交付：Claude/Codex skill、托管 MCP server、npm CLI、公开 HTTP API 与 Web 应用，均对接同一后端。已上线德国 ZUGFeRD/XRechnung 与美国纯 PDF；Factur-X、Facturae、Peppol BIS 3.0 标注即将推出。首次开票需邮箱验证码验证。许可证为专有（UNLICENSED），非开源。
+Scribo 是一个电子发票生成工具：用户用自然语言描述发票内容，工具生成结构化草稿，输出符合 EN 16931 的 PDF（内嵌 XML），生成时经 Invopop 托管的校验器验证，未通过校验的输出不返回用户。当前支持德国 ZUGFeRD（B2B）、XRechnung（B2G）和美国普通 PDF，法国、西班牙等格式标注为即将支持。提供 skill、MCP server、CLI、HTTP API 与 web app 五种使用面，共享同一后端。免费使用，需发送者邮箱验证；许可证为专有（UNLICENSED）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言描述即生成合规发票草稿
-- EN 16931 输出在生成时经 Invopop 托管校验器验证，不通过不出交付
-- 五种交付形态：skill / MCP server / npm CLI / HTTP API / Web 应用，同一后端
-- 匿名 HTTP API（限流、OpenAPI 3.1），CLI 带 sysexits 风格退出码可入 CI
+- 生成 EN 16931 合规发票（ZUGFeRD、XRechnung），生成时经校验器验证
+- 五种使用面：skill、MCP server、CLI、HTTP API、web app，同一后端
+- MCP 端点可接入 Claude Desktop、Cursor、Cline 等客户端
+- 免注册，仅凭发送者邮箱 6 位验证码即可开具
 
 ## 适用场景
 
-- 让 Claude/ChatGPT 等 agent 在对话中直接替我开发票
-- 在脚本或 CI 中用 CLI 批量生成德国合规电子发票
-- 不动手填表，在浏览器里描述一句话就下载发票 PDF
+- 为德国 B2B/B2G 交易生成 ZUGFeRD/XRechnung 发票
+- 让 AI 助手通过 MCP 或 skill 代为创建并发送发票
+- 在脚本或 CI 中通过 CLI 与 sysexits 退出码批量开具发票
+- 在浏览器中快速生成一次性 PDF 发票
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:企业财务/电子发票
 
 ## 证据(README 行号)
 
 > L10: Scribo is a free, conversational e-invoicing tool. Describe an invoice in plain language — "bill Acme GmbH €2,400 f
-> L84: Scribo is built to be operated by an agent. It ships as an **MCP server**, a **CLI**, and a **Claude/Codex skill**,
+> L33: |**Skill**|Claude, ChatGPT & Codex|A lightweight skill you add once — works across Claude Code, Claude.ai, Claude D
+> L35: |**CLI**|Terminals, scripts & CI|The official npm package (`npm i -g @causaprima/scribo-cli`). `scribo create …` wr
+> L105: Proprietary — `UNLICENSED`. © Causa Prima Germany GmbH. All rights reserved. Distributed for use against the publi
 
 ## 星数曲线
 
@@ -54,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `16af545d66b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `de588f18ea26` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jyjeanne/ditacraft) · [官网](https://marketplace.visualstudio.com/items?itemName=JeremyJeanne.ditacraft) · 个人维护
 
-**VS Code 的 DITA 编辑发布扩展：可视化编辑、校验与 AI 辅助**
+**给技术文档作者的 VS Code DITA 编辑与发布扩展，含 AI 辅助**
 
-面向 DITA 技术文档作者的 Visual Studio Code 扩展：提供可视化编辑器（页面与 XML 并排、每次修改为最小文本编辑）、实时预览、LSP 语言服务（补全/悬停/重命名/43 条 DITA 规则校验的 13 阶段管线）、DITA 1.3 键空间解析、重构工具与 DITA-OT 一键发布。AI 为其中功能集：@ditacraft 聊天参与者、AI Quick Fix、AI 补全与地图重构，支持 Copilot/Anthropic/OpenAI/Ollama 级联；另含供外部 AI agent 使用的 MCP 服务器。诊断与界面提供英/法语本地化。
+面向使用 DITA (Darwin Information Typing Architecture) 编写与发布内容的技术文档作者，提供 VS Code 扩展：语法高亮、LSP 语言服务器驱动的实时校验与快速修复、键空间解析导航、可视化编辑器与实时预览、属性视图，以及通过 DITA-OT 一键发布到 HTML5/PDF/EPUB 等格式。AI 部分提供 @ditacraft 聊天参与者、AI 快速修复与补全、地图重构建议，后端支持 GitHub Copilot、Anthropic、OpenAI、Ollama；另提供 MCP 服务器供外部 AI 代理接入。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 可视化编辑器与 XML 双向同步，修改以最小文本编辑落盘
-- 13 阶段校验管线：DTD + 可选 RelaxNG + 43 条 DITA 规则 + 自定义规则
-- AI 功能（聊天参与者/AI Quick Fix/AI 补全/地图重构）支持 Copilot→Anthropic→OpenAI→Ollama 级联
-- MCP 服务器供 opencode、Claude Desktop、Cursor、Continue 等外部 AI agent 接入
+- 可视化编辑器与 XML 并排同步，每次改动映射为最小文本编辑
+- LSP 语言服务器提供校验、12 种快速修复与 DITA 1.3 键空间解析
+- 通过 DITA-OT 集成一键发布 HTML5/PDF/EPUB
+- AI 功能：聊天参与者、AI 快速修复/补全、地图重构，支持 Copilot/Anthropic/OpenAI/Ollama
 
 ## 适用场景
 
-- 在 VS Code 中可视化编写与校验 DITA 主题和地图
-- 通过 AI 解释校验错误并生成修复建议
-- 一键经 DITA-OT 发布 HTML5/PDF/EPUB 等格式
-- 让外部 AI agent 通过 MCP 操作 DITA 工作区
+- 在 VS Code 中编写和校验 DITA 主题与地图
+- 借助可视化编辑器降低直接编辑 XML 的门槛
+- 将 DITA 内容一键发布为多格式文档
+- 通过 MCP 服务器让外部 AI 代理操作 DITA 工作区
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:开发者工具/文档工具链
 
 ## 证据(README 行号)
 
 > L10: DITA Craft is a comprehensive Visual Studio Code extension for editing and publishing DITA (Darwin Information Typi
-> L112: 🤖 **AI-Powered Features** - `@ditacraft` chat participant, AI Quick Fix, AI Completion, map restructuring (Copilot
-> L113: 🔌 **MCP Server** - Model Context Protocol server for external AI agents (opencode, Claude Desktop, Cursor, Continu
+> L113: 🤖 **AI-Powered Features** - `@ditacraft` chat participant, AI Quick Fix, AI Completion, map restructuring (Copilot
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0d4e34c8d080` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `af1c8308a435` · [字段定义](../../DATASET.md)*

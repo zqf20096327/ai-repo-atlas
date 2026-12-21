@@ -2,9 +2,9 @@
 
 ⭐ 18 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/sergiomorapardo/StochasticAITechniquesClass) · [官网](https://sergiomorapardo.github.io/StochasticAITechniquesClass/) · 组织维护
 
-**大学课程资料库：AI 统计模型与随机过程教学（西语）**
+**大学课程资料库：统计模型与随机过程求解预测/分类问题**
 
-哈维里亚纳大学（Pontificia Universidad Javeriana）'人工智能随机技术'课程的教学材料仓库：涵盖 PCA 降维、线性/逻辑回归预测、贝叶斯分类、马尔可夫链与蒙特卡洛模拟等主题。内容按 6 周课程表组织，每周配 Notebook 讲义与练习，含三次测验、两次工作坊与一次黑客松的评估方案，并附分类参考书目。运行环境为 Python >= 3.7，依赖 Numpy、Pandas、Scikit-learn、Matplotlib 等库，README 提及可用 Anaconda 安装。
+哈维里亚纳大学（Javeriana）'Técnicas Estocásticas de IA' 课程的教材仓库，由三位授课教师维护。内容覆盖 PCA 降维、线性/逻辑回归、贝叶斯分类模型、马尔可夫链与蒙特卡洛模拟等主题，按 6 周课表组织为 notebook 讲义与练习。考核包括两个工作坊（各 24%）、测验、信息图与黑客马拉松（40%）。依赖 Python ≥3.7 与 Numpy、Pandas、Scikit-learn 等库，推荐通过 Anaconda 安装。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 PCA、回归预测、贝叶斯分类、马尔可夫链与蒙特卡洛模拟
-- 按 6 周课程表组织的 Notebook 讲义与练习
-- 附统计学习与马尔可夫过程方向的分类参考书目
+- 覆盖 PCA、回归、贝叶斯分类、马尔可夫链与蒙特卡洛模拟的课程内容
+- 按周组织的 notebook 讲义与练习（6 周/13 个讲义）
+- 各工作坊包含三轮反馈机制（自动初评、修改指导、教师终评）
+- 期末黑客马拉松占比 40%，另附往届支持材料
 
 ## 适用场景
 
-- 按周次自学统计学习与随机过程基础
-- 查找 PCA、回归、贝叶斯分类、马尔可夫链的教学 Notebook
-- 参考课程评估设计与书目列表
+- 学习用统计模型与随机过程解决预测与分类问题
+- 按课程进度完成 notebook 练习与工作坊
+- 准备参与课程期末分析问题黑客马拉松
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: En esta asignatura se van a presentar los conceptos básicos para la aplicación de **modelos estadísticos** y **proc
-> L65: |Fecha|Sesión|Notebooks/Presentaciones|Ejercicios / Entregables|
+> L14: En esta asignatura se van a presentar los conceptos básicos para la aplicación de **modelos estadísticos** y **proc
+> L18: ## Contenidos Principales
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `f4563a8b3fb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3beae682d9f6` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,45 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
 
-**硬件工程师的 EasyEDA Pro AI 审图工具：AI 读原理图做审查与编辑**
+**让 AI 助手离线审查 EasyEDA Pro 原理图/PCB 并安全落地修改**
 
-面向硬件工程师的 agent harness，让 Claude Code、DeepSeek、Kimi Code 等 AI 助手以结构化数据（元件/网络/引脚）读取 EasyEDA Pro 工程，而非截图。提供四类能力：审查（ERC/DRC、23 条设计规则、数据手册门控、画布标记）、经预览→授权→回读流程的本地编辑、Gerber/贴片/BOM 一键导出、以及离线绘图编译器。架构三层均在本地运行，不经过云端；编辑后自动回读复检。当前仅支持 Windows 与指定 EasyEDA Pro 版本，KiCad 平台处于计划阶段。
+boardwise 是面向 EasyEDA Pro（及部分 KiCad）的 AI 助手 harness：把元件、引脚、网络等设计文件内容提供给 Claude Code、Codex、Kimi Code 等编码代理，供其执行离线原理图审查（23 条设计规则、数据手册缺口检查）、电源路径追踪、审查后本地修改（预览→授权→回读→复审），并支持一键导出 Gerber/贴片/BOM 和从电路意图编译图纸。三层架构全部本地运行、不经云端；作者明示部分能力尚处开发阶段，未覆盖 DRC 清理与生产签核。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- AI 助手读取元件/网络/引脚结构化数据而非截图进行审查
-- 编辑采用预览→授权→回读→复检流程，未经批准不改动
-- 全本地三层架构，数据不经过云端
-- export-fab 一次写出 Gerber、贴片与 BOM
+- 23 条设计规则审查与数据手册缺口报告，离线运行示例无需编辑器
+- 审查到本地修改流程：预览→授权→回读→复审确认问题消除
+- 电路意图编译为可读图纸（分压/RC/LDO 等），拒绝错误连线
+- 标注评估集签名切分为调优/验收两堆，验收堆不泄漏进评分
 
 ## 适用场景
 
-- 让 AI 助手对原理图做设计规则审查并标注问题位置
-- 在授权确认后由 AI 执行局部电路修改并复检
-- 从 EasyEDA Pro 工程一次性导出生产文件
-- 离线绘制分压/RC/LDO 等模块电路页
+- 用 Claude Code 等代理对 EasyEDA Pro 项目做离线原理图审查
+- 追踪保险丝到负载的供电路径并估算压降与损耗
+- 让 AI 提出修改预览、人工批准后写回编辑器并复审
+- 一键导出 Gerber、贴片与 BOM 制造包
 
 ## 场景标签
 
- · 领域:EDA/硬件设计工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: An agent harness for hardware engineers.
-> L10: It lets an AI assistant (Claude Code, DeepSeek, Kimi Code — any of them)
-> L113: Three layers, all on your own machine — nothing goes through a cloud:
+> L11: Boardwise gives coding agents such as Claude Code, Codex and Kimi Code access
+> L175: Three layers, all on your own machine — nothing goes through a cloud:
+> L178: AI assistant
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `c31f9d6698bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b279a4cd1d94` · [字段定义](../../DATASET.md)*

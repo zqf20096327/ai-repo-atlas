@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
 
-**本地视频阅读工具：生成带时间戳文字稿与关键帧**
+**本地视频转文字稿+关键帧的 Web UI 工具，供 AI 与人阅读视频**
 
-把 B 站视频（链接/本地文件/客户端缓存）在本机处理成带时间戳的文字稿、关键帧与可导出 PDF。机制上用本地 Whisper 语音转写（tiny/small/medium 三档，首次联网下载权重）与 ffmpeg 抽帧，产物含 TXT/SRT/JSON 与结构化数据。面向不想把音视频数据传出本机的用户：只监听 127.0.0.1，不调用云端音视频 API。仅支持 Windows + Python 3.10+，可通过 setup.py 安装；另保留 SKILL.md Agent 工作流与 watch.py 命令行。
+在本机将 B 站视频链接、本地文件或客户端缓存处理成带逐句时间戳的文字稿与关键帧，并自动导出 PDF。文字稿由本地 Whisper 模型转写（tiny/small/medium 三档），抽帧基于 ffmpeg，支持目标帧数、自定义间隔、关键字定位补帧与相似帧去重。Web UI 仅监听 127.0.0.1，另保留 watch.py 命令行与 SKILL.md Agent 工作流。要求 Windows + Python 3.10+，首次安装需联网下载依赖与模型权重；N 卡可通过 CUDA 提速，模型权重首次使用需联网下载。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- faster-whisper 本地转写，三档模型，TXT/SRT/JSON 全出
-- ffmpeg 抽帧，带时间戳关键帧、去重与 PDF 自动导出
-- 关键字定位关键帧：回归文字稿命中时刻定向补帧
-- 支持 B 站链接/本地文件/缓存目录三种来源与批量任务
+- 本地 Whisper 三档模型转写，输出 TXT/SRT/JSON
+- ffmpeg 抽帧：目标帧数 1–3000、间隔 0.5–600 秒、关键字定位补帧
+- 关键帧去重与自动 PDF 导出（每页 1/2/6 帧版式）
+- watch.py 命令行与 SKILL.md Agent 工作流与 Web UI 共存
 
 ## 适用场景
 
-- 把 B 站视频离线转成可检索的文字稿
-- 给 AI 工作流提供带 t=MM:SS 时间戳的视频素材
-- 批量生成长视频的关键帧图解 PDF
+- 把一小时的视频离线转成带时间戳的文字稿和关键帧
+- 给本地 AI agent 提供视频阅读能力
+- 按关键字回到视频对应时刻截取画面
+- 生成图解讲义式的 PDF 笔记
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: 把 B站视频（链接 / 本地文件 / 客户端缓存）在本机处理成**带时间戳的文字稿 + 关键帧 + 可导出的 PDF**。浏览器里点按钮即可完成，**不需要 AI Agent，数据不出机**。
-> L22: - **文字稿**：本地 Whisper 语音转写，带逐句时间戳；转写模型三档可选（快速 tiny / 均衡 small / 精准 medium，仅影响文字稿质量），TXT / SRT / JSON 全出
-> L29: - **本地与隐私**：只监听 127.0.0.1，不调用云端音视频 API，URL 凭据全程脱敏；有 N 卡转写提速 10～50 倍
+> L25: - **文字稿**：本地 Whisper 语音转写，带逐句时间戳；转写模型三档可选（快速 tiny / 均衡 small / 精准 medium，仅影响文字稿质量），TXT / SRT / JSON 全出
+> L34: *Give any AI agent the ability to truly watch videos — local media preprocessing, zero external audio/video APIs. O
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `9d6d23782706` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f60ebd2dc43a` · [字段定义](../../DATASET.md)*

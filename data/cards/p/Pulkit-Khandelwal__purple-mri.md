@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Pulkit-Khandelwal/purple-mri) · [官网](https://purple-mri.readthedocs.io) · 组织维护
 
-**死后人脑高分辨 MRI 的分割、皮层重建与分区分析工具包**
+**离体人脑 MRI 分割、皮层重建与分区分析工具包**
 
-面向高分辨率死后人脑 MRI 的开源处理工具包，提供 DL 分割、组织清理与合并、皮层表面重建、图谱投射与七种图谱合并及群体分析。提供三种运行路径：ITK-SNAP 远程分布式分割服务、Python CLI + Docker、直接 Docker/Singularity；容器镜像内置训练模型、FreeSurfer、Convert3D 与图谱资源。推理需 Linux Docker 主机与 NVIDIA GPU，表面与图谱处理需 FreeSurfer 许可证；按被试、对比度与半球分批处理。
+面向高分辨率死后人脑 MRI 的开源处理工具包，提供深度学习分割、组织清理合并、皮层重建、图谱投影与七种图谱合并及群体分析。提供三种运行路径：ITK-SNAP 远程分布式分割服务（无需本地 Docker 或 GPU）、Python CLI 调 Docker 容器、直接 Docker/Singularity。容器内置训练模型、FreeSurfer、Convert3D 与图谱资源；深度学习推理需 NVIDIA GPU 与 FreeSurfer 许可证。以 PyPI 包发布 Python 启动器，支持 --resume、--dry-run 与分阶段运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- DL 分割保留 MTL 与皮层下结构（WM 107、皮层 GM 101）
-- 输出 DKT、Destrieux、Glasser、Schaefer400、Economo、Julich、Brainnetome 七种图谱合并
-- 支持 --resume 断点续跑、--dry-run 与容器输入/模型预检
-- 提供 Singularity SIF 镜像与 ITK-SNAP 远程分割服务（无需本地 Docker/GPU）
+- DL 分割、皮层重建、图谱投影与 DKT/Destrieux/Glasser 等 7 种最终图谱合并
+- 三种运行路径：ITK-SNAP 远程服务、Python CLI + Docker、Singularity/Apptainer
+- 可选输出：概率图、分割彩色 MP4 视频、皮层深度（体素/表面两种）
+- 支持 --resume 断点续跑与 --preflight-only 输入/模型预检
 
 ## 适用场景
 
-- 对 7T 死后人脑 MRI 做分割与皮层分区
-- 神经退行性疾病研究中做结构与病理关联的定量分析
-- 构建群体模板并进行基于表面或体素的群体分析
-- 婴幼儿脑 MRI 的皮层重建与 M-CRIB-S 映射
+- 对 7T 离体脑 MRI 做分割与皮层分区以研究神经退行性病变
+- 通过 ITK-SNAP 远程服务在无本地 GPU 的机器上完成分割
+- 构建人群模板并做基于表面或体素的群体分析
+- 婴儿脑重建与 M-CRIB-S 映射工作流
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L4: Open source toolkit for surface reconstruction, segmentation, parcellation, registration and group-wise analysis for
-> L41: The full command performs DL segmentation, tissue cleanup and merging, cortical
+> L21: |Python CLI with Docker|Python 3.9+, Docker, and GPU access for DL|Installation and quick start|
+> L27: The Python package supplies the launcher. Use a Linux Docker host with NVIDIA GPU
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `68ba6d70863c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7744e179eb14` · [字段定义](../../DATASET.md)*

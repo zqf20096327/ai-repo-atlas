@@ -1,10 +1,10 @@
 # dPeluChe/trs
 
-⭐ 18 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dPeluChe/trs) · [官网](https://usetrs.dev) · 个人维护
 
-**压缩终端输出以降低 AI 编程 agent 的 token 消耗**
+**压缩终端命令输出以降低 AI coding agent token 消耗的 CLI**
 
-用 Rust 编写的原生二进制：在命令前加 `trs` 或通过 `trs init` 把钩子接入 AI 编程工具，解析命令输出并生成面向人类与 LLM 的紧凑版本。为 git、cargo、pytest、docker 等多类命令提供专用解析器，其余命令做空白与 ANSI 清理（节省 2-16%）。端到端支持 16 种 AI agent，另含 output-saver（压缩 agent 回复）、ingest（生成预算感知的仓库摘要）、audit-docs 等配套工具。提供六种输出格式与 JSON/CSV 等结构化选项。
+trs 是一个 Rust 编写的命令行工具：在任何命令前加 `trs` 前缀（或通过 `trs init` 接入 AI agent），它解析命令输出并生成精简版本，供人与 LLM 共同阅读。对 git、cargo、npm、pytest 等提供专用解析器，无解析器的命令仅做空白与 ANSI 清理。通过 hook 接入 18 个 AI coding agent，附带四个互补工具：rewrite（输入压缩）、output-saver（输出规则块）、audit-docs、ingest（预算感知的仓库摘要）。破坏性命令与交互式程序不做改写。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 16 种 AI agent 端到端钩子接入（Claude Code、Cursor、Gemini CLI、Codex CLI 等）
-- git/cargo/pytest/docker 等多类命令的专用输出解析器与链式改写
-- `trs ingest` 生成预算感知、增量更新的仓库 Markdown 摘要
-- `trs output-saver` 向各 agent 全局配置安装压缩回复的规则块
+- 对 git/cargo/npm/pytest 等提供专用输出解析器，六种输出格式（compact/JSON/CSV/TSV/agent/raw）
+- 通过 programmatic hook/plugin/rules 三种方式接入 18 个 AI coding agent
+- trs ingest 生成预算感知、增量更新的仓库 Markdown 摘要
+- 安全机制：不改写破坏性命令、交互式程序与 shell 内建命令
 
 ## 适用场景
 
-- 给 AI 编程 agent 的每次工具调用输出做压缩以减少 token 开销
-- 把整个代码库生成紧凑摘要喂给 agent 上下文
-- 在 CI 或脚本中用 `trs --json` 获取结构化命令输出
+- 降低 AI coding agent 会话中命令输出的 token 开销
+- 让 Claude Code / Codex CLI 等工具读到的终端输出更紧凑
+- 生成可粘贴进 agent 上下文的仓库结构摘要
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 基础设施
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L24: Prefix any command with `trs` (or let `trs init` wire it into your AI tool for you). The binary spawns your command
-> L71: Sixteen agents supported end-to-end. Programmatic hook for Claude Code, Gemini CLI, Cursor, OpenCode, Kilo Code, Pi
-> L182: - `trs rewrite`: input compression on every AI-agent tool call.
+> L71: Eighteen agents supported end-to-end. Programmatic hook for Claude Code, Gemini CLI, Grok Build app (formerly Curso
+> L199: - `trs rewrite`: input compression on every AI-agent tool call.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `d0db0869ba50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3e033a1b530f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
 
-**Web/Discord/Teams 控制台，并行调度 Claude Code、Codex 与本地模型等多个编码 agent**
+**统一控制台与多前端，并行运行和监督多个编码 agent**
 
-以 Python 编写的 relay 服务，把 Claude Code、OpenAI Codex、本地模型、pi CLI 和 AG-UI agent 作为子进程驱动，提供 Web 控制台、Discord 和 Microsoft Teams 三种前端。机制包括：manager agent 委派子 agent 的多 agent 编排、按会话切换后端并移交对话记录、git worktree 隔离与会话注册表避免并行冲突、5 小时/每周配额计量，以及 passkeys/Entra ID/OIDC 登录。控制台默认关闭，需设置 CCDB_CONSOLE_PORT 才监听。
+Ebi Agent Chat Relay 是一个编码 agent 编排中继：以子进程方式驱动 Claude Code、OpenAI Codex、本地模型、pi CLI 与 AG-UI agent 的官方 CLI，通过 Web 控制台、Discord、Microsoft Teams 等前端对话。核心机制包括 manager/child 委派（强模型分解任务、便宜模型执行）、按会话的 git worktree 隔离与会话注册表防止并行冲突、会话切换时转交对话转录、quota 与上下文用量显示。要求 Python 3.12+；控制台默认强制认证（passkeys/OIDC）。用户使用已有订阅登录，中继不经手 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 以子进程驱动官方 CLI，用户自带登录，relay 不经手 API key
-- manager/worker 委派：强模型分解任务、廉价模型执行，含配额计量
-- 每个会话独立 git worktree + AI Lounge 意图声明 + 资源认领机制
-- 一个进程同时服务 Web 控制台、Discord、Teams 多前端
+- 以子进程驱动官方 agent CLI，切换会话时转交对话转录而非重启
+- manager agent 委派子 agent，支持按模型分配与配额分摊
+- 每会话独立 git worktree 隔离与会话注册表/AI Lounge 协调机制
+- Web 控制台、Discord、Teams 多前端，同一进程可同时服务
 
 ## 适用场景
 
-- 在同一界面并行监管多个编码 agent 会话
-- 用订阅额度跑管理 agent、本地模型跑执行任务
-- 在 Teams 组织租户或 Discord 服务器里接入编码 agent
+- 在一个界面里并行监督多个 Claude Code / Codex 会话
+- 让强模型管理任务、把执行交给便宜或包月的模型
+- 把 agent 接入团队已有的 Discord 或 Microsoft 365 租户
+- 多个 agent 同时改动同一仓库时避免工作互相覆盖
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **One cockpit for all your coding agents.** Run Claude Code, OpenAI Codex, local models, pi and
-> L125: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
-> L172: Each conversation is an isolated, persistent agent session. The relay injects coordination into
+> L132: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
+> L149: Not every task needs your most expensive model. The relay lets you decide **which model thinks and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2fb790abc38a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dad805f3c287` · [字段定义](../../DATASET.md)*

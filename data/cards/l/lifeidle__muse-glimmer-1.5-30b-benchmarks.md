@@ -2,9 +2,9 @@
 
 ⭐ 33 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
-**Muse Glimmer 1.5 30B 本地部署实测数据集：按显存/量化/引擎选型**
+**Muse Glimmer 1.5 30B 本地推理的跨硬件量化基准数据集**
 
-收录 Muse Glimmer 1.5 30B 模型的公开实测数据（50 条），按「量化档 × 硬件显存档 × 推理引擎」三维交叉组织，覆盖 llama.cpp / vLLM / MLX / muse-inference / SGLang 等引擎在 RTX 5090、2×3090、Apple M5 等平台的解码速度与质量数据，含 Unsloth 逐档量化保真度表与交互式选型图表。面向想在 24GB 级本地硬件上部署该模型的用户；数据带来源署名，接受社区 Issue/PR 补充实测，仓库本身是数据与图表集合，不含可运行程序。
+面向本地部署者收集的开源基准矩阵：围绕 Meta 的 Muse Glimmer 1.5 30B 模型，汇总 75 条运行记录（68 条社区一手、7 条官方/机构），每条按硬件/显存、量化格式、推理引擎三维打标，覆盖 NVIDIA、Apple、AMD、Intel Arc、Ascend NPU、Google TPU 等平台与 llama.cpp、vLLM、MLX 等引擎。README 以分层路线表（16GB/24GB/32GB/48GB+ 等）组织数据，每行标注来源与 #id，完整逐条数据另存于 BENCHMARKS.md 与 data.json，并提供在线 4D 选择器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 50 条实测按显存档位 × 引擎族 × 量化族三维交叉索引
-- Unsloth UD v3.1 13 档量化保真度表与 QAT 精确转换分析
-- 提供在线四维选型矩阵与离线交互图表
-- 社区实测开放收录，数据逐条标注来源
+- 75 条逐条溯源的运行数据，每条带硬件×量化×引擎三维标签
+- 覆盖 NVIDIA/Apple/AMD/Intel Arc/Ascend NPU/TPU 多平台
+- 按显存层级给出推荐路线表（16GB 到 48GB+ 与 Mac 统一内存）
+- 提供在线 4D 矩阵选择器与 per-run 数据文件
 
 ## 适用场景
 
-- 24GB 显卡上为该模型选量化档和上下文方案
-- 对比 llama.cpp / vLLM / MLX / muse-inference 在同一模型上的实测表现
-- 按显存档位查找可复现的启动参数与 KV 量化配置
+- 根据我的显存大小查找该模型可用的量化与引擎组合
+- 对比不同本地推理引擎在相同硬件上的解码速度
+- 查阅某条具体运行配置的上下文长度与内存条件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Muse Glimmer 1.5 30B 实测矩阵：量化 × 硬件 × 引擎
-> L31: > 本仓记录 Muse Glimmer 1.5 的「量化 × 硬件 × 引擎」公开实测，方法与姊妹仓 `lifeidle/qwen4-35b-a3b-benchmarks`、`lifeidle/mistral-5-nano-nem
-> L125: > 本仓库收集公开来源的实测：量化档位、硬件、引擎三维交叉下的速度与质量。完整数据与来源见 BENCHMARKS.md。
+> L1: # Muse Glimmer 1.5 30B Benchmark Matrix: Quantization x Hardware x Engine
+> L21: > 75 runs (68 community/first-hand, 7 official/institutional); each carries three tags L1 hardware/VRAM x L2 quanti
+> L25: > Public "quant x hardware x engine" benchmarks for Muse Glimmer 1.5, using the same method as sister repos `lifeid
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a7ee12792973` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a5b17c0d689b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mhajder/ghostfolio-mcp) · [官网](https://pypi.org/project/ghostfolio-mcp/) · 个人维护
 
-**让 AI agent 读写 Ghostfolio 投资组合数据的 MCP 服务器**
+**面向 AI agent 的 Ghostfolio 投资组合 MCP 服务器**
 
-基于 Python 的 Model Context Protocol 服务器，通过约 30 个工具暴露 Ghostfolio 的投资组合数据与操作：绩效与持仓查询、股息与现金流、账户与余额管理、交易增删改、基准对比、自选清单、行情与符号检索、汇率查询、交易导入导出等。安全机制包括只读模式、按标签禁用工具分类、速率限制、Bearer/OIDC/OAuth 认证，以及面向大型工具目录的 BM25/正则工具搜索。通过 PyPI、源码或 Docker 安装，需可访问的 Ghostfolio 实例与 API token。
+基于 Python 的 Model Context Protocol 服务器，为开源财富管理工具 Ghostfolio 提供可编程访问接口。暴露 40 余个工具：账户管理、交易活动增删改、组合绩效与持仓查询、股息、基准对比、观察清单、汇率、行情数据、符号检索、资产档案及批量交易导入导出。支持只读模式限制全部写操作、按标签禁用工具类别、速率限制、Bearer/OIDC-OAuth 认证、可选 Sentry 监控，以及面向大工具集的 tool-search（bm25/regex）。前置要求 Ghostfolio 实例地址与 API token。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖账户、交易、持仓、股息、基准、自选清单、汇率、行情等约 30 个 MCP 工具
-- 只读模式与按标签禁用工具分类控制写操作风险
-- Bearer token 或 OIDC/OAuth 认证，支持速率限制与审计日志
-- 可选 Sentry 监控与 FastMCP 工具搜索（bm25/regex）
+- 40+ MCP 工具覆盖组合查询、交易管理与数据导入导出
+- 只读模式与按标签禁用工具类别的细粒度安全控制
+- Bearer token 或 OIDC/OAuth 认证，支持速率限制
+- FastMCP tool-search 缩减大工具目录的提示词体积
 
 ## 适用场景
 
-- 在 Claude 等 MCP 客户端中用自然语言查询和分析我的 Ghostfolio 投资组合
-- 让 AI agent 帮我批量导入交易和更新持仓记录
-- 以只读模式让 AI 生成组合绩效报告而不改动数据
+- 让 AI 助手查询和分析我的 Ghostfolio 投资组合绩效
+- 通过对话批量导入历史交易并管理账户
+- 以只读模式安全地把组合数据接入自动化看板
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: **Let AI agents analyze and manage your Ghostfolio investment portfolio**
 > L15: Ghostfolio MCP Server is a Python-based Model Context Protocol (MCP) server designed to provide advanced, programma
-> L46: - Bearer token or OIDC/OAuth authentication for HTTP transports
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e9b00c2bc3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5803cff07d53` · [字段定义](../../DATASET.md)*

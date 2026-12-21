@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/langfuse/terraform-provider-langfuse) · [官网](https://langfuse.com/) · 组织维护
 
-**用 Terraform 管理 Langfuse 组织/项目/API密钥/LLM连接的 Provider**
+**用 Terraform 以 IaC 方式管理 Langfuse 组织、项目与密钥**
 
-社区维护的 Terraform Provider，以基础设施即代码方式管理 Langfuse（开源 LLM 工程平台）的组织、项目、组织与项目级 API 密钥、成员关系及 LLM API 连接。要求 Terraform >= 1.5，开发需 Go >= 1.24；管理组织与组织 API 密钥时需自托管实例并持 Enterprise Edition 许可，云端实例不支持这两类资源。LLM 连接资源支持 OpenAI、Bedrock、Azure、Vertex AI 等适配器并按 provider 名做 upsert。
+社区维护的 Terraform Provider（Beta），通过声明式配置管理 Langfuse 平台资源：组织、项目、组织/项目 API 密钥、成员角色（含 SCIM 自动建用户）、LLM 连接（OpenAI、Bedrock、Azure、Vertex AI 等适配器）及 LLM-as-a-judge/代码评估器规则。面向使用 Infrastructure as Code 管理 Langfuse 的 DevOps 与平台工程师。部分资源（组织及其 API 密钥）依赖带 Enterprise Edition 许可证的自托管实例，Cloud 上不可用；支持 Terraform Registry 安装与本地开发构建。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 组织/项目/成员/API 密钥 6 类 Terraform 资源
-- LLM 连接管理：6 种适配器（anthropic/openai/azure/bedrock/google-vertex-ai/google-ai-studio）
-- 成员资源经 SCIM 端点自动创建用户并管理角色
-- 支持 SSH 隧道/端口转发场景的 tls_server_name 证书校验
+- 以 IaC 声明式管理组织、项目、API 密钥与成员角色
+- 管理 LLM 连接，支持 openai/azure/bedrock/google-vertex-ai/anthropic 等适配器
+- 成员资源通过 SCIM 端点自动创建不存在的用户
+- 组织级资源需自托管 Enterprise Edition 实例的 Instance Management API
 
 ## 适用场景
 
-- 用 Terraform 声明式管理 Langfuse 多组织/多项目配置
-- 把 LLM API 连接（含密钥）纳入 IaC 流程统一配置
-- 批量管理团队成员的组织与项目角色
+- 用 Terraform 代码统一管理多个 Langfuse 项目与 API 密钥
+- 批量配置团队成员的组织/项目角色
+- 以代码方式维护各项目的 LLM API 连接配置
 
 ## 场景标签
 
- · 领域:LLM 基础设施/IaC
+ · 领域:LLM 基础设施/DevOps 工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `5637a667c11f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e382245a8a37` · [字段定义](../../DATASET.md)*

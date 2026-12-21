@@ -2,9 +2,9 @@
 
 ⭐ 26 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rxmna8502/vybe-intelligence-vault) · [官网](https://rxmna8502.github.io/vybe-intelligence-vault/) · 个人维护
 
-**面向 AI 工程开发者的自更新资源库：收录 agents/RAG/MCP 知识节点**
+**面向 AI 工程师的自动更新知识库：索引 Agent/RAG/MCP 资源**
 
-自称自动化更新的 AI 工程知识库，持续监控 ArXiv、HuggingFace、GitHub 等来源，提取架构模式并生成知识节点，按 AI Agents、RAG、MCP、推理与运维、研究论文等目录组织。提供 npx 形式的 CLI（sync/search/audit/matrix），可向 .cursorrules、AGENT.md 等注入约束；并提供 MCP server 配置接入 Claude Desktop 与 Cursor。附带 8 个七天学习蓝图与 6 套生产栈方案，以及自称的 VRS 复现性审计流程。
+一个自更新的开源知识库，按 4 小时节奏收割并索引经模式校验的 AI Agent、RAG 架构、MCP 工具、开源权重模型与研究文献，含 5 万余条 canonical 节点（SQLite FTS5 索引）。数据与执行分离：本仓库只存 Markdown 节点与蓝图，收割、校验与查询核心在 vybe-engine。提供 npx vybe-vault sync 将 300 条栈规则注入 .cursorrules/AGENT.md/.windsurfrules，并可通过 MCP Server 接入 Claude Desktop、Cursor、Windsurf，或用 Python FastMCP 适配器查询同一数据库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 npx vybe-vault 提供 sync/search/audit/matrix 等 CLI 命令
-- 提供 MCP server 配置，可接入 Claude Desktop 与 Cursor
-- 知识节点按 Agents/RAG/MCP/推理运维/研究五类目录组织
-- 附带 8 个 7 天工程蓝图与 6 套生产栈方案
+- 每 4 小时增量收割，JSON Schema 2020-12 门禁校验与 SHA-256 去重
+- npx vybe-vault sync 将 300 条栈规则注入 .cursorrules/AGENT.md/.windsurfrules
+- 零安装 MCP 集成（Node 与 Python FastMCP 适配器共享同一 SQLite FTS5 查询核心）
+- 含 8 个 7 天冲刺与 6 个生产栈蓝图
 
 ## 适用场景
 
-- 为 AI agent 与 RAG 项目查找已收录的架构模式与工具
-- 把知识库作为 MCP 数据源接入 IDE 或桌面助手
-- 按 7 天蓝图规划 AI 工程学习路线
+- 为 Cursor/Claude Desktop 等 IDE 与客户端注入经过校验的 AI 架构知识
+- 检索 AI Agent、RAG、MCP 工具的经去重整理资源
+- 按 7 天冲刺蓝图学习 AI 工程（Agent/RAG/LLMOps 等）
+- 提交自己的 AI 工具或技能进入索引
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L4:  A living, self-synthesizing intelligence engine indexing the frontier of AI Agents, RAG Architectures, MCP Tooling,
-> L192: ├── bin/                        # Zero-dependency Node.js CLI & MCP stdio server
+> L6:  A living, self-updating intelligence vault indexing verified AI Agents, RAG Architectures, MCP Tooling, Open-Weight
+> L31: *Detects your local stack (Node/TypeScript, Python, Next.js, LangGraph, vLLM, FastMCP, etc.), fetches only the ligh
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3b964eef00b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `23af06406477` · [字段定义](../../DATASET.md)*

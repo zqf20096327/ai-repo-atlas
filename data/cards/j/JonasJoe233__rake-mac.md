@@ -1,10 +1,10 @@
 # JonasJoe233/rake-mac
 
-⭐ 19 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JonasJoe233/rake-mac) · [官网](https://jonasjoe233.github.io/rake-mac/) · 个人维护
+⭐ 19 · Swift · MIT · 推送 2026-12-01 · [GitHub](https://github.com/JonasJoe233/rake-mac) · [官网](https://jonasjoe233.github.io/rake-mac/) · 个人维护 · 中文 README
 
-**macOS 磁盘清理工具：绘制磁盘地图并安全删除缓存**
+**macOS 磁盘可视化清理工具：看清空间去向再确认删除**
 
-Rake 是一款离线运行的 macOS 磁盘空间分析与清理工具：将整个磁盘绘制为一张地图展示空间占用，标记可安全清理的部分，用户勾选确认后才执行删除，删除项进入废纸篓。定位为 AI agent 用户场景——AI 代理因沙箱限制无法清理沙箱外文件，Rake 作为人工确认的清理手段。提供 Rake.dmg 安装包（macOS 13+，支持 Apple silicon 与 Intel）与终端安装脚本，源码构建需 Swift 工具链。MIT 许可，未签名证书首次打开需手动放行。
+Rake 将整块磁盘绘制成一张可视化地图，展示空间被谁占用，标记可安全清理的项（如缓存），用户勾选并核对精确清单后才会执行删除，未确认前不移动任何文件；iCloud 云盘、照片、钥匙串与备份被排除在外，非缓存项先移入废纸篓。提供 Rake.dmg（Apple 芯片与 Intel 通用）和终端安装脚本，支持 macOS 13+，可离线使用；未使用付费开发者证书签名，首次打开需手动放行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rake 是一款离线运行的 macOS 磁盘空间分析与清理工具：将整�
 
 ## 能力要点
 
-- 磁盘整体地图可视化与空间占用分析
-- 仅删除用户确认的条目，其余进废纸篓
-- iCloud Drive、照片、钥匙串与备份不受触碰
-- 完全离线运行，MIT 开源
+- 整盘可视化地图展示空间占用
+- 删除前展示精确清单并需用户确认
+- iCloud 云盘、照片、钥匙串与备份永不动
+- 支持 dmg 安装、终端脚本安装与源码构建
 
 ## 适用场景
 
-- 清理 AI agent 与开发产生的缓存占用磁盘空间
-- 查找并确认可安全删除的大文件与缓存
-- 在离线环境下清理 Mac 存储空间
+- 排查 Mac 磁盘莫名被占满的原因
+- 清理缓存并核实删除清单后释放空间
+- 不想让未确认的删除操作直接执行
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Rake 是一款离线运行的 macOS 磁盘空间分析与清理工具：将整�
 
 ## 证据(README 行号)
 
-> L15: Rake draws your whole disk as one map, so you see what is taking the space.
-> L13: - You asked your AI agent to clean up. It can't touch files outside its sandbox.
+> L25: Rake draws your whole disk as one map, so you see what is taking the space.
+> L26: It marks what is safe, shows the exact list, and moves nothing until you confirm.
+> L22: - You asked your AI agent to clean up. It can't touch files outside its sandbox.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8e4cc0e8e8b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ed4ba8994d99` · [字段定义](../../DATASET.md)*

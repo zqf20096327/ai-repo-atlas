@@ -2,9 +2,9 @@
 
 ⭐ 19 · 推送 2026-11-14 · [GitHub](https://github.com/crow-hq/crow-desktop) · 组织维护
 
-**桌面应用：把电脑里的文档整理成可对话的 Markdown 知识库**
+**把本地文档变成可对话的 Markdown 知识库的桌面应用**
 
-面向不用终端的普通用户的免费跨平台桌面应用（macOS/Windows/Linux）。自动发现电脑中的 PDF、Word、幻灯片、表格等文档，通过 OpenRouter 上的 LLM 将每份文档摘要为按主题归档并互链的 Markdown 笔记，形成可持续更新的 wiki；回答问题并引用所依据的笔记。笔记以 Google Open Knowledge Format 存储，可在 Obsidian 中打开。需自备 OpenRouter 账户按用量付费，支持支出上限；无 OCR，扫描版 PDF 跳过。另可通过 MCP 接入 Claude、Claude Code、ChatGPT、Codex 作为其记忆。
+Crow 是一款跨平台桌面应用，扫描用户指定文件夹中的 PDF、Word、幻灯片、表格等文档，将其整理为按主题分层的 Markdown 笔记 Wiki，并提供引用来源的对话问答；答案附引用笔记并在知识图谱中高亮。Wiki 采用 Open Knowledge Format，可在 Obsidian 或 git 中使用。模型通过 OpenRouter 账户接入，或一键下载本地模型完全离线运行；支持消费限额暂停。另提供 MCP 接入，让 Claude、ChatGPT 等应用读写该 Wiki。安装包未签名，需手动绕过系统警告；不支持 OCR。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自动发现本机文档并归档为互链 Markdown 笔记的 wiki
-- 回答引用来源笔记，并在知识图谱中高亮显示
-- 基于 llm-wiki-v2 的 CROW 架构，用分类器选文件夹而非向量数据库
-- 通过 MCP 为 Claude/Claude Code/ChatGPT/Codex 提供 recall/read_note/remember 能力
+- 自动扫描本地文档并整理为按主题自组织的 Markdown 笔记 Wiki
+- 对话回答附引用笔记，并映射到知识图谱可视化
+- 通过 OpenRouter 使用任意模型，或一键下载本地模型完全离线运行
+- 通过 MCP 把 Wiki 作为 Claude/ChatGPT/Codex 等应用的记忆源
 
 ## 适用场景
 
-- 把电脑里堆积的文档整理成可查阅的知识库
-- 以带引用的方式向自己的文档提问
-- 让 Claude 或 ChatGPT 等应用查询并积累我的笔记
+- 把电脑里堆积的 PDF、表格整理成可对话的知识库
+- 对上千份本地文档提问并获得带出处的回答
+- 不联网使用：本地模型离线整理与问答
+- 让 Claude Code 或 ChatGPT 读取并记录我的个人知识库
 
 ## 场景标签
 
-`文档问答` `知识库管理` `Agent 记忆` · 领域:Agent 开发
+`文档问答` `知识库管理` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  Crow: an AI second brain built from the documents on your computer
 > L15: **Crow is a free desktop app that turns the documents already on your computer into a second brain: a wiki of
-> L30: - **Lets you chat with your documents, with sources.** Answers cite the notes they come from, and those notes light
+> L31: - **Lets you chat with your documents, with sources.** Answers appear as they are written, with the notes they come
+> L43: - **Or runs fully offline, for free (beta).** Choose **On this computer** and one button downloads Crow's local
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e75f926fe1a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9b7d69166bd1` · [字段定义](../../DATASET.md)*

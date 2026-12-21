@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/exasol/mcp-server) · [官网](https://exasol.github.io/mcp-server/main/index.html) · 组织维护
 
-**让 LLM 通过 MCP 访问 Exasol 数据库的服务器**
+**让 LLM 通过 MCP 读取 Exasol 数据库元数据与查询数据**
 
-Exasol 官方维护的 Model Context Protocol 服务器，为 MCP 客户端（如 Claude Desktop）提供两类工具：枚举与描述数据库对象元数据（schema、表、视图、函数、UDF 脚本，支持过滤与关键词搜索），以及执行 SQL 只读查询。要求 Python>=3.11，通过 uv/uvx 安装或临时运行，可用环境变量与 JSON 文件配置，支持本地 stdio 与远程 HTTP 两种部署模式。README 附有授予 AI 代理数据库访问权限的安全风险声明。
+Exasol 官方的 MCP 服务器：向 LLM 提供读取 Exasol 数据库的工具集，包括枚举 schema、表、视图、函数与 UDF 脚本等元数据（带过滤与关键字搜索）、描述对象结构（列/约束/参数）以及执行数据读取 SQL 查询。可本地部署配合 MCP 客户端（如 Claude Desktop），也可作为远程 HTTP 服务器运行，通过环境变量与可选 JSON 文件配置数据库连接，以 Python 包形式分发，要求 Python >= 3.11.5。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Exasol 官方维护的 Model Context Protocol 服务器，为 MCP 客户端（�
 
 ## 能力要点
 
-- 枚举并描述 Exasol 数据库对象元数据（含列、约束、参数）
-- 执行 SQL 数据读取查询
-- 支持本地与远程 HTTP 两种运行模式，可自定义 ASGI 部署
-- 通过环境变量与可选 JSON 文件配置
+- 枚举并过滤数据库对象，支持关键字搜索
+- 描述表、函数、脚本的结构与参数
+- 执行数据读取 SQL 查询
+- 支持本地 MCP 与远程 HTTP 两种运行模式
 
 ## 适用场景
 
-- 在 Claude Desktop 等 MCP 客户端中查询 Exasol 数据库
-- 让 AI 代理读取数据库元数据以了解数据结构
-- 以远程 HTTP 方式部署 MCP 服务器供团队接入
+- 让 Claude Desktop 等 MCP 客户端直接查询 Exasol 数据库
+- 通过 LLM 浏览和检索数据库元数据
+- 远程部署 MCP 服务器供多客户端接入
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Exasol 官方维护的 Model Context Protocol 服务器，为 MCP 客户端（�
 ## 证据(README 行号)
 
 > L3: Provides an LLM access to the Exasol database via MCP tools. Includes the
-> L4: tools for reading the database metadata and executing data reading queries.
+> L117: The MCP server can be deployed either locally, as described above, or as a remote HTTP
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `990d6254bfbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ee338bc0c504` · [字段定义](../../DATASET.md)*

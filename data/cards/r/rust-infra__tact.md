@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rust-infra/tact) · [官网](https://github.com/rust-infra/tact#readme) · 个人维护 · 中文 README
 
-**Rust 编写的终端与桌面 AI 编程 agent，自托管无账号**
+**Rust 编写的终端与桌面 AI 编码 Agent，自托管无账号**
 
-tact 是用 Rust 实现的 AI coding agent，提供终端 TUI（tact-ui）与 GPUI 原生桌面应用（tact-desktop）两种前端。它读取代码库、编辑文件、运行命令、搜索代码并协调子 agent；采用多轮 agent 循环、分层上下文压缩（auto-compact / micro-compact）、持久化会话与本地 SQLite 存储按调用记录 token 用量。支持 MCP 插件、自定义技能、命令 hooks 与工具宏，可通过 ACP 适配器被外部客户端调用。自托管运行时，无托管服务、无账号、无遥测，MIT 许可。安装经 shell/PowerShell 脚本或从源码构建（需 Rust 1.99+，Linux 需 SQLite 构建依赖）。
+tact 是带终端 UI 和原生桌面应用的 AI 编码 Agent：读取代码库、编辑文件、执行命令、搜索代码，并通过子 Agent 协调任务。运行时自托管，无托管服务与账号，流量仅指向用户配置的模型提供商、MCP 服务器和转写服务。关键机制包括分层上下文压缩、持久化 Goals、任务依赖图、本地 SQLite 用量记录、MCP 插件/技能/hooks 管理，以及经 ACP 适配器供外部客户端调用。源码构建需 Rust 1.99+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ tact 是用 Rust 实现的 AI coding agent，提供终端 TUI（tact-ui）与 GP
 
 ## 能力要点
 
-- 终端 TUI 与原生 GPUI 桌面应用共享同一会话运行时
-- 分层上下文压缩（80% auto-compact + micro-compact）与上下文窗口用量计
-- MCP 插件/市场、技能（SKILL.md）、命令 hooks 与子 agent 支持
-- 按调用持久化 token 用量、缓存命中与推理 token 到本地 SQLite
+- 多轮 Agent 循环与子 Agent 协调，编辑文件并执行命令
+- 分层上下文压缩与本地 SQLite 记录每次调用的 token 用量
+- MCP 插件、自定义技能、hooks 与工具宏扩展，命令行管理插件与 MCP 服务器
+- 提供终端 TUI 与基于 GPUI 的 macOS/Windows/Linux 桌面应用，支持中英文界面切换
 
 ## 适用场景
 
-- 在终端里让 AI agent 修改代码、运行命令并管理任务
-- 通过桌面应用或 ACP 客户端驱动同一 agent 会话
-- 在不依赖托管服务的前提下自托管 AI 编程 agent
+- 在终端里让 Agent 读取代码库并完成修改任务
+- 通过 headless 模式或 ACP 协议把 Agent 接入其他客户端
+- 自托管运行编码 Agent，不依赖托管服务与账号
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ tact 是用 Rust 实现的 AI coding agent，提供终端 TUI（tact-ui）与 GP
 ## 证据(README 行号)
 
 > L22: tact is an **AI coding agent with a terminal UI and a native desktop app**. It
-> L23: reads your codebase, understands your intent, and executes. It edits files,
+> L28: - 🏠 **Self-hosted runtime** — Tact has no hosted service and no account. The
+> L31: - 🔓 **MIT licensed** — open source
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `aa912df46199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f958fae62f37` · [字段定义](../../DATASET.md)*

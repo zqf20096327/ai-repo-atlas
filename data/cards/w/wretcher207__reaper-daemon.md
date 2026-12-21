@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
 
-**让 AI agent 通过 MCP 驱动 REAPER 做 DAW 混音的桥接服务**
+**让 AI agent 通过 MCP/文件桥驱动 REAPER 混音的 Lua+Python 工具**
 
-由 Lua 桥接脚本与 Python 工具组成的 REAPER MCP 服务器与文件桥：agent 在文件夹放入 JSON 命令文件，REAPER 内的 Lua 脚本执行并写回结果，核心功能无需网络端口与 REAPER 扩展。支持读取全部插件与参数、以真实单位设置 FX 值、写自动化，verify_change 在改动前后采集音频做响度/频谱/动态测量。每个操作处于 REAPER undo 块内。需 Python 3.10+，核心无 pip 依赖；渲染采集默认关闭，测量需 SWS 扩展。
+REAPER 的 MCP server 与文件桥：agent 在文件夹中写入 JSON 命令文件，REAPER 内的 Lua 脚本执行并写回 JSON 结果，无需网络端口或 REAPER 扩展。支持读取全部插件与参数、以真实单位设置 FX、写自动化、前后音频测量验证（verify_change）、MIDI 与鼓组 DSL、吉他/贝斯 riff 生成。提供 CLI、stdio MCP server 与 Claude plugin（含 7 个技能）三种接入方式。macOS/Windows/Linux，核心桥与 MCP server 无需 pip 包；渲染/采集与测量默认关闭，需显式开启；SWS 扩展仅测量必需。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 文件交换协议：JSON 命令进、结果出，无网络端口与 REAPER 扩展依赖
-- verify_change 在混音动作前后采集并测量响度、频谱与动态
-- 可选 stdio MCP 服务器（reaper_mcp.py）供 Claude Desktop 等 MCP 客户端调用
-- 仓库同时是 Claude 插件，附带 7 个技能（编曲、鼓编程、贝斯/吉他声部等）
+- JSON 文件桥协议：Lua 脚本在 REAPER 内执行命令并写回结果，无网络端口
+- verify_change 采集混音动作前后的音轨并报告音频变化
+- Claude plugin 形式捆绑 7 个技能（编曲、鼓编程、人声化等）
+- 所有操作位于 REAPER undo block，Ctrl+Z 可回退 agent 的改动
 
 ## 适用场景
 
-- 让 Claude 等 agent 读取工程中的插件参数并执行混音调整
-- 用自然语言请求如'人声降 2.5 dB'并通过测量验证改动
-- 通过鼓 DSL 与采样库生成带人性化处理的 MIDI 鼓轨与节奏声部
-- 在 REAPER 内的 Daemon Console 面板做参考曲对比与混音诊断
+- 用 Claude 或其他 MCP 客户端对打开的 REAPER 工程做混音调整
+- 用自然语言查询工程中插件及其参数设置
+- 从音频转写鼓 MIDI 或生成吉他/贝斯/键盘声部
+- 测量响度、频谱与动态以验证混音改动效果
 
 ## 场景标签
 
- · 领域:音频制作/DAW 自动化
+ · 领域:音频工程/音乐制作工具
 
 ## 证据(README 行号)
 
 > L7: Reaper Daemon is a REAPER MCP server and file bridge for driving REAPER from
+> L11: The agent drops a JSON command file in a folder. A Lua script inside REAPER
 > L14: files, and an optional stdio MCP server, `reaper_mcp.py`, exposes the same
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a69086267a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7d343d0b255f` · [字段定义](../../DATASET.md)*

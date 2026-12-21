@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
 
-**AI agent 在 Hyperliquid 上研究、模拟与交易的资源清单**
+**Hyperliquid 上 AI 交易/研究工具的策展清单**
 
-由 Senpi 维护的策展清单，收录 AI agent 在 Hyperliquid 上可调用的资源：现成 agent、AI 助手连接器与插件、MCP 服务器、技能、模拟器、数据源与 SDK，共 108 条，每周复核。每条记录六个标签：license、needs（所需密钥/账户）、funds（谁能动资金）、simulate（无真金测试方式）、live（能否真实下单）、pay（付费方式）。清单另以 JSON（entries.json）提供给 agent 读取，并给出交给 agent 密钥前的安全清单。条目按字母排序，标注维护者自有条目。
+由 Senpi 维护的精选清单，收录 AI agent 在 Hyperliquid 上研究、模拟与交易可用的工具：agent、AI 助手连接器/插件、MCP server、skills、模拟器、数据源与 SDK，共 109 条，每周复审。每条目附六项事实标签（license/needs/funds/simulate/live/pay），按字母排序、不排名、不含付费位；同时提供带标签说明的 JSON 版本供 agent 读取，并附赠钥前的安全建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条目统一记录 license/needs/funds/simulate/live/pay 六个标签
-- 同一清单以 entries.json 形式提供给 agent 直接读取
-- funds 标签区分 none/you/delegated/custodial 资金控制权
-- 提供交给 agent 密钥前的七步安全清单
+- 109 条条目，每条附 license/needs/funds/simulate/live/pay 六项标签
+- 提供 entries.json 机器可读版本，标签均带解释
+- 每组设 Start here 行：免费、无需 key、不接触资金的条目
+- 维护者自家条目标记 maintainer's own，与其它条目同规则收录
 
 ## 适用场景
 
-- 为 AI 助手挑选可接入 Hyperliquid 的 MCP 服务器或技能
-- 评估某个交易 agent 是否触碰资金、能否先用模拟盘测试
-- 构建 Hyperliquid 交易 agent 时查找 SDK 与数据源
+- 为 AI agent 查找 Hyperliquid 交易或行情数据工具
+- 评估某工具由谁可动用资金、是否支持无真钱测试
+- 给 ChatGPT/Claude 等助手挑选 Hyperliquid 连接器或插件
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of what an AI agent can use to research, simulate and trade on Hyperliquid: agents, connectors and pl
-> L9: Last reviewed: 2026-12-08. 108 entries. The list is reviewed weekly.
-> L15: An entry is here because an agent can call it (an MCP server, a skill, an API, a command line, an SDK or a data fil
+> L9: Last reviewed: 2026-12-08. 109 entries. The list is reviewed weekly.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bd4c57921cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `572955d24f07` · [字段定义](../../DATASET.md)*

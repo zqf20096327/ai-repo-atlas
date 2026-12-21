@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 组织维护
 
-**为入侵检测研究生成网络流特征的开源工具**
+**基于 Rust 与 eBPF 的网络流特征提取工具，服务入侵检测研究**
 
-用 Rust 与 eBPF（Aya 框架）构建的工具：从 pcap/pcapng 文件离线重建双向流，或在 Linux 上通过 tc 分类器实时捕获流量，输出逐流特征。提供 7 组特征集（basic/cic/cidds/nfstream/unsw-nb15/rustiflow/custom），rustiflow 集含 203 列（重传、TCP 质量信号等），并支持去除 IP/端口等污染特征。输出 Parquet/CSV/控制台，带 TOML 配置、TUI、早导出与事件环大小计算脚本。发布为 x86_64 Linux 预编译包，实时捕获需 root 或特定 capabilities。
+重建双向网络流并按流提取特征，用于入侵检测研究与数据集生成。支持两种输入：离线读取 pcap/pcapng 文件；Linux 上通过 Aya 构建的 eBPF 分类器实时捕获流量，两种模式写入同一流表。提供 7 组特征集（basic 10 列到 rustiflow 203 列），含 CICFlowMeter、CIDDS、NFStream、UNSW-NB15 风格的兼容投影；输出 Parquet/CSV，支持 TOML 配置、交互式 TUI、早期导出与污染特征剔除。实时捕获仅限 Linux 并需特定 capabilities。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 离线 pcap 与实时 eBPF 两种输入共用同一流表，语义一致
-- 7 组特征集，rustiflow 集含 203 列，支持自定义特征集
-- --drop-contaminant-features 去除 IP/端口等可被模型走捷径的原始标识
-- 支持 Parquet/CSV 输出、确定性排序导出与交互式 TUI
+- 7 组特征集，最大 203 列，含 CICFlowMeter/NFStream/UNSW-NB15 风格投影
+- 离线 pcap 与实时 eBPF 两种模式共用同一流表
+- 输出带类型与特性名的 Snappy 压缩 Parquet，排序导出跨线程数确定性
+- --drop-contaminant-features 剔除 IP/端口等原始标识符
 
 ## 适用场景
 
-- 为入侵检测模型训练生成流级特征数据集
-- 在 Linux 网关或镜像口实时提取流量特征
-- 复现 CICFlowMeter/CIDDS/UNSW-NB15 风格的特征列
-- 对长连接按时间间隔导出累积快照
+- 为入侵检测模型生成训练数据集
+- 离线分析 pcap 抓包文件并导出流特征
+- 在 Linux 网关上实时捕获流量做流级监测
 
 ## 场景标签
 
-`网络安全` `模型训练` · 领域:学习与行业
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: RustiFlow reconstructs bidirectional network flows and extracts per-flow
 > L6: features for intrusion detection research and dataset generation. It reads
-> L161: Realtime capture is Linux-only and needs root or `CAP_BPF`, `CAP_NET_ADMIN` and
+> L46: |`rustiflow`|203|Everything, including TCP quality signals (duplicate ACKs, zero windows, close style), retransmiss
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8d703e70fdb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `f86b7184d57f` · [字段定义](../../DATASET.md)*

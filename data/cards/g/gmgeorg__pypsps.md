@@ -2,9 +2,9 @@
 
 ⭐ 18 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/gmgeorg/pypsps) · 个人维护
 
-**因果深度学习库：用预测状态倾向分层估计观测数据因果效应**
+**给研究者的观测数据因果效应估计深度学习库**
 
-将 Kelly, Kong, Goerg (2022) 提出的 PSPS 因果推断算法实现为 TensorFlow/Keras 的自定义层、损失函数与指标，用于观测（非随机化）数据的处理效应估计。通过中间预测状态分解联合分布，在训练结局模型的同时学习倾向得分分层以保证层内均衡。支持二元/连续/多类处理与多种结局类型，提供模板模型构建器、CausalDataset 封装、ATE 推断与 bootstrap 抽样，附带示例 notebook。
+实现 Kelly、Kong、Goerg (2022) 提出的 PSPS 因果学习算法，通过预测状态表征分解结果与处理的联合分布，估计倾向得分分层并输出 ATE 等因果效应预测。以 tf.keras 自定义层、损失函数与指标实现，兼容 tf.keras API；另提供不依赖 TensorFlow 的 PyTorch 后端（pypsps.torch）。支持二元/连续/多类处理与多种结局类型，内置基准数据集与示例 Notebook。安装需从 GitHub 以 pip 安装并显式选择后端框架。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- PSPS 算法实现为 tf.keras 兼容的自定义层、损失与指标
-- 支持二元/连续/多类处理及单变量/多变量/生存等结局类型
-- 提供 CausalDataset 封装与 Kang-Schafer、LaLonde 等基准数据集
-- 含 ATE 推断、输出拆分与 bootstrap 抽样例程
+- 基于 tf.keras API 的自定义层、指标与因果损失函数
+- 支持二元/连续/多类处理与单变量/多变量/生存等结局类型
+- 提供 TensorFlow 与 PyTorch 双后端（同一模型计算）
+- 内置 CausalDataset API 与 Kang-Schafer、LaLonde 等基准数据集
 
 ## 适用场景
 
-- 在观测数据上估计处理效应（ATE）
-- 用倾向得分分层保证协变量层内均衡的因果建模
-- 复现或扩展 PSPS 算法进行仿真与实证研究
+- 从观测（非随机化）数据估计处理效应 ATE
+- 对剂量-反应曲线做连续估计（含右删失时间-事件数据）
+- 为自定义模拟或真实数据集构建因果学习图
 
 ## 场景标签
 
- · 领域:因果机器学习/统计建模
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L23: *Predictive State Propensity Subclassification* (**PSPS**) is a causal deep
-> L38: (2022) as custom layers, metrics, and causal loss functions. It is fully
+> L24: *Predictive State Propensity Subclassification* (**PSPS**) is a causal deep
+> L38: `pypsps` implements the causal learning algorithm proposed in Kelly, Kong, Goerg
+> L49: PSPS is a general framework for causal learning across any treatment type
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `731b9a1c67b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4bdbdc23959c` · [字段定义](../../DATASET.md)*

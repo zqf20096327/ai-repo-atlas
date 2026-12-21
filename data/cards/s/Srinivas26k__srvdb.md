@@ -2,15 +2,15 @@
 
 ⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Srinivas26k/srvdb) · [官网](https://srinivas26k.github.io/srvdb/) · 个人维护
 
-**嵌入式向量数据库：本地语义搜索、RAG 与 AI 记忆，无需服务器**
+**给本地 AI 应用用的嵌入式向量数据库（Python/Rust）**
 
-开源嵌入式向量数据库，以 Python 和 Rust 库形式提供：在应用进程内存储 embeddings 于本地磁盘，支持语义搜索、本地 RAG 与 AI agent 记忆，无需服务器、Docker 或网络连接。Rust 核心、SIMD 距离内核，提供 flat/HNSW/IVF/SQ8/PQ 索引模式；持久化语义保证 persist() 返回后数据可抵御崩溃与断电。线程安全，每次调用释放 GIL。Apache-2.0 许可。
+以库形式嵌入进程运行的向量数据库：数据存于本地磁盘，无服务进程、无 Docker、无网络访问，用于本地 RAG、语义搜索与 AI agent 记忆。Rust 实现，提供 Python 与 Rust 两套 API；支持 Flat/HNSW/IVF/SQ8/PQ/RaBitQ 六种索引、过滤搜索、BM25 关键词搜索与混合排序。通过校验和文件、原子保存与崩溃测试实现持久化保证。Python 侧从 PyPI 安装预编译 wheel；从源码构建需 Rust 1.99+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 进程内运行、完全离线，无服务器与网络依赖
-- persist() 后的崩溃安全保证，含崩溃测试
-- 六种索引模式：exact/HNSW/IVF/SQ8/PQ/auto，SQ8 与 PQ 可缩减 4×–32× 存储
-- Python 与 Rust 双语言接口，无 Python 运行时依赖
+- 六种向量索引（Flat/HNSW/IVF/SQ8/PQ/RaBitQ）可按名称与参数选择
+- BM25 关键词搜索与 Reciprocal Rank Fusion 混合搜索
+- 校验和+原子保存的崩溃安全保证，崩溃后恢复到最近一次 save() 的状态
+- 内存预算模式随数据增长自动重编码为更低位宽
 
 ## 适用场景
 
-- 本地 LLM 上对私有文档做 RAG
-- AI agent 跨重启的记忆存储（remember/recall/forget）
-- 桌面、CLI、笔记应用的进程内语义搜索
-- 离线或物理隔离环境中 CI 里跑 RAG 测试
+- 在本地离线环境为文档做语义搜索与 RAG
+- 为 AI agent 存储和检索长期记忆
+- 在边缘/无服务器场景存储和查询 embeddings
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: **SrvDB** (spelled S-R-V-D-B) is an open-source **embedded vector database**
-> L50: - **Local RAG** over private documents with a local LLM
-> L91: from sentence_transformers import SentenceTransformer   # pip install sentence-transformers
+> L22: SrvDB (spelled S-R-V-D-B) is a library, not a service: it stores embeddings
+> L24: network access. Use it for local RAG, semantic search and AI agent memory.
+> L55: |HNSW|Graph index, approximate, true cosine scores (default index)|HNSW|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `e8a0cf10d827` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1e3023da17d4` · [字段定义](../../DATASET.md)*

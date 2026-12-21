@@ -2,9 +2,9 @@
 
 ⭐ 27 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/niyazmft/droid-ai-toolkit) · [官网](https://github.com/niyazmft/droid-ai-toolkit) · 个人维护
 
-**在非 root Android 上通过 Termux 运行多种 AI 工具的工具包**
+**让非 root Android 手机经 Termux 原生运行多个 AI 工具的工具包**
 
-面向 Android 设备的自动化工具包：通过 Termux 在非 root 手机上安装和运行 OpenClaw、Gemini CLI、n8n、Ollama、Hermes、Nanobot、Pi、Paperclip 等 AI 工具。核心机制包括绕过内核 renameat2 限制、修补硬编码系统路径、按设备内存（512MB–2048MB）自动配置 Node.js/n8n 限制。提供 curl 一键脚本启动的 TUI 菜单，以及作为客户端驱动同一 install.sh 的 Android APK（F-Droid 审核中）。支持 PM2/termux-services 进程管理与开机自恢复。32 位设备不支持依赖 Rust 编译扩展的工具（Hermes、Nanobot、Ollama）。
+在非 root Android 设备上经 Termux 安装并托管 OpenClaw、Gemini CLI、n8n、Ollama、Hermes、Nanobot、Pi、Paperclip 等 AI 工具的自动化工具包。它绕过内核 renameat2 限制、修补硬编码路径、按设备内存给出 Node.js/n8n 内存上限建议，并提供交互式 TUI 菜单、PM2/termux-services 进程管理与开机自启脚本。另提供配套 Android APK（Beta，已提交 F-Droid）作为驱动同一 install.sh 的客户端。限制：32 位设备不支持依赖 Rust 编译扩展的工具，Ollama 仅 64 位。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 非 root Android 上自动安装并修补 OpenClaw、Ollama、n8n 等 AI 工具
-- PM2/Termux:Boot 实现服务后台运行与重启恢复
-- 配套 Android APK 通过 headless --api 模式驱动同一 install.sh
-- 按系统内存自动推荐 Node.js/n8n 内存上限
+- 通过 TUI 菜单安装/修复/卸载多类 AI 工具（AGENTS/WORKFLOWS/UTILITIES/SERVICES 分组）
+- PM2 + Termux:Boot 实现服务在重启后恢复
+- 配套 Android APK 客户端，经 headless --api 模式驱动同一 install.sh
+- 自动检测系统内存并推荐 512MB–2048MB 内存上限
 
 ## 适用场景
 
-- 把旧 Android 手机当作常驻的 AI 工具运行设备
-- 在手机上通过 TUI 菜单安装、修复、卸载 AI Agent 与工作流工具
-- 需要 OpenClaw 网关在设备重启后自动恢复的场景
+- 在手机上托管 OpenClaw 网关与 n8n 工作流
+- 在 Android 设备本地运行 Ollama
+- 安装后通过 PM2 保持服务长期后台运行
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: A high-performance, automated toolkit for running AI tools — OpenClaw, Gemini CLI, n8n, Ollama, Hermes, Nanobot, Pi,
-> L109: ```bash
-> L113: > 📝 **What happens next:** A first piped run fetches the toolkit checkout into `~/droid-ai-toolkit` and re-execute
+> L118: The toolkit uses a nested **TUI** menu. If `gum` (charm.sh) is installed, you get a premium, color-rich interface 
+> L124: |**🛠 UTILITIES**|Gemini CLI, Pi Coding Agent, Ollama, GCP Bridge|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0c4461c6469e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9e2035d013c1` · [字段定义](../../DATASET.md)*

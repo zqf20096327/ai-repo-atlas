@@ -2,9 +2,9 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hyparam/hypaware) · [官网](https://hypaware.ai) · 组织维护
 
-**AI 客户端会话录制与分析工具：把各 agent 历史变成可查询数据**
+**为 AI agent 记录会话历史的本地可查询观测工具**
 
-面向使用 Claude Code、Codex、Cursor 等 AI 编程客户端的开发者：后台守护进程在本地录制会话，存入开放表格文件并组织为会话、仓库、文件、工具、技能的图结构；随后支持 SQL 与搜索查询、让 AI 客户端用自然语言回答历史问题、生成覆盖 token 用量/重复任务/工具失败的报告并提出改进项。可本地保存，也可同步至 HypAware Cloud 做团队分析；提供按文件夹的隐私控制。需 Node.js 22.12+，macOS/Linux，npm 全局安装。
+以后台守护进程捕获多种 AI 客户端（Claude Code、Codex、Cursor、OpenCode 等）的会话，存入本地开放表格文件缓存，构成会话、仓库、文件、工具与技能的关联图；支持 SQL/搜索查询、由客户端用自然语言回答历史问题、生成报告与改进建议。可选云同步支持团队跨成员分析。需 Node.js 22.12+，通过 npm 安装；本地模式记录不上传，团队同步需联系维护方开通组织。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 后台守护进程录制 Claude Code、Codex、Cursor、Ollama 等客户端会话到本地开放表格文件
-- SQL/关键词查询历史，或让 AI 客户端以自然语言回答关于历史的问题
-- 生成 token 用量、重复任务、工具失败分析与改进建议报告
-- 按文件夹粒度的隐私控制与本地优先存储，可选同步 HypAware Cloud
+- 后台守护进程捕获既有 AI 客户端会话，无需改变工作方式
+- 本地存储为开放表格文件并链接成会话-仓库-工具图
+- SQL/grep 直接查询，或 hyp ask 让客户端用自然语言回答
+- 从历史模式生成带证据会话的具体修复建议与周期报告
 
 ## 适用场景
 
-- 查询过去哪些会话触碰了某个模块或出现过某类报错
-- 复盘每周的 token 花费、重复调试工作与工具失败
-- 基于历史会话让 agent 提议值得新增的技能
-- 团队层面汇总分析各成员 AI 使用与失败模式
+- 排查 agent 反复出现的问题并沉淀为技能修复
+- 按任务维度统计团队的 AI 用量、花费与失败模式
+- 检索曾经处理过某模块或某错误的历史会话
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: HypAware is the improvement loop for all your agents. It records every
+> L5: more) into one queryable history on your machine. Then it helps you find
 > L8: - **Collect.** A lightweight background daemon captures sessions from the
-> L12: - **Analyze.** Query everything with SQL or search, or have your client
-> L75: Reports review your AI work over a period: token usage, recurring tasks, tool
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `df381da9f1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3ea00d9ba967` · [字段定义](../../DATASET.md)*

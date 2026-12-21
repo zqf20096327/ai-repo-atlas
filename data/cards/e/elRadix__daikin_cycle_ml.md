@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/elRadix/daikin_cycle_ml) · 个人维护
 
-**为 Home Assistant 用户提供 Daikin 热泵本地 ML 分析集成**
+**为 Daikin 热泵用户提供的 Home Assistant 本地 ML 监测集成**
 
-Home Assistant 自定义集成，通过 ESPAltherma（ESP32 读 X10A 端口）或 P1/P2 MQTT 桥读取 Daikin Altherma 热泵数据，全部在本地运行、无云端依赖。功能包括：每次压缩机启停的循环检测与 0-100 质量评分、按模式的 COP 与季节性 SPF、对照 59 份内置 Daikin 数据表的性能比对、基于自身 COP 学习的供暖曲线建议、21 项本地 ML 告警、周/月/年报告、建筑热损失与保温等级测算。提供 5 张原生 HA 卡片（英/荷/法/意语）及行为自动化蓝图。仅读取不写入设定值。
+Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）或 P1/P2 MQTT 桥采集的 Daikin Altherma 热泵数据，本地完成循环检测与评分、分模式 COP、季节 SPF、性能退化追踪、运行/能耗统计、基于自身 COP 学习的加热曲线建议及 19+ 项告警。内置 59 份数据手册对照与 5 张原生卡片，通过 HACS Marketplace 安装，仅读取不写入，无云依赖。许可证限个人/教育/非商业用途。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Home Assistant 自定义集成，通过 ESPAltherma（ESP32 读 X10A 端口）�
 
 ## 能力要点
 
-- 循环检测、按模式 COP 与季节性 SPF、天气归一化退化分析
-- 21 项本地 ML 告警：摆动模式、短循环、COP 下降、异常检测等
-- 内置 59 份 Daikin 数据表用于性能比对，支持自建模型数据
-- 5 张原生 HA 卡片与自动寻址实体的自动化蓝图
+- 循环检测并按运行长度、ΔT、暂停、辅助加热与除霜打 0-100 分
+- 分模式 COP 与季节 SPF，59 份 Daikin 数据手册对照比较
+- 从自身 COP 学习加热曲线建议与自适应阈值、周聚类，全部本地运行
+- 5 张集成内置原生卡片与 5 个自动化 blueprint
 
 ## 适用场景
 
-- 在家用 Home Assistant 中监测 Daikin Altherma 热泵的运行效率
-- 接收短循环、备用加热器使用等异常的本地告警
-- 根据学习到的供暖曲线建议调节出水温度
-- 生成周/月/年能耗与 COP 报告并与往年同期对比
+- 在 Home Assistant 中监测 Daikin Altherma 热泵的 COP 与运行循环
+- 检测摆动式启停、短循环等运行异常并接收告警
+- 根据学习到的建议调整出水温度与加热曲线
+- 按周/月/年生成能效报告并做同气象对比
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:智能家居/能源监测
 
 ## 证据(README 行号)
 
 > L5: Home Assistant integration that turns your ESPAltherma sensor or P1/P2 MQTT bridge into a **complete heat pump intel
-> L11: **Local-only. No cloud. No accounts.** Everything runs inside your Home Assistant box.
-> L93: - **Learns your installation.** A behaviour baseline per mode and outdoor
+> L111: It only reads: no setpoint writes, no cloud, no telemetry.
+> L94:  band, adaptive thresholds and weekly clustering, all local.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `61330ce9bfec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bf1ba8316551` · [字段定义](../../DATASET.md)*

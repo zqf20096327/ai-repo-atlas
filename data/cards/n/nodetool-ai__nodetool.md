@@ -2,9 +2,9 @@
 
 ⭐ 729 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/nodetool-ai/nodetool) · [官网](https://nodetool.ai/) · 组织维护 · 中文 README
 
-**开源创意 AI 工作室：分镜、生成、剪辑影片的可控节点工作流**
+**面向创作者的开源 AI 工作室：Agent 驱动影片与节点工作流**
 
-NodeTool 是面向影视/创意内容制作的桌面应用（macOS/Windows/Linux，另有 alpha 云版），围绕分镜、脚本、时间线、草图、3D、游戏与节点图七个编辑器组织一个项目。核心机制：每条镜头以静态图定稿后再生成视频，工作流绑定时间线片段，改输入即标记片段过期；agent 以自然语言编辑项目，各编辑器把操作暴露为工具，并可通过 MCP 由 Claude Desktop/Claude Code/Codex 驱动。模型走用户自己的 API key（按官方价）或本地运行（Ollama/MLX/GGUF），许可为 AGPL-3.0。
+NodeTool 是一个开源（AGPL-3.0）的创意工作室桌面应用，覆盖 macOS/Windows/Linux，用户通过简报让 agent 写脚本、分镜、剪辑多轨时间线，或在节点画布上手动搭建图像/视频/音频/文本工作流。七个编辑器（分镜、脚本、时间线、草图、3D、游戏、节点图）共享一个项目，每个编辑器的操作以工具形式暴露给 agent；agent 由 planner 生成 DAG 步骤并行执行，每次 LLM 调用输出 OpenTelemetry span 记录 token 与成本。可使用 ChatGPT/Claude/Google 订阅登录运行，或自备 provider key，或在本地硬件运行开放权重模型。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ NodeTool 是面向影视/创意内容制作的桌面应用（macOS/Windows/Linux
 
 ## 能力要点
 
-- 七个编辑器共享一个项目：分镜、脚本、时间线、草图、3D、游戏、节点图
-- agent 将编辑器操作暴露为工具，可用自然语言构建/修复工作流，经 MCP 可由 Claude Desktop 等驱动
-- 工作流绑定时间线片段，仅重生成过期镜头，其余剪辑保持不变
-- 支持自有 API key 按官方价计费，或本地运行 Ollama/MLX/GGUF 开源权重
+- Agent 以自然语言编辑项目，各编辑器操作以工具形式暴露，工具带经 MCP 供 Claude Desktop/Claude Code/Codex 驱动
+- 节点图工作流支持类型化端口、实时输出、ComfyUI 工作流导入与 TypeScript/Python 自定义节点
+- 分镜支持单镜头 video-to-video 重生成、实体描述符保持角色一致、时间线剪辑与镜头绑定
+- 开放权重本地运行：Ollama、MLX（Apple Silicon）、GGUF；内置向量存储做文档检索
 
 ## 适用场景
 
-- 分镜到成片一条龙制作短片/广告
-- 只重做某一镜头而不影响已定稿剪辑
-- 用节点图保存可复用的生成流水线跑批量变体
-- 自托管运行工作流并租用 GPU worker
+- 用一段简报生成带分镜、配音、多轨时间线的短片
+- 把可复用的生成流程保存为节点工作流批量产出素材
+- 通过 MCP 让外部 agent（Claude Code/Codex）操作工作室
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `视频生成` · 领域:效率与自动化
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: **The open-source AI studio you actually control.** Storyboard, generate, and
-> L120: Seven editors share one project: storyboard, script, timeline, sketch, 3D,
-> L257: |**Every major provider**|OpenAI, Anthropic, Gemini, FAL, KIE, Replicate, ElevenLabs, HuggingFace, plus generated 
+> L13: **The open-source AI studio you actually control.** Hand the agent a brief. It
+> L52: Tell the agent what to change in plain words. It edits the project, and you can
+> L121: Seven editors share one project: storyboard, script, timeline, sketch, 3D,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `c0b965e4ead8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `40d5f1e48708` · [字段定义](../../DATASET.md)*

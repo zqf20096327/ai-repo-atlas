@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
-**为 Claude Code 配置做检测与测试的 CLI 工具**
+**为 Claude Code 配置做体检的 CLI：评分并验证其规则真实生效**
 
-testbud 是一个面向 Claude Code 配置的命令行检测工具：读取 CLAUDE.md、skills、hooks 与 subagents，输出 Integrity 与 Safety 的 A-F 评级并给出修复项。lint 与 test 不调用模型，test 使用脚本化模型并在沙箱中运行 hooks；eval 通过用户自己的 claude 或 codex CLI 调用真实模型。init 将工具添加为 dev dependency 并写入 CI workflow、测试与 hooks。lint 支持 Python、Rust、Go 等 11 种 linter，适用于非 JavaScript 仓库。数据不上传，无服务器、账号与遥测。
+testbud 是一个面向 agentic coding 配置的终端工具：读取 CLAUDE.md、skills、hooks 和 subagents 文件，给出 Integrity 与 Safety 两项 A-F 评分并列出修复项，再通过 lint/test/eval 验证每条守卫是否真的拦截问题。lint/test 默认不调用模型（test 使用脚本化模型），eval 经用户自己的 claude 或 codex CLI 运行。无服务器、无遥测，sandbox 内运行 hooks（macOS 内置、Linux 用 bubblewrap/socat），支持 CI 集成，Node 22.12+，非 JavaScript 项目可 lint 11 种 linter。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ testbud 是一个面向 Claude Code 配置的命令行检测工具：读取 CLAU
 
 ## 能力要点
 
-- audit/lint/test/eval 四类检查，其中 lint 与 test 不调用模型
-- hooks 在沙箱中运行（macOS 内置、Linux 用 bubblewrap 与 socat），无可用沙箱时拒绝运行
-- 全部数据留在本机：无服务器、无账号、无遥测
-- 通过用户自己的 claude 或 codex CLI 运行 eval
+- audit 给出 Integrity/Safety A-F 评分并逐项给修复规则
+- lint/test 不调用模型；eval 走用户自己的 claude 或 codex CLI
+- hooks 在 sandbox 中运行（macOS 内置、Linux bubblewrap/socat），无可用 sandbox 时拒绝运行
+- 无服务器与遥测，全部检查在本机完成
 
 ## 适用场景
 
-- 检查 Claude Code 配置中 subagent 引用的工具是否存在
-- 在 CI 中验证 CLAUDE.md 标记的路径、脚本与 linter 规则真实有效
-- 评估真实模型触发 skill 或遵守规则的频率
-- 排查可能外泄 .env 等敏感数据的 subagent
+- 给仓库里的 CLAUDE.md 和 skills 做质量评分并修复
+- 在 CI 中拦截配置失真与数据外泄风险
+- 用 eval 统计真实模型触发 skill/遵守规则的频率
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ testbud 是一个面向 Claude Code 配置的命令行检测工具：读取 CLAU
 ## 证据(README 行号)
 
 > L5:  Lint your CLAUDE.md. Test your skills, subagents and hooks.
-> L6:  For Claude Code. Codex support is in progress.
 > L43: - `eval` runs a real model through your `claude` or `codex` CLI.
+> L83: - **Claude Code:** everything.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c3f54434d3c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `feafdc0035b5` · [字段定义](../../DATASET.md)*

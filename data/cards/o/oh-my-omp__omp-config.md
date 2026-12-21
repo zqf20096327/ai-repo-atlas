@@ -1,10 +1,10 @@
 # oh-my-omp/omp-config
 
-⭐ 18 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/oh-my-omp/omp-config) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/oh-my-omp/omp-config) · 个人维护
 
-**Oh My Pi 编码 agent 的版本化配置与插件清单仓库**
+**Oh My Pi 编码代理的版本化配置与插件清单仓库**
 
-为 Oh My Pi（omp）编码 agent 提供版本化的系统提示模板、子代理定义、本地扩展与插件清单。通过 /onboard-omp 引导安装，/update-omp 与 /sync-omp-config 维护仓库与机器间同步，每日 02:00 (GMT+9) 自动发布。设计上消除系统提示重复、以 hashline 编辑约束文件操作、用 tool-policy-nag 等扩展监控提示漂移、按损耗程度排序压缩方法，并按模型互补性组织子代理。面向 omp 用户，以 git clone 加斜杠命令方式使用。
+为 OMP（Oh My Pi）代理框架提供版本化管理的配置文件与扩展：包括机器级 harness 配置（模型角色标签、subagent 模型绑定、worktree 隔离、compaction 顺序、bash 拦截器）、轻量模式启动器与覆盖配置、系统提示模板/个性文件，以及一组扩展——工具主题文档注入、系统提示改写规则、条件提示片段、仓库规则投递、subagent 编排绑定、删除命令拦截与受控 delete 工具。面向已部署 OMP 的用户，通过更新器应用到 ~/.omp/agent 并在每次启动时读取。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 消除系统提示重复：tool-topics 按需下发工具指令，system-prompt-replace 处理措辞级修改
-- hashline 编辑模式要求先 read 快照再锚定编辑，禁止 eval 中本地文件查找
-- 压缩方法按损耗排序并禁用 32k 早期后台摘要，保留已确认约束
-- 子代理按模型互补绑定通道，任务执行用无状态 task runner 编排
+- 配置 subagent 模型角色绑定与请求预算（task.agentModelOverrides / agentSoftRequestBudget）
+- delete-guard 拦截 shell 删除命令并提供唯一的受控 delete 工具（trash/需确认的 permanent 模式）
+- system-prompt-replace 与 append-system-model 支持按 target/cwd/model/provider/mode 条件改写或追加提示
+- tool-topics 扩展提供 help:// 统一文档路由与工具结果后的主题注入
 
 ## 适用场景
 
-- 为 Oh My Pi agent 安装一套治理与提示工程配置
-- 在多机器间同步 agent 配置并接收每日发布更新
-- 通过顾问子代理与监控扩展约束长会话中的模型行为
+- 为 OMP 会话统一管理模型角色与 subagent 花名册绑定
+- 禁止代理执行 shell 删除命令并强制走受控 delete 工具
+- 按条件向系统提示注入团队规则与 AGENTS.md/CLAUDE.md 等上下文文件
+- 以轻量模式启动 OMP 减少交互式扩展
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Use `/onboard-omp` as the installation entry point for omomp. With Oh My Pi (`omp`) already installed, clone this re
-> L10: git clone https://github.com/oh-my-omp/omp-config.git
+> L5: - **Harness configuration**
+> L6:  - `agent/config.yml` — Does: the machine harness config applied to `~/.omp/agent`: model-role labels (`modelTags`),
+> L26: - **Subagent setup (`agent/config.yml` `task.*`; the roster and its dispatch gates ship with omp-subagent-ng)**
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `46577a6d48da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ac86fca97ebe` · [字段定义](../../DATASET.md)*

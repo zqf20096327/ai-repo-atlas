@@ -1,10 +1,10 @@
 # gahingwoo/charsiu
 
-⭐ 19 · C · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护 · 中文 README
+⭐ 19 · C · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护
 
-**RK3576 NPU 上的主线上游 LLM 运行时，绕过厂商库**
+**RK356x/RK3576/RK3588 NPU 上的开源 LLM 推理运行时**
 
-在主线上游 Linux 内核下通过 rocket DRM-accel 驱动直接操作 RK3576 NPU 的开源 LLM 推理运行时，执行路径不含厂商库，默认开启投机解码。加载 llama/qwen/gemma/phi 等系列 gguf 模型文件，视觉依赖 llama.cpp mmproj 文件，语音依赖 whisper.cpp 文件。安装提供脚本、apt 与 .deb 三种途径，支持 Windows on Arm；RK3588 支持在开发分支上尚未在硬件上运行。
+面向三代 Rockchip NPU 的开源 LLM 运行时，在主线 Linux 的 rocket 驱动上运行，执行路径不含厂商闭源库。提供对话 CLI、图片问答、Whisper 语音转录、CLIP 图文匹配、MobileNet 图像分类，并可启动 OpenAI/Anthropic 兼容端点。加载 llama/qwen/gemma/phi 等 gguf 文件，支持投机解码、int4/int8 权重与 CPU 回退开关。安装依赖 Armbian edge 内核的 rocket 支持，安装器会自检 NPU 可用性并给出修复命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过主线上游 rocket 驱动运行 NPU，执行路径不含厂商库
-- 默认开启投机解码，输出与关闭时一致
-- 加载 llama/qwen2/qwen3/gemma3/phi3 等多种 gguf 模型文件
-- CHARSIU_NPU=0 可回退到仅 CPU 运行
+- 单一运行时覆盖 RK3566/RK3568、RK3576、RK3588 三代 NPU，运行于主线 rocket 驱动
+- charsiu serve 提供监听 11434 端口的 OpenAI/Anthropic 兼容端点
+- 支持 gguf 文本模型、whisper.cpp 语音文件与 llama.cpp mmproj 视觉文件
+- 带 bench/doctor 等管理命令与逐项 NPU/CPU 回退环境变量开关
 
 ## 适用场景
 
-- 在 RK3576 开发板上做本地大模型推理
-- 对比主线上游驱动与厂商 rkllm 栈的性能表现
-- 在 Windows on Arm 设备上通过 NPU 驱动运行 LLM
+- 在 RK3588 开发板上离线运行 Qwen3 等小模型对话
+- 通过兼容端点把板子当本地推理服务接入现有工具链
+- 用 NPU 跑 Whisper 转录和 MobileNet 图像分类
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: An open LLM runtime for the RK3576 NPU on a mainline Linux kernel. It drives the
-> L72: It loads llama, qwen2, qwen3, gemma3, gemma4, phi3 and smollm3 gguf files.
-> L81: An RK3576 board (tested on the ArmSoM CM5-IO and the Radxa ROCK 4D) and a
+> L3: One open LLM runtime for three generations of Rockchip NPU (RK3566/RK3568,
+> L4: RK3576, RK3588), on the mainline Linux `rocket` driver. No vendor library is
+> L125: |`charsiu serve [--port N]`|an OpenAI and Anthropic compatible endpoint|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7010e590abd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fe40e8d11a9a` · [字段定义](../../DATASET.md)*

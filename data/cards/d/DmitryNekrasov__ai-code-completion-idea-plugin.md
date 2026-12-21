@@ -2,9 +2,9 @@
 
 ⭐ 19 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/DmitryNekrasov/ai-code-completion-idea-plugin) · 个人维护
 
-**IntelliJ IDEA 行内代码补全插件，由本地 LLM 生成建议**
+**IntelliJ IDEA 插件：调用本地 Ollama 模型做内联代码补全**
 
-基于 IntelliJ 平台的代码补全插件：在光标处切分文档前缀/后缀，先查本地缓存，未命中则调用外部 AI 模型（经本地 Ollama 运行 codellama:7b-code）生成建议，以灰色行内文本呈现，并做单行格式调整、预取缓存与插入统计。安装需先部署 Ollama 服务并拉取模型，再从 Releases 下载插件 zip 在 IDEA 中从磁盘安装。
+IntelliJ 平台插件，将本地 Ollama 模型接入编辑器内联补全：光标处显示灰色建议文本，Tab 接受。请求管线包含触发位置过滤、150ms 防抖与请求取消、前后文截取以适配 4096 token 上下文、相同上下文的建议缓存、Ollama fill-in-the-middle API 调用与后处理（去重复、按接受率缩短建议），并统计展示/接受次数与响应时间。状态栏显示 Ollama 连接状态，设置项为服务器 URL 与模型名，默认 codellama:7b-code。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 基于光标前缀/后缀上下文的行内补全建议（灰色文本）
-- 本地缓存命中优先，未命中才查询模型，并预取后续建议
-- 配合本地 Ollama 运行 codellama:7b-code 模型
-- 记录建议插入事件用于统计
+- 基于 Ollama /api/generate 的 fill-in-the-middle 内联补全
+- 防抖、请求取消与提示缓存以减少重复生成
+- 相同上下文命中缓存直接复用建议
+- 统计展示/接受次数与模型响应时间
 
 ## 适用场景
 
-- 在 IntelliJ IDEA 中获得本地 LLM 驱动的行内代码补全
-- 希望补全程式离线本地运行、不经云端服务的开发者
-- 减少重复输入，提升编码连续性
+- 在 IDEA 中获得不经云端的本地代码补全
+- 使用 codellama、qwen2.5-coder 等支持 FIM 的本地模型补全代码
+- 查看个人补全接受率与模型响应统计
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Implementation of IntelliJ IDEA code completion plugin using a local LLM.
-> L11: 3. **AI Model Query.** If no relevant suggestion is found in the cache (a cache miss), the plugin queries an extern
+> L7: The plugin shows inline code completion suggestions from a local Ollama model. A suggestion appears as gray text at 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b52a5df29770` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8180ac33b372` · [字段定义](../../DATASET.md)*

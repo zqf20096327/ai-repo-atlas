@@ -2,15 +2,15 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RandyNorthrup/muse-spark-code) · [官网](https://github.com/RandyNorthrup/muse-spark-code#install-in-your-editor) · 个人维护
 
-**把 Meta Muse Spark 模型接入编辑器的编码 agent 扩展**
+**把 Meta Muse Spark 模型接入多款编辑器的编码 Agent 客户端**
 
-非官方的编码 agent：以扩展形式运行于 VS Code、Cursor、Windsurf、VSCodium 等 VS Code 系编辑器，并以 ACP agent 接入 Zed、JetBrains、Neovim、Emacs。聊天面板流式输出、读写文件并给出可审阅 diff、按权限模式执行命令、委派可在地图上查看的 subagent，支持记忆历史会话、语音听写（Linux 用离线 Whisper tiny.en）、MCP 与 15 种语言。后端为 Muse 订阅（Muse Code CLI）或 Meta Model API key，也提供自有 provider 预设（含 llama.cpp server、LM Studio）与本地 /report 报告（不调用模型）。
+非官方项目，将 Meta 的 Muse Spark 模型以编码 Agent 形态接入编辑器：VS Code 系列通过扩展安装，Zed、JetBrains、Neovim、Emacs 通过 ACP agent 接入。聊天面板流式输出回答、以可审查 diff 读写文件、按权限模式执行命令、委派可观察的 subagent；支持会话记忆、麦克风语音听写、浏览器检查与 MCP。运行依赖用户自备凭据：Muse 订阅经 Muse Code CLI，或 Meta Model API key，key 不交给 CLI。MIT 许可，支持 15 种语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨 VS Code 系编辑器与 ACP（Zed/JetBrains/Neovim/Emacs）运行同一 agent
-- subagent 地图、工作流卡片与权限模式下的命令审批
-- 语音听写：Windows/macOS 用系统识别器，Linux 用离线 Whisper tiny.en
-- /report 本地报告（项目/里程碑/用量等 13 类）不调用模型不产生费用
+- 通过扩展与 ACP agent 接入 VS Code 系、Zed、JetBrains IDE、Neovim、Emacs
+- 聊天回答、文件读写 diff 审查、权限模式命令执行与 subagent 委派
+- MCP 服务器工具变更加锁校验，subagent 实时地图可观察
+- 语音听写、浏览器检查（Chrome for Testing）、ESP32 硬件技能
 
 ## 适用场景
 
-- 在现有编辑器里用 Muse Spark 模型做编码 agent
-- 查看并审批 agent 的每次读写与命令执行
-- 跟踪多 agent 委派与工作流运行状态
+- 在自己常用的编辑器里使用 Meta Muse Spark 编码 Agent
+- 通过 ACP 在 Zed/Neovim/Emacs 等编辑器接入同一个 Agent 引擎
+- 用 Muse 订阅或 Meta Model API key 驱动编辑器内的编码助手
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L18: **Muse Spark Code** puts Meta's Muse Spark model to work in your editor as a
-> L24: takes dictation from your microphone. It runs on your Muse subscription
+> L19: **Muse Spark Code** puts Meta's Muse Spark model to work in your editor as a
+> L21: VS Code-based editors, and through its ACP agent in Zed, JetBrains IDEs,
+> L26: through the Muse Code CLI, or on a Meta Model API key, and never hands the
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `22699ce138d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5717abd11783` · [字段定义](../../DATASET.md)*

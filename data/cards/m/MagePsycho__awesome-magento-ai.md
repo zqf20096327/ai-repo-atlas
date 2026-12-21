@@ -1,10 +1,10 @@
 # MagePsycho/awesome-magento-ai
 
-⭐ 19 · CC0-1.0 · 推送 2026-11-10 · [GitHub](https://github.com/MagePsycho/awesome-magento-ai) · [官网](https://github.com/MagePsycho/awesome-magento-ai) · 个人维护
+⭐ 19 · CC0-1.0 · 推送 2026-11-10 · [GitHub](https://github.com/MagePsycho/awesome-magento-ai) · [官网](https://github.com/MagePsycho/awesome-magento-ai) · 组织维护
 
-**Magento 生态 AI 工具策展清单：技能、MCP、模块、CLI 等**
+**Magento 2 电商 AI 工具策展清单：技能、MCP、模块**
 
-面向 Magento 2 / Adobe Commerce / Mage-OS 用户与开发者的策展清单，按工具形态分组：agent 技能与子代理、开发侧与店铺侧 MCP 服务器、商店内 AI 模块（内容生成、管理后台、预测与安全）、SEO/AEO 可发现性、CLI 工具、启动套件与托管商用产品。条目描述取自各项目自身仓库，星标为实时徽章，许可证 CC0-1.0。收录条目本身而非发布软件。
+面向 Magento 2、Adobe Commerce 与 Mage-OS 生态的 AI 工具聚合清单，按工具形态分组：编码 agent 技能/子代理、开发侧与店铺侧 MCP 服务器、店铺内 AI 模块（内容生成、管理助手、预测、欺诈检测）、SEO/AEO 与 LLM 可发现性工具、CLI 及启动套件。条目按项目自身描述收录，附实时 star 徽章，欢迎 PR 补充。清单本体 CC0-1.0 许可，不安装任何东西，仅做导览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按工具形态（技能/MCP/模块/CLI/启动套件/托管）分组组织条目
-- 覆盖开发侧与店铺侧 MCP 服务器两类接入层
-- 条目描述取自各项目自身仓库，星标为实时徽章
-- 含 SEO/AEO/LLM 可发现性专区（llms.txt、AI 爬虫规则等）
+- 按工具形态（技能/MCP/模块/CLI/模板）而非厂商组织条目
+- 覆盖开发侧与店铺侧 MCP 服务器两类
+- 收录店铺内 AI 模块：内容生成、需求预测、欺诈检测
+- 条目描述取自项目自身仓库或站点，star 为实时徽章
 
 ## 适用场景
 
-- 为 Magento 项目挑选 agent 技能包或 MCP 服务器
-- 查找商店内 AI 功能模块（内容生成、预测、防欺诈）
-- 了解 Magento 生态 AI 工具的整体覆盖情况
+- 为 Magento 2 开发查找可用的 agent 技能与 MCP 工具
+- 给电商店铺挑选 AI 内容生成或预测模块
+- 了解 Magento 生态 AI 工具的分布与分类
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: **A curated list of AI tooling for Magento 2, Adobe Commerce and Mage-OS** — agent skills, MCP servers, store module
 > L9: Entries are grouped by **what kind of thing a tool is**, not by who made it — so you can jump straight to the layer 
-> L11: Every description here comes from the project's own repository or site. Star counts are live badges, never stale.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `cbb27f54c354` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `010d2519e4b2` · [字段定义](../../DATASET.md)*

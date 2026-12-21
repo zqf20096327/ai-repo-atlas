@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/altafino/crazy) · [官网](https://github.com/altafino/crazy#readme) · 个人维护
 
-**Linux 桌面工作台：描述应用，由 AI 编码代理构建并安装**
+**Linux 桌面工作台：描述应用后由 AI 编码代理构建、预览并安装**
 
-本地优先的桌面工作台（Tauri 2 + Rust + Vue 3），把描述应用、AI 代理编辑、审批命令与 diff、实时预览、Git 版本管理、构建 AppImage 并安装到 GNOME 启动器的流程整合到一个窗口。代理通过适配器接入，首个适配器为 Claude Code（stream-json 协议）。当前仅支持 Linux（Manjaro/Arch 验证，需 glibc 2.44+），版本 0.6.0，不提供云服务，项目即普通 Git 仓库。
+本地优先的桌面应用，把“描述→规划→审批→预览→提交→构建→安装”的代理开发闭环整合进一个窗口：通过适配器接入编码代理（首个为 Claude Code，经 stream-json 协议驱动并实时弹权限卡），每次运行有 diff 与回滚，内置真实 Git 与 GitHub 操作，可构建 AppImage/deb/rpm/Windows 安装包并装入 GNOME 启动器。仅支持 Linux（Manjaro+GNOME 上日常开发），非云服务、非无代码工具，凭据由 Claude Code 与 GitHub CLI 各自管理。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每次编辑与命令以审批卡展示，未批准不执行，含 sudo/git push 等风险动作额外确认
-- Changes 标签按运行查看 diff 并可逐文件回滚，运行前记录 Git 检查点
-- 一步构建 AppImage、冒烟测试并安装进 GNOME 启动器，支持激活/回滚发布
-- Docker 容器内导出 .AppImage/.deb/.rpm 及 Windows setup.exe
+- 每个编辑与命令以审批卡呈现，默认 Allow once，风险操作（sudo/git push 等）强制询问
+- 每次运行生成 diff、可勾选回滚，运行前记录 Git 检查点
+- 一键构建 AppImage 并安装到 GNOME 启动器，支持激活/回滚版本
+- Environment Doctor 检查全部依赖工具并给出修复指引
 
 ## 适用场景
 
-- 用一段文字描述让 AI 代理生成桌面应用并安装到 Linux 桌面
-- 在图形界面中审批、审查并回滚 AI 编码代理的每次改动
-- 为自制应用做 Git 版本管理与 GitHub 发布
+- 用自然语言描述让代理逐步搭出一个小工具并装进系统
+- 审批并审查代理的每次文件改动，出错即回滚
+- 为自己的应用生成可分发的 AppImage/deb/rpm 包
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L3: **Describe an app. Watch an AI agent build it. Install it on your desktop.**
 > L5: A local-first desktop workbench for creating, building, versioning and installing your own apps with AI coding agent
 > L71: Under the hood Studio is a Tauri 2 app: a Rust backend that runs the agent, Git, builds and installs, and a Vue 3 f
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `3ccffa8e6db8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `23a3264f7307` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # gabrielbacha/MCP-Manager-GUI
 
-⭐ 18 · 推送 2026-12-10 · [GitHub](https://github.com/gabrielbacha/MCP-Manager-GUI) · [官网](https://www.mindfulapps.xyz/mcp?utm_source=github&utm_medium=referral&utm_campaign=github_mcp&utm_content=repo_homepage) · 个人维护
+⭐ 18 · 推送 2026-12-10 · [GitHub](https://github.com/gabrielbacha/MCP-Manager-GUI) · [官网](https://www.mindfulapps.xyz/mcp?utm_source=github&utm_medium=referral&utm_campaign=github_mcp&utm_content=repo_homepage) · 组织维护
 
-**跨客户端统一管理 MCP 服务器配置的本地 GUI 工具**
+**管理多个 MCP 客户端配置文件的桌面 GUI 工具**
 
-一个本地运行的桌面实用程序，用于在各 MCP 客户端应用之间管理 MCP 服务器配置：通过指定客户端配置 JSON 路径添加客户端，以表单方式新增服务器配置，无需手动编辑 JSON；支持为 Claude、Cursor 等客户端一键启用/禁用 MCP，自动导入已有配置，并可导出/导入配置以切换环境。程序完全在本地运行，不收集数据、不与外部服务器通信。README 本身不含源码构建说明，安装包通过官网下载，仓库用于跟踪问题与功能请求。
+MCP Toggle 是一款桌面应用，用于管理 MCP server 定义及受支持的 MCP 客户端的配置文件。写入客户端配置前会生成私有备份，并展示替换定义前后的预览；密钥通过 Electron safeStorage 加密，状态保存在本地。可按需打开并关闭一次 MCP 会话来检查服务器，结果仅反映该时刻状态而非持续健康度；内置不自动更新的服务器目录快照。源码私有，本仓库仅存放公开描述。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单一界面统一管理多个客户端的 MCP 服务器
-- 为 Claude/Cursor 一键启用或禁用 MCP
-- 自动导入已有 MCP 配置，表单方式新增配置免手写 JSON
-- 本地运行，不收集数据、不与外部服务器通信
+- 跨 MCP 客户端统一管理服务器定义与配置文件
+- 写入前自动备份并提供替换前后预览
+- 密钥用 Electron safeStorage 加密，状态保存在本机
+- 按需打开/关闭 MCP 会话进行单次检查
 
 ## 适用场景
 
-- 在 Claude 和 Cursor 等多个客户端间统一管理 MCP 服务器开关
-- 不想手动编辑 JSON 时用表单添加 MCP 服务器配置
-- 导出/导入配置以在不同 MCP 环境间切换
+- 集中维护多个 MCP 客户端的 server 配置
+- 修改 MCP 配置前保留备份并核对变更
+- 按需验证某个 MCP server 是否可建立会话
 
 ## 场景标签
 
- · 领域:AI 工具/配置管理
+ · 领域:AI 生态/开发工具
 
 ## 证据(README 行号)
 
-> L3: A simple utility for managing MCP server configurations across MCP client applications.
-> L10: - **One-Click Activation**: Enable or disable MCPs for Claude or Cursor with simple toggles
+> L3: MCP Toggle is a desktop app that manages MCP server definitions and the configuration files of supported MCP clients
+> L13: The source code is private. This repository holds the public description.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1b0aa9fbe56a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a195c21c45de` · [字段定义](../../DATASET.md)*

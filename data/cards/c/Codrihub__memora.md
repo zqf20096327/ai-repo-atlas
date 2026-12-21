@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
-**给 AI agent 的自托管长期记忆库，经 MCP 读写 markdown 笔记**
+**自托管的 AI 代理长期记忆库，代理经 MCP 读写笔记**
 
-Memora 是自托管的 agent 记忆库：笔记为 git 管理的纯 markdown 文件，agent 通过 MCP（streamable HTTP，77 个工具）读写，用户在 Web UI 中浏览、编辑和治理。单个 Rust 二进制在同一端口提供 HTTP API、MCP 端点、Web UI 与实时更新，状态存于内嵌 SQLite。支持每个 agent 独立 API key/OAuth、按 key 的工具范围与隐私规则、历史 diff 与回滚；内置笔记 agent Mnemo 使用用户自己的 OpenAI/Anthropic/OpenAI 兼容 key，无 web、shell 或彻底删除权限。
+Memora 将笔记以纯 Markdown 文件存放在 git 管理的文件夹中，AI 代理通过 MCP 的 89 个工具读写笔记、标签、图遍历、历史与 Kanban，用户在 Web UI 中浏览和治理；单个 Rust 二进制在 8400 端口同时提供 HTTP API、MCP、Web UI 与实时更新，状态存于内嵌 SQLite。内置笔记代理 Mnemo 可使用用户自备的 OpenAI/Anthropic/OpenAI 兼容 API key 进行问答与整理，无网页、shell 或彻底删除权限。每个代理可用作用域 API key 或 OAuth 独立授权与限制。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Memora 是自托管的 agent 记忆库：笔记为 git 管理的纯 markdown 文
 
 ## 能力要点
 
-- 77 个 MCP 工具覆盖笔记、搜索、标签、图遍历与历史
-- markdown + git 历史，可列出、diff、恢复任意版本
-- 每 agent 独立 API key、scope 与隐私规则治理
-- Mnemo 内置笔记 agent，使用用户自备的 API key
+- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史与导入导出
+- 笔记为带 [[wikilinks]] 的纯 Markdown，git 提交可 diff 与恢复
+- 内置代理 Mnemo 使用用户自备 API key，步骤可见且权限受限
+- 每代理 API key/OAuth、作用域与隐私规则做细粒度控制
 
 ## 适用场景
 
-- 为自己的 AI agent 配置长期记忆库
-- 团队在 Web UI 中审阅和管理 agent 写入的笔记
-- 需要审计 agent 对记忆的每次读写活动
+- 让 Claude Code 等代理长期读写个人知识库
+- 自托管管理代理可访问的笔记与权限范围
+- 在浏览器中与笔记对话并查看代理每一步操作
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Memora is a self-hosted memory vault for AI agents. Notes are plain markdown
 > L22: files in a git-backed folder. Agents read and write them over the Model Context
-> L46: - **MCP for agents.** 77 tools for notes, folders, search, tags, graph traversal,
+> L52: - **MCP for agents.** 89 tools for notes, folders, search, tags, graph traversal,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `9e9a937550e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4757706a4ccb` · [字段定义](../../DATASET.md)*

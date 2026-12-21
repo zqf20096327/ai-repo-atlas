@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护
 
-**面向漫画作者的 AI 自主四格漫画制作系统**
+**面向漫画作者的自主 AI 四格漫画制作系统**
 
-通过 Gemini API 与 OpenAI API 将角色参考资料和题材转化为台本、演技、镜头指示与图像指令的漫画制作辅助系统，支持 4–8 格彩色或黑白自由排版、跨页保持人物/道具/背景一致性、生成 PNG+JSON 保存。提供网页 demo（单页制作）与 Windows 本地应用（支持 MCP 多页制作），作者可查看并编辑各阶段产出，可选全自动连续生成模式。API 生成需自备密钥，费用另计。
+基于 Gemini API 与 OpenAI API 的 AI 漫画制作与演出辅助系统：从人物参考资料和题材生成台本、演技、镜头与图像指令，支持 4–8 格彩色或黑白页面、多人物一致性、多页制作与 PNG+JSON 保存。各阶段（人物信息、台本、提示词）可由作者确认和编辑，也提供全自动与连续循环模式。提供网页 demo（单页制作）、Windows 本地应用 ZIP（支持 MCP 多页制作），需自备 API key，外部 API 费用自理。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 从角色资料与题材生成台本、演技、镜头与图像指令的分阶段流程
-- MCP 连接下跨页保留人物、道具、背景引用并输出 PNG+JSON
-- 提供单版与五应用联动两种制作技能指南（PDF+ZIP）
-- Windows 本地应用由启动器自动获取 Node.js 运行时
+- 从人物资料与题材生成台本、演技、镜头与图像指令的流程化制作
+- 支持彩色/黑白 4–8 格自由布局与跨页人物/道具/背景一致性
+- 提供 MCP 连接进行多页制作，输出 PNG+JSON
+- 每个制作阶段可确认与编辑，支持全自动与连续循环生成
 
 ## 适用场景
 
-- 从角色设定图出发自动生成完整四格漫画页
-- 在台本、镜头、最终提示词各阶段人工审核修改
-- 通过 MCP 让制作 AI 代理生成多页漫画作品
+- 从人物设定画和新闻题材生成四格漫画作品
+- 通过 MCP 让制作 AI 操控漫画引擎完成多页作品
+- 配合 Character Maker 和 Story Maker 连贯完成人物设定、台本与作画
 
 ## 场景标签
 
-`图像生成` `多模态` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: MCP-compatible production AI can use this same manga engine to create multipage works in color or monochrome, carry 
+> L1: # Super FURU AI 4-koma System / Super FURU AI 4コマシステム
 > L13: An AI-assisted manga production and direction system that turns character references and a topic into a scenario, a
 > L15: OpenAI and Gemini support free page composition with four to eight panels in color or monochrome. Full-auto can con
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3485d13d6c0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `59a872c64196` · [字段定义](../../DATASET.md)*

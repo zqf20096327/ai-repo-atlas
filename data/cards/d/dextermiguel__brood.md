@@ -2,9 +2,9 @@
 
 ⭐ 18 · Elixir · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
-**Elixir/OTP 守护进程上运行的多 agent 编码集群调度框架**
+**单守护进程管理多编码 agent 协作的开源 harness**
 
-本地 code-mode 编码 agent harness：单个 Elixir/OTP 守护进程监督一组具名持久化 agent lane（orchestrator/researcher/implementer/curator 模板），lane 间以真实消息传递任务，可各自配置模型与隔离 git worktree。核心工具是持久化 Elixir REPL（elixir_repl），带按调用 token 记账、可逆的上下文修剪与就地压缩。通过终端 TUI、浏览器 UI 或 Telegram 操作，支持无头驱动 Claude Code/Codex 等 CLI 订阅、云 API 及本地模型。安装脚本支持 macOS 与 Linux，源码构建需 Go 与 Elixir。
+基于 Elixir/OTP 的本地编码 agent harness：一个守护进程监督多个具名 agent lane（orchestrator/researcher/implementer/curator），lane 之间用真实消息传递工作，各自持有 transcript、SOUL.md 记忆与模型配置，崩溃只重启单个 lane。所有 agent 仅通过一个持久化 Elixir REPL 工具操作；每个工具结果带 token 成本，agent 自行调用 prune/compact 控制上下文，prune 可逆且不重写 JSONL transcript。通过终端 TUI 或 Telegram 交互，提供 docker compose 网关自托管方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单守护进程监督持久化 agent lane，崩溃仅重启单 lane 并可恢复运行
-- 按 token 成本记账的上下文修剪与压缩，JSONL 转录不可变可回溯
-- 唯一工具为持久化 Elixir REPL，支持 MCP 服务器、技能与热加载扩展
-- 订阅登录导入：无头驱动已有 Claude Code/Antigravity/Codex 订阅
+- 具名持久 agent lane 相互消息传递，可选隔离 git worktree
+- 自修剪上下文：token 记账、可逆 prune 与原地 compact
+- 单工具 elixir_repl 承载读取、MCP、扩展与零成本 Scheduler 监视器
+- CLI 订阅/云 API/本地模型三类 provider 接入，支持会话中 /model 切换
 
 ## 适用场景
 
-- 让多个编码 agent 分工协作完成实现与研究任务
-- 复用已有的 Claude Code/Codex 订阅跑 agent 集群
-- 在自有硬件上用本地模型运行编码 agent
-- 通过 Telegram 或浏览器远程操控终端 agent
+- 让多个编码 agent 分工协作完成实现与调研任务
+- 复用已有的 Claude Code/Codex/Antigravity 订阅跑 headless swarm
+- 用本地 ollama/llama.cpp 模型运行编码 agent
+- 通过 Telegram 远程查看与指挥 agent 任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **A swarm of durable coding agents on one Elixir/OTP daemon.**
 > L25: Brood is a local, code-mode coding harness. One daemon supervises a **brood** of named agent lanes — an orchestrato
+> L122: |Kind|Providers|How it connects|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6060cd94bf05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6d5542bd47a3` · [字段定义](../../DATASET.md)*

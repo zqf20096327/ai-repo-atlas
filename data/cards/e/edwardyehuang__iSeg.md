@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/edwardyehuang/iSeg) · 个人维护
 
-**Keras 3 语义分割库：多种 backbone 与预训练权重开箱可用**
+**基于 Keras 3 + JAX 的语义分割模型库**
 
-基于 Keras 3 的语义分割库（当前仅支持 TensorFlow 后端，PyTorch/JAX 后端待发布），提供现代 ResNet、ConvNeXt、Swin Transformer、InternImage、EVA02、MOAT 等十余种 backbone，backbone 均不依赖固定输入尺寸，并提供可下载的预训练权重。支持混合精度训练与推理、确定性结果、最多 8 GPU 训练与推理、TPU/TPU Pod 训练、Windows 10/11 与 WSL2、Apple M1 macOS。要求 TensorFlow >= 2.10，通过 Conda 环境安装。
+iSeg 提供语义分割模型的训练与推理实现，支持 Modern ResNet、Swin Transformer、ConvNeXt、EVA02 等十余种 backbone，权重可下载。JAX 版基于 Keras 3，另保留 TensorFlow 2.15 传统分支；支持混合精度、确定性结果、GPU/TPU Pod 训练，并提供按 batch 与设备数自动推导数据/模型并行 mesh 的机制。安装依赖 Conda 环境，Linux NVIDIA GPU 需 CUDA-12 兼容驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 十余种 backbone（ResNet/ConvNeXt/Swin/InternImage/EVA02 等），输入尺寸无关
-- 混合精度训练与推理（Volta 及之后 GPU 架构）
-- 支持最多 8 GPU 及 TPU/TPU Pod 训练
-- 预训练 backbone 权重可下载
+- 支持十余种语义分割 backbone，输入尺寸不受限
+- JAX 实现与 TensorFlow 2.15 传统分支并存
+- 支持 GPU（≤8 卡）与 TPU/TPU Pod 训练推理
+- 自动混合并行 mesh（数据并行/模型并行）
 
 ## 适用场景
 
-- 用现成 backbone 搭建并训练语义分割模型
-- 加载预训练权重做图像分割推理
-- 在 TPU/GPU 集群上训练分割任务
+- 训练和部署语义分割模型
+- 在 TPU Pod 上做多卡/多设备训练
+- 复现 CAR 等分割相关论文实验
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: ## iSeg : A Keras 3 ~~TensorFlow 2~~ Library for Semantic Segmentation
-> L40: - [x] Modern ResNet
+> L1: ## iSeg : A Keras 3 + JAX Library for Semantic Segmentation
+> L64: - [x] Training and inference on GPU <= 8
+> L73: * JAX port: Python 3.12, JAX 0.12.1, Keras 3.16.0, TensorFlow CPU 2.22.0, and Orbax 0.12.4. Use the exact installat
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `63a8eae91dd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3c1f5ebd4366` · [字段定义](../../DATASET.md)*

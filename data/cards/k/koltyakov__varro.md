@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://varro.one) · 个人维护
 
-**在 VS Code 中运行 OpenCode 的工作台扩展**
+**在 VS Code 中运行 OpenCode 的工作台：AI 聊天、并行会话与变更审查**
 
-将 OpenCode 嵌入 VS Code 的扩展，提供项目感知聊天、并行会话、计划与变更评审、模型与权限控制、提交信息生成及用量统计。OpenCode 负责代理、提供方、模型、技能与 MCP 配置，Varro 读取该配置并给出 VS Code 界面，支持 OpenCode v2 与 v1 的自动检测。支持 VS Code 与 VSCodium，桌面通知与听写功能要求本地桌面环境，不支持 SSH、WSL 或容器场景。
+一个把 OpenCode 嵌入 VS Code 的扩展：提供项目感知聊天、并行会话、计划与 diff 审查、按会话的权限模式、commit message 生成和用量报告。OpenCode 本身负责 agents、providers、模型、MCP 等配置，Varro 读取配置并提供图形界面，支持 OpenCode v1 与 v2 自动检测，兼容 VS Code 与 VSCodium。会话可继续在 OpenCode TUI 中使用；桌面通知、听写、macOS 菜单栏应用等部分功能要求本地桌面环境，不支持 SSH/WSL/容器。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 并行会话管理：队列任务、中途引导、子会话链接到父会话
-- 按会话选择权限模式（Default/Auto/Full access）与计划、diff 评审
-- 发送编辑器上下文（选区、诊断、终端输出）而无需复制粘贴
-- /stats 跨项目 token、配额与时长用量报告及 CSV 导出
+- 并行 agent 会话管理与队列控制（暂停、重排、编辑、重试）
+- 编辑器上下文直接发送：选区、诊断、终端输出、跨会话引用
+- 按会话三种权限模式（Default/Auto/Full access）与计划/diff 审查
+- 跨项目 token、配额与用量统计，CSV 导出
 
 ## 适用场景
 
-- 在 VS Code 中管理多个并行的编码代理会话
-- 按会话控制代理权限并评审计划与代码变更
-- 跟踪多项目的 token 用量与提供方配额
+- 在 VS Code 中同时运行多个 AI 编码会话并行处理任务
+- 对 AI 生成的计划与代码变更逐一审查后再接受
+- 跟踪团队/个人跨项目的模型 token 与配额消耗
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Varro runs OpenCode inside VS Code. It adds project-aware chat, parallel sessions, plan and change review, model and
 > L13: OpenCode remains responsible for agents, providers, models, commands, skills, MCP servers, and their configuration.
-> L48: Varro provides UI for sessions, chat, tools, queues, permissions, models, MCP connections, plans, and todos. Agents
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4555474bc94d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b7142466580f` · [字段定义](../../DATASET.md)*

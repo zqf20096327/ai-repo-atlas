@@ -1,10 +1,10 @@
 # tao12345666333/ankacloud
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tao12345666333/ankacloud) · [官网](https://ankacloud.moelove.info) · 个人维护
 
-**给开发者的编码 agent 云沙箱单用户控制平面，跨任务保留记忆**
+**给单人用的 coding agent 云沙箱控制面，跨任务保留记忆**
 
-自托管的编码 agent 控制平面：agent 在一次性云沙箱中执行任务，而记忆、人设与技能持久保存在控制平面并注入每个沙箱。架构为一个 FastAPI 进程加一个 SQLite 文件，单用户多线程设计，运行未经修改的 ankaloop 作为工作 agent。提供 Web UI 与 Telegram 通道、看板视图、内存面板、项目绑定仓库自动开 PR、GitHub 凭据注入、MCP 工具与定时任务。沙箱默认 E2B，也支持 Luxor、Runta、GMI Cloud、自托管 E2B 及本地 Docker。
+自托管的控制平面，管理运行在一次性云沙箱中的编码 agent：每个线程对应一个沙箱，代码、shell 与网络执行均在沙箱内隔离；agent 的记忆、人设与技能持久化在控制平面并注入每个沙箱，沙箱销毁后对话与事件流仍可回放。架构为单 FastAPI 进程加 SQLite 文件，无队列无 Redis；agent 本体为未修改的 ankaloop，控制平面仅负责线程注册、沙箱生命周期、消息转发与记忆持久化。支持 Web UI 与 Telegram 交互，沙箱提供方含 E2B、本地 Docker 等，模型端点为任意 OpenAI 兼容地址。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 沙箱一次性丢弃，记忆/人设/技能跨任务持久
-- 单 FastAPI 进程 + SQLite，无队列无 Redis，自托管
-- 支持 E2B/Luxor/Runta/GMI Cloud/本地 Docker 等沙箱后端
-- Telegram 通道、看板视图与内存面板（MEMORY/SOUL/IDENTITY 编辑）
+- 跨任务持久记忆：沙箱一次性丢弃，MEMORY.md/SOUL/IDENTITY 长期保留
+- 单进程架构：一个 FastAPI 进程加一个 SQLite 文件，无队列无 Redis
+- 多沙箱提供方：E2B 默认，支持本地 Docker、Luxor、Runta、GMI Cloud 等
+- Telegram 通道与家庭会话 agent 调度线程任务
 
 ## 适用场景
 
-- 自托管管理多个编码 agent 线程并保留长期记忆
-- 为每个任务在隔离沙箱中执行代码并自动开 PR
-- 通过手机 Telegram 与同一控制平面交互派发任务
+- 自托管管理在云沙箱中运行的编码 agent
+- 让 agent 跨会话记住仓库背景与此前决策
+- 通过手机 Telegram 追踪和派发后台编码任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2ffa2d5b5a0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2a8c5717ee52` · [字段定义](../../DATASET.md)*

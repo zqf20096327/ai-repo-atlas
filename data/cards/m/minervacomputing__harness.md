@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/minervacomputing/harness) · [官网](https://minervacomputing.com) · 个人维护
 
-**面向敏感数据与关键业务的受控 AI agent 运行引擎**
+**面向敏感数据与业务应用的受治理 AI agent 引擎**
 
-Minerva 的开源 harness：在 Cloudflare 上运行 agent 回合的引擎，含沙箱、权限检查与连接器。Agent 不持有凭证，命令在无密钥、无网络的封闭 microVM 中执行，每个调用先经按资源粒度（文件夹/标签/频道/金额等）的权限检查。提供 20 个连接器（Gmail、Slack、Stripe、GitHub 等）。产品侧为私有 Laravel 应用，自托管不被支持；需 Node 24 与 pnpm 10，可离线开发运行，账号仅限邀请。
+Minerva 的开源引擎部分：在 Cloudflare 上运行每个 agent 回合，包含沙箱、权限检查与连接器。核心机制是 agent 不持有任何凭证——命令在无密钥、无网络的密封 microVM 中执行，每次工具调用经网关按资源级权限检查（20 个连接器，覆盖 Gmail、Slack、Stripe、GitHub 等）。文件任务由对话专属 microVM 中的 shell 与 Python 处理。仅含引擎；托管产品端为私有 Laravel 应用，不支持自托管。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Minerva 的开源 harness：在 Cloudflare 上运行 agent 回合的引擎，含
 
 ## 能力要点
 
-- Agent 不持有凭证，命令运行在无网络无密钥的封闭 microVM
-- 每次工具调用前经按资源粒度的权限检查，deny 优先
-- 20 个连接器，覆盖邮件、文件、消息、工程、财务等
-- 每段对话有独立文件夹，可在 microVM 内执行 shell 与 Python 处理附件
+- agent 不持凭证：microVM 无密钥无网络，凭证加密存储
+- 每次调用经资源级权限检查，deny 优先
+- 20 个连接器，按文件夹/标签/频道/金额等粒度授权
+- 对抗 prompt injection：权限拦截与无密钥环境
 
 ## 适用场景
 
-- 让客服类 agent 在限定权限内执行退款、回复邮件等操作
-- 在敏感业务系统（Stripe/Gmail/Slack）上约束 agent 的每一步动作
-- 在对话沙箱中让 agent 用命令行和 Python 处理我上传的文件
+- 让客服 agent 在 Stripe 中执行限额内退款并回邮件
+- 企业内部让 agent 读取/操作 Gmail、Slack、Notion 等但受细粒度权限约束
+- 研究受治理 agent 的信任模型与架构设计
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Minerva 的开源 harness：在 Cloudflare 上运行 agent 回合的引擎，含
 ## 证据(README 行号)
 
 > L11: This repository is **Minerva's open harness**: the engine that runs each agent turn, with its sandbox, its permissi
-> L65: The engine is TypeScript on Cloudflare (Workers, Durable Objects, Containers and Dynamic Workers) around pi's durab
+> L22: - **Every call is checked.** Each action goes through Minerva's permission check, against the permissions you set, 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `14d31649bb4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `c84921b684ec` · [字段定义](../../DATASET.md)*

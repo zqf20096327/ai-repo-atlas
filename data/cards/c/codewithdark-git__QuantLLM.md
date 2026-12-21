@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/codewithdark-git/QuantLLM) · [官网](https://pypi.org/project/quantllm/) · 个人维护
 
-**一行代码加载、量化、微调、部署 LLM 的 Python 库**
+**量化加载与部署 LLM 的 Python 库，一行完成量化和推理**
 
-面向开发者与研究人员的一体化 LLM 量化工具库：核心 API 是单个 turbo() 函数，加载任意 HuggingFace 模型时自动检测硬件（GPU/CPU、VRAM、计算能力），选择量化位数（2-16 bit，BitsAndBytes 4/8-bit 或 HQQ 2-8 bit）、dtype、group size、Flash Attention 与 offload。内置 LoRA 微调、GGUF/ONNX/MLX/SafeTensors 导出、带模型卡自动生成的 HF Hub 推送、OpenAI 兼容推理服务器与基准测试 CLI。通过 pip 安装，MIT 许可。
+面向开发者、研究人员和团队的 Python 库，通过 4-bit/8-bit 量化技术对大语言模型进行加载、量化、生成、导出、微调、部署与基准测试。核心是 turbo() 单函数入口，自动检测硬件并选择量化位宽与配置；SmartConfig 按 GPU 显存决定 bits、dtype、flash attention 等参数。支持导出为 GGUF、ONNX、MLX、SafeTensors 格式，提供 OpenAI 兼容 API 服务器和 CLI 工具，模型可推送至 HuggingFace Hub 并生成模型卡。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- turbo() 单函数加载并自动选择量化（2-16 bit，BnB/HQQ）
-- LoRA 微调、多格式导出（GGUF/ONNX/MLX/SafeTensors）、HF Hub 推送
-- OpenAI 兼容推理服务器，自动检测 GGUF 后端
-- CLI 基准测试：tokens/sec、延迟、VRAM
+- turbo() 单函数完成加载、自动量化、生成、导出、推送全流程
+- SmartConfig 按模型规模与 GPU 显存自动选择量化位宽与设备配置
+- 支持 BnB 4/8-bit 与 HQQ 2-8-bit 量化，无需校准数据
+- 导出 GGUF/ONNX/MLX/SafeTensors，内置 OpenAI 兼容推理服务器
 
 ## 适用场景
 
-- 在显存有限的 GPU 上量化和运行大模型
-- 将 HuggingFace 模型导出为 GGUF 并推送到 Hub
-- 用 LoRA 在量化模型上做微调
-- 本地起 OpenAI 兼容 API 做推理服务
+- 在显存受限的 GPU 上量化加载大模型进行推理
+- 对量化模型做 LoRA 微调
+- 将模型导出为 GGUF 等格式并推送至 HuggingFace Hub
+- 基准测试量化模型的 tokens/sec 与显存占用
 
 ## 场景标签
 
-`模型量化` `微调` `推理引擎` · 领域:训练与推理
+`模型量化` `微调` `推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L20: That is the entire API. One function loads any HuggingFace model, auto-detects your hardware, picks optimal quantiz
-> L43: |**Quantise**|Built into load|BnB 4/8-bit or HQQ 2-8 bit, no calibration data needed|
+> L3: **Load, quantise, serve, benchmark, and push any LLM -- in one line.**
 > L47: |**Serve**|`quantllm serve ...`|OpenAI-compatible API, auto-detects GGUF backend|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ab23aa9b7cdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e9c9d0eb4f69` · [字段定义](../../DATASET.md)*

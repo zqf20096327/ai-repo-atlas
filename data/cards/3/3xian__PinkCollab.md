@@ -2,9 +2,9 @@
 
 ⭐ 19 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
 
-**Android 客户端：从手机远程使用电脑上的 Oh My Pi (OMP)**
+**手机远程操控 PC 上 OMP 编码会话的 Android 客户端**
 
-PinkCollab 是 Oh My Pi (OMP) 编码 agent 的 Android 客户端：在电脑上运行 npm 安装的 Gateway，手机通过 Tailscale Funnel 公网 HTTPS（或自有反向代理）配对连接，直接读取并继续电脑上已有的 OMP 会话，或在项目目录中启动新会话、左右滑动切换会话、使用斜杠命令与快捷输入。OMP 及其模型供应商配置保留在电脑端；限制包括同一会话不可与终端并行使用、工作区根目录不是操作系统沙箱。需要 Android 8.0+、Node.js 18+、Tailscale（默认方式）。
+面向在自己电脑上运行 Oh My Pi (OMP) 的开发者，提供 Android 客户端：无需手动导入即可读取并继续 PC 上的已有会话，在手机上新建/切换会话，模型与 provider 配置保留在电脑端。架构上由手机 APK 与 PC 端 Gateway 组成，默认经 Tailscale Funnel 提供公网 HTTPS 连接（配对凭证保护），也支持自有 HTTPS 反向代理的 external 传输；PC 端需 Node.js 18+。使用时须先关闭 PC 上对应 OMP 实例，Gateway 不提供 OS 沙箱隔离。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PinkCollab 是 Oh My Pi (OMP) 编码 agent 的 Android 客户端：在电脑上�
 
 ## 能力要点
 
-- 直接读取并继续电脑上已有 OMP 会话，无需手动导入
-- 默认经 Tailscale Funnel 公网 HTTPS 连接，手机无需安装 Tailscale
-- 支持自有 HTTPS 反向代理（Caddy/nginx）的部署方式
-- 手机端支持会话滑动切换、斜杠命令、快捷输入与任务删除
+- 手机读取并继续 PC 上已有 OMP 对话，滑动切换会话
+- Gateway 部署于电脑端，模型 provider 配置不离开本机
+- 默认经 Tailscale Funnel 公网 HTTPS，配对凭证访问
+- 支持 slash 命令浏览、快捷输入复用与 Stop/End 运行时控制
 
 ## 适用场景
 
-- 在外面用手机继续电脑上未完成的 OMP 编码会话
-- 从手机在项目目录中启动新的 OMP 会话并发送提示词
-- 管理多个项目的 OMP 会话并随时切换
+- 离开电脑时用手机继续 PC 上的编码会话
+- 在手机上为项目目录新建 OMP 会话
+- 配对多台手机访问同一台电脑
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ PinkCollab 是 Oh My Pi (OMP) 编码 agent 的 Android 客户端：在电脑上�
 ## 证据(README 行号)
 
 > L10: PinkCollab is an **Android client for Oh My Pi (OMP)**. Use OMP on your own computer from your phone.
-> L24: On your phone (Android 8.0 or later), install the Android APK.
+> L14: - Keep OMP and its model-provider configuration on your computer.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b9e76980ab39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c6a789b26129` · [字段定义](../../DATASET.md)*
