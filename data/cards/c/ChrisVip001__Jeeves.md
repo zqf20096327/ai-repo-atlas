@@ -2,9 +2,9 @@
 
 ⭐ 112 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
-**本地运行的 Rust agent 引擎：带编码工作区与审批验证内核**
+**本地 Rust agent 工作台：编码、提醒与任务交接内核**
 
-用 Rust 实现的 agent 引擎，核心是一个可接受模型与环境、协调多次调用并留存证据（审批、回执、验证）的内核。基于该内核提供三种形态：General 编码工作区（运行命令、执行测试、查看 diff，支持终端 UI、浏览器与 Electron 桌面端，本地保存会话历史）、Personal 单用户 CLI 提醒、Robot-use 模拟器。无 API key 可运行最小示例；正式使用需自行配置模型连接，费用由 provider 收取。源码发布，需 Rust 1.100+ 构建，桌面端需 Node.js 22.12+。
+基于 Rust 引擎的本地 agent 工作台，包含三个能力面：Workbench 编码工作区（执行命令、展示 diff、运行测试）、Commitments 后续提醒（本地收件箱按修订时间送达）、Handoff 模拟器（回执核验，物理操作被禁用）。内核接收模型与环境，一次决策可请求多个调用并按序匹配结果。默认无 API key 即可运行最小示例；模型连接由用户在设置中自行配置。0.2.0 为源码发布，桌面应用需本地用 Node.js 构建。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 一个内核驱动三种 agent：General 编码、Personal 提醒、Robot-use 模拟
-- General 支持终端 UI、浏览器与 Electron 桌面端，同一本地历史续接
-- 内核匹配每次调用结果并留存回执/证据（approvals、receipts、verification）
-- 无需 API key 即可运行最小示例（cargo run）
+- Rust 内核统一处理审批、回执与结果核验循环
+- 支持终端 UI、浏览器工作台与 Electron 桌面端同一份本地历史
+- 无 API key 的最小示例可验证决策-执行循环
+- 后续提醒在重启后由本地服务补发检查结果
 
 ## 适用场景
 
-- 让 AI 以本地工作区形式完成项目修改并审查 diff
-- 本地隐私优先地运行个人提醒类 agent
-- 为自研 agent 嵌入带验证与回执的执行循环
+- 让 agent 修改代码并审阅 diff 与测试结果
+- 为文件检查设定延后复查提醒
+- 本地优先方式管理个人任务与对话历史
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **A Rust agent engine with a coding workspace you can run locally.** Give General a task, watch the commands run, an
-> L56: The kernel accepts a model and an environment. An environment offers zero or one action. A model can request severa
-> L30: > General runs Bash with **your account's permissions**, without a sandbox or per-command approval. A working direc
+> L7: **Jeeves is a local agent workbench built on a Rust engine.** Watch commands run, review the patch beside the conver
+> L56: ## One kernel, three ways to check the outcome
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `82b3148f3fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a93f1ed47508` · [字段定义](../../DATASET.md)*

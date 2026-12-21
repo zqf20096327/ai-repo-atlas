@@ -2,15 +2,15 @@
 
 ⭐ 1,538 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/liliu-z/stashbase) · [官网](https://stashbase.ai) · 个人维护
 
-**本地优先 AI 工作区：沉淀指令模板与历史成果，供 coding agent 复用**
+**本地优先的 AI 工作台：为重复性工作沉淀指令与模板供 agent 复用**
 
-Electron 桌面应用，把常用指令、模板与过往工作以本地 Markdown 文件形式保存，在 Claude Code、Codex、Antigravity 及内置 StashBase Agent 间共享上下文；支持在 Chat 中让 agent 起草内容、按 Keep/Undo 逐条审阅文档改动、通过内置或外部 MCP 客户端读写项目文件。PDF/Word 提取与 OCR 在本地运行；agent 对话经由用户自有 provider 账号或官方托管的模型网关（Anthropic 直连、OpenRouter 分发）。提供 macOS/Windows/Linux 安装包与源码构建。
+Electron 桌面应用，把指令、模板和历史产出保存在本地 Markdown 文件中，跨 Claude、Codex、Antigravity 及内置 StashBase Agent 共享项目上下文；内置 Chat 供 agent 起草内容，对 Markdown 编辑提供逐项 Keep/Undo 的 Review 流程，并通过 MCP 向外部客户端开放读取、搜索与编辑项目文件的能力。PDF/Word 提取与 OCR 在本地运行；agent 对话需使用现有 provider 账号或经托管网关（含免费月度额度）。macOS 12+/Windows 10+ 为主，Linux 为社区支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@ Electron 桌面应用，把常用指令、模板与过往工作以本地 Markdow
 
 ## 能力要点
 
-- 指令、模板与历史工作以可审阅编辑的本地文件保存
-- 同一项目上下文在 Claude Code、Codex、Antigravity 与内置 Agent 间共享
-- Markdown 文档逐条 Keep/Undo 审阅 agent 改动
-- 对外暴露 MCP 连接配置，供外部 MCP 客户端读写项目文件
+- 指令、模板与过往产出以普通本地文件保存，可审查和编辑
+- 内置 StashBase Agent 作为无可 provider 账号时的回退，登录享免费月度额度
+- 通过 MCP 设置向外部 agent 客户端开放项目文件的读取、搜索与编辑
+- PDF/Word 文本提取与 OCR 本地运行，首次使用下载所需组件
 
 ## 适用场景
 
-- 反复撰写 LinkedIn 帖子、客户汇报等重复性内容时复用上下文
-- 把项目资料整理成模板，让 agent 沿用既有版式继续产出
-- 用本地文件集中管理给多个 agent 使用的指令与背景材料
+- 让 agent 基于既有模板起草 LinkedIn 帖子或客户更新
+- 把重复工作的指令与风格沉淀为可复用模板
+- 用本地文件集中管理并复用项目上下文给多个 agent
 
 ## 场景标签
 
-`AI 写作` `知识库管理` · 领域:内容生成
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: StashBase is a free, open-source desktop workspace for recurring work. Keep your
-> L104: To use an external MCP client, keep StashBase running and copy the connection
-> L105: configuration from `Settings → Advanced → External apps (MCP)` into that
+> L14: StashBase is a free, open-source desktop workspace for recurring work. Keep your
+> L16: Claude, Codex, Antigravity, or StashBase Agent for LinkedIn posts, client
+> L64:  built-in **StashBase Agent** is available as a fallback. Sign in to StashBase
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `6c35383209f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f1bcf795c043` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
 
-**按本机内存/预算筛选可运行 AI 模型的开放排行榜**
+**面向本地/云端选型者的 AI 模型排行榜，按统一分数排名**
 
-whatmodel.sh 是一个聚合已发布基准测试结果（46,452 条，覆盖 576 个基准）的 AI 模型排行榜，覆盖文本、图像、视频、TTS、STT 等类别，共收录 980 个模型，每个模型给出综合分数、API 价格、运行所需内存与获取方式。用户可通过 curl 命令按本机 RAM/VRAM 过滤（支持 macOS/Linux/Windows），网页版提供分数尺度选择与价格/内存图表。数据定期更新，本地运行条目标注 llama.cpp、LM Studio 等获取途径。
+whatmodel 是一个开放的 AI 模型排行榜：汇总 46,486 条已发布基准测试结果，为 982 个模型计算统一分数，并附价格、运行所需内存和获取途径。覆盖文本、图像、视频、语音合成、语音识别等类别；支持按 Mac/Linux/Windows 的内存与显存通过 curl 命令过滤可用模型，并提供 ASCII 图表与交互式站点。内容以数据清单形式呈现，模型分数依赖各基准集的可比性，无共享分数尺度的模型标记为 not yet calibrated。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ whatmodel.sh 是一个聚合已发布基准测试结果（46,452 条，覆盖 57
 
 ## 能力要点
 
-- 聚合 46,452 条公开基准结果，合成单一分数排名 980 个模型
-- curl 命令按本机 RAM/VRAM 过滤可运行的模型（Mac/Linux/Windows）
-- 每个模型标注价格、所需内存、上下文长度与获取链接
-- 覆盖 llm/图像/视频/TTS/STT 等多模态类别
+- 汇总 46,486 条基准结果，对 982 个模型给出统一分数
+- 支持按 Mac/Linux/Windows 内存与显存过滤可运行模型
+- 覆盖 llm、image、video、tts、stt 等多类别模型
+- 提供 score vs price / memory 的图表与终端 curl 访问
 
 ## 适用场景
 
-- 查我的 16GB Mac/12GB 显卡能跑哪些模型
-- 按预算比较各模型的分数与 API 价格
-- 找某个模型本地运行需要的内存和下载途径
+- 查看我的 Mac 内存能跑哪些本地模型
+- 按价格对比 API 模型的分数再做选型
+- 查找某个模型的价格、上下文长度和获取链接
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ whatmodel.sh 是一个聚合已发布基准测试结果（46,452 条，覆盖 57
 
 ## 证据(README 行号)
 
-> L1: whatmodel.sh: find the best AI models you can run
-> L3:  The open AI model leaderboard. Every model is ranked by one score built from 46,452 published benchmark results, wi
-> L15: Run `curl "whatmodel.sh/?mac=$(sysctl -n hw.memsize)"` to see what your Mac can run, or `curl whatmodel.sh` for thi
+> L3:  The open AI model leaderboard. Every model is ranked by one score built from 46,486 published benchmark results, wi
+> L5: **llm** · image · video · tts · stt · decision
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6f2609aaaef3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b50ea42fd12c` · [字段定义](../../DATASET.md)*

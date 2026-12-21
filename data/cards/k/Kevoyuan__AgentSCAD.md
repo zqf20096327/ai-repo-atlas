@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护
 
-**AI CAD agent：自然语言生成并验证 OpenSCAD 模型**
+**面向设计者的自然语言生成并校验 OpenSCAD 模型的 CAD agent**
 
-开源 CAD agent，将自然语言描述或本地导入的尺寸图纸转换为可编辑的 OpenSCAD 源码、STL 网格与 PNG 预览，并可本地编辑 STEP 实体。每次修改后重建几何并运行检查，支持自动修复（默认一次）与装配验证。提供浏览器工作区、CLI、MCP server 与 TypeScript SDK 四种形态；依赖 Bun 与 OpenSCAD，CAD 导入需本地 Python 环境（build123d/cadquery-ocp 等）。附自建功能装配基准与外部 CADGenBench 评分报告。
+开源 CAD agent，将自然语言描述或本地导入的尺寸图纸转换为可编辑的 OpenSCAD 源码、STL 网格与 PNG 预览，并支持对现有 STEP 实体的英文编辑。每次变更后本地重建几何体并执行检查，自动修复默认一次尝试。提供浏览器工作区（Bun/SQLite）、CLI（含 doctor/render/validate/verify 等子命令）、MCP stdio 服务器与 TypeScript SDK 四种接入方式；几何验证无需模型 key，模型请求发往用户在 Settings 中配置的 provider。README 附自建装配基准与外部 CADGenBench 提交结果及局限说明。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言/图纸→OpenSCAD，本地执行生成 STL 与 PNG 预览
-- 参数化重建无需再次调用模型；自动修复默认一次
-- 几何检查器输出 PASS/FAIL/SKIP/ERROR/NOT_RUN 报告
-- 以 CLI、MCP、SDK 与浏览器工作区多种方式接入
+- 自然语言/图纸生成 OpenSCAD，本地执行、测量并比对投影
+- STEP 实体英文编辑默认离线执行，带读回校验与 reviewRequired 标记
+- 几何验证器按规格报告 PASS/FAIL/SKIP/ERROR/NOT_RUN，可无模型 key 运行
+- 提供 CLI、MCP 服务器（modeling/verification/agent/core/cad-import 等配置档）与 TypeScript SDK
 
 ## 适用场景
 
-- 用自然语言生成带尺寸检查的参数化零件
-- 本地导入图纸或 STEP 文件做离线编辑与测量
-- 在编码 agent 中复用 CAD 技能与工具链
-- 对 STL 装配体按规格运行验证
+- 输入文字或尺寸图纸生成可编辑的 3D 打印用模型
+- 用英文指令修改已有 STEP 实体并核验受保护特征未变
+- 让编码 agent 或 MCP 客户端调用本地 CAD 工具链
+- 对 STL 网格按规格做尺寸与装配检查
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  An open-source CAD agent that designs, verifies, and iterates.
 > L14: Describe a part or import a dimensioned drawing locally to generate editable OpenSCAD, an STL mesh and a PNG previe
-> L44: 1. Open localhost:3000 → **Settings → Providers**. Choose a provider, enter a key if required, test the connection 
+> L121: |Let an MCP client call CAD tools|Configure a local stdio server and choose a profile below.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `58e10a889652` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `143845567ef7` · [字段定义](../../DATASET.md)*

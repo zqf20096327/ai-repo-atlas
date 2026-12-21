@@ -4,7 +4,7 @@
 
 **让 AI agent 通过 MCP 查询和管理 LibreNMS 网络监控**
 
-基于 Python 的 Model Context Protocol (MCP) 服务器，将 LibreNMS 网络监控数据与操作以工具形式暴露给 AI agent：覆盖设备/端口/库存/位置/分组、告警与告警规则、事件日志/syslog、图表、计费、BGP/OSPF/VRF、ARP/FDB 查询、传感器、服务与 Oxidized 配置等百余个工具。支持读写操作、只读模式、基于标签的工具过滤、速率限制、SSL/TLS 与审计日志。提供 PyPI、源码与 Docker 三种安装方式，需配置 LibreNMS URL 与 token。
+基于 Python 的 Model Context Protocol 服务器，将 LibreNMS 网络监控系统的数据与管理功能暴露为 MCP 工具，覆盖设备、端口、库存、位置、告警规则、事件/系统日志、图形、计费、BGP/OSPF/VRF、ARP/FDB、传感器与 Oxidized 配置等上百个工具。提供只读模式限制写操作、基于标签的工具过滤、速率限制、SSL/TLS 与审计日志。面向需要将网络监控数据接入 AI 代理与自动化流程的网络运维人员。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 上百个 MCP 工具覆盖设备、端口、告警、日志、计费、路由与配置备份等 LibreNMS 功能
-- 只读模式与基于标签的工具过滤保障安全
-- 速率限制、SSL/TLS、审计日志等安全与运维特性
-- 支持 PyPI/uvx、源码与 Docker 三种部署方式，HTTP Streamable 传输
+- 百余个 MCP 工具覆盖设备/端口/告警/路由/计费/日志等 LibreNMS 功能
+- 只读模式、标签过滤工具、速率限制等安全机制
+- 支持 PyPI、源码与 Docker（HTTP Streamable，端口 8000）部署
+- 图形以 MCP 图像（PNG）形式返回供客户端显示
 
 ## 适用场景
 
-- 通过 Claude 等 MCP 客户端自然语言查询网络设备状态与告警
-- AI agent 执行网络运维任务如确认告警、维护模式切换
-- 只读模式接入用于安全监控查询
+- 让 AI 助手查询网络设备状态、告警与流量图形
+- 通过对话式代理执行设备维护模式、告警确认等运维操作
+- 在网络自动化工作流中集成 LibreNMS 数据访问
 
 ## 场景标签
 
- · 领域:网络运维/AI 工具集成
+ · 领域:网络运维/监控工具集成
 
 ## 证据(README 行号)
 
 > L3: **Let AI agents query and manage LibreNMS network monitoring through the Model Context Protocol**
 > L15: LibreNMS MCP Server is a Python-based Model Context Protocol (MCP) server designed to provide advanced, programmabl
+> L157: ## 🧰 Available Tools
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8b468dd5a72c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `eda3db481da1` · [字段定义](../../DATASET.md)*

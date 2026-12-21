@@ -2,9 +2,9 @@
 
 ⭐ 253 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/aimeos/prisma) · [官网](https://php-prisma.org) · 组织维护
 
-**PHP 多媒体 LLM 统一接入包，供应用开发者调用**
+**给 PHP 开发者的多媒体 LLM 统一接口库**
 
-轻量级 PHP 包，通过统一接口将音频、图像、文本、视频相关的大语言模型接入 PHP 应用。按媒体类型划分 API 面：音频提供转写、配音、降噪、作曲等 10 个方法，图像提供生成、抠图、OCR、放大、向量化等 15 个方法，文本提供流式输出、结构化输出、翻译、嵌入等 6 个方法，视频提供生成、扩帧、超分等 8 个方法；统一提供工具调用、异步任务轮询、限流信息与按 HTTP 状态分类的异常。通过 Composer 安装，依赖 Guzzle HTTP 客户端发起请求，所有模型调用经由各 provider 的云端 API 完成。
+轻量级 PHP 包，通过统一接口接入音频、图像、文本、视频相关的 LLM 服务。覆盖 40 余个 provider，按媒体类型提供方法：音频（转写、合成语音、降噪、分离音轨等）、图像（生成、抠图、OCR、放大、向量化等）、文本（生成、流式、结构化输出、翻译、嵌入）、视频（生成、续写、重绘、放大）。支持工具调用、schema 构建、异步作业轮询、OpenAI 兼容网关与自定义 provider，通过 Composer 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接口覆盖音频/图像/文本/视频四类 API（转写、生成、OCR、向量化等）
-- 接入 40+ 云端 provider，并支持 OpenAI/Anthropic 兼容网关自定义 url
-- 提供流式输出、工具调用（含人工审批）、异步任务轮询与限流信息
-- 流式 Schema builder 定义工具参数，支持从 JSON Schema 数组创建
+- 音频/图像/文本/视频四类统一 API，40+ provider
+- 工具调用与 schema 构建、工具调用人工审批
+- 异步作业：轮询、队列、取消与恢复
+- 支持 OpenAI/Anthropic 兼容网关与自定义 provider
 
 ## 适用场景
 
-- 在 PHP 应用中统一调用多家厂商的语音转写与文本转语音
-- 为 CMS 或电商系统添加图像生成、抠图与 OCR 能力
-- 通过统一接口在多个文本模型供应商间切换而不改业务代码
+- 在 PHP 应用中统一调用多家图像/音频生成服务
+- 为文本模型接入工具调用与结构化输出
+- 通过 OpenAI 兼容网关接入本地推理服务
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Light-weight PHP package for integrating multi-media and text related Large Language Models (LLMs) into your applica
 > L106: ## Supported providers
-> L283: ## Installation
+> L154: Text generation also works with OpenAI-compatible services (beta) by passing their `url` to an existing provider, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d410ed4ad31b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5db9dc27472a` · [字段定义](../../DATASET.md)*

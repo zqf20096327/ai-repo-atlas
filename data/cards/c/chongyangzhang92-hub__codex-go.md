@@ -2,9 +2,9 @@
 
 ⭐ 141 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**在 Android 手机上本地运行 Codex CLI 并内置虚拟屏引擎**
+**让开发者在 Android 手机上运行 Codex CLI 与虚拟屏 GUI agent**
 
-将 Codex CLI 移植到 Android 手机本地运行的工具，内置可在设备上运行的虚拟屏引擎，无需电脑或云端虚拟机。用户描述任务后，由系统决定使用命令行还是打开虚拟屏上的应用；支持最多四个虚拟屏并行操作，提供 /screens、/status、/hub、/recall 等命令管理任务与记忆，附带 17 个个人助理工具、12 个技能模板、圈搜识图、Mac 屏幕镜像等功能。模型由用户自选，可能需要联网与 API key；与 OpenAI 无关联，由个人独立发布。
+面向 Android 用户的移动端 agent 工具：内置 Codex CLI 在手机本地运行，配合 Skydive 类虚拟屏引擎在无 PC、无 root 条件下操控多个应用界面；集成 Dot/Muse 云电脑伴侣功能，可把异步任务委托给云端执行；APK 内打包完整可编译源码（codex-go-source）与设备端自编译脚本，agent 可在手机上修改并重建自身 APK。模型通过 BYOK 接入自选供应商，项目独立开发、与 OpenAI 无关联。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Codex CLI 与虚拟屏引擎在手机本地运行，无需 PC 或云 VM
-- 兼容手机上最多四个虚拟屏可并行或串行执行任务
-- 通过 CC Switch 或兼容 Chat Completions 端点接入自选模型
-- 17 个个人助理工具与 12 个技能模板，支持定时/事件触发自动化
+- Codex CLI 与多虚拟屏在 Android 本地运行，无需 PC 与 root
+- APK 内置完整可编译源码与设备端自建脚本（--bootstrap-sdk/--build-apk）
+- Dot/Muse 云电脑伴侣：任务委托云端、定时主动提醒
+- BYOK 接入 DeepSeek/OpenAI/Claude/Gemini/OpenRouter 或自定义端点
 
 ## 适用场景
 
-- 在手机上比较多个电商店铺的商品价格与保修条款并生成表格
-- 在虚拟屏上并行运行多个应用工作流，同时可手动接管其中一屏
-- 拍照圈选物体后本地提取线索并搜索识别
-- 录制会议、提取要点并起草跟进邮件
+- 在手机上并行操控多个购物/应用界面完成比价等任务
+- 把长时间任务委托给云电脑，手机锁屏后继续执行
+- 让 agent 在设备上修改并重新编译应用自身源码
+- 通过圈搜/语音等方式对屏幕内容提问与检索
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L13: **Bring Codex to your phone — with a built-in on-device Skydive-class virtual-screen engine (no PC, no cloud VM).**
-> L55: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
-> L61: **What runs on the phone?** The CLI and virtual screens run locally without a computer. You choose a model provider
+> L15: **Bring Codex to your phone — with an on-device Skydive-class virtual-screen engine (no PC, no root), Dot (full Cha
+> L80: Codex CLI runs directly on your Android phone. Describe a task and codex go decides when to use the command line an
+> L37:  • Bring Your Own Model (BYOK) : shown running on <code>deepseek-flash</code>, or switch in one tap to OpenAI, Clau
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2ed80da05bb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fbb47ebae0f8` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/termilly/termilly) · [官网](https://termilly.com) · 个人维护
 
-**跨平台终端管理器：在同一工作区运行与协调 AI 编码代理**
+**给开发者的终端工作区：统一运行和管理 shell 与 AI 编码代理**
 
-面向 Windows/macOS/Linux 的终端与 AI 代理管理器，将按项目分组的工作区、多 shell（PowerShell、WSL、SSH 等）、标签与分屏布局整合为一体；支持会话重启恢复、加密持久化与后台保活。针对编码代理提供侧边栏状态显示（Claude Code/Codex 的工作/等待/完成）、代理输出视图、文件改动 diff 预览、任务清单与定时代理提示词；并提供 termilly 命令与 MCP server 供脚本和代理调用终端。提供三平台安装包，也可从源码构建（需 .NET 10 SDK 与 Node.js 24）。
+跨平台桌面终端管理器，把终端与 AI 代理放入同一工作区：终端按项目分组为工作区（标签、分栏、重启后保留滚动回溯），支持 PowerShell、cmd、Git Bash、WSL、SSH、串口等；代理方面在侧边栏显示 Claude Code、Codex、GitHub Copilot、OpenCode 的状态并在需要时通知，支持就地回答代理提问、团队协作运行、每代理独立 git worktree。另含 Git 图形窗口、全局搜索历史输出、To do/Notepad、`termilly` 命令与 MCP server。提供 Windows/macOS/deb 安装包，也可从源码构建（.NET 10 SDK + Node.js 24）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Claude Code 与 Codex 状态在侧边栏/标题栏显示，并附通知
-- 代理编辑的每个文件的 diff 变更预览
-- termilly 命令与 MCP server 使脚本和代理可操作终端
-- 工作区会话恢复，关闭窗口可不终止 shell
+- 侧边栏显示各代理状态并在需要人工时通知
+- 团队运行与 worker 分工，每个代理独立 git worktree
+- 统一搜索终端、命令历史与输出（含已关闭终端）
+- 提供 `termilly` 命令与 MCP server 供脚本和代理调用终端
 
 ## 适用场景
 
-- 在同一界面并行管理多个编码代理与 shell 会话
-- 代理改代码时实时查看文件 diff 并在完成后人工复核
-- 通过手机或另一台电脑远程访问工作区与代理
-- 定时执行命令与代理提示词并接收报告
+- 在多个项目工作区中并行运行多个编码代理并统一查看状态
+- 通过手机或另一台电脑远程访问工作区里的终端和代理
+- 把仓库中的 GitHub issue 指派给代理处理
+- 用图形界面查看 Git 历史并解决合并冲突
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L4: Termilly brings terminals and AI agents together in a unified workspace where you can run, search, manage, and coord
-> L29: - **Coding agents in view.** Claude Code's and Codex's state (working, waiting for you, done) shows in the sidebar 
-> L37: - **Every shell.** PowerShell, cmd, Git Bash, WSL, SSH (with your `~/.ssh/config`), serial ports and network consol
+> L36: - **See which agent needs you.** Claude Code, Codex, GitHub Copilot and OpenCode show their state in the sidebar, w
+> L55: - **Scriptable.** A `termilly` command and an MCP server, so scripts and agents can use your terminals.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5447d4c07e57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `efe1ccd39124` · [字段定义](../../DATASET.md)*

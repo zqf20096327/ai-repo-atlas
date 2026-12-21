@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**安卓设备上的 MCP 服务器：让 AI agent 远程操作手机**
+**Android 上的 MCP 服务器：让 AI 代理直接操作手机并运行定时自动化**
 
-在 Android 设备本地运行的 MCP 服务器，向 ChatGPT、Claude、Gemini 等 agent 开放 8 类工具（屏幕观察与触控、应用与剪贴板、文件系统、shell 命令、网络诊断、自动化编排等），每个工具带 readOnlyHint/destructiveHint 等安全注解。提供两种形态：普通 App 版（Accessibility/Shizuku）与 root 模块版（Magisk/KernelSU/APatch，开机自启）。agent 通过 OpenAI Secure MCP Tunnel、内置 Tailscale Funnel、自建 HTTPS 隧道或本地回环端口接入，配一次性配对码 OAuth。支持把一次性指令保存为定时/事件触发的自动化，脱离 AI 会话持续运行。
+运行在 Android 手机上的 MCP 服务器，通过 Accessibility/Shizuku 或 root 两种版本，让 Claude、Gemini、ChatGPT 等代理读取屏幕、点击输入、管理文件、执行命令与诊断网络；代理创建的自动化任务保存在手机上按时独立运行。远程连接经内置 Tailscale、Cloudflare Tunnel（root 版）或 OpenAI 官方隧道，配对码一次性使用且可随时撤销。支持 Android 13–17，无 PC 与 ADB 依赖。
 
 ## 筛选速览
 
@@ -12,35 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 类 MCP 工具：屏幕视觉操作、应用控制、文件、shell、网络、自动化等
-- 三种接入方式：ChatGPT 官方隧道、内置 Tailscale Funnel、本地回环 Streamable HTTP
-- 自动化在设备本地保存并按 RRULE/间隔/事件触发，无需 AI 会话在线
-- App 版与 root 模块版双形态，root 版开机自启且支持 root 身份执行命令
+- 提供 visual/android/filesystem/command/network 等 8 类 MCP 工具，代理可直接操作手机
+- 自动化任务保存在手机本地，无代理参与下按时运行
+- 支持内置 Tailscale、Cloudflare Tunnel 与 ChatGPT 官方隧道三种远程连接方式
+- 代理逐一配对审批、令牌仅存哈希、更新带签名校验
 
 ## 适用场景
 
-- 让 ChatGPT/Claude 直接在手机上完成点击、输入等操作
-- 把一次性指令保存为定时自动化任务持续执行
-- 通过 root 版在无界面后台运行设备任务
-- 在手机上诊断 DNS/TCP/TLS 或抓包分析网络问题
+- 用自然语言让代理在手机上设置闹钟、清理文件、排查网络
+- 设定每天定时执行的手机自动化任务
+- 在外通过网页版 ChatGPT 或 Claude Code 远程操作手机
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  An on-device MCP server for Android.
-> L42: |**Local MCP**|Agents on the same device, or on a computer over `adb forward`|Streamable HTTP on `127.0.0.1:8765/mc
-> L63: Ask an agent once and the phone keeps doing it. Automations are saved on the device and run without
+> L7:  An MCP server that runs on your Android phone, so Claude, Gemini, ChatGPT and other agents can use it.
+> L44: ## Install
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0cc73835c946` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4f0233905e79` · [字段定义](../../DATASET.md)*

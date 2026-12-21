@@ -2,9 +2,9 @@
 
 ⭐ 160 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/vahmoh/Veda) · [官网](https://www.vedaos.org) · 个人维护
 
-**Rust 编写的内置 AI 代理的操作系统，桌面或代理两种模式**
+**内置语音/对话 Agent 的 Rust 微内核桌面操作系统**
 
-以 Rust 从 UEFI 引导器、微内核到窗口系统与应用全部自研的操作系统，x86-64 PC 与 QEMU、ARM64 QEMU 上运行。代理作为系统服务从引导即存在，通过应用声明的类型化动作操作软件（内置动作超 100 个），不可撤销操作须经用户同意。桌面模式以窗口交互、代理辅助；代理模式由对话驱动。代理的模型、语音、唤醒词均为设置项，语音经 Deepgram，也可用本地运行的语言模型（仅文字）。GPL-3.0-only 许可，可装 USB live 系统或安装到磁盘与 Windows/Linux 并存。
+以 Rust 编写的微内核操作系统：UEFI 引导、能力机制微内核、用户态服务、合成窗口系统与完整桌面（浏览器、编辑器、照片、音乐等内置应用）。Agent 从开机起作为系统服务运行，通过应用声明的类型化动作操作应用（内置动作 100+），敏感与不可撤销操作需用户确认。提供两种模式：Desktop Mode 下窗口操作、Agent 辅助；Agentic Mode 下用户说/打字，Agent 控制屏幕。可构建 ISO 从 USB 运行或安装到磁盘（可与其他系统共存）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置代理服务：类型化动作机制，与键鼠同一代码路径操作应用
-- 同意机制：敏感与破坏性操作须用户确认，仅桌面 shell 可应答
-- Rust 微内核 + 用户态服务自重启，Linux 驱动运行于自研 hypervisor 的 VM 中
-- 可切换本地语言模型或 Deepgram 云语音
+- Agent 通过应用声明的类型化动作操作，与键鼠同一代码路径，内置动作 100+
+- 不可撤销操作的系统级确认机制（Consent）
+- Rust 微内核 + 用户态服务自动重启 + IOMMU 隔离的 Linux 驱动 VM
+- 语音唤醒（"Hey Veda"）与本地语言模型推理两条路径
 
 ## 适用场景
 
-- 在专用硬件上体验代理与桌面一体化的操作系统
-- 开发 agentic 应用并通过 ui toolkit 声明动作接入代理
-- 在 QEMU 中研究微内核、驱动 VM 与窗口系统架构
+- 在 QEMU 或 x86-64 PC 上体验带 Agent 的桌面操作系统
+- 通过说或打字让 Agent 代为操作桌面应用
+- 为 Rust 应用声明类型化动作使其可被 Agent 操作
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: **The Agentic-Native Operating System**
 > L5: An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen
 > L23:  An agent in the system A service from boot that wakes when you say its name. Its model, its voice and even its nam
-> L29:  A complete desktop Accounts for everyone who shares the computer, a compositing window system, a lock screen, scre
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `73966d47ca5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a0757d975b48` · [字段定义](../../DATASET.md)*

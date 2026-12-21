@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
-**为 LLM 应用提供结构化输出检查点的 Python 库**
+**给 LLM 应用加输出可靠性检查点的 Python 库**
 
-零依赖的 Python 检查点层，插在 LLM 响应与应用下一步动作之间，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）。提供同步 check()、异步 acheck() 与基于自备比较器的 check_with_evidence()，覆盖解析、歧义、置信度阈值（默认 0.7）与证据一致性检查，支持自定义输出指令后缀与 provider 原生响应解析。模型调用由应用自持，库本身不接入任何 provider。MIT 许可，经 PyPI 安装，README 明确说明结果不构成事实正确性保证。
+零依赖的 Python 库，在 LLM 响应与应用下一步动作之间插入检查点，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）。提供 check()、check_with_evidence()、acheck() 三个 API：检查解析、歧义、自报置信度与自定义验证器，并可基于应用提供的证据做对比判断；不自行调用 LLM，模型访问由使用方传入。面向构建 LLM 应用的开发者，以 PyPI 包 boothpy 发布，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 三种检查点 API：check()、check_with_evidence()、acheck()，输出结构化状态码
-- 证据一致性检查由应用提供比较器（关键词匹配或 NLI 模型）
-- 零依赖、provider 无关，模型调用函数由应用传入
-- 支持自定义输出后缀与 provider 原生响应格式的 parse_fn
+- 零依赖、provider 无关：由应用提供模型调用函数
+- check_with_evidence() 基于证据比较器校验答案，可拦截与文档矛盾的回答
+- 结构化状态码与诊断字段（method/call_failed/attempts）区分失败原因
+- 支持 parse_fn 适配 provider 原生返回格式与 suffix 自定义输出指令
 
 ## 适用场景
 
-- 拦截 LLM 应用中低置信、歧义或解析失败的输出
-- 用证据比较器阻止与文档相矛盾的回答
-- 本地小模型场景下区分模型调用失败与检查不通过
+- 在生产应用中拦截低置信或无法解析的 LLM 输出
+- RAG 场景下校验答案是否与检索到的政策/文档一致
+- 本地模型（Ollama）输出质量检查与异步执行流接入
 
 ## 场景标签
 
- · 领域:LLM 基础设施/可靠性
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L36: BOOTH adds a checkpoint between an LLM response and your application's next action. It returns a structured `BoothR
-> L225: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
+> L164: |`booth.check_with_evidence()`|Synchronous|Evaluates a supplied answer against application-provided evidence using
+> L227: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b49bc6e5f7db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `912bd1f48372` · [字段定义](../../DATASET.md)*

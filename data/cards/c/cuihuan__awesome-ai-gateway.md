@@ -2,9 +2,9 @@
 
 ⭐ 171 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
-**280+ AI 网关选型清单：决策树+手册+可复现基准**
+**AI 网关选型清单：280+ 网关决策树、手册与可复现成本基准**
 
-以清单形式组织 280+ 个 AI 网关项目的目录：提供按路由、成本、合规、缓存、K8s、MCP 等需求分支的决策树，附 9 章 online 手册讲解网关的工作与失效机制（协议兼容、故障转移、缓存经济学、计量计费），并用单元测试脚本从公开价格数据计算成本、以 CI 每日刷新 stars 数据，为每个结论附带带日期的证据。双语（英文/简体中文），CC0 许可，声明无厂商赞助与推广链接。面向需要在托管与自托管网关之间选型的工程师。
+面向需要为应用接入 LLM 网关的工程师，提供覆盖 280+ 网关的决策树、按需求分类的快速推荐表、9 章讲解网关工作原理与失效模式的手册，以及由带单元测试脚本计算的成本对比数据。CC0 许可，声明无厂商赞助与联盟链接，成本数据可通过开源工具复现，条目附日期证据；同时维护网关领域 2026 年格局变化追踪（归档、收购事件）。中英双语。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 280+ 网关的决策树，按成本/合规/自托管等需求分支
-- 9 章手册讲解网关工作与失效机制，全部章节已上线
-- 成本表由单元测试脚本从公开价格数据计算，stars 经 CI 每日刷新
-- 独立实测各网关延迟（Bifrost 0.57 ms vs LiteLLM 6.62 ms 等）
+- 280+ 网关的决策树与按需求快速推荐（路由/成本/合规/K8s/MCP）
+- 9 章手册讲解网关兼容性、路由、缓存、计量等机制与失效模式
+- 网关自身延迟实测数据与可复现成本基准（带单元测试脚本）
+- 声明 CC0、无厂商赞助、无联盟链接，条目附日期证据
 
 ## 适用场景
 
-- 选型 AI 网关时按需求和信任等级快速筛选
-- 想理解网关在协议转换、故障转移、缓存上的真实行为
-- 核算不同模型/网关下同一任务的 token 成本差异
-- 对已部署的网关做延迟与协议保真的自测
+- 我要为多模型接入选一个 AI 网关，按成本或合规需求快速筛选
+- 想了解网关的缓存、计量、故障转移等机制如何实际工作
+- 需要自行验证各网关的成本与延迟数据后再做决策
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Gateway Awesome
 > L8: > **Pick one in ~10 seconds, understand why, and check every number yourself.** A decision tree over 280+ gateways, 
-> L59: > **Why this matters:** the same task can cost **up to ~55× more** depending on the model behind your gateway (2026
-> L101: _The list tells you **which** gateway; these chapters teach you **how they work and why they fail** — same evidenc
+> L99: ## 📖 Learn: how AI gateways work
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `32608c95bb18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `618be463ad43` · [字段定义](../../DATASET.md)*

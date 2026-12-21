@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,911 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
+⭐ 1,911 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
 
-**面向浏览器用户的开源 AI agent 扩展，支持页面对话与任务自动化**
+**开源浏览器 AI Agent 扩展：在侧边栏对话、操作页面并执行多步工作流**
 
-WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI agent：可阅读当前页面（经无障碍树读取文本、表单、表格、PDF）、代用户点击/输入/导航，并支持 Ask/Act/Dev 三种权限模式与多步工具循环（默认 130 步）。模型可自选：内置默认模型无需配置，或接入 llama.cpp/Ollama/vLLM 等 OpenAI 兼容本地服务器，或 163 张云 API provider 卡。另含视觉模式、计划审批、保存的工作流与定时任务。需通过浏览器扩展商店安装或源码加载。
+WebBrain 是一款运行于 Chrome/Firefox/Edge 的浏览器扩展，把 AI Agent 放在标签页旁的侧边栏中：可读取当前页面（文本、表单、表格、PDF，经无障碍树）、回答问题，或在 Act 模式下点击、输入、导航、上传下载、填写表单，并支持最多 195 步的多步自主工具循环、Vision 截图坐标操作、计划审批、可复用工作流与定时任务。模型可自选：本地 llama.cpp/Ollama 等任意 OpenAI 兼容服务器、云 API 或免配置的托管默认模型，另提供桌面端 Companion 应用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏提供 AI agent�
 
 ## 能力要点
 
-- Ask/Act/Dev 三模式权限控制，按消息自动选择或以 /ask /act /dev 指定
-- 多步自主工具循环（可配置至 195 步）与 Act 前的结构化计划审批
-- 163 张内置 provider 卡，含 OpenAI 兼容本地服务器与 WebGPU 本地选项
-- 保存工作流、/schedule 定时任务与 /watch 页面轮询
+- 三种权限模式（Ask 只读/Act 操作/Dev 页面编辑），按消息自动选择或 /ask /act /dev 手动指定
+- 164 张内置 provider 卡片，支持任意 OpenAI 兼容本地服务器（llama.cpp/Ollama/vLLM/LM Studio 等）
+- Vision 模式下仅发送屏幕变化部分，支持 retina 与浏览器缩放
+- token 感知的自动上下文压缩与保存的工作流复用/导出
 
 ## 适用场景
 
-- 让 agent 代我在网页上填表、搜索、导航执行任务
-- 对当前页面提问、总结并核对支持性引文
-- 用本地 Ollama/llama.cpp 模型在浏览器内运行 agent
-- 把成功运行保存为可复用工作流并定期轮询页面
+- 让 AI 总结当前页面或查找页内特定信息
+- 让 Agent 代为完成网页填表、导航、下载等多步操作
+- 对接本地模型在浏览器中做私有推理
+- 文献阅读辅助：论文操作、引用草稿（APA/MLA/BibTeX）、多来源对比
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `工作流自动化` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3ff8646cf02a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `156051767368` · [字段定义](../../DATASET.md)*

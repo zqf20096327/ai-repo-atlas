@@ -2,9 +2,9 @@
 
 ⭐ 341 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
-**让网站 AI 聊天运行在访客自有 AI 账号上的 SDK**
+**让网站 AI 功能运行在访客自有 AI 账号上的 SDK**
 
-TensorPass 的开源 SDK，为网站添加 AI 聊天、可回答的搜索框或 AI 模式，推理请求经 AI Wallet（浏览器扩展或 iOS/Android 应用）以访客自己的 ChatGPT、Claude、Gemini、Grok 或 OpenRouter 账号执行，站点无需持有供应商密钥、不承担每次回答的费用。站点将自身数据与工具暴露为 MCP 服务器，由访客的模型经 SDK 调用。提供四个 @tensorpass 包：核心客户端、React 组件、Web Components 与设计令牌，另附 WordPress 插件、Claude Code 插件、demo 与示例。
+TensorPass 的开源 SDK：为网站提供 AI 聊天、可回答的搜索条或 AI 模式，推理请求经 AI Wallet（浏览器扩展或 iOS/Android 应用）以访客自己的 ChatGPT/Claude/Gemini/OpenRouter 账号发出，网站不承担推理费用、无需持有 provider key。站点通过 MCP server 暴露自有数据与工具，访客的模型经 SDK 调用。提供 React、Web Components、WordPress、Shopify 等集成与站点密钥机制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ TensorPass 的开源 SDK，为网站添加 AI 聊天、可回答的搜索框或 
 
 ## 能力要点
 
-- 一行 script 标签加一个元素即可在任意页面加入聊天（jsDelivr 分发）
-- 访客凭据保存在 AI Wallet 中，站点不持供应商密钥、不为回答付费
-- 站点以 MCP 服务器暴露自有数据与工具，模型由访客账号提供
-- 提供 React hooks、Web Components、WordPress 插件与 Claude Code 插件四种接入形态
+- 推理计费归属访客账号，站点零成本且不持有 provider key
+- 站点经 MCP server 暴露数据与工具，模型在页面内调用
+- 提供 React Hooks、Web Components、WordPress 插件、Claude Code 插件等多形态集成
+- 站点密钥开启免费回答、登录、探索与连接器四项功能
 
 ## 适用场景
 
-- 为网站文档、目录或预订查询添加由访客账号付费的 AI 聊天
-- 把站内搜索升级为能回答问题的搜索框
-- 让访客用自己的 ChatGPT/Claude/Gemini 额度使用站点的 AI 功能
+- 给文档站或电商站加一个由访客账号付费的 AI 聊天
+- 实现能查询站内目录、订单或文档的搜索条
+- 避免自持 API key 下的按次付费与滥用风险
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L42: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
-> L82: |`@tensorpass/aiconnect`|`AiConnect`, the connection to the visitor's AI through the wallet. `AiConnect.fetch` and 
+> L79: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
+> L89: The site keeps its own data and tools. It exposes them as an MCP server, and the visitor's model calls them from th
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `71eda5ade7ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4fc1e5c1873a` · [字段定义](../../DATASET.md)*

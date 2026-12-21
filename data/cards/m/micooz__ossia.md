@@ -1,10 +1,10 @@
 # micooz/ossia
 
-⭐ 47 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/micooz/ossia) · [官网](http://ossia.apporz.com) · 组织维护 · 中文 README
+⭐ 47 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/micooz/ossia) · [官网](http://ossia.apporz.com) · 个人维护 · 中文 README
 
-**AI-native 乐谱软件：让 agent 通过对话创建与编辑乐谱**
+**AI 原生乐谱软件：通过对话让 agent 创建、编排与转录乐谱**
 
-面向音乐创作者、教师与制谱者的开源（GPL-3.0）乐谱软件，核心机制是通过 MCP/集成面板连接 AI agent（Codex、Claude Code、DeepSeek Harness 等），以 `$ossia`/`/ossia` 指令驱动对话式制谱、编曲、转谱与乐理分析。本地支持五线谱/简谱编写、MusicXML/MIDI/PDF/图片导入导出（PDF/PNG/SVG/WAV），乐谱库与版本历史存于本地目录。限制：安装包未签名，图像/音频转谱模型不支持 Intel Mac，音频转谱为实验性且结果需人工校对。
+基于 Rust 与 LilyPond 引擎的开源乐谱软件，用户通过 AI agent 对话完成制谱、编曲、转谱与乐理分析。软件内置 MCP 配置与 Skill，可一键检测并连接多个 agent 客户端；支持导入 MusicXML/MIDI/PDF/图片与音频转谱（可选本地或在线 OMR 模型服务），导出 PDF/PNG/SVG/MusicXML/MIDI/WAV。乐谱库、版本历史本地存储。安装包未签名，macOS 应用未经公证；多数图像与音频转谱模型不支持 Intel Mac。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键连接主流 agent（Codex/Claude Code/DeepSeek Harness 等），其他 agent 可经 MCP 配置手动接入
-- MusicXML/MIDI/PDF/图片导入，PDF/PNG/SVG/MusicXML/MIDI/WAV 导出
-- 本地或在线 OMR 乐谱识别，音频转谱模型链（MuScriptor/Piano Transcription/DuET/Beat This!）
-- 乐谱库、原始文件与版本历史全部本地存储，支持局域网分享
+- 一键连接多个 agent（MCP 配置与 Skill，支持手动接入其他 agent）
+- 导入乐谱图片/PDF，可选本地 OMR（Audiveris、Copisteria、homr）或在线服务
+- 音频转 MIDI 的模型服务（MuScriptor、Piano Transcription、DuET、Beat This!）
+- 乐谱库与版本历史本地存储，更新源可切换国内优化线路
 
 ## 适用场景
 
-- 从一段录音或乐谱图片生成草稿乐谱并让 agent 校对细化
-- 把现有曲目编配为四手联弹、吉他谱或简谱
-- 分析调性与和声、移调，用于教学场景
+- 和 agent 对话创建或改编独奏、合奏与吉他谱
+- 把乐谱图片或 PDF 转成可编辑乐谱并校对
+- 把录音或 MIDI 转成草稿乐谱并整理速度与版面
+- 导出 MusicXML 在其他制谱软件中继续编辑
 
 ## 场景标签
 
- · 领域:音乐/创作工具
+ · 领域:音乐/桌面工具
 
 ## 证据(README 行号)
 
 > L11: Ossia is AI-native music notation software built for a great experience. It gives AI agents the tools and guidance 
-> L21: Ossia connects to popular AI agents with one click (see Connect an agent for the full list). It also lets you:
 > L116: Ossia can detect and connect these agents directly:
+> L126: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `751b6b99dc20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4fe20af951e3` · [字段定义](../../DATASET.md)*

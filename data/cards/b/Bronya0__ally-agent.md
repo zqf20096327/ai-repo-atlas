@@ -2,9 +2,9 @@
 
 ⭐ 153 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
 
-**轻量原生桌面 AI 编程助手，对话中理解项目并改代码**
+**桌面端 AI 编程助手：对话理解项目、改码与远程开发**
 
-用 Go 与 MyGo 构建的跨平台桌面应用，通过对话读取、搜索、编辑项目文件并执行命令；支持授权 SSH 节点后进行远程读写与文件传输，多工作区与并行子代理并行开发。工具层写入受工作区边界、文本匹配与原子写入保护，发行包内置 ripgrep 与 fd。模型接入走 OpenAI Chat Completions/Responses、Anthropic Messages 及兼容服务，或 ChatGPT 登录；支持 MCP（stdio/SSE/Streamable HTTP）、JS/TS 插件系统、本地 HTTP API 与无头运行。提供 Windows/macOS/Linux 安装包，构建需 Go 1.27.3 与 Python 3.9+。
+使用 Go 与 MyGo 构建的原生桌面 AI 编程助手，支持 Windows、macOS 和 Linux，通过安装包分发。功能覆盖工作区文件的读写搜索（内置 ripgrep 和 fd）、可视化 Diff、SSH 远程开发、多工作区与并行子代理、MCP 工具接入、Skills 加载、JS/TS 插件系统、本地 HTTP API 与无头运行。模型侧支持 OpenAI、Anthropic 及兼容服务，可配置多 API Key 故障转移与 prompt 缓存。新用户默认开启桌宠形象。源码构建需 Go 1.27.3 与 Python 3.9+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多工作区并行开发与并行子代理，主代理兜底子代理决策
-- 原生支持 SSH 远程开发，本机与远端批量传文件
-- MCP 三种传输协议与 JS/TS zip 插件系统
-- 本地 HTTP API 与 --headless 无头运行，定时任务持久化
+- SSH 授权后读写远程文件、执行命令并批量传输文件
+- 多工作区并行开发与并行子代理，任务中心查看日志
+- MCP 支持 stdio/SSE/Streamable HTTP，zip 即装 JS/TS 插件
+- 本地 HTTP API 与 --headless 无头运行，供脚本与 IDE 集成
 
 ## 适用场景
 
-- 在对话中让 AI 理解并修改本地项目代码
-- 授权 SSH 节点后在远程主机上执行开发任务
-- 通过 MCP 与插件扩展 AI 助手的工具能力
-- 服务器上无桌面环境时以无头模式调用本地 API
+- 在桌面端通过对话让 AI 读写本地项目文件并执行命令
+- 授权 SSH 节点后把开发任务交给远程主机
+- 接入多个模型服务并按优先级故障转移 API Key
+- 无桌面环境下以无头模式提供本地 HTTP API 供自动化调用
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e19322f4cf54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e489553c5c7d` · [字段定义](../../DATASET.md)*

@@ -2,34 +2,34 @@
 
 ⭐ 141 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
 
-**在本地仓库内工作的编码 Agent 终端工具**
+**在本地仓库工作的编程 agent CLI：读取代码、修改文件、运行测试**
 
-以 Rust 编写的终端 UI 编码 Agent：读取代码、编辑文件并运行测试，改动以可审查的 diff 形式呈现，支持会话恢复（resume）、目标驱动任务（/goal）与 CLI 直接执行任务（leveler run）。模型理解与执行由模型负责，工具层提供事实、权限、安全与持久化环境。提供 Auto/Restricted/Full 三档权限模式，会话记录留在本机。安装支持 macOS、Linux 与 Windows x86_64，安装包带 SHA-256 校验。
+CodeLeveler 是运行在用户本地工作区的编程 agent，读取代码、编辑文件并运行测试，用户可在终端检查工具输出与 diff，支持会话恢复、直接从 CLI 执行任务，以及带验收标准的 /goal 目标运行。模型接入采用可配置 provider（OpenAI 兼容接口），会话记录留在本地。权限分 Auto/Restricted/Full 三档。安装覆盖 macOS（Apple Silicon/Intel）、Linux x86_64 与 Windows x86_64，安装包带 SHA-256 校验；Linux 受限命令依赖 bubblewrap。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 终端 UI 交互与 CLI 直接运行任务、会话恢复（resume）三种入口
-- Auto/Restricted/Full 三档权限模式，受限命令基于 bubblewrap（Linux）
-- 支持 BigModel、DeepSeek、Moonshot/Kimi、OpenAI、Anthropic 及 OpenAI 兼容服务
-- 安装包 SHA-256 校验，支持 Homebrew 与官方安装脚本
+- 本地仓库内执行读代码/改文件/跑测试，产出可审查的变更
+- 三档权限模式（Auto/Restricted/Full）与本地会话记录
+- 会话恢复（resume）与 CLI 直接运行任务（leveler run）
+- 支持 OpenAI 兼容接口的多 provider 配置
 
 ## 适用场景
 
-- 让 Agent 在本地项目中查找并修复失败的测试
-- 在终端中交互式检查与修改项目代码，审查每步 diff
-- 在脚本中直接运行带验收标准的编码任务
+- 让 agent 在项目里定位并修复失败的测试
+- 在终端里交互式检查和编辑项目代码
+- 中断后恢复之前的任务会话继续工作
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A coding agent that works in your local repository
 > L8: CodeLeveler reads code, edits files, and runs tests in your local workspace. Inspect tool output and diffs in the te
+> L12: CodeLeveler pursues four long-term qualities together: **reliability** (execution, state, persistence and delivery 
+> L50: |Task|Entry point|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `33f800592084` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cc691bebafae` · [字段定义](../../DATASET.md)*

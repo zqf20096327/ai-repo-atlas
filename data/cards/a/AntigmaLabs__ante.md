@@ -2,9 +2,9 @@
 
 ⭐ 2,414 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
-**给终端用户的离线优先编码 agent 运行时（Rust 单二进制）**
+**本地优先的终端编程 agent 运行时：单二进制接任意模型**
 
-约 15 MB 的自包含 Rust 二进制 agent harness，零运行时依赖。接入云 API（BYO API key）或使用内置本地推理引擎运行 GGUF 模型，无需 API key；支持交互 TUI、headless JSONL、server 守护进程、编辑器 ACP（Zed/JetBrains）与 Slack/Discord 网关等运行方式。行为通过 settings profile 定义（可替换系统提示词），`/term` 可编排 Claude Code/Codex 等其他 agent 会话。安装用 curl 脚本，macOS/Linux 支持，Windows 需 WSL。
+Antigma Labs 发布的 Rust 编写的 agent harness，约 15 MB 单二进制、无运行时依赖。以 CLI 形式在终端、CI、IDE（ACP）、Slack/Discord（Gateway）中运行编码 agent；支持接入 Anthropic/OpenAI/Gemini/DeepSeek 等云 API 或内置本地推理引擎加载 GGUF 模型离线运行。机制上通过 settings profile 定义系统提示词、工具集与权限，提供 JSONL 无头模式、会话恢复、工具作用域限制，并可用 /term 编排 Claude Code、Codex 等其他 agent 会话。macOS/Linux 经安装脚本部署，Windows 需 WSL。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置本地推理引擎，支持 GGUF 模型与自适应上下文（低至 32K），无需 API key
-- 单二进制多模式运行：TUI、headless JSONL、server、ACP、Gateway
-- settings profile 可替换系统提示词、工具集与权限，`--profile` 按运行切换
-- `/term` 编排其他 agent CLI 的持久交互会话
+- 单 Rust 二进制（~15 MB），内置 grep/git 等原语，零运行时依赖
+- 内置本地推理引擎，加载 GGUF 模型可在无 API key、无网络下运行
+- settings profile 可替换系统提示词、工具集、权限与记忆
+- JSONL 无头/守护进程模式、ACP、SDK 与 llms.txt 供程序化调用
 
 ## 适用场景
 
-- 在终端或 CI 中以 headless 模式运行编码任务
-- 无网络/API key 环境下用本地模型跑完整 agent 循环
-- 在本地模型上处理敏感文件而不外发内容
-- 用同一二进制按 profile 切换不同用途的 agent 配置
+- 离线或本地模型环境下运行终端编码 agent
+- 在 CI 或脚本中以 JSONL 方式程序化调用 agent
+- 让多个 agent（Claude Code、Codex 等）在共享终端中协作对比
+- 处理敏感文件时将任务委派给本地模型不上传远程 API
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **A ghost in your shell.** One ~15 MB Rust binary from Antigma Labs with zero runtime dependencies, built to get the
-> L7: Bring your own API keys (Anthropic, OpenAI, Gemini, DeepSeek, Grok, OpenRouter, or custom endpoints) or run locally 
-> L48: - **Self-contained.** Ante installs and runs a hardware-matched inference engine itself, finds models on disk, esti
+> L21: > **Build on any layer:** profiles & skills to shape the whole agent · `ante-sdk` to drive the runtime from your ow
+> L68: Ante is hand-written Rust (~15 MB compressed download, 34.1 MiB unpacked) with heavy primitives like customized `Gr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `61f68d7fe673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5f5acf08c373` · [字段定义](../../DATASET.md)*

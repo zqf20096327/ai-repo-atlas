@@ -2,15 +2,15 @@
 
 ⭐ 196 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
 
-**给非技术用户的一键本地私有 AI 聊天前端**
+**本地私有 AI 聊天前端：一键安装，全程离线运行**
 
-一个完全本地运行的 AI 聊天前端：通过 .exe 安装包或源码 ZIP 部署，内置 launcher 引导用户下载 llama.cpp 引擎（约 300 MB）、按硬件检测推荐并下载模型（4–16 GB）以及一个用于角色笔记/lorebook 检索的小模型（约 146 MB），聊天界面在本地浏览器打开。首次安装后可完全离线运行，不向互联网发送数据。面向从未搭建过类似环境的普通用户，支持 Windows 与 64 位 Linux，Mac 不支持，另提供手机同 Wi-Fi 局域网访问与密码保护。
+面向非技术用户的一键安装本地 AI 聊天前端：通过安装包或源码 ZIP 部署，启动器自动下载 llama.cpp 引擎（约 300 MB）、主模型（4–16 GB）与检索模型（约 146 MB），并按硬件检测推荐匹配的模型。聊天界面在浏览器中打开，全部数据留在本地，首次安装后可完全断网运行；支持 Windows/Linux，可从同 Wi-Fi 的手机访问，角色可检索自身笔记与 lorebook 内容。不支持 Mac。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一键安装，launcher 自动检测硬件并推荐匹配的模型
-- 内置 llama.cpp 引擎下载，首次配置后完全离线运行
-- 检索模型（~146 MB）按需将角色 lorebook 相关片段注入对话
-- 支持手机通过局域网访问，带密码保护与主屏添加
+- 一键安装器自动下载引擎与模型，无需命令行知识
+- 按 VRAM/RAM/磁盘检测自动推荐模型并预留 2 GB 余量
+- 约 146 MB 检索模型支持角色按需调取 lorebook 片段
+- 首次配置后完全离线运行，仅 web search 与扩展为可选联网项
 
 ## 适用场景
 
-- 在家用自己电脑搭建不上网的私人聊天机器人
-- AI 角色扮演并让角色引用自己的设定笔记
-- 在无外网环境下离线使用本地模型
-- 从手机在同一 Wi-Fi 下访问家里的本地聊天
+- 在自己电脑上搭建不联网的私密 AI 聊天
+- 给非技术家人朋友一键部署本地聊天机器人
+- 通过手机在同一 Wi-Fi 下继续本地对话
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: GobboNet lets you run an AI chatbot **on your own computer**, with no accounts, no monthly fees, and nothing sent to
 > L22: - There's the **AI engine** — the program that does the actual thinking. It's about 300 MB and downloads once.
-> L24: - There's a second, much smaller **retrieval model** (~146 MB) that also downloads once. It's what lets a character
+> L31: - **A Windows 10 or Windows 11 PC, or a 64-bit Linux PC.** This guide walks through Windows. On Linux there's a `.d
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b988686dd0d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4f70e94ce89f` · [字段定义](../../DATASET.md)*

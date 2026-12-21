@@ -2,9 +2,9 @@
 
 ⭐ 275 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
-**Google Antigravity AI Agent 的移动端远程伴侣：对话、审批与配额监控**
+**Google Antigravity AI Agent 的开源 iOS/Android 移动伴侣应用**
 
-为 Google Antigravity AI Agent 提供的原生移动伴侣：iOS（SwiftUI）与 Android（Jetpack Compose）客户端加本地 Go 网关 mgy，通过 ConnectRPC 协议连接电脑上运行的 Antigravity。支持实时流式对话、高危命令审批（灵动岛/锁屏/锁屏实时活动/APNs 推送）、多智能体工作流看板、5h/7d 配额监控，远程链路使用 E2EE 加密。客户端上架 App Store 与 GitHub Releases，网关提供脚本、Homebrew 与 PowerShell 安装方式。
+为 Google Antigravity AI Agent 提供移动端远程伴侣能力的开源项目（品牌 Multigravity，CLI 工具 mgy）：在本机运行本地 Go 网关，经 ConnectRPC 连接官方 Antigravity 运行时，移动端可实时查看对话流、批准高风险命令、查看 5h/7d 配额与 token 花费热力图、管理多账号与多 agent 并行工作流。中继路径使用 mgy-e2ee-v1 端到端加密，声明不提取 OAuth 凭证、不做 API 代理。iOS 提供 App Store 安装包与 TestFlight，Android 提供 APK，另有 PWA 网页端。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地 Go 网关（mgy）经官方 ConnectRPC 协议连接本机 Antigravity，不提取 OAuth 凭据
-- iOS 灵动岛与锁屏实时活动审批推送，Android 支持 FCM 推送
-- 5h/7d 配额监控、上下文水位拆解与 Token 历史图表
-- 零知识 E2EE 加密与多地域中继池，支持自建中继/IPv6/局域网/Tailscale
+- iOS 原生 Dynamic Island 一键批准/拒绝高风险命令，配合 APNs 推送
+- 本地 Go 网关 mgy 经 ConnectRPC 连接官方运行时，中继强制零知识 E2EE
+- 5h/周配额仪表、20 周 token 热力图与多账号一键切换
+- 支持 iPhone Duo 折叠屏双栏工作区与 20 语言界面
 
 ## 适用场景
 
-- 在手机上远程对话并审批电脑上 Antigravity Agent 的高危命令
-- 离席时通过灵动岛/APNs 推送快速允许或拒绝执行请求
-- 监控 AI 编码的配额消耗与上下文占用情况
-- 在手机上查看多智能体工作流进度与代码 Diff
+- 离开电脑时在手机上批准或拒绝 agent 的高危命令
+- 查看 Antigravity 账号的 5h/每周配额消耗与 token 花费
+- 在手机上跟踪多个并行 sub-agent 的执行进度
+- 通过二维码配对管理多台 headless Linux 主机上的网关
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
-> L123: - **智能辅助套件（AI Assist）**：通过本机 Antigravity 原生接口无状态执行（零额外会话、跨设备同步），并支持**自定义 API Key、网关 Provider 目录与远端 `/models` 实时拉取*
+> L7: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
+> L9: > 🔒 **Official Local ConnectRPC Bridge · Zero Credential Extraction**: The local Go gateway talks directly to the of
+> L76: > 💡 **Prefer a GUI & system tray?** Try the community-maintained open-source desktop companion **Multigravity Deskt
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c0bd3870111f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `00d750d5e094` · [字段定义](../../DATASET.md)*

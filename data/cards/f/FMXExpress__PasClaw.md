@@ -2,9 +2,9 @@
 
 ⭐ 74 · Pascal · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
 
-**Object Pascal 编写的轻量级个人 AI Agent 框架（Delphi/FPC）**
+**面向 Delphi/FPC 开发者的 Object Pascal 编写 AI Agent 框架**
 
-用 Delphi Object Pascal 实现的个人 AI Agent，为 picoclaw 的移植，提供命令行助手、工具调用、MCP 客户端与服务端、HTTP 网关、OpenAI 兼容 API、内嵌 Web UI、定时任务、技能系统与频道集成。内置约 26 个 provider 目录与 fallback 链、自动路由、沙箱文件系统/Shell 工具、BM25+本地向量混合记忆检索和子 Agent 派生；原生构建仅依赖 SQLite 库与 OpenSSL，亦可经 Docker 运行，并可跑在 DOS 与 Windows XP 上。
+以 Object Pascal 编写的个人 AI Agent，为 picoclaw 的 Delphi/FPC 移植版。提供命令行助手、工具调用、MCP 客户端与服务器、HTTP 网关、OpenAI 兼容 API、嵌入式 Web UI、定时任务、技能系统与渠道集成。内置约 26 个 provider 目录与回退链、自动路由、子代理派生、本地向量+BM25 混合记忆检索。原生二进制约 4-5 MB，仅依赖 libsqlite3 与 OpenSSL；提供 Docker 镜像，可构建 MS-DOS 与 Windows XP 版本。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 约 26 项 LLM provider 目录，三协议族流式 SSE 输出
-- fallback 链与逐模型 fallback（429/5xx/网络错误时切换）
-- MCP 双向支持：客户端（stdio+HTTP）与服务端，含渐进式工具披露
-- 本地混合记忆检索：SQLite FTS5 BM25 + MiniLM 向量融合
+- 约 26 个 provider 目录，覆盖三大协议族并支持流式 SSE
+- 回退链与按模型回退，主模型限流时切换备选
+- 内置 20+ 工具：文件读写、代码补丁、web 搜索/抓取、记忆/会话检索、子代理
+- MCP 双传输客户端与服务器，支持渐进式工具披露
 
 ## 适用场景
 
-- 在终端/编辑器（Zed、JetBrains ACP）中运行个人 AI 助手
-- 通过 OpenAI 兼容网关统一接入多家模型服务
-- 为 Delphi/FPC 项目嵌入 Agent 能力
-- 在老旧系统（DOS、Windows XP）上调用现代 LLM
+- 在终端或 Web UI 中与 AI Agent 对话并让它操作文件与 shell
+- 为 Delphi/FPC 项目嵌入 OpenAI 兼容的 Agent 能力
+- 通过 MCP 把记忆与知识库工具暴露给 Claude Desktop/Cursor 等客户端
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: PasClaw is an ultra-lightweight personal AI agent written in Delphi Object Pascal. It is a Delphi/FPC port inspired 
 > L54: **LLM providers** — ~26-entry catalog covering Anthropic Messages, OpenAI Chat Completions, Google Gemini `generate
-> L91: **MCP** — both transports. Stdio MCP via spawned subprocess + JSON-RPC over pipes, and Streamable HTTP MCP (handles
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d654e9031bb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f1903d3bfb1d` · [字段定义](../../DATASET.md)*

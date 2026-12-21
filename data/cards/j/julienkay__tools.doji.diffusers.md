@@ -1,10 +1,10 @@
 # julienkay/tools.doji.diffusers
 
-⭐ 67 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 个人维护
+⭐ 67 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/julienkay/tools.doji.diffusers) · 组织维护
 
-**Unity 开发者在端侧运行 Stable Diffusion 等扩散模型生成图像**
+**Unity 开发者在端侧运行扩散模型生成图像的包**
 
-Hugging Face diffusers 的 Unity 移植包，基于 Unity Inference Engine 在设备端运行预训练扩散模型：支持 Stable Diffusion、SDXL、FLUX 文生图，以及 Marigold 深度估计，配合 ControlNet 保持输入图像结构。模型从 Hugging Face Hub 加载，支持 pipeline 仓库、单文件 checkpoint 与 GGUF 量化格式。提供 CPU offload 降低显存占用，并给出 RTX 3060 上的耗时与显存参考表。通过 OpenUPM 安装，附 EditMode 测试与模型导出脚本。
+Hugging Face diffusers 的 Unity 移植，基于 Unity Inference Engine 在设备端运行预训练扩散模型：支持 Stable Diffusion、SDXL（含 ControlNet）、FLUX 文生图，RD Flow 64 像素画生成，以及 Marigold 深度估计。模型从 Hugging Face Hub 加载，覆盖 pipeline 仓库、单文件 checkpoint 与 GGUF 文件；附 CPU offload 控制 GPU 显存占用，并给出 RTX 3060 上的耗时与显存实测表。通过 OpenUPM 安装，作者为 Doji Technologies。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Hugging Face diffusers 的 Unity 移植包，基于 Unity Inference Engine 在�
 
 ## 能力要点
 
-- 支持 Stable Diffusion、SDXL、FLUX 文生图与 Marigold 深度估计
-- 从 Hugging Face Hub 加载 pipeline、单文件 checkpoint 与 GGUF 文件
-- CPU offload 使显存占用减半（5.5 GB 可跑 512px）
-- SDXL + ControlNet 边缘条件重绘
+- 端侧运行 Stable Diffusion、SDXL、FLUX 等文生图管线
+- 支持 Marigold 深度估计（含不确定性）与 RD Flow 64 像素画
+- 加载 pipeline 仓库、单文件 checkpoint 与 GGUF 文件
+- CPU offload 将活跃模型独占 GPU，显存占用减半
 
 ## 适用场景
 
-- 在 Unity 应用/游戏中实现离线文生图
-- 对场景图像做深度估计
-- 用 ControlNet 按边缘图重绘风格化图像
+- 在 Unity 应用/游戏内离线生成图像，无需云端服务
+- 用 ControlNet 保持边缘结构做图像风格化
+- 从单张图像估计深度图及不确定性
+- 按调色板与透明度生成 64×64 像素画素材
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Hugging Face diffusers 的 Unity 移植包，基于 Unity Inference Engine 在�
 
 ## 证据(README 行号)
 
-> L3: A Unity port of Hugging Face diffusers. Generate images with Stable Diffusion, SDXL and FLUX, and estimate depth wit
+> L3: A Unity port of Hugging Face diffusers. Generate images with Stable Diffusion, SDXL and FLUX, draw pixel art with RD
 > L28: using var pipe = await Flux3KleinPipeline.FromSingleFileAsync("AtomicChat/FLUX-3-Image-Klein-GGUF",
-> L32: Models come from the Hugging Face Hub. In the Editor, AI Model Hub downloads them on first use. Loading models cove
+> L50: For example, square FLUX.3 [klein] images on an RTX 3060 12 GB, with Q8_0 weights, 16 steps and flash attention. CP
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `65742ad10802` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `54d6c56d91d6` · [字段定义](../../DATASET.md)*

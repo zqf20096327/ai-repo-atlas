@@ -1,10 +1,10 @@
 # freellms/awesome-freellm-apis
 
-⭐ 82 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护
+⭐ 82 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护 · 中文 README
 
-**免费 LLM API 目录：查找、比较并配置免费模型端点**
+**330 个免费 LLM API 目录：找免费模型并配置接入**
 
-结构化、机器可读的免费 LLM API 目录，覆盖来自 29 个 provider 的 422 个免费模型，数据每日自动刷新。按永久免费层与可续积分两类组织，逐条列出免费模型数、是否需信用卡/手机验证、上下文长度、模态与速率限制，并给出 base URL 与 API key 获取链接。附 Python/Codex CLI/Cursor/Claude Code 等工具的配置示例。限制：仅收录免费层与免费额度，非完整模型目录。
+结构化、机器可读的免费 LLM API 目录，收录来自 29 家服务商的 330 个免费 API，标注免费额度、速率限制、上下文窗口、模态与是否需要信用卡/手机验证，每日自动更新并给出各服务商推荐模型与 Base URL。提供 Python OpenAI SDK、Codex CLI、Cursor、Claude Code 等工具的接入示例与一键配置生成器，配套 freellms.org 网站。内容以清单为主，本产品自身不运行模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 29 个 provider 的 422 个免费 LLM API，数据每日刷新
-- 标注各家免费层条件：信用卡、手机验证或注册要求
-- 并列比较上下文窗口、速率限制与模态
-- 提供 OpenAI/Anthropic 兼容端点的多工具配置示例
+- 收录 29 家服务商的 330 个免费 LLM API，数据每日自动刷新
+- 标注速率限制、上下文窗口、模态与信用卡/验证要求
+- 提供 Claude Code、Cursor、Codex、Aider 等工具的一键配置片段
+- 支持英文、简繁中文、日韩、西语等多语言版本
 
 ## 适用场景
 
-- 为项目挑选不需要信用卡的免费 LLM API
-- 比较不同 provider 的免费额度与速率限制
-- 给 Claude Code、Cursor 等工具配置免费模型端点
+- 快速找到不需要信用卡的免费 LLM API 并注册拿 key
+- 比较各免费服务商的速率限制和上下文窗口
+- 把免费 API 接入 Claude Code、Cursor、Open WebUI 等开发工具
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  422 free LLM APIs from 29 providers — find, compare & configure free models in seconds.
 > L21: This repo is a **structured, machine-readable directory** of every free LLMs API — rate limits, context windows, on
-> L25: - ✅ **Always up-to-date** — data refreshed daily via automated monitoring, not a 2-year-old static list
+> L102: |Provider|Free Models|Credit Card?|Max Context|Modalities|Get API Key|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2597f7e16d98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `afa63e86b9b7` · [字段定义](../../DATASET.md)*

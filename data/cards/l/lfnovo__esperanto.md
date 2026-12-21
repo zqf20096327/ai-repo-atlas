@@ -2,9 +2,9 @@
 
 ⭐ 230 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lfnovo/esperanto) · 个人维护
 
-**为开发者提供统一接口调用多家 LLM/嵌入/语音模型的 Python 库**
+**为开发者提供 15+ 家 AI 模型供应商的统一 Python 接口**
 
-Python 库，为 15+ 家模型提供商（LLM、Embedding、Reranking、语音转文本、文本转语音）提供一致的调用接口，响应对象标准化，切换提供商无需改动应用代码。所有提供商通过 httpx 直接 HTTP 通信，不依赖各厂商 SDK。提供 AI Factory 工厂模式创建实例与模型发现，支持同步/异步、流式输出、JSON 结构化输出，可转换为 LangChain 聊天模型。经 PyPI 安装，transformers 与 LangChain 为可选依赖。
+Python 库，通过统一接口调用多家 LLM、Embedding、Reranking、语音转写与语音合成供应商；基于 httpx 直接发起 HTTP 调用，不依赖厂商 SDK。提供 AI Factory 工厂创建模型实例、模型发现（结果缓存 1 小时）、标准化响应对象、同步/异步调用、流式输出、JSON 模式、任务感知嵌入，以及转换到 LangChain 聊天模型的方法。通过 pip 安装，transformers 与 LangChain 为可选依赖；供应商实例上的 .models 属性已标记弃用，将在 3.0 移除。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 库，为 15+ 家模型提供商（LLM、Embedding、Reranking、语音�
 
 ## 能力要点
 
-- 统一接口覆盖 LLM、Embedding、Reranking、STT、TTS 五类能力，15+ 提供商
-- 通过 httpx 直接 HTTP 调用，无需各厂商 SDK
-- AI Factory 创建模型实例与缓存式模型发现
-- 同步/异步、流式、JSON schema 输出与 LangChain 转换
+- 统一接口覆盖 LLM/Embedding/Reranking/STT/TTS 五类能力，切换供应商不改代码
+- 基于 httpx 直接调用供应商 API，不依赖厂商 SDK
+- 提供 AI Factory 工厂、模型发现与标准化响应对象
+- 支持同步/异步、流式输出、JSON 模式与任务感知嵌入
 
 ## 适用场景
 
-- 在不改代码的前提下切换不同 LLM 提供商
-- 为 RAG 应用统一接入多家 embedding 与 reranking 服务
-- 通过 OpenAI 兼容端点接入本地部署的模型服务
-- 同一套代码同时调用文本转语音与语音转文本 API
+- 在同一应用中切换多家 LLM 供应商而无需改代码
+- 为检索系统统一接入多家 Embedding 与 Reranking 服务
+- 通过 OpenAI 兼容端点对接本地部署的推理服务
+- 将统一接口的模型转换为 LangChain 聊天模型
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Python 库，为 15+ 家模型提供商（LLM、Embedding、Reranking、语音�
 ## 证据(README 行号)
 
 > L9: Esperanto is a powerful Python library that provides a unified interface for interacting with various Large Language
-> L20: - **Consistent Interface**: Same methods, same response objects, same patterns across all 15+ providers
 > L32: - **Unified Interface**: Work with multiple LLM providers using a consistent API
+> L20: - **Consistent Interface**: Same methods, same response objects, same patterns across all 15+ providers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `93b49eb180aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fa23b86dba1b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Zonghang-FU/Meeting-Me
 
-⭐ 101 · Swift · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护
+⭐ 101 · Swift · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Zonghang-FU/Meeting-Me) · [官网](https://github.com/Zonghang-FU/Meeting-Me/releases/latest) · 个人维护 · 中文 README
 
-**macOS 原生 AI 会议助手：实时双语翻译、转写与本地 RAG 问答**
+**macOS 原生会议助手：本地实时双语翻译与会议问答**
 
-纯 Swift 编写的 macOS 原生会议侧边应用，约 10 MB，提供三条工作模式（在线会议双轨采集、线下面谈、纯实时翻译）。核心链路为：GPU/系统级转写（Apple Speech、MLX、Core ML 或多家云 STT）→ 流式句级拼接的本地双语翻译（内置 Hy-MT3 1.8B Metal GPU 翻译模型，102 种语言）→ 可选本地 Micro-RAG（GGUF/Ollama 嵌入 + SQLite FTS5 + 3 层重排）为 AI 回答提供依据。支持 stealth 窗口保护、全局快捷键、Keychain 存密、ASR 自动降级。全栈可 100% 离线运行，无订阅费用。
+纯 Swift 编写的 macOS 原生会议助手，约 10 MB，提供系统声音+麦克风的分轨采集、WebRTC AEC3 回声消除、实时双语字幕、GPU 转写、本地 Micro-RAG 知识库与联网搜索问答，会后保留时间戳转写与结构化摘要。转录可选用 Apple Speech 离线包、MLX/Core ML 本地模型或多家云端 STT；翻译可选内置 Hy-MT3 1.8B（Metal GPU）、Ollama、Apple 离线翻译或云端服务；RAG 基于 Qwen3-Embedding-0.6B 与 SQLite FTS5。整个栈可完全离线运行，API key 统一存于 Keychain。面向需要跨语言会议字幕与实时应答辅助的 Mac 用户。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地实时双语字幕翻译：内置 Hy-MT3 1.8B（Metal GPU，102 语言，自动源语言检测）
-- 多引擎转写：Apple Speech 离线包、MLX/Core ML（Nemotron 3.5、Qwen3-ASR）、多家云 STT 与本地 whisper.cpp
-- 模块化本地 Micro-RAG：本地 GGUF 嵌入 + SQLite FTS5 + vDSP 余弦检索 + 3 层重排，带引用展示
-- stealth 窗口保护（屏幕共享防护、点击穿透、Dock 伪装）与 ASR 自动降级回放
+- 本地流式翻译引擎：句子边界检测、分句保护与单句实时预览
+- 多引擎转录：Apple Speech、MLX/Core ML 本地模型及多家云端 STT，带自动 ASR 故障切换
+- 模块化本地 Micro-RAG：索引本地文件夹与历史会议，三级重排，每会议按需开关
+- 隐身窗口保护：屏幕共享防护、Dock 图标伪装、全局快捷键
 
 ## 适用场景
 
-- 跨语言会议时获得实时双语字幕，看不懂的句子可回滚查看
-- 轮到自己发言时一键让 AI 基于会议上下文和本地资料起草回答
-- 将技术文档、简历、代码库索引进会议专属知识库做私有问答
-- 希望会议转写、翻译、总结全部在本地离线完成，不依赖订阅服务
+- 跨语言视频会议中实时查看双语字幕
+- 会议中需要发言时基于本地笔记生成应答草稿
+- 将技术文档、代码库与历史会议索引为可检索的知识库
+- 完全离线环境下进行转写与翻译
 
 ## 场景标签
 
-`RAG` `知识库管理` · 领域:知识与检索
+`RAG` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L26: Jump into a two-hour call in another language with smooth live captions, scroll back anytime you miss a sentence, a
-> L28: **The entire stack can run 100% offline and free!** Pair **Apple Speech** or **MLX GPU transcription** with **nativ
-> L43: - **One-Click Native `Hy-MT3 1.8B` (Metal GPU, Zero Ollama Needed):** Download, monitor progress, or remove **Hy-MT
+> L7: **Ultra-fast, near-human local bilingual translation & AI meeting sidekick for Mac — pure native Swift, zero subscri
+> L32: Jump into a two-hour call in another language with smooth live captions, scroll back anytime you miss a sentence, a
+> L34: **The entire stack can run 100% offline and free!** Pair **Apple Speech** or **MLX GPU transcription** with **nativ
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `82a6b7372141` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bab05c3e73ed` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
-**通话中从自有文档实时生成带出处答案的桌面 AI 助手**
+**会议通话中隐藏于屏幕共享、基于自有文档实时生成答案的桌面助手**
 
-面向 Mac（Apple Silicon）与 Windows 10/11 的开源通话辅助应用：通过 ScreenCaptureKit 在本机读取通话音频，用本地 Whisper 转录，仅将问题文本连同用户文档发给所选模型，实时输出逐条标注来源（页/表/单元格/时间戳）的答案；窗口经 NSWindowSharingNone 排除于屏幕共享之外，不做本地保存。支持 Anthropic/OpenAI/Gemini 等云服务 API key，或经 Ollama/LM Studio/任意 OpenAI 兼容服务器接入本地模型；提供 dmg/zip 安装包与源码运行方式。
+面向 Mac 与 Windows 的开源通话音频工具：通过 ScreenCaptureKit 在本地捕获通话音频，用 Whisper 在本机转录，仅将问题文本连同用户文档送至所选模型，答案窗口不被屏幕共享捕获（NSWindowSharingNone）。支持 PDF/Excel/Word/字幕等多种文档，每条答案标注出处，文档未覆盖时明示而非猜测。答案仅在本端可见，无机器人入会，退出后不保存记录；模型可用云端 API、本地 Ollama/LM Studio 或企业自建 OpenAI 兼容服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 答案逐条标注文档来源（页、单元格、字幕时间），文档未覆盖时明示而非猜测
-- 窗口经 NSWindowSharingNone 排除于屏幕共享，提供 ScreenCaptureKit/screencapture/CGWindowListCreateImage 三途径的 0 像素检测脚本
-- 本地 Whisper 转录，音频不出本机；仅问题文本与文档发送至所选服务
-- 支持云 API、本机/远程 Ollama 与 LM Studio、任意 OpenAI 兼容服务器，并支持 MDM 下发托管配置
+- 答案窗口经测量 0 像素出现在 ScreenCaptureKit/screencapture/CGWindowListCreateImage 捕获中
+- Whisper 本地转录，音频不出本机；Ollama/LM Studio 本地模型时数据完全离线
+- 支持 Claude/OpenAI/Gemini/Grok/Groq/Mistral/OpenRouter 与本地或企业自建模型
+- 答案逐条标注文档出处（页/表/单元格/时间戳），可点击打开到引用位置
 
 ## 适用场景
 
-- 投资人会议前把商业计划书放进去，对方提问时实时获得带出处的回答
-- 客户演示中从产品规格文档即时核对细节
-- 企业 IT 通过 MDM/注册表统一配置员工的模型接入策略
+- 投资人通话或客户演示前，把商业计划书/产品规格放入工具以便时回答
+- 谈判通话中实时检索合同条款
+- 本地模型场景下完全离线的会议问答
 
 ## 场景标签
 
-`AI 助手` `文档问答` · 领域:对话与助手
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L38: **A harness, not another AI.** Murmury is an audio harness for calls: it takes the call's audio, transcribes
-> L39: it on your computer, runs the real questions through the model you choose with the documents you trust, and
-> L6:  Live answers with their source during Zoom, Meet and Teams calls, in a window screen sharing doesn't capture.
+> L42: **Your AI, your choice.** Use your own key for Claude, OpenAI, Gemini, Grok (xAI), Groq, Mistral or
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0e7d65cfbd0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bdbaa96b16e4` · [字段定义](../../DATASET.md)*

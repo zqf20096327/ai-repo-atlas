@@ -2,9 +2,9 @@
 
 ⭐ 155 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
 
-**为多个编码 agent 提供共享记忆与危险命令防护的工具**
+**为多个编码 Agent 提供共享记忆与危险命令防护的插件**
 
-ECX 通过共享的笔记库（vault）与 hot.md，让 Claude Code、Codex 及 9 种编码 agent 读写同一份记忆，任务可在不同 agent 间交接而无需重复说明。机制包括：每次 Bash 命令执行前的 danger guard 检查、agent 间邮件通信、基于 qmd 的三级记忆检索（grep 关键词/向量/知识图谱）、MCP server 暴露记忆、手机端 git 同步访问。提供 10 个 skills、18 个 hooks，支持 macOS/Linux/WSL/Windows，安装脚本可重复运行且会备份被修改的设置文件。
+ECX 是一组 Claude Code / Codex 插件与安装脚本：让 Claude Code、Codex、Cursor、Gemini CLI 等编码 Agent 读取同一个笔记库（vault）与 hot.md 共享记忆，支持跨 Agent 传递上下文与 Agent 间邮件；每个 shell 命令执行前经 danger guard 检查。含 10 个 skills、18 个 hooks，可选 qmd 关键词/向量检索、MCP 记忆服务器、手机同步（私有 GitHub 仓库）。需 git 与 Python 3.9+，本地运行，MIT 许可，桌面应用尚未发布。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ ECX 通过共享的笔记库（vault）与 hot.md，让 Claude Code、Codex 及 
 
 ## 能力要点
 
-- 多个编码 agent 共享同一 vault 记忆与 hot.md
-- danger guard 在每条 shell 命令执行前检查
-- 三级记忆检索：grep、qmd 关键词/向量、ChromaDB+LightRAG 知识图谱
-- --with-phone 通过私有 git 仓库实现手机端访问
+- 多个编码 Agent 共享同一 vault 与 hot.md 记忆
+- danger guard 在每条 Bash 命令执行前检查
+- 三级记忆检索：grep / qmd 关键词 / ChromaDB+LightRAG 语义检索
+- 手机访问 vault：回复后同步到私有 GitHub 仓库
 
 ## 适用场景
 
-- 在 Claude Code 开始任务、在 Codex 中继续而不重复上下文
-- 拦截 agent 生成的高危 shell 命令
-- 合上笔记本后在手机上继续查看和搜索 agent 记忆
-- 为 vault 配置语义检索与知识图谱查询
+- 在一个 Agent 开任务、换另一个 Agent 继续，无需重复解释
+- 拦截 Agent 生成的高危 shell 命令（如 rm -rf）
+- 合上笔记本后用手机查看和检索笔记库
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: **One memory for every coding agent you use, and one guard for all of them.**
+> L1: ECX: everything claude codex. Claude Code and Codex working as one team, with one memory.
+> L18: Works with Claude Code, Codex, Antigravity, OpenCode, Cursor / Grok Build, Gemini CLI, Copilot CLI, Cline and Amp.
 > L24: Every agent you use reads the same notes folder (your vault) and the same `hot.md`, and sees the newest messages fr
-> L161: |Agents, one memory|**9**|Claude Code and Codex natively; Antigravity, OpenCode, Cursor, Gemini CLI, Copilot CLI, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b25672be1605` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `64f35f28e3ba` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/robo_ttt) · 个人维护
 
-**RoboTTT 论文的 PyTorch 实现：机器人策略的测试时训练**
+**机器人策略 RoboTTT 方法的 PyTorch 实现库**
 
-实现 Yunfan Jiang 等（Stanford/Nvidia）提出的 RoboTTT：面向机器人策略的测试时训练（test-time training）框架。提供 MemoryKeyValueBind、TTTWrapper（2 层 MLP 记忆）、fwPKMWrapper（Fast Weight Product Key Memory，Tianyu Zhao & Llion Jones）等组件，可独立使用，也可包装 MimicVideo 等策略模型。另支持潜空间前向动力学建模（next latent prediction，predict_next_latent 选项），以下一状态表示预测监督动作生成，无需原始像素重建。以 Python 库（pip 安装）形式提供。
+对 Stanford 与 Nvidia 研究者提出的 RoboTTT（机器人策略上下文扩展方法）的 PyTorch 实现，以 pip 包形式提供。核心接口包括 TTTWrapper 与 MemoryKeyValueBind（2 层 MLP 记忆）、可替换的 fwPKMWrapper（Fast Weight Product Key Memory），以及可将 MimicVideo、π₀ 等策略模型包裹进 RoboTTT 的完整策略包装器；支持潜空间前向动力学建模（predict_next_latent），通过 next-state 表示预测监督动作生成，无需原始像素重建。README 附五篇被引论文的 BibTeX。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 提供 MemoryKeyValueBind / TTTWrapper / fwPKMWrapper 测试时训练组件
-- RoboTTT 包装器可套用 MimicVideo 等策略模型
-- 支持 next latent 前向动力学（predict_next_latent），无需像素重建
+- TTTWrapper 与 MemoryKeyValueBind 提供 2 层 MLP 记忆的独立用法
+- fwPKMWrapper 可直接替换为 Fast Weight Product Key Memory
+- 可将 MimicVideo、pi-zero-pytorch 等策略模型包裹为 RoboTTT
+- 支持潜空间前向动力学与可定制的动力学损失加权
 
 ## 适用场景
 
-- 为机器人策略模型加入测试时训练能力
-- 在动作生成中引入下一潜状态预测监督
-- 研究快速权重记忆在策略学习中的应用
+- 在机器人策略中集成 test-time training 记忆模块
+- 为 MimicVideo 或 π₀ 策略加上下文扩展能力
+- 复现或研究 RoboTTT 相关论文方法
 
 ## 场景标签
 
- · 领域:机器人/深度学习
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Implementation of RoboTTT proposed by Yunfan Jiang et al. of Stanford and Nvidia.
+> L17: Using `MemoryKeyValueBind` and `TTTWrapper` standalone with a 2-layer MLP memory:
 > L37: Wrapping a policy model (e.g. `MimicVideo`) with `RoboTTT`:
 
 ## 星数曲线
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `0c61f8574ed0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1ecdf9bbfe7e` · [字段定义](../../DATASET.md)*

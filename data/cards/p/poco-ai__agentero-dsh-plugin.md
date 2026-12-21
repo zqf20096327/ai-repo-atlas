@@ -2,15 +2,15 @@
 
 ⭐ 305 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/poco-ai/agentero-dsh-plugin) · [官网](https://agentero.app) · 组织维护 · 中文 README
 
-**给 DeepSeek Harness 加科研文献库、PDF 阅读与笔记的插件**
+**给 DeepSeek Harness 用的本地科研文献库插件**
 
-Agentero 的 DSH 插件，把本地文献库、PDF 阅读器和笔记系统带进 DeepSeek Harness 会话：用户可按 arXiv/DOI/PDF/BibTeX 导入论文并导出多种引用格式，支持原文/译文/对照三种 PDF 阅读模式与划词翻译，笔记支持 Markdown、YAML、KaTeX 与多级目录；同会话的 Agent 可检索文献、导入论文、读写笔记并整理结论。数据存于本地 Vault，需 dsh、Node.js 24.9+ 与 Agentero CLI；扫描件 OCR 需在桌面端完成。
+将 Agentero 的文献库、笔记与 PDF 阅读器接入 DeepSeek Harness 的插件：Agent 可检索既有文献与笔记、按 arXiv/DOI/链接导入论文、整理结论为笔记并在回答中引用本地论文。支持 BibTeX/BibLaTeX/RIS/CSL-JSON 等格式导出引用、PDF 原文/译文/对照三种阅读模式、多引擎翻译预设、Markdown 笔记与 KaTeX 渲染。数据存于本地 Vault，与 Agentero 桌面版共用；依赖 dsh 0.2.x/0.3.x、Node.js 24.9+ 与 Agentero CLI 0.20+，扫描件需先在桌面端做 OCR。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Agentero 的 DSH 插件，把本地文献库、PDF 阅读器和笔记系统带�
 
 ## 能力要点
 
-- 按 arXiv/DOI/本地 PDF/BibTeX 导入，导出 BibTeX、RIS、CSL-JSON、GB/T 7714 等格式
-- PDF 原文/原位重排译文/双栏对照三种阅读模式，划词翻译与批注
-- Agent 可查文献、导入论文、读写笔记并整理讨论结论
-- 论文、笔记与标注集中存于本地 Vault，与 Agentero 桌面端共用
+- Agent 可检索、导入文献并生成带本地出处的回答与笔记
+- 支持 BibTeX/RIS/GB/T 7714 等多格式引用导出
+- PDF 原文/译文/对照三模式阅读与多引擎翻译预设
+- 数据留在本地 Vault，与 Agentero 桌面版共用
 
 ## 适用场景
 
-- 让 Agent 帮我检索某方向近两年论文并导入文献库整理提纲
-- 读外文论文时对照模式看翻译并划词高亮批注
-- 把和 Agent 的讨论整理成带引用的阅读笔记
-- 批量管理文献标签并导出 GB/T 7714 引用
+- 让 Agent 帮我检索某方向近两年论文并导入文献库
+- 讨论后把结论整理成带出处的阅读笔记
+- 读外文 PDF 时划词翻译或整篇对照阅读
+- 按学校要求的引用格式批量导出参考文献
 
 ## 场景标签
 
-`科研工具` `知识库管理` · 领域:知识与检索
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Agentero 是本地优先的科研工作台。这个插件把它的文献库、笔记和 PDF 阅读器带进 DeepSeek Harness（下称 dsh），让 Agent 和你坐在同一个窗口里做科研：你读论文、做判断，Agent 帮你查资料、翻笔
-> L24: - **管理文献与导出引用**：文件夹、阅读状态与多标签筛选，多选批量操作，按 arXiv / DOI / 本地 PDF / BibTeX 导入；支持按选中、当前筛选、文件夹或全库范围预览并导出 BibTeX、BibLaTeX、R
 > L28: - **让 Agent 动手**：查文献、按指定格式导出参考文献、检索与导入论文、读写论文多笔记与知识库笔记。
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2fbc2e039ada` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d6836002e7e8` · [字段定义](../../DATASET.md)*

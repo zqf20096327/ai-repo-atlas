@@ -2,9 +2,9 @@
 
 ⭐ 65 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**给 Hermes Agent 的原生 macOS 伴侣客户端与 agent 开发环境**
+**macOS 原生 Hermes Agent 前端与 agent 开发环境客户端**
 
-Herm 是 Hermes Agent 的原生 macOS 前端（Swift 6/SwiftUI，需 macOS 14+），本地运行、MIT 许可。它连接已安装在 Mac 上的 Hermes 运行时，提供 notch 常驻入口查看会话活动、provider 配额与审批请求，支持语音模式对话、共享 Chromium 浏览器观察 agent 操作、iOS 模拟器与 Android 模拟器标签页、Kanban 任务板、变更 diff 审查与通知栏快捷回复。为非官方社区项目，与官方 Hermes Agent Desktop 独立；功能为 Hermes 的子集，依赖已安装的 Hermes 版本。
+Herm 是 Hermes Agent 的非官方社区 macOS 客户端，以 SwiftUI/AppKit 构建的前端界面，agent 执行与会话历史留在 Hermes 后端。核心机制包括：屏幕边缘 notch 显示会话活动、配额与待审批请求；共享 Chromium 浏览器中查看 agent 操作并提供实时光标标注；连续语音模式、Kanban 任务板、iOS Simulator/Android Emulator 标签页、通知横幅审批（可选 Touch ID）与生成式 UI（原生表格/图表/表单）。依赖已安装在 Mac 上的 Hermes 运行时，仅覆盖其功能子集。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Herm 是 Hermes Agent 的原生 macOS 前端（Swift 6/SwiftUI，需 macOS 14+�
 
 ## 能力要点
 
-- notch 常驻入口：查看会话活动、provider 配额与重置时间、快速回复
-- 持续 Voice mode：语音对话、打断与引导、字幕
-- 共享 agentic Chromium 浏览器与 iOS/Android 模拟器标签页
-- Kanban 任务板、agent 协作地图与通知栏审批/回复
+- 屏幕 notch 显示会话活动、provider 配额与审批请求
+- 共享 Chromium 浏览器带实时光标与元素标注
+- 连续 Voice mode 支持语音回复、打断与字幕
+- Kanban 任务板与 bot 团队状态视图
 
 ## 适用场景
 
-- 在 Mac 上与 Hermes Agent 协作开发并审查代码变更
-- 通过 notch 与通知随时关注并响应多个 agent 会话
-- 观察 agent 浏览网页或操作模拟器并即时给反馈
+- 在 macOS 上通过原生界面管理 Hermes Agent 会话
+- 查看并审批 agent 的工具调用与代码修改
+- 通过语音与 agent 持续对话
 
 ## 场景标签
 
-`语音 Agent` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: **Herm is a native macOS companion for Hermes Agent and an agent development environment (ADE).**
 > L55: Herm is a **frontend for Hermes**. Agent execution and session history stay with Hermes. Herm connects to the runti
+> L64: > **Herm doesn't yet do everything Hermes Agent can.** It includes a subset of Hermes features, and each one only t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a508e93d35cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `58550509430f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,934 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
 
-**量化学习者的 AI×金融论文雷达与量化教程资源站**
+**面向量化学习者的 AI×金融论文雷达与中文量化教程站**
 
-湖南大学金融科技协会 Quant Group 维护的量化学习资源站：核心是两讲完整实战教程（CAPM Beta、价值/规模效应，附代码、样例数据与提示词）、FinPaperRadar 每日论文雷达（GitHub Actions 抓取 arXiv 15 个分类，大模型打标签、写中文摘要、评相关度后发布到网站、Hugging Face 数据集与 README），另收录国内券商金工研报、学术论文与开源量化项目清单。教程数据依赖 CSMAR 数据库，需高校或机构账号。
+由湖南大学金融科技协会 Quant Group 维护的量化学习资源站，内容包括：基于高校课程整理的中文量化讲义（每讲为一个完整研究小项目，附代码与样例数据）、多因子与回测概念知识库、国内券商金工研报索引，以及 FinPaperRadar——每日经 GitHub Actions 抓取 arXiv 15 个分类的新论文，由大模型打标签、写中文摘要、评相关度，支持语义检索，历史数据以 Parquet 发布在 Hugging Face。数据使用需 CSMAR 高校账号是讲义的限制之一。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- FinPaperRadar：每日抓取 arXiv 新论文，大模型生成中文摘要、标签与语义检索
-- 完整历史数据以 Parquet 发布在 Hugging Face 与 GitHub Release，标签/摘要按 CC BY 4.0 授权
-- 讲义整理自湖南大学《量化投资》课程，每讲为完整实战小项目
-- 收录国内券商金工研报与开源量化项目索引
+- FinPaperRadar 每日抓取 arXiv 并由大模型生成中文摘要与标签
+- 完整历史数据以 Parquet 发布在 Hugging Face 与 GitHub Release
+- 中文量化讲义按完整研究项目组织，附代码与练习
+- 收录国内券商金工研报，可按系列、券商、时间筛选
 
 ## 适用场景
 
-- 初学者按讲义完成从取数据到读懂结果的量化实战项目
-- 每天跟踪 AI×金融领域的 arXiv 新论文并读中文摘要
-- 在 agent 工具中查询券商研报、雷达论文与会议议程
-- 下载 Parquet 数据集自行分析 AI×金融研究趋势
+- 系统学习量化研究流程（数据、因子、回测、组合）
+- 每天跟踪 AI×金融方向的 arXiv 新论文并读中文摘要
+- 下载论文雷达数据集做自己的文献分析
+- 在 AI 编程工具中通过 MCP 只读工具查询研报与论文目录
 
 ## 场景标签
 
-`金融量化` `教程课程` `科研工具` `语义搜索` · 领域:知识与检索
+`金融量化` `教程课程` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  AI+金融与量化研究资源站 · Introduction to Quantitative Finance：量化课程讲义、资料库，和每天更新的 AI × 金融论文雷达
-> L26: |论文雷达|每天抓取 arXiv 新论文，打标签、写中文摘要，支持语义检索|
 > L50: 每天从 arXiv 的 15 个分类抓取新论文（cs.LG、stat.ML 只收金融相关的），用大模型打研究标签、提取关键词、写中文摘要，并提供趋势图、机构筛选和语义检索。入口：quant.hfthnu.com/arxiv。
+> L181: 本项目由湖南大学金融科技协会 Quant Group 维护。欢迎交流讲义内容、数据集使用、课程合作或研究合作。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e56ac91207fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ec5362487331` · [字段定义](../../DATASET.md)*

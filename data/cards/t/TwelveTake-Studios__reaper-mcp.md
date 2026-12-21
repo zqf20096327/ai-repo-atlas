@@ -2,9 +2,9 @@
 
 ⭐ 148 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
-**MCP server：让 AI 助手直接操作 REAPER 做混音、MIDI 与母带**
+**让 AI 助手通过 MCP 控制 REAPER 做混音、编曲与母带**
 
-连接 AI 助手与 REAPER 数字音频工作站的 Model Context Protocol server，由 server（AI 应用运行）与 bridge（REAPER 内运行的 Lua 脚本）及 JSFX 分析插件组成。功能覆盖混音（电平/效果调整）、MIDI 编写与整理、录音会话设置、剪辑、按流媒体标准的响度测量与母带渲染、按歌曲段落标记的分区处理。不发送录音文件，只传输项目元数据与测量数据，且不发起网络连接。Windows/macOS/Linux 可用，通过 uvx 运行，bridge 支持 ReaPack 或手动安装。
+以 MCP server 形式运行的工具（uvx 启动），配合 REAPER 内运行的 Lua bridge 与 TwelveTake MCP Analyzer 插件，把 AI 助手接入当前打开的 REAPER 工程：助手可测量轨道电平与响度、调整 FX 与自动化、编写与修整 MIDI、设置录音轨道、剪辑 take、按段落混音并渲染成品文件。每次修改单独记入 REAPER undo 历史；不发送录音音频，仅发送工程信息；自身不联网。支持 Windows/macOS/Linux，通过 ReaPack 或手动复制脚本安装 bridge。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- MCP 协议接入 Claude Desktop、ChatGPT 桌面版、Cursor 等 MCP 客户端
-- 响度测量按广播级参考录音校验，与已发布限值匹配
-- 每次修改作为独立命名步骤写入 REAPER 撤销历史，可逐步回退
-- 文件夹白名单、工具禁用等访问限制机制
+- 混音/MIDI/录音/剪辑/母带/渲染工具经 MCP 暴露给 AI 助手
+- 按 Verse/Chorus 等段落标记进行分段混音与响度对比
+- 每次修改为独立 undo 步骤；支持目录白名单与工具分组限制
+- 发布前在 REAPER 7.86 内做 476 项检查，响度读数对照广播参考录音校验
 
 ## 适用场景
 
-- 用自然语言让 AI 调整混音电平和效果
-- 让 AI 按和弦写 bass 线、整理 MIDI 音符
-- 按 Spotify 等流媒体响度标准检查并修正母带
-- 限制 AI 助手只能访问指定的项目文件夹
+- 用自然语言让助手调整人声电平、清理低频、铺开和声
+- 让助手按和弦写贝斯线、整理鼓的时值并保留律动
+- 检查母带响度是否达到流媒体平台要求并导出专辑曲目
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: REAPER MCP brings your AI assistant into the project you have open in REAPER. Tell it what you want
+> L16: Free and open source. Windows, macOS and Linux. Works with Claude Desktop, Claude Code, the ChatGPT
 > L126: You need REAPER and an AI app that supports MCP servers. If your AI app can run commands on your
-> L150: REAPER MCP has two parts: the server, which your AI app runs, and the bridge, a script that runs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d9140442d320` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `675f062c8cd9` · [字段定义](../../DATASET.md)*

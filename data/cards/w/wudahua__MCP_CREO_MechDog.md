@@ -1,10 +1,10 @@
 # wudahua/MCP_CREO_MechDog
 
-⭐ 77 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 中文 README
+⭐ 77 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wudahua/MCP_CREO_MechDog) · 个人维护 · 中文 README
 
-**让 AI 客户端经 MCP 在 Creo 中生成可编辑参数化模型的本地服务**
+**让 AI 客户端经 MCP 直接在 Creo 中参数化建模的服务**
 
-由机械狗社区发起的本地 MCP 服务（stdio），把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装为 130 个公开工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端以自然语言在本机 Creo 中创建带草图、尺寸、约束与特征树的 .prt/.asm。每次修改自动保存并从磁盘重载核对特征、尺寸与体积；内置 revision 版本保护与失败回滚；几何计算全部在本机 Creo 进程内完成。仅支持 Windows x64 与 Creo 9/10/12（11/13 需按本机 SDK 自行编译适配），需自备 Creo 许可、模板与 Toolkit SDK。
+本地运行的 stdio MCP 服务，将 PTC Creo 官方 C/C++ Toolkit 封装为 130 个工具，供 WorkBuddy、Claude Desktop、Cursor 等 AI 客户端以自然语言生成带草图、尺寸、约束与特征树的原生 .prt/.asm 文件。每次修改后自动保存、重载并核对特征与体积；内置 revision 保护与失败回滚。需 Windows x64、Creo 9/10/12 及对应 Toolkit SDK、MSVC 编译器与 PTC 许可；串行单通道执行，不支持排队。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 封装 Creo 官方 Toolkit 为 130 个 MCP 工具，生成原生可编辑特征树
-- 每步保存后重载回读，核对特征、尺寸、体积与参数
-- revision 版本保护、执行入口状态守卫与失败自动回滚
-- 仓库自带面向 AI 客户端的建模 skill 手册与种子库
+- 封装 Creo 官方 C/C++ Toolkit，生成原生可编辑特征树
+- 保存后自动重载回读，核对特征、尺寸、体积与参数
+- 内置 revision 保护、执行入口守卫与失败自动回滚
+- 仓库自带面向 AI 客户端的 creo-modeling 建模 skill 手册
 
 ## 适用场景
 
-- 一句话让 AI 在 Creo 里生成参数化零件并自动保存验证
-- 批量改尺寸/出变体或接管已有模型继续修改
+- 参数化零件快速建模与批量改尺寸出变体
 - AI 驱动的草图→实体/钣金→装配→工程图工作流
+- 接管已有 Creo 模型继续修改
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:机械 CAD / AI 工具链
 
 ## 证据(README 行号)
 
 > L9: **MCP_CREO_MechDog** 是由 **机械狗社区** 发起并开源的本地 MCP 服务（stdio）。它把 PTC Creo 官方 C/C++ Pro/TOOLKIT 封装成标准工具（当前 130 个公开工具，完整清单以
-> L7: > 让 AI 客户端通过 MCP，直接在 Creo Parametric 里创建**原生可编辑的参数化特征**——不是导出死网格，也不是脚本录屏模拟。
+> L43: |CAD 与 SDK|Creo Parametric 9 / 10 / 12 及**对应版本的 Toolkit C/C++ SDK**（Creo 11 / 13 也可按同样方式适配，详见 Issue #26）|
+> L44: |C++ 编译器|Visual Studio C++ Build Tools（含 MSVC x64 与 Windows SDK）|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `89cbe452abee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2243cd0d445f` · [字段定义](../../DATASET.md)*

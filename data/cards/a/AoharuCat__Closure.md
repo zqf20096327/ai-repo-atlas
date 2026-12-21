@@ -2,16 +2,16 @@
 
 ⭐ 171 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/AoharuCat/Closure) · [官网](https://aoharucat.github.io/Closure/) · 个人维护 · 中文 README
 
-**面向网文与长篇作者的本地优先 AI 小说创作 IDE**
+**给小说作者的本地优先 AI 长篇创作 IDE：查设定、写正文、做审校**
 
-基于 Electron 的桌面端长篇小说创作工作台，Fork 自 OrisonSpace（保留 Apache-2.0，整体 AGPL-3.0）。以明文 Markdown/YAML 文件夹加 Git 版本树在本机保存稿件，提供立项起盘、结构编排、架空地图、人物关系、双层认知账本、设定涟漪追查、影子 Git 分支推演、19 项自动调用技能与生图工作台。支持多通道模型直连（API Key、订阅登录、本地 Ollama）及离线小模型分担；v0.5.0 官方标注为实验性版本。
+基于 Electron 的桌面写作 IDE，Fork 自 OrisonSpace（Apache-2.0），整体以 AGPL-3.0 发布。手稿以 Markdown/YAML 与本地 Git 历史存于本地。核心机制包括：双层世界账本（客观真相与读者所知分开记录）配合世界图谱做设定改动涟漪追踪；11 维细纲体检与两阶段成稿；本地 llmlint 引号掩码去 AI 味与跨章复读雷达；SillyTavern 预设隔离沙盒；全年龄/R18 物理分轨。当前为 v0.5.2 实验性版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 双层认知账本：客观事实与读者所知分账，防吃书防剧透
-- 每条脑洞独立影子 Git 分支，三路合并回主线
-- 兼容自备 SillyTavern 预设、正则与扩展脚本（BYO 沙盒）
-- 多通道直连：OpenAI/Anthropic/Gemini API、OpenRouter、DeepSeek、本地 Ollama
+- 双层账本与世界图谱：改动前文设定自动标出受波及章节
+- 本地 llmlint 去味与词级 Diff 审批，支持逐段回退
+- 自备 SillyTavern 预设隔离沙盒（QuickJS-NG）与全年龄/R18 分轨
+- 多通道接入：Google Antigravity 免 Key、Claude Agent SDK、OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter API 与本地 Ollama
 
 ## 适用场景
 
-- 百万字网文连载中维护设定一致性与伏笔
-- 同人创作中核对原作设定、防止角色 OOC
-- 全年龄连载与 R18 番外双轨并行创作
-- 无网络或零 API 费用下用本地离线引擎写作
+- 连载百万字网文时防吃书、防角色掉马
+- 同人创作导入原作资料考据并管控人物知情边界
+- 把 SillyTavern 预设迁入受控沙盒写长篇
+- 多方案推演剧情走向，经影子 Git 分支合并入主线
 
 ## 场景标签
 
-`AI 写作` `图像生成` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L46: **Closure** 是一款面向网文连载作者、严肃长篇创作者与架空世界构建者的桌面创作 IDE。它将立项起盘、多线结构、架空地图、人物关系、章节执笔、白盒文风、拆书考据与视觉插画收拢进同一个本地工作台，始终恪守「**人类主导导演
-> L134: - **全通道模型直连 + AGY 定制隔离写作 Agent**：支持 **Google Antigravity CLI（`agy`）定制隔离写作 Agent**（零污染本机全局 CLI 配置、默认打通受控写作工具桥）、原生 C
-> L21: > 📌 **这是 Closure** — 源自 OrisonSpace（Apache-2.0）桌面基座、面向长篇小说深度演进的**本地优先叙事操作系统（Narrative OS）**。每一部作品都以普通明文文件夹与 Git 版本树
+> L7: > 开源免费、本地优先的 AI 长篇小说创作 IDE —— 让人类当导演，让 AI 查设定、写正文、做审校。
+> L21: > 📌 **这是 Closure** — 源自 OrisonSpace（Apache-2.0）、免费开源、本地优先的 AI 长篇小说创作 IDE。你的手稿永远以普通 Markdown / YAML 文件和本地 Git 历史留在自己
+> L106: - **全通道模型直连 + AGY 定制隔离写作 Agent** — 支持 **Google Antigravity CLI（`agy`）免 Key 定制隔离写作 Agent**（零污染本机全局 CLI 配置、默认打通受控工具桥
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a086e349ad2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `be1b034d7bed` · [字段定义](../../DATASET.md)*

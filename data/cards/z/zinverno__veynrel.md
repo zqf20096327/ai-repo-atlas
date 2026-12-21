@@ -1,10 +1,10 @@
 # zinverno/veynrel
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护
 
-**面向 Obsidian 笔记库的本地检查、语义检索与间隔重复插件**
+**Obsidian 插件：本地库检查、语义搜索与间隔重复**
 
-Obsidian 插件，提供本地库检查（断链等结构问题）、语义搜索与探索、笔记操作（Inbox 路由、diff 预览、撤销）以及基于 FSRS 的间隔重复记忆。本地检查与手动复习无需模型；语义检索需配置嵌入模型（本地 Ollama 或远程 provider），生成类操作需显式触发并带预览与恢复机制。通过 Obsidian 社区插件目录或 GitHub release 手动安装，要求 Obsidian 1.13.7+，MIT 许可。
+面向 Obsidian 用户的插件，提供本地 vault 检查（断链等结构问题）、基于嵌入的语义搜索与七类语义探索视图、带预览确认与撤销的笔记操作（Inbox 路由、批量审计、原子化、MOC 准备），以及基于 FSRS 的 Markdown 抽认卡复习。本地检查与手动卡片无需 AI 提供方；语义搜索需配置嵌入模型（本地 Ollama 或远程提供方），生成类操作需显式发起且要求确认。安装走 Obsidian 社区目录或 GitHub release 手动放置文件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Obsidian 插件，提供本地库检查（断链等结构问题）、语义搜�
 
 ## 能力要点
 
-- 本地 vault 检查（断链、结构问题）无需模型或 API key
-- 语义搜索支持本地 Ollama 或远程嵌入 provider，显式建索引
-- 七个语义探索入口：Map/Families/Notes & Pairs/Neighborhood 等
-- FSRS 调度的 Markdown 抽认卡复习，生成新卡片可选且先询问
+- 无需 AI 提供方的本地 vault 检查与 FSRS 间隔重复
+- 语义搜索与七类语义探索入口（Map/Families/Neighborhood 等）
+- 生成类操作带 preview→apply→native undo 与操作日志
+- RouterAI 可分别配置语言模型、嵌入与 rerank
 
 ## 适用场景
 
-- 检查并修复 Obsidian 库中的断链与结构问题
-- 按语义查找笔记片段，即使措辞不同
-- 用 FSRS 复习手写的 Markdown 抽认卡
-- 审核 Inbox 中 AI 分类的笔记改动后再应用
+- 检查并修复 vault 中的断链与结构问题
+- 按含义而非关键词查找笔记段落
+- 在 Obsidian 内复习 Markdown 抽认卡
+- 批量整理笔记前逐条审阅变更与差异
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Obsidian 插件，提供本地库检查（断链等结构问题）、语义搜�
 ## 证据(README 行号)
 
 > L7: Veynrel is an Obsidian plugin for local vault checks, semantic search and exploration, safe note actions, and spaced
-> L29: |**Inbox and vault rules**|Classify a material, review its route and diff, confirm changes, or undo from history|Ma
 > L30: |**Semantic search**|Find passages by meaning, even when they use different words|Yes: a configured embedding model
+> L110: **Compatibility:** Veynrel requires Obsidian 1.13.7 or newer. The compatibility index retains 2.3.1 for older host
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a46eb159bfef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bcd12c7a5538` · [字段定义](../../DATASET.md)*

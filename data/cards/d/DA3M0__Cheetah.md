@@ -2,9 +2,9 @@
 
 ⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**本地 LLM 推理引擎：CPU/Vulkan 双后端，兼容 OpenAI API**
+**本地 LLM 推理引擎：CLI + OpenAI 兼容网关，面向 Agent 与边缘场景**
 
-用 Rust 和 C 编写的本地语言模型 CLI 与 OpenAI 兼容 API 网关，运行 Safetensors 格式 decoder 模型。核心机制包括 Ant 分层内存（张量级的 VRAM/RAM/Disk 逐页驻留控制）、原生 CPU 后端（mmap BF16 权重、AVX2 SIMD、int8 KV 缓存、KV 前缀缓存）和 Vulkan GPU 后端（整层合并提交）。提供 /v1/chat/completions（SSE 流式、工具调用）、内置 MCP 服务器与客户端、JSON 结构化输出、图像输入（LLaVA-OneVision）。安装需从源码编译，支持 hf-mirror 镜像下载模型。
+以 Rust/C 编写的本地语言模型推理引擎，提供聊天 CLI 与 OpenAI 兼容 API 网关（/v1/chat/completions，支持 SSE 流式、工具调用、API key、JSON 结构化输出）。只读 Safetensors 格式，用 cheetah init 将 Hugging Face 模型转换为自描述 prepared 目录；CPU 与 Vulkan 双后端，内置 Ant 分层内存按页管理 VRAM/RAM/Disk 驻留，默认 int8 KV 缓存与 LRU KV 前缀缓存。内置 MCP 双向支持（serve 暴露 /mcp，客户端可挂载 MCP 工具进入 agentic 循环）。不支持 GGUF；预编译二进制为延迟交付项，源码编译是默认路径。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Ant 分层内存：per-tensor VRAM/RAM/Disk 驻留，0.5B 模型闲置 RSS 可低至约 123 MB
-- 双后端：原生 CPU（AVX2、int8 KV 缓存）与 Vulkan GPU（整层合并提交、设备驻留 KV）
-- OpenAI 兼容 /v1/chat/completions（SSE 流式、工具调用、JSON 模式），内置 MCP 服务器与客户端
-- 运行时量化（Q8/Q4）与 hf-mirror 镜像下载、断点续传 + sha256 校验
+- OpenAI 兼容 API：SSE 流式、工具调用、API key、JSON 语法掩码输出
+- MCP 双向：serve 内置 MCP server，CLI 可作为 MCP client 运行 agentic 工具循环
+- Ant 分层内存：per-tensor VRAM/RAM/Disk 按页驻留控制
+- CPU（AVX2/BF16 mmap）与 Vulkan 双后端，含运行时 int8/int4 量化选项
 
 ## 适用场景
 
-- 在本地终端通过 CLI 或 OpenAI 兼容接口运行小型 LLM
-- 为本地 Agent 提供带 MCP 工具调用的推理后端
-- 在 VRAM/RAM 受限的边缘设备上用分层内存加载模型
-- 通过 Vulkan 后端在无 CUDA 环境的 GPU 上推理
+- 在本地机器上跑 Safetensors 模型聊天
+- 为 Agent 提供 OpenAI 兼容的本地推理端点
+- 通过 MCP 协议接入外部工具做 agentic 任务
+- 低内存/边缘设备上用分层内存控制模型驻留
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1d8f3c7a5e92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `57266bc8005a` · [字段定义](../../DATASET.md)*

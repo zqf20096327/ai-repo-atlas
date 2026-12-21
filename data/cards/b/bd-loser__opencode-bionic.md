@@ -2,9 +2,9 @@
 
 ⭐ 63 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
-**为 Android/Termux 提供原生 Bionic aarch64 的 opencode 安装包**
+**为 Android/Termux 提供原生 Bionic aarch64 版 opencode 编码代理**
 
-该项目将上游开源终端 AI 编码代理 opencode 移植到 Android：上游仅发布 glibc 二进制，Android Bionic 链接器无法加载，此仓库通过为 Bionic 修补 Bun 运行时、重建 android-arm64 版 opentui，组装出单个自包含 .deb，经签名 APT 仓库以 stable/v1/dev 三条渠道自动发布（随上游约每小时更新）。提供原生 TUI 与内嵌 Web UI（opencode serve），无需 root/proot/chroot。要求 aarch64 设备、Android 10 以上。
+将开源终端 AI 编码代理 opencode 移植到 Android（Termux）的发行项目：上游只提供 glibc 二进制，Android 的 Bionic 链接器无法加载，该项目通过为 Bionic 修补 Bun 运行时、以 @androidtui/* 包重建 opentui，产出单个自包含 .deb，经签名 APT 仓库发布 stable/v1/dev 三条渠道，每小时自动跟随上游发版。自带 Rune Web UI（PWA），无需 root、proot 或 glibc。最低要求 Android 10、仅支持 aarch64。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Bionic 原生编译：修补版 Bun 运行时 + android-arm64 opentui，单自包含 .deb
-- 签名 APT 仓库三渠道（stable/v1/dev），上游发布后约 1 小时内自动构建
-- 内嵌 Rune Web UI，opencode serve 后浏览器/PWA 可用
-- 支持通过 install.sh 按版本或上游 commit 精确安装
+- 单文件自包含 .deb，经签名 APT 仓库一条命令安装，支持 stable/v1/dev 三渠道
+- 每小时自动跟随上游发版（stable 与 dev 各自触发构建）
+- 内嵌 Rune Web UI（PWA），opencode serve 离线可用
+- bun-pty 为 Bionic 重建，终端 PTY 会话可用
 
 ## 适用场景
 
-- 在 Android 手机 Termux 中直接运行 AI 编码代理
-- 无需 root 或 proot 的原生终端开发环境
-- 在手机浏览器通过 Web UI 使用 opencode
+- 在 Android 手机 Termux 中直接运行终端 AI 编码代理
+- 在无 root、无 proot 的环境下获得原生 Bionic 构建
+- 通过浏览器 PWA 在手机上使用 Web UI 与 TUI 并行
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > opencode, the open-source AI coding agent, running
 > L137: An open-source, terminal-based AI coding agent — MIT-licensed and
-> L141: binaries for macOS, Linux, and Windows — **but none for Android**. This repo
+> L146: opencode's TUI runs on opentui, a native Zig library.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1913b8cce915` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9c10d733b9ed` · [字段定义](../../DATASET.md)*

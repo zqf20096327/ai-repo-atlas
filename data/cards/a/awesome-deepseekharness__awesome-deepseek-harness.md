@@ -2,9 +2,9 @@
 
 ⭐ 59 · JavaScript · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 组织维护 · 中文 README
 
-**DeepSeek Harness (dsh) 插件、工具与技能的社区双语精选目录**
+**面向 dsh 用户的 DeepSeek Harness 插件与工具双语目录**
 
-社区维护的 DeepSeek Harness（dsh）生态资源清单，非官方产品。收录插件市场与发现工具、视觉、Web/浏览器、记忆、Web UI/皮肤/桌面宠物等类别的项目条目，每条含仓库链接、描述与星标数；提供可搜索目录、catalog.json 与 llms.txt 供结构化访问。开发者可通过 dsh-plugin 主题标签发布插件，条目指向原仓库获取安装与兼容性信息。README 标明官方处于 Developer Preview，兼容性变更可能出现。
+由社区维护的 DeepSeek Harness（dsh）插件、工具、技能与学习资源精选清单，非官方产品。条目按插件市场、视觉、网页/浏览器、记忆、Web UI 与桌面宠物等分类组织，附 GitHub 星数与安装命令；提供可搜索的双语目录网站、catalog.json 与 llms.txt 结构化数据。插件发布者可打 dsh-plugin 主题标签提升可发现性。清单本身不运行插件，需前往各原仓库获取安装与兼容性细节。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按市场发现、视觉、Web/浏览器、记忆、Web UI 等类别组织的插件目录
-- 提供 catalog.json 与 llms.txt 的结构化访问与可搜索网页目录
-- 双语（English | 中文）呈现
-- 以 dsh-plugin 主题标签收录社区插件发布
+- 按类别组织的 dsh 插件目录，附星数与安装命令
+- 提供 catalog.json 与 llms.txt 结构化访问
+- 中英双语可搜索目录网站
+- 插件发布者可通过 dsh-plugin 主题标签收录
 
 ## 适用场景
 
-- 为 dsh agent 查找视觉、记忆、浏览器类插件
-- 发布插件时通过主题标签进入目录被发现
-- 浏览 dsh 生态项目的分类清单与星标数据
+- 为 dsh agent 查找和安装视觉、记忆、浏览器类插件
+- 浏览社区插件生态并对比各项目描述
+- 发布自己的 dsh 插件时提升可发现性
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `290b250772ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `84959c5c0cea` · [字段定义](../../DATASET.md)*

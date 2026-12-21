@@ -1,10 +1,10 @@
 # zephel01/Abyss
 
-⭐ 87 · Cuda · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护 · 中文 README
+⭐ 87 · Cuda · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单张消费级 GPU 运行 50-280GB MoE 大模型的推理引擎**
+**单消费级 GPU 运行 50-280GB MoE 大模型的本地推理引擎**
 
-面向单机的 MoE 大模型推理引擎：将常用专家置于显存、次常用置于锁定的内存、其余放 NVMe SSD，按会话需要在层级间调度，使超出显存的模型可运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用，全部本地运行。setup 脚本检查硬件、安装 Python 依赖、编译引擎（可下载预编译版）、下载并校验模型；MIT 许可，支持 Linux/Windows 11 与 NVIDIA、AMD ROCm/HIP 及 DGX Spark。
+面向单 PC 的 MoE 模型推理引擎：将常用专家驻留 VRAM、次级专家置于锁定内存、其余放在 NVMe SSD，按对话需求调度。提供浏览器聊天界面及 OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls。通过 setup 脚本按 GPU/RAM 规模选量化文件、下载 GGUF、编译引擎并生成启动工具；另含 DFlash 2 drafter、QSA indexer 等加速机制。Windows 与 Linux（Ubuntu 测试）可运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家分层放置于 VRAM、RAM 与 NVMe SSD 并按需调度
-- 浏览器聊天与 OpenAI/Anthropic 兼容 API，含思考与工具调用
-- 按 GPU/RAM 规格提供命名量化的官方 GGUF，一条命令完成设置
-- 支持 CUDA、ROCm/HIP 与 DGX Spark（GB10/ARM64）
+- 专家分层放置于 VRAM/RAM/NVMe SSD，单卡运行超过显存容量的模型
+- 提供 OpenAI/Anthropic 兼容 API 与浏览器聊天，本地运行
+- 按 GPU+RAM 规格提供对应量化 GGUF，一条命令完成设置
+- 支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark
 
 ## 适用场景
 
-- 在单张 12-32GB 显存的消费级 GPU 上本地运行超显存容量的 MoE 模型
-- 本地起 OpenAI 兼容 API 供应用接入
-- 在无网络依赖的机器上运行聊天与工具调用服务
+- 在 12-32 GB 显存的消费级显卡上本地运行大体积 MoE 模型
+- 通过 OpenAI 兼容 API 将本地模型接入自有应用
+- 按自身 GPU/RAM 配置选择合适的量化文件并一键部署
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `566a8c8cb36b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `359ed2e08af6` · [字段定义](../../DATASET.md)*

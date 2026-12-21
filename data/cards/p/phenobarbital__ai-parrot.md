@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
 
-**面向多供应商的异步 Python AI Agent 构建与编排框架**
+**给开发者的多厂商 Agent/Chatbot 编排框架，统一接入各家 LLM**
 
-AI-Parrot 是一个 async-first、vendor-agnostic 的 Python 框架，用于构建和编排 AI Agent 与聊天机器人。它为 OpenAI、Anthropic、Google、Groq 等提供统一客户端接口，附带 @tool 工具装饰器、30+ 工具包、AgentCrew/AgentsFlow 编排、A2A 与 MCP 协议支持，并可通过 navigator-api 生成 aiohttp 生产服务器（REST/WebSocket 端点）。采用 monorepo 结构，核心包与卫星包（tools/loaders/embeddings/integrations 等）独立发布到 PyPI，按需安装。仅支持通过 API 接入各 LLM 供应商，本身不含本地模型。
+异步优先、厂商无关的 Python 框架，用于构建与编排 AI Agent 和 Chatbot。提供统一客户端接口接入 OpenAI、Anthropic、Google、Groq 等厂商，`@tool` 装饰器将 Python 函数转为 LLM 工具，含 30+ 现成工具包、AgentCrew/AgentsFlow 编排、A2A 通信与 MCP server/client 支持，并可经 `parrot setup` 脚手架生成基于 aiohttp 的生产服务器（REST + WebSocket）。以 monorepo 卫星包形式按需安装 tools/loaders/embeddings/integrations 等扩展。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AI-Parrot 是一个 async-first、vendor-agnostic 的 Python 框架，用于构�
 
 ## 能力要点
 
-- 统一客户端接口支持 OpenAI/Anthropic/Google/Groq/OpenRouter 等多供应商
-- AgentCrew（顺序/并行/流程/循环）与 AgentsFlow（事件驱动 DAG）编排
-- MCP server/client 与 A2A agent 间通信支持
-- parrot setup 生成 aiohttp 生产服务器（REST/WebSocket），可配 Gunicorn 部署
+- 统一客户端接口接入 OpenAI/Anthropic/Google/Groq 等，切换模型仅改字符串
+- @tool 装饰器将任意 Python 函数转为 LLM 工具，附 30+ 现成工具包
+- AgentCrew（顺序/并行/流/循环）与 AgentsFlow（事件驱动 DAG）编排
+- 原生 A2A agent 发现/消息与 MCP server/client 支持，parrot setup 生成 aiohttp 服务
 
 ## 适用场景
 
-- 用一套代码切换不同 LLM 供应商构建聊天机器人
-- 构建多 agent 协作与工具调用的编排服务
-- 将 agent 以 REST/WebSocket 服务形式部署上线
-- 为 RAG 流水线组合文档加载与向量存储卫星包
+- 构建不绑定单一 LLM 厂商的多 Agent 服务
+- 将 Python 函数快速暴露为 agent 可调用工具
+- 把 agent 以 REST/WebSocket 服务形式部署到生产环境
+- 搭建带文档加载与向量检索的 RAG 管线
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
+`多智能体` `Agent 框架` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  The async-first, vendor-agnostic Python framework for building AI Agents.
 > L12: **AI-Parrot** lets you build, extend, and orchestrate AI Agents and Chatbots without marrying yourself to a single 
-> L26: - 🌐 **Speaks the protocols that matter** — native A2A agent discovery/messaging and MCP server *and* client support
+> L25: - 🕸️ **Real orchestration** — `AgentCrew` (sequential/parallel/flow/loop) and `AgentsFlow` (event-driven DAG with c
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4ff54c472e0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4e7a0d24480a` · [字段定义](../../DATASET.md)*

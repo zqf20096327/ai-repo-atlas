@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
 
-**在 AI 对话中直接渲染交互式图表与仪表盘的 MCP 服务器**
+**MCP 服务器：让 AI 客户端内直接渲染交互式图表仪表盘**
 
-基于 MCP Apps 协议的单一 MCP 服务器，向 AI 客户端提供 32 个图表工具（覆盖 45+ 图表子类型）、21 套主题、4 个可视化目录、KPI 部件、可编辑流程图与实时轮询图表，并支持导出 PNG/PPT/A4/CSV。用户用自然语言描述需求，由 AI 调用对应工具在对话内联渲染交互式 HTML 图表。兼容 Claude Desktop、claude.ai、ChatGPT、VS Code GitHub Copilot、Goose、Postman 等客户端；无 MCP Apps 支持时回退为本地 HTTP 链接与可分享的 HTML 文件。默认绑定 localhost，自包含无 CDN 请求。仅 npm（npx）方式安装。
+一个通过 npm 分发的 MCP 服务器，在支持 MCP Apps 的 AI 客户端（Claude Desktop、claude.ai、ChatGPT、VS Code、Goose 等）对话中渲染交互式 HTML 图表。提供 32 个图表工具覆盖 45+ 子类型、21 个主题、4 个可视化目录、live polling 与 PPT/A4/PNG/CSV 导出；2.5.0 新增 AI 与人共享的看板（kanban）项目管理，状态存于本地 JSON 文件。HTTP 模式绑定 localhost 且自身不做鉴权，远程访问需置于带认证的代理之后。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 32 个图表工具覆盖 45+ 子类型（柱状/桑基/烛台/地理/流程图等）
-- 对话内联渲染交互式 HTML：悬停、点击回传 AI、钻取、12x 缩放
-- 实时轮询图表经 poll_http 从任意 API 自动更新，凭据留在服务端
-- 导出 PNG/PPT(16:9)/A4/CSV，附浏览器回退链接与可分享 HTML 文件
+- 32 个 MCP 图表工具覆盖 45+ 图表子类型与 21 个主题
+- 对话内渲染交互式 HTML 图表，支持钻取、点击回传与 12x 缩放
+- AI 与人共享的项目看板，基于单个本地 JSON 状态文件
+- 支持 MCP Streamable HTTP 与 stdio 两种接入方式
 
 ## 适用场景
 
-- 在 Claude/ChatGPT 对话里直接生成可交互的数据图表与仪表盘
-- 实时监控 API 数据（如价格、组合收益）并自动更新
-- 把分析结果导出为幻灯片或报告页
-- 用自然语言画流程图并可拖拽编辑后同步回 AI
+- 在 Claude Desktop 或 ChatGPT 对话中直接生成数据可视化仪表盘
+- 用自然语言对比业务数据并导出 PPT/PNG 报告图表
+- 让 AI agent 通过共享看板协作管理项目工单
+- 定时轮询 API 做实时监控图表
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L26: MCP Dashboards renders interactive charts, dashboards, and KPI widgets directly inside your AI conversation. 32 cha
-> L217: Built on MCP Apps. You ask the AI to visualize data, it calls the right tool, and the chart renders inline in your
+> L81: Works in any MCP Apps-compatible client: **Claude Desktop**, **Claude Web**, **ChatGPT**, **VS Code** (GitHub Copil
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `2081feabd4b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `edd9d3348b2c` · [字段定义](../../DATASET.md)*

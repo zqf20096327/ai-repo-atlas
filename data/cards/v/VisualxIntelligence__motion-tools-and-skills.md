@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 组织维护
 
-**AI 辅助动效设计的 agent 技能与工具合集：42 个 Claude Code 技能**
+**给 Claude Code 等 AI agent 用的动效影片制作技能与工具集**
 
-面向用 Claude Code 制作动效影片的技能、工具、提示词与模板仓库，收录 42 个 Claude Code 技能，覆盖启动片、新闻解说片、音乐视频的完整流程：代码渲染（Three.js+GSAP、HyperFrames、Remotion）、代理驱动应用（Blender、Unreal、ComfyUI）、品牌设计系统、AEC 工程可视化，以及渲染检查、字幕、调色、FFmpeg 交付等收尾环节，并附 QA 关卡、许可说明与选型文档。
+面向动效设计的 agent 技能聚合仓库：收录 42 个 Claude Code skills，覆盖 Three.js+GSAP、HyperFrames、Remotion、Blender、Unreal、ComfyUI 等渲染与制作路径，并附工具脚本、起始模板、影片式 prompt 与文档指南；每个条目附 NOTES.md 说明用途与改动，来源记录于 SOURCES.md，沿用上游许可。主题覆盖发布影片、新闻解说片、音乐视频，含 QA 门、声音与字幕环节；另设品牌设计、建筑可视化（AEC）与渲染审查工具目录。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 42 个 Claude Code 技能，覆盖影片制作全流程
-- 每个文件夹附 NOTES.md 与 SOURCES.md，保留上游许可
-- 提供选型指南与每个任务一个默认技能的入门集
-- 包含启动片、解说片、音乐视频三大类成品技能
+- 42 个 Claude Code skills，按发布影片/解说片/音乐视频/3D 与 AI 影片/收尾等类组织
+- 工具目录提供渲染、审查、剪辑与交付脚本及 MCP server 说明
+- 含品牌设计系统与 AEC 建筑可视化（IFC/GLB 输出）专项技能
+- 每个条目带 NOTES.md 与 SOURCES.md，保留上游许可
 
 ## 适用场景
 
-- 用 Claude Code 从文案到成片生成产品启动片
-- 制作带配音同步与字幕的新闻解说视频
-- 用 Blender/Three.js 技能制作产品 3D 影片
-- 用 FFmpeg 脚本做多平台尺寸适配与交付检查
+- 用 Claude Code agent 制作产品发布影片或软件宣传片
+- 批量生成新闻解说与动态图表类解说视频
+- 为歌曲制作 MV 与动态字体短片
+- 用 Blender/Three.js 技能制作产品与建筑 3D 影片
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L3: Tools, agent skills, prompts and starters for making motion graphics with AI agents (Claude Code).
 > L23: |`skills/`|42 Claude Code skills that make films|
+> L11: Everything copied here keeps its upstream licence. Every folder has a `NOTES.md` that says what it does, when to us
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f184eb80e3f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9dea8dbce332` · [字段定义](../../DATASET.md)*

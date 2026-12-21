@@ -1,10 +1,10 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
+⭐ 44 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护
 
-**表格基础模型的 PyTorch 定义与训练推理框架**
+**表格基础模型的 PyTorch 统一框架：训练与推理一个接口**
 
-TabKit 是一个开源 PyTorch 框架，用于定义、训练和运行表格基础模型（TFM），内置 30 个模型家族、36 个变体的 PyTorch 实现（含 TabPFN、TabICL、Kumo、Lattice 等），通过 scikit-learn 风格接口提供分类与回归。框架将网络与预处理、集成、后处理分离，支持从零预训练与检查点微调（Trainer）、可切换的注意力后端与 KV cache 量化，并提供共形预测、可解释性、无监督学习等扩展。要求 Python 3.12+ 和 PyTorch 2.9+，以包名 tfmkit 发布于 PyPI。
+面向表格基础模型（TFM）的开源 PyTorch 框架，覆盖 30 个模型家族、36 个变体（含 TabPFN、TabICL、Kumo、Lattice），以 scikit-learn 风格接口提供分类与回归预测。核心机制：将网络与预处理/集成/后处理分离，Trainer 支持从零预训练与微调检查点，注意力后端与 KV cache 量化可独立配置；提供共形预测、可解释性、无监督学习、合成数据等扩展。要求 Python 3.12+ 与 PyTorch 2.9+，从 PyPI 安装。
 
 ## 筛选速览
 
@@ -21,20 +21,20 @@ TabKit 是一个开源 PyTorch 框架，用于定义、训练和运行表格基�
 ## 能力要点
 
 - 30 个模型家族、36 个变体的原生 PyTorch 实现，统一 AutoModel 接口
-- Trainer 支持从零预训练与微调预训练模型，CPU 可跑基础示例
-- 注意力后端与 KV cache 精度可独立配置（SDPA/FP8/INT8 等）
-- 扩展覆盖共形预测、Shapley 可解释性、TabEBM 合成数据生成等
+- Trainer 支持从零预训练与微调，可用在线先验生成训练任务
+- 注意力后端与 KV cache 量化（fp8/int8）可独立配置
+- 扩展覆盖共形预测、Shapley 可解释性、TabEBM 合成数据、多输出预测
 
 ## 适用场景
 
-- 在统一接口下对比和评估多个表格基础模型家族
-- 用自己的表格数据预训练或微调表格基础模型
-- 对表格分类/回归任务做 ICL 预测而不更新权重
-- 做特征消融、分布偏移下的上下文选择策略实验
+- 在同一接口下比较不同表格基础模型在分类/回归任务上的表现
+- 在自己的表格数据上预训练或微调 TFM 检查点
+- 研究分布偏移下上下文选择策略在不同模型家族间的效果
+- 对表格预测结果做共形校准或 Shapley 归因分析
 
 ## 场景标签
 
-`微调` `模型训练` `推理引擎` `模型量化` · 领域:训练与推理
+`微调` `模型训练` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d1bedbfcd922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3d4f25fcef46` · [字段定义](../../DATASET.md)*

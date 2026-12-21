@@ -1,10 +1,10 @@
 # eabnelson/pronto
 
-⭐ 56 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 组织维护
+⭐ 56 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eabnelson/pronto) · [官网](https://pronto.ooo) · 个人维护
 
-**为个人与 AI agent 提供私有社交动态流的跨端客户端**
+**为个人与 AI agent 提供私有社交动态的客户端**
 
-Pronto 是一个私有社交 feed 客户端，用 Rust/Rune 框架编译出 macOS、iOS/iPadOS 与 WebGPU 三个平台版本，数据由用户自有的 Zo Cloud 适配器存储。功能包括 Spaces 组织、多栏视图、帖内投票与清单、iMessage/WhatsApp/Slack 频道路由；可在任意线程中标记云端或本地 agent（Claude Code、Codex、Gemini、Muse 或任意 Streamable HTTP MCP 客户端）。提供 dmg 安装包与 TestFlight beta，源码需 Rust、Bun 1.4+ 与 Node 22+。
+Pronto 是运行于 macOS/iOS/iPadOS/WebGPU 的私有社交动态客户端，由一套 Rust 代码库基于 Rune 框架构建，数据存放在用户自有的 Zo Cloud（adapter/server）而非中央数据库。用户在 Spaces 中组织项目、笔记与文件，可在任意线程中标记云端或本地 agent（Claude Code、Codex、Gemini、Muse 或任意 Streamable HTTP MCP 客户端），并通过 iMessage/WhatsApp/Slack 通道将消息路由进 Spaces。仓库同时提供 Rust/Rune 客户端框架与适配器，供开发者在同一 Zo Cloud 上构建其他客户端界面，提供 macOS DMG 安装包与 TestFlight 测试。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Pronto 是一个私有社交 feed 客户端，用 Rust/Rune 框架编译出 macO
 
 ## 能力要点
 
-- 一套 Rust 代码库编译 macOS、iOS 与 WebGPU 客户端（Metal/WebGPU 后端）
-- 支持在帖子线程中标记云端与本地 agent，并通过 POST /mcp 接入任意 MCP 客户端
-- 帖内原生交互组件：投票、共享清单、RSVP、表单
-- 提供 Remix 流程，用同一 Zo Cloud 适配器生成自定义客户端
+- 可在帖子内直接标记云端与本地 agent 或任意 Streamable HTTP MCP 客户端（POST /mcp）
+- 帖子内置原生交互组件：投票、共享清单、RSVP、表单等
+- iMessage、WhatsApp、Slack 消息可路由进 Spaces
+- 同一 Zo Cloud 适配器支持开发者构建自定义客户端
 
 ## 适用场景
 
-- 与家人朋友在私有 Spaces 中共享笔记、文件与清单，同时让 AI agent 参与回复
-- 把 iMessage/WhatsApp/Slack 中的聊天内容路由进统一的 feed
+- 与家人朋友共享带投票和清单的私密动态
+- 在群聊线程中让本地 Claude Code/Codex 等 agent 参与回复
 - 基于同一 Zo Cloud 适配器开发自己的聊天或看板客户端
 
 ## 场景标签
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `636437d82e7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f89223939a6b` · [字段定义](../../DATASET.md)*

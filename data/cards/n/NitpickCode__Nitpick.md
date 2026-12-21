@@ -1,10 +1,10 @@
 # NitpickCode/Nitpick
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 组织维护
 
-**AI PR 审查工具：读取 diff 只报真实 bug 与安全问题**
+**开源 AI 代码审查工具：审查 PR 中的真实 bug 与安全问题**
 
-Nitpick 是面向 pull request 的 AI 代码审查工具，读取 diff 后仅标记真实 bug 与安全问题，不评论风格、命名或格式。以 GitHub Action 与 CLI（npx nitpick-cli）两种形态提供；审查以每 PR 一条评论呈现并随 push 更新，发现问题则使检查失败，无问题则批准，并支持 GitHub App 机器人身份发布。依赖外部 AI 提供商 API key，通过 OpenAI 兼容端点接入 Gemini/Groq/OpenRouter/Ollama；diff 超 60,000 字符截断且截断时永不批准，模型调用超时 120 秒。
+Nitpick 读取 pull request 的 diff，标记真实 bug 与安全问题，不评论风格、命名或格式。以 GitHub Action 或 CLI（nitpick-cli）形式提供。机制上为每次审查生成 0-100 的 sure-o-meter 分数（综合模型置信度、风险、变更规模），仅当无发现、意图匹配既定目标、分数≥80 且无需人工审查时才批准；diff 超过 60,000 字符被截断且永不批准；把 diff 内容当不可信数据，其中的提示注入文本会被报告为高严重度发现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Nitpick 是面向 pull request 的 AI 代码审查工具，读取 diff 后仅标
 
 ## 能力要点
 
-- GitHub Action 与 CLI 两种运行方式
-- 兼容 OpenAI 端点，支持 Gemini/Groq/OpenRouter/Ollama 提供商
-- diff 超 60,000 字符截断且截断时永不批准（fail closed）
-- 将 PR 内文本视为不可信数据，提示注入报告为高严重级发现
+- 通过 GitHub Action 在 PR 上发布审查评论并运行检查
+- sure-o-meter 评分机制决定批准或请求人工审查
+- 支持 OpenAI 兼容端点（Gemini、Groq、OpenRouter、Ollama）
+- CLI 可接入 pre-push hook，发现问题时以退出码 1 退出
 
 ## 适用场景
 
-- 在 GitHub PR 上自动审查并附带修复建议
-- 用 CLI 在 pre-push 钩子里检查未提交改动
-- 配合 fork 贡献流程用 pull_request_target 审查外部提交
+- 在 CI 中自动审查 pull request 的 bug 与安全问题
+- 对分支相对 main 的未提交改动做提交前审查
+- 接入 pre-push hook 在推送前检查代码
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Nitpick 是面向 pull request 的 AI 代码审查工具，读取 diff 后仅标
 ## 证据(README 行号)
 
 > L11: Free, open-source AI code review for pull requests. Nitpick reads the diff and flags
-> L98: |`ai-base-url`|`https://generativelanguage.googleapis.com/v1beta/openai`|Any OpenAI-compatible endpoint.|
+> L13: Use it as a GitHub Action or from the command line.
+> L151: |`ai-base-url`|`https://generativelanguage.googleapis.com/v1beta/openai`|Any OpenAI-compatible endpoint.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a22c58200b13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `52bfed1fc786` · [字段定义](../../DATASET.md)*

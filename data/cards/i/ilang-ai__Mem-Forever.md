@@ -1,10 +1,10 @@
 # ilang-ai/Mem-Forever
 
-⭐ 37 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 个人维护
 
-**为 AI 编码 Agent 提供跨工具持久记忆的 Git 原生引擎**
+**给 AI agent 提供 Git 原生持久记忆与凭据管理的引擎**
 
-基于 iLang v5.0 协议的 Git 原生持久记忆引擎：用一个私有 Git 仓库承载 Agent 的记忆，包含里程碑交接（handoff/CURRENT.md）、凭证三态账本（plain/encoded/sealed）与仓库外的机器授权（brain.grant）。记忆不存代码状态，仅存推理线索；启动通过约 400 token 的 BRAIN.md 加按需加载。要求 git 与 Python 3.10+，零外部 Python 依赖，通过克隆模板仓库初始化。支持 Claude Code、Codex、Cursor、Gemini CLI 等工具，也支持纯粘贴对话场景。
+基于 iLang v5.0 协议的 Git 原生持久记忆引擎（v3.3）：一个私有 Git 仓库作为跨工具的 agent 大脑，用 Kolmogorov 派生、里程碑交接与确定性消除替代对话堆积，声明启动上下文开销约 400 token 且不随历史增长；凭据采用 plain/encoded/sealed 三态与仓库外机器授权，恢复路径仅依赖 Git 仓库与 Python 3.10+ 标准库。支持无工具网页聊天（粘贴消息）与带 shell 的 agent 两种接入方式，仅要求 git 与 Python，无第三方依赖、无遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Kolmogorov 式生成推导记忆：BRAIN.md 启动约 400 token，主题文件按需加载
-- 三态凭证账本（plain/encoded/sealed）+ 仓库外机器授权与 OTP 门控
-- ::BOUNDARY 边界的来源（provenance）标注与写/读时审查
-- 所有者零口令恢复路径（brain.py ledger decode，仅依赖 Python 标准库）
+- K→T→C 生成式派生记忆，声明启动上下文约 400 token 且不随会话数增长
+- 三态凭据（plain/encoded/sealed）与仓库外 .git/config 机器授权机制
+- ::BOUNDARY 来源溯源与写入/读取双重审查，agent 不可篡改边界
+- 单命令零口令恢复（brain.py ledger decode），恢复路径零 LLM 参与
 
 ## 适用场景
 
-- 在多个 AI 编码工具间迁移并延续同一份工作记忆
-- 让 Agent 安全持有服务器/API 凭证且防止提示注入
-- 终端崩溃或换机后由下一个 Agent 从精确步骤继续任务
+- 让 Claude Code/Codex 等编程 agent 跨会话延续工作状态与决策记录
+- 在多个 AI 编程工具间迁移而不丢失项目记忆与凭据访问权限
+- 管理 agent 可访问的服务器、API 与密钥并防提示注入窃取授权
+- 无工具的网页聊天中通过粘贴消息读取/写回记忆块
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L48: > **Mem-Forever (v3.3)** is a Git-native persistent memory engine built on the iLang v5.0 protocol. One private Git
-> L50: ## Why Mem-Forever? Four Algorithmic Breakthroughs
-> L119: Both blocks end in the same place: a private brain on your disk, checked, on branch `main`, ready to push to an em
+> L49: > **Mem-Forever (v3.3)** is a Git-native persistent memory engine built on the iLang v5.0 protocol. One private Git
+> L64: - **O(1) Startup Tax + Lazy On-Demand Loading**: Every session boots through `BRAIN.md` (**measured at ~400 tokens*
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `61ea81623192` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `61cb97300b9d` · [字段定义](../../DATASET.md)*

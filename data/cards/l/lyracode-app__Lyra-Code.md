@@ -1,10 +1,10 @@
 # lyracode-app/Lyra-Code
 
-⭐ 68 · Kotlin · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 组织维护 · 中文 README
+⭐ 68 · Kotlin · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/lyracode-app/Lyra-Code) · [官网](https://lyracode.app) · 个人维护 · 中文 README
 
-**把 Android 设备变成 AI 编程开发环境的终端应用**
+**Android 上的插件化 AI Agent 应用，集成多模型对话与设备自动化**
 
-Lyra Code 是一款 Android 应用，通过两条执行路径在设备本地运行 AI Agent：应用内管理的 PRoot Linux 环境（可下载 Debian 种子或导入 Ubuntu/Alpine 等 rootfs），或调用已有 Termux 安装的 RunCommandService。Agent 可读写文件、执行命令、安装工具链、构建测试、启动服务与调试，支持 OpenAI 兼容/Anthropic/Gemini API、MCP 客户端/服务器、Web 远程访问、设备交互（无障碍+Shizuku）。构建需 JDK 17 与 Android SDK，从源码编译 APK。
+运行于 Android 的插件式 AI Agent 应用，把多模型聊天、工作区文件管理、PRoot Linux/Termux 命令执行、网页搜索与浏览器自动化、跨应用设备自动化、邮件/SSH/云存储、定时任务、媒体生成等能力收敛到一个工作区，由自然语言与工具调用驱动。扩展机制包括 MCP 客户端/服务端、Skills、子代理、记忆与 ComboLite 插件。需自行配置模型提供商 API；从源码构建需 JDK 17 与 Android SDK，最低支持 Android 8.0。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Lyra Code 是一款 Android 应用，通过两条执行路径在设备本地运�
 
 ## 能力要点
 
-- App 内 PRoot Linux 与外部 Termux 双执行路径，可共存
-- Agent 编码循环：文件搜索/编辑/审查、命令执行、diff 检查、TODO 计划、网页搜索与 Skills
-- 内置 HTTP/HTTPS 服务器用于前端/后端预览并输出请求与 JS 错误日志
-- 设备交互：浮窗对话结合 Shizuku Shell、无障碍控制与图像识别（需视觉模型）
+- MCP 客户端/服务端、Skills、子代理与 ComboLite 插件扩展机制
+- 应用内 PRoot Linux（Debian/Ubuntu/Alpine）与外接 Termux 双模式
+- 无障碍+Shizuku Shell+可选 Root 的设备级自动化，执行结果经验证
+- 桌面浏览器 Web 访问，同步聊天、历史、上传与设置
 
 ## 适用场景
 
-- 在手机上让 AI Agent 编写、构建和调试项目
-- 复用已有 Termux 包、脚本和工作区继续开发
-- 通过浏览器在桌面端同步操作手机上的会话与文件
+- 手机上一站式完成搜索、文件整理、邮件、服务器管理等任务
+- 通过自然语言自动化操作其他 Android 应用
+- 在 Android 上运行 Linux 工具链并开发、构建软件项目
+- 从桌面浏览器远程操控手机上的 Agent
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L17: Lyra Code turns an Android device into an AI-assisted full-stack development environment. The Agent works inside an
-> L29: - **Agent coding loop:** OpenAI-compatible, Anthropic or Gemini APIs; search, read, edit and review files, run comm
+> L17: Lyra Code is a full-featured, plugin-based AI Agent app that runs on Android. It brings capabilities usually spread
+> L28: - **Plugin-based and extensible:** MCP client and local MCP server mode, Skills, sub-agent orchestration, memory, c
+> L64: 1. Add a model provider and select a model. OpenAI-compatible, Anthropic and Gemini API formats are supported, and 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b1191d95ffea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5d17bc50d51a` · [字段定义](../../DATASET.md)*

@@ -2,34 +2,34 @@
 
 ⭐ 54 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nearform/lastlight) · [官网](https://lastlight.dev) · 组织维护
 
-**自托管 AI agent 工厂：自动维护 GitHub 仓库的 agent 运行平台**
+**自托管的 GitHub 仓库维护 AI agent（triage/评审/构建）**
 
-Last Light 是一个自托管的软件工厂系统，内含一个维护 GitHub 仓库的 AI agent，执行 issue 分诊、PR 审查、仓库健康监控，并通过 Architect→Executor→Reviewer 的开发周期构建功能。底层构建于 agentic-pi（工作流阶段）与 pi-ai（进程内聊天）之上，TypeScript harness 负责 webhook 接收、cron 调度与进程管理。通过 LASTLIGHT_MODEL 指向 pi-ai 支持的任意 provider/model（15+ 家，支持 API key 或 Codex/Claude Pro/Copilot 订阅 OAuth 登录）。部署支持 npx 向导、docker compose 或原生 systemd/gondolin 沙箱路径。
+以 MIT 许可自托管运行，通过 GitHub App 接入，对受管仓库执行 issue 分类、PR 评审、仓库健康监控，并按 Architect → Executor → Reviewer 流程构建功能。基于 agentic-pi 工作流阶段与 pi-ai 进程内聊天，外层为轻量 TypeScript harness，负责 webhook 接入、cron 调度与进程管理。模型经 LASTLIGHT_MODEL 指向 pi-ai 支持的任意 provider/model，运行环境提供 docker/gondolin/none 三种沙箱后端，生产部署采用 docker compose 栈，部署专属配置存放于 instance/ 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Architect→Executor→Reviewer 开发周期自动化 GitHub 仓库维护
-- provider 无关：pi-ai 支持 15+ 模型服务商，含订阅 OAuth 登录
-- gondolin QEMU micro-VM / Docker / 无隔离三种沙箱模式
-- npx lastlight setup 向导一键搭建含 GitHub App、TLS 与 Slack 集成的部署
+- Architect → Executor → Reviewer 三阶段开发循环
+- 通过 pi-ai 支持 15+ 模型 provider，并支持 Codex/Claude Pro/Copilot 三种订阅 OAuth 登录
+- npx lastlight setup 交互式向导生成部署 overlay 并可启动 Docker 栈
+- CLI 触发任务并经 admin API 运维实例（workflow/session/登录/重启）
 
 ## 适用场景
 
-- 让 agent 自动分诊 issue、审查 PR、监控仓库健康
-- 自托管一套具备审批与沙箱隔离的自动化开发流水线
-- 通过 CLI 管理和调试远程 agent 实例（无需 SSH）
+- 让 AI agent 自动分类与响应仓库 issue
+- 对 PR 做自动评审与仓库健康监控
+- 在自有服务器上自托管一套代码维护流水线
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Last Light 是一个自托管的软件工厂系统，内含一个维护 GitHub �
 
 > L8: An AI agent that maintains GitHub repositories: triaging issues, reviewing PRs, monitoring repo health, and building
 > L10: Built on agentic-pi (workflow phases) and `@earendil-works/pi-ai` (in-process chat) with a lightweight TypeScript h
+> L45: 4. **Model provider + API key** — pick from any of pi-ai's 15+ supported
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cc7ecf812d29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `64c4be3b79ff` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 204 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/davide-troiani/moeshift) · 个人维护
 
-**Apple Silicon 上 SSD 流式加载 MoE 大模型的推理引擎**
+**面向 Apple Silicon 的 MoE 模型 SSD 流式推理引擎**
 
-面向 Apple Silicon Mac 的 MoE 模型 SSD 流式推理引擎：按需加载专家权重以降低常驻内存，使内存不足整机模型容量的 Mac 也能运行大模型。首次启动提供设置向导，内置三个量化模型预设并自动下载，启动本地 OpenAI 兼容 API 服务器（单请求串行处理）；基于 llama.cpp-omni/llama.cpp/ggml 构建。要求 8 GB 以上内存的 Apple Silicon 与 Homebrew，通过 brew 安装。
+MoEShift 是一个本地推理引擎：按需从 SSD 加载 MoE 模型专家，降低常驻内存占用，并在本地启动 OpenAI 兼容接口（127.0.0.1:8080/v1），供 OpenCode 等客户端接入。首次启动提供向导预设下载 Qwen 系列量化模型，同时支持直接加载其他 GGUF 模型；内存与上下文通过 JSON 配置调整。要求 Apple Silicon Mac 至少 8 GB 内存与 Homebrew，通过 brew 安装。基于 llama.cpp/ggml 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家权重按需 SSD 流式加载，降低推理常驻内存
-- 启动本地 OpenAI 兼容服务器，可对接 OpenCode 等客户端
-- 设置向导内置 3 个 GGUF 量化模型预设并自动下载准备文件
-- 支持 JSON 配置调整内存占用与对话长度
+- SSD 流式按需加载 MoE 专家，降低峰值内存
+- 本地 OpenAI 兼容 API（端口 8080）
+- brew 安装与首次启动模型下载向导（三个预设）
+- 支持其他 GGUF 模型直接加载
 
 ## 适用场景
 
-- 在内存较小的 Mac 上运行大于物理内存的 MoE 大模型
-- 作为本地推理后端为 OpenCode 等客户端提供 API
-- 在 Apple Silicon 上对比不同推理引擎的吞吐与内存占用
+- 在内存不足的 Mac 上运行大参数 MoE 模型
+- 为 OpenCode 等 OpenAI 兼容客户端提供本地模型接口
+- 在低内存配置下做本地 LLM 推理测试
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: MoEShift is an SSD-streaming inference engine for Apple Silicon. It loads model experts on demand, leaving more memo
 > L67: starts a localhost server that handles one inference request at a time.
-> L99: MoEShift builds on tc-mb/llama.cpp-omni,
+> L75: In OpenCode or another OpenAI-compatible client, set the base URL to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a5431b171114` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1a78c04128cf` · [字段定义](../../DATASET.md)*

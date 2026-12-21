@@ -2,9 +2,9 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
 
-**面向个人的自主云原生 AI 代理：安全地代管邮件、日历与文件**
+**云原生个人 AI Agent：代管邮件日历与文件，密钥不交给模型**
 
-RockBot 是一个全天候运行的个人 AI 代理：通过 MCP 服务器读写邮件、日历、文件等服务，通过 A2A 与其他代理协作，支持定时任务与变更监听，重要操作前需用户批准。架构上由小内核、持有全部凭证的 bridge 与模型代码仅在其中执行的沙箱容器组成，以 Docker Compose 或 Kubernetes 运行，支持 Anthropic 模型与任意 OpenAI 兼容端点的自托管模型。v2 取代了基于 RabbitMQ 的 v1（保留在 rockbot-v1 分支，以 NuGet 包发布）。
+一个全天候运行的个人 AI Agent：通过 MCP 服务器读写邮件、日历与文件，经 A2A 与其他 Agent 协作，支持定时任务与变更监听，重要操作前须经批准。架构上由三部分组成：小内核（会话序列化、模型循环）、持有全部凭证的 Bridge、无外网的沙箱容器，模型代码只在沙箱运行。以 Docker Compose 三容器部署，CLI 与 Web 客户端交互，内置模型别名、重试、降级链与用量记录。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ RockBot 是一个全天候运行的个人 AI 代理：通过 MCP 服务器读写
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 凭证与模型隔离：bridge 持有全部密钥，模型不接触凭证
-- 模型生成代码仅在无外网沙箱容器中运行
-- 以 MCP 与 A2A 为双向集成面，支持回调、长任务与用户提问
-- 安全边界以代码实现：批准门、预算与沙箱
+- 模型永不持有凭证：Bridge 统一持有模型/MCP/OAuth 密钥并作为唯一出口
+- 模型生成的代码仅在无外网的沙箱容器内运行
+- 支持 Anthropic 模型与任意 OpenAI 兼容自托管端点
+- 内置重试、限流冷却与按序降级的模型回退链，并记录每次调用用量与成本
 
 ## 适用场景
 
-- 让代理自动读写邮件、日历与文件并执行定时任务
-- 通过 MCP 服务器接入自己的邮件/OneDrive 等服务
-- 与团队其他代理（A2A/MCP）互相调用协作
+- 让 Agent 代为收发邮件、安排日程并整理文件
+- 部署自己的 MCP 服务器集合供 Agent 检索与调用
+- 在本地自托管模型端点上运行个人 Agent 而不暴露密钥
+- 设置定时后台任务并经批准门执行重要操作
 
 ## 场景标签
 
-`AI 助手` `Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: RockBot is a personal AI agent that works for you around the clock: it chats with you, reads
-> L14: It is built so that a capable model can do real work without being trusted with your secrets:
 > L24: The agent itself is small: a kernel (durable inbox, a serializer per session, one model loop), a
-> L26: reads and writes. It runs as a handful of containers with Docker Compose or on Kubernetes, and
+> L94: RockBot runs as three containers with Docker Compose:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c5e0322a3e72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `87a102d43ba1` · [字段定义](../../DATASET.md)*

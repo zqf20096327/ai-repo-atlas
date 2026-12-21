@@ -2,9 +2,9 @@
 
 ⭐ 314 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/JJJJSTIYYYY/alira) · 个人维护 · 中文 README
 
-**AI Agent 应用的 Python 模块化开发框架**
+**AI Agent 应用的 Python 模块化框架**
 
-Alira 是面向 AI Agent 应用的 Python 模块化框架，提供模块声明、依赖管理、生命周期与事件通信基础设施。需 Python 3.12+ 与 uv，从源码克隆后以 uv sync 准备环境运行。内置 agent 运行时（基于 apixis 构建 agent 图）、SQLite 数据存储、FastMCP 拓展、docker 沙箱隔离命令行、定时任务调度、热重载插件系统、FastAPI+Vue Web 服务与 Electron 客户端等模块。文档分用户指南、框架开发、模块开发三类读者。
+Alira 提供模块声明、依赖管理、生命周期与事件通信等基础设施，供开发者构建 AI Agent 应用。内置 agent 运行时（基于 apixis 构建执行图）、SQLite 数据库存储、基于 FastMCP 的 MCP 扩展、Docker 沙箱隔离环境、定时任务调度、热重载插件系统，以及 FastAPI 服务加 Vue 前端与 Electron 客户端。需要 Python 3.12+ 与 uv，从源码准备环境；文档分为用户指南、框架开发与模块开发三部分。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Alira 是面向 AI Agent 应用的 Python 模块化框架，提供模块声明�
 
 ## 能力要点
 
-- 内置 agent 运行时，使用 apixis 构建 agent 图
-- 热重载插件系统与模块生命周期/事件通信基础设施
-- FastMCP 拓展与 docker 沙箱隔离环境
-- FastAPI 服务 + Vue 前端 + Electron 客户端
+- 模块化框架：模块声明、依赖管理、生命周期与事件通信
+- 内置 agent 运行时、MCP 扩展与 Docker 沙箱隔离环境
+- 热重载插件系统与定时任务调度
+- 内置 FastAPI 服务、Vue 前端与 Electron 客户端
 
 ## 适用场景
 
-- 以模块化方式搭建 AI Agent 应用
-- 开发可热重载的插件扩展框架功能
-- 为 agent 提供沙箱隔离的命令执行环境
+- 搭建模块化的 AI Agent 应用
+- 开发符合 Alira 规范的自定义模块
+- 为 agent 提供沙箱隔离执行环境
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Alira 是面向 AI Agent 应用的 Python 模块化框架，提供模块声明�
 
 ## 证据(README 行号)
 
-> L13: Alira 是一个面向 AI Agent 应用的 Python 模块化框架，提供模块声明、依赖管理、生命周期与事件通信基础设施。
-> L30: - [] agent: 提供 agent 运行时，使用 apixis 构建 agent 图
+> L13: Alira 是一个面向 AI Agent 应用的 Python 模块化框架，提供 Alira 模块声明、依赖管理、生命周期与事件通信基础设施。
+> L30: - [] agent: 提供 agent 运行时，使用 apixis 构建 agent 执行图
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `78f533ee481f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ad61d0e37600` · [字段定义](../../DATASET.md)*

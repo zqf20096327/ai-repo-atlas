@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
-**DeepSeek Harness 的提示注入/越狱/密钥泄露防护插件**
+**为 DeepSeek Harness 提供提示注入/越狱/密钥泄露的检测防护插件**
 
-作为 DeepSeek Harness 插件运行，通过 Aho-Corasick 确定性规则（72 条，覆盖提示注入 payload、越狱模式、密钥语法）在内容到达模型前扫描消息、工具参数、工具结果与 system prompt 上下文，按 allow/ask/block 三档在官方 seam 上裁决，每条裁决写脱敏审计事件。另含危险递归删除门禁。不调用模型、无网络请求、无子进程，密钥匹配文本不入日志。需要 Node ^22.19||>=24.9 与 DeepSeek Harness 宿主，通过 dsh plugin 命令安装。
+以 DeepSeek Harness 插件形式发布的安全组件：用 72 条确定性规则（Aho-Corasick 匹配）在消息、工具参数、工具结果等接缝上扫描提示注入、越狱与密钥，按 allow/ask/block 三档裁决并写脱敏审计事件；另含危险递归删除门禁。不调用模型、无网络请求，检测在内容到达模型之前完成；执行权威仍在官方 sandbox 与审批系统。支持 npm/git/tarball 三种安装通道，需 Node 22.19+/24.9+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 72 条确定性规则：注入 payload、越狱模式、密钥语法与回归基准
-- allow/ask/block 三档裁决接入官方 seam，裁决留脱敏审计事件
-- 危险递归删除门禁：仅放行实时工作目录内显式绝对路径
-- 纯 host、无网络无子进程，扫描全部本地完成
+- 72 条确定性规则覆盖注入、越狱与 22 条密钥语法，含 NFKC 与形近字符折叠
+- 在 agent/pre-step、tools/pre-execute 等宿主接缝上做 allow/ask/block 裁决并留脱敏审计
+- 危险递归删除门禁要求显式绝对路径且不触碰受保护前缀
+- 红队基准 105 样本逐类 P/R/F1 可复现
 
 ## 适用场景
 
-- 给 DeepSeek Harness agent 加一层提示注入与越狱检测
-- 拦截工具参数/工具结果中的 API 密钥等凭证泄露
-- 防止 agent 执行 rm -rf 等危险递归删除命令
+- 给 DeepSeek Harness agent 加一层提示注入与密钥泄露的确定性检测
+- 拦截工具调用中的危险递归删除命令
+- 在会话日志中留存脱敏的检测审计记录
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L34: DeepSeek Harness 的提示注入、越狱与密钥泄露防护。
 > L40: DeepSeek Harness 的官方 sandbox 与审批系统负责执行层面的删除拦截；本包不替代它，也不接管执行权。本包的检测层负责官方 sandbox 不覆盖的内容风险：**提示注入/越狱**在进入模型前识别，**密钥/凭
-> L72: 2. **检测层** —— 72 条确定性规则：25 条 Prompt-Injection-Payloads 规则、25 条 Jailbreak-Detector 模式（纯 TypeScript Aho-Corasick）、来自 
 > L63: |Node|`^22.19.0 \|\|>=24.9.0`|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `06095d459642` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5315719374b7` · [字段定义](../../DATASET.md)*

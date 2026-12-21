@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护
 
-**面向自托管 AI/LLM 平台的授权安全评估工具（Go 单二进制）**
+**自托管 AI/LLM 平台的授权安全评估工具箱（Go 单二进制）**
 
-CatchClaw 是一个针对自托管 AI 基础设施（聊天 UI、agent 平台、推理服务器、向量数据库、MLOps 控制台）的单二进制安全评估工具，Go 编写，v6.2.0 含 408 个模块与 26 个平台档案。工作流为发现服务、探测已知坏路径与默认凭据、执行多阶段攻击链、输出 JSON/HTML/Markdown/SARIF 报告；发现结果按 confirmed/signal 置信分级并计分。每次评估要求对目标持有事先书面授权，README 明确声明未经授权访问的法律风险由使用者承担。
+面向自托管 AI 基础设施（聊天 UI、agent 平台、推理服务器、向量数据库、MLOps 控制台）的单二进制安全评估工具：先通过端口扫描与关键词指纹识别服务（26 个平台 profile），再探测默认凭据、未授权 API、SSRF、RCE 等已知路径，支持 43 条多阶段攻击链在步骤间传递窃取的 token，并以 confirmed/signal 置信分级输出 JSON/HTML/Markdown/SARIF 报告与 Mermaid 攻击图。内置 MCP server 可接入 AI 助手、Go SDK 可嵌入。强调仅限书面授权目标使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ CatchClaw 是一个针对自托管 AI 基础设施（聊天 UI、agent 平台、
 
 ## 能力要点
 
-- 408 个模块：101 个手写 exploit、264 个 HTTP 检查、43 条多阶段攻击链
-- 26 个平台档案覆盖 Open-WebUI、Dify、LobeChat、Ollama、vLLM、Qdrant 等
-- ATT&CK 映射的 DAG 编排执行，支持 dry-run 与基线 diff
-- 内置 MCP 服务器、本地 OOB 验证器与 skillscan 离线供应链扫描
+- 408 个模块：101 手写 exploit、264 HTTP 检查、43 状态传递攻击链
+- 26 个 AI 平台 profile，覆盖 Open-WebUI、Dify、Ollama、vLLM、Milvus 等
+- ATT&CK 风格 DAG 编排与置信分级风险评分（confirmed/signal）
+- 内置 Nuclei 模板执行、本地 OOB 验证器与 skillscan 供应链扫描
 
 ## 适用场景
 
-- 对自有或获书面授权的 AI 平台做渗透测试
-- 扫描推理服务器与向量数据库的未授权访问与默认凭据
-- 通过 CI gate（--fail-on）在流水线中拦截新发现
-- 用 skillscan 离线检查本地技能/插件包的供应链风险
+- 对自有部署的自托管 AI 平台做授权渗透评估
+- 在 CI 中用 --fail-on 门禁拦截新出现的安全发现
+- 通过 OSINT dork 与指纹识别排查暴露的 AI 服务
+- 扫描本地 skill/插件包的供应链风险
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ CatchClaw 是一个针对自托管 AI 基础设施（聊天 UI、agent 平台、
 
 > L3:  Authorized security assessment for self-hosted AI / LLM platforms
 > L32: CatchClaw is a **single-binary assessment toolkit** for self-hosted AI infrastructure: chat UIs, agent platforms, i
-> L40: 5. **Hand off** the same engine to Nuclei templates, Shodan/FOFA/Hunter, or an MCP-connected assistant.
+> L77: - **26 platform profiles** — endpoints, capabilities, fingerprint markers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a3f95d48f95d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7c6bcc8dd4bd` · [字段定义](../../DATASET.md)*

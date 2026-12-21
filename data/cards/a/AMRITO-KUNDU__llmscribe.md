@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
 
-**给 AI 编码 agent 提供跨平台结构化文件系统接口的 MCP 服务器**
+**为 AI 编码 agent 提供统一安全文件系统接口的 MCP 服务器**
 
-LLMScribe 把 AI coding agent 通常依赖 shell（ls/grep/cat）访问代码库的方式替换为 14 个结构化操作：项目树映射、字面量搜索、按行范围读取、双向依赖追踪、Git diff、原子写入与精确字符串编辑，全部输出 JSON 且跨 Linux/macOS/Windows 行为一致。同一核心以 MCP 服务器、CLI 和 Python 库三种形式提供，另有 Windows 桌面应用。写入经过路径守卫，默认掩码密钥、遵循 .gitignore、本地运行无网络访问。核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extra。
+LLMScribe 将 AI 编码 agent 通常依赖的 shell 文件操作（ls/grep/cat）替换为十四个结构化操作：项目树映射、字面搜索、按行读取、依赖追踪、Git diff、文件写入与编辑等，输出为确定性 JSON，在 Linux/macOS/Windows 行为一致。提供 MCP 服务器、CLI、Python 库三种形态，写入路径有路径防护、原子写入与密钥遮蔽。无网络访问、无嵌入、无排序。核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extras。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ LLMScribe 把 AI coding agent 通常依赖 shell（ls/grep/cat）访问代码库
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ LLMScribe 把 AI coding agent 通常依赖 shell（ls/grep/cat）访问代码库
 
 ## 能力要点
 
-- 14 个结构化工具在 MCP/CLI/Python 三种形式下行为一致，输出确定性 JSON
-- 读写同路径守卫：禁止绝对路径/.. /symlink，写入原子化，edit 为精确字符串替换
-- Python/JS/TS/Java/Go/Rust/C/C++ 的导入与反向依赖图
-- 本地运行：无网络、无遥测，密钥默认掩码
+- 十四个操作在 MCP 服务器、CLI、Python 库三形态中保持一致
+- 确定性 JSON 输出，跨 Linux/macOS/Windows 一致
+- 路径防护与原子写入，默认遮蔽 API 密钥等敏感信息
+- 可选 extras 提供 LangChain/LlamaIndex/PydanticAI/smolagents 适配器
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 以结构化方式探索和检索大型代码库
-- 通过 map→search→read 工作流控制 agent 的上下文窗口消耗
-- 在 CLI 或 Python 中做代码搜索与依赖追踪
+- 让 Claude Code、Cursor 等 agent 以结构化方式读取和修改代码库
+- 为 agent 提供依赖追踪与 Git diff 等 shell 之外的仓库操作
+- 在 agent 工作流中控制上下文窗口用量（--depth/--lines 截断上报）
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+ · 领域:开发者工具/AI agent 基础设施
 
 ## 证据(README 行号)
 
-> L17: **The filesystem layer for AI agents.**
-> L29: An MCP server, a command line tool and a Python library from one core, plus a desktop app for Windows. Works with a
-> L41: LLMScribe replaces that with fourteen structured operations that behave the same everywhere:
+> L17: **Repository infrastructure for AI coding agents.**
+> L37: An MCP server, a command line tool and a Python library from one core. Works with any MCP client — Claude Code, Cur
+> L91: - **Local-only**: no network access, no hosted service, no telemetry.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `19b51c2c37ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1ee06488e4fd` · [字段定义](../../DATASET.md)*

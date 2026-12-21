@@ -2,9 +2,9 @@
 
 ⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/flodl-labs/flodl) · [官网](https://flodl.dev) · 组织维护
 
-**面向 Rust 开发者的 libtorch 深度学习训练框架**
+**基于 libtorch 的 Rust 深度学习框架，无 Python 依赖**
 
-构建在 libtorch 上的 Rust 深度学习框架，提供与 PyTorch 对应的概念与算子，用户以链式 Graph Builder 描述网络结构，支持子图嵌套、点路径寻址、按路径冻结/解冻子树与子图 checkpoint。Trainer 封装训练循环，提供三级 DDP 控制、bf16/f16 混合精度、CPU/CUDA/ROCm/Apple GPU 设备与多机多卡支持，内置 SSE 实时训练仪表盘、趋势查询与 JSONL 指标记录。通过 CLI 脚本安装，无需 Rust 环境即可初始化项目；原生路径需 Rust 1.90+ 与 libtorch。
+floDl 是构建在 libtorch 之上的 Rust 深度学习框架，复用与 PyTorch 相同的 GPU kernel，提供流式 Graph Builder（split/merge、gate/switch 路由、条件循环）、点路径寻址的层级图组合、子图检查点与声明式冻结训练阶段；内置 Trainer 三档训练控制（bypass/cooperative/managed）、多 GPU DDP、带 SSE 实时仪表盘的训练监控及趋势查询（slope/converged 等判定）。面向熟悉 PyTorch 的 Rust 开发者与研究者，提供迁移指南与脚手架 CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Graph Builder 链式构图，支持 split/merge、循环、路由与跨调用前向引用
-- Graph Tree 点路径寻址：按路径冻结子树、子图 checkpoint、指标自动上卷
-- Trainer 三级 DDP 控制（bypass/cooperative/managed）与混合精度训练
-- 内置 SSE 实时仪表盘、趋势查询（slope/stalled/converged）与 CSV 导出
+- 基于 libtorch，与 PyTorch 共享同名概念与 GPU kernel，附迁移指南
+- 流式 Graph Builder 支持 split/merge、路由、按样本停止的条件循环
+- 层级图树：点路径寻址子图、独立训练组件、声明式 freeze/thaw
+- 内置训练监控：SSE 实时仪表盘、JSONL 记录树、趋势查询 API
 
 ## 适用场景
 
-- 用 Rust 而非 Python 编写和训练深度学习模型
-- 把独立训练的子模块组合进更大的架构并分阶段训练
-- 多 GPU/多主机训练时集中查看各级 loss 与资源曲线
+- 用 Rust 而非 Python 构建与训练神经网络
+- 分层组合子模型并按阶段冻结/解冻训练
+- 多 GPU/多主机训练时监控各层级 loss 与资源占用
+- 对训练收敛趋势做程序化判断（如早停）
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/深度学习框架
 
 ## 证据(README 行号)
 
 > L5: A Rust-native deep learning framework built on libtorch.
-> L43: ## If You Know PyTorch, You Know floDl
-> L96: **Native** - Rust 1.90+ (1.95+ for `flodl-hf`) and libtorch:
+> L125: For framework-managed training (same code on CPU, single GPU, multi-GPU),
+> L41: ## If You Know PyTorch, You Know floDl
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ee1dbed213b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `154c8fc56406` · [字段定义](../../DATASET.md)*

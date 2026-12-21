@@ -2,9 +2,9 @@
 
 ⭐ 235 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
 
-**随用户共同成长的常驻自治 agent 及其运行框架**
+**常驻自主 Agent 运行框架：本地记忆、技能与自动化**
 
-由 LMMs-Lab 维护的开源常驻自治 agent（Ghost Bot）与其运行框架 The Harness：以事件驱动的四层架构协调语言模型与本地反应层，重复任务编译为零 token 本地规则与自测技能，记忆以本地 Markdown/Git 文件持久化。桌面应用支持 macOS/Windows/Linux，另提供 npm/pip 安装的 CLI；通过 ACP 委托 Claude Code、Codex 等编码代理，或接入多种云端/本地 LLM。内置权限边界、审批、预算上限与桌面让位等安全层。
+由 LMMs-Lab 开发的自主智能体框架（Ghost Bot 运行于 The Harness）：以事件驱动的四层架构（语言模型按需推理、本地技能/策略、Git 行为树反应层、worker 安全层）实现常驻运行，重复任务编译为零 token 本地规则；支持持久记忆、自建技能、日历自动化，通过 ACP 委托给 Claude Code、Codex 等编码代理，或接入云/本地 LLM。提供桌面安装包、npm/pip 安装的 CLI，MIT 许可，含权限、审批与预算上限等边界控制。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 事件驱动本地反应层（Git-backed Behavior Tree），已知事件零 token 处理
-- 本地 Markdown/Git 持久记忆与自建技能，可随时切换模型
-- 四层架构：语言模型、已学习策略、反应层、安全层
-- 包化能力：浏览器、桌面控制、GitHub、飞书、QQ、Discord、MCP/ACP 等
+- 已知事件命中本地反应层与自测技能，0 token 处理重复任务
+- 可复用 Claude Code/Codex/Gemini CLI 现有登录，无需 API key 即可启动
+- 四层架构：行为树反应层、自建技能库、按需调用模型、worker 强制安全层
+- 以官方包形式按需安装浏览器、电脑、GitHub、飞书、QQ 等环境与通道
 
 ## 适用场景
 
-- 让常驻 agent 处理重复性仓库与桌面自动化任务
-- 以 Claude Code/Codex 等现有登录运行自治代理而不需额外 API key
-- 把 GitHub 通知、邮件、聊天频道统一为 agent 可响应的事件空间
-- 在 Zed 等编辑器中以 ACP agent 方式接入 The Harness
+- 让常驻 Agent 自动处理 GitHub 通知、邮件与群消息等事件流
+- 把重复性任务沉淀为本地技能，减少每次调用 LLM 的开销
+- 通过 ACP 在 Zed 等编辑器中把 Harness 作为代理接入
+- 在本地 GPU 上部署运行 Qwen3-VL 等模型服务
 
 ## 场景标签
 
-`Agent 记忆` `浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` `浏览器自动化` `GUI 自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15:  An autonomous agent that lives and grows with you.
+> L16:  Ghost Bot on The Harness : persistent memory, self-built skills, and local automation with Claude Code , Codex , o
+> L56: - **`0 API keys` needed with coding agents:** Delegate to or run under Claude Code, Codex, Cursor, Gemini CLI, or A
 > L70: Ghost Bot runs on The Harness's four-layer architecture. A shared `tick` coordinates the four layers without callin
-> L103: the-harness mcp             # run The Harness as an MCP server
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc057422d7a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e3a975ad2467` · [字段定义](../../DATASET.md)*

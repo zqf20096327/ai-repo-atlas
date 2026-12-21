@@ -1,10 +1,10 @@
 # MaloneTalk/DataAgent
 
-⭐ 87 · Java · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 组织维护 · 中文 README
+⭐ 87 · Java · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 个人维护 · 中文 README
 
-**面向业务人员的自然语言数据分析智能体，语义层映射业务语言到数据库**
+**面向业务人员的中文自然语言问数智能体**
 
-基于 LLM + ReAct 工具调用的问数智能体：将中文自然语言转为 SQL 在目标库执行，并支持基于结果快照的 Python 统计分析，以 SSE 流式对话返回结果。核心机制是不依赖向量检索的语义层，按领域组织表、列、关系与指标口径，使 LLM 通过工具查找业务数据对象。数据源连接基于 JDBC 抽象，内置八种数据库类型，但默认发布包仅含 MySQL 驱动，其余需在 pom.xml 添加驱动后重新构建。提供 Docker Compose 部署、npm CLI、DeepSeek Harness 插件及外部 Agent Skill 接入。项目状态为持续打磨中，采用 AGPLv3 协议。
+Data Agent 是一个自然语言数据分析服务：用户以中文提问，系统经 ReAct 工具调用将问题转为 SQL 或 Python 分析代码，在业务库执行并以流式对话返回结果与图表。核心机制是语义层——按领域组织表、列、关系与指标口径，把业务语言映射到数据表示，不使用向量索引。数据源基于 JDBC 抽象，内置八种数据库类型支持但默认仅含 MySQL 驱动。以 Docker Compose 部署（前端 Vue3 + 后端 + MySQL），也可通过 CLI 与 Skill 供外部 Agent 接入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语义层把业务语言映射到表、列、关系与指标口径，不使用向量索引
-- JDBC 抽象多数据源，支持同一会话多选数据源
-- 多模型可切换：OpenAI 兼容接口 / Ollama / DashScope / Anthropic / Gemini
-- OpenTelemetry 可观测性，HTTP/Agent/LLM/工具/JDBC 统一 trace
+- 语义层将业务语言映射到表列、关系与指标口径，不依赖向量检索
+- JDBC 多数据源：内置 MySQL/PostgreSQL/Oracle/ClickHouse/SQL Server/达梦/OceanBase/SQLite 类型
+- 自然语言转 SQL 与 Python 统计分析，完整结果以 result_id 快照保存
+- 可作为 DSH 插件或 CLI + Skill 接入 Codex/Cursor/OpenCode 等外部 Agent
 
 ## 适用场景
 
-- 业务人员用中文直接查询数据库拿销售、指标类答案与图表
-- 企业内网部署问数服务，按角色与表列权限管控数据访问
-- 把 DataAgent 作为 Skill 接入 Codex、Cursor、OpenCode 等本地 Agent 问数
+- 业务人员用中文直接查询数据库并生成图表
+- 为多数据库环境沉淀统一的指标口径与语义管理
+- 在本地 Agent 中通过 Skill 完成问数与语义维护
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: **Data Agent** 是一个面向业务人员的自然语言数据分析智能体：你用中文提问，它把问题理解成 SQL 或 Python 分析代码、执行查询与统计计算，并以流式对话的方式把结果与分析返回给你。它内置**语义层**，把"业务语
-> L84: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行；完整有界结果保存为 `result_id`，对话只展示最多 100 行预览，全程流式输出。
-> L91: - **语义层**：按领域组织表、列、关系与指标口径，LLM 通过工具查找业务问题对应的数据对象。
+> L83: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行；完整有界结果保存为 `result_id`，对话只展示最多 100 行预览，全程流式输出。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ec2064d4deaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3476351f9644` · [字段定义](../../DATASET.md)*

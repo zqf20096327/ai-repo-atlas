@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness agent 提供确定性数据画像/清洗/核查的插件**
+**为 DeepSeek Harness 代理提供确定性数据画像/清洗/核查的插件**
 
-面向 DeepSeek Harness 的社区插件，提供 data_profile、data_clean、data_verify、data_report 四个工具与 ctx.dataQuality 服务。读取工作区内 CSV/TSV/JSON/JSONL（含 .gz，Office 经可选 OfficeKit），在 harness 进程内用纯 TypeScript 做行列统计、缺失/重复检测、声明式清洗规则、行级核查规则与 DAMA 六维计分卡；每次运行把报告写入 data_quality 存储域并返回可回查的 reportKey。无网络、无凭据、无模型调用；单次加载上限 maxRows 200000、64MB，accuracy 在未声明 schema 时报 undetermined。
+面向 DeepSeek Harness 的社区插件，向 agent 暴露四个工具：data_profile（行列数、缺失/重复、分布、DAMA 六维计分卡）、data_clean（声明式清洗规则与审计日志）、data_verify（行规则与指标期望）、data_report（回读持久化报告并渲染离线 HTML）。每次运行写入 data_quality 存储域并返回 reportKey，模型引用的数字可通过 verifyCitations 回查快照。全部计算为 harness 进程内纯 TypeScript：无网络、无凭据、无模型调用；单次加载上限 200000 行 / 64MB，Office 格式需可选 OfficeKit 桥。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四个工具：数据画像、声明式清洗、行规则核查、报告回读
-- 每次运行持久化报告并返回 reportKey，数字可凭键回查（verifyCitations）
-- 纯 harness 进程内 TypeScript 计算：无网络、无凭据、无模型调用
-- DAMA 六维计分卡，支持行业 preset 与 schema 契约
+- 四个确定性工具：画像/清洗/核查/报告，全部纯 TypeScript、无网络无模型调用
+- reportKey 可追溯：报告持久化到 data_quality 存储域，引用数字可回查（verified/mismatch/not-found/unverifiable）
+- 声明式 schema 契约与行业预设，未声明 schema 时 accuracy 报 undetermined 不编造
+- 支持 CSV/TSV/JSON/JSONL 及 .gz，Office 工作簿经可选 officeKit 转换
 
 ## 适用场景
 
-- 让 agent 对工作区里的 CSV/JSONL 数据集生成画像与质量计分卡
-- 按声明式规则清洗数据并保留逐规则审计日志
+- 让 agent 在不心算的情况下完成工作区 CSV 的画像与质量评分
+- 按声明式规则清洗数据并保留逐规则审计日志与前后对比
 - 核查 agent 生成文档中引用的数字是否与数据集快照一致
-- 渲染自包含离线 HTML 质量报告供交付归档
+- 生成自包含离线 HTML 质量报告供交付存档
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: 面向 DeepSeek Harness 的确定性数据质量插件：四个工具（画像/清洗/核查/报告）、schema 契约与质量门禁、可追溯报告、离线 HTML、命令与可选 Web 卡片，全部围绕 harness 进程内的纯 TypeS
 > L42: 给模型一份工作区数据（CSV/TSV/JSON/JSONL 及其 `.gz` 变体，或经可选 OfficeKit 的 Office 工作簿），`dsh-data-quality` 先把它读成结构化数据集，再用纯函数算出你应该知道的
-> L93: - **`ctx.dataQuality` 服务** —— 其他插件可选消费的 Cordis 服务（`inject = ['dataQuality']`）。实现冻结的 `verifyCitations(request)` 契约，以
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b4739babb99e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9653e3caee49` · [字段定义](../../DATASET.md)*

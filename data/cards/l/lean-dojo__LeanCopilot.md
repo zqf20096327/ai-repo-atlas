@@ -2,9 +2,9 @@
 
 ⭐ 1,361 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lean-dojo/LeanCopilot) · [官网](https://leandojo.org/leancopilot.html) · 组织维护
 
-**让 LLM 原生嵌入 Lean 4 的定理证明辅助工具**
+**在 Lean 定理证明器中原生使用 LLM 辅助证明**
 
-以 Lean 4 依赖包形式将 LLM 接入定理证明流程：提供 suggest_tactics（生成策略建议）、search_proof（结合 aesop 搜索多步证明）、select_premises（基于 LeanDojo 检索器选取前提）三个 tactic，并支持在 Lean 中运行任意 LLM 推理（本地经 CTranslate2/FFI 或远程经 ExternalGenerator）。内置四个可从 Hugging Face 下载的 LeanDojo 模型，也允许自带模型。要求 Lean ≥ v4.3.0-rc2，平台以 Linux/macOS 为优先。
+以 Lean 4 库形式提供，将 LLM 接入 Lean 交互式定理证明环境：提供 suggest_tactics（生成策略建议）、search_proof（结合 aesop 搜索多策略证明）、select_premises（基于 LeanDojo 检索器选取前提）等 tactic，并支持在 Lean 内运行任意 LLM 推理以构建自定义证明自动化。内置 LeanDojo 模型可从 Hugging Face 下载，也支持本地（有无 GPU 均可）或云端的自带模型，通过 TextToText/TextToVec 接口与外部 Python API 服务器接入。要求 Lean ≥ v4.3.0-rc2。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- suggest_tactics / search_proof / select_premises 三个证明自动化 tactic
-- 内置 4 个可下载模型，支持无 GPU 本地运行或云端推理
-- Model API 支持 generators 与 encoders，可经 ExternalGenerator 接入任意模型
-- select_premises 使用 LeanDojo 检索器从固定 Lean/mathlib4 快照中选取前提
+- suggest_tactics / search_proof / select_premises 三个内置证明辅助 tactic
+- NativeGenerator 经 CTranslate2 与 FFI 在 Lean 内本地运行模型
+- ExternalGenerator/ExternalEncoder 支持本地或远程自带模型（含 Python API server 示例）
+- 模型可本地（无 GPU 亦可）或云端运行
 
 ## 适用场景
 
-- 在 Lean 4 证明卡住时生成候选 tactic 并一键插入
-- 用 LLM 生成 tactic 结合 aesop 搜索完整证明
-- 在 Lean 环境中调用自建或本地 LLM 推理构建自定义自动化
+- 在 Lean 4 证明编写时获取策略建议与多步证明搜索
+- 为形式化数学项目自动选取可用前提引理
+- 在 Lean 环境内接入自定义 LLM 构建证明自动化或其它 LLM 应用
 
 ## 场景标签
 
-`编码 Agent` `代码生成` `科研工具` · 领域:编码与开发
+`代码生成` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Lean Copilot allows large language models (LLMs) to be used natively in Lean for proof automation, e.g., suggesting 
-> L75: After `import LeanCopilot`, you can use the tactic `suggest_tactics` to generate tactic suggestions. You can click 
+> L85: The tactic `search_proof` combines LLM-generated tactics with aesop to search for multi-tactic proofs. When a proof
 > L97: You can also run the inference of any LLMs in Lean, which can be used to build customized proof automation or other
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1478b78e195d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `5b434c256c27` · [字段定义](../../DATASET.md)*

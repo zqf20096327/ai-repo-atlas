@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/foundry-org/foundry) · [官网](https://arxiv.org/abs/2604.06664) · 组织维护
 
-**持久化 CUDA 图状态到磁盘，加速 LLM 推理引擎冷启动**
+**给 LLM 推理引擎做 CUDA 图落盘持久化，加速冷启动**
 
-Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CUDA driver 调用，强制确定性内存布局，序列化图的二进制内核；LOAD 时预映射 VMM 区域并按模板重建图，恢复后的图以原生速度回放。供 LLM serving 引擎在启动时跳过 warmup，从磁盘直接加载 CUDA 状态，数秒内启动。已提供 SGLang、vLLM、TensorRT-LLM 引擎集成，其中 SGLang 适配器已进入上游，以 sglang[foundry] 可选依赖形式使用。要求 Linux x86_64、CUDA 12.0+、PyTorch>=2.14；部分引擎的 DP/TP 等配置仍在验证中。
+Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CUDA driver 调用，强制确定性内存布局并自动序列化 kernel 二进制，将图结构连同执行上下文写入归档；加载时预映射 VMM 区间、重建模板图并改写节点参数，跳过 warmup。它以引擎集成形式使用（SGLang 上游适配器、vLLM、TensorRT-LLM 集成目录），提供预构建 wheel 与源码构建两条路径，要求 Linux x86_64、CUDA 12.0+ 与 PyTorch>=2.14；TensorRT-LLM 集成尚未完成端到端验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CU
 
 ## 能力要点
 
-- 拦截 CUDA driver 调用，物化图结构与执行上下文到磁盘
-- 按拓扑分组以模板图加按需成员的方式存储与重建 CUDA 图
-- 提供 SGLang/vLLM/TensorRT-LLM 引擎集成与各引擎 recipe 文档
-- 预编译 wheel 经 PyPI 发布（包名 foundry-core），无需 Boost 等 C++ 运行时依赖
+- 通过模板物化将 CUDA 图状态序列化到磁盘，加载跳过 warmup
+- 以确定性内存布局与 kernel 二进制归档实现 kernel-agnostic 恢复
+- 与 SGLang（上游可选依赖 sglang[foundry]）、vLLM、TensorRT-LLM 提供集成
+- 提供 PyPI 预构建 wheel（foundry-core），每 CUDA 主版本一个 wheel
 
 ## 适用场景
 
-- SGLang/vLLM 服务扩容或迁移时缩短 CUDA 图 warmup 时间
-- 配合 CRIU 做引擎进程的快速恢复
-- 需要确定性恢复 CUDA 图状态的 GPU serving 部署
+- SGLang 服务通过 --cuda-graph-persistence save/load 缩短冷启动
+- vLLM 部署中从磁盘恢复 256 个 CUDA 图
+- GPU 推理扩缩容场景下快速拉起新 worker
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Foundry 通过基于模板的上下文物化持久化 CUDA 图状态：拦截 CU
 
 ## 证据(README 行号)
 
-> L8: Foundry is a system that persists CUDA graph states through *template-based context materialization*. It materialize
+> L10: With Foundry, LLM serving engines can directly reload CUDA states from disk and skip the warmup process to start in
 > L38: Foundry ships engine integrations under `python/foundry/integration/`. Per-engine setup instructions live under `re
 > L142: Foundry is used through an inference engine, not by calling its Python API
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `628d3fc6745c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `aa5e6c058594` · [字段定义](../../DATASET.md)*

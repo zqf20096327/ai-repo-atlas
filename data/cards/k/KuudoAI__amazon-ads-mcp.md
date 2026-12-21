@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
 
-**给 MCP 客户端接入 Amazon Ads API 的服务器（711 个操作）**
+**把 Claude/ChatGPT/Cursor 接到 Amazon Ads API 的 MCP 服务器**
 
-Kuudo 开源的 Amazon Ads MCP 服务器，将 Amazon 广告 API 以 MCP 工具形式暴露给 Claude、ChatGPT、Cursor 等 MCP 客户端，覆盖 53 个服务共 711 个操作（Sponsored Products/Brands/Display/TV、Amazon DSP、Amazon Marketing Cloud），支持读写。设计上把错误响应做成可读的纠正提示（校验器、别名表、废弃形态表），减少 agent 的无效重试。可用 Docker 或 Python 3.10+ 自托管，也可由 Kuudo 托管或部署到用户自己的云账户。
+Kuudo 开源的 Amazon Ads MCP 服务器，通过 Model Context Protocol 将 AI 客户端接入 Amazon Ads API，覆盖 Sponsored Products/Brands/Display/TV、DSP、Amazon Marketing Cloud 等服务，开源目录列出 711 个操作、53 个服务。支持自托管（Docker 或 Python 3.10+）与 Kuudo 托管两种部署方式；错误处理采用
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Kuudo 开源的 Amazon Ads MCP 服务器，将 Amazon 广告 API 以 MCP 工具�
 
 ## 能力要点
 
-- 711 个 Amazon Ads API 操作、53 个服务，含读写工具
-- NA/EU/FE 三区域端点自动路由
-- 错误响应带纠正提示与别名/废弃形态表
-- MIT 许可，可 Docker 或 Python 自托管
+- 覆盖 Amazon Ads API 的 53 个服务、711 个操作（含 DSP 与 AMC）
+- 支持 NA/EU/FE 多区域端点自动路由
+- 错误信息内嵌纠正提示的验证器设计
+- MIT 许可，可 Docker 或源码自托管
 
 ## 适用场景
 
-- 通过 Claude 等客户端管理 Amazon 广告活动与预算
-- 代理机构跨多客户账户统一管理广告
-- 接入营销自动化平台调用 Amazon Ads API
-- 自托管在自有云账户中运行广告数据查询
+- 通过 Claude 桌面端创建、更新或分析广告活动
+- 代理机构跨多个客户 Amazon Ads 账户统一管理
+- 在自有 AWS/GCP 账户中自托管广告工具层
+- 运行 Amazon Marketing Cloud 查询与自定义报告
 
 ## 场景标签
 
- · 领域:广告技术/LLM 基础设施
+ · 领域:广告技术/AI 客户端接入
 
 ## 证据(README 行号)
 
-> L13: > **Kuudo's Amazon Ads MCP server gives Claude, ChatGPT, Cursor and any MCP client 711 Amazon Ads API operations ac
-> L54: ## What Are MCP Tools?
-> L151: **Prerequisites:** Docker (recommended), Python 3.10+ if you run from source, and Amazon Ads API access (your own 
+> L3: Kuudo’s open-source Amazon Ads MCP server connects Claude, ChatGPT and Cursor to the Amazon Ads API. Check a keyword
+> L43: This repository is the **tool layer** of a broader Amazon agent platform. Kuudo gives Amazon agents tools, knowledg
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `20cb1ad5b85b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `28076f535aad` · [字段定义](../../DATASET.md)*

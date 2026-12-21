@@ -1,16 +1,16 @@
 # lymvista/DeskDive
 
-⭐ 4,400 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护 · 中文 README
+⭐ 4,400 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护
 
-**给 AI 模型与编码 Agent 提供低延迟桌面控制的开源 Rust 工具**
+**开源桌面控制工具：让 AI 模型低延迟观察和操作电脑**
 
-以单个约 14–18 MB 二进制运行于 Linux/macOS/Windows，为 AI 模型或既有编码 Agent 提供 X11/Wayland/macOS/Windows 四种桌面后端的屏幕观察、指针键盘控制与穿透 HUD，无需 Electron 外壳。四层架构含常驻守护进程与 5 角色推理路由（仅 Brain 必需，默认 motor/verify 零 CUDA）。安全机制包括物理输入即暂停、双击 Escape 即停、本地 Confirm 门（MCP 调用方无法代批）。支持独立 TUI、18 条 CLI 命令、MCP 注册与本地 ACP 上行，覆盖语音或文本会话。
+以 Rust 编写的单二进制桌面控制工具，为 AI 模型或编码代理提供屏幕捕获、指针/键盘控制与穿透悬浮层。核心机制包括：单一写入常驻守护进程、5 角色推理路由（Speech/Brain/Decide/Motor/Verify）、四套桌面后端（X11/Wayland/macOS/Windows）。安全方面提供物理输入立即暂停、双击 Escape 停止、本地 Confirm 确认门（MCP 调用方无法绕过）与 HUD 帧排除。支持独立 TUI、MCP 服务器、CLI 及本地 ACP 上行；无需 CUDA。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制约 14–18 MB，覆盖 Linux X11/Wayland、macOS、Windows
-- MCP 模式提供 6 个工具（desktop_observe/desktop_act/overlay_annotate 等）
-- 本地 Confirm 门与物理输入即暂停的安全机制，HUD 自身从截图帧中排除
-- 5 角色推理路由（Speech/Brain/Decide/Motor/Verify），仅 Brain 必需
+- 5 角色推理路由，仅 Brain 必需，默认 motor/verify 零 CUDA
+- 本地 Confirm 确认门，MCP 调用方无法批准或绕过
+- 物理鼠标/键盘输入立即暂停自动化并释放按住的输入
+- 19 个 --json CLI 命令、6 个 MCP 工具、5 种本地 ACP 上行
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 Agent 直接操作我的桌面完成 GUI 任务
-- 用本地 Ollama 模型做不出机器的桌面自动化会话
-- 在 Linux Wayland/X11 环境给 AI 添加屏幕观察与鼠标键盘控制能力
+- 让 Claude Code、Codex、Cursor 等编码代理直接操作桌面 GUI
+- 通过 TUI 用语音或文本发起带确认门的桌面自动化会话
+- 在无 API key 情况下用 Ollama 本地模型巡检机器
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L26: DeskDive gives any AI model (or existing coding agent) low-latency screen observation, pointer/keyboard control, an
-> L74: |**Coding agent MCP**|`deskdive connect claude-code` Also: `codex`, `opencode`, `cursor`|Registers `deskdive mcp` w
-> L83: DeskDive is split into four layers: entry points (`ui`, `cli`, `mcp`, `uplink`, native HUD/tray), a single-writer r
+> L27: DeskDive gives any AI model (or existing coding agent) low-latency screen observation, pointer/keyboard control, an
+> L75: |**Coding agent MCP**|`deskdive connect claude-code` Also: `codex`, `opencode`, `cursor`|Registers `deskdive mcp` w
+> L84: DeskDive is split into four layers: entry points (`ui`, `cli`, `mcp`, `uplink`, native HUD/tray), a single-writer r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `760d4f5ce44f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e8748de73cd3` · [字段定义](../../DATASET.md)*

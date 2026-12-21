@@ -2,9 +2,9 @@
 
 ⭐ 140 · 推送 2026-12-09 · [GitHub](https://github.com/TileAreaNurture/Flux-Local-Ai) · 个人维护
 
-**Windows x64 便携打包的本地配置工具：热键与配置文件管理**
+**面向 Windows 用户的本地便携工具包：热键、悬浮面板与配置管理**
 
-一个自包含的 64 位 Windows 便携包，主打本地化设置管理：可重映射热键、可选的屏幕悬浮面板、基于 config/settings.json 的本地配置文件，以及应用变更前对用户数据的可选备份。无需写入受保护系统位置，解压到本地文件夹即可运行；需要 Visual C++ Redistributable（包内捆绑 vcruntime140.dll）。README 未描述任何模型推理或生成功能，AI 仅体现在项目名称与主题标签中。
+自称面向 Windows x64 的便携软件包，提供可自定义热键、可选的屏幕悬浮面板、本地 settings.json 配置与变更前的用户数据备份；自包含压缩包可在本地文件夹运行，不写入受保护的系统位置。发布形式为 ZIP 压缩包（附带解压密码）与安装命令。README 未描述任何模型调用、推理或生成能力，AI 仅出现在名称与标签中。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
+- 便携自包含 x64 压缩包，本地文件夹运行
 - 可重映射热键与可选屏幕悬浮面板
-- 基于 config/settings.json 的本地配置文件
-- 应用变更前可选备份用户数据
-- 自包含 x64 便携包，免安装、不写系统受保护位置
+- 本地 settings.json 配置与可选数据备份
 
 ## 适用场景
 
-- 在本地文件夹便携运行并自定义热键布局
-- 通过本地配置文件与备份管理应用设置
+- 在 Windows 上以便携方式运行并本地保存配置
+- 为工作流自定义热键与悬浮面板
+- 应用变更前备份用户数据
 
 ## 场景标签
 
- · 领域:桌面工具/配置管理
+ · 领域:桌面工具/系统实用程序
 
 ## 证据(README 行号)
 
 > L9: Flux Local Ai is a portable 64-bit Windows package for users who want a local setup with configurable hotkeys, an op
 > L21: 💜 The self-contained x64 archive runs from a local folder without writing to protected system locations. The packag
-> L45: The source documents this default `config/settings.json` profile:
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `c4a1a591fc8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `a1c99565d807` · [字段定义](../../DATASET.md)*

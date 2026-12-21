@@ -1,10 +1,10 @@
 # Jacksunwei/agy-companion
 
-⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
+⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护
 
 **把第三方模型订阅接入 Google Antigravity 模型选择器的本地插件**
 
-一个 Rust 实现的 Google Antigravity 插件，以本地 sidecar 运行在 127.0.0.1 回环端口：将 ChatGPT (Codex)、Ollama Cloud、本地 Ollama、OpenRouter、OpenCode Go、Gemini API 等账号接入 Antigravity 原生模型选择器。Gemini 流量原样转发以保留隐式提示缓存折扣，其余请求经一跳翻译。附带 Monitor/Usage/Settings 面板，展示上下文占用、缓存命中率与逐模型/逐 provider 的成本统计，凭据存于本地 owner-only 文件。
+Rust 实现的 Google Antigravity 插件，以本地 sidecar 进程运行在 loopback 上：将 ChatGPT (Codex)、Ollama Cloud、本地 Ollama、OpenRouter、OpenCode Go、Gemini API 等第三方模型接入 Antigravity 原生模型选择器。Gemini 流量原样转发，其他提供商的请求经一次翻译转换；同一数据流驱动侧边面板，实时显示上下文占用、prompt 缓存命中与费用统计。凭据存于本地 owner-only 文件，无中间云服务。预编译二进制经 npm/PyPI/GitHub Releases 分发，覆盖 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单静态 Rust 可执行文件，运行时无需 Node/Python/Electron
-- Gemini API 流量原样转发以保留提示缓存折扣
-- 实时面板跟踪上下文占用、缓存命中与 7 天成本
-- 本地 Ollama 模型动态发现，支持 num_ctx 覆盖与思考控制
+- 在 Antigravity 原生模型选择器中并排显示内置与第三方模型
+- 实时 Monitor/Usage 面板：上下文占用、缓存命中率、按模型/提供商的费用分解
+- 本地 sidecar 仅绑定 127.0.0.1，请求直连配置的提供商，凭据存本地
+- 单个静态 Rust 可执行文件，运行时无需 Node/Python/Electron
 
 ## 适用场景
 
-- 在 Antigravity 编辑器内直接切换各订阅账号下的模型
-- 跟踪各模型/provider 的 token 用量与月度花费
-- 本地连 Ollama 模型并零成本计入用量统计
+- 在 Antigravity 中直接使用已有的 ChatGPT/Ollama/OpenRouter 订阅而无需切换工具
+- 跟踪多模型编码会话的 token 消耗与每日/每月费用
+- 用本地 Ollama 模型配合 Antigravity 编码流程
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  A tiny, Rust-implemented Google Antigravity (<code>agy</code>) plugin for third-party AI subscriptions and BYOM/BYO
-> L61: Antigravity speaks the Gemini API. Antigravity Companion runs as a local Antigravity plugin sidecar on loopback: Ge
+> L62: Antigravity speaks the Gemini API. Antigravity Companion runs as a local Antigravity plugin sidecar on loopback: Ge
+> L53: - **One model picker for every subscription** — Your **ChatGPT** plan, **Ollama Cloud** account, local **Ollama** m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d443967a1cdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `74ac7d50de82` · [字段定义](../../DATASET.md)*

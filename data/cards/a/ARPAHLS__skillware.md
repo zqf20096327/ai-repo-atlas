@@ -2,9 +2,9 @@
 
 ⭐ 204 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ARPAHLS/skillware) · [官网](http://skillware.site) · 组织维护
 
-**为 LLM agent 提供模块化可执行技能包的 Python 框架**
+**给 LLM agent 安装可执行技能的 Python 框架与注册表**
 
-Skillware 是一个开源框架与技能注册表，把 agent 能力打包为自包含的 Skill（含契约、可执行 Python、宿主指令、离线测试、工具 schema），并适配到 Gemini、Claude、OpenAI、Ollama 及 OpenAI 兼容宿主。运行时通过 JIT 渐进披露控制 token 消耗，加载器校验 manifest，每个技能有独立 pip extra。技能库按数据工程、合规、DeFi、金融、监控、安全等 14 类组织，共 30 余个注册技能。需要 Python 3.10+，各技能需按 extra 安装依赖并配置 API key。
+Skillware 将 agent 能力打包为自包含的 Skill 捆绑包（合同、可执行 Python、指令、离线测试、工具 schema 五要素），一次安装注册表后由 SkillLoader 加载并适配到宿主 agent 的工具格式，应用自身运行 agent 循环。提供 CLI（list/paths/config/doctor）、每技能独立 pip extra、渐进式上下文披露（单行简介约 45 tokens，仅派发时解锁完整 playbook）。维护方为 ARPA Hellenic Logical Systems，注册表技能经人工策展与测试，要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Skillware 是一个开源框架与技能注册表，把 agent 能力打包为自
 
 ## 能力要点
 
-- 技能打包为契约+可执行 Python+指令+离线测试的自包含 bundle
-- 适配 Gemini/Claude/OpenAI/Ollama 等 OpenAI 兼容宿主的工具格式
-- SkillContext JIT 渐进披露，按需挂载完整 playbooks
-- 14 个类别、30 余个经策展与测试的注册技能
+- Skill 捆绑包含可执行 Python 与离线测试，运行时经宿主预编译执行而非模型现场生成代码
+- 自适应 Gemini/Claude/OpenAI/Ollama 及 OpenAI 兼容宿主
+- JIT 渐进披露与无状态前缀缓存原语以削减 Turn 1 提示 token
+- CLI 验证、技能路径分层与配置文件支持
 
 ## 适用场景
 
-- 为自建 agent 应用接入现成的领域技能（Gmail、合规、监控等）
-- 在多个模型宿主间复用同一套技能定义
-- 企业工作流中用预验证代码路径执行确定性操作
+- 为不同 LLM 宿主复用同一套经过测试的 agent 技能
+- 企业合规、金融筛查等需要确定性输出的工作流
+- 通过 pip extra 按需安装特定领域技能（如 Gmail 办公自动化）
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `14245a06efd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1dd90e3c5207` · [字段定义](../../DATASET.md)*

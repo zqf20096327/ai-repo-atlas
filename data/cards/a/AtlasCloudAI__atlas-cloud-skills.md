@@ -1,10 +1,10 @@
 # AtlasCloudAI/atlas-cloud-skills
 
-⭐ 52 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护
+⭐ 52 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
 
-**让 Claude Code/Codex/Gemini CLI 调用 300+ 模型的技能包**
+**让 Claude Code 等 coding agent 调用 Atlas Cloud 300+ 模型的技能包**
 
-面向 AI 编码代理的技能集合：将 Atlas Cloud 的 API 封装为 Claude Code、Codex、Gemini CLI 可安装的 skills，使代理能生成图像、视频、音频、3D 并调用 LLM 聊天。包含 atlas-cloud 主技能（API 参考、MCP 工具文档、Python/Node/cURL 模板）、Seedance 视频子技能与模型无关的视频提示词规范技能。通过 npx 一行安装或复制到 ~/.claude/skills/，需配置 ATLASCLOUD_API_KEY；另提供 MCP Server 安装路径与 25 个工作流示例。
+面向 Claude Code、Codex、Gemini CLI 等 AI 编码代理的技能集合：安装后可在编码会话内生成图像/视频/音频/3D 及调用 LLM 聊天，通过统一的 OpenAI 兼容 API key 访问 Atlas Cloud 的 611 个模型。含 atlas-cloud 主技能（API 参考、MCP 工具文档、Python/Node/cURL 模板）、Seedance 视频子技能（分镜规划、参考管理）与模型无关的视频提示词编译技能。需 Atlas Cloud API key 按量计费；另提供 MCP Server 安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- atlas-cloud 技能文档化全部 MCP 工具（模型发现、计费前报价、生成、资产库、余额查询）
-- seedance-2-5-skill 提供镜头规划、参考资产分配与跨镜头一致性工作流
-- universal-video-prompt-skill 将提示词规范与模型方言分离，支持跨模型迁移并报告降级
-- 参考文档提供英文与简体中文双语，中文请求有专用工作流
+- 3 个技能：主 API 集成、Seedance 2.5 视频子技能、跨模型视频提示词编译
+- 文档化全套 Atlas MCP 工具（模型发现、生成、预测查询、资产管理、上传）
+- npx 一行安装，支持 MCP Server 接入 Cursor/Zed/JetBrains 等 MCP 兼容客户端
+- OpenAI SDK 兼容的 LLM 接口与计费前报价机制
 
 ## 适用场景
 
-- 在编码代理里直接生成产品渲染图与短视频广告
-- 用同一份提示词规范在多个视频模型间跑对比矩阵
-- 让 Claude Code 通过 MCP 工具搜索、调用与取消模型生成任务
+- 在编码代理里直接生成产品图和短视频素材
+- 用 Seedance 技能做多镜头分镜与角色一致性视频
+- 在多个视频模型间复用同一份提示词 spec 做对比测试
 
 ## 场景标签
 
-`图像生成` `视频生成` `多模态` · 领域:内容生成
+`提示工程` `图像生成` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
-> L43: ### atlas-cloud
 > L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
+> L47: - Complete API reference for image generation, video generation, LLM chat, media upload, and quick generation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0a1d5965258a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0bfc779055e2` · [字段定义](../../DATASET.md)*

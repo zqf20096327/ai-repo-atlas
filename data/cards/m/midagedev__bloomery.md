@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 85 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护 · 中文 README
+⭐ 85 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
 
-**在单工作站/CPU+GPU 混合上运行超大 MoE 模型的本地推理服务器**
+**单工作站运行 MoE 大模型的 GPU+CPU 混合推理服务器**
 
-用 Rust 从 HTTP 服务器写到 CUDA/Metal 内核的 MoE 模型推理运行时：把路由专家自动切分到 GPU、主机内存与 NVMe，并根据路由统计在服务中动态提升热点专家驻留 GPU，从而服务超出显存甚至内存容量的 200B–816B 级 MoE 模型。以 drop-in llama-server 形式提供 OpenAI 与 Anthropic 兼容 API，支持 GGUF、NVFP4、MLX 4-bit 等格式直接加载、prompt 缓存与投机解码。预编译发布无需 CUDA toolkit 与 Rust 工具链，覆盖 Linux/WSL2、DGX Spark、Apple Silicon 与 Windows 预览版。
+以 Rust 编写（含 CUDA/Metal 内核）的本地推理运行时，以 drop-in llama-server 形式提供 OpenAI 与 Anthropic 兼容 API。核心机制是将 MoE 专家自动分层到 GPU、主机内存与 NVMe，并动态将热点专家驻留 GPU，使模型可超出显存运行；支持 GGUF、NVFP4/MXFP4、MLX 4-bit 格式的零转换加载，提供多槽并发、prompt 缓存与朝鲜语解码约束。限制：AMD GPU 尚不支持，需 NVIDIA sm_86+ 或 Apple Silicon。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家自动跨 GPU/内存/NVMe 切分，热点专家运行时驻留提升
-- 提供 OpenAI 与 Anthropic 兼容 HTTP API，可直连 Claude Code
-- 直接加载 GGUF / NVFP4 / MLX 4-bit，无需转换
-- --recommend 按本机硬件排序适配模型并支持 dry-run
+- MoE 专家跨 GPU/RAM/NVMe 分层，运行超出显存的模型
+- drop-in llama-server，提供 OpenAI 与 Anthropic 兼容 API
+- 直接加载 GGUF、NVFP4/MXFP4 safetensors、MLX 4-bit，无需转换
+- 安装脚本免 CUDA toolkit 与 Rust 工具链，自动适配 GPU/内存/NVMe
 
 ## 适用场景
 
-- 在单张消费级 GPU 工作站上服务超出显存的 MoE 大模型
-- 给 Claude Code 等 agent 工具接一个本地模型端点
-- 在 Apple Silicon Mac 上通过 Metal 后端跑 Qwen 级模型
+- 在单台工作站或 Mac 上运行超出显存容量的 MoE 大模型
+- 为 Claude Code 或编码 agent 提供本地 OpenAI/Anthropic API 后端
+- 以多槽并发方式同时服务多个模型请求
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Run frontier MoE models larger than your GPU — on one workstation or a Mac.
-> L55: - **Models larger than your VRAM — and larger than your RAM.** Routed experts split automatically across GPU, host 
-> L58: - **Drop-in `llama-server` + persistent prompt cache.** Speaks OpenAI and Anthropic HTTP APIs and llama placement f
+> L4:  Drop-in <code>llama-server</code> (OpenAI &amp; Anthropic API), written in pure Rust from HTTP to CUDA and Metal ke
+> L46: - **Run models larger than your VRAM (and RAM).** Routed MoE experts automatically tier across GPU, host RAM, and N
+> L49: - **Built for real coding agents & clean Korean.** Drop-in OpenAI/Anthropic HTTP APIs, persistent host-RAM prompt c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cc98de8ce0ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `60b7004b3686` · [字段定义](../../DATASET.md)*

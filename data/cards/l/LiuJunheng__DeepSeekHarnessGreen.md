@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LiuJunheng/DeepSeekHarnessGreen) · [官网](https://dsh-green.website/) · 个人维护 · 中文 README
 
-**DeepSeek Harness（dsh）的 Windows 绿色便携启动器，双击即用不污染系统**
+**DeepSeek Harness（dsh）的 Windows 绿色便携启动器：双击即用**
 
-将 dsh 封装为免命令行使用的本地启动器：内置便携 Node/Python，首次点击「安装环境」自动完成下载与 dsh 安装，全部运行时与会话数据收纳在单目录 runtime/ 下，整包可拷贝迁移、删除即卸载。桌面窗口基于内嵌 WebView2 独立成窗，支持切回浏览器 WebUI。附带 14 款 Apache-2.0 插件（本地 Ollama 接入、跨会话记忆库、规则注入、技能中心、局域网可见性、虚拟桌面 CUA 辅助等），并提供 dsh 核心与绿色版外围两通道独立自更新。
+把 npm 包 DeepSeek Harness（`dsh`）封装为 Windows 本地启动器：下载便携 Node/Python 并本地安装 dsh，提供桌面窗口（内嵌 WebView2）与浏览器 WebUI 两种界面。所有运行时与数据集中在程序目录 `runtime/`，不写注册表与用户主目录，整目录可迁移。附带 14 个纯插件（文件浏览、会话回退/导入、用量统计、Ollama 接入、记忆库、规则注入、技能中心、局域网可见性、虚拟桌面 CUA 等），官方核心与外围启动器双通道独立更新，支持局域网绑定与中英双语界面。需填入 DeepSeek API Key 方可对话。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 绿色便携：Node/dsh/会话数据全在 runtime/ 目录，不写注册表、不改 PATH
-- 内置 14 款纯插件，含 Ollama 本地模型接入与 SQLite 跨会话记忆库
-- dsh 核心（npm/GitHub）与绿色版外围（GitHub/Gitee）双通道独立自更新
-- 一键绑定 0.0.0.0 开启局域网访问并自动放行 Windows 防火墙
+- 双击启动，自动下载便携 Node/Python 并安装 dsh，绿色便携、整目录迁移
+- 内置 14 款纯插件：会话回退/导入、用量统计、Ollama 接入、记忆库、技能中心等
+- 官方 dsh 核心与绿色版外围双通道独立更新，更新前自动备份
+- 局域网模式绑定 0.0.0.0 并自动放行 Windows 防火墙
 
 ## 适用场景
 
-- 在 Windows 上免装 Python/Node 一键使用 DeepSeek Harness
-- 多台电脑间整目录迁移 AI 助手环境与会话记录
-- 通过 Ollama 插件接入本地模型进行离线对话
+- 在 Windows 上免装 Python/Node 直接使用 dsh
+- 多台电脑间整文件夹迁移 dsh 环境与会话数据
+- 局域网内用手机/其它电脑访问 WebUI
+- 接入本机 Ollama 模型进行对话
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: 把 DeepSeek Harness（`dsh`）封装成**双击即用**的本地启动器：不用敲命令、不用单独装 Python / Node、不用手动开浏览器，整包拷走就能用。如同三军帐中一纸调令，点一下即可出征。
-> L13: - **🌱 绿色便携**：Node、dsh、npm/pnpm 缓存、会话数据、临时文件**全部在本目录 `runtime/`**——不写用户主目录、不装系统、不写注册表；内置便携 Node/Python，下载国内镜像优先、连不上自
+> L14: - **📦 内置 14 款实用插件**：会话回退 / 导入、用量统计、文件浏览、清理归档、侧边栏、背景影画、**Ollama 本地大模型接入**、**祖宗记忆库（跨会话自动记忆，v3 默认关闭）**、**用户规则注入（类似 TRA
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0511e5be52cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b83f37578f00` · [字段定义](../../DATASET.md)*

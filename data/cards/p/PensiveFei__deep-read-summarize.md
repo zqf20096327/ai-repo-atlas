@@ -2,9 +2,9 @@
 
 ⭐ 97 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · [官网](https://pensivefei.github.io/deep-read-summarize/) · 个人维护 · 中文 README
 
-**DSH 精读插件：把书籍/论文/视频/网页整理成结构化 Markdown 笔记**
+**DSH 精读插件：把书籍/论文/视频/网页转成结构化 Markdown 笔记**
 
-运行在 DeepSeek Harness（DSH）中的第三方插件，获取来源全文后分块阅读，由模型合并成带 YAML frontmatter 的结构化笔记，输出可用于 Obsidian、Notion、Logseq 等工具。支持书籍（PDF/EPUB/MOBI）、arXiv 论文、视频字幕或本地转写、博客、Git 仓库（最多选读 8 个文件）与网页六类输入。内置质量检查机制：程序检查格式篇幅、独立核验代理提供引文证据、宿主侧逐字引文核对，结果经 qualityPassed、sourceStatus、citationVerification 字段报告。支持 DSH 工作流与 Node CLI（0.9.0+）两条路径。
+运行在 DeepSeek Harness（DSH）中的第三方插件，将论文、书籍（PDF/EPUB/MOBI）、视频、博客、代码仓库或网页分块阅读后合并为带 YAML frontmatter 的 Markdown 笔记，可放入 Obsidian/Notion/Logseq。内置质量检查机制：程序检查格式与篇幅、独立核验代理给出引文证据、宿主侧对照原文核验逐字引文，输出 qualityPassed/citationVerification/sourceStatus 等字段，并在笔记中标注来源完整性与待核验提示。0.9.0 起提供 Node CLI，支持直连 DeepSeek。README 明确其为独立第三方项目，与 DeepSeek 官方无隶属关系。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 六类输入解析器：书籍、论文、视频、博客、仓库、网页，可自定义解析器
-- 分层质量检查：分块/引文证据、宿主侧逐字引文核对、sourceStatus 来源完整性标记
-- Token 与结构感知分块：按模型容量预算分块，保留行号、避免切断章节段落
-- 支持断点续跑、转写缓存与简洁模式等 20+ 配置项
+- 支持书籍、论文、视频、博客、仓库、网页六类输入，输出带 frontmatter 的结构化笔记
+- 多级质检：程序检查 + 独立核验代理 + 宿主侧逐字引文对照
+- Token 与结构感知分块，支持 contextBudget、断点续跑与本地转写缓存
+- 0.9.0 起提供 Node CLI，可直连 DeepSeek 或经 DSH 托管模型
 
 ## 适用场景
 
-- 把 arXiv 论文精读成带研究问题、方法、结论与局限的阅读笔记
-- 将讲座或长视频转为带时间戳的内容拆解
-- 对开源仓库生成含文件路径与行号的项目阅读笔记
-- 把 PDF/EPUB 书籍整理为按主题组织的笔记存入 Obsidian
+- 把 arXiv 论文整理成含方法、结论、局限与引文证据的阅读笔记
+- 为无字幕视频做本地转写并生成带时间戳的内容拆解
+- 读取 GitHub 仓库生成带文件路径与行号的项目阅读笔记
+- 将精读结果存入 Obsidian/Notion 等知识库后续编辑回查
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L14: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
-> L49: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
+> L13: 把论文、书籍、视频、博客文章、代码仓库或网页整理成一份**可以继续阅读、编辑和回查的 Markdown 笔记**。
+> L15: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
+> L50: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `34a8f94f6d41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `333a0cf9cc62` · [字段定义](../../DATASET.md)*

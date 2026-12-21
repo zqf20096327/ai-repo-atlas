@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地运行、私钥不离机的 AI 加密交易 agent**
+**本地优先的开源 AI 交易代理：链上兑换、跨桥、定投与止损**
 
-开源的本地优先 agentic 交易系统：agent 持有自己的 EVM 钱包，在 Base 与 Robinhood Chain 上执行 swap、bridge、DCA 定投、止盈/止损挂单与 Uniswap V4 流动性管理，密钥存于本机加密 vault，签名在本地完成。网关层强制执行护栏（单笔 100 USD 需批准、每日 1,000 USD 上限、5% 价格冲击阈值），大额订单等待用户批准。交易之外还提供通用 agent 能力：Pilot Router 分层路由、20+ LLM provider 接入、50+ 技能与 MCP、本地记忆与沙箱。提供 macOS dmg、Windows 便携包、uv 安装与源码构建。
+一个开源、本地优先的 AI 交易代理：持有本地加密保险库中的 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行兑换、跨链、DCA 定投、价格触发与止盈止损，密钥本地签名、网关强制执行订单限额（单笔 100 美元、每日 1000 美元默认上限），大额订单需人工批准。底层是通用 agent：Pilot Router 按消息分四档选模型，默认本地小模型，支持 20+ 模型供应商与 50+ 技能、MCP 服务端、Markdown 本地记忆与沙箱工具执行。提供 macOS 安装包、Windows 便携版、uv 安装与源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地加密 vault 存密钥，签名在本机完成，服务端不持钥不广播
-- 网关强制护栏：单笔/每日限额与价格冲击阈值，提示词无法绕过
-- 20+ LLM provider 接入并可切换，默认 OpenRouter，含本地模型路由
-- 可作为 stdio MCP server 供其他 MCP 客户端调用
+- 本地加密保险库保管密钥，网关强制执行订单限额与人工批准
+- Pilot Router 按消息复杂度分四档选模型，默认离线本地小模型
+- 支持 20+ LLM 供应商与 50+ 技能，可作为 stdio MCP 服务器被其他客户端调用
+- 提供 DCA、价格触发、止盈止损等定时执行的交易指令与钱包成本/PnL 账本
 
 ## 适用场景
 
-- 在 Base/Robinhood Chain 上自动化定投与止盈止损
-- 用自然语言让 agent 执行链上 swap 与跨链
-- 本机管理钱包私钥并限定交易额度
+- 用自然语言让 AI 代理在 Base 链上执行代币兑换与跨链
+- 设置每周定投和跌破即卖的价格触发策略
+- 在桌面端或 CLI 中自己下达并审批交易订单
 
 ## 场景标签
 
-`金融量化` `模型网关` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
+> L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
 > L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
-> L105: |**Every surface**|The AgentOS App, Web UI, CLI, Telegram, Slack, Discord, and Email share one gateway and one tur
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b85e72b724cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3f2c3445f032` · [字段定义](../../DATASET.md)*

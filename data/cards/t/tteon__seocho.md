@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
 
-**为 agent 提供基于本体对齐的图记忆中间件（SDK+运行时）**
+**为 agent 提供经审核事实与本体对齐的图记忆中间件**
 
-SEOCHO 是独立的 Python SDK 与运行时，为 agent 提供可共享、可复核的图记忆：用本体命名实体与关系，审阅者可带来源批准某个业务定义，其他 agent 在执行查询前可检查该批准是否仍有效，SQL/Cypher 基于当前数据计算答案。内置离线演示（SQLite 样例数据、三个脚本化 agent 角色）、CLI 项目脚手架、文档索引与 HTTP 运行时部署，当前为 Alpha 状态，MIT 许可。
+SEOCHO 是一个独立 Python SDK（alpha 阶段，MIT 许可），用于让多个 agent 共享经核验的事实与定义：用户定义关系、审批人和证据来源，agent 回答前可检查图是否同步到最新修订，并能重建早期修订支持的答案。提供内存态离线示例、CLI 工具、HTTP 运行时与可复现的索引/查询实验；基线运行时为 DozerDB 与 OpenAI Agents SDK，实时运行需配置 provider 与图数据库，可能产生 provider 费用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ SEOCHO 是独立的 Python SDK 与运行时，为 agent 提供可共享、可复
 
 ## 能力要点
 
-- 本体定义+审阅批准+证据检查的记忆复核机制
-- 批准撤销后下游 agent 的记忆副本失效
-- 离线演示无需 API key 或图数据库
-- 支持 DozerDB/Neo4j 作为图数据库后端与 HTTP 运行时
+- 基于修订与证据的图记忆：graph 落后时应用可拒绝回答（withheld）
+- 可重建某次修订时被支持的答案（previously-known）
+- 支持 NVIDIA Auto Ontology 集成与 MCP server 上提供审核过的报告（均为可选）
+- CLI 支持文档项目索引与离线 dry-run 检查
 
 ## 适用场景
 
-- 多个 agent 共享并复核团队认可的业务指标定义
-- 文档事实被更正后让 agent 的旧答案自动失效
-- 对文档项目建立可查询的知识图谱并核验答案证据
+- 多个 agent 需要基于同一份经审核知识一致作答
+- 知识更正后拦截仍基于旧图数据的回答
+- 复用经过审核的 SQL 报告定义
+- 对比不同索引或模型变更的评测结果
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ SEOCHO 是独立的 Python SDK 与运行时，为 agent 提供可共享、可复
 
 ## 证据(README 行号)
 
-> L16: SEOCHO is a standalone Python SDK. An ontology names the entities and
-> L141: SEOCHO is **alpha**. DozerDB and the OpenAI Agents SDK are the baseline
+> L3: **Graph memory for agents that share verified facts and definitions.**
+> L15: SEOCHO is a standalone Python SDK. You define the relationships that matter
+> L186: SEOCHO is **alpha**. DozerDB and the OpenAI Agents SDK are the baseline
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b84658c3852f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `56bf98f42957` · [字段定义](../../DATASET.md)*

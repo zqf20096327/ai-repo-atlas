@@ -2,9 +2,9 @@
 
 ⭐ 80 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
-**为 LLM/Agent 提供可查询程序图的 JVM 代码分析工具**
+**为 AI agent 提供可查询代码程序图的 MCP 工具**
 
-Graphite 从 JVM 字节码、编译后的 JavaScript 产物及 Swift/Objective-C 项目构建程序图（节点为程序元素、边为调用/数据流等关系），AI agent 可通过 MCP 用 Cypher 查询，也可经 CLI 或 Web Explorer 访问。JVM 前端直接从字节码分析，无需源码；支持反向切片、调用图、类型层级等关系。README 标注局限：图为静态分析，反射与动态加载可能留下未解析关系。提供 Homebrew 安装与本地快速上手示例。
+Graphite 从 JVM 字节码、编译后的 JavaScript 产物、Swift/Objective-C 项目构建程序图（节点为程序元素，边为调用与数据流关系），通过 MCP、CLI、HTTP 与 Web Explorer 以 Cypher 查询输出结构化结果，使 agent 无需读取全部源文件即可获取聚焦上下文。支持 openCypher M23 双方言、跨图查询与 Rust 后端常驻服务；依赖 JDK 17+ 分析 JVM 制品，反射与动态加载的关系可能无法解析。
 
 ## 筛选速览
 
@@ -21,24 +21,26 @@ Graphite 从 JVM 字节码、编译后的 JavaScript 产物及 Swift/Objective-C
 ## 能力要点
 
 - 从字节码构建程序图，无需源码即可分析应用与第三方依赖
-- 通过 MCP 以 Cypher 查询图，同一图支持 CLI 与 Web Explorer
-- 支持 JVM/Android、编译后 JS 产物、Swift/Objective-C 三类前端
-- 生产部署单进程服务 50 个图、120M 节点，默认内存 8 GB
+- 通过 MCP/CLI/HTTP 以 Cypher 查询，支持 openCypher M23 方言（通过 3,897 个官方 TCK 场景）
+- 生产部署单进程服务 50 个图、1.2 亿节点（默认 8 GB 内存）
+- 前端覆盖 JVM/Android APK、编译后 JS/TS 产物、Swift/Objective-C 项目
 
 ## 适用场景
 
-- 让 AI agent 回答“哪些常量到达此参数”“谁调用了此方法”等跨文件代码问题
-- 在代码库超出单次 prompt 容量时为 agent 检索聚焦的上下文
-- 分析 APK 或 fat JAR 中的反射注册与配置键读取位置
+- 让编码 agent 回答'哪些常量流入这个 API''谁调用了这个方法'类问题
+- 分析没有源码的第三方依赖与 APK
+- 在大型多仓库代码库中做跨图静态关系查询
+- 为反编译/反射注册等场景提供类字面量与资源引用线索
 
 ## 场景标签
 
- · 领域:开发者工具/代码智能
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **Structured codebase context for LLMs.** Graphite builds queryable program graphs from JVM bytecode, compiled JavaS
 > L32: schema, query the graph with Cypher through MCP, and receive structured results.
+> L57: provides a program-graph foundation, persistent storage, and Cypher/MCP access
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `094e26ba2e42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `171c3387fafe` · [字段定义](../../DATASET.md)*

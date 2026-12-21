@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/jgouviergmail/LIA-Assistant) · [官网](https://lia.jeyswork.com) · 个人维护
 
-**自托管的个人 AI 助手：记忆、日程与工具一手掌控**
+**自托管、注重隐私的个人 AI 助理平台（60+ 模块）**
 
-面向个人与家庭的自托管 AI 助手平台，以 Docker Compose 安装在用户自己的服务器上，聚合邮件、会议纪要与待办承诺，辅助准备下一步行动。机制上采用 LangChain/LangGraph 编排、四层长期记忆（规则/持久事实/消退事实/历史）与个人日志分层，人工操作界面在需要时按需调用模型。安装器要求 Anthropic 与 DeepSeek 密钥，Gemini 密钥为可选（记忆检索与语义搜索）；托管与连接的服务可能产生费用，软件本体为 AGPL v3 免费开源。
+面向个人与家庭的自托管 AI 助理平台，聚合邮件、会议纪要、待办承诺等个人资料，提供对话简报、邮件草稿审批、语音会话、例行任务与每日简报等功能，共 60+ 构建模块，支持六种语言界面。客户端覆盖浏览器、iOS/Android 及 ESP32-S3 徽章硬件；服务端以引导式安装脚本（install.sh）部署，生成 .env 与 Compose 配置，可运行于 LAN、自有反向代理或 Caddy 托管 HTTPS，并支持 Raspberry Pi（ARM64）多架构镜像。AGPL v3 许可，软件免费，托管与外部服务可能产生费用。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 60+ 功能模块，AGPL v3 自托管平台
-- 四层长期记忆与第一人称分层日志（ADR-415/088）
-- 引导式 install.sh 安装器，生成 .env 与 Compose overlay，支持 --resume/--reconfigure
-- 多架构 Docker 镜像（amd64/arm64），支持 Raspberry Pi
+- 引导式安装器生成 .env、Compose overlay 并验证安装 beyond /ready
+- 邮件/日历/任务/文件等工具可手动操作，不调用模型；AI 调用按需点击触发
+- 支持 Raspberry Pi ARM64 多架构 Docker 镜像
+- 可选 Google Gemini key 用于记忆召回与语义文档检索
 
 ## 适用场景
 
-- 在自家服务器上运行不依赖订阅的私人 AI 助手
-- 会面前汇总项目资料、邮件与既往纪要并标出冲突
-- 管理个人邮件、日历、任务、联系人与智能家居工具
-- 保存长期记忆与个人日志并导出备份
+- 在自家服务器上部署不依赖订阅的私人 AI 助理
+- 对话前汇总项目简报、邮件与会议纪要并标记冲突
+- 通过例行任务、提醒与每日简报管理日程
+- 家庭多设备访问同一自托管助理实例
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `RAG` `语音 Agent` · 领域:Agent 开发
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: This free, open-source, self-hosted AI assistant brings your emails, meeting notes and open commitments into view, 
-> L177: - Four memories, strongest first: the rules and directives you give, always pinned and read whole at every turn; l
+> L21: A complete environment of 60+ building blocks under the free AGPL license, combining an AI that can act for you, ev
+> L88: **Have these ready:** a supported Linux host, Git, Python and Docker Compose; see the installer prerequisites for v
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cfee704daf4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `91dafc93dbaa` · [字段定义](../../DATASET.md)*

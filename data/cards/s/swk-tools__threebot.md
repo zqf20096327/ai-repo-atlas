@@ -2,9 +2,9 @@
 
 ⭐ 149 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/swk-tools/threebot) · [官网](https://threebot.dev/) · 组织维护
 
-**自托管个人 AI 助手应用：在自有订阅或本地模型上运行多 Bot**
+**自托管个人 AI agents 应用：用已有订阅跑本机机器人**
 
-基于 T3 Code 构建的开源自托管个人 AI agents 应用，MIT 许可。每个 Bot 是一个长期运行的 T3 线程，带 Markdown 记忆、定时例程、加密登录保险库、连接的应用、多 Bot 房间与 8 种语言的手机消息端。Bot 使用用户已订阅的 T3 Code 提供商或本地模型，不转售 AI、零加价；每次更新校验 SHA-256，启动失败自动回滚。依赖 Node.js 22.18+ 与 T3 Code（安装器可代为获取）。
+基于 T3 Code 构建的开源、自托管个人 AI agents 应用，MIT 许可。每个 Bot 是一个长期存活的 T3 线程，提供 Markdown 记忆、定时例程（routines）、加密登录 Vault、连接的应用、多 Bot 房间、交互式 HTML 可视化和手机端消息应用（8 种语言）。模型侧不转售 AI：直接使用用户已有的 Claude、Codex、Gemini 等订阅登录或本地模型，声明 $0 加价；每个 Bot 可指定模型并配置限流时的回退链。macOS/Linux 一行脚本安装（自动获取 Node.js），Windows 提供安装包与便携版，也支持源码运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每个 Bot 为可随时查看或接管的 T3 线程，支持子代理与跨机线程组
-- 模型选择器接入 Claude、Codex、Gemini、Ollama 等 T3 Code 提供商
-- 定时例程带回退链，模型耗尽/限流时切换备用模型
-- 一键 Tailscale/Cloudflare Tunnel 远程访问，iOS/Android 伴随应用
+- 每个 Bot 是可随时接管的真实 T3 Code 线程
+- 复用已有 Claude/Codex/Gemini 订阅登录，无需 API key
+- 定时 routines、多 Bot 房间、AES-256-GCM 加密登录 Vault
+- macOS/Linux 一行命令安装，Windows 提供安装包与便携版
 
 ## 适用场景
 
-- 用自己的 AI 订阅在本地运行个人助手
-- 定时例程自动执行每周任务
-- 通过手机消息端与家中机器上的 Bot 对话
+- 用自己的 AI 订阅在本机跑常驻个人助理
+- 设置每日定时执行的自动化 Bot 例程
+- 在手机上通过配套应用随时与 Bot 对话
+- 把已有的 OpenClaw/Hermes agents 迁移导入
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. It is a free, MIT-licensed **G
-> L91: |**Models & pricing**|Bring any T3 Code provider (Claude, Codex, Gemini/Antigravity, Cursor, Grok Build, OpenCode, 
+> L23: **Threebot** is an open-source, self-hosted personal AI agents app built on T3 Code. It is a free, MIT-licensed **G
+> L101: |**Models & pricing**|Bring any T3 Code provider (Claude, Codex, Gemini/Antigravity, Cursor, Grok Build, OpenCode,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `74f0967dedc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c0fa72717f3d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 320 · Python · 推送 2026-12-20 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
 
-**自动汇总 arXiv 上扩散语言模型论文的清单仓库**
+**自动汇总 arXiv 扩散模型 NLP 论文的月度清单**
 
-该仓库按月自动抓取 arXiv 上与扩散模型自然语言处理相关的论文，以表格形式列出日期、标题、cs 类别、摘要与 arXiv 编号链接，并标注 Code 字段（当前条目多为 null）。条目聚焦文本生成、离散扩散、掩码扩散语言模型等主题。README 指向另一仓库 Diffusion-LM-Papers 获取更完整的策展内容。仓库本身不含代码或可运行组件，仅为论文索引。
+该仓库按月自动更新 arXiv 上与扩散语言模型相关的论文列表，表格条目包含日期、标题、arXiv 分类、完整摘要、论文编号与代码链接，覆盖离散扩散、掩码扩散、训练效率、KV 缓存加速等方向。README 未提供安装或运行说明，属于纯文献索引。更精心整理的文章被指引至另一仓库 "Diffusion-LM-Papers"。维护方式为每月更新趋势列表。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 自动按月更新扩散 NLP 论文列表
-- 表格含日期、标题、类别、摘要与 PDF/Code 链接
-- 配套 Diffusion-LM-Papers 仓库提供更完整策展
+- 按月更新 arXiv 扩散 NLP 论文条目
+- 表格含标题、摘要、PDF 编号与代码链接
+- 另有 "Diffusion-LM-Papers" 仓库收录更完整清单
 
 ## 适用场景
 
-- 追踪扩散语言模型的最新研究进展
-- 查找文本生成方向的可引用论文
-- 按月份浏览研究趋势
+- 跟踪扩散语言模型方向的最新论文
+- 按日期浏览该领域的月度研究动态
+- 查找论文是否附带开源代码
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: Monthly Trend
 > L14: |Date|Title|label|Abstract|PDF|Code|
+> L16: |**2026-12-17**|**Joint Discrete Diffusion**|cs.LG, cs.AI, cs.CL|Full Abstract Discrete diffusion language models c
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `db67d70352d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cd03ccd6cb27` · [字段定义](../../DATASET.md)*

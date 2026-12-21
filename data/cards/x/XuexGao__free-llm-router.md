@@ -2,9 +2,9 @@
 
 ⭐ 84 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/XuexGao/free-llm-router) · 个人维护 · 中文 README
 
-**聚合 15 家供应商账号池的 OpenAI/Anthropic 兼容 LLM 网关**
+**把15家供应商账号池聚合成OpenAI/Anthropic兼容网关**
 
-部署在 Cloudflare Workers 上的 LLM 网关：把 15 家供应商的账号池聚合为 OpenAI Chat Completions、Responses 与 Anthropic Messages 三种兼容入口，按 provider/model 前缀路由，含账号池选号、失败换号、凭据自动续期、AES-GCM 加密落盘。附带管理面板（供应商/任务/用量/密钥等 7 个视图）、一键签到与成长任务自动化，以及一个 ChatGPT 式聊天应用。需 Cloudflare 账号（Free 计划）与 Node.js/wrangler 部署；不支持 previous_response_id 等有状态特性。
+部署在 Cloudflare Workers（Free 计划可用）上的 LLM 网关：将 15 家供应商的账号统一为账号池，对外暴露 OpenAI 兼容接口、Responses API 与 Anthropic Messages API，按 provider/model 前缀路由，aggregate 通道按积分最快作废选渠道、失败自动换号。内置 ChatGPT 式聊天应用、子 API Key（限额/IP/模型白名单）、凭据 AES-GCM 加密存储与自动续期，以及供应商签到与成长任务自动化。限制：Responses API 不支持 previous_response_id 与 store，count_tokens 为保守估值。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一 Provider 接口接入 15 家供应商，模型名前缀路由与 aggregate 聚合选路
-- 提供 OpenAI、Responses、Anthropic Messages 三种兼容 API 与 count_tokens 本地估算
-- 子密钥可限制用量、模型、来源 IP（CIDR），仅可调 /v1/*
-- 凭据 AES-GCM 加密存 Durable Object SQLite，每小时 cron 过期前自动续期
+- 聚合 15 家供应商账号池，统一 OpenAI / Anthropic / Responses 三类接口
+- aggregate 路由按积分最快作废选渠道，失败自动换号
+- 子 API Key 支持用量、IP（CIDR）、模型白名单与过期时间限制
+- 凭据 AES-GCM 加密存于 Durable Object SQLite，支持自动续期与签到任务自动化
 
 ## 适用场景
 
-- 为 Claude Code / Codex CLI 等客户端提供统一的免费账号池入口
-- 给团队签发受限子密钥并统计各模型用量
-- 自动化完成多家供应商的签到与成长任务
+- 把 Claude Code / Codex CLI 等客户端接到一个统一入口复用多个免费账号
+- 签发受限子密钥给团队或外部客户端并统计用量
+- 托管一个带多会话与工具调用的自用聊天应用
+- 自动完成各家供应商的签到与成长任务
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: 把多个大模型供应商的账号池，聚合成**一个 OpenAI 兼容的 API**，外加任务自动化
-> L14: - **OpenAI 兼容网关** —— `GET /v1/models`、`POST /v1/chat/completions`，流式与非流式，
-> L26: - **15 家供应商** —— 统一 `Provider` 接口，模型名用 `provider/model` 前缀路由。
+> L3:  多家大模型供应商的账号池，聚合成一个 OpenAI / Anthropic 兼容入口
+> L21: - **OpenAI 兼容网关** —— `GET /v1/models`、`POST /v1/chat/completions`，流式与非流式，
+> L33: - **15 家供应商** —— 统一 `Provider` 接口，模型名用 `provider/model` 前缀路由。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `637d7aa92e1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e44490cc33a6` · [字段定义](../../DATASET.md)*

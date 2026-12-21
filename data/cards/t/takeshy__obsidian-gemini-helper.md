@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/takeshy/obsidian-gemini-helper) · 个人维护
 
-**Obsidian 的 Gemini AI 助手插件：聊天、工作流自动化与 RAG**
+**Obsidian 的 Gemini 插件：笔记库内 AI 聊天、工作流与 RAG 检索**
 
-面向 Obsidian 用户的免费开源插件，接入 Google Gemini API key（免费或付费档位，功能随档位不同）。提供流式 AI 聊天、斜杠命令、@ 引用笔记、Gemini Live 实时语音对话；可视化节点编辑器（24 种节点）做工作流自动化；基于检索增强生成对整个库做语义搜索；支持 OKF 知识源、可复用 Agent 技能、MCP 工具。附带使用量/成本统计、聊天记录加密、AI 改动 diff 回溯与文件夹访问限制。桌面与移动端均可使用。
+面向 Obsidian 用户的开源插件，接入 Google Gemini API 提供流式聊天、语音对话（Gemini Live）、跨笔记库的 RAG 语义检索、24 种节点的可视化工作流构建器，以及可版本化安装的 Agent 技能（内置与外部 llm-hub-skills 仓库）与 MCP 工具支持。支持桌面与移动端；聊天历史与工作流日志可加密，AI 改动有 diff 追踪。使用需自行获取 Gemini API key，免费 key 在 RAG 同步与图像生成等功能上有限制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- AI 聊天：流式响应、文件附件、库内操作、斜杠命令
-- 可视化节点编辑器的多步骤工作流自动化（24 种节点）
-- 基于 RAG 的库内语义搜索与 OKF 知识源加载
+- AI 聊天：流式输出、文件附件、斜杠命令与 @ 文件引用
+- RAG 检索：跨笔记库语义搜索，支持 OKF 开放知识格式包
+- 工作流构建器：可视化节点编辑器，24 种节点类型
 - Gemini Live 实时语音对话与朗读
 
 ## 适用场景
 
-- 在 Obsidian 中直接与笔记内容进行 RAG 问答检索
-- 用可视化节点编辑器自动化多步骤笔记处理任务
-- 通过语音实时对话并让 AI 写入或整理笔记
+- 在 Obsidian 里对整个笔记库做语义搜索问答
+- 用可视化工作流自动化多步笔记处理任务
+- 通过语音与 AI 助手对话并让它写入笔记
+- 为聊天安装可复用的 Agent 技能扩展
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` `语音 Agent` `RAG` · 领域:效率与自动化
+`知识库管理` `RAG` `语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **RAG** powered by Go
 > L17: - **RAG** - Retrieval-Augmented Generation for intelligent search across your vault
-> L15: - **Workflow Builder** - Automate multi-step tasks with visual node editor and 24 node types
+> L50: The AI Chat feature provides an interactive conversation interface with Google Gemini, integrated with your Obsidia
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `6bf0c917efcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b65f407caf4e` · [字段定义](../../DATASET.md)*

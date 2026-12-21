@@ -2,9 +2,9 @@
 
 ⭐ 179 · Python · 推送 2026-12-20 · [GitHub](https://github.com/ljxpython/ai-agent-platform) · [官网](https://ljxpython.github.io/ai-agent-platform-docs/) · 个人维护 · 中文 README
 
-**基于 LangGraph 的企业 AI Agent 平台二开底座**
+**给企业团队基于 LangGraph 二次开发私有 AI Agent 平台的工程底座**
 
-一套可二次开发、用于搭建企业私有 Agent 平台的工程底座：控制面负责鉴权、多租户、模型目录与计费，执行面基于 LangGraph 做图编排、工具/MCP 装配与状态存储，两层以 60 秒委托 JWT 通信。内置上下文防爆、循环拦截、美元预算熔断、Docker 沙箱、HITL 审批、评测打擂（DeepEval）与 MLflow/Langfuse/Loki 全链路追踪。技术栈 FastAPI + Vue 3 + PostgreSQL + Redis，含教学、调研、办公等示例智能体。
+一套面向企业私有化落地的 AI Agent 平台底座，采用控制面与执行面解耦架构：Platform API 负责鉴权、多租户、RBAC、模型目录与网关预算计费，Runtime Service 由 LangGraph 状态机驱动图编排与工具调用。内置评测中心（DeepEval 打擂与门禁）、基于 LightRAG 的知识中台、Docker 沙箱工作区、W3C traceparent 全链路追踪（MLflow/Langfuse/Loki/Prometheus/Grafana），并提供上下文防爆、死循环拦截、预算熔断等运行时护栏。面向需要二次开发与自建平台的业务团队。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 控制面/执行面解耦，60s 委托 JWT 通信
-- 预算上限、LoopDetection、上下文落盘折叠等运行时防护
-- 评测中心支持多图并发打擂与模型裁判（DeepEval）
-- 内置 20+ Skills 与多个参考智能体实现
+- 控制面/执行面解耦，60 秒 Delegation JWT 通信，双层 RBAC 与审计
+- 评测中心支持多图并发打擂、Head-to-Head PK 与模型裁判
+- 运行时护栏：上下文落盘折叠、LoopDetection 拦截、AI 网关按日/周/月预算熔断
+- 内置教学样板、DeerFlow 式调研编码、平台运维助手等智能体与 20+ Skills
 
 ## 适用场景
 
-- 为企业搭建可二次开发的私有 Agent 平台
-- 长耗时调研/编码任务的受控运行与断点恢复
-- 多套 Agent 图的评测打擂与线上会话转 Case
-- 按项目设置模型调用预算与成本看板
+- 为企业内部搭建私有 AI Agent 平台并按业务二次开发
+- 对多个 Agent 图做定时评测与线上会话转 Case 的质量门禁
+- 企业私有文档接入知识库并按项目权限做只读检索
+- 对 Agent 运行做预算管控、全链路追踪与排障
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型评测` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L37: 这个项目是一套**可直接用于二次开发、搭建企业私有 AI Agent 平台**的工程底座。针对上面这些问题，我们在架构上给出了四个直接的回答（详细设计思路见 企业级 Agent 知识库）：
-> L42: - **基于主流开源生态的二开骨架**：基于 `LangGraph / LangChain` 生态，吸收了 `open-swe`、`deepagents` 与 `deer-flow` 的工程做法，预留了清晰的扩展点（自定义图、To
-> L52: |**执行引擎 (`Runtime Service`)**|`apps/runtime-service`|LangGraph 图调度、工具与 MCP 装配、防爆/限流中间件、断点恢复与 SSE 保活推送|Python 3.13+ 
+> L38: 这个项目是一套**可直接用于二次开发、搭建企业私有 AI Agent 平台**的工程底座。针对上面这些问题，我们在架构上给出了四个直接的回答（详细设计思路见 企业级 Agent 知识库）：
+> L41: - **平台治理与 Agent 执行彻底解耦**：控制面（`platform-api`）只管登录鉴权、多租户隔离、模型目录、计费和审计；执行面（`runtime-service`）只管图编排、工具调用和状态保存。两层之间通过 60
+> L53: |**执行引擎 (`Runtime Service`)**|`apps/runtime-service`|LangGraph 图调度、工具与 MCP 装配、防爆/限流中间件、断点恢复与 SSE 保活推送|Python 3.13+ 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `857637bb3b44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `726d95095548` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 222 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**给 AI Agent 记忆写入做运行时投毒防御的安全库**
+**AI agent 记忆投毒的运行时防御库（OWASP ASI06）**
 
-OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）：在 Agent 与其记忆存储之间插入检查层，对每次写入运行检测器（提示注入、密钥/PII 泄漏、受保护键篡改、尺寸异常、自我强化循环）并按 YAML 策略执行 allow/redact/quarantine/block。无 API key、无外部调用、本地运行，中位延迟 62 µs。附带 55 案例基准与框架中立的 AMSB 评分器（amg-bench）。提供 LangChain 中间件及 OpenAI Agents/AutoGen/mem0/CrewAI 集成示例。
+OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防御：在 agent 与其记忆存储之间拦截每次写操作，经检测器管道与声明式策略处理，输出 allow/redact/quarantine/block。检测器覆盖提示注入、敏感信息泄露、受保护键篡改、尺寸异常与自我强化循环；每次决策产生结构化 SecurityEvent，支持快照回滚与 OpenTelemetry 导出。无 API key、无外部调用、本地运行。提供 pip 包及 LangChain/OpenAI Agents/AutoGen/mem0/CrewAI 集成，另附 amg-bench 基准工具。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）：在 Agent
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每次记忆写入经检测器管线 + 声明式 YAML 策略（allow/redact/quarantine/block）
-- 本地运行，无 API key 与网络调用，中位延迟 62 µs
-- SHA-256 基线检测不可变键篡改，SecurityEvent 结构化取证与快照回滚
-- amg-bench 框架中立评分器，可对 mem0/Letta/Zep 等记忆系统评级
+- 拦截 agent 记忆写入的检测器管道（提示注入、PII 泄露、尺寸异常、自我强化循环）
+- YAML 声明式策略映射为 allow/redact/quarantine/block 四种动作
+- 无 API key、无外部调用，本地运行（README 称中位延迟 62 µs）
+- 附 AMSB 基准工具 amg-bench 可为任意记忆系统打分
 
 ## 适用场景
 
-- 为长期记忆 Agent 拦截跨会话存活的记忆投毒攻击
-- 用 amg-bench 给自有记忆栈做韧性评分
-- 按 NIST AI RMF / EU AI Act 做合规映射
-- 通过 OpenTelemetry 导出每次守卫决策到 SIEM
+- 为持久化记忆的 AI agent 加装记忆投毒防御
+- 对接 LangChain/OpenAI Agents/AutoGen/mem0/CrewAI 的现有记忆栈
+- 用 amg-bench 为自有记忆系统评估投毒韧性
+- 输出 SecurityEvent 供 SIEM 关联与取证回滚
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ OWASP 官方 Lab 项目，针对 ASI06（记忆与上下文投毒）：在 Agent
 
 ## 证据(README 行号)
 
+> L9:  🏆 Official OWASP Lab Project · reference implementation for ASI06: Memory &amp; Context Poisoning
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `485b9820b449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `265a02858f22` · [字段定义](../../DATASET.md)*

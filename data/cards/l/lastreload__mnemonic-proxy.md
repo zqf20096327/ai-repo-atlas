@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
-**面向 AI 编码 agent 的上下文管理代理，逐字归档并按需召回**
+**为本地模型上的编码 agent 管理上下文的代理：归档并按需召回**
 
-Mnemonic Proxy 位于编码 agent 与本地模型服务器之间：当提示增长时，将旧的工具输出与推理内容替换为一行回执，原文逐字存入本地 SQLite 归档，并给模型提供 recall 工具按需检索读回；窗口仍满时模型写交接笔记并开启新段。支持在可保存引擎状态的服务器上把状态落盘以实现快速恢复会话。通过 pip 安装，本地运行，无遥测，数据保留在本机。要求 Python ≥3.10、已运行的模型服务器（上下文 ≥16K）与支持工具调用的模型。
+一个位于编码 agent 与本地模型服务器之间的代理：当上下文窗口将满时，旧的工具输出被替换为带 id 的单行回执，原文逐字存入本地 SQLite 归档，模型通过 `recall` 工具搜索并读回。支持的 agent 包括 Claude Code、Codex、opencode 等，模型服务器包括 llama-server、Ollama、LM Studio 等 OpenAI 兼容服务器。仅依赖 Python 3.10+ 标准库，无数据库服务器、向量库、嵌入模型。快速恢复（保存引擎状态）仅限 llama-server 与 Strata 等支持的服务器；搜索按词匹配而非语义。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Mnemonic Proxy 位于编码 agent 与本地模型服务器之间：当提示增�
 
 ## 能力要点
 
-- 旧输出逐字归档到 SQLite，模型经 recall 工具按需读回
-- 可保存引擎状态的服务器上会话从磁盘秒级恢复
-- 自带 check 子命令逐行提示上游配置是否就绪
-- 提供 uvx demo 以脚本化假模型演示归档与召回
+- 逐字归档：旧工具输出不摘要、不丢弃，存入本地 SQLite 文件
+- 代理自行响应 recall 工具调用，模型可搜索并读回原文
+- 支持的服务器上可将引擎状态存盘，长会话秒级恢复
+- 无数据库、向量库、嵌入模型、Docker、GPU、API key 依赖
 
 ## 适用场景
 
-- 让本地小上下文模型支撑数小时的编码 agent 长会话
-- 避免 auto-compaction 导致的摘要退化与重复劳动
-- 需恢复数小时前会话细节（如早期代码块原文）
-- 本机隐私环境下归档 agent 全部上下文
+- 本地小上下文窗口模型上让编码 agent 长时间工作
+- 避免 auto-compaction 摘要导致遗忘细节与重复研究
+- 长会话中断后快速恢复到之前状态
 
 ## 场景标签
 
-`Agent 记忆` `模型网关` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Mnemonic Proxy lets a coding agent work for hours with a local model, even when the model's context window is small
 > L16: Mnemonic Proxy works differently. It sits between your agent and your model server. Old tool outputs leave the
-> L62: The proxy does not run a model itself. It talks to your server.
+> L22: any OpenAI-compatible server) and a coding agent (Claude Code, Codex, opencode, pi, omp, Hermes, DeepSeek Harness, 
+> L75: The proxy does not run a model itself. It talks to your server.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7125b57d6eba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7dd547debaee` · [字段定义](../../DATASET.md)*

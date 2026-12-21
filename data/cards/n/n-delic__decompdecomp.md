@@ -2,15 +2,15 @@
 
 ⭐ 295 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/n-delic/decompdecomp) · [官网](http://decomp.ndelic.com/) · 组织维护
 
-**AI agent 辅助反编译自有游戏为可逐字节重建的 C/C++ 的桌面应用**
+**AI 助手辅助将自有游戏反编译为可逐字节复现的 C/C++ 的桌面应用**
 
-桌面应用：打开用户自有的 ROM/光盘镜像/程序文件，由 helper agent（CLI agent 或任意 API 模型）编写 C/C++，用游戏原版编译器编译，仅当结果与原游戏逐字节一致时才匹配函数；autopilot 先免费匹配简单函数，Deep permuter 用本地重写不消耗 token。导出后得到能重新构建出原游戏的 decomp 工程。支持 N64/PS/PS2/GC/Wii/DS/GBA/Windows PC 等多平台，Linux/Windows/macOS 三端提供安装包，无桌面机器可经 SSH 隧道以浏览器 GUI 运行。不含游戏文件与 Sony SDK。
+面向自有游戏的反编译桌面应用（Linux/Windows/macOS），工作流为：导入 ROM/光盘镜像/程序文件，helper agent 编写 C/C++，用游戏原版编译器构建，仅当结果与原游戏逐字节一致时才判定函数匹配，最终导出可重新构建游戏的 decomp 工程。 autopilot 先免费匹配简单函数，Deep permuter 用本地重写且不消耗 AI token；agent 可选 API 模型或 CLI 工具，也可通过 MCP 接入其他 AI 工具。支持的主机平台覆盖 N64、PS1-PS5、GameCube/Wii、Xbox、DS、GBA 等，专有编译器需在 Setup 中接受其许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以逐字节一致（byte-identical）作为函数匹配判据
-- 支持 Claude Code/Codex/Cursor/Kimi/opencode 等 CLI agent 与 Anthropic/DeepSeek/OpenAI/OpenRouter/本地模型等 API 模型并行工作
-- autopilot 免费匹配简单函数，Deep permuter 本地重写不用 token
-- 通过 MCP 与其他 AI 工具建立连接，可编辑 agent 的提示词模板与工具开关
+- 函数匹配以逐字节一致为判定标准，导出可重建原游戏
+- autopilot 免费匹配简单函数；Deep permuter 本地重写不耗 AI token
+- 支持任意 API 模型或多种 CLI agent，可并行处理不同函数
+- 通过 MCP 可接入其他 AI 工具，含连接 URL 与 token 管理
 
 ## 适用场景
 
-- 把自有的 N64/PS1/PS2 等老游戏反编译为可重建的 C/C++ 工程
-- 同时启动多个 agent 并行匹配不同函数
-- 从 decomp.wtf 迁移旧的反编译项目继续工作
+- 把自己拥有的老游戏反编译为可读且可重建的 C/C++ 工程
+- 多个 AI agent 并行攻坚游戏中的不同函数
+- 在无桌面服务器上通过 SSH 隧道用浏览器操作 GUI
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L10: decompdecomp is an app that decompiles games you own. Helper agents write C or C++, the game's original compiler bu
-> L92: 2. **Start helper agents.** Click **Start agents**. Choose any API model (Anthropic, DeepSeek, OpenRouter, OpenAI, 
+> L94: 3. **Watch the map.** Each square is a function and turns green when it matches. The autopilot matches the easy fun
+> L145: **Connect another AI tool with MCP.** In **Agents & models**, choose **Connect another AI tool with MCP**, select 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1932b348e1c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f0576f12f886` · [字段定义](../../DATASET.md)*

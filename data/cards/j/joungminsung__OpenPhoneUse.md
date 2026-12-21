@@ -1,10 +1,10 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 247 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护
+⭐ 247 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护 · 中文 README
 
-**用 AI 替你在 Android 手机上操作的免 root agent 应用**
+**Android 手机 AI 代理：替你读屏、点按、输入完成手机任务**
 
-免费开源的 Android 应用（Kotlin/Jetpack Compose，MIT 许可），通过无障碍权限读取屏幕并代替用户点击、输入、切换应用，以自然语言完成比价、改设置、设闹钟、下单等任务。可接入 ChatGPT 登录或多家服务的 API key，也可用 OpenAI 兼容服务或手机本地的 Ollama 模型服务器，要求模型支持 tool calling。安全机制：付款与安全变更前强制确认、可随时停止、密码由用户手动输入；无自有服务器与账号。需 Android 11+，通过 GitHub Releases 下载 APK 安装，不上架 Google Play。
+一个开源（MIT）Android 应用，通过无障碍权限读取屏幕内容并代替用户执行点击、输入与切换应用，直到以自然语言下达的任务完成。模型由用户自选：可用 ChatGPT 订阅登录，或填入 OpenAI/Claude/Gemini/Grok 等 API key，也支持本地 Ollama（模型需支持 tool calling）。安装需 Android 11+，仅提供 APK 安装。安全机制包括支付与安全变更前强制确认、屏幕常驻 Stop 按钮、密码由用户自己输入；应用本身无服务器与账号，仅要求无障碍权限。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过无障碍权限操作既有应用，无需 PC、root、ADB 或 Shizuku
-- 支持 ChatGPT/Claude/Gemini/Grok/OpenRouter/Groq 及 OpenAI 兼容 API 与本地 Ollama
-- 付款/删除/发送前确认、Stop 常驻、密码由用户输入
-- Routines 支持按时间/地点/通知/设备/日历触发重复任务
+- 纯手机端运行：无需 PC、root 或 ADB
+- 支付/删除/发送前确认，密码由用户输入，可随时停止
+- Routine 支持按时间、地点、通知、设备或日历事件触发重复任务
+- Skydive 模式可悬浮于任意应用上实时看屏对话操作（非官方，使用未公开的 OpenAI 连接）
 
 ## 适用场景
 
-- 让 AI 在多个购物 App 中比价并汇总结果
-- 为长辈批量调大字体与显示设置
-- 说一句话自动设日落前 30 分钟的闹钟
-- 到达公司自动静音等条件触发例程
+- 用一句话跨多个应用完成比价、查日落并设闹钟等任务
+- 为长辈把手机字号显示调到最大并加粗
+- 按通勤地点或时间自动触发静音等例行操作
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7:  OpenPhoneUse is a free, open-source Android app that lets AI control your phone.
+> L7:  OpenPhoneUse is a free, open-source Android app that lets an AI agent use your phone for you.
 > L8:  Say what you want in plain words. It reads the screen, taps, types and moves between your apps until it is done.
-> L125: OpenPhoneUse is a free, open-source Android app that lets an AI agent operate your phone. You describe a task in p
+> L141: ChatGPT, Claude, Gemini, Grok and services compatible with OpenAI's API, such as OpenRouter and Groq. It can also 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8144233bee9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f3ab22a43eef` · [字段定义](../../DATASET.md)*

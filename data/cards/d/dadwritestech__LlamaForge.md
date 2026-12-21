@@ -2,9 +2,9 @@
 
 ⭐ 136 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dadwritestech/LlamaForge) · [官网](https://dadwritestech.github.io/LlamaForge/) · 个人维护 · 中文 README
 
-**为本地用户管理 llama.cpp 服务的浏览器控制面板**
+**llama.cpp 的浏览器控制面板：管理模型加载与 GPU 显存适配**
 
-以浏览器访问的控制面板驱动官方 llama.cpp 的 llama-server 路由器并代为编辑 models.ini，本身不运行模型。提供模型发现、下载前 VRAM 适配评级、逐模型 llama-server 参数编辑、多模型并行加载、Auto-Forge 实测调参、一键构建/更新 llama.cpp、TTS、Arena 评测与本地 Embers 代理。对 OpenAI/Anthropic 兼容 API，提供 MCP server 与 agent 技能。早期预览阶段，Windows + NVIDIA 是测试最充分的路径。
+面向本地运行 LLM 的用户，LlamaForge 本身不运行模型，而是安装并驱动 llama.cpp 官方的 llama-server 路由，代为编辑其 models.ini。功能覆盖：按 GPU 实测显示模型显存占用并在加载前判断是否装得下、逐模型编辑全部 llama-server 启动参数、一键更新/回滚 llama.cpp 构建、多模型并行加载、Auto-Forge 实测调参、Hugging Face GGUF 下载与适配评级、本地 TTS、盲测 Arena 与本地 Embers agent。后端依赖为零（Python stdlib），通过浏览器使用，可选桌面预览版。早期预览阶段，Windows+NVIDIA 是测试最充分的路径。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 下载前按 GGUF 头对用户 VRAM 给出 FITS/TIGHT/CPU OFFLOAD 适配评级
-- Auto-Forge 在用户 GPU 上实测放置、KV cache 与投机草稿组合，可一键应用/撤销
-- 复用 Ollama 已下载的模型文件，无需重新下载
-- 内置 MCP server 与 npx skills 技能，供编码代理查询/加载模型
+- 加载前按实测显存占用给出模型适配判定（FITS/TIGHT/CPU OFFLOAD）
+- 暴露 llama-server 全部启动参数（当前构建 200+），可保存预设与启动配置
+- Auto-Forge 在本机 GPU 上实测并写入最优配置，支持一键撤销
+- 复用已下载的 Ollama 模型文件，在 llama.cpp 上原位运行，不重新下载
 
 ## 适用场景
 
-- 在浏览器里管理本机 GGUF 模型的加载、卸载与逐模型参数
-- 为 Open WebUI、SillyTavern、Cline 等客户端提供本地 OpenAI 兼容接口
-- 买显卡前用 Can I run it 表格估算模型能否跑起来
-- 让 Claude Code/Codex 通过 MCP 在本地 GPU 上执行任务
+- 在一块或多块 GPU 上挑选并加载合适的 GGUF 模型对话
+- 微调每个模型的 llama-server 参数并对比速度
+- 为 Open WebUI、SillyTavern、Continue 等客户端提供 OpenAI 兼容本地端点
+- 通过 MCP 让 Claude Code 等编码 agent 加载/卸载本地模型
 
 ## 场景标签
 
-`推理引擎` `模型网关` `模型评测` · 领域:Agent 开发
+`聊天机器人` `语音合成` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L35: LlamaForge runs no models itself. It installs and drives llama.cpp's own `llama-server` router and
-> L57: |OpenAI + Anthropic-compatible API|✅, plus one-click Claude Code / Codex / pi.dev config|✅|✅|
-> L86: - **Build / Update**: one-click official llama.cpp builds with rollback, or build from source with flags detected f
+> L95: Anything that speaks the OpenAI API (Open WebUI, SillyTavern, Continue, Cline, Aider, the OpenAI SDKs) works agains
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `a3808a6b5a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `67c1f30f0e79` · [字段定义](../../DATASET.md)*

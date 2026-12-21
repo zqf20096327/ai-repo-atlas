@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
 
-**给运维团队用的 Zabbix API 全量 MCP 服务器**
+**把 Zabbix API 暴露为 256 个 MCP 工具的服务器**
 
-以独立 HTTP 服务运行的开源 MCP 服务器，将整个 Zabbix API 暴露为 256 个工具，支持 Zabbix 5.0–8.0 与多实例连接，供 Claude、ChatGPT、VS Code 等 MCP 客户端调用，可查询主机、确认事件、管理模板等。机制上提供命名令牌与作用域的多令牌认证、OAuth 2.1/bearer、按客户端限流、只读模式、两步写确认、工具过滤以控制上下文规模，附 9090 端口管理门户、使用统计与 PDF 报告。安装依赖 Linux + Python 3.10+，经安装脚本部署 systemd 服务，另有 Docker 部署文档。
+initMAX 维护的独立 HTTP 服务，通过 Model Context Protocol 将全部 Zabbix API（68 个 API 组、241 个工具）及 15 个扩展工具暴露给 AI 客户端，支持 Zabbix 5.0–8.0 与多实例连接。管理门户提供令牌、用户、服务器与审计管理，支持 OAuth 2.1/bearer 认证、只读模式、速率限制、PDF 报告、Prometheus 指标与 OpenTelemetry 导出。通过 install.sh 安装为 systemd 服务或用户模式运行，支持 Docker 部署，运行需 Linux 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 覆盖全部 68 个 Zabbix API 组（241 工具）加 15 个扩展工具（异常检测、容量预测、PDF 报告等）
-- 多服务器与多令牌认证，含 IP 限制、过期与作用域管理
-- 只读模式、两步写审批（action_prepare/confirm）与限流防护
-- 管理门户含为 20 个 AI 客户端生成配置的 Client MCP Wizard
+- 覆盖 68 个 Zabbix API 组（241 工具）加 15 个扩展工具
+- 管理门户（端口 9090）含面向 20 个 AI 客户端的 MCP 配置向导
+- 多令牌认证、作用域、IP 限制与按客户端速率限制
+- 工具过滤与紧凑输出模式以控制 LLM 上下文占用
 
 ## 适用场景
 
-- 让 AI 助手直接查询和操作 Zabbix 监控数据（主机、问题、触发器）
-- 通过只读令牌给团队安全的监控问答入口
-- 用扩展工具做容量预测、异常检测与 PDF 巡检报告
-- 统一管理多个 Zabbix 环境的 AI 接入与审计
+- 用 Claude/VS Code 等 AI 客户端查询主机、确认事件、管理模板
+- 运维团队将 Zabbix 监控操作接入 AI 助手工作流
+- 多套 Zabbix 环境（生产/预发）统一通过一个 MCP 服务器接入
 
 ## 场景标签
 
- · 领域:IT 运维/监控
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L24: **MCP** (Model Context Protocol) is an open standard that lets AI assistants (ChatGPT, Claude, VS Code Copilot, Jet
 > L26: The server runs as a standalone HTTP service. AI clients connect to it over the network.
-> L32: - **Admin web portal** - Full web UI on port 9090 for managing tokens, users, servers, templates, settings, and aud
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `e3e13c8926ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `814e2b33a467` · [字段定义](../../DATASET.md)*

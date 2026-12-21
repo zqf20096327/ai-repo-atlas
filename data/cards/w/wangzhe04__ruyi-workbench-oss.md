@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wangzhe04/ruyi-workbench-oss) · [官网](https://github.com/wangzhe04/ruyi-workbench-oss/releases) · 个人维护 · 中文 README
 
-**给不写代码者的 Windows 本地 AI 工作台，让模型动手办事**
+**给不写代码者用的 Windows 本地 AI 工作台，动手办事可撤销**
 
-clean-room 实现的 Windows 本地 AI 工作台：接 OpenAI 兼容端点、Anthropic Messages 端点或本机 Claude Code / Kimi Code CLI，执行文件读写、脚本、Office 交接与多 Agent 编排。120 个原生工具、8 套工作流模板、10 种节点角色；五档权限、文件检查点可单条撤销或整轮回滚、NDJSON 审计日志。发布包自带 Node 运行时、零 npm 依赖，解压后双击脚本启动，纯离线可用。
+clean-room 实现的 Windows 本地 AI 工作台，通过 OpenAI 兼容端点、Anthropic Messages 端点或本机 Claude Code / Kimi Code 命令行驱动，执行文件读写、脚本运行、Office/桌面操作、多 Agent 编排等任务。提供五档权限与文件检查点撤销、NDJSON 审计日志、管家视角线程管理、定时任务、本地语义检索与可选隐私脱敏。发布包自带 Node 运行时、零 npm 依赖，解压即可运行，支持纯离线使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ clean-room 实现的 Windows 本地 AI 工作台：接 OpenAI 兼容端点、Ant
 
 ## 能力要点
 
-- 120 个原生工具与可选 ACC 组件（108 个桌面/Office 工具，OCR+UIA）
-- 文件检查点支持单条撤销与整轮回滚，NDJSON 审计时间线
-- 8 套多 Agent 模板、10 种节点角色、5 种质量门与可视化画布
-- 支持 OpenAI 兼容 / Anthropic Messages / 本机 Ollama、LM Studio 及 Claude Code、Kimi Code 引擎，跨引擎续接上下文
+- 128 个原生工具 + 可选 ACC 桌面控制组件 108 个工具，三级审批
+- 文件改动检查点、对话回溯与整轮回滚
+- 8 套多 Agent 模板、10 种节点角色，按节点难度指派模型
+- 支持 Ollama / LM Studio 免密钥本机模型与内网端点，纯离线可用
 
 ## 适用场景
 
-- 不写代码地整理文件夹、汇总 Excel/PDF、写周报
-- 内网或离线环境下让模型只连内网端点办事
-- 派一队子代理做带来源的深度调研或代码审计
-- 需要每步文件改动可撤销、有审计记录的自动化
+- 整理文件夹、合并 Excel、OCR 扫描件、写周报等日常办公事务
+- 接内网模型端点，在合规要求下离线处理文档
+- 多 Agent 深度调研、代码审计与技术选型
+- 定时自动整理文件并生成周报素材
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` `工作流自动化` `AI 助手` · 领域:Agent 开发
+`AI 助手` `多智能体` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **如意（Ruyi）** 是一个 clean-room 实现的 Windows 本地 AI 工作台。给它一个能用的模型：Anthropic Messages 或 OpenAI 兼容端点（云端 API、内网 vLLM、本机 Olla
-> L76: - **不写代码的知识工作者**：整理文件夹、合并 Excel、OCR 扫描件、汇总 PDF、写周报、做汇报大纲、按时提醒。精简模式把术语全换成人话，常用的事有一键任务卡。
-> L142: |**引擎：任意模型端点**|OpenAI 兼容端点（Chat Completions 或 Responses API）与 Anthropic Messages 端点（官方或兼容网关），不内置厂商预设；本机 Ollama / L
+> L19: **如意（Ruyi）** 是一个 clean-room 实现的 Windows 本地 AI 工作台。给它一个能用的模型：Anthropic Messages 或 OpenAI 兼容端点（云端 API、内网 vLLM、本机 Olla
+> L149: |**引擎：任意模型端点**|OpenAI 兼容端点（Chat Completions 或 Responses API）与 Anthropic Messages 端点（官方或兼容网关），不内置厂商预设；本机 Ollama / L
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `c81deb1d7a6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `16d77e694ae1` · [字段定义](../../DATASET.md)*

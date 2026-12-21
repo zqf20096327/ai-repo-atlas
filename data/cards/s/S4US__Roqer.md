@@ -2,9 +2,9 @@
 
 ⭐ 240 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/S4US/Roqer) · 个人维护
 
-**Roblox Studio 的 AI 代理：按指令搭建、写脚本并测试**
+**Roblox Studio 开源 AI agent：用你的订阅构建、写脚本并试玩**
 
-面向 Roblox Studio 创作者的桌面端 AI 代理：读取并编辑场景实例、属性与脚本，运行单人/多客户端 playtest、读取输出、截图并分析性能；可选 Blender 建模集成与图像生成（贴图/UI 图标）；支持 Rojo 项目同步到 git。模型接入方式为复用用户已有的 ChatGPT（Codex）、Claude（Claude Code）、Gemini CLI 或任意 OpenAI/Anthropic 兼容端点，本地运行、无需 Roqer 账号。需 Windows（或 Linux+Vinegar）与 Node.js 20，从源码构建。
+面向 Roblox Studio 的开源 AI agent（Electron 桌面应用）：用户下达需求后，agent 读取并编辑实例、属性与脚本，运行 solo 与多客户端试玩、读取输出、截图并做性能分析；可选 Blender 集成建模并上传，支持生成纹理与 UI 图标、R15 角色动画、Rojo 项目文件同步。模型侧复用用户已有的 ChatGPT（Codex）、Claude（Claude Code）、Gemini 订阅或任意 OpenAI/Anthropic 兼容端点；权限从只读到 Full auto 可调，脚本改动以 diff 展示。需 Windows 或 Linux+Vinegar，Node.js 20+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在用户自己的 Roblox 场景中读写实例、属性、脚本并自动 playtest
-- 可选 Blender 集成建模、预览渲染并上传到场景
-- 支持 ChatGPT/Claude/Gemini 订阅及任意 OpenAI/Anthropic 兼容端点（含本地模型）
-- Studio 工具可作为独立 MCP 服务器供 Claude Code/Codex/Cursor 等客户端调用
+- 在用户自己的 place 内读写实例、属性与脚本，脚本变更后拒绝覆盖式编辑
+- solo/多客户端试玩自检，读取服务端与客户端输出并截图
+- 可选 Blender 建模、图像模型生成纹理与 UI 图标、R15 动画生成
+- Studio 工具为独立 MCP server，可被 Claude Code、Cursor 等客户端复用
 
 ## 适用场景
 
-- 用自然语言让代理在 Roblox 场景里搭建地图、模型并编写 Luau 脚本
-- 生成粒子贴图、UI 图标与角色动画并自动测试
-- 将 Studio 工具接入自己的 MCP 客户端工作流
+- 用自然语言让 agent 在我的 Roblox place 里搭场景、写脚本并自动试玩
+- 让 agent 生成武器特效、角色动画等游戏内容
+- 把 Studio 工具接到我自己惯用的 MCP 客户端里使用
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  An open-source AI agent for Roblox Studio.
+> L6:  Tell it what you want, and it builds, scripts, and playtests it in your place,
 > L28: - **Your own model.** ChatGPT through the Codex app, Claude through Claude Code, Gemini through the Antigravity CLI
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `502609a8ada7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b44eefdd5b29` · [字段定义](../../DATASET.md)*

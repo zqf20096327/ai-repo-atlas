@@ -2,9 +2,9 @@
 
 ⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ShounakPatra/Solus) · 个人维护
 
-**面向 Android 用户的100%离线本地 AI 工作室：语音、图像生成与 RAG**
+**全离线 Android AI 工作室：语音、图像生成、NPU 推理与本地 RAG**
 
-以原生 Kotlin + C++ + Rust 构建的 Android 应用（Android 11+，ARM64-v8a），提供离线语音对话（Silero VAD + Whisper STT + TinyVoca TTS）、聊天内 512×512 图像生成、跨 6 种模型格式的多运行时推理（llama.cpp、LiteRT-LM、ONNX Runtime、自研 Rust Candle 核心）、Rust 加速的本地 RAG 文档索引（PDF/DOCX），以及 OpenAI 兼容的本地 API 服务器。模型经应用内 Model Manager 按需下载，无遥测、无账号、全部功能免费。提供签名 APK 与源码构建（Gradle + NDK + CMake）。
+以原生 Kotlin + C++ + Rust 构建的 Android 应用，将多引擎本地 AI 栈打包为一体：llama.cpp（Vulkan GPU + ARM CPU）、LiteRT-LM（Qualcomm Hexagon 与 MediaTek NPU）、ONNX Runtime 与内置 Rust solus_candle 核心，支持 6 种模型格式。功能覆盖免手离线语音（Silero VAD + Whisper + TinyVoca TTS）、聊天内 512×512 图像生成、Rust 加速的文档 RAG、OpenAI 兼容本地 API 服务器。需 Android 11+ 与 arm64-v8a 设备，模型经内置 Model Manager 按需下载。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 离线语音模式：Silero VAD + Whisper + TinyVoca TTS，支持 barge-in 打断与逐词高亮
-- 6 种模型格式（.gguf/.litertlm/.task/.onnx/.safetensors/.tflite）跨 4 个引擎运行，支持 Hexagon/MediaTek NPU 与 Vulkan
-- Rust JNI 引擎本地索引 PDF/DOCX，可选 potion-base-2M 嵌入，含来源引用与 Workspaces
-- OpenAI 兼容本地 API 服务器（/v1/chat/completions、SSE 流式、/v1/embeddings），默认 localhost
+- 6 种模型格式跨 4 个本地推理引擎运行，含 Hexagon/MediaTek NPU 与 Vulkan 加速
+- 免手离线语音模式：Silero VAD + Whisper 转写 + TinyVoca TTS，支持打断
+- 聊天内 512×512 离线图像生成（ONNX 流模型）与 Rust 加速 PDF/DOCX RAG
+- 提供 OpenAI 兼容本地 API 服务器（/v1/chat/completions 等，SSE 流式）
 
 ## 适用场景
 
-- 无网络环境下在手机上运行本地大模型进行对话与语音交互
-- 离线查询手机上的 PDF/DOCX 文档内容
-- 把手机作为局域网内的本地 AI 服务器供 Termux、Obsidian 等工具调用
-- 不依赖云端在聊天中生成 512×512 图片
+- 无网络环境下在手机上运行大模型对话与语音助手
+- 本地索引 PDF/DOCX 文档做离线知识库检索问答
+- 把手机作为局域网内 OpenAI 兼容 API 服务器供其他工具调用
 
 ## 场景标签
 
-`语音 Agent` `图像生成` `文档问答` · 领域:对话与助手
+`语音 Agent` `图像生成` `RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: ### The All-in-One Offline AI Studio for Android.
-> L59: - **🎙️ ChatGPT-Style Hands-Free Offline Voice:** Talk naturally with zero internet. **Silero VAD** listens locally,
-> L63: - **🔌 Free Local OpenAI-Compatible API Server:** Turn your phone into a private local AI server (`/v1/chat/completi
+> L73: Most Android local LLM apps wrap a single runtime in a basic chat list — and lock voice mode or a local API server 
+> L77: - **⚡ Multi-Runtime + Hardware NPU & Vulkan:** Run **6 model formats** (`.gguf`, `.litertlm`, `.task`, `.onnx`, `.s
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e4c6136ae159` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dbbae092655a` · [字段定义](../../DATASET.md)*

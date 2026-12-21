@@ -1,10 +1,10 @@
 # necoz-oss/changelog-bot
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/necoz-oss/changelog-bot) · 个人维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/necoz-oss/changelog-bot) · 组织维护
 
-**为开发者用 Git 历史+LLM 自动生成 changelog 的 CLI 与 GitHub Action**
+**用 AI 从 Git 历史自动生成 changelog 的 CLI 与 GitHub Action**
 
-读取仓库的 commit 历史、PR 标题与 release notes，生成可发布的 changelog 条目，支持以 pull-request、文件写入或 stdout 三种方式交付，可作为 GitHub Action、可复用 workflow 或 CLI 运行。LLM 生成可选：接入 provider 可生成带语气润色的总结；无 API key 时回退到启发式确定性输出，provider 调用失败不阻塞发布。提供 dry-run、--check 漂移校验、版本冲突检测（exit 65）、--audience 受众过滤等机制。项目处于 v0.x 系列，接口可能在不通知的情况下变更。
+读取仓库的 commit 历史、PR 标题与 release notes，生成新的 changelog 条目，输出目的地可选开 PR、写 CHANGELOG.md 或 stdout。LLM 接入为可选项，支持 OpenAI、Anthropic、Gemini、xAI 四个 provider；无 API key 时回落到确定性启发式输出。提供 dry-run、--check 漂移校验、重复版本冲突检测（exit 65）与 --audience 分类过滤。以 npm 包与 GitHub Action 分发，要求 Node.js 22.23.4+ 等特定版本。项目处于 v0.x 阶段，接口可能变更，建议固定版本。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 支持 openai/anthropic/gemini/xai 四个 LLM provider，且可在无 key 时回退到确定性启发式输出
-- 三种交付方式：开 PR、写入 CHANGELOG.md、stdout 输出
-- dry-run 与 --check 漂移校验，冲突时以 exit code 65 失败而不覆盖
-- --audience user 过滤出面向用户的变更类别
+- 结合 commit 历史、PR 标题与 release notes 生成 changelog 条目
+- 可选接入 OpenAI/Anthropic/Gemini/xAI，无 key 时使用确定性启发式回落
+- 提供 dry-run、--check 一致性校验与版本冲突检测（exit code 65）
+- 支持 pull-request、file、stdout 三种输出目的地与 audience 过滤
 
 ## 适用场景
 
-- 在 CI 发布流程中自动生成并提交 changelog PR
-- 无 API key 环境下用确定性输出维护 CHANGELOG.md
-- 发布前 dry-run 预览并校验已提交的 changelog 是否过期
+- 在 CI 中随发布流程自动生成 changelog 并开 PR
+- 本地预览某次发布的 changelog 内容再决定是否写入
+- 用 --check 校验仓库中 CHANGELOG 是否与提交内容一致
 
 ## 场景标签
 
- · 领域:开发者工具/DevOps 自动化
+ · 领域:开发者工具/发布自动化
 
 ## 证据(README 行号)
 
 > L7: `@nyaomaru/changelog-bot` 🤖 turns your Git history and release notes into a polished changelog entry (and optional P
-> L13: - **Automated storytelling:** Combines commit history, PR titles, and release notes to produce human-ready changelo
+> L14: - **LLM superpowers (optional):** Connect OpenAI or Anthropic for tone-aware summaries or skip API keys entirely an
 > L77: |`--provider`|LLM provider (`openai`, `anthropic`, `gemini`, or `xai`)|`openai`|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0af134ed0bbc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `43bb95686e64` · [字段定义](../../DATASET.md)*

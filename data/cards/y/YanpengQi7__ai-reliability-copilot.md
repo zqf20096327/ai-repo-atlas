@@ -2,9 +2,9 @@
 
 ⭐ 74 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/YanpengQi7/ai-reliability-copilot) · [官网](https://ai-reliability-copilot.vercel.app) · 个人维护 · 中文 README
 
-**给 on-call/SRE 的事件调查副驾：粘贴告警返回带引证诊断**
+**给 on-call/SRE 的取证式事故诊断副驾：输出带引用的处置报告**
 
-面向生产事故响应的只读 Agent 工具：输入告警、日志、指标或 on-call 笔记，自动收集 metrics/logs/deploys/runbooks 证据，输出含严重级、排序假设、引证依据、缓解与回滚方案、复盘草稿等 9 个部分的结构化报告，每条结论链接到证据。提供 Web 应用、CLI 与 MCP 服务器三种入口；提示词变更通过多轮盲评的 LLM 评测管道度量（5 场景 × 中英 × 重复运行），并记录不确定性与失败案例。需 Node.js 22+，可配置 Supabase 获得持久化。
+面向生产事故响应的应用：粘贴告警后，只读 agent 采集指标、日志、部署历史与 runbook，生成包含严重度判定、3–5 条带引用的根因假设、带回滚方案的缓解步骤、复盘草稿与后续事项的 9 段结构化报告。默认用内置 fixture 数据，自托管可接 Prometheus/Loki，部署历史尚未接实时源。提供 Web（Next.js）、CLI 与 MCP 三种入口，导出为 Markdown/JSON，凭证模式在浏览器端先脱敏再送模型。提示词改动用 5 场景×双语×3 次重复的 LLM 评审回归度量。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 只读 Agent 收集 metrics/logs/deploys/runbooks 并输出带引证的 9 段结构化诊断
-- 提示词变更用重复盲评（LLM judge + 5 维评分）度量，报告 mean ± std
-- 证据工作区支持缺失/冲突引用审计与凭据自动脱敏
-- Web/CLI/MCP 三种使用方式，报告可导出 Markdown/JSON
+- 只读采集证据，事实性声明须引用已记录证据，报告保留矛盾/缺失引用标记
+- 9 段输出 schema 由 Zod 强约束，含 SEV1/2/3 严重度规则与逐步回滚要求
+- 浏览器端凭证检测与脱敏，导出默认排除证据原文
+- 重复实验评测：3 次重复显示提示词版本间差异在噪声范围内
 
 ## 适用场景
 
-- on-call 收到告警后快速获得带证据的根因假设与缓解步骤
-- 事故响应中分配 owner 并跟踪调查、缓解、后续动作
-- 以 MCP 工具形式接入现有 AI 客户端查询 runbook 与历史事故
-- 对提示词改动做可复现的回归评测
+- 值班时粘贴告警，快速获得带证据引用的诊断与缓解步骤
+- 自托管后连接自有 Prometheus/Loki 做真实事故排查
+- 导入本地日志/告警文件（最多 5 个）做离线证据分析
+- 回放保存的 agent 运行并对比提示词版本效果
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: Paste an alert. A read-only agent pulls metrics, logs, deploys and runbooks, then returns a cited diagnosis, a sever
-> L15: Give it an incident, alert, logs, metrics, or on-call notes. It produces a structured response with severity, ranke
-> L69: - **AI SDK** with `streamObject` + Zod schema for guaranteed structured output
+> L9: Paste an alert. A read-only agent gathers evidence, then returns a cited diagnosis, a severity call, mitigations wit
+> L17: Give it an incident, alert, logs, metrics, or on-call notes. It produces a structured response with severity, ranke
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `96165b50e6fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ff906c823c2c` · [字段定义](../../DATASET.md)*

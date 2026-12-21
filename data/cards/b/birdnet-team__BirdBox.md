@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/birdnet-team/BirdBox) · [官网](https://birdnet-team.github.io/BirdBox/) · 组织维护
 
-**给声学研究者：用目标检测模型识别音频中的鸟鸣**
+**研究者用深度学习检测音频录音中鸟类的鸣叫**
 
-BirdBox 是一个用深度学习检测并评估音频录音中鸟鸣的系统：将频谱图作为图像输入，用 YOLO 目标检测模型在时间与频率维度上定位鸟类发声。以 pip 包发布（Python 3.12），提供 CLI（birdbox-detect）、API 与浏览器端 Demo，Demo 在本地设备运行模型、无需上传。项目仍处于活跃开发阶段，性能可能变化。代码 MIT 许可，项目整体 AGPL-3.0。
+BirdBox 提供在音频录音中检测与评估鸟鸣的深度学习系统：将频谱图图像输入实时检测 transformer（DEIM-D-FINE），在时间与频率维度识别并定位鸟的发声。模型 Just-Bird-N 体积小，可在桌面与浏览器 demo 中运行。通过 pip 安装，提供 CLI 命令 birdbox-detect，模型首次使用时下载并按 release 附带的 SHA256SUMS.txt 校验；代码 MIT、模型权重 Apache-2.0。项目仍在开发中，性能可能变化。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ BirdBox 是一个用深度学习检测并评估音频录音中鸟鸣的系统：
 
 ## 能力要点
 
-- 基于 YOLO 在频谱图上检测并定位鸟鸣（时间/频率）
-- pip 安装，提供 CLI 与 API
-- 浏览器端 Demo 在本地设备运行模型，无需上传
-- 提供多模型及对应指标列表
+- 目标检测模型在频谱图上识别并定位鸟鸣（时间+频率）
+- 提供 CLI 命令与 ONNX 格式模型导出
+- 浏览器 demo 本地运行模型，无需安装与上传
+- 模型下载附带 SHA256SUMS.txt 校验
 
 ## 适用场景
 
-- 对野外录音进行鸟鸣检测分析
-- 生态声学研究中定位鸟类发声的时间与频段
-- 在浏览器中试用模型并导出检测框
+- 对野外录音进行鸟类鸣叫检测
+- 开展生物声学分析与科研并引用本工具
+- 浏览器中直接试听并标注检测结果导出
 
 ## 场景标签
 
-`目标检测` `科研工具` · 领域:学习与行业
+`科研工具` `目标检测` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: BirdBox is a comprehensive system for detecting and evaluating bird calls in audio recordings using deep learning. I
-> L11: ⚠️ **Note**: This project is still under active development. Performance may vary.
+> L4:  Deep Learning Bird Call Detection & Evaluation System
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23a85acc14b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f7853ae56699` · [字段定义](../../DATASET.md)*

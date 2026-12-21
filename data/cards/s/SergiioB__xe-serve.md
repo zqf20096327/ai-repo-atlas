@@ -2,9 +2,9 @@
 
 ⭐ 142 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/SergiioB/xe-serve) · 个人维护
 
-**面向 Intel Arc Battlemage GPU 的 C++20 LLM 推理引擎**
+**面向 Intel Arc Battlemage GPU 的 C++ LLM 推理引擎**
 
-基于 Intel Level-Zero 构建的独立 C++20 LLM 推理引擎，面向 Linux 上的 Intel Arc Battlemage 独立显卡（B570/B580/Pro B50/B60/B65/B65 Super/B70）。直接读取 Hugging Face 公开 EXL3 权重并支持 XeBit 量化档位，覆盖 10 个模型架构与多模态；提供 OpenAI Chat、Anthropic Messages、OpenAI Responses 三种兼容 API 供编码 agent 接入。以预编译二进制、安装脚本或 Docker 镜像分发，无需 oneAPI/SYCL/Python/PyTorch；不支持 Windows、iGPU 与非 Battlemage GPU，需另用其关联运行时。
+基于 Intel Level-Zero 的 C++20 独立 LLM 推理引擎，针对 Linux 下的 Intel Arc Battlemage 独显（B570/B580/Pro B50/B60/B65/B65 Super/B70）预编译 Xe2 kernel。直接读取 Hugging Face 的 EXL3 (mul1) 检查点，支持 10 个模型架构、多模态、视觉、LoRA 与多种无损投机解码路径；对外提供 OpenAI Chat、Anthropic Messages、OpenAI Responses 三种 API，并可将本地服务直接接入 claude/codex 等编码 agent。通过 VRAM→RAM→NVMe 三级 MoE 流式加载支持 16 GB 内存 PC 与多卡。不依赖 oneAPI/SYCL/Python/PyTorch。
 
 ## 筛选速览
 
@@ -14,26 +14,27 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- C++20 二进制 + AOT kernel 包，无需 oneAPI/SYCL/Python/PyTorch
-- 原生 EXL3 与 XeBit 量化，直接读取 Hugging Face 公开权重
-- 三级 VRAM→RAM→NVMe MoE 流式加载，支持 16 GB 内存 PC 与异构多卡
-- 提供 OpenAI/Anthropic/Responses 三种兼容 API 与 agent 一键接入命令
+- 原生加载 Hugging Face EXL3 (mul1) 检查点，覆盖 9 个 EXL3 模型家族，无需离线权重转换
+- 纯 C++20 二进制 + 预编译 AOT kernel 包，无需 oneAPI/SYCL/Python/PyTorch
+- VRAM→RAM→O_DIRECT NVMe 三级 MoE 流式与 NVMe prefix-cache 溢出，适配 10–32 GB 显存与 16 GB 内存 PC
+- 提供 OpenAI Chat / Anthropic Messages / OpenAI Responses 三种 API，可用 xe-serve agent 接入编码 agent
 
 ## 适用场景
 
-- 在 Intel Arc B580/B65 等卡上本地跑大模型推理服务
-- 为 Claude Code/Codex 等编码 agent 提供本地模型 API 后端
-- 在 16 GB 内存 PC 上通过 NVMe 卸载运行 MoE 大模型
+- 在 Intel Arc Battlemage 显卡上本地运行量化 LLM 并以 OpenAI 兼容 API 提供服务
+- 给 claude/codex/opencode 等编码 agent 接入本地模型后端
+- 在 16 GB 内存、10–16 GB 显存的 PC 上通过 MoE 流式运行较大模型
+- 多卡 Arc 机器上用 TP/PP 并行服务超大参数模型
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b66b1a3b9689` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b1aba7f10de4` · [字段定义](../../DATASET.md)*

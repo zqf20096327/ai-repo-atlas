@@ -2,9 +2,9 @@
 
 ⭐ 210 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
-**给 AI 编码代理的代码索引 MCP 服务器，减少上下文 token 消耗**
+**为 AI 编码代理提供代码索引的 MCP 服务器，减少重复读取**
 
-MCP 服务器形态的代码智能工具：对代码库一次性构建跨语言依赖图并增量更新，通过 MCP 暴露 182 个工具供 Claude Code、Cursor 等代理查询，替代反复读文件的上下文消耗。支持 81 种语言、91 个框架集成，提供变更影响分析、决策记录检索、跨会话记忆与 Markdown 知识库（Obsidian/Logseq）同图索引；另附可选 Electron 桌面应用，含 GPU 图谱浏览器与 MCP 客户端一键接入。代码保持在本地运行，MIT 许可。
+trace-mcp 对代码库一次性构建跨语言依赖图（91 个框架集成、81 种语言、182 个工具），通过 MCP 提供给 Claude Code、Cursor 等 AI 编码代理，代理以预计算结构替代反复读取文件。README 称在 60 个开源 PR 上评审输入 token 从 13,595 降至 3,291。同一引擎也可索引 Obsidian/Logseq/纯 MD 知识库。提供 npm CLI 与可选 Electron 桌面应用（GPU 图浏览器），代码保持本地，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MCP 服务器形态的代码智能工具：对代码库一次性构建跨语言�
 
 ## 能力要点
 
-- 构建框架感知的跨语言依赖图，经 MCP 提供 182 个工具
-- 官方基准：60 个 PR 中位输入 token 从 13,595 降至 3,291
-- 决策知识图谱与代码符号关联，支持跨会话恢复上下文
-- 可选 Electron 桌面应用，GPU 图谱浏览器与多客户端一键接线
+- 通过 MCP 向 AI 编码代理提供框架感知的代码依赖图
+- 182 个工具：变更影响、决策记忆、跨会话检索、请求流追踪等
+- 同一引擎可索引 Obsidian/Logseq/纯 MD 知识库并纳入同一图
+- 可选 Electron 桌面应用含 GPU 图形浏览器与一键接入 20+ MCP 客户端
 
 ## 适用场景
 
-- 让编码代理审查 PR 时减少重复读文件和 token 开销
-- 查询修改某个模型/符号会影响哪些文件与服务
-- 把 Obsidian/Logseq 笔记与代码放进同一个图谱查询
-- 在桌面端可视化浏览大型代码库的依赖结构
+- 降低 AI 编码代理长会话中的 token 消耗与延迟
+- 评审 PR 前获取变更影响范围与相关架构决策
+- 让代理直接解析框架关联（如 Laravel 控制器到 Vue 页面）
+- 将代码与 markdown 笔记库统一索引进一张图供代理查询
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ MCP 服务器形态的代码智能工具：对代码库一次性构建跨语言�
 
 ## 证据(README 行号)
 
+> L1: trace-mcp indexes what your agent keeps re-reading, and serves the answer instead. Context to review one pull reques
 > L17: npm install -g trace-mcp   # MCP server, no app
 > L81: trace-mcp builds a **cross-language dependency graph** from your source code and exposes it through the Model Conte
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `d9fae508287f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `229ca6e708ad` · [字段定义](../../DATASET.md)*

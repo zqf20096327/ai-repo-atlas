@@ -2,9 +2,9 @@
 
 ⭐ 73 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
-**为 Claude Code/Codex 等 agent 提供任务编排的 CLI**
+**为 Claude Code/Codex 等编程 agent 提供并行任务编排与可恢复运行记录**
 
-一个面向编码 agent 的编排工具：把一个目标拆分为可并行的子任务线，调用用户已安装并登录的 agent CLI（默认 claude，可选 codex/opencode）执行，逐线监控结果，最后合并为一份报告。运行状态落盘在 ~/.teamlead/state，进程被杀后可按记录恢复。同一引擎以 teamlead CLI、MCP 服务器和 DeepSeek Harness 插件三种形式提供。零运行时依赖，不存储任何 API key，复用子 agent CLI 自身的登录态；提供 --max-calls/--max-tokens/--deadline 三类开销与时长上限。
+一个面向编程 agent 的调度层 CLI：将一个目标拆分为可并行的子任务线，调用用户已登录的 agent CLI（默认 claude，可选 codex/opencode）执行，校验产物并合并为一份报告。状态落盘于 ~/.teamlead/state，进程被杀后可从记录的 plan 恢复；提供 --max-calls/--max-tokens/--deadline 三个开销上限，MCP server 形式可注册到 Codex/Claude Code 宿主，另提供 DeepSeek Harness 插件。要求 Node ≥ 22.15，零运行时依赖，不存储任何 key，复用子 agent 自身登录态。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一个目标拆分为并行子任务线并合并为单一报告
-- 状态落盘支持进程中断后 resume 续跑
-- 以 CLI、MCP server、DeepSeek Harness 插件三种形态分发
-- --max-calls/--max-tokens/--deadline 三重开销上限，且 resume 只能收紧不能放宽
+- 一个目标拆分为并行子任务线，产物校验后合并为单一报告
+- 状态落盘支持 resume：宿主重启或进程被杀后从同一 plan 继续
+- 同一引擎提供 CLI、MCP server 与 DeepSeek Harness 插件三种形态
+- --agent-command 自定义后端：Gemini CLI、Qwen Code、aider 等按 stdin/stdout 规则接入
 
 ## 适用场景
 
-- 把一个开发目标拆成多条子任务并行交给已登录的 agent CLI 执行
-- 进程或主机重启后从磁盘记录恢复未完成的运行
-- 通过 MCP 把编排能力接入 Codex/Claude Code 主机
-- 通过 --agent-command 接入 Gemini CLI、Qwen Code、aider 等其他 agent
+- 把一个开发目标拆给多个编程 agent 会话并行执行
+- 长时间任务中断后从磁盘记录恢复继续运行
+- 为 Codex/Claude Code 注册 MCP 服务与自动派发规则
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A team lead for Codex, Claude Code and other coding agents: one goal becomes parallel task lines, verified artifacts
 > L7: The same engine ships as the `teamlead` CLI, an MCP server and a DeepSeek Harness plugin. Your agent understands and
-> L45: 2. It runs them with an agent CLI you already installed and logged in (default `claude`, or `--backend codex` / `--
+> L44: 1. It reads the working directory and splits the goal into subtasks that can run at the same time.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `711bcb7bf21f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d5463317cb56` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · Dockerfile · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/b-data/jupyterlab-python-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/python/docker-stack) · 组织维护
 
-**多架构 GPU 加速 JupyterLab Python Docker 镜像集**
+**多架构 JupyterLab Python Docker 镜像：开箱即用的数据科学环境**
 
-提供 linux/amd64 与 linux/arm64/v8 双架构的 JupyterLab Python Docker 镜像，含 base 与 scipy 两条构建链；镜像内预装 code-server、Git、Neovim、Pandoc、Quarto、TinyTeX、Zsh 等工具，并预配置数十个 code-server 扩展。README 说明通过 docker build 自行构建或从 GitLab Container Registry 拉取运行，另支持 Podman rootless 模式。另有基于 CUDA 的变体提供 GPU 加速。Python ≥3.10.5 的镜像标记为稳定。
+b-data 维护的多架构（linux/amd64、linux/arm64/v8）JupyterLab Python Docker 镜像集合，含 base 与 scipy 两个构建链。镜像内预装 JupyterLab、code-server（浏览器版 Code-OSS）、Git/Git LFS、Neovim、Pandoc、Quarto、TinyTeX 与 Zsh，并为 code-server 预配置约 20 个扩展；通过多个 subtag 变体提供 root 运行、devtools、docker CLI 等组合。需先安装 Docker，支持自建镜像或直接拉取 GitLab Container Registry 运行，另支持 Podman rootless 模式。GPU 加速版本在单独的 CUDA-based 镜像栈中提供。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 多架构镜像：linux/amd64 与 linux/arm64/v8（支持 Apple M 系列）
-- 镜像内集成 JupyterLab 与浏览器版 Code-OSS（code-server）
-- 提供 CUDA-based GPU 加速镜像变体
-- 支持 Podman rootless 运行及多个功能子标签（devtools/docker/root）
+- 多架构镜像：linux/amd64 与 linux/arm64/v8，可运行于 Apple M 系列（Docker Desktop）
+- 镜像内同时提供 JupyterLab 与浏览器版 code-server 双 IDE
+- base/scipy 构建链，scipy 版额外含 Quarto 与 TinyTeX
+- 多 subtag 变体：root、devtools、docker CLI（buildx/compose 等）
 
 ## 适用场景
 
-- 搭建开箱即用的 Python 数据科学 JupyterLab 环境
-- 在 Apple M 系列/arm64 机器上运行容器化开发环境
-- 需要 GPU 加速的 JupyterLab 工作负载
-- 需要 JupyterLab 与 code-server 双 IDE 的容器环境
+- 快速启动一个预配置好的 Python/JupyterLab 数据科学容器环境
+- 在 Apple Silicon（arm64）机器上运行 JupyterLab 开发环境
+- 需要浏览器内 VS Code（code-server）配合 Notebook 的开发场景
+- 在容器内构建/测试 Docker 镜像（docker subtag 变体）
 
 ## 场景标签
 
- · 领域:开发工具/容器化环境
+ · 领域:开发环境/容器化工具
 
 ## 证据(README 行号)
 
-> L6: # JupyterLab Python docker stack
-> L8: Multi-arch (`linux/amd64`, `linux/arm64/v8`) docker images:
-> L26: * **JupyterLab**: A web-based interactive development environment for Jupyter
-> L270:  :information_source: CUDA-based images use Ubuntu.
+> L3: |See the CUDA-based JupyterLab Python docker stack for GPU accelerated docker images.|
+> L266: 1. Multi-arch: `linux/amd64`, `linux/arm64/v8`
+> L275: 1. Just Python – no Conda /
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `378f5272753c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `d211d4d0c01e` · [字段定义](../../DATASET.md)*

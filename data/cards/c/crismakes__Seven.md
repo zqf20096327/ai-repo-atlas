@@ -2,9 +2,9 @@
 
 ⭐ 121 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/crismakes/Seven) · [官网](https://appseven.top/) · 个人维护 · 中文 README
 
-**macOS 菜单栏工具：AI 翻译、截图标注与本机 OCR**
+**原生 macOS 菜单栏工具：AI 翻译、截图标注与本机 OCR**
 
-原生 macOS 菜单栏应用，整合划词/输入/截图翻译、原位翻译覆盖与替换、区域与窗口截图、无损标注、最长 60,000 像素的滚动长截图、悬浮钉图、截图历史与敏感信息打码。OCR 默认由 Apple Vision 离线完成，翻译可在 Apple Translation、有道、Google 及 OpenAI/Claude/Gemini/DeepSeek 等兼容端点间切换。需 macOS 14+，要求辅助功能与屏幕录制权限；提供 Homebrew、dmg/zip 安装包及 Xcode 源码构建路径。
+面向 macOS 14+（Apple Silicon 与 Intel）的菜单栏效率工具，将选区/输入/截图翻译、Translate & Replace、区域与滚动截图、录屏、悬浮钉图、取色器与本机 OCR 集成于一体。翻译内置 Apple Translation、有道、Google 与离线英中词典，并支持接入 OpenAI、Claude、Gemini、DeepSeek 等兼容 API 与自定义提示词；OCR 默认离线运行于本机（Apple Vision），可选接视觉模型重识别。提供 seven:// URL scheme 及 PopClip、Raycast、快捷指令集成，含隐私策略声明与源码构建指南。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 划词、输入面板与截图三种翻译方式，支持原位覆盖与替换
-- Apple Vision 离线 OCR，可选切换 AI 视觉模型按需识别
-- 滚动长截图拼接（上限 60,000 像素）与非破坏性标注
-- seven:// URL scheme 与 PopClip/Raycast/快捷指令集成
+- 选区、输入面板与截图三种翻译入口，支持 Translate & Replace 一键替换
+- Apple Vision 离线 OCR，多栏排版自动排序，可选视觉模型重识别
+- 滚动截图最长 60,000 像素，录屏输出 MP4/GIF
+- seven:// URL scheme 与 PopClip、Raycast、快捷指令集成
 
 ## 适用场景
 
-- 在任何应用里划词或截屏翻译外文内容
-- 截取长页面并加标注后发送给他人
-- 提取图片中的文字或翻译截图字幕
-- 把截图钉在桌面参照或直接交给其他应用/AI Agent
+- 阅读外文网页或聊天时快捷划词翻译并回填原文位置
+- 截图后标注步骤、遮盖敏感信息并贴在屏幕上层参考
+- 从图片或字幕中离线提取文字送入翻译
+- 通过 URL scheme 把翻译/OCR 接入自己的快捷指令工作流
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  A native macOS menu bar utility for AI translation, screenshot annotation, and on-device OCR.
-> L33: - **Multiple services, AI prompts, and history** — Built-in Apple Translation, Youdao, Google, and a downloadable o
+> L33: - **Multiple services, AI prompts, and history** — Apple Translation, Youdao, Google, and an offline English–Chines
+> L75: - **On-device OCR and smart layout** — Apple Vision recognizes text offline, no internet needed. Select text direct
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fbc51da5e7f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3b1059234a1f` · [字段定义](../../DATASET.md)*

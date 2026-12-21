@@ -1,36 +1,36 @@
 # hyeonsang010716/OpenDocKit
 
-⭐ 139 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护
+⭐ 139 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hyeonsang010716/OpenDocKit) · [官网](https://pypi.org/project/opendockit/) · 个人维护 · 中文 README
 
-**把 PDF/Office/HWP 等文档转成 LLM 可用 Markdown 的 Python 库**
+**把 PDF/Office/HWP 等文档转成 LLM 可用的 Markdown 的 Python 库**
 
-提供单一 Python 函数将 PDF、DOCX、PPTX、XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片转为 Markdown，保留合并单元格、多栏、脚注、公式等结构，并按内容而非扩展名检测格式。支持 chunk 切分与大纲输出，可接入 LangChain/LlamaIndex 加载器、MCP server、Dify 插件等；图片与扫描页可调用 OpenAI/Anthropic/Gemini 视觉模型描述或转录。无需 GPU 与模型下载，MIT 许可；Windows 上旧解析器对超长嵌套 HTML/邮件内容可能丢失并告警。
+单函数式 Python 文档转换库：读取 PDF、DOCX/PPTX/XLSX、HWP/HWPX、ODF、RTF、EPUB、HTML、邮件与图片，输出结构化 Markdown，保留合并单元格、多栏、脚注、公式（转 LaTeX）等结构。自带 LangChain/LlamaIndex/LightRAG 加载器、MCP server、CLI 与 Dify/Open WebUI 插件。纯规则解析，离线且确定性，无 GPU、无模型下载；可选接入视觉模型做图片描述与 PDF 表格/标题校正。IsolatedConverter 在独立 worker 进程中限内存与时间运行。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从零实现的 HWP 5.x 解析器，针对韩文公文表格与 CP949 编码
-- 内容检测格式并给出警告，隔离 worker 进程限制内存与时间
-- 图片可由 OpenAI/Claude/Gemini 视觉模型描述或仅转录
-- 提供 LangChain/LlamaIndex 加载器、MCP server、Dify/Open WebUI/Hermes/Claude Code/OpenClaw 插件
+- 从零实现的 HWP 5.x/HWPX 解析器与 CP949 检测，面向韩式公文表格
+- 按内容而非扩展名检测格式，对不可信上传有 zip 炸弹与资源上限防护
+- chunks()/outline() 按页/幻灯片/表切分并带标题路径，供嵌入与检索
+- 可选视觉模型：图片描述、扫描页转录、PDF 表格与标题校正（错误校正会被丢弃）
 
 ## 适用场景
 
-- 批量把韩文 HWP 报告和 Excel 转成 Markdown 供 LLM 检索
-- 为 RAG 流水线按标题切块并保留表格表头
-- 在 Dify 工作流中接入 HWP/HWPX 文件转换工具
-- 让 Claude/Cursor 等 agent 通过 MCP 读取本地文档
+- 把韩文 HWP 报告和旧 Office 文档批量转成 Markdown 入知识库
+- 给 LangChain/LlamaIndex 管道提供按页带元数据的文档加载器
+- 通过 MCP server 让 Claude、Cursor 等 agent 读取本地文档
+- RAG 检索前按标题与表格边界做语义切分
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3:  Turn any document into clean, LLM-ready Markdown.
 > L50: - **At home in Python.** One `pip install` and one function. There are loaders for LangChain, LlamaIndex and
-> L175: opendockit-mcp --root ~/Documents     # MCP server: Claude, Cursor and other agents read your documents as Markdow
+> L62: pip install opendockit                # conversion only — never touches the network
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `03aa1d16256b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `0505f32e638d` · [字段定义](../../DATASET.md)*

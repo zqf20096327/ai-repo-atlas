@@ -2,9 +2,9 @@
 
 ⭐ 230 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/FatemehTarashi/awesome-tda) · 个人维护
 
-**拓扑数据分析(TDA)资源清单：工具、论文、书籍与教程**
+**拓扑数据分析（TDA）资源导航清单：工具、论文与教程**
 
-一个策展性质的 TDA 资源清单，收录跨 C++/Go/Haskell/Java/Julia/Matlab/Python 的持久同调与 Mapper 库，以及理论算法、书籍、文章、课程和教程链接。开头提供按使用场景（GPU 加速、时间序列、多参数、拓扑深度学习）选择库的快速指南和库对比矩阵，标注各库的语言、能力与 GPU/自动微分支持，读者按条目自行跳转使用。
+收录拓扑数据分析领域的工具、库、论文、书籍、课程与教程链接，按理论（算法/书籍/文章/课程）与实现（C++/Go/Haskell/Java/Julia/Matlab/Python 框架库）分类组织。开头提供快速选型指南和各语言/接口/能力对比矩阵，覆盖持久同调、Mapper、多参数持久同调、拓扑深度学习等方向；通过 issue 和 PR 接受社区补充条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按场景给出选库快速指南（通用/GPU/多参数/Mapper/拓扑深度学习）
-- 含 Python/C++/PyTorch 的库对比矩阵，标注 GPU 与自动微分支持
-- 收录 7 种编程语言的 TDA 工具与库
-- 覆盖书籍、文章、课程、教程等学习资源
+- 按语言（C++/Python/Julia/Java 等）组织的 TDA 库目录
+- 附库选型对比矩阵（语言/能力/GPU 与自动微分支持）
+- 覆盖持久同调、Mapper、多参数 PH、拓扑深度学习等方向
+- 收录书籍、论文、课程与视频教程链接
 
 ## 适用场景
 
-- 为拓扑数据分析项目挑选合适的持久同调库
-- 查找 TDA 入门教程与课程资料
-- 了解多参数持久同调或拓扑深度学习的可用工具
+- 为点云/时序/图像数据选合适的持久同调计算库
+- 查找 TDA 入门教程与系统课程资料
+- 按方向（如拓扑深度学习）检索相关文献与工具
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome TDA Awesome
 > L3: A curated list of Topological Data Analysis (TDA) tools, libraries, papers, and learning resources.
-> L9: - **General-purpose Persistent Homology & filtrations (Python / C++):** GUDHI or Ripser.py
+> L30: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6f85c1472d1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8a1c3c0ddcae` · [字段定义](../../DATASET.md)*

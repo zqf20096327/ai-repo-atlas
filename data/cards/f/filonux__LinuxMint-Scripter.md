@@ -2,44 +2,44 @@
 
 ⭐ 37 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
 
-**面向 Linux Mint 的单文件网页版 AI 脚本生成与审查工具**
+**面向 Linux/Mint 用户的单文件 AI 脚本生成与审计工作台**
 
-单文件 HTML 应用（原生 HTML/CSS/JS，无框架、无编译），把自然语言请求转换为可在 Linux Mint 22.3 上运行的 Bash 或 Python 3 脚本或终端命令。内置 Mint 特定知识的 system prompt（Nemo、Flatpak、mintupdate-cli 等）。支持本地 LM Studio/Ollama 及 OpenAI/Anthropic 兼容 API（BYOK），全部运行于浏览器内，无中间服务器。提供 CodeMirror 编辑器、1-3 轮迭代式审计修正、危险命令的本地启发式检测、cron/systemd 部署打包。已知限制：危险命令检测为启发式、非完整 parser，内嵌的不是真实 ShellCheck。
+单 HTML 文件的 AI 脚本工作台：描述任务生成脚本与文档，或上传脚本做逐行解读与审计。内置 ShellCheck/Ruff 等本地分析、agentic 四步计划、skills 提示与 Dev Log 项目记忆；部署端生成含 cron/systemd 的原子安装/卸载器。模型由用户自选（本地 LM Studio/Ollama 或 OpenAI 兼容云 API/Anthropic），页面 100% 客户端运行，不执行任何生成内容。界面为英语或西班牙语，需自带 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言生成 Bash/Python 脚本，内置 Linux Mint 22.3 特定上下文
-- 多提供商 BYOK：本地 LM Studio/Ollama 与 OpenAI/Anthropic 兼容 API
-- 1-3 轮迭代审计修正与片段级 diff 修订
-- 打包部署为 .sh 安装器或 cron/systemd 任务
+- 单 HTML 文件、无框架无构建步骤、100% 客户端运行
+- 13 种脚本语言+HTML，本地 ShellCheck/Ruff/gcc 等静态分析
+- agentic 计划、skills、Dev Log 长期记忆与历史版本管理
+- 双模型对比与五档 effort 等级，适配小模型上下文
 
 ## 适用场景
 
-- 用自然语言快速生成 Linux Mint 可用的系统管理脚本
-- 让 AI 审查并迭代修正已有脚本
-- 把生成的脚本连同定时任务一起部署到系统
+- 为 Linux Mint 或其他发行版生成符合其包管理器约定的脚本
+- 上传已有脚本让模型逐行解释、审计并修复
+- 生成后一键安装为 cron 任务或 systemd 服务
+- 同一提示发给两个模型，取更优脚本到编辑器
 
 ## 场景标签
 
-`代码生成` `代码审查` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **Generador y revisor de scripts (Bash / Python) asistido por IA, hecho a medida para Linux Mint 22.3 «Zena»**
-> L10: LinuxMint Scripter es una aplicación web de **un único archivo HTML** (HTML + CSS + JavaScript vanilla, sin framewo
-> L38: - Chat en lenguaje natural para pedir scripts o comandos.
+> L16: **LinuxMint Scripter is an AI workshop for Linux scripts, not only a reviewer.** It is a single HTML file (no frame
+> L26: You choose the model: a local server (LM Studio, Ollama), any OpenAI-compatible cloud API or Anthropic, with your o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `682f269e6fd1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c594576fe273` · [字段定义](../../DATASET.md)*

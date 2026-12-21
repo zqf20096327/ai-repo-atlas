@@ -2,9 +2,9 @@
 
 ⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
 
-**给 Home Assistant 加认知记忆与语音控制的 AI 助手**
+**给 Home Assistant 加持久记忆与语音控制的 AI 助手**
 
-面向 Home Assistant 的自托管 AI 助手：通过 HA Assist（Wyoming 协议）接入语音或文本对话，服务端结合 LLM、Shodh Memory（长期记忆）与 HA REST API，实现跨会话记住传感器基线、设备昵称、用户偏好与纠正；可按请求删除指定记忆且先确认。提供楼层/房间索引与设备能力索引注入系统提示，暴露 REST API 与 6 个工具。安装方式为 HA add-on（amd64）或 Docker Compose；依赖外部 LLM API key（Ollama 本地除外）。README 自述处于 early access。
+面向 Home Assistant 的对话式 AI 助手：通过 Shodh Memory 提供跨会话的长期记忆（传感器基线、设备昵称、用户偏好），支持按需遗忘且删除前确认；经 HA Assist（Wyoming 协议）接入语音控制，服务端另暴露完整 REST API。提供 HA add-on 与 Docker Compose 两种部署方式，服务器首次构建需在本机从源码编译。AGPL v3 许可，README 自述处于 early access 阶段，建议仅作便利性使用而非关键依赖。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 基于 Shodh Memory 的跨会话长期记忆与按需遗忘（先确认再删除）
-- 多 LLM 支持：Anthropic、OpenAI、Ollama 本地推理及 OpenAI 兼容端点
-- Home Layout Index 与 Device Capability Index 自动注入系统提示
-- 通过 HA Assist 支持 Wyoming 协议语音控制
+- 跨会话持久记忆：传感器基线、偏好与更正的存储与按需遗忘
+- 多 LLM 后端：Anthropic、OpenAI、Ollama 本地推理及 OpenAI 兼容端点
+- Home Layout Index 与 Device Capability Index 预扫描注入系统提示
+- HA add-on 部署无需长期访问令牌，经 Supervisor 代理认证
 
 ## 适用场景
 
-- 让家庭助手跨会话记住我的设备昵称和偏好设置
-- 用语音查询传感器读数并控制家中设备
-- 本地 Ollama 推理实现不依赖云端的私有部署
-- 让 AI 记住传感器正常基线并在异常时对比提示
+- 在 Home Assistant 中用自然语言查询传感器并控制设备
+- 让智能家居助手记住家人偏好与设备昵称
+- 通过 HA Assist 语音助手控制家里的灯光和气候设备
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `15a33a0460e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `29a0a0ba0e4a` · [字段定义](../../DATASET.md)*

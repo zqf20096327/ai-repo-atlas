@@ -2,9 +2,9 @@
 
 ⭐ 144 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/vfarcic/dot-agent-deck) · [官网](https://deck.devopstoolkit.ai) · 个人维护
 
-**桌面/终端并行运行与编排多个 AI 编码 agent 的工具**
+**并行运行并调度多个 AI 编码 agent 的桌面与终端工具**
 
-DOT Deck 用于在桌面应用或终端 UI 中同时运行多个 AI 编码 agent（如 Claude Code、Codex、OpenCode 等），并展示每个 agent 的实时状态。它支持通过 .dot-agent-deck.toml 定义 orchestrator/coder/reviewer 等角色进行编排，通过 git worktree 分派任务且不触碰用户工作树，支持 cron 定时任务、ssh 远程环境运行 daemon，以及向 OpenTelemetry 后端发送遥测元数据。提供桌面应用（macOS Apple Silicon、Linux amd64）与终端 UI/CLI（Windows 经 WSL），文档可由 AI agent 通过 llms.txt 或 dot-agent-deck docs 命令读取。
+DOT Deck 提供桌面应用与终端 UI/CLI 两种客户端，共用同一后台 daemon，可并行运行 Claude Code、Codex、OpenCode 等多个 AI 编码 agent 并查看各 agent 实时状态（Idle/Thinking/Working 等）。通过 .dot-agent-deck.toml 定义编排角色（orchestrator/coder/reviewer/release），支持基于 git worktree 的派发、cron 定时任务、SSH 远程运行，以及发送到 OpenTelemetry 后端的元数据遥测（默认关闭）。桌面版支持 macOS Apple Silicon 与 Linux amd64，CLI 支持 macOS、Linux 与 Windows WSL。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DOT Deck 用于在桌面应用或终端 UI 中同时运行多个 AI 编码 agent
 
 ## 能力要点
 
-- 并行运行多个 AI 编码 agent 并跟踪状态（Idle/Thinking/Working）
-- 基于 .dot-agent-deck.toml 的角色编排与 dispatcher 任务分派
-- git worktree 隔离副本执行，不影响用户工作树
-- cron 定时调度、ssh 远程环境与 OpenTelemetry 遥测
+- 桌面应用与终端 UI 共用 daemon，agent 状态互通
+- 编排角色定义与多 agent 协作（orchestrator/coder/reviewer/release）
+- 派发模式基于 git worktree 复制仓库，不触碰用户工作树
+- cron 定时任务与 SSH 远程环境，daemon 脱离客户端持续运行
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并在一个界面观察各自进度
-- 定义编排角色让 agent 协作完成编码、审查、发布
-- 在远程机器上运行 agent 任务并断开连接不中断
+- 同时运行多个 AI 编码 agent 并在一个面板监控各自状态
+- 让派发 agent 在独立 worktree 中执行任务并汇报结果
+- 通过 SSH 在远程机器上运行 agent，断开连接后任务继续
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `50c48fa578fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6334b5dbb2e7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 46 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
-**为 AI 编码代理提供省 token 的 Rust 浏览器 MCP 与 Chrome 会话分叉**
+**给 Claude Code/Cursor 等 AI 代理用的 Rust 浏览器 MCP 服务器**
 
-Rust 编写的浏览器 MCP 服务器与 CLI 工具，面向 Claude Code、Cursor 等 AI 编码代理。两种使用方式：一是作为 @playwright/mcp 的替代 MCP，通过 CDP 连接本地 Chromium，提供压缩 schema 与差分同步以降低 token 与内存占用；二是按域名白名单把 Chrome 登录会话（Cookies+LocalStorage）分叉为 0600 权限的 Playwright storageState，供代理后台使用，不抢窗口焦点。提供站点程序化记忆、飞行记录器、破坏性操作防护等机制。100% 本地运行，依赖 Python 3.9+（CLI），Rust MCP 零运行时依赖。
+以 Rust 编写的浏览器 MCP 服务器，通过 CDP 接入本地 Chromium/Chrome，向 Claude Code、Cursor 等 AI 代理提供 27 个浏览器操作工具，并按 9 个 Tool Pack 按需加载以降低 schema token 占用；另提供可选的 Chrome 会话分叉功能，按域名白名单把登录态导出为 0600 权限的 Playwright storageState，避免代理接触完整浏览器配置。支持 npx、Homebrew、uvx/uv 及自动安装脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rust 编写的浏览器 MCP 服务器与 CLI 工具，面向 Claude Code、Curso
 
 ## 能力要点
 
-- 作为 drop-in MCP 接入 Claude Code/Cursor/Windsurf 等 8 类 AI 工具
-- 域名白名单 Chrome 会话分叉，输出 0600 Playwright storageState
-- Zero-LLM 站点程序化记忆（SitePlaybook）自愈 UI 变动
-- 128 步飞行记录器与 --guard-destructive 破坏性操作防护
+- 27 个工具按 9 个 Tool Pack 拆分，--packs 按需加载降低 token 占用
+- 按域名白名单分叉 Chrome 登录态为 Playwright storageState（--no-cookies 可跳过 Keychain）
+- 支持 chrome/canary/brave/edge/arc 浏览器与多 profile 定位
+- 一键安装脚本自动检测并注册 8 种 AI 工具的 MCP 配置
 
 ## 适用场景
 
-- 让 AI 代理后台静默检查 GitHub PR 与 CI 状态而不干扰当前窗口
-- 代理代查 Linear/Notion/Jira 等已登录站点的任务
-- 把已登录会话状态喂给 agent-browser 或 Crawl4AI 做带认证的抓取
-- 为 SPA/JWT 应用做无 Keychain 弹窗的本地会话复用
+- 让 AI 代理在后台使用我已登录的 GitHub/Linear 会话检查 PR 与任务
+- 给代理只开放指定域名的登录态而不交出整个 Chrome 配置
+- 把登录会话导出给 agent-browser 或 crawl4ai 做带认证的抓取
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Rust 编写的浏览器 MCP 服务器与 CLI 工具，面向 Claude Code、Curso
 
 ## 证据(README 行号)
 
-> L3: **Drop-in Rust browser MCP for Claude Code, Cursor & AI agents — 85% fewer tokens & 90% less RAM than Playwright MCP
+> L9: wasabihu/sessfork MCP server
 > L37: > 1. **Pure Rust Browser MCP only *(never touches Chrome cookies or OS Keychain)*:** Use `sessfork-mcp` as a drop-i
-> L106: Auto-detects installed AI tools (**Antigravity**, **Claude Code**, **Cursor**, **OpenCode**, **Gemini CLI**, **Wor
+> L42: - **L2 Orthogonal MCP Capability Packs & On-Demand Loading (`--packs` / `--deny-packs` / `--dynamic-packs`):** Part
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ca42fd161bd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bf48740395c9` · [字段定义](../../DATASET.md)*

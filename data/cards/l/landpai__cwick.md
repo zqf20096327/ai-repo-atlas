@@ -1,10 +1,10 @@
 # landpai/cwick
 
-⭐ 275 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
+⭐ 275 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护 · 中文 README
 
-**单台 Apple Silicon Mac 上完整运行 12 个原版大模型检查点的纯 C 推理引擎**
+**在单台 Apple Silicon Mac 上完整运行 13 个大模型检查点的纯 C 推理引擎**
 
-以单个 C 二进制形式提供的本地推理引擎，无需第三方依赖与 Python，不转换检查点，直接读取原始权重分片并通过 OpenAI 兼容 API 提供文本/多模态、文生图、文生视频、音乐与语音服务。质量约束为不剪枝、不减 top-k、不降精度，权重主体驻留 SSD，按 token 流经总线。同一时刻仅驻留一个模型，通过 /v1/models/switch 热切换。仅支持 Apple Silicon（128 GiB 为设计点），不支持 NVIDIA/ROCm。项目由 AI agent 在优化-编译-部署-反馈闭环中从零写成。
+用单个 C11 二进制读取按发布形态保存的完整检查点（不剪枝、不降 top-k、不转换），通过 SSD 流式读取权重，在同一时刻驻留一个模型并热切换，以 OpenAI 兼容 API 提供文本/多模态对话、文生图、文生视频、文生音乐与全双工语音。设计点为 128 GiB 内存的 Apple Silicon，依赖仅为 macOS 系统框架与 clang，支持 Metal 加速，明确不支持 NVIDIA 与 ROCm。项目声明由 AI agent 在测试-基准循环中从零编写。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 支持 12 个检查点端到端运行：7 个文本/多模态 + 图像、视频、2 个音乐与语音管线
-- 无剪枝/无量化降级的完整检查点运行，缺失分片时快速失败
-- 通过 OpenAI 兼容 API、/v1/videos 任务接口与 WebSocket 语音双工提供服务
-- 内置 web 控制台与 /v1/metrics，四种子命令 setup/run/serve/doctor
+- 13 个检查点端到端支持：文本/多模态、图像、视频、音乐、语音管线
+- 单个 C 二进制，无第三方依赖、无转换步骤、无 Python
+- 以 SSD 作为内存层级的一部分，完整检查点可大于物理内存运行
+- 提供 OpenAI 兼容 API、内置 Web 控制台与 /v1/metrics 指标
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上以 API 形式运行 GLM、DeepSeek、Qwen 等原版权重
-- 在本地调用文生图、文生视频与音乐生成管线
-- 搭建概率化决策服务：从单次 prefill 分布读出类型化决策
+- 在 Mac 本地以 OpenAI 兼容 API 运行未剪枝的大模型
+- 本地文本生成图像、视频与音乐
+- 通过 WebSocket 部署全双工语音对话
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5: **CWICK runs a complete, never-pruned large model on a single Apple Silicon Mac.**
 > L9: checkpoint as published and serves it through an OpenAI-compatible API.
-> L76: * An inference engine specialized for a small set of checkpoints can be far
-> L141: * **NVIDIA and ROCm are not supported.** This is a deliberately narrow engine for
+> L65: exception. And **the same resident model answers two ways**: an OpenAI-compatible chat
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `d040c276aa46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e297a7085191` · [字段定义](../../DATASET.md)*

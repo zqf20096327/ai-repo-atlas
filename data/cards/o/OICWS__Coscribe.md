@@ -1,10 +1,10 @@
 # OICWS/Coscribe
 
-⭐ 113 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
+⭐ 113 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护
 
 **面向非技术用户的本地 Office 文档 AI 助手**
 
-运行在用户自己电脑上的办公助手：通过对话创建、编辑并校验 Word/Excel/PowerPoint/PDF 文件，生成原生图表、公式、修订与批注，并渲染文档页面让模型自查产出。带独立只读 reviewer、子代理拆分任务、内置浏览器执行表单操作、可定时/事件触发的工作流，以及五级权限模式与审计日志。Windows 提供免安装便携版，也可从源码以 Web UI 运行，另提供 MCP server 供其他 agent 调用。
+运行在本地 Windows 上的办公助手：通过对话创建与编辑 Word、Excel、PowerPoint 及 PDF 文件，生成原生图表、公式、批注与修订，并由只读工具的 reviewer 校验产物。支持浏览器自动化、可保存为定时/事件触发的工作流，提供手动到自主的多级权限模式与审计日志。桌面版免安装解压即用，需自行配置模型 API key；也可通过 MCP server 供其他 agent 调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 生成原生 .docx/.xlsx/.pptx，渲染页面供模型自查
-- 只读 reviewer 校验文档与脚本实际返回是否一致
-- AI 可操作的内置浏览器，验证码与登录交还用户
-- MCP server 支持其他 agent 读取/校验/生成文档
+- 生成真实 .docx/.xlsx/.pptx，渲染逐页检查产物
+- 独立 reviewer 校验文档与脚本返回的一致性
+- 内置浏览器可代填表单、保存 CSV，验证码交还用户
+- MCP server 供 Claude Code、Codex 等 agent 调用
 
 ## 适用场景
 
-- 让 AI 帮我制作和修改 Word 报告、PPT 与 Excel 表格
-- 把重复性办公流程保存为定时执行的工作流
-- 让 AI 用我的登录状态在浏览器里填表、导出数据
+- 不写代码生成带图表和公式的报表与幻灯片
+- 把重复性办公流程存成定时或事件触发的工作流
+- 让 AI 操作浏览器完成填表和数据整理
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  A local assistant for office work that checks what it makes.
-> L64:  📄 Office documents done properly
-> L82:  🔌 Your models
+> L6: Word, Excel, PowerPoint and PDF files, the web and your tools, on your own computer with only a model API key.
+> L65:  Real <code>.docx</code>, <code>.xlsx</code> and <code>.pptx</code> with native charts, computed formulas, tracked 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `26f3eaa0f5b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4943ec23bac5` · [字段定义](../../DATASET.md)*

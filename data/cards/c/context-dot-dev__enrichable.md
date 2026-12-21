@@ -2,9 +2,9 @@
 
 ⭐ 327 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/context-dot-dev/enrichable) · [官网](https://www.enrichable.io) · 组织维护
 
-**面向销售/增长团队的 AI 表格：按提示生成名单并联网逐行调研**
+**开源 AI 表格：用提示词找线索并联网逐行充实数据**
 
-开源的 AI 电子表格应用，用于数据富化：用自然语言描述目标公司或人群即可生成去重后的行（潜在客户名单），每列可用英文提问，由系统在实时网络上检索该行的定价页、CEO、技术栈、工作邮箱等公开信息，答案附带来源与置信度。内置 Hunter/Prospeo/Apollo/QuickEnrich/ContactOut 顺序尝试的工作邮箱瀑布流，支持校验列、Excel 式本地公式、邮件/PDF 草稿与 CSV/Excel/JSON 导出。要求 Context.dev 与 OpenAI 的 API key，数据存于 Neon Postgres；可用 MCP 客户端读写表格。
+一个会自我充实的电子表格应用：用户用自然语言描述目标公司或人群生成行，再为每列输入英文问题，系统在实时网络上检索每一行（定价页、CEO、技术栈、工作邮箱等），答案附带来源与置信度。技术栈为 Next.js 16/React 19/Neon Postgres，表格公式在浏览器本地执行，导出支持 CSV/Excel/JSON，另提供 MCP server 供 MCP 客户端读写表格。数据检索依赖 Context.dev API，推理依赖 OpenAI，均需用户自带 key。可在线使用或 Vercel 自托管，每工作区上限 1,000 张表、每表 1,000 行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言生成行并按域名去重
-- AI 研究列逐行联网检索并保留来源链接
-- 多家邮箱服务商顺序尝试的邮箱瀑布流
-- 提供 MCP server，Claude Code/Cursor 可读写并富化表格
+- 提示词生成线索列表，按域名去重
+- AI 研究列对每一行做实时网络检索并保留来源链接
+- 工作邮箱瀑布：按用户排序依次尝试 Hunter、Prospeo、Apollo、QuickEnrich、ContactOut
+- 内置 MCP server，可被 MCP 客户端读取、编辑与充实表格
 
 ## 适用场景
 
-- 从一句话提示批量生成潜在客户名单
-- 逐行调研公司定价、技术栈、高管等公开信息
-- 按自定义顺序查找工作邮箱
-- 通过 MCP 客户端程序化操作表格
+- 从一句话描述生成销售线索清单
+- 对公司列表逐行调研定价页、CEO、技术栈
+- 批量查找并验证工作邮箱
+- 为每行数据生成个性化邮件草稿或品牌 PDF
 
 ## 场景标签
 
- · 领域:销售/营销数据工具
+`网页抓取` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L21: **Enrichable is an open-source AI spreadsheet for data enrichment.** Describe the companies or people you want and 
-> L39: 2. **Add AI columns.** Ask a question and reference other columns with `{{Website}}`. Enrichable picks the operatio
-> L42: Context.dev handles the web (search, scraping, company and people data). OpenAI does the reasoning. TypeSafe makes 
+> L25: **Enrichable is an open-source AI spreadsheet for data enrichment.** Describe the companies or people you want and 
+> L43: 2. **Add AI columns.** Ask a question and reference other columns with `{{Website}}`. Enrichable picks the operatio
+> L46: Context.dev handles the web (search, scraping, company and people data). OpenAI does the reasoning. TypeSafe makes 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `8ad305de976a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `999ca0b6df67` · [字段定义](../../DATASET.md)*

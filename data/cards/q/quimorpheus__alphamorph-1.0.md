@@ -1,10 +1,10 @@
 # quimorpheus/alphamorph-1.0
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 组织维护
 
-**研究人员运行开源人工脑决策系统与可复现实验**
+**开源进化人工脑研究仓库：可复现的电路脑与进化机制**
 
-AlphaMorph 的开源仓库：构建一个由九个脑启发回路（丘脑、前额叶、海马、杏仁核等）组成的决策系统，连接与参数编码在可哈希验证的基因组中，通过有界进化搜索变异与选择。全部回路在整数算术上确定性结算决策，配套记忆、奖励预测误差学习、哈希链账本、记录重放与完整性校验工具。仅以 CPython 标准库运行在合成数据上，无网络、无凭据、无 GPU；明确声明不展示真实市场交易性能。
+AlphaMorph 的开源主仓库，构建一个由九个脑启发回路（丘脑、前额叶、海马、杏仁核、基底节 Go/No-Go、ACC、小脑、多巴胺）组成的决策系统，回路连接与参数编码在可哈希校验的基因组中，通过有界进化搜索变异与基于统计证据规则的晋升。决策引擎为整数运算、确定性、无前视；仓库内仅在合成数据上运行，无网络、无凭据。附 E0–E15 研究实验、哈希链账本与完整性校验工具，以及 OpenEnv SHIFT 任务接口供外部 agent 接入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AlphaMorph 的开源仓库：构建一个由九个脑启发回路（丘脑、前
 
 ## 能力要点
 
-- 九个命名脑回路构成的确定性决策引擎，整数算术实现
-- 基因组编码连接图/注意力/阈值/记忆参数，支持有界拓扑变异进化
-- 哈希链账本、决策追踪、干预实验与记录-重放等完整性工具
-- E0–E15 系列研究实验含负面与不确定结果，附验证脚本
+- 九个命名脑回路在整数运算下确定性结算决策
+- 基因组编码连接图/注意力/阈值/记忆参数，支持有界拓扑变异
+- 哈希链账本、record-and-replay、决策轨迹等完整性工具
+- 标准库实现：无网络、无数据库、无 GPU
 
 ## 适用场景
 
-- 在合成任务上运行和复现脑启发决策系统的实验
-- 研究进化计算与神经演化机制的实现细节
-- 接入 SHIFT/OpenEnv 环境用自己的 agent 对比已发布回路
+- 在合成数据上复现电路脑决策与进化实验
+- 检验已发布实验结果与账本哈希的完整性
+- 通过 OpenEnv 环境让自有 agent 对比已发布回路
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ AlphaMorph 的开源仓库：构建一个由九个脑启发回路（丘脑、前
 
 > L6: AlphaMorph is building an evolving artificial brain: a decision system assembled from brain-inspired circuits, whose
 > L17: The question behind AlphaMorph is whether an artificial system can improve its own decision architecture (which cir
-> L59: |Specialists|Three specialist inputs (awareness, timing, risk). In this repository they are deterministic stand-ins
+> L68: Requirements: CPython 3.9 or later. Standard library only: no network, no credentials, no database, no GPU.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `cfb1d81f79db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `4d6d8b20e2c2` · [字段定义](../../DATASET.md)*

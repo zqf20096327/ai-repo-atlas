@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
 
-**阿拉伯语 AI 生态目录：地图+清单，可装为 agent 技能**
+**给 agent 与阿拉伯语 AI 研究者用的阿拉伯 AI 生态目录**
 
-以 YAML 数据为唯一手工维护源，收录 18 个阿拉伯国家/国际来源的 LLM、ASR、TTS、OCR、嵌入模型、数据集、工具、基准、论文与机构条目；CI 按 schema 校验 PR，夜间任务拉取 Hugging Face 下载量并重新生成交互地图、README、atlas.json 与 llms.txt。仓库本身打包为 Claude Code 插件（5 个技能 + MCP 服务器），MCP 的 recommend 与 lineage 工具可离线读取目录并回答推荐、血缘类问题。
+以 YAML 数据为唯一手工维护来源的阿拉伯语 AI 生态目录，按国家组织 LLM、语音识别、TTS、OCR、嵌入、数据集、工具、基准、论文等条目，并标注许可与 Hugging Face 下载数。仓库提供交互式地图与国家×类型网格视图，通过 CI 校验 PR、夜间任务拉取下载数并重生成 README 与 dist 文件。仓库同时打包为 Claude Code 插件：5 个技能加一个离线读取目录的 MCP server（recommend/lineage 工具），运行需 uv。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按国家与条目类型组织的目录，含国家分布表（LLM/ASR/TTS/OCR/Embedding/数据集等）
-- 打包为 Claude Code 插件：5 个技能 + 离线读取目录的 MCP 服务器
-- YAML 单一数据源 + schema 校验 CI + 夜间任务自动更新地图与 dist 产物
-- MCP 提供 recommend 与 lineage（基于 base_model 家族树）工具
+- 按国家与条目类型组织的目录，覆盖 18 个阿拉伯国家/地区
+- 打包为 Claude Code 插件：5 个技能 + 离线 MCP server（recommend、lineage 工具）
+- CI 按 data/schema.json 校验 PR，夜间任务拉取 HF 下载数并重生成地图与 dist 产物
+- 任意 MCP 客户端可通过 .mcp.json 接入
 
 ## 适用场景
 
 - 为阿拉伯语项目查找可用的开源 TTS/ASR/OCR 模型
-- 让 agent 通过 MCP 工具从目录回答模型推荐问题
-- 按方言或许可证筛选浏览阿拉伯语 AI 生态地图
+- 让 Claude 类 agent 通过 MCP 工具查询阿拉伯 AI 生态条目
+- 了解各阿拉伯国家 AI 模型与数据集的分布与许可情况
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **The Arabic AI ecosystem as a map, a list, and a skill your agent can install.**
+> L36: - YAML in `data/` is the only hand-edited source.
 > L40: - The repo is itself a Claude Code plugin: 5 skills + an MCP server that reads the atlas offline.
-> L44: |Country|Entries|LLM|ASR|TTS|OCR|Embedding|Datasets|Tools|Benchmarks|Papers|Orgs|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8f6c622c8e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0f1f625eac53` · [字段定义](../../DATASET.md)*

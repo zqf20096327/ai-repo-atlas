@@ -2,9 +2,9 @@
 
 ⭐ 67 · C++ · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**面向 Intel Arc Pro B70 的从零编写 LLM 推理服务器**
+**面向 Intel Arc Pro B70 显卡的 LLM 推理服务器**
 
-从零编写的 LLM 推理服务器，手写 Level Zero 内核，不依赖 PyTorch 或 vLLM，在 Intel Arc Pro B70（Battlemage）卡上提供 OpenAI 兼容 API，面向长 coding-agent 会话场景。自带 Qwen4/Qwen3.8/Inkling 2 Mini/d1 系列的 int4 量化模型与 MTP/DFlash 2/DSpine 投机解码器，支持双卡 tp/replica、int8 KV cache、最多 8 并发请求，可在运行中切换 drafter。运行需 Linux + xe 内核驱动与 GuC 固件 70.83.0+；提供 Docker 镜像、tar 包（另需 Intel 图形 PPA 组件与 glibc 2.43+）和源码构建三种方式；AGPL-3.0 许可并附商业许可选项。
+从零编写的 LLM 推理服务器，针对 Intel Arc Pro B70（Battlemage）显卡，模型内核为手写 Level Zero 实现，不依赖 PyTorch 或 vLLM。对外提供 OpenAI 兼容 API 与 Anthropic Messages API，支持 MTP/DFlash 2 等草稿加速、int8 KV 缓存扩长上下文、多请求并发与视觉输入。仅支持带 xe 驱动的 Linux，经 Docker 镜像、离线 tar 包或源码构建分发；AGPL-3.0 许可并提供商业许可选项。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 手写 Level Zero 内核，无 PyTorch/vLLM 底层
-- OpenAI 兼容 API，--max-num-seqs 统一配置并发
-- 自带 int4 量化与 DFlash 2/DSpine/MTP 投机解码
-- 双卡 tp/replica，int8 KV cache，最长 1M 上下文
+- OpenAI 兼容 API 及 Anthropic Messages API
+- 支持 MTP/DFlash 2 草稿器与 int8 KV 缓存扩展上下文
+- 镜像经 cosign 签名并附 SBOM 与构建来源
 
 ## 适用场景
 
-- 在 B70 卡上部署编程 agent 后端推理服务
-- 本地长上下文（262k–1M）文本/代码处理
-- 多 agent 并发共享 GPU 推理资源
+- 在 Arc Pro B70 卡上本地运行 Qwen 系列 MoE 模型
+- 为编码 agent 会话提供长上下文推理服务
+- 在离线机器上通过 U 盘部署推理服务
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **A fast LLM server for Intel Arc Pro B70 cards, written from scratch.**
 > L5: Hand-written Level Zero kernels for every model it runs, no PyTorch or vLLM underneath, and an OpenAI-compatible
-> L109: You need Linux with the `xe` kernel driver. Two cards also need peer-to-peer between them (native from kernel 7.4)
+> L208: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fae9b0014b2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `88d123566f95` · [字段定义](../../DATASET.md)*

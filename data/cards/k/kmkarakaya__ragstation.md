@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
-**自托管的本地优先多租户 RAG 服务器：索引文档并检索证据**
+**自托管的 LLM 无关 RAG 服务器：文档检索与有据回答**
 
-以 Docker 容器形式运行的自托管检索服务器：上传（TXT/PDF/DOCX/EPUB/XLSX 等十余种格式）或只读读取本地文件夹后自动索引，支持多 collection 各自独立的嵌入模型、混合检索、内置重排序、OCR（Tesseract，按 collection 开启）。REST API 供应用与 agent 调用，可接入任意 OpenAI 兼容 chat API 生成有据回答（可选）。内置 EmbeddingGemma 在 CPU 上运行，向量库支持 Chroma/pgvector/Qdrant/Weaviate；带 Web 管理面板、用户角色与审计日志。Apache-2.0，不捆绑 chat 模型。
+RAGStation 是一个可自托管、与语言模型无关的检索增强生成（RAG）服务器：上传（TXT/PDF/DOCX/PPTX/EPUB/XLSX 等，可选 OCR）或只读挂载本地文件夹后自动索引，提供多集合管理、内置 EmbeddingGemma 嵌入、混合检索、可选重排序与基于检索片段的有据回答（接任意 OpenAI 兼容聊天 API）。面向企业团队、开发者与个人，带 Web 管理面板、用户角色、访问密钥、审计日志、MCP 接入与每集合访问密钥的聊天组件。默认 Chroma，可换 PostgreSQL/pgvector、Qdrant 或 Weaviate。Apache-2.0 许可，要求 Docker 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 collection 管理，每个 collection 独立文档、索引与嵌入模型
-- 内置 EmbeddingGemma 与多语言重排序器，均在 CPU 上进程内运行
-- 混合检索、相邻段落合并、无停机重索引
-- MCP 支持：Claude Code、Cursor、VS Code 等助手可作为工具检索
+- 多集合管理，每集合独立索引、嵌入模型与系统提示
+- 内置 EmbeddingGemma 在 CPU 上运行，无需配置；可选接入 Ollama/OpenAI/LM Studio 等嵌入服务
+- 混合检索、可选重排序、相邻片段合并与增量无停机重建索引
+- MCP 工具接入（Claude Code/Cursor 等助手可检索集合）
 
 ## 适用场景
 
-- 在自有服务器上为团队文档（手册/政策/支持文章）提供检索与问答
-- 为自己的文档库搭建聊天机器人或客服组件的后端检索
-- 把文档接入 AI 助手或 agent 作为检索工具
-- 本地管理个人文档库的全文与语义搜索
+- 在自己的服务器上为手册、政策、产品文档建立带权限的问答
+- 为聊天机器人或内部工具提供文档检索 REST API
+- 个人在本地电脑检索自己的文档库
+- 把文档接入 AI 助手或 agent
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L1: RAGStation: a self-hosted, LLM-agnostic RAG server with easy multi-collection management and a web admin panel
 > L5: An LLM-agnostic retrieval server that finds the evidence in your documents. Run it on your own computer or server an
-> L14: RAGStation features: multi-collection management, per-collection embedding models, web admin panel, built-in or ext
-> L31: - **Search from AI assistants (MCP).** Claude Code, Cursor, VS Code and other assistants that speak the Model Conte
+> L31: - **Search from AI assistants (MCP).** Assistants that speak the Model Context Protocol — Claude Code, Cursor, VS C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `95a36244a628` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2f978e56263b` · [字段定义](../../DATASET.md)*

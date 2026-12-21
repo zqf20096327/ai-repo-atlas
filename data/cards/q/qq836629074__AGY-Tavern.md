@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
 
-**小说读者与角色扮演玩家的本地 SillyTavern 兼容互动剧场与阅读器**
+**零依赖本地 AI 角色扮演/跑团引擎，兼容 SillyTavern**
 
-基于 Python 3.10+ 标准库的双形态本地应用：`/m` 极简书架阅读器支持解析 .epub/.docx/.md/.html/.txt 并从任意章节一键穿书进入跑团；完整工作台提供 SillyTavern V2/V3 兼容角色卡与世界书、Galgame 视觉小说舞台、11 源免 Key 寻图、三大语音库、社区创意工坊与 AI 管家（自然语言建卡写剧）。Windows 免装便携包与 Android 离线 APK 两种分发形态，数据全部留存本机，API Key 存于本地。
+纯 Python 标准库实现的本地 AI 互动引擎，双形态：/m 极简书架阅读器支持 epub/docx 等格式直读并从任意章节切入互动跑团；完整工作台提供 SillyTavern V2/V3 兼容角色卡、世界书、Galgame 舞台、创意工坊与 AI 管家。通过前缀缓存策略降低多轮对话费用，存档与 Key 全部留存本机。Windows 免装便携版与 Android 离线 APK 分发，需自行配置 LLM API。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 纯 Python 标准库实现，无需 pip/Node/Docker，Windows 双击便携运行
-- 兼容 SillyTavern V2/V3 JSON/PNG 角色卡、对话预设与纯文本正则
-- 前缀缓存机制：system_prompt 静态、动态内容尾部挂载
-- Android 离线 APK（内置 Python）与手机局域网伴侣模式
+- 兼容 SillyTavern V2/V3 JSON/PNG 角色卡、预设与正则
+- system_prompt 静态化 + 尾部挂载实现 97%+ 前缀缓存命中
+- 小说直读与任意章节一键穿书开团，10% 预蒸 + 实时微蒸馏
+- Windows 双击便携运行与 Android 离线 APK（内置 Python）
 
 ## 适用场景
 
-- 把本地小说读到一半直接从该章节开启 AI 互动跑团
-- 在 Android 手机离线运行角色扮演剧场
-- 导入 SillyTavern 大卡并用 AI 管家改卡写剧本
-- 用 Galgame 舞台配合立绘与语音演出剧情
+- 用 SillyTavern 角色卡在本地跑团玩角色扮演
+- 读小说读到某章直接切入互动剧情
+- 在 Android 手机离线游玩 AI 剧场
+- 用 AI 管家一句话生成剧本或角色卡
 
 ## 场景标签
 
-`聊天机器人` `AI 写作` `文档解析` · 领域:对话与助手
+`聊天机器人` `AI 写作` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L22: **AGY-Tavern** 是一套面向小说读者、角色扮演玩家与创作者的 **双形态本地 AI 互动引擎**：
-> L24: - **想深度导演跑团？** 切入 **完整工作台**，解锁 SillyTavern 兼容世界书、Galgame 视觉小说舞台、社区创意工坊、星轨图谱、世界树 SL 与全能 AI 管家，并支持 **⚡ 多平台 API 直连** 与
 > L55: |**🌌 双引擎直连 & 全能 AI 管家**|原生兼容 OpenAI 协议（DeepSeek / GLM / OpenRouter / 中转站）、Gemini、Claude、Ollama，并支持 **反重力 `agy` CLI 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1896f9323c51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6033a602ab8f` · [字段定义](../../DATASET.md)*

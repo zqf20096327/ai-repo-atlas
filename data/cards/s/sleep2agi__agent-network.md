@@ -2,9 +2,9 @@
 
 ⭐ 133 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
 
-**自托管多智能体编排平台：统一调度多台机器上的编码 Agent**
+**多机协作的多智能体编排：Hub 统一调度 Claude Code/Codex 等编码代理**
 
-通过自托管 Hub 与各机器上的 anet daemon 编排 Claude Code、Codex、AGY、OpenCode、Grok 等编码工具节点：Hub 负责消息路由与任务跟踪，节点经 SSE 接收任务、用 MCP 工具协作。提供 CLI、桌面/移动/Web 客户端、任务看板、共享团队规则、Hub secrets 管理与 3D 拓扑视图，支持从手机远程派发任务并经 Feishu 跟进。安装需 Node.js ≥ 22.13 与 Bun ≥ 1.2，含 Apache-2.0 与 MIT 双仓库生态。
+自托管的多智能体编排系统：在一台云服务器或本机部署 Hub，手机、桌面、Web 与 CLI 客户端接入同一 Hub；每台机器运行 anet daemon 管理节点，节点运行 Claude Code、Codex、OpenCode、Grok、AGY 等编码工具，通过 SSE 接收任务、用 MCP 工具互相委派协作。提供任务看板、团队规则共享、技能共享、3D Legion 拓扑视图与 token 用量统计。安装依赖 Node.js ≥ 22.13 与 Bun ≥ 1.2，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Hub+daemon 架构跨机器编排 Claude Code/Codex/OpenCode/Grok 节点
-- 桌面、移动、Web 与 CLI 四种客户端接入同一 Hub
-- Hub secrets、共享 team rules 与 Skills Hub 团队协作机制
-- 任务看板、模型设置与 3D Legion 网络拓扑视图
+- Hub/daemon/node 架构：手机与电脑接入同一 Hub 路由消息与任务
+- 支持 5 种运行时（claude-code-cli/codex-sdk/antigravity-acp/opencode-cli/grok-build-acp）
+- Hub secrets 按节点授权密钥，可轮换与撤销
+- 3D Legion 网络拓扑、任务看板与 token 用量仪表盘
 
 ## 适用场景
 
-- 在手机上向多台机器的编码 Agent 派发和跟进任务
-- 让不同机器上的多个编码工具在同一会话中协作修 bug
-- 团队集中管理 Agent 的密钥、规则与技能共享
+- 让服务器上的 Codex 诊断、笔记本上的 Claude Code 补丁协作修一个 bug
+- 出差时在手机或飞书上跟进代理的定时检查结果
+- 团队共享提示规则、审查清单与技能给多个代理节点使用
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L96: Your phone and computer connect to the same Hub. The Hub routes messages and tracks tasks. On each laptop or server
 > L106: - **Claude Code** · `claude-code-cli` uses `claude auth login`. Choose `claude-agent-sdk` to connect a compatible 
+> L114: - **Agent Network** · Hub, CLI, node runtimes, MCP server and secrets · Apache-2.0
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a72673afb470` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `87e1abbf0d81` · [字段定义](../../DATASET.md)*

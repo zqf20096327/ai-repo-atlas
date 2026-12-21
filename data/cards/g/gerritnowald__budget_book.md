@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gerritnowald/budget_book) · [官网](https://gerritnowald.wordpress.com/2023/02/23/managing-spending-with-python-pandas/) · 个人维护
 
-**个人银行流水导入、ML 自动分类与可视化仪表盘工具**
+**给个人用户的银行交易本地记账与机器学习自动分类工具**
 
-以本地 CSV 为数据库的个人银行流水管理工具：transaction_importer 从 comdirect API、Norisbank PDF 月报或导出的 CSV 导入交易，并使用机器学习模型按描述文本自动分类；transaction_editor 提供终端界面修正错误分类、拆分交易；Streamlit 仪表盘展示 KPI 卡片、旭日图、按月分类表与明细过滤。分类模型需用户用自身数据通过 Jupyter notebook 训练；comdirect API 导入功能已声明不再积极维护。
+以本地 CSV 数据库存储银行交易，通过两个独立脚本管理：transaction_importer 从 comdirect API、Norisbank PDF 账单或导出的 CSV 导入新交易，并用 sklearn 训练的机器学习模型按描述文本自动分类；transaction_editor 提供命令行界面修正错误分类、拆分交易。Streamlit 仪表盘提供 KPI 卡片、旭日图、按月分类表等分析视图。作者因 comdirect 停用 Finanzmanager 而开发，需一定编程知识并自行配置 config.ini。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于交易描述文本的机器学习自动分类（sklearn）
-- comdirect API、Norisbank PDF 报告、CSV 三种导入途径
-- Streamlit 交互仪表盘：KPI 卡片、旭日图、按月分类表
-- 终端界面修正分类与拆分交易
+- 基于 sklearn 的交易描述文本自动分类，用户可用 notebook 自行训练模型
+- comdirect API 导入、Norisbank PDF 账单解析与 CSV 文件导入三种数据来源
+- Streamlit 交互式仪表盘：KPI 卡片、旭日图、按月分类表、月度柱状图
+- 命令行界面用于修正分类与拆分交易
 
 ## 适用场景
 
-- 替代 comdirect 在线 Finanzmanager 管理个人预算
-- 自动分类并分析多年银行流水
-- 可视化查看收支构成与月度趋势
+- 替代被银行下线的在线预算规划功能，本地管理个人账单
+- 自动分类银行交易后修正错误标签
+- 用仪表盘分析各分类月度支出
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:个人财务/记账工具
 
 ## 证据(README 行号)
 
-> L7: - `transaction_importer` imports new transactions into the database (*comdirect bank*, *Norisbank* or from csv file)
+> L3: Banking transactions are stored into a csv database, categorized and analyzed using an interactive dashboard.
 > L8: They are categorized based on their description text using Machine Learning.
-> L53: Later, Machine Learning is used to automatically categorize new transactions.
 > L19: This is not a professional and easy to use budget planer and requires some programming knowledge and adaptation to 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `28a69a2f8e09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1cc09d36ab26` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 102 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
-**给 AI 助手接入实时旅行搜索的 MCP server 与 CLI**
+**给 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
 
-单一 Go 二进制，通过 MCP 向 Claude、Cursor、Windsurf、Codex 等客户端提供 travel 路由工具，覆盖机票、酒店、火车、巴士、轮渡、租车、价格提醒、里程兑换与天气等查询；合并、去重并优化多源结果后返回单一答案。默认搜索无需个人 API key 与注册，部分受 bot 保护的站点会复用本机浏览器会话 cookie。另含 58 命令的独立 CLI；仅提供预订链接，不代为预订。免费用于非商业用途。
+单一 Go 二进制，通过 MCP 协议向 Claude、Cursor、Windsurf、Codex 等客户端提供 1 个自然语言 travel 路由工具（含 66 个兼容别名），可查询机票、酒店、火车、巴士、渡轮、租车、价格提醒、奖励票、天气与目的地信息；默认搜索无需个人 API key，多数来源为免费公共端点。结果经合并、去重与优化后返回。另有 58 个命令的独立 CLI。酒店仅提供预订链接，不代订、不锁价。发布版发送可关闭的心跳遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1 个 travel 路由工具 + 66 个旧版兼容别名，tools/list 体积缩减约 98.8%
-- 默认搜索无需个人 API key，支持 brew/二进制/Docker 安装
-- 23 个欧洲地面交通源、13 个免 key 酒店源，多源并发并按 provider 输出超时与状态码
-- 提供隐藏城市、分程航司、里程甜点等 36 类并行检测器
+- 1 个智能 travel 路由工具替代全量工具列表，tools/list 占用缩小约 98.8%
+- 跨交通方式的全程行程规划与降价优化（换日、分航司、隐藏城市、奖励票）
+- 支持 10 种 AI 客户端的 trvl mcp install 自动接线
+- 来源失败时返回类型化状态（如 AKAMAI_BLOCK、RATE_LIMITED）并部分降级
 
 ## 适用场景
 
-- 让 AI 助手按预算规划真实可订的行程
-- 监控特定航线错误票价并在低于阈值时提醒
-- 为需要旅行意图的应用接入免付费 travel API 的搜索能力
+- 让已有的 AI 助手搜索真实机票、酒店与火车而非凭空猜测
+- 设置错误票价监控并在价格低于阈值时提醒
+- 构建需要旅行意图但不想接付费旅行 API 的应用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L20: **Ask your AI assistant to plan a real trip, and it actually can.** trvl gives Claude, Cursor, Windsurf, Codex, or 
 > L31: trvl is a single binary that runs on your machine. Your AI client talks to it over MCP; it queries flight, hotel, t
+> L80: Restart your client. `trvl mcp install --client <name>` targets a specific one (10 supported: Claude Desktop/Code, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3ca84e9c14c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `99542c40a541` · [字段定义](../../DATASET.md)*

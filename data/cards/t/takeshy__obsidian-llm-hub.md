@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
-**Obsidian AI 插件：笔记对话、RAG 语义搜索与可视化工作流**
+**Obsidian 笔记 AI 插件：对话笔记、RAG 语义检索、可视化工作流自动化**
 
-面向 Obsidian 用户的开源 AI 插件，提供三大功能：与笔记对话的多供应商 LLM 聊天、本地向量 RAG 语义搜索（含搜索标签页与 PDF 预览）、以及基于可视化节点编辑器的 25 种节点工作流自动化。支持同时配置多个供应商并按消息路由选择工具；AI 读写笔记走 function calling 并有 diff 历史与写入确认；另含语音对话、读 aloud、图像生成、网络搜索与聊天记录加密。移动端为实验性支持。
+面向 Obsidian 用户的开源 AI 插件，提供三大功能：与所选 LLM 提供商对话、基于本地向量检索的语义搜索（RAG）、含 25 种节点类型的可视化工作流自动化。支持函数调用读写笔记、实时语音对话、网页搜索（Tavily/Brave）、图像生成（Gemini/DALL-E）、AI 编辑历史 diff 追踪与聊天记录加密。多提供商可同时配置，CLI 后端（Claude Code、Codex CLI 等）只需账号无需 API key；iOS/Android 支持为实验性。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多供应商聊天与 CLI 后端（Claude Code / Codex CLI 账号免 API key）
-- 本地向量 RAG 语义搜索，搜索结果可流入对话
-- 可视化节点工作流（25 种节点类型）
-- AI 笔记编辑带 diff 历史追踪与按文件/文件夹的写入确认
+- 多提供商聊天：Gemini/OpenAI/Anthropic/OpenRouter/Grok/本地 LLM/CLI 后端
+- 本地向量 RAG 语义搜索，含专用搜索标签页与 PDF 预览
+- 可视化节点编辑器构建多步工作流（25 种节点类型）
+- 函数调用读写笔记，AI 编辑历史可 diff 追踪与恢复
 
 ## 适用场景
 
-- 在 Obsidian 中与整库笔记对话并让 AI 直接改写笔记
-- 对笔记库做语义检索并引用结果回答
-- 用可视化工作流自动执行多步笔记任务
-- 本地 Ollama/LM Studio 模型离线使用 AI 功能
+- 在 Obsidian 中直接与笔记对话并让 AI 读写编辑笔记
+- 用语义搜索代替关键词检索整个 vault
+- 用可视化工作流自动化多步笔记任务
+- 用本地 LLM 或 CLI 账号后端避免 API key 成本
 
 ## 场景标签
 
-`知识库管理` `RAG` `语义搜索` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `语音 Agent` `图像生成` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Free and open-source** AI assistant for Obsidian with **Chat**, **Workflow Automation**, and **Semantic Search (RA
-> L13: - **Vault Operations** - AI reads, writes, searches, and edits your notes with function calling (Gemini, OpenAI, An
 > L16: - **Semantic Search (RAG)** - Local vector search with dedicated search tab, PDF preview, and result-to-chat flow
+> L14: - **Workflow Builder** - Automate multi-step tasks with visual node editor and 25 node types
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `73f78adbbccd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8ba89a94c583` · [字段定义](../../DATASET.md)*

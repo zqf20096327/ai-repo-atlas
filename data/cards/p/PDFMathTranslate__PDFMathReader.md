@@ -1,17 +1,17 @@
 # PDFMathTranslate/PDFMathReader
 
-⭐ 100 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护 · 中文 README
+⭐ 100 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护
 
-**在任意平台实时翻译并阅读科学 PDF 文献**
+**科研 PDF 实时翻译阅读器：保留版式读外文文献**
 
-基于 Electron/Vue/PDF.js 的桌面阅读器，调用 PDFMathTranslate 及上游翻译内核在保留公式、表格版式的前提下实时翻译科学文档；提供三种翻译引擎（Ultra fast/Fast/Precise）、批注高亮、多语言界面与翻译缓存。桌面端提供 macOS/Windows/Linux 安装包，iOS 有配套客户端；翻译文本发送至 OpenAI 类服务，可能产生 API 费用；扫描件 OCR 与复杂版式保真不支持。
+基于 PDF.js、Vue 3 与 Electron 的桌面 PDF 阅读器，核心功能是在阅读时实时检测版式并翻译科学文献内容，保持公式、表格等要素完整。支持 macOS/Windows/Linux（iOS 为配套应用），提供三种翻译引擎档位（PDF Inspector 段落叠加、PDFMathTranslate、PDFMathTranslate-next），可接入主流 AI 提供商或 OpenAI 兼容 API。限制：macOS 为已测试平台；扫描版 PDF 需 OCR 而应用未实现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三种翻译引擎：PDF Inspector 段落叠加、PDFMathTranslate、PDFMathTranslate-next
-- 边读边译，保留公式与表格版式
-- 翻译文本跨文档、跨重启缓存
-- 支持 OpenAI 兼容 API 自定义翻译服务，密钥经 safeStorage/Keychain 加密存储
+- 边读边译：版式检测与翻译随阅读进行，保留公式与表格
+- 三档翻译引擎：Ultra fast / Fast / Precise（PDFMathTranslate 及 -next 内核）
+- 阅读辅助：缩略图/大纲/搜索、批注高亮、TF-IDF 术语强调与仿生阅读
+- 翻译缓存与并发去重，PDF 渲染与版式分析保持本地
 
 ## 适用场景
 
-- 用中文实时阅读英文科学论文并保留公式排版
-- 阅读时高亮批注并对照原文与译文
-- 为不同文档选不同速度与精度的翻译内核
+- 实时阅读外文科研论文并保留原始版式
+- 阅读时对照原文与译文做高亮批注
+- 通过 OpenAI 兼容 API 使用自有翻译服务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L14: Powered by PDFMathTranslate with frontier artificial intelligence.
+> L20: - **Read translated documents with layouts preserved**: Keep formulas, tables, and other essential content intact.
 > L153: |Fast|PDFMathTranslate|Translated PDF pages with formula preservation|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e7e09bcc7ae8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `858c2360926b` · [字段定义](../../DATASET.md)*

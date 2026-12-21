@@ -1,16 +1,16 @@
 # ahpxex/read-aware
 
-⭐ 549 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护 · 中文 README
+⭐ 549 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护
 
-**带自进化 AI 阅读代理的跨平台电子书阅读器**
+**面向读者的多格式电子书阅读器，内置可自演化的阅读 agent**
 
-面向 macOS、Windows、Linux、Android 和 iOS 的开源电子书阅读器，支持 EPUB、MOBI、AZW3、FB2、PDF 等格式并可完全离线使用。核心机制为单一本地代理编排检索、上下文组装、工具使用与记忆更新，记忆由跨书的阅读轨迹构建；沙箱化插件系统与代理共用同一领域 API 层，可从内扩展阅读器与代理。数据本地优先，同步经端到端加密，可选 ReadAware 中继或自托管 WebDAV。发布渠道提供各平台安装包，iOS 走 TestFlight。
+跨 macOS、Windows、Linux、Android、iOS 的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ/CBR 等格式，提供逐句阅读、标注、词汇收藏与阅读统计。核心是单个本地 agent：调用工具、结合上下文回答问题、跨书籍与笔记构建记忆；沙箱化插件系统可同时扩展阅读器与 agent 的工具。同步经端到端加密，可选 ReadAware relay 或自有 WebDAV。检索基于 SQLite FTS 而非向量数据库，阅读与笔记可完全离线使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一代理编排检索、上下文组装、工具使用与记忆更新
-- 沙箱插件市场提供 TTS、词典、主题、RSS、WebDAV 同步等插件
-- 端到端加密同步，支持 ReadAware 中继或自有 WebDAV 服务器
-- 本地优先：SQLite FTS 检索，无需向量数据库
+- 单 agent 编排检索、上下文组装、工具调用与记忆更新
+- 支持 EPUB/MOBI/AZW3/FB2/PDF/DOCX/CBZ 等多格式，可导入 Calibre metadata.db 与 Kindle/KOReader/Kobo 标注
+- 沙箱化插件市场：TTS 语音、词典、主题、RSS、WebDAV 同步等
+- 端到端加密跨设备同步，本地优先、离线可用
 
 ## 适用场景
 
-- 离线阅读 EPUB/MOBI/PDF 并做划线、高亮与笔记
-- 针对书中段落向 AI 提问并追踪想法
-- 多设备同步书籍进度、标注与阅读记忆
-- 安装插件扩展朗读、词典、订阅阅读等功能
+- 在一个应用里管理多格式电子书并跨设备同步进度与标注
+- 阅读中就生词或段落向 AI 提问并积累可复习的词汇
+- 通过插件扩展 TTS 朗读、词典、RSS 订阅等能力
+- 导入现有 Calibre 书库迁移阅读数据
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L6:  the agent alike. Underneath is a quiet, carefully made reader for EPUB,
-> L23: ReadAware is a free and open-source reader for macOS, Windows, Linux, Android,
+> L24: and iOS. At its center is a single agent that can use tools, answer questions
+> L33: - **Ask from the page.** Chat with AI about an unfamiliar passage, follow an
+> L114: ReadAware uses one agent to orchestrate retrieval, context assembly, tool use,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5fdbb08e0347` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e7b9a016be8d` · [字段定义](../../DATASET.md)*

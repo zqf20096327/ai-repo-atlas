@@ -2,9 +2,9 @@
 
 ⭐ 279 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/slow-stack/mneme) · [官网](https://www.npmjs.com/package/@modusensus/dsh-mneme) · 组织维护 · 中文 README
 
-**给 AI agent 提供跨会话长期记忆的本机插件**
+**给 AI agent 提供本机跨会话长期记忆的插件**
 
-面向 DeepSeek Harness 的长期记忆插件：会话结束时自动蒸馏事实、偏好与决定存入本机 SQLite 并生成十份可手改的 Markdown 镜像；下次对话按热度、近因、重要度排序注入相关记忆；空闲时段由 autoDream 合并重复、压缩陈旧、归档过期；冲突记忆冻结后由用户裁决。除以 DSH 插件形式运行外，还提供零依赖 MCP stdio server（独立包 mneme-memory）、独立 daemon 与 HTTP API 接入方式。要求 Node 24+，巩固与摘要默认走已配置的宿主模型。
+DeepSeek Harness 插件，把对话中的事实、偏好、决定蒸馏成本机 SQLite 记忆库，并生成十份可手改的 Markdown 镜像；召回时按热度、近因、重要度排序注入上下文，空闲期 autoDream 合并重复、压缩陈旧、归档过期。冲突记忆冻结并列由用户裁决，整理留有可复现的决策明细。也可经 MCP 独立包接入 Claude Code/Cursor 等客户端。要求 Node 24+，无遥测、无需自有 API Key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 跨会话记忆存储于本机 SQLite 加十份可手工编辑的 Markdown 镜像
+- 对话结束自动蒸馏为原子记忆，存本机 SQLite 加 Markdown 镜像
 - autoDream 空闲巩固：合并重复、压缩陈旧、归档过期
-- 四路并行召回并融合排序注入会话上下文
-- 通过 MCP server 供 Claude Code / Cursor / Codex / OpenCode 等客户端挂载六个记忆工具
+- 四路并行召回融合排序注入会话上下文
+- MCP stdio server（mneme-memory）供任意 MCP 客户端挂载六个记忆工具
 
 ## 适用场景
 
-- 让 AI 助手在多次对话间记住项目背景、偏好与决定
-- 以本地离线方式存储 agent 记忆，不依赖远程服务
-- 通过 MCP 把同一份记忆库接入多个编码客户端
-- 需要可审计、可手工接管记忆内容的 agent 系统
+- 让 agent 记住项目背景、偏好与已定决定，跨会话延续
+- 以可读可改的本地文件形式管理 agent 记忆数据
+- 为 Claude Code/Cursor 等 MCP 客户端接入长期记忆工具
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9c1b88dee96f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `30e588f8484a` · [字段定义](../../DATASET.md)*

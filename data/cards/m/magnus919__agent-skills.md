@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/magnus919/agent-skills) · 个人维护
 
-**面向 Hermes 等 agent 框架的 AI agent 技能合集**
+**为 Hermes 等智能体框架提供可复用技能包的开源格式合集**
 
-按 Agent Skills 开放格式组织的技能集合，包含可复用的工作流、协议与知识包，兼容任何支持该标准的 agent 框架。技能覆盖软件交付、敏捷、架构决策、调试、AI 治理、agent 评测与生产运维、多 agent 协作等场景，并按任务目标提供路由表指引选用。作者同时在此沉淀 agent 能力、治理、可观测性与多 agent 协作的实践经验。
+按 Agent Skills 开放格式组织的 AI 智能体技能合集，内容为可复用的工作流、协议与知识包，兼容任何支持该标准的智能体框架。技能覆盖软件交付、架构决策、调试、敏捷团队、AI 治理、运营经济、多智能体协作等场景，并按任务类型提供路由表（如 code-review、systematic-debugging、ai-governance）。作者同时在此沉淀评估、生产运维与治理方面的实践模式；每个技能条目注明适用边界与不应使用的场景。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 技能遵循 Agent Skills 开放格式，兼容支持该标准的框架
-- 按决策/任务目标组织的路由表，指向对应技能及边界说明
-- 含 agent-council 等以 pip 包形式发布的技能（基于 PydanticAI + PydanticGraph）
-- 覆盖评测与可观测性、生产运维控制面、AI 治理等运维主题
+- 技能遵循 Agent Skills 开放格式，兼容支持该标准的任意框架
+- 按任务决策路由表组织技能入口，覆盖交付、架构、治理等场景
+- 包含多智能体辩论技能 agent-council（pip 安装的 PydanticAI 包）
+- 每条技能声明适用边界与排除场景
 
 ## 适用场景
 
-- 为支持 Agent Skills 标准的 agent 框架扩充可复用工作流
-- 按具体任务（代码评审、调试、架构决策）查找对应技能
-- 为 agent 系统建立评测、发布门禁与可观测性实践
-- 开展组织级 AI 治理与运营经济性评估
+- 为支持 Agent Skills 格式的智能体框架补充工作流技能
+- 为团队引入 AI 治理与运营经济评估流程
+- 通过 agent-council 组建多智能体辩论面板
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`多智能体` `代码审查` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: A collection of AI agent skills — reusable workflows, protocols, and knowledge packs for agentic systems. Skills fol
 > L13: Start with the decision or job you have. These are links to existing skills, not
+> L92: Reference for the Agent Skills open format itself — directory structure, frontmatter schema, naming conventions, an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d25fde1620eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6d644c004a09` · [字段定义](../../DATASET.md)*

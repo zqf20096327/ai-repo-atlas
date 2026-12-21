@@ -1,10 +1,10 @@
 # Mithoslol/Filmworkbench
 
-⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
 
-**在自己电脑上用 AI agent 制作带对白短片的工具集**
+**在自己电脑上用 Agent 与 ComfyUI 生成有对白的 AI 短片**
 
-Filmworkbench 以 ZIP 发布，用户在 agent（Claude Code、Codex 或本地 LLM）中打开并按提示词驱动：agent 负责规划镜头、写提示词并检查片段衔接，MiniMax H3 在 ComfyUI 中于本地 GPU 渲染视频。三阶段流程产出 960×544 初剪、1080p 与可选 4K；片段在场景内首尾衔接以保持角色与房间一致，并内置针对 67 类已观察缺陷的检查。约需 55 GB 模型文件，NVIDIA 显卡为推荐路径，AMD/Apple/Intel 为实验性支持。
+面向想在本地制作 AI 短片的用户：用户在聊天中描述想法，Agent（Claude Code、Codex 或本地 LLM）规划镜头、写提示词并检查片段，MiniMax H3 在 ComfyUI 中用本机 GPU 渲染带对白和声音的片段。三阶段流程：960×544 初片、1080p 精修、可选 4K；场景内片段相互衔接以保持角色与房间一致，并内置 5 项缺陷检查。需 ComfyUI、模型许可及约 55 GB 模型文件；官方测试环境为 RTX 5090，8 GB 显卡可跑两段 stage 1 片段。以 ZIP 发布包提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Filmworkbench 以 ZIP 发布，用户在 agent（Claude Code、Codex 或本地 L
 
 ## 能力要点
 
-- agent 规划镜头、逐片段检查并重拍，跨镜头保持角色与场景一致
-- 三阶段流程：960×544 初剪、1080p master、可选 4K，同一素材可后期精修
-- 含 8 个场景配方教程、新手页与小显存（8 GB 卡级别）说明
-- Quick HD 在 CPU 上放大输出 1080p 快速导出
+- Agent 规划镜头、渲染并检查片段的完整流程（八个场景配方）
+- 场景内片段相互衔接，保持角色与房间一致并支持正反打对白
+- 三阶段产出：960×544 初片、1080p 精修、可选 4K
+- 针对 5 类观众可见缺陷的内置检查，本地 LLM 可参与
 
 ## 适用场景
 
-- 在自己电脑上生成带对白和声音的 AI 短片
-- 用对话逐步与 agent 共同打磨剧本和镜头
-- 小显存显卡环境下尝试短片渲染并预估耗时
+- 在自己的 GPU 上生成几分钟长、带对白和音效的短片
+- 与 Agent 逐步协作开发角色与剧本并逐段确认
+- 已有素材图片，让 Agent 衔接片段并做后续精修
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Filmworkbench 以 ZIP 发布，用户在 agent（Claude Code、Codex 或本地 L
 
 ## 证据(README 行号)
 
-> L5: **Describe your idea in chat.** Your agent plans the shots and checks the clips. MiniMax H3 renders the film with di
+> L1: # Filmworkbench: make AI short films on your own computer, with Claude Code, Codex or a local LLM
 > L33: Describe a film in your own language to Claude Code, OpenAI Codex or an agent running a local LLM. Filmworkbench gi
 > L35: 1. **Generate the film.** MiniMax H3 runs in ComfyUI on your GPU. Each clip in a scene picks up where the previous 
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1ea38dc54043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `aa4440dbb5c3` · [字段定义](../../DATASET.md)*

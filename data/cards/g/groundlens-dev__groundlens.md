@@ -2,9 +2,9 @@
 
 ⭐ 126 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
-**面向 LLM 回答的确定性校验引擎，留签名审计记录**
+**确定性校验引擎：核验 AI 回答的数字、日期与字段并留存签名证据**
 
-以确定性精确检查核对 LLM 回答中的数字、计算、日期与结构化字段，不依赖第二个 LLM，输出 PASS/REVIEW/FAIL 决策与哈希链式签名的记录，支持存入 JSONL/S3 Object Lock/Azure Blob/Postgres。提供 Langfuse、OpenTelemetry/Grafana、MCP 与 OpenClaw 技能集成，可外接 openai 兼容、Azure OpenAI、Bedrock 客户端作 judge（judge 只能升级为 REVIEW/FAIL）。字段语法仅覆盖部分英文与西班牙语表达。
+以 Rust 引擎实现的确定性校验层：将 LLM 回答中的数值计算、日期与结构化字段与可信来源比对，输出 PASS/REVIEW/FAIL 三态判定，并对每条记录签名、按链式哈希存储（JSONL/S3 Object Lock/Azure Blob）。基础包本地运行，无需模型、API key 或额外依赖；可与 LLM-as-judge 策略共存（FAIL 时阻止调用 judge），支持 Langfuse、OpenTelemetry/Grafana、MCP（Claude Code/Codex/Cursor/VS Code）及 OpenClaw 技能集成。字段语法仅覆盖部分英文与西班牙文表述。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 精确检查先行，PASS/REVIEW/FAIL 决策附签名记录
-- 记录以哈希链存入 JSONL/S3 Object Lock/Azure Blob/Postgres
-- 集成 Langfuse、OpenTelemetry/Grafana 指标、告警与仪表盘
-- 通过 MCP 暴露五个只读工具，适配 Claude Code/Codex/Cursor 等
+- 确定性精确检查优先，无需第二个 LLM 作为 judge
+- 签名记录链式存储：JSONL、S3 Object Lock、Azure Blob 三种 sink
+- 四类公共数据集基准（SEC/Jira/NYC 311/FinQA），中位延迟 0.1–0.26 ms
+- MCP 服务器提供 5 个只读工具，支持主流编码客户端接入
 
 ## 适用场景
 
-- 在 AI 助手发送含数字的回答前校验其与源记录一致
-- 按 EU AI Act 高风险策略留存可验证的审计证据
-- 用 Grafana 监控回答通过率并对失败率告警
+- AI 助手输出财务数字前先核验是否与台账一致
+- 满足 EU AI Act 等治理要求时留存签名审计证据
+- 已有 LLM-as-judge 流程中用精确检查先行过滤，降低 judge 调用
+- 在 Langfuse/Grafana 中监控回答的 FAIL 率并配置告警
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
-> L245: The exact checks can flag incorrect figures, arithmetic errors, mismatched entities and unexpected units. They can
-> L254: |Adapter|Client|
+> L20:  Deterministic
+> L191: - **Metrics:** `groundlens_decisions_total{decision, policy}`, `groundlens_reasons_total{reason, decision, policy}
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5eeedada8116` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `17165e5affc7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
 
-**Windows 桌面语音助手：说一句话替你点击打字**
+**开源 Windows 语音桌面助手：替你点击和输入的计算机操作 agent**
 
-MIT 协议、Rust 编写的桌面语音助手与 computer-use agent：按住 Ctrl+Space 说话、唤醒词或输入文字，本地 Whisper 转写，简单命令（计算器、压缩、定时）不经 AI 直接执行，复杂任务交给所选云端或本地模型，通过读取屏幕与操控鼠标键盘完成任务，无需逐应用插件。提供确认危险步骤、碰鼠标暂停、双击 Esc 停止等安全机制；私人模式可屏蔽全部云服务。Windows 提供安装包，macOS 处于早期，Linux 仅可自行编译。
+Mikuda 是面向 Windows 10/11 的免费开源桌面语音助手与 computer-use agent，以 Rust 编写、MIT 许可。工作流程四步：Ctrl+Space 或唤醒词语音输入（本地 Whisper 转文字）、简单命令无需 AI 直接处理（支持英语与孟加拉语）、按屏幕观察并用鼠标键盘执行操作、口头与文字汇报结果。AI 后端可选 Claude、Codex（ChatGPT 套餐）、Gemini 或本地模型，支持私有模式阻断全部云服务，并提供四类安全控制（触碰鼠标暂停、风险步骤确认、双击 Esc 停止、语音撤销）。当前为 beta，Mac 支持较早，Linux（X11）非常早期，Wayland 尚无法读取屏幕。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ MIT 协议、Rust 编写的桌面语音助手与 computer-use agent：按住 Ctr
 
 ## 能力要点
 
-- 语音本地转写（Whisper），支持英语与孟加拉语的离线日常命令
-- 通过屏幕读取与鼠标键盘操控执行任务，无需逐应用插件
-- 可接入 Claude/Codex/Gemini/本地模型，或完全不使用 AI
-- mikuda mcp 作为 MCP 服务器，供 Claude Code 等助手访问屏幕
+- 语音输入经本地 Whisper 在本机转文字，简单命令不调用 AI（英语与孟加拉语）
+- 观察屏幕并以鼠标键盘操作任意应用，无需逐应用插件
+- AI 后端可选：Claude（经 Claude Code）、Codex、Gemini、本地模型或无 AI
+- `mikuda mcp` 提供 MCP 服务器，其他 AI 助手可经其操作屏幕
 
 ## 适用场景
 
-- 一句话让电脑代为操作：找视频、填表格、开应用
-- 本地模型或私人模式下不让请求离开本机
-- 通过 MCP 让其他 AI 助手借用屏幕操作能力
+- 用一句话让电脑在已有应用中执行任务（如搜视频并填入表格）
+- 在孟加拉语场景下进行本地语音控制
+- 通过本地模型或私有模式实现不外发的日常命令
+- 让 Claude Code 等助手经 MCP 查看并使用屏幕
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dff41c581470` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `87689e2303e3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pragatidev/AIAgentsBootcamp) · 个人维护
 
-**AI Agent Udemy 课程配套实验仓库，含三个构建项目**
+**Udemy AI Agent 课程的配套实验代码仓库**
 
-Udemy 课程 AI Agents Bootcamp 的配套代码仓库，提供三个实验构建：LangGraph 客服台（检索、挂起退款、引用、拒答）、研究报告 Agent（计划、子代理、带来源报告）、简历 map-reduce 流水线。每个实验以 .py 与 .ipynb 双格式提供，含测试、评测金标集、FastAPI 服务入口与 Streamlit 界面。需 Python 3.13 与 requirements.txt 安装；模型调用可离线通过 Ollama 完成，无 key 时相关测试自动跳过。
+Udemy 课程 AI Agents Bootcamp（编号 6521157）的配套仓库，以真实工程结构组织三个实验项目：LangGraph 客服台、研究报告 agent、简历流水线。每个课程讲座对应 labs/ 下的脚本与 notebook 双版本，含测试、评估 golden set、FastAPI 服务门与 Streamlit 界面。无云密钥可运行 pytest，模型调用可走本地 Ollama（qwen3:8b）。2025 旧版课程内容在 original-2025 分支归档。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Udemy 课程 AI Agents Bootcamp 的配套代码仓库，提供三个实验构建
 
 ## 能力要点
 
-- 三个完整构建：LangGraph 客服台、研究报告 Agent、简历处理流水线
-- 每个实验提供 .py 脚本与 .ipynb 双格式
-- 含 pytest 测试、golden set 评测文件与 FastAPI 服务入口
-- 无云 key 时测试跳过，可用本地 Ollama 运行模型调用实验
+- 三个完整构建：LangGraph 客服台、多子代理研究报告、简历 map-reduce 流水线
+- 每讲座对应 .py 与 .ipynb 双版本实验文件
+- 无密钥环境可运行 pytest，模型调用支持本地 Ollama
+- 含 FastAPI 服务门、golden set 评估与退款人工审核流程
 
 ## 适用场景
 
-- 跟随 Udemy 课程逐讲运行对应实验代码
-- 本地离线跑通 RAG 与多 Agent 实验
-- 参照仓库结构学习模块、测试、评测与部署组织方式
+- 跟学 Udemy 课程时在本地运行配套实验
+- 用本地 Ollama 模型练习构建 LangGraph/RAG 应用
+- 参考含测试、评估与部署结构的 agent 工程组织方式
 
 ## 场景标签
 
-`教程课程` `RAG` `多智能体` `模型评测` · 领域:Agent 开发
+`教程课程` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Companion repo for the Udemy course AI Agents Bootcamp (listing 6521157).
+> L7: Three builds:
 > L9: - DataFlow desk: a LangGraph support desk with retrieve, a parked refund, citations, and a refuse line.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `81daca5decdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6478fed721f8` · [字段定义](../../DATASET.md)*

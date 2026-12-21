@@ -2,9 +2,9 @@
 
 ⭐ 125 · Zig · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
-**在本地电脑上运行工具的桌面 AI 代理应用**
+**本地执行工具的桌面 AI 代理应用：聊天、定时任务与多代理协作**
 
-单一程序 `garrett` 启动本地服务器与桌面窗口，提供可执行操作的聊天：运行 shell 命令与 Python、读写工作目录文件、抓取网页。聊天、定时任务与多代理 swarm（需 Max 计划）默认使用托管账号推理，消耗配额与积分；另提供本地推理模式（自备本地模型服务器端口与模型名）与单次临时托管模式作为隐私选项。可选浏览器扩展让应用驱动用户自己浏览器的一个后台标签页。支持 Windows/macOS/Linux 及移动端 Web 应用，从源码构建需 Zig 0.16。
+用 Zig 编写的单程序桌面应用：启动本地服务器并叠加桌面窗口。聊天代理可在本机运行 shell 命令与 Python、读写文件、抓取网页，并可选用账户侧工具；支持按计划执行提示的定时任务、多代理协作的 swarms（需 Max 计划）、只读导入网页聊天记录、可选浏览器扩展驱动后台标签页。默认使用托管推理并计入额度，也提供本地推理服务器模式与一次性托管提问模式。覆盖 Windows/macOS/Linux 及移动端 Web 应用，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 聊天可执行本地工具：shell、Python、文件读写、网页抓取
-- 定时任务与多代理协同（swarms，需 Max 计划）
-- 本地推理模式可跳过登录与托管回退，仅模型服务器接收对话
-- 支持 Microsoft Store/winget/brew/Linux 多仓库/Flatpak/安装脚本等多种分发
+- 代理在本机运行 shell/Python、读写文件与抓取网页
+- 定时任务与多代理 swarms 协作（swarms 需 Max 计划）
+- 本地推理模式：接入自建的本地推理服务器并跳过登录
+- 可选浏览器扩展以用户登录驱动后台标签页
 
 ## 适用场景
 
-- 让代理在本地电脑上代为执行命令与文件操作
-- 给提示词设置计划由应用定时运行
-- 多代理围绕同一目标协作
-- 使用自有本地模型服务器避免对话上传托管服务
+- 让聊天代理在本机执行命令、处理文件与网页抓取
+- 为提示词设置计划定时自动执行
+- 多个代理协同完成同一目标
+- 通过本地推理服务器避免对话进入托管服务
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: The Agent Garrett desktop app runs tools on your computer. Regular chats, scheduled tasks and
 > L21: - **Chat.** A chat that can act: it runs shell commands and Python, reads and writes files in its
-> L41: - **Desktop chat uses hosted inference.** Requests count against your allowance and credits.
+> L25: - **Tasks.** Give a prompt a schedule and the app runs it for you.
+> L26: - **Swarms.** Several agents working one goal together. Swarms need the Max plan, and only
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `9f61acd3b8ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `bcb8a9c60071` · [字段定义](../../DATASET.md)*

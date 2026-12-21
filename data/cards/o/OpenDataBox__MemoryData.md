@@ -1,10 +1,10 @@
 # OpenDataBox/MemoryData
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OpenDataBox/MemoryData) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护
+⭐ 155 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OpenDataBox/MemoryData) · [官网](https://arxiv.org/abs/2606.24775) · 组织维护 · 中文 README
 
-**为记忆增强 Agent 提供统一执行接口的基准测试套件**
+**LLM 智能体记忆系统的统一基准评测套件**
 
-MemoryData 是面向研究的记忆基准套件，统一了 5 个基准家族（MemoryAgentBench、LifelongAgentBench、LoCoMo、LongBench、MemBench）、22 个方法预设和一个共享 agent 运行时，使异构记忆架构在一致执行接口与稳定产物布局下可比。所有运行经 main.py 启动，通过数据集 YAML 选择执行管线；每个运行输出结果 JSON、持久化 agent 状态与可选日志。要求 Linux、Conda 与 OpenAI 兼容模型端点；数据集不随仓库捆绑，缺失时自动回退加载官方副本；DB-Bench 任务执行需 Docker；MemoRAG 方法需 NVIDIA GPU。
+面向 LLM 智能体记忆系统的开源基准套件，覆盖长对话问答、跨会话推理与多轮数据库操作等 5 个评测负载，通过统一入口 `main.py` 与 YAML 预置文件运行 22 种方法，方法与任务独立配置。除端到端评测外，还提供 4 个针对表示存储、抽取、检索路由与维护的模块级微基准。运行需 Linux、Conda 与 OpenAI 兼容端点；DB-Bench 需本地 Docker 运行 MySQL，MemoRAG 预置需 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ MemoryData 是面向研究的记忆基准套件，统一了 5 个基准家族（
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@ MemoryData 是面向研究的记忆基准套件，统一了 5 个基准家族（
 
 ## 能力要点
 
-- 统一启动器 main.py，方法与基准通过同一对配置文件切换
-- 22 个扁平化 YAML 方法预设，覆盖基线、顺序、结构拓扑与混合四类架构
-- 每个运行输出结构化产物（结果 JSON、agent 状态、可选日志）支持复现后处理
-- 三套 Conda 环境定义覆盖各方法家族并控制依赖冲突
+- 统一启动器运行 5 个评测负载与 22 个方法预置
+- 端到端评测与 4 个模块级微基准（存储/抽取/检索/维护）
+- 结果、代理状态与检索缓存按 `--artifact_root` 结构化保存
+- 评测数据打包于 Zenodo 供复现实验
 
 ## 适用场景
 
-- 在统一接口下对比多个记忆增强 Agent 方法的评测结果
-- 复现论文中跨基准的记忆方法实验
-- 为新记忆架构选取合适的基准家族与预设配置
+- 在相同任务与评分规则下比较不同记忆方法
+- 评估记忆读写开销与任务性能的权衡
+- 复现论文中的 LoCoMo、LongMemEval 等实验结果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ MemoryData 是面向研究的记忆基准套件，统一了 5 个基准家族（
 
 ## 证据(README 行号)
 
-> L35: Memory-augmented agents, structured memory architectures, and retrieval-based baselines are usually evaluated in is
-> L37: **MemoryData closes that gap.** It is a research-oriented benchmark suite that unifies five benchmark families (Mem
-> L61: **Prerequisites:** Linux, Conda, and an OpenAI-compatible model endpoint. Conda installs the tested Python 3.11 run
+> L35: **MemoryData is an open-source benchmark suite for memory systems in LLM agents.** It helps researchers and develop
+> L37: **End-to-end evaluation** supports five workloads and 22 method presets through a common interface. Methods and tas
+> L63: For a first run, use the default Long Context preset to answer one EventQA question from MemoryAgentBench. This che
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `bbf20e2b892b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1947fc37a7e4` · [字段定义](../../DATASET.md)*

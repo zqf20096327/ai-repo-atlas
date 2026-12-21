@@ -2,9 +2,9 @@
 
 ⭐ 210 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
 
-**面向 agent/开发者的 AI PPT 工具精选清单**
+**AI PPT、PPTX 自动化与幻灯片工作流工具精选清单**
 
-收录 AI PPT、PowerPoint 自动化、PPTX 编辑与幻灯片工作流相关的 GitHub 项目，强调精选而非全量链接。按 HTML 风格、图片生成式、PPTX 库生成式三类组织，每个条目标注可编辑性与是否附带 Skill/MCP。仓库自带 awesome-ai-ppt skill，可通过 npx 安装，让 AI 结合清单为用户场景推荐工具并辅助贡献。维护者同时提供静态站点浏览。
+面向 agent 与开发者的开源项目精选清单，收录可创建、编辑、转换或检查演示文稿的 GitHub 仓库，按 HTML 风格、图片生成式、PPTX 库生成式三类组织，每条附简介、可编辑性与 Star 数。仓库自身提供 awesome-ai-ppt skill，可通过 npx 安装，由 AI 结合清单个性化推荐合适工具。维护者声明这是精选列表而非全量链接大全。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 三类组织：HTML 风格、图片生成式、PPTX 库生成式
-- 条目带可编辑性与 Skill/MCP 标注
-- 提供 awesome-ai-ppt skill 供 agent 个性化推荐
-- 配套静态网站
+- 按 HTML-first、Image-first、PPTX-native 三类组织收录条目
+- 提供 awesome-ai-ppt skill，可经 npx 安装并由 agent 调用做工具推荐
+- 每条条目标注可编辑性、Skill 支持与 Star 数
 
 ## 适用场景
 
-- 为我的技术文章找合适的 AI PPT 生成方案
-- 让 agent 根据我的材料推荐可编辑 PPTX 工具
-- 调研 AI 幻灯片工作流的项目生态
+- 为制作 PPT 的 agent 查找合适的幻灯片生成 skill 或工具
+- 将技术文章或论文转换为可编辑演示文稿前比较方案
+- 筛选支持导出原生可编辑 PPTX 的开源项目
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b84e8658bcd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8f87e5ddeecc` · [字段定义](../../DATASET.md)*

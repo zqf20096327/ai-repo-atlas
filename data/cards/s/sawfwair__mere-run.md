@@ -1,10 +1,10 @@
 # sawfwair/mere-run
 
-⭐ 102 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
+⭐ 102 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 个人维护
 
-**本地 AI 运行时 CLI：媒体生成、模型管理与 OpenAI 兼容 API**
+**在 Mac 本地运行多模态 AI 模型与 API 服务的 CLI 工具**
 
-面向开发者与创作者的本地 AI 运行时，通过 CLI 生成图像、视频、音乐、语音、音效，运行文本/多模态模型，并覆盖深度/3D 重建、地理空间推理、LoRA 适配器训练与模型评测。内置模型目录与 model pull 下载管理，可启动 OpenAI 兼容 API 服务，支持可移植工作流图（本地/SSH/relay 执行）。主平台为 Apple Silicon macOS，另提供 headless Linux CUDA 包，配套 macOS Studio 应用与 iOS 客户端。
+面向 Apple Silicon Mac 的本地模型运行工具，提供 CLI 与 Studio 两种界面，共享模型与运行历史。覆盖聊天、图像生成与编辑、视频与音频生成、语音合成/转录、视觉定位与 OCR、嵌入、LoRA 训练、评测等任务；模型经 `model pull` 下载，带预检报告显示磁盘与内存需求及许可条款确认。另含环回地址的 OpenAI 兼容 API 服务器与远程执行/中继工作流。macOS 15+ 为起点，Linux 提供无头主机包。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单一路径覆盖文本、图像、视频、音乐、语音、3D、地理空间等多类推理工作流
-- model pull/catalog 提供模型下载计划预检、许可条款接受与校验状态
-- OpenAI 兼容 API 服务（chat/embeddings/images/speech/transcription）
-- 本地 LoRA 适配器训练与评测包/基准/提升凭据流程
+- CLI 与 Studio 两种界面共享模型与运行历史
+- OpenAI 兼容 API 服务器，支持 embeddings/图像/视频/语音/视觉路由
+- model pull 带 --preflight 预检：来源、磁盘需求、阻塞项
+- 支持 LoRA 适配器训练、评测包运行与模型基准
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上离线运行聊天与图像/视频/音乐生成
-- 将本地模型以 OpenAI 兼容 API 供其他客户端调用
-- 本地训练 LoRA 适配器并跑评测基准
-- 对影像做分割、追踪、OCR、深度与 3D 重建
+- 在 Mac 上离线聊天、生成图像/语音/音乐/视频
+- 本地启动 OpenAI 兼容 API 供其他客户端调用
+- 对本地媒体做转录、说话人分离、OCR 与目标跟踪
+- 下载模型前预检内存、磁盘与许可条件
 
 ## 场景标签
 
-`模型评测` `图像生成` `视频生成` `语音识别` · 领域:评测与运维
+`图像生成` `语音合成` `视频生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12: mere.run is a local AI runtime for developers and creators. Use its command-line
-> L15: OpenAI-compatible API, and run portable workflow graphs.
-> L108: |API serving|`api serve`, `open-webui quickstart`, `model runtime`, `status`|OpenAI-compatible chat, embeddings, i
+> L12: Run AI models on your Mac with the `mere.run` command-line interface (CLI)
+> L121: |API serving|`api serve`, `open-webui quickstart`, `model runtime`, `status`|Serve local models, connect clients, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6a0acbe237de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9f7cae8db927` · [字段定义](../../DATASET.md)*

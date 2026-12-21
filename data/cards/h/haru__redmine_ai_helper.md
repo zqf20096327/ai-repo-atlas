@@ -2,15 +2,15 @@
 
 ⭐ 113 · Ruby · MIT · 推送 2026-12-20 · [GitHub](https://github.com/haru/redmine_ai_helper) · [官网](https://www.redmine.org/plugins/redmine_ai_helper) · 个人维护
 
-**为 Redmine 项目管理加 AI 聊天、MCP 与向量搜索的插件**
+**为 Redmine 添加 AI 聊天、智能补全与向量搜索的插件**
 
-以 Redmine 插件形式提供 AI 辅助功能：在 Redmine 界面右侧增加可弹出/拖动的 AI 聊天侧栏，支持问题检索、Issue 与 Wiki 内容摘要、源码解释、从 Issue 生成子任务、行内补全、拼写检查、待办与负责人建议、自定义提示命令等。集成 MCP Server，使用 Qdrant 做向量搜索以支撑相似 Issue 检索与重复检测；支持多模态附件分析（图片、PDF、音频等）与多种 AI 模型/服务。健康报告支持 Markdown/PDF 导出与 REST API 定时生成。
+以 Redmine 插件形式提供，在界面右侧添加 AI 聊天侧边栏（可切换为可移动弹窗），功能包括 issue 搜索与摘要、从 issue 生成子任务、issue 描述与 wiki 的行内补全、拼写检查、基于历史与工作量的负责人推荐、待办建议，以及可导出 Markdown/PDF 的项目健康报告（含 REST API 与 cron 定时生成）。支持多模态附件分析、多种 AI 模型/服务接入、MCP server 集成，向量搜索依赖 Qdrant（相似 issue 搜索与重复检查需先配置）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AI 聊天侧栏与可复用自定义提示命令（全局/项目/用户三级）
-- 基于 Qdrant 的向量搜索：相似 Issue 检索与重复 Issue 检测
-- 集成 MCP Server，支持多模态附件分析
-- 项目健康报告：历史追踪、图表指令、Markdown/PDF 导出与 REST API
+- AI 聊天侧边栏/弹窗内嵌 Redmine，支持 issue 摘要、子任务生成、代码讲解
+- 行内补全与拼写检查，补全行为可经 config.yml 调参
+- 项目健康报告：历史对比、图表指令、Markdown/PDF 导出与 REST API 定时生成
+- MCP server 集成与基于 Qdrant 的向量搜索
 
 ## 适用场景
 
-- 在 Redmine 里用 AI 摘要 Issue、生成评论草稿和子任务
-- 创建新 Issue 前用向量搜索检查是否已有重复条目
-- 用 cron 定时通过 REST API 自动生成项目健康报告
+- 在 Redmine 里让 AI 总结 issue、生成评论草稿与子任务
+- 创建 issue 时检查重复项并推荐负责人
+- 用 cron 定时生成项目健康报告并追踪趋势
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `语义搜索` · 领域:对话与助手
+`聊天机器人` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: The Redmine AI Helper Plugin adds AI chat functionality to Redmine, enhancing project management efficiency through
+> L32: - Supports multiple AI models and services
 > L33: - MCP server integration
-> L34: - Vector search using Qdrant
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9cf73493ebf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a433db7c8c52` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # yangheng95/opencorvus
 
-⭐ 308 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护 · 中文 README
+⭐ 308 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护
 
-**面向开发者的多小时长程多智能体编排运行时**
+**多小时长任务的开源多智能体编排运行时与工作台**
 
-OpenCorvus 是一个开源多智能体 harness：用户提供完整任务说明书，由协调的专家小组完成资料调查、实现、对抗性审计、自动修复与交付验证。核心机制包括 122 个签名专家小组、DAG 调度与精炼循环、SQLite 事件账本跨重启恢复、前缀稳定提示以维持 KV 缓存命中率、以及沙箱化执行。运行时为 Bun 1.4，提供桌面工作台（Tauri + SolidJS）、CLI 与 13 个聊天通道，支持自托管，MIT 许可。
+开源多智能体 harness：接收一份完整规格说明，由协调的专家小队执行一手资料调研、实现、独立对抗审计、自动自修复与验证交付。运行时基于 Bun 1.4.3，提供 Tauri + SolidJS 桌面工作台与 CLI，用 SQLite 事件账本实现跨重启恢复，前缀稳定的提示构造维持 KV 缓存命中率，分段流式压缩保留原始消息身份。接入 87 个模型供应商，MIT 许可、可自托管。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenCorvus 是一个开源多智能体 harness：用户提供完整任务说明�
 
 ## 能力要点
 
-- 122 个签名专家小组，支持 DAG、精炼循环与条件分支的任务组合
-- SQLite 事件账本实现跨重启的持久化与恢复
-- 前缀稳定提示构造与分段流式压缩保持长程上下文
-- Tauri + SolidJS 桌面工作台与 QuickJS WASM 脚本沙箱
+- 122 个签名专家小队，支持 DAG 编排、精炼循环与条件分支
+- 独立对抗审计小队发现问题并触发上游自修复
+- SQLite 事件账本支持崩溃后恢复会话
+- QuickJS WASM 脚本沙箱与 OS 级 workspace-write 权限策略
 
 ## 适用场景
 
-- 提交一份完整规格说明让多智能体小组自主完成工程实现
-- 对生成的代码与结论做独立对抗性审计并自动修复
-- 数小时不间断的长程研究或开发任务运行
+- 提交完整规格让多智能体团队连续数小时完成工程实现
+- 对智能体产出的代码与数据完整性做独立审计
+- 运行量化研究、可玩游戏或自著论文等长时交付任务
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ OpenCorvus 是一个开源多智能体 harness：用户提供完整任务说明�
 ## 证据(README 行号)
 
 > L5:  Open-source multi-agent harness for multi-hour work: hand OpenCorvus one full specification, and coordinated expert
+> L31: Interactive coding copilots excel at five-minute local edits, and raw agent SDKs require you to build your own pers
 > L82: 2. Connect any of the `87` supported model providers (local keys or self-hosted endpoints).
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8723bbe2d1de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5ae891ca13b3` · [字段定义](../../DATASET.md)*

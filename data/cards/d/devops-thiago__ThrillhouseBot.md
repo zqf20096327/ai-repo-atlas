@@ -2,9 +2,9 @@
 
 ⭐ 40 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**AI 审查 GitHub PR 的 Quarkus GitHub App，行内建议与仪表盘**
+**自托管 GitHub App：用 AI 审查 PR 并发内联建议**
 
-以 GitHub App 形式部署的 PR 审查机器人：将 diff 发送到 OpenAI 兼容的 chat API，按正确性、安全、回归等维度产出分级发现，发布可一键应用的行内建议，并对发现做第二遍核验。支持 13 种斜杠命令（审查、摘要、生成测试、变更日志等）与 @ 提及对话，提供批次并行、token 预算控制、follow-up 复查与仓库级记忆。以 GraalVM 原生二进制分发，附带 Next.js 实时仪表盘与 OpenTelemetry/Prometheus 指标。
+基于 Quarkus 并以 GraalVM 原生二进制分发的 GitHub App，将 PR diff 发送到 OpenAI 兼容的 chat API（含 Ollama 本地模型），产出正确性、安全、回归等维度的审查发现并分级标注，支持一键应用的内联建议、二次核对、跟进复审、评论命令（/review、/improve、/generate-tests 等）与仓库级学习记忆。提供 Next.js 实时仪表盘、OpenTelemetry 指标与成本统计；通过环境变量配置 provider，审查语言取决于所配置的模型。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- diff 审查并发布可一键应用的行内建议，发现按 critical/high/medium/low 分级
-- 13 种斜杠命令与 @thrillhousebot 对话交互，支持 /remember 仓库级约定记忆
-- 任何 OpenAI 兼容端点均可接入，DeepSeek 为默认 provider，支持 Ollama 本地模型
-- Next.js 实时仪表盘与 OTLP/Prometheus 可观测性导出
+- 支持任意 OpenAI 兼容端点，含 Ollama 本地模型，DeepSeek 为默认 provider
+- 大 diff 按令牌预算分批并行审查，超预算文件单独列出
+- 二次核对发现与建议、跟进复审追踪发现是否修复
+- 评论命令集（/review、/summary、/improve、/generate-tests、/fix 等）与可选的凭据泄漏确定性扫描
 
 ## 适用场景
 
-- 给团队仓库自动审查每个 PR 并给出行内修复建议
-- 用本地 Ollama 模型自托管跑代码审查
-- 跟踪早期审查发现是否已在后续提交中修复
-- 统计各模型审查成本与 token 消耗
+- 给自托管仓库接入自动 PR 代码审查
+- 用本地 Ollama 模型在无云端 API 的情况下审查代码
+- 通过评论命令生成 PR 描述、变更日志与单元测试建议
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L15: ThrillhouseBot is a GitHub App that reviews pull requests. It is built with
-> L16: Quarkus and distributed as a GraalVM native binary. It sends diffs to an
+> L17: OpenAI-compatible chat API, including local models served by Ollama. The model
 > L33: - Reviews diffs for correctness, security, regressions, stale comments and code quality, and tags every finding `cr
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7f7de0ca388c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `82a7dabae76c` · [字段定义](../../DATASET.md)*

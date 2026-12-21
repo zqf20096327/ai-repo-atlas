@@ -2,9 +2,9 @@
 
 ⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/DrejT/alineo) · [官网](https://alineo.tech) · 个人维护
 
-**沙箱化 AI agent 集群的控制平面：运行/分叉/暂停/审计多个 agent**
+**沙箱化 AI agent 集群的控制平面：运行/分叉/暂停/检查点**
 
-面向多 agent 编排的基础设施：以 TypeScript SDK、daemon（alineod）和 CLI 组成，让每个 agent 在独立的 OpenSandbox 容器中运行。支持从运行中的沙箱分叉子 agent（继承磁盘上的 checkout 与已安装包）、中途转向或暂停 agent、通过 ledger 回放使 daemon 崩溃后恢复集群、对高危工具调用与网络出口设置人工审批，并将所有执行与工具调用写入 SQLite/Postgres 持久账本。给需要在本地运行并管控多个编码 agent 的开发者使用；Apache 2.0，本地运行无需账号。
+alineo 提供一个管理多沙箱 agent 的控制平面，包含 TypeScript SDK、守护进程 alineod 与 CLI。核心能力包括从运行中的 agent 分叉子沙箱（保留磁盘上的 checkout 与已装包）、中途转向/暂停/恢复、守护进程崩溃后通过账本重放重连、对高风险工具调用与网络出口做人工审批门控，以及将所有执行与工具调用记录到 SQLite 或 Postgres 账本。agent 运行于 OpenSandbox 容器内，可本地运行、无需账号，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 从运行中的沙箱分叉子 agent，继承已有环境
-- 中途转向/暂停/恢复 agent，无需重启
-- daemon 崩溃后通过 ledger 回放恢复集群
-- 高危操作人工审批与 SQLite/Postgres 审计账本
+- 从运行中沙箱分叉子 agent，保留 checkout 与已安装包
+- 中途转向/暂停/恢复，无需重启
+- alineod 崩溃后重放账本并重挂在途任务
+- 工具调用与网络出口人工审批门控及审计账本
 
 ## 适用场景
 
-- 编排多个沙箱化编码 agent 协作完成代码审查等任务
-- 对 agent 的工具调用与网络访问做审批和审计
-- 需要可分叉、可恢复的长期 agent 集群运维
+- 并行运行多个代码审查 agent 并合并各自结论
+- 对 agent 的危险操作设置人工审批闸口
+- 审计并持久化记录每个 agent 的执行与工具调用
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A control plane for swarms of sandboxed agents.**
+> L55: |`alineo`|Run Pi coding agents in sandbox containers|
 > L73: Agent products give you one agent. Sandbox providers give you a box. alineo is the layer between them: it runs many
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `7e8252cc583b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7b386691fcf3` · [字段定义](../../DATASET.md)*

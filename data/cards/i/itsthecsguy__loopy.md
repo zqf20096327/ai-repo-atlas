@@ -2,9 +2,9 @@
 
 ⭐ 68 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
-**面向本地 GPU/Metal 的自托管 LLM 推理引擎**
+**自托管本地 LLM 推理引擎，支持 Metal/CUDA 与 OpenAI 兼容 API**
 
-用 Rust 编写的自托管 LLM 推理引擎，支持在 Apple Silicon（Metal）与 NVIDIA GPU（CUDA）上运行 GGUF 格式模型。提供终端聊天、Web UI 与 HTTP API 三种使用方式，兼容 OpenAI 与 Anthropic 客户端接入。安装方式包括 GitHub Releases 预编译包与 cargo 源码构建（需 Rust 1.88+）。README 给出与 llama.cpp 和 Ollama 在相同模型文件与机器上的吞吐对比表，部分行显示比值高于 1.00x，部分行（如 Gemma 4 prefill）低于 1.00x。模型权重有独立许可条款。
+用 Rust 编写的自托管 LLM 推理引擎，在 Apple Silicon（Metal/MLX）和 NVIDIA GPU（CUDA）上本地运行 GGUF 模型。提供终端聊天（loopy run）、带 Web UI 的服务器（loopy serve）和 HTTP API，暴露 OpenAI 与 Anthropic 两种 Base URL 供客户端接入；内置模型清单（Gemma/Inkling/Qwen 等内置名）可直接 pull，也接受任意 GGUF 路径。默认仅绑定本机，对外绑定需设置 LOOPY_API_KEY。需 Rust 1.88+ 从源码构建，Linux 需 NVIDIA 驱动与 CUDA Toolkit 12.8+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 Metal（Apple Silicon）与 CUDA（NVIDIA GPU）双后端运行 GGUF 模型
-- 提供终端聊天、Web UI 和 HTTP API，兼容 OpenAI/Anthropic 客户端
-- 支持从 Hugging Face 拉取模型（loopy pull）及直接传入本地 GGUF 路径
-- README 附带与 llama.cpp、Ollama 的同机同模型吞吐对比数据
+- 支持 Apple Silicon Metal 与 NVIDIA CUDA 两种后端运行 GGUF 模型
+- 同时提供 OpenAI 与 Anthropic 两种 API Base URL
+- 终端聊天与带 Web UI 的本地服务器两种使用方式
+- 内置模型名可直接 pull，也可传入任意 GGUF 路径
 
 ## 适用场景
 
-- 在本地终端直接与 GGUF 模型对话
-- 自托管推理服务并通过 API 接入现有客户端
-- 在 Apple Silicon 或 NVIDIA GPU 上本地运行内置命名的开源模型
+- 在本地机器上自托管运行 GGUF 语言模型
+- 通过 OpenAI/Anthropic 兼容端点接入现有客户端
+- 在终端进行无服务器的命令行聊天
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L8: Run GGUF language models locally on Apple Silicon Macs or Linux machines with NVIDIA GPUs. Chat in a terminal or bro
-> L42: Install Rust 1.88 or newer. On Apple Silicon, install Xcode Command Line Tools. On Linux, install the NVIDIA driver
-> L47: cargo build --release --locked -p loopy-cli
+> L44: Install Rust 1.88 or newer. On Apple Silicon, install Xcode Command Line Tools. On Linux, install the NVIDIA driver
+> L99: |OpenAI|`http://127.0.0.1:8080/v1`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `aaf23f9b52d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0068bfcc2c64` · [字段定义](../../DATASET.md)*

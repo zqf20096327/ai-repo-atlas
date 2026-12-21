@@ -1,10 +1,10 @@
 # fiyo/DBCheck
 
-⭐ 194 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 个人维护 · 中文 README
+⭐ 194 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fiyo/DBCheck) · [官网](https://raccoonx.cn) · 组织维护 · 中文 README
 
-**面向 DBA/运维的多数据库巡检与智能诊断平台**
+**数据库巡检与运维平台，面向 DBA 与运维团队**
 
-RaccoonX（原名 DBCheck）是一个开源跨平台数据库巡检与运维平台，支持 22 种数据库与 839 条巡检规则，通过采集元数据、配置、性能与安全信息按规则评估，自动生成 Word 巡检报告。AI 部分包括本地 Ollama 或云端 API 的辅助诊断、巡检问答、RAG 知识库与多专家协同诊断。提供 Web UI、CLI 与 MCP Server（12 个工具），面向 DBA、数据库工程师、DevOps 与基础设施团队。
+开源跨平台数据库巡检与运维平台（前身为 DBCheck），支持 22 种数据库、839 条巡检规则，提供数据源管理、慢查询分析、锁诊断、索引健康、配置基线、定时任务、报表生成与实时监控。AI 部分包括：本地 Ollama 或兼容云 API 的辅助诊断、巡检对话、RAG 运维知识库，以及暴露 12 个工具的 MCP Server。推荐 Docker Compose 部署，Web UI 默认端口 5003，支持 amd64/arm64 镜像与在线自动升级。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@ RaccoonX（原名 DBCheck）是一个开源跨平台数据库巡检与运维平�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 支持 22 种数据库类型、839 条巡检规则，自动生成 Word 报告
-- AI 诊断支持本地 Ollama 或兼容云 API，并带 RAG 运维知识库
-- MCP Server 暴露 12 个工具（9 只读 + 3 写需审批）供 Claude、Cursor 等客户端调用
-- Docker 镜像多架构（amd64/arm64），适配麒麟/鲲鹏/飞腾国产服务器
+- 22 种数据库、839 条巡检规则与自动化 Word 报告
+- AI 辅助诊断：本地 Ollama 或兼容云 API，配 RAG 知识库
+- MCP Server 暴露 12 个工具供 Claude、Cursor 等客户端调用
+- 多语言 UI（9 种语言）与信创合规评分
 
 ## 适用场景
 
-- 对 MySQL/Oracle/达梦等生产数据库做定期巡检并出报告
-- 慢 SQL、锁等待、索引健康与配置基线的诊断分析
-- 通过自然语言对话查询巡检系统并获取 AI 辅助诊断
-- 信创环境下的合规评分与国产数据库适配巡检
+- 替代手工执行 SQL 脚本收集巡检数据并生成报告
+- 对 MySQL/Oracle/达梦等多种数据库做统一巡检管理
+- 通过自然语言对话查询巡检系统进行辅助诊断
+- 国产化环境（麒麟/鲲鹏/飞腾）下部署数据库运维平台
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ RaccoonX（原名 DBCheck）是一个开源跨平台数据库巡检与运维平�
 
 > L7: > **RaccoonX** is an open-source, cross-platform database inspection and operations platform designed for DBAs, data
 > L126: |🤖 AI Diagnostics|Local Ollama or compatible cloud APIs for AI-assisted analysis|
-> L128: |🧰 MCP Server|Exposes 12 tools (9 read-only + 3 approval-gated writes) to Claude, Cursor and other MCP clients|
+> L133: |📚 RAG Knowledge Base|Upload operational documentation for AI-assisted diagnosis|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `83c5b3ac1e5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `891b19fa3487` · [字段定义](../../DATASET.md)*

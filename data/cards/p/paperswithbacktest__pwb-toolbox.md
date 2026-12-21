@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/paperswithbacktest/pwb-toolbox) · [官网](https://paperswithbacktest.com/) · 组织维护
 
-**面向量化开发者的系统化交易策略开发与回测工具箱**
+**量化交易策略开发与回测工具箱：数据集+策略示例**
 
-paperswithbacktest（pwb）Python 包，为开发与回测交易算法提供数据与工具：按资产类别（债券/商品/加密货币/ETF/外汇/指数/股票）加载数据集，经 API key 或 Hugging Face token 获取 parquet 分片并本地缓存；含 PSR/DSR、purged CV/CPCV、HRP 等金融 ML 研究模块、基于 Tradewind/Backtrader API 的回测引擎、实验注册表（按试验次数收缩 Sharpe）、以及连接 Interactive Brokers 与 CCXT 的实时执行助手。要求 Python 3.10+，免费账户仅能读取展示策略的行。
+面向系统性交易策略开发的 Python 包：提供多资产类别（债券、商品、加密货币、ETF、外汇、指数、股票）数据集加载，分钟级数据按月分片下载并本地缓存；内置回测构件（默认运行于 Tradewind 引擎，兼容 backtrader API）、实验注册表（对 Sharpe 比率按试验次数做缩减）、含 PSR/DSR、purged CV/CPCV、HRP 等金融 ML 研究模块，以及连接 Interactive Brokers 与 CCXT 的实时执行助手。需 Python 3.10+，数据访问依赖 API key 或 Hugging Face 登录。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ paperswithbacktest（pwb）Python 包，为开发与回测交易算法提供数�
 
 ## 能力要点
 
-- 多资产类别数据集加载与按月分片的 1 分钟数据读取（start/end/columns 边界控制）
-- 金融 ML 研究模块：PSR/DSR、purged CV/CPCV、CSCV/PBO、事件标签、分数差分、HRP 等
-- 本地实验注册表在计算前记录回测配置并按试验次数收缩 Sharpe 比率
-- 接入 Interactive Brokers 与 CCXT 的实时执行助手及 ib_server 部署脚本
+- 多资产数据集加载与本地缓存（分钟级 parquet 分片，按月下载）
+- 140+ 策略示例与回测构件（Tradewind 引擎，backtrader API 兼容）
+- 金融 ML 研究模块：PSR/DSR、purged CV/CPCV、CSCV/PBO、HRP 等
+- 实验注册表记录每次回试并缩减 Sharpe 比率
 
 ## 适用场景
 
-- 开发并回测股票、加密货币、外汇等资产的交易策略
-- 用 Kenneth French 数据库因子做金融 ML 研究
-- 通过 Interactive Brokers 或 CCXT 在真实账户中执行策略
-- 在多个已试策略间做多重检验校正与实验记录管理
+- 开发并回测股票、期货、外汇等资产的量化策略
+- 下载与管理分钟级历史行情数据
+- 对策略组合做实时交易执行（Interactive Brokers / CCXT）
+- 做金融机器学习研究（交叉验证、标签、组合构建）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ paperswithbacktest（pwb）Python 包，为开发与回测交易算法提供数�
 ## 证据(README 行号)
 
 > L4: The `paperswithbacktest` package (import name `pwb`; formerly `pwb-toolbox`, import `pwb_toolbox`) is designed to pr
-> L54: The additive research modules cover PSR/DSR, purged CV/CPCV, CSCV/PBO, event labels, fractional differentiation, se
+> L55: The additive research modules cover PSR/DSR, purged CV/CPCV, CSCV/PBO, event labels, fractional differentiation, se
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `e1b265772377` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `68bca1232fb8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
 
-**把无 API 的应用一键学习为已测试的 MCP 工具**
+**把无 API 的网页/桌面应用学习成已测试的 MCP 工具与 Agent 技能**
 
-nightskill 在沙箱中探索 Web 或桌面应用（含无 API 的应用），为其生成 MCP 服务器与 Agent Skills；工具仅在应用新副本上连续两次测试通过后才交付，删除/发送/发布类调用默认等待 nightskill approve 审批并记录审计日志。支持 nightskill record 示范式教学、heal 自修复、hub 共享（SHA-256 校验），可导出为 OpenAPI、OpenAI/Anthropic 工具 schema、CLI 或 REST 服务器。无需 Docker，通过 PyPI 安装，面向使用 Claude Code、Codex、Gemini CLI 等 MCP 客户端的开发者。
+nightskill 在沙盒中自动探索一个网页或桌面应用（无需 Docker、无需该应用提供 API），为其生成 MCP 服务器与 Agent Skills 文件；每个工具须在应用的全新副本上测试连续通过两次才会交付，未通过的连同原因写入报告。工具读取无障碍树而非截图，按预算停止。提供 approve 审批、audit 日志、heal 自修复、record 演示教学与 hub 共享机制，并支持导出 OpenAPI、OpenAI/Anthropic 工具 schema、CLI 或 REST 服务。以 PyPI 包分发，面向使用 Claude Code、Codex、Gemini CLI 等 MCP 客户端的开发者。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ nightskill 在沙箱中探索 Web 或桌面应用（含无 API 的应用），�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 沙箱中学习应用并生成 MCP 服务器与 Agent Skills，工具需两次测试通过才交付
-- 审批与审计机制：删除/发送/发布类调用等待 nightskill approve 并记录日志
-- record 示范式生成工具、heal 自修复、hub 共享已学习的应用
-- 可导出 OpenAPI、OpenAI/Anthropic 工具 schema、CLI 或 REST 服务器
+- 沙盒中自主探索应用并生成带测试的 MCP 工具，工具须连续两次测试通过才交付
+- 读取无障碍树而非截图，每次运行有预算上限
+- approve 审批、audit 日志、heal 自修复与 schedule 定期检修
+- hub 共享已学习的应用，安装时校验 SHA-256
 
 ## 适用场景
 
-- 让 Claude Code 等编码代理以单次工具调用操作内部后台或桌面程序
-- 为无 API 的旧系统快速生成可测试的自动化工具
-- 夜间定时（schedule）测试并修复应用工具，diff 查看变更
-- 在 Slack 或 WhatsApp 上运行并审批代理任务
+- 让编码 Agent 通过一次工具调用操作 GIMP 等无 API 的桌面软件
+- 为内部后台系统生成可被 Claude Code/Codex 调用的自动化工具
+- 从 Slack/WhatsApp 远程触发并审批应用自动化任务
+- 夜间自动检测并修复因应用更新而失效的工具
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ nightskill 在沙箱中探索 Web 或桌面应用（含无 API 的应用），�
 
 ## 证据(README 行号)
 
-> L12: nightskill explores a web or desktop app in a sandbox and writes an MCP server and Agent Skills for it. A tool
-> L38: - **Works with your agent.** Claude Code, Codex, Gemini CLI, Copilot CLI or any MCP client; export to OpenAPI,
+> L13: nightskill explores a web or desktop app in a sandbox and writes an MCP server and Agent Skills for it. A tool
+> L14: ships only when its test passed twice on a fresh copy of the app. Claude Code, Codex, Gemini CLI or any MCP client
+> L39: - **Works with your agent.** Claude Code, Codex, Gemini CLI, Copilot CLI or any MCP client; export to OpenAPI,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f120b70f6813` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `04850568cc13` · [字段定义](../../DATASET.md)*

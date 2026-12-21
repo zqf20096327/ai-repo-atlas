@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
 
-**给游戏开发者与编码 Agent 的确定性资产即代码编译器**
+**为开发者和编码 Agent 提供的确定性游戏资产编译器**
 
-Ashfox 是一个将 .ashfox 源文件编译为游戏资产的命令行编译器，覆盖五个领域：3D 模型（GLB/LOD、骨骼、PBR）、参数化建筑、精灵与地砖、VFX 与立体音效。输出对接 Three.js/Unity/Godot SDK 与 Minecraft 资源包。强调字节级稳定的确定性构建、几何与绑定完整性门控、FFT 频谱校验的音频合成，以及可复用的 std/ 标准库。CLI 基于 Node.js 24+，无需账号或 API key，源文件可纳入 Git 做差异审查。
+以 .ashfox 源文件形式编写五类游戏资产（模型、建筑、精灵、VFX、立体音效），纳入 Git 版本管理后编译为确定性输出：GLB（含 LOD）、PNG、WAV/OGG，并生成 Three.js/Unity/Godot SDK 包与 Minecraft 资源。内置标准库（param/for/variant）、几何连接性与表情溢出门限校验、心理声学 FFT 音频门限校验；提供 CLI 的 init/dev/render 子命令与 Asset Studio 在线预览。要求 Node.js 24+，无需账号或 API key，MIT 许可。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@ Ashfox 是一个将 .ashfox 源文件编译为游戏资产的命令行编译器�
 
 ## 能力要点
 
-- 五种资产领域（模型/建筑/精灵/VFX/音效）统一 DSL 编译
-- 字节级确定性构建，源文件可 Git 版本管理与差异审查
-- 输出 GLB、Three.js/Unity/Godot SDK 包与 Minecraft 资源
-- 内置 std/ 标准库与 LOD0–2、OBB 连接性门控
+- 五类资产域统一 DSL 编写，字节级确定性构建可入 Git diff
+- 输出 GLB/PNG/WAV 并适配 Three.js、Unity、Godot、Minecraft
+- 内置 std/ 标准库、LOD0–2 与 .hooks.json 锚点/碰撞体
+- 几何完整性门限（0.15u OBB 连接、表情 ≤0.5u）与音频 FFT 校验
 
 ## 适用场景
 
-- 为游戏项目用代码方式管理可复现的 3D 模型与音效资产
-- 让编码 Agent 以源文件形式生成并审查游戏资产
-- 向 Unity/Godot/Minecraft 交付带 LOD 与碰撞元数据的资产
+- 为 Three.js/Unity/Godot 项目批量生成可复现的 3D 模型与建筑
+- 让编码 Agent 以代码方式生成并版本化游戏资产
+- 用 DSL 合成真立体游戏音效与 VFX 素材
+- 为 Minecraft 制作模型、资源包与音效事件
 
 ## 场景标签
 
- · 领域:游戏开发/内容创作工具
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: *One deterministic compiler. Five game-asset domains. Built for developers and coding agents.*
+> L14: Author models, buildings, sprites, VFX, and stereo sound effects in unified `ashfox 1` `.ashfox` source files, vers
 > L26: Install the standalone CLI (Node.js 24+, no account or API key required), explore the embedded standard library, va
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0471733db815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `714d86532b35` · [字段定义](../../DATASET.md)*

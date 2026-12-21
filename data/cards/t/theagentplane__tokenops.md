@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 组织维护
 
-**为多智能体运行的 token 消耗设预算并在每次模型调用前强制执行**
+**为多智能体系统提供按次运行的 token 预算治理工具**
 
-TokenOps 以单个完整 agent 运行为治理单位：为整个工作流设定一份预算，在每次模型调用与工具调用前检查，超限抛出 Halt 停止，内置十种策略可自行扩展。同一预算可跨进程共享，通过外置控制平面（agentplane-control-plane）存放配置与账本。附带 doctor 工具读取本地会话日志分析 token 开销原因，并提供面向 Claude Code、Codex、Cursor 等 9 个编码代理的插件与 saver 模式。需要 Python 3.10+，无服务器模式不需要 API key。
+TokenOps 为整个 agent 运行设定单一预算，在每次模型调用前检查，超支时抛出 Halt 停止运行；内置 10 条策略可配置，可通过 FastAPI 控制平面跨进程共享预算。另提供 doctor 功能：读取本地日志分析 Claude Code 等编码 agent 的用量去向，并支持 saver 省钱模式（resume guard、输出裁剪、循环守卫等）。面向构建和运营多 agent 系统的开发者，Python 3.10+（插件端 3.9+），MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TokenOps 以单个完整 agent 运行为治理单位：为整个工作流设定�
 
 ## 能力要点
 
-- run 级预算：整个多步工作流共享一份预算，每次模型调用前强制检查
-- 十种内置策略（位于 docs/policies/），支持自定义扩展
-- 通过控制平面实现跨进程共享预算与共享账本
-- doctor 工具读取本地会话日志，定位最贵 prompt/会话与缓存失效等开销原因
+- run 级预算在每次模型调用前强制检查（wrap_complete + Halt）
+- 10 条内置策略可扩展，支持自定义策略与执行器
+- 控制平面（FastAPI/A2A）跨进程共享同一预算
+- 支持 9 种编码 agent 插件：Claude Code、Codex、Gemini CLI 等
 
 ## 适用场景
 
-- 防止多步 agent 工作流的 token 开销失控
-- 多个 agent 进程共享同一份运行预算
-- 分析个人编码助手的用量花在哪里并给出省钱调整
+- 为多步 agent 工作流设置整体支出上限
+- 分析 Claude Code 会话日志找出最贵的 prompt 与省钱改法
+- 在仪表盘中查看每个 agent 的成本归因
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L37: a single budget for the whole workflow and enforces it before every step,
-> L205: TokenOps is not a gateway or a tracing dashboard. It governs the **run**, a full agent workflow, and sits alongsid
-> L238: |**TokenOps (this package)**|the governors: policies, pricing, the ledger view, the hook|a server, a database, a U
+> L21: TokenOps: one budget for one whole agent run, governed before every model call. In the built-in demo, $2.03 spent i
+> L41: a single budget for the whole workflow and enforces it before every step,
+> L172: TokenOps runs inside nine coding agents. Each plugin reads only local logs, needs Python 3.9+ on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8496677c1627` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9a5d94977feb` · [字段定义](../../DATASET.md)*

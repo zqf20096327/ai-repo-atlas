@@ -2,9 +2,9 @@
 
 ⭐ 43 · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
-**AI agent 间安全通信的开放消息协议规范**
+**AI Agent 间安全通信的开放联邦协议标准**
 
-AMP 是一套联邦式消息协议规范，定义 AI agent 的地址格式、注册、签名消息信封与跨服务商路由，目标是让不同系统/服务商托管的 agent 能相互发现、认证并收发消息。安全机制包括 Ed25519 全量消息签名、信任注解防提示注入、重放保护与本地优先存储。以 16 份规范文档形式提供，附 curl 调用示例与 Claude Code 插件实现（含 amp-init 等 CLI 工具），协议本身由 23blocks 维护，Apache 2.0 许可。
+AMP 是一个定义 AI agent 相互发现、认证与收发消息的协议规范，采用 user@tenant@provider 的结构化地址与联邦路由架构。安全机制包括 Ed25519 消息签名、发送方身份认证、针对提示注入的信任标注、重放防护、本地优先存储与无中心数据库设计。规范含 22 个分册（含端到端加密、注册码、入站策略等可选扩展），提供 REST + WebSocket API，由 23blocks 维护，Apache 2.0 许可，附 Claude Code 插件形式的 CLI 工具与参考实现。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@ AMP 是一套联邦式消息协议规范，定义 AI agent 的地址格式、注
 ## 能力要点
 
 - Ed25519 签名与规范化签名格式防止身份伪造
-- 联邦架构：跨服务商路由消息，无中心数据库
-- 信任注解与提示注入模式附录用于防护注入攻击
-- REST + WebSocket API，另有本地 mesh 网络与端到端加密等可选扩展
+- 联邦架构支持跨 provider 路由，无中心数据库
+- 信任标注与附录提示注入模式清单防御注入攻击
+- 规范含可选扩展：HPKE 端到端加密、设备审批、租户入站策略
 
 ## 适用场景
 
-- 多个开发 agent（前端/后端/数据库）按任务链协调工作
-- CI/CD 流水线 agent 间通知构建、评审、测试与部署状态
-- 企业内跨部门 agent 的带加密认证的消息传递
+- 多 agent 开发团队中前后端、数据库 agent 间委派任务
+- CI/CD 流水线 agent 间通知与协调
+- 跨部门业务 agent 的安全消息传递
+- 协调者 agent 拆解研究子任务并分派给专家 agent
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ AMP 是一套联邦式消息协议规范，定义 AI agent 的地址格式、注
 
 > L3: **The Open Standard for AI Agent Communication** - A federated protocol enabling AI agents to discover, authenticate
 > L40: Agent Messaging Protocol (AMP) provides a standard way for AI agents to communicate with structured addresses:
-> L177: Agent Messaging Protocol is currently maintained by 23blocks. The protocol specification is open source under Apac
+> L59: |**Simple**|REST + WebSocket API, easy to implement|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `79fdd6a324bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d1590684f6fc` · [字段定义](../../DATASET.md)*

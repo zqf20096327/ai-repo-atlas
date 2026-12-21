@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/umutyesildal/berlin-job-search) · [官网](https://github.com/umutyesildal/berlin-job-search) · 个人维护
 
-**面向德国求职者的 AI Agent 求职教练技能**
+**面向德国求职者的 AI 求职教练 skill：找职位、查德语/签证/薪资、写 CV、模拟面试**
 
-一个可装入 Claude Code、Codex、Cursor、Gemini CLI 等 Agent 的求职技能（skill）：为 AI 提供德国求职领域知识（德语要求识别、Blue Card 薪资门槛、Lebenslauf 与英文 CV 差异），并通过脚本与公共 API 实时检索职位（Bundesagentur、Arbeitnow、LinkedIn 访客搜索、公司招聘板）、生成德/英文求职信、模拟面试打分、记录申请进度。本地运行、无需 API key，个人数据留在本机；法律与签证信息仅作参考。
+以 agent skill 形式分发的求职工具，给使用 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 或 ChatGPT 的用户提供德国求职流程支持：搜索 Bundesagentur、Arbeitnow、LinkedIn 等来源的职位，引用原文核查德语要求、Blue Card 薪资门槛与合同条款，生成德文 Lebenslauf 或英文 CV 并做 ATS 检查，提供模拟面试与应用追踪。数据本地存储于 job-search/ 目录，不代发申请，无需 API key。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 六阶段流程：Find/Check/Apply/Interview/Track/Plan，结果存为 Markdown
-- 检查职位德语要求、Blue Card 薪资门槛、Zeitarbeit 标记与隐藏文本注入
-- 生成德文 Lebenslauf/Anschreiben 或英文 CV 并做 ATS 检查
-- 覆盖各行业职位源（Bundesagentur、StepStone、XING、Greenhouse 等）
+- 从德英双语职位来源搜索并按匹配度 1–5 打分，引用原文标出德语要求
+- 按年度更新的 Blue Card 薪资门槛核查 offer 薪资，支持多类签证路线说明
+- 生成德文 Lebenslauf/Anschreiben 或英文 CV，逐条对照原 CV 核查后渲染 PDF
+- 标记招聘广告中的隐藏文本（如诱导 AI 评分的提示注入内容）
 
 ## 适用场景
 
-- 在柏林/德国寻找英语友好的职位并筛选德语要求
-- 用 AI 生成德文求职信并逐条核对简历真实性
-- 用 Blue Card 薪资门槛评估 offer 是否够签证要求
-- 模拟德语或英语面试并获得打分反馈
+- 我在柏林找招聘类职位，想筛掉需要流利德语的岗位
+- 检查某个职位广告是否真的要求德语，并核对薪资是否达到 Blue Card 门槛
+- 把英文 CV 转成符合德国习惯的 Lebenslauf 并做 ATS 检查
+- 练习德语或英语模拟面试并追踪投递进展
 
 ## 场景标签
 
-`AI 助手` `AI 写作` · 领域:对话与助手
+ · 领域:职业/求职工具
 
 ## 证据(README 行号)
 
 > L5: **An AI job-search coach that knows how hiring works in Germany.** Berlin first, Germany-wide.
 > L20: This skill gives your AI agent that knowledge, plus live job data and tools that do the
-> L88: |**Find**|Live search with German and English titles, sources chosen for your field, off-target titles dropped, mem
+> L89: |**Check**|German requirement with the quoted line, gross pay against dated Blue Card thresholds when the offer ter
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a44dea728579` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7ad2ce682cb4` · [字段定义](../../DATASET.md)*

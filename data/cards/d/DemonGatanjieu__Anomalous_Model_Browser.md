@@ -2,15 +2,15 @@
 
 ⭐ 288 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) · 个人维护 · 中文 README
 
-**ComfyUI 零自定义节点本地伴侣：管理模型资产与修复缺模型**
+**ComfyUI 本地伴侣：模型资产管理、哈希修缺与可追溯 MCP 工作台**
 
-以 ComfyUI 自定义节点形式安装的本地伴侣工具，不加载模型、不占显存。核心功能：拖入/导入 safetensors、gguf 等模型文件并自动识别类型与基础模型归位；按 SHA-256 哈希在 Civitai 匹配封面、触发词与作者示例参数；通过模型指纹在打开工作流时自动恢复被移动或重命名的模型缺失节点；按提示词、LoRA、种子等检索本地图库并把图片拖回画布还原工作流。另提供可选 MCP 工作台，让 Claude、Cursor 等 MCP 应用调用内建工具块操作画布，带隐私模式与撤销记录。
+零自定义节点、零显存占用的 ComfyUI 本地伴侣插件。核心功能：拖入 .safetensors/.gguf 等模型文件并自动识别类型与基底模型、按 SHA-256 哈希在 Civitai 匹配真实标题与封面、工作流打开时按指纹自动修复缺失模型、按提示词等条件检索 output 图库并将图片拖回画布还原完整工作流。可选的 MCP AI 协作功能允许 Claude、Cursor 等 MCP 应用以纯语言对话操作画布节点，支持隐私模式与一键撤销。通过 ComfyUI Manager 或 git clone 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 按 SHA-256 指纹一键修复工作流中的缺失模型节点，支持撤销
-- 扫描 Civitai 匹配封面、触发词、基础模型徽章与多版本合并卡片
-- 离线读取文件头识别 25+ 新架构，不执行 pickle 格式代码
-- 可选 AI 协作面板：MCP 应用调用内建工具块，带隐私模式与一键撤销
+- 拖入模型文件自动识别类型（Checkpoint/LoRA/VAE/ControlNet 等 25+ 新架构）
+- SHA-256 指纹匹配 Civitai 元数据，打开工作流时自动修复缺失模型
+- 图库按提示词/模型/种子检索，拖图回画布还原工作流
+- 可选 MCP 工作台：Claude/Cursor 等 AI 旁路协作节点搭建，带隐私模式
 
 ## 适用场景
 
-- 把下载到桌面/下载目录的模型文件自动归位到正确文件夹
-- 共享工作流时让对方按指纹精确匹配或重装模型
-- 按提示词、模型哈希等检索输出图并拖回画布复现工作流
-- 让外部 MCP AI 应用协助接线与整理 ComfyUI 路由
+- 下载的模型文件不知道该放进哪个文件夹时归类
+- 移动/重命名模型目录后修复工作流里的红色缺失节点
+- 检索自己生成过的图片并还原其工作流参数
+- 让云 LLM 以对话方式辅助搭建 ComfyUI 节点图
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+ · 领域:AI 绘图工具/资产管理
 
 ## 证据(README 行号)
 
-> L30: - **Zero custom nodes.** The canvas and nodes stay 100% standard ComfyUI (or node packs you already installed), so 
+> L4: *A 100% local companion for ComfyUI's everyday chores — zero custom nodes, zero VRAM.*
+> L28: **Not another WebUI, not a replacement for ComfyUI — just ComfyUI made easier to use.**
 > L70: Want a cloud LLM (Claude, Cursor, Antigravity, or other MCP apps) to help wire, organize, and explore ComfyUI route
-> L76: 1. In **ComfyUI Manager**, search `Anomalous Model Browser`, install it and restart ComfyUI. Or clone it into `cust
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b47a90a2d81e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b6e036553b2a` · [字段定义](../../DATASET.md)*

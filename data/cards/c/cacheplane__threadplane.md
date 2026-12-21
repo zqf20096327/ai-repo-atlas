@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
-**为 React/Angular 应用提供 agent 聊天界面的开源组件库**
+**为 React/Angular 应用接入 LangGraph 与 AG-UI agent 的聊天 UI 库**
 
-基于 TypeScript 的 Angular 与 React 组件库，提供 agent 聊天界面所需的前端能力：流式回复、工具调用展示、人工审批中断、持久化线程、子 agent 流与生成式 UI。通过 LangGraph 与 AG-UI 两种适配器接入后端，所有后端统一到框架中立的 AgentSession 契约，组件层不感知后端类型，可互换适配器。MIT 许可、无账号无云依赖，支持无后端的 fake agent 先行构建与测试。以 npm 多包形式发布。
+开源的前端组件库，为 React 19 与 Angular 20–22 应用提供 AI 聊天界面：流式回复、工具调用展示、人工审批（interrupts/resume）、持久化线程切换与生成式 UI（受控组件注册表渲染）。通过 @threadplane/langgraph 与 @threadplane/ag-ui 适配器连接后端，所有后端统一实现 @threadplane/core 的 AgentSession 契约；无需账号或云服务，提供无后端的 fake agent 用于开发与测试。以 npm 包分发，全部 MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- Angular Signals 驱动的 injectAgent() 统一接口，覆盖消息、中断、子 agent、线程切换等能力
-- LangGraph 与 AG-UI 双适配器，组件层可互换后端
-- 注册表控制的可控生成式 UI 渲染
-- 提供无后端的 fake agent 用于构建与测试
+- 统一 AgentSession 契约，LangGraph 与 AG-UI 适配器可互换且组件不变
+- Angular Signals 绑定消息/状态/工具调用/interrupts，无需订阅或 async pipe
+- 受控注册表的生成式 UI，agent 只能渲染注册组件
+- 提供无后端、无 LLM 的 fake agent 会话用于开发与测试
 
 ## 适用场景
 
-- 在 React/Angular 应用中嵌入 agent 聊天界面
-- 展示工具调用进度并实现人工审批中断流程
-- 接入 LangGraph 或 AG-UI 后端并保持线程持久化
+- 在 React/Angular 应用中嵌入 agent 聊天界面并接 LangGraph 后端
+- 需要人工审批/中断恢复环节的 agent 交互流程
+- 在自有设计系统内渲染 agent 生成的 UI 组件
+- 在后端就绪前先用 fake agent 开发与测试聊天界面
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:AI 应用开发/前端基础设施
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b59497a15df1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d989d328799e` · [字段定义](../../DATASET.md)*

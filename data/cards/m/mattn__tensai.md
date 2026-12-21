@@ -2,9 +2,9 @@
 
 ⭐ 124 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
 
-**纯 Go 的小型机器学习框架：训练、推理与模型格式互操作**
+**纯 Go 实现的小型机器学习框架，含 SIMD 与推理能力**
 
-面向学习与实验的 Go 语言机器学习框架，默认构建零外部依赖。核心机制：微 grad 风格反向传播 autograd 引擎、Sequential 模型（Compile/Fit/Predict）、AVX2/NEON SIMD 内核（GOEXPERIMENT=simd）、可选 WebGPU 后端（-tags wgpu）把批矩阵乘法卸载到 GPU。支持 int8/int4 量化、safetensors/GGUF/ONNX/TFLite 编解码、HuggingFace tokenizer 与 SentencePiece，并内置 Qwen-Image 文生图、Qwen2-Audio 音频理解与 ModernBERT 文本嵌入（tensai serve 提供 OpenAI /v1/embeddings 端点）。SIMD 构建需 Go 1.26/1.27 与实验特性开关。
+用纯 Go 实现的机器学习框架，覆盖前向传播、反向传播与优化器，默认构建无外部依赖。提供矩阵/张量运算、autograd 引擎、Sequential 与图模式训练、CNN/RNN/LSTM/注意力层，以及 AVX2/NEON SIMD 内核与实验性 WebGPU 后端。同时内置 safetensors/GGUF 读取、TFLite/ONNX 导出、HF tokenizer 加载，可端到端运行图像生成、音频理解与文本嵌入任务。文档提供英文与日文版本，面向学习与实验用途。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Go 实现前向、反向传播与优化器（SGD/Adam/AdamW），默认无外部依赖
-- AVX2/NEON SIMD 内核与可选 WebGPU 后端（Vulkan/Metal/D3D12，无 cgo）
-- 读取 safetensors/GGUF（Q8_0、K-quants、MXFP4），导出 ONNX 与 TFLite
-- 端到端运行 Qwen-Image 文生图、Qwen2-Audio 音频问答与 ModernBERT 嵌入
+- 纯 Go 实现，默认构建无外部依赖，AVX2/NEON SIMD 内核
+- 支持 safetensors/GGUF 读取与 TFLite/ONNX 导出
+- 端到端运行 Qwen-Image 图像生成与 Qwen2-Audio 音频理解
+- int8/int4 权重量化与实验性 WebGPU 后端
 
 ## 适用场景
 
-- 在 Go 项目里训练小模型或做回归/分类实验
-- 用纯 Go 加载并运行本地量化模型做文生图、音频理解
-- 自托管 OpenAI 兼容的 embeddings 服务用于检索/RAG
-- 把训练好的模型导出为 ONNX/TFLite 供其他运行时使用
+- 在 Go 项目里直接训练和推理神经网络而无需 cgo
+- 读取已发布的 GGUF/safetensors 权重做本地推理
+- 导出 TFLite/ONNX 格式部署到其他运行时
 
 ## 场景标签
 
-`图像生成` `模型量化` `推理引擎` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3: # tensai - a tiny machine-learning framework in Go
 > L7: `tensai` is a small machine-learning framework for learning and experiments. It implements forward passes, backpropa
-> L15: - **SIMD acceleration** - AVX2 kernels on amd64 and NEON (ARM's Advanced SIMD) kernels on arm64, written with Go's 
-> L18: - **WebGPU backend (experimental)** - build with `-tags wgpu` (linux, macOS, Windows) and `gpu.Open()` runs batched
+> L20: - **Image generation** - `tensai image "a calico cat asleep on a stack of books"` runs Qwen-Image-2.1 end to end in
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1c5087111474` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2cd817b86fc8` · [字段定义](../../DATASET.md)*

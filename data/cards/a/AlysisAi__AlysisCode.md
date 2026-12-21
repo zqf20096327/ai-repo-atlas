@@ -2,9 +2,9 @@
 
 ⭐ 248 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AlysisAi/AlysisCode) · [官网](https://alysisai.com) · 组织维护
 
-**桌面 AI 助手：编码、文档与自动任务代理**
+**定时自主运行的 AI agent 团队：写代码与办公文档**
 
-Alysis 是面向桌面端的 AI 助手应用，由三组代理组成：Code owls 在用户项目中构建、修复、测试软件并支持回滚检查点；Work owls 将笔记、文件与研究转成文档、表格、幻灯片与 PDF；Owls 以记忆与例程形式在本地、云端或 Android 上持续执行任务。支持接入 Claude、GPT、Gemini、DeepSeek 或经 Ollama/LM Studio 的本地模型，可自带 API key。Shell 命令默认沙箱执行，敏感操作需审批。本仓库含 Apache-2.0 引擎与 CLI，桌面应用支持 macOS（Apple silicon）与 Windows（x64）。
+Alysis 是一组可定时自主工作的 AI agent（Owls），每只 owl 在云端或本机拥有自己的计算机环境，按例程执行周期任务（如发票核对、竞品价格监测、邮件草拟），并提供浏览器控制与审批模式。配套产品包括编辑代码仓库、运行测试、支持 diff 审查与检查点恢复的 Code，以及生成文档、表格、幻灯片与 PDF 的 Work；开源引擎以 alysis CLI 形式在终端运行，默认沙箱执行 shell 命令，提供 macOS/Windows 安装包与脚本安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Alysis 是面向桌面端的 AI 助手应用，由三组代理组成：Code owls
 
 ## 能力要点
 
-- Code/Work/Owls 三类代理分别覆盖编码、文档生成与持续例程任务
-- 支持接入 Claude、GPT、Gemini、DeepSeek 及 Ollama/LM Studio 本地模型，可自带 key
-- Shell 命令默认沙箱执行，对外发布/支付/删除类操作默认等待用户批准
-- 同一引擎提供 macOS/Linux/Windows 的 CLI，安装器自动管理 Python
+- Owls 定时例程：每只 owl 独立计算机环境，支持云/本机运行选择
+- Code 打开仓库编辑文件、运行测试、diff 审查与检查点恢复
+- Work 在同一聊天中生成并迭代文档/表格/幻灯片/PDF
+- CLI 默认沙箱 shell 命令，严格模式下无后端则拒绝执行
 
 ## 适用场景
 
-- 让 AI 代理在自己的代码仓库中构建、修复并测试软件
-- 将笔记与研究材料转成文档、表格、幻灯片和 PDF
-- 设置例程任务让代理在夜间持续运行并汇总完成清单
-- 通过 Ollama 或 LM Studio 使用本地模型运行代理
+- 每周自动核对发票与报价单并起草差异说明给供应商
+- 定时监测竞品定价页并汇报变化
+- 对话式修复代码仓库中的 bug 并附带失败测试
+- 在聊天中对比多家供应商报价并生成对比表格
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `AI 写作` · 领域:编码与开发
+`GUI 自动化` `编码 Agent` `AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  Alysis is an AI assistant for your desktop: a team of AI agents (owls) that write, research, build software and kee
-> L33: > **Any AI model, no lock-in.** Use Claude, GPT, Gemini, DeepSeek or a local model with Ollama or LM Studio. Bring 
-> L83: |`src/alysis_code/`|The engine and the `alysis` CLI: agent loop, model providers, tools, MCP client, sandboxing|
+> L8:  Each owl has its own computer, remembers your instructions and can work on a schedule.
+> L55: The open-source engine behind Alysis runs in your terminal as `alysis`. Both installers set up Python for you.
+> L73: Run `alysis` in your project folder. For Alysis credits, use `alysis login` first. Setup also supports your own API
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9abf3e0a0810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ba3f1714ccbf` · [字段定义](../../DATASET.md)*

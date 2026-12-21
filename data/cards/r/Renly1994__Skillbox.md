@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
 
-**为多 AI 编码工具统一管理 Skill 与 MCP 的桌面应用**
+**统一管理 Claude Code、Codex、Cursor 等 Agent 的 Skill 与 MCP**
 
-基于 Electron 的本地优先桌面应用，解决同一套 Skill 需在 Claude Code、Codex CLI、Cursor 等多个 Agent 目录重复复制、MCP 配置重复维护的问题。核心机制：以本地 Skill 为母本，按需适配到内置的 46 个 Agent 目标并独立启用；MCP 配置集中查看、比较与同步，修改前自动备份。提供历史快照恢复、GitHub 来源关联与更新检查、使用自有 API 的中文翻译、迁移包导入导出，以及 90,000+ Skill 的市场浏览与安装。离线可完成本地管理。
+基于 Electron 的本地优先桌面应用，解决同一 Skill 需复制到多个 Agent 目录、MCP 配置重复维护的问题。将本地 Skill 作为母本统一维护，按需适配到 48 个 Agent；MCP 配置集中查看、比较与跨 Agent 同步，修改前自动备份。另提供 90,000+ Skill 的市场、来源更新检查、历史版本快照恢复、迁移包导出导入，以及使用自有 API 的中文翻译。本地管理离线可用，无需注册账号；市场浏览与来源更新需联网。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地母本统一管理，按 Agent 独立启用（内置 46 个适配目标）
-- MCP 配置集中查看、比较与跨 Agent 同步，修改前备份
-- 历史版本自动快照与整个 Skill 目录恢复
-- 迁移包导出导入，支持跨设备迁移启用关系
+- 48 个 Agent 的 Skill 独立启用与母本同步
+- MCP 配置跨 Agent 查看比较、自动检测差异并备份
+- 历史版本快照与整目录恢复、迁移包导入导出
+- 使用自有 DeepSeek/OpenAI/Claude 接口的中文翻译与缓存
 
 ## 适用场景
 
-- 在多个 AI 编码工具间复用同一套 Skill，不再逐个复制
-- 集中管理各 Agent 的 MCP 配置并同步差异
-- 换设备时把 Skill 库与启用关系完整迁走
-- 为 Skill 生成中文简介并本地缓存译文
+- 多台设备、多个 AI 编程工具间的 Skill 与 MCP 统一管理
+- 批量检查来自 GitHub 的 Skill 更新并查看差异后再应用
+- Skill 市场搜索安装并指定目标 Agent
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工作流管理
+ · 领域:开发者工具/AI 工具链管理
 
 ## 证据(README 行号)
 
 > L7:  Skillbox 统一管理 Claude Code、Codex、Cursor 等工具的 Skill 与 MCP。
 > L22: Skillbox 将本地 Skill 作为母本统一管理，再按需适配到不同 Agent；MCP 配置也能集中查看、比较和同步。扫描、编辑、收藏、集合、历史版本和迁移都在本地完成，无需注册账号。
-> L29: - **MCP 统一管理**：集中查看配置，支持添加、移除、跨 Agent 适配和配置同步；自动检测差异，修改前备份，外部变化后自动刷新
+> L28: - **按 Agent 管理技能**：支持 48 个 Agent 和编程工作台，可按 Agent 筛选技能、切换独立适配，并将副本中的修改同步至母本
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `420952cf261f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `553fb2823572` · [字段定义](../../DATASET.md)*

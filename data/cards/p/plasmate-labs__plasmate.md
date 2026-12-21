@@ -4,7 +4,7 @@
 
 **面向 agent 的浏览器引擎：HTML 转结构化 SOM 输出**
 
-用 Rust 编写的无头浏览器引擎，将 HTML 编译为 LLM 可直接推理的 Semantic Object Model（SOM）JSON，去除表现层与运行时标记以降低输出体积；通过内嵌 V8 运行 JavaScript，并实现文档化的 CDP 子集以兼容 Puppeteer 工作流。以原生 CLI 形式提供 fetch、CDP/AWP 服务与 MCP 工具服务器（含页面交互、截图、cookie、trace 等 20+ 工具），发布于 crates.io、npm、PyPI。注意 v0.5.1 二进制缺 agent-run 子命令，需从源码运行。
+Rust 编写的浏览器引擎，将 HTML 编译为可供 LLM 推理的结构化 Semantic Object Model（SOM），内嵌 V8 执行 JavaScript，实现一个文档化的 CDP 子集以支持 Puppeteer 工作流。提供 CLI（fetch/compile/serve）与 MCP 工具服务器（fetch_page、click、type_text 等约 30 个工具），支持 stdio 与带 token 鉴权的 Streamable HTTP 传输。原生引擎通过 install.sh 或 cargo 安装，另提供 Node.js、Python、Go SDK；工作流计划带版本化审批与类别 opt-in 机制。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- HTML 编译为结构化 SOM JSON，供 LLM 直接推理
-- 原生 MCP（stdio 与带 token 的 Streamable HTTP）和 AWP 协议支持
-- 文档化 CDP 子集兼容 Puppeteer（puppeteer-core）连接
-- MCP 工具覆盖 fetch/抽取/会话交互/cookie/trace 等 20+ 操作
+- HTML 编译为 SOM JSON：结构化区域、带稳定 ID 的交互元素
+- 原生 MCP 与 AWP 协议，MCP 支持 stdio 与 HTTP（Bearer token）传输
+- CDP 子集兼容 Puppeteer（puppeteer-core 可连接）
+- 多语言 SDK：npm、PyPI、Go（go run 示例）
 
 ## 适用场景
 
-- 给 AI agent 提供结构化的网页读取与交互能力
-- 用 puppeteer-core 连接其 CDP 端口执行页面操作
-- 在 Claude Desktop/Cursor/VS Code Copilot/Windsurf 中作为 MCP 工具接入
-- 按 robots.txt 策略与有界 ARD 目录做合规抓取评估
+- 给 AI agent 提供结构化网页读取与页面交互工具
+- 用 Puppeteer 客户端通过 CDP 驱动无头浏览
+- 将 plasmate 作为 MCP 服务器接入 Claude Desktop、Cursor 等客户端
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5:  The browser engine for agents.
 > L24: Plasmate compiles HTML into a **Semantic Object Model (SOM)**, a structured
-> L131: ### Run as an MCP tool server (Model Context Protocol)
+> L172: This exposes Plasmate over stdio as MCP tools:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e08d0f12c7ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `dfc3ce0c33ad` · [字段定义](../../DATASET.md)*

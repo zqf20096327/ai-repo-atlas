@@ -2,9 +2,9 @@
 
 ⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-permission-rules) · [官网](https://www.npmjs.com/package/dsh-permission-rules) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的声明式工具权限中间件插件**
+**为 DeepSeek Harness 提供声明式工具调用权限规则的插件**
 
-以 DSH 插件形式挂载在 DeepSeek Harness 的 tools/pre-execute waterfall 上，为每次 agent 工具调用执行 YAML 声明的有序 allow/deny/ask 规则，支持工具名 glob、参数 glob/正则、工作区路径、网络域名等多维匹配；未命中规则走官方审批接缝（评审模型或人工）。另含进程级网络策略：shell 子进程出站流量经内置本地 HTTP/CONNECT 代理按规则裁决，命中与透传均审计落盘，支持热重载、试运行与逐工具配额。面向使用 DeepSeek Harness 的开发者。
+以 DSH 插件形式挂载在 DeepSeek Harness 的 tools/pre-execute waterfall 上，为每次工具调用前置有序的 allow/deny/ask YAML 规则，按首个匹配生效；ask 走官方审批接缝交由评审模型或人裁决。另提供进程级网络策略，shell 子进程出站流量经内置本地 HTTP/CONNECT 代理按三档模式裁决。支持工具名/参数/路径/网络维度匹配、会话配置档、热重载、审计落盘与 /rules 命令面。社区插件，与 DeepSeek 官方无关。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- YAML 声明式 allow/deny/ask 规则，首个匹配胜出，单调 deny guard 防绕过
-- 内置不可覆盖的高危操作基线规则集，默认开启
-- 内置本地 HTTP/CONNECT 代理治理 shell 子进程出站流量（deny-all/whitelist/allow-all）
-- 命中与透传审计落盘，支持热重载、试运行模式与 /rules 诊断命令
+- YAML 有序 allow/deny/ask 规则，首个匹配胜出，不可覆盖的高危基线默认开启
+- shell 子进程出站流量经内置 HTTP/CONNECT 代理按 deny-all/whitelist/allow-all/auto 裁决
+- 每次命中与透传均审计落盘，可选 append-only JSONL 账本
+- Chokidar 热重载、试运行模式与 /rules test 假设执行诊断
 
 ## 适用场景
 
-- 限制 agent 执行 git push 等破坏性命令或访问敏感路径
-- 管控 shell 子进程的出站网络访问（白名单域名/端口）
-- 审计 AI agent 每次工具调用的放行与拦截记录
-- 用第二模型或人工裁决规则未覆盖的未知调用
+- 控制 agent 执行 git push 等高危命令前需人工确认
+- 限制 shell 子进程的出站网络流量到白名单域名
+- 审计 agent 会话中每次工具调用的放行与拦截记录
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`Agent 框架` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `93a4673ccadf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4b6ee5fe5526` · [字段定义](../../DATASET.md)*

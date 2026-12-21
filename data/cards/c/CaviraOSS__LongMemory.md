@@ -2,9 +2,9 @@
 
 ⭐ 4,647 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/CaviraOSS/LongMemory) · [官网](https://cavira.app/projects/longmemory) · 组织维护
 
-**为 LLM 应用与 AI Agent 提供本地持久化记忆的存储引擎**
+**面向 LLM 应用与 agent 的本地持久记忆引擎**
 
-面向 LLM 应用与自主 Agent 的认知记忆引擎，基于 SQLite 提供本地持久化存储，记录内容、来源与时间真值，支持严格/历史/联想/多语言等召回模式与 token 预算约束的证据选择。以 TypeScript 引擎形态提供，覆盖 npm 库、CLI、HTTP 服务、MCP、Dashboard 与 VS Code 扩展；通过 MCP 接入 Claude Code、Codex、Cursor、Copilot 等宿主，提供项目记忆、团队共享空间、生命周期衰减与治理策略。嵌入式使用无需外部数据库或服务。
+为 LLM 应用与自主 agent 提供本地优先的持久记忆存储：SQLite 保存不可变内容、溯源与时间真值，支持严格/历史/联想/接地/多语言五种召回模式，带治理（租户/用户/角色/agent 范围）与生命周期（衰减、强化、压缩）。通过 npm 库、CLI、自托管 HTTP 服务、MCP、dashboard 与 VS Code 扩展多种形态提供；本地内嵌使用无需服务或外部数据库。README 未给出许可证文本之外的版本定价信息。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- SQLite 本地持久化存储，记录不可变内容、来源与时间真值
-- 多种召回模式：严格、历史、联想、接地与多语言召回
-- 通过 MCP 接入 Claude Code、Codex、Cursor、Copilot、n8n、Dify 等
-- 提供 npm 库、CLI、HTTP 服务、Docker、Dashboard 与 VS Code 扩展
+- SQLite 本地优先存储，内容不可变并带溯源与时间真值
+- 五种召回模式与 token 预算约束的证据选择
+- 通过 MCP 接入 Claude Code、Codex、Gemini CLI、Copilot、Cursor 等主机
+- npm 库 / CLI / HTTP 服务 / MCP / dashboard / VS Code 多形态
 
 ## 适用场景
 
-- 让 AI 编程助手跨会话记住项目决策、架构与历史问题
-- 团队共享项目记忆与决策审计追踪
-- 为 Agent 工作流添加受治理的长期记忆
-- 记忆需要时间真值与来源溯源的应用
+- 让 AI 编码助手跨会话记住项目决策与代码事实
+- 为 agent 工作流提供带治理与审计的项目记忆
+- 自托管团队共享记忆服务器，多工具一致访问
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
-> L22: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
-> L174: LongMemory connects to your entire AI stack through **Model Context Protocol (MCP)**, the open standard for agent-
+> L21: LongMemory is a cognitive memory engine for LLM applications and autonomous agents.
+> L28: - One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code
+> L174: - **Embeddings** through OpenAI-compatible APIs, Gemini, AWS Bedrock, Ollama, Siray, and local HTTP models.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fe712cd49350` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `959679ed83e4` · [字段定义](../../DATASET.md)*

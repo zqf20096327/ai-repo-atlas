@@ -2,9 +2,9 @@
 
 ⭐ 3,692 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在额度用尽后接本地模型继续工作的代理服务器**
+**让 Claude Code 在用量耗尽后切换到本地模型继续工作**
 
-一个 Python 代理服务器（proxy/server.py），以 Anthropic Messages API 格式响应 Claude Code 请求，后端接 Apple MLX（Mac）或 llama.cpp（Linux/Windows）运行的本地开源模型，无需 API key。附带的 keepgoing 命令可在退出 Claude Code 后恢复上一段对话到本地或免费云模型；setup 脚本按内存选择模型；doctor 脚本做环境体检。要求 Apple Silicon 或 PC、Python 3.12、Claude Code，8 GB 内存即可运行小模型。
+一个本地代理服务器（proxy/server.py）：以 Anthropic Messages API 格式应答 Claude Code，把本地运行的模型（Mac 用 MLX，Linux/Windows 用 llama.cpp）接入 Claude Code 工作流，支持流式输出、各模型原生 tool-call 格式转换与乱码 JSON 修复，并复用 prompt 缓存。附带 keepgoing 命令在同一终端续接上次 Claude Code 会话、单文件终端编码 Agent、doctor 自检脚本与桌面启动器。安装脚本按机器内存自动选模型。面向已使用 Claude Code、想在用量限制后离线继续工作的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 服务器直接讲 Anthropic API 格式，中间无需转换层
-- 自动把各家模型工具调用格式转译为 Claude Code 工具调用并修复损坏 JSON
-- keepgoing 命令在原终端恢复上一段 Claude Code 对话
-- 安装脚本按 Mac 内存自动选择适配模型
+- 本地服务器直接说 Anthropic Messages API 格式，无需中间翻译层
+- tool-call 格式转换与乱码 JSON 修复，支持流式输出与 prompt 缓存复用
+- keepgoing 命令在同一项目续接上次 Claude Code 会话（本地或 OpenRouter 免费云模型）
+- 安装脚本按 Mac 内存分档自动选模型（8GB 到 96GB+）
 
 ## 适用场景
 
-- Claude Code 用量达到 5 小时或每周限额时继续编码
-- 在无网/离线环境下使用 Claude Code 工作流
-- 代码不出本机的隐私场景开发
+- Claude Code 用量/限额用完后离线继续同一项目的编码工作
+- 不希望代码离开本机的本地开发流程
+- 通过附加组件接入语音、浏览器 Agent、手机控制等扩展
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L50: **In one sentence:** a small Python server (`proxy/server.py`) runs open AI models on your Mac's chip with Apple's 
 > L62: - ⚡ **`proxy/server.py`**: the MLX server. Speaks the Anthropic Messages API with streaming, turns each model's own
-> L64: - 🏎️ **`agent/agent.py`**: the Native Engine, a one-file terminal coding agent with a short fixed system prompt so 
+> L66: - 🚀 **`install.sh`**, **`setup.sh`** and **`scripts/doctor.sh`**: check the Mac, pick a model that fits its memory,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f6e374763dda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `5f6cf35662d6` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # enapt/SwarmLLM
 
-⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
+⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 个人维护
 
-**在本机与跨机协作运行开源大模型的聊天应用及 OpenAI/Anthropic 兼容 API 服务器**
+**在本地电脑运行开源大模型的聊天应用与分布式推理 API 服务器**
 
-以 Rust 编写的单二进制应用：本地运行 Llama、Qwen、Gemma、Mistral 等开源模型，提供网页聊天界面；当模型超出单机容量时，多台计算机经 libp2p 组成对等网络，按流水线并行各自持有模型分段接力推理（最高至 70B）。对外暴露 localhost:8800 的 OpenAI 与 Anthropic 兼容 API，含 chat completions、Responses、embeddings、流式、工具调用与 MCP server。提供 Windows/macOS/Linux 安装包、Docker 与 .deb/.rpm。内置自研 Candle 推理引擎与 CUDA kernel。
+以单二进制形式分发：既提供浏览器聊天界面，又在本机开放 localhost:8800 的 OpenAI 与 Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、工具调用、MCP server），供代码助手与 agent 框架接入。基于自研 Candle 推理引擎与 CUDA 内核，README 给出对 llama.cpp 的 tokens/s 数据。分布式机制：通过 libp2p 将 GGUF 模型按层切分到多台电脑做 pipeline 并行，含投机解码、哈希校验、无中心服务器；支持 Docker、.deb/.rpm 与无界面 `swarmllm run`。提供 21 种语言界面，可更新自身，不要求账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 跨互联网流水线并行：多机各持模型分段接力推理，最高 70B
-- OpenAI/Anthropic 兼容 API，可接 Claude Code、Open WebUI、Home Assistant 等
-- 基于 libp2p 的 P2P 网络：无中心服务器，穿透家用路由器
-- 自研 Candle 推理引擎，自带 CUDA kernel 与 x86/Apple 芯片调优代码
+- 本地运行开源模型并提供 OpenAI/Anthropic 兼容 API（含 MCP server）
+- 多台电脑经 libp2p 协作运行单机装不下的模型（至 70B）
+- 自研 Candle 推理引擎，自带 CUDA 内核与 x86/Apple 处理器优化
+- 单二进制分发，覆盖 Windows/Mac/Linux，可自动更新，界面支持 21 种语言
 
 ## 适用场景
 
-- 在本机私密运行聊天助手，对话不出电脑
-- 给 Claude Code、Continue、Cline 等编码工具接本地/群集模型
-- 运行超出单台笔记本容量的 27B–70B 模型
-- 把家中或办公室闲置电脑组网共享算力
+- 在本地电脑运行 Llama/Qwen/Gemma 等开源模型聊天
+- 把 Claude Code、Continue、Cline 等编码工具指向本地 API 使用开源模型
+- 与朋友/局域网电脑组成 swarm 运行单机装不下的模型
+- 家庭或办公室多台电脑共享一个本地 AI 入口
 
 ## 场景标签
 
@@ -39,9 +39,8 @@
 ## 证据(README 行号)
 
 > L40: **Building something?** The same install is a drop-in API on `localhost:8800`:
-> L41: chat completions, the Responses API, Anthropic Messages, embeddings,
-> L208: - **Peer-to-peer networking on libp2p.** QUIC and TCP, hole punching and
-> L214: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
+> L177: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
+> L216: - **One binary, no runtime.** No Python, no services to install: the app,
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8209c61e0270` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `511e0f7ee935` · [字段定义](../../DATASET.md)*

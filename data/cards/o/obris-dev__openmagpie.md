@@ -2,34 +2,35 @@
 
 ⭐ 129 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管社交监听工具：用本地 LLM 过滤社媒相关讨论**
+**自托管的开源社交监听工具：本地 LLM 过滤社媒提及**
 
-自托管的开源社交监听系统：从 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 抓取公开讨论，用户以自然语言描述相关标准，经由任意 OpenAI 兼容端点（默认 Ollama 本地运行）的 LLM 对每条新帖子打分，命中项送 webhook、日志或 OpenBower。核心机制是 Feed（源流）+ Watch（动作链），以 semantic_filter 阈值门控，支持即时或摘要投递、回填与 cron 调度。安装需 Docker 与 uv，通过 magpie CLI 操作，Web UI 尚在开发中。
+OpenMagpie 是一个可自托管的开源社交监听（social listening）系统。用户将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用自然语言描述相关性标准，由本地 LLM 对每条新帖打分，匹配项经 webhook、OpenBower 信号或日志交付，其余丢弃。架构为 Feed/Watch/动作链（semantic_filter 门槛 + 交付动作），通过 magpie CLI 与 make 调度器运行，部署依赖 Docker 与 uv。Slack/LinkedIn 及 Facebook 等平台在路线图中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言描述标准，LLM 对帖子语义打分过滤
-- 支持任意 OpenAI 兼容 LLM 端点（Ollama/vLLM/llama.cpp/LM Studio/托管 API）
-- 监听 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt
-- Feed+Watch 动作链架构，webhook 即时/摘要投递，CLI 管理与 CI token 支持
+- 自然语言相关性标准，本地 LLM 对新帖语义打分过滤
+- Feed/Watch 动作链架构：semantic_filter 门槛 + webhook/log/OpenBower 交付
+- BYO LLM：兼容任何 OpenAI /v1 端点（Ollama、vLLM、llama.cpp、LM Studio、托管 API）
+- 支持 token 登录、后台调度、就地升级且数据保留
 
 ## 适用场景
 
-- 监控社媒上关于自家产品的讨论并及时回复
-- 追踪用户遇到的、自己产品能解决的问题
-- 监控 Reddit/RSS 等社区中的相关话题线索
+- 监控社媒上关于自己产品的讨论并及时回复
+- 设置自然语言标准过滤噪声，只读匹配结果
+- 将匹配提及通过 webhook 推送到自有系统
+- 在无头服务器上以 token 方式持续运行监听
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L19: You scan social platforms and community sites (X/Twitter, YouTube, Reddit, Hacker News, RSS feeds, and more) lookin
 > L21: You curate sources into a feed, write a natural-language description of what's relevant (for example, "someone frus
+> L67: OpenMagpie is BYO LLM; the dev stack doesn't bundle one. Whatever you already run almost certainly works, because *
+> L73: Set `ENGINE_MODEL` to the model you want to judge with. A 7B model judges in roughly 1 to 3 seconds on Apple Silico
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d6f6ba9bfb6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `abe4fc94b6bc` · [字段定义](../../DATASET.md)*

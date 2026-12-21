@@ -2,15 +2,15 @@
 
 ⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/comfyui-wan) · [官网](https://hearmemanai.com/runpod-templates/wan-2-2/) · 个人维护
 
-**RunPod 模板：在 ComfyUI 中运行 Wan 2.1/2.2 视频生成**
+**在 RunPod 上部署 ComfyUI 运行 Wan 2.2/2.1 视频生成的模板**
 
-HearmemanAI 发布的 RunPod 模板，部署后提供带 Wan 2.1/2.2 工作流的 ComfyUI 环境，覆盖文生视频、图生视频、文生图、SVI 视频延伸与 Wan Animate 角色动作迁移。通过部署前设置的环境变量下载标志选择安装哪些工作流与模型，可用 CivitAI token 拉取自有 LoRA/checkpoint。首次启动需 5-20 分钟下载模型，模板基于 CUDA 13.0 及以上版本构建；支持仅限作者 Discord 的 help-and-support 频道。
+由 HearmemanAI 发布的 RunPod 模板，在云端 Pod 中部署 ComfyUI 并按需下载 Wan 2.1/2.2 的文生视频、图生视频、文生图、SVI 视频延伸与 Wan Animate、SCAIL-2 工作流及配套模型。部署前通过环境变量设置下载标志，未设置时启动空 ComfyUI；支持 civitai_token 拉取自有 LoRA/检查点，模板构建于 CUDA 13.0 及以上。启动后经端口 8188 使用 ComfyUI，8888 使用 JupyterLab，支持通过 Discord 获取支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ HearmemanAI 发布的 RunPod 模板，部署后提供带 Wan 2.1/2.2 工作流�
 
 ## 能力要点
 
-- 环境变量下载标志按需安装 Wan 2.1/2.2 工作流与模型
-- 支持通过 civitai_token 拉取自有 CivitAI LoRA 与 checkpoints
-- 内置 Wan Animate 动作/表情迁移与 SCAIL-2 角色动画工作流
-- 每个工作流图内附带参数说明笔记
+- 环境变量下载标志按需预装 Wan 2.1/2.2 模型与工作流
+- 支持 civitai_token 与 ID 变量下载自有 LoRA/检查点
+- 工作流图内嵌说明注释，标注关键设置
+- 共享模型在多个下载标志间只下载一次
 
 ## 适用场景
 
-- 在 RunPod 上一键部署 Wan 文生视频/图生视频环境
-- 加载自己的 CivitAI LoRA 和 checkpoint 做视频生成
-- 使用 Wan Animate 把动作表情迁移到角色视频
+- 在 RunPod 上快速启动 Wan 视频生成环境
+- 对图片做动画化或延伸已有视频
+- 将动作与表情迁移到角色（Wan Animate/SCAIL-2）
+- 在 Pod 上加载自己的 CivitAI LoRA 与检查点
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ HearmemanAI 发布的 RunPod 模板，部署后提供带 Wan 2.1/2.2 工作流�
 
 ## 证据(README 行号)
 
-> L1: # Wan 2.1 and 2.2 video generation, ComfyUI on RunPod
-> L15: Click Edit Template and open the environment variables tab. Set at least one download flag to
-> L29: FYI: this template is built for CUDA 13.0 and above.
+> L3:  Wan 2.2 ComfyUI Runpod template: animate images and extend videos
+> L21: Click Edit Template and open the environment variables tab. Set at least one download flag to
+> L35: FYI: this template is built for CUDA 13.0 and above.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5c2fabe7868c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e01637b80bad` · [字段定义](../../DATASET.md)*

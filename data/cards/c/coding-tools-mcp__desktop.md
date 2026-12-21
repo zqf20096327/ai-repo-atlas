@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/coding-tools-mcp/desktop) · 组织维护
 
-**管理 Coding Tools MCP Python 进程的本地桌面应用**
+**给开发者管理 Coding Tools MCP 服务的桌面端**
 
-基于 Rust + Tauri 2 与 React/TypeScript/Mantine 的桌面应用，用于运行和管理外部 Coding Tools MCP Python 进程。功能覆盖工作区管理、进程生命周期、工具调用历史展示、Cloudflare Tunnel/FRP 远程访问与多种认证（Bearer/URL token/Basic/OAuth）。原生安装包内置安装辅助，无需用户自装 Python 或 uv；也可指向已有 Core。safe 权限模式限制命令执行，非只读工作区；PyPI 0.5.0 版不提供事件日志功能。
+基于 Rust + Tauri 2、React/TypeScript/Mantine 界面的本地优先桌面应用，用于启动和管理外部 Coding Tools MCP Python 进程。提供工作区创建、Safe/Trusted 权限模式、工具调用历史展示（依赖具备事件日志的 Core 版本）、Cloudflare Tunnel/FRP 远程访问、Bearer/URL token/Basic/OAuth 四种认证、进程生命周期与日志轮转管理。提供 macOS/Windows/Linux x64 原生安装包，pip 包仅作启动器，不安装 GUI。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 原生安装包内置安装辅助，无需自装 Python 或 uv
-- 支持 Local only、Cloudflare Quick/Named Tunnel 与 FRP 三类远程访问
-- 四种公开访问认证方式，客户端配置一键复制
-- 展示 Core 的真实结构化工具调用事件（工具名/时间戳/时长/结果）
+- 管理外部 Coding Tools MCP Python 进程的工作区与生命周期
+- Safe/Trusted 权限模式与 Core 权限检查并行
+- 支持 Cloudflare Quick/Named Tunnel 与 FRP 远程访问及四种认证方式
+- 工具调用历史展示真实结构化事件，不采集参数与结果
 
 ## 适用场景
 
-- 为本地编码 Agent 工作区启动并管理 MCP 服务器
-- 通过 Cloudflare Tunnel 或 FRP 从外部访问本地 MCP
-- 查看工具调用历史与诊断运行状态
+- 在桌面端启动、配置和监控 Coding Tools MCP 服务
+- 通过 Cloudflare Tunnel 或 FRP 从外部客户端访问本地 MCP
+- 为不同项目工作区设置不同的权限模式
 
 ## 场景标签
 
- · 领域:开发者工具/MCP 基础设施
+ · 领域:开发者工具/AI 生态
 
 ## 证据(README 行号)
 
 > L3: A local-first **Rust + Tauri 2** application with a **React, TypeScript and Mantine** interface. It manages an exter
-> L8: 2. Choose **Install recommended Core** in Settings, or **Use existing Core** in the new workspace wizard. Native bun
+> L103: - `crates/desktop-manager`: Rust configuration, core adapter, process lifecycle, structured history, bounded logs,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `2bbecd221b4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `fff20730ca02` · [字段定义](../../DATASET.md)*

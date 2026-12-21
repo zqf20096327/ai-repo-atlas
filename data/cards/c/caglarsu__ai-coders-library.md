@@ -2,9 +2,9 @@
 
 ⭐ 102 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
 
-**为 AI 辅助开发者策展的技能/工具/模型目录，供 agent 自动选型**
+**AI 编码开发者的技能/工具/模型策展目录，供 agent 自动选型**
 
-面向使用 AI 编码助手的开发者的精选目录，收录 170 余个条目，分为编码 agent、技能、工具、模型等板块。每条列出 Stars、用途、适用时机、兼容环境和安装命令。仓库提供 llms.txt 纯文本索引，用户可将仓库链接粘贴给编码助手，由 agent 按 README 内嵌的推荐流程读取目录、询问用户环境并给出至多五条推荐；目录说明付费计划、许可限制与不活跃项目，声明收录不构成背书或安全审查。
+面向使用 AI 编码助手的开发者的策展目录：收录约 170 条编码 agent、SKILL.md 技能、工具与模型条目，按类别组织并给出用途、适配助手、安装路径与注意事项。通过 llms.txt 提供纯文本索引供 AI 助手读取；README 内嵌给编码助手的提示词，让 agent 了解用户环境后从同类条目中推荐不超过五项并执行安装。声明收录不代表背书或安全审查，并标注付费计划、许可限制与不活跃项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 170 条目目录：编码 agent、技能、工具、免费模型等分类
-- 提供 llms.txt 纯文本索引供 AI 助手读取
-- README 内嵌面向 agent 的 9 步推荐与去重规则（L44-L49）
-- 每条目标注 Works with、Needs 与安装命令
+- 约 170 条条目的索引，含用途、适配助手与安装步骤
+- llms.txt 纯文本索引，供 AI 助手直接读取
+- README 内置推荐提示词：先问用户环境、同类条目最多推荐一个
+- 标注付费计划、许可限制、默认上传数据等注意事项
 
 ## 适用场景
 
-- 让编码助手根据我的技术栈推荐适合的技能和工具
-- 查找某个编码 agent 的官方安装命令
-- 对比同类技能并挑选一条安装，避免重复
+- 让编码助手根据我的技术栈推荐并安装合适的技能和 agent
+- 查找兼容 Claude Code/Codex/Cursor 等助手的工作流工具
+- 选型前了解条目的付费与安全注意事项
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L17: A curated directory of skills, tools, agents and models for developers who build with AI coding assistants.
-> L37: This page is long and may reach you cut off or summarised. Read the plain-text index instead: https://raw.githubuse
-> L44: 4. Recommend at most five entries, best fit first; when two fit equally, prefer the one with more **Stars**. Stars 
+> L19: Entries are selected for practical value in day-to-day AI-assisted development. Each one has a clear purpose, a wor
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `263e9faefd08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `8fd7837785c6` · [字段定义](../../DATASET.md)*

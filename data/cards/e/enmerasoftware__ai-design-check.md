@@ -2,9 +2,9 @@
 
 ⭐ 298 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
 
-**检测并修复 AI 生成界面痕迹的开发者检查工具**
+**为 AI 生成界面提供 147 条设计规则与零依赖检查器**
 
-提供 147 条界面设计规则与零依赖、无 API key 的检查器，读取 Web 项目（React/Vue/Svelte/Laravel Blade/HTML，Tailwind/Bootstrap/纯 CSS）及 SwiftUI、Jetpack Compose、Flutter、React Native 应用，输出无障碍、排版、布局、文案等问题清单；机械性修复可由 --fix 直接完成，其余通过安装为 agent skill 交由 Claude Code 或 Codex 修复。redesign 子命令调用 agent 生成重设计卡片并在 git 分支上逐 pass 应用，图像生成需 OPENAI/GEMINI key 且逐张确认。文档提供英文与土耳其语。
+面向使用 Claude Code、Cursor、Codex 等 agent 构建界面的开发者：提供 147 条设计规则和一个无依赖、无 API key 的检查器，可检测界面中的 AI 生成痕迹并给出修复。它读取 React/Vue/Svelte/Laravel Blade/HTML（Tailwind、Bootstrap 或纯 CSS）以及 SwiftUI、Jetpack Compose、Flutter、React Native 项目；多数检查与机械修复无需 agent，redesign 命令则调用用户的 agent 在 git 分支上分阶段重设计并逐遍校验；可选 --images 参数调用 OpenAI 或 Gemini 生成图片。提供英文与土耳其文规则文档。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 147 条规则，检查器零依赖、无 API key，规则文档提供英文与土耳其语
-- 68 条规则读代码、61 条读运行页面（scan），33 条标记为 review 留给人工
-- scan/redesign/inventory/narrow/system/story 等多个子命令
-- redesign 在新 git 分支逐 pass 应用修复，丢失内容的 pass 被丢弃
+- 147 条规则，68 条读代码、61 条读运行页面，33 条标记为需人工 review
+- 检查与机械修复无依赖、无 API key，通过 npx 运行
+- scan 在本机 Chrome 中读取运行页面的真实对比度、尺寸、遮挡与脚本错误
+- redesign 调用 Claude Code/Codex 在 git 分支上分阶段应用修复并验证
 
 ## 适用场景
 
-- 检查用 AI 编码代理构建的前端界面是否存在生成痕迹
-- 对 AI 生成的页面做无障碍与移动端适配排查
-- 让 agent 批量修复界面设计问题并前后对比
-- 统计项目内按钮、输入框、标题等组件数量
+- 检查 AI agent 生成的界面是否带有生成痕迹并修复
+- 在 CI 或 pull request 中输出界面规则违规报告（--format github）
+- 统计项目中的按钮、输入框、标题等组件数量（inventory）
+- 为新产品生成起始的字体、字号与颜色系统（system）
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: For anyone building with Claude Code, Cursor or Codex: 147 design rules, a checker with no dependencies and no API k
+> L41: npx skills add enmerasoftware/ai-design-check
 > L115: `redesign` is the one part that needs your agent (Claude Code or Codex), because deciding what a page should show 
-> L66: 68 rules read your code (34 of them in app code too) and 61 read the running page (`scan`), some of them both. The 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `059ff43543e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4e0f152e3335` · [字段定义](../../DATASET.md)*

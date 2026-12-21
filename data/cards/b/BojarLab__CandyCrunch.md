@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/BojarLab/CandyCrunch) · 组织维护
 
-**从 LC-MS/MS 数据预测聚糖结构的深度学习工具包**
+**从 LC-MS/MS 数据预测糖链结构的 Python 包与桌面应用**
 
-提供从串联质谱数据推断聚糖结构的完整流程：包含深度学习模型、推理管线与下游谱图处理工具，配套论文发表于 Nature Methods。交付形态包括三种：免安装 Python 的 Windows/macOS 桌面应用（支持右键打开原始质谱文件、批处理、结果表格与 SNFG 结构图、组间比较与 Excel/CSV 导出）、Python 包（pip 安装，含 GUI 入口），以及 candycrunch_predict 命令行工具。要求 Python 3.11 及以上，CLI 支持文件格式、电离模式、衍生化方式、聚糖数据库、保留时间过滤等大量参数。
+CandyCrunch 是从 LC-MS/MS 数据预测糖链结构的工具包，包含深度学习模型、推理管线与谱图处理工具，配套论文发表于 Nature Methods（Urban et al., 2024）。提供三种使用方式：免安装 Python 的 Windows/macOS 桌面应用（支持右键打开多种质谱原始文件）、Python API（pip 安装），以及 candycrunch_predict 命令行。输出含 SNFG 结构图、标注的 MS² 谱图、候选结构、组间差异分析与 CSV/Excel 导出；支持自定义糖链数据库与多种衍生化模式。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 桌面应用无需 Python，可右键打开 Thermo/Waters .raw、SCIEX .wiff、mzML 等多种质谱文件
-- 批量运行汇总为特征表，支持组间差异分析与火山图、Excel 导出
-- CLI 提供衍生化、加合离子、还原端修饰、聚糖数据库等约 30 个参数
-- CandyCrumbs 标签页可对任意峰列表注释任意聚糖/组成/糖肽
+- 从 Thermo/Waters/SCIEX/Bruker/Agilent 等多种质谱原始文件预测糖链结构
+- 桌面应用无需 Python，支持右键菜单打开文件与增量更新
+- 输出 SNFG 结构图、标注谱图、候选结构及组间差异分析（火山图、ANOVA）
+- 支持自定义糖链数据库（IUPAC-condensed/WURCS/GlycoCT/GlyTouCan ID）
 
 ## 适用场景
 
-- 质谱实验后将原始数据文件直接批量注释为聚糖结构
-- 多批样本间比较聚糖或基序丰度差异并导出报告
-- 用自定义聚糖数据库或 transition 列表补充定量已知聚糖
+- 对 LC-MS/MS 糖组学数据批量注释糖链结构
+- 无编程背景的实验人员在桌面端分析质谱数据
+- 比较不同样本组之间糖链或 motif 的差异表达
+- 用 Skyline transition list 定量已知但未被预测到的糖链
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L9: **CandyCrunch** is a package for predicting glycan structure from LC-MS/MS data. It contains the CandyCrunch model, 
-> L12: No Python or command line needed: download `CandyCrunch-Windows-Setup.exe` (Windows) or `CandyCrunch-macOS.dmg` (ma
-> L19: The desktop app runs CandyCrunch on one or several Thermo and Waters .raw, SCIEX .wiff, Bruker and Agilent .d, mzML
+> L16: pip install "candycrunch[gui]"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3ff5bb7e87ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7a2666676c3b` · [字段定义](../../DATASET.md)*

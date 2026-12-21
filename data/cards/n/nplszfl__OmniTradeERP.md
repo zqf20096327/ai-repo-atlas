@@ -2,9 +2,9 @@
 
 ⭐ 156 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nplszfl/OmniTradeERP) · 个人维护 · 中文 README
 
-**跨境电商ERP：订单同步、智能定价、库存预警与AI客服**
+**跨境电商卖家的开源智能 ERP：订单同步与 AI 定价/客服**
 
-基于 Java 21 + Spring Cloud + Vue 3 的微服务式跨境电商 ERP，覆盖商品/订单/库存管理，含网关、23 个服务端口。平台对接分两类：Amazon、Shopee 已实现订单同步与竞品价格抓取，eBay/Lazada 仅价格抓取、TikTok Shop 未实现且调用抛错。AI 部分含智能定价（竞品价格+成本加成）、库存趋势预测（README 注明为移动平均启发式，非 ML）、RAG+LLM 多语言客服（DeepSeek/OpenAI）、产品描述生成、订单异常检测；多项收益数字标注为未验证目标值。Docker Compose 一键启动，K8s 部署脚本提供。
+基于 Java 21 + Spring Cloud + Vue 3 的跨境电商 ERP，采用 Nacos/Sentinel/Gateway 微服务架构，提供数据看板、订单管理、商品管理等功能。AI 部分包括：基于 RAG 知识库 + LLM（DeepSeek/OpenAI API Key）的多语言 AI 客服、竞品价格监控的智能定价、AI 产品描述生成、订单异常检测与选品推荐。订单同步已接 Amazon（SP-API）与 Shopee，eBay/Lazada 等明确标注未实现。Docker Compose 一键启动，README 中多项效益数字标注为尚未在生产环境验证的目标值。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Amazon/Shopee 订单同步，4 平台竞品价格抓取
-- RAG 知识库 + DeepSeek/OpenAI 的多语言 AI 客服
-- 库存预测为移动平均+季节性启发式，无 ML 依赖
-- 未实现平台明确抛异常而非返回空集合
+- Amazon SP-API 与 Shopee Open API 订单同步，未接平台调用时明确抛异常
+- AI 客服：RAG 知识库 + LLM，支持中/英/日/韩/泰多语言，流式输出
+- 智能定价：抓取 Amazon/eBay/Shopee/Lazada 竞品价格，支持手动/自动模式
+- 库存预测为启发式算法（移动平均+趋势+季节性因子），模块内无 ML 依赖
 
 ## 适用场景
 
-- 统一管理 Amazon、Shopee 多店铺订单
-- 抓取竞品价格辅助自动调价
-- 搭建多语言客服机器人减少外语客服工作量
-- 监控滞销与库存积压风险
+- 统一管理 Amazon/Shopee 多平台订单与商品
+- 自动监控竞品价格并计算建议售价
+- 用 AI 客服多语言自动回复买家咨询
+- Docker Compose 快速部署一套自用 ERP
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L53: |📦 **库存预测靠猜**|📈 库存趋势预测（启发式：移动平均+趋势+季节性因子）+ 智能补货建议，不再缺货不积压|
+> L51: |🏪 **多平台切换太麻烦**|Amazon、Shopee 已真实对接；竞品价格覆盖 Amazon/eBay/Shopee/Lazada|
 > L105: - ✅ RAG知识库 + LLM（DeepSeek/OpenAI）
-> L213: |平台|订单同步|竞品价格抓取|
+> L170: ### 方式1：Docker Compose（推荐 ⭐）
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a13656d98016` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a04f71d92c70` · [字段定义](../../DATASET.md)*

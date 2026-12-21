@@ -2,9 +2,9 @@
 
 ⭐ 9,846 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
-**本地运行的 AI 深度研究助手，带加密知识库**
+**本地运行的 AI 深度研究助手，生成带引文的研究报告**
 
-以本地部署为主的深度研究助手：用户提出复杂问题后，系统自动调用多个 LLM 与搜索引擎（arXiv、PubMed、SearXNG 等）完成检索、多源综合并生成带引用的研究报告；支持 LangGraph Agent 自主策略。每次研究会话可将来源下载进 AES-256 加密的个人库，做索引、嵌入与跨库检索。提供 Docker、Docker Compose 与 pip 三种安装方式，含 egress 范围控制（Adaptive/Public/Private/Strict/Unprotected）与 SSRF 防护，Web UI 运行于 localhost:5000。
+本地深度研究助手：接收复杂问题后自动执行多轮检索（网络、arXiv、PubMed、Semantic Scholar、本地文档），由 LLM 综合为带引文的研究报告。支持 LangGraph agent 策略与多种流水线策略，可将检索来源下载进 SQLCipher AES-256 加密的个人库并建立可检索索引。提供 Docker、Docker Compose 与 pip 三种安装方式，Web UI 运行在 localhost:5000；数据按用户隔离加密存储，并提供 egress scope 控制（Adaptive/Public/Private/Strict）限制检索与推理流量走向。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多 LLM + 10+ 搜索引擎（arXiv/PubMed/SearXNG 等）聚合研究与引用报告
-- LangGraph Agent 策略：LLM 自主决定搜索哪些引擎与何时综合
-- 每用户独立的 SQLCipher AES-256 加密数据库，API key 同库加密存储
-- egress 范围控制（Private only 强制本地推理）与 SSRF/重定向防护
+- 本地推理（如 Ollama）+ 多搜索引擎检索，生成带引文的研究报告
+- SQLCipher AES-256 每用户隔离加密数据库，密码不落盘
+- 研究来源自动下载入个人知识库并索引，可与实时网络联合检索
+- egress scope 分级控制（Adaptive/Public only/Private only/Strict/Unprotected）
 
 ## 适用场景
 
-- 隐私优先地在本地硬件上做深度文献与网络研究
-- 把研究找到的论文/网页沉淀为可检索的个人知识库
-- 自托管部署并向团队成员提供隔离的多用户研究服务
+- 在本地硬件上做隐私优先的深度资料调研
+- 把 arXiv/PubMed 论文与私人文档建成可检索知识库
+- 需要带引文的研究报告以核验来源的场景
 
 ## 场景标签
 
-`RAG` `科研工具` · 领域:知识与检索
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L24: **AI-powered research assistant for deep, agentic research**
-> L84: You ask a complex question. Local Deep Research (LDR):
-> L91: **LangGraph Agent Strategy** — An autonomous agentic research mode where the LLM decides what to search, which spec
+> L26: *Performs deep, agentic research using multiple LLMs and search engines with proper citations*
+> L36: AI research assistant you control. Run locally for privacy, use any LLM and build your own searchable knowledge bas
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e32ad3b73947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0a00898fd66e` · [字段定义](../../DATASET.md)*

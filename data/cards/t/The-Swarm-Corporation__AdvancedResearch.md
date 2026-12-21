@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/The-Swarm-Corporation/AdvancedResearch) · [官网](https://swarms.ai) · 组织维护
 
-**基于 swarms 的多智能体研究报告生成库：主脑规划、子代理检索、引用核验**
+**基于 Swarms 的多智能体研究系统实现**
 
-实现 Anthropic 多智能体研究系统论文中 orchestrator-worker 模式的 Python 库，构建在 swarms 框架与 Exa 搜索之上。工作流为：lead researcher 拆解查询并派发子任务，并行搜索子代理用 Exa 检索并记录带编号来源的发现，lead 汇总写报告并按缺口决定追加轮次（默认 2 轮），citation agent 逐条核对引用并生成参考文献。支持会话 JSON 导出、token 与费用统计、多种输出格式（报告/JSON/Markdown），单轮默认运行约 20-60 秒。面向需要自动化文献/网络调研并要求引用可核验的开发者与研究者。
+按 Anthropic 论文《How we built our multi-agent research system》实现 orchestrator-worker 模式的 Python 库：lead researcher 拆解查询并规划子任务，并行搜索子代理经 Exa 检索，lead 汇总写报告，citation agent 核对每条声明与来源。支持批量查询、多轮补缺、流式输出、JSON/Markdown 导出与 token/成本追踪。面向需要生成带引证研究报告的开发者，模型与 token 上限在初始化时配置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- orchestrator-worker 架构：lead 按查询复杂度分配 1 至 max_subagents 个子代理
-- citation agent 逐条核对声明与来源文本，修正或移除无支持引用
-- 多轮迭代检索：lead 识别缺口后仅为缺口规划下一轮（max_loops）
-- get_usage() 输出 token、模型费用与 Exa 搜索费用的逐调用明细
+- orchestrator-worker 架构：lead 按查询复杂度扩展 1 到 max_subagents 个子代理
+- citation agent 核验每条声明并生成 references 章节
+- 默认一轮 20-60 秒，提供 token 与模型/Exa 成本逐调用统计
+- 支持 JSON 会话导出与多种输出格式（报告/历史/JSON/Markdown）
 
 ## 适用场景
 
-- 对公司/行业做多来源对比调研并生成带引用的投资研究报告
-- 汇总某治疗方向的临床证据并核验每条引用
-- 在终端交互式追问，后续问题基于上一轮答案深入
+- 对开放性问题生成带引证的深度研究报告
+- 金融/医疗等领域做多来源证据综述
+- 终端交互式问答并多轮追问
+- 批量处理多个研究查询并导出会话
 
 ## 场景标签
 
-`多智能体` `科研工具` · 领域:Agent 开发
+`多智能体` `科研工具` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: An implementation of the orchestrator-worker pattern from Anthropic's "How we built our multi-agent research system
-> L131: 1. **Plan.** The lead researcher judges the query's complexity and writes one subtask per subagent.
-> L146: |**Verified citations**|Every source gets one number shared by all agents. The citation agent checks each claim ag
+> L135: 2. **Search.** Subagents run in parallel. Each runs its searches on Exa in parallel, reads the results, and record
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6a80f243f819` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2f5de436183b` · [字段定义](../../DATASET.md)*

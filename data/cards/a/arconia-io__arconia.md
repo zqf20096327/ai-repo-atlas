@@ -2,9 +2,9 @@
 
 ⭐ 208 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/arconia-io/arconia) · [官网](https://docs.arconia.io) · 组织维护
 
-**Spring Boot 增强框架：提升开发体验与云原生能力**
+**Spring Boot 企业应用的模块化增强工具集**
 
-面向 Java/Spring Boot 企业的模块化工具集，按需添加依赖即可获得开发体验增强与云原生模式：Dev Services 通过容器自动启动并连接数据库/消息代理，提供 Dev UI 开发态界面、Bootstrap 模式与配置文件自动激活。云原生侧提供 OpenTelemetry 可观测性、OpenFeature 特性开关；企业特性含多租户、多数据库支持，以及基于 Docling 的文档解析用于 AI 管道。以 Maven Central 发布，Apache 2.0 许可，尚未发布首个稳定版。
+Arconia 是以独立依赖形式添加到 Spring Boot 应用上的模块化框架，覆盖三方面：开发体验（引导模式与 Profile 自动激活、容器化 Dev Services、开发模式 Web 界面）、云原生开发（基于 Micrometer/OpenTelemetry 的统一日志/指标/追踪、OpenFeature 功能开关）、企业特性（多租户、扩展数据访问、补充 Testcontainers 模块）。另含 Docling 文档处理模块，可从 PDF、Office、HTML 提取结构化内容供 AI 流水线使用。通过 Maven Central 分发，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Dev Services：零代码零配置自动启动并连接容器化依赖服务
-- 统一 OpenTelemetry 可观测性与生成式 AI 语义约定（OpenInference/OpenLLMetry/Langfuse 等）
-- OpenFeature 特性开关与 Web/数据/安全多租户支持
-- Docling 文档结构化提取，用于 AI 管道
+- 按需添加依赖的模块化设计，附 Arconia BOM 管理版本
+- Dev Services：开发/测试时自动启动数据库与消息中间件容器
+- 生成式 AI 可观测性：OpenTelemetry/OpenInference/OpenLIT/OpenLLMetry/LangSmith/Langfuse 多种语义约定
+- 多租户支持覆盖 Web、数据、安全与配置
 
 ## 适用场景
 
-- 为现有 Spring Boot 应用引入开箱即用的可观测性与特性开关
-- 开发测试时自动管理数据库、消息代理等容器依赖
-- 构建服务多租户的企业应用
-- 从 PDF/Office 文档提取结构化内容供 AI 管道使用
+- 给现有 Spring Boot 应用接入容器化开发依赖服务
+- 统一接入 OpenTelemetry 观测日志、指标与链路
+- 为服务多租户的企业应用减少样板代码
+- 从 PDF/Office/HTML 提取结构化文本供 AI 流水线使用
 
 ## 场景标签
 
-`LLM 可观测性` `文档解析` · 领域:评测与运维
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7:  Arconia is a modular toolkit for Spring Boot. Pick what you need and add it one dependency at a time,
-> L20: Spring Boot made production readiness the default. Arconia does the same for development, and takes production furt
+> L51: - **Semantic Conventions.** Telemetry that follows the OpenTelemetry Semantic Conventions, with first-class observa
 > L60: - **Docling.** AI-powered document processing, extracting structured content from PDFs, Office files, and HTML docu
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0612e8e75c43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bc13b4264780` · [字段定义](../../DATASET.md)*

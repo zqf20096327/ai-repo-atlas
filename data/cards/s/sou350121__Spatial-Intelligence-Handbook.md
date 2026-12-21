@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sou350121/Spatial-Intelligence-Handbook) · [官网](https://kensou.mintlify.app) · 个人维护 · 中文 README
 
-**跨机器人平台的空间智能论文手册与对照解读**
+**机器人/空间智能方向的跨平台论文手册与阅读路线**
 
-按手册形式组织的空间智能知识库，将 SLAM/VIO、3D 重建、传感器选型与部署经验在机械臂、无人机、自动驾驶、人形、水下等平台间横向对比。内容以 Markdown 深度文章与 Atlas JSONL 论文记录（3,665 条）为主，按 foundations/crossing/embodiments 目录分层，提供六类读者入门路线、每周进展报告与全文检索方式，采用 CC BY 4.0 许可并接受 Issue/PR 贡献。
+一本以策展与解读为主的跨 embodiment 空间智能手册：围绕 SLAM/VIO、3DGS、VGGT、深度估计与传感器选型，把机械臂、无人机、自动驾驶、水下等平台上的同类感知问题横向对比。内容组织为基础方法、跨平台对比、按平台分册与论文地图（Atlas）等目录，提供按角色分流的阅读路线与每周进展报告；收录统计以 JSONL 记录，许可以 CC BY 4.0 发布并接受 Issue/PR 补充。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Atlas 按五轴（problem/representation/sensor/paradigm/time）组织 3,665 条论文记录
-- crossing 目录要求跨 ≥3 embodiment、附论文来源与 Boundary 段的写入门槛
-- 覆盖 133 篇 dissection 深度文章与 sensor budget matrix 等速查表
-- 与 VLA-Handbook、Physics-Gen-Handbook 构成感知/动作/生成三册分工
+- 六类读者分流入口与按依赖顺序的 30 分钟入门路线
+- Atlas 论文地图按 problem/representation/sensor/paradigm/time 五轴组织，共 3,665 条记录
+- crossing 目录要求跨 ≥3 个 embodiment 并附论文来源与工程数字
+- 与 VLA-Handbook、Physics-Controllable-Generation-Handbook 构成感知/动作/生成三册体系
 
 ## 适用场景
 
-- 跨平台转岗的算法工程师对比同一 SLAM/VIO 问题在不同机器人上的解法
-- 研究者通过 failure mode 对比图寻找论文选题
-- 传感器/硬件团队查阅 SWaP-C 工程选型资料
-- 按 benchmarks 目录查看数据集的条件与失败模式拆解
+- 跨平台转岗的算法工程师查找 SLAM/VIO 在不同机器人上的解法差异
+- 研究者从跨平台失败模式对比中寻找论文选题
+- 传感器/硬件团队做 SWaP-C 选型对比
 
 ## 场景标签
 
-`教程课程` `科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Spatial Intelligence Handbook — cross-embodiment spatial AI
-> L63: > 统计快照：2026-10-20。`foundations/` 为 153 篇（排除 README、overview 与 github_failure_atlas）；全仓有 133 个 `*_dissection.md` 文件。
-> L130: **A cross-embodiment spatial-AI handbook.**
+> L128: 对方的论文。**这本 handbook 聚焦同一类空间问题在不同 embodiment 下的表示、传感器与部署取舍。**
+> L140: CC BY 4.0 · 欢迎通过 Issue 或 PR 补充论文解读、真机经验、传感器选型实测与跨平台对比。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b7f53ecd5e04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4b0c12bfcddd` · [字段定义](../../DATASET.md)*

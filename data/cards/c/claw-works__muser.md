@@ -2,15 +2,15 @@
 
 ⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/claw-works/muser) · 组织维护 · 中文 README
 
-**供 AI agent 编排音乐的无头编曲引擎**
+**为 AI agent 打造的无界面音乐编排引擎（JSON+CLI+MCP）**
 
-以确定性音频引擎为核心，将项目 JSON 作为结构化项目格式，配套 CLI 与 MCP server，供 Claude Code、Cursor 等 agent 通过编写/编辑项目文件来表达音乐意图并渲染为音频。功能覆盖多轨编曲、100+ 内置合成乐器、SFZ 采样器、CLAP/VST3/LV2 第三方插件、效果链与混音路由、自动化，以及面向 agent 的 audition/mix-report/analyze 报告、MIDI/ABC/WAV 导出、语音库录制与歌声模型训练（实验性）。音频由 manguebyte Rust 框架实时合成，无需系统 MIDI 合成器。
+无界面（headless）的音乐编排引擎：以结构化项目 JSON 为工程格式，配 CLI 与 MCP server，AI agent 通过编写或编辑 JSON 表达音乐意图，确定性音频引擎将其渲染为音频。支持多轨编排、100+ 内置合成乐器、SFZ 采样器、CLAP/VST3/LV2 第三方插件、混音路由与自动化，提供 muser analyze 听感报告、mix-report、sounds describe 等让 agent 无需听觉即可选音与混音的工具；支持导出 WAV/MIDI/ABC，含歌词编辑、自录声库与实验性歌声模型训练。面向使用 Claude Code、Cursor 等 agent 的普通用户与音乐创作者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 结构化项目 JSON + CLI + MCP server，agent 写数据而非操作界面
-- 100+ 内置合成乐器与 SFZ 采样器，支持 CLAP/VST3/LV2 第三方插件
-- muser analyze/mix-report/audition 输出文本报告供 agent 无听觉调整混音
-- WAV/MIDI/ABC 导出，支持录制个人语音库与训练歌声模型
+- 结构化项目 JSON + CLI + MCP server 的 agent 接口层
+- 100+ 内置实时合成乐器与 SFZ 采样器，支持 CLAP/VST3/LV2 插件
+- muser analyze / mix-report / sounds describe：为无听觉的 agent 提供文字化听感与混音数据
+- 导出 WAV/MIDI/ABC，支持自录声库与实验性个人歌声模型
 
 ## 适用场景
 
-- 用自然语言让 AI agent 编写并渲染电子、lo-fi 或影视配乐曲目
-- 通过描述听感让 agent 修改鼓组、结构并进行混音
-- 导出 MIDI/ABC 在 DAW 或记谱工具中继续处理
-- 录制自己的声音制成语音库供编曲演唱
+- 用自然语言让 AI agent 帮我写一段电子乐或 lo-fi 钢琴曲并渲染出来
+- 通过对话逐步调整编曲：加 breakdown、调音量、导出 MIDI 到 DAW
+- 录下自己的声音做成声库，让项目用我的音色演唱
+- 用 muser view 页面自己动手混音，或开 live 会话边听边改
 
 ## 场景标签
 
- · 领域:音乐创作/AI 工具
+ · 领域:音乐创作/音频工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `789791617d56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1885014fdbf8` · [字段定义](../../DATASET.md)*

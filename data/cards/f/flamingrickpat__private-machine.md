@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/flamingrickpat/private-machine) · 个人维护
 
-**本地运行的持久型 AI 伴侣：模拟情绪与自我认知的认知架构**
+**本地运行的持久化 AI 陪伴角色认知架构**
 
-一个在本地机器上运行、基于 LLM 的 AI 伴侣认知架构，借鉴 LIDA 与 MIDCA 设计认知循环：事件经分诊、评估、记忆检索、codelet、注意力竞争、工作区到动作选择；角色具备持续内在思维循环、情绪状态向量、记忆巩固、元认知与私有本体，可主动发消息。运行时作为两个 OpenAI 兼容端点的客户端，提供多个 Web 界面；可选通过 Minecraft MCP 服务拥有"身体"。为 Windows 编写，beta 阶段，长对话记忆尚待后续版本改进。
+一个以认知架构方式实现的持久化 AI 陪伴角色运行时：以多个 agent 模拟情绪、目标、注意力、内省等心智机制，松散借鉴 LIDA 与 MIDDA 相关设计。角色具备持续内部思考、可主动发消息、形成期望与元认知。默认使用 OpenAI 兼容的本地聊天与嵌入端点，需 128K 上下文槽位与四个并发槽。可选通过 Minecraft MCP 提供
 
 ## 筛选速览
 
@@ -12,34 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 LIDA/MIDCA 的认知循环：分诊→评估→检索→注意力→工作区→动作
-- 持久情绪、记忆巩固、期望与元认知机制，记录可审查
-- 可选 Minecraft MCP 作为角色"身体"，可多人格协同
-- 兼容 OpenAI 端点，可接入本地自托管服务
+- 多 agent 认知循环：triage、appraisal、codelets、注意力与动作选择
+- 持久化情绪向量、记忆整合与元认知反思机制
+- 可选 Minecraft 身体，角色可在其中移动、采集与建造
+- 提供 memory debugger 与 simulator 用于查看私有思维与自动对话
 
 ## 适用场景
 
-- 在本地运行一个有持续记忆与情绪的 AI 伴侣角色
-- 研究认知架构如何用 agent 与工作区模拟心智机制
-- 通过 Minecraft 与角色共同活动
-- 导入既有角色对话记录，观察其认知过程
+- 在本地机器上运行一个有持续记忆的陪伴角色
+- 与角色一起玩 Minecraft 作为互动身体
+- 用 memory debugger 检查角色的私有思维与记忆记录
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L20: private-machine is a cognitive architecture for a **persistent character** with simulated emotions, goals, hopes, a
-> L34: The runtime is a client of two OpenAI-compatible endpoints and provides various web interfaces. If you're serious a
+> L37: |Chat|**Qwen4** by default. An OpenAI-compatible `/v1/chat/completions` endpoint with **128K context per slot**, im
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2908725630a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `132b306916e5` · [字段定义](../../DATASET.md)*

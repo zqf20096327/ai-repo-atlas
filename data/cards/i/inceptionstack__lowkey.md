@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/inceptionstack/lowkey) · 组织维护
 
-**在自己的 AWS 账户中一键部署自托管 AI 编码 Agent 的部署器**
+**向 AWS 账户部署自托管 AI 编码 Agent 的安装器**
 
-Lowkey Deployer 通过一条 shell 安装命令，将多种 AI 编码 Agent（OpenClaw、Claude Code、Hermes、NemoClaw、Kiro CLI、Codex CLI 等）以 CloudFormation 栈形式部署到用户自己的 AWS 账户。提供三种 IAM 权限档位（builder/account_assistant/personal_assistant）、按 pack 组织的 Agent 运行时架构、bedrockify 模型代理，以及 CloudWatch 告警、密钥管理、Telegram 集成等引导配置。要求专用沙盒 AWS 账户与 AWS CLI 管理权限，部署于 Graviton 实例。
+通过一行 curl 安装脚本，在用户 AWS 账户中以 CloudFormation 部署自托管的 AI Agent 全栈环境。以 pack 体系组织可部署的 Agent 运行时（OpenClaw、Claude Code、Hermes、NemoClaw、Kiro CLI、Codex CLI 等），配以三种 IAM 权限 profile（builder/account_assistant/personal_assistant）约束 Agent 的 AWS 访问范围；通过 bedrockify 提供 OpenAI 兼容的 Bedrock 代理。部署后提供 essential/optional bootstrap 脚本集，覆盖告警、编码规范、记忆搜索、浏览器自动化、Telegram 集成等配置。要求专用沙箱 AWS 账户与 AWS CLI 管理员权限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Lowkey Deployer 通过一条 shell 安装命令，将多种 AI 编码 Agent（Op
 
 ## 能力要点
 
-- 一条 curl 命令交互式安装，支持非交互 CLI 参数
-- 三种 IAM 权限档位与多种 Agent pack 可选
-- bedrockify 基础 pack 提供 OpenAI 兼容的 Bedrock 代理
-- 多组引导脚本配置告警、安全、MCP 工具、内存搜索等
+- 一行 curl 脚本交互式部署，支持 bash/zsh/AWS CloudShell
+- 9 种 Agent pack 可选，含实验性标记与动态发现
+- 三种 IAM 权限 profile 限制 Agent 对 AWS 资源的访问范围
+- bedrockify 基础组件提供 OpenAI 兼容的 Bedrock 代理（端口 8090）
 
 ## 适用场景
 
-- 在自己的 AWS 账户中运行 24/7 常驻的 AI 编码 Agent
-- 给 Agent 配只读权限做账户成本分析与架构审查
-- 为个人助理用途部署仅限 Bedrock 访问的隔离 Agent
+- 在自己的 AWS 账户中部署 24/7 运行的个人 AI Agent
+- 给编码 Agent 一个隔离的沙箱 AWS 账户来构建应用与管理基础设施
+- 用只读权限的 Agent 做成本分析与架构评审
+- 通过 Telegram/Discord/Slack 与自托管 Agent 交互
 
 ## 场景标签
 
@@ -39,6 +40,7 @@ Lowkey Deployer 通过一条 shell 安装命令，将多种 AI 编码 Agent（Op
 
 > L1: # LowKey Deployer: Self-Hosted AI Coding Agents on AWS — KiroCrew, OpenClaw, Claude Code, Codex, NemoClaw, Hermes
 > L64: |`--pack <name>`|Agent pack: `openclaw`, `claude-code`, `hermes`, `nemoclaw`, `kiro-cli`, `codex-cli`, `pi`, `ironc
+> L168: Lowkey uses a **pack-based architecture** for deploying different AI agent runtimes. Each pack is a self-contained
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5cf0648fde35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9985fdd8f9cd` · [字段定义](../../DATASET.md)*

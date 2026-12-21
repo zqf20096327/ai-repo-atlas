@@ -2,15 +2,15 @@
 
 ⭐ 191 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ausboss/ComfyUI-AusBoss) · [官网](https://registry.comfy.org/nodes/ausboss-nodes) · 个人维护
 
-**ComfyUI 图像与视频自定义节点包：点选/文字打码、扩图修补与放大**
+**个人制 ComfyUI 自定义节点包：图像/视频编辑工作流节点集**
 
-作者为自己 ComfyUI 工作流编写的自定义节点集合，持续更新。图像侧提供点击或按名称生成蒙版、拖拽手柄完成裁剪/旋转/填充、Stitch Inpaint 保留原始像素的修补与外扩、分块放大、文件夹批量处理、A/B 对比与 LoRA 堆叠加载；视频侧提供时间线裁剪、变换与帧率调整。节点通过 ComfyUI-Manager 或 git clone 安装，依赖 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，不自行下载权重，并附带 agent 技能文件供 Claude Code 等编码代理学习使用其工作流。
+作者为自己 ComfyUI 工作流制作的自定义节点集合，覆盖点选或文字描述生成掩码、拖柄裁剪旋转补边、保留原始像素的 inpaint/outpaint 拼回、分块放大、视频时间线裁剪、文件夹批处理、LoRA 堆叠加载等。通过 ComfyUI-Manager、comfy CLI 或 git clone 安装，复用 ComfyUI 自带的 Pillow/NumPy/Torch/PyAV，模型权重需手动放置，包不自动下载。另提供 skill 文件供 AI agent 学习其工作流用法。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Mask by Touch 点击取蒙版、Mask by Name 文字描述取蒙版与抠图
-- Stitch Inpaint：修补/外扩后未要求修改的像素恢复为原图
-- SeedVR2、Kandinsky SR 或放大模型可一次运行内对比输出
-- 提供 npx skills add 安装的 agent 技能文件与示例工作流
+- 点选或文字描述生成物体掩码（Mask by Touch / Mask by Name）
+- Edit Lock 与 Stitch Inpaint：仅改动指定内容，其余保留原始像素
+- SeedVR2/Kandinsky SR/放大模型可选的超分，支持分块放大与视频帧
+- npx skills add 提供 agent 可读的工作流技能文件
 
 ## 适用场景
 
-- 为局部重绘快速生成物体蒙版并保留原图其余部分
-- 把照片旋转、填充到新比例后外扩补全背景
-- 批量对文件夹里的图片运行同一工作流
-- 让编码代理读取技能文件后帮忙搭建视频工作流
+- 在 ComfyUI 中做 inpaint/outpaint 且不破坏原图像素
+- 批量对文件夹图片运行同一工作流
+- 放大图片或视频到设定的百万像素规模
+- 让 Claude Code 等 agent 协助搭建和运行视频工作流
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L2:  ComfyUI nodes for image and video work.
 > L13: I made these nodes for my own ComfyUI workflows, mostly because I wanted features I couldn't find in other packs. I
-> L39: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
+> L40: In **ComfyUI-Manager**, open the Custom Nodes Manager, search for **AusBoss** and install it. From the command line
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `50d0685f03cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4ea008bc2f24` · [字段定义](../../DATASET.md)*

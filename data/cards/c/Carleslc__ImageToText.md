@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Carleslc/ImageToText) · [官网](https://carleslc.me/ImageToText) · 个人维护
 
-**调用 Google Cloud Vision API 做图片 OCR 的命令行工具**
+**命令行图片文字识别（OCR）工具，调用 Google Cloud Vision API**
 
-Python 3.6+ 编写的 img2txt 命令行脚本，封装 Google Cloud Vision API 实现图片文字检测与提取。支持本地文件、网页 URL 与 Google Cloud Storage 路径输入，可选密集文档模式、语言提示、完整描述（含逐词置信度）与置信度阈值。使用前需在 Google Cloud 建项目、启用 Vision API、开通计费并配置服务账号 JSON 凭证（文件、--key 参数或环境变量三种方式），免费额度为每月 1,000 次请求。通过 pip install -e . 从仓库源码安装，README 另提及可用 gcloud CLI 作为替代方式。
+基于 Python 的 CLI 工具 img2txt，将本地文件、网页 URL 或 Google Cloud Storage 对象提交给 Google Cloud Vision API，返回识别出的文本；支持指定语言提示、密集文档（--document）模式、手写体识别，并可输出带词级/段落级置信度的完整描述。使用前需创建 GCP 项目、启用 Cloud Vision API 并配置服务账号 JSON 凭据；API 每月 1,000 次请求免费，超出按配额计费。
 
 ## 筛选速览
 
@@ -20,15 +20,17 @@ Python 3.6+ 编写的 img2txt 命令行脚本，封装 Google Cloud Vision API �
 
 ## 能力要点
 
-- 支持本地文件 / URL / Google Cloud Storage 三种图片来源
-- --document 密集文档与手写识别模式，可指定语言提示
-- --full 输出完整描述（块/段落/逐词置信度）
+- 支持本地文件、URL 与 gs:// Cloud Storage 三种图片来源
+- --full 模式输出词级、段落级与 Block 级置信度
+- 支持 --document 密集文档模式与 --languages 语言提示
+- 支持手写体识别并可按置信度阈值过滤
 
 ## 适用场景
 
-- 从照片或路牌图片中提取文字
-- 识别密集排版文档或手写内容并获取置信度
-- 在脚本/命令行中批量做 OCR 而不写 API 代码
+- 批量提取图片中的文字内容
+- 识别西班牙语等多语言印刷文档
+- 从 Google Cloud Storage 中的样本图片提取文本
+- 识别手写笔记并查看各词置信度
 
 ## 场景标签
 
@@ -38,6 +40,7 @@ Python 3.6+ 编写的 img2txt 命令行脚本，封装 Google Cloud Vision API �
 
 > L3: OCR (*Optical Character Recognition*) with Google's AI technology (Cloud Vision API).
 > L5: The Vision API can detect and extract text from images.
+> L39:  Pricing is based on Google Cloud Vision API quota: *1,000 requests/month free*
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `806f819ea12b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a2e6b3759234` · [字段定义](../../DATASET.md)*

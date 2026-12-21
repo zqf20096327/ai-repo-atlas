@@ -2,34 +2,34 @@
 
 ⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
-**为 Discourse 论坛提供带 RAG 问答的 AI 聊天插件**
+**Discourse 论坛的 RAG 聊天机器人插件，服务社区问答与客服**
 
-以 Discourse 插件形式安装，为论坛的 Topics、私信、Chat 频道与 Chat threads 提供可对话的 AI bot，可基于站内内容（Posts 与 Topic 标题的向量索引）做客户支持问答。通过各模型的 OpenAI 兼容端点接入四家提供商及代理/Azure 连接；按信任等级配置工具白名单与配额，内置搜索论坛、Wikipedia、新闻、图片生成/编辑、vision、数学求值等工具；嵌入索引依赖 PostgreSQL 的 pgvector 扩展。
+作为 Discourse 插件安装的 AI 聊天机器人，可在 Topic、私信、Chat 频道与 Chat 线程中对话，回答可基于论坛自身内容（本地语义搜索/RAG），并支持搜索 Wikipedia、新闻、Google 等可配置工具。通过各提供商的 OpenAI 兼容 API 接入 OpenAI、Anthropic、Google Gemini、xAI，支持 Azure 与兼容代理连接。按信任等级配置工具白名单与配额，支持图像理解、图像生成与 PDF 输入。本地搜索需 PostgreSQL pgvector≥0.5.1，嵌入种子在大站点上可能需数天，语义搜索不做逐请求权限校验，存在内容可见性权衡。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 站内内容 RAG：对 Posts 与 Topic 标题建立嵌入索引，语义搜索与 Discourse 关键词搜索可混合
-- 支持 Topics/私信/Chat 频道/Chat threads 多种对话入口与 @提及触发
-- 按信任等级的工具白名单与配额系统管理访问
-- 提供 vision 工具与图像生成/编辑工具，支持 OpenAI PDF 输入设置
+- 支持 Topic/私信/Chat 频道/Chat 线程四种对话入口，@mention 或直接回复触发
+- 本地论坛语义搜索：嵌入策略可按 benchmark_user 或 categories 圈定范围
+- 按信任等级的工具白名单与配额系统管理机器人访问
+- 支持视觉理解、图像生成工具与 OpenAI PDF 输入
 
 ## 适用场景
 
-- 在 Discourse 论坛中让 bot 基于社区内容回答客户支持问题
-- 让会员在 Chat 频道或帖子中 @提及 bot 进行问答
-- 按信任等级或付费会员差异化分配 bot 使用配额
+- 让论坛机器人基于社区内容回答站内与客服问题
+- 按会员信任等级或付费情况分配机器人使用配额
+- 在 Chat 频道中提供一对一生成式客服支持
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L16: * Can provide customer-support answers grounded in your community content; see Building a technical support chatbot
-> L33: * Uses the tool-calling capabilities of OpenAI, Anthropic, Google Gemini, and xAI models through their OpenAI-compa
-> L64: * Chatbot natively supports OpenAI, Anthropic, Google Gemini, and xAI through their OpenAI-compatible endpoints, in
+> L36: * Uses the tool-calling capabilities of OpenAI, Anthropic, Google Gemini, and xAI models through their OpenAI-compa
+> L78: Local forum search requires PostgreSQL's `pgvector` extension, version 0.5.1 or newer. Most supported Discourse ins
+> L97: Initially, Chatbot creates embeddings for all in-scope Posts and Topic titles so the bot can find forum information
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9b06a0cca5e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `686a86500d0a` · [字段定义](../../DATASET.md)*

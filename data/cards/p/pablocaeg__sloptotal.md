@@ -1,10 +1,10 @@
 # pablocaeg/sloptotal
 
-⭐ 284 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护 · 中文 README
 
-**自托管 AI 文本检测服务器：23 个引擎并行打分输出一个校准总分**
+**自托管 AI 文本检测器：23 个引擎并行检测并给出校准总分**
 
-自托管的 AI 生成文本检测服务：粘贴文本、上传 PDF/Word/docx/txt/md 或给 URL，23 个独立检测引擎（神经网络分类器、统计检验、语言学启发式）并行评分，校准集成输出 0-100 总分与逐引擎可查的判定。本地 CPU 运行，扫描内容不离开本机；附带 MCP 工具（Claude Code/Cursor/VS Code/Claude Desktop）、JSON API、Chrome 扩展，以及对 Lovable/v0/Bolt 等 AI 应用构建器生成站点的指纹检测。准确率数字附公开基准 SlopBench 的语料与逐样本分数。约需 12 GB 内存、10 GB 磁盘，无需 GPU、账号或 API key。
+自托管的开源 AI 生成文本检测服务：粘贴文本、上传 PDF/Word 或给出 URL，23 个独立检测引擎（神经分类器、统计检验、语言学启发式）并行打分，校准集成输出 0-100 总分与逐引擎结果。所有检测在本机 CPU 上运行，文本不出机器；另提供站点检查识别 Lovable/v0 等 AI 应用构建器指纹，以及 MCP server 供 agent 调用。准确率在自建的 SlopBench 基准上测量并公开数据。要求约 12 GB 内存与 10 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 23 个检测引擎并行评分，校准集成输出总分并可逐引擎查看
-- 支持文本、URL 与 .pdf/.docx/.txt/.md 文档输入，附逐段落热力图 API
-- 全部准确率数字在 SlopBench 公开基准上测量并发布语料与原始分数
-- 提供 MCP 服务器、多语言客户端示例与 Chrome 扩展
+- 23 个检测引擎并行打分，校准集成输出单一分数与逐引擎报告
+- 文本、URL、PDF/DOCX 上传均可检测，支持逐段落热力图
+- Docker 一条命令自托管，CPU 即可运行，无需 GPU/API key
+- MCP server 集成 Claude Code/Cursor/VS Code，提供 Python/Node/Go/Ruby 示例客户端
 
 ## 适用场景
 
-- 检查一段文本是否由 AI 生成，并查看各引擎的评分依据
-- 检测某个网站是否由 Lovable/v0 等 AI 应用构建器生成
-- 自托管环境下批量扫描 URL 或短文本片段
-- 作为 MCP 工具接入 Claude Code 等编程助手调用检测
+- 自托管检测文本是否由 AI 生成，且不出本机
+- 检查某网站是否由 AI 应用构建器生成
+- 为 agent 提供文本检测工具（MCP）
+- 批量分析 URL 或短文本片段的 AI 生成概率
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:内容安全/检测工具
 
 ## 证据(README 行号)
 
-> L17: give it a URL. Twenty-three independent AI detectors (neural classifiers,
+> L16: **VirusTotal for AI-generated text.** Paste text, drop in a PDF or Word file, or
+> L20: engine. It runs on your own CPU, so nothing you scan leaves your machine.
 > L22: It is a free, self-hosted, open-source alternative to hosted AI content
-> L141: - **24 detection engines, one calibrated score.** DeBERTa and RoBERTa
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `214761d73264` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a0ade91b608b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # yasakani-dev/yasakani
 
-⭐ 213 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yasakani-dev/yasakani) · 个人维护
+⭐ 213 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yasakani-dev/yasakani) · 组织维护
 
-**在单张 RTX GPU 上本地运行 Qwen 等大模型的推理引擎**
+**单卡 PC 本地运行 Qwen/Gemma 等模型的推理引擎**
 
-YASAKANI 是一个本地 LLM 推理引擎，通过 4-bit/混合量化将 Qwen3.8-27B、Qwen4-35B-A3B（实验性支持 Inkling-2 Mini、Gemma 4 31B）运行在 12–32 GB 显存的单卡 PC 上。提供浏览器 GUI（聊天、会话分支、文件附件、诊断、代码编辑），并暴露 OpenAI 兼容 API 供 Cursor、Cline、Claude Code 等工具接入。Windows 提供免编译快速启动包，Linux/V100/HIP 需从源码构建；开发者仅在 RTX 5090 上实测，其他 GPU 速度与兼容性不保证。
+YASAKANI 是一个本地 LLM 推理引擎，在单张 NVIDIA RTX GPU 的 Windows/Linux PC 上运行 Qwen3.8-27B、Qwen4-35B-A3B，并实验性支持 Inkling-2 Mini 与 Gemma 4 31B，提供 10 个量化档位（12–32 GB VRAM 目标）。机制上采用 4-bit RotG4 KV 缓存、CUDA Graph、推测解码与可选动态 KV 页映射；通过浏览器向导完成零终端安装，内置聊天、对话分支、诊断面板与文件附件，并暴露 OpenAI 兼容 API（127.0.0.1:8765/v1）供外部工具接入。开发者仅在 RTX 5090 上实测，其他 GPU 不保证速度与兼容性。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ YASAKANI 是一个本地 LLM 推理引擎，通过 4-bit/混合量化将 Qwen3.8
 
 ## 能力要点
 
-- 10 个量化配置（4 模型家族），目标显存 12–32 GB
-- 浏览器零终端安装向导与离线聊天工作区
-- OpenAI 兼容 API（127.0.0.1:8765/v1）接入编码工具
-- 支持 2-GPU 张量并行、Vulkan 与实验性 AMD HIP 内核
+- 4-bit RotG4 KV 缓存与 12–32 GB VRAM 的 10 个量化档位
+- 零终端浏览器安装向导与内置聊天/诊断 UI
+- OpenAI 兼容 API，可接入 Cursor、Cline、Claude Code 等工具
+- 支持 CUDA/ROCm HIP/Vulkan 后端与双 GPU TP=2 拆分
 
 ## 适用场景
 
-- 在没有网络的电脑上离线运行本地大模型对话
-- 把本地模型接入 Cursor/Cline 等编码助手
-- 在 12–16 GB 显存的消费级显卡上运行量化 MoE 模型
-- 用浏览器界面做模型速度与显存诊断
+- 在单张 RTX 显卡上离线运行并对话大模型
+- 把本地模型作为 OpenAI 兼容后端接入代码编辑器助手
+- 在浏览器中管理模型下载、切换与性能诊断
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: YASAKANI is a fast local inference engine that runs **Qwen3.8-27B** and **Qwen4-35B-A3B** (plus experimentally **Ink
-> L52: * **Multi-GPU (`TP=2`), V100 & Linux**: Select one GPU with `--device N` (#20), or split **Qwen3.8-27B** / **Inklin
-> L56: You need 64-bit Windows 11, Python 3.10+, NVIDIA driver 580+, the Visual C++ 2015–2022 x64 runtime, and about 20 GB
+> L51: * **Multi-GPU (`TP=2`), V100 & Linux**: Select one GPU with `--device N` (#20), or split **Qwen3.8-27B** / **Inklin
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bcae131cfddc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `38790c582299` · [字段定义](../../DATASET.md)*

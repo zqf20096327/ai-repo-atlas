@@ -2,9 +2,9 @@
 
 ⭐ 88 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 OpenCode/Claude Code 等 AI 编码代理提供跨会话持久记忆**
+**为 OpenCode/Claude Code 等 agent 提供跨会话持久编码记忆**
 
-codemem 为 OpenCode、Claude Code、Codex 与 Pi 编码代理提供跨会话、跨机器的持久化记忆：捕获决策、死路与仓库特有的坑，并通过混合检索（FTS5 BM25 词法 + sqlite-vec 语义）在后续提示中自动注入相关上下文。存储为本机 SQLite，支持 P2P 同步与团队共享；提供本地 Web 查看器与 MCP 远程接入。需 Node.js 24.15+；观察者处理使用用户配置的模型提供方，可能产生费用或消耗额度。
+codemem 是面向 OpenCode、Claude Code、Codex 与 Pi 编码 agent 的持久化记忆工具：自动捕获会话中的决策、死路与仓库特定陷阱，存入本地 SQLite，并在后续 prompt 中自动注入相关上下文。检索采用 FTS5 BM25 词法搜索与 sqlite-vec 语义搜索混合重排；支持多 agent 共享同一项目级存储、P2P 跨机器同步、本地 Web 查看器、MCP 远程访问与自动纠正过时记忆。依赖 Node.js 24.15+，observer 处理使用用户配置的模型并可能产生调用费用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ codemem 为 OpenCode、Claude Code、Codex 与 Pi 编码代理提供跨会话、
 
 ## 能力要点
 
-- 混合检索：FTS5 BM25 词法 + sqlite-vec 语义搜索合并重排序
-- 自动上下文注入，OpenCode 1/2 双代插件支持
-- 多代理共享同一项目级存储（OpenCode/Claude Code/Codex/Pi）
-- 本地 SQLite 存储与可选 P2P 同步、团队共享
+- 自动上下文注入：相关记忆无需手动搜索即进入 prompt
+- FTS5 BM25 + sqlite-vec 语义搜索的混合检索与重排
+- 本地优先的 SQLite 存储，支持 P2P 同步与团队共享
+- 以插件/MCP 形式接入 OpenCode、Claude Code、Codex、Pi 四个 host
 
 ## 适用场景
 
-- 让编码代理在新会话中自动回忆此前的架构决策
-- 在多台机器间同步项目的编码记忆
-- 与队友共享仓库中的踩坑与修复经验
+- 跨会话保留项目决策与踩坑记录，避免重复推理
+- 多台机器或队友之间同步项目记忆
+- 在本地 Web 界面浏览 agent 会话与捕获的记忆
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ codemem 为 OpenCode、Claude Code、Codex 与 Pi 编码代理提供跨会话、
 
 ## 证据(README 行号)
 
-> L17: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and 
-> L22: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
-> L24: - **Claude Code plugin support** — install from the codemem marketplace source
+> L8: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and t
+> L14: - **Automatic injection for OpenCode 1 and 2** — the plugin injects context into every prompt, no manual steps; the
+> L16: - **Multi-agent** — OpenCode, Claude Code, Codex, and pi share one project-scoped store
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `eadbd2b5d553` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `67efe3ad495d` · [字段定义](../../DATASET.md)*

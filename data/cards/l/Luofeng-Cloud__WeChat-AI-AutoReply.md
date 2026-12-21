@@ -2,9 +2,9 @@
 
 ⭐ 325 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply) · 个人维护 · 中文 README
 
-**PC 微信 AI 自动回复助手：视觉感知+Win32 无痕挂载**
+**PC 微信 AI 自动回复助手：视觉感知+Win32 无痕操作**
 
-面向 Windows PC 微信的自动回复桌面工具：通过 DWM/PrintWindow 离屏截图与 RapidOCR（ONNX Runtime 本地推理）感知新消息，用 PostMessage/SendMessage 句柄投递完成发送，全程鼠标 0 移动且窗口可隐藏于离屏区域。内置 PySide6 控制台，提供人设模板、白名单防火墙、基于 BM25 的本地轻量 RAG 知识库与多模态识图；通过 OpenAI 协议接入多家大模型 API。仅支持微信 3.x/4.x 桌面版，README 含免责声明。
+面向 Windows PC 微信的桌面自动化应用：通过 DWM/PrintWindow 离屏抓图与 RapidOCR 识别消息，用 Win32 PostMessageW 投递点击与输入，自动生成 AI 回复，物理鼠标零移动、窗口可收纳至离屏区域。内置 PySide6 控制台，含 16 套人设、支持 txt/md/docx/csv/pdf 的 BM25 知识库检索、图片与语音气泡感知。仅对白名单好友触发回复，需 Python 3.10–3.12 与已登录的 PC 微信，AGPL-3.0 协议。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Win32 消息句柄发送，鼠标 0 移动，窗口可离屏隐形挂载
-- RapidOCR 本地 ONNX Runtime 识别 + 三轨像素哈希缓存减少 OCR 次数
-- 白名单防火墙阻断群聊/公众号/陌生人，双重校验防串发
-- 本地 BM25 轻量 RAG 知识库与 16 套人设模板
+- 视觉感知 + Win32 PostMessageW 消息投递，物理鼠标 0 移动
+- 虚拟离屏挂载：窗口负坐标隐藏仍可后台抓图
+- 本地 RapidOCR 与三轨像素哈希缓存降低重复识别
+- 白名单防火墙阻断群聊/服务号/陌生人，含二次校验与熔断
 
 ## 适用场景
 
-- 微信 PC 端挂机时让 AI 代回白名单好友消息
-- 用个人文档搭建本地知识库辅助回复
-- 自动识图回复照片/表情包与语音转文字消息
+- 为指定好友自动回复微信私聊消息
+- 在不打扰日常办公的情况下后台挂机微信
+- 结合个人知识库生成更贴合人设的回复
 
 ## 场景标签
 
-`AI 助手` `RAG` `OCR` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `RAG` `OCR` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4: **基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复**
-> L45: - **🌐 主流大模型无缝兼容**
-> L46:  原生支持 OpenAI 标准协议，可接入 **DeepSeek (V3/R1)**、**MiniMax**、**Qwen (通义千问)**、**Moonshot (Kimi)**、**智谱 GLM**、**ChatGPT (GP
+> L44:  内置 16 套全局人设与好友专属备注四级容错解析；支持 `.txt` / `.md` / `.docx` / `.csv` / `.pdf` 上传即热生效的直通 + BM25 双模式检索；支持好友图片原画裁剪视觉理解与语音气泡原
+> L70: > - **环境要求**：推荐 **Windows 10 / 11 + Python 3.10–3.12**（避免 3.13+ 上 `onnxruntime` 轮子兼容问题）。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4e1af60589f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `62b55d1dcc50` · [字段定义](../../DATASET.md)*

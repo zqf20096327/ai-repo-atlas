@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 个人维护 · 中文 README
 
-**面向 DSH 用户的四来源会话迁移插件：把 Claude Code 等旧上下文导入续聊**
+**把 Claude Code 等四个工具的历史迁入 DeepSeek Harness 的插件**
 
-DeepSeek Harness（DSH）的社区插件，通过 /move 向导与 claude_scan/import_claude 等工具，把 Claude Code、Codex、OpenCode、Hermes 的会话 transcript、记忆、技能、CLAUDE.md 与斜杠命令读取并转换为 DSH 中可续聊的会话与上下文。源目录全程只读，写入前经审批门控（allowed-once），以 move.json 台账保证幂等；支持增量重跑、双向导出与零构建 Web 面板。2026-10-05 起功能冻结，仅发兼容与缺陷修复版本，未退役。
+面向 DeepSeek Harness（DSH）的社区插件，通过 /move 向导与 /claude-import-all 等命令，将 Claude Code、Codex、OpenCode、Hermes 的会话 transcript、记忆、技能、CLAUDE.md 与斜杠命令只读读取并转换为可续聊的 DSH 会话与上下文。写入前经审批门控（allowed-once），以 move.json 台账保证幂等；另支持把 DSH 会话回写为 Claude JSONL、Web 浮动迁移面板。2026-10-05 起功能冻结，仍发兼容与缺陷修复版本。经 dsh plugin add 安装，无构建步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ DeepSeek Harness（DSH）的社区插件，通过 /move 向导与 claude_scan/im
 
 ## 能力要点
 
-- 四来源（Claude Code/Codex/OpenCode/Hermes）迁移向导，检测→预览→审批→执行
-- 会话全保真映射（user/assistant/tool/thinking），修复被中断的工具调用，可增量续导
-- 记忆注入为实时提示词段落，技能注册为真正的 DSH 技能，命令迁移后从 move.json 重建
-- claude_export 可把 DSH 会话回写成可 resume 的 Claude Code JSONL transcript
+- 四来源（Claude Code/Codex/OpenCode/Hermes）只读迁移向导，审批门控且幂等
+- 全保真导入 transcript 为可续聊 DSH 会话，记忆与 CLAUDE.md 注入为实时提示词段落
+- claude_export 双向导出：DSH 会话回写为可 resume 的 Claude Code JSONL
+- Web 浮动迁移面板，带批量导入进度与状态徽章
 
 ## 适用场景
 
-- 把长期使用 Claude Code 积累的会话、记忆和技能迁到 DSH 继续聊
-- 团队从多个编码 agent 工具统一收敛到 DSH 工作流
-- 需要双向导出，保留可回到 Claude Code 的 transcript 副本
+- 从 Claude Code 换到 DeepSeek Harness 时继续旧项目会话
+- 批量迁移多个项目的记忆、技能与斜杠命令
+- 把 DSH 会话导出回 Claude Code 格式备份
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: 四来源迁移向导加会话导入器：只复制、不移动、不删除源文件，写入前先过审批；装一次就能把旧项目的上下文接着聊下去。
+> L29: dsh plugin --profile <name> add dsh-claude-move
 > L95: - **四来源迁移向导** —— `/move` 加 `move_detect` / `move_preview` / `move_run` 迁移 Claude Code、Codex、OpenCode 和 Hermes，审批门控且
-> L298: - **仅公开服务**——`sessionPersistence` / `workspaceRegistry` / `tools` / `commands` / `systemPrompt` / `skills` / `webS
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `03b64b466b06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9be0fa228cac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 77 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/itstxl/arcangel) · 组织维护
 
-**面向 Intel Arc Xe2 GPU 的本地 LLM 推理引擎**
+**面向 Intel Arc Xe2 GPU 的本地 LLM 推理引擎与 API 服务**
 
-为 Intel Arc B570/B580、Arc Pro B50/B60/B70 及 Lunar Lake 130V/140V 显卡构建的 SYCL 推理引擎，运行 Inkling 2 Mini 与 Qwen4-35B-A3B 两个编码模型，提供 OpenAI 兼容 API 供 opencode 等 coding agent 直接调用。机制包括按模型调优的内核、expert offloading（专家驻留系统内存由 CPU 计算）、投机解码、按显卡型号内存配置的量化与上下文配方；一键安装脚本检测显卡并部署服务，支持原生或 Docker 运行，API 默认仅监听 localhost。
+在 Intel Xe2 架构 GPU（Arc B570/B580/B50/B60/B70、Lunar Lake 130V/140V）上本地运行 LLM 的推理引擎，用 SYCL C++/Level Zero 实现，按模型逐个调优内核。提供 OpenAI 兼容 API（本地 127.0.0.1:8082/v1），安装脚本自动检测显卡、下载模型、构建引擎并注册 systemd 服务，可原生或 Docker 部署；内置专家卸载到系统内存、投机解码、双卡切分等机制。支持 Inkling 2 Mini、Qwen4-35B-A3B、Mistral 5 Nano 三个模型，每个型号按显存提供量化与上下文配方。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 面向 Intel Xe2 显卡的 SYCL C++ 推理引擎，内核按模型调优
-- expert offloading 与投机解码（copy drafting、DFlash2、MTP）
-- 提供 OpenAI 兼容 API，opencode 等 coding agent 可直接接入
-- 一键安装脚本检测显卡、按显存选择量化与上下文配方，支持 Docker
+- SYCL C++ 引擎，按模型调优内核，支持专家卸载与投机解码
+- OpenAI 兼容本地 API，opencode 等编码 agent 可直接接入
+- 一键安装脚本自动检测显卡并匹配量化/上下文配方
+- 支持原生或 Docker 部署，实验性双卡模型切分
 
 ## 适用场景
 
-- 在 Intel Arc B580 等 Xe2 显卡上本地运行编码模型
-- 为 opencode 等 coding agent 提供本地 OpenAI 兼容后端
-- 显存不足时通过专家卸载到系统内存运行更大量化或更长上下文
+- 在 Arc B580 等消费级显卡上本地跑编码模型
+- 为 opencode 等编码 agent 提供本地 OpenAI 兼容 API
+- Lunar Lake 笔记本上离线运行 LLM
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4:  An inference engine built for Intel Xe2, running on your own machine.
-> L19: B580, the Arc Pro B50, B60 and B70, and the Arc 130V and 140V in Lunar Lake laptops. It serves an OpenAI-compatible
-> L27: - **One command.** The installer detects the card, picks the model and sets up the server and opencode,
+> L19: B580, the Arc Pro B50, B60 and B70, and the Arc 130V and 140V in Lunar Lake laptops. Discrete Battlemage cards also
+> L209: has its own engine (hybrid attention, hyper-connections, experts streamed from system RAM). ArcAngel is SYCL C++ o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7e12c252ea59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0e1ecf5e85c1` · [字段定义](../../DATASET.md)*

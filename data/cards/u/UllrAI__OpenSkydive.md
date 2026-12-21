@@ -2,9 +2,9 @@
 
 ⭐ 64 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/UllrAI/OpenSkydive) · [官网](https://openskydive.run/) · 组织维护 · 中文 README
 
-**macOS 上语音/文本指引屏幕操作的开源 Skydive 替代品**
+**macOS 语音/文本屏幕引导与可中断桌面操作的开源工具**
 
-基于 SwiftUI 与 AppKit 的 macOS 原生应用：用户在当前工作窗口内以语音或文本请求帮助，应用指向界面控件而不点击，支持任务的暂停、检查与恢复，以及进行中动作的中断；语音在本机转写，视觉请求将前台窗口发送至 OpenRouter。提供浏览器演示版（三个内置任务、可离线运行、无需账号与 API key）和 macOS 14+ 的预览版；预览版 ad hoc 签名、未经 Apple 公证。首个原生版本改编自 SayKuku 的浮动面板、音频捕获与快捷键。
+面向 macOS 的原生 SwiftUI 应用（macOS 14+，Apple silicon），用户在当前工作窗口内通过语音或文本请求帮助：应用指向控件进行屏幕引导，并支持可暂停、可中断的操作执行，中途可修改指令。语音在设备本地转录；视觉请求将前台窗口内容发送至 OpenRouter。另有无需账号与 API key 的离线浏览器演示（内置三个示例任务，本地状态机模拟）。Mac 预览为 ad hoc 签名，未经 Apple 公证。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 语音或文本请求屏幕指引：指向控件而不代替点击
-- 可中断任务：暂停、检查窗口、修改后继续
-- 语音在本机转写；可用 OpenRouter key 启用视觉请求
-- 浏览器演示可离线运行，无需账号、API key、麦克风或屏幕访问
+- 屏幕引导：指向当前窗口控件而不点击
+- 可中断任务：中途修改指令或用关键词/Esc 停止
+- 语音在本地 Mac 上转录，可排除应用不被截屏
+- 浏览器演示离线运行，无需账号、API key、麦克风或屏幕权限
 
 ## 适用场景
 
-- 用语音让应用指出界面中某项设置的位置
-- 生成图表或草稿过程中途改主意并取消/修正
-- 将某些应用排除在屏幕捕获之外以控制隐私
+- 不动手操作时用语音让助手完成界面设置
+- 任务执行到一半改主意，中断或纠正进行中的操作
+- 在离线浏览器演示中体验任务流程而不授予任何权限
 
 ## 场景标签
 
-`GUI 自动化` `语音识别` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: OpenSkydive is an independent, open-source alternative to OpenAI Skydive for macOS. The native SwiftUI app lets you
-> L69: |Voice and text|Input states, English presets and typed keywords|Hold the shortcut to talk or type a correction. Sp
+> L71: |Model and privacy|No inference or access to other apps|Exclude apps from capture. Visual requests send the front w
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `36ffcd09c922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ebbe58223e02` · [字段定义](../../DATASET.md)*

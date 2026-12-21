@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
-**为 AI 辅助开发校验并强制执行规范化项目文档的 CLI**
+**AI 辅助开发的文档漂移检测与规范校验 CLI**
 
-DocGuard 实现 Canonical-Driven Development（CDD）：以文档为唯一事实来源，读取文档声明并与代码比对，检测漂移、校验 spec 结构并给 agent 生成修复提示。分发形态包括 Node.js 核心（npm）、Python 包装器（PyPI，需 Node.js 18+）、GitHub Action、Docker MCP 服务器（只读、stdio 传输、非 root 运行）与 pre-commit/Homebrew/GitLab CI 集成。作为 GitHub Spec Kit 的社区扩展，检查 Spec Kit 生成的 spec/plan/tasks 文件。机械性修复可自动执行，需判断的修复交给 agent；文档明确声明不证明陈述为真、不修改人工写下的需求。
+DocGuard 是 Canonical-Driven Development（CDD）的执行工具：以文档为源，校验其与代码的一致性，检测漂移、给规范打分，并把每条失败转成供 agent 使用的修复提示。核心检查是确定性的，只报告可证明的差异，不改写人工写下的需求。分发形式包括 npm 包、PyPI 包装器（需 Node.js 18+）、Docker MCP 服务器、pre-commit 钩子、GitHub Action、GitLab CI 组件与 Homebrew formula，并作为 GitHub Spec Kit 的社区扩展校验其生成的 spec/plan/tasks 文件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ DocGuard 实现 Canonical-Driven Development（CDD）：以文档为唯一事实
 
 ## 能力要点
 
-- 确定性检查文档与代码的漂移，输出带文件与行号的修复任务
-- 29 个 CLI 命令与 14 个只读 MCP 工具，strict 模式默认开启
-- 机械修复（fix --write，无 AI）与 agent 修复（diagnose 生成提示）双轨分离
-- 多渠道分发：npm/PyPI/Docker/GitHub Action/pre-commit/Homebrew/GitLab CI
+- 确定性漂移检测：将文档声明与代码/OpenAPI 证据比对，失败项转为 agent 修复提示
+- 机械修复（fix --write 无 AI）与 agent 修复（diagnose 生成提示）双轨分类
+- 提供 14 个只读工具的 MCP 服务器，支持 Claude/Cursor 等 MCP 客户端
+- Spec Kit 社区扩展，按阶段校验 spec.md/plan.md/tasks.md 的结构
 
 ## 适用场景
 
-- AI agent 大量写代码后防止文档悄悄过时（drift 检测）
-- 在 CI/pre-commit 中以文档质量门禁守住合并
-- 为 Spec Kit 项目校验 spec.md/plan.md/tasks.md 结构
-- 通过 MCP 让 Claude/Cursor 等 agent 读取与检查文档
+- AI 辅助开发中防止文档与代码脱节（漂移检测）
+- 在 CI/pre-commit 中把文档校验设为合并门禁
+- 为编码 agent 生成规范的修复提示并验证其修改
+- Spec Kit 流程中校验生成的规范文档质量
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ DocGuard 实现 Canonical-Driven Development（CDD）：以文档为唯一事实
 ## 证据(README 行号)
 
 > L5: > **The enforcement tool for Canonical-Driven Development (CDD).**
-> L64: DocGuard reads what your documentation says and checks it against your code. When a statement is wrong, DocGuard gi
 > L131: - **MCP** (Claude, Cursor, any MCP client) — `claude mcp add docguard -- npx -y docguard-cli mcp`; 14 read-only to
+> L197: DocGuard is a community extension for GitHub's **Spec Kit** framework. Spec Kit **creates** specs with slash comma
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1bd19de40be6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8faf7dc933e4` · [字段定义](../../DATASET.md)*

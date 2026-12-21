@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yunwei37/modelos) · 个人维护
 
-**直接在裸机上运行大模型推理/训练的操作系统**
+**直接启动进模型服务的 LLM 推理/训练裸金属操作系统**
 
-用 Rust 编写的面向模型管理的操作系统：无进程、无用户空间、无文件系统，内核直接从 ring 0 驱动 GPU，通过 HTTP/SSE 提供模型服务。将权重、KV 缓存、专家等作为对象统一管理，单机可承载多个模型共享显存。需 GPU 裸机或 VFIO 直通的 KVM 虚拟机，当前训练的前向/反向 Step 仍在开发中，仅支持 greedy 解码。
+用 Rust 编写的面向模型的操作系统，无进程、用户态与文件系统，内核直接管理模型权重、KV 缓存、专家与 GPU 程序，并从 ring 0 驱动 GPU，通过 HTTP/SSE 提供推理服务。启动后即进入模型服务状态，支持单卡多模型共存、模型停靠与唤醒，按 Step 组织 GPU 工作轮次。面向拥有 GPU 裸机或 GPU 直通虚拟机的部署者，快速启动路径依赖 Python 3.11+ 与预置权重。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内核从 ring 0 直接驱动 GPU，启动后即提供 HTTP/SSE 模型服务
-- 对象组管理权重/KV/专家，多模型共享一张 GPU 并支持驻留（park）与唤醒
-- README 列出与 llama.cpp/vLLM/SGLang 的对比基准数据及可复现的 job ID
-- 训练部分已有对象接口（适配器/Adam 矩/梯度），前向反向仍在开发
+- 内核直接从 ring 0 驱动 GPU，启动即提供 HTTP/SSE 模型服务
+- 权重、KV、专家与 GPU 程序作为 Objects 在 VRAM/RAM/磁盘间放置
+- 机内全局 VRAM/RAM 预算，空闲模型停靠到 RAM、按请求截止时间唤醒
+- 训练侧对象（适配器、Adam 矩、Step 梯度）已就位
 
 ## 适用场景
 
-- 在 GPU 裸机上以操作系统方式部署模型推理服务
-- 单卡跑多个 Qwen 模型并按需分配显存
-- 对冷启动延迟敏感的模型服务场景
+- 在 GPU 裸机或 GPU 直通虚拟机上直接启动推理服务
+- 在单张 32 GB 显卡上同时服务多个模型
+- 面向 OS 级 RSI 研究提供实验环境
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3:  A bare-metal operating system for LLM inference and training.
-> L6: ModelOS is an operating system built for models, written in Rust. It has no
 > L10: unchanged from production binaries (cuBLAS, Strata, SGLang), and answers
+> L11: HTTP/SSE requests with tokenization, batching and GPU launch all on one core.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ff8722fd1210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c57b0384498c` · [字段定义](../../DATASET.md)*

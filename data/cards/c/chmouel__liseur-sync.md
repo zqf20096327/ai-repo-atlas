@@ -2,9 +2,9 @@
 
 ⭐ 35 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/chmouel/liseur-sync) · [官网](https://chmouel.github.io/liseur-sync/) · 个人维护
 
-**自托管书库与阅读进度/统计同步服务器，供多端阅读器使用**
+**自托管的阅读进度同步与统计服务器，服务 Liseur/KOReader 等阅读器**
 
-以单个 Go 二进制运行的自托管服务器，默认 SQLite 亦可接 PostgreSQL，支持多用户。功能分三块：书库管理（索引本地或 Calibre 目录中的 EPUB、OPDS 1.2/2.0 目录、上传/删除、CSV 导出）；阅读同步（跨设备同步进度、高亮、笔记、书签，浏览器 EPUB 阅读与有声书播放，与 Audiobookshelf/Spotify 有声书进度互通，词汇复习与阅读统计）；连接层（Android 阅读器 Liseur、KOReader、CrossPoint、REST API，以及供 ChatGPT 等助手查询书籍信息的可选 MCP 连接）。部署依赖 Docker。
+用 Go 编写的单二进制自托管服务器，聚合书籍库、阅读进度同步与阅读统计：索引本地或 Calibre 目录中的 EPUB，不经 OPDS 1.2/2.0 浏览下载，支持多用户与文件夹级权限；进度同步含段落级定位且旧更新不覆盖新进度，另同步高亮、笔记、书签与生词复习。默认 SQLite，可切换 PostgreSQL；提供浏览器阅读器、有声书播放与转录、REST API 及可选 MCP 连接供 AI 助手查询书籍与进度。安装依赖 Docker，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 跨设备同步阅读进度、高亮、笔记、书签与阅读统计
-- OPDS 1.2/2.0 目录与 Calibre 书库索引，不移动原文件
-- 有声书播放与转录，可与 Audiobookshelf/Spotify 同步进度
+- 跨设备同步阅读位置（含段落级精确定位）与高亮、笔记、书签
+- 索引本地或 Calibre 目录，OPDS 1.2/2.0 浏览下载，CSV 导出
+- 有声书播放与转录生成，与 Audiobookshelf 同步听读位置
 - 可选 MCP 连接供 ChatGPT 等助手查询书籍与阅读进度
 
 ## 适用场景
 
-- 在手机、电纸书与网页阅读器之间同步阅读进度和笔记
-- 自建书库并通过 OPDS 在多个阅读应用中浏览下载
-- 把电子书和有声书的听读进度统一跟踪与统计
+- 在手机阅读器、墨水屏和网页端之间同步阅读进度与笔记
+- 自建电子书与有声书服务器并追踪阅读统计
+- 让 AI 助手查询书籍角色、进度与高亮内容
 
 ## 场景标签
 
- · 领域:阅读/电子书工具
+ · 领域:阅读/自托管服务
 
 ## 证据(README 行号)
 
-> L5:  A self-hosted library and reading-sync server for Liseur, KOReader, CrossPoint, and the web.
-> L50: - An optional MCP connection for ChatGPT and other assistants to ask about books, characters, reading progress, hig
+> L18: LiseurSync keeps books, reading positions, and reading statistics together across devices. It runs as a single Go b
+> L51: - An optional MCP connection for ChatGPT and other assistants to ask about books, characters, reading progress, hig
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bc5ab4df9b78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `69743cb410af` · [字段定义](../../DATASET.md)*

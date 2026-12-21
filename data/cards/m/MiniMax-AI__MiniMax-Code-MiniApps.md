@@ -2,9 +2,9 @@
 
 ⭐ 104 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**为 MiniMax Code 桌面端构建的社区 MiniApp 插件目录**
+**MiniMax Code 桌面应用的社区 MiniApp 插件聚合仓库**
 
-MiniMax Code 桌面应用的官方社区插件仓库：收录由开发者以 pull request 贡献的自包含 MiniApp 插件包，按 `plugins/<github-username>/<plugin-id>/` 组织，每个插件附带源文件与使用说明，可下载后手动安装进 MiniMax Code。插件经宿主的 Electron 页面托管、Node 应用层与 MCP/Connector 通道与 Agent 通信。收录应用覆盖直播控制台、Token 用量统计、视频编辑、CAD 查看、Bot 团队等场景，部分为官方插件且要求 MiniMax Code 3.1.2 以上版本。
+为 MiniMax Code 桌面应用（Electron 宿主）收集社区贡献的 MiniApp 插件包：每个插件含源文件与使用说明，按 plugins/<github-username>/<plugin-id>/ 目录组织，可下载后手动安装到 MiniMax Code。插件运行在四层架构上（宿主管理、Chromium 展示层、Node.js 应用层、连接器/MCP 能力层），Agent 通过宿主 MCP 客户端通信，凭证与控制权保留在宿主。收录约 28 个插件，含官方与社区两类，部分要求 MiniMax Code 3.1.2+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MiniMax Code 桌面应用的官方社区插件仓库：收录由开发者以 pul
 
 ## 能力要点
 
-- 社区可经由 pull request 贡献 MiniApp 插件
-- 插件分四层架构运行：宿主管理、呈现层、Node 应用层、能力与数据访问
-- 经宿主 MCP 客户端与 Agent 通信，凭据与控制保留在宿主侧
-- 含官方插件（MiniMax Bot、Self-drive Route Planner），需 MiniMax Code 3.1.2+
+- 插件以 MCP 工具与宿主 Agent 通信，凭证保留在宿主层
+- 覆盖直播控制、视频剪辑、CAD 模型查看、Token 用量监控等约 28 个插件
+- 含官方插件（Self-drive Route Planner、MiniMax Bot）与社区贡献插件
+- 提供 Human-in-the-Loop 的产品定位，强调人工审查与确认环节
 
 ## 适用场景
 
-- 在 MiniMax Code 桌面端查找并安装社区插件
-- 下载插件源码作为自己开发的起点
-- 为直播、视频编辑、CAD 等工作流接入 Agent 辅助工具
+- 为 MiniMax Code 桌面应用查找并安装社区插件
+- 下载插件源码作为开发自己插件的起点
+- 通过 pull request 向社区贡献 MiniApp 插件
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8b8a57485e00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3df052a7bf56` · [字段定义](../../DATASET.md)*

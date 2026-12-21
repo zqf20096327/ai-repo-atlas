@@ -1,10 +1,10 @@
 # Mikedev115/Aetox-Harness
 
-⭐ 153 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 组织维护 · 中文 README
+⭐ 153 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护 · 中文 README
 
-**让 AI 在本地真实终端/浏览器/项目里执行任务的桌面 Agent 环境**
+**让 AI agent 在本机真实终端/浏览器中完成任务的桌面工作台**
 
-Aetox harness 是一个运行在用户电脑上的 AI Agent 工作环境：Agent 读取项目、规划步骤，通过真实终端、真实浏览器操作文件、文档与代码，并在声明完成前运行项目自身测试与语言服务器检查结果。上下文按节点拆分并建索引，技能与 MCP 工具仅保留名称、按需加载，以降低每次请求的 token 开销。提供 Assistant（文件/文档/网页）与 Code（项目文件夹）两种模式，支持接入 ChatGPT、GitHub Copilot、OpenRouter 或本地模型（LM Studio/Ollama），数据保留在本地。
+Aetox harness 是一个让 AI 在用户电脑上实际操作的桌面环境：读取项目、规划步骤，通过真实终端、真实浏览器执行，直接写出文档与代码文件，并在报告完成前运行项目自身测试自检。支持 Assistant（文件/文档/网页）与 Code（项目文件夹）两种模式，记忆按项目分节点索引，skills 与 MCP 工具以名称+摘要形式按需加载（progressive disclosure），附带 63 个 skills、37 个 /commands 与 152 个 MCP 服务器目录。自带 Thai/English/Chinese 三语公文排版模板与电子表格写入器。模型自带（BYOM），数据留在本机。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aetox harness 是一个运行在用户电脑上的 AI Agent 工作环境：Agent
 
 ## 能力要点
 
-- 分步执行并自检：运行测试、读取语言服务器错误、回放生成的页面
-- 上下文架构：记忆分节点索引、61 个技能与 37 个命令仅按需加载，MCP 服务器以名称形式待装
-- 多语言文档排版：泰语 Sarabun 标准、中文 GB/T 9704-2012 公文、英文报告模板，并回读打印结果校验
-- 按项目记忆编码模式与团队约定，支持自定义 SKILL.md 技能、prompts/ 命令与打包分发
+- 五步执行流程：读取→规划→逐步执行→自检（运行测试/浏览器点验）→如实报告
+- 上下文按需加载：工具与技能仅以名称进提示词，细节任务打开时才载入
+- 内置 Thai（TH Sarabun New）、English、Chinese GB/T 9704-2012 三语公文排版与 .docx/.xlsx/.pptx 写入器
+- BYOM：可登录 ChatGPT、GitHub Copilot、OpenRouter 或连接本机 LM Studio/Ollama
 
 ## 适用场景
 
-- 让 Agent 在真实项目里修 bug 并运行测试验证
-- 把会议录音整理成带时间戳和负责人的行动项文档
-- 驱动浏览器做多站点调研并输出对比表格或 xlsx
-- 生成符合泰/中/英排版标准的报价单与公文
+- 让 agent 在真实项目里改 bug 并跑测试验证后才交付
+- 把会议录音转写整理成带时间点与负责人的行动项文件
+- 按各国公文标准生成可打印的报价单/报告/函件
+- 构建多步网页调研任务并输出对比表格 .xlsx
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Aetox harness is the environment that lets AI actually work on your computer — it reads the project, plans, then wor
 > L77: 2. **Connect a model.** Open **Settings › Models** and sign in with ChatGPT, GitHub Copilot or OpenRouter, or paste
-> L91: |**3. Works step by step**|Edits files, writes migrations, runs commands, calls the MCP servers you connected, driv
+> L159: - **Hands.** A real browser with its own tabs and profile, a real terminal, real writers for `.docx`, `.xlsx` and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9b884a191295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6b168cb7d9b8` · [字段定义](../../DATASET.md)*

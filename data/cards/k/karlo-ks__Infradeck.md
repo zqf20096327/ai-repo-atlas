@@ -2,9 +2,9 @@
 
 ⭐ 204 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/karlo-ks/Infradeck) · 个人维护
 
-**自托管家庭实验室监控面板，含可选 AI 事件诊断代理**
+**自托管 homelab 监控面板，可选 AI 代理诊断故障**
 
-自托管的 homelab 监控系统：一台机器运行仪表盘，其余机器运行 collector 上报主机与 Docker 指标并执行可用性检查（HTTP/TCP/TLS/DNS/ICMP 等）。基于规则的告警生成事件，可选 AI 事件代理接入 Anthropic/OpenAI/Gemini API key，从脱敏证据诊断警告与严重事件并提出修复建议，但只读不执行命令。通过 Docker Compose 部署，collector 仅支持 Linux 上的 Docker，非日志收集器，非高分辨率时序数据库。
+面向 homelab 的自托管监控：每台机器运行一个小型采集器，向单一面板上报主机与 Docker 指标，并在采集器本地执行 uptime 检查（HTTP/关键词/JSON/TCP/TLS/DNS/ICMP）。故障按持续越限合并为单一 incident，恢复后自动关闭。可选接入 Anthropic/OpenAI/Gemini API key，由 incident agent 对脱敏证据做诊断、提出修复建议并跟踪效果，但只读不执行命令。通过 Docker Compose 部署，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 主机、容器与可用性检查集中在单一仪表盘，检查从用户自有机器运行
-- 可选 AI 事件代理从脱敏证据诊断事件并提出修复，不执行任何命令
-- collector 无特权、不接触 Docker socket，端点仅绑定 VPN 地址
-- 管理员默认强制双因素登录，密码需 16 位以上
+- 主机、容器指标与 uptime 检查聚合到单一面板
+- 采集器无特权运行：不接触 Docker socket，仅经 VPN 上报，镜像签名且 digest 固定
+- 可选 incident agent 对脱敏证据诊断并建议修复，仅读取不执行命令
+- 支持双因子登录、角色权限与按模型定价的月度预算
 
 ## 适用场景
 
-- 在一个面板里查看多台服务器与容器的健康状态
-- 从自己选定的机器运行可用性检查，区分服务故障与网络路径故障
-- 让 AI 代理诊断告警事件并给出修复建议
+- 在自家服务器集群统一查看主机、容器与服务可用性
+- 区分服务本身故障与网络路径故障
+- 为告警事件获取 AI 诊断与修复建议
 
 ## 场景标签
 
- · 领域:运维监控/自托管基础设施
+ · 领域:运维/监控
 
 ## 证据(README 行号)
 
 > L4:  Self-hosted monitoring for your homelab: every server, every container and every service you run, in one dashboard.
 > L27: - **An optional AI incident agent that only reads.** It diagnoses warning and critical incidents from masked data a
+> L35: - **Not for every platform.** Collectors run in Docker on Linux hosts.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 mid · 依据 README sha `d9a396ba186c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6983684849f6` · [字段定义](../../DATASET.md)*

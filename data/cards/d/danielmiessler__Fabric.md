@@ -2,9 +2,9 @@
 
 ⭐ 44,991 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**面向个人与命令行用户的 AI 提示词组织与调用框架**
+**命令行 AI 提示词框架：让用户在任意工具中应用 AI 任务**
 
-开源框架，将众包收集的提示词组织为按任务分类的 Patterns，供用户在各工具中调用，也可直接以 CLI 使用。提供 REST API、Swagger 文档、按 Pattern 的模型映射、10 种语言的安装文案 i18n，以及 YouTube/播客提取、论文摘要、代码解释等内置 Pattern。安装支持一键脚本、二进制包、多平台包管理器与 Docker，源码安装需 Go 环境。
+开源框架，将众包收集的 AI 提示词（Patterns）按现实任务组织，供用户在命令行或自己惯用的工具中调用；内置 REST API 服务器与 Swagger 文档，支持从 YouTube 提取要点、论文摘要、代码解释等任务模式。以 Go 编写，提供安装脚本、二进制包、Homebrew/AUR/Winget/Scoop 包管理器及 Docker 镜像多种安装途径；模型后端通过插件接入多个厂商与 OpenAI 兼容服务，支持按 pattern 配置模型映射，界面支持 10 种语言。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 众包 Patterns 提示词集合，可自定义扩展
-- CLI 与 REST API 双入口，支持按 Pattern 配置模型映射
-- 支持原生接入多家 AI 提供商及大量 OpenAI 兼容供应商
-- 提供一键安装脚本、包管理器、二进制与 Docker 多种安装途径
+- 按任务组织的众包提示词集合（Patterns），可在命令行直接调用
+- REST API 与 Swagger/OpenAPI 文档，便于集成到其他工具
+- 接入多家原生厂商及大量 OpenAI 兼容供应商，支持本地模型（Ollama、LM Studio）
+- 提供二进制、包管理器、源码（Go）、Docker 多种安装方式
 
 ## 适用场景
 
-- 在命令行中对任意内容套用摘要/评分/改写等 Pattern
-- 统一管理个人常用提示词并在多工具中调用
-- 通过 REST API 把 Pattern 能力接入自己的工作流
+- 在命令行中用统一界面调用不同厂商的模型完成总结、写作等任务
+- 把 YouTube 视频和播客提取为要点笔记
+- 汇总和版本化管理自己常用的 AI 提示词
+- 通过 REST API 把提示词能力集成进自己的应用
 
 ## 场景标签
 
-`提示工程` `AI 写作` `工作流自动化` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
 > L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
-> L251: ### Supported AI Providers
+> L253: Fabric supports a wide range of AI providers:
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3d352970c9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5992d78af2db` · [字段定义](../../DATASET.md)*

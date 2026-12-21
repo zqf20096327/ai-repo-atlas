@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
 
-**开源 AI 动效编辑器：用描述生成可逐帧编辑的动画**
+**给设计师/开发者的 AI 原生动效编辑器：描述场景生成可编辑动画时间线**
 
-OpenMotion 是一个开源 AI 动效编辑器：输入文字描述后，Motion Agent 将请求分解为图层与动画步骤，用户可在画布上接手调整图层、时间轴与缓动曲线。提供模板、Motion DNA 动效迁移、Smart Timeline 时长与缓动建议、Shader Studio CSS 效果层，以及 Motion Lab 九个可调参数的动画研究案例。导出支持 HTML/CSS/React/Framer/JSON/Lottie 及 MP4/WebM/GIF 渲染。本地运行需 Node.js 22.12+ 与 npm；接入模型需自配 .env 的 provider 设置；视频渲染需本机 Chrome/Chromium 与 FFmpeg。内置 Mock agent 无需 API key 即可体验预设命令。
+开源的 AI 原生动效编辑器：用户输入自然语言描述，Motion Agent 将请求拆解为图层与动画步骤并生成计划，用户随后可在画布、图层栈、多轨时间线与曲线编辑器中逐帧接管调整。提供模板、Motion DNA（跨图层迁移运动）、Smart Timeline（时长与缓动建议）、Shader Studio 等机制；支持导出 CSS/React/Framer/JSON/Lottie、渲染 MP4/WebM/GIF、打包为可复用动效 skill。本地运行需 Node.js 22.12+ 与 npm，视频渲染依赖 Chrome/Chromium 与 FFmpeg，连接模型需自配 provider 密钥。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenMotion 是一个开源 AI 动效编辑器：输入文字描述后，Motion A
 
 ## 能力要点
 
-- Motion Agent 将文字描述分解为图层与动画步骤并给出可执行计划
-- 画布/曲线编辑器/多轨时间轴对生成结果逐层接手编辑
-- 导出 HTML/CSS/React/Framer/JSON/Lottie，渲染 MP4/WebM/GIF
-- Motion DNA 支持跨图层比较并迁移 timing/easing/transform
+- Motion Agent 将自然语言拆解为图层与动画步骤，生成可编辑时间线
+- 支持导出 HTML/CSS/React/Framer/JSON/Lottie，渲染 MP4/WebM/GIF
+- Motion DNA 可跨图层比较并迁移时序、缓动与变换
+- 内置 Mock agent 无需 API key 即可体验预设命令
 
 ## 适用场景
 
-- 为产品落地页生成并手工微调动效
-- 为应用导出 JSON 或 Lottie 动画
+- 为产品落地页生成并微调动效，导出 CSS 或 React
+- 为应用制作动画并导出 Lottie/JSON 在目标播放器验证
 - 制作片头、演示或循环动画并渲染为视频
-- 将成套动效打包为可复用的 motion skill
+- 将一套动效节奏打包为可复用的 motion skill
 
 ## 场景标签
 
@@ -40,6 +40,7 @@ OpenMotion 是一个开源 AI 动效编辑器：输入文字描述后，Motion A
 
 > L4:  An open-source, AI-native motion editor. Describe a scene, then take control of every layer and keyframe.
 > L17: The **Motion Agent** breaks the request into layers and animation steps. Follow the plan in chat, then take over on
+> L60:  Run the editor locally · Node.js 22.12+ and npm
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `abac41481ed8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d29b690f6598` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/user1303836/kumi) · 个人维护
 
-**在 DAW 中协作的音乐制作 AI agent，读取项目、执行修改**
+**在 DAW 中与你协作的通用 AI 音乐制作 agent**
 
-运行于终端的通用 AI agent，接入 Ableton Live、REAPER 和 Renoise：读取工程内容，按自然语言指令修改项目（节奏、路由、编组、导出等），监听音频结果并建立本地声音索引。每次变更记录于历史并支持撤销，Live 中额外保留保存版本备份。用户自选模型（订阅账号、API key 或本地运行时），音频分析默认本地进行。支持从 Hermes Agent 作为插件调用，提供 `kumi doctor` 诊断命令。
+Kumi 是一个在终端中运行的通用 AI agent，连接 Ableton Live、REAPER 和 Renoise 三个 DAW，功能在三者间一致：读取工程、修改其中几乎任何内容、监听结果并学习用户的声音、品味与习惯。每次修改记录历史并提供撤销，大改动前自动备份 Live 工程。支持工程分析、按教程复刻音色、修混音、对参考轨打分迭代、生成音效与音频转 MIDI、构建 Max for Live 设备、素材检索与整理等。模型由用户自选：订阅账号、API key 或本地模型。
 
 ## 筛选速览
 
@@ -21,26 +21,25 @@
 ## 能力要点
 
 - 支持 Ableton Live 12、REAPER 7+、Renoise 3.5+，三端能力一致
-- 每次变更带历史记录与撤销，大规模修改前自动备份 Live Set
-- 粘贴 YouTube 链接重建教程音色、音频转 MIDI、生成 VST3 预设、构建 Max for Live 设备
-- 本地模型可选 Ollama、LM Studio、llama.cpp、vLLM 等 OpenAI 兼容服务
+- 每次修改入历史并可撤销，Live 中还接入原生 undo 与大改前自动备份
+- 音频分析与素材库索引本地完成，监听上传可通过 /slots 关闭
+- 支持 ChatGPT 订阅、Anthropic/OpenAI/Gemini/OpenRouter 等 20+ API 及本地模型
 
 ## 适用场景
 
-- 用日常语言让 agent 修复混音中的频率冲突
-- 从参考曲目出发迭代匹配音色
-- 批量整理采样库并按相似度聚类映射
-- 自动完成重命名、路由、冻结、导出等工程杂务
+- 用自然语言完成重命名、路由、冻结、导出等工程杂务
+- 粘贴 YouTube 教程链接让 agent 在工程里复刻其中的音色
+- 对照参考轨迭代修混音并打分
+- 检索和整理自己的采样与预设库
 
 ## 场景标签
 
- · 领域:音乐制作/AI agent
+ · 领域:音乐制作/音频工具
 
 ## 证据(README 行号)
 
 > L14: **Kumi is a general-purpose AI agent that works alongside you in your DAW.** Kumi currently supports Ableton Live, 
-> L79: Kumi is free and open source (MIT). You choose the model:
-> L83: - **Local:** Ollama, LM Studio or any OpenAI-compatible server such as llama.cpp or vLLM, on hardware that can run 
+> L88: - **Local:** Ollama, LM Studio or any OpenAI-compatible server such as llama.cpp or vLLM, on hardware that can run 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bed88dd481df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a477113ea638` · [字段定义](../../DATASET.md)*

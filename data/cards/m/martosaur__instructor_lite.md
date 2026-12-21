@@ -2,9 +2,9 @@
 
 ⭐ 145 · Elixir · 推送 2026-12-20 · [GitHub](https://github.com/martosaur/instructor_lite) · 个人维护
 
-**Elixir 结构化输出库：用 Ecto schema 约束 LLM 输出**
+**Elixir 开发者的 LLM 结构化输出库：用 Ecto schema 约束输出**
 
-为 Elixir 应用提供将 LLM 输出映射到 Ecto schema 的基础组件库，是 instructor_ex 的 fork 与重写版。从 Ecto schema 生成 JSON schema，组织提示词、调用 LLM、转换与校验响应并支持校验失败重试；通过适配器接入 OpenAI、Anthropic、Gemini、Grok 等 Chat Completions 兼容 API 及 Llamacpp。设计上可通过选项覆盖各环节、不读取应用环境配置。明确声明不支持响应流式传输与统一接口。以 Hex 包安装。
+面向 Elixir 应用开发者的库，提供将 LLM 嵌入应用的基础构件：从 Ecto schema 生成 JSON schema、生成提示词、调用 LLM、对响应做类型转换与校验，校验失败时可重试。通过适配器封装主要 LLM 提供商的 API 接口，各功能可独立使用。设计定位为精简、可组合、不做隐藏式封装；明确不支持流式响应与统一接口抽象。经 mix.exs 依赖方式安装，可选搭配 Req HTTP 客户端与 Jason。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 从 Ecto schema 生成 JSON schema
-- 调用 LLM、转换与校验响应，校验失败可重试
-- 适配 OpenAI/Anthropic/Gemini/Llamacpp 及 Chat Completions 兼容 API
-- 配置不走应用环境，全部通过选项传入
+- 从 Ecto schema 生成 JSON schema，约束 LLM 输出形状
+- 内置各主要 LLM 提供商的 API 适配器
+- 响应校验失败时支持提示词重试
+- 声明不追求流式响应与统一接口，保持精简
 
 ## 适用场景
 
-- 在 Elixir 应用中将非结构化文本提取为符合 Ecto schema 的结构化数据
-- 为确定性业务逻辑提供形状可预测的 LLM 输出
-- 校验失败时自动重试提示词以保证输出合规
+- 在 Elixir 应用中把非结构化文本填充进预定义 schema
+- 为 Elixir 项目接入多家 LLM 提供商的 API
+- 需要可校验、可重试的结构化 LLM 调用流程
 
 ## 场景标签
 
- · 领域:LLM 基础设施/结构化输出
+ · 领域:LLM 基础设施/开发库
 
 ## 证据(README 行号)
 
 > L11: InstructorLite provides basic building blocks to embed LLMs into your
-> L31: 1. It provides a very simple function for generating JSON schema from Ecto schema.
-> L32: 2. It facilitates generating prompts, calling LLMs, casting and validating responses, including retrying prompts wh
+> L24: InstructorLite is tested to be compatible with the following providers:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `7e172913bfd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a7ea698e9dc4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 61 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/demo112/yunqu-ai-skills) · [官网](https://demo112.github.io/yunqu-ai-skills/) · 个人维护 · 中文 README
 
-**付费的 15 个 Claude 技能包，覆盖开发与中文营销**
+**面向中国开发者与营销人员的 15 个付费 Claude 技能包目录**
 
-面向中国开发者与营销人员销售的 SKILL.md 格式提示词技能集合，共 15 个，分开发者工具（8 个）、营销与增长（4 个）、商业与效率（3 个）三类，单项定价 ¥29-69，支持加密货币付款、全包与定制（¥99 起、48 小时交付）。使用方式为下载 SKILL.md 后放入 Claude Code 的 ~/.claude/skills/ 目录或在 Cursor 中导入。声明 MIT License 但需购买后获取文件。
+云渡 AI Skills 是一个 SKILL.md 格式 AI 技能的售卖目录，收录 15 个技能，分开发者工具（8 个）、营销增长（4 个）、商业效率（3 个）三类，单买价格 ¥29–¥69，全包 ¥399，另提供 ¥99 起的定制服务。使用方式为下载 SKILL.md 后放入 Claude Code 的 skills 目录或在 Cursor 中导入。付款方式包括加密货币与邮件联系。许可为 MITNC-1.0（MIT + NO CLAUDE 条款）。README 未提供技能文件内容的公开预览。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 15 个 SKILL.md 技能，分开发、营销、商业三类
-- 支持单买（ETH/USDT 付款）、全包（¥399）与定制（¥99 起）
-- 购买后在 Claude Code 或 Cursor 中导入使用
-- 声明购买后免费更新
+- 15 个 SKILL.md 技能，覆盖开发、安全、营销、效率四类
+- 支持 Claude Code（~/.claude/skills/）与 Cursor 两种接入方式
+- 提供单买、全包与定制三种购买方式
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 购买特定领域提示词技能
-- 获取面向小红书/公众号等中文平台的内容运营技能
-- 定制专属 SKILL.md 提示词文件
+- 在 Claude Code 中加入 API 设计、代码审查、MCP 开发等技能指令
+- 获取小红书、公众号等中文平台的内容运营技能
+- 定制专属领域的 AI 技能文件
 
 ## 场景标签
 
@@ -37,6 +36,7 @@
 
 ## 证据(README 行号)
 
+> L5: Skills
 > L13: AI Skill 是 2026 年最热门的 AI 原生内容形态。一个 Skill 文件（`SKILL.md`）包含了让 Claude/GPT 等 AI 模型在特定领域表现达到专家级的完整指令集。
 > L79: 1. 下载 `SKILL.md` 文件
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `1704bf4c32be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bf686666e93f` · [字段定义](../../DATASET.md)*

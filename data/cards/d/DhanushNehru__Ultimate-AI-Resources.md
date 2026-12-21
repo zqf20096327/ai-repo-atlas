@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
-**AI 学习与工具资源清单：500+ 条目覆盖课程、框架、数据集**
+**面向AI学习者的500+资源策展清单：工具、课程、路线图**
 
-以 awesome-list 形式组织的 AI 资源策展仓库，内容分为学习课程、书籍论文、框架库、MLOps 工具、数据集、AI 应用工具、伦理社区等板块，自称收录 500+ 链接。另提供 LangChain/Hugging Face/LlamaIndex 三段快速上手代码、30 天学习挑战、LLM 与向量数据库对比表、学习路线图、面试题与最佳实践。通过 fork 加条目开 PR 的方式接受社区贡献，仓库不含自身可运行的软件。
+以 awesome-list 形式组织的人工智能资源清单，收录课程、书籍论文、框架库、MLOps 工具、数据集、AI 应用与社区等类别的链接，并附三个快速上手代码示例（LangChain 聊天机器人、Hugging Face 图像分类、LlamaIndex RAG）、30 天学习挑战、从零到就业的学习路线图、工具对比表、面试题与最佳实践条目。面向从初学者到进阶的 AI 学习者与开发者，本身不提供软件产品，仅作资源导航。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖课程/论文/框架/数据集/MLOps/社区的多板块资源清单
-- LangChain、Hugging Face、LlamaIndex 三段快速上手示例代码
-- LLM 提供商与向量数据库对比表
-- 五阶段学习路线图与 30 天学习挑战
+- 按学习/框架/MLOps/数据集/工具/伦理/社区等类别组织的资源链接清单
+- 三个快速上手示例：LangChain 聊天、Hugging Face 图像分类、LlamaIndex RAG
+- 分 5 个阶段的 AI 学习路线图与 30 天学习挑战
+- LLM 与向量数据库对比表及面试准备题
 
 ## 适用场景
 
-- 按路线图从零开始规划 AI/ML 学习路径
-- 查找某个领域的课程、论文或数据集入口
-- 面试前复习常见 AI 技术问题
-- 挑选 MLOps 各环节可用的工具
+- 系统学习 AI 时按路线图查找课程与项目
+- 为项目选型时查阅框架与工具清单
+- 准备 AI 相关岗位面试
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `bf6bd75b8adb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `687628a3dafe` · [字段定义](../../DATASET.md)*

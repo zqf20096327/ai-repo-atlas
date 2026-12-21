@@ -1,16 +1,16 @@
 # QAInsights/jmeter-ai
 
-⭐ 66 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 组织维护
+⭐ 66 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/QAInsights/jmeter-ai) · [官网](https://jmeter.ai) · 个人维护
 
-**为 JMeter 用户提供 AI 构建/修复压测脚本的插件**
+**Apache JMeter 的 AI 插件：用 AI 构建和修复测试计划**
 
-Apache JMeter 的 AI 插件，通过对话与 Agent Mode 构建、调试和修复测试计划：Agent 经 26 个工具自主编辑测试计划，@this/@fix/@optimize 等上下文命令按测试计划定制；离线功能（Extract this、Parameterize this、Workload Designer）无需 API key。支持多模型聊天、流式输出、OpenAPI/HAR 导入、Grafana/GitHub/Slack/Jira/MCP 连接器、会话持久化与上下文/成本统计。运行依赖 Apache JMeter 5.6.3+ 与 Java 17+；无自有 provider 时仅可用受限的免费聊天通道。
+Feather Wand 是嵌入 JMeter 的 AI 插件，提供多模型聊天、Agent Mode（26 个工具自主编辑测试计划）、上下文命令（@fix/@optimize 等）、响应值提取与参数化（离线可用）、Workload Designer、API spec/HAR 导入及 Grafana/GitHub/Slack 连接器。面向使用 JMeter 做压测的测试工程师与开发者。安装需 JMeter 5.6.3+ 和 Java 17+；无 API key 时提供每月 25 条免费消息。运行测试计划本体仍由 JMeter 执行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Apache JMeter 的 AI 插件，通过对话与 Agent Mode 构建、调试和修�
 
 ## 能力要点
 
-- Agent Mode 通过 26 个工具自主编辑 JMeter 测试计划
-- 多 provider 聊天：Claude/OpenAI/Gemini/DeepSeek/Ollama/OpenRouter/AWS Bedrock 等
-- Extract this 离线生成并实测校验提取器，无需 API key
-- OpenAPI 3/Swagger 2/HAR 导入自动生成 HTTP Request 采样器
+- Agent Mode 通过 26 个工具自主构建和修改 JMeter 测试计划
+- 支持 API 后端（Claude/OpenAI/Gemini/DeepSeek/Ollama 等）与 CLI 管理（Claude Code/Codex/OpenCode）两类接入
+- Extract this / Parameterize this 离线工作流无需 API key
+- Make it pass：受限 Agent 修复失败并用真实 JMeter 运行验证
 
 ## 适用场景
 
-- 从一段自然语言描述生成带断言和报告的 JMeter 压测计划
-- 让 Agent 自动修复运行失败的测试计划（Make it pass）
-- 把硬编码参数批量转成 CSV 变量做参数化
-- 在 JSR223 编辑器中用 AI 重构和格式化脚本
+- 从一句 prompt 生成带断言和报告的 JMeter 压测计划
+- 高亮响应值自动生成 JMeter 提取器并参数化请求
+- 接入 API spec 或 HAR 录制自动生成 HTTP sampler
+- Agent 自动修复失败测试计划并在 CI 中无头运行
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Apache JMeter 的 AI 插件，通过对话与 Agent Mode 构建、调试和修�
 
 ## 证据(README 行号)
 
-> L41: |🤖 **Multi-Model Chat**|Talk to API-backed Claude, OpenAI, Google Gemini, DeepSeek, Ollama, Grok (xAI), OpenRouter,
-> L51: |🤖 **Agent Mode**|AI autonomously edits your test plan through 26 tools with API-backed Claude, OpenAI, Gemini, Dee
+> L5: **Build, Debug, and Fix JMeter Tests with AI.**
+> L43: |🤖 **Multi-Model Chat**|Talk to API-backed Claude, OpenAI, Google Gemini, DeepSeek, Ollama, Grok (xAI), OpenRouter,
 > L71: **Requirements:** Apache JMeter 5.6.3+ running on Java 17 or newer. Feather Wand is compiled for Java 17 (class ver
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e26f77a0e583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `33b529844024` · [字段定义](../../DATASET.md)*

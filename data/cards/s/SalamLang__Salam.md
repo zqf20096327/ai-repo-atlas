@@ -2,15 +2,15 @@
 
 ⭐ 114 · TeX · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
-**面向开发者、支持英语/波斯语关键字的通用系统编程语言**
+**支持波斯语/英语关键字、内置页面 DSL 的通用编译型编程语言**
 
-Salam 是一门静态类型的通用及系统编程语言，内置可编译为 HTML/CSS/JS 的 page 领域专用语言。编译器用 Salam 自举实现，提供五个生成器：LLVM、C、原生机器码、JavaScript 与字节码 VM 解释器。支持 CLI/HTTP/DSL 项目脚手架，可交叉编译 web、Android、iOS、桌面等多平台。定位波斯语使用者与初学者，提供 VS Code 及 11 种编辑器集成、lint 检查、版本升级命令，并为受限网络提供官方 CDN 镜像下载。
+Salam 是静态类型的通用与系统编程语言，内置将 page: 块编译为 HTML/CSS/JS 的领域专用语言，关键字支持英语与波斯语两套。编译器提供五个后端：LLVM、C、自研原生代码生成、JavaScript 输出和字节码 VM/树遍历解释器（解释器无需 C 工具链）。编译器、标准库与工具链均用 Salam 自身实现，通过种子二进制进行自举构建。提供 curl/powershell 安装脚本、 Iranian 网络下的官方 CDN 镜像（带 sha256 校验）、VS Code 等 11+ 编辑器扩展，以及 salam new/init 项目脚手架，支持 web/android/ios/linux/macos/windows 多平台目标。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Salam 是一门静态类型的通用及系统编程语言，内置可编译为 H
 
 ## 能力要点
 
-- 五种代码生成后端：LLVM/C/原生/JavaScript/字节码 VM
-- 内置 page DSL，一份代码可编译到 web、移动与桌面平台
-- 英语与波斯语双语关键字包，11 种编辑器语法集成
-- 官方 CDN 镜像与 sha256 校验，面向受限网络环境
+- 五个编译后端（LLVM/C/native/JS/解释器），解释器无需 C 工具链
+- 英语与波斯语双语关键字，编辑器词表由编译器表生成
+- 内置 page: DSL 编译为 HTML/CSS/JS，--platform 覆盖 web 与移动/桌面端
+- 官方 CDN 镜像服务受限网络下载，校验失败自动回退 GitHub
 
 ## 适用场景
 
-- 用母语（波斯语）编写和学习编程
-- 编译跨平台的桌面与 Web 应用
-- 构建系统级原生可执行程序
+- 波斯语母语者用母语关键字学习与编写程序
+- 用一套 page: 代码构建 web、移动与桌面应用
+- 受限网络环境下通过官方镜像下载安装编译器
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4dc4410c0eff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `a15bba18d29e` · [字段定义](../../DATASET.md)*

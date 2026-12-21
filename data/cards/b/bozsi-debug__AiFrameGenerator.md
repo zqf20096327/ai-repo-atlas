@@ -2,9 +2,9 @@
 
 ⭐ 73 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
 
-**给 Windows 任意窗口实时补帧：本地运行 RIFE，最高 200 FPS**
+**给 Windows 用户实时为任意窗口视频补帧的本地 AI 工具**
 
-Windows 桌面应用，用 Windows Graphics Capture 捕获选定窗口，在显卡上运行 RIFE（4.6–4.26 共 9 个版本）为视频生成中间帧，支持 TensorRT（NVIDIA RTX）或 DirectML（任意 DirectX 12 卡）两种推理引擎，输出帧率可跟随显示器刷新或 2×/3×/4×/固定值。附带 FSR 1 锐化与放大、HDR 支持、场景切检测、内置 Benchmark 与多语言界面。发布版为便携 zip，源码用 .NET 10 SDK 构建；README 未签名警告与 DRM/独占全屏不可捕获为已知限制。
+Windows 桌面应用：通过 Windows Graphics Capture 捕获选定窗口（如浏览器中的视频），用 RIFE 4.6–4.26 模型在显卡上生成中间帧，经点击穿透叠加层原位显示，最高 200 FPS，全程本地运行。推理引擎支持 TensorRT（NVIDIA RTX）或 DirectML（任意 DirectX 12 显卡）。附带场景切换检测、HDR 支持、FSR 1 锐化/放大、基准测试、25 种语言界面。发布版为便携 zip 解压即用；源码需 .NET 10 SDK 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Windows 桌面应用，用 Windows Graphics Capture 捕获选定窗口，在显�
 
 ## 能力要点
 
-- RIFE 4.6–4.26 九个版本可选，本地推理，TensorRT 或 DirectML
-- 任意窗口捕获 + 透明 overlay 就地显示结果，浏览器音轨/字幕/控制保留
-- 场景切检测避免跨镜头混合帧，支持 HDR 与 FSR 1 锐化/放大
-- 内置 Benchmark 测量各引擎每帧 AI 耗时并可分享结果
+- 任意窗口实时 RIFE 补帧，最高 200 FPS，全程本地运行
+- TensorRT（RTX 一键下载）或 DirectML（任意 DX12 显卡）双引擎
+- 场景切换检测、HDR 视频识别与 FSR 1 锐化/放大
+- 内置基准测试按钮，可测量显卡并共享结果
 
 ## 适用场景
 
-- 在浏览器里把 24 FPS 电影实时补到显示器刷新率观看
-- 给不支持高帧率的在线视频窗口生成中间帧
-- 用手头 RTX/DirectX 12 显卡测试不同 RIFE 版本的补帧性能
+- 在浏览器看低帧率影片时实时插帧到 200 FPS
+- 对游戏直播流画面做补帧
+- 用 Benchmark 按钮测量自己显卡的补帧性能
 
 ## 场景标签
 
@@ -37,9 +37,10 @@ Windows 桌面应用，用 Windows Graphics Capture 捕获选定窗口，在显�
 
 ## 证据(README 行号)
 
+> L1: # AI Frame Generator
 > L3: AI frame generation for any window on Windows. Play a film in your browser, pick its window, and RIFE adds the in-be
-> L22: - **RIFE 4.6 to 4.26.** Nine versions to choose from, including two lite ones. RIFE 4.6 is the default.
-> L23: - **TensorRT or DirectML.** NVIDIA RTX cards run the network with TensorRT after a one-click download from NVIDIA. 
+> L24: - **RIFE 4.6 to 4.26.** Nine versions to choose from, including two lite ones. RIFE 4.6 is the default.
+> L25: - **TensorRT or DirectML.** NVIDIA RTX cards run the network with TensorRT after a one-click download from NVIDIA. 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4567f96e1e5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b35f186d6898` · [字段定义](../../DATASET.md)*

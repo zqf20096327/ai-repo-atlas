@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mishrasanjeev/grantex) · [官网](https://grantex.dev) · 组织维护
 
-**AI agent 的身份授权与审计基础设施，为代理行为提供可撤销权限**
+**为 AI Agent 提供身份、授权与审计的协议与 SDK/云服务**
 
-Grantex 提供 AI agent 的委托授权协议与参考实现：为每个 agent 建立可验证身份，发放有范围、有时限、可撤销的授权，支持多级委托、服务端验证与不可篡改审计记录，并实现 OAuth Agent Grants IETF 草案、代理预付费钱包与 x402 支付流。SDK（TypeScript/Python/Go）以 Apache 2.0 开源，服务器与平台采用 Personal Use 许可，组织使用需签署商业协议。面向需验证 agent 权限边界的服务提供方与自托管运营者。
+Grantex 是面向 AI Agent 的委托授权协议及参考实现：为每个 Agent 提供可验证身份，以及来自个人或组织的有范围、限时、可撤销的授权，支持多级 Agent 委托、服务端验证与审计记录。定位为 OAuth 2.0 与 MCP 的互补层，用于 Agent 代替人执行操作时服务方核验其权限。提供 TypeScript/Python/Go SDK（Apache 2.0 开源）与 source-available 服务器，含 Agent 预付费钱包、x402 v2 支付集成与 OACP 签名工件。组织使用需签署商业协议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Grantex 提供 AI agent 的委托授权协议与参考实现：为每个 agent �
 
 ## 能力要点
 
-- OAuth Agent Grants Profile：PAR、PKCE S256、DPoP、RFC 9207/8693/7009
-- 代理预付费钱包：多级预算控制、原子预留、人工审批、停用开关
-- 多语言 SDK（TypeScript/Python/Go）与 MCP Tool Server
-- OACP 权限层：签发并验证 ES256 签名的工件与授权委托
+- OAuth Agent Grants Profile：PAR、PKCE S256、DPoP、RFC 9207/8693/7009 实现
+- Agent 预付费钱包：预算组、精确人工审批、原子预留、停止控制
+- x402 v2 支付消息与 Base 原生 USDC EIP-3009 支付路径
+- 多语言 SDK（TypeScript/Python/Go）与 MCP 工具服务器
 
 ## 适用场景
 
-- 让 AI agent 代替用户执行操作时，服务端精确验证其权限范围
-- 为 agent 发放带预算与商家限制的预付费钱包
-- 满足 DPDP、EU AI Act 等合规映射下的 agent 审计要求
-- 自托管 auth 服务并管理 agent 身份与授权撤销
+- Agent 代替用户调用第三方服务时，服务端核验该 Agent 的权限范围
+- 企业为 Agent 交易行为配置预算、审批与撤销等治理控制
+- 合规场景下生成不可篡改的授权审计记录（DPDP/EU AI Act 映射）
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `39e9bfb2dc95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `796682264fee` · [字段定义](../../DATASET.md)*

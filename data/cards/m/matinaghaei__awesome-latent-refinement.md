@@ -2,9 +2,9 @@
 
 ⭐ 37 · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
-**潜空间迭代推理与规划研究论文策展清单**
+**潜空间迭代推理与规划研究论文清单（科研人员）**
 
-一个按主题组织的论文列表，收录使用迭代潜状态计算进行推理与规划的模型与智能体研究。分为推理模型（专用推理架构、循环语言模型）与交互式智能体（视觉-语言-动作模型、无模型规划、强化学习中的内部计算）两大板块，按年份组织条目，并在可用时链接论文、代码、checkpoint 与 HuggingFace 资源。明确列出收录标准（推理时重复更新潜状态、共享/循环计算、随内部计算增加而提升）与排除标准（纯文本自修正、显式世界模型规划、MCTS 等）。
+按主题组织的论文聚合清单，聚焦在回答或行动前通过迭代潜状态计算进行推理与规划的模型与 agent。条目分为推理模型（专用递归推理架构、循环语言模型）与交互式 agent（视觉-语言-动作模型、无模型规划、强化学习中的内部计算）两大板块，按年份分组，并标注 arXiv、代码、HuggingFace 等工件链接。清单声明收录标准（推断时重复更新潜状态、共享/递归计算），并列出排除项（纯文本自精炼、外部树搜索等）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按推理模型与交互式智能体两大板块、按年份组织论文条目
-- 条目附带 arXiv、代码、HuggingFace、OpenReview 等工件链接
-- 给出 3 条收录标准与明确的排除范围
+- 按推理模型与交互式 agent 两大板块、按年份组织的论文目录
+- 每条目附 arXiv/代码/HuggingFace 等工件链接（如有）
+- 给出明确收录标准与排除项说明
 
 ## 适用场景
 
-- 查找潜空间推理/循环深度方向的论文与开源实现
-- 调研 test-time compute 与循环语言模型的研究进展
-- 了解强化学习中内部迭代计算与涌现规划的研究脉络
+- 查找潜空间推理/循环模型方向的相关论文
+- 调研 test-time compute 与 latent reasoning 研究脉络
+- 为论文写作收集 latent refinement 相关引用与代码
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: 🧬 Awesome Latent Refinement
 > L29: The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and
-> L241: ## 🔒 Inclusion Criteria
+> L243: ## 🔒 Inclusion Criteria
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `859a358274a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1fddcd00b7af` · [字段定义](../../DATASET.md)*

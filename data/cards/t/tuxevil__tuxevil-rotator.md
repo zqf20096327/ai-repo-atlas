@@ -2,9 +2,9 @@
 
 ⭐ 89 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tuxevil/tuxevil-rotator) · 个人维护
 
-**多提供商多账号 AI 代理轮换网关：聚合免费额度统一本地端点**
+**多提供商多账号 LLM 代理网关，带配额路由与轮换**
 
-OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商聚合为单一端点，供 agent 调用。核心机制包括多账号负载均衡、按模型配额路由（sticky-quota/sequential-quota 等策略）、账号健康评分、Virtual Keys 访问控制与成本审计。最初为 Google Antigravity 的多账号轮换工具，现已泛化为可插拔提供商的轮换层。README 警告该非官方代理可能触发提供商 ToS 风控导致账号受限或封禁，建议使用低风险账号。
+面向使用 AI agent 的开发者的本地 OpenAI 兼容网关：将多个免费额度提供商（Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen）聚合为单一本地端点，提供多账号负载均衡、按模型配额路由、账号健康评分、Virtual Keys 访问控制与成本审计。支持 agent 引导式安装（docs/agent-install-prompt.md），提供 Docker 镜像与 npm 包。README 明确警告流量代理可能触发提供商 ToS 执行，建议使用低风险账号。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 兼容的本地网关，将多个免费额度 LLM 提供商聚合为单�
 
 ## 能力要点
 
-- OpenAI 兼容单一本地端点，支持多账号负载均衡与按模型配额路由
-- 接入 Google Antigravity、Antigravity AGY、Ollama Cloud、OpenAI Codex、OpenCode Zen 等提供商
-- 账号健康评分、Virtual Keys 访问控制与成本审计
-- 非开发者可通过 AI agent 按 docs/agent-install-prompt.md 自动安装
+- 多账号负载均衡与按模型配额路由（sticky-quota/sequential-quota）
+- Virtual Keys 访问控制与成本审计、实时遥测面板
+- OpenAI 兼容端点，含图像生成 /v1/images/generations
+- 支持 agent 引导安装（OpenCode、Codex、Claude Code 等执行现成提示词）
 
 ## 适用场景
 
-- 为 Claude Code/Codex 等 agent CLI 聚合多个免费账号额度
-- 单账号下统一管理多提供商配额并路由请求
-- 通过仪表盘审计 token 用量与成本节省
+- 把多个免费额度账号聚合为单一本地 API 端点供 agent 调用
+- 按模型配额自动在多账号间轮换以减少 429 中断
+- 通过仪表盘审计各账号请求量、token 与成本
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `71af25842081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fdaeddf2b630` · [字段定义](../../DATASET.md)*

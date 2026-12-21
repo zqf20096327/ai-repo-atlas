@@ -2,15 +2,15 @@
 
 ⭐ 151 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nixfred/infomarchy) · 个人维护
 
-**把桌面壁纸变成实时展示各 AI agent 运行状态的仪表盘**
+**Omarchy 壁纸信息台插件：在桌面展示本机 AI agent 运行状态**
 
-面向 Omarchy（Arch/Hyprland）桌面的 Quickshell 插件：在壁纸上实时绘制机器上正在运行的 AI agent 状态。通过读取 /proc 检测 Claude Code、Codex、Cursor、Grok、Gemini、aider、Ollama 等十余种 agent，无需 agent 侧配置；每张卡片显示项目、目录、运行时长、pid，并从会话请求摘要生成主题（可选由本地 Ollama 模型润色措辞）。另提供 7 天热力图、用量限额、近期任务与机器统计，主题驱动渲染，支持 SUPER+I 隐藏。
+面向 Omarchy（Hyprland + Quickshell）桌面的插件，把壁纸变为信息面板：通过读取 /proc 检测正在运行的 AI agent（Claude Code、Codex、Cursor、Grok、Ollama 等）并逐一生成会话卡片，显示项目、工作目录、pid、运行时长与当前主题摘要；同时提供 7 天使用热力图、用量限额、近期任务与机器资源统计。无需 agent 侧 hook，可对闲置会话做 STALE 标记与手动终止，支持 tmux/Herdr/Boomux 内会话的窗口跳转。依赖 bun 与 Omarchy 环境。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 从 /proc 直接检测 13 种 agent 会话，无需 agent 侧钩子或配置
-- 每卡片显示当前主题摘要，可由本地 Ollama 模型润色且不阻塞刷新
-- STALE 会话标记与右键停止/终止（需二次确认）
-- 按提供方对静默会话分组，状态持久化于 dashboard.json
+- 从 /proc 直接检测 13 种 AI agent 会话，无需配置
+- 本地 Ollama 模型可选优化会话摘要措辞（不自动加载模型）
+- STALE 闲置会话标记与需二次确认的手动终止
+- 支持 tmux/Herdr/Boomux 会话定位与一键跳转终端
 
 ## 适用场景
 
-- 一台机器同时跑多个 AI agent 时统一查看运行状态与耗时
-- 发现长期挂起的僵尸会话并安全停止
-- 关注每周用量限额是否接近上限
+- 在多终端并行使用 Claude Code/Codex/Grok 时一览各 agent 状态
+- 查看每周用量限额与 7 天使用热力图
+- 清理长时间无响应的后台 agent 会话
+- 监控机器 CPU/RAM/GPU 资源占用
 
 ## 场景标签
 
- · 领域:Linux 桌面工具/agent 运行监控
+ · 领域:桌面工具/AI agent 监控
 
 ## 证据(README 行号)
 
 > L7:  Omarchy plugin
-> L23: Infomarchy puts all of it on the one surface you always have open and never use: **the wallpaper.** It's not a widg
 > L31: One card per running agent — **Claude Code, Codex, Cursor, Grok, Grok Bot, Gemini, Hermes, opencode, Pi, Oh My Pi, 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ce8b960ecb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `25f96fd50a13` · [字段定义](../../DATASET.md)*

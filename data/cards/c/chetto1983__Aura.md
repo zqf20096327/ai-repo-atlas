@@ -2,9 +2,9 @@
 
 ⭐ 37 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/chetto1983/Aura) · 个人维护
 
-**自托管多用户 AI agent 平台：时序图记忆+定时任务+MCP 工具**
+**自托管多用户 AI 代理平台：工具、记忆、定时任务与多渠道接入**
 
-Go 编写的自托管多用户 agent：单一二进制承载运行时、CLI、Telegram 网关与内嵌 Web cockpit，每用户独立记忆库与沙箱。功能含流式 agent 循环、延迟加载工具与 MCP 服务器接入、ArcadeDB 时序图记忆、文档检索与引用、定时唤醒任务、每身份 runc 沙箱、Studio 图像/视频生成及日历邮件/WhatsApp/SearXNG 集成。以 Docker Compose appliance 分发，目标主机需 Docker（4 核/14 GiB RAM/20 GiB 磁盘），工作站需 Node.js 22.13+。
+Go 编写的自托管多用户 AI 代理，单一二进制内含运行时、工具、CLI、Telegram 网关与嵌入式 Web 驾驶舱，每个用户拥有独立的记忆数据库、工作区与沙箱。核心机制包括 ArcadeDB 图式时序记忆（事实、来源与有效期）、文档检索与引用、延迟工具加载与 MCP 服务器接入、at/every/cron 调度与自唤醒、按身份隔离的 runc 沙箱。默认经 OpenRouter 路由到云端模型，也可使用内置 llama.cpp 服务器或 Ollama 本地推理；默认栈无本地 LLM。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Go 编写的自托管多用户 agent：单一二进制承载运行时、CLI、Te
 
 ## 能力要点
 
-- ArcadeDB 图记忆：事实、来源与有效期窗口，检索路径带证据
-- 一个 task 工具（at/every/cron）实现提醒与 agent_job 定时唤醒
-- 通过挂载 MCP 服务器扩展工具，tool_search 按需加载 schema
-- 多用户隔离：每身份独立 ArcadeDB 库、TOTP 登录与管理审计
+- ArcadeDB 图记忆：事实、来源与有效期窗口，时序路径返回支持证据
+- 延迟工具与 tool_search 按需加载模式，含挂载的 MCP 服务器工具
+- 单一 task 工具（at/every/cron）实现提醒与 agent_job 自唤醒
+- 多渠道：CLI REPL、Telegram（语音/照片/文档/HITL）、Web 驾驶舱（AG-UI/SSE）
 
 ## 适用场景
 
-- 在自己主机上运行多用户 AI agent，数据不外流（本地推理时）
-- 让 agent 记住事实并自动安排提醒与定时任务
-- 通过 Telegram/WhatsApp/Web 多渠道与 agent 交互
-- 接入 MCP 服务器扩展 agent 的工具能力
+- 在自己掌控的基础设施上运行个人 AI 代理并保留本地记忆数据
+- 通过 Telegram 或 WhatsApp 与代理交互并接收任务结果
+- 让代理定时执行任务、写日程、收发邮件与管理文档
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `视频生成` `RAG` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: Aura is a self-hosted, multi-user AI agent. Its Go binary hosts the runtime, tools,
-> L27: The model is chosen in the cockpit settings: OpenRouter (the default route), a
-> L32: > **Hardware:** a mini PC with 16 GB of RAM is enough. The default stack measured
+> L23: Aura is a self-hosted, multi-user AI agent. Its Go binary hosts the runtime, tools,
+> L51: - **Graph-native memory** — facts, sources and validity windows in ArcadeDB; temporal paths return supporting evide
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f4782da3e8bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a2c44a28d6fe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 301 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
 
-**Seedance 2.5 视频提示词库与可安装的视频生成 Agent Skill**
+**Seedance 2.5 视频提示词库（150 条）+ 可安装的提示词优化 Agent Skill**
 
-仓库分两部分：一是策展的 Seedance 2.5 视频提示词库（150 条、33 个类别、50 个真实预览视频），每条保留类别、来源、作者与预览链接；二是可安装的 Agent Skill（npx skills add），将创意简报改写为生产级提示词，需要时用 Seedream 5.0 Pro 生成分镜图并自动审查，再通过 Atlas Cloud 通道提交视频生成并轮询结果。执行默认使用 Seedance 2.0，仅在所选服务商实际开放 Seedance 2.5 时切换。
+包含两部分：一是按 33 个类别策展的 150 条 Seedance 视频生成提示词，每条保留来源、作者与可用预览视频；二是可安装的 Agent Skill，将创意简报改写为生产可用提示词、按需生成 Seedream 5.0 Pro 分镜图并自动质检，再经 Atlas Cloud 通道提交生成、轮询任务至完成。提供模型无关的 Universal Video Prompt Skill，可将同一规范编译到可调用的视频模型并在降级时逐项报告。需 Atlas Cloud API key 才能执行生成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 150 条提示词按 33 个类别组织，附 50 个预览视频与来源溯源
-- npx skills add 安装三个 Skill：工作流、通用视频提示词、Atlas Cloud 执行
-- 模型无关的提示词规范（Universal Video Prompt Skill）可跨模型编译同一简报
-- 异步任务以同一 prediction ID 每 2 秒轮询，避免重复付费提交
+- 150 条提示词按 33 类组织，50 条带预览视频并保留来源与作者信息
+- Agent Skill 流程：提示词优化→分镜规划与质检→提交生成→结果复查
+- Universal Video Prompt Skill 支持跨模型复用同一提示词规范并报告降级
+- 任务每 2 秒轮询同一 prediction ID，避免重复付费生成
 
 ## 适用场景
 
-- 查找带真实预览参考的 Seedance 视频提示词
-- 让 Agent 把创意简报改写为结构化的视频生成提示词并提交生成
-- 需要跨多个视频模型复用同一份提示词规范
+- 查找带真实预览的 Seedance 视频提示词参考
+- 把一段创意简报改写成结构化的视频生成提示词
+- 多镜头视频的分镜规划与自动质量检查
+- 同一简报在多个视频模型间切换复用
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: # 🎬 Awesome Seedance 2.5 Prompts + Seedance 2.5 Skill
-> L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
-> L51: npx skills add AtlasCloudAI/awesome-seedance-2.5-prompts-skills --skill seedance-2-5-skill
+> L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
+> L138: |Total Prompts|**150**|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dc71fedc4d88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9d9cf46c94df` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 244 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
 
-**AI 花费审计与 agent 安全扫描的 MCP 服务器与 CLI**
+**面向 AI 团队的支出审计与 agent 安全扫描工具**
 
-提供两个只读工具：一是 AI 花费审计，聚合 Anthropic、OpenAI、Gemini API、Claude Code、Codex、Cursor 及席位费用，按团队/个人汇总并给出节省建议；二是 Agent Security Scan，本地离线扫描 Claude Code、Cursor、Windsurf、Gemini CLI 与 MCP 配置中的风险访问（如明文密钥、过宽文件系统权限），评分并列出修复项，输出 JSON/SARIF 供 CI 使用。本仓库为 Claude Code 插件，同一 MCP 服务器可用于其他客户端。MCP 服务器在 TraxAgent 付费计划内，免费额度至每月 $100 AI 花费。
+包含两个开源工具：一是只读 MCP 服务器与 Claude Code 插件，聚合 Anthropic、OpenAI、Gemini API、Claude Code、Codex、Cursor 及席位订阅的 AI 支出，按团队/人统计并给出按优先级排序的省钱建议，可由 Claude 直接生成 PR 落地修复；二是本地运行的 Scan CLI，对 Claude Code、Cursor、Windsurf、Gemini CLI、MCP 等配置做 28-30 项安全检查，输出评分与 JSON/SARIF。MCP 服务器依赖 TraxAgent 账号与商业套餐，免费额度为每月 $100 支出。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 聚合多家 API 与工具的 AI 花费，按团队/人/模型拆分并给出节省计划
-- 本地离线扫描 7 类 agent 配置，28 项检查，评分与修复建议排序
-- 只读 MCP 服务器，支持 OAuth 接入 Claude/ChatGPT/Cursor/VS Code 等客户端
-- JSON 与 SARIF 输出、CI 退出码、每周规则更新
+- 只读 MCP 服务器，可在 Claude、ChatGPT、Cursor、VS Code 及任意 MCP 客户端接入
+- 聚合 5 类渠道的 AI 支出并按团队/人每日汇总，输出按风险排序的省钱清单
+- 本地离线运行的 Scan CLI，输出评分、分级与 JSON/SARIF 供 CI 使用
+- traxagent guard 可实时拦截高风险 agent 操作
 
 ## 适用场景
 
-- 按团队盘点各 AI 供应商的月度花费并制定降本计划
-- CI 中扫描开发者机器上的 agent 配置以发现密钥泄漏风险
-- 为工程师设置 AI 花费上限并在达到阈值时预警
+- 向 Claude 用自然语言询问各团队上月 AI 支出与优先修复项
+- 在 CI 中扫描开发者机器上的 agent 配置以发现泄露密钥等风险
+- 为工程师设置 AI 支出上限并提前预警
+- 比较不同模型在同类任务上的成功率与单位成功成本
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI 治理/FinOps/安全
 
 ## 证据(README 行号)
 
 > L5: **Two open tools for teams that build with AI.** See who spent your AI budget and what to fix, and check your agents
-> L12: |**Covers**|Claude, OpenAI and Gemini APIs, Claude Code, Codex, Cursor, seats|Claude Code, Claude Desktop, Cursor, 
-> L164: **Find the risky access in your AI agents before someone else does.** Developers' Claude Code, Cursor, Windsurf, G
+> L27: Your teams may pay for AI in 5 places or more: the Anthropic, OpenAI and Gemini APIs, Claude Code or Codex, Cursor,
+> L166: **Find the risky access in your AI agents before someone else does.** Developers' Claude Code, Cursor, Windsurf, G
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `df44630e1ae4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7c03d500847b` · [字段定义](../../DATASET.md)*

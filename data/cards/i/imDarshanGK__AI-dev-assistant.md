@@ -2,9 +2,9 @@
 
 ⭐ 87 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/imDarshanGK/AI-dev-assistant) · [官网](https://qyverixai.onrender.com/app) · 个人维护
 
-**给开发者的代码分析工具：检错、解释代码并给出改进建议**
+**面向开发者的 AI 代码分析工具：检测 bug、解释代码、给出改进建议**
 
-QyverixAI 是一个代码分析工作区：粘贴代码或上传 .zip 项目，获得语言检测、英文摘要、45+ 模式的 bug 检查（Python/JS/TS/Java/C++，Python 另含 AST 深度分析）、0-100 质量评分与前后 diff、AI 聊天，以及基于 WebSocket 的多人实时协作。FastAPI 后端 + 静态前端，支持 SSE 流式输出、匿名历史、分享链接、GitHub Action PR 机器人。无账户与 API key 即可离线运行核心分析；配置 LLM key 后 /chat 从规则回退升级为 LLM 回答。
+基于 FastAPI 的代码分析工作区：粘贴代码或上传 zip 项目，返回解释、45+ 模式的 bug 检测（覆盖 Python/JS/TS/Java/C++ 等）、质量评分与修改 diff；支持 SSE 流式分析、WebSocket 多人协作、AI 聊天、匿名历史与分享链接。核心分析无需账号与 API key，可完全离线以规则引擎运行；配置 LLM_API_KEY 后 /chat 等功能切换为 LLM 后端。提供 GitHub Action PR 机器人与 VS Code 扩展。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ QyverixAI 是一个代码分析工作区：粘贴代码或上传 .zip 项目，�
 
 ## 能力要点
 
-- 45+ bug 模式检查覆盖 5 种语言，Python 另有 AST 级未用导入/死代码分析
-- 可接入 OpenAI、Groq、Ollama 或任意 OpenAI 兼容 provider，未配置时回退规则引擎
-- SSE 流式分析与 WebSocket 多人实时协作、共享评论
-- GitHub Action 工作流在 PR 上自动评论分析结果
+- 45+ bug 模式检测，5 种语言专用检查，Python 另有 AST 深度分析
+- 可选接入 OpenAI/Groq/Ollama 等 OpenAI 兼容后端，无 key 时回退规则引擎
+- zip 项目分析、SSE 流式输出、WebSocket 多人协作编辑
+- GitHub Action PR 机器人与 VS Code 扩展接入同一 API
 
 ## 适用场景
 
-- 提交代码前检查 bug 并获得修复建议
-- 理解他人代码的英文摘要与函数清单
-- 团队协作会话中共同编辑并讨论代码
-- 在 CI 中对 PR 变更文件做自动分析评论
+- 提交代码前检查 bug 与质量问题并获取修复建议
+- 让初学者阅读不熟悉的代码并获得通俗解释
+- 在 PR 中自动分析变更文件并评论结果
+- 团队多人实时协作审查同一段代码
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  An open-source AI-powered developer assistant that detects bugs, explains code in plain English, gives actionable i
 > L34: QyverixAI is a code analysis workspace. Paste any code - or drop a whole project as a `.zip` - and get this back in
 > L42: |**Ask AI**|Chat about your specific code - answered by an LLM when configured, or a rule-based fallback when not|
-> L73: |**LLM-Ready**|Plug in OpenAI, Groq, Ollama, or any OpenAI-compatible provider via env vars - with retry/backoff an
+> L140: The app can still run without external AI providers when `LLM_ENABLED=false`. Accounts, history, favorites, and li
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4a6cf3dbd1f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2924f198b47f` · [字段定义](../../DATASET.md)*

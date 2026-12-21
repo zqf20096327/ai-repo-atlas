@@ -2,9 +2,9 @@
 
 ⭐ 38 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 组织维护
 
-**本地优先的个人 AI 代理桌面应用（macOS）**
+**Mac 上的本地优先个人 agent 入口：对话带引用、保存需确认**
 
-Glyph 家族中的 macOS 原生代理应用：与本地代理对话，每条回复显示引用的编号来源，未经确认不保存内容。读取本机 vault 及 Glyph 系列应用（Well、Time、Jot、CRM、Omega）的数据；vault 对应用只读，代理通过 Glyph Engine 写入并支持撤销。用 Swift/SwiftUI 构建，需 macOS 26，提供 .dmg 安装包与源码构建方式，并附带演示数据 vault。
+Glyph 家族中的 agentic harness，以原生 Mac 应用形式提供。用户与 agent 对话，每条回复展示其读取的内容（编号引用）及请求保存的项，需用户确认后才写入；vault 对应用只读，保存经由 Glyph Engine 并支持 Undo。可读取 Well、Time、Jot、CRM、Omega 等 Glyph 应用的数据源，支持 Markdown 渲染与明暗模式，内置演示 vault。安装可用 Glyph Native 或签名 dmg，需 macOS 26；也可从源码构建。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Glyph 家族中的 macOS 原生代理应用：与本地代理对话，每条回�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 回复带编号引用来源，确认后才保存到 vault
-- vault 对应用只读，代理经 Glyph Engine 写入并支持 Undo
-- 读取 Well/Time/Jot/CRM/Omega 等 Glyph 应用数据
-- 提供虚构数据的 demo vault 供试用
+- 回复带编号引用，显示读取内容与请求保存项
+- vault 对应用只读，保存经 Glyph Engine 且支持 Undo
+- 本地运行，含演示 vault，无需上传数据
+- 提供 Glyph Native 安装器与 Apple 签名公证的 dmg
 
 ## 适用场景
 
-- 在 Mac 上以本地优先方式运行个人 AI 代理
-- 让代理读写个人 CRM、目标与笔记数据且可撤销
-- 用 demo vault 试运行而无需真实数据
+- 在 Mac 本地管理个人知识与日程（Well/Time/Jot/CRM/Omega）
+- 要求保存动作可控可撤销的个人 agent 交互
+- 试用演示 vault 评估本地 agent 工作流
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `4c357f05e0de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a8abc917f778` · [字段定义](../../DATASET.md)*

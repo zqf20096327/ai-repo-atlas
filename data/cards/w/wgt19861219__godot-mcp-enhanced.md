@@ -2,9 +2,9 @@
 
 ⭐ 108 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/wgt19861219/godot-mcp-enhanced) · [官网](https://godotengine.org/asset-library/asset?user=wgt19861219) · 个人维护 · 中文 README
 
-**给 AI 客户端读写运行验证 Godot 项目的 MCP 工具层**
+**给 MCP 客户端提供 Godot 项目读写运行验证的工具层**
 
-面向 Godot 4.5–4.8 的 MCP server，通过 headless CLI、editor WebSocket、game bridge 三层连接覆盖场景/脚本/动画/物理/测试/导出等操作，46 个工具共 279 个 action。核心机制包括 GDScript 注入防御、路径白名单、确认令牌等安全层，以及 run_and_verify、qa 断言、playtest.seed 随机锁定构成的改→跑→验证闭环。以 npm 包分发，支持 15 个 MCP 客户端接入；README 声明沙箱可被间接绕过，仅限本地可信环境。
+面向 Godot 4.5–4.8 的 MCP 服务器，通过 46 个工具（279 个 action）让 AI 客户端读取、编辑、运行并验证 Godot 项目。采用 headless CLI + 编辑器 WebSocket + 游戏 TCP bridge 三层架构，编辑器写操作接入原生 undo 栈，游戏 bridge 提供运行时状态读取、截图、输入模拟与录制回放。内置路径白名单、GDScript 注入扫描、确认令牌等防护，并披露沙箱可被间接绕过的边界；提供 npm 命令行负责 Godot 安装、模板初始化、GIF 录制与 Web 导出。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三层架构：headless CLI / editor WebSocket / game bridge（TCP 连运行中游戏）
-- 确定性 playtest：RNG 锁定、fixed_delta、step_until、snapshot/restore
-- 安全层：路径白名单、GDScript 注入防御、确认令牌、输出防伪
-- npx 一条命令安装 Godot、生成可玩模板、录制 GIF、导出网页版
+- 三层架构：headless CLI / 编辑器 WebSocket / 游戏 TCP bridge
+- 确定性 playtest：playtest.seed RNG 锁定 + fixed_delta + snapshot/restore
+- 安全体系：路径白名单、注入防御、确认令牌、输出防伪
+- 内置可玩模板与 game-wizard 一条龙向导 skill
 
 ## 适用场景
 
-- 用一句话让 AI 生成并跑通一个 Godot 小游戏
-- 对 AI 写的游戏跑确定性自动化测试与交付门禁
-- 录制游戏演示 GIF 或导出网页版分享试玩
+- 用 Claude Code 等客户端从一句话需求生成并验证 Godot 游戏
+- AI 改完脚本后自动跑结构化测试套件做交付门禁
+- 对运行中的游戏做输入模拟与逐帧确定性验证
+- 把游玩过程录成 GIF 或导出网页版分享
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `045ae1013bc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `caaf3f4b4745` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
-**单二进制本地 LLM 服务器：浏览器/终端聊天兼 API 网关**
+**单二进制本地 LLM 服务器：跑 GGUF/SafeTensors/Ollama 模型并提供 OpenAI/Anthropic API**
 
-以单个 C++20 可执行文件运行的本地推理服务器，llama.cpp 后端读取 GGUF、Hugging Face SafeTensors 目录和 Ollama manifest，PHOTON 后端运行 .phuf/.photon 格式模型。内嵌 Web UI（聊天、双模型对比 Arena、模型下载、遥测面板），提供 OpenAI/Anthropic/Ollama 兼容 API 端点供编码 agent 接入。针对内存受限场景提供 MoE 量化、Direct-I/O 权重缓存与持久化 Radix KV 缓存。支持 macOS/Windows 安装包、源码构建与 Docker。
+以单个 C++20 可执行文件形式运行的本地模型服务器，内嵌 Web UI，通过 llama.cpp 后端加载 GGUF、SafeTensors 目录与 Ollama 清单，PHOTON 后端运行 .phuf/.photon 格式模型。提供聊天界面、模型下载管理、双模型对比 Arena、终端 TUI 与 `Phollama top` 监控，暴露 OpenAI、Anthropic、Ollama 兼容端点供编码代理接入。面向需要在内存受限设备上本地运行大模型的开发者，内置 MoE 量化、Direct-I/O 权重缓存与跨重启持久化 Radix KV 缓存等内存控制机制；部分功能（--moe-cache-aware、外部存储方案）标注为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制内嵌 Web UI，可离线聊天
-- 兼容 OpenAI、Anthropic、Ollama 三类客户端 API 端点
-- MoE 流式量化、Direct-I/O 缓存与跨重启持久 KV 缓存
-- 支持 GGUF、SafeTensors 目录与 Ollama manifest 三种模型来源
+- 单二进制内嵌 Web UI，下载模型后可离线使用
+- llama.cpp 后端读取 GGUF、Hugging Face SafeTensors 目录与 Ollama 清单
+- 提供 OpenAI/Anthropic/Ollama 兼容端点并输出 Claude Code、Cursor 等客户端配置
+- MoE 流式量化、Direct-I/O 权重缓存与跨重启持久 KV 缓存
 
 ## 适用场景
 
-- 在 Mac/本地机器上离线运行 LLM 聊天
-- 为 Claude Code、Cursor 等编码 agent 提供本地 API 后端
-- 32 GB 内存设备上运行大型 MoE 模型
+- 在没有 GPU 的 Mac 上用有限内存跑大 MoE 模型
+- 给 Claude Code/Cursor 等编码代理接一个本地推理端点
+- 浏览器或终端里与本地模型聊天并对比两个模型的表现
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Phollama runs language models locally from a single C++20 executable. Chat in a browser or terminal, or connect a co
-> L93: |OpenAI-compatible clients|`/v1/chat/completions`, `/v1/responses`|
-> L95: |Ollama clients|`/api/chat` and `/api/tags` with `serve --ollama-compat`|
+> L107: |OpenAI-compatible clients|`/v1/chat/completions`, `/v1/responses`|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ea85bff27cb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `177753105cc3` · [字段定义](../../DATASET.md)*

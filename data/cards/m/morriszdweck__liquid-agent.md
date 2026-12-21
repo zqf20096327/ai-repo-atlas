@@ -2,16 +2,16 @@
 
 ⭐ 47 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/morriszdweck/liquid-agent) · 个人维护
 
-**macOS/Linux 本地运行的隐私 AI 代理，模型完全离线执行**
+**macOS/Linux 本地运行的私人 AI 代理，完全离线执行**
 
-在用户电脑上全本地运行 LFM3 1.7B 与 LFM3 Omni 2B 的代理应用，通过浏览器界面提供 Markdown 聊天、命令执行、文件读写、网页搜索、提醒、剪贴板与 Betterwright 网页操作；Omni 2B 同时承担语音对话、听写、图像与屏幕理解，内置 Auto 150M 分类器提供三种审批安全模式。项目文件夹沙箱（macOS sandbox-exec / Linux bubblewrap）限制工具访问范围，支持手机端端到端加密的远程控制。本地引擎为 llama.cpp，可选用 Vulkan/CUDA 后端。
+在 Mac/Linux 本机运行 LFM3 1.7B 与 LFM3 Omni 2B 模型的代理应用，通过浏览器界面提供聊天、语音对话（含摄像头画面）、文件读写、命令执行、网页搜索与截图等能力。内置三级安全模式，其中 Approve for Me 由 Auto 150M 分类器自动批准安全操作；项目绑定文件夹配合 sandbox-exec/bubblewrap 沙箱限制文件访问范围。支持从 Hugging Face 加载自有 GGUF 模型，提供 Apple silicon/Intel 安装包与 Linux 安装脚本，数据全部留在本机。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- LFM3 Omni 2B 单模型承载语音、视觉与文本，支持打断式语音对话
-- Auto 150M 分类器实现分级审批（Ask/Approve for Me/Full Auto）
-- 项目文件夹沙箱限制文件工具与 shell 命令可访问路径
-- 可从 Hugging Face 导入自定义 GGUF 模型并自动选择合适量化
+- LFM3 Omni 2B 单模型完成听、说、看的一体化语音交互
+- Auto 150M 分类器自动批准安全操作的安全模式
+- 项目文件夹绑定与 sandbox-exec/bubblewrap 沙箱执行
+- 支持从 Hugging Face 链接加载自定义 GGUF 模型
 
 ## 适用场景
 
-- 在无网络的本地环境使用代理执行文件与命令操作
-- 通过语音与摄像头和本地模型实时对话
-- 用手机远程查看和操控家中电脑上的代理
+- 在本地离线与 AI 对话并让它操作电脑上的文件和应用
+- 通过语音+摄像头与模型实时交流，可随时打断
+- 把代理限制在指定项目文件夹内安全地执行任务
+- 用手机通过加密隧道远程控制家里电脑上的代理
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `推理引擎` `模型量化` · 领域:对话与助手
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A private AI agent for your Mac or Linux computer that runs **LFM3 1.7B** and **LFM3 Omni 2B** entirely on your comp
 > L10: - **Three safety modes**: *Ask for Approval*, *Approve for Me* and *Full Auto*. Approve for Me needs the Auto 150M 
-> L70: |AI engine|llama.cpp server, latest release|~30 MB|
+> L90: - `server/agent.js` runs the agent loop. LFM3 writes tool calls in its native format; `server/toolparser.js` reads 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `fb4600f5e151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e094e300c88e` · [字段定义](../../DATASET.md)*

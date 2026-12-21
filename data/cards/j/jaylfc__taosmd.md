@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
-**本地离线 AI 智能体记忆层：零丢失存档+知识图谱+混合检索**
+**本地离线运行的 AI agent 记忆系统：零丢失存档+知识图谱+混合检索**
 
-面向运行在 8 GB+ RAM 设备（树莓派、迷你主机、笔记本、工作站）的 AI 智能体提供长期记忆层：对话原文进入 append-only 存档且不被覆盖，摘要与结构叠加于其上；事实抽取附带校验器，将无法被源文本支持的条目排除在召回之外。提供知识图谱、ONNX 嵌入与混合检索，框架无关，通过 pip 或 setup.sh 安装，可注册多智能体并隔离索引，附 MCP 服务器可选安装。
+面向本地/边缘设备的 agent 长期记忆层：所有对话先写入 append-only 存档（不覆盖不删除），记忆由存档派生；每条抽取事实经校验器对照原文，无法支撑的事实被排除在召回外。提供知识图谱、ONNX 嵌入与混合检索， nightly cron 做归档压缩与目录更新。可在 8GB+ RAM 的 Pi 4B、mini PC、笔记本上离线运行，零云依赖、零 API key；通过 MCP server 或 Python API 接入多种 agent 框架，安装脚本自动按检测到的硬件下载模型（RK3588 用 NPU 模型）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 零丢失 verbatim 存档，检索层永不覆写源文本
-- 事实校验器量化 unsupported-fact 比例并过滤召回
-- LongMemEval-S Recall@5 97.0%（Orange Pi 5 Plus 16 GB 参考栈）
-- setup.sh 一键装 Ollama、Qwen3-4B、ONNX 嵌入模型与夜间 librarian cron
+- 零丢失 append-only 存档，源文本逐字节保留
+- 逐事实校验并报告不可支撑比例，排除不可支撑召回
+- LongMemEval-S Recall@5 97.0%，在 Orange Pi 5 Plus 16GB 参考机型上测得
+- 框架无关接入：MCP server、agent 规则块、Python API（Archive/KnowledgeGraph/VectorMemory）
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等编码智能体拥有持久本地记忆
-- 离线或隔离网络环境下为智能体保存对话事实
-- 在树莓派/迷你主机等低配设备上运行记忆层
-- 多智能体场景下按 agent 标签隔离各自的记忆索引
+- 让本地运行的 coding agent 拥有可审计的长期记忆
+- 离线/隔离环境下为 agent 存储对话与事实
+- 在树莓派等低配设备上运行记忆系统而不依赖云端 API
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Framework-agnostic AI memory system. Provable, auditable memory. 97.0% Recall@5 on LongMemEval-S.**
-> L17: - **On modest hardware.** Running an agent on a Pi 4B, a £170 Orange Pi 5 Plus, an Intel mini PC, an old laptop, or
-> L51: The agent will pull the repo, run the install, register itself, append the per-turn rules block to its own instruct
+> L53: **Memory modes and tool names.** `taosmd.agent_rules(mode=...)` takes `mode` in `None` (the block above), `"taosmd"
+> L61: > **Install:** `pip install taosmd` (add the MCP server with `pip install "taosmd[mcp]"`). For a source install ins
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `93c156e9c118` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `66c56a78c154` · [字段定义](../../DATASET.md)*

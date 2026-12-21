@@ -2,9 +2,9 @@
 
 ⭐ 244 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
-**多账号与 AI Agent 用的反检测指纹浏览器**
+**给多账号与 AI Agent 用的开源反检测指纹浏览器**
 
-基于对 Chromium 159 打 10 个 C++ 补丁构建的开源反检测指纹浏览器，每个配置文件在物理隔离环境中运行，具备独立的硬件/Canvas/WebGL/WebRTC 指纹、独立 cookies 与独立代理。既可作为可视化桌面多账号浏览器，也可通过 MCP 与 CDP 作为 Claude Code、Codex、Cursor、Playwright、browser-use 的隔离 Chromium 后端。提供 macOS/Windows/Linux 桌面安装包，亦可从源码安装；内置 63 工具 MCP 服务与 moltskin-browser CLI。
+基于对 Chromium 159 打了 10 个 C++ 补丁的反检测指纹浏览器，每个 profile 提供独立硬件/Canvas/WebGL/WebRTC 指纹、独立 cookies 与代理，支持 Excel/CSV/JSON/AdsPower/BitBrowser 批量导入（2,000 行/批、external_id 幂等重试）。既可作为可视化桌面多账号浏览器，也可通过内置 63 工具 MCP、moltskin-browser CLI 或 3 行 CDP 代码作为 Playwright/browser-use 等 Agent 的隔离 Chromium 后端。发布前有人工审批门，不含验证码绕过。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 10 个正交 C++ 补丁的 Chromium 159 内核
-- 每配置文件独立指纹、cookies 与代理的物理隔离
-- 内置 63 工具的零 Runtime.enable MCP 与 moltskin-browser CLI
-- 支持从 AdsPower/BitBrowser/Excel/CSV/JSON 批量导入迁移
+- 10 个 C++ 补丁的 Chromium 159 内核，桌面版内核开箱即用
+- 11,474 条双平台一致性硬件指纹池（无放回抽样）
+- 内置 63 工具零 Runtime.enable 的 MCP 与 CLI 控制
+- 发布/提交动作默认人工审批，无云遥测
 
 ## 适用场景
 
-- 授权范围内的多区域品牌/店铺账号管理
-- 为 Claude Code 等 coding agent 提供带独立指纹与代理的浏览器后端
-- 本地化 QA 与隐私隔离场景
-- 用 Playwright/browser-use 做带指纹伪装的浏览器自动化
+- 多区域店铺/品牌账号的隔离管理
+- 给 Claude Code/Codex/Cursor 配置带独立指纹的浏览器后端
+- 本地化 QA 与隐私隔离浏览
+- 从 AdsPower/BitBrowser 批量迁移账号资料
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L25: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
-> L60: ## MCP & CDP for AI Agents & Developers
-> L93: Desktop builds ship with Chromium `159.0.8154.59` bundled out of the box across **macOS Apple Silicon (`arm64`)**, 
+> L58: > **Project Stage, Intended Use & Built-In Safeguards (`Beta`)**: Moltskin is designed for **authorized multi-regio
+> L75: - **Claude Code / Codex / Cursor via MCP** *(isolated cookies, per-profile proxy & zero-`Runtime.enable` page contr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b0a85d0414d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `081ec6118a96` · [字段定义](../../DATASET.md)*

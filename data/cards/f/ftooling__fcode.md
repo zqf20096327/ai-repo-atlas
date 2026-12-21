@@ -2,15 +2,15 @@
 
 ⭐ 189 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
-**原生 Rust 编码 Agent 工具：CLI/TUI/桌面三形态 + 多智能体**
+**给开发者的原生 Rust coding-agent：CLI/TUI/桌面与多智能体协同**
 
-以单个原生 Rust workspace 实现的编码 agent：一个守护进程持有 append-only SQLite 日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器基于同一日志保持同步。支持自动探测本地服务与环境变量密钥、可搜索的 /connect 目录接入 330 个 provider、内置 /swarm 多智能体编排（orchestrator/planner/critic/worktree worker 与逻辑文件锁）、6 个零凭据内置 MCP 预设及远程 MCP 服务器。面向需要在终端或桌面中使用 AI 编码代理的开发者。
+以单一原生 Rust 工作区实现的 coding-agent harness：一个 daemon 持有 append-only SQLite 日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP server 基于同一日志保持同步。内置 /swarm 编排（orchestrator、planner、critic 与 git worktree worker）、LINE#HASH 文件写入锚点与自动检查点、6 个零凭据内部 MCP 预设及远程 MCP 接入。启动自动探测环境密钥与本地服务，/connect 目录可连接 330 个 provider。提供 Linux/macOS/Windows 安装脚本、brew/scoop/cargo 及桌面安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一原生 Rust 进程，无 Python/Node/Electron，启动约 0.96 ms、峰值 RSS 4.2 MiB
-- 自动探测 Ollama/LM Studio/llama.cpp/vLLM 本地服务，/connect 目录覆盖 330 个 provider
-- 内置 /swarm 多智能体编排：orchestrator、planner、cross-family critic 与 git worktree worker
-- 文件写入使用 LINE#HASH 锚点，变更前自动 checkpoint；6 个零凭据内置 MCP 预设
+- CLI、TUI、桌面、ACP、MCP 共享单一事件溯源引擎
+- 零配置探测 Ollama/LM Studio/llama.cpp/vLLM 等本地服务，/connect 目录覆盖 330 个 provider
+- 内置 /swarm 多智能体协同：逻辑文件锁与 critic 否决
+- 每次写入带 LINE#HASH 锚点与变异前自动检查点
 
 ## 适用场景
 
-- 在终端以 TUI 或单次 headless 模式运行 AI 编码代理
-- 用桌面客户端同时管理多个编辑器/CLI 会话并保持历史同步
-- 通过 /swarm 在多个 git worktree 上并行执行多智能体任务
-- 接入本地推理服务或云端 provider 驱动编码工作流
+- 在终端或桌面中用编码 agent 完成代码修改任务
+- 多智能体并行处理跨文件改动并保留审计日志
+- 接入本地推理服务或云端 LLM API 驱动编码流程
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L5:  Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one even
+> L5:  Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event
 > L17: Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. `fcode` compile
 > L21: - **Zero-config launch, 330 providers:** Pick up existing env keys or local servers automatically (`Ollama`, `LM St
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9396bda1b6c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0e8eedf8189e` · [字段定义](../../DATASET.md)*

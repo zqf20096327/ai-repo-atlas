@@ -4,7 +4,7 @@
 
 **自托管投资研究工作台：报告结论可回查原始证据**
 
-自托管的财富管理与投资研究工作区，围绕可追溯性设计：生成的研究报告附带引用，可跳转查看原始 PDF 页面，并可重新打开同一份报告而无需重新运行研究。提供离线 CLI 与 Docker/PostgreSQL 部署的 Web 工作区两种形态，演示用例无需模型 key。限制包括不执行交易、可信插件在无沙箱环境运行本地 JavaScript、PDF 阅读器不做 OCR 也不隔离恶意文件，作者声明完成不等于金融准确性或生产可用。
+自托管的财富管理与投资研究工作台，由 Agent/CLI、Data、Eval 与 Agent Engineering Suite 等模块组成：用户提出研究问题，Agent 生成带引用的报告，引用可回溯到原始 PDF 页面，且可重新打开同一报告而无需重跑研究。提供 npx 离线演示与源码运行路径，也支持 Docker Compose 启动工作区（需 PostgreSQL）。定位为研究工具：不执行交易，结果需对照原始来源核验。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 报告引用可回查原始 PDF 页面并保留原始字节
-- 支持研究与执行的复现/重放，无需重新运行
-- 提供离线 CLI 演示与 Docker Compose 自托管工作区
-- 可选 BYOK：配置自己的模型提供方与工具
+- 报告引用可回溯到原始 PDF 页面，保存的报告可重新打开
+- 含 Agent/CLI、Data、Eval、Agent Engineering Suite 多模块生态
+- 提供无密钥的离线合成报告演示（npx 一条命令）
+- Docker Compose 自托管工作区，内置独立 PostgreSQL
 
 ## 适用场景
 
-- 查阅 ETF 与财报研究并核验结论的原始出处
-- 自托管个人投资研究工作区
-- 离线运行示例了解 agent 检查点与可恢复执行机制
+- 对合成或自有财经报告做引用核验与重开查看
+- 用 CLI 就 ETF 等投资研究问题生成可溯源报告
+- 对保存的回答用模型或人工复核进行评分
+- 检查开发任务是否关联其验收证据
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L7: **Fundlix is a self-hosted workspace for wealth management and investment research.** Follow a citation back to its 
-> L40: Without Docker, prepare PostgreSQL, then run `npm run workspace`. To research your own material, configure an autho
+> L19: |**Fundlix Agent / CLI**|Ask a research question, check the cited sources, and reopen the same report.|CLI guide|
+> L49: Without Docker, prepare PostgreSQL, then run `npm run workspace`. To research your own material, configure an autho
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d4903f3d9c85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `89b8cdfae291` · [字段定义](../../DATASET.md)*

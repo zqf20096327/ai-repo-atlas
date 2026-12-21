@@ -2,9 +2,9 @@
 
 ⭐ 350 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mobile-next/mobilecli) · [官网](https://mobilenext.ai) · 组织维护
 
-**面向开发者与 AI agent 的 iOS/Android 设备与模拟器管理命令行工具**
+**面向开发者与 AI agent 的 iOS/Android 设备统一管理 CLI**
 
-Mobile Next 出品的通用 CLI，统一管理 iOS/Android 真机、模拟器与仿真器：设备列表与启动/关机、截图与 H.264/MJPEG 视频流、屏幕点击与硬件按键控制、应用安装/启动/卸载、文件推送拉取、GPS 位置覆盖、崩溃报告与日志流、Webview 检查与 JavaScript 执行。通过 npm 安装，内置面向 Claude Code 等 SKILL.md 兼容 agent 的技能文件，供编程 agent 驱动设备自动化；后台常驻 daemon 缓存设备发现状态，并提供 JSON-RPC HTTP 接口。
+Mobile Next 出品的跨平台命令行工具，通过单一 CLI 管理 iOS 真机/模拟器与 Android 真机/模拟器：设备枚举与启停、截图与 H.264/mjpeg 屏幕流、触控与硬件按钮、应用安装管理、文件推送拉取、GPS 覆写、崩溃报告、日志流过滤、内嵌 Webview 检查。每条命令经后台 daemon（JSON-RPC over unix socket）维持设备发现与 iOS 隧道。仓库附带 SKILL.md 供 Claude Code 等 agent 驱动本工具做自动化。Android 依赖 PATH 中的 adb，iOS 模拟器功能依赖 Xcode Command Line Tools；iOS 触控/流/UITree 需设备端 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Mobile Next 出品的通用 CLI，统一管理 iOS/Android 真机、模拟器与
 
 ## 能力要点
 
-- 统一管理 iOS/Android 真机、模拟器、仿真器的 CLI
-- 支持截图、视频流、UI 树导出、点击输入与位置覆盖
-- 提供 SKILL.md agent 技能，可被 Claude Code 等编程 agent 自动调用
-- 后台 daemon 与 JSON-RPC HTTP API 支持日志流与自动化
+- 单一 CLI 统一管理 iOS/Android 真机、模拟器与模拟器启停
+- 截图、mjpeg/H.264 屏幕流、触控与 UI 树导出
+- 应用管理、文件推送拉取、GPS 覆写、崩溃报告与日志流
+- 附带 SKILL.md 供 Claude Code 等 agent 自动驱动
 
 ## 适用场景
 
-- 在命令行中批量管理 iOS/Android 设备、模拟器与应用
-- 让编程 agent 自动完成截图、点击、UI 检查等设备操作
-- 移动端自动化测试中获取设备日志与崩溃报告
+- 脚本化批量管理 iOS 与 Android 设备和应用
+- 让编码 agent 通过技能自动完成截图、点击等移动端操作
+- 移动端自动化测试中抓取 UI 树与设备日志
 
 ## 场景标签
 
@@ -38,6 +38,8 @@ Mobile Next 出品的通用 CLI，统一管理 iOS/Android 真机、模拟器与
 ## 证据(README 行号)
 
 > L5: A universal command-line tool for managing iOS and Android devices, simulators, emulators and apps from Mobile Next.
+> L66: ### Agent Setup 🤖
+> L317: ## Claude Code Skill 🤖
 > L319: This repo includes an agent skill (skills/mobilecli/SKILL.md) that teaches Claude Code (or any SKILL.md-compatible
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `191b9704d423` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5cd55ccc5318` · [字段定义](../../DATASET.md)*

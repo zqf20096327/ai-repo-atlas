@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saforem2/ezpz) · [官网](http://ezpz.cool/) · 个人维护
 
-**面向 PyTorch 开发者的可移植分布式训练启动库**
+**面向 PyTorch 用户的跨硬件分布式训练启动器**
 
-为 PyTorch 分布式训练提供跨硬件可移植的启动层：自动检测设备（NVIDIA/AMD/Intel/MPS/CPU）并选择对应后端（CUDA/NCCL、XPU/CCL、MPS、CPU/Gloo），同一脚本可在笔记本到千节点超算上以相同命令启动。原生集成 PBS 与 SLURM 调度器，自动发现 hostfile 并分配 rank；内置 History 类记录、绘图与保存训练指标；提供 launch/test/benchmark/doctor 等 CLI 做作业启动、冒烟测试与环境诊断。以 Python 包发布，文档位于 ezpz.cool。
+ezpz 提供 `ezpz launch` 等 CLI 工具，自动检测设备（NVIDIA/AMD/Intel/MPS/CPU）与调度器（PBS/SLURM/mpirun），使同一训练脚本在不同硬件上以零代码改动启动分布式运行。附带作业提交、状态查询、队列监控、诊断（doctor/fix）、基准测试与指标记录等配套命令，面向在单机与 HPC 集群间迁移分布式训练的开发者与科研用户。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - 自动设备检测与后端选择（CUDA/NCCL、XPU/CCL、MPS、CPU/Gloo）
-- 原生 PBS 与 SLURM 支持，自动 hostfile 发现与 rank 分配
-- CLI 工具：ezpz launch/submit/test/benchmark/doctor
-- 内置 History 类记录、绘制并保存训练指标
+- 原生 PBS/SLURM 支持，自动 hostfile 发现与 rank 分配
+- 内置 History 类记录、绘制与保存训练指标
+- 覆盖作业提交、监控、诊断、基准测试的完整 CLI 命令集
 
 ## 适用场景
 
-- 同一训练脚本在 Mac 笔记本、单 GPU 与超算集群间迁移
-- 在 SLURM/PBS 集群上提交分布式 PyTorch 训练作业
-- 诊断分布式环境中的 NCCL/CCL 等报错与调度器问题
+- 在笔记本电脑、单 GPU 与超算节点上用同一命令启动分布式训练
+- 向 PBS/SLURM 队列批量提交并监控训练作业
+- 诊断集群环境的启动问题并应用修复
+- 在多台 ALCF 机器上运行基准测试并收集结果
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: `ezpz` makes distributed PyTorch launches portable across any supported
-> L18: - **CLI tools** — `ezpz launch`, `ezpz test`, `ezpz doctor` for launching
+> L14: - **HPC integration** — native PBS and SLURM support with automatic hostfile
+> L57: |`ezpz launch`|launch a command across the detected scheduler (PBS/Slurm/mpirun)|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `773827daf79b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0faebb3fa20f` · [字段定义](../../DATASET.md)*

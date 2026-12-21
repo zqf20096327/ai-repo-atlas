@@ -2,9 +2,9 @@
 
 ⭐ 51 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
-**DSH 会话跨设备 git 同步插件：冲突两边保留不丢失**
+**给 DeepSeek Harness 用户的跨设备会话同步插件**
 
-面向 DeepSeek Harness（DSH）的主机端社区插件：把 $DSH_HOME/sessions 会话文件按不透明字节镜像到专用 git 工作树，推送到用户自选的私有 git 远端，无云服务与第三方存储；可选 age 加密后端（加密缺失时显式告警并降级明文）。冲突采用 append-only 三方合并，分歧时两边都保留（远端版本存为 fork 文件），绝不强推或静默覆盖；提供 /sync 命令、sync_* 工具、自动模式与确认门，写操作需用户确认。需 git 可执行文件与 subprocess 服务，默认明文远端需自建私有仓库。
+面向 DeepSeek Harness（DSH）的纯主机端插件：把 $DSH_HOME/sessions 按不透明字节镜像到专用 git 工作树，推送到用户自建的远端仓库；拉取时逐文件三方合并，分歧时两边都保留（远端版本存为 fork 文件），不使用 force-push。提供 /sync 命令与 sync_* 工具、可选 age 加密后端、自动推拉模式与确认门机制。依赖 git 可执行文件；默认后端为明文，需用户使用私有远端仓库。通过 dsh plugin 命令安装，无构建步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- append-only 三方合并：冲突两边保留，远端版本存为 fork 文件
-- /sync 命令与 sync_status/sync_pull/sync_push 工具双界面
-- 可选 age 加密后端，age 缺失时显式告警降级明文
-- cwdMap 跨平台路径投影与符号链接诊断（Android/proot）
+- append-only 三方合并：分歧两边都保留，远端版本存为 fork 文件
+- 镜像会话为用户自控的 git 仓库，无云服务与第三方存储
+- 可选 age 加密后端，缺失时显式告警并降级明文
+- /sync 命令与 sync_status/pull/push/prune 工具双入口
 
 ## 适用场景
 
-- 在桌面与笔记本间同步 DeepSeek Harness 会话记录
-- 多设备使用时避免会话冲突导致丢轮
-- 把会话数据托管到自有 git 私仓而非云服务
+- 在两台设备之间同步 DeepSeek Harness 的会话记录
+- 担心同步覆盖数据，需要冲突时保留双方版本
+- 把会话备份到自己的私有 git 远端
+- 跨 Windows/Linux 设备迁移会话并用 cwdMap 投影路径
 
 ## 场景标签
 
- · 领域:开发者工具/AI 会话管理
+ · 领域:开发者工具/会话同步
 
 ## 证据(README 行号)
 
 > L9: 面向 DeepSeek Harness 的纯主机端同步插件：会话文件按不透明字节复制，append-only 三方合并，远端由你选（默认明文 git，可选 age 加密），无云服务、无第三方存储。
 > L46: `dsh-session-sync` 把 DSH 会话存储（`$DSH_HOME/sessions`）镜像到一个专用 git 工作树，再同步到**你自己**控制的远端：没有云服务，没有第三方存储。会话文件按不透明字节复制，插件从不
-> L95: - **append-only 冲突裁决** —— 会话日志是 append-only；任何分歧都会**两边都保留**（本地版本保留、远端版本留存为 fork 文件），绝不静默覆盖。分歧的会话还可在会话层面 fork。
+> L291: - **依赖 git。** 插件需要 `git` 可执行文件与 `subprocess` 服务；没有它们时同步操作会给出明确原因失败（profile 仍可启动）。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `23fcd9e844dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f5b18ab1b762` · [字段定义](../../DATASET.md)*

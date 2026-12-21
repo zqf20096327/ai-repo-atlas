@@ -1,10 +1,10 @@
 # CYFARE/Mariana-Studio
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 个人维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
 
-**语言模型训练/微调/Agent/部署一体化的本地研发工作台**
+**面向语言模型开发者的一体化本地研发工作台**
 
-基于 Python 的本地工作台，通过 python mariana.py 在虚拟环境中完成安装，覆盖数据、训练、微调、聊天、Agent、IDE、评测与部署八个工作区。内置 Sprint-DRV 等自有训练方法并附白皮书与运行手册，支持从零训练字节级混合扩散-自回归模型或微调 Hugging Face 检查点，导出为 GGUF/ONNX/safetensors 供 llama.cpp、Ollama、ONNX Runtime 运行。设备自动按 CUDA→Intel XPU→Apple MPS→CPU 选择，仓库不附带预训练检查点，AGPL-3.0 许可。
+单一本地 UI 内覆盖语言模型研发全流程的八工作区工作台：从零训练字节级混合扩散-自回归模型、对本地或 Hugging Face 检查点做 LoRA/全量微调、流式聊天、AML/AMP Agent 设计与调度、agentic IDE、评测与 GGUF/ONNX/safetensors 导出。每项技术配套白皮书与 runbook；设备自动按 CUDA→XPU→MPS→CPU 选择，面向小显存消费级 GPU；仓库不含预训练检查点，需自行训练。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 八个工作区共享一个本地 UI：训练、微调、聊天、Agent、IDE、评测与部署
-- Sprint-DRV/SAINT/AXIOM/NCM/AML 每项技术附白皮书与运行手册
-- 自动 CUDA→XPU→MPS→CPU 设备选择与按设备混合精度
-- 无损导出 GGUF/ONNX/safetensors，可直接注册到 Ollama
+- 训练/微调/聊天/Agent/IDE/评测/导出集成在同一本地 UI 的八工作区
+- 自动 CUDA→Intel XPU→Apple MPS→CPU 设备选择与按设备混合精度
+- Sprint-DRV/SAINT/AXIOM/NCM/AML-AMP 每项附白皮书、runbook 与实现代码
+- 无损导出 GGUF/ONNX/safetensors 并可注册到 Ollama、提供 OpenAI 兼容本地 API
 
 ## 适用场景
 
-- 在 8GB 消费级 GPU 上从零训练小型语言模型
-- 对本地或 Hugging Face 检查点做 LoRA/全量微调
-- 构建并调度本地 Agent 流程与 agentic 编码
-- 导出模型到 llama.cpp/Ollama/ONNX Runtime 运行
+- 在 8 GB 消费级 GPU 上从零训练或微调小型语言模型
+- 本地设计、调度并运行 Agent 流程与 Swarm
+- 把训练好的模型导出为 GGUF/ONNX 供本地推理运行时使用
+- 在带远程目录同步与 Agent 工具的工作区中做 agentic 编码
 
 ## 场景标签
 
-`模型训练` `微调` `推理引擎` `Agent 框架` · 领域:Agent 开发
+`模型训练` `微调` `Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  A one-stop research and development studio for language models.
+> L25: ONNX or safetensors — all from one local workspace.
 > L33:  Data, training, fine-tuning, chat, agents, IDE, evaluation and deployment behind a single local UI.
-> L52: Eight workspaces share one local UI: three ways to get a model, four ways to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `175d869065a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `c9a1ce03c12b` · [字段定义](../../DATASET.md)*

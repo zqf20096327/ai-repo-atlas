@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
 
-**本地优先的开源 Microsoft To Do 替代品，带 AI 代理接入**
+**开源本地优先待办应用，支持微软 To Do 一键迁移与 AI 助手接入**
 
-以 Tauri v2（桌面）+ Expo/React Native（移动）+ Node CLI/MCP（AI 代理）构建的跨平台待办与日历应用，共享同一领域核心包。数据全部本地存储，通过任意 WebDAV 服务器做跨设备同步（LWW 合并、墓碑删除）；内置 Microsoft Graph 只读迁移向导，一键导入既有列表、任务、步骤、提醒等。另提供独立 MCP 服务与 CLI 包，供外部 AI 代理读写任务数据。提供 Windows/macOS/Linux/Android/iOS 安装包，中英双语界面。
+基于 Tauri v2（桌面）与 Expo/React Native（移动端）的待办事项应用，覆盖 Windows/macOS/Linux/Android/iOS。核心功能包括 My Day、计划分组、提醒与步骤拆分、桌面小组件、WebDAV 自选服务器同步（如 Nextcloud）。提供从 Microsoft To Do 的迁移向导（需 Entra client ID）。AI 部分通过 MCP 与 CLI 桥接让 AI 客户端读写 WebDAV 数据，README 中为可选步骤，非本地使用必需。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地优先存储，WebDAV 跨设备同步（按实体时间戳合并、墓碑删除）
-- Microsoft To Do 一键迁移向导（只读直连 Microsoft Graph，sourceId 去重）
-- AI Agent Bridge：独立 macrohard-todo-mcp 包（stdio & HTTP）与 todo CLI
-- 中英双语、拼音/首字母搜索、中国法定调休工作日 recurrence 与农历
+- Microsoft To Do 迁移向导（Entra client ID 导入列表）
+- WebDAV 自选服务器同步与本地优先存储
+- MCP/CLI 桥接供 AI 客户端读写任务数据
+- 跨平台安装包：NSIS/dmg/AppImage/deb/APK/IPA
 
 ## 适用场景
 
-- 把 Microsoft To Do 的任务列表迁移到本地自管理的数据存储
-- 在多台设备间经坚果云/Nextcloud 等 WebDAV 同步任务与附件
-- 让 Claude Code 等 AI 代理经 MCP 读取和操作待办事项
+- 从 Microsoft To Do 迁移列表到本地/自托管方案
+- 多设备间通过自选 WebDAV 服务器同步任务
+- 让支持 MCP 的 AI 助手管理我的待办
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L77: Built as a TypeScript monorepo with **Tauri v2 + React + Rust** (Desktop), **Expo / React Native** (Mobile), and a 
-> L79: - **Local-First Forever**: All tasks, attachments, avatars, and custom wallpapers live directly on your device — in
-> L122: - **AI Agent Bridge (CLI & MCP)**: Standalone `macrohard-todo-mcp` package (`apps/agent-bridge`) exposing `macroha
+> L3:  An open-source alternative to Microsoft To Do. Keep your lists offline and sync them through a WebDAV server you ch
+> L16:  AI Bridge CLI & MCP
+> L96: 4. **Connect an AI assistant.** Once sync is working, follow the AI quick start. The bridge reads and writes your r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `9033adfa8e78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1791831d68fc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/rodricios/wxpath) · 个人维护
 
-**用单条 XPath 表达式声明式描述 Web 爬取与抽取的 Python 库**
+**声明式 XPath 网页爬取语言，供开发者抓取网页数据**
 
-面向开发者的声明式爬虫库：通过自定义 url(...) 运算符与 ///url(...) 深爬语法，把遍历与抽取合并进一条 XPath 3.1 表达式，引擎负责调度、并发与去重，结果以流式产出 asyncio/aiohttp 优先。输出结构化对象（lxml 节点、字典、带来源的字符串等），CLI 输出 JSON，可供电台 LLM/RAG 管线使用；遍历本身确定性、不依赖 LLM。默认遵守 robots.txt，可选 SQLite/Redis 持久化缓存，提供 TUI、Hooks、进度条。不支持的包括浏览器渲染与自动代理轮换；项目自述处于早期开发阶段，API 可能变化。AGPL-3.0 许可，作者另提供商业化咨询联系方式。
+基于 Python 3.10+ 的声明式网络爬虫库：用 XPath 表达式同时描述遍历（url(...) 与 ///url(...) 操作符）与提取，引擎负责并发调度、URL 去重与流式输出。提供同步/异步（asyncio/aiohttp）、CLI 与 Textual TUI 三种使用方式，默认支持 XPath 3.1，可通过可选依赖接入 Playwright 处理 JavaScript 页面、sqlite/redis 做持久化缓存。默认遵守 robots.txt 并内置节流。项目自述处于早期开发阶段，API 可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- url(...) 与 ///url(...) 语法将遍历与抽取合入单条 XPath 表达式，引擎处理调度、并发与去重
-- XPath 3.1 支持（elementpath 库），输出结构化对象供管线消费
-- asyncio/aiohttp 优先，提供同步包装 API、CLI 与 Textual TUI
-- 可选 SQLite/Redis 缓存后端、Hooks 系统与默认 robots.txt 遵守
+- 单条 XPath 表达式描述爬取遍历与数据提取
+- asyncio/aiohttp 优先，支持流式与并发请求
+- 默认 XPath 3.1（elementpath），支持 maps/arrays
+- CLI、TUI、JSONLWriter 钩子与 sqlite/redis 缓存后端
 
 ## 适用场景
 
-- 用一条表达式递归爬取站点并抽取结构化字段，替代手写爬取循环
-- 为 RAG/LLM 管线准备干净的 JSON 层级数据
-- 暂停后恢复大规模爬取（持久化缓存）
+- 为 RAG 系统从网页提取结构化 JSON 语料
+- 递归爬取维基类站点并按字段抽取信息
+- 终端里交互式测试爬取表达式并导出数据
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L56: Extract clean, structured JSON hierarchies directly from the graph - feed your LLMs signal, not noise. Refer to Lan
-> L60: **wxpath** is deterministic (read: not powered by LLMs). While we can't guarantee the network is stable, we can gua
+> L38: **wxpath** is a declarative web crawler where traversal is expressed directly in XPath. Instead of writing imperati
+> L77: ### RAG-Ready Output
+> L79: Extract clean, structured JSON hierarchies directly from the graph - feed your LLMs signal, not noise. Refer to Lan
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `b7f6ed69d05b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ae9d7e4c4141` · [字段定义](../../DATASET.md)*

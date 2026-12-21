@@ -2,9 +2,9 @@
 
 ⭐ 104 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
-**给 AI agent 动作加授权门禁的引擎：审查、人审、全审计**
+**为 AI agent 工具调用提供策略、人工审批与审计的授权引擎**
 
-位于 AI agent 与外部动作之间的授权引擎：动作执行前调用引擎，返回 allow/deny/human_review/compute 四种决定。机制包括分层管线（提示注入筛查、置信度门、YAML/Rego/Cedar 策略、风险模型、会话污染追踪）、绑定到具体调用的人工审批（Slack/Teams/PagerDuty 通知）以及哈希链签名的可验证审计日志。引擎自托管于本地或自有基础设施，单进程运行，状态存于 SQLite；自身只给建议不强制执行，需 agent 侧组件遵从决定。MIT 许可，官网另提供托管版。
+Lelu 是部署在 AI agent 与真实操作之间的开源授权引擎：agent 执行动作（退款、发邮件、删记录）前发起一次 HTTP 授权调用，返回 allow/deny/human_review/compute 四种决定，决定写入签名的哈希链审计日志。管道含提示注入筛查、置信度门控、YAML/Rego/Cedar 策略、风险模型与会话污染追踪，人工审批绑定具体调用，支持多审批人法定人数。引擎自托管（Go + SQLite，单进程），亦提供托管云版。README 明确限制：引擎只建议不自行强制执行，需 agent 侧组件遵守决定。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四种决定：allow/deny/human_review/compute
-- signed 哈希链审计日志，支持验证、重放、SIEM 导出
-- 人工审批绑定到具体调用，支持多审批人 quorum 与常设授权
-- 策略支持 YAML 角色、OPA/Rego、Cedar 与 CEL 参数条件
+- 每次动作前一次 HTTP 授权调用，返回 allow/deny/human_review/compute 四种决定
+- 签名哈希链审计日志，支持验证、按新策略重放、导出与 SIEM 流式输出
+- 分层管道：提示注入筛查、置信度门控、YAML/OPA/Cedar 策略、风险模型、会话污染追踪
+- 提供 MCP server/proxy、编码 agent 钩子及 TypeScript/Python/Go SDK
 
 ## 适用场景
 
-- 让 agent 执行退款、发邮件、删记录等敏感动作前经人工审批
-- 给编码 agent 加护栏：编辑测试放行，安装部署转人工审查
-- 将 agent 决策日志导出为合规审计证据
+- 在编码 agent 执行删除、部署等破坏性动作前拦截并转人工审批
+- 为企业 agent 的退款、发邮件等敏感操作加策略与审计
+- 在 MCP 工具调用前统一加 guardrails 并留存可验证证据
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI agent 安全/基础设施
 
 ## 证据(README 行号)
 
 > L5:  Authorization engine for AI agents.
 > L30: **Lelu is an open-source authorization engine that sits between your AI agent and the real world.** Before the agen
-> L90: Works with OpenAI, Anthropic, LangChain, LangGraph, CrewAI, Strands Agents, Vercel AI SDK and MCP.
+> L45: - **It advises; it does not enforce on its own.** Something on the agent's side must obey the decision. `lelu-mcp p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d2a0306c276b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `377b99fe94af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
 
-**本地优先的隐私个人 AI 工作台：聊天、记忆、可审计工具与 MCP**
+**本地优先、供应商中立的个人 AI 工作台，含聊天/记忆/工具审计**
 
-一个本地优先、提供商中立的个人 AI 工作空间，将项目、上下文、复核后的记忆、工具与可审计执行都归属于工作区而非单一模型服务商，用户可更换 AI 服务而项目状态保持自控。提供 Next.js 应用外壳（Chat/Memory/Repository/Projects/Settings）、FastAPI + SQLite 持久化、SSE 执行协议、允许清单式 MCP 网关与隔离的项目插件。当前为 v0.4.0 社区版，本地运行；云账户与计费功能未上线。无 API key 也可启动做无键评估，真实聊天需配置提供商。
+本地优先的个人 AI 工作层：项目、上下文、经审核的记忆、工具调用与可审计执行属于工作区而非模型供应商，可在 OpenAI、Anthropic、本地 Ollama 之间更换后端而不迁移项目状态。提供 Next.js 前端（Chat/Memory/Repository/Projects/Settings）、FastAPI+SQLite 后端、SSE 流式执行协议、MCP 网关与隔离项目插件，支持 Docker 与 Windows 源码部署及手机 PWA 安装。无 API key 也可安全启动并验证隐私边界。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- OpenAI、Anthropic 与可选本地 Ollama 适配器共用一个流式接口，含超时、取消与限流归一化
-- 允许清单式 MCP 网关，支持 HTTP 与固定命令别名的 stdio 连接器
-- 重启安全的会话历史与执行轨迹恢复，项目级过滤
-- 可安装的手机 PWA 外壳，GPT Live 经服务端 WebRTC 中转，密钥不进浏览器
+- OpenAI/Anthropic/Ollama 三种适配器共用一套流式接口
+- 带白名单的 MCP 网关与 JSON-RPC 参考服务器
+- 无 API key 的零成本启动路径与密钥脱敏验证
+- 可安装的手机 PWA 与 HTTPS 单用户访问门
 
 ## 适用场景
 
-- 本地自托管一个数据留存在自己机器上的 AI 工作台
-- 在不绑定单一模型服务商的情况下维护长期项目上下文与记忆
-- 通过 MCP 网关接入自定义工具并保留可审计执行轨迹
-- 无 API key 时先做零成本启动与隐私边界验证
+- 在本地托管一个可换模型供应商的个人 AI 工作区
+- 为长期项目维护上下文、记忆与可审计的工具执行记录
+- 在无付费 API key 的情况下评估隐私边界与持久化行为
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `374666ebb894` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `646ba840e232` · [字段定义](../../DATASET.md)*

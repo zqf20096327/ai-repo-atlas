@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
 
-**本地 MCP 服务器：让 AI 分析个人健康导出数据并标注证据等级**
+**本地优先的健康数据 MCP 服务器，供 AI 助手分析个人健康记录**
 
-本地运行的 MCP 服务器，读取 Apple Health、Garmin、Fitbit、Oura、WHOOP、Health Connect 等健康数据导出，存入本地 SQLite。每个分析结果附带来源溯源、覆盖缺口检查与 ClaimEvidence 证据等级；HRV 的 SDNN/RMSSD 不做混算，混用范围直接拒绝计算。提供 20 个工具，支持字段级脱敏与可选 SQLCipher 加密；可通过 LM Studio/Ollama 全本地推理，或接入 Claude Desktop/Cursor/Windsurf 云端助手。README 注明多数适配器仅经合成数据测试，仅 Fitbit 导入器经真实导出验证。
+本地运行的 Model Context Protocol 服务器，读取 Apple Health、Garmin、Fitbit、Oura、WHOOP、Health Connect 等个人健康导出数据，存入本地 SQLite，提供 20 个工具覆盖原始测量、纵向统计与数据健康检查。每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级（如 suggestive/supported），HRV 的 SDNN 与 RMSSD 统计不混用。通过 pip 安装，可搭配 LM Studio/Ollama 本地推理或 Claude Desktop/Cursor/Windsurf 云端客户端，支持 HEALTH_PRIVATE_FIELDS 字段级脱敏与可选 SQLCipher 加密。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每个分析结果携带来源溯源、缺口检查与 ClaimEvidence 证据等级
-- HRV 记录 SDNN/RMSSD 算法来源，混用范围拒绝计算（incompatible_statistics）
-- 支持 LM Studio/Ollama 全本地推理，或云端助手加 HEALTH_PRIVATE_FIELDS 字段脱敏
-- 自带 quantified-self-doctor 诊断工具验证依赖与数据库就绪
+- 每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级
+- 支持 Apple Health/Garmin/Fitbit/Oura/WHOOP/Health Connect 等多源导入，存入本地 SQLite
+- 0.12 版支持 launchd/systemd 定时自动同步 Oura 拉取与 Apple Health 推送
+- HRV 的 SDNN 与 RMSSD 不做转换，混合统计的范围分析会被拒绝
 
 ## 适用场景
 
-- 把多平台可穿戴设备健康导出汇总到一个本地数据库供 AI 查询
-- 让 AI 助手分析睡眠、心率、HRV 趋势但不被薄弱数据误导
-- 在不上传健康数据的前提下使用本地模型做推理
-- 对体重、情绪等敏感字段做 AI 端脱敏
+- 把可穿戴设备健康导出接到 Claude Desktop 等客户端做自然语言问答
+- 在纯本地环境用 LM Studio/Ollama 分析健康数据，数据不出本机
+- 对敏感健康指标做字段级脱敏后再交给云端 AI
+- 避免 AI 对稀疏样本的健康趋势做过度解读
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Evidence-aware AI access to your personal health data — local storage, deterministic analytics, and claim-tier cav
 > L5: A local-first Model Context Protocol (MCP) server for personal health exports (Apple Health, Health Auto Export, Gar
-> L170: Quantified Self MCP ships with 20 specialized tools spanning raw measurements, longitudinal statistics, and data h
+> L185: Quantified Self MCP ships with 20 specialized tools spanning raw measurements, longitudinal statistics, and data h
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ac34d302c80a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9218c4ecfc83` · [字段定义](../../DATASET.md)*

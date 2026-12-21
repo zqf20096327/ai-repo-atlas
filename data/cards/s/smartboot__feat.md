@@ -2,44 +2,44 @@
 
 ⭐ 68 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/smartboot/feat) · [官网](https://smartboot.tech/feat/) · 组织维护 · 中文 README
 
-**面向 Java 开发者的 Web 服务开发框架，含 AI 模块**
+**面向 Java 开发者与 AI 应用的轻量 HTTP/AI/云一体框架**
 
-Feat 是一个 Java Web 服务开发框架，定位介于 Vert.x 与 Spring Boot 之间，提供 Core、Cloud、AI 三个模块：Core 基于 smart-socket（Java AIO）实现网络通信，Cloud 提供注解式 Controller、RequestMapping 与 MyBatis、YAML 配置等集成。README 给出 Maven 依赖引入方式与 Hello World 示例，并列出与 Spring Boot、Vert.x 的启动时间、内存、吞吐、延迟对比表。许可方面：Feat Core 与 Feat AI 采用 Apache 2.0，Feat Cloud 采用赞助制许可，企业使用需获得许可。
+一个 Java 全栈框架，分 Core/AI/Cloud 三层，依赖方向 Core→AI→Cloud，各层可独立使用或组合。Core 基于 smart-socket AIO 提供 HTTP/1.0、HTTP/1.1、HTTP/2、WebSocket 与 SSE；AI 层提供模型集成、工具调用、Agent 与 MCP 接入；Cloud 层通过注解在编译期生成路由与 bean 装配，避免运行时注解扫描。运行需 JDK 8+ 与 Maven 3.6+，无 Servlet 容器依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三模块结构：Feat Core（AIO 网络通信）、Feat Cloud（注解式 Web 与持久层集成）、Feat AI
-- 依赖 smart-socket 与 fastjson2 等第三方库
-- 提供面向 AI 编码代理的规则文件与 llms.txt 机器可读文档入口
-- Core/AI 为 Apache 2.0，Cloud 为赞助制企业许可
+- Core 层支持 HTTP/1.0、HTTP/1.1、HTTP/2、WebSocket 与 SSE
+- AI 层提供模型集成、工具调用、Agent 与 MCP
+- Cloud 层编译期生成路由与 bean 装配，避免运行时注解扫描
+- 提供 AI coding guide 与 llms.txt 资源
 
 ## 适用场景
 
-- 用注解方式快速搭建 Java Web 服务
-- 替代传统框架构建低延迟、快启动的后端服务
-- 为 AI 编码代理提供框架使用规则辅助开发
+- 用 Java 构建轻量 HTTP 服务与 Web 应用
+- 在 Java 应用中接入大模型、工具调用与 Agent
+- 构建云原生/响应式异步服务
 
 ## 场景标签
 
- · 领域:软件开发/Web 框架
+`Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Somewhat like Vert.x, and somewhat like Spring Boot, Feat is a Java web service development framework.
-> L43:  Feat AI
-> L90: - **For AI coding agents**: Rules for Claude Code / Codex / Cursor, including the Spring habits that break Feat cod
+> L5:  A lightweight Java foundation for HTTP services and AI-native applications.
+> L22: - **AI** — Model integration, tool calling, agents and MCP for Java applications.
+> L23: - **Cloud** — Annotation-based application development with compile-time generated routes and regular bean wiring, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c0c5d66f1327` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `51f3ca5362a1` · [字段定义](../../DATASET.md)*

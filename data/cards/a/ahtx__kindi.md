@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ahtx/kindi) · [官网](https://amirhusain.com/software/kindi/) · 个人维护
 
-**在低成本 GPU 与 CPU 上运行本地 LLM 的推理引擎**
+**面向低成本 GPU/Arm/CPU 的本地 LLM 推理引擎**
 
-Kindi 是一个自研语言模型推理引擎，面向低成本硬件：支持 NVIDIA Kepler 至 RTX 50 系列显卡、AMD Radeon 780M/840M/8060S、Intel Arc、x86-64 CPU 与 Apple silicon。运行 Bonsai 三值模型、DeepSeek-V4.1-Flash、Qwen3.6/3.8、Nemotron Lightning 等模型，提供 OpenAI 兼容服务器，含 prompt 缓存、工具调用、思考模式、投机解码与 MTP head。通过 curl/PowerShell 脚本安装，Windows 走 WSL2。许可证为 AGPL-3.0，另提供商业许可。
+Kindi 是一个自研的语言模型推理引擎，定位为在低成本显卡上运行本地 LLM：支持 NVIDIA Kepler 到 RTX 50 系列、AMD Radeon 部分型号、Intel Arc、x86-64 CPU，并提供 OpenAI 兼容服务器（含 prompt cache、tool calls、thinking mode、推测解码）。模型保留在磁盘/内存的专家卸载机制可让 35B 级 MoE 模型在 8–12 GB 显存卡上运行。以 AGPL-3.0 许可发布，另提供商业许可；README 以大量同卡同文件对照 llama.cpp 的实测数据为主要内容。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Kindi 是一个自研语言模型推理引擎，面向低成本硬件：支持 N
 
 ## 能力要点
 
-- 支持 1 GB 显存的 Quadro K420 至 RTX 50 系列、Radeon 780M/8060S 与无 AVX 的 CPU
-- OpenAI 兼容服务器：prompt 缓存、工具调用、thinking mode、投机解码、Responses API
-- 精确路径下输出与 llama.cpp 同一模型文件逐 token 一致（kindi verify 校验）
-- 含 LoRA 适配器、结构化输出、chat 会话保存等实验性能力
+- OpenAI 兼容服务器，支持 prompt cache、tool calls、thinking mode 与推测解码
+- 支持 NVIDIA Kepler（1 GB Quadro K420）至 RTX 50、AMD Radeon 780M/840M/8060S 与 x86-64 CPU
+- 专家保留在 RAM/磁盘的卸载机制，使 MoE 模型可在小显存卡运行
+- exact head 路径下输出与 llama.cpp 逐 token 一致
 
 ## 适用场景
 
-- 在老旧或低显存显卡上本地运行大模型推理
-- 在没有 GPU 的 x86 服务器上跑 MoE 模型
-- 需要 OpenAI 兼容接口的本地推理服务
-- 在 AMD Radeon 核显/独显上运行三值 Bonsai 模型
+- 在 8–12 GB 显存的旧显卡上运行 35B 级 MoE 模型
+- 为本地部署提供 OpenAI 兼容的推理 API 服务
+- 在无独立显卡的 CPU 上运行量化模型
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Kindi 是一个自研语言模型推理引擎，面向低成本硬件：支持 N
 
 ## 证据(README 行号)
 
-> L15: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
-> L19: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
-> L179: Linux x86-64:
+> L17: Kindi is a custom inference engine for language models on low-cost GPUs. It runs Prism ML's ternary
+> L21: supports AMD Radeon 780M, 840M and 8060S graphics, and x86-64 CPUs. The OpenAI-compatible server has a prompt
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `74c94ac6b6d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4c986e3f46cf` · [字段定义](../../DATASET.md)*

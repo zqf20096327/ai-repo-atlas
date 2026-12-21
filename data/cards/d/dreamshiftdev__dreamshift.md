@@ -2,9 +2,9 @@
 
 ⭐ 264 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
-**自托管后台 AI agent 平台：任务托管到完成，只回报需人处理的事项**
+**自托管后台 AI agent 运行环境：让代理完成任务后只回报需人工处理的部分**
 
-将每段对话作为真实 agent 会话在用户自己的电脑或服务器后台运行（可承载 Claude Code、Codex、Antigravity 或自选模型），会话停止时由编排器决定继续、代答或以卡片形式请示用户，结果汇总到 Web、桌面、手机与 WhatsApp 的统一列表。登录凭据经密码管理器按指纹/人脸审批交付，agent 不接触明文密钥；支持定时任务、长期运行的 Bots 与多用户团队共享服务器。服务器需 Ubuntu 24.04，数据留在本地，无遥测。
+Dreamshift（前身 Taskdesk）把每个聊天作为后台 agent 会话运行，引擎可选 Claude Code、Codex、Antigravity 或任意模型；agent 以用户的真实登录、密码管理器与 MCP 连接器执行任务，会话中断时由编排器决定继续、自行作答或以卡片形式向用户提问。提供 Web、桌面（macOS/Windows/Linux）、iOS 与 Android 客户端，支持自建 Ubuntu 服务器、定时任务、Bots 与多人共享。MIT 许可，自带模型账号，无遥测。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 后台持续运行的 agent 会话，编排器在每次停止时决定继续/代答/请示
-- 凭据经密码管理器（1Password/Bitwarden/KeePassXC）按次审批，agent 不见密钥
-- 多引擎可切换：Claude Code、Codex、Antigravity、OpenRouter、Ollama、LM Studio
-- 跨 macOS/Linux/Windows/iOS/Android/Web 的客户端与多用户服务器模式
+- 每个聊天作为后台 agent 会话持续运行，编排器在中断后决定继续/作答/询问用户
+- 登录与支付凭据来自密码管理器（1Password/Bitwarden/KeePassXC），agent 不接触密钥
+- 多引擎可切换：Claude Code、Codex、Antigravity、OpenRouter、Ollama、LM Studio，配额耗尽自动切换
+- 支持 Web/桌面/iOS/Android 多端与多人团队共享服务器
 
 ## 适用场景
 
-- 出门合上电脑后让 agent 继续跑完长任务，回来只在手机上审批关键决策
-- 在自有服务器上全天候运行定时检查与长期 Bots
-- 团队共用一台服务器，各自用独立账号与密钥跑 agent
+- 让 agent 挂机持续执行长任务，完成后再查看结果
+- 通过密码管理器与逐次批准控制 agent 对账号和支付的操作
+- 在自有服务器上 24 小时运行定时聊天与 Bots
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3d4c8942e37e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dea314858c3d` · [字段定义](../../DATASET.md)*

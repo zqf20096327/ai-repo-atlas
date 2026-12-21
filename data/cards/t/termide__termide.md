@@ -1,10 +1,10 @@
 # termide/termide
 
-⭐ 202 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 组织维护
+⭐ 202 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/termide/termide) · [官网](https://termide.github.io) · 个人维护
 
-**面向桌面与服务器的多合一终端工作台，内置编码 agent**
+**面向桌面与服务器用户的终端一体化工作区，内置编码 agent**
 
-单一静态 Rust 二进制提供的 TUI 工作台，集代码编辑器（LSP、调试器、十六进制编辑）、双面板文件管理器（SFTP/FTP/SMB/NFSv3）、终端、git 面板、数据库查看器与编码 agent。agent 支持任意 OpenAI 或 Anthropic 兼容端点，可按工具调用授权、使用本地模型，所有系统提示词为可读可覆盖的文件；未配置模型时其余功能照常工作。支持 SSH 断连后保持会话的 detached 实例。
+用 Rust 编写的单一静态二进制 TUI 应用，集成带 LSP 的代码编辑器、双栏文件管理器（SFTP/FTP/FTPS/SMB/NFSv3）、终端、git 面板、数据库查看器与编码 agent。Agent 部分默认关闭，需自行配置任意 OpenAI/Anthropic 兼容端点，每次工具调用需授权，支持 MCP 服务器、子代理与 headless 模式。通过 --detached 在 SSH 断开后保持工作区运行。无遥测、无运行时依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 编辑器、文件管理器、终端、git、数据库查看器与编码 agent 集成于单一 TUI 二进制
-- 编码 agent 支持任意 OpenAI/Anthropic 兼容端点，含本地模型，代码不出本机
-- 每个工具调用授权、检查点回滚、子代理并行、可通过 Agent Client Protocol 运行外部 agent
-- SFTP/FTP/FTPS/SMB/NFSv3 纯 Rust 实现与加密密码保管库
+- 编辑器支持 23 种语言语法高亮、LSP 补全/跳转/重构与 DAP 调试
+- 双栏文件管理器，远程文件系统经 SFTP/FTP/FTPS/SMB/NFSv3 访问
+- 内置编码 agent：任意 OpenAI/Anthropic 兼容端点、MCP 服务器、子代理并行
+- 一个静态二进制，覆盖 Linux/macOS/Windows/Termux，无运行时依赖
 
 ## 适用场景
 
-- 在服务器上通过 SSH 用一个二进制完成编辑、文件传输与 git 操作
-- 用本地模型让 agent 修改代码且代码不出机器
-- 断线后恢复 SSH 上运行的编辑器与任务
-- 在一个界面里查看 SQLite/PostgreSQL/MySQL 数据
+- 在 SSH 服务器上保持编辑器、shell 与任务跨断连运行
+- 在终端里一站式完成编辑、文件传输、git 操作与数据库查看
+- 配置本地模型端点后让 agent 在本机改代码，代码不出机器
+- 用 --prompt --output json 在脚本与 CI 中跑 headless agent
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L9: An all-in-one terminal workspace for your workstation and your servers: code editor with LSP, dual-pane file manager
+> L33: |Built-in Coding Agent (local or hosted models)|✓|✗|plugin|✗|✗|
 > L121: **Do I have to use the AI agent?** No. No provider or model is set by default, so the agent does nothing and sends
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5113cdefc48b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5312c9d10b0a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 190 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DareDev256/fcp-mcp-server) · [官网](https://pypi.org/project/fcp-mcp-server/) · 个人维护
 
-**连接 Claude 与 Final Cut Pro 的 MCP 服务器，读写时间线**
+**让 Claude 读写 Final Cut Pro 时间线的 MCP 服务器**
 
-一个 MCP 服务器，通过 FCPXML 读写让 Claude 这类 MCP 客户端查看、编辑并生成 Final Cut Pro 时间线，无需插件。提供 15 组工具共 111 种操作：静音检测剪辑、标记、转录编辑、粗剪、关键帧与变速、跨 NLE 导出及推送到运行中的 FCP。每次写入有 sha256 日志且可撤销，生成采用报价-确认机制并设每次调用上限，附带安全测试与沙箱写入。依赖 Python 3.10+ 与 macOS 上的 Final Cut Pro。
+连接 Claude 与 Final Cut Pro 的 MCP 服务器，读取和写入 FCPXML 文件，无需插件。提供 15 组工具、111 项操作：剪切、分割、静音去除、从转写与节拍生成标记、粗剪、关键帧、转写编辑及推送到运行中的 Final Cut Pro。每次写入有 sha256 日志并可撤销，生成采用先报价后确认的每调用上限机制，含 195 项对抗输入安全测试。支持 Claude Code、Claude Desktop、Codex 等多种 MCP 客户端接入。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 15 组工具、111 种操作的 FCPXML 读取/编辑/生成
-- 每次写入带 sha256 日志、可撤销，生成需 quote-then-confirm 确认
-- preview.look 从源媒体读取剪辑点前后帧供模型自查
-- find_footage 按拍摄日只读列出磁盘上的视频与照片
+- 读取/写入 FCPXML，15 组工具、111 项操作
+- 每次写入带 sha256 日志并可撤销，生成先报价后确认
+- 剪点预览以帧图内联返回，供 Claude 自检剪切结果
+- find_footage 按拍摄日列出磁盘上的视频与照片
 
 ## 适用场景
 
-- 用一句自然语言让 Claude 剪掉静音、批量加标记
-- 从素材快速生成粗剪并推送到运行中的 Final Cut Pro
-- 从转录文本生成章节标记、编辑字幕级转录
-- 团队通过 .mcp.json 共享同一套剪辑工具配置
+- 通过对话指令剪辑 Final Cut Pro 时间线
+- 从转写文本批量添加章节标记
+- 检查素材盘上按拍摄日整理的文件
+- 跨 NLE 导出并推送到 Final Cut Pro
 
 ## 场景标签
 
- · 领域:音视频创作/开发者工具
+ · 领域:视频剪辑/AI 开发者工具
 
 ## 证据(README 行号)
 
-> L3: # AI tools for Final Cut Pro: fcp-mcp-server
 > L16: claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
-> L230: - **Python 3.10+** · **Final Cut Pro for Mac 10.4+** (FCPXML 1.8+; the iPad app has no FCPXML path) · **Claude Des
+> L68: **Cut it.** 15 grouped tools, 111 operations: trims, splits, silence removal,
+> L253: - **Python 3.10+** · **Final Cut Pro for Mac 10.4+** (FCPXML 1.8+; the iPad app has no FCPXML path) · **Claude Des
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `60bd7962da89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f38d227ea992` · [字段定义](../../DATASET.md)*

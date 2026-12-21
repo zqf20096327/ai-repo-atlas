@@ -2,9 +2,9 @@
 
 ⭐ 6,107 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/pytorch/torchtitan) · 组织维护
 
-**供研究者用 PyTorch 原生方案大规模预训练与后训练生成式 AI 模型**
+**PyTorch 原生的大规模生成式 AI 模型训练平台**
 
-PyTorch 官方的原生大规模训练平台，以单一可读代码库覆盖预训练、SFT 到强化学习（TitanRL）。核心机制是通过 DeviceMesh/DTensor 将 FSDP2、张量、流水线、上下文、专家并行组合成 N-D 布局，无需改写模型；训练与 vLLM 生成共享同一模型定义，支持 batch-invariant 位级可复现模式。安装需 PyTorch nightly（Python 3.11+），稳定版发布于 PyPI/conda-forge，支持 Slurm 多节点。
+torchtitan 是 PyTorch 官方维护的大规模训练代码库，覆盖从预训练到监督微调再到强化学习的完整流程。核心机制是可组合并行：模型声明分片方式后，FSDP2、张量并行、流水线并行、上下文并行与专家并行通过 DeviceMesh 与 DTensor 组合为 N-D 布局。训练以 Python recipe 形式配置，通过 module/config 选择；TitanRL 在训练器与 vLLM 生成端复用同一模型定义，支持批不变模式。需 PyTorch nightly，建议从源码安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ PyTorch 官方的原生大规模训练平台，以单一可读代码库覆盖预
 
 ## 能力要点
 
-- 可组合并行：FSDP2/TP/PP/CP/EP 经 DeviceMesh 与 DTensor 叠加为 N-D 布局
-- 预训练到 RL 一套栈：TitanRL 复用模型定义与 kernel，trainer 与 vLLM 共享
-- 支持 MXFP8/NVFP4 低精度、Dist-MoE、CUDA graphs 等技术
-- 报告最高 512 GPU 规模的性能并验证收敛
+- FSDP2/TP/PP/CP/EP 通过 DeviceMesh 与 DTensor 组合为 N-D 并行布局
+- 预训练、SFT、LoRA 与 TitanRL 强化学习在同一代码栈内
+- 支持 MXFP8/NVFP4 低精度训练、分布式 checkpointing 与异步保存
+- 内置 TensorBoard/W&B 指标、性能剖析与 Fake-backend 单卡干跑
 
 ## 适用场景
 
-- 在多 GPU/多节点集群上预训练 Llama、Qwen、DeepSeek 等开源模型
-- 对 chat 数据做 SFT 或 LoRA 微调
-- 用 GRPO/DAPO 损失运行 RL 后训练流程
-- 研究并行策略组合与训练数值可复现性
+- 在多 GPU/多节点上预训练 Llama、Qwen、DeepSeek 等开源模型
+- 对开源权重做 SFT 或 LoRA 微调
+- 用 TitanRL 跑 GRPO/DAPO 后训练并保证训练与生成数值一致
+- 研究和修改分布式并行策略的可读参考实现
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ PyTorch 官方的原生大规模训练平台，以单一可读代码库覆盖预
 
 ## 证据(README 行号)
 
+> L3: **A PyTorch-native platform for pretraining and post-training generative AI models at scale**
 > L14: `torchtitan` is a clean-room, PyTorch-native implementation of large-scale
 > L16: supervised fine-tuning to reinforcement learning, composing FSDP, tensor,
-> L23: - **Pretraining to RL in one stack.** TitanRL runs the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0a23dc2b327e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fd66ad0781b6` · [字段定义](../../DATASET.md)*

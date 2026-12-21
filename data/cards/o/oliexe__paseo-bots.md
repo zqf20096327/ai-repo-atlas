@@ -1,10 +1,10 @@
 # oliexe/paseo-bots
 
-⭐ 101 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
+⭐ 101 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护 · 中文 README
 
-**Paseo 的机器人插件：配置个人 AI 代理聊天与定时任务**
+**Paseo 的机器人插件：为个人配置带记忆与例程的 AI 机器人**
 
-为 Paseo 应用提供多机器人功能：每个机器人可配置指令、模型、记忆（MEMORY.md）、技能与工具；支持 cron 定时例程、本地 webhook、由 Chief of Staff 统筹的机器人团队、从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器，以及接入 Composio 目录的应用（Gmail、Slack、Notion 等）。需宿主机安装 Paseo 0.18.0+ 且已配置 agent provider；通过 paseo plugin install 安装 npm 发布版或本地仓库检出。
+为 Paseo 平台提供的插件，在应用内添加五个机器人：每个机器人可配置指令、模型、权限、头像，并维护 MEMORY.md 记忆与每日聊天日志。支持 cron/webhook 例程调度、由 Chief of Staff 分派任务的机器人团队、从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器、接入 Composio 目录中的应用。安装要求主机运行 Paseo 0.18.0+ 且已配置 agent provider，通过 paseo plugin install 或 npm 发布版安装。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 机器人支持指令、模型、记忆与每日日志，/learn 可将任务总结为技能
-- Routines 支持 cron、固定间隔、一次性运行与本地 webhook 触发
-- 团队模式由 Chief of Staff 接收请求并分派给其他机器人
-- MCP 服务器可从 Claude Code、Claude Desktop 或 Cursor 导入
+- 每个机器人独立维护 MEMORY.md 记忆与每日日志
+- Cron/间隔/一次性/webhook 例程调度与运行历史管理
+- 机器人团队由 Chief of Staff 接收请求并分派
+- 从 GitHub 导入技能，/learn 将任务写为技能
 
 ## 适用场景
 
-- 在 Paseo 中创建负责邮件分拣或调研的常驻机器人
-- 用定时例程按计划自动运行机器人任务并汇总结果
-- 把多个机器人组成团队，由主管机器人分派工作
+- 给机器人设定指令让它处理邮件分类或研究任务
+- 用例程定时跑提示词并把结果汇总到一处
+- 组一个多机器人团队让负责人分派子任务
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` `多智能体` · 领域:Agent 开发
+`聊天机器人` `Agent 记忆` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
+> L11: |**Bots**|Instructions, provider and model, host, approval mode and an avatar. Start blank or from a role such as E
 > L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d3d04fd74d69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5b77b1a1bc94` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 139 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · 个人维护 · 中文 README
 
-**面向安全研究的本地自主推理与调查 Agent 框架**
+**本地优先的安全研究自主推理 agent：从探索到证据报告**
 
-ARIA-X 是一个面向本地及隔离实验环境的安全研究 Agent 引擎，将自主推理、受控工具执行与证据管理整合为可复盘的工作流：Planner 生成意图、Worker 调用工具收集事实，全程记录于 SQLite 状态图，最终产出 report.md/html 与 findings.json。运行仅需 CPython 3.11+ 标准库，零第三方依赖；通过 Scope 白名单、命令策略与分级审批门控制高风险操作，并内置离线演示靶场与本地 Web 控制台。定位为验证与证据收集，不打包漏洞利用载荷。
+基于 Python 3.11+ 标准库、零第三方依赖的安全研究 agent 引擎，融合 Cairn 的状态黑板、ARTEX 的编排图谱与 PentAGI 的执行模型。运行主循环为 bootstrap→reason→dispatch→worker→persist→report，Planner 生成意图、Worker 调用工具验证，全程记录于 SQLite 15 表状态图。通过 Scope 白名单、命令策略、审批门与四维预算（时间/LLM 调用/Token/工具调用）控制执行边界，每次运行产出 report.md/html 与 findings.json。作者声明仅限本地隔离实验环境学习与研究，严禁真实攻击。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ ARIA-X 是一个面向本地及隔离实验环境的安全研究 Agent 引擎，
 
 ## 能力要点
 
-- 零第三方依赖，仅需 CPython 3.11+ 标准库即可运行
-- 31 个内置工具经 ToolRegistry 统一执行 Scope 校验与审批门拦截
-- Fact/Intent/Finding 黑板与 15 表 SQLite 状态图，报告从持久化证据图生成
-- 离线 demo 无需 API Key 即可跑通完整流程
+- 纯标准库零依赖，离线 demo 无需 API Key 与网络
+- OpenAI 兼容接口与 Anthropic 多模型路由，支持按角色覆盖模型
+- Scope 白名单 + 审批门 + 四维预算护栏的受控执行
+- 31 个内置工具与 SQLite 15 表状态图、证据哈希审计
 
 ## 适用场景
 
-- 在本地隔离靶场开展可审计的安全验证与调查
-- 对接 OpenAI 兼容模型接口驱动多角色 Agent 探索
-- 导入 nmap/nuclei/ffuf 扫描结果并生成证据链报告
-- 通过本地 Web 控制台查看执行轨迹并处理高风险审批
+- 在本地隔离靶场中跑通自主调查到报告的全流程
+- 为安全研究工作流接入多模型路由与断点续跑
+- 解析 nmap/nuclei/ffuf 扫描结果并生成证据报告
 
 ## 场景标签
 
-`Agent 框架` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L22: **ARIA-X 将自主推理、受控工具执行与证据管理整合为一套可复盘的安全研究工作流。** 面向本地及隔离实验环境，基于 Python 标准库构建，支持离线运行，并把每一步探索记录为可追溯的状态与证据。
-> L73: - **多模型无缝接入**：原生支持 OpenAI 兼容接口（DeepSeek、vLLM、Ollama、OpenRouter 等）与 Anthropic，同时提供 `mock` 与 `scenario` 两种确定性测试替身。
-> L259: - **模型推理与证据相结合**：模型负责提出探索方向，工具输出与记录的证据支撑发现；复杂结论仍需研究者核验。
+> L32: **ARIA-X 将自主推理、受控工具执行与证据管理整合为一套可复盘的安全研究工作流。** 面向本地及隔离实验环境，基于 Python 标准库构建，支持离线运行，并把每一步探索记录为可追溯的状态与证据。
+> L41: > Planner 负责生成研究意图，Worker 负责验证并收集证据；`Fact / Intent / Finding` 黑板与持久化图谱记录整个过程。`Scope`、执行预算、命令策略与审批门贯穿工具调用，最终形成可追溯的发现
+> L72: - **多模型路由与确定性测试替身**：原生支持 OpenAI 兼容接口（DeepSeek、GLM、MiniMax、vLLM、Ollama、OpenRouter 等）与 Anthropic，支持按角色覆盖模型（`[llm.role
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `6328f51fdd5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2b6d5c5c79a9` · [字段定义](../../DATASET.md)*

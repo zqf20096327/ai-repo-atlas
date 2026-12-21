@@ -2,9 +2,9 @@
 
 ⭐ 184 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
-**Rust 编写的 AI 友好 HTTP/HTTPS 代理服务器，供开发者抓包调试**
+**面向开发者的 AI 友好代理服务器：抓包、改写规则与 Agent 管理**
 
-用 Rust（Tokio + Hyper）实现的本地代理服务器，支持 HTTP/1.1、HTTP/2、HTTP/3、HTTPS、SOCKS5、WebSocket、SSE、gRPC 协议，提供 TLS 拦截（CA 证书动态签发）、规则引擎（路由/改写/Mock/限速）、基于 QuickJS 的脚本沙箱、流量查看与请求重放，并内置 Web UI 管理。与 AI 的集成方式：提供 `bifrost install-skill` 安装 Agent Skills，以及 ASR Daily Agent 流水线，可将日报任务交给 Codex、Claude Code 等外部 CLI Runner 执行。提供 CLI 与 macOS/Windows 桌面应用两种形态。
+用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来源于 Whistle，基于 Tokio + Hyper。提供请求拦截、TLS 拦截（CA 动态签发）、规则引擎（改写/注入/Mock/脚本）、流量查看与请求重放，内置 Web UI 管理界面。面向做接口调试与流量分析的开发者，提供类 Postman 的请求管理与验证能力，并支持安装 Agent Skill 供 Coding Agent 自主管理，以及桌面 App（macOS/Windows）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多协议代理与 TLS 拦截（CA 证书生成、按域名签发）
-- 规则引擎支持路由、改写、Mock、断点暂停编辑
-- 基于 QuickJS 的脚本沙箱与请求重放
-- 通过 Agent Skills 与外部 CLI Runner（Codex/Claude Code）集成
+- 多协议支持：HTTP/1.1、HTTP/2、HTTP/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5 等
+- TLS 拦截：CA 证书生成、按域名动态签发、按规则选择拦截/透传
+- 规则引擎与 QuickJS 脚本沙箱，支持断点编辑请求/响应
+- bifrost install-skill 安装 AI skills，支持 Codex/Claude Code 等 CLI Runner
 
 ## 适用场景
 
-- 抓包查看和修改本地或移动端设备的 HTTP/HTTPS 流量
-- 用规则 Mock 接口响应、调试上游服务
-- 通过 Agent Skills 让 Coding Agent 自主管理代理配置
+- 抓包调试移动端和浏览器的 HTTPS 流量
+- 用规则对接口做 Mock、改写和请求重放
+- 让 Coding Agent 通过 skills 自主管理代理配置
 
 ## 场景标签
 
- · 领域:网络工具/开发调试
+ · 领域:开发工具/网络代理
 
 ## 证据(README 行号)
 
 > L14: Bifrost 是一个用 Rust 编写的高性能，AI 友好的代理服务器，灵感来源于 Whistle。它提供请求拦截、规则修改、TLS 拦截、脚本扩展、流量查看、请求重放以及 Web UI 管理能力。
-> L82: ## 和AI集成
-> L85: bifrost install-skill -y
+> L87: bifrost install-skill -y
+> L102: - 高性能代理内核：基于 Tokio + Hyper，支持高并发与连接复用
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b498159e64f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `97a48123e56c` · [字段定义](../../DATASET.md)*

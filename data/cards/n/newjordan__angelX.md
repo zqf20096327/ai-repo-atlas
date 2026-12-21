@@ -2,16 +2,16 @@
 
 ⭐ 56 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/newjordan/angelX) · [官网](https://angelx.dev) · 个人维护
 
-**面向编码与研究 agent 的 Rust 终端驾驶舱，主打本地模型**
+**给开发者的 Rust 终端 agent 运行框架，接入本地与 API 模型**
 
-用 Rust 编写的终端应用，将本地开源模型接入编码与研究 agent 工作流。提供本地运行时自动探测（/setup）、OpenAI/Anthropic 兼容线路的原生实现、会话中途热切换模型、KV/提示缓存保留、V8 内嵌运行时执行批量仓库查询，以及 /loop 自主循环与测试验证回执。安装脚本支持 Linux x86_64/arm64 与 Apple silicon macOS，也可从源码构建；核心体积约 43–69 MB，含内置 GPU 终端 glass，Delve 副本为可选组件。
+Rust 编写的终端工具，定位为编码与研究 agent 的 harness/cockpit：通过 /setup 自动探测本地推理服务，用 /model、/think 在会话中切换模型；原生 Rust 线路层支持 OpenAI Responses API、Chat Completions 与 Anthropic Messages API。提供主题化 GPU 终端界面、跨会话记忆（Atlas）、Cartridge 扩展机制与 /loop 自主循环及每轮回执输出。安装脚本覆盖 Linux x86_64/arm64 与 Apple silicon；核心约 43–69 MB，可选加装 Delve 模块。面向在仓库中运行 agent 的开发与研究人员。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- /setup 自动探测 vLLM、llama.cpp、Ollama、LM Studio、SGLang 本地服务器
-- 原生实现 OpenAI Responses/Chat Completions 与 Anthropic Messages API，无需第三方代理
-- V8 内嵌运行时（code_mode）在进程内执行循环与批量仓库查询
-- /loop 自主运行并受时间、迭代与 token 上限约束，每轮输出验证回执
+- /setup 自动探测 vLLM、llama.cpp、Ollama、LM Studio、SGLang 本地服务
+- 原生支持 OpenAI Responses API、Chat Completions 与 Anthropic Messages API
+- 支持 /loop 自主循环、/goal 验收检查与每轮回执输出
+- 附带 glass GPU 终端与可插拔 Cartridge 扩展机制
 
 ## 适用场景
 
-- 在本地 vLLM/Ollama 服务器上运行编码 agent 修改仓库代码
-- 在同一会话中热切换云端 API 与本地模型
-- 运行长时自主循环并输出带时限与验证的执行回执
+- 在终端里用本地模型对代码库执行编码任务
+- 接入多家 API 提供方或本地服务器运行研究 agent
+- 在同一会话中组合本地与云端模型（/moa formations）
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L6:  The open-source Rust terminal cockpit for coding and research agents — built to unlock local models and outperform 
 > L37: - **Local models first:** `/setup` auto-detects **`vLLM`**, **`llama.cpp`**, **`Ollama`**, **`LM Studio`**, and **`
-> L116: **Works with any model in the world** — OAuth where approved/supported (ChatGPT & Grok plans), any API key or Open
+> L118: - **Native Rust wire layer:** Speaks **OpenAI Responses API** (persistent WebSocket `responses_websockets` with Pi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `950d1227535e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a056b44245e` · [字段定义](../../DATASET.md)*

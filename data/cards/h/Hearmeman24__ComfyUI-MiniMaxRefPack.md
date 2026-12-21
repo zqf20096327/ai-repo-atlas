@@ -2,15 +2,15 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
 
-**为 ComfyUI 的 MiniMax H3 参考图生视频管理素材并自动写提示词**
+**ComfyUI 节点包：管理 MiniMax H3 参考素材并自动写提示词**
 
-一个 ComfyUI 自定义节点包，包含 Reference Manager 与 Image References Manager 两个节点：通过节点内 UI 上传图片、视频、音频参考，输出固定数量的接口一次性接入 MiniMax H3 参考生视频/图像编辑节点，并保存可跨安装迁移的 JSON 配置。提示词生成提供三种路径：OpenRouter 托管多模态模型、本机任意 OpenAI 兼容服务器（带本地端口自动扫描）、或直接透传用户文本。目标用户是使用 ComfyUI 搭建 MiniMax H3 工作流的创作者；依赖已安装的 ComfyUI 与相应模型。
+面向 ComfyUI 用户的 MiniMax H3 Reference-to-Video 配套节点包。节点自带上传 UI 管理图像、视频、音频参考素材，20 个输出一次性接入核心节点，无需 loader 节点连线；内置 VLM 自动提示词功能，按 MiniMax H3 要求的六段格式生成 prompt，支持 openrouter、本地 OpenAI 兼容服务器、纯透传三种 prompt_provider。提供配置导出/导入实现跨安装迁移，附带 debug 输出展示完整请求，另含 MiniMax H3 Image 编辑版参考管理节点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 节点内上传参考素材，20 个输出一次接线，替换素材无需改图结构
-- 三种提示词来源：openrouter / 本地 OpenAI 兼容服务器 / 文本直通
-- Local LLM 按钮扫描本机常用端口并自动填入 URL 与模型 id（仅回环）
-- 配置导出/导入 JSON，并区分视频与图像两类节点配置
+- 节点内上传/预览/管理参考素材，20 个输出一次接线
+- VLM 自动按六段格式生成 MiniMax H3 提示词
+- Local LLM 按钮扫描本机 1234/11434/8080/8000 等端口自动填配置
+- 配置导出为 JSON，可在任意安装/容器间恢复
 
 ## 适用场景
 
-- 在 ComfyUI 里用参考图/视频/音频做 MiniMax H3 生视频
-- 不想手动写六段式提示词，让多模态模型代写
-- 在多个 ComfyUI 安装或 Runpod 实例间迁移工作流配置
-- 本机跑 Ollama/LM Studio 等本地模型生成提示词，素材不出机器
+- 在 ComfyUI 中使用 MiniMax H3 生成参考引导视频
+- 本地部署多模态模型自动撰写视频提示词且素材不出本机
+- 跨机器迁移完整的 MiniMax 参考工作流配置
 
 ## 场景标签
 
-`视频生成` `图像生成` · 领域:内容生成
+`视频生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: One node that manages every reference for **MiniMax H3 Reference to Video**, writes the prompt for you, and saves th
-> L13: - **Auto prompting.** A multimodal model looks at your references, reads your direction text, and writes a full Min
+> L7: One node that manages every reference for **MiniMax H3 Reference to Video**, writes the prompt for you, and saves th
+> L17: - **Auto prompting.** A multimodal model looks at your references, reads your direction text, and writes a full Min
+> L18: - **Run it on your own machine.** `prompt_provider: local` points the prompt writer at any OpenAI-compatible server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4cac58654788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `be852d823a17` · [字段定义](../../DATASET.md)*

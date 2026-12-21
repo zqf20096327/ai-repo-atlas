@@ -2,9 +2,9 @@
 
 ⭐ 100,248 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**本地 AI 网关，聚合免费模型与多账号额度**
+**本地 AI 路由网关：让多工具免费共用各家模型额度**
 
-OFM 是一个本地模型路由网关与 DSH 插件：复用各客户端登录态、免费车道与自有 API Key，把多个模型渠道汇入统一清单，经兼容 OpenAI/Anthropic 的本地线协议供本机其他工具共用。提供多账号路由、降级链、签到与用量看板、插件中心，桌面版含运行时开箱即用。免费额度由上游单方面提供，可能限流或下线，EAC 渠道需 GitHub 登录并 Star 核验。
+OFM 是一个本地网关加 Agent 客户端，可在本机管理模型与账号、统一用量报表，并通过兼容 OpenAI 的 API 让多个本地工具共用同一套配置。接入免费车道（OpenCode 免密网关、Kilo 公共网关）、11 个账号渠道、EAC 通道（需 GitHub 登录并 Star）与自有 Key 的聚合渠道；本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议，支持多账号路由、签到、路由链自动降级、token 压缩与用量看板。以 Windows/macOS 桌面包、DSH 插件或独立本地服务形式运行。
 
 ## 筛选速览
 
@@ -27,16 +27,17 @@ OFM 是一个本地模型路由网关与 DSH 插件：复用各客户端登录�
 
 ## 能力要点
 
-- 本地网关提供 Chat Completions、Responses 与 Anthropic Messages 三种线协议
-- 十一个账号渠道与 76 家提供商聚合接入
-- 多模型降级链 combo 与 reasoning_effort 档位下发
-- EAC 渠道经 GitHub 授权与 Star 核验解锁
+- 本地网关提供 Chat Completions、Responses、Anthropic Messages 三种线协议
+- 免费车道直连 OpenCode/Kilo 免密网关，无需账号或 Key
+- 多模型路由链自动降级与 11 个账号渠道统一管理
+- token 用量看板：热力图、速度、首字延迟、缓存命中率
 
 ## 适用场景
 
-- 为本地多个开发工具统一提供模型 API
-- 复用已有账号的额度而无需重复购买 Key
-- 用用量看板追踪 Token 消耗与请求成功率
+- 不注册账号直接在本机使用免费模型对话
+- 让本地多个开发工具共用同一套模型配置与 Key
+- 统一管理多平台账号的签到、余额与请求报表
+- 在本地部署开源对话/TTS/生图/视频模型
 
 ## 场景标签
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `08b80f2946ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0c025e4b739d` · [字段定义](../../DATASET.md)*

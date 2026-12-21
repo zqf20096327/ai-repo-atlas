@@ -2,9 +2,9 @@
 
 ⭐ 77 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/antonellof/frink) · [官网](https://www.fratepietro.com/2026/frink-rust-alternative-to-llama-cpp/) · 个人维护
 
-**纯 Rust 的 GGUF 本地 LLM 推理引擎，含 OpenAI 兼容服务**
+**给本地运行 GGUF 模型的开发者提供纯 Rust 推理引擎与兼容服务器**
 
-Frink 以纯 Rust 实现 GGUF 模型加载、量化内核、注意力与专家路由，支持稠密与 MoE 模型，运行于 CPU、Apple Metal 或 CUDA。提供单二进制 CLI（download/bench/quantize/gguf-split 等）、OpenAI/Anthropic 兼容服务器（连续批处理、KV 共享、推测解码、结构化输出、工具调用解析）、嵌入与重排，以及 Web UI（Frink Studio）与 Rust 库（frink-inference）。面向需要在自有硬件上运行 GGUF 模型的开发者。README 公布与 llama.cpp 的对比数据，CUDA/CPU 性能落后于 llama.cpp。
+以 Rust 从零实现的 GGUF 推理引擎：自带加载器、量化 kernel、注意力与专家路由，覆盖稠密与 MoE 架构（支持 117 种架构的数值校验），运行在 CPU、Apple Metal 或 CUDA 上。提供单二进制 CLI（download/bench/quantize/imatrix 等）与 OpenAI/Anthropic/Responses 兼容服务器，支持连续批处理、投机解码、结构化输出、工具调用解析与嵌入/重排。定位为 llama.cpp 的 drop-in，README 公布了各后端与 llama.cpp 的对比基准数据。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Frink 以纯 Rust 实现 GGUF 模型加载、量化内核、注意力与专家�
 
 ## 能力要点
 
-- 纯 Rust 实现，不绑定 llama.cpp/ggml，单二进制无 Python
-- OpenAI/Anthropic/Responses 兼容服务器，支持连续批处理与 KV 复用
-- 支持 K-quants/IQ/MXFP4 量化与 MoE GPU 路由、推测解码
-- frink parity 与 llama.cpp 做逐 token/logit 一致性校验
+- 纯 Rust 实现，不绑定或封装 llama.cpp/ggml，单二进制无 Python
+- OpenAI 兼容服务器，另支持 Anthropic 与 Responses API
+- 支持 MoE GPU 路由、投机解码、GBNF/JSON schema 结构化输出
+- frink parity 对 libllama 做逐 token/logit 数值比对并纳入 CI
 
 ## 适用场景
 
-- 在本地 CPU/Metal/CUDA 硬件上运行 GGUF 模型推理
-- 为 Agent 应用提供兼容 OpenAI API 的本地推理服务
-- 与 llama.cpp 在同机同模型上做基准对比
-- 以 Rust 库形式嵌入自有项目
+- 在本地 CPU/Metal/CUDA 机器上运行 GGUF 量化模型
+- 用 OpenAI 兼容端点为本地模型搭建服务供客户端调用
+- 与 llama.cpp 在同机同模型上做吞吐与数值一致性对比
+- 面向 agent 场景的本地推理，需要解析多格式工具调用
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `644eefe616c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `523824e67eac` · [字段定义](../../DATASET.md)*

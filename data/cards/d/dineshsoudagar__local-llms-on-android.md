@@ -2,9 +2,9 @@
 
 ⭐ 547 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
-**在 Android 手机本地离线运行 LLM 的聊天与服务端应用**
+**在 Android 手机离线运行本地 LLM 并提供局域网 API 的应用**
 
-Android 应用，把手机作为本地推理设备：内置 Gemma 4、Qwen3、DeepSeek R1 Distill 等 LiteRT/ONNX 模型，支持多轮流式聊天、PDF/图片/音频附件（含 OCR 与离线 Whisper 转写）、BM25 文档问答。提供 LAN 服务器模式，暴露 OpenAI 兼容 API 与浏览器 Web UI，供同一局域网内其他设备调用。模型不打包在 APK 内，安装后按需在设备上下载。GitHub 版为免费 APK；Google Play 版含 €2.99 一次性付费的 Pro 工具（翻译、图像生成等）。
+Android 应用，把手机变为本地 LLM 推理端点：支持 Gemma 4、Qwen3、DeepSeek R1 Distill 等内置 LiteRT/ONNX 模型，也可导入自有 .litertlm 文件。功能覆盖流式聊天、多模态输入（图片 OCR、PDF、音频、Whisper 离线转写）、BM25 文档问答、离线听写，并在局域网提供 OpenAI 兼容 API 与浏览器 Web UI。推理与数据保持在设备上，模型不打包在 APK 内，需安装后另行下载。GitHub APK 版不含 GGUF 导入、翻译与图像生成等 Google Play 版功能，后者含 €2.99 一次性 Pro 工具。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Android 应用，把手机作为本地推理设备：内置 Gemma 4、Qwen3、De
 
 ## 能力要点
 
-- ONNX 与 LiteRT 双后端，模型可在设备上下载、切换与删除
-- LAN 服务器暴露 OpenAI 兼容 API 与浏览器 Web UI
-- PDF/图片/音频附件处理，含 OCR 与离线 Whisper 转写
-- 导入自定义 .litertlm 模型（beta）
+- ONNX 与 LiteRT 双后端，内置 Qwen2.5/Qwen3/DeepSeek R1/Gemma 4 模型
+- 局域网 OpenAI 兼容 API 与 Web UI，可作为共享推理端点
+- 离线语音听写与音频转写（Whisper tiny int8 备选路径）
+- PDF/扫描件 OCR 与 BM25 检索式文档问答
 
 ## 适用场景
 
-- 无网络环境下在手机上私密聊天与文档问答
-- 把手机当作家庭局域网内的共享推理端点
-- 飞行模式下离线翻译或生成图片（Google Play Pro 版）
+- 在无网络环境下用手机离线聊天和读文档
+- 把手机模型作为家庭局域网内其他设备的推理后端
+- 对扫描 PDF 和照片做 OCR 与问答
+- 用离线翻译和文生图工具处理旅行场景
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ Android 应用，把手机作为本地推理设备：内置 Gemma 4、Qwen3、De
 
 ## 证据(README 行号)
 
+> L1: # 🤖 Pocket LLM for Android (Local LLM Server, Offline & Private)
 > L3: Turn your Android phone into a **local LLM server for your home network**, or chat privately on-device with text, im
 > L76: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
-> L108: - 🔌 **OpenAI-compatible API:** Connect compatible clients through model and chat-completion endpoints.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `929f928ab096` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `671c9007fde2` · [字段定义](../../DATASET.md)*

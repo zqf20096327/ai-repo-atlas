@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/brake71/1c-ssl-skills) · 个人维护
 
-**面向 1C:BSP 开发者的 AI 代理技能包：按标准子系统库写代码**
+**面向 1C 开发者的 AI agent БСП 标准库技能包**
 
-为 AI 代理提供的一个技能（skill）包，帮助在 1C 应用开发中正确使用 БСП 3.1.11：选择真实的公共模块与方法、考虑执行上下文、区分稳定 API 与内部 API。内容为单个伞形技能，含 ASCII 路由 SKILL.md、27 个主题参考文档，以及按配置 XML 导出校验方法与区域的 Python 脚本。支持 Claude Code、Codex、OpenCode 等代理目录的一键安装脚本（bash/PowerShell），也可从 Release 压缩包或 git clone 手动复制。针对另一版本 БСП 需重新核对签名。
+供 AI agent 使用的单一伞形技能（skills/bsp），用于在 1C:БСП 3.1.11 应用开发中选取真实的公共模块与方法、区分稳定 API 与内部 API。内容由英文路由 SKILL.md、30 个俄语主题参考手册及基于 XML 导出校验方法/区域的 Python 脚本组成。提供 shell 与 PowerShell 安装脚本，支持 Claude Code、Codex、OpenCode 等目录，可指定 git ref，也可从 Release 压缩包或 git clone 手动复制。参考内容针对 БСП 3.1.11，其他版本需自行核对签名。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 27 个主题参考文档，含场景、签名、示例与反模式
-- bsp_api.py 脚本按配置 XML 导出校验方法、区域与行范围
-- bash/PowerShell 安装脚本支持多代理目标目录与指定 git ref
-- 附带 evals 行为评测语料与 RED/GREEN 运行器（基于 Pi CLI）
+- 30 个主题参考手册，覆盖场景、签名、示例与反模式
+- bsp_api.py 脚本按 XML 配置导出校验方法、区域与行范围
+- 支持 Claude Code/Codex/OpenCode 多 agent 目录安装与 --ref 版本指定
+- 附带 38+15 场景的行为评估语料与 RED/GREEN 测试框架
 
 ## 适用场景
 
-- 在 Claude Code/Codex 中让 AI 按 БСП 标准编写 1C 代码
-- 避免 AI 编造不存在的 БСП 接口和模块方法
-- 对照本地配置导出核验 БСП API 事实
+- 在 1C:БСП 项目中让 agent 按标准库规范选择公共模块与方法
+- 避免 agent 编造不存在的 БСП 接口
+- 按 XML 导出核对方法签名与稳定 API
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Скил для AI-агента, который помогает применять 1С:БСП 3.1.11 в прикладной
-> L102: - `references/` — 27 тематических справочников со сценариями, сигнатурами,
+> L100: - `SKILL.md` — ASCII-only маршрутизатор по задачам: первое чтение безопасно
+> L102: - `references/` — 30 тематических справочников со сценариями, сигнатурами,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6ce70379ada9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f11310236cdf` · [字段定义](../../DATASET.md)*
