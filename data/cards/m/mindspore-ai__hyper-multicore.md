@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
-**面向 Ascend NPU 的 megakernel 编程框架，聚焦 MoE**
+**面向 Ascend NPU 的 megakernel 编程框架，供模型开发者使用**
 
-HyperMulticore 是华为维护的面向 Ascend NPU 的 megakernel 编程框架：将多个计算与通信操作组织到同一次 kernel 执行中，在设备侧管理任务依赖、减少独立 kernel 启动，并为计算与通信重叠提供细粒度调度。开发者通过计算图或任务组装描述执行过程，也可经 PyTorch 接口接入已有组件。当前提供 MegaMoE（专家并行分发/计算/汇合）、MegaGate（专家路由）、MegaMHC（残差流混合归一化）及时间线/张量快照诊断工具。运行需 Linux、Ascend NPU、Python ≥3.10、torch-npu、CANN 与驱动，采用 wheel 安装，Apache 2.0 许可。
+HyperMulticore 是华为 Ascend NPU 上的 megakernel 开发框架，将多个计算与通信操作组织到同一次 kernel 执行中：设备侧管理任务依赖、减少独立 kernel 启动、提供计算与通信重叠的细粒度调度。开发者通过计算图或任务组装描述执行过程，也可经 PyTorch 接口接入已有组件。当前组件含 MegaMoE（专家并行前向/反向）、MegaGate（文本与视觉 token 专家路由）、MegaMHC（四路残差流混合归一化）及时间线、张量快照诊断工具。运行要求 Linux、Ascend NPU、Python ≥3.10 与 Torch/torch-npu、CANN 及驱动，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ HyperMulticore 是华为维护的面向 Ascend NPU 的 megakernel 编程框架�
 
 ## 能力要点
 
-- MegaMoE 专家并行分发、计算与汇合，支持前向与反向
-- MegaGate 支持文本与视觉 token 的专家路由
+- MegaMoE 支持专家并行的分发、计算、汇合的前向与反向
 - 设备侧任务依赖管理与计算通信重叠调度
+- PyTorch 接口接入已有模型组件
 - 任务时间线与张量快照诊断工具
 
 ## 适用场景
 
-- 在 Ascend NPU 上构建融合计算与通信的 MoE 模型
-- 通过 PyTorch 接口将已有模型组件接入 megakernel 执行
-- 诊断分析 kernel 内部任务时间线与张量值
+- 在 Ascend NPU 上开发 MoE 模型的 megakernel 实现
+- 将已有 PyTorch 组件接入融合的 kernel 执行流程
+- 采集任务时间线与张量快照排查性能与精度问题
 
 ## 场景标签
 
- · 领域:AI 基础设施/异构计算框架
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: HyperMulticore 是面向 Ascend NPU 的 megakernel 编程框架，用于将多个计算与通信操作组织到同一次
-> L6: kernel 执行中。框架在设备侧管理任务依赖，减少独立 kernel 启动，并为计算与通信重叠提供更细粒度的调度。
 > L8: 开发者可以通过计算图或任务组装描述执行过程，也可以通过 PyTorch 接口将已有组件接入模型。
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e19dc0acd861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75df9ff72c4d` · [字段定义](../../DATASET.md)*

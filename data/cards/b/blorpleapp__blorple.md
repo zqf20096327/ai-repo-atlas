@@ -1,10 +1,10 @@
 # blorpleapp/blorple
 
-⭐ 61 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 组织维护
+⭐ 61 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 个人维护
 
-**Android 离线本地 LLM 聊天应用：手机上跑 GGUF 模型**
+**Android 离线 AI 聊天应用：本地运行 GGUF 模型并可连自建服务器**
 
-基于 Flutter 的 Android 离线 AI 聊天应用与本地 LLM 运行器，改名自 PocketLLM Lite。支持通过 llama.cpp 在端侧运行 GGUF 模型、运行 LiteRT-LM bundle，或连接 Ollama、LM Studio、vLLM 及 OpenAI 兼容服务器。功能包括 PDF 文档问答（BM25+向量检索）、59 语言离线翻译、端侧语音听写与 Whisper 转录、Stable Diffusion 文生图、MCP 工具服务器、本地 OpenAI 兼容 API 服务。无账号、无广告、无分析 SDK。提供 APK 安装包，也可从源码构建。
+Flutter 编写的 Android（arm64-v8a/x86_64/armeabi-v7a）本地优先 AI 聊天应用与本地 LLM 运行器：设备端通过 llama.cpp 运行 .gguf 量化模型、通过 LiteRT-LM 运行 .litertlm 包，也可连接 Ollama、LM Studio、vLLM 及任意 OpenAI 兼容端点。功能覆盖本地 PDF 问答（BM25+向量混合检索与出处引用）、59 语言离线翻译、设备端 Whisper 语音听写与转录、设备端 Stable Diffusion 文生图、工具调用与 MCP 服务器接入；聊天与文档留在应用沙箱，无账号、无广告、无分析 SDK，MIT 许可。提供带 SHA256 校验的 APK 安装包，无 Play 商店上架。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 端侧 llama.cpp 运行 GGUF 模型，支持 LiteRT-LM bundle 与远程 Ollama/vLLM/OpenAI 兼容端点
-- 本地文档问答：关键词/语义/混合检索带来源引用，本地记忆与加密备份
-- 端侧语音听写、Whisper 音频转录、59 语言 ML Kit 翻译、Stable Diffusion 文生图
-- 内置本地 OpenAI 兼容服务器（/v1/chat/completions、/v1/embeddings）与网络策略网关
+- 设备端 llama.cpp/GGUF 与 LiteRT-LM 推理，支持 Hugging Face 搜索与哈希校验下载
+- Fit check 按 GGUF 头与手机 RAM/芯片判断模型能否运行，内存压力下自动卸载
+- 混合检索（BM25+向量）PDF 问答、本地记忆、AES-256-GCM 加密备份
+- 工具调用与远程 MCP 服务器接入，配合单一网络策略网关与 Strict Offline Mode
 
 ## 适用场景
 
-- 在手机上无网络环境运行本地大模型聊天
-- 对本地 PDF 文档做带引用的检索问答
-- 连接自建的 Ollama 或 OpenAI 兼容服务器使用
-- 在 Android 设备上做离线翻译和语音转录
+- 在无网络环境下用手机离线对话与翻译
+- 用本地 PDF 构建带出处引用的私人知识库问答
+- 通过局域网 Ollama 或 OpenAI 兼容服务器驱动手机聊天
+- 依赖 Whisper 与本地模型的语音听写与音频转写
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `语音识别` `图像生成` · 领域:对话与助手
+`图像生成` `文档问答` `RAG` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L28: Blorple is a private, local-first offline AI chat app and local LLM runner for
 > L3: **Offline AI chat app for Android. Run GGUF (llama.cpp) and LiteRT-LM models on your phone, or connect Ollama, LM St
-> L204: verify it against `SHA256SUMS.txt`. Requires Android 7.0 (API 24) or newer.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `96f49cac22f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `acf69e243bdb` · [字段定义](../../DATASET.md)*

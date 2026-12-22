@@ -2,15 +2,15 @@
 
 ⭐ 67 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
-**面向 AI/agent 日志的无损压缩 CLI 与 Python 库**
+**面向 AI/Agent 日志的压缩、分类与检索工具包**
 
-ilogs 针对日益增多的 agent 日志提出存储、筛选、监控三步规划，当前聚焦第一步：用 LLM 对海量文本日志做压缩。通过自研模型加速 LLM 压缩并支持跨机器解压，提供 CLI 与 Python API，--long 模式换取更高压缩比，归档内记录所用模型，逐帧 CRC32 校验并支持 --verify/--doctor 一致性检查，二进制或极小输入回退到 xz。需要 Python 3.11+ 与 C 编译器，可在 NVIDIA GPU、Apple 芯片 GPU 或 CPU 上运行并产出字节一致的归档。筛选与监控功能尚未发布。
+针对 agent 运行产生的大规模日志，提供三个能力模块：压缩（基于语言模型的无损压缩，支持 NVIDIA GPU、Apple 芯片 GPU 与 CPU 三种运行方式，输出字节级可还原归档）、分类（训练阶段用 LLM 嵌入拟合 n-gram 线性模型，推理阶段仅做 CPU 字典查表，覆盖越狱、提示注入、钓鱼等 9 类安全标签）以及规划中的检索。以 pip 包发布，需 Python 3.11+ 与 C 编译器。项目自述处于早期阶段，检索模块尚未完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ ilogs 针对日益增多的 agent 日志提出存储、筛选、监控三步规�
 
 ## 能力要点
 
-- LLM 压缩加速，跨 NVIDIA GPU/Apple 芯片 GPU/CPU 产出字节一致归档
-- --long 模式提升压缩比（14.6 vs 12.7），约慢 7 倍
-- 逐帧长度与 CRC32 校验，--verify 与 --doctor 做解码一致性检查
-- 文本走模型、二进制或极小输入回退 xz，压缩基于 gptzip（Apache-2.0）
+- 基于语言模型的无损日志压缩，归档跨 GPU/CPU 字节级一致
+- 分类器推理阶段无需 LLM，仅为 CPU 上的 n-gram 查表
+- 覆盖越狱、提示注入、钓鱼等 9 类安全标签分类
+- 提供 Python API 与 CLI（compress/decompress/verify/doctor）
 
 ## 适用场景
 
-- 压缩堆积的 agent trace 日志以降低存储成本
-- 跨机器无损还原日志（逐字节一致）
-- 复现/研究 LLM 文本压缩的基准与微调（research 目录）
+- 压缩与归档 agent 运行产生的大规模日志
+- 对日志批量筛查越狱、提示注入等安全事件
+- 科研场景下研究基于语言模型的文本压缩与分类
 
 ## 场景标签
 
- · 领域:AI 基础设施/日志与可观测性
+`LLM 可观测性` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something 
-> L11: LLMs are great at compressing text but slow. ilogs makes that **way faster** (blog post) & makes it work across mac
+> L10: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something
+> L47: Flagging logs (ex. for jailbreaks or prompt injection) needs a classifier cheap enough to run over every byte. ilog
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `46b008842c7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ce6668dbc8d2` · [字段定义](../../DATASET.md)*

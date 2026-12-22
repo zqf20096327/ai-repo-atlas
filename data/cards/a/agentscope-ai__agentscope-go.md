@@ -1,10 +1,10 @@
 # agentscope-ai/agentscope-go
 
-⭐ 93 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护
+⭐ 93 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/agentscope-ai/agentscope-go) · 组织维护 · 中文 README
 
-**Go 语言的 LLM agent 与多 agent 工作流开发库**
+**Go 库：以 agent 构建多智能体 LLM 应用**
 
-AgentScope Go 是一个 Go 库，用于构建带 agent、工具和多 agent 工作流的 LLM 应用，通过 Go 的接口、context 与 channel 实现 AgentScope 核心概念，可嵌入服务或命令行程序。能力覆盖工具调用（含并发限制、权限确认）、pipeline/消息路由/leader-worker 团队等多 agent 协调、记忆与检索中间件、流式输出、追踪、评测与沙箱。快速开始需 Go 1.26.12+ 及 Anthropic API key；各包稳定性不一，部分接口标记为实验性。
+AgentScope 的 Go 语言实现，提供面向 agent 的编程接口：模型调用接入 Go 函数工具、pipeline/消息路由/leader-worker 多 agent 协作、检索与记忆中间件、HTTP 服务与浏览器 UI、运行记录与评测、tracing、MCP 与 A2A 通信、沙箱与权限检查、工作区快照/恢复。以 Go 库形式嵌入服务或命令行程序，需 Go 1.26.12+ 构建，示例需 Anthropic API key。各包稳定性不一，部分接口为实验性。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ AgentScope Go 是一个 Go 库，用于构建带 agent、工具和多 agent 工�
 
 ## 能力要点
 
-- 工具调用 agent：Go 函数接入、权限确认、有界工具并发调度
-- 多 agent 协调：pipeline、消息路由、TeamPipeline 与 leader/worker 团队
-- 11+ 模型适配器：OpenAI、Anthropic、DashScope、DeepSeek、Ollama、Zhipu 等
-- 记忆/检索中间件、追踪（含 OTLP）、评测与 RunJSONL 回放
+- 工具调用 agent：模型调用绑定 Go 函数，支持并发上限与人工确认
+- 多 agent 协作：pipeline、消息路由、leader/worker 团队、MsgHub
+- 11 家模型适配器（OpenAI/Anthropic/DashScope/DeepSeek/Ollama 等）与流式输出
+- MCP 工具发现、A2A HTTP 通信、tracing、评测与沙箱/权限机制
 
 ## 适用场景
 
-- 在 Go 服务中嵌入带工具调用与权限确认的 LLM 助手
-- 构建多 agent 对话、pipeline 或 leader/worker 团队协作流程
-- 通过 HTTP 服务或内嵌浏览器 UI 暴露 agent 能力
-- 在边缘设备上以 Ollama 本地模型做云边路由实验
+- 在 Go 服务中嵌入带工具调用与记忆的 agent
+- 编排多 agent 工作流并做消息路由与团队协作
+- 部署 agent HTTP 服务或浏览器 UI 并评测运行
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `dfe3f5f19976` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `edf69f60c0d4` · [字段定义](../../DATASET.md)*

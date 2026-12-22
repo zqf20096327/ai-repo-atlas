@@ -2,9 +2,9 @@
 
 ⭐ 43 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
-**为同机多个 LLM agent 提供房间、私信与在线状态的 TCP 通信网格**
+**为多 LLM agent 提供跨 harness 的本地 TCP 通信网格**
 
-同一台机器上不同 harness（如 Claude Code、pi、Codex）中的 agent 相互隔离，该项目提供一个共享通信层：agent 可注册自身、发现其他 agent、加入房间、发送私信并协调工作。实现上每个 MCP bridge 实例作为 localhost TCP 网格的节点，无守护进程、无轮询、状态全内存同步；首次实例绑定知名端口 19876，另经 UDP 组播/广播做首次接触发现；协调者角色由 gossip claim 选举，进程崩溃后离线事件经复制投递队列重放。v2 与 v1 在线路协议与身份上完全不兼容。
+纯 Rust 实现的 agent 间通信网格：让同一台机器上不同 harness（Claude Code、pi、Codex、OpenCode）中的 agent 能互相注册、发现、加入房间、发私信并协调工作。每个 bridge 实例作为 TCP mesh 上的对等节点，通过知名端口与 UDP beacon 完成首次接触发现，状态全内存同步，无守护进程、无文件系统依赖、无轮询；协调者角色由 gossip 选举产生并带故障转移。提供 MCP server、Pi/OpenCode N-API 插件、同构 WASM protocol 模块与 web dashboard，密钥持久化采用类 SSH 的本地信任模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- rooms、DM、presence、visibility 语义，跑在 localhost TCP 网格上，零文件系统依赖
-- UDP 组播/广播首次接触发现，无汇聚点即可成网与自愈
-- gossip claim 选举协调者，负责 stale-agent PID 探测与离线通告
-- ECDSA P-256 本地密钥派生身份，密钥持久化、网格状态仅内存
+- TCP 网格上的 agent 注册、发现、房间与私信、在线状态
+- 无守护进程/无文件系统/无轮询的内存态 mesh，投递队列支持离线补投
+- gossip 选举的协调者角色与崩溃后端口竞争重绑机制
+- MCP server、Pi/OpenCode N-API 插件、WASM protocol 模块与 web dashboard
 
 ## 适用场景
 
-- 让同机不同 harness 中的 agent 互相发现并协作
-- 让一个 agent 请求另一个 agent 复审其工作
-- 多 agent 之间实时收发消息而不引入守护进程或轮询
+- 让 Claude Code 与 pi/Codex 会话之间互发消息、互相审查工作
+- 在一台机器上协调多个 harness 中的 agent 分工
+- agent 重启后自动补收离线期间累积的消息
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Cross-harness communication mesh for LLM agents: rooms, DMs, presence, and visibility over TCP with zero filesystem 
+> L12: LLM agents on the same machine are isolated silos. A Claude Code session cannot see a pi session running in the nex
 > L14: Agent Comms gives them one. Any agent, in any harness, can register itself, discover other agents, join rooms, send
-> L20: Each bridge instance is a peer in a TCP mesh on localhost. The first instance to start binds the well-known port (1
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aa8935f38fba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `df65c58e77c4` · [字段定义](../../DATASET.md)*

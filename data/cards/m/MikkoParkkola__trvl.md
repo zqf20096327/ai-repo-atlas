@@ -2,15 +2,15 @@
 
 ⭐ 102 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
 
-**给 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
+**为 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
 
-单一 Go 二进制，通过 MCP 协议向 Claude、Cursor、Windsurf、Codex 等客户端提供 1 个自然语言 travel 路由工具（含 66 个兼容别名），可查询机票、酒店、火车、巴士、渡轮、租车、价格提醒、奖励票、天气与目的地信息；默认搜索无需个人 API key，多数来源为免费公共端点。结果经合并、去重与优化后返回。另有 58 个命令的独立 CLI。酒店仅提供预订链接，不代订、不锁价。发布版发送可关闭的心跳遥测。
+单个 Go 二进制，以 MCP 服务器与独立 CLI（58 条命令，表格/JSON 输出）两种形式运行于本机。合并 Google Flights、Kiwi、Skiplagged 及 23 个欧洲火车/巴士/轮渡源、13 个免密钥酒店源，做拆分航空、错峰日、隐藏城市等 36 类并行检测并给出节省金额。默认搜索无需个人 API key；部分酒店/铁路站点通过复用用户浏览器会话 cookie 绕过反爬（macOS 触发 Keychain 提示），发布版每日发送可关闭的心跳遥测。提供预订链接但不代订。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 1 个智能 travel 路由工具替代全量工具列表，tools/list 占用缩小约 98.8%
-- 跨交通方式的全程行程规划与降价优化（换日、分航司、隐藏城市、奖励票）
-- 支持 10 种 AI 客户端的 trvl mcp install 自动接线
-- 来源失败时返回类型化状态（如 AKAMAI_BLOCK、RATE_LIMITED）并部分降级
+- 1 个自然语言 travel 路由工具（~412 tokens）+66 个旧版兼容能力，tools/list 缩减约 98.8%
+- 跨交通方式全程规划：机票、酒店、火车、巴士、轮渡、租车与换乘分段计价
+- 支持两个 MCP 协议版本（2025-11-25 与 2026-07-28），适配 10 个 AI 客户端
+- trvl mcp install 自动检测并接入 Claude Desktop/Code、Cursor、Windsurf、Codex 等
 
 ## 适用场景
 
-- 让已有的 AI 助手搜索真实机票、酒店与火车而非凭空猜测
-- 设置错误票价监控并在价格低于阈值时提醒
-- 构建需要旅行意图但不想接付费旅行 API 的应用
+- 让 AI 助手按预算与周末时间搜索并优化真实机票和酒店方案
+- 监控特定航线的错误票价并在低于目标价时告警
+- 用 CLI 查询欧洲跨模式交通与轮渡班次
+- 构建需要旅行搜索意图但不想申请付费旅行 API 的应用
 
 ## 场景标签
 
- · 领域:旅行/搜索工具
+ · 领域:旅行/开发者工具
 
 ## 证据(README 行号)
 
 > L20: **Ask your AI assistant to plan a real trip, and it actually can.** trvl gives Claude, Cursor, Windsurf, Codex, or 
-> L31: trvl is a single binary that runs on your machine. Your AI client talks to it over MCP; it queries flight, hotel, t
-> L80: Restart your client. `trvl mcp install --client <name>` targets a specific one (10 supported: Claude Desktop/Code, 
+> L54: |**CLI**|Standalone tool, 58 commands, table/JSON output|CLI.md|
+> L77: trvl mcp install                       # auto-detects your AI client
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `99542c40a541` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4677cb6edb1d` · [字段定义](../../DATASET.md)*

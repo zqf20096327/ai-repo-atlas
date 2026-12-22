@@ -34,7 +34,7 @@ Tau 是终端中运行的编码 Agent harness：内置完整的 agent 循环（�
 
 ## 场景标签
 
- · 领域:开发者工具/编码 Agent
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

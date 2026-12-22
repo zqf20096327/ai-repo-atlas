@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
 
-**面向各职能团队的 186 个 Claude Code 角色技能合集**
+**面向 PM/QA/工程/设计等 19 个职业角色的 Claude Code 技能合集（187 个）**
 
-按职位角色组织的 Claude Code 技能合集，覆盖产品经理、QA、工程师、设计师、DevOps、领导力、销售、客服等 19 个角色共 186 个技能。每个技能是打包的工作流，内容基于某本书籍或方法论（如 Shape Up、SRE、Radical Candor），由 Claude 自动调用或用 /skill-name 命令触发。提供两种安装途径：以 Claude Code 插件形式整体安装并通过 /plugin update 更新，或用安装脚本将技能复制到 .claude/skills/ 目录，支持全局与项目两种作用域。
+按职业角色组织的 Claude Code 技能合集，共 187 个技能覆盖 19 个角色（PM、QA、工程师、设计师、DevOps、领导力、销售、市场等），每个技能打包成基于某本书籍或方法论的工作流，可通过 /skill-name 命令触发或由 Claude 自动调用。以 Claude Code 插件形式分发（/plugin marketplace add 一条命令安装，更新经 /plugin update），也可用 install.sh 脚本将单个角色的技能以普通 skills 形式复制到 .claude/skills/，支持全局与项目两种安装范围。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 186 个技能覆盖 19 个职位角色，每个技能标注所依据的方法论来源
-- 以 Claude Code 插件形式发布，通过 /plugin marketplace 安装与更新
-- 提供安装脚本，可选全局（~/.claude/skills/）或项目级作用域
-- 插件重命名后的迁移说明与 VERSIONS.md 版本追踪
+- 187 个技能覆盖 19 个职业角色，每个技能注明所依据的方法论来源
+- 以 Claude Code 插件分发，安装一次后经 /plugin update 获取更新
+- install.sh 脚本支持按角色安装，全局（~/.claude/skills/）与项目两种范围
+- 技能以 /role-skills:<skill-name> 命名空间方式调用
 
 ## 适用场景
 
-- 为产品团队安装 PRD 撰写、需求优先级排序等 PM 技能
-- 为工程团队添加代码审查、TDD 测试、调试流程技能
-- 按角色定制团队共享的 Claude Code 工作流
+- 给 Claude Code 安装按职业角色的技能，用于写 PRD、测试策略、代码评审等工作流
+- 团队统一安装同一组技能以遵循项目工作约定
+- 按方法论书籍（Shape Up、TDD、SRE 等）查找对应的结构化工作流
 
 ## 场景标签
 
-`提示工程` `工作流自动化` `代码审查` `编码 Agent` · 领域:Agent 开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: A curated collection of Claude Code skills organized by job role. Each skill is a packaged workflow grounded in a p
-> L12: **186 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success,
-> L16: The whole collection ships as a Claude Code plugin, so you install it once and get updates through
+> L12: **187 skills across 19 roles.** PM, QA, Engineer, Designer, DevOps, Leadership, Program Delivery, Customer Success,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3675b498e788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `43dbc4ee425e` · [字段定义](../../DATASET.md)*

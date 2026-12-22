@@ -2,9 +2,9 @@
 
 ⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
 
-**给 AI 编码代理接入 Stream 聊天/视频/动态/审核开发的技能集**
+**为 AI 编码代理提供 Stream Chat/Video/Feeds/Moderation 技能包**
 
-面向 AI 编码代理的 Stream 产品技能集合，按 Chat、Video、Activity Feeds、Moderation、Agents 等产品组织 Markdown 指令文件，代理据此获取对应产品与平台（React/Next.js、React Native、Swift、Kotlin、Flutter、Unity、Unreal 及 7 种服务端语言）的集成指导。通过 MCP 服务器以 Stream 账号登录后，代理可列出用户的 Stream 应用并调用 Stream API；配合 getstream CLI 执行数据查询、应用配置与文档检索。提供 Claude Code、Cursor、Gemini CLI、Antigravity 插件安装方式，及通用 CLI 安装途径。注意插件不含 getstream CLI，需要时由技能请求安装脚本完成。
+面向 AI 编码代理的 Stream 产品技能集合：以 Markdown 指令形式提供 /stream 路由及 chat、video、feeds、moderation、agents、security-audit 六个产品技能，覆盖 React/Next.js、React Native、Swift、Kotlin、Flutter、Unity、Unreal 客户端 SDK 与 7 种服务端语言。配套 hosted MCP 服务器（mcp.getstream.io）经 Stream 账号登录后可列出应用并调用 Stream API；数据查询依赖 getstream CLI（不随插件安装）。支持 Claude Code、Cursor、Gemini CLI、Antigravity 及通用代理安装。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按产品组织的技能路由（/stream 路由到具体产品技能）
-- Stream MCP 服务器支持登录账号后由代理调用 Stream API
-- 支持 Claude Code、Cursor、Gemini CLI、Antigravity 等多种代理宿主安装
-- 含 SDK 只读安全审计技能（160 项显式检查与校准报告）
+- 7 个产品技能按产品组织，覆盖 7 服务端语言与多平台客户端 SDK
+- Hosted MCP 服务器（mcp.getstream.io）登录后调用 Stream API
+- 支持 Claude Code、Cursor、Gemini CLI、Antigravity 与任意代理（经 Stream CLI）安装
+- /stream-security-audit 提供 160 项只读检查与覆盖率清单
 
 ## 适用场景
 
-- 用 AI 编码代理在多平台上集成 Stream Chat 或 Video
-- 让代理查询 Stream 应用实时数据并配置应用
-- 规划 Feeds v2 到 v3 的迁移
-- 对 SDK 或库执行只读安全审计
+- 在 React/iOS/Android 等平台集成 Stream Chat 消息或从 Sendbird 迁移
+- 搭建视频通话、直播间、语音房并做上线前集成审查
+- 通过代理配置审核规则、黑名单与 webhook 签名校验
+- 对任意 SDK 做只读安全审计并生成报告
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Build with Stream Chat, Video, Activity Feeds, Moderation, and Agents from your AI coding agent. Skills are organize
-> L56: |`/stream`|Start here: routes requests to the right product skill, runs `getstream` CLI commands for data queries, 
+> L86: Skills are Markdown instructions and supporting files. The Stream MCP server is hosted by Stream at `https://mcp.ge
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ae7ce6813f54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ff1e7af4c1b1` · [字段定义](../../DATASET.md)*

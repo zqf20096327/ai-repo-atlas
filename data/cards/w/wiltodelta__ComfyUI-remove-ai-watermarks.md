@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks) · [官网](https://registry.comfy.org/nodes/remove-ai-watermarks) · 个人维护
 
-**ComfyUI 节点包：检测/移除 AI 水印、剥离元数据与修复区域**
+**ComfyUI 节点集：检测 AI 生成内容、去水印、剥离元数据与修复区域**
 
-面向 ComfyUI 的自定义节点集合，提供可见水印检测与移除、不可见水印（SynthID 等）清除、AI 来源识别、AI 元数据无损剥离、掩码区域修复（cv2/LaMa）以及音频/视频水印清理等节点。图像检测分类器为 CPU-only，不可见水印的扩散再生路径仅支持 CUDA；模型权重首次使用时下载。通过 ComfyUI Manager 或 git clone + pip 安装，许可证为 Apache-2.0。
+一组 ComfyUI 自定义节点，围绕 AI 生成内容处理提供十条流水线：合成图像检测与 10 类生成器分类（CPU 上运行的 61.4 MB 分类器）、可见/不可见水印检测与移除、C2PA 等来源溯源读取、AI 元数据无损剥离、掩码区域修复（cv2 或 LaMa 填充）、音频与视频帧水印清理。图像与音视频节点直接操作 ComfyUI 张量；溯源类节点需传入原始文件路径以读取元数据。不可见水印移除的五个 profile 仅支持 CUDA，图像再生依赖 NVIDIA CUDA。通过 ComfyUI Manager 或手动 git clone 安装，权重首次使用时下载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 10-provider 合成图检测与生成器版本分类（CPU-only，61.4 MB）
-- 支持图像、视频、音频三种模态的水印清理与元数据剥离
-- 读取 C2PA/EXIF/XMP/IPTC 来源并输出版本化溯源报告
-- 五种 CUDA-only 扩散再生配置（qwen/sdxl/chroma/auto）
+- CPU 上的合成图像检测与 10 提供方生成器/版本分类，输出 JSON 报告
+- 读取图像/视频/音频的版本化来源报告（C2PA、EXIF、XMP、IPTC）
+- 不可见水印通过扩散再生移除，五种 CUDA-only profile 按来源厂商自动选择
+- 音频经神经（dac/snac/encodec）与频谱 profile 清理水印
 
 ## 适用场景
 
-- 清理 AI 生成图像中的可见与不可见生成器水印
-- 检查图片/视频/音频是否带有 AI 生成来源标记
-- 在 ComfyUI 工作流中对掩码区域做修复填充
-- 批量剥离媒体文件中的 AI 元数据
+- 检测一张图片是否为 AI 生成并推测其生成器
+- 批量清理数据集中图像的可见与不可见 AI 水印
+- 核验媒体文件内嵌的内容来源凭证（C2PA）
+- 在 ComfyUI 工作流中剥离输出文件的 AI 元数据
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `目标检测` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: ComfyUI custom nodes for
-> L15: |**AI Image Detector & 10-Provider Classifier (RAIW)**|CPU-only (`61.4 MB`, Apache-2.0) synthetic-image detector an
-> L18: |**Identify Provenance (RAIW)**|Reads an original image, video (`.mp4`, `.mov`, `.m4v`, `.mkv`, `.webm`, `.avi`, `.
+> L3: Detect AI-generated images and estimate the likely generator on CPU.
+> L44: |**AI Image Detector & 10-Provider Classifier (RAIW)**|CPU-only (`61.4 MB`, Apache-2.0) synthetic-image detector an
+> L84: - All five profiles are CUDA-only: `qwen-zimage` (the default), `qwen21-zimage`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5ad6d56ba411` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5ed2014fedaa` · [字段定义](../../DATASET.md)*

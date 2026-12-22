@@ -2,9 +2,9 @@
 
 ⭐ 46 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/wasabihu/sessfork) · [官网](https://wasabihu.github.io/sessfork/) · 个人维护 · 中文 README
 
-**给 Claude Code/Cursor 等 AI 代理用的 Rust 浏览器 MCP 服务器**
+**给 AI 编码代理用的 Rust 浏览器 MCP，省 token 并分叉 Chrome 登录会话**
 
-以 Rust 编写的浏览器 MCP 服务器，通过 CDP 接入本地 Chromium/Chrome，向 Claude Code、Cursor 等 AI 代理提供 27 个浏览器操作工具，并按 9 个 Tool Pack 按需加载以降低 schema token 占用；另提供可选的 Chrome 会话分叉功能，按域名白名单把登录态导出为 0600 权限的 Playwright storageState，避免代理接触完整浏览器配置。支持 npx、Homebrew、uvx/uv 及自动安装脚本。
+以 MCP server 形式向 Claude Code、Cursor 等 AI 编码工具提供浏览器自动化能力：纯 Rust 实现的 CDP 客户端将 27 个工具划分为 9 个按需加载的 Tool Pack 以压缩 schema token 占用，可替换 @playwright/mcp 接入任意本地 Chromium CDP 端口。另一模式按域名白名单将本机 Chrome 的 Cookie 与 LocalStorage 分叉为 0600 权限的 Playwright storageState，供代理在已登录会话下后台执行任务；自带安全审计套件（53/53）与安装脚本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 27 个工具按 9 个 Tool Pack 拆分，--packs 按需加载降低 token 占用
-- 按域名白名单分叉 Chrome 登录态为 Playwright storageState（--no-cookies 可跳过 Keychain）
-- 支持 chrome/canary/brave/edge/arc 浏览器与多 profile 定位
-- 一键安装脚本自动检测并注册 8 种 AI 工具的 MCP 配置
+- MCP schema 按需加载（--packs/--dynamic-packs），启动体积约 5KB
+- 按域名白名单分叉 Chrome Cookie/LocalStorage 为 Playwright storageState，后台无焦点抢占运行
+- 纯 Rust 单二进制约 2.67 MiB，运行时零依赖；Python CLI 仅用标准库
+- 提供 macOS Keychain 读取、LevelDB LocalStorage 解析与同源 Site Memory
 
 ## 适用场景
 
-- 让 AI 代理在后台使用我已登录的 GitHub/Linear 会话检查 PR 与任务
-- 给代理只开放指定域名的登录态而不交出整个 Chrome 配置
-- 把登录会话导出给 agent-browser 或 crawl4ai 做带认证的抓取
+- 让 Claude Code/Cursor 在不重登录的情况下检查 GitHub 通知与 PR 状态
+- 后台读取 Linear/Notion/Jira 任务做摘要而不打断当前浏览器窗口
+- 把已登录会话喂给 agent-browser 或 Crawl4AI 做认证后的抓取
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: wasabihu/sessfork MCP server
-> L37: > 1. **Pure Rust Browser MCP only *(never touches Chrome cookies or OS Keychain)*:** Use `sessfork-mcp` as a drop-i
+> L3: **Drop-in Rust browser MCP for Claude Code, Cursor & AI agents — 85% fewer tokens & 90% less RAM than Playwright MCP
+> L36: > **Two independent ways to use `sessfork` — 100% local, zero cloud, zero telemetry, `53/53` adversarial security c
 > L42: - **L2 Orthogonal MCP Capability Packs & On-Demand Loading (`--packs` / `--deny-packs` / `--dynamic-packs`):** Part
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bf48740395c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0784ba4ccdbf` · [字段定义](../../DATASET.md)*

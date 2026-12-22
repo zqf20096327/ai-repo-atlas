@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/elRadix/daikin_cycle_ml) · 个人维护
 
-**为 Daikin 热泵用户提供的 Home Assistant 本地 ML 监测集成**
+**为 Home Assistant 用户提供 Daikin 热泵运行的本地 ML 分析与告警**
 
-Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）或 P1/P2 MQTT 桥采集的 Daikin Altherma 热泵数据，本地完成循环检测与评分、分模式 COP、季节 SPF、性能退化追踪、运行/能耗统计、基于自身 COP 学习的加热曲线建议及 19+ 项告警。内置 59 份数据手册对照与 5 张原生卡片，通过 HACS Marketplace 安装，仅读取不写入，无云依赖。许可证限个人/教育/非商业用途。
+Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）或 P1/P2 MQTT 桥的数据，对 Daikin Altherma 热泵做循环检测与质量评分、按模式的 COP/SPF 计算、基于 59 份内置数据表的对比、热曲线建议、21 项告警（含 ML 异常检测、周聚类基线）以及运行时长/能耗统计。完全本地运行、无云端。通过 HACS/Marketplace 安装，提供五张原生卡片与多个自动化蓝图，支持英/荷/法/意/德五种语言。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）�
 
 ## 能力要点
 
-- 循环检测并按运行长度、ΔT、暂停、辅助加热与除霜打 0-100 分
-- 分模式 COP 与季节 SPF，59 份 Daikin 数据手册对照比较
-- 从自身 COP 学习加热曲线建议与自适应阈值、周聚类，全部本地运行
-- 5 张集成内置原生卡片与 5 个自动化 blueprint
+- 本地 ML：逐模式行为基线、自适应阈值与周聚类，全部本地运行
+- 59 份内置 Daikin 数据表，按相同室外/水温对比实测 COP
+- 循环检测与 0-100 质量评分，21 项告警支持静音时段与自定义通知实体
+- 五张集成自带的原生卡片与自动化蓝图（LWT 调节、启停、P1/P2 曲线同步等）
 
 ## 适用场景
 
-- 在 Home Assistant 中监测 Daikin Altherma 热泵的 COP 与运行循环
-- 检测摆动式启停、短循环等运行异常并接收告警
-- 根据学习到的建议调整出水温度与加热曲线
-- 按周/月/年生成能效报告并做同气象对比
+- 监控我家 Daikin Altherma 热泵的 COP 和循环质量
+- 在热泵出现摆动、短循环或辅助电加热时收到本地告警
+- 让集成学习我的安装并给出水温（热曲线）调整建议
+- 按周/月/年对比热泵能耗与效率，做度日归一化分析
 
 ## 场景标签
 
- · 领域:智能家居/能源监测
+ · 领域:智能家居/能源监控
 
 ## 证据(README 行号)
 
 > L5: Home Assistant integration that turns your ESPAltherma sensor or P1/P2 MQTT bridge into a **complete heat pump intel
-> L111: It only reads: no setpoint writes, no cloud, no telemetry.
-> L94:  band, adaptive thresholds and weekly clustering, all local.
+> L89: - **21 alerts.** Pendulum, short runs, backup heater and defrost use,
+> L93: - **Learns your installation.** A behaviour baseline per mode and outdoor
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bf1ba8316551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cf90762258ff` · [字段定义](../../DATASET.md)*

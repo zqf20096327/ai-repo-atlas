@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
 
-**Hyperliquid 上 AI 交易/研究工具的策展清单**
+**AI agent 在 Hyperliquid 上研究、模拟、交易的工具清单**
 
-由 Senpi 维护的精选清单，收录 AI agent 在 Hyperliquid 上研究、模拟与交易可用的工具：agent、AI 助手连接器/插件、MCP server、skills、模拟器、数据源与 SDK，共 109 条，每周复审。每条目附六项事实标签（license/needs/funds/simulate/live/pay），按字母排序、不排名、不含付费位；同时提供带标签说明的 JSON 版本供 agent 读取，并附赠钥前的安全建议。
+由 Senpi 维护的策展清单，收录 110 条 AI agent 在 Hyperliquid 上可用资源：agents、AI 助手连接器与插件、MCP server、skills、模拟器、数据源与 SDK。每条附 license、needs、funds、simulate、live、pay 六个标签，说明资金控制方与测试方式；提供 entries.json 机读版本，每周复核并附给 agent 的安全用钥指南。清单按字母排序，声明不排序、不收费、非背书。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 109 条条目，每条附 license/needs/funds/simulate/live/pay 六项标签
-- 提供 entries.json 机器可读版本，标签均带解释
-- 每组设 Start here 行：免费、无需 key、不接触资金的条目
-- 维护者自家条目标记 maintainer's own，与其它条目同规则收录
+- 每条目统一六标签：license/needs/funds/simulate/live/pay
+- 同一清单以 entries.json JSON 格式供 agent 读取
+- 每周复核，含 110 条目并标注维护者自有条目
+- 附赠钥前安全清单（只读起步、测试网、API wallet 隔离）
 
 ## 适用场景
 
-- 为 AI agent 查找 Hyperliquid 交易或行情数据工具
-- 评估某工具由谁可动用资金、是否支持无真钱测试
-- 给 ChatGPT/Claude 等助手挑选 Hyperliquid 连接器或插件
+- 为 AI 助手挑选可调用 Hyperliquid 的 MCP server 或 skill
+- 评估某交易工具是否触碰资金、能否无真金测试
+- 寻找 Hyperliquid 数据源与 SDK 搭建自己的 agent
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of what an AI agent can use to research, simulate and trade on Hyperliquid: agents, connectors and pl
-> L9: Last reviewed: 2026-12-08. 109 entries. The list is reviewed weekly.
+> L21: |`license`|Is it open source?|`<SPDX id>`: open source under that license, for example MIT; `closed`: a product or 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `572955d24f07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75e62d2a6d9e` · [字段定义](../../DATASET.md)*

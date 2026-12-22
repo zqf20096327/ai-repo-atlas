@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
-**给 Agent Zero 用的 API 密钥轮换插件，聚合多密钥池**
+**为 Agent Zero 提供 API key 轮换的插件，聚合多 key 应对限流**
 
-以 Agent Zero 插件形式提供的免费开源 API 密钥轮换工具：把多个密钥、项目、账号聚合为一个池，遇 429/配额耗尽/慢响应时按健康度切换密钥或回退模型。机制包括 60 秒窗口的最少负载选择、按 provider 声明的 retryDelay 休眠、竞速重发（约 2×/3× 超时触发备用密钥与下一模型）、身份感知健康记录、重启后保留密钥健康状态，并提供 API Rotation 页面与 /kame 系列命令查看状态。要求 Agent Zero v1.14+，无需额外配置与依赖。
+Agent Zero 的插件，将同一提供商的多个 API key（可跨项目/账号）填入同一字段组成一个池，遇 429 或配额耗尽时立即切换到下一个可用 key，并按 provider 返回的 retryDelay 精确休眠；回复延迟或中断时在其他 key 或备用模型上重发竞速。提供 /kame 系列 chat 命令、API Rotation 状态页与事件日志，日志仅使用 key 指纹、不输出明文，无遥测。要求 Agent Zero v1.14+ 或 V2 线，无额外依赖，卸载前需执行 /kame-keys undo。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多密钥聚合为单池，429 时立即切换到下一个健康密钥
-- 竞速机制：迟到/中断/静默的回复会在其他密钥或下一模型上重发
-- 按 provider 返回的 retryDelay/Retry-After 精确休眠，最长锁定 1 小时
-- 提供 API Rotation 监控页、轮换状态 chip 与 /kame 命令族
+- 多 key/项目/账号合成一个池，429 时按 provider 指示的等待时长轮换
+- 延迟或中途静默的回复在另一 key 或下一模型重发竞速
+- /kame-keys、/kame-quota、/kame events 等 chat 命令与 API Rotation 状态页
+- 日志与页面只显示匿名指纹，无遥测、无自身网络调用
 
 ## 适用场景
 
-- 多个免费密钥/项目额度聚合供 Agent Zero 持续调用
-- 规避单个密钥的速率限制导致 agent 中断
-- 为多模型配置回退列表并监控每个密钥的配额状态
+- 免费 API 配额频繁用尽，想把多个项目的 key 合成一个池用
+- Agent 运行中被 429 打断，需要自动切换到健康 key
+- 想查看每次回复用了哪个模型/key 以及等待原因
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L17: KAME puts many API keys and models into one pool, so rate limits and quota errors never stop your agent. Free, zero
+> L65: |**Needs**|Agent Zero v1.14+ or the V2 line — nothing else, no extra package|
 > L152: |🤝 **Delegated execution**|Agent Zero makes the call; KAME picks the key and binds to A0's model layer by shape, s
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `695e5ec2cf59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `33570af72965` · [字段定义](../../DATASET.md)*

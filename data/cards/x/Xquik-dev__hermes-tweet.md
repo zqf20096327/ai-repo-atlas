@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
-**给 Hermes Agent 接入 X (Twitter) 搜索、监控与自动化操作的插件**
+**为 Hermes Agent 接入 X (Twitter) 数据 API 的插件**
 
-将 Xquik REST API 接入 Hermes Agent 的插件，暴露 182 个 OpenAPI 生成的端点，按 tweet_explore（本地目录检索、不调用 API）、tweet_read（读取类端点）与 tweet_action（私有/变更类端点，默认关闭）拆分为三个工具，并附带 Skill 与 /xstatus、/xtrends 两个斜杠命令。安装仅需一条 hermes plugins 命令与 XQUIK_API_KEY 环境变量；发帖、回复、粉丝导出等动作需设置 HERMES_TWEET_ENABLE_ACTIONS 并经逐次审批，凭据由插件在请求时注入，不作为工具参数传入。
+Hermes Agent 的 Twitter 插件，将 Xquik 的 X (Twitter) 数据 REST API 暴露给 agent：搜索与抓取推文、读取资料与趋势、监控账号、导出粉丝、发布推文与回复。提供 182 个 OpenAPI 生成的端点，分为 tweet_explore（本地目录检索）、tweet_read（读取）、tweet_action（写入/私有端点，默认关闭且需逐次批准）三个工具，并附带 2 个斜杠命令与 Hermes Skill。需注册 Xquik 并配置 API key，无 key 时仅暴露目录检索工具。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 182 个 OpenAPI 生成的端点，含 96 个付费读取与 21 个直连 MPP 路由
-- 读取与写操作分工具：tweet_action 默认关闭并需逐次审批
-- 仅依赖 Hermes 自带的 httpx，无需额外 Python 包
-- 公开读取只需 Xquik API key，无需 X 开发者账号
+- tweet_explore/tweet_read/tweet_action 三工具分层，写入默认关闭并要求批准
+- 凭据不作为工具参数传入，运行时注入 XQUIK_API_KEY，敏感路由在目录中隐藏
+- 支持 PyPI 包、插件命令安装与本地路径安装，唯一依赖 httpx 由 Hermes core 提供
+- 提供远程 MCP 端点与 Guest Wallet / HTTP 402 直付等无账号访问方式
 
 ## 适用场景
 
-- 用自然语言让 agent 搜索推文并监控指定账号的新帖
-- 导出账号的粉丝或关注列表
-- 经审批流程让 agent 代为发帖与回复
+- 让 Hermes agent 按关键词或日期搜索并汇总推文
+- 监控指定账号的新发帖并推送通知
+- 批量导出指定账号的粉丝列表
+- 经批准流程自动发布推文或回复
 
 ## 场景标签
 
- · 领域:Agent 工具插件/社交媒体数据
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Hermes Tweet brings the Xquik API to Hermes agents.
-> L22: hermes plugins install Xquik-dev/hermes-tweet --enable
+> L6: Hermes Tweet brings the Xquik X (Twitter) data API to Hermes agents.
+> L8: Use this Hermes Agent Twitter plugin by Xquik for Twitter search & monitoring.
+> L101: The plugin bundles a Hermes Skill and 2 slash commands.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `dbf4e8543f55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b8725266d9b7` · [字段定义](../../DATASET.md)*

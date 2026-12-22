@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/leehanchung/SMILE-factory) · 个人维护
 
-**合成数据与 Agent 训练评估的工厂式工作区**
+**合成数据生成与智能体训练评测的单体工厂仓库**
 
-该仓库定位为合成数据的 playground：生成深度研究任务（tools/datagen）、通过 agent 运行任务、对轨迹打分，并将信号回灌训练（RL/SFT）。全仓按八个分区组织，覆盖任务生成、BenchFlow 评估、共享 agent 循环库、搜索工具服务、LoRA/RL 训练配方、编排器与基础设施。README 主要展开 Delulu 部分：一个 Discord bot，将 Claude Code 任务派发到 Modal 一次性沙箱执行，会话可跨沙箱续接；bot 本身约 50MB 内存，仅在可运行 Docker 的主机上运行。
+该仓库将九个模块组织为同一流水线：合成深度研究任务生成（tools/datagen）、BenchFlow 智能体评测、共享 agent 循环库（dr_agent）、搜索工具 HTTP 服务、slime RL 训练配方、LoRA+PEFT SFT 训练配方、Mac 本地助手、Discord 编排器与共享基础设施。核心闭环为任务生成→评测→RL 训练。文档主体覆盖 delulu 编排器的部署：Discord 网关经 SQLite 会话管理分发到 Modal 沙箱运行 Claude Code，含 DigitalOcean 部署、Ruff/CI/CD 与回滚流程。需要 Python 3.14、uv、Modal 账户与 Claude 凭据。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 八分区结构：任务生成、评估、agent 循环、工具服务、RL/SFT 训练、编排、基础设施
-- Delulu bot 将 Claude Code 派发到 Modal 一次性沙箱，凭据与会话状态持久化在 Modal Volume
-- 线程内回复通过 claude --continue 自动续接同一会话
-- bot 进程约 50MB 内存，Claude Code 执行全部在沙箱内完成
+- 任务生成→评测→RL 训练的合成数据闭环，共享 dr_agent 库
+- delulu：Discord 网关 → Modal 沙箱 → Claude Code 的编排链路
+- 含 LoRA+PEFT SFT 与 slime RL 两个训练配方
+- 完整 CI/CD、pre-commit 与 owner 门控部署流程
 
 ## 适用场景
 
-- 在 Discord 中通过 @机器人派发 Claude Code 编码任务并跟踪结果
-- 生成深度研究任务并用于 agent 的 RL/SFT 训练与评估
-- 在低配服务器上托管只需 Python + Docker 的 bot 进程
+- 为智能体批量生成深度研究任务并评测轨迹
+- 搭建 RL/SFT 训练与评测一体的流水线
+- 部署一个owner 专属的 Discord Claude Code 机器人
 
 ## 场景标签
 
-`编码 Agent` `微调` `强化学习` · 领域:编码与开发
+`编码 Agent` `模型评测` `微调` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `06e83e2c0cbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `c9daef1eb695` · [字段定义](../../DATASET.md)*

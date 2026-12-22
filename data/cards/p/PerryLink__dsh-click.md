@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-click) · [官网](https://www.npmjs.com/package/dsh-click) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的桌面控制插件：让模型观察并操作 Windows 窗口**
+**DeepSeek Harness 插件：让模型观察并操作 Windows 桌面，带审批与审计**
 
-面向 DeepSeek Harness 的社区插件（Windows 优先），提供 screen_read/screen_shot 读取无障碍树与像素，click/type/scroll/key/app_launch 按元素 id 或坐标操作窗口。每个变更动作须引用新鲜观察（basedOn），默认过 ctx.approval 审批，前后校验目标进程身份，不抢前台焦点，观察与操作写入脱敏审计事件。当前仅 Windows（UIA）后端，macOS/Linux 调用失败关闭。通过 dsh plugin 安装。
+DeepSeek Harness 社区插件（与官方无关），为模型提供 Windows 原生桌面控制：screen_read 读无障碍树、screen_shot 截图，click/type/scroll/key 按元素 id 或坐标操作窗口。变更动作须引用新鲜观察、过审批门禁并前后校验进程身份；默认不抢前台焦点，写入脱敏审计事件。纯文本模型完整可用；仅实现 Windows 后端，macOS/Linux 失败关闭。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- screen_read 输出无障碍树+像素提示，纯文本模型无需图像能力即可用
-- basedOn 新鲜度校验、审批门禁、进程身份前后复验的三重安全边界
-- 默认不抢前台焦点（focusFallback: never），审计事件脱敏落日志
-- screen_find 提供可选 OCR（tesseract）或视觉 grounding 定位
+- screen_read 读无障碍树 + screen_shot 截图，纯文本模型无需视觉模型即可使用
+- click/type/scroll/key 窗口级操作：UIA invoke 优先、post 消息回退，默认不抢前台焦点
+- 安全边界：basedOn 新鲜度校验 + ctx.approval 审批 + 进程身份前后复验 + 脱敏审计事件
+- screen_find 为无障碍树缺失的应用提供可选 OCR（tesseract）/视觉 grounding 定位
 
 ## 适用场景
 
-- 让 DeepSeek agent 代为操作 Windows 桌面应用（点击、输入、启动程序）
-- 纯文本模型通过无障碍树观察屏幕并执行 GUI 操作
-- 需要对每次桌面变更操作留审批与审计记录的自动化场景
+- 让 AI agent 在 Windows 上代为操作桌面应用（打开程序、点击按钮、输入文本）
+- 为纯文本模型提供屏幕观察与窗口操作能力
+- 在需要审批控制与审计留痕的场景下自动化桌面操作
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `144c59654180` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `93ece71d00fa` · [字段定义](../../DATASET.md)*

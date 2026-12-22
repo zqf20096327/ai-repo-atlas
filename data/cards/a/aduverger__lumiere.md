@@ -2,15 +2,15 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
-**终端内并排 diff 查看器：在 diff 中直接与编码 agent 双向对话**
+**面向编程 agent 的终端并排 diff 审阅工具**
 
-Rust 编写的终端 TUI 工具，用于在 diff 视图中审查代码并与正在运行的编码 agent 交互：选中行或 hunk 后按 i 发起评论，工具将文件、行号与代码上下文发送给 agent，agent 通过 `lumiere thread reply` 的 Markdown 回复实时显示在同一线程中。支持工作区变更、提交区间、GitHub PR（依赖 gh CLI）、多仓库工作区、Git 与 Jujutsu 后端，提供安装脚本、Homebrew、Cargo 等安装方式，需 Rust 1.97.1+。
+用 Rust 编写的终端 diff 查看器，支持并排/统一布局、语法高亮、hunk 聚焦与全文件切换，可审阅工作区改动、提交区间、GitHub PR 及多仓库工作区。关键机制是在 diff 内嵌双向审阅线程：选中代码行后发送文件与上下文给已连接的编程 agent，agent 通过 `lumiere thread reply` 回复并实时显示在查看器中；支持自动发现 tmux/Zellij/Kitty 等终端或复用器中的 agent，线程按分支/PR 持久化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ Rust 编写的终端 TUI 工具，用于在 diff 视图中审查代码并与正�
 
 ## 能力要点
 
-- diff 内锚定行/hunk/文件的双向评论线程，带 resolve/reopen 与队列批量发送
-- 自动检测终端/多路复用器并附加到 pi、Claude Code、Codex、Antigravity 等编码 agent
-- 多仓库工作区审查，一次消息向所有仓库发送排队评论
-- 原生 Git 与 Jujutsu 支持，提供 GitHub PR 与堆叠提交逐段审查
+- diff 内双向线程：选中行评论后与编程 agent 往返讨论，Markdown 回复实时显示
+- 自动发现终端/复用器（tmux、Zellij、Kitty、iTerm2 等）中的运行 agent 并附加
+- 多仓库工作区审阅，可跨仓库合并发送排队评论
+- 原生支持 Git 与 Jujutsu，支持 GitHub PR 与堆叠提交逐步审阅
 
 ## 适用场景
 
-- 在终端里对照 diff 给编码 agent 留评审意见并即时读回复
-- 审查 GitHub PR 或分支累计改动
-- 在含多个仓库的工作区集中提交评审反馈
-- 不接 agent 时把排队评论导出到 stdout
+- 在终端里对着改动逐行向编程 agent 提问并跟进修改
+- 审阅 GitHub PR 或分支提交区间时保持 hunk 聚焦
+- 在一个父目录下同时审阅多个仓库的改动
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ Rust 编写的终端 TUI 工具，用于在 diff 视图中审查代码并与正�
 ## 证据(README 行号)
 
 > L17: Lumiere is a fast, side-by-side terminal diff viewer for reviewing code with your coding agent. Comment on any line
-> L165: - **Agent discovery:** Lumiere detects your terminal or multiplexer (Rex, Herdr Core (`hc`), Herdr TUI, tmux, Zell
+> L166: - **Agent discovery:** Lumiere detects your terminal or multiplexer (Rex, Herdr Core (`hc`), Herdr TUI, tmux, Zell
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3be5c6670fb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `23be34e480f5` · [字段定义](../../DATASET.md)*

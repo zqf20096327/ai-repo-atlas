@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ohdearquant/lattice) · [官网](https://khive.ai) · 个人维护
 
-**为 Apple Silicon 用户提供本地运行的 Rust 推理引擎与 macOS 应用**
+**为 Apple Silicon 用户提供本地 Rust 推理引擎与 macOS 模型工具**
 
-以纯 Rust 实现 transformer 模型的完整计算图（权重加载、分词、前向、量化、LoRA 训练），通过手写 Metal 着色器在 Apple Silicon 上加速推理，SIMD 内核覆盖 CPU 路径。仓库包含两部分：Rust 推理库工作区（嵌入、生成、量化、LoRA 微调、最优传输等 crate），以及 Lattice Studio——通过 CLI 子进程驱动引擎的 SwiftUI 原生 macOS 应用。支持 Qwen 系列生成模型与 10 个本地嵌入模型，提供 OpenAI 兼容 HTTP 服务。macOS 应用需按 INSTALL.md 指引构建安装。
+纯 Rust 实现的 transformer 推理引擎，覆盖权重加载、分词、前向计算、量化（Q8/Q4/QuaRot）与 LoRA 训练，不依赖 ONNX、Python、CUDA 或外部 ML 运行时；通过手写 Metal shader 在 Apple Silicon 上加速，CPU 路径使用 AVX2/NEON SIMD 内核。提供两条使用路径：Rust crate 工作区（lattice-embed 等约 15 个 crate，可作库依赖）与 lattice CLI/HTTP 服务（OpenAI 兼容 /v1/chat/completions）；另附 SwiftUI 编写的 macOS 原生应用 Lattice Studio，经 CLI 子进程驱动引擎。支持约 10 个本地 embedding 模型与 Qwen 系列生成模型，权重从 HuggingFace 下载并本地缓存。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 纯 Rust 实现完整计算图，无 ONNX/Python/CUDA 依赖
-- Metal GPU 后端加速 Apple Silicon 推理，WGPU 作为跨平台回退
-- 支持 Q8/Q4/QuaRot 量化与 Q4+LoRA 推理
-- OpenAI 兼容 /v1/chat/completions HTTP 服务
+- 纯 Rust 计算图：SIMD 内核与 Metal MSL shader，无 ONNX/Python/CUDA 依赖
+- OpenAI 兼容 HTTP 服务（lattice serve）与交互式 chat CLI
+- QuaRot 旋转式 4-bit 量化与 Q4+LoRA 推理
+- 内置知识蒸馏管线与 Sinkhorn-Knopp 最优传输求解器
 
 ## 适用场景
 
-- 在 Apple Silicon 上本地运行生成与嵌入模型
-- 将 Rust 嵌入服务作为库依赖接入应用
-- 通过量化与 LoRA 微调定制本地模型
-- 在 macOS 图形界面管理本地模型库与多轮对话
+- 在 Mac 上本地运行文本生成与 embedding 模型
+- 用 Rust 库方式为应用嵌入本地向量生成能力
+- 对模型做 Q8/Q4/QuaRot 量化与 LoRA 微调
+- 通过 OpenAI 兼容接口对外提供本地模型服务
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ed7a235267f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `851facea3d0c` · [字段定义](../../DATASET.md)*

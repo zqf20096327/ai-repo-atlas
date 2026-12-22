@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/Perspective) · [官网](https://perspective-aossie.vercel.app/) · 组织维护
 
-**为新闻与社媒内容生成可信来源反叙事的 AI 工具**
+**分析新闻或社媒内容并从可信来源生成反向叙事的 AI 应用**
 
-面向新闻、博客与社媒内容的应用：后端分析文章识别主导叙事，用 LLM 与 LangChain/Langgraph 工作流生成反论与替代视角，结合向量数据库检索、链式事实分析与 Google 自定义搜索更新事实。前端为 Next.js 界面，实时展示内容与反叙事及聊天。部署需配置 HuggingFace、Groq、Pinecone 与搜索 API key；前端可静态导出至 GitHub Pages，后端部署于 Hugging Face Spaces。
+面向阅读新闻、博客与社媒内容的用户：后端 Content Analyzer 识别文章主导叙事，LangChain/LangGraph 编排 LLM（Groq API）生成反方观点与推理链，结合向量数据库语义检索与 Google 自定义搜索提供实时事实。前端为 Next.js 静态导出，部署到 GitHub Pages；FastAPI 后端部署于 Hugging Face Spaces。运行需配置 Groq、Pinecone 与搜索 API key，前后端测试覆盖率门槛为 90%。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 分析内容识别主导叙事并即时生成反论观点
-- LangChain/Langgraph 工作流编排与链式推理提示
-- 向量数据库语义检索与实时事实更新
-- 前后端测试覆盖率门槛 90%，CI 强制执行
+- 识别主导叙事并生成反方观点与推理链（chain-of-thought）
+- LangChain/LangGraph 编排推理工作流，向量数据库存储语义嵌入
+- 集成 Google 自定义搜索持续拉取最新事实
+- 前端支持英文与印地文国际化
 
 ## 适用场景
 
-- 阅读新闻时获取可信来源的反向叙事以核对报道
-- 分析文章中的偏见与遗漏视角
-- 面向议题的事实核查与论点拆解
+- 阅读新闻时获取来自可信来源的对立视角
+- 对社交媒体帖子的叙事做偏差分析
+- 查找与当前观点相反的完整事实链
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`语义搜索` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8a7731f2ab61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a722ed1d4433` · [字段定义](../../DATASET.md)*

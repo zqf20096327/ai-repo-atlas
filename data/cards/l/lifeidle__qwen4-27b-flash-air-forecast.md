@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · 推送 2026-12-21 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
-**追踪 Qwen4 未发布档位的传闻/规格/部署台账**
+**Qwen4 未发布档位的发布线索追踪与本地部署台账（双语）**
 
-以站点形式维护的情报追踪仓库：汇总 Qwen4-27B / Flash / Air 三个未发布档位的公开线索，按四级证据分级（一手/线索/传闻/空白）组织新闻时间线、家族定位、预期规格与本地部署台账，不做数值外推；声明权重落地后切换为实测结果，并给出官方渠道观察清单。合并自两个前仓库，附姐妹 benchmark 仓库与中文文档页。无代码、无安装步骤，内容本身即交付物。
+追踪未发布的 Qwen4-27B / Flash / Air 三个档位公开线索的观察型仓库：以信息时间线组织新闻，按🟢第一方/🟡线索/🔴传闻/⚫空白四级标注证据，不为未发布档位做数值外推；聚合 HF、ModelScope、Model Studio 等来源的模型 ID 与权重上线状态，并维护本地部署台账与同档开源对标模型（Muse Glimmer 1.5-30B / Mistral 5 Nano 95B）的量化与显存数据。权重落地后切换为实测结果。提供 GitHub Pages 站点。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四级证据分级（🟢一手/🟡线索/🔴传闻/⚫空白）
-- 新闻时间线逐条附来源链接
-- 本地部署台账（VRAM/RAM 实测数据，注明权重落地后需重算）
-- 官方渠道观察清单与误报警示（Early 标签非发布）
+- 证据分级体系（第一方/线索/传闻/空白），不做数值外推
+- 盯源清单：HF、ModelScope、Model Studio、Qwen Code 等 5 个来源
+- 同档开源对标模型的量化×显存×引擎数据（peers 页）
+- 历史 5090 实测基准存档与权重落地后重算计划
 
 ## 适用场景
 
-- 跟踪 Qwen4 未发布档位的官方消息与社区线索
-- 等待权重发布前寻找同档位开源替代模型的参考数据
-- 了解 MoE 大模型本地量化和显存/内存配置的实测记录
+- 等待 Qwen4 Flash/27B 开源时跟踪权重上线动态
+- 为 24GB 显卡查找同档可本地运行的开源替代模型
+- 查阅低激活 MoE 模型的本地量化部署数据
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:LLM 生态/信息追踪
 
 ## 证据(README 行号)
 
 > L3: > Tracking the latest public leads on the unreleased **Qwen4-27B / Flash / Air** tiers · switches to measured result
 > L14: > Both repos' `archive/` trees are preserved: Flash / Air at the repo root, 27B under `qwen4-27b/archive/`. Evidenc
-> L115: > **Disclaimer**: aggregates public information; no certainty is claimed about an unreleased model. Every expectat
+> L25: > Want a runnable stand-in while waiting? See "Open-model peers" below (Muse Glimmer 1.5-30B / Mistral 5 Nano 95B).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fc75dd3d54fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c2f0acdd42b8` · [字段定义](../../DATASET.md)*

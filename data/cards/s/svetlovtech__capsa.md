@@ -2,9 +2,9 @@
 
 ⭐ 49 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**自托管 PostgreSQL 存储，为 AI agent 提供记忆与知识库**
+**AI agent 的个人记忆与知识库：自托管 PostgreSQL 上的 OKF Markdown，经 MCP 读写**
 
-capsa 面向个人或小团队，将 OKF Markdown 概念（含 YAML frontmatter 与链接）存入用户自己运行的 PostgreSQL 数据库，通过 MCP（Streamable HTTP 或 stdio）供 agent 检索与写入。检索采用一次 embeddings 调用加排序，配合词法搜索，检索环节无模型介入；写入由 agent 在版本检查下完成，并记录审计 feed。支持 Obsidian vault 打包导入、逐字节导出还原，附带 62 规则的 linter。部署方式包括 Docker Compose、单二进制、go install、Linux 包与安装脚本；嵌入端点可选本地 TEI 服务 BAAI/bge-m3。
+capa 面向单人或小团队及其 agent，把知识存为带 YAML frontmatter 的 OKF Markdown 概念，全部落在用户自托管的一个 PostgreSQL 数据库中（含向量与词索引），通过 MCP（Streamable HTTP 或 stdio）向 agent 提供按语义与按词检索、整概念读取、带版本检查的写入。检索环节仅一次 embeddings 调用加排序，无 LLM 参与抽取；提供 62 条规则的 linter、写入审计 feed 与结果字节预算。支持 Obsidian 式目录 bundle 的导入与逐字节导出，配套 capsa-setup/resume/checkpoint/curate 技能。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ capsa 面向个人或小团队，将 OKF Markdown 概念（含 YAML frontmatter 
 
 ## 能力要点
 
-- MCP 协议接入：Streamable HTTP /mcp 与 stdio 两种方式
-- 检索一次 embeddings 调用加排序，无模型在检索环路中
-- OKF Markdown 导入导出，逐字节还原原文件
-- capsa init 自动为 claude/opencode/codex 客户端写入配置与令牌
+- 知识以 OKF Markdown 概念存储，import/export 逐字节往返
+- 检索无模型参与：一次 embeddings 调用加排序，BM25 词检索开箱即用
+- 通过 MCP 服务（HTTP /mcp 与 stdio），带写入审计与结果大小预算
+- 多种安装途径：安装脚本、Docker Compose、go install、deb/rpm/apk 包
 
 ## 适用场景
 
-- 让不同会话的 agent 找到并引用之前保存的项目决策
-- 把 Obsidian vault 整体导入为 agent 可检索的知识库
-- 在本地运行嵌入模型，使文本数据不出本机
+- 让 coding assistant 跨会话记住项目决策并可溯源
+- 把现有 Obsidian/Markdown 目录整体导入为 agent 可检索的知识库
+- 自托管场景下为个人或小团队的 agent 提供统一记忆存储
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
 > L29: - **One binary, one database.** OKF Markdown bundles live in one PostgreSQL database — the concepts, the vectors an
-> L40: capsa beside mem0, Zep and Basic Memory — each as its own documents state it, every fact with its link and the day 
+> L32: An agent's first steps are in the skills under `skills/`. `capsa-setup` installs capsa. `capsa-resume` says where t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a4b3ac989600` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8a0ead640421` · [字段定义](../../DATASET.md)*

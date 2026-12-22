@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
-**可疑包运行时行为沙箱分析工具，生成行为树与恶意判定**
+**在 Docker 沙箱中审计不可信 MCP 服务器/PyPI/npm 包的运行时行为分析工具**
 
-TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 捕获系统调用，解析后构建 NetworkX 有向行为图，结合 8 种行为签名、5 种时序模式、严重度加权评分与 RandomForest/IsolationForest 模型输出三态判定（CLEAN/NEEDS_REVIEW/MALICIOUS）。支持 PyPI、npm、DMG、EXE 四类目标，附带 FastAPI Workbench 仪表盘与 JSON/SARIF 行为回执导出。eBPF 采集仅在 Linux aarch64 验证，判定与评分声明为实验性。
+TraceTree（命令 cascade-analyze）在隔离的 Docker 容器中运行待审计目标，通过 strace 或实验性 eBPF 环形缓冲区追踪系统调用，构建进程/文件/网络图（NetworkX + YARA + 时序规则），输出 CLEAN/NEEDS_REVIEW/MALICIOUS 三态判定与 JSON/SARIF 行为回执。面向在信任前审计供应链攻击的开发者与安全团队。README 明确声明判定规则与 Random Forest 评分为实验性，良性脚本误报率约 35%，strace 可被目标检测到，eBPF 仅在 Linux aarch64 验证。许可证为 BSL 1.1，2029 年 9 月 16 日自动转为 Apache 2.0。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 
 
 ## 能力要点
 
-- 沙箱内执行目标并用 strace 捕获全量系统调用，构建进程/文件/网络有向行为图
-- 8 种行为签名与 5 种时序模式检测（反弹 shell、容器逃逸、凭据窃取、DNS 隧道等）
-- RandomForest 10 特征向量判定，无训练模型时回退到 IsolationForest
-- 离线验证器通过 macOS 辅助功能/CDP 自动探索应用 UI 并关联内核套接字检测外传
+- 沙箱内 syscall 追踪（strace / 实验 eBPF）并构建进程、文件、网络图
+- 检测安装/运行期的凭证读取、持久化写入与 C2 外连
+- MCP 服务器审计：stdio/HTTP-SSE 连接并用合成与对抗输入探测工具
+- 输出 JSON/SARIF 行为回执，不泄露原始 syscall 日志
 
 ## 适用场景
 
-- 在信任并安装陌生 PyPI/npm 包之前做运行时行为审查
-- 分析 DMG/EXE 安装包中的脚本与二进制行为
-- 为 AI agent 自动安装包的流程增加审核门禁
+- 安装新 PyPI/npm 包前检测凭证窃取与 C2 行为
+- 接入第三方 MCP 服务器前审计其工具行为
+- 对可疑二进制做沙箱内运行时取证并导出回执
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ TraceTree 在隔离的 Docker 沙箱中安装并运行目标包，通过 strace 
 
 ## 证据(README 行号)
 
-> L47: 4. **Leg 4: ML Anomaly Detection (The Intuition)** — A custom-trained Random Forest model (trained on a small, repr
-> L79: 7. **ML** (`ml/detector.py`) — Extracts a 10-feature vector from the graph and parsed data. Uses a RandomForestClas
+> L12: **TraceTree** (`cascade-analyze`) is a runtime behavioral sandbox for auditing untrusted **MCP servers**, **PyPI/np
+> L55: - **Experimental verdicts:** `CLEAN` / `NEEDS_REVIEW` / `MALICIOUS` rules and the Random Forest score are experimen
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `c33a8a1359b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f6f9a99825d1` · [字段定义](../../DATASET.md)*

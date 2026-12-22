@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**AI agent 的 Dynatrace 可观测性接入示例集**
+**为 AI agent 接入 Dynatrace 可观测性的 OTel 埋点示例集**
 
-Dynatrace 官方维护的示例仓库，演示如何为 AI agent 接入可观测性：监控 agent 执行、工具调用、token 消耗与成本，并内置 LLM 评估（faithfulness、PII、bias 等维度）。覆盖三类演示：模型 SDK 埋点（Anthropic、OpenAI、AWS Bedrock、Ollama 等）、agent 框架埋点（LangChain、LlamaIndex、CrewAI、MCP 等）、编码 agent 零代码接入（Claude Code、Cursor、GitHub Copilot 等）。遥测经 OneAgent、OTel SDK 或 OTel Collector 上报。运行需 Dynatrace 租户，各演示通过 make install/run 执行。
+Dynatrace 官方示例仓库，演示如何为 AI agent 添加埋点以获得性能、成本与运行时行为监控。覆盖多种接入路径：OneAgent、OpenTelemetry SDK、OTel Collector（含 Dynatrace 发行版）。内容分三类演示：模型 SDK 监控、agent 框架监控（每项标注支持的信号通道）、编码 agent 的零代码接入；另含 LLM 评估（忠实度、PII、偏见等指标）。运行依赖 Dynatrace 租户、make 与 uv。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Dynatrace 官方维护的示例仓库，演示如何为 AI agent 接入可观测
 
 ## 能力要点
 
-- 模型 SDK、agent 框架、编码 agent 三类可观测性演示
-- LLM 评估：faithfulness、PII 泄露、bias、上下文相关性等维度
-- 编码 agent 零代码接入，捕获内置 OTel 信号
-- 遥测支持 OneAgent / OTel SDK / OTel Collector 三种路径
+- 三类演示：模型 SDK、agent 框架、零代码编码 agent 观测
+- 统一 make install / make run / make request 的演示接口
+- 编码 agent 场景通过内置 OTel 信号实现零代码接入
+- LLM 评估：忠实度、PII 泄露、偏见、上下文相关性
 
 ## 适用场景
 
-- 为构建的 AI agent 应用接入性能与成本监控
-- 追踪 agent 工作流的工具调用与依赖关系以定位问题
-- 按模型、用户、团队统计 token 花费
-- 对 agent 回答批量做质量评估
+- 为自建 AI agent 接入 Dynatrace 监控
+- 跟踪编码 agent 的 token 消耗与团队成本
+- 调试复杂 agent 工作流中的工具调用链路
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Dynatrace 官方维护的示例仓库，演示如何为 AI agent 接入可观测
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
-> L9: Telemetry can be shipped directly via OneAgent or the OpenTelemetry (OTel) SDK, or routed through an **OTel Collecto
-> L45: - Developers building AI-powered applications
+> L7: By integrating Dynatrace with AI agents, developers can monitor agent execution, understand tool interactions, trace
+> L89: |Framework|SDK version|OneAgent|OpenInference|OpenTelemetry|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9cc5fd3b505a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1ab4d83288ac` · [字段定义](../../DATASET.md)*

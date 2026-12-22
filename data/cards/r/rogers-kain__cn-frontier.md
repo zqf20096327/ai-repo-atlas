@@ -2,9 +2,9 @@
 
 ⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rogers-kain/cn-frontier) · 个人维护 · 中文 README
 
-**让只用国产模型的 AI 编码助手交付更可靠的质量门禁层**
+**给国产模型组队加复核门禁的交付质量层，接入现有助手**
 
-面向只能使用 DeepSeek/千问/智谱/Kimi 等国产模型的开发者，cn-frontier 以 CLI、dsh 原生插件、7 个 MCP Tools 与 5 个 Prompts 的形式挂进 WorkBuddy/OpenCode/Cline 等现有宿主，不另造聊天壳。核心机制：把带表格任务的改写为 JS 函数体在本机 QuickJS WASM 沙箱实算、代码任务锁定测试基线并要求真实退出码与文件哈希、再由另一底层家族只看需求与 diff 盲审；路由层按 7 类专长最多精挑 3 家上场。限制：实测聚焦可精确验算的封闭任务，未覆盖大型遗留代码重构与开放式长文。
+一个面向纯国产大模型（DeepSeek/千问/GLM/Kimi 等）的任务交付质量层：不改聊天壳，通过 CLI、dsh 桌面插件、WorkBuddy 插件、11 个 MCP Tools 等形式挂进用户已有的宿主。核心机制包括：任务改写为 JS 函数体后在 QuickJS WASM 沙箱实算、锁定测试基线并要求退出码与哈希证据、由另一底层家族模型盲审复核、按 7 类专长路由精挑最多 3 家上场。运行需 Node.js ≥22 与 pnpm 构建，模型侧需自备 API Key 或本地 Ollama。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- QuickJS WASM 隔离沙箱实算表格类任务，替代模型心算
-- 跨家族盲审：换另一底层家族只看需求 + diff + 测试日志
-- 按 7 类专长动态路由，单题最多调用 3 个独立家族
-- 以 CLI + MCP Tools/Prompts + 宿主导出器接入 dsh/WorkBuddy/OpenCode/Cline/Claude Code
+- QuickJS WASM 沙箱隔离实算，替代模型心算表格类任务
+- 跨家族盲审：另一底层家族只看需求+diff+测试日志复核
+- 按 7 类专长路由，单题最多调用 3 个独立家族
+- 内置 7 个国产家族画像 + 本地 Ollama/vLLM，profiles 按 JSON Schema 扩展
 
 ## 适用场景
 
-- 只有国产模型 API Key 时给编码助手加质量门禁
-- 代码评审流程锁定测试基线并做异源盲审
-- 带表格的结算/排班/SLA 类任务交给沙箱精确计算
+- 只有国产模型 Key 时给带表格的计算/排班任务加复核门禁
+- 把复核层挂进 WorkBuddy/OpenCode/dsh/Cline 等现有宿主
+- 用离线脚本复现 648 组实测数据验证交付率与成本
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`模型评测` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > **`cn-frontier` 专治这三件事——不造新聊天壳、不搬家，直接挂进你正在用的 `dsh` / `WorkBuddy` / `OpenCode` / `Cline` / 任意 MCP：集各家所长，从多家里按专长精挑最多
-> L131: - **模型池无限扩展**：`profiles/` 按 JSON Schema 动态加载，零改核心代码即可新增家族或同家族多尺寸（`flash` + `pro`）。目前仓库已内置 **7 个国产家族 + 1 个本地未知权重**：
-> L162: 通过**通用标准层（CLI + 7 个 MCP Tools + 5 个 MCP Prompts + Markdown Rules）+ 宿主导出器**适配现有生态：
+> L170: 通过**通用标准层（CLI + 11 个 MCP Tools + 5 个 MCP Prompts + Markdown Rules）+ 宿主导出器**适配现有生态：
+> L142: - **单题最多动态调用 3 个独立家族**：即使你配齐 7 个甚至更多家族，路由层会先按 7 类专长（`code` / `plan_tool` / `long_context` / `extract` / `audit_str
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `61630e2692f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b2a5d814a51c` · [字段定义](../../DATASET.md)*

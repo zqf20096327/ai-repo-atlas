@@ -2,9 +2,9 @@
 
 ⭐ 392 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/enwove/flyx) · [官网](https://enwove.ai/product/flyx) · 组织维护 · 中文 README
 
-**零依赖本地 LLM 推理引擎：单二进制运行 GGUF 并提供兼容 API**
+**单文件本地 LLM 推理引擎，为个人与 agent 提供本地推理服务**
 
-FLYX 是一个零依赖的本地 LLM 推理引擎，打包为约 77 MB 的 Windows .exe 或 Linux tarball，无需 CUDA Toolkit、Python 或 Docker，仅需 NVIDIA 驱动（≥580）。运行 GGUF 模型，内置投机解码（MTP、DFlash2、DSpark 等）、原生长上下文、按 GPU 的内核调优表，并提供 Web 仪表盘管理模型、聊天与监控吞吐/显存。通过 OpenAI 与 Anthropic 兼容 API 向浏览器、脚本和编码 agent 提供服务。支持 Windows、Linux 与 WSL2，单 GPU 每进程。
+以单个 ~77 MB Windows .exe 或 Linux tarball 分发的零依赖本地 LLM 推理引擎：读取 GGUF/.flyx 格式模型，内置投机解码（MTP、DFlash2、DSpark 等）与原生长上下文，按 23 款 NVIDIA GPU 预置调优表并依据显存/内存自动放置。通过 OpenAI 与 Anthropic 兼容 API 向浏览器、脚本与编码 agent 提供服务，内置 Web 仪表盘（模型管理、聊天、吞吐与显存监控、文档输入）。仅要求 NVIDIA 驱动 ≥580，无需 CUDA Toolkit、Python 或 Docker。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ FLYX 是一个零依赖的本地 LLM 推理引擎，打包为约 77 MB 的 Windo
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置投机解码（MTP/DFlash2/DSpark 等），README 称最高 6× 加速
-- 零依赖单二进制，CUDA 与 C++ 运行时已链接，仅需 NVIDIA 驱动 ≥580
-- 内置 Web 仪表盘（7 语言）：模型管理、聊天、吞吐与显存监控
-- OpenAI 与 Anthropic 兼容 API，一键接入 Claude Code / Codex CLI
+- 零依赖单文件二进制，CUDA 与 C++ 运行时静态链接，仅需 NVIDIA 驱动 ≥580
+- 内置投机解码（MTP/DFlash2/DSpark/EAGLE-4 等）与最高 1M 原生上下文
+- 同时提供 OpenAI 与 Anthropic 兼容 API，支持工具调用
+- 内置 7 语言 Web 仪表盘：模型下载、聊天、吞吐与显存监控、一键接入编码 agent
 
 ## 适用场景
 
-- 在消费级 GPU 上本地运行 GGUF 模型并服务 OpenAI/Anthropic 兼容 API
-- 为编码 agent（Claude Code、Codex CLI 等）提供本地推理后端
-- 通过 Web 仪表盘下载模型、对话并监控显存与吞吐
-- 消费级显存（16 GB VRAM + 32 GB RAM）运行百万级原生上下文
+- 在消费级 GPU 本地运行 GGUF 模型并对外提供 OpenAI 兼容接口
+- 将 Claude Code / Codex CLI 等编码 agent 接到本地模型
+- 在浏览器中下载模型、聊天并监控显存与吞吐
+- 离线/内网环境下的长上下文文档问答（含 PDF/Word 等文档输入）
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L22: **FLYX** is a zero-dependency local LLM engine that fits in a single ~77 MB Windows `.exe` — fast speculative decod
-> L41: - **No install, no dependencies, ~77 MB** — CUDA and C++ runtimes are linked in; only the NVIDIA driver (≥ 580) is 
-> L43: - **One-click coding agent integration** — Speaks OpenAI (Chat Completions, Responses) and Anthropic Messages with 
+> L44: - **One-click coding agent integration** — Speaks OpenAI (Chat Completions, Responses) and Anthropic Messages with 
+> L157: |GPUs|RTX 30 / 40 / 50 series, L4, L40S, A100, H100 (`sm_80`–`sm_120`; `sm_100` in Linux release)|Single GPU per p
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8644d62f69af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `17120239c629` · [字段定义](../../DATASET.md)*

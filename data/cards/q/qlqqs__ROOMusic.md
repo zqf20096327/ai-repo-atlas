@@ -2,9 +2,9 @@
 
 ⭐ 87 · Go · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/qlqqs/ROOMusic) · [官网](https://roomusic.org) · 个人维护 · 中文 README
 
-**自托管音乐串流服务器，AI 管家整理曲库资料**
+**自托管 AI 音乐管家与串流服务器，AI 整理曲库资料**
 
-部署在自己服务器上的音乐库与串流服务：扫描本地音乐目录建库，支持 FLAC/DSD 等格式在浏览器直接播放，向 DLNA/Cast/AirPlay/Squeezelite/OpenSubsonic 客户端投放，服务器端提供均衡、卷积与按声音找相似曲目。AI 部分为可选接入：从 MusicBrainz 等开放资料库自动补全资料、模型判断拿不准的项（须有佐证、可逐条撤销）、对话式查询与修改曲库的管家，以及内置 MCP 服务。面向想在 NAS 上自管音乐的家庭用户。
+单容器部署的自托管音乐串流服务器：扫描音乐目录建库，提供网页播放器与 DLNA/AirPlay 2/Cast/SlimProto/OpenSubsonic 等多路投送，服务器端解码 ALAC/DSD/CUE、参数均衡与卷积。AI 部分：接入用户自己的模型服务（OpenAI Chat Completions / Responses / Anthropic Messages 三种接口）做自动整理的模型判断、联网搜索 MusicBrainz 条目、模型补全简介，以及可对话查曲库/放歌/整理的管家和内置 MCP 服务；不配模型时听歌与标签级自动补全照常运行，每项模型修改须附佐证且可单条或整批撤销。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 自动整理曲库资料，每项修改可单条或整批撤销，模型修改须有佐证
-- 内置 MCP 服务，Claude Code 等客户端可查询和控制播放
-- 服务器端参数均衡、卷积，按声音标签续播相似曲目
-- 多端投放：DLNA、Chromecast、AirPlay 2、SlimProto、OpenSubsonic
+- 接入自有模型服务的 AI 管家与自动整理，修改须附佐证、可逐项撤销
+- 内置 MCP 服务，Claude Code 等 MCP 客户端可查询和修改曲库
+- DLNA / AirPlay 2 / Google Cast / SlimProto / OpenSubsonic 多路投送与多端编组同步
+- 服务器端解码 ALAC、DSD、CUE 分轨，支持参数均衡与卷积
 
 ## 适用场景
 
-- 在 NAS 上自托管音乐库，用手机和客厅音箱播放
-- 让 AI 管家补全专辑厂牌、条码、艺人简介并逐项核对撤销
-- 对照同一专辑的原版和重制版逐一比较
-- 通过 Subsonic 客户端同步收藏、歌单和听歌记录
+- 在 NAS 上自托管自己的音乐库并串流到客厅音箱和手机
+- 让 AI 补全专辑资料、对比原版与重制版，且每条改动可撤销
+- 多房间编组同步播放，不同设备各自应用音效
+- 用一句话从自己的曲库生成歌单
 
 ## 场景标签
 
- · 领域:多媒体/音乐自托管
+ · 领域:音视频/自托管服务
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a642d8c8af13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `be9e621e94ea` · [字段定义](../../DATASET.md)*

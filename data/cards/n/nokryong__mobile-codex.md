@@ -2,15 +2,15 @@
 
 ⭐ 113 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/nokryong/mobile-codex) · 个人维护
 
-**安卓端 Codex 客户端：设备上运行编码代理并协作 Claude/Gemini**
+**安卓端 Codex 独立客户端：本地工具执行+语音+多 agent 协作**
 
-面向 Android 的独立 Codex 客户端，APK 内打包 Codex app-server、Git、Python 和 Node.js，无需 PC 服务器或 Termux 即可在设备上运行编码任务。支持连接 ChatGPT 账号发起会话、邀请 Claude 与 Gemini（Antigravity）作为多代理参与者并用 @ 提及、文件搜索与编辑、Git 差异对比与暂存/回滚、Codex Live 语音交互；可选下载 Arch Linux ARM 环境供 Claude/Antigravity 使用。分发方式为 ARM64 APK，要求 Android 10+，更新经 SHA-256 与签名校验。
+面向 Android 的 Codex 独立客户端，APK 内置打包 Codex app-server、Git、Python 与 Node.js，无需 Termux 或 PC 服务器即可在设备上运行。支持连接 ChatGPT 账户发起对话，邀请 Claude 或 Gemini 作为参与者加入同一项目讨论，提供本地文件搜索/编辑、Git 差异对比、worktree 比较、任务队列管理、活动统计，以及语音通话式的 Codex Live；可选 Linux 环境供部分功能使用。ARM64、Android 10+，APK 安装并带 SHA-256 校验更新机制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- APK 内置 Codex app-server、Git、Python 与 Node.js，本地执行文件与命令工具
-- 多代理协作：@codex/@claude/@gemini/@all 提及，队列可暂停、编辑、重排
-- Codex Live 语音交互与本地文件/Git 审查工具（差异对比、hunk 级暂存与回滚）
-- 可选按需安装 Arch Linux ARM 开发环境（约 152 MB 根文件系统）
+- APK 打包 Codex app-server、Git、Python、Node.js，设备端直接运行工具
+- 可邀请 Claude/Gemini 加入对话，@mention 控制回复者与队列顺序
+- Codex Live 语音交互：说话下达项目指令并听取结果
+- 本地文件编辑、Git side-by-side 对比、文件恢复副本与聊天导出 Markdown
 
 ## 适用场景
 
-- 在手机上直接运行 Codex 编码任务而不用开 PC 或 Termux
-- 让 Claude、Gemini 与 Codex 在同一项目会话中协作并审查改动
-- 移动端查看与回滚 Git 变更、搜索编辑项目文件
-- 通过语音向代理下达项目指令并听取结果
+- 在手机上直接运行 Codex 处理项目代码而无需 PC 服务器
+- 让 Codex、Claude、Gemini 在同一项目中协作讨论并审查改动
+- 通过语音向 Codex 下达任务并回听结果
+- 在移动设备上浏览、编辑文件并逐块审查 Git 变更
 
 ## 场景标签
 
-`多智能体` `语音 Agent` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Run Codex on Android, invite Claude or Gemini to the conversation, and review changes in the same project. The APK b
-> L11: > Mobile Codex is an independent client. OpenAI does not publish this app. Codex requests require internet access a
-> L76: Add Claude or Gemini (Antigravity) from **+ → Invite agents**. They read the conversation so far. Without a partici
+> L84: Add Claude or Gemini (Antigravity) from **+ → Invite agents**. They read the conversation so far. Without a partici
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `42124a379d81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `3e55ae776ee1` · [字段定义](../../DATASET.md)*

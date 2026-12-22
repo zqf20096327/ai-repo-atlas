@@ -2,9 +2,9 @@
 
 ⭐ 71 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护
 
-**免费 AI 服务聚合清单：汇总免费 LLM API/生成工具并标注限额**
+**免费 AI 服务清单：258 项限额、限制与来源核验**
 
-以 awesome 清单形式收录 256 个免费 AI 服务，分为 LLM API、聊天应用、编码代理、图像/视频/音频生成、GPU 与笔记本、额度计划、本地运行等类别；每条目注明免费内容、限制条款、来源链接与最近核验日期。核验机制包括每日机器人可用性检查、60 天内人工复核条款，并提供网站搜索、JSON API、llms.txt 及 npx CLI/MCP 服务器供程序化查询。
+聚合免费 AI 服务的目录：LLM API、聊天应用、编码 agent、图像/视频/音频生成、免费 GPU 与积分计划，共 258 项。每条记录免费额度、限制条款、来源链接与最后核验日期；机器人每日检查可用性，连续三次失败标记为 down，人工至少每 60 天复核条款。提供网站搜索过滤、JSON 数据、llms.txt，以及 `npx awesome-free-ai` CLI 与 stdio MCP server 供终端与 agent 调用。另列出同团队的 9RouterX 网关。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 91 个免费 LLM API，每条标注限额、是否需信用卡与核验日期
-- 每日机器人检查服务可用性，连续 3 次失败标记为 down
-- 提供 npx CLI 与 stdio MCP 服务器，可在 Claude Desktop/Cursor 中检索清单
-- 同一团队的开源网关 9RouterX 将其中 30 个免费 API 收进一个 OpenAI 兼容端点
+- 收录 258 项免费 AI 服务，含 91 个 LLM API，逐项标注限额与限制条款
+- 机器人每日检查服务可用性，人工每 60 天复核条款，条目带核验日期与来源
+- 提供 `npx awesome-free-ai` CLI 与 stdio MCP server，可在 Claude Desktop/Cursor 中搜索目录
+- 支持多语言阅读（英语/印尼语/中文）与 Telegram 周更新
 
 ## 适用场景
 
-- 寻找有免费额度的 LLM API 用于开发测试
-- 查找免费 GPU/算力与额度计划
-- 让 AI agent 通过 MCP 检索可用的免费服务
+- 为项目寻找免信用卡、免注册的免费 LLM API
+- 为 AI agent 接入目录搜索 MCP server 查询免费服务
+- 比较各家免费 GPU 笔记本的额度限制
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, image, video and audio generators, fr
-> L52: 1. **We link the source.** Every number comes from the provider's own pricing or limits page, quoted and dated. If 
-> L36: The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-fre
+> L53: 2. **A bot checks every day.** It opens every service and every keyless API. After three failures in a row the entr
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c8ac532288a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cf7f2c0250f0` · [字段定义](../../DATASET.md)*

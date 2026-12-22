@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aliasfoxkde/FireCraft) · [官网](https://aliasfoxkde.github.io/FireCraft/) · 个人维护
 
-**给设计师的 Rust 开源位图/矢量/Web 图形编辑器**
+**纯 Rust 重写的开源位图/矢量/Web 图形编辑器**
 
-以 Rust 编写的 Adobe Fireworks 风格图形编辑器，覆盖矢量工具（布尔运算、路径编辑）、位图工具（画笔、选区、26 个滤镜）、文本、符号图层、多格式导入导出（PNG/JPEG/SVG/PSD/GIF 等）与 web 导出工作流。内置 CS6 ExtendScript 方言脚本解释与 CLI 无头自动化，提供 MCP 服务器模式供 AI/agent 接入。Web 端为 wasm/PWA 主发布目标，桌面端覆盖 Linux/Windows/macOS，源码构建需 Rust 工具链。
+以 clean-room 方式独立实现的 Adobe Fireworks 风格图形编辑器，用 Rust 编写，Windows 与 Linux 原生运行，也可通过 WebAssembly + PWA 在浏览器中运行。功能覆盖矢量与位图混合编辑、图层、文本、符号、动画补间、SVG/PSD 等多格式导入导出，以及原生 .fw.png 文件读写。通过共享命令注册表同时驱动 GUI、headless CLI、MCP JSON-RPC 服务器与 SDK，并提供可选扩展（Intelligence、Notebook、Terminal、Debug）。提供发布下载包、网页版与源码构建路径。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 矢量、位图、文本、符号图层一体的图形编辑能力
-- CLI 无头自动化与 CS6 ExtendScript 方言脚本运行
-- MCP（Model Context Protocol）服务器模式供 AI/agent 接入
-- Web (wasm/PWA)、桌面、CLI 三种运行形态
+- 矢量+位图混合编辑，含贝塞尔、布尔运算与非破坏性 Live Effects
+- 原生 .fw.png 读写（mkTS/mkBT 树与未知块保留）
+- 同一命令注册表驱动 GUI、headless CLI、MCP 服务器与 SDK
+- Windows/Linux 原生与 WebAssembly + PWA 浏览器运行
 
 ## 适用场景
 
-- 在浏览器或桌面端进行矢量与位图设计
-- 通过 CLI 批量转换、导出图形资产
-- 把编辑器命令通过 MCP 接入 AI agent 工作流
+- 在 Windows/Linux 或浏览器中做矢量与位图设计
+- 读写 Adobe Fireworks 的 .fw.png 工程文件
+- 通过 CLI 脚本或 MCP 服务器自动化图形处理任务
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:图形设计/桌面与 Web 工具
 
 ## 证据(README 行号)
 
-> L3:  Open Source Raster, Vector &amp; Web Graphics Editor
-> L71: - MCP (Model Context Protocol) server for AI/agent integration
+> L3:  Open-Source Raster, Vector &amp; Web Graphics Editor
+> L43:  Scriptable &amp; Opt-In
+> L91: - **Import / Export:** PNG, JPEG, GIF (static/animated), BMP, TIFF, WebP, WBMP, SVG (two-pass `<defs>` gradients, i
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c5de16141b19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bb6492b4fead` · [字段定义](../../DATASET.md)*

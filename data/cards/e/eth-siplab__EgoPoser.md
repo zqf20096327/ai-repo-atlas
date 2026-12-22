@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
 
-**从头/手部稀疏观测预测全身姿态的实时估计模型**
+**从头/手稀疏观测估计全身姿态的研究代码（ECCV 2024）**
 
-ECCV 2024 论文的官方实现：从头戴设备的头部轨迹与视场内间歇性手部追踪预测全身姿态，采用全局运动分解、视场建模、SlowFast 时序模块与体型感知估计，提供在线（仅过去与当前帧）与离线两种版本，论文报告推理速度超过 600fps。面向计算机视觉与 XR 研究者，支持 AMASS、HPS、Nymeria 数据集训练与测试，提供预训练模型与 head-only 推理脚本，依赖 SMPL/SMPL+H 身体模型。
+EgoPoser 是 ETH 苏黎世 SIPLab 发布的 ECCV 2024 论文官方实现：从头显/眼镜的头部轨迹与视场内的间歇性手部追踪输入，预测全身姿态。关键机制包括视场外手部掩码建模、全局运动分解（空间/时间归一化）、SlowFast 时序模块与体型感知估计；提供在线（仅过去帧）与离线版本，支持仅头部输入与 Aria 眼镜（手部用 WiLoR）。训练/评估依赖 AMASS、HPS、Nymeria 数据集与 SMPL+H 人体模型，Python 3.10 环境经 conda 或 pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ ECCV 2024 论文的官方实现：从头戴设备的头部轨迹与视场内间�
 
 ## 能力要点
 
-- 支持仅头部轨迹、头部+手部、头部+自我中心视频三种输入配置
-- 提供在线与离线模型，在线版仅用过去与当前帧预测
-- 支持 Aria 眼镜与 WiLoR 手部追踪的 Nymeria 数据处理流程
-- 体型感知估计，可适配不同身材用户
+- 从头部轨迹或间歇性手部追踪预测全身姿态，含体型感知估计
+- 提供在线与离线两版模型，官方报告推理速度超过 600fps
+- 支持 Aria 眼镜与 Nymeria 数据集，手部姿态来自 WiLoR
+- 提供预训练模型（Google Drive）与自行推理脚本 infer_headonly.py
 
 ## 适用场景
 
-- 为 VR/AR 头显场景生成免外部动捕的全身姿态
-- 在 AMASS/HPS/Nymeria 数据集上复现或对比姿态估计方法
-- 只有头部轨迹时离线推断全身动作
+- 从 Aria 眼镜记录的头部轨迹生成全身动捕数据
+- 在 VR/AR 中驱动 avatar 的全身动画
+- 复现论文实验并与其他第一人称姿态估计方法对比
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+ · 领域:计算机视觉/人体姿态估计
 
 ## 证据(README 行号)
 
 > L11: > Full-body egocentric pose estimation from head and hand poses alone has become an active area of research to powe
 > L14: **From egocentric video to full-body motion.** SLAM gives the head pose in every frame. Hand tracking gives the han
-> L41: **Try it on your own data.** You only need a head trajectory:
+> L34: Update: Head-Only Pose Estimation, Offline Evaluation and Aria Support
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `632049ee3ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `571fe07ce19e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 56 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/loan-default-detective) · 个人维护
 
-**用 6 种经典 ML 模型预测 135 万笔贷款违约的教学型分析项目**
+**用 6 种 ML 模型预测 135 万笔贷款违约并对比评估**
 
-基于公开 Lending Club 贷款数据（1,353,695 笔中留出测试集 203,154 笔、违约率 19.5%）的端到端机器学习项目：并行做贷款违约分类（Logistic Regression、Decision Tree、Random Forest、SVM、KNN、Naive Bayes）与利率回归（Linear Regression），在统一的 accuracy/precision/recall/F1/ROC-AUC 指标下对比。重点讨论类不平衡下 accuracy 的误导、precision/recall 权衡，以及移除贷后数据泄漏列（recoveries）前后的 AUC 差异。提供按序运行的数据加载、预处理、训练、评估脚本与 6 个 notebook，原始数据需从 Kaggle 自行下载。面向学习与实践经典监督学习方法的使用者。
+基于 Lending Club 公开放贷数据集（约 135 万条）的分析项目：并行运行两个预测任务——分类（是否会违约，使用 Logistic Regression、决策树、随机森林、SVM、KNN、朴素贝叶斯）与回归（利率预测，线性回归），所有分类器在同一保留测试集上以统一指标比较。提供数据加载、预处理、训练与评估的脚本流水线和 6 个按序阅读的 Kaggle notebook，重点演示类别不平衡下准确率指标的局限、ROC-AUC 的使用，以及事后识别并剔除数据泄漏列（recoveries）的过程。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 6 种分类器 + 线性回归在统一指标下直接对比
-- 识别并移除数据泄漏列（recoveries），AUC 从约 0.90 修正到 0.71
-- 围绕类不平衡分析 accuracy 陷阱与 precision/recall 权衡
-- 完整流水线：data_load → preprocess → train → evaluate，附 6 个 notebook
+- 6 个分类器在同一测试集（203,154 条、19.5% 违约率）上统一指标对比
+- 数据泄漏案例复盘：recoveries 列导致 AUC 虚高至 0.90，剔除后为 0.71
+- 提供随机森林与逻辑回归预训练模型，可通过 Hugging Face Hub 下载
+- git clone + requirements.txt 即可运行，notebook 可在 Kaggle 打开
 
 ## 适用场景
 
-- 我想学习如何在类不平衡数据上评估违约预测模型
-- 我想参考一个包含数据清洗、特征缩放、多模型对比的完整 ML 项目结构
-- 我想了解数据泄漏如何虚高模型指标并如何排查
+- 学习在类别不平衡场景下如何选择和解读评估指标
+- 了解数据泄漏如何虚高模型表现及其排查过程
+- 复现贷款违约预测的完整流水线（清洗→预处理→训练→评估）
 
 ## 场景标签
 
-`教程课程` `金融量化` · 领域:学习与行业
+`金融量化` `模型评测` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project uses a public lending dataset (loan amount, interest rate, installment, debt-to-income, revolving utili
-> L19: 1. **Accuracy is a trap:** predicting "no default" for every loan scores 80.5% accuracy and catches 0% of defaults.
+> L97: 4. **Train and evaluate the classifiers**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `923501823569` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bf0d08f9a493` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lastreload/mnemonic-proxy) · [官网](https://lastreload.github.io/mnemonic-proxy/) · 个人维护
 
-**为本地模型上的编码 agent 管理上下文的代理：归档并按需召回**
+**为本地模型编码代理管理上下文的代理服务器**
 
-一个位于编码 agent 与本地模型服务器之间的代理：当上下文窗口将满时，旧的工具输出被替换为带 id 的单行回执，原文逐字存入本地 SQLite 归档，模型通过 `recall` 工具搜索并读回。支持的 agent 包括 Claude Code、Codex、opencode 等，模型服务器包括 llama-server、Ollama、LM Studio 等 OpenAI 兼容服务器。仅依赖 Python 3.10+ 标准库，无数据库服务器、向量库、嵌入模型。快速恢复（保存引擎状态）仅限 llama-server 与 Strata 等支持的服务器；搜索按词匹配而非语义。
+位于编码代理与本地模型服务器之间的上下文管理代理：旧工具输出从提示中移出但逐字存入本地 SQLite 归档，模型通过 recall 工具按需检索原文，避免自动压缩导致的摘要递减。支持在引擎可保存状态的服务器上保存/恢复引擎状态以快速续会话；另提供只读 MCP 服务器（mnemonic-mcp）供新会话回查归档。纯 Python 标准库实现，无数据库/向量库/嵌入模型依赖，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 逐字归档：旧工具输出不摘要、不丢弃，存入本地 SQLite 文件
-- 代理自行响应 recall 工具调用，模型可搜索并读回原文
-- 支持的服务器上可将引擎状态存盘，长会话秒级恢复
-- 无数据库、向量库、嵌入模型、Docker、GPU、API key 依赖
+- 逐字归档 + recall 工具按需读回，不做摘要
+- 在 llama-server、Strata 等引擎上保存状态实现秒级续会话
+- mnemonic-mcp 只读 MCP 服务器，可跨会话回查归档
+- 无数据库/向量库/GPU/API key 依赖，SQLite 本地存储
 
 ## 适用场景
 
-- 本地小上下文窗口模型上让编码 agent 长时间工作
-- 避免 auto-compaction 摘要导致遗忘细节与重复研究
-- 长会话中断后快速恢复到之前状态
+- 用小上下文窗口的本地模型跑数小时的编码代理会话
+- 避免自动压缩导致代理遗忘早期工具输出细节
+- 新会话回查历史对话中的原始代码片段
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Mnemonic Proxy works differently. It sits between your agent and your model server. Old tool outputs leave the
-> L22: any OpenAI-compatible server) and a coding agent (Claude Code, Codex, opencode, pi, omp, Hermes, DeepSeek Harness, 
-> L75: The proxy does not run a model itself. It talks to your server.
+> L92: The proxy does not run a model itself. It talks to your server.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7dd547debaee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af67f4b45fff` · [字段定义](../../DATASET.md)*

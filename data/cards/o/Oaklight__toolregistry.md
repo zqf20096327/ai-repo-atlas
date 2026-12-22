@@ -1,10 +1,10 @@
 # Oaklight/toolregistry
 
-⭐ 67 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护
 
-**为函数调用 LLM 应用统一注册与执行工具的 Python 库**
+**面向 function-calling LLM 开发者的协议无关工具注册管理库**
 
-面向构建 function-calling LLM 应用的开发者，提供协议无关的工具管理层：从原生 Python 函数/类、MCP 服务器、OpenAPI 规格或 LangChain 工具统一注册，生成 OpenAI/Anthropic/Gemini 三种格式的工具 schema，并执行调用。支持线程/进程池并发、按工具的超时与并发控制、基于标签的权限策略（allow/deny/ask）、JSONC/YAML 声明式配置与内置 Web 管理面板（中英文）。核心库运行时依赖仅 pydantic 与 llm-rosetta，要求 Python ≥3.10，以 PyPI 包形式分发，并有配套 server 与 hub 两个子包及 arXiv 论文。
+为 function-calling 应用提供统一的工具管理层：从原生 Python 函数/类、MCP 服务器、OpenAPI 规范或 LangChain 工具注册工具，经 llm-rosetta 生成 OpenAI、Anthropic、Gemini 三种格式的 tool schema，并支持线程/进程池并发执行、按工具的超时与并发控制、基于标签的权限策略（READ_ONLY/DESTRUCTIVE/NETWORK 等）。核心库仅依赖 pydantic 与 llm-rosetta，HTTP 客户端等均为内置 vendored 实现；生态含 toolregistry-server（通过 OpenAPI 与 MCP 暴露工具）与 toolregistry-hub（现成工具集）。有 arXiv 论文佐证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接口注册 MCP、OpenAPI、LangChain、原生 Python 四类工具来源
-- 经 llm-rosetta 生成 OpenAI/Anthropic/Gemini 三种工具 schema
-- 标签化权限策略（READ_ONLY/DESTRUCTIVE/NETWORK）与并发/超时控制
-- 内置 Web 管理面板（EN/ZH），核心库零额外依赖
+- 统一接口注册 MCP、OpenAPI、LangChain 与原生 Python 工具
+- 生成 OpenAI/Anthropic/Gemini 三种 provider 的 tool schema
+- 线程/进程池并发执行，带每工具超时与并发控制
+- 基于标签的权限策略（allow/deny/ask）与工具元数据/命名空间
 
 ## 适用场景
 
-- 为多 provider 的 LLM 应用统一管理工具注册与调用
-- 把已有 MCP 服务器或 OpenAPI 接口暴露给函数调用模型
-- 给 agent 工具调用加权限控制与运行监控
+- 为多 provider 的 function-calling 应用统一管理工具定义
+- 把 MCP 服务器或 OpenAPI 规范中的工具接入自有 agent
+- 按权限标签控制 agent 可调用工具的范围
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `a1f37210b2bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `07d29e094922` · [字段定义](../../DATASET.md)*

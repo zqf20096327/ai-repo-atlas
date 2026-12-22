@@ -2,9 +2,9 @@
 
 ⭐ 30 · 推送 2026-12-21 · [GitHub](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · [官网](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · 个人维护
 
-**MLLM 模态先验研究论文清单：收录缓解、评测与相关工作**
+**多模态大模型模态先验相关论文整理清单**
 
-整理多模态大语言模型（MLLM）模态先验相关论文的文献清单仓库。模态先验指视觉编码器与语言模型在预训练中获得的固有偏差（视觉先验、语言先验等），影响模型跨模态理解与生成并可能导致幻觉。清单按缓解方法、基准与数据集、评测、相关工作及 VQA 语言先验早期研究等类别组织，条目标注日期与会议出处，持续更新中。面向从事多模态幻觉与偏差研究的人员。
+整理 MLLM 中模态先验（视觉先验、语言先验等）相关论文的清单仓库，将论文按主题分类：缓解（去偏/反幻觉方法）、基准与数据集、评估、相关工作，以及 VQA 语言先验方向的早期研究（2016-2023）。条目为按日期排列的论文标题，部分附代码链接。内容面向研究模态先验与幻觉问题的研究者，持续更新，无安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 按 Mitigation/Benchmark & Dataset/Evaluation/Related Works 等类别组织论文
-- 收录 2016 年起的 VQA 语言先验早期研究脉络
-- 条目标注发表日期或会议出处
+- 论文按缓解、基准与数据集、评估、相关工作等类别组织
+- 覆盖 2016 年至 2025 年的模态先验与 VQA 语言先验研究
+- 部分条目附代码仓库链接
 
 ## 适用场景
 
-- 查找 MLLM 幻觉与模态先验的缓解方法论文
-- 调研语言先验相关的基准与数据集
-- 追溯 VQA 语言偏差研究的早期工作
+- 查找 MLLM 幻觉与模态先验缓解方向的论文
+- 调研 VQA 语言先验问题的历史研究脉络
+- 为多模态模型评估寻找相关基准与数据集
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: This is a repository for organizing papres related to modality priors of Multimodal Large Language Models (MLLM).
-> L11: ### Mitigation
+> L9: ## Paper List (Updating...)
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `0cbe630e3418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `080e83de90e3` · [字段定义](../../DATASET.md)*

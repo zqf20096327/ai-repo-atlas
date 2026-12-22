@@ -2,9 +2,9 @@
 
 ⭐ 79 · Go · 推送 2026-12-21 · [GitHub](https://github.com/JawherKl/llm-api-gateway) · [官网](https://medium.com/@jawherkl/unified-llm-api-gateway-one-api-to-rule-them-all-f9c585d20923) · 个人维护
 
-**为开发者聚合多家 LLM API 的 Go 网关：统一端点+缓存+限流**
+**统一网关：一个 API 接入多家 LLM，带缓存限流监控**
 
-用 Go/Gin 编写的 LLM API 网关，将 OpenAI、Hugging Face、Groq、Anthropic、Gemini、OpenRouter 等后端聚合为单一 /query 端点，各 provider 由独立微服务适配器封装。内置 Redis 结果缓存（prompt+参数作键）、基于 Redis 的每键限流、API key/JWT 认证、JSON 结构化日志与 Prometheus 指标，提供 Docker Compose 与 Kubernetes 清单部署，并附 NestJS 管理后台。用量计费、追踪、多 provider 扇出、流式等能力标注为计划中。
+用 Go 编写的 LLM API 网关，将 OpenAI、Hugging Face、Groq、Anthropic、Gemini、OpenRouter 等后端的调用聚合归一为单一 /query 端点。每个 provider 由独立微服务适配器封装；Redis 提供结果缓存（prompt+参数为键）与跨实例令牌桶限流；支持 API key/JWT 认证、JSON 结构化日志、Prometheus 指标，以及 Docker Compose/K8s 部署清单，附 NestJS 管理面板。用量计费、流式输出、模型回退等仍在规划阶段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一 /query 端点聚合多家 LLM 后端，各 provider 独立适配器微服务
-- Redis 结果缓存与每键限流（跨实例共享）
-- API key/JWT 认证与 Prometheus 指标端点
-- 提供 Docker Compose 与 Kubernetes 部署清单
+- 单一 /query 端点统一接入 OpenAI、Hugging Face、Groq、Anthropic、Gemini、OpenRouter
+- Redis 结果缓存与按 key 的限流
+- 每 provider 独立微服务适配器架构
+- Docker/K8s 部署清单与 Prometheus 指标、管理面板
 
 ## 适用场景
 
-- 为应用提供统一入口接入多家 LLM 服务
-- 对 LLM 调用做统一缓存、限流与监控
-- 在 Kubernetes 上部署多后端 LLM 网关
+- 为应用提供统一的 LLM 调用入口，屏蔽多家 provider 差异
+- 用 Redis 缓存与限流控制 LLM 调用成本与配额
+- 以 Docker/K8s 部署带监控的生产环境 LLM 网关
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L13: **Unified LLM API Gateway** is a scalable, extensible platform that aggregates and normalises calls to multiple LLM
-> L14: It provides a unified API with built-in caching, rate limiting, authentication, logging, metrics, and production-re
+> L27: - **LLM Adapters (microservices):**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d4133791e61f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7bcddef450c8` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
 
-**中英双语 ML/LLM 学习笔记网站，免费阅读**
+**面向 ML/LLM 学习者的中英双语免费学习笔记站**
 
-以静态站点形式发布的机器学习与大语言模型双语学习笔记，覆盖 Transformer 架构、训练与后训练、推理与 Agent、AI 基础设施等主题，配有逐步图示、手推公式示例和编码练习，附带技术时间线与面试自查路线。无需注册即可阅读，进度保存在浏览器本地。本地运行只需 Python 3.12 与几个 pip 包，无数据库；提供脚本将笔记检索接入 Claude/Codex 等编程助手的对话（本地搜索，Node.js 22.13+）。
+一个关于机器学习与大语言模型的双语学习笔记网站：内容覆盖 Transformer 架构、BERT、CLIP 多模态、训练基础、深度强化学习、post-training、LLM-as-a-Judge、推理、检索、Agents、AI 基础设施与生产级 ML 系统等主题，配有逐步推导图示、手工计算示例与编码练习。免费阅读、无需注册，进度保存在浏览器中。本地以 Python 3.12 构建静态站点运行，另提供 Node.js CLI 将笔记接入 claude/codex 编码助手辅助查阅。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 中英双语笔记，含逐步图示与手推梯度/Token 追踪示例
-- 按学习目标组织路线：面试准备、ML 入门、专题深入、历史脉络
-- 可本地构建运行，无数据库依赖，进度存于浏览器
-- 提供脚本把本地笔记检索接入编程助手对话（含 CLI/MCP）
+- 中英双语文本，配有逐步图示与手工推导示例
+- 本地检索：node setup.mjs 接入 claude/codex 助手查笔记
+- 社区协作模式：issue 反馈、PR、区域评审与贡献者页面
+- 支持本地构建站点（_site/）与本地服务（--serve）
 
 ## 适用场景
 
-- 准备 ML/LLM 岗位面试，自查 Q、K、V 等基础概念
-- 从头学习 Transformer 架构与训练原理
-- 查阅某个主题的论文、讲义与可运行示例的对照笔记
-- 在编码时让 AI 助手引用本地笔记检索结果
+- 为算法面试准备：讲解 Q、K、V 并按角色选题自测
+- 从零入门 ML：训练小模型观察权重变化对误差的影响
+- 按学习路线深入某个主题（如 Transformer 架构数学）
+- 编码时通过本地检索在 AI 助手中查笔记出处
 
 ## 场景标签
 
@@ -39,8 +39,9 @@
 ## 证据(README 行号)
 
 > L3: **Bilingual notes on ML and language models.** Work out a gradient by hand or follow a token through a Transformer.
-> L9: Free to read, no sign-up. Progress stays in your browser. Export a backup from My reading before switching devices.
-> L52: These are working notes, not an official curriculum. We share public knowledge, never company-specific material. No
+> L30: - **How models work:** Transformer walkthrough · BERT · CLIP and multimodal learning
+> L34: - **Building and running models:** From formulas to code · An ML system in production · Inside the runtime · System
+> L69: To look things up while you code, clone this repo and run `node services/notes/setup.mjs claude` or `node services/
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f983e7edf490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `14fd2f13fb5c` · [字段定义](../../DATASET.md)*

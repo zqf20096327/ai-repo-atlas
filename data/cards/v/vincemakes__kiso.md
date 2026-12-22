@@ -1,10 +1,10 @@
 # vincemakes/kiso
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
+⭐ 99 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护
 
-**给开发者提供崩溃后可恢复的持久化编码 agent 运行环境**
+**给开发者的持久化 agent 框架：崩溃可恢复的终端/浏览器编码代理**
 
-以 2,200 行上限的 TypeScript 内核为底座的持久化 agent 框架：会话以 JSONL 日志追加式存储，崩溃或 kill -9 后可从已提交前缀恢复；支持审批模式链、后台任务、上下文自动压缩（上限 400K）、项目记忆笔记与五种内置扩展（MCP/skills/subagents 等）。在此内核之上提供终端与浏览器（本机 Web 应用）两形态的编码 agent，另以 SDK（kiso-runtime/kiso-core/provider 适配器）供自建 agent。仅支持 macOS/Linux，Node ≥ 22，暂不支持 Windows。
+kiso 是一个以 TypeScript 编写的持久化 agent harness：内核限制在 2,200 行，采用事件溯源方式将会话保存为 JSONL 日志，进程崩溃或 kill -9 后可用 kiso resume 从已提交前缀继续，未知结果的副作用交由人工确认而非静默重试。在内核之上提供终端 TUI 与本地浏览器两种界面，支持审批模式（default/accept-edits/plan/full-access）、后台任务、项目记忆笔记、上下文自动压缩（上限 400K）。同时作为库发布（@vincemakes/kiso-runtime），供开发者自行构建 agent。当前仅支持 macOS 与 Linux，Node ≥ 22。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 会话持久化：崩溃或 kill -9 后 kiso resume 从已提交前缀继续
-- 支持多模型接入：DeepSeek/Claude/GPT、ChatGPT 订阅登录、任意 OpenAI 兼容端点
-- 浏览器版 kiso web 支持跨设备接管会话与 Work 之间互发消息
-- 以 SDK 形式暴露会话存储、agent 工厂与类型化事件流供自建 agent
+- 崩溃/kill -9 后从持久化已提交前缀恢复会话，未知结果命令转交人工确认
+- 每个会话为可读的 JSONL 日志，每轮记录输入、输出、缓存命中与速度
+- 四档审批模式叠加 deny>allow>ask 规则链，不可恢复的破坏性命令一律拒绝
+- 内核上限 2,200 行，含 52 条 ADR 设计记录，发布为 SDK 供自行构建 agent
 
 ## 适用场景
 
-- 在终端里运行编码任务，崩溃后无损恢复上下文
-- 在手机或浏览器上接管并继续终端里开启的会话
-- 基于 kiso-runtime SDK 自建持久化 agent
+- 在终端里运行可崩溃恢复的编码代理执行长任务
+- 用 SDK 的 session store、agent factory 与事件流自建 agent
+- 在手机或浏览器上继续终端里未完成的会话并处理审批
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L6: A TypeScript kernel capped at 2,200 lines, and a coding agent built on it.
 > L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
 > L142: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a typ
-> L5: **In your terminal or your browser. Any model you have. A `kill -9` costs you nothing.**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `64067e8d8639` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f3dc4fe5c881` · [字段定义](../../DATASET.md)*

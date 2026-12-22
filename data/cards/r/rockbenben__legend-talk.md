@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rockbenben/legend-talk) · [官网](https://talk.newzone.top/) · 个人维护 · 中文 README
 
-**与161位思想家进行多轮AI圆桌辩论的本地优先网页应用**
+**与 161 位历史思想家进行多轮 AI 圆桌辩论的本地优先 Web 应用**
 
-浏览器端 React 应用：将 2–10 位预设思想家组成多轮辩论，每轮各角色从自身框架发言，AI 主持人归纳分歧并抛出下一轮开放问题。用户可输入话题由 AI 自动组局、手选阵容、随机开局或与单一思想家 1对1 对话；支持中途重定向、编辑重生成、分支、AI 摘要、搜索与分享。local-first 存储于 IndexedDB/localStorage，API key AES 加密，需用户自备 key。MIT 许可，支持 18 种语言界面。
+基于 React 的浏览器端应用，将 2–10 位预设思想家组成多轮圆桌讨论，每位按自身框架发言，主持人协调分歧并推进轮次；支持自动组队、手动选人、1 对 1 对话与随机开局。用户以主持人身份中途引导话题、给嘉宾分配任务、编辑重试或从任意消息分叉。数据存于本地 IndexedDB/localStorage，API key AES 加密，支持 18 种语言界面。需要用户自备 API key，部分供应商经默认公共 CORS 代理转发请求。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
 - 161 位预设思想家、15 个领域，可即时创建自定义角色
-- AI 主持人逐轮综合分歧并生成下一轮引导问题
-- 开箱接入 24 个 provider，兼容任意 OpenAI-compatible API 与本地服务器
-- local-first：零 CDN、自托管字体，可离线并在受限 WebView（如微信）中运行
+- 多轮辩论机制：主持人调度、焦点卡引导、最多 10 轮自动暂停
+- 24 个开箱即用的供应商 + 任意 OpenAI 兼容端点（含 LM Studio/Ollama/llama.cpp 一键起点）
+- 本地优先存储、零 CDN、离线可用、18 种语言
 
 ## 适用场景
 
-- 输入一个话题，让观点冲突的思想家自动组局辩论
-- 手选 thinkers 组圆桌，在辩论中作为主持人引导方向
-- 通过 OpenAI-compatible 地址连接本地模型进行 1对1 对话
+- 就一个问题组织多位思想家视角的圆桌辩论
+- 与某位思想家 1 对 1 对话
+- 用分享链接或深链接还原特定阵容与对话
+- 在受限网络/离线环境下本地运行 AI 对话工具
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L35: Legend Talk convenes 2–10 historical or contemporary thinkers into a multi-round debate. Each round, every voice ar
-> L117: 24 providers out of the box — international, China-based, and aggregators:
-> L165: Build and host the `dist/` folder on any static host (Vercel, Netlify, GitHub Pages, …):
+> L35: Legend Talk convenes 2–10 historical or contemporary thinkers into a multi-round debate. Each thinker argues from t
+> L41: - **Consult one mind** — go 1-on-1 with any of 161 thinkers, each reasoning through their own framework, not generi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `1e56313753a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b6e01c202cb` · [字段定义](../../DATASET.md)*

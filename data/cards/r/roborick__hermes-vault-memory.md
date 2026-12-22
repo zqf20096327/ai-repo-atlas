@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/roborick/hermes-vault-memory) · 个人维护
 
-**为 Hermes agent 记忆系统做基准对比，并产出 Markdown 库记忆插件**
+**为 Hermes agent 做的记忆方案横评与 Markdown 记忆插件**
 
-包含两部分：对约 23 个 Hermes agent 记忆系统进行多轮（round 1–10b）基准对比的测试报告，以及在对比中诞生的记忆插件——每个会话导出为一条 Markdown 笔记，用 SQLite FTS5/BM25 本地全文索引检索，存储零 LLM 调用、无服务器、数据留在本机。报告给出各系统在固定上下文预算、改写问题、变更事实、决策类问题等维度的得分与误差范围，并列出关键词改写匹配弱等局限。面向使用 Hermes agent 并需要为会话记忆选型的用户。
+本仓库包含两部分：一是针对 Hermes agent 的记忆方案 bake-off，通过 12+ 轮对比实验，用统一评测题目、Haiku/GPT 评审与误差区间，比较约 23 个记忆系统在本机历史与 LongMemEval-S 公开基准上的召回率、决策正确率与改写/变更事实题表现；二是从评测中产出的插件，以每会话一个 Markdown 笔记的形式存储，用 SQLite FTS5/BM25 本地全文检索，不存 AI 摘要、存储零 LLM 调用、检索约 22 毫秒。面向使用 Hermes agent 并需评估或选型记忆方案的用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每会话一条 Markdown 笔记 + SQLite FTS5/BM25 本地全文检索，检索约 22 ms
-- 存储零 LLM 调用、不存 AI 摘要，保留精确 ID，成本为零且全部本地
-- 10 轮基准测试覆盖约 23 个记忆系统，含等上下文预算、改写问题、变更事实等维度
-- 双评审（Haiku 与 GPT）一致性与误差范围报告
+- 12+ 轮对比实验，覆盖约 23 个记忆系统与统一上下文预算（33k）
+- 附带的 vault 插件：Markdown 笔记 + SQLite FTS5/BM25 本地全文检索，零 LLM 调用存储
+- 公开报告改写问题与变更事实题两类失败模式及实测分数
+- 列出各系统最佳成绩对比表与每轮详细报告（REPORT.md/report/*.md）
 
 ## 适用场景
 
-- 为 Hermes agent 选择或搭建会话记忆方案前查看各系统实测对比
-- 让 agent 通过本地全文检索找回历史会话中的精确细节（PR 号、命令、决策）
-- 在不上传数据的前提下保持 agent 对过往工作的记忆
+- 为 Hermes agent 选型或评估记忆插件
+- 参考评测方法学设计自己的记忆系统对比实验
+- 需要一个零成本、本地运行、精确检索会话历史的记忆插件
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: A memory bake-off for the Hermes agent, and the plugin that came
 > L9:  one Markdown note per session, searched with a local full-text index (SQLite FTS5/BM25). Across the rounds on that
-> L121: - **Round 1** (REPORT.md) and **round 2** (report/ROUND2.md): first comparison,
+> L55: |Markdown vault + SQLite FTS5/BM25|77%|33k context|6|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f2d3dd790eff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `773fc94cecaf` · [字段定义](../../DATASET.md)*

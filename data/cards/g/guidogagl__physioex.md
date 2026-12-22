@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/guidogagl/physioex) · [官网](https://guidogagl.github.io/physioex/) · 个人维护
 
-**睡眠分期可解释深度学习研究库：训练、评估与归因**
+**面向睡眠分期研究者的可解释深度学习训练与评估库**
 
-PyTorch 编写的 Python 库，提供睡眠分期模型的标准训练与评估流程：19 个睡眠数据集直接从原始记录读取并懒式预处理缓存；经典分期架构、心肺信号模型与预训练基础编码器共享统一接口，可通过 load_from_pretrained 加载已发布权重；提供梯度归因、概念/原型方法与 LRP 等可解释性工具及守恒诊断；附信号、睡眠图与归因的可视化（含离线 HTML 夜间浏览器）与 MNE 导出。命令行支持 train/finetune/test_model。面向睡眠研究科研人员。
+PhysioEx 是一个基于 PyTorch 的 Python 库，用于可解释的睡眠分期：提供 21 个睡眠数据集的统一读取与懒式预处理缓存、经典分期架构的统一接口与预训练权重加载、命令行与 Python 的训练/微调/测试流程、嵌入提取与线性探测，以及梯度归因、概念/原型方法和 LRP 等可解释性方法。模型包（如 physioex-zoo）通过 entry points 插入；2.x 中部分架构已标记弃用，2.2.0 移除了部分模型并迁往 zoo 包。面向睡眠研究与深度学习可解释性研究者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ PyTorch 编写的 Python 库，提供睡眠分期模型的标准训练与评估�
 
 ## 能力要点
 
-- 19 个睡眠数据集按名解析，直接读取原始记录并磁盘缓存预处理
-- 梯度归因（含 DFT/STFT 变体）、概念/原型方法与 LRP，附守恒诊断
-- 经典架构、心肺模型与 9 个预训练编码器统一接口，预训练权重可加载
-- PyTorch 训练评估循环与 CLI（train/finetune/test_model）
+- 直接读取 21 个睡眠数据集的原始记录，预处理懒式按通道执行并缓存到磁盘
+- 提供 Saliency、Integrated Gradients、LRP 等多种归因与可解释方法及守恒诊断
+- 训练/评估支持 Python API 与 CLI（train/finetune/test_model）
+- 整夜信号、睡眠图与归因可视化，可导出为离线可缩放 HTML 或 MNE
 
 ## 适用场景
 
-- 复现与训练文献中的睡眠分期模型
-- 对分期模型做梯度归因与概念级解释
-- 加载预训练编码器做 EEG 嵌入提取与线性探针
-- 将整夜预测导出为可缩放的离线 HTML 浏览
+- 训练和评估睡眠分期模型而无需重复实现经典架构
+- 对预训练睡眠编码器做嵌入提取与线性探测
+- 对 EEG/心呼吸信号做整夜分期并可视化归因结果
+- 在多个公开睡眠数据集上复现已发表模型结果
 
 ## 场景标签
 
-`科研工具` `模型训练` `微调` `模型评测` · 领域:评测与运维
+`微调` `模型训练` `科研工具` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: **PhysioEx (Physiological Signal Explainer)** is a Python library for explainable sleep staging with deep learning.
 > L15: PhysioEx provides a standard, reproducible way to train and evaluate
-> L28: - **Explainability.** Gradient-based attribution (Saliency, Input×Gradient,
+> L29: - **Explainability.** Gradient-based attribution (Saliency, Input×Gradient,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1dbf8653af59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1eae16ae2006` · [字段定义](../../DATASET.md)*

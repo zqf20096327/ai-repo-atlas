@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
 
-**给编码 agent 的 SQLite 持久记忆层，做低成本证据检索**
+**给 coding agent 提供的 SQLite 持久记忆与证据检索层**
 
-DevLoops 开源的编码 agent 感知层架构：为 agent 提供 SQLite 本地持久记忆，替代基于回合的 LLM 探索，将证据收集拆解为大量是非判断调用，再由任意 LLM 担任 writer 一次性生成答案。通过 MCP 运行在 Cursor、OpenCode、Claude Code 等宿主上，自称不是 harness 而是可插入任何 harness 的感知层。README 附带 xz 与 open62541 两个开源库及 GitHub 文档的评测数据，包含四种成本/速度档位，并声明能耗节省尚未实测。面向使用 AI 辅助软件工程、关注成本与上下文丢失问题的开发者。
+由 DevLoops 开源的框架：在编码 agent 与模型之间插入一个本地 SQLite 记忆层，把证据收集拆解为大量是非判断调用（System One 决策模型），写作者阶段可用任意 LLM。通过 MCP 接入 Cursor、OpenCode、Claude Code 等宿主，自称是任何 harness 都可挂载的感知层而非 harness。仓库含 xz 与 open62541 两个库的评测与结果文件，README 以表格列出四种配置的得分、成本与耗时，并注明能耗节省未经测量。
 
 ## 筛选速览
 
@@ -16,28 +16,28 @@ DevLoops 开源的编码 agent 感知层架构：为 agent 提供 SQLite 本地�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SQLite 持久记忆层，会话间不丢失上下文
-- 将证据收集拆为数百个是非判断调用，writer 阶段可用任意 LLM
-- 通过 MCP 接入 Cursor、OpenCode、Claude Code 等宿主
-- 评测含四个档位，提供 evals/ 目录的基准数据
+- 本地 SQLite 持久记忆层，答案不依赖会话上下文
+- 证据收集拆为数百个是非判断调用，用独立 judge 模型
+- 通过 MCP 挂载到 Cursor/OpenCode/Claude Code 等宿主
+- writer 阶段可用任意 LLM，judge 用 Jev 或开源 pplx-decider (27B)
 
 ## 适用场景
 
-- 在 Cursor/Claude Code 里为长任务提供不丢失的记忆
-- 降低编码 agent 问答的成本与耗时
-- 从代码库或 Markdown 文档快速检索答案
+- 为长时间编码任务降低 token 与成本开销
+- 让 agent 回答不随会话丢失项目上下文
+- 对代码库或 Markdown 文档做证据式问答
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Unified-brain has the capability to be always up-to-date and to never depend from session memory, since all the inf
+> L5: On 24/10/2026 I have published as open source software a framework I call unified-brain: fast, cheap but also close 
 > L17: The agent spawned from unified-brain runs through MCP on Cursor, OpenCode or Claude Code etc. allowing you to use i
 > L19: > So to be clear here: unified-brain is not a harness but a perception layer any harness plugs in!
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `3d20126f17ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `cdc4c88eff32` · [字段定义](../../DATASET.md)*

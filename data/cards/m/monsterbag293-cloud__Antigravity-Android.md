@@ -1,10 +1,10 @@
 # monsterbag293-cloud/Antigravity-Android
 
-⭐ 43 · Kotlin · 推送 2026-12-21 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 个人维护
+⭐ 43 · Kotlin · 推送 2026-12-21 · [GitHub](https://github.com/monsterbag293-cloud/Antigravity-Android) · [官网](https://github.com/monsterbag293-cloud/Antigravity-Android/releases) · 组织维护
 
-**在 Android 上原生运行 Google Antigravity agent 工作区的非官方移植**
+**Google Antigravity 的非官方 Android 移植客户端，手机上运行 agent 工作区**
 
-面向 Android 手机/平板用户的非官方 Google Antigravity 客户端：在设备本地的无特权 Debian 12 PRoot 容器内运行官方未修改的 language_server 二进制及 Python 3.12、Node.js v22、Git，提供项目本地存储、语音输入、Swarm 侧车 UI、定时自动化、MCP 服务器接入与内置 Stable/Nightly 更新器。旧 ARMv8.0 设备可启用内置 QEMU 兼容模式。README 明确警告非官方客户端存在服务条款与账号风险，建议使用副账号。
+把 Google Antigravity 的自主 agent 环境与工作区以原生 Android 应用形式移植到手机和平板：在无特权的 Debian 12 PRoot 容器内运行官方未修改的 language_server 二进制、Python 3.12、Node.js v22 与 Git，支持本地项目存储、语音输入（SpeechRecognizer）、Swarm 与定时自动化、远程 HTTP/SSE MCP 服务器与 skills，并提供 Stable/Nightly 双通道更新（SHA-256 校验）。为 ARMv8.0 缺 LSE 的设备捆绑 QEMU 兼容模式；README 明确声明为社区非官方项目，与 Google 无关联，使用存在 ToS 与账号风险。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- PRoot 容器内运行官方 language_server、Python 3.12、Node.js v22 与 Git
-- 支持 BYOK API key、远程 HTTP/SSE MCP 服务器与 skills
-- Swarm 侧车 UI 与可复用会话的定时自动化
-- SHA-256 校验的应用内 Stable/Nightly 双通道更新器
+- ARM64 PRoot 容器内运行官方 language_server 与 Python/Node.js/Git
+- 支持 BYOK API key、远程 MCP 服务器与 skills 扩展
+- Stable 与 Nightly 双通道并行安装，SHA-256 校验的应用内更新
+- 为旧 ARMv8.0 设备提供 QEMU 兼容模式
 
 ## 适用场景
 
-- 在手机或平板上直接使用 Antigravity agent 工作区
-- 移动端管理本地项目存储与语音输入对话
-- 通过定时自动化让 agent 任务在后台持续运行
+- 在 Android 手机/平板上运行 Antigravity agent 工作区
+- 移动端管理本地项目并通过语音输入与 agent 对话
+- 旧款 ARMv8.0 设备上尝试运行后端（兼容性因设备而异）
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: An unofficial native Android port and mobile compatibility runtime for **Google Antigravity**, running Antigravity'
 > L37: - **On-Device ARM64 PRoot Runtime (`2.40.0` Stable · `2.41.1` Nightly Beta):** Runs the official `language_server`,
-> L25: > **Unofficial Client Disclaimer & Account Risk:** This project is an unofficial community port and is not affiliat
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8359b592c820` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9e86c353b494` · [字段定义](../../DATASET.md)*

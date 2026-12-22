@@ -2,9 +2,9 @@
 
 ⭐ 40 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
-**将 Antigravity CLI 转成 Anthropic/OpenAI/Gemini API 的 Go 网关**
+**把 Google AI Pro/Ultra 订阅转为 Anthropic/OpenAI/Gemini 标准 API 的 Go 网关**
 
-单二进制 Go 网关，把官方 Google Antigravity CLI（agy）与 Google AI Ultra 第三方 OAuth（pi-ultra/*）转为标准 Anthropic、OpenAI、Gemini 协议 API，并在 :18890 提供多协议端点、:18891 提供多账号 Web 管理控制台。支持双官方上游通道、每账号独立代理与配额监控、Quota-Balanced 调度与自动故障转移；核心网关无运行时依赖，支持 Docker Compose 部署与源码构建（Go 1.26+）。需本机安装官方 agy CLI 并完成 Google OAuth 登录方可使用。
+单二进制 Go 网关，监听 :18890（AI API）与 :18891（Web 控制台），将未修改的官方 agy ACP 与 Google AI Ultra 第三方 OAuth 两条隔离通道转换成标准 Anthropic、OpenAI、Gemini API，供 Claude Code、Codex CLI、Cursor、Cline、Pi、OpenCode 等客户端按原工作流使用订阅额度。提供多账号池与配额调度（quota-balanced/round-robin 等）、代理与出口 IP 去重、工具调用经临时 MCP 桥驻留续接、三级管家请求治理与本地快速路径。控制台 UI 标签目前为中文。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 将 agy ACP 与 pi-ultra OAuth 转为 Anthropic/OpenAI/Gemini 四种 API 协议
-- 多账号池：独立代理、配额监控、Quota-Balanced/round-robin 等调度策略
-- 单静态二进制、内置 Web UI，核心网关零运行时依赖
-- 支持文本 PDF、图片输入及可选扫描件/音视频转发
+- 单二进制 Go 实现，内嵌管理 UI，静态编译支持 amd64/arm64 的 Linux 与 macOS
+- 双隔离上游通道：官方未修改 agy ACP 与 pi-ultra OAuth，凭据/代理/工作池分离
+- 多账号池配额调度与按账号代理绑定，429/503 流前恢复
+- Anthropic/OpenAI/Gemini 三种标准 API 端点兼容主流编码客户端
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等客户端接入 Antigravity / Google AI Ultra 配额
-- 团队统一管理多个 Google 账号与配额调度
-- 为 OpenAI SDK 或 Gemini CLI 提供本地兼容端点
+- 让 Claude Code/Codex/Cursor 等客户端走自己的 Google AI 订阅额度
+- 在同一台服务器上管理多个 Google 账号并按配额调度
+- 本地或 Linux 服务器自托管统一 API 网关
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Turn the official Google Antigravity CLI (<code>agy</code>) and Google AI Ultra third-party OAuth (<code>pi-ultra/*
-> L24: - **Multi-Protocol APIs (`:18890`)**: Anthropic `/v1/messages`, OpenAI `/v1/chat/completions` and `/v1/responses`, 
-> L27: - **Multi-Account Pool (`:18891`)**: Manage multiple Google accounts across both lanes in one console, with per-acc
+> L4:  One single-binary Go gateway exposing standard Anthropic , OpenAI , and Google Gemini APIs backed by two isolated o
+> L28: Most coding agents lock you into either a single IDE or raw API billing. `agy-acp-gateway` runs on your laptop or L
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e0bf4d284ff0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b10fc881081e` · [字段定义](../../DATASET.md)*

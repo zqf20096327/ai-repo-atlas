@@ -2,9 +2,9 @@
 
 ⭐ 330 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
-**观看并学习你的操作、自动代玩 MMORPG/RPG 的 AI 助手**
+**观看玩家操作并学习模仿的 MMORPG 自动打怪 AI 助手**
 
-以模仿学习为核心的游戏自动化工具：先录制玩家 10–15 分钟的真实操作，用 PyTorch 在录制数据上训练视觉模型（EfficientNet-LSTM、MobileNetV3、ResNet18-LSTM 等多种架构），运行时由模型实时读取屏幕画面并输出键盘/手柄动作，完成挂机刷资源、自动导航与战斗。面向玩家提供 Windows .exe 与图形化 Launcher（采集/训练/运行一键操作），开发者可从源码安装；仅支持 Windows 10/11，GPU 可缩短训练时间（30-60 分钟 vs 2-4 小时）。Launcher 需配置 Google Gemini API key。
+基于 PyTorch 的游戏自动化工具：录制玩家 10–15 分钟操作后训练神经网络（EfficientNet-LSTM、MobileNetV3 等多种架构），通过计算机视觉识别画面并自主执行导航、战斗、拾取等操作，支持 9/29/48/73 四种动作空间与多档输入分辨率。提供 Windows .exe 安装包、交互式 Launcher 仪表盘和 Python 脚本入口；仅支持 Windows 10/11，GPU 训练需另行安装 CUDA 版 PyTorch。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 录制玩家操作→训练→AI 自主代玩的完整流水线
-- 多种神经网络架构与 9/29/48/73 动作空间配置，含手柄动作
-- 图形化 Launcher 一键采集、训练、运行，卡住自动脱离
-- 支持多档输入分辨率（480x270 至 1280x720）
+- 录制玩家操作并模仿其风格的训练流程（collect/train/test 三步）
+- 支持 EfficientNet-LSTM、MobileNetV3 等多种网络架构与 4 种动作空间
+- 交互式 Launcher 仪表盘，集成录制、训练、运行与 API key 配置
+- 提供 Windows .exe 安装包，玩家无需编码即可使用
 
 ## 适用场景
 
-- 挂机时自动刷资源与升级
-- 录制自己的路线让 AI 复现自动导航
-- 在原神等支持游戏中自动战斗与下副本
+- 在原神等 MMORPG 中自动完成采集与刷怪等重复任务
+- 录制自己的游戏路线让模型学习后自动跑图
+- 在低配设备上用 MobileNetV3 进行实时推理
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L20: **BOT-MMORPG-AI** is your personal gaming assistant that uses artificial intelligence to play your favorite MMORPG 
-> L34: Unlike simple macro bots that just repeat actions, this AI **actually learns** how to play by watching you! It uses
-> L232: This trains the neural network on your gameplay. Time depends on your hardware:
+> L53: - 🎯 **Path Recognition**: Knows where to go using computer vision
+> L336: The project uses **PyTorch 2.x** and supports multiple modern neural network architectures optimized for real-time
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `e03651ec5b4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6ddc4cde0e23` · [字段定义](../../DATASET.md)*

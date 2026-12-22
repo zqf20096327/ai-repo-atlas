@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 提供 LSP 动作工具集的社区插件**
+**为 DeepSeek Harness 提供 8 个 LSP 读写工具的插件**
 
-面向 DeepSeek Harness 的插件，把诊断、格式化、补全、代码动作、符号、签名提示、内联提示与重命名八类 LSP 动作接入真实语言服务器（typescript-language-server、gopls、pyright、rust-analyzer 等）。动作优先走官方 ctx.lsp seam，缺席或旧版时回落内置 stdio 客户端；默认只读，格式化与重命名需 enableWriteTools 并经官方 fs/write-intent 与沙箱审批。另提供冻结版本的编辑器 JSON-RPC action 协议与纯 UI 的 VS Code 扩展示例。通过 dsh plugin 命令安装（git/npm/tarball 三通道）。
+面向 DeepSeek Harness 的社区插件，通过 8 个 `lsp_*` 工具为 agent 提供诊断、符号、签名、内联提示、补全等只读能力，以及格式化、重命名、代码动作等写入能力。默认仅注册 5 个只读工具、零网络请求，写入工具需显式开启并经 `fs/write-intent` 沙箱与审批通道；优先复用官方 `ctx.lsp` seam，无 seam 时回退到内置 stdio 客户端。要求宿主机 PATH 中预先安装语言服务器，支持通过 JSON-RPC 协议供 VS Code 等外部编辑器调用。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 八个 lsp_* 工具，默认仅注册五个只读工具
-- 写操作走官方 fs/write-intent waterfall 与沙箱审批，默认只读
-- 编辑器 action 协议 v1：版本冻结、只做加法演进、稳定错误码
-- 结果条数、字符数、字节数与超时均有上限，服务器进程按需懒启动
+- 8 个 LSP 动作工具：5 只读默认启用，3 写入需显式开启
+- 三级规则（fileGlobs→projectMarkers→extensionToLanguage）做 monorepo 多工程路由
+- 写入操作经 fs/write-intent 沙箱与审批链，冲突时 fail-closed 拒绝
+- 冻结版 lsp-actions/v1 JSON-RPC 协议，可作外部编辑器的 IDE 后端
 
 ## 适用场景
 
-- 让 agent 在编码时读取真实语言服务器的诊断与补全反馈
-- VS Code 等编辑器经 lsp.actions.* 协议复用插件能力而不自实现 LSP
-- 在只读权限预设下安全地提供代码分析类工具
+- 让 agent 在编码会话中直接读取类型诊断与补全
+- agent 执行跨文件重命名与格式化前自动预检冲突
+- VS Code 扩展通过 JSON-RPC 调用本插件作为语言服务后端
 
 ## 场景标签
 
- · 领域:开发者工具/编程助手基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9: **让 agent 在真实语言服务器上写代码、改代码——诊断、格式化、补全、代码动作、符号、签名、内联提示与重命名一步到位。**
-> L42: `dsh-lsp-actions` 把 agent 写代码时最需要的那圈反馈接到真实语言服务器上：诊断、格式化、补全、代码动作、符号、签名提示、内联提示与重命名，全部由你 IDE 正在用的那些服务器（`typescript-lan
-> L87: 本插件**只补齐动作面**：导航仍由官方 `ctx.lsp` seam 提供，动作在 seam 缺席、版本过旧或该文件没有 provider 时回落到插件自带的最小 stdio 客户端。
+> L17: `dsh-lsp-actions` 是面向 DeepSeek Harness 的 LSP 动作面插件。官方 `ctx.lsp` seam 负责跳转与导航，本插件补齐完整的读写动作闭环（8 个 `lsp_*` 工具），并附带冻结版本
+> L19: 默认仅注册 5 个只读工具，零网络请求；所有写入面工具须显式开启 `enableWriteTools: true`，并与官方 `write`/`edit` 共用同一条 `fs/write-intent` 沙箱与审批通道。
+> L49: - **优先复用官方 `ctx.lsp` seam**：通过 `ActionRunner` provider 接口逐次调用解析宿主 `ctx.lsp`，未挂载 seam 时自动回退到内置 stdio 语言服务器客户端。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b2c5d5b2ce98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `297b2b643e67` · [字段定义](../../DATASET.md)*

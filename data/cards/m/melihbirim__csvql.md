@@ -2,9 +2,9 @@
 
 ⭐ 33 · Zig · MIT · 推送 2026-12-21 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
-**让 AI agent 在本地以只读 SQL 查询 CSV 文件的 MCP 服务器**
+**给 AI agent 提供只读 CSV SQL 查询的 MCP 服务器**
 
-csvql 以单个 Zig 二进制运行 SELECT 于 CSV/TSV/xlsx 原地，无需导入或服务器，并作为 MCP 服务器供 agent 调用。安全机制包括：SQL 解析器无写语句、二进制无网络代码、--mcp 默认限制在工作目录内、--deny-columns 屏蔽私有列、单次调用输出约 100 行/12 KB 上限、--audit 记录 JSONL 审计日志。发布于 npm、PyPI、Homebrew 与 GitHub Releases 预编译包，也提供 Python/Node 库。
+以单个 Zig 二进制分发的只读 CSV 查询引擎与 MCP 服务器：对就地存放的 CSV/TSV/xlsx 运行 SELECT，无需导入或建库。面向让 AI agent 查询本地数据的场景，通过构建实现安全——解析器无写语句、二进制无网络代码，--mcp 模式限定可访问目录并限制输出行数与 JOIN 规模。仅支持内/左连接与有限子查询，不支持 Parquet/JSON 输入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ csvql 以单个 Zig 二进制运行 SELECT 于 CSV/TSV/xlsx 原地，无需导�
 
 ## 能力要点
 
-- MCP 模式输出上限约 100 行/12 KB，防止填满模型上下文
-- 只读与无网络代码按构造实现，支持 --root 目录限制与 --deny-columns 列级屏蔽
-- 聚合查询内存恒定（8 GB 文件约 74 MB），附带性能复现脚本
-- 提供 csv_query/csv_schema/csv_list 三个 MCP 工具与 Claude Code/Claude Desktop 一键注册
+- 构建级只读：无写语句、无网络代码、默认目录沙箱（--root）
+- MCP 输出上限约 100 行/12 KB，--deny-columns 屏蔽隐私列，--audit 输出 JSONL 审计记录
+- 聚合使用累加器而非装载数据集，0.7 GB 与 8 GB 文件内存均约 74 MB
+- 单二进制分发，另提供 Python/Node 库（csvql-query）
 
 ## 适用场景
 
-- 让 agent 直接查询本地或服务器上的大 CSV 文件而不移动数据
-- 限制 agent 只能读指定目录和指定列
-- 通过 SSH 在数据所在服务器上运行，仅传回 SQL 与小结果集
+- 让 Claude Code/Claude Desktop 等 agent 用 SQL 查询本地大 CSV 文件
+- 远程服务器数据就地查询，仅 SQL 与小结果走网络
+- 对含敏感列的数据做受控分析，屏蔽指定列
 
 ## 场景标签
 
@@ -37,7 +37,9 @@ csvql 以单个 Zig 二进制运行 SELECT 于 CSV/TSV/xlsx 原地，无需导�
 
 ## 证据(README 行号)
 
+> L7: **Give an AI agent SQL over your CSV files, not your computer.** Out of the box it can't write, can't reach the netw
 > L11: csvql (published as `csvql-query` on npm and PyPI, `csvql` on Homebrew) runs `SELECT` on CSV files where they sit: 
+> L58: ## For agents (MCP)
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `c7af0d58813b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `62e5b20e1bb4` · [字段定义](../../DATASET.md)*

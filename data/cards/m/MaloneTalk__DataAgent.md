@@ -1,10 +1,10 @@
 # MaloneTalk/DataAgent
 
-⭐ 89 · Java · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 个人维护 · 中文 README
+⭐ 89 · Java · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MaloneTalk/DataAgent) · 组织维护
 
-**面向业务人员的中文自然语言问数智能体**
+**面向业务人员的中文自然语言问数智能体：问话即出 SQL 分析结果**
 
-Data Agent 是一个自然语言数据分析服务：用户以中文提问，系统经 ReAct 工具调用将问题转为 SQL 或 Python 分析代码，在业务库执行并以流式对话返回结果与图表。核心机制是语义层——按领域组织表、列、关系与指标口径，把业务语言映射到数据表示，不使用向量索引。数据源基于 JDBC 抽象，内置八种数据库类型支持但默认仅含 MySQL 驱动。以 Docker Compose 部署（前端 Vue3 + 后端 + MySQL），也可通过 CLI 与 Skill 供外部 Agent 接入。
+基于 LLM + ReAct 工具调用的数据分析智能体：用户以中文提问，系统将其转成 SQL 或 Python 分析代码并在目标库执行，以 SSE 流式对话返回结果、统计与交互图表（ECharts）。核心机制是不用向量索引的语义层，按领域组织表、列、关系与指标口径，把业务语言映射到数据表示。数据访问基于 JDBC 标准接口，支持运行时按 Maven 坐标安装多数据库驱动。AGPLv3 协议，通过 Docker Compose 部署，并可经 CLI、DSH 插件或 REST 供外部 Agent 接入。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Data Agent 是一个自然语言数据分析服务：用户以中文提问，系
 
 ## 能力要点
 
-- 语义层将业务语言映射到表列、关系与指标口径，不依赖向量检索
-- JDBC 多数据源：内置 MySQL/PostgreSQL/Oracle/ClickHouse/SQL Server/达梦/OceanBase/SQLite 类型
-- 自然语言转 SQL 与 Python 统计分析，完整结果以 result_id 快照保存
-- 可作为 DSH 插件或 CLI + Skill 接入 Codex/Cursor/OpenCode 等外部 Agent
+- 语义层（无向量索引）将业务语言映射到表、列、关系与指标口径
+- 多数据源 JDBC 连接：内置 MySQL 驱动，其余驱动运行时按 Maven 坐标安装
+- 自然语言转 SQL 与 Python 统计分析，结果快照导出 CSV
+- 可作为 DeepSeek Harness 插件或 CLI Skill 供外部 Agent 调用
 
 ## 适用场景
 
-- 业务人员用中文直接查询数据库并生成图表
-- 为多数据库环境沉淀统一的指标口径与语义管理
-- 在本地 Agent 中通过 Skill 完成问数与语义维护
+- 业务人员用中文直接查询数据库拿报表和图表
+- 企业内多数据源统一问数，按角色和表列范围做权限控制
+- 让外部 Agent 通过 Skill 调用问数与语义维护工具
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Data Agent 是一个自然语言数据分析服务：用户以中文提问，系
 ## 证据(README 行号)
 
 > L9: **Data Agent** 是一个面向业务人员的自然语言数据分析智能体：你用中文提问，它把问题理解成 SQL 或 Python 分析代码、执行查询与统计计算，并以流式对话的方式把结果与分析返回给你。它内置**语义层**，把"业务语
-> L83: - **自然语言查数**：基于 LLM + ReAct 工具调用，把自然语言转为 SQL 并在目标库执行；完整有界结果保存为 `result_id`，对话只展示最多 100 行预览，全程流式输出。
+> L84: - **多模型可切换**：内置 OpenAI 兼容接口 / Ollama / 通义 DashScope / Anthropic / Gemini 等提供商，可在前端维护接入点与模型配置、测试连接并按会话选择模型，换底座模型不影响已
+> L103: - **外部 Agent 接入**：通过 CLI（`@malone-talk/data-agent-cli`）、DSH 插件 或 REST 发现并调用问数工具、维护语义层、导出未截断的结果快照。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3476351f9644` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b5f9f4db9788` · [字段定义](../../DATASET.md)*

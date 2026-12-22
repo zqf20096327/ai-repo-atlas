@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/trafficflowhq/ohmail) · [官网](https://ohmail.app) · 组织维护
 
-**面向个人用户的同意优先自动整理邮件日历客户端**
+**同意优先的自托管邮件与日历客户端，AI 筛选可选**
 
-ohmail 是一个同意优先的邮件客户端，连接用户已有的邮箱（Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 服务器）。首次来信进入 Screener 等待用户决定，新闻通讯与收据自动分类，规则可读取可撤销，归档以普通 IMAP move 完成，设置以版本化 JSON 存于邮箱内可迁移。AI 建议与草稿为可选功能，可用自有 API key 或本地模型。提供桌面/手机客户端、ohmail Cloud 托管服务与 Docker Compose 自托管，支持英语和德文。桌面构建尚未代码签名，首次启动需手动批准。
+面向已有邮箱的 consent-first 邮件客户端：新联系人进入 Screener 由用户一次性决定（按地址或域名），新闻通讯与账单分入 News/Receipts，放行的发件人进入 Ohbox；每条决定是可读可撤销的规则，归档为普通 IMAP move，设置以版本化 JSON 消息存在邮箱内可带走。桌面端、手机端、浏览器端均可使用，支持 Gmail、iCloud、Fastmail、Microsoft 365 及任意 IMAP 服务器；AI 建议与草稿为可选项，可用自有 API key 或本地模型，或使用官方付费托管服务 ohmail Cloud。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ohmail 是一个同意优先的邮件客户端，连接用户已有的邮箱（G
 
 ## 能力要点
 
-- Screener 首次来信筛选：按地址或整域决定一次，生成可撤销规则
-- AI 建议与草稿为可选，支持自有 API key 或本地模型
-- 设置以版本化 JSON 消息存储在邮箱内，可随时离开
-- 桌面、手机、浏览器及自托管服务器多端运行，支持英语与德文
+- Screener 一次性决定 + 可读可撤销规则
+- 设置以版本化 JSON 存于邮箱内，可随时离开
+- AI 功能可选：自有 API key 或本地模型
+- 支持 Docker Compose 自托管整套服务
 
 ## 适用场景
 
-- 把首次来信、新闻通讯与收据自动分拣到不同文件夹
-- 自托管一套连接已有邮箱的邮件与日历服务
-- 在本地模型或自有 API key 下启用邮件 AI 建议
+- 把新联系人筛选、新闻通讯归档自动化，同时保留控制权
+- 在自有服务器上托管邮件客户端而不锁定数据
+- 用本地模型提供邮件 AI 辅助而不上云
 
 ## 场景标签
 
- · 领域:效率/邮件与日历
+ · 领域:邮件/办公效率工具
 
 ## 证据(README 行号)
 
 > L22: ohmail is a consent-first mail client for the mailboxes you already have. People who write to you for the first tim
 > L28: The desktop app is free and uses your own AI key or a local model, if you want AI at all. The builds are not code-s
-> L47: The whole stack (for web, desktop and phone, Calendar included) runs on your own box with Docker Compose, free and 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c3eb0f3e387d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bc1585c35211` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 72 · MDX · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
 
-**免费课程：教开发者如何后训练语言模型作为 agent**
+**免费的语言模型后训练智能体课程：教 SFT/蒸馏/RL 训练 Agent**
 
-Hugging Face 出品的免费课程，讲解语言模型后训练技术（SFT、蒸馏、强化学习），以编码 agent 为贯穿示例，后续单元训练数据分析 agent 并覆盖通过 agent harness 训练。每个练习是运行在 Hugging Face Jobs 上的脚本，无需自备 GPU，全部练习含评估约花费 $21–22.50。仓库含课程页面源码、脚本与测试，可用 doc-builder 本地预览。Unit 0–2 已发布，3–7 计划中。
+Hugging Face 出品的免费课程，以编程 agent 为贯穿案例，讲解语言模型的后训练方法：监督微调、蒸馏、GRPO 强化学习、RL 环境与 agent harness。练习以脚本形式在 Hugging Face Jobs 上运行，无需自备 GPU，全部练习含评估花费约 $21–22.50。单元 0–4 已发布，5–7 待发布。先修要求为 LLM 基础、Python 与命令行、Hugging Face 账号。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Hugging Face 出品的免费课程，讲解语言模型后训练技术（SFT、�
 
 ## 能力要点
 
-- 覆盖 SFT、蒸馏、GRPO 强化学习等后训练方法
-- 练习脚本运行在 Hugging Face Jobs，无需自有 GPU
-- 以编码 agent 与数据分析 agent 为实战示例
-- 提供课程引用 BibTeX 与贡献指南
+- 覆盖 SFT、蒸馏、GRPO 强化学习、RL 环境与 agent harness 训练
+- 练习脚本固定版本，运行在 Hugging Face Jobs，无需自有 GPU
+- 以编程 agent（单元 1–4）和数据分析 agent（单元 5–7）为案例
+- 含最终项目与结业证书机制
 
 ## 适用场景
 
-- 学习如何对语言模型做 SFT 与 RL 后训练
-- 通过脚本在 HF Jobs 上完成 agent 训练练习
-- 准备训练自己的数据分析 agent 作为结业项目
+- 想学习用 SFT/蒸馏/RL 训练 agent 模型
+- 通过脚本化练习在 HF Jobs 上动手训练
+- 为训练数据分析类 agent 做系统学习路线
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `微调` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: The Training Agents course teaches how language models are post-trained (supervised fine-tuning, distillation and re
+> L7: Every exercise is a script that runs on Hugging Face Jobs, so you don't need a GPU of your own. Doing all of them, w
 > L9: - **Read the course:** hf.co/learn/training-agents-course
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `a84f12fded25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f206046b2159` · [字段定义](../../DATASET.md)*

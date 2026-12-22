@@ -2,9 +2,9 @@
 
 ⭐ 42 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
-**单二进制本地 LLM 服务器：跑 GGUF/SafeTensors/Ollama 模型并提供 OpenAI/Anthropic API**
+**单二进制本地 LLM 服务器：内嵌 Web UI 与 OpenAI/Anthropic API**
 
-以单个 C++20 可执行文件形式运行的本地模型服务器，内嵌 Web UI，通过 llama.cpp 后端加载 GGUF、SafeTensors 目录与 Ollama 清单，PHOTON 后端运行 .phuf/.photon 格式模型。提供聊天界面、模型下载管理、双模型对比 Arena、终端 TUI 与 `Phollama top` 监控，暴露 OpenAI、Anthropic、Ollama 兼容端点供编码代理接入。面向需要在内存受限设备上本地运行大模型的开发者，内置 MoE 量化、Direct-I/O 权重缓存与跨重启持久化 Radix KV 缓存等内存控制机制；部分功能（--moe-cache-aware、外部存储方案）标注为实验性。
+以单个 C++20 可执行文件运行本地语言模型，支持浏览器聊天、终端聊天及编码 agent 连接本地 HTTP 服务器，Web UI 内嵌于二进制中，模型就绪后可离线使用。后端包含 llama.cpp（读取 GGUF、Hugging Face SafeTensors 目录、Ollama manifest）与 PHOTON 后端（运行 .phuf/.photon 格式模型）。针对内存受限的 MoE 与长上下文场景，提供流式 MoE/稠密量化、Direct-I/O 权重缓存、跨重启持久化磁盘 Radix KV 缓存等机制。macOS/Linux/Windows 提供脚本安装，另支持 Docker 与源码构建。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制内嵌 Web UI，下载模型后可离线使用
-- llama.cpp 后端读取 GGUF、Hugging Face SafeTensors 目录与 Ollama 清单
-- 提供 OpenAI/Anthropic/Ollama 兼容端点并输出 Claude Code、Cursor 等客户端配置
-- MoE 流式量化、Direct-I/O 权重缓存与跨重启持久 KV 缓存
+- 单二进制内嵌 Web UI，模型就绪后可离线聊天
+- llama.cpp 后端读取 GGUF、SafeTensors 目录与 Ollama manifest
+- 提供 OpenAI/Anthropic 兼容 API 与 MCP server、SKILL.md 目录
+- 多 GPU 层/行切分，AMD ROCm/HIP、Intel Arc SYCL、Linux aarch64 CUDA 构建脚本
 
 ## 适用场景
 
-- 在没有 GPU 的 Mac 上用有限内存跑大 MoE 模型
-- 给 Claude Code/Cursor 等编码代理接一个本地推理端点
-- 浏览器或终端里与本地模型聊天并对比两个模型的表现
+- 在本地离线运行并对话大模型
+- 为编码 agent 提供本地 HTTP 推理服务
+- 在 32 GB 内存 Mac 上通过量化与缓存策略运行大体积 MoE 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Phollama runs language models locally from a single C++20 executable. Chat in a browser or terminal, or connect a co
-> L107: |OpenAI-compatible clients|`/v1/chat/completions`, `/v1/responses`|
+> L7: The llama.cpp backend loads GGUF files, supported Hugging Face SafeTensors directories and Ollama manifests. The PHO
+> L17: - **Multimodal, multi-GPU, sessions & operator workflows**: Optional `libmtmd` vision input (`--mmproj`, `--vision`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `177753105cc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b736f951a2b` · [字段定义](../../DATASET.md)*

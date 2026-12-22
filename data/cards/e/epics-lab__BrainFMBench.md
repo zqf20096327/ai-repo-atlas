@@ -1,10 +1,10 @@
 # epics-lab/BrainFMBench
 
-⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护 · 中文 README
 
-**冻结脑结构 MRI 基础模型的开放持续评测基准**
+**冻结结构脑 MRI 基础模型的开放持续评测基准**
 
-以 PR 提交制运行的活基准：贡献者提交 model.yaml 与特征提取脚本，模型作为冻结编码器在五个 Reproducible Brain Charts 队列的同一批受试者上运行，用线性探针与随机森林从特征预测性别、年龄、BMI 及心理健康分数，排行榜由 GitHub Actions 公开可复现地打分并自动更新。特征提取在 Alliance 集群上执行，仅回收特征向量；每季度发布新数据集与任务，新模型随 PR 合并即时上榜。代码 MIT 许可，标签为 CC BY-NC-SA 4.0。
+以活基准形式运行的脑 MRI 基础模型评测项目：所有模型作为冻结编码器在五个 Reproducible Brain Charts 队列的同一批受试者上提取特征，再用线性和随机森林探针预测性别、年龄、BMI 与心理健康分数，并以排行榜呈现结果。模型通过 Pull Request 提交（model.yaml + extract.py + 权重链接），PR 校验在合成体数据上先运行；特征提取在 Alliance 计算集群执行，打分在 GitHub Actions CI 中公开可复现。代码 MIT 许可，标签为 CC BY-NC-SA 4.0，每季度发布一次新版本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 18 个模型在同一受试者集合与统一探针协议下评测
-- PR 提交制，排行榜随合并自动更新
-- 打分在 CI 中公开运行，依赖版本固定以保证可复现
-- 提供论文就绪的 LaTeX 表格与交互式排行榜站点
+- 44 个机构、12 个国家的模型在同一数据与探针协议下统一评测
+- 提交即评测：PR 合并后模型立即进入自动更新的排行榜
+- 特征提取在集群执行，打分在 CI 中公开可复现
+- VoxelQC 本地浏览器工具用于特征提取前审查 MRI 输入
 
 ## 适用场景
 
-- 比较不同脑 MRI 基础模型的表征质量
-- 将自己的模型提交到公开排行榜获取跨任务评测
-- 为论文引用现成的模型对比表格
+- 将新发布的脑 MRI 基础模型提交到统一基准对比表现
+- 在论文中直接引用排行榜提供的 LaTeX 结果表
+- 用统一的冻结特征协议复现下游探测实验
 
 ## 场景标签
 
-`模型评测` `科研工具` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  A living benchmark for structural brain MRI foundation models
+> L17: Every model runs as a frozen encoder on the same subjects from five Reproducible Brain Charts cohorts,
 > L19: To add a model, open a pull request: see CONTRIBUTING.md. The leaderboard updates automatically.
-> L37: **Models:** 3D-Neuro-SimCLR · AnatCL (Global) · AnatCL (Local) · BrainAxL-B · BrainIAC · Dinov3D-neuro · FOMO26 AMA
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0532033c430a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `91cf683382da` · [字段定义](../../DATASET.md)*

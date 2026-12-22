@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
-**给 Apple Silicon Mac 用户的本地 AI 工作室：按内存上限运行大模型**
+**面向 Mac 用户的本地 LLM 工作室：设 RAM 上限、SSD 流式跑大 MoE 模型**
 
-面向 Apple Silicon Mac 的开源本地 AI 应用：用户设定 RAM 上限后，超出部分的 MoE 专家权重从 SSD 按需流式读取，不降低量化精度。内置聊天、多标签文档画布、Print & PDF 导出、FLUX.2/Qwen-Image 本地生图、Whisper 本地语音听写与 Kokoro/Phonon 朗读。通过菜单栏安装 CLI 后，可在 127.0.0.1:6732 提供兼容 OpenAI 与 Anthropic 的本地 API，供 claude/codex/opencode/copilot 等 coding agent 调用。需 macOS 14+，以签名 dmg 安装，模型按需下载、各自带上游许可。
+Apache 2.0 的本地 AI 工作室，针对 Apple silicon Mac：用户设定内存上限，超出部分专家权重直接从 SSD 流式读取而不降低量化精度，并提供吞吐实测数据。功能包括并排 Document Canvas、FLUX.2 本地图像生成、Whisper 本地听写、Print & PDF 导出、YouTube 转录与整文档阅读，以及 Observatory 内存监控面板。要求 M 系列芯片与 macOS 14+，模型按需下载、随上游许可分发。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 设定内存上限后 MoE 专家权重从 SSD 流式读取，不降低量化精度
-- 本地运行聊天、生图（FLUX.2 Klein/Qwen-Image）、听写（Whisper）与朗读（Kokoro/Phonon）
-- 在 127.0.0.1:6732 提供 OpenAI 与 Anthropic 兼容本地 API，可启动多种 coding agent
-- Observatory 面板实时展示逐层 RAM 与 SSD 的专家分布
+- MoE 专家 RAM+SSD 分层缓存，8 GB 内存上限可运行 33.2 GB 模型
+- 本地提供 OpenAI 与 Anthropic 兼容 API（127.0.0.1:6732，含流式/工具/视觉/音频转录）
+- FLUX.2 Klein 图像生成、Kokoro/Phonon 语音合成、Whisper 本地听写
+- Observatory 面板实时显示每层权重在 RAM 与 SSD 间的分布
 
 ## 适用场景
 
-- 在 8–16 GB 内存余量的 Mac 上私有运行更大参数量的 MoE 模型
-- 在本地完成文档排版、PDF/Word 导出与配图生成
-- 用本地模型驱动 claude/codex/opencode 等 coding agent
-- 处理 YouTube 字幕与 PDF/Word 附件做摘要和简报
+- 在低内存 Mac 上隐私地运行更大的稀疏模型
+- 本地生成图像、PDF 文档并做语音听写与朗读
+- 把本地模型接入 Claude/Codex/OpenCode 等编码 agent
 
 ## 场景标签
 
-`编码 Agent` `语音识别` `推理引擎` · 领域:编码与开发
+`图像生成` `语音合成` `语音识别` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `be238ba53428` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `094ca89be1dd` · [字段定义](../../DATASET.md)*

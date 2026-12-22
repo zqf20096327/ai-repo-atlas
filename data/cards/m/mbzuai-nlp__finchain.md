@@ -2,17 +2,17 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mbzuai-nlp/finchain) · [官网](https://mbzuai-nlp.github.io/finchain/) · 组织维护
 
-**金融领域可验证思维链推理的符号基准数据集与评测指标**
+**面向 LLM 的可验证金融思维链符号化基准**
 
-面向大模型金融推理评测的符号基准：基于 58 个金融主题×5 个符号模板生成 2,900 条机器可验证实例，覆盖公司金融、投资分析、风险管理等 12 个领域；每条实例附带黄金推理链与可执行 Python 代码用于真值生成与验证。提供 ChainEval 评测框架，同时度量最终答案正确性（FAC）与推理步骤对齐（语义相似度+逐步数值一致性），并已评测 26 个模型。以 git clone 源码方式使用，数据为符号方程合成的合成数据。
+FinChain 通过 Python 模板从同一输入生成金融问题与带步骤的参考解答，覆盖 12 个金融领域 58 个主题、290 个模板与 2,900 个问题；ChainEval 评测器读取模型响应的 JSONL 文件，将模型回答与参考步骤对齐，输出最终答案匹配、步骤精确率/召回率、DTW、ROUGE 与 BERTScore。评测启动时需下载 MiniLM 与 Longformer 权重，可仅用 CPU 运行；评测器对中间数值的容差与论文设置存在差异。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 2,900 条机器可验证实例（58 主题 × 5 模板 × 10 种子）
-- 可执行 Python 轨迹支持步骤级答案验证
-- ChainEval 联合评测最终答案与中间步骤（语义相似度 + 数值一致性）
-- 已对 26 个模型（前沿/金融微调/数学增强/开源）完成评测
+- 290 个模板、2,900 个问题的可再生成基准（模板 + 种子）
+- ChainEval 逐步对齐模型解答与参考计算过程并评分
+- 评测器仅依赖 Python 标准库之外的常见 ML 库，可在 CPU 上运行
+- 论文结果含 25 个模型在全部问题上的评测数据
 
 ## 适用场景
 
-- 评测大模型在多步金融推理中的表现与错误环节
-- 定位模型在哪一步出现幻觉、跳步或算错
-- 比较金融微调模型与通用模型在金融推理上的差异
+- 评测 LLM 在金融计算推理任务上的中间步骤正确性
+- 从模板与种子生成新的金融推理测试题
+- 按领域、主题、难度维度细分分析模型表现
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: **FinChain** is the first benchmark designed for **verifiable chain-of-thought (CoT) financial reasoning**. It eval
-> L65: FinChain introduces **ChainEval**, a joint evaluation framework for:
+> L5: **A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning**
+> L48: The benchmark spans **58 topics in 12 financial domains**. Each topic has five templates (two basic, two intermedia
+> L66: Run your model on the questions separately. The evaluator reads text responses from a JSONL file. It loads MiniLM (
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e125995b892b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2a3ddd0b4b57` · [字段定义](../../DATASET.md)*

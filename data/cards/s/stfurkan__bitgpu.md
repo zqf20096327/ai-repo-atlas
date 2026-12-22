@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/stfurkan/bitgpu) · 个人维护
 
-**浏览器端 WebGPU 运行时：跑 1-bit/三值 LLM，访客 GPU 推理**
+**浏览器内 WebGPU 运行时：运行 1-bit/三值量化 LLM**
 
-以 npm 包（ESM）分发的浏览器推理运行时，在访客 GPU 上运行 PrismML Bonsai 系列 1-bit 与三值模型，无服务器、零运行时依赖；权重直接从 Hugging Face Hub 以固定 commit 流式加载，缓存于 OPFS/Cache Storage。提供 Web Worker 入口避免阻塞页面、WebGPU 支持与显存预检、设备丢失恢复、整数解码、KV 快照保存恢复、JSON schema 约束输出、tool calling 与可选视觉文件入口。输出逐位对照 transformers/llama.cpp 参考实现校验。
+在访客浏览器 GPU 上运行 1-bit 与三值量化语言模型的 WebGPU 运行时，无服务器、零运行时依赖。通过 preset 机制指向 Hugging Face Hub 上固定 commit 的权重文件，缓存至 OPFS 或 Cache Storage，模型只下载一次。提供整数运算解码、KV 缓存跨轮复用、GPU 设备丢失恢复、Web Worker 加载、tool calling、JSON schema 约束输出与可选视觉文件入口。ESM only，需浏览器支持 WebGPU compute。README 附与 transformers.js 及多 GPU 上的速度对照数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1-bit 与三值模型的浏览器端 WebGPU 推理，零运行时依赖
-- 权重从 Hugging Face Hub 固定 commit 流式加载并缓存，无需转换或自托管
-- Web Worker 运行、GPU 支持预检与 DeviceLost 恢复机制
-- KV 缓存快照跨轮复用与恢复、schema 约束 JSON 输出与 tool calling
+- 浏览器内运行 GGUF 格式的 1-bit/三值 Bonsai 模型，无服务器、零运行时依赖
+- 整数运算解码（int8 默认）与 q8 KV 缓存选项
+- checkWebGPU/checkModelFit 预检 + DeviceLostError 恢复机制
+- 支持 tool calling、JSON schema 约束输出、KV 缓存快照保存/恢复与视觉文件（opt-in）
 
 ## 适用场景
 
-- 在网页里免服务器地跑 1-bit/三值 LLM 聊天
-- 给 Web 应用加入本地推理的文本或图片理解能力
-- 按浏览器与显存条件选择能装下的模型
+- 在网页里让访客本地直接对话量化 LLM
+- 构建无需后端 GPU 服务器的浏览器端 AI 应用
+- 在 Web Worker 中加载模型避免阻塞页面
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A WebGPU runtime for 1-bit and ternary language models. It runs in the browser, on the
-> L28: npm install bitgpu
-> L149: The engine takes token ids and returns token ids.
+> L11: bitgpu runs PrismML's Bonsai models from their published GGUF files.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ec1f002aaf2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ed9d45b7b164` · [字段定义](../../DATASET.md)*

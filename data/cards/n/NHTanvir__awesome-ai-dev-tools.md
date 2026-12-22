@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
 
-**AI 开发工具清单：165 个工具按类别组织并每周核验链接**
+**AI 开发工具清单：每周核验链接与许可的编目**
 
-面向开发者的 AI 开发工具清单，收录 165 个工具，按编码代理、代理框架与 SDK、模型上下文协议（MCP）等类别组织。每个条目注明用途、适用场景、许可证、是否可自托管及费用；链接指向项目自身仓库或网站，并每周自动检查已归档、移动、失效或长期未更新的仓库。条目按类别内字母序排列，不排名。
+按类别组织的 AI 开发者工具清单，收录 172 个工具，覆盖编码 Agent、Agent 框架与 SDK、MCP 服务器与 SDK 等；每条条目给出工具定位、适用时机、许可证、能否自托管与费用信息。链接直接指向项目仓库或官网，每周自动检查并标记已归档、迁移、失效或过期的仓库；条目按字母排序且不排名。面向需要选型 AI 开发工具的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 165 个工具，按编码代理/框架 SDK/MCP 等类别组织
-- 每条目标注许可证、可否自托管与费用
-- 每周自动检查链接，标记归档/移动/失效/过时仓库
-- 不排名，按字母序排列，vendor-neutral
+- 172 个工具，链接于 2026-12-14 完成核验
+- 每周检查并标记归档、迁移、失效、过期的仓库
+- 每条条目注明许可证、自托管可用性与费用
+- 条目按类别组织、按字母排序、不排名
 
 ## 适用场景
 
-- 为终端或编辑器挑选编码代理时对比许可证与费用
-- 查找构建 agent 应用的框架与 SDK
-- 寻找 MCP 服务器与官方 SDK
-- 确认候选工具仓库是否仍活跃维护
+- 为终端或编辑器挑选编码 Agent 时比较许可与费用
+- 构建 Agent 应用前查找框架与 SDK 选项
+- 查找 MCP 服务器与官方 SDK 的入口链接
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`Agent 框架` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: > A focused, vendor-neutral list of AI developer tools where every link is direct, licensed, dated and re-checked ev
 > L5: A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local inference, evals, observability and 
-> L9: **165 tools.** Links last checked on 2026-12-14.
+> L9: **172 tools.** Links last checked on 2026-12-14.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `921375930529` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f354692bbb62` · [字段定义](../../DATASET.md)*

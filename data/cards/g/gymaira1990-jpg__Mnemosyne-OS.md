@@ -2,16 +2,16 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/gymaira1990-jpg/Mnemosyne-OS) · [官网](https://g-cat.cn) · 个人维护 · 中文 README
 
-**给 AI agent 的自托管长期记忆系统，对话编目为可溯源卡片**
+**给 AI agent 提供可溯源长期记忆的自托管记忆系统**
 
-面向长时运行 agent 的自托管记忆服务：每轮对话按规则抽取为带档案号、实体、证据行与原文指针（sid）的编目卡片，零 LLM token 生成结构；检索将精确/关键词/时间/语义四通道在服务端一次调用内融合打分；档案号→卡片→原文实现两跳溯源。服务端含 polish/dedupe/diary/gap-sweep 四个 cron 任务，重复项只降权标记不删除。栈为 PostgreSQL 16 + pgvector + FastAPI，提供 REST API、Python SDK、MCP 与 Hermes 记忆 provider（14 工具）；更换嵌入模型需全量重建索引。
+面向长期运行的 AI agent 的自托管记忆系统：将对话轮次按规则抽取为编目卡片（档号、实体、证据、回溯指针），生成零 LLM token；检索服务端单次调用融合精确/关键词/时间/语义四通道并按权重与排名衰减打分；提供两跳溯源（档号→卡片→原始对话）、服务端管家任务（润色/去重/日记/补漏）与冷热分层保留。栈为 PostgreSQL 16 + pgvector + FastAPI，以 REST API、Python SDK、Hermes provider（11 工具）与 15 工具 MCP server 接入。日记生成作业脚本不随仓库分发；暂无鉴权与多租户层。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 规则抽取生成编目卡（档案号/实体/证据/原文指针），结构化零 LLM token
-- 四通道检索（精确/关键词/时间/语义）服务端一次调用融合
-- 档案号→卡片→sid→原始对话的两跳溯源
-- Hermes provider、REST API、Python SDK、MCP 多种接入方式
+- 规则抽取生成编目卡片，结构化过程零 LLM token
+- 四通道（E/C/T/S）检索服务端单次调用融合打分
+- 档号→卡片→sid→原始转录的两跳溯源
+- Hermes provider、15 工具 MCP server、REST API 与 Python SDK 多种接入方式
 
 ## 适用场景
 
-- 为长期运行的 agent 保存可回溯的对话记忆
-- 需要区分真实记忆与幻觉的 agent 场景
-- 服务端定时自动整理、去重并生成每日日记
-- 自托管私有记忆服务（局域或 passkey 登录站点）
+- 为长期运行的 agent 提供可验证、可回溯的对话记忆
+- 自托管部署 agent 记忆服务并定时生成每日日记
+- 给 Hermes 或自有 agent 框架接入记忆工具
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9:  A memory operating system for AI agents
-> L118: Hermes memory provider (14 tools appear after one config line), REST API, Python SDK, MCP server.
-> L119: Any OpenAI-compatible endpoint: swap `EMBED_MODEL` / `LLM_MODEL_LITE` / `LLM_MODEL_PRO` — no code changes.
+> L41: |**Agent**|Hermes memory provider (11 tools) + 15-tool MCP server + REST API + Python SDK|
+> L118: Hermes memory provider (11 tools) + 15-tool MCP server, REST API, Python SDK.
+> L183: |**A · API only**|REST API + Python SDK, bound to localhost|INSTALL.md|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `e2d50875dbcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6ef8205eea15` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
 
-**统一控制台与多前端，并行运行和监督多个编码 agent**
+**统一控制台：在一个界面并行运行与监督多个编码 agent**
 
-Ebi Agent Chat Relay 是一个编码 agent 编排中继：以子进程方式驱动 Claude Code、OpenAI Codex、本地模型、pi CLI 与 AG-UI agent 的官方 CLI，通过 Web 控制台、Discord、Microsoft Teams 等前端对话。核心机制包括 manager/child 委派（强模型分解任务、便宜模型执行）、按会话的 git worktree 隔离与会话注册表防止并行冲突、会话切换时转交对话转录、quota 与上下文用量显示。要求 Python 3.12+；控制台默认强制认证（passkeys/OIDC）。用户使用已有订阅登录，中继不经手 API key。
+通过驱动官方 agent CLI（作为子进程）的中继服务，把 Claude Code、OpenAI Codex、本地模型、pi 与 AG-UI agent 集中在同一会话层管理。提供网页控制台（支持 Entra ID/Google/OIDC/通行密钥登录）、Discord 与 Microsoft Teams 三种前端；支持会话中途切换后端并交接对话记录，manager agent 可向更廉价模型的子 agent 委派任务，各会话在独立 git worktree 中运行避免冲突。要求 Python 3.12+，使用既有登录凭证、不经手 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Ebi Agent Chat Relay 是一个编码 agent 编排中继：以子进程方式驱�
 
 ## 能力要点
 
-- 以子进程驱动官方 agent CLI，切换会话时转交对话转录而非重启
-- manager agent 委派子 agent，支持按模型分配与配额分摊
-- 每会话独立 git worktree 隔离与会话注册表/AI Lounge 协调机制
-- Web 控制台、Discord、Teams 多前端，同一进程可同时服务
+- 多前端：网页控制台、Discord、Microsoft Teams 可同时由一个进程服务
+- 多 harness：按会话切换 agent CLI，切换时交接对话 transcript 而非重启
+- manager/worker 委派与配额展示（Claude 与 Codex 分开计量）
+- 每会话独立 git worktree，多 agent 并行不互相覆盖
 
 ## 适用场景
 
-- 在一个界面里并行监督多个 Claude Code / Codex 会话
-- 让强模型管理任务、把执行交给便宜或包月的模型
-- 把 agent 接入团队已有的 Discord 或 Microsoft 365 租户
-- 多个 agent 同时改动同一仓库时避免工作互相覆盖
+- 在网页或手机上集中监督多个编码 agent 的会话
+- 让贵模型拆解任务并委派给廉价模型的子 agent 执行
+- 把编码 agent 接入团队的 Teams 租户或个人 Discord 服务器
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **One cockpit for all your coding agents.** Run Claude Code, OpenAI Codex, local models, pi and
-> L132: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
-> L149: Not every task needs your most expensive model. The relay lets you decide **which model thinks and
+> L150: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
+> L43: |📱 **Multi-frontend**|Discord, Microsoft Teams or the dedicated web console — use one, or all of them at once from 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dad805f3c287` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3a1bb5b62b87` · [字段定义](../../DATASET.md)*

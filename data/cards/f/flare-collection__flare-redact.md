@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
 
-**让开发者在日志、Sentry、LLM 提示与提交中拦截密钥与个人数据**
+**面向 Node/TS 开发者的密钥与 PII 脱敏库**
 
-Node.js/TypeScript 脱敏库，按值而非字段名检测敏感信息：内置 156 种检测器（API key、JWT、卡号、IBAN、邮箱、各国证件号，支持校验位验证）覆盖 24 种语言词汇与格式。可通过 --import 无改代码拦截全部 console 输出，提供 pino/winston/Sentry 集成、OpenAI/Anthropic 客户端包装与 Vercel AI SDK 中间件（模型只见占位符，应用拿回原值，支持流式）、pre-commit 钩子与 SARIF 格式 CI 扫描。零依赖，需 Node 20+，另提供浏览器 lite 版及 Python/Go/Rust/Java/.NET 同规格引擎。FAQ 声明检测为 best-effort，人名靠规则而非模型。
+flare-redact 是一个零依赖的 Node.js/TypeScript 脱敏库，按值内容（而非字段名）识别并掩码 API 密钥、令牌、卡号、邮箱、国家身份证号等，内置 156 个检测器、覆盖 24 种语言的密钥词汇与证件格式，带校验和验证。提供 console 自动脱敏、pino/winston/Sentry/Express/fetch 集成、OpenAI 与 Anthropic 客户端包装（模型见占位符、应用取回真实值，支持流式）、pre-commit 与 CI 扫描（SARIF 输出），另有 Python/Go/Rust/Java/.NET 引擎运行同一检测器规范。README 声明检测为 best-effort，人名靠规则而非训练模型识别。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Node.js/TypeScript 脱敏库，按值而非字段名检测敏感信息：内置 
 
 ## 能力要点
 
-- 156 种按值检测器，覆盖 24 种语言的密钥词汇与证件号格式
-- 包装 OpenAI/Anthropic 客户端与 Vercel AI SDK 中间件，提示词脱敏且支持流式回填原值
-- pre-commit 钩子只扫描新增行，CI 扫描输出 SARIF
-- 零依赖，支持 Node 20+/浏览器/edge/Bun/Deno，另有 Python/Go/Rust/Java/.NET 引擎
+- 156 个按值检测器，含校验和验证，覆盖 24 种语言
+- node --import 注册后自动脱敏全部 console 输出，无需改代码
+- 包装 OpenAI/Anthropic 客户端与 Vercel AI SDK 中间件，LLM 请求脱敏且占位符跨轮稳定
+- pre-commit 钩子与 GitHub Actions CI 扫描，SARIF 输出
 
 ## 适用场景
 
-- 防止会话令牌、密钥随日志进入日志聚合器与错误追踪系统
-- 向 OpenAI/Claude 发送请求前把客户 PII 替换为占位符
-- 在提交与 CI 阶段扫描并标注代码中的密钥泄漏
-- 清理测试快照、HAR 文件与录像 cassette 中的敏感数据
+- 把日志、错误追踪和 Sentry 事件里的密钥与用户 PII 掩码后再出进程
+- 调用 OpenAI/Anthropic API 前把客户敏感数据替换成占位符
+- 在提交与 CI 阶段扫描新增代码行防止密钥入库
+- 清理测试 cassette、HAR 文件与快照中的敏感值
 
 ## 场景标签
 
- · 领域:开发者工具/数据隐私
+ · 领域:开发者工具/数据隐私与安全
 
 ## 证据(README 行号)
 
 > L5:  Keep secrets and personal data out of your logs, Sentry, LLM prompts and commits.
 > L44: - 🤖 **Private LLM calls.** Wrap the OpenAI or Anthropic client, or add one
-> L238: It runs in your process with no model and no network call, and its patterns are
+> L56: - 🪶 **Zero dependencies.** Node 20+, browsers, edge runtimes, Bun and Deno;
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `fae9e1cab84c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6c950ce9d26e` · [字段定义](../../DATASET.md)*

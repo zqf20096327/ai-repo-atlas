@@ -1,10 +1,10 @@
 # demixr/demixr-app
 
-⭐ 109 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 个人维护
+⭐ 109 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
 
-**在手机上本地分离歌曲为人声/鼓/贝斯/其他四轨的应用**
+**在手机/桌面本地把歌曲分离成人声/鼓/贝斯/其他四轨的应用**
 
-基于 Flutter 的移动端音乐源分离应用，使用 Demucs v4 (htdemucs) 混合 transformer 模型，在 Android/iOS/macOS 上离线运行。解码、分块 overlap-add 与逆 STFT 在 Dart 中执行，卷积与 transformer 核心交给 ExecuTorch（CoreML/Vulkan GPU）或 ONNX Runtime（CPU）两种可选后端。支持从设备加载 mp3/wav/flac 等格式或从 YouTube 下载，内置播放器可逐轨静音，支持 Android Auto 与 CarPlay 车机播放。Android/macOS 提供 APK/DMG 安装包，iOS 需自行源码构建。
+Demixr 是一个跨平台（Android/iOS/macOS）音乐源分离应用，在设备本地运行 Demucs v4（htdemucs）混合 Transformer 模型，将歌曲拆为人声、贝斯、鼓、其他四个音轨。解码、分块 overlap-add 与逆 STFT 在 Dart 层实现，仅卷积+Transformer 核心在模型运行时执行。支持从设备加载多种音频格式与 YouTube 下载，内置播放器可对各音轨静音/取消静音。提供 GPU（ExecuTorch）与 CPU（ONNX Runtime）两种可选后端；项目标注仍在开发中，功能未必完整。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 使用 Demucs v4 (htdemucs) 模型本地分离 4 轨，全程设备端推理
-- 同一权重提供 ExecuTorch GPU 与 ONNX Runtime CPU 两种后端
-- 内置播放器支持逐轨静音及 Karaoke/Instrumental 等预设混音
-- 支持 Android Auto 与 Apple CarPlay 车机控制
+- 本地运行 Demucs v4 (htdemucs) 分离 4 音轨（Vocals/Bass/Drums/Other）
+- 双后端可选：ExecuTorch GPU（CoreML/Vulkan）与 ONNX Runtime CPU
+- 支持 mp3/wav/flac/m4a/ogg/opus 格式与 YouTube 下载
+- 内置播放器支持逐轨静音及 CarPlay/Android Auto 车机播放
 
 ## 适用场景
 
-- 把设备里的歌曲离线分离出人声、鼓、贝斯伴奏
-- 卡拉OK或伴奏练习时静音/调低某一轨
-- 在车载系统中播放并切换分轨混音
+- 在手机上离线把歌曲拆成伴奏与人声
+- 制作卡拉OK音轨（人声降低至20%）
+- 单独听或静音某一音轨进行练习/扒谱
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > Music source separation on mobile
-> L29: * Source separation in 4 different stems: `Vocals`, `Bass`, `Drums` and `Other`
-> L35: The **demixing** uses Demucs v4 (htdemucs),
+> L27: * Source separation in 4 different stems: `Vocals`, `Bass`, `Drums` and `Other`
+> L33: The **demixing** uses Demucs v4 (htdemucs),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6bd1d2bf9c85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ce95e05c8b0a` · [字段定义](../../DATASET.md)*

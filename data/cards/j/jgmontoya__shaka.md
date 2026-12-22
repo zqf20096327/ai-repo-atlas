@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jgmontoya/shaka) · 个人维护
 
-**为 AI 编码助手提供共享记忆、技能与安全钩子的本地框架**
+**给 AI 编码助手提供共享上下文、记忆与安全钩子的本地框架**
 
-本地运行、提供商无关的基础设施层，围绕 Claude Code、Codex、opencode、Pi 等 AI 编码助手注入共享上下文：会话启动钩子加载推理框架、记忆协议与项目知识（负载控制在 9,000 字节内），会话结束写回摘要；提供基于 markdown 的技能与命令模板、可链式编排的工作流、MCP 工具服务器（推理与记忆搜索）以及破坏性命令的权限规则。用户内容、记忆与自定义目录在升级时不被覆盖。依赖 Bun 运行时，git clone 后经 bun install/link 安装，shaka init 自动检测已装助手并完成配置。
+本地运行的 provider 无关框架，围绕 Claude Code、Codex、opencode、Pi 等 AI 编码助手添加统一层：会话启动时通过 hooks 注入推理框架、记忆协议与项目知识索引；提供基于 markdown 的 skills（任务手册）、可链式组合的 workflows、跨会话的记忆搜索，以及将破坏性命令（如 force push、删库）写入 provider 权限系统的安全钩子。通过 MCP 服务器或原生插件暴露两个内置工具（inference 与 memory-search）。安装依赖 Bun 1.2+ 和至少一个受支持的助手，无独立聊天界面。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 会话钩子注入上下文并自动写回记忆摘要，支持关键词记忆搜索
-- 破坏性命令（force push、删库等）先经用户批准的权限规则
-- customizations/ 覆盖机制，自定义文件在升级中保留
-- 以 MCP 服务器或原生插件形式向四种助手暴露同一套工具定义
+- session-start/session-end hooks 注入上下文并写入记忆，载荷控制在 9,000 字节内
+- 破坏性命令（force push、删库、擦盘）需用户批准的安全规则
+- markdown 形式的 skills 与可组合的 workflows
+- customizations/ 目录覆盖 system/ 默认文件，升级不触碰用户文件
 
 ## 适用场景
 
-- 多个 AI 编码助手间共享偏好、记忆与工作流约定
-- 防止助手执行 force push 或删除仓库等破坏性操作
-- 沉淀项目专属的技能与命令模板供后续会话复用
+- 让多个 AI 编码助手共享同一套偏好、工作流与项目知识
+- 跨会话检索以往工作记录而无需重读完整 transcript
+- 防止 AI 助手在未经确认的情况下执行破坏性 git 或磁盘操作
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Shaka is a local, provider-agnostic framework for shaping how AI coding assistants work. It adds shared context, reu
-> L5: It is built for developers who use AI assistants on real projects and want those assistants to remember preferences,
-> L11: - **MCP tools** expose Shaka tools, including inference and memory search, to providers that speak MCP.
+> L7: AI-assisted development depends on more than the model. The surrounding runtime decides what context gets injected, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6b1f8f1c53b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4ce194c75103` · [字段定义](../../DATASET.md)*

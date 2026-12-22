@@ -2,9 +2,9 @@
 
 ⭐ 99 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/pantalytics/odoo-mcp-pro) · [官网](https://www.pantalytics.com/apps/odoo-mcp-server) · 组织维护
 
-**把 AI 助手接入 Odoo ERP 的 MCP 连接器，用自然语言操作业务数据**
+**让 AI 助手通过自然语言操作 Odoo ERP 数据的 MCP 连接器**
 
-实现 Model Context Protocol 的 Odoo 连接器，为 AI 助手暴露 record_search/create/update/delete、聚合、CSV 导出、文件上传下载等 MCP 工具，经 JSON/2（Odoo 19+）或 XML-RPC（14-18）自动选择协议访问任意 Odoo 模型。提供托管版（OAuth 2.1、AES-128 加密 API key、多租户）与自托管单租户版（env var 配置、API key 认证、无管理界面）。服务器为无状态代理，权限与业务逻辑留在 Odoo。源自 mcp-server-odoo 的 fork。
+实现 MCP 协议的 Odoo ERP 连接器，把 Claude、ChatGPT、Cursor 等 MCP 兼容 AI 工具接入 Odoo，用自然语言查询、创建、更新、删除任意 Odoo 模型的记录。暴露 record_search、record_aggregate、record_import、file_upload、report_get 等 17 个工具；支持 Odoo 14-20，自动选择 JSON/2 或 XML-RPC 协议。服务器为无状态代理，不存储业务数据，API key 用 AES-128 加密。提供托管版（OAuth 2.1、多租户）与自托管版（单租户、API key 认证、pip 安装）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 暴露 14 类 MCP 工具：搜索、增删改、聚合、导出、文件传输
-- 支持 Odoo 14-20，自动选择 JSON/2 或 XML-RPC 协议
-- 无状态代理设计：不存储业务数据，Odoo 权限体系生效
-- 提供托管版与自托管版两种部署方式
+- 17 个 MCP 工具覆盖 Odoo 任意模型的搜索、聚合、增删改、CSV 导出与幂等导入
+- 支持 Odoo 14-20，自动选择 JSON/2（19+）或 XML-RPC（14-18）协议
+- 无状态代理设计，API key AES-128 加密，权限遵循 Odoo 用户的 ACL 与记录规则
+- 文件上传/下载与报告 PDF 获取不经过 AI 传输字节
 
 ## 适用场景
 
-- 用自然语言查询未付发票、缺交付的销售订单等业务数据
-- 对话式创建线索、联系人等记录
-- 让 Claude Desktop / ChatGPT / Cursor 等工具访问公司 Odoo 实例
+- 用自然语言查询未付款发票、报价单等 Odoo 业务数据
+- 对话中快速创建线索、更新商机、批量管理记录
+- 将 Odoo 报表（报价单、发票）作为 PDF 提供给 AI 会话
+- 为 Odoo 实施服务商向客户提供 AI 接入能力
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L24: odoo-mcp-pro is an AI connector for Odoo that uses MCP (Model Context Protocol) -- an open standard that lets AI as
-> L88: odoo-mcp-pro is an Odoo connector that implements MCP (Model Context Protocol) -- an open standard that lets AI ass
-> L106: **Supports Odoo 14-20** -- uses the JSON/2 API for Odoo 19+ and XML-RPC for older versions. The right protocol is 
+> L101: odoo-mcp-pro is an Odoo connector that implements MCP (Model Context Protocol) -- an open standard that lets AI as
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `116e67405c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6d7c83f9cec8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
 
-**评测 agent 上下文（技能/MCP 文档/仓库指引）是否有效的 A/B 测试工具**
+**评测编码 agent 上下文资产是否有效的 A/B 实验工具**
 
-Dokimi 为编码 agent 的上下文资产提供配对实验评测：同一评测集在有/无某项变更两种条件下运行，由同一评分器打分并给出 p 值差异。支持技能新旧知识对比分析（四种结果判定）、仓库扫描检测过时指引、CLI/MCP 文档辅助效果验证，以及带容器的编码任务评分会话。扫描不调用模型，agent 实验需所选 provider 或已登录的 harness。以 pip 包分发，Apache-2.0 许可。
+面向编码 agent 的评估框架：对技能、MCP 文档源、agent profile 或仓库指引做开/关对照实验，同一评测集在有无该上下文条件下运行，由同一评分器打分并给出 p 值差异。支持新知 vs 已知内容分析（四种声明结局）、仓库陈旧指引扫描、技能缩短变体的知识保留比较、agent 运行回放与证据 scorecard。仓库扫描不调用模型；agent 实验需所选 provider 或已登录 harness 及容器环境。以 pip 包形式提供，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Dokimi 为编码 agent 的上下文资产提供配对实验评测：同一评测
 
 ## 能力要点
 
-- 配对 on/off 实验设计，同一评分器输出差异与 p 值
-- 技能内容新颖性分析：改进/已知/仍缺失/变差四种判定
-- 仓库扫描检测过时指引，扫描不产生模型调用
-- scorecard 子命令生成 AI-Ready 徽章与十二项行动报告
+- 开/关双臂对照实验并输出带 p 值的差异判定
+- 新知 vs 已知内容分析（四类声明结局：改善/已会/仍漏/变差）
+- repo scan 不调用模型，可无 API key 预览评估
+- AI-Ready badge 与十二项行动报告的 scorecard 构建
 
 ## 适用场景
 
-- 为产品编写 agent 技能前先验证草稿是否真正有效
-- 检查仓库指引对编码 agent 是否可被加载且未过时
-- 评估 MCP 文档服务器对 agent 回答的帮助程度
-- 在 CI 中依据指引检查结果设置门禁
+- 技能作者检验技能是否真正改善 agent 回答
+- 仓库维护者扫描陈旧指引并检查 agent 实际加载的内容
+- 在 CI 中对失效指引设置门禁
+- 评估者比较模型与 harness 的表现差异
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Dokimi 为编码 agent 的上下文资产提供配对实验评测：同一评测
 ## 证据(README 行号)
 
 > L7: Find out whether your agent's skills, documentation and repository instructions improve its work. Dokimi runs the sa
-> L54: Then follow reviewing a skill or repository for the next step and its cost. Agent experiments need the selected pro
+> L9: The same eval set runs on agent A as it is and on agent B with one change; the same grader scores both, and the diff
+> L31: **Explore the full feature catalog →** Follow an agent’s trace, compare models and harnesses, find untested rules o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `16082f62a72f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0dcfaf694fc4` · [字段定义](../../DATASET.md)*

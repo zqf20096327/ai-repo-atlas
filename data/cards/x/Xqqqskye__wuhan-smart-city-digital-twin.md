@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Xqqqskye/wuhan-smart-city-digital-twin) · 个人维护 · 中文 README
 
-**武汉智慧出行的多智能体 3D 数字孪生平台**
+**武汉智慧出行 3D 数字孪生多智能体问答平台**
 
-面向武汉出行与城市空间探索的 WebGIS 3D 数字孪生加多智能体编排系统：1 个 Supervisor + 4 个领域专家 + 1 个共享质检智能体运行在统一 Python StateGraph 上，共享 5 表时空混合 RAG（1,184 条武汉真实实体）、SQLite 长期记忆、Streamable HTTP MCP Server、OpenTelemetry 追踪与 TDAD 自动化评测。行程规划含 Rubric 评分、Reflexion 重写与 HITL 人工确认；路线、限行、闭馆等核验由确定性算法执行。需配置 Mapbox、高德与 DashScope 密钥。
+面向武汉市智慧出行与空间探索场景的 Web 应用：Vue 3 + Mapbox 3D 前端、Node.js 边缘网关与统一 Python Supervisor StateGraph 后端，编排 1 主管 + 4 领域专家 + 1 质检反思智能体。核心机制包括 5 表 SQLite 时空混合 RAG（1,184 条真实武汉实体，FTS5 BM25 + 向量 RRF 融合）、临时/稳定分层记忆、Rubric 评分与 Reflexion 重写、接地护栏、高德实时 TMC/天气数据源、Streamable HTTP MCP 服务端与 OpenTelemetry 追踪。需配置 Mapbox、高德、DashScope 三个密钥方可运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一单运行时 Supervisor StateGraph（1+4+1 多智能体，动态工具裁剪）
-- 5 表时空混合 RAG：FTS5 BM25 + text-embedding-v3 向量 RRF 融合
-- 标准 Streamable HTTP MCP Server（10 Tools / 9 Resources / 1 Prompt）
-- OpenTelemetry 全链路追踪与 TDAD 评测、消融基准
+- 1+4+1 多智能体统一 StateGraph 编排，单轮最多协同 2 个专家并动态裁剪工具集
+- 5 表时空混合 RAG：FTS5 BM25 + 向量相似度 RRF 融合与来源重排
+- 5 维 Rubric 质检 + 1 轮 Reflexion，仅分数严格提升时采纳重写
+- Streamable HTTP MCP 服务端（10 Tools / 9 Resources / 1 Prompt）与 OpenTelemetry 成本报表
 
 ## 适用场景
 
-- 武汉出行路线规划与限行/闭馆核验
-- 多日行程生成与行中延误重排
-- 通过 MCP 接入武汉城市数据工具
-- 基于真实路网的等时圈可达性分析
+- 查询武汉景点票价、闭馆、预约等本地事实并规划出行
+- 获取真实路线走廊缓冲区与 N 分钟等时圈可达性分析
+- 多日行程规划中人工确认、换点与延误重排
+- 将武汉城市数据工具通过 MCP 接入其他 agent 框架
 
 ## 场景标签
 
-`多智能体` `RAG` `Agent 记忆` `模型评测` · 领域:Agent 开发
+`多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: > **项目简介**：面向武汉市智慧出行与空间探索场景的 **WebGIS 3D 数字孪生 + 统一多智能体编排平台**。系统将 **1 个主管编排智能体 + 4 个均衡领域专家（出行决策 / 空间地图 / 城市知识 / 多日行程
-> L14: - **统一单运行时多智能体状态图**：废弃“聊天薄壳 + 多日重服务”割裂结构，全部 4 个专家运行在同一 Python `StateGraph` + SQLite WAL Checkpointer 之上，支持单轮最多 2 个专
+> L10: > **一句话定位**：面向武汉市智慧出行与空间探索场景的 **WebGIS 3D 数字孪生 + 统一多智能体编排平台**。
+> L11: > 系统将 **1 个主管编排智能体 + 4 个均衡领域专家 + 1 个共享质检反思智能体** 收口到同一套自研持久化 Python `StateGraph` 运行时，共享 **5 表时空混合 RAG（1,184 条真实武汉实体）
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2f2ef620819` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6274ed1a0bad` · [字段定义](../../DATASET.md)*

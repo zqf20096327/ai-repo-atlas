@@ -2,15 +2,15 @@
 
 ⭐ 68 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
 
-**用一块 ESP32-S3 硬件控制 iPhone/iPad 的 AI agent**
+**单 ESP32-S3 硬件方案：无越狱 iPhone/iPad 的 AI 操控代理**
 
-面向未越狱 iPhone/iPad 的零 App 硬件自动化方案：单块 ESP32-S3 作为 BLE HID 设备，通过自研 0x0D 五指绝对坐标多点触控报告与 0x10 UTF-16LE 原生 Unicode 注入实现输入，无需剪贴板与开发者模式；主机侧经 UxPlay+GStreamer 获取 AirPlay 画面，以 VFR 帧稳定检测（MAD≥12 阈值）决定动作时机，并可接入 Gemini Live / OpenAI+OCR 后端驱动 agent 执行任务；提供 MCP stdio 接口、Web KVM 与可选 Classic BT HFP 通话。AGPL-3.0-or-later，另可联系作者商业授权。
+基于一块约 $4 的 ESP32-S3，通过自研 BLE HID 报告映射（0x0D 五指绝对触控、0x10 UTF-16LE Unicode 输入）向未越狱的 iPhone/iPad 注入触控与文字，屏幕画面经 UxPlay+GStreamer 回传 Linux 主机做本地帧稳定检测，可选用 Gemini Live 或 OpenAI 视觉后端驱动自动化操作，并暴露 MCP stdio 接口供 Claude Code 等客户端接入；可选 Classic BT HFP 让主机充当免提耳机打电话。手动 Web KVM 与 MCP 设备接口无需模型 API key。目前端到端验证仅限 Linux 主机。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自研 0x0D 五指绝对坐标多点触控与 0x10 UTF-16LE 原生 Unicode 输入，零剪贴板改动
-- VFR 帧稳定检测，MAD≥12 阈值阻止画面未稳定时的动作
-- MCP stdio 接口可被 Claude Code/Codex 等客户端调用，Web KVM 无需模型 API key
-- 可选 Classic BT HFP-HF 通话，PipeWire 隔离上下行音频
+- 自研 0x0D 五指绝对触控与 0x10 UTF-16LE 中文/Emoji 原生输入，零剪贴板改动
+- 无需 App、越狱或开发者模式，无自动化横幅
+- MCP stdio 接入外部客户端，手动 Web KVM 无需 API key
+- 可选 Classic BT HFP-HF 免提通话，PipeWire 隔离上下行音频
 
 ## 适用场景
 
-- 在未越狱 iPhone 上用自然语言驱动 agent 操作界面完成任务
-- 向设备注入多语言文本与 Emoji 而不改动剪贴板
-- 低成本（约 $4 ESP32-S3）搭建 iOS 自动化硬件控制台
+- 在电脑上远程查看并操控 iPhone/iPad 屏幕
+- 让 AI 代理代为执行设备上的多步操作（如打开设置页）
+- 多语言与 Emoji 文本直接注入 iOS 备忘录等应用
+- 通过蓝牙免提通道进行 AI 语音通话
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Zero-app hardware AI agent for unjailbroken iPhone &amp; iPad · AirPlay + Gemini Live + MCP / Web KVM
-> L19: - **Gemini Live · 6.6 MB** · One prompt checks London weather and finds the rain window. Uncut at 1× speed, with no
-> L46: - **Two rates.** Local frames detect settling and screen conditions. Live drains pending messages before capture an
+> L29: |**Device setup**|Developer pairing, often Developer Mode and a signed test runner|Pair a pointer and configure acc
+> L65: On Linux with Python 3.11+, UxPlay and GStreamer, install the lightweight MCP environment (includes uv setup if nee
+> L99: Open the console on the host. Use loopback-only **Quick Setup** to set API keys and the backend without editing `.e
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fae6225a6e45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aaae569bee35` · [字段定义](../../DATASET.md)*

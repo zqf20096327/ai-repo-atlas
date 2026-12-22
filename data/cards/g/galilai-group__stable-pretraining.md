@@ -2,34 +2,34 @@
 
 ⭐ 385 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
 
-**PyTorch Lightning 上的自监督学习训练框架：换目标不换训练流程**
+**研究者在 PyTorch Lightning 上比较与定制自监督预训练方法的库**
 
-面向研究者的自监督学习（SSL）预训练库：用户只定义返回字典的 forward 函数，即可复用统一的 Module/DataModule/OnlineProbe/Manager 流程，获得训练、验证、checkpoint、断点续训与本地实验注册表。内置 SimCLR、DINO、MAE、BYOL、VICReg、LeJEPA 等方法目录，提供 GPU 侧批量增强（kornia）、在线探针与多种表征诊断回调。实验性 JAX/Flax 后端为可选安装且与 torch 路径隔离，部分方法与 ViT 特性尚未迁移。以 pip 包与源码两种方式安装。
+面向研究人员的自监督学习库，构建于 PyTorch、Lightning、HuggingFace、TorchMetrics 等依赖之上：用户只需定义返回 dict 的 forward 函数即可替换 SSL 目标（SimCLR、DINO、MAE、BYOL、VICReg、LeJEPA 等），保留训练、评估与 checkpoint 流程；提供 OnlineProbe、OnlineKNN、RankMe 等在线评估回调，以及 Manager 负责断点续训与本地实验注册表。支持 GPU 端批量化数据增强，另有 opt-in 的实验性 JAX/Flax-NNX 后端。方法目录中 DINO/MAE 等在 JAX 路径尚未实现。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 只定义 forward 即可更换 SSL 目标，训练/评估/checkpoint 流程复用
-- 方法目录含 SimCLR、DINO、MAE、BYOL、VICReg、LeJEPA 等
-- GPU 侧批量增强（kornia）替代 CPU worker 内逐样本增强
-- 在线评估回调：线性探针、KNN、RankMe、LiDAR、CLIP 零样本等
+- 只定义 forward 函数即可替换 SSL 目标，训练/评估/断点流程保持不变
+- 在线探针与表征诊断回调（OnlineProbe/OnlineKNN/RankMe/LiDAR 等）
+- GPU 端批量化增强（kornia + on_after_batch_transfer）以缓解 CPU DataLoader 瓶颈
+- 实验性 JAX/Flax-NNX 后端，opt-in 且与 torch 路径有数值一致性回归测试
 
 ## 适用场景
 
-- 在统一训练框架下对比不同自监督学习方法
-- 预训练时在线跟踪表征质量与下游准确率
-- 自定义 SSL 目标函数并保留 checkpoint、续训与日志流程
+- 在同一训练框架下对比多种自监督学习方法的表征质量
+- 为自己的 SSL 目标函数接入现成的 checkpoint、在线评估与日志设施
+- 在多 GPU/SLURM 环境下运行大规模自监督预训练实验
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: `stable-pretraining` helps researchers compare and customize self-supervised
-> L16: learning methods on PyTorch Lightning. Define a forward function returning a
 > L26: The method catalog includes SimCLR, DINO, MAE, BYOL, VICReg, LeJEPA, and more.
+> L33: To reach flexibility, scalability and stability, we rely on battle-tested third party libraries: `PyTorch`, `Lightn
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a2835596047a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75202ee932f1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/brianirish/laravel-mcp-companion) · [官网](https://pypi.org/project/laravel-mcp-companion/) · 个人维护
 
-**MCP 服务器：让 AI 助手离线检索全版本 Laravel 文档**
+**为 AI 助手本地提供全版本 Laravel 文档的 MCP 服务器**
 
-把 Laravel 6.x–13.x 各版本框架文档、官方服务（Forge/Vapor 等）与常用包文档打包在本机，通过 MCP 协议向 AI 助手提供 12 个检索与阅读工具，含排序搜索、版本对比、包目录与学习路径。文档随 Docker 镜像或 Python 包分发，运行期不联网取文档，仅在请求更新或启动时校验版本列表时访问 GitHub。夜间重新抓取文档并发布。处于 pre-1.0 阶段，除两个实验性工具外承诺工具接口稳定。
+以 MCP 服务器形式运行的文档服务：把 Laravel 6.x–13.x 框架文档、官方服务（Forge/Vapor/Nova 等）与 Livewire、Filament 等包文档打包进 Docker 镜像或 Python 包，本地离线可查，提供 12 个工具做排名搜索、章节阅读、版本对比与文档更新，输出符合声明的 JSON schema。每晚重新抓取文档发布新版镜像；默认只向客户端暴露 4 个工具以节省上下文。适用于无项目打开的纯聊天客户端场景。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 Laravel 6.x–13.x 各版本文档及官方服务与包文档
-- 文档随包/镜像本地分发，可离线与空气隔离环境运行
-- 12 个 MCP 工具返回符合 schema 的 JSON，接口有契约测试保障
-- 默认仅暴露 4 个工具以节省模型上下文，可切换列出全部 12 个
+- Laravel 6.x–13.x 全版本文档与官方服务、常用包文档本地离线持有
+- 12 个 MCP 工具：排名搜索、章节阅读、版本对比、包目录推荐
+- 输出匹配声明 schema 的 JSON 对象，工具接口由契约文件与测试约束
+- 默认仅暴露 4 个工具，工具描述不占模型上下文
 
 ## 适用场景
 
-- 在聊天客户端中不打开项目代码时查询任意 Laravel 版本文档
-- 对比两个 Laravel 版本页面差异以评估升级
-- 为特定需求查找推荐的 Laravel 包
+- 在 Cursor/Claude 中离线查询任意版本 Laravel 文档
+- 升级前对比两个 Laravel 版本的页面差异
+- 为描述的需求查找并推荐 Laravel 包
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: Laravel MCP Companion is an MCP server that keeps Laravel's
-> L14: documentation on your machine and lets an AI assistant search and read it. It holds the framework
-> L26: - **Fully local.** The documentation ships inside the Docker image and the Python package. Your
+> L110: Twelve tools. API.md documents every argument and result field.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `75fd65697848` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `66334bc18a83` · [字段定义](../../DATASET.md)*

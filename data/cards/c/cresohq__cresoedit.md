@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
 
-**面向开发者的原生代码编辑器，内置多 AI Agent 运行**
+**macOS/Linux 原生代码编辑器，内置多个 AI 编码 agent**
 
-用 Rust/GPUI 编写、GPU 渲染的 macOS/Linux 代码编辑器，不含 Electron 与 WebView。核心机制：统一的聊天界面接入九个 Agent CLI（Codex、Claude Code、Cursor Agent、Copilot、OpenCode、Pi、Qwen Code、Grok、Antigravity），可在对话中切换 provider 或账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR，提供 provider 回退、定时任务、离线语音输入（Whisper）与手机端 Remote Companion。编辑器功能（Git、终端、SSH 远程、多光标、19 主题）独立于 Agent 可用。GPL-3.0 许可。
+用 Rust 与 GPUI 编写、GPU 渲染的代码编辑器，非 Electron 且非 VS Code fork。除常规编辑能力（Quick Open、多光标、Git、终端、SSH 远程项目、19 套主题）外，内置统一的聊天界面接入九个 agent CLI（Codex、Claude Code、Cursor Agent、OpenCode、Copilot、Qwen Code、Pi、Grok 等），可在对话中切换 provider 与账号；Creso Pilot 按 `agent:ready` 标签逐个处理 GitHub issue 并产出 PR，支持 provider 回退、定时任务、离线 Whisper 语音输入与手机端 Remote Companion。无遥测，GPL-3.0。
 
 ## 筛选速览
 
@@ -13,30 +13,32 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一聊天 UI 接入九个 Agent CLI，支持中途切换 provider/账号
-- Creso Pilot 将 agent:ready issue 转为 PR，含 provider 回退与定时 Routines
-- GPU 渲染原生实现，文件 I/O、索引、Git 在后台运行
-- Remote Companion 通过二维码配对手机，默认关闭不开端口
+- 一个聊天 UI 接入九个 agent CLI，对话中可切换 provider 与账号
+- Creso Pilot：按标签队列处理 GitHub issue，结束产出 PR，支持 provider 回退
+- 离线 Whisper 语音输入（可下载至 Large Turbo 模型）与定时消息
+- Remote Companion：QR 配对手机远程控制，默认关闭、不开端口
 
 ## 适用场景
 
-- 在同一编辑器里并行运行多个编程 Agent 并审查其改动
-- 让 Agent 逐个处理标记好的 GitHub issue 并产出 PR
-- 通过手机远程查看和操控桌面上的 Agent 任务
+- 在同一个窗口里并排使用 Claude Code 和 Codex 处理代码任务
+- 给 issue 打上 agent:ready 标签让 Pilot 自动逐个完成并开 PR
+- 在手机上查看 agent 对话、审批工具权限并控制 Pilot
+- 需要非 Electron 的原生编辑器并保留 Git/SSH/终端工作流
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音识别` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7:  Run Claude Code and Codex side by side in a native code editor for Linux and macOS.
 > L41: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
 > L42: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f39c570fae99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `073c32c9c160` · [字段定义](../../DATASET.md)*

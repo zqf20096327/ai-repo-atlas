@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · CC-BY-SA-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/Agile-V/agile_v_skills) · [官网](https://agile-v.org/) · 组织维护
 
-**为 AI 辅助工程提供可审计需求、独立验证与人工审批门的技能库**
+**给 AI 辅助工程加审批与留痕的 agent 技能库（49 技能）**
 
-Agile V 是一套面向 AI 辅助工程的治理/保障技能集合：49 个 Agent Skills 与 47 个证据 schema，将需求冻结为基线、由独立角色设计测试与验证、在关键节点设 Human Gates 由人工批准，并用类型化追溯链接需求、工件、测试与证据。支持按风险分级选择 core-minimal 至 regulated 六种安装画像，覆盖 Python、JS/TS、NestJS、Dart/Flutter、嵌入式 C/C++ 五个构建域。声明与 ISO 9001/27001 对齐（设计阶段）、GxP 感知，但明确不构成认证或合规批准。
+以 Agent Skills 形式交付的工程治理层：49 个技能为 AI 编码代理定义角色分工与流程约束，要求需求先经人工批准冻结为基线、测试设计独立于实现、由独立 verifier 挑战实现、发布前经 Human Gates 人工决策，并用 JSON Schema 证据与类型化追溯链接记录全过程。覆盖 Python、JS/TS、NestJS、Dart/Flutter、嵌入式 C/C++ 五个领域，支持 Claude Code、Cursor、VS Code、GitHub Copilot 等平台的项目级或用户级安装，并带契约测试套件与基准用例。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Agile V 是一套面向 AI 辅助工程的治理/保障技能集合：49 个 Age
 
 ## 能力要点
 
-- 49 个技能与 47 个 JSON Schema 证据结构，含 AI 溯源记录
-- 独立验证角色（red-team-verifier）避免构建者自评
-- Human Gates 记录审批权限、证据与残余风险
-- 支持 Claude Code、Cursor、VS Code、GitHub Copilot 平台目录
+- 49 个技能与 48 个证据 schema，机器可读目录 catalog/skills.json
+- 独立验证角色与人工审批门（Human Gates），实现不自我评分
+- 风险分级 L0-L4 与六种安装档案（core-minimal 到 regulated）
+- 支持 Claude Code/Cursor/VS Code/GitHub Copilot 的项目级或用户级安装
 
 ## 适用场景
 
-- AI 辅助变更需要可评审的需求与验收标准
-- 受监管或安全相关项目需要持久化证据链
-- 多个 agent 会话之间需要稳定基线与可复现交接
-- 团队要求人工批准需求、豁免与发布决策
+- 给 AI 辅助的代码变更建立可审查的需求与验收标准
+- 在监管或安全敏感项目中留存可审计的工程证据
+- 多个 agent 会话间保持稳定基线与可复现交接
+- 要求人工批准需求、豁免与发布决定
 
 ## 场景标签
 
-`代码审查` `Agent 框架` `工作流自动化` · 领域:Agent 开发
+ · 领域:开发工具/工程流程治理
 
 ## 证据(README 行号)
 
 > L18: Agile V is a tool-agnostic, human-governed assurance layer for AI-assisted engineering. It gives agents explicit ro
 > L76: |**49 skills**|Machine-readable `catalog/skills.json` and the Skill Routing Guide|
-> L147: |Claude Code|`.claude/skills/`|Repository guide · Official docs|
+> L149: |Claude Code|`.claude/skills/`|Repository guide · Official docs|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d52ab795f810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dfb5255cebf0` · [字段定义](../../DATASET.md)*

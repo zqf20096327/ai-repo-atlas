@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yzhao062/auditable) · [官网](https://auditable-ai.readthedocs.io/) · 个人维护
 
-**对 AI agent 运行做前/中/后三阶段审计的 Python 库**
+**AI agent 运行审计库：事前/事中/事后检测与定位错误**
 
-面向 agent 可靠性评估的审计方法库，借鉴 PyOD 的统一接口模式：PRE 在运行前检查配置过度授权，LIVE 在流式运行中对每一步给出告警分数，POST 检测失败运行并定位决定性错误步骤，共 44 个方法分四个族、每种一个统一接口。核心安装无第三方依赖即可运行配置规则，图方法与表格方法通过 extras 提供。附带六个固定任务的 leaderboard，可在本机重跑并让自写方法获得同协议排名；agentpile 适配器读取公开数据集与真实 agent trace。
+沿 PyOD 模式构建的 agent 审计工具库，将 44 个方法组织为 PRE/LIVE/POST 三阶段四族：配置权限检查、流式运行报警、运行级失败检测、步骤级错误定位。统一接口 get_method(id) 创建任意方法，六个 CatchBench 排行榜在固定总体、指标与协议下对方法排名。核心安装无第三方依赖，重量方法（表格/图检测）通过 extras 安装，图方法需先装 torch 与 pyg-lib。面向构建或研究 agent 可靠性的开发者与科研人员。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 44 个审计方法覆盖配置检查、在线监控、失败检测、步骤定位四族
-- get_method(id) 统一接口，同族方法切换只改一个字符串
-- 核心 pip 安装无第三方依赖，重方法通过 extras 分层提供
-- 六个 CatchBench 固定任务 leaderboard 支持本机重跑与自写方法排名
+- 44 个方法覆盖 PRE 配置检查、LIVE 流式监控、POST 失败检测与步骤定位
+- 六个固定任务的排行榜（python -m auditable.bench）支持同协议方法对比
+- agentpile 适配器将公开数据集与 trace 文件转为可审计输入
+- 核心 pip install 零第三方依赖，方法族间切换只改一个字符串
 
 ## 适用场景
 
-- 上线前扫描 agent 配置的过度授权与敏感访问
-- agent 运行过程中逐步监控并发出失败告警
-- 运行结束后判定是否失败并定位决定性步骤
-- 在同一固定协议下给自己的检测方法做基准排名
+- 在 agent 运行前检查配置是否存在过度权限
+- 在流式运行过程中逐步输出报警分数
+- 对失败 run 定位关键错误步骤
+- 在本地复跑 CatchBench 排行榜评估自己的方法
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L18: `auditable` brings the PyOD pattern to agent auditing. Its methods read an agent configuration (before a run) or a 
 > L22: * **Audit at each stage of a run.** PRE checks the configuration, LIVE watches the streaming run, and POST detects 
-> L41: pip install auditable             # core: registry and configuration rules, no third-party dependencies
+> L162: |LLM backend|`auditable.llm.OpenAICompatibleBackend`|Reach an OpenAI-compatible endpoint with the standard library
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c03881b2d1b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `19395c855d07` · [字段定义](../../DATASET.md)*

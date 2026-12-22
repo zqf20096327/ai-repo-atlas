@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
-**给 AI 应用与 Claude 会话提供的自托管持久记忆数据库**
+**AI 应用的本地自托管记忆库：Claude 经 MCP 读写记忆**
 
-以 PostgreSQL + pgvector 为核心的自托管记忆层：提供语义+关键词混合检索、自动抽取实体与关系的知识图谱、按项目划分的记忆空间，并通过 MCP 向 Claude 暴露 recall/remember/forget 等 6 个工具，使模型在会话中读写记忆。另有内置 React 仪表盘（聊天/搜索/图谱页面）、带鉴权的 REST API 与 CLI，本地 LLM 聊天走 LM Studio 且每条回答展示来源。Docker 一键部署，无 Docker 路径需 Python 3.11+ 与 PostgreSQL 16 + pgvector。
+自托管的 AI 记忆持久层：以 PostgreSQL 16 + pgvector 存储决策、对话、笔记与项目上下文，提供语义+关键词混合检索（RRF）、知识图谱与记忆空间命名。Claude 经 MCP 在会话中读写记忆（recall/remember/forget 等六个工具），仪表盘可通过 LM Studio 本地 LLM 带来源聊天，另有 REST API 与 CLI。嵌入与实体抽取均 CPU 运行，无需 GPU；数据留在本机，Docker 一键部署，含删除保护设计（purge 需人工执行）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- MCP 集成：Claude 会话内原生平用 6 个记忆工具（recall/remember/forget 等）
-- 混合检索（向量+全文+RRF）与自动抽取的知识图谱共存于单个 Postgres 库
-- CPU-only 运行：sentence-transformers 嵌入与 spaCy 实体抽取均无需 GPU
-- MCP 支持 stdio 与远程 HTTP（Streamable HTTP/SSE）双传输，带 token 鉴权与主机名校验
+- 语义+关键词混合检索与自动抽取的知识图谱
+- MCP 集成：六个工具供 Claude 原生读写记忆，支持 stdio 与 HTTP 双传输
+- LM Studio 本地 LLM 聊天，每条答案展示来源
+- CPU-only 设计，嵌入（MiniLM）与实体抽取（spaCy）无需 GPU
 
 ## 适用场景
 
-- 让 Claude 在长期项目协作中记住决策与上下文，避免每次重新解释
-- 通过本地 LLM 私密地检索自己的笔记与对话记录
-- 为自建 AI 应用接入带来源引用的记忆后端（REST API）
-- 在多项目间用记忆空间隔离不同领域的知识
+- 让 Claude 在多次会话间记住项目决策与上下文
+- 本地自托管个人/团队记忆，数据不出机器
+- 通过 REST API 给自己的 AI 应用加记忆层
+- 用本地 LLM 对自己的笔记做带来源的问答
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6f7756ea6740` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `0870d665ab97` · [字段定义](../../DATASET.md)*

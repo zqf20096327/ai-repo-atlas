@@ -2,9 +2,9 @@
 
 ⭐ 86 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**面向 pi 用户的 Rust 版编码代理，逐字节兼容原版**
+**pi 编码 agent 工具链的 Rust 移植：同一命令与配置直接替换**
 
-将 TypeScript 编写的 pi 编码代理移植为 Rust 单二进制，定位为原版的 drop-in 替换：读取同一 `~/.pi/agent` 配置，会话文件、设置键、RPC/JSON 事件与上游逐字节一致。内置多提供商流式 LLM API、调用工具的 agent 循环与 `pi` CLI。TypeScript 扩展通过内嵌 QuickJS 引擎运行，无需 Node.js，也可切到 Node 22 后端。每日执行 parity 工作流比对差异并更新报告；文档列出与上游的已知差异，如扩展 SDK 在子会话与模型运行时方面的缺口。
+将 TypeScript 编写的 pi 编码 agent 工具链移植为 Rust，目标与上游 1:1 对齐：同一 `pi` 命令、读取相同的 `~/.pi/agent` 配置，会话文件、设置键与 RPC/JSON 事件字节级一致，TypeScript 扩展经内嵌 QuickJS 引擎原样运行，无需 Node.js。单二进制内含多提供商 LLM 流式 API、调用工具的 agent 循环与 CLI。每日与上游对比并更新 parity 报告，文档列出有意保留的差异及 SDK 限制（如子会话、模型运行时的缺口）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 与上游 pi 共享一套配置与会话文件，事件逐字节一致
-- 内嵌 QuickJS 引擎运行 TypeScript 扩展，不依赖 Node.js
-- 每日 parity 比对流程并公开差异报告
-- 单二进制含多提供商流式 API、agent 循环与 CLI
+- 单二进制提供多提供商 LLM 流式 API、agent 循环与 `pi` CLI
+- 内嵌 QuickJS 运行 TypeScript 扩展，无需 Node.js（可切换 Node 22+ 后端）
+- 与上游 pi 共享 `~/.pi/agent` 配置，会话/设置/RPC 字节级一致
+- 每日 parity 工作流对比 pi-rust 与上游并发布报告
 
 ## 适用场景
 
-- 在 Rust 环境下运行与原版 pi 相同的编码代理工作流
-- 复用现有 `~/.pi/agent` 配置、扩展与技能而无需迁移
-- 为 Zed 等编辑器通过 ACP 模式接入代理
+- 在 Rust 环境下运行 pi 编码 agent 而不安装 Node.js
+- 复用已有 pi 的会话、设置、扩展与 skills 配置
+- 为 Zed 等编辑器以 ACP 模式接入编码 agent
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0ebd1a4f1a3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f530a0677ffe` · [字段定义](../../DATASET.md)*

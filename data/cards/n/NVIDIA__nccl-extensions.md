@@ -2,9 +2,9 @@
 
 ⭐ 93 · Cuda · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
-**面向 AI 场景的 NCCL 通信扩展库，加速 MoE/RL 张量通信**
+**面向 AI 工作负载的 NCCL 通信模式扩展库**
 
-NVIDIA 维护的通信模式仓库，在 NCCL device/host API 之上构建四个组件：MoE token 路由的 expert-parallel dispatch/combine 原语、训练与推理进程组之间的零拷贝张量重分片、N 维张量实验性集合通信、带超时与容错成员收缩的集合通信（含 torch.distributed 后端）。提供 Python 绑定与 PyPI 预编译 wheel（Linux x86-64/aarch64，CPython 3.10–3.14），也可从源码 make 构建；运行依赖 CUDA，EP 组件运行时编译 kernel，旧版 NCCL 在启动时被拒绝。
+NVIDIA 维护的 NCCL 扩展仓库，基于 NCCL Device/Host API 提供 AI 场景的通信原语：MoE token 路由的 dispatch/combine（nccl_ep）、两组 GPU 进程间零拷贝张量重分片（nccl_m2n）、N 维集合通信（nccl_nd）与容错集合通信（nccl_ft，含超时与活跃秩掩码、成员收缩/重加入、torch.distributed 后端）。提供 Python 包 nccl-extensions，PyPI 有 Linux x86-64/aarch64 预编译 wheel，也可从源码用 make 构建；CUDA 版本与 NCCL 版本有对应要求。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NVIDIA 维护的通信模式仓库，在 NCCL device/host API 之上构建四个
 
 ## 能力要点
 
-- nccl_ep：基于 Device API 的 MoE token dispatch/combine 原语
-- nccl_m2n：两个不相交 GPU 进程组间单次零拷贝张量重分片
-- nccl_ft：容错集合通信，返回贡献 rank 集合而非挂起，并提供 torch.distributed 后端
-- PyPI 预编译 wheel 按 CUDA 12/13 提供 extras
+- nccl_ep 提供 MoE token 路由的 dispatch/combine 原语
+- nccl_m2n 支持两组 GPU 进程间单次零拷贝张量重分片
+- nccl_ft 集合通信在节点故障时返回贡献秩集合而非挂起
+- 提供 Python 绑定包 nccl-extensions，按 CUDA 大版本提供 extras
 
 ## 适用场景
 
-- MoE 训练中加速 expert 并行 token shuffle
-- 训练与推理进程组之间做权重 rollout 的张量重分片
-- 分布式训练中需要通信容错避免挂起的场景
+- MoE 训练中的 token shuffle 通信加速
+- 训练与推理进程组之间的权重 rollout/重分片
+- 需要容错集合通信的分布式训练任务
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:AI 基础设施/分布式通信
 
 ## 证据(README 行号)
 
 > L3: NCCL Extensions is a repository of communication patterns for AI use cases,
 > L4: built on top of NCCL device and host APIs. It speeds up tensor communication
-> L5: for workloads like MoE token shuffle and reinforcement learning weight rollout.
+> L33: Python package (`nccl-extensions`) providing Pythonic wrappers for `nccl_ep`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9b466c3eabac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e54451b0d865` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 59 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/late-delivery-batch-predictor) · 个人维护
 
-**批量预测电商订单是否会延迟送达，结果存回 PostgreSQL**
+**为电商订单批量预测延迟送达风险的 ML 流水线**
 
-一个可重复运行、幂等的批处理预测系统：从 PostgreSQL 读取订单数据，逐行校验，估算订单晚于预计送达日到达的概率，并带模型版本与时间戳写入预测结果；运行状态与行数记入 batch_runs 表，校验失败行写入 rejected_records。使用基于时间的训练/评估切分防止数据泄漏，(order_id, model_version) 主键防止重复写入。README 明确指出 v1 存在数据泄漏特征且阈值下 recall 为 0，不可直接部署，定位为个人展示 batch-ML 工作流的项目。
+从 PostgreSQL 读取订单数据，逐行校验后预测订单是否会晚于预计送达日期，并将带模型版本和时间戳的预测结果写回数据库；同一窗口与模型版本的重复运行默认跳过，(order_id, model_version) 主键防止重复行。采用基于时间的训练/评估切分，校验失败的行写入 rejected_records 并记录原因。README 明确指出当前 v1 模型在 0.50 阈值下 recall 为 0，未达到可部署状态，且包含购后特征需剔除后重训。提供 CLI 命令、cron/Task Scheduler 定时方案与 pytest 测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- scikit-learn Pipeline 统一训练与预测的预处理转换
-- 基于时间的训练/评估切分，并披露数据泄漏问题
-- (order_id, model_version) 主键与 ON CONFLICT 实现幂等重跑
-- 支持 cron/Task Scheduler 定时调度与运行级摘要报告
+- 幂等批量预测：重复运行同窗口自动跳过，--force 覆盖已有结果
+- 行级校验：失败行带原因写入 rejected_records，不中断同批有效行
+- 基于时间的训练/评估切分，ROC-AUC 0.7188（recall @0.50 为 0）
+- 预测、拒绝与状态写入共享事务，失败不留下部分结果
 
 ## 适用场景
 
-- 定时批量评分新的订单窗口并记录运行状态
-- 对失败的输入行保留原因以便审计
-- 练习完整的 batch-ML 流程：加载、训练、推理、校验
+- 定时批量扫描数据库中处于延迟风险窗口的订单并生成预测
+- 需要可重复运行、可审计的 ML 批处理流水线场景
+- 作为批式 MLOps 工作流（加载-训练-推理-校验-报告）的学习参考实现
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: The system reads order data from PostgreSQL, validates each row, estimates the probability that an order will arrive
-> L7: This project demonstrates a practical batch-ML workflow: data loading, model training, scheduled inference, validati
+> L12: - **Does the model beat a base-rate baseline?** On the recorded time-based evaluation, the pipeline reached ROC-AUC
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fe5e96db55fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `67c0d3aea7d4` · [字段定义](../../DATASET.md)*

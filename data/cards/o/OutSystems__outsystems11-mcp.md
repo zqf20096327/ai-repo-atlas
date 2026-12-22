@@ -2,9 +2,9 @@
 
 ⭐ 45 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
-**让编码 agent 通过 MCP 操作 OutSystems 11 应用的技能与服务端**
+**让编程 Agent 读取和演化 OutSystems 11 应用的 MCP 技能**
 
-OutSystems 官方发布的 SKILL.md 技能与配置集合，配合内嵌于 Service Studio（11.55.91+）的本地 MCP 服务器，使 Claude Code、GitHub Copilot、Cursor、Kiro、Codex CLI 等 MCP 兼容编码 agent 能通过 OutSystems Model API 读取并演化 O11 应用模块。读能力为 GA（数据模型、界面、动作、查询等工具），写能力为 Beta（模型写入、OML 合并/发布），所有写入默认经 Service Studio 的 Compare-and-Merge 窗口审核。提供各平台的安装脚本与多 agent 配置样例。
+该仓库分发 OutSystems 11 MCP 技能，内嵌于 Service Studio（11.55.91+）的本地 MCP 服务器使外部编程 Agent 可通过 OutSystems Model API 读取应用模型（读取能力 GA）并写入模型（写入 Beta，改动经 Service Studio 的 Compare-and-Merge 审查窗口）。技能以 SKILL.md 与 AGENTS.md 格式分发，安装脚本仅面向 Claude Code，其余 Agent 需按指南手动复制文件。所有数据在本地环境运行，支持本地与气隙部署。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ OutSystems 官方发布的 SKILL.md 技能与配置集合，配合内嵌于 Serv
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- MCP 服务器内嵌于 Service Studio，本地运行，数据不出环境
-- 读工具 GA（getDataModel/getScreen/runQuery 等），写工具 Beta 且默认经 Compare-and-Merge 审核
-- 提供 SKILL.md 技能与多 agent（Copilot/Kiro/Codex/Cursor 等）的安装与 MCP 配置样例
-- MCP contract 版本机制支持服务端与技能版本对齐
+- 本地 MCP 服务器内嵌于 Service Studio，无需单独构建或激活
+- 读取能力 GA（数据模型、界面、动作、查询等工具），写入能力 Beta（omlMerge/omlPublish 等工具）
+- 所有模型改动默认经 Service Studio 交互式 Compare-and-Merge 审查
+- 以 SKILL.md/AGENTS.md 跨工具标准分发，MCP 合同号机制处理版本兼容
 
 ## 适用场景
 
-- 让编码 agent 解读现有 OutSystems 11 模块的结构与依赖并生成文档
-- 通过 agent 做有审核的模型变更（新增实体、界面、动作）
-- 扫描模块中的死代码、测试覆盖缺口与安全/性能风险
+- 让 Claude Code 解读在 Service Studio 中打开的模块结构与依赖
+- 为既有 OutSystems 应用生成入门文档与流程说明
+- 通过 Model API 写入新增实体、界面和动作并经审查窗口确认
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: OutSystems 11 is the stable, trusted foundation your core operations run on. The OutSystems 11 MCP lets you moderniz
-> L20: |**Tool**|A local MCP server, embedded in Service Studio (11.55.91 and later) — the entry point for your agent.|
 > L51: This repo distributes the OutSystems 11 MCP skill — it teaches your agent how to read and evolve the OutSystems 11 
+> L20: |**Tool**|A local MCP server, embedded in Service Studio (11.55.91 and later) — the entry point for your agent.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `080878758421` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `450d0c25fed6` · [字段定义](../../DATASET.md)*

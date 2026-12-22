@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
 
-**让 AI 助手通过 MCP 管理 Tailscale 网络的服务器**
+**让 AI 助手通过 MCP 管理你的 Tailscale tailnet**
 
-一个 MCP 服务器，将 Tailscale v2 管理 API 封装为 98 个带 Zod 输入校验的工具（覆盖设备、ACL、DNS、密钥、用户、邀请、webhook、日志流等）+ 12 个可选本地 CLI 诊断工具 + 1 个常驻目录工具。支持通过环境变量按 profile/分组/只读三种方式裁剪工具面，写操作工具带 readOnlyHint/destructiveHint/idempotentHint 标注供客户端拦截。需配置 TAILSCALE_API_KEY，以 npm 包分发，README 另提及 2300+ 单元测试。
+一个 MCP 服务器，将 Tailscale v2 管理 API 封装为 98 个类型化工具（覆盖设备、ACL、DNS、密钥、用户、webhooks、日志流等），外加 12 个可选本地 CLI 诊断工具和 1 个常驻目录工具。作用是让 agent 在一轮对话中组合多端点工作流（如审计日志分析、ACL 草拟、密钥轮换）。通过 Zod schema 验证输入，写操作声明 readOnlyHint/destructiveHint/idempotentHint 注解供客户端控制；支持按预设或分组裁剪暴露的工具子集，README 称含 2300+ 单元测试。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 98 个管理 API 工具 + 12 个本地 CLI 诊断工具覆盖 Tailscale v2 API
-- 三档工具裁剪：TAILSCALE_PROFILE 预设 / TAILSCALE_TOOLS 分组 / TAILSCALE_READONLY 只读
-- 写操作工具带 readOnlyHint/destructiveHint/idempotentHint 标注
-- 常驻 tailscale_tool_groups 工具向 agent 说明被裁剪的工具
+- 98 个 admin-API 工具 + 12 个可选本地 CLI 诊断工具，覆盖 Tailscale v2 API
+- 每个工具用 Zod schema 验证输入并返回结构化响应
+- 写操作声明 readOnlyHint/destructiveHint/idempotentHint 注解
+- TAILSCALE_PROFILE/TOOLS/READONLY 三种环境变量裁剪暴露的工具集
 
 ## 适用场景
 
-- 让 agent 排查长期未上线且禁用过期的设备
-- 让 agent 汇总审计日志中的 DNS 变更记录
-- 让 agent 起草并校验 ACL 变更 diff
-- 批量轮换 90 天以上的旧 auth key
+- 让 AI 助手查询哪些设备 30 天未上线且关闭了密钥过期
+- 通过 agent 汇总审计日志中的 DNS 变更记录
+- 让 agent 草拟并校验 ACL 变更 diff 后再手动应用
+- 批量轮换超过 90 天的旧 auth key
 
 ## 场景标签
 
- · 领域:网络/基础设施管理
+ · 领域:网络基础设施管理/AI agent 工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `37f110c38900` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f0c58b6335db` · [字段定义](../../DATASET.md)*

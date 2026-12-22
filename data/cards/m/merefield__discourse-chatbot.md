@@ -2,9 +2,9 @@
 
 ⭐ 87 · Ruby · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/merefield/discourse-chatbot) · 个人维护
 
-**Discourse 论坛的 RAG 聊天机器人插件，服务社区问答与客服**
+**为 Discourse 论坛提供带 RAG 问答的 AI 聊天机器人插件**
 
-作为 Discourse 插件安装的 AI 聊天机器人，可在 Topic、私信、Chat 频道与 Chat 线程中对话，回答可基于论坛自身内容（本地语义搜索/RAG），并支持搜索 Wikipedia、新闻、Google 等可配置工具。通过各提供商的 OpenAI 兼容 API 接入 OpenAI、Anthropic、Google Gemini、xAI，支持 Azure 与兼容代理连接。按信任等级配置工具白名单与配额，支持图像理解、图像生成与 PDF 输入。本地搜索需 PostgreSQL pgvector≥0.5.1，嵌入种子在大站点上可能需数天，语义搜索不做逐请求权限校验，存在内容可见性权衡。
+Discourse 插件，为社区的话题、私信、聊天频道与线程提供 AI 机器人，可基于论坛自身内容生成客服式回答。通过嵌入索引实现本地论坛语义搜索，支持配置工具调用（搜索 Wikipedia、新闻、Google、行情数据、数学计算、图片理解与生成、PDF 输入）。按信任级别配置工具白名单与配额控制访问。嵌入索引不做逐请求可见性检查，存在敏感内容泄漏风险，README 提示以基准用户或分类范围限定权限。安装需走 Discourse 自托管插件流程，本地搜索依赖 PostgreSQL pgvector 扩展。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 Topic/私信/Chat 频道/Chat 线程四种对话入口，@mention 或直接回复触发
-- 本地论坛语义搜索：嵌入策略可按 benchmark_user 或 categories 圈定范围
-- 按信任等级的工具白名单与配额系统管理机器人访问
-- 支持视觉理解、图像生成工具与 OpenAI PDF 输入
+- 支持 OpenAI、Anthropic、Google Gemini、xAI 及 Azure/OpenAI 兼容代理接入
+- 基于论坛内容嵌入的本地语义搜索（RAG）
+- 按信任级别配置工具白名单与用户配额
+- 支持图片理解、图像生成、PDF 输入等多种工具
 
 ## 适用场景
 
-- 让论坛机器人基于社区内容回答站内与客服问题
-- 按会员信任等级或付费情况分配机器人使用配额
-- 在 Chat 频道中提供一对一生成式客服支持
+- 让机器人基于社区内容回答站内客服问题
+- 在话题与聊天频道中与用户对话交流
+- 按用户信任级别或付费身份控制机器人使用量
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L36: * Uses the tool-calling capabilities of OpenAI, Anthropic, Google Gemini, and xAI models through their OpenAI-compa
-> L78: Local forum search requires PostgreSQL's `pgvector` extension, version 0.5.1 or newer. Most supported Discourse ins
-> L97: Initially, Chatbot creates embeddings for all in-scope Posts and Topic titles so the bot can find forum information
+> L4: # discourse-chatbot
+> L38: * Supports OpenAI, Anthropic, Google Gemini, and xAI, plus Azure and OpenAI-compatible proxy connections.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `686a86500d0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ef3be224570e` · [字段定义](../../DATASET.md)*

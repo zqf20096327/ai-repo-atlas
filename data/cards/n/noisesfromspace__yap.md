@@ -2,9 +2,9 @@
 
 ⭐ 30 · Lua · MIT · 推送 2026-12-20 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
 
-**以 Neovim 缓冲区为对话载体的 LLM agent 插件**
+**以 Neovim 缓冲区为对话载体的 LLM agent 工具**
 
-将 LLM agent 的对话放在可编辑的 Neovim Markdown 缓冲区中：Markdown 即对话的唯一事实源，可删改消息、undo 回溯、:YapFork 分叉会话。Go 后端（yap serve）调用模型并执行工具（读写文件、bash、抓取 URL、子代理），结果流式回写缓冲区；支持 # @steer/# @queue 运行中改向、MCP 服务器扩展工具、气泡沙箱与 Run/Deny 审批。需要 Neovim 0.13+、Go 构建后端与 ripgrep；Linux 无 bubblewrap 时 bash 不隔离。
+将 LLM agent 会话实现为可编辑的 Neovim Markdown 缓冲区：删除或修改消息后，下一次发送以缓冲区内容为准；支持撤销回溯与 `:YapFork` 分叉会话。agent 可读写文件、运行 bash、抓取 URL 并委派子 agent，MCP 服务器可扩展工具。架构为 Lua 前端加每会话一个 Go 后端（yap serve）。需 Neovim 0.13+、Go 构建与 ripgrep；Linux 上无 bubblewrap 时 bash 沙箱不生效。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 对话即 Markdown 文件：编辑、undo、:YapFork 分叉均改变后续走向
-- 运行中转向：steer/queue 消息与回合中途切换模型
-- 内置工具 + MCP 服务器（lazy 加载），只读调用可并发
-- 破坏性命令 Run/Deny 审批，Linux bubblewrap bash 沙箱与可选会话 jail
+- 对话即文件：会话为可写 Markdown，支持编辑、撤销与分叉
+- 运行中转向：steer/queue 消息与不中断的模型切换
+- 内置文件编辑、bash、URL 抓取、子 agent 委派，支持 MCP 工具扩展
+- 破坏性命令需 Run/Deny 审批，凭据经环境变量引用
 
 ## 适用场景
 
-- 在 Neovim 里让 agent 直接读写代码文件并执行命令
-- 通过编辑对话记录来修正或回溯 agent 的方向
-- 用 MCP 服务器给 agent 增加网页搜索、GitHub、浏览器操作
+- 在 Neovim 内以编辑文本的方式与 LLM agent 协作改代码
+- 通过编辑会话记录修正或重定向 agent 的方向
+- 用子 agent 并行拆分任务并查看其耗时与开销
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: An LLM agent whose conversation is an editable Neovim buffer. Yap can edit
-> L97: You need Neovim 0.13 or newer, Go to build the backend, and `rg` (ripgrep) on
-> L218: Each session has a Lua frontend in Neovim and its own Go backend
+> L74: Built-in tools read and edit files, run bash, fetch URLs, and delegate work
+> L228: Each session has a Lua frontend in Neovim and its own Go backend
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `98940c3cf591` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `08c473f0771e` · [字段定义](../../DATASET.md)*

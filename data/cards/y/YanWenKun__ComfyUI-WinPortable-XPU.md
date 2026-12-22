@@ -2,15 +2,15 @@
 
 ⭐ 128 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/YanWenKun/ComfyUI-WinPortable-XPU) · 个人维护 · 中文 README
 
-**面向英特尔显卡的 ComfyUI Windows 免安装整合包**
+**英特尔显卡用户的 ComfyUI Windows 免安装整合包**
 
-基于 ComfyUI-Windows-Portable 派生的 Windows 便携整合包，将 ComfyUI 及其依赖打包为面向 Intel GPU（XPU）的免编译运行环境：预装 40 余个常用自定义节点与 200 余个兼容 Python 包（含 insightface、dlib 等需编译依赖），预下载部分模型文件，提供启动器 bat 与浏览器访问界面。支持 Arc Battlemage/Alchemist、Panther/Lunar/Arrow/Meteor Lake 等显卡（CPU）。用户需自行安装 Intel 显卡驱动与 VC++ 运行库，并自备 SD 模型；README 给出各模型在 Arc B580 上的测试结果与 VRAM 溢出等已知问题。
+基于 ComfyUI-Windows-Portable 派生的 Intel GPU（XPU）独立整合包：预配置 200+ 兼容 Python 依赖（含需编译的 insightface、dlib），预装 40+ 常用自定义节点及部分模型文件，用户自备 SD 模型放入 checkpoints 目录后运行 bat 启动脚本，通过浏览器访问本地服务。列出支持的 Arc/Panther Lake/Lunar Lake 等代际具体型号，提供 GitHub CI/CD 自构建方案与外部模型目录、刷新式升级等配置说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 面向 Intel GPU 的免编译 Windows 便携包，含 200+ 预配置 Python 依赖
-- 预装 40+ 常用自定义节点（Manager、GGUF、OpenVINO、Impact Pack 等）
-- 提供 GitHub CI/CD 构建脚本，fork 仓库即可自制整合包
-- HuggingFace/PyTorch 缓存重定向至程序目录，便于管理
+- 免安装解压即用，预配置含需编译依赖在内的 200+ Python 包
+- 预装 40+ 自定义节点（Manager、ControlNet、Impact Pack、视频类等）
+- 支持 Arc、Panther Lake、Lunar Lake、Arrow Lake、Meteor Lake 等具体型号清单
+- 提供 fork 仓库后经 GitHub CI/CD 自行构建整包的流程
 
 ## 适用场景
 
-- 在英特尔显卡（Arc/核显）上开箱即用运行 ComfyUI 生成图片
-- 避免自行配置 Python 环境与编译 insightface/dlib 等依赖
-- 通过替换目录方式对整合包进行大版本更新
+- 在 Arc B580 等 Intel 显卡上本地运行 ComfyUI 出图
+- 避免手动配置 XPU 版 PyTorch 与节点依赖
+- 多实例共享一套外部模型文件目录
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: Similar to the official ComfyUI
-> L10: package, but built for Intel GPUs.
-> L47: ** Dependencies (200+ compatible Python packages) are pre-configured, including those that require compilation like
+> L4: # ComfyUI Windows Portable Package for Intel GPU|XPU
+> L43: * Only a few functional models are pre-installed. Users please prepare SD models of your favorite.
+> L82: . Run `RUN_Launcher.bat` to start.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `453a9416cb9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `08c339ca10d6` · [字段定义](../../DATASET.md)*

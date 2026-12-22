@@ -2,15 +2,15 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
 
-**面向 ML 研究者的类型化训练实验构件库**
+**为 ML 研究实验提供强类型可配置训练组件的 Python 库**
 
-提供组合式模型定义、优化器、损失函数、指标、数据管线与训练循环等构件，用于搭建与对比 ML 训练实验。核心机制包括：trace 模型自动统计计算成本（flops/bytes/intensity）、检查设备放置并在错置时报错、按 roofline 计算利用率与占用率，以及对 DataParallel/FullySharded 等并行策略的成本定价（部分策略未支持）。以 Python 包分发，要求 Python 3.12+，模块通过 open keyword 参数向下传递配置。
+priml 提供用于训练实验的可组合构建块，涵盖模型定义、优化器、损失函数、评估指标、训练循环与实验脚手架、数据管线和推理辅助。关键机制包括：开放关键字参数沿模块树传递的 keyword bus、基于假张量追踪模型的计算成本核算（cost），可输出 FLOPs、显存占用、roofline 强度与利用率，并检查设备放置；支持 DataParallel/FullySharded 等并行策略的每步计价。以 Python 3.12+ 库形式发布于 PyPI，Apache-2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 通过 trace 自动统计计算成本与强度，无需手写成本表
-- 设备放置检查并在张量错置时抛出 MixedDeviceError
-- 按 roofline knee 计算利用率与 occupancy，支持 dynamic 符号成本公式
-- 对多种并行策略（FSDP 等）按 rank 定价通信与显存
+- 模型、优化器、损失、指标、训练循环、数据管线等模块化组件
+- 基于 torch dispatch 追踪的 cost 计算，自动统计 FLOPs 与显存
+- 支持 dynamic 符号追踪与 utilization/occupancy 分析
+- 提供 FSDP 等并行策略的每步通信与内存计价
 
 ## 适用场景
 
-- 为训练实验搭建可配置的模型与训练循环并做 A/B 对比
-- 在选定并行策略前估算每步的计算、通信与显存成本
-- 检查模型前向/反向的张量设备放置是否正确
+- 对 ML 训练实验做 A/B 对比
+- 在训练前估算模型的计算量与显存占用
+- 评估并行策略下每 rank 的通信量与峰值内存
 
 ## 场景标签
 
-`MLOps` · 领域:训练与推理
+ · 领域:机器学习/研究工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6c4c75d14e5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8417abe5e567` · [字段定义](../../DATASET.md)*

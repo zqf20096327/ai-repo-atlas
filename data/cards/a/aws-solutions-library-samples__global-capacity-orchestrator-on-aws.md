@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
-**在多 AWS 区域编排 GPU 等算力，运行 LLM 训练推理与 HPC 负载**
+**在自选 AWS 区域运行 AI 与 HPC GPU 工作负载的开源编排平台**
 
-在 AWS 上部署的算力编排平台：通过单条命令拉起 EKS Auto Mode 集群，跨多区域发现 NVIDIA GPU、Trainium、Inferentia 与 CPU 的实际容量并放置负载，提供 IAM 认证的 API、CLI 与 MCP server 统一入口，推理端点经 Global Accelerator 自动跨区域故障转移。可选接入 AWS PCS (Slurm) 与 SageMaker HyperPod。面向需要运行大规模 GPU 训练、推理与 HPC 负载的平台/ML 工程师。以 CDK 应用形式部署，CLI 经容器脚本安装。
+部署在用户自己 AWS 账户中的 AI/HPC 工作负载编排平台：在 EKS Auto Mode 集群上运行 LLM 训练与推理、批处理 ML 和 HPC 任务，通过单一 IAM 认证的 API、CLI 与 MCP 服务器跨一个或多个区域提交作业。提供容量感知的区域选择（读取 spot 分数、价格历史、容量预留）、跨区域推理端点自动故障转移、EFS/FSx 输出持久化，并内置 KEDA、Volcano、Kueue、KubeRay 等生态组件与 Prometheus/Grafana 观测栈。面向需要在多区域调度 GPU 加速器的 ML 工程师与平台团队。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 容量感知放置：读取 spot 分数、价格历史、ODCR 与 Capacity Blocks 后选区域
-- 单命令跨区域部署 vLLM、SGLang 或 Triton 推理端点并自动故障转移
-- SigV4 API、gco CLI 与 MCP server 共用现有 AWS 凭证，无需分发 kubeconfig
-- gco autopilot 可接入 Claude Code 等编码代理并预连 GCO MCP server
+- 单命令部署，跨任意数量 AWS 区域的 EKS Auto Mode 集群
+- 容量感知放置：--auto-region 按 spot 分数/价格/容量预留选区域
+- 一键部署 vLLM/SGLang/Triton 推理端点并自动跨区域故障转移
+- 提供 REST API、gco CLI 与 MCP 服务器，可自建调度器
 
 ## 适用场景
 
-- 单区域 GPU 容量不够时把训练/批量任务分散到多个 AWS 区域
-- 一条命令在多区域部署 LLM 推理端点并获得冗余
-- 用 IAM 凭证统一管理多集群访问而不维护 kubeconfig
-- 运行 Slurm 负载但让 AWS 托管控制器
+- 在多个 AWS 区域调度 LLM 训练与批处理 GPU 作业
+- 跨区域部署推理端点并获得自动故障转移
+- 作业必须留在指定区域（数据驻留/容量预留）时保持统一 API
+- 在自有调度器或平台上复用 GCO 的 REST API
 
 ## 场景标签
 
-`推理引擎` `模型训练` `MLOps` · 领域:训练与推理
+`MLOps` `推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L33: **Global Capacity Orchestrator (GCO)** runs accelerated workloads — LLM training and inference, batch ML, HPC — on 
-> L92: - **One authenticated front door.**
-> L96:  One command deploys vLLM, SGLang or Triton endpoints everywhere, with automatic failover through Global Accelerato
+> L33: **Global Capacity Orchestrator (GCO)** is an open-source platform for AI and HPC workloads that you deploy in your 
+> L34: LLM training and inference, batch ML and HPC run on EKS Auto Mode clusters in the AWS Regions you choose, one or ma
+> L111:  The job, queue, template, inference and cost operations are an IAM-authenticated REST API with OpenAPI documents 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `9cd816583936` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `332d8406500a` · [字段定义](../../DATASET.md)*

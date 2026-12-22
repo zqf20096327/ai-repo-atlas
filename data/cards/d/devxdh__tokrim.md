@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
-**压缩终端命令输出的本地 CLI，减少 coding agent 的 token 消耗**
+**为编码 agent 压缩终端输出、降低 LLM token 消耗的本地 CLI 代理**
 
-用 Rust 编写的本地命令行工具，在 coding agent 读取命令输出前进行压缩：对 gh、kubectl、docker、git、pytest、cargo 等 29 种常用命令及任意管道输出应用固定规则，去除重复内容并保留错误、文件路径、行号、代码与退出码。被压缩的原文保存为本地备份文件并打印路径，供 agent 按需恢复，备份 24 小时后自动删除。通过 tkr init 向 Antigravity、Claude Code、Codex、Cursor 等 agent 的规则文件写入配置；100% 本地运行，无网络请求和额外 AI 调用。提供 REPORT.md 中的两套基准数据及复现脚本。
+用 Rust 编写的本地命令行代理（单二进制约 545 KB），置于 40 个常用命令（cargo、git、gh、kubectl、pytest 等）之前，在编码 agent 读取输出前剔除冗余内容，保留错误、行号、代码、diff 与合法 JSON。每份被截短输出在本地保存 .raw 备份（24 小时后删除）以便回查。通过 tkr init 为 Claude Code、Cursor、Codex CLI 等配置钩子自动接管命令。无代理服务器、无额外 AI 调用、无遥测。提供基准报告目录与复现脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 29 种常用 CLI 命令的输出压缩，保留错误、路径与代码
-- 压缩原文保存为本地 .raw 备份文件并打印恢复路径，24 小时后自动删除
-- tkr init 一条命令为 6 种 AI coding agent 及 AGENTS.md 写入配置
-- 提供 76 条命令与 15 个 agent 任务的基准报告及复现脚本
+- 40 个常用命令的输出裁剪，错误与代码保持完整，合法 JSON 保持可解析
+- tkr init --hook 为 Antigravity、Claude Code、Cursor、Codex、OpenCode 等安装自动重写钩子
+- 每次截短保存本地 .raw 备份（0600 权限），agent 可读取完整原文
+- tkr stats 统计本地节省的输出量与 token 估算
 
 ## 适用场景
 
-- 让 Claude Code、Codex 等编程 agent 在长会话中减少 token 开销
-- 在 agent 读取 kubectl/docker/git 输出前去除重复日志
-- 将 curl 抓取的长网页转为精简 Markdown 供 agent 阅读
+- 让编码 agent 会话消耗更少 token、上下文更持久
+- 保持测试与编译输出对 agent 可读的同时压缩体积
+- 在 SSH、devcontainer、远程 agent 环境中统一接管命令输出
 
 ## 场景标签
 
- · 领域:开发工具/LLM 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  A small local tool that shortens long command results before your coding agent reads them.
-> L22: **Tokrim** (`tkr`) runs on your computer before your agent reads that output. It removes the repetitive parts and k
-> L31: - **Safe and private:** runs 100% locally with simple fixed rules — no extra AI calls, no accounts, no tracking, no
+> L5:  A small local tool that trims long terminal output so your AI sessions last longer and cost less.
+> L21: Coding agents waste your token limit on passing tests, repeated compiler errors, bot comments, and raw web pages. *
+> L70: tkr init --hook   # also installs auto-rewrite hooks/plugins (Antigravity, Claude, Cursor, Codex, OpenCode)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `61a7a24ccb4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d1d317b39c41` · [字段定义](../../DATASET.md)*

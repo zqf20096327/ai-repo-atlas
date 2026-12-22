@@ -2,9 +2,9 @@
 
 ⭐ 80 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/timoncool/Bulka) · [官网](https://bulka.app) · 个人维护
 
-**带 AI 代理的浏览器端 live-coding 音乐平台**
+**浏览器实时写代码奏乐的 Strudel 分叉，内置 AI 编码助手**
 
-Bulka 是 Strudel 的浏览器化 fork，用于在浏览器里写代码实时生成音乐：打开网页输入代码即出声，内置数百采样与合成器，基于 Web Audio API，支持一键录制 WAV、Hydra 同步 live 视觉、内置俄语交互文档与离线 WAV 导出。内置 AI 代理可生成/编辑代码并检索文档；免费模式经 OVHcloud AI Endpoints 直连开源权重模型，无需 API key（每 IP 每分钟 2 次），也可接入自有 key。桌面版（Windows/Linux/macOS）内置 MCP 服务器，可被外部代理客户端控制。AGPL-3.0 许可。
+基于浏览器（另有 Windows/Linux/macOS 桌面版）的音乐 live-coding 编辑器，是 Strudel 的俄语分叉。写 JavaScript 代码即时生成音乐，通过 Web Audio API 播放，内置采样与合成器、WAV 录制导出、Hydra 实时视觉同步、俄语交互式文档。内置 AI 代理可生成代码、检索文档、解释机制：默认经 OVHcloud AI Endpoints 免费匿名调用开源权重模型（2 次/分钟限速），也可接入自有 API key。桌面版内置 MCP 服务器供外部客户端控制。采用 AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ Bulka 是 Strudel 的浏览器化 fork，用于在浏览器里写代码实时生
 
 ## 能力要点
 
-- 浏览器内即时播放，代码改动经 Ctrl+Enter 即生效（Web Audio API）
-- AI 代理生成/编辑代码、检索文档，免费模式走 OVHcloud 开源权重模型
-- 内置 Hydra 视觉同步与 WAV 录制/导出
-- 桌面版内置 MCP 服务器，可由 Claude Desktop/ChatGPT/Cursor 控制
+- 浏览器内即时播放，Web Audio API，无需安装 DAW 或插件
+- AI 代理支持免费匿名模式（OVHcloud，开源权重模型）与自有 key（OpenAI/Anthropic/Gemini/OpenRouter）
+- 桌面版内置 MCP 服务器，可被 Claude Desktop/ChatGPT/Cursor 控制
+- WAV 录制与离线导出，内置 Hydra 实时视觉
 
 ## 适用场景
 
-- 音乐人做 live 演出与 algorave 实验的代码化演奏
-- 程序员通过写代码创作生成式音乐
-- VJ 同步驱动声音与实时视觉
-- 新手以音乐为入口学习编程
+- 音乐人/制作人通过写代码做 live 演出与 algorave 实验
+- 新手以音乐创作方式入门编程
+- VJ 做音画同步的实时视觉演出
+- 通过外部 MCP 客户端让 AI 代理操控音乐编辑器
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:创意工具/音乐与实时视觉
 
 ## 证据(README 行号)
 
 > L3: **Платформа для лайв-кодинга музыки с AI-агентом — пиши код, создавай музыку в реальном времени.**
+> L18: Это русскоязычный форк Strudel с встроенным AI-агентом, который помогает писать код, объясняет как что работает и и
+> L28: **🤖 AI-агент (теперь бесплатно!)**
 > L29: Встроенный ассистент на базе GPT-5.2, Claude Opus 4.5 или Gemini 3 Pro. Пишешь "сделай техно-бит" — получаешь готов
-> L32: Агент работает бесплатно через OVHcloud AI Endpoints: запросы идут прямо из браузера, без API-ключа и без регистрац
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `6d4cb954f301` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f36817e509ff` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 167 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/OpenEnvision/BlogrXiv) · [官网](https://openenvision.org/BlogrXiv) · 组织维护
 
-**面向研究者的 AI 技术博客策展索引：按分类组织可检索**
+**面向 AI 研究者的技术博客策展索引站**
 
-由 OpenEnvision 维护的 AI 研究技术写作策展索引：收录博客文章、实验笔记、实验室随笔、会议 blog-track 文章与工程实践总结，按基础模型、LLM、多模态、AI Agents、可信 AI 等 11 个分类组织；条目保留原始来源 URL 与作者归属。实现为纯静态站点，无服务器运行时与构建步骤，元数据以 Supabase 为发布源并带静态语料回退，可通过任意静态服务器本地运行。明确不收录论文镜像、新闻流、排行榜或通用博客目录。
+一个人工编辑的 AI 研究技术文章索引：收录研究博客、实验室笔记、技术随笔与会议博客轨道文章，按基础模型、LLM、多模态、视觉生成、世界模型、Agent、高效 AI、可信 AI 等 12 个类别组织，逐条保留原始来源 URL 与作者归属。实现为纯静态站点（GitHub Pages 部署），元数据来自 Supabase，带静态语料回退；无服务端运行时、无需安装依赖。维护方为 OpenEnvision。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个研究分类的策展索引与检索浏览界面
-- 条目保留规范来源 URL 与作者/实验室归属
-- 纯静态实现，无构建步骤与安装依赖，Supabase 之外带静态语料回退
-- 五维选稿协议（技术贡献、具体性、来源质量、可复用性、分类适配）
+- 编辑精选索引：五维遴选标准（技术贡献、具体性、来源质量、可复用性、分类匹配）
+- 12 个研究类别的分类导航与检索/过滤界面
+- Supabase 元数据源 + 静态语料回退的弹性架构
+- 纯静态站点，无构建步骤与安装依赖
 
 ## 适用场景
 
-- 查找对某篇论文或机制有深入解读的技术博客
-- 按研究分类浏览 AI 领域的工程实践与失败经验总结
-- 发现高质量研究者、实验室与技术写作者的写作渠道
+- 按研究主题查找高质量 AI 技术解读文章
+- 发现值得持续关注的研究者、实验室与技术写作者
+- 检索比论文更贴近实现细节的系统设计与经验总结
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L14: **BlogrXiv** is an editorially curated index of high-quality technical writing on artificial intelligence research.
 > L42: - A curated discovery system for AI research blogs and technical essays.
+> L115: BlogrXiv is implemented as a static research index. The site has no server-side runtime, database, authentication 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a80746415cd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a84af39816b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
 
-**本地优先的 agent 联想记忆与向量检索库**
+**给 AI 代理提供本地持久记忆与向量检索的 Rust 引擎**
 
-Rust 引擎，将文本、向量与事实存储在本地目录中，提供词干 BM25 与精确余弦的混合文档检索、图向量索引、remember/recall/forget/explain 记忆 API 以及向量符号（全息）事实存储。不发起网络调用、不发遥测。通过 npm/PyPI/crates.io 多语言绑定分发，可进程内嵌入、HTTP 服务或以 MCP server 形式供客户端使用。限制：单写多读的锁模型；基准测试仅覆盖单机条件。
+WARM 是以 Rust 编写的本地优先记忆引擎，把文本、向量与事实存于本机目录，提供 BM25 与精确余弦混合检索、图向量索引、向量符号事实存储，以及 remember/recall/forget/explain 记忆 API。可通过进程内库、HTTP 服务或 MCP 客户端使用，提供 npm、PyPI、crates.io 多语言包与 LangChain、Mastra 等框架适配器。无网络调用与遥测；单存储限制一个写入进程，容量数字为测试范围扫描而非保证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 引擎，将文本、向量与事实存储在本地目录中，提供词干
 
 ## 能力要点
 
+- 本地存储的混合检索：词干 BM25 + 精确余弦
 - 记忆 API：remember、recall、forget、explain
-- BM25 + 余弦混合检索与图向量索引
-- 向量符号（全息）事实存储与模拟推理
-- MCP server、多语言绑定与 agent 框架适配器
+- 多语言绑定：Rust、Python、Node.js 及 C/Go/Java 等 source builds
+- MCP 服务器包为 Claude Code、Cursor 等客户端提供本地持久记忆
 
 ## 适用场景
 
-- 为 AI agent 添加本地持久记忆
-- 本地文档混合检索与向量搜索
-- 通过 MCP 给编辑器/客户端挂载持久记忆
+- 为 MCP 客户端配置本地持久记忆，无需运行服务器
+- 在应用内嵌入向量检索与联想记忆能力
+- 通过 importer 从 Chroma、Qdrant、FAISS 等迁移向量数据
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust 引擎，将文本、向量与事实存储在本地目录中，提供词干
 
 ## 证据(README 行号)
 
-> L21: A Rust engine that stores text, vectors and facts
-> L24: vector-symbolic fact store. Use it inside your application, over HTTP, or from an MCP client. The
-> L34: |npm|`warm-mcp`|MCP server launcher: persistent local memory for MCP clients|
+> L22: A Rust engine that stores text, vectors and facts
+> L25: vector-symbolic fact store. Use it inside your application, over HTTP, or from an MCP client. The
+> L44: |npm|`warm-mcp`|MCP server launcher: persistent local memory for MCP clients|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f2ede03dc2e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a680fa6a4b5b` · [字段定义](../../DATASET.md)*

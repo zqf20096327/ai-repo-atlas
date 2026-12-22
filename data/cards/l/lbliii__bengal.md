@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lbliii/bengal) · [官网](https://lbliii.github.io/bengal/) · 个人维护
 
-**Python 3.14+ 免费线程化的静态文档/站点生成器**
+**面向写文档者的 Python 静态站点生成器，含 AI 可读输出**
 
-纯 Python 实现的静态站点生成器，解析、高亮、模板、开发服务器各层均自研（Patitas/Kida/Rosettes/Pounce），面向 Python 3.14+ 免费线程构建，无 npm 依赖。功能含并行构建、增量重建、Jupyter 渲染、Python/CLI/OpenAPI autodoc、内容校验、断链检测与零配置部署。面向写文档/博客/知识库的开发者与写作者；限制：需 Python 3.14+，自称 Alpha 且明确不承诺向后兼容。
+纯 Python 实现的静态站点生成器，要求 Python 3.14+，利用自由线程实现并行与增量构建。读取 Markdown、Jupyter notebook 与 Python/CLI/OpenAPI 源码生成文档站点，内置模板引擎、语法高亮、搜索索引、RSS、断链检测，并提供 llms.txt、agent manifests、per-page JSON 等 AI 可读输出格式。通过 pip 安装，提供站点脚手架向导、dev server 与健康检查命令。当前状态为 Alpha。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 并行构建与基于溯源哈希的增量重建
-- 生成 llms.txt、agent manifests、逐页 JSON 与 Content Signals 供 AI agent 发现内容
-- Python/CLI/OpenAPI 三类 autodoc 与 Jupyter .ipynb 原生渲染
-- 模板/Markdown/高亮引擎可插拔，六个插件扩展点
+- 基于 Python 3.14 自由线程的并行与增量构建
+- 生成 llms.txt、agent manifests、per-page JSON 供 AI agent 读取
+- 支持 Jupyter notebook 渲染与 Python/CLI/OpenAPI autodoc
+- 内置 8 种站点模板与交互式脚手架向导
 
 ## 适用场景
 
-- 为 Python 项目生成版本化文档与 API 参考
-- 搭建带搜索、校验与 AI 可读输出的知识库
-- 写博客/作品集并自动部署到 GitHub Pages 等平台
+- 为项目搭建带版本与 API 参考的文档站
+- 发布带标签、订阅与社交卡片的博客
+- 从 Jupyter notebook 生成可分享的分析页面
+- 让 AI agent 能索引与导航站点内容
 
 ## 场景标签
 
- · 领域:开发者工具/文档生成
+ · 领域:开发工具/文档生成
 
 ## 证据(README 行号)
 
-> L9: **The documentation generator built on Python's free-threading future**
+> L20: Bengal is a static site generator where the entire stack is Python you can read, debug, and extend. No JavaScript t
 > L25: - **AI-native output** — Generates llms.txt, agent manifests, per-page JSON, and Content Signals so AI agents can d
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `0809e6abe621` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0fcacce09697` · [字段定义](../../DATASET.md)*

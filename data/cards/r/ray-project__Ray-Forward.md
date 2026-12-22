@@ -2,9 +2,9 @@
 
 ⭐ 40 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ray-project/Ray-Forward) · 组织维护 · 中文 README
 
-**Ray Forward 年度社区活动资源汇总页**
+**Ray 中文社区年度活动 Ray Forward 的资料合集仓库**
 
-收集 Ray 中文社区年度活动 Ray Forward 的历届资源，包括活动回顾、幻灯片与视频等。活动面向本地 Ray 从业者，讨论实践用例与技术挑战。页面为资源合集，不提供软件安装或运行内容，README 同时提供中文版链接。
+该仓库收集 Ray 中文社区年度活动 Ray Forward 的历史资料，包括活动回顾、幻灯片（slides）、视频链接等。页面按年份（2020–2026）列出各届活动的时间、地点、议程与下载链接，共收录 36 份 2023–2026 年的原始演示文稿，另有 2021 年由 Anyscale 发布在 Speaker Deck 的 6 份英文演讲稿；2020 与 2022 年未获得可存档的原始幻灯片，仅提供视频与回顾链接。仓库同时罗列 Ray、KubeRay、社区问答等外部资源链接。
 
 ## 筛选速览
 
@@ -20,22 +20,25 @@
 
 ## 能力要点
 
-- 汇集历届 Ray Forward 活动的回顾、幻灯片与视频
-- Ray 中文社区的年度活动资源页
+- 收录 36 份 2023–2026 年 Ray Forward 原始演示文稿
+- 按年份列出活动议程、幻灯片与视频链接
+- 提供 Ray、KubeRay、社区问答等社区资源链接
 
 ## 适用场景
 
-- 查找 Ray Forward 历届活动的演讲材料与视频
-- 了解 Ray 中文社区的实践用例
+- 查找往届 Ray Forward 演讲幻灯片与录像
+- 了解 Ray 中文社区的历年活动安排
+- 寻找 Ray 相关的中文社区问答与资源入口
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Ray Forward is the annual community event of the Ray Chinese community. The event brings together local Ray practiti
 > L7: This page collects resources from past Ray Forward community events, including event recaps, slides, videos, and mor
+> L21: The repository contains 36 original Ray Forward presentations from 2023–2026, plus six English original decks from 
 
 ## 星数曲线
 
@@ -51,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c1e049c13e72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `878ec5dd8d8b` · [字段定义](../../DATASET.md)*

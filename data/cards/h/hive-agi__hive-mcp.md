@@ -2,9 +2,9 @@
 
 ⭐ 31 · Clojure · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hive-agi/hive-mcp) · [官网](https://hive-mcp.com) · 组织维护
 
-**给 Claude Code 等 MCP 客户端提供持久项目记忆与多智能体协作的服务器**
+**面向 AI 编程工作流的 MCP 记忆与多 agent 协调服务器**
 
-用 Clojure 编写的 MCP 服务器（AGPL-3.0），为 AI 编码会话提供项目级持久记忆：记忆条目带语义搜索与 TTL 衰减，知识图谱存储结构化边，session 仪式（catchup/wrap）在会话间重建与固化上下文，另提供 agent spawn 与 hivemind 协调等工具供子智能体（lings）运行。架构为 addon host，核心扩展点均有 noop 默认实现，通过 bb-mcp 客户端入口注册到 Claude Code/Codex。依赖 Java 21、Babashka、Clojure CLI，语义搜索可选 Ollama。
+为 Claude Code、Codex 等 MCP 客户端提供持久化、项目作用域的记忆与知识图谱：以语义检索保存约定、决策与代码片段，通过 catch-up / wrap-up 两个会话仪式实现跨会话上下文重建与沉淀；同时作为 addon host / agent harness 支持多 agent 协调（lings、hivemind、kanban 工具）。架构为闭核加 IAddon 扩展，Clojure 编写，FOSS 启动包包含 Chroma、知识图谱存储、Emacs/tmux vessel 等插件；需 Babashka、Java 21、Clojure CLI 等宿主依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 持久项目记忆：语义搜索、TTL 衰减、项目作用域（HCR）
-- 知识图谱工具存储知识间结构化边
-- catchup/wrap 两个会话仪式跨会话延续上下文
-- 多智能体协调：agent spawn、hivemind shout/ask、文件声明
+- 持久化项目作用域记忆，带语义搜索与 TTL 衰减
+- 知识图谱存储结构化边关系，可 traverse 子图
+- catch-up / wrap-up 会话仪式与 multi 一键批处理
+- 多 agent 协调：agent spawn、hivemind 广播、文件声明与 kanban
 
 ## 适用场景
 
-- 跨会话延续代码库的约定、决策与片段记忆
-- 多个子智能体协作开发时的协调与知识共享
-- 以知识图谱组织项目知识并可语义检索
+- 跨会话延续对同一代码库的架构与约定认知，无需重复解释
+- 多 agent 并行开发时通过 hivemind 与 kanban 协调任务
+- 将项目操作知识以 Agent Skills 形式分发到多个 MCP 客户端
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `知识图谱` · 领域:Agent 开发
+`多智能体` `知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # hive-mcp
+> L10: MCP
 > L227: hive-mcp is a **host**: a runtime that other things mount into. It is not a library you
-> L253: Tools are grouped into **domain roots**, each a namespace with subcommands (`memory add`,
+> L239: In one sentence: **hive-mcp is an addon host that doubles as an agent harness.** Your MCP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0247537d5e7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `3784a129a337` · [字段定义](../../DATASET.md)*

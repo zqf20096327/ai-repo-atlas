@@ -2,15 +2,15 @@
 
 ⭐ 30 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/churn-boosting-showdown) · 个人维护
 
-**XGBoost/LightGBM/CatBoost 客户流失预测对比实验项目**
+**同一流失预测任务上对比 XGBoost/LightGBM/CatBoost 的教学项目**
 
-在 Telco 客户流失数据集（7,043 条，约 26.5% 流失率）上用同一任务训练 XGBoost、LightGBM 和 CatBoost 三个梯度提升库并给出对比结果：测试集 ROC-AUC 分别为 0.8474/0.8376/0.8477，单次训练耗时 2.74s/4.14s/11.89s（LightGBM 最快）。覆盖数据加载、预处理、分层切分、训练与评估的流水线脚本，以及 6 个按序探索的 notebook。面向学习梯度提升理论与实践的开发者/学员。
+以 Telco 客户流失数据集（7,043 条）为统一任务，用同一数据与划分流程训练 XGBoost、LightGBM、CatBoost 三个梯度提升库，输出测试集指标表、验证损失曲线与训练耗时对比；含超参数网格调优、早停分析、阈值与召回讨论。提供可复现的数据加载→预处理→三库训练→评估流水线脚本、6 个 Kaggle 笔记本，并将预训练模型发布到 Hugging Face。定位为学习型项目，附"练习技能"清单。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三库同数据同任务的测试集指标对比表（含精度/召回/F1/ROC-AUC）
-- 调参实验：浅树（depth=3, lr=0.03）优于深树，约 1,900 次额外拟合后验证 AUC 仍约 0.813
-- 早停分析：忽略早停导致训练损失降至 0.33 而验证损失停滞在 0.44 附近
-- 流水线脚本（data_load→preprocess→train→evaluate）与 6 个 Kaggle notebook
+- 三个库在同一数据/同一划分下的指标、损失曲线与训练耗时对比
+- 含调参、早停与过拟合分析（约 1,900 次额外拟合的网格搜索）
+- 6 个按序组织的 Kaggle 笔记本覆盖提升理论与各库调优
+- 预训练模型以 .joblib 发布于 Hugging Face，可 snapshot_download
 
 ## 适用场景
 
-- 学习 XGBoost/LightGBM/CatBoost 的调参与早停实践
-- 比较三个提升库在同一流失预测任务上的准确率与速度
-- 理解 boosting 训练/验证损失曲线与过拟合现象
+- 学习三大梯度提升库在同一分类任务上的行为差异
+- 参考其流水线结构复现自己的表格数据分类实验
+- 借助早停与损失曲线笔记理解过拟合现象
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **XGBoost vs LightGBM vs CatBoost: same churn-prediction task, same data, head to head.**
 > L5: This project uses the Telco customer churn dataset (7,043 customers; contract type, tenure, internet service, monthl
+> L99: ## 📊 Skills Practiced
+> L107: |Train/validation/test discipline (tune on validation, score test once)|`src/preprocess.py`, `src/evaluate.py`|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `e4d79463ef39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `09a590633bef` · [字段定义](../../DATASET.md)*

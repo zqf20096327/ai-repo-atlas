@@ -2,9 +2,9 @@
 
 ⭐ 44 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/complaint-triage) · 个人维护
 
-**多类文本分类器：把消费者投诉路由到对应产品类别**
+**将消费者投诉文本分类到产品类别的模型项目**
 
-基于公开消费者投诉数据集（5 万条、10 个产品类别）构建的多类文本分类项目：用 TF-IDF 向量化投诉的 Issue 字段，比较 MultinomialNB、LogisticRegression 与 LinearSVC，最终模型为包裹 CalibratedClassifierCV 的 LinearSVC，输出类别与校准概率。提供按步骤运行的数据加载、预处理、训练、评估脚本及 CLI 路由器 route_complaint(text)，可交互输入投诉并返回预测类别与置信度。README 明确指出 Issue 字段取值有限导致高分偏乐观，对新措辞文本置信度会下降。
+基于 Consumer Complaints 公开数据集（10 类、5 万条平衡样本）构建的多分类文本分类项目：用 TF-IDF 向量化 `Issue` 字段，对比 MultinomialNB、Logistic Regression 与 LinearSVC，最终交付经 `CalibratedClassifierCV` 校准的 LinearSVC 模型，通过 `route_complaint(text)` 与 CLI 路由器对新投诉输出类别与置信度。README 同时报告混淆矩阵、错误类别分析，并明确指出测试集与训练集共享 issue 字符串导致分数偏高。面向学习文本分类流程的开发者，含 5 个 Kaggle 笔记本。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 三种分类器在 5 万条/10 类投诉上的对比评估（macro-F1 约 0.979）
-- LinearSVC 包裹 CalibratedClassifierCV 输出校准概率
-- 交互式 CLI 路由器 route_complaint(text) 实时预测类别与置信度
-- 含 5 个 Kaggle notebook 与混淆矩阵分析
+- 三个分类器基准对比（准确率/macro-F1/ROC-AUC/训练时间）
+- LinearSVC 经 CalibratedClassifierCV 包装输出真实概率置信度
+- 预训练模型发布于 Hugging Face（hexsyro/complaint-triage-model）
+- 提供数据加载→预处理→训练→评估→CLI 路由的完整流水线
 
 ## 适用场景
 
-- 把客户投诉自动分派到对应处理部门/产品类别
-- 学习 TF-IDF 向量化与多类文本分类的完整流程
-- 试验不同投诉措辞下模型的预测与置信度表现
+- 把新的消费者投诉文本自动路由到对应产品类别
+- 学习 TF-IDF 文本分类与模型校准的完整流程
+- 查看高维稀疏文本上不同分类器的基准表现
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:NLP/文本分类
 
 ## 证据(README 行号)
 
 > L5: This project uses a public consumer complaints dataset (real-world text complaints tagged with a product/department 
-> L20: **Setup:** 10 product categories, a balanced sample of 50,000 complaints (5,000 per category), stratified 80/20 spl
-> L97:    python -m src.route
+> L44: 5. **Calibrated confidence, with a catch:** `LinearSVC` has no `predict_proba`, so the final model is wrapped in `C
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `78dc44511a02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0615dfa93109` · [字段定义](../../DATASET.md)*

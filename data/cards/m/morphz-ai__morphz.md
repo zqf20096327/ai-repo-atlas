@@ -2,9 +2,9 @@
 
 ⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
 
-**给 agent 开发者的结构化上下文运行时（Rust）**
+**为持久化 agent 提供结构化上下文事务与沙箱执行的 Rust 运行时**
 
-纯 Rust 实现的 agent 运行时，用事务化的结构化认知状态（Mind Frames）替代聊天转录式记忆：模型提议 context_tx 原子事务，确定性内核执行演化、线程并发与跨设备调度；单机以原生二进制内嵌 SQLite 运行，也可用 Docker 加外部 PostgreSQL 部署为多实例云服务。带原生 OS 沙箱（macOS Seatbelt/Bubblewrap/Windows）、morphz-edge 远程执行节点、TypeScript 与 Rust SDK、Web Dashboard 与 TUI，附双语研究预印本与冻结评测工件。
+Morphz 是一个纯 Rust 编写的开源 agent 运行时，用事务化的结构化认知状态（Mind Frames）替代聊天记录式记忆：模型提出 context_tx 事务来演化工作记忆，确定性内核负责并发线程、目标调度、跨设备执行与原生 OS 沙箱隔离。可单机以原生二进制（内嵌 SQLite、Web Dashboard、TUI）运行，也可经 Docker 与外部 PostgreSQL 部署为多会话云服务，并通过 morphz-edge 节点做远程执行。提供 TypeScript SDK、Rust SDK 与 HTTP/WS 接口，附中英双语研究预印本与冻结的评测工件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原子 context_tx 事务管理结构化工作记忆，保留原始日志用于溯源召回
-- 单 agent 多因果线程并发，Frame 级乐观并发自动重订基
-- 原生 OS 沙箱（macOS/Linux/Windows）+ allow-once 审批 + Secret Store 隔离
-- 仓库内置双语研究预印本与 SHA-256 校验的冻结评测工件
+- 原子 context_tx 事务管理结构化工作记忆，原始日志保留只读溯源
+- 单 agent 并发推进多个因果 Thread 与 Objective，带崩溃恢复与乐观并发
+- 原生 OS 沙箱（macOS Seatbelt、Linux、Windows）与 allow-once 审批的安全模型
+- 单机原生二进制与 Docker + PostgreSQL 云部署两种形态，提供 TS/Rust SDK
 
 ## 适用场景
 
-- 单机本地跑长任务 agent 并跨设备接续执行
-- 把 agent 认知状态部署为集中服务，执行留在各终端机器
-- 为业务系统通过 SDK/HTTP-WS 接入 agent 运行时
+- 在单机或跨多台设备上运行带持久记忆的 agent
+- 部署多会话 agent 服务，用 PostgreSQL 共享租约与网关隔离
+- 通过 SDK 将 agent 认知状态接入自有业务栈
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5:  Structured Context Runtime for Durable Agents.
 > L33: **Morphz** is an open-source, pure-Rust agent runtime designed to run **standalone on a single machine** (single na
-> L189: |**L4 · Execution**|Native OS sandboxes, SSH / `morphz-edge`, Secret Store & LLM routing|`morphz/src/sandbox.rs` ·
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4033df91dd31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `614154247807` · [字段定义](../../DATASET.md)*

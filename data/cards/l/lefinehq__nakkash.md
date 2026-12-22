@@ -2,9 +2,9 @@
 
 ⭐ 40 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
 
-**面向 agent 的可编程动态图形与视频渲染引擎**
+**面向 agent 的可编程动效与视频渲染引擎**
 
-以 JSON 场景文件描述视频内容，nakkash 负责校验、按行编辑并逐帧原生渲染，输出 H.264/HEVC/ProRes/AV1，无需浏览器或运行时。面向编写场景文件的 agent 与开发者：场景即数据，检查结果以数字回答，支持导入 .aep 工程与 .mogrt 模板（兼容性声明），提供 `nakkash skill install` 安装 agent 技能。提供 macOS Apple Silicon 与 Linux x86_64 预编译二进制、Colab 笔记本及源码构建（首次构建需编译整个 workspace）。
+以 JSON 场景文件描述视频，引擎负责逐帧计算、数值化校验并原生渲染输出，无需浏览器与额外运行时。面向 AI agent 设计：一行式修改、以数字回答的检查项，并提供 `nakkash skill install` 安装 agent 技能与写作指南。支持 macOS Apple Silicon 与 Linux x86_64 预编译二进制、Colab 零安装演示及 Rust 源码构建；可导入 `.aep` 工程与 `.mogrt` 模板（兼容性声明）。Linux 需先执行 `nakkash codecs fetch` 启用 H.264。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 场景文件为 JSON 数据，渲染引擎逐帧生成视频
-- 面向 agent 设计：单行编辑、数值化检查、agent 技能安装命令
-- 原生渲染：浮点精度合成、真实运动模糊、多编码格式直接输出
-- 支持导入 .aep 工程与 .mogrt 模板
+- 场景即数据：JSON 场景文件描述视频，引擎逐帧渲染
+- 为 agent 设计：一行式编辑、数值化自动检查
+- 原生渲染输出 H.264/HEVC/ProRes/AV1，无浏览器依赖
+- 导入 .aep 工程与 .mogrt 模板
 
 ## 适用场景
 
-- 让 agent 通过编辑场景文件生成动态图形视频
-- 程序化批量渲染短视频与竖版 reels
-- 将已有的 .aep 工程或 .mogrt 模板转为场景文件再加工
+- 让 AI agent 通过编辑场景文件生成动效视频
+- 以代码方式批量生成模板视频变体
+- 在 CI 或无 GUI 环境中程序化渲染视频
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **An open-source, AI-native engine for programmable motion graphics and video.**
 > L10: - **Made for agents.** One-line edits, checks that answer in numbers, and no frames to look at.
-> L58: - For agents: install the agent skills with `nakkash skill install` (scenes, templates, and gradient backgrounds), 
+> L56: - For agents: install the agent skills with `nakkash skill install` (scenes, templates, and gradient backgrounds), 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f424881dee9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e33b1e4bd515` · [字段定义](../../DATASET.md)*

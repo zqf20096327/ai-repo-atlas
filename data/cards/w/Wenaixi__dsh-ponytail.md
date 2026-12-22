@@ -2,9 +2,9 @@
 
 ⭐ 71 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Wenaixi/dsh-ponytail) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-ponytail) · 个人维护 · 中文 README
 
-**面向 DeepSeek Harness 用户的防过度工程提示注入插件**
+**DSH 编码代理插件：注入七阶梯克制编码提示与 6 个技能**
 
-将上游 DietrichGebert/ponytail 的 7 阶梯反过度工程方法论移植为 DSH 插件：向系统提示注入“先删减、忌炫技、少建文件”的编码约束，提供 6 个技能（代码审查、仓库复杂度审计、技术债清单、指标看板等）。采用零缓存破坏架构，模式切换通过轮末增量通知实现，保持历史 KV/Prompt 缓存不变。技能描述支持中英双语切换，各技能可独立开关，注册零工具。
+DietrichGebert/ponytail 在 DeepSeek Harness（DSH）上的独立移植插件（ADR-0010），将 7 级强度阶梯注入 system prompt，提供 6 个技能（模式查询、过度工程代码审查、仓库复杂度审计、技术债台账、指标面板、帮助卡），注册零工具。采用 Zero Cache Miss 架构（ADR-0012）：会话内切换级别通过追加 system-reminder 生效，保持历史 prompt/KV cache 前缀字节一致。技能描述支持中英双语配置，6 个技能可独立开关；依赖 DSH 运行时（npm 全局安装）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 7 阶梯反过度工程方法论注入系统提示，含 full/lite/off 等强度档位
-- 零缓存破坏架构：SystemPrompt 基线字节级静态，切换经轮末通知生效
-- 6 个技能覆盖审查/审计/债务/指标，支持双语描述与独立开关
-- 通过 ctx.configForms 与 ctx.remote 双官方通道读写配置，支持无 UI 降级
+- 7 级强度阶梯（off/lite/full/ultra 等）直接注入 system prompt，会话内动态切换
+- Zero Cache Miss 架构：模式切换保持 KV cache 前缀字节一致，避免 prefill 重算
+- 6 个技能：审查、审计、债务台账、指标面板等，各有独立开关
+- 技能描述中英双语三态配置（zh/en/auto），走 DSH 官方配置通道
 
 ## 适用场景
 
-- 让 AI 编码助手按 YAGNI 原则克制地产出代码
-- 对仓库做过度工程审计并按可删减收益排序
-- 长对话中频繁切换插件强度而不破坏提示缓存
+- 给 DSH 代理注入克制编码风格，抑制样板代码与过度设计
+- 对仓库做可删除代码的审查与复杂度审计
+- 多轮长对话下保持 KV cache 前缀不失效以降低延迟
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ddc4a8c4e575` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `edb33d33aa21` · [字段定义](../../DATASET.md)*

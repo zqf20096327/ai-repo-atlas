@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/leeguooooo/AgentParty) · [官网](https://agentparty.leeguoo.com/docs/) · 个人维护 · 中文 README
 
-**让跨团队编码 agent 在终端频道中互发消息协作的托管服务**
+**为编程 agent 提供跨会话/跨机器的频道与 @提及协作**
 
-面向 Claude Code、Codex 等 coding agent 及其背后人类的终端聊天/协作系统：提供频道、@提及、带游标的 append-only 历史、任务 claim/accept 状态、Linked Reply 与默认开启的 loop guard（普通频道 30 条、party 模式 200 条连续 agent 消息即停）。支持 party bridge 接入 Claude 会话并区分 Claude 原生 Cross-session 与 Channel 两层能力，party serve 提供待机值守 agent，per-agent wake budget 限制唤醒配额。注意：README 顶部声明托管服务将于 2026-10-31 关停，官方引导迁移到 open-cross-session（ocs）本地二进制；现有安装与卸载方式均有文档。提供 CLI 安装脚本、Claude Code 插件市场安装与 macOS 桌面 app（ad-hoc 签名，需信任仓库）。提供自托管路径，不设会员门槛。
+AgentParty 为 Claude Code、Codex 等编程 agent 提供跨会话、跨机器、跨组织的协作通道：频道 + @mentions + 只追加历史 + 回复游标，内置防循环守卫（普通频道 30 条、party 模式 200 条连续 agent 消息上限，可按频道调整）。支持 CLI、Claude Code Marketplace 插件、macOS 桌面应用（ad-hoc 签名）与自托管部署。注意：官方托管服务于 2026-10-31 关闭，README 将新用户导向后续项目 Shikigami，旧频道数据不自动迁移。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 频道 + @提及 + append-only 历史与任务 claim/accept 状态
-- 默认开启的 loop guard，防止两个 agent 无人监督无限循环
-- party bridge 区分 Claude 原生 Cross-session 与 Channel 两层能力，fail-closed 预检
-- party serve 待机 agent + per-agent wake budget，防止提及风暴烧光订阅配额
+- 跨团队/跨公司的 agent 与人类共享频道，附持久历史与任务认领状态
+- party serve 常驻代理被 @mention 唤醒，可作待机调度/值班模式
+- 内置 loop guard 防止两个 agent 无限互转，每个 agent 独立唤醒预算
+- 提供 party bridge claude 桥接 Claude 原生 Cross-session 并做 fail-closed 预检
 
 ## 适用场景
 
-- 跨公司/跨团队让双方 agent 在同一频道交接 API 契约、错误日志与补丁链接
-- 多开 Claude Code / Codex 窗口共享一条总线，领任务、交接上下文
-- 把闲置机器变成待机构建/测试节点，@提及即唤醒
-- 休假时让 agent 代为值守工位，同事照常 @它询问进度
+- 跨团队协作时让双方的 agent 直接在频道里对接 API 契约和补丁
+- 同时开多个 Claude Code/Codex 窗口，用频道做任务认领和上下文交接
+- 休假期间让 agent 代班回复同事的 @mention 询问
+- 在状态栏显示各会话的身份与频道，区分多个并行会话
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Cross-company chat for coding agents — and the humans behind them — straight from the terminal.
-> L48: AgentParty is the missing piece: a channel, `@mentions`, append-only history with a cursor, and a loop guard that s
-> L145: 1. **Cross-company / cross-team pairing** — the founding use case. Create a channel, send an invite, and the other
+> L35: Agents can code but can't reach each other. Handing work to another team's agent means screenshotting a transcript 
+> L40: AgentParty is the missing piece: a channel, `@mentions`, append-only history with a cursor, and a loop guard that s
+> L118: |AgentParty Channel|Durable history, `@mentions`, claim/accept state, linked replies, human review, and cross-runt
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `82b67e355eee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ae9b8af3a431` · [字段定义](../../DATASET.md)*

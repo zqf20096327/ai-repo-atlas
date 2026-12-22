@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
 
-**研究者用纯 JAX 实现的 GPU 批量并行 A*/Q* 神经启发式搜索求解库**
+**面向神经启发式搜索研究的纯 JAX GPU 批量 A* & Q* 求解器**
 
-以纯 JAX 实现的批量并行 A* 与 Q* 求解器，面向神经启发式搜索研究，受 Google DeepMind mctx 启发。提供 A*、双向 A*、ID-A*、Beam、Q*、Bi-Q*、Q-Beam 等 10 种算法，全部 JIT 编译并在 GPU 上并行执行；内置 JAX 原生优先队列与哈希表组件（Xtructure），谜题环境拆分至 PuXle 库，与神经网络启发式/Q 函数 JIT 集成。Linux 安装默认含 jax[cuda] 与训练日志后端，TPU 需额外 extra。
+以纯 JAX 实现的图搜索库，提供 A*、双向 A*、迭代加深 A*、Beam Search 及基于学习 Q 值的 Q*、Bi-Q*、Q-Beam 等算法，全部经 JIT 编译并批量并行运行在 GPU 上。为解决 CPU-GPU 通信开销，内置 JAX 原生优先队列与可哈希状态哈希表（拆分为 Xtructure 库），谜题环境拆分至 PuXle 库，实现与具体谜题无关。支持在习得的潜在空间世界模型上执行搜索。安装依赖 uv，默认拉取 Linux jax[cuda]，CPU-only 与 TPU 需显式指定 group/extra。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 10 种搜索算法（A*/Bi-A*/ID-A*/Beam/Q*/Bi-Q*/ID-Q*/Q-Beam）的纯 JAX 实现
-- JAX 原生优先队列与哈希表组件 Xtructure，支持批量 push/pop 与并行查找
-- 谜题无关设计，内置魔方、滑块、推箱子等 10+ 种谜题
-- 提供 CLI（tyro）与 Colab 示例，支持 vmapped 批量搜索
+- 9 种搜索算法（A*/Bi-A*/ID-A*/Beam/Q*/Bi-Q*/ID-Q*/Q-Beam 等）纯 JAX JIT 实现
+- JAX 原生优先队列与哈希表（Xtructure）支持批量 push/pop 与并行查找
+- 谜题无关实现，内置 Rubiks cube/Slide puzzle/Sokoban/Maze/TSP 等 14 种谜题
+- 支持在 PuXle 世界模型的潜在空间上执行启发式搜索
 
 ## 适用场景
 
-- 研究神经启发式引导的图搜索求解算法
-- 在 GPU 上批量并行求解谜题的最优路径
-- 在学到的潜空间世界模型中运行 A*/Q* 搜索
-- 复现 DeepcubeA 类谜题求解实验流程
+- 研究基于神经网络启发式的图搜索算法（A*/Q*）
+- 在 GPU 上批量并行求解魔方、滑块、推箱子等谜题最优路径
+- 在习得的世界模型潜在空间中做启发式搜索实验
+- 复现 DeepcubeA 类神经启发式搜索研究时替代 CPU-GPU 混合流程
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+ · 领域:机器学习研究/搜索算法
 
 ## 证据(README 行号)
 
-> L3: # JA xtar : GPU-accelerated Batched parallel A\* & Q\* solver in pure JAX!
 > L5: JA xtar is a project with a JAX-native implementation of parallelizable a A\* & Q\* solver for neural heuristic sear
 > L15: - **Q\***: Q* Search (A* with learned Q-values)
+> L107: All benchmarks below were measured on an NVIDIA RTX 5090 hosted at vast.ai.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8483f7211366` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ebc2245faee` · [字段定义](../../DATASET.md)*

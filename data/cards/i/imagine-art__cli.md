@@ -2,9 +2,9 @@
 
 ⭐ 29 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
 
-**给终端用户与 MCP 客户端的图像/视频/音乐生成 CLI**
+**终端内调用 ImagineArt 生成图像、视频与音乐的 CLI，并一键配置 MCP**
 
-ImagineArt 官方命令行工具，两个功能：从终端提交提示词生成图像、视频、音乐（含广告、时尚摄影工作流），以及一条命令把 ImagineArt 的 MCP 服务器写入 Claude Code、Cursor、Codex 等应用的配置。登录走浏览器授权，无密钥复制；渲染消耗 ImagineArt 账户积分。通过 npm 发布，需 Node 20+；仓库只含文档与安装器，CLI 源码未公开，MIT 覆盖已发布的 npm 包。
+ImagineArt 官方命令行工具，提供两类功能：在终端通过 image/video/music/ad/fashion 等命令将提示词渲染为图像、视频、音乐并下载输出；以及把 ImagineArt MCP 服务器自动写入本机 AI 应用（Claude Code、Cursor、Codex 等 10 余种）的配置，支持 remote/bridge/manual 三种接入模式。需 Node 20+，npm/Homebrew/安装脚本安装，登录 ImagineArt 账号按 credits 计费；CLI 源码未公开，MIT 仅覆盖发布的 npm 包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ImagineArt 官方命令行工具，两个功能：从终端提交提示词生成
 
 ## 能力要点
 
-- 终端内生成图像、视频、音乐并下载到本地文件
-- 一条命令将 MCP 服务器配置写入 10 余种 AI 应用
-- 支持参考图（本地文件或 URL，单文件上限 6 MB）
-- 面向 agent/CI 的机器可读契约与自动安装引导
+- image/video/music/ad/fashion 命令行生成，队列、进度、下载、路径输出一条龙
+- imagine install 自动检测本机 AI 应用并写入 MCP 配置，支持 remote/bridge/manual 模式
+- imagine agent 输出供 AI agent 或 CI 使用的调用契约与 setup 提示词
+- 支持 --model 选择图像/视频模型，--dry-run 预估调用不消耗 credits
 
 ## 适用场景
 
-- 在终端和脚本里批量生成图片、视频和音乐素材
-- 让 Claude Code/Cursor 等 AI 应用直接调用 ImagineArt 生成
-- 在 CI 中用环境变量 token 无界面调用生成命令
+- 在终端或脚本/CI 中批量生成图像与视频素材
+- 为 Claude Code、Cursor 等 AI 应用接入 ImagineArt 的 MCP 生成能力
+- 通过 AI agent 自动化完成图片、广告、视频制作流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ ImagineArt 官方命令行工具，两个功能：从终端提交提示词生成
 
 ## 证据(README 行号)
 
-> L6: The official **ImagineArt CLI**: an AI image generator, text-to-video and text-to-music tool for your terminal: make
-> L16: ImagineArt CLI is the command-line tool for ImagineArt. It does two jobs. It renders images, videos and music strai
-> L160: |`image "<prompt>"`|Text-to-image: queue, wait, download. `-n`, `--ratio`, `--model`, `--resolution`, `--quality`,
+> L20: ImagineArt CLI is the command-line tool for ImagineArt. It does two jobs. It renders images, videos and music strai
+> L3: The ImagineArt CLI turning a prompt into an image: imagine image queues the render, shows progress, saves the PNG an
+> L155: `imagine install` detects the AI apps on your machine and adds the ImagineArt MCP server to each. Name apps to pic
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3e39957fef8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bfd3459f1449` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # blixvip/BlendClone
 
-⭐ 66 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/blixvip/BlendClone) · [官网](https://discord.gg/grokbot) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/blixvip/BlendClone) · [官网](https://discord.gg/grokbot) · 组织维护
 
-**把参考视频转换为可编辑 Blender 工程的 AI 重建应用**
+**把参考视频重建为可编辑 Blender 工程的本地工具**
 
-本地 FastAPI 应用：导入视频片段（链接或本地文件），由 AI 规划器（经 Codex CLI 调用 ChatGPT 账号、默认 gpt-6-astra）分析几何、材质、相机、灯光与动画，生成经 Pydantic 校验的场景 JSON，再由仓库自有的确定性编译器转为原生 Blender 对象，输出逐帧保真度评分（SSIM/ΔE/光流）、双画面对比与可编辑 .blend。README 明确声明为实验性重建工具，不支持骨骼绑定、物理与图像纹理。
+本地 FastAPI 应用：导入视频片段（链接或本地文件），由规划模型分析帧并输出带校验的场景 JSON，再由仓库自有编译器转为 Blender 原生对象、关键帧与灯光；提供参考/重制同步对比与逐帧保真度评分（SSIM、ΔE、光流、时序），支持自然语言修正并导出可编辑 .blend 与对比视频。模型只产出数据不执行代码；官方声明为实验性重建工具，不恢复原始工程文件，复杂场景未达逐帧保真。
 
 ## 筛选速览
 
@@ -16,28 +16,28 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 场景 JSON → 原生 Blender 对象的确定性编译，模型输出数据而非代码
-- 同步参考/重制对比播放器与逐帧保真度评分（SSIM、ΔE、光流、时延）
-- 英文自然语言修正循环（Refine）与可编辑 .blend/工程 ZIP 导出
-- 仅执行仓库自有的 Blender Python，模型写入的代码不运行
+- 模型只输出经 Pydantic 校验的场景 JSON，模型生成的 Python 一律不执行
+- 逐帧保真度评分（最差块 SSIM、ΔE、光流、时序滞后）与可校准门槛
+- 导出可编辑 .blend、重制 MP4 与含独立编译器的项目 ZIP
+- 168 个 pytest 契约/API/流水线测试
 
 ## 适用场景
 
-- 把实拍或参考视频重建为可在 Blender 中继续编辑的 3D 场景
-- 对比参考与重制画面并按逐帧保真评分迭代修正
-- 从场景 JSON 批量重建展示场景用于演示
+- 把参考视频重建为可在 Blender 中继续编辑的场景
+- 对照参考与重制渲染逐帧查看差距
+- 本地运行带安全边界的 AI 场景分析流水线
 
 ## 场景标签
 
- · 领域:3D 重建/创作工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: Import a clip, let an AI planner describe the scene, compile it into native Blender objects,
+> L3: **Turn a reference video into an editable Blender project.**
 > L28: |**Analyse**|Samples timestamped frames (extra samples around big visual changes) and asks the planner model for ge
 > L79: - **Planner**: the official Codex CLI with your ChatGPT login (`BLENDREMAKE_MODEL`, default `gpt-6-astra`). No API 
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `90c75c500906` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `db90c64dc490` · [字段定义](../../DATASET.md)*

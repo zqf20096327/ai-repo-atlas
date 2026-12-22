@@ -4,7 +4,7 @@
 
 **让 Claude/Cursor 等 MCP 客户端搜索和读取 iMessage 历史的本地服务器**
 
-一个运行在 macOS 上的只读 MCP 服务器，通过标准 mcpServers 配置接入 Claude、Codex、Cursor、VS Code 等客户端，使其能以自然语言检索和阅读 iMessage/SMS/MMS/RCS 消息历史。提供搜索、会话读取、附件查看（去除位置信息）、增量同步、通讯分析与联系人解析等 8 个工具，以及三个 prompt 与两个 Skill。支持隐私分级（full/redacted/aggregate）、加密缓存与 HTTP 传输；所有工具标记 readOnlyHint，不发送消息。需 macOS 14+、Node.js 24.16+（npx 安装）并为客户端授予完全磁盘访问权限。
+一个运行在 macOS 本地的只读 MCP 服务器，通过 chat.db 提供 iMessage/SMS/MMS/RCS 消息的搜索、会话读取、附件查看、变更同步与统计分析（消息量、回复时长）等 8 个工具。支持三级隐私模式（full/redacted/aggregate），需授予宿主应用完全磁盘访问权限；无账号、无云服务、无需编译，唯一网络请求为可选的 npm 版本检查。通过 npx 安装，或以 .mcpb 包装入 Claude Desktop。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 8 个只读工具：消息搜索、会话读取、增量同步、通讯统计、联系人解析等
-- 三级隐私模式（full/redacted/aggregate）限制客户端可见内容
-- 搜索索引本机构建并以密钥派生方式加密缓存，无账户、无遥测
-- 支持 stdio 与本机 HTTP 传输（需 API token）
+- 8 个只读 MCP 工具：搜索、会话读取、附件查看、增量同步、通讯分析、联系人解析等
+- 三级隐私模式（full/redacted/aggregate），附件去除位置与相机元数据
+- 搜索索引在本机构建，SQLite checkpoint 可用时加密缓存
+- 提供 catch_up/draft_reply/recall 等三个 prompt 与两个 Skills 工作流
 
 ## 适用场景
 
-- 让 AI 助手用自然语言帮我追上没读完的短信
-- 在 Cursor/VS Code 里搜索某条消息或整个会话记录
-- 统计联系人回复速度、消息量和本周对话概况
+- 让 Claude Code 帮我回顾和总结最近的短信往来
+- 在 Cursor/VS Code 中用自然语言查找某条消息
+- 统计与某人的消息量和回复速度
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:AI 生态/本地数据接入
 
 ## 证据(README 行号)
 
+> L5: Search and read your Messages history from Claude, Codex, Cursor, VS Code, and any other MCP client.
 > L9: Read-only. Runs on your Mac. No accounts, no cloud service, nothing to compile.
 > L20: Standard config, for any client that reads `mcpServers` JSON:
-> L158: Every tool is read-only and marked `readOnlyHint`. Results use plain ids (`message_id`, `chat_id`, `attachment_id`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `fbaa6b11d1b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af39a6fbc9ac` · [字段定义](../../DATASET.md)*

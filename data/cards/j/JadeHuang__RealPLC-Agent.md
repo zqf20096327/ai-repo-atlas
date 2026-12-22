@@ -2,35 +2,34 @@
 
 ⭐ 51 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
-**Windows 本地组件：让 AI 生成的 PLC 程序在 CODESYS/TIA 完成验证闭环**
+**给 PLC 工程师的本地组件：让 AI 程序在 CODESYS/TIA 完成验证闭环**
 
-RealPLC Agent 是运行在 Windows 本地的工业软件连接组件，负责连接 RealPLC AI 云端服务与本机 PLC 开发环境（CODESYS V3.5、Siemens TIA Portal Openness）。核心流程为 Generate → Validate → Diagnose → Fix → Validate Again：AI 生成 ST/SCL 程序后，Agent 在本机真实工程环境导入、原生编译并回传块级诊断，再导入修复候选重新编译。支持 Target Project 与工作副本隔离验证、多 TIA 实例 ProcessId 选择、Worker/CloudBridge 任务链路。通过官网或 GitHub Release 的 EXE 安装包分发（未签名），需管理员权限。
+运行于 Windows 本地的连接组件，负责把 RealPLC AI 生成的 PLC Structured Text 程序接入本机 CODESYS 与 TIA Portal 工程，执行导入、原生编译、诊断回读与修复再编译，形成 Generate→Validate→Diagnose→Fix→Validate Again 流程。云端 AI 与本地工程环境分离，验证在工程副本或 Target Project 中进行；安装包未签名，作者建议先在测试工程上使用，完整 V18 通道回读与编译现场验收仍在进行中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Generate → Validate → Diagnose → Fix 闭环验证，编译诊断在同一 Run 内修复并复验
-- 支持 CODESYS 与 TIA Portal Openness（传统 DLL 与 V21+ 模块化入口）
-- Target Project 与 working-projects 工作副本机制，避免修改用户原始工程
-- 云端 AI 与本地工程环境分离，验证在本机执行
+- Generate→Validate→Diagnose→Fix→Validate Again 闭环验证流程
+- 连接本机 CODESYS V3.5 SP15+ 与 TIA Portal（含 V21+ 模块化 Openness）
+- TIA Target Project / 工作副本验证，避免修改用户原始工程
+- 提供安装包与 SHA-256 校验方式
 
 ## 适用场景
 
-- 让 AI 生成的 PLC 程序先在 CODESYS/TIA 测试工程中编译验证再交付
-- 通过 TIA Openness 自动化导入 SCL 源文件并读取块级编译诊断
-- 在工程副本/Target Project 中做多轮 AI 修复闭环
-- 排查 TIA/CODESYS 自动化验证失败与组件缺失问题
+- AI 生成的 ST 程序导入 CODESYS 工程做编译验证与诊断回读
+- 在 TIA Portal 工作副本中做 SCL Validation 与 Compile
+- 让 AI 根据编译诊断继续修复候选程序并复验
 
 ## 场景标签
 
@@ -40,6 +39,7 @@ RealPLC Agent 是运行在 Windows 本地的工业软件连接组件，负责连
 
 > L16: **RealPLC Agent** 是运行在 Windows 本地的工业软件连接组件。
 > L18: 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
+> L50: - 🤖 AI 生成 PLC Structured Text 程序
 > L111: **Generate → Validate → Diagnose → Fix → Validate Again**
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c10f2396831f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fa339888b2cb` · [字段定义](../../DATASET.md)*

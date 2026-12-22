@@ -1,10 +1,10 @@
 # the-kaitchup/kaiLLM
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 个人维护
 
-**面向开发者的低比特 GGUF/kaiPTQ 模型推理引擎**
+**NVIDIA GPU 上的低比特 GGUF/kaiPTQ 实验性推理引擎**
 
-构建于 vLLM 之上、复用部分 llama.cpp/ggml 组件的实验性推理引擎，在 NVIDIA GPU 上运行 GGUF 与 kaiPTQ 格式模型，暴露 OpenAI 兼容 API。支持张量并行、MTP 投机解码、前缀缓存、推理/工具调用解析器，覆盖从 6 GB RTX 3050 到 RTX PRO 6000、DGX Spark 的多代 GPU 架构（Turing sm_75 至 Blackwell sm_120）。安装需 CUDA 13 兼容驱动、C++ 编译器，Linux x86-64 从源码安装，另有实验性 Windows 原生支持。
+基于 vLLM 构建并复用部分 llama.cpp/ggml 代码的实验性推理引擎，在 NVIDIA GPU 上运行 GGUF 与 kaiPTQ 格式的量化模型，提供 OpenAI 兼容 API。支持 MTP 投机解码、`--consensus` 单次多流解码、CPU-RAM 专家卸载、多 GPU 张量并行，并记录从 RTX 3050（6 GB）到 RTX PRO 6000、DGX Spark 的基准数据。README 明确标注为 experimental，kaiPTQ checkpoint 需兼容的运行时；Linux x86-64 需 Python 3.9+、C++ 编译器与兼容 CUDA 13 的驱动，另提供 Windows `install.ps1`。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API，基于 vLLM 批处理与 llama.cpp/ggml 的 GGUF 推理
-- 支持 K-quants、IQ 及混合 GGUF/YAQA/QTIP/ITQ 张量的 kaiPTQ 检查点
-- 多 GPU 架构覆盖：GTX 1660 SUPER 至 RTX PRO 6000、DGX Spark
-- 张量并行（--tensor-parallel-size）、MTP 投机解码与实验性 --consensus 并行解码
+- 基于 vLLM 的批处理推理，复用 llama.cpp/ggml 做 GGUF 推理
+- OpenAI 兼容 API，支持 K-quants/IQ 及 kaiPTQ（YAQA/QTIP/ITQ）格式
+- MTP 投机解码、`--consensus` 并行解码、CPU-RAM 专家卸载与多 GPU 张量并行
+- 覆盖从 6 GB RTX 3050 到 RTX PRO 6000 / DGX Spark 的 GPU 基准数据
 
 ## 适用场景
 
-- 在低显存消费级 GPU（如 6 GB RTX 3050）上本地运行量化模型
-- 通过 OpenAI 兼容 API 在自有多卡 GPU 服务器上部署 GGUF 模型服务
-- 对同一模型在不同 NVIDIA GPU 上做量化推理性能基准测试
+- 在消费级 NVIDIA GPU 上本地运行低比特量化 LLM 并通过 OpenAI 兼容 API 提供服务
+- 对比不同量化 checkpoint 在自己 GPU 上的解码吞吐后再选型
+- 需要 kaiPTQ checkpoint 专用运行时的场景
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: kaiLLM is an experimental inference engine for GGUF and kaiPTQ models on
+> L8: NVIDIA GPUs. It uses vLLM for batching, parts of llama.cpp and ggml for GGUF
 > L9: inference, and exposes an OpenAI-compatible API.
-> L188: kaiLLM supports standard GGUF types such as K-quants and IQ formats, plus
+> L193: kaiLLM supports standard GGUF types such as K-quants and IQ formats, plus
+> L195: kaiPTQ checkpoints require a compatible runtime.
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `48a7d26d4e8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f4385811634c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
-**面向 agent 的浏览器引擎：HTML 转结构化 SOM 输出**
+**面向 agent 的浏览器引擎：HTML 转结构化语义模型**
 
-Rust 编写的浏览器引擎，将 HTML 编译为可供 LLM 推理的结构化 Semantic Object Model（SOM），内嵌 V8 执行 JavaScript，实现一个文档化的 CDP 子集以支持 Puppeteer 工作流。提供 CLI（fetch/compile/serve）与 MCP 工具服务器（fetch_page、click、type_text 等约 30 个工具），支持 stdio 与带 token 鉴权的 Streamable HTTP 传输。原生引擎通过 install.sh 或 cargo 安装，另提供 Node.js、Python、Go SDK；工作流计划带版本化审批与类别 opt-in 机制。
+Plasmate 是以 Rust 编写的浏览器引擎，将 HTML 编译为 Semantic Object Model（SOM）JSON，供 LLM 直接推理，内置 V8 运行 JavaScript。提供 plasmate fetch 抓取页面、CDP 服务器（兼容 Puppeteer 子集）、AWP 原生协议服务器（v0.1 七个 wire 方法），以及通过 stdio 或带令牌的 Streamable HTTP 暴露 20+ 个 MCP 工具（抓取、提取、点击、输入、cookie、追踪等）。工作流计划支持版本化、逐步确认与类别 opt-in。安装方式包括 install.sh、Cargo、npm/PyPI/Go SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的浏览器引擎，将 HTML 编译为可供 LLM 推理的结构化 
 
 ## 能力要点
 
-- HTML 编译为 SOM JSON：结构化区域、带稳定 ID 的交互元素
-- 原生 MCP 与 AWP 协议，MCP 支持 stdio 与 HTTP（Bearer token）传输
-- CDP 子集兼容 Puppeteer（puppeteer-core 可连接）
-- 多语言 SDK：npm、PyPI、Go（go run 示例）
+- HTML 编译为结构化 SOM JSON，去除展示与运行时标记
+- 原生 MCP 工具服务器（fetch/extract/click/type 等 20+ 工具）与 AWP v0.1 协议
+- 实现文档化 CDP 子集，兼容 Puppeteer 工作流
+- 工作流计划含逐步确认与 JS 求值/cookie 写入类别 opt-in
 
 ## 适用场景
 
-- 给 AI agent 提供结构化网页读取与页面交互工具
-- 用 Puppeteer 客户端通过 CDP 驱动无头浏览
-- 将 plasmate 作为 MCP 服务器接入 Claude Desktop、Cursor 等客户端
+- 让 Claude Desktop/Cursor 等 MCP 客户端抓取并操作网页
+- 用 Puppeteer 通过 CDP 连接无头引擎执行页面流程
+- 为 LLM 管道生成低噪声的结构化页面表示
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust 编写的浏览器引擎，将 HTML 编译为可供 LLM 推理的结构化 
 
 ## 证据(README 行号)
 
-> L5:  The browser engine for agents.
 > L24: Plasmate compiles HTML into a **Semantic Object Model (SOM)**, a structured
-> L172: This exposes Plasmate over stdio as MCP tools:
+> L170: ### Run as an MCP tool server (Model Context Protocol)
+> L225: ### MCP (Claude Desktop, Cursor, VS Code Copilot, Windsurf)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `dfc3ce0c33ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `782679133d16` · [字段定义](../../DATASET.md)*

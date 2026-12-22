@@ -2,9 +2,9 @@
 
 ⭐ 73 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
-**macOS 语音操控电脑的 computer-use agent，支持 Claude/ChatGPT/本地模型**
+**macOS 语音控制的电脑操作 Agent，免费开源替代 Skydive**
 
-OsmoDive 是一款 macOS 语音控制计算机使用代理：按住右 Option 说话（或免提模式），由 AI 代为点击、输入和滚动。通过 macOS Accessibility API 读取控件名称，默认不做 AI 调用即可执行简单命令；可按需请求截图。支持 Claude 计划（经 Claude Code）、ChatGPT 计划（经 Codex CLI）、本地模型（Ollama/LM Studio）或任意 OpenAI 格式 API。含风险步骤确认模式、眼球追踪（实验性）、多请求并行。README 自述为早期版本，可能出错。需 macOS 13+、Xcode Swift 6.2 从源码安装。
+OsmoDive 是面向 macOS 的语音控制 computer-use agent：按住快捷键（默认右 Option）或免提模式下说出指令，AI 代为点击、输入、滚动。通过 macOS Accessibility 读取控件名称执行操作，需要图像时按需请求截图。简单指令不经 AI 调用直接执行。后端可选 Claude Code、Codex CLI（ChatGPT plan）、本地模型（Ollama/LM Studio）或任意 OpenAI chat 格式的 API 服务器。默认开启危险步骤确认，密码字段与未指定的网址被代码规则拦截。自述为早期版本，Windows 版本刚起步。源码安装，需 Xcode 与 Swift 6.2。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OsmoDive 是一款 macOS 语音控制计算机使用代理：按住右 Option �
 
 ## 能力要点
 
-- 语音控制 AI 代为点击、输入、滚动，免提与多请求并行
-- 四种 AI 接入：Claude 计划、ChatGPT 计划、本地模型（Ollama/LM Studio）、API key
-- 默认通过 Accessibility 名称操作，仅需要时请求截图；语音在本地处理
-- 风险步骤确认、密码框与危险 shell 拒绝等代码级安全规则
+- 语音指令驱动 macOS 点击/输入/滚动，支持免提与唤醒词过滤
+- 四种 AI 后端：Claude plan、ChatGPT plan、本地模型（Ollama/LM Studio）、OpenAI 格式 API key
+- 经 macOS Accessibility 读取控件名称，图像仅在需要时获取（最多 8 张）
+- 两档安全模式：默认危险步骤（发送/删除/支付）需确认
 
 ## 适用场景
 
-- 语音让 AI 在 Mac 上打开应用、填写表单、滚动页面
-- 免提交互场景下操控电脑
-- 用已有 Claude/ChatGPT 订阅驱动桌面自动化任务
+- 用语音操作 Mac 上的应用完成日常任务
+- 免提模式下连续口述多步操作
+- 用本地模型实现全程不出机的语音控制
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ OsmoDive 是一款 macOS 语音控制计算机使用代理：按住右 Option �
 
 > L3: **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for
 > L17: - **Your choice of AI:** a Claude plan, a ChatGPT plan, a local model, or an API key.
+> L50: ## Choose your AI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a8829db6575b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1b4bedea0bc4` · [字段定义](../../DATASET.md)*

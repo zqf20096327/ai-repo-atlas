@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
-**单可执行文件的本地模型引擎：跑本地模型并对你的文件给出带引用的答案**
+**单可执行文件的本地模型引擎，搜索自有文件并给引用答案**
 
-将模型运行器、混合检索引擎、网络爬虫、文档读取器、MCP 服务器整合为单个本地可执行文件：运行 GGUF 本地模型（llama.cpp 后端），索引用户文件、笔记、代码与爬取的网页，回答带行级/页级引用；支持 Metal/Vulkan/CUDA/ROCm 多 GPU 部署，chat、embedding、vision、rerank 联合调度。提供 TUI、CLI、HTTP API、Python 库与 Obsidian 插件。当前为 active beta，PyPI 每个版本均为 pre-release（pip 需 --pre），命令与磁盘格式可能变化。数据留在本机，无遥测；仅设置云端 API key 时联系云服务商。
+lilbee 将本地 AI 栈打包为一个可执行文件：内置基于 llama.cpp 的模型运行器、混合检索+重排+逐行/逐页引用的搜索引擎、网页爬虫（整站存为 markdown 离线搜索）、120+ 文件类型读取器（含 OCR、300+ 语言按函数切分代码）、Wiki 生成器、MCP 服务器与 Anthropic/OpenAI 风格 API。聊天、嵌入、视觉、重排模型可跨多 GPU 协同放置，索引在每个 GPU 上运行嵌入副本。文件、索引与提问留在本机，无遥测；仅在配置 API key 时才联系云服务商。当前为活跃 beta，pip 需 --pre。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单可执行文件包含模型运行器、搜索引擎、爬虫与 MCP 服务器
-- 回答带来源引用，可点击定位到行或页
-- 多 GPU：模型跨卡切分，索引时每卡运行一个 embedder
-- MS MARCO 检索基准（MRR@10 0.365）公开发布
+- 单可执行文件集成搜索、模型运行器、爬虫、文档读取、MCP 服务器与 HTTP API
+- 多 GPU 调度：chat/embedding/vision/rerank 跨卡放置，索引负载均衡
+- 每个答案引用到行或页，库里没有的内容会明说
+- 提供 MS MARCO 检索基准（MRR@10 0.365）并支持 Metal/Vulkan/CUDA/ROCm
 
 ## 适用场景
 
-- 在本地对文档、笔记与代码提问并获得带引用的答案
-- 把文档站整站爬取到本地库后离线检索
-- 让 coding agent 通过 MCP 连接本地模型与项目检索
-- 在消费级多卡硬件上统一调度 chat/embedding/vision/rerank
+- 对本地文件、笔记、代码提问并获得带引用的回答
+- 把文档站爬入库中离线检索
+- 在本地模型上启动编码 agent 并通过 MCP 接入搜索
+- 在不联网的机器上使用私有 RAG 问答
 
 ## 场景标签
 
-`RAG` `推理引擎` `知识库管理` `网页抓取` · 领域:效率与自动化
+`RAG` `语义搜索` `文档问答` `推理引擎` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7:  The whole local AI stack in one executable: it runs and manages the models, and searches everything you own with th
 > L39: lilbee runs your models and puts them to work as a search engine you can talk to. It searches your files, notes, co
-> L94: |**Agent server**|MCP for coding agents, plus an Anthropic- and OpenAI-style API|
+> L59: - **Native speed underneath.** Models run in [llama.cpp] (C and C++). The index, the document reader, the crawler a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b97557cbebb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `622bdb02dbd6` · [字段定义](../../DATASET.md)*

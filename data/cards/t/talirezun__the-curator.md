@@ -2,9 +2,9 @@
 
 ⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**把文档编译成可持续积累的 Markdown 知识库，供个人、团队与 AI agent 共用**
+**把阅读资料编译成自持 wiki，供个人、团队与 AI 代理共享**
 
-The Curator 是一个本地优先的知识管理应用：用户投入 PDF/Markdown/文本源，由 AI 编译成互链的 Markdown wiki，文件存储在用户自己的 GitHub 仓库，可用 Obsidian 阅读。分三层场景：个人知识库（Ask 问答带出处引用、3D 地图展示引用页面、Key Facts 保留数字）、团队共享脑（成员按域选择性同步到团队 GitHub 仓库）、agent 上下文（通过 MCP 服务器与 agent harness 连接，agent 以 handoff 文档跨会话/跨机器续接工作）。需接入 AI 供应商密钥；文档承认 agent 保存行为无强制保证。
+本地优先的桌面应用，读取 PDF/Markdown/文本等来源，由 AI 编译为相互链接的 markdown wiki 页面（摘要、人物、工具、概念页），存储在用户自己的 GitHub 仓库，可在 Obsidian 中阅读。提供三种形态：个人知识库、团队共享 brain、面向 agent 的项目上下文与交接（handoff），支持 Ask 问答（带引用）、3D 关系地图、Health 链接检查，以及通过 MCP 服务器供 agent 读取。按连接的 AI provider 计费，应用本身免费开源；13 个共享 brain 后端文件为 source-available 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ The Curator 是一个本地优先的知识管理应用：用户投入 PDF/Markdo
 
 ## 能力要点
 
-- 源文档由 AI 编译为互链 wiki（每源约 18-20 页），纯 Markdown 存储
-- Ask 问答带出处引用，3D Map 展示回答读取的页面
-- 通过 MCP 服务器连接 agent harness，跨会话/模型/机器传递 handoff
-- 团队共享脑运行在团队自有的 GitHub 仓库
+- 来源编译为约 18–20 个相互链接的实体/概念页，而非检索
+- Ask 问答引用来源页面，并在 3D 地图上高亮所读页面
+- agent 跨会话、跨模型、跨机器通过 handoff 与 Tasks 续接工作
+- 数据为自有 GitHub 仓库中的纯 markdown，可用 Obsidian 阅读
 
 ## 适用场景
 
-- 把读过的论文和文档积累成个人互链知识库
-- 研究组/小团队共同维护一个共享 wiki
-- 让多个 coding agent 通过 handoff 在项目上接力工作
+- 把长期阅读的论文与文档沉淀为可积累的个人知识库
+- 研究小组共建共享 wiki 并按域选择性同步
+- 让多个 coding agent 在同一项目上通过 handoff 接力工作
+- 通过 Claude/ChatGPT 在手机上只读访问自己的 wiki
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: A second brain that compiles what you read into a wiki that compounds, shares it with your team, and gives every AI
-> L31: switch tool, model or computer. The Curator's answer is structural: **compiled knowledge, not retrieval**, kept as
-> L47: |**Agents' brain** *(the newest)*|Anyone who builds with AI agents|Per **project**: your brief, its foundations (ar
+> L36:     S["What you read<br/>PDF · Markdown · text"] -->|"an AI compiles it"| YB
+> L53: - **Add a source and watch the wiki grow.** An AI reads it once and writes a summary plus entity and concept pages,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2169980e8f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3de9cc15d72f` · [字段定义](../../DATASET.md)*

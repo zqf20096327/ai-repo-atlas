@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
 
-**AI Agent 输出治理协议：未批准的模型动作不执行**
+**为 AI agent 提供确定性输出管控与治理的协议库**
 
-AEP v2.9 是一套确定性的 Agent 输出控制协议库：任何 Agent 提议的工具调用、API 请求、资金操作或基础设施变更都需封装为签名 capsule，经 Base Node 内核的统一验证（15 个 wall 检查、默认拒绝）后才执行；配套 gVisor 沙箱运行时、内容扫描器、审计账本与多组件架构（20 个主要组件，含准备度分级表）。面向构建 Agent 系统的开发者，提供 Docker 部署与源码构建，含 Claude Code/Cursor/Codex 的治理初始化命令。
+AEP 是一个参考协议库，以本地 Base Node 内核为核心：agent 的每个提议动作被封装为加密签名消息，经验证墙集合统一裁决，deny 为默认，仅合规输出被执行；控制机制前置到接口、工作流、REST API、事件系统、基础设施与智能合约等可触面。由 20 个组件构成（含沙箱执行、审计账本、模型网关、策略语言），部分组件标注为 Partial 或 Standalone/Early。安装以 Docker 为主，另支持向 Claude Code/Cursor/Codex 注入治理配置。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ AEP v2.9 是一套确定性的 Agent 输出控制协议库：任何 Agent 提议
 
 ## 能力要点
 
-- Agent 输出经 Base Node 准入裁决，未批准动作不成为实际执行
-- capsule 加密签名传输，重复字节拒绝，默认 deny
-- gVisor 沙箱内运行 Agent 宿主命令（CAW）
-- 20 个组件含准备度分级：Active-Hardening/Partial/Standalone/Prototype
+- 本地 Base Node 内核对每个 agent 动作做密封胶囊裁决，默认拒绝
+- 15 道验证墙单次通过判定，deny 列出全部关闭墙及原因
+- 含 SQLite 运行时账本、RFC 6962 Merkle 审计层与 gVisor 命令沙箱
+- 模型网关组件对多提供商的模型调用做流式检查
 
 ## 适用场景
 
-- 为生产环境 Agent 限制可执行动作范围
-- 要求 Agent 操作留有审计链与可验证证据的场景
-- 在沙箱中运行 Agent 命令并扫描注入/密钥/敏感数据
+- 约束 coding agent 只能通过受扫描的草稿修改仓库
+- 拦截违反策略的 agent 工具调用与 API 动作
+- 对 agent 命令在 gVisor 沙箱中按策略执行并留审计记录
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 治理
 
 ## 证据(README 行号)
 
 > L20: AEP (Agent Element Protocol) is an advanced deterministic mechanism for total control of AI output. An agent does n
-> L24: The control mechanism sits in front of interfaces, workflows, REST APIs, event systems, infrastructure as code, sma
+> L48: AEP 2.9 is a reference protocol library: a set of working components a builder attaches to a system. The Base Node 
+> L98: |17|Model Gateway|Active - Hardening|88 %|The governed route for model calls to several providers, with checks on t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `187ffe9fbe6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bf04abd45700` · [字段定义](../../DATASET.md)*

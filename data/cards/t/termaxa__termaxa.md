@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护 · 中文 README
 
-**为 AI 编码代理拦截破坏性命令并自动备份的安全门**
+**AI 编码 agent 执行破坏性命令前的拦截、备份与回滚网关**
 
-一个 Rust 单二进制，位于编码代理（Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent）的 hook 路径中：命令执行前按仓库内策略判定允许/询问/拒绝，预览实际后果（将删除的文件、丢失的提交、被 DROP 的行），执行前先行备份以支持 rollback。带熔断器跨拼写追踪破坏意图、hash 链式 append-only 审计日志、doctor 探测 hook 是否生效、replay 读取代理历史转录做回溯判定。无模型、无服务、无账号；提供 observe 模式先观察后强制。非沙箱，作者声明与沙箱互补。
+一个 Rust 单二进制工具，嵌入 Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent 等 agent 的 hook 路径，在 shell 命令执行前按仓库内策略文件判定 allow/ask/deny，预览命令后果（删除文件、丢失提交、DROP 行数），执行前做可回滚备份，并对反复尝试破坏性命令的 agent 触发熔断；每条判定记入哈希链式追加日志。无模型、无服务、无账号，支持 observe 观察模式与 enforce 强制模式，提供 doctor/replay/report 等子命令，不做沙箱。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 命令执行前预览后果并自动备份，termaxa rollback 可撤销
-- 熔断器跨 shell/拼写统计破坏意图，第三次变体直接拒绝
-- append-only hash 链审计日志，supervised 模式下代理无法触达
-- replay 读取 Claude Code/Codex 历史转录，回溯评估策略影响
+- 执行前后果预览+可回滚备份（rollback/pin ref/表导出）
+- 跨拼写与 shell 的破坏性意图熔断器（阈值 2，跨会话生效）
+- 追加式哈希链审计日志，supervised 模式下 agent 不可触达
+- 5 种 harness 的 hook 接入（init --claude-code/--codex/--cursor/--copilot/--hermes）
 
 ## 适用场景
 
-- 无人值守运行 AI 编码代理时拦截 rm -rf、git reset --hard 等命令
-- 破坏性命令执行后通过备份回滚恢复未提交的工作
-- 接手他人项目前 replay 审查代理历史命令的风险频率
-- 团队以 PR 评审方式管理仓库级命令策略
+- 无人值守运行 Claude Code/Codex 时拦截 rm -rf、git reset --hard、DROP TABLE 等破坏性命令
+- 用 observe 模式评估 agent 历史命令风险后再启用强制策略
+- 误删后用 termaxa rollback 恢复文件、ref 或数据库行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: **A gate between an AI coding agent and your shell.** Before a command runs, Termaxa shows what it would destroy, ta
 > L27: Termaxa is a single Rust binary that sits in the agent's hook path, with no model, no service and no account. For e
-> L29: 1. **Decides** by a policy in your repository: allow, ask or deny. First matching rule wins; unmatched commands ask
+> L80: termaxa init --claude-code --observe    # or --codex, --cursor, --copilot
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `69fdaaf57156` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `264f1ed8ebdc` · [字段定义](../../DATASET.md)*

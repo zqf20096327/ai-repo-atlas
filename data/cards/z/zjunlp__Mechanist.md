@@ -2,9 +2,9 @@
 
 ⭐ 84 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
 
-**面向研究者的 LLM 机制可解释性自动化研究 Agent**
+**研究 LLM 内部机制的 Claude Code 插件**
 
-Mechanist 是一个 Claude Code 插件，用于研究大模型内部机制。它把 32 种机制研究方法（11 个家族，附原始论文与代码模板）、11 份研究者经验笔记、约 1.4 万篇可解释性论文与 1.57 亿节点引用网络、以及跨模型咨询能力打包为 agent 可调用的资源，将研究问题转化为带可追溯证据链的科学结论。支持 Light Mode（模型自主规划）与 Pipeline Mode（四阶段固定流程，claim→experiment→verify→iteration），结果记录在 CLAIMS_LEDGER.md。模型咨询依赖任意 OpenAI 兼容 API。
+Mechanist 是面向大模型机制可解释性研究的 Claude Code 插件，把 32 类机制研究方法、11 份研究者经验笔记、约 1.4 万篇可解释性论文与 1.57 亿节点的引文网络打包为 agent 可调用的资源，输出带可追溯证据链的科学发现。提供两种模式：Light Mode 不预设流程、由基础模型自行规划研究；Research Mode 按 Claim→Experiment→Verify→Iteration 四阶段编排子 agent，全程以 CLAIMS_LEDGER.md 记录每条主张的验证过程。安装需在 Claude Code 内执行插件命令。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Mechanist 是一个 Claude Code 插件，用于研究大模型内部机制。它
 
 ## 能力要点
 
-- 32 种机制研究方法与 11 份研究者实战经验笔记，作为 agent 可调用能力
-- 约 14,000 篇可解释性论文与 1.57 亿节点跨学科引用网络检索
-- Pipeline Mode 四阶段子 agent 流程，Claim Ledger 记录假设到结论全过程
-- Light Mode 不预设流程，由基础模型自主规划研究路线
+- 32 个机制研究方法（11 个方法族）附原论文与代码模板
+- 约 14,000 篇可解释性论文与 1.57 亿节点跨学科引文网络
+- Research Mode 四阶段流水线，Claim Ledger 跟踪每条主张到最终结论
+- Light Mode 不预设流程，由基础模型自行规划并调用资源
 
 ## 适用场景
 
-- 用自然语言提交关于神经网络内部机制的研究问题并自动开展实验
-- 复现机制可解释性方向的论文结论
-- 检索可解释性论文或梳理某一研究方向的演化历史
-- 读取只含权重与激活的开源模型，探测其是否被植入后门
+- 用自然语言提交神经网络内部机制的研究问题并自动开展实验
+- 检索可解释性论文或梳理某研究方向的发展脉络
+- 复现可解释性相关论文并得到逐条主张的验证报告
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L35: **Mechanist** is a Claude Code plugin for studying the internal mechanisms of large models. It gives agents direct 
+> L48: Mechanist supports two modes. You can let the agent plan its own research (**Light Mode**) or have it follow a pred
+> L90: 2. **Experiment** — Routes to the appropriate mechanistic method, generates experiment code, runs sanity checks, de
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c59fb3a668bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd1119df38e5` · [字段定义](../../DATASET.md)*

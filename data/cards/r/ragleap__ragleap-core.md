@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
 
-**自托管 AI 员工平台：企业可审批的自动化员工**
+**自托管 AI 员工平台：先请示后行动的企业角色智能体**
 
-RagLeap Core 是自托管 AI 员工平台的开源引擎：50 个角色型 AI 员工（9 个通用角色加 37 个垂直角色），默认审批门控，可在自有服务器上从自有文档回答问题，并在用户批准后发送邮件/Slack/webhook、更新 HubSpot、创建日历事件、运行无网络沙箱工具。支持 Ollama 全本地运行或 20 家具名提供商及 OpenAI 兼容端点，附 AI Office 仪表盘、token 预算、审计日志与调度检查。主体为 Docker 一键安装，另有 PyPI/Maven/npm 多语言子包（RAG、图检索、工具、语音、运维）。
+MIT 许可的自托管平台核心引擎，提供 50 个按角色划分的 AI 员工（9 个通用角色、37 个垂直角色、引用来源的研究员及三角色评审面板），从自有文档回答问题并在审批门控下执行发邮件、更新 CRM、建日历事件、运行沙箱工具等动作，支持 off/semi/full 三档自主模式。附 /office 仪表盘管理审批、任务与审计日志。脚本一键安装依赖 Docker；含 RAG、记忆、安全、语音、运维等 Python/Java/npm 子包，Ollama 可全本地运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ RagLeap Core 是自托管 AI 员工平台的开源引擎：50 个角色型 AI �
 
 ## 能力要点
 
-- 50 个角色型 AI 员工，含三角色审阅面板与引用来源的 AI Researcher
-- 审批门控自主模式：off（默认）/semi/full，敏感角色永不完全自主
-- Graph RAG 与可插拔向量后端（Chroma、LanceDB、Redis、Upstash、OpenSearch）
-- 提供 Python/Java/npm 多语言包与 Helm/Kubernetes 部署清单
+- 50 个角色化 AI 员工与三档自主模式（默认 off）
+- 审批门控动作执行：邮件/Slack/webhook/CRM/日历/沙箱工具
+- Graph RAG（Neo4j 知识图谱检索）与 outcome-weighted 记忆
+- 可全本地运行（Ollama 对话与嵌入）或接 20 家具名供应商
 
 ## 适用场景
 
-- 在自有服务器上部署基于企业文档回答的 AI 员工
-- 让 AI 员工在人工审批后自动处理邮件、CRM 与日程操作
-- 用 Ollama 全本地运行以避免数据离开本机
-- 用 Helm 图表将整套平台部署到 Kubernetes
+- 在自有服务器上部署基于内部文档回答并代执行操作的 AI 员工
+- 给敏感业务动作加人工审批门控
+- 用 MCP 客户端白名单接入远程工具
+- 本地无 API key 环境跑通完整问答流程
 
 ## 场景标签
 
-`工作流自动化` `RAG` `知识图谱` · 领域:效率与自动化
+`RAG` `文档问答` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L63: RagLeap Core is the open-source engine behind RagLeap — a self-hosted AI employee platform: AI employees that ask b
 > L65: **50 role-based AI Employees:** 9 core generalist roles (AI Manager, Secretary, CEO, Sales, Support, HR, Finance, M
-> L75: - Can run fully local with Ollama for chat and embeddings (small models on a CPU are slower and less accurate than 
+> L73: - Safe tools, all opt-in: Python and shell in a network-less sandbox, read-only page fetch, an MCP client with an a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `88cb6dd1fd44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `44dce74d81c4` · [字段定义](../../DATASET.md)*

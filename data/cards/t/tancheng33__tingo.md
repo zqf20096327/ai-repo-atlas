@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
-**本地录音转写的 AI 会议纪要桌面应用，录音不上传**
+**本地录音转写+离线生成会议纪要的桌面应用**
 
-Tingo 录制 Zoom/Teams/腾讯会议/飞书等通话与麦克风音频，在本地完成转写与说话人分离，再由用户选择的 LLM 生成结构化纪要：主题、决议、带负责人和期限的待办、风险与鱼骨图。每条结论绑定时间戳可回听原声，无证据的鱼骨分支被标红。提供 Windows/macOS 安装包（约 13 MB，语音模型首次启动另行下载）和基于 FunASR 的命令行版本。离线生成纪要需通过 Ollama 加载本地模型。
+面向 Windows/macOS 的开源桌面会议纪要应用：录制 Zoom/Teams/腾讯会议/飞书等通话音频，在本机完成转写与说话人区分，由所选 LLM 生成带主题、决策、待办与风险的纪要，每条结论附时间戳可回跳原录音，并生成引用原文的鱼骨图。转写默认本地进行（X-ASR zh-en），纪要生成可用 Ollama 离线完成。安装包约 13 MB，语音模型首次启动单独下载（约 644 MB）。另提供基于 Python/FunASR 的命令行版本，需 Python 3.11+ 与 ffmpeg。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Tingo 录制 Zoom/Teams/腾讯会议/飞书等通话与麦克风音频，在本�
 
 ## 能力要点
 
-- 本地转写与说话人分离，音频不上传；Ollama 可实现全离线纪要
-- 纪要逐条绑定录音时间戳，鱼骨图分支引用原话并标记无证据结论
-- 支持 X-ASR/SenseVoice/Paraformer/Parakeet 等可切换语音模型，中英混说
-- 导出 PDF/Word/SRT/Obsidian/Excalidraw，支持飞书/钉钉/企微群机器人
+- 本地转写与说话人识别，支持 Ollama 离线生成纪要
+- 纪要每行带时间戳回跳录音，鱼骨图分支绑定原文引用并标记无证据分支
+- 可更换 6 种语音识别模型（X-ASR/SenseVoice/Paraformer/Parakeet 等）
+- 导出 PDF/Word/SRT/Obsidian，可推送飞书/钉钉/企微群机器人
 
 ## 适用场景
 
-- 给远程会议自动生成带时间戳出处的纪要和待办
-- 录音涉密、要求音频不出本机的团队做会议记录
-- 把会议纪要自动归档到 Obsidian 或分享到群机器人
-- 检查会议结论哪些有原话依据、哪些凭空断言
+- 不录音上云的前提下给会议生成结构化纪要与待办
+- 中英混合会议的本地转写与说话人区分
+- 把会议结论回溯到原话录音进行核对
+- 将纪要导出 Obsidian 或分享到群机器人
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Tingo 录制 Zoom/Teams/腾讯会议/飞书等通话与麦克风音频，在本�
 
 > L23: Tingo records the audio of Zoom, Teams, Google Meet, Tencent Meeting or Feishu calls together with your microphone,
 > L27: - **Your audio stays on your computer.** Transcription and speaker diarization run locally. A cloud model receives 
-> L31: - **The desktop installer is about 13 MB.** Tingo downloads speech models separately at first launch. The app runs 
+> L153: The command-line version is built on Python (FunASR) and suits scripts and batch processing. It needs Python 3.11+
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e6c32f22239c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a9d985345f2c` · [字段定义](../../DATASET.md)*

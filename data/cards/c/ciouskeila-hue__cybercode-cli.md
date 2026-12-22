@@ -2,45 +2,44 @@
 
 ⭐ 46 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ciouskeila-hue/cybercode-cli) · 个人维护 · 中文 README
 
-**本地运行的浏览器 AI Agent，通过 32+ 模型执行文件、代码与多媒体任务**
+**终端里的开源 AI 编码 Agent CLI，基于 Claw Code 发行**
 
-在本地浏览器中运行的 AI Agent：通过统一网关接入 GPT-5.5、Claude Opus 4.8、GLM-5.2、Gemini 3.1 Pro、DeepSeek V4 等 32+ 模型，核心约 1,300 行 Python（仅依赖 requests 与 Python 标准库），提供 9 个原子工具执行代码、读写/修补文件、网页抓取、JS 执行、图像生成与视觉理解，支持 OpenAI 兼容 function calling 与流式输出。内置 HyperFrames 技能集（HTML+GSAP/Lottie/Three.js 经 ffmpeg 合成 MP4）与三级记忆。可通过 CyberCode 账号零配置使用平台模型，或跳过登录自行配置 API key。Agent 核心架构源自 lsdefine 的 GenericAgent 项目。
+Claw Code 项目（v0.1.210，MIT）的重命名发行版，以 Rust workspace 实现终端编码 Agent：提供交互式 REPL 与一次性 prompt 模式，可读取编辑文件、运行 shell 命令、搜索代码，按 read-only/workspace-write/danger-full-access 三种权限模式控制操作；支持会话恢复、JSON 输出用于自动化、插件/skills/MCP，以及 /doctor 环境自检。需 Rust 工具链从源码构建；上游自述为 agent-managed exhibit，非打磨完成的生产级产品。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 9 个原子工具：代码执行、文件读写/修补、网页抓取、JS 执行、图像生成、视觉理解、用户交互
-- 统一网关代理 32+ 前沿模型，默认 zero-cost 的 free/glm-5.2
-- HyperFrames 视频引擎：HTML 组合 + GSAP/Lottie/Three.js 动画 + edge-tts 配音，ffmpeg 合成 MP4
-- 核心仅依赖 Python stdlib + requests，提供 HTTP API 与 SSE 流式响应
+- 终端 REPL 与一次性 prompt 两种使用模式，JSON 输出便于自动化
+- read-only/workspace-write/danger-full-access 三级权限模式
+- 支持 Anthropic API key、bearer token、代理及任意 OpenAI 兼容端点
+- 插件、skills 与 MCP 支持，内置 /doctor 自检
 
 ## 适用场景
 
-- 让 Agent 代替我写脚本、跑数据分析并读写项目文件
-- 生成配图并做视觉理解（如读截图找问题）
-- 抓取网页内容并提取正文信息
-- 一句话生成带中文配音的短视频
+- 在终端里让 Agent 读取、编辑代码文件并执行 shell 命令
+- 接入本地 Ollama / LM Studio / llama.cpp 服务器进行编码任务
+- 用 JSON 输出模式把编码 Agent 嵌入自动化脚本
 
 ## 场景标签
 
-`编码 Agent` `数据分析` `网页抓取` `图像生成` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L18: CyberCode is an AI Agent that runs in your local browser. It's not a chatbot shell — it's a **doer with hands and f
-> L20: The key point: **use GPT-5.5, Claude Opus 4.8, GLM-5.2, Gemini 3.1 Pro, DeepSeek V4 and 32+ frontier models for fre
-> L32: |**9 Atomic Tools**|Code execution / File read-write / Web scraping / JS execution / Image gen / Vision / User inte
+> L18: - Interactive terminal REPL for coding tasks, plus one-shot prompt mode
+> L22: - Plugins, skills, and MCP support
+> L24: - Works with Anthropic API keys, bearer tokens, proxies, and any
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `5bfafd23b6a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6217c679df20` · [字段定义](../../DATASET.md)*

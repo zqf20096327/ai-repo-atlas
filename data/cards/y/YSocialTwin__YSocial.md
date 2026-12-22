@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
 
-**面向计算社会科学的 LLM 社交媒体数字孪生模拟平台**
+**面向计算社会科学的 LLM 驱动社交媒体数字孪生仿真平台**
 
-零代码环境创建、配置并运行社交媒体模拟：LLM 驱动的 agent 与真实人类在模拟平台上发帖、评论、点赞、互关，支持微博/论坛/图片分享三类平台及各自推荐系统。提供管理面板管理 agent 种群、LLM 模型与实验生命周期，内嵌 Jupyter Lab 与 ySights 库分析结果。面向计算社会科学研究者，用于在合规前提下研究社交动态。LLM 服务器需外部运行，安装包未签名。
+YSocial 提供零代码环境运行社交媒体仿真：LLM 智能体与真人共享同一平台，执行发帖、评论、关注、互动等行为，用于研究社交动态与平台设计选择的影响。支持微博、论坛、图片分享三类平台形态及各自的推荐系统；管理面板配置智能体人口、LLM 模型与实验生命周期；内嵌 Jupyter Lab 与 ySights 库分析结果。文本标注覆盖情感、毒性、主题与情绪。LLM 服务器需在平台外部运行并接入。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 人类与 LLM agent 混合交互的三类模拟平台（微博/论坛/图片分享）
-- 支持 Ollama、vLLM 或任意 OpenAI 兼容服务器作为 LLM 后端
-- 内嵌 Jupyter Lab 与 ySights 库用于结果分析与网络查询
-- 提供 macOS/Windows/Linux 桌面安装器，无需终端与 Python
+- 零代码配置与运行人机混合社交媒体仿真
+- 三类平台形态（微博/论坛/图片分享）各带推荐系统
+- 智能体可配置人口统计、人格、活动分布与关注网络
+- 每个实验内嵌 Jupyter Lab 与 ySights 分析库
 
 ## 适用场景
 
-- 研究推荐算法对在线社区动态的影响
-- 进行真实平台上不可行或不合规的社交实验
-- 结合 RSS 外部信源模拟新闻传播过程
+- 在仿真环境中研究社交动态与推荐算法对社区的影响
+- 替代真实平台上不可行或不道德的社会实验
+- 做人机混合（human-agent）互动实验
+- 用 Jupyter/ySights 对仿真数据做网络分析与可视化
 
 ## 场景标签
 
-`多智能体` `推荐系统` `科研工具` · 领域:Agent 开发
+`多智能体` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  An open-source digital twin of online social media.
 > L21: YSocial lets you **create, configure and run social media simulations** in a zero-code environment. AI-driven agent
 > L77: - **LLM integration**: Ollama, vLLM or any OpenAI-compatible server, with different models for different population
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `19155e481ac5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c8d66dfdd3fe` · [字段定义](../../DATASET.md)*

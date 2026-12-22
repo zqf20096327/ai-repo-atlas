@@ -2,9 +2,9 @@
 
 ⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 个人维护
 
-**在本地电脑运行开源大模型的聊天应用与分布式推理 API 服务器**
+**本地及跨机协同运行开源大模型的应用，提供 OpenAI/Anthropic 兼容 API**
 
-以单二进制形式分发：既提供浏览器聊天界面，又在本机开放 localhost:8800 的 OpenAI 与 Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、工具调用、MCP server），供代码助手与 agent 框架接入。基于自研 Candle 推理引擎与 CUDA 内核，README 给出对 llama.cpp 的 tokens/s 数据。分布式机制：通过 libp2p 将 GGUF 模型按层切分到多台电脑做 pipeline 并行，含投机解码、哈希校验、无中心服务器；支持 Docker、.deb/.rpm 与无界面 `swarmllm run`。提供 21 种语言界面，可更新自身，不要求账号。
+Rust 编写的单二进制应用：本地运行 GGUF 开源模型（Llama、Qwen、Gemma、Mistral 等），并可将模型切层分布到互联网上的多台计算机协同推理（最大 70B）。提供 ChatGPT 风格聊天界面与 localhost:8800 上的 OpenAI/Anthropic 兼容 API（chat completions、Responses、embeddings、tool calls、MCP）。推理引擎基于 Candle 自研 CUDA 内核；用 libp2p 做 P2P 组网，模型分片按哈希校验。支持自动更新、21 种语言界面、手机访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地运行开源模型并提供 OpenAI/Anthropic 兼容 API（含 MCP server）
-- 多台电脑经 libp2p 协作运行单机装不下的模型（至 70B）
-- 自研 Candle 推理引擎，自带 CUDA 内核与 x86/Apple 处理器优化
-- 单二进制分发，覆盖 Windows/Mac/Linux，可自动更新，界面支持 21 种语言
+- 模型分层流水线并行，跨互联网协同运行单机放不下的模型（至 70B）
+- OpenAI 与 Anthropic 兼容 API，含 Responses API、embeddings、tool calls 与 MCP 服务器
+- 自研 Candle 推理引擎，NVIDIA CUDA 内核与 x86/Apple 处理器调优代码
+- 无中心服务器，libp2p P2P 组网，模型分片到货与启动时哈希校验
 
 ## 适用场景
 
-- 在本地电脑运行 Llama/Qwen/Gemma 等开源模型聊天
-- 把 Claude Code、Continue、Cline 等编码工具指向本地 API 使用开源模型
-- 与朋友/局域网电脑组成 swarm 运行单机装不下的模型
-- 家庭或办公室多台电脑共享一个本地 AI 入口
+- 在本地电脑上无账号、无订阅地运行开源聊天模型
+- 让 Claude Code、Continue、Cline 等编码工具指向本地 API 使用开源模型
+- 多台家用/办公电脑组网共同运行大参数模型
+- 利用旧电脑贡献算力给 swarm 并免费使用其模型
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
 > L40: **Building something?** The same install is a drop-in API on `localhost:8800`:
-> L177: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
-> L216: - **One binary, no runtime.** No Python, no services to install: the app,
+> L214: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `511e0f7ee935` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e610060cf5aa` · [字段定义](../../DATASET.md)*

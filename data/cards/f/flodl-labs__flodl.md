@@ -2,15 +2,15 @@
 
 ⭐ 64 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/flodl-labs/flodl) · [官网](https://flodl.dev) · 组织维护
 
-**基于 libtorch 的 Rust 深度学习框架，无 Python 依赖**
+**Rust 原生深度学习框架：无 Python 训练神经网络**
 
-floDl 是构建在 libtorch 之上的 Rust 深度学习框架，复用与 PyTorch 相同的 GPU kernel，提供流式 Graph Builder（split/merge、gate/switch 路由、条件循环）、点路径寻址的层级图组合、子图检查点与声明式冻结训练阶段；内置 Trainer 三档训练控制（bypass/cooperative/managed）、多 GPU DDP、带 SSE 实时仪表盘的训练监控及趋势查询（slope/converged 等判定）。面向熟悉 PyTorch 的 Rust 开发者与研究者，提供迁移指南与脚手架 CLI。
+基于 libtorch 的 Rust 深度学习框架，复用 PyTorch 的 GPU kernel，以流式 Graph Builder 描述架构（split/merge、条件循环、路由），支持图嵌套、点路径寻址子图、声明式冻结训练阶段与子图 checkpoint。训练侧提供统一 Trainer（CPU/单卡/多卡同代码）、Ddp 封装、内建监控与 SSE 实时 dashboard，指标可持久化并支持趋势查询。面向熟悉 PyTorch 的 Rust 开发者，提供迁移指南；CLI 路径无需 Rust 环境，Windows 需 WSL2。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ floDl 是构建在 libtorch 之上的 Rust 深度学习框架，复用与 PyTorc
 
 ## 能力要点
 
-- 基于 libtorch，与 PyTorch 共享同名概念与 GPU kernel，附迁移指南
-- 流式 Graph Builder 支持 split/merge、路由、按样本停止的条件循环
-- 层级图树：点路径寻址子图、独立训练组件、声明式 freeze/thaw
-- 内置训练监控：SSE 实时仪表盘、JSONL 记录树、趋势查询 API
+- 流式 Graph Builder 与可嵌套 Graph Tree，支持点路径冻结/训练子图
+- 统一 Trainer 在 CPU/单卡/多卡运行同一训练代码
+- 内建训练监控与 SSE 实时 dashboard，支持 CSV/HTML 导出
+- CLI 脚本自动检测硬件并下载对应 libtorch 变体
 
 ## 适用场景
 
-- 用 Rust 而非 Python 构建与训练神经网络
-- 分层组合子模型并按阶段冻结/解冻训练
-- 多 GPU/多主机训练时监控各层级 loss 与资源占用
-- 对训练收敛趋势做程序化判断（如早停）
+- 在 Rust 项目中训练神经网络而无需 Python
+- 渐进式组合与分别训练模型组件后再组装
+- 多 GPU/多主机训练时集中查看各层级指标
 
 ## 场景标签
 
- · 领域:机器学习/深度学习框架
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: A Rust-native deep learning framework built on libtorch.
-> L125: For framework-managed training (same code on CPU, single GPU, multi-GPU),
-> L41: ## If You Know PyTorch, You Know floDl
+> L6: Same GPU kernels as PyTorch. No Python. No GIL. No GC. Just Rust.
+> L94: **Native** - Rust 1.90+ (1.95+ for `flodl-hf`) and libtorch:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `154c8fc56406` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `839bcb063a4b` · [字段定义](../../DATASET.md)*

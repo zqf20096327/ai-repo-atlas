@@ -2,9 +2,9 @@
 
 ⭐ 32 · Swift · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/swift-xet) · 组织维护
 
-**为 Swift 应用从 HF Xet 存储下载文件的协议实现库**
+**Swift 版 Xet 协议库：从 HF 内容寻址存储下载文件**
 
-Xet 协议的 Swift 实现，实现下载路径：通过 Hub 获取短期 CAS 访问令牌，查询文件块元数据，从 xorb 存储拉取压缩块，用 LZ4 或 BG4+LZ4 解压并按序重组文件。支持按字节区间部分下载、进度回调、HTTP 客户端池与超时配置、以及针对网络错误和特定状态码的自动重试（默认最多 5 次，xorb 断点续传）。以 Swift Package 形式提供，要求 Swift 6.0+/Xcode 16+，支持 Apple 多平台与 Linux。
+Xet 协议的 Swift 实现，面向从 Hugging Face Hub 下载使用 Xet 存储的仓库文件：通过内容定义分块、去重与压缩实现高效传输。库实现下载路径，包含令牌刷新、重构查询、分块下载、LZ4/BG4+LZ4 解压与重组五个步骤；支持下载进度回调、按字节范围的部分下载、HTTP 连接池与超时配置、针对 408/429/5xx 等错误的自动重试。需 Swift 6.1+，通过 Swift Package Manager 集成。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Xet 协议的 Swift 实现，实现下载路径：通过 Hub 获取短期 CAS �
 
 ## 能力要点
 
-- 内容定义分块、去重与压缩的高效文件传输下载路径
-- 支持 byteRange 部分下载与进度回调（磁盘下载内存占用受网络缓冲限制）
-- 自动重试机制，xorb 下载断点续传，403 时换取新预签名 URL
-- Swift 原生实现，替代 Rust FFI 桥接方案
+- 实现 Xet 协议下载路径：令牌刷新→重构查询→分块下载→解压→重组
+- 支持进度回调与 byteRange 部分下载
+- 可配置 HTTP 连接池、超时与重试策略（默认最多 5 次退避重试）
+- 磁盘下载按最终偏移写入并原子重命名，内存占用与文件大小解耦
 
 ## 适用场景
 
-- 在 Swift/iOS 应用中从 Hugging Face Hub 仓库下载模型或数据集文件
-- 只需下载大文件指定区间的场景
-- 需要进度反馈与网络不稳定环境自动重试的下载任务
+- 在 Swift/iOS 应用中从 Hugging Face Hub 下载模型或数据集文件
+- 只需下载文件部分字节范围（如大文件分段拉取）
+- 需要可控吞吐、内存与连接数的自定义下载配置
 
 ## 场景标签
 
- · 领域:开发工具/文件传输
+ · 领域:开发者工具/存储与传输
 
 ## 证据(README 行号)
 
-> L3: A Swift implementation of the
+> L5: for downloading files from Hugging Face's content-addressable storage (CAS).
 > L9: This package implements the download path,
 > L10: enabling Swift applications to fetch files from Hugging Face Hub repositories
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `0f81f38e2938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `505adb848551` · [字段定义](../../DATASET.md)*

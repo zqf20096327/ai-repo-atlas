@@ -4,13 +4,13 @@
 
 **清除土耳其语文本中 AI 写作痕迹的 agent skill**
 
-以 agent skill 形式提供的土耳其语文本改写工具：用 56 条 AI 写作模式（节奏、词汇、翻译腔、语气、格式、可信度六类）诊断文本，再用从真实土耳其语散文中提取的 17 条行文规则重写。附带一个仅依赖 Python 标准库的测量脚本，统计句子长度多样性、破折号与分号数量、三联结构等指标，并预测文本类型与领域；无 Python 时由 skill 手动执行测量。纯 Markdown 构成，可在支持 skill 的环境（Claude Code、OpenCode、Codex 等）中运行。
+以纯 Markdown 形式分发的 agent skill，用于将 AI 生成的土耳其语文本重写为更自然的表达。机制上包含两部分：56 条用于识别 AI 写作痕迹的模式（分节奏、词汇、翻译腔、语气、格式、可信度六类），以及从真实土耳其语散文中提取的 25 条行文规则。附带一个仅依赖 Python 标准库的度量脚本，检测句子长度多样性、破折号/分号数量等结构指标，并预测文本类型与领域。适用于支持 skill 的环境（Claude Code、OpenCode、Codex 等）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 56 条 AI 写作模式分六类诊断（节奏/词汇/翻译腔/语气/格式/可信度）
-- 17 条基于真实土耳其语散文的行文规则用于重写
-- 测量脚本仅依赖 Python 标准库，离线运行，输出 Ateşman 可读性分数
-- 纯 Markdown 实现，兼容支持 skill 的多种环境
+- 56 条 AI 写作痕迹模式 + 25 条真实土耳其语行文规则
+- Python 标准库实现的度量脚本，无外部依赖、不联网
+- 度量脚本可对比改写前后文本并与用户自有文风对照
+- 全部为 Markdown 文件，可在支持 skill 的多种环境中运行
 
 ## 适用场景
 
-- 改写 ChatGPT 生成的土耳其语文章，使其读起来像人写的
-- 检查文本的句子节奏、长破折号、三联等结构指标
-- 清理面向土耳其语读者的营销或博客文案中的 AI 痕迹
+- 改写 ChatGPT 等生成的土耳其语文章，去除机器痕迹
+- 检测自己文本的句长多样性、破折号等结构指标
+- 按文本类型（诗歌、规格书、邮件、小说）获取对应写作指南
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: İnsanca: yapay zeka metinlerini daha doğal, akıcı ve insanca hale getirir
 > L9: İnsanca bu sorunu çözmek için var. Bir agent skill'i olarak metni alıyor, yapay zeka kokusunu tek tek teşhis ediyor 
-> L130: İnsanlar bir metnin yapay zeka yazması olup olmadığını hissederek pek bilemiyor; araştırmalarda isabet oranı yazı 
+> L132: Modeller saymakta kötü olduğu için bu sayıları artık bir betik tutuyor. `scripts/olcum.py` için Python'un standart
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 low · 依据 README sha `6ce8d7a766c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `de107c749d7d` · [字段定义](../../DATASET.md)*

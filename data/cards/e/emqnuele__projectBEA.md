@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**跨 Discord/Telegram/Twitch/Minecraft 的常驻 AI 人格引擎**
+**面向个人用户的跨平台常驻 AI 人格引擎，可陪聊、玩 Minecraft 并持久记忆**
 
-一个 always-on 的 AI 人格引擎：同一心智同时接入 Discord（含语音通话）、Telegram、Twitch 和原版 Minecraft 服务器，而非每平台一个 bot。感知事件进入统一总线，由注意力门控按优先级决定是否回应以控制成本；记忆分日记、人物卡与自我 lore 三层，存在单个 SQLite 文件中，夜间运行整理进程。通过 FastAPI 后端加 React 前端的仪表盘管理，支持网页对话、语音、OBS 直播形象（图片/VRM 3D/Live2D）。默认本地模型运行无需 API key，也可配置 OpenRouter、OpenAI、Groq、Google AI Studio、Claude 获取更大模型；更新命令会备份并合并用户改写的人格文件。
+以单个长驻进程运行一个角色（默认 Bea），将 Twitch、Discord 文本与语音、Telegram、Minecraft 事件和捐赠等统一为一条感知总线；注意力门按优先级分批调用模型，记忆用本地嵌入的日记、人物卡与夜间固化的自我设定存于单个 SQLite 文件。输出通过工具调用形式产生语音、消息与游戏动作。安装器自动获取 uv，默认 Companion 模式仅需一个 API key；更新走备份后合并流程以保留用户改写的人格文件。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一心智跨四个平台（Discord/Telegram/Twitch/Minecraft），Skill 插件化架构可运行时开关
-- 三层记忆（日记/人物卡/自我 lore）存于单个可检查的 SQLite 文件，本地嵌入召回免 API 调用
-- 注意力门控按优先级合并消息，一批一次推理周期以控制成本
-- 默认本地模型运行无需 API key；支持 OBS 形象（PNG/VRM/Live2D）
+- 多平台单一记忆：Discord/Telegram/Twitch/Minecraft 共享一个上下文窗口（默认 150k tokens）
+- 本地嵌入记忆与夜间 Dream 固化，召回不消耗 API 调用
+- Minecraft 通过 BeaCraft 客户端模组以普通玩家身份在原版服务器游玩，无需服务端改动
+- 可插拔组件接口：LLM/TTS/STT/Avatar/Caption 各自支持多种实现
 
 ## 适用场景
 
-- 在 Discord 语音与文字中和一个有人格、记得你的 AI 陪伴对话
-- 让 AI 以真实玩家身份进入 Minecraft 服务器与人互动
-- 作为虚拟主播形象进行直播，实时说话并有 3D/Live2D 形象
+- 在 Discord/Telegram 上有一个记得我的长期 AI 伙伴
+- 让 AI 角色加入我的 Minecraft 服务器和其他玩家互动
+- 直播时驱动带表情与口型的虚拟形象
+- 本地部署一个不依赖云端的语音 AI 伴侣
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7:  An always-on AI persona across Discord, Telegram, Twitch and a vanilla
-> L63: > No API key needed: she runs on local models, on your own machine
-> L260: Every one of these is a **Skill**: a plugin that can perceive, expose tools,
+> L5:  An always-on AI persona engine for Discord, Telegram, Twitch and Minecraft.
+> L23: ProjectBEA runs one character, Bea by default, as a long-lived process. It does
+> L285: Every surface pushes onto one bus, the attention gate assigns priorities, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0be2e689157f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7088e99cd6c3` · [字段定义](../../DATASET.md)*

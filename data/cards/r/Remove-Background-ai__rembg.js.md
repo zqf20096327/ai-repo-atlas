@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Remove-Background-ai/rembg.js) · [官网](https://www.rembg.com) · 组织维护
 
-**Node.js 库：调用 AI API 自动去除图片背景、生成 alpha 遮罩**
+**调用 AI 服务移除图片背景并生成阴影的 Node.js SDK**
 
-封装 RemBG 云端 POST /rmbg 接口的 Node.js npm 库：上传图片后返回去背景结果、alpha 遮罩或带地面阴影的汽车抠图。输入支持文件路径、Buffer 或 Base64（含 data URL），输出支持 WebP/PNG/JPEG/BMP，可指定背景色、目标宽高、旋转角度与缩放模式，提供上传/下载进度回调与 TypeScript 类型。需要 API key 与 Node.js 18.17.0+，默认输出临时 WebP 文件需调用 cleanup() 清理。
+Node.js npm 客户端库，向 RemBG 服务的 POST /rmbg 接口发送单次请求，返回去除背景的图像、alpha 蒙版或带地面阴影的抠图。支持输入文件路径、Buffer 或 Base64，输出 WebP/PNG/JPEG/BMP，可缩放、旋转与换底色。处理由远端 API 完成，需在服务端设置 API_KEY 并要求 Node.js 18.17.0 以上；默认输出为临时 WebP 文件，需调用 cleanup() 清理。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次请求完成去背景、alpha 遮罩或汽车地面阴影合成
-- 输入支持文件路径/Buffer/Base64，输出支持 WebP/PNG/JPEG/BMP
-- 按主体类型（car/person/product/animal）提示控制阴影行为
-- 提供上传/下载进度回调与 RembgOptions TypeScript 类型
+- 一次请求完成背景移除、alpha 蒙版或地面阴影合成
+- shadowNet V5 支持 360° 光向、高度、柔和度与不透明度独立调节
+- 输入支持文件路径/Buffer/Base64，输出 WebP/PNG/JPEG/BMP
+- 附完整 API 参数表与可运行示例脚本
 
 ## 适用场景
 
-- 电商图片自动去除产品背景并替换底色
-- 批量处理汽车照片生成带地面阴影的抠图
-- 获取透明背景 PNG/WebP 或纯 alpha 遮罩用于后续合成
+- 电商商品图自动抠图并添加阴影
+- 为照片生成 alpha 蒙版用于透明合成
+- 批量替换图片背景色
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: Remove an image background, get an alpha mask, or add a ground shadow to a car in a single request to POST /rmbg.
+> L3: Remove an image background, get an alpha mask, or add a ground shadow in a single request to POST /rmbg.
 > L9: Use Node.js 18.17.0 or later. Get an API key and set the `API_KEY` environment variable on your server.
 > L12: npm install @remove-background-ai/rembg.js
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `48da3acf2119` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5e74e5b6d0db` · [字段定义](../../DATASET.md)*

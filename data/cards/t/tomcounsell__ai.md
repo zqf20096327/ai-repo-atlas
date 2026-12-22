@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/tomcounsell/ai) · [官网](https://valorengels.com) · 个人维护
 
-**AI 产品经理/工程师 agent：代办管理、决策追踪、构建交付产品**
+**自主 AI 产品经理与工程师：在权限内核约束下代团队管项目、写代码**
 
-Valor 是运行于 Yudame 的自主 AI 产品经理与工程师，拥有独立邮箱、聊天与 GitHub 账号。产品侧维护 Google Sheet 待办清单、追阻塞项、参加会议并生成纪要；工程侧在仓库内规划、实现、测试并交付变更。关键机制是模型之外一个确定性内核：按效果类别授权（read/propose/act）、按任务计量开销、以 append-only 账本记录全部操作、可即时无损停止任务。每个客户端独立 Mac 独立安装，依赖 launchd、sandbox-exec、Keychain 与 Postgres。
+Valor 是运行于 Yudame 团队聊天、通话与代码仓库中的 AI 产品经理与工程师代理，负责维护产品待办清单、按就绪检查排序需求、并在受控流程下构建和交付软件。其核心机制是模型之外的确定性内核：为每个任务分配效果等级（read/propose/act）与上限、计量开销、以追加式账本记录全部动作，并可即时无损停止任何任务；修正意见被固化为技能供所有任务读取。设计承诺可停、有界、可读、可纠四性质，并引用 RICE、AI Control 等文献。每个客户端需独立 Mac 安装。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Valor 是运行于 Yudame 的自主 AI 产品经理与工程师，拥有独立�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 确定性内核持权：效果类别授权、消费计量、不可篡改账本、即时无损停止
-- 三层架构：内核（无 LLM 参与授权）、judgement 层（托管模型做分类路由）、前沿 agent 做重活
-- 效果类别三级授权：read/propose/act，向下传递不超过上限
-- 以 RICE 四目标转化为系统可强制执行的四属性（Stoppable/Bounded/Legible/Correctable）
+- 确定性内核持有权限：效果分级、开销计量、追加式账本、即时停止
+- 修正意见写入技能库，供后续所有任务读取
+- 构建流程含独立评审：评审与批评由未参与编写的会话执行，测试与评审通过方可合并
+- 全部动作记录于不可篡改日志，崩溃后可断点续做
 
 ## 适用场景
 
-- 把一个模糊目标委托给 AI 并获得可用的交付物
-- 让 AI 管理产品待办、追踪决策并汇报进度
-- 需要可审计、可停止的自主 agent 治理机制时参考其内核设计
+- 把不完整的产品想法交给代理，端到端完成实现、测试与交付
+- 团队聊天与通话中由代理应答、接活并汇报
+- 需要动作可审计、可随时中断的自主代理运行环境
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L20: This repository is Valor himself. Each client gets its own Mac and its own install. A deterministic kernel outside 
-> L111: - **Kernel.** Deterministic code that holds authority: effect classes and the broker, the ledger, stop, and steeri
-> L113: - **Agents.** Frontier agents do the hard work, one `claude -p` turn at a time, each inside an effect ceiling set 
+> L6: Valor Engels is an AI product manager and engineer at Yudame, built and directed by Tom Counsell. He works in a team
+> L19: This repository is Valor himself. Each client gets its own Mac and its own install. A deterministic kernel outside 
+> L110: - **Kernel.** Deterministic code that holds authority: effect classes and the broker, the ledger, stop, and steeri
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `0860d2a06b12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `34348e612543` · [字段定义](../../DATASET.md)*

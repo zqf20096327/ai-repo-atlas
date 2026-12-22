@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
-**给开发者做模型排名评估的工具库：成对比较→排行榜**
+**模型成对比较评估工具库：排名、排行榜与一致性测量**
 
-Evalica 是一个模型评估工具库：从成对比较结果或逐项分数出发计算模型排名（Bradley-Terry、Elo、特征向量、PageRank 等），输出带置信区间与排名区间的排行榜，并计算 Krippendorff's alpha 衡量标注者一致性，还可检验 LLM 评审与人工标注的吻合度。核心以 Rust 实现，提供 Python、Rust、JavaScript 三种接口及命令行界面，附文档教程、WebDev Arena/SWE-bench 等案例研究与 web demo。
+以 Rust 为核心的评估工具包，从成对比较或逐项分数为模型排名，标注哪些排名已稳定，并测量标注者间一致性。提供 Bradley-Terry、Elo、PageRank 等评分，带置信区间的排行榜，Krippendorff's alpha，以及 LLM 评审与人工标注的对照检查。核心以 Rust 编写，供 Python、Rust、JavaScript 三种语言调用，另附 CLI、教程与 WebArena/SWE-bench 等案例研究。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Evalica 是一个模型评估工具库：从成对比较结果或逐项分数出
 
 ## 能力要点
 
-- 从成对比较计算 Bradley-Terry、Elo、PageRank 等多种评分排名
-- 输出带置信区间与排名区间的排行榜
-- 核心用 Rust 编写，提供 Python/Rust/JavaScript 三种运行方式
-- 支持检验 LLM 评审与人工标注者的一致性
+- 成对比较排名：Bradley-Terry、Elo、PageRank 等多种方法
+- 排行榜输出置信与排名区间，指示排名是否已稳定
+- 核心 Rust 实现，提供 Python/Rust/JavaScript 三端接口
+- 检查 LLM 评审与人工标注者的一致性
 
 ## 适用场景
 
-- 为模型竞技场类项目从投票数据生成排行榜
-- 评估 LLM-as-judge 与人工标注的一致程度
-- 对标注数据计算多个标注者间的一致性系数
+- 从人工成对偏好数据构建模型排行榜
+- 评估 LLM-as-a-judge 与人工标注的一致程度
+- 对标注一致性（Krippendorff's alpha）做量化检查
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Evalica 是一个模型评估工具库：从成对比较结果或逐项分数出
 
 ## 证据(README 行号)
 
-> L13: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) ranks models from pairwise comparisons or pe
-> L30: Evalica also computes Elo, eigenvector, PageRank and other ratings; leaderboards with confidence and rank intervals
+> L15: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) ranks models from pairwise comparisons or pe
+> L34: Evalica also computes Elo, eigenvector, PageRank and other ratings; leaderboards with confidence and rank intervals
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3aedf3296592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `925ad9c8a87c` · [字段定义](../../DATASET.md)*

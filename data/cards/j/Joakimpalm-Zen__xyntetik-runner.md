@@ -2,9 +2,9 @@
 
 ⭐ 35 · C · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
-**给本地跑 LLM 的开发者：单文件 C 语言 GGUF 推理引擎**
+**单二进制本地 GGUF 推理引擎：可校验模型适配并运行**
 
-用纯 C 从零实现的单一二进制 GGUF 推理引擎，提供 HTTP 服务、OpenAI/Anthropic 兼容 API、终端交互聊天，支持量化文件制作（derive/rewrite）、KV 缓存压缩、LoRA 训练与可签名重放的运行记录。特色机制包括下载前读取文件头部预测模型能否装下、空闲内存占用低、token 耗尽时工具调用仍可解析。支持 CPU、NVIDIA GPU 与 Apple Silicon（Linux/macOS/Windows），Apache 2.0 许可。模型按清单验证，未知模型按名称拒绝。
+用 C 从零编写的单文件 GGUF 推理引擎，提供下载前拟合判断（读取模型头 16 MB 输出 GPU/CPU 分层方案）、量化派生工具（runner derive 按目标尺寸生成并测量保真度）、KV 缓存压缩（约 41% 常规空间）、LoRA 训练与可签名重放的运行回执。CPU/CUDA/Metal 后端，兼容 OpenAI 与 Anthropic API。Apache 2.0，通过二进制下载或 Homebrew 安装，支持 Linux/macOS/Windows。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 读取模型前 16 MB 即预测在本机的 GPU/CPU 分层方案（72 例测试中命中 70 例）
-- 单一 C 语言二进制，无 Python 与其他底层依赖
-- 兼容 OpenAI 与 Anthropic API，标准 GGUF 文件
-- 运行可签名重放，微调输出逐字节可复现
+- --info fit 读取模型前几 MB 判断本机可否运行及分层方案
+- OpenAI 与 Anthropic 兼容 API，HTTP 服务于 127.0.0.1:8080
+- runner derive 一条命令生成量化文件并测量与原模型的偏差
+- 工具调用在 token 耗尽时仍可解析，运行可签名重放
 
 ## 适用场景
 
-- 在本地笔记本/工作站起一个兼容 OpenAI API 的模型服务
-- 下载大模型前先判断它能否装进我的显卡和内存
-- 自己量化压缩模型文件并测量与原模型的偏差
-- 给编码 agent 接一个本地推理后端
+- 下载 20 GB 模型前先判断显存/内存是否够用
+- 本地启动 GGUF 模型给现有应用与编码 agent 提供接口
+- 自行量化大模型文件并对照原模型测量保真度
+- 需要可复现、可验证的本地推理运行记录
 
 ## 场景标签
 
-`推理引擎` `微调` `模型量化` · 领域:训练与推理
+`推理引擎` `模型量化` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L41: - **One file.** A single program written from scratch in plain C. No Python,
 > L45: - **Speaks what your tools speak.** Standard GGUF model files and the OpenAI
-> L52: - **Yours.** Free forever under Apache 2.0, built in Sweden, and your prompts
+> L46:  and Anthropic APIs, so your apps and coding agents connect without changes.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5f84837f0635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7923686ed1f8` · [字段定义](../../DATASET.md)*

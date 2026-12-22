@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lei-ctyh/MacroHardTodo) · [官网](https://lei-ctyh.github.io/MacroHardTodo/) · 个人维护 · 中文 README
 
-**开源本地优先待办应用，支持微软 To Do 一键迁移与 AI 助手接入**
+**本地优先的开源待办应用，替代 Microsoft To Do 并支持 AI MCP 接入**
 
-基于 Tauri v2（桌面）与 Expo/React Native（移动端）的待办事项应用，覆盖 Windows/macOS/Linux/Android/iOS。核心功能包括 My Day、计划分组、提醒与步骤拆分、桌面小组件、WebDAV 自选服务器同步（如 Nextcloud）。提供从 Microsoft To Do 的迁移向导（需 Entra client ID）。AI 部分通过 MCP 与 CLI 桥接让 AI 客户端读写 WebDAV 数据，README 中为可选步骤，非本地使用必需。
+覆盖 Windows/macOS/Linux/Android/iOS 的待办与日程管理器：提供 My Day/Planned/分组列表、周历时间线拖排、桌面与 Android 小组件、Markdown 笔记、21 天本地自动备份，数据存于本地并经自建 WebDAV 服务器跨设备同步。支持从 Microsoft To Do 登录账户一键导入列表；通过 MCP 服务器（npm 包 macrohard-todo-mcp）与 CLI 供 AI 客户端读取和批量更新任务，删除任务/创建列表前需确认。桌面端基于 Tauri v2，移动端基于 Expo/React Native。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Microsoft To Do 迁移向导（Entra client ID 导入列表）
-- WebDAV 自选服务器同步与本地优先存储
-- MCP/CLI 桥接供 AI 客户端读写任务数据
-- 跨平台安装包：NSIS/dmg/AppImage/deb/APK/IPA
+- 本地优先存储 + 自建 WebDAV 跨设备同步，21 天自动本地备份
+- 从 Microsoft To Do 登录账户导入既有列表
+- MCP 服务器与 CLI 供 Claude/Cursor/Codex 等客户端读写任务，删除前确认
+- 周历时间线拖排、农历日期与法定工作日重复、桌面/Android 小组件
 
 ## 适用场景
 
-- 从 Microsoft To Do 迁移列表到本地/自托管方案
-- 多设备间通过自选 WebDAV 服务器同步任务
-- 让支持 MCP 的 AI 助手管理我的待办
+- 把 Microsoft To Do 的任务清单迁移到自己可控的存储
+- 在无云服务商依赖的多设备间同步待办
+- 让 AI 客户端代为批量整理和更新任务
 
 ## 场景标签
 
- · 领域:效率工具/任务管理
+ · 领域:效率/个人任务管理
 
 ## 证据(README 行号)
 
-> L3:  An open-source alternative to Microsoft To Do. Keep your lists offline and sync them through a WebDAV server you ch
-> L16:  AI Bridge CLI & MCP
-> L96: 4. **Connect an AI assistant.** Once sync is working, follow the AI quick start. The bridge reads and writes your r
+> L3:  An open-source Microsoft To Do alternative. Keep your lists locally, sync through your own WebDAV server, and use d
+> L30: - **AI tools via MCP & CLI.** Connect Claude, Cursor, or Codex with `npx -y macrohard-todo-mcp` to read and batch-u
+> L28: - **Local storage & WebDAV sync.** Saves data on your device with 21 days of automatic local backups, and syncs acr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1791831d68fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `42c64d4f9ffb` · [字段定义](../../DATASET.md)*

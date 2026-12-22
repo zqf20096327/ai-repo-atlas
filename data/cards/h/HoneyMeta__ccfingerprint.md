@@ -2,9 +2,9 @@
 
 ⭐ 114 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
 
-**给 AI 用户检测模型被降智/偷换的指纹鉴定 CLI**
+**给 AI 用户检测模型是否被降智/偷换的本地指纹识别 CLI**
 
-通过让被测模型作答四类探针（自我声明、知识边界、能力题、风格签名），再由本地脚本按内置答案键确定性打分，输出 0–100 可信度结论，全程不经被测模型评分。支持三种用法：在 14 款 AI 助手内输 /fingerprint、ccfp probe 直测 API 中转站、ccfp iq 专测降智（随机种子现场出题）。可读接口元数据（model 字段、token 数、<think> 标签、响应 id）识别换模型与隐藏提示词注入，支持官方基准对比、长期锚点、社区共享基准与 cron/CI 定时监控。限制：单次结果有抽样误差，绝对判断仅覆盖 README 列出的前沿模型名。
+CCFingerprint 是一个 AI 模型身份指纹识别命令行工具：让被测模型作答知识边界、能力探针、风格指纹等探针，再由本地脚本按内置答案键确定性评分，输出 0-100 可信度结论，评分过程不经过被测模型。支持在 14 款 AI 助手内以 /fingerprint 命令运行，或用 ccfp probe 直接测 API 中转站、ccfp iq 专测降智（随机种子现场出题）、ccfp baseline 长期锚点对比、ccfp watch 定时监控并可接 CI。依赖 Node.js 20+ 与 git，通过 npm 从 GitHub/Gitee 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地确定性评分，答案键不发给模型，不依赖模型自评
-- 四种降智信号检测：换小模型、推理强度被关、渠道分流、长上下文截断
-- 长期锚点 ccfp baseline pin/check 与可选社区共享基准对照
-- 报告输出 Markdown/独立 HTML/JSON，退出码可接 CI
+- 本地确定性评分，答案键不发给模型
+- 三种测法：助手内 /fingerprint、ccfp probe 直测 API、ccfp iq 降智检测
+- 接口信号检查：model 字段、token 数、<think> 标签、响应 id 格式
+- 长期锚点与社区共享基准，区分官方变更与中转问题
 
 ## 适用场景
 
-- 怀疑 API 中转站偷偷换了更便宜的模型时做鉴定
-- 定期监控官方接口是否慢性降智并区分官方变化与自身线路问题
-- 检测中转是否截断长上下文或注入隐藏系统提示词
+- 检测 API 中转站是否偷换为更弱的模型
+- 长期监控官方接口是否慢性降智
+- CI/定时任务中自动化对比多个端点
+- 给网页版模型做题单式自测评分
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bdc904abd90d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1bd9ba27b43f` · [字段定义](../../DATASET.md)*

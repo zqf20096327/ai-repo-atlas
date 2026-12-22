@@ -2,9 +2,9 @@
 
 ⭐ 98 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
 
-**为 Claude Code 每轮自动选模型与投入档位的插件**
+**Claude Code 插件：按提示难度自动选模型与推理档位**
 
-以 Claude Code 插件形式分发：内置小分类器对每轮输入评定档位（micro/low/medium/high）与活动类型，再按可编辑路由表切换模型与 effort，仅在证据充分、上下文匹配、缓存代价可接受时切换，本身不作代理。分类器可选 Jev（默认）、Clef、OpenAI、Valar 或本机 Ollama 模型；提供桌面状态栏、用量统计与成本估算、/router 系列控制命令，路由决策与原因可查。
+Claude Code 的模型路由插件：每轮对话先由小型分类器给出难度档位（micro/low/medium/high）与活动类型，再查路由表决定使用哪个模型与 effort，仅在证据充分、上下文匹配且缓存成本可接受时切换，且本身不是代理，请求仍由 Claude Code 发出。路由表全部可配置，提供 cost/balanced/quality 模式、档位锁定、会话成本估算与决策记录。支持 Jev、Clef、OpenAI、Valar 或本地 Ollama 作为分类器；需 Claude Code 与一个分类器凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 分类器按难度评级并用可编辑路由表切换模型与 effort
-- 四种模式：balanced/cost/quality 及 Table/Auto 引擎
-- 支持 Jev、Clef、OpenAI、Valar、本地 Ollama 五类分类器
-- /router 命令行控制、会话报告与逐轮决策查询
+- 每轮提示自动分类并路由到对应模型与 effort 档位
+- 支持本地 Ollama 分类器，无需云凭据
+- 发送前掩码疑似密钥文本
+- 提供用量与成本估算面板及逐轮决策记录
 
 ## 适用场景
 
-- 让简单请求走低成本模型、复杂请求走高强度配置
-- 在 Claude Code 会话中统计各轮路由去向与成本估算
-- 用本机 Ollama 分类器避免提示文本离开本机
+- 让提交信息等简单任务自动用低配模型以控制成本
+- 复杂调试任务自动切到更强模型
+- 在 Claude Code 中统计各轮模型选择与估算成本
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: **A Claude Code plugin that picks a fitting model and effort for each turn, and shows its choice above your prompt.*
-> L24: 2. Router looks up the route. It switches only when the evidence is strong enough, the context fits, and the cache 
-> L25: 3. Claude Code sends the request itself. Router changes only the model and effort. It is not a proxy.
+> L25: 3. Claude Code sends the request itself. Router selects the model and effort. It is not a proxy.
+> L102: |Use DeepSeek, z.ai, MiniMax, MiMo, Kimi or my own endpoint|Providers|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1fe477e3247b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ffb741e3eb06` · [字段定义](../../DATASET.md)*

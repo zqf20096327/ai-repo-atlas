@@ -2,9 +2,9 @@
 
 ⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
 
-**纯 Perl 终端 AI 编码代理，端到端完成代码任务**
+**终端里的纯 Perl AI 编程 agent：接多模型完成任务闭环**
 
-CLIO 是运行在终端中的 AI 开发代理与代理框架：给定任务后调查代码库、提出计划、经批准后实现、运行测试并提交 git。以 Perl 5.32+ 实现，不依赖 CPAN/pip/npm，仅用核心 Perl 与标准 Unix 工具。内置 9 个默认工具（文件操作、git、shell、记忆、网页、任务等），支持跨会话长期记忆、多代理并行协作、六层安全模型（密钥脱敏、路径授权、Unicode 注入过滤、沙箱与 Docker 容器隔离）。提供 --sandbox、clio-container 等隔离选项，SSH 部署到多机运行。
+以 Perl 编写的终端原生 AI 开发 agent 与 agent 运行框架：给定任务后检索代码库、提出计划、经批准后实现、运行测试并提交，支持任意按键中断与跨会话恢复。内置 9 个默认工具（文件操作、git、shell、记忆、Web 等）与长期记忆、多 agent 协调、六层安全机制（密钥脱敏、路径授权、沙箱、容器隔离）。仅依赖核心 Perl 5.32+ 与标准 Unix 工具，无 CPAN/pip/npm 外部依赖，支持 25 个 AI 提供商及任意 OpenAI 兼容端点。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@ CLIO 是运行在终端中的 AI 开发代理与代理框架：给定任务后�
 
 ## 能力要点
 
-- 端到端任务流：调查→计划→实现→测试→提交，可随时中断并在下次会话恢复
-- 支持 24 个 AI 提供商，含 GitHub Copilot OAuth 登录与本地 llama.cpp/LM Studio
-- 跨会话长期记忆与多代理协作（文件/git 锁 + Unix socket 消息总线）
-- 六层安全机制：密钥脱敏、风险分级命令审批、沙箱与容器隔离
+- 任务端到端执行：调查、计划、实现、测试、提交，可中断并跨会话恢复
+- 支持 25 个 AI 提供商与任意 OpenAI 兼容端点，含 llama.cpp/LM Studio 本地模型
+- 9 个默认工具 + MCP/插件动态加载，子 agent 经 Unix socket 消息总线协调
+- 六层安全机制：密钥脱敏、路径授权、风险分级、OS 沙箱、容器隔离
 
 ## 适用场景
 
-- 在终端里让 AI 代理修复 bug 并补充回归测试
-- 在无法使用 GUI 的服务器/SSH 环境中进行 AI 辅助开发
-- 用本地模型后端保持代码上下文不出本机
-- 多台机器并行部署代理处理批量代码任务
+- 在终端中让 AI agent 修复 bug、补回归测试并跑测试
+- 本地模型后端下保持代码与上下文不出本机
+- 多台机器并行部署 agent 任务并回收结果
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A terminal-native AI development agent and extensible agent harness. The model does the reasoning - CLIO provides 
-> L9: Give CLIO a task and it works through it end to end - investigates your codebase, proposes a plan, implements after 
 > L11: CLIO is a Perl-based agent harness that works anywhere Perl runs. No CPAN, no pip, no npm - just core Perl and stan
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `5d0381d8848b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `69ff0ea0d239` · [字段定义](../../DATASET.md)*

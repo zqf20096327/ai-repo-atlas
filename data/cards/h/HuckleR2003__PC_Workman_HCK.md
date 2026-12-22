@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
-**学习本机常态的 Windows 系统监控器，附离线问答助手**
+**学习你电脑正常基线的 Windows 监控工具，离线解释为何变慢**
 
-面向 Windows 用户的系统监控与诊断工具：实时跟踪 CPU/GPU/RAM、温度、每应用网络带宽与历史日志；通过 Welford 在线统计学习本机各负载下的温度基线，用 SPC 方法分析电压轨异常；内置离线助手 hck_GPT，244 种回答类型、英/波双语、规则引擎加可选本地 Ollama 模型，无需 API key 与云端 LLM。通过 Microsoft Store 或 ZIP 发布，Sigstore 签名，GPL-3.0，由个人在公开构建方式下开发。
+面向 Windows 桌面用户的系统监控与诊断程序：实时跟踪 CPU/GPU/RAM、温度、电压与进程，并按各负载场景学习本机的正常范围（Welford 累积器、SPC 控制限）来判定异常。内置离线助手 hck_GPT，以规则引擎为主、可选接入本地 Ollama 模型回答开放式问题，支持英文与波兰语自动检测，无需 API key 与云端 LLM。提供 Microsoft Store 版与免安装 ZIP，风扇驱动仅为可选实验功能且依赖外部硬件监控工具读取转速。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- hck_GPT 离线助手：244 种回答类型、119 个训练意图，100% 本机运行
-- Thermal Baseline Engine 用 Welford 在线累加器学习各负载温度基线
-- Voltage Rail Analyzer 对 12V/5V/3.3V 轨做 SPC（Median+MAD、Nelson 规则）
-- 471 条离线硬件库支持升级兼容性判定（CPU/主板/内存搭配）
+- 按负载上下文学习本机温度/电压基线（Welford 在线累积器、Nelson 规则）
+- 离线助手 hck_GPT：335 类问题、英/波双语、无需 API key
+- 可选本地 Ollama 模型处理开放式问题
+- 593 件离线硬件库的升级兼容性检查（适配 BIOS/插槽判断）
 
 ## 适用场景
 
-- 用自然语言询问'为什么我的电脑现在很慢'并获得解释
-- 检查陌生进程是否可疑（如 cs2.exe 身份核验）
-- 规划硬件升级前判断 CPU/主板/内存是否兼容
-- 按游戏负载学习本机正常温度范围并主动推送异常告警
+- 直接用自然语言问"我的电脑为什么慢"并得到具体解释
+- 判断陌生进程（如 cs2.exe）是否可疑
+- 规划 CPU/GPU/内存升级前检查主板兼容性
+- 按游戏与空闲场景分别了解本机正常温度范围
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L24: Most monitoring tools give you numbers. PC Workman gives you **answers**.
-> L30: **244 answer types, 119 trained intents. The assistant runs 100% on your machine, no API key, no cloud LLM. Just yo
-> L112: - **Hybrid Engine**: rule-based responses for known intents, an optional local Ollama model for open-ended questio
+> L114: - **Hybrid Engine**: rule-based responses for known intents, an optional local Ollama model for open-ended questio
+> L120: - SQLite user knowledge base (hardware profile, usage patterns) at `AppData/Local/`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `5bcebe2b0748` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `fb640da773a8` · [字段定义](../../DATASET.md)*

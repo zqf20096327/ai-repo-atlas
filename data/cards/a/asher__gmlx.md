@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/asher/gmlx) · [官网](https://asher.github.io/gmlx/) · 个人维护
 
-**macOS 上本地运行与微调 K/IQ GGUF 模型的推理平台**
+**在 Apple Silicon 上本地运行/服务/微调 GGUF 模型的推理平台**
 
-面向 macOS（Apple Silicon）的本地推理平台：直接加载 K-quant/IQ-quant GGUF 文件，在 MLX Metal 内核上运行，提供终端/浏览器聊天、兼容 OpenAI 与 Anthropic 的 API 服务、语音对话、图像与视频生成，以及基于量化 GGUF 权重的 LoRA 微调与蒸馏。内置本地服务器支持多模型驻留、连续批处理、提示缓存与 Prometheus 指标。要求 Apple Silicon Mac 与 macOS 26.2+，图像/视频生成另有芯片与内存要求。
+面向 macOS 的本地推理平台，直接加载社区 K-quant 与 IQ-quant GGUF 文件并在 MLX Metal 内核上运行，无需转换。提供本地服务器暴露 OpenAI/Anthropic 兼容 API，支持连续批处理、提示缓存、KV 缓存量化与投机解码；附带终端/浏览器聊天、语音对话、图像与视频生成、ComfyUI 节点包，以及在量化权重上直接做 LoRA 训练、RLVR 强化学习与蒸馏。需 Apple Silicon Mac 与 macOS 26.2+，通过 Homebrew/uv/pip 安装；图像与视频生成要求 M3 芯片及以上。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无需转换直接加载 56 种 GGUF 架构，运行于 MLX Metal 内核
-- 单端口提供 OpenAI/Anthropic 兼容 API，含工具调用、视觉与音频
-- 支持 12 个编码代理客户端的一键接入与 Apple 容器模式
-- 量化权重上直接 LoRA 训练与离线蒸馏
+- 无转换直接加载 K/IQ-quant GGUF 文件，支持 56 种架构
+- 单端口提供 OpenAI/Anthropic 兼容 API 与 embeddings、rerank、语音服务
+- 在量化 GGUF 权重上直接 LoRA 训练与 RLVR（Dr.GRPO/GRPO/DAPO）
+- 一条命令为 12 个编码 agent 客户端配置接入
 
 ## 适用场景
 
-- 在 Mac 本地跑开源模型并通过 API 接入编码代理
-- 为本地 RAG 与语音应用同端口部署嵌入/重排/语音服务
-- 对量化 GGUF 模型做 LoRA 微调与蒸馏
-- 在 ComfyUI 中本地生成图像与视频
+- 在 Mac 上本地跑开源模型并通过 API 接入工具
+- 为编码 agent 配置本地模型后端
+- 本地微调量化模型并生成 LoRA 适配器
+- 本地 RAG 与语音应用搭建
 
 ## 场景标签
 
-`推理引擎` `微调` `语音 Agent` `图像生成` · 领域:对话与助手
+`推理引擎` `微调` `强化学习` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d2929fdd3e10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7d6d5ad3aea3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 662 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/epam/ai-dial-core) · [官网](https://dialx.ai) · 组织维护
 
-**面向开发者的 LLM 网关，统一代理聊天/嵌入模型与应用 API**
+**面向企业部署的 LLM 统一 API 网关（AI DIAL 核心组件）**
 
-DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊天补全模型、嵌入模型、助手与应用提供统一 API。基于 Java 25 与 Eclipse Vert.x 构建，自动生成 OpenAPI 3.0 规范描述全部 REST 端点。支持静态设置（环境变量/配置文件）与动态设置双轨配置，含插件加载、每请求 API key、分析日志（claims/headers 采集及敏感数据控制）等机制。构建需 GitHub 凭据访问 JClouds 包，可经 Gradle 运行或 Helm 部署到 Kubernetes。
+AI DIAL 的核心组件，以 HTTP 代理形式为聊天补全、嵌入模型、助手与应用提供统一 API。用 Java 25 与 Eclipse Vert.x 构建，自动生成 OpenAPI 3.0 规范描述全部 REST 端点。配置分静态（环境变量/设置文件）与动态（可热加载的 config 文件）两层，支持多 HTTP 实例、虚拟线程、插件加载、按请求 API key、Redis 使用统计与分析日志（含敏感头部过滤与堆占比限制）。构建需 GitHub Packages 凭证，可用 Gradle 运行或 Helm 部署到 Kubernetes。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊�
 
 ## 能力要点
 
-- 为聊天补全与嵌入模型、助手、应用提供统一 HTTP API
-- 自动生成 OpenAPI 3.0 规范，实验端点以 x-preview 标记
-- 静态与动态双轨配置，支持插件目录加载与热重载
-- 提供 Helm chart 部署到 Kubernetes（含 umbrella chart）
+- 统一 API 代理聊天补全、嵌入模型、助手与应用
+- 自动生成 OpenAPI 3.0 规范，含实验性端点标记
+- 静态/动态双配置层，动态配置可按间隔热加载
+- Helm chart 部署到 Kubernetes（含 umbrella chart 与独立 Core chart）
 
 ## 适用场景
 
-- 企业内为多个 LLM 模型与应用暴露统一 API 入口
-- 在 Kubernetes 上集中部署和管理 DIAL 组件栈
-- 需要 API key、角色共享与分析日志治理的 LLM 接入层
+- 在 Kubernetes 上集中暴露多个模型与 AI 应用
+- 为内部平台提供统一的 LLM API 入口与鉴权
+- 需要分析日志、用量追踪的企业级模型网关场景
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ DIAL Core 是 AI DIAL 平台的主组件，以 HTTP 代理形式为不同的聊�
 ## 证据(README 行号)
 
 > L16: > HTTP Proxy provides unified API to different chat completion and embedding models and applications.
-> L17: > Written in Java 25 and built on top of Eclipse Vert.x.
+> L64: Build the project with Gradle and Java 25:
 > L82: You have the option to deploy the DIAL Core on the Kubernetes cluster by utilizing an _umbrella_ dial Helm chart, w
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6115b2d27368` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `3067e905d7d3` · [字段定义](../../DATASET.md)*

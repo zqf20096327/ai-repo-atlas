@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agentcathq/agentcat-python-sdk) · [官网](https://agentcat.com) · 组织维护
 
-**面向 MCP server 拥有者的行为分析平台 SDK**
+**面向 MCP server 拥有者的用户行为分析平台 Python SDK**
 
-以 Python SDK 形式作为 MCP server 内的轻量中间件运行：调用 track() 后向工具 schema 注入 session_id、agent_id、context 等参数，将相关工具调用归组为任务并采集意图数据；提供 agent 会话回放、trace 调试，并可将日志/追踪/错误遥测转发到 OpenTelemetry、Datadog、Sentry。使用前需在 agentcat.com 注册获取 project ID；支持敏感数据脱敏钩子，内部诊断上报可通过配置关闭；开源 MCP server 可申请免费使用平台。
+AgentCat 为 MCP server 拥有者提供分析平台，通过一行代码接入的 SDK 捕获 agent 用户意图与行为模式：向工具 schema 注入 session_id、agent_id、context 等参数实现会话追踪与意图归因，支持会话回放、跨部署的 trace 调试；并提供免费的遥测转发，可将日志、trace、错误导出到 OpenTelemetry collector、Datadog、Sentry。提供敏感数据脱敏 hook、内部诊断开关，开源 MCP server 项目可申请免费使用平台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 注入 session_id 等显式句柄（SEP-2567）实现无状态传输下的会话归组
-- agent 会话回放与 trace 调试
-- 遥测转发至 OpenTelemetry、Datadog、Sentry
-- 敏感数据自动脱敏并提供自定义 redact 钩子
+- 向 MCP 工具 schema 注入 session_id/context 等参数，实现无状态传输下的会话关联与意图捕获
+- agent 会话回放与 trace 调试，定位 agent 卡住或被 API 混淆的位置
+- 自动导出日志/trace/错误到 OpenTelemetry、Datadog、Sentry
+- 内置脱敏 hook（redact/redact_event）与可关闭的内部诊断
 
 ## 适用场景
 
-- 分析 agent 用户在 MCP server 上的真实意图与行为模式
-- 定位 LLM 被工具 API 困惑或调用卡住的会话
-- 将 MCP server 日志与追踪接入既有可观测性平台
+- 了解用户 agent 实际如何调用我的 MCP 工具、缺什么功能
+- 调试 agent 用户在哪些工具调用上卡住
+- 把 MCP server 的日志和 trace 接入现有可观测性平台
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L30: AgentCat is an analytics platform for MCP server owners 🐱. It captures user intentions and behavior patterns to hel
-> L51: - **Trace debugging** 🔍. See where your users are getting stuck, track and find when LLMs get confused by your API,
 > L58: AgentCat works as a lightweight middleware inside your MCP server. When you call `track()`, it seamlessly modifies 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `e10424636aff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `49dd9df27594` · [字段定义](../../DATASET.md)*

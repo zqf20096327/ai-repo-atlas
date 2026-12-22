@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Spaceswalker/SmallWhale) · 个人维护 · 中文 README
 
-**QQ 平台上带长期记忆与主动消息的 AI 陪伴角色工程**
+**QQ 个人 AI 陪伴角色工程：带长期记忆与主动消息**
 
-一套可复现的 QQ AI 陪伴角色部署工程：记忆内核（日记/摘要/原始三层留存、BM25F+中文嵌入混合检索、预算注入）、事件驱动的情绪状态、带概率门与静音时段的主动消息梯子，以及三段式工具层（模型只出 JSON 计划，执行器持白名单、受保护目录与人工审批）。本仓库不打包 AstrBot 与 NapCat，用户需自行安装上游并登录 QQ、填入 OpenAI 兼容的 LLM key。文档按 quickstart 设计为可交给编码 agent 逐步执行。
+基于 AstrBot 与 NapCat（OneBot v11）搭建的个人 QQ 陪伴机器人工程，核心是记忆插件 astrbot_plugin_memories：后台写日记、压缩旧记录、按日期与对话上下文检索（BM25F + 同义词扩展，可选 bge-small-zh-v1.5 本地语义检索），并支持主动发消息、提醒与中文时间表达解析。仓库不包含作者本人的人设配置，需自行编写；当前版本 v0.2.1 前路径与设置可能变动，面向 Windows 部署流程编写。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 三层记忆（日记/摘要/原始）与 BM25F+中文嵌入混合检索、预算注入
-- 无记录即答不记得，不编造；两层语言过滤器剥离模板化 bot 语句
-- 主动消息线索梯：未竟之事→时间→情绪，经概率门与静音时段
-- 工具层三道门：白名单、受保护系统目录、人工审批，删除默认拒绝
+- 记忆插件独立可用，结合日期与对话状态做召回
+- 可选 bge-small-zh-v1.5 ONNX 量化本地语义检索，缺省走关键词检索
+- 主动发消息与提醒机制，含中文日期解析与发送时段控制
+- 附带转发消息解析、Windows OCR 截图识别等可选插件
 
 ## 适用场景
 
-- 在 QQ 私聊/群聊里运行一个有人设、有长期记忆的陪伴角色
-- 让角色在合适时机主动发一条消息而非定时骚扰
-- 让角色在审批门控下查看屏幕、读写本地文件
-- 交给编码 agent 按 quickstart 文档自动完成部署
+- 在 QQ 上搭建可记住日常对话的个人陪伴角色
+- 让机器人早上能回答昨晚聊过什么这类时间性问题
+- 通过对话设置提醒并接收主动私信
+- 给机器人发错误截图让它读取并讨论报错内容
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` `Agent 记忆` `OCR` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: **What this is.** XiaoJing is not a boxed application you double-click. It is a reproducible engineering setup: a c
-> L24: **Why it feels different.** Most "AI companion" projects stop at a system prompt. This one treats memory as a first
-> L50: - Private and group chats, short and colloquial; personality comes from your own persona — the plugins only make su
+> L5: XiaoJing is a QQ bot I use for everyday conversations. She runs on AstrBot, keeps a diary, and sometimes messages me
+> L28: The five plugins live in `astrbot/plugins/`. You can run the memory plugin on its own. The Live2D workbench runs se
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `47d7316a1c2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3d4f243fed30` · [字段定义](../../DATASET.md)*

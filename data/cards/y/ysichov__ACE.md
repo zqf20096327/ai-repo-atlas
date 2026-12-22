@@ -2,9 +2,9 @@
 
 ⭐ 51 · ABAP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ysichov/ACE) · 个人维护
 
-**SAP GUI 上的 ABAP 静态代码分析与切片工具**
+**ABAP 静态代码分析工具：调用流与代码度量**
 
-ACE 是运行在 SAP GUI 中的 ABAP 源码静态分析工具：解析源码生成调用树、Code Flow 顺序视图、静态调用图（Mermaid）、向后程序切片（数据依赖链）以及 McCabe/Halstead/可维护性指数指标。不执行也不修改被分析代码，仅需对象名与源码读取权限（S_DEVELOP 显示）。面向接手陌生系统的顾问、开发者、升级前做影响分析的评审者。依赖 NetWeaver 7.50+ 后端与 Windows 版 SAP GUI 前端；仓库已停止开发，功能迁移至 VERTEX。
+运行于 SAP GUI 的 ABAP 静态分析工具，解析源码但不执行、不修改被分析对象。提供调用流追踪、后向程序切片（数据依赖分析，跨方法/FORM 边界追踪变量取值）、Mermaid 调用图与 UML 类图、McCabe/Halstead/可维护性指数度量、骨架视图（便于向他人或 LLM 说明代码结构）。面向接手陌生系统的顾问、做影响分析的评审者。要求后端 NetWeaver 7.50+ 与 Windows 版 SAP GUI。项目已迁移至 VERTEX，本仓库停止开发。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ ACE 是运行在 SAP GUI 中的 ABAP 源码静态分析工具：解析源码生�
 
 ## 能力要点
 
-- 向后程序切片：标记变量后构建数据依赖链，跨方法/FORM 边界追踪参数重命名
-- 静态调用图与执行流 Mermaid 图（需可选 abapMermaid）
-- McCabe/Halstead/可维护性指数指标与热点排序
-- Skeleton 视图：一屏呈现结构、调用与数据库访问，便于向他人或 LLM 说明对象
+- 后向程序切片：标记变量即生成其数据依赖链
+- Code Flow 将多个 include/FORM/方法按执行顺序拼合为单一视图
+- McCabe/Halstead/Maintainability Index 度量并按热点排序
+- 只读设计：仅解析源码，不执行被分析对象
 
 ## 适用场景
 
-- 接手 6000 行遗留报表，不开调试器读懂调用结构
-- 追踪某字段取值来源，替代 watchpoint
-- 升级前对包级代码做影响分析
-- 整理文档解释无人熟悉的旧系统
+- 接手陌生 ABAP 系统时快速理解调用关系
+- 改动前评估影响范围与遗留代码风险
+- 向同事或 LLM 解释一个复杂对象的结构
 
 ## 场景标签
 
- · 领域:开发工具/代码分析
+ · 领域:开发者工具/代码分析
 
 ## 证据(README 行号)
 
 > L8: ACE is a SAP GUI tool that parses ABAP source statically and answers the questions you normally
 > L28: |"I need to explain this object to a colleague or an LLM"|Copy 3000 lines of source|Skeleton view — structure, call
-> L71: |**Frontend**|SAP GUI **for Windows** — the UI is built on GUI controls (ALV, ABAP editor control, HTML viewer, spl
+> L180: |**History**|Opens a saved Smart Debugger session or SAP-GUI-MCP run for local replay|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c7d4fc3e37d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `024296027fcb` · [字段定义](../../DATASET.md)*

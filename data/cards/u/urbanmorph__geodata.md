@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
 
-**印度开放地理数据目录，配 MCP 服务器供 AI 查询**
+**印度开放地理数据目录：200+ 图层可浏览下载，并附 MCP 服务器**
 
-bharatlas 汇集 200+ 印度开放地理图层（边界、市政 ward、河流、森林、基础设施等），支持地图浏览、按属性切片过滤，并可下载为 GeoParquet/PMTiles/GeoJSON/KML/Shapefile。数据同时通过 REST API 与 stdio/托管 MCP 服务器（20 个工具）暴露给 LLM 助手；社区可在 collect 工具上采集点线面并经审核后提交图层。阅读无需账号与 API key，发布版本按 SHA-256 固定并可长期引用。
+bharatlas 将印度各级开放地理图层（国界到村级、水务、环境、交通、健康、财政等）集中到一个网站：每层可在 MapLibre 地图上查看、按 schema 过滤切片，并以 Parquet/PMTiles/GeoJSON/KML/Shapefile 整体下载；同一数据经 REST API 与 MCP 服务器暴露给 LLM。读取无需账号和 API key，社区提交的图层经审核后收录，发布版本以 SHA-256 固定并提供 w3id 永久引用地址。MCP 服务器共 20 个工具，其中 11 个有托管版本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ bharatlas 汇集 200+ 印度开放地理图层（边界、市政 ward、河流�
 
 ## 能力要点
 
-- 200+ 图层，覆盖行政区划到城市 ward、水体、环境、交通、医疗教育等主题
-- 每个图层可下载为 GeoParquet/PMTiles/GeoJSON/KML/Shapefile 多格式
-- MCP 服务器提供 20 个工具（读取、反馈、采集制图），另有免安装托管端点
-- REST API 支持 group_by 汇总、point-in-polygon 定位与 nearby 查询
+- 200+ 开放图层按边界、水务、环境、交通等主题组织，多源备选并标注来源与许可
+- 支持 Parquet/PMTiles/GeoJSON/KML/Shapefile 下载与按过滤条件切片导出
+- MCP 服务器提供 20 个工具（读取、反馈、collect 地图创作），发布于 npm 与 MCP Registry
+- REST API 提供 point-in-polygon 定位、nearby 半径查询、/ground、/surface 等接口
 
 ## 适用场景
 
-- 查找并下载印度某城市的 ward 或村庄边界数据做分析
-- 在 DuckDB/GeoPandas/QGIS 中直接读取 GeoParquet 图层
-- 让 Claude 等 MCP 助手按主题检索并汇总地理图层
-- 用 collect 表单从手机采集野外点位并提交为公开图层
+- 下载印度行政区划/河流/设施等图层做 GIS 分析
+- 让 AI 助手通过 MCP 查询图层、定位坐标所在选区或 ward
+- 用 collect 表单从手机采集野外点位并提交为社区图层
+- 引用带 SHA-256 与 w3id 永久地址的固定版本数据
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:地理信息/开放数据
 
 ## 证据(README 行号)
 
-> L3: India's open geo data in one place: browse, filter and download curated layers, look up your ward, share your own ma
 > L29: bharatlas is an atlas of India's open geo layers, from the national boundary down to villages and city wards, with 
 > L47: - **MCP server** (`bharatlas-mcp`): 20 tools for AI assistants, for reading layers, sending the user's feedback on 
+> L84: `bharatlas-mcp` is a stdio MCP server published on npm and in the official MCP Registry as `io.github.sathya-sankar
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `476b61f5725d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4c8c5a4c365b` · [字段定义](../../DATASET.md)*

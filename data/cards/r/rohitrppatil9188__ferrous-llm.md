@@ -2,9 +2,9 @@
 
 ⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
-**在 4GB 显存笔记本上本地运行大 GGUF 模型的 Rust 推理引擎**
+**面向低显存笔记本的纯 Rust 本地 LLM 推理引擎**
 
-从零实现的纯 Rust（0 外部 crate）LLM 推理引擎，结合自写 CUDA PTX 内核与 AVX-512 指令，面向低显存 Windows 笔记本。采用三层专家显存管理（GPU/RAM/SSD 流式），可将超过物理内存的 25–51GB GGUF MoE 模型从 SSD 直接流式运行。支持交互聊天、单条推理、基准测试及 /think、/stats 等聊天命令。限制：仅支持特定模型架构与量化类型，需 NVIDIA GPU 与 64 位 Windows，暂不支持 CPU-only、AMD/Intel GPU、Linux/macOS。
+从零实现的 Rust LLM 与稀疏 MoE 推理引擎，使用自定义 CUDA PTX 8.0 内核与 AVX-512/AVX2 CPU 路径，读取 GGUF 格式模型，提供交互聊天、单次推理与速度基准模式，聊天内置 /think、/stats、/clear 等命令。目标用户是在 4 GB VRAM / 16 GB RAM 的 Windows 低配笔记本上运行 25–51 GB 本地模型的用户。支持特定 MoE 与 Dense 架构（Qwen3/4-MoE、LFM2/2.5-MoE、gpt-oss、Llama/Mistral 等）及多种 K-quant 量化；暂不支持 CPU-only、AMD/Intel GPU、Linux/macOS 与视觉多模态模型。提供预编译 .exe 与源码编译两种运行方式，README 附带 BENCHMARKS_V2.md 等基准与遥测文档。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 纯 Rust 从零实现（0 外部 crate）+ 自写 CUDA PTX 与 AVX-512 内核
-- 三层专家显存引擎，SSD 直接流式加载超内存模型
-- 预编译 2.48MB exe，运行时无需 CUDA Toolkit / Python / PyTorch
-- 支持 MoE（Qwen3/4、LFM2.5、gpt-oss）与 Dense（Llama/Mistral/Qwen）架构及多种 K-quant 量化
+- 纯 Rust（0 外部 crate）+ 自定义 CUDA PTX 8.0 内核，编译为约 2.5 MB 单文件 .exe，无需 Python/PyTorch/CUDA Toolkit 运行
+- 读取 GGUF 模型，支持 MoE（Qwen3/4-MoE、LFM2/2.5-MoE、gpt-oss）与 Dense（Llama/Mistral/Qwen2/3 等）架构及多种量化类型
+- 自动检测 GPU 空闲 VRAM、系统 RAM（至 128 GB+）与 CPU SIMD 能力，跨盘分片流式加载（--ple）
+- 内置 13 项单元测试验证套件，README 附基准命令与原始 JSON 遥测日志
 
 ## 适用场景
 
-- 在没有大显存的 Windows 笔记本上本地聊天运行 8B–30B 模型
-- 从 SSD 流式运行超过物理内存的大体积 GGUF 模型
-- 对 MoE 模型做本地 tokens/sec 基准测试
+- 在 4 GB VRAM 笔记本上本地运行 8B 至 35B 级别的 GGUF 模型
+- 需要不经 Python/CUDA Toolkit 直接运行单个 exe 做本地推理的场景
+- 对 MoE 模型的显存与内存占用做遥测与基准测试
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3: **A custom, from-scratch Rust AI engine built to run huge local LLMs fast on normal low-VRAM laptops (4 GB GPU + 16 
-> L5: Most AI tools like Ollama or `llama.cpp` slow down to a crawl—or crash with Out-of-Memory errors—when you try to run
-> L117: Because FerrousLLM is written **100% from scratch** (not a `llama.cpp` wrapper), it supports specific architecture
+> L5: Most AI tools either choke Windows RAM down to `0.00 GB` free when running 25 GB–51 GB models on a 4 GB VRAM / 16 GB
+> L35: - *(Not supported yet: CPU-only PCs without an NVIDIA GPU, AMD/Intel GPUs, Mac / Apple Silicon, Linux, or Windows o
+> L118: Because FerrousLLM is written **100% from scratch** (not a `llama.cpp` wrapper), it supports specific architecture
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `12a250cc274d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0862df7de635` · [字段定义](../../DATASET.md)*

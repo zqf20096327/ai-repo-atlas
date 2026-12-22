@@ -2,9 +2,9 @@
 
 ⭐ 51 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/The-AgenticFlow/openflows) · [官网](https://openflows.dev) · 组织维护
 
-**自托管 AI 开发团队：将 GitHub issue 变成已评审的 PR**
+**自托管 AI 开发团队：多个 agent 协作完成 GitHub issue 到合并**
 
-OpenFlows 在 Coder 工作区内协调多个 AI agent：由 controller 分配任务，编码前先评审实现计划，变更经评审与 CI 后合并，并支持中断运行的恢复。Coder 负责提供工作区与模型访问，OpenFlows 负责交付流程协调并保存审计记录。支持多仓库多租户（各自绑定仓库、controller 工作区与 Redis 命名空间）。需 Docker、curl、python3 与模型 API key，源码构建另需 Rust；可通过 Docker Compose 单机运行，或在 AWS EKS 等 Kubernetes 上部署。MIT 许可。
+OpenFlows 是一个开源、自托管的系统，在 Coder 工作区上协调多个 AI agent 完成 GitHub 仓库的开发流程：NEXUS 协调与恢复、FORGE 制定并执行计划、SENTINEL 先审计划再审代码（含安全与测试）、VESSEL 监控 CI 并合并、LORE 维护文档。实现者与审查者使用独立工作区，审查者可要求提供测试证据而不进入实现者工作区。协调与审计记录存于共享存储，支持多仓库租户隔离，需要人工决策时请求人工介入。运行依赖 Docker、python3、GitHub App 安装权限与模型服务商 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ OpenFlows 在 Coder 工作区内协调多个 AI agent：由 controller 分配任
 
 ## 能力要点
 
-- 五个角色化 agent（NEXUS/FORGE/SENTINEL/VESSEL/LORE）覆盖协调、实现、评审、CI 合并与文档维护
-- 编码前由评审 agent 审批实现计划，通过必需检查后才合并
-- 在自有基础设施上运行，协调与审计记录存于共享存储
-- 多租户支持：每租户独立的仓库绑定、工作区与 Redis 命名空间
+- 五类 agent 分工：计划、实现、审查、CI 合并、文档
+- 审查者与实现者隔离工作区，可要求测试证据
+- 多仓库租户隔离，各自绑定控制器工作区与 Redis 命名空间
+- 支持 Docker 单机与 Kubernetes（含 AWS EKS 模板）部署
 
 ## 适用场景
 
-- 在自托管环境里把 GitHub issue 自动流转为已评审的 pull request
-- 团队需要 agent 工作流中保留人工决策点与审计记录
-- 在 Kubernetes 上为多个仓库做隔离部署
+- 在自托管基础设施上让 agent 自动处理 GitHub issue 并产出 PR
+- 让审查 agent 在独立工作区对实现进行安全与测试审查
+- 多仓库团队按租户隔离运行自动化开发流程
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: OpenFlows coordinates AI agents inside Coder workspaces. A controller assigns work, checks plans before coding begi
-> L26: - **From issue to merge:** agents plan, implement, review, and merge changes after the required checks pass.
+> L5:  One agent implements the GitHub issue. Another reviews it from a separate Coder workspace.
+> L29: - **From issue to merge:** agents plan, implement, review, and merge changes after the required checks pass.
+> L38: You need Docker, `curl`, `python3`, access to a GitHub repository where you can install the OpenFlows App, and an A
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `302234790874` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8c6081ec8464` · [字段定义](../../DATASET.md)*

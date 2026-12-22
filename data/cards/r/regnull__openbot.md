@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/regnull/openbot) · 个人维护
 
-**自托管多智能体机器人团队运行平台，支持工具与长期记忆**
+**自托管的多 AI bot 团队协作平台：bot 用工具、带记忆、互相交接任务**
 
-OpenBot 是一个开源、自托管的平台，用于运行一组持久化 AI 机器人：每个机器人有名称、描述与行为指令，在共享线程中与人及其他机器人通信，使用可插拔工具（内置 shell/file/HTTP、自定义 Python 插件、任意 MCP 服务器），并维护可搜索的长期记忆（LangMem）。统一 actor 模型让机器人、人类与外部系统通过持久收件箱互换消息；@mention 实现机器人间交接并带跳数上限。带 React 前端、Electron 桌面应用、敏感操作人工审批机制，README 提示 run_shell 未沙箱化。
+OpenBot 是一个自托管平台，用于运行一组持久化 AI bot。核心是统一的 actor 模型：bot、人类和外部系统都是带持久收件箱的 actor，通过共享线程互发消息；bot 收到消息后运行带工具与记忆的 LLM agent 循环并回复。bot 通过 @mention 交接形成工作流（如 Chief of Staff 委派 Engineer，Reviewer 审查，QA 请求人工批准），带跳数上限防止循环。内置 shell/file/HTTP 工具、Python 插件与任意 MCP 服务器工具，LangMem 长期记忆，敏感操作可要求人工批准，支持 SQLite/Postgres。提供 Electron 桌面应用（macOS/Linux，无 Windows 构建）与源码运行方式，run_shell 未沙箱化。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ OpenBot 是一个开源、自托管的平台，用于运行一组持久化 AI �
 
 ## 能力要点
 
-- 统一 actor 模型：机器人/人类/外部系统均为带持久收件箱的 actor
-- 多机器人工作流：@mention 交接、默认机器人路由、防循环跳数上限
-- 工具支持 MCP 服务器（remote/stdio，含 OAuth）与自定义 Python 插件目录
-- 敏感动作人工审批（ask_human、逐工具审批标志）与 LangSmith 追踪
+- actor 模型：bot/人类/外部系统统一为带收件箱的参与者
+- 工具可插拔：内置 shell/file/HTTP、Python 插件、任意 MCP 服务器（remote/stdio + OAuth）
+- bot 间 @mention 交接与跳数限制，敏感操作前 ask_human 批准
+- 支持 OpenRouter/OpenAI/Anthropic/xAI 或本地 Ollama，密钥加密存储
 
 ## 适用场景
 
-- 自托管搭建一组可互相协作的 AI 机器人团队
-- 让机器人组合成代码提交-评审-测试类的流水线工作流
-- 将外部系统通过签名 webhook 或 REST API 接入机器人对话
+- 搭建多 bot 协作流水线（工程实现→审查→QA→合并）
+- 通过 webhook 把外部系统接入 bot 线程协同工作
+- 本地自托管跑一支带长期记忆的 AI 助手团队
+- 给每个 bot 配置不同工具集并控制人工审批环节
 
 ## 场景标签
 
-`多智能体` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `Agent 框架` `Agent 记忆` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: OpenBot is an open-source, self-hosted platform for running a team of persistent AI bots. Each
-> L25: Everything in OpenBot — bots, humans, and external systems — is an **actor** with a persistent
+> L3:  An open-source, self-hosted platform for running a team of persistent AI bots.
+> L27: when mail arrives, runs an LLM-driven agent loop with tools and memory, and replies, which in turn
 > L48: - **Tools**: built-in shell/file/HTTP tools rooted at a workspace directory, a plugin
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `77eafa7eaab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `87787495cdcf` · [字段定义](../../DATASET.md)*

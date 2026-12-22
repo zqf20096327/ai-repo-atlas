@@ -2,35 +2,34 @@
 
 ⭐ 46 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sshah03/perspica) · [官网](https://sshah03.github.io/perspica/) · 个人维护
 
-**本地无需 LLM 的代码变更审查工具，可选 LLM 学习测验**
+**本地 Git 代码审查工具，按意图理解改动并支持合并前测验**
 
-Rust 编写的本地二进制工具，用 tree-sitter 解析 diff 前后两个版本，区分真实逻辑变更与机械噪音（重命名、格式化、移动），指出普通 diff 隐藏的问题（残留旧引用、未更新的调用、遗留无用代码），并生成阅读顺序。核心功能完全离线、无 API key、输出确定性，官方报告在 241 个公开 PR 上 92% 的调用经编译器索引验证。可选接入 LLM 做意图分组、风险评级、摘要，以及 Learn 标签页生成概念讲解与测验。支持 12 种语言解析。
+perspica 是本地运行的 Git 代码审查工具，从入口点出发追踪被改函数之间的调用链，标记 diff 之外的问题（如函数新增必需参数后调用方未更新），并折叠纯格式化、注释类改动。支持终端与浏览器查看器、GitHub PR 审查与 GitHub Action（不调用模型）。可选 LLM 功能：Analyze 按意图分组改动、Learn 讲解概念并附小测验、Decisions 读取 Claude Code/Codex 本地会话区分人机决策。核心功能无需 LLM 与 API key。支持 12 种语言，其他语言按普通行 diff 展示。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 无 LLM 的确定性 diff 语义分析，本地二进制约几百毫秒响应
-- 识别重命名、签名变更、跨文件移动等并标记 diff 隐藏的隐患
-- 可选 LLM 后端：Claude Code / ANTHROPIC 或 OPENAI API key / Ollama 本地模型
-- Learn 标签页生成概念讲解、图表/动画与测验，结果存于 .git/perspica/
+- 追踪改动函数间的调用链并标记 diff 外的破坏性引用
+- 可选 LLM 功能：按意图总结、概念讲解与测验、读取 coding agent 会话
+- GitHub Action 对每个 PR 运行且不使用模型
+- 终端与浏览器两种查看方式，无需安装可试用查看器
 
 ## 适用场景
 
-- 合并 PR 前审查变更的真实影响与阅读顺序
-- 复盘自己用 Claude Code/Codex 完成的改动中哪些是自己要求、哪些是 agent 自行决定
-- 通过 Learn 测验理解变更背后的概念后再生效合并
-- 无网络、无 API key 环境下做本地代码审查
+- 合并 PR 前检查函数签名变更后未更新的调用方
+- 通过 Learn 小测验理解改动背后的概念
+- 在 PR 上自动标记改动可能破坏的调用与引用
 
 ## 场景标签
 
@@ -38,9 +37,7 @@ Rust 编写的本地二进制工具，用 tree-sitter 解析 diff 前后两个�
 
 ## 证据(README 行号)
 
-> L9:  Review code changes by what they do, locally and without an LLM. Add one if you like, to group the changes by inten
-> L16: All of that is done without an LLM. perspica parses both versions with tree-sitter and follows the calls between th
-> L18: An LLM is an optional, but useful, extra. It groups the changes by intent, rates the risk of each group, writes a s
+> L11: It runs in your terminal or browser and doesn't need an LLM or API key.
 
 ## 星数曲线
 
@@ -56,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f7e07bc42928` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3f0c8eba889c` · [字段定义](../../DATASET.md)*

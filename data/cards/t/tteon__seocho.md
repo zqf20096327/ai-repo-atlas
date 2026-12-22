@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
 
-**为 agent 提供经审核事实与本体对齐的图记忆中间件**
+**为多 agent 提供带证据校验的图谱记忆中间件 SDK**
 
-SEOCHO 是一个独立 Python SDK（alpha 阶段，MIT 许可），用于让多个 agent 共享经核验的事实与定义：用户定义关系、审批人和证据来源，agent 回答前可检查图是否同步到最新修订，并能重建早期修订支持的答案。提供内存态离线示例、CLI 工具、HTTP 运行时与可复现的索引/查询实验；基线运行时为 DozerDB 与 OpenAI Agents SDK，实时运行需配置 provider 与图数据库，可能产生 provider 费用。
+SEOCHO 是独立的 Python SDK 与运行时，用于 agent 共享经过验证的事实与定义：开发者定义关系模式、审批人与证据来源，agent 回答前检查图谱是否同步到所需版本，并可将答案回溯到早期修订的支持状态。提供内存态离线示例（无需 API key 或数据库）、Ontology 模块组合命令、CLI 与 HTTP runtime；生产路径需配置 provider 与 DozerDB 或 Neo4j 图数据库。状态为 Alpha，PyPI 0.6.0 wheel 早于 agent memory API。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ SEOCHO 是一个独立 Python SDK（alpha 阶段，MIT 许可），用于让多�
 
 ## 能力要点
 
-- 基于修订与证据的图记忆：graph 落后时应用可拒绝回答（withheld）
-- 可重建某次修订时被支持的答案（previously-known）
-- 支持 NVIDIA Auto Ontology 集成与 MCP server 上提供审核过的报告（均为可选）
-- CLI 支持文档项目索引与离线 dry-run 检查
+- agent 回答前校验图谱修订进度，落后时 withholding 答案
+- Ontology 模块组合（含 sosa/qudt 制造业 profile）与 schema 检查 CLI
+- 离线示例用内存态 journal/graph，零模型调用复现
+- 支持 NVIDIA Auto Ontology 导入审计与 Text2Cypher 本地生成
 
 ## 适用场景
 
-- 多个 agent 需要基于同一份经审核知识一致作答
-- 知识更正后拦截仍基于旧图数据的回答
-- 复用经过审核的 SQL 报告定义
-- 对比不同索引或模型变更的评测结果
+- 多个 agent 共享知识图谱时保证答案与最新修订一致
+- 按审批状态复用经审核的 SQL 报告
+- 将文档索引为图谱并附带证据溯源
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Graph memory for agents that share verified facts and definitions.**
 > L15: SEOCHO is a standalone Python SDK. You define the relationships that matter
-> L186: SEOCHO is **alpha**. DozerDB and the OpenAI Agents SDK are the baseline
+> L17: A second agent can check whether its graph has caught up before answering.
+> L205: |Embed the engine in an agent|Local Python SDK|Ontology, database, model and workspace|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `56bf98f42957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9fd7f254286e` · [字段定义](../../DATASET.md)*

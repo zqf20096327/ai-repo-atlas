@@ -2,9 +2,9 @@
 
 ⭐ 60 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
-**面向 Kotlin 开发者的多平台本地 AI 框架引擎**
+**Kotlin 多平台 AI 框架：端上构建和运行模型**
 
-SKaiNET 是一个 Kotlin Multiplatform AI 框架的核心引擎仓库，提供张量运算、神经网络 DSL、自动求导与训练循环，目标平台覆盖 JVM、macOS Native、JS 与 WASM。模型在 Kotlin DSL 中定义一次后，可经急切执行或编译路径运行：StableHLO/MLIR 生成 IREE 兼容代码、Arduino/C99 生成静态内存分配的 C 代码、Minerva 打包安全 MCU 部署 bundles。数据 I/O 支持 GGUF/ONNX/SafeTensors 等格式，通过 Gradle/Maven Central 以 sk.ainet 系列构件分发，LLM 推理能力位于独立的 SKaiNET-transformers 仓库。
+SKaiNET 是一个 Kotlin Multiplatform 的 AI 框架核心引擎，提供张量运算、神经网络 DSL、模型编译器与 CPU/native 后端，支持定义一次模型后经编译（StableHLO/MLIR→IREE）或即时执行两种路径运行。支持 GGUF/SafeTensors/ONNX 读取、4-bit/三元等量化权重加载、自动求导训练与量化向量索引。面向 JVM、macOS、JS、WASM 多平台目标，经 Maven Central 分发，并提供 Java 支持与 Phoronix 兼容基准程序。LLM 推理在独立的 SKaiNET-transformers 仓库。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ SKaiNET 是一个 Kotlin Multiplatform AI 框架的核心引擎仓库，提供�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Kotlin DSL 定义模型，急切执行与 StableHLO/MLIR、Arduino/C99、Minerva 多条编译后端共享同一图
-- GGUF 流式读取覆盖全部 ggml 1.0 量化类型，与 llama.cpp 位级一致
-- 支持 JVM/macOS Native/JS/WASM 多平台，附带一等 Java 支持
-- TurboQuant 向量索引以 2-4 bit 存储嵌入并按内积检索，文件兼容 Rust turbovec
+- Kotlin DSL 定义模型，编译（StableHLO/MLIR→IREE）或 eager 执行同一图
+- GGUF 完整 ggml 1.0 量化类型覆盖，与 llama.cpp 位级一致
+- Kotlin Multiplatform：JVM、macOS Native、JS、WASM 目标
+- TurboQuant 量化向量索引（2-4 bit 嵌入，与 Rust turbovec 文件兼容）
 
 ## 适用场景
 
-- 在 JVM 项目中用 Kotlin DSL 搭建并训练神经网络
-- 将训练好的模型导出为 C99/Arduino 代码部署到边缘设备
-- 加载本地 GGUF 模型配合 SKaiNET-transformers 做推理
-- 把静态 MLP 图导出为安全 MCU 部署包
+- 在 JVM/Android 等平台用 Kotlin 构建和训练神经网络
+- 在设备端加载并运行本地 GGUF 模型
+- 通过 StableHLO/IREE 把模型导出到 native/edge 目标
+- 用低比特嵌入做向量检索
 
 ## 场景标签
 
-`推理引擎` `模型训练` · 领域:训练与推理
+`向量数据库` `推理引擎` `模型量化` `模型训练` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L17: SKaiNET is a Kotlin Multiplatform AI framework. New here? Choose the path that
-> L35: > this repository is the engine underneath it (tensors, NN DSL, compiler, CPU/native
-> L93: SKaiNET is a modular ecosystem. While this repository contains the core engine, specialized high-level libraries ar
+> L34: > this repository is the engine underneath it (tensors, NN DSL, compiler, CPU/native
+> L152: SKaiNET is built around one path: **a model is defined once in the Kotlin DSL,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `280078b023c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ed30d691e0b` · [字段定义](../../DATASET.md)*

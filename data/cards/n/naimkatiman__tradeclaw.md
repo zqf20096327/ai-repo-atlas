@@ -1,10 +1,10 @@
 # naimkatiman/tradeclaw
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
 
-**自托管的加密交易信号研究终端：生成信号并公开可审计账本**
+**自托管交易信号研究终端：公开成本调整后的信号台账**
 
-Next.js + PostgreSQL 单仓应用，内嵌技术指标引擎（RSI/MACD/EMA/BB/Stoch/ADX/Vol），在 API 请求副作用中生成 BUY/SELL 信号并写入 PostgreSQL signal_history 账本，提供公开战绩页、CSV/JSON 导出、预注册研究档案（含被否决策略）、回测 UI 与可选的 fail-closed 交易/纸面执行（默认禁用，支持 Binance 测试网/实盘 USDT 永续）。发布的核心结果是成本调整后期望为负并如实公开。自托管走 Docker Compose 或单容器镜像，托管站 tradeclaw.win 免账号只读。
+自托管的交易研究终端：用 RSI/MACD/EMA/布林带等多指标 TA 引擎生成 BUY/SELL 信号，写入可查的 PostgreSQL 信号台账并公开成本调整后的净结果（README 公布的平均净期望为负）。附带信号审计工具，可回放任意 Telegram 频道或 CSV 呼叫在真实价格下的 follower 实际表现；含回测 UI、预注册研究存档、可选默认关闭的 paper/testnet 执行与 Telegram 告警。面向自托管部署的研究者与交易者，Next.js + PostgreSQL monorepo，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Next.js + PostgreSQL 单仓应用，内嵌技术指标引擎（RSI/MACD/EMA/BB/S
 
 ## 能力要点
 
-- TA 引擎在 API 请求副作用中生成信号并写入 PostgreSQL 公开账本
-- 成本调整战绩与研究否决记录公开可导出（CSV/JSON）
-- 策略预设含 HMM regime 过滤路径，回测 UI 可对比
-- 执行默认 disabled，启用需过 90 天成本调整证据闸门
+- 公开成本调整后的信号台账，含 CSV/JSON 导出
+- signal-audit 工具回放 Telegram 频道呼叫，识别缺失止损、延迟入场、事后编辑等
+- TA 引擎支持 RSI/MACD/EMA/BB/Stoch/ADX/Volume 与 HMM regime 等策略预设
+- 执行默认关闭（EXECUTION_MODE=disabled），广播受 90 天成本证据门控
 
 ## 适用场景
 
-- 自托管一个可审计的交易信号研究与回测终端
-- 跟踪信号在计入费用滑点后的真实净结果
-- 按预注册流程复现或否决系统化交易策略
+- 付费订阅信号频道前先审计其历史呼叫的真实成本后表现
+- 自托管一套可查证的交易信号研究与记录系统
+- 在回测 UI 中比较多种策略预设的表现
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Next.js + PostgreSQL 单仓应用，内嵌技术指标引擎（RSI/MACD/EMA/BB/S
 ## 证据(README 行号)
 
 > L19: TradeClaw is a self-hostable research terminal for BUY/SELL signals, an inspectable PostgreSQL ledger, and the publ
-> L163: API request → getTrackedSignals() → generateSignalsFromTA()
-> L190: |`hmm-top3`|Regime-aware, top 3 by confidence|
+> L183: API request → getTrackedSignals() → generateSignalsFromTA()
+> L189: Signals are generated as a side effect of API requests unless you schedule `/api/cron/*`. The TA engine runs insid
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `6519d004d3a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eda046953ffa` · [字段定义](../../DATASET.md)*

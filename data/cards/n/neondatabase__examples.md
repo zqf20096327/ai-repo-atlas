@@ -2,9 +2,9 @@
 
 ⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
 
-**Neon 数据库的集成示例与 starter 项目合集**
+**面向开发者的 Neon 数据库集成示例与起步项目集**
 
-Neon 官方示例仓库，每个子目录是自包含项目：克隆后配置 DATABASE_URL 即可运行。内容覆盖 Next.js+Drizzle 脚手架、基于 pgvector 的 RAG/语义检索/混合检索/聊天机器人 starter、托管于 Neon Functions 的 Discord/Telegram/WhatsApp 机器人、结合向量与 BM25 全文检索的文档 CRUD API，以及 `neon functions new` 的模板 registry。面向使用 Neon（Databricks 旗下 Lakebase Postgres 云服务）的开发者与 agent 平台。
+Neon 官方的示例与代码片段仓库，每个子目录是独立可克隆、配置 DATABASE_URL 后即可运行的示例工程。内容覆盖 Next.js+Drizzle 起手脚手架（面向编码 agent）、基于 pgvector 的 RAG/语义检索/混合检索/聊天机器人起步项目、Discord/Telegram/WhatsApp 机器人、TanStack Realtime 实时编辑示例，以及模板 registry。README 另简介 Neon 为 Databricks 旗下基于 Lakebase Postgres 的云后端原语集合，支持存算分离、缩容到零、自动扩缩与数据库分支。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@ Neon 官方示例仓库，每个子目录是自包含项目：克隆后配置 DA
 
 ## 能力要点
 
-- 提供 RAG、语义检索、混合检索与聊天机器人 starter（pgvector）
-- 每个子目录为自包含示例，配置 DATABASE_URL 即可运行
-- 含 Discord/Telegram/WhatsApp 机器人示例（Neon Functions 托管）
-- registry 目录提供脚手架模板来源
+- ai/ 目录提供 RAG、语义搜索、混合搜索与聊天机器人起步项目（pgvector）
+- neon-getting-started 为面向编码 agent 的 Next.js+Drizzle 脚手架
+- bots/ 目录含 Discord、Telegram、WhatsApp 机器人示例，托管于 Neon Functions
+- registry/ 存放 neon functions new 脚手架所用的模板
 
 ## 适用场景
 
-- 在 Neon 上快速搭建 RAG 或向量检索应用原型
-- 用 starter 项目在 Neon Functions 上部署聊天机器人
-- 为开发/预览环境搭建 Neon 数据库脚手架
+- 克隆示例工程快速接入 Neon 数据库
+- 用 ai/ 起步项目搭建 RAG 或语义搜索应用
+- 为开发、预览环境与 CI 使用数据库分支功能
 
 ## 场景标签
 
-`代码生成` `聊天机器人` `RAG` `语义搜索` · 领域:编码与开发
+`聊天机器人` `RAG` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: # Neon examples
 > L5: Example applications and starter projects for Neon. Each subdirectory is a self-contained example you can clone, con
 > L10: - `ai/` - RAG, semantic search, hybrid search, and chatbot starters using pgvector on Neon.
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `daa546593165` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f60ba69d0d61` · [字段定义](../../DATASET.md)*

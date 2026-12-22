@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 87 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
+⭐ 87 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
 
-**单工作站运行 MoE 大模型的 GPU+CPU 混合推理服务器**
+**单机运行超大 MoE 模型的 Rust 推理服务器，兼容 llama-server API**
 
-以 Rust 编写（含 CUDA/Metal 内核）的本地推理运行时，以 drop-in llama-server 形式提供 OpenAI 与 Anthropic 兼容 API。核心机制是将 MoE 专家自动分层到 GPU、主机内存与 NVMe，并动态将热点专家驻留 GPU，使模型可超出显存运行；支持 GGUF、NVFP4/MXFP4、MLX 4-bit 格式的零转换加载，提供多槽并发、prompt 缓存与朝鲜语解码约束。限制：AMD GPU 尚不支持，需 NVIDIA sm_86+ 或 Apple Silicon。
+以 Rust 实现的本地 LLM 推理引擎，从 HTTP 层到 CUDA 与 Metal 内核均为自有实现，定位为 llama-server 的即插即换替代。核心机制是把 MoE 专家在 GPU、主机内存与 NVMe 之间自动分层放置，并按访问热度动态提升常驻专家，从而在单张工作站显卡上运行超出显存容量的模型。直接加载 GGUF、NVFP4/MXFP4 safetensors 与 MLX 4-bit 目录，提供 OpenAI 与 Anthropic 兼容 HTTP API、多槽并发、KV 缓存量化与提示缓存管理。支持 Linux/WSL2、DGX Spark、Apple Silicon 与 Windows 预览版。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- MoE 专家跨 GPU/RAM/NVMe 分层，运行超出显存的模型
-- drop-in llama-server，提供 OpenAI 与 Anthropic 兼容 API
-- 直接加载 GGUF、NVFP4/MXFP4 safetensors、MLX 4-bit，无需转换
-- 安装脚本免 CUDA toolkit 与 Rust 工具链，自动适配 GPU/内存/NVMe
+- MoE 专家在 GPU/RAM/NVMe 自动分层并动态提升热专家
+- Drop-in OpenAI 与 Anthropic API（llama-server 兼容）
+- 直接加载 GGUF / NVFP4 / MXFP4 / MLX 4-bit，零转换
+- Hadamard 旋转 KV 缓存量化（-ctk/-ctv）与多槽并发
 
 ## 适用场景
 
-- 在单台工作站或 Mac 上运行超出显存容量的 MoE 大模型
-- 为 Claude Code 或编码 agent 提供本地 OpenAI/Anthropic API 后端
-- 以多槽并发方式同时服务多个模型请求
+- 在单张消费级显卡的工作站上运行超过显存容量的 MoE 模型
+- 为 Claude Code 或其他编码 agent 提供本地 OpenAI/Anthropic API 后端
+- 在 Apple Silicon 上通过 Metal 运行 MLX 4-bit 量化模型
+- 对同一模型提供多槽并发服务并管理会话缓存释放
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4:  Drop-in <code>llama-server</code> (OpenAI &amp; Anthropic API), written in pure Rust from HTTP to CUDA and Metal ke
+> L3:  Run frontier LLMs on one workstation or a Mac — fast on-GPU, and larger than your VRAM.
 > L46: - **Run models larger than your VRAM (and RAM).** Routed MoE experts automatically tier across GPU, host RAM, and N
-> L49: - **Built for real coding agents & clean Korean.** Drop-in OpenAI/Anthropic HTTP APIs, persistent host-RAM prompt c
+> L127: - **GPUs supported:** NVIDIA (`sm_86+`, driver R580+ / CUDA 13) and Apple Silicon Metal (macOS 26.2+). AMD GPUs ar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `60b7004b3686` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aa4175f1b4fe` · [字段定义](../../DATASET.md)*

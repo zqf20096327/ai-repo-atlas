@@ -2,9 +2,9 @@
 
 ⭐ 45 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
-**DSH 插件：手机 PWA 远程操控与多机加密组网**
+**为 DSH 用户提供手机 PWA 远程操控与多机加密组网**
 
-DeepSeek Harness（DSH）的开源插件，提供三种角色：Peer 多机双向加密组网、Host 单机被手机/桌面端访问、Desktop Client 挂载最多 8 个主机的会话。手机扫码即开 PWA（iOS Safari/Android Chrome），免安装应用、免公网 IP，并支持锁屏 Web Push 推送。采用 X25519 + AES-256-GCM 端到端加密，可用官方托管网关（zen-remote.com）或自托管 gateway-server（Docker 部署）。通过 DSH 插件市场或 npx 安装，MIT 许可。
+DeepSeek Harness (DSH) 的开源插件，提供三类角色：手机扫码打开 PWA 远程操控桌面会话并接收锁屏 Web Push；多台电脑组成端到端加密的 P2P mesh，在一个桌面侧边栏挂载远端工作区；以及 host/client 单机配对共享会话。加密采用 X25519 + AES-256-GCM，无需公网 IP，通过 UDP 打洞加加密中继回退。可自托管开源 relay 网关或使用官方托管网关（OAuth 登录、多边缘延迟探测）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DeepSeek Harness（DSH）的开源插件，提供三种角色：Peer 多机双�
 
 ## 能力要点
 
-- 三种角色：peer 双向组网 / host 单机共享 / client 挂载 8 主机
-- 扫码即开 PWA + 锁屏 Web Push，免公网 IP
-- X25519 + AES-256-GCM 端到端加密，网关不持有会话密钥
-- Plugin Bridge 跨机同步插件面板（如 dsh-better-sidebar）
+- 扫码即开 PWA，无需安装 App 与公网 IP，支持锁屏 Web Push
+- 端到端加密 P2P mesh（X25519 + AES-256-GCM），跨 LAN/NAT 组网
+- Plugin Bridge 跨机同步 dsh-better-sidebar 等插件面板
+- 支持自托管网关（Docker 部署）与官方托管网关两种方式
 
 ## 适用场景
 
-- 在外用手机远程操控家里/办公室的 DSH 会话
-- 多台电脑组建加密 mesh，互挂会话与工作区
-- 团队自托管网关统一管理成员设备接入
+- 在外用手机操控家里电脑上的 DSH 会话
+- 多台电脑之间互相挂载共享彼此的会话
+- 团队自建 relay 网关统一管理设备接入
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:AI 工具基础设施/远程接入
 
 ## 证据(README 行号)
 
-> L20: **What is dsh-zen-remote?** `dsh-zen-remote` is an open-source DeepSeek Harness (DSH) plugin for mobile remote cont
 > L3:  One DeepSeek Harness plugin, three roles — mobile remote control &amp; multi-machine end-to-end encrypted mesh.
+> L20: **What is dsh-zen-remote?** `dsh-zen-remote` is an open-source DeepSeek Harness (DSH) plugin for mobile remote cont
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ed557c55b05c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `acdf5281e61b` · [字段定义](../../DATASET.md)*

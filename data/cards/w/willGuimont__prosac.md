@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/willGuimont/prosac) · 个人维护
 
-**提供 RANSAC 与 PROSAC 鲁棒估计算法的 Python 库**
+**RANSAC 与 PROSAC 算法的 Python 实现**
 
-Python 包，实现 RANSAC 与 PROSAC 两种基于随机抽样的鲁棒模型估计算法，实现参考自 prosac.c。PROSAC 在抽样中利用数据点质量排序以更快找到内点（算法说明见作者博客与 PROSAC 论文）。通过 pip 以 prosac 包名安装，也可经 git+https 从源码安装到 requirements.txt，用法示例见仓库 examples 目录。适用于需要从含噪声数据中拟合模型的开发者。
+提供 RANSAC 与 PROSAC 两个稳健估计算法的 Python 实现，实现参考自 prosac.c。作者在个人博客上给出 PROSAC 算法的原理说明，仓库附带完整示例，在含 80% 外点的 5 参数傅里叶模型上对比两种算法的表现。可通过 pip 安装，也可通过 requirements.txt 从源码安装。README 未说明依赖与维护状态。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Python 包，实现 RANSAC 与 PROSAC 两种基于随机抽样的鲁棒模型估
 
 ## 能力要点
 
-- 实现 RANSAC 与 PROSAC 两种鲁棒估计算法
-- 实现参考 C 语言版本 prosac.c
-- 提供 examples 目录展示用法
+- RANSAC 与 PROSAC 算法的 Python 实现
+- 实现参考自 prosac.c
+- 附带含 80% 外点的傅里叶模型对比示例
+- 提供算法原理的博客说明链接
 
 ## 适用场景
 
-- 从含离群点的数据中拟合几何或统计模型
-- 在特征匹配后做单应/基础矩阵等鲁棒估计
-- 比较 PROSAC 与普通 RANSAC 的抽样效率
+- 在含大量外点的数据上做参数模型拟合
+- 学习 RANSAC/PROSAC 算法的实现细节
+- 对比 PROSAC 与 RANSAC 的采样策略
 
 ## 场景标签
 
- · 领域:机器学习/计算机视觉算法库
+ · 领域:机器学习算法库
 
 ## 证据(README 行号)
 
 > L3: This package provides an implementation of the RANSAC and PROSAC algorithms in Python.
-> L6: Explanation of the PROSAC algorithm can be found
+> L18: See `examples/fourier_model.py` for a full example comparing PROSAC and RANSAC on a
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `5171cd5cd225` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `275454a5a96b` · [字段定义](../../DATASET.md)*

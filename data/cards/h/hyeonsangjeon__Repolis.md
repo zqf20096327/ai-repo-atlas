@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
-**把 GitHub 公共仓库变成可漫步 3D 小镇的可视化模板**
+**把公开 GitHub 仓库生成为可步行的 3D 城镇可视化网站**
 
-Repolis 将 GitHub 公共元数据投影为可漫游的 3D 城镇：访问量决定楼高、fork 决定地块宽度、clone 决定装饰，仓库按主题分区；内置自然语言搜索助手 Gitber、出租车导航、城市卡片生成、成长回放、开源任务推荐等功能。用户输入 GitHub 用户名即可秒级生成城镇，也可 fork 模板通过 GitHub Actions + Pages 部署自己的版本；可选配置 GH_PAT 以获取流量数据。仅使用公开元数据，无需注册或 token。
+输入 GitHub 登录名、owner/repo 或仓库 URL，Repolis 将公开仓库元数据与累计流量映射为可步行的 3D 城镇：访客数决定建筑高度、fork 决定地块宽度、star 决定屋顶装饰等。基于 Three.js，每日刷新，零构建，MIT 许可；支持 ?user= 与 ?repo= 参数重建任意公开账户的城镇，fork 模板后启用 GitHub Actions + Pages 即可发布自己的城镇，流量数据可通过可选 GH_PAT secret 获取。含 Gitber 自然语言搜索、城市卡片、成长回放等功能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Repolis 将 GitHub 公共元数据投影为可漫游的 3D 城镇：访问量决
 
 ## 能力要点
 
-- 公共 GitHub 元数据→建筑形态的映射（访客数=楼高、fork=地块、stars=屋顶装饰）
-- Gitber 自然语言搜索并驾车导航到目标仓库
-- ?user=<login> 任意账号即时生成城镇，无需 token
-- Fork 模板 + GitHub Actions/Pages 即可发布自己的城镇
+- 将 GitHub 公开元数据与流量信号映射为 3D 建筑参数（高度/宽度/装饰）
+- Gitber 支持自然语言搜索并导航到结果仓库
+- 城市卡片可复制进 profile README，支持 ?user= / ?repo= 深链
+- 模板 + GitHub Actions + Pages 发布自有城镇，无需 PAT
 
 ## 适用场景
 
-- 把我的开源作品集做成可漫游的 3D 展览
-- 在个人主页 README 中嵌入城市卡片分享仓库
-- 为访客推荐可入手的开源贡献任务
+- 把我的开源仓库作品集展示为一个可交互的 3D 城镇
+- 生成城市卡片嵌入 GitHub 个人主页 README
+- 通过 Open Source Quests 找到适合上手的贡献 issue
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Repolis 将 GitHub 公共元数据投影为可漫游的 3D 城镇：访问量决
 ## 证据(README 行号)
 
 > L7: **Public GitHub repos become a walkable 3D town. Traffic shapes the buildings, residents live there, and Gitber driv
-> L33: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
-> L66: |publish my own Repolis|use the template, enable Actions + Pages, run **Refresh Repolis data** once|your fork owner
+> L101: - **The city points outward to real work.** **Open Source Quests** makes one anonymous public GitHub search only w
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `70ed30526aef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c39749c91fe5` · [字段定义](../../DATASET.md)*

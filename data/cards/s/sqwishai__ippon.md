@@ -2,9 +2,9 @@
 
 ⭐ 158 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
-**Mac 本地决策模型运行时：让 agent 快速读取文本/音视频判定**
+**Mac 本地决策模型运行时：面向 agent 输出本地判定结果**
 
-面向 agent 工作负载的本地推理运行时：运行 Kettei 系列决策模型，对文本、图片、音频、视频输出概率化判定（yes/no、选项概率、评分），无需 PyTorch 或云端 API。提供 CLI（ippon decide/serve/status）、Python SDK（Decider）与 MCP server，可被 Claude Code、Codex、Cursor 等工具接入，服务端兼容多种决策 API。限制：仅支持 Apple silicon Mac 与 macOS 15+，模型下载需接受各创建者许可，近阈值判定需自行验证。
+面向 Apple silicon Mac 的本地推理运行时，主打决策模型：对文本、图像、音频、视频回答是非题、选择题、评分题并给出概率，README 给出延迟数字与宣称无需 PyTorch 或云 API。以本地服务器形式运行，支持 Claude Code、Codex、Cursor 等 agent 接入，提供 MCP server、Python SDK（ippon.Decider）与 HTTP API，兼容 TypeSafe System One、Perplexity Decisions、OpenAI structured outputs、llama.cpp 模型列表等接口。仅支持 macOS 15+ 与 Apple silicon；模型下载须接受各模型创作者许可，微调需使用其在线 console。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多模态输入（文本/图片/音频/视频），按模型自身代码的读取方式预处理
-- 一台服务器可被多个 agent 共享，含答案缓存与实时吞吐监控（ippon status）
-- 每个模型构建与其创建者代码逐概率比对，提供 ippon verify / ippon eval 验证工具
-- 兼容 llama.cpp 模型列表端点及 TypeSafe/Perplexity/SGLang 决策 API
+- 本地决策模型服务器：是非/选择/评分问答并返回概率，默认缓存答案
+- 多模态输入：文本、图像、音频、视频
+- 接入 Claude Code/Codex/Cursor/OpenCode 等 agent，并提供 MCP server
+- 兼容 System One、Perplexity Decisions、OpenAI structured outputs、llama.cpp 模型列表等 API
 
 ## 适用场景
 
-- 让 Claude Code 等编码 agent 在本地对 issue/评论批量分类
-- 客服流程中判定退款、计费、紧急度等结构化问题并给出概率
-- 在本机私有数据上跑判定，数据不出 Mac
-- 用自有标注样本微调或评测决策模型
+- 让本地编码 agent（Claude Code 等）批量判定 issue 分类等任务
+- 在本机对工单/客户消息跑是非题、选择题并拿到概率
+- 为已有 System One / OpenAI SDK 代码把 base URL 指到本地服务器
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: ippon, run decision models on your mac
 > L35: Set up ippon on this Mac, the runtime for local decision models at
-> L131: To share one model with every app and agent on your Mac, serve it. In a terminal, `ippon serve kettei-core` prints
+> L145: If your code already calls a System One API, point its base URL at `http://127.0.0.1:8000` and the same requests r
+> L162: `ippon claude` opens Claude Code with your decision model ready for that session, and `ippon codex`,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5f9e387b9f5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `70e2b307f5da` · [字段定义](../../DATASET.md)*

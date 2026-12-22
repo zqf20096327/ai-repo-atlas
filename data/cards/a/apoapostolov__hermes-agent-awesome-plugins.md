@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
-**为 Hermes Agent 桌面端与 CLI 提供的 27 个插件功能包**
+**为 Hermes Agent 桌面/CLI 提供的 27 个插件包**
 
-面向 Hermes Agent 用户的一组插件集合，按状态栏、工具与记忆、能力目录、会话侧栏、输入框等类别组织，提供 provider 配额跟踪与密钥轮换、卡住工具中断、推理与迭代预算、会话外观与置顶滚动、记忆写入审批、RSS 阅读器、Windows 无障碍桌面操作等功能。仓库分 personal 与 public 两棵树：personal 可触及 Desktop 内部机制且随 Desktop 更新可能失效；public 版本遵守 Hermes 插件 SDK 契约。通过 hermes plugins install 命令安装，21 个插件由 hermes-pack.yaml 锁定版本。
+面向 Hermes Agent 桌面版与 CLI 用户的插件合集：统一显示各模型供应商配额、中断工具控制、推理与迭代预算、会话外观与置顶、记忆写入审批、RSS 阅读器等。仓库分 personal 与 public 两棵树：personal 版可触达桌面内部接口，public 版遵循 Hermes 插件 SDK 并可入目录。二十一个插件由 hermes-pack.yaml 锁定，六个需单独安装。以 Python 与 JavaScript 编写，MIT 许可，通过 hermes plugins install 命令安装。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Provider Status 显示 17 家 provider 的配额并支持多账号与低配额轮换
-- personal 与 public 双树：public 遵守插件 SDK 契约并可上架目录
-- Memory Review 以复选框暂存记忆写入并逐条审批
-- hermes-pack.yaml 对 21 个插件做 SHA 级版本锁定
+- 27 个插件，25 个有 public 目录版
+- Provider Status 显示 17 家供应商配额与多账户轮换
+- personal/public 双树：SDK 内版与触达桌面内部版
+- hermes-pack.yaml 锁定 21 个插件的 SHA 版本
 
 ## 适用场景
 
-- 在状态栏集中查看与轮换各家模型 provider 的配额
-- 长会话中控制卡住的工具调用与迭代预算
-- 审批 agent 对记忆库的写入
-- 在 Hermes 桌面端阅读 RSS 订阅源
+- 在状态栏统一查看各模型供应商的配额与用量
+- 审批 Agent 的记忆写入操作
+- 给 Hermes 会话添加 RSS 阅读与队列管理功能
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Plugins for Hermes Desktop: provider limits, long sessions, feeds, memory, the Windows desktop itself, and the agen
-> L75: |Provider Status · public|Status-bar quota used/remaining. DeepSeek and GLM peak/off-peak gauges with countdowns. M
-> L89: |Jev Routing · public|Per-turn model routing from TypeSafe Jev. The listed edition rewrites the model and the reaso
+> L53: **public/** is the catalog edition. These builds stay inside the Hermes plugin SDK (`ctx.register*`, `host.state` /
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `03e1e0bd570b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6c794aca7c57` · [字段定义](../../DATASET.md)*

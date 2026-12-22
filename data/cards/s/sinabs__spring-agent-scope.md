@@ -2,9 +2,9 @@
 
 ⭐ 102 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
 
-**基于 AgentScope Java 2.0 的 Spring Boot agent 服务工程实践项目**
+**基于 AgentScope Java 与 Spring Boot 的可运行 Agent 服务教程项目**
 
-Yoke 是友客AI的开源项目，以逐课方式把 AgentScope Java V2 集成进 Spring Boot，解决多轮会话的真实工程问题：每次请求构建临时 agent 并在用后关闭，会话历史存 Redis 按 (userId, sessionId) 隔离、跨重启保留并自动压缩；提供 SSE 流式端点（AG-UI 协议）、内置工具与知识库检索工具、MCP 接入，以及默认关闭的 A2A/Nacos 互操作。当前无认证，userId 由调用方自报，同会话并发请求未做串行化。需 JDK 25 与 Docker。
+Yoke 是友客AI开源的单体 Agent 服务（harness），每课解决一个生产工程问题：每请求新建临时 Agent 并在结束后关闭，会话历史按 (userId, sessionId) 存入 Redis，长对话自动压缩；提供 /api/chat 多轮对话与基于 AG-UI 协议的 SSE 流式端点，内置天气、计算器、笔记、知识库检索（带稳定引用）与子 Agent，可按需开启 A2A 服务与 Nacos 注册。配套系列教程逐课讲解，并记录未验证的边界与踩坑。生产环境缺少 API key 会拒绝启动；尚无身份认证。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Yoke 是友客AI的开源项目，以逐课方式把 AgentScope Java V2 集成�
 
 ## 能力要点
 
-- 每请求临时 agent + Redis 会话历史（隔离、共享、自动压缩）
-- POST /api/chat/stream 以 AG-UI 协议经 SSE 推送推理过程
-- 工具、知识库检索（带稳定引文 id）、外部 MCP、两个子 agent
-- 模型经 AgentScope 官方 starter 接入 OpenAI 兼容 API、Anthropic、Gemini、Ollama
+- 每请求新建并关闭临时 Agent，历史按 (userId, sessionId) 隔离存于 Redis
+- AG-UI 协议的 SSE 流式端点，服务端保管历史、仅接受最后一条用户消息
+- 内置工具、知识库检索（稳定引用 id）、MCP 接入与两个子 Agent
+- 模型通过 AgentScope 官方 starter 接入，切换模型只需改依赖与配置
 
 ## 适用场景
 
-- 学习如何把 AgentScope Java 集成到生产级 Spring Boot 服务
-- 搭建带会话隔离与流式输出的多轮对话 agent 服务
-- 参考多副本部署下会话历史存 Redis 的实现方案
+- 学习如何把 AgentScope Java 落地为真实可运行的服务
+- 搭建带会话隔离与 Redis 持久化的多轮对话后端
+- 给 Agent 加 SSE 流式输出与工具调用
+- 需要 A2A 互操作或 Nacos 注册发现的场景
 
 ## 场景标签
 
-`聊天机器人` `教程课程` · 领域:对话与助手
+`教程课程` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `e3c5965e5291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `0a7778e6735d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/KallistoX/mcp-unifi-applications) · [官网](https://pypi.org/project/mcp-unifi-applications/) · 个人维护
 
-**把 UniFi 官方 API 文档变为 AI agent 可查询的 MCP server**
+**把 UniFi 官方 API 文档做成 AI agent 可查询的 MCP 服务器**
 
-一个 MCP server，将 Ubiquiti 官方发布的 UniFi API 文档（Network、Protect、Site Manager、InnerSpace、Mobility 及已下线的 Carrier Fabric）打包为 AI agent 可查询的知识源，提供端点模糊搜索、完整 schema、字段级子树下钻以及 curl/Go/Node.js/Python/Ansible 五种语言的示例。文档随包发布，每周自动检查上游更新。只读、不需要控制器凭据与 API key，不与控制器通信。通过 uvx 或 pip 运行，配置到支持 MCP 的客户端。
+以 MCP 服务器形式发布，将 Ubiquiti 官方 UniFi API 文档（Network、Protect、Site Manager、InnerSpace、Mobility 及已下线的 Carrier Fabric）打包供 AI agent 查询，提供端点模糊搜索、端点/字段 schema 下钻、5 种语言代码示例与响应样例等 10 个工具。只读、无需控制器凭据、文档随包分发，无 API key；工作流每周自动抓取上游新版本。与控制平面类 UniFi MCP 服务器互补。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 覆盖 Ubiquiti 发布的 6 个应用的 API 文档，含已下线的 Carrier Fabric 存档
-- get_field_schema 只返回字段子树，避免整份 schema 撑爆上下文
-- 每个端点附最多 10 个代码示例与响应样例，5 种语言
-- 每周自动检查 developer.ui.com 并自动发布新 API 版本
+- 10 个查询工具：端点搜索、schema 下钻到单字段子树、多语言示例
+- 覆盖 6 个 UniFi 应用 API 文档，含上游已删除的 Carrier Fabric 存档
+- 只读、无凭据、无需 API key，文档随包内置
+- 每周自动检查 developer.ui.com 并发布新 API 版本
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端直接查询 UniFi API 的端点与参数
-- 编写调用 UniFi API 的代码时查找请求示例
-- 查阅已不再官方发布的 Carrier Fabric API 文档
-- 与控制实际设备的 UniFi control-plane MCP server 配合使用
+- 让 Claude 等 agent 直接查询 UniFi API 用法并生成集成代码
+- 编写自动化脚本时查找 UniFi 端点 schema 与示例
+- 查阅已下线的 Carrier Fabric API 文档
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0cf838c6db2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `423181ef8c8d` · [字段定义](../../DATASET.md)*

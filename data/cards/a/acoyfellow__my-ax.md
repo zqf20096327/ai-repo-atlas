@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/acoyfellow/my-ax) · 个人维护
 
-**自托管在 Cloudflare 的个人 AI Agent 运行环境**
+**单人自托管的个人 AI Agent 运行环境（部署于 Cloudflare）**
 
-作者自用的单租户个人 AI 环境，部署于 Cloudflare（Workers、D1、KV、R2、Durable Objects、Containers、Access）。Agent 可在持久沙箱容器执行命令、通过出站伴侣程序操控个人机器、用 Browser Rendering 访问公网页面、生成沙箱化 Svelte 制品与 PWA。支持多模型路由、WebRTC 全双工语音、最多 1000 个子任务的并行委托、MCP 客户端与服务端接入、定时任务与人工审批。README 明确声明非面向他人的成品，无引导向导与兼容性承诺。
+作者自用的个人 AI 操作环境，部署在 Cloudflare（Workers、Durable Objects、D1、KV、R2、Workers AI、Browser Rendering）之上，以 Cloudflare Access 为唯一信任边界。Agent 可在多种表面执行动作：零容器 Spore 单元、常驻 Personal Apps、持久 Linux 沙箱（快照至 R2）、经出站配对的真实机器、Canvas 组件与公共网页浏览。提供 WebRTC 全双工语音、24/7 自主任务（Autonomous Missions）、带预算与验证回执的子 Agent 委派、90 天运行追踪查询（brain_query），以及 SIGKILL 级停止按钮。README 明确声明非通用产品、无 onboarding、无多租户与向后兼容承诺。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Agent 在持久 Linux 容器与出站配对机器上执行命令并快照到 R2
-- 跨 Anthropic/OpenAI/Google/Workers AI 目录的模型路由与 WebRTC 语音模式
-- 每次运行产生可检查的 receipt，停止按钮以 SIGKILL 终止容器进程组
-- 通过 Streamable HTTP MCP 对外暴露自身，支持 MCP 客户端接入
+- 以 Cloudflare Access 为唯一信任边界，个人机器零入站端口
+- 多种 Agent 执行表面：Spores、Personal Apps、持久沙箱、配对真实机器
+- WebRTC 全双工语音与 24/7 自主 Mission（预算/tick 上限、二值验证门）
+- 每次运行生成回执，brain_query 可查 90 天速度/成本/工具/错误
 
 ## 适用场景
 
-- 在 Cloudflare 上自托管一个可操作个人机器的 AI Agent
-- 让 Agent 在沙箱中写文件、跑命令并留审计记录
-- 通过语音对话并委托 Agent 执行后台任务
+- 自托管一个围绕个人设备与习惯构建的 AI Agent 环境
+- 让 Agent 在沙箱和配对机器上写文件、跑命令并留审计回执
+- 通过语音对话或异步 Mission 让 Agent 自主执行任务后回来查看结果
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: > My AX is a one-person personal AI operating environment on Cloudflare — built around my own machines, habits, tast
-> L21: - **Voice-first or async — never babysitting a spinner.** Talk full-duplex over WebRTC (`GPT Live 1.2`, `GPT Realti
-> L49: |**Cloudflare Agents SDK**|Durable identity, WebSockets, alarms/schedules, MCP connections, RPC, child runs|
+> L19: - **One identity owns everything.** Cloudflare Access is the sole trust boundary — browser sessions, **Managed OAut
+> L40: - **Frontier + Workers AI catalog.** Routes across Anthropic (`Opus/Sonnet 5.6`, `Opus/Sonnet/Haiku 5.5`, `Fable 5.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2e30fad62079` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `345636efacfd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PotionUI/PotionUI) · [官网](https://potionui.com) · 个人维护
 
-**自托管多用户 AI 生成工作室：单 GPU 上生成图像/视频/音乐**
+**自托管 GPU 图像/视频/音乐生成工作室，多用户共享**
 
-在自有 NVIDIA GPU 上运行的开源自托管应用，提供图像、视频与音乐的生成和编辑，支持 SDXL、Flux、Wan、LTX、Qwen-Image、MiniMax、YuE2、TRELLIS.2 等模型家族。面向需要把生成能力分享给团队或家庭的用户：每个成员拥有独立登录、预设与用量限制，并提供管理面板、历史库、Video Director 分段编排与提示词工具。不内置节点图编辑器；模型权重不随分发，按需下载并受各自许可约束。当前为 Beta 0.4.0，提供 Linux/Windows 源码脚本与 Docker 两种部署途径。
+自托管在自有 NVIDIA GPU 上的生成工作室：一个界面运行图像（SDXL、Flux、Qwen-Image、Krea-2）、视频（Wan、LTX、MiniMax-H3）、音乐（MiniMax-Music3、YuE2）与 3D 等模型家族，表单化操作而非节点图，渲染实时预览。面向需要共享 GPU 的团队或家庭：每个用户有独立登录、预设与限额，配管理面板。通过 MCP 令牌可由 Claude Desktop 等客户端驱动。模型权重不随软件分发，按需下载且各有许可。当前为 beta 版，支持 Linux/Windows，可用 Docker 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单机承载图像/视频/音乐/3D 多类模型，多用户账户与每用户限制
-- 通过 MCP 令牌让 Claude Desktop 等 MCP 客户端驱动实例，写操作需人工批准
-- Video Director 以分段链式镜头组合视频，替代单一长提示
-- ComfyUI 工作流可导入为预设表单
+- 多用户账号体系：per-user 登录、预设、模型访问与限额
+- 通过 MCP 令牌由 Claude Desktop 等客户端驱动，写操作需用户批准
+- Video Director 分段编排镜头；ComfyUI 工作流可导入为预设
+- 生成历史带完整参数存档，支持标签、搜索与集合管理
 
 ## 适用场景
 
-- 给团队或家庭成员各自账号，共享一台 GPU 的生成能力
-- 在本地生成图像、视频与音乐并统一管理历史与预设
-- 通过 MCP 客户端以对话方式操作自己的生成实例
+- 团队或家庭共用一块 GPU 跑多种生成模型
+- 用 MCP 客户端把生成交给 agent 自动化操作
+- 不用节点图，直接选模型出图、做视频和音乐
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L46: PotionUI is a self-hosted app for generating images, video and music with your own GPU, built to be shared: every p
 > L21: Run Krea-2, Anima, SDXL, Flux, Wan, LTX, Qwen-Image, MiniMax and YuE2 on one box — then give your team, your househ
+> L46: PotionUI is a self-hosted app for generating images, video and music with your own GPU, built to be shared: every p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `27bb74cc24bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1f95bc6022ce` · [字段定义](../../DATASET.md)*

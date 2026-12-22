@@ -2,9 +2,9 @@
 
 ⭐ 92 · Go · 推送 2026-12-21 · [GitHub](https://github.com/VQLite/VQLite) · 组织维护 · 中文 README
 
-**轻量向量相似搜索引擎：为文档级向量检索提供 RESTful/gRPC 服务**
+**给开发者的轻量向量相似度搜索引擎，文档级管理向量**
 
-基于 Google ScaNN 构建的向量相似搜索引擎，以文档为管理维度、支持一个文档对应多个向量，并可内置存储元数据而不依赖 MySQL/Redis 等额外存储。提供 RESTful API、gRPC API 与 Python SDK（含自动重试、重连与输入校验）。README 说明动机是现有向量引擎通常需要 Kubernetes 多副本集群、资源开销大，VQLite 面向需要简单部署的场景。运行要求 Linux 或 macOS 与 Golang，提供源码编译与 Docker 两种部署方式，推荐 Docker。
+基于 Google ScaNN 的向量相似度搜索引擎，以文档为管理维度、支持一文档多向量及内嵌元数据存储，无需额外依赖 MySQL/Redis 等存储。提供 RESTful 与 gRPC API、HTTP/gRPC 双协议 Python SDK（含自动重连与输入校验），支持 mmap 读取排序向量以降低索引内存占用。要求 Linux/macOS 与 Golang，提供源码编译与 Docker 两种部署方式，配置经 vqlite.yaml 或 VQLITE_ 前缀环境变量。Benchmark 在 1300 万向量规模下给出 AWS 多机型 QPS 数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以文档为维度管理数据，单文档支持多向量
-- 内置元数据存储，无需依赖 MySQL/Redis 等外部存储
-- 提供 RESTful API、gRPC API 与 Python SDK（HTTP 与 gRPC）
+- 以文档为维度的向量管理，一文档多向量并内嵌元数据存储
+- RESTful API、gRPC API 与 HTTP/gRPC Python SDK
 - 核心检索基于 Google ScaNN
+- enableMmap 可减少约 75% 索引内存占用
 
 ## 适用场景
 
-- 为应用搭建轻量级向量相似检索服务
-- 文档包含多个向量且需统一管理元数据的场景
-- 无 Kubernetes 集群环境下部署向量检索
+- 为文本/图像 embedding 搭建自托管的相似度检索服务
+- 以文档为单位管理多条向量及元数据的场景
+- 资源有限、无需 Kubernetes 集群的单机向量检索部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: VQLite is a lightweight and simple vector similarity search engine based on Google ScaNN. VQLite provides a simple R
-> L9: Commonly used vector similarity search engines (such as Milvus, Qdrant, Vearch) are managed by vector dimensions and
-> L45: We provide two ways to use it, compiling from source code and using Docker. We recommend using the Docker.
+> L22: - [x] RESTful API
+> L24: - [x] Python SDK (HTTP & gRPC)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4a1913caaef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2e63fa4743e2` · [字段定义](../../DATASET.md)*

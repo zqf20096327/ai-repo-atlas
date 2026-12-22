@@ -1,10 +1,10 @@
 # BareNative/WebFront
 
-⭐ 55 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
+⭐ 55 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护
 
-**C++23 的 header-only GUI 库：TypeScript/React 界面运行于原生窗口或浏览器**
+**面向 C++23 的 header-only UI 框架，支持 agent 经 MCP 构建 UI**
 
-面向 C++ 开发者的 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 编写，最终嵌入为单一可执行文件，可运行在桌面原生窗口、系统浏览器或无头/嵌入式设备上，无需 Node.js 或 npm。引擎保持自有 GPU 线程与帧率，页面与场景间经二进制 WebSocket 桥传递类型化数据。内置 wf 开发者环境负责构建、类型检查、Jasmine 测试与依赖锁定，并经 MCP 提供 agent 工作流：创建、预览、检查、测试、嵌入。平台覆盖 Windows/macOS/Linux/iOS/Android/Jetson，各平台验证范围不同。
+一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 等浏览器兼容包编写，编译为单一可执行文件；桌面显示原生窗口（WebView2/WKWebView/WebKitGTK，可选 CEF），无 GPU 引擎或嵌入式场景可经浏览器运行。不用 Node.js/npm，依赖版本锁定并嵌入。开发环境提供 wf 工具、类型检查、Jasmine 测试，并通过 MCP 暴露给编码 agent，使其可创建、预览、测试并嵌入界面。
 
 ## 筛选速览
 
@@ -14,32 +14,33 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Header-only C++23 库，无需 Node.js/npm，成品嵌入单一可执行文件
-- 经 MCP 的工作流：coding agent 可创建、预览、类型检查、测试并嵌入 UI
-- 原生 GPU 渲染与二进制 WebSocket 桥（无 JSON/base64 转换）
-- 支持 Windows/macOS/Linux/iOS/Android/Linux ARM64/NVIDIA Jetson 目标
+- header-only C++23 库，无需 Node.js/npm，产物为单个可执行文件
+- 通过 MCP 让编码 agent 创建、预览、测试并嵌入 UI
+- Vulkan/Metal 场景与网页界面同窗口共存，像素不经桥传输
+- 二进制 WebSocket 桥直接传输类型化数据，无需 JSON/base64
 
 ## 适用场景
 
-- 给现有 C++ 程序（含 CUDA/SIMD 工作负载）加现代化界面
-- 为嵌入式与无头设备构建浏览器访问的界面
-- 用 coding agent 以自然语言描述并生成 React UI
+- 给现有 C++ 软件加现代响应式界面
+- 让编码 agent 通过一句话描述生成并预览 UI
+- 为嵌入式和无头设备经浏览器提供界面
+- 在应用窗口内原生渲染 Vulkan/Metal 场景
 
 ## 场景标签
 
- · 领域:开发工具/GUI 框架
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L60: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
-> L48: Coding agents already know TypeScript, CSS and React. WebFront gives them the rest of the loop through MCP: create,
-> L94: Designed to follow standard C++ across platforms, the core uses standard facilities and a replaceable networking pr
+> L49: Coding agents already know TypeScript, CSS and React. WebFront gives them the rest of the loop through MCP: create,
+> L61: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
+> L63: Your application can open its own development environment with `app.bootstrap("developer")`. In that window, `wf` b
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b99dd9773c29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `33a8c02ded12` · [字段定义](../../DATASET.md)*

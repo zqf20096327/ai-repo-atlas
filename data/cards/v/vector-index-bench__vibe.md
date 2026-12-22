@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
-**面向研究者的向量索引 ANN 基准测试框架，用现代嵌入数据集评测算法**
+**面向研究者的向量索引 ANN 检索基准测试框架**
 
-VIBE 是一个可扩展的近似最近邻搜索（ANN）基准：基于 in-distribution 与 out-of-distribution 两类嵌入数据集（文本/图像/Text-to-Image/多向量/Attention），对 30 余种向量索引算法做算法级对比，支持 8-bit 整数与二进制量化数据集、GPU 算法、Slurm 与 NUMA 的 HPC 环境。基准流程围绕 Apptainer/Singularity 容器构建各算法镜像，用 run.py 运行、export/plot 脚本出图，结果发布在配套网站。明确说明不针对向量数据库或云服务做基准。
+VIBE 是一个可扩展的近似最近邻搜索（向量索引）基准测试框架，基于现代 embedding 数据集对比多种 ANN 算法实现，每类算法选代表性实现。测试范围明确排除向量数据库与云服务。支持 8 位整数与二进制量化数据集、GPU 算法、HPC 环境（Slurm/NUMA），提供 11 个同分布与 8 个分布外数据集、约 30 种算法模块，通过 Singularity/Apptainer 容器构建各算法镜像，run.py 运行基准，附带结果导出与绘图（含雷达图）脚本，结果发布在配套网站上。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ VIBE 是一个可扩展的近似最近邻搜索（ANN）基准：基于 in-distr
 
 ## 能力要点
 
-- 30+ 种 ANN 算法在统一框架下的算法级基准对比
-- 支持 8-bit 整数与二进制量化数据集评测
-- 支持 Slurm/NUMA 的 HPC 环境与 GPU 算法
-- 内置 19 个 in/OOD 嵌入数据集，可自建新数据集与新方法接入
+- 覆盖约 30 个 ANN 算法实现的基准对比，支持 graph/clustering/tree/hashing/quantization 标签过滤
+- 提供 19 个现代 embedding 数据集（含同分布、分布外、多向量与注意力场景）
+- 支持 Slurm 与 NUMA 的 HPC 环境运行，及 NVIDIA GPU 算法
+- 提供新增算法与新增数据集的扩展接口
 
 ## 适用场景
 
-- 为我的向量索引算法跑一套可复现的召回/性能基准
-- 在 HPC 集群上批量评测多种 ANN 方法并出可视化图表
-- 了解图方法、量化方法等各类 ANN 算法在嵌入检索任务上的表现
+- 评测自己的向量索引算法并与现有实现对比
+- 在 HPC 集群上批量复现向量检索基准结果
+- 为 benchmark 添加新数据集或新方法
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ VIBE 是一个可扩展的近似最近邻搜索（ANN）基准：基于 in-distr
 
 > L3:  Vector Index Benchmark for Embeddings (VIBE) is an extensible benchmark for approximate nearest neighbor search met
 > L20: VIBE compares approximate nearest neighbor search algorithms, typically with one representative high-performing imp
-> L127: - `--tags tag [tag ...]`: Run the benchmark only for algorithms that have all of the given tags (`graph`, `cluster
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6fd90dba59ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3b6e388b2939` · [字段定义](../../DATASET.md)*

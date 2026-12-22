@@ -2,9 +2,9 @@
 
 ⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
 
-**把重复 AI 工作固化为可检查、可验证的工作流文件的引擎**
+**把重复的 AI 工作保存为可检查、可运行、可验证的 .nika 文件**
 
-Nika 将重复性 AI 工作写成 .nika 工作流文件：先由确定性编译器从自然语言生成，运行前用 nika check 静态检查用途、模型与工具、权限和成本上限（不调用模型），支持 lethal trifecta 风险拦截、人工审批门、预算拒绝启动；运行时可选本地或 API 模型，运行后生成哈希链记录并可用 nika trace verify 校验、可签名。提供 Rust 单二进制 CLI/TUI、TypeScript SDK 与 nika serve，Apache-2.0，限制包括仅作用于启动目录、Windows 需 WSL2。
+Nika 将用户口述的重复性 AI 任务编译为可读的 .nika 工作流文件。运行前 nika check 静态检查工作流的行为、模型/工具使用与成本上限，并在检测到私读+不可信入口+外发的三重组合时要求人工确认；运行时可选择本地模型或 API 提供商；每次运行留下哈希链记录，可用 nika trace verify 校验。Rust 单二进制提供 CLI/TUI，另有 TypeScript SDK；仅工作目录内生效，Windows 需 WSL2。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Nika 将重复性 AI 工作写成 .nika 工作流文件：先由确定性编译�
 
 ## 能力要点
 
-- 运行前静态检查：权限、工具、成本上限，不调用模型
-- lethal trifecta（私读+不可信入+外发）拦截并要求人工门
-- 每次运行生成哈希链记录，trace verify 可逐行校验
-- 单一 Rust 二进制 + TypeScript SDK，本地优先
+- 运行前静态检查：行为、许可范围与成本预估，不调用模型
+- lethal trifecta 检测与人工确认门（human gate）
+- 每次运行生成哈希链记录并支持签名与验证
+- 支持本地引擎（Ollama、llama.cpp、LM Studio、vLLM）与 API 提供商
 
 ## 适用场景
 
-- 把每周例会提取行动项这类重复 AI 任务保存成工作流文件
-- 在企业环境中限制工作流读取私有数据与外发行为的组合
-- 用本地模型（如 Ollama）运行工作流，数据不出机器
-- CI 中以预算上限和人工审批门控制自动化流程
+- 把每周重复的会议纪要提取等 AI 任务固化成文件保存与复用
+- 在本地模型上运行工作流，数据不出机器
+- CI 中对含外发步骤的 AI 工作流强制人工审批
+- 运行后审计 AI 工作流实际做了什么
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Nika 将重复性 AI 工作写成 .nika 工作流文件：先由确定性编译�
 
 ## 证据(README 行号)
 
-> L35: tamper-evident record you can verify. One Rust binary with a terminal
-> L296: `/intelligence` changes it. Other API providers and local engines
-> L297: (Ollama, llama.cpp, LM Studio, vLLM) work too: `nika catalog` lists them.
+> L26: Nika turns repeatable AI work into a small file you keep. Say what you
+> L33: person first. You run it when you decide, with the model you choose, on
+> L36: Session and a command line, plus a TypeScript SDK for your applications;
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `16bd91a25ebc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64120595d959` · [字段定义](../../DATASET.md)*

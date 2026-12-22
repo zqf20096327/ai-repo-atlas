@@ -2,9 +2,9 @@
 
 ⭐ 174 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
 
-**四平台按住说话的听写应用：本地或云端识别并可选 AI 润色**
+**给四平台用户的按键说话语音打字与听写工具**
 
-面向 Windows/Linux/macOS/Android 的按住说话听写工具：按住全局热键录音，通过云服务或本机模型完成语音识别，可选 LLM 清理文本后粘贴到焦点应用。支持个人词典、替换规则、场景化润色、最长两小时的长录音与 SRT 导出；Android 手机可独立使用或经 Noise XX 端到端加密配对作为电脑的麦克风与键盘。提供脚本安装、多种安装包、无头命令行与自托管识别部署。
+跨 Windows/Linux/macOS/Android 的按键说话听写应用：按住热键录音，经云端或本机模型识别，可用 LLM 清理文本后粘贴到焦点应用。支持个人词典、替换规则、场景化润色、语音改写、最长两小时长录音导出 SRT；Android 手机可独立工作或经端到端加密配对作为电脑的麦克风与键盘。提供一键安装脚本、安装包、无头命令行与本地 OpenAI 兼容识别服务；源码构建需 Rust、Node 22/pnpm 9 与 cmake。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 云识别（OpenAI/Groq/国内多家等）与本地识别（Qwen3-ASR、SenseVoice、Paraformer、MedASR）
-- LLM 文本润色、语音编辑（选中文本后口述改写）与场景联动
-- 手机与电脑 QR/6 位码配对，Noise XX 握手端到端加密
-- OpenAI 兼容的本地识别服务与 Linux 服务器 vLLM+Qwen3-ASR 一键自托管部署
+- 云端与本地双路径识别：Qwen3-ASR、SenseVoice、Paraformer、MedASR 本地模型
+- LLM 清理润色支持多家云服务及本地 Ollama，含词典、规则与场景机制
+- 手机经 Noise XX 端到端加密配对作电脑麦克风/键盘，或独立听写
+- 提供本地 /v1/audio/transcriptions 服务与 NVIDIA GPU vLLM 自托管部署脚本
 
 ## 适用场景
 
-- 在各应用中按热键口述输入文字，替代打字
-- 录制会议/课程长录音并导出字幕或摘要
-- 用手机当电脑的麦克风与键盘，或在手机上独立听写
+- 按住热键在任何输入框口述文字
+- 会议/课程长录音转写并导出字幕
+- 医疗英语听写使用 MedASR 本地模型
+- 手机当电脑的无线麦克风和键盘
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: Voltip is a dictation app for Windows, Linux, macOS and Android. On the computer it records while
-> L39:  Speech, Tencent Cloud, iFlytek, Baidu and StepFun can also recognise while you speak. On-device:
-> L47: - Clean-up by an LLM (OpenAI, Groq, Google AI Studio, xAI Grok, Mistral AI, SiliconFlow, Alibaba
+> L40:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
+> L61: - Phone as microphone and keyboard: pair an Android phone by QR code or a 6-digit code. Hold to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `a9a2e9c370cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0557d5775a4e` · [字段定义](../../DATASET.md)*

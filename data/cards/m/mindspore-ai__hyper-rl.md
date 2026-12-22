@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mindspore-ai/hyper-rl) · 组织维护 · 中文 README
 
-**面向 LLM 与工具使用 agent 的强化学习训练框架**
+**面向 LLM 与工具型 agent 的强化学习训练框架**
 
-Hyper-RL 是一个用于大语言模型和工具使用 agent 的强化学习框架：HyperParallel 负责并行训练，vLLM 负责采样，框架将任务、轨迹、学习与策略发布串联为显式的采样-发布循环。支持 GRPO、GSPO、PPO 等算法，提供 OPD/MOPD 蒸馏路由与任务 RL 联合优化；训练流程由 SyncTrainer 组织采样、学习、权重发布、评估与恢复。面向 Ascend（ARM64/NPU）环境设计，通过 git clone 源码并在运行时镜像内以 torchrun 启动；多模态与多节点训练尚在规划中。
+Hyper-RL 是运行于 Ascend 超节点的强化学习框架，用于大语言模型与工具使用型 agent 的训练：HyperParallel 负责并行训练，vLLM 负责采样，框架本身串联任务、轨迹、学习与策略发布。训练流程由 SyncTrainer 组织采样、学习、权重发布、评估与恢复，同步训练无需 Ray。算法（优势估计与策略损失）可注册扩展，任务、工具与奖励用 Python 定义。要求 Linux ARM64 / Ascend 运行时，MoE 目前仅支持同址 GRPO，多模态与多节点训练尚未支持。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Hyper-RL 是一个用于大语言模型和工具使用 agent 的强化学习框�
 
 ## 能力要点
 
-- 支持 GRPO、GSPO、PPO 与单节点异步 GRPO 训练算法
-- HyperParallel 并行训练 + vLLM 采样的最小依赖组合，同步训练无需 Ray
-- 面向 Ascend 设计：FSDP/TP/EP 组合、NPU IPC 或 HCCL 权重发布与流式权重同步
-- 任务、工具与奖励以 Python 定义，算法与编排解耦支持注册扩展
+- 支持 GRPO、GSPO、PPO 及单节点异步 GRPO 训练算法
+- 同步训练由 HyperParallel 编排、vLLM 采样，无需 Ray
+- 内置 Codex / DeepSeek harness，可在真实逐次调用轨迹上执行 episode GRPO
+- 保留生成 token、logprobs 与动作掩码，避免重分词导致策略偏移
 
 ## 适用场景
 
-- 在 Ascend 环境下对 Qwen3 系列模型做 GRPO/PG 强化学习训练
-- 训练使用工具的 agent（如 Search-R1、SWE-Smith 仓库 agent）
-- 基于真实调用轨迹对 Codex/DeepSeek harness 执行 episode GRPO
-- 用 OPD/MOPD 做教师蒸馏或蒸馏与任务 RL 联合优化
+- 在 Ascend NPU 上对 Qwen3 系列模型做数学/代码任务 RL 训练
+- 训练使用搜索、代码执行等工具的多轮 agent
+- 基于 GSM8K 示例自定义奖励函数与任务扩展
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Hyper-RL 是一个用于大语言模型和工具使用 agent 的强化学习框�
 
 ## 证据(README 行号)
 
-> L10: Hyper-RL is a reinforcement learning framework for large language models and tool-using agents. HyperParallel provi
-> L21: - **Minimal stack:** HyperParallel handles training and parallelism; vLLM handles sampling. Synchronous training us
-> L60: Clone the standalone repository and use a compatible Linux ARM64 / Ascend runtime. The pinned HyperParallel wheel i
+> L9: Hyper-RL is a reinforcement learning framework for large language models and tool-using agents. HyperParallel provid
+> L59: Clone the standalone repository and use a compatible Linux ARM64 / Ascend runtime. The pinned HyperParallel wheel i
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `be57df90f153` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d709a1593b5b` · [字段定义](../../DATASET.md)*

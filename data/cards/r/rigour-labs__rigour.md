@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
 
-**给编码 Agent 提供团队评审经验简报的代码评审工具**
+**给编码 Agent 注入团队评审记忆的 CLI：修复变教训防重犯**
 
-以 CLI、Git hook、MCP 工具与 GitHub Actions 形式提供的工具：编辑前向 Claude Code/Cursor/Codex 等客户端提供含出处（AGENTS.md、PR 编号）的简报，推送前运行仓库检查，PR 评审给出 findings，评审意见可由人确认后沉淀为团队 lesson，存于自建 PostgreSQL（只存 lessons/decisions 不存代码）。内置检查本地运行无需模型 key，模型评审可选用自选 provider。npm 安装，MIT 许可。
+以 CLI 形式运行的团队编码记忆工具：读取历史修复、评审记录与团队书面规则，在编码 Agent 编辑文件前生成带出处的简报（brief），push 前对分支做检查，可将修复提交转化为可复用的检查教训，并通过自托管 Postgres 数据库在团队间共享教训。内置检查在本地运行，无需模型或 API key；可选接入模型评审者。通过 npm 分发，需 Node.js 22.13+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 编辑前简报：规则与历史评审 lesson 均带出处（AGENTS.md、PR #12）
-- lesson 晋升需人工确认，不做自动提升
-- 团队 lesson 通过自托管 PostgreSQL 共享，不存代码
-- 内置检查本地运行无需模型 key，可自选模型评审 provider
+- 编辑前简报：为待改文件生成带来源的提示（规则/教训/历史修复）
+- push 前检查：与目标分支对比并运行类型检查与相关测试
+- learn 命令将修复提交转化为教训，指向同类问题代码
+- 经自托管数据库共享团队教训，代码不出本地
 
 ## 适用场景
 
-- 让 coding agent 编辑前了解团队此前的评审约定
-- push 前运行仓库检查拦截问题
-- 在 GitHub Actions 中自动评审每个 PR
-- 团队跨克隆共享经人工确认的评审 lesson
+- 避免团队第二次犯同一 bug
+- 让 Claude Code/Cursor/Codex 编辑前了解团队规则
+- push 前拦截可证明的错误与真实凭证泄漏
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`Agent 记忆` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Rigour briefs your coding agent before it edits, using your team's own review history.**
-> L17: Works with Claude Code, Cursor and Codex: Claude Code is briefed automatically before each file's first edit; Curso
+> L17: **Rigour briefs your coding agent before it edits, using your team's own review history.** It reads your fixes,
+> L83: - **Claude Code:** briefed automatically before the first edit to each file.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e4739293ee84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9d0f443ded05` · [字段定义](../../DATASET.md)*

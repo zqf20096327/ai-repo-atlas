@@ -2,9 +2,9 @@
 
 ⭐ 52 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
 
-**为 Claude Code/Codex 提供 Skill 集合与开发流水线**
+**为 Claude Code 与 Codex 用户提供可复用 Skill 集合与开发流水线**
 
-遵循 Agent Skills 开放标准的可复用 Skill 集合与工程化流水线：`skills/alpha` 提供 17 个生产 Skill（自动测试、多 Agent 协作、Prompt 优化、科研绘图、Git 操作等），并配套安装器、执行内核 `bensz-skill-kernel`（任务阶段管理、检查、证据记录、事件账本、执行重放）与签名发行身份库 `bensz-skill-identity`（Ed25519 签名、信任策略、严格安装）。安装后 Skill 复制到 `~/.codex/skills/` 与 `~/.claude/skills/`，Kernel 要求 Python 3.11+，依赖仅 PyYAML。
+面向 Claude Code 与 Codex 宿主的 Agent Skill 工程化项目，由三部分组成：17 个可直接安装的生产 Skill（测试、多 Agent 协作、Prompt 优化、科研绘图、Git 操作等）、串起开发→测试→文档→安装→反馈的流水线，以及执行内核 bsk（任务阶段管理、自动检查、证据记录、事件账本、执行重放）。配套 BSI 提供 Ed25519 签名发行与严格安装。安装器支持远程 bootstrap 与本地 git clone 两种途径，Kernel 仅依赖 PyYAML。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 17 个生产 Skill 覆盖测试、协作、Prompt、绘图与 Git 流程
-- bensz-skill-kernel 提供任务阶段管理、检查、证据与执行重放
-- bensz-skill-identity 支持 Ed25519 签名发行与严格安装
-- 安装器支持远程引导安装与静默增量更新
+- 17 个生产 Skill 覆盖测试、协作、绘图、Git 与治理方向
+- bsk 内核提供任务阶段管理、检查、证据记录与执行重放
+- BSI 提供 Ed25519 签名发行、文件验证与精确依赖锁定
+- 支持远程 bootstrap（Python 3.8+）与本地安装（3.11+）两种途径
 
 ## 适用场景
 
-- 给 Codex/Claude Code 会话批量安装可复用 Skill
-- 追踪 Agent 任务执行中哪一步出错、是否遗漏步骤
-- 为 Skill 建立签名发行与文件级验证的信任机制
+- 为 Claude Code/Codex 安装一套现成的通用 Skill
+- 把多个 Skill 的开发、测试和发布流程规范化
+- 对 Agent 任务执行过程做检查、审计和重放
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: 一套遵循 Agent Skills 开放标准 的可复用 Skill 集合、开发流水线，以及帮助检查和追踪 Skill 执行过程的工具。
 > L14: Bensz Agent Skills 项目把 Skill 的创建、测试、文档、安装与发布连成可复用的工程流程；更进一步，执行内核`bensz-skill-kernel`（简称BSK）尝试回答：当 Skill 成为 Agent 系统
-> L55: 安装器默认把 Skill 复制到 `~/.codex/skills/` 和 `~/.claude/skills/`；只安装某个 Skill 可追加 `--skill git-commit`。`skills/beta/` 仅在显式传
-> L241: - Agent Skills 文件格式遵循开放标准；实际触发能力取决于宿主对 Skill 目录的支持。
+> L22: - **可直接使用的通用 Skills**：覆盖自动测试、多 Agent 协作、并行工作区、Prompt 优化、科研绘图、Git 操作、安装、文档和缺陷反馈。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `65b81a64b4a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c8b70e4e88d1` · [字段定义](../../DATASET.md)*

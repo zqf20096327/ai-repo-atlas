@@ -2,15 +2,15 @@
 
 ⭐ 94 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
-**LLM 生成能力盲评案例集：同题对比不同 Agent 产出**
+**LLM 生成力盲评榜单：同一提示词、不同 Agent 并排对比**
 
-NAGI STUDIO 维护的 LLM 测评案例集：以 6 个固定提示词（cases.json）为题，要求各「模型 × Harness × 思考配额」组合逐字使用提示词、一次生成不许返工，产出可运行作品（单文件 HTML、SVG、React/Three.js 项目等）并以匿名 Arena 盲评投票，按 Bradley-Terry 评分生成社区榜单。本仓库是站点数据源，贡献者通过添加 outputs/ 产出文件与 models/*.json 登记文件提交 PR，CI 自动校验；站点与投票后端源码在私有仓库。
+NAGI STUDIO 维护的 LLM 测评案例集，以「模型 × Harness × 思考配额」组合为一个 Agent 测评单位：六道固定提示词案例（单文件 HTML、SVG、React 3D、JS 智能体对战等）要求逐字使用、一次生成、不许返工，产出可运行工件在站点 bench.nagi.fun 匿名盲评，按 Bradley-Terry 评分生成社区榜单。贡献者不改代码，只需按目录放产出文件并登记 models/*.json，CI 自动校验；站点源码私有，本仓库是数据源。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ NAGI STUDIO 维护的 LLM 测评案例集：以 6 个固定提示词（cases.jso
 
 ## 能力要点
 
-- 6 个固定提示词案例，产出含单文件 HTML、SVG、React 项目等可运行工件
-- Arena 匿名盲评 + Bradley-Terry 评分榜单，Turnstile 防刷
-- 测评单位为 Agent = 模型 × Harness × 思考配额，禁用插件/skill/MCP 保证可比性
-- 贡献无需改代码：outputs/ 目录加产出 + models/*.json 登记，bun 脚本校验
+- 六道固定提示词案例，产出为可运行工件（HTML/SVG/React 项目）
+- 以模型 × Harness × 思考配额为 Agent 单位，已测上百个组合
+- Arena 匿名盲评 + Bradley-Terry 评分社区榜单，Turnstile 防刷
+- 贡献流程只需添加产出文件与 JSON 登记，CI 自动校验
 
 ## 适用场景
 
-- 查看上百个模型×Harness 组合在同题下的生成作品
-- 为自己的模型/Harness 提交产出参与社区盲评榜单
-- 作为 AI Agent 参照 AGENTS.md 补充空缺案例
+- 对比不同模型与编码工具组合在同一定义型任务上的生成结果
+- 参与社区盲评投票并查看排名榜单
+- 为自己使用的模型/Harness 组合补充缺失案例产出
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ NAGI STUDIO 维护的 LLM 测评案例集：以 6 个固定提示词（cases.jso
 ## 证据(README 行号)
 
 > L6: NAGI STUDIO 的 LLM 测评案例集：把「模型 × Harness × 思考配额」组合放进同一道题，并排对比它们交出的可运行作品，再交给大家匿名盲评。
-> L64: - **Arena 盲评（默认）**：每个案例随机抽两份产出匿名对战，选 A / B / 都不好，投完票才揭晓身份。
+> L66: - **社区榜单**：投满 3 票后解锁，按 Bradley-Terry 评分排名（与 LMSYS Chatbot Arena 同思路），「都不好」单独计入双败。投票汇入全站众包数据，有 Turnstile 防刷。
 > L70: > 模型只是权重，套上运行环境才成为一个能干活的智能体（Agent）。**本仓库的测评单位就是一个 Agent。**
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `77b7d3a2f92d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b28491adf32b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
-**对比强化学习研究实现的 PyTorch 库：训练目标可达策略**
+**对比强化学习研究线的 PyTorch 训练器实现**
 
-lucidrains 维护的 Contrastive RL 系列研究的 PyTorch 训练器实现，跟随 Eysenbach et al. 2022 起的目标条件强化学习研究线。提供 ContrastiveRLTrainer 训练器与多个扩展模块：multi-horizon discount 条件化、C-Slerp 正交转移 critic、双曲空间 H-Bisect 路径规划、ChronoSRL 时间距离正则化、基于存活预测的安全 CRL。附 CartPole、LunarLander、迷宫导航、立体视觉公寓导航及 phone-SLAM real2sim2real 等训练脚本。面向 RL 研究者，以 pip 包分发，依赖 PyTorch。
+lucidrains 维护的对比强化学习（Contrastive RL）PyTorch 实现，面向跟踪 Eysenbach 等人 2022 年起的自监督目标条件 RL 研究线，在该设置下 RL 与 SSL 算法合为一体。包内提供 ContrastiveRLTrainer 训练器及多种扩展模块：折扣条件化的多时间尺度（Geometric Horizon Models）、Cayley 参数化正交转移 critic（C-Slerp）、双曲嵌入路径规划（H-Bisect）、时间距离正则化与基于存活预测的安全 CRL。附带 cartpole、lunar 等训练脚本，以及立体视觉导航与 phone-SLAM real2sim2real 实验配置。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ lucidrains 维护的 Contrastive RL 系列研究的 PyTorch 训练器实现，�
 
 ## 能力要点
 
-- 提供 multi-horizon discount 条件化（Geometric Horizon Models）
-- C-Slerp 正交转移 critic 与 H-Bisect 双曲路径规划
-- 安全 CRL：基于 Gymnasium success 信号的存活预测器
-- phone-SLAM real2sim2real 导航流程（VGGT + TTT）
+- 提供 ContrastiveRLTrainer 及多时间尺度折扣条件化（Geometric Horizon Models）
+- Cayley 参数化正交转移 critic（C-Slerp）与双曲中点规划（H-Bisect）扩展
+- 基于 Gymnasium 存活信号的安全 CRL 与 InfoNCE 质量加权选项
+- 附 phone-SLAM 管线：VGGT+TTT 生成布局用于 real2sim2real 导航
 
 ## 适用场景
 
-- 复现与跟进对比强化学习方向的论文结果
-- 在 CartPole/LunarLander/迷宫环境中做目标可达训练实验
-- 研究双曲表示与正交转移等表征设计对 RL 的影响
-- 搭建视觉导航的 sim2real 实验流程
+- 在 Gymnasium 环境（cartpole/lunar）复现目标条件自监督 RL 实验
+- 研究多时间尺度、正交转移或双曲嵌入下的 RL 表示学习
+- 搭建仅凭视觉的模拟到真实机器人导航实验
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ lucidrains 维护的 Contrastive RL 系列研究的 PyTorch 训练器实现，�
 
 > L5: For following a new line of research that started in 2022 from Eysenbach et al.
 > L21: from contrastive_rl_pytorch import ContrastiveRLTrainer
-> L75: Following Li et al., attach a survival predictor $Z_\psi$ trained from Gymnasium's `info['success']` / `info['is_su
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d54b0a19d563` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5fbe6c054bfc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PaSympa/discord-mcp) · [官网](https://pasympa.github.io/discord-mcp/) · 个人维护
 
-**让 AI 助手通过 MCP 管理 Discord 服务器的 108 工具服务端**
+**让 AI 助手通过 MCP 管理 Discord 服务器的 108 工具集**
 
-基于 discord.js 的 MCP 服务器，通过用户自己的 Discord bot 将 Claude、Codex、Cursor、VS Code 等 MCP 客户端接入 Discord：以自然语言读取/发送消息、管理成员、角色、频道、论坛、webhook 和活动，共 108 个工具。通过 DISCORD_MCP_TOOLSETS 工具集配置控制上下文开销，支持只读模式、guild 白名单、批量操作默认 dry-run 预览并需确认，附件上传限定白名单目录。经 npx 运行，需要 Node.js 22+，另提供 Claude Desktop mcpb 包、Claude Code 插件与 Docker 镜像。
+一个 Discord MCP server：通过用户自己的 Discord bot，把 Claude、Codex、Cursor、VS Code 等 MCP 客户端接入 Discord 服务器，以自然语言完成读发消息、成员管理、角色/频道/论坛/webhook/活动管理，共 108 个工具。面向 Discord 服务器管理者与社区运营者。关键机制：toolsets 按角色精简暴露的工具以控制上下文占用；guild 白名单限定作用范围；批量删除/封禁等危险操作默认 dry-run 并在客户端支持时要求确认；支持只读模式。需 Node.js 22+，需自建 bot 并授予相应权限。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 108 个 Discord 管理工具，按工具集配置裁剪上下文（~45k→~2k tokens）
-- 六类批量操作默认 dry-run 预览，客户端支持时需确认后才执行
-- 只读模式、guild 白名单、上传目录限制等安全机制
-- 提供 Claude Desktop mcpb 包、Claude Code 插件、Docker 镜像多种分发方式
+- 108 个工具覆盖消息、成员、角色、频道、论坛、webhook 与活动管理
+- toolsets 配置按角色精简工具集（最省约 2k tokens）
+- 批量危险操作默认 dry-run，dry_run:false 时可要求表单确认
+- guild 白名单、只读模式（37 个 readOnlyHint 工具）与上传目录限制等安全设计
 
 ## 适用场景
 
-- 用自然语言让 AI 助手总结频道讨论并发布到管理日志
-- 让助手预览并清理垃圾消息 raid，确认后按 ID 精确删除
-- 一句话搭建新服务器的分类、角色与欢迎公告
-- 自动化活动排期、邀请链接与 webhook 通知
+- 让 Claude/Cursor 等助手代为总结频道动态并发布到 mod-log
+- 以对话方式清理垃圾消息，先预览再确认删除
+- 用几句提示词搭建并装饰全新 Discord 服务器
+- 审计服务器权限配置并自动安排社区活动
 
 ## 场景标签
 
- · 领域:AI 工具/MCP 服务器
+ · 领域:AI 生态/MCP 工具
 
 ## 证据(README 行号)
 
 > L17: **discord-mcp** connects Claude, Codex, Cursor, VS Code and any other MCP client to your Discord server through you
-> L61: `npx` downloads and runs the server (Node.js 22 or later); nothing else to install. Per-client instructions are und
+> L67: The full set of 108 tools costs about 45k tokens of context when a client loads them all. Most assistants need a fr
+> L1: discord-mcp: let your AI assistant run your Discord server
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `368d267ff422` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fba80c9e8d25` · [字段定义](../../DATASET.md)*

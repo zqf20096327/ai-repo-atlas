@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/sou350121/Spatial-Intelligence-Handbook) · [官网](https://kensou.mintlify.app) · 个人维护 · 中文 README
 
-**机器人/空间智能方向的跨平台论文手册与阅读路线**
+**面向机器人研究者的跨 embodiment 空间智能论文手册**
 
-一本以策展与解读为主的跨 embodiment 空间智能手册：围绕 SLAM/VIO、3DGS、VGGT、深度估计与传感器选型，把机械臂、无人机、自动驾驶、水下等平台上的同类感知问题横向对比。内容组织为基础方法、跨平台对比、按平台分册与论文地图（Atlas）等目录，提供按角色分流的阅读路线与每周进展报告；收录统计以 JSONL 记录，许可以 CC BY 4.0 发布并接受 Issue/PR 补充。
+一部持续维护的空间智能（perception 端）跨平台对比手册：把 SLAM / VIO / 3D 表征 / 深度估计 / 传感器物理等主题，按 foundations（13 个分区、220 篇）、crossing（跨 ≥3 个 embodiment 的横向对比）和 embodiments（机械臂/无人机/自驾/人形/水下等平台）组织，附带按五轴分类、3,665 条记录的论文 Atlas（JSONL 坐标源）、每周进展报告与本地全文检索指引。面向跨 embodiment 转岗的算法工程师、研究者与传感器硬件团队，内容以 CC BY 4.0 开放，接受 Issue/PR 补充。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 六类读者分流入口与按依赖顺序的 30 分钟入门路线
-- Atlas 论文地图按 problem/representation/sensor/paradigm/time 五轴组织，共 3,665 条记录
-- crossing 目录要求跨 ≥3 个 embodiment 并附论文来源与工程数字
-- 与 VLA-Handbook、Physics-Controllable-Generation-Handbook 构成感知/动作/生成三册体系
+- 按 foundations / crossing / embodiments 三层组织，含 13 个分区 220 篇基础文章与 133 个深度解构文件
+- Atlas 论文地图按 problem / representation / sensor / paradigm / time 五轴组织，记录以 JSONL 为准
+- 跨 embodiment 对比条目要求跨 ≥3 平台、附论文来源、工程数字与 Boundary 段
+- 与 VLA-Handbook、Physics-Controllable-Generation-Handbook 构成感知/动作/生成三册分工
 
 ## 适用场景
 
-- 跨平台转岗的算法工程师查找 SLAM/VIO 在不同机器人上的解法差异
-- 研究者从跨平台失败模式对比中寻找论文选题
-- 传感器/硬件团队做 SWaP-C 选型对比
+- 跨 embodiment 转岗时对比同一 SLAM/VIO 问题在不同机器人平台上的解法
+- 寻找跨平台 failure mode 对比中的研究选题
+- 选传感器时对照各平台的量程、重量与功耗（SWaP-C）清单
+- 按周跟踪空间智能方向的论文收录与争议
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`教程课程` `精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Spatial Intelligence Handbook — cross-embodiment spatial AI
-> L128: 对方的论文。**这本 handbook 聚焦同一类空间问题在不同 embodiment 下的表示、传感器与部署取舍。**
-> L140: CC BY 4.0 · 欢迎通过 Issue 或 PR 补充论文解读、真机经验、传感器选型实测与跨平台对比。
+> L47: Atlas 按 problem / representation / sensor / paradigm / time 五轴组织论文记录。完整坐标和评级以 JSONL 为准；按时间比较时，应区分来源日期、历史补录及未标注项，不能把
+> L130: **A cross-embodiment spatial-AI handbook.**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4b0c12bfcddd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ae76741ca472` · [字段定义](../../DATASET.md)*

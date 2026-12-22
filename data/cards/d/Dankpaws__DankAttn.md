@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
 
-**给 Apple Silicon 用户的本地 LLM 推理引擎，带正确性校验**
+**Apple Silicon 本地 LLM 推理引擎，含 OpenAI 兼容服务**
 
-用 Objective-C++ 与 Metal 编写的本地推理引擎，内置 OpenAI 与 Anthropic 兼容服务器，通过 curl 安装脚本安装、CLI 拉取预打包模型运行。机制上要求投机解码逐 token 验证、并发请求与单请求输出一致、量化包对照全精度参考发布 KL 散度等测量日志。限制：仅覆盖已列 Mac 机型，M4 Max 上 Qwen4 默认禁用，其他 Apple Silicon 未验证。
+用 Objective-C++ 与 Metal 编写的本地推理引擎，提供 OpenAI/Anthropic 兼容服务器，面向想在 Mac 上本地运行 Qwen4-35B-A3B、NemoChonk 等 MoE 模型的开发者。机制上要求推测解码逐 token 校验、并发请求逐请求一致、量化包对照全精度基准（KL 散度等）并公开日志。通过 curl 安装脚本与 CLI 管理模型包，需要 Apple Silicon + Metal 4、Xcode CLT 与 Python 3.11+；部分芯片路径默认禁用，旧模型包（Hy4-flash 等）已退役或不再维护。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 逐 token 验证的投机解码（DFlash2/MTP/PLE n-gram/burst edit），开关投机输出一致
-- 预打包模型附带量化质量测量（KL 散度、top-1 一致率），原始日志公开发布
-- SSD 前缀缓存支持 227K token 会话 0.6 秒恢复
-- OpenAI 与 Anthropic 兼容 API，支持 grammar 约束工具调用与 logprobs
+- 推测解码逐 token 校验，开关推测输出一致（T=0/T=1 均 exact）
+- OpenAI/Anthropic 兼容 API，含 grammar 约束工具调用、logprobs、/v1/infill 与 /v1/parallel
+- 量化包对照全精度测量（KL 散度、top-1 一致率），原始日志公开发布
+- SSD prefix 缓存支持 227K 会话 0.6 秒恢复（PR #37 数据）
 
 ## 适用场景
 
-- 在 Mac 上本地运行 Qwen4-35B-A3B / Hy4-flash 服务编程 agent
-- 需要量化后输出与全精度一致证明的本地推理
-- 单台 Mac 上跑多 agent 长会话池
+- 在 32–96 GB 内存的 Mac 上本地运行 Qwen4/NemoChonk 模型
+- 为本地编码 agent 提供带工具调用与结构化输出的推理后端
+- 单机运行多 agent 会话池并共享前缀缓存
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L11: DankAttn is a Metal 4 inference engine written in Objective-C++ and Metal, with an OpenAI- and Anthropic-compatible
-> L69: Requires an Apple Silicon Mac with Metal 4, Xcode Command Line Tools, and **Python 3.11+**. The installer tracks th
+> L95: Requires an Apple Silicon Mac with Metal 4, Xcode Command Line Tools, and **Python 3.11+**. The installer tracks th
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e8e28da3c69c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3475f8aad026` · [字段定义](../../DATASET.md)*

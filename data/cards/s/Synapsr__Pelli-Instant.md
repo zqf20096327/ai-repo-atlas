@@ -1,10 +1,10 @@
 # Synapsr/Pelli-Instant
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护 · 中文 README
 
-**面向摄影师的本地 AI 照片筛选工具，自动剔除模糊、闭眼与重复照片**
+**面向摄影师的本地 AI 照片筛选桌面应用**
 
-基于 Tauri 2 的 Mac/Windows 桌面应用，将拍摄文件夹拖入后自动按模糊、运动模糊、闭眼、曝光偏差、连拍与重复等标准分类为 Selected / To review / Rejected 三组。模型经 ONNX Runtime 在本地运行（Apple Silicon 用 CPU，Windows 用 DirectML），照片不上传、可离线工作。读取相机内嵌的 RAW 预览而非解码 RAW，支持主流相机格式。导出 .xmp 星级、色标与 Pick/Reject 标记供 Lightroom、Capture One、Bridge、darktable 使用；也可复制选片或移入废片子文件夹，不删除任何文件。MIT 许可，免费无账号；一次性付费的 Plus 增加更高精度模型、AI 搜索与详细统计。
+基于 Tauri 2 的 Mac/Windows 桌面应用：拖入 RAW/JPEG 拍摄文件夹后，本地 ONNX Runtime 模型检测模糊、运动模糊、闭眼、曝光偏差与重复/连拍，分组为 Selected/To review/Rejected，人工可用键盘复核并覆盖 AI 判定。导出 .xmp 星级与色标供 Lightroom/Capture One/Bridge/darktable 使用，或复制选片、归档废片。100% 本地运行、离线可用，免费无限量；Plus 一次性付费提供更高精度模型、AI 搜索与 AI 顾问。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 ONNX Runtime 推理（Apple Silicon CPU / Windows DirectML），离线可用
-- 按模糊、闭眼、曝光、连拍去重等标准分三档，每项检查可单独开关
-- 导出 .xmp 星级与色标至 Lightroom / Capture One / Bridge / darktable
-- 支持 CR2/CR3、NEF、ARW、RAF、DNG 等 RAW 及 JPEG/PNG/TIFF
+- 本地 ONNX Runtime 模型检测模糊、闭眼、曝光与重复并保留连拍最佳帧
+- 导出 .xmp 星级/色标/Pick 标记，兼容 Lightroom Classic、Capture One、Bridge、darktable
+- 支持 Canon CR2/CR3、Nikon NEF、Sony ARW 等 RAW 格式与 JPEG/PNG/TIFF
+- MIT 开源；Plus 提供 1GB 高精度 AI 包与 3.4GB 本地视觉模型的 AI 顾问
 
 ## 适用场景
 
-- 婚礼或活动拍摄后快速筛选上千张照片
-- 把选片结果与星级直接导入 Lightroom 工作流
-- 连拍组中自动保留最佳一张并归档废片
-- 无网络环境下离线整理照片
+- 婚礼/活动拍摄后快速筛掉废片、保留每组连拍最佳照片
+- 把星级和色标直接写入 Lightroom 工作流
+- 离线环境下筛选不想上传云端的客户照片
+- 多语言界面（20 种语言）下的照片初选与人工复核
 
 ## 场景标签
 
- · 领域:摄影/桌面工具
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: **Free AI photo culling for Mac and Windows. Unlimited, no account, 100 % on your computer.**
 > L28: - **100 % local.** The AI models run on your computer with ONNX Runtime, on the processor of Apple Silicon Macs (th
-> L38: 2. **Let it sort.** Before the first analysis, Pelli Instant shows what it will check; turn off what you don't want
+> L31: Pelli Instant is made by the team behind Pelli, the platform where photographers deliver and sell their work. The a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4ccca8225501` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `922dd95d3057` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,452 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ys-ll/uniterm) · [官网](https://uniterm.net) · 个人维护 · 中文 README
 
-**内置 AI Agent 的全能终端：SSH/SFTP/RDP/VNC/K8s/数据库一端管理**
+**面向运维与开发者的内置 AI Agent 多协议终端**
 
-基于 Go + Wails v3 + Vue 3 的跨平台终端工具，提供 30+ 协议的远程接入：终端（SSH/Telnet/Mosh/串口）、文件传输（SFTP/SMB/WebDAV/S3 等）、远程桌面（RDP/VNC/SPICE）、30+ 数据库客户端、Kubernetes 与容器管理，以及实时服务器监控。AI 部分为可自主规划多轮 shell 命令的 Agent，通过 Anthropic/OpenAI 兼容 API 接入模型，内置 MCP 服务器可让外部 Agent 操作已保存的连接。提供 Windows/macOS/Linux/Android 安装包与 Docker 多租户部署。
+基于 Wails v3 + Go + Vue 3 的跨平台终端工具，覆盖 SSH/Telnet/Mosh/串口等终端协议、SFTP/SCP/S3 等文件传输、RDP/VNC/SPICE 远程桌面、30+ 数据库客户端以及 Kubernetes/Docker/Podman 容器管理，并带服务器资源监控。AI 部分为可在终端中自主规划并多轮执行 shell 命令的 Agent（接入 Anthropic/OpenAI 兼容 API）、MCP Server（供 Claude Code 等外部 agent 操作已保存连接）、AI 智能补全与技能工作流。提供 Windows/macOS/Linux/Android 预编译包与 Docker 多租户部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 30+ 协议覆盖终端、文件传输、远程桌面、数据库与容器管理
-- 自主 AI Agent 多轮执行 shell 命令，支持四种执行管控模式
-- 内置 MCP 服务器，外部 Agent 可经其操作已保存连接且凭据不出应用
-- 加密云同步（Git/WebDAV/SFTP/S3/SMB）与 12 语言界面
+- 30+ 协议统一终端：SSH、SFTP、RDP、VNC、串口、数据库、K8s 等
+- 自主 AI Agent 在终端内多轮规划执行命令，可配置执行审批模式
+- 内置 MCP Server，凭证不出应用即可让外部 AI agent 操作连接
+- 加密云同步（Git/WebDAV/SFTP/S3/SMB 五种模式）与分屏工作区
 
 ## 适用场景
 
-- 用一个工具管理服务器 SSH 连接、文件传输与远程桌面
-- 通过自然语言让 AI Agent 在终端中代为执行运维命令
-- 浏览与管理 Kubernetes 集群和 Docker 容器资源
-- 用 AI 自然语言查询 MySQL/Redis/MongoDB 等数据库
+- 用一个工具集中管理服务器 SSH 连接与文件传输
+- 让 AI Agent 在终端里代为执行多步命令任务
+- 图形化管理 Kubernetes 集群与容器资源
+- 通过自然语言查询数据库并编辑数据行
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+ · 领域:开发运维工具/终端
 
 ## 证据(README 行号)
 
-> L3:  The All-in-One Terminal with a Built-in AI Agent SSH, SFTP, RDP, VNC, serial, databases, Kubernetes — 30+ protocols
-> L40: Autonomous AI Agent that independently plans and executes multi-turn shell commands directly in your terminal.
+> L29: Remote terminal, local & serial terminal, file transfer, remote desktop, database, containers, and server monitor —
+> L42: - **Autonomous AI Agent** — The AI Agent can plan, execute, observe results, and iterate across multiple rounds of 
 > L224: This is a personal hobby project maintained in the author's spare time, with no commercialization or sponsorship p
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b15f317da604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cedb27b39bfe` · [字段定义](../../DATASET.md)*

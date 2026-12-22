@@ -1,10 +1,10 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
 
-**表格基础模型的 PyTorch 统一框架：训练与推理一个接口**
+**表格基础模型的 PyTorch 定义与运行框架，覆盖训练到推理**
 
-面向表格基础模型（TFM）的开源 PyTorch 框架，覆盖 30 个模型家族、36 个变体（含 TabPFN、TabICL、Kumo、Lattice），以 scikit-learn 风格接口提供分类与回归预测。核心机制：将网络与预处理/集成/后处理分离，Trainer 支持从零预训练与微调检查点，注意力后端与 KV cache 量化可独立配置；提供共形预测、可解释性、无监督学习、合成数据等扩展。要求 Python 3.12+ 与 PyTorch 2.9+，从 PyPI 安装。
+开源 PyTorch 框架，用于定义、训练和运行表格基础模型（TFM），内置 30 个模型家族、36 个变体的原生实现（含 TabPFN、TabICL、Kumo、Lattice 等），通过 scikit-learn 风格接口提供分类与回归预测。网络与预处理、集成、后处理分离，Trainer 支持从零预训练与微调，并可切换注意力后端与 KV cache 量化。要求 Python 3.12+ 与 PyTorch 2.9+，从 PyPI 安装或源码 editable 安装。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 30 个模型家族、36 个变体的原生 PyTorch 实现，统一 AutoModel 接口
-- Trainer 支持从零预训练与微调，可用在线先验生成训练任务
+- 30 个模型家族、36 个变体的原生 PyTorch 实现，统一 scikit-learn 风格接口
+- Trainer 支持从零预训练与检查点微调，可复用数据生成器与基准协议
+- 预处理/后处理以 ProcessingRecipe 形式可插拔，跨模型家族复用
 - 注意力后端与 KV cache 量化（fp8/int8）可独立配置
-- 扩展覆盖共形预测、Shapley 可解释性、TabEBM 合成数据、多输出预测
 
 ## 适用场景
 
-- 在同一接口下比较不同表格基础模型在分类/回归任务上的表现
-- 在自己的表格数据上预训练或微调 TFM 检查点
-- 研究分布偏移下上下文选择策略在不同模型家族间的效果
-- 对表格预测结果做共形校准或 Shapley 归因分析
+- 在表格分类/回归任务上调用 TabPFN 等预训练基础模型做预测
+- 研究者在统一接口下对比和开发新的表格模型架构
+- 对表格预测做 Shapley 解释、共形校准、异常检测等扩展应用
+- 在 CPU 或 GPU 环境下预训练小型表格模型
 
 ## 场景标签
 
-`微调` `模型训练` `模型量化` · 领域:训练与推理
+`模型训练` `微调` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3d4f25fcef46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0bbfb38c6fcc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
-**给 Apple Silicon 上 MLX 模型压缩 KV cache，跑更长上下文**
+**为 Apple Silicon 压缩 MLX 模型 KV cache，跑更长上下文**
 
-面向 Apple Silicon 的 KV-cache 量化与压缩库：用 KVCacheConfig 替换 mlx_lm 模型的默认 KV cache，聚合 43 种改编自已发表论文的方法（量化 20、令牌淘汰/合并 16、混合 7），关键路径含 JIT 编译的 Metal GPU 内核。集成 mlx_lm、MLX-VLM、本地 OpenAI 兼容推理服务器、CLI 与本地控制面板（veloxquant panel 启动 Web UI 并驱动 serve）。要求 M1+、Python ≥3.10、MLX ≥0.18；README 明确说明部分压缩比仅描述编码表示而非常驻内存下降。
+针对 Apple MLX 推理的 KV cache 量化与压缩库：以 KVCacheConfig API 将 mlx_lm 模型的 KV cache 替换为可配置的压缩实现，收录 43 种来自已发表研究的方法，分为量化、token 驱逐/合并与混合三族，关键路径含 Metal GPU kernel。支持通过本地控制面板与 veloxquant serve 提供兼容 OpenAI 的推理服务，也可经 MLX-VLM 服务视觉语言模型。限制：压缩比不等于常驻内存下降，部分方法吞吐可能下降；平台限 Apple Silicon M1+，Python 3.10+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 43 种基于研究的方法，统一 KVCacheConfig API 切换
-- Metal JIT 内核加速关键路径（quantize_vq 延迟 228ms→15.6ms）
-- 本地 Web 控制面板驱动 OpenAI 兼容推理服务器
-- 经 12 个模型家族验证，含 Llama/Mistral/Qwen/Phi/Gemma/Falcon
+- 43 种研究改编方法（量化 20、驱逐/合并 16、混合 7），单一 KVCacheConfig API 切换
+- 关键路径使用 JIT 编译的 Metal GPU kernel
+- 本地 Web 控制面板驱动 OpenAI 兼容推理服务
+- 方法带 stable/beta/experimental 成熟度标签与内置推荐器
 
 ## 适用场景
 
-- 在 16-24GB 统一内存的 Mac 上运行长上下文推理
-- 为 mlx_lm/MLX-VLM 模型更换压缩 KV cache 后端
-- 通过本地面板选模型与方法并起 OpenAI 兼容服务
-- 对比多种 KV-cache 压缩方法在自用模型上的吞吐与质量
+- 在 16–24 GB 统一内存的 Mac 上运行更长上下文的本地模型
+- 为 mlx_lm/MLX-VLM 模型替换压缩 KV cache 降低显存占用
+- 在本地起 OpenAI 兼容服务供 Claude Code、Cursor 或 OpenAI SDK 客户端连接
+- 对比各 KV 压缩方法在同进程下的吞吐与质量
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L32: **VeloxQuant-MLX replaces the KV cache used by an `mlx_lm` model with a configurable compressed cache.** It provide
 > L44: |**Integration**|`mlx_lm`, MLX-VLM, local OpenAI-compatible inference server, CLI, and control panel|
-> L69: pip install VeloxQuant-MLX
+> L89: The cache is selected through `KVCacheConfig`; the model continues to use the `mlx_lm` generation interface.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f500facb949a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ff4defa43b4f` · [字段定义](../../DATASET.md)*

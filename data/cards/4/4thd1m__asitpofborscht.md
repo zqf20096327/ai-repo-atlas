@@ -2,9 +2,9 @@
 
 ⭐ 100 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/4thd1m/asitpofborscht) · [官网](https://sitp.ai) · 个人维护
 
-**从零实现深度学习框架与 GPT 的教学课本与代码**
+**从零实现深度学习框架并训练 nanogpt 的在线教材仓库**
 
-托管 SITP 教科书的仓库：读者先用教学框架 borscht 训练 nanogpt，再逐步实现该框架本身，覆盖张量、自动微分、优化器、RNN/CNN/Transformer、CPU/GPU kernel、张量编译器与推理运行时等章节。模型部分按历史分期列出从 Bigram 到 GPT-5 的 17 个实现目标，代码以文学编程形式提供。运行前需在机器上安装 Python 与 Rust 工具链（仓库提供 setup.sh）。
+托管 sitp.ai 教科书内容的代码仓库：分三条主线——在 ./models 中沿历史脉络实现从 Bigram 到 GPT 系列的语言模型，在 ./borscht 中先使用再亲手实现教学用深度学习框架（Tensor、autograd、nn、optim），以及 CPU/GPU 内核优化、张量编译器与推理运行时的进阶章节。以 literate programming 源码形式呈现，需 Python 与 Rust 工具链，通过 setup.sh 初始化。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 训练 nanogpt 并亲手实现 borscht 教学框架的双向路径
-- 17 个模型实现清单，覆盖 Bigram 到 GPT-5 各历史阶段
-- 框架章节含 Rust FFI/CUDA kernel/张量编译器/推理引擎
-- 以文学编程源码形式提供教材的精简代码版
+- 分三阶段实现 17 个语言模型：Markov/感知机、RNN/LSTM/CNN/Attention、GPT 到 o1
+- 从零实现 borscht 框架：Tensor、自动微分、优化器、编译器路径
+- 包含 GPU 内核优化章节：GEMM 线程化到 CUDA Rust 与 Volta→Blackwell 架构演进
+- 运行 borscht/setup.sh 初始化 Python 与 Rust 工具链
 
 ## 适用场景
 
-- 系统学习深度学习框架内部实现原理
-- 从零复现从 Bigram 到 GPT 系列的语言模型
-- 学习 CPU/GPU kernel 优化与张量编译器概念
+- 系统学习从数组到张量编译器的深度学习系统内部实现
+- 按历史脉络理解语言模型架构演进
+- 自己动手写 autograd 与 GPU kernel
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `模型训练` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8885b74fbacd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `809312b2daee` · [字段定义](../../DATASET.md)*

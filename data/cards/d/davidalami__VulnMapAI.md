@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
-**给渗透测试者用 LLM 生成可读漏洞报告的 nmap 扫描工具**
+**将 nmap 扫描与 LLM 结合生成漏洞报告的安全工具**
 
-将 nmap 网络扫描与 OpenAI 兼容的 LLM 端点结合：自动发现并扫描主机，对照 OSV/NVD/GitHub advisory 等公开来源核验 CVE，再由模型生成带出处的漏洞报告与利用建议；利用候选经 Baseten 决策模型排序，执行需 --authorize-module 显式授权且限版本确认的模块白名单。集成 Metasploit 搜索验证，支持多进程扫描、交互式对话模式，并提供 coding agent 的 skill 安装入口。
+VulnMapAI 通过 nmap 自动发现与扫描目标系统，将 OpenAI 兼容端点（本地 vLLM/Ollama 等）的 LLM 用于生成漏洞报告；报告前先查 OSV/NVD/GitHub advisory 等公开来源作为证据，要求模型仅在查到记录时命名漏洞并附 URL。利用 Metasploit 搜索与验证漏洞，候选模块由 Baseten 决策模型排序，仅版本确认且白名单内的模块在显式 --authorize-module 后执行。提供交互式命令循环、报告 Web 页面与两次运行的差异对比。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- nmap 扫描 + OpenAI 兼容端点（vLLM/Ollama/LocalAI/LM Studio 可自托管）
-- CVE 经 OSV/NVD/GitHub advisory 查证后才允许写入报告并附来源 URL
-- Baseten mammoth 决策模型对利用候选排序，执行需 --authorize-module 显式授权
-- 交互式 attack> 对话模式与 Claude Code/Cursor/Codex skill 集成
+- nmap 扫描 + LLM 生成带 advisory 出处（OSV/NVD/GitHub）的漏洞报告
+- OpenAI 兼容端点接入，支持 vLLM、Ollama、LocalAI、LM Studio 等自托管服务
+- Baseten 决策模型对 exploit 候选排序，执行需版本确认加白名单双重授权
+- 交互模式（scan/find/list/run 指令）与 --serve 报告页面及两次运行差异对比
 
 ## 适用场景
 
-- 对 HackTheBox/TryHackMe 靶机自动扫描并生成漏洞报告
-- 扫描结果中核验 CVE 并获取带出处的利用建议
-- 用自然语言驱动扫描与交互式评估
+- 对 HackTheBox/TryHackMe 靶机做端口扫描并生成可读漏洞报告
+- 在授权测试中搜索并验证可用 exploit
+- 用 coding agent（Claude Code 等）代替手工敲命令执行扫描
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L2: VulnMapAI combines the power of nmap’s detailed network scanning with the natural language processing capabilities o
-> L35: Before the model writes a report, VulnMapAI looks up the service against public advisory sources. The model is told
+> L5: - **Automated Network Scanning:** Uses Nmap for automated discovery and scanning of systems.
+> L24: VulnMapAI talks to an **OpenAI-compatible Chat Completions endpoint**, so you can point it at any self-hosted model
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e2427ab6c2c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a12bfc2fa415` · [字段定义](../../DATASET.md)*

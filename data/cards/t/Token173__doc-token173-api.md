@@ -2,9 +2,9 @@
 
 ⭐ 30 · 推送 2026-12-21 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
 
-**Token173 API 中转平台的接入文档镜像：配置教程与模型 ID 对照**
+**Token173 中转 API 平台的接入配置教程文档**
 
-docs.token173.net 的 GitHub 镜像，是 Token173.net 中转 API 聚合平台的使用文档，本身不包含代码。内容覆盖注册与令牌创建步骤、OpenAI/Anthropic/Google 三种协议的 Base URL 对照表、文本/图像/视频模型 ID 清单、curl 快速验证命令、常见客户端配置表、计费规则与 404/401 等常见问题排查；docs/ 目录下按接口提供可直接导入 Postman 或 Apifox 的 OpenAPI 描述文件。面向该平台用户及接入各客户端的开发者。
+docs.token173.net 的 GitHub 镜像，是 Token173.net 中转 API 聚合平台的接入文档。内容覆盖三步注册接入流程、OpenAI/Anthropic/Google 原生三种协议的 Base URL 对照表、文本/图像/视频模型 ID 清单、curl 快速验证命令、常见客户端配置表、计费规则（充值比例 2 元=1 美元、注册赠 0.2 美元）与 404/401 等常见问题解答。docs/ 目录下按接口分文件提供 OpenAPI 描述，可导入 Postman 或 Apifox。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ docs.token173.net 的 GitHub 镜像，是 Token173.net 中转 API 聚合平台�
 
 ## 能力要点
 
-- OpenAI 兼容、Anthropic、Google 原生三种协议的 Base URL 对照表
-- 文本/图像/视频模型 ID 清单与接入说明
+- OpenAI/Anthropic/Google 三种协议的 Base URL 对照表
+- 文本、图像、视频模型的模型 ID 清单
 - docs/ 目录提供可导入 Postman/Apifox 的 OpenAPI 描述
-- Cherry Studio、Claude Code、Cursor 等客户端配置指引
+- 支持 Claude Code、Cherry Studio、Cursor 等 10 类客户端的配置说明
 
 ## 适用场景
 
-- 在中转平台获取多模型 API 访问并完成客户端配置
-- 排查接入时的 404/401 与模型名报错
-- 将中转端点作为上游渠道填入网关或自动化平台
+- 为客户端或 IDE 插件配置中转 API 的 Base URL 和令牌
+- 查询可调用的文本/图像/视频模型 ID
+- 排查调用中转接口时的 404/401 报错
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ docs.token173.net 的 GitHub 镜像，是 Token173.net 中转 API 聚合平台�
 
 > L3: docs.token173.net 的 GitHub 镜像。线上文档站：https://docs.token173.net
 > L15: |OpenAI 兼容（GPT / Gemini / Grok / 国产模型）|`https://token173.net/v1`|必须带 `/v1`|
-> L16: |Anthropic 协议（Claude / Claude Code）|`https://token173.net`|不要带 `/v1`|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f9d328ff80f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4fe58d8d3213` · [字段定义](../../DATASET.md)*

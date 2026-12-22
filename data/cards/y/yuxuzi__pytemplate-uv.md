@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuxuzi/pytemplate-uv) · 个人维护
 
-**生成 uv 原生 Python 项目模板的确定性脚手架 CLI**
+**用 uv 生成标准化 Python 项目骨架的确定性脚手架 CLI**
 
-基于 uv 包管理器的应用工厂式脚手架工具：选择 profile（Typer CLI 包、库或 FastAPI 服务）并组合组件（数据库、认证、后台任务、MCP 等），生成首提交即通过 lint、格式化、类型检查与测试的项目；同一请求产生字节级相同的输出，生成前用 validate/plan 校验且不写入文件。自带 hub 索引按 tag/commit/digest 校验模板包，可为 Claude Code 等 agent 安装三个技能。要求 Python 3.11–3.15，支持 Linux/macOS/Windows。
+一个 Python 项目模板生成工具：选择 profile（Typer CLI 包、库或 FastAPI 服务）与组件（数据库、认证、后台任务、容器、MCP 等），生成通过 lint、格式化、类型检查与测试的 uv 原生项目。关键机制包括字节级确定性输出、写入前 validate/plan 校验、组件 requires/conflicts 依赖解析、拒绝模板执行任意代码，以及按 tag/commit/digest 锁定的模板包索引 pytemplate-hub。同时为 Claude Code、Codex、Copilot 等编码 agent 安装技能。需要 Python 3.11–3.15。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 确定性生成：相同请求输出字节级相同的项目
-- 生成前 validate/plan 校验请求，不写入任何文件
-- 模板包机制：组件声明 requires/conflicts，生成器自动解析合并依赖
-- 为 Claude Code 等 agent 提供 pytemplate/pytemplate-find/pytemplate-author 三个技能
+- 确定性生成：相同请求产出字节相同的项目，CI 覆盖每个组件组合
+- 组件依赖解析与 validate/plan 预览，写入前校验请求
+- 模板包索引 pytemplate-hub 按 tag/commit/digest 锁定
+- 为 Claude Code 等编码 agent 安装 pytemplate/pytemplate-find/pytemplate-author 技能
 
 ## 适用场景
 
-- 快速生成带测试、lint、类型检查与 CI 的 Python 项目骨架
-- 将既有 cookiecutter 模板转换为可校验的模板包
-- 团队内以模板包形式分发标准化项目结构
+- 快速创建带测试、lint、类型检查与 CI 的 Python CLI 包或 FastAPI 服务
+- 把已有 cookiecutter 模板转换为模板包
+- 在 CI 或离线环境复现生成项目
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L12: pytemplate-uv is a deterministic application factory that generates **uv-native** Python
-> L74: - **For coding agents:** every project carries an `AGENTS.md`, and `uvx pytemplate-uv@latest skill
+> L74: - **For coding agents:** every project carries an `AGENTS.md` with review guidelines for its
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6b4b90b71b43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e779002e063e` · [字段定义](../../DATASET.md)*

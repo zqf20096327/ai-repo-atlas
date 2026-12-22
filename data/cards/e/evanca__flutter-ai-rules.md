@@ -2,9 +2,9 @@
 
 ⭐ 683 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/evanca/flutter-ai-rules) · 个人维护
 
-**给 Flutter/Dart 开发者的 AI 编码代理技能与规则集（36 条）**
+**为 AI 编码 agent 提供 36 个 Flutter/Dart 技能与规则集**
 
-为 Claude Code、Codex、Cursor、Antigravity 等 AI 编码代理提供 36 个 Flutter 与 Dart 技能（每个为含 SKILL.md 的文件夹），代理按任务自动加载对应指南；内容全部取自 Flutter、Dart、Firebase 及相关包的官方文档，并按上游文档定期重新抓取。安装途径包括 npx skills CLI、各代理的插件市场、手动复制到技能目录；另保留 legacy 的 rules 文件与 combined 合集，并收录各工具规则/SKILL.md 文件大小限制对照表。
+将官方 Flutter、Dart、Firebase 及相关包文档整理为 36 个 SKILL.md 格式的技能，供 Claude Code、Codex、Cursor、Antigravity 等 AI 编码 agent 按任务情境自动加载；同时保留 legacy 的规则文件与合并包（含适配 Windsurf 6,000 字符上限的精简变体），并为 GitHub Copilot 提供 copilot-instructions/instructions 文件方案。内容定期从上游官方文档重新抓取，要求贡献附官方文档链接。安装支持 npx Skills CLI、各 agent 插件市场及手动复制/符号链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 36 个 Flutter/Dart/Firebase 技能，代理按任务自动加载
-- 内容全部源自官方文档，并定期从上游重新抓取
-- 提供 npx CLI、插件市场与手动复制多种安装路径
-- 收录各工具规则与 SKILL.md 文件大小限制对照表
+- 36 个技能仅源自官方文档，内容定期从上游重新抓取
+- 通过 SKILL.md 描述由 agent 按任务情境自动加载
+- 同时提供 Claude Code/Codex/Cursor/Antigravity 插件市场清单
+- 保留 rules/ 与 combined/ 文件方案以覆盖不支持技能机制的工具
 
 ## 适用场景
 
-- 让编码代理在写 Flutter 代码时自动加载官方最佳实践
-- 按需安装单个技能（如 Firebase Auth 或 Bloc）
-- 为不支持 SKILL.md 的工具（如 GitHub Copilot）提供规则文件方案
+- 让编码 agent 在写 Flutter 认证、状态管理代码时自动加载对应官方指引
+- 为不支持 SKILL.md 的工具（如 GitHub Copilot）配置规则文件
+- 按需安装单个技能（如 bloc、riverpod）辅助代码审查与测试
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **36 Flutter and Dart skills your coding agent loads by itself, sourced only from official documentation.**
-> L9: A comprehensive, (almost) non-opinionated collection: everything here is derived from official Flutter, Dart, Fireba
+> L7: A skill is a folder with a `SKILL.md` file. Your agent reads the description, decides a task matches, and pulls in t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `ccdf0e481265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2d6dfb9460fa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
 
-**面向研究者和学生的极简 Python 机器学习原型库**
+**给研究者与学生的 numpy 极简机器学习原型库**
 
-基于 numpy 与 matplotlib 构建的轻量机器学习库，提供类 Keras 的 Sequential API 构建模型，覆盖 PCA、K-Means、CNN、RNN/GRU/LSTM、回归等算法，并附可直接运行的示例目录。版本 2.1 加入注意力与 Transformer 层，提供 GPT 与 encoder-decoder Transformer 模型及文本生成、翻译接口。梯度支持手写 backward 与反向模式 tape 两种模式，模型权重可保存为 .npz 并连同优化器状态恢复，供继续训练。面向希望通过简洁算法实现理解机器学习的研究者与学生。
+基于 numpy 与 matplotlib 构建的 Python 机器学习库，提供 Keras 风格 Sequential API，覆盖 PCA、K-Means、CNN、RNN/GRU/LSTM、自编码器、GAN、回归等模型，附可运行示例目录。2.1 版加入 MultiHeadAttention、TransformerBlock 及 GPT（decoder-only 文本生成）与 encoder-decoder Transformer 模型。梯度支持手写 backward 与 tape 自动微分两种模式（ZTLEARN_DIFF 切换），权重可存取 .npz 文件。torch 仅作为可选 CPU 后端。定位面向研究者与学生理解机器学习算法。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 类 Keras Sequential API，示例目录含已实现的机器学习模型
-- v2.1 提供 MultiHeadAttention、TransformerBlock、GPT 与 seq2seq Transformer
-- 手写 backward 与反向模式 tape（ZTLEARN_DIFF=auto）两种求导模式
-- 权重与优化器状态保存为 .npz，支持训练恢复；含 CNN/RNN 批次基准脚本
+- Keras 风格 Sequential API，含 Parameter/layer 机制与参数命名规则
+- 手写 backward 与 reverse-mode tape 两种微分引擎可切换
+- 支持 GPT 文本生成与 encoder-decoder Transformer（seq2seq 翻译）
+- 权重与优化器状态可存取 .npz 文件，支持续训
 
 ## 适用场景
 
-- 在教学中逐层理解神经网络前向与反向传播的实现
-- 快速搭建 CNN/RNN/Transformer 原型并训练
-- 运行自带的 PCA、K-Means、回归等示例学习算法
+- 学习机器学习算法的内部实现细节
+- 快速搭建小型神经网络原型
+- 运行手写数字识别、回归、聚类等示例
+- 逐层手写方式构建 Transformer/GPT 模型
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L2: zeta-learn is a minimalistic python machine learning library designed to deliver
-> L5: zeta-learn aims to provide an extensive understanding of machine learning through
-> L7: it a useful resource for researchers and students.
+> L19:  - Keras like Sequential API for building models.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e96799647643` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b21fa2ab6da` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 107 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的社区 MiniApp 插件聚合仓库**
+**MiniMax Code 桌面应用的 MiniApp 社区插件目录**
 
-为 MiniMax Code 桌面应用（Electron 宿主）收集社区贡献的 MiniApp 插件包：每个插件含源文件与使用说明，按 plugins/<github-username>/<plugin-id>/ 目录组织，可下载后手动安装到 MiniMax Code。插件运行在四层架构上（宿主管理、Chromium 展示层、Node.js 应用层、连接器/MCP 能力层），Agent 通过宿主 MCP 客户端通信，凭证与控制权保留在宿主。收录约 28 个插件，含官方与社区两类，部分要求 MiniMax Code 3.1.2+。
+MiniMax Code 桌面应用的官方社区仓库：开发者通过 Pull Request 贡献打包为 MiniMax Plugin 的交互式小程序，按 plugins/<github用户>/<插件id>/ 目录组织，包含源码与使用说明，可下载后手动安装进 MiniMax Code。仓库提出 Agent OS 与 Human-in-the-Loop 理念，说明宿主、渲染层、Node 应用层、能力/数据访问层四层架构，并提供约 29 个插件条目（直播控制、Token 用量看板、视频编辑、CAD 查看器等），部分标注为官方插件或要求 MiniMax Code 3.1.2+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 插件以 MCP 工具与宿主 Agent 通信，凭证保留在宿主层
-- 覆盖直播控制、视频剪辑、CAD 模型查看、Token 用量监控等约 28 个插件
-- 含官方插件（Self-drive Route Planner、MiniMax Bot）与社区贡献插件
-- 提供 Human-in-the-Loop 的产品定位，强调人工审查与确认环节
+- 社区贡献的 MiniApp 插件目录，按作者目录结构组织并附源码
+- 四层架构：Electron 宿主、Chromium 渲染、Node.js 应用层、Connector/MCP 能力接入
+- 包含多个标注 Official plugin 的插件与多语言界面插件
+- 插件通过宿主 MCP 客户端与 Agent 通信，凭证由宿主管理
 
 ## 适用场景
 
 - 为 MiniMax Code 桌面应用查找并安装社区插件
-- 下载插件源码作为开发自己插件的起点
-- 通过 pull request 向社区贡献 MiniApp 插件
+- 以现有插件源码为起点开发自己的 MiniApp
+- 用插件扩展直播、视频剪辑、项目管理等专业工作台
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
 > L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
-> L50: The MiniMax Code Agent communicates through the host MCP client. Business requests and page data move between the p
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3df052a7bf56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `450274526efd` · [字段定义](../../DATASET.md)*

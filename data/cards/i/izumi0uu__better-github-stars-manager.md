@@ -2,9 +2,9 @@
 
 ⭐ 278 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/izumi0uu/better-github-stars-manager) · [官网](https://betterstars.app) · 个人维护 · 中文 README
 
-**GitHub Stars 页面内的标签笔记筛选管理扩展**
+**把 GitHub Stars 变成可搜索、可分类管理面板的浏览器扩展**
 
-Chrome MV3 浏览器扩展，挂载在 GitHub Stars 页面，提供搜索（仓库名、描述、topics、私人笔记）、组合筛选（语言/标签/owner）、排序、自定义标签与笔记、面板布局自定义与虚拟化渲染。核心数据存于浏览器本地 IndexedDB，通过 GitHub Classic PAT 同步；可选启用 Watch 通知、Following 动态、For You 本地确定性排序推荐与 Secret Gist 笔记同步。Cubby AI 助手为可选功能，负责总结资料库、比较项目、给出标签建议并经用户确认后写入。
+一个基于 Chrome Manifest V3 的浏览器扩展，挂载在 GitHub Stars 页面上，提供仓库搜索、按语言/标签/状态筛选、自定义标签与私人笔记、面板布局自定义与虚拟化渲染（支持几千条记录）。可选模块包括 Watch 通知整理、Following 动态、For You 本地确定性排序推荐，以及 Cubby AI 助手（总结资料库、比较项目、提出标签建议）。数据默认存于浏览器 IndexedDB，通过 GitHub PAT 同步，支持 Secret Gist 备份；标签/笔记需用户手动确认后写入。提供 Chrome/Edge/Firefox/Opera 商店安装与本地 pnpm 构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Chrome MV3 浏览器扩展，挂载在 GitHub Stars 页面，提供搜索（仓�
 
 ## 能力要点
 
-- Stars 页面内搜索、组合筛选、排序与虚拟化列表
-- 自定义标签、私人笔记与基于 topics 的 Auto Tags
-- 可选 Watch/Following/For You/Secret Gist 同步工作区
-- 可选 Cubby AI：资料库总结、项目比较与标签建议（写入需用户确认）
+- 在 GitHub Stars 页面内搜索、筛选、打标签、记笔记
+- Watch/Following/For You 等可选工作区
+- Cubby AI 助手总结资料库并提出标签建议，写入前需用户 Apply 确认
+- 本地优先：核心数据存 IndexedDB，Secret Gist 备份可选
 
 ## 适用场景
 
-- 整理几千条 star 记录并找回遗忘的项目
-- 用标签和笔记维护个人收藏面板
-- 通过 Gist 在多浏览器间同步收藏笔记
-- 让 AI 助手帮忙归纳和给收藏打标签
+- 整理上千个 GitHub Star，找回忘记收藏过什么
+- 用标签和笔记建立个人仓库收藏体系
+- 通过 Gist 在多设备间同步标签与笔记
+- 让 AI 助手帮忙归纳和整理收藏的仓库
 
 ## 场景标签
 
@@ -38,9 +38,10 @@ Chrome MV3 浏览器扩展，挂载在 GitHub Stars 页面，提供搜索（仓�
 
 ## 证据(README 行号)
 
-> L9: 直接在 GitHub Stars 页面搜索、筛选、添加标签和笔记。需要时再启用 Watch、Following、For You、Secret Gist 同步和 Cubby AI等功能。
-> L154: - **整理标签**：提出有依据的标签建议；全库 **Organize** 会先完成只读分析，再交给你 Review
-> L174: |Cubby 对话、恢复记录和产物|IndexedDB|你配置的 AI 服务|可选|
+> L7: **把 GitHub Stars 变成一个可搜索、可分类、可持续维护的个人管理面板。**
+> L147: ### 让 Cubby 帮你整理 stars 仓库 Cubby 正在工作
+> L158: 在 **选项 → Cubby → AI 服务** 中选择服务和模型。以下内置服务会自动配置地址和上下文窗口，默认开启思考。
+> L194: Better GitHub Stars Manager 是 Stars 页面的增强层，不是另一个平台：
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `a35ed8ddbce9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2f75343c73c8` · [字段定义](../../DATASET.md)*

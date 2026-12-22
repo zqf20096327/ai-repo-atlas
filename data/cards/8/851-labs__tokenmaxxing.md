@@ -2,9 +2,9 @@
 
 ⭐ 106 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
 
-**汇总本地 AI 编码工具 token 用量并公开排行的 CLI**
+**同步并公示 coding agent token 用量的本地 CLI 与排行榜**
 
-基于 ccusage 构建的本地命令行工具：读取本机各编码 Agent 的会话记录，折算为每日 token 数与 API 等价花费，同步到用户的公开主页，并提供 7 天/30 天/全时段的花费与 token 排行榜。支持后台定时同步（macOS launchd、Linux systemd/cron/runit、Windows 任务计划），仅上传日级聚合数据，不包含提示词、文件路径或代码内容。通过 npm 全局安装，bootstrap 命令完成登录、首次同步与主页开启。
+基于 ccusage 构建的本地 CLI：读取本机各 coding agent 的会话日志，汇总为按天的 token 数与 API 等价花费，同步到用户的公开主页，并按 7 天/30 天/全部时间提供排行榜比较。通过 npm 全局安装，`bootstrap` 完成登录、存量同步与后台定时同步配置，支持 macOS launchd、Linux systemd/cron/runit、Windows Task Scheduler。隐私上仅上传日聚合数据（日期、模型名、agent 名、token 数、费用），不上传提示词、代码或会话内容。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 基于 ccusage 读取本地 19 种编码 Agent 的用量记录并折算 API 等价花费
-- 公开主页与排行榜，支持 7 天/30 天/全时段对比
-- 跨平台后台定时同步（launchd/systemd/cron/runit/Task Scheduler），支持无 systemd 的手动模式
-- 仅上传日级聚合数据，可用 --dry-run 预览上传内容
+- 基于 ccusage 读取本机 coding agent 用量并生成日聚合
+- 公开主页与 7 天/30 天/全时段排行榜
+- 支持 19 种 coding agent 的日志读取与自定义配置目录环境变量
+- 后台服务覆盖 launchd/systemd/cron/runit/Task Scheduler，支持 --dry-run 预览上报内容
 
 ## 适用场景
 
-- 统计并展示自己在多个编码 Agent 上的 token 消耗与花费
-- 在排行榜上与他人比较近期的用量与花费
-- 在多台设备间聚合同步使用数据
+- 统计我在多个 coding agent 上的 token 消耗与等价花费
+- 和朋友比较近 30 天的 token 用量排行榜
+- 在多台设备间聚合同步用量数据
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/用量统计
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d8c7955120b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c4b8b8dc9001` · [字段定义](../../DATASET.md)*

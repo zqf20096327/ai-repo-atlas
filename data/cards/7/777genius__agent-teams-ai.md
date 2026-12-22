@@ -1,10 +1,10 @@
 # 777genius/agent-teams-ai
 
-⭐ 2,680 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 个人维护
+⭐ 2,680 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/777genius/agent-teams-ai) · [官网](https://agentteams.live) · 组织维护
 
-**把 AI agent 编成团队协作的开源桌面工作台**
+**把 AI 编码 agent 组织成团队协作的多 agent 桌面工作区**
 
-开源桌面应用（macOS/Windows/Linux），用户以自然语言下达目标，创建最多 30 个 agent 的团队并分配角色与通信规则。核心机制：通过自动检测已装的 Claude Code/Codex/OpenCode 运行时或从 UI 连接 Cursor、GitHub Copilot 等服务来执行 agent；提供跨团队任务移交的实时图、看板、执行日志、token 用量与预算分析、定时调度，以及审批式工具执行控制。数据本地管理，无云后端存储代码。
+开源桌面应用（Electron），用于组建和管理跨多运行时的 AI agent 团队：以团队/角色/通信规则为单位编排最多 30 个 agent，支持跨团队委托、任务看板、执行日志、群聊、审批流、定时调度与 token 用量/预算分析。通过自动检测本机 Claude Code/Codex/OpenCode 运行时或从 UI 连接 Cursor、GitHub Copilot 等服务接入模型；支持本地/自托管 OpenAI 兼容端点。提供 macOS/Windows/Linux 安装包，本地优先存储数据；成本数字为估算值。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每个 agent 可独立选择运行时与模型，支持 300+ 模型、200+ 提供商
-- 本地/自托管模型：Ollama、LM Studio、llama.cpp 及 OpenAI 兼容端点
-- 跨团队移交图、看板与任务级执行日志
-- token 用量/预算分析与定时（cron）调度
+- 每 agent 独立选择运行时与模型，可混合 Claude Code/Codex/OpenCode/Cursor 等
+- 跨团队通信、handoff 与实时 agent 关系图
+- 按团队/项目/模型维度的 token 用量与预算告警（80%/100% 阈值）
+- 本地/自托管模型：Ollama、LM Studio、llama.cpp 等 OpenAI 兼容端点
 
 ## 适用场景
 
-- 把编码任务拆给多个 agent 团队并跟踪移交与阻塞
-- 混合使用已有订阅、API key 和本地模型组建团队
-- 为团队设置 token 预算并查看用量分析
-- 用定时任务让 agent 团队按计划自动运行
+- 让工程与 QA 两个 agent 团队协作完成一个开发任务并由 lead 汇报结果
+- 统一查看多个 AI 编码订阅账号的用量、成本与预算
+- 用定时调度让 agent 团队周期性执行任务
 
 ## 场景标签
 
@@ -38,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L16:  Free, open-source desktop app for macOS, Windows and Linux. For coding and broader project work. 300+ models · 200
 > L123: Agent Teams AI is a free, open-source workspace for building and running AI teams across Codex, Claude Code, OpenC
 > L141: - **Multi-provider orchestration** — choose a runtime and model for each teammate. Auto-detect installed Claude Co
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `46191c9b8003` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a5237f387052` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/motherduckdb/motherduck-cookbook) · [官网](http://motherduck.com/docs/cookbook) · 组织维护
 
-**给 MotherDuck 用户提供可直接运行的示例项目集**
+**为 MotherDuck 用户提供的即用型示例与模板集合**
 
-MotherDuck 官方示例集（cookbook），包含两类条目：仓库根目录的独立示例项目（dbt 转换、数据摄取、应用/边缘集成、可观测性等）与 flight-plans/ 下的单文件 Flight 模板。每个示例为自包含文件夹，README 采用带 YAML front matter 的固定结构（工作原理、运行命令、安全注意事项等），可通过 get-starter 脚本拉取单个示例，也可经 MotherDuck MCP server 供 agent 读取。运行多数示例需要 MotherDuck 账号与 token。
+MotherDuck 官方示例集：每个示例为自包含文件夹，含可运行代码与结构化 README（YAML front matter + 固定章节），可直接运行，也可通过 MotherDuck MCP server 供 agent 读取与参数化。条目分两类：根目录的独立项目（dbt、数据摄取、应用与边缘集成、监控）与 flight-plans/ 下的单文件 Flight 模板。提供 get-starter 脚本按名称拉取单个示例，CI 发布 catalog.json 供程序化消费。使用需 MotherDuck 账号与 token。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ MotherDuck 官方示例集（cookbook），包含两类条目：仓库根目录�
 
 ## 能力要点
 
-- 示例带结构化 front matter 与统一章节，供 agent 与人类阅读
-- get-starter 脚本用 git sparse checkout 拉取单个示例
-- CI 发布 catalog.json，含每个示例的文件清单与元数据
-- 示例覆盖 dbt、dlt、Cloudflare Workers、Vercel、Grafana 等集成
+- 示例 README 采用 agent 技能式结构：front matter、运行命令、可调参数表、安全注意事项
+- get-starter 脚本经 git sparse checkout 拉取单个示例文件夹
+- CI 将 catalog.json 作为 GitHub Release 资产发布，含文件清单
+- Flight 模板由 agent 适配后通过 MD_CREATE_FLIGHT/MD_RUN_FLIGHT 部署
 
 ## 适用场景
 
-- 按场景找 MotherDuck 数据摄取、转换、可视化的可运行起点
-- 让 agent 读取示例并通过 Flight 模板适配部署
-- 搭建 MotherDuck 的监控与可观测性仪表板
+- 用 dbt/dlt 从 S3、API、Postgres 摄取数据到 MotherDuck
+- 从 Cloudflare Workers/Vercel/Next.js 查询 MotherDuck
+- 定时调度 Flight 刷新表并监控查询与存储指标
+- 让 agent 读取模板并按用户场景适配部署
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`精选清单` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: A cookbook of opinionated, ready-to-use examples for building with MotherDuck.
-> L90: Every example README starts with YAML front matter holding these nine keys,
-> L213: - **MotherDuck account** - sign up (free tier available)
+> L7: reads like an agent skill: minimal front matter for discovery, plus a body that
+> L19: - **Examples** at the repo root are standalone projects: dbt projects, app and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `2b252d4c13f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `708a84aa8d81` · [字段定义](../../DATASET.md)*

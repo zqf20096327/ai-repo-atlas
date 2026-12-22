@@ -2,9 +2,9 @@
 
 ⭐ 62 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
-**Google Colab 桌面管理工具：跑 ComfyUI、省 CU、LLM 代理**
+**免费桌面端 Google Colab 管理：GPU 排队、自动关机、ComfyUI 部署**
 
-基于 google-colab-cli 的 Windows/macOS Go 桌面应用，面向在 Google Colab 上跑视频模型与 LLM 的用户。内置部署脚本一键在 ComfyUI 运行 MiniMax H3/H3 Flash 工作流，按优先级排队 GPU 并自动回退，检测空闲 10 分钟后关停运行时以节省 Compute Units，成品片段写入 Google Drive，并通过 SSH 隧道在浏览器打开 ComfyUI。LLM 代理模式可将 Colab 上的模型接入本地编码工具。依赖官方 Colab CLI 与 Google 账号。
+基于官方 google-colab-cli 构建的 Windows/macOS 桌面应用，用 Go 编写。核心功能：一键部署 MiniMax H3/H3 Flash 的 ComfyUI 工作流、按优先级排队 GPU 并自动回退、检测空闲后自动关闭运行时以节省 Compute Units、将渲染片段备份到 Google Drive、通过 SSH 隧道在本地浏览器打开 ComfyUI；另含 LLM Proxy 模式，把 Colab 上的模型接入本地编码工具。运行时操作均调用官方 CLI，凭证加密存储于系统钥匙串。Windows 需 WSL 2 + Ubuntu 24.04。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键部署 MiniMax H3/H3 Flash 到 ComfyUI，含 GPU 队列与自动回退
-- 空闲检测后自动关停运行时以节省 Compute Units
-- H3 权重经 rsync 复制到 VM 本地 NVMe，成品片段直接写入 Drive
-- LLM 代理模式内置 llama.cpp 代理启动器与多种编码工具配置写入
+- 基于官方 google-colab-cli，凭证存于 macOS Keychain / Windows 凭证管理器
+- 空闲检测后自动关闭运行时并回查会话列表验证停止
+- 一键部署 H3/H3 Flash/GGUF/LLM Proxy 等 7 种任务模板，GPU 优先级排队与回退
+- H3 权重经 rsync 复制到本地 NVMe，成品片段直写 Drive outputs/
 
 ## 适用场景
 
 - 在 Colab 上批量渲染 H3 视频并自动备份到 Drive
-- 夜间空闲运行时自动关停以省 Compute Units
-- 把 Colab 云端 GPU 上的模型接入 Claude Code 等本地编码工具
+- 夜间防止 GPU 空跑浪费 Compute Units
+- 把 Colab 云 GPU 作为本地 AI 编码工具的模型后端
 
 ## 场景标签
 
-`视频生成` `模型网关` · 领域:Agent 开发
+`模型网关` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Colab Tools is a free, MIT-licensed Google Colab desktop app for Windows 11 x64 (WSL 2 with Ubuntu 24.04) and macO
 > L41:  - **How Colab Tools helps**. It uses deployment status, the ComfyUI queue, and available GPU and CPU load signals 
-> L62: Need a cloud GPU to power your local AI coding tools? Switch the recipe to **大模型代理 (LLM Proxy)** right inside the H
+> L114: - **Strictly Official CLI Execution**: Runtime start/stop, quota checks, SSH tunnels (`colab ssh --proxy-mode`), a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `5815238b4bd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `70199d18f80d` · [字段定义](../../DATASET.md)*

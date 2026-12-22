@@ -1,10 +1,10 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 100 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
+⭐ 100 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness MCP client 提供的服务器管理与工具试用控制台**
+**为 DeepSeek Harness 用户提供 MCP 服务器管理与诊断控制台**
 
-以 dsh-plugin 形式安装的 MCP 管理控制台，运行在官方 DeepSeek Harness MCP client 之上：通过 /mcp 命令查看各 server 的传输、目标、工具数与连接状态，提供健康诊断、连通性探测与经官方工具管线的工具试用调用；设置页支持 config.servers 的增删改、OAuth 授权管理与凭据引用。写入默认关闭，开启后受 owner-only、一次性 preview token、consent gate、自动备份与 loader 复验约束；传输与协议由官方实现，插件不自己实现。
+构建在官方 DSH MCP manager/client 之上的社区插件，提供 Web 设置页与 /mcp 命令两类界面：展示各 MCP 服务器的实时连接状态与健康诊断（含自愈建议）、经官方 Settings 执行 config.servers 增删改启停（写入默认关闭、自动备份与回滚）、OAuth 授权管理，以及经官方 ctx.tools.execute() 管线的隔离工具试用台。需宿主 DSH >=0.3.0-rc.4 与 Node >=24.9.0；面板内容与试用结果不进入模型上下文。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- /mcp 命令提供状态行、health 自愈建议、probe 探测与 call 试用调用
-- 插件页提供 manager 条目 CRUD、OAuth 管理与 schema 感知工具试用台
-- 写入默认关闭，带 preview token、consent gate、备份与复验机制
-- 面板内容不进入模型上下文，敏感值渲染前打码
+- /mcp 命令族提供状态摘要、健康诊断、连通性探测与工具试用调用
+- config.servers CRUD 走官方 Settings，带 revision 冲突检测与时间戳备份回滚
+- 工具试用结果与密钥打码后仅面板可见，不注入模型上下文
+- 写入默认关闭，agent 运行时强制走宿主审批链
 
 ## 适用场景
 
-- 不用手改 YAML，在设置页增删改 MCP 服务器配置
-- 排查 MCP 服务器连接失败原因并获得自愈建议
-- 在接入模型前试用 MCP 工具调用并查看结果
-- 管理 MCP 服务器的 OAuth 授权与凭据引用
+- 在 DSH Web GUI 中集中观测 MCP 服务器的连接健康与故障原因
+- 通过表单安全地增删改 MCP 服务器配置并管理 OAuth 授权
+- 在隔离试用台中调用 MCP 工具而不触发或污染模型上下文
 
 ## 场景标签
 
- · 领域:开发者工具/LLM基础设施
+ · 领域:AI 工具链/MCP 管理基础设施
 
 ## 证据(README 行号)
 
-> L11: 官方 DeepSeek Harness MCP client 的管理控制台：不用再手改 YAML，在 **插件 → MCP** 里查看实时状态、增删改服务器、管理 OAuth、看健康诊断、试用工具调用。
-> L42: 官方 MCP client 是桥接层：每个 MCP 服务器一行 `@deepseek-ai/dsh-mcp-client`（独立行）或官方 manager 的一个 `config.servers` 条目，由它连接传输、同步工具、注
-> L92: `dsh-mcp-panel` 是官方 MCP client 之上的体验层：官方 manager 的实时视图、Settings 原生配置写入、旧行可逆 patch 写入，以及 schema 感知的工具试用。
+> L22: 官方 `@deepseek-ai/dsh-mcp-manager`（0.3 标准 profile）与 `@deepseek-ai/dsh-mcp-client`（旧独立行）是唯一的 MCP 桥接层。`dsh-mcp-panel` 
+> L128: - **适用范围**：适合希望在 DSH Web GUI / 命令面集中观测 MCP 连接健康、通过 Settings 安全增删改服务器、管理 OAuth 并隔离试用工具的用户。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ee8e75ff830e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9f37a6fd95fd` · [字段定义](../../DATASET.md)*

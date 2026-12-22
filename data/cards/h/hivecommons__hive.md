@@ -2,9 +2,9 @@
 
 ⭐ 107 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hivecommons/hive) · [官网](https://hive.hivecommons.dev/) · 组织维护
 
-**AI 编码 agent 的仓库治理与协作调度平面**
+**给 AI coding agent 提供工作治理与审计的开源平台**
 
-Hive 定位为维护代码仓库的 AI 编码 agent 的治理层，自称不是模型网关或推理服务器。它将 agent 连接到共享任务队列、项目规则与评审记录，支持任务认领去重、预算与重试上限、权限分支规则、外部文本注入指令过滤，并提供动作日志与评审追踪。代码保留在 GitHub/GitHub Enterprise，任务可来自 GitHub Issues/Projects、Linear 或 Jira；贡献者可自带 agent 与模型密钥。部署方式包括 Docker Compose、Podman、Kubernetes 或托管服务。
+Hive 定位为 AI 编码代理的工作治理层（work-governance plane），明确声明自己不是模型网关或推理服务器。它把共享任务队列、项目规则、权限控制与评审记录连接起来，接入 GitHub/GitHub Enterprise，任务来源支持 GitHub Issues、GitHub Projects、Linear 与 Jira。机制包括任务认领防重复、预算与重试上限、外部文本的隐藏指令过滤、活动日志与评审审计记录（需启用）。代码与 agent 保留在用户侧，模型 key 不上传。Go 编写，支持 Docker Compose、Podman、Kubernetes 与托管部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hive 定位为维护代码仓库的 AI 编码 agent 的治理层，自称不是�
 
 ## 能力要点
 
-- 为多个 agent 提供共享队列、任务认领与预算/重试限制
-- 治理机制：权限设置、人工挂起、分支规则保留与提示注入过滤
-- 评审与审计记录：链接变更、评审、检查与操作日志
-- 支持 Docker Compose / Podman / Kubernetes / 托管多种部署方式
+- 任务认领、预算与重试限制，避免重复与失控运行
+- 外部文本进入 agent 前做隐藏指令（prompt injection）过滤
+- 权限治理：可设定查看/设置/合并权限并保留分支规则
+- 活动日志与评审记录链接变更、评审与检查（需显式启用）
 
 ## 适用场景
 
-- 让多个 AI agent 协作处理仓库的 issue、PR 与失败检查
-- 对 agent 的可执行操作做事前权限管控与事后审计
-- 团队中人与 agent 混合协作并避免重复劳动
+- 让多个 AI agent 与人协作维护仓库并防止撞车
+- 在放开 agent 自主性前先设定谁能做什么的边界
+- 追踪 agent 提交的 PR 评审通过率与变更历史
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Hive 定位为维护代码仓库的 AI 编码 agent 的治理层，自称不是�
 
 > L21: Hive is the work-governance plane for AI coding agents that maintain repositories. It is not a model gateway or an 
 > L103: An agent can write code. Hive connects agents to a shared queue, project rules and review records.
+> L130: |Docker Compose|Compose quick start|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `8cb7b5aa4cad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fd28921f6632` · [字段定义](../../DATASET.md)*

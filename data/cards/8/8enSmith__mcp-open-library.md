@@ -2,9 +2,9 @@
 
 ⭐ 105 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
 
-**面向 AI 助手的 Open Library 图书检索 MCP 服务器**
+**Open Library 的 MCP 服务器：让 AI 助手检索图书与作者信息**
 
-实现 Model Context Protocol 的服务器，封装 Internet Archive 的 Open Library API，向 MCP 兼容客户端（如 Claude Desktop）暴露九个只读查询工具：按题名/作者/主题/ISBN 等检索图书与作者、获取作者详情与照片 URL、获取封面 URL、查询作品的完整记录及各版本列表。所有搜索分页返回（默认 10 条、上限 50），失败以 isError 工具结果返回供助手自行纠正。通过 npx 直接运行，也可 Docker 构建测试，运行需 Node v22+。
+实现 Model Context Protocol 的服务器，将 Internet Archive 的 Open Library API 封装为 9 个只读工具：按书名/作者/主题/ISBN 等检索书目、查询作者详情与照片、获取封面 URL、查询作品完整记录及版本列表，结果以 JSON 投影返回并支持分页。任何 MCP 兼容客户端（如 Claude Desktop）可接入；通过 npx 免安装运行，也可手动构建、经 MCP Registry 安装或用 Docker 测试。所有工具标注 readOnlyHint。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 九个只读查询工具覆盖图书/作者/作品/版本检索，带 readOnlyHint 注解
-- 搜索结果分页（limit 默认 10、上限 50），返回 JSON 投影而非原始载荷
-- 封面/照片工具先验证图片存在再返回 URL
-- 支持 npx 快速启动、Claude Code 一条命令添加、MCP Registry 命名安装
+- 9 个只读 MCP 工具覆盖书目检索、作者详情、封面与版本查询
+- npx 免安装启动，提供 Cursor/VS Code 一键安装按钮与 MCP Registry 发布
+- 检索支持 Solr 自由查询、排序与分页（limit 上限 50）
+- 工具标注 readOnlyHint/openWorldHint，错误以 isError 结果返回
 
 ## 适用场景
 
-- 让 Claude Desktop 等助手查询图书与作者信息
-- 在对话中按 ISBN 获取书籍详情与封面图
-- 通过作品 key 查询某本书的全部版本信息
+- 在 Claude Desktop 里自然语言查书和查作者资料
+- 让 AI 助手根据 ISBN 获取书籍版本与封面信息
+- 接入自建 MCP 客户端扩展图书目录检索能力
 
 ## 场景标签
 
- · 领域:AI 生态/MCP 工具
+ · 领域:AI 生态/MCP 工具服务
 
 ## 证据(README 行号)
 
-> L9: A Model Context Protocol (MCP) server for the Open Library API that enables AI assistants to search for book and aut
-> L17: This project implements an MCP server that provides tools for AI assistants to interact with the Open Library. It a
-> L106: This server implements the Model Context Protocol, which means it can be used by any MCP-compatible AI assistant o
+> L10: A Model Context Protocol (MCP) server for the Open Library API that enables AI assistants to search for book and au
+> L18: This project implements an MCP server that provides tools for AI assistants to interact with the Open Library. It a
+> L105: This server implements the Model Context Protocol, which means it can be used by any MCP-compatible AI assistant o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `d2fbd6b8f0f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0a262a52896d` · [字段定义](../../DATASET.md)*

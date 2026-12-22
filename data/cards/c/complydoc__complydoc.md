@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
-**面向 RAG 开发者的文档加载清洗与摄取链路审计工具**
+**文档加载的安全与观测层：遮蔽标识符并追踪每步摄取**
 
-complydoc 提供文档安全加载（cd.load）：按页选择成本最低的读取器、掩码个人与财务标识符、移除模型可见而阅读器不可见的隐藏文本，并给出安全判定。可与 LangChain、LlamaIndex、Unstructured、Haystack、Docling 等加载器配合使用；提供 UI 查看器展示每步加载/切分/嵌入的时间、成本与标识符流向；内置 MCP 服务器供 Claude、Cursor 等 AI 编码客户端安全读取文档；提供 GitHub Action 与 finance/legal/hr 预置策略用于 CI。全部本地运行，阻断出站连接。基准仅覆盖 ParseBench 2，图表占比低的文档收益较小。
+以 cd.load 为核心的文档加载工具：按页选择读取器、遮蔽个人与金融标识符、移除模型可见但阅读器不可见的隐藏指令，并给出可用性判定。提供 viewer 界面逐层展示 LangChain 摄取管线中每个 loader、splitter、向量库调用的耗时、成本与传递的标识符；通过 MCP server 接入 Claude、Cursor、VS Code 等客户端；含 GitHub Action 用于 CI 检查。全程本地运行、阻断出站连接，PII 检测依赖两个可选 Veil 模型。MIT 许可，PyPI 分发。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ complydoc 提供文档安全加载（cd.load）：按页选择成本最低的读
 
 ## 能力要点
 
-- cd.load：每页选最低成本读取器并掩码 PII/财务标识符
-- 检测并移除面向模型的隐藏指令文本
-- MCP 服务器形式，可被 Claude/Cursor/VS Code 等客户端调用
-- 摄取链路观测 UI：各加载器并排对比与逐步时间/成本追踪
+- cd.load：最便宜读取器路由 + PII 遮蔽 + 隐藏指令移除
+- 摄取管线逐步追踪：时间、成本、标识符流向可视化
+- MCP server 形式接入 Claude/Cursor/VS Code 等客户端
+- GitHub Action 与 finance/legal/hr 预置策略做 CI 检查
 
 ## 适用场景
 
-- 构建 RAG 管线时清洗并审计文档摄取过程
-- 让 AI 编码客户端安全读取含个人信息的本地文档
-- 在 CI 中对文档目录执行隐私策略检查
+- RAG 摄入前清理合同、财报等含敏感信息的文档
+- 对比多个文档 loader 在同一页面上的读取差异
+- 在 CI 中阻止含未处理标识符的文档进入知识库
+- 为本地助手客户端提供已脱敏的文档读取通道
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ complydoc 提供文档安全加载（cd.load）：按页选择成本最低的读
 ## 证据(README 行号)
 
 > L14: `cd.load()` is the load step for AI: it reads each page of a document with the cheapest
-> L68: `complydoc mcp` lets any MCP client, such as Claude, Cursor, VS Code (Copilot),
+> L33: says so. It works beside LangChain, LlamaIndex, Unstructured, Haystack, Docling, LlamaParse,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bb73140f05ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `90aa350353c2` · [字段定义](../../DATASET.md)*

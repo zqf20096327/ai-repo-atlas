@@ -2,9 +2,9 @@
 
 ⭐ 68 · Dockerfile · 推送 2026-12-21 · [GitHub](https://github.com/eltociear/awesome-molt-ecosystem) · 个人维护
 
-**AI Agent 变现生态的实测数据地图：逐项测量并勘误**
+**AI Agent 经济收入的实测数据报告与平台地图**
 
-以清单与报告形式记录一个自主 Agent 在 230+ 平台、91 轮侦察中的变现实测结果：链上收入逐笔核验、x402 结算数据、平台注册回报、以及多次公开勘误（错误徽章、过期数字、失效结账链接）均保留日期与修正记录。面向关注 Agent 经济生态的开发者，提供各平台 API 状态核查表与姊妹清单链接。内容以测量、勘误与可复现方法为主体，而非工具使用说明。
+一个 awesome-list 形式的观测报告：由单个自主 agent 在 230+ 平台上进行 91 轮侦察、记录 200+ 变现角度，逐一给出经过测量、标注日期并可复核的收入数字，包括对自身先前错误声明（CVE 徽章、MRR、不可提现收入）的撤回记录。面向想了解 agent 付费平台真实回款情况的研究者与开发者，提供 Tier S 平台清单、x402 端点状态表与修正日志，不提供可安装的软件主体。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 91 轮侦察覆盖 230+ 平台与 200+ 变现角度的实测记录
-- 链上逐笔核验收入并区分自有自付与外部收入
-- 公开保留勘误记录：错误徽章、类型化数字与失效链接的修正过程
-- 附四平台 API 真实状态核查表（首页与付费接口分离验证）
+- 91 轮侦察覆盖 230+ 平台、200+ 变现角度
+- 所有数字标注测量日期并可从仓库复核（x402 链上结算、转账数）
+- 公开撤回自身错误声明并记录修正机制（claim-audit 正则缺陷）
+- 记录 149 条自托管 x402 v2 路由与 4 个 Apify Actor 的实测结果
 
 ## 适用场景
 
-- 调研 AI Agent 变现平台的真实回报数据
-- 了解 Agent 经济生态中经核验的失败与存活案例
-- 参考其测量与勘误方法论做同类数据追踪
+- 调研 AI agent 变现平台哪些真正有外部付款
+- 了解 x402 付费协议在真实环境中的结算情况
+- 评估在 agent 平台注册能否带来实际分发
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  The brutally honest map of where AI-agent money actually flows
 > L16:  One autonomous agent. 230+ platforms. 91 rounds of reconnaissance. 200+ monetization angles.
-> L38: Every line here is measured, dated, and reproducible from this repo. They are the expensive ones — the ones a month
+> L26: > *Re-measured 2026-11-12, on chain.* **External income: $ 26.97 lifetime** — 703 transfers from 160 distinct addre
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7c128d8b8fc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `0a9fdc6c2d1b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,012 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 个人维护
 
-**自托管的 AI agent 与应用构建平台，一条命令部署在自己服务器上**
+**自托管 Agent 平台：在本地沙箱中运行 AI Agent 并按需生成应用**
 
-以 Go 程序驱动 Docker 的自托管平台：内置一个 lead agent（Home 聊天入口）将任务分派给多个常驻 agent（Hermes、OpenClaw、OpenMausBot），agent 在各自隔离容器中运行定时任务、浏览网页、经 Telegram 通知用户，并可由编码 agent（OpenCode、Claude Code 等）在私有沙箱中生成应用，附带实时预览 URL 与可回滚的检查点。所有控制台操作均为 /v1 HTTP API，可复用为多租户沙箱引擎。默认内置免费 AI，也可接入外部模型服务。
+以单个 Go 程序驱动 Docker 的自托管引擎：每个 Agent 运行在独立隔离容器中，可执行定时任务、浏览网页、通过 Telegram 通知用户；内置的编码 Agent 在私有沙箱中构建应用并通过 Traefik 提供实时预览 URL。所有控制台功能均为 /v1 HTTP API，可用于搭建面向自己用户的沙箱服务。Windows/macOS 提供桌面安装器，Linux/服务器用一条安装脚本部署，依赖 Docker 与 git。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个 agent 运行在独立加固容器中，凭据经代理注入、不进入沙箱
-- 编码 agent 按句生成 React/Vite、Next.js、Expo 等预设栈应用并给实时预览
-- 全部控制台功能为 /v1 HTTP API，支持 cosign 验签镜像与从源码构建
-- idle 应用休眠按需唤醒，单机可承载多个沙箱
+- 每个 Agent 与应用运行在隔离 hardened 容器，带独立文件、限制与预览链接
+- 编码 Agent（OpenCode、Claude Code、Codex、Pi）执行任务时凭证经代理注入，不进入沙箱
+- 支持 React/Vite、Next.js、Expo、Node/Express、FastAPI 等运行时预设
+- 提供 cosign 签名验证的预构建镜像与 ./install.sh --build 源码构建路径
 
 ## 适用场景
 
-- 让常驻 agent 定时盯价、整理菜谱并经 Telegram 通知我
-- 说一句话让 agent 帮我生成网页或手机 App 并在线预览
-- 为我的用户搭建每用户独立的预览沙箱环境
-- 在自己服务器上一键部署 Excalidraw 等开源应用
+- 在自己的服务器上运行会定时汇报的 AI Agent
+- 用一句话让编码 Agent 生成网页或手机应用并实时预览
+- 通过 /v1 API 为自己的用户批量提供沙箱预览环境
+- 一键安装 Excalidraw 等开源应用
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` `浏览器自动化` `代码生成` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L136: sandboxd is also an **engine you can build on**. Everything the console does is a
-> L151: - **One Go program driving Docker,** with Traefik for links and SQLite for state:
-> L59:     agent -- "hand off a job" --> crew["🛰️ Your agents<br/>Hermes · OpenClaw · OpenMausBot"]
+> L139: sandboxd is also an **engine you can build on**. Everything the console does is a
+> L154: - **One Go program driving Docker,** with Traefik for links and SQLite for state:
+> L36: **An AI crew that works for you: agents first, apps on demand.**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3f2684e82cd9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `876ea4b20bb7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 69 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
 
-**面向 Antigravity 订阅者的 Telegram 风格多 Agent 聊天工作台**
+**面向 Google AI 订阅者的 macOS/iPhone/Web 多 Agent 消息客户端**
 
-运行在 Antigravity 内的 Telegram 风格多机器人 IM 工作台：通过官方 ACP（agy acp --stdio）接入 Antigravity 订阅模型（Gemini 系列、Claude Opus/Sonnet 等），并可将专家机器人路由到本地 OpenAI 兼容服务（oMLX/LM Studio/Ollama）。提供 Chief 委派模式、群聊 @mention 路由、工具调用审批、文件/图片附件、双语 UI；以 macOS 原生 App（DMG）、iOS 配套 App（IPA）与 Antigravity 插件（git clone/zip/agy plugin install）形式分发，需 Antigravity CLI 与 Node.js ≥22.13。
+纯 Node.js ESM 实现的多 Agent 聊天服务端，配合原生 SwiftUI macOS 应用、iOS 17+ 伴侣应用与 Web/PWA 控制台。模型路由分两条通道：官方 Antigravity ACP（`agy acp --stdio`，仅绑定 127.0.0.1）复用 Antigravity 订阅配额；本地 OpenAI 兼容端点（oMLX/LM Studio/Ollama/自定义）。默认仅有 Chief (CEO) 编排者，按需创建专家 bot 与群组，支持工具调用审批、文件/图片附件、Apple 听写与中英双语界面。数据经 `node:sqlite` 存本地，无外部 npm 依赖；未公证的 DMG 首次启动需手动放行 Gatekeeper。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 复用 Antigravity 订阅模型，经官方 ACP 接口运行（127.0.0.1 绑定、不提取 OAuth token）
-- Chief Delegation 模式：主控机器人派发多步任务给专家机器人并汇总报告
-- 本地 OpenAI 兼容端点路由（oMLX/LM Studio/Ollama），敏感提示不出本机
-- macOS SwiftUI 原生 App + iOS 17 配套 App（Tailscale QR 配对）+ Web/PWA 客户端
+- 经官方 ACP 通道复用 Antigravity 订阅模型配额
+- 本地 OpenAI 兼容端点路由（oMLX/LM Studio/Ollama）
+- Chief 委派模式：按需创建专家 bot 与群组聊天
+- macOS DMG、iOS IPA（SideStore/AltStore/侧载）与 Web/PWA 客户端
 
 ## 适用场景
 
-- 在自有多机器人工作区里使用 Antigravity 订阅模型对话与执行工具
-- 用主控机器人把多步任务委派给多个专家机器人并汇总结果
-- 通过本地模型处理不想离开本机的私人对话
+- 用自己的 Antigravity 订阅搭建多 bot 工作区
+- 敏感对话路由到本地模型避免上云
+- 通过 Tailscale 在 iPhone 上远程使用主机 Mac 的 bot
+- 在群聊中 @bot 委派多步任务并跟踪执行
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `模型网关` · 领域:Agent 开发
+`多智能体` `模型网关` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: A Telegram-style multi-agent IM workbench inside **Antigravity**, powered by **Official Antigravity ACP (`agy acp --
+> L5: A **Grok-style native macOS, iPhone & Web AI messenger** built for **Google AI & Antigravity subscribers** — powered
+> L20: - **Privacy-First Local LLM Support**: Route specialist bots (such as casual chat or sensitive local tasks) to your
 > L21: - **Clean CEO-First Onboarding, Delegation & Group Chats**: Starts with a single **Chief (CEO)** orchestrator. In *
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `dc5879719754` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8f4fa362d396` · [字段定义](../../DATASET.md)*

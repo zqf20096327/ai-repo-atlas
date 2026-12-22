@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AMRITO-KUNDU/llmscribe) · [官网](https://llmscribe.vercel.app) · 个人维护
 
-**为 AI 编码 agent 提供统一安全文件系统接口的 MCP 服务器**
+**为 AI 编码 agent 提供跨平台安全文件系统操作接口的 MCP 服务器**
 
-LLMScribe 将 AI 编码 agent 通常依赖的 shell 文件操作（ls/grep/cat）替换为十四个结构化操作：项目树映射、字面搜索、按行读取、依赖追踪、Git diff、文件写入与编辑等，输出为确定性 JSON，在 Linux/macOS/Windows 行为一致。提供 MCP 服务器、CLI、Python 库三种形态，写入路径有路径防护、原子写入与密钥遮蔽。无网络访问、无嵌入、无排序。核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extras。
+面向 AI 编码 agent 的文件系统基础设施：以 MCP 服务器、CLI 工具和 Python 库三种形态提供 14 项结构化操作，覆盖项目树映射、字面量搜索、按行范围读取、Python/JS/Java/Go/Rust/C++ 依赖追踪、Git diff 与文件写入。写入经路径守卫、原子操作与精确字符串替换，默认遮蔽密钥，遵循 .gitignore 语义，输出确定性 JSON。本地运行，无网络访问与遥测；核心包仅依赖 pathspec，MCP 服务器与框架适配器为可选 extras。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ LLMScribe 将 AI 编码 agent 通常依赖的 shell 文件操作（ls/grep/cat�
 
 ## 能力要点
 
-- 十四个操作在 MCP 服务器、CLI、Python 库三形态中保持一致
-- 确定性 JSON 输出，跨 Linux/macOS/Windows 一致
-- 路径防护与原子写入，默认遮蔽 API 密钥等敏感信息
-- 可选 extras 提供 LangChain/LlamaIndex/PydanticAI/smolagents 适配器
+- 14 项操作在 MCP/CLI/Python 三种接口下行为一致
+- 路径守卫、原子写入、精确字符串替换的安全文件读写
+- 密钥遮蔽与 .gitignore 语义的确定性输出
+- 支持 Python、JS/TS、Java、Go、Rust、C/C++ 的依赖图追踪
 
 ## 适用场景
 
-- 让 Claude Code、Cursor 等 agent 以结构化方式读取和修改代码库
-- 为 agent 提供依赖追踪与 Git diff 等 shell 之外的仓库操作
-- 在 agent 工作流中控制上下文窗口用量（--depth/--lines 截断上报）
+- 让 Claude Code、Cursor 等 agent 结构化读取和修改代码库
+- 控制上下文窗口：按需 map→search→read 而非塞入整个仓库
+- 跨 Linux/macOS/Windows 保持 agent 文件操作行为一致
+- 在 Python/LangChain 等框架中以库形式集成仓库操作能力
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ LLMScribe 将 AI 编码 agent 通常依赖的 shell 文件操作（ls/grep/cat�
 
 ## 证据(README 行号)
 
-> L17: **Repository infrastructure for AI coding agents.**
-> L37: An MCP server, a command line tool and a Python library from one core. Works with any MCP client — Claude Code, Cur
-> L91: - **Local-only**: no network access, no hosted service, no telemetry.
+> L43: An MCP server, a command line tool and a Python library from one core. Works with any MCP client — Claude Code, Cur
+> L55: An AI coding agent that wants to understand your repository normally has one interface: the shell. `ls`, `find`, `g
+> L57: LLMScribe replaces that with fourteen structured operations that behave the same everywhere:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `1ee06488e4fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1faa8612e929` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # h4lo-void/bageo-call
 
-⭐ 87 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
+⭐ 87 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/h4lo-void/bageo-call) · 中文 README
 
-**让 Gemini Live 用你自己的 SIM 接听和代打电话的自托管 AI 电话助手**
+**用你自己的号码接听/拨打 AI 电话，需已 root 备用安卓机**
 
-运行在备用已 root 安卓手机（Pixel）上的 AI 电话助手：用你自己的号码接听来电、可代为拨出电话，支持销售/诈骗电话拖延周旋、实时通话转录与摘要。通话经 Gemini Live 生成语音，需自备 Gemini API key 与网络。通过 KernelSU/Magisk 模块安装到手机，控制台可跑在电脑（Windows/macOS/Linux 安装包）或 Docker 镜像，也可完全独立运行在手机上。无法离线运行，不支持 iPhone。
+Bageo 是一个自托管的开源 AI 电话助手：运行在已 root 的备用 Android 手机（装 KernelSU/Magisk 模块）上，用机主自己的 SIM 卡通过 Gemini Live 接听和拨打电话。功能包括来电接听、销售/诈骗电话拖延对话、通话转录与摘要、按对方语言应答（限语音模型官方支持的语言）、代打电话。需要用户提供自己的 Gemini API key，无网络即不可用；不含紧急呼出。桌面端提供 Windows/macOS/Linux 安装包，也可全手机独立运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用自有 SIM 卡的备用安卓手机以本人号码接听/代打电话
-- 销售与诈骗电话"让对方继续说"策略，不泄露信息不承诺
-- 实时通话转录、摘要与来电筛选
-- 提供 KernelSU/Magisk 模块、桌面安装包与 Docker 镜像多种部署方式
+- 通过备用 root Android 手机用机主 SIM 接听/拨打 AI 电话
+- 销售与诈骗来电的"拖延对话"策略，不泄露信息、不代为承诺
+- 通话实时转录与摘要
+- 提供 KernelSU/Magisk 模块安装与全手机独立运行模式
 
 ## 适用场景
 
-- 未接来电自动转给 AI 代接并生成摘要
-- 拦截销售和诈骗电话让 AI 拖延周旋
-- 把要做的事写给 AI 让它替我打电话
+- 漏接来电由 AI 代接并给出摘要
+- 把销售和诈骗电话交给 AI 拖延对话
+- 让 AI 按交代事项代打电话
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: Bageo answers calls on your own number, and can place calls for you. Self-hosted and open source. You need a rooted
 > L24: - **Answers calls.** It lets the phone ring once, then picks up in the answer style you chose. It hangs up when the
-> L73: **Can it run offline, without Google?** No. Calls go through Gemini Live. You need a network and a key. See the Roa
+> L26: - **Places calls for you.** Write down what needs doing, and it makes the call. If it is not sure, it asks you on s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0446b459973f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `93039a4fe6b3` · [字段定义](../../DATASET.md)*

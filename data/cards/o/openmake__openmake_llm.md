@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
-**自托管 AI 工作区：编排本地/开放权重模型与 agent 协作**
+**自托管 AI 工作区：编排本地/开放权重模型、agent 与工具协同完成任务**
 
-OpenMake 是自托管的开源 AI 工作区与 agent 运行时，通过 LiteLLM 网关接入本地 vLLM、Ollama 或任意 OpenAI 兼容端点，支持 BYOK。Planner 将单个请求拆分为搜索、推理、图像生成等多能力任务并行执行。Agent 运行时支持多轮工具调用、审批策略、Docker 沙箱代码执行、并行子代理与目标判定；提供 Deep Research、23 个内置工具、MCP 服务器目录与技能扩展安装。通过一键安装脚本部署，依赖 Docker、PostgreSQL、Redis，经 PM2 运行。
+自托管的 AI 工作区与 agent 运行时，通过 LiteLLM 网关接入 vLLM、Ollama 或任意 OpenAI 兼容端点，支持 BYOK 密钥加密存储。核心机制包括 Planner 将请求拆分为多模型能力任务（文本/视觉/图像/语音）、多回合 agent 任务（Docker 沙箱执行代码、审批策略、子 agent 并行）、Deep Research 引用报告（导出 PDF/DOCX）、23 个内置工具与 MCP 服务器目录。依赖 PostgreSQL、Redis，单机 PM2 + Docker 部署，提供一键安装脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenMake 是自托管的开源 AI 工作区与 agent 运行时，通过 LiteLLM 
 
 ## 能力要点
 
-- Planner 将请求拆分为多能力任务并路由到指定模型
-- Agent 运行时：审批策略、Docker 沙箱执行、并行子代理、目标判定
-- 模型角色与按能力分配（视觉/图像/语音/代码），未分配能力明确报告不可用
-- Deep Research 引用报告可导出 PDF/DOCX，MCP 服务器可运行于隔离容器
+- Planner 按角色与能力路由多模型（agent/judge/research 等 7 种角色）
+- agent 运行时：Docker 沙箱代码执行、审批收件箱、断点恢复、并行子 agent
+- Deep Research 并行检索并生成带引用报告，可导出 PDF/DOCX
+- MCP 服务器目录与 Claude Code 约定的插件/技能适配
 
 ## 适用场景
 
-- 在自有服务器上编排多个本地模型协作完成复杂请求
-- 给 agent 下达目标并按审批策略控制风险步骤
-- 跨多个搜索源做带引用的深度研究报告
-- 通过 MCP 接入外部服务并隔离运行
+- 在自己的服务器上编排本地模型、搜索与 agent 完成多步任务
+- 为不同能力（视觉/图像/语音/代码）分配不同模型并对比效果
+- 生成带引用来源的深度研究报告并导出文档
+- 通过 MCP 和插件接入外部服务，扩展 agent 工具集
 
 ## 场景标签
 
-`AI 助手` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  Open-source AI workspace and agent runtime for local, open-weight, and OpenAI-compatible models.
 > L5:  OpenMake orchestrates specialized models, agents, MCP tools, research, and sandboxed execution
-> L42: Most self-hosted AI interfaces help you **talk to a model**. OpenMake is designed to **coordinate models, tools, an
-> L52: These projects sit at different layers, and they are not mutually exclusive: OpenMake serves local models through v
+> L50: |**OpenMake**|**Orchestrate models, agents, and tools for general AI work**|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `68fbe36c2134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9e2bd377a9ac` · [字段定义](../../DATASET.md)*

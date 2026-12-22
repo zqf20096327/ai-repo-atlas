@@ -2,9 +2,9 @@
 
 ⭐ 70 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
-**面向 AMD gfx906 显卡的 GGUF 本地 LLM 推理引擎**
+**面向 AMD gfx906 GPU 的 LLM 推理引擎**
 
-为 MI50、MI60、Radeon VII、Radeon Pro VII（gfx906）设计的 LLM 推理引擎，读取与 llama.cpp 相同的 GGUF 文件，自带 GPU kernel（原生量化 matvec、int8 prefill GEMM、MTP 投机解码），加载时无损重排权重。提供 OpenAI 兼容服务器及 Ollama、Anthropic API，支持流式、工具调用、结构化输出、嵌入与重排；上下文最高 1M（KV cache 放主机内存），支持单卡或双卡（层分割/张量分割）。以单一 Docker 镜像分发，内置终端聊天 Ruby-Harness；模型经 KLD 门限与 llama.cpp 输出比对。
+针对 AMD MI50、MI60、Radeon VII 与 Radeon Pro VII（gfx906）的 LLM 推理引擎，以 Docker 镜像发行，自带 GPU 内核（原生量化 matvec、int8 prefill GEMM、MTP 投机解码），加载时无损重排权重。运行 GGUF 模型文件，提供 OpenAI 兼容服务器与 Anthropic 端点，支持流式输出、工具调用、结构化输出、嵌入与重排序；上下文最高 262K，Qwen4-35B-A3B 在 KV 缓存放主机内存时可达 1M。README 给出与 llama.cpp 同卡同文件的逐量化测速与 KLD 质量校验。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取 GGUF 文件，自有 GPU kernel 与 MTP 无损投机解码
-- OpenAI、Ollama、Anthropic 三种 API 兼容的服务器，支持流式/工具调用/嵌入/重排
-- 单卡或双卡运行（层分割、张量分割、整卡副本三种模式）
-- 模型加载前检查显存适配并自动选择最大上下文
+- 针对 gfx906 卡的自有 GPU 内核与 MTP 无损投机解码
+- 提供 OpenAI、Ollama 和 Anthropic 兼容 API 服务器
+- 支持一到两块 gfx906 卡（文档含多卡方案）
+- 单卡最多 8 个并发槽位，KV 缓存可放主机 RAM
 
 ## 适用场景
 
-- 在 MI50/MI60 等旧款 AMD 卡上本地跑 Qwen 类 GGUF 模型
-- 起一个 OpenAI 兼容服务器给 Open WebUI、SillyTavern 等客户端用
-- 用双 16GB 显卡通过层分割装下更大的模型
+- 让退役的 AMD MI50/MI60 卡跑本地 GGUF 大模型
+- 在本地起 OpenAI 兼容 API 供工具调用与流式对话
+- 用 MTP 投机解码提高同卡同文件下的解码速度
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Ruby: an LLM inference engine for AMD MI50, MI60, Radeon VII and Radeon Pro VII (gfx906)
-> L20: the same GGUF files as llama.cpp and ships as one Docker image with an OpenAI-compatible server. How we measured, a
-> L114: - **Server:** OpenAI, Ollama and Anthropic APIs, streaming, tool calls, thinking, structured output, embeddings,
+> L17: **Ruby 2.2.0** runs Qwen and Inkling GGUF files and adds experimental Flint and Clef support on AMD gfx906 cards. I
+> L207: - **Server:** OpenAI, Ollama and Anthropic APIs, streaming, tool calls, thinking, structured output, embeddings,
+> L24: Ruby runs GGUF models on gfx906 with its own GPU kernels: native-quant matvecs, int8 prefill GEMMs, fused Gated
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b3ccdfc461ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `13f1dc9d47de` · [字段定义](../../DATASET.md)*

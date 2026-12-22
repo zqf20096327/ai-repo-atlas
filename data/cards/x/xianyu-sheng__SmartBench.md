@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
-**给安全/质量审计者用证据约束的 LLM 代码诊断工作台**
+**给代码审计者的证据约束诊断工具：LLM 假设须绑定源码事实**
 
-Python 编写的证据约束式代码诊断工作台：确定性分析器持有源码事实，LLM 仅能提出假设，经 resolver/validator 决定假设能否绑定到真实操作、类型与控制流，无法绑定的结论保持 unknown/abstained。覆盖资源泄漏、并发生命周期、错误处理、安全数据流等缺陷类别，支持 Python/Go 深度语义分析与多语言部分支持，输出 JSON/SARIF 报告。README 声明处于公测阶段，未建立通用未知 bug 的精确率/召回率，工作流为只读，需人工复核。
+以确定性静态分析为核心工作台：分析器产出源码事实，LLM 仅在证据门控流程（Proposer→Critique→Judge）中提出假设，resolver/validator 决定假设能否绑定回真实操作与控制流，未绑定则保持 unknown/abstained。支持 Python/Go 深度语义分析、JS/TS 部分支持，输出 JSON/SARIF 报告，提供 25 案例前后快照回归语料，并附真实项目 bug 报告的复现链路。面向评估该架构或执行人工复核审计的用户。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Python 编写的证据约束式代码诊断工作台：确定性分析器持有�
 
 ## 能力要点
 
-- 事实/假设双通道架构：EvidencePack 区分 fact-* 与 hypothesis-*，证据门拒绝假设 ID 当事实
-- 确定性 unified 分析无需 LLM，支持 JSON 与 SARIF 输出及 CI 退出码门控
-- 25 例 50 快照 before/after 回归语料与 6 个真实上游发现（含 go-imap 已合并修复）
-- check-branches 子命令跨活跃分支比对，检测发现是否已被修复
+- 证据门控：LLM 假设须绑定事实 ID 才能成为 finding，否则保持 unknown/abstained
+- 确定性 unified 分析无需 LLM，输出 JSON/SARIF 与退出码门控
+- 25 案例/50 快照回归语料与 6 个真实项目 bug 报告链路
+- check-branches 对比活跃分支避免重复提交已修复问题
 
 ## 适用场景
 
-- 对仓库做受控的、人工复核的 bug 审计
-- 在向开源项目提交发现前检查活跃分支是否已修复
-- 评估证据约束架构对 LLM 幻觉的抑制效果
-- 复现已知并发与资源生命周期缺陷语料
+- 对仓库做只读、需人工复核的受控代码审计
+- 在 CI 中按阈值门控确定性规则发现结果
+- 复现已知并发与资源生命周期缺陷的前后快照验证
+- 提交上游 issue 前检查活跃分支是否已修复
 
 ## 场景标签
 
-`代码审查` `模型评测` · 领域:编码与开发
+`多智能体` `代码审查` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **Evidence-constrained code diagnosis.** Deterministic analyzers own the source facts; an LLM may only *propose* hy
-> L58: The intended user today is someone evaluating the architecture or performing a controlled, human-reviewed repositor
-> L71: |Evidence-gated LLM review|defects outside the built-ins (panic paths, branch-specific leaks, concurrency call site
+> L141: `quick` runs the fused pipeline: `AnalysisSession` → deterministic rules → ProjectReader hypotheses → evidence res
+> L166: |`smartbench unified run`|None by default; deterministic rules only|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `283a51a46cd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `203cc5e676b2` · [字段定义](../../DATASET.md)*

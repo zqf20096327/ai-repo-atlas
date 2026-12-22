@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
 
-**为开发者提供开源 AI 原生项目的人工策展目录**
+**AI Native 开源项目策展目录：600+ 项目多维评分浏览**
 
-一个由人工维护并打分的开源 AI Native 项目目录：收录 agents、MCP servers、RAG 框架、AI 运行时与基础设施等项目，提供网格/热力图浏览、按类别筛选、项目详情页（含评分与 GitHub 指标）、作者页与双语（中/英）描述。评分在运行时从外部 API 获取（健康度、活跃度、社区、质量、可持续性五维，0-100）。数据以双语 Markdown + YAML frontmatter 存储，支持 JSON/CSV 导出，通过 CI 工作流每日刷新指标并自动清理已删除/归档仓库。本地以 npm 构建，部署在 Cloudflare Pages；另提供可在 AI 编码工具中安装的自然语言检索 skill。
+手工策展的开源 AI Native 项目目录，收录 agent、MCP server、RAG 框架、AI 运行时与基础设施共 600+ 项目。数据以双语 Markdown + YAML frontmatter 存储，提供网格/热力图浏览、分类页、作者页与项目详情页；评分（activity/community/quality/sustainability/health，0–100）通过外部 API 运行时获取并缓存，每日工作流刷新 GitHub 指标，health-check 自动对删除/改名仓库开 PR 处理。支持 JSON/CSV 导出，部署于 Cloudflare Pages。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 600+ 开源 AI 项目的人工策展与五维评分体系
-- 双语（中/英）项目数据与 JSON/CSV 导出
-- 每日 CI 工作流刷新 GitHub 指标并自动发起删除/改名 PR
-- 提供 landscape-search skill 供 6 种 AI 编码工具内自然语言检索
+- 600+ 开源项目的双语目录与分类浏览（网格/热力图视图）
+- 5 维评分体系：activity、community、quality、sustainability、health
+- 数据导出为 JSON/CSV，评分每日自动刷新并做仓库健康检查
+- 提供 landscape-search 技能，可在 6 种 AI 编码工具内自然语言检索目录
 
 ## 适用场景
 
-- 查找和筛选特定类别的开源 AI 工具与基础设施项目
-- 按健康度/活跃度等维度了解项目的维护状态
-- 在 AI 编码工具中用自然语言查询合适的开源 AI 框架
+- 按类别和评分查找某个技术域的开源 AI 项目
+- 在 AI 编码工具里用自然语言检索开源 agent 框架
+- 评估开源项目的活跃度与社区健康度
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: > A curated, scored directory of open-source AI Native projects — agents, MCP servers, RAG frameworks, AI runtimes, 
 > L16: - **Scoring system** — 5-dimension evaluation (activity, community, quality, sustainability → health)
-> L36: │   ├── projects/          # Bilingual markdown files (.en.md, .zh.md)
+> L121: Search 600+ curated open-source AI projects by natural language, directly inside your AI coding tool.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `e75d26c03063` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bc829b654e47` · [字段定义](../../DATASET.md)*

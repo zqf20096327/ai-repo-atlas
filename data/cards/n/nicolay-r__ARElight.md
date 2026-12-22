@@ -2,9 +2,9 @@
 
 ⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
 
-**面向研究者的实体间情感态度抽取与细粒度展示工具**
+**对大规模文档中命名实体间情感态度做细粒度抽取的应用**
 
-基于 AREkit 的文本实体情感态度抽取应用：通过 NER 模型识别实体，用深度学习或 LLM 推断实体间情感态度，输出 TSV 结果并支持 brat 风格的细粒度展示。提供 Python API 与 CLI 两条使用路径，支持采样框架、句子切分（nltk 英/俄语）、NER 框架（DeepPavlov/Transformers）、可选翻译（googletrans）与 Replicate 推理后端等参数配置。作者为 ECIR-2024 demo 论文作者，提供 Colab 演示与 GUI server（独立仓库 ARElight-server）。
+基于 AREkit 框架的文本分析应用：对文档中的命名实体对推断情感态度关系，支持通过 DeepPavlov 或 Transformers 的 NER 模型识别实体，可选 NLTK 句子切分、PyMystem 词元化与 googletrans 翻译后端处理非英文文本；关系分类可经 bulk-chain 使用 LLM（默认 Replicate 上的 meta-llama-3-70b-instruct），结果以 gzip 压缩的 TSV 输出。提供 Python API 与 CLI 两种入口，配套 ECIR-2024 demo 论文与在线 DEMO，GUI 服务端由独立的 ARElight-server 仓库提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- API 与 CLI 双入口，iter_opinions 接收内存文本行进行态度推断
-- NER 框架可选 DeepPavlov 或 Transformers 模型
-- 支持 googletrans 翻译后端与 bulk-chain LLM 关系分类
-- 提供 Colab 演示与独立 GUI server 仓库
+- 基于 AREkit 的实体间情感态度关系抽取，支持 API 与 CLI 两种入口
+- NER 支持DeepPavlov 与 Transformers 两类模型框架
+- 关系分类可接入 LLM（bulk-chain，默认 Replicate 的 llama-3-70b-instruct）
+- 支持 CSV 批量文档采样与翻译后端处理非英文文本
 
 ## 适用场景
 
-- 从大规模文档集合中抽取命名实体间的情感态度
-- 分析英文新闻/文本中实体间关系倾向
-- 配合 brat 类标注查看细粒度态度结果
+- 从新闻或长文本集合中抽取实体间的情感态度
+- 批量分析 CSV 语料中的实体关系并导出 TSV 结果
+- 对非英文文本先翻译再做态度关系推断
 
 ## 场景标签
 
-`科研工具` `知识图谱` · 领域:知识与检索
+ · 领域:自然语言处理/信息抽取
 
 ## 证据(README 行号)
 
 > L11: ARElight is an application for a granular view onto sentiments between mentioned named entities
-> L48: Infer sentiment attitudes from a text file **in English**:
-> L79:  * `deeppavlov` -- [[DeepPavlov]](https://docs.deeppavlov.ai/en/master/features/models/NER.html#6.-Models-list) lis
+> L88: * `bulk_chain` -- LLM framework, utilized for relations classification) [[bulk-chain]](https://github.com/nicolay-r
+> L101: * AREkit [[github]](https://github.com/nicolay-r/AREkit)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `46a08fde1753` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ab413e41d1a4` · [字段定义](../../DATASET.md)*

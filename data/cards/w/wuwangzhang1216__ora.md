@@ -2,9 +2,9 @@
 
 ⭐ 67 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
 
-**macOS 菜单栏实时语音翻译应用，本地端侧识别与翻译**
+**给 macOS 用户的菜单栏实时语音翻译应用**
 
-面向 macOS 的菜单栏应用：监听麦克风，用端侧 MLX 模型在 Metal GPU 上运行语音识别与翻译，将实时译文显示在悬浮字幕窗口。支持中/英/日/韩/法/德/西等多语种互译，提供 VAD 房间预设、质量档位、全局快捷键、双语/紧凑字幕布局与转录历史导出。可选 RealRouter 将音频或识别文本经 API 上传（密钥存 Keychain）。需 macOS 15+ 与 Apple Silicon；首次启动需下载模型并授权麦克风。另附 Python 参考 CLI。
+Ora 是运行于 Apple Silicon Mac 的菜单栏应用，对会议、视频与对话提供实时双语字幕：可选麦克风、系统音频或二者混合输入，本地完成语音识别与翻译，模型下载后可离线运行，无需账号或 API key。可选开启 RealRouter 识别或 API 翻译等外部服务，API key 存入 Keychain，发送音频/文本前有确认提示。要求 macOS 15+ 与 Apple Silicon（M1-M4）。提供 dmg 安装包、Mac App Store 版本及 Python 参考命令行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 端侧 MLX 模型在 Metal GPU 上完成 VAD、识别与翻译，本地优先
-- 字幕边说边更新，句内译文可随上下文修订
-- Meeting 模式同时采集系统音频与麦克风，覆盖 Zoom 双方发言
-- 可选 RealRouter 后端，API 密钥存于 Keychain
+- 本地语音识别与翻译，模型下载后可离线运行
+- Meeting 模式同时采集系统音频与麦克风并对齐时间轴
+- 字幕布局支持双语、仅翻译、紧凑三种，历史可导出 TXT/SRT/JSON/Markdown
+- 可选 RealRouter/API 外部后端，API key 存于 Keychain
 
 ## 适用场景
 
-- 跨语言会议或对话时查看实时双语字幕
-- 为 Zoom 会议双方生成转录与翻译
-- 离线环境下进行语音翻译，不上传数据
+- 看外语视频或听外语对话时获取实时双语字幕
+- Zoom 会议中同时为双方发言生成翻译字幕
+- 不希望音频离开本机的隐私敏感场景
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L18: Ora listens to your microphone and streams live translations of what you say into a floating caption window, using 
-> L20: - 🎙 **Native real-time**: on-device voice activity detection, speech recognition, and translation, all on the Metal
-> L21: - 🔒 **Local by default**: offline recognition and translation after the one-time model download, no API keys or tel
+> L19: Ora is a menu bar app for Apple silicon Macs. Follow a video in another language, keep up with both sides of a call
+> L23: - **Work offline.** Local speech recognition and translation run on your Mac after the models download. No account 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `6aa4ef01935a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bfad49dfa871` · [字段定义](../../DATASET.md)*

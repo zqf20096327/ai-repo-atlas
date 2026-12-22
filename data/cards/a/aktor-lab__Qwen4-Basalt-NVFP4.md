@@ -1,10 +1,10 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 77 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 组织维护
 
-**在 Blackwell GPU 本地运行 Qwen4-35B-A3B NVFP4 的配方与配置**
+**在 NVIDIA Blackwell 上本地运行 Qwen4-35B-A3B NVFP4 的推理配方与配置**
 
-提供 Qwen4-35B-A3B NVFP4 模型在 Basalt 引擎上的本地部署配方：以单个 46.2 GB 的 .basalt 打包文件分发（NVFP4 专家 + Q6_K 稠密部分 + 内置 dflash2-nvfp4），附带固定 commit 的 basalt 构建。install.sh 检测 GPU、检查磁盘并下载校验权重包，start.sh 启动本地 OpenAI 兼容服务（127.0.0.1:8080/v1）。针对 16 GB 至 96 GB 消费卡、工作站与 DGX Spark 提供五个硬件档位的 pin 与逐负载速度表，附 aktor-verify 本地校验工具。仅支持 NVIDIA Blackwell（sm_120/sm_121）+ CUDA 13.0+，不支持 Pre-Blackwell GPU。
+提供在 NVIDIA Blackwell（sm_120/sm_121）GPU 上以 Basalt 运行时本地部署 Qwen4-35B-A3B NVFP4 的验证配方：以单个 46.2 GB .basalt 打包文件分发（NVFP4 专家 + Q6_K 稠密部分 + 内置 drafter），按 5 类硬件档位（16 GB 消费卡到 DGX Spark）给出固定引擎构建 pin 与逐工作负载速度表，附带 aktor-verify 校验工具输出 receipt。通过 git clone 加 install.sh 三条命令安装，服务以 OpenAI 兼容 HTTP API（127.0.0.1:8080/v1）提供。限制：不支持 Pre-Blackwell GPU，需 CUDA 13.0+、48 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单文件 .basalt 分发，含权重与 drafter，无需转换
-- 五个硬件档位 pin，逐负载（prose/code/conv）速度表
-- aktor-verify 本地离线校验并生成 SHA-256 收据
-- 面向 coding agent 的机器可读 pin（ENGINE_PIN.json/AGENTS.md）
+- 单文件 .basalt 分发（46.2 GB Pack B-Q6K），无需转换或额外下载 drafter
+- 5 个硬件档位的固定引擎 pin 与逐工作负载（prose/code/conv）速度数据及 receipt
+- aktor-verify 校验工具：位级 token 精确性对比与退出码合约
+- 面向编码 agent 的 AGENTS.md 检查清单与 ENGINE_PIN.json 机器可读 pin
 
 ## 适用场景
 
-- 在 RTX 50 系/PRO 6000 本地跑量化 Qwen4 模型
-- 为 DGX Spark 获取已验证的 NVFP4 部署配置
-- 用 coding agent 自动完成模型部署与验证流程
+- 在 RTX 5090/PRO 6000 等本地 GPU 上跑 Qwen4 NVFP4 推理服务
+- 让 Claude Code/Cursor 等 agent 按清单自动完成安装与校验
+- 对比自己机器与官方逐档位速度数据并生成测速卡片
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L12: # Qwen4-35B-A3B NVFP4 on Basalt
 > L16: Run **Qwen4-35B-A3B NVFP4** locally on **NVIDIA Blackwell (`sm_120` / `sm_121`)** — from 16 GB (`RTX 5060 Ti`, `507
-> L30: ./tools/start.sh --tier <tier> --basalt-bin ./basalt/bin/basalt --model ./weights/Qwen4-35B-A3B-NVFP4.basalt
+> L18: Ships as a **single `.basalt` file** (**Pack B-Q6K**, `46.2 GB`, NVFP4 experts + `Q6_K` dense spine + bundled `dfla
+> L33: `install.sh` detects your GPU, checks free disk (`>= 48 GB`), reuses any local `.basalt` pack, and prints the `tool
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9d13a4f3a5b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b78c01fcbf57` · [字段定义](../../DATASET.md)*

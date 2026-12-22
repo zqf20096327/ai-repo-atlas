@@ -4,7 +4,7 @@
 
 **面向 AMD Radeon GPU 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 
-从 Basalt fork 而来的单二进制、零依赖推理引擎，通过原生 HIP/ROCm 内核在 Linux 与 Windows 上支持 RDNA 2/3/3.5/4 多代 AMD Radeon GPU。提供架构调优的 WMMA 内核、NVFP4 与 sub-4-bit STQ 量化包、投机解码，并内置 web 聊天界面与 OpenAI 兼容 API，支持视频多模态输入（FFmpeg CPU 解码）。模型以 .basalt 打包格式从 Hugging Face 下载。构建需 CMake 与 ROCm 6.3+/AMD HIP SDK，按 gfx 架构选择预设编译。README 含与 Radiance、Strata、llama.cpp 的基准对比文档。
+单二进制、零依赖的 AMD ROCm/HIP 推理引擎，从 Basalt 分叉而来，覆盖 RDNA 2/3/3.5/4 多代 Radeon GPU（Linux 与 Windows），提供 OpenAI 兼容 API 服务器与内嵌网页聊天界面。新增架构定制 HIP/WMMA 内核、NVFP4 与 sub-4-bit STQ 量化包、推测解码与多模态视频输入（FFmpeg CPU 解码）。模型以 .basalt 预打包格式从 Hugging Face 下载，支持 16 GB 显存运行 35B MoE 及混合 GPU+DRAM 运行 122B MoE。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单二进制、零依赖，含 OpenAI 兼容服务器与内置 web UI
-- 原生 HIP/WMMA 内核覆盖 RDNA 2/3/3.5/4 多架构（Linux + Windows）
-- 支持 NVFP4 与 sub-4-bit STQ 量化包及投机解码
-- 支持视频/多模态输入与混合 GPU+DRAM 的 MoE 推理
+- 覆盖 RDNA 2/3/3.5/4 多架构的原生 ROCm/HIP 后端
+- 单二进制零依赖，内嵌网页聊天 UI 与 OpenAI 兼容服务器
+- NVFP4 与 sub-4-bit STQ 量化包，16 GB 显存完整运行 35B MoE
+- 推测解码与多模态视频输入支持
 
 ## 适用场景
 
-- 在没有 CUDA 的 AMD 显卡上本地运行大模型推理
-- 在 16 GB VRAM 的 Radeon 卡上装下 35B MoE 模型
+- 在 AMD Radeon 显卡上本地运行大语言模型
 - 通过 OpenAI 兼容 API 接入本地模型服务
+- 低显存（16 GB）设备上运行 MoE 模型
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: A single-binary, zero-dependency AMD ROCm/HIP inference engine and OpenAI-compatible server for large language model
-> L11: - **Native AMD ROCm/HIP backend** across **RDNA 4** (`gfx1201`, `gfx1200`), **RDNA 3.5** (`gfx1151`, `gfx1150`), **
-> L45: - **16 GB VRAM and lower-RAM hosts:** Caldera's main advantage today is fitting `Qwen4-35B-A3B` (`STQ-3.000bpw-16GB
+> L5: Forked from Basalt, with custom HIP/WMMA kernels, RDNA 2/3/3.5/4 multi-architecture support, calibrated NVFP4 and su
+> L79: ./build/bin/basalt serve models/Qwen4-35B-A3B-STQ-3.000bpw-16GB.basalt --port 8080
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `be6cc0025a22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ffe4301f11f` · [字段定义](../../DATASET.md)*

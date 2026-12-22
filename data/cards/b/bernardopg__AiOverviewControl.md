@@ -1,16 +1,16 @@
 # bernardopg/AiOverviewControl
 
-⭐ 41 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 组织维护 · 中文 README
+⭐ 41 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
 
-**Dux Shell 插件：在桌面栏聚合查看多个 AI 提供商的用量与余额**
+**Dux Shell 插件：本机聚合 50+ AI 服务商的用量与余额**
 
-Dux Shell（原 DankMaterialShell）的状态栏插件，从本机读取 50+ AI 提供商的配额、余额、认证状态与本地使用数据，汇总为一个面板与栏内胶囊组件。机制上按提供商分四类数据源：配额百分比、预付余额、本地磁盘遥测（token/成本/模型七日图）、仅认证检查；提供一键探测本机已配置的提供商、阈值桌面通知、桌面钥匙串保存密钥。需 Dux Shell 2.0+，通过插件商店安装，默认登录依赖 bash/jq/curl 及 Codex、Claude、gh 等 CLI。
+面向 Dux Shell（原 DankMaterialShell）用户的桌面状态栏插件：在单台机器上本地读取各 AI 服务商的配额、余额、认证状态与本地遥测，汇总到一个面板与状态栏 pill。机制包括扫描本机已有的工具、登录与 API key 一键纳入跟踪、读取磁盘上 Claude/Codex 等工具的本地数据生成 token/成本/七天图表、按阈值桌面通知。限制：要求 Dux Shell 2.0+（DMS 1.6 需停留在 1.22.0），认证类服务商只显示凭据状态而无用量数字，凭据仅发送到对应服务商官方 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@ Dux Shell（原 DankMaterialShell）的状态栏插件，从本机读取 50+ AI 
 
 ## 能力要点
 
-- 聚合 50+ 提供商的配额、余额与认证状态到单一面板
-- 读取本地磁盘数据生成 token、成本与模型的七日遥测图表
-- Detect providers 一键探测本机已有工具、登录与 API key
-- 75/85/95% 阈值桌面通知与多语言界面（含简体中文）
+- 单个面板聚合 50+ AI 服务商的配额、余额、遥测与认证状态
+- Detect providers 扫描本机已有的工具、登录与 API key 一键跟踪
+- 本地遥测：从磁盘读取 token、成本、模型与七天用量图表
+- 支持五种界面语言（含简体中文）与 75/85/95% 阈值通知
 
 ## 适用场景
 
-- 同时订阅多个 AI 服务时在桌面栏查看各家用量与额度
-- 在本地会话里跟踪 Claude/Codex 等 agent 的 token 与成本
-- 配额接近上限前收到桌面提醒
+- 在一个状态栏里同时查看多个付费 AI 服务的配额与余额
+- 管理同一服务商的多个账号或多个 API key 的用量
+- 在用量接近上限时收到桌面提醒并定位到对应服务商卡片
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/AI 用量监控
 
 ## 证据(README 行号)
 
 > L7: A Dux Shell (formerly DankMaterialShell) plugin that tracks
-> L45: **📊 One dashboard, 50+ providers**
-> L139: |**Local runtime**|Local models, sessions and live agents|Ollama, Vertex AI, Herdr|
+> L36: different dashboard, CLI, or API. AiOverviewControl reads every provider
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `44c04e932679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7a4b2dbdc34a` · [字段定义](../../DATASET.md)*

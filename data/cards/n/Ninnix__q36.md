@@ -2,9 +2,9 @@
 
 ⭐ 109 · C · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Ninnix/q36) · 个人维护
 
-**在 AMD BC-250 与 Apple Silicon 上本地运行 Qwen/Inkling 模型的推理引擎**
+**面向 AMD BC-250 与 Apple Silicon 的专用本地推理引擎**
 
-QuarkStar 是一个面向特定模型的自包含本地推理引擎（非通用 GGUF runner），内置专用 Vulkan 与 Metal 图执行器，覆盖 GGUF 加载、prompt 渲染、tool calls、KV 状态、HTTP 服务器与编码 agent，并附带 GGUF/imatrix/质量/速度工具。主测硬件为 AMD BC-250（16 GB 统一内存），Apple Silicon M1 及以上经 Metal 后端运行，支持 SSD streaming 缓解内存不足。提供 CLI、agent、server 三种形态，项目使用 AI coding agent 辅助开发，处于 alpha 阶段。
+QuarkStar 是一个自包含的本地推理引擎，主打 Qwen4-35B-A3B，同时支持 Qwen3.8-27B、Qwen3.6-35B-A3B、Inkling 2 Mini 等指定模型，明确表示不是通用 GGUF 运行器。核心是针对特定模型的 Vulkan（Linux，主要为 AMD BC-250 调优）与 Metal（Apple Silicon）图执行器，附带 CLI、内置编程 agent、OpenAI/Anthropic 兼容 HTTP 服务器、投机解码、视觉输入与方向转向向量。模型须使用项目自带的 GGUF 文件；当前为 alpha 状态，Windows 无构建目标。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ QuarkStar 是一个面向特定模型的自包含本地推理引擎（非通用 
 
 ## 能力要点
 
-- 针对 Qwen4-35B-A3B 等模型的 Vulkan/Metal 图执行器
-- 内置 q36-agent：文件、搜索、shell、进程、web 工具，无需独立 HTTP 服务
-- q36-server 暴露 OpenAI 兼容与 Anthropic 兼容 API
-- 支持 MTP/speculative decoding、视觉输入与 directional steering
+- 针对 BC-250 的 Vulkan 调优路径与 Apple Silicon 的 Metal 图执行器
+- 内置 q36-agent：文件、搜索、shell、进程、web 工具，无需独立服务器
+- q36-server 提供 OpenAI 兼容 Chat/Responses API 与 Anthropic 兼容 Messages API
+- 支持 SSD 流式读取 engram、MTP 投机解码与 --vision 视觉输入
 
 ## 适用场景
 
-- 在 150 美元的 BC-250 机器上本地跑 35B 级模型
-- 在 16 GB Apple Silicon 上运行同一套 CLI/agent/server
-- 配合 Pi、OpenCode、Claude Code 等客户端做本地推理后端
+- 在 $150 的 BC-250 机器上以 SSD 流式方式本地跑 35B 级模型
+- 在 M1 及以上 Mac 上用同一套 CLI/agent/服务器做本地推理
+- 为 Pi、OpenCode、Claude Code 等客户端提供本地兼容 API
+- 用内置 agent 在本地模型上执行修测试等编码任务
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ QuarkStar 是一个面向特定模型的自包含本地推理引擎（非通用 
 
 > L3: **QuarkStar** is a small native inference engine for **Qwen4-35B-A3B**.
 > L9: Q36-specific loading, prompt rendering, tool calls, KV state, HTTP server,
-> L208: `q36-agent` runs inference directly, without a separate HTTP server. It keeps
+> L274: `q36-server` exposes OpenAI-compatible chat and Responses APIs and an
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b4955a15b975` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `02419c3f6401` · [字段定义](../../DATASET.md)*

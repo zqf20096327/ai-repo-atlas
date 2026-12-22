@@ -2,9 +2,9 @@
 
 ⭐ 283 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 个人维护
 
-**让 AI 助手读取 1С 配置并生成 BSL 代码的 MCP 服务器**
+**将 AI 助手接入 1С:Enterprise 的 MCP 服务器：读取配置并生成 BSL 代码**
 
-用 Go 编写的单二进制 MCP 服务器，将 AI 助手接入 1С:Enterprise 数据库：读取配置元数据、执行 SELECT 查询、按 BM25/regex 等四种模式全文搜索 BSL 代码、读取事件日志。提供 19-20 个工具，支持三种连接方式（XML 导出、外部处理 EPF、HTTP 服务扩展），可通过 --install 自动安装扩展。无 Python/Node/JVM 依赖，兼容任何 MCP 客户端，代码与数据留在本地。
+以 Go 编写的单一二进制 MCP 服务器，提供 19 个工具，使 AI 助手能读取 1С 配置的元数据、执行只读数据查询（仅 SELECT）、按四种模式全文搜索 BSL 代码（含俄英同义词）、读取事件日志并校验查询语法。支持三种接入方式：XML 配置导出（离线）、外部处理 EPF、HTTP 服务扩展；不依赖 Python/Node/JVM。适用于需要让 MCP 兼容客户端访问 1С 数据库结构的开发者，数据可留在本地网络。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单二进制、零依赖（Go 编写，无需 Python/Node.js/JVM/EDT）
-- search_code 四种搜索模式与内置 BSL 俄英同义词映射
-- 三种连接方式：XML 导出 / EPF 外部处理 / HTTP 服务扩展
-- --install 自动定位平台并安装扩展
+- 单一 Go 二进制文件，无 Python/Node.js/JVM 依赖
+- 19 个 MCP 工具：元数据树、代码搜索、SELECT 查询、事件日志等
+- 三种接入方式：XML 导出、EPF 外部处理、1С HTTP 服务
+- 支持本地模型客户端，代码与数据不出本地网络
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 等 AI 客户端读取我的 1С 配置结构
-- 在本地模型环境下生成 BSL 代码而不外泄数据
-- 通过自然语言查询 1С 数据库并分析子系统分布
+- 让 AI 客户端读取我方 1С 配置的元数据结构
+- 在 AI 助手中按 BM25/regex 搜索 BSL 模块代码
+- 通过 AI 对 1С 数据库执行只读查询
+- 离线分析 1С 配置的 XML 导出文件
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff8d0c54322f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3ed5d5befd3d` · [字段定义](../../DATASET.md)*

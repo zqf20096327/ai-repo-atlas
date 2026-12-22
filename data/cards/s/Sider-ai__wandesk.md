@@ -2,9 +2,9 @@
 
 ⭐ 73 · JavaScript · ISC · 推送 2026-12-21 · [GitHub](https://github.com/Sider-ai/wandesk) · [官网](https://wandesk.ai) · 组织维护 · 中文 README
 
-**开源 AI 桌面：内置 agent 按描述生成 Worker 应用**
+**本地优先的 AI 桌面环境：内置 agent 可为用户编写应用**
 
-本地优先的 AI 桌面环境：用户用自然语言描述应用，内置 agent 直接将其写入工作区并以图标形式出现在桌面。每个应用是标准 Cloudflare Worker 站点，拥有独立 origin 与 SQLite 数据库；应用通过 env.AI 共享同一个知晓全局的 agent。支持任何 Responses 或 Chat-Completions 兼容端点，无需注册。以 Node.js 22+ 源码运行，提供 Electron 桌面壳与 macOS/Windows 打包构建；限制：agent 拥有未沙箱化的 shell，workerd 约 150MB 随发布包内置。
+基于 Electron、React 和 Node.js 内核（node:sqlite）构建的本地桌面，无需账号启动，文件、应用数据、对话与模型设置均存于本机。核心机制：每个应用是一个 Worker 站点，用户可通过 Codex 或 Claude Code 打开应用源码目录，或让内置助手使用 app_source 工具编辑应用，重建后刷新窗口。包含视觉任务流、窗口助手、活动管理器、20 个前端应用和十种界面语言。模型接入采用 BYOK 方式，API key 以明文存于本地 SQLite。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | ISC |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 内置 agent 将自然语言描述写入为 Worker 站点应用，即装即用
-- 每个应用独立 origin 与 SQLite，数据相互隔离
-- 应用通过 env.AI 统一调用共享 agent，上下文与工具汇聚于内核
-- 本地优先，支持任意 Responses/Chat-Completions 兼容端点
+- 每个应用是 Worker 站点，内置 agent 可通过 app_source 工具为用户编写应用
+- BYOK 方式接入模型端点，key 存储于本地 SQLite
+- 本地优先：无需账号启动，数据保留在本机
+- 视觉任务流、窗口助手、活动管理器与十种界面语言
 
 ## 适用场景
 
-- 用对话让 AI 当场为我写一个桌面小工具
-- 在本地运行一个可让 AI 持续扩展应用集合的桌面环境
-- 编辑、删除预装应用以定制自己的工作区
+- 让内置 AI 助手按需求改写或生成桌面应用
+- 本地管理对话、文件与应用数据而不上传云端
+- 在 Codex/Claude Code 中编辑应用源码后一键重建
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: An open-source AI desktop. Describe an app and the built-in agent writes it into your workspace; the desktop grows a
-> L79: return env.AI.stream({ summary: "Assistant: answer the user", prompt: text });
+> L5: A local desktop built with Electron, React and a Node.js kernel using `node:sqlite`. It starts without an account. F
+> L22: The first launch copies missing app directories to `~/.wandesk/apps/`. An existing directory is left untouched, inc
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `e68daf650635` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b7cf554e6dc9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/steel-dev/leaderboard) · [官网](https://leaderboard.steel.dev) · 组织维护
 
-**浏览器 AI agent 公开基准评测排行榜参考**
+**浏览器 AI agent 公开基准评测榜单参考**
 
-由 Steel.dev 维护的开放参考榜单，汇总浏览器 agent、计算机使用系统与编程 agent 在公开基准上的评测结果，覆盖 Odysseys、WebVoyager、BrowseComp、WebArena、SWE-bench Verified、OSWorld、GAIA 等十余个基准。每条结果链接到原始报告（论文、博客或官方榜单），并区分 Agent/Model/Mixed 三种评测范围，提醒不同基准分数不可互比。README 本身仅展示各基准前五名，完整排名与方法论在 leaderboard.steel.dev 站点。
+由 Steel 维护的 AI 浏览器 agent、computer-use 系统与编码 agent 的评测榜单汇总，收录 Odysseys2、WebVoyager、BrowseComp、WebArena、SWE-bench Verified、OSWorld、GAIA 等 15 个基准的当前头部条目，每个条目链接到原始报告。说明部分强调分数仅在基准内可比、agent 与 model 两种口径需区分、自报结果需谨慎对待；完整排名与方法论在 leaderboard.steel.dev 站点。仓库本身不包含可运行代码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 汇总 14 个基准的当前前五名结果，含条目数统计
-- 每条分数链接到原始报告来源
-- 按 Agent/Model/Mixed 三类评测范围组织条目
-- 明确声明不同基准间分数不可横向比较
+- 汇总 15 个基准的浏览器 agent/computer-use/编码 agent 头部排名
+- 每条分数链接到原始报告（论文/博客/官方榜单）
+- 区分 Agent、Model、Mixed 三种评测口径并附阅读指引
+- 线上站点提供完整排名与逐结果详情
 
 ## 适用场景
 
-- 选型时查找浏览器 agent 在公开基准上的成绩
-- 跟进各厂商模型在 computer-use 任务上的评测结果
-- 为自研 agent 结果寻找对标基准与来源链接
+- 为浏览器 agent 项目选基准并对照当前榜单水平
+- 检索某基准上各系统的成绩与原始报告出处
+- 了解 computer-use 与编码 agent 评测生态的格局
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `精选清单` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: Open reference for evaluating AI browser agents, computer-use systems, and coding agents across the public benchmark
-> L241: - **Within-benchmark only.** Scores measure different things on different benchmarks; don't compare a WebVoyager n
-> L243: - **Scope matters.** _Agent_ pages reflect full system setups (model + tools + policy). _Model_ pages emphasize ba
+> L7: **Live site: leaderboard.steel.dev** — full rankings, methodology notes, and per-result detail.
+> L9: Maintained by Steel, the open-source browser API for AI agents.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9e4dc7290cb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `710713f6ef87` · [字段定义](../../DATASET.md)*

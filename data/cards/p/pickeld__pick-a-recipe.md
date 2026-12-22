@@ -2,9 +2,9 @@
 
 ⭐ 65 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pickeld/pick-a-recipe) · 个人维护
 
-**自托管服务：把烹饪视频链接转成结构化食谱**
+**自托管服务：从烹饪视频链接提取结构化菜谱并管理膳食**
 
-自托管食谱提取与厨房管理服务：粘贴 TikTok/YouTube/Instagram 等视频链接后，经 yt-dlp 下载、服务端 Whisper 转写、视觉模型读取屏幕文字，用配置的 LLM 生成含用量、步骤、菜品照片与营养的结构化食谱。附带食谱库、膳食计划、购物清单、烹饪模式与 Sous Chef 功能；支持导出到 Mealie/Tandoor。运行需 Docker 与语言模型 API key（或本地模型），签名登录始终开启。
+自托管的菜谱提取与管理服务：粘贴 TikTok/YouTube/Instagram 等视频链接后，经 yt-dlp 下载、Whisper 语音转写、视觉模型读取屏幕文字，由 LLM 生成含配料用量、步骤、菜品照片与营养数据的结构化菜谱，也支持网页、照片、PDF 输入。附带菜谱库、膳食计划、购物清单、烹饪模式与 Sous Chef 助手。单容器运行，需配置语言模型 API key 或本地模型，支持导出到 Mealie/Tandoor。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- yt-dlp 支持的任意视频站点链接提取食谱，音频不出本机
-- 支持 OpenAI、Anthropic、Gemini 或任意 OpenAI 兼容端点（OpenRouter、Groq、Ollama、vLLM）
-- 单容器发布，含 linux/amd64 与 linux/arm64 镜像（树莓派 4/5 可运行）
-- 内置食谱库、膳食计划、购物清单与营养计算
+- 视频→转写→视觉读取→LLM 生成结构化菜谱的完整流水线
+- 支持 OpenAI、Anthropic、Gemini 及 OpenAI 兼容端点（含本地 Ollama/vLLM）
+- 菜谱库、膳食计划、购物清单与 ICS 日历等厨房管理功能
+- 提供 Docker 镜像（amd64/arm64）、CLI 与原生 Android 应用
 
 ## 适用场景
 
-- 把收藏的烹饪视频整理成带用量的结构化食谱
-- 在自建服务器上管理食谱库并规划一周饮食
-- 把视频食谱批量导入 Tandoor/Mealie 食谱管理器
+- 把收藏的烹饪视频转成可执行的菜谱存入自己的菜谱库
+- 与 Tandoor/Mealie 配合导入和导出菜谱
+- 根据现有食材让 AI 推荐菜谱并生成一周购物清单
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `26b5b7becace` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8a2774f4ea06` · [字段定义](../../DATASET.md)*

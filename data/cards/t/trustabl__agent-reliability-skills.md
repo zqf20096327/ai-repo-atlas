@@ -4,7 +4,7 @@
 
 **为 agent 仓库生成编码前可靠性技能的 MCP 服务器**
 
-Trustabl Forge 的 MCP 服务器：读取仓库的依赖清单（package.json、pyproject.toml、requirements.txt、go.mod 等），识别所用 agent SDK，按 Trustabl 检测规则为这些 SDK 生成一份 SKILL.md，供 agent 在写代码时应用规则，而非事后在扫描中发现问题。技能按仓库生成，随依赖与规则更新。支持 Claude Code 插件、Claude Desktop、Cursor、PyPI、CLI、GitHub Actions 等多种入口，首次调用后可离线缓存运行，文件仅在指定 output_path 时写入且不覆盖手写文件。
+Trustabl Forge 的 MCP 服务器：读取仓库依赖清单（package.json、pyproject.toml、requirements.txt、go.mod 等），识别其中使用的 agent SDK，按 Trustabl 检测规则生成针对该仓库的 SKILL.md 编码前可靠性技能；agent 在写代码时读取该技能并遵循规则，而非事后扫描才发现问题。技能按仓库生成并随依赖与规则更新重新生成；通过 Claude Code 插件、MCP 客户端（Cursor、Claude Desktop）、CLI 及 GitHub Actions 多种方式运行，首次调用后基于缓存可离线工作。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Trustabl Forge 的 MCP 服务器：读取仓库的依赖清单（package.json、
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取依赖清单识别 agent SDK，按仓库生成对应 SKILL.md
-- 九种入口：MCP Registry、npm、Claude Code 插件、Cursor、PyPI、CLI、GitHub Actions 等
-- 下载的 analyzer 二进制经 checksums.txt 校验后缓存，后续可离线运行
-- 只覆盖手写文件，不覆盖非 Forge 生成的 SKILL.md
+- 按仓库依赖清单自动检测所用 agent SDK 并生成对应 SKILL.md
+- 支持 Claude Agent SDK、OpenAI Agents SDK、Google ADK、LangChain/LangGraph、CrewAI、Pydantic AI、Vercel AI SDK、AutoGen 等
+- 提供 MCP 服务器、CLI（trustabl forge）与 GitHub Actions 集成，同一技能多端生成
+- 写入文件仅在 output_path 指定且为自身生成时替换，不覆盖手写文件
 
 ## 适用场景
 
-- 为使用 Claude Agent SDK/LangChain 等框架的仓库生成编码前可靠性规则
-- 通过 GitHub Actions 在每次推送时保持技能与依赖同步
-- 在 Codex、Gemini CLI 等读取 SKILL.md 的 agent 中安装该技能
+- 为使用 agent 框架的仓库生成编码前的可靠性规则技能
+- 在 CI 中每次 push 后保持技能与依赖、规则同步更新
+- 通过 Cursor 或 Claude Desktop 等客户端为任意本地仓库生成技能
 
 ## 场景标签
 
- · 领域:AI 开发工具/agent 可靠性
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Agent Reliability Skills is the MCP server for Trustabl Forge. It writes a pre-coding reliability skill for **your**
-> L7: `go.mod` and others), finds the agent SDKs it uses, and builds a `SKILL.md` from Trustabl's detection rules for
-> L52:  Scanning agent code instead? Agent Reliability Analyzer has twelve more front doors.
+> L8: exactly those SDKs. An agent that reads the skill applies the rules while it writes code, instead of meeting them
+> L14: Supported SDKs include the Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangChain and LangGraph, CrewAI,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30f4911066b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `eb1c5f71a070` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
-**给 Python 开发者的类型化流程图 agent 运行时，强调可审计与可重放**
+**面向开发者的类型化 Flow 图 Python agent 运行时，内置可审计与确定性重放**
 
-Reactifact 是一个 Python 库形式的 agent 运行时：用户声明类型化节点、类型化工件（artifacts）和可选的阶段（stages），运行时根据工件状态推导执行顺序，而非手工连线。内置契约校验、场景测试（ScenarioLab）、数据集评估、追踪与确定性重放，每个派生工件记录溯源并携带 context_hash。核心仅依赖 pydantic、httpx、python-dotenv，本地运行、无需 API key；同一管道可作为库、CLI、HTTP 服务、daemon 或 MCP 工具运行。LLM 调用通过 LLMProvider 注入，可选、不强制。
+Reactifact 是用于构建可审计 Python agent 的运行时库：以类型化节点、类型化工件与生命周期端口声明 Flow 图，由工件状态推导执行顺序，内置契约校验、阶段编排、HITL 可恢复审批、ScenarioLab 场景测试、数据集评测、追踪与确定性重放。每次运行生成 context_hash 与溯源链接，答案引用来源且数值由 Python 计算而非模型给出。以 PyPI 包分发，核心仅三个依赖，可离线运行、无需 API key。面向需要可追溯、可测试 agent 流程的 Python 开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Reactifact 是一个 Python 库形式的 agent 运行时：用户声明类型化
 
 ## 能力要点
 
-- 类型化 Flow 图：节点按类型声明输入/输出，运行时从工件状态推导调度
-- 内置契约、场景测试、数据集评估、追踪与确定性重放（context_hash）
-- 一个管道四种表面：CLI / HTTP(SSE+OpenAPI) / daemon / MCP
-- HITL 以 PendingQuestion 可恢复状态实现，作为下一轮聊天继续
+- 类型化 Flow 图与生命周期端口，执行顺序由工件状态推导
+- 版本化工件与溯源（provenance）链接，支持确定性重放与 context_hash 校验
+- 契约、场景测试、数据集评测、追踪与 CI 门禁内置于同一运行时
+- 同一 pipeline 以库、CLI、HTTP 服务、daemon 或 MCP 工具形式运行
 
 ## 适用场景
 
-- 跨多数据源的知识助手，回答需引用来源且可重放验证
-- 多步骤 agent 组合搜索、验证、计算与人工审批
-- 在 CI 中用一条命令跑契约、场景与数据集评估门禁
+- 构建需要答案可溯源、运行可重放的知识助手
+- 多步骤 agent 流程的契约校验与 CI 评测门禁
+- 以 MCP 工具或 HTTP 服务形式暴露 agent 流程
+- 带审批环节（HITL）的支持型 agent，如下单退款审批
 
 ## 场景标签
 
-`Agent 框架` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `模型评测` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Reactifact is a Python runtime for **typed, reactive agent graphs**. A `Flow`
-> L28: > **Is:** a Python library (3 core deps) · single-process · typed, versioned artifacts with provenance · determinis
 > L104: The same typed pipeline runs as a library, CLI, HTTP service, daemon or MCP
+> L28: > **Is:** a Python library (3 core deps) · single-process · typed, versioned artifacts with provenance · determinis
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b0de68df186e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `877bd73913c5` · [字段定义](../../DATASET.md)*

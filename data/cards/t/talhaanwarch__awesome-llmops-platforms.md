@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/talhaanwarch/awesome-llmops-platforms) · 个人维护
 
-**面向生产环境 LLM 应用的开源 LLMOps 工具清单（170 项）**
+**LLMOps 开源工具清单：170 个可自托管运维工具，按星数排序**
 
-收录 170 个可在生产环境运行 LLM 应用时使用的开源工具，按可观测性与追踪、OpenTelemetry 埋点、评估与测试、红队安全测试、守护栏、AI 网关与提示词管理等类别组织。每张表按 GitHub 星标排序，每周由 GitHub Action 刷新星标、许可证与更新日期。清单声明只收录可自部署的工具，排除论文、课程、模型基准与 agent 框架，并标注已归档或不活跃的条目。
+以表格形式收录 170 个开源 LLM 应用运维工具，按可观测性追踪、评估测试、OpenTelemetry 埋点、红队安全测试、护栏、AI 网关与提示词管理等类别组织，每个条目标注星数、许可证与最近更新时间。列表由 GitHub Action 每周自动刷新星数与日期，排除论文、课程、模型基准和 agent 框架。面向需要为生产环境 LLM 应用选型的开发者与团队。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 收录 170 个开源 LLMOps 工具，覆盖追踪、评估、网关、护栏与提示词管理
-- 每张表按 GitHub 星标排序，每周自动刷新星标、许可证与日期
-- 标注归档与不活跃条目，并附许可证信息
-- 明确排除论文、课程、模型基准与 agent 框架
+- 收录 170 个可自托管的开源 LLMOps 工具
+- 按追踪/评估/网关/护栏/提示词管理等类别分表组织
+- GitHub Action 每周自动刷新星数、许可证与日期
 
 ## 适用场景
 
-- 为生产环境的 LLM 应用选型可观测性与评估工具
-- 按许可证与维护活跃度筛选可自部署的 LLMOps 组件
-- 查找红队测试与运行时护栏类的安全工具
+- 为生产环境 LLM 应用挑选追踪与评估工具
+- 按许可证筛选可商用的自托管 LLMOps 平台
+- 了解某类工具（如网关、护栏）的开源生态分布
 
 ## 场景标签
 
@@ -38,7 +37,6 @@
 ## 证据(README 行号)
 
 > L3: A curated list of **170 open-source tools for running LLM applications in production**: tracing, evaluation, gateway
-> L5: Every table is sorted by GitHub stars, highest first. A GitHub Action refreshes the stars, licenses and dates every 
 > L7: This list covers tools you can run yourself. It leaves out papers, courses, model benchmarks and agent frameworks. O
 
 ## 星数曲线
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b1496f1ef0ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `12f7c604d3f6` · [字段定义](../../DATASET.md)*

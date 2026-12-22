@@ -2,9 +2,9 @@
 
 ⭐ 85 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
 
-**让网页版/桌面版 AI 通过 MCP 安全访问本地 PC 的服务器**
+**让浏览器端 AI 经 MCP 安全访问本机文件与终端的本地服务器**
 
-一个零 npm 依赖的本地 PC MCP 服务器，提供 36 个工具（文件读写、PDF/DOCX/XLSX 文档处理、图片输出、REPL 交互、进程管理、代码搜索等），配合可选 Rust 加速内核。通过 Tailscale Funnel 或 Cloudflare 隧道向 ChatGPT/Claude/Gemini 等网页 AI 暴露 HTTPS 链接，或经 --stdio/Docker 供本地客户端使用。安全机制包括目录隔离（Folder Jail）、危险命令审批令牌、本地回环仪表盘，支持 24x7 无头自启动。
+FxckMcp 是一个零 npm 依赖的 Node.js MCP 服务器，提供 36 个本机工具：读写文件、读取 PDF/DOCX/XLSX 与图像、搜索代码、交互式 REPL、进程管理、git 查看与测试执行。面向在浏览器中使用 ChatGPT/Claude/Gemini 的用户，通过 Tailscale Funnel 或 Cloudflare 隧道生成 HTTPS URL 接入网页 AI，或以 --stdio 模式接入 Claude Desktop/Cursor 等本地客户端。安全机制包括目录隔离（Folder Jail）、破坏性命令审批令牌、可选只读模式，以及回环地址上的本地控制面板。可选 Rust 核心加速日志读取与搜索，支持纯 Node.js 回退。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 36 个内置工具：文件/文档/REPL/进程/搜索，原生输出图片块
-- 零 npm 依赖 + 可选零 crate Rust 加速内核（约 537 KB）
-- Folder Jail 目录隔离与危险命令单击审批令牌机制
-- 支持 --stdio 本地模式、非 root Docker 与 Tailscale/Cloudflare 隧道
+- 36 个内置工具覆盖文件读写、文档解析、REPL 交互与进程管理
+- 支持 Tailscale Funnel / Cloudflare 隧道接入网页 AI，或 --stdio 本地接入桌面客户端
+- 破坏性命令需在本地面板点击审批生成一次性令牌后才可执行
+- 原生返回 MCP image 块，读取 PNG/JPEG/GIF/WebP 与 PDF/DOCX/XLSX
 
 ## 适用场景
 
-- 让已付费的网页版 ChatGPT/Claude/Gemini 读取和编辑本地文件
-- 本地 AI 客户端（Claude Desktop/Cursor）经 stdio 无端口访问 PC
-- 通过审批令牌控制危险命令的执行
-- 24x7 无头运行以持续响应 AI 工具调用
+- 让 ChatGPT/Claude 网页版读取并总结本机项目文件夹
+- 在浏览器 AI 中编辑代码、运行测试、查看 git diff
+- 通过 --stdio 为 Claude Desktop/Cursor 提供零开放端口的本地工具
+- 管理远程 PC 上的进程与命令执行（带审批控制）
 
 ## 场景标签
 
- · 领域:LLM 基础设施/MCP 工具服务
+ · 领域:开发者工具/MCP 基础设施
 
 ## 证据(README 行号)
 
 > L26: **Give ChatGPT, Claude Web, Gemini Web / Stitch, and local desktop AI clients (Claude Desktop, Cursor, Windsurf) sa
-> L30: **FxckMcp v2.0.0** pairs a **zero-dependency Node.js MCP server** with an optional **zero-crate Rust acceleration c
-> L52:                                                                   • 36 Local PC Tools + MCP Apps
+> L40: |**Catastrophic Command Guard + Approval Tokens (`lib/safety.js`)**|Even when Shell is ON, destructive commands (`r
+> L57: 2. **Connect remotely or locally:** Use a free **Tailscale Funnel** / **Cloudflare Quick** HTTPS URL for browser AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e16630aaed73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5f505d0ebf79` · [字段定义](../../DATASET.md)*

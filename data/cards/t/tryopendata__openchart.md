@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
 
-**从 JSON spec 生成出版级图表的无头引擎，支持多框架渲染**
+**给开发者和 AI agent 用 JSON 规范生成出版级图表**
 
-从 JSON spec 生成图表的 JavaScript 无头引擎：spec 描述图表意图，引擎负责比例尺、标签布局、无障碍和响应式排版，同一 spec 可在 React、Vue、Svelte 与原生 JS 中渲染。提供 14 类图表、表格、力导向网络、地图与桑基图，支持 SVG/PNG 等格式导出与服务端静态渲染。因 spec 是 JSON 文档，可作为 AI agent 的渲染目标：模型生成 spec，validateSpec 返回字段级错误供其修正，并提供 Claude Code 技能。
+一个由 JSON 规范驱动的图表引擎：用户或 LLM 编写描述图表内容的 JSON，引擎负责比例尺、标签布局、无障碍与响应式排版，输出 SVG/Canvas 图形。核心为无头编译器（core/engine 包无 DOM 依赖），同一规范可在 React、Vue、Svelte 与原生 JS 中渲染。支持 14 类图表、表格、力导向网络图、地图、Sankey 图、主题定制、导出多种格式，并提供 validateSpec 的字段级错误返回以便 LLM 修正。v10 当前为 release candidate，默认安装仍选稳定 v9。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- JSON spec 驱动的无头渲染引擎，React/Vue/Svelte/vanilla JS 共用同一 spec
-- 14 类图表加表格、网络图、地图、桑基图，含动画与 scrollytelling
-- 自动生成 alt 文本、ARIA 标签、键盘导航等无障碍能力
-- validateSpec 返回字段级错误，支持 LLM 生成 spec 后自动修正循环
+- JSON 规范跨 React/Vue/Svelte/原生 JS 无头渲染
+- validateSpec 返回字段级错误，支持 LLM 生成后自动修正
+- 支持图表、表格、网络图、地图、Sankey 等 14+ 可视化类型
+- 服务端 renderStaticSVG 无需浏览器或 DOM shim
 
 ## 适用场景
 
-- 在多个前端框架中以同一 spec 渲染出版级图表
-- 让 AI agent 生成并迭代修改图表 spec
-- 服务端渲染静态 SVG 图表，无需浏览器环境
+- 让 AI agent 直接输出 JSON 规范来生成图表
+- 在数据报告或发布系统中嵌入出版级图表
+- 服务端批量渲染静态 SVG 图形
+- 构建包含表格、地图与流程图的仪表盘
 
 ## 场景标签
 
- · 领域:数据可视化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L7: Publication-quality data graphics from a JSON spec. You describe what the chart should communicate, and the engine h
 > L11: Because a chart is a JSON document, OpenChart works well as a render target for AI agents: the model writes the spe
-> L134: If you use Claude Code, the OpenChart skill gives Claude knowledge of the spec grammar, encoding rules, and design
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2b36bec5f982` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e7bc028f70e0` · [字段定义](../../DATASET.md)*

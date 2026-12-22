@@ -2,9 +2,9 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
-**开源桌面 AI 代理：接 Copilot/ChatGPT/API/本地模型执行任务**
+**开源桌面 AI agent：接入你已有的 AI 账户处理任务**
 
-基于 C#/.NET 与 Avalonia 的桌面代理应用，支持 Windows、macOS 与 Linux，另有 Android 伴生客户端与移动网页端。用户可让代理处理代码、文件、文档与网页任务，并通过项目、skills、自定义代理与 memories 组织上下文；支持流式回复、工具活动展示、MCP 连接器、图像生成、后台任务与手机续接会话。代理运行时由 Microsoft Copilot SDK 提供；会话与设置存于本地，但模型请求可向所用服务发送上下文；可执行命令与修改文件，需用户审批与备份。
+基于 C#/.NET 与 Avalonia 的原生桌面 agent 应用，覆盖 Windows/macOS/Linux，附 Android 与移动 Web 伴侣端。通过 Microsoft Copilot SDK 提供的 agent runtime 执行任务，可操作代码、文件、文档与网页，支持流式回复、工具审批、MCP 连接器、技能/自定义 agent/记忆、后台任务，以及从手机接续桌面会话。需配置 AI 账户或模型端点，用量按所选 provider 计费。MIT 许可，提供安装包与源码构建路径。
 
 ## 筛选速览
 
@@ -16,32 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 接入 GitHub Copilot、ChatGPT 登录、API 提供商（OpenRouter、Microsoft Foundry）与本地模型（Ollama、LM Studio）
-- MCP 连接器与插件、图像生成、后台任务、Android 伴生客户端续接会话
-- 通过 skills、自定义代理与 memories 复用上下文；工具审批与 Copilot 本地 OS 沙箱
-- Windows-only 桌面 UI 自动化与嵌入式浏览器等计算机使用工具
+- GitHub Copilot SDK 提供 agent runtime，支持 GitHub Copilot/ChatGPT 登录/API/本地模型多种接入
+- MCP 连接器与插件、技能、自定义 agent 和记忆机制
+- Android APK 与 PWA 伴侣端，可在手机上接续桌面会话
+- 工具审批与可选 Copilot 本地 OS 沙箱执行命令
 
 ## 适用场景
 
-- 用已有的 Copilot 订阅或 API key 在桌面执行代码与文件任务
-- 从手机继续桌面上的对话与后台任务
-- 通过 MCP 连接器接入自己选用的服务
-- 搭配 Ollama 或 LM Studio 的本地模型运行代理
+- 在桌面上让 agent 执行代码修改、shell 命令和文件整理
+- 复用已有的 GitHub Copilot 或 ChatGPT 订阅驱动 agent
+- 出门后用手机继续查看和推进桌面上的任务
+- 通过 MCP 把自己的服务接入桌面 agent
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **The open-source agent for your desktop. It works with the AI you already have.**
-> L7: native desktop application for **Windows, macOS and Linux**, built with C#/.NET
-> L8: and Avalonia, with an Android and mobile web companion.
 > L9: The Microsoft Copilot SDK, formerly the GitHub Copilot SDK, supplies the agent runtime.
+> L141: - **Work on real tasks:** ask for code changes, shell commands, research or files,
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1930575f0701` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a6679d0aa783` · [字段定义](../../DATASET.md)*

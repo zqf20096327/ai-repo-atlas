@@ -2,9 +2,9 @@
 
 ⭐ 50 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lennix1337/Genexus18MCP) · [官网](https://www.npmjs.com/package/genexus-mcp) · 个人维护
 
-**让 Claude/Cursor 等 AI 客户端读写 GeneXus 知识库的 MCP 服务器**
+**让 Claude/Cursor 等 AI 客户端直接读写 GeneXus 知识库的 MCP 服务器**
 
-一个 MCP 服务器，向 Claude Desktop、Claude Code、Cursor、Antigravity 等 MCP 客户端暴露 60 个工具（默认 standard 配置 20 个），用于在 GeneXus Knowledge Base 中查找对象、读取源码与规则、执行编辑、建索引、运行 GXtest、做影响分析与重构。通过原生 GeneXus SDK 支持 GeneXus 16/17/18/Evolution 3，旧版本走 reflection/COM 适配器。仅限 Windows，需本地已装 GeneXus 与 Node.js 22+，npx 一条命令完成安装并自动注册已检测到的 AI 客户端。
+面向 GeneXus 开发者的 MCP 服务器：通过原生 GeneXus SDK（16/17/18/Evolution 3）及 reflection/COM 驱动（旧版本基础兼容）直接读取、编辑、构建和重构知识库对象，不依赖解析副本。提供 60 个工具（新装默认 20 个 standard 配置），覆盖对象检索、代码编辑、数据模型、构建与 GXtest、影响分析、XPZ 导出与 GXserver 同步等。一条 npx 命令安装，init 过程自动检测并注册已装的 AI 客户端；仅支持 Windows，需本地安装 GeneXus。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 60 个工具覆盖浏览、编辑、数据建模、构建测试、重构与版本管理
-- 原生 GeneXus SDK 支持 16/17/18/Evolution 3，旧版走 reflection/COM 驱动
-- npx 安装器自动检测并注册多个 MCP 客户端，支持 --pin 固定版本
-- 提供企业固定路径安装脚本以绕过 ASR/Defender 对 npx 缓存路径的限制
+- 经原生 GeneXus SDK 的真实读写与校验，非文本补丁方式
+- 60 个 MCP 工具覆盖检索、编辑、数据模型、构建/测试/部署、重构与版本管理
+- init 一条命令自动检测并注册 Claude Desktop/Code、Cursor、Antigravity 等 11 种客户端
+- 支持版本钉扎与面向企业 ASR 策略的固定路径安装器
 
 ## 适用场景
 
-- 用自然语言查询知识库中的交易对象、规则与调用关系
-- 在聊天中让 AI 为交易添加校验规则或重构过程
-- 从对话中触发构建、reorg 与 GXtest 并把错误回传给 agent
-- 跨知识库重命名、提取过程并评估变更影响面
+- 用自然语言查询 GeneXus 知识库中的对象、规则与调用关系
+- 在 AI 对话中直接添加规则、编辑事务结构并触发构建/重组
+- 重构前检查影响半径、跨知识库重命名、比较对象
+- 在 CI 管道中与 GXserver 做团队开发同步
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `08b69a845c0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6e1f74de2790` · [字段定义](../../DATASET.md)*

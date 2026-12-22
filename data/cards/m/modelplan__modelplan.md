@@ -1,10 +1,10 @@
 # modelplan/modelplan
 
-⭐ 41 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 个人维护 · 中文 README
+⭐ 41 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
 
-**帮 AI 编码订阅者查看各模型配额、重置时间并选择模型与推理档位**
+**macOS 菜单栏 AI 编码配额仪表盘：查看余量、重置与模型档位建议**
 
-ModelPlan 以 macOS 菜单栏应用、网页、Skill、Claude Code/Codex 插件与单二进制 CLI 等入口，提供编码模型在各推理档位下的能力、成本与任务时长排名，并给出推荐的★档位及升档的收益/成本倍数。其 Skill 与 CLI 读取本地 Claude Code、Codex 等 5 小时与每周配额窗口（不上传），生成升档/降档建议；数据来自每数小时重建并校验的公开发布物，客户端只读不计算。代码 MIT，数据 CC BY 4.0。
+ModelPlan 提供 macOS 菜单栏应用（beta）、网站、CLI、Skill 及 Claude Code/Codex 插件，聚合各编码订阅的 5 小时与每周配额窗口、重置时间与官方重置公告，并基于公共基准、官方价格与任务耗时给出模型与 effort 选择建议。数据通过定时构建、内容哈希校验的发布物分发；个人配额与使用记录仅在本地读取和保存，匿名无遥测，且只建议不代为切换模型。要求 Apple silicon 与 macOS 15+，beta 为 ad-hoc 签名未公证。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ ModelPlan 以 macOS 菜单栏应用、网页、Skill、Claude Code/Codex 插件�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按模型各自推荐档位（★ effort）排名，标注升一档的能力增量与成本倍数
-- 本地读取 Claude Code/Codex 配额窗口，生成升/降档与重置提醒
-- 单二进制 CLI 提供 lineup/effort/history 等子命令，并测量自身 tok/s 速度
-- Skill 兼容 Claude Code、Codex、Cline、Amp 等 15+ agent
+- 菜单栏配额小部件：余量、重置时间与会话活动
+- 按能力/成本/耗时对比模型各档 effort 并标出 ★ 推荐
+- Claude Code 与 Codex 插件及通用 Skill 集成
+- 只读开放 API（无 key、OpenAPI、llms.txt、ICS 日历）
 
 ## 适用场景
 
-- 在剩余配额内决定该用哪个模型和推理档位
-- 查看各编码订阅计划的 5 小时/每周窗口与官方重置时间
-- 在自己的 agent 中查询模型选型与配额建议
+- 管理多个 AI 编码订阅的配额消耗与重置计划
+- 为任务挑选模型与 effort 档位以权衡成本与耗时
+- 在编码会话中通过 Skill/插件获取配额提示
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:开发者工具/配额与用量管理
 
 ## 证据(README 行号)
 
-> L3: **Which AI coding model should you use, at which reasoning effort, and is one more step up worth it?**
-> L35: - **In your tools.** One open-source Skill for any agent, plugins for Claude Code and Codex, and a single-binary CL
-> L118: |Your quota|no|local Claude Code and Codex windows, never uploaded|
+> L4: See your remaining quota, reset times and model efforts on your Mac, and decide what to run next using checkable pub
+> L45: The Claude Code and Codex plugins bring ModelPlan into your coding sessions. They bundle the Skill and CLI for auto
+> L106: Public benchmarks, vendor pages, plan rules and news feed a verified, content-hashed publication. The Mac app, web
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7b9682ed9e46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a5082ebac81d` · [字段定义](../../DATASET.md)*

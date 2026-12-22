@@ -2,9 +2,9 @@
 
 ⭐ 31 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
-**为系统程序员提供可控制内存模型的高阶/低阶混合语言**
+**面向系统与通用编程的混合层级语言 H，带集成工具链**
 
-H 是静态类型编程语言，经 LLVM 或 C 后端（--backend c）提前编译为 x86_64 与 ARM 原生代码，支持 Linux、Windows、macOS、FreeBSD。语法采用 Ruby 风格块，编译期强制 nil 检查；默认使用以 H 编写的垃圾回收器，并提供 @[nogc]、with_arena、--no-gc、--freestanding 等手动/零 GC 模式。工具链含 hlc 编译器、hlpkg 包管理器、hl-lsp 语言服务器、格式化器、静态检查器等，可直接调用 C 并生成 C11 头文件。README 声明语言特性与语法已冻结，当前工作集中于修复 bug。
+H（.hln）编程语言的官方仓库，提供可读语法的静态类型语言与集成工具链（hlc、hlpkg、hl-lsp 等）。语言默认非空类型并编译期校验，通过 LLVM 或 C 后端 AOT 编译为可执行文件、共享库和静态库，覆盖 Linux、Windows、macOS、FreeBSD。内存管理提供纯 H 实现的 GC，另可选用 @[nogc]、arena、--no-gc 与 --freestanding。支持直接调用 C 及生成 C++/V 绑定。语言特性已冻结，后续仅修复缺陷与改进现有功能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ H 是静态类型编程语言，经 LLVM 或 C 后端（--backend c）提前编�
 
 ## 能力要点
 
-- 提前编译为原生代码，支持 LLVM 与 C 双后端
-- 默认 GC 之外提供 @[nogc]/arena/--no-gc/--freestanding 内存控制模式
-- 完整工具链：编译器、包管理器、LSP、格式化器、静态检查器
-- 可直接调用 C，并生成 C11 头文件与 C++/V 绑定
+- 静态类型与编译期 nil 安全检查（默认非空）
+- 通过 LLVM 或 C 后端（--backend c）原生 AOT 编译
+- 灵活内存选项：GC、@[nogc]、with_arena、--no-gc、--freestanding
+- 集成工具链含 hlc、hlpkg、hl-lsp、hlc mcp 等组件
 
 ## 适用场景
 
-- 编写需要手动控制内存分配的系统级程序
-- 开发需输出静态库或共享库的原生项目
-- 在 Windows/macOS/Linux/FreeBSD 四平台交叉产出可执行文件
+- 在 Linux/Windows/macOS/FreeBSD 上编译原生可执行程序
+- 需要 GC 之外内存控制方式（nogc/arena/freestanding）的系统编程
+- 通过 C 互操作与绑定生成器接入 C/C++ 代码
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ H 是静态类型编程语言，经 LLVM 或 C 后端（--backend c）提前编�
 
 ## 证据(README 行号)
 
-> L12: The **H** programming language (h-lang.dev). `h-lang` is the name of this repository.
-> L14: H is a statically typed language that compiles ahead of time to native code through LLVM or C (`--backend c`). It u
-> L37: - **Toolchain:** Includes the `hlc` compiler, `hlpkg` package manager, `hlfmt` formatter, `hl-lsp` language server,
+> L19: `h-lang` is the repository for the **H** programming language (`.hln`).
+> L25: - **Native compilation:** Compiles ahead of time via LLVM or C (`--backend c`) to executables, `--shared`, and `--s
+> L42: > The **H** language features, syntax, and grammar are frozen. No major features will be added, ongoing work focuse
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6a91cf2ff2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `662394efe49e` · [字段定义](../../DATASET.md)*

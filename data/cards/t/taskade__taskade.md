@@ -2,9 +2,9 @@
 
 ⭐ 74 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
-**AI 原生工作区：一句提示词生成带 agent 与自动化的应用**
+**AI 工作区平台 Taskade 的公开文档与应用套件仓库**
 
-Taskade Genesis 从一条提示词生成可运行的托管应用，包含数据库、AI agent、自动化流程与界面；通过 Workspace DNA 将项目数据、agent 与自动化连接为统一系统。本仓库不是产品源码，而是公开文档、对比分析与可克隆的 App Kits，另提供 Claude Code 插件、SKILL.md、托管 MCP 服务器、REST API 与 llms.txt。产品跨 Web/macOS/Windows/Linux/iOS/Android/浏览器扩展分发，免费起步并含付费档位。
+该仓库存放 Taskade 平台的公开文档、对比说明和可克隆的 App Kits，明确声明不是产品源码。产品本体 Taskade Genesis 从一个提示生成带数据、AI 代理、自动化和界面的在线应用；Taskade EVE 执行构建；工作区以 Workspace DNA 组织项目、代理与自动化三支柱。面向使用该平台的开发者和 AI 代理，提供 SKILL.md、Claude Code 插件、托管 MCP 服务器和 REST API 文档。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ Taskade Genesis 从一条提示词生成可运行的托管应用，包含数据�
 
 ## 能力要点
 
-- 一句提示词生成含数据、agent 与自动化的托管应用
-- 自定义 AI agent 支持知识训练（PDF/网页/YouTube）与多 agent 协作
-- 100+ 集成（Stripe/Gmail/Slack 等）与多步自动化流程
-- 提供 Claude Code 插件、托管 MCP 服务器与 REST API
+- 一个提示生成带数据库、代理、自动化的在线应用
+- 托管 MCP 服务器与 SKILL.md 供外部 AI 代理接入
+- App Factory 提供可克隆的成品 App Kits
+- 提供 REST API、Action API 与 100+ 集成文档
 
 ## 适用场景
 
-- 为业务需求（CRM/门户/表单/商店）从提示词生成托管应用
-- 部署基于自有数据回答的 AI agent 客服聊天组件
-- 把表单、邮件、支付与 CRM 串成自动化工作流
-- 通过 MCP/REST API 让自己的 agent 接入 Taskade
+- 用自然语言生成 CRM、门户、表单等业务应用
+- 让外部 AI 代理通过 MCP 服务器操作 Taskade 工作区
+- 克隆现成 App Kits 快速搭建类似应用
+- 查阅平台 API 与更新说明文档
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: ### The AI-Native Workspace Platform. Build Apps. Deploy Agents. Automate Workflows. From One Prompt.
-> L5: **Taskade Genesis** turns one prompt into a live app with its own data, AI agents, automations, and interface, conne
 > L15:  This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug repor
-> L82: **Taskade is an AI-native workspace where one prompt builds a running app with its own data, AI agents and automati
+> L84: **Taskade is an AI-native workspace where one prompt builds a running app with its own data, AI agents and automati
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `dad773e51071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eb7a0f81b4ca` · [字段定义](../../DATASET.md)*

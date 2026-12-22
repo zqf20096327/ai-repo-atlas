@@ -1,16 +1,16 @@
 # AliceArchiveX/CausalElastic-750B
 
-⭐ 42 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护
 
-**在消费级 Windows PC 上直接运行 748B DeepSeek 官方权重的本地推理引擎**
+**在消费级 Windows 电脑上本地运行 DeepSeek-V4.1-Flash 748B 官方权重的推理引擎**
 
-提供本地推理服务，以只读方式直接挂载 DeepSeek-V4.1-Flash-1214 官方 safetensors 权重（475.26 GiB），目标是在 8 GB 显卡 + 32/64 GB 内存的 Windows 消费级 PC 上运行。机制上分三档：默认动态精度自适应模式（置信度门控稀疏路由 + 内存内 3.50 bpw 在线转码）、严格精确 MoE 模式（--strict-exact）、0-SSD 快速预览模式（默认关闭）。零额外磁盘缓存，附 Web UI 模式切换、OpenAI /v1 兼容 API、基准复现脚本与原始运行日志；README 声明完整学术基准尚未运行。
+提供在 8 GB 显卡 + 32/64 GB 内存的 Windows 消费级 PC 上直接读取官方 475.26 GiB safetensors 权重的本地推理服务。核心机制为在线 RAM 内 3.50 bpw 转码、置信度门控稀疏路由、GPU Hot-Hub 缓存与按需 NVMe 升温读取，默认不写盘。提供三种模式（严格精确 / 动精度自适应 / 0-SSD 预览）、标准 OpenAI /v1 API、Web UI 模式切换、thinking-effort 控制、并行工具调用与分级 1M 上下文，并附可复现基准脚本与原始日志。官方学术基准尚未运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 只读挂载官方 475.26 GiB safetensors，默认 0 字节写盘，在线 3.50 bpw 转码仅发生在内存
-- 三种模式经 Web UI 切换：Adaptive / Strict Exact / 0-SSD Preview，服务器按内存与显存自动适配
-- 提供基准复现工具 run_bench.py 与未修改的 JSON 运行日志
-- 标准 OpenAI /v1 API 与 1M 分层上下文、并行工具调用、thinking-effort 控制
+- 直接只读挂载官方 475.26 GiB safetensors，默认 0 字节写盘、无需第三方 GGUF
+- 置信度门控稀疏路由 + 在线 RAM 内 3.50 bpw 转码的 Adaptive 模式（4.4–7.2 tok/s）
+- 标准 OpenAI /v1 API，兼容 OpenCode、Cline、DeepSeek Harness 等客户端
+- 附独立离线 3D 路由可视化浏览器与可复现基准工具
 
 ## 适用场景
 
-- 在 8 GB 显存的 Windows 消费级电脑上本地运行 748B 官方权重
-- 接入 OpenCode、Cline 等标准 OpenAI /v1 客户端做本地推理
-- 对比自适应模式与严格精确模式的精度与速度基线
+- 在消费级 Windows 电脑上本地运行 748B 大模型进行对话与编码
+- 通过 OpenAI /v1 API 接入现有编码代理客户端
+- 以 3D 可视化观察 40 层 × 15,360 专家的实时路由
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1f4f94f70d3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cceca39b937a` · [字段定义](../../DATASET.md)*

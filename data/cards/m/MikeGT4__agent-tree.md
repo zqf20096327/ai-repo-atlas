@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
-**Claude Code 终端侧栏：实时树形查看并管理各终端中的 agents**
+**为 Claude Code 提供跨终端 agent 树状视图与管控的侧边栏插件**
 
-作为 Claude Code 插件运行的终端侧边栏，将一个会话中的 agents 以实时树形展示，并覆盖所有打开的终端。提供报告、文件、日志、成本与终端五个标签页，按 agent 显示 token 与费用。用户可停止或重定向子 agent、切换模型与 effort 等级、开关 advisor。可选功能：将简单任务交给本地模型（Ollama、LM Studio）以节省 token。每日从 raw.githubusercontent.com 检查新版本并自动执行 plugin update。需 Claude Code 2.1.292+。
+Claude Code 的终端侧边栏插件：将当前会话及其子 agent 以实时树状图展示，并跨所有打开的终端汇总。提供报告、文件、日志、费用与终端五个标签页，显示每个 agent 的 token 与费用。支持停止/写入子 agent、切换主会话与新子 agent 的模型与 effort 等级、查看用量上限。可选将简单任务交由本地模型（Ollama、LM Studio）执行以节省 token。安装要求 Claude Code 2.1.292 以上版本。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 跨所有打开终端的实时 agent 树视图
-- 按 agent 统计 token 与成本的标签页
-- 停止/重定向子 agent、切换模型与 effort
-- 可选将简单任务交给本地模型（Ollama、LM Studio）
+- 实时树状视图展示会话与子 agent，跨多个终端汇总
+- 按 agent 显示 token 与费用，含报告/文件/日志/费用/终端标签页
+- 可停止子 agent、切换模型与 effort、查看用量上限
+- 可选把简单任务交给本地模型（Ollama、LM Studio）节省 token
 
 ## 适用场景
 
-- 同时运行多个 Claude Code 子 agent 时集中监控与干预
-- 查看各 agent 的 token 消耗与费用
-- 用本地模型处理简单任务以减少 API token 用量
+- 并行运行多个 Claude Code 子 agent 时统一监控与管控
+- 追踪各 agent 的 token 消耗与费用
+- 把简单子任务分流到本地模型降低成本
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`编码 Agent` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A side pane for Claude Code that shows a session's agents as a live tree.
-> L21: Stop and correct running sub-agents, switch model and effort for them and the main session, toggle the advisor, cha
+> L24: Stop and correct running sub-agents, switch model and effort for them and the main session, toggle the advisor, cha
+> L28: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9bcdf7410588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ce7e543d64ff` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AshayK003/hackathon-problem-statements) · 个人维护
 
-**面向黑客松与课程项目的65个真实问题陈述策展清单**
+**面向黑客松与学生项目的真实问题清单（75 题、5 赛道）**
 
-收录65个真实世界问题陈述，按5个赛道组织：Global South Impact（12题）、US Civic Tech（10题）、India Impact（11题）、Frontier AI Platforms（12题）、Rapid Prototypes（20题）。每个条目标注影响规模、构建时长、标签，并链接数据集与研究论文；提供按学术周期选题的框架、选题检查清单与投稿模板，面向黑客松参赛者、学生、作品集开发者及可提交问题的 NGO/政府机构。MIT 许可，开放贡献。
+以 Markdown 清单形式收录 75 个真实世界问题陈述，按 Global South、US Civic Tech、India Impact、Frontier AI、Rapid Prototypes 五个赛道组织，每条附影响规模、构建时长估计、标签，并链接数据集与论文；README 还提供按学术周期选题的框架、选题检查清单与作品集策略说明，标注 MIT 许可与欢迎贡献，面向个人开发者的选题参考而非可运行软件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 65 个问题陈述跨 5 个赛道，附构建时长与难度标注
-- 每题链接数据集、引用论文并标注 AI/非 AI
-- 提供按学术周期（学期项目到毕业论文）的选题框架与检查清单
-- 提供 _PROBLEM_TEMPLATE.md 贡献模板
+- 75 个问题陈述按 5 个赛道组织，附构建时长与难度标签
+- 每条问题链接数据集、论文与相邻开源项目
+- 提供按学期/学年周期的选题框架与检查清单
+- 标注 AI 与非 AI 问题类型
 
 ## 适用场景
 
-- 黑客松组队时快速挑选有数据支撑的赛题
-- 为学期小项目或毕业论文选题找带文献引用的方向
-- 寻找有真实利益相关方的作品集项目
-- NGO 或政府机构提交一线真实问题
+- 为黑客松快速挑选一个有数据、有范围的项目题
+- 为课程小项目或毕业设计寻找有研究引用的题目
+- 为作品集挑选可端到端演示的真实项目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: ### Real-world problems for hackathons, college projects, and developer portfolios. Ready to build. Open for contrib
-> L5: This is the largest curated collection of **real-world problem statements** (65 problems across 5 tracks) — built fo
-> L16: ## The 5 Tracks
+> L5: This is the largest curated collection of **real-world problem statements** (75 problems across 5 tracks) — built fo
+> L21: ## The 5 Tracks
+> L110: ## The Problem Sets
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bf0da3bff877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f522125cc386` · [字段定义](../../DATASET.md)*

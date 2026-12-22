@@ -1,10 +1,10 @@
 # catex-lab/opc-agent
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/catex-lab/opc-agent) · 个人维护 · 中文 README
+⭐ 68 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
 
-**把本机多个 Agent CLI 收进 IM 界面的桌面应用**
+**把本机多个 AI Agent CLI 收进 IM 界面，单聊群聊分派任务**
 
-Electron + TypeScript 桌面应用，将本机已安装的 Agent CLI 当作通讯录联系人管理：支持单聊、群聊按人分派任务，统一事件协议与块模型。接入采用写死白名单，通过 CLI 探测、厂商 SDK 直连与 ACP 三类通道，当前内置 14 条 Agent。提供执行轨迹展示、跨 Agent 历史检索、权限审批门、断线续传与四层记忆。前提是本机需装有 Node.js 22+ 与至少一个 Agent CLI，应用自身不含模型。
+Electron + TypeScript 桌面应用，将本机安装的各 Agent CLI 当作通讯录联系人，提供单聊、群聊分派、统一事件协议、执行轨迹折叠展示、四层记忆与跨会话知识库检索。接入以写死白名单为准，支持厂商 SDK 直连与 ACP 两条通道，共 17 条内置 Agent。要求 Node.js 22+ 且本机至少装一个 Agent CLI，应用自身不含模型。提供全局权限审批中心，越权操作需人工放行。安装包未做代码签名，MIT 许可，暂不接收外部 PR。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Electron + TypeScript 桌面应用，将本机已安装的 Agent CLI 当作通�
 
 ## 能力要点
 
-- 单聊与群聊分派，统一事件协议，14 条内置 Agent 白名单接入
-- CLI 探测、官方 SDK 直连（WorkBuddy/Claude Code/Codex）与 ACP 三类通道
-- 权限审批中心，越权操作须人工放行；CLI 通道内置危险命令清单
-- 代码中不存在遥测模块，运行数据全部落在本地 data/ 目录
+- 17 条内置 Agent 白名单接入：CLI 探测 + 官方 SDK 直连 + ACP 三类通道
+- 单聊与群聊分派、统一事件协议与块模型的多 Agent 编排
+- 权限门：23 类危险命令内置拦截，越权操作人工放行
+- 会话/用户/项目/全局四层记忆与跨 Agent 知识库检索
 
 ## 适用场景
 
-- 在同一个界面里与多个已装的 Agent CLI 对话
-- 把几个 Agent 拉群并按人分派协作任务
-- 对 Agent 的越权操作做人工审批管控
-- 跨会话/项目范围检索与 Agent 的历史对话
+- 在同一个界面里管理本机装的多个 Agent CLI
+- 把多个 Agent 拉进群聊按人分派协作任务
+- 对 Agent 的越权操作做统一审批管控
+- 跨会话检索历史对话内容并回溯来源
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: 本机多 Agent 团队协作桌面应用 —— 把本机安装的各类 Agent 当作通讯录里的联系人，可以单聊，也可以拉群分派任务。
-> L55: 接入以**写死的白名单**为准，不做自由发现：CLI 探测只认定义里写死的命令名，在 `PATH` 与各自约定目录里查找；另有官方 SDK 直连（WorkBuddy / Claude Code / Codex）与 ACP（Herm
-> L66: 2. **本机至少装一个 Agent CLI**。这个应用本身不含任何模型，它只是把你自己装好的 Agent 收进一个界面。一个 CLI 都没装的话，打开会是空通讯录。
+> L56: 接入以**写死的白名单**为准，不做自由发现：CLI 探测只认定义里写死的命令名，在 `PATH` 与各自约定目录里查找；另有官方 SDK 直连（WorkBuddy / Claude Code / Codex）与 ACP（Herm
+> L67: 2. **本机至少装一个 Agent CLI**。这个应用本身不含任何模型，它只是把你自己装好的 Agent 收进一个界面。一个 CLI 都没装的话，打开会是空通讯录。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `44c0c5de9fee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `588681136104` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 49 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HikaruEgashira/parsentry) · [官网](https://hikaruegashira.github.io/parsentry/) · 个人维护
 
-**AI agent 驱动的安全扫描器：以形式化属性核验安全承诺**
+**用形式化验证与 agent 对代码库做持续安全扫描**
 
-Parsentry 将安全承诺转化为可检查的属性，对代码与系统进行扫描并输出发现结果；支持在 --model 目录中以 JSON Pointer 检查项核验运维事实（facts.json 快照，含 equals/max_age 等规则与 SHA-256 记录）。接入方式为向编码 agent 粘贴 SKILL.md 指令以在本机安装并常驻运行，自动探索扫描候选。提供可选独立 collector 将认证快照存入 R2/S3。许可证为 AGPL-3.0。
+Parsentry 是一个安全扫描工具，将声明（promises）转成可验证属性，对代码与系统做形式化检查（涉及 TLA+），通过 threat-model.json 中的 traceability checks 读取可信采集器写入的事实快照（R2/S3），按 JSON Pointer 与 max_age 规则核验操作证据，输出 verify.json 记录评估的字节与 SHA-256。使用方式是向编码 agent 粘贴 SKILL.md 指令进行部署与常驻扫描，支持 --no-agent 模式与 counterexample/trace/discovery/sessions 等视图，许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Parsentry 将安全承诺转化为可检查的属性，对代码与系统进行�
 
 ## 能力要点
 
-- 承诺转化为属性（promises become properties）的核验机制
-- 基于 JSON Pointer 的事实检查：equals/max_age/SHA-256 记录
-- 向编码 agent 粘贴 SKILL.md 即可安装并常驻本机扫描
-- 可选 collector 将认证快照存储至 R2/S3
+- 声明转为属性，代码本身也被规格化并可验证
+- 可选独立采集器将认证快照存入私有 R2/S3，扫描器核验事实而非自行评估控制
+- check 支持 snapshot/run 等类型，含 max_age 时效与 SHA-256 证据记录
+- 通过 SKILL.md 在编码 agent 中安装并常驻自动探索
 
 ## 适用场景
 
-- 对本机代码库执行自动化安全扫描并报告发现
-- 以属性检查核验隐私政策等合规承诺是否落实
-- 用快照证据（含时效限制）复核运维控制项
+- 对仓库中的安全要求做持续验证与扫描
+- 核验运维证据（如审批门控）是否在有效期内
+- 在本地机器上以 agent 自动发现并报告扫描候选
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Parsentry 将安全承诺转化为可检查的属性，对代码与系统进行�
 
 ## 证据(README 行号)
 
-> L5: **Recursively Self-improving Security for "Governance at Scale"**
 > L13: Open your coding agent and paste:
-> L39: Use the actual observation time (UTC Unix seconds, integer), not the rescan time. Omit unknown observations or use 
+> L55: - Promises become properties
+> L59: - It improves itself
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `66d85626c708` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `148353861fbd` · [字段定义](../../DATASET.md)*

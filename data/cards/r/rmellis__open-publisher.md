@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
-**免费无广告的桌面排版工具，替代 Microsoft Publisher**
+**免费的桌面排版应用，替代 Microsoft Publisher 做印刷设计**
 
-Open Publisher 是一款 WYSIWYG 桌面排版应用，定位为 Microsoft Publisher 的免费替代品，用于制作通讯、传单、名片、海报、手册与营销材料。提供排版工具、可变字体排版、图像处理与 300 DPI 打印输出、小册子拼版与多联标签打印。内置 AI Studio：通过提示生成页面布局与 SVG 矢量、FLUX.1 光栅图像生成，无需注册或 API key。支持导入/编辑 PDF、.pub、Word 文件，280+ 模板，文件本地处理；桌面版混合架构启动时需联网，完全离线需克隆仓库本地运行。
+WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的免费替代品，覆盖 300 DPI 打印引擎、小册子拼版、名片多联排印裁切线等印刷输出工具。内置 280+ 可编辑多图层模板、129 个可变字体、200+ SVG 形状、3403 张剪贴画，并支持导入编辑 PDF 与 .pub/.doc/.docx 文件。v5 新增 AI Studio：提示生成页面版式与 SVG 矢量、FLUX.1 光栅图像生成，无需注册或 API key。分发覆盖 Windows/macOS/Linux/FreeBSD 安装包与浏览器版；桌面版为混合架构，启动需联网，离线使用需克隆仓库本地运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Open Publisher 是一款 WYSIWYG 桌面排版应用，定位为 Microsoft Publis
 
 ## 能力要点
 
-- 支持导入并编辑 PDF、.pub、.doc/.docx，保留可编辑文本与背景图形
-- AI Studio 提供提示驱动页面布局、SVG 矢量生成与 FLUX.1 图像生成，无需 API key
-- 300 DPI 打印引擎、小册子拼版与多联名片/标签打印及裁切标记
-- 覆盖 Windows/macOS/Linux/Freebsd/Web 与 PWA，含 280+ 多层模板
+- 300 DPI 打印引擎与多联排印、小册子拼版、裁切线
+- 导入并编辑 PDF 与 .pub/.doc/.docx 文件
+- AI Studio 提示生成版式与 SVG，FLUX.1 图像生成，无需注册或 API key
+- 280+ 多图层模板、129 个可变字体、3403 张剪贴画
 
 ## 适用场景
 
-- 免费替代 Microsoft Publisher 设计传单、手册、名片
-- 导入旧 .pub 或 Word 文件继续编辑排版
-- 用 AI 提示生成页面布局与配图后再手工调整
-- 离线环境制作 300 DPI 印刷级文件
+- 设计宣传单、小册子、名片、海报等印刷材料
+- 打开并继续编辑旧版 Microsoft Publisher 的 .pub 文件
+- 需要 300 DPI 精确打印输出与裁切线的印刷场景
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1d514bd5788e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ad55fbee0151` · [字段定义](../../DATASET.md)*

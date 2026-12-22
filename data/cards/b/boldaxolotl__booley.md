@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/boldaxolotl/booley) · 组织维护
 
-**RTL 设计验证的开源代理开发环境：沙箱编排 AI 代理跑 EDA 流程**
+**面向 RTL 设计与验证的开源 Agentic 开发环境**
 
-Booley 是面向 RTL 设计与验证的 Agentic Development Environment：在容器沙箱中运行 Claude Code/Codex 等代理，互联网访问仅限 LLM 提供方；通过基于 FuseSoC 的统一命令触发仿真、综合、lint、FPGA 构建，代理可读取工具报告中的数值与波形查询结果。提供浏览器 UI 并行管理多个代理（各自 git worktree）、按内存学习的调度器、面积/时序/覆盖率等指标阈值判定、变异测试，以及独立 LLM 评审者。支持 Windows/Linux，需 Python 3.11+、Git、Docker 与 Claude Code 或 Codex CLI。
+Booley 为 RTL 设计与验证提供代理化开发环境：代理在容器沙箱中运行、网络仅限 LLM 提供商，通过统一命令调度仿真、综合、lint、FPGA 构建（基于 FuseSoC），指标从 EDA 工具报告直接读取；内置按内存学习的调度器、波形查询、突变测试与独立 AI 审查者。支持多个 Claude Code/Codex 代理并行，各自在独立 git worktree 工作。仅支持 Windows/Linux，需 Python 3.11+、Git、Docker。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Booley 是面向 RTL 设计与验证的 Agentic Development Environment：在容
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 容器沙箱运行代理，网络访问仅限 LLM 提供方
-- 基于 FuseSoC 的统一 EDA 命令（仿真/lint/综合/FPGA）并自动读取报告数值
-- 多代理并行：浏览器 UI 编排、独立 git worktree、内存感知调度
-- 指标阈值判定与变异测试为代理提供可改进的量化目标
+- 容器沙箱运行代理，网络访问限制为 LLM 提供商
+- 统一命令封装仿真/综合/lint/FPGA 构建（基于 FuseSoC）
+- 内存感知调度器并行启动多个 EDA 任务
+- 突变测试与设计指标限额检查
 
 ## 适用场景
 
-- 让 AI 代理在沙箱中完成 SystemVerilog/Verilog 的仿真与 lint 迭代
-- 用面积、时序、覆盖率指标自动把关每次 RTL 提交
-- 通过变异测试驱动代理改进 testbench
-- 并行运行多个代理分别处理不同硬件设计任务
+- 让多个 AI 代理并行完成 RTL 编写与验证任务
+- 为代理提供统一的 EDA 工具命令与指标报告
+- 用突变测试量化测试 bench 的覆盖能力
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Booley combines the speed of agentic workflows with strict, deterministic EDA
-> L22: - **Sandboxed agents.** Agents run in the Booley Sandbox, a container that sees
-> L30: - **Many agents at once.** Run several Claude Code and Codex agents side by side
+> L31: - **Many agents at once.** Run several Claude Code and Codex agents side by side
+> L88: or Verilog designs. It needs Python 3.11+, Git, Docker, a Claude Code or Codex
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b1d0f4f69b98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9d8f4d214b63` · [字段定义](../../DATASET.md)*

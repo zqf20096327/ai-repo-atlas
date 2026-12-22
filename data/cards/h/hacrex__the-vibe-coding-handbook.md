@@ -1,10 +1,10 @@
 # hacrex/the-vibe-coding-handbook
 
-⭐ 90 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/the-vibe-coding-handbook) · [官网](https://vibingcode.vercel.app/) · 个人维护
+⭐ 90 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/the-vibe-coding-handbook) · [官网](https://vibingcode.vercel.app/) · 组织维护
 
-**面向开发者的 AI 辅助软件开发（Vibe Coding）中文开源教程手册**
+**面向开发者的 AI 辅助软件开发开源教学手册**
 
-一份社区驱动的开源知识库，教授如何借助 AI 系统进行软件设计、构建、调试、测试、部署。规划 46 个章节，覆盖提示工程、前后端、DevOps/云、RAG 与向量数据库、AI Agent、本地离线 AI、安全治理等主题，并附学习路线（入门/中级/高级三档）、推荐技术栈与 AI 工具生态对比表。README 标注多数章节状态为 In Progress，即内容尚未完成；以 git clone 方式获取，MIT 许可。
+一个社区驱动的开源知识库，计划以 46 个章节覆盖 AI 辅助开发全流程：Vibe Coding 方法论、提示工程、前后端、数据库、DevOps、云与部署、调试测试、本地 LLM、AI Agent、RAG 等。提供初/中/高三条学习路线与配套项目清单、推荐技术栈。多数章节标注为 In Progress，尚在编写中；本地预览需 Git、Node.js 20+ 与 Python 3，也可直接阅读已发布的在线指南。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 规划 46 个章节，覆盖从入门到部署的 AI 辅助开发全流程
-- 提供入门/中级/高级三档项目制学习路线
-- 收录 AI IDE、编码 Agent 与模型的价格/定位对比表
-- 包含本地 AI（Ollama）安装与离线开发章节
+- 规划的 46 个章节覆盖 AI 辅助开发从入门到部署运维
+- 初/中/高三条学习路线及各阶段建议项目清单
+- 含本地 LLM/离线开发（15 节）、Agent、RAG 等专题目录
+- 提供本地静态站点构建与预览步骤
 
 ## 适用场景
 
-- 我想从零学习用 AI 辅助写代码并了解完整开发流程
-- 我需要一份提示工程和 AI 编码工具的参考资料清单
-- 我想规划一条从前端到云部署的系统学习路线
-- 我想在本地跑模型做隐私优先的离线开发
+- 零基础学习 AI 辅助编程的开发路径
+- 想用本地 LLM 做离线开发时查找指引
+- 为 AI 时代的全栈学习挑选练手项目
 
 ## 场景标签
 
-`教程课程` `RAG` · 领域:知识与检索
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: A comprehensive, community-driven knowledge base teaching you how to build production-ready software with AI assista
-> L127: This repository contains **46 comprehensive sections** covering every aspect of AI-assisted development:
-> L133: |00-introduction|Welcome & Overview|🟡 In Progress|
+> L121: This repository contains **46 comprehensive sections** covering every aspect of AI-assisted development:
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c7cba34c24eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a84baeef0297` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
-**多编码 agent 统一桌面客户端：中途切换且上下文保留**
+**让开发者在同一对话中切换多个编程 Agent 并保留上下文的桌面应用**
 
-用 Rust 编写的桌面应用（egui/eframe），将 Claude Code、Codex、Cursor、GitHub Copilot 等 agent 订阅与 API、本地模型汇入同一对话，支持中途切换 agent 并携带上下文、多 agent Orchestrator 团队在隔离 git worktree 并行协作、按回合路由与配额故障转移。内置 diff 编辑器、源代码管理、/plan、/evidence 取证、/learn 规则沉淀、Whisper 本地语音输入，自动安装 llama-server 运行 GGUF 模型。MIT 许可，提供 macOS/Linux/Windows/Android 安装包。
+oxi 是一个 Rust 编写的桌面工作区，将 Claude Code、Codex、Cursor、GitHub Copilot 等编程 Agent 与 API、本地模型汇入同一对话：中途切换 Agent 时上下文随之保留，Orchestrator 模式可在隔离 git worktree 中并行调度多个 worker Agent 并合并结果。内置浏览器面板、55+ MCP 连接器、可编辑 diff 编辑器、PDF/表格/文档查看器、离线 Whisper 语音输入与本地图片生成。面向拥有一个或多个 Agent 订阅/API key 的开发者。约 70 MB 内存占用，macOS/Linux/Windows/Android 可用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 中途切换编码 agent 且携带完整对话上下文
-- Orchestrator 主导 agent 在隔离 git worktree 中调度并行 worker 并三方合并
-- Router 按回合选择模型并在配额耗尽时故障转移
-- 自动安装 llama-server 下载并运行 HuggingFace GGUF 模型
+- 同一对话切换 Claude Code/Codex/Cursor/Copilot 等 Agent，上下文随切换保留
+- Orchestrator 多 Agent 团队在隔离 git worktree 并行工作并合并回未提交变更
+- 55+ MCP 连接器一键接入，内置共享浏览器面板与可编辑 diff 编辑器
+- 本地模型：安装 llama-server 并运行 HuggingFace GGUF，支持 LM Studio/Ollama/llama.cpp 三模式连接
 
 ## 适用场景
 
-- 在一个客户端里同时使用多个编码 agent 订阅
-- 把大任务拆给多个 agent 并行改代码再统一审查
-- 在本地机器上运行开源模型做私有代码助手
+- 在同一个聊天里让 Claude Code 修完 bug 后切给 Codex 复查
+- 把大任务拆给多个并行 Agent 在不同 worktree 同时改代码
+- 订阅配额耗尽时自动切换到其他已配置的模型或本地模型
+- 在 App 内直接查看 PDF/Excel/文档并与 Agent 共享浏览器会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Claude Code, Codex, Antigravity, Cursor, GitHub Copilot, OpenCode, and Muse Code in one workspace.
-> L105:  Any provider, or all of them. Claude Code and Codex run directly on their native CLIs; Antigravity (<code>agy acp
+> L4:  Switch agents mid-chat with full context, run multi-agent Orchestrator teams in parallel worktrees, or run local op
+> L90:  - **Already have an agent subscription?** Choose **Claude Code**, **Codex**, **Antigravity**, **Cursor**, **GitHub
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8633234d2485` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `842df3a274fa` · [字段定义](../../DATASET.md)*

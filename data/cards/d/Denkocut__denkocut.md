@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Denkocut/denkocut) · [官网](https://denkocut.com) · 组织维护
 
-**本地优先的 AI 视频剪辑器：代理按转录文本剪辑口播视频**
+**面向口播内容的本地视频编辑器，AI agent 可直接操作**
 
-面向口播视频、播客与教程的本地视频剪辑器，以转录文本为时间线：用户在聊天中说明意图或直接编辑转录文本，代理执行剪辑并附带理由，每条改动可单独撤销。剪辑、字幕、调色、B-roll 等操作经检查后落入 Changes 面板。同一引擎通过桌面应用、CLI 与 MCP 服务器对外提供，代理（Claude Code、Codex 等）可经 CLI/MCP 驱动。转录用本地 Whisper 或 Parakeet；本地功能免费，付费计划提供托管 AI。
+DenkoCut 是一款本地优先的开源视频编辑器，面向 talking-head 视频、播客与教程：以转写文本为时间线，按词级时间轴剪切停顿、口头禅与重复片段，并提供字幕、调色、声音处理与 16:9/9:16 导出。agent 通过 CLI 与 MCP 服务器驱动同一引擎，应用内内置 agent 可接入多种模型后端；每次改动附原因且可单独撤销，项目为可 diff 的 JSON。所有本地功能免费，付费计划提供托管 AI、审阅链接与分享。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 转录文本即时间线，每条剪辑改动附理由并可单独撤销
-- 代理经 CLI 或 MCP 服务器驱动同一剪辑引擎
-- 本地 Whisper/Parakeet 逐词转录，本地运行无上传无遥测
-- 导出支持 16:9/9:16/方形、4K、ProRes、SRT 字幕
+- 转写即时间线：按词级时间剪切，每次改动附原因并可单独撤销
+- agent 通过 CLI 与 MCP 服务器驱动同一编辑引擎
+- 本地转写支持 Whisper 或 Parakeet，本地优先、无上传无遥测
+- 根据口述内容自动生成 B-roll 图形（标题、图表、代码、产品图等）
 
 ## 适用场景
 
-- 把一批口播素材自动剪成带字幕的成片
-- 用 Claude Code/Codex 等代理批量清理停顿、口头语与重复条
-- 本地离线环境下剪辑并保护素材隐私
+- 把一堆口播原始素材快速剪成带字幕的成片
+- 让 Claude Code 等 agent 通过 CLI/MCP 批量完成剪切与导出
+- 本地处理敏感素材，不上传云端
+- 制作 9:16 竖版带字幕的社交媒体视频
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L5:  A free, open-source, local-first video editor for talking-head videos, podcasts and tutorials.
 > L32: DenkoCut turns a folder of talking-head takes into a finished, captioned video. Say what you want in the chat or ed
-> L116: Other MCP clients run `denkocut mcp`. The Claude Code plugin adds editing skills. In the app, the built-in agent r
+> L40: - **One engine for people and agents:** the app, the CLI and MCP.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5049593a24f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `70aca996a5ae` · [字段定义](../../DATASET.md)*

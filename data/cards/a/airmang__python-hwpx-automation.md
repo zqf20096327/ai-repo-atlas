@@ -1,10 +1,10 @@
 # airmang/python-hwpx-automation
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护 · 中文 README
 
-**让 AI 代理读写、编辑、校验本地 HWPX 文档的 MCP 服务器**
+**给 AI agent 读写校验本地 HWPX 文档的 MCP 服务器**
 
-基于 python-hwpx 引擎的 HWPX 文档自动化包，通过 MCP 服务器向 AI 代理提供文档读取、检索替换、表格与表单填写、mail merge、报告生成、预览渲染与校验等工具，并提供 hwpx CLI 与 Python API。无需安装韩Office 即可在 Windows/macOS/Linux 运行；修改在副本上进行，保存路径经过 SavePipeline 完整性/OPC/开档安全检查，支持 Ollama 等小型本地模型的 minimal 工具档位。
+基于 python-hwpx 引擎的 HWPX 文档自动化包：按名称标签填表单并保留原格式、用 Markdown/JSON 规格生成带甘特图与预算表的 HWPX、邮件合并批量生成证书，并提供页面溢出、数字验算、用词与打印质量等只读检查。通过 pip 安装后可注册为 MCP 服务器供 Claude Code、Codex 等客户端调用，也提供 hwpx CLI 与 Python API。可在无 Hancom Office 的 Windows/macOS/Linux 上运行；含本地小模型（如 Ollama Gemma）草拟填值、人工审批后才落盘的 LocalTask 流程。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 工具覆盖读取、检索替换、表单填写事务、文档生成与校验（高级模式含检查工具）
-- 原样填写 .hwpx 表单并事后验证只改动了允许范围（analyze→apply→verify）
-- Markdown/JSON 规格（document_plan.v1）编译为含甘特图、预算表的 HWPX
-- minimal 档位将工具缩减为六项以适配小上下文本地模型
+- 名称标签定位空格填表，保存后校验仅允许的变更范围
+- Markdown 与 document_plan.v1 JSON 编译为原生表格/图形 HWPX
+- MCP 服务器可注册到 Claude Desktop、VS Code、Gemini CLI、Cursor 等客户端
+- LocalTask 配合 Ollama/OpenAI 兼容服务器本地小模型填值，预览审批后另存新副本
 
 ## 适用场景
 
-- 不动版式地批量填写机构发来的申请表、计划书表单
-- 把会议纪要 Markdown 转成公文体报告的 HWPX 文档
-- 按名单 Excel 逐行批量生成奖状、结业证书
-- 发送前检查文档中的个人隐私信息与公文格式问题
+- 不动原格式，批量填机构发来的申请表/计划书
+- 用 CSV/Excel 名单批量生成奖状、结业证书、通知单
+- 发送前检查文档中的个人信息与公文格式问题
+- 无 Hancom Office 环境下生成可再编辑的 HWPX 报告
 
 ## 场景标签
 
-`文档解析` `AI 写作` · 领域:内容生成
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L203: ```bash
-> L208: MCP 클라이언트 설정 파일에 아래 블록 하나면 `hwpx` 서버를 잡습니다. Claude Desktop은 `claude_desktop_config.json`,
-> L263: 기본 모드에서 다수의 HWPX 도구를 제공하며, 고급 모드(`HWPX_AUTOMATION_ADVANCED=1`)에서 점검·검증용 도구가 추가됩니다.
+> L71: 이 패키지는 그 위에서 실무 자동화(양식 채우기·메일 머지·보고서 생성·미리보기·한컴 렌더)와 AI 에이전트 연동을 맡습니다.
+> L77: |🔌|`python-hwpx-automation`|변환·양식 채움·메일 머지·미리보기·보고서 서식, `hwpx` CLI, MCP 서버, Claude Code·Codex 플러그인 (이 저장소)|
+> L214: ## MCP 서버
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `69715f73cd39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd580743b24a` · [字段定义](../../DATASET.md)*

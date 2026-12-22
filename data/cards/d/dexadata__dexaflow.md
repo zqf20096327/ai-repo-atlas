@@ -2,9 +2,9 @@
 
 ⭐ 63 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
-**兼容 Airflow UI 与 REST API 的 Go 工作流编排器**
+**在 Kubernetes 上运行 Airflow SDK DAG 的容器化工作流编排器**
 
-用 Go 重写的 Apache Airflow 兼容工作流编排器：运行未修改的 Airflow 3.3 UI 与 /api/v2 REST API，控制 plane 为单二进制，DAG 编译为不可变 artifact（dag.json + 容器镜像）并以 GitOps 方式推送注册。提供 Lite（单机、免 Kubernetes）与 Cluster（Kubernetes/Helm）两个发行版，每个任务以独立 pod 运行、每个 DAG 独立 venv 与镜像，内置 Postgres/Redis、JWT+RBAC、Prometheus 与 OpenTelemetry。定位数据工程与 ML/AI 并行工作负载（超参搜索、k-fold、批量推理等 map-reduce 模式），目前为 pre-1.0 实验阶段。
+Apache 2.0 开源的容器原生工作流编排器，接受用 Apache Airflow Task SDK 编写的 DAG，编译为不可变工件（dag.json + 每 DAG 独立容器镜像），由 Go 控制面调度、以 pod-per-task 方式执行，UI 沿用未修改的 Apache Airflow 3.3 UI。提供 Lite（单机、无 Kubernetes、内嵌 Postgres）与 Cluster（Helm 部署、需外部 Postgres 与 Redis）两个版本；原生支持以 Python 列表推导表达 ML/AI 的 map-reduce（超参搜索、交叉验证、集成训练、批量推理等）。README 声明项目为 pre-1.0 实验阶段，HTTP API/CLI/Helm values 在 v1.0 前可能变更。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 兼容未修改的 Apache Airflow 3.3 UI 与 /api/v2 REST API
-- pod-per-task 隔离，每个 DAG 独立容器镜像与 venv
-- GitOps-first：DAG 编译为 dag.json + 镜像，回滚即 tag 切换
-- 以 Python 列表推导表达 ML/AI map-reduce，无需 XCom 布线与 broker
+- 每 DAG 独立容器镜像，依赖按 DAG 隔离，DAG 编译一次后控制面不再解析 Python
+- 原生 map-reduce：fan-out + reduce 用两行 Python 表达，无 XCom 手工接线与 broker
+- Go 控制面 + 每 task 短生命周期 worker pod，deferred sensor 为 goroutine
+- 兼容 Apache Airflow UI 与 REST API，Lite/Cluster 双版本部署
 
 ## 适用场景
 
-- 从 Airflow 迁移时保留现有 UI 与 API 使用习惯
-- 在 Kubernetes 上以每任务独立 pod 运行数据管道
-- 做超参搜索、k-fold 交叉验证、批量推理等并行 ML 任务
-- 单机自托管轻量到中等规模的数据编排
+- 在 Kubernetes 上以容器隔离方式运行数据工程 ETL 流水线
+- 并行运行超参搜索、k-fold 交叉验证、集成训练等 ML 工作负载
+- 以 GitOps 方式版本化、构建、回滚 DAG 工件
+- 在单机（Lite）上以轻量方式运行与 Airflow 习惯一致的工作流
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `MLOps` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L132: Dexaflow is a **GitOps-first, container-native workflow orchestrator** written in Go. Each phrase carries weight:
-> L166: ## Native map-reduce for ML/AI
-> L239: - **Control plane** — Airflow-compatible `/api/v2` API, JWT auth + RBAC + multi-tenant, the scheduler state machin
+> L3:  An open source (Apache 2.0), container-native workflow orchestrator, compatible with the Apache Airflow UI &amp; RE
+> L164: ## Native map-reduce for ML/AI
+> L221: 🧪 **Experimental — pre-1.0.** The HTTP API (`/api/v2`), CLI, and Helm chart
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `3dd071828013` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b8daeb958c8e` · [字段定义](../../DATASET.md)*

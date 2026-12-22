@@ -2,15 +2,15 @@
 
 ⭐ 143 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
-**为机器人提供 NVIDIA 加速 DNN 推理的 ROS 2 软件包**
+**机器人应用的 ROS 2 DNN 推理加速包**
 
-包含 TensorRT 与 Triton 两个 ROS 2 推理节点：输入图像经 DNN encoder 转为 Tensor，推理后由 DNN decoder 转回边界框/分割结果，供机器人感知应用使用。TensorRT 针对目标硬件优化模型，不支持的新模型可走 Triton 节点，后者支持 ONNX Runtime、TensorFlow、PyTorch 等多种后端。运行于 Jetson 与带 CUDA GPU 的 x86_64；使用 ROS 2 Lyrical 的 rosidl::Buffer 减少 CPU 与加速器内存间拷贝。安装与使用说明位于 Isaac ROS Documentation。
+NVIDIA Isaac ROS 的一组 ROS 2 包，用于在机器人应用中执行 DNN 推理：内置 TensorRT 与 Triton 两类推理节点，配合 DNN encoder/decoder 节点完成图像到 Tensor 的前处理与输出到检测框/分割掩码的后处理。支持 Jetson 与带 CUDA GPU 的 x86_64 平台，利用 rosidl::Buffer 减少 CPU 与加速器之间的数据拷贝。README 未含安装命令，使用指引指向 Isaac ROS 文档站。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- TensorRT 与 Triton 两个 ROS 2 推理节点
-- Triton 支持 ONNX Runtime/TensorRT/TensorFlow/PyTorch 等后端
-- 提供图像边界框检测与分割的 encoder/decoder 节点
-- 基于 rosidl::Buffer 的 CUDA 内存存储与传输
+- 提供 TensorRT 与 Triton 两种 DNN 推理 ROS 节点
+- DNN encoder/decoder 节点支持图像检测框与分割输出
+- 基于 rosidl::Buffer 的 CUDA 缓冲区后端减少 CPU/加速器间拷贝
+- README 给出多款 Jetson/DGX/RTX 平台的推理性能表
 
 ## 适用场景
 
-- 在 Jetson 或 x86_64 GPU 上运行机器人视觉感知模型
-- 通过 ROS 2 图集成 DOPE、PeopleSemSegNet 等预训练 DNN
-- 为自定义 DNN 模型搭建推理流水线
+- 在 ROS 2 机器人流水线中接入预训练 DNN 做目标检测
+- 在 Jetson 设备上运行分割/检测感知模型
+- 需要更换 ONNX/TF/PyTorch 等推理后端时使用 Triton 节点
 
 ## 场景标签
 
-`推理引擎` `目标检测` · 领域:感知与多模态
+`目标检测` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `793d27289452` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a15b11301800` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 106 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/SubmitGame/awesome-ai-game-dev-tools) · [官网](https://submitgame.github.io/awesome-ai-game-dev-tools/) · 个人维护
 
-**AI 游戏开发与游戏反编译/魔改工具的策展清单**
+**游戏开发与逆向改混的 AI 工具清单（141 个活跃条目）**
 
-一个 awesome 类聚合清单，收录 141 个活跃的 AI 游戏开发相关开源工具（另列 60 个不活跃项），条目要求 GitHub 100+ stars 且一年内有提交，星标数取自 GitHub API 并每日刷新。内容按反编译与魔改（学习资源、AI 逆向工程、decomp/recomp、Agent 驱动 mod 制作、混搭作品、AI 替换素材）与 Agents & MCP servers 两大板块组织，附标签过滤网站，数据存于 data/tools.json。它本身不是工具，只提供条目索引与简介。
+按 awesome 清单形式组织的游戏 AI 开发工具目录，数据存于 data/tools.json，每日从 GitHub API 拉取星标数刷新，收录标准为 100+ 星且近一年有提交，共 141 个活跃工具与 60 个不活跃条目，并提供带标签筛选的网站。内容分四大块：游戏逆向/反编译/重组与混搭（含教程与视频导览）、Agent 驱动的改模、AI 替换资产（升分辨率/重制工具），以及编码 Agent 与接入 Unity/Godot/Unreal/Blender 的 MCP 服务器。条目附带星标、最近推送日期与已验证示例。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 收录 141 个活跃工具，星标数据来自 GitHub API 并每日刷新
-- 覆盖 AI 逆向工程、decomp/recomp、Agent mod 制作与 MCP 桥接等类别
-- 提供带标签过滤的网站浏览方式，数据文件为 data/tools.json
-- 附带手工挑选的讲解视频与教程指南列表
+- 收录 141 个活跃工具，星标数来自 GitHub API 并每日刷新
+- 覆盖逆向工程、反编译重编译、Agent 改模与混搭、AI 资产替换
+- 编码 Agent 与 Unity/Godot/Unreal/Blender 的 MCP 服务器专节
+- 附带手工挑选的教程、指南与视频导览
 
 ## 适用场景
 
-- 找可用于游戏逆向工程或反编译的 AI 工具
-- 找接入 Unity/Godot/Unreal/Blender 的 MCP 服务器
-- 查找对自有游戏做 AI mod 与混搭的方案
-- 浏览 AI 图像放大与素材重制工具
+- 为游戏开发工作流寻找接入引擎的 MCP 工具
+- 查找反编译、重编译或混搭自己拥有的游戏的工具
+- 了解 AI 游戏逆向与改模生态的活跃项目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > Open-source AI tools for making games, and for **decompiling, remixing and mashing up the games you already own**.
-> L132: ## 2. Agents & MCP servers
+> L7: **141 active tools** · 60 inactive · updated 2026-12-21 · browse with tag filters on the **website** · data in `data
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ae8c09e6a930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f88302d64894` · [字段定义](../../DATASET.md)*

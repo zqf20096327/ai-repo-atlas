@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
 
-**本地优先语音+自主编码代理平台，让消费级 GPU 运行本地模型**
+**本地优先的语音控制 AI 工作室与自主编码代理平台**
 
-本地运行的 FastAPI 后端加浮动 3D 球体 HUD 桌面组件，提供语音控制（离线 Silero VAD + faster-whisper + Piper TTS）、Agent 工具执行、Vector-KV 文档/WinOCR 照片记忆、仓库索引，以及按模型规模自适应参数的编排（1.5B–14B+ 经 Ollama，或经 Groq/OpenRouter 云桥）。Model Forge 从 Hugging Face/Kaggle 采集数据并做云端 QLoRA 微调后烘焙 GGUF 进本地 Ollama。编码产出经 6 层 DoD 自动验证门。支持 Windows/Linux/macOS，需 Python 3.10+ 与 Ollama，Docker 可选。
+Windows 桌面端运行的应用：通过 Ollama 运行 1.5B–14B+ 本地模型，提供 Silero VAD + faster-whisper 离线语音输入、悬浮 3D HUD、Vector-KV 本地文档/照片记忆（WinOCR）、基于 Windows UIA 的桌面操作循环、CDP 浏览器自动化，以及 Builder→Verifier→Auditor 多代理 swarm 与 6 层 DoD 代码验证门。Model Forge 支持从 Hugging Face/Kaggle 采集数据并经云端 QLoRA 微调后回写 GGUF 到本地 Ollama。需本地 GPU（如 RTX 3050 6GB），Windows 环境依赖较深。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 离线语音链路：Silero VAD + faster-whisper INT8 + Piper ONNX TTS 与 sub-15ms barge-in
-- Vector-KV 神经记忆 + 离线 WinOCR，无需外部向量库或云嵌入 API
-- 参数自适应分层（≤4B/5–15B/≥16B）动态调整上下文压缩与提示策略
-- 6 层 DoD 验证门与 Docker --network none 隔离沙箱
+- 离线语音链路：Silero VAD + faster-whisper + Piper ONNX TTS，支持自定义唤醒词
+- Vector-KV 本地记忆 + WinOCR 离线文档/照片扫描，无需外部向量库或云端 embedding
+- 6 层 DoD 验证门（AST 语法/安全扫描/Docker 隔离/浏览器门等）约束代码完成判定
+- 参数自适应架构按模型规模（≤4B/5B–15B/≥16B）调整上下文压缩与回退策略
 
 ## 适用场景
 
-- 在 6GB 显存笔记本上离线运行语音驱动的编码代理
-- 本地索引个人文档与截图并用小模型问答
-- 用 Kaggle 免费云 GPU 微调 LoRA 并烘焙回本地 Ollama
+- 在没有网络的机器上通过语音驱动本地模型完成编码任务
+- 让代理自动执行 Windows 桌面与浏览器中的多步操作流程
+- 用 Kaggle 免费 GPU 微调后把人格烘焙进本地 Ollama 模型
 
 ## 场景标签
 
-`语音识别` `语音合成` `编码 Agent` `微调` · 领域:编码与开发
+`多智能体` `浏览器自动化` `语音识别` `语音合成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L51: **Unleash-Agent Studio** is a **local-first Autonomous AI Operating System and Training Platform**. It gives lightw
-> L44: * **Agent Studio:** Run local Ollama models (`1.5B`–`14B+`) or cloud bridges with **Vector-KV: ON/OFF** neural docu
-> L74: * **Offline Silero VAD + `faster-whisper` (`base`, INT8 CPU):** Pairs quick ambient noise calibration (`adjust_for_
+> L47: * **Agent Studio:** Run local Ollama models (`1.5B`–`14B+`) or cloud bridges with **Vector-KV: ON/OFF** neural docu
+> L54: **Unleash-Agent Studio** is a **local-first Autonomous AI Operating System and Training Platform**. It gives lightw
+> L80: * **Offline Silero VAD + `faster-whisper` (`base`, INT8 CPU):** Pairs quick ambient noise calibration (`adjust_for_
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `15cff91c551d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c2d8b0779f2e` · [字段定义](../../DATASET.md)*

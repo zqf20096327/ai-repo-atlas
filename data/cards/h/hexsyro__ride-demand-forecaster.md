@@ -2,9 +2,9 @@
 
 ⭐ 32 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/ride-demand-forecaster) · 个人维护
 
-**共享单车需求预测实验项目：对比四阶段特征工程的 RMSE 变化**
+**共享单车需求预测项目：对比四阶段特征工程的 RMSE**
 
-以 Kaggle 共享单车数据集（时间戳、天气、温湿度、节假日等）预测每小时骑行量，核心方法是固定同一个 Random Forest 回归器（250 棵树、固定随机种子），分别训练于原始、编码、标准化与完整特征工程四版数据，逐阶段展示 RMSE 变化（952.5→250.2→250.0→221.5）。以 Python 脚本流水线与 7 个按序执行的 Jupyter notebook 形式提供，数据需自行从 Kaggle 下载。README 注明随机切分导致的最优分数偏乐观问题，并建议改用时间切分。
+以共享单车小时级需求数据为对象的教学型项目：用同一个 RandomForestRegressor（250 棵树、固定随机种子）分别在原始、编码、缩放、全量特征工程四种数据版本上训练，记录各阶段测试 RMSE。仓库提供 7 个 Kaggle notebook、src 流水线脚本（load_encode/scale/features/train_test）、数据字典与工程特征说明，最佳模型发布在 Hugging Face。使用前需自行从 Kaggle 下载数据集；README 指出随机划分存在乐观偏差，建议按时间划分。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 同一 Random Forest 在四阶段数据版本上的 RMSE 对比，固定种子可复现
-- 时间戳分解为 hour/day_of_week/rush_hour/days_since_start 等特征
-- 提供 02-06 号 notebook，每个引入一项特征工程技术并保存中间数据集
-- README 记录了随机切分导致乐观偏差的局限与改进方向
+- 同一模型在四个数据阶段上的 RMSE 对比（952.5→221.5）
+- 7 个逐步演示特征工程技术的 notebook
+- 最佳模型发布于 Hugging Face（joblib 格式）
+- src 脚本按顺序运行的完整流水线
 
 ## 适用场景
 
-- 我想学习特征工程各阶段对回归模型误差的影响
-- 我想参考一个可复现的端到端表格数据预处理流水线
-- 我想了解单车需求数据在工作日/周末的时段规律
+- 学习缺失值填补、独热编码、缩放、交互/多项式特征等技术
+- 复现特征工程对树模型误差的影响实验
+- 下载预训练模型预测共享单车小时需求量
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`数据分析` `教程课程` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: This project uses a bike-share demand dataset (timestamp, weather conditions, temperature, humidity, wind speed, hol
-> L19: 1. **Hour of day is the biggest lever:** test RMSE fell from 952.5 on the raw table to 250.2 on the encoded table, 
+> L28: The same model, `RandomForestRegressor(n_estimators=250, random_state=42)`, is trained on each data stage with an 8
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `8099b0d316f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ae94c67c43c8` · [字段定义](../../DATASET.md)*

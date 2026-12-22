@@ -2,9 +2,9 @@
 
 ⭐ 72 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/agenticenv/agent-sdk-go) · [官网](https://docs.agenticenv.ai/) · 组织维护
 
-**Go 语言 AI agent 持久化执行 SDK：崩溃后恢复运行**
+**Go 持久化 AI Agent 开发 SDK：崩溃后恢复执行**
 
-面向 Go 开发者的 AI agent 构建框架：通过 durable-go 提供进程内崩溃恢复的持久化执行，可切换 Temporal/Restate 实现分布式执行。组件均为可插拔接口，支持多 LLM 接入、MCP 工具、A2A 协议、子 agent、人工审批、会话历史、记忆与 RAG、流式输出与 AG-UI 前端集成、预算控制、护栏与审计。提供 agctl CLI、参考应用与评测工具（Promptfoo/DeepEval）。需 Go 1.26+，分布式模式需额外部署 Temporal/Restate 服务。
+面向 Go 开发者的开源 Agent SDK，用于构建可在进程崩溃后恢复状态、工具调用与执行循环的持久化 agent。默认以 durable-go 实现进程内零配置持久执行，可切换 Temporal 或 Restate 获得分布式执行；核心组件均为可插拔接口。提供多 LLM 接入、MCP/A2A、子 agent、人工审批、预算控制、护栏与 OpenTelemetry 可观测性，另附 agctl CLI 与示例应用。需 Go 1.26+；本地模式仅支持从起始重放事件流。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 进程内持久化执行，崩溃后恢复运行，分布式模式可选 Temporal/Restate
-- 支持 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 及自定义 LLM 接口
-- A2A 协议：agent 可作为服务端暴露或作为工具调用远端 agent
-- 预算控制与带签名审计回执的动作策略（allow/deny/modify/step up/defer）
+- 进程内持久执行零配置，可切换 Temporal/Restate 分布式运行
+- 接入 OpenAI/Anthropic/Gemini/DeepSeek/Ollama 等并支持自定义 LLMClient
+- 工具调用治理（allow/deny/step up）与可验证审计回执（AARM Core R1-R6）
+- 每轮运行 token 与成本预算控制，超限可暂停或转人工审批
 
 ## 适用场景
 
-- 在 Go 中构建需要跨进程崩溃恢复的 agent 应用
-- 通过 Temporal/Restate 做多进程分布式 agent 执行
-- 给 agent 加人工审批、预算上限与工具调用治理
-- 用 A2A 协议将 agent 暴露为服务或接入远端 agent
+- 构建崩溃重启后能从中断处继续的 Go AI agent
+- 将 agent 执行扩展到多进程分布式部署
+- 对工具调用实施审批、护栏与成本上限管控
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L10: **Build durable Go AI agents that pick up right where they left off.**
 > L12: **Open-source Go SDK for building durable AI agents.** Runs in-process with crash-resilient execution via durable-g
 > L22: - **LLM providers** — OpenAI, Anthropic, Gemini, DeepSeek, Ollama (local) + custom via `interfaces.LLMClient`
-> L39: - **Durable execution** — crash-resilient runs on every runtime; reconnect to active runs and resume event streams 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `899a260f8a17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a20667c5a730` · [字段定义](../../DATASET.md)*

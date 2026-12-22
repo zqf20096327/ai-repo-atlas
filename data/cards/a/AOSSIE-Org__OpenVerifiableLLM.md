@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/OpenVerifiableLLM) · [官网](https://huggingface.co/datasets/AOSSIE/openverifiable-enwiki-20260901-20260918-r1-evidence) · 组织维护
 
-**可逐位验证训练过程的开源小模型及其验证工具链**
+**可逐步逐位复算训练过程的开源小模型项目**
 
-提供 23.1M 参数模型的完整训练记录：训练确定性（固定种子、确定性 CUDA 内核、禁用 TF32），每 38 个边界保存 checkpoint，训练过程切为 37 段并以 SHA-256 哈希链写入 chain.jsonl，链头经 DigiCert 与 FreeTSA 时间戳（RFC 3161）。用户可在同型号 GPU 上重算任一段并逐位比对以验证训练，或先做无需 GPU 的文件一致性检查。含 ollama 演示命令、RunPod 验证模板与 GSoC 2026 报告；仅承诺训练 GPU 型号上比特一致。
+AOSSIE 旗下的可验证语言模型项目：首个发布版为 23.1M 参数模型，对全量英文 Wikipedia 做一次确定性训练（固定种子、确定性 CUDA kernel、无 TF32），训练过程按 38 个边界切为 37 个 segment，每个 segment 可在他机逐位重算比对；训练记录以 SHA-256 哈希链（chain.jsonl）保存，链头经 DigiCert 与 FreeTSA 双时间戳锚定。提供 CPU 一致性检查脚本与 RTX 5090 上的 RunPod 重算模板；模型经 Ollama 可直接试玩。位级一致仅在同型号 GPU 上成立，独立第三方核验尚未发生。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 37 个训练段逐位重算验证，哈希链 chain.jsonl + 双时间戳权威锚定
-- 训练数据可从原始 Wikipedia dump 逐字节重建
-- 无需 GPU 的一致性检查（10 分钟）与约 1 小时的单段重算验证两级路径
-- 支持 fork：可证明某模型从未在特定文章上训练
+- 37 个训练 segment 已在第二台 RTX 5090 上逐位重算
+- SHA-256 哈希链加双时间戳锚定的训练记录
+- CPU 一致性检查约 2 分钟；GPU 逐位验证约 1 小时
+- 贡献规则要求不改位、测试篡改失败路径、fail closed
 
 ## 适用场景
 
-- 自行重算训练段核验模型发布权重与训练记录一致
-- 研究可复现/确定性训练的实现方式
-- 在 RunPod 上租用 RTX 5090 做独立段验证并回报社区
+- 自行重算某个训练 segment 验证模型来历
+- 在 CPU 上校验发布权重与时间戳记录一致
+- 研究确定性训练与可复现性的实现方式
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: When a model is published, you usually have to trust how it was made. OpenVerifiableLLM makes the
-> L52: |**verification**|Recomputing a segment from its checkpoint and comparing the result bit for bit|
 > L92: Training is deterministic (fixed seed, deterministic CUDA kernels, no TF32). Every step checks that
+> L103: |`simple/`|All the code: `ovl.py` (train, verify, fork, chat) and the scripts around it|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3f995cbf53f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0cf566e6a755` · [字段定义](../../DATASET.md)*

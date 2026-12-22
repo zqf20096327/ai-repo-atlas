@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/atte500/TeDDy) · [官网](https://pypi.org/project/teddy-cli) · 个人维护
 
-**本地优先的软件工程 harness：把 TDD 等流程嵌入编码 agent**
+**面向开发者的本地优先软件工程 harness，规范化 AI 编码流程**
 
-基于 Python 的 CLI/TUI 编码 agent harness，围绕完整软件交付生命周期组织多个专职 agent（Pathfinder、Architect、Prototyper、Developer、Debugger、Assistant），以 Markdown 文档（规范、架构契约、垂直切片）作为人机协作界面，内置测试驱动开发（Red-Green-Refactor）、六边形架构约束、pre-commit 钩子与 CI/CD 集成。架构本地优先：完全在工作区内运行，无云依赖或遥测，agent 提示词、模板、忽略规则均可由用户定制，每次会话保留可审计的不可变历史。要求 Python 3.11+，通过 uv 或 pip 安装。
+TeDDy 是一个 Python 编写的本地优先编码 agent harness，将 TDD、六边形架构、迭代增量交付等工程实践嵌入 agent 工作流，把验证与对齐前置以应对代码缺陷与意图偏差。内置 Pathfinder、Architect、Prototyper、Developer、Debugger、Assistant 等分工 agent，以 Markdown 文档（规范、架构契约、垂直切片）作为流程中介，全程无云依赖、无遥测，会话历史可审计、prompt 可定制。通过 uv/pip 安装，Python 3.11+，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六个专职 agent 覆盖对齐、架构、原型、TDD 实现、调试与杂务七阶段流程
-- Markdown 作为接口：规范、契约、提示词均为用户可读可改的本地文件
-- 本地优先：无云依赖、专有数据库或后台遥测，可审计的会话历史
-- 通过 .teddy/prompts、PROJECT.md、justfile、.teddyignore 全面定制工作流
+- 以 Markdown 为界面：规范、契约、切片等活文档中介整个 SDLC
+- 本地优先：无云依赖、无专有数据库、无遥测，兼容现有终端/Git/编辑器
+- 多角色 agent 结构化流程（Pathfinder/Architect/Developer/Debugger 等）
+- 会话不可变历史，agent 推理可追溯、可脚本解析
 
 ## 适用场景
 
-- 团队想在 AI 编码流程中强制执行 TDD 与架构约束
-- 希望完全掌控 agent 系统提示词而非接受厂商隐藏指令
-- 在不联网、不依赖云服务的前提下运行编码 agent
-- 需要对 agent 的计划与执行留痕以便事后审计
+- 团队希望在 AI 编码流程中强制执行 TDD 与架构契约
+- 用本地 Markdown 文档治理和审计 agent 的开发过程
+- 定制 agent prompt 与质量门禁以匹配团队自身工作流
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L1: TeDDy: The opinionated software engineering harness - Because you should own the means of development
 > L35: Skills are designed for task-specific procedures, but stretching them to manage the entire software delivery lifecy
 > L48: 2. **Local-first architecture.** Inspired by the UNIX philosophy of small, sharp tools, TeDDy runs entirely inside 
-> L69: 1. **Strategic Alignment & Roadmapping:** The **Pathfinder** aligns incoming requests with the product vision, road
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3c72c6948b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `69ec20eddba3` · [字段定义](../../DATASET.md)*

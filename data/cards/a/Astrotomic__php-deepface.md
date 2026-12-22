@@ -1,10 +1,10 @@
 # Astrotomic/php-deepface
 
-⭐ 58 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 个人维护
+⭐ 58 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 组织维护
 
-**PHP 的人脸识别与面部属性分析适配库（封装 Python deepface）**
+**让 PHP 应用调用 Python DeepFace 做人脸识别与分析的适配器**
 
-面向 PHP 开发者的适配层：通过调用本地 Python 的 deepface 框架，把人脸识别能力引入 PHP 应用。自动检测本地 Python 可执行文件（也可手动指定路径），提供构建模型（如 VGG-Face）、人脸检测与对齐、两张图的人脸验证、在图像库中查找身份、生成面部向量嵌入，以及年龄/性别/情绪/种族属性分析。前置要求先用 pip 安装 deepface，再通过 Composer 安装本包。MIT 许可，含 Treeware 植树请求。
+面向 PHP 开发者的 DeepFace Python 框架适配层：实例化 DeepFace 类后自动探测本地 Python 可执行文件（也可手动指定路径），将人脸检测对齐、1:1 验证、数据库身份查找、CNN 向量嵌入及年龄/性别/表情/种族属性分析等调用代理到 Python 侧。前提是先通过 pip 安装 deepface>=0.0.105；PHP 侧经 Composer 安装，代码以 MIT 许可发布，并附 Treeware 植树倡议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 封装 Python deepface，供 PHP 应用调用
-- 支持人脸检测、验证、识别（find）与向量嵌入
-- 支持年龄、性别、情绪、种族的面部属性分析
-- 自动检测本地 Python 可执行文件，可指定路径
+- 封装 verify/find/represent/analyze 等人脸识别与分析接口
+- 自动探测本地 Python 可执行文件，支持指定具体 Python 路径
+- 支持 VGGFace 等多种 FaceRecognitionModel 枚举构建模型
+- 经 Composer 安装，MIT 许可，附 Treeware 植树倡议
 
 ## 适用场景
 
-- 在 PHP/Laravel 项目中实现两张照片的同一人验证
-- 在图像库中查找目标人脸的身份
-- 对上传照片做年龄、性别、情绪等属性分析
+- 在 PHP 项目中做人脸 1:1 验证与人脸库身份查找
+- 提取人脸图像的向量嵌入用于自建检索
+- 分析照片中的年龄、性别、表情与人种属性
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Latest Version
-> L51: PHP DeepFace provides a wide range of functionalities for face recognition and facial attribute analysis. Here are 
+> L17: Welcome to PHP DeepFace, a powerful face recognition and facial attribute analysis package for PHP. With PHP DeepFa
+> L76: $deepface->verify(
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `918da2d586c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5933bbaa08d4` · [字段定义](../../DATASET.md)*

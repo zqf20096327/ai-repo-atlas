@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/atif-scan) · 组织维护
 
-**扫描 ATIF 格式 agent 轨迹的检测与审计 CLI 工具**
+**扫描 ATIF agent 轨迹、标记待复核异常的检测工具**
 
-针对 ATIF v1/v2 agent 轨迹的插件式检测器与规则扫描器：读取本地目录、Hugging Face 或 Harbor 源，静态分析工具调用程序与派发台账，执行完整性检查（成本、trial、token 记账），对基准感知、reward hacking 等做确定性检查，输出 brief/detail 报告与证据浏览器。分析核心离线、仅用标准库，不执行轨迹中的内容，除非显式传入 --image-model 才调用模型。发现仅作为人工复核候选而非结论。
+对 ATIF v1/v2 格式的 agent 轨迹做插件式检测与规则扫描：读取本地目录或 Hugging Face/Harbor 来源，静态解析工具调用与调度记录，执行完整性校验与基准意识、reward hacking 等确定性检查，输出 JSON 或文本报告。分析核心离线、纯标准库 Python，默认不调用任何模型（--image-model 除外），不执行轨迹中的内容。结论定位为复核候选而非裁定。提供 uvx 免克隆运行、只读 MCP Server 与证据浏览器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 离线确定性检测器，核心仅依赖标准库 Python 3.12+
-- 支持本地/HF/Harbor 输入与私有镜像缓存，可并行扫描
-- parity 命令对比两份录制，对不可读证据显式告警而非静默通过
-- 只读 MCP Server 提供对基准轨迹的安全访问，judge 引擎可换任意 MCP CLI agent
+- ATIF v1/v2 轨迹的完整性校验与确定性异常检测
+- parity 模式对比两份轨迹录像的差异，不可读内容不静默通过
+- 检测器/规则与 allowances 机制区分预期行为与待复核发现
+- uvx 免克隆运行，核心离线且不执行轨迹内容
 
 ## 适用场景
 
-- 复核 agent 在基准评测中的轨迹，筛出值得人工审查的可疑行为
-- 对比同一 trial 的两份录制是否一致（parity 检查）
-- 为 hack hunts 生成 judge prompt 并将 judge 发现固化为检查规则
+- 复核 agent 在基准测试轨迹中的可疑行为
+- 对比同一任务的两次轨迹录像是否一致
+- 对大规模 agent 运行批次做并行扫描与缓存管理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Plugin-style detectors and simple rules over ATIF v1 and v2 agent trajectories.
 > L17:  - Cheap deterministic checks for benchmark awareness, reward hacking etc.
-> L115: The default engine is `fast-agent` but is easily switchable to any MCP capable
+> L126: Components come in two flavours. **Detectors and rules** flag things worth reviewing
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7a41d338cdf0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c5b0529068c1` · [字段定义](../../DATASET.md)*

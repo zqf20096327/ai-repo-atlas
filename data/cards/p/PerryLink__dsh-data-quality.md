@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 代理提供确定性数据画像/清洗/核查的插件**
+**DeepSeek Harness 数据质量插件：为 agent 提供确定性画像/清洗/核查**
 
-面向 DeepSeek Harness 的社区插件，向 agent 暴露四个工具：data_profile（行列数、缺失/重复、分布、DAMA 六维计分卡）、data_clean（声明式清洗规则与审计日志）、data_verify（行规则与指标期望）、data_report（回读持久化报告并渲染离线 HTML）。每次运行写入 data_quality 存储域并返回 reportKey，模型引用的数字可通过 verifyCitations 回查快照。全部计算为 harness 进程内纯 TypeScript：无网络、无凭据、无模型调用；单次加载上限 200000 行 / 64MB，Office 格式需可选 OfficeKit 桥。
+面向 DeepSeek Harness 的社区插件，注册 data_profile/data_clean/data_verify/data_report 四个确定性工具，读取工作区 CSV/TSV/JSON/JSONL（含 .gz 与可选 Office 格式），计算行列统计、缺失/重复、DAMA 六维计分卡，并按声明式规则执行清洗与核查。每次运行把报告持久化到 data_quality 存储域并返回 reportKey 供回查引用数字。所有计算为 harness 进程内纯 TypeScript，零网络、零凭据、零模型调用；安装需通过 dsh plugin 命令，可选消费 ctx.dataQuality 服务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 四个确定性工具：画像/清洗/核查/报告，全部纯 TypeScript、无网络无模型调用
-- reportKey 可追溯：报告持久化到 data_quality 存储域，引用数字可回查（verified/mismatch/not-found/unverifiable）
-- 声明式 schema 契约与行业预设，未声明 schema 时 accuracy 报 undetermined 不编造
-- 支持 CSV/TSV/JSON/JSONL 及 .gz，Office 工作簿经可选 officeKit 转换
+- 四个确定性工具：数据画像、声明式清洗、核查规则与指标期望、报告回读
+- 可追溯报告：reportKey 回查每个数字，verifyCitations 校验引用一致性
+- 零网络、零凭据、零模型调用、零原生编译的进程内纯 TypeScript 计算
+- 支持 schema/行业预设契约、gzip 输入输出与可选 OfficeKit 桥
 
 ## 适用场景
 
-- 让 agent 在不心算的情况下完成工作区 CSV 的画像与质量评分
-- 按声明式规则清洗数据并保留逐规则审计日志与前后对比
-- 核查 agent 生成文档中引用的数字是否与数据集快照一致
-- 生成自包含离线 HTML 质量报告供交付存档
+- 在 agent 会话中对工作区 CSV 数据做画像与质量评分
+- 按声明式规则清洗脏数据并保留逐规则审计日志
+- 核查模型报告中引用的数字是否与数据集快照一致
+- 渲染离线 HTML 质量报告供交付存档
 
 ## 场景标签
 
-`数据分析` `Agent 框架` · 领域:Agent 开发
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: 面向 DeepSeek Harness 的确定性数据质量插件：四个工具（画像/清洗/核查/报告）、schema 契约与质量门禁、可追溯报告、离线 HTML、命令与可选 Web 卡片，全部围绕 harness 进程内的纯 TypeS
-> L42: 给模型一份工作区数据（CSV/TSV/JSON/JSONL 及其 `.gz` 变体，或经可选 OfficeKit 的 Office 工作簿），`dsh-data-quality` 先把它读成结构化数据集，再用纯函数算出你应该知道的
+> L98: |外联与供应链|零网络、零凭据、零模型调用、零遥测；零原生 C++ 编译依赖|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9653e3caee49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5d6f42aa0e9a` · [字段定义](../../DATASET.md)*

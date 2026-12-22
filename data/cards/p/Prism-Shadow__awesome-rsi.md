@@ -1,10 +1,10 @@
 # Prism-Shadow/awesome-rsi
 
-⭐ 741 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/Prism-Shadow/awesome-rsi) · [官网](https://prism-shadow.github.io/awesome-rsi/) · 组织维护 · 中文 README
+⭐ 741 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/Prism-Shadow/awesome-rsi) · [官网](https://prism-shadow.github.io/awesome-rsi/) · 个人维护 · 中文 README
 
-**递归自我改进（RSI）领域的论文索引与调研清单**
+**递归自我改进（RSI）论文的开放索引与调研清单**
 
-围绕递归自我改进（Recursive Self-Improvement）主题收集基准、方法与系统论文的索引，收录 173 篇方法论文、34 篇基准论文和 3 个系统。按 RSI artifact 维度组织方法与系统列表（分为 Model parameters、Harness code、Context、Memory、Skill 等类别），基准按 RSI mode 组织。配套网站支持按多维过滤比较条目，并提供英文与中文的入门图解指南、引用图谱以及一篇九维分类法调研。
+一个面向递归自我改进（Recursive Self-Improvement）研究方向的论文聚合清单，收录 174 篇方法论文、34 篇基准论文与 3 个系统，按 RSI artifact（模型参数、Harness 代码、上下文、记忆、技能等）和 RSI mode（在线/离线/混合协议）等维度组织。配有九维分类法的综述文章、论文树状图、引用图谱，以及支持多维度筛选的配套网站。附英文与中文双语的 RSI 入门图解指南。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 收录 173 篇方法论文、34 篇基准论文、3 个系统
-- 按 RSI artifact 维度分类：模型参数/harness 代码/上下文/记忆/技能
-- 提供引用图谱与配套过滤网站
-- 附英文与中文的 RSI 图解入门指南
+- 收录 174 篇方法论文、34 篇基准论文、3 个系统
+- 九维分类法组织 RSI 方法，按 artifact/mode 维度分组
+- 提供引用图谱与可组合筛选的配套网站
+- 附英文与中文双语 RSI 图解入门指南
 
 ## 适用场景
 
-- 查找递归自我改进方向的方法论文作为研究起点
-- 按 artifact 类型筛选可借鉴的 RSI 方法
-- 通过引用图谱梳理论文之间的关联
+- 为 RSI 相关研究寻找可构建的方法论文
+- 按维度筛选对比 RSI 基准与评测协议
+- 通过引用图谱梳理论文间的关联脉络
+- 向新研究者推荐 RSI 领域的入门材料
 
 ## 场景标签
 
-`精选清单` `教程课程` `科研工具` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L29: Awesome RSI collects **benchmarks, methods, and systems for Recursive Self-Improvement**. We follow the loop: an ag
-> L31: **173 method papers · 34 benchmark papers · 3 systems**
-> L66: |Paper or project|Publication|
+> L31: **174 method papers · 34 benchmark papers · 3 systems**
+> L21: A nine-dimension taxonomy of RSI methods and insights from traditional deep learning to inspire new research.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `75f3a9aaed07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `71819110a7c5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**把 Hugging Face 开源 LLM/VLM 转成端侧 LiteRT-LM 格式**
+**把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
 
-一个 Python 转换工具与已发布转换清单：将 Hugging Face 上的开源权重模型（聊天、推理、视觉、OCR、语音转写、翻译等）转换为 Google LiteRT-LM 运行时使用的 .litertlm 文件，目标平台覆盖 Android/iOS/macOS/Windows/Linux。仓库列出 123 个已发布转换及在手机和 Mac 上实测的解码速度，支持 int8/int4 等量化 recipe、LoRA/PEFT 微调合并，并提供 lock 文件重建校验与对话模型质量门（8 问测试）。转换可通过 PyPI 包一条命令完成，混合架构需克隆源码。
+将开放权重的 Hugging Face 大模型与视觉语言模型转换为可在 Android/iOS/macOS/Windows/Linux 上由 LiteRT-LM 运行时加载的 .litertlm 文件。除通用转换路径外，还覆盖说话人分离、语音合成（Kokoro）、OCR 检测识别等模型的路由；支持 LoRA/PEFT 微调自动合并、int8/int4 量化、GPU retrofit 复合包，并对每个转换执行八题问答或文本续写校验，输出 lock 文件可复现校验。已发布 123 个转换，附手机与 Mac 上的实测解码速度表。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条命令将 HF 开源模型转换为 .litertlm 端侧格式（uvx hf-to-litertlm）
-- 123 个已发布转换附手机/Mac 实测解码速度表
-- 自动合并 LoRA/PEFT 微调，拒绝 gated 与 pre-quantized 仓库并说明原因
-- lock 文件字节级重建校验与 8 问对话质量门
+- 一条命令完成 HF 模型到 .litertlm 的转换（uvx hf-to-litertlm）
+- 支持 LoRA/PEFT 自动合并与 float32/int8/int4 量化配方
+- 内置质量门：8 题问答校验、lock 文件字节级复现校验
+- 已发布 123 个转换，附手机/Mac 各后端的解码速度实测表
 
 ## 适用场景
 
-- 把开源模型集成进 Android/iOS 应用前转换为端侧格式
-- 查找某模型是否已有实测速度的转换版本
-- 在 Mac 上用 uvx 直接试运行已发布模型
+- 把开源模型部署到 Android 或 iOS 应用中做端侧推理
+- 将微调后的 LoRA 权重转成可在手机上运行的包
+- 为端侧选型查询各模型在手机 GPU/NPU 上的实测速度
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # hf-to-litertlm
 > L3: Convert open-weight Hugging Face LLMs and VLMs into `.litertlm` files for Google's LiteRT-LM runtime (Android, iOS, 
-> L54: That runs `convert.py` from PyPI and writes the `.litertlm` file under `./out`. The hybrid families (granite-4.0-h,
+> L51: uvx hf-to-litertlm <org>/<model>
+> L71: `convert.py` handles finetunes of Qwen3.5, LFM2.5, MiniCPM5, granite-4.0-h, Falcon-H1 and Nemotron-H, and every den
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `68ee61b730b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `860beb572e2c` · [字段定义](../../DATASET.md)*

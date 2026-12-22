@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
-**本地照片人脸检索应用：在自己相册中查找某人出现的照片**
+**本地人脸检测与识别应用：在自己照片集中查找特定人物**
 
-基于 Python 与 Streamlit 的本地人脸索引与检索应用：导入有权处理的图片后，用 Buffalo_L 嵌入（RetinaFace 检测、余弦排序、可调阈值）建立本地索引，回答"这个人出现在我哪些照片里"，结果由用户人工复核，不做公开网络搜索。支持人物命名、分组复核、备份迁移与隐私删除；提供 Docker 镜像、安装脚本和 PyPI 包，后者可作为 HTTP REST 服务嵌入 Immich 或 Nextcloud。默认仅绑定 127.0.0.1，README 提示人脸嵌入属生物特征数据需妥善保护。
+基于 Python/Streamlit 的本地照片人脸索引与搜索工具：导入照片后用 Buffalo_L 嵌入（SCRFD/RetinaFace 检测）建立本地索引，以余弦相似度排名回答"这个人出现在哪些照片"；含双人互 kNN 分组、人工审核命名、备份迁移与隐私删除控制。提供 Docker 镜像、setup 脚本与 PyPI 包（smart-face-recognition）三种安装途径，PyPI 包可作 Python 库、HTTP 服务或 Immich ML 后端嵌入。首启需联网下载模型权重，之后全程本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Buffalo_L 嵌入 + 余弦排序的本地人脸检索，阈值可调（Balanced/High Precision/High Recall 预设）
-- 密度感知混合分组算法产出待复核人脸分组，默认不自动指派
-- PyPI 包提供 Python 库、REST 服务及 Immich 兼容 ML 端点（/predict）
-- 默认仅绑定 127.0.0.1，支持 OIDC 登录、token 鉴权与本地数据永久删除
+- Buffalo_L 嵌入 + 余弦排名的本地人脸搜索，阈值可调（默认 0.40）
+- 互 kNN 两级分组算法生成待审核人脸组，不自动赋名
+- PyPI 包提供 Python 库、HTTP REST 服务与 Immich 兼容 ML 端点
+- 默认仅绑定 127.0.0.1，支持令牌鉴权与本地数据永久删除
 
 ## 适用场景
 
-- 在个人照片库中查找某个人物出现的所有照片
-- 给本地相册中未命名的人脸分组并命名管理
-- 为 Immich 或 Nextcloud 提供自托管的人脸识别后端
+- 在个人照片库中查找某个人物出现的照片
+- 为 Immich 相册提供本地人脸识别 ML 后端
+- 通过 REST 服务为 Nextcloud 应用接入人脸搜索
+- 对自己有权处理的照片做人脸聚类并人工命名归档
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L20: > **What is this?** You import photos you are authorized to process. The app
-> L93: - **Face search** with Buffalo_L embeddings (RetinaFace-first, aligned
-> L148: - **Immich-compatible ML endpoints** – `GET /ping`, `GET /`, and `POST /predict`
+> L96: - **Face search** with Buffalo_L embeddings (SCRFD when its local ONNX
+> L152: - **Immich-compatible ML endpoints** – `GET /ping`, `GET /`, and `POST /predict`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d12cf9962484` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0171d4257532` · [字段定义](../../DATASET.md)*

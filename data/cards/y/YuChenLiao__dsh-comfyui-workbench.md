@@ -2,9 +2,9 @@
 
 ⭐ 81 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
 
-**让 AI Agent 驱动 ComfyUI 的 MCP 服务与工作台**
+**让 AI Agent 通过 MCP 驱动 ComfyUI 的工作台**
 
-为 Claude Code、Cursor 等客户端提供 MCP server，通过 15 个标准工具让 Agent 运行、批量扫参和迭代 ComfyUI 工作流；核心机制是从 JSON/PNG 自动推断工作流的类型化 IO schema，减少暴露给 LLM 的 token 量。支持本地 GPU 与 Comfy Cloud/RunningHub 等云端后端热切换。也可作为 DSH 插件安装获得 6 个可视化面板（素材库、标签库、画廊管理等），或以纯 Node SDK 嵌入自建 Agent。Node >= 20，本地依赖 ComfyUI。
+面向 AI Agent 的 ComfyUI 工作台：提供独立 MCP Server（15 个工具）、DSH 可视化插件（6 个面板）与纯 Node Core SDK 三种接入方式。核心机制包括从任意 JSON/PNG 工作流自动推断类型化 schema（提示词、模型、尺寸、图像/掩码槽位）、网格参数批量扫描、latent 实时预览、输出 sidecar 元数据溯源与一键重跑变体，以及本地 GPU 与 Comfy Cloud/RunningHub 云后端的热切换。要求 Node >= 20，本地 ComfyUI 自动发现并懒启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 ComfyUI API/UI JSON 或 PNG 自动推断类型化工作流 schema
-- 本地与 Comfy Cloud/RunningHub 多后端不重启热切换
-- in-chat latent 预览、批量参数扫参与一键 rerun 变体
-- 99,372 条双语 Danbooru 标签库与可插拔素材包（cwb-material-pack/v1）
+- 任意 ComfyUI API/UI JSON 或内嵌工作流 PNG 自动推断输入输出 schema
+- 15 个标准 MCP 工具，含 progress 通知与 AbortSignal 取消
+- 本地 ComfyUI 与 Comfy Cloud/RunningHub 云后端免重启热切换
+- DSH 插件提供资产画廊、工作流管理、素材中心等 6 个可视面板
 
 ## 适用场景
 
-- 在 IDE 里用对话让 Agent 运行和调参 ComfyUI 工作流
-- 批量扫 seed/尺寸等参数网格生成图片
-- 管理素材、姿势库与工作流资产的画廊治理
+- 在 Cursor/VS Code 等编辑器里让 Agent 直接运行和迭代 ComfyUI 工作流
+- 无本地 GPU 时通过 Comfy Cloud 或 RunningHub 云后端生成图像
+- 对同一工作流做批量参数扫描并保留可溯源的输出元数据
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L12: Let any AI Agent (**Claude Code / Cursor / Codex / VS Code / Antigravity / DSH**) drive **ComfyUI** directly — with
+> L12: Let any AI Agent (**Cursor / Codex / VS Code / Antigravity / DSH**) drive **ComfyUI** directly — with **automatic w
 > L22: Works standalone with zero DSH dependency via **comfyui-workbench-mcp** (15 standard MCP tools, `notifications/prog
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c5d2256eb3b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1b7e0ea639a7` · [字段定义](../../DATASET.md)*

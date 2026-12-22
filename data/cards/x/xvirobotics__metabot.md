@@ -2,9 +2,9 @@
 
 ⭐ 1,023 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xvirobotics/metabot) · [官网](https://metabot.xvirobotics.com/) · 组织维护 · 中文 README
 
-**自托管个人 AI Agent 工作台，从飞书/Telegram/Slack 等渠道运行多引擎**
+**自托管的个人 AI Agent 工作台，从 IM 聊天驱动多个编码引擎**
 
-在本地机器运行的个人 AI Agent 工作空间与核心控制台：通过统一安装脚本部署 Core Console、IM Bridge、metabot CLI、内置技能与 PM2 服务，将 Codex CLI、Kimi Code、Gemini Antigravity 三种引擎接入飞书/Lark、Telegram、Slack、微信或 Web 聊天。控制台提供聊天、PM 工作区、跨会话记忆库（MetaMemory）、技能中心与 Agent 团队调度；本地 Bearer Token 认证，数据存于 ~/.metabot-core/。要求 Node.js ≥ 22.19 且至少一个引擎的登录凭据。
+在自有机器上运行的个人 AI Agent 工作空间与核心控制台：通过飞书/Lark、Telegram、Slack、微信或 Web 调用 Codex CLI、Kimi Code、Gemini Antigravity 三类引擎。提供 Chat（多引擎切换、SSE 流式）、PM 项目树与里程碑、MetaMemory 跨会话知识库、Skill Hub 技能包、Agent Teams 并行任务派发（SQLite 持久化）。提供完整运行时安装脚本与独立 CLI 两种路径，数据全部落在本地目录，本地 Bearer Token 认证。要求 Node.js >= 22.19，由 XVI Robotics 以 MITNC-1.0 许可发布。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多引擎接入：Codex CLI（默认）、Kimi Code、Gemini Antigravity 可在同一 bots.json 混合配置
-- 五渠道接入：飞书/Lark（WebSocket 长连）、Telegram、Slack Events API、微信（ClawBot）、Web
-- Agent Teams 与 Agent Bus：生成专职队友、并行派发任务、SQLite 持久化任务状态
-- MetaMemory 跨会话知识库：混合搜索、Markdown 阅读、静态站点托管、可选飞书 Wiki 同步
+- 从飞书/Lark、Telegram、Slack、微信或 Web 调用 Codex/Kimi Code/Gemini Antigravity 引擎
+- Core Console 集成 Chat、PM 项目树、MetaMemory 知识库、Skill Hub、Agent Teams
+- Agent Teams 支持并行任务派发、自动重试与 SQLite 持久任务状态
+- 一键安装脚本与独立 CLI 两种安装路径，SHA256 校验发布包
 
 ## 适用场景
 
-- 从飞书群或 Telegram 直接向本地 Codex/Kimi 引擎派发任务并跟进进度
-- 在个人机器上集中管理多个 AI Agent 项目、里程碑与记忆文档
-- 为不同聊天机器人分配不同引擎并控制群内回复模式
+- 在飞书群或 Telegram 里随时给 AI 编码 Agent 派任务并跟进进度
+- 在本地搭一个私有的多引擎 Agent 工作台管理个人项目
+- 跨会话沉淀项目知识并用 Skill Hub 复用技能包
+- 组建多个专业 Agent 队友并行处理开发任务
 
 ## 场景标签
 
-`聊天机器人` `多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: _A self-hosted personal AI agent workspace & Core Console (Chat, PM, Memory, Skills, Teams) powered by Codex CLI (GP
-> L17:  Core Console · Chat · PM Workspace · MetaMemory · Skill Hub · Agent Teams · Command Palette (Cmd/Ctrl+K)
-> L86: - **Agent Teams & Bus** — spawn specialist teammates, dispatch parallel tasks with bounded automatic retries, and t
+> L93: - **Chat** — multi-engine selector (`codex`, `kimi`, `antigravity`), live SSE streaming, tool call logs, output-fil
+> L62: Codex is the default engine, with **latest Kimi Code** and **Gemini Antigravity (`agy` CLI)** as first-class altern
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `46ce1dd81452` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f94b8876207c` · [字段定义](../../DATASET.md)*

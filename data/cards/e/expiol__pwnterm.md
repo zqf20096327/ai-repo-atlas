@@ -2,9 +2,9 @@
 
 ⭐ 72 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
-**终端红队 CLI Agent，记住渗透过程并锁定代理与范围**
+**终端内红队与安全评估 agent：持久化攻击记忆与证据验证**
 
-以 Go 编写的终端交互式红队 Agent：用本地 SQLite 保存攻击图（资产、凭据、假设、死路），支持会话中断恢复；可跨 admin/user/未认证三种会话重放同一请求以发现授权缺陷（BOLA）；将扫描器输出蒸馏为资产；内置范围检查与代理钉扎，代理断开时关闭连接并锁定直连流量；每条发现附请求/响应与一键复现命令，可导出证据 zip。首次启动需选择模型，通过自然语言对话配置代理、范围与远程机器。仅限授权安全测试。
+面向授权安全测试的终端 agent：以 SQLite 攻击图在上下文压缩后保留已发现资产、凭据与测试假设，支持 pwnterm resume 续跑中断任务；将模型断言先记为候选，仅经确定性 oracle 验证或操作员确认后才升为已验证发现，并生成可离线复放的 Proof Capsule 与多格式报告。提供 scope 门禁、fail-closed 代理锁定、持久 shell、受控浏览器与 /remote 多节点协同；插件需签名并运行于 OS 沙箱，安装须逐次审批。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 SQLite 攻击图持久化，中断的运行可恢复
-- 多角色请求重放对比以定位授权漏洞
-- 代理钉扎与范围 kill-switch，失联即锁直连流量
-- 发现附复现命令并可导出自包含证据 zip
+- SQLite 攻击图持久化会话记忆，断点续跑
+- 确定性 oracle 与负控制区分候选线索与已验证发现
+- 默认零开放端口、fail-closed 代理锁定与 Target Gate 范围管控
+- 签名插件运行于 macOS Seatbelt / Linux bubblewrap 沙箱
 
 ## 适用场景
 
-- 授权渗透测试中记录资产、凭据与已测假设
-- 批量重放多角色会话查找 BOLA 类授权缺陷
-- 整理扫描器输出为资产清单
-- 汇总带证据包的测试报告
+- 授权渗透测试中跨会话保留已发现主机与凭据
+- 以可复放证据包验证漏洞发现的真实性
+- 通过本地模型端点在离线环境运行评估流程
+- 多节点协同管理 SSH 跳板与内网 worker
 
 ## 场景标签
 
-`网络安全` `AI 助手` · 领域:对话与助手
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: **The red-team agent for your terminal. Remembers the engagement, locks your proxy and scope, and backs every findin
-> L31: Pick a model on first launch (DeepSeek, Claude, OpenAI, Gemini, local Ollama/vLLM, or any custom gateway), then tal
-> L35: - **Persistent attack memory** — discovered assets, credentials, tested hypotheses, and dead ends survive long runs
+> L3:  An out-of-the-box red-team and security assessment agent for your terminal.
+> L60: 1. **Run `pwnterm`** and choose any model on first launch (DeepSeek, Claude, OpenAI, Gemini, local Ollama/vLLM, or 
+> L71: 3. **Verify with Oracles** — Records model assertions as candidates first; promotes findings to verified truth only
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b109264f2ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `579eff701789` · [字段定义](../../DATASET.md)*

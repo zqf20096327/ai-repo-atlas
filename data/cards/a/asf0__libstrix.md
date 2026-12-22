@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
 
-**在 AMD Strix Halo 上加速 vLLM 推理的插件与 Docker 方案**
+**为 AMD Strix Halo APU 加速 vLLM 推理的插件与 Docker 方案**
 
-libstrix 面向 AMD Strix Halo（gfx1151）APU，通过 vLLM general_plugins 机制替换 HIP 内核并提供可选 XDNA2 NPU prefill 路径，无需修改 vLLM 源码；以 docker compose 一条命令将 Qwen、gemma、LFM2.5 等模型以 OpenAI 兼容 API 提供。内核按编译几何校验形状，未覆盖形状回退 vLLM 原路径。提供基准脚本、内存守卫与单元/GPU 一致性测试；源码构建需 ROCm、PyTorch ROCm、CMake、Ninja。
+libstrix 是面向 AMD Strix Halo（gfx1151）APU 的 vLLM 推理加速插件：通过 vLLM general_plugins 机制替换 HIP 内核并提供可选 XDNA2 NPU prefill 路径，无需修改 vLLM 源码。以 Docker Compose 一条命令启动 Qwen、gemma、LFM 等模型，暴露 OpenAI 兼容 API。主机需一次性配置 GTT 内存上限与 BIOS，一次运行一个模型；也支持从源码构建（需 ROCm/hipcc、匹配 vLLM 的 PyTorch ROCm、CMake、Ninja）。GPL-3.0-only 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ libstrix 面向 AMD Strix Halo（gfx1151）APU，通过 vLLM general_plugins 机
 
 ## 能力要点
 
-- 通过 vllm.general_plugins 插件替换 gfx1151 HIP 内核，不改 vLLM 源码
-- 可选 XDNA2 NPU prefill 路径（kernel 7.4+）
-- 提供 ghcr.io 镜像与 docker compose recipes，OpenAI 兼容 API
-- 内置内存守卫基准脚本与单元/GPU 一致性测试套件
+- 通过 vLLM general_plugins 插件机制替换 gfx1151 HIP 内核，无需改动 vLLM 源码
+- 可选 XDNA2 NPU prefill 路径，覆盖 5 个 NPU 家族的 18 个配方
+- Docker Compose 一条命令启动模型，暴露 OpenAI 兼容 API
+- 未覆盖的形状自动回落到 vLLM 自带路径，支持 STRIX_ENABLE/DISABLE 做内核 A/B 测试
 
 ## 适用场景
 
-- 在一台 Strix Halo 机器上本地部署并服务量化 LLM
-- 对 vLLM 内核做 A/B 测试与长上下文性能基准
-- 自建 OpenAI 兼容的本地推理 API 端点
+- 在 AMD Strix Halo 设备上本地部署大模型推理服务
+- 长上下文场景下减少 prefill 等待时间
+- 为 vLLM 推理做内核级 A/B 性能对比
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ libstrix 面向 AMD Strix Halo（gfx1151）APU，通过 vLLM general_plugins 机
 
 ## 证据(README 行号)
 
-> L17: Under the hood, libstrix swaps gfx1151 HIP kernels and an optional **XDNA2 NPU**
-> L96: Installing registers the `strix` `vllm.general_plugins` entry point (active only
+> L18: Under the hood, libstrix swaps gfx1151 HIP kernels and an optional **XDNA2 NPU**
+> L100: Installing registers the `strix` `vllm.general_plugins` entry point (active only
+> L3: **Fast vLLM on AMD Strix Halo** (Ryzen AI Max, Radeon 8060S, gfx1151).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0e6880693e29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b9978f634ee9` · [字段定义](../../DATASET.md)*

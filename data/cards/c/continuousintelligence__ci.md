@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
 
-**时序基础模型库：输入历史数据即生成概率预测**
+**面向开发者的时序基础模型库：零配置生成概率预测**
 
-ci-proto 是一个时间序列预测基础模型，以 Python 包形式提供，支持零样本预测。读取 PyTorch 张量、NumPy 数组、pandas DataFrame 或 CSV 输入，输出 0.1–0.9 间九个分位数的预测值。支持多变量联合预测、缺失数据、过去/未来协变量与静态特征，2M+ 步上下文窗口。可在 CPU 或 GPU 上本地运行，自动使用 CUDA（如可用）。README 还列出 fev-bench、CAFE 与 ECDC RespiCast 上的结果。
+ci-proto 是 Continuous Intelligence 发布的时序预测基础模型，以 Python 包形式提供。用户传入 PyTorch 张量、NumPy 数组、pandas DataFrame 或 CSV 即可获得未来多步预测，输出 0.1–0.9 的九个分位数；支持多变量联合预测、协变量输入、缺失值处理与流式增量更新。上下文窗口可处理 200 万以上历史步长。需 Python 3.10–3.14，本地经 pip 安装后在 CPU 或 GPU 上运行；README 另含 walkthrough/features/RespiCast 示例笔记本。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ ci-proto 是一个时间序列预测基础模型，以 Python 包形式提供，
 
 ## 能力要点
 
-- 零样本时序预测，支持 2M+ 步历史上下文
+- 2M+ 上下文窗口，支持多变量联合预测与缺失数据（NaN 填充）
 - 输出 0.1–0.9 九个分位数的概率预测
-- 支持多变量联合预测、缺失数据（NaN）与协变量/静态特征
-- CPU 与 GPU 均可本地运行，同一 Python API
+- 流式更新：模型保存状态，无需重处理全部历史
+- 接受过去/未来协变量与时间戳、频率参数
 
 ## 适用场景
 
-- 对销售、客流等时序数据做未来多步预测
-- 为业务决策生成带不确定性区间的预测
-- 利用多个相关序列互相辅助预测（如多家门店）
+- 用历史需求数据预测未来 24 小时的业务指标
+- 对多个相关时间序列做联合预测
+- 以流式方式对新到达数据做增量预测更新
+- 为 ECDC RespiCast 类公共卫生预测任务生成预测
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ ci-proto 是一个时间序列预测基础模型，以 Python 包形式提供，
 ## 证据(README 行号)
 
 > L31: Pass a PyTorch tensor, NumPy array, pandas DataFrame, or CSV file to `model.forecast`.
-> L159: prediction = model.forecast(history, horizon=24)
+> L187: prediction = model.forecast(history, horizon=24)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `255fb8778e39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7bf575667b4f` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Passion4ever/SiamProm
 
-⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Passion4ever/SiamProm) · [官网](https://doi.org/10.1093/bib/bbae193) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Passion4ever/SiamProm) · [官网](https://doi.org/10.1093/bib/bbae193) · 个人维护
 
-**用孪生网络对比学习识别蓝藻启动子的深度学习模型**
+**给生物科研者识别蓝藻启动子的孪生网络预测工具**
 
-基于孪生网络对比学习与新型非启动子生成策略（PHANTOM 采样）的蓝细菌启动子识别工具：输入 81bp DNA 序列，输出预测标签与置信度（CSV）。提供 Google Colab 免安装推理、本地 conda 环境与 CLI 推理/训练流程，支持 CPU 或 GPU、可调分类阈值，训练提供 phantom/random/cds/partial 四种负采样策略，参数管理基于 Hydra。附论文引用信息，MIT 许可。
+基于孪生网络对比学习的蓝藻启动子识别工具：输入 81 bp 序列，经 3-mer 拆分与三个并行编码器压缩为单一表示，输出 promoter/non-promoter 判定与置信度。负样本生成默认采用论文的 phantom sampling，另含随机生成、CDS 采样与部分替换三种对比方案；共享权重网络配合对比损失与交叉熵损失训练。发布 Nostoc sp. PCC 7120 数据集上训练的 checkpoint，提供 Colab 免安装运行与本地 conda 环境。输入限定 81 bp 且仅含 A/T/C/G。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 孪生网络对比学习架构识别蓝藻启动子
-- PHANTOM 等四种负采样策略用于从头训练
-- 输入 81bp FASTA，输出含预测与置信度的 CSV
-- Colab 免安装推理与本地 conda/CLI 两种使用方式
+- 基于共享权重孪生网络的对比学习架构，对比损失与交叉熵损失联合训练
+- 三种并行视图读取同一 81 bp 序列：成对关系、上下游上下文与局部邻域
+- 四种负样本生成策略（phantom/random/cds/partial），phantom 为论文默认
+- Colab notebook 免安装即可对粘贴或上传的序列做预测
 
 ## 适用场景
 
-- 预测蓝细菌基因组的启动子序列
-- 在自己的数据集上从头训练启动子分类模型
-- 免费 Colab GPU 上快速试跑推理
+- 对 81 bp 蓝藻 DNA 序列预测是否为启动子
+- 比较不同非启动子样本生成策略对训练的影响
+- 在免费 Colab GPU 上快速验证模型输出
 
 ## 场景标签
 
- · 领域:生物信息学/基因组学
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: **Cyanobacterial promoter identification with Siamese network-based contrastive learning**
-> L17: Predict promoters from pasted or uploaded 81 bp sequences on a free Colab GPU, no installation needed.
+> L5: SiamProm reading an 81 bp sequence: 3-mers, embedding, three parallel encoders, one representation, promoter call
+> L33: python predict.py --checkpoint weights/siamprom_phantom.pth --fasta data/example.fasta --output results.csv
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2216cc1c4536` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `94701dc4d65b` · [字段定义](../../DATASET.md)*

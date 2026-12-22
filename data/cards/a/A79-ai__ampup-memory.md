@@ -2,9 +2,9 @@
 
 ⭐ 69 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
-**为 AI 编码代理提供可跨会话积累经验的记忆层**
+**给编码 agent 用的记忆服务：从成功运行中学习经验**
 
-用 Rust 编写的 agent 记忆服务器：从历史运行结果中学习"建议"（advice），在下次任务开始时通过 get_advice 交付给代理；笔记与对话被抽取为带来源引用和读取权限的事实，数据以 Apache Iceberg 表存储在自托管目录或本机。默认本地运行，可经 Claude Code 插件、MCP 或 Cursor/VS Code 接入，提供 Studio Web UI 查看事实、轨迹与技能演化。无模型时仍可存储与搜索，但不学习建议。
+以 Rust 编写的 agent 记忆服务：在任务开始时向 agent 提供 get_advice，从过往成功运行中学习经验笔记；笔记、文档与对话被转为可检索的段落与事实，每条事实引用来源并执行来源级读权限。存储为 Apache Iceberg 表，可本地 `serve --local` 或在自管的 catalog 与 bucket 上运行。提供 MCP server、Claude Code 插件、Web UI（Studio）与 Python/TypeScript 客户端；无模型配置时仍可存储与关键词检索，但不提供 advice。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从成功运行中学习建议并在任务开始时交付
-- 每条事实引用来源并执行来源级读取权限
-- 存储为 Apache Iceberg 表，数据留在自有桶或本机
-- 提供 MCP 接口与 Studio Web UI（事实/轨迹/技能页面）
+- 从成功运行中学习 advice，任务开始时经 MCP 提供 get_advice
+- 每条事实引用来源并执行来源级读权限
+- 存储为 Apache Iceberg 表，支持本地或自托管 catalog/bucket
+- 提供 MCP server、Claude Code 插件与 Studio Web UI
 
 ## 适用场景
 
-- 让编码代理避免在会话中重复读取文件与重复犯错
-- 为团队沉淀跨会话的操作经验与踩坑记录
-- 在本地或自有对象存储上自托管代理记忆
+- 让编码 agent 复用过往会话中总结的经验，避免重复走错路
+- 为团队沉淀带有来源与权限控制的事实与流程笔记
+- 在本地以 Iceberg 表格式保有 agent 会话与轨迹数据
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Your coding agent re-reads the same files and repeats the same mistakes, session after session. AmpUp Memory
-> L54: - **Advice learned from outcomes.** Before each task, the agent asks for advice and gets one skill for that kind of
-> L244: claude mcp add --transport http ampup-memory http://localhost:8080/mcp
+> L49:     task([Agent starts a task]) -->|get_advice| advice[Advice for this kind of task]
+> L156: index step for you. The plugin starts the local server itself when nothing is running on port 8080
+> L157: (`AMPUP_MEMORY_AUTOSTART=0` turns that off). Other agents: coding agents.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d471ac22868a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9413e8524d77` · [字段定义](../../DATASET.md)*

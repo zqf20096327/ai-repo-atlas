@@ -2,9 +2,9 @@
 
 ⭐ 88 · Cuda · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单消费级 GPU 运行 50-280GB MoE 大模型的本地推理引擎**
+**在单张消费级 GPU 上分层卸载运行超大 MoE 模型的推理引擎**
 
-面向单 PC 的 MoE 模型推理引擎：将常用专家驻留 VRAM、次级专家置于锁定内存、其余放在 NVMe SSD，按对话需求调度。提供浏览器聊天界面及 OpenAI/Anthropic 兼容 API，支持 thinking 与 tool calls。通过 setup 脚本按 GPU/RAM 规模选量化文件、下载 GGUF、编译引擎并生成启动工具；另含 DFlash 2 drafter、QSA indexer 等加速机制。Windows 与 Linux（Ubuntu 测试）可运行。
+面向单 PC 的 MoE 大模型推理引擎：将高频专家驻留显存、次高频存于锁定内存、其余置于 NVMe SSD，按对话需要迁移，使超出显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。通过 git clone + 脚本安装，脚本检查硬件、装 Python 依赖、拉取 llama.cpp 源码编译并下载 GGUF 模型；无编译器时可下载预编译引擎。支持 Linux 与 Windows 11，CUDA 与 ROCm 后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家分层放置于 VRAM/RAM/NVMe SSD，单卡运行超过显存容量的模型
-- 提供 OpenAI/Anthropic 兼容 API 与浏览器聊天，本地运行
-- 按 GPU+RAM 规格提供对应量化 GGUF，一条命令完成设置
-- 支持 NVIDIA CUDA、AMD ROCm/HIP 与 DGX Spark
+- 专家分层卸载：VRAM + 锁定内存 + NVMe SSD
+- 浏览器聊天与 OpenAI/Anthropic 兼容 API，含思考与工具调用
+- 提供按 GPU/内存规格命名的自有 GGUF 与一键 setup 脚本
+- 支持 CUDA、ROCm/HIP 后端及 DGX Spark
 
 ## 适用场景
 
-- 在 12-32 GB 显存的消费级显卡上本地运行大体积 MoE 模型
-- 通过 OpenAI 兼容 API 将本地模型接入自有应用
-- 按自身 GPU/RAM 配置选择合适的量化文件并一键部署
+- 在 12-32 GB 显存的消费级显卡上本地运行 50-280 GB 的 MoE 模型
+- 本地起一个 OpenAI 兼容 API 给自己的应用调用
+- 在 DGX Spark 上部署 Qwen3.8 / GLM-5.3-Flash 等模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L143: |GPU|NVIDIA: RTX 5090 32 GB and RTX 3090 measured, DGX Spark (GB10); a V100 (sm_70) is reported to build from sour
+> L125: 3. compiles the engine for your GPU (`120a` on RTX 50)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `359ed2e08af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b0d9b1a1bb43` · [字段定义](../../DATASET.md)*

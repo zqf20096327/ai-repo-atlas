@@ -2,9 +2,9 @@
 
 ⭐ 35 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GionaGranchelli/tramAI) · [官网](https://tramai.dev) · 个人维护
 
-**Kotlin 优先的 JVM 治理型 AI 工作流运行时**
+**面向 JVM 团队的治理式 AI 工作流运行时**
 
-面向 JVM/Kotlin 开发团队的 AI 工作流运行时：以类型化服务接口替代手工拼装 prompt，在运行时对模型调用、工具授权、人工审批（可挂起/恢复）、数据分类与模型路由执行策略，并输出结构化审计证据。支持独立运行与 Spring Boot 集成，提供 Ollama、OpenAI 兼容 API、Anthropic、Azure OpenAI、Bedrock、Gemini、DeepSeek 的 provider 适配器。0.6.0 发布于 Maven Central，需要 JVM 21+ 与 JDK 21 构建工具链；Sovereign 运行时处于 RC+ 企业验证阶段，稳定 1.0 API 尚未提供。
+TramAI 是 Kotlin 编写的 JVM 运行时，将模型调用、工具授权、人工审批、数据分类路由、持久化恢复与审计证据作为一等运行时能力，而非散落在应用代码中。开发者以类型化接口声明 AI 服务，通过 Maven Central 引入 BOM 与运行时/Provider 模块，可选集成 Spring Boot，按需组合治理能力，无需强制托管控制平面。示例可在无模型凭据下确定性运行；README 明确声明 0.7.x 仅维护修复、主权运行时 1.0 API 尚未提供、不声明合规认证与各部署的生产就绪。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 类型化 AI 契约：JVM 接口、结构化输出、schema 生成与确定性测试
-- 运行时治理：策略在模型/工具/响应前执行，未知工具与模型默认拒绝
-- 人工审批生命周期：挂起、恢复、幂等与重放安全
-- 审计序列化与防篡改证据记录（配置时生效）
+- 类型化 AI 契约：接口声明、结构化输出、schema 生成与确定性测试
+- 运行时策略引擎：未配置白名单的工具/模型/Provider 默认拒绝
+- 人工审批生命周期：挂起/恢复、幂等与重放安全、持久化证据
+- Provider 适配器覆盖 Ollama、OpenAI 兼容 API、Anthropic、Bedrock 等
 
 ## 适用场景
 
-- 构建需要人工审批门控的 AI 业务流程
-- 按数据分类与信任策略控制模型路由
-- 为敏感 AI 调用留存可导出的审计证据
-- 在 Spring Boot 应用中引入治理型 AI 工作流
+- 构建需要审批门控与审计留痕的企业 AI 工作流
+- 按数据分类与信任策略在本地/受信 Provider 之间路由
+- 以 JVM 类型化接口替代手写 prompt 组装
+- 需要重放安全与证据导出的高风险操作场景
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: TramAI is a **Kotlin-first JVM runtime for governed AI workflows**, combining typed AI contracts with runtime policy
 > L126: - **Core runtime** — typed services, engine, structured output, testing
+> L127: - **Provider adapters** — Ollama, OpenAI-compatible APIs, Anthropic, Azure OpenAI, Bedrock, Gemini, DeepSeek
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `1bb6016e8dcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7dcd8447fa83` · [字段定义](../../DATASET.md)*

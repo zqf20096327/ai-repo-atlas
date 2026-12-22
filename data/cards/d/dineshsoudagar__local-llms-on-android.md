@@ -2,9 +2,9 @@
 
 ⭐ 547 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
-**在 Android 手机离线运行本地 LLM 并提供局域网 API 的应用**
+**把 Android 手机变成离线本地 LLM 服务器与隐私聊天应用**
 
-Android 应用，把手机变为本地 LLM 推理端点：支持 Gemma 4、Qwen3、DeepSeek R1 Distill 等内置 LiteRT/ONNX 模型，也可导入自有 .litertlm 文件。功能覆盖流式聊天、多模态输入（图片 OCR、PDF、音频、Whisper 离线转写）、BM25 文档问答、离线听写，并在局域网提供 OpenAI 兼容 API 与浏览器 Web UI。推理与数据保持在设备上，模型不打包在 APK 内，需安装后另行下载。GitHub APK 版不含 GGUF 导入、翻译与图像生成等 Google Play 版功能，后者含 €2.99 一次性 Pro 工具。
+Pocket LLM 是一个 Android 应用：在手机本地运行 Gemma 4、Qwen、DeepSeek R1 等模型，支持离线多轮聊天、图片/PDF/音频问答（含 OCR 与 BM25 检索）、离线 Whisper 听写。可通过局域网服务器将手机模型暴露为 OpenAI 兼容 API 与 Web UI。GitHub 提供 APK（v1.7.1），Google Play 版本功能更全：GGUF/Hugging Face 导入、离线翻译 27+ 语言、图像生成等，后者以 €2.99 一次性付费解锁 Pro 工具。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Android 应用，把手机变为本地 LLM 推理端点：支持 Gemma 4、Qwen3
 
 ## 能力要点
 
-- ONNX 与 LiteRT 双后端，内置 Qwen2.5/Qwen3/DeepSeek R1/Gemma 4 模型
-- 局域网 OpenAI 兼容 API 与 Web UI，可作为共享推理端点
-- 离线语音听写与音频转写（Whisper tiny int8 备选路径）
-- PDF/扫描件 OCR 与 BM25 检索式文档问答
+- 本地推理支持 ONNX 与 LiteRT 双后端，安装模型后全程离线
+- 局域网服务器提供 Web UI 与 OpenAI 兼容 API（/v1 端点）
+- 文档问答：PDF OCR、BM25 检索、页码/时间戳引用
+- 离线 Whisper 听写与音频转录（tiny int8，约 100 MB 下载）
 
 ## 适用场景
 
-- 在无网络环境下用手机离线聊天和读文档
-- 把手机模型作为家庭局域网内其他设备的推理后端
-- 对扫描 PDF 和照片做 OCR 与问答
-- 用离线翻译和文生图工具处理旅行场景
+- 在无网络环境下用手机私有聊天与读 PDF
+- 把手机当作家庭局域网的共享推理端点
+- 离线翻译和手机端图像生成（Google Play 版）
+- 用浏览器或 OpenAI 兼容客户端调用手机上的模型
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `OCR` `语音识别` · 领域:对话与助手
+`聊天机器人` `文档问答` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L1: # 🤖 Pocket LLM for Android (Local LLM Server, Offline & Private)
 > L3: Turn your Android phone into a **local LLM server for your home network**, or chat privately on-device with text, im
-> L76: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
+> L78: - 📱 **Local inference:** Run models on your phone with ONNX or LiteRT, offline after installation.
+> L107: - 🌐 **LAN server:** Serve the phone's selected model to devices on the same private network.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `671c9007fde2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1f77b7f404c5` · [字段定义](../../DATASET.md)*

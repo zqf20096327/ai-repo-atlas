@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/constructorfabric/gears-frontx) · [官网](https://cyberfabric.org) · 组织维护
 
-**让 AI agent 按契约搭建并演进前端项目的开发生态**
+**面向开发者的 AI 驱动前端项目脚手架生态**
 
-FrontX 是面向 AI 驱动前端开发的生态系统，分三层：可组合微前端的运行时框架（@gears-frontx/mfes、gts-plugin、api）、模板生命周期 CLI（frontx：安装/应用/组装/校验/独立升级模板，含归属边界冲突检测与来源记录）、以及通过 Constructor Studio 安装的 AI Tooling Kit（生态知识、意图驱动脚手架、界面验证、升级编排）。人保留意图设定与升级审批，UI 框架与应用层内容归模板所有。需 Node.js 24+ 与 npm 10+。
+FrontX（Gears 的一部分）是为 AI 编码代理构建前端项目设计的生态：由微前端运行时与类型系统、frontx CLI、AI 工具框架三部分组成。模板定义项目形态，CLI 管理模板的安装、组装、校验与可审查升级，AI 工具为 agent 提供技能与生态知识。核心框架与 UI 框架无关，模板单独存放于另一仓库。服务对象为 Template Developers 与 Project Developers 两类开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ FrontX 是面向 AI 驱动前端开发的生态系统，分三层：可组合微
 
 ## 能力要点
 
-- 模板全生命周期 CLI：安装、组装、独立升级且每次升级为可审查变更集
-- 模板归属边界声明与冲突检测，写文件前阻止冲突
-- AI Tooling Kit 提供生态技能、意图驱动脚手架与界面验证
-- 模板可自带 skills/workflows，安装后自动激活，无需手动接线
+- frontx CLI 覆盖模板安装、组装、校验、独立升级全生命周期
+- 微前端运行时按需加载并做类型校验，UI 框架无关
+- AI 工具框架为 agent 提供技能、工作流与自动激活的模板扩展
+- 模板升级以可审查变更集形式落地，支持非破坏性回滚
 
 ## 适用场景
 
-- 让 AI agent 从脚手架到版本升级全程推进前端仓库
-- 多团队独立编写模板并组装进同一仓库
-- 对模板升级做审查门控与影响分析后合入
+- 让 AI 代理从一句话脚手架开始搭建并持续扩展 SaaS 前端
+- 多团队独立开发屏幕包并在运行时组装成产品
+- 为模板捆绑专属 AI 能力供代理自动发现使用
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **FrontX** (part of Gears) is an **ecosystem for AI-driven creation of frontend projects**. It gives AI agents stabl
-> L65: Equips **AI agents with ecosystem-wide capabilities** and lets templates
-> L83: FrontX is built so an **AI agent can carry a project through its whole
+> L7: **FrontX** (part of Gears) is an **ecosystem for AI-driven creation of frontend projects**. It gives AI agents stabl
+> L107: Equips **AI agents with ecosystem-wide capabilities** and lets templates
+> L137: - **The ecosystem**, this repository: the microfrontend runtime and type system, the API layer, the `frontx` CLI, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `46890091988c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6f7de4c2aca6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xianyu-sheng/Xenon) · [官网](https://github.com/xianyu-sheng/Xenon#readme) · 个人维护 · 中文 README
 
-**核验 AI 编码代理"完成"声明的审计与 MCP 工具**
+**核验 AI 编码代理**
 
-Xenon 是一个可验证的 AI 编码代理外壳：对照 Git 工作区核验代理会话日志中的声明，区分"日志声称"与"工作区实测"，输出 matched/contradicted/unverified 判定；同时以 MCP 服务器形式向 Claude Code、Codex、DeepSeek Harness 等代理提供验证工具。安全机制上采用确定性策略裁决、只读默认、fail-closed 审批、append-only 账本与哈希链。面向使用编码代理的开发者。当前为研究 beta，未在 SWE-bench 上重新基准测试，声明不可用于生产。
+AI 编码代理的验证与审计工具：对照 Git 工作区检查代理会话日志中的声明，区分
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ Xenon 是一个可验证的 AI 编码代理外壳：对照 Git 工作区核验�
 
 ## 能力要点
 
-- 审计外部代理会话日志：分离声明与工作区实测，输出冲突与未证实清单
-- 作为 MCP 服务器暴露 xenon_verify/xenon_audit 等 5 个验证工具，只读且 fail-closed
-- append-only 账本 + 哈希链，同前缀重放产生字节一致投影
-- 适配 Claude Code/Codex/DeepSeek Harness/Pi/OpenHands/SWE-agent 六种日志格式
+- 审计外部代理会话日志，分离声明与工作区实测（matched/contradicted/out_of_scope）
+- 以 MCP server 形式提供 5 个工具（run_task/verify/evidence/blocking_reason/audit），默认只读且 fail-closed
+- append-only 证据账本与 hash 链，七条内核不变量，回放产生字节一致投影
+- 适配 Claude Code、Codex、DeepSeek Harness、Pi、OpenHands、SWE-agent 六种会话格式
 
 ## 适用场景
 
 - 代理声称完成任务后，核验文件改动是否真实发生
-- 在 Claude Code/DeepSeek Harness 中挂载验证工具，回答前检查变更
-- 审查他人代理会话中未被证实的声明与债务
+- 在 Claude Code/DeepSeek Harness 中注册 MCP 工具，代理回答前先做证据检查
+- 审计他人代理会话日志中的矛盾与不可验证声明
+- 复现并断言审计结论（离线、无需 API key）
 
 ## 场景标签
 
-`模型评测` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2be4e21ab97c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `212bd3af651c` · [字段定义](../../DATASET.md)*

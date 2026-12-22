@@ -2,9 +2,9 @@
 
 ⭐ 150 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
 
-**给产品内嵌 AI Agent 的开源后端：多租户托管与沙箱执行**
+**给产品内嵌 AI agent 提供的开源后端，支持自托管**
 
-以自托管服务形式运行在应用背后的 Agent 后端：每个终端客户获得独立沙箱计算机上的 Agent，按 YAML 定义任务，支持长时间作业、执行前确认与客户间数据隔离。提供 CLI、Go/TypeScript/Python/Java/React/Ink 六种 SDK，兼容既有 Claude Code、Cursor、Codex 插件与 MCP server，资源可部署于本机、Docker Compose、Kubernetes 或其托管云。当前处于 Beta，open source 版单组织，Enterprise 版按年授权支持多组织。
+作为应用后端运行：每个终端客户获得一个带有独立沙盒计算机的 agent，可长时间执行任务并在行动前请求批准，客户数据相互隔离。Agent 任务以 YAML 定义，支持多租户隔离（Vaults/组织/角色），并提供 Go/TypeScript/Python/Java/React/Ink 六种 SDK 与 MCP server。提供 brew、shell 脚本、Docker、Kubernetes 等安装方式；开源版支持单组织，Enterprise 版需年度许可，Cloud 版为托管平台。所有版本均使用用户自己的模型 provider key，项目自身不运行模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每个客户一个独立沙箱环境的 Agent，数据相互隔离
-- Go/TypeScript/Python/Java/React/Ink 六种 SDK，React 提供 AgentChat 组件
-- 复用既有 Claude Code、Cursor、Codex 插件与 MCP servers，沙箱化执行
-- Agent 以 YAML 定义，CLI 与 gRPC 接口对接同一后端
+- 每个客户独立沙盒计算机与数据隔离的多租户 agent 运行
+- YAML 定义 agent 任务，附带 MCP server 暴露资源给 AI IDE
+- 6 种 SDK（含 React AgentChat 组件）与 gRPC 后端接口
+- brew/Docker Compose/Kubernetes operator 多种部署路径
 
 ## 适用场景
 
-- 在自己开发的 SaaS 产品中为每个客户嵌入可执行任务的 Agent
-- 自托管方式运行多租户 Agent 服务并保留数据所有权
-- 用现成 IDE/编码插件生态扩展 Agent 的工具能力
+- 在自己的 SaaS 产品中为每个客户嵌入一个可执行任务的 agent
+- 自托管运行 agent 后端并保留完整数据所有权
+- 复用团队已有的 Claude Code/Cursor 插件与 MCP 服务器
+- 用 React SDK 快速给应用加上 agent 聊天与审批界面
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **The open-source backend for the agents in your product.** It runs behind
 > L52: Your app calls Stigmer, and Stigmer runs the agent on your model provider. Each
-> L132: Stigmer runs no model of its own: every edition runs your agents on your own provider key. Stigmer Enterprise is l
+> L82: Stigmer also ships its own MCP server, which exposes Stigmer's resources to
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a1cb8479b596` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `150f5cdaf16e` · [字段定义](../../DATASET.md)*
