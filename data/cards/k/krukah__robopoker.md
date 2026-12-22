@@ -2,9 +2,9 @@
 
 ⭐ 240 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/krukah/robopoker) · [官网](https://robopoker.io) · 个人维护
 
-**Rust 编写的超人类规模扑克 AI 求解库**
+**Rust 写成的德州扑克 AI 求解库：抽象、CFR 训练与实时求解**
 
-以 Rust 从零实现的 No-Limit Hold'em 求解库，覆盖抽象、训练、实时搜索三阶段流程：分层 k-means 手牌抽象（EMD 距离）、可插拔的 MCCFR 训练框架、深度受限与多世界安全再求解，另有 Deep CFR 网络路径与 AIVAT 方差缩减。由十余个 crates.io 发布的 crate 组成，训练依赖 PostgreSQL，提供 Slumbot 实战评估与 litmus 战略测试套件。面向扑克 AI 研究与博弈论求解实现者。
+以 Rust 从零实现的扑克 AI 库，覆盖 No-Limit Hold'em 游戏引擎、手牌评估器、基于 Earth Mover's Distance 的层级 k-means 抽象、通用 MCCFR 训练框架与 Deep CFR 神经网络路径，并在对局时对子博弈进行 re-solve。包含评估工具：对 Slumbot 的实盘对测（86K 手 −13.1 bb/100）、GTO 不变量 litmus 测试套件，以及 10,000 手 Pluribus 牌谱回放。通过 crates.io 发布 14 个 crate，训练复现需 PostgreSQL 与多核资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 游戏无关的 MCCFR 框架，可插拔 regret/policy/sampling
-- 分层 k-means 抽象：EMD 距离、k-means++ 播种、Elkan 加速
-- Deep CFR 网络（RegretNet/StrategyNet），Kuhn/RPS 可编译为 WebAssembly 在浏览器训练
-- 10,000 手 Pluribus 牌局逐决策回放与 Slumbot 86K 手实盘评估
+- 通用 MCCFR 框架，regret/policy/sampling 可插拔，Kuhn/Leduc/RPS 闭式均衡校验
+- 基于 EMD 的层级 k-means 抽象，覆盖 3.1T 同构局面，river→preflop
+- Deep CFR：RegretNet/StrategyNet 替代查找表，支持浏览器内训练
+- Slumbot 实盘对测与 34 项 GTO litmus 测试套件
 
 ## 适用场景
 
-- 训练和评估 NLHE 蓝图策略并做实时再求解
-- 在 Kuhn/Leduc/RPS 等小型博弈上验证 CFR 实现
-- 对牌局历史做 AIVAT 低方差评估与回放分析
+- 求解 No-Limit Hold'em 的策略蓝图并做实时子博弈搜索
+- 复现 MCCFR/Deep CFR 训练流程用于博弈论研究
+- 解析与回放 Pluribus 牌谱并逐决策评分
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `9da77e3426d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `57664ad66d64` · [字段定义](../../DATASET.md)*

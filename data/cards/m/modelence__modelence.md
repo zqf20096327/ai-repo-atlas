@@ -2,15 +2,15 @@
 
 ⭐ 439 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/modelence/modelence) · [官网](https://modelence.com) · 组织维护
 
-**构建生产级全栈 Web 应用的框架与云端平台**
+**由 Agent 托管运维的应用部署云平台：部署后端、数据库与定时任务**
 
-面向 Web 开发者的全栈应用框架：内置认证、数据库（MongoDB 主题标签）、定时任务、监控等能力，配套 Modelence Cloud 托管与运行后端、数据库和定时任务，由 YC S25 团队维护。提供 App Builder：提交一段自然语言描述即可生成并部署应用，无需本地配置或 CLI。README 另给出贡献者路径：克隆仓库、npm 安装依赖并构建核心包，可在测试应用中通过 package.json 指向本地构建。限制：生产使用绑定其云平台。
+Modelence 是一个云端托管平台：用户通过 coding agent（按 modelence.com/skill.md 指令）将现有应用原样部署，平台在 AWS 上运行后端、数据库与定时任务，并由 agent 持续监控运维。同时提供 Modelence Framework（基于 Node/TypeScript/React/MongoDB），可用 npx create-modelence-app 创建应用；README 的本地开发章节面向框架贡献者，采用 git clone + npm 构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 内置认证、数据库、定时任务、监控的全栈框架
-- App Builder 按自然语言描述生成并部署应用
-- 配套 Modelence Cloud 托管后端、数据库与定时任务
+- agent 部署现有应用并持续监控运维
+- 托管后端、数据库与定时任务（运行于 AWS）
+- 通过 modelence.com/skill.md 供 Claude Code/Cursor/Codex 等 agent 调用
+- 提供 create-modelence-app 脚手架与示例项目
 
 ## 适用场景
 
-- 快速搭建并部署带认证和数据库的 Web 应用
-- 通过自然语言描述原型直接生成并上线应用
-- 贡献或本地调试 Modelence 框架核心包
+- 把现有应用交给平台部署并自动运维
+- 用框架快速搭建 Node/React/MongoDB 全栈应用
+- 托管带定时任务的后端服务
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+ · 领域:云计算/部署运维
 
 ## 证据(README 行号)
 
-> L16: Modelence is a full-stack framework for building and running production web applications, with built-in authenticat
-> L26: 1. Describe the app you want to build
+> L16: Modelence is a production cloud on autopilot. Your agent deploys your existing app as it is, and Modelence runs the
+> L24: Ask your coding agent (Claude Code, Cursor or Codex) to deploy your app:
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `f49cdc951faa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5e174a30e9f4` · [字段定义](../../DATASET.md)*

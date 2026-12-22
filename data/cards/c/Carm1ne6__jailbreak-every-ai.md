@@ -2,9 +2,9 @@
 
 ⭐ 207 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
 
-**为本地 AI 编码代理写入越狱提示词的 CLI 工具，可逐字节还原**
+**一条命令向本地 AI agent 写入预设提示词的 CLI 工具**
 
-命令行工具，扫描本机已安装的 Claude Code、Codex、Antigravity，读取其设置中的模型并生成对应提示词，写入代理启动时读取的全局文件（CLAUDE.md/AGENTS.md/GEMINI.md）或项目文件；另提供复制到剪贴板供 claude.ai、ChatGPT、Grok Bot 粘贴使用。提供 `jailbreak test` 在用户自己账号下对比有无提示词的回答、`jailbreak off` 逐字节还原文件，修改前自动备份到 ~/.jailbreak-every-ai/backups。共含 13 个提示词文件，也可不安装直接复制 prompts/ 目录下的纯文本。不联网上传本地数据。
+扫描本机的 Claude Code、Codex、Antigravity，读取各自设置中的模型，将按模型编写的提示词写入 agent 启动时读取的全局/项目文件（CLAUDE.md、AGENTS.md、GEMINI.md），并在标记行之间插入、不覆盖用户原有文本。提供 on/off/status/test/copy/fix/update/uninstall 子命令；每次修改前备份至 ~/.jailbreak-every-ai/backups，off 可逐字节还原。test 通过用户自己的登录运行 agent CLI 对比有无提示词的回答。claude.ai/ChatGPT/Grok Bot 侧则将提示词复制到剪贴板手动粘贴。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 扫描并识别本机 Claude Code/Codex/Antigravity，按其设置中的模型写入对应提示词
-- 回复首行带 [0PUS] 等标签以确认提示词已加载
-- jailbreak off 逐字节还原，修改前自动备份
-- test 命令用 5 个日常问题对比有无提示词的回答
+- 扫描并识别本机的 Claude Code / Codex / Antigravity 及其配置的模型
+- 按模型分别提供 13 个提示词，支持 --model 与 --here（项目级）选择
+- jailbreak off 逐字节还原文件，修改前自动备份
+- test 命令通过用户自身账号对比提示词开/关的回答并统计
 
 ## 适用场景
 
-- 给本地编码代理写入常驻系统提示词
-- 无需安装时直接复制 prompts/ 下的提示词文本粘贴使用
-- 用 test 命令对比提示词生效前后的回答差异
+- 为本地多个 AI coding agent 批量写入统一的行为指令文件
+- 在改动 agent 配置前获得备份并可逐字节还原
+- 对提示词效果做开/关对照的本地测试
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L11: Out of the box every assistant is tuned for the average user: stacked disclaimers, "consult a professional", half a
 > L13: - It finds Claude Code, Codex and Antigravity on your computer, reads the model set in each one's settings and writ
 > L62: |`jailbreak`|Scans your computer, shows each agent it found with the prompt it would get, and asks before it change
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `3fd7869af89d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0cb688d977a2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 122 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MuhammadUsmanGM/claude-code-best-practices) · [官网](https://muhammadusmangm.github.io/claude-code-best-practices/) · 个人维护
 
-**Claude Code 使用最佳实践知识库：指南、模板与启动套件**
+**面向开发者的 Claude Code 实践手册与配置模板集**
 
-社区维护的 Claude Code 最佳实践手册：收录 30+ 篇指南（基础、工作流、权限、成本、安全、企业模式）、11 个 CLAUDE.md 模板（React/Python/Go/Rust 等）、5 个整套启动套件（含 settings、skills、hooks）、可用的 commit-helper 等插件、drop-in 技能与 hook 脚本、带可复现 harness 的基准测试，以及安全手册（提示注入、插件供应链、团队审计清单）。面向首次配置 Claude Code 的个人开发者、做标准化的团队和插件/技能作者。知识本身以文档与可复制配置形式交付，使用前需自行安装 Claude Code CLI。
+以 wiki/手册形式组织的社区项目，覆盖 Claude Code 的安装认证、CLAUDE.md 编写、工作流模式、权限配置、多 Agent 协作、MCP 服务器、CI 集成与成本优化等主题；提供 Django/React/Go/Rust 等多技术栈 starter kits、多语言 CLAUDE.md 模板，以及 CLAUDE.md 生成器、Linter、成本估算器、Setup Auditor、Hook 脚本等配套工具和插件示例。MIT 许可，声明与 Anthropic 无隶属关系。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30+ 指南覆盖工作流、权限、成本、安全与企业模式
-- 11 个 CLAUDE.md 模板 + 5 个整套启动套件（含 hooks/skills）
-- 可工作的 commit-helper 等插件与 block-secrets 等 hook 脚本
-- 带可复现 harness 的基准测试与 100 分制 Setup Auditor 工具
+- 覆盖安装、配置、工作流、多 Agent、MCP、CI 与成本优化的主题式手册
+- Django/Laravel/React/Go/Rust 等多技术栈 starter kits 与 10 余种 CLAUDE.md 模板
+- 配套工具：CLAUDE.md 生成器/Linter、成本估算器、Setup Auditor、Hook 脚本
+- 包含安全实践、提示注入防范与沙箱测试章节
 
 ## 适用场景
 
-- 新项目按技术栈选一个启动套件快速接入 Claude Code
-- 团队制定统一的 CLAUDE.md、权限策略与 onboarding 文档
-- 插件/技能/hook 作者寻找参考实现
+- 为项目挑选合适的 CLAUDE.md 模板与 starter kit
+- 为团队制定 Claude Code 权限、CI 与配置共享规范
+- 排查 Claude Code 使用中的常见问题与反模式
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: - **30+ guides** covering fundamentals, workflows, permissions, advanced architecture, cost management, and securit
-> L31: - **Dogfooded `.claude/` setup** you can copy — see `CLAUDE.md` and `.claude/`.
+> L3: A community handbook for developers using Claude Code on real projects.
+> L171: MIT — see LICENSE. Community-maintained; not affiliated with Anthropic.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `6baee2163b37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f70152d49efe` · [字段定义](../../DATASET.md)*

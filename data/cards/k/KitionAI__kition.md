@@ -2,9 +2,9 @@
 
 ⭐ 916 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
 
-**给用户与 AI agent 共同编辑文件的 16 合 1 开源桌面办公套件**
+**16 个专业编辑器合一的桌面套件，人与 AI agent 同文件协作**
 
-Kition Desktop 是一个开源桌面应用，把文档、表格、幻灯片、PDF、分层图像、视频时间线、CAD 与 3D 场景等 16 种编辑器（kit）集成在同一工作区。AI agent 通过 Kit Harness Protocol (KHP) 在同一文件上执行与编辑器相同的命令，用户可实时查看、撤销，或在 Draft 模式下审阅合并。支持接入自有模型提供商或使用其托管服务；Claude Code、Codex、Cursor 等 MCP 客户端也可通过 npm CLI 使用这些编辑器。提供 macOS/Windows 安装包，Linux 为实验性支持。
+开源桌面应用，将文档、表格、幻灯片、PDF、分层图像、视频时间线、CAD 与 3D 场景等 16 个编辑器（kit）合入一个应用，文件保存在本地文件夹。内置 AI agent 通过 KHP 协议调用与编辑器相同的命令直接修改打开的文档，支持 Live/Draft 两种编辑模式；Claude Code、Codex、Cursor 等 MCP 客户端也可不经应用通过 CLI 使用这些 kit。Apache-2.0 许可，macOS/Windows 可下载，Linux 构建为实验性，当前为 beta。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Kition Desktop 是一个开源桌面应用，把文档、表格、幻灯片、PD
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 16 个专业编辑器（kit）覆盖办公、设计、媒体、工程四类格式
-- AI agent 与用户在同一文件上运行相同命令，支持 Live/Draft 两种编辑模式
-- 开放的 KHP 协议，任何 agent 或客户端可实现接入
-- 本地编辑无需账号，无活动追踪与广告
+- 16 个专业编辑器（office/设计/媒体/工程）合入一个桌面应用
+- 内置 agent 以与编辑器相同的命令编辑打开的文档，可撤销或先审后并
+- 开放 KHP 协议，任意 MCP 客户端（Claude Code/Codex/Cursor）可经 CLI 使用全部 kit
+- 模型可选自备 provider 或官方托管服务，本地编辑无需账号
 
 ## 适用场景
 
-- 让 AI agent 直接修改我打开的 .psd/.xlsx/.docx 文件并保留原格式
-- 通过 Claude Code 等 MCP 客户端调用这些编辑器处理文档
-- 在无账号、本地保存文件的前提下进行办公与设计工作
+- 让 AI agent 直接修改我正在编辑的 .psd/.xlsx/.docx 文件
+- 在 Cursor/Claude Code 里通过 CLI 调用这些编辑器处理文档
+- 本地离线编辑文档、表格、海报、CAD 图且文件留在自己电脑上
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:办公/创意/工程桌面软件
 
 ## 证据(README 行号)
 
 > L6:  Sixteen professional editors in one free desktop app, used by you and your AI agent on the same files.
 > L155: Kition Desktop has an agent built in: connect your own model provider or use Kition's hosted one.
-> L167: - **Open source.** Kition Desktop, the sixteen kits and the Kition SDK are Apache-2.0.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8985426fce7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `48b1d52dc9e5` · [字段定义](../../DATASET.md)*

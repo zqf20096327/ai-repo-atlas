@@ -2,9 +2,9 @@
 
 ⭐ 276 · Cuda · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bpx03/QEngine) · 个人维护
 
-**面向消费级 RTX 显卡的本地 LLM 推理服务器**
+**面向 RTX 3000-5000 消费级显卡的本地 LLM 推理服务器**
 
-C++/CUDA 编写的 LLM 推理服务器，运行于 NVIDIA RTX 3000/4000/5000 系列 GPU，支持 Linux 与 Windows。提供 OpenAI 与 Anthropic 兼容 API（含流式、工具调用、结构化输出），内置七个模型（Qwen、DeepSeek、GLM、gpt-oss 等），支持投机解码、最长 1M token 上下文、图像输入与多卡部署。启动时自动根据显卡与内存配置参数；Windows 提供带本地聊天页面的安装包，Linux 支持 Docker 与源码构建。API key 校验需用户自行通过代理实现。
+用 C++/CUDA 编写的 LLM 推理服务器，在 Linux 和 Windows 上运行 RTX 3000/4000/5000 系列消费级 NVIDIA GPU，提供 OpenAI 与 Anthropic 兼容 API，支持流式输出、工具调用与结构化输出。内置多张卡内存自动适配、prompt cache、投机解码、长上下文（部分模型达 1M tokens）与图像输入；Windows 提供带聊天页面的安装包，Linux 支持 Docker 镜像与源码构建，并暴露 Prometheus 监控指标。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ C++/CUDA 编写的 LLM 推理服务器，运行于 NVIDIA RTX 3000/4000/5000 系
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 API，支持流式、工具调用与结构化输出
-- 七个内置模型，从单张 8 GB 到三张 24 GB 显卡均有适配配置
-- 投机解码、最长约 1M token 上下文、三个模型支持图像输入
-- 启动时自动适配显卡数量与可用内存，含 Prometheus 指标面板
+- 提供 OpenAI/Anthropic 兼容 API，支持流式、工具调用与结构化输出
+- 支持多卡自动适配与投机解码，部分模型上下文达 1M tokens
+- Windows 安装包内置聊天页面与模型下载，Linux 提供 Docker 镜像
+- 内置仪表盘并暴露 Prometheus 指标
 
 ## 适用场景
 
-- 在消费级 RTX 显卡上本地部署 LLM 并通过 OpenAI 兼容 API 接入客户端应用
-- 为 Claude Code 等编程工具提供本地推理后端
-- 多卡环境下运行大参数模型并保持多会话并发
-- 处理长文档时启用 1M token 上下文
+- 在消费级 RTX 显卡上本地运行 Qwen/DeepSeek 等开源模型
+- 为支持自定义 OpenAI 端点的聊天或编码工具提供本地后端
+- 通过 Open WebUI 搭建本地浏览器聊天界面
+- 在局域网内为多客户端提供并发推理服务
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ C++/CUDA 编写的 LLM 推理服务器，运行于 NVIDIA RTX 3000/4000/5000 系
 
 ## 证据(README 行号)
 
-> L8: QEngine is an inference server for large language models on consumer NVIDIA GPUs (RTX 3000, 4000 and 5000 series), f
-> L13: - **OpenAI and Anthropic APIs,** with streaming, tool calls and, on most models, structured output
+> L15: QEngine is an inference server for large language models on consumer NVIDIA GPUs (RTX 3000, 4000 and 5000 series), 
+> L20: - **OpenAI and Anthropic APIs,** with streaming, tool calls and, on most models, structured output
+> L27: - **Windows installer** with a chat page and model downloads
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `29468754f131` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `86631a1e3331` · [字段定义](../../DATASET.md)*

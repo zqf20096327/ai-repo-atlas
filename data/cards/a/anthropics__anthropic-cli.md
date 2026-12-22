@@ -2,9 +2,9 @@
 
 ⭐ 789 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/anthropic-cli) · [官网](https://platform.claude.com/docs/en/api/sdks/cli) · 组织维护
 
-**Claude 平台官方命令行工具：终端内调用全部 API**
+**面向 Claude API 用户的官方终端命令行工具**
 
-anthropics 发布的官方 CLI，将 Claude API 接入终端：发送消息、管理 agent 与会话、上传文件，并可脚本化调用全部 API 端点。支持四种接入通道：Claude Console API key、Google Cloud 网关、AWS 上的 Claude Platform、Microsoft Foundry，以及 Amazon Bedrock（含 beta:bedrock 专属命令）。结构化参数接受宽松 JSON/YAML；密钥可经 stdin 从密钥管理器传入。Homebrew 或 Go 安装，需 Go 1.22+。
+Anthropic 官方提供的 Claude 平台 CLI，将 Claude API 带入终端：发送消息、管理 agent 与会话、上传文件，并支持对全部 API 端点编写脚本。除直连 API key 外，分别提供 Google Cloud、AWS、Microsoft Foundry 与 Amazon Bedrock 四条网关接入路径，各自定义凭据选择与优先级规则，凭据可通过 secret manager 管道传入。经 Homebrew 或 go install 安装，支持 macOS/Linux/Windows，采用 Apache-2.0 许可（历史版本保留 MIT）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ anthropics 发布的官方 CLI，将 Claude API 接入终端：发送消息、�
 
 ## 能力要点
 
-- 官方 CLI，可脚本化调用全部 Claude API 端点
-- 四种云端接入通道：API key/Google Cloud/AWS/Foundry
-- Amazon Bedrock 支持及 beta:bedrock:agents/sessions 命令
-- 密钥支持 stdin 管道传入与多凭证优先级规则
+- 覆盖全部 API 端点：消息、agent、会话、文件、脚本化调用
+- 四种云网关接入：Google Cloud、AWS、Microsoft Foundry、Amazon Bedrock
+- 凭据支持 API key、auth token、--profile 及标准输入管道传入
+- 结构化 flag 接受宽松 JSON 或 YAML
 
 ## 适用场景
 
-- 在终端和脚本中直接调用 Claude API 发送消息
-- 企业通过 Google Cloud/AWS/Foundry 网关接入 Claude
-- 在 Amazon Bedrock 上管理 agent 与会话
+- 在终端或脚本中调用 Claude API 发送消息
+- 通过 AWS/Google Cloud/Foundry 凭据网关管理 Claude 资源
+- 在 Amazon Bedrock 上管理 agent 与 memory store
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ anthropics 发布的官方 CLI，将 Claude API 接入终端：发送消息、�
 ## 证据(README 行号)
 
 > L6: `ant` is the official CLI for the Claude Platform. It puts the Claude API in your terminal — send messages, manage a
-> L118: ### Amazon Bedrock
+> L81: The same settings are available as `--google-cloud-project`, `--google-cloud-workspace-id` and `--google-cloud-loca
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c754afbc383b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `975b232d1eca` · [字段定义](../../DATASET.md)*

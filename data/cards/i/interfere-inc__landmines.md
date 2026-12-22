@@ -2,9 +2,9 @@
 
 ⭐ 896 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/interfere-inc/landmines) · [官网](https://www.npmjs.com/package/@interfere/landmines) · 组织维护
 
-**约束 AI 生成代码的 Oxlint 规则集：禁 mock、禁 sleep 掩盖真实失败**
+**约束 AI 生成代码的 Oxlint 规则集：阻止 mock 掩盖与 flake 掩饰**
 
-一组 Oxlint 插件规则，针对 coding agent 产出的测试与源码中的掩盖性行为：规则拦截测试替身（模块 mock、stub）、固定 sleep、无信号轮询、flake 重试与超时上调、静默 catch、陈旧断言等模式，报错消息指示替代写法使修复回到同一循环完成。规则按 correctness/suspicious/pedantic/style/restriction 分组，以分层配置或手动挑选方式接入 .oxlintrc.json。要求 Oxlint ≥1.81 与 Node ≥22.18，规则多数支持配置项（allow、harnessModules、appFactories、publicApi 等）。
+一组 Oxlint 插件规则，针对 coding agent 产出的测试代码中掩盖失败的模式：如用测试替身替换依赖、固定 sleep 等待竞态、重试掩盖 flake、调高超时、空 catch 吞错、条件断言等，每条规则失败时给出修改指引。规则按 correctness/suspicious/pedantic/style/restriction 分层配置，可叠加或单独注册。要求 Oxlint 1.81+ 与 Node 22.18+，通过 bun/npm 安装后在 .oxlintrc.json 中扩展配置使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- no-test-doubles 拦截模块 mock 与 stub，要求真实实现与 MSW 处理网络
-- no-fixed-sleep/no-unsignaled-poll 拦截定时等待与无信号轮询
-- no-flake-masking 禁止测试重试与超时上调（Vitest/Playwright/jest.retryTimes）
-- 按 Oxlint 分类分层的 6 套配置（recommended/correctness/…/all）
+- 检测测试替身、固定 sleep、flake 重试、空 rejection handler 等 18 类模式
+- 错误信息直接告知 agent 或人类应如何修改
+- 按 Oxlint 分类提供 recommended/correctness/suspicious 等分层配置
+- 支持对相对路径 helper 的静态解析跟随与自定义选项扩展
 
 ## 适用场景
 
-- 团队用 coding agent 写代码时在 CI 中拦截 mock 与 flake 掩盖
-- 为 Vitest/Playwright 测试库统一禁用 sleep 与重试掩盖
-- monorepo 中约束测试文件放置、导出与脚本命名规范
+- 对 AI agent 生成的测试代码做 CI 质量把关
+- 团队统一约束测试中 mock、sleep、重试的使用策略
+- Cloudflare Workers/Vitest/Playwright 项目规范测试写法
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Oxlint rules that keep AI-written code honest.
 > L5: Coding agents are fast, and they optimise for green checks. Left alone, they
-> L10: `landmines` makes the honest path the only one that lints. Each rule fails
+> L14: Built and used in production at Interfere.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `5f472b6a1075` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `794129ef7817` · [字段定义](../../DATASET.md)*

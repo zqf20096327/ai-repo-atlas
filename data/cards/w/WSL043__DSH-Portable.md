@@ -2,9 +2,9 @@
 
 ⭐ 128 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护 · 中文 README
 
-**DeepSeek Harness 便携版：会话与工作区随文件夹迁移**
+**DeepSeek Harness 的便携版发行：会话与配置随文件夹迁移**
 
-独立社区维护的 DeepSeek Harness 便携化发行版：将主程序、会话、设置、插件与工作区集中在一个文件夹内，可复制到 USB 盘或另一台同系统同架构电脑继续使用。0.x 稳定版覆盖 Windows/macOS/Linux 三平台，支持核心版本多选、在线/离线更新、校验修复与回滚；1.x 候选版封装官方 Windows x64 桌面端，按小时检查官方更新通道，经签名与 SHA-512 校验后发布。默认不预装社区插件，可通过自定义插件索引安装。
+DeepSeek Harness 的独立社区便携版发行：把应用、会话、设置、插件和工作区集中在一个文件夹内，可复制到 U 盘并在同操作系统同架构的电脑上继续使用。0.x 稳定版提供 Windows x64、macOS（arm64/x64）与 Linux（AppImage/完整文件夹）下载，支持应用与核心版本分离更新、离线更新、修复与回滚；1.x RC 将官方 Windows 桌面端封装进便携文件夹并按小时校验官方更新源。插件通过社区索引安装。项目使用 Apache-2.0 许可，与 DeepSeek 无隶属关系。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单文件夹便携：数据与程序随文件夹迁移
-- 0.x 支持最多 5 个已验证核心版本切换与回滚
-- 1.x 封装官方 Windows 桌面端，签名+SHA-512 校验更新
-- 支持离线更新、修复工具（DSH-Recovery.exe）与启动失败自动回滚
+- 单文件夹便携：会话、设置、插件与工作区随文件夹在 U 盘/多机间迁移
+- 0.x 支持 Windows/macOS/Linux 三平台，应用与 DSH 核心可分别更新
+- 1.x RC 封装官方 Windows 桌面端，按小时校验官方更新源并支持签名/SHA-512 校验
+- 离线更新、目标修复与回滚工具（DSH-Recovery.exe，Shift 启动进入）
 
 ## 适用场景
 
-- 在 U 盘或不同电脑间携带整套 AI 工作区
-- 离线环境部署与手动更新分发
-- 按需切换不同版本的核心并保留数据
+- 在多台电脑间携带同一套 DeepSeek Harness 会话与工作区
+- 目标机器无网络或缺 WebView2 时做离线部署
+- 管理多个已验证的 DSH 核心版本并可回滚
 
 ## 场景标签
 
- · 领域:桌面工具/模型客户端分发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `83ec700589bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2714df00e1cd` · [字段定义](../../DATASET.md)*

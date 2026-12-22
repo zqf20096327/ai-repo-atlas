@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/appleweiping/EURYNOME) · 个人维护
 
-**仓库级自主编码 Agent 运行时：抑制过拟合补丁与线性轨迹崩塌**
+**面向仓库级编码 agent 的反过拟合程序修复运行时**
 
-面向仓库级编码 Agent 的自主软件工程运行时与反事实程序修复引擎，针对三类失败模式设计：弱测试通过的过拟合补丁、语言 CoT 与实际代码变更脱节、KV 前缀缓存失效与有效补丁被后续编辑破坏。核心机制由三个模块组成：SCG 构建零 LLM token 的仓库依赖图并用 BM25+锚点+PageRank 定位故障切片；CDTO 在未打补丁仓库上合成冻结的差分测试三重组并审计 CoT-执行分歧；DUCS 在隔离的 side-git 分支上做 Dirichlet 不确定性调控的反事实快照搜索。MIT 许可，需 Node.js ≥ 22.18 与 Git，README 附 2,860 次真实执行的基准评测。
+EURYNOME 是一个面向自主软件工程的运行时与反事实程序修复引擎，目标是无公开单元测试之外的补丁过拟合问题。它由三个模块组成：SCG 构建.zero-LLM-token 的仓库依赖图并用 BM25+PPR 定位故障切片；CDTO 在未打补丁的工作区上认证差分测试与 CoT-执行分歧审计；DUCS 在隔离的 side-git 分支上以 Dirichlet 策略分配多分支编辑预算。提供终端 demo、Web DAG 检查器与 REPL 命令，通过 OpenAI 兼容 API 接入模型。需 Node.js ≥ 22.18 与 Git。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SCG 零 LLM token 仓库依赖图 + BM25/StackAnchor/PageRank 故障切片定位
-- CDTO 在未打补丁仓库上合成差分验证测试并审计 CoT-执行分歧
-- DUCS 在 namespace 隔离的 side-git 对象库中管理 3 个反事实分支，不改动目标仓库 .git
-- REPL 提供 /patches、/apply、/undo、/fork 等补丁审查与快照回滚命令
+- SCG 零 token 仓库依赖图定位与故障切片排序（BM25 + Stack Anchor + PageRank）
+- CDTO 在未打补丁仓库上认证差分测试见证与边界探测
+- DUCS 在 side-git 隔离分支上进行 K=3 反事实快照搜索与停机认证
+- 自带离线终端 demo 与浏览器 DAG/切片可视化检查器
 
 ## 适用场景
 
-- 让自主编码 Agent 在仓库级任务上避免侥幸通过公开单元测试的过拟合补丁
-- 在固定 token/调用预算下对比不同修复策略的解析率与回归率
-- 通过 Web Inspector 可视化查看分支快照 DAG、PageRank 切片与分歧度量
+- 在仓库级编码任务中生成并验证补丁后做反过拟合审计
+- 用差分测试见证检查补丁是否仅靠字面绕过公开测试
+- 可视化多分支修复过程与 KV 缓存/分歧指标
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L13: **EURYNOME** is an execution-grounded, uncertainty-regulated autonomous software engineering runtime and counterfac
-> L23: EURYNOME couples three synergistic static-and-dynamic verification modules inside a strict iso-budget loop (`src/sc
-> L60: Requires **Node.js ≥ 22.18** and **Git**.
+> L25: ### 1. `SCG` — Symbolic-Causal Localization & Fault-Slice Grounding (`src/scg/`)
+> L44: EURYNOME ships with both an offline deterministic **Terminal Counterfactual Repair Demo** and an interactive browse
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `b4719b28e9b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d81ca1783cc0` · [字段定义](../../DATASET.md)*

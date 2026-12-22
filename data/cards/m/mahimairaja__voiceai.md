@@ -2,9 +2,9 @@
 
 ⭐ 350 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
 
-**面向构建实时语音 Agent 开发者的策展学习路径清单**
+**实时语音 Agent 开发的学习资源策展清单**
 
-按学习顺序组织的资源清单，覆盖语音 Agent 的三段式/端到端/双工三种架构、延迟预算、框架选型（LiveKit Agents、Pipecat 等）、STT/TTS/LLM/VAD/turn detection 组件、电话接入与生产评估议题。资源按 🟢🟡🔴 难度标注，优先收录免费官方文档并标注作者商业利益。附维护者自行撰写的 Kindle/Paperback 同名指南，并提供免费样章。
+面向初学者到进阶开发者的语音 AI Agent 学习路径清单，按学习顺序组织：基础概念与三种架构（级联 STT-LLM-TTS、语音到语音、全双工前后端）、框架与编排平台、STT/TTS/LLM/VAD 等组件、电话传输层、评测与生产化。资源按 🟢/🟡/🔴 难度分级，标注作者商业利益，收录官方文档与厂商中立指南。另附作者撰写的付费配套书籍 Voice Agents Handbook（Kindle/纸质），README 内已作利益披露。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 foundations→frameworks→components→telephony→production 顺序组织的学习路径
-- 资源按 Beginner/Intermediate/Advanced 三级难度标注
-- 覆盖级联管线、语音到语音、双工前端三种架构的权衡说明
-- 标注资源作者的商业利益披露
+- 按 Foundations→Frameworks→Components→Transport→Production 顺序组织的学习路径
+- 资源标注 🟢/🟡/🔴 难度等级并披露作者商业利益
+- 覆盖三种语音 Agent 架构的对比说明（级联管线/语音到语音/全双工）
+- 提供中文版本链接
 
 ## 适用场景
 
-- 作为新手系统入门实时语音 Agent 开发
-- 为语音 Agent 项目选型开源框架或托管平台
-- 查找 STT/TTS 组件的官方文档与教程
+- 从零开始搭建第一个实时语音 Agent 时按路径找入门资料
+- 为语音 Agent 项目选型框架（LiveKit Agents/Pipecat 等）
+- 了解 STT/TTS/实时 API 等各层的可用方案
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`语音 Agent` `精选清单` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **A curated, developer-friendly learning path for building real-time voice AI agents, from your first STT call to sc
 > L16: Learning resources are tagged **🟢 Beginner**, **🟡 Intermediate**, or **🔴 Advanced** (blogs, podcasts, communities, 
+> L36: ## Table of contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9c05a56ec32a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `cc4b6e0d1d14` · [字段定义](../../DATASET.md)*

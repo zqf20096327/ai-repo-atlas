@@ -2,9 +2,9 @@
 
 ⭐ 6,915 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
-**面向开发者的链接/音视频内容摘要 CLI 与浏览器扩展**
+**对 URL/YouTube/播客/文件生成摘要的 CLI 与浏览器扩展**
 
-从网页、PDF/图片/文本文件、YouTube、播客及音视频中提取干净文本并生成摘要，提供 Node.js CLI、npm 核心库与 Chrome 侧边栏/Firefox 侧边栏扩展。无 API key 时可做纯内容提取（Readability，含 Markdown 与 Firecrawl 回退）；模型摘要需配置 provider 或认证编码 CLI。媒体处理优先使用已有字幕/转录，回退到本地或云端转录；原生 ffmpeg/yt-dlp/tesseract 为可选扩展，并内置 WebAssembly FFmpeg 路径。要求 Node.js 24+。
+Summarize 从网页、PDF/图片/文本文件、YouTube 视频、播客及其他音视频内容中提取纯文本并生成摘要，提供 Node.js CLI、Chrome 侧边栏扩展和 Firefox 侧边栏。本地 --extract 无需 API key；生成摘要需配置模型提供方或复用已有编码 CLI，默认 auto 模式在已配置的提供方间选择。界面支持 14 种语言，摘要语言可独立指定；优先使用已有字幕/转写，原生 ffmpeg/yt-dlp/tesseract 扩展媒体与 OCR 能力。需 Node.js 24+（npm 包），Homebrew 与 GitHub Releases 提供独立构建。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 多源输入：网页、PDF/图片/文本、YouTube、播客、音视频与视频幻灯片
-- 无 API key 即可 --extract 纯提取；模型摘要支持 provider/model 配置与 auto 选择
-- 扩展直连模式无需伴生服务；可选 daemon 接入 CLI 模型后端、OCR 与共享缓存
-- 14 种界面语言本地化，摘要语言独立设置
+- 支持网页、PDF/图片、YouTube、播客与音视频多类输入的提取与摘要
+- 本地 --extract 模式无需 API key，结果输出到 stdout
+- 提供 CLI、Chrome/Firefox 扩展与 @steipete/summarize-core 库三种使用形态
+- 14 种界面语言，摘要语言可独立设置
 
 ## 适用场景
 
-- 给网页/长文生成要点摘要供阅读或归档
-- 把 YouTube 视频和播客转成文字稿与摘要
-- 在浏览器侧边栏直接总结当前标签页并与内容对话
-- 通过 --json 输出把提取/摘要集成进自动化流程
+- 把网页或视频内容快速转成摘要要点
+- 为长播客/视频生成带时间戳的转写与幻灯片帧
+- 通过 --json 输出把摘要集成到自动化流程
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: Summarize extracts clean text and produces summaries from web pages, files, YouTube videos, podcasts, and other audi
-> L46: For a model-generated summary, configure a supported provider or use an authenticated coding CLI:
-> L104: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, 
+> L99: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, O
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `1daa27f0a617` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ef228edb84f8` · [字段定义](../../DATASET.md)*

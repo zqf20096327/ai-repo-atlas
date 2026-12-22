@@ -2,9 +2,9 @@
 
 ⭐ 305 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
 
-**一条命令把 DGX Spark 变成私有 AI 服务器的安装器**
+**一键安装器：把 DGX Spark/GB10 机器装成本地私有 AI 服务器**
 
-面向 NVIDIA DGX Spark 或其他 GB10 机器的开源安装器：单条命令安装并固定 22 条模型通道（文本、视觉、图像、带声视频、语音、OCR、嵌入），通道轮流占用 GPU，通过 keepalive 代理提供 OpenAI 与 Anthropic 兼容 API，供 agent 客户端与 SDK 指向本机；附带浏览器 cockpit，可在笔记本或手机查看内存占用、管理通道、生成图像视频、转录语音与读取文档。要求 Docker CE 与 NVIDIA Container Toolkit，每次发布以真实生成验证。
+面向 DGX Spark 及 GB10 机器（ASUS、Dell、HP、Lenovo、MSI、GIGABYTE、Acer）的安装器，一条命令安装并校验私有 AI 服务器：22 条文本/视觉/图像/视频/语音/OCR/嵌入模型通道在 GPU 上轮流服务，通过 keepalive 代理提供 OpenAI 与 Anthropic 兼容 API，附带浏览器 Cockpit（内存监视、Agent 视图、图像/视频生成、语音转录、文档阅读）。要求 128 GB 或 64 GB 统一内存的 GB10 机器与 DGX OS、Docker CE、NVIDIA Container Toolkit；README 提示 GB10 统一内存记账缺口可能导致死机需断电重启。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 22 条模型通道：文本、视觉、图像、视频、语音、OCR、嵌入，一键切换 GPU 占用
-- OpenAI 与 Anthropic 兼容 API，面向 opencode、Claude Code、LiteLLM 等 agent 客户端
-- 浏览器 cockpit：内存实况、通道管理、Agent 视图与图像/视频/转录视图
-- 发布验证机制：镜像按 digest、checkpoint 按 revision 固定，安装结束前以真实生成证明
+- 22 条模型通道（文本/视觉/图像/视频/语音/OCR/嵌入），一个 Load 按钮切换 GPU 服务
+- OpenAI 与 Anthropic 兼容 API，经 keepalive 代理供 opencode、Claude Code、LiteLLM 等客户端接入
+- 浏览器 Cockpit：实时统一内存读取、Agent 视图、图像/视频生成与语音转录
+- 发布前以真实生成校验通道；模型不出本机（用户自选托管模型除外）
 
 ## 适用场景
 
-- 在桌面 DGX Spark 上搭建数据不出机的私有模型服务
-- 为本地编码 agent 提供替代云端 API 的本地端点
-- 一台机器上按需切换多个已测速的大模型通道
+- 在桌面的 DGX Spark 上本地运行大模型而不出网
+- 给 opencode/Claude Code 等 agent 客户端提供本地 API 后端
+- 在浏览器里生成本地图像/视频并转录语音
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `视频生成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c9d5a135d7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `610338259ce6` · [字段定义](../../DATASET.md)*

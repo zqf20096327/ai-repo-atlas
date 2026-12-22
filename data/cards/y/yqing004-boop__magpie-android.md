@@ -2,9 +2,9 @@
 
 ⭐ 194 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
 
-**无需 Root 在 Android 手机上运行 magpie 本地 AI 网关的客户端**
+**在安卓手机上无需 Root 运行 magpie 本地 AI 网关的非官方客户端**
 
-非官方 Android 移植，把 yetone/magpie 本地 AI 网关装进手机：前台服务在应用私有目录运行 magpie serve，提供 OpenAI/Anthropic/Gemini 等 API 格式的本地网关（默认 127.0.0.1:3425/v1），支持供应商/账号/模型/路由管理、用量统计、局域网共享与 App 内内核更新（断点续传、SHA-256 校验、回滚）。主界面为原生绘制，不套 WebView；需 Android 7.0+ arm64。提供完整版、内置 bun 运行时版、轻量包三种 APK，可配 LSPosed 保活模块。
+将 magpie gateway 本地 AI 网关移植到 Android 的非官方客户端：前台服务在应用私有目录运行 magpie serve，提供 OpenAI/Anthropic/Gemini 等 API 格式的本地网关（默认端口 3425），支持局域网共享与网关密钥鉴权。原生界面（不套 WebView）展示用量、账号、路由等信息；支持 App 内更新内核（SHA-256 校验与回滚），内核更新无需重装 APK。提供三种 APK（完整版/内置 bun/轻量包），仅支持 arm64，最低 Android 7.0；构建不使用 Gradle。上游核心来自 yetone/magpie，MIT 许可。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 前台服务托管网关，无需 Root/Magisk/Termux
-- 原生四标签页：概览/用量/账号/路由，直读网关 HTTP 接口
-- App 内更新内核：断点续传、SHA-256 校验与回滚
-- 局域网共享网关地址与密钥，供其他设备接入
+- 无需 Root/Magisk/Termux，前台服务托管 magpie 网关并异常退避重启
+- OpenAI/Anthropic/Gemini 兼容 API 网关，默认地址 http://127.0.0.1:3425/v1
+- 原生四标签界面：概览/用量/账号/路由，实时请求面板与上下文明细
+- App 内更新 arm64 内核：断点续传、SHA-256 校验、备份回滚
 
 ## 适用场景
 
-- 在手机上管理 magpie 的供应商、账号、模型和路由
-- 给手机上的 AI 客户端提供本地 OpenAI 兼容网关
+- 在手机上管理 AI 网关的供应商、账号、模型与路由
+- 给手机上的 AI 客户端提供本地 OpenAI 兼容接口
 - 同一 Wi-Fi 下给其他手机或电脑提供网关服务
 
 ## 场景标签
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L79: Magpie 是一个本地 AI 网关：你可以在一个地址上管理供应商、账号、模型和路由，再让本机或局域网里的客户端按 OpenAI / Anthropic / Gemini 等 API 格式调用。
+> L81: 这个仓库做的是 **Android 版 App**：前台服务直接在手机应用私有目录运行 `magpie serve`。
 > L94: - 想给手机上的 AI 客户端提供本地 OpenAI 兼容网关；
-> L100: - **无需 Root**：不依赖 Magisk、Termux 或额外终端 App。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e4dfe658d69c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9d12618d8c92` · [字段定义](../../DATASET.md)*

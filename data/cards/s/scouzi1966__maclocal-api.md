@@ -2,9 +2,9 @@
 
 ⭐ 357 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
 
-**把 Apple Silicon Mac 变成本地 OpenAI 兼容推理服务器的 CLI**
+**把 Apple Silicon Mac 变成 OpenAI 兼容本地 AI 服务器的 CLI**
 
-AFM（maclocal-api）是一个 Swift 编写的本地 AI 基础设施工具，将 Mac 上的 MLX 模型与 Apple 设备端 Foundation Models 聚合为单一 OpenAI 兼容 API 端点（127.0.0.1:9999/v1）。支持聊天、流式、工具调用、结构化输出、推理、logprobs、前缀缓存与并发解码；提供 Vision OCR、语音转写、嵌入、文生图等端点及内置 WebUI 与终端 TUI。面向需要私有本地推理、对接现有 OpenAI 兼容客户端的开发者。要求 Apple Silicon Mac 与 macOS 26+、Swift 6.2+；正在迁移到基于 AFMKit 的两层架构。
+AFM 是一个 Swift 编写的 macOS 本地推理服务工具：将 Hugging Face MLX 模型与 Apple Foundation Models（含 .fmadapter LoRA）通过统一的 OpenAI 兼容 API 暴露在 127.0.0.1:9999，另提供 Gateway 模式聚合 Ollama、LM Studio、Jan 等本地服务器。API 覆盖 chat/completions（流式、工具调用、结构化输出、logprobs）、embeddings、OCR、语音转写/合成、文生图。支持 Homebrew 与 pip 安装，要求 Apple Silicon 与 macOS 26+。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ AFM（maclocal-api）是一个 Swift 编写的本地 AI 基础设施工具，将
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地推理，无需云账号或 API key，原生 Swift 可执行文件无 Python 服务运行时
-- 统一暴露 Apple Foundation Models、MLX、DwarfStar 与 Gateway（聚合 Ollama/LM Studio 等）四种运行时
-- API 覆盖 chat/completions、embeddings、OCR、语音转写/TTS、文生图等端点
-- 内置确定性本地模型评测套件与 91 个标注变体
+- OpenAI 兼容 API：chat/completions、embeddings、OCR、语音、文生图等端点
+- 多运行时：MLX、Apple Foundation Models、DwarfStar、Gateway 聚合本地服务器
+- 工具调用：原生格式自动检测、repair/raw 模式、流式 tool-call 增量
+- 内置 WebUI、TUI 终端聊天与确定性本地评测套件
 
 ## 适用场景
 
-- 在 Mac 上私有运行本地模型并接入现有 OpenAI 兼容客户端与 SDK
-- 为多轮工具调用 agent 提供本地推理后端
-- 本地评测 MLX 模型并生成 HTML 报告
-- 终端内私密全屏聊天而不启动 HTTP 服务
+- 在 Mac 本地跑 MLX 模型并接入已有的 OpenAI 兼容客户端
+- 通过单一端点为 agent 提供本地工具调用与结构化输出
+- 用内置评测套件对比不同 MLX 模型的确定性表现
+- 为 RAG 应用生成本地 embeddings 与 OCR 服务
 
 ## 场景标签
 
-`推理引擎` `模型网关` `模型评测` · 领域:Agent 开发
+`推理引擎` `模型评测` `图像生成` `语音识别` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L39: AFM turns an Apple Silicon Mac into a private, OpenAI-compatible AI server. Run Hugging Face MLX models or Apple’s 
-> L43: - Chat, streaming, tools, structured output, reasoning, and logprobs
-> L179: |**Gateway**|One model list for Ollama, LM Studio, Jan, and other local servers|`afm --gateway`|
+> L177: |**Apple Foundation Models**|Zero-download system model and `.fmadapter` LoRA adapters|`afm`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1526c8e9f9f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7b212ecf59c8` · [字段定义](../../DATASET.md)*

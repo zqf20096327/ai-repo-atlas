@@ -2,9 +2,9 @@
 
 ⭐ 122 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
 
-**为消费级 AMD GPU 用户从零实现的 Rust LLM 推理引擎与 API 服务器**
+**Rust 从零实现的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务器**
 
-用 Rust 从零编写的 LLM 推理引擎和 API 服务器，通过自研 Vulkan 计算内核（含可选 HIP 后端与 CPU 回退）在 GPU 上运行 GGUF 模型，构建与运行不依赖 CUDA/ROCm/llama.cpp。提供 OpenAI 与 Anthropic 兼容 API、内置 Web UI、文档附件解析、tool calling、连续批处理与 Prometheus 指标；支持 MoE 专家显存+主机内存自动分配、MTP 投机解码与长上下文。开发调试基于消费级 AMD 桌面平台。
+Ocak 是用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自带 Vulkan GLSL 计算内核（可选 HIP 后端、x86-64 CPU 回退）在 GPU 上运行 GGUF 模型，构建与运行不依赖 CUDA/ROCm/llama.cpp。支持 Llama/Qwen/Gemma/DeepSeek/gpt-oss 等多种架构与 24 种权重格式，提供 MTP/prompt-lookup 投机解码、量化 KV 缓存与 MoE 专家内存溢出机制，覆盖嵌入、音频转录、工具调用、流式输出。目标用户是在消费级 AMD GPU 上本地运行模型的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 100+ GLSL 计算着色器驱动的自研 Vulkan 内核，构建运行无需 CUDA/ROCm/llama.cpp
-- OpenAI/Anthropic 兼容 API，含 embeddings、audio、tool calling、JSON mode、连续批处理
-- MoE 专家 VRAM+主机内存自动预算分配，12 GB 显卡可运行 95B MoE 模型
-- 原生 NextN MTP 投机解码、8-bit 分页 KV cache 与 radix-tree 前缀复用
+- 自研 100+ Vulkan GLSL 计算内核，构建运行无需 CUDA/ROCm/llama.cpp
+- 提供 OpenAI 与 Anthropic 兼容 API（chat/embeddings/audio/工具调用/流式）
+- 支持投机解码（MTP/DFlash/prompt-lookup）与量化 KV 缓存扩展长上下文
+- MoE 专家可在 VRAM/GTT/主机内存自动分层放置
 
 ## 适用场景
 
-- 在消费级 AMD 显卡上本地运行 GGUF 大模型
-- 给 OpenAI/Anthropic 兼容客户端（如 Open WebUI、Claude Code）提供本地模型后端
-- 小显存设备上运行超出显存容量的 MoE 模型
-- 本地部署语音转文字（Qwen3-ASR）与图文多模态模型
+- 在消费级 AMD GPU 上本地运行 GGUF 大模型
+- 为 Open WebUI、Claude Code 等工具提供本地模型 API 后端
+- 在 12 GB 显卡上运行超出显存容量的 MoE 模型
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Ocak** (Turkish: *hearth, forge*) is an LLM inference engine and API server written from
-> L6: CPU fallback. It serves OpenAI- and Anthropic-compatible APIs, so tools like the OpenAI SDKs,
-> L40: - **API server.** OpenAI chat / completions / embeddings / audio, Anthropic Messages, streaming, document attachmen
+> L7: Open WebUI or Claude Code can use local models directly.
+> L39: - **API server.** OpenAI chat / completions / embeddings / audio, Anthropic Messages (with prompt-cache usage repor
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4429a50f1ea1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dbe122609520` · [字段定义](../../DATASET.md)*

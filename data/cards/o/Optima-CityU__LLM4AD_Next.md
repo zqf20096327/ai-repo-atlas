@@ -2,9 +2,9 @@
 
 ⭐ 707 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/Optima-CityU/LLM4AD_Next) · [官网](https://llm4ad-next.cn) · 组织维护 · 中文 README
 
-**让研究者在一条命令内从问题描述得到可运行的演化算法搜索**
+**用 LLM+进化优化自动设计算法的平台**
 
-以 Python 包与 CLI 形式提供的自动算法设计平台：用户输入自然语言问题描述，内置 AI 顾问（llm4ad chat）访谈需求并自动生成可运行管线（evaluator、算法骨架、配置与调试器），再通过 EoH、MEoH、ReEvo、MCTS-AHD、Diverse Island GA 等搜索方法驱动 LLM 演化代码。支持将任意仓库中的代码块定位为演化目标，提供 AlphaEvolve 数学基准套件（11 个案例）、长期记忆（全局/项目/任务范围）与算法设计技能文件供 coding agent 使用。
+LLM4AD_Next 是自动化算法设计（LLM4AD）平台：将自然语言问题描述转为可运行的进化算法搜索项目。内置交互式 chat 流程生成评估器、算法骨架、配置与调试器；支持 EoH、ReEvo、MCTS-AHD、IslandGA、Diverse Island GA、MEoH、DyCA 等搜索方法编排器，并提供可供 coding agent 使用的算法设计 SKILL.md。附带 AlphaEvolve 数学基准套件、MindMemOS 记忆、Evolve-Block 推荐器。提供在线试用站点与本地部署；本地需 Python 3.12+ 与 uv/pip。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- llm4ad chat 交互式顾问自动生成完整可运行管线
-- 多种已实现搜索方法：EoH/MEoH/ReEvo/MCTS-AHD/DyCA/Diverse Island GA 等
-- Evolve-Block Advisor 扫描并推荐仓库中最值得演化的代码块
-- 面向 coding agent 的算法设计技能（SKILL.md）与任务包工作流
+- 交互式 llm4ad chat 生成完整可运行管线（评估器/骨架/配置/调试器）
+- 7 种已实现的 AHD 搜索方法编排器（EoH、ReEvo、MCTS-AHD 等）+ 算法设计技能文件
+- AlphaEvolve Mathematics Benchmark 套件含 11 个可独立运行的数学优化案例
+- 提供在线站点与版本化 Docker Hub 部署镜像
 
 ## 适用场景
 
-- 把一段优化问题描述快速变成可运行的演化算法搜索项目
-- 对已有仓库定位适合算法演化的代码块并启动改进
-- 在 AlphaEvolve 数学基准上复现或运行数学优化案例
-- 让 coding agent 按技能文件自主设计求解算法
+- 把优化问题（如 TSP）转成进化算法搜索项目并自动演化求解器
+- 让 coding agent 依据 SKILL.md 自主设计算法
+- 对既有代码库扫描并推荐值得演化的代码块
+- 在 AlphaEvolve 数学基准上复现/对比演化结果
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  From problem description to runnable evolutionary algorithm search — in one command.
-> L59: * 🧠 **LLM-Powered Design** & 🧬 **Evolutionary Optimization** combined to automatically evolve top-performing code.
-> L60: * 💬 **Interactive Configuration (`llm4ad chat`)** — Your conversational AI consultant that generates the entire run
+> L4:  LLM-driven automated algorithm design with evolutionary optimization
+> L55: Our built-in AI-powered consultant will interview you, instantly understand your requirements, and automatically ge
+> L64: ## Search Methods (Automatic Heuristic Design)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7234387cfae6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7866fb9dcd58` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # modelscope/evalscope
 
-⭐ 3,842 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护
+⭐ 3,842 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
 
-**面向开发者的 LLM/VLM/Agent 评测与压测框架**
+**ModelScope 出品的大模型评测与压测框架**
 
-ModelScope 出品的开源模型评测框架，覆盖语言模型、多模态模型、Agent、嵌入/重排模型与图像生成器。支持在公开基准（MMLU、GPQA、HumanEval、MMMU 等）或自定义数据上对比模型；Agent 评测可在 Docker/E2B 沙箱运行代码并回放工具调用；附带负载压测（延迟/吞吐）、Arena 对比（胜率与 Elo）、React+Vite Web 看板查看逐条回答与得分，并可扩展接入 OpenCompass、VLMEvalKit、RAGEval 后端。
+ModelScope 开源的模型评测与负载测试框架，支持语言/多模态模型、Agent、嵌入与重排模型及图像生成器。内置覆盖知识、推理、编码、多模态的基准（MMLU、GPQA、AIME、HumanEval、MMMU 等），支持本地检查点与 OpenAI 兼容服务接入、自定义数据与裁判模型、Docker/E2B 沙箱中的 Agent 评测、多轮对话压测、Arena 对战排名，以及 React+Vite 的 WebUI 结果分析。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ModelScope 出品的开源模型评测框架，覆盖语言模型、多模态模
 
 ## 能力要点
 
-- 覆盖知识/推理/代码/多模态等大量基准，含 SWE-bench 系列与 τ-bench 系列
-- Agent 评测模式：多轮 AgentLoop、工具调用、Docker/E2B 沙箱、轨迹记录与回放
-- 负载压测模块测多轮对话延迟与吞吐，支持并发阈值寻找
-- Arena 模式基于基线对比候选回答并输出胜率与 Elo 排名
+- 覆盖 LLM/VLM/AIGC 及嵌入、重排模型的评测基准集
+- Agent 评测：Claude Code/Codex CLI 桥接、工具调用回放、Docker/E2B 沙箱
+- 负载测试测延迟吞吐并自动寻找满足服务目标的并发数
+- Arena 模式报告胜率与 Elo 排名，WebUI 可视化对比
 
 ## 适用场景
 
-- 训练后在自有数据上对比模型回答变化
-- 评估代码 Agent 在 SWE-bench 等基准上的表现
-- 压测模型服务的多轮对话延迟与吞吐
-- 用 Arena 在同一问题上做模型间胜负对比
+- 发布前对模型跑一套标准化基准并对比基线
+- 对模型服务做多轮对话压测找并发上限
+- 在沙箱中评测 Agent 的工具调用与代码能力
+- 用裁判模型评估开放式问答并诊断失败案例
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ ModelScope 出品的开源模型评测框架，覆盖语言模型、多模态模
 
 ## 证据(README 行号)
 
-> L18: **EvalScope** is an open-source framework from ModelScope for evaluating language and multimodal models, agents, em
+> L18: **EvalScope** is an open-source framework from ModelScope for model evaluation and load testing. It supports langua
 > L27: - **🧩 Model access** supports local checkpoints and OpenAI-compatible services, as well as embedding, reranker and 
 > L30: - **⚡ Load testing** measures latency and throughput for multi-turn conversations or replayed traffic and finds con
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `26d0c4ed52de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `621420583bde` · [字段定义](../../DATASET.md)*

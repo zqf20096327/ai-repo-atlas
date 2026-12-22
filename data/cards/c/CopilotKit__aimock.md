@@ -2,9 +2,9 @@
 
 ⭐ 1,063 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
 
-**给 AI 应用测试用的本地 mock 服务器：一个包模拟全部依赖服务**
+**为 AI 应用测试提供本地确定性 mock 的服务器**
 
-面向 AI 应用开发者与测试工程师的 Node.js mock 基础设施：将 SDK 指向一个本地端口即可确定性应答 LLM API（OpenAI/Claude/Gemini 等 11 家 22 个 API 面）、MCP 工具、A2A/AG-UI 协议、向量数据库、搜索与 rerank。支持从真实 API 录制并回放 fixture、多轮对话匹配、注入 500/429/断流等故障的混沌测试、请求日志与 OpenAPI 路由目录。可编程 API 或 CLI 运行，也可挂载到已有 HTTP 服务器；Bedrock 需额外的 NodeHttpHandler。
+面向开发者的 AI 应用测试基础设施：以 npm 包形式提供 LLMock、MCPMock、A2AMock、AGUIMock、VectorMock 及搜索/rerank/moderation 等服务端 mock，全部跑在一个本地端口上，无需真实 API key 与网络。支持 11 个 provider 的 22 个 API 表面（OpenAI、Claude、Gemini、Bedrock、Azure、Vertex、Ollama、Cohere、OpenRouter、BytePlus Ark、ElevenLabs），覆盖流式、多模态与 Realtime 接口；提供录制/回放、混沌注入（错误/断流/限流/延迟）、模型异常行为模拟、请求日志与漂移检测。MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 11 家 provider、22 个 API 面的确定性 mock，含流式支持
-- Record & Replay：代理真实 API 录制 fixture，可复现 TTFT 与逐帧节奏
-- 混沌测试：500/429/断流/延迟注入，支持 seed 复现
-- MCP 场景假件、工具磁带与 fake 报告，未用的 fake 可使测试失败
+- 11 个 provider、22 个 API 表面的确定性 mock，单包单端口零依赖
+- 录制真实 API 为 fixture 后离线回放，含 token 用量与计时信息
+- 混沌测试与模型异常行为模拟（schema 违规、429、断流等）
+- MCP 工具 fakes 脚本化、录制与伪造报告
 
 ## 适用场景
 
-- 无密钥、无网络地端到端测试调用 LLM API 的应用
-- 录制一次真实 API 响应，在 CI 中永久确定性回放
-- 模拟限流、断流等异常，验证应用的容错逻辑
-- 离线回放录制的 MCP 服务器测试 agent 流程
+- 为 AI 应用的单元测试与端到端测试提供无网络的确定性 LLM 响应
+- 录制真实 API 流量后在 CI 中离线回放做漂移测试
+- 模拟限流、超时、畸形响应等故障场景验证客户端健壮性
+- 为 MCP 客户端测试伪造工具应答并校验覆盖情况
 
 ## 场景标签
 
- · 领域:AI 应用测试/开发工具
+ · 领域:开发测试工具/LLM 基础设施
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f93dbb4a2b5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `afdb24b5b03f` · [字段定义](../../DATASET.md)*

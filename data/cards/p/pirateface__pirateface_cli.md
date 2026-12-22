@@ -2,9 +2,9 @@
 
 ⭐ 212 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
 
-**通过 BitTorrent P2P 下载 Hugging Face 模型的 CLI**
+**用 BitTorrent P2P 分享/下载 Hugging Face 模型的 CLI**
 
-Python 编写的命令行工具，用 libtorrent 从 BitTorrent 网络下载 Hugging Face 模型：文件先对照 HF 的 SHA-256 指纹校验，离线时对照 torrent 分片哈希；模型不在 swarm 或对端停滞时回退到 Hugging Face 官方源。提供 hook 模式，使 transformers、diffusers、`hf download` 经由 swarm 拉取。支持断点续传、并行哈希、通过 DHT（BEP 44）发布模型指针使其在 HF 下架后仍可被找到，并可向 qBittorrent/Transmission 做种。需要 Python 3.12/3.13，依赖 Pirate Face 站点的磁力索引与账号 key。
+基于 libtorrent 的 Python CLI，通过 Pirate Face 的 magnet 索引以 BitTorrent 下载 Hugging Face 模型到 HF 缓存目录，提供下载钩子使 transformers/diffusers/hf download 走 P2P 群 Swarm；文件先按 HF 的 SHA-256 校验，HF 不可用时按 torrent piece hash 校验，模型不在索引中则回退 HF 常规下载。功能含构建种子、smart-seed 预算管理、离线 magnet 索引镜像、通过 BEP 44 在 DHT 上发布模型指针以保持模型可寻址。需 Python 3.12/3.13，经 uv 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Python 编写的命令行工具，用 libtorrent 从 BitTorrent 网络下载 Hug
 
 ## 能力要点
 
-- 经 HF SHA-256 或 torrent 分片哈希校验后写入 HF 缓存
-- hook 模式使 transformers/diffusers/hf download 从 swarm 拉取
-- pf keep 基于 DHT BEP 44 发布/解析模型指针，应对 HF 下架
-- 索引分片本地镜像，站点不可达时仍可下载已列模型
+- HF 钩子：transformers/diffusers/hf download 自动改走 P2P Swarm
+- SHA-256 与 piece hash 双重校验，Swarm 失败自动回退 HF
+- pf keep 通过 BitTorrent DHT（BEP 44）发布模型 magnet 指针
+- pf work 流式建种支持断点续传与并行哈希（1–256 线程）
 
 ## 适用场景
 
-- 网络受限环境下以 P2P 方式获取大模型文件
-- 在训练脚本中让 transformers/diffusers 的下载走 swarm
-- 为模型做种，保证 HF 下架后仍可通过 repo id 找到副本
+- 大模型权重通过 P2P 加速下载到本地 HF 缓存
+- 为 HF 上的模型长期做种以保持其可获取
+- HF 仓库被删除/无法访问时从离线索引恢复模型
 
 ## 场景标签
 
- · 领域:模型分发/P2P 基础设施
+ · 领域:AI 基础设施/模型分发
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
-> L19: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
+> L37: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b590fb03365f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `db3fb9802f05` · [字段定义](../../DATASET.md)*

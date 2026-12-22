@@ -2,9 +2,9 @@
 
 ⭐ 202 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PytorchConnectomics/pytorch_connectomics) · [官网](https://pytorchconnectomics.github.io/pytorch_connectomics/) · 组织维护
 
-**电镜连接组学分割工具箱：训练/推理/解码/评估流水线**
+**电镜连接组学分割工具箱：训练、推理与评估流水线**
 
-基于 PyTorch 的 EM 连接组学分割工具箱，将流程拆为 train/infer/decode/evaluate/tune 五个可组合阶段，由单一 CLI 调度，任意配置字段可从命令行覆盖。附各数据集教程（神经元、线粒体、突触、囊泡、细胞核等基准），预训练 EMNeuron 模型可零样本推理与微调，解码参数可用 Optuna 扫描。提供自动、LLM 辅助（需 claude/codex CLI）、手动三种安装路径；研究工作流另行开发，不含在本发行版中。
+基于 PyTorch 的 2D/3D 连接组学分割工具箱，将流程组织为训练、推理、表征、解码、评估五个可组合阶段，由单一 CLI 统一调度且任意配置字段可从命令行覆盖。内置针对神经元、线粒体、突触、细胞核、血管、纤维等结构的教程配置，附带公开基准分数、预训练权重与 pytc-bench 数据评估管理工具，支持 Optuna 解码参数搜索与 ONNX 导出，从单 GPU 到多节点集群运行。安装提供自动脚本、LLM agent 辅助与手动三种路径。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- train/infer/decode/evaluate/tune 五阶段可组合流水线，单一 CLI 调度
-- 预训练 EMNeuron 模型支持零样本推理与微调（权重在 Hugging Face）
-- just 命令覆盖数据下载、训练、推理、评估与 TensorBoard 监控
-- 支持 claude/codex 编码 agent 驱动安装与工作流扩展
+- 五阶段可组合流水线：train→infer→decode→evaluate，单 CLI 调度
+- 内置多尺度分割教程配置（神经元/线粒体/突触/细胞核等）
+- 支持 Optuna 解码参数调优与 checkpoint 导出 ONNX
+- 提供 coding agent 驱动的工作流命令（add-dataset/add-arch/debug）
 
 ## 适用场景
 
-- 对 EM 电镜体数据训练线粒体/神经元分割模型
-- 用预训练模型对新体数据直接推理，无需标注
-- 在 Lucchi++/CREMI/MitoEM 等基准上复现与评估分割
-- 用 Optuna 扫描解码参数以优化实例分割指标
+- 在电镜体数据上训练并评估神经元或线粒体分割模型
+- 用已发布 checkpoint 对无标注新体数据做预测
+- 在自己采集的 EM 体数据上微调或从头训练分割网络
+- 对解码参数做 Optuna 扫描以优化实例分割指标
 
 ## 场景标签
 
-`目标检测` `微调` `模型评测` `教程课程` · 领域:评测与运维
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L4: **Modern deep learning for 2D / 3D connectomics.** Train, run inference, decode, and evaluate segmentation pipelines
-> L141: EM volume ─[train]─▶ checkpoint ─[infer]─▶ representation ─[decode]─▶ instances ─[evaluate]─▶ metrics
+> L157: EM volume ─[train]─▶ checkpoint ─[infer]─▶ representation ─[decode]─▶ instances ─[evaluate]─▶ metrics
+> L182: Actively developed and maintained by Donglai Wei's group at Boston College.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `50a039e63e84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `96110d16fc31` · [字段定义](../../DATASET.md)*

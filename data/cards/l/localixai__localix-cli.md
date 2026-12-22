@@ -2,9 +2,9 @@
 
 ⭐ 427 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://cli.localix.ai) · 组织维护
 
-**终端/编辑器/CI 用的 Rust 编码 agent，可切换模型**
+**终端/编辑器/CI 通用的轻量 Rust 编码 agent CLI**
 
-Localix CLI（llx）是运行于 macOS 与 Linux 的编码 agent：一个小于 4 MB 的 Rust 单二进制，在终端、通过 ACP 协议接入 Zed/VS Code、或在 CI 中运行，用于修复测试、审查 PR/MR、回答 @llx 等。它以五个工具（bash、apply_patch、ask、agents、jobs）驱动模型循环，默认在 OS 沙箱中无网络执行命令；模型来源支持 ChatGPT 登录、OpenRouter、models.dev 目录中的兼容 provider 及 Ollama 等本地服务器。可通过安装脚本、npm、cargo、Docker 等方式安装。
+以单个 Rust 二进制（<4 MB）发行的编码 agent，可在终端运行，也可通过 ACP 接入 Zed/VS Code，或在 CI 中做 PR/MR 审查。内置五个工具（bash、apply_patch、ask、agents、jobs），默认沙箱运行且无网络；模型可经 ChatGPT 登录、OpenRouter 或自配 key 使用 models.dev 目录，也支持 Ollama/LM Studio/llama-server 等本地服务。提供 GitHub Action、容器镜像与 Claude Code 插件。目前仅支持 macOS 和 Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Localix CLI（llx）是运行于 macOS 与 Linux 的编码 agent：一个小于 
 
 ## 能力要点
 
-- 单 Rust 二进制 <4 MB，17 ms 启动、24 MB 常驻内存（官方测量数据）
-- 默认 OS 沙箱执行且无网络，文件改动经 patch 通道
-- 支持终端、ACP 编辑器（Zed/VS Code）与 GitHub Action/GitLab CI 三种运行位置
-- 最多六个并行 agent、八个并排会话，支持 MCP 服务器与 Agent Plugins 1.1.0
+- 单二进制 <4 MB，可在终端、编辑器（ACP）与 CI 中运行
+- 默认 OS 沙箱执行命令，CI 中剥离模型 key
+- 支持 models.dev 目录 provider、OpenRouter 与 Ollama/LM Studio/llama-server 本地服务
+- 最多六个并行 agent 线程与八个并行会话
 
 ## 适用场景
 
-- 在 CI 中对 PR/MR 做自动审查与 issue 分诊
-- 在终端里让 agent 读代码、跑检查并打补丁修测试
-- 在 Zed/VS Code 等编辑器中通过 ACP 接入本地或远程模型
-- 让其他编码 agent（如 Claude Code）把子任务卸载给 llx 执行
+- 在终端内让 agent 修复失败的测试或完成编码任务
+- 在 CI 中自动审查 PR/MR、回复 @llx、生成 release notes
+- 通过 Zed 或 VS Code 等 ACP 客户端在编辑器内使用编码 agent
+- 其他编码 agent 把读取类子任务卸载给 llx 执行
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Localix CLI（llx）是运行于 macOS 与 Linux 的编码 agent：一个小于 
 ## 证据(README 行号)
 
 > L5:  A lightweight, high-performance coding agent for your terminal, editor and CI
-> L47: llx is a model in a loop over five tools: `bash`, `apply_patch`, `ask`, `agents` and `jobs`. It reads, searches and
-> L43: Run `/login` for a ChatGPT sign-in, OpenRouter, or a compatible provider from the `models.dev` catalog (local serve
+> L44: Run `/login` for a ChatGPT sign-in, OpenRouter, or a compatible provider from the `models.dev` catalog (local serve
+> L60: - **Where it runs:** GitHub Action `localixai/localix-cli@v0`, image `ghcr.io/localixai/localix-cli` (Linux x86_64 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `94b4f819b922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e96a579542ef` · [字段定义](../../DATASET.md)*

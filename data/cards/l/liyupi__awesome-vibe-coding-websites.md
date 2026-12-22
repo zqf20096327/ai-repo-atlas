@@ -1,10 +1,10 @@
 # liyupi/awesome-vibe-coding-websites
 
-⭐ 549 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 组织维护
+⭐ 549 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/liyupi/awesome-vibe-coding-websites) · [官网](https://vibefather.ai) · 个人维护 · 中文 README
 
-**为 AI 建站者提供 757 个含提示词的网站模板清单**
+**面向 AI 建站者的提示词模板库：789 个网站模板附原始提示词**
 
-由 VibeFather 维护的 awesome 清单，收录 757 个网站模板与 1,603 个在线演示，均由 16 个 AI 模型生成，每个条目附构建所用提示词与 DESIGN.md。按落地页、SaaS、游戏/3D、电商等 10 个类别组织，支持按站点类型、风格或模型浏览，并展示同一提示词在不同模型上的成对对比。面向开发者、设计师与独立开发者，可将提示词粘贴到 Claude Code、Cursor 或 Codex 等工具重建站点。许可为 CC BY-NC 4.0。
+一个开放策展清单，收录 789 个由 16 个 AI 模型生成的网站模板与 1,699 个在线演示，每个条目附构建该演示所用的确切提示词和 DESIGN.md。使用者替换模板中的变量后粘贴进 Claude Code、Cursor 或 Codex 等 AI 编码工具生成同类网站，覆盖落地页、SaaS 站、作品集、电商、仪表盘、3D 场景与浏览器游戏等 10 个分类，并提供同提示词跨模型对比。许可证为 CC BY-NC 4.0，托管于 VibeFather 平台在线预览。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 757 个模板、1,603 个在线演示，附确切提示词与 DESIGN.md
-- 16 个 AI 模型生成的模板，可按模型浏览
-- 同提示词双模型对比（共 75 组）
-- 10 个站点类别：落地页、SaaS、游戏/3D、电商等
+- 789 个网站模板各附确切提示词与 DESIGN.md
+- 1,699 个可在 VibeFather 在线预览的演示
+- 同一提示词由不同模型构建的对比示例（75 组）
+- 按站点类型、风格或 AI 模型浏览
 
 ## 适用场景
 
-- 找一个已验证过提示词的落地页模板快速开站
-- 对比不同模型对同一前端提示词的产出差异
-- 将模板提示词粘贴到 Claude Code/Cursor 生成自己的网站
+- 为落地页/SaaS 站找一个已被验证可用的提示词起点
+- 对比 Claude、GPT、Gemini 等模型对同一前端提示词的输出差异
+- 把模板粘贴进 Claude Code/Cursor 快速生成自己的网站
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`提示工程` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  757 original website templates and 1,603 live demos built by AI coding agents — each with the exact prompt and a DE
-> L22: **Awesome Vibe Coding Websites** is a free, open library of 757 original vibe coding website templates and 1,603 li
+> L9:  789 original website templates and 1,699 live demos built by AI coding agents — each with the exact prompt and a DE
+> L22: **Awesome Vibe Coding Websites** is a free, open library of 789 original vibe coding website templates and 1,699 li
+> L24: It's made for developers, designers, indie hackers and anyone who builds websites with AI. Browse by site type, sty
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `423b499cd96e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `36243b0adf17` · [字段定义](../../DATASET.md)*

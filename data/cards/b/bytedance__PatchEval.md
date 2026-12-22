@@ -2,9 +2,9 @@
 
 ⭐ 242 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/bytedance/PatchEval) · [官网](https://patcheval.github.io/) · 组织维护 · 中文 README
 
-**评测 LLM/Agent 修复真实漏洞能力的基准（230 个 CVE）**
+**评估 LLM/Agent 修补真实漏洞能力的基准：230 个 CVE 案例与 Docker 评测环境**
 
-字节跳动发布的漏洞修复基准 PatchEval-Verified：收录 2015-2025 年 Go/JavaScript/Python 的 230 个 CVE 案例，每个案例提供含漏洞仓库与验证入口的 Docker 镜像。工作流分两阶段：先用 CLI 编码 agent（Codex/OpenCode/TraeCLI 适配器）生成补丁，再在 Docker 环境中通过强化 PoC 测试验证漏洞是否被修复；也支持独立评估外部系统生成的补丁。要求 Linux、Docker、Python 3.10+，全量镜像需约 500GB 磁盘。
+PatchEval 是字节跳动发布的基准，用于评测大语言模型与编码 Agent 对真实世界漏洞的自动化修复能力。PatchEval-Verified 版本提供 230 个 CVE 案例，每个案例附带含漏洞仓库与验证入口的 Docker 镜像，覆盖 2015–2025 年 Go、JavaScript、Python 项目。工作流分两阶段：用 CLI 编码 Agent 生成补丁（内置 Codex/OpenCode/TraeCLI 适配器），再在 Docker 环境中运行加固后的 PoC 验证漏洞是否修复。限制：仅支持 Linux，本地拉取全部镜像需预留 500 GB 磁盘。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 230 个 CVE 案例各配 Docker 评估环境与验证入口
-- 两阶段工作流：agent 生成补丁 → Docker 环境中验证
-- 内置 Codex CLI、OpenCode、TraeCLI 三种 agent 适配器
-- 支持独立评估外部系统生成的补丁（JSON/JSONL 输入）
+- 230 个 CVE 案例，每个含漏洞仓库与验证入口的 Docker 评测镜像
+- 两阶段工作流：CLI Agent 生成补丁 + Docker 动态验证
+- 内置 Codex CLI、OpenCode、TraeCLI 三个 Agent 适配器
+- 支持提交外部系统生成的补丁做独立评测
 
 ## 适用场景
 
-- 评测编码 agent 在真实漏洞修复任务上的表现
-- 对比不同模型/agent 的漏洞修复通过率
-- 验证外部补丁生成系统产出的补丁是否真正修复漏洞
+- 评测不同 LLM 或编码 Agent 修复真实 CVE 的通过率
+- 对比自研漏洞修复系统与已有 Agent 的补丁质量
+- 复现论文中的漏洞修复基准实验
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L21: * **[2025/11/18]** PatchEval is released as a benchmark for evaluating Large Language Models and agents on real-wor
-> L39: **PatchEval-Verified** evaluates LLMs and coding agents on automated repair of real-world vulnerabilities. This rep
+> L40: **PatchEval-Verified** evaluates LLMs and coding agents on automated repair of real-world vulnerabilities. This rep
+> L21: * **[2026/07/24]** We release **PatchEval-Verified**, with updated Docker evaluation environments for 230 CVEs. In 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `16408b247bb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b0ad8e6521c8` · [字段定义](../../DATASET.md)*

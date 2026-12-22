@@ -2,9 +2,9 @@
 
 ⭐ 858 · 推送 2026-12-21 · [GitHub](https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection) · [官网](https://anmolksachan.github.io/LLMPenTestHub/ai-ml-roadmap-for-pentester.html) · 个人维护
 
-**AI/ML 渗透测试零基础学习路线图与资源汇编**
+**AI/ML 安全与提示注入渗透测试学习路线图**
 
-一份结构化的 AI/ML 安全与渗透测试学习路线（2026 版），面向从零基础到实践者的学习者，全部为免费资源链接。按 8 个阶段组织：ML/LLM 基础、AI 安全概念、Prompt 注入与 LLM 攻击、Agentic AI 与 MCP 安全、RAG/向量安全、实操练习、进阶利用、实战研究与漏洞赏金。每条资源标注类型（课程/视频/论文）与状态标签（Foundational/Historical/Unverified 等），并覆盖 OWASP LLM Top 10、MITRE ATLAS 等标准框架。本仓库本身是清单文档，不提供可运行的工具或代码。
+面向从零到入行的学习者，按 8 个阶段组织 AI/ML 安全渗透测试学习路径：前置基础（Web 安全、Python、API）、机器学习与 LLM 原理、AI 安全概念（OWASP LLM Top 10、MITRE ATLAS、NIST AI 100-2）、提示注入与 LLM 攻击、Agentic/MCP/RAG 安全、实战练习、研究与漏洞赏金等。条目标注 Foundational/Historical/Archived 等状态，并按经验水平给出学习建议，全部资源免费。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按 8 个学习阶段组织的免费资源汇编，含前置基础到漏洞赏金实战
-- 覆盖 OWASP GenAI LLM Top 10、OWASP MCP Top 10、MITRE ATLAS、NIST AI 100-2 等标准框架
-- 攻击面清单覆盖 prompt 注入、工具投毒、RAG 投毒、MCP 利用、多模态注入等
-- 资源带状态标签（Foundational/Historical/Archived/Unverified）
+- 按 8 阶段组织的 2026 版学习路线，覆盖 MCP/Agent/RAG 等新攻击面
+- 收录 OWASP GenAI LLM Top 10 2026、MITRE ATLAS、NIST AI 100-2 等标准框架
+- 枚举 20+ 类攻击向量（间接提示注入、工具投毒、嵌入反演等）
+- 条目带 Foundational/Historical/Unverified 状态标注与免费性说明
 
 ## 适用场景
 
-- 为零基础入门 AI/ML 安全与渗透测试规划学习路径
-- 查找 LLM 攻击面（prompt 注入、MCP、RAG）相关的标准与参考资料
-- 准备 AI 相关漏洞赏金项目前补充领域知识
+- 零基础入门 AI/ML 渗透测试，按阶段系统学习
+- 准备参与 AI 相关漏洞赏金项目
+- 了解提示注入、MCP 与 Agent 生态的攻击面与安全标准
 
 ## 场景标签
 
-`教程课程` `精选清单` `网络安全` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > A comprehensive, structured guide to learning AI/ML security and penetration testing — from zero to practitioner. 
 > L10: ## 📋 Table of Contents
-> L31: 20. What's New in This Edition
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `30fd7e4f5d91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `57081f013d09` · [字段定义](../../DATASET.md)*

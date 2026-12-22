@@ -2,9 +2,9 @@
 
 ⭐ 1,272 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/model-analysis) · 组织维护
 
-**评估 TensorFlow 模型的库：分布式计算分片指标并可视化**
+**评估 TensorFlow 模型的分布式指标计算与可视化库**
 
-TensorFlow Model Analysis (TFMA) 是用于评估 TensorFlow 模型的 Python 库：在大规模数据上以分布式方式（基于 Apache Beam）计算训练时定义的指标，支持按数据切片计算指标并在 Jupyter Notebook 中可视化（Slicing Metrics Browser）。要求已安装 TensorFlow、Apache Beam 与 Apache Arrow；通过 PyPI 提供，兼容 Kubeflow Pipelines 集成。1.0 前可能出现向后不兼容变更。
+TFMA 是评估 TensorFlow 模型的 Python 库：以分布式方式在大量数据上计算模型指标，使用与训练时定义一致的指标，并可按数据切片计算、在 Jupyter notebook 中可视化（提供 Slicing Metrics Browser）。依赖 TensorFlow、Apache Beam（本地或 Dataflow 等分布式 runner）与 Apache Arrow。通过 PyPI 安装，源码构建需 protoc；JupyterLab 需额外安装 labextension，1.0 版本前可能存在不向后兼容的变更。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ TensorFlow Model Analysis (TFMA) 是用于评估 TensorFlow 模型的 Python 库
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 使用训练器中定义的指标在大规模数据上评估模型
-- 基于 Apache Beam 的分布式计算（本地或 Dataflow 等 runner）
-- 按数据切片计算指标并在 Jupyter 中可视化
-- 提供与各依赖版本的兼容性对照表
+- 分布式评估模型，复用训练器中定义的指标
+- 指标可按数据切片计算并在 Jupyter notebook 可视化
+- 基于 Apache Beam，支持本地与分布式（如 Google Cloud Dataflow）运行
+- 可与 Kubeflow Pipelines 集成嵌入 notebook 扩展
 
 ## 适用场景
 
-- 训练后大规模评估 TensorFlow 模型表现
-- 按数据切片查看不同子群上的指标差异
-- 在 Jupyter/Kubeflow Pipelines 中嵌入模型评估可视化
+- 在大量数据上分布式评估 TensorFlow 模型指标
+- 按用户群体等切片对比模型指标表现
+- 在 Jupyter notebook 中可视化模型评估结果
+- 在 Kubeflow Pipelines 工作流中嵌入模型评估步骤
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ TensorFlow Model Analysis (TFMA) 是用于评估 TensorFlow 模型的 Python 库
 ## 证据(README 行号)
 
 > L7: *TensorFlow Model Analysis* (TFMA) is a library for evaluating TensorFlow
-> L8: models. It allows users to evaluate their models on large amounts of data in a
+> L193: Apache Beam is required; it's the way that efficient
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `ec5f91d4db06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `71cda6177aa3` · [字段定义](../../DATASET.md)*

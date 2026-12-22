@@ -2,9 +2,9 @@
 
 ⭐ 495 · 推送 2026-12-21 · [GitHub](https://github.com/dvsusan/susanSayJava) · [官网](https://susan.net.cn) · 个人维护 · 中文 README
 
-**面向 Java 后端求职者的面试题与实战项目文章合集**
+**Java 后端面试题与项目实战文章合集，含 AI Agent 内容**
 
-由博主苏三维护的 Java 后端面试与学习资料合集，以文章列表形式组织，涵盖 Java 基础、JVM、并发、Spring 系、MySQL、Redis、消息队列、分布式与高并发等主题，并含 AI 相关文章（RAG、Spring AI、AgentScope 等）与 14-15 个实战项目条目。内容实际托管在其个人网站（题库+场景设计+项目源码），README 本身主要是文章目录索引，并引导关注公众号与付费知识星球。
+由博主苏三维护的 Java 后端面试知识库，以文章清单形式组织，覆盖 JVM、并发、Spring 系、MySQL、Redis、消息队列、分布式、高可用、系统设计等主题，另设 AI 相关专栏（RAG、Claude Code、Spring AI、AgentScope 等文章标题）与项目实战清单（14 个企业级 Java+AI 项目）。内容出自其公众号与技术网站，并引导加入付费知识星球与技术交流群。README 本身不包含代码或安装方式，仅为文章与项目导航。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按高并发、分布式、Spring、数据库、中间件等系列组织的面试文章目录
-- AI 专题文章：RAG、Spring AI、LangChain4j、AgentScope、Claude Code 使用技巧等
-- 列出 14-15 个企业级实战项目（AI Agent、秒杀系统、商城微服务等）
-- 配套个人网站提供题库与项目源码
+- 按高并发、分布式、Spring、数据库、JVM 等系列组织的面试题文章清单
+- AI 相关专栏收录 RAG、Claude Code、Spring AI、AgentScope 等主题文章
+- 列出 14 个企业级 Java+AI 项目实战（知识库、招聘系统、秒杀等）
+- 配套网站 susan.net.cn 提供题库与项目源码
 
 ## 适用场景
 
-- 准备 Java 后端面试，按系列刷题复习
-- 想通过实战项目补充简历项目经验
-- 学习 Java 生态中 AI 框架与 Agent 开发的入门文章
+- 准备 Java 后端面试，按专题刷八股文
+- 想找带 AI Agent 的 Java 项目充实简历
+- 按学习路线系统补齐高并发与分布式知识
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Java面试八股文与企业级项目实战（持续更新）
 > L3: Java 后端面试题与项目实战合集：覆盖 Java 基础、JVM、并发编程、Spring、
 > L30: ## AI相关
-> L356: ## 🔥项目实战
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b4d899395ce6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cf6f9e41f869` · [字段定义](../../DATASET.md)*

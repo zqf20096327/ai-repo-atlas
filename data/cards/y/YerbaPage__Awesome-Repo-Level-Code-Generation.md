@@ -1,10 +1,10 @@
 # YerbaPage/Awesome-Repo-Level-Code-Generation
 
-⭐ 341 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation) · 个人维护
+⭐ 341 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation) · 个人维护 · 中文 README
 
-**面向 AI4SE 研究者的仓库级代码生成论文清单**
+**面向 AI 研究者的仓库级代码生成论文策展清单**
 
-由 SJTU 研究者维护的策展清单（curated list），收录仓库级代码生成与 Issue Resolution 方向的研究论文及资源，按 Issue Resolution、Code Completion 等类别组织，条目标注发表会议/arXiv 时间并提供论文与代码仓库链接，接受社区 pull request 贡献。清单本身不包含可运行代码或工具，属于文献导航资源，适用于跟踪 SWE-agent、程序修复、代码补全等研究的进展。
+由上海交通大学研究者（Yuling Shi、Xiaodong Gu）维护的论文清单，收录仓库级代码生成与 issue 解决方向的研究论文与资源，按 Repo-Level Issue Resolution 与 Repo-Level Code Completion 两大板块组织，每条含会议/年份/发表渠道标注，部分条目附开源仓库链接，接受社区 PR 贡献。仅以 Markdown 清单形式提供，无代码安装或运行内容。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 收录仓库级代码生成与 Issue Resolution 方向研究论文
-- 按 Issue Resolution、Code Completion 等类别组织条目
-- 条目附论文与代码仓库链接，标注会议/arXiv 时间
-- 接受社区 pull request 补充
+- 按 issue 解决与代码补全两大主题组织的论文清单
+- 条目标注会议/年份（NeurIPS、ICSE、ASE、arXiv 等）与论文/仓库链接
+- 接受社区 pull request 持续补充
 
 ## 适用场景
 
-- 查找仓库级代码生成方向的论文入口
-- 跟踪 SWE-agent 与自动程序修复研究进展
-- 为 AI4SE 综述或课题调研收集文献
+- 做仓库级代码生成方向研究时检索相关论文
+- 查找 SWE agent 相关工作的开源实现仓库
+- 了解代码生成/issue 解决领域的研究脉络
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: 🌟 A curated list of awesome repository-level code generation research papers and resources. If you want to contribut
 > L9: ## 💥 Repo-Level Issue Resolution
+> L89: ## 🤖 Repo-Level Code Completion
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `2c04c8c6c49f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a16fe15edcf9` · [字段定义](../../DATASET.md)*

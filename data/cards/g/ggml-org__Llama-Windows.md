@@ -2,9 +2,9 @@
 
 ⭐ 720 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ggml-org/Llama-Windows) · [官网](https://llama.app) · 组织维护
 
-**Windows 11 托盘应用：一键在本地运行 llama.cpp 模型**
+**Windows 系统托盘一键运行本地 LLM 的桌面客户端**
 
-Llama 是一个 Windows 11 系统托盘应用，用于本地运行 llama.cpp 模型，是 Llama for Mac 的 WinUI 3 移植版。它管理一个 llama-server 进程并通过其 REST API 通信；可复用已有的 llama.exe，也可自动下载；支持从 Hugging Face Hub 一键下载推荐模型，模型存于标准 HF 缓存目录。提供按内存上限的多模型驻留与 LRU 淘汰、每模型上下文长度选择与 llama.cpp 参数覆盖文件，以及任意应用中按 Alt+Space 呼出的 WebUI 对话浮层。无遥测，推理完全本地。安装包为 x64+ARM64 的 msixbundle，源码构建需 .NET 10 SDK。
+面向 Windows 11 用户的本地 LLM 客户端，是 Llama for Mac 的 WinUI 3 移植。从系统托盘浏览推荐模型并从 Hugging Face Hub 下载 GGUF 模型，自动获取或复用 llama.cpp 的 llama.exe，通过本地 llama serve 进程与 REST API 交互；支持多模型驻留内存并按 LRU 自动卸载，预留 1 GiB 内存余量。提供 Alt+Space 呼出的 Spotlight 式聊天浮层、基于 GGUF 元数据的上下文长度/内存估算、INI 文件逐模型覆盖 llama.cpp 参数，无遥测，推理全部本地进行。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@ Llama 是一个 Windows 11 系统托盘应用，用于本地运行 llama.cpp 模
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 管理 llama-server 进程并通过 REST API 通信
-- 一键从 Hugging Face Hub 下载模型，模型存于标准 HF 缓存
-- 按内存上限多模型驻留，LRU 淘汰，无单模型数量上限
-- Alt+Space 全局呼出 WebUI 对话浮层，支持每模型 llama.cpp 参数覆盖
+- 托盘图标 + Alt+Spotlight 浮层的一键本地模型聊天
+- 管理本地 llama serve 进程，多模型驻留并按 LRU 自动卸载
+- 按 GGUF 元数据估算各上下文选项的内存占用
+- INI 文件逐模型覆盖 llama.cpp 高级参数，未知参数自动回退并警告
 
 ## 适用场景
 
-- 在 Windows 上零配置本地运行 llama.cpp 模型
-- 从任意应用快速唤出对话窗口与本地模型交流
-- 同时加载多个模型并自动按内存调度
+- 在 Windows 上不写命令行就能下载并本地运行 GGUF 模型
+- 在任意应用中按快捷键呼出浮层与本地模型对话
+- 按机器内存容量精细调各模型的上下文长度
 
 ## 场景标签
 
-`推理引擎` `AI 助手` · 领域:对话与助手
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **Local LLMs, one click away — right from your Windows system tray.**
-> L31: Llama manages a `llama serve` process and talks to it over its REST API. Your models stay in the standard Hugging F
+> L5: Llama runs llama.cpp models locally on Windows 11. It's a WinUI 3 port of Llama for Mac.
+> L21: 1. Click the Llama tray icon to open its borderless, Mica-backed flyout. Llama uses a compatible `llama.exe` if it 
+> L37: Llama manages a local `llama serve` process and talks to it through its REST API. By default, the server can keep m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `78ecc39e10e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d684b03bbeb6` · [字段定义](../../DATASET.md)*

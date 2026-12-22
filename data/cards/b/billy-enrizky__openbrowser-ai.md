@@ -2,15 +2,15 @@
 
 ⭐ 457 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/billy-enrizky/openbrowser-ai) · [官网](https://docs.openbrowser.me/) · 个人维护
 
-**面向开发者的 LLM 驱动浏览器自动化框架**
+**开发者的 AI 浏览器自动化框架：LLM 写 Python 代码驱动 Chrome**
 
-基于 CDP 直连与 CodeAgent 架构的浏览器自动化框架：LLM 在持久命名空间中编写并执行 Python 代码，完成网页导航、交互与信息抽取。支持 15 家 LLM 提供商、MCP 服务器接入 Claude Desktop/Claude Code 等 AI 助手、批量抓取、工作流录制与视频导出、CAPTCHA 检测与可选人机交接求解。提供 CLI 守护进程与插件系统；托管云端版（Cookie 保存、定时任务）需加入等待名单。
+基于 CDP（Chrome DevTools Protocol）直连与 CodeAgent 架构的浏览器自动化框架：LLM 在持久化命名空间中编写并执行 Python 代码，自主完成页面导航、交互与信息提取。功能覆盖原生网页搜索、截图视觉理解、CAPTCHA 检测与交接（本地 interactive 点击或 2Captcha/CapSolver 远程求解）、CLI 守护进程与批量抓取、会话录制回放（可导出 Jupyter notebook）、视频录制、插件系统（8 个引导技能），并提供 MCP Server 供 Claude Desktop/Claude Code 等 AI 助手接入。安装脚本要求 Python 3.12+，通过 uv/pipx/pip 完成；托管云版（cookie 保存、定时任务）需加入 waitlist。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CodeAgent 架构：LLM 编写 Python 代码在持久命名空间执行
-- 15 家 LLM 提供商接入，含本地 Ollama 与 AWS Bedrock
-- MCP Server 支持Claude Desktop/Claude Code/Codex 等客户端
-- CAPTCHA 本地检测与可选交互式点击/音频求解（2Captcha/CapSolver）
+- CodeAgent 架构：LLM 在持久化 Python 命名空间写代码操作浏览器
+- 接入 15 家 LLM 提供商（OpenAI、Anthropic、Ollama、DeepSeek 等）
+- CAPTCHA 检测、等待与求解（本地无 key 或 2Captcha/CapSolver）
+- MCP Server 支持 Claude Desktop/Claude Code/Codex 等 AI 助手接入
 
 ## 适用场景
 
 - 自动抓取电商商品信息等网页数据
 - 自动填写表单、预订机票等重复性网页操作
-- 通过 MCP 把浏览器自动化接入 AI 助手工作流
-- 录制并导出浏览器会话为 Jupyter 笔记本或爬虫代码
+- 把浏览器自动化能力通过 MCP 接入自己的 AI 助手
+- 录制并回放浏览器工作流，导出为 notebook 或爬虫代码
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L38: OpenBrowser is a framework for intelligent browser automation. The framework combines direct CDP communication with
+> L48: - **CodeAgent Architecture** - LLM writes Python code in a persistent Jupyter-like namespace for browser automation
 > L52: - **15 LLM Providers** - OpenAI, Anthropic, Google, Groq, AWS Bedrock, Azure, Ollama, DeepSeek, Cerebras, OpenRoute
-> L53: - **MCP Server** - Model Context Protocol for Claude Desktop, Claude Code, Codex, OpenCode, and other AI assistants
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `218ebe00bfe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `43dd5e80bfcf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 695 · Python · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/life-sciences) · 组织维护
 
-**面向生命科学研究者的 Claude Code 技能插件市场清单**
+**为生命科学研究者提供 Claude Code 技能插件市场**
 
-Anthropic 维护的 Claude Code Marketplace 仓库，为生命科学研究提供领域技能（skills）：临床试验方案生成、科研选题方法论、临床试验结果概率预测、从头设计蛋白结合剂的独立复检与可开发性评估。技能以插件形式通过 /plugin marketplace add 命令安装。仓库已重新聚焦于技能，不再承载 MCP connector 插件，部分技能已移除，早期版本保留在 git 历史中。
+Anthropic 维护的生命科学技能市场仓库，长期托管 marketplace.json 清单，为 Claude Code 提供面向生命科学研究的领域技能插件。用户通过 /plugin marketplace add 命令接入后可安装技能，包括临床试验方案生成、科学选题框架（基于 Cell 2024 方法论）、临床试验达标概率预测与从头设计蛋白结合剂的计算验证。仓库已重新聚焦于技能，不再携带 MCP 连接器插件，部分技能已被移除。
 
 ## 筛选速览
 
@@ -20,21 +20,19 @@ Anthropic 维护的 Claude Code Marketplace 仓库，为生命科学研究提供
 
 ## 能力要点
 
-- 提供 4 个生命科学技能：临床方案生成、科研选题、试验预测、蛋白结合剂验证
-- 通过 /plugin marketplace add 一条命令接入 Claude Code
-- 技能基于已发表方法论（如 Cell 2024 选题框架）
-- README 声明长期只托管 marketplace.json，不承载 MCP 服务器
+- 通过 /plugin marketplace add 接入 Claude Code 插件市场
+- 4 个生命科学领域技能：临床试验方案、选题框架、试验预测、蛋白结合剂验证
+- 仓库长期仅托管 marketplace.json，不含 MCP 服务器
 
 ## 适用场景
 
-- 为医疗器械或药物生成符合 FDA/NIH 要求的临床试验方案
-- 评估在研项目的风险与可行性，做科研战略规划
-- 估计已注册临床试验达成目标的概率并获取引用报告
-- 对从头设计的蛋白结合剂做独立复预测与开发性画像
+- 生成符合 FDA/NIH 规范的临床试验方案文档
+- 对注册临床试验的达标概率进行估算并获取引用报告
+- 验证从头设计的蛋白结合剂并输出计算预测档案
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d70fff9b6537` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cfc03658c8fd` · [字段定义](../../DATASET.md)*

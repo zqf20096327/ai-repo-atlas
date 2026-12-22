@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 432 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护
+⭐ 432 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**为开发者提供的 Rust 编码 agent 运行时与终端 CLI**
+**给开发者的 Rust 编码 agent 运行时与终端 CLI**
 
-library-first 的 Rust 编码 agent 运行时，包含 11 个可组合 crate：provider 适配器、崩溃可恢复的持久 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI；同一实现可作为嵌入式 SDK 或独立 CLI 使用。起源于 Pi TypeScript SDK 的 Rust 重写，会话以 JSONL 持久化、崩溃后可从最后提交帧恢复，支持 OpenAI/Anthropic 兼容网关与 compat 标志。提供预编译二进制、npm、crates.io、brew/scoop 等安装途径。
+以 Rust 编写的 library-first 编码 agent 运行时，附带基于其构建的终端 agent；由十一个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的持久 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可作为嵌入式 SDK 或可直接运行的 `rpi` 命令使用。会话以 JSONL 持久化并在崩溃后从最近提交帧恢复；项目始于 Pi TypeScript SDK 的 Rust 重实现，并包含自己的 Rust 插件 ABI 与执行基础设施。提供预编译二进制、npm、crates.io、Homebrew/Scoop 及源码等多种安装途径。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ library-first 的 Rust 编码 agent 运行时，包含 11 个可组合 crate：p
 
 ## 能力要点
 
-- 11 个 crate 的 library-first 架构，同一代码可作 SDK、CLI 或插件
-- JSONL 会话持久化，崩溃后从最后提交帧恢复
-- 兼容 OpenAI/Anthropic 网关，支持 compat 标志（thinkingFormat 等）
-- 插件 ABI：工具与 provider 可一次构建、全局加载
+- 十一个 crate 的单向依赖分层：provider 适配、agent 循环、运行时、TUI、插件 ABI
+- 崩溃可恢复的持久会话（JSONL），从最近提交帧恢复
+- 三种使用方式：终端编码 agent、进程内嵌入式 SDK、扩展所有会话的 cdylib 插件
+- faux provider 支持无 API key、无网络的确定性离线运行与测试
 
 ## 适用场景
 
-- 在终端运行编码 agent 读写项目并执行测试
-- 在自己的 Rust 进程内嵌入 agent 循环做二次开发
-- 编写扩展所有会话的工具或 provider 插件
+- 在终端里以 TUI 或 console 方式运行编码 agent 读写项目文件
+- 在自己的 Rust 进程中嵌入一个可扩展工具与 provider 的 agent
+- 开发编译为插件的工具或 provider，供所有 rpi 会话加载
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
+> L18: agent built on top of it. Eleven composable crates span provider adapters, a
 > L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
-> L185: Sessions persist as JSONL and survive a crash mid-run; `rpi` resumes from the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bcb9df5b8f15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ef659e02e3b4` · [字段定义](../../DATASET.md)*

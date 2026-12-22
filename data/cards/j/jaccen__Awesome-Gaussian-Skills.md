@@ -2,9 +2,9 @@
 
 ⭐ 246 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
-**面向 AI agent 的 3DGS 研究方法目录与技能包（1292 条）**
+**面向 3DGS 研究者的方法目录与 AI agent 技能包**
 
-以 arXiv 核验方式收录 1292 个 3D Gaussian Splatting 方法，按 26 类组织，每周通过官方 arXiv API 走采集-裁定-核验流水线增补条目。以 SKILL.md 技能文件（18 个，分 3 个插件）、34 工具的 MCP server（stdio，Node）和交互式方法浏览器三种载体提供，配套一本围绕 3DGS 的空间与具身智能开源电子书。知识库已在上海完成数据产品知识产权登记。定位是让 AI agent 直接消费这份论文目录，用户为 3DGS 研究者与工程师。
+3D Gaussian Splatting 研究目录：收录 1356 条 arXiv 核验方法、26 个类别，提供可搜索的交互式方法浏览器、18 个 agent 技能（SKILL.md）、34 工具的 MCP server，以及一本围绕 3DGS 展开的《空间与具身智能》开源电子书。面向 3DGS 研究者与工程师，通过 Claude Code/OpenClaw 插件、DSH 插件或任意 MCP 客户端挂载，让 agent 读取方法库做方法对比、bug 模式检测、实验设计与论文写作辅助。知识库已在上海市数据知识产权登记。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 1292 个经 arXiv API 逐条核验的方法条目，26 类组织，每周增量更新
-- 18 个 SKILL.md 技能以 3 个插件分发，覆盖研究、工程、领域三类
-- MCP server 暴露 34 个工具（21 核心 + 13 实验性），stdio 传输
-- 配套 13 章开源电子书，章节回链方法表与技能
+- 1356 条经 arXiv API 逐条核验的方法条目，26 类组织，每周增量入库
+- 18 个 agent 技能（3 个插件）与 34 工具 MCP server（21 核心 + 13 实验性）
+- 104 个已知 bug 模式检测与按会议定制的实验计划生成
+- 配套开源电子书《Spatial & Embodied Intelligence》13 章，章节锚定库内方法
 
 ## 适用场景
 
-- 让 Claude Code 类 agent 帮我对比、检索 3DGS 方法并设计实验
-- 查 3DGS 论文时用交互浏览器按类别和引用数筛选
-- 按书中章节边学 3DGS 边跑对应的工程技能与 MCP 工具
+- 用 agent 对比 3DGS 各方法的渲染公式与实验设置
+- 投稿前检测代码中的已知 bug 模式
+- 从 NeRF 迁移到 3DGS 时按步骤指南操作
+- 系统了解空间智能与具身智能的技术脉络
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L34: Other awesome lists give you paper titles. **We give you paper titles + an AI toolkit that makes you faster.** The 
 > L70: This repo ships as both **AI agent skills** and an **MCP server**, so it works across agent runtimes and MCP client
-> L132: ### Release snapshot (Nov 15, 2026): **v0.9.15 — Weekly arXiv Ingest + Full-Library Audit: 19 New Methods (1066 → 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `0abf6d66665b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f2c9bd7a50a4` · [字段定义](../../DATASET.md)*

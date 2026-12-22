@@ -2,9 +2,9 @@
 
 ⭐ 158 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
-**确定性校验引擎：核验 AI 回答的数字、日期与字段并留存签名证据**
+**面向 AI 回答的确定性校验引擎：核对数字、日期与结构化字段**
 
-以 Rust 引擎实现的确定性校验层：将 LLM 回答中的数值计算、日期与结构化字段与可信来源比对，输出 PASS/REVIEW/FAIL 三态判定，并对每条记录签名、按链式哈希存储（JSONL/S3 Object Lock/Azure Blob）。基础包本地运行，无需模型、API key 或额外依赖；可与 LLM-as-judge 策略共存（FAIL 时阻止调用 judge），支持 Langfuse、OpenTelemetry/Grafana、MCP（Claude Code/Codex/Cursor/VS Code）及 OpenClaw 技能集成。字段语法仅覆盖部分英文与西班牙文表述。
+以 Rust 引擎实现的确定性验证库：将 AI 回答中的数字、计算、日期与结构化字段对照来源记录核对，输出 PASS/REVIEW/FAIL 判定与签名记录，供 AI 治理与审计留存。不依赖第二个 LLM，基础包本地运行无需模型、API key 或额外 Python 依赖；可配 judge 策略让精确检查先行、FAIL 即拦截 judge 调用。通过 Langfuse、OpenTelemetry/Grafana 观测，暴露 MCP 只读工具，并提供 ClawHub 技能。字段语法覆盖有限的英文与西班牙语表达。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 确定性精确检查优先，无需第二个 LLM 作为 judge
-- 签名记录链式存储：JSONL、S3 Object Lock、Azure Blob 三种 sink
-- 四类公共数据集基准（SEC/Jira/NYC 311/FinQA），中位延迟 0.1–0.26 ms
-- MCP 服务器提供 5 个只读工具，支持主流编码客户端接入
+- 确定性核对，无第二个 LLM，输出 PASS/REVIEW/FAIL 与签名记录
+- judge 策略：精确检查先行，FAIL 阻止调用 judge
+- 批处理一次核对 1–32 条草稿，JSONL sink 存储签名记录
+- 集成 Langfuse、OpenTelemetry/Grafana，并提供 MCP 五个只读工具
 
 ## 适用场景
 
-- AI 助手输出财务数字前先核验是否与台账一致
-- 满足 EU AI Act 等治理要求时留存签名审计证据
-- 已有 LLM-as-judge 流程中用精确检查先行过滤，降低 judge 调用
-- 在 Langfuse/Grafana 中监控回答的 FAIL 率并配置告警
+- 上线前校验智能体回答中的数字与来源记录是否一致
+- 在 LLM 评测流水线中先做精确检查以减少 judge 调用
+- 为 AI 治理合规留存带签名的判定证据
+- 通过 Grafana 指标与告警监控回答失败率
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L12:  Check figures, calculations, dates and structured fields against sources. No second LLM. Apply your policy and kee
-> L20:  Deterministic
-> L191: - **Metrics:** `groundlens_decisions_total{decision, policy}`, `groundlens_reasons_total{reason, decision, policy}
+> L54: Python 3.10 or later. The base package runs locally without a model, API key or additional Python dependencies.
+> L178:  Trace decisions and evidence · <code>pip install "groundlens[langfuse]"</code>
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `17165e5affc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `541861b1c046` · [字段定义](../../DATASET.md)*

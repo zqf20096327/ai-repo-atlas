@@ -2,9 +2,9 @@
 
 ⭐ 195 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openai/fence) · 组织维护
 
-**GitHub Action：过滤 CI runner 出站流量并锁定运行环境**
+**GitHub Action：CI 出口过滤与 runner 锁定**
 
-Fence 是一个 GitHub Action，用于 GitHub 托管 Linux runner 的出站流量过滤与运行环境锁定。默认阻断未允许的出站连接、关闭免密 sudo 与 Docker 访问，并在 job summary 与日志中输出网络活动报告；支持 audit 模式先观察再生成 allowlist。支持 ubuntu-24.04/26.04 托管 x64 runner，仅限经审核的 Azure/AWS 主机，明确声明自身不是完整沙箱。通过在 workflow 中以 commit SHA 固定引用使用。
+以 GitHub Action 形式提供的出口过滤与 runner 锁定工具，用作 Linux 托管 job 的第一个步骤。默认阻止未在 allowlist 中的出站连接、关闭免密 sudo 与 Docker 访问，并在 job summary 与日志中输出网络活动报告。支持 audit 模式预演拦截结果以生成 allowlist，支持 IPv6、自定义端口、TCP/UDP、CIDR 与主机名通配符（上限 64 条）。仅支持 GitHub 托管的 Ubuntu x64 runner（Azure/AWS 主机），GCP 不支持；容器保留策略会降低隔离性。项目自述处于早期活跃开发阶段。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@ Fence 是一个 GitHub Action，用于 GitHub 托管 Linux runner 的出站流�
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 默认阻断出站连接、关闭免密 sudo 与 Docker 访问
-- audit 模式先观察网络活动并生成 allowlist 建议
-- 支持 IPv6、自定义端口、TCP/UDP、CIDR 与主机名通配符（最多 64 条）
-- job 结束后输出网络活动表与 FENCE_REPORT_JSON 报告
+- 默认阻止未授权出站连接并关闭 sudo/Docker 访问
+- audit 模式预演拦截并给出 allowlist 建议
+- allowlist 支持 IPv6/端口/TCP/UDP/CIDR/主机名通配符
+- job 结束输出网络活动表与 FENCE_REPORT_JSON
 
 ## 适用场景
 
-- 在 GitHub Actions CI 中限制工作流的出站网络访问
-- 先以 audit 模式观察 job 所需网络端点，再切换到 block 模式
-- 降低构建流程中被后续步骤外传数据的风险
+- 为 GitHub Actions CI 工作流收紧出站网络
+- 排查工作流实际需要的网络目标并生成 allowlist
+- 降低供应链攻击中后继步骤外传数据的可能
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发工具/安全
 
 ## 证据(README 行号)
 
 > L12: A GitHub Action for egress filtering and runner lockdown.
-> L18: Add Fence as the first step in a GitHub-hosted Linux job:
+> L31: - Blocks outbound connections unless the hosted runner needs them or you allow them.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `55b1e65e3673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6903f40f5cf4` · [字段定义](../../DATASET.md)*

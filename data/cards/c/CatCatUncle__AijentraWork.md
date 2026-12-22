@@ -1,10 +1,10 @@
 # CatCatUncle/AijentraWork
 
-⭐ 472 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 组织维护 · 中文 README
+⭐ 472 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
 
-**本地 AI 办公智能体，交付可编辑的 PPT/Word/Excel**
+**本地 AI 办公智能体：一句话生成可编辑的 PPT/Word/Excel**
 
-桌面版与服务端形态的 AI 办公智能体：接收一句自然语言任务后自行规划、调用工具并验收，交付 PPTX/DOCX/XLSX/HTML 等真实文件而非聊天回复。个人可下载 Mac/Windows 安装包直接使用；企业提供多租户、席位与私有化部署（Docker+HTTPS）。模型可接云 API（DeepSeek/通义/智谱/Kimi/OpenRouter/Ollama 等）或本机 Claude Code/Codex CLI；技能以 Markdown 文件形式挂载，内置命令审批、沙箱、四档权限与审计日志。许可为 PolyForm Noncommercial，商用需单独购买授权。
+桌面端/CLI/服务端一体的本地 AI 办公智能体：用户输入一句任务，应用自行规划、调用工具并验收，交付 PPTX/DOCX/XLSX/HTML 等真实文件而非聊天回复。通过「设置→模型」接入云 API（OpenAI/Anthropic/DeepSeek/通义/智谱/Kimi/火山方舟/OpenRouter/Ollama 预设），或直接把本机已装的 Claude Code/Codex 当执行引擎；技能以 Markdown 文件放入 skills/ 目录即生效。支持多任务并行、定时任务、IM 通知、无限画布创作、多人私有化部署。PolyForm Noncommercial 许可，个人非商用免费，企业商用需购买授权。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一句话任务直接产出可编辑的 PPTX/DOCX/XLSX/HTML 文件
-- 支持云 API、Ollama 本地模型及本机 Claude Code/Codex 作执行引擎
-- 技能通过 skills/<名字>/skill.md 纯 Markdown 挂载，存盘即生效
-- Docker 一键部署多租户服务端，含审批、沙箱与审计日志
+- 交付可编辑的 PPT/Word/Excel/网页文件，支持在成果面板核对磁盘文件
+- 技能以 skills/<名字>/skill.md 存放即生效，不改代码不重启
+- 模型可在多个云服务商预设间切换，也可用本机 Claude Code/Codex 作为引擎
+- 支持 Docker 自动 HTTPS 部署，多租户、席位、额度与权限管理
 
 ## 适用场景
 
-- 把会议纪要、表格数据整理成能继续编辑的汇报 PPT/Word
-- 定时抓取新闻或天气生成晨报并推送到飞书
-- 企业内网私有化部署，团队成员带账号协同跑办公任务
-- 给 DeepSeek 等模型配一个能交付文件的 agent 外壳
+- 用一句任务把 Excel 数据做成复盘 PPT 并局部修改
+- 定时抓取新闻生成晨报并推送到飞书
+- 图片/视频/短剧创作的无限画布工作流
+- 企业私有化部署给团队多人使用办公智能体
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: 读项目资料、整理表格、写周报，交付能继续编辑的 PPT、Word 和 Excel。
-> L104:  一句话进去，Aijentra Work 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
-> L293: > **公司自用、为客户部署，还是集成到 SaaS？** 商业许可按使用方式约定。个人非商用、学校与公益机构等许可用途免费。企业未投入实际业务时可免费评估最长 30 天；一旦正式使用，即使只在内网，也需商业授权。
+> L106:  一句话进去，Aijentra Work 自己规划、动手、验收，出来的是 PPTX / DOCX / XLSX / HTML 文件
+> L119: DeepSeek / 通义 / 智谱 / Kimi / OpenRouter / Ollama 界面点一下就切；本机装了 Claude Code / Codex 的，一键拿它当发动机，不用另买 token。配置与成果文件留在本机
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `538af4f40cd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6439fce2b963` · [字段定义](../../DATASET.md)*

@@ -1,1 +1,79 @@
-{"fn": "AGS26/basalt-manager", "sha": "a1da48ca6e4b", "source": "readme", "identity": {"one_liner": "为 Basalt 本地 LLM 服务器提供桌面安装、模型下载与调参聊天", "review": "非官方的 Basalt 本地推理服务器桌面管理器（Rust + egui，Windows/Linux）：一键安装 Basalt 并自动准备 Python/CUDA，从 Hugging Face 下载与显存匹配的模型，依据硬件自动推算或实测最优启动参数（drafter × KV cache 组合对比），并提供聊天窗口：支持思考控制、文档（图片/PDF/Office）、工作区文件夹内文件的读取与受控写入、Git 状态查看、上下文摘要续接与导出导入。内存占用约 35 MB，无管理员权限，全部文件置于单一文件夹，可自行更新与回退版本。", "highlights": ["一键安装 Basalt 并自动配置 Python/CUDA 与模型", "按显存推荐可运行的模型并说明理由", "实测各参数组合的生成速度（约 5 分钟可取消）", "工作区聊天：模型可列/搜/读文件并写入，改动可撤销"], "use_cases": ["不想用命令行或浏览器在本机跑本地大模型", "为 RTX 50 系显卡找到跑得动的模型和最快参数", "让模型在指定文件夹里读写文件并对照差异"]}, "filters": {"ai_role": "ai-native", "license_risk": "viral", "deploy": "desktop", "model_dep": null, "hardware": null, "install_friction": "high", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["本地LLM", "桌面客户端", "模型管理", "推理参数调优"], "domain": "LLM 基础设施/本地推理管理", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "mid", "evidence": ["L3: An unofficial, lightweight desktop app for the Basalt local inference server.", "L4: Install it, get a model that fits your computer, find its fastest settings and chat with it. No terminal, no browser.", "L15: - **Installs Basalt from scratch.** It checks whether your computer can run it, suggests a model and leaves Basalt runni", "L21: - **Finds good settings for you.** *Automatic settings* works them out from your hardware; *Test* measures them. More"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-22", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "AGS26/basalt-manager",
+ "sha": "a1da48ca6e4b",
+ "source": "readme",
+ "identity": {
+  "one_liner": "为 Basalt 本地 LLM 服务器提供桌面安装、模型下载与调参聊天",
+  "review": "非官方的 Basalt 本地推理服务器桌面管理器（Rust + egui，Windows/Linux）：一键安装 Basalt 并自动准备 Python/CUDA，从 Hugging Face 下载与显存匹配的模型，依据硬件自动推算或实测最优启动参数（drafter × KV cache 组合对比），并提供聊天窗口：支持思考控制、文档（图片/PDF/Office）、工作区文件夹内文件的读取与受控写入、Git 状态查看、上下文摘要续接与导出导入。内存占用约 35 MB，无管理员权限，全部文件置于单一文件夹，可自行更新与回退版本。",
+  "highlights": [
+   "一键安装 Basalt 并自动配置 Python/CUDA 与模型",
+   "按显存推荐可运行的模型并说明理由",
+   "实测各参数组合的生成速度（约 5 分钟可取消）",
+   "工作区聊天：模型可列/搜/读文件并写入，改动可撤销"
+  ],
+  "use_cases": [
+   "不想用命令行或浏览器在本机跑本地大模型",
+   "为 RTX 50 系显卡找到跑得动的模型和最快参数",
+   "让模型在指定文件夹里读写文件并对照差异"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "viral",
+  "deploy": "desktop",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "high",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "本地LLM",
+   "桌面客户端",
+   "模型管理",
+   "推理参数调优"
+  ],
+  "domain": "对话与助手",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "ai-assistant",
+   "document-qa"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "mid",
+  "evidence": [
+   "L3: An unofficial, lightweight desktop app for the Basalt local inference server.",
+   "L4: Install it, get a model that fits your computer, find its fastest settings and chat with it. No terminal, no browser.",
+   "L15: - **Installs Basalt from scratch.** It checks whether your computer can run it, suggests a model and leaves Basalt runni",
+   "L21: - **Finds good settings for you.** *Automatic settings* works them out from your hardware; *Test* measures them. More"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-22",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

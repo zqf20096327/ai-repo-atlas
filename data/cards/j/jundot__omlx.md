@@ -2,9 +2,9 @@
 
 ⭐ 26,098 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
 
-**给 Mac 用户的菜单栏管理 LLM 本地推理服务器**
+**macOS 菜单栏管理的 Apple Silicon 本地 LLM 推理服务器**
 
-运行于 Apple Silicon 的本地 LLM 推理服务器，通过 macOS 菜单栏应用或 CLI 管理。提供连续批处理、热内存/SSD 两级 KV 缓存、多模型共驻（LRU 驱逐、固定、TTL）、/v1 OpenAI 兼容 API、Web 管理面板（监控、内置聊天、基准测试、HuggingFace 模型下载）。支持文本 LLM、VLM、OCR、嵌入与重排模型；实验性支持多 Mac 流水线分布式推理。安装方式为 DMG 安装包、Homebrew 或源码构建，需 macOS 15+、Python 3.11-3.13。
+面向 Apple Silicon Mac 的本地 LLM 推理服务器，支持文本 LLM、VLM、OCR、embedding 与 reranker，暴露 OpenAI 兼容 API（localhost:8000/v1），并附内置聊天 UI 与管理面板。核心机制：连续批处理（基于 mlx-lm BatchGenerator）、热内存+冷 SSD 两级 KV 缓存（前缀共享、重启后可恢复）、多模型共载与 LRU 驱逐/固定/TTL 管理。提供 DMG 安装包（含自动更新与 CLI shim）、Homebrew 及源码安装；要求 macOS 15+、Python 3.11–3.13、M1–M5 芯片。源码构建支持跨 Mac 流水线分布式推理（实验性）。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 热内存 + SSD 两级 KV 缓存，跨请求与重启可复用
-- OpenAI 兼容 API（http://localhost:8000/v1）与 Web 管理面板
-- 同一服务器共载 LLM、VLM、嵌入与重排模型，支持固定/TTL/LRU 管理
-- 实验性多 Mac 流水线推理与 Prefill 加速器（helper 可为 NVIDIA Linux 机器）
+- OpenAI 兼容 API + 管理面板 Web UI（8 种界面语言，离线可用）
+- 热 RAM + 冷 SSD 两级 KV 缓存，前缀缓存跨请求/重启复用
+- 多模型共载：LRU 驱逐、模型固定、按模型 TTL、总内存上限
+- 一键集成 OpenClaw/Codex/Copilot CLI 等客户端，含模型目录注入
 
 ## 适用场景
 
-- 在 Mac 上本地运行开源模型供编码工具（如 Claude Code）调用
-- 用菜单栏/面板管理多个本地模型的加载与卸载
-- 为 VLM/OCR/嵌入/重排任务搭建统一的本地推理入口
-- 用两台 Mac 组合运行超出单机内存的模型
+- 在 Mac 上本地托管 LLM 供编码工具（如 Claude Code）调用
+- 菜单栏管理多个本地模型的加载、卸载与切换
+- 同一服务器同时服务 LLM、VLM、embedding 与 reranker
+- 多台 unequal-memory Mac 间拆分大模型做分布式推理（实验性）
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`OCR` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L4:  LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu ba
 > L94: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-comp
+> L57: Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5).
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `1c2c528b59d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd6391f53f1a` · [字段定义](../../DATASET.md)*

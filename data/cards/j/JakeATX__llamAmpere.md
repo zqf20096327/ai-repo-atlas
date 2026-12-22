@@ -2,9 +2,9 @@
 
 ⭐ 657 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
 
-**面向 RTX 30 系显卡优化性能的 llama.cpp 本地推理 fork**
+**面向 RTX 30 系显卡的 llama.cpp 定制分支，本地运行长上下文 LLM**
 
-llama.cpp mainline v1.0 的分支，针对 NVIDIA Ampere（sm_86）8-24+ GB 显卡调优：自定义 Ampere CUDA 内核、4-bit SJ-KVaRN KV 缓存（长对话显存约省 4 倍）、动态分层 KV 主机内存溢写、热专家内存上限加 SSD 直读、safetensors 目录加载、OpenAI 兼容服务器与 --preset 预设。README 提供 24 GB 双卡与 8/10/12/16 GB 消费级卡的 100K 上下文基准数据。以 Linux tar、Windows zip、Docker 镜像分发，需 RTX 30 系 GPU 与 NVIDIA 驱动 R550+。
+llama.cpp 主线 v1.0 的分支，针对 NVIDIA RTX 30 系（sm_86）8–24 GB 显存显卡调整：包含自定义 Ampere CUDA 内核、4 位 SJ-KVaRN KV 缓存、动态分层 KV 主机内存回退、SSD 流式专家加载、EXL3 权重加载与 MTP 投机解码等机制。通过 Releases 提供 Linux tar、Windows zip 与 Docker 镜像，内置 OpenAI 兼容 API 服务器与网页聊天界面，附多档量化模型下载清单与基准数据表。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ llama.cpp mainline v1.0 的分支，针对 NVIDIA Ampere（sm_86）8-24+ GB 显�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 面向 RTX 30 系（Ampere, sm_86）GPU 的自定义 CUDA 内核与 KV 缓存压缩
-- 4-bit SJ-KVaRN KV 缓存，8-12 GB 卡可运行 262K 上下文
-- 提供 Linux tar、Windows zip 与 Docker 镜像三种分发形态
-- 内置 OpenAI 兼容 API 服务器与 web UI，--preset 一键预设
+- 针对 RTX 30 系 sm_86 的自定义 CUDA 内核与 4 位 KV 缓存
+- 提供 Linux tar / Windows zip / Docker 镜像三种发布形式
+- 内置 OpenAI 兼容 API 服务器与浏览器聊天界面
+- 按显存档位（8–24 GB）提供 --preset 一键预设
 
 ## 适用场景
 
-- 在 RTX 30 系消费级显卡上本地运行长上下文 LLM 推理
-- 低显存（8-12 GB）配置下跑大上下文对话
-- 通过 OpenAI 兼容服务器向本地应用提供推理接口
+- 在消费级 RTX 30 系显卡上本地运行大上下文对话模型
+- 8–12 GB 显存配置下加载 26 万级上下文窗口
+- 通过 OpenAI 兼容接口在本地暴露 llama-server 服务
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ llama.cpp mainline v1.0 的分支，针对 NVIDIA Ampere（sm_86）8-24+ GB 显�
 
 ## 证据(README 行号)
 
-> L1: # llamAmpere
 > L3: **llamAmpere** is llama.cpp (mainline v1.0) tuned for **NVIDIA RTX 30-series (Ampere, `sm_86`)** GPUs from 8 GB to 2
 > L69: 1. Download the **Linux tar** (Ubuntu 22.04+), **Windows zip** (`llama-server.exe`, bundled CUDA 12.4 runtime), or 
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b781af3f8ab2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e745d1f89164` · [字段定义](../../DATASET.md)*

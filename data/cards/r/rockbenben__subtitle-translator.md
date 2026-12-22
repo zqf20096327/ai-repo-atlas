@@ -2,9 +2,9 @@
 
 ⭐ 1,231 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rockbenben/subtitle-translator) · [官网](https://tools.newzone.top/en/subtitle-translator) · 个人维护 · 中文 README
 
-**字幕批量翻译工具：整季字幕一次译完且时轴不动**
+**面向字幕用户：整季批量翻译 srt/ass/vtt 等字幕，时轴保持不变**
 
-面向有批量字幕翻译需求的用户，支持 .srt/.ass/.ssa/.vtt/.sbv/.lrc 六种格式，提供浏览器版、桌面版与 CLI 三种运行形态。关键机制是在本地剥离时间轴、逐行编号等结构信息，仅将台词文本发送给翻译引擎，译文回填后保持原时间轴；逐行缓存于 IndexedDB，中断后可续译。支持双语输出、术语表、逐行审校，以及 9 种传统机器翻译 API 和 28 个 LLM 提供商/网关；部分浏览器端被 CORS 拦截的提供商需经内置或自建中继。
+一个字幕批量翻译工具，支持 .srt/.ass/.vtt/.sbv/.lrc 六种格式，双语输出，130+ 源/目标语言。核心机制是把时间轴等格式信息在本地剥离、仅将台词文本发送给翻译引擎，译文行按原时间戳回填，时轴不会被改写。提供浏览器版（本地运行、无需账号）与 Windows/macOS/Linux 桌面应用，另有 `yarn cli` 无头命令行，复用同一套引擎、解析器与缓存。接入 9 个传统机翻 API 与 28 个 LLM 提供商/网关，带逐行校对、术语表、断点续翻（IndexedDB 行级缓存）等功能。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 本地剥离时间轴后再翻译，时间码不经模型、不被改写
-- 整季批量处理，每集约 1 秒，逐行缓存可断点续译
-- 六种字幕格式内容级识别，全部支持双语输出与 ASS 样式预设
-- 同一引擎提供 CLI（yarn cli），并额外支持 Markdown 与 JSON locale 文件
+- 时间轴本地剥离后重装回填，模型只接触台词文本
+- 六种字幕格式双语输出，保留 ASS 样式与 VTT 块结构
+- 28 个 LLM 提供商/网关加 9 个机翻 API，GTX/Edge 免配置默认
+- 行级缓存支持中断续翻，CLI 与 Web 共享配置导出 JSON
 
 ## 适用场景
 
-- 一次译完整季剧集字幕并保持时间轴不变
-- 生成原文/译文双语字幕并自定义 ASS 样式
-- 对整季字幕统一术语表保证译名一致
-- 在终端批量跑翻译任务并断点续跑
+- 一次导入整季剧集字幕批量翻译
+- 生成上下双语的双语字幕并自定义 ASS 样式
+- 用 CLI 在终端无头跑批量翻译任务
+- 为多目标语言一次产出多个译文字幕文件
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: Paste a subtitle file into a general-purpose translator and two things go wrong: the model rewrites your timecodes,
-> L63: Nine traditional machine-translation APIs, plus 28 LLM providers and gateways. GTX and Edge need no configuration a
-> L79: **Gateways**: OpenRouter, OpenCode Console, OpenCode Go, TokenHub (Tencent), Groq, Cerebras, SiliconFlow, Nvidia NI
+> L41: - **Timing never reaches the model** — timecodes, cue numbers, ASS headers and VTT cue IDs are stripped locally and
+> L66: Nine traditional machine-translation APIs, plus 28 LLM providers and gateways. GTX and Edge need no configuration a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `577ad7de6e9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4a142e486442` · [字段定义](../../DATASET.md)*

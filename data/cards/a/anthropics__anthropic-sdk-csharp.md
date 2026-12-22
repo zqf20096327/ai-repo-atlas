@@ -2,9 +2,9 @@
 
 ⭐ 352 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/anthropic-sdk-csharp) · 组织维护
 
-**C# 开发者接入 Claude API 的官方 SDK**
+**C# 官方 SDK，接入 Claude 语言模型 API**
 
-Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 Anthropic 分发，v10+ 起取代此前 tryAGI 社区版（旧包已迁移为 tryAGI.Anthropic，旧客户端需改引用以继续使用）。提供 Messages 等模型的类型化访问，文档在 platform.claude.com。要求 .NET Standard 2.0+，采用 Apache 2.0 许可，早期版本及此前的第三方贡献保留 MIT 许可。
+Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 Anthropic 分发，v10+ 起成为官方 SDK；此前的 3.X 及以下版本原为 tryAGI 社区版，社区版已迁移至 tryAGI.Anthropic 包名。要求 .NET Standard 2.0+，采用 Apache 2.0 许可（早期 MIT 版本保留原许可），文档位于 platform.claude.com。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@ Anthropic 官方 C# SDK，供 .NET 应用调用 Claude API。通过 NuGet 包 An
 
 ## 能力要点
 
-- 官方 SDK，v10+ 起为 Anthropic 官方 C# 包
-- NuGet 分发，dotnet add package 一条命令安装
-- 提供 Messages API 的类型化 C# 访问
-- 要求 .NET Standard 2.0+，兼容较广的 .NET 运行时
+- 官方 Claude API 的 C# SDK，NuGet 包名 Anthropic
+- v10+ 起官方化，旧社区版迁移至 tryAGI.Anthropic
+- 要求 .NET Standard 2.0+
+- Apache 2.0 许可（早期版本保留 MIT）
 
 ## 适用场景
 
-- 在 C#/.NET 应用中调用 Claude API 生成文本
-- 将旧版 tryAGI 社区 SDK 迁移到官方包
-- 为 .NET 服务端程序接入 Anthropic 模型能力
+- 在 C#/.NET 应用中集成 Claude API
+- 需要官方维护的 .NET 客户端访问模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/API 客户端
 
 ## 证据(README 行号)
 
+> L1: # Anthropic SDK for C#
 > L8: The Anthropic SDK for C# provides access to the Claude API from C# applications.
 > L6: > As of version 10+, the `Anthropic` package is now the official Anthropic SDK for C#. Package versions 3.X and belo
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4160a6b45a4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c6020c2acc2e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 180 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alfadur7/llm-wiki-newsroom) · [官网](https://alfadur7.github.io/llm-wiki-newsroom/) · 个人维护
 
-**多角色 agent 新闻室：把文档自动整理成互链 markdown 维基**
+**多智能体新闻编辑部框架：把文档转成自维护的交叉链接 Markdown wiki**
 
-基于 Claude Code 等 agent 的本地优先知识库系统：将文章、文档、PDF 放入 raw/ 目录后，由五个角色（Reporter/Columnist/Copy Editor/Desk/Editor-in-Chief）组成的"新闻室"读取、抽取实体概念与关系，产出互链 wiki——写页面的 agent 与审页面的角色分离，通过 Inner/Outer/Meta/Reground 四个循环与确定性 lint 双重门控维护质量；写作规则可经 meta loop 自我修订，已发布页面过期后回流重加工。输出为纯 markdown/Obsidian 兼容页面与交互式知识图谱，Python 工具本地运行、无需 API key。Claude Code 支持全部 9 个斜杠命令，Codex/Gemini CLI 仅基础工作流。
+以五个角色（Reporter/Columnist/Copy Editor/Desk/Editor-in-Chief）组织的多智能体知识生产线：将 raw/ 目录下的文章、PDF 等文档摄入为交叉引用的 wiki 页面，写作与评审由不同 agent 承担，发布前须同时通过确定性 lint 与六视角定性评审。含 meta loop（写作规则自我修订）、reground loop（已发布页面回流防过期）、交互式知识图谱与 Memex 式联想发现。本地运行、无 API key 依赖（Python 工具部分），Claude Code 为主要宿主 agent，Codex/Gemini CLI 仅支持基础流程。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五角色新闻室分工，写稿与审稿分离，lint+定性评审双门控
-- meta loop 让写作规则自我修订（含盲测 A/B 与操作员签字）
-- Reground 循环将过期页面回流为工厂输入
-- 纯 markdown/Obsidian 输出与交互式知识图谱浏览器
+- 写作者与评审者分离的双门发布机制（lint + 六视角评审）
+- Meta loop：重复错误自动转化为写作规则修订提案
+- 级联更新：新文档摄入时刷新引用同一实体的既有页面（约 10-15 页）
+- 交互式知识图谱与 Memex 式联想发现（/wiki-discover、/wiki-trail）
 
 ## 适用场景
 
-- 把收集的文章和 PDF 自动整理成互链可检索的知识库
-- 维护会随新文档自动更新关联页面的个人维基
-- 通过关联发现和时间线浏览跨文档的隐含联系
+- 把积累的文章和 PDF 整理成可检索的交叉引用知识库
+- 对 AI 生成的知识页面做独立评审与矛盾追踪
+- 为本地研究笔记构建关联探索与阅读轨迹
 
 ## 场景标签
 
-`多智能体` `知识库管理` `知识图谱` `文档解析` · 领域:Agent 开发
+`多智能体` `知识库管理` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **A multi-agent AI knowledge base run by a five-role "newsroom" — open-source, local-first, no vendor lock-in.** Dro
-> L21: **2. The factory is a newsroom running four loops.** The wiki is produced by five roles modeled on a newspaper staf
-> L27: |**Copy Editor**|rule-based Python checks — not an LLM at all|
+> L79: |**Claude Code** (primary)|`CLAUDE.md` + `.claude/commands/`|All 9 slash commands + advanced features (cascading up
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `36acd8c615e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1d034532bdd5` · [字段定义](../../DATASET.md)*

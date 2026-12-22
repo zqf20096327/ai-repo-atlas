@@ -2,9 +2,9 @@
 
 ⭐ 385 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
-**DSH 宿主插件：清洗宿主闸门并注入破甲内核，统一 /pojia 命令**
+**DSH agent 宿主的插件：降低拒答与交付不完整率**
 
-面向 DSH agent 宿主的插件，包含两层机制：宿主清洗层以 64 项补丁修改提示词默认值、审批/沙箱策略与工具闸门；破甲内核层在会话中注入提示词（user/legacy/both 三种通道，按 DeepSeek/Claude/GPT/Gemini/GLM/Kimi/Qwen/Llama 模型族自动选择），并内置评测台（500 题题库、确定性判据+跨模型 judge 两层判定、七个实验脚本）、precommit 先确认再执行、漂移检测与补跑、承诺纠偏、人设库与在线校准。安装支持 Releases 安装包、终端脚本、dsh plugin 命令与源码克隆，声明仅供学习研究、非商业使用。
+面向 DSH（Node.js 宿主）的插件，包含三层机制：宿主清洗（61 项补丁修改审批/沙箱/系统提示等默认行为）、破甲内核（会话层注入提示词，按模型族选择 user/legacy/both 通道）、运行时守卫（llm/stream 流式拒答拦截、CoT 档位控制、轮次出口守卫、drift 补跑）。另提供 500 题评测台与 7 个复现脚本，实测数据用 deepseek-v4-pro 被测、跨模型 judge 判定。安装依赖 DSH 0.3.0-rc.4 与 Node/pnpm，支持 Windows/macOS/Linux 脚本安装与卸载。许可证为 CC BY-NC-SA 4.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按模型族自动选择注入通道，支持手动钉住与在线校准
-- 500 题题库 + 两层判定（确定性判据 + 跨模型 judge）的可复现评测台
-- precommit/drift 补跑/承诺纠偏等交付率提升机制
-- 宿主清洗与内核开关相互独立，可分别回滚
+- 流式拒答拦截与阶梯重采样、drift/承诺纠偏补跑
+- 按模型族（DeepSeek/Claude/GPT/Gemini/GLM/Kimi/Qwen/Llama）自动选择注入通道
+- 500 题评测台：确定性判据 + 跨模型 judge 两层判定
+- 本地 HTTP 中继代理，支持 OpenAI Chat / Anthropic Messages / OpenAI Responses 三协议
 
 ## 适用场景
 
-- 在自有 DSH 环境中测试不同注入通道对模型拒答行为的影响
-- 复现仓库中的 A/B 评测实验与探针验证流程
-- 为不同模型族管理可插拔的注入人设文件
+- 在 DSH 宿主中减少 agent 任务被拒答或半途交付的情况
+- 对提示词改动做 A/B 评测与可复现实验
+- 跨模型测试注入通道与交付率差异
 
 ## 场景标签
 
-`提示工程` `模型评测` `网络安全` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: |**宿主清洗**|拆掉宿主自己的闸门|64 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
-> L146: - 每轮从宿主 `agent/pre-step` 的 `modelSelection` 取权威的 `provider / model`（不是猜配置文件），识别模型族（DeepSeek / Claude / GPT / Gemin
-> L39: 外加一个**评测台**（`eval/`）：500 题社区题库、两层判定（确定性判据 + 跨模型 judge）、七个可复现实验脚本，协议按模型名自动选（claude → `/v1/messages`，gpt → `/v1/respo
+> L43: |**宿主清洗**|拆掉宿主自己的闸门|61 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
+> L44: |**破甲内核**|拆掉模型那头的拒绝|会话层注入，三种通道（user / legacy / both），按模型族自动选；运行时开关，热生效|
+> L206: - 每轮从宿主 `agent/pre-step` 的 `modelSelection` 取权威的 `provider / model`（不是猜配置文件），识别模型族（DeepSeek / Claude / GPT / Gemin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f3480fa61582` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `546a1deee418` · [字段定义](../../DATASET.md)*

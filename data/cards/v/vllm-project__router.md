@@ -1,10 +1,10 @@
 # vllm-project/router
 
-⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vllm-project/router) · 组织维护
+⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vllm-project/router) · 组织维护 · 中文 README
 
-**为 vLLM 大规模部署提供请求路由与负载均衡的组件**
+**为 vLLM 大规模部署提供请求路由与负载均衡的路由器**
 
-面向 vLLM 大规模部署的请求转发系统，基于 Rust（Axum HTTP API）实现，提供多种负载均衡算法（round_robin、consistent_hash、cache_aware、kv_aware 等）、prefill/decode 分离路由、Kubernetes 服务发现、熔断器、重试、Prometheus 指标与请求 ID 追踪。支持 gRPC worker 后端与可选 WASM 中间件，面向 agent 工作负载提供调度选项。以 PyPI 包发布，也可从源码构建；本项目是 SGLang Model Gateway 的 fork。
+vLLM Router 是面向 vLLM 大规模部署的请求转发系统，以 Rust 实现并提供 Python 包（vllm-router）。核心机制包括六种负载均衡策略（round_robin、kv_aware、cache_aware、consistent_hash 等）、prefill/decode 分离路由、Kubernetes 服务发现与健康监测、熔断器与指数退避重试、Prometheus 指标端点及可鉴权的 Bearer token 校验；另支持 WASM 中间件插件与 gRPC worker 后端，面向 agent 工作负载提供 Program 调度选项。使用需 Rust/Cargo 工具链或直接从 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 6 种负载均衡策略，含会话亲和与 KV 缓存感知路由
-- prefill/decode 分离（P/D disaggregation）专用路由
-- Kubernetes 原生服务发现与健康监控，熔断器/重试/Prometheus 指标
-- gRPC worker 后端与可选 WASM OnRequest 中间件
+- 六种负载均衡策略，含 KV 感知与前缀缓存感知路由
+- prefill/decode 分离部署的专用路由
+- Kubernetes 原生服务发现、熔断器、重试与 Prometheus 指标
+- 可选 WASM OnRequest 中间件插件与 gRPC worker 后端
 
 ## 适用场景
 
-- 为多副本 vLLM 部署做请求分发与负载均衡
-- 在 K8s 集群中自动发现并管理推理 worker
-- 多轮对话场景按会话亲和复用 KV 缓存
-- prefill 与 decode 分离部署的流量编排
+- 为大规模 vLLM 推理集群做请求分发与负载均衡
+- 部署 prefill/decode 分离的推理架构
+- 在 Kubernetes 中自动发现并管理推理 worker
+- 为多轮对话或 agent 工作负载做会话亲和路由
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理服务路由
+ · 领域:LLM 基础设施/推理部署
 
 ## 证据(README 行号)
 
 > L5: A high-performance and light-weight request forwarding system for vLLM large scale deployments, providing advanced l
-> L9: - **Core Architecture**: Request routing framework and async processing patterns
 > L13: - **Service Discovery**: Kubernetes-native worker management and health monitoring
+> L15: - **gRPC workers**: Route to vLLM Rust Inference workers via `grpc://` URLs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `92423431fbe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c89067fc810e` · [字段定义](../../DATASET.md)*

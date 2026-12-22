@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 346 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护 · 中文 README
+⭐ 346 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 组织维护 · 中文 README
 
-**Jev/System One 生态证据分级自动索引清单：811 条，2 小时重建**
+**面向开发者的 Jev/System One 模型生态证据分级目录，每2小时重建**
 
-围绕 TypeSafe AI 的 System One 模型 Jev 维护的自动更新索引：每 2 小时由流水线采集、过滤并复检条目，当前收录 811 条，覆盖官方 SDK、社区客户端、MCP 工具、agent、应用与开源复现，提供 20 种语言界面。条目按四级证据分级（official/observed/inferred/unverified）标注核实程度，每类目按证据等级与星数重算推荐条目，并附 Jev 的接口形态、适用范围与已知局限说明。以 MIT 许可发布并配有在线站点。
+围绕 TypeSafe AI 的 System One 模型 Jev 构建的自动更新清单：收录 SDK、MCP 工具、agent、应用与开源复现等 790 个条目，覆盖 24 种实现语言，由仓库内流水线每 2 小时采集、过滤与复核。每个条目按证据等级（official/observed/inferred/unverified）标注验证程度，按类别组织并提供各类目榜首推荐。README 说明了 Jev 的接口形态（Choice/Score/Noul 原语、官方 endpoint）及其已知局限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每 2 小时自动重建索引，数字与时间戳来自数据源
-- 四级证据分级（official/observed/inferred/unverified）
-- 20 种语言界面，811 条条目
-- 每类目按证据等级与星数重算 Picks
+- 790 个条目、24 种实现语言，每 2 小时自动重建
+- 四档证据分级（official/observed/inferred/unverified）供过滤
+- 条目附星数、最近推送、首次收录时间等数据
+- 提供 20 种语言的 README 版本
 
 ## 适用场景
 
-- 查找接入 Jev / System One API 的 SDK 与客户端
-- 按证据等级筛选可信的生态项目
-- 跟踪 Jev 生态每日新增与热门项目
+- 查找接入 Jev / System One API 的官方与社区 SDK
+- 按证据等级筛选可信的 Jev 生态工具与项目
+- 追踪 Jev 相关开源复现与评测项目的更新
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L17: > **Live index** · Last sync: `2026-12-21T02:24:33+08:00` (UTC+8)
+> L17: > **Live index** · Last sync: `2026-12-22T05:52:59+08:00` (UTC+8)
 > L83: |Grade|What it means|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `17dd4b64d40c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9ee18e1f153c` · [字段定义](../../DATASET.md)*

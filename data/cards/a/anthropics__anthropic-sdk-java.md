@@ -2,9 +2,9 @@
 
 ⭐ 402 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/anthropic-sdk-java) · 组织维护
 
-**Java 应用接入 Claude API 的官方 SDK**
+**在 Java 应用中接入 Claude API 的官方 SDK**
 
-Anthropic 官方 Java SDK，从 Java 应用调用 Claude API。通过 Maven Central 发布，支持 Gradle 与 Maven 两种依赖引入方式；内置基于 OkHttp 的同步客户端 AnthropicOkHttpClient，使用 messages 包下的模型类处理消息结构。要求 Java 8+。文档位于 platform.claude.com。许可证由 MIT 变更为 Apache 2.0，早期版本及变更前合并的第三方贡献仍按 MIT 发布。
+Anthropic 官方发布的 Java 语言 SDK，通过 Maven Central 分发，使 Java 应用能够访问 Claude API。提供 AnthropicClient 与基于 OkHttp 的客户端实现，以及 messages 等模型类。文档位于 platform.claude.com。要求 Java 8 及以上；许可证由 MIT 变更为 Apache License 2.0，此前发布的版本与合并的历史贡献仍遵循 MIT。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@ Anthropic 官方 Java SDK，从 Java 应用调用 Claude API。通过 Maven Cent
 
 ## 能力要点
 
-- 提供访问 Claude API 的 Java 客户端（基于 OkHttp）
-- 支持 Gradle 与 Maven 依赖引入，发布于 Maven Central
+- 通过 Maven Central 分发，支持 Gradle 与 Maven 两种依赖引入方式
+- 提供同步 OkHttp 客户端与 messages 消息模型类
 - 要求 Java 8+
+- 许可证为 Apache License 2.0，历史版本保留 MIT
 
 ## 适用场景
 
-- 在 Java 后端服务中调用 Claude API
-- 在 Java 应用中构建消息对话功能
+- 在 Java 后端服务中调用 Claude API 生成对话消息
+- 为现有 Java 应用集成 Claude 能力
+- 需要 Maven/Gradle 依赖管理的团队接入 Claude
 
 ## 场景标签
 
- · 领域:AI 生态/SDK
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Java provides access to the Claude API from Java applications.
-> L16: implementation("com.anthropic:anthropic-java:3.25.0")
+> L32: import com.anthropic.client.AnthropicClient;
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b9dee448e3d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d900f64982ff` · [字段定义](../../DATASET.md)*

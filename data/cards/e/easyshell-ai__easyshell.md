@@ -2,15 +2,15 @@
 
 ⭐ 122 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
 
-**Linux 服务器运维的自托管 AI 工作台**
+**自托管 Linux 服务器运维 AI 工作台：诊断、审批、修复**
 
-面向 Linux 服务器运维的自托管 AI 工作台：通过 AI Chat 结合主机实时证据排查问题（如磁盘占用），助手提出修复方案但默认不执行，按风险分级经人工审批后由主机上的 Go Agent 执行。功能覆盖主机与集群管理、多主机终端与文件工作区、可视化 runbook 工作流、脚本库与任务中心、定时巡检与审计。通过一键安装脚本以 Docker 栈部署，无默认账号，需配置 AI 模型方可使用 AI 功能。
+面向 Linux 服务器运维的自托管 AI 工作台，由 Java Server 与 Go Agent 组成。AI Chat 结合主机实时上下文做故障排查，提出修复建议但需人工审批；支持告警触发的 AI 运维（allow once/always allow 两级授权与复测验证）、可视化 runbook 工作流、多主机终端与文件管理、风险登记、规则引擎、调度巡检与审计。单控制器 2 vCPU/2 GiB 内存基准下管理 100 个容器 Agent。提供一键安装脚本与 Docker 部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI Chat 结合主机实时证据排查并生成修复提案，Plan 模式不直接授权修复
-- 风险分级派发控制：审批门、主机身份代际围栏、审计追踪
-- 可视化 runbook 工作流：脚本、条件、AI 分析、通知与人工审批节点
-- 多主机终端/文件工作区、规则引擎自动分组、运营仪表盘与 Game View
+- AI Chat 基于主机实时证据提方案，Plan 模式不授权执行修复
+- AI Operations 支持告警触发与两级授权（allow once/always allow），修复需复测验证
+- 可视化 runbook 画布含 AI 分析与人工审批节点，发布后版本化
+- 风险分级调度、敏感数据过滤与审计追踪等执行控制
 
 ## 适用场景
 
-- 排查服务器磁盘/日志等异常并审查 AI 提出的修复方案
-- 用可视化 runbook 把巡检与处置流程固化并版本化
-- 在一个界面里管理多台主机、集群与脚本任务
-- 需要审批留痕与审计的团队运维场景
+- 排查服务器磁盘、日志等故障并按建议审批执行修复
+- 为重复性巡检构建可复用的运维工作流
+- 多主机批量管理与集群资源监控
+- 运维团队留存审批与操作审计记录
 
 ## 场景标签
 
-`工作流自动化` `AI 助手` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An open-source, self-hosted AI workspace for Linux server operations.
-> L43: **Server and Agent.** The Server checks the execution mode, target scope, permissions and required approvals before
-> L85: There is no default account. If the CLI is not available yet, use `docker exec easyshell-server cat /secrets/setup_
+> L41: **Server and Agent.** The Server checks the execution mode, target scope, permissions and required approvals before
+> L108: Build a reusable runbook on the canvas with scripts, conditions, AI analysis, notifications, and human approval st
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f2ca0d039c72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d4c4f5b2162a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,133 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 用户的手机远程访问插件与 Android App**
+**让手机安全远程使用电脑上 DeepSeek Harness 的插件与 Android App**
 
-DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android App 通过局域网及 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、实验性 iroh 等远程通道连接电脑，延续使用电脑上的会话、工作区、消息与工具。提供独立 HTTPS 与扫码/密钥配对、设备管理、移动界面适配、iPhone/iPad 主屏幕 Web App 与网页推送、任务通知、诊断报告，并支持在 DSH 对话里用 `/mobile` 定制手机端。插件不修改 DeepSeek Harness 源码。Windows 另有 alpha 预览客户端。
+以 DeepSeek Harness 插件形式提供移动访问层：手机浏览器或 Android App 经局域网，或 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、实验性 iroh 等远程通道连接电脑，沿用同一份会话、工作区、消息与工具。移动界面为触屏重排，支持扫码/链接/密钥配对、多设备管理、一键诊断、iOS 主屏幕 PWA 网页推送与 Android 任务通知。独立 HTTPS 与设备配对，局域网固定私有 CA，凭据存 Keystore。另有 Windows 客户端 alpha 预览与 iPhone 外壳源码预览；插件不修改 DSH 源码。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多种远程通道：Tailscale、cpolar、cloudflared、自建 FRP、反向代理、实验性 iroh
-- 独立 HTTPS 与设备配对，局域网固定私有 CA，凭据存 Keystore，第三方 WS 默认拦截
-- iPhone/iPad 主屏幕 Web App 与六类网页推送，Android 独立任务通知
-- 在 DSH 对话中用 `/mobile <需求>` 定制手机端，一键诊断与脱敏报告
+- 六种远程通道与局域网访问，手机无需安装隧道客户端
+- 扫码/链接/密钥配对与多设备管理，可从电脑端撤销授权
+- iOS/iPadOS 主屏幕 PWA 网页推送（六类提醒）与 Android 任务通知
+- 在 DSH 对话中用 /mobile 按需求定制手机端
 
 ## 适用场景
 
-- 出门后用手机继续操作电脑上的 DSH 会话和工具
-- 国内无公网环境用 cpolar/FRP/iroh 打通远程访问
-- iPhone 加到主屏幕接收任务完成推送
-- 多台电脑统一在 App 设备列表里配对与管理
+- 离开电脑时用手机继续查看和操作电脑上的 DSH 会话
+- 在手机浏览器添加主屏幕 Web App 接收任务推送
+- 无域名无公网时用 iroh 或内网穿透通道远程接入
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/AI agent 配套
 
 ## 证据(README 行号)
 
 > L49: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
-> L94: 先在电脑安装插件，再用 Android App 或手机浏览器配对。按你使用的 DSH 选择安装方式。
-> L84: - **移动访问 skill**：可选文档组件向 agent 提供六种远程通道与局域网各自的配置字段、状态位置、错误码含义和管理接口，使配置和排障可在对话中完成。说明。
+> L96: 先在电脑安装插件，再用 Android App 或手机浏览器配对。按你使用的 DSH 选择安装方式。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d4d72fc95a44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4ed787f22752` · [字段定义](../../DATASET.md)*

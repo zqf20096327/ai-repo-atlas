@@ -2,9 +2,9 @@
 
 ⭐ 666 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anasfik/openai) · [官网](https://pub.dev/packages/dart_openai) · 个人维护
 
-**给 Dart/Flutter 开发者的类型化 OpenAI API SDK**
+**给 Dart/Flutter 开发者接入 OpenAI API 的类型化 SDK**
 
-非官方的 Dart/Flutter SDK，为 OpenAI API 的主要接口面提供类型化客户端，覆盖 Responses、Chat Completions、Realtime、视频、Batch、微调、向量存储、评测、管理等。支持 SSE 流式（统一的流引擎与空闲看门狗）、瞬时失败自动重试（指数退避 + Retry-After 优先）、配额可观察、跨 provider 错误格式归一化。每个客户端实例可独立配置 apiKey/baseUrl，可并行接入 Azure 或 OpenAI 兼容 provider。通过 pub 安装，测试全部基于 mock HTTP，无需 API key。
+非官方的 Dart/Flutter OpenAI API SDK，提供各主要 API 面的类型化客户端：Responses、Chat Completions、Realtime、Batch、Fine-tuning、Vector Stores、Evals、Administration 等，可编译运行于 Android、iOS、macOS、Linux、Windows、web 与服务端 Dart。支持 SSE 流式、自动重试与指数退避、流空闲看门狗、跨平台文件上传、类型化异常与跨提供商错误归一化；每个客户端实例可独立配置，支持 Azure 与 OpenAI 兼容后端。通过 pub.dev 分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 类型化客户端覆盖 Responses/Chat/Realtime/Videos/Batch/微调等 API 面
-- 统一 SSE 流引擎：[DONE] 关闭、空闲超时异常而非挂起
-- 自动重试策略（GET 全重试，POST 限流/5xx 重试）与配额元数据可读
-- 平台中立文件类型，同一代码可在 web 上运行
+- 覆盖 Responses、Chat、Realtime、Batch、Fine-tuning、Vector Stores 等 API 面
+- 单一 SSE 引擎支持全部流式端点，含空闲看门狗与超时异常
+- 自动重试（指数退避+抖动，优先 Retry-After）与配额可观测
+- 兼容任何实现 OpenAI wire format 的提供商，支持 Azure 配置
 
 ## 适用场景
 
-- 在 Flutter 应用中调用 OpenAI 聊天/图像/音频接口
-- 接入 DeepSeek、Ollama 等 OpenAI 兼容后端
-- 运行批量任务、微调作业与向量存储管理
+- 在 Flutter 应用中调用 OpenAI 聊天、图像、语音接口
+- 同时接入多个 OpenAI 兼容后端（自用 key、Azure 资源）
+- 服务端 Dart 程序中做批处理、微调与向量存储管理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a00c1b2f9eff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af10b2e88fd8` · [字段定义](../../DATASET.md)*

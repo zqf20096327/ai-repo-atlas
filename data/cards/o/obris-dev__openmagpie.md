@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/obris-dev/openmagpie) · [官网](https://www.openmagpie.ai) · 组织维护
 
-**自托管的开源社交监听工具：本地 LLM 过滤社媒提及**
+**自托管社交聆听工具：本地 LLM 过滤社媒提及推送命中**
 
-OpenMagpie 是一个可自托管的开源社交监听（social listening）系统。用户将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用自然语言描述相关性标准，由本地 LLM 对每条新帖打分，匹配项经 webhook、OpenBower 信号或日志交付，其余丢弃。架构为 Feed/Watch/动作链（semantic_filter 门槛 + 交付动作），通过 magpie CLI 与 make 调度器运行，部署依赖 Docker 与 uv。Slack/LinkedIn 及 Facebook 等平台在路线图中。
+自托管的开源社交聆听系统：用户将 X/Twitter、YouTube、Reddit、Hacker News、RSS/Atom、Product Hunt 等来源策展为 Feed，用自然语言描述相关性标准，由任意 OpenAI 兼容端点（默认 Ollama）运行的本地 LLM 对每条新帖打分，命中项经 webhook/OpenBower/日志交付，其余丢弃。以 Feed/Watch/动作链为核心模型，附 magpie CLI 管理认证、监听、回填与投递记录；通过 Docker 与 make 调度持续运行，升级保留数据。UI 尚在开发中，当前以 CLI 和日志为主要交互方式。
 
 ## 筛选速览
 
@@ -14,27 +14,26 @@ OpenMagpie 是一个可自托管的开源社交监听（social listening）系�
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自然语言相关性标准，本地 LLM 对新帖语义打分过滤
-- Feed/Watch 动作链架构：semantic_filter 门槛 + webhook/log/OpenBower 交付
-- BYO LLM：兼容任何 OpenAI /v1 端点（Ollama、vLLM、llama.cpp、LM Studio、托管 API）
-- 支持 token 登录、后台调度、就地升级且数据保留
+- 自然语言相关性标准 + 本地 LLM 对新帖语义过滤打分
+- 支持 Ollama/vLLM/llama.cpp/LM Studio 等 OpenAI 兼容端点
+- Feed/Watch/动作链：semantic_filter 后接 webhook/日志投递，支持即时或摘要批量
+- 一键 quickstart 脚本与 make 升级流程，数据卷持久保留
 
 ## 适用场景
 
-- 监控社媒上关于自己产品的讨论并及时回复
-- 设置自然语言标准过滤噪声，只读匹配结果
-- 将匹配提及通过 webhook 推送到自有系统
-- 在无头服务器上以 token 方式持续运行监听
+- 监控 Reddit/HN 上关于自己产品的问题与抱怨并及时回应
+- 监听对现有社交监测工具不满、寻求替代品的潜在用户
+- 把命中的社区讨论推送到 webhook 接入自有工作流
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `abe4fc94b6bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `81826389c3f4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 585 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ghorbelhamdi/buddy-android) · [官网](https://ghorbelhamdi.github.io/buddy-android/) · 个人维护
 
-**悬浮气泡 AI 助手：让编程 Agent 替你操作 Android 手机**
+**悬浮气泡 AI 助手：让编码 Agent 代你操作 Android 手机**
 
-Android 悬浮聊天气泡应用，接入 Claude Code、Codex、OpenCode、Antigravity、Grok、Copilot、Pi 等 Agent，读取屏幕、点击、输入以代用户完成消息回复、购物、智能家居等任务。机制：应用内嵌 Alpine Linux（proot）运行 Agent，通过本机 MCP 服务器调用无障碍服务工具；发送/支付/删除前强制审批。需 64 位 Android 11+，无需 root/adb/PC；支持本机 llama.cpp（NPU/GPU）或电脑端 Ollama/LM Studio 离线模型。早期阶段（2.6），未上架 Google Play。
+Android 悬浮气泡应用，在手机内的 Alpine Linux（proot）环境中运行 Claude Code、Codex、OpenCode、Antigravity CLI、Grok Build、Copilot CLI 等编码 Agent，通过本地 MCP 服务器连接无障碍服务，实现读屏、点击、输入等手机操作；发送、支付、删除等动作前强制弹出审批卡。使用用户已有订阅计划，无需 PC、adb、root 或 API key。通过 APK 或 F-Droid 分发，支持多 Agent 协作团队、后台模式、例程与手机端 llama.cpp 本地模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Android 悬浮聊天气泡应用，接入 Claude Code、Codex、OpenCode、Antig
 
 ## 能力要点
 
-- Agent 在应用内 Linux 中运行，经本地 MCP 调用读屏/点击/输入工具
-- 多 Agent 协作团队（leader+workers、pipeline 等结构），各自可接不同模型
-- 本机离线模型：llama.cpp 跑 Gemma/Qwen（NPU/GPU/CPU），或电脑端 Ollama/LM Studio/llama.cpp 服务器
-- 后台浏览器与例程（Routines）重放任务步骤
+- 在手机内 Linux 环境运行 Claude Code/Codex/OpenCode 等 Agent，经本地 MCP 驱动无障碍服务操作手机
+- 发送/发布/购买/删除前由 Buddy 本体强制审批，本地工具仅监听 127.0.0.1
+- 支持多 Agent 团队协作（leader+workers、pipeline、doer+checker）与后台隐形屏幕执行
+- 手机端 llama.cpp 运行 Gemma/Qwen 本地模型（NPU/GPU/CPU），或连接电脑上的 Ollama/LM Studio/llama.cpp 服务器
 
 ## 适用场景
 
-- 让 Agent 代我回消息、加购物车、操作智能家居
-- 无电脑/root 情况下在手机上离线跑本地模型执行任务
-- 多个 Agent 分工在同一聊天里并行比较不同购物网站
-- 把手机工具作为 MCP 服务器供我自己的 Claude Code/Codex 会话使用
+- 用自然语言让 Agent 代回消息、加购物车、操作智能家居
+- 根据通知自动回复（如 WhatsApp 客服）
+- 离线场景下用手机端本地模型执行简单任务
+- 把手机工具作为 MCP 服务器供本机 Agent 会话调用
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` `编码 Agent` `AI 助手` · 领域:Agent 开发
+`GUI 自动化` `AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **A floating chat bubble that lets Claude Code, Codex, OpenCode, Antigravity, Grok, Copilot or Pi use your Android 
 > L70: Buddy is a normal Android app with an accessibility service, the kind of permission screen readers use. The agent r
+> L63: Buddy app / bubble ──► Buddy's Linux (Alpine via proot): claude, codex, opencode, agy, grok, copilot or pi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4c06e3456094` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `769c4189be01` · [字段定义](../../DATASET.md)*

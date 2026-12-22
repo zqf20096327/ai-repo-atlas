@@ -2,15 +2,15 @@
 
 ⭐ 901 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
-**一份可粘贴的系统提示词：让编码 agent 自建自我改进 agent 系统**
+**让编码代理自建自改进 agent 系统的系统提示词**
 
-面向使用编码 agent 的用户提供的单条系统提示词文本，粘贴后指示 agent 搭建包含任务图、验证、文件记忆（AGENTS.md/plan.md/tasks.md 等）、evals、治理与自我改进循环的 agent 架构。MIT 许可，安装方式即复制提示词（终端 curl 命令）到空文件夹或现有仓库中的 agent。适用于能读写文件并运行命令的 agent。README 大量篇幅为作者产品的试用任务示例（Plainer、Betterloop 等验证练习），提示词本身要求 agent 从能力矩阵与实现契约起步按 BUILD ORDER 构建。
+一份可直接粘贴的系统提示词，供使用 Claude Code、Codex、Cursor 等编码代理的用户使用：粘贴后指示代理为通用计算机工作搭建一套可长期运行的 agent 系统，包含任务图、验证机制、基于文件的记忆（AGENTS.md/tasks.md 等）、评测、治理与自改进循环。支持作为现有代理的 harness 包装或从零构建，并给出 BUILD ORDER 构建顺序与首个端到端闭环验证里程碑。README 还提供终端复制命令与多项练习任务。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单条可复制的系统提示词，指示 agent 搭建任务图/验证/文件记忆/evals/自我改进循环
-- 基于文件的项目操作系统使任意兼容 agent 可从文件夹接续工作
-- 支持以 harness 包装现有 agent 或从零新建代码两种方式
-- 提供 macOS/Linux 终端复制命令与 CSV 首个验证任务
+- 粘贴即用的系统提示词，指示代理立即开始搭建 agent 系统
+- 文件式项目操作系统（AGENTS.md、plan.md、tasks.md 等）使任意兼容代理可续接工作
+- 首个里程碑要求证明完整闭环：目标→任务图→执行→验证→记忆更新
+- 提供 macOS/Linux 终端复制命令与 CSV 清理等入门练习
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 搭建可持续跨会话工作的 agent 系统
-- 为多月的自动化项目建立验证与记忆机制
-- 快速复制提示词开展首个可验证任务练习
+- 让编码代理为自己搭建带记忆与验证的长任务 agent 系统
+- 解决代理会话间遗忘进度、未经检查即宣告完成的问题
+- 让代理团队按统一规则续接同一项目的长期工作
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: A copy-paste system prompt for people who use coding agents like Claude Code, Codex, or Cursor: paste it in, and you
+> L13: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once 
 > L96: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4f5ffd4579b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e902e69b68d3` · [字段定义](../../DATASET.md)*

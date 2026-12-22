@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 581 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 581 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**本地运行的桌面 AI agent 应用，替用户完成文件/邮件/浏览器等实际任务**
+**本地运行的桌面 AI agent，替代 Claude Cowork 执行文件/邮件/浏览器任务**
 
-开源的 Claude Cowork 替代品：运行在 macOS/Windows 上的桌面 agent 应用，可操作本地文件、文档、浏览器、收件箱与定时任务，生成可编辑的表格/文档/PDF 等 finished files。通过 API key 或 OpenRouter 登录、ChatGPT 登录接入云端模型，或经 Ollama/LM Studio 运行本地模型；可通过 WhatsApp/Telegram/Slack/Discord 与 agent 交互并调度定时 bot。核心机制包括时间线可视化每步操作、访问配置档（默认 Ask for approval：工作区内自由执行、离开工作区需确认）与硬性限制；工作区、记忆、技能与历史保存在本机。
+面向 macOS 与 Windows 的开源桌面 AI agent 应用：在用户本机运行，操作文件、文档、浏览器、邮箱与定时任务，产出表格、报告等成品文件。关键机制包括时间线展示每步操作、Ask for approval 等访问档案控制风险动作审批、本地 markdown 记忆、Bot 定时任务，以及通过 Telegram/Slack/Discord/WhatsApp 收发消息。模型可自带 API key 或经 Ollama/LM Studio 本地运行。安装包未经 Apple 公证或 Windows 代码签名，首次运行需手动放行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 默认 Ask for approval 配置：工作区内自主执行，发送/联网/凭证等操作先请求确认
-- 多模型接入：OpenAI/Anthropic/Gemini/OpenRouter/Groq API key、OpenRouter 免费模型、Ollama/LM Studio 本地模型
-- 记忆以本地 git 文件夹中的 markdown 存储，可读取编辑
-- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入设置与技能
+- 本机运行，支持自带 API key 或 Ollama/LM Studio 本地模型
+- 时间线可见每步操作，默认 Ask for profile 在越界动作前请求批准
+- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
+- 通过 WhatsApp/Telegram/Slack/Discord 收发消息的定时 Bot
 
 ## 适用场景
 
-- 把一文件夹发票自动整理成汇总表格并在聊天旁打开编辑
-- 让 agent 分拣收件箱、起草回复，发送前需人工确认
-- 定时 bot 向 Telegram/Slack/Discord 推送晨报
-- 本地方案下保持工作区与记忆不出本机
+- 把一堆发票整理成带汇总的电子表格
+- 让 agent 分拣邮件并起草回复，发送前由我批准
+- 定时 Bot 每天向 Telegram/Slack 发摘要
+- 在本机跑本地模型处理私人文件，数据不出机器
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3:  The free, open-source Claude Cowork alternative that runs on your own machine.
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
 > L43: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
-> L49: |**Any model you choose, switch any time**|OpenRouter sign-in with free models, ChatGPT sign-in, local Ollama or LM
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3b374f029bd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64f3e5924159` · [字段定义](../../DATASET.md)*

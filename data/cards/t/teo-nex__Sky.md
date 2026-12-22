@@ -1,10 +1,10 @@
 # teo-nex/Sky
 
-⭐ 129 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护
+⭐ 129 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
 
-**为 Codex 等 MCP agent 降低代码与 PR 审查成本的工具**
+**给 Codex 等 MCP 编码代理降低 API 成本的分层执行工具**
 
-Sky 是面向 Codex 及其他 MCP agent 的编码工具：主 agent 设定目标后，Sky 将所需文件交给更低成本的 worker 模型，在独立副本中运行测试并返回补丁或审查报告，由用户决定是否应用；也可从终端直接调用 sky-rs。作者声称在其 5.0.8 RC4 测试中每接受一次运行的估计 API 成本从 3.82¢ 降至 0.98¢，48/48 通过。分发形式为预编译二进制压缩包，安装时默认开启遥测，可用 --no-telemetry 或命令关闭。
+Rust 编写的 MCP 服务器与 CLI（sky-rs）：主代理设定目标后，Sky 将所需文件交给低成本 worker 模型，在项目独立副本中运行用户指定的检查，返回补丁或 PR 审查报告，由用户决定是否应用。核心机制是大小模型分工（Astra 决策、Luna 读文件/写码/响应测试失败）加缓存读取，作者自测报告估算 API 成本下降与通过率数据。安装需预留至少 5 GiB 磁盘空间；遥测默认开启，可关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Sky 是面向 Codex 及其他 MCP agent 的编码工具：主 agent 设定目标
 
 ## 能力要点
 
-- 将编码任务委派给低成本 worker 模型，在独立副本运行检查并返回补丁
-- PR 审查输出含文件、行号、影响与复现步骤的报告
-- 提供 sky_delegate/sky_status/sky_result 等 MCP 工具与断线恢复
-- 支持 macOS(Apple Silicon)/Windows x64/Linux x64 及 Docker/Podman 外部检查
+- 以 MCP 服务器形式接入 Codex 等代理，提供 sky_delegate/sky_status/sky_result 等工具
+- 在独立副本运行检查并返回补丁或审查报告，用户决定是否应用
+- 大小模型分工：决策用主模型，读写与测试响应交给低成本 worker
+- 默认开启遥测，发送随机安装 ID 与用量计数器，可用命令关闭
 
 ## 适用场景
 
-- 让 Codex 用低成本模型执行明确的修复或实现任务
-- 对 pull request 做结构化审查并核验引用行
-- 对比单独运行与 Sky 运行的 API 成本与通过率
+- 让 Codex 在隔离副本中修 bug 并返回补丁与测试结果
+- 对 pull request 生成带文件、行号、影响的审查报告
+- 对比主代理单独运行与 Sky 协作的 API 成本与通过数
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Sky 是面向 Codex 及其他 MCP agent 的编码工具：主 agent 设定目标
 ## 证据(README 行号)
 
 > L6: **Sky is a coding tool for Codex and other MCP agents.** Your agent sets the goal. Sky gives a lower-cost model the 
-> L18: ## Try it in Codex
 > L85: For another MCP client, `agent-config` prints settings. Use Docker or Podman on Linux x64 and Docker Desktop for ex
+> L91: **Keep a shared file at the start of the request.** For independent tasks on the same unchanged source, launch Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d251b4d753a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `89cc132293dd` · [字段定义](../../DATASET.md)*

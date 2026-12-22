@@ -2,9 +2,9 @@
 
 ⭐ 877 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 组织维护
 
-**面向企业的自托管外部攻击面评估与漏洞验证平台**
+**给企业的自托管外部攻击面评估与 CVE 验证平台**
 
-cvENGINE 是自托管的外部攻击面与漏洞评估平台：输入域名后持续发现子域名、地址与证书，形成可搜索的 Shodan 风格清单；用 Nuclei、nmap 等开源扫描器评估主机，读取 CISA KEV、EPSS 等漏洞源并按产品版本范围匹配 CVE；通过 Sentinel 以六种只读检查复现命中并保留证据。AI 功能（草拟检查、审查误报、分级）默认关闭，可用 Anthropic/OpenAI/OpenRouter 按自有 key，或 Ollama/LM Studio/vLLM 本地运行；无模型时发现、扫描、匹配、验证功能仍可用。通过 install.sh 引导的安装向导部署。
+cvENGINE 是自托管的外部攻击面管理与漏洞评估平台：给定域名后持续发现暴露的子域名、地址与证书，形成 Shodan 式资产清单；用开源扫描器评估主机，将 CVE 流与主机版本匹配，并由 Sentinel 以只读检查复现证明。AI 功能默认关闭：AI 可起草只读检测脚本（经系统验证后运行）、审核 finding 降噪，支持自带模型密钥（Anthropic/OpenAI/OpenRouter）或本地模型。以 Docker Compose 自托管，另有托管付费服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ cvENGINE 是自托管的外部攻击面与漏洞评估平台：输入域名后�
 
 ## 能力要点
 
-- 持续资产发现与 Shodan 风格可搜索主机清单，变更进入时间线
-- CVE 订阅源每 30 分钟至 1 小时读取，按受影响版本范围匹配主机
-- Sentinel 每 5 分钟复现最多 20 个匹配，保存命令与结果证据
-- AI 审查者/草拟检查默认关闭，支持云模型或本地模型
+- 持续资产发现与 Shodan 式可搜索清单
+- CVE 流匹配主机版本，Sentinel 只读检查复现并保留证据
+- AI 审核与 AI 起草检测脚本均默认关闭、可自定义模型（云或本地）
+- 机密清单（Kingfisher/TruffleHog）与 SARIF/JSON 导出
 
 ## 适用场景
 
-- 持续盘点企业对外暴露的子域名、端口与证书
-- 新 CVE 出现后核验哪些主机实际受影响并取得复现证据
-- 暴露密钥的实时核验与可达范围映射，导出 SARIF/JSON
+- 持续监控公司外部暴露资产与新 CVE 影响面
+- 在私有网络内部署 Sentinel 扫描内部资产
+- 用 AI 复核漏洞报告减少误报
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ cvENGINE 是自托管的外部攻击面与漏洞评估平台：输入域名后�
 
 ## 证据(README 行号)
 
-> L27: **Bring your own AI:** Anthropic, OpenAI or OpenRouter on your own key, or fully local with Ollama, LM Studio or vL
-> L45: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
+> L31: **Bring your own AI:** Anthropic, OpenAI or OpenRouter on your own key, or fully local with Ollama, LM Studio or vL
+> L49: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
+> L57: |**Set up in the browser**|`install.sh` is a thin bootstrap. A setup wizard takes your organization, project and fi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `81f3d5c7d737` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3a5bcc83abc8` · [字段定义](../../DATASET.md)*

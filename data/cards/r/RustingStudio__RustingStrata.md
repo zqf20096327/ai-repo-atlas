@@ -2,9 +2,9 @@
 
 ⭐ 1,179 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
 
-**纯 Rust 的 GGUF 推理引擎：让超出显存的 MoE 模型本地运行**
+**面向 MoE 模型的纯 Rust GGUF 推理引擎与 OpenAI 兼容服务器**
 
-面向 MoE 模型的纯 Rust GGUF 推理引擎：装不进 VRAM 的专家在 CPU 上与 GPU 工作并行执行，支持 CUDA/Vulkan/HIP 三后端，无 C++ 构建步骤且不依赖 ggml。提供聊天页面、OpenAI 兼容服务器、批量并发解码（--parallel）与 MTP 草稿。README 给出 RTX 3060 12 GB 上与 llama.cpp 的解码/预填充 tok/s 对比表，并列出 Qwen3/DeepSeek-V4.1-Flash/GLM-5.3-Flash 等支持的模型清单。通过安装脚本或 releases 二进制分发，另有 AUR 包。
+用 Rust 编写的 GGUF 模型推理引擎，面向超出显存容量的 MoE 模型：装不进显存的专家在 CPU 上与 GPU 工作并行执行。提供 CUDA、Vulkan、HIP 三种后端，无 C++ 构建步骤与 ggml 依赖，内置聊天页面、OpenAI 兼容服务器与 `--parallel` 批量并发解码。README 给出与 llama.cpp、vLLM 在 RTX 3060 12 GB 上的吞吐对比数据。Windows/Linux 提供脚本安装与发布二进制，另有 AUR 包；无 GPU 时可用 CPU 参考路径。采用自定义 RustingStrata License 1.0。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 超出 VRAM 的专家在 CPU 上与 GPU 并行运行
-- CUDA/Vulkan/HIP 三后端，无 C++ 构建步骤、不依赖 ggml
-- serve --parallel 在单次批处理前向中并发解码多请求
-- OpenAI 兼容服务器与内置聊天页面，模型从 Hugging Face 下载
+- 纯 Rust 实现，CUDA/Vulkan/HIP 后端，无 C++ 构建步骤与 ggml 依赖
+- MoE 专家超出显存部分在 CPU 与 GPU 并行执行
+- OpenAI 兼容服务器与内置聊天页面，支持 Hugging Face 模型下载
+- `serve --parallel N` 将多个请求合并为一次批量前向解码（CUDA）
 
 ## 适用场景
 
-- 在 12 GB 显卡上运行超出显存容量的 MoE GGUF 模型
-- 为 Open WebUI/Jan/SillyTavern 等应用提供本地 OpenAI 兼容端点
-- 多客户端并发访问的本地模型托管服务
+- 在显存较小的 GPU 上运行装不进显存的 MoE 模型
+- 通过 OpenAI 兼容端口接入 Open WebUI、Jan、SillyTavern 等应用
+- 在单机上为多个并发用户提供本地模型服务
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: RustingStrata is a pure-Rust inference engine for GGUF models, built for MoE models that do not fit in VRAM. Experts
 > L7: step and no ggml, and it has a chat page and an OpenAI-compatible server.
-> L113: Any app that takes an OpenAI-compatible address can use `http://127.0.0.1:8080/v1` (Open WebUI, Jan, SillyTavern,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `84a2d7a8b2e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `551eb4c18534` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 217 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
 
-**Algorand 区块链开发者资源策展清单：聚合工具、SDK 与生态资料**
+**Algorand 区块链生态资源清单：工具、SDK、钱包与 AI 基础设施策展**
 
-以 awesome list 形式维护的 Algorand 生态资源目录，按官方资源、AlgoKit 工具链、后量子密码与安全、AI 与 Agentic 基础设施、智能合约语言、SDK、测试调试、钱包、浏览器、节点与 DeFi 应用等类别组织条目；每条为一句话描述并附仓库/站点链接，声明信息性收录、不构成背书。收录对象覆盖 Python/TypeScript/Go/Java/.NET/Rust 多语言 SDK 及 MCP 服务器、x402 支付工具。
+一份围绕 Algorand Layer-1 区块链的资源策展清单，按 AlgoKit 开发套件、后量子密码与安全、AI 与 Agentic 基础设施、开发工具、SDK、钱包与浏览器、基础设施与 DeFi 应用等类别组织条目。面向 Algorand 开发者与生态参与者，用于查找官方文档、智能合约编译器、测试框架、节点工具及 MCP/x402 支付相关资源。清单条目附一句话说明，并注明部分内容仅供参考、不构成背书。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 10+ 主题分类组织 Algorand 生态资源条目
-- 收录 AI/Agentic 基础设施专章（MCP 服务器、Agent Skills、x402 支付）
-- 含后量子密码（Falcon-1024）相关库与指南专章
-- 覆盖多语言官方与社区 SDK 及 AlgoKit 工具链
+- 按 AlgoKit、后量子安全、AI/Agentic、SDK、钱包等类别组织的资源清单
+- 收录 MCP 服务器、Agent Skills 与 x402 支付工具等 AI 基础设施条目
+- 覆盖 Python/TypeScript/TEAL 智能合约编译器与测试框架
+- 收录官方与社区多语言 SDK（Go/Java/JS/Python/.NET/Unity）
 
 ## 适用场景
 
-- 查找 Algorand 智能合约开发的编译器与 SDK
-- 为 Algorand 上的 AI agent 查找 MCP 服务器与支付工具
-- 了解 Algorand 钱包、浏览器与节点基础设施生态
+- 查找 Algorand 智能合约开发与测试工具
+- 为 AI agent 接入 Algorand 寻找 MCP 与 x402 资源
+- 按类别了解 Algorand 生态的钱包、浏览器与 DeFi 项目
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: A curated list of production-grade Algorand tools, Post-Quantum security libraries, AlgoKit packages, AI & agentic i
 > L7: ## Contents
+> L79: > Protocols, MCP servers, Agent Skills, and x402 payment tooling built for autonomous AI agents operating on Algora
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4f85c29bed79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `352bd452c77a` · [字段定义](../../DATASET.md)*

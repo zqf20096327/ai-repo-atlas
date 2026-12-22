@@ -2,15 +2,15 @@
 
 ⭐ 1,346 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
 
-**处理混乱 CSV 的 Python 库：自动检测方言并标准化文件**
+**为处理混乱 CSV 文件的 Python 开发者提供方言检测与标准库替代**
 
-由 Alan Turing Institute 维护的 Python 包，提供内置 csv 模块的替换品，自动检测混乱 CSV 文件的方言（分隔符、引号、转义符）。检测方法基于对数千个真实 CSV 文件的研究，利用解析后行长度模式与单元格数据类型模式判定，论文报告 97% 检测准确率。附带命令行工具，支持查看文件、生成导入代码、按 RFC-4180 标准化文件，并提供 pre-commit 钩子防止提交非标准 CSV。核心包无第三方依赖，完整版含命令行工具。
+CleverCSV 是 Python csv 模块的 drop-in 替代库，核心机制是基于行长度模式与单元格数据类型模式的 CSV 方言（分隔符、引号、转义符）自动检测，作者称对非标准 CSV 检测准确率达 97%。同时提供 detect/standardize/view/explore/code 等 CLI 命令，可生成导入代码、输出 RFC-4180 标准化文件、启动已加载文件的交互式 Python shell，并支持 pre-commit 钩子在提交前标准化 CSV。核心版仅含库，CLI 需安装 full 版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 csv 模块的替换品，自动检测方言与编码
-- 提供 read_table/read_dataframe/read_dicts 等辅助函数及流式版本
-- 命令行工具支持 code/detect/explore/standardize/view 命令
-- pre-commit 钩子在提交时自动按 RFC-4180 标准化 CSV
+- csv 模块的 drop-in 替代，改进方言检测
+- 基于行长度与单元格类型模式的检测方法，论文可引用
+- CLI 提供 detect/standardize/view/explore/code 命令
+- pre-commit 钩子阻止提交非标准 CSV
 
 ## 适用场景
 
-- 加载格式不明的混乱 CSV 文件时免去人工检查方言
-- 把非标准 CSV 统一改写为 RFC-4180 标准
-- 为数据管道生成带正确方言的 Python 导入代码
+- 加载分隔符或编码不明的 CSV 文件时自动检测方言
+- 将混乱 CSV 批量标准化为 RFC-4180 格式
+- 生成读取指定 CSV 的 Python 代码片段
+- 团队仓库中用 pre-commit 保证 CSV 格式规范
 
 ## 场景标签
 
@@ -37,7 +38,6 @@
 
 ## 证据(README 行号)
 
-> L20: *CleverCSV provides a drop-in replacement for the Python* ``csv`` *package
 > L85: dialect will give you *some* table. In CleverCSV we use a technique based on
 > L87: resulting cells. With our method we achieve 97% accuracy for dialect
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `446d2c310886` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b3b97ad092d1` · [字段定义](../../DATASET.md)*

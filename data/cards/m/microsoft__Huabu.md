@@ -2,15 +2,15 @@
 
 ⭐ 211 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/Huabu) · [官网](https://microsoft.github.io/Huabu/) · 组织维护 · 中文 README
 
-**人机共同思考的可编辑工作空间，桌面与网页可用**
+**让个人与多个 AI agent 在共享画布上协作思考的工作空间**
 
-微软出品的桌面/网页应用：用户导入笔记、文件与想法，在共享 Space 画布上自由排布，接入已有的 agent（如 Claude、Codex、Gemini、GitHub Copilot）让其在素材上探索、连接并生成内容；可指向笔记、图片、PDF、网页与 AI 回复的任意细节。不提供模型服务，模型账号、工具与权限保留在用户原有 agent 处，费用由其 provider 收取。定位为研究与实验用途，发布 RAI 使用说明。
+微软发布的桌面与 Web 应用：用户导入笔记、文件、网页等素材并自由排布在 Space 画布中，接入已有的 agent（Claude、Codex、Gemini、GitHub Copilot，部分需 ACP 适配器）让其在画布上探索、更新进度、生成草图等内容。产品本身不提供模型服务，沿用 agent 自身的账号、工具与权限，费用由各 provider 收取。数据存于用户所选 Home 文件夹，桌面应用凭据经操作系统加密存储，不向微软发送遥测。定位为研究/实验用途，支持桌面、Web 及多设备服务器部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 接入用户已有的外部 agent，保留其模型、工具与权限
-- 支持指向笔记、图片、PDF、网页与 AI 回复的任意细节
-- 桌面与网页双形态，可部署为服务器供多设备访问
-- 不发送遥测，凭据使用操作系统保护存储加密
+- 共享画布 Space：人与 agent 一起整理、批注笔记/图像/PDF/网页/AI 回复
+- 接入已有 agent 并保留其模型、工具与权限，不提供模型服务
+- 支持桌面、Web 与服务器多设备部署
+- 本地存储与凭据加密，无遥测
 
 ## 适用场景
 
-- 把散落的笔记与文件在画布上组织并与 agent 协作加工
-- 让 agent 基于现有素材生成故事板等创作内容
-- 在一台机器部署、多设备浏览器访问同一工作空间
+- 把笔记和文件放到画布上与 agent 协作梳理思路
+- 多设备场景下通过浏览器访问同一工作空间
+- 研究与实验性人机协作知识工作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6:  Where you and your agents think together.
-> L8:  Bring in your notes, files, and ideas. Arrange them your way. Let your agents explore, connect, and build on what's
+> L17: Huabu is available on desktop and web. Connect the agents you already use and keep their models, tools, and permiss
 > L33: 1. Install an agent and sign in to it, such as Claude, Codex, Gemini, or GitHub Copilot. Claude and Codex also need
+> L39: Huabu does not provide a model service. Your agent keeps its own account, and its provider may charge for use. See 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a9e412f9ce5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `802ee1cd3626` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **可信深度学习论文策展清单，按主题分类持续更新**
 
-以论文列表形式组织的可信深度学习文献清单，覆盖分布外泛化、对抗样本、后门攻击、模型反演、机器遗忘等主题。每个条目含论文链接、作者、关键词与摘要式 Digest。内容每日从 ArXiv 更新，预览 README 只收录近一年论文，完整清单另存于 Full List 链接；还提供网站按年份、主题、会议和关键词浏览检索。仓库本身不含可运行代码，仅作为研究文献索引。
+一份围绕可信深度学习的论文聚合清单，覆盖分布外泛化、对抗攻防、后门攻击、模型反演、机器遗忘等研究方向。条目按 Survey、Evasion Attacks and Defenses、Poisoning Attacks and Defenses、Privacy 等章节组织，每条含论文链接、作者、关键词与摘要式 Digest。README 每日从 ArXiv 更新，预览版仅收录近一年论文，完整清单另存；同时提供网站按年份、主题、会议和关键词检索全部论文。维护者接受 PR 投稿。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按主题分类的论文清单（Survey、OOD 泛化、攻击与防御、隐私等章节）
-- 每日从 ArXiv 更新，预览 README 收录近一年论文
-- 条目附带关键词与 Digest 摘要
-- 配套网站支持按年份、主题、会议和关键词检索
+- 按 OOD 泛化、对抗攻防、投毒攻防、隐私等主题分类的论文清单
+- 每日从 ArXiv 更新，预览版收录近一年论文并提供完整清单链接
+- 提供网站按年份、主题、会议、关键词浏览与筛选
+- 每条论文附关键词与内容 Digest
 
 ## 适用场景
 
-- 查找可信机器学习各子方向的研究论文
-- 跟踪对抗攻击与防御方向的最新 ArXiv 进展
-- 为综述写作或课题调研收集文献线索
+- 调研可信深度学习各子方向的代表性论文
+- 跟踪 ArXiv 上对抗攻击与防御的最新进展
+- 按主题检索机器遗忘、后门攻击等方向文献
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L9: # Awesome Trustworthy Deep Learning Awesome
 > L11: The deployment of deep learning in real-world systems calls for a set of complementary technologies that will ensur
-> L13: Daily updating from ArXiv. The preview README only includes papers submitted to ArXiv within the **last one year**.
+> L19: # Paper List
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ac3f9a8d5b71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `afe113e0255a` · [字段定义](../../DATASET.md)*

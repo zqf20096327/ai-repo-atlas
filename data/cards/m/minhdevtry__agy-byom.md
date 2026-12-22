@@ -2,9 +2,9 @@
 
 ⭐ 234 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://minhdevtry.github.io/agy-byom/) · 个人维护
 
-**把自有 API key/订阅接入 Google Antigravity 模型选择器的本地网关**
+**为 Google Antigravity 接入自选模型与账号的本地网关插件**
 
-作为 Antigravity 官方 sidecar 插件运行，在本地 127.0.0.1:24180 启动一个网关，将用户的 API key 或订阅（ChatGPT Free/Plus/Pro、Kiro、Anthropic、OpenAI 兼容及本地运行时）接入 Antigravity App/IDE/CLI 的模型选择器、Orchestrator 与 /swarm，不修改应用文件、不触碰 Google 登录。提供 BYOM Studio 配置界面、verify/fix/doctor 诊断链、多账号 ChatGPT 配额显示；Orchestrator 解锁默认关闭。跨 Linux/macOS/Windows 分发，MIT 许可。
+独立开源插件，为 Google Antigravity（App/IDE/CLI）的模型选择器、Orchestrator、Executor 和 /swarm 接入用户自己的模型来源：ChatGPT 订阅（多账号池）、Kiro、Anthropic、OpenAI 兼容端点及 Ollama/LM Studio 本地运行时。由本地网关在 127.0.0.1:24180 改写端点设置与模型列表，通过 shell hook 和官方 sidecar 插件实现，不修改 Google 二进制文件，Antigravity 升级后仍可用。提供 npx/脚本一键安装、SHA-256 校验、doctor/verify/fix 诊断链。解锁 Orchestrator 功能默认关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地网关接入多种 API key/订阅/本地运行时，无需修改 Antigravity 应用文件
-- SHA-256 校验的一条命令安装与自更新，保留用户配置
-- verify/fix/report/doctor 组成的链路诊断与按账号 ChatGPT 配额展示
-- 可用自有模型解锁 Orchestrator 与 /swarm（默认关闭）
+- 本地网关改写端点与模型列表，无需 patch Antigravity 二进制
+- 支持 ChatGPT 订阅多账号池、Kiro、Anthropic Messages（prompt-cache breakpoints）与 OpenAI 协议
+- 用自选模型在免费层解锁 Orchestrator 与 /swarm（默认关闭）
+- verify/fix/doctor 提供全链路诊断，PASS/WARNING/FAIL/SKIPPED/UNKNOWN 单一判定
 
 ## 适用场景
 
-- 在 Antigravity 中使用自己的 OpenRouter/DeepSeek 等模型而非默认配额
-- 将 ChatGPT 订阅接入 Antigravity 的模型选择器
-- 用 Ollama/LM Studio 等本地运行时驱动 Antigravity 的 Orchestrator 工作流
+- 在 Antigravity 中使用自己的 API key 或订阅账号而非 Google 配额
+- 让 Antigravity 调用 Ollama/LM Studio 的本地模型
+- 免费账号层启用 Orchestrator 与 /swarm 工作流
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L57: **agy-byom is a plugin for Antigravity**, used the official way as a sidecar plugin. It runs a local gateway that b
-> L71: |**Unlock Orchestrator and `/swarm`, even on free tiers**|Adds an Orchestrator backed by your own models, so Orches
+> L59: **agy-byom is an independent Antigravity plugin backed by a local gateway for the App, IDE and CLI.** Connect local
+> L72: |**Many providers, real protocols**|Anthropic Messages (prompt-cache breakpoints), OpenAI Chat Completions and Resp
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f192540bb80c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `778f5200aa72` · [字段定义](../../DATASET.md)*

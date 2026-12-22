@@ -2,9 +2,9 @@
 
 ⭐ 483 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
-**把代码库建成 FalkorDB 代码图，供编码代理经 MCP 查询**
+**把代码库解析为 FalkorDB 代码图，供编码 agent 经 MCP 查询**
 
-Auryn 将代码库解析为存于 FalkorDB 的代码图（函数、类型、表、端点及 CALLS/EXTENDS/DEPENDS_ON 等边），编码代理通过 MCP 工具遍历图回答结构性问题，每个结论附文件与行号引用。支持 18 种语言加 SQL/Oracle 活库，自动检测与增量重同步；提供本地内嵌数据库的 quickstart、viewer 可视化、测试影响分析（coverage collect / tests-for）与跨仓库引用链接。数据与解析均在本地运行，无托管服务与遥测。
+Auryn 将代码库解析为存入 FalkorDB 的代码图，节点包含函数、类型、表与端点及 CALLS/EXTENDS/DEPENDS_ON 等边；编码 agent 通过 MCP 工具遍历图，回答带文件与行号引用。提供快速体验（pip 安装后一条命令内嵌启动数据库并打开查看器）、增量重同步、跨仓库引用、语义搜索，以及记录测试覆盖并输出 diff 所需测试的 CLI。支持 18 种语言与 SQL/Oracle 活库，解析与嵌入默认本地运行，无托管服务与遥测；内嵌数据库仅支持 Apple-silicon macOS 与 glibc≥2.34 的 Linux，其余平台需远程后端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图（函数、类型、表�
 
 ## 能力要点
 
-- 经 MCP 提供 locate/related/path_between 等图查询工具，答案带文件行号引用
-- 18 种语言加 SQL 自动检测，单遍 ingest，提交时增量重同步
-- 本地内嵌 FalkorDB，两条命令即可启动；读工具仅发只读 Cypher
-- auryn tests-for 按代码变更输出所需测试集，配套 GitHub Action
+- 将代码库构建为 FalkorDB 代码图，agent 经 MCP 以只读 Cypher 查询
+- 提供 locate/related/path_between 等 8+ 个 MCP 工具，答案附 file:line 引用
+- 增量重同步仅重新解析变更文件；支持跨仓库引用与跨语言调用链追踪
+- 18 种语言加 SQL/Oracle 活库自动检测；解析与嵌入默认本地运行
 
 ## 适用场景
 
-- 让编码代理准确回答谁调用某函数、改动波及哪些代码
-- 跨语言追踪一次请求从 UI 到数据库的完整路径
-- 在 pull request 上只运行受变更影响的测试
+- 让编码 agent 回答谁调用这个函数、改动影响哪些代码等结构问题
+- 在多个仓库间追踪跨语言调用链（TypeScript 到 C# 到 PL/SQL）
+- 根据 diff 只运行需要的测试
+- 本地查看与浏览代码调用图
 
 ## 场景标签
 
@@ -37,7 +38,7 @@ Auryn 将代码库解析为存于 FalkorDB 的代码图（函数、类型、表�
 
 ## 证据(README 行号)
 
-> L5: Auryn turns any codebase into a queryable codegraph in FalkorDB.
+> L6: Your agent traverses it over MCP and answers from real structure, with file and line citations, instead of grepping 
 > L37:     A -- MCP tools --> M[Auryn]
 > L43: 2. **Store.** The codegraph lives in FalkorDB, on your machine or a server you run.
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `367a344c7da8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8f61afd8c20e` · [字段定义](../../DATASET.md)*

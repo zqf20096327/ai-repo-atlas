@@ -2,9 +2,9 @@
 
 ⭐ 121 · CSS · 推送 2026-12-20 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
-**Hyprland/Omarchy 桌面 dotfiles 与主题截图档案，含本地 AI 组件**
+**Hyprland 桌面 dotfiles 与本地 AI 配置的截图档案库**
 
-以 Hyprland 桌面配置（dotfiles）为主的个人仓库，按时间线归档 Waybar/Quickshell/Noctalia/Caelestia 等桌面的主题、Rofi 配色与截图；另含 local-ai 部分：基于 rs-agent 的 RailBot Rust 单二进制聊天 UI（内嵌 ui.html，无 npm/打包器），以及 Qwen 模型在 Zed Local 中运行的记录。仓库声明为自定义集成配置，需自行适配系统，MIT 许可。面向希望复用这些桌面配置与本地 AI 界面的 Linux 用户。
+按时间线归档的 Hyprland/Waybar/Quickshell/Omarchy 桌面配置（dotfiles）展示仓库，收录 2024 年至今的主题截图与配色方案（Nord、Gruvbox、Catppuccin、Everforest 等），涉及 Noctalia-Shell、Caelestia-Shell、DankMaterialShell 等 Quickshell 界面。另含 local-ai 部分：Rs-Agent/RailBot Rust CLI 的本地 agent 界面主题（ChatGPT/Aistudio/Claude/Gemini 风格 JSON），及 Qwen 模型在 Zed 本地运行的截图。README 以图片展示为主，末尾声明 MIT 许可并提示需按系统自行适配。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- RailBot：Rust 单二进制聊天 UI，内嵌 HTML，启动 <1ms
-- 多套 Hyprland/Waybar/Quickshell 主题与配色配置归档
-- 本地运行 Qwen 3.6 35B-A3B gguf 模型的使用记录
-- ChatGPT/Claude/Gemini/AI Studio 风格的 RailBot 主题 JSON
+- Hyprland/Waybar/Quickshell/Omarchy 多套主题的截图时间线归档
+- RailBot：基于 rs-agent 的 ~7.8 MiB Rust 单二进制本地 agent UI，UI 内嵌二进制
+- 主题以独立 JSON 文件组织，可调整颜色、圆角、字体等
+- MIT 许可，声明需自行适配系统
 
 ## 适用场景
 
-- 复用 Hyprland/Omarchy 桌面主题与 Rofi 配色
-- 参考 Noctalia/Caelestia shell 的配置方式
-- 获取本地 LLM 聊天界面的 Rust 实现参考
+- 寻找 Hyprland/Waybar/Quickshell 桌面主题与布局参考
+- 搭建 Omarchy 桌面时挑选 shell 与配色方案
+- 参考本地 Rust agent UI（RailBot）的轻量实现思路
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Hyprdots
-> L5: RailBot is built on the rs-agent CLI as a standalone ~7.8 MiB Rust binary. No need for Tauri or React. Security and 
-> L404:  - These are custom integrated. Adapt to your system. MIT license
+> L264: # Ai local-ai
+> L411:  - These are custom integrated. Adapt to your system. MIT license
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `18e37d4d0b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `fe879cfb754b` · [字段定义](../../DATASET.md)*

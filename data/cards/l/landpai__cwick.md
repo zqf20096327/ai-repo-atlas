@@ -2,44 +2,44 @@
 
 ⭐ 275 · C · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护 · 中文 README
 
-**在单台 Apple Silicon Mac 上完整运行 13 个大模型检查点的纯 C 推理引擎**
+**在 Apple Silicon Mac 上运行完整未剪枝大模型检查点的 C 推理引擎**
 
-用单个 C11 二进制读取按发布形态保存的完整检查点（不剪枝、不降 top-k、不转换），通过 SSD 流式读取权重，在同一时刻驻留一个模型并热切换，以 OpenAI 兼容 API 提供文本/多模态对话、文生图、文生视频、文生音乐与全双工语音。设计点为 128 GiB 内存的 Apple Silicon，依赖仅为 macOS 系统框架与 clang，支持 Metal 加速，明确不支持 NVIDIA 与 ROCm。项目声明由 AI agent 在测试-基准循环中从零编写。
+纯 C 实现的端侧推理引擎，读取原始发布的检查点（18–475 GiB）不做量化转换，通过 OpenAI 兼容 API 与异步任务 API 服务文本、图像、视频、音乐与语音共十四个特定检查点；利用 SSD 流式读取与内存规划在 128 GiB 机器上运行超过内存的 MoE 模型。单一二进制，仅链接 macOS 系统框架，无 Python 依赖；同一时间常驻一个模型，可通过 /v1/models/switch 热切换。项目声明整个引擎由 AI agent 在优化-编译-部署-反馈循环中从零编写。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 13 个检查点端到端支持：文本/多模态、图像、视频、音乐、语音管线
-- 单个 C 二进制，无第三方依赖、无转换步骤、无 Python
-- 以 SSD 作为内存层级的一部分，完整检查点可大于物理内存运行
-- 提供 OpenAI 兼容 API、内置 Web 控制台与 /v1/metrics 指标
+- 完整运行检查点：不剪枝专家、不降低 top-k、不做运行时转换
+- SSD 作为内存层级的一部分，233–475 GiB 权重可流式运行于 128 GiB 内存
+- OpenAI 兼容 API 加上基于预填充分布的决策服务接口
+- 内置 Web 控制台与 /v1/metrics 监控，Metal 后端为 Apple Silicon 默认
 
 ## 适用场景
 
-- 在 Mac 本地以 OpenAI 兼容 API 运行未剪枝的大模型
-- 本地文本生成图像、视频与音乐
-- 通过 WebSocket 部署全双工语音对话
+- 在 Mac 上本地部署未剪枝的开源 MoE 大模型
+- 通过兼容 OpenAI 的 API 为应用提供文本/图像/视频/音乐生成能力
+- 把已部署模型作为概率决策服务输出结构化判定
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `多模态` · 领域:内容生成
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: **CWICK runs a complete, never-pruned large model on a single Apple Silicon Mac.**
 > L9: checkpoint as published and serves it through an OpenAI-compatible API.
-> L65: exception. And **the same resident model answers two ways**: an OpenAI-compatible chat
+> L79: * An inference engine specialized for a small set of checkpoints can be far
+> L121: * **Apple Silicon**, with 128 GiB as the design point. The planner reads the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e297a7085191` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c1d99aa81ddd` · [字段定义](../../DATASET.md)*

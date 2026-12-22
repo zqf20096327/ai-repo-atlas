@@ -2,9 +2,9 @@
 
 ⭐ 653 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 组织维护 · 中文 README
 
-**本地优先的 AI 原生邮件客户端，聚合多邮箱收件箱**
+**本地优先的桌面邮件客户端，内置 AI 助手与翻译**
 
-基于 Rust 核心与系统 WebView（Tauri）构建的桌面邮件客户端，支持 Gmail、Outlook、QQ 邮箱等多服务的统一收件箱，任意 IMAP/SMTP 服务器可手动添加。本地缓存邮件与全文搜索，无账号、无遥测；正文在沙箱中渲染、远程图片默认拦截。内置 AI 助手可跨账户找待回复邮件、起草回复并整理收件箱，操作前需确认，可通过本地 MCP 服务器接入其他工具；翻译开箱即用或使用自备 DeepL/Microsoft/Google key。支持桌面三平台安装包、Homebrew、源码构建与自托管 Web 版。
+基于 Rust 核心 + Tauri/系统 WebView 的跨平台邮件客户端，支持多账户统一收件箱、IMAP IDLE 推送、草稿与队列发送、本地全文搜索与沙箱渲染。AI 部分：内置助手跨账户寻找待回复邮件、起草回复并整理收件箱，其操作附带说明并引用来源邮件；支持接入自配置模型供应商或本地 Ollama；另提供本地 MCP 服务器供客户端连接。数据全部存于本地，无账户/遥测；同步初始窗口为 30 天、每文件夹每轮最多 1,000 封。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 多邮箱统一收件箱，内置常用服务商配置，支持任意 IMAP/SMTP/POP3 手动添加
-- 内置 AI 助手起草回复并整理收件箱，可连接本地 MCP 服务器
-- 本地优先：邮件/草稿/附件存本地，无 MailX 账号、云中继或遥测
-- 沙箱渲染与远程图片拦截等安全阅读机制
+- 内置 AI 助手：寻找待回复、起草回复、整理收件箱，引用来源邮件并需确认后操作
+- 本地 MCP 服务器（默认关闭）供本地客户端访问账户、草稿与发送
+- 翻译开箱即用，或接入 DeepL/Microsoft/Google 自有密钥
+- 本地优先：无账户、无云中继、无遥测，支持 WebDAV/S3/Gist 等端到端加密配置同步
 
 ## 适用场景
 
-- 把多个个人/工作邮箱聚合到一个收件箱统一阅读
-- 让 AI 助手起草回复并整理积压邮件
-- 断网或注重隐私时仍可本地阅读与搜索邮件
-- 自托管服务器在浏览器中使用邮件客户端
+- 把 Gmail、Outlook、QQ 邮箱等多个账户合到一个收件箱阅读
+- 让 AI 助手起草回复并整理收件箱
+- 在无遥测的本地环境中管理邮件
+- 自托管 MailX Server 在浏览器中使用邮件客户端
 
 ## 场景标签
 
- · 领域:桌面应用/邮件通信
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.
-> L30: - **Fast and light** — Built on a Rust core and the system WebView, with no bundled browser engine. MailX opens str
+> L29: - **Every account, one inbox** — Add as many mailboxes as you like and read them together. Gmail, iCloud, Outlook, 
 > L36: - **AI native** — The built-in assistant finds what needs a reply across all accounts, drafts responses, and helps 
-> L41: - **Local first** — Mail, drafts, and attachments live on your computer, with local full-text search and zero MailX
+> L161: |AI assistant & summaries|Your configured model provider (or local Ollama)|Sent only after first-time consent; att
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d65f3633cf54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ad704c4f68d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 148 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
-**Go 编写的模型无关终端 AI 编码 Agent 运行时**
+**终端 AI 编程 agent 的 Go 单二进制运行时**
 
-以单个原生 Go 二进制分发的终端 Agent 工具，无需 Node.js/Python。定位为模型无关的 Agent 运行时（harness），通过系统提示词、persona、skills 和工具塑造 Agent 行为；支持子 Agent、跨会话消息、Flow 协作蓝图，可配置执行权限并检查模型上下文与工具调用。会话可继续与恢复，另有免 TUI 的管道友好的 print 模式。通过 brew、安装脚本或 go install 安装，Apache 2.0 许可。
+用 Go 编写的终端 agent 运行时，单一原生二进制，无需 Node.js 或 Python。提供系统提示词、persona、skills、tools 等机制来塑造 agent 行为，支持子代理并行与跨会话 /group 消息，可配置执行权限并查看模型上下文与工具调用。README 给出 Homebrew、安装脚本、PowerShell、go install 及源码构建五种安装途径，支持交互、一次性、管道打印等运行模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单个原生 Go 二进制，最小上下文开销，无需 Node.js 或 Python
-- 模型无关运行时，经系统提示词/persona/skills/工具塑造 Agent 行为
-- 多 Agent 协调：子 Agent、跨会话消息、Flow 蓝图
-- 可配置执行权限并检查模型上下文与工具调用
+- 单一原生 Go 二进制，无 Node.js/Python 依赖
+- 通过 system prompts、personas、skills、tools 定制 agent 行为
+- 子代理并行与跨会话 /group 消息协调
+- 可配置执行权限并检视模型上下文与工具调用
 
 ## 适用场景
 
-- 在终端运行模型驱动的编码助手会话
-- 通过子 Agent 与会话组协调多 Agent 任务
-- 以 print 模式将 Agent 输出接入管道脚本
-- 配置执行权限并检查模型上下文与工具调用
+- 在终端里与所选模型进行交互式 agent 会话
+- 通过管道模式（san -p）在脚本中调用 agent
+- 在本地检视并控制 agent 的工具调用与上下文
+- 按 persona/skills 扩展自定义 agent 行为
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L24: - **Small and fast** — A single native Go binary with minimal context overhead. No Node.js or Python required.
 > L25: - **A less opinionated harness** — A model-agnostic runtime with a consistent interface for shaping agent behavior 
-> L27: - **Control and visibility** — Configure execution permissions and inspect model context and tool calls.
-> L88: Run `san`, then choose a model and add its API key when prompted.
+> L91: san                          # interactive
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9a056a8593ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64a7f74350fa` · [字段定义](../../DATASET.md)*

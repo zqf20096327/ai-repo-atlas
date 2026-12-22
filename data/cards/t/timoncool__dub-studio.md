@@ -2,9 +2,9 @@
 
 ⭐ 359 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/timoncool/dub-studio) · [官网](https://timoncool.github.io/dub-studio/) · 个人维护
 
-**Windows 离线 AI 视频配音工作台：克隆原声配音并翻译字幕**
+**Windows 离线 AI 视频配音工作室：本地声音克隆+翻译+字幕**
 
-面向 Windows 用户的完全本地化视频配音工具：将视频按说话人分离、克隆音色并重配为目标语言，同时翻译字幕、对画面内嵌文字做 OCR 定位替换。管线为 Rust + 原生 C++/CUDA 引擎（GGUF/ONNX），单个 .exe 免 Python，模型与运行时由应用在首次运行时自行下载。支持五种模式（完整配音/画外音/字幕/趣味改写/转写）、批量处理、多语言导出，并内建 MCP 服务器供 Claude Code、Cursor 等代理驱动全部功能。重负载阶段可按需经 OpenRouter 卸载到云端，默认全部关闭。
+面向 Windows 的本地视频配音工作室：将视频重配为另一语言，包含说话人声音克隆、字幕翻译、画面内文字本地化。五 种模式（完整配音/旁白/字幕/趣味改写/带说话人分离的转录）。管线由 Rust + 原生 C++/CUDA 引擎（GGUF/ONNX）构成，单文件 .exe，无 Python/torch；模型、CUDA 运行时与 ffmpeg 由应用在首次运行时下载。默认全本地运行，翻译/视觉/TTS/转录阶段可选经 OpenRouter 上云。要求 NVIDIA GPU（8GB+ VRAM），另提供 MCP 接口供 agent 驱动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单原生 .exe，无 Python/torch，模型与 CUDA/ffmpeg 由应用一键下载
-- 本地音色克隆（Higgs Audio v3 等 4 个引擎）与说话人分离、角色选角
-- 画面内嵌文字 OCR 检测、模糊并在原位替换为本地化标题
-- 内建 MCP 服务器（127.0.0.1:8793），代理可完成建项到导出全流程
+- 声音克隆配音：Higgs Audio v3、Qwen3-TTS 等多引擎可选
+- PP-OCR 画面文字检测+模糊+样式匹配的本地化替换
+- 本地开放 MCP 服务（127.0.0.1:8793），agent 可驱动全部功能
+- 各阶段可在 GPU/CPU/云之间独立切换，多档量化适配 8-32GB 显存
 
 ## 适用场景
 
-- 把外语视频整段配音成本地语言且保留说话人音色
-- 给视频烧录翻译字幕或卡拉OK样式转写
-- 把画面里的原文横幅/标题替换成目标语言
-- 通过 Claude Code 等代理批量驱动配音流水线
+- 把视频整片配成另一种语言并保留说话人音色
+- 为视频生成翻译字幕并替换画面内文字
+- 生成按说话人分离的转录稿（SRT/TXT）
+- 通过 Claude Code 等 agent 批量自动化配音流程
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `ff1594c80b0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a7b9d9af071f` · [字段定义](../../DATASET.md)*

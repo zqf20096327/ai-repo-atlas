@@ -1,10 +1,10 @@
 # Zijian-Ni/awesome-ai-agents-2026
 
-⭐ 261 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护
+⭐ 261 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护 · 中文 README
 
-**面向开发者与选型者的 2026 AI Agent 资源策展清单**
+**面向开发者的 2026 AI Agent 生态策展清单（40+ 类别）**
 
-以 awesome list 形式收录 2026 年的 AI 模型、Agent 框架、工具、协议与学习资源，按 40 余个分类组织（基础模型、多模态、MCP/A2A 协议、框架、编码 Agent、安全、RAG、本地运行时、评测等），每个分类给出条目数量统计。条目带状态标签体系：New/Stale/Archived/Unverified/Hot 等标注成熟度与维护状态，并单列中国生态分类。另提供场景指南、技术栈组合、对比表与 Anti-Picks 反选清单，MIT 许可，接受 PR 贡献。
+以 awesome-list 形式收录 2026 年 AI 模型、Agent 框架、协议、工具与学习资源的策展目录，按 Foundation Models、Agent Protocols（MCP/A2A）、Frameworks、Coding Agents、RAG、本地运行时、评测等 40 余个类别组织，条目附分类计数。设有状态标签体系（New/Stale/Archived/Unverified/Audited 等）标注项目成熟度，并提供 Scenario Guide、Stack Recipes、Compare 表与 Anti-Picks 辅助选型，含中文生态与多语言版本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40+ 分类目录，含 335+ 基础模型与 70+ Agent 框架条目
-- 状态标签体系标注条目成熟度（Stale/Archived/Unverified/Audited 等）
-- 附场景指南（117 条映射）、23 个技术栈组合与 42 条 Anti-Picks
-- 单列中国 AI 生态分类（55+ 条目），提供中/日语言入口
+- 40+ 类别的模型/框架/工具策展条目（345+ 基础模型、70+ Agent 框架等）
+- 状态标签体系区分 New/Stale/Archived/Unverified/Audited 等项目状态
+- 提供 Scenario Guide（117 项）、Stack Recipes（23 项）与 Compare 对比表
+- 含中文生态专区与多语言版本入口
 
 ## 适用场景
 
-- 为 Agent 项目选型框架、运行时或网关时查找候选
-- 按业务场景查找对应的 Agent 工具组合
-- 跟踪某个分类下工具的活跃度与维护状态
+- 按场景为 Agent 项目查找合适的框架或工具
+- 了解某类别下有哪些活跃或已归档的项目
+- 通过对比表与 Anti-Picks 辅助技术选型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ce4c05ccf517` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5ea0cc3f97bf` · [字段定义](../../DATASET.md)*

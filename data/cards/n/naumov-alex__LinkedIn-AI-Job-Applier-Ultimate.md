@@ -2,9 +2,9 @@
 
 ⭐ 193 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
 
-**求职者的 LinkedIn/Indeed 自动投递机器人**
+**面向求职者的 LinkedIn/Indeed 自动投递机器人，LLM 生成定制简历**
 
-基于浏览器自动化（Patchright/Playwright 补丁版）的求职机器人：解析用户简历，按职位生成定制简历，用 LLM 回答申请表问题，统计职位描述中的技能需求，并通过 Telegram 发送运行报告。支持 LinkedIn 与 Indeed 双平台，本地用 Microsoft Presidio 对简历做匿名化后再发送给 LLM 提供商（非 Easy Apply 职位不匿名化）。提供本地 Web 监控面板、LinkedIn 消息分类、自动加联系人等辅助工作流。作者声明站点 UI 变动可能导致功能随时失效；Indeed 因 CAPTCHA 与外跳链接限制自动化效果。
+Python 编写的自动化求职机器人，通过 Patchright（Playwright 补丁版）操作 LinkedIn 与 Indeed 页面：解析用户简历、按职位生成定制简历、用 LLM 回答申请问题、统计职位技能需求，并通过 Telegram 发送运行报告。数据经 Microsoft Presidio 本地匿名化后再发送给 LLM 提供商。支持 Docker 运行、无头模式、24 小时定时任务与本地监控面板；README 提示站点 UI 变更可能导致功能失效。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 定制简历生成与申请表问答，支持跳过信息不足的问题
-- Microsoft Presidio 本地匿名化简历后再发给 LLM
-- Patchright 浏览器自动化与 headless 模式，支持 Docker 部署
-- 技能需求统计与 Telegram 报告、本地监控面板
+- 支持 LinkedIn 与 Indeed 双平台自动投递，JOB_SITE 一键切换
+- 发送前用 Microsoft Presidio 本地匿名化个人信息（部分场景除外）
+- 支持 Gemini、OpenAI、Claude、Ollama、OpenRouter 等多个 LLM 提供商
+- 本地 Web 监控面板与 Telegram 报告通知
 
 ## 适用场景
 
-- 自动筛选并投递 LinkedIn 上的合适职位
-- 按职位描述批量生成定制简历
-- 统计目标岗位的高频技能以调整简历
-- 手动浏览职位但让 AI 辅助填写申请表
+- 批量申请 LinkedIn/Indeed 上符合搜索条件的职位
+- 按职位描述自动生成匹配度高的定制简历
+- 统计目标岗位最热门的技能以调整简历
+- 在服务器上以无头模式定时运行求职任务
 
 ## 场景标签
 
-`浏览器自动化` `AI 写作` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: 🤖 AI-powered bot that **auto-applies** to jobs on **LinkedIn** and **Indeed**. It parses your resume, generates tai
-> L55: * **🎯 Improved Intelligent Resume Generation:** Uses AI to tailor every generated resume to the current vacancy for
+> L66: * **🤖 AI-Powered Resume Parsing:** Automatically parses your resume from a text file into a structured format using
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `54d9f06a9ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `32e5c62c74df` · [字段定义](../../DATASET.md)*

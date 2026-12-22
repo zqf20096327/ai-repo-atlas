@@ -2,9 +2,9 @@
 
 ⭐ 439 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
-**面向开发者的自适应编码 Agent CLI，内置 30 家供应商适配**
+**面向开发者的自适应编码 Agent CLI，内置 30 家模型适配**
 
-Tau 是一个终端内运行的编码 Agent 工具（coding harness）：通过 npm 安装后用 `/login` 选择供应商即可使用，内置 30 个供应商的原生适配器（直连各家 API，非路由/代理层）。Agent 循环包含工具、skills、subagents、MCP、LSP 与 hooks；提供会话编排（orchestrate/peer）、终端内渲染（Mermaid/LaTeX/图片/表格）、影子 git 快照与 `/rewind` 回溯、免配置 web 搜索、远程/共享会话、持久 Python kernel 与浏览器自动化。语言服务器默认关闭以降低启动内存，可选开启。
+Tau 是终端中运行的编码 Agent harness：内置完整的 agent 循环（工具、技能、子代理、MCP、LSP、hooks），通过 30 个原生适配器直连各家 provider API，无代理层。提供多会话编排、终端内渲染（Mermaid/LaTeX/图表/图片）、快照与 /rewind 回溯、对话导航器、内置免费 web 搜索、持久 Python kernel 批处理数据，以及手机远程控制与共享会话。通过 npm 安装，需 Node.js 24 LTS（兼容 20.19+/22.12+）、Git、Bash 与 gh。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Tau 是一个终端内运行的编码 Agent 工具（coding harness）：通过 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 30 个供应商原生适配器，直连 API，支持流式与限流处理
-- 完整 agent 循环：工具、skills、subagents、MCP、LSP、hooks
-- 影子 git 快照与 /rewind 支持代码/对话回滚
-- 持久 Python kernel 将多文件工作流压缩为单轮执行
+- 30 个 provider 原生适配器，直连各家 API 非路由代理
+- --orchestrate 多会话编排，各 worker 独立目录/provider/模型
+- 影子 git 快照与 /rewind 会话内回溯（代码/对话可分别还原）
+- 持久 Python kernel 将批量数据处理压缩为单轮执行
 
 ## 适用场景
 
-- 在终端里让 Agent 规划、执行并自检编码任务
-- 在多个供应商/模型间切换并编排并行会话
-- 让 Agent 通过真实 Chrome 窗口完成网页操作与前端调试
-- 用手机扫码远程查看并控制本机上的 Agent 会话
+- 在终端中用多个 provider 驱动编码 agent 完成开发任务
+- 用一个编排会话把任务分派给多个并行 worker 会话
+- 通过手机扫码远程查看并批准机器上的 agent 会话
+- 对多文件/CSV 数据做单轮 Python 批处理以减少上下文消耗
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+ · 领域:开发者工具/编码 Agent
 
 ## 证据(README 行号)
 
 > L11: Tau is an adaptive coding harness that is simple to use. It costs less to run, gives you higher quality output, and
-> L53: 30 providers with native adapters. See the full list and per-provider notes in **PROVIDERS.md**.
 > L63: Everything a full agent loop needs is built in: tools, skills, subagents, MCP servers, LSP and hooks. It all works 
+> L71: Start one session with `tau --orchestrate` and it hands the real work to other Tau sessions on your machine: each w
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c320abda9662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `021b28409f13` · [字段定义](../../DATASET.md)*

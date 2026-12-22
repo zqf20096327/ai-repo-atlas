@@ -2,9 +2,9 @@
 
 ⭐ 378 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：私有数据 RAG、自然语言查询与 agent 接入**
+**自托管 AI 网关：私有 RAG、自然语言数据查询与工具调用代理**
 
-ORBIT（Open Retrieval-Based Inference Toolkit）是自托管的 AI 网关，将数据库、文档和 API 接入通过 YAML 配置的 adapter，对外暴露一个 OpenAI 兼容端点；支持 RAG 检索（含混合检索与重排序）、MCP 工具调用、A2A agent 协调、多模态文档/图像问答与结构化决策输出。内置管理面板提供 API key、用户、SSO、审计日志、配额与成本估算；数据可存 SQLite/PostgreSQL/MongoDB。Docker 镜像捆绑 Ollama 本地推理，也可切换 OpenAI/Gemini/OpenRouter/Cohere 云端模型。
+ORBIT（Open Retrieval-Based Inference Toolkit）是一个自托管 AI 网关，将数据库、文档与 API 接入统一检索层，通过 OpenAI 兼容端点对外提供对话、RAG 与代理服务。内置管理面板提供 API 密钥、用户、审计日志、配额、SSO、PII 检测与 MCP 工具管理；数据可存 SQLite/PostgreSQL/MongoDB。Docker 快速启动附打包的本地模型，无需 API key；也支持发布包脚本在本地运行（Python 3.12+、Ollama）。Apache 2.0 许可，无付费功能门槛。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是自托管的 AI 网关，将
 
 ## 能力要点
 
-- 一个 OpenAI 兼容端点统一本地与托管模型，支持 provider fallback 与自动模型选择
-- YAML adapter 接入文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
-- 内置 MCP 工具调用、OAuth 登录支持与 A2A agent 协调
-- 管理面板集成 SSO、RBAC、PII 检测、审计日志，无付费层级
+- 通过 YAML 适配器接入文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
+- 一个 OpenAI 兼容端点访问本地或托管模型，支持 provider 回退与自动模型选择
+- 内置管理面板：API 密钥、用户、SSO、审计日志、配额、PII 检测与 MCP 工具
+- 支持 MCP 工具调用、A2A 代理协作与离线（air-gapped）部署
 
 ## 适用场景
 
-- 在自己的基础设施（含离线环境）上自托管私有数据问答
-- 用自然语言查询 SQL/NoSQL 数据库和文档
-- 为多个 agent 接入统一的 MCP 工具与模型网关
-- 构建带流式输出和文件上传的自定义聊天应用
+- 在自有基础设施上用自然语言查询 SQL/NoSQL 数据库与文档
+- 为内部系统搭建统一 OpenAI 兼容 API 网关并做密钥与审计管理
+- 接入 MCP 工具构建可执行操作的代理
+- 离线环境中用本地模型部署文档问答
 
 ## 场景标签
 
-`模型网关` `RAG` `数据分析` · 领域:Agent 开发
+`RAG` `文档问答` `数据分析` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9:  **Ask questions across your databases, documents, and APIs through one OpenAI-compatible endpoint.**
 > L10:  Self-hosted AI gateway for RAG, agents, and natural-language data access. Works with local or hosted models.
 > L245: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
+> L29:  Production-ready from day one: monitoring, API keys, users, audit logs, and MCP tools in one admin UI, with no pai
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `be3e9928f759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8986086230dc` · [字段定义](../../DATASET.md)*

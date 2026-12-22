@@ -2,9 +2,9 @@
 
 ⭐ 162 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**面向 AMD Strix Halo 单一 GPU 架构的本地 LLM 推理引擎**
+**面向 AMD Strix Halo 的本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
-用 C++20/HIP 与 Rust 编写、针对 AMD Ryzen AI Max+ 395（gfx1151）的推理引擎，通过 OpenAI Chat/Responses 与 Anthropic Messages API 提供五个 MoE 模型家族的服务。机制上采用经目标模型校验的投机解码（MTP/DSpark）、统一动态 GPU KV 池（前缀共享、SSD 溢出、暂停恢复）及 EXL3/MXFP4 量化包。限制：仅支持该 GPU 架构，Linux x86_64，需 96–128 GB 内存，默认仅监听 127.0.0.1。
+针对 AMD Ryzen AI Max+ 395（gfx1151）单 GPU 架构的原生 C++/HIP 与 Rust 推理引擎：Rust 服务端进程内加载 EXL3 与 MXFP4 插件，服务 Mistral 5 Nano、Qwen4、Flash-Next、GLM-5.3、DeepSeek-V4.1 五个 MoE 模型家族，输出 OpenAI Chat/Responses 与 Anthropic Messages API。机制包括经目标模型验证的精确投机解码（MTP/DSpark）、带前缀共享与 SSD 卸载的统一动态 GPU KV 池、最多 16 流并发，附 Kilomulti 网关与仪表盘。要求 96–128 GB 统一内存与 ROCm 10.2，README 声明为面向单一 GPU 架构的研究软件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 提供 OpenAI 与 Anthropic Messages 兼容 API，含视觉与 --lora
-- 经目标模型校验的投机解码（MTP、DSpark、DFlash2）
-- 统一动态 GPU KV 池：前缀共享、SSD 溢出、最多 16 流
-- Kiln 多模型网关与仪表盘
+- 支持 OpenAI Chat/Responses 与 Anthropic Messages API，含视觉与 --lora
+- 精确投机解码（MTP、DSpark、DFlash2）由目标模型验证
+- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 卸载
+- 源码构建与预编译发布两种安装方式，后者内置私有 ROCm 运行时
 
 ## 适用场景
 
-- 在 Strix Halo APU 上本地运行 MoE 大模型并向客户端提供 API
-- 单卡多流并发推理服务
-- 长上下文（1M）本地部署实验
+- 在 AMD Strix Halo APU 上本地部署并服务大型 MoE 模型
+- 为本地模型提供 OpenAI/Anthropic 兼容接口供客户端调用
+- 多客户端并发访问时的 KV 缓存与流式吞吐管理
 
 ## 场景标签
 
-`推理引擎` `模型量化` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `83afa892f33a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d2a2a63c5bb1` · [字段定义](../../DATASET.md)*

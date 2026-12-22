@@ -2,9 +2,9 @@
 
 ⭐ 589 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
 
-**π₀ 机器人基础模型架构的 PyTorch 独立实现库**
+**π₀ 机器人基础模型架构的 PyTorch 复现，供研究训练使用**
 
-对 Physical Intelligence 提出的 π₀ 机器人基础模型架构的 PyTorch 实现：采用 Transfusion 式结构并引入 flow matching 生成策略、参数分离（mmDIT Joint Attention），构建在 PaliGemma 2B 预览视觉语言模型之上。提供 π0 模型类、可选 value expert（π₁ 连续优势条件与测试时 QGF）、以及用于在线学习的 EFPO 封装类，通过 pip 安装并以 Python 代码方式调用训练与动作采样接口。
+对 Physical Intelligence 提出的 π₀ 机器人基础模型架构的 PyTorch 实现：在 PaliGemma 2B 预训练视觉语言模型之上，采用 flow matching 生成策略动作，参数分离设计源自 mmDIT 的 Joint Attention。提供 π₁ 风格的连续优势条件与测试时 QGF 采样开关（has_value_expert），并内置 EFPO 类支持在线强化学习。附带基于 PiZeroSix 的 RECAP 交互式模拟器与轨迹标注工具。以 Python 包形式发布，提供训练与动作采样示例代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 实现 π₀ 架构：flow matching 策略生成与 mmDIT Joint Attention 参数分离
-- 基于 PaliGemma 2B 预训练视觉语言模型构建
-- 提供 EFPO 类封装支持在线强化学习
-- 支持 value expert 选项与测试时 QGF 引导的动作采样
+- π₀ 架构实现：flow matching 策略生成 + PaliGemma 2B 底座
+- has_value_expert 开关支持连续优势条件与测试时 QGF
+- EFPO 类封装支持在线学习，需自备环境
+- RECAP 交互式模拟器与轨迹标注工具（recap init/serve）
 
 ## 适用场景
 
-- 复现或研究 π₀ 机器人操作策略模型的训练
-- 在自定义机器人环境中做在线策略学习实验
-- 基于视觉语言模型生成机器人动作轨迹
+- 复现或研究 π₀ 视觉-语言-动作模型架构
+- 在自备环境中对策略模型做在线强化学习微调
+- 用 RECAP 模拟器标注轨迹并构建机器人数据集
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `25b5b7e18ce8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `44a27d024eeb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 159 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
-**在 Android 手机上运行完整 OpenCode 服务器的客户端应用**
+**在 Android 手机上运行完整 OpenCode 服务器的客户端**
 
-在 Android 8+ 设备上通过 proot（免 root）解包 Ubuntu 24.04 并运行 `opencode serve`，为触屏提供聊天界面：支持图表与图片内嵌回复、artifacts 管理、多 agent 并行协作、SKILL.md 技能导入与生成、GitHub 设备码登录后的克隆/提交/推送/PR 操作，以及通过 MCP 服务器调用手机工具（通知、剪贴板、相机等）。提供 arm64/armv7 APK 及 Windows/macOS/Linux 桌面版；armv7 版仅作客户端连接电脑端 OpenCode。OpenCode 版本固定为 1.19.4。
+cl0udly 是一款非官方的 Android 客户端，通过 proot（免 root）在手机内解包 Ubuntu 24.04 并启动 `opencode serve`，为触屏提供聊天界面。Agent 可写并运行代码、生成图表与 SVG 图片、构建实时预览页面，并通过 MCP 服务器操作手机工具（通知、相机、剪贴板等）。支持多 agent 并行、SKILL.md 技能导入、GitHub 设备码登录。OpenCode 固定在 1.19.4 版本；因 Android 29+ 限制，以 APK 分发而非 Google Play。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- proot 免 root 在手机上运行完整 OpenCode 服务器（Ubuntu 24.04）
-- 回复内嵌图表、SVG 与实时预览 artifacts
-- OpenCode subagents 并行协作，每个可配置名称/角色/模型
-- 通过 MCP 服务器调用手机工具（通知、相机、剪贴板等，可逐项关闭）
+- proot 内运行完整 OpenCode 服务器，Android 8+ 免 root
+- 回复内绘制折线/柱状/饼图、数学图与 SVG
+- OpenCode subagent 并行的多 agent 团队
+- 经 MCP 服务器提供通知、相机、位置等手机工具
 
 ## 适用场景
 
-- 在无电脑的情况下让 AI agent 在手机上写代码并即时预览页面
-- 让 agent 操作手机功能（提醒、剪贴板、拍照等）完成任务
-- 扫码连接电脑端 OpenCode，在手机与电脑间同步聊天与记忆
+- 只带手机时让 agent 写代码并直接预览网页
+- 导入已有的 Claude/ChatGPT SKILL.md 技能
+- 通过 GitHub 让 agent 代为 clone、commit、push
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
 > L68: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
-> L85: - `api/` is a REST and SSE client for OpenCode 1.x.
+> L91: OpenCode is pinned to 1.19.4 (`RuntimeController.OC_VERSION`), the version the app is tested against.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0b406949c207` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0b272a74bfcd` · [字段定义](../../DATASET.md)*

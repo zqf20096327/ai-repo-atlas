@@ -2,9 +2,9 @@
 
 ⭐ 275 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
 
-**自托管个人每日新闻简报助手，带事实核查守卫**
+**自托管个人每日新闻简报助手，夜间读源并推送带核验的简报**
 
-自托管的消息简报 agent：夜间读取约 400 个新闻、AI 实验室、Hacker News、GitHub、arXiv 与市场信息源，经 LLM 分诊与主编筛选后，每天向 Discord、Telegram 或 WhatsApp 发送一份附来源链接的简报。核心机制是确定性事实守卫：用代码而非模型逐句核对数字、人名、引文是否见于来源，并剥离标记防提示注入；支持离线演示、任意文本核查 CLI、冻结输入回放评测。运行需 DeepSeek 或 OpenAI 兼容 API key，日成本宣称低于 1 美元，支持 Docker Compose 部署。
+自托管的消息简报 agent：夜间读取约 400 个新闻、AI 实验室、Hacker News、GitHub、arXiv 与市场来源，经 LLM 分拣与主编挑选，每天早晨向 Discord、Telegram 或 WhatsApp 发送一份短简报。每条故事附来源链接，确定性代码守卫按数值、单位、货币、人名、引文核对模型输出，不支持的句子被删除；支持简体中文与英文输出、RSS 与 git 存档、冻结输入重放评估，以及独立 CLI 事实核查功能。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 确定性事实守卫：按数值/单位/币种核对数字、核对姓名引文，不实句子被剪除
-- 627 个信息源编目，支持自托管 RSSHub 扩展
-- Agent Skill 文件可装入 Claude Code、Codex 等 50+ 宿主
-- 冻结输入回放评测：可对比提示词或模型变更后的召回与盲 A/B
+- 613 个已编目来源，默认约 407 个开启，支持自托管 RSSHub
+- 确定性事实守卫按数值/单位/货币/人名/引文核对并剥离注入标记
+- Agent Skill 文件适配 Claude Code、Codex 及 50+ Agent Skills 宿主
+- 无需 API key 的 2 秒离线演示，验证全部 6 个守卫
 
 ## 适用场景
 
-- 每天早上在聊天渠道收到一份可核验来源的新闻简报
-- 发布前核查 AI 摘要中的数字与引文是否有出处
-- 给自己的 agent 增加一道事实核查步骤
-- 变更提示词或模型后回放历史数据量化效果
+- 每天早晨在聊天频道收到一份带来源链接的短新闻简报
+- 发布前核查 AI 摘要中的数字、人名与引文是否有出处
+- 为自家 agent 流水线加入事实核查步骤
+- 冻结某天输入后重放，量化提示词或模型改动的影响
 
 ## 场景标签
 
-`AI 助手` `模型评测` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L29: FactPack is a self-hosted briefing agent that reads ~400 sources overnight across news, AI labs, Hacker News, GitHu
-> L66: |**Selection**|one prompt|LLM triage → LLM editor-in-chief → quotas, diversity and dedup enforced in code|
 > L82:  🛡️ Deterministic fact guards Checks numbers by value, unit and currency, names and quotes against the sources, and
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1b4d1d24fc2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `28a5e879e05e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 192 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/swapnildahiphale/OpenSRE) · [官网](https://opensre.in) · 个人维护
 
-**自托管 AI SRE agent：自动调查生产事故并积累经验记忆**
+**自托管 AI SRE agent：自动调查生产事故并沉淀记忆**
 
-OpenSRE 是一个开源 AI SRE agent，自动调查生产事故、定位根因并从每次调查中学习。核心机制包括：Neo4j 情景记忆（回忆过往事故与解决方案）、服务依赖知识图谱（判断爆炸半径）、51 个面向 Datadog/Grafana/PagerDuty/Kubernetes/AWS 等工具的技能。默认直连 Anthropic，经可选 LiteLLM 代理支持多提供商。需 Docker 运行，本地开发模式仅供 localhost 使用，暴露到网络前需按 SECURITY.md 加固。
+面向 SRE 团队的自托管开源事故调查 agent：事故触发后自动调查并给出根因，结合情景记忆（Neo4j 中记录既往事故与解决方案）与服务依赖知识图谱（依赖遍历、爆炸半径），内含 51 个对接 Datadog、Grafana、PagerDuty、Elasticsearch、Kubernetes、AWS 等工具的技能。默认直连 Anthropic，可经 LiteLLM 代理接入其他提供商；提供 Web 控制台与 Slack/Teams 集成，依赖 Docker 运行，本地开发模式不适用于生产暴露。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ OpenSRE 是一个开源 AI SRE agent，自动调查生产事故、定位根因�
 
 ## 能力要点
 
-- 51 个生产技能接入 Datadog、Grafana、PagerDuty、Elasticsearch、Kubernetes、AWS 等
-- Neo4j 情景记忆与知识图谱，调查中通过 memory-search 调取过往方案
-- Web 控制台、Slack 与 Microsoft Teams 集成、Entra SSO 登录
-- 基于 Claude Agent SDK 的调查编排（root investigator → specialist subagents）
+- 51 个生产技能对接 Datadog/Grafana/PagerDuty/K8s/AWS 等
+- Neo4j 情景记忆在调查中调取既往解决方案（memory-search）
+- Neo4j 知识图谱映射服务依赖与爆炸半径
+- Web 控制台 + Slack/Teams 机器人 + Entra SSO 登录
 
 ## 适用场景
 
-- 自动调查生产事故并生成根因分析
-- 利用历史事故记忆复用既往处理方案
-- 从 Slack 或 Teams 中直接触发事故调查
-- 通过 EKS/Kind 集群注入故障做端到端演练
+- 3am 告警触发后让 agent 自动调查生产事故并给出根因
+- 在调查中复用团队既往同类事故的处理方案
+- 从 Slack 或 Teams 直接发起事故调查
+- 用 EKS 或 Kind 集群加 otel-demo 做端到端故障注入演练
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `69102246ec33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b1b3d6180908` · [字段定义](../../DATASET.md)*

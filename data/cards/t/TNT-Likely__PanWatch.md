@@ -2,9 +2,9 @@
 
 ⭐ 2,711 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TNT-Likely/PanWatch) · [官网](https://github.com/TNT-Likely/PanWatch#quick-start) · 个人维护 · 中文 README
 
-**自托管的A股/港股/美股AI盯盘与持仓分析工具**
+**自托管 AI 股票盯盘与持仓分析工具，覆盖A股/港股/美股**
 
-自托管的个人股票监控与投资工作台：管理多券商账户持仓与盈亏，通过 TradingAgents 九智能体流程（技术/情绪/新闻/基本面分析→多空辩论→风控→PM 决策备忘录）对持仓做深度分析，按盘前/盘中/收盘调度定时任务，支持 AND/OR 组合条件价格提醒、AI 评分机会列表、模拟交易，并通过 Telegram/企业微信/钉钉/飞书/Bark/webhook 推送。部署方式为 Docker 镜像，提供 PWA 与 iOS/Android 测试版客户端，内置 MCP 端点可接入 Claude Code、Cursor 等客户端。
+自托管的股票监控 Web 应用：管理多个券商账户持仓与盈亏、AI 评分的机会列表、组合条件价格提醒、模拟交易、定时 agent（盘前/盘中/收盘工作流），以及基于 TradingAgents 的九 agent 深度分析（分析师角色→多空辩论→风控→基金经理决策备忘录）。通过 OpenAI 兼容接口或 Ollama 接入模型，通知支持 Telegram/企业微信/钉钉/飞书/Bark/Webhook，提供 /mcp 端点供 Claude Code、Cursor 等 MCP 客户端接入。以 Docker 镜像分发，镜像默认时区 Asia/Shanghai，需显式设置 TZ。
 
 ## 筛选速览
 
@@ -16,25 +16,25 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- TradingAgents 深度分析：四个分析师角色加多空辩论、风控与 PM 决策
-- 盘前/盘中/收盘定时 Agent，自动过滤交易所节假日
-- MCP 服务端：23 读/10 写工具、PAT 鉴权与内置 Prompts
-- PWA 可安装到手机主屏，iOS TestFlight 与 Android 封闭测试
+- TradingAgents 九 agent 深度分析：多空辩论、风控审查、基金经理决策与推理轨迹
+- 定时 agent：盘前展望、盘中监控、每日报告，自动过滤交易所节假日
+- MCP 接入：24 个读取工具、10 个可选写入工具、4 个内置 Prompt，配 PAT 鉴权
+- 价格提醒支持 AND/OR 组合条件、冷却、每日上限与多通知渠道
 
 ## 适用场景
 
-- 自托管监控A股/港股/美股持仓并接收实时提醒
-- 对单只股票跑九智能体深度分析获取决策备忘录
-- 模拟交易跟踪信号策略的净值表现
-- 把持仓数据作为 MCP 后端接入 Claude Code/Cursor
+- 自托管监控我持有的 A股/港股/美股仓位并获得 AI 分析报告
+- 用 Telegram 或钉钉/飞书接收盘中价格提醒与每日复盘
+- 把持仓数据作为 MCP 后端接给 Claude Code 或 Cursor 查询
+- 用模拟交易跟踪信号策略的资金曲线
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `300c2f0c33de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4bf13d856858` · [字段定义](../../DATASET.md)*

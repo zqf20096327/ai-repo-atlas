@@ -2,9 +2,9 @@
 
 ⭐ 1,023 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
 
-**BYOK 录音伴侣 App：配自有 ASR/LLM 密钥完成转录与摘要**
+**BYOK 录音伴侣应用：录音转写、说话人分离与 AI 摘要**
 
-面向 Vobot V05E 录音笔、Apple Watch 与 iPhone 音频导入场景的原生客户端工作流：连接 BLE 录音设备下载录音并管理本地录音库，通过用户配置的 Azure Speech 或本地 faster-whisper 兼容 ASR 端点转录（Azure 支持最多 10 说话人分离），再用用户配置的 LLM 生成摘要、标题与翻译。用户自带 API key，无订阅费，第三方服务费用另付；本仓库为项目入口，含可选自托管服务器与 Docker 部署栈，可运行客户端在 nomily-ios 与 nomily-android 仓库。
+面向 iOS/Apple Watch 与 Android 的原生录音伴侣客户端（可运行客户端在 nomily-ios/nomily-android 仓库），本仓库为项目入口并含可选自托管网关。工作流：从 Vobot V05E BLE 录音笔、Apple Watch 或 iPhone 导入获取录音，经用户配置的 Azure Speech 或本地 faster-whisper 兼容 ASR 端点转写（Azure 支持最多 10 说话人分离），再用用户配置的 LLM 生成摘要、标题与翻译。用户自带 API key，无订阅费，第三方服务费用另付。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 原生 iOS/Apple Watch 与 Android 实现，非跨平台封装
-- 支持 Azure Speech 或本地 faster-whisper 兼容 ASR 端点，Azure 可分离最多 10 个说话人
-- LLM 摘要支持 OpenAI/Anthropic/Gemini/OpenRouter/Ollama 及自定义 OpenAI 兼容端点
-- 可选自托管服务器，提供 Docker 部署栈并支持 agent 经 MCP 访问
+- 支持 Azure Speech 与本地 faster-whisper 兼容 ASR 端点（WebSocket 12300 / HTTP 12301）
+- 摘要/标题/翻译可接 OpenAI、Anthropic、Gemini、OpenRouter、Ollama 或自定义 OpenAI 兼容端点
+- 提供 iOS/Apple Watch 与 Android 原生实现及可选 Docker 自托管网关
+- 可选 iCloud Drive/NAS/Nextcloud 存储录音与转写
 
 ## 适用场景
 
-- 用自有 API key 把录音转成文字并生成摘要
-- 在同一局域网内用本地 Whisper 与 Ollama 完成离线转录摘要
-- 通过 Apple Watch 录音并同步到 iPhone 处理
+- 会议/访谈录音自动转写并生成摘要与思维导图
+- 不依赖云服务商，在局域网内用本地 Whisper 与 Ollama 完成转写和摘要
+- 配合 Vobot V05E 录音笔在 iPhone/Apple Watch 上管理录音库
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L21: **BYOK voice-recording companion for Vobot V05E, Apple Watch, and audio imported on iPhone —
 > L104: - Transcribes live or recorded audio through Azure Speech or a user-operated
 > L107: - Generates summaries, titles, and translations with a configured LLM provider:
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `031a9ac10d8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6e873e9caa9c` · [字段定义](../../DATASET.md)*

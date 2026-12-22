@@ -1,10 +1,10 @@
 # Untru/1c-mcp
 
-⭐ 278 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Untru/1c-mcp) · 个人维护 · 中文 README
+⭐ 278 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Untru/1c-mcp) · 组织维护
 
-**1C:Enterprise 生态的 MCP 服务器策展目录**
+**面向 1C:Enterprise 生态的 MCP 服务器与 skills 目录**
 
-面向 1C:Enterprise 生态的 MCP 服务器、插件与 skills 集合目录，按 IDE 集成、活数据库/框架、元数据分析等章节组织条目。每条列出技术栈、MCP 传输方式、平台版本要求与维护状态，并提供按 GitHub 星数的每周自动更新榜单与按任务场景的入门索引表。收录 Claude Code、Codex、Cursor、VS Code Copilot 等助手接入 1C 的工具，支持 issue/PR 投稿。
+以 awesome-list 形式收录连接 AI 助手与 1С:Предприятие 的 MCP 服务器、插件和 skills 集合：按 IDE 集成、活数据库框架、元数据分析、平台帮助、代码检查等类别组织条目，每条标注技术栈、MCP 传输方式、平台版本要求与维护状态；另含按 GitHub 星数排序的自动更新榜单和入门场景索引。社区通过 issue/PR 提交条目，表格由 workflow 每周一自动重建。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 GitHub 星数每周自动重建的 Top 榜单（workflow + 脚本）
-- 条目标注技术栈、MCP 传输、版本要求与四种维护状态
-- 按任务场景（EDT 开发、活数据库接入、大配置分析等）的入门索引表
-- 收录 15+ 个条目，含 Claude Code/Codex/Cursor 的 skills 集
+- 按场景（EDT、VS Code/Cursor、活数据库接入、代码分析等）组织的分类目录
+- 每个条目标注技术栈、MCP 传输方式、平台版本与状态（稳定/测试/实验/未维护）
+- GitHub 星数 Top 榜单由 workflow 每周自动重新生成
 
 ## 适用场景
 
-- 为 1C 开发工作流寻找可接入 AI 代理的 MCP 服务器
-- 把 Claude Code 或 Cursor 连接到 1C 配置与数据库
-- 评估大配置元数据分析工具的选型
+- 为 1C 开发工作流挑选合适的 MCP 服务器或 skills 集合
+- 想让自己的 1C 数据库暴露为 MCP 服务器时查找框架
+- 排查平台版本与依赖要求后再选用某个插件
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 
 > L1: # Awesome 1C MCP Servers
 > L6: Каталог MCP-серверов, плагинов и наборов skills, которые подключают AI-ассистентов (Claude Code, Codex, Cursor, VS C
-> L54: ## Каталог
+> L8: **Зачем это всё.** Сама по себе нейросеть про вашу 1С ничего не знает: не видит метаданные, путает методы платформы,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `053505893954` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `288367248cf3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 674 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/neuroneural/brainchop) · [官网](https://brainchop.org) · 组织维护
 
-**浏览器内本地运行的 3D MRI 脑部分割与渲染工具**
+**浏览器内隐私优先的 3D MRI 脑分割与颅骨剥离工具**
 
-BrainChop 通过 @brainchop/core 在用户设备上运行 3D MeshNet 体积分割，提供颅骨剥离与脑区分割，后端依次为 WebGPU V4（低内存模式）、WebGL2 回退与多线程 WebAssembly CPU 回退，并用 NiiVue 渲染多平面与 3D 视图；数据不离开设备且不加载客户端分析脚本。提供 mindgrab/mindmap/mindsnap 等多个模型，支持 URL 参数指定模型与计算后端，通过 npm 构建与 Playwright E2E 测试。声明仅限研究教育用途，非临床诊断医疗器械。
+BrainChop 在用户设备上完全本地运行 3D MeshNet 体积分割：核心引擎 @brainchop/core 提供 WebGPU V4、WebGL2 回退与多线程 WebAssembly CPU 回退三种计算后端，配合 NiiVue 渲染多平面与 3D 视图，扫描数据不出设备、不加载客户端分析脚本。提供多个模型（颅骨剥离、18 类皮层下与组织分割、104 区 Desikan-Killiany 分割、GM/WM/CSF 部分体积估计）。面向神经影像研究者与教育用户，声明仅限研究教育用途、未作为医疗器械获批临床诊断。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ BrainChop 通过 @brainchop/core 在用户设备上运行 3D MeshNet 体积分�
 
 ## 能力要点
 
-- 纯 JS WebGPU V4 引擎，含 WebGL2 与多线程 WASM CPU 回退
-- 多模型分割：颅骨剥离、18 类皮质下/组织、104 区 Desikan-Killiany 图谱
-- 扫描数据不离开设备，零客户端分析脚本
-- URL 参数指定模型、后端与预处理选项
+- WebGPU/WebGL2/CPU WASM 三级计算后端自动回退
+- 多模型：颅骨剥离、18 类分割、104 区脑区图谱、组织部分体积估计
+- 模态无关的颅骨剥离支持 T1/T2/FLAIR/DWI/CT/PET 等模态
+- 数据全程不出设备，零客户端分析脚本
 
 ## 适用场景
 
-- 在浏览器中对 3D 脑部 MRI 做颅骨剥离与分割
-- 在无数据外传要求的本地环境中做神经影像分析
-- 科研教学中的脑区皮层分割演示
+- 不上传数据的浏览器内 MRI 脑分割与颅骨剥离
+- 神经影像教学演示脑区分割结果
+- 复现已发表模型（MindGrab）的分割结果
 
 ## 场景标签
 
-`科研工具` `目标检测` · 领域:学习与行业
+ · 领域:医学影像/神经影像
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7dcf3931f1d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eee38bfbfda5` · [字段定义](../../DATASET.md)*

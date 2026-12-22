@@ -2,9 +2,9 @@
 
 ⭐ 1,295 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 教程与 Computer Use 伴侣，BYOK 接入多家模型**
+**跨平台桌面语音指导与 AI Computer Use 控制工具**
 
-100% Go 编写的桌面应用，定位为 OpenAI Skydive 的开源替代：在用户桌面上提供实时语音讲解、屏幕圈注（click-through annotation）与受控的 Computer Use 执行。支持 macOS 14+/Windows 10/11/Linux（Wayland 与 X11），默认只读（M1），写入操作需显式 opt-in 与隔离审批窗口。模型接入采用 BYOK：实时通道支持 Qwen Omni、Gemini Live、OpenAI Realtime、豆包与自定义 API，本地引擎含内置 llama-server、Ollama、LM Studio、Lemonade、oMLX；并通过 MCP 2.0 提供代理互操作。声称约 30 MB RSS、无 Electron/WebView。
+用 Go 编写的源码可见桌面应用，提供实时屏幕标注、语音交互与可控的 Computer Use 代理功能，运行于 macOS 14+、Windows 10/11 与 Linux（Wayland/X11）。BYOK 模式接入多家实时模型，另含 5 种本地引擎后端；默认只读权限（M1），写入操作需显式 opt-in，通过 MCP 2.0 与其他代理互操作。以二进制形式发布，宣称约 30 MB 内存占用、无 Electron/WebView。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 实时屏幕圈注与语音引导的只读桌面教程（M1）+ 可控执行（M1.5）
-- BYOK 多模型接入：Qwen Omni、Gemini Live、OpenAI Realtime、豆包、Custom
-- 5 后端本地引擎：内置 llama-server、Ollama、LM Studio、AMD Lemonade、oMLX
-- MCP 2.0（stdio + loopback HTTP/SSE）、13 个 Ed25519 签名的只读视觉 Skills
+- 实时语音（Hybrid Tap-to-Talk/PTT、SenseVoice-Small int8 离线语音）
+- M1 Read-Only 默认权限，写入需 opt-in，S01–S32 安全矩阵
+- L1/L2/L3 角色路由：Decision、Visual Grounding、Planner 独立配置
+- MCP 2.0 互操作（stdio + loopback HTTP/SSE）与 13 个官方签名视觉技能
 
 ## 适用场景
 
-- 在没有官方 Windows/Linux 支持的平台上使用屏幕圈注式 AI 桌面教程
-- 用自己的 API key 或本地模型驱动桌面 AI 助手
-- 在默认只读模式下让 AI 引导操作桌面应用，需要时再授权写入
+- 让 AI 代理在桌面上执行受控的点击/滚动等操作
+- 语音驱动的屏幕操作教学指导（read-only 模式）
+- 用本地模型零 API 费用进行桌面辅导
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Dive Makeup — Open-source cross-platform Skydive alternative, real-time visual desktop tutor and controllable AI Co
+> L34: If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need 
 > L40: |**Models &amp; Pricing**|Locked to ChatGPT Pro / Business Premium|**4-Tier BYOK Model Studio + 5-Backend Local Eng
 > L42: |**Default Permissions**|High-privilege desktop automation|**M1 Read-Only by Default** (zero OS write packages link
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `883055a05d6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a10d5365c253` · [字段定义](../../DATASET.md)*

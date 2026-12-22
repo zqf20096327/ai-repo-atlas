@@ -2,15 +2,15 @@
 
 ⭐ 483 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**把个人 AI 代理接入你现有聊天应用的开源运行器（Pots）**
+**在聊天应用中运行个人 AI agent，复用已有订阅**
 
-基于 pi-durable 构建的开源个人代理（MIT 许可），以 Node 包形式安装，运行在用户自己的机器上，接入 Slack、Discord、Telegram、飞书/Lark、微信与邮件等渠道，复用用户已有的订阅、API key 或本地模型。代理具备本地 SQLite 消息日志、三种唤醒机制（被叫/旁听/主动巡检）、code mode 沙箱执行、后台子代理任务与崩溃恢复。支持 Windows/macOS/Linux，需 Node 24+。
+基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，可登录已有订阅、使用 API key 或本地模型驱动。核心机制包括：本地 SQLite 消息日志、三种唤醒方式（被 @、主动判断、定时巡逻）、judge 分类器过滤群消息、code mode 让 agent 自己写脚本并使用 shell/浏览器/屏幕，以及 task 工具派生后台子 agent。崩溃后可从断点恢复，跨渠道共享单一记忆。需要 Node 24+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一键接入 Slack/Discord/Telegram/飞书/微信/邮件等多个渠道，跨渠道共享一份记忆
-- 订阅登录（ChatGPT/Claude/Grok 等）、40+ 提供商 API key 或本地模型（Ollama/LM Studio/llama.cpp）任选
-- code mode：代理自写 JavaScript 脚本调用通用工具与 MCP 工具，在沙箱中运行
-- judge 分类器过滤群消息，子代理后台处理长任务，崩溃后从断点恢复
+- 一个 bot 同时接入 Slack/Discord/Telegram/飞书/微信/邮件等多渠道，共享一份记忆
+- 订阅登录（ChatGPT/Claude/Grok/Kimi 等）、40+ provider API key 或本地模型（Ollama/LM Studio/llama.cpp）三种模型来源
+- code mode：agent 用 read/write/bash/screen 等通用工具自写脚本并持久保留
+- judge 分类器与本地 SQLite 日志，支持崩溃恢复与后台子 agent
 
 ## 适用场景
 
-- 在手机聊天应用里给代理派活，让它夜间自主完成并汇报
-- 让代理盯守购物/价格监控等周期性任务
-- 在团队群中作为分职责的机器人同事参与协作
+- 在手机上派任务给 bot，让它主动跑腿只在必要时通知我
+- 把群聊里的重复性工作交给带分工的 bot（如开发/市场各一个）
+- 用已有 AI 订阅或本地模型自建持久运行的个人助理
 
 ## 场景标签
 
-`聊天机器人` `Agent 框架` · 领域:Agent 开发
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: The full personal agent, right inside the chat apps you already use,
-> L18: Built on pi-durable
-> L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
+> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
+> L121: |**It notices**|overhears something that is their job|Every message that does not mention it comes to it too, and 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bfb29e707673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5ad54baa9a60` · [字段定义](../../DATASET.md)*

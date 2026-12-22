@@ -2,9 +2,9 @@
 
 ⭐ 202 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Glade-tool/glade-mcp) · [官网](https://www.gladekit.com/) · 组织维护
 
-**把 MCP AI 客户端接入 Unity/Godot 编辑器的游戏开发工具服务器**
+**将 MCP 客户端接入 Unity/Godot 编辑器的工具服务器**
 
-MCP 服务器，将 Claude Code、Cursor、Windsurf 等 AI 客户端连接到 Unity（275 工具/20 类）或 Godot（115 工具/17 类）编辑器，通过编辑器桥接（HTTP :8765 / WebSocket :8766）自动检测引擎。提供玩法脚手架一键生成、脚本语义搜索、find_references/rename_symbol 重构、截图验证循环与构建导出工具。核心功能免费本地运行，云端 RAG 与跨会话记忆为可选付费项（GLADEKIT_API_KEY）。Godot Mono/C# 项目暂不支持。安装经 uvx/pip 与编辑器插件包完成。
+以 MCP 服务器形式运行，把 Claude Code、Cursor、Windsurf 等 AI 客户端连接到 Unity 或 Godot 编辑器，自动探测正在运行的引擎并暴露对应工具集：Unity 提供 275 个工具（20 类），Godot 提供 116 个原生工具（17 类）。附带引擎感知系统提示、GLADE.md 项目上下文、脚本语义搜索、一键 gameplay 脚手架模板，以及基于截图与运行时事件观察的验证回路。核心功能免费且本地运行；云端 RAG 与跨会话记忆层需 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ MCP 服务器，将 Claude Code、Cursor、Windsurf 等 AI 客户端连接到 Un
 
 ## 能力要点
 
-- 275 Unity + 115 Godot 工具，单服务器自动检测引擎
-- 一键玩法脚手架：控制器、敌人、战斗、菜单、存档系统等模板
-- 验证循环：look_at_game_view 截图、运行时事件观察、可玩性探测
-- true find_references / rename_symbol 脚本重构与构建/导出工具
+- Unity 275 个工具 + Godot 116 个工具，服务器自动探测运行中的引擎
+- 一键 gameplay 脚手架（控制器、敌人、菜单、存档系统等）
+- 验证回路：游戏视图截图、运行时事件流、可玩性探测
+- 脚本语义搜索（OpenAI embeddings，需自带 key）与 find_references/rename_symbol
 
 ## 适用场景
 
-- 用 Claude Code/Cursor 在 Unity 或 Godot 编辑器内直接开发游戏
-- 让 AI 生成控制器、敌人、菜单等已知良好的游戏脚手架代码
-- 通过截图与运行时事件验证 AI 所做的编辑器改动
+- 让 AI 客户端直接在编辑器内搭建场景、编写脚本
+- 用截图与运行时观察让 agent 验证自己构建的内容
+- 为 Unity/Godot 项目生成常用游戏机制模板
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` `语义搜索` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Connect Cursor, Claude Code, Windsurf, Claude Desktop, and other AI clients directly to your Unity or Godot editor.
 > L11: The MCP server auto-detects which editor is running (Unity on `:8765`, Godot on `:8766`) and exposes the matching t
-> L56: Then add the MCP config to your AI client. The client launches the MCP server automatically - no manual server step
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `2e67582254f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `767d2aff27a3` · [字段定义](../../DATASET.md)*

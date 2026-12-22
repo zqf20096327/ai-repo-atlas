@@ -2,9 +2,9 @@
 
 ⭐ 283 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
-**Google Antigravity AI Agent 的开源 iOS/Android 移动伴侣应用**
+**给 Antigravity AI Agent 用户的原生 iOS/Android 移动伴侣应用**
 
-为 Google Antigravity AI Agent 提供移动端远程伴侣能力的开源项目（品牌 Multigravity，CLI 工具 mgy）：在本机运行本地 Go 网关，经 ConnectRPC 连接官方 Antigravity 运行时，移动端可实时查看对话流、批准高风险命令、查看 5h/7d 配额与 token 花费热力图、管理多账号与多 agent 并行工作流。中继路径使用 mgy-e2ee-v1 端到端加密，声明不提取 OAuth 凭证、不做 API 代理。iOS 提供 App Store 安装包与 TestFlight，Android 提供 APK，另有 PWA 网页端。
+Multigravity 是 Google Antigravity AI Agent 的移动与远程伴侣客户端，覆盖 iOS、Android、PWA 与桌面 Web 四端。本地 Go 网关 `mgy` 通过 ConnectRPC 连接本机 Antigravity 运行时，声明不提取 OAuth 凭据、不做 API 代理；中继路径强制 `mgy-e2ee-v1` 端到端加密。功能含实时聊天流式输出、Dynamic Island/APNs 审批通知、5h/7d 配额组件、多主机切换与二维码配对。iOS 已上架 App Store，Android 提供 APK，网关经 Homebrew 或脚本安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- iOS 原生 Dynamic Island 一键批准/拒绝高风险命令，配合 APNs 推送
-- 本地 Go 网关 mgy 经 ConnectRPC 连接官方运行时，中继强制零知识 E2EE
-- 5h/周配额仪表、20 周 token 热力图与多账号一键切换
-- 支持 iPhone Duo 折叠屏双栏工作区与 20 语言界面
+- 本地 Go 网关 mgy 经 ConnectRPC 直连官方 Antigravity 运行时，声明零凭据提取
+- Dynamic Island、锁屏 Live Activity 与 APNs 高风险命令审批（Allow/Deny）
+- 5h/7d 配额仪表、20 周令牌热力图与多账户切换
+- 多主机解耦切换、二维码配对、内置离线 Demo 模式与 20 语言 UI
 
 ## 适用场景
 
-- 离开电脑时在手机上批准或拒绝 agent 的高危命令
-- 查看 Antigravity 账号的 5h/每周配额消耗与 token 花费
-- 在手机上跟踪多个并行 sub-agent 的执行进度
-- 通过二维码配对管理多台 headless Linux 主机上的网关
+- 在手机上远程查看和审批 Antigravity Agent 的决策与高风险命令
+- 出门时通过移动端监控多台机器上 Agent 会话与配额消耗
+- 在iPad 或浏览器 PWA 上续聊桌面端 Agent 的任务
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
 > L9: > 🔒 **Official Local ConnectRPC Bridge · Zero Credential Extraction**: The local Go gateway talks directly to the of
-> L76: > 💡 **Prefer a GUI & system tray?** Try the community-maintained open-source desktop companion **Multigravity Deskt
+> L39: ### 1. Install Desktop / Server Gateway (`mgy`)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `00d750d5e094` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `256964b30d7a` · [字段定义](../../DATASET.md)*

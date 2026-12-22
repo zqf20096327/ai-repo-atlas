@@ -2,9 +2,9 @@
 
 ⭐ 639 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
-**沙箱化 Three.js 运行时：让 AI 生成的 3D 代码可验证并编译到原生端**
+**让 AI 安全生成并验证 Three.js 3D 场景的沙箱与工具链**
 
-基于 Three.js r171 的沙箱运行时与工具链：在 Worker/iframe 或 Rust Boa VM 中执行不可信/AI 生成的 Three.js 脚本，提供单二进制 CLI 与 MCP 工具做无头渲染、空间校验和 .glb/.usdz 导出（无需浏览器与 GPU），并可在设备上经 JNI/C FFI 编译到 Google Filament、Jetpack XR 与 Apple RealityKit。附 7 个参数化领域套件、React Three Fiber 集成与 <three-live> Web Components，支持运行时 LLM 编辑与语音选择/修改。面向 3D/Web/XR 开发者与 AI 编码 agent 用户。
+基于 Three.js r171 的沙箱运行时与工具链：用 Worker/iframe 或 Rust Boa VM 安全执行不可信/AI 生成的 Three.js 代码，提供 CLI 与 MCP 工具做无头渲染、空间校验和 .glb/.usdz 导出（无需浏览器或 GPU），并可在设备上编译为 Android Filament/Jetpack XR 与 iOS/visionOS RealityKit 原生代码。附 7 个参数化领域套件（机械、建筑、室内等）与 React Three Fiber 集成。面向使用 AI 编码代理生成 3D 内容的开发者与 Web/移动/XR 应用团队。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- MCP 工具集：validate/render/convert/from_image/sim 等供编码 agent 调用
-- Worker/iframe 与 Boa VM 沙箱执行不可信 Three.js，带内存/顶点/超时限额
-- 无 GPU 的无头多角度渲染与空间 linting，导出 .glb/.usdz
-- 设备端编译到 Filament/Jetpack XR/RealityKit，无需 WebView
+- 单二进制 CLI + MCP 服务器：无头渲染、空间 lint、.glb/.usdz 转换，无需 Chrome 或 GPU
+- Worker/iframe/Rust Boa VM 严格沙箱执行不可信 Three.js，带内存/顶点/超时上限
+- on-device 编译到 Filament/Jetpack XR/RealityKit，无需 WebView
+- 7 个参数化领域套件（机械/建筑/工业/科学/室内/景观/家具）
 
 ## 适用场景
 
-- 让 AI 编码 agent 生成的 Three.js 场景经过渲染与空间校验后导出资产
-- 在 Web/R3F 应用中安全运行用户生成或 AI 生成的 Three.js 脚本
-- 在 Android/iOS/visionOS 原生应用中运行参数化 3D/XR 内容
-- 为齿轮、柜体、楼梯等领域构建参数化配置器
+- 让 AI 编码代理生成 .glb/.usdz 资产并做视觉与空间校验
+- 在 Web/R3F 应用中安全运行用户或 AI 生成的 Three.js 代码
+- 在原生 Android/iOS/visionOS 应用中运行参数化 3D/XR 内容
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Sandboxed Three.js for AI, Mobile, and CAD:** Execute untrusted or AI-generated **Three.js** safely on the web (in
 > L29: **Three-Live** solves those four problems on top of real Three.js (`r171`):
-> L32: **single-binary CLI & MCP tools** for headless visual/spatial verification and
+> L56: ### 1. Give AI coding agents visual & spatial verification (`three-live-cli` & MCP)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `54b9e3ea9fe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fdc82bb0bbff` · [字段定义](../../DATASET.md)*

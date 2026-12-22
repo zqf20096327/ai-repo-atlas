@@ -2,9 +2,9 @@
 
 ⭐ 276 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/twinkle) · 组织维护 · 中文 README
 
-**面向训练开发者的轻量客户端-服务器训练框架**
+**给开发者提供客户端-服务端架构的大模型训练框架**
 
-以模块化、高内聚接口封装训练逻辑的 client-server 训练框架：本地可用 torchrun 运行，跨集群可用 Ray，另提供 HTTP 服务模式。后端支持 Transformers/Megatron，教程覆盖 FSDP/LoRA/DPO/GRPO/PPO/GKD 等训练类型。其 API 为 Tinker API 的超集，可经 Tinker 客户端或原生客户端访问 ModelScope 上的服务端训练（TaaS）。支持多租户共享同一基础模型部署并行训练多个 LoRA，检查点默认推送至 ModelScope 或 HuggingFace 私有仓库。
+轻量级 client-server 训练框架，将训练逻辑封装为标准化 API：支持 torchrun 本地执行与 Ray 集群分布式训练，后端可选 Transformers 或 Megatron，提供 Tinker API 兼容的超集接口，可通过 Tinker client 或原生 Twinkle client 访问训练服务。训练类型覆盖 FSDP/LoRA/DPO/GRPO/PPO/GKD 等。ModelScope 上提供基于该框架的训练服务（当前 base 模型为 Qwen3.8-27B）。支持多租户共享同一 base 模型部署并行训练多个 LoRA。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三种运行模式：torchrun / Ray / HTTP
-- 兼容 Tinker API，提供 Python SDK 与 HTTP 服务（twinkle-auto / twinkle-server）
-- 多租户 LoRA 训练：N 个租户共享同一基础模型部署并行训练
-- 硬件环境覆盖 Nvidia GPU、华为昇腾 NPU、PPU 与部分 CPU 组件
+- 三种运行模式：torchrun / Ray / HTTP，后端支持 Transformers / Megatron
+- 接口为 Tinker API 的超集，向后兼容 Tinker client 接入
+- 多租户训练：共享一个 base 模型部署并行训练多个 LoRA
+- 覆盖 FSDP/DPO/GRPO/PPO/GKD 等训练类型教程
 
 ## 适用场景
 
-- 在自己的 GPU 上做 FSDP/LoRA 微调或 RL 训练
-- 通过 API 访问 ModelScope 上的无服务器训练服务
-- 在共享基础模型上为多个租户并行训练 LoRA
-- 用 Megatron 后端做 pp/tp/cp 与 MoE 训练
+- 在自己的 GPU 上用 torchrun 或 Ray 微调 Qwen/DeepSeek 等开源模型
+- 通过 Tinker 兼容 API 访问 ModelScope 的 serverless 训练服务
+- 多个租户在共享 base 模型上并行训练各自的 LoRA
+- 搭建企业级 Training-as-a-Service 训练后端
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e0059108b6de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c83b14fd1ab8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 236 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
 
-**面向 AI 编辑器用户的 Magic UI 组件搜索与安装 MCP 服务器**
+**Magic UI 组件库的 MCP 服务器，供 AI 编辑器检索安装组件**
 
-Magic UI 的官方 Model Context Protocol 服务器，为开发者提供在 AI 编辑器内检索与安装 Magic UI 组件的通道。提供两个 MCP 工具：listRegistryItems 列出组件注册表条目（支持 kind、limit、offset 参数），getRegistryItem 返回单个组件详情及安装说明、源码与示例。服务器直接读取在线 Magic UI 注册表而非硬编码分类，通过 npx 安装命令写入 IDE 的 MCP 配置。
+Magic UI 官方的 Model Context Protocol 服务器，将 Magic UI 组件注册表接入 AI 编辑器/客户端。提供两个 MCP 工具：listRegistryItems 分页列出组件名称与描述，getRegistryItem 返回单个组件的安装指令、可选源码与示例。需 Node.js 22+，通过 npx 命令为 cursor/windsurf/claude/cline/roo-cline 等客户端自动写入 MCP 配置，或手动添加 JSON 配置。服务器直接读取在线注册表而非硬编码分类，且未将 widgets/media 等宽泛语义建模为一级类别。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@ Magic UI 的官方 Model Context Protocol 服务器，为开发者提供在 AI �
 
 ## 能力要点
 
-- 官方 MCP 服务器，直接读取在线 Magic UI 注册表
-- 两个 MCP 工具：组件列表检索与单组件详情查询
-- 支持 cursor/windsurf/claude/cline/roo-cline 五种客户端的一键配置
+- 提供 listRegistryItems 与 getRegistryItem 两个 MCP 工具
+- 支持分页浏览组件注册表（limit/offset/availableKinds）
+- npx 命令一键写入五种客户端的 MCP 配置
+- 直接读取在线 Magic UI 注册表
 
 ## 适用场景
 
-- 在 AI 编辑器中用自然语言请求 Magic UI 组件并获取安装方式
-- 检索 Magic UI 注册表中的组件、源码与示例
+- 在 Cursor 等编辑器中对话式检索 Magic UI 组件
+- 让 AI 客户端获取组件安装指令与源码
+- 按组件类型分页浏览组件库
 
 ## 场景标签
 
@@ -36,7 +38,7 @@ Magic UI 的官方 Model Context Protocol 服务器，为开发者提供在 AI �
 ## 证据(README 行号)
 
 > L5: Official ModelContextProtocol (MCP) server for Magic UI.
-> L46: The server provides the following tools callable via MCP:
+> L48: The server provides the following tools callable via MCP:
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `dcbb2b9f1051` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3c2b1b7171d7` · [字段定义](../../DATASET.md)*

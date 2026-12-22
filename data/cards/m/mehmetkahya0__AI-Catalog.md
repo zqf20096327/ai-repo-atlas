@@ -2,9 +2,9 @@
 
 ⭐ 513 · HTML · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
-**面向开发者的500+ AI 工具与平台编目清单，按40+类组织**
+**面向普通用户发现 AI 工具的 500+ 条目目录**
 
-以 awesome-list 形式维护的 AI 工具目录：收录 500+ 工具与模型条目，覆盖文本生成图像、聊天助手、LLM、内容写作、开发者工具、教育、商业生产力、娱乐等 40+ 类别，每条目附免费/付费/免费增值标签与简短描述。另提供可搜索、可筛选的 GitHub Pages 在线浏览站点。通过 GitHub Discussions 与 Issues 接收提问和贡献 PR，内容为作者自行浏览收集并持续更新。
+以 awesome-list 形式维护的 AI 工具与资源目录，按 40+ 类别组织 500+ 条目，覆盖文生图、聊天助手、LLM、写作、开发者工具、教育、商业、娱乐等域。每条附免费/付费/订阅制/新增等标签图例，另有可搜索、可过滤的 GitHub Pages 在线浏览站点。作者自述条目来自个人浏览收集，更新周期较长；通过 PR 接受贡献，并维护 star 历史与徽章统计。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 500+ AI 工具，按 40+ 类别组织
-- 提供可搜索、可筛选的在线浏览站点
-- 条目带 Free/Paid/Freemium/New/Popular 标签体系
-- 接受社区 PR 贡献，持续更新
+- 500+ 条 AI 工具/平台/资源，40+ 类别组织
+- 免费/付费/订阅制等标签图例与可搜索的在线站点
+- 覆盖文生图、多模态助手、开源 LLM、自托管方案等分类
+- 接受社区 PR 贡献并维护更新日志
 
 ## 适用场景
 
-- 按类别浏览查找某类 AI 工具
-- 为图像生成或聊天助手寻找候选产品
-- 在在线站点中搜索筛选特定用途的工具
+- 按类别浏览查找某个领域有哪些 AI 工具可选
+- 寻找开源可自托管的模型与本地运行界面
+- 了解图像生成、聊天助手等方向的主流产品名单
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > **A comprehensive, curated collection of 500+ AI tools, platforms, and resources across 40+ categories**
 > L59: Welcome to the most comprehensive AI tools catalog! This repository contains **500+ carefully curated AI tools** ac
-> L103: - **ComfyUI** 🆕🆓 - Node-based workflow interface
+> L62: - **Total Tools**: 500+
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `115f0a43dd5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e79394da6566` · [字段定义](../../DATASET.md)*

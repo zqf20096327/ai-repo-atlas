@@ -2,9 +2,9 @@
 
 ⭐ 1,004 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TannerMidd/pi-pocket) · [官网](https://tannermidd.github.io/pi-pocket/) · 个人维护
 
-**让开发者用手机查看并多人协作 Pi 编码代理会话的自托管 Web 应用**
+**Pi 编程 agent 的移动优先多人 Web 应用**
 
-基于 Pi Durable 的移动优先 PWA，把运行在本机的 Pi 编码代理会话接入手机与桌面：支持会话中断后从单个 SQLite 文件恢复、子代理与 Agent Teams、按 Needs you 等分组的 Priority、PiP 跟踪、Discord/Slack/Telegram/Matrix 中继接入、项目记忆提案（需所有者批准）与多人协作（旁观/接管/侧聊）。会话与模型均在本机运行，不依赖云 VM。安装途径包括 npm 全局安装、桌面安装包（内含 Node.js）、Docker、Nix、Termux 等。
+为 Pi 编程 agent 提供移动优先的多用户 Web 界面：编码会话在用户自己的机器上运行，手机可查看 diff、队友可受邀旁观或接管同一会话。基于 Pi Durable 与单 SQLite 文件实现中断恢复，支持子代理与联动子会话、本地 ONNX 分类模型（Pulse Nano，可换云端模型）、Discord/Slack/Telegram/Matrix 中继接入、项目记忆审批、浏览器预览与主题。提供 npm 全局安装、桌面安装包、Docker/Nix/Termux 等多种部署方式；桌面版处于 alpha 阶段。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Pi Durable 持久化：重启后从单个 SQLite 文件恢复运行
-- 本地分类器 Pulse Nano（~123MB ONNX，CPU，无云 API 调用）
-- Relay 连接 Discord/Slack/Telegram/Matrix，无需公网服务器
-- 多人会话：邀请队友旁观/接管/队列跟进/侧聊
+- Pi Durable 从单个 SQLite 文件恢复中断的会话
+- 多人协作：邀请队友旁观、轮流驾驶、侧聊 Pi 不可见
+- 本地 ONNX 分类模型 Pulse Nano（~123 MB，CPU 运行，无云端 API 调用）
+- 接入 Discord/Slack/Telegram/Matrix 中继，无需公网服务器
 
 ## 适用场景
 
-- 在电脑上发起编码会话，用手机查看 diff 与审批推送
-- 邀请队友进入同一代理会话协作排障
-- 通过 Telegram/Discord 在移动端接入本机会话
-- 自托管管理多个后台编码任务与会话归档清理
+- 电脑上启动编码会话，手机上查看进度与 diff
+- 与队友共同观察或接管同一 Pi 会话
+- 自托管环境下通过即时通讯工具远程指挥编码 agent
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3: **Your Pi coding agent, in your pocket.**
 > L5: Start a coding session on your computer, check its diff on your phone, and invite a teammate to the same conversatio
-> L18: - **Agents and Priority.** Hand focused tasks to subagents, or use **Agent Teams** to start linked child sessions t
-> L34: Or try `npx pi-pocket`. Choose how your devices should connect, then open the launcher's sign-in link or scan its Q
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `34f9ff7af6de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6160c7f7a79c` · [字段定义](../../DATASET.md)*

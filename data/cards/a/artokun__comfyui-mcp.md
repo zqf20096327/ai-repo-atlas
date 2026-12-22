@@ -2,9 +2,9 @@
 
 ⭐ 1,025 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护
 
-**用任意 LLM 通过 MCP 与侧栏 Agent 操作 ComfyUI**
+**让任意 LLM 通过 MCP 驱动 ComfyUI 生成图像/视频/音频的控制面**
 
-为 ComfyUI 提供的 MCP server 与侧栏 Agent 面板：用自然语言生成图像/视频/音频、编写与运行工作流、逐节点编辑实时画布、管理模型与自定义节点。包含 38 个 MCP 工具、42 个 AI 技能、56 个安装包、11 个斜杠命令、4 个自主 Agent 与 3 个 hooks。支持本地 ComfyUI 自动检测，也可经一处配置指向 LAN/VPS/RunPod/Comfy Cloud。以 npm 包分发，npx 直接运行，另有 Claude Code 插件形式。依赖已安装的 ComfyUI 与任一 LLM 接入方式。
+一个 local-first 的 MCP 服务器加 ComfyUI 侧边栏 Agent 面板：自然语言编辑实时节点图、编写并运行工作流、生成图像/视频/音频、管理模型与自定义节点。包含 38 个 MCP 工具、42 个 AI 技能、56 个安装包、11 个 slash 命令、4 个自主 Agent 与 3 个 hooks。可在 Claude/ChatGPT 订阅、Gemini 登录、Ollama 本地模型或任一 OpenAI 兼容端点上运行，同一配置覆盖本地、局域网、VPS 与 Comfy Cloud。需已安装 ComfyUI，以 npx 方式运行，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 38 个 MCP 工具与 42 个模型家族技能（Flux/WAN/Qwen 等）
-- 侧栏 Agent 在任意 LLM 上运行，含免费离线的 Ollama 本地模型
-- 逐节点编辑实时 ComfyUI 画布与工作流回滚
-- 内置 LLM Arena 按真实 ComfyUI 任务对各模型评分
+- 38 个 MCP 工具与 42 个 AI 技能（模型指南、工作流配方、故障排查）
+- Agent 面板逐节点编辑实时 ComfyUI 图，执行前询问是否消耗付费 API 额度
+- VRAM watchdog hook 在执行前检查 GPU 剩余显存
+- LLM Arena 在真实 ComfyUI 任务上对模型打分
 
 ## 适用场景
 
-- 通过对话让 Agent 自动搭建并执行 ComfyUI 工作流
-- 让 AI 自动诊断工作流失败原因并建议修复
-- 一键安装模型与自定义节点的成套环境
-- 在无 GPU 机器上通过代理驱动远程 ComfyUI
+- 用自然语言让 AI 搭建并迭代 ComfyUI 工作流出图
+- 离线环境用 Ollama 本地模型驱动 ComfyUI 生成
+- 诊断工作流失败原因并应用修复
+- 批量参数扫描生成（cfg、sampler、steps、seed）
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L12: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
-> L65: **More than a bridge.** Most ComfyUI MCP servers are thin connectors. They forward a prompt and hand back an image.
+> L63: `comfyui-mcp` is **local-first**. A self-hosted ComfyUI on Mac/Linux/Windows is the primary target, and the same ag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `34cb4a78f1c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `e03344961d07` · [字段定义](../../DATASET.md)*

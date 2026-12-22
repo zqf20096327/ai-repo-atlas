@@ -2,9 +2,9 @@
 
 ⭐ 1,384 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**为需要文档格式转换的用户提供的 Pandoc 3.14 单二进制替代品**
+**安全 Rust 编写的 Pandoc 3.14 单二进制替代品**
 
-用 Rust 编写的单二进制文档转换与发布工具，读取 56 种格式、写出 83 种格式（原生模式），以 `pandoc` 命令或 `--compat=pandoc` 运行时镜像 Pandoc 3.14 行为（67,041 个基线测试全部通过）。原生模式提供无需 TeX 的内置 PDF 引擎、HTML 书籍、RAG 分块、语义 diff、Word redlines、遮盖、邮件合并、MCP/HTTP 服务器、Lua 5.4 与沙箱 WebAssembly 过滤器。安装覆盖 macOS/Linux/Windows 预编译包，源码构建需 Rust 1.88 与 C 编译器。
+单文件 Rust 文档转换与发布工具：读取 56 种格式、写出 83 种格式，以 `--compat=pandoc` 模式通过 Pandoc 3.14 全部一致性测试（67,041/67,041）。原生模式提供内置 PDF 引擎（无需 TeX）、Lua 5.4 与沙箱 WASM 过滤器、citeproc、RAG 分块、语义 diff、邮件合并、MCP/HTTP 服务与提示注入检查。安装途径覆盖安装脚本、brew/scoop/mise、deb/rpm、cargo 与容器镜像；源码构建需 Rust 1.88 与 C 编译器。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 单二进制 10.19 MB，读取 56 种、写出 83 种格式
-- 内置 PDF 引擎，PDF 输出不依赖 TeX 安装
-- 提供 `weavon setup pandoc` 建立 pandoc 链接以替换原命令
-- 支持 Lua 5.4、JSON 1.22 双向过滤器与沙箱 WebAssembly 过滤器
+- 单二进制 10.19 MB，读取 56 种格式、写出 83 种格式
+- 内置 PDF 引擎无需 TeX，含 PDF/A-2u 与 PDF/UA-1 检查
+- Pandoc 3.14 一致性测试 100% 通过，可作 drop-in 替换（pandoc 链接）
+- 提供 MCP/HTTP 服务、RAG 分块与文档提示注入检查
 
 ## 适用场景
 
-- 将 Markdown 批量转换为 HTML、Word 与 PDF
-- 在 CI 中以现有 Pandoc 命令无改动切换到 Weavon
-- 为 RAG 流程对文档做分块处理
-- 对 PDF 内容做读取、遮盖与合规校验
+- 在 CI 或本机替代 Pandoc 做文档格式批量转换
+- 无 TeX 环境下从 Markdown 生成排版 PDF
+- 为 RAG 流水线切分文档并检索本地文档库
+- 编辑与脱敏 DOCX/PDF（批注、修订、redact）
 
 ## 场景标签
 
-`RAG` `文档解析` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6c57208e7c5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `0e2b5fabc148` · [字段定义](../../DATASET.md)*

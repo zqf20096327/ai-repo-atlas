@@ -2,9 +2,9 @@
 
 ⭐ 247 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/doorman-dev/doorman) · [官网](https://doorman.dev) · 组织维护
 
-**给企业团队用的自托管 AI 与 API 网关**
+**团队 AI/API 网关：统一密钥、预算与支出管控**
 
-用 Rust 编写的单一容器网关，同时承担两类职责：AI 网关侧聚合 OpenAI、Anthropic、Gemini、Azure OpenAI 及 OpenAI 兼容模型到统一端点，为员工发放个人 dk_ 密钥、按美元/Token/请求数设置配额，并提供故障切换备用供应商与提示词敏感数据脱敏；API 网关侧将 REST、SOAP、GraphQL、gRPC 纳入统一策略，支持限流、熔断、配额与订阅管理。支持内存模式单节点运行，或多实例时使用 MongoDB 与 Redis 共享状态。Apache 2.0 许可，可自托管。
+以 Rust 实现的 AI 与 API 网关，面向团队自托管部署。AI 部分提供个人 dk_ 密钥、按人/组/层级/API 的美元或 token 预算、按人与模型的支出统计、密钥与个人数据的脱敏护栏，以及覆盖 OpenAI、Anthropic、Gemini、Azure OpenAI 及 OpenAI 兼容模型的单一端点、故障备份供应商与模型白名单。同时提供 REST/SOAP/GraphQL/gRPC 的 API 网关能力（配额、限流、熔断、版本化与弃用日期）。单容器运行，内存模式或 MongoDB+Redis 多实例模式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一端点接入 OpenAI/Anthropic/Gemini/Azure OpenAI 及 OpenAI 兼容模型
-- 按人/组/层级/API 设置美元、Token 或请求数配额
-- 提示词与响应中的机密与个人数据脱敏护栏
-- 单容器运行，内存模式无需外部依赖，多实例用 MongoDB+Redis
+- 个人 dk_ 密钥与按人/组/层级的美元/token 预算控制
+- 统一端点接入 OpenAI、Anthropic、Gemini、Azure OpenAI 及 OpenAI 兼容模型
+- 提示词与响应中的密钥和个人数据脱敏护栏
+- 单容器 Rust 网关，支持 amd64/arm64 多架构镜像
 
 ## 适用场景
 
-- 企业为员工统一发放 AI 访问密钥并控制用量
-- 在自有基础设施中记录并审计全部 AI 与 API 调用支出
-- 将多个 REST/GraphQL/gRPC API 纳入统一策略管理
+- 为团队成员分发个人 AI 密钥并设置美元预算
+- 统计团队按人、模型、供应商的 AI 支出
+- 在自建基础设施内脱敏提示词中的敏感信息
+- 以一套策略统一管理 REST、GraphQL、gRPC 接口
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L8: ### One gateway for your team's AI and APIs.
-> L19: **AI gateway**
-> L30: - REST, SOAP, GraphQL, native gRPC and gRPC-Web behind one set of policies
+> L8: ### The AI gateway for teams: keys, budgets and spend in one place.
+> L59: - One endpoint for OpenAI, Anthropic, Gemini, Azure OpenAI and any OpenAI-compatible model
+> L66: - One container: a Rust gateway with the dashboard built in
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `3b4884fbf7d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `07d28a297683` · [字段定义](../../DATASET.md)*

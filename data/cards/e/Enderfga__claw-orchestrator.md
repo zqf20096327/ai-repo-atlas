@@ -2,9 +2,9 @@
 
 ⭐ 673 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
 
-**统一运行时调度 Claude Code、Codex 等编码代理 CLI**
+**一个运行时统一调度多家编码 Agent CLI**
 
-以 Node 服务形式将多个编码代理 CLI（Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode、ACP/A2A 代理）作为持久会话收拢到一套 API 之后：支持跨引擎委派、多引擎 fan-out、会话在用量上限时切换引擎、每轮记录模型/令牌/成本账本，以及由运行时执行、代理无法改写的验收契约检查。通过 npm 安装，提供 CLI、仪表盘、MCP server、ACP agent、OpenAI 兼容端点与 TypeScript SDK 等接入方式。要求 Node 22+ 且至少装好并登录一个引擎 CLI。
+把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话接入同一 API 之下，支持跨引擎委托、群 swarm、会话在不同引擎间交接与用量超限后接力。任务完成以运行时执行的验收合同（命令、HTTP 探针、diff 策略等，agent 不可编辑）判定为 verified/refuted/unverified；每轮记录模型、token、成本与 CLI 版本，支持预算上限与崩溃后恢复。以 npm 包分发，需 Node 22+ 及至少一个已登录的引擎 CLI。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多引擎统一为一套 CLI 旗标与会话 API，支持跨引擎委派与接力
-- 验收契约由运行时执行，运行结果标记 verified/refuted/unverified
-- 每轮账本记录模型、令牌、成本与引擎 CLI 版本，并有 maxBudgetUsd 开销上限
-- 以 MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK 多方式接入
+- 跨引擎 fan-out、群协作与会话在引擎间交接（含用量超限 fallback）
+- 由运行时执行、agent 不可编辑的验收合同验证（verified/refuted/unverified）
+- 每轮记录模型、token、成本与 CLI 版本的账本，maxBudgetUsd 预算上限
+- 提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK
 
 ## 适用场景
 
-- 让不同厂商的编码代理在同一任务里协作分工
-- 一个模型规划、另一个引擎执行的长时自动化开发流程
-- 为代理运行的改动设置其自身无法改写的验收检查
-- 在某个引擎达到用量上限时自动切换到下一引擎继续会话
+- 让不同厂商的编码 agent 在同一任务中协作分工
+- 任务完成必须通过独立验收检查的自动化修码流程
+- 一个引擎用量超限时把会话无缝切到另一个引擎
+- 在编辑器或 MCP 宿主里按引擎切换调用多家 agent
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A Unified Runtime for Coding Agent CLIs
-> L18: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
-> L22: engine when one hits its usage limit. Everything runs headless, from one command to the end. A run counts as done
+> L19: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
+> L82: subagents and Codex's parallel attempts stay within one vendor. Claw Orchestrator is a headless runtime underneath:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0bc3c69f234a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `06919771508d` · [字段定义](../../DATASET.md)*

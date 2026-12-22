@@ -2,9 +2,9 @@
 
 ⭐ 313 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ArtificialAnalysis/Tokedex) · [官网](https://tokedex.artificialanalysis.ai/) · 组织维护
 
-**自托管 LLM 网关与路由器：统一接入任意模型供编码 Agent 使用**
+**自托管 LLM 网关与路由器：让任意 agent 使用任意模型**
 
-Artificial Analysis 出品的开源路由与令牌管理网关：提供 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 三种 API 格式接入任意模型，按 Artificial Analysis 的智能/速度/成本基准自动选型路由；内置轨迹观测（数据不出第三方）、花费预算与告警、API key 分域、SSO、团队工作区，以及重试与 fallback 模型保障可用性。CLI 安装后由 Agent 引导启动网关，也可 Docker/Kubernetes 部署，提供 Python/TypeScript/Rust SDK 与纯 HTTP 调用。
+Artificial Analysis 开源的模型路由与 token 管理网关：以 OpenAI Chat Completions、OpenAI Responses 或 Anthropic Messages API 统一接口接入任意模型，按 Artificial Analysis 的智能、速度与成本基准自动选型，并提供追踪观测、支出预算与告警、SSO 与团队工作区、重试与回退等机制。提供 CLI、npm/npx/cargo/uv 安装方式，支持 Docker 与 Kubernetes 部署，数据不出本地第三方。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Artificial Analysis 出品的开源路由与令牌管理网关：提供 OpenAI C
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个接口用任意模型接入 Claude Code、Codex 等编码 Agent
-- 基于 Artificial Analysis 基准（智能指数/速度/成本）自动路由选型
-- 自托管观测能力，轨迹数据不发送第三方
-- 预算告警、API key 分域、SSO 与重试/fallback 模型
+- 统一接口在 Claude Code、Codex 或自定义 agent 中使用任意模型
+- 基于 Artificial Analysis 基准（智能/速度/成本）自动路由选型
+- 会话追踪观测、支出预算与 API key 作用域管理
+- 智能重试与回退模型提升可用性
 
 ## 适用场景
 
-- 在 Claude Code 或自定义 Agent 中切换使用任意厂商模型
-- 为团队管理 LLM 花费预算与 API key 权限
-- 对 Agent 调用链路做轨迹追踪与调试
-- 通过 fallback 模型提高 Agent 可用性
+- 在 Claude Code 中切换使用其他厂商模型
+- 为团队编码 agent 设置月度支出预算与用量观测
+- 部署自托管网关统一管理多个推理提供商
 
 ## 场景标签
 
-`模型网关` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: Tokedex is the open-source router and token management gateway from Artificial Analysis. It packages what we've lear
-> L15: - 🧩 **One interface to use any model in any agent.** Use OpenAI Chat Completions, OpenAI Responses or Anthropic's M
-> L16: - 📊 **Routing on Artificial Analysis benchmarks.** Use Artificial Analysis intelligence, speed and cost benchmarks 
+> L29: - 🧩 **One interface to use any model in any agent.** Use OpenAI Chat Completions, OpenAI Responses or Anthropic's M
+> L30: - 📊 **Routing on Artificial Analysis benchmarks.** Use Artificial Analysis intelligence, speed and cost benchmarks 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ffb3b7882e4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ac755398bdb7` · [字段定义](../../DATASET.md)*

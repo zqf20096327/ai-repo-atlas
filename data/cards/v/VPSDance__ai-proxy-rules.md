@@ -2,9 +2,9 @@
 
 ⭐ 875 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
-**面向代理客户端的 AI 服务分流规则集，每日自动更新**
+**AI 服务分流规则集：为代理客户端按服务/地区/用途分流**
 
-整合 v2fly、blackmatrix7 等上游域名规则并合并去重，针对 OpenAI、Anthropic 等服务汇集额外来源补全与修正；按范围（all/global/cn）、用途（coding/model/media）与单个服务组织规则集，输出 Clash/Mihomo YAML、sing-box JSON、Surge list 等格式供订阅。规则通过 jsDelivr CDN 分发，维护端提供 pnpm 同步/生成/校验脚本并由 GitHub Actions 自动更新。本仓库只提供规则数据，不包含代理功能本身。
+面向代理客户端用户的域名分流规则集，每日自动同步。整合多个上游规则源（v2fly、MetaCubeX 等），自动比对补漏并依据官方文档与 IP 段数据纠错。按海外/中国/全部三种地区维度，以及 coding（编程工具）、model（模型与 API）、media（音视频与图片生成）三类用途组织，也可按单个服务订阅。提供 Clash/Mihomo、sing-box、Surge、Loon、Quantumult X 等 9 类客户端的格式。README 说明分流顺序需置于 MATCH 兜底规则之前。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 海外与中国 AI 服务分别汇总，支持 8 种代理客户端格式
-- 按范围、用途与单个服务多维组织规则集
-- 每日自动更新，上游故障时用响应缓存兜底
-- 覆盖 OpenAI/Anthropic/Gemini 等 60+ 海外与 15+ 中国 AI 服务
+- 每日自动同步更新，整合多源规则并补漏纠错
+- 覆盖约 100 个海外与中国 AI 服务的域名规则
+- 支持 9 类代理客户端格式（Clash/Mihomo、sing-box、Surge 等）
+- 可按地区、用途（coding/model/media）或单个服务订阅
 
 ## 适用场景
 
-- 让代理客户端把 ChatGPT、Claude 等流量分流到指定节点
-- 按编程工具、模型 API、媒体生成等用途细分管理 AI 流量
-- 同时追踪国内外 AI 服务的域名规则更新
+- 让代理客户端中的 ChatGPT、Claude 等海外 AI 服务走指定节点
+- 只想分流 AI 流量而不影响其他网站路由
+- 为中国 AI 服务（DeepSeek、Kimi 等）单独配置分流策略
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: AI 服务分流规则, 每日自动更新. 整合 v2fly, blackmatrix7 等上游并合并去重; 针对 OpenAI, Anthropic 等热门服务汇集更多来源, 补全遗漏并修正规则. 海外与中国 AI 服务分别汇总, 支持
-> L49: ## 支持的服务
+> L7: AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Surfboard、Shadowrocket、Loon
+> L29: |按用途（含海外和中国）|`coding` 编程工具、`model` 模型与 API、`media` 音视频与图片生成|
+> L184: 规则每日自动更新，详见同步状态。欢迎参考贡献指南参与完善。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `7ba21c90ca2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `caf8f204a1a4` · [字段定义](../../DATASET.md)*

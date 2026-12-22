@@ -2,9 +2,9 @@
 
 ⭐ 599 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ratel-ai/ratel) · [官网](https://www.ratel.sh?utm_source=github&utm_campaign=repo&utm_content=repo_about) · 组织维护
 
-**AI agent 持续改进平台：读取 trace 找问题并给出已验证的修复**
+**AI agent 的持续改进平台：读取 trace、发现问题并给出修复**
 
-自托管平台，读取 OpenTelemetry 等 trace 数据，识别失败调用、重试、绕路、放弃等模式，聚合用户意图，生成修复草案（如合并步骤、新建工具、并行调用），先在历史 run 上回放验证再由用户批准上线。旁路部署不拦截请求，支持无模型密钥运行。单应用加 Postgres 与 ClickHouse，Docker 部署，附 TypeScript/Python SDK 及 MCP server。
+自托管的 AI agent 持续改进平台，接收 OpenTelemetry 及主流 agent 框架的 trace，分析运行中的失败调用、重试、绕路与放弃行为，将用户提问聚合为 intents，并从 span 模式中起草修复建议（如合并步骤、新建工具、并行调用），可在历史运行上回放验证后由用户批准发布。旁路部署，不拦截请求。单应用部署，需 Postgres 与 ClickHouse；另提供 MCP server 供编程 agent 查询，附 TypeScript 与 Python SDK。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 从既有 trace 中识别问题模式并生成修复 prompt
-- 修复可在历史 run 上回放验证（实验性）
-- 旁路部署：读取已发送的 trace，不增加请求延迟
-- 同时是 MCP server，可在 Claude Code/Cursor 等编码代理中查询
+- 读取 OpenTelemetry GenAI、OpenInference、OpenLLMetry 等多种 trace 约定
+- 从 span 模式中生成修复建议，并在历史运行上回放验证（实验性）
+- 同时作为 MCP server，可接入 Claude Code、Cursor 等客户端
+- 无模型密钥时完全不调用模型
 
 ## 适用场景
 
-- 排查生产环境 agent 的失败调用与重试问题
-- 发现无人应答的用户意图并补齐对应工具
-- 让编码代理直接查询 agent 运行状况并生成修复
+- 查看生产环境中 agent 的健康分数与失败模式
+- 发现没有工具覆盖的用户意图并补充工具
+- 在 IDE 中通过编程 agent 查询 agent 本周的问题与修复
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L22: **Observability that ends in a fix.** Traces tell you what your agent did. Ratel reads them for you: what goes wron
+> L3:  Ratel, the continuous improvement platform for AI agents. From real runs to better agents: see what your agent gets
 > L26:  Traces from OpenTelemetry, the Vercel AI SDK, Mastra, LangGraph, the OpenAI Agents SDK, Pydantic AI, the Claude Ag
-> L145:  Any model, or none
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `716d6a210803` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4130246e5ca1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 309 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
-**JVM 上的 LLM 推理与服务引擎，经 TornadoVM 运行于多种 GPU**
+**JVM 上的 LLM 推理与部署引擎，经 TornadoVM 运行于多种 GPU**
 
-jitLLM 是一个 JVM 原生的 LLM 推理与服务引擎：transformer 内核以纯 Java 编写，由 TornadoVM 在运行时 JIT 编译到 CUDA、OpenCL、HIP 或 Apple Metal，后端自动检测并可切换。读取 GGUF 模型文件，支持 Qwen、Gemma、GLM、Llama、DeepSeek-R1-Distill 等多个模型家族及多 GPU 拆分。提供 OpenAI 兼容的 HTTP 服务（含流式与 Prometheus 指标）、CLI（run/chat/serve/bench）以及 Maven/Gradle 依赖与 LangChain4j、Quarkus、Spring AI 集成。运行需要 JDK 21+ 和装有厂商驱动的 GPU。
+jitLLM 是面向 JVM 的 LLM 推理与服务引擎：Transformer 内核以 Java 编写，由 TornadoVM 在运行时 JIT 编译到 CUDA、OpenCL、HIP 或 Apple Metal，无需 JNI 或各 GPU 单独重编译。支持读取 GGUF 模型（F16 至 4-bit），提供 CLI、OpenAI 兼容 HTTP 服务（流式、连续批处理、Prometheus 指标），并可作为 LangChain4j、Quarkus、Spring AI 的接入组件。需 JDK 21+ 与装有厂商驱动的 GPU；AMD HIP 路径需另建 TornadoVM SDK。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ jitLLM 是一个 JVM 原生的 LLM 推理与服务引擎：transformer 内核以
 
 ## 能力要点
 
-- 通过 TornadoVM 将 Java 内核 JIT 编译到 CUDA/OpenCL/HIP/Metal，同一 jar 可在 NVIDIA、Intel、AMD、Apple Silicon 上运行
-- 提供 OpenAI 兼容的 HTTP 服务器（jitllm serve），含流式输出与 Prometheus 指标
-- 官方 LangChain4j 模型提供者、Quarkus 推理引擎与 Spring AI starter
-- jitllm bench serve 负载生成器，输出吞吐量与 TTFT/TPOT 等指标
+- 纯 Java Transformer 内核经 TornadoVM JIT 编译至 CUDA/OpenCL/HIP/Metal
+- OpenAI 兼容 HTTP 服务：流式、连续批处理、Prometheus 指标
+- 内置负载生成器 jitllm bench serve，报告吞吐与 TTFT/TPOT 等指标
+- 提供 LangChain4j 官方 provider 与 Spring Boot starter
 
 ## 适用场景
 
-- 在 Java 技术栈中嵌入本地 LLM 推理能力
-- 用 OpenAI 兼容 API 在 GPU 上部署开源模型服务
-- 在无 CUDA C 工具链的开发环境中构建 GPU 加速推理
-- 对 OpenAI 兼容服务器做负载与延迟基准测试
+- 在 JVM 技术栈中本地部署 GGUF 模型并提供 OpenAI 兼容 API
+- 同一 Java 应用在不同厂商 GPU 上运行推理
+- 对 OpenAI 兼容推理服务做吞吐与延迟基准测试
+- 将本地模型接入 LangChain4j 或 Spring AI 应用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ jitLLM 是一个 JVM 原生的 LLM 推理与服务引擎：transformer 内核以
 
 ## 证据(README 行号)
 
+> L16: ### Think vLLM — but pure Java, and it runs on **any** GPU.
 > L18: **jitLLM** is a JVM-native LLM inference and serving engine. You write and ship plain Java; **TornadoVM** JIT-compi
-> L22: Serve it behind an **OpenAI-compatible API**, embed it in **LangChain4j**, **Quarkus** or **Spring AI**, or run it 
 > L30: - ⚡ **Built to serve.** OpenAI-compatible HTTP server (`jitllm serve`) with streaming, batched prefill on tensor co
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `31952d485518` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f1b20f265dd2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 255 · Python · Unlicense · 推送 2026-12-20 · [GitHub](https://github.com/snake-aabb-wtf/deepseek-web2api-free) · 个人维护 · 中文 README
 
-**将 DeepSeek 网页版转为 OpenAI/Anthropic 兼容 API 的代理**
+**为开发者把 DeepSeek 网页版转成 OpenAI 兼容 API 的代理**
 
-基于 FastAPI 的反向代理服务：把 chat.deepseek.com 网页版私有 API 封装为 OpenAI 与 Anthropic 兼容端点，供已有 SDK 与客户端接入。提供流式/非流式对话、思维链（reasoning_content）、联网搜索、基于 DSML 提示词注入的工具调用、多轮会话、多账号池与滑动窗口限流，自动完成 WASM PoW 鉴权挑战。凭证需自行从浏览器提取 DeepSeek 的 Token 与 Cookies，账号存于 data/accounts.json。README 声明仅限学习研究使用，不保证稳定性。
+基于 FastAPI 的反向代理，把 chat.deepseek.com 的私有 API 转换为 OpenAI 与 Anthropic 兼容格式，提供 /v1/chat/completions、/v1/messages、/v1/responses 等端点。支持流式与非流式、思维链 reasoning_content、联网搜索、基于 DSML 提示词注入的工具调用、图片输入；自动完成 WASM PoW 鉴权，使用浏览器提取的账号凭证而非官方 API Key。附带多账号池轮询、滑动窗口限流、Web 管理面板。需有效的 DeepSeek 账号且可访问其网页，仅声明用于学习研究，不保证稳定性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 /v1/chat/completions 与 /v1/messages 双协议兼容端点
-- 自动求解 WASM PoW（DeepSeekHashV1）鉴权挑战，无需官方 API Key
-- 多账号池轮询、健康检查与 WebUI 管理面板
-- DSML 提示词注入 + StreamSieve 流式筛分实现工具调用
+- OpenAI/Anthropic 双协议兼容端点与流式 SSE 输出
+- 自动完成 WASM 工作量证明（DeepSeekHashV1）鉴权
+- 多账号池轮询、健康检查与自动恢复
+- 内置 Web 管理面板：请求统计、账号池与 API Key 管理
 
 ## 适用场景
 
-- 让只支持 OpenAI 格式的客户端接入 DeepSeek 网页账号
-- 在脚本或 CI 中通过标准 SDK 调用 DeepSeek 对话
-- 本地部署带账号池与统计面板的 DeepSeek 接入网关
+- 给只支持 OpenAI 格式的客户端接入 DeepSeek 网页对话
+- 在脚本/CI 中通过 OpenAI SDK 调用 DeepSeek 对话
+- 为团队部署带限流和账号池的共享对话网关
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ffcbe51b1960` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b82f89bf4bb2` · [字段定义](../../DATASET.md)*

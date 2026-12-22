@@ -2,9 +2,9 @@
 
 ⭐ 802 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/mnemon-dev/mnemon) · [官网](https://mnemon.dev) · 组织维护 · 中文 README
 
-**给 AI agent 提供跨会话持久记忆的本地二进制工具**
+**为 AI agent 提供跨会话持久记忆的本地 CLI 基础设施**
 
-Mnemon 是面向 LLM agent 的持久化记忆层，以四类图（时间/实体/语义/因果）组织知识，提供 remember、link、recall 三个原语和意图感知召回、重要性衰减、自动去重机制。采用 LLM-Supervised 模式：宿主 LLM 负责记忆判断，单一 Go 二进制负责确定性计算，无需额外 API key。提供 CLI 与内置 Web 工作台浏览记忆库，并通过 setup 命令向 Claude Code、Codex、Cursor 等十余个 agent 运行时部署技能与生命周期钩子。Windows 暂不支持 Agency 功能。
+以单个二进制提供的 agent 记忆基础设施，包含三个独立工具：Memory（跨会话保存、链接与召回知识，含本地网页图谱浏览）、Index（本地会话与文档的全文检索和只读 SQL）、Horizon（带引用的版本化记录组织）。采用 LLM-Supervised 模式：宿主 LLM 负责记忆判断（记什么、如何链接、何时遗忘），二进制负责确定性计算（存储、图索引、搜索、衰减）。通过 mnemon setup 命令向十余种 agent 运行时部署技能与生命周期钩子。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@ Mnemon 是面向 LLM agent 的持久化记忆层，以四类图（时间/实体/
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四图知识存储（时间/实体/语义/因果边）+ 意图感知召回 + 重要性衰减 + 自动去重
-- 单一本地 Go 二进制，零 API key，宿主 LLM 作为监督者
-- 一条 setup 命令适配十余个 agent 运行时（Claude Code/Codex/Cursor/ZCode/DeepSeek Harness 等）
-- 内置本地 Web 工作台浏览记忆库与关系图
+- LLM-Supervised 架构：宿主 LLM 做记忆判断，二进制做确定性存储/图索引/搜索
+- remember/link/recall 三原语构成 intent-native 记忆协议，输出结构化 JSON
+- 支持 Claude Code、Codex、Cursor、OpenClaw、DSH 等 15+ agent 运行时的一键集成
+- 内置本地 Web 工作台（mnemon web）浏览记忆库与关系图谱
 
 ## 适用场景
 
-- 让编码 agent 在多会话之间保留决策与上下文
-- 在团队 agent 工作流中积累可复用的跨会话知识
-- 本地浏览与检查 agent 记忆的关系图和活动记录
+- 让编码 agent 在多次会话间记住决策及其演变过程
+- 通过全文检索查找本地会话与文档内容并对照原文核验
+- 以知识图谱形式浏览和审查 agent 积累的记忆资产
+- 给 Claude Max/Pro 订阅用户免去额外 API key 的记忆方案
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16:  LLM-supervised persistent memory for AI agents.
-> L24: Mnemon gives your agent persistent, cross-session memory — a four-graph knowledge store with intent-aware recall, i
-> L35: Most memory tools embed their own LLM inside the pipeline. Mnemon takes a different approach: **your host LLM is th
+> L16:  Memory infrastructure for AI agents
+> L36: Most memory tools embed their own LLM inside the pipeline. Mnemon takes a different approach: **your host LLM is th
+> L22: Mnemon helps agents remember decisions across sessions, find the conversation behind a decision and follow how it c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `8c9a55affb4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `000f4c40ef69` · [字段定义](../../DATASET.md)*

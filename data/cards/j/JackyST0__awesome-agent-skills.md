@@ -1,10 +1,10 @@
 # JackyST0/awesome-agent-skills
 
-⭐ 678 · JavaScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
+⭐ 678 · JavaScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护
 
-**面向 AI 编程工具用户的 Agent Skills 目录清单**
+**面向 AI 编程工具用户的 Agent Skills 精选清单**
 
-以 awesome-list 形式收录 Agent Skills 与技能集合，按开发测试、任务效率、部署运维、数据处理、写作、设计等用例分节组织。每条条目标注类型（单技能/集合）、兼容工具（Claude Code、Cursor、GitHub Copilot 等）、Star 数与上游来源，并强调兼容工具指上游项目支持的载体而非所用模型。提供在线目录站点支持关键词搜索与按用例、类型过滤，使用方式为查看上游 SKILL.md 与安装说明后自行安装，本仓库自身不提供安装器。
+收录 AI Agent Skills 与技能集合的目录，按用途分类：开发测试、任务生产力、部署运维、数据处理、写作、设计等。每条注明类型（单技能/集合）、描述、兼容工具与来源链接，另提供可按关键词、兼容工具、用途与类型筛选的在线目录。使用方式为浏览在线目录、核对兼容工具后跳转上游项目，按上游说明安装技能；README 自身不含安装命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按六大用例分节组织的 Agent Skills 目录
-- 在线目录站点支持按关键词、兼容工具、用例与类型过滤
-- 每条条目标注兼容工具并区分模型与工具概念
-- 中英双语 README
+- 按六大使用场景组织技能条目
+- 在线目录支持按关键词、兼容工具、用途与类型筛选
+- 每条标注单技能/集合、兼容工具、Stars 与来源
+- 区分技能兼容工具与所用模型/API（如 Claude 指 Claude Code）
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 查找可用的 Agent Skills
-- 按用例（如代码审查、数据分析、写作）浏览技能集合
-- 安装前核对技能的上游依赖与权限要求
+- 为 Claude Code、Cursor 等工具查找可安装的技能
+- 按开发、写作、数据处理等用途浏览技能目录
+- 通过兼容工具列核验技能是否支持自己的编程工具
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L10: > A directory of Agent Skills and collections for code review, data analysis, writing, and more.
 > L24: Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tool
+> L28: |Name|Type|Description|Compatible tools|Stars|Source|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7efee8de7c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `02b1163f8904` · [字段定义](../../DATASET.md)*

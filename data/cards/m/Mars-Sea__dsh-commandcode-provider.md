@@ -1,10 +1,10 @@
 # Mars-Sea/dsh-commandcode-provider
 
-⭐ 519 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护
+⭐ 519 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mars-Sea/dsh-commandcode-provider) · [官网](https://www.npmjs.com/package/@mars-sea/dsh-commandcode-provider) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 接入 Command Code 模型的 provider 插件**
+**为 dsh 接入 Command Code 模型的非官方插件**
 
-非官方的 DeepSeek Harness（dsh）LLM provider 插件，从 pi-commandcode-provider 移植，需自备 Command Code 账号与 API key。一条 dsh plugin add 命令注册 commandcode 路由并拉取实时模型目录；提供多账号轮换、套餐配额面板、会话成本估算、用量仪表盘、浏览器授权登录、ZDR 可选路由、推理力度与图像输入等能力。支持 Web 与终端 UI 两种 profile，各自独立安装插件；要求 dsh 特定版本区间与 Node.js ≥24.9。
+面向 DeepSeek Harness（dsh）的 LLM provider 插件，移植自 pi-commandcode-provider（MIT），需自备 Command Code 账号/API key，非官方关联。一条 dsh plugin add 命令注册 commandcode provider 路由与实时模型目录；设置页支持多账号（额度轮换、浏览器登录、专属模型）、模型显示名覆盖、上下文限制覆盖、推理力度与图片输入，另提供 /commandcode 用量面板、会话成本估算、峰值计价倒计时与可选 ZDR 路由。Web 与 dsh-TUI 两个 profile 需分别安装。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一条 dsh plugin add 安装 commandcode provider 路由与实时模型目录
-- 多账号轮换：额度耗尽自动切换下一账号
-- /commandcode 用量仪表盘与套餐/配额/成本估算面板
-- 浏览器授权登录与 ZDR（零数据保留）可选路由
+- 一条 dsh plugin add 安装 commandcode provider 与实时模型目录
+- 多账号轮换：额度耗尽自动切换，可固定偏好账号
+- 模型目录标注套餐档位、FREE/优惠、峰谷计价、图片支持与上下文窗口
+- /commandcode 用量面板与会话/回合成本估算
 
 ## 适用场景
 
-- 在 dsh 中通过 Command Code 订阅使用其模型目录
-- 多个 Command Code 账号间自动轮换以避免额度中断
-- 在终端 UI 中按套餐档位筛选和选择模型
-- 跟踪每会话与每轮次的 token 用量与费用估算
+- 在 dsh 中使用 Command Code 订阅的模型目录
+- 多个 Command Code 账号间自动轮换以规避额度上限
+- 在终端 TUI 里按套餐/上下文筛选模型并管理 API key
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L13: Unofficial DeepSeek Harness LLM provider plugin for **Command Code**, ported from pi-commandcode-provider (MIT).
 > L31: - **Plugin bundle** — one `dsh plugin add` installs a `commandcode` provider route with the live model catalog.
+> L21: |Verified engines|dsh `0.2.2-rc.1` through `0.2.2-rc.5`, and `0.3.0-alpha.1`, `0.3.0-rc.1`, `0.3.0-rc.2`, `0.3.0-rc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `359dc5632a03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `550fc7224938` · [字段定义](../../DATASET.md)*

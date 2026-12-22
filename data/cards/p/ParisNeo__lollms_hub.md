@@ -2,9 +2,9 @@
 
 ⭐ 651 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ParisNeo/lollms_hub) · 个人维护
 
-**多 AI 后端统一代理网关：安全、路由与负载均衡**
+**面向自托管用户的本地 LLM 多实例代理网关**
 
-LoLLMs Hub 是聚合多种推理后端的 API 网关：将 Ollama、vLLM、llama.cpp 及 OpenAI 兼容 API 作为可替换计算节点统一纳管，提供密钥认证、用户管理、限流、HTTPS/SSL、负载均衡与使用统计。API 与 Ollama/OpenAI 兼容，支持主从 Hub 级联组网。还提供智能路由（优先级/随机/最少负载，含语义分类）、多模型并行 Ensemble、一键视觉路由与内置测试 Playground。安装方式为源码脚本（Windows 批处理 / macOS/Linux run.sh）或 Docker 构建。
+将多个推理后端（Ollama、vLLM、llama.cpp 及 OpenAI 兼容 API）统一为单一受管 API 的代理服务器，提供 Key 鉴权、用户管理、速率限制、负载均衡与 SSL 加密。支持 Smart Routers 按优先级/负载/语义规则路由请求、Ensembles 并行组合模型，并提供仪表盘、用量统计与模型管理界面。通过源码脚本或 Docker 部署，API 与 Ollama/OpenAI 兼容，可级联组成主从集群。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LoLLMs Hub 是聚合多种推理后端的 API 网关：将 Ollama、vLLM、llama
 
 ## 能力要点
 
-- 统一纳管 Ollama/vLLM/llama.cpp/OpenAI 兼容后端并代理负载均衡
-- 智能路由器（优先级/随机/最少负载，支持语义规则）与多模型 Ensemble
-- 密钥安全、用户管理、限流、一键 HTTPS/SSL
-- 主从 Hub 级联：Slaves 留在内网，仅 Master 公开暴露
+- 统一代理多后端：Ollama 原生支持、vLLM、llama.cpp 与 OpenAI 兼容 API
+- Smart Routers 路由策略：优先级、随机、最低负载及关键词/正则/语义规则
+- Ensembles 组合多模型并行推理与主合成器
+- 用户管理、速率限制、一键 HTTPS/SSL 与用量分析
 
 ## 适用场景
 
-- 统一管理多台机器上的 Ollama 实例与模型
-- 为文本模型快速挂接视觉模型组成视觉路由
-- 对 AI API 按用户做密钥、限流与用量统计
+- 将多台机器上的 Ollama 实例统一纳管并做负载均衡
+- 为团队 API 分发带鉴权与速率限制的访问密钥
+- 组合文本模型与视觉模型实现图像理解路由
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ LoLLMs Hub 是聚合多种推理后端的 API 网关：将 Ollama、vLLM、llama
 
 ## 证据(README 行号)
 
-> L7: LoLLMs Hub is designed for extreme scale and flexibility. It treats different inference engines as swappable compute
-> L15: LoLLMs Hub is designed for extreme scale. Because its API is 100% compatible with Ollama and OpenAI, you can chain 
+> L3: LoLLMs Hub is a secure, high-performance orchestration layer that unifies disparate AI backends into a single, manag
+> L8: * **Ollama**: Native support for local model management and serving.
+> L9: * **vLLM**: High-throughput serving for production-grade LLM clusters.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `a782654d5001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e9c40bc51f94` · [字段定义](../../DATASET.md)*

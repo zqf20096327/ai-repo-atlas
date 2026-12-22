@@ -2,9 +2,9 @@
 
 ⭐ 1,371 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
-**Codex 桌宠社区画廊：浏览、一键安装 402 个像素宠物**
+**为 Codex 用户提供社区桌宠目录与一键安装工具**
 
-一个社区贡献的 Codex 宠物策展目录，作为 codexpet.top 网站的源目录运行。收录 402 个宠物、11 个类别，每个宠物是一个包含 submission.json、pet.json 与 spritesheet.webp 的可分享包，附带创作者署名、系列/合集元数据与校验工具。用户无需克隆仓库，通过 npx 一条命令安装到 ~/.codex/pets/；安装器校验清单与 SHA-256 哈希。代码 MIT 许可，宠物素材为 CC BY-NC 4.0。
+本仓库是 codexpet.top 网站背后的源目录，收录 403 个社区制作的 Codex 像素宠物包，按游戏角色、动漫角色、原创角色等 11 个类别组织。每个宠物是一个包含 submission.json、pet.json 与 spritesheet.webp 的可分享包，附带创作者署名与集合元数据。提供基于 npx 的 CLI（list/search/download/contribute），无需克隆仓库即可安装，安装时校验仓库清单与 SHA-256 哈希。代码 MIT 许可，宠物素材 CC BY-NC 4.0；角色请求由社区志愿者认领制作，无交付保证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 402 个社区宠物、11 个类别，带动画预览与创作者署名
-- npx 一条命令安装，支持 macOS/Linux/Windows
-- 安装器校验清单与 SHA-256，替换需 --force
-- v2 精灵图支持 16 个环视方向
+- 403 个宠物包、11 个类别的社区目录与创作者署名
+- npx 一键安装，无需克隆仓库，支持 macOS/Linux/Windows
+- 安装器校验仓库清单与 SHA-256，替换包需 --force
+- 支持宠物 spritesheet v1/v2 两种规格，v2 含 16 个朝向
 
 ## 适用场景
 
-- 给 Codex 桌面环境安装像素桌宠
-- 浏览并按分类挑选社区制作的宠物动画
-- 以一条命令安装或升级现有 v1 宠物到 v2
+- 给 Codex 桌宠挑一个喜欢的角色并一条命令装上
+- 社区创作者提交自己的宠物包参与收录
+- 按集合/系列浏览跨作品的宠物分组
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  Awesome Codex Pet is a free community pet gallery. Browse complete animations like a pet store, install a favorite 
+> L13: pets: 403 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
 > L15: This repository is the source catalog behind codexpet.top: it keeps installable pet packages, creator attribution, 
-> L13: pets: 402 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `e3322c3dae71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `7468eca54a84` · [字段定义](../../DATASET.md)*

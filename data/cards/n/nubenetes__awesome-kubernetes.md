@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**Kubernetes 与云原生生态的自动化 AI 策展参考清单**
+**为工程师策展的 Kubernetes/云原生/Agentic AI 资源档案**
 
-始于 2018 年的 Kubernetes/云原生/Agentic AI 生态资源档案，现为双版本结构：V1 收录 18,600+ 链接、162 个分类；V2 为 AI 策展门户，按 Impact 评分筛选并去重。2026 年起采用 Agentic 架构：GitHub Actions 定时编排，Python 3.11 引擎调用 Google Gemini 与 MCP 对资源进行评分、分类、健康检查与许可监控，并自动生成视频 shorts 与多语言字幕。主要面向工程师检索云原生技术资料。
+始于 2018 年的云原生参考清单，收录 21,800+ 链接、193 个专题页面，按 Kubernetes、GitOps、IaC、DevSecOps、AI/MCP 等支柱组织。采用双版本结构：V1 详尽档案与 V2 经 AI 筛选的精选门户（评分、去重、成熟度徽章），附 76 张架构蓝图与 64 个视频播放列表。自述使用 Python 3.11+ 与 Google Gemini、MCP 构建的 agentic 管线自动采集与校验链接，含许可证监控与链接健康检查机制。内容为英文并配 20+ 语言字幕视频。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- V1 档案含 18,600+ 链接、193 个 MD 页面
-- V2 门户由 Gemini 驱动的多 agent 管线自动评分、去重与打成熟度徽章
-- 许可与合规监控：开源转限制性许可（如 BSL）自动标记
-- Gemini NotebookLM 合成的 YouTube 技术短视频系列，字幕覆盖 20+ 语言
+- 21,800+ 链接、193 个专题 Markdown 页面的云原生参考集
+- V2 门户按 AI 评分（Impact ≥ 3.5）去重筛选并提供成熟度徽章
+- src/ 提供 Python 3.11+ 的 agentic 策展引擎（Google Gemini + MCP）
+- 76 张 SVG 架构蓝图与 64 个策展视频播放列表
 
 ## 适用场景
 
-- 按分类查找 Kubernetes/云原生领域的技术参考资料
-- 通过 V2 门户快速获取 AI 筛选后的高质量资源
-- 通过视频 shorts 了解 MCP、GitOps 等云原生主题
+- 查找 Kubernetes、GitOps、IaC 等云原生主题的参考资料
+- 调研 AI Agents、MCP、MLOps 领域的工具与文档
+- 按云厂商（AWS/Azure/GCP）检索相关资源
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L35: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L83: In 2026, Nubenetes moved beyond manual curation to an **Agentic AI Architecture**. This ensures:
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|21,800+ links across 193 specialized ca
+> L36: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `53e2afebd73f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f970ee7cbe33` · [字段定义](../../DATASET.md)*

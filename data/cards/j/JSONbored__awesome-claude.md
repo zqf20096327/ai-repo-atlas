@@ -2,9 +2,9 @@
 
 ⭐ 310 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**Claude 生态资源目录：MCP 服务器/技能/代理等 1494+ 条目**
+**为 Claude 开发者提供 1494+ 条 MCP/技能/规则等资源的策展目录**
 
-HeyClaude 是面向 Claude 生态的策展目录与分发渠道，收录 agents、MCP 服务器、skills、commands、hooks、rules、guides、tools 等文件化条目共 1494+ 条，按类别组织并提供来源链接、安装说明与安全说明。可通过 npx @heyclaude/mcp 命令一键安装条目，支持 Claude Code、Codex、Cursor、Windsurf、Gem CLI 等编码代理；在 Claude Code 中亦可作为插件市场使用。收录有明确的审核规则：拒绝联盟返利链接，赞助位需标注。
+HeyClaude 是一个面向 Claude 与 AI 工作流资源的策展式注册目录，收录 1494+ 条带来源链接、安装说明与安全注释的条目，按 Agents、MCP Servers、Tools、Skills、Rules、Commands、Hooks、Guides 等类别组织。提供终端安装命令（npx @heyclaude/mcp），支持将条目安装到 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码代理，并发布 npm MCP 包、Raycast 扩展、静态数据导出与只读 API。收录准则要求条目具备可验证的维护者、可复现的工作流，拒绝联盟链接与薄封装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HeyClaude 是面向 Claude 生态的策展目录与分发渠道，收录 agents�
 
 ## 能力要点
 
-- 1494+ 文件化条目，含 554 个 MCP 服务器与 203 个技能包
-- npx 一条命令安装任意 agent/command/rule/MCP 条目
-- 支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码代理
-- Claude Code 插件市场接入（/plugin marketplace add）
+- 收录 1494+ 条带来源链接与安全注释的条目，分 11 个类别（MCP 服务器 554、技能 203、工具 210 等）
+- npx @heyclaude/mcp 一条命令安装条目，支持 --write 预览
+- 支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 作为安装目标
+- 收录准则公开：拒绝联盟/推荐链接、薄封装与无法验证的声明
 
 ## 适用场景
 
-- 为 Claude Code 查找并安装现成的 agent、skill 或 MCP 服务器
-- 查找可复用的 prompt 规则与 hook 自动化配置
-- 按收录标准提交自己的 Claude 生态工具条目
+- 查找可安装到 Claude Code 的 MCP 服务器与技能包
+- 按类别浏览 Claude agent 提示词与项目规则
+- 为自己的 Claude 工作流项目提交目录收录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ HeyClaude 是面向 Claude 生态的策展目录与分发渠道，收录 agents�
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
 > L13:  🤖 Agents
-> L53: ## Install From The Terminal
+> L125: 1. Direct content PRs should add or update exactly one `content/<category>/<slug>.mdx` file.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ea2d7f7c96a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `59b4fcf78984` · [字段定义](../../DATASET.md)*

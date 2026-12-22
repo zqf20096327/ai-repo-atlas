@@ -2,15 +2,15 @@
 
 ⭐ 988 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Pi-in-Go/PiG) · [官网](https://pi-in-go.dev) · 个人维护
 
-**Go 实现的 Pi 终端编程代理：单二进制、免 Node.js**
+**用 Go 重写的终端编码 agent Pi，单二进制免 Node.js**
 
-将 Pi（TypeScript 编写的终端编程代理）按行为契约移植到 Go 的项目，目标是与上游 Pi 1.10.0 保持可观察行为一致，以配对一致性场景做验证。以单个原生二进制分发，无需 Node.js；Pi 的 TypeScript 扩展通过兼容运行时模块执行，另支持用 Go、Rust、Python、Common Lisp 编写扩展，并可将扩展、技能与提示词打包为 Piglet 可执行文件。提供脚本、npm、go install、Nix 等安装方式；当前为 pre-stable 0.x 版本，Windows 支持为预览状态，RPC 服务端套接字无鉴权。
+PiG 是对 TypeScript 编码 agent Pi 1.10.0 的 Go 移植，以行为对齐为契约（parity-bound），产出单个原生二进制。Pi 的 TypeScript 扩展经兼容运行时模块（需 Node.js 22.13+）运行，也可用 Go/Rust/Python/Common Lisp 编写扩展，并打包为可分享的 Piglet 可执行文件。提供 RPC 多会话服务模式（无鉴权，依赖 Unix socket 权限隔离）。当前为 pre-stable 0.x，Windows 支持为预览。非 Pi 官方发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 与 Pi 1.10.0 的行为一致性由配对验证场景与端口映射记录保障
-- 单原生二进制，无需 Node.js；TypeScript 扩展经兼容运行时模块运行
-- 支持 Go/Rust/Python/Common Lisp 多语言扩展，可打包为 Piglet 可执行文件
-- RPC 模式在一个 Unix 套接字上按连接提供多个会话（PiG 0.8.0 新增）
+- 单二进制运行，无需 Node.js（TypeScript 扩展除外）
+- 多语言扩展 SDK：Go/Rust/Python/Common Lisp
+- Piglet 可执行打包：捆绑扩展、技能与提示词
+- RPC 模式按连接提供独立会话（PiG 0.8.0 新增）
 
 ## 适用场景
 
-- 在终端用编程代理完成编码任务，且需要免 Node.js 的单二进制运行
-- 为 Pi 编写 Go/Rust/Python 扩展或打包独立的 Piglet 组合
-- 通过 RPC 套接字同时服务多个代理会话
+- 在终端中运行 Pi 兼容的编码 agent 而不依赖 Node.js 环境
+- 用 Go/Rust/Python 编写 agent 扩展并打包成独立可执行 Piglet
+- 通过 Unix socket 为多个客户端提供独立 RPC agent 会话
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L20: PiG is Pi, the minimal and extensible coding agent for the terminal, rebuilt in Go as one native binary with no Nod
-> L65: Start PiG in the directory where you want it to work, run `/login` to connect a subscription or set your provider's
+> L143: |`ai/`|Pi-compatible providers, model catalog, authentication, and streaming types.|
+> L144: |`coding/`|Public coding-agent SDK, extension contracts, Package support, and Piglet support.|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `bc3ed0dd9145` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a652d5ecc565` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # autohandai/code-cli
 
-⭐ 227 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护
+⭐ 227 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/autohandai/code-cli) · [官网](https://www.autohand.ai/code/) · 组织维护 · 中文 README
 
-**终端原生 AI 编码 agent：读代码库、规划并执行修改**
+**终端内运行的 AI 编程 Agent：读代码、规划并执行修改**
 
-运行在终端中的 AI 编码 agent，读取项目上下文、规划变更、编辑文件、运行 shell 命令与测试，风险操作前请求确认。提供交互式 REPL（文件提及、斜杠命令、技能包、权限模式）、非交互命令模式与 JSON 流式输出，支持 Git 自动提交、会话恢复，可导入 Claude Code 的设置、技能与记忆。通过 15+ 模型提供商或自有 API key 使用，附带 VS Code 扩展、Zed/JetBrains ACP 集成与多语言 Agent SDK。
+以 CLI 形式运行的终端原生 AI 编程 Agent：读取项目上下文、生成改动计划、编辑文件、执行 shell 命令与测试，并在高风险操作前请求确认。支持交互式 REPL（斜杠命令、文件提及、技能包、权限模式）与非交互式命令模式（CI/CD 中以 JSON 流输出事件）。提供多 Provider 接入（含本地模型与自带 API key）、Git 自动提交、从 Claude Code 导入既有配置，以及 VS Code 扩展、Zed/ACP 集成与多语言 Agent SDK。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 15+ 提供商及本地 Ollama/llama.cpp/MLX，可用自有 key
-- 编辑前规划模式，风险操作前请求批准
-- `autohand import claude` 导入 Claude Code 设置、技能与记忆
-- 交互 REPL 与命令模式（`--prompt`）含 JSON Lines 事件流输出
+- 终端内规划—编辑—执行—测试的 Agent 循环，高风险操作前请求确认
+- 15+ Provider 接入，含 Anthropic、OpenRouter、Bedrock、DeepSeek 与本地 Ollama/llama.cpp/MLX
+- autohand import claude 导入 Claude Code 的设置、技能、钩子与会话
+- 命令模式输出 JSON 事件流，适用于 CI/CD 与脚本
 
 ## 适用场景
 
-- 在终端里用自然语言让 agent 修改和测试代码
-- 在 CI/CD 中以命令模式自动化重复工程任务
-- 从 Claude Code 迁移已有配置继续使用
-- 通过 SDK 把 agent 能力嵌入自己的工具或编辑器
+- 在终端用自然语言描述目标，让 Agent 规划并修改代码库
+- 在 CI/CD 中以 --prompt 跑单条指令并消费 JSON 事件流
+- 从 Claude Code 迁移既有配置到本工具
+- 通过 VS Code/Zed 等 ACP 兼容编辑器调用 Agent
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **A fast, self-improving terminal-native AI coding agent for planning, reflecting, remembering, editing, testing, a
-> L12: Autohand Code CLI is a fast, terminal-native AI coding agent that lives where you already work. It reads project co
 > L34: - **Multi-Provider Support**: Free Fantail model with an Autohand account, or 15+ providers incl. Anthropic, OpenAI
+> L12: Autohand Code CLI is a fast, terminal-native AI coding agent that lives where you already work. It reads project co
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5edf7091d7ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9aa8b9fa25c2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,451 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/0xsline/awesome-deepseek-harness) · [官网](https://deepseekdocs.com/) · 个人维护
 
-**DeepSeek Harness (DSH) 生态的插件与工具精选清单**
+**DeepSeek Harness 生态的插件与工具策展清单**
 
-收录 DeepSeek Harness (DSH) 生态的插件、工具与基础设施，条目来自 dsh-external/hub 目录和公开的 GitHub dsh-plugin 主题。清单按 Core & Bundles、Agents & Orchestration 等分类组织，覆盖插件市场管理、多智能体编排、计划/执行路由、任务监督、会话迁移（从 Claude Code、Cursor 等 14 个平台迁入）等条目。README 提供 DSH 运行时的 npx 安装命令与基于 pnpm 的插件包安装流程，并注明部分 dsh-external 仓库链接需要组织访问权限。
+以 awesome-list 形式编目 DeepSeek Harness（DSH）生态的插件、工具与基础设施，来源为 dsh-external/hub 目录与公开的 GitHub dsh-plugin 主题。内容按核心与捆绑包、Agent 与编排等分区，条目涵盖插件市场、双模型计划/执行路由、多智能体协作、会话迁移、定时任务、自动续跑等。官方运行时经 npx 安装，外部插件包经 pnpm/dsh plugin 命令装入，仅声明 dsh.bundle.patch 的包会成为激活的配置层。部分 dsh-external 仓库链接仍需组织访问权限。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 dsh-external/hub 目录与公开 dsh-plugin 主题的生态条目
-- 提供 DSH 运行时的 npx 安装与 dsh plugin/pnpm 插件包安装流程
-- 条目覆盖插件管理、多智能体编排、任务监督、会话迁移等类别
-- 双语页面，含贡献指南与 DeepSeek 官方文档链接
+- 编目 dsh-external/hub 目录与公开 dsh-plugin 主题的生态条目
+- 提供 npx 官方运行时与 pnpm/dsh plugin 两种安装路径
+- 条目覆盖插件市场、plan/execute 双模型路由、多智能体编排与会话迁移
 
 ## 适用场景
 
-- 为 DeepSeek Harness 查找和选用生态插件
-- 了解 DSH 插件市场的覆盖范围与分类结构
-- 查找从其他编码 agent 平台迁移到 DSH 的工具
+- 为 DeepSeek Harness 查找和挑选生态插件
+- 了解 DSH 插件的分类与功能分布
+- 按官方安装流程接入插件捆绑包
 
 ## 场景标签
 
@@ -38,7 +37,8 @@
 ## 证据(README 行号)
 
 > L15:  Curated DeepSeek Harness (DSH) ecosystem: plugins, tools &amp; infrastructure. Sources: dsh-external/hub catalog a
-> L19: ## Contents
+> L21: ## Install
+> L62: ## Agents & Orchestration
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6a2dbfaed27d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1e5be95cc767` · [字段定义](../../DATASET.md)*

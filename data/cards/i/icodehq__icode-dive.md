@@ -2,9 +2,9 @@
 
 ⭐ 577 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
-**开源语音优先桌面操作 harness：语音驱动桌面动作与编码 agent**
+**语音优先的开源电脑操作编排器，统一调度桌面动作与编码 agent**
 
-iCode Dive 是开源的语音优先 computer-use harness：浮动的 Dive Bar、Console 工作区、目标 Overlay 与 Confirm Pill 组成界面，由 Go sidecar 承载桌面桥、策略引擎、审批、本地日志与 JSON-RPC，Electron 仅作 UI 壳。单一 realtime 模型（Qwen-Omni-Realtime 或 Gemini Live）在同一会话处理麦克风音频、语音回复、可选活动窗口帧与策略门控工具调用；旧的 whisper.cpp 与文本规划路径已移除。同一语音循环可路由到 Claude Code、Codex、Gemini CLI 等 12 个编码 agent。副作用操作经 dry-run/review/auto 策略与目标锚定审批，历史以 JSONL 本地存储，无遥测。
+开源的语音优先 computer-use harness（Electron 壳 + Go sidecar）：单一 realtime 模型（Qwen-Omni-Realtime 或 Gemini Live）接收麦克风音频与活动窗口帧，通过工具调用执行点击/输入等桌面动作，或调用 Claude Code、Codex、Gemini CLI 等编码 agent。带策略引擎、dry-run/审阅/自动三级副作用控制、目标旁 Confirm Pill 审批、本地 JSONL 历史与回放，无账号与遥测。支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ iCode Dive 是开源的语音优先 computer-use harness：浮动的 Dive Bar、
 
 ## 能力要点
 
-- 单一 realtime 会话承载音频、屏幕帧与工具调用（Qwen-Omni-Realtime / Gemini Live 适配器）
-- 副作用操作支持 dry-run/review/auto 策略与 Confirm Pill 目标锚定审批
-- 同一循环内语音调用 Claude Code、Codex、Gemini CLI 等 12 个编码 agent
-- 核心逻辑在 JSON-RPC 2.0 sidecar 后，Electron 为纯 UI 壳
+- 单一 realtime 会话端到端处理语音、屏幕帧与工具调用
+- dry-run/审阅/自动策略与目标锚定 Confirm Pill 审批
+- 同一循环内以语音调用 12 种编码 agent
+- 本地 JSONL 历史记录与渲染器内回放（不执行动作）
 
 ## 适用场景
 
-- 用语音指令让模型观察活动窗口并执行点击、输入等桌面操作
-- 以语音统一调度 Claude Code、Codex 等编码 agent
-- 需要审批门控与本地审计记录的自动化桌面任务
+- 用语音驱动桌面点击、输入等操作
+- 语音向 Claude Code/Codex 等 agent 下达编码任务
+- 需要对电脑自动化动作做审批与审计的场景
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L73: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Dive Bar, an o
-> L77: **Status: v0.5.4.** iCode Dive is a realtime-only computer-use harness: one realtime model (Qwen-Omni-Realtime or G
 > L115: - **One realtime model, end to end.** Qwen-Omni-Realtime and Gemini Live adapters stream microphone audio, optiona
+> L121: - **Agent voice.** One voice, one task, one result: Dive calls Claude Code, Codex, Gemini CLI, Cursor, GitHub Copi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `05ebff2a3552` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6297526916f2` · [字段定义](../../DATASET.md)*

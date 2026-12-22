@@ -2,15 +2,15 @@
 
 ⭐ 278 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Coff0xc/AutoRedTeam-Orchestrator) · [官网](https://github.com/Coff0xc/AutoRedTeam-Orchestrator/releases/tag/v4.1.0) · 个人维护
 
-**给安全团队做本地 MCP/AI 攻击面审计与授权测试取证的工具**
+**面向开发者/安全团队的本地 MCP/AI 攻击面审计与授权测试证据门**
 
-以 CLI、MCP server（autoredteam-mcp --stdio）和 Python SDK 三种入口运行的本地审计与授权红队编排工具：默认 safe 级别只读取自己的代码、AI 客户端配置或指令文件，输出带文件与行号的发现结果（SARIF 格式），并提供 OWASP MCP Top 10 离线映射。授权交战流程按 plan/recon/detect/verify/export 共享步骤，发现结果需经外部验证并保存请求/响应凭据才算确认，同一执行哈希重复三次即停止循环。四级权限白名单（safe/scan/active-lab/full，共 153 条目）控制模型可用工具，API key 模式默认 strict。
+Python 编写的 CLI/MCP 服务器双形态安全工具，含两个循环：默认是对自身代码、AI 客户端配置或指令文件的本地 MCP/AI 攻击面审计，解析 Python 源码但不导入不调用，输出带文件与行号的发现（SARIF），并对照 OWASP MCP Top 10 离线清单；另一循环是授权测试，人工与模型共享同一 YAML 步骤文件（plan→recon→detect→verify→export），发现须经外部验证（verifier/OOB/人工复核）并留存请求/响应凭据才标记为已确认。通过 safe/scan/active-lab/full 四级权限白名单与 API key 控制工具可用性；pip/pipx/uvx 安装，Python 3.10+；beta 状态，'sandbox' 设置仅为记录注释，非容器或 OS 边界。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四级权限白名单控制 MCP 工具注册与调用（153 条目）
-- 发现结果需外部验证凭据方可标记 confirmed，输出 scorecard 与 confirmation_rate
-- OWASP MCP Top 10 离线映射（MCP08 为缺口）
-- SARIF 输出与 ai-surface diff 基线漂移检查
+- 本地 MCP/AI 攻击面审计，输出带文件与行号的 SARIF 发现
+- OWASP MCP Top 10 离线映射（autort ai-surface ledger）
+- 四级权限白名单（safe/scan/active-lab/full，共 153 条目）加 API key 双开关
+- 发现须经 verifier/OOB 回调/人工复核并留存凭据才确认，同一执行哈希重复三次即停
 
 ## 适用场景
 
-- 审计自己项目的 MCP/AI 攻击面并接入 CI 门禁
-- 在授权测试中让人与模型共享同一份交战计划文件
-- 对 AI 客户端配置做只读本地扫描并导出发现结果
+- 审计自己项目的 MCP 处理器与 AI 客户端配置，生成 SARIF 基线做 CI 漂移门禁
+- 在授权范围内对本地 Juice Shop 实验容器跑侦察-检测-验证流程并导出评分卡
+- 让模型通过 MCP 只读规划下一步，同时程序保留权限、证据与记录
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: Two loops, one allowlist. The default is a local MCP/AI attack-surface audit: you point it at your own code, your AI
-> L26: - `autort ai-surface ledger` is the offline OWASP MCP Top 10 map. MCP08 is a gap. MCP02 is partial: this server rec
 > L148: MCP tools: `engage_init`, `engage_status`, `engage_next` (safe), `engage_run` (scan). A model that only has `safe`
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `63b6105afb73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `54fef3129543` · [字段定义](../../DATASET.md)*

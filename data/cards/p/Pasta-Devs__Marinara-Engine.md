@@ -2,9 +2,9 @@
 
 ⭐ 837 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Pasta-Devs/Marinara-Engine) · [官网](https://marinaraengine.net/) · 组织维护
 
-**本地运行的 AI 聊天、角色扮演与游戏引擎前端**
+**本地运行的 AI 聊天/角色扮演/游戏引擎，面向终端玩家**
 
-本地优先的聊天与角色扮演引擎：提供三种聊天模式（DM 式会话、沉浸式角色扮演、带队伍与战斗系统的 AI Game Master 游戏模式），角色卡可从多个卡站导入或从 SillyTavern 迁移。通过可选下载的 Agent 系统扩展追踪、插画、TTS 等能力，含 prompt 预设、lorebook 与正则脚本系统。支持 Docker、Windows 安装包、Android APK（Termux）与 PWA 多平台运行，接入多家模型 API、OpenAI 兼容端点及内置本地小模型。当前为 Beta 版本。
+一个本地优先的 AI 聊天、角色扮演与游戏引擎：提供三种聊天模式（DM 对话、带立绘与背景的角色扮演、带 AI 游戏主持人与队伍/任务/战斗的游戏模式），角色可跨模式共享记忆，可从多站点卡库导入角色卡并兼容 SillyTavern 导入。可选下载的 Agent 系统负责世界状态追踪、配图、音乐、长期记忆等扩展；支持多平台安装（Docker/Windows/macOS/Linux/Android/iOS PWA），连接云端模型 API 或本地模型，含内置本地小模型处理辅助任务。当前为 Beta，声明可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -21,16 +21,15 @@
 ## 能力要点
 
 - 三种聊天模式：Conversation、Roleplay、Game（AI Game Master）
-- 可选下载的 Agent 系统：追踪、插画、Storyboard、音乐、长期记忆等
-- 接入 OpenAI/Anthropic/Gemini 等云端 API 及 Ollama 等本地端点，含内置本地模型
-- 支持 Docker、Windows 安装包、Android APK 与移动端 PWA
+- 可选下载的 Agent 系统：写作/追踪/图像/音乐等，默认不安装
+- 多平台：Docker、Windows 安装包、Android APK（Termux）、iOS PWA
+- 支持订阅登录（Claude Pro/Max、ChatGPT、SuperGrok）替代 API key
 
 ## 适用场景
 
-- 在本地与自定义角色进行角色扮演对话
-- 用 AI Game Master 跑带队伍、任务与战斗的团
-- 从 SillyTavern 或卡站导入角色卡继续使用
-- 无 API key 场景下用内置本地模型跑辅助功能
+- 在本地或手机上与角色进行沉浸式角色扮演
+- 用 AI 游戏主持人跑团，管理队伍、任务与战斗
+- 自建或导入角色卡并搭配本地模型离线使用
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `f5fb3b643c70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e8148a962cb4` · [字段定义](../../DATASET.md)*

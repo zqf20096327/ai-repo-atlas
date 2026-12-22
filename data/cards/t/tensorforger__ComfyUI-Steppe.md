@@ -1,10 +1,10 @@
 # tensorforger/ComfyUI-Steppe
 
-⭐ 240 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护
+⭐ 240 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护 · 中文 README
 
-**ComfyUI 潜空间放大节点：图像视频 2x/4x 上采样与倍帧**
+**ComfyUI 潜空间生成式放大节点：2×/4× 图像视频与帧率提升**
 
-面向 ComfyUI 用户的一组自定义节点：在 Wan 2.1、FLUX.2、MiniMax-H3 等生成模型的 VAE 潜空间上运行专门训练的放大模型，一步完成图像/视频 2x 分辨率、2x 帧率或两者兼得，放大后的潜向量直接由 VAE 解码，无需第二次采样或 hires fix。模型按 VAE 家族区分，节点首次使用时自动下载权重；提供 hff 锐度控制、VRAM tiling 策略与实验性跨 VAE 潜向量翻译器。节点 MIT 许可，部分翻译器模型遵循 MiniMax 社区许可。
+面向 ComfyUI 的自定义节点集合，在生成模型的潜空间中一步完成超分辨率：对采样器最终样本做放大后直接由 VAE 解码，无需第二次扩散采样；两次级联可得 4×，另支持视频潜空间放大与帧率翻倍。2.0 版加入 AyVAE-2D 编解码器，提供 RGB/RGBA 编码、三种解码器与按源 VAE 分类的翻译模型路由表，覆盖 FLUX.1/2、Wan 2.1、Qwen-Image、SDXL、SD 1.5 等生成器。模型权重首次使用时从 Hugging Face 下载。README 提示生成细节（文字、小脸、重复纹理）可能变化，需对照原生解码检查。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一步潜空间放大，解码直接由 VAE 完成，无第二次采样
-- 支持图像 2x 分辨率、视频 2x 帧率及两者组合，可链式到 4x
-- h3_tiling 自动按可用 VRAM 规划显存/内存使用
-- 实验性潜向量翻译器：H3-Image 潜向量转 FLUX.2 潜向量
+- 潜空间一步放大，VAE 直接解码，无需二次采样
+- 两次级联实现 4×，支持视频潜空间放大与 2× 帧率
+- 按 VAE 分类的翻译模型路由表覆盖十余类生成器
+- 提供 RGBA 透明通道编码与解码
 
 ## 适用场景
 
-- 把 Wan 2.1 生成的视频放大到更高分辨率和帧率
-- Krea 2 / MOSS-Image 出图后链式放大到 4x 输出
-- 低显存环境下用 tiled 模式完成大尺寸放大
+- 放大 ComfyUI 中生成的图像到 2×/4× 分辨率
+- 提升生成视频的分辨率或帧率
+- 从本地照片文件出发做超分放大
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L21: **Steppe** is a family of *generative latent upscalers*: small generative models trained only for upscaling, which
-> L22: run directly on VAE latents. The upscaled latent is **decoded straight by the VAE**: no second sampling pass of the
-> L29: - Works with Wan 2.1, FLUX.2 and MiniMax-H3 video latents (see Supported models), all in the same loader and upscal
+> L5: Steppe doubles image resolution in latent space. Run the generator once, upscale its final sample and decode. Two pa
+> L17: Search for **Steppe** in ComfyUI-Manager or run `comfy node install steppe`. Restart ComfyUI after installing or up
+> L64: **Choose by VAE.** Use the VAE loaded by your generator. Models in the same row share a translator even when their 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `7e9cd246ee44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fe93d410f462` · [字段定义](../../DATASET.md)*

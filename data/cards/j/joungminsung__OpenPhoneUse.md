@@ -1,10 +1,10 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 257 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 个人维护 · 中文 README
+⭐ 257 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护
 
-**Android 手机 AI 代理：替你读屏、点按、输入完成手机任务**
+**Android 上的开源 AI 手机代理：读屏、点击、输入代替你操作手机**
 
-一个开源（MIT）Android 应用，通过无障碍权限读取屏幕内容并代替用户执行点击、输入与切换应用，直到以自然语言下达的任务完成。模型由用户自选：可用 ChatGPT 订阅登录，或填入 OpenAI/Claude/Gemini/Grok 等 API key，也支持本地 Ollama（模型需支持 tool calling）。安装需 Android 11+，仅提供 APK 安装。安全机制包括支付与安全变更前强制确认、屏幕常驻 Stop 按钮、密码由用户自己输入；应用本身无服务器与账号，仅要求无障碍权限。
+一款 MIT 许可的免费 Android 应用（Android 11+），通过无障碍权限读取屏幕并代替用户点击、输入、切换应用，以自然语言完成任务，无需 PC、root 或 ADB。安全机制包括支付/删除/发送前确认、Stop 按钮、密码由用户输入。模型可选 ChatGPT 登录或 API key，含 OpenRouter、Groq 及手机端本地服务器（如 Ollama），模型需支持工具调用；安装 APK 时可能需临时关闭 Play Protect。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 纯手机端运行：无需 PC、root 或 ADB
-- 支付/删除/发送前确认，密码由用户输入，可随时停止
-- Routine 支持按时间、地点、通知、设备或日历事件触发重复任务
-- Skydive 模式可悬浮于任意应用上实时看屏对话操作（非官方，使用未公开的 OpenAI 连接）
+- 通过无障碍权限直接操作任意已安装应用的界面
+- 支付、删除、发送前强制确认，密码由用户手动输入
+- 支持 ChatGPT 登录或多家服务 API key，可接手机端本地模型服务器
+- Routines 例行任务：按时间、地点、通知、设备或日历事件触发
 
 ## 适用场景
 
-- 用一句话跨多个应用完成比价、查日落并设闹钟等任务
-- 为长辈把手机字号显示调到最大并加粗
-- 按通勤地点或时间自动触发静音等例行操作
+- 用一句话让手机自动比较多家商店价格
+- 为家人配置手机的大字体和无障碍设置
+- 按地点或时间自动执行静音等例行操作
+- 查信息后直接代为完成设置动作（如按日落时间设闹钟）
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  OpenPhoneUse is a free, open-source Android app that lets an AI agent use your phone for you.
 > L8:  Say what you want in plain words. It reads the screen, taps, types and moves between your apps until it is done.
-> L141: ChatGPT, Claude, Gemini, Grok and services compatible with OpenAI's API, such as OpenRouter and Groq. It can also 
+> L150: ChatGPT, Claude, Gemini, Grok and services compatible with OpenAI's API, such as OpenRouter and Groq. It can also 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f3ab22a43eef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e4c8f138876b` · [字段定义](../../DATASET.md)*

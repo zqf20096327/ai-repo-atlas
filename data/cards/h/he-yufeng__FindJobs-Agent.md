@@ -2,9 +2,9 @@
 
 ⭐ 252 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
 
-**面向求职者的职位抓取-技能分析-AI 模拟面试全流程工具**
+**面向求职者的 LLM 求职助手：抓取职位、匹配简历、AI 模拟面试**
 
-全栈求职助手：抓取腾讯、网易、字节、Amazon 等公司招聘信息，用 LLM 提取学历/专业要求、给技能标签打分并归类职位体系；解析 PDF/Word 简历并与职位计算匹配度；可基于任意职位描述生成多轮 AI 模拟面试并给出实时反馈与报告。前端为 React，后端数据存 SQLite；提供 FINDJOBS_DEMO=1 离线演示模式，用确定性 stub LLM 免 API key 跑通全流程；支持增量抓取与可插拔职位源（freehire、Remotive、Greenhouse、美团、Jobicy 等 11 个内置源）。
+全栈求职助手，四条链路串联：爬取腾讯、网易、字节、Amazon 等公司职位（另接入 freehire.me、Remotive、Greenhouse、Lever、美团等 10 种可插拔数据源），用 LLM 提取要求与技能标签并归类岗位体系；解析 PDF/Word 简历并计算岗位-简历匹配百分比与技能缺口；基于任意职位描述生成多轮 AI 模拟面试并给出实时反馈；投递状态看板带跟进日期与时间线历史。支持 FINDJOBS_DEMO=1 离线演示模式（确定性 stub LLM，无需 API key），数据存于本地 SQLite。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 抓取→LLM 分析→简历匹配→模拟面试的一体化流程
-- 11 个内置职位源通过统一 JobSource 接口可插拔
-- FINDJOBS_DEMO=1 离线演示模式，无需 API key
-- 浏览器原生语音合成的语音模拟面试
+- 可插拔 JobSource 接口接入 10 种职位数据源，含去重与增量爬取
+- LLM 提取学历/专业要求、1–5 分技能评分与岗位分类
+- 简历解析与匹配率计算，top_skill_gaps 排名与缺口高亮
+- 浏览器原生语音合成/识别的多轮模拟面试，无需额外 key
 
 ## 适用场景
 
-- 自动抓取并结构化目标公司的招聘岗位
-- 上传简历查看与职位的技能差距和匹配度
-- 针对某个 JD 进行带实时反馈的多轮模拟面试
+- 抓取并结构化目标公司的招聘职位
+- 上传简历查看与各职位的技能匹配和缺口
+- 针对某个职位描述进行 AI 模拟面试练习
 - 在看板上跟踪投递状态与跟进日期
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: A full-stack job search assistant that crawls postings from major tech companies, analyzes them with LLMs, parses y
-> L41: - **LLM analysis** — extracts education/major requirements, scores skill tags (1–5), and classifies each posting in
-> L44: - **AI mock interview** — generates questions from any job description and runs a multi-turn interview with real-ti
+> L40: - **Job crawler** — pulls postings from Tencent, NetEase, ByteDance, Amazon and more, via API or Selenium, with aut
+> L45: - **AI mock interview** — generates questions from any job description and runs a multi-turn interview with real-ti
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2a59e0a9df55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `04afbb3585fe` · [字段定义](../../DATASET.md)*

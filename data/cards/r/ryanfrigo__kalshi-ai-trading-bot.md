@@ -2,9 +2,9 @@
 
 ⭐ 688 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ryanfrigo/kalshi-ai-trading-bot) · 个人维护
 
-**Kalshi 预测市场交易机器人与自建工具箱**
+**面向预测市场交易者的 Kalshi 交易机器人与策略构建工具包**
 
-面向 Kalshi 预测市场的 Python 交易机器人与工具集：REST/WebSocket 客户端、风险治理器（日亏损/回撤限额、手动停机文件）、守卫下单、SQLite 纸面交易、Brier/对数损失等优势度量、CLI 与 MCP 服务器。内置 LLM 方向、NO 侧复利、做市三种策略；README 明确 AI 为可选，无模型无账户也可跑 demo 与回测。提供一行脚本安装（macOS/Linux）与 git 源码部署，Windows 需 WSL。
+提供 Kalshi 预测市场的 Python 交易工具集：REST 与 WebSocket 客户端、风险调控器（日损失与回撤上限、手动停机文件）、带护栏的下单封装、纸面交易（SQLite 记录并按真实结算）、边际度量（Brier 分数、对数损失、校准）与 CLI。附带的机器人包含 LLM 方向性策略、NO 侧纯数学策略与做市策略；MCP 服务器向 Claude 等 MCP 客户端暴露 11 个工具，其中交易类工具默认 dry-run 需确认。README 声明 AI 为可选。macOS/Linux 提供一键安装脚本，Windows 需 WSL、Railway 或 git checkout。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 风险治理器：日亏 5%/回撤 15% 默认限额与手动停机文件
-- 守卫下单链：治理器+Edge Policy+价格校验+仓位上限后记账
-- MCP 服务器提供 11 个工具给 Claude 或任意 MCP 客户端，交易类默认干跑
-- 纸面交易+Brier/log loss/校准的优势度量与 Edge Policy 推导
+- 风险调控器：默认日损失 5%、回撤 15% 上限，手动停机文件可全局阻断
+- 纸面交易与边际度量：结算后用 Brier 分数、对数损失、校准评估策略
+- MCP 服务器暴露 11 个工具，交易工具默认 dry-run 需 confirm
+- demo 模式无需账号、密钥或安装依赖即可运行
 
 ## 适用场景
 
-- 在 Kalshi 上以纸面模式验证自己的定价策略
-- 通过 Claude 桌面端/Code 用自然语言驱动受风控的交易流程
-- 回测自定义策略并度量自身预测校准度
+- 在真实下单前用纸面交易与回测检验自己的预测市场策略
+- 为 Kalshi 账户设置日损失与回撤护栏后再接入自动交易
+- 通过 MCP 客户端以代理方式执行扫描、研究与下单流程
+- 用 Brier 分数与校准分析衡量自己的概率预测质量
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L7: Build a Kalshi strategy in Python. Compare it with a baseline, inspect fills and fees, then paper trade it. AI is op
 > L58: |MCP server|11 tools for Claude or any MCP client; the 2 that trade are dry-run until confirmed|`kalshi_toolbox/mcp
+> L60: |Shipped bot|LLM directional, NO-side "safe compounder", market making|`kalshi_toolbox/strategies/`, `kalshi_toolbo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `33fa87b24c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `29914bf70de0` · [字段定义](../../DATASET.md)*

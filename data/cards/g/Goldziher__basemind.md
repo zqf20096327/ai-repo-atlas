@@ -2,9 +2,9 @@
 
 ⭐ 127 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Goldziher/basemind) · [官网](https://basemind.ai) · 个人维护
 
-**为编码 agent 提供代码/git/文档上下文索引的 MCP 服务与 CLI**
+**为编码 agent 提供代码/文档/记忆上下文的 MCP 服务器与 CLI**
 
-用 Rust 实现的本地索引层：扫描项目代码（tree-sitter，300+ 语言）、git 历史、文档（PDF/Office 等）与 agent 记忆，通过 MCP server 和配套 CLI 提供给编码 agent，返回带文件路径、行号与签名的结果以减少读取整文件的 token 消耗。提供 agent 间共享线程与收件箱的通信机制，支持 Claude Code、Codex、Cursor 等 10+ 种 harness 的插件安装，另有团队共享配置与数据目录安全隔离设计。
+以本地索引为核心的上下文层：扫描代码（tree-sitter，300+ 语言）、git 历史、文档（PDF/Office/HTML 等，含 OCR 与命名实体识别）和 agent 记忆，通过 MCP 服务器与对应 CLI 命令提供符号大纲、引用查找、文档检索、记忆存取与多 agent 消息协调。同一用户后台 daemon 持有索引并增量更新。安装方式覆盖多个编码 agent 的插件市场、Homebrew/npm/pip/cargo 与 GitHub 二进制。Cargo 源码构建需 Rust 1.100.0+，部分平台仅能从源码构建。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 MCP 工具提供代码大纲、符号引用、git blame/diff、文档与记忆检索
-- 每个工具均有同参 CLI 命令，支持 --json 输出
-- tree-sitter 解析 300+ 语言，JS/TS/Python/Java 支持定义精确解析
-- 按 hash 去重存储内容，后台 daemon 单写者维护索引增量更新
+- tree-sitter 映射 300+ 语言的代码大纲、符号引用与调用点，结果带文件路径与行号
+- 9 种编码 agent 的插件安装通道，另可注册为任意 MCP 客户端的服务器
+- 按语义检索 PDF/Office/HTML/邮件/notebook 等文档并给出引用
+- agent 间共享线程与收件箱的消息协调机制
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 用结构化查询代替通读整个文件以省 token
-- 在多 agent 并行开发时通过共享线程与收件箱协调任务
-- 让 agent 按语义检索项目中的 PDF/Office/笔记本等文档并引用出处
-- 团队通过提交 basemind.toml 统一索引范围与规则配置
+- 让编码 agent 读取文件大纲与调用点，减少整文件读取的 token 消耗
+- 在 agent 会话中查询符号定义、git blame 与语义文档检索
+- 同一机器上多个 agent 通过共享线程协作
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `语义搜索` `文档解析` · 领域:Agent 开发
+`Agent 记忆` `语义搜索` `OCR` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The context and communication layer for coding agents.**
-> L111:     "basemind": { "command": "basemind", "args": ["serve"] }
+> L59: |**Code**|What a file contains, where a name is defined, one symbol's body, text and meaning search, and the call s
 > L205: `basemind scan` reads a project once, in parallel. It maps the code with [tree-sitter] across
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a57fe942e0f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `62b73028357b` · [字段定义](../../DATASET.md)*

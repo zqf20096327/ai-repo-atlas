@@ -2,9 +2,9 @@
 
 ⭐ 351 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/CVHub520/X-AnyLabeling-Server) · [官网](https://xanylabeling.com) · 个人维护
 
-**面向 X-AnyLabeling 的 AI 推理服务框架：自动标注后端**
+**为 X-AnyLabeling 提供模型推理服务的轻量框架**
 
-X-AnyLabeling 的服务端框架，负责 AI 模型推理的托管：框架层处理服务管理与资源调度，不介入模型实现细节；提供插件化架构，可在不修改核心代码的情况下接入自定义模型；内置结构化日志、错误处理、并发控制与安全认证，参数均可配置。面向使用 X-AnyLabeling 做图像标注、需要部署自动标注推理后端的开发者，文档覆盖安装配置、自定义模型接入与 API/OpenAPI 说明。
+面向 X-AnyLabeling 标注工具的 AI 模型推理服务框架：以解耦方式处理服务管理与资源调度，模型实现通过插件式架构接入而无需修改框架核心代码。内置结构化日志、错误处理、并发控制与安全鉴权，全部参数可配置并带默认值，覆盖多种自动标注场景的部署需求。README 含安装配置、自定义模型接入、API 与 OpenAPI Schema 文档指引，并附引用条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ X-AnyLabeling 的服务端框架，负责 AI 模型推理的托管：框架层�
 
 ## 能力要点
 
-- 服务管理与模型实现解耦的框架设计
-- 插件化架构，无需修改核心代码即可接入自定义模型
-- 结构化日志、错误处理、并发控制与安全认证
-- 参数可配置，适配不同部署场景
+- 插件式架构：不修改核心代码即可接入自定义模型
+- 解耦设计：框架独立处理服务管理与资源调度
+- 生产化配置：结构化日志、并发控制、安全鉴权
+- 提供 API 指南与 OpenAPI Schema 文档
 
 ## 适用场景
 
-- 为 X-AnyLabeling 部署自动标注推理后端
-- 将自定义视觉模型以服务形式接入标注流程
-- 生产环境中托管多种标注模型的推理服务
+- 为 X-AnyLabeling 部署后端自动标注推理服务
+- 按部署场景灵活配置推理服务参数
+- 接入自定义模型用于批量图像标注
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ X-AnyLabeling 的服务端框架，负责 AI 模型推理的托管：框架层�
 
 ## 证据(README 行号)
 
-> L10: X-AnyLabeling-Server is a simple, lightweight and extensible serving framework for AI model inference, specifically
-> L12: - **Decoupled Design**: Framework handles service management and resource scheduling without interfering with model
+> L12: X-AnyLabeling-Server is a simple, lightweight and extensible serving framework for AI model inference, specifically
+> L14: - **Decoupled Design**: Framework handles service management and resource scheduling without interfering with model
+> L15: - **Pluggable Architecture**: Rapidly integrate custom models without modifying core framework code
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `47f0c2130a25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `34b6728c9884` · [字段定义](../../DATASET.md)*

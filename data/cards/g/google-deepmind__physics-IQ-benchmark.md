@@ -2,9 +2,9 @@
 
 ⭐ 403 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
 
-**评测生成式视频模型物理理解能力的基准数据集**
+**评测视频生成模型物理理解能力的基准数据集**
 
-Physics-IQ 是评估生成式视频模型物理理解能力的高质量实拍基准数据集，附有改进版 Physics-IQ Verified（提示词与指标质量改进）。仓库提供两个版本的评测工作流，场景覆盖碰撞、流体、重力、材料属性、光影、磁学等物理现象，每场景 3 个拍摄角度、重复录制两次以捕捉自然物理变化，视频为 3840×2160@30fps 实拍非渲染。README 维护两个公开排行榜（Verified 与 Original），并提供提交规则：需署名、附可复现文档、禁止用测试数据优化分数、前三名需报告四次独立运行的均值与标准差。
+DeepMind 发布的物理理解基准：用实拍（非渲染）的 4K/30fps 真实视频构建数据集，覆盖碰撞、流体、重力、磁性、光影等物理现象，每个场景 3 个拍摄角度、录制两次以捕捉自然物理变化。评测流程为让被测视频生成模型续写视频后按指标打分，满分为 100%。仓库提供 Physics-IQ 原版与改进提示词和指标的 Physics-IQ Verified 两个变体的评测工作流，维护公开排行榜并规定了匿名提交禁止、禁止测试集调优、需报告多次独立运行等提交规则。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Physics-IQ 是评估生成式视频模型物理理解能力的高质量实拍基
 
 ## 能力要点
 
-- 实拍视频基准（3840×2160、30fps、非渲染）
-- 场景覆盖碰撞、流体、重力、光影、磁学等多类物理现象，每场景 3 个角度、两次录制
-- 维护 Physics-IQ Verified 与 Original 两个公开排行榜，接受 PR 申报成绩
-- 提交规则要求可复现文档并禁止用测试数据优化分数
+- 实拍 3840×2160@30fps 真实视频数据集，非渲染
+- 覆盖碰撞、流体、重力、材料属性、光影、磁性等多类物理现象
+- 每个场景 3 个拍摄角度、两次录制以捕捉自然变化
+- Verified 变体要求实名提交、禁止用测试数据优化分数
 
 ## 适用场景
 
-- 在提交自己的视频生成模型前用该基准评测物理理解能力
-- 查看各视频生成模型在物理真实性上的公开成绩
-- 按提交规则向 Verified 排行榜申报分数并附方法文档
+- 评测我的视频生成模型对物理规律的理解程度
+- 查询各视频生成模型在该基准上的公开得分
+- 按 Verified 规则提交模型的评测结果上榜
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Physics-IQ 是评估生成式视频模型物理理解能力的高质量实拍基
 
 > L7: Physics-IQ is a high-quality, realistic, and comprehensive benchmark dataset for evaluating physical understanding i
 > L10: This repository contains the workflow for both Physics-IQ Verified (recommended benchmark variant) and the original
-> L103: 1. **Identify the submitter.** We do not accept anonymous submissions.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `508d0464ffdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3198bb6e3284` · [字段定义](../../DATASET.md)*

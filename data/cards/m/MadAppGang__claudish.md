@@ -2,9 +2,9 @@
 
 ⭐ 1,024 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/MadAppGang/claudish) · [官网](https://claudish.com) · 组织维护
 
-**用任意模型运行 Claude Code 的本地代理 CLI**
+**让 Claude Code 通过本地代理使用任意 AI 模型的 CLI 工具**
 
-Claudish 是一个 CLI 工具，通过在本地启动一个 Anthropic API 兼容的代理服务器，让 Claude Code 以其他 AI 模型运行。支持经 OpenRouter 的 580+ 模型、多家云厂商直接接入，以及 Ollama、LM Studio、vLLM、MLX 等本地模型；可用已有订阅经 OAuth 登录（BYOK）。提供 monitor 模式记录流量、成本追踪、JSON 输出、多模型角色映射（opus/sonnet/haiku）与 MCP 服务器模式。前置条件为已安装 Claude Code 且至少具备一个 API key 或本地模型。
+Claudish 是一个 CLI 代理工具：在本地启动一个 Anthropic API 兼容服务器，把 Claude Code 的请求转发到其他云端或本地模型，从而让已有订阅或 API key 复用于 Claude Code 界面。支持 provider@model 路由语法、订阅 OAuth 登录（claudish login）、会话中切换模型、成本跟踪与流量监控模式，并提供 --init 在项目中安装面向 agent 的技能文档。前置要求为已安装 Claude Code CLI 与 Bun 运行时；Windows 下旧版 Bun 的全局安装存在已知限制。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Claudish 是一个 CLI 工具，通过在本地启动一个 Anthropic API 兼容
 
 ## 能力要点
 
-- 本地 Anthropic API 兼容代理，使 Claude Code 运行任意模型
-- 支持云厂商直接接入与 Ollama/LM Studio/vLLM/MLX 本地模型
-- OAuth 登录复用已有订阅，支持 monitor 流量记录与成本追踪
-- 模型角色映射与权限分类器可单独路由到 Anthropic
+- 本地 Anthropic API 兼容代理，1:1 兼容 Claude Code 通信协议
+- 支持订阅 OAuth 登录（ChatGPT Plus/Pro、Gemini、Kimi、GLM 等）与 BYOK 两种方式
+- 本地模型路径：Ollama/LM Studio/vLLM/MLX，支持离线运行
+- 提供 --models 模型检索、--cost-track 成本跟踪与 --mcp 服务器模式
 
 ## 适用场景
 
-- 用已有的 Gemini/ChatGPT/Kimi 订阅驱动 Claude Code
-- 本地运行模型实现代码不出本机的离线编码
-- 在多个模型间切换并对比成本
-- 通过 monitor 模式调试 Claude Code 的 API 流量
+- 用已有的 ChatGPT Plus 或 Kimi 编码计划跑 Claude Code
+- 通过本地 Ollama 模型离线执行编码任务，代码不出本机
+- 为 AI agent 提供文件化指令模式与子 agent 委托的调用通道
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **Claudish** (Claude-ish) is a CLI tool that allows you to run Claude Code with any AI model by proxying requests t
-> L16: - **Cloud:** OpenRouter (580+ models), Google Gemini, OpenAI, MiniMax, Kimi, GLM, Z.AI, Sakana Fugu, OllamaCloud, O
+> L17: - **Local:** Ollama, LM Studio, vLLM, MLX
+> L90: - Claude Code - Claude CLI must be installed
+> L91: - Bun on your `PATH`, whichever way you install: the `claudish` command starts with `env -S bun`. Node.js is not ne
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `46015ca6212d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2a047879a778` · [字段定义](../../DATASET.md)*

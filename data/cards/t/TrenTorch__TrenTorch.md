@@ -2,9 +2,9 @@
 
 ⭐ 1,029 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**浏览器内运行的 ML 从零实现题库：2202 题纯 NumPy 练习**
+**面向 ML 学习者的浏览器内编码题库：用 NumPy 从零实现 ML**
 
-一个 ML 学习平台：2202 道编码题覆盖 12 个主题领域（数学统计、经典 ML、深度学习、Transformer/LLM、推理、视觉、分布式、RL 与生产 ML），全部基于 NumPy 从零实现，课程中不导入 PyTorch。题目通过 Pyodide（WebAssembly）在浏览器中运行并即时评分，进度保存到账号；也可用 Node.js 22 本地运行 SvelteKit Web 应用。面向已在用 PyTorch 想了解底层原理的人和准备 ML 面试的人。代码采用 Apache 2.0 许可。
+提供 2,202 道 ML 编码题，覆盖 12 个主题领域（数学统计、经典 ML、深度学习、Transformer/LLM、推理系统、强化学习等）。每道题含题面、理论节、起始文件、测试与参考答案；代码通过 Pyodide（WebAssembly 版 Python 3.12）在浏览器中运行并即时判题，进度随账号保存。目标用户是已使用 PyTorch 想了解底层机制的开发者及准备 ML 面试的人；全程基于原始 NumPy，不需要 GPU、PyTorch 或 TensorFlow，Web 端无需安装任何东西。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 2202 道题、12 个主题领域，全程无需 import torch
-- Pyodide 在浏览器内运行 Python 并即时评分，无需 GPU
-- 每题含题面、理论、起始文件、测试与参考解答
-- 提供每日一题（Problem of the Day）
+- 2,202 道编码题、12 个主题领域，全部基于原始 NumPy 实现
+- 浏览器内通过 Pyodide (WebAssembly) 运行 Python 并即时判题
+- 每题附理论节、起始文件、测试与参考答案，含每日一题
+- 无需 GPU、PyTorch 或 TensorFlow，本地可运行 SvelteKit Web 应用
 
 ## 适用场景
 
-- 想理解 PyTorch 底层实现机制的开发者做从零练习
-- 准备 ML 面试时刷真实编码题
-- 在浏览器中零安装环境下学习深度学习与推理系统
+- 准备 ML 面试时通过动手解题而非背笔记复习
+- 已用 PyTorch 的开发者理解 autograd、attention、KV cache 等底层机制
+- 浏览器里零安装地练习 ML 编码题
+- 本地部署或贡献题目到题库
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5a54745ed75b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3bc75db4c3e8` · [字段定义](../../DATASET.md)*

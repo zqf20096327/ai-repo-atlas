@@ -2,9 +2,9 @@
 
 ⭐ 1,246 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/diivi/aseprite-mcp) · 个人维护
 
-**让 AI 助手控制 Aseprite 制作像素画的 MCP 服务器**
+**让 AI 助手通过 MCP 操控 Aseprite 制作像素画的工具服务器**
 
-Python 编写的 MCP 服务器，通过 123 个工具、18 个类别向 AI 助手暴露 Aseprite 的完整 API：画布/图层/帧管理、像素与矢量图形绘制、文本渲染（服务器端栅格化位图与 TrueType 字体）、调色板预设与量化、缓动补间动画、洋葱皮渲染与帧差分析、PNG/GIF/精灵表导出，并保留原始 Lua 逃生口覆盖未列举的功能。工具集面向让 LLM 产出像素画设计，示例由 Claude 模型驱动。
+Python 实现的 MCP 服务器，向 AI 助手暴露 145 个工具（24 类），覆盖画布、绘制、图层、动画帧/标签、调色板、切片、瓦片地图、导出以及原始 Lua 逃生通道。工作流基于磁盘文件而非连接打开的编辑器，提供带校验和的快照/恢复、40 个工具的批量暂存保存、参考图确定性像素化、循环接缝与脚步滑动诊断、风格规则校验与 PNG/JSON 资产包导出。运行需要 PATH 上有 Aseprite 可执行文件或经 ASEPRITE_PATH 配置。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 编写的 MCP 服务器，通过 123 个工具、18 个类别向 AI 助�
 
 ## 能力要点
 
-- 123 个工具覆盖 18 个类别，含原始 Lua 逃生口
-- 文本绘制在服务器端栅格化，支持位图精灵表与 TrueType 字体
-- 动画工具含缓动补间、正弦振荡与 onion-skin 批量渲染
-- 提供 AI 可见的精灵预览、帧差分与 lint 检查
+- 145 个工具横跨 24 个类别，含原始 Lua 逃生通道
+- 带校验和的快照/恢复机制与全有或全无的批量暂存保存
+- 循环接缝、脚步滑动、风格规则等动画与风格诊断工具
+- 确定性参考图转像素化流程（非生成式重绘）
 
 ## 适用场景
 
-- 让 AI 助手在 Aseprite 中绘制像素画与动画精灵
-- 为游戏开发生成带标签帧的角色动画
-- 用 retro 调色板预设做颜色量化与阴影渐变
+- 让 Claude 等 AI 助手直接创作像素画与动画精灵
+- 为游戏资产生成 PNG 精灵表与 Aseprite JSON 资产包
+- 对 AI 生成的动画做循环接缝与风格一致性检查
+- 批量转换参考图为像素画并匹配调色板
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Python 编写的 MCP 服务器，通过 123 个工具、18 个类别向 AI 助�
 ## 证据(README 行号)
 
 > L3: A Python MCP server that gives AI assistants full control over Aseprite for creating pixel art and animated sprites.
-> L5: **123 tools across 18 categories** — canvas, drawing, layers, animation, palettes, effects, slices, tilemaps, export
+> L9: These 21 tools cover safe editing, reference conversion, variants, motion checks and delivery. Use absolute paths: r
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `ffa4406416da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6b54bc518aaf` · [字段定义](../../DATASET.md)*

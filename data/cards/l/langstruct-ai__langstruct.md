@@ -2,9 +2,9 @@
 
 ⭐ 132 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langstruct-ai/langstruct) · [官网](https://langstruct.dev) · 组织维护
 
-**面向开发者的 LLM 结构化数据抽取库，自动优化提示词**
+**面向开发者：用 LLM 从任意文本提取结构化数据的 Python 库**
 
-基于 DSPy 的 Python 库，从非结构化文本（发票、医疗记录、合同、财报等）抽取类型安全的 JSON：通过示例或 Pydantic schema 定义目标结构，使用 MIPROv2 或 GEPA 优化器自动调优提示词。支持任意 LLM 提供商（OpenAI、Claude、Gemini、本地 Ollama），提供字符级来源溯源、置信度分数、Best-of-N 精炼模式、批量处理与 RAG 双向集成（文档元数据抽取与查询解析为过滤条件）。限制：不适用于实时场景、复杂合并单元格表格及格式关键的文档。
+基于 DSPy 3.5.1 的 Python 库，通过示例或 Pydantic 模式定义字段，从发票、病历、合同等文本中提取类型化 JSON，输出附带置信度与字符级来源定位。DSPy 优化器（MIPROv2/GEPA）自动优化提示词；提供 refine 多候选择优、批量处理带指数退避重试、HTML 可视化与分块处理长文档。支持 RAG 双向场景：文档元数据提取与用户查询解析为过滤条件。不适用于实时场景和复杂合并单元格表格。MIT 许可，pip 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- DSPy 自动优化提示词（MIPROv2/GEPA 两种策略）
-- 示例或 Pydantic schema 定义结构，输出带校验的类型安全 JSON
-- 字符级来源溯源、置信度分数与 refine 精炼模式（官方称准确率提升 15-30%）
-- RAG 双向支持：文档元数据抽取 + 用户查询解析为过滤条件
+- 基于 DSPy 优化器（MIPROv2/GEPA）自动优化提示词，无需手工调 prompt
+- 示例或 Pydantic 模式两种方式定义提取字段，输出类型化 JSON 与置信度
+- 字符级来源追踪（span→原文位置），可用于引用系统与合规审计
+- RAG 双向集成：文档元数据提取 + 用户查询解析为过滤条件
 
 ## 适用场景
 
-- 从发票、医疗记录、合同中批量抽取指定字段
-- 为 RAG 系统抽取文档元数据并把用户查询解析为检索过滤器
-- 构建带来源溯源与审计追踪的引用系统
+- 从发票、收据、采购订单中批量提取字段
+- 解析合同中的关键条款和日期
+- 为 RAG 系统提取文档元数据并把查询解析成过滤器
+- 结构化客户反馈与评论数据
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: **Extract structured data from any text – automatically optimized for any LLM**
 > L23: - **Auto-optimizes prompts** – DSPy optimizers (MIPROv2, GEPA) do the tuning for you, learns from your examples
-> L27: - **Works with any LLM** – OpenAI, Claude, Gemini, or local models. Switch providers without rewriting code.
+> L30: We built this because we got tired of writing extraction code over and over. The DSPy foundation means your extract
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `825a6092e915` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4850e0ffd2a7` · [字段定义](../../DATASET.md)*

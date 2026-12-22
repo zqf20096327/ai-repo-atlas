@@ -2,9 +2,9 @@
 
 ⭐ 815 · Python · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/DaoSword/Time-Series-Forecasting-and-Deep-Learning) · [官网](https://daosword.github.io/Time-Series-Forecasting-and-Deep-Learning/) · 个人维护
 
-**时间序列预测深度学习论文策展清单（641 篇，可搜索）**
+**时间序列预测深度学习论文与资源的可检索清单**
 
-收录 2017 年至今 641 篇时间序列预测相关深度学习论文，按年份组织，标注作者、日期、发表会议与官方代码链接。配套网站支持关键词搜索及按年份、会议、代码可用性过滤；提供阅读路径引导新手了解领域奠基论文，另附基准、库、数据集、课程、书籍、竞赛与教程资源。论文清单以 data/papers.yaml 单文件开放，同时提供 JSON，新增论文自动去重，链接每周校验。覆盖异常检测、分类、插补、生成与表示学习等相邻任务。
+自 2017 年至今的时间序列预测深度学习论文清单，按主题分组、最新优先，每条含作者、日期、发表会议与官方代码链接。提供配套网站支持按关键词搜索并按主题、年份、会议、代码可用性过滤；收录 NeurIPS/ICML/ICLR/AAAI/KDD 会议论文合集、新人阅读路径、基础模型对比表（架构/参数/预训练数据/许可证逐项核对）以及基准、库、数据集、课程等资源。数据以 papers.yaml 与 foundation_models.yaml 单文件维护并提供 JSON，链接每周自动检查。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 641 篇论文（2017–2026），每条含作者、日期、会议与官方代码
-- 配套网站按关键词搜索、按年份/会议/代码可用性过滤
-- data/papers.yaml 单文件开放数据，另提供 JSON
-- 链接每周自动校验，新增论文自动去重
+- 配套网站支持按主题/年份/会议/代码可用性过滤搜索论文
+- 时间序列基础模型对比表：逐项核对论文、模型卡与许可证文件
+- 数据开放为 papers.yaml 与 foundation_models.yaml（并供 JSON）
+- 收录五大会议（NeurIPS/ICML/ICLR/AAAI/KDD）历年论文合集
 
 ## 适用场景
 
-- 入门时间序列预测时按阅读路径系统了解领域奠基论文
-- 按会议、年份或代码可用性筛选研究论文
-- 查找时间序列基准、数据集与库资源
+- 入门时间序列预测时按阅读路径系统学习代表性论文
+- 调研基础模型时查对比表确认架构、参数与许可信息
+- 为时间序列项目寻找论文对应的官方代码实现
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: A curated, searchable list of deep learning papers and resources for time series forecasting.
-> L23: - **A website** that searches the papers by keyword and filters them by year, venue and code availability.
-> L34: This collection primarily focuses on time series forecasting. It also covers adjacent time series tasks, including 
+> L22: - **Papers from 2017 to today**, newest first. Each one has its first author and date, and where they exist its pub
+> L26: - **A comparison of time series foundation models:** architecture, size, pretraining data, inputs, forecast type an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5ee5af81d7d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f7ad886894ec` · [字段定义](../../DATASET.md)*

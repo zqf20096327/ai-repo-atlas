@@ -2,9 +2,9 @@
 
 ⭐ 290 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) · 个人维护 · 中文 README
 
-**ComfyUI 本地伴侣：模型资产管理、哈希修缺与可追溯 MCP 工作台**
+**给 ComfyUI 用户的本地模型资产与工作流管理伴侣**
 
-零自定义节点、零显存占用的 ComfyUI 本地伴侣插件。核心功能：拖入 .safetensors/.gguf 等模型文件并自动识别类型与基底模型、按 SHA-256 哈希在 Civitai 匹配真实标题与封面、工作流打开时按指纹自动修复缺失模型、按提示词等条件检索 output 图库并将图片拖回画布还原完整工作流。可选的 MCP AI 协作功能允许 Claude、Cursor 等 MCP 应用以纯语言对话操作画布节点，支持隐私模式与一键撤销。通过 ComfyUI Manager 或 git clone 安装。
+以 ComfyUI 扩展形式运行的纯本地伴侣工具，零自定义节点、加载时不占显存。功能包括：模型文件导入与分类归位（读取 safetensors/gguf 头部识别类型与基础模型）、按 SHA-256 哈希在 Civitai 匹配封面与触发词、通过模型指纹一键修复工作流缺失模型、按提示词等条件检索输出图库并拖回画布还原工作流。可选接入云 LLM（MCP 协议）作为协作助手，画布旁展示 AI 所做修改并支持一键撤销与隐私模式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 拖入模型文件自动识别类型（Checkpoint/LoRA/VAE/ControlNet 等 25+ 新架构）
-- SHA-256 指纹匹配 Civitai 元数据，打开工作流时自动修复缺失模型
-- 图库按提示词/模型/种子检索，拖图回画布还原工作流
-- 可选 MCP 工作台：Claude/Cursor 等 AI 旁路协作节点搭建，带隐私模式
+- 按 SHA-256 哈希匹配 Civitai，识别 25+ 新架构的离线文件头检测
+- 模型指纹机制在工作流打开前自动找回被移动/重命名的模型
+- 图库按提示词、checkpoint、LoRA、seed、模型哈希检索，拖图还原工作流
+- 可选 MCP AI 协作：改动记录于 Activity 并可一键撤销，支持隐私模式
 
 ## 适用场景
 
-- 下载的模型文件不知道该放进哪个文件夹时归类
-- 移动/重命名模型目录后修复工作流里的红色缺失节点
-- 检索自己生成过的图片并还原其工作流参数
-- 让云 LLM 以对话方式辅助搭建 ComfyUI 节点图
+- 整理下载目录里散乱的模型文件并自动归入 ComfyUI 对应文件夹
+- 打开他人分享的工作流时一键补齐缺失的模型文件
+- 在大量出图中按提示词和模型检索并恢复当时的完整工作流
+- 让云端 LLM 在隐私可控的前提下协助搭建 ComfyUI 节点图
 
 ## 场景标签
 
- · 领域:AI 绘图工具/资产管理
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L4: *A 100% local companion for ComfyUI's everyday chores — zero custom nodes, zero VRAM.*
-> L28: **Not another WebUI, not a replacement for ComfyUI — just ComfyUI made easier to use.**
+> L30: - **Zero custom nodes.** The canvas and nodes stay 100% standard ComfyUI (or node packs you already installed), so 
 > L70: Want a cloud LLM (Claude, Cursor, Antigravity, or other MCP apps) to help wire, organize, and explore ComfyUI route
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b6e036553b2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b89282be7866` · [字段定义](../../DATASET.md)*

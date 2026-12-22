@@ -2,9 +2,9 @@
 
 ⭐ 426 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**自托管 AI 代理管理系统：限权、审批、审计每一步**
+**自托管 AI agent 管理服务器：限制权限、人工审批与全程审计**
 
-EDDI 是一个部署在自有服务器上的 AI 代理管理服务（非库）：代理以版本化 JSON 配置定义模型、提示词、工具与知识库，支持 19 个模型供应商与本地模型、多代理群组讨论、持久记忆、RAG（8 嵌入供应商/6 向量库）、人工审批门与 HMAC 签名的追加式审计账本，内置 GDPR/CCPA 删除导出。以单个 Docker 镜像提供 REST API、管理面板与聊天 UI，可跑在 Docker Compose/Kubernetes/OpenShift，基于 MongoDB 或 PostgreSQL。Apache-2.0，另提供商业支持。
+EDDI 是部署在自己基础设施上的 agent 管理服务器：agent 以版本化 JSON 配置定义（模型、提示词、工具、知识、审批点），通过 REST API、管理面板与聊天 UI 由单一 Docker 镜像提供服务。核心机制包括 19 个模型提供方接入、工具白名单与成本预算、按回合/工具调用/群组阶段的人工审批门、HMAC 签名的追加式审计账本，以及 GDPR/CCPA 删除导出。提供 MCP server/client、A2A 与 OpenAI 兼容 API。运行需 Docker，开发需 JDK 25。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ EDDI 是一个部署在自有服务器上的 AI 代理管理服务（非库）�
 
 ## 能力要点
 
-- 代理即版本化 JSON 配置，可 diff、导出 ZIP、跨实例同步
-- 工具白名单、速率与成本预算限制，无 eval/脚本引擎
-- 审批门（整轮/单工具调用/群组阶段）与 HMAC 签名审计账本
-- MCP server（136 工具）/MCP client、A2A、OpenAI 兼容 API
+- agent 即配置：模型/提示词/工具为版本化 JSON，可 diff、导出 ZIP、跨实例同步
+- 人工审批门覆盖整回合、单次工具调用与群组讨论阶段，可从 Manager/Slack/MCP 处理
+- 追加式审计账本（HMAC 签名）与 GDPR/CCPA 删除导出内置
+- MCP server（141 工具）与 MCP client、A2A、OpenAI 兼容 /v1 API
 
 ## 适用场景
 
-- 在企业自有基础设施上托管并管控 AI 代理团队
-- 代理执行关键操作前插入人工审批流程
-- 对接 Slack/IDE 助手让已有 assistant 治理化地调用内部 API 与知识库
-- 需要合规审计记录的行业部署（HIPAA/EU AI Act 指南）
+- 企业内自托管运行 agent 并对高风险操作设置人工审批
+- 让已有的 Claude/Cursor 等 MCP 助手代为创建和运维 agent
+- 需要逐步骤审计记录与合规删除导出的对话系统部署
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `RAG` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
-> L29: - **Open protocols.** EDDI is an MCP server (136 tools) and an MCP client, speaks A2A, and can serve deployed agent
-> L31: EDDI is a service you deploy, not a library you import. If you want agent logic inside your own Java application, a
+> L13: EDDI (E.D.D.I, Enhanced Dialog Driven Interface) is a server you run between your users, your LLMs and your busines
+> L21: - **Run.** Agents work alone or as a team, with any of 19 model providers, local models included, on your own serve
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bff0c79b6417` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fae97aad1ed0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 312 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/RepoLaunch) · [官网](https://repolaunch.github.io/) · 组织维护
 
-**为 coding agent 自动构建仓库运行与测试环境的工具**
+**为 coding agent 自动构建仓库环境并运行测试的工具**
 
-RepoLaunch 给定仓库与 commit，在容器中构建项目并产出可复用的 Docker 镜像、重建命令与测试命令解析器，使 agent 在每次修改后重跑测试。支持 C/C++/Python/Java/Go/Rust 等多语言与 Linux/Android/Windows 平台，经 LiteLLM 接入各家 LLM 并支持本地部署；采用纯文本 Thought-Action 格式以兼容较小的开源模型。通过 pip 安装，依赖 Git 与 Docker，另提供 SWE 任务数据集自动创建流程。
+微软「编码代理环境工程」三部曲第一部分：给定仓库与 commit，产出含依赖的 Docker 镜像与 Dockerfile 重建信息、容器内重建命令、测试命令及结果解析器（支持单测定位）。支持 C/C++/C#/Python/Java/JS-TS/Go/Rust 等语言与 Linux/Android/Windows 平台。通过 LiteLLM 接入多家 LLM 提供商，支持本地部署用于 RFT/RL 训练。Python 3.12+ 运行，需 Git 与 Docker。已用于构建 SWE-bench-Live 数据集。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ RepoLaunch 给定仓库与 commit，在容器中构建项目并产出可复用�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 给定仓库与 commit 产出 Docker 镜像、重建命令与测试解析器
-- 支持 9 种编程语言与 Linux/Android/Windows 平台
-- 经 LiteLLM 接入主流 LLM 提供商并支持本地部署
-- memory-aware 方案复用构建结果，跨 commit 节省 API 成本与镜像存储
+- 给定仓库与 commit 产出 Docker 镜像、重建命令、测试命令与结果解析器
+- 支持 8+ 语言（C/C++/Python/Java/Go/Rust 等）与 Linux/Android/Windows 平台
+- 经 LiteLLM 兼容多家 LLM 提供商，支持本地 LLM 部署用于 RFT/RL
+- memory-aware 方案复用构建结果，跨 commit 复测节省 LM API 成本与镜像存储
 
 ## 适用场景
 
-- 为 SWE-bench 类基准自动创建可执行的软件工程任务
-- 为 coding agent 的 agentic 训练（SFT/RL）批量构建环境
-- 让 agent 在编辑后自动重建并重跑仓库测试
+- 为 SWE-bench 类基准自动化生成可执行任务环境
+- 为代码模型的 agentic RL/SFT 训练批量构建仓库环境
+- 让 coding agent 在可复用环境中反复构建与测试
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ RepoLaunch 给定仓库与 commit，在容器中构建项目并产出可复用�
 
 ## 证据(README 行号)
 
+> L3:  Build a repository, run its tests, and reuse the environment after every edit.
 > L42: RepoLaunch is the **first** agentic SWE tool for repository build and test management across programming languages 
-> L83: So far the major contribution of RepoLaunch is to build execution environment for SWE-bench-Live, where the creatio
 > L65: RepoLaunch now uses LiteLLM to:
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `d65b010315cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `231607a23ceb` · [字段定义](../../DATASET.md)*

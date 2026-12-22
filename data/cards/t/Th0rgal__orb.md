@@ -2,9 +2,9 @@
 
 ⭐ 740 · Lean · 推送 2026-12-21 · [GitHub](https://github.com/Th0rgal/orb) · [官网](https://orb.thomas.md) · 个人维护
 
-**从桌面与 Android 统一编排 AI agent 运行环境与模型接入的客户端**
+**给开发者的多 agent 编排客户端：统一连接 provider、机器与 agent harness**
 
-Orb 是多 agent 编排平台的客户端，后端为 Core（原 sandboxed.sh）。用户可将本地机器、自有服务器或托管云 agent 作为执行环境，选择 Claude Code、Codex、OpenCode、Grok 等 harness 及模型发起任务；通过 Providers 页签登录订阅账号或经 CLIProxyAPI Plus 代理完成推理路由与多账号轮换。桌面端基于 SolidJS 与原生 WebKit shell，后端用 Lean 4 编写并带形式化决策内核。iOS 客户端已停用，仅提供 Desktop 与 Android。
+Orb 是一个客户端应用，后端为 Core，用于在桌面与 Android 上编排 coding agent harness（Claude Code、Codex、Antigravity、OpenCode、Grok）。支持三种执行位置：本机、自有服务器（隔离容器工作区）、云 agent（Hermes、Grok Bot、Cursor Cloud）。通过 OAuth 登录订阅账号或经 CLIProxyAPI Plus 代理做推理路由与账号轮换。后端用 Lean 4 实现，含形式化验证的决策内核；桌面端不捆绑 Chromium/Node.js，自带与 Electron IDE 的资源占用对比表。iOS 应用已停用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Orb 是多 agent 编排平台的客户端，后端为 Core（原 sandboxed.sh）
 
 ## 能力要点
 
-- 支持本地电脑、私有云机器、云 agent 三种执行模式
-- 支持 Claude Code/Codex/Antigravity/OpenCode/Grok 等 harness 与实时模型/effort 控制
-- 通过订阅账号或 CLIProxyAPI Plus 代理接入模型推理并做账号轮换
-- Lean 4 形式化决策内核；桌面端不打包 Chromium/Node.js
+- 在桌面/Android 客户端编排本地、私有云与云三类 agent harness
+- 订阅账号登录与 CLIProxyAPI Plus 代理的推理路由/轮换
+- Lean 4 后端与形式化验证决策内核（含 ABI 清单与内核审计）
+- 桌面端不捆绑 Chromium/Node.js，附带资源占用对比数据
 
 ## 适用场景
 
-- 在桌面与 Android 上统一管理多个编码 agent 任务
-- 把自有服务器注册为远程执行机并隔离容器运行 agent
-- 用订阅账号经代理为编码 agent 路由模型推理
-- 长任务跨机器迁移与中断后自动恢复
+- 在多台远程机器上统一启动和监控 coding agent 任务
+- 把多个订阅/API key 账号接到本地或云端 agent 上做推理路由
+- 中断后自动恢复长时任务并跨机器迁移工作区
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Orb 是多 agent 编排平台的客户端，后端为 Core（原 sandboxed.sh）
 ## 证据(README 行号)
 
 > L5:  All your AI providers, machines, and agent harnesses in one place.
-> L6:  Connect your subscriptions, API keys, and local hardware to your machines, and orchestrate every agent harness from
-> L84: **Orb is the client; Core is its backend.**
+> L88: **Orb is the client; Core is its backend.**
+> L137: |`Th0rgal/orb` *(this repo)*|Multi-agent orchestration platform (`OrbCore`, `OrbNode`, `OrbLocald`) backed by a fo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6791b900bdb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d86090ace9e0` · [字段定义](../../DATASET.md)*

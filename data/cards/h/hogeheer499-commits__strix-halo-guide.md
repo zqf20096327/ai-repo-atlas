@@ -2,9 +2,9 @@
 
 ⭐ 386 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**面向 Strix Halo 硬件用户的本地 LLM 部署指南与基准集**
+**AMD Strix Halo 机型本地跑 LLM 的实测教程与脚本集**
 
-针对 AMD Strix Halo（Ryzen AI MAX+ 395）平台的本地大模型部署指南：提供一键安装脚本、128GB 内存专用启动参数、Qwen4 向导脚本，并附 GPU（Vulkan/RADV）与 NPU 两条运行路径的实测吞吐数据、MTP 投机解码调优、Ollama 与 llama.cpp 配置配方。数据来自一台 128GB Beelink GTR9 Pro 及 13 个社区系统，含原始日志。脚本仅限 Ubuntu 24.04 且约 128GB 内存机型，无自动回滚。
+面向 AMD Ryzen AI MAX+ 395（Strix Halo）单机的本地 LLM 部署指南：提供 setup.sh 与 Python 向导脚本，完成内核启动参数、Mesa/RADV 升级与 Ollama Vulkan 配置，并附 GPU 与 NPU 两条运行路径、MTP 投机解码设置、llama-bench 基准表、13 台社区设备数据与原始日志。仅限 128GB 级 Ubuntu 24.04，脚本无自动回滚，需先阅读再执行。代码 MIT、文本数据 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Qwen4 一键向导脚本（git clone + python3 运行）
-- GPU（Vulkan/RADV）与 NPU 两条运行路径的实测吞吐数据
-- Ollama 3 行调优配方（92.2 tok/s）与 MTP 投机解码设置
-- 含原始日志与 13 个社区系统交叉验证结果
+- 一条 setup.sh 完成 GRUB、Mesa RADV 与 Ollama Vulkan 配置
+- Qwen4 在 Radeon GPU 与 NPU 两条运行路径的实测数据
+- Ollama 与 llama.cpp 的调优配方及 llama-bench 原始日志
+- 13 台 Strix Halo 系统的社区实测结果汇总
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上部署并调优本地 Qwen4 模型
-- 对比不同后端（Ollama/llama.cpp）与量化的推理速度
-- 购买前按 RAM 容量选择合适的 Strix Halo 系统
+- 在 Strix Halo 迷你主机上从零搭好本地 LLM 并验证 GPU 占用
+- 为 128GB 统一内存机型挑选合适的 GGUF 量化模型
+- 购买前对比不同 OEM 的 Strix Halo 实测成绩
 
 ## 场景标签
 
-`模型评测` `教程课程` · 领域:评测与运维
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `c11a24a96f7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `63b8c4fce0b7` · [字段定义](../../DATASET.md)*

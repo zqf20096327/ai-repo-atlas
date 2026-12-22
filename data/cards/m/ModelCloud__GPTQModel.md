@@ -4,7 +4,7 @@
 
 **面向开发者的 LLM 量化压缩工具包，支持多硬件加速**
 
-GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估与运行能力，覆盖 NVIDIA CUDA、AMD ROCm、Intel XPU、Apple Metal/MLX 等后端与 CPU。支持 GPTQ、AWQ、EXL3 等多种量化方法，含校准数据流式落盘、中断后按层恢复量化、checkpoint 分层保存等机制。以 PyPI 包分发，Transformers 仅为测试依赖而非运行时必需。
+可扩展的 LLM 量化平台，提供模型压缩、校准、评估与打包运行能力。支持 GPTQ、AWQ、EXL3、NVFP4 等多种量化格式，可在 NVIDIA CUDA、AMD ROCm、Apple Metal/MLX、CPU 等后端执行打包推理；提供 checkpoint 恢复、`package()` 单文件运行时打包（含 llama.cpp GGUF 输出）、密钥值缓存压缩（SealKV）与连续解码。以 PyPI 包分发，Transformers 仅为测试依赖而非运行时必需。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ GPTQModel 是一个可扩展的 LLM 量化平台，提供模型压缩、评估�
 
 ## 能力要点
 
-- 多量化方法：GPTQ、AWQ、QQQ、EXL3、SINQ、NVFP4、GGUF 打包等
-- 支持 CUDA/ROCm/Metal/MLX/XPU 与 CPU 上的打包推理
-- 量化可按子集粒度恢复，校准激活可 spill 到磁盘以降低内存
-- package() API 将量化 checkpoint 转为单文件运行时容器（GGUF）
+- 多种量化格式（GPTQ/AWQ/EXL3/NVFP4/2bit 格点量化等）与校准策略
+- 支持 CUDA、ROCm、Metal/MLX、XPU、CPU 等多后端打包推理
+- `package()` API 将量化 checkpoint 打包为单文件运行时容器，可输出 llama.cpp GGUF
+- 量化任务支持中断后按子集粒度恢复，产出位一致 checkpoint
 
 ## 适用场景
 
-- 把开源大模型量化到低位宽以便本地部署
-- 在 Apple Silicon 或 AMD GPU 上运行量化模型推理
-- 中断的量化任务恢复继续跑，节省重算时间
+- 把大模型量化到低比特以降低显存占用
+- 将量化模型打包为 GGUF 供 llama.cpp 运行
+- 在 AMD/Apple/NVIDIA 等不同硬件上执行量化模型推理
+- 对量化前后的模型做困惑度等评估对比
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1618455637ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `626316958f65` · [字段定义](../../DATASET.md)*

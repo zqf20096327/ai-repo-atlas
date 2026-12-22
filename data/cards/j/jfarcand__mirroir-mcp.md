@@ -2,9 +2,9 @@
 
 ⭐ 602 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jfarcand/mirroir-mcp) · [官网](https://mirroir.dev) · 个人维护
 
-**通过 MCP 让 AI agent 操作真实 iPhone 的服务器**
+**让 MCP agent 通过 iPhone Mirroring 操作真实 iPhone 的 MCP 服务器**
 
-基于 macOS iPhone Mirroring 的 MCP 服务器，使 Claude、Codex、Cursor 等 MCP 客户端能在真实 iPhone 上点击、输入、滑动并读取屏幕，手机端无需安装任何软件。提供 47 个 MCP 工具，探索过程可沉淀为 SKILL.md 技能，并编译为不含 LLM 的重放用于 CI 测试（含 DRIFT 判定）。屏幕默认由本地 OCR 读取。默认仅暴露 15 个只读工具，通过 permissions.json 控权；支持 kill switch 与无遥测声明。另计划于 2027 年 1 月推出 relay 远程访问功能（beta 候补名单）。
+基于 macOS iPhone Mirroring 的 MCP 服务器，向 Claude、Codex、Cursor 等 MCP 客户端暴露 47 个工具（点击、输入、滑动、读屏、监听、run_steps），手机端无需安装任何东西。探索过的操作可固化为 SKILL.md 技能，并编译为无 LLM 参与的回放用于 CI。默认本地 OCR 读屏，可选模型视觉。默认只开放 15 个只读工具，支持 permissions.json、blockedApps 与 kill switch。通过 npx 或 brew 安装，要求 macOS 15+ 与已连接的 iPhone。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 47 个 MCP 工具：tap、type、swipe、读屏、listen 及批量 run_steps
-- 探索→SKILL.md 技能→无模型编译重放（mirroir test，CI 产出 pass/fail/DRIFT）
-- 默认只读 15 工具、permissions.json 白名单、blockedApps 与 kill switch
-- 支持标准 VNC/RFB 协议的实时查看，浏览器 agent 亦可驱动
+- 47 个 MCP 工具驱动真实 iPhone 的点击、输入、滑动与读屏
+- 探索生成 SKILL.md 技能，可编译为无模型的回放测试并输出 pass/fail/DRIFT
+- 读屏默认走本地 OCR，无需云调用；支持 VNC/RFB 实时查看
+- 默认只读工具集与 permissions.json 权限控制
 
 ## 适用场景
 
-- 让 agent 在 iPhone 上代发消息、整理日程与邮件
-- 为移动应用编写并重放 UI 测试场景
-- 从 CI 任务或远程机器访问本地 iPhone
+- 让编码 agent 代我在手机 App 里发消息、建日程、回邮件
+- 在 CI 中回放手机端操作流程做回归测试
+- 让 agent 在手机上玩游戏或完成跨应用的多步任务
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`OCR` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: Claude, Codex, Cursor or any MCP agent taps, types, swipes and reads your iPhone through macOS iPhone Mirroring, wi
 > L95: - **Tools.** 47 MCP tools: tap, type, swipe, read the screen, listen, and `run_steps` for a sequence in one call.
+> L97: - **Compiled replay.** `mirroir test` replays a skill with no AI in the loop.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b5d097b47d9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `26b288ef42ac` · [字段定义](../../DATASET.md)*

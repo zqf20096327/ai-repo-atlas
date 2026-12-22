@@ -1,10 +1,10 @@
 # HyunSeob/iphone-cli
 
-⭐ 240 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护 · 中文 README
+⭐ 240 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HyunSeob/iphone-cli) · [官网](https://hyunseob.github.io/iphone-cli/) · 个人维护
 
-**让 AI agent 通过无障碍树读取并操作真实 iPhone 的 CLI/MCP 工具**
+**让 AI agent 通过无障碍树操控真实 iPhone 的 CLI/MCP 工具**
 
-用 Rust 编写的单二进制 CLI（`iph`），通过 USB/Wi-Fi 连接真实 iPhone（iOS 27+），读取屏幕无障碍树并执行点按、滑动、输入、启动应用、截屏录屏等操作。提供 MCP server（`iph mcp`）供 Claude Code、Codex 等 agent 调用，内置 QuickJS 引擎支持多步脚本，每步返回 done/pending/not_sent/unknown 的安全结果契约。无需 Xcode、WebDriverAgent 或代码签名；主机支持 macOS 与 Windows 10/11。
+以 Rust 编写的单一二进制 CLI（iph），通过 USB/Wi-Fi 连接真实 iPhone（iOS 27+），直接读取 Apple 的无障碍树与输入服务，支持读屏、点击、滑动、键入、截屏录屏、多步脚本（内置 QuickJS）等操作，无需 Xcode、签名或 WebDriverAgent。提供 MCP server（iph mcp）供 Claude Code、Codex 等 AI agent 以工具形式调用，并定义 done/pending/not_sent/unknown 安全输出契约。安装脚本或 cargo 均可；Linux 主机与模拟器不在支持范围。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取结构化无障碍树而非截图，单次调用执行多步流程（内置 QuickJS）
-- 提供 MCP server（iph mcp）与安全结果契约（done/pending/not_sent/unknown）
-- 无需 Xcode、WebDriverAgent 或手机端安装应用，支持 macOS 与 Windows 主机
-- iph setup/doctor 提供配对、开发者模式、输入等逐项检查
+- 通过 accessibility tree 读取结构化 UI 元素并执行多步操作
+- 提供 MCP server（iph mcp）与 CLI 双接入方式供 AI agent 使用
+- 单二进制（macOS/Windows），无需 Python/Node/Appium 运行时
+- 内置 QuickJS 引擎支持多步脚本与安全结果契约
 
 ## 适用场景
 
 - 让 Claude Code 等 AI agent 代为操作真实 iPhone 上的应用
-- 在 Windows 主机上做无 Xcode 签名的 iOS 真机自动化
-- 通过脚本批量执行多步 UI 流程并录屏存档
+- 在 Windows 主机或欧盟地区对 iPhone 做 UI 自动化
+- 无 Xcode 签名环境下读取屏幕元素与执行点击/滑动/键入
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: **Let AI agents read and operate any app on a real iPhone — straight from your terminal.**
 > L16: - **Agent-ready** — CLI + MCP server (`iph mcp`) + safety-first outcomes (`done` / `pending` / `not_sent` / `unknow
-> L158: |`iph mcp [--tools a,b]`|MCP server on stdio|
+> L55: - **Choose `iphone-cli` (`iph`)** when you want Claude Code, Codex, or another AI agent to operate a **real iPhone 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb6af39cc5a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a7a4205c1ba8` · [字段定义](../../DATASET.md)*

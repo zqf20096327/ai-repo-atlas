@@ -2,9 +2,9 @@
 
 ⭐ 528 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
-**具身 AI 研究者的每日 arXiv 论文聚合清单**
+**研究者追踪具身 AI（VLN/VLA/SLAM 等）arXiv 论文的每日更新清单**
 
-仓库按预设关键词（VLN、VLA、SLAM、3D、World Model 等）自动抓取 arXiv 最新论文，每日更新，README 各板块对应一个关键词（每个最多 20 篇），完整列表存于 papers/ 目录，issue 区展示最新 10 篇。每篇论文附带调用 DeepSeek API 生成的中文 AI 深度总结，并提供 Web 阅读页面。用户可通过 Watch 订阅每日邮件通知。本项目为论文聚合与策展，不提供模型或可安装的软件本体。
+按预定义关键词自动抓取 arXiv 上 VLN、VLA、World Model、SLAM、Gaussian Splatting 等主题论文的每日更新仓库：README 按 keyword 分节展示（每节至多 20 篇），全量列表（每关键词至多 80 篇）存于 papers/ 目录，issue 区提供最新 10 篇；每篇附 AI 深度总结（调用 DeepSeek API，产生付费开销），并提供 Web 站点与 Watch 邮件订阅。仓库本身不运行模型，属于论文聚合与知识整理型项目。
 
 ## 筛选速览
 
@@ -13,22 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按关键词自动抓取 arXiv 论文，每日更新
-- 每篇论文附带调用 DeepSeek API 的 AI 深度总结
-- 提供 Web 页面与 Watch 邮件通知两种跟踪方式
+- 每日自动抓取 arXiv 论文，按 VLN/VLA/SLAM/3D 等关键词分节
+- 每篇论文附 AI 深度总结（调用 DeepSeek API）
+- papers/ 目录存全量列表，issue 区提供最新 10 篇
+- 提供 Web 站点与 GitHub Watch 邮件订阅
 
 ## 适用场景
 
-- 每天跟进具身 AI（VLN/VLA/SLAM）领域的最新论文
-- 通过中文 AI 总结快速了解论文要点
-- 订阅邮件获取每日论文推送
+- 每天快速浏览具身 AI 领域最新 arXiv 论文
+- 查看论文的中文 AI 深度总结以辅助筛选阅读
+- 通过邮件订阅跟踪 VLN/VLA/SLAM 主题动态
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L3: _Automatically fetches the latest arXiv papers on **VLN · VLA · SLAM · 3D · Embodied AI**_
 > L29: This project automatically fetches the latest papers from **arXiv** based on predefined keywords.
+> L30: - Each section in the README corresponds to a **search keyword** (up to **20 per keyword**).
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cab0b17ab7df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e1a97ff4f800` · [字段定义](../../DATASET.md)*

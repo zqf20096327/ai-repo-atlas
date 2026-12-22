@@ -2,9 +2,9 @@
 
 ⭐ 1,278 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/anthropic-sdk-go) · 组织维护
 
-**供 Go 开发者接入 Anthropic Claude API 的官方 SDK**
+**Go 开发者接入 Claude API 的官方 SDK**
 
-Anthropic 官方维护的 Go 语言 SDK，提供从 Go 应用访问 Claude API 的能力。通过 go get 引入模块（github.com/anthropics/anthropic-sdk-go/v2），README 给出导入与调用示例，要求 Go 1.25 及以上。文档位于 platform.claude.com。许可为 Apache 2.0，早前的发布版本及此前合并的第三方贡献仍保留 MIT 许可，属历史许可变更说明而非双许可。
+Anthropic 官方维护的 Go 语言 SDK，让 Go 应用访问 Claude API。提供包导入方式与 go get 依赖安装两种接入途径，附带入门示例代码，要求 Go 1.25 及以上。文档托管于 platform.claude.com。采用 Apache 2.0 许可，早期版本及此前合并的第三方贡献保留 MIT 许可。README 未描述流式、工具调用等具体功能细节。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ Anthropic 官方维护的 Go 语言 SDK，提供从 Go 应用访问 Claude API �
 
 ## 能力要点
 
-- 官方 Go SDK，访问 Claude API
-- go get 引入 v2 模块（v2.25.0）
+- 官方 SDK，提供从 Go 应用访问 Claude API 的通道
+- 支持 go get 依赖安装与包导入两种接入方式
 - 要求 Go 1.25+
-- Apache 2.0 许可，历史版本保留 MIT
+- Apache 2.0 许可，历史版本保留 MIT 许可
 
 ## 适用场景
 
-- 在 Go 后端服务中调用 Claude API
-- 为 Go 应用添加语言模型能力
+- 在 Go 服务中调用 Claude API 生成文本
+- 为现有 Go 项目添加 LLM 接入层
 
 ## 场景标签
 
@@ -37,7 +37,7 @@ Anthropic 官方维护的 Go 语言 SDK，提供从 Go 应用访问 Claude API �
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Go provides access to the Claude API from Go applications.
-> L22: go get -u 'github.com/anthropics/anthropic-sdk-go/v2@v2.25.0'
+> L22: go get -u 'github.com/anthropics/anthropic-sdk-go/v2@v2.26.0'
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cb89dc0333fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `198ac54e5b69` · [字段定义](../../DATASET.md)*

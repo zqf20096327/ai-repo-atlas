@@ -2,34 +2,34 @@
 
 ⭐ 407 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
-**Hermes 代理的个人事务插件：代填表单并在最后一步等待确认**
+**Hermes agent 的个人事务插件：填表到最后一键等确认**
 
-Hermes 的持久化个人事务层插件（v0.11.0，要求 Hermes >= 0.21.1）。代理在真实网站上执行跑腿任务、填写全部字段并停在最后的提交按钮，生成包含地点、时间、价格、取消条款及所读证据的审批包，仅在用户明确批准该具体操作后才继续。机制包括持久上下文、可重放安全动作、工作流对账、精确动作授权与可选证据投递；数据存于 SQLite 台账。README 声明尚无真实账户完成的预订，电话为模拟拨号。
+面向 Hermes 平台的插件（要求 Hermes >= 0.21.1），在 agent 之上叠加一层持久化个人事务能力：跨会话保存行程、承诺、凭证与对账状态，动作具备重放安全与精确授权（exact-action authorization），在真实网站上检索并填写表单，停在最终提交按钮前向用户出示审批包（地点、时间、价格、取消条款及证据）。覆盖日历、收件箱、家务、购物、旅行等领域工作流。README 明确列出未验证能力：尚未完成真实预订、电话为模拟、部分事务仅在实验室环境验证。通过 hermes plugins install 一行命令安装，无需 API key 即可启动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 真实站点代填表单，停在最终提交按钮等待用户批准
-- 审批包含价格、取消条款与所读证据
-- SQLite 台账持久化动作、回执与对账状态
-- 精确动作授权：工作流绑定单个工具调用及其完整参数
+- 真实站点填表后停在最终按钮，出示含证据的审批包等待确认
+- 精确动作授权：将一次工具调用绑定到完整参数与可信运行时身份
+- SQLite 账本保存动作身份、来源版本、收据与对账状态，跨重启延续
+- 安全默认：安装后不启用任何供应商动作、提醒或 Daily Ops
 
 ## 适用场景
 
-- 让代理在真实网站预订餐厅或服务并人工确认提交
-- 日历、收件箱、家务行政与旅行等个人事务的跨会话跟进
-- 需要留存动作证据与回执的个人运营管理
+- 让 agent 在订餐/订票网站上完成检索与填表，最后人工确认提交
+- 跨会话跟进行程、承诺与未完成事务并提示过期项
+- 为日历、收件箱、购物等日常事务建立持久化工作流
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Hermes 的持久化个人事务层插件（v0.11.0，要求 Hermes >= 0.21.1）�
 
 ## 证据(README 行号)
 
-> L3: Personal Assistant for Hermes
-> L27: 3. **See the prepared result.** PA searches the real site, fills every field, and stops at the final button. It sho
+> L13: Hermes >= 0.21.1
 > L31: Personal Assistant is a persistent personal-operations layer for Hermes. It helps
+> L141: **Tools.** `pa` (ledger operations), `pa_desk` (commitments and follow-ups), `pa_call` (call cards, an offline bri
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `13a40001ddf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bf390eaad333` · [字段定义](../../DATASET.md)*

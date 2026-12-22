@@ -2,9 +2,9 @@
 
 ⭐ 350 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PathGao/MoonDigest) · [官网](https://chromewebstore.google.com/detail/bnjihpbocpimaipifanfkjjpfdbigggd) · 个人维护 · 中文 README
 
-**帮 B站收藏夹用户用 AI 读完视频并整理收藏的 Chrome 扩展**
+**用 AI 读完 B站/YouTube 收藏视频并分拣整理的 Chrome 扩展**
 
-Chrome MV3 扩展：读取 B站与 YouTube 视频字幕（人工/AI/自动生成），在侧边栏生成带时间戳的 AI 总结并支持追问；分拣台对收藏夹视频逐个给出保留/可清理判断，由用户确认后执行取消收藏；支持备注、标签、观看进度，导出 Markdown 或写入 Obsidian。AI 平台由用户自配 API Key（DeepSeek、GLM、Kimi、MiniMax、OpenRouter 及 OpenAI 兼容接口），数据存本地浏览器，无作者服务器。另提供 MCP 服务与 skill 让 agent 读取视频内容并操作收藏夹。
+Chrome MV3 扩展，三类功能：读（字幕查看/下载、AI 总结与追问、专注模式）、理（B站收藏夹分拣台，AI 按标题和字幕给留/清建议，用户确认后执行取消收藏）、记（备注、AI 对话存档、导出 Markdown 或写入 Obsidian）。用户自带 API Key，支持 DeepSeek、智谱、Kimi、MiniMax、OpenRouter 等任意 OpenAI 兼容接口，数据存本地浏览器。另提供 MCP 服务与 skill 接口，供 agent 读取视频字幕、章节、简介及操作收藏夹。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ Chrome MV3 扩展：读取 B站与 YouTube 视频字幕（人工/AI/自动生成
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 B站/YouTube 多来源字幕，复制或下载 SRT/TXT
-- AI 分拣台按标题与字幕给出收藏夹视频保留/清理判断
-- MCP 服务让 agent 借浏览器登录态读视频并修改收藏夹
-- 数据全部存本地浏览器，无作者服务器，无统计
+- AI 收藏夹分拣台：给出留/清/拿不准建议，用户确认后执行
+- 字幕读取与下载（SRT/TXT），无字幕时用简介和评论总结
+- MCP/skill 接口让 agent 借浏览器登录态读视频内容
+- 数据全部留在浏览器，无作者服务器
 
 ## 适用场景
 
-- 批量处理 B站收藏夹里积压没看的视频
-- 看长视频时用带时间戳的要点快速定位内容
-- 把视频笔记导出 Markdown 或写入 Obsidian
-- 让 agent 借浏览器登录态读取视频字幕做资料调研
+- 清理堆积的 B站收藏夹
+- 给视频生成带时间戳的要点总结并追问
+- 把视频笔记导出到 Obsidian 知识库
+- 让 AI agent 读取视频内容而非只看标题
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L12: 收藏了的视频、想读的网页，MoonDigest 帮你用 AI 读完、整理好。数据都留在你的浏览器里，没有作者的服务器。
+> L5: 收藏了却没看的视频、想读的网页，用 AI 帮你读完、整理好，挑出真正要看的。
 > L21: 2. 设置 → 「AI 平台」 → 「+ 添加平台」，选预设，填 API Key，点「测试连接」。浏览器问能否访问这个地址时点允许。设置改了就存，不用点保存。支持 DeepSeek、智谱 GLM、Kimi、MiniMax、Open
-> L35: - 分拣台：AI 先看标题、再读字幕，告诉你收藏夹里每个视频值得留、可清理还是拿不准，再由你保留或取消收藏。**取消收藏会真的在 B站取消**，按 U 可以撤销。详见 分拣台说明。
+> L48: Agent 碰到视频通常只能看标题和封面。装了 MoonDigest，agent 能借你浏览器的登录状态拿到视频的字幕、章节、简介和热门评论，还能截取任意一秒的画面。不下载视频，不花 AI 额度，读不到你的 Key 和 AI 对话
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6adac1182ddd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6f4e20ede27a` · [字段定义](../../DATASET.md)*

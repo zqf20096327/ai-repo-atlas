@@ -4,7 +4,7 @@
 
 **在浏览器中直接运行 Transformer 模型的 JavaScript 库**
 
-Transformers.js 是 Hugging Face 官方的 JavaScript 库，提供与 Python transformers 库功能等价的 pipeline API，通过 ONNX Runtime 在浏览器端运行预训练模型，无需服务器。支持 NLP（分类、问答、摘要、翻译、文本生成）、视觉（检测、分割、深度估计）、音频（语音识别、语音合成）及多模态任务。默认 WASM/CPU 运行，可切换 WebGPU；默认加载 Hub 托管模型与预编译 WASM，支持自定义模型路径与量化选项（fp32/fp16/q8/q4）。经 NPM 安装或 CDN 直接引入。
+功能上与 Hugging Face transformers Python 库等效的 JavaScript 库：基于 ONNX Runtime 在浏览器中运行预训练模型，API 与 Python 版 pipeline 形式相近。支持自然语言处理、计算机视觉、音频、多模态等多类任务（填词、问答、摘要、翻译、文本生成、目标检测、语音识别、文本转语音等）。默认经 WASM 在 CPU 运行，可切换 WebGPU；提供量化选项（fp32/fp16/q8/q4）以降低带宽。模型可经 Optimum 从 PyTorch 转为 ONNX。
 
 ## 筛选速览
 
@@ -26,21 +26,21 @@ Transformers.js 是 Hugging Face 官方的 JavaScript 库，提供与 Python tra
 
 ## 能力要点
 
-- 与 Python transformers 等价的 pipeline API，支持各模态常见任务
-- 基于 ONNX Runtime 在浏览器本地运行模型，无需服务器
-- 支持 WASM（CPU）与 WebGPU（GPU）两种运行后端
-- 支持 q8/q4 等量化选项以降低带宽与提升性能
+- 基于 ONNX Runtime 在浏览器本地运行预训练模型，无需服务器
+- API 与 transformers Python 库的 pipeline 形式相近
+- 支持 WASM/CPU 与 WebGPU/GPU 两种设备路径
+- 提供 fp32/fp16/q8/q4 量化选项与 ONNX 模型转换路径
 
 ## 适用场景
 
-- 在网页端实现文本分类、问答、翻译等 NLP 功能
-- 浏览器内运行语音识别或语音合成
-- 网页端图像分类、目标检测与背景移除
-- 零样本图像/音频分类等多模态演示应用
+- 在网页前端直接做文本分类、问答、摘要等 NLP 推理
+- 浏览器端图像分类、目标检测、分割等视觉任务
+- 网页内语音识别与文本转语音
+- 在受限环境下用量化模型降低加载带宽
 
 ## 场景标签
 
-`语音合成` `语音识别` `目标检测` `推理引擎` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `97f83827d59d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `80142ccafe15` · [字段定义](../../DATASET.md)*

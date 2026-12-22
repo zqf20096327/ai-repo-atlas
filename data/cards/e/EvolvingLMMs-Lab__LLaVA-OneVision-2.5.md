@@ -2,9 +2,9 @@
 
 ⭐ 1,279 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5) · 组织维护 · 中文 README
 
-**全开源的多模态模型家族：数据、代码与权重齐发布**
+**全开源多模态模型系列：图像/视频/流式视频理解**
 
-LLaVA-OneVision 系列的最新版本，发布 4B/9B 视觉-语言模型及配套训练代码，覆盖单图、多图与视频输入，支持最高 30 fps 的全帧率流式视频（同一权重与对话模板兼容离线/流式两种模式）。机制上采用基于编解码码流的 Adaptive Peak-Canvas 视觉 token 化与 fork-and-commit 双工推理。附五个开源数据集、训练快速启动脚本与按 GPU 架构选择的加速预设，MIT 许可发布。
+LLaVA-OneVision 系列的最新版本，提供 4B/9B 指令模型与配套数据集、训练代码，权重、编码器、配置与日志端到端开源。核心机制包括基于编解码码流的 Adaptive Peak-Canvas 视觉 token 化（离线自适应分配、在线每秒因果运行至 30fps）、fork-and-commit 双工流式推理（父进程持续感知、fork 子进程生成回答后提交为记忆），以及离线/在线样本统一打包的联合训练。模型支持单图、多图、视频输入与文档 OCR、空间推理。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LLaVA-OneVision 系列的最新版本，发布 4B/9B 视觉-语言模型及配�
 
 ## 能力要点
 
-- 4B/9B 模型统一支持图像、长视频、文档 OCR 与 3D 空间推理
-- 同一权重与模板同时服务离线与流式视频（fork-and-commit 双工推理）
-- 五个数据集随编码器权重、训练代码、配置一并开源
-- 训练提供 Blackwell/Hopper GPU 预设，4B SFT 提速 2.2–3.0×
+- 4B/9B 模型统一支持单图、多图与视频输入，无任务专属适配器
+- 同一权重与聊天模板同时服务离线与流式视频模式（至 30fps）
+- 发布 5 个配套数据集及编码器权重、训练代码与配置
+- 提供 Blackwell/Hopper GPU 训练加速预设（2.2–3.0×）
 
 ## 适用场景
 
-- 训练或微调自己的多模态视觉-语言模型
-- 对流式视频做实时问答与语音式响应判断
-- 获取密集视频描述与 3D 空间推理的公开训练数据
+- 部署支持长视频与流式视频理解的多模态模型
+- 复现从数据到权重的完整多模态训练流程
+- 在实时视频流上做按需应答的流式问答
+- 文档 OCR 与 3D 感知空间推理任务
 
 ## 场景标签
 
-`多模态` `微调` · 领域:感知与多模态
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: **A Unified Vision Multimodal Model — Fully Open: Data, Code, and Weights**
 > L23: **LLaVA-OneVision-2.5** is the latest release of the family. LLaVA-OneVision-2.5-4B-Instruct and LLaVA-OneVision-2.
-> L41: Five datasets ship with the LLaVA-OneVision family — one new for 2.5, two new for 2, and two carried forward from 1
+> L49: And unlike most "open" releases, *everything* ships alongside them: encoder weights, training code, configs, and da
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8300c2a7ca85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f7c1785e6992` · [字段定义](../../DATASET.md)*

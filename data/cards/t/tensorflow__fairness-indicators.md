@@ -2,9 +2,9 @@
 
 ⭐ 359 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/fairness-indicators) · 组织维护
 
-**评估二分类/多分类模型公平性指标的 TensorFlow 工具包**
+**帮助 ML 团队评估与比较模型公平性指标的 TensorFlow 工具包**
 
-TensorFlow 生态下的模型公平性评测与可视化工具：面向二分类与多分类分类器计算常用公平性指标，支持按用户群体切片评估模型表现、数据集分布评估、置信区间与多阈值评估，并可下钻到具体切片探查根因。pip 包内捆绑 TFDV、TFMA 与 What-If Tool，可在 TFX Evaluator 组件、TensorBoard 中使用，或以 TFMA 独立运行；Model Agnostic TFMA 支持基于任意模型输出计算。README 提供版本兼容表并维护 nightly 包源。
+TensorFlow 生态中的公平性评估与可视化工具：为二分类和多分类分类器计算常用公平性指标，支持按用户分片评估模型性能、查看数据集分布、提供置信区间与多阈值评估，并可深入单个分片探索根因。pip 包内含 TFDV、TFMA、What-If Tool 组件；可作为 TFX Evaluator 组件、TensorBoard 插件使用，也可通过 Model Agnostic TFMA 独立计算任意模型输出的公平性指标，提供多个 Colab 示例。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TensorFlow 生态下的模型公平性评测与可视化工具：面向二分类
 
 ## 能力要点
 
-- 计算二分类/多分类分类器的常用公平性指标
-- 按用户群体切片评估模型性能，含置信区间与多阈值评估
-- pip 包捆绑 TFDV、TFMA、What-If Tool
-- Model Agnostic TFMA 支持基于任意模型输出计算
+- 计算二分类与多分类分类器的常用公平性指标
+- 按定义的用户分片评估模型性能并支持置信区间与多阈值评估
+- 集成 TFDV、TFMA 与 What-If Tool 三个组件
+- 可作为 TFX Evaluator 组件、TensorBoard 插件或独立工具使用
 
 ## 适用场景
 
-- 上线前评估分类模型在不同用户群体上的表现差异
-- 按切片下钻定位公平性问题的根因
-- 在 TFX 或 TensorBoard 流程中集成公平性评估
+- 在大规模数据集上评估模型在不同用户群体上的性能差异
+- 在 TFX 流水线中作为 Evaluator 组件加入公平性评估
+- 通过 Colab notebook 在自有数据集上复现公平性分析流程
+- 用 What-If Tool 交互式探查模型对个别分片的表现
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ TensorFlow 生态下的模型公平性评测与可视化工具：面向二分类
 
 ## 证据(README 行号)
 
+> L5: Fairness Indicators is designed to support teams in evaluating, improving, and comparing models for fairness concern
 > L17: Fairness Indicators enables easy computation of commonly-identified fairness metrics for **binary** and **multiclas
-> L24: * Evaluate model performance, sliced across defined groups of users
+> L37: * **Tensorflow Model Analysis (TFMA)** - analyze model performance
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `54aa48e5440f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `59ffd22b3a50` · [字段定义](../../DATASET.md)*

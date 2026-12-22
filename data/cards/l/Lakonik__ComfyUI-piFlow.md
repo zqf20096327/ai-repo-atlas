@@ -2,9 +2,9 @@
 
 ⭐ 602 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lakonik/ComfyUI-piFlow) · [官网](https://github.com/Lakonik/LakonLab) · 个人维护
 
-**为 ComfyUI 提供 pi-H3/AsymFlow/pi-Flow 少步图像生成节点**
+**为 ComfyUI 提供 pi-H3/AsymFlow/pi-Flow 少步生成模型节点**
 
-ComfyUI 自定义节点集合，实现 pi-H3、AsymFlow、pi-Flow 三个模型家族：pi-H3 面向 MiniMax H3，2–4 步生成且无需 VAE 解码器；AsymFlow 在像素空间生成写实图像；pi-Flow 提供少步快速生成。配套提供工作流文件，要求 ComfyUI 0.45.0 以上版本，安装前需卸载非官方的同类扩展以免冲突，通过 git clone 到 custom_nodes 目录安装，代码采用 Apache-2.0 许可。
+面向 ComfyUI 的自定义节点集合，实现 pi-H3、AsymFlow、pi-Flow 三个模型家族：pi-H3 为 MiniMax H3 的快速版本（2–4 步采样、无需 VAE 解码器），AsymFlow 在像素空间生成写实图像，pi-Flow 支持少步快速生成。附带配套 Workflows 并随模型版本（pi-H3 1.5）更新。要求 ComfyUI 0.45.0 及以上，安装前需卸载非官方同类扩展。通过 git clone 到 custom_nodes 目录安装，代码采用 Apache-2.0 许可，工作流中模型受各自许可约束。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ ComfyUI 自定义节点集合，实现 pi-H3、AsymFlow、pi-Flow 三个模型�
 
 ## 能力要点
 
-- 实现 pi-H3、AsymFlow、pi-Flow 三个模型家族的 ComfyUI 节点
-- pi-H3 支持 2–4 步生成且无需 VAE 解码器
-- 提供配套工作流文件并持续更新
+- 实现 pi-H3（2–4 步、无需 VAE 解码器）、AsymFlow、pi-Flow 三个模型家族
+- 提供配套 ComfyUI Workflows 并随 pi-H3 1.5 更新
+- AsymFlow 支持像素空间写实图像生成
 
 ## 适用场景
 
-- 在 ComfyUI 中用 pi-H3 少步生成图像
+- 在 ComfyUI 中以少步采样快速生成图像
 - 在像素空间生成写实图像
-- 使用 pi-Flow 进行少步快速图像生成
+- 运行官方维护的 pi-H3/pi-Flow 工作流
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ ComfyUI 自定义节点集合，实现 pi-H3、AsymFlow、pi-Flow 三个模型�
 
 > L3: **ComfyUI-piFlow** is a collection of custom nodes for ComfyUI that implement the following model families:
 > L26: **This extension requires ComfyUI version 0.45.0 or higher**. Older ComfyUI releases are no longer supported.
-> L30: Clone this repo into your ComfyUI `custom_nodes` directory.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `bf62b0672d3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c420c053d21a` · [字段定义](../../DATASET.md)*

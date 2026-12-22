@@ -2,9 +2,9 @@
 
 ⭐ 611 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
 
-**番茄小说搜索下载与在线阅读的单文件 CLI，可挂载给 AI Agent**
+**番茄小说网页阅读器与单文件 CLI，可挂载给 AI Agent**
 
-番茄CLI 提供网页书城与单文件二进制 CLI 两条使用路径：网页端支持搜书、沉浸阅读、整本/区间导出 TXT；CLI 支持 24 线程并发下载、章节级 ./fq_cache 断点续传与 --json 管道输出。CLI 内嵌 SKILL.md，可通过 fanqie skill --install 挂载到 Claude Code / Codex / Cursor / Antigravity 等编程助手，并提供 Function Calling 封装示例。本仓库为展示与分发仓库，不含服务端与协议源码；文档与代码分别采用 CC BY-NC 4.0 与 MIT 许可。
+面向网文读者与自动化使用者：提供在线书城/沉浸阅读器（fanqiecli.com）与零依赖单文件 CLI `fanqie`，支持搜书、查目录、24 线程并发下载整本或区间 TXT，含 `./fq_cache` 章节级断点续传与 `--json` 管道输出。CLI 内嵌 `SKILL.md`，一条命令可挂载到 Claude Code、Codex、Cursor、Antigravity 等 Agent 目录；自研 Agent 可复用 examples 中的 Function Calling 封装。核心协议实现保存在私有仓库，本仓库只含安装脚本、Skill 与示例文档。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 零依赖单文件跨平台二进制（macOS/Linux/Windows），自动校验 SHA256
-- 24 线程并发下载与 ./fq_cache 章节级断点续传
-- 内嵌 SKILL.md，一行命令挂载 5 类 Agent 目录
-- --json 管道输出，附 Shell/Python/Agent 集成示例
+- 跨平台单文件二进制 CLI，免 Python/pip，安装时校验 SHA256
+- 24 并发下载与章节级 `./fq_cache` 断点续传
+- 内嵌 SKILL.md，一键挂载 5 类 Agent 目录
+- 原生 `--json` 输出，附 Shell/Python/Agent 集成示例
 
 ## 适用场景
 
-- 把长篇网文整本或按章节区间导出为 UTF-8 TXT 离线阅读
-- 在终端脚本中用 --json 输出做自动化搜书与下载
-- 让 Claude Code/Codex/Cursor 等 Agent 用自然语言搜书和导出章节
-- 在浏览器中直接沉浸阅读番茄小说并导出
+- 把长篇网文整本或按区间导出为 UTF-8 TXT 离线阅读
+- 在 Claude Code/Cursor 等助手中用自然语言搜书、读章节、导出 TXT
+- 用脚本通过 --json 管道把书籍元数据与正文接入自动化工作流
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+ · 领域:内容获取/阅读工具
 
 ## 证据(README 行号)
 
 > L5: **番茄小说下载器 & 免费在线阅读器** —— 网页书城阅读器 + 免依赖跨平台单文件 CLI + AI Agent 原生 Skill。
-> L85: `fanqie` 二进制内置了标准化的 `skills/fanqie-cli/SKILL.md`。安装 CLI 后，只需一行命令即可将其挂载到主流 AI 编程助手，之后直接用自然语言让 Agent 搜书、查目录、读章节或导出区间 
 > L44: |AI 助手看不到书单和章节内容，需要手动复制粘贴|内置标准 `SKILL.md`，一行命令接入 Claude Code / Codex / Cursor / Antigravity|
+> L87: `fanqie` 二进制内置了标准化的 `skills/fanqie-cli/SKILL.md`。安装 CLI 后，只需一行命令即可将其挂载到主流 AI 编程助手，之后直接用自然语言让 Agent 搜书、查目录、读章节或导出区间 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6f0b76207c08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1b5d9261dd0a` · [字段定义](../../DATASET.md)*

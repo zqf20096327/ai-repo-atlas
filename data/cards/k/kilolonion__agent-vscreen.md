@@ -2,9 +2,9 @@
 
 ⭐ 304 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**安卓后台虚拟屏，供各端 AI agent 操作手机应用**
+**安卓后台虚拟屏运行时：让任意 AI agent 替你操作应用**
 
-Android 应用，在手机上创建不可见的虚拟显示屏，AI agent 可在其中打开并操作其他应用（点击、滑动、输入、按键并校验步骤），主屏幕不受占用；悬浮窗实时镜像并可随时接管或停止。提供 vscreen CLI、MCP 与 HTTP 三种接入方式，每个 agent 有独立 token 与权限表，支付等高风险操作需本机生物识别/PIN 确认。要求 Android 11+ 与 Shizuku（或 root），手机端不运行任何 AI 模型。
+在 Android 11+ 设备上创建隔离的虚拟显示屏，AI agent 可在其中打开应用、点击、滑动、输入并校验结果，主屏不受干扰；悬浮窗实时镜像并支持长按接管。需 Shizuku（或兼容分支）或 Root 授权，手机本身不运行任何模型，通过 vscreen CLI、MCP 或 HTTP 接入任意 agent。提供每 agent 令牌与权限表、高危操作生物识别确认，远程连接支持 Tailscale/SSH，源码构建需 JDK 21 与 Android SDK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Android 应用，在手机上创建不可见的虚拟显示屏，AI agent 可在
 
 ## 能力要点
 
-- 虚拟屏后台执行：应用在隔离显示屏中运行，主屏可继续使用
-- CLI / MCP / HTTP 三种协议接入，模型无关
-- 本地 OCR（PP-OCRv6 / ML Kit）与屏幕变化感知、时间线回放
-- 按 agent 的 token 与 6 行权限表，高风险操作需生物识别/PIN 确认
+- 在隔离虚拟显示屏上后台执行应用操作，主屏不受干扰
+- 支持 vscreen CLI、MCP、HTTP 三种接入方式，模型无关
+- 每 agent 独立令牌与 6 行权限表，支付等高危操作需生物识别/PIN 确认
+- 集成端上 OCR（PP-OCRv6 / ML Kit）与只读无障碍用于屏幕感知
 
 ## 适用场景
 
-- 让手机、电脑或云端的 agent 在后台替我操作应用，同时我继续用手机
-- 给多个 Android agent 各自分配权限并随时接管其操作
-- 通过 Tailscale 私有网络远程驱动家中手机上的 agent
+- 让手机、电脑或云端的 agent 在后台代为操作手机应用
+- 边用手机阅读/浏览，边让 agent 并行完成任务并随时接管
+- 多 agent 通过一套授权分别驱动后台屏幕
 
 ## 场景标签
 
@@ -37,7 +37,6 @@ Android 应用，在手机上创建不可见的虚拟显示屏，AI agent 可在
 
 ## 证据(README 行号)
 
-> L11: **A background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.*
 > L17: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
 > L48: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5c8f862974f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3607c333b560` · [字段定义](../../DATASET.md)*

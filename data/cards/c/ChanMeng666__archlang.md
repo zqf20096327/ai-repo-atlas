@@ -2,9 +2,9 @@
 
 ⭐ 456 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护
 
-**户型图 DSL：AI 写源码，编译器生成带尺寸的 SVG/DXF/PDF 图纸**
+**给需要画户型图的人：AI 写 DSL 源码，编译器生成尺寸精确的平面图**
 
-ArchLang 是一个开源（MIT）的户型图领域专用语言：`.arch` 源码编译为 SVG/DXF/PDF 图纸，带 lint 与几何校验（房间可达性、面积按计算得出而非估算），同一文本字节级可复现，支持 `impact` 查看改动影响范围。面向建筑师/设计师与使用编码代理的开发者：官方提供 MCP server、skills、ChatGPT 应用与 VS Code 扩展，代理可经 `context` 命令一次性读取语言规范。限制：仅平面图核心，无 BIM/IFC，不出许可图纸，不读取图像，3D 预览由独立包提供且不含剖面/立面。
+ArchLang 是一个开源（MIT）的户型图领域专用语言，将 `.arch` 源码编译为 SVG/PNG/DXF/PDF，带 lint 与几何校验（可达性、面积计算），同一文本输出逐字节相同。提供 npm 包与 CLI、MCP server、VS Code 扩展、浏览器 Playground 与 3D 预览包。典型工作流是让编码代理（如 Claude）根据简报写出源码，编译器绘制并返回带错误码的修正建议。限制：仅平面图核心，无 BIM/IFC，非报建图纸，不读取图像。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ArchLang 是一个开源（MIT）的户型图领域专用语言：`.arch` 源码
 
 ## 能力要点
 
-- .arch 源码编译为 SVG/PNG/DXF/PDF，含 lint、错误码与可应用的修复建议
-- 面积与可达性为计算结果，同一文本字节级输出一致，`impact --lock` 证明未受改动影响
-- 提供 MCP server、编码代理 prompt、ChatGPT 应用与 Playground 多种接入方式
-- 发布经 tokenless OIDC 与 npm provenance（SLSA v1 证明）签名
+- .arch 源码编译为 SVG/PNG/DXF/PDF，带 lint 与几何校验
+- 提供 MCP server 供 AI 客户端写入、编译、检查并修复图纸
+- impact --lock 证明改动影响范围；输出可 diff、可复现
+- 官方包含 3D 预览（GLB）、浏览器 web component、CJK 字体、VS Code 扩展
 
 ## 适用场景
 
-- 让编码代理根据一段需求描述直接生成带尺寸的户型平面图
-- 修改图纸中一个数值，用编译器检查其余部分未被牵动
-- 在浏览器 Playground 中改数字实时重绘并预览 3D
-- 为图纸生成中/日/韩文字标签的 PDF/PNG 导出
+- 让编码代理根据房间简报直接生成尺寸精确的户型图
+- 用文本 diff 管理户型图改动并追踪影响范围
+- 以 JavaScript 库形式读取面积等事实或注册自定义元素校验
+- 在浏览器 Playground 中改一个数字立即重绘平面图
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ ArchLang 是一个开源（MIT）的户型图领域专用语言：`.arch` 源码
 ## 证据(README 行号)
 
 > L5: ArchLang is an open-source (MIT) DSL for floor plans that compiles `.arch` source to SVG/DXF/PDF with linting and ge
-> L91: |@chanmeng666/archlang-mcp|An MCP server, so an AI client can write, compile, check and fix plans.|`claude mcp add 
+> L26: Or add the MCP server: `claude mcp add --transport http archlang https://mcp.archlang.uk/mcp` (locally, `claude mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9516defb59d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8e443f77a917` · [字段定义](../../DATASET.md)*

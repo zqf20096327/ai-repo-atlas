@@ -1,10 +1,10 @@
 # selimfirat/pysad
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
 
-**Python 流式异常检测库：单遍实时评分数据流异常点**
+**Python 流式异常检测库：单遍在线为遥测/日志/交易打分**
 
-PySAD 是面向实时遥测、日志、交易与时序数据的流式异常检测 Python 库，提供 50+ 在线单变量/多变量检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），每点单遍评分与学习，内存有界。通过 Conformal/SPOT 校准器将原始分数映射为概率以产生告警，支持漂移自适应、DrainLogParser 日志解析、特征归因解释与 prequential 评估。核心为纯 Python/NumPy，可选 Rust 内核加速；另提供 pysad-live CLI、Web 仪表盘与 WebAssembly Playground。
+纯 Python/NumPy 的流式异常检测库，提供 50+ 单变量与多变量在线检测器（LODA、RRCF、Half-Space Trees、xStream、DAMP、SAND 等），逐点评分并学习，内存有界；通过共形校准器（ConformalProbabilityCalibrator/SPOT）把原始分数映射为概率并触发告警，含漂移自适应与 prequential 评估，另提供 DrainLogParser 日志解析、explain_partial 特征归因、Kafka/Polars/PyOD/River/scikit-learn 适配层，可选 Rust 内核加速并附 pysad-live Web 仪表盘与 WASM Playground。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PySAD 是面向实时遥测、日志、交易与时序数据的流式异常检�
 
 ## 能力要点
 
-- 50+ 在线检测器与单遍（one-pass）评分-学习流水线
-- Conformal/SPOT 概率校准将原始分数转为可告警阈值
-- DrainLogParser 在线解析日志并检测异常序列
-- 可选 Rust 内核（pip install "pysad[kernels]"）与 WASM 包
+- 50+ 单遍在线检测器，逐点 fit_score_partial，内存有界
+- 共形校准把分数映射到 [0,1] 并按阈值告警
+- 可选 Rust 内核（pip install pysad[kernels]）与 WASM 包
+- 与 Kafka/Polars/PyOD/River/scikit-learn 的流式适配层
 
 ## 适用场景
 
-- 对航天器遥测、工业传感器数据做实时异常检测
-- 对交易流做亚毫秒级欺诈评分并解释告警特征
-- 在线解析服务器日志检测异常序列（AIOps）
-- 对网络流量包流或图边流做入侵检测
+- 对卫星遥测多通道数据流逐点检测异常
+- 交易流水毫秒级打分并做实时特征归因
+- 在线解析非结构化日志行并识别异常序列
+- KDD/NAB 等流数据上做网络入侵检测
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:机器学习/异常检测
 
 ## 证据(README 行号)
 
 > L7:  Streaming anomaly detection in Python for real-time telemetry, logs, transactions, and time series.
-> L43: pip install pysad             # pure Python / NumPy core (zero JVM)
+> L8:  Score and learn from each point in one pass with bounded memory, calibrated alerts, drift handling, and prequential
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8f34606954f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `778bdde07e42` · [字段定义](../../DATASET.md)*

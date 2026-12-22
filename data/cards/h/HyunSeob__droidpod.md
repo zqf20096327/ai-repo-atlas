@@ -2,9 +2,9 @@
 
 ⭐ 750 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
-**把闲置 Android 手机变成 AI agent 可操作的远程 MCP 服务器**
+**把闲置安卓手机变成 AI Agent 可控的远程 MCP 服务器**
 
-单个 APK 在手机本地运行 MCP 服务器，通过 HTTPS、OAuth 2.0 与 Streamable HTTP 暴露 23 个工具，让远程 agent 读取屏幕、通知和应用列表，执行点击、输入、内联回复等操作，并可将新通知经 webhook 转发到用户自己的端点。连接依赖 Tailscale 提供 MagicDNS 与证书；手机端提供 Pause、Revoke All、Sensitive App Guard、活动记录等控制。运行于 Android 9+ 的 ARM 设备，无需 PC 与 root，项目自述仍处早期发布阶段。
+一个安卓应用（APK）：在手机端内嵌 MCP 服务器，通过 Streamable HTTP + OAuth 2.0 暴露 23 个工具，让远程 AI Agent 打开原生应用、读取屏幕树/截图、回复通知、执行点击与输入。依赖 Tailscale 提供网络端点（Public Funnel 或 Tailnet Only）。安全机制包括六位配对码同意页、Sensitive App Guard 保护应用列表、Pause/Revoke All 立即断连、本地活动记录，以及可选音量键暂停。支持 Android 9+，无需 PC 与 root；早期版本存在截图授权、PIN 输入等已知限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手机本地运行 MCP 服务器，一个 APK 无需 PC 与 root
-- 23 个 MCP 工具：屏幕树读取、截图、点击输入、通知内联回复
-- OAuth 2.0 + 六位配对码授权，支持 Pause/Revoke All 即时收回访问
-- Sensitive App Guard 保护指定应用，webhook 转发通知到自建端点
+- 手机端内嵌 MCP 服务器，提供 23 个工具（屏幕读取、点击输入、通知回复等）
+- Streamable HTTP + OAuth 2.0 远程接入，配六位配对码同意页
+- Sensitive App Guard 保护应用、Pause/Revoke All 与本地活动记录
+- 通知 webhook 可将指定应用的新提醒转发到自有端点
 
 ## 适用场景
 
-- 出门在外让 agent 代读并回复手机上的消息和通知
-- 让 agent 在手机应用里完成查询、下单等操作
-- 通过 webhook 把指定应用的通知推送到自己的服务
+- 让 Agent 帮我汇总手机上错过的通知并代为回复
+- 出差时远程让 Agent 查手机上的订单、日历和优惠券
+- 通过 webhook 把某些应用的通知转发到自己的自动化流程
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12:  MCP Streamable HTTP + OAuth 2.0
 > L14: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
-> L41: DroidPod runs the MCP server on the phone itself. You can leave the phone on Wi-Fi
+> L157: |MCP tools|All 23 tools, selectors, list reading, scripts, screen trees, action results and safety checks|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c940f23de941` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2e15baf5cd13` · [字段定义](../../DATASET.md)*

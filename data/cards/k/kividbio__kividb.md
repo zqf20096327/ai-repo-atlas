@@ -2,9 +2,9 @@
 
 ⭐ 1,116 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
 
-**面向 AI 与实时应用的 Redis 协议兼容内存数据库，内置向量检索**
+**为 Redis/Valkey 用户提供兼容替代的内存数据库，内置全文与向量搜索**
 
-Rust 编写的多线程内存键值数据库，实现 RESP2/RESP3 协议，现有 Redis 客户端与 redis-cli 可不改配置直接使用。数据类型覆盖 strings/lists/hashes/sets/sorted sets/streams 等，内置 Redis Stack 风格的 FT.* 全文、标签、数值与向量（FLAT/HNSW）检索，以及 JSON、时序与概率数据结构。提供快照与可选 AOF 持久化、主从复制、cluster 模式与 Sentinel 支持。默认监听 6380 端口可与 Redis 并行运行；Lua 脚本与 TLS 仅在特定构建变体中提供。AGPL-3.0 许可。
+用 Rust 编写的多线程内存键值数据库，讲 Redis 协议（RESP2/RESP3），现有 Redis 客户端与 redis-cli 无需改动即可连接；兼容 Redis 8.10 数据类型命令，并内置 Redis Stack 风格的 FT.* 全文、向量搜索，以及 JSON、时间序列、概率类型、Lua 脚本、复制与集群、ACL/TLS 等能力。提供 apt/dnf/brew/cargo/Docker 安装与 GitHub Actions。默认监听 6380，可与 Redis 并存运行；许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Rust 编写的多线程内存键值数据库，实现 RESP2/RESP3 协议，现�
 
 ## 能力要点
 
-- 兼容 Redis 协议（RESP2/RESP3），现有 Redis 客户端无需改动
-- 内置 Redis Stack 风格 FT.* 命令：全文、tag、数值、向量（FLAT/HNSW）与混合检索
-- 支持快照与可选 AOF 持久化、复制、cluster 与 Sentinel
-- 提供 apt/dnf/brew/cargo/Docker 多种安装途径，容器镜像为 distroless
+- Redis 协议兼容（RESP2/RESP3），redis-cli 与现有客户端可直接使用
+- 内置 FT.* 全文与 FLAT/HNSW 向量搜索、JSON 与时间序列命令
+- 快照加可选 AOF 持久化，支持复制、集群与 Sentinel
+- 提供 apt/dnf/brew/cargo/Docker 与 GitHub Actions 安装途径
 
 ## 适用场景
 
-- 以向量检索能力支撑 AI 应用的嵌入存储与查询
-- 在不修改现有 Redis 客户端代码的情况下更换内存数据库
-- 让 Redis 与本产品在同一台机器上并行运行（默认 6380 端口）
-- 在 Kubernetes 中通过官方 operator 部署与运维
+- 替换现有 Redis 缓存与键值存储而无需改客户端代码
+- 为 AI 应用提供带向量搜索的内存数据库
+- 在 CI 中通过 GitHub Actions 测试与该数据库的兼容性
+- 需要 Lua 脚本、集群与 Sentinel 的生产部署
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L1: KiviDB: the in-memory database for AI and real-time apps. Redis-compatible, vector search built in.
-> L18: libraries work unchanged, and it has full-text and vector search built in. It runs every
-> L102: - **Search and vectors**: Redis Stack–style `FT.*` commands for full-text, tag, numeric,
+> L16: **KiviDB** is a fast, multi-threaded alternative to Redis® and Valkey, written in Rust. It
+> L114: - **Search and vectors**: Redis Stack–style `FT.*` commands for full-text, tag, numeric,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `88dc1b10d911` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `01ec9ed558a4` · [字段定义](../../DATASET.md)*

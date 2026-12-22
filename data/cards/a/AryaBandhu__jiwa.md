@@ -2,9 +2,9 @@
 
 ⭐ 400 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
 
-**用印地语/英语语音控制 Windows 和 Mac 桌面的开源助手**
+**用印地语/英语语音控制 Windows 与 Mac 桌面的开源助手**
 
-基于 Electron 的桌面语音控制工具，用户说 "Hey Jiwa" 唤醒后，可用印地语、英语或 Hinglish 指令打开应用、移动鼠标点击按钮、滚动页面、输入文字、排列窗口和保存截图。唤醒词由 Windows 语音识别本地识别；任务执行需在设置中接入 Gemini、OpenRouter 或 OpenAI 的 API key，key 加密存于本机。v0.9.2 提供脚本化命令与真实桌面操作，支持 Approvals 确认模式与 Esc 中止，面向希望免手操作电脑的 Windows/macOS 用户。
+基于 Electron 的桌面语音控制应用（v0.9.3）：以 "Hey Jiwa" 唤醒词（Windows 本地语音识别）启动，用印地语、英语或 Hinglish 下达打开应用、移动鼠标并点击、滚动页面、并排排列窗口、记笔记、保存截图等桌面操作。接入模型需在 Connections 中添加 API key（Gemini/OpenRouter/OpenAI），本地命令免 key；屏幕与语音仅在会话运行时发送给所选提供商。自动执行可能误操作，提供 Approvals 审批开关与 Esc 停止。提供 Windows/macOS 安装包，也可用 Node.js 22.13+ 与 Git 从源码构建。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Hindi/English/Hinglish 语音指令驱动真实桌面操作（点击、滚动、窗口排列、截图）
+- 语音完成打开应用、点击按钮、排窗口、截图、记笔记等桌面操作
+- 支持 Hindi/English/Hinglish 三种指令语言
 - "Hey Jiwa" 唤醒词由 Windows 语音识别本地识别，唤醒前音频不出本机
-- API key 经操作系统安全存储加密，仅发送给所选 AI 提供商
-- 提供 Approvals 确认模式与 Esc 紧急停止
+- 本地命令免 API key；API key 经操作系统安全存储加密留在本机
 
 ## 适用场景
 
-- 双手占用时用语音打开应用、切换和排列窗口
-- 口述让浏览器滚动页面、点击按钮完成操作
-- 语音打开记事本并口述记录笔记
+- 双手不便时用语音浏览网页和操作应用
+- 免持整理窗口并保存截图
+- Hinglish 用户用自己的语言指挥电脑
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
-> L13: Jiwa opens Chrome, scrolls, chooses the right Review button, types and saves a trip note, moves the window left, sa
-> L65: - **Your API key stays on your computer.** It is encrypted with your operating system's secure storage and never le
+> L44: |Connections with the Add API key button|Voice settings with the wake mode and Enable Hey Jiwa button|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `96dd7305ca2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `30e69fdc0c3d` · [字段定义](../../DATASET.md)*

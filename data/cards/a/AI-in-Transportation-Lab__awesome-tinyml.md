@@ -2,9 +2,9 @@
 
 ⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
 
-**TinyML 研究者与工程师的资源清单：聚合论文/库/教程**
+**TinyML 领域资源清单：论文/库/教程聚合与 arXiv 自动更新**
 
-面向在算力、内存与功耗受限的边缘设备上部署智能模型的研究者、工程师与开发者，收录高质量库、项目、教程与论文。内容分为论文（86 篇，含 TensorFlow Lite Micro、量化、神经架构搜索、安全等主题）、库（TensorFlow Lite Micro、CMSIS-NN、Edge Impulse、ONNX Runtime Mobile 等）与文字/视频教程。仓库自动从 arXiv 同步最新 TinyML 论文；维护者自身的 TinyML 综述发表于 ACM Computing Surveys，README 提供 BibTeX 引用条目。
+面向在算力、内存与功耗受限的边缘设备上部署智能模型的研究者、工程师与开发者，收录 TinyML 相关的高质量库、项目、教程与研究论文。内容按论文（86 条）、Library、Written/Video Tutorials 分类组织，并声明通过 arXiv 自动更新最新 TinyML 论文。维护者同时发布了发表于 ACM Computing Surveys 的 TinyML 综述并附 BibTeX 引用条目。仓库本身为资源目录，不含可安装的软件本体。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 86 篇 TinyML 相关论文并从 arXiv 自动更新
-- 列出 TFLM、CMSIS-NN、Edge Impulse 等库与平台
-- 提供文字与视频教程入口
-- 附维护团队发表于 ACM Computing Surveys 的综述与引用信息
+- 收录 86 篇 TinyML 研究论文并声明由 arXiv 自动更新
+- Library 板块列出 TensorFlow Lite Micro、CMSIS-NN、Edge Impulse、ONNX Runtime Mobile 等库
+- 提供 HarvardX 课程、Edge Impulse 工作坊等文字与视频教程链接
+- 附 ACM Computing Surveys 综述的 BibTeX 引用
 
 ## 适用场景
 
-- 为微控制器部署 ML 模型时查找相关论文与基准
-- 入门 TinyML 时挑选课程与教程
-- 了解 TinyML 在农业、医疗、IoT 等领域的应用研究
+- 查找在微控制器上部署机器学习模型的论文与方法
+- 为资源受限边缘设备选型推理框架与优化内核
+- 系统入门 TinyML 领域的课程与教程资源
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: A carefully curated collection of high-quality libraries, projects, tutorials, research papers, and other essential
 > L44: ## Papers (86)
-> L134: * TensorFlow Lite for Microcontrollers — Google's official framework for TinyML deployment
+> L13: To keep pace with the fast-moving field, our repository is automatically updated with the latest TinyML-related res
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ddc8d1612a0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e1980d18037c` · [字段定义](../../DATASET.md)*

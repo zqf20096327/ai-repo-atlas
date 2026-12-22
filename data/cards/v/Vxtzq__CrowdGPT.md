@@ -2,15 +2,15 @@
 
 ⭐ 684 · HTML · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
 
-**志愿者闲置设备协同训练语言模型的客户端**
+**用志愿者闲置电脑分布式训练语言模型的客户端**
 
-CrowdGPT 的客户端仓库：提供桌面应用、headless 与浏览器模式、安装器及 Docker 镜像。用户出借算力后，客户端向协调器（CrowdGPT-Server）领取任务，与硬件匹配的另一志愿者成组，双方从 Hugging Face 下载 Crowd-v1.6 当前权重（658M 参数解码器、Qwen3 分词器、350M engram 表），在同一数据切片上以相同种子与步数训练，分块上传权重增量，由协调器合并发布新权重。客户端只接收权重与数据、不执行协调器下发的代码，更新需维护者密钥签名与哈希校验。支持多 GPU 品牌后端，无 GPU 可用 CPU（较慢）。
+CrowdGPT 的客户端仓库：志愿者出借个人计算机，与硬件匹配的另一名志愿者组队，从 Hugging Face 下载 Crowd-v1.6（658M 参数解码器，Qwen3 tokenizer）当前权重，在相同数据切片上训练并分块上传权重增量，由协调服务器合并并发布新权重。提供桌面应用、headless 与浏览器模式、安装脚本与 Docker 镜像。客户端不执行协调端下发的代码，更新需维护者签名验证。GPL-3.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ CrowdGPT 的客户端仓库：提供桌面应用、headless 与浏览器模式�
 
 ## 能力要点
 
-- 志愿者设备成组协同训练，上传权重增量由协调器合并
-- 支持 NVIDIA CUDA/AMD ROCm、DirectML/Intel Arc XPU/Apple Silicon MPS/CPU 后端
-- 客户端不执行协调器代码，更新经密钥签名与哈希校验
-- 提供桌面应用、headless、Docker 与源码多种运行方式
+- 双志愿者配对训练同一数据切片、上传权重增量由服务器合并
+- 支持 CUDA/ROCm/DirectML/XPU/MPS/CPU 多后端，无 GPU 也可参与
+- 签名验证的更新机制，客户端不执行协调端下发代码
+- 提供离线回合模拟（crowdgpt-offline-round）用于本地测试
 
 ## 适用场景
 
-- 用闲置电脑或 GPU 参与分布式语言模型训练
-- 在无显示器的机器上以 headless 模式后台训练
-- 无需数据中心即可加入协作训练网络
+- 把闲置 GPU/CPU 机器贡献给分布式模型训练
+- 无显示器服务器上以 headless 模式持续训练
+- 本地复现完整训练回合做开发调试
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c471942cbbcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b8394825941e` · [字段定义](../../DATASET.md)*

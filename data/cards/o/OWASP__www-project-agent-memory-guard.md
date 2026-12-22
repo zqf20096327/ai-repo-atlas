@@ -2,9 +2,9 @@
 
 ⭐ 222 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**AI agent 记忆投毒的运行时防御库（OWASP ASI06）**
+**给 AI Agent 的记忆投毒运行时防护库（OWASP ASI06）**
 
-OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防御：在 agent 与其记忆存储之间拦截每次写操作，经检测器管道与声明式策略处理，输出 allow/redact/quarantine/block。检测器覆盖提示注入、敏感信息泄露、受保护键篡改、尺寸异常与自我强化循环；每次决策产生结构化 SecurityEvent，支持快照回滚与 OpenTelemetry 导出。无 API key、无外部调用、本地运行。提供 pip 包及 LangChain/OpenAI Agents/AutoGen/mem0/CrewAI 集成，另附 amg-bench 基准工具。
+OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防御：作为中间层位于 Agent 与记忆存储之间，每个写操作经检测器管线与声明式策略检查，动作包括 allow/redact/quarantine/block。提供提示注入、敏感数据泄露、受保护键篡改、尺寸异常、自我强化循环等检测，SHA-256 完整性基线与可回滚快照。无需 API key、无外部调用、本地运行（README 自称中位延迟 62 µs）。附带 AMSB 基准工具 amg-bench 可对其他记忆系统打分。以 PyPI 包形式提供，含 LangChain 中间件包。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 拦截 agent 记忆写入的检测器管道（提示注入、PII 泄露、尺寸异常、自我强化循环）
-- YAML 声明式策略映射为 allow/redact/quarantine/block 四种动作
-- 无 API key、无外部调用，本地运行（README 称中位延迟 62 µs）
-- 附 AMSB 基准工具 amg-bench 可为任意记忆系统打分
+- 对 Agent 记忆写入做检测器管线+YAML 策略的运行时筛查
+- 为 LangChain 提供 GuardedChatMessageHistory 与 MemoryGuardMiddleware 集成包
+- 提供 OpenAI Agents SDK、AutoGen、mem0、CrewAI 的接入示例
+- 附带 amg-bench 基准，可对任意实现三方法适配器的记忆系统评级
 
 ## 适用场景
 
-- 为持久化记忆的 AI agent 加装记忆投毒防御
-- 对接 LangChain/OpenAI Agents/AutoGen/mem0/CrewAI 的现有记忆栈
-- 用 amg-bench 为自有记忆系统评估投毒韧性
-- 输出 SecurityEvent 供 SIEM 关联与取证回滚
+- 为持久化记忆的 Agent 加上写入口的投毒防护
+- 用 YAML 策略控制记忆键的读写与隔离动作
+- 用 amg-bench 给自家记忆系统做韧性评分
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 
 ## 证据(README 行号)
 
-> L9:  🏆 Official OWASP Lab Project · reference implementation for ASI06: Memory &amp; Context Poisoning
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
+> L19:  pip install agent-memory-guard
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `265a02858f22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `44acaacabdd6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 896 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
 
-**自托管工作台：统一管理 AI agent、受控节点与团队协作**
+**自托管 AI 工作台：统一编排多厂商智能体与远程机器**
 
-自托管、源码可见（BSL 1.1）的实时工作台，将 AI 编码 agent、后端机器与团队文档统一在一个界面。核心机制：Brain 将目标拆解为依赖性 Brief 与清单，分发为隔离开的 Executor × Auditor 任务对，跨供应商执行池在限流时可切换模型；可将 NAT 后的 Linux/Windows/macOS 机器注册为受控节点执行远程命令与 GUI 自动化；内置 4K 远程桌面、ONLYOFFICE 云文档与实时协作。提供 Web、桌面安装包与移动端。声明为活跃开发的个人项目，无稳定性保证。
+自托管（BSL 1.1 源可用）的 AI 工作台，把多个 AI 编码智能体、受控计算机与团队文档放在同一实时协作环境中。核心机制：旗舰 Brain 将目标分解为依赖性 Brief 与清单，向跨厂商执行池分发独立的 Executor×Auditor 对，以结构化 PASS/REWORK 收敛；NAT 后设备可注册为受控节点，配合内置 4K 远程桌面与约 $15 AIKVMbox 实现 BIOS 级控制。提供 Web、桌面安装包与移动端。声明为个人开发项目，无保修与 SLA。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Executor × Auditor 任务对与结构化 PASS/REWORK 收敛机制
-- 跨供应商执行池：混合多个 agent 并在限流时自动切换
-- NAT 后机器无需公网 IP/VPN 即可成为 AI 受控节点
-- 将完成的 agent 工作转化为可检索的共享记忆（pgvector 多语言召回）
+- 跨厂商执行池：多模型互相校验，速率受限时在池内切换
+- Executor×Auditor 分屏与结构化 PASS/REWORK 收敛机制
+- NAT 后机器无需公网 IP/VPN 即可成为 AI 操作节点
+- ~$15 AIKVMbox 参考硬件实现 BIOS 级 IP-KVM 控制
 
 ## 适用场景
 
-- 离开工位后从手机继续监督终端里运行的编码 agent
-- 用多个模型交叉审计复杂编码任务以减少单模型盲区
-- 团队在自建基础设施上实时协作编程并共享上下文
+- 同时指挥多个 AI 编码智能体协作完成复杂任务
+- 在外出时通过手机/手表继续监控和推进智能体工作
+- 把家里的机器变成可被 AI 操作的远程节点
+- 团队实时协作编辑文档与共享开发机器
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: IM.codes unifies your AI agents, computers, and team documents in one real-time workbench. **Self-hosted, source-av
-> L90: It is not another AI IDE or a generic remote terminal. It is the messaging, memory, and review layer around termina
 > L19: |**Task Pairs & Cross-Vendor Execution Pool (`Pair`)**|Flagship Brain decomposes goals into dependent Briefs & chec
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8b75adca3449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `45e2c31eb373` · [字段定义](../../DATASET.md)*

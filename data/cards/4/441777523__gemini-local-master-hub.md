@@ -2,9 +2,9 @@
 
 ⭐ 177 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
-**让 Gemini 等云端 AI 经 MCP 直接操控本地电脑的 53 工具网关**
+**让 Gemini 等云端 AI 通过 MCP 操控本地电脑的 53 工具服务器**
 
-以 MCP 服务器形式运行在本机（npx 启动，支持 --stdio 本地模式），把文件读写改码、持久中文终端、浏览器调试与桌面操控、脚本执行、多 Agent 派单等 53 个本地工具（9 大分组）按需暴露给 Gemini 网页/桌面/手机端；同时可为 Meta Muse、Today、Manus Cue、Claude、ChatGPT、Open WebUI 等分别开独立接入链接并单独勾选工具组。附带本机回环的 Mission Control 可视控制面板（自动弹出、健康体检、OAuth 2.1 PIN 门禁、审计日志）、改动检查点自动回滚，以及 ask-gemini-mcp 反向派单桥接。
+一个本地运行的 MCP 服务器，将 53 个本地工具（9 大功能组）接入 Gemini 网页/桌面/手机端，并兼容 Meta Muse、Today、Manus Cue、Claude、ChatGPT、Open WebUI 等云端 AI。功能组覆盖文件/代码操作、持久中文终端、浏览器调试与自动化、Win32 桌面操控、多本机 AI 派单（Claude Code/Codex/Antigravity 等）与共享备忘录。提供 Mission Control 本机控制面板、目录白名单、OAuth 2.1 PIN 门禁、改动检查点回滚与公网隧道接入。支持远程 MCP 与 --stdio 本地模式。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 53 个本地工具按 9 大功能组组织，支持多端独立链接与工具组裁剪
-- 多步连跑（单指令最多 15 步）与改动验证失败自动回滚
-- 多 AI 总指挥：向 Claude Code/Codex/Antigravity/Gemini CLI 等本机 AI 派活
-- 本机回环 Mission Control 面板：实时执行雷达、权限中心与审计日志
+- 53 个本地工具分 9 组按需开关，支持多云端 AI 各自独立接入链接
+- 反向派单：Antigravity 可将重活甩给本地 Gemini Desktop（ask-gemini-mcp）
+- 浏览器双栈控制 + 桌面操控（~9ms Win32 引擎、离线 OCR、找图标）
+- 代码修改自动跑检查、失败回滚，带检查点一键还原
 
 ## 适用场景
 
-- 在手机/网页版 Gemini 里远程读写本地项目代码并跑测试
-- 让云端 AI 操作浏览器与桌面软件完成自动化流程
-- 用 Antigravity 把重活反向派给本地 Gemini Desktop 节省额度
+- 在手机或网页版 Gemini 里直接读写本地项目、跑终端命令
+- 让云端 AI 操作浏览器调试网页、操控桌面软件
+- 把大工程派给本机 Claude Code/Codex 等 AI 后台执行
+- 多款云端 AI 共用一台电脑并隔离各自权限与工具
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
+`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L52: **Gemini Local Master Hub（v2.11.4）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
+> L52: **Gemini Local Master Hub（v2.11.5）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
 > L57: - **当「总指挥」，把电脑里所有 AI 和工具串起来**：遇到大工程，可以让 Gemini 直接派活给你自己勾选的本机 AI（Claude Code / Codex / Cline / OpenCode / Aider / DS
 > L98: |**本地 IDE / 桌面端（Cursor / Claude Desktop / VS Code / Antigravity）**|标准本地模式（`--stdio`）|一行命令 `npx -y gemini-local-mast
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `b6692a18114e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `36ee09e88ba5` · [字段定义](../../DATASET.md)*

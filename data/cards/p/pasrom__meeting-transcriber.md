@@ -2,9 +2,9 @@
 
 ⭐ 299 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转录应用：自动录制 Teams/Zoom/Webex 并在设备端转写**
+**macOS 本地会议转写器：自动录制 Teams/Zoom/Webex 并本地转写分话者**
 
-面向 macOS 的菜单栏应用，自动检测 Teams/Zoom/Webex 会议并双轨录制应用音频与麦克风，在设备端用 WhisperKit 或 Parakeet 转写，用 FluidAudio 做说话人分离，再通过 Claude Code CLI 或 OpenAI 兼容端点（Ollama、LM Studio 等）生成 Markdown 会议纪要；全程不上传音频。支持自定义词表、跨会议说话人识别、多格式导入、Notion 导出与本地自动化 API。要求 macOS 14.2+，纪要生成需另行配置 Claude CLI 或本地 LLM 端点。
+菜单栏应用，检测到 Teams/Zoom/Webex 通话时自动录制应用音频与麦克风双轨，本地完成转写（WhisperKit/Parakeet TDT v3 可选）、FluidAudio 说话人分离、双轨分轨 diarization，并经 Claude Code CLI 或 OpenAI 兼容 API 端点生成 Markdown 会议纪要；音频不上传云端。需 macOS 14.2+，且配置 Claude Code CLI 或 OpenAI 兼容端点之一；MKV/WebM 格式需 ffmpeg。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自动检测会议并双轨录制，设备端转写与说话人分离，音频不出本机
-- WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧洲语言）双引擎可选
-- 纪要生成支持 Claude Code CLI 或任意 OpenAI 兼容端点
-- 本地自动化 API 可通过 HTTP 无头驱动转写流水线
+- 自动检测 Teams/Zoom/Webex 会议并双轨录制，无需窗口标题
+- 本地转写双引擎：WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧盟语言）
+- FluidAudio 本地说话人分离，双轨分轨处理避免回声串扰
+- 纪要生成支持 Claude Code CLI 或 Ollama/LM Studio 等 OpenAI 兼容端点
 
 ## 适用场景
 
-- 法务、医疗、NDA 会议需要录音转写但音频不能上传云端
-- 离线环境下记录会议并生成结构化纪要
-- 把已有录音文件批量转写为带说话人标注的文本
+- 会议录音、转写与纪要全流程留在本机完成，不经过第三方服务器
+- 受保密要求约束的团队记录会议内容
+- 离线环境下转写和整理已有音视频文件
+- 通过本地自动化 API 无头驱动转写流水线做批处理
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: > **The local-first meeting transcriber for macOS.** Records Teams, Zoom, and Webex calls, transcribes them on-devic
+> L18: Meeting Transcriber runs the entire pipeline (recording, transcription, speaker diarization, summarization) on your
 > L53: - **On-device transcription** — Two engines, selectable in Settings:
-> L63: - **AI meeting notes generation** — Structured Markdown via Claude Code CLI, OpenAI-compatible APIs (Ollama, LM Stu
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `800c9fae2342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `186393116fb7` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 118 · Assembly · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
 
-**用各主流语言实现的入门级全连接神经网络教学仓库**
+**用十余种主流语言实现同一个入门级神经网络的教学仓库**
 
-在 Rust、F#、C#、C++、C、Kotlin、Go、Java、Zig、Python 等 10 种语言中实现同一套单隐层 sigmoid 全连接网络，通过随机梯度反向传播训练，可学习 xor/xnor 等 6 种逻辑函数并用 Semeion 手写数字数据集做识别（示例达到 99.1% 准确率，14 个隐藏神经元）。代码目标是无依赖、易复制粘贴，统一随机数算法使各实现学到相同权重；各实现按 Level 0-4 成熟度模型分级。面向爱好者与入门程序员，非面向生产性能场景，README 明确声明性能不是目标。
+以教学为目标的代码集：在 Rust、F#、C#、C/C++、Go、Java、Kotlin、Zig、COBOL、x86-64 汇编、Python 等语言中实现同一个全连接单隐层 Sigmoid 网络，并用随机数生成器规范使各实现学到相同权重以便交叉验证。用逻辑函数表和 Semeion 手写数字数据集训练与检验，附带按 Level 0-4 划分的成熟度模型和 Python+NumPy 参考实现。定位为爱好者与业余程序员的 AI 编程入门材料，不面向高性能或生产用途，依赖尽量为零。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 种语言实现同一套单隐层全连接网络
-- 统一随机数生成器使各实现学到相同权重，逻辑函数用例可作实现正确性检验
-- Semeion 手写数字识别示例达 99.1% 准确率
-- 无依赖、可复制粘贴的代码目标，实现按 Level 0-4 分级
+- 同一网络在 11 种语言中的对照实现（含 COBOL 与 x86-64 汇编）
+- 统一种子随机数生成器使各语言学到相同权重，便于验证
+- 逻辑函数作为实现的'石蕊测试'（24 权重判据）
+- Level 0-4 成熟度模型标注每种语言完成度
 
 ## 适用场景
 
-- 学习神经网络从零实现的原理与代码结构
-- 对比不同编程语言实现同一算法的方式
-- 把一份无依赖的网络实现复制到自己的项目中
+- 学习反向传播的最简代码实现
+- 对比同一算法在不同语言中的写法
+- 为现有语言贡献新的对照实现
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L35: This repository aims to implement a vanilla neural network in all major
-> L39: network can be used to do hand writing recognition, or other kinds of pattern
+> L37: This repository aims to implement a vanilla neural network in all major
+> L43: level into ai programming, i.e. for the enthusiast or hobby programmer (you and
+> L44: me). More advanced use cases should look elsewhere as there are infinitely more
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `c3f9cef87590` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `712732c800a6` · [字段定义](../../DATASET.md)*

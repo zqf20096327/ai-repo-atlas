@@ -2,9 +2,9 @@
 
 ⭐ 704 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
-**自托管的插件式 AI 代理系统，像操作系统一样组织代理能力**
+**自托管 AI agent 框架：以微内核+插件构建个人助手**
 
-自托管的 AI 代理，采用微内核+插件架构：内核（约1万行标准库 Python）负责安全策略与调用链审计，浏览器、文件管理、聊天、代理循环、模型后端全部是可读可替换的插件。代理可在真实 Chrome 中浏览、后台执行定时任务、按需编写并热加载新插件。零第三方依赖、无 pip/npm 安装，需 Python 3.12+ 与 git，源码克隆后直接运行。支持 ChatGPT 计划登录或多家模型后端，含手机通知与 Web 界面。
+自托管 AI agent，结构模仿操作系统：内核约 10,700 行标准库 Python，负责任务分发与安全策略；agent 循环、浏览器、模型后端、前端均为可替换插件。提供聊天、文件浏览、共享 Chrome 浏览器自动化、后台定时任务、手机通知，并可通过对话让 agent 自己编写新插件、保存即热加载。零第三方依赖，无 pip/npm 安装，跨平台以源码运行。MIT 许可，2026 年 11 月从零重写为当前内核。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 微内核架构：内核+插件，保存即热加载、删除即卸载
-- 代理与用户共享真实浏览器，可随时接管继续执行
-- 基于调用链的模块化安全策略（free/ask/never 三级裁决）
-- 零第三方依赖：仅标准库，直接对接各模型供应商 API
+- 微内核+插件架构，插件保存即热加载、可由 agent 对话生成
+- 与用户共享真实 Chrome 浏览器，手机端可实时接管
+- 基于调用链的安全策略（free/ask/never），无人在场时自动拒绝
+- 零第三方依赖：模型后端直连各厂商 API，无 vendor SDK
 
 ## 适用场景
 
-- 在自己电脑上运行可观测、可接管网页操作的 AI 助手
-- 通过对话让代理编写新插件扩展自身能力
-- 需要可控权限与审计的本地代理部署场景
+- 让 agent 在自己的浏览器里代为执行网页任务
+- 把每日定时报告推送到手机通知
+- 通过对话给助手新增自定义工具与页面
 
 ## 场景标签
 
-`Agent 框架` `浏览器自动化` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Second Brain is a self-hosted AI agent built like an operating system. This GitHub repository comes with two parts: 
-> L5: Second Brain comes with a set of bundled plugins that are an example of what can be built. The AI agent is a set of 
-> L13: **A browser you share with your agent.** The agent browses in a real Chrome on your computer, and you can watch the
+> L21: **Any model you like.** Sign in with a ChatGPT plan and no API key, or use Claude, OpenAI, Gemini, OpenRouter, Deep
+> L73: - **Zero dependencies.** Every line of Python, kernel and plugins alike, uses the standard library alone. The model
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `24f19684e4d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5cf93c4a5c63` · [字段定义](../../DATASET.md)*

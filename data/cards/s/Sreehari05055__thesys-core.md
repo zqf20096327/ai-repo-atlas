@@ -2,9 +2,9 @@
 
 ⭐ 191 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sreehari05055/thesys-core) · 个人维护
 
-**面向研究者的论文检索与 PDF 问答工作区**
+**面向研究者的本地优先论文库：检索文献、PDF 问答、引文导出**
 
-基于 FastAPI + React 的本地部署研究工作区：从 OpenAlex 与 arXiv 检索开放获取论文，上传 PDF 后通过 RAG（docling-rs 解析、Chroma + BGE 嵌入与重排）进行文档问答，引用可跳转 PDF 并高亮对应段落，支持整篇阅读模式选区提问、文档摘要、图表描述引用、双论文论点比对（需 TypeSafe Jev key），并导出 BibTeX/RIS/EndNote/CSV 四种引用格式。聊天依赖 OpenAI API key；OCR 默认关闭。
+自托管的研究工作区：聚合 OpenAlex 与 arXiv 检索开放获取论文，上传 PDF 后可提问并获得带页内高亮的引用，支持跨论文比较同一论断的一致性，文献目录可导出为 BibTeX/RIS/EndNote/CSV。技术栈为 React 前端 + FastAPI 后端，RAG 管线用 docling-rs 摄取、Chroma 向量库与 BGE 嵌入/重排。提供 non-reasoning 模式仅返回原文段落不生成文本，Compare 与该模式依赖 TYPESAFE_API_KEY。Chat 需 OPENAI_API_KEY，OCR 默认关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 论文检索聚合 OpenAlex 与 arXiv 开放获取文献
-- RAG 问答引用可跳转 PDF，提供 Full/Focused 两级高亮
-- 双论文论点比对，标注佐证/矛盾/中性及置信度
-- 引用导出支持 BibTeX、RIS、EndNote、CSV 四种格式
+- non-reasoning 模式仅返回原文段落并在 PDF 中高亮，不生成任何文本
+- Compare 功能将段落对分类为佐证/矛盾/中立并给出置信度
+- 聚合 OpenAlex 与 arXiv 检索，引文点击跳转 PDF 对应位置
+- 文献导出支持 BibTeX、RIS、EndNote、CSV 四种格式
 
 ## 适用场景
 
-- 为自己上传的论文 PDF 做带出处高亮的问答
-- 一站式检索开放获取文献并加入个人文献库
-- 按论点比较两篇论文的结论是否一致
-- 导出多种格式的参考文献列表
+- 建立自己的论文库并对文献提问，引用可回溯到原文
+- 对比多篇论文在某论断上是支持还是矛盾
+- 扫描版 PDF 开启 OCR 后纳入检索
+- 批量导出参考文献到引用管理工具
 
 ## 场景标签
 
-`文档问答` `科研工具` `RAG` · 领域:知识与检索
+`科研工具` `OCR` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Research workspace: search open-access papers (OpenAlex and arXiv), upload PDFs, ask questions with on-page highligh
-> L23: **Chat over your research papers.** Answers cite sources in the document. Click a citation to jump the preview. **F
-> L57: - **RAG:** docling-rs ingest → Chroma + BGE embeddings → BGE reranker
+> L35: ### Reasoning mode: written answers with citations
+> L73: - **RAG:** docling-rs ingest → Chroma + BGE embeddings → BGE reranker
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e1028d8c8fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `551759dbcc80` · [字段定义](../../DATASET.md)*

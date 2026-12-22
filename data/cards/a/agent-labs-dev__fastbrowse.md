@@ -2,9 +2,9 @@
 
 ⭐ 239 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**给 agent 接入浏览器的工具：逐动作决策、答案逐条引用页面原文**
+**浏览器 agent CLI/SDK：驱动真实 Chrome 完成网页任务并逐句引用页面出处**
 
-以 CLI、Python 库、Node/Go SDK、MCP server 形式提供的浏览器 agent：每页索引为编号控件列表交由 LLM 选取动作，无需维护选择器；答案中每条声明附页面逐字引用与可跳转链接。代码层管控不可逆动作、凭据与花费上限（步骤/时间/金额），密钥仅在声明的 origin 上输入。默认经 OpenRouter 调用模型，也可指向 Ollama/LM Studio/vLLM 等本地端点免 API key 运行；另提供托管版 fastbrowse Cloud（付费 API，含免费额度）。
+以 CLI、Python 库与 Node/Go SDK 形式提供的浏览器 agent：将页面索引为编号控件清单交由 LLM 选择动作，无需维护选择器；完成的答案中每条声明附页面原文引用与跳转链接。提交、支付、删除等不可逆操作默认被代码拦截，需 --authorize 放行；密钥仅按声明的 origin 输入且模型只见名称。驱动与决策两个模型均可自选，支持云端托管 API（fastbrowse Cloud）或本地自托管运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 页面控件编号索引 + LLM 命名动作，无法点击页面上不存在的元素
-- 答案每条声明附页面逐字引用与锚点链接，支持 schema 校验输出
-- 代码强制门控：提交/支付/删除/发送需 --authorize，秘密仅按 origin 输入且模型只见名称
-- 同一 agent 提供 CLI、Python/Node/Go SDK、MCP server 与编码 agent 技能
+- 页面控件索引驱动动作，答案逐句附页面引用
+- 不可逆操作、密钥与花费上限由代码管控
+- 驱动/决策模型可分离配置，支持 Ollama/vLLM 等本地端点
+- CLI、Python、Node/Go SDK、MCP server 多种接口
 
 ## 适用场景
 
-- 让 agent 在我登录的 Chrome 里完成签到、加购、结账等网页任务
-- 抓取页面信息并要求每条结论都能回溯到原文引用
-- 本地部署模型跑 agent，页面数据不出内网
+- 让 agent 在我已登录的 Chrome 里完成搜索、下单等网页任务
+- 抓取页面数据并要求每条结论都能跳回原文核验
+- 在内网本地模型上运行浏览器自动化，页面数据不出网
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
 > L15: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L22: - **Answers you can check.** Every claim in a complete answer cites a verbatim quote from the page, with a link
+> L19: - **Your models.** Both are yours to pick: any LLM from a hosted provider, a local server or any OpenAI-compatible
+> L31: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `81e72012c0ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7c9725c67014` · [字段定义](../../DATASET.md)*

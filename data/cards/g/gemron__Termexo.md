@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 130 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**给 coding agent 用户的本地终端工作台：统一管理与操控多个 CLI 代理**
+**为编码 agent 提供本地终端工作台，可从手机重连**
 
-基于 Tauri 2 与 Angular 的本地优先桌面工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等八个 agent CLI 各提供终端：支持会话恢复、handoff 交接、浮动 HUD 提醒、任务板与审批；通过内置本地 MCP 服务器让一个 AI 操控另一 agent 的终端；可经自建 relay/受信 LAN/VPN 从手机重连终端，并提供 Fleet 伴生应用做多机任务路由。MIT 协议，不强制账号，不含模型订阅。
+基于 Tauri 2 与 Angular 22 的本地优先终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等编码 agent 各提供一个终端标签页，支持会话恢复、handoff 交接、浮动 HUD 提醒、任务板与模型/账户配置。通过本地 MCP 服务器让 AI 操作其他 agent 终端；另提供 Fleet 伴生应用做多机任务路由，以及经自建 relay 或可信 LAN/VPN 的手机远程访问。不含模型订阅，agent CLI 需自行安装配置。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 8 种 coding agent CLI 的终端管理与原生会话恢复
-- 内置本地 MCP 服务器，可用自然语言让 AI 操控其他 agent 终端
-- 通过自托管 relay（AES-256-GCM）从手机重连运行中的终端
-- Fleet 伴生应用支持多机任务路由、限流切换与本地成本台账
+- 每个编码 agent 一个终端，支持恢复原生会话与跨 agent handoff
+- 本地 MCP 服务器让 AI 查看和操作其他 agent 终端（默认关闭，仅限本机）
+- 经自建 relay / 可信 LAN / VPN 从手机重连同一终端，AES-256-GCM 加密
+- Termexo Fleet 按任务难度在多机节点间路由任务
 
 ## 适用场景
 
-- 同时运行多个 agent 分别做实现、测试与代码审查
-- 离开电脑后用手机查看 agent 进度并回复审批
-- 把任务按难度路由到不同机器上的账号与模型
-- 将一个 agent 的会话上下文交接给另一个 agent 继续
+- 同时运行多个编码 agent，分别负责实现、测试与代码审查
+- 离开电脑后用手机查看 agent 进度并回复审批请求
+- 把一个 agent 的对话连同上下文交给另一个 agent 继续
+- 在多台机器间按账号和模型分配任务并跟踪执行
 
 ## 场景标签
 
- · 领域:开发工具/agent 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5:  A local terminal workbench for your coding agents.
 > L25: Let Claude Code implement a change while Codex reviews the diff beside it. Termexo gives each agent a terminal in y
-> L87: MCP connects AI to Termexo. **Ask in everyday language; no tool names or code required.** Install and sign in to th
-> L74: Install and configure your chosen agent CLI and model access; Termexo does not include a model subscription.
+> L91: 1. Open **Settings → AI control (MCP)**. Enable the local server, keep automatic connection checked, and allow term
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e1165fc562c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `332941283fd7` · [字段定义](../../DATASET.md)*

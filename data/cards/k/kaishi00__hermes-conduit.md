@@ -2,9 +2,9 @@
 
 ⭐ 916 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
-**自托管 Hermes Agent 的原生 iOS/Apple Watch 客户端**
+**自托管 Hermes Agent 的原生 iOS/iPadOS/Watch 客户端**
 
-为自托管 Hermes Agent 提供的原生 SwiftUI 客户端，覆盖 iPhone、iPad 与 Apple Watch，另提供 Mac/Windows/Linux 桌面版。用户连接自己运行的 Hermes dashboard，与桌面端共享同一会话、bot、任务与数据库。功能包括流式 Markdown 聊天、diff/HTML 卡片、Live Pages 小应用、经 Gemini/Qwen/Grok/GPT/本地语音服务器进行的实时语音通话、Apple Watch 电话审批、CarPlay、Kanban 任务板与文件浏览。基础功能可用任意 Hermes dashboard；通知、实时语音等需在主机上安装免费 Notifier 插件。分发渠道为 App Store 与 TestFlight。
+一个原生 SwiftUI 编写的 iPhone、iPad 与 Apple Watch 应用，用于连接用户自托管的 Hermes Agent 面板：登录后同步桌面端的会话、bot、工具与定时任务。聊天部分支持流式回复、Markdown/数学公式/Mermaid、图片视频附件、文件与文件夹浏览；语音部分提供基于 Gemini Live、Qwen Live、GPT-Live、Grok Live 或本地语音服务器的实时通话、CallKit 来电、CarPlay 与 Siri 集成。免费分发于 App Store 与 TestFlight，桌面端另有 Mac/Windows/Linux 版本。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- iPhone/iPad/Apple Watch 原生应用，支持 CarPlay、小组件与 Live Activities
-- 实时语音通话：Gemini Live、Qwen Live、GPT-Live、Grok Live 或本地语音服务器
-- Apple Watch 上接听并一键批准 Hermes 命令，支持 CallKit 来电
-- 流式回复、diff 审批卡片、Live Pages 与 Artifacts 文件浏览
+- 与自托管 Hermes 面板共用同一会话数据库，跨设备接续对话
+- 支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器的实时语音通话
+- Apple Watch 独立通话、命令审批、CarPlay 与 Siri/快捷指令集成
+- 工具调用、委派 agent 进度、diff 审核卡与 Live Pages 展示
 
 ## 适用场景
 
-- 手机和手表上随时与自己的 Hermes agent 对话和审批命令
-- 开车时通过 CarPlay 用语音查询 agent 任务与收件箱
-- 与桌面端共享会话，跨设备接续对话
+- 在手机上随时与自己的 Hermes agent 聊天和派任务
+- 开车时通过 CarPlay 语音查询收件箱报告
+- 在手表上审批 agent 发起的命令
+- 手机、平板、桌面间同步同一套会话与项目文件
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音 Agent` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `fe16ccba8ab1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `5cd4424ace0d` · [字段定义](../../DATASET.md)*

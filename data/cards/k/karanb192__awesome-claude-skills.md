@@ -2,9 +2,9 @@
 
 ⭐ 634 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/karanb192/awesome-claude-skills) · 个人维护
 
-**面向 Claude Code/Claude.ai 用户的社区技能目录清单**
+**面向 Claude Code/Claude.ai/API 用户的社区技能目录清单**
 
-社区维护的 Claude 技能聚合目录，按文档处理、测试与质量、调试、协作工作流等类别组织 50+ 条技能条目；每条链接到源仓库，并提示用户在启用前阅读对应安装指南。目录声明收录不代表安全审计，要求用户自行搜索与判断，属持续维护的 awesome 清单形态。
+面向 Claude Code、Claude.ai 与 API 用户的社区技能目录，收录 50 余条经验证的 Claude Skills，按文档处理、测试与质量、调试、协作与工作流等类别组织，每条目给出用途说明并链接到技能源仓库。清单提示使用者先阅读各技能源仓库的安装指南再启用，并声明收录不构成安全审计。项目以 awesome-list 形式维护，接受社区贡献。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按 Code/Create/Work 与细分领域组织 50+ 技能条目
-- 条目链接源仓库并提供启用前安装指南指引
-- 声明收录不代表安全审计，提示用户自行核验
+- 收录 50+ 条经社区验证的 Claude Skills，按用途分类组织
+- 覆盖 PDF/Word/PPT/Excel 文档处理、TDD、调试、git 工作流等类别
+- 提供按任务场景查找技能的起始点表格
+- 声明收录不构成安全审计，指引阅读各技能源仓库安装指南
 
 ## 适用场景
 
-- 为 Claude Code 会话查找处理 PDF/Word/表格的技能
-- 按任务类型（调试、测试、工作流）挑选技能
-- 浏览社区维护的 Claude 技能生态目录
+- 为 Claude Code 找一个处理 PDF 表格提取的技能
+- 查找测试驱动开发或系统化调试相关的工作流技能
+- 浏览社区技能生态以决定给工作流接入哪些能力
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 
 > L3: Find a skill for the task at hand. A community directory for
 > L29: Skill names link to their source. Read the install guide there before enabling
-> L32: ### Document & File Processing
+> L30: a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to search.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a66dc9de868d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `edc6ed221cc1` · [字段定义](../../DATASET.md)*

@@ -2,43 +2,44 @@
 
 ⭐ 3,232 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/RainManGO/xingyu-ai-platform) · [官网](https://rainmango.github.io/xingyu-ai-platform/) · 个人维护 · 中文 README
 
-**基于 Vue3+TS+Element-Plus 的中后台管理系统模板**
+**中小企业用自然语言对话开发与部署业务应用的开源平台**
 
-vue3-composition-admin 是一个管理端模板解决方案，基于 vue3、TypeScript 与 element-plus，全部以 composition api 风格编写，基础版本源自 vue-element-admin。功能涵盖用户管理、登录、注销等后台常见模块（README 功能区部分行未展示）。技术栈包括 vue-router-next、vuex-4.0、vue-i18n-next、sass、echarts5；提供 koa2+Faker 的 mock server，可整体启动或前后端分别启动，支持多环境（dev/test/prod）构建命令、eslint 检查与 git pre-commit 自动检测。提供在线 demo 与文档地址，README 中未出现 AI 相关功能描述。
+面向中小企业的自托管 AI 开发底座：提供身份/RBAC/RLS/审计/能力注册表等基座能力，需求方通过自然语言对话生成规约与方案，再按模板与规约约束生成代码，经人工 review、沙箱测试后一键部署并自动注册能力，运行端门户以自然语言定位功能并需确认后执行。全栈 TypeScript，单机 Docker Compose 部署 7 个服务。README 明确标注处于开发中，尚未发布首个可运行版本，快速开始为最终形态口径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 vue3 + composition api + TypeScript 的中后台模板
-- 配套 koa2 + Faker 的独立 mock server 项目
-- 多环境（dev/test/prod）启动与构建脚本
-- eslint 与 gitHooks pre-commit 自动检测
+- 对话→规约→方案→生成代码→review→测试→部署的五段闭环流程
+- 服务端三条硬护栏：未确认方案不生成代码、未通过 review 不进测试、未确认报告不部署
+- 生成器零 LLM：模板 + 规约驱动（generator-core + app-base）
+- 写操作须 5 分钟一次性确认单，门户限流每用户 60s 滑窗
 
 ## 适用场景
 
-- 作为中后台管理系统的项目起点模板
-- 学习 vue3 + TypeScript composition api 实践
-- 前后端分离开发中配合 mock server 联调
+- 中小企业按标准快速开发内部业务应用并一键部署
+- 通过超级门户用自然语言定位和执行已发布的功能
+- 需要数据不出域的自托管 AI 开发环境
 
 ## 场景标签
 
- · 领域:前端开发/管理后台模板
+`代码生成` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L24: > vue3-composition-admin 是一个管理端模板解决方案，它是基于vue3,ts和element-plus，项目都是以composition api风格编写。
-> L75: - vue3 + composition api
+> L5: **面向中小企业的开源 AI 开发底座 + 超级门户智能体：按标准快速开发业务应用，一键部署，发布后由智能体用自然语言精准定位功能。**
+> L13: 一句话：**开源、可自托管、MIT、数据不出域**的 AI 开发底座——身份 / 权限 / RLS / 审计 / 能力注册表 / 部署开箱即用，需求方用自然语言对话 → 方案确认 → 基于基座生成代码 → 人工 review → 
+> L22: |②|AI 对话开发（F17–F24）|对话 → 规约（G1）→ 方案（G2）→ 生成代码 → 人工 review（G3）→ 沙箱测试 → 报告（G4）；生成受基座模板与规约约束，不自由写代码|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `137a1ee6b273` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `181eb994f476` · [字段定义](../../DATASET.md)*

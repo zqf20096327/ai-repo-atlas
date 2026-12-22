@@ -2,15 +2,15 @@
 
 ⭐ 318 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
-**自托管的数据+多智能体 AI 平台：BI、ETL、湖仓、RAG 与审批式 Agent**
+**自托管数据与 AI 代理平台：BI、ETL、湖仓与多代理工作流一体**
 
-在一个自托管平台上整合数据连接、ETL 管道、湖仓（Parquet/DuckDB）、BI 仪表盘、语义层、无代码机器学习和多智能体工作流，数据与应用均部署在用户自有基础设施上，使用自有数据库与对象存储。AI 部分包括带 SQL 展示与自检的 AI 分析师、可画布编排的 Agent 工作流（含人工审批步骤）、Agent Chat 生成文档、RAG 知识库及 AI 调用追踪（模型/token/成本）。面向企业与技术人员，许可证为 Elastic License 2.0，管理员免费、团队成员按席位收费，通过 Docker Compose 或 Kubernetes 部署。
+部署在自有基础设施上的统一数据平台，包含数据连接器（40 个）、ETL 流水线、Parquet 湖仓、BI 仪表盘、语义层、无代码机器学习，以及 AI 分析师与多代理工作流：AI 分析师将问题拆解为步骤、生成并运行 SQL、自查并给出引用，代理工作流在画布上编排代理、路由、循环、工具与人审批准步骤。基于 Supabase/DuckDB/pgvector 构建，经 Docker Compose、Helm 或 Terraform 部署。许可为管理员免费、团队成员按席位授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 分析师规划问题、生成并运行 SQL、自检并对每个数字给出步骤引用
-- 多智能体画布工作流（Agent/路由/循环/工具/审批步骤），可从画布、API 或定时任务运行
-- 40 个数据连接器与湖仓（DuckDB + Parquet + pgvector/Qdrant 检索）
-- 提供 OpenAI 兼容端点网关、MCP 服务器进出及导出到 LangGraph/CrewAI
+- AI 分析师：拆解问题、生成运行 SQL、自查并逐数字引用
+- 多代理工作流画布，支持人审批准步骤与断点恢复
+- OpenAI 兼容端点作为 AI 网关，支持 Ollama/vLLM 自托管模型
+- 40 个数据连接器与 Parquet 湖仓（快照与时间旅行）
 
 ## 适用场景
 
-- 财务月度报表自动生成 PDF 并解释数字变动原因
-- 客服工单由 Agent 分类起草、经人工审批后发送
-- 自助搭建带治理的 BI 仪表盘与语义层指标
-- 在自有基础设施上运行 RAG 知识库与多智能体工作流
+- 财务月度报表生成与差异原因追溯
+- 客服工单自动分类起草，人工批准后发送
+- 自助式 BI 仪表盘与指标语义层管理
+- 数据目录、血缘追踪与 PII 标记
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` `数据分析` · 领域:Agent 开发
+`工作流自动化` `数据分析` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: AgentSwarms — self-hosted agentic AI and data platform: AI agents, multi-agent swarms, RAG, ETL pipelines, a lakehou
 > L51:  AI analyst — plans a question into steps, writes and runs the SQL, checks its own work, and cites a step for every
-> L122: - An **OpenAI-compatible endpoint** at `/api/v1/chat/completions` in front of your agents and models, with scoped 
+> L66:  ML Models — no-code machine learning on your lakehouse tables: predict, forecast, cluster and flag anomalies, watc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `536caf6b30d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a7ed9faad3a6` · [字段定义](../../DATASET.md)*

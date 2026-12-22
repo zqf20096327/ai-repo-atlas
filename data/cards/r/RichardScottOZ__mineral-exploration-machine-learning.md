@@ -2,9 +2,9 @@
 
 ⭐ 362 · 推送 2026-12-21 · [GitHub](https://github.com/RichardScottOZ/mineral-exploration-machine-learning) · 个人维护
 
-**矿物勘探与机器学习资源清单，面向地球科学从业者**
+**矿产勘探与机器学习资源的策展链接清单**
 
-由个人维护的链接聚合页，收录作者在实践中发现有用的矿物勘探与机器学习资源，条目一般附带可用的代码与示例。内容按框架、成矿预测（按全球/大洋洲/美洲/亚洲等地区组织）、地质、岩性、矿物学、钻孔、地层等主题分类，同时覆盖数据分析、转换与可视化类资源。仓库本身不含可运行的产品代码，仅提供论文、数据、教程与仓库链接；部分链接指向作者 fork 的仓库。
+一份由个人维护的资源清单页面，按类别组织矿产勘探与机器学习相关仓库链接：涵盖框架（UNCOVER-ML、TorchGeo、PySpatialML 等）、成矿预测（按大洋洲/美洲/非洲/亚洲等地区分组）、地质制图、岩性识别、矿物学、钻探与地层学等方向；多数条目附带代码仓库、论文、Zenodo 数据或教程链接。条目为外部资源引用，本仓库自身不含可运行代码与安装说明，接受 issue 与 pull request 形式的补充建议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按框架、成矿预测、地质、岩性、矿物学、钻孔、地层等主题组织的链接清单
-- 收录多个地区的成矿预测案例及配套论文与数据（如澳大利亚、加拿大、巴西、中国、印度、非洲等）
-- 条目一般附带可用代码与示例，部分为作者修改过的 fork 仓库
-- 接受通过 discussion、issue 或 pull request 提交补充
+- 按框架、成矿预测、地质、岩性、矿物学、钻探、地层等类别组织的资源清单
+- 成矿预测条目按全球及各大洲区域细分
+- 多数条目附带论文、Zenodo 数据或教程链接
+- 部分链接指向维护者 fork 并修改过的仓库
 
 ## 适用场景
 
-- 查找矿物勘探领域的机器学习代码与示例项目
-- 检索特定地区的成矿预测研究与数据集
-- 为地质/遥感深度学习寻找框架与模型资源
+- 查找矿产勘探相关的机器学习代码与示例
+- 按地区查找成矿预测建模的研究项目
+- 检索地质制图与岩性识别的数据集和论文
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L2: This page lists resources for mineral exploration and machine learning, generally with useful code and examples.
-> L15: # Frameworks
-> L65: # Prospectivity
+> L3: ML and Data Science is a huge field, these are resources I have found useful and/or interesting to me in practice.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `af691ababa66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f5f3fb9789cf` · [字段定义](../../DATASET.md)*

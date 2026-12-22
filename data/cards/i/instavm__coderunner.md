@@ -2,15 +2,15 @@
 
 ⭐ 906 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/instavm/coderunner) · [官网](https://instavm.io) · 组织维护
 
-**本地运行的沙箱 AI 助手，可托管其他 coding agent**
+**本地运行的个人 AI 助手，自带沙盒虚拟机执行任务**
 
-CodeRunner 在用户自己的设备上运行：安装器读取芯片与内存自动选型并下载本地模型（自带 llama.cpp，可选 Ollama），助手在带桌面和 Chrome 的 Linux VM 沙箱内规划、浏览、运行代码，用户可实时观看并接管屏幕；敏感操作需审批，付费/发送/删除类动作不会自动执行。沙箱同时通过带鉴权的 MCP 服务器向 Claude Code、Codex 等外部 agent 提供代码执行与文件搜索工具。本地文件索引覆盖 PDF、笔记、截图等，且不索引密钥与隐藏目录。
+运行在用户自己 Mac/Linux 上的 AI 助手：设置时按芯片与内存自动挑选本地模型，任务在带桌面和 Chrome 的 Linux VM 沙盒中规划、浏览、运行代码，用户可观看并接管桌面。内置文件索引与语义+关键词混合搜索，索引在本机进行。沙盒通过带鉴权的 MCP 服务器对外提供服务，Claude Code、Codex 等客户端可在其中运行代码或调用文件搜索工具。支付、发送等敏感操作需人工批准，可配置网络为仅代理或无网络。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ CodeRunner 在用户自己的设备上运行：安装器读取芯片与内存自
 
 ## 能力要点
 
-- 按硬件自动选择本地模型，可换 Ollama 或自带 Anthropic key 的 Claude
-- Linux VM 沙箱内执行任务，屏幕实时可见且可人工接管
-- MCP 服务器向 Claude Code/Codex 等提供文件搜索与代码执行工具
-- 审批机制：付费、发送、删除、改设置等敏感动作需用户确认
+- 按硬件自动选择本地模型，推理与文件索引默认本地运行
+- Linux VM 沙盒可观看、可接管，支持资源/挂载/网络隔离配置
+- 文件搜索以 MCP 工具形式提供给 Claude Code、Codex、Gemini CLI 等客户端
+- 敏感操作人工批准，密码/2FA/CAPTCHA 不代输
 
 ## 适用场景
 
-- 让助手在本机沙箱里做浏览调研并生成带来源的报告
-- 为 Claude Code/Codex 提供隔离的代码执行与文件检索环境
-- 在本机索引文档、笔记、邮件并做语义+关键词混合检索
+- 让助手在本机沙盒里做网页调研并生成带来源的 PDF 报告
+- 分析本地 CSV 并生成图表
+- 为 Claude Code 等编码代理提供本地文件语义搜索
+- 索引本机文档、笔记、邮件并在 ⌘K 中检索
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: The sandbox also serves your own agents: Claude Code, Codex and others can run code in it over MCP.
-> L44: - You do not need a model runtime. Setup fetches its own `llama.cpp`: on a Mac with a Core ML embedding model, on L
-> L91: Code runs in a Linux VM (Apple `container` on macOS 26, Docker elsewhere) with an authenticated MCP server and a `/
+> L4: # CodeRunner: a private AI assistant with its own sandboxed computer
+> L6: CodeRunner runs on your own computer. It picks a local model that suits your machine, does tasks on its own Linux co
+> L101: **Tasks.** You ask in the app. The assistant plans, browses and runs code on its own computer, a Linux VM with a d
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d009505bd1c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `158c26fa2da9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # hooosberg/WitNote
 
-⭐ 571 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护 · 中文 README
+⭐ 571 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/hooosberg/WitNote) · [官网](https://apps.apple.com/app/id6756833873) · 个人维护
 
-**苹果设备本地优先的 Markdown 笔记编辑器，含离线 AI**
+**Apple 设备本地优先 Markdown 编辑器，内置离线 AI 写作辅助**
 
-面向 iPhone/iPad/Mac 的本地优先 Markdown 编辑器与离线 AI 写作工具：文档以纯 .md/.txt 本地文件或 iCloud 存储，AI 提供三条私有通道——设备端 Apple MLX 离线模型、本地/LAN Ollama、BYOK 云 API。核心编辑与 1942 机械打字机皮肤免费，Pro 为 $9.99 一次性买断并支持家庭共享。本仓库仅保留冻结的 v2.0.1 Electron/TypeScript 旧源码（MIT，可自行构建），v2.1+ 原生 Swift 版本为闭源、经 App Store 分发。
+面向 iPhone/iPad/Mac 的 Markdown 编辑器，文档以纯本地 .md/.txt 文件存储，支持 iCloud 目录。AI 提供三条通道：Apple MLX 端上离线模型、本地/LAN Ollama、自带 API key 的 OpenAI 兼容云接口，用于摘要、翻译、润色与笔记问答。附带 1942 机械打字机皮肤与现代双栏工作区，导出 Desk Shot/PDF/DOCX/HTML。注意：本仓库为冻结的 v2.0.1 Electron 版（MIT），活跃的 v2.1+ Swift 版闭源上架 App Store。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三通道私有 AI：设备端 Apple MLX 离线模型 + 本地/LAN Ollama + BYOK OpenAI 兼容 API
-- 笔记 100% 为本地纯 .md/.txt 文件，无账号与遥测
-- 免费 1942 机械打字机模式，支持导出 Desk Shot/PDF/DOCX/Markdown/HTML
-- 现代工作区含 GFM 实时预览、LaTeX 数学、Book Mode
+- 三通道私有 AI：MLX 端上离线模型 + 本地 Ollama + BYOK 云 API
+- 文档 100% 为本地 .md/.txt 纯文件，无账号与遥测
+- 免费 1942 机械打字机模式，可导出 Desk Shot/PDF/DOCX/Markdown/HTML
+- v2.0.1 开源版提供 macOS/Windows/Linux 预构建安装包
 
 ## 适用场景
 
-- 在 Mac/iPad/iPhone 上离线做摘要、翻译、润色笔记
-- 以纯本地 Markdown 文件管理知识库
-- 连接本地或局域网 Ollama 服务器调用本地模型
+- 在无网络环境下对本地笔记做摘要与翻译
+- 用本地文件夹或 iCloud 管理 Markdown 知识库
+- 通过本地 Ollama 或自备 API key 接入写作辅助
+- 在 iPhone/iPad/Mac 间共享一次购买的编辑器功能
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L47: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
-> L70:  - **On-Device Offline AI (Apple MLX)**: Base app stays **~23 MB**; download compact local LLMs on demand and summa
-> L116: > - **Legacy Open-Source Code (Frozen / Archived)**: The legacy Electron/Vite source code preserved in this reposi
+> L48: **WitNote: Markdown Editor** is a **~23 MB native Swift** local-first Markdown editor and offline AI writing worksp
+> L50: Unlike 300 MB+ Electron apps or subscription-locked cloud note tools, WitNote keeps your documents as **100% plain 
+> L71:  - **On-Device Offline AI (Apple MLX)**: Base app stays **~23 MB**; download compact local LLMs on demand and summa
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ddb0eeba394f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a1943c1e2cdc` · [字段定义](../../DATASET.md)*

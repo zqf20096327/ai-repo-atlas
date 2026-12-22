@@ -2,9 +2,9 @@
 
 ⭐ 233 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/qdrant-dotnet) · 组织维护
 
-**Qdrant 向量数据库的 .NET 官方客户端 SDK**
+**.NET 开发者接入 Qdrant 向量数据库的官方 SDK**
 
-以 NuGet 包 Qdrant.Client 发布的 .NET 客户端库，用于连接 Qdrant 向量数据库：提供高层客户端封装，内部通过低层 gRPC 客户端与 Qdrant 通信，支持 TLS 与 API key 认证配置、创建集合、写入向量点、相似向量检索与条件过滤检索。用法示例分布于 Qdrant 官方文档；针对 .NET Framework 的 gRPC HTTP/2 限制，README 说明需启用 TLS 并引用 System.Net.Http.WinHttpHandler。
+Qdrant 向量数据库的 .NET 客户端库，通过 NuGet 分发。高层客户端内部使用 gRPC 通道与 Qdrant 通信，支持 TLS 与 API key 认证配置，并自动在请求 User-Agent 中添加客户端版本标识。README 展示创建集合、插入向量、相似度搜索与条件过滤搜索的用法示例；.NET Framework 下因 gRPC over HTTP/2 支持受限，需额外配置 WinHttpHandler 与 TLS。具体功能用法需参考 Qdrant 主文档。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 高层客户端内部使用 gRPC 与 Qdrant 通信
-- 支持 TLS 与 API key 认证配置
-- 支持集合创建、向量写入、相似检索与条件过滤
-- 自动在 User-Agent 中添加客户端版本标识
+- 提供高层 QdrantClient，内部基于 gRPC 低层客户端
+- 支持 TLS 证书校验与 API key 认证配置
+- 自动在 User-Agent 添加 qdrant-dotnet 版本标识
+- 支持向量插入、相似度搜索与条件过滤搜索
 
 ## 适用场景
 
-- 在 .NET 应用中接入 Qdrant 向量数据库
-- 构建向量相似度检索与过滤查询
-- 在 .NET Framework 环境配置 TLS 安全连接
+- 在 .NET 应用中存取与检索向量数据
+- 为语义搜索应用构建 Qdrant 客户端接入层
+- 在 .NET Framework 项目中通过 TLS 访问 Qdrant
 
 ## 场景标签
 
- · 领域:数据库/向量检索基础设施
+ · 领域:数据库/向量检索工具
 
 ## 证据(README 行号)
 
 > L1: # Qdrant .NET SDK
 > L28: Internally, the high level client uses a low level gRPC client to interact with Qdrant.
-> L92: await client.CreateCollectionAsync("my_collection",
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `1fa5f1355047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cbc1b6b4282d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 4,296 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kubeflow/pipelines) · [官网](https://www.kubeflow.org/docs/components/pipelines/) · 组织维护
 
-**Kubernetes 上的端到端机器学习工作流编排服务**
+**在 Kubernetes 上编排端到端机器学习工作流的管道服务**
 
-Kubeflow Pipelines 是 Kubeflow 中的 ML 工作流编排服务：用户用 Python SDK 构建可复用的端到端 ML 流水线，服务提供端到端编排、实验管理与组件复用。执行基于 Argo Emissary executor，独立于 Kubernetes 容器运行时；依赖 Argo Workflows 4.x 与 MySQL v8。可作为 Kubeflow Platform 一部分安装，也可作为独立服务部署。维护方为 Kubeflow 社区，有双周社区会议与贡献指南。
+Kubeflow Pipelines 是 Kubeflow 项目中的 ML 工作流编排服务：用户用 Python SDK 构建可复用的端到端 ML 工作流，服务提供端到端编排、实验管理与组件/管道复用三类目标能力。管道执行使用 Argo Emissary 执行器，独立于 Kubernetes 容器运行时；依赖 MySQL v8 与 Argo Workflows 4.x。可作为 Kubeflow Platform 一部分安装，也可独立部署，另提供 Python SDK 与 API 文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kubeflow Pipelines 是 Kubeflow 中的 ML 工作流编排服务：用户用 Pyth
 
 ## 能力要点
 
-- 用 Python SDK 构建可复用端到端 ML 流水线
-- 端到端编排、实验管理与组件复用
-- 基于 Argo Emissary executor，独立于容器运行时
+- 端到端 ML 管道编排、实验管理与组件复用
+- 基于 Python SDK 构建可复用管道
+- 使用 Argo Emissary 执行器，独立于容器运行时
 - 支持随 Kubeflow Platform 安装或独立部署
 
 ## 适用场景
 
-- 在 Kubernetes 上编排端到端机器学习训练流程
-- 管理多组实验并复用已有流水线组件
-- 搭建 MLOps CI/CD 流程
+- 在 Kubernetes 集群上编排和管理 ML 训练工作流
+- 管理多组实验并复用已有管道组件
+- 为 ML 工作流搭建 CI/CD 流程
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `dd5e393d5344` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f31cc930f06e` · [字段定义](../../DATASET.md)*

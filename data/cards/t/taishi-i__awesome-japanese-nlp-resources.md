@@ -1,10 +1,10 @@
 # taishi-i/awesome-japanese-nlp-resources
 
-⭐ 1,041 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护 · 中文 README
+⭐ 1,041 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/taishi-i/awesome-japanese-nlp-resources) · [官网](https://awesome-japanese-nlp.org) · 个人维护
 
-**日语 NLP 资源策展清单：库、模型、词典与数据集**
+**日语 NLP 资源清单：Python 库、LLM、词典与语料集**
 
-收录日语自然语言处理资源的清单：包含 919 个 GitHub 仓库、707 个 Hugging Face 模型与数据集、176 个同时支持日语的多语种资源，按形态分析、句法分析、字符转换、预处理、分句等任务分类，附下载量与 star 数据表。提供 Claude Code 与 Codex 插件，内置 1,450+ 条资源数据集，支持搜索、发现替代工具、对比与调研四个技能，按查询语言自动选择应答语种。另有网站按任务、热度与更新时间浏览资源。
+策展型清单，收录 922 个 GitHub 仓库、749 个 Hugging Face 模型与数据集、176 个多语资源，按形态分析、句法解析、字符转换、预处理、分句等任务组织，并附下载量与 star 数据表。提供 Claude Code 与 Codex 插件，内置四个技能（search/discover/compare/research），基于捆绑的 1,450+ 条资源数据集检索与对比；技能按查询语言自动选择回复语言。另有 awesome-japanese-nlp.org 网站按任务、热度与更新时间浏览资源。
 
 ## 筛选速览
 
@@ -15,21 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录 919 个 GitHub 仓库与 707 个 Hugging Face 模型/数据集
-- 按形态分析、句法分析、转换、预处理等任务分类组织
-- 提供 Claude Code / Codex 插件与 search/discover/compare/research 四个技能
-- 多语言 README（英/日/繁中/简中）与 CC0 许可
+- 收录 922 个 GitHub 仓库与 749 个 Hugging Face 模型/数据集
+- Claude Code 与 Codex 插件内置 search/discover/compare/research 四个技能
+- 按任务类别组织并附下载量、star、最近提交数据表
+- 配套网站按任务、热度与新鲜度浏览资源
 
 ## 适用场景
 
-- 为日语文本处理项目查找合适的分词或句法分析库
-- 在 Claude Code 中直接检索日语 NLP 资源与替代工具
-- 为日语 LLM 训练寻找语料与数据集
+- 查找日语形态分析、句法解析等任务的 Python 库
+- 为日语 LLM 训练检索词典与语料数据集
+- 在 Claude Code 中检索并对比日语 NLP 工具
+- 寻找某工具的替代品或清单未收录的贡献候选
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: A curated list of resources dedicated to Python libraries, llms, dictionaries, and corpora of NLP for Japanese
-> L34: ## Claude Code & Codex Plugin
-> L36: Search, discover, and track Japanese NLP resources directly from Claude Code or Codex using the `awesome-japanese-n
+> L12: - Listed information on 922 GitHub repositories
+> L54: |`/awesome-japanese-nlp-resources:search <query>`|Search the bundled 1,450+ resource dataset|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `545102b70f02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9df6340e761c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 180 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cocoyes/zhizhi-agent-runtime) · [官网](https://deepyou.top) · 个人维护 · 中文 README
 
-**给 Go 开发者的智能体运行时框架：模型+工具编排执行**
+**给 Go 开发者的 Agent 运行时：接入模型与工具完成任务**
 
-以 Go 库形式分发的智能体运行时：开发者接入模型端点、把业务函数注册为工具，运行时负责工具调度、预算控制、审批检查点与执行证据。支持对话流式输出、ReAct 工具循环、带依赖图的多步规划与失败重规划、MCP 服务器接入、本地 Skill 目录按需加载，以及经 Docker 一次性容器执行已批准的 Python 脚本。要求 Go 1.25+ 与支持工具调用的模型；Docker 仅 Skill 脚本执行需要。
+基于 Go 的 AI Agent 运行时框架：开发者接入 OpenAI 兼容的模型端点或实现 model.Model 接口，将类型化 Go 函数注册为工具，由运行时管理工具执行、预算限制、审批检查点与执行证据。支持 ReAct 工具循环、Plan-and-Execute 依赖图调度、条件重规划、MCP 服务器接入、本地 Skill 按需加载，以及在一次性 Docker 容器中执行审批后的 Python 脚本。通过 go get 作为库引入 Go 服务使用，工具调用需模型支持 function calling，Docker 仅在 Skill 脚本执行时需要。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 复杂模式构建依赖图，独立步骤并行执行并可在预算内重规划
-- 按能力选择 MCP 服务器，Skill 指令按需加载而非全量注入
-- WithBudget 限制步数/模型调用/工具调用/超时，含副作用声明与审批恢复
-- 响应附带 Evidence/Actions/执行统计，支持 JSONL 与 OpenTelemetry 观测
+- 类型化 Go 函数自动反射为工具 schema，参数与结果运行时校验
+- 复杂模式构建依赖图，独立步骤并行执行，预算内条件重规划
+- MCP 服务器懒加载连接与能力选择，本地 Skill 目录按需索引加载
+- 预算控制（步数/模型调用/工具调用/超时）与审批检查点恢复
 
 ## 适用场景
 
-- 在 Go 服务中构建带工具调用的对话助手
-- 编排带依赖关系的多步任务自动化流程
-- 接入多个 MCP 服务器并按能力选择工具
-- 在受控容器中运行经审批的 Skill 脚本
+- 在 Go 服务中构建对话助手与流式输出应用
+- 用 Plan-and-Execute 编排多步骤业务自动化流程
+- 接入 MCP 服务器并按需加载本地 Skill 扩展能力
+- 在受控 Docker 容器中运行审批过的 Skill Python 脚本
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: Zhizhi (知枝) is a Go runtime for building AI Agents. Connect a model, register your business functions as tools, and
-> L13: Use it inside a Go service, assistant, or automation application. You supply the model and business integrations; Z
+> L26: Requires **Go 1.25+** and a model endpoint. The built-in adapter supports OpenAI-compatible Chat Completions; you c
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `26d667a5c295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7c233befd6cd` · [字段定义](../../DATASET.md)*

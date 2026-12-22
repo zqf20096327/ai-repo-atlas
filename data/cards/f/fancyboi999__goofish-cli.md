@@ -2,9 +2,9 @@
 
 ⭐ 601 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fancyboi999/goofish-cli) · 个人维护 · 中文 README
 
-**给闲鱼卖家与 AI Agent 的自动化 CLI，MCP 一行接入**
+**闲鱼自动化 CLI：17 个命令并以 MCP/Skill 接入 AI Agent**
 
-将闲鱼核心运营能力封装为 17 个结构化命令，覆盖发布、下架、查询、图片上传、会话收发、搜索等链路；同一命令注册表同时向 CLI、MCP server、Claude Skills 三种入口输出。内置账号级限流与 RGV587 风控熔断护栏，输出支持 json/yaml/table/md/csv 多格式。通过 uvx 一行注册为 MCP tool 接入 Claude Code / Cursor，v0.3 起内置 5 个 skill 安装到 ~/.claude/skills/。仅限用户自有账号使用，不提供绕过验证码等能力。
+把闲鱼（Xianyu/Goofish）的运营操作封装成 17 个结构化 CLI 命令，覆盖商品发布/下架/查询、图片上传、类目识别、默认地址、IM 收发与会话列表。同一份命令注册表以四种入口输出：人类 CLI、MCP server（uvx 一行接入 Claude Code/Cursor 等）、5 个内置 Claude Skills、OpenClaw bundle。内置风控护栏（发布 1 次/分钟、媒体 9 次/分钟限流与 RGV587 自动熔断），输出支持 json/yaml/table/md/csv 多格式。搜索与商品视图走 Playwright + 系统 Chrome 浏览器路径。仅限用户自有账号使用，不提供绕过风控能力。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 17 个命令覆盖发布/下架/查询/图片/IM 链路，同一 registry 输出 CLI/MCP/Skill 三入口
-- WebSocket 长连实时 IM，三类事件 JSONL 输出并自动重连
-- 内置账号限流（经营 1 次/分钟、媒体 9 次/分钟）与 RGV587 自动熔断
-- 5 个内置 Claude Skills，含议价、风控扫描、店铺诊断知识库
+- 17 个命令覆盖发布、下架、查询、图片、IM 收发等闲鱼核心链路
+- 同一 registry 输出 CLI / MCP / Claude Skill / OpenClaw bundle 四种入口
+- WebSocket 长连实时 IM，三类事件 JSONL 分类输出并自动重连
+- 内置账号业务桶限流与 RGV587 自动熔断风控护栏
 
 ## 适用场景
 
-- 用 AI Agent 帮我自动回复买家消息和议价
-- 命令行批量发布、下架、更新在售商品图片
-- 让 Claude 读取会话列表并诊断店铺流量下滑
+- 用 Claude Code 等客户端对话式管理我的闲鱼商品和回复买家消息
+- 给自有闲鱼账号做商品批量发布、下架和图片更新
+- 监听闲鱼 IM 消息流并对接自动化处理
+- 分析店铺曝光下滑原因并获取修复建议清单
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`浏览器自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: `goofish-cli` 把闲鱼（Xianyu/Goofish）的核心运营能力抽成一套结构化命令，
 > L22: - 🤖 **AI Agent（Claude Code / Cursor / Codex）**：`uvx goofish-cli` → 自动注册成 MCP tool
-> L47: - ⚡ **一次定义，三种入口**：CLI / MCP / Skill 共享同一 registry
+> L42: - 🔐 **17 个命令覆盖核心链路**：发布、下架、查询、图片上传、AI 类目识别、默认地址、IM 收发 + 会话列表、skills 安装
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `00be4e506d54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `74d2914df66d` · [字段定义](../../DATASET.md)*

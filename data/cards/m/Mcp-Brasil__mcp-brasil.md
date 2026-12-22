@@ -2,9 +2,9 @@
 
 ⭐ 1,905 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mcp-Brasil/mcp-brasil) · 组织维护
 
-**将 AI agent 接入 70 个巴西公共 API 的 MCP 服务器**
+**把 AI Agent 接入 70 个巴西公共 API 的 MCP 服务器**
 
-基于 FastMCP 的 MCP 服务器，将 MCP 客户端（Claude、GPT、Copilot 等）连接到巴西政府与公共机构的 API 和数据源，覆盖经济、立法、透明度、司法、选举、环境、卫生、教育、公共安全、公共采购等领域。提供 69 个功能模块、521 个 tools、126 个 resources 与 97 个 prompts；大型数据集下载至本地 DuckDB 后以 SQL 查询；BM25 检索按问题只展示相关 tools；部分功能需免费 API key，4 个功能需 Anthropic key；自 0.15.0 起要求 Python 3.11+，4 个功能因数据源下线而停用。
+一个 MCP 服务器，将 Claude、GPT、Copilot 等 MCP 客户端连接到巴西政府与公共机构的 API 与数据集，覆盖经济、立法、透明度、司法、选举、环境、卫生、教育、公共安全、政府采购、航空与能源等领域，提供 522 个 tools、126 个 resources、97 个 prompts。大型数据集下载到本地 DuckDB 后用 SQL 查询；默认用 BM25 按问题筛选相关 tools；4 个 feature 需要 API key，15 个本地数据集按环境变量按需加载；Python 3.11+，stdio 或 HTTP 传输。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 521 个 tools 覆盖 69 个巴西公共数据源，含经济/立法/司法/选举/卫生等
-- 大型数据集下载到本地 DuckDB 并以 SQL 应答（TSE、ANP、INEP、ANAC 等）
-- BM25 检索按问题筛选展示相关 tools，支持多查询并行批处理
-- 支持 stdio 与 HTTP 两种传输方式，4 个数据源因官方下线而停用
+- 522 个 tools 覆盖 69 个数据源 feature（经济/立法/司法/选举/环境等）
+- 大型数据集下载至本地 DuckDB 后以 SQL 响应
+- BM25 搜索按问题只向客户端展示相关 tools
+- 提供 Claude Desktop/Code、VS Code、Cursor 等 MCP 客户端配置示例
 
 ## 适用场景
 
-- 让 Claude Desktop 等客户端用自然语言查询巴西政府支出与合同数据
-- 分析 2014-2024 年选举候选人与竞选资金数据
-- 查询央行 Selic/IPCA 等宏观经济时间序列并对比分析
-- 查询司法诉讼、公共卫生机构与疫苗接种数据
+- 用自然语言查询巴西立法、政府采购与透明度数据
+- 把 TSE 选举数据下载到本地 DuckDB 做离线分析
+- 在 Claude Desktop 中查询央行 Selic/IPCA 时间序列
+- 跨数据源对比各州卫生支出等公共数据
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L9: O mcp-brasil liga agentes de IA (Claude, GPT, Copilot e outros clientes MCP) a APIs e bases do governo brasileiro: e
-> L15: - Expõe 521 tools em 69 features. A lista completa está em Fontes de dados.
-> L17: - `planejar_consulta` monta um plano que combina várias APIs, por exemplo gastos de um deputado com as votações e p
+> L15: - Expõe 522 tools em 69 features. A lista completa está em Fontes de dados.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6bccf70dc76a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bef96dad7c58` · [字段定义](../../DATASET.md)*

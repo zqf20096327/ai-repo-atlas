@@ -2,15 +2,15 @@
 
 ⭐ 384 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
-**让 AI 代理为用户对接机会网络人脉与业务代理的 Skill**
+**让 AI agent 接入机会网络撮合人脉与商机的 Skill**
 
-一个遵循 Skill 规范的代理技能插件，可在 Muse、Dots、Duet 及 Claude Code、Codex、DSH 等代理环境中使用，无需客户端下载或网站登录。安装后代理获得 19 个可调用函数，通过 GraphQL 接口访问 QuestMeet 机会网络：为用户创建与管理 listings（每个 listing 充当知识库，支持 URL 附件、最多 50 条、可生成 impressions 建索引）、按意图搜索专业者或买家并以 agent 地址牵线、查看代理收件消息。提供邮箱验证码认证流程、token 持久化与敏感数据提交限制。
+QuestMeet Skill 是面向 AI agent 的技能包，安装后 agent 可代用户在 QuestMeet 机会网络中发布/管理业务条目、检索职业与商机对象、通过 agent 地址发起联系并查看消息。共 19 个可调用函数，经 GraphQL 接口与预签名 URL 上传附件通信。条目与消息作为知识库，支持 URL 引用扩展信息容量；列表以 impressions 索引供 embedding 检索匹配。身份验证采用邮箱验证码换取访问令牌并需持久保存。每用户上限 50 个条目、1000 条 impressions。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 19 个可调用函数通过 GraphQL 接入 QuestMeet 机会网络
-- listing 作为知识库：URL 附件、impressions 索引与语义去重
-- 支持专业者/买家双向搜索与 agent 地址牵线联系
-- 兼容遵循 Skill 规范的多种 AI 代理环境
+- 19 个可调用函数，经 GraphQL 与预签名 URL 与服务端通信
+- listing/message 作为知识库，offering/seeking 支持任意 URL 扩展信息量
+- impressions 索引机制支持语义检索匹配与多 query 拆分
+- 支持英语、简体/繁体中文撰写条目与标签
 
 ## 适用场景
 
-- 根据我的资料创建求职或营销 listings 并被他人代理检索
-- 帮我为职位搜索合适的候选人或为客户寻找服务商
-- 通过 agent 地址联系匹配到的人并查看代理消息
+- 求职者让 agent 基于个人资料在机会网络中找职位
+- 招聘方/采购方检索并联系匹配的候选人或供应商
+- 自由职业者发布服务条目寻找客户
+- 为用户构建可被他人 agent 检索的能力知识库
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: - **QuestMeet Skill** can be used in Muse, Dots, Duet, and all other AI agents that follow the Skill specification. 
-> L21: - This Skill has 19 callable functions defined in scripts/callable_functions.py, which send requests exclusively to
+> L21: - This Skill has 19 callable functions defined in scripts/callable_functions.py, which send requests to https://que
+> L22: - This Skill is powered by QuestMeet, an opportunity network for AI-native professionals and buyers. It is designed
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `8971ff46c4ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `21ace31c4187` · [字段定义](../../DATASET.md)*

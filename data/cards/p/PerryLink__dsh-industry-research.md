@@ -1,10 +1,10 @@
 # PerryLink/dsh-industry-research
 
-⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 个人维护 · 中文 README
+⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-industry-research) · [官网](https://www.npmjs.com/package/dsh-industry-research) · 组织维护 · 中文 README
 
-**面向 DeepSeek Harness 的行业/公司研究领域包插件**
+**DeepSeek Harness 的行业与公司研究领域包插件**
 
-面向 DeepSeek Harness 的社区领域包，提供四个工作区工具（industry_map 产业链图、industry_track 政策/要闻跟踪、company_scan 公司速览卡、industry_report 可核查报告）与两个方法论技能。核心机制是证据链约束：带值指标必须附 sourceRef 与日期，缺口以显式槽位声明，产物落盘 versions.jsonl 账本并做 SHA-256 哈希校验。仅使用公开源，不接交易、不预测价格、不使用付费或需登录数据源。以 dsh plugin 命令安装，支持 npm 与 git 钉 commit 两种通道。
+面向 DeepSeek Harness 的社区研究领域包，提供 5 个工作区工具（industry_source/industry_map/industry_track/company_scan/industry_report）与两套中英双语方法论技能，将行业研究拆为登记来源、构建产业链图、跟踪政策要闻、扫描公司生成卡片、组装报告的流水线。核心机制是可审计的证据链：带值指标必须绑定 sourceRef，来源记 SHA-256 哈希，落盘经 versions.jsonl 版本账本校验，缺口显式保留槽位。仅读公开来源，声明不构成投资建议，不解析 PDF。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四个工具+两个方法论技能，拆解为可回放的研究流水线
-- 每个数值必须带 sourceRef 与日期，缺口显式声明而非编造
-- versions.jsonl 版本账本逐份 SHA-256 校验，不一致即失败
-- 支持中/英双语技能与报告样板，npm 与 DSH Desktop 市场安装
+- 5 个工具：来源登记、产业链建图、政策/要闻跟踪、公司扫描、可核查报告
+- 每个带值指标必须绑定 sourceRef，来源带 SHA-256，versions.jsonl 记录版本哈希
+- 双出海口：挂载 ctx.researchReport 时封存，缺席时 builtin-fallback 降级并如实标注
+- 支持离线模式、来源白/黑名单与批量并行公司扫描
 
 ## 适用场景
 
-- 用自然语言研究某行业的规模、增速与集中度
-- 跟踪公开源政策与行业要闻并留存快照证据
-- 扫描公司数据文件生成带来源的速览卡
-- 组装可复核、每条 claim 可溯源的研究报告
+- 为某个行业构建带上游/中游/下游节点与来源引用的产业链结构图
+- 持续跟踪公开政策与行业要闻并合并进版本化时间线
+- 批量扫描公司资料生成研究速览卡并组装可核查报告
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`工作流自动化` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: 面向 DeepSeek Harness 的行业/公司研究领域包：四个工作区工具 + 两个方法论技能，只读公开源，只做研究支持。
-> L44: `dsh-industry-research` 把行业研究拆成一条可回放的流水线：先建产业链结构图，再跟踪公开源政策与要闻，然后扫描公司出速览卡，最后组装成可核查报告。每个带值的指标必须带 `sourceRef`，每个缺口是显式槽
-> L95: - **`industry_track`** —— 经官方 `ctx.web` 缝隙跟踪公开源政策/要闻：按主题检索、显式 `urls`、RSS/Atom `feeds`、来源主机白/黑名单、`since` 过滤、预算内快照抓取（
+> L11: 面向 DeepSeek Harness 的行业与公司研究领域包：提供 5 个工作区工具、2 套中英双语方法论技能与追加式版本账本 `versions.jsonl`。任何带值的指标都必须绑定已登记的 `sourceRef`，无值槽位
+> L29: `dsh-industry-research` 把行业研究拆成一条可回放的流水线：先登记来源并构建产业链结构图，再跟踪公开源政策与要闻，然后扫描公司生成速览卡，最后组装成可核查报告。每个带值的指标必须带 `sourceRef`，每
+> L210: |Harness|DeepSeek Harness `>=0.2.2-0 <0.4.0-0`（最近核验 `dsh-v0.3.0-rc.4`，2026-12-18）|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9d5958368a35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `70d4e54ea15d` · [字段定义](../../DATASET.md)*

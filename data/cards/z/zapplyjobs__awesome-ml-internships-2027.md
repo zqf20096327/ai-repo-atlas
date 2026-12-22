@@ -2,9 +2,9 @@
 
 ⭐ 479 · 推送 2026-12-21 · [GitHub](https://github.com/zapplyjobs/awesome-ml-internships-2027) · [官网](https://softwarejobs.dev/?ref=gh-awesome-ml-internships) · 组织维护
 
-**面向学生的 AI/ML/数据科学实习职位清单，持续更新**
+**面向学生的 AI/ML/数据科学实习岗位实时清单**
 
-以清单形式收录 2027 年 AI、机器学习与数据科学方向的实习职位，条目包含公司、职位、地点、发布时间与是否提供签证担保，并附申请链接；列表由 Zapply 任务管道每 10 分钟刷新，仅展示两周内的新职位。除清单外，README 同时推广 Zapply 网站与 Chrome 自动填写求职插件、Discord 与 LinkedIn 社群。清单按 AI/ML 工程、数据科学与分析等分类组织。
+由 Zapply 职位管道驱动的 AI、机器学习与数据科学实习岗位聚合清单，每 10 分钟更新，按 ML/AI 工程、数据科学与分析等类别以表格列出公司、职位、地点、发布时间与是否提供签证担保，附申请链接；仓库同时推广 Zapply 网站、Chrome 自动填写扩展、求职追踪功能及其 Discord/LinkedIn 社区。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按类别组织的学生向 AI/ML 实习职位表（公司、地点、签证担保、申请链接）
-- 列表由 Zapply 任务管道刷新，README 标注每 10 分钟更新
-- 附带 Zapply 求职网站与 Chrome 申请自动填写扩展的推广信息
+- 实时更新的实习岗位表格（公司/职位/地点/发布时间/签证担保）
+- 岗位按 ML/AI 工程与数据科学等类别组织，标注 2 周内的新岗位
+- 附 Zapply 网站与自动填写申请的 Chrome 扩展入口
+- 提供 Discord 与 LinkedIn 社区链接
 
 ## 适用场景
 
-- 查找 2027 年美国 AI/ML 方向的暑期实习职位
+- 查找 2027 年 AI/机器学习方向的暑期或春季实习
 - 筛选提供签证担保的实习岗位
-- 关注两周内新发布的机器学习实习机会
+- 跟踪 Meta、Waymo、NVIDIA 等公司的最新实习 openings
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d6063ed99510` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f9e484b75960` · [字段定义](../../DATASET.md)*

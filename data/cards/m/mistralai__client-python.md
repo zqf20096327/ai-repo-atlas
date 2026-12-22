@@ -2,9 +2,9 @@
 
 ⭐ 785 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mistralai/client-python) · 组织维护
 
-**为开发者提供的 Mistral AI 平台官方 Python SDK**
+**Mistral AI 平台的官方 Python SDK**
 
-Mistral AI 平台的官方 Python 客户端库，封装 Chat Completion、Embeddings、Agents、音频（语音/转录）、Batch、Conversations、库与检索索引等 API 操作。支持 uv/pip/poetry 安装，提供同步与异步调用方式，可通过可选 extras（agents、voice-agents、gcp）扩展功能。使用前需配置 Mistral API Key 或服务账号令牌。面向需要在 Python 中接入 Mistral AI 服务的开发者。
+面向 Mistral AI 平台的 Python 客户端库，封装 Chat Completion、Embeddings、Agents、音频（语音/转录）、批处理、对话管理、连接器与检索索引等 API 资源。需配置 Mistral API Key（支持环境变量、服务账号令牌、按请求头等多种凭证解析顺序），提供同步与异步两种调用方式。通过 uv/pip/poetry 安装，agents 与 voice-agents 功能需额外 extra 依赖，并要求 Python 3.10+。另提供 Azure AI 与 Google Cloud 部署场景的接入用法。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Mistral AI 平台的官方 Python 客户端库，封装 Chat Completion、Embedd
 
 ## 能力要点
 
-- 覆盖 Chat/Embeddings/Agents/Audio/Batch/Conversations 等平台的 API 操作
-- 提供同步与异步两种调用方式
-- 支持 uv/pip/poetry 安装及 uvx 脚本运行
-- 支持 Azure AI 与 Google Cloud 部署场景的专用客户端
+- 封装 Mistral 平台的 Chat/Embeddings/Agents/Audio/Batch/Conversations/Connectors 等 API 资源
+- 支持同步与异步调用，以及流式输出
+- 多凭证解析顺序：请求头、api_key 参数、服务账号令牌文件、环境变量
+- 提供 Azure AI 与 Google Cloud Vertex AI 场景的专用客户端
 
 ## 适用场景
 
 - 在 Python 应用中调用 Mistral 的聊天补全与嵌入 API
-- 构建基于 Agents 与会话（Conversations）的应用
-- 调用语音转录与语音合成接口
-- 在 Azure AI 或 Google Cloud 上接入部署的 Mistral 服务
+- 构建使用 Mistral Agents 与语音代理的应用
+- 在 Azure AI 或 Google Cloud 上调用部署的 Mistral 模型
+- 批量任务、对话管理与文档库等平台功能的程序化操作
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/客户端 SDK
 
 ## 证据(README 行号)
 
 > L1: # Mistral Python Client
 > L31: Mistral AI API: Our Chat Completion and Embeddings APIs specification. Create your account on La Plateforme to get 
+> L42: The SDK can be installed with *uv*, *pip*, or *poetry* package managers.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `04a3f9c0e6e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `134b0232ae8b` · [字段定义](../../DATASET.md)*

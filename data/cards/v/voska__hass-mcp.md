@@ -2,9 +2,9 @@
 
 ⭐ 353 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/voska/hass-mcp) · 个人维护
 
-**让 Claude 等 LLM 通过 MCP 查询和控制 Home Assistant 的服务器**
+**让 Claude 等 LLM 通过 MCP 查询与控制 Home Assistant**
 
-一个 Model Context Protocol 服务器，将 Home Assistant 实例暴露给 Claude Desktop、Cursor、Claude Code 等 MCP 客户端，提供约 30 个工具：读取实体状态、控制设备、管理自动化、查看执行 trace 与错误日志、查询历史与统计、实时编辑 Lovelace 仪表盘。支持 stdio 与流式 HTTP 两种传输，Docker 与 uvx 两种运行方式，可通过环境变量禁用部分工具以适配小型本地模型。前提是拥有带长期访问令牌的 Home Assistant 实例。
+一个 Model Context Protocol 服务器，将 Home Assistant 实例暴露给 Claude Desktop、Claude Code、Cursor 等 MCP 客户端，提供 20 余个工具：读取实体状态、控制设备、搜索实体、查看自动化配置与执行轨迹、查询历史与统计、读取错误日志、调用任意 HA 服务、重启 HA，以及通过 WebSocket API 实时编辑 Lovelace 仪表盘。支持 stdio 与 streamable HTTP 两种传输方式，可用环境变量禁用指定工具以实现只读模式。运行需要 Home Assistant 长期访问令牌，Docker 或 Python 3.13+ 与 uv。HTTP 模式无内置鉴权，README 要求置于反向代理或 VPN 之后。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 约 30 个 MCP 工具：实体查询/控制、自动化管理与 trace 检查、历史与统计查询
-- 支持 stdio 与流式 HTTP 传输，无状态模式可水平扩展
-- 通过 WebSocket API 实时编辑 Lovelace 仪表盘，改动即时生效并自动备份
-- HASS_MCP_DISABLED_TOOLS 可禁用工具以缩减 token 或只读运行
+- 提供实体查询/控制、自动化调试、历史与统计、日志过滤等 20 余个 MCP 工具
+- 支持 stdio 与 streamable HTTP 传输，兼容 Docker 与 uvx 部署
+- Lovelace 仪表盘实时编辑，保存即推送到已打开的浏览器
+- HASS_MCP_DISABLED_TOOLS 可按名禁用工具实现只读或精简上下文
 
 ## 适用场景
 
-- 用自然语言让 Claude 查询和控制家中设备
-- 让 AI 帮忙排查自动化脚本不触发的原因
-- 通过对话查看传感器历史数据和能耗统计
-- 在 Claude 里直接编辑 Home Assistant 仪表盘卡片
+- 用自然语言查询和控制家里的灯光、传感器等设备
+- 让 AI 帮忙排查自动化不触发或集成报错的问题
+- 为多个客户端共享部署一个 HTTP 模式的 MCP 服务器
+- 以只读模式把家庭状态接入本地小模型
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:智能家居/LLM 工具集成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dca6931498bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fa7d86d259e9` · [字段定义](../../DATASET.md)*

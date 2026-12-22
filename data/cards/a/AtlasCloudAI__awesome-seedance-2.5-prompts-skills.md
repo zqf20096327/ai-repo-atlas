@@ -1,36 +1,35 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 301 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
+⭐ 301 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 2.5 视频提示词库（150 条）+ 可安装的提示词优化 Agent Skill**
+**Seedance 2.5 视频提示词库+可安装的提示词优化/视频生成 Agent Skill**
 
-包含两部分：一是按 33 个类别策展的 150 条 Seedance 视频生成提示词，每条保留来源、作者与可用预览视频；二是可安装的 Agent Skill，将创意简报改写为生产可用提示词、按需生成 Seedream 5.0 Pro 分镜图并自动质检，再经 Atlas Cloud 通道提交生成、轮询任务至完成。提供模型无关的 Universal Video Prompt Skill，可将同一规范编译到可调用的视频模型并在降级时逐项报告。需 Atlas Cloud API key 才能执行生成。
+包含两部分：一是 150 条按 33 类组织的 Seedance 视频生成提示词库，保留类别、来源、作者、参考输入与预览视频等溯源信息；二是可安装的 Seedance 2.5 Skill，将创意简报或已有提示词转为生产级提示词、按需生成 Seedream 5.0 Pro 分镜、经 Atlas Cloud 通道提交视频生成并轮询审查结果。配套 Universal Video Prompt Skill 支持跨模型提示词规格。视频默认经 Seedance 2.0 执行，模型可用性需运行时验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 150 条提示词按 33 类组织，50 条带预览视频并保留来源与作者信息
-- Agent Skill 流程：提示词优化→分镜规划与质检→提交生成→结果复查
-- Universal Video Prompt Skill 支持跨模型复用同一提示词规范并报告降级
-- 任务每 2 秒轮询同一 prediction ID，避免重复付费生成
+- 150 条提示词、33 个类别、50 个真实预览视频，保留来源与作者溯源
+- 可安装 Agent Skill：提示词改写、分镜规划与自动质量审查、提交生成并轮询
+- Universal Video Prompt Skill 提供模型无关的提示词规格，跨模型编译并报告降级
+- 支持 npx skills 命令安装，工作流层与执行适配层分离
 
 ## 适用场景
 
-- 查找带真实预览的 Seedance 视频提示词参考
-- 把一段创意简报改写成结构化的视频生成提示词
-- 多镜头视频的分镜规划与自动质量检查
-- 同一简报在多个视频模型间切换复用
+- 查找和复用带真实预览的 Seedance 视频提示词
+- 让 Agent Skill 把创意简报改写为生产级视频提示词并直接生成视频
+- 同一简报需要在多个视频模型间切换或对比时使用跨模型提示词规格
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # 🎬 Awesome Seedance 2.5 Prompts + Seedance 2.5 Skill
-> L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
-> L138: |Total Prompts|**150**|
+> L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
+> L58: - **Improve prompts:** turn an idea, an existing prompt, or reference assets into a clearer production-ready Seedan
+> L60: - **Generate and review video:** use the best available Seedance model, submit through the selected Atlas Cloud cha
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9d9cf46c94df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `efc7a4a90a6d` · [字段定义](../../DATASET.md)*

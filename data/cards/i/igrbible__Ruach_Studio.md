@@ -1,10 +1,10 @@
 # igrbible/Ruach_Studio
 
-⭐ 173 · C++ · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 组织维护
+⭐ 173 · C++ · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/igrbible/Ruach_Studio) · [官网](https://ruachstudio.art) · 个人维护
 
-**本地运行的 AI 音乐生成与制作工作台：从歌词到歌曲、封面、视频**
+**本地运行的 AI 音乐生成工作站：作词作曲演唱渲染一站式**
 
-围绕 YuE2 开源歌曲模型构建的本地音乐工作站：八个功能房间覆盖写词（Writer）、作曲与演唱（Musician）、后期（Refiner 含约 30 个节点与 DAW）、封面（Artist）、MV（Videographer）、朗读（Narrator）、作品管理与 LoRA 训练。模型经 yue2.cpp 在本地 NVIDIA GPU 上运行，先以 ABC 记谱再合成，可编辑乐谱、分段改写、双种子复现。需自有 GPU（全功能 24 GB 显存）、Linux 与 30 GB 以上磁盘，不支持免费云端 GPU。
+围绕开源歌曲模型 YuE2（含自研微调 YuE2-RS-FTW-4.6B）构建的本地音乐生成套件，在自有 NVIDIA GPU 上从风格与歌词生成完整歌曲（最长八分钟），并先输出可编辑的 ABC 乐谱。八个功能间覆盖词作、作曲、精修（30+ 节点与 DAW）、封面生成、MV 视频生成、多语言旁白、LoRA 训练与作品管理，数据不出本地。要求自有 Linux/其他系统 beta 机器与 24GB 显存，安装占 30.4–33.7 GB 磁盘。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 先写 ABC 乐谱再合成，支持 piano roll 编辑、导入 MIDI/自写和弦
-- Refiner 含分轨、去嗡声、响度重制、声转 MIDI 与 DAW，可导出 REAPER 工程
-- Narrator 基于 Drama 3 以 12 种语言朗读，支持语音克隆与重音词典
-- 提供 OpenAPI 3.1 接口与 MCP 服务器（Claude Code/Claude Desktop）
+- 乐谱先行（ABC/MIDI 可编辑）再合成演唱，支持段替换与续写
+- Refiner 提供三十余个处理节点与内置 DAW，可导出 REAPER/DAWproject
+- LoRA 训练自定义歌曲风格，支持多卡；C2PA 内容凭证写入每次下载
+- 提供 OpenAPI 3.1 接口与 MCP server，支持 Claude Code 等 MCP 客户端
 
 ## 适用场景
 
-- 在我自己的 GPU 上写歌词并生成完整歌曲
-- 给生成的歌曲做分轨、修嗡声、响度母带并导出到 DAW
-- 用自己的歌曲训练 LoRA 适配器定制唱法
-- 从文字生成封面图和配乐 MV
+- 在自己 GPU 上写词生曲，保留歌曲与模型数据本地化
+- 为生成的歌曲做分轨、母带与乐谱编辑混音
+- 用自己的乐器录音训练 LoRA 教模型演唱
+- 为歌曲生成封面与 MV 视频
 
 ## 场景标签
 
-`图像生成` `语音合成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L3: **Ruach Studio — a free, open-source, local AI music generator (an open alternative to SUNO), powered by YuE2-RS-FTW
 > L17: **Songs from words, on your own machine.** A full studio around **YuE2**, the open song model: write the style and 
 > L22: > - **Eight rooms on one page**: the Musician makes the song, the Writer writes it, the Refiner finishes it, the Ar
-> L65: > | **what you need** | **an NVIDIA GPU (24 GB for everything at full precision), Linux (Windows 11 and a Mac with 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `844643abc587` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c37e156edca5` · [字段定义](../../DATASET.md)*

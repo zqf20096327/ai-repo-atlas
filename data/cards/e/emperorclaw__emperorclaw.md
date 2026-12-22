@@ -2,9 +2,9 @@
 
 ⭐ 488 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
 
-**给 AI agent 团队提供自托管控制面：任务、审批、预算与 MCP**
+**自托管 AI agent 团队控制平面：任务、审批、预算与 MCP**
 
-面向运行多个 AI agent 的团队的自托管控制面：以 PostgreSQL + Docker Compose 部署，提供 agent 组织架构、任务看板、人工审批门、按 agent 的月度预算与成本追踪、按公司/客户/项目/agent 四级作用域的知识库（Company Brain），并在 /mcp 内置 MCP 服务器供外部 AI 工具读写。配套原生 iPhone 与 Apple Watch 应用（iOS 17+），无 Android 应用。许可证为 FSL-1.1-Apache-2.0，两年后转为 Apache 2.0。
+面向运行 AI agent 团队的企业，提供自托管（PostgreSQL + Docker）控制平面：组织架构图、任务看板、人工审批门、按 agent 月度预算与成本追踪、作用域化的公司知识（Company Brain），并内置符合规范的 MCP 服务器（OAuth 2.1 + PKCE），供 Claude Code、Codex 等 MCP 客户端查询。附带 iPhone 与 Apple Watch 应用，无 Android 版。许可证为 FSL-1.1-Apache-2.0，两年后转为 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器（/mcp），支持 OAuth 2.1 + PKCE 或作用域令牌接入
-- 知识笔记按公司/客户/项目/单 agent 作用域过滤，服务端强制读取隔离
-- 按 agent 的月度预算（80% 告警、到限暂停）与多维度成本追踪、CSV 导出
-- 提供 5 个团队模板、9 个角色模板与 3 个公司模板的一步式初始化
+- 内置 MCP 服务器（/mcp），外部 AI 可按作用域查询公司数据
+- 按 agent 预算与多维成本追踪（运行/模型/项目/客户），CSV 导出
+- 服务器端强制的成员与客户隔离（access scope）
+- 五个团队模板与九个角色模板一键创建 agent 与聊天
 
 ## 适用场景
 
-- 在一台 VPS 或家用服务器上管理多个 agent 的任务、审批与组织架构
-- 给不同客户或承包商分配只能看到各自客户的 agent 与数据
-- 按 agent 设定预算上限并追踪 token 花费
-- 让 Claude Desktop/Codex 等外部 MCP 客户端查询公司知识与任务
+- 在自有服务器上管理多个 AI agent 组成的工作团队
+- 按客户隔离 agent 工作内容并限制成员可见范围
+- 为每个 agent 设置月度预算与审批策略控制支出
 
 ## 场景标签
 
-`多智能体` `知识库管理` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L24: One agent is a tool. Five agents doing sales, support, research and content are a team, and a team needs an org cha
-> L53: EmperorClaw runs a spec-compliant **MCP server at `/mcp`**. Claude Code, Codex, Claude Desktop and any other MCP cl
-> L95: |**MCP**|Built-in server at `/mcp`: OAuth 2.1 + PKCE or a scoped token; reads and writes inside the scope.|
+> L3:  The control center for companies that run on AI agents.
+> L27: One agent is a tool. Five agents doing sales, support, research and content are a team, and a team needs an org cha
+> L56: EmperorClaw runs a spec-compliant **MCP server at `/mcp`**. Claude Code, Codex, Claude Desktop and any other MCP cl
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `76bbe478defb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f998e699e176` · [字段定义](../../DATASET.md)*

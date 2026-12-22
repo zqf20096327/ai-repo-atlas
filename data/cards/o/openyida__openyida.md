@@ -2,9 +2,9 @@
 
 ⭐ 238 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
 
-**给开发者用 AI 编码代理创建宜搭应用的 CLI 桥接工具**
+**连接 AI 编码 agent 与宜搭的 CLI，对话式构建低代码应用**
 
-OpenYida 是连接 AI 编码工具与阿里宜搭（Yida）平台的 CLI，为代理提供稳定命令集来创建应用、表单、审批流、React 自定义页面、报表与集成连接器，并生成源码、编译发布页面、诊断环境问题。构建产物仍是原生宜搭应用，可在宜搭中继续编辑并沿用企业安全控制。通过 npm 安装，要求 Node.js ≥18，支持 Codex、Claude Code、Cursor、QwenWork 等宿主环境，登录采用钉钉 OAuth 或设备码流程。
+OpenYida 为 AI 编码工具提供一个稳定的 openyida/yida CLI，使 agent 能创建宜搭应用、表单、审批流、React 自定义页面、报表与集成连接器，并完成 schema 检查、编译、发布与环境诊断。产物是原生宜搭应用，可继续在宜搭平台编辑并沿用企业安全控制。安装需 Node.js >=18，通过 npm 全局安装并支持自动更新；登录采用钉钉 OAuth 令牌模式，另有 --device 离线授权与 QwenWork 沙箱身份复用路径。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ OpenYida 是连接 AI 编码工具与阿里宜搭（Yida）平台的 CLI，为�
 
 ## 能力要点
 
-- 向 AI 编码代理暴露 openyida CLI，覆盖应用/表单/流程/页面/集成创建与发布
-- React 自定义页面生成、lint、编译与发布，产物保留为原生宜搭应用
-- OAuth 令牌与设备码两种登录模式，支持钉钉与 QwenWork 组织
-- Fast 与 Plan 两种构建模式，Plan 生成可审阅提案并在改动前备份
+- 为 9 种 AI 编码工具提供统一的 openyida CLI 能力
+- 覆盖应用、表单、流程、自定义页面、数据与集成连接器的创建与管理
+- OAuth 令牌登录、设备码授权与 QwenWork 沙箱身份三种认证路径
+- 已装 Codex 时 postinstall 自动导入本地插件，@宜搭 上下文注入
 
 ## 适用场景
 
-- 通过对话让编码代理创建 CRM 等宜搭应用与审批流
-- 改进已有宜搭应用外观并保留业务逻辑、改动前备份
-- 在 QwenWork 云环境中用代理交付并发布宜搭页面
+- 让 coding agent 从自然语言描述生成完整的宜搭 CRM/审批应用
+- 在保留企业安全控制的前提下用对话式工作流交付低代码应用
+- 用 agent 改进现有宜搭应用的外观与页面，改动前自动备份
+- 把钉钉数字员工接入宜搭审批流做初审与材料补齐跟进
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f3b675671323` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e2a32063c19a` · [字段定义](../../DATASET.md)*

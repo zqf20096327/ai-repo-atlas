@@ -2,9 +2,9 @@
 
 ⭐ 262 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 审批请求提供第二模型自动裁决的插件**
+**给 DeepSeek Harness 用户加第二模型审批复核插件**
 
-面向 DeepSeek Harness 的社区审批插件：当动作越过沙箱边界时，由只读审查子代理（工具面限 read/glob/grep）读取工作区证据与脱敏参数，返回结构化裁决 {decision, reason, riskLevel}，默认失败关闭；拒绝理由会注入工具结果反馈给调用模型，全部决策可从会话日志（approval/asked→autoReview/verdict→approval/decided）重建。附带 YAML 驱动的代理评估引擎 dsh-eval（轨迹/prompt/压测断言、CI 退出码）与独立 stdio MCP 服务器（无模型的确定性拒绝+缓存重放路径）。宿主缺 preset 注册能力时降级为无工具审查并以 degraded:true 标注。
+面向 DeepSeek Harness 的社区审批插件：当工具调用越过沙箱边界并命中 ai 策略时，只读审查子代理（或本地 Phocinae 决策模型）读取工作区证据与脱敏参数，返回带理由的结构化 allow/deny 裁决。超时/崩溃按 fallbackPolicy 默认失败关闭，全链路写入会话日志可回放。通过 dsh plugin 安装，需宿主 >=0.3.0-rc.4、Node >=24.9.0，声明自身为建议性策略而非安全内核。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 只读审查子代理返回结构化裁决，审查器崩溃/超时/schema 不匹配均走 fallbackPolicy 失败关闭
-- 完整仅日志审计链，每次决策可从会话日志重建；含拒绝熔断器与一次性 /auto-review approve 覆盖
-- 附带 dsh-eval 代理评估引擎（六类断言族、CI 门禁）与独立 NDJSON MCP 服务器
-- DSH Desktop 内置市场可添加来源安装；Web GUI 提供会话头部 AI Review 审查面板
+- 只读审查子代理返回结构化裁决 {decision, reason, riskLevel}
+- 失败关闭：超时/崩溃/畸形输出默认 rejected 收口
+- 全链路审计事件可从会话日志完整回放
+- 可选本地 Phocinae 后端无需 API key，支持 36 个配置键
 
 ## 适用场景
 
-- 让第二模型自动审批代理的 bash/write 等越界操作，无人在环时兜底拦截危险命令
-- 用 dsh-eval 在 CI 中对 DSH 代理做回归门禁与轨迹断言
-- 通过 MCP 服务器向 Claude Desktop 等外部客户端提供确定性的规则裁决路径
-- 审计代理会话中的自动审批决策链
+- 让第二模型复核 agent 的 bash/write 等越界操作
+- 需要可审计的自动化审批决策链
+- 不想每次手动确认低风险工具调用的开发者
 
 ## 场景标签
 
- · 领域:开发者工具/Agent 安全
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: 面向 DeepSeek Harness 的第二模型 AI 审批插件：当动作越过沙箱边界，一个只读审查子代理读取证据并返回带理由的裁决，默认失败关闭。0.2.1+ 宿主开箱注册随包只读 Agent Preset；宿主不具备 pres
-> L214: ## dsh-eval —— 代理评估引擎
-> L262: ## MCP 服务器（独立进程）
+> L11: 面向 DeepSeek Harness 的第二模型 AI 审批插件：当动作越过沙箱边界，一个只读审查子代理（或本地 Phocinae 决策模型）读取证据并返回带理由的裁决，默认失败关闭。在 `>=0.3.0-rc.4` 宿主上开箱
+> L92: 1. **官方接缝** —— 只认领解析为 `ai` 策略的请求，其余一律经 `next()` 委派，人类审批链永不短路。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `55223dffb381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c5230f1aa8d9` · [字段定义](../../DATASET.md)*

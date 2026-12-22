@@ -2,9 +2,9 @@
 
 ⭐ 302 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openclaw/Tachikoma) · [官网](http://tachikoma.build) · 组织维护
 
-**Swift SDK：用一套类型安全接口接入多家托管与本地 AI 模型**
+**Swift 开发者的统一 AI 模型接入 SDK**
 
-面向 Swift 应用的 AI 提供方接入包，提供生成与流式文本、视觉、工具调用及实时语音/agent 工作流能力。通过 Swift Package Manager 安装，要求 Swift 6.2，声明 macOS 14、iOS 17 等部署目标。内置 OpenAI、Anthropic、Gemini、xAI、Ollama、LM Studio 等模型目录，支持自定义 OpenAI/Anthropic 兼容端点，按 Core/Agent/Audio/MCP 拆分可选模块，凭据可从环境变量或 TKAuthManager 读取。
+Tachikoma 是一个 Swift 包，为托管与本地 AI 提供商提供类型化、并发安全的统一接口，支持文本生成与流式输出、视觉、工具调用以及实时语音和 agent 工作流。内置 OpenAI、Anthropic、Gemini 等提供商目录，也接受自定义 OpenAI/Anthropic 兼容端点。包按 Core、Agent、Audio、MCP 分为可选模块，按需链接。要求 Swift 6.2，通过 Swift Package Manager 安装，Apple 各平台有部署目标，Linux 由 CI 覆盖。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- provider-neutral 的统一 Swift 接口，支持生成、流式、视觉与工具调用
-- 内置多家托管与本地提供方目录，并接受 OpenAI/Anthropic 兼容自定义端点
-- 模块化产品：Core、Agent、Audio（转录/语音/实时）、MCP 集成
-- 凭据支持环境变量与 TKAuthManager 存储档案两种方式
+- 一个类型化并发安全接口覆盖多个托管与本地提供商
+- 工具调用执行并回喂结果，支持 maxSteps 多步循环
+- 可选模块：Agent 会话、音频转写/合成、MCP 集成
+- 支持自定义 OpenAI 兼容与 Anthropic 兼容端点
 
 ## 适用场景
 
-- 为 Swift 应用接入多家模型而不写各提供方专属客户端
-- 构建带工具调用的 agent 对话流程
-- 在应用中接入转录与实时语音能力
-- 通过 Ollama/LM Studio 使用本地模型
+- 在 Swift 应用中接入多家模型提供商而不写各自客户端
+- 构建带工具调用的 agent 工作流
+- 开发实时语音或转写功能
+- 通过 LM Studio/Ollama 使用本地模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:AI 应用开发基础设施
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `85fb33f4bdd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ff413a51fd93` · [字段定义](../../DATASET.md)*

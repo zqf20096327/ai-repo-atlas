@@ -2,9 +2,9 @@
 
 ⭐ 1,543 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
-**把 Google AI Studio 网页转成 OpenAI/Anthropic/Gemini 兼容 API 的代理服务**
+**把 Google AI Studio 网页转成 OpenAI/Anthropic/Gemini 兼容 API 的反代服务**
 
-基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build 通道）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容接口，供 Claude Code、Codex 等 Agent 客户端及 Cherry Studio 等前端接入。关键机制：多账户按权益轮询、双 WAA 后端（默认进程内 SpiderMonkey，可选 Camoufox）生成官方 proof、反指纹固定。提供 Web 管理页与 Windows/macOS/Linux 桌面版；源码构建需 Go、Node.js 与 C/C++ 编译器及预编译静态库。
+基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build 通道）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容 API，供 Claude Code、Codex 等 Agent 客户端和各类客户端接入。通过多账户轮询实现高并发，支持函数调用、流式响应、TTS、图片与视频生成、Deep Research 等；WAA proof 由进程内 SpiderMonkey 或 Camoufox 生成，运行时无需下载浏览器（默认后端）。提供网页管理界面、桌面版、Docker 镜像与在线更新。Build 通道存在上游停用与账户风控风险提示。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四套 API 协议：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户高并发：识别 Free/Pro/Ultra/Plus 权益并轮询或优先复用
-- Camoufox 与 SpiderMonkey 双 WAA 后端，默认运行时不启动浏览器
-- 支持函数调用、Google 搜索工具、TTS、图片/视频生成与 Live WebSocket
+- 四套协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
+- 多账户轮询高并发，识别 Free/Pro/Ultra/Plus 权益
+- 支持函数调用、Google 搜索工具、TTS、Nano Banana 图片与 Gemini Omni 视频生成
+- 网页管理界面与 Windows/macOS/Linux 桌面版，支持一键在线更新
 
 ## 适用场景
 
-- 让只支持 OpenAI 接口的客户端调用 AI Studio 中的 Gemini 模型
-- 为 Claude Code、Codex 等 Agent 客户端提供本地 API 端点
-- 管理多个 Google 账户的用量与请求日志
+- 把 AI Studio 账户作为 Base URL 接入 Claude Code、Codex 等 Agent 客户端
+- 在 Cherry Studio 等客户端里用 OpenAI 兼容接口调用 Gemini 模型
+- 管理多个 Google 账户的请求额度与用量统计
+- 调用 TTS、图片生成与 Deep Research 等生成接口
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3a3206610881` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3223b75ee66d` · [字段定义](../../DATASET.md)*

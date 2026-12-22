@@ -2,9 +2,9 @@
 
 ⭐ 746 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
 
-**为 AI 编码助手统一装配项目知识、技能与规则的 CLI harness**
+**为 AI 编码助手装配项目级技能、知识与规则的工具**
 
-rsc-harness 是一个 npm CLI，围绕用户已有的 AI 编码助手（Claude Code、Codex 等 19 个目标）装配项目级 harness：本地 02-DOCS/ 知识库、01-TOOLS/ 工具连接约定、273 个可选技能的按需渐进加载，以及 provider 特定 hooks 与工作规则。安装流程先读取项目证据、生成带 SHA-256 id 的安装计划，用户确认后才写入；支持 Answer/FTD/ASDD 三种工作车道与团队协作约定（main 保护、agent 工作区隔离）。hooks 强制执行仅限 Claude Code，其余助手以技能与记忆形式承载。
+通过 npm 安装的 CLI，为已有编码助手（如 Claude Code、Codex 等 19 个目标）装配项目级 harness：读取项目内证据、询问目标后生成安装计划，用户接受前不写入任何内容。组件包括 273 个技能的渐进式加载、`02-DOCS/` 项目知识库（可作 Obsidian vault，兼容 Open Knowledge Format）、`01-TOOLS/` 工具连接约定与 provider 专属 hooks；可选接入自托管的 rsc-brain MCP 知识服务器做多仓库/多人共享。所有内容保存在项目本地，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ rsc-harness 是一个 npm CLI，围绕用户已有的 AI 编码助手（Claude C
 
 ## 能力要点
 
-- 计划先行：onboard 生成可审查的组件清单（Selected/Deferred/Excluded），确认后才写入
-- 273 个技能单一存储 + 各助手 symlink 复用，按需渐进加载
-- 三种工作车道（只读 Answer、FTD、ASDD）由 agent 每轮显式声明
-- Claude Code hooks 拒绝 main 提交、危险命令确认与强制特性文档
+- 先审阅后安装：计划含 selected/deferred/excluded 处置与理由，变更时返回 RSC_PLAN_CHANGED 且不写入
+- 273 个可用技能，渐进式加载，各助手通过 symlink 共享 `.rsc/skills/` 基底
+- `02-DOCS/` 项目知识随代码版本化，可连接 rsc-brain 服务器同步团队知识
+- 支持 19 个助手目标，非交互式 onboarding 支持 --accept-plan 参数
 
 ## 适用场景
 
-- 让多个 AI 助手共享同一份项目知识与工作规则
-- 为项目按证据挑选并安装所需技能，避免手工堆砌提示词
-- 多人多会话协作时约束 agent 的分支与提交行为
+- 为新项目一站式配置编码助手的知识、技能与工作规则
+- 团队希望项目决策与证据沉淀在仓库内并随 PR 走评审
+- 跨多个仓库共享个人或团队约定时接入自托管知识服务器
+- 只想给现有 rsc 项目安装单个技能而非整套工作流
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ rsc-harness 是一个 npm CLI，围绕用户已有的 AI 编码助手（Claude C
 ## 证据(README 行号)
 
 > L13: Keep your project knowledge, skills and working rules together across the assistants you already use.
-> L91: You keep your editor, model and existing project. rsc supplies the harness around them. Provider
-> L196: The unit of installation is **one skill**: install `fastapi` without ever pulling `go`. Two faces
+> L38: |**rsc** (this repo)|The harness: skills and working methods for your assistants, plus each project's knowledge in 
+> L93: |**Skills**|A selection from 273 available skills, loaded progressively when relevant.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `5a48795ccc9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `336a7a8dd601` · [字段定义](../../DATASET.md)*

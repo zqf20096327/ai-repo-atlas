@@ -1,10 +1,10 @@
 # myccarl/ai-shortVideo-pipeline
 
-⭐ 847 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 个人维护 · 中文 README
+⭐ 847 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · 组织维护 · 中文 README
 
-**给内容创作者的端到端 AI 短视频生产流水线**
+**输入一个选题，端到端生成可发布短视频的自托管流水线**
 
-以 FastAPI 编排 + Spring Boot 网关构成的短视频生成系统：输入一个主题，经创意、视觉、音频、后期等七层流水线产出可发布视频，支持角色一致性、逐镜头审核与重生成、按租户计费与月度限额、多客户工作区隔离。默认使用 Kling 视频/图像模型，可配置多家聚合后端并按序回退；内置 CLIP 图文一致性门控与音画同步自动修复。部署依赖 Docker Compose、PostgreSQL、Redis、MinIO，可接飞书机器人。
+七层流水线（选题→创意→视觉→音频→后期→分发→优化），用 FastAPI 编排加 Spring Boot 网关实现多模型故障转移、熔断、按租户计量与跨语言 trace 观测。质量侧含 prompt 锚定保持人物一致性、CLIP 图文一致性门控、音画同步四级自动修复；默认走 Kling 4.0 Flash 视频与 Image 4.0 关键帧，图像/视频后端可按配置切换并按序回退。带逐镜头审核重生成、多客户工作区与预算限制，Docker Compose 一键启动。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 七层解耦流水线：选题→创意→视觉→音频→后期→分发→优化
-- Java 网关多模型故障转移与熔断（Resilience4j），按租户计量计费
-- CLIP 图文一致性门控 + 四级音画同步自动修复策略
-- 可插拔图像/视频后端按配置切换并带有序回退
+- 七层可独立替换的流水线架构（L1-L7）
+- Java 网关多模型故障转移 + Resilience4j 熔断 + AOP 计量
+- CLIP 图文一致性门控与音画同步自动修复
+- 逐镜头审核重生成、每笔模型费用可追溯
 
 ## 适用场景
 
-- 一个主题自动生成可发布的带货短视频
-- 品牌吉祥物/固定角色贯穿多镜头的视频制作
-- 自托管环境按客户隔离并控制视频生成预算
-- 对同一分镜做视频模型 A/B 对比选型
+- 自托管批量生产带货短视频（产品图+卖点→9:16 成片）
+- 按客户隔离的多工作区视频代运营
+- 固定角色/品牌形象贯穿多个镜头的系列内容
+- 接入发布后数据反哺选题与结构库
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  An open-source AI short-video factory: one topic in, a publish-ready video out
-> L118: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
-> L119: - **Multi-model failover + circuit breaker**: Java gateway aggregates DeepSeek / Qwen / GLM with Resilience4j prot
-> L126: - **Pluggable visual backends**: choose the image and video model by config (`VISUAL_IMAGE_PROVIDER` / `VISUAL_VID
+> L119: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
+> L127: - **Pluggable visual backends**: choose the image and video model by config (`VISUAL_IMAGE_PROVIDER` / `VISUAL_VID
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6a6837cb95ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `02834901b69f` · [字段定义](../../DATASET.md)*

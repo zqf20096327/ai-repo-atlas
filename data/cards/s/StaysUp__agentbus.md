@@ -2,9 +2,9 @@
 
 ⭐ 787 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**为开发者统一代理多种编码 Agent 并记录每次模型调用与成本的中间件**
+**编码代理的跨厂商中间件：统一网关记录每次模型调用与费用**
 
-以 Go 编写的跨厂商中间件，运行用户已有的编码 Agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型），位于 Agent 与模型厂商之间并记录每一步。提供跨 Agent 协作（会话内互相提问/派任务）、Direct/Copy/Sandbox 三种目录隔离模式、Review 与 Apply 审查写回机制，所有会话、调用与密钥保留在本机数据目录。安装需 macOS 或 Linux 且已有 claude/codex/agy/opencode 之一；暂不支持 Windows。
+用 Go 编写的本地网关，运行在用户已有的编码代理（Claude Code、Codex、Antigravity、OpenCode 或 OpenRouter 模型）与模型厂商之间。核心机制：代理间可互相委派任务并回传结果到同一会话；Direct/Copy/Sandbox 三种隔离模式控制代理对文件夹的写权限，改动须经 Review/Apply 才落盘；本地数据文件夹保存全部会话、模型调用记录与密钥。提供浏览器 Cockpit 与 OpenAPI 接口。需 macOS 或 Linux，Windows 暂不支持。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨厂商 Agent 互调：Claude 可向 Codex 请求回答、任务或审查，结果回到同一会话
-- 记录每次模型调用的完整内容与成本
-- Direct/Copy/Sandbox 三模式隔离目录写入，改动经 Review/Apply 才落到代码
-- cockpit 通过统一 API 暴露全部功能，Agent 自身可作为工具调用
+- 代理间互相提问、委派任务与检查工作，调用关系实时可视
+- 每次模型调用的完整请求/响应与费用记录
+- Copy/Sandbox 模式：代码改动须经 Apply 才写入原目录
+- 全部数据与会话留在本地机器
 
 ## 适用场景
 
-- 让多个厂商的编码 Agent 在同一会话中协作与互相审查
-- 审计团队/个人使用各编码 Agent 的每次模型调用与开销
-- 以 Copy/Sandbox 模式让多个 Agent 并行改代码而不直接污染原目录
+- 让 Claude 与 Codex 在同一会话中协作完成编码任务
+- 审计团队编码代理的模型开销与调用明细
+- 限制代理写权限，代码变更经审查后再应用
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f6b74212b2eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f1ebe92b1a09` · [字段定义](../../DATASET.md)*

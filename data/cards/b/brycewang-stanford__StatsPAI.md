@@ -2,44 +2,44 @@
 
 ⭐ 398 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
-**供研究者与 AI agent 共用的因果推断/计量经济学 Python 工具包**
+**面向实证研究者的 agent-native 计量经济学与因果推断 Python 工具包**
 
-面向实证研究者的 Python 工具包：一个 `import statspai as sp` 覆盖回归、DiD、IV、断点回归、合成控制、双重机器学习等日常 Stata/R 工作流。人机共用同一 API，每个函数带机器可读 schema，并内置 MCP server 供 agent 直接调用。核心机制是研究协议（protocol）：估计前把分析设计写入文件、分步审批、可验证重跑一致性。限制：部分估计量仅有 API 稳定保证，无数值对齐声明，需查 validation_status。
+StatsPAI 是 Stanford REAP 团队维护、发表于 JOSS 的 Python 工具包，覆盖回归、DiD、IV、断点回归、合成控制与双重机器学习等 Stata/R 常规流程。人与 AI agent 调用同一套函数：每个函数提供机器可读 schema，并捆绑 statspai-mcp 服务器供 MCP 客户端调用。研究协议机制将分析设计先写入文本文件并记录每步估计，支持人工审批与 verify 复核。提供 Stata/R 对照表、29 个估计量与 Stata 18 的数值一致性与 validation_status 分级标注。支持 Python 3.10–3.13。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 研究协议机制：预先声明分析、审批节点、verify 命令核验记录完整性与可复现性
-- 内置 statspai-mcp server，暴露估计器给 MCP 客户端；每个函数有机器可读 schema
-- 提供 Stata/R 风格 API 与 sp.stata()/sp.from_stata() 命令翻译，29 个估计量标准误对标 Stata 18（1e-6 预算）
-- 自带 15 个离线数据集，另按 SHA-256 校验拉取 5 个真实数据集
+- 每个公开函数注册机器可读 schema，捆绑 statspai-mcp 服务器
+- study protocol：估计前将设计写入文本文件，支持审批与 verify 可复核
+- 与 Stata/R 的数值对照及 validation_status 证据分级
+- 内置 15 个离线数据集，5 个真实数据集按 SHA-256 校验后缓存
 
 ## 适用场景
 
-- 让 coding agent 跑实证分析，同时用协议文件核查它做过的每一步
-- 从 Stata/R 迁移到 Python 做因果推断，沿用熟悉的命令风格
-- 经济学论文的稳健性检验与发表表格生成（LaTeX/docx 导出）
+- 用 Python 复现 Stata/R 的计量分析流程
+- 让 AI agent 执行实证分析并人工核验其估计过程
+- 从 Stata/R 迁移到 Python 的新项目选择对照工具
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`数据分析` `Agent 框架` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: StatsPAI is an agent-native Python toolkit for empirical researchers. One `import statspai
 > L29: machine-readable schema, and the bundled MCP server lets an agent call it
-> L118: StatsPAI is not a promise that every Stata/R command is bit-for-bit identical.
+> L96:  `sp.function_schema()`), and the bundled `statspai-mcp` server exposes the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e1c64bcc82ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9c683246a179` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,477 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chunkhound/chunkhound) · [官网](https://chunkhound.ai) · 组织维护
 
-**本地优先的代码库研究引擎：为 AI agent 提供带引用的代码理解**
+**为编码 agent 提供本地代码语义索引与引用式研究**
 
-将当前代码、git 历史、渲染网页与 PDF 文档接入同一个本地索引引擎，通过 CLI 或 MCP 向 AI agent 返回带引用的研究结论。核心机制：Tree-sitter 结构化索引 + 精确（regex）与语义检索组合 + 引用式综合回答，数据库本地存储（DuckDB）。regex 搜索无需任何 API key；语义搜索需嵌入提供方；深度研究需 LLM 与支持重排的嵌入提供方。以 uv 安装，MIT 许可，无平台许可或按席收费。
+本地运行的代码检索与研究工具：用 Tree-sitter 构建随工作树自动更新的持久索引，结合正则、符号感知与语义检索，通过 deep-research 管线生成追问并综合带引用的答案。索引与研究在本机执行，代码不外传；可从代码、Git 历史、网页与文档取证。支持 Python/JS/TS/Java/Go/Rust/C/C++ 等语言。正则搜索无需任何 API key；语义检索需 embedding 提供方，深度研究另需 LLM 提供方。以 CLI 提供，uv tool install 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一个引擎覆盖当前代码、git 历史与外部网页/PDF 证据
-- regex 搜索零 API key 即可运行，可选本地嵌入/LLM 实现零代码外发
-- 通过 MCP over stdio/HTTP 向外部 agent 暴露同一研究引擎
-- Tree-sitter 支持 Python/JS/TS/Java/Go/Rust/C++ 等多语言索引
+- 自动更新的本地持久索引，正则搜索无需 API key
+- deep-research 管线生成追问并输出带引用的综合答案
+- Git 历史研究支持 last-N/hash/tag/branch/range 查询
+- MCP server 形式接入编辑器与 agent（主题标签声明）
 
 ## 适用场景
 
-- 编辑前让 agent 先对大型仓库做有出处的架构调研
-- 总结大型 PR 或 release 的行为变化供评审
-- 本地或安全敏感环境下做代码语义检索与缺陷溯源
+- 让编码 agent 在改动前自行调研仓库并获得引用证据
+- 理解大型 PR 或 release 的行为变更以辅助评审
+- 在安全敏感环境中做全本地化的代码检索
+- 在大型单体仓库中追踪跨模块调用路径
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L21:  Connect code, git history, rendered web pages, and technical documents through one local-first engine that returns
-> L69: Use ChunkHound directly from the CLI or expose the same local research engine to higher-level AI agents through MCP
-> L141: Index once, ask a real architecture question, and get a grounded answer with citations. Regex search works without
+> L21:  Ask the questions that matter. ChunkHound helps your agents find answers across code, project history, web pages, 
+> L47: Coding agents are good at reasoning over context. They are not good at finding it across a changing repository. Chu
+> L141: uv tool install chunkhound
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9a66c588720e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `32d69dc9195c` · [字段定义](../../DATASET.md)*

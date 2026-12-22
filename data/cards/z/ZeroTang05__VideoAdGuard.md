@@ -2,9 +2,9 @@
 
 ⭐ 855 · TypeScript · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ZeroTang05/VideoAdGuard) · [官网](https://vag.xiaobaozi.cn) · 个人维护 · 中文 README
 
-**B 站用户的 AI 文案与 AI 评论识别浏览器扩展**
+**B 站 AI 内容检测浏览器插件：标注 AI 文案并屏蔽 AI 评论**
 
-面向 Bilibili 的浏览器扩展，结合视频标题、简介与字幕分析文案的 AI 生成倾向并展示评分与人工标注；支持从 B 站评论菜单一键折叠疑似 AI 评论，标注与屏蔽先在本机生效、后台同步至共享后端复核。需配置大语言模型 API 才能执行检测，支持 OpenAI/Anthropic 兼容接口与本地模型；无字幕视频可选用 Groq Whisper 转录音频。提供 Edge/Chrome/Firefox 商店安装，也可从源码构建。
+面向 Bilibili 的浏览器扩展（Edge/Chrome/Firefox 商店可装），结合标题、简介、字幕分析视频文案的 AI 感评分并展示人工标注；从评论区菜单一键折叠疑似 AI 评论，标记结果经服务端向 B 站核对后进入共享屏蔽名单。需配置 LLM API 才能检测，支持 OpenAI/Anthropic 兼容接口及 Ollama、LM Studio、vLLM 等本地后端；无字幕视频可选用 Groq Whisper 转录音频。密钥本地加密存储，可从源码自行构建并自建共享后端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 视频 AI 文案评分与人工标注，在视频卡片与播放页展示
-- 疑似 AI 评论一键折叠与社区共享屏蔽（含广告号/诈骗引流分类）
-- 模型接口自由：OpenAI/Anthropic 兼容及本地 Ollama、LM Studio、vLLM
-- 无字幕视频可选用 Groq Whisper 音频转录
+- 视频 AI 感评分三档配色展示与人工标注、云端共享缓存
+- 评论区一键折叠疑似 AI 评论，服务端复核后发布共享名单
+- 支持 OpenAI/Anthropic 兼容接口与 Ollama、LM Studio、vLLM 等本地模型
+- 白名单豁免机制与各检测模块独立开关
 
 ## 适用场景
 
-- 识别 B 站视频里疑似 AI 生成的标题、简介与文案
-- 折叠屏蔽评论区疑似 AI 生成或广告引流的评论
-- 使用本地模型在本机处理字幕与音频做检测
+- 浏览 B 站时识别视频文案是否为 AI 生成
+- 折叠并共享屏蔽疑似 AI 生成的评论
+- 用本地模型处理字幕音频、避免数据上传
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L33: > VideoAIGuard 是一款面向 B 站的 AI 内容检测浏览器扩展。它支持结合视频字幕与音频分析视频文案的 AI 生成倾向、在视频卡片与播放页展示评分和人工标注，并提供疑似 AI 评论的一键折叠与社区共享屏蔽功能。
-> L113: 插件需要配置大语言模型 API 才能执行视频 AI 文案检测。模型能力会影响检测准确度，建议使用支持长文本理解的模型。
+> L52: - **模型选择自由**：支持 OpenAI 兼容、Anthropic 兼容、System One 和自定义 Fetch 接口，也支持本地 Ollama、LM Studio、vLLM 等模型。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `1f0c1155a272` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2873807c4f58` · [字段定义](../../DATASET.md)*

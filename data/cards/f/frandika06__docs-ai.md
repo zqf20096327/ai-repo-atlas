@@ -1,10 +1,10 @@
 # frandika06/docs-ai
 
-⭐ 235 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护 · 中文 README
+⭐ 235 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护
 
-**给 AI 编码代理的可即插即用 AGENTS.md 规则集**
+**给 AI 编码 agent 的即用型 AGENTS.md 规则手册**
 
-docs-ai 是一套以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules/ 文件夹到项目根目录后，供 Claude Code、Codex、Cursor 等可读取 AGENTS.md 的编码代理遵循；各代理自有入口文件（CLAUDE.md、.cursor/rules 等）通过一行指针指向 AGENTS.md。规则覆盖 git 分支与提交、OWASP 与 ISO 27001 安全基线、UUID 数据模型、先规划后编码与测试后完成等约束，代理将文档写入独立输出目录且不可修改规则本件。提供 9 种使用场景与示例项目，支持英语与印尼语。
+一份以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules/ 文件夹到项目根目录后，被 Claude Code、Codex、Cursor、Gemini CLI 等支持读取 AGENTS.md 的编码 agent 加载执行。规则覆盖 git 分支与提交约束、OWASP/ISO 27001 安全基线、UUID 主键数据模型、先计划后编码与 QA 门槛、分层文档同步，并要求 agent 的输出文档写入独立目录且不得改动规则本身。提供 9 种使用场景说明与英文/印尼文双语版本，自定义需通过 PROJECT_CONFIG 与 STANDING_RULES 文件而非修改规则集。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ docs-ai 是一套以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules
 
 ## 能力要点
 
-- 纯 Markdown 规则集，复制文件夹即可接入任意可读 AGENTS.md 的代理
-- 内置 OWASP Top 10、OWASP ASVS Level 2、ISO/IEC 27001 安全基线与 LLM 应用 Top 10
-- 先写规格后编码、测试通过才标记完成的 QA 门禁机制
-- 提供 9 个场景（新项目、遗留系统改造、合并、维护、服务器运维等）与提示词示例
+- 单一 AGENTS.md 规则源，其他入口文件通过一行指针指向同一规则
+- 内置 OWASP Top 10/ASVS L2/ISO 27001 安全与合规基线规则
+- 先写规格再编码、测试证据前置的 QA 门槛机制
+- 提供新项目、遗留系统改造、合并、运维等 9 种场景的提示词示例
 
 ## 适用场景
 
-- 用 AI 编码代理启动新项目时约束其规划、测试与提交行为
-- 对已有项目让代理先审计再补充文档与规划
-- 多套 AI 编码工具共用同一套项目规则
-- 用代理执行服务器运维与月度报告等非编码任务
+- 在新项目中让 AI 编码 agent 按固定工程规范工作
+- 用 agent 审计并重写无文档的遗留应用
+- 让 agent 管理服务器并生成运维与审计报告
+- 将现有散乱文档迁移到统一的项目文档结构
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ docs-ai 是一套以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules
 ## 证据(README 行号)
 
 > L3: Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Oh My Pi (omp), Windsurf, Cline, Roo Co
+> L5: AI coding agents are fast, but left on their own they skip planning, forget tests, reach for auto-increment IDs and 
 > L20: `docs-ai` is a drop-in rulebook that makes AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot, OpenC
-> L30: - **Plan before code, QA before done** — every feature gets a written spec with acceptance criteria before coding; 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3cbb40c12328` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `29a0707e85c0` · [字段定义](../../DATASET.md)*

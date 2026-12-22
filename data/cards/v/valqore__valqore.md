@@ -2,9 +2,9 @@
 
 ⭐ 1,553 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/valqore/valqore) · [官网](https://www.valqore.io) · 组织维护
 
-**扫描 K8s/Terraform/云资源的治理引擎，返回评分与放行判定**
+**扫描 K8s/Terraform/云资源的 AI 基础设施治理引擎**
 
-以 Docker 镜像分发的治理引擎：读取 Kubernetes 清单、Terraform 配置与云资源，按 1,432 条内置规则（组织为 19 个合规包）扫描，输出 0-100 评分与 PASS/BLOCK 判定。核心引擎免费、无需密钥、离线运行；AI 解释与对话功能位于单独的授权镜像中。支持五种运行面：CLI/Docker、K8s admission control（helm 安装，生成 ValidatingAdmissionPolicy）、VS Code 扩展、Freelens 扩展、以及提供 143 个治理工具的 MCP 服务。另含 FinOps 成本门禁、GreenOps 碳核算与 AI agent 治理审计命令。
+以 0-100 评分与 PASS/BLOCK 判定输出结果的治理引擎，扫描 Kubernetes manifest、Terraform 配置与云资源。内置 1,432 条规则、19 个合规包（含 OWASP Agentic、EU AI Act、HIPAA 等），覆盖安全、成本、碳排与 AI 治理。确定性核心免密钥运行；AI 功能（离线模型、聊天解释、agent 治理）需单独许可镜像。提供 CLI/Docker、Helm 准入控制、VS Code/Freelens 扩展与 MCP 共五种运行面。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 1,432 条内置规则与 19 个合规包，覆盖安全、成本、碳排、AI 治理
-- 五种运行面：Docker CLI、K8s admission control、VS Code/Freelens 扩展、MCP
-- agent-audit 发现并五维评分 AI agent，可导出 OSCAL 证据包
-- 镜像多架构（amd64/arm64）并经 Sigstore 签名、附 SPDX SBOM
+- 1,432 条规则与 19 个合规包，扫描输出评分与 PASS/BLOCK 判定
+- agent-audit/agent-gate 对 AI agent 舰队打分并拦截变更，可导出 OSCAL
+- GreenOps 内建：77 个云区域碳强度数据、碳预算与 GPU 排放追踪
+- 镜像经 cosign 签名并附 SPDX SBOM，提供验证命令
 
 ## 适用场景
 
-- 在 CI 或 PR 阶段对清单/配置做安全、成本与合规检查
-- 集群内用 admission policy 阻止不合规工作负载进入
-- 审计并门禁 AI agent 的基础设施变更申请
-- 跟踪工作负载 CO2e 排放并比较更低碳的云区域
+- CI 流水线中在合并前拦截安全/成本/碳排不合规的部署清单
+- 审计集群中已运行的 AI agent 的治理姿态并出具审计证据包
+- AI/ML 工作负载上线前按 EU AI Act 等门禁把关
+- PR 阶段设成本门禁，超预算即退出非零码
 
 ## 场景标签
 
- · 领域:云基础设施/DevOps 治理
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: Valqore is an infrastructure governance engine that scans Kubernetes manifests, Terraform configurations, and cloud
 > L86: - **AI Scan** — one command runs evaluate + drift detection + AI-powered explanation. The AI image includes a fine-
-> L100: |`ghcr.io/valqore/engine:latest`|**Free, public, tokenless**|All 1,432 rules, scoring, drift, billing, compliance,
+> L93: The only requirement is Docker (Linux, macOS, or Windows). **No key, no signup** for the
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f6dd720afe45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3885a8485821` · [字段定义](../../DATASET.md)*

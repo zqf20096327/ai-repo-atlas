@@ -2,9 +2,9 @@
 
 ⭐ 506,711 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/morluto/rea) · [官网](https://rea.tools) · 组织维护 · 中文 README
 
-**让编码 agent 逆向分析应用与二进制并重建功能的工具集**
+**给编码 Agent 用的本地逆向工程工具集：从应用到原生二进制**
 
-REA 将用户的编码 agent 连接到一套逆向工程工具，可检查原生二进制、JavaScript/Electron 应用、.NET 程序集、网站、Android 应用与固件，向 agent 返回代码证据与结论的局限说明；agent 可据此解释功能原理或在用户项目中重建该功能。分析在本地运行，经 MCP 接入 agent，也提供独立命令行工具执行同样步骤；原生反编译可选 Hopper/Ghidra/IDA 等提供方。以 MIT 许可发布，安装经 npx rea-agents setup。
+REA 通过 MCP 或 CLI 让编码 Agent 在本地检视软件产物：输入已构建的应用或运行/网络记录，返回函数、模块关系、网络请求等证据及检视范围说明。覆盖原生二进制、JavaScript/Electron、网站、.NET、Android、固件等目标；原生反编译可选 Hopper/Ghidra/IDA 等提供者，动态分析用 Frida/GDB/Rizin。通过 npx rea-agents setup 安装，MIT 许可，仅限合法用途。
 
 ## 筛选速览
 
@@ -27,27 +27,25 @@ REA 将用户的编码 agent 连接到一套逆向工程工具，可检查原生
 
 ## 能力要点
 
-- 通过 MCP 将编码 agent 接入逆向分析工具链
-- 覆盖原生二进制、JS/Electron、.NET、Android、固件等目标
-- 本地运行分析，结果附带证据与未知项说明
-- 提供独立 CLI（如 analyze-javascript-application 命令）
+- 通过 MCP 接入编码 Agent，每条结果附带证据与检视范围说明
+- 支持原生二进制、JavaScript/Electron、网站、.NET、Android、固件等目标
+- 原生反编译可选 Hopper/Ghidra/IDA/Kuna，运行时检视用 Frida/GDB/Rizin
+- 独立 CLI 命令与可保存的 Evidence 快照
 
 ## 适用场景
 
-- 让 agent 分析竞品或开源软件的功能实现并给出证据
-- 从无源码的应用中还原某项逻辑并重建到自己的项目
-- CTF 中定位 flag 校验逻辑并求解
-- 为 agent 构建可练习与验证结果的本地环境
+- 让 Agent 分析某功能如何实现并复刻到自己的项目
+- 还原 Android 应用或游戏的算法逻辑
+- CTF 中分析 flag 校验程序
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L30: REA connects your agent to tools for inspecting native binaries, JavaScript and
-> L61: Setup works with the supported agents;
-> L135: Agents connect to REA through MCP, and the command-line tool runs the same steps.
+> L28: Use it through MCP or run an individual analysis from your terminal.
+> L56: Setup works with the supported agents;
 
 ## 星数曲线
 
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7beee437a4d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dbbc8431802d` · [字段定义](../../DATASET.md)*

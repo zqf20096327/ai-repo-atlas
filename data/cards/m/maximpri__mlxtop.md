@@ -2,9 +2,9 @@
 
 ⭐ 167 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
-**本地 LLM 推理监控工具：定位模型变慢的资源瓶颈**
+**本地 LLM 推理慢因诊断工具：内存/换页/GPU 与速度同屏**
 
-面向本地推理引擎的类 top 终端监控工具：读取 Ollama、LM Studio、llama.cpp、vLLM、MLX 等 17 个引擎的本地 API，将内存压力、换页、GPU 负载与引擎自身的 tokens/s 并排展示，并给出瓶颈判定。支持 KV 缓存命中分析、请求队列/首 token 等待观测、量化与上下文参数的 Advisor 建议表，对安静引擎提供本机代理模式统计实时速度。单二进制、无需 sudo，支持 JSON 导出与 Prometheus/Grafana 集成。macOS 限 Apple Silicon。
+面向本地推理的终端监控工具，以 top 形式将机器的内存、换页、GPU 负载与引擎自身的 tokens/s 同屏展示，并给出限制原因的一行判定与按耗时排序的问题清单。支持 17 个引擎（macOS/Linux/Windows），提供 Advisor 量化/上下文/KV cache 适配表、代理模式为不报数据的引擎计数请求、--once JSON 导出。单二进制、无需 sudo，提示不出本机。macOS 需 Apple Silicon（11+），Intel Mac 不支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内存、换页、GPU 与 tokens/s 同屏对照，一行给出瓶颈判定
-- Advisor 视图按量化×上下文×KV 缓存给出适配表并可实时调参
-- 代理模式为本机透传计数，不存储或转发 prompts
-- 支持 --once --json、stream、/metrics 等导出方式
+- 读取 17 个本地推理引擎的本地 API，展示内存/换页/GPU 与 tokens/s
+- Advisor 视图按模型给出 quant×context×KV cache 适配表并实时调参
+- mlxtop proxy 透传代理为静默引擎补充实时速度与 token 计数
+- 支持 --once JSON 快照导出，可集成到脚本与 agent
 
 ## 适用场景
 
-- 本地跑模型变慢时排查是内存不足、换页还是 GPU 饱和
-- 多个 agent 共用一个模型时观察各请求速度与队列
-- 为已加载模型挑选可放下的量化与上下文配置
+- 诊断本地模型首次 token 等待过长或生成变慢的原因
+- 判断某个量化与上下文配置能否装进本机内存
+- 多个 agent 共用一个模型时对比整体与单请求速度
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: The `top` for local inference. It shows memory, paging and the GPU next to
-> L160: mlxtop finds a running engine by its process and reads its local API. The
-> L276: |`mlxtop serve`|`/metrics`, `/snapshot` and `/health` on `127.0.0.1:10063`, loopback only|Prometheus, Grafana, the
+> L161: mlxtop finds a running engine by its process and reads its local API. The
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c8f7e5dbebbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5b631f9af386` · [字段定义](../../DATASET.md)*

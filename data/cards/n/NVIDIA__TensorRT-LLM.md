@@ -2,9 +2,9 @@
 
 ⭐ 15,329 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/TensorRT-LLM) · [官网](https://nvidia.github.io/TensorRT-LLM) · 组织维护
 
-**为开发者在 NVIDIA GPU 上高效运行 LLM 推理的优化库**
+**NVIDIA GPU 上优化 LLM 与视觉生成模型推理的开源库**
 
-TensorRT LLM 是开源的 LLM 与视觉生成模型推理优化库，提供 Python API 定义模型，并包含面向注意力、GEMM、MoE 等常见算子的定制内核，以及 Prefill-Decode 分离、宽专家并行、投机解码等运行时优化，用于在 NVIDIA GPU 上执行推理。它还包含构建 Python 与 C++ 运行时的组件以编排推理执行。README 主要由技术博客与新闻列表构成，安装方式在可见行号范围内未展示。
+TensorRT LLM 提供面向 LLM 与视觉生成（Visual Gen）模型推理优化的开源库：包含针对 attention、GEMM、MoE 等常见操作的定制内核，以及 Prefill-Decode 分离、Wide Expert Parallelism、投机解码等运行时优化，并提供 Python API 用于定义模型与构建 Python/C++ 推理运行时。面向在 NVIDIA GPU 上部署模型推理服务的开发者，README 主体由技术博客索引与新闻列表构成，未含安装步骤。
 
 ## 筛选速览
 
@@ -25,16 +25,16 @@ TensorRT LLM 是开源的 LLM 与视觉生成模型推理优化库，提供 Pyth
 
 ## 能力要点
 
-- 提供 Python API 定义 LLM，并生成 Python/C++ 推理运行时
-- 内置定制内核（attention/GEMM/MoE）与投机解码、PD 分离等运行时优化
-- 支持视觉生成扩散模型与多种开源模型（如 GPT-OSS、Llama、DeepSeek）
-- 针对 Blackwell/H200/Jetson 等 NVIDIA GPU 平台提供优化与分支
+- 提供 Python API 定义 LLM 并构建 Python/C++ 推理运行时
+- 包含 attention、GEMM、MoE 等常见操作的定制内核
+- 支持投机解码、KV Cache 压缩、Prefill-Decode 分离等运行时优化
+- 支持扩散模型视觉生成与 Blackwell/Jetson 等硬件
 
 ## 适用场景
 
-- 在 NVIDIA GPU 上部署高吞吐 LLM 推理服务
-- 对 DeepSeek/Llama 等开源模型做推理加速
-- 在 Jetson AGX Orin 等边缘设备上运行 LLM
+- 在 NVIDIA GPU 上部署大模型推理服务
+- 优化 MoE 与长上下文模型的推理吞吐
+- 在 Jetson 边缘设备上部署 LLM
 
 ## 场景标签
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cd3ac5a0b502` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1d36e7a69071` · [字段定义](../../DATASET.md)*

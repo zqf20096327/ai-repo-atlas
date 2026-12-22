@@ -2,9 +2,9 @@
 
 ⭐ 260 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
-**给多账号与 AI Agent 用的开源反检测指纹浏览器**
+**基于魔改 Chromium 的反检测指纹浏览器，隔离环境供 AI 代理使用**
 
-基于对 Chromium 159 打了 10 个 C++ 补丁的反检测指纹浏览器，每个 profile 提供独立硬件/Canvas/WebGL/WebRTC 指纹、独立 cookies 与代理，支持 Excel/CSV/JSON/AdsPower/BitBrowser 批量导入（2,000 行/批、external_id 幂等重试）。既可作为可视化桌面多账号浏览器，也可通过内置 63 工具 MCP、moltskin-browser CLI 或 3 行 CDP 代码作为 Playwright/browser-use 等 Agent 的隔离 Chromium 后端。发布前有人工审批门，不含验证码绕过。
+Moltskin 是在 Chromium 159 上施加 10 个 C++ 补丁构建的开源反检测指纹浏览器（MIT）。每个配置文件在物理隔离环境中运行，拥有独立硬件/Canvas/WebGL/WebRTC 指纹、独立 cookie 与代理，内置 11,474 条相干硬件指纹池与 300+ 系统字体模拟。可作为桌面多账号浏览器使用，也可通过内置 64 工具 MCP 服务器、moltskin-browser CLI 或 3 行 CDP 接入，供 Claude Code、Codex、Cursor、Playwright、browser-use 等代理调用。提供 macOS/Windows/Linux 桌面安装包，支持 Excel/CSV/JSON/AdsPower/BitBrowser 批量迁移。项目自述处于 Beta 阶段，尚未经第三方安全审计。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 10 个 C++ 补丁的 Chromium 159 内核，桌面版内核开箱即用
-- 11,474 条双平台一致性硬件指纹池（无放回抽样）
-- 内置 63 工具零 Runtime.enable 的 MCP 与 CLI 控制
-- 发布/提交动作默认人工审批，无云遥测
+- 基于 Chromium 159 的 10 个 C++ 内核级反检测补丁
+- 每配置文件独立指纹、cookie 与代理的物理隔离
+- 内置零 Runtime.enable 的 64 工具 MCP 服务器与 CDP 接入
+- 11,474 条双系统相干硬件指纹池（无放回采样）
 
 ## 适用场景
 
-- 多区域店铺/品牌账号的隔离管理
-- 给 Claude Code/Codex/Cursor 配置带独立指纹的浏览器后端
-- 本地化 QA 与隐私隔离浏览
-- 从 AdsPower/BitBrowser 批量迁移账号资料
+- 多账号/多区域店铺管理与代理客户工作区隔离
+- 让 Claude Code 等 AI 代理通过隔离浏览器执行自动化任务
+- 本地化 QA 与隐私隔离测试
+- 从 AdsPower/BitBrowser 批量迁移账号配置
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L25: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
 > L58: > **Project Stage, Intended Use & Built-In Safeguards (`Beta`)**: Moltskin is designed for **authorized multi-regio
-> L75: - **Claude Code / Codex / Cursor via MCP** *(isolated cookies, per-profile proxy & zero-`Runtime.enable` page contr
+> L60: ## MCP & CDP for AI Agents & Developers
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `081ec6118a96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1e8f10ec2a5f` · [字段定义](../../DATASET.md)*

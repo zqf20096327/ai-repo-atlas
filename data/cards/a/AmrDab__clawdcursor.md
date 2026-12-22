@@ -2,9 +2,9 @@
 
 ⭐ 412 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AmrDab/clawdcursor) · [官网](https://clawdcursor.com) · 个人维护
 
-**让任意 AI agent 安全控制桌面 GUI 的本地 MCP 服务器**
+**让 AI agent 在桌面 GUI 上安全操作的本地 MCP 服务器**
 
-一个开源（MIT）MCP 服务器：用户已有的 AI 客户端（Claude、Codex、Cursor、本地模型等）连接后获得六个工具，可在 Windows/macOS/Linux 上读取与操作真实桌面。读取顺序为浏览器页面内部、辅助功能树、OCR 文字识别，截图作最后手段；每次操作返回 confirmed/unverified/refused/failed 状态并可要求复核。本身不含模型、不需 API key，所有决策由用户自己的 AI 做出。提供 Stop/Pause 按钮、屏幕状态指示、密码字段不读取、限制按键列表、仅本地绑定 127.0.0.1 加令牌等防护。安装需 Node 20+，通过 npm 分发。
+以 MCP 服务器形式运行（npm 包、Node 20+），本机不内置模型与 API key，由接入的 AI 客户端（Claude、Codex、Cursor、本地模型等）做决策，clawdcursor 执行并核验。按页面直连（Playwright）、accessibility tree、OCR、截图的顺序读取屏幕，按元素名操作，每次动作返回 confirmed/unverified/refused/failed 状态。支持多显示器、人机协作暂停卡、密码字段不回读、危险快捷键屏蔽与本地 token 绑定。依赖应用暴露 accessibility 信息；Linux 支持 X11 且未被基准测试覆盖。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 六个工具以辅助功能树为主、OCR 次之、截图最后的方式读取屏幕并按元素名称操作
-- 每次操作回报 confirmed/unverified/refused/failed，支持 expect 复核与 DEVIATION 报告
-- Stop/Pause 按钮、三色屏幕状态、密码值不读取、危险按键拦截与本地 127.0.0.1 绑定加令牌
-- 提供 realtime 语音入口，语音在本机转文字；simple 命令无模型调用
+- 六类工具：accessibility/system/window/browser/computer/batch，--compact 模式合并为 6 个，默认 90 个
+- 按名操作元素，截图作为最后手段，每次动作回读核验
+- Stop 按钮、暂停恢复、空闲检测让出鼠标键盘等安全机制
+- realtime 模式：本地语音转文字驱动桌面操作，约 488 MB 一次性下载
 
 ## 适用场景
 
-- 让已有的 AI 客户端操作没有 API 或 CLI 的 GUI 应用
-- 自动化中需要登录、2FA 时由人完成单步后继续任务
-- 在 macOS/Windows/Linux 桌面上按元素名称进行可靠点击与填表
+- 让 AI agent 完成 GUI 独有的桌面操作步骤
+- 在无 API/CLI 的应用中自动化流程
+- 需要人在环节中处理登录、2FA 后任务继续接力
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c2241a1319fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4864270b97fa` · [字段定义](../../DATASET.md)*

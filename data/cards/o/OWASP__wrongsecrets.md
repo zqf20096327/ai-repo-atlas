@@ -2,9 +2,9 @@
 
 ⭐ 1,486 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
 
-**OWASP 出品的 secrets 管理错误用法演示游戏：解题式安全训练**
+**密钥管理错误用法的教学挑战游戏，供开发者练习发现泄露的 secrets**
 
-OWASP 生产级项目，以挑战赛形式提供包含真实与伪造 secrets 的漏洞应用：用户在源码、配置文件、Docker 容器与云部署（AWS/GCP/Azure）中寻找暴露的凭据，学习识别常见 secrets 管理错误。支持 Docker 一键运行、K8s/Minikube 部署、Vault 集成场景，以及在 Heroku/Render/Railway/Fly/Vercel 托管部署；提供可定制挑战集的 CTF 模式。内置 MCP server 用于特定挑战（Challenge 60）。
+OWASP 旗下的安全练习应用：仓库内置故意不安全配置的代码与配置文件，将真实与伪造的 secrets 藏于源码、容器与云部署中，形成 0-80+ 号挑战供用户解题。提供多种运行路径：Docker 单容器、Heroku/Render/Railway/Fly/Vercel 托管、Minikube/Kubernetes 与云环境（AWS/GCP/Azure）挑战，并支持 workshop/CTF 定制题集。需注意 Docker 部署不含 Vault 类挑战；公开部署应视为脆弱训练靶场，勿放真实凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OWASP 生产级项目，以挑战赛形式提供包含真实与伪造 secrets �
 
 ## 能力要点
 
-- 73+ 个 secrets 泄露挑战，覆盖代码、配置、容器与云环境
-- Docker 一行命令本地运行，并提供 Heroku 在线演示环境
-- K8s/Minikube 与 HashiCorp Vault 部署练习场景
-- CTF 模式支持可定制挑战集，用于培训/工坊
+- 挑战覆盖源码、配置文件、Docker 容器与云部署中的 secrets 泄露方式
+- 支持 Docker、K8s/Minikube、AWS/GCP/Azure 多级部署形态
+- 提供 Heroku 在线演示环境与一键部署（Render/Railway/Fly/Vercel）
+- 支持 workshop/CTF 场景的定制挑战集
 
 ## 适用场景
 
-- 开展 secrets 管理安全培训或 CTF 比赛
-- 自查团队的 secrets 存储策略是否有常见错误
-- 本地动手练习 Kubernetes 与 Vault 的 secrets 配置
+- 练习识别应用中意外暴露的凭据与密钥
+- 团队安全培训或组织 CTF 竞赛
+- 对照检查自身项目的 secrets 管理策略
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ OWASP 生产级项目，以挑战赛形式提供包含真实与伪造 secrets �
 ## 证据(README 行号)
 
 > L15: Welcome to the OWASP WrongSecrets game! The game is packed with real life examples of how to _not_ store secrets in
-> L97: |Practice with cloud secrets|Cloud Challenges|All challenges (0-72)|
 > L128: - Port **8090**: MCP server (required for Challenge 60)
+> L130: **📝 Note on Challenge 62 (Google Drive MCP):**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ed468b215b33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `3776188a1c31` · [字段定义](../../DATASET.md)*

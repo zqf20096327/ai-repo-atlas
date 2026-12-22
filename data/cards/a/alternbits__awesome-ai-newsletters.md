@@ -2,9 +2,9 @@
 
 ⭐ 414 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/alternbits/awesome-ai-newsletters) · 个人维护
 
-**AI 相关邮件通讯（Newsletter）策展清单**
+**面向 AI 关注者的 AI 资讯 Newsletter 目录清单**
 
-一个 awesome 风格的策展清单，收录 AI 主题邮件通讯，按 General、AI Tools、Marketing、Prompts、AI Jobs、For Professionals、Policy & Post-AI Society 等分类组织，条目附简短描述，另设 Related Lists 指向其他清单。内容覆盖 AI 新闻、AI 工具、LLM 研究论文解读、机器学习工程、AI 评测研究等方向的通讯。README 不含安装或使用说明，属于浏览型资源列表。
+一个 awesome 格式的策展清单，按 General、AI Tools、Marketing、Prompts、AI Jobs、For Professionals、Policy 等类别收录 AI 相关 Newsletter 的名称与一句话介绍，涵盖日常新闻、开发者工具动态、研究论文导读、求职信息等订阅内容，并附 Related Lists 链接到其他 AI 工具目录。清单本身不提供软件功能，仅以链接列表形式维护。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按主题分类组织 AI Newsletter 条目并附简短描述
-- 覆盖 AI 新闻、工具、LLM 研究、ML 工程、AI 政策等方向
-- 附 Related Lists 指向其他策展清单
+- 按 General/AI Tools/Marketing/Prompts/AI Jobs/For Professionals 等类别组织的 Newsletter 条目
+- 每条附一句话介绍（语言、频率、覆盖内容）
+- 附 Related Lists 指向 Awesome AI Tools、AI Directories 等其他清单
 
 ## 适用场景
 
-- 按主题查找想订阅的 AI 资讯通讯
-- 了解 LLM 研究与 ML 工程方向的通讯资源
-- 为营销或求职目的寻找 AI 相关通讯
+- 想订阅 AI 资讯邮件时挑选合适的 Newsletter
+- 按开发者/营销/求职等不同需求查找对应领域的 AI 通讯
+- 寻找特定语言（中文、韩语、西班牙语）的 AI Newsletter
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `7d9fd6f0bea3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `3b71f6125639` · [字段定义](../../DATASET.md)*

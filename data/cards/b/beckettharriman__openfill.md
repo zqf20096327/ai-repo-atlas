@@ -2,9 +2,9 @@
 
 ⭐ 423 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/beckettharriman/openfill) · [官网](https://github.com/beckettharriman/openfill/releases) · 个人维护
 
-**为 GIMP 3 与 PhotoCraft 提供本地生成式填充/扩图/去物的插件**
+**为 GIMP 3/PhotoCraft 提供本地 GPU 生成式填充与去物的插件**
 
-以插件形式为 GIMP 3、PhotoCraft（及 Patchy 原型伴侣模式）提供五类图像操作：提示词填充、去背景（BiRefNet）、去物（LaMa）、生成式扩图、文生图与 2x/4x 放大（Real-ESRGAN/SeedVR2）。后端为 ComfyUI，在 127.0.0.1 本地运行并随编辑器启停，结果写入新图层、单步撤销。提供 Releases 安装包与安装脚本，模型管理器按显存与磁盘推荐模型；另有可选的 OpenRouter/OpenAI 兼容/Gemini 云端后端与 Remote GPU 模式。
+以插件形式嵌入 GIMP 3.2 与 PhotoCraft 的图像编辑工具，通过本地 ComfyUI 后端提供提示词填充、物体移除、画布扩展、文生图、背景去除（BiRefNet）与放大（Real-ESRGAN/SeedVR2）。生成仅在 127.0.0.1 本机运行，结果落在新图层并单步撤销；模型经模型管理器按显存与磁盘推荐下载并做 SHA-256 校验。可选云后端（OpenRouter/OpenAI 兼容/Gemini）默认关闭。需 NVIDIA 或 RX 7000+ AMD 显卡，Windows/Linux/macOS 可用，处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 五类操作：提示词填充、去背景（BiRefNet）、去物（LaMa）、扩图、文生图与放大
-- 本地 ComfyUI 后端，仅监听 127.0.0.1，含 SHA-256 校验、无账户无遥测
-- 模型管理器按显存/磁盘推荐模型，可识别本机 SD 1.5/SDXL/FLUX.1 Fill 文件
-- Remote GPU 经 Tailscale 或 SSH 连接另一台机器的 ComfyUI
+- 在编辑器内完成填充/去物/扩图/文生图/放大，结果写入新图层且单步撤销
+- 本地 ComfyUI 运行，仅监听 127.0.0.1，无账号无遥测，文件按 SHA-256 校验
+- 模型管理器按显存与磁盘推荐模型，并可识别已有的 SD1.5/SDXL/FLUX.1 Fill 文件
+- 支持远程 GPU（Tailscale/SSH 配对）与 AMD RX 7000+ 显卡
 
 ## 适用场景
 
-- 在 GIMP 3 里选中区域后用提示词填充或移除物体
-- 本机 GPU 上扩图和文生图而不用订阅云端服务
+- 在 GIMP 3 里用提示词填充选区或抹掉照片中的物体
+- 不想订阅 Photoshop 生成式工具、希望图像数据不出本机
 - 笔记本编辑、台式机跑 GPU 的远程生成工作流
 
 ## 场景标签
 
-`图像生成` `图像视频处理` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: *Generative fill, expand and object removal for PhotoCraft and GIMP 3, running on your graphics card. Local generati
 > L15: I moved to GIMP 3 as my Photoshop replacement after paying Adobe an outrageously expensive cancellation fee. GIMP t
 > L30: Generation runs in ComfyUI on your machine, listening on `127.0.0.1` only. The network comes into it only when you 
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `19954d0b827e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a49b7cf16c6f` · [字段定义](../../DATASET.md)*

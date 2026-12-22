@@ -2,9 +2,9 @@
 
 ⭐ 735 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管多机器人 AI 团队：单二进制运行空间、任务交接与审批**
+**自托管的 AI 机器人团队应用：多机器人协作与任务验证**
 
-以单个 Rust 二进制（内嵌 React web 应用）提供自托管的机器人团队运行环境：机器人以 @mention 交接工作，任务以卡片形式呈现在 Mission board，仅在 kwant 自己运行检查通过后标记 Verified；支持多空间隔离、按计划的 routines、审批卡（付款类操作始终询问）以及多 AI 账户的默认与回退顺序。提供 macOS/Linux/Windows 桌面应用、.deb/AppImage、服务器二进制与 Docker 部署，源码构建需 Rust 与 Node.js 20+。许可证为 AGPL-3.0，无遥测。
+以单个 Rust 二进制（内嵌 React 应用，约 40 MB）自托管的机器人团队工具：机器人按角色分工、@mention 交接任务，Mission board 以卡片管理工作，任务仅在 kwant 本身运行检查（如测试、文件校验）后才标记 Verified。支持多空间隔离、计划例程、风险步骤审批卡（支付类始终询问）、网页事实逐字核验来源引文。可搭配已有的 Claude/Codex/Grok CLI 或 API key 账号，账号按优先级故障转移。提供 macOS/Linux/Windows 桌面应用与服务器部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单文件 Rust 二进制（约 40 MB），内嵌 web 应用，无遥测、无注册
-- Mission board 任务卡片仅在 kwant 自行运行检查后标记 Verified 并保留凭据
-- 每个引擎可配多个账户（CLI 登录或 API key），用尽后自动切换下一个
-- 风险步骤（git push、网络调用、付款等）以审批卡确认，付款始终询问
+- 单 Rust 二进制自托管，无遥测、无需注册（AGPL-3.0）
+- 任务仅在 kwant 自行运行检查后才标记 Verified 并保留凭证
+- 多账号按优先级排序，用量耗尽自动切换到下一个
+- 风险步骤与支付命令的审批卡机制，支持分空间/分机器人策略
 
 ## 适用场景
 
-- 在本地或服务器上托管一支分工协作的 AI 机器人团队
-- 给机器人安排定时例行任务并集中查看待办与失败项
-- 为写代码的机器人配置代码审查与生产操作审批流程
+- 在本地或服务器搭建自己的多机器人协作团队
+- 让机器人按计划执行日常任务并汇总到收件箱
+- 需要审批卡管控 git push、网络调用等风险操作
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
+> L44: - **A team, not a chat tab.** Each bot has its own role, voice ("soul") and model. Bots @mention each other to hand
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `0aeeb8899f91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `adb2fe8efa99` · [字段定义](../../DATASET.md)*

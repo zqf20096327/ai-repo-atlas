@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/steipete/camsnap) · [官网](https://camsnap.ai) · 个人维护
 
-**从 RTSP/ONVIF 摄像头抓取快照与短片的 CLI 工具**
+**给摄像头用户的 RTSP/ONVIF 抓拍与移动检测命令行工具**
 
-命令行工具，功能包括：向 RTSP 摄像头抓取快照与短片、发现局域网内 ONVIF 设备、基于 ffmpeg 场景变化检测触发 shell 动作、macOS/Linux 本地摄像头抓取与 PTZ 控制。摄像头保存一次后可按名称调用。配置以明文存储于 ~/.config 下的 YAML 文件。macOS/Linux 提供 Homebrew 安装，三平台提供预编译二进制，也可容器运行或源码构建（需 Go 1.27+）。Windows 支持网络摄像头但不支持本地摄像头。
+Go 编写的命令行工具：从 RTSP 摄像头抓取快照与短视频、发现 ONVIF 设备、基于 ffmpeg 场景变化检测触发 shell 动作，并支持 macOS/Linux 本地网络摄像头（列设备、抓帧、PTZ 控制与弧形扫拍）。配置存于 YAML，含 doctor 诊断命令；macOS 14+/Linux/Windows/Docker 可用，Windows 不支持本地摄像头。主题标签含 ai 但 README 未描述任何模型推理功能。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 抓取 RTSP 快照/短片，支持 TCP/UDP 传输与自定义流路径
-- watch 命令基于 ffmpeg 场景变化检测触发 shell 动作（带冷却与 JSON 输出）
-- ONVIF 设备发现与 doctor 连通性/认证诊断
-- macOS 原生 AVFoundation 快照与 PTZ 控制，Linux 走 v4l2/ffmpeg
+- RTSP 快照/短片抓取与 ONVIF 设备发现
+- watch 命令基于 ffmpeg 场景变化检测触发 shell 动作并输出 JSON 事件
+- 本地摄像头支持 PTZ 控制与 macOS 弧形扫拍（sweep）
+- doctor 命令分类诊断认证、网络与 macOS 相机权限故障
 
 ## 适用场景
 
-- 定时或按需从监控摄像头抓取画面帧
-- 检测到画面变化时触发自定义脚本动作
+- 定时或按需从 RTSP 摄像头抓取画面和短片
+- 画面变化时自动执行自定义 shell 脚本
 - 局域网内发现并诊断 ONVIF 摄像头
-- 本地网络摄像头拍照与 PTZ 云台控制
+- 本地 USB 摄像头的抓帧与 PTZ 控制
 
 ## 场景标签
 
- · 领域:监控/视频采集工具
+ · 领域:视频/监控工具
 
 ## 证据(README 行号)
 
 > L9: camsnap is a command-line tool for capturing snapshots and short clips from RTSP cameras, discovering ONVIF devices,
-> L19: ## Install
+> L77: `watch` uses ffmpeg scene-change detection and applies a cooldown between actions. Set `--threshold` to a finite nu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `30b0d2947ba4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `faff60b0f41f` · [字段定义](../../DATASET.md)*

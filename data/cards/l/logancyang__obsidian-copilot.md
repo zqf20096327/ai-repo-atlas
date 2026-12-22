@@ -2,9 +2,9 @@
 
 ⭐ 8,142 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/logancyang/obsidian-copilot) · [官网](https://www.obsidiancopilot.com) · 组织维护
 
-**Obsidian 笔记库中运行 AI Agent 的插件**
+**在 Obsidian 中运行 OpenCode/Claude Code/Codex 等 agent 的插件**
 
-Obsidian 社区插件，将 OpenCode、Claude Code、Codex 三类 agent 后端接入笔记库，用于研究、写作与知识工作。Copilot Chat 支持多轮对话、读取笔记、调用工具、创建文件，并有权限控制；提供 Projects（项目级指令与上下文）、跨 agent 共享 Skills、可复用 Commands、Quick Ask 划词提问。模型接入分三种：Copilot 托管模型（付费）、自带 API key（BYOK）、本地模型。插件前端开源，托管功能后端闭源，由 Brevilabs LLC 维护。Agent 仅限桌面端（后端依赖本地进程）。
+Obsidian 的 AI 插件，将 agent 集成到笔记库中执行研究、写作与知识工作。Copilot Chat 可检查笔记、调用工具、创建文件并跨多轮执行，权限由用户控制；支持 Projects（可复用上下文与聊天历史）、跨 agent 共享 Skills、Commands、Quick Ask 等机制。插件前端开源，无许可证时可用自有 API key、本地模型或已有 agent 账号；托管模型与云端工具需付费计划，其后端闭源。Agent 为桌面功能，移动端保留 Quick Chat 等轻量功能。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Obsidian 社区插件，将 OpenCode、Claude Code、Codex 三类 agent 后端�
 
 ## 能力要点
 
-- 在 Obsidian 内运行 OpenCode、Claude Code、Codex 三类 agent
-- 支持托管模型、BYOK（含 OpenAI 兼容 provider）与本地模型三种接入方式
-- Projects/Skills/Commands 提供项目级指令、跨 agent 共享技能与可复用提示
-- 本地 Miyo 索引留在设备上，笔记保持为库内文件
+- Copilot Chat 支持检查笔记、调用工具、创建文件的多轮 agent 执行
+- 支持托管模型、BYOK（密钥存于本机 Keychain）与本地模型三种接入方式
+- Skills 在 OpenCode/Claude Code/Codex 之间共享，含 Obsidian Markdown/Bases/Canvas 内置技能
+- 本地 Miyo 搜索索引保留在用户设备上
 
 ## 适用场景
 
-- 在笔记库中让 agent 检查笔记、整理研究并生成关联笔记
-- 用自己的 Claude/Codex 账号或 API key 驱动写作与知识工作流
-- 会议记录与个人笔记的检索式问答，不动手翻找
+- 让 agent 基于我的笔记库做研究并整理成关联笔记
+- 在写作流程中用 Quick Ask 对选中文本提问并替换/插入
+- 用已有 Claude/ChatGPT 订阅或 API key 免费使用插件功能
+- 为不同任务建立独立 Project，共享指令与聊天历史
 
 ## 场景标签
 
-`知识库管理` `AI 助手` `文档问答` · 领域:对话与助手
+`知识库管理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9:  Copilot V4 brings OpenCode, Claude Code, and Codex into Obsidian for research, writing, and knowledge work.
 > L24: **Copilot Chat** is the main Copilot experience for multi-step work. It can inspect notes, use tools, create Obsidi
-> L53: ## Use hosted, BYOK, or local models
+> L64: The Copilot plugin is open source and works without a Copilot license when you use your own agent account, provider
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `cd5e97ede663` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bcc0c871b34a` · [字段定义](../../DATASET.md)*

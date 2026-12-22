@@ -1,10 +1,10 @@
 # electricsheephq/heartbeat2
 
-⭐ 426 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
+⭐ 426 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
-**为 Hermes 代理提供主动唤醒、监视器与角色机制的插件**
+**给 Hermes agent 增加定时唤醒、监视器与角色管理的插件**
 
-Hermes 代理的插件，使其在消息之间持续工作：支持定时唤醒、对文件/进程/URL/命令/事件的确定性监视器、可长期持有的角色与自主安排的"own time"。无任务时不调用模型，由普通代码检查每个唤醒与监视条件；调度状态存于 SQLite，带每日轮次/消息/花费上限、静默时段与错误退避机制。通过 Hermes 插件命令安装，需 Hermes ≥0.21.6（消息网关）或 ≥0.23（Desktop/TUI），Python ≥3.11。
+HeartBeat 2.0 是 Hermes agent 的插件，让 agent 在消息之间持续工作：支持一次性与周期性 follow-up、基于文件/进程/URL/命令/事件的确定性 watcher（条件满足前不消耗模型调用）、长期角色（带章程与笔记本）以及自主安排工作的 own time 模式。调度存于 SQLite，按墙钟时间恢复；内置每日轮次/消息/花费上限、静默时段、未应答静音等预算控制。需要 Hermes ≥ 0.21.6 与消息网关（或 0.23+ 桌面/TUI），Python ≥ 3.11。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Hermes 代理的插件，使其在消息之间持续工作：支持定时唤醒�
 
 ## 能力要点
 
-- 确定性监视器在条件满足前不消耗模型调用
-- 调度与声明持久化于 SQLite，重启/休眠后错过的触发合并为一次
-- 每日轮次、消息与花费上限，含静默时段与未回复静音
+- 确定性 watcher 在条件满足前不消耗模型调用
+- 调度与声明持久化于 SQLite，重启后错过的触发合并为一次
+- 每日轮次、消息与定价花费上限，静默时段与未应答静音
 - /pulse 命令查看队列、状态与角色桌面
 
 ## 适用场景
 
-- 让代理监视构建日志，失败时主动报告
-- 给代理分配发布说明等长期职责并按节奏执行
-- 在消息平台上设置定时提醒与跟进
+- 让 agent 监视构建/日志/URL，仅在变化时主动报告
+- 给 agent 分派长期职责（如维护发布说明）并设每日预算
+- 设置稍后提醒并让 agent 主动发起到期消息
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
-> L7: No model runs until there's work: plain code checks every wake and watcher, and the agent gets a turn only when some
+> L16: hermes plugins install electricsheephq/heartbeat2 --enable
 > L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `be211b8f1511` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6e4cf13fa99d` · [字段定义](../../DATASET.md)*

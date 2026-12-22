@@ -2,9 +2,9 @@
 
 ⭐ 224 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/LudwigKienle/ai-video-production-editor) · [官网](https://github.com/LudwigKienle/ai-video-production-editor/releases/latest) · 个人维护
 
-**给电影人与 AI 创作者的本地优先 AI 视频制作工作站**
+**给影视创作者的本地优先 AI 视频制作工作站**
 
-Electron + React 桌面应用，把脚本→导演处理→分镜→生成拍摄→剪辑→调色→导出的制作流程放进一个本地项目文件夹。用户自带 API key 接入 fal.ai、Replicate、Gemini、xAI、ElevenLabs、Runway 等云端模型，也可通过 ComfyUI/Ollama/LM Studio 本地运行开放权重模型；支持按镜头自动路由模型、3D 预演、无限情绪板、GPU 特效引擎，并可通过 MCP 让 Claude Code/Codex 等外部 agent 控制编辑器。GPL-3.0 核心，项目为普通文件夹，密钥保存在本机。
+Electron + React 桌面应用，把剧本、导演处理、分镜、生成镜头、时间线、调色与导出组织在一个本地项目文件夹内。用户自带 fal.ai、Replicate、Gemini、xAI、ElevenLabs、Runway 等 API key，按镜头选择或自动路由到不同生成模型；提供 DaVinci 风格后期页面、3D 预演、无限画布情绪板、本地 ComfyUI/Ollama 离线生成，以及通过 MCP 让 Claude Code/Codex 控制整个编辑器。GPL-3.0 核心许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Electron + React 桌面应用，把脚本→导演处理→分镜→生成拍摄
 
 ## 能力要点
 
-- 脚本到导出的一条制作流水线，含 Studio Agent 可代跑各阶段
-- 按镜头选择或 Auto 自动路由到不同图像/视频/音频模型
-- 本地运行：开放权重图像/视频模型经 ComfyUI，LLM 经 Ollama/LM Studio
-- 全页面 MCP 工具，外部 agent 可截图自查并控制时间线/调色/导出
+- 剧本→导演→分镜→拍摄→剪辑→调色→导出的一体化制作流程，Studio Agent 可代为执行阶段
+- 按镜头自动或手动路由到不同图像/视频生成模型
+- 本地优先：支持 Ollama/LM Studio 本地 LLM 与 ComfyUI 开源权重图像/视频模型
+- 每个页面提供 MCP 工具，外部 agent 可截图自查并操控编辑器
 
 ## 适用场景
 
-- AI 视频短片的分镜生成、连续性检查与重拍队列管理
-- 在自己的电脑上离线跑本地模型完成图像与视频生成
-- 通过外部 agent 自动化剪辑、调色与导出操作
-- 在无限画板上做参考图收集与剧本研究知识图谱
+- 用 AI 生成工作流完成从剧本到成片的短片/广告/微短剧制作
+- 在本地 GPU 上离线运行开源图像与视频模型生成镜头
+- 把分镜参考图转成 3D blockout 做镜头预演
+- 让 Claude Code/Codex 通过 MCP 自动操作时间线、调色与导出
 
 ## 场景标签
 
-`图像生成` `视频生成` `知识图谱` · 领域:内容生成
+`图像生成` `视频生成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  An open-source, local-first film studio for AI video: script → director → storyboard → filming → edit → color → exp
-> L19: workstation**: a macOS-style desktop app (Electron + React) where the script,
-> L22: for fal.ai, Replicate, Gemini, xAI, ElevenLabs and Runway; route every shot to
+> L33: |**Best model per shot**|Pick a model, or choose **Auto** and let the studio route people to Nano Banana / GPT Imag
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `af7db6838da6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `494f533805ac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 515 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
 
-**中小企业的私有化部署 AI Agent 办公工作台**
+**中小企业的自托管 AI Agent 办公工作台**
 
-面向 100 人以下中小企业的开源 AI Agent 工作台，以 Docker Compose 单机部署（6 容器，后端 Go 单二进制）。融合知识库 RAG 溯源问答、断网沙箱代码执行、MCP Server 与飞书/钉钉/企业微信三端群聊接入。提供三级 RBAC 部门隔离、通用人工确认审批（HITL）、5 档权限模式、月度预算熔断与 KV 缓存复用。10 大 Go 接口可插拔，内置 40 套评测集与 Web 评测中心。需接入外部模型 API 或本地 Ollama 才可使用。
+用 Go + React 构建的开源企业 Agent 工作台，集成知识库检索问答、断网沙箱执行、MCP Server、飞书/钉钉/企业微信三端群聊接入与 Web 工作台。以 Docker Compose 单机部署 6 容器运行，内置三级 RBAC、人工确认审批（HITL）、循环轮数上限、预算熔断与 10 大可插拔 Go 接口，模型通过 OpenAI 协议直连多家厂商或本地运行时。README 附六套公开评测集的问答通过率数据与压测结果。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 飞书/钉钉/企业微信三端融合同一套助手，支持 WebSocket/Stream 长连接
-- 全 OpenAI 协议模型直连（DeepSeek/千问/智谱/Kimi/OpenAI/Ollama 等）并支持主备容灾
-- 通用 HITL 审批：技能与内置工具执行前暂停确认，卡片可改参数，同步推送三端
-- 10 大 Go 接口热插拔：RAG/解析/精排/存储/沙箱/IM 可替换
+- 飞书/钉钉/企业微信三端融合同一助手，支持 WebSocket/Stream 长连接
+- 内置部门 RBAC MCP Server，向 Cursor、Claude Code、Dify 暴露知识库检索
+- 10 大 Go 接口可插拔（RAG/解析/精排/存储/沙箱等），可换 LightRAG/RAGFlow/MinerU 等
+- 通用人工确认门控（HITL）：技能与写文件/跑脚本工具可配置执行前审批
 
 ## 适用场景
 
-- 在飞书/钉钉/企微群里 @助手 查制度、审文件、做知识库问答
-- 企业内网私有化部署 AI 助手并做部门权限隔离与离职停权
-- 给 Agent 写入操作配置人工审批门控与循环轮数上限
-- 运行内置 40 套评测集做跨模型/跨向量 A/B 对比
+- 让员工在企微/飞书群聊里 @助手 查公司制度并带原文出处
+- 财务等涉密场景断网本地模型部署，数据不出内网
+- 给部门配月度 AI 预算，超额自动降级到更便宜的模型
+- Agent 写文件/跑脚本前推送审批卡片由人工放行
 
 ## 场景标签
 
-`AI 助手` `文档问答` `RAG` `多智能体` · 领域:Agent 开发
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L2:  CorpDock 企坞：面向 100 人以下中小企业的轻量开源企业级 AI Agent 办公工作台，单机 Docker 3 分钟部署，融合知识库、断网沙箱、MCP 与飞书/钉钉/企业微信三端办公群
 > L5:  CorpDock（企坞）— 专为中小企业打造的轻量开源企业级 AI Agent 工作台
-> L131: - **不锁任何模型厂家**：管理后台可视化配置 **DeepSeek、通义千问、智谱 GLM、Kimi、豆包、OpenAI、Claude、Gemini、vLLM 及本地 Ollama**，支持对话主备模型自动故障转移，还能用「
-> L142:  - **内置部门 RBAC MCP Server（`POST /api/v1/mcp`）**：基于 Streamable HTTP JSON-RPC 2.0，直接向 Cursor、Claude Code、Dify 等外部工具暴
+> L114: - **通用人工确认门控（Universal HITL）**：像给 AI 装上“银行 U 盾”——不只外部 MCP，连**单个技能（`SKILL.md`）**与**内置写文件/跑脚本工具**都能配置执行前暂停审批；确认卡片直观展
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a13659eedaad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c1c6ce620c26` · [字段定义](../../DATASET.md)*

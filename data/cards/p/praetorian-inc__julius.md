@@ -2,9 +2,9 @@
 
 ⭐ 259 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/praetorian-inc/julius) · [官网](https://www.praetorian.com/blog/introducing-julius-open-source-llm-service-fingerprinting/) · 组织维护
 
-**给安全人员识别网络端点上运行的 LLM 服务的指纹工具**
+**给安全人员识别网络端点上运行的是哪种 LLM 服务的指纹工具**
 
-面向渗透测试与攻击面发现场景的 LLM 服务指纹识别工具：向目标端点发送 HTTP 探针，按响应签名匹配并识别运行的服务软件（自托管服务器、网关、MCP、RAG 平台、云服务共 65 类），给出 1-100 特异性评分，并可提取端点可用模型。区分服务识别与模型识别：回答"这个端口跑的是什么服务"而非"哪段文本由哪个模型生成"。仅发送标准 HTTP 请求，不利用漏洞、不绕过认证；以 Go 单二进制分发，离线运行，探针通过 YAML 文件扩展。
+Go 编写的 LLM 服务指纹识别 CLI：向目标端点发送针对性 HTTP 探测，按响应签名匹配，判定其运行的是 Ollama、vLLM、LiteLLM 等 65 种 AI 服务软件中的哪一种，并可提取端点上可用的模型列表。结果按特异性 1-100 打分排序，支持单目标/文件/stdin 输入与 table/JSON/JSONL 输出，探测规则以 YAML 文件形式可扩展，全部探测编译进单一二进制、离线运行。面向渗透测试、攻击面发现与安全评估场景，仅发送标准 HTTP 请求。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 识别 65 类 LLM 服务，覆盖自托管/网关/MCP/RAG/云五类
-- 特异性评分 1-100 排序匹配结果（如 LiteLLM 优先于泛 OpenAI 兼容）
-- YAML 探针文件扩展新服务检测，单二进制离线运行
-- 支持单目标/文件/stdin 输入与 Table/JSON/JSONL 输出
+- 识别 65 种 LLM 服务，覆盖自托管、网关、MCP、RAG/编排与云托管五类
+- 从已识别端点提取可用模型列表，并标注 auth_required 等状态
+- 特异性 1-100 打分，优先匹配最具体的服务名
+- YAML 探测文件可扩展，julius validate 校验自定义规则
 
 ## 适用场景
 
-- 渗透测试中发现开放端口后确认是否为 Ollama 等服务
-- 攻击面梳理时批量扫描资产中的 AI 服务端点
-- 识别端点后进一步提取其可用模型清单
+- 渗透测试中发现开放端口后快速判定是否为 LLM 服务
+- 攻击面清点资产中暴露的 Ollama/vLLM 等自托管推理端点
+- 以 JSON 输出集成进自动化安全评估流水线
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L12: **Julius** is an LLM service fingerprinting tool for security professionals. It detects which AI server software is
+> L14: Unlike model fingerprinting tools that identify which LLM generated text, Julius identifies the **server infrastruc
 > L78: Julius identifies 65 LLM platforms across self-hosted, gateway, MCP, RAG/orchestration, and cloud-managed categorie
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `4c60ecd83fdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b4f254205284` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 674 · Lua · MIT · 推送 2026-12-21 · [GitHub](https://github.com/carlos-algms/agentic.nvim) · 个人维护
 
-**Neovim 内的 AI Agent 聊天界面，兼容任意 ACP 提供方**
+**Neovim 内的 AI Agent 聊天界面，经 ACP 协议接入多家 CLI**
 
-通过 Agent Client Protocol（ACP）将 AI agent 接入 Neovim 的 Lua 插件：插件本身是界面层，推理与配置由外部 ACP 兼容 CLI（Claude、Gemini、Codex、OpenCode、Cursor Agent、Copilot、Cline、Goose 等）承担，复用终端已有的登录认证、MCP 服务器、SKILLs 与子 agent 配置。功能覆盖会话在 Neovim 与终端间互通、会话中切换模型与提供方、文件与选区加入上下文、图片拖入、工具调用审批、diff 预览、斜杠命令补全与多并行会话。要求 Neovim ≥0.11 且自行安装提供方 CLI。
+基于 Agent Client Protocol (ACP) 的 Neovim 插件，在编辑器内提供 AI agent 聊天侧栏。插件本身只做界面与协议客户端，智能由外部 ACP provider CLI（Claude、Gemini、Codex、OpenCode、Cursor Agent 等）承担，复用终端已有配置、登录态、MCP 服务器与子 agent。支持会话在 Neovim 与终端间互换、会话中切换 provider 与模型、工具调用交互审批、diff 预览、图片粘贴、@ 文件补全与斜杠命令。要求 Neovim ≥0.11 且用户自行安装 ACP provider CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 通过 ACP 协议支持任意兼容提供方，会话可在 Neovim 与终端间互通
-- 会话中切换模型与提供方，保留聊天记录
-- 工具调用交互式审批与 diff 预览（并排/行内）
-- 复用终端已有认证与 MCP/SKILLs 配置，无需 API key
+- 兼容任何实现 Agent Client Protocol 的 provider
+- 会话可在 Neovim 与终端间互换恢复，provider 原生管理会话
+- 复用终端已有登录与配置（MCP 服务器、命令、skills、子 agent），无需 API key
+- AI 工具调用交互审批系统与 diff 预览、图片/文件上下文添加
 
 ## 适用场景
 
-- 在 Neovim 中直接与 Claude/Codex 等 agent 对话编辑代码
-- 同时在多个任务上并行运行独立聊天会话
-- 终端开始的会话切到编辑器继续，或反向接续
+- 在 Neovim 中不切终端直接与 Claude/Gemini 等 coding agent 对话
+- 把当前文件或选中代码作为上下文交给 agent 处理
+- 在编辑器内审批 agent 的文件修改并查看 diff
+- 多任务并行运行多个独立聊天会话
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L12: **Agentic.nvim** brings your AI assistant to Neovim through the implementation
 > L18: Agentic.nvim is the interface, your agent is the Brain. This plugin will use all
-> L176: - **Neovim** v0.11.0 or higher
+> L88: - **🔌 Any ACP Provider** - Works with any AI provider that implements the Agent
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `81e806e9f2f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `876854fa61ec` · [字段定义](../../DATASET.md)*

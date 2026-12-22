@@ -2,9 +2,9 @@
 
 ⭐ 232 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Sarthzk/internship-tracker) · [官网](https://t.me/tech_internships) · 个人维护
 
-**面向印度学生自动追踪 190+ 公司官网技术实习岗位的清单**
+**印度科技公司实习岗位自动汇总清单，附 Telegram 提醒**
 
-该仓库维护一份印度地区技术实习岗位清单，由 GitHub Actions 定时抓取 190 余家公司的官方招聘页面，筛选位于印度的技术岗位并与上次结果比对，新岗位写入 data/listings.json 并重新生成页面；当前含 67 条开放实习，按软件工程、数据与 ML、量化、硬件等类别分组。无服务器、无数据库，仓库本身即数据库；通过 Telegram 频道 t.me/tech_internships 推送提醒，90 天内关闭岗位归档于 README-archive.md，各公司监控健康状态记录于 STATUS.md。
+通过 GitHub Actions 定时抓取 190+ 家公司官方招聘页，筛选位于印度的技术类实习岗位，与上次结果对比后将新岗位写入 data/listings.json 并重新生成 README 页面。无服务器、无数据库，仓库本身即数据存储；按软件工程、数据与 ML、量化、硬件等类别组织条目，含岗位年龄、期限、申请链接。提供官方 Telegram 频道推送更新，并维护 90 天已关闭岗位归档与抓取健康状态文件。声明为非官方社区项目，链接指向公司官方招聘页。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GitHub Actions 定时抓取 190+ 公司官网招聘页并增量比对
-- 新岗位写入 data/listings.json 并自动重新生成页面
-- Telegram 频道 t.me/tech_internships 推送岗位提醒
-- 90 天内关闭岗位归档，监控健康状态记录于 STATUS.md
+- GitHub Actions 定时抓取 190+ 家公司官方招聘页并去重更新
+- 无服务器无数据库，仓库即数据源（data/listings.json + 自动生成页面）
+- 按 Software Engineering、Data & ML、Quant、Hardware 等类别组织 66 个开放岗位
+- 官方 Telegram 频道 t.me/tech_internships 推送提醒，附 90 天归档与 STATUS.md 健康状态
 
 ## 适用场景
 
-- 查找印度各大厂与初创公司的技术实习岗位
-- 通过 Telegram 获取新实习岗位上线提醒
-- 按软件工程、数据 ML、量化、硬件等类别浏览岗位
+- 在印学生查找大型科技公司、银行、初创的实习岗位
+- 订阅 Telegram 获取新实习岗位提醒
+- 查看某家公司招聘页是否可被持续追踪（STATUS.md）
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: An automatically updated list of **tech internships in India** (and remote-India) from the career
+> L1: # India Tech Internships Tracker
 > L10: A GitHub Actions job checks each company's official career page on a schedule, keeps only
-> L13: There is no server and no database: this repository is the database.
+> L12: New postings are saved to `data/listings.json` and this page is regenerated.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7c5937eaa639` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `980af73c70d1` · [字段定义](../../DATASET.md)*

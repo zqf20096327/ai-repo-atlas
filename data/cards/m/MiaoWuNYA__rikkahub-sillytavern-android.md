@@ -2,9 +2,9 @@
 
 ⭐ 307 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) · 个人维护 · 中文 README
 
-**安卓 AI 聊天客户端，深度兼容 SillyTavern 卡片与预设**
+**安卓端 AI 聊天客户端，无损导入 SillyTavern 卡**
 
-基于 RikkaHub 的深度定制分支（Kotlin + Jetpack Compose），可作为通用多供应商 AI 聊天应用，也可作为 SillyTavern 兼容端使用：角色卡/世界书/预设/正则按官方语义无损导入。核心机制包括前缀缓存优化（消除逐轮上下文分歧点，含前缀分歧诊断视图）、三层记忆与语义 RAG、Jev 判定小模型（只判定不生成，失败时静默回退）、QuickJS 沙箱插件系统（SHA-256 校验、Zip-Slip 防护）。提供 APK 发布（arm64-v8a，Android 8.0+），支持中国大陆镜像自动回退更新。
+基于 RikkaHub 深度定制的安卓 AI 聊天客户端，Kotlin + Jetpack Compose 原生实现。两条使用路径：一是即插 API 即聊的通用 AI 聊天应用，支持多提供商、流式输出、语音通话、插件工具、记忆与提示前缀缓存省用量；二是从桌面版 SillyTavern 迁移，以官方语义无损导入角色卡、世界书、预设、正则与主题，无需 Termux 或 Node.js。另提供 QQbot、AI 群聊、防空回、主动消息等功能，采用 AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 前缀缓存优化：冻结锚点、确定性宏解析、前缀分歧诊断视图
-- SillyTavern 卡片/世界书/预设/正则/主题按官方语义无损导入
-- Jev 判定模型做记忆筛选与 judge 工具，失败静默回退
-- QuickJS 沙箱插件系统，含完整性校验与网络安全边界
+- SillyTavern 角色卡、世界书、预设以官方语义无损导入
+- 提示前缀缓存优化与多维记忆系统
+- 插件系统与主题高定制
+- 防空回、主动消息、AI 群聊
 
 ## 适用场景
 
-- 安卓手机上直接与各供应商 API 模型聊天
-- 从桌面 SillyTavern 迁移角色卡与世界书到移动端
-- 通过长对话缓存命中降低 token 费用
-- 用插件扩展 AI 可调用工具与页面卡片
+- 在手机上与角色卡进行 AI 对话扮演
+- 从桌面 SillyTavern 迁移到移动端且保留卡与预设
+- 接入 API 中转站并节省缓存用量
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: ### An **AI chat client** for Android that is also a **SillyTavern**-compatible endpoint
-> L18: > - **Just want a good AI chat app**: plug in any API and start talking — multi-provider, streaming, voice calls, p
+> L16: > **A deeply customized fork of RikkaHub**, natively implemented in Kotlin + Jetpack Compose.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `1feb0f759ed7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c6767da97a13` · [字段定义](../../DATASET.md)*

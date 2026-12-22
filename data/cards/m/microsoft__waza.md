@@ -2,9 +2,9 @@
 
 ⭐ 1,557 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**微软的 AI agent 工作流评测 CLI：可重复场景、评分与证据**
+**评测 AI agent 工作流与技能的 Go CLI 工具**
 
-Go 编写的 CLI 工具，用于对 skills、prompts、agent 工作流与自定义 agents 进行评测：编写 author/CLI/MCP 场景，运行带评分的试验，检查证据，并通过 CI 回归门禁集成到持续集成流程。支持 grader、证据记录、OpenTelemetry 遥测导出、checkpoint 与断点续跑等机制。安装方式包括安装脚本二进制、PowerShell、源码构建（需 Go、Git LFS、Make、Node.js、npm）以及 azd 扩展。生成 llms.txt/llms-full.txt 供 AI 工具直接读取文档。
+微软开源的 Go 语言 CLI，用于对 skills、prompts、agent 工作流和自定义 agent 进行评测：编写仓库/CLI/MCP 场景，运行带评分（graders）的试验并查看证据，支持 CI 回归门禁与离线 harness。安装方式包括预构建二进制脚本、源码构建（需 Go、Git LFS、Make、Node.js、npm）以及 azd 扩展形式，独立 CLI 与 azd 扩展各自独立版本化发布。文档可经 llms.txt 索引供 AI 工具直接消费。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Go 编写的 CLI 工具，用于对 skills、prompts、agent 工作流与自定�
 
 ## 能力要点
 
-- 可重复场景的分级试验（graded trials）与证据检查
-- CI 回归门禁与生成的 CI 集成
-- 持久执行：逻辑尝试、lineage、checkpoint 创建与恢复
-- 生成 llms.txt 索引供 AI coding 工具直接消费文档
+- 编写场景、运行评分试验并检查证据的 CLI
+- CI 集成支持回归门禁
+- 提供二进制、源码构建与 azd 扩展三种安装途径
+- 生成 llms.txt/llms-full.txt 供 AI agent 消费文档
 
 ## 适用场景
 
-- 在 CI 中为 agent 工作流设置回归门禁
-- 为自定义 agent 与 skills 编写可重复评测场景
-- 导出执行遥测到 OTLP 收集器做运行监控
+- 为 agent 工作流建立可复现的评测场景
+- 在 CI 中对 agent 行为做回归门禁
+- 审查评测运行的证据与日志
 
 ## 场景标签
 
-`模型评测` `LLM 可观测性` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e7fb57bf60ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `86aadccfaf78` · [字段定义](../../DATASET.md)*

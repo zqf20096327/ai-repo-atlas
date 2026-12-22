@@ -2,9 +2,9 @@
 
 ⭐ 1,556 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/soda-inria/tabicl) · [官网](https://tabicl.readthedocs.io/en/latest/) · 组织维护
 
-**面向数据科学者的开源表格基础模型：零样本分类/回归/预测**
+**面向表格数据分类/回归的开源表格基础模型库**
 
-TabICLv2/TabICL 的官方实现（ICML 2025/2026 论文），是表格基础模型，通过在数百万合成数据集上预训练的 Transformer 进行零样本 in-context learning，单次前向传播完成 fit 与 predict。提供 TabICLClassifier 与 TabICLRegressor，符合 scikit-learn 接口，支持 KV 缓存加速重复推理、CPU/磁盘 offloading 扩展到 50 万样本级数据，另提供时间序列预测、SHAP 解释、单数据集微调（多 GPU）及完整预训练代码。基准测试中无需调参；大数据集推荐 GPU。
+TabICLv2/TabICL 是表格基础模型的官方实现（ICML 2025/2026），通过在数百万合成数据集上预训练的 Transformer 以单次前向传播完成 fit 与 predict，无需超参数调优即支持表格分类与回归，另有零样本时间序列预测、SHAP 可解释性与单数据集微调路径。以 pip 包发布，兼容 scikit-learn 接口；大规模数据依赖 GPU 与 CPU/磁盘 offloading，预训练代码（含合成数据生成）随库开放。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ TabICLv2/TabICL 的官方实现（ICML 2025/2026 论文），是表格基础模�
 
 ## 能力要点
 
-- 零样本表格分类与回归，scikit-learn 兼容，无需超参数调优
-- 预训练代码与合成数据生成全部开源（含三阶段训练脚本）
-- 支持时间序列预测（TabICLForecaster）与 SHAP 解释集成
-- KV 缓存加速重复推理；CPU/磁盘 offloading 支持更大规模数据
+- 单次前向传播联合完成 fit 与 predict，支持 KV 缓存加速重复推理
+- 提供分类、回归、零样本时间序列预测三类估计器，兼容 scikit-learn
+- 开放预训练代码与三阶段训练脚本（含合成先验数据在线生成）
+- 内置分类编码、缺失值处理、离线值检测等预处理，集成 SHAP
 
 ## 适用场景
 
-- 替代传统调参流程，对中小规模表格数据做零样本分类/回归
-- 对时间序列做零样本预测
-- 基于自己的数据集微调或从头预训练表格基础模型
-- 用 SHAP 解释表格模型预测结果
+- 对表格数据做免调参的分类或回归预测
+- 零样本预测时间序列
+- 在单个重要数据集上微调预训练检查点
+- 复现或开展表格基础模型的预训练实验
 
 ## 场景标签
 
-`微调` `模型训练` `数据分析` · 领域:效率与自动化
+`微调` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: # TabICLv2: An open tabular foundation model
 > L12: TabICLv2 is a competitive model for tabular classification and regression
-> L22: forward pass through a pre-trained transformer model.
+> L265: TabICL is a tabular foundation model (like TabPFN).
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `7dffa219968a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3be1caeed26f` · [字段定义](../../DATASET.md)*

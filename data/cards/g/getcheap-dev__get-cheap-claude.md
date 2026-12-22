@@ -1,10 +1,10 @@
 # getcheap-dev/get-cheap-claude
 
-⭐ 660 · Astro · MIT · 推送 2026-12-21 · [GitHub](https://github.com/getcheap-dev/get-cheap-claude) · [官网](https://getcheapclaude.dev/) · 个人维护 · 中文 README
+⭐ 660 · Astro · MIT · 推送 2026-12-21 · [GitHub](https://github.com/getcheap-dev/get-cheap-claude) · [官网](https://getcheapclaude.dev/) · 组织维护 · 中文 README
 
-**Claude 中转站实测对比站：可用率、探针一致率与报价并排查看**
+**Claude API 中转站分组实测与报价对比站**
 
-一个面向 Claude API 用户的测评数据站点（配套仓库），每日归档多家中转站按型号分组的实测数据，指标包括可用率、稳定性、样本数、探针一致率、数据安全等级与每百万 Token 输入/输出报价。README 说明各指标口径并提示样本数、币种与重复计费等比较注意事项。数据来自 Folkbench 公开快照（CC BY 4.0），声明原榜可能含合作档位、部分外链含返佣。本体是数据发布站，README 未包含可运行的代码或安装方式。
+以榜单形式发布 Claude 各型号在中转站线路上的每日实测数据：可用率、稳定性、样本数、探针一致率、数据安全等级与每百万 Token 输入/输出报价，覆盖 6 个型号、15 家中转站，数据来自 Folkbench 公开快照（JSON，CC BY 4.0）。面向需要选用 Claude API 线路的用户，README 同时说明指标解读口径（如探针一致率不可推算换模比例），并披露原榜合作档位与外链返佣情况。仓库本身不含可安装运行的软件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每日归档 6 个型号 × 14 家中转站的实测分组数据
-- 可用率、稳定性、探针一致率、数据安全等级与 Token 报价并列呈现
-- 数据来自 Folkbench 公开 JSON 快照，CC BY 4.0 许可
-- 与 Get Cheap AI、Get Cheap GPT 共用同一批实测数据
+- 按型号给出 15 家中转站的可用率、稳定性与探针一致率实测表
+- 每百万 Token 输入/输出报价，标注币种与 UTC 采样日期
+- 数据安全等级依据运营主体、数据留存政策与核验材料
+- 数据源为 Folkbench 公开 JSON 快照，CC BY 4.0 许可
 
 ## 适用场景
 
-- 在多家 Claude 中转站之间并排比较可用率与报价
-- 查看某个 Claude 型号各分组探针一致率的每日走势
-- 按数据安全等级筛选中转站
+- 选 Claude API 中转线路前查看各站实测可用率与报价
+- 对比两家中转站在同一型号分组上的探针表现
+- 按数据安全等级筛选运营方披露更充分的线路
 
 ## 场景标签
 
- · 领域:LLM 服务测评/信息聚合
+ · 领域:LLM 基础设施/评测信息站
 
 ## 证据(README 行号)
 
 > L1: # Get Cheap Claude · Claude 中转站测评与 API 线路对比
-> L95: 数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。
-> L97: Folkbench · 下载当日公开快照（JSON） · CC BY 4.0
+> L5: > 同一个 Claude 型号，两家中转站的表现差在哪里？在官网并排查看实测分组、可用率、数据安全等级、探针记录和 API 费用。
+> L98: Folkbench · 下载当日公开快照（JSON） · CC BY 4.0
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5779f95c6898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ed8d6dea4495` · [字段定义](../../DATASET.md)*

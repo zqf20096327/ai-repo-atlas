@@ -2,9 +2,9 @@
 
 ⭐ 1,561 · Swift · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
 
-**macOS 隐私优先的原生剪贴板管理器，内置 AI 语义搜索**
+**macOS 本地优先剪贴板管理器，内置语义搜索与 OCR**
 
-面向 macOS 14+ 用户的剪贴板管理器：记录文本、图片、文件、颜色、链接与富文本，支持关键词/正则/类型搜索，基于系统 NLEmbedding 在本机做语义搜索。自动化方面提供条件触发的 Smart Rules（含 JavaScript 插件）、后台 Vision 框架多语言 OCR、光标处上下文建议助手与模板库。隐私上数据默认本地存储，支持 Touch ID/Face ID 解锁、银行卡号等敏感内容跳过捕获；另提供 LAN 加密共享、队列粘贴、CLI 桥接与从同类工具导入历史。以 brew cask 或 dmg 安装。
+面向 macOS 14+ 用户的剪贴板管理工具，记录文本、图片、文件、颜色、链接与富文本，提供关键词/正则/类型搜索，并基于 NLEmbedding 在设备端做语义搜索。AI 相关能力包括后台 Vision 框架多语言 OCR、光标处的上下文剪贴板建议助手，以及识别邮箱/URL/JWT 等文本类型。隐私方面默认本地存储，支持 Touch ID/Face ID 解锁、敏感信息过滤（Luhn 校验）与屏幕共享时隐藏。通过 Homebrew 或 dmg 安装，需授予辅助功能权限。许可为 source-available 的 Deck License，并明确排除 Anthropic 相关主体使用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 基于 NLEmbedding 的本机语义搜索，无需上传数据
-- Vision 框架后台 OCR 自动提取图片文字
-- Smart Rules 自动化工作流，支持 JavaScript 插件
-- LAN 共享采用 AES-GCM 加密与 TOTP 验证
+- 基于 NLEmbedding 的设备端语义搜索
+- Vision 框架后台 OCR，多语言提取图片文字
+- Luhn 算法自动检测银行卡/证件号并跳过捕获
+- 局域网共享采用 AES-GCM 加密与 TOTP 验证
 
 ## 适用场景
 
-- 集中搜索和复用我复制过的文本、图片与文件
-- 把剪贴板内容按模板快速粘贴到工作应用
-- 在多台 Mac 之间局域网共享剪贴板
-- 从 VS Code/Xcode 复制代码时自动带上文件路径和行号
+- 集中管理并搜索 macOS 上的剪贴板历史
+- 在 IDE 与 Figma 间复制代码时保留文件路径与行号锚点
+- 通过局域网加密在多台设备间共享剪贴板
+- 自动化工作流中用智能规则与脚本处理剪贴板内容
 
 ## 场景标签
 
-`工作流自动化` `语义搜索` `OCR` · 领域:效率与自动化
+`语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L2:  The modern, native, privacy-first clipboard manager for macOS.
 > L27: - Search by keyword, regex, or type — with on-device **semantic search** powered by NLEmbedding.
-> L36: - **OCR** — automatically extracts text from images in the background (Vision framework, multi-language).
+> L49: - **Local-first** — your data stays on your Mac by default.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1f0f9e6eeed9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6a23982b296f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 165 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/froggeric/gemini-watermark-and-synthid-remover) · 个人维护
 
-**移除 Gemini/Veo/NotebookLM 可见水印与 SynthID 的跨平台 CLI**
+**跨平台 CLI：去除 Gemini/Veo/NotebookLM 生成的图像与视频水印**
 
-命令行工具，处理 Google Gemini、Veo、NotebookLM 生成的图像与视频：对可见水印做逆向 alpha 混合实现精确移除，对 NotebookLM 视频用 MI-GAN 修复（Neural Engine 或 ONNX Runtime CPU），对不可见 SynthID 采用 SDXL img2img 有损重生成，并可无损剥离 C2PA 来源元数据。每个发布包是自包含单二进制，内置模型；SynthID 操作有损且需首次联网下载 4.7–7.3 GB 模型。README 明确说明不检测 SynthID、不消除服务端记录。
+wmr 是一个 C++20 编写的命令行工具，处理 Google Gemini、Veo、NotebookLM 生成内容的水印：对可见水印做逆向 alpha 混合精确去除，对 NotebookLM 视频用 MI-GAN 模型（CoreML/ONNX Runtime）修补，对隐形 SynthID 用 SDXL img2img 有损再生清除，并可无损剥离 C2PA 来源元数据。每个发布包为自包含单二进制，模型在首次使用时从 Hugging Face 下载并缓存；工具不做 SynthID 检测，且声明无法删除服务端记录。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 可见水印的逆向 alpha 混合精确移除与多水印自动多遍处理
-- SynthID 通过 SDXL img2img 有损重生成，强度经 Google 官方验证器校验（默认 0.10/50 步）
-- 自包含单二进制，macOS 版签名并公证
-- 支持 CoreML/Metal/Vulkan/CPU 多后端与分块 img2img
+- 可见水印逆向 alpha 混合精确去除（Gemini/Veo/NotebookLM）
+- SynthID 经 SDXL img2img 有损再生清除，默认强度经 Google 官方验证器校验
+- 自包含单二进制发布，macOS 包经 Developer ID 签名与公证
+- C2PA/AI 来源元数据容器级无损剥离
 
 ## 适用场景
 
-- 批量去除 Gemini 生成图片上的可见角标
-- 对 Gemini 图片做 SynthID 重生成处理
-- 处理 Veo 与 NotebookLM 视频的水印
-- 剥离 AI 生成图片的 C2PA 元数据
+- 清理 Gemini 生成图片上的菱形 logo 水印
+- 去除 Veo/NotebookLM 视频水印并做批量目录处理
+- 对含 SynthID 的图片执行有损再生以清除隐形水印
+- 剥离 AI 生成图像的 C2PA 来源元数据
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dcba91792a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `54726968e831` · [字段定义](../../DATASET.md)*

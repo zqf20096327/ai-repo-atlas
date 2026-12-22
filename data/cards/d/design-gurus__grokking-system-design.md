@@ -2,9 +2,9 @@
 
 ⭐ 486 · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/design-gurus/grokking-system-design) · [官网](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=repo-homepage) · 组织维护
 
-**免费开放的系统设计面试备考知识库：30 模式、59 题、122 公司指南**
+**求职者用的免费开源系统设计面试学习资料库**
 
-DesignGurus.io 课程《Grokking the System Design Interview》的免费开放伴随仓库，采用 CC BY 4.0 许可，浏览器免费阅读、无需账号。内容以「构件块而非背题」为方法：30 个模式（缓存、分片、复制、一致性等）、59 道按难度分层的题目解析、面试七步框架、35 张速查表、8 条按备考时长划分的学习路线，以及 122 家公司的面试指南与 19 篇分布式系统深读；另含 AI/LLM 系统设计题专类并提供速查表 PDF 下载。
+作为 DesignGurus.io 付费课程的免费开源伴随资料，以模式化方法准备系统设计面试：收录 30 个模式、59 道设计题解析、122 家公司指南、19 篇分布式系统深入分析、35 张速查表与 8 条学习路线图，共 146 张图。内容按面试时间紧迫度（1 天/1 周/6 周）与职级（应届/资深/Staff/管理者）组织路线，浏览器直接阅读，无需账号；另有下载版 PDF 速查表。其中 AI/LLM 系统设计为独立题目类别，并有配套仓库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ DesignGurus.io 课程《Grokking the System Design Interview》的免费开放�
 
 ## 能力要点
 
-- 30 个系统设计模式（含 API 网关、saga、事件溯源等）与七步面试框架
-- 59 道按 Basic/Advanced/Expert 分层的题目解析与练习题库
-- 122 家公司面试指南与 19 篇分布式系统案例深读（Dynamo、Kafka、Spanner 等）
-- 含 AI/LLM 系统设计题专类：RAG、LLM 推理平台、GPU 集群调度等
+- 30 个模式（缓存、分片、复制、一致性哈希等）作为可复用构件
+- 59 道设计题按基础/进阶/专家分级，含 8 题 AI/LLM 系统设计
+- 122 家公司面试指南与 8 条按时间/职级划分的学习路线
+- 35 张速查表与 8 份学习计划可打包下载 PDF
 
 ## 适用场景
 
-- 按 1 天/1 周/6 周等学习计划准备系统设计面试
-- 查找某家公司的签名面试题与考察重点
-- 复习缓存、分片、一致性等分布式系统基础知识
-- 准备 RAG、LLM 网关等 AI 系统设计类面试题
+- 按 6 周学习路线系统准备系统设计面试
+- 面试前查目标公司的常见问题与考察重点
+- 复习缓存、分片等分布式构件与权衡取舍
+- 准备 AI 实验室的 RAG、LLM 推理平台类设计题
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ DesignGurus.io 课程《Grokking the System Design Interview》的免费开放�
 
 > L10: Most candidates prepare by memorizing answers to a list of questions, then meet a question that is not on the list.
 > L12: **30 patterns · 59 questions · 122 company guides · 19 deep dives · 35 cheat sheets · 8 roadmaps · 146 diagrams**
-> L88: The fastest-growing question category, asked heavily by AI labs and increasingly by big tech. These are written for
+> L88: ### AI and LLM systems
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `48bd76a767c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d244409ee582` · [字段定义](../../DATASET.md)*

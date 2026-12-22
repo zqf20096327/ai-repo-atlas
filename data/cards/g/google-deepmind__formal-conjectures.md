@@ -2,9 +2,9 @@
 
 ⭐ 1,562 · Lean · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/formal-conjectures) · [官网](https://google-deepmind.github.io/formal-conjectures/) · 组织维护
 
-**面向 Lean 4/mathlib 的数学猜想形式化语句数据集**
+**为形式化数学社区提供 Lean 4 猜想形式化陈述集合**
 
-由 DeepMind 维护的 Lean 4 猜想语句集合，依赖 mathlib，收录仅有形式化陈述而无证明的开放猜想，按猜想来源类型组织目录。目标是成为自动定理证明器与自动形式化工具的基准，并通过形式化澄清猜想的精确含义。以 lake 管理项目，安装 elan/lake/lean 后运行 lake exe cache get 与 lake build 构建；追踪 mathlib 月度发布，用不可变 tag（bench-v{N}-lean4.{X}.{Y}）发布稳定基准快照。计划借助 AlphaProof 辅助检查误形式化，并依赖人工审阅。
+DeepMind 发起的 Lean 4 项目：仅形式化开放猜想的陈述（不含证明），依赖 mathlib，按来源类型组织目录，含可上游 mathlib 的工具目录与允许扩展依赖的 Frontier 目录。定位为自动定理证明器与自动形式化工具的基准，按月跟踪 mathlib 发布，并以不可变标签提供稳定基准快照。安装需先安装 elan/lake/lean 工具链再执行 lake 命令。计划利用 AlphaProof 周期性检查误形式化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Lean 4 + mathlib 形式化的猜想语句集合（不含证明）
-- 作为自动定理证明器与自动形式化工具的基准，提供不可变 bench tag 快照
-- 通过 @[category]/@[question] 等属性标注语句，目录按猜想来源组织
-- 形式化准确性依赖人工审阅，并计划定期用 AlphaProof 检查潜在误形式化
+- 仅收录陈述形式的开放猜想，补充已有定理证明语料
+- 提供带版本号的不可变基准快照标签
+- 计划用 AlphaProof 协助识别潜在误形式化
+- 按月跟踪 mathlib 发布并自动打 git 标签
 
 ## 适用场景
 
-- 为自动定理证明或自动形式化工具提供评测基准
-- 查阅猜想在 Lean 中的精确形式化表述
-- 发现 mathlib 尚缺的定义以推动其扩展
+- 作为自动定理证明器的评测基准
+- 通过形式化澄清猜想的精确含义
+- 为 mathlib 发现和补充缺失定义
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L8: A collection of formalised statements of conjectures in
 > L22: * Become a great benchmark for automated theorem provers and automated
-> L27: It is our hope that this initiative will form the seed of a much richer dataset of
+> L28: formalised conjectures.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d03f36922f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `06c762902505` · [字段定义](../../DATASET.md)*

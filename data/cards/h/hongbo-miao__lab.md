@@ -2,9 +2,9 @@
 
 ⭐ 303 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
-**个人研发实验室仓库：分享跨多领域技术栈与实践**
+**个人研发实验室仓库：探索并分享多领域技术实践**
 
-一个个人研究与开发实验室仓库，自述目的是促进知识分享。README 以架构图与分领域技术栈清单为主体，覆盖 Web、移动端（iOS/Android/React Native）、桌面（Qt）、多语言 API 服务器（Rust/Go/Python/Node.js）、云原生（Kubernetes 生态）、监控、数据工程等模块；同时接入 GitHub Actions、Codecov、Codacy、DeepWiki 等自动化与质量徽章。内容为技术栈罗列与架构说明，未给出安装或运行步骤。
+作者的个人研发实验室，以技术栈清单形式组织多个方向的探索内容，覆盖 Web、iOS/Android、桌面、多语言 API Server（Rust/Go/Python/Node.js）、负载测试、云原生 Kubernetes、监控与数据工程等模块，并包含 MLX/Core ML 端侧推理、LLM 应用框架（Rig/PydanticAI）等 AI 相关条目。仓库自述为技术试验场，部分设置偏实验性；README 未提供独立安装步骤，工具链依赖较广。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 Web/移动/桌面/API 服务器/云原生/监控/数据等模块组织技术栈清单
-- 接入 GitHub Actions、Codecov、Codacy、HTTP Observatory 等质量与安全徽章
-- 提供仓库架构图并提示理解技术取舍后再引入
+- 跨 Web/移动/桌面/API Server 的多语言技术栈清单
+- 包含 iOS 端 MLX/Core ML 的 LLM、ASR、TTS、文生图推理条目
+- 云原生模块覆盖 Kubernetes 生态、服务网格与可观测性工具
+- 数据模块覆盖摄取、编排与流批处理框架
 
 ## 适用场景
 
-- 参考多语言 API 服务器（Rust/Go/Python/Node.js）的技术选型组合
-- 了解 Kubernetes 云原生与可观测性组件的搭配方式
-- 查阅 iOS 端 Core ML/MLX 语音与图像模型框架的选型
+- 参考他人如何组织全栈与云原生技术实验环境
+- 了解 iOS 端侧 LLM 与语音模型推理的技术选型
+- 对比多语言 API Server 框架的组件搭配方式
 
 ## 场景标签
 
- · 领域:软件工程/知识分享
+ · 领域:软件工程/多云原生技术探索
 
 ## 证据(README 行号)
 
-> L36: A personal research and development (R&D) lab that facilitates the sharing of knowledge.
-> L40: The diagram illustrates the repository's architecture, which is considered overly complex. It is essential to thoro
-> L47: # 🧱 Tech Stack
+> L36: A personal research and development (R&D) lab for exploring ideas and sharing knowledge.
+> L40: This repository is a playground for exploring different technologies and architectural approaches. Some setups may 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d026e33bc141` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a39fa220d2c3` · [字段定义](../../DATASET.md)*

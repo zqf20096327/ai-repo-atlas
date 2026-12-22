@@ -2,15 +2,15 @@
 
 ⭐ 256 · Kotlin · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/llamatik/Llamatik) · [官网](https://www.llamatik.com) · 组织维护
 
-**Kotlin 多平台端侧 AI SDK：LLM/语音/图像/Agent 一套 API**
+**Kotlin 多平台端侧 AI SDK：本地 LLM、语音转写与图像生成**
 
-面向 Kotlin Multiplatform 开发者的端侧 AI SDK，覆盖三层：core 提供对 llama.cpp、whisper.cpp、stable-diffusion.cpp 的 Kotlin 绑定，直接产出文本生成、语音转录、图像/视频生成结果；sdk 抽出聊天、模型管理、RAG 向量存储与 Agent DSL；sdk-agent 提供 AgentRuntime、权限管理、9 个平台工具与工作流引擎。默认完全离线，可选自托管服务器或远程推理，服务器连接当前为明文 HTTP。
+面向 Kotlin Multiplatform 的端侧 AI SDK，覆盖 Android、iOS、Desktop（JVM）与 WASM，分三个模块：core 提供 llama.cpp/whisper.cpp/stable-diffusion.cpp 的 Kotlin 绑定，支持文本生成、语音转写、文生图/文生视频；sdk 提供聊天、模型管理、RAG 向量存储与 Agent Framework DSL；sdk-agent 提供带权限管理与审计日志的 AgentRuntime。默认完全离线运行，无需 Python 与服务器，可选自托管服务器做远程推理（当前为未加密 HTTP）。2026 年获 Kotlin Foundation Grant。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- core 层直接绑定 llama.cpp/whisper.cpp/stable-diffusion.cpp 实现端侧推理
-- Agent { } DSL 与 AgentRuntime：内存、工具、工作流、权限与审计
-- RAG 向量存储（持久化、余弦相似度、MMR、上下文检索）
-- 支持 Android/iOS/Desktop(JVM)/WASM，含流式输出与 VLM 图像分析
+- 单一 Kotlin API 封装 llama.cpp / whisper.cpp / stable-diffusion.cpp 三个推理引擎
+- Agent Framework DSL：记忆（5 种）、工具、流式输出、工作流与事件钩子
+- RAG 向量存储（余弦相似度、MMR、retrieveContext）与 embeddings 支持
+- 默认全离线运行，模型与数据不出设备，支持设备间模型共享
 
 ## 适用场景
 
-- 在 Android/iOS 应用中离线运行聊天与助手功能
-- 构建本地 RAG 系统与混合（离线优先、在线回退）应用
-- 端侧语音转文字与文生图/文生视频
-- 游戏内 AI 对话与程序化剧情生成
+- 在 Android/iOS 应用中集成离线端侧聊天与助手
+- 构建本地 RAG 系统
+- 离线语音转写与设备端图像/视频生成
+- 开发带工具调用与权限管理的 agent 应用
 
 ## 场景标签
 
-`图像生成` `视频生成` `RAG` `语音识别` · 领域:内容生成
+`Agent 框架` `图像生成` `RAG` `语音识别` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L87: **Llamatik** is a Kotlin Multiplatform AI SDK that covers the full stack — from low-level on-device inference to hi
-> L91: - 🔬 **Inference Library** (`com.llamatik:core`) — direct Kotlin bindings to the best open-source native inference e
-> L126: ### 🧠 LLM Inference (`com.llamatik:core` · llama.cpp)
+> L5:  Run AI locally on Android, iOS, Desktop and WASM — using a single Kotlin API.
+> L88: **Llamatik** is a Kotlin Multiplatform AI SDK that covers the full stack — from low-level on-device inference to hi
+> L92: - 🔬 **Inference Library** (`com.llamatik:core`) — direct Kotlin bindings to the best open-source native inference e
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5c88d58a2f06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `69c34ead8a83` · [字段定义](../../DATASET.md)*

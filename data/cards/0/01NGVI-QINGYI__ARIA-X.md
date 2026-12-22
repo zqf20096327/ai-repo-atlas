@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/01NGVI-QINGYI/ARIA-X) · [官网](https://01ngvi-qingyi.github.io/ARIA-X/) · 个人维护 · 中文 README
 
-**本地优先的安全研究自主推理 agent：从探索到证据报告**
+**面向本地隔离环境安全研究的自主代理引擎与控制台**
 
-基于 Python 3.11+ 标准库、零第三方依赖的安全研究 agent 引擎，融合 Cairn 的状态黑板、ARTEX 的编排图谱与 PentAGI 的执行模型。运行主循环为 bootstrap→reason→dispatch→worker→persist→report，Planner 生成意图、Worker 调用工具验证，全程记录于 SQLite 15 表状态图。通过 Scope 白名单、命令策略、审批门与四维预算（时间/LLM 调用/Token/工具调用）控制执行边界，每次运行产出 report.md/html 与 findings.json。作者声明仅限本地隔离实验环境学习与研究，严禁真实攻击。
+基于 Python 标准库构建（CPython 3.11+，无第三方依赖）的自主安全研究与渗透测试代理引擎，融合 Cairn 状态搜索、ARTEX 编排图谱与 PentAGI 执行模型的思想，以独立实现落地。Planner 生成研究意图、Worker 调用工具收集事实，全程记录于 SQLite WAL 持久化状态图，最终产出 report.md/report.html/findings.json 三份证据报告。内置 31 个工具，通过 Scope 白名单、命令策略与审批门拦截越界与高风险操作，支持四维预算护栏与断点续跑。作者约定仅限隔离本地实验环境，严禁用于真实攻击。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 纯标准库零依赖，离线 demo 无需 API Key 与网络
-- OpenAI 兼容接口与 Anthropic 多模型路由，支持按角色覆盖模型
-- Scope 白名单 + 审批门 + 四维预算护栏的受控执行
-- 31 个内置工具与 SQLite 15 表状态图、证据哈希审计
+- 纯标准库零依赖，./aria-x demo 离线跑通内置靶场全闭环，无需 API Key 与网络
+- 多模型路由：原生支持 OpenAI 兼容接口与 Anthropic，按角色覆盖模型，内置 mock/scenario 替身
+- Scope 白名单 + 命令策略 + auto/ask/deny 审批门在工具入口统一拦截并审计
+- 每次运行生成三语证据报告（report.md/html 与 findings.json），支持多跳攻击链组合
 
 ## 适用场景
 
-- 在本地隔离靶场中跑通自主调查到报告的全流程
-- 为安全研究工作流接入多模型路由与断点续跑
-- 解析 nmap/nuclei/ffuf 扫描结果并生成证据报告
+- 在本地隔离靶场中学习和研究自主安全代理的工作机制
+- 以可审计证据链方式记录安全验证任务的探索过程
+- 离线解析 nmap/nuclei/ffuf/Impacket 扫描结果并回流入状态图
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: **ARIA-X 将自主推理、受控工具执行与证据管理整合为一套可复盘的安全研究工作流。** 面向本地及隔离实验环境，基于 Python 标准库构建，支持离线运行，并把每一步探索记录为可追溯的状态与证据。
-> L41: > Planner 负责生成研究意图，Worker 负责验证并收集证据；`Fact / Intent / Finding` 黑板与持久化图谱记录整个过程。`Scope`、执行预算、命令策略与审批门贯穿工具调用，最终形成可追溯的发现
-> L72: - **多模型路由与确定性测试替身**：原生支持 OpenAI 兼容接口（DeepSeek、GLM、MiniMax、vLLM、Ollama、OpenRouter 等）与 Anthropic，支持按角色覆盖模型（`[llm.role
+> L30: **ARIA-X 将自主推理、受控工具执行与证据管理整合为一套可复盘的安全研究工作流。** 面向本地及隔离实验环境，基于 Python 标准库构建，支持离线运行，并把每一步探索记录为可追溯的状态与证据。
+> L70: - **多模型路由与确定性测试替身**：原生支持 OpenAI 兼容接口（DeepSeek、GLM、MiniMax、vLLM、Ollama、OpenRouter 等）与 Anthropic，支持按角色覆盖模型（`[llm.role
+> L221:  - **合规与免责**：使用者自行承担所在法域合规责任（含中国大陆《网络安全法》《数据安全法》《个人信息保护法》等）。软件按“原样（AS IS）”提供，不作任何担保，作者不对使用产生的任何损失或法律后果负责；下载或运行即视为同
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2b6d5c5c79a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9e478e2e9a40` · [字段定义](../../DATASET.md)*

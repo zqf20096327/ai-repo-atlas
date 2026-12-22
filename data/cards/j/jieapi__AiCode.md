@@ -2,9 +2,9 @@
 
 ⭐ 548 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/jieapi/AiCode) · [官网](https://aicode.murk.top) · 个人维护 · 中文 README
 
-**在 Android 手机上运行的 AI 编程 Agent，内置 Linux 开发环境**
+**在 Android 手机上运行的 AI 编程 Agent，内置 Linux 环境**
 
-AiCode 是运行在 Android 上的通用 AI Coding Agent，内置基于 Termux 与 PRoot 的 Alpine Linux 容器与多标签终端，Agent 可读写文件、执行 Shell 命令、运行构建工具；也支持远程 SSH 作为执行后端。产品本身不内置模型、不绑定供应商，用户自行配置模型、密钥与端点，兼容 OpenAI/Anthropic/Gemini 三类协议。附带代码编辑器、Git 可视化、MCP 协议扩展、插件商店、检查点回滚与子代理并行等机制。需 Android 8.0+，从 GitHub Releases 下载安装包。
+AiCode 是安装于 Android 的 AI Coding Agent 应用：内置基于 Termux 与 PRoot 的 Alpine Linux 容器和终端，AI 可读写文件、执行 Shell 命令、运行构建工具，也支持远程 SSH 或 Shizuku 作为执行后端。应用不内置模型、不绑定供应商，通过 OpenAI/Anthropic/Gemini 三类协议接入自配的模型与密钥。附带代码编辑器、Git 可视化、MCP 工具扩展、插件系统、检查点回滚与多 Key 轮换等功能。需 Android 8.0+（arm64/x86_64），从 GitHub Releases 下载安装包使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AiCode 是运行在 Android 上的通用 AI Coding Agent，内置基于 Termux �
 
 ## 能力要点
 
-- 内置 Alpine Linux 容器与终端，代码编写、调试、构建在手机本地完成
-- 支持本地（stdio）与远程（HTTP）MCP 服务器扩展 AI 工具能力
-- 检查点机制在改动前自动记录文件快照，支持一键回滚
-- 三种权限模式（BUILD/PLAN/AUTO）控制 AI 工具授权
+- 内置 Alpine Linux 容器与多标签终端，代码编写到构建在手机本地完成
+- 模型无关：兼容 OpenAI/Anthropic/Gemini 协议，供应商与密钥自配，支持多 Key 轮换
+- 支持 MCP 协议（stdio/HTTP）动态扩展工具，并提供插件系统与 TypeScript SDK
+- BUILD/PLAN/AUTO 三种权限模式与改码前自动快照的一键回滚
 
 ## 适用场景
 
-- 没有电脑时在手机上完成代码编写与构建
-- 通过 SSH 在手机上管理远程服务器上的项目
-- 接入自定义模型供应商进行移动端 AI 辅助开发
+- 没有电脑时在手机上完成写代码、调试与构建
+- 通过 SSH 把手机当作远程服务器的移动开发终端
+- 接入自定义供应商或本地网关的模型进行 AI 辅助编程
+- 用 MCP 服务器和插件扩展 Agent 的工具能力
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e029ba7b6c9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e6beee273f14` · [字段定义](../../DATASET.md)*

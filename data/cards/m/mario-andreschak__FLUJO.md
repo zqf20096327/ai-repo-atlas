@@ -2,9 +2,9 @@
 
 ⭐ 677 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**可视化构建本地优先多 Agent 工作流的 MCP 编排工作台**
+**可视化构建私有 AI Agent 与自动化流程的本地工作台**
 
-本地优先的开源 AI 工作区：一次保存模型与应用连接，用自然语言步骤或可视化图节点（分支、循环、子流程、handoff）构建可复用 Agent；通过 MCP 连接文件、浏览器、API 等工具，支持断点调试、工具调用审批，并可按计划、Webhook、文件变化等触发器自动化运行。工作区存储在本机，云端模型只接收发送的请求。提供桌面安装包、npm/npx、Docker 与源码构建方式；外部可经 OpenAI 兼容 API、MCP transport 与本地 MCP 代理复用配置。
+FLUJO 是开源、本地优先的 AI 工作区：一次保存模型与应用连接，用自然语言步骤或图节点构建可复用 Agent，支持分支、循环、子流与多 Agent 交接。通过 MCP（Model Context Protocol）接入文件、浏览器、API 等工具，内置可视化调试器、断点与工具审批。同一套 Agent 可在聊天、定时/事件自动化和外部软件中复用，并提供 OpenAI 兼容 API 与 MCP 传输供其他客户端调用。工作区存储在本机；云端模型请求仍会发送至相应服务商。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 图式 Agent Builder：Easy 自然语言步骤与 Expert 可视化节点两种视图
-- MCP 原生连接：curated apps、MCP Registry、远程 URL、GitHub 仓库、本地命令
-- 可视化调试器：断点、单步执行、状态检查、上下文窗口计量
-- 多触发器自动化：计划、Webhook、文件变化、工具轮询、页面变化、流程事件
+- 图形化 Agent Builder：Easy 模式逐步描述，Expert 模式连接 Start/AI/应用/子流/Finish 节点
+- MCP-native 工具接入：MCP Registry、远程 URL、GitHub 仓库或本地命令，带工具检查器
+- 可视化调试：断点、逐节点步进、执行前后的状态检查，可选工具调用审批
+- 自动化触发器：定时 cron、Webhook、文件变更、工具轮询、网页变更、流程完成事件
 
 ## 适用场景
 
-- 零代码搭建连接自有模型与工具的私人 Agent
-- 将保存的流程接入计划任务或 Webhook 实现自动化
-- 通过 OpenAI 兼容 API 或 MCP 把流程暴露给 Cline、Cursor 等客户端
+- 不写代码、用图形界面搭建自己的多 Agent 工作流
+- 把保存的 Agent 通过 OpenAI 兼容 API 接入 Cline、Cursor 等外部工具
+- 定时任务自动化，如每日报告生成、文件夹文件出现时自动处理
+- 通过 WhatsApp MCP 服务器搭建自动回复流程
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `Agent 框架` `编码 Agent` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d4318b6797b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aa08e3b3a576` · [字段定义](../../DATASET.md)*

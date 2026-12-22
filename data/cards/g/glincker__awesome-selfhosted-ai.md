@@ -1,10 +1,10 @@
 # glincker/awesome-selfhosted-ai
 
-⭐ 340 · JavaScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 个人维护
+⭐ 340 · JavaScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/glincker/awesome-selfhosted-ai) · [官网](https://github.com/glincker/awesome-selfhosted-ai/blob/main/LIVE.md) · 组织维护
 
-**可自托管的开源 AI 项目精选清单（332 个，每周健康检查）**
+**可自托管开源 AI 项目的健康检查清单（331 项）**
 
-收录 332 个可在自有硬件或服务器上运行的开源 AI 项目，按本地 LLM、聊天界面、编码助手、文档 AI/OCR、微调训练、家庭个人 AI、图像视频生成等类别组织。每周通过 GitHub API 检查各项目健康状态，已归档、删除或一年无动静的项目自动移入 UNMAINTAINED.md，并提供含 stars、最近推送与许可证的健康表。清单本身不含安装教程，以条目链接加简述形式呈现。
+一个策展型清单仓库，收录 331 个可运行在自有硬件或服务器上的开源 AI 项目，覆盖本地 LLM、聊天界面、Agent、MCP 服务器、RAG、语音与图像生成等类别。每周任务通过 GitHub API 检查每个收录项目，将已归档、删除或沉默超过一年的条目移入 UNMAINTAINED.md，并维护带 star 数、最近推送与许可证的健康表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 332 个项目覆盖本地 LLM、聊天 UI、agent、MCP、RAG、语音与图像生成
-- 每周 GitHub API 健康检查，自动归档停更项目
-- 提供含 stars、last push、license 的实时健康表
-- 共 11.1M stars，标记 320 个近 90 天活跃项目
+- 收录 331 个自托管开源 AI 项目，其中 319 个近 90 天活跃
+- 每周通过 GitHub API 自动健康检查，过期项目移入 UNMAINTAINED.md
+- 按 Agents、Chat Interfaces、Coding Assistants、OCR、微调训练等类别组织
+- 提供含 star 数、最近推送与许可证的实时健康表
 
 ## 适用场景
 
-- 为 homelab 搭建自托管 AI 服务时挑选项目
-- 查找可本地运行 LLM 的聊天界面或 agent 框架
-- 定期了解自托管 AI 生态中仍在维护的项目
+- 为自己的服务器挑选可自托管的开源 AI 工具
+- 按类别浏览 Agent 框架、聊天前端或文档解析方案
+- 查找仍在活跃维护的本地 LLM 相关项目
 
 ## 场景标签
 
@@ -37,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: 332 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job
+> L1: # Awesome Self-Hosted AI Awesome
+> L5: 331 projects across local LLMs, chat interfaces, agents, MCP servers, RAG, speech and image generation. A weekly job
 > L11: ## Contents
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6238b296eca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ea9804d5a99d` · [字段定义](../../DATASET.md)*

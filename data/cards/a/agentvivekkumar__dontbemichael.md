@@ -2,9 +2,9 @@
 
 ⭐ 1,570 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**给小企业的本地多 Agent 办公室桌面应用**
+**为小企业运行一支 AI 代理办公室的桌面应用**
 
-Don't Be Michael 是一款 Electron 桌面应用，在本机运行一组 Claude Code agent 组成的小企业办公室：每个团队成员有明确职责、独立文件夹和记忆，管理者 Michael 负责分配工作、主持每小时 standup，仅把需要决策的事项提交给用户。支持按业务类型建议起始团队（财务、客服、销售、市场等），每个岗位可绑定专属邮箱（Gmail/Google Workspace/iCloud/IMAP），发送权限分 Can send / Send on approval / Draft only 三档。本地运行，依赖用户已有的 Claude 订阅或 Anthropic API key。
+基于 Claude Code 的桌面应用（Electron），为本地产出多代理协作：按业务类型推荐团队，每个成员是带独立文件夹与记忆的代理，Michael 作为主管路由任务。支持接入 Gmail/IMAP 多邮箱、按成员分配收发权限（直接发送/审批后发送/仅草稿）、定时任务、后台整理的长期记忆、熔断与审批机制。本机运行，复用已有 Claude 订阅，也可用 Anthropic API key。MIT 许可，状态为 early release。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Don't Be Michael 是一款 Electron 桌面应用，在本机运行一组 Claude 
 
 ## 能力要点
 
-- 每个团队成员为独立 Claude Code agent，拥有自己的文件夹、记忆与邮箱
-- 邮箱权限三档控制：直接发送、需审批、仅草稿，同类邮件可一次性授权并支持撤销
-- 成员记忆含后台整理，自动合并更新偏好与任务步骤
-- 循环失败/卡住的 agent 由应用自动重启或暂停
+- 每个业务角色是独立 Claude Code 代理，拥有自己的文件夹与记忆
+- 多邮箱接入（Gmail/IMAP 等），按成员控制读取与发送权限
+- Michael 主管统一路由任务并每小时运行 standup
+- 审批流、熔断与记忆整理等治理机制
 
 ## 适用场景
 
-- 让多个 AI agent 分岗位处理公司客服与销售邮箱
-- 按业务类型快速搭建一支带审批机制的 AI 办公团队
-- 通过 Needs you 面板集中审批 AI 代拟的邮件
+- 让多个 AI 代理分工处理企业邮件与日常事务
+- 给客服/销售邮箱配置自动应答与审批流程
+- 用现有 Claude 订阅在本机运行多代理办公
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `33f63373e735` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bb7550f404e0` · [字段定义](../../DATASET.md)*

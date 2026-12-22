@@ -2,9 +2,9 @@
 
 ⭐ 121 · 推送 2026-12-20 · [GitHub](https://github.com/TirendazAcademy/Awesome-Data-Science-Resources) · 个人维护
 
-**数据科学/ML/深度学习/数据工程/SQL 学习资源清单**
+**数据科学与机器学习免费学习资源清单**
 
-以分类目录形式组织的 Awesome 类资源清单，按数据科学、机器学习、ML 工程、深度学习、生成式 AI、NLP、数据工程、SQL 等板块收录免费书籍、课程、博客、工具、数据集、项目与仓库链接。无代码、无运行时，内容为外部资源的链接聚合，维护者声明会持续更新。面向学习数据科学与机器学习的读者，用于查找教材、课程与实践项目。
+以 awesome 清单形式整理的数据科学学习资源目录，按数据科学、机器学习、机器学习工程、深度学习、生成式 AI、NLP、数据工程、SQL 等板块组织，收录免费书籍、博客、课程、项目、数据集、工具与相关仓库链接。面向希望系统学习数据科学与机器学习的学习者，内容为链接汇编，无代码实现，作者声明会持续更新并接受 star/watch 跟踪。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按数据科学/ML/深度学习/NLP/数据工程/SQL 等板块组织的资源链接
-- 收录免费书籍、课程、博客、工具、数据集与项目仓库
-- 包含生成式 AI 与 LangChain 相关教程条目
+- 按 8 大板块组织：数据科学/ML/ML 工程/深度学习/生成式 AI/NLP/数据工程/SQL
+- 收录免费书籍、博客、课程、项目、数据集、工具等多类资源
+- 深度学习板块单独列出 TensorFlow/PyTorch/Keras 等框架链接
 
 ## 适用场景
 
-- 寻找数据科学入门与进阶的免费书籍和课程
-- 为学习 ML/深度学习挑选实践项目与数据集
-- 查找 SQL 练习资源与数据工程项目参考
+- 寻找数据科学入门书籍与课程
+- 按主题查找机器学习练手项目与数据集
+- 了解深度学习框架的学习教程入口
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 
 > L1: # 🔶 Welcome to Awesome Data Science Resources 🔶
 > L9: # 🚀 DATA SCIENCE
-> L287: 🚀 We'll update this repo once I find new sources so don't forget to watch this repo. If you enjoy this repo, give 
+> L288: 🚀 We'll update this repo once I find new sources so don't forget to watch this repo. If you enjoy this repo, give 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `443f79e5876e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `50fc046cd882` · [字段定义](../../DATASET.md)*

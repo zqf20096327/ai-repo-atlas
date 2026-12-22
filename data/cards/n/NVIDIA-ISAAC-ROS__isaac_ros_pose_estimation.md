@@ -4,7 +4,7 @@
 
 **为机器人开发者提供 GPU 加速的 3D 物体位姿估计 ROS 2 包**
 
-包含三个 ROS 2 包（isaac_ros_foundationpose、isaac_ros_dope、isaac_ros_centerpose），用 GPU 加速的 DNN 推理预测物体位姿，输出可融合深度信息用于导航或操作。三个包在是否需重训、TAO 支持、速度与成熟度上各有差异：FoundationPose 无需微调即可处理未见物体并支持跟踪；DOPE 需预训练模型；CenterPose 对已知类别做检测与 6-DoF 估计。推理依赖 Isaac ROS DNN Inference 的 Triton 或 TensorRT，性能表覆盖 Jetson/AGX Orin/x86+RTX 等平台。
+NVIDIA Isaac ROS 下的三个 ROS 2 包集合，通过 GPU 加速的 DNN 推理预测物体 3D 位姿：isaac_ros_foundationpose 基于 FoundationPose 预训练模型，支持无需微调的新物体位姿估计与跟踪；isaac_ros_dope 需要针对目标物体训练的 DOPE 预训练模型；isaac_ros_centerpose 在已知物体类别上做检测并回归 6-DoF 位姿。推理依赖 Isaac ROS DNN Inference 提供的 Triton/TensorRT，预处理依赖 DNN Image Encoder。安装与使用需参考 Isaac ROS 官方文档。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三个 ROS 2 位姿估计节点：FoundationPose、DOPE、CenterPose
-- FoundationPose 无需微调即可估计未见物体位姿并支持跟踪
-- 依赖 Triton/TensorRT 进行 GPU 加速 DNN 推理
-- 给出 Jetson/Orin/x86 多平台性能数据表
+- 三个 ROS 2 包支持物体 3D 位姿估计，覆盖预训练模型推理
+- FoundationPose 支持无需微调的新物体位姿估计与跟踪（Jetson Thor 上跟踪超 120 FPS）
+- CenterPose 对已知物体类别输出检测、2D 关键点与 6-DoF 位姿
+- 提供 AGX Thor/AGX Orin/DGX Spark/x86+RTX 等多平台性能数据
 
 ## 适用场景
 
-- 机器人抓取与操作前估计物体 3D 位姿
-- 为导航系统提供物体位置与距离感知
-- 在 Jetson 平台部署实时位姿估计
-- 参照教程训练自定义物体的 DOPE 模型
+- 机器人抓取与操作前估计目标物体的 3D 位姿
+- 为导航系统提供融合深度信息后的物体距离感知
+- 在 Jetson 平台上部署加速的位姿估计推理流水线
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5885c4588906` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0c8499dd4831` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 236 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**AI Agent 从零到多智能体的分步教程集**
+**从零分步学习 AI Agent 的博客/视频教程清单**
 
-由 Outcome School 创始人 Amit Shekhar 撰写并维护的 AI Agent 学习教程系列，以博客与视频形式覆盖 LLM、RAG、MCP 基础，函数调用、Agent 循环、ReAct/Reflection/Plan-and-Execute 等模式、Agent 记忆、上下文工程、Agentic RAG、GraphRAG、多智能体系统、子 Agent 及 MCP 与 API 对比等主题。每个主题配一篇文章或视频，内容以概念讲解与分步示例为主，README 声明系列会持续扩充。面向希望系统学习 AI Agent 开发概念的工程师。
+由 Outcome School 创始人 Amit Shekhar 维护的教程系列仓库，以博客和视频链接形式组织 AI Agent 学习路径：从 LLM、RAG、MCP 基础，到 function calling、agent loop、ReAct/Reflection/Plan-and-Execute 等单智能体模式，再到记忆、上下文工程、Agentic RAG、GraphRAG、多智能体系统与子智能体。每个主题列出讲解要点并以链接指向外部博客或视频，仓库本身不含可运行的代码工程，内容随作者持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从函数调用到 Agent 循环、多智能体系统、编排与评测的完整主题链
-- 含 ReAct、Reflection、Plan-and-Execute 等多种 Agent 模式的逐步讲解
-- 提供 LLM、RAG、MCP、微调、量化等基础概念视频
-- 以博客+视频形式组织，README 声明持续更新
+- 覆盖从 function calling 到多智能体系统的分步学习路径
+- 单智能体模式（ReAct/Reflection/Plan-and-Execute）逐篇讲解
+- 涵盖记忆、上下文工程、Agentic RAG 与 GraphRAG
+- 含 MCP 协议原理的专题讲解
 
 ## 适用场景
 
-- 从零开始系统学习 AI Agent 的概念与工作原理
-- 理解 ReAct、Reflection 等常见 Agent 模式的差异与适用场景
-- 学习 MCP、Context Engineering 等 AI 工程基础概念
+- 系统入门 AI Agent 的概念与工作机制
+- 了解 agent loop、记忆与上下文工程的常见模式
+- 对比不同 agent 类型以选择适合任务的方案
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **Learn AI Agents step by step, from scratch - from function calling to agent loops to multi-agent systems, orchestr
-> L7: Prepared and maintained by the **Founder** of Outcome School: Amit Shekhar
-> L41: ## AI Agent Explained
+> L9: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning.
+> L39: Let's get started: What is Agentic AI? Agentic AI vs Generative AI Explained
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `18d321f48be5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `95a9f66daa73` · [字段定义](../../DATASET.md)*

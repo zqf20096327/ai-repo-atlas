@@ -2,9 +2,9 @@
 
 ⭐ 448 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
 
-**个人与团队 AI agent 聊天应用：本地/云模型自托管运行**
+**自托管的个人/团队 AI agent 聊天平台，接任意模型**
 
-基于 Matrix 开放聊天标准的 AI agent 平台：每个 agent 是 Matrix 上的真实用户，可在 MindRoom Chat 或任意 Matrix 客户端中对话，也可经桥接接入 Slack、Telegram、WhatsApp、Discord。agent 连接 100+ 工具（邮件、日历、GitHub、任意 MCP 服务器），支持多 agent 协作路由、持久记忆（Mem0 + ChromaDB）、知识库 RAG、交互式画布、工具审批与沙箱执行。模型按 agent/房间路由到本地或云端，Apache 2.0 开源，可自托管整栈或仅跑 agent。
+MindRoom 让用户为日历、笔记、邮件、文档、代码等建立个人与团队 agent，每个 agent 是 Matrix 上的真实用户，可通过 MindRoom Chat、其他 Matrix 客户端或 Slack/Telegram/WhatsApp/Discord 桥接对话。每个 agent 可指定本地或云端模型，支持工具审批、沙箱执行、持久记忆（Mem0+ChromaDB）、知识库索引、定时任务与多 agent 协作。可通过 uvx 运行、macOS 原生应用或 Helm 部署到 Kubernetes。Apache 2.0 开源，可全栈自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每个 agent 是 Matrix 真实用户，跨客户端与桥接渠道可达
-- 100+ 工具集成与任意 MCP 服务器接入，桌面桥接可远程操控本机
-- 持久记忆、自动技能学习与 Graphiti 知识图谱
-- 按 agent/房间/线程路由模型，本地 Ollama 与云模型混用
+- agent 以 Matrix 用户身份存在，多客户端与桥接接入
+- 每个 agent 可指定本地或云端模型（含 Ollama 路由）
+- 持久记忆、知识图谱与 Git/文件夹 RAG 索引
+- 工具审批、容器沙箱与 Matrix 端到端加密
 
 ## 适用场景
 
-- 用本地模型管理私人日程、笔记与智能家居
-- 团队共享 agent 处理邮件、工单与代码检索
-- 通过语音消息创建提醒与定时任务简报
-- 让两个 agent 自动协商会议时间
+- 把日历、待办、邮件和文档接入一个可对话的个人 agent
+- 团队共享 agent 处理邮件分类、周报与跨工具检索
+- 用本地模型在家庭服务器上处理私密数据
+- 让 agent 操作浏览器并在需要时交接控制权
 
 ## 场景标签
 
-`多智能体` `AI 助手` `RAG` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `知识库管理` `RAG` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L21: MindRoom gives you a personal agent for your calendar, notes, trips, and homelab, and shared agents for your team's
-> L97: Personal agents and shared team agents connect to 100+ tools, including email, calendar, Slack, Jira, GitHub, and a
-> L144: - **Model routing** — a different model per agent, room, or thread (`/model` and `/room_model`); route sensitive r
+> L22: Every agent is a real user on Matrix, the open chat standard, so you talk to it in MindRoom Chat, in any other Matr
+> L101: Pick a model per agent: a local one for your most personal data, a frontier one for coding. With local memory and 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a5a82bd55ed7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f4a44cd5e211` · [字段定义](../../DATASET.md)*

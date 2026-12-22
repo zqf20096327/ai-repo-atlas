@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/frgfm/holocron) · [官网](https://frgfm.github.io/holocron) · 个人维护
 
-**面向 CV 开发者的 PyTorch 深度学习技巧与模型实现库**
+**CV 研究者：PyTorch 实现新视觉模型与训练技巧的库**
 
-以 PyTorch 库形式实现近期计算机视觉技巧，覆盖图像分类（ResNet、ReXNet、RepVGG、Darknet 系列等）、目标检测（YOLOv1/v2/v4）、语义分割（U-Net/++/3+）的模型结构，以及损失函数、优化器（AdaBelief、AdEMAMix 等）。提供 Imagenette 为主的预训练分类检查点与延迟基准，附参考训练脚本、Gradio 演示和 FastAPI 部署模板。检测任务无预训练检查点，YOLOv3 未作为检测器实现，完整 CUDA/VOC 训练验证尚待完成。
+以 PyTorch 实现近年计算机视觉论文中的模型与训练技巧的 Python 库：涵盖分类骨干（ReXNet、RepVGG、MobileOne、Darknet 系）、检测（YOLOv1/v2/v4）、分割（U-Net 系列）、损失函数（Focal、Dice、PolyLoss、CIoU）、优化器（AdaBelief、AdEMAMix 等），提供预训练分类权重、训练参考脚本、Gradio 演示、FastAPI 部署模板与 Core ML 导出。限制：无已发布的检测预训练权重，YOLOv1/v2 训练行为未变。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供分类/检测/分割等视觉任务的模型实现与部分预训练检查点
-- 内置 PolyLoss、CIoU、AdaBelief、AdEMAMix 等损失与优化器实现
-- 提供参考训练脚本与 CPU/GPU 延迟基准复现脚本
-- 附 Core ML 导出流程，可将轻量 OCR 模型打包为 419 KB 包供 iPhone 离线使用
+- 实现 ReXNet/RepVGG/MobileOne/Darknet 系等分类模型与 YOLOv1-v4、U-Net 系列
+- 提供 Focal/Dice/PolyLoss/CIoU 等损失函数与 AdaBelief/AdEMAMix 等优化器
+- 提供部分 Imagenette/ImageNet-1K 预训练分类权重与训练参考脚本
+- 含 Gradio demo、HuggingFace Spaces 在线演示与 FastAPI 部署模板
 
 ## 适用场景
 
-- 在 PyTorch 项目中直接调用 ReXNet、RepVGG 等网络结构训练分类器
-- 用合成数据训练轻量 OCR 识别模型并导出 Core ML 部署到 iPhone
-- 通过 FastAPI 模板将训练好的分类模型部署为 REST 服务
+- 用预训练权重做图像分类与迁移学习
+- 训练目标检测或语义分割模型
+- 在 iPhone 上部署离线 OCR（Core ML 导出）
+- 尝试 PolyLoss、AdaBelief 等新训练技巧
 
 ## 场景标签
 
-`目标检测` `OCR` · 领域:感知与多模态
+`目标检测` `模型训练` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L35: Implementations of recent Deep Learning tricks in Computer Vision, easily paired up with your favorite framework an
-> L126: ### Models for vision tasks
-> L128: - Object Detection: YOLOv1, YOLOv2, YOLOv4
+> L130: - Image Classification: Res2Net (based on the great implementation from Ross Wightman), Darknet-24, Darknet-19, Da
+> L131: - Object Detection: YOLOv1, YOLOv2, YOLOv4
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2aa443f1742b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `33bd8ab1f2be` · [字段定义](../../DATASET.md)*

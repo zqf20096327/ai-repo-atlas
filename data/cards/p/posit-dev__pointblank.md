@@ -2,9 +2,9 @@
 
 ⭐ 597 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/posit-dev/pointblank) · [官网](https://posit-dev.github.io/pointblank/) · 组织维护
 
-**给数据团队做数据质量校验、报告与流水线监控的 Python 库**
+**面向数据团队的多后端数据质量校验与监控 Python 库**
 
-Python 数据校验库：以校验步骤计划的形式描述数据应满足的规则，逐值检查并生成可读报告。同一计划可运行在 Polars、Pandas、PySpark 及 DuckDB、PostgreSQL、Snowflake、BigQuery 等数据库表中（检查在库内执行）。提供阈值与告警、YAML 与 pb 命令行、表对比与对账、数据契约、100 国测试数据生成、训练数据检查，以及由 LLM 起草校验计划的附加功能。需 Python 3.10+ 及一个 DataFrame 库。
+Python 数据校验库：用户以校验步骤计划的形式声明数据应满足的条件，库逐值检查并输出可读报告。同一计划可运行于 Polars、Pandas、PySpark 及 DuckDB、PostgreSQL、Snowflake、BigQuery 等数据库表（检查在数据库内执行）。提供阈值与告警、YAML 与 CLI（pb 命令，可接入 CI）、表对比与数据对账、质量评分、40 语言报告、100 国合成测试数据生成，以及 LLM 起草校验计划、MCP 服务器等 AI 辅助功能（部分为 extras 可选项）。需 Python 3.10+ 和至少一个 DataFrame 库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 数据校验库：以校验步骤计划的形式描述数据应满足的�
 
 ## 能力要点
 
-- 71 个校验方法，覆盖比较、模式、缺失、聚合、离群、地理等类别
-- 同一计划运行于多种 DataFrame 库与数据库（经 Narwhals 与 Ibis）
-- YAML 计划与 pb CLI，可在 CI 中以退出码使构建失败
-- LLM 起草/修改校验计划、prompt 逐行校验与 MCP server（可选 extras）
+- 76 个校验方法，覆盖比较、模式、聚合、缺失、异常值、地理空间与训练数据文本质量检查
+- 同一校验计划跨 Polars/Pandas/PySpark 与多种数据库运行，检查在数据所在地执行
+- YAML 工作流与 pb CLI，支持 CI 中以退出码控制构建成败
+- LLM 起草/编辑校验计划、prompt 语义校验、MCP 服务器（需 extras 安装）
 
 ## 适用场景
 
-- 在数据流水线和 CI 中校验数据质量并按阈值告警
-- 管道重构或表迁移后对比两张表的差异行
-- 为机器学习训练数据检查重复、泄漏与文本质量
-- 没有生产数据时按 schema 生成合成测试数据
+- 为数据管道写入数据契约并在 CI 中拦截不合格数据
+- 管道重构或表迁移后对比两张表找出缺失、多余与变更行
+- 检查模型训练数据的重复、泄漏与划分不一致
+- 无生产数据时按 schema 生成 100 国的可复现测试数据
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `028d6154c9ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `20e0c03377a2` · [字段定义](../../DATASET.md)*

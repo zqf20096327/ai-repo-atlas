@@ -2,9 +2,9 @@
 
 ⭐ 669 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给 AI agent 提供机器人身体的开源机器人操作系统**
+**给 AI 智能体连接机器人身体的机器人操作系统与 SDK**
 
-PhysicalAI 定位为 agentic robotics 的开源操作系统：为支持的 agent（Claude Code、Codex、OpenClaw、Hermes）接入机器人本体（Lamp、Intern、Reachy Mini、Unitree Go2-W），提供视觉、语音、动作等程序（pai-eyes/pai-voice/pai-body），通过 topics/services/actions 三种通信方式与用户程序协作。提供 pai CLI、Python/JavaScript SDK、浏览器仿真器（无硬件可运行虚拟 lamp），支持将程序部署到机器人本机运行。安装要求 Python 3.10+ 或 Node.js 22+。
+PhysicalAI 是面向机器人开发的操作系统与 SDK：通过 pai CLI 管理机器人实例（含虚拟 lamp），以 topics/services/actions 三种通信方式组织 pai-eyes、pai-voice、pai-body 等内置程序，用户程序可与其并行运行。支持接入 Claude Code、Codex、OpenClaw、Hermes 等智能体，以及 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人；提供 Python 与 JavaScript SDK、Physical Skill 部署、模拟器与浏览器查看器。Windows 用 pip 安装 SDK，macOS/Linux 用 shell 脚本装 CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PhysicalAI 定位为 agentic robotics 的开源操作系统：为支持的 agent
 
 ## 能力要点
 
-- 支持 4 种 agent 与 4 款机器人，含虚拟仿真器
-- Python 与 JavaScript SDK 及 WebSocket 接入
-- topics/services/actions 三种程序间通信方式
-- pai CLI 支持 skill push 与程序部署到机器人
+- 支持 Claude Code、Codex、OpenClaw、Hermes 等智能体接入，可自带
+- 适配 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人，并提供默认虚拟 lamp
+- Python（3.10+）与 JavaScript（Node.js 22+）SDK，其他语言可经 WebSocket 接入
+- pai CLI 支持技能/程序部署到机器人本体运行，无需笔记本
 
 ## 适用场景
 
-- 无硬件时用浏览器仿真器开发机器人程序
-- 给桌面机器人编写语音与动作交互应用
-- 将程序部署到机器人上独立运行
+- 在桌面机器人上运行语音、灯光、动作等交互程序
+- 让现有 AI 智能体获得摄像头、麦克风与身体动作能力
+- 无硬件时用模拟器开发和测试机器人程序
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears,
-> L15:  Claude Code
-> L98: **Programs** are the robot's apps, one job each: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves.
+> L111: **Programs** are the robot's apps, one job each: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves
+> L131: Python, JavaScript or any language over WebSocket.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `0575a51c0e20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `904e6222ab00` · [字段定义](../../DATASET.md)*

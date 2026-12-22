@@ -1,10 +1,10 @@
 # liunian-Jay/Awesome-RAG
 
-⭐ 524 · 推送 2026-12-21 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
+⭐ 524 · 推送 2026-12-21 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 组织维护 · 中文 README
 
-**面向 LLM 研究者的 RAG 论文与资源跟踪清单**
+**RAG 论文与资源追踪清单：为研究者汇集检索增强生成进展**
 
-按月度组织 2024–2026 年 RAG 相关论文条目，收录顶会接收论文列表、评估数据集（HotpotQA、SQuAD 等 12 个）、综述链接与相关开源项目（LightRAG、RAGFlow 等）。由研究者维护，接受 PR 更新论文信息，同时展示维护者团队自身的 RAG 研究成果（CoCoA、GainRAG 等）。README 声明近期未积极维护，征集接手贡献者。
+面向研究者的检索增强生成（RAG）资源清单：按年份与月份整理 2024-2026 年论文条目，收录 NIPS/EMNLP/ACL/ICML/ICLR 等会议已录用论文，附带 HotpotQA、SQuAD 等 12 个评测数据集、多篇综述链接及作者团队自身发布的 RAG 相关项目与工具。维护者欢迎研究者通过 pull request 提交论文更新；README 声明近期未活跃维护，并公开征集接手贡献者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按月份组织的 2024–2026 年 RAG 论文列表
-- 12 个 RAG 评估数据集汇总
-- 8 篇 RAG 综述链接
-- 收录 LightRAG、RAGFlow 等 RAG 开源项目
+- 按年月组织 2024-2026 年 RAG 论文条目
+- 收录 NIPS/EMNLP/ACL/ICML/ICLR 录用论文索引
+- 提供 12 个 RAG 评测数据集与多篇综述链接
+- 列出作者团队发布的 RAG 框架与工具项目
 
 ## 适用场景
 
 - 追踪 RAG 领域最新论文进展
-- 查找 RAG 评估基准数据集
-- 了解 RAG 技术发展脉络与综述文献
+- 为 RAG 研究挑选评测数据集
+- 查阅 RAG 相关综述文献
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`RAG` `精选清单` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L6: 💡 List of recent developments in Retrieval-Augmented Generation (RAG) for large language models (LLM).
-> L88: ## 🔥Latest Papers
+> L7: 🤗 We welcome and encourage researchers to submit pull requests to update information in their papers!
+> L47: |HotpotQA|2WikiMultiHopQA|WebQuestions|TriviaQA|MuSiQue|NaturalQA|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9916e95269c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `381716b27856` · [字段定义](../../DATASET.md)*

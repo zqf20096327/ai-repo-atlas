@@ -2,9 +2,9 @@
 
 ⭐ 949 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护 · 中文 README
 
-**Hermes AI agent 的原生 macOS/iOS 图形客户端**
+**给 Hermes AI agent 用的原生 macOS/iOS 管理客户端**
 
-为终端型 Hermes agent 提供原生 GUI（Swift 6/SwiftUI，非 Electron）：以侧边栏呈现项目、会话、仪表盘、记忆、技能、cron、MCP 服务器等管理面，聊天走 ACP 流式或内嵌终端；本地读取 ~/.hermes/，远程主机经系统 SSH 连接，Hermes 状态只读打开、管理操作经 hermes CLI 写入。按主机 Hermes 版本做能力门控（v0.6–v1.0 兼容表）。iOS 伴侣应用 ScarfGo 上架 App Store，提供手机端 SSH 连接、聊天与端上语音识别。macOS 收集可退出的匿名使用统计。
+以 Swift 6/SwiftUI 编写的原生客户端，为 Hermes 终端 agent 提供图形界面：会话与对话历史浏览、富流式 Chat（ACP）或真实终端交互、项目看板与仪表盘、memory/skills 编辑、cron 与 MCP 服务器管理、token 用量与成本统计。支持多窗口多服务器：本地 ~/.hermes/ 自动发现，远程主机走系统 SSH（复用 ~/.ssh/config），无中间服务；按所连 Hermes 版本做能力门控（v0.6–v1.0.8）。iOS 伴侣应用 ScarfGo 上架 App Store，SSH 密钥在设备端生成并存于 Keychain。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 多窗口多服务器：本地 + SSH 远程，无中间服务
-- Rich Chat 走 ACP 协议，含工具调用可视化与权限审批
-- 模型面板提供本地模型发现（Ollama/LM Studio/vLLM/llama.cpp）
-- 版本自适应 UI，Hermes v0.6–v1.0 能力门控
+- 多窗口多服务器管理：本地 + SSH 远程主机，无中间服务
+- Rich Chat（ACP 流式）与 SwiftTerm 真实终端双模式
+- memory/skills/cron/MCP/config.yaml 的 GUI 化编辑，Hermes 状态只读打开、写操作经 hermes CLI
+- 模型选择面板支持本地模型发现（Ollama、LM Studio、vLLM、llama.cpp）
 
 ## 适用场景
 
-- 在 Mac 上以 GUI 管理多台主机的 Hermes agent 会话与配置
-- 用 iPhone 通过 SSH 随时查看项目仪表盘并续聊
-- 查看 token 用量与按模型成本分解
-- 图形化管理 MCP 服务器、cron 与消息平台接入
+- 在 Mac 上以图形界面查看和管理多台机器上的 Hermes agent 会话与配置
+- 用 iPhone 通过 SSH 随时查看 agent 项目状态并进行对话
+- 为 agent 配置消息平台（Telegram/Discord/Slack 等）和 cron 任务
 
 ## 场景标签
 
- · 领域:AI agent 工具/客户端
+ · 领域:AI agent 工具/桌面客户端
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `521e2ce2838b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1e2b7d41cc61` · [字段定义](../../DATASET.md)*

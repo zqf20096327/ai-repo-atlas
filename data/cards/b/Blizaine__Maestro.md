@@ -2,9 +2,9 @@
 
 ⭐ 1,149 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Blizaine/Maestro) · [官网](https://pinokio.computer) · 个人维护
 
-**本地运行的 AI 视频/图像/音乐创作工作室，面向创作者**
+**面向创作者的全本地 AI 视频/图像/音乐工作室**
 
-基于 WanGP 流水线的本地 AI 创作套件，包含三个模块：Studio 支持文本/参考驱动的视频、图像、音乐、语音与音效生成；Director 从一首歌或故事生成镜头计划、角色参考与关键帧，自动或逐阶段完成音乐短片制作；Editor 提供非破坏性多轨时间线剪辑与导出。内置 MCP 服务供外部 agent 提交任务，支持可选接入 ComfyUI、CivitAI LoRA 管理、GPU/VRAM 自动调优。安装依赖 Pinokio 启动器，需 Windows 或 Linux 加 NVIDIA GPU。
+集生成与剪辑于一体的本地创意工作室：Studio 模块从文本或参考生成视频、图像与音频（含音乐、语音、克隆声音、音效）；Director 模块用 LLM 从一首歌或故事规划分镜、准备角色参考与关键帧并生成片段；Editor 提供非破坏性多轨时间线剪辑并可把片段回送 AI 再生成。基于 WanGP 流水线，通过 Pinokio 一键安装；本地运行需 Windows/Linux 加 NVIDIA GPU，Mac 可远程浏览器访问。外部 AI 服务与远程访问均为可选。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Studio/Editor/Director 三模块覆盖生成、规划、剪辑全流程
-- 内置 MCP 服务，允许外部 agent 发现能力并提交 Studio/Director 任务
-- Auto-Tune 按 GPU、VRAM、RAM 自动匹配生成设置
-- 可选接入已有 ComfyUI 服务器与模型目录
+- Director 从单个提示规划完整音乐视频/短片（Auto/Manual 两模式）
+- 支持 MiniMax H3、LTX、Flux、Qwen 等本地模型与 CivitAI LoRA 管理
+- 内置 MCP 服务，兼容 agent 可提交 Studio/Director 任务并管理项目
+- Auto-Tune 按 GPU/VRAM/RAM 自动选择初始设置
 
 ## 适用场景
 
-- 本地生成音乐短片并逐镜头修改重渲
-- 用参考图/参考音频保持角色形象一致地批量出片
-- 在时间线上完成剪辑、调色导出并将片段回送 AI 重生成
+- 在本机一键生成音乐视频或短片并完成剪辑
+- 用可复用角色参考保持多镜头人物一致性
+- 通过 MCP 让自己的 AI agent 驱动视频生产流程
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: A one-click local AI **creative studio, director, and video editor** for creators. Maestro combines a modern interfa
 > L13: Create with **Studio**, plan a production with **Director**, and finish it in the **Editor**. Local models run on y
-> L24: - **Built-in AI writing.** Local language and vision models help develop prompts and plan productions, with models 
+> L17: - **Director — music videos and short films.** Turn a song or story into a shot plan, prepare character references 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8601b80e5805` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e34628ae5787` · [字段定义](../../DATASET.md)*

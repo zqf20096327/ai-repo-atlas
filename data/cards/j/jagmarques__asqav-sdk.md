@@ -2,9 +2,9 @@
 
 ⭐ 579 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/jagmarques/asqav-sdk) · [官网](https://asqav.com) · 组织维护
 
-**为 AI agent 行为签发可验证合规回执的 Python/TS SDK**
+**给 AI Agent 行为生成可验证合规回执的 SDK**
 
-asqav.com 的 Python 与 TypeScript 客户端 SDK：为 agent 每个动作签发 ML-DSA-65（FIPS 204 后量子）签名、哈希链式的时间戳合规回执，可被任何人离线验证且无需账号。支持 agent 间交接互签与回执绑定校验，通过适配器接入 LangChain、CrewAI、smolagents 等约 30 个框架（分为 harness_enforced/framework_callback/in_path_proxy/passive 四类覆盖）。SDK 无原生依赖，密码学在服务端运行；签名服务为商用订阅（Free/Pro/Enterprise），SDK 采用 Elastic License 2.0，验证器为 Apache-2.0。
+asqav.com 的客户端 SDK（Python 与 TypeScript）：为每次 agent 动作签发带签名的哈希链合规回执，采用 ML-DSA-65（FIPS 204）后量子签名、独立见证时间戳，任何持有者可离线核验而无需注册账号。提供策略执行、审计追踪与 agent 间互签机制；适配器覆盖 OpenAI、Anthropic、LangChain、CrewAI 等多种框架。客户端源码采用 Elastic License 2.0，验证器为 Apache-2.0，签名服务为商业服务，分 Free/Pro/Enterprise 三档。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ asqav.com 的 Python 与 TypeScript 客户端 SDK：为 agent 每个动作签发
 
 ## 能力要点
 
-- ML-DSA-65（FIPS 204）签名、哈希链式合规回执，支持离线零信任验证
-- agent 间交接双向签收与 counterparty_binding 字节绑定校验
-- 约 30 个框架适配器并按覆盖类别/执法强度分级
-- Python 与 TypeScript 双 SDK 共享一致性测试夹具，无原生依赖
+- 每次 agent 动作签发 ML-DSA-65（FIPS 204）签名、哈希链式合规回执
+- 回执可离线验证，无需 Asqav 账号
+- 覆盖 OpenAI/Anthropic/LangChain/CrewAI 等框架的适配器与五类捕获等级
+- agent 间调用双方互留回执并绑定对方字节
 
 ## 适用场景
 
-- 为生产环境 AI agent 的关键动作留存可审计的签名证据
-- 让审计方、交易对手或监管方在无账号情况下核验 agent 行为
-- agent 间调用时校验对方回执并签发确认
+- 为 agent 系统生成可交给审计方/监管方的行为证据
+- 按 EU AI Act、DORA 等合规要求留存 agent 审计追踪
+- agent 间调用时核验对方回执后再执行
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:AI Agent 治理/合规
 
 ## 证据(README 行号)
 
 > L6: Client SDKs for asqav.com, the evidence layer for AI agents.
+> L8: Every agent action gets a signed, hash-chained **compliance receipt**: ML-DSA-65 (FIPS 204,
 > L12: Source-available client SDK under Elastic License 2.0; open verifier and conformance vectors under Apache-2.0; comm
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `17672e2ee0cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cce7c1b84088` · [字段定义](../../DATASET.md)*

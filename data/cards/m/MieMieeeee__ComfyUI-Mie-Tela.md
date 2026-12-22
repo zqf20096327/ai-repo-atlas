@@ -1,10 +1,10 @@
 # MieMieeeee/ComfyUI-Mie-Tela
 
-⭐ 225 · Python · 推送 2026-12-21 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护
+⭐ 225 · Python · 推送 2026-12-21 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**ComfyUI 插件：通过 Tela 运行时生成 MiniMax H3 图像与带音频视频**
+**在 ComfyUI 中调用 Tela 运行时生成带音频的 MiniMax H3 视频/图像**
 
-在 ComfyUI 中接入官方 Tela 运行时的自定义节点集合：可生成带音频的视频、编辑图像、替换片段中的主体、放大既有图像与视频。支持 FL2VA、Ref2VA、RefMod 引用复用、加速 LoRA、两阶段 AV Latent 放大及 Spectral/LiteCa 等采样加速路径。插件通过 Tela Check Runtime 节点管理运行时安装与更新，Windows/Linux 默认下载 cu128 或 cu134 的官方运行时包，需 FFmpeg 与 FFprobe。附带数十个示例工作流模板。
+一个 ComfyUI 自定义节点插件，通过官方 Tela 运行时生成带音频的视频、编辑图像、替换片段中的主体、放大现有图像与视频。提供 FL2VA、Ref2VA、RefMod 参考管理、加速 LoRA、两阶段 AV Latent 放大等节点与示例工作流，内置 Tela Check Runtime 节点负责运行时的下载、更新、导入与回滚。支持 Windows 与 Linux（x86_64 自动安装，ARM64 需自建运行时），依赖 FFmpeg/FFprobe 与 CUDA 构建（cu128/cu134）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 生成带音频的 H3 视频、图像编辑与主体替换（Viggle Swap/Edit）
-- RefMod 可保存图像、视频帧与音频为可复用引用文件
-- 支持加速 LoRA、Spectral 调度、LiteCa 步缓存与两阶段 AV Latent 放大
-- Tela Check Runtime 节点负责 FFmpeg 检测与运行时安装/更新/回滚
+- 在 ComfyUI 内通过官方 Tela 运行时生成带音频视频与图像编辑
+- Tela Check Runtime 节点管理运行时下载、更新、归档导入与回滚
+- RefMod 可复用参考文件与两阶段 AV Latent 放大
+- 提供 10+ 示例工作流与多组模型配置
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成带音频的 MiniMax H3 视频
-- 对已有图像和视频进行放大或精修
-- 通过 RefMod 保存角色与声音引用并跨片段续写
+- 在 ComfyUI 工作流中生成带音轨的视频
+- 替换视频片段中的主体或做参考引导的图像编辑
+- 放大已有的图像与视频
+- 用 RefMod 保存角色与语音引用并跨段续写视频
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L17: ## What this plugin implements
 > L19: Use the official Tela runtime in ComfyUI to generate videos with audio, edit images, replace a subject in a clip, o
 > L21: **New Windows and Linux installations default to Tela v0.5.25 (cu128), with cu134 also available.** Updating the pl
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2679db6796ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9f40b4ff0f89` · [字段定义](../../DATASET.md)*

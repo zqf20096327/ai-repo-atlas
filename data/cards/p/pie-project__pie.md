@@ -2,9 +2,9 @@
 
 ⭐ 251 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
-**面向 LLM 等模型服务的高性能可编程推理引擎**
+**给开发者的可编程高性能模型推理引擎**
 
-Pie 通过运行在模型旁的 WebAssembly 程序（inferlet）来驱动推理：inferlet 拥有自己的状态，可将自定义 epilogue 编译为 GPU kernel，解码、采样、缓存与 agent 循环可用 Python/JavaScript/Rust 按应用编写。模型本身也以 Poem 语言编写，覆盖语言、视觉、图像与视频。整体打包为约 60 MB 单一二进制，不依赖 Python 或 PyTorch 运行时。提供 install 脚本安装、pie serve 服务及 OpenAI/Anthropic/Gemini 兼容 API，并可从源码用 cargo 构建。
+Pie 将 WebAssembly 程序（inferlet）运行在模型旁：inferlet 驱动前向计算并持有自身状态，解码、采样、缓存与 agent 循环可用 Python、JavaScript 或 Rust 按应用编写；模型以 Poem 程序描述。产品以单一二进制发行，支持 CUDA、ROCm、Metal、Vulkan、XLA、WebGPU 后端，并通过 driver 提供 OpenAI、Anthropic、Gemini 兼容 API。提供 curl/PowerShell 安装脚本与 cargo 源码构建路径，附带 pie-client/pie-server 客户端库。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Pie 通过运行在模型旁的 WebAssembly 程序（inferlet）来驱动推理�
 
 ## 能力要点
 
-- inferlet 以 WebAssembly 形式运行在模型旁，可编译自定义 epilogue 为 GPU kernel
-- 单一 ~60 MB 二进制，无需 Python/PyTorch 运行时
-- 同一端口兼容 OpenAI、Anthropic、Gemini 三种 API
-- WorkingSet 句柄支持状态跨轮持有与零设备内存 fork
+- inferlet 以 Python/JavaScript/Rust 按应用编写解码、采样、缓存与 agent 循环
+- 单一二进制支持 CUDA、ROCm、Metal、Vulkan、XLA、WebGPU 后端
+- 通过 driver 提供 OpenAI、Anthropic、Gemini 兼容 API
+- 客户端可在多次运行间持有并 fork inferlet 状态
 
 ## 适用场景
 
-- 为 LLM 应用搭建自托管推理服务
-- 按应用定制解码、采样与缓存策略
-- 多轮对话中跨轮持有并 fork 会话状态
-- 语言、视觉、图像与视频模型的统一服务
+- 按应用定制解码与采样逻辑的 LLM 推理服务
+- 用兼容 API 接入现有 LLM 客户端生态
+- 需要跨多 GPU/图形后端部署模型的场景
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ Pie 通过运行在模型旁的 WebAssembly 程序（inferlet）来驱动推理�
 
 ## 证据(README 行号)
 
-> L7: Pie runs WebAssembly programs—*inferlets*—directly next to the
-> L13: image, and video. Everything ships as one ~60 MB binary with no Python or
-> L68: `pie serve` also speaks the
+> L7: Pie runs WebAssembly programs (*inferlets*) next to the model.
+> L53: `pie-server` also serves the OpenAI, Anthropic and Gemini APIs through a
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a9f3c8d3eb22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bc9d0af34882` · [字段定义](../../DATASET.md)*

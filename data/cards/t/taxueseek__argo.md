@@ -1,10 +1,10 @@
 # taxueseek/argo
 
-⭐ 297 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/taxueseek/argo) · 个人维护 · 中文 README
+⭐ 297 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/taxueseek/argo) · 组织维护 · 中文 README
 
-**为 AI agent 提供多引擎搜索与证据核验的工具**
+**为 AI agent 提供跨 300+ 源的搜索、深研与证据核验**
 
-Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引擎，通过 MCP、CLI 与 Skill 三种形式在 Claude Code、Codex、Cursor 等宿主中运行。按查询的领域与语言路由到学术、金融、代码等数百个来源，支持 18 种语言；无 API key 时自动回退到免密钥引擎。内置 argo-rank 排序库做 RRF 融合与全页文本证据评分，输出面向 agent 上下文的紧凑格式，并提供 fast/auto/deep/budget 四种预算模式。
+Argo 是面向 AI agent 的开源本地+网络搜索、网页抓取与证据核验引擎：按查询的领域与语言路由到学术、金融、代码、新闻等数百个源，覆盖 18 种语言，支持本地文件与代码检索（local-seek）；无 API key 时回退到免 key 引擎，并对抓取的整页文本做事实核验（--verify/--numverify）。以 MCP 服务器（15 个工具）、CLI 与 Skill 三种形态提供，内置 argo-rank 排序库，含 fast/auto/deep/budget 四种预算模式与 SSRF 防护、密钥脱敏等默认安全措施。需 Python 3.9+ 与 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引�
 
 ## 能力要点
 
-- 跨数百来源、18 种语言的查询域路由与多引擎 RRF 融合
-- 全页抓取的证据核验（--verify / --numverify）与可信度评分
-- 免密钥引擎回退，API key 均为可选
-- 提供 15 个 MCP 工具与 argo/argo-wide-research/local-seek 三个 Skill
+- 跨数百个源的领域+18 语言查询路由，含学术/金融/代码分类通道
+- 整页抓取的事实核验（--verify）与数值交叉校验（--numverify）
+- 免 key 引擎回退，可选 DeepSeek/Tavily/Exa 等密钥
+- MCP（15 工具）/CLI/Skill 三种接入形态，40%+ token 压缩的 agent 输出
 
 ## 适用场景
 
-- 让 agent 的搜索结果附带来源全文与可信度评分
-- 无 API key 环境下为零成本高频查询做检索
-- 生成带来源清单与质量门控的深度研究档案
-- 本地笔记、Markdown 与代码的混合检索
+- 让 Claude Code/Cursor 等 agent 具备带证据核验的网络搜索能力
+- 生成带引用清单与质量门控的深度研究档案
+- 用 BM25F+FTS5 检索本地笔记与代码
+- 无人值守批处理场景下按每日/每月配额限制搜索开销
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Argo 是面向 AI agent 的本地+网页搜索、网页抓取与证据核验引�
 
 > L33: **Argo** is an open-source **local + web search**, web-fetch, and evidence-verification engine **purpose-built for 
 > L38: > - **Built for Agent Context**: Self-describing offline flags (`argo search --schema`), lossless compact `--yaml` 
-> L82: - Requires **Python 3.9+** (`pip install pyyaml`) and **Node.js 18+** (for `npx`).
+> L47:   claude mcp add argo -- npx -y argo-search
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `bcc2b6041612` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bf3ba9c5eda9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 290 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chmouel/liseur) · [官网](https://f-droid.org/en/packages/com.chmouel.liseur/) · 个人维护
 
-**开源 Android EPUB 阅读器，支持 calibre-web 等远程书库同步**
+**Android 开源 EPUB 阅读器与远程书库客户端，支持有声书跟读**
 
-面向 Android 的开源电子书阅读器：读取本地 EPUB 并连接 calibre-web、Komga、BookOrbit、liseur-sync 及任意 OPDS 目录，阅读进度可精确同步到句子。提供逐句专注阅读、高亮与边注、书签、字典查询与翻译、带间隔重复的生词本（可导出 Anki）、朗读功能；可搭配 liseur-sync 的有声书与文本对齐播放，并提供回答书中角色与情节问题的阅读伴侣功能。通过 Google Play、F-Droid 与 GitHub 发布，无广告无账号。
+面向 Android 的开源电子书阅读器与有声书播放器：支持 EPUB 内嵌有声书或经 liseur-sync 配对，可边读边听、按句子高亮跟读；书源覆盖本地、calibre-web、Komga、BookOrbit、liseur-sync 及任意 OPDS 目录，并同步阅读进度。提供字体/主题排版设置、高亮笔记、词典查询、生词卡（可导出 Anki）、整页翻译、Focus Reading 单句阅读。无广告无账号，Google Play 版含使用统计上报，F-Droid/GitHub 版仅在用户请求时上报崩溃。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 连接 calibre-web、Komga、BookOrbit、liseur-sync 及任意 OPDS 目录，进度同步到句子
-- 生词本按间隔重复离线复习并导出 Anki
-- EPUB 可与 liseur-sync 有声书配对，支持对齐播放与转写
-- 阅读伴侣基于选段前文回答角色与情节问题
+- 有声书与文本同步跟读，可在读/听间切换不丢位置
+- 支持 calibre-web、Komga、OPDS 等多种远程书源与进度同步
+- 生词列表配原句上下文，可导出 Anki 复习
+- 阅读伴侣仅基于已读内容回答角色问题，避免剧透
 
 ## 适用场景
 
-- 在 Android 上阅读本地 EPUB 并多设备同步进度
-- 自托管 calibre-web/Komga 书库的读者在手机上访问书架
-- 阅读时查询字典、积累生词并导出到 Anki 复习
-- 听有声书时对照 EPUB 文本逐句跟随
+- 在手机上读 EPUB 并管理来自 calibre-web/OPDS 的书库
+- 边听有声书边跟随高亮文本阅读
+- 读外语书时查词、收集生词并复习
+- 问阅读伴侣"这个角色是谁"且不担心剧透
 
 ## 场景标签
 
- · 领域:阅读工具/移动应用
+ · 领域:阅读/移动应用
 
 ## 证据(README 行号)
 
-> L13: An open-source ebook reader for Android. It opens local EPUBs and connects to calibre-web, Komga, BookOrbit, liseur
-> L27: - Reading companion, vocabulary builder with spaced repetition, dictionary, translation and read aloud.
-> L94: The reading companion answers questions about characters and events from the
+> L13: Liseur is an open-source ebook reader and audiobook player for Android. Read a book, listen to it, or do both with 
+> L66: companion answers questions like "who is this again?" using only what
+> L27: - Books from your phone, calibre-web, Komga, BookOrbit, liseur-sync or any OPDS catalog, with your place synced dow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c2640776692d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2e68e25abe4e` · [字段定义](../../DATASET.md)*

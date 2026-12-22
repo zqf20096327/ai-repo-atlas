@@ -2,39 +2,39 @@
 
 ⭐ 300 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/open-nvr/open-nvr) · [官网](https://opennvr.org) · 组织维护
 
-**自托管摄像头视觉 AI 平台：录像、接入任意模型、即装应用**
+**自托管视觉 AI 平台：为已有摄像头提供录像与 AI 检测应用**
 
-面向无法将摄像头交给供应商的组织与个人的开源视频基础设施：以 NVR 形式录制与直播 ONVIF/RTSP 流，通过一个公开契约将任意模型（REST/WebSocket 端点）注册为能力，附带 14 个可安装应用（车牌、入侵、徘徊、门铃、对讲 agent 等）。模型权重以 SHA-256 指纹追踪，默认拒绝云端路由，支持离线/气隙部署与双网卡隔离相机网络。安装仅需 Docker 与 start.sh；应用与适配器通过 PyPI 上的两个 Apache-2.0 SDK 编写。本体是 AI 平台，模型能力经适配器接入。
+开源自托管视频基础设施：像 NVR 一样录像与直播，同时通过统一适配器契约接入任意 AI 模型，在自有硬件上运行目标检测、车牌识别、PPE、入侵检测、自然语言搜索与可对话的摄像头 agent，并提供 14 个可安装应用。通过 MQTT discovery 与 Home Assistant 集成，支持 ROS 2 供机器人读取视觉结果。运行需 Docker，两条命令启动；支持离线/气隙部署，默认拒绝云端路由，模型权重以 SHA-256 指纹审计。许可证为 AGPL v3，两个 SDK 为 Apache-2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 任意模型经 REST/WebSocket 端点通过公开契约接入，权重以 SHA-256 指纹并每分钟复检
-- 默认拒绝云端与非本地模型（DEPLOYMENT_MODE=offline / AI_SOVEREIGNTY=local_only），支持气隙与双网卡隔离
-- 14 个可安装应用与可对话的摄像头 agent；Tier-0 低帧率检测唤醒重型模型
-- 两个 Apache-2.0 SDK（opennvr-app-sdk / opennvr-adapter-sdk）用于写应用与模型适配器
+- 任意 ONVIF/RTSP 摄像头接入，录像与检测开箱即用
+- 统一适配器契约可热插拔任意模型，权重指纹审计
+- 两个 Apache-2.0 SDK（app/adapter）发布于 PyPI
+- 支持气隙部署与双网卡摄像头网络隔离
 
 ## 适用场景
 
-- 把已有 IP 摄像头接入自建的目标检测/车牌识别流水线，无需采购新硬件
-- 在政府/医疗等不能外联的场景离线部署视频 AI 并保留审计日志
-- 通过 MQTT discovery 把摄像头区域和应用接入 Home Assistant
-- 用 ROS 2 让机器人读取摄像头识别结果
+- 在自有硬件上为园区/机构摄像头添加检测与告警
+- 气隙环境下运行本地视觉 AI 并保留审计日志
+- 通过 Home Assistant 管理摄像头设备与区域
+- 为机器人通过 ROS 2 提供视觉感知
 
 ## 场景标签
 
-`目标检测` `图像视频处理` · 领域:感知与多模态
+`目标检测` `语义搜索` `图像视频处理` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `eaafa3ffdbad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e91686e3c608` · [字段定义](../../DATASET.md)*

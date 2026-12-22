@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自己机器上后台批量运行编码 agent 的控制台**
+**在自有基础设施上批量编排 AI 编码代理的控制平面**
 
-pi-dispatch 是编码 agent 的调度控制面：在你自己的电脑或服务器上后台运行 pi 编码 agent，任务在一次性密封容器中执行，到达设定的花费上限即停止，进度在一个本地网页控制台实时展示。按工作类型分三档参与度：在环（盯进度并插话）、近环（agent 停下提问等待人）、离环（定时/事件触发自动运行并由第二个 agent 审查）。GitHub/GitLab 项目默认停在提议变更处，是否合入由人决定。免费开源，模型费用由用户的 AI provider key 或订阅承担。
+pi-dispatch 是运行 pi 编码代理的后台调度工具：用户将任务从人工陪跑逐步过渡到后台自动运行，支持按计划、issue 标签或评论触发任务，每个任务在一次性隔离容器中执行，设有花费上限，结果经第二个代理审查后以建议变更形式交付。提供 Web 控制台监控任务队列与运行状态，支持 GitHub/GitLab 项目。需常开主机、Docker、Node.js 22.19+ 及 AI 提供商密钥或订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ pi-dispatch 是编码 agent 的调度控制面：在你自己的电脑或服务�
 
 ## 能力要点
 
-- 每任务一次性密封容器与可设花费上限
-- in loop / near loop / out of loop 三档参与度按工作类型配置
-- 标签、评论、定时等触发器与 AI 审查的第二 agent 流水线
-- 本地网页控制台，含 Zero touch 无人介入率统计
+- 三种参与模式：in loop / near loop / out of the loop 逐级放权
+- 每个任务在用后即弃的密封容器中运行并受花费上限约束
+- 支持按计划、issue 标签、评论等触发任务，AI 审查后人工决定是否合入
+- Web 控制台提供 Zero touch 指标统计需人工介入比例
 
 ## 适用场景
 
-- 给打上标签的 issue 自动派 agent 修复
-- 每晚定时跑代码整理任务
-- 让第二个 agent 审查变更后我再决定是否合入
-- 在服务器上同时照看多个项目的 agent 任务
+- 夜间定时批量修复 issue 并汇总待审变更
+- 给 issue 打标签自动触发修复任务
+- 在自有服务器上托管多个编码代理并控制预算
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L16: A dark factory runs with the lights off, because nobody needs to stand on the floor. pi-dispatch brings that idea t
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
+> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `26a3d1a6035c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cb24df2bd170` · [字段定义](../../DATASET.md)*

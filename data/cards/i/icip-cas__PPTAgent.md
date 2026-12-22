@@ -2,9 +2,9 @@
 
 ⭐ 5,335 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
 
-**让编码 agent 生成并可视化审校可编辑 PPT 的技能/框架**
+**让编码 Agent 生成并可视化审阅可编辑 PPT 的技能框架**
 
-以 Claude Code、Codex CLI、OpenCode 技能形式安装的演示文稿生成框架：agent 撰写幻灯片、渲染为图像后由视觉模型审校并修订，输出可编辑的 answer.pptx 与 HTML 源文件、预览及审校报告。提供两种配置：原生多模态模型同时担任撰写与审校，或文本模型搭配外部视觉模型审校。依赖 uv、npm、LibreOffice、Playwright Chromium；旧版运行时经 pip 安装（v1.1.39），另有 MCP server 支持。
+PPTAgent 以 Skill 形式接入 Claude Code、Codex CLI、OpenCode 等编码 Agent，用于创建、修改并对渲染后的幻灯片进行视觉审阅，最终导出可编辑的 PPTX。支持两种配置：原生多模态模型同时负责写稿与看图复审，或文本模型搭配外部视觉审阅模型（OpenAI 兼容 API）。运行依赖 uv、npm、LibreOffice 与 Chromium；历史版本提供 pip 包、Web UI 与 Docker Compose，并附 EMNLP 2025 / ACL 2026 论文复现基线。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 作为 Skill 注册到 Claude Code / Codex CLI / OpenCode 使用
-- 撰写-渲染-视觉审校-修订的闭环流程，输出可编辑 PPTX
-- 原生多模态与外部视觉审校两种模式，经 config.yaml 切换
-- 提供 doctor 自检命令与 MCP server 支持
+- 以 Skill 注册进 Claude Code / Codex / OpenCode 三类编码 Agent
+- 渲染幻灯片后由同模型或外部视觉模型进行视觉审阅并迭代
+- 导出可编辑 PPTX 及 HTML 源、预览与审阅报告
+- 提供 MCP server 支持与沙箱化 Agent 环境（20+ 工具，DeepPresenter 版本）
 
 ## 适用场景
 
-- 在编码 agent 会话中直接生成并迭代修改演示文稿
-- 需要产出可编辑 PPTX 而非图片式幻灯片的场景
-- 用外部视觉模型对渲染后的幻灯片做版式审校
+- 在编码 Agent 中用自然语言生成并迭代修改演示文稿
+- 对生成的幻灯片做渲染截图层面的视觉检查
+- 复现 PPTAgent / DeepPresenter 论文实验
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L8: > **PPTAgent Skill for Claude Code, Codex & OpenCode Now Available!**
 > L10: > Create, revise, and visually review editable PowerPoint decks with your coding agent.
-> L14: |Setup|Who writes the slides?|Who reviews the rendered slides?|
+> L121: Choose this if your agent cannot view images or you want a second model to review the deck. Keep your authoring mo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `6730967d8491` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ce619351e307` · [字段定义](../../DATASET.md)*

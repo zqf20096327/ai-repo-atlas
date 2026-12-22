@@ -2,9 +2,9 @@
 
 ⭐ 1,113 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
 
-**终端本地离线图片搜索工具：用自然语言或示例图搜本地文件夹**
+**本地离线的终端图像搜索工具：自然语言或示例图找图**
 
-rclip 是一个命令行图片搜索工具，对本目录及子目录的图片建立索引，支持自然语言查询、以图搜图及多查询加减权重组合。模型在本地运行，索引保留在本机，不需要导入照片库或上传文件。结果可输出 JSON 供脚本与 AI agent 调用，可管道到 xargs/feh 等 Unix 工具；提供交互式终端 UI（需 Kitty 图形协议终端）。安装覆盖 Linux 各发行版包管理器、macOS（仅 Apple Silicon）、Windows。首次索引耗时随图片量与硬件而定。
+rclip 是一个命令行图像搜索工具，对当前目录及子目录建立本地索引，支持自然语言查询、以图搜图，以及文本与图像查询的加减和权重组合。模型在本地运行，索引保存在本机，不将图片上传；支持通过 SSH 在无头服务器上使用，结果可经 --json 或管道输出给 Unix 工具与脚本。提供交互式终端 UI（需 Kitty 图形协议的终端）。首跑需为目录建索引，后续仅增量索引。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ rclip 是一个命令行图片搜索工具，对本目录及子目录的图片�
 
 ## 能力要点
 
-- 自然语言查询、以图搜图及文本/图像查询组合加减与权重
-- 本地运行、索引不离开本机，可经 SSH 在无头服务器使用
-- --json 输出供脚本与 AI agent 调用，提供 Agent Skills 安装
-- 提供 apt/dnf/zypper/brew/scoop/Snap/Cargo/PyPI 等多种安装途径
+- 自然语言查询与以图搜图，可组合加减及权重前缀
+- 本地模型与本地索引，不经云端、不需导入图片库
+- --json 输出与 -0/-f 管道模式，可接入 xargs、feh 等工具
+- 提供 Agent Skill 供 Claude Code 等代理调用
 
 ## 适用场景
 
-- 在本地照片文件夹里按内容描述直接搜索，不导入照片库
-- 在 NAS 或服务器上通过 SSH 搜索图片
-- 把搜索结果管道给 xargs/feh 等工具做批量处理
-- 让 AI agent 通过 --json 调用图片搜索能力
+- 在本地照片文件夹中用自然语言直接搜图
+- 通过 SSH 在 NAS 或无头服务器上检索图片
+- 在脚本或 AI 代理中以 JSON 方式调用图像搜索
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ rclip 是一个命令行图片搜索工具，对本目录及子目录的图片�
 ## 证据(README 行号)
 
 > L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
-> L25: - **Nothing leaves your machine.** Unlike cloud photo search, the model runs locally and the index stays on your co
 > L26: - **Built for the terminal.** Use it over SSH on a headless server, pipe results into `xargs` or `feh`, or call it 
+> L153: To teach your AI agent to use rclip, install its skill. In Claude Code:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `47a75a2524ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cc1f8b5c9e83` · [字段定义](../../DATASET.md)*

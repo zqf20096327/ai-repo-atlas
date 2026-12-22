@@ -2,9 +2,9 @@
 
 ⭐ 745 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/wshobson/maverick-mcp) · [官网](https://sethhobson.com) · 个人维护
 
-**本地运行的股票市场 MCP 服务器：行情、技术分析、组合与回测**
+**本地股票分析 MCP 服务器：为 AI 助手接 Yahoo Finance 行情与回测工具**
 
-开源 MCP 服务器，把 Yahoo Finance 数据（经 yfinance）接入 AI 助手：38 个核心工具覆盖行情报价、历史价格、基本面、RSI/MACD、支撑阻力与选股筛选；另有 12 个可选回测工具（含 ML 策略与蒙特卡洛模拟）和 3 个可选研究工具（需配置 LLM 与网络搜索）。支持投资组合记录、观察列表与交易日志，数据存于本地 SQLite。核心工具无需 API key。仅教育与信息用途，不下单、不提供投资建议；历史数据支持美股及 .L/.T/.TO/.AX/.HK/.DE 后缀。
+以 MCP 服务器形式运行的股票市场分析工具集，v1.2.2 提供 38 个核心工具、12 个可选回测工具和 3 个可选研究工具，覆盖行情与技术指标（RSI/MACD/支撑阻力）、选股筛选、持仓跟踪、自选列表与交易日志。数据来自 Yahoo Finance（yfinance），核心工具无需 API key，本地数据库存储持仓与日志。通过 STDIO 或 HTTP 连接 Claude Desktop、Codex、Cursor、VS Code 等客户端；回测与研究为可选 extra，研究功能需配置语言模型与 Exa/SearXNG。声明仅用于教育信息用途，不下单、不构成投资建议。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 38 个核心工具：行情、基本面、RSI/MACD、支撑阻力与三类选股筛选
-- 12 个可选回测工具（含随机森林 ML 策略、蒙特卡洛、市场状态检测）
-- 投资组合、观察列表与交易日志存储于本地 SQLite/可选 PostgreSQL
-- 核心工具无需 API key，HTTP 端点默认仅绑定 127.0.0.1
+- 38 个核心工具：行情、技术分析、选股、持仓与交易日志
+- 可选回测 extra 含网格搜索优化、walk-forward、蒙特卡洛模拟与随机森林 ML 预测器
+- 核心工具无需 API key，数据与记录存本地（SQLite 默认）
+- 支持 STDIO 与 Streamable HTTP 两种连接方式，提供 Docker 镜像
 
 ## 适用场景
 
-- 在 Claude Desktop、Cursor 等 MCP 客户端中查询股票行情与技术指标
-- 跟踪投资组合、观察列表并记录交易日志
-- 用历史数据回测并比较多组交易策略
+- 让 Claude Desktop 等客户端直接查询股票行情与技术指标
+- 在本地记录并跟踪持仓、自选列表和交易日志
+- 对历史数据运行策略回测与参数优化
+- 带引用来源的公司与行业研究（需配置模型与搜索）
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L7: MaverickMCP is an open-source stock market MCP server for stock analysis,
 > L13: MCP means Model Context Protocol, the standard that lets an AI assistant call
-> L67: uv run --directory /absolute/path/to/maverick-mcp maverick-mcp --transport stdio
+> L14: external tools. Use MaverickMCP with clients such as Claude Desktop, Codex,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `fc1d1e765ed4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `315aa0475edc` · [字段定义](../../DATASET.md)*

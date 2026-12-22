@@ -2,9 +2,9 @@
 
 ⭐ 5,953 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/unslothai/notebooks) · [官网](https://unsloth.ai/docs) · 组织维护
 
-**给模型微调学习者提供 250+ 可直接运行的 Colab 笔记本**
+**250+ 个按模型组织的 Colab 微调与强化学习教程笔记本集**
 
-按模型组织的微调与强化学习笔记本集合，覆盖对话、视觉、音频、嵌入、TTS、STT、OCR 等类型，包含 GRPO/PPO/DPO/ORPO/DAPO 等 RL 训练示例及工具调用、部署、知识蒸馏等专题。每个笔记本包含数据准备、训练与推理流程，可在 Colab 打开，也可本地运行。维护方为 unsloth 团队，面向希望复现端到端微调流程的用户。
+unslothai 维护的教程笔记本集合：250+ 个 Colab notebook 按模型（Llama、Qwen、Gemma、Mistral、Phi、DeepSeek 等）与任务类型（文本、视觉、音频、嵌入、TTS、OCR、GRPO/PPO/DPO 强化学习、工具调用）组织，每个 notebook 包含数据准备、训练与推理流程，可在 Colab 打开也可本地运行。仓库本体为 notebook 索引与链接列表，训练基于 Unsloth 框架，部分标注需要 A100 或 80GB 显存环境。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 250+ 个按模型与任务组织的 Colab 微调/RL 笔记本
-- 覆盖 GRPO、PPO、DPO、ORPO、DAPO 等强化学习方法
-- 涉及文本、视觉、音频、嵌入、TTS、STT、OCR 多类模型
-- 笔记本含数据准备、训练与推理完整流程，可本地运行
+- 250+ 个 Colab notebook，按模型与任务类型分类索引
+- 覆盖文本、视觉、音频、嵌入、TTS、OCR 等模态的微调
+- 包含 GRPO、PPO、DPO、ORPO 等强化学习训练示例
+- notebook 含数据准备、训练与推理完整流程，可本地运行
 
 ## 适用场景
 
-- 在 Colab 中跟做某个开源模型的微调流程
-- 学习 GRPO 等强化学习方法的实践示例
-- 查找 TTS/OCR/嵌入模型的微调教程
-- 本地复现数据准备到训练推理的全流程
+- 我想按官方示例对某个开源模型做微调训练
+- 学习 GRPO/DPO 等强化学习训练的实际操作流程
+- 为视觉、TTS、OCR 等模态模型找可运行的微调示例
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L6: ## 📒 Fine-tuning Notebooks
 > L7: Below are Colab notebooks, organized by model. You can also view all notebooks in our docs. The notebooks run locall
+> L10: |Model|Type|Notebook Link|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `5564a40f810e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `91a1617b2fe3` · [字段定义](../../DATASET.md)*

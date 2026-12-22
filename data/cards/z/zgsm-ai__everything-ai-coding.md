@@ -2,9 +2,9 @@
 
 ⭐ 202 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zgsm-ai/everything-ai-coding) · [官网](https://zgsm-ai.github.io/everything-ai-coding/) · 组织维护 · 中文 README
 
-**为 AI 编程用户聚合可检索安装的 MCP/Skills/Rules/Prompts 索引**
+**编程 AI 资源聚合目录：MCP/Skills/Rules/Prompts 检索与一键安装**
 
-以 GitHub 知识库形式持续聚合 9+ 上游来源的 AI 编程资源：5213 条 MCP Server、30910 条 Skills、243 条 Rules、1035 条 Prompts、3678 条 Plugins，每周脚本同步、跨源去重，并用 LLM 对每条做 6 维评分（final_score = LLM×0.85 + health×0.15），按分数排序发布 README 表与网页目录。附带 Coding Hub CLI/agent 技能，支持在 Claude Code、Costrict、Opencode、VSCode Costrict (Roo Code) 四个平台内搜索并安装资源，提供 curl|bash 安装脚本与手动安装回退。
+从 9+ 上游来源（awesome-mcp-servers、anthropics/skills、prompts.chat 等）周更聚合并去重编程 AI 资源，收录 5,272 个 MCP Server、32,336 个 Skills、243 条 Rules、1,035 个 Prompts 与 3,356 个插件。每条目带 0-100 综合评分（LLM 六维评分×0.85 + 健康度×0.15），按分数决定收录/复审/拒绝。配套 Coding Hub CLI 与 install.sh/install.ps1 安装脚本，支持 Claude Code、Costrict、Opencode、VSCode Costrict (Roo Code) 四个平台在 agent 内搜索与安装资源；插件目录为私有化部署镜像的上游数据源。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 聚合 49300+ 条目，覆盖 MCP/Skills/Rules/Prompts/Plugins 五类
-- 每周自动同步 9+ 上游来源并跨源去重
-- LLM 六维评分 + 新鲜度/流行度健康信号，≥65 接收、<50 拒绝
-- 提供 /eac-search、/eac-install 等命令在四个编程平台内直接安装
+- 聚合 9+ 上游来源，含 MCP Servers、Skills、Rules、Prompts、Plugins 五类资源
+- 每条目带 LLM 六维评分与健康信号（新鲜度/星标/来源信任）的 0-100 综合评分
+- install.sh/install.ps1 一键安装，四个平台各提供 /eac 系列搜索、浏览、安装、卸载命令
+- 提供 For Agents 章节，供 AI agent 自动读取并完成安装
 
 ## 适用场景
 
-- 在 Claude Code 里用一条命令搜索并安装 MCP server
-- 安装前按 LLM 评分与新鲜度信号筛选资源质量
-- 为团队沉淀可复用的编码规范 Rules 与任务 Prompts
-- 气隙环境下通过私有化镜像获取插件目录
+- 为 AI 编码 agent 查找并安装合适的 MCP server 或技能
+- 按评分快速评估某个 MCP server 或规则集的质量
+- 在气隙网络的私有化环境中通过插件镜像获取资源
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L24: Everything AI Coding is a **curated knowledge base** that continuously collects, deduplicates, enriches, and scores
-> L108: |MCP|awesome-mcp-servers · Awesome-MCP-ZH · mcp.so · registry.modelcontextprotocol.io (official registry, `active`
+> L88: > Primarily for Claude Code; opencode partially compatible (npm); cursor / windsurf / costrict have no equivalent m
 > L193: Everything AI Coding supports four AI coding platforms. The resource catalog is shared, while command names and in
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1a416eb78610` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `963f22426ba3` · [字段定义](../../DATASET.md)*

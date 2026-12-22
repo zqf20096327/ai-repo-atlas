@@ -2,44 +2,44 @@
 
 ⭐ 421 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/uplifting-biomolecular-modeling) · 组织维护
 
-**36 个蛋白质/基因组学 ML 工具的推理加速套件（Anthropic）**
+**为科研人员提供 30+ 加速版生物分子开源模型的优化实现库**
 
-Anthropic 发布的推理优化套件集：为 36 个开源蛋白质与基因组学 ML 工具（结构预测、共折叠、binder/序列设计、蛋白与基因组语言模型）各提供一个即插即用加速包，每个 kit 携带固定版本的上游原版（stock/）并按命名模式（off/exact/fast/big）启用优化，调用上游工具的方式不变。提供 Docker、Apptainer 与 Python venv 三条安装路线，部分模式可跨多 GPU 拆分大预测。声明为不再维护的参考版本，不接受 PR，随博客文章发布。
+收录结构预测、蛋白质设计、基因组学与蛋白质语言建模等任务的 30 多个开源模型的加速版本（kit），运行原始权重。每个 kit 含 fast/exact/big/off 四种模式，在 H100 上结构预测模型平均约 4 倍提速，仅限 NVIDIA GPU，仅在 H100 SXM 上验证。参考实现，不再维护、不接受贡献；x86-64 Linux + Docker + NVIDIA GPU 驱动 580+ 才能运行示例。附论文基准与安全注意事项。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每 kit 一个上游工具，固定版本随附原版（stock/）
-- 统一模式词汇：off/exact/fast/big，big 可跨 P 块 GPU 拆分预测
-- Docker / Apptainer / Python venv 三种部署路线
-- 共享运行时 opt_core：模式解析、确定性辅助、多 GPU 与共享 GPU 内核
+- 30+ 模型的加速 kit，运行原始权重，含 4 种运行模式（fast/exact/big/off）
+- 覆盖结构预测（AlphaFold 3、Boltz-2、Chai-1 等）与基因组学（Borzoi、Enformer、Evo 2 等）多任务
+- 提供 Docker 镜像构建与示例工作流（Chai-1 折叠示例）
+- 附论文基准数据及各 kit 提速倍数表
 
 ## 适用场景
 
-- 加速现有蛋白质结构预测或序列设计工具的推理
-- 在不改变调用方式的前提下降低大输入的 GPU 显存峰值
-- 在 HPC 集群上用 Apptainer 单文件镜像运行加速工具
+- 在 NVIDIA GPU 上加速运行蛋白质结构预测模型
+- 做蛋白质结合子设计或从头结构生成研究
+- 加速基因组学模型（如增强子/染色质可及性预测）的推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`科研工具` `推理引擎` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: 36 drop-in optimization kits for the inference paths of open protein- and genomics-ML tools: structure prediction an
-> L6: - Each kit lives in its own directory, next to a copy of the upstream release at a pinned version ('stock'), carried
-> L31: - `exact` — outputs identical to `off`, faster.
+> L3: Faster versions of more than 30 open models for structure prediction, protein design, genomics and protein language 
+> L49: |Task|Kit|Speedup|Original's main code license|
+> L56: ||Chai-1|6.4×|Apache-2.0|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0ff8aed9b066` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bc0e0f01b52b` · [字段定义](../../DATASET.md)*

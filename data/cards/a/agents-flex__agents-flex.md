@@ -2,9 +2,9 @@
 
 ⭐ 1,066 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护 · 中文 README
 
-**Java 生态的轻量级 AI 应用开发框架，用于组装 LLM 调用、Agent 与 RAG**
+**Java 生态的轻量 AI 应用开发框架，整合 LLM/RAG/Agent 模块**
 
-面向 Java 开发者的模块化 AI 应用开发框架，将 ChatModel、Embedding、图像、音频、MCP、Skills、Text2SQL、向量存储、Web 搜索等能力拆分为约 30 个 Maven 模块，按需引入。核心抽象兼容 Java 8+，提供同步与流式一致的 API、注解式 Tool Calling、带快照恢复与审批的持久化 Agent 运行时，以及模型路由、重载均衡、熔断和 OpenTelemetry 可观测性等生产特性。MCP 模块要求 JDK 17+。适用对象为需要同时接入多家模型服务并构建智能客服、知识库、数据分析等 Java 服务的开发者。
+面向 Java 开发者的 AI 应用开发框架，将 LLM 调用、Tool Calling、Agent 运行时、RAG、向量存储、Embedding、图像/音频、MCP、Skills、Text2SQL 等组织为可独立引入的 Maven 模块。提供统一的模型抽象接口与同步/流式 API，Agent 运行时含快照恢复、工具审批与持久化，生产侧含模型路由、重试、熔断与 OpenTelemetry 可观测。多数模块兼容 Java 8+，MCP 模块需 JDK 17+，通过 Maven 依赖引入。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一模型抽象（ChatModel/EmbeddingModel/ImageModel/RerankModel 等）与同步/流式一致 API
+- 统一 ChatModel/EmbeddingModel/ImageModel/RerankModel 抽象与同步/流式 API
 - 持久化 Agent 运行时：快照恢复、工具审批、中间件与事件流
-- 完整 RAG 组件链：解析、切分、Embedding、向量库、检索与 Rerank
-- MCP、文件系统 Skills、Sub-agent、LLM Wiki 与 Text2SQL 安全拦截器模块
+- RAG 全套构件：解析、分割、Embedding、向量存储、Rerank
+- MCP 客户端与文件系统 Skills 加载、沙箱执行
 
 ## 适用场景
 
 - 构建智能客服与企业知识库
-- 自然语言数据分析（Text2SQL）
-- 在 Java 服务中接入多家模型提供商并做路由与负载均衡
-- 为 Agent 加载 MCP 工具与本地 Skills 包
+- 用自然语言做数据分析（Text2SQL）
+- Java 服务同时接入多家模型服务商
+- 搭建插件化的 Agent 工具系统
 
 ## 场景标签
 
-`Agent 框架` `RAG` `模型网关` `数据分析` · 领域:Agent 开发
+`Agent 框架` `RAG` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Agents-Flex is a lightweight AI application development framework for the Java ecosystem. It organizes LLM calls, To
-> L9: It is suitable for building intelligent customer service, enterprise knowledge bases, natural-language data analysis
+> L14: - **Unified model abstractions**: `ChatModel`, `EmbeddingModel`, `ImageModel`, `RerankModel`, and other interfaces 
+> L17: - **Durable Agent runtime**: Provides snapshot recovery, tool approval, version-safe persistence, middleware, and e
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `81776912f922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `78c32692f17e` · [字段定义](../../DATASET.md)*

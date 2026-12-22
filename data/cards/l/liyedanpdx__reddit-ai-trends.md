@@ -2,9 +2,9 @@
 
 ⭐ 881 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
-**自动扫描 Reddit AI 社区并生成每日中英文趋势报告的工具**
+**自动抓取 Reddit AI 社区并用 LLM 生成每日趋势报告**
 
-通过 Reddit 官方 API 抓取 AI 相关 subreddit 帖子，调用 LLM（Groq/OpenRouter）进行总结与趋势分析，按天生成包含今日要点、周趋势对比、月度技术演进的报告，支持英文与中文双语输出。可选启用视觉模型（Qwen-VL、Gemini）分析帖子图片、提取 YouTube 视频转录、经 Firecrawl 抓取网页内容并整合社区评论。所有增强结果存入 MongoDB 缓存以减少 API 调用；通过 Docker Compose 或 pip 依赖安装运行，报告按年/月/日目录组织。
+基于 Reddit 官方 API 抓取中英文 AI 相关子版块帖子，调用 Groq 或 OpenRouter 提供的 LLM 对帖子做摘要、话题分析与趋势排名，按年/月/日目录生成双语趋势报告并自动更新 README 链接。支持可选的图像分析（Qwen-VL、Gemini）、YouTube 字幕提取、网页抓取（Firecrawl）与评论集成，所有增强数据缓存入 MongoDB 以减少 API 调用。需自备 Reddit API 凭据与 LLM API key，支持 Docker Compose 定时运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 subreddit 数据采集并按天生成趋势排名报告
-- 双语（英文/中文）报告输出
-- 可选图片/视频转录/网页内容增强，含数据库缓存降低 API 成本
-- 支持 Groq 与 OpenRouter 两种 LLM API，Docker Compose 部署
+- 中英文双语 Reddit AI 社区数据采集与趋势报告生成
+- 支持 Groq 与 OpenRouter 多种 LLM 提供方
+- 可选图像、YouTube、网页内容增强分析，数据库缓存降低成本
+- Docker Compose 部署，支持定时（--interval 24）生成
 
 ## 适用场景
 
-- 每天自动追踪 Reddit 上 AI 领域的热门话题
-- 生成中英双语 AI 社区趋势报告并自动更新链接
-- 对比历史数据发现新兴技术趋势
+- 每天自动生成 AI 领域热点话题排名报告
+- 追踪小型 AI 社区中可能被忽视的讨论
+- 按周/月对比 AI 话题的演进趋势
 
 ## 场景标签
 
-`网页抓取` `数据分析` · 领域:效率与自动化
+`网页抓取` `数据分析` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Automatically generate trend reports from AI-related Reddit communities, supporting both English and Chinese languag
 > L23: - **Multiple LLM Providers**: Supports both Groq and OpenRouter APIs
-> L27: - **Docker Deployment**: Easy containerized deployment
+> L21: - **Detailed Trend Analysis**: Generate in-depth reports including today's highlights, weekly trend comparisons, mo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7afff0194541` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b4148d2b3efe` · [字段定义](../../DATASET.md)*

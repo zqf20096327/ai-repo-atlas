@@ -2,9 +2,9 @@
 
 ⭐ 331 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AMD-AGI/Hyperloom) · [官网](https://rocm.docs.amd.com/projects/hyperloom) · 组织维护
 
-**多 Agent 系统自动优化 AMD GPU 上的 LLM 推理负载**
+**面向 AMD GPU 的多智能体 LLM 推理负载自动优化工具**
 
-ROCm Hyperloom 是运行在 AMD Instinct 与 Radeon GPU 上的多 Agent 推理优化框架：对工作负载做基线测量与剖析，以树状分支并行搜索服务配置、框架源码与 GPU 内核改动，每个候选在沙箱中端到端实测，通过噪声门限与准确性回归后写入配方知识库供后续会话热启动。支持文本生成、图像生成与自定义流水线，被优化的框架为 vLLM、SGLang、xDiT。LLM 仅承担判断角色，基准由自带工具箱执行；上游已合并 62 项其产出的优化。
+ROCm Hyperloom 是一个多智能体优化 harness：对 AMD Instinct 与 Radeon GPU 上的推理负载进行画像、搜索框架与内核级优化、端到端验证候选方案，并将结果写入配方知识库供后续会话复用。工作负载覆盖文本生成、图像生成与自定义管线，支持 vLLM、SGLang、xDiT 框架。会话遵循 Prelude→Explore→Final→Close 闭环，由基准测量而非模型预测决定去留，需通过噪声门槛与准确性回归。README 未给出具体安装命令，通过文档链接引导快速开始。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ROCm Hyperloom 是运行在 AMD Instinct 与 Radeon GPU 上的多 Agent 推理�
 
 ## 能力要点
 
-- 多 Agent 闭环（Prelude→Explore→Final→Close），测量而非模型预测决定保留
-- 配方知识库按模型/硬件/框架/精度匹配，跨版本热启动
-- 62 项优化已合入 vLLM 与 SGLang 上游
-- 支持 HIP、Triton、FlyDSL 内核语言与 KernelForge 后端
+- 多智能体树状搜索：专家分支并行、集成分支合并增益、FINAL 冷启动复现验证
+- 配方知识库按模型/硬件/框架/精度匹配，支持跨框架版本热启动
+- 基准测量由工具箱执行，候选须通过噪声门槛与准确性门控
+- 据 README 统计已有 62 项优化合并进 vLLM/SGLang 上游（34 项吞吐、28 项正确性）
 
 ## 适用场景
 
-- MI300X 等卡上为特定模型自动搜索推理服务配置
-- 在框架升级或换卡后复用历史配方加速重调
-- 批量验证推理改动对吞吐与准确性的影响
+- 在 MI300X/MI325X/MI355X 上自动调优 LLM 推理吞吐与延迟
+- 为新模型或框架版本寻找可复用的优化配置
+- 检测并修复 FP8 检查点等推理正确性问题
 
 ## 场景标签
 
-`多智能体` `模型评测` · 领域:Agent 开发
+`多智能体` `推理引擎` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e3d5786a7342` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3579feffb5ce` · [字段定义](../../DATASET.md)*

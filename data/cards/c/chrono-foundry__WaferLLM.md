@@ -2,9 +2,9 @@
 
 ⭐ 131 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/chrono-foundry/WaferLLM) · 组织维护
 
-**面向 Cerebras WSE-3 的晶圆级 LLM 推理内核与参考实现**
+**面向 Cerebras WSE-3 的晶圆级 LLM 推理核函数与参考实现**
 
-提供针对 Cerebras WSE-3（Cerebras SDK 2.10.0）的晶圆级算子与 LLM 推理参考实现，包含 MeshGEMM/MeshGEMV/SUMMA 三个已优化的矩阵运算内核（各自提供模拟器正确性验证、真机运行与基准测试脚本），以及处于优化中的端到端 transformer Prefill/Decode 原型。配套 OSDI '25 论文，并在模拟器与真机两条路径上均可运行。维护方同时提供商业化的生产级晶圆推理系统。
+提供 Cerebras WSE-3 上的晶圆级核函数与 LLM 推理参考实现，由 Chrono Foundry 维护：MeshGEMM/MeshGEMV/SUMMA 三个已优化的核函数（附 P=256 实测数据），以及迁移至 WSE-3、仍在优化中的 transformer prefill 与 decode 端到端原型。依赖 Cerebras SDK 2.10.0 与 Python 3.8+，可在真实 WSE-3 系统或 SDK 模拟器上运行，每个核函数自带模拟/上机/基准脚本。项目源自 OSDI '25 论文，另提供商业生产版方案的联系方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个 WSE-3 优化参考内核（MeshGEMM/MeshGEMV/SUMMA），各附 P=256 实测数据
-- 端到端 transformer Prefill/Decode 原型（WSE-3 优化进行中）
-- 每个内核自带 run_sim.sh/run_device.sh/benchmark.sh 运行脚本
-- 支持 SDK 模拟器运行（建议 32GB+ 主机内存）
+- 三个已优化的晶圆级 GEMM/GEMV/SUMMA 核函数，附 P=256 实测性能
+- 端到端 transformer prefill 与 decode 原型（WSE-3 优化中）
+- 每个核函数提供 run_sim.sh/run_device.sh/benchmark.sh 一套脚本
+- 支持 SDK 模拟器运行（建议 32 GB+ 主机内存）
 
 ## 适用场景
 
-- 在 Cerebras WSE-3 系统上运行晶圆级 LLM 推理参考实现
-- 通过 SDK 模拟器在没有真机的环境下验证内核正确性
-- 研究晶圆级并行与片上 mesh 通信原语（引用 OSDI '25 论文）
+- 在 Cerebras WSE-3 上运行晶圆级 LLM 推理核函数基准
+- 用 SDK 模拟器做小规模正确性验证
+- 研究晶圆级并行的 MeshGEMM/MeshGEMV 原语实现
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `97658834cd3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4198b6ebd05b` · [字段定义](../../DATASET.md)*

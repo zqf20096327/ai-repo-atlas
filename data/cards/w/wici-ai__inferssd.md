@@ -2,9 +2,9 @@
 
 ⭐ 1,175 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
 
-**从 SSD 流式加载 MoE 专家，让显存/内存不足也能本地跑大模型**
+**从 SSD 流式加载 MoE 专家，在内存不足时运行大模型**
 
-基于 llama.cpp 构建的本地推理引擎：以标准 GGUF 文件运行大型 MoE 模型，通过从 SSD 流式读取专家权重绕过内存/显存容量限制，提供浏览器聊天界面与 OpenAI 兼容 API。macOS 与 Windows 提供预编译安装包，Linux 从源码构建；README 列出 DeepSeek-V4.1-Flash-1017、Qwen3.8 Flash Next、Muse-Spark-Open 等已测试的 GGUF 量化文件及各档基准数据。API 默认无鉴权，同网段设备均可访问。
+基于 llama.cpp 构建的推理引擎，通过从 SSD 流式读取 MoE 专家权重，运行超出 RAM 或 VRAM 容量的 GGUF 模型，提供浏览器聊天界面与 OpenAI 兼容 API。列出经过测试的 GGUF 量化文件及基准测试数据。提供 macOS/Windows 桌面应用，命令行安装器在 Linux 上从源码构建，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 CUDA/ROCm SDK；也提供免构建的 Docker 镜像。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以标准 GGUF 文件从 SSD 流式读取 MoE 专家权重运行超大模型
-- 提供浏览器聊天界面与 OpenAI 兼容 API（默认端口 8080）
-- 支持 CUDA、ROCm、Vulkan、Metal 后端
-- 提供 -hf 直接下载运行 Hugging Face GGUF 及桌面应用 WiCi Infer
+- 从 SSD 流式加载 MoE 专家，运行超过 RAM/VRAM 容量的模型
+- 使用标准 GGUF 文件，支持多种量化版本
+- 提供浏览器聊天界面与 OpenAI 兼容 API
+- macOS (Metal)、Windows (CUDA/Vulkan)、Linux (CUDA/ROCm/Vulkan) 多后端
 
 ## 适用场景
 
-- 在内存/显存不足以容纳完整模型的机器上本地运行超大 MoE 模型
-- 本地起一个 OpenAI 兼容 API 供其他客户端调用
-- 在笔记本上通过 SSD 聊天运行 763B 级别量化模型
+- 在内存有限的机器上运行超大 MoE 模型
+- 本地部署 OpenAI 兼容 API 供客户端调用
+- macOS/Windows 用户通过桌面应用免终端使用
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L17: **Run models larger than your RAM or VRAM.** InferSSD builds on llama.cpp to run large mixture-of-experts (MoE) mod
-> L91: **4K prompt tier · 256 output tokens · decode measured over tokens 129–256.** All rates are in **token/s**; higher 
+> L142: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `034aeeb28047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d181f01cdc50` · [字段定义](../../DATASET.md)*

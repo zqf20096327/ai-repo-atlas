@@ -2,9 +2,9 @@
 
 ⭐ 254 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/jasoncheng7115/jt-doc-tools) · [官网](https://jasoncheng7115.github.io/jt-doc-tools/) · 个人维护 · 中文 README
 
-**给企业与机关的自架 PDF/Office 文件处理平台，55 个工具**
+**自架式 PDF/Office 文件处理平台，55 个工具供企业与内网使用**
 
-自架式整合文件平台，将填单用印、水印、合并拆分、转档、去识别化、电子发票、逐句翻译等 55 个工具集成在网页界面，支持 Linux/macOS/Windows 单机或内网多人使用。企业功能含本机/LDAP/AD 认证、SSO（OIDC+SAML）、RBAC、审计记录、SIEM 转送与 REST API。部分工具（会议摘要、公文撰擬、LLM 校正）调用 LLM，OCR 默认用 EasyOCR 引擎，支持外部 GPU 识别服务器；28 个工具不需 Office 引擎，多数 AI 功能为可选项。AGPL v3 许可，数据不上云。
+自架、开源的整合式 PDF/Office 文件处理平台，55 个工具覆盖表单填写、用印、浮水印、合并拆分、OCR、去识别化、格式转换、差异比对、逐句翻译、电子发票处理等。企业功能含本机/LDAP/AD 认证、SSO（OIDC/SAML）、RBAC、稽核记录、SIEM 转送、REST API 与 MCP 接口。部分工具（会议摘要、公文撰擬、LLM 段落重排、发票判读）可选调用 LLM，标注需 OxOffice/LibreOffice 的工具依赖 Office 引擎，其余 28 个工具仅需 PDF/纯文字/图片处理能力。数据留在本地，不上云。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 55 个工具覆盖 PDF/Office 填单用印、转档、去识别化、发票处理
-- 企业功能：LDAP/AD 认证、SSO（OIDC+SAML）、RBAC、审计记录、SIEM 转送
-- OCR 双引擎（EasyOCR 默认、Tesseract 备援），可接外部 GPU 识别服务器（DGX Spark/H100/4090）
-- MCP 接口供 Claude Code/Codex/OpenCode 调用非 LLM 工具；AI 用印逐颗章核准
+- 55 个文件处理工具整合于单平台，Linux/macOS/Windows 可运行
+- 企业功能：LDAP/AD 认证、SSO、RBAC、稽核记录、SIEM 转送（syslog/CEF/GELF）
+- MCP 接口支持 Claude Code / Codex / OpenCode 调用非 LLM 工具
+- OCR 双引擎（EasyOCR 默认、Tesseract 备援），支持外部 GPU 识别服务器
 
 ## 适用场景
 
-- 企业/机关内部自架文件处理平台，完成用印、转档、比对等流程
-- 扫描件 OCR 转可搜索 PDF，批量去识别化处理敏感文件
-- 台湾电子发票与乘车证明批量整理报帐
-- 公文撰擬与会议逐字稿摘要（需人工核对）
+- 企业内网自架文件处理站，多人使用并管控权限
+- 公文/报告的表单填写、用印与核准流程管理
+- 扫描件 OCR 识别、去识别化与送件前检核
+- 台灣電子發票與乘車證明的批次整理與報帳
 
 ## 场景标签
 
-`OCR` `文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L28: > 整合式 PDF / Office 文件處理平台，55 個工具整合解決：**填單用印**、**浮水印**、**多頁合併 / 拆分 / 旋轉 / 整理**、**轉檔**、**掃描拼合**、**去識別化**、**字數統計**、**註
 > L30: > 企業功能：**本機 / LDAP / AD 多領域認證**、**SSO 單一登入**(OIDC + SAML，可接 M365 / Google / Keycloak)、**RBAC 角色權限**、**稽核記錄**、**SIEM
-> L120: - **OCR 文字辨識** — 掃描 PDF / 圖片跑 OCR 後變可搜尋、可滑鼠選取複製（同 macOS 預覽程式 Live Text 概念）；雙引擎（**EasyOCR** 預設，中日韓辨識準確度高；**Tesserac
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `230356e2d0be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `067723571b3e` · [字段定义](../../DATASET.md)*

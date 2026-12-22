@@ -2,9 +2,9 @@
 
 ⭐ 745 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**面向 AI 应用开发者的 MCP 服务器策展清单**
+**为 AI 应用开发者整理可查证的 MCP 服务器清单**
 
-一份经人工策展与 CI 校验的 MCP（Model Context Protocol）服务器、工具、框架与资源清单，按数据/数据库、开发者工具等类别组织。收录标准包括：真实实现 MCP、声明开源许可、180 天内有提交且未归档、有安装配置文档、每个条目仅归入一个类别；远程托管服务以 `Remote` 标注为例外。附带可搜索站点，每小时从 README 重建，提供搜索、类别与语言过滤及实时 star 数。
+一份按类别组织的 MCP（Model Context Protocol）服务器、工具、框架与资源清单，分类覆盖数据库、开发者工具等。与单纯罗列不同，它声明了收录门槛：真实实现 MCP、有开源许可、180 天内有提交且未归档、有安装配置文档、每条目只归入一类；这些规则由 CI 强制执行，并有月度复审清除失效条目。托管无源码的服务器作为例外被标记为 Remote。项目同时提供一个可搜索站点，每小时从 README 重建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录条目经 CI 强制校验：许可、链接有效性、格式检查与月度复审
-- 每个条目仅出现一次并归入单一类别
-- 提供可搜索站点，含类别/语言过滤与实时 star 数据
-- 官方资源分区收录 MCP 规范、参考实现、Inspector、Registry 等
+- 收录标准由 CI 检查强制执行：格式、死链、许可缺失的 PR 不予通过
+- 月度复审机制检查所有列出仓库并剔除失效条目
+- Remote 类条目需链接操作方文档并由 CI 验证端点可用
+- 提供可搜索站点，支持分类与语言过滤及实时 stars 展示
 
 ## 适用场景
 
-- 为 AI 助手查找可接入的 MCP 服务器
-- 按类别浏览数据库、开发者工具等领域的 MCP 实现
-- 提交自己的 MCP 服务器以获得收录
+- 为 Claude/Cursor 等 AI 客户端查找经过筛选的 MCP 服务器
+- 提交自己的 MCP server 项目进入目录
+- 查阅数据库、开发者工具等类别的 MCP 生态现状
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # Awesome MCP Servers Awesome
 > L7: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that 
 > L17: Those rules are enforced by CI, not by good intentions: a pull request that breaks the format, adds a dead link, or
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a647dde0c0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c8f009360c95` · [字段定义](../../DATASET.md)*

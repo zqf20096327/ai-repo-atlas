@@ -1,10 +1,10 @@
 # apoorvdarshan/fud-ai
 
-⭐ 607 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
+⭐ 607 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 组织维护
 
-**开源 AI 卡路里与健身追踪应用，iOS/Android 本地优先**
+**iOS/Android 开源卡路里与锻炼追踪 App，AI 识食物记录**
 
-面向 iPhone、iPad 和 Android 的开源卡路里与营养追踪应用：支持语音、拍照、条码、文本与手动录入食物，保存前可人工核验估算值；追踪宏量营养素、水分、体重与锻炼。AI 部分采用 BYOK 模式——用户自带 API key 在设备上配置提供商与模型，支持 Apple Intelligence 端侧回退，无强制账户、云同步或广告。数据本地优先，通过 Apple Health / Health Connect 双向同步；提供 AI Coach 多轮对话、体重预测与 877 项运动库。
+开源卡路里与营养追踪应用，支持 iPhone、iPad 与 Android。通过拍照、条码、语音、文字或手动方式记录饮食，保存前可人工校对估算结果；追踪宏量营养素、饮水、体重进度与锻炼。AI 访问采用自带密钥（BYOK）模式，在设备上选择提供商与模型，亦可选 Apple Intelligence 本地回退；核心追踪无需账号，无云端同步、分析或广告。通过 App Store 与 Google Play 分发，iOS 与 Android 各支持 19 种语言。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模态食物录入：照片（可一次 10 张）、语音（6 种 STT）、条码、文本与手动录入
-- BYOK 模式：在设备上选择 AI 提供商、模型与回退，Apple Intelligence 端侧兜底
-- AI Coach 多轮对话，可检索个人档案、营养与锻炼上下文
-- 本地优先隐私设计，无需账户，支持 HealthKit / Health Connect 同步与蓝牙体脂秤直读
+- 拍照/条码/语音/文字多方式记录饮食，保存前可校对估算
+- 自带密钥 BYOK：在设备上直接选择 AI 提供商、模型与回退，可选 Apple Intelligence 本地回退
+- AI Coach 多轮对话，可检索体重、营养、锻炼与禁食上下文
+- Apple Health 与 Health Connect 双向同步；读取多品牌蓝牙体脂秤
 
 ## 适用场景
 
-- 拍照或语音记录每日饮食并追踪热量与宏量营养素
-- 让 AI 教练回答体重预测与训练进展问题
-- 同步 Apple Health / Health Connect 与蓝牙体重秤数据
-- 间歇断食计时与锻炼日记管理
+- 拍照或语音快速记录每日饮食并追踪宏量营养素
+- 自带 API 密钥在本地设备上完成食物识别分析
+- 与 Apple Health / Health Connect 同步体重、营养与锻炼数据
+- 制定锻炼计划并记录组数、次数与重量
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L22: Open-source calorie and nutrition tracker for iPhone, iPad, and Android. Log food by voice, photo, barcode, text, o
 > L58: - **AI Access** — free Bring Your Own Key: pick provider, model, fallback, custom instructions, and speech language
-> L59: - **Apple Intelligence fallback** — on supported iPhones, food-description analysis for text, voice-transcribed, an
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `59cd9b6517d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `28f23ac2d327` · [字段定义](../../DATASET.md)*

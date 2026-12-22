@@ -2,9 +2,9 @@
 
 ⭐ 231 · C++ · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/thesnarkitecht/rembrandt) · 个人维护
 
-**面向摄影者的免费本地照片编辑器：RAW、蒙版与端侧 AI**
+**免费的跨平台照片编辑器：本地 AI 编辑替代订阅模式**
 
-为 macOS/Windows/Linux 提供的免费照片编辑器，定位无账号、无订阅、无追踪，支持 RAW 解码、蒙版、HDR、图库管理，并可在浏览器中自托管使用。AI 功能在设备端运行：文字/语音指令编辑（Needle 3 本地模型）、AI 主体/深度蒙版、AI 降噪、Super Resolution、生成式移除、CLIP 智能搜索，且可在设置中整体关闭 AI。编辑以 XMP sidecar 保存，原图不被修改；README 注明编辑引擎仍在迭代，版本更新后同一编辑效果可能有差异。
+面向 macOS/Windows/Linux 的照片编辑与图库软件，覆盖 RAW 处理、蒙版、HDR 合成、Super Resolution、AI 降噪、批量处理与相册管理。关键机制包括：自然语言与语音编辑指令（由本机 36 MB Needle 3 模型解析，关闭 AI 后仍可用）、设备端 CLIP 语义搜索、编辑结果以 XMP sidecar 保存且不改动原图。提供安装包、install.sh 脚本与自托管服务端（单二进制，浏览器访问）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 端侧 AI：本地语言模型 Needle 3（36 MB）解析文字/语音编辑指令
-- Super Resolution 2×/4×、AI Denoise、Refocus 运行于 GPU/Core ML
-- 1,000+ 相机 RAW 解码，编辑保存为标准 XMP sidecar
-- 提供桌面安装包与自托管 server 模式（无依赖单二进制）
+- 文字/语音驱动编辑：输入描述实时预览效果，由 36 MB 本地 Needle 3 模型解析
+- RAW 解码、HDR 合成、Super Resolution 2×/4×、AI 降噪均可在 GPU 上运行
+- 设备端 AI：主体/深度蒙版、图像修复（inpainting，Apple silicon 走 Neural Engine）、CLIP 语义搜索
+- 编辑以标准 XMP 保存，原图不改；支持自托管为浏览器可访问服务
 
 ## 适用场景
 
-- 在本机离线编辑 RAW 照片并管理图库
-- 把照片库所在电脑开成服务，在浏览器里编辑
-- 用自然语言指令调整影调和色彩
-- 导入 Lightroom 预设和 Lightroom Classic 目录继续工作
+- 在本地管理并编辑大量相机 RAW 照片
+- 通过自然语言描述完成影调与色彩调整
+- 为照片库做语义搜索而无需手工打关键词
+- 将照片库放在一台机器上，从局域网其他设备用浏览器编辑
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语义搜索` `图像视频处理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  A free photo editor for macOS, Windows and Linux.
 > L79:  Needle 3, a 36 MB language model that runs on your
-> L151: - **On-device AI**: Refocus, background replacement. Nothing is uploaded.
+> L116:  turn AI off altogether: its tools disappear and no model is downloaded or run.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `a3d86faa5798` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a329ca428618` · [字段定义](../../DATASET.md)*

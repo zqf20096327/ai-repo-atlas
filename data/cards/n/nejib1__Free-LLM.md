@@ -2,9 +2,9 @@
 
 ⭐ 1,415 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**免费 LLM API 目录与本地路由器：帮开发者找免费模型并统一接入**
+**给开发者：免费 LLM API 目录+本地聚合路由**
 
-收录 84 家免费 API 提供商与 490+ 免费模型的目录，每晚从数据库重建，标注各家的免费额度、是否需要绑卡/手机号/邮箱，并每日验证可用性。附带 Free-LLM Router：本机运行，将多个免费 key 聚合为单一 OpenAI/Anthropic 兼容端点，提供商满额时自动故障转移，key 加密存储、无遥测。提供 JSON 数据源、Agent Skill、15 个框架的接入示例与 10 个免费 AI 应用示例文件。
+跟踪免费 LLM API 的数据仓库：83 个提供商、490+ 免费模型，标注是否需要绑卡/手机号/邮箱、速率限制与每日配额，数据每晚从数据库重建并每日验证可用性。附带 Free-LLM Router：本地运行一个 OpenAI/Anthropic 兼容端点，聚合多个免费 key 并在配额耗尽时自动切换下一提供商，密钥本地加密存储。提供 JSON 数据源、Agent Skill 及 15 个框架接入示例。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 84 家提供商、490+ 免费模型目录，标注免费额度与注册门槛（绑卡/手机号/邮箱）
-- 每晚从 free-llm.com 数据库重建表格，提供商每日 tested，变更记录进 changelog
-- Free-LLM Router 聚合多个免费 key 为单一 OpenAI/Anthropic 兼容地址并自动 failover
-- 提供 JSON feed、Agent Skill、Claude Code/Codex/Cursor/OpenCode 配置指南
+- 83 个免费 API 提供商与 490+ 免费模型的结构化目录，每日验证
+- 每条标注注册要求（无卡/邮箱/手机号）与速率限制
+- 本地路由器：单一 OpenAI/Anthropic 兼容地址聚合多 key 并故障转移
+- JSON feed 与 Agent Skill 分发，15 个框架 starter
 
 ## 适用场景
 
-- 找不需要绑卡、免费额度明确的 LLM API
-- 把多个小额免费额度聚合给 Claude Code 等编码 agent 用
-- 免费额度撞到 429 限流时自动切换到其他提供商
-- 为 LangChain/n8n 等框架接入免费模型做起步配置
+- 为零成本调用 LLM 挑选当前可用的免费提供商
+- 把 Claude Code/Codex/Cursor 配置到免费模型上
+- 用路由器聚合多个免费 key 避免被限流
+- 给 agent 项目接一个自更新的免费模型清单
 
 ## 场景标签
 
@@ -38,10 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: - 🔎 **Find**: which providers give free access, to which models, with what limits
+> L20: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
 > L25: - 🔁 **Never hit a wall**: the Free-LLM Router stacks all your free keys behind one address
 > L94: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
-> L107: - **One address, every free key**: OpenAI, Anthropic Messages, Codex Responses, Ollama and MCP APIs
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `94f4caa4943a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f22eab661a89` · [字段定义](../../DATASET.md)*

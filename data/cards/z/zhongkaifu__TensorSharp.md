@@ -2,9 +2,9 @@
 
 ⭐ 719 · C# · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
 
-**.NET 本地 GGUF 推理引擎，提供 CLI/Web/移动端与兼容 API**
+**.NET 本地 GGUF 模型推理引擎与 agent 运行时**
 
-面向 .NET 11 的本地 GGUF 模型推理引擎，支持 Windows/macOS/Linux/iOS，通过 CLI、浏览器聊天、Ollama/OpenAI/Anthropic 兼容 HTTP API 使用，也可嵌入自有 .NET 应用。后端涵盖托管 C# CPU 内核与 CUDA/Metal/Vulkan。源码覆盖文本、多模态输入、嵌入、图像/视频生成、个人知识集合（本地 BM25，可选 GGUF 嵌入）及带代码工具的 Agent Skills。Releases 提供自包含二进制包，也可从源码构建；服务器无内置认证与 TLS，需置于防火墙或认证反向代理之后。
+面向 .NET 11 的本地 GGUF 模型推理引擎：一个引擎同时提供 CLI、浏览器聊天界面、兼容 Ollama/OpenAI/Anthropic 的 HTTP API，并可嵌入自有 .NET 应用；另派生 TensorAgent 桌面/iPhone 应用。后端覆盖托管 C# CPU 内核与 CUDA、Metal、Vulkan 原生加速，支持文本与推理、多模态输入、embedding、图像/视频生成、个人知识库（BM25 + 可选语义检索）以及 17 个内置 Agent Skills。服务器默认无内置认证与 TLS，README 提示置于防火墙或 HTTPS 反代之后。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Ollama/OpenAI/Anthropic 兼容 API 与浏览器聊天界面
-- CUDA/Metal/Vulkan/CPU 多后端，支持连续批处理与分页 Radix KV 缓存
-- 17 个内置 Agent Skills，支持子代理委派与 find-skills 安装
-- TensorAgent 桌面/移动应用，44 条目模型目录带内存与下载过滤
+- 单引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API 四种使用方式
+- CPU（C# 内核）与 CUDA/Metal/Vulkan 原生后端，默认连续批处理与分页 Radix 前缀共享 KV cache
+- 支持文本/多模态/扩散/图像/视频/音频（Whisper 转录、Kokoro 合成）多类模型家族
+- TensorSharp.AgentHost 提供 17 个内置技能、代码工具与有界子 agent 委派
 
 ## 适用场景
 
-- 在本地通过 CLI 或浏览器聊天运行 GGUF 模型
-- 为自有应用提供 OpenAI/Ollama 兼容的本地推理 API
-- 用个人知识集合对上传文档做带引文的问答
-- 在 iPhone/iPad/Mac/Windows 上使用本地聊天与技能应用
+- 在 Windows/macOS/Linux 本地运行 GGUF 大模型并通过 API 提供服务
+- 为 .NET 应用嵌入本地 LLM 推理能力
+- 搭建带文件/文档工作流与技能系统的本地 agent 环境
+- 在 iPhone/iPad 或桌面端进行本地聊天与多模态生成
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` `视频生成` · 领域:对话与助手
+`推理引擎` `视频生成` `语音识别` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it on
-> L23: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
-> L63: Host the same model as a server: a browser chat at <http://localhost:5000> plus Ollama-, OpenAI- and Anthropic-comp
+> L9: Current source covers text and reasoning, multimodal input, embeddings, image generation/editing, video with audio, 
+> L24: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8933b6ff52f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `07f8ec5b25d1` · [字段定义](../../DATASET.md)*

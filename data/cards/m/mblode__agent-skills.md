@@ -2,9 +2,9 @@
 
 ⭐ 259 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mblode/agent-skills) · [官网](https://blode.co/agent-skills) · 个人维护
 
-**为编码 agent 提供代码质量类按需技能的集合**
+**面向编码 agent 的按需技能集：审计 UI/文档/PR 与发布**
 
-一组面向编码 agent 的按需技能包，覆盖架构设计、UI/排版审计、文档写作、PR 审查与发布等环节，每个技能描述具体可执行的任务（如 78 条排版规则审计、24 条 agent 体验审计）。通过 npx skills 命令安装到 Codex、Claude Code 等 agent。作者还为人类提供配套的 Taste Training 课程（首单元免费）。MIT 许可。
+一组供编码 agent（如 Claude Code、Codex）按需调用的 skills，覆盖架构、设计、写作、质量、发布与技能创作六个类目：包括代码库架构加固、UI 设计与验证、排版/SEO/测试审计、PR 审查与发布自动化等。通过 npx skills add 命令安装到指定 agent；另附面向人类的 Taste Training 课程（首个单元免费）。MIT 许可，含用于创建和审计技能的元技能。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖架构、设计、写作、质量、发布、创作 6 类 20 余个技能
-- 通过 npx skills add 一条命令安装到多种编码 agent
-- 含 UI 审计、排版审计、SEO/AEO 审计等规则化检查技能
-- 附面向人类的 Taste Training 课程（首单元免费）
+- 六类 20+ 技能：架构、设计、写作、质量、发布、authoring
+- npx skills add 一条命令安装到 codex/claude-code 等 agent
+- 配套 Taste Training 课程供人类识别与修复 AI slop
+- agent-skills-creator 元技能可创建并审计新技能
 
 ## 适用场景
 
-- 给 Claude Code 或 Codex 添加代码审查与 UI 审计技能
-- 用技能规范团队的 PR 流程与 npm 发布流程
-- 对代码库的 agent 就绪程度（llms.txt、AGENTS.md）做审计
+- 让 Claude Code/Codex 按 78 条规则审计排版与 UI
+- 用 tidy 对 PR 做分级审查并自动落地修复
+- 自动化 npm 发布流程与 CI 关键路径提速
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: UI audits, typography, docs, PR review, and releases. On-demand skills for coding agents.
 > L12: npx skills add mblode/agent-skills -g --agent codex claude-code -y
-> L19: ## Skills
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0c9a916aafca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f645a87039b9` · [字段定义](../../DATASET.md)*

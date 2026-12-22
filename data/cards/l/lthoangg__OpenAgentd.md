@@ -2,9 +2,9 @@
 
 ⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
-**本地运行的编码 Agent 桌面应用：全程展示工具调用与 diff**
+**本地运行的桌面编码 agent：可视化每次工具调用与 diff**
 
-在用户自己电脑上运行的编码 Agent 桌面应用：给定文件夹和任务后进行计划、读取、编辑代码并运行测试，用户可查看每次工具调用、每次 diff 及每轮成本。模型接入采用自带模型方式：API key、ChatGPT 登录、GitHub Copilot 或 Grok Build 订阅，或本地服务器（Ollama、LM Studio），key 留在本机。提供 Plan 审批、子 Agent 分工、Usage 成本统计、/btw 侧边提问，并有手机 App 通过 QR 连接同一会话；另有 CLI 后端可用于 CI 与无桌面机器。
+运行在本机桌面的开源编码 agent 应用：给定文件夹和任务后自动规划、读写代码、运行测试；用户可实时查看每次工具调用、代码 diff 与费用统计。模型接入方式包括自己的 API key、ChatGPT 登录、GitHub Copilot 或 Grok Build 订阅，以及 Ollama/LM Studio 本地服务器；会话记录保存在本地。支持多 agent 分工、计划审批、/btw 侧问、手机端远程查看与 CLI/CI 脚本化运行。支持 macOS(Apple Silicon)、Debian/Ubuntu、Windows 及源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Agent 计划、编辑代码、运行测试，工具调用/diff/成本全程可见
-- Plan 标签中审批计划并可对段落批注
-- 子 Agent 分工：本文件夹、worktree 或其他仓库，报告回传对话
-- Usage 标签按工作区/会话/模型/工具统计花费、token 与缓存命中
+- 可视化每次工具调用、代码 diff 与终端命令执行
+- BYOM 模型接入：API key/ChatGPT/Copilot/Grok 订阅/Ollama/LM Studio
+- 多 agent 分工：将子任务交给独立会话的副本执行
+- Usage 标签按 workspace/session/model/tool 统计花费与 token
 
 ## 适用场景
 
-- 让 Agent 修改代码并逐项审查其工具调用与 diff 后再提交
-- 通过手机 App 跟进并批准 Agent 的工作进度
-- 用 CLI 在 CI 中让 Agent 审查 git diff
+- 让 agent 在本地仓库自动完成改代码并跑测试的任务
+- 审批 agent 的修改计划并逐段评论
+- 在手机上跟进家中电脑上的 agent 会话
+- 用 CLI 把 agent 接入 CI 流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **OpenAgentd is an open-source coding agent that runs on your own computer and shows its work.** Give it a folder a
-> L23: Open OpenAgentd, connect a model (an API key, a ChatGPT sign-in, a GitHub Copilot or Grok Build sign-in with a devi
-> L49:  Connect the providers you already use; each agent names the model it runs on. Keys stay on this computer.
+> L53:  Bring your own models
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d319642e7b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5b5bf9156b4f` · [字段定义](../../DATASET.md)*

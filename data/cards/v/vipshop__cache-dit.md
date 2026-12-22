@@ -2,9 +2,9 @@
 
 ⭐ 1,321 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vipshop/cache-dit) · [官网](https://cache-dit.readthedocs.io) · 组织维护 · 中文 README
 
-**为 DiT 扩散模型提供缓存/量化/并行的推理引擎**
+**DiT 模型的 PyTorch 原生推理引擎：缓存/量化/并行/卸载**
 
-Cache-DiT 是一个 PyTorch 原生的 DiT 推理引擎，提供缓存加速、量化、并行、CPU offload 与注意力后端（FA-2/3、Sage-2/3 等），覆盖 60+ DiT 管线家族，原生运行于 NVIDIA GPU、华为昇腾 NPU 与 AMD GPU。提供 generate 与 serve CLI，serve 可暴露 OpenAI 兼容 API（含 /v1/videos 与图像生成端点），并提供无训练量化转换工作流；已集成 ComfyUI 等社区项目。安装方式为 pip，另提供 CUDA 13 wheel。
+面向 DiT（Diffusion Transformer）流水线的 PyTorch 原生推理引擎，提供缓存运行时（V1/V2，AutoCache 默认 V2）、量化（SVDQuant W2-W8、NVFP4、FP8/FP6/FP4）、并行（Ulysses/TP/CP）、CPU offload 与注意力后端（FA-2/3、ffpa-attn、Sage-2/3）。覆盖 60+ DiT 流水线家族（150+ 变体），原生运行于 NVIDIA GPU、华为昇腾 NPU 与 AMD GPU。提供 generate/serve/convert CLI，serve 暴露 OpenAI 兼容 API，并已集成 ComfyUI；文档站点为 cache-dit.io。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Cache-DiT 是一个 PyTorch 原生的 DiT 推理引擎，提供缓存加速、�
 
 ## 能力要点
 
-- 缓存、量化、并行、CPU offload 一体的 DiT 推理引擎
-- OpenAI 兼容 serve API 与 generate CLI
-- 无训练量化路径（如 NVFP4/FP8 转换，31G→14G）
-- 原生支持 NVIDIA GPU、华为昇腾 NPU 与 AMD GPU
+- 统一缓存运行时（V1/V2），AutoCache 默认 V2
+- train-free 量化工作流：cache_dit.convert 转换后直接 serve（31G→14G）
+- OpenAI 兼容 API 服务（/v1/videos、/v1/images/generations）与 generate CLI
+- 支持 NVIDIA GPU、华为昇腾 NPU、AMD GPU，集成 ComfyUI
 
 ## 适用场景
 
-- 加速 FLUX 等 DiT 模型的图像/视频生成推理
-- 通过 OpenAI 兼容 API 部署 DiT 生成模型
-- 对全精度检查点做量化转换后部署
-- 在 ComfyUI 工作流中使用缓存与量化加速
+- 加速 FLUX/MiniMax-H3/Qwen-Image 等 DiT 模型的图像与视频生成推理
+- 多 GPU 环境下对 DiT 推理做并行与量化部署
+- 通过 OpenAI 兼容 API 对外提供扩散模型生成服务
+- 在 ComfyUI 工作流中启用缓存与量化加速
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Cache-DiT 是一个 PyTorch 原生的 DiT 推理引擎，提供缓存加速、�
 
 > L1: ⚡️🎉A PyTorch-native Inference Engine with Cache, Parallelism, Quantization and CPU Offload for DiTs
 > L5:  Cache-DiT is fast, easy to use, and flexible for various DiTs. It is a PyTorch-native inference engine with cache, 
-> L24:  Serve CLI : To serve a model through the OpenAI-compatible API, use cache_dit.serve . The MiniMax-H3 command below
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `724da13256fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9fd6bc9de76a` · [字段定义](../../DATASET.md)*

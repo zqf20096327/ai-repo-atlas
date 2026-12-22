@@ -1,13 +1,13 @@
 # 周趋势 2026-W52
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 56155 张,其中 593 张带涨星数据。
+> A 层卡片 56183 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
 | 仓库 | 星数 | 净涨 | 一句话 |
 |---|---|---|---|
-| [morluto/rea](https://github.com/morluto/rea) | 506,711 | +25,460 | 让编码 agent 逆向分析应用与二进制并重建功能的工具集 |
+| [morluto/rea](https://github.com/morluto/rea) | 506,711 | +25,460 | 给编码 Agent 用的本地逆向工程工具集：从应用到原生二进制 |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 133,001 | +3,065 | 全本地语音工作室：克隆、配音、转写、有声书 |
 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 100,570 | +2,787 | 本地网关+客户端：为本地 agent 免费接入多家模型额度 |
 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | — | +2,054 | 基于 Claude Code 的本地求职申请框架：评估岗位、定制简历、写求职信 |
@@ -30,18 +30,18 @@
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×4471
-- `教程课程` ×3827
-- `AI 助手` ×3416
-- `多智能体` ×3170
-- `模型评测` ×2912
-- `Agent 框架` ×2853
-- `RAG` ×2684
-- `科研工具` ×2573
-- `聊天机器人` ×2488
-- `精选清单` ×2195
-- `Agent 记忆` ×2161
-- `图像生成` ×2151
+- `编码 Agent` ×4463
+- `教程课程` ×3825
+- `AI 助手` ×3421
+- `多智能体` ×3169
+- `模型评测` ×2914
+- `Agent 框架` ×2857
+- `RAG` ×2686
+- `科研工具` ×2567
+- `聊天机器人` ×2484
+- `精选清单` ×2196
+- `图像生成` ×2159
+- `Agent 记忆` ×2156
 
 ## 维护健康分布
 

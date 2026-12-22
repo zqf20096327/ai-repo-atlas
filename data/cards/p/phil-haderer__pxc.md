@@ -2,9 +2,9 @@
 
 ⭐ 323 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
-**为 PhotoCraft 提供本地生成式 AI 的伴随应用：文生图、填充、扩图、去物、编辑与放大**
+**PhotoCraft 的本地生成式 AI 配套应用：文生图与局部编辑**
 
-基于 ComfyUI 的伴随应用，把文生图、Layout to Image、扩图、选区填充/移除、编辑、精修与放大八种生成模式接入 PhotoCraft 图像编辑器，结果以新图层返回。模型仅本地运行于 GPU 上的 ComfyUI，内置 LLM 提示词增强、三变体选择、参考图、批处理队列与模型文件下载器。需要 8 GB VRAM GPU、PhotoCraft 0.23.1+ 与 ComfyUI；macOS 为 beta。自称非官方社区项目，代码以 MIT 或 Apache-2.0 双许可提供。
+为 PhotoCraft 图像编辑器提供配套窗口的桌面应用，通过本地运行的 ComfyUI 调用 GPU 上的模型完成生成，结果作为新图层返回文档。支持文生图、布局生图、扩图、选区填充、选区移除、编辑、精修、放大八种模式，附 BiRefNet/RMBG/SAM 3 抠图与 LLM 提示词改写。要求 PhotoCraft 0.23.1+、ComfyUI、8 GB VRAM GPU 与约 12-20 GB 磁盘空间；Windows/Linux 提供 setup 与便携 ZIP，macOS 为 beta。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 八种生成模式：文生图、布局、扩图、填充、移除、编辑、精修、放大
-- 模型仅本地运行在 ComfyUI，结果以新图层返回 PhotoCraft
-- 内置 LLM 提示词增强，草图画板模式可读取手绘自动写提示词
-- BiRefNet/RMBG/SAM 3 四模型抠图与点击选区
+- 八种生成模式：文生图、布局生图、扩图、选区填充/移除、编辑、精修、放大
+- 本地模型经 ComfyUI 运行，结果作为新图层进入 PhotoCraft 文档
+- 抠图模型 BiRefNet/RMBG-2.0/RMBG-3.0/SAM 3 与参考图 @引用机制
+- Fill 与 Remove 每次生成三个变体供挑选
 
 ## 适用场景
 
-- 在 PhotoCraft 中用本地模型做文生图与图像编辑
-- 对选区做生成式填充、换装或移除对象
-- 批量处理整个文件夹并从多个变体中挑选
-- ComfyUI 可部署在局域网另一台机器上供 PxC 调用
+- 在 PhotoCraft 中对选区做生成式填充或移除对象
+- 用本地模型扩图、放大与风格化编辑照片
+- 通过绘制布局框控制画面元素位置
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.**
-> L81: - **Supported models:** local only, they run in ComfyUI on your GPU.
+> L86: - **Supported models:** local only, they run in ComfyUI on your GPU.
+> L126: - **ComfyUI**: runs the AI models; leave it running while you work. Flux 2, Ideogram 4 and 4.6, Layout to Image, U
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2ce840afe99c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `28eef12bf70b` · [字段定义](../../DATASET.md)*

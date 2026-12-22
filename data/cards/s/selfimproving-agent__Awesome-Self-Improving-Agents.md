@@ -2,9 +2,9 @@
 
 ⭐ 692 · TeX · MIT · 推送 2026-12-21 · [GitHub](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) · [官网](https://selfimproving-agent.github.io/) · 组织维护
 
-**自改进智能体研究资源清单：论文/基准/课程聚合**
+**自改进智能体研究者用的论文/基准资源聚合清单**
 
-配套综述论文《Self-Improvements in Modern Agentic Systems: A Survey》的资料聚合仓库，收录基础模型智能体自我改进领域的论文、基准、博客、播客、视频、工作坊与课程资源。按双轴分类法组织：改进对象分为基础模型层（内在生成示范、内在评估反馈、外在探索经验）与脚手架层（提示词、记忆、工具、完整脚手架），各小节以表格形式列出年份、标题、发表场所、论文与代码链接，并接受社区 PR 补充。
+伴随 arXiv 综述《Self-Improvements in Modern Agentic Systems: A Survey》的资源仓库，汇集论文、基准、博客、播客、访谈、视频与课程。核心是二维分类法（改进对象：基础模型参数 vs. 脚手架），下设内在生成示范、内在评估反馈、外在探索经验、提示优化、记忆、工具等条目，以表格形式收录论文条目并附年份、会议与代码链接。仅提供资源索引，不含可运行代码。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 配套 arXiv 综述论文并提供 LaTeX 源
-- 按“基础模型改进/脚手架改进”双轴分类组织文献
-- 各条目附论文与代码链接，标注发表场所与年份
-- 接受社区 PR 持续补充资源
+- 伴随 arXiv 综述的配套资源库（论文/基准/博客/播客/课程）
+- 按『基础模型改进 vs 脚手架改进』二维轴组织分类体系
+- 论文表格附年份、会议、论文与代码链接，持续更新并接受 PR
 
 ## 适用场景
 
-- 调研智能体自我改进机制的研究者快速定位文献
-- 按分类体系了解该领域的分类法与演进时间线
-- 查找带代码实现的自我改进方法论文
+- 查找自改进/自进化 agent 方向的论文与代码实现
+- 了解该领域的分类框架与研究脉络
+- 跟进相关基准、博客与课程资源
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 ## 证据(README 行号)
 
 > L3:  A curated and continuously evolving resource hub for self-improving agentic systems
-> L54:  Self-Improvements in Modern Agentic Systems: A Survey
-> L134: |📅 Year|📝 Title|🏛️ Venue|📄 Paper|💻 Code|
+> L6:  📄 Papers · 📊 Benchmarks · ✍️ Blogs · 🎙️ Podcasts ·
+> L52:  This repository accompanies
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `724f8eda3c0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bc6d53ebada0` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 727 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**3D 打印用户的对话式 CAD 工具：AI 按描述建模并出可打印文件**
+**面向 3D 打印用户的对话式 CAD 建模桌面应用**
 
-桌面应用：用户用自然语言描述零件，接入的 AI agent（如 Claude Code、Codex、Cursor、Grok，运行在用户自己的订阅上）编写 Python 函数生成 B-rep 实体模型，实时显示于 3D 视图。内置 15 条可打印性规则检查（悬垂、薄壁、浮动岛等）、尺寸滑块、装配与碰撞检测、多色 3MF 导出、打印时间与耗材估算、27 种打印机配置文件。建模与导出全部本地运行，无需账号；设计过程需联网调用云端 AI。
+桌面应用让用户用自然语言描述要打印的零件，由用户自有的 AI agent（Claude Code、Codex、Cursor 等，运行在用户自己的订阅上）生成 Python 参数化模型，本地 OCCT 内核构建 B-rep 实体并在实时查看器中展示。内置 15 条可打印性规则检查、参数滑块、装配与运动检查、多色与文字零件、3MF 导出嵌入打印设置，支持 27 个打印机配置档案。零件数据保存在本地、无需账号，但对话设计需联网；Mac/Windows/Linux 提供安装包，Windows 与 Linux 处于 beta。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- AI 编写 Python 零件函数，OCCT 内核生成真实 B-rep 实体
-- 15 条可打印性规则对精确实体运行，结果定位到具体面
-- 3MF 导出内嵌打印设置，可直接发送到 Bambu Studio/OrcaSlicer/PrusaSlicer
-- 支持装配、多色分区、配件试印测试与版本历史
+- 自然语言生成参数化 Python 零件，实时查看器逐次更新
+- 15 条可打印性规则作用于精确 B-rep 实体，定位到具体面
+- 导出 3MF 嵌入打印设置，可直连 Bambu Studio/OrcaSlicer 等
+- 27 个打印机配置档案（Bambu Lab/Prusa/Voron/Creality/Anycubic）
 
 ## 适用场景
 
-- 描述一个适配件（如吸尘器软管接到台锯集尘口）并直接打印
-- 长打印前先打印小测试件验证配合尺寸
-- 为多零件装配合成打印板并排布多份副本
+- 用对话生成并调参一个适配自家设备的转接件
+- 长时打印前先打印小试装件验证配合尺寸
+- 批量排布同一零件铺满打印板并导出 3MF
 
 ## 场景标签
 
- · 领域:3D 打印/CAD 工具
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L3: Tell your AI what you need printed. Watch the part take shape live. Print it.
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
-> L31: The chat inside the app runs the agent you already have: Claude Code, Codex, Antigravity, Cursor or Grok, on your o
-> L71: **Real CAD underneath.** Parts are true B-rep solids on the OCCT kernel, the same math as commercial CAD, not meshe
+> L102: You never have to read this, but for the curious: a part is a small Python function the AI writes, and its keyword
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `178adc10f299` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `56b5977622aa` · [字段定义](../../DATASET.md)*

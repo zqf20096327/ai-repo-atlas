@@ -1,45 +1,43 @@
 # coddy-project/coddy-agent
 
-⭐ 228 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护
+⭐ 228 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护 · 中文 README
 
-**单静态 Go 二进制的通用 agent 运行载体，多入口共享会话**
+**单静态 Go 二进制的通用 Agent，多入口接入模型**
 
-以一个静态 Go 二进制提供通用 agent：同一 agent 核心可通过桌面应用、终端 TUI、编辑器 ACP 协议、内嵌 Web UI 的 OpenAI 兼容 API、Telegram/Pachca 网关与 cron 调度器接入，所有入口共享 ~/.coddy 下的会话。内置 ReAct 循环、文件与 shell 工具、MCP、规则、技能、子 agent、hooks、长期记忆与上下文压缩。无运行时依赖，可在 scratch/distroless 只读根文件系统容器中运行。
+Coddy 是一个以静态 Go 二进制分发的通用 Agent harness：同一 agent 核心通过桌面应用、终端 TUI、ACP 编辑器接口、OpenAI 兼容 HTTP API 与内嵌 Web UI、Telegram/Pachca 网关、cron 调度器、swarm 中继和远程模式访问，共享 ~/.coddy 下的会话。机制上提供 ReAct 循环、文件系统与 shell 工具、MCP、rules/skills/subagents/hooks、后台任务、长期记忆与上下文压缩；可在 scratch/distroless 镜像中以只读根文件系统运行，无需额外运行时。模型侧需配置 OpenAI 兼容 provider 或 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 桌面/TUI/ACP/HTTP API/Telegram/cron 多入口共享同一套会话
-- 支持 MCP、技能（SKILL.md 转斜杠命令）、子 agent 与 hooks
-- 会话目标模式：由第二个模型判定工具结果并确认目标达成
-- Prometheus 指标导出与 swarm 中继管理多节点
+- 单静态二进制多入口：桌面、TUI、ACP 编辑器、HTTP API、Telegram、cron、swarm、远程模式
+- ReAct 循环 + MCP、rules、skills、subagents、hooks、后台任务、长期记忆与上下文压缩
+- 支持 scratch/distroless 只读根文件系统运行，无需运行时依赖
+- 内置文档搜索与自配置（staged config_* 工具，需人工批准）
 
 ## 适用场景
 
-- 在终端或编辑器中运行编码 agent 完成代码任务
-- 通过 Telegram 机器人随时随地继续与 agent 的对话
-- 用 cron 定时任务驱动 agent 执行周期性工作
-- 在容器集群中以只读根文件系统方式部署 agent
+- 在终端或编辑器里通过一个 Agent 完成代码任务的规划与执行
+- 用 Telegram 或 cron 远程驱动同一套会话的 Agent
+- 在容器集群中批量部署 Agent 节点并用 swarm 中继统一管理
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `聊天机器人` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  A general-purpose agent in one static Go binary.
-> L10:  A desktop app, a console TUI, an ACP server for editors, an OpenAI-compatible API with an embedded web UI, a Teleg
 > L19: Coddy is a **harness**: the same agent core is reachable from the desktop app with `coddy desktop`, from a terminal
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2d0e20ea961d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `041b4592ce05` · [字段定义](../../DATASET.md)*

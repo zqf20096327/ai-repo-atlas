@@ -2,9 +2,9 @@
 
 ⭐ 240 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
 
-**让 AI 助手读写运行本机 LabVIEW 代码的 MCP 服务器**
+**让 AI 客户端通过 MCP 读取、编写并运行本机 LabVIEW 代码**
 
-通过 MCP 协议驱动本机运行的 LabVIEW（2019+），使 AI 客户端能以文本形式读取 VI 结构图、从文本生成并保存 .vi、就地编辑、顶层执行并回读输出、执行构建规范、检索面板与示例，并附带将库/类/项目生成 Word 文档的 agent。文件读写由内嵌 pylabview 完成，运行类操作需 LabVIEW。仅支持 Windows x64，README 自述处于 research-grade，写入工具会覆盖原文件，需配合版本控制使用。
+一个把运行中的 LabVIEW（2019+）通过 MCP 暴露给 AI 客户端的服务器：读 VI 为文本、从文本生成/编辑 VI、运行 VI 并回读输出、执行构建规范、检索面板与示例、生成项目文档。文件级读写不依赖 LabVIEW（内置 pylabview），仅运行类操作驱动 ActiveX 接口。Windows x64 专用，自述处于 research-grade，写操作会覆盖布局/图标且依赖未公开文件格式，作者建议在副本上工作并用版本控制兜底。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 读取 VI 为文本、从文本生成并验证 .vi、就地编辑与执行
-- 内嵌 pylabview 使文件级读写无需运行 LabVIEW
-- 提供 8 个 LabVIEW agent 与按只读/破坏性提示分级的工具权限
-- 不支持 MCP 的客户端可用同一可执行文件的 CLI 直接调用工具
+- 通过 MCP 使 AI 可读/写/编辑/运行 LabVIEW VI
+- 文件级读写不依赖 LabVIEW 运行，内置 pylabview 处理 .vi 容器
+- 写操作标记 destructiveHint 需逐次确认，读操作可 allow-list
+- 无 MCP 时提供 CLI 直接调用同一批工具
 
 ## 适用场景
 
-- 让 AI 助手解释现有 VI 的框图逻辑
-- 用自然语言生成并保存一个可运行的 VI
-- 为现有 VI 添加错误处理或运行单元测试
-- 将 LabVIEW 库或项目自动生成文档
+- 让 Claude Code 等 AI 客户端为本机 LabVIEW 项目生成 VI
+- 让 AI 解释现有 VI 的框图逻辑
+- 让 AI 为库或项目自动生成 Word 文档
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`代码生成` `文档解析` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L15: **An AI assistant that can read, write and run the LabVIEW code on your machine.**
 > L56: LabVIEW MCP borrows the IDE's own hands. It drives a running LabVIEW, any version from 2019 on, and exposes it over
 > L57: MCP, so a VI becomes something an assistant can read as text and
+> L138: **You need:** Windows x64, an MCP-capable AI client, and **LabVIEW 2019 or newer**. No
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fcfdbcd33f3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4367d5f2d4cc` · [字段定义](../../DATASET.md)*

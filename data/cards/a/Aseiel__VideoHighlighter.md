@@ -1,10 +1,10 @@
 # Aseiel/VideoHighlighter
 
-⭐ 558 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护
+⭐ 558 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Aseiel/VideoHighlighter) · 组织维护 · 中文 README
 
-**给需离线处理视频的人本地生成高光剪辑与检测报告**
+**本地离线 AI 视频分析桌面应用：找亮点、检测与字幕**
 
-本地桌面应用：导入原始视频后，从场景、运动、音频、物体、动作与转写文本对片段打分，输出信号时间线与可解释报告，并导出高光片与单条剪辑。分析不上传，基础流程无需 API key；内置本地 Whisper 转写、组合规则事件定义、CLIP 搜索、模型训练，本地 LLM 可拆分到局域网两台 PC 运行。提供 Windows 安装包、macOS dmg 与 Linux/源码运行方式。AGPL-3.0 开源，另有付费 Pro 版提供实时叠加、开放词汇检测等实时功能。
+本地桌面应用，导入原始视频后基于场景、运动、音频、物体、动作和转录文本对片段评分，输出信号时间线、逐项打分解释报告，并导出亮点合集与单独片段；分析全部在本机完成，无需上传、基础流程无需 API key。支持物体/动作/场景检测、CLIP 视觉搜索、本地 Whisper 字幕与章节、组合规则自定义事件检测，本地 LLM 可经 Ollama 或 LM Studio 通路运行，甚至跨两台 PC 分片。提供 Windows/macOS/Linux 安装包，另有付费 Pro 版增加实时叠加与开放词汇检测。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个保留片段输出打分依据的可解释报告
-- 组合规则：用检测组合定义自定义事件，规则重跑开销毫秒级
-- 本地 LLM 可拆分到局域网两台 PC 的双 GPU 运行
-- 本地 Whisper 转写、章节划分与字幕生成
+- 多信号（场景/运动/音频/物体/动作/转录）评分亮点并给出逐项解释报告
+- 组合规则引擎：自定义检测组合定义事件，规则改动毫秒级重跑
+- 本地 Whisper 转录生成章节与字幕，可选本地翻译
+- 本地 LLM 可跨两台 PC 分片运行大模型（LAN 内）
 
 ## 适用场景
 
-- 把数小时直播录像压成几分钟高光
-- 在本地筛出监控或相机素材中有物体移动的片段
-- 为访谈、讲座、播客生成章节与字幕
+- 把数小时直播录像浓缩成几分钟亮点
+- 本地排查监控/相机画面中物体移动的片段
+- GoPro/无人机素材一键出成片配乐
+- 长访谈、播客生成章节和字幕
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L11: A local desktop app. Drop in raw video; it scores strong moments from scene,
 > L14: the individual clips. Nothing is uploaded for analysis, and the basic pipeline
-> L98: - **Linux / from source** — `pip install -r requirements.txt && python main.py`.
+> L66: **A 27B model on two ordinary PCs.** The local LLM can be cut
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2d51de193099` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0a60216f6155` · [字段定义](../../DATASET.md)*

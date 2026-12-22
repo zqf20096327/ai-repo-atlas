@@ -1,10 +1,10 @@
 # openai/tunnel-client
 
-⭐ 711 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/tunnel-client)
+⭐ 711 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/tunnel-client) · 组织维护
 
-**将私有/本地 MCP 服务器经隧道安全接入 ChatGPT 等平台的客户端**
+**把私有/本地 MCP 服务器安全接入 ChatGPT 等服务的客户端**
 
-OpenAI 提供的 Secure MCP Tunnel 客户端，以 CLI 与 Go SDK 形式运行在用户的私有 MCP 服务器旁，通过 OpenAI 托管的隧道端点把内网或 localhost 的 MCP 服务器接入 ChatGPT、Codex、Responses API 与 AgentKit，无需开放入站防火墙规则。提供 /healthz、/readyz、/metrics、可选 /ui 仪表盘、区域控制面选择、请求 ID 与 W3C trace 上下文转发（默认关闭）、内嵌演示 MCP stub 及 macOS brew services 守护方式。
+OpenAI Secure MCP Tunnel 的客户侧代理 CLI：将私有网络或 localhost 上的 MCP 服务器连接到 ChatGPT、Codex、Responses API 与 AgentKit，流量经由 OpenAI 托管的隧道端点转发，MCP 服务器无需暴露到公网或开放入站防火墙规则。提供 Go SDK 支持在同一进程内以内存 transport 嵌入 MCP 服务器，内置 /healthz、/readyz、/metrics 探针、可选 /ui 仪表盘、嵌入式 demo 工具、请求 ID 与 W3C trace 上下文转发（后者默认关闭需 opt-in）。macOS 经 Homebrew 安装并支持 brew services 开机自启。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ OpenAI 提供的 Secure MCP Tunnel 客户端，以 CLI 与 Go SDK 形式运行�
 
 ## 能力要点
 
-- CLI 与 Go SDK 双形态，SDK 可与 MCP 服务器同进程内嵌运行
-- 内嵌 stateless/stateful 演示 MCP stub（echo、uppercase 等工具）
-- 健康探针、指标与可选管理 UI，支持区域数据驻留端点
-- macOS 通过 Homebrew 安装，支持 brew services 开机自启
+- 出站轮询/响应队列协议，MCP 服务器保持内网不暴露公网
+- Go SDK 支持内存 transport 同进程嵌入 MCP 服务器
+- 内置健康探针、指标与可选管理 UI，另有嵌入式 echo/uppercase demo 工具
+- 支持区域控制面端点选择、mTLS、请求 ID 与 trace 上下文转发
 
 ## 适用场景
 
-- 把笔记本、VM 或 Kubernetes 里的私有 MCP 服务器接入 ChatGPT/Codex
-- 安全策略不允许公网端点时向 OpenAI 产品暴露 MCP 工具
-- 以 Go 进程内嵌方式部署 MCP 服务器而不绑定端口
+- 让 ChatGPT 或 Codex 访问内网 Kubernetes 集群里的 MCP 服务器
+- 安全团队不允许开入站防火墙规则时接入私有 MCP 服务
+- 在 Go 进程内直接嵌入 MCP 服务器并接入 OpenAI 隧道
+- macOS 上以 brew services 常驻运行隧道客户端
 
 ## 场景标签
 
-
+ · 领域:AI 基础设施/MCP 连接
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3931d3b10de5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `709103c7950b` · [字段定义](../../DATASET.md)*

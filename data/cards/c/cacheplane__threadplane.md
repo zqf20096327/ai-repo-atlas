@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cacheplane/threadplane) · [官网](https://threadplane.ai) · 组织维护
 
-**为 React/Angular 应用接入 LangGraph 与 AG-UI agent 的聊天 UI 库**
+**给 React/Angular 开发者的 agent 聊天 UI 组件库**
 
-开源的前端组件库，为 React 19 与 Angular 20–22 应用提供 AI 聊天界面：流式回复、工具调用展示、人工审批（interrupts/resume）、持久化线程切换与生成式 UI（受控组件注册表渲染）。通过 @threadplane/langgraph 与 @threadplane/ag-ui 适配器连接后端，所有后端统一实现 @threadplane/core 的 AgentSession 契约；无需账号或云服务，提供无后端的 fake agent 用于开发与测试。以 npm 包分发，全部 MIT 许可。
+面向 Angular 与 React 的开源 AI 聊天界面组件库，围绕 LangGraph 与 AG-UI 后端适配器构建，支持流式回复、工具调用展示、人工审批、持久化线程与注册自定义组件的生成式 UI。核心是框架中立的 AgentSession 契约，UI 组件只依赖该契约，可在 LangGraph 与 AG-UI 后端之间切换而不改动组件。提供无后端的 fake agent 用于在无服务器、无 API key 时构建与测试 UI，全部包以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 统一 AgentSession 契约，LangGraph 与 AG-UI 适配器可互换且组件不变
-- Angular Signals 绑定消息/状态/工具调用/interrupts，无需订阅或 async pipe
-- 受控注册表的生成式 UI，agent 只能渲染注册组件
-- 提供无后端、无 LLM 的 fake agent 会话用于开发与测试
+- AgentSession 统一契约，UI 组件与后端类型解耦，可切换 LangGraph/AG-UI 适配器
+- 支持流式回复、工具调用进度、中断/人工审批、子代理与线程切换
+- 生成式 UI 通过开发者控制的组件注册表渲染，仅限白名单组件
+- 提供 fake agent 与 MockAgentTransport，支持无后端开发与测试
 
 ## 适用场景
 
-- 在 React/Angular 应用中嵌入 agent 聊天界面并接 LangGraph 后端
-- 需要人工审批/中断恢复环节的 agent 交互流程
-- 在自有设计系统内渲染 agent 生成的 UI 组件
-- 在后端就绪前先用 fake agent 开发与测试聊天界面
+- 在 React/Angular 应用中为 LangGraph agent 搭建聊天界面
+- 实现带人工审批的 human-in-the-loop 工作流
+- 在无后端阶段先行开发与测试聊天 UI
+- 用自定义组件渲染 agent 输出的生成式界面
 
 ## 场景标签
 
- · 领域:AI 应用开发/前端基础设施
+ · 领域:AI 应用开发框架/UI 组件库
 
 ## 证据(README 行号)
 
 > L7:  Open-source Angular and React AI chat UI for LangGraph and AG-UI.
-> L31: in your Angular or React app. Connect LangGraph or AG-UI to resume threads stored by
-> L183: Every backend speaks one contract: the `AgentSession` in `@threadplane/core`.
+> L32: Threadplane streams replies, displays tool calls and collects human approvals
+> L185: Every backend speaks one contract: the `AgentSession` in `@threadplane/core`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d989d328799e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2f4f736e6a71` · [字段定义](../../DATASET.md)*

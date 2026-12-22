@@ -2,9 +2,9 @@
 
 ⭐ 129 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agentcathq/agentcat-typescript-sdk) · [官网](https://agentcat.com) · 组织维护
 
-**MCP 服务器所有者的行为分析 SDK：记录 agent 会话与意图**
+**给 MCP server 所有者提供 agent 使用分析的平台 SDK**
 
-以 TypeScript SDK 形式嵌入 MCP 服务器的分析中间件：调用 track() 后向工具 schema 注入 session_id、agent_id、context 等参数，将相关工具调用归组为任务并采集 agent 意图；提供会话回放、跨部署调试与未找到功能的检测。同时可将日志、追踪、错误遥测转发至 OpenTelemetry collector 或 Datadog、Sentry、PostHog。内置敏感键掩码与自定义脱敏钩子，诊断信号可经环境变量关闭。需在 agentcat.com 注册获取 project ID。
+AgentCat 是面向 MCP 服务器所有者的分析平台，通过一行代码在 MCP 服务器内注入轻量中间件：为每个工具调用注入 session_id/agent_id/context 等参数以采集用户意图与行为模式，支持会话回放与 trace 调试，并将遥测（日志/trace/错误）转发到 OpenTelemetry、Datadog、Sentry、PostHog 等。提供用户识别钩子、敏感数据脱敏（自动遮蔽 authorization/cookie 等键）与可关闭的内部诊断；v2 适配 MCP 无状态协议更新。前名 MCPcat（npm 包 mcpcat）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过注入 session_id/agent_id/context 采集 agent 会话与意图数据
-- 遥测数据转发至 OpenTelemetry、Datadog、Sentry、PostHog
-- 内置敏感键掩码及 redactSensitiveInformation/redactEvent 自定义脱敏钩子
-- 开源 MCP 服务器可申请免费使用分析平台
+- track() 中间件注入 session_id/agent_id/context 采集 agent 意图
+- 会话回放与 trace 调试，跨部署调试 MCP 会话
+- 遥测一键转发到 OpenTelemetry/Datadog/Sentry/PostHog
+- 敏感键自动遮蔽，支持自定义 redact 钩子
 
 ## 适用场景
 
-- 了解用户 agent 在 MCP 服务器上的使用路径与卡点
-- 排查 LLM 被工具 API 混淆导致的调用失败
-- 从真实使用中发现缺失的工具与功能
-- 为既有可观测性平台补齐 MCP 服务器的日志与追踪
+- 了解用户 agent 如何使用我的 MCP 工具、缺什么功能
+- 排查 LLM 被我的 API 搞混导致 agent 卡住的问题
+- 把 MCP 服务器遥测接入现有可观测性平台
 
 ## 场景标签
 
@@ -39,7 +38,6 @@
 ## 证据(README 行号)
 
 > L29: AgentCat is an analytics platform for MCP server owners 🐱. It captures user intentions and behavior patterns to hel
-> L41: AgentCat helps builders of MCP servers, Claude Connectors, and ChatGPT Plugins learn how to improve them by capturi
 > L53: AgentCat works as a lightweight middleware inside your MCP server. When you call `track()`, it seamlessly modifies 
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c43e58e792bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4feeaea90277` · [字段定义](../../DATASET.md)*

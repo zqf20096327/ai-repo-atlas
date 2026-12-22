@@ -2,44 +2,44 @@
 
 ⭐ 393 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rush-db/rushdb) · [官网](https://rushdb.com) · 组织维护
 
-**面向 AI agent 的数据库：同一条记录支持图、向量与分析查询**
+**面向 AI 应用的数据库：同一记录上的图、向量与分析**
 
-RushDB 是一个以单个 Rust 二进制发布的数据库引擎，Apache-2.0 许可。写入嵌套 JSON、CSV、Cypher、Mongo 风格文档或数据库变更流后，存储为带类型的图记录，同一批记录支持关系查询、向量/BM25/混合搜索与聚合。每次写入维护标签、字段、类型与值的实时 schema 目录，供 agent 查询前读取。接入方式包括 HTTP、PostgreSQL 线协议、Bolt、gRPC 与 MCP，另有 Python/TypeScript SDK。Windows 需 WSL2 或 Docker 运行。
+RushDB 是一个以单个 Rust 二进制分发的数据库引擎（Apache-2.0），将嵌套 JSON、CSV、SQL、Cypher 等写入存储为带类型的关系记录，同一批记录支持图查询、向量/BM25 混合搜索与聚合。每次写入更新实时的 schema 目录（标签、字段、取值），agent 在查询前先读取该目录以获得真实字段名。通过 HTTP、PostgreSQL wire 协议、Bolt、gRPC 或 MCP 接入，提供 Python/TypeScript SDK 与 MCP server。面向构建 agent 记忆、RAG、分析应用的开发者。Windows 原生不支持，需 WSL 2 或 Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 图、向量、全文与分析查询作用于同一批记录，无需第二套存储
-- 每次写入更新的实时 schema 目录，供 agent 读取真实字段与值
-- 支持 HTTP、PostgreSQL 线协议、Bolt、gRPC 与 MCP 多种接入面
-- 写入时自动类型推断，嵌套对象转为关联记录，无需迁移
+- 同一存储上提供图查询、向量（精确/HNSW）、BM25 全文与混合搜索及聚合
+- 每次写入更新的 live schema 目录，agent 查询前可读取标签、字段与取值
+- 多协议接入：HTTP、PostgreSQL wire、Bolt、gRPC 与 MCP（本地与托管）
+- 单 Rust 二进制部署，支持 Docker Compose、Helm、cloud-init 等多种部署方式
 
 ## 适用场景
 
-- 为 agent 提供带来源的记忆存储与召回
-- 构建企业知识库与 RAG，检索结果附带可复跑的查询
-- 应用内嵌 AI 搜索与助手的数据层
-- schema 随写入演化的应用数据存储
+- 为 agent 存储带来源的记忆记录并按用户/会话检索
+- 把文档、CRM、账单数据合入同一图后做带过滤的 RAG 检索
+- 用 SQL、Cypher 或聚合让 agent 直接做数据分析并留下可复跑查询
+- 无需迁移地写入任意 JSON，让应用 schema 随数据演进
 
 ## 场景标签
 
-`RAG` `语义搜索` `向量数据库` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` `语义搜索` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  The database for AI
-> L24: over HTTP, the PostgreSQL wire protocol, Bolt, gRPC or MCP, from the SDKs or
+> L7: **Graph, vector and analytics on the same records. Every write keeps a live schema of labels, fields and values, so 
+> L22: store to keep in sync. Every write also updates a catalog of the labels,
 > L144: - **Agent memory.** Memories are records scoped by user, agent or session and
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `4a3f53e92d55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `be261a6b3bcc` · [字段定义](../../DATASET.md)*

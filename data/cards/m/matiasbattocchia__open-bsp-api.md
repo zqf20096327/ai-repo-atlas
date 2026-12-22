@@ -2,9 +2,9 @@
 
 ⭐ 687 · TypeScript · Unlicense · 推送 2026-12-21 · [GitHub](https://github.com/matiasbattocchia/open-bsp-api) · [官网](https://web.openbsp.dev) · 个人维护
 
-**为企业和 Agent 提供统一的 WhatsApp/Instagram/TikTok 消息与发布 API**
+**给企业和代理服务商统一收发管理 WhatsApp/Instagram/TikTok 消息的 API 平台**
 
-开源商业服务平台（Business Service Provider）：以单一 REST API、MCP 服务器、CLI 或 Web UI 形式，接入 WhatsApp、Instagram、TikTok 的官方接口，提供收发私信、回复评论、发帖/快拍、指标分析、定时队列、评论自动转私信等功能。数据存于 Supabase/Postgres，每张表即一个 PostgREST 端点；内置轻量 agent 与外部 agent 协议（chat-completions/responses），并提供 Claude Code 插件与 n8n 节点。有托管版与自托管两种部署方式，托管版按消息量与存储分四级收费。
+基于 Deno、Postgres 与 Supabase 构建的多租户商业通讯平台：将三个社交平台的发帖、评论、私信、排程、分析、广告等能力统一为 REST API（PostgREST 数据库直出）、MCP 服务器、CLI 与 Claude Code 插件四种访问方式；消息以数据库行形式存取，webhook 推送并带签名校验。轻量 agent 可调用 MCP/SQL/HTTP 等内置工具，也可通过 chat-completions、responses 协议接入外部 agent；托管版按消息量与存储分四档收费。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 单一 API/MCP/CLI/UI 覆盖三个社媒平台的收发消息、发帖与分析
-- 每张数据库表即 PostgREST 端点，可用任意 Supabase SDK 调用
-- 内置 MCP 服务器（OAuth 2.1 与 API key 两种鉴权）供 Claude/ChatGPT/Cursor 等客户端读写消息
-- 轻量 agent 带内置工具（MCP/SQL/HTTP 客户端、计算器），支持外部框架解耦部署
+- 一个 API/MCP/CLI/UI 覆盖 WhatsApp、Instagram、TikTok 的消息与发布
+- MCP 服务器提供 status/inbox/reply/publish/metrics/query/change 等工具
+- webhook 事件带完整对话上下文与 Standard Webhooks 签名，失败重试 12 小时
+- 轻量 agent 内置 MCP/SQL/HTTP/calculator 工具，外部 agent 走 chat-completions/responses 协议
 
 ## 适用场景
 
-- 统一管理多个组织的 WhatsApp/Instagram/TikTok 客户对话
-- 让 AI agent 通过 MCP 工具代收代回复社媒消息
-- 用 webhook 接收消息并接入 n8n 或自有系统自动化流程
-- 定时队列发布帖子并跟踪账号与帖子指标
+- 把社媒私信和评论统一接进自己的客服或 CRM 流程
+- 让 Claude Code 或 n8n 自动读取并回复客户消息
+- 给多个客户组织做代运营，向 Meta Business Partner 转型
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:社媒通讯/开发者API
 
 ## 证据(README 行号)
 
 > L3:  A single API, MCP, CLI or UI for WhatsApp, Instagram and TikTok
 > L12:  Open-source Business Service Provider. Built with Deno 🦕 and Postgres 🐘, powered by Supabase ⚡.
 > L176: OpenBSP API is a multi-tenant platform that connects to the official WhatsApp
-> L194: Create lightweight agents or connect to external, more advanced agents using
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d95dfd7bff68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ab430071b35a` · [字段定义](../../DATASET.md)*

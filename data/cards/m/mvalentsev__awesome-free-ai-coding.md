@@ -2,9 +2,9 @@
 
 ⭐ 350 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
 
-**免费 LLM API 与编程 Agent 的探测验证清单**
+**免费 LLM API 与编程 Agent 优惠清单，自动探活核验**
 
-维护免费编程资源的结构化清单：收录 128 个在供优惠（123 个无需信用卡）、141 个免费模型、85 个 OpenAI 兼容端点，每两周通过探测脚本核验供应商 API 或定价页，失效优惠移入 Archive 并附证据链接。清单按编程 Agent、免费 LLM API 等类目组织，附模型评分对比图表与按需求（免费 API、无账号、Claude Code 通道等）的检索方式。面向寻找免费编程模型与 Agent 的开发者。
+维护免费层 LLM API 与编程代理优惠的聚合清单：收录 129 个在营优惠（124 个无需信用卡）、144 个免费模型系列，每行通过探针每周两次对照厂商 API 或定价页核验，失效优惠移入存档并附证据链接。条目按编程代理/CLI、免费层 API 等类别组织，标注是否需信用卡、数据是否用于训练、核验日期，并按 Artificial Analysis 指数给出模型对比图表。以 GitHub Pages 网站与仓库形式发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 128 个优惠每条每两周被探测脚本核验一次
-- 141 个免费模型按 Artificial Analysis 评分排序对比
-- 按需求维度索引：免费 API、一键多模型、免注册试用
-- 85 个 OpenAI 兼容端点标注
+- 129 个在营优惠，每行每周两次自动探活核验并附证据链接
+- 144 个免费模型系列，86 个 OpenAI 兼容
+- 标注是否需信用卡、数据训练用途与核验日期
+- 按 Artificial Analysis Intelligence Index 提供模型对比图表
 
 ## 适用场景
 
-- 找无需信用卡的免费 LLM API 接入编程助手
-- 对比哪些供应商提供某模型的免费额度
-- 为 Claude Code/Codex CLI 配置免费路由
+- 为编程 Agent 找可长期免费用的新模型与接入点
+- 比较各厂商免费层的额度与是否需要绑卡
+- 接入前核验某免费优惠是否仍然有效
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L1: awesome-free-ai-coding — 128 live offers, 123 need no card, 141 free models, 85 OpenAI-compatible; every offer probe
+> L1: awesome-free-ai-coding — 129 live offers, 124 need no card, 144 free models, 86 OpenAI-compatible; every offer probe
 > L9: > Live probes check every row against the vendor's API or pricing page twice a week. Ended offers move to the Archiv
 > L65: ## 📋 The list
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `0d2b71e8f3bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `e1b2a04165be` · [字段定义](../../DATASET.md)*
