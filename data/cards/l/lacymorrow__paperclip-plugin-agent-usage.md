@@ -1,6 +1,6 @@
 # lacymorrow/paperclip-plugin-agent-usage
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lacymorrow/paperclip-plugin-agent-usage) · [官网](https://www.npmjs.com/package/paperclip-plugin-agent-usage) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lacymorrow/paperclip-plugin-agent-usage) · [官网](https://www.npmjs.com/package/paperclip-plugin-agent-usage) · 个人维护
 
 **Paperclip 插件：追踪 Claude 用量配额，供 agent 自查余量**
 
@@ -45,12 +45,12 @@ Paperclip（AI agent 平台）的插件，通过 OAuth usage API 与 CLI 回退�
 ```mermaid
 xychart-beta
     title "lacymorrow/paperclip-plugin-agent-usage 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-16", "2026-12-22"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

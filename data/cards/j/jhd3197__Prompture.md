@@ -1,6 +1,6 @@
 # jhd3197/Prompture
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jhd3197/Prompture) · [官网](https://jhd3197.github.io/Prompture/) · 个人维护
 
 **从 LLM 提取结构化 JSON 的 Python 库：模式校验+多提供商**
 
@@ -46,12 +46,12 @@ API 优先的 Python 库，将 LLM 响应转为经模式校验的结构化数据
 ```mermaid
 xychart-beta
     title "jhd3197/Prompture 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 16 → 2026-12-22 18（+2）
 
 
 ---

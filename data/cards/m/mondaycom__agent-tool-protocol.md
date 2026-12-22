@@ -1,6 +1,6 @@
 # mondaycom/agent-tool-protocol
 
-⭐ 103 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mondaycom/agent-tool-protocol) · [官网](https://agenttoolprotocol.com) · 组织维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mondaycom/agent-tool-protocol) · [官网](https://agenttoolprotocol.com) · 组织维护
 
 **让 AI agent 以沙箱代码执行方式调用外部系统的协议与运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mondaycom/agent-tool-protocol 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-19", "2026-12-22"]
     y-axis "stars" 100 --> 104
-    line [101, 102, 103, 103]
+    line [101, 102, 103, 102]
 ```
 
-2026-11-22 101 → 2026-12-21 103（+2）
+2026-11-23 101 → 2026-12-22 102（+1）
 
 
 ---

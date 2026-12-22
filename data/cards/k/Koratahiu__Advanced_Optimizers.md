@@ -1,6 +1,6 @@
 # Koratahiu/Advanced_Optimizers
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Koratahiu/Advanced_Optimizers) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Koratahiu/Advanced_Optimizers) · 个人维护
 
 **PyTorch 高级优化器集合：AdamW/Muon 等变体与内存优化训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Koratahiu/Advanced_Optimizers 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "Koratahiu/Advanced_Optimizers 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-22 38 → 2026-12-21 39（+1）
+2026-11-23 39 → 2026-12-22 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Remove-Background-ai/rembg.js
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Remove-Background-ai/rembg.js) · [官网](https://www.rembg.com) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Remove-Background-ai/rembg.js) · [官网](https://www.rembg.com) · 组织维护
 
 **Node.js 库：调用 AI API 自动去除图片背景、生成 alpha 遮罩**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Remove-Background-ai/rembg.js 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-22"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-14 43 → 2026-12-21 43（+0）
+2026-12-14 43 → 2026-12-22 43（+0）
 
 
 ---

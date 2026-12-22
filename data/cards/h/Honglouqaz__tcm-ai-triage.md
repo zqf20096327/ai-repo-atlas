@@ -42,6 +42,18 @@
 > L45:  也可直接放浏览器里跑；LLM 只在「自然语言 → 结构化主诉」这一步可选接入。
 > L74: **可选接 AI** —— 想让它用自然语言解释辨证过程，可以填自己的模型接口（含本地 Ollama/LM Studio）；
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Honglouqaz/tcm-ai-triage 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `365af884ff34` · [字段定义](../../DATASET.md)*

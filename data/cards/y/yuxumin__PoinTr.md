@@ -1,6 +1,6 @@
 # yuxumin/PoinTr
 
-⭐ 879 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/yuxumin/PoinTr) · 组织维护 · 中文 README
+⭐ 878 · Python · MIT · 推送 2026-06-24 · [GitHub](https://github.com/yuxumin/PoinTr) · 组织维护 · 中文 README
 
 **基于 Transformer 的点云补全模型（ICCV 2021 Oral）**
 
@@ -45,12 +45,12 @@ PoinTr 是点云补全任务的 PyTorch 实现：将点云表示为带位置嵌�
 ```mermaid
 xychart-beta
     title "yuxumin/PoinTr 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-22"]
     y-axis "stars" 874 --> 880
-    line [875, 876, 877, 878, 879, 879]
+    line [875, 876, 877, 878, 879, 878]
 ```
 
-2026-11-22 875 → 2026-12-21 879（+4）
+2026-11-23 875 → 2026-12-22 878（+3）
 
 
 ---

@@ -45,12 +45,12 @@ Python 程序，读取摄像头实时画面，用 mediapipe 检测和跟踪手�
 ```mermaid
 xychart-beta
     title "Shriyam-Avasthi/Virtual-Whiteboard 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

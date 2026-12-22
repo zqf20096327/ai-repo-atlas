@@ -1,6 +1,6 @@
 # KOSASIH/pi-humanity-protocol
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KOSASIH/pi-humanity-protocol) · [官网](https://pi-humanity-protocol.vercel.app) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/KOSASIH/pi-humanity-protocol) · [官网](https://pi-humanity-protocol.vercel.app) · 个人维护
 
 **面向 AI 公司的人类众包 API：租用 Pi 网络 KYC 认证用户做人审**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "KOSASIH/pi-humanity-protocol 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

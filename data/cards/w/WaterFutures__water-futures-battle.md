@@ -1,6 +1,6 @@
 # WaterFutures/water-futures-battle
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/WaterFutures/water-futures-battle) · [官网](https://waterfutures.github.io/water-futures-battle/) · 组织维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-11-05 · [GitHub](https://github.com/WaterFutures/water-futures-battle) · [官网](https://waterfutures.github.io/water-futures-battle/) · 组织维护
 
 **WDSA/CCWI 2026 供水系统深度不确定性设计竞赛的官方仓库**
 
@@ -44,12 +44,12 @@ The Battle of the Water Futures 竞赛的 GitHub 门户：竞赛在 2026 年 5 �
 ```mermaid
 xychart-beta
     title "WaterFutures/water-futures-battle 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

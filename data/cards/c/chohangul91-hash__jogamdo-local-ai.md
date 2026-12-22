@@ -1,6 +1,6 @@
 # chohangul91-hash/jogamdo-local-ai
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/chohangul91-hash/jogamdo-local-ai) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chohangul91-hash/jogamdo-local-ai) · 个人维护
 
 **面向调查审计人员的离线韩文本地 AI 工作区**
 
@@ -40,6 +40,18 @@
 
 > L3: 100% 오프라인·로컬 환경에서 동작하는 **조사·감사·감찰 실무 보조 AI 워크스페이스**입니다.
 > L14:  - `gemma4:12b-it-qat` 기준 16GB RAM CPU 전용 PC에서 스왑·멈춤을 막도록 `OLLAMA_KV_CACHE_TYPE=q8_0`, 물리 코어 자동 감지, 여유 RAM 기반 컨텍스트 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chohangul91-hash/jogamdo-local-ai 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

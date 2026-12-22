@@ -46,13 +46,13 @@ CAedit 是面向 macOS 与 Windows 的自动视频剪辑与素材整理应用，
 
 ```mermaid
 xychart-beta
-    title "vuachuotpro/CAedit 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    title "vuachuotpro/CAedit 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-19 3 → 2026-12-21 4（+1）
+2026-12-19 3 → 2026-12-22 4（+1）
 
 
 ---

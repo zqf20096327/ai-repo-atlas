@@ -1,6 +1,6 @@
 # rohitrppatil9188/ferrous-llm
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
+⭐ 37 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
 **在 4GB 显存笔记本上本地运行大 GGUF 模型的 Rust 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitrppatil9188/ferrous-llm 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 1 --> 28
-    line [3, 12, 19, 26]
+    title "rohitrppatil9188/ferrous-llm 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 40
+    line [3, 12, 19, 26, 37]
 ```
 
-2026-12-18 3 → 2026-12-21 26（+23）
+2026-12-18 3 → 2026-12-22 37（+34）
 
 
 ---

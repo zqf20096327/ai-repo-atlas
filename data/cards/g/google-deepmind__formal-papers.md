@@ -1,10 +1,10 @@
 # google-deepmind/formal-papers
 
-⭐ 1,674 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ 1,680 · Lean · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/formal-papers) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
-**Lean 4 机器校验的数学与计算机论文形式化语料库与共享库**
+**AI 生成的 Lean 4 数学/计算机科学论文形式化集合与共享库**
 
-由 PaperLib 共享库与按发表年份分片的 formal-papers-* 仓库组成的语料库：收录以 Lean 4 编写、经 Lean 内核校验（无 sorry）的数学与计算机科学论文形式化结果。PaperLib 提供可复用定义与定理，并以 megatheorem 机制（私有公理支撑的标注声明）处理上游库缺失的理论，证明后自动解除依赖。形式化由 AI 系统自主生成，README 明确声明可能存在定义或陈述错误，定位为实验性研究产物。安装需 git/curl/elan，构建用 Lake。
+由 Lean 4 机器验证的形式化论文集合，配套共享库 PaperLib（构建于 Mathlib 与 TauCati 之上，提供可复用定义与定理）。未在 Mathlib 覆盖的知名定理以 megatheorem 形式声明，通过私有 Lean 公理支撑，公理依赖记录在 formalization.yaml 中可审计。形式化由 AI 系统自主生成，README 明确提示可能存在定义或陈述错误。论文按出版年份分仓库存放，本仓库只含 PaperLib 与校验脚本。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- Lean 4 内核机器校验的论文形式化语料，按年份分片为 40+ 个仓库
-- PaperLib 共享库基于 Mathlib/TauCeti/cslib 构建，提供可复用定义与定理
-- megatheorem 机制：以标注公理记录未证明的文献定理，证明后自动解除下游依赖
-- 提供 lake exe axioms 工具审计公理依赖与重复声明，含搜索脚本与预构建缓存
+- Lean 4 内核机器验证（无 sorry），megatheorem 公理依赖可通过 lake exe axioms 审计
+- AI 自主生成形式化并附 per-paper notes 记录翻译问题
+- 按出版年代分仓库收录（1500s 至 2027）
+- 仅收录宽松许可（CC BY/CC0/MIT 等）的原作
 
 ## 适用场景
 
-- 查找某篇 arXiv 论文是否已有 Lean 4 形式化并本地构建核验
-- 为形式化论文补充背景理论时检索 PaperLib 中的可复用定义
-- 向作者或维护者报告形式化与原文之间的差异
+- 查阅某篇论文对应的形式化陈述与公理依赖
+- 复用 PaperLib 中的共享 Lean 定义与定理
+- 跟进 megatheorem 被证明后自动解除依赖的机制
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:形式化验证/数学
 
 ## 证据(README 行号)
 
 > L3: **Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lea
 > L11: The Lean formalizations, documentation, and per-paper notes in this project were generated autonomously by AI syste
-> L71: This repository (`formal-papers`) is a single Lake package defining the shared PaperLib library (it does not contai
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-papers 星数(近 14 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 20 --> 1824
-    line [170, 828, 1296, 1477, 1529, 1560, 1594, 1615, 1632, 1641, 1659, 1667, 1670, 1674]
+    title "google-deepmind/formal-papers 星数(近 15 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 19 --> 1831
+    line [170, 828, 1296, 1477, 1529, 1560, 1594, 1615, 1632, 1641, 1659, 1667, 1670, 1674, 1680]
 ```
 
-2026-12-06 170 → 2026-12-21 1,674（+1,504）
+2026-12-06 170 → 2026-12-22 1,680（+1,510）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `d91bc32a1899` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d9c56e5344ff` · [字段定义](../../DATASET.md)*

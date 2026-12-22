@@ -1,6 +1,6 @@
 # WILLOSCAR/Awesome-HCI-LLM
 
-⭐ 25 · Python · 推送 2026-03-08 · [GitHub](https://github.com/WILLOSCAR/Awesome-HCI-LLM) · 个人维护
+⭐ 26 · Python · 推送 2026-03-08 · [GitHub](https://github.com/WILLOSCAR/Awesome-HCI-LLM) · 个人维护
 
 **HCI 与 LLM/Agent 交叉领域研究论文策展清单（2021 至今）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "WILLOSCAR/Awesome-HCI-LLM 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 26（+1）
 
 
 ---

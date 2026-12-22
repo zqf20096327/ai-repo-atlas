@@ -1,6 +1,6 @@
 # Nauro-AI/nauro
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Nauro-AI/nauro) · [官网](https://nauro.ai/decision-system) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Nauro-AI/nauro) · [官网](https://nauro.ai/decision-system) · 组织维护
 
 **为 AI 辅助开发记录并复用项目决策的系统**
 
@@ -46,12 +46,12 @@ Nauro 记录开发者批准的项目决策及其理由与被否决的替代方�
 ```mermaid
 xychart-beta
     title "Nauro-AI/nauro 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [11, 10, 11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

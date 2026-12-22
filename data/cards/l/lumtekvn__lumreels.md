@@ -1,6 +1,6 @@
 # lumtekvn/lumreels
 
-⭐ 964 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
+⭐ 973 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lumtekvn/lumreels) · [官网](https://reels.lumtek.net) · 组织维护 · 中文 README
 
 **文字生成 9:16 竖屏视频：AI 编码场景并渲染带配音 MP4**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lumtekvn/lumreels 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 774 --> 981
-    line [791, 821, 848, 900, 925, 948, 964]
+    title "lumtekvn/lumreels 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 773 --> 991
+    line [791, 821, 848, 900, 925, 948, 964, 973]
 ```
 
-2026-12-14 791 → 2026-12-21 964（+173）
+2026-12-14 791 → 2026-12-22 973（+182）
 
 
 ---

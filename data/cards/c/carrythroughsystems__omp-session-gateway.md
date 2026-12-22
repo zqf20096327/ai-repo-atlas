@@ -1,6 +1,6 @@
 # carrythroughsystems/omp-session-gateway
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/carrythroughsystems/omp-session-gateway) · [官网](https://carrythroughsystems.github.io/omp-session-gateway/) · 组织维护
 
 **在手机浏览器中查看和响应终端 OMP agent 会话的网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "carrythroughsystems/omp-session-gateway 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 51 --> 58
-    line [52, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 51 --> 59
+    line [52, 54, 55, 56, 57, 58]
 ```
 
-2026-11-22 52 → 2026-12-21 57（+5）
+2026-11-23 52 → 2026-12-22 58（+6）
 
 
 ---

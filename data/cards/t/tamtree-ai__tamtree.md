@@ -1,6 +1,6 @@
 # tamtree-ai/tamtree
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
 
 **面向 AI agent 的自托管工作流编排：持久运行+人工审批**
 
@@ -41,6 +41,18 @@ Tamtree 是一个 agent-first 的工作流编排器：在可视化编辑器中�
 > L23: **Tamtree** is an agent-first workflow orchestrator. Build pipelines and AI
 > L137: - **Runs that don't get lost.** Every workflow runs on
 > L144: - **MCP both ways.** Agents use MCP servers as tools, and Tamtree serves your
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tamtree-ai/tamtree 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
 
 
 ---

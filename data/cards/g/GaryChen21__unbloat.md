@@ -1,6 +1,6 @@
 # GaryChen21/unbloat
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
 
 **给 AI 编码 agent 的上下文压缩工具：无损折叠工具输出以减少输入 token**
 
@@ -44,13 +44,13 @@ Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提
 
 ```mermaid
 xychart-beta
-    title "GaryChen21/unbloat 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "GaryChen21/unbloat 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 6 --> 11
-    line [7, 10]
+    line [7, 10, 10]
 ```
 
-2026-12-20 7 → 2026-12-21 10（+3）
+2026-12-20 7 → 2026-12-22 10（+3）
 
 
 ---

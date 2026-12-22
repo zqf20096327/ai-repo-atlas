@@ -1,6 +1,6 @@
 # Phuket4189/dsh-plugin-pojia-pack
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Phuket4189/dsh-plugin-pojia-pack) · [官网](https://ai.pukitcore.com) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Phuket4189/dsh-plugin-pojia-pack) · [官网](https://ai.pukitcore.com) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 装配 17 个安全技能与人设工具的插件包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Phuket4189/dsh-plugin-pojia-pack 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-09", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-09 3 → 2026-12-21 4（+1）
+2026-12-09 3 → 2026-12-22 5（+2）
 
 
 ---

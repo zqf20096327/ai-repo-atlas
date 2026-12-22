@@ -1,6 +1,6 @@
 # anshupriyan/Local-Recall
 
-⭐ 21 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/anshupriyan/Local-Recall) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/anshupriyan/Local-Recall) · 个人维护
 
 **本地屏幕记录+OCR+语义搜索工具，数据不出本机**
 
@@ -45,12 +45,12 @@ Windows 平台的本地屏幕历史工具：每 5 秒截屏并做感知哈希去
 ```mermaid
 xychart-beta
     title "anshupriyan/Local-Recall 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

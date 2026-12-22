@@ -1,6 +1,6 @@
 # Greminn/ha-home-desk
 
-⭐ 14 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Greminn/ha-home-desk) · [官网](https://greminn.github.io/ha-home-desk/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Greminn/ha-home-desk) · [官网](https://greminn.github.io/ha-home-desk/) · 个人维护
 
 **Home Assistant 内的家庭工单系统，AI 可选辅助**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Greminn/ha-home-desk 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

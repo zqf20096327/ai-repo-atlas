@@ -1,6 +1,6 @@
 # cartercpp/ml-from-scratch
 
-⭐ 21 · 推送 2026-12-05 · [GitHub](https://github.com/cartercpp/ml-from-scratch) · [官网](https://youtu.be/68MsbnEx7pI?is=-YDftoHjcI_u881I) · 个人维护
+⭐ 21 · 推送 2026-12-21 · [GitHub](https://github.com/cartercpp/ml-from-scratch) · [官网](https://youtu.be/68MsbnEx7pI?is=-YDftoHjcI_u881I) · 个人维护
 
 **C++ 从零实现的机器学习算法仓库索引清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cartercpp/ml-from-scratch 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

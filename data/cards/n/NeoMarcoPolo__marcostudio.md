@@ -1,6 +1,6 @@
 # NeoMarcoPolo/marcostudio
 
-⭐ 10 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/NeoMarcoPolo/marcostudio) · [官网](https://neomarcopolo.co/marcostudio/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NeoMarcoPolo/marcostudio) · [官网](https://neomarcopolo.co/marcostudio/) · 组织维护
 
 **13 个图像/视频创作工具，配合本地 ComfyUI 与开放权重模型生成**
 
@@ -46,12 +46,12 @@ MarcoStudio 提供一个网页界面与一组 ComfyUI 工作流，覆盖重打�
 ```mermaid
 xychart-beta
     title "NeoMarcoPolo/marcostudio 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

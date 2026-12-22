@@ -1,6 +1,6 @@
 # issacops/opencloser-v2
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/issacops/opencloser-v2) · [官网](https://issacops.github.io/opencloser-v2/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/issacops/opencloser-v2) · [官网](https://issacops.github.io/opencloser-v2/) · 组织维护
 
 **本地桌面版开源 AI 销售团队：AI 冷呼、找客与教练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "issacops/opencloser-v2 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-04", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 23, 25]
 ```
 
-2026-11-22 20 → 2026-12-21 23（+3）
+2026-11-23 20 → 2026-12-22 25（+5）
 
 
 ---

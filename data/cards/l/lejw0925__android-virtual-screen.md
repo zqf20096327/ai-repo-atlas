@@ -1,6 +1,6 @@
 # lejw0925/android-virtual-screen
 
-⭐ 49 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/lejw0925/android-virtual-screen) · 个人维护 · 中文 README
+⭐ 50 · Kotlin · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/lejw0925/android-virtual-screen) · 个人维护 · 中文 README
 
 **给 AI Agent 提供独立 Android 虚拟屏，用户可随时接管**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lejw0925/android-virtual-screen 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 39 --> 50
-    line [40, 42, 43, 44, 45, 47, 48, 49, 49]
+    title "lejw0925/android-virtual-screen 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 41 --> 51
+    line [42, 43, 44, 45, 47, 48, 49, 50]
 ```
 
-2026-11-22 40 → 2026-12-21 49（+9）
+2026-11-23 42 → 2026-12-22 50（+8）
 
 
 ---

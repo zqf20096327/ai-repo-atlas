@@ -1,6 +1,6 @@
 # Intelligent-Internet/ii-agent
 
-⭐ 3,403 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/Intelligent-Internet/ii-agent) · [官网](https://ii.inc/web/blog/post/ii-agent) · 组织维护
+⭐ 3,404 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/Intelligent-Internet/ii-agent) · [官网](https://ii.inc/web/blog/post/ii-agent) · 组织维护
 
 **开源 AI agent 框架：构建、部署并直接使用多模型智能体**
 
@@ -44,13 +44,13 @@ Apache-2.0 许可的开源 AI agent 项目，提供 Web 应用与框架本体。
 
 ```mermaid
 xychart-beta
-    title "Intelligent-Internet/ii-agent 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 3396 --> 3404
-    line [3398, 3397, 3400, 3402, 3403, 3402, 3401, 3402, 3403, 3403]
+    title "Intelligent-Internet/ii-agent 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 3396 --> 3405
+    line [3397, 3400, 3402, 3403, 3402, 3401, 3402, 3403, 3404]
 ```
 
-2026-11-22 3,398 → 2026-12-21 3,403（+5）
+2026-11-23 3,397 → 2026-12-22 3,404（+7）
 
 
 ---

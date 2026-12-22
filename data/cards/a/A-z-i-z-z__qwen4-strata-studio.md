@@ -1,6 +1,6 @@
 # A-z-i-z-z/qwen4-strata-studio
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/A-z-i-z-z/qwen4-strata-studio) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/A-z-i-z-z/qwen4-strata-studio) · 个人维护
 
 **在 8 GB 显存桌面以 262K 上下文运行 Qwen4-35B 并附 WebUI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "A-z-i-z-z/qwen4-strata-studio 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-10", "2026-12-22"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-10 6 → 2026-12-21 6（+0）
+2026-12-10 6 → 2026-12-22 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # EvelynnYu/MIRROW
 
-⭐ 59 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/EvelynnYu/MIRROW) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/EvelynnYu/MIRROW) · 个人维护 · 中文 README
 
 **面向本地单用户的 AI 伴侣源码骨架：聊天、记忆、认知与设备行动**
 
@@ -44,13 +44,13 @@ MIRROW 是面向各自部署的本地单用户 AI 伴侣源码骨架，包含主
 
 ```mermaid
 xychart-beta
-    title "EvelynnYu/MIRROW 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 51 --> 60
-    line [52, 53, 54, 56, 57, 59]
+    title "EvelynnYu/MIRROW 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 51 --> 61
+    line [52, 53, 54, 56, 57, 59, 60]
 ```
 
-2026-11-22 52 → 2026-12-21 59（+7）
+2026-11-23 52 → 2026-12-22 60（+8）
 
 
 ---

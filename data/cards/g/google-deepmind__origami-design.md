@@ -1,6 +1,6 @@
 # google-deepmind/origami-design
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/origami-design) · 组织维护
 
 **面向折纸设计者的盒式褶皱折痕图案生成库与 CLI**
 
@@ -47,12 +47,12 @@ DeepMind 发布的 Python 库与 CLI（bp_pipeline），将度量 3D 树状骨�
 ```mermaid
 xychart-beta
     title "google-deepmind/origami-design 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 28
-    line [10, 11, 12, 13, 14, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 29
+    line [10, 11, 12, 13, 14, 24, 25, 26, 27, 28]
 ```
 
-2026-11-26 10 → 2026-12-21 27（+17）
+2026-11-26 10 → 2026-12-22 28（+18）
 
 
 ---

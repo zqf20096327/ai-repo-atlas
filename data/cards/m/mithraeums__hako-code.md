@@ -1,6 +1,6 @@
 # mithraeums/hako-code
 
-⭐ 16 · C · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/mithraeums/hako-code) · [官网](https://mithraeum.studio) · 个人维护
+⭐ 16 · C · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mithraeums/hako-code) · [官网](https://mithraeum.studio) · 个人维护
 
 **单 C 文件实现的终端编程 Agent，本地模型优先、多提供商**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mithraeums/hako-code 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "mithraeums/hako-code 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 16（+1）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

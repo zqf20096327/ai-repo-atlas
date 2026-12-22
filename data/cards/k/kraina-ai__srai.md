@@ -1,6 +1,6 @@
 # kraina-ai/srai
 
-⭐ 402 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/kraina-ai/srai) · [官网](https://kraina-ai.github.io/srai/) · 组织维护
+⭐ 402 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kraina-ai/srai) · [官网](https://kraina-ai.github.io/srai/) · 组织维护
 
 **地理空间机器学习 Python 库：区域划分与空间嵌入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kraina-ai/srai 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-17", "2026-12-22"]
     y-axis "stars" 392 --> 403
     line [393, 394, 402, 402]
 ```
 
-2026-11-22 393 → 2026-12-21 402（+9）
+2026-11-23 393 → 2026-12-22 402（+9）
 
 
 ---

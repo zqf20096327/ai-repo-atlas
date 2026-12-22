@@ -1,6 +1,6 @@
 # ThalesGroup/agilab
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ThalesGroup/agilab) · [官网](https://thalesgroup.github.io/agilab) · 组织维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ThalesGroup/agilab) · [官网](https://thalesgroup.github.io/agilab) · 组织维护
 
 **AI/ML 工程的可复现工作台：把 notebook 变成可验证应用**
 
@@ -46,12 +46,12 @@ AGILAB 将 notebook 与脚本转换为可执行、可移植的项目，通过稳
 ```mermaid
 xychart-beta
     title "ThalesGroup/agilab 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-22"]
     y-axis "stars" 21 --> 26
     line [22, 23, 25, 25]
 ```
 
-2026-11-22 22 → 2026-12-21 25（+3）
+2026-11-23 22 → 2026-12-22 25（+3）
 
 
 ---

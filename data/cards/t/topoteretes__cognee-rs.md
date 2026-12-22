@@ -1,6 +1,6 @@
 # topoteretes/cognee-rs
 
-⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
+⭐ 83 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/topoteretes/cognee-rs) · [官网](https://www.cognee.ai) · 组织维护
 
 **给 AI 应用提供本地持久化记忆的 Rust 引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "topoteretes/cognee-rs 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 74 --> 83
-    line [75, 76, 78, 79, 80, 81, 82, 82]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 74 --> 84
+    line [75, 76, 78, 79, 80, 81, 82, 83]
 ```
 
-2026-11-22 75 → 2026-12-21 82（+7）
+2026-11-23 75 → 2026-12-22 83（+8）
 
 
 ---

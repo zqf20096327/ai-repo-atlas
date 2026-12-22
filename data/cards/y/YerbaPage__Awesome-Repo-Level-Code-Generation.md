@@ -1,6 +1,6 @@
 # YerbaPage/Awesome-Repo-Level-Code-Generation
 
-⭐ 341 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation) · 个人维护
+⭐ 341 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/YerbaPage/Awesome-Repo-Level-Code-Generation) · 个人维护
 
 **面向 AI4SE 研究者的仓库级代码生成论文清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YerbaPage/Awesome-Repo-Level-Code-Generation 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 338 --> 342
     line [339, 341, 341]
 ```
 
-2026-11-22 339 → 2026-12-21 341（+2）
+2026-11-23 339 → 2026-12-22 341（+2）
 
 
 ---

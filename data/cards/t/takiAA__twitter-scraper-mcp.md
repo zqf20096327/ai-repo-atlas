@@ -1,6 +1,6 @@
 # takiAA/twitter-scraper-mcp
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/takiAA/twitter-scraper-mcp) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/takiAA/twitter-scraper-mcp) · 个人维护 · 中文 README
 
 **让 MCP agent 检索 X/Twitter 数据的本地 server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "takiAA/twitter-scraper-mcp 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-20", "2026-12-22"]
     y-axis "stars" 22 --> 28
     line [27, 26, 23, 23]
 ```
 
-2026-11-22 27 → 2026-12-21 23（-4）
+2026-11-23 27 → 2026-12-22 23（-4）
 
 
 ---

@@ -1,6 +1,6 @@
 # QwenLM/E-CommerceBench
 
-⭐ 141 · Python · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/QwenLM/E-CommerceBench) · [官网](https://ecbench.github.io/) · 组织维护 · 中文 README
+⭐ 142 · Python · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/QwenLM/E-CommerceBench) · [官网](https://ecbench.github.io/) · 组织维护 · 中文 README
 
 **评测 LLM Agent 长周期自主经营电商业务的基准**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QwenLM/E-CommerceBench 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 130 --> 142
-    line [131, 133, 134, 135, 136, 137, 138, 141, 140, 141]
+    title "QwenLM/E-CommerceBench 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 130 --> 143
+    line [131, 133, 134, 135, 136, 137, 138, 141, 140, 141, 142]
 ```
 
-2026-11-22 131 → 2026-12-21 141（+10）
+2026-11-23 131 → 2026-12-22 142（+11）
 
 
 ---

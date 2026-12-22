@@ -1,6 +1,6 @@
 # dtrail/Neon-Ash
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
 
 **浏览器中的免费 AI 文字 RPG，手机优先，可自生成世界**
 
@@ -39,6 +39,18 @@
 
 > L3: A text RPG in your browser, in a dark cyberpunk city **or in any world you can think of**. An AI model tells the sto
 > L25: - Works with any AI provider that has an OpenAI-compatible address, free ones included, or with a local model (Olla
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dtrail/Neon-Ash 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

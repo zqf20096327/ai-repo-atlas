@@ -1,6 +1,6 @@
 # DotNetAge/mindx
 
-⭐ 36 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DotNetAge/mindx) · [官网](https://mindx.chat) · 组织维护 · 中文 README
+⭐ 36 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DotNetAge/mindx) · [官网](https://mindx.chat) · 组织维护 · 中文 README
 
 **给开发者与企业提供常驻多智能体编排运行时**
 
@@ -41,6 +41,18 @@
 > L11: **让一支有职能、有记忆、会进化的智能体团队，在你的机器上长期在岗。**
 > L13: MindX 不是聊天工具，也不是只跑一次调用的 Agent 框架。它把调度、记忆、技能、工具、协作和值守做成一个常驻的 Harness：你给目标和验收标准，它组队、拆解、执行、汇报，并把这一轮的经验沉淀成下一次能直接用的技能。内核
 > L106: - **Agent Harness 调度内核**：负责任务拆解、自省推理、子代理委派、团队编排与持久化任务管理，是 MindX 常驻运行的核心。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DotNetAge/mindx 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-21 36 → 2026-12-22 36（+0）
 
 
 ---

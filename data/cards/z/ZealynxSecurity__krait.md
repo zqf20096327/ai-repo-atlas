@@ -1,6 +1,6 @@
 # ZealynxSecurity/krait
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZealynxSecurity/krait) · [官网](https://krait.zealynx.io) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZealynxSecurity/krait) · [官网](https://krait.zealynx.io) · 组织维护
 
 **面向 Solidity 审计员的 AI 辅助安全审计方法论，运行于 Claude Code**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZealynxSecurity/krait 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 31（+1）
 
 
 ---

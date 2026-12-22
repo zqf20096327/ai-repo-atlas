@@ -1,6 +1,6 @@
 # oluwajubelo1/otellix
 
-⭐ 57 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://pkg.go.dev/github.com/oluwajubelo1/otellix) · 个人维护
+⭐ 57 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/oluwajubelo1/otellix) · [官网](https://pkg.go.dev/github.com/oluwajubelo1/otellix) · 个人维护
 
 **给 Go 开发者的 LLM 调用成本追踪与按用户预算控制库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oluwajubelo1/otellix 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-22"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-12-05 56 → 2026-12-21 57（+1）
+2026-12-05 56 → 2026-12-22 57（+1）
 
 
 ---

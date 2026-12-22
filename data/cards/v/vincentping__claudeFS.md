@@ -45,12 +45,12 @@ MV3 浏览器扩展（Chrome/Edge），通过 File System Access API 将用户�
 ```mermaid
 xychart-beta
     title "vincentping/claudeFS 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 19（+0）
 
 
 ---

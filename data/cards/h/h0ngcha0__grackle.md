@@ -45,13 +45,13 @@ grackle 是一个 Node.js/Docker 网关：为每个已有 Grok Bot 创建独立 
 
 ```mermaid
 xychart-beta
-    title "h0ngcha0/grackle 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-21"]
+    title "h0ngcha0/grackle 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-05 3 → 2026-12-21 4（+1）
+2026-12-05 3 → 2026-12-22 4（+1）
 
 
 ---

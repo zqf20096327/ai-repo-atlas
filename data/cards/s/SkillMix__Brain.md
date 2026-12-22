@@ -1,6 +1,6 @@
 # SkillMix/Brain
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SkillMix/Brain) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SkillMix/Brain) · 组织维护
 
 **给团队提供由 AI agent 维护、带来源与签核的公司知识库模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkillMix/Brain 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

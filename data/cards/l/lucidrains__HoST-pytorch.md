@@ -43,12 +43,12 @@ PyTorch 实现论文 Learning Humanoid Standing-up Control across Diverse Postur
 ```mermaid
 xychart-beta
     title "lucidrains/HoST-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-22 46 → 2026-12-21 46（+0）
+2026-11-23 46 → 2026-12-22 46（+0）
 
 
 ---

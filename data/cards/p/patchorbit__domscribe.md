@@ -1,6 +1,6 @@
 # patchorbit/domscribe
 
-⭐ 200 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
+⭐ 200 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
 
 **让 AI 编码代理看见运行中前端并按元素改代码的开发工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "patchorbit/domscribe 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-22"]
     y-axis "stars" 194 --> 201
     line [195, 196, 198, 199, 200, 200]
 ```
 
-2026-11-22 195 → 2026-12-21 200（+5）
+2026-11-23 195 → 2026-12-22 200（+5）
 
 
 ---

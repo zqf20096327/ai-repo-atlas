@@ -1,6 +1,6 @@
 # sassanh/quiper
 
-⭐ 27 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sassanh/quiper) · [官网](https://quiper.sassanh.com) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sassanh/quiper) · [官网](https://quiper.sassanh.com) · 个人维护
 
 **macOS 全局热键悬浮窗，聚合 ChatGPT/Claude 等 AI 网页应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sassanh/quiper 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-22 27 → 2026-12-21 27（+0）
+2026-11-23 27 → 2026-12-22 27（+0）
 
 
 ---

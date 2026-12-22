@@ -1,6 +1,6 @@
 # qiantingwl/xinyueai
 
-⭐ 56 · TypeScript · 推送 2026-10-11 · [GitHub](https://github.com/qiantingwl/xinyueai) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · 推送 2026-10-11 · [GitHub](https://github.com/qiantingwl/xinyueai) · 组织维护 · 中文 README
 
 **可自托管的 AI 创作与模型管理平台：多模型对话与图片/视频生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qiantingwl/xinyueai 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 54 --> 57
-    line [55, 56, 56]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 54 --> 58
+    line [55, 56, 57]
 ```
 
-2026-11-22 55 → 2026-12-21 56（+1）
+2026-11-23 55 → 2026-12-22 57（+2）
 
 
 ---

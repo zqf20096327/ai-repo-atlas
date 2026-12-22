@@ -1,6 +1,6 @@
 # nahcmon/inkling-fast-llama.cpp
 
-⭐ 6 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nahcmon/inkling-fast-llama.cpp) · [官网](https://huggingface.co/nahcmon/Inkling-2-Mini-native-GGUF) · 个人维护
+⭐ 5 · C++ · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nahcmon/inkling-fast-llama.cpp) · [官网](https://huggingface.co/nahcmon/Inkling-2-Mini-native-GGUF) · 个人维护
 
 **在单张 12 GB GPU 上运行 Inkling-2-Mini 的 llama.cpp 定制版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nahcmon/inkling-fast-llama.cpp 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-12", "2026-12-22"]
+    y-axis "stars" 4 --> 7
+    line [6, 5]
 ```
 
-2026-12-12 6 → 2026-12-21 6（+0）
+2026-12-12 6 → 2026-12-22 5（-1）
 
 
 ---

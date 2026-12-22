@@ -1,6 +1,6 @@
 # industrialtablet/AI-Screen
 
-⭐ 23 · JavaScript · 推送 2026-10-14 · [GitHub](https://github.com/industrialtablet/AI-Screen) · [官网](http://www.we-signage.com) · 组织维护 · 中文 README
+⭐ 23 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/industrialtablet/AI-Screen) · [官网](http://www.we-signage.com) · 组织维护 · 中文 README
 
 **数字标牌与交互显示硬件厂商（HYY）的产品展示仓库**
 
@@ -45,12 +45,12 @@ HYY（industrialtablet）的硬件产品目录页：涵盖六大产品线——�
 ```mermaid
 xychart-beta
     title "industrialtablet/AI-Screen 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

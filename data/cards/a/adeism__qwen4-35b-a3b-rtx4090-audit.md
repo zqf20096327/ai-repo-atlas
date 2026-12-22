@@ -1,6 +1,6 @@
 # adeism/qwen4-35b-a3b-rtx4090-audit
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/adeism/qwen4-35b-a3b-rtx4090-audit) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/adeism/qwen4-35b-a3b-rtx4090-audit) · 个人维护
 
 **单张 RTX 4090 上 Qwen4-35B-A3B 的实测审计与调优配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adeism/qwen4-35b-a3b-rtx4090-audit 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-12-14 3 → 2026-12-21 5（+2）
+2026-12-14 3 → 2026-12-22 7（+4）
 
 
 ---

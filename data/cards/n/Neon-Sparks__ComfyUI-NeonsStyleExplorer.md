@@ -1,6 +1,6 @@
 # Neon-Sparks/ComfyUI-NeonsStyleExplorer
 
-⭐ 23 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Neon-Sparks/ComfyUI-NeonsStyleExplorer) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Neon-Sparks/ComfyUI-NeonsStyleExplorer) · 个人维护
 
 **给 ComfyUI 用户的风格目录节点：内置千余风格与预览画廊**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Neon-Sparks/ComfyUI-NeonsStyleExplorer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 22（-1）
 
 
 ---

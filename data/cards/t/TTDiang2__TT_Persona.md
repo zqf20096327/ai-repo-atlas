@@ -1,6 +1,6 @@
 # TTDiang2/TT_Persona
 
-⭐ 106 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
+⭐ 111 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TTDiang2/TT_Persona) · 个人维护 · 中文 README
 
 **给本地大模型换性格的实验台：激活转向+神经元干预**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TTDiang2/TT_Persona 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 116
-    line [5, 6, 93, 100, 106]
+    title "TTDiang2/TT_Persona 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 121
+    line [5, 6, 93, 100, 106, 111]
 ```
 
-2026-11-22 5 → 2026-12-21 106（+101）
+2026-11-23 5 → 2026-12-22 111（+106）
 
 
 ---

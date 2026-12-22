@@ -1,6 +1,6 @@
 # SamirPaulb/real-time-voice-translator
 
-⭐ 447 · Tcl · GPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/SamirPaulb/real-time-voice-translator) · [官网](https://samirpaulb.github.io/posts/real-time-voice-translator) · 个人维护
+⭐ 448 · Tcl · GPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/SamirPaulb/real-time-voice-translator) · [官网](https://samirpaulb.github.io/posts/real-time-voice-translator) · 个人维护
 
 **实时语音翻译桌面应用：跨语言保留语气与情感**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SamirPaulb/real-time-voice-translator 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 441 --> 448
-    line [442, 443, 444, 443, 444, 445, 446, 447, 446, 447, 447]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 441 --> 449
+    line [442, 443, 444, 443, 444, 445, 446, 447, 446, 447, 448]
 ```
 
-2026-11-22 442 → 2026-12-21 447（+5）
+2026-11-23 442 → 2026-12-22 448（+6）
 
 
 ---

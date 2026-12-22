@@ -1,6 +1,6 @@
 # pathetic777/irodori-character-asmr-sop
 
-⭐ 14 · 推送 2026-12-18 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-18 · [GitHub](https://github.com/pathetic777/irodori-character-asmr-sop) · 个人维护 · 中文 README
 
 **供 AI Agent 执行的 3D 双耳 ASMR 生产 SOP 技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pathetic777/irodori-character-asmr-sop 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 6 --> 15
-    line [7, 12, 14]
+    title "pathetic777/irodori-character-asmr-sop 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 6 --> 17
+    line [7, 12, 14, 16]
 ```
 
-2026-12-19 7 → 2026-12-21 14（+7）
+2026-12-19 7 → 2026-12-22 16（+9）
 
 
 ---

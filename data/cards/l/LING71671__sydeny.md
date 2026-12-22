@@ -1,6 +1,6 @@
 # LING71671/sydeny
 
-⭐ 16 · HTML · 推送 2026-09-17 · [GitHub](https://github.com/LING71671/sydeny) · [官网](https://huggingface.co/Ling71671/sydney-minicpm5-2b-lora) · 个人维护 · 中文 README
+⭐ 17 · HTML · 推送 2026-09-17 · [GitHub](https://github.com/LING71671/sydeny) · [官网](https://huggingface.co/Ling71671/sydney-minicpm5-2b-lora) · 个人维护 · 中文 README
 
 **微调 MiniCPM5-2B 的 LoRA 伴侣模型：权重、语料与两部对话文学**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LING71671/sydeny 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-22 14 → 2026-12-21 16（+2）
+2026-11-23 14 → 2026-12-22 17（+3）
 
 
 ---

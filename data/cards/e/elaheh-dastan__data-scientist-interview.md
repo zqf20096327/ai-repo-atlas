@@ -1,6 +1,6 @@
 # elaheh-dastan/data-scientist-interview
 
-⭐ 27 · Python · 推送 2026-08-28 · [GitHub](https://github.com/elaheh-dastan/data-scientist-interview) · 个人维护
+⭐ 28 · Python · 推送 2026-08-28 · [GitHub](https://github.com/elaheh-dastan/data-scientist-interview) · 个人维护
 
 **数据科学家面试自学笔记：真实面试题与自写答案整理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elaheh-dastan/data-scientist-interview 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-22 27 → 2026-12-21 27（+0）
+2026-11-23 27 → 2026-12-22 28（+1）
 
 
 ---

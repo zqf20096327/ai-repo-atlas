@@ -41,6 +41,18 @@
 > L41: 1. On startup, smartmcp connects to all your configured MCP servers, collects every tool schema, and builds a FAISS
 > L143: - **Works with any MCP server**: If it speaks MCP over stdio, smartmcp can proxy it.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "spakcity/smart-mcp 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-21 14 → 2026-12-22 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5872fe7d80bf` · [字段定义](../../DATASET.md)*

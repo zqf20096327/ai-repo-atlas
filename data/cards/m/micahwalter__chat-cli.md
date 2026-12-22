@@ -47,12 +47,12 @@ Go 编写的终端程序，通过 AWS 凭证访问 Amazon Bedrock 上的基础�
 ```mermaid
 xychart-beta
     title "micahwalter/chat-cli 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

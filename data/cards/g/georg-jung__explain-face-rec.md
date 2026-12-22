@@ -1,6 +1,6 @@
 # georg-jung/explain-face-rec
 
-⭐ 33 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/georg-jung/explain-face-rec) · [官网](https://facerec.gjung.com/) · 个人维护
+⭐ 33 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/georg-jung/explain-face-rec) · [官网](https://facerec.gjung.com/) · 个人维护
 
 **交互式人脸识别教程：本地动手学人脸 AI 原理与 .NET 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georg-jung/explain-face-rec 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

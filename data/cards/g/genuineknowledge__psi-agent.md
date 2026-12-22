@@ -1,6 +1,6 @@
 # genuineknowledge/psi-agent
 
-⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/genuineknowledge/psi-agent) · [官网](https://www.genuineknowledge.cn/haitun/) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/genuineknowledge/psi-agent) · [官网](https://www.genuineknowledge.cn/haitun/) · 个人维护 · 中文 README
 
 **进程隔离的 agent 框架，桌面 agent「海豚」的内核**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "genuineknowledge/psi-agent 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-05", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-05 3 → 2026-12-21 4（+1）
+2026-12-05 3 → 2026-12-22 4（+1）
 
 
 ---

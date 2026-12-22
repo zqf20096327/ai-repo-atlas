@@ -46,12 +46,12 @@ Takomi 是一套与 AI 协作开发软件的工作流系统，以 npm CLI 分发
 ```mermaid
 xychart-beta
     title "J-StaR-Films-Studios/VibeCode-Protocol-Suite 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-22 27 → 2026-12-21 27（+0）
+2026-11-23 27 → 2026-12-22 27（+0）
 
 
 ---

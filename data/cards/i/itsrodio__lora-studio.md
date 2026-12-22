@@ -1,6 +1,6 @@
 # itsrodio/lora-studio
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/itsrodio/lora-studio) · [官网](https://github.com/itsrodio/lora-studio/releases) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/itsrodio/lora-studio) · [官网](https://github.com/itsrodio/lora-studio/releases) · 个人维护
 
 **为 LoRA 训练者提供数据集整理、训练配置与硬件监控的本地桌面工作台**
 
@@ -40,6 +40,18 @@
 > L5: **Local-first desktop workspace for preparing image datasets, configuring LoRA training runs, and monitoring hardwar
 > L27: - **One-Click Engine Setup:** Managed installation and health verification of ostris/ai-toolkit inside its own isol
 > L40: - **Lightweight & Fast:** Built with **Tauri v2** (Rust) featuring thin installers and built-in auto-updates.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "itsrodio/lora-studio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

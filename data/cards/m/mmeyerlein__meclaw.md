@@ -1,6 +1,6 @@
 # mmeyerlein/meclaw
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mmeyerlein/meclaw) · [官网](https://meclaw.ai) · 个人维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/mmeyerlein/meclaw) · [官网](https://meclaw.ai) · 个人维护
 
 **Rust 编写的多智能体系统构建框架，单二进制交付**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mmeyerlein/meclaw 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-22"]
     y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49, 48, 48]
+    line [46, 47, 48, 49, 48, 49]
 ```
 
-2026-11-22 46 → 2026-12-21 48（+2）
+2026-11-23 46 → 2026-12-22 49（+3）
 
 
 ---

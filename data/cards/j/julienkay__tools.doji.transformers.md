@@ -1,6 +1,6 @@
 # julienkay/tools.doji.transformers
 
-⭐ 25 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 组织维护
+⭐ 24 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/julienkay/tools.doji.transformers) · 组织维护
 
 **供 Unity 开发者在端上运行预训练 Transformer 模型的包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "julienkay/tools.doji.transformers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-21"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-26", "2026-12-22"]
+    y-axis "stars" 23 --> 26
+    line [25, 24]
 ```
 
-2026-11-26 25 → 2026-12-21 25（+0）
+2026-11-26 25 → 2026-12-22 24（-1）
 
 
 ---

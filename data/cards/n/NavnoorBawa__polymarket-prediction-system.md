@@ -1,6 +1,6 @@
 # NavnoorBawa/polymarket-prediction-system
 
-⭐ 38 · Python · 推送 2025-12-25 · [GitHub](https://github.com/NavnoorBawa/polymarket-prediction-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Polymarket 的 ML 预测系统：生成交易信号与仓位建议**
 

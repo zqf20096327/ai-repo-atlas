@@ -1,6 +1,6 @@
 # sunmh207/entire-dashboard
 
-⭐ 26 · Java · MIT · 推送 2026-06-06 · [GitHub](https://github.com/sunmh207/entire-dashboard) · 个人维护 · 中文 README
+⭐ 27 · Java · MIT · 推送 2026-06-06 · [GitHub](https://github.com/sunmh207/entire-dashboard) · 个人维护 · 中文 README
 
 **可视化分析 entireio/cli 记录的 AI 辅助开发活动数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sunmh207/entire-dashboard 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 27（+1）
 
 
 ---

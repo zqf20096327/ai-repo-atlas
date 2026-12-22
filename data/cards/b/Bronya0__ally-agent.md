@@ -1,6 +1,6 @@
 # Bronya0/ally-agent
 
-⭐ 153 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
+⭐ 153 · Go · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Bronya0/ally-agent) · [官网](https://bronya0.github.io/ally-agent/) · 个人维护 · 中文 README
 
 **桌面端 AI 编程助手：对话理解项目、改码与远程开发**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bronya0/ally-agent 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 148 --> 157
-    line [149, 153, 154, 155, 156, 155, 154, 153, 153]
+    title "Bronya0/ally-agent 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 152 --> 157
+    line [153, 154, 155, 156, 155, 154, 153, 153]
 ```
 
-2026-11-22 149 → 2026-12-21 153（+4）
+2026-11-23 153 → 2026-12-22 153（+0）
 
 
 ---

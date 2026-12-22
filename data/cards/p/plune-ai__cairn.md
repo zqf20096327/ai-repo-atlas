@@ -1,6 +1,6 @@
 # plune-ai/cairn
 
-⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
+⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
 
 **自主 QA agent：登录探索 Web 应用并生成 UI/API/单元/文档测试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "plune-ai/cairn 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-22"]
     y-axis "stars" 34 --> 40
     line [36, 35, 36, 37, 38, 39, 39]
 ```
 
-2026-11-22 36 → 2026-12-21 39（+3）
+2026-11-23 36 → 2026-12-22 39（+3）
 
 
 ---

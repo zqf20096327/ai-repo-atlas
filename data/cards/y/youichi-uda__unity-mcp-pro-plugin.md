@@ -47,12 +47,12 @@ Unity 编辑器侧插件，通过 WebSocket 将 AI 助手（Claude、Cursor、Wi
 ```mermaid
 xychart-beta
     title "youichi-uda/unity-mcp-pro-plugin 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 80 --> 83
     line [82, 81, 81]
 ```
 
-2026-11-22 82 → 2026-12-21 81（-1）
+2026-11-23 82 → 2026-12-22 81（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # systempromptio/systemprompt-core
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/systempromptio/systemprompt-core) · [官网](https://systemprompt.io) · 组织维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/systempromptio/systemprompt-core) · [官网](https://systemprompt.io) · 组织维护
 
 **给企业 agent 系统提供身份、模型网关与审计的控制面 Rust 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "systempromptio/systemprompt-core 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-20", "2026-12-22"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 12（+2）
+2026-11-23 10 → 2026-12-22 12（+2）
 
 
 ---

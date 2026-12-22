@@ -1,6 +1,6 @@
 # yohita/whatsapp-calling-ultravox
 
-⭐ 19 · HTML · 推送 2025-12-25 · [GitHub](https://github.com/yohita/whatsapp-calling-ultravox) · [官网](https://www.youtube.com/watch?v=4DWiJec8LFo) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **WhatsApp 语音通话接入 AI 语音代理的示例代码与教程**
 

@@ -1,6 +1,6 @@
 # cyberlytics/awesome-basics
 
-⭐ 15 · CC-BY-4.0 · 推送 2026-12-10 · [GitHub](https://github.com/cyberlytics/awesome-basics) · 个人维护
+⭐ 15 · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/cyberlytics/awesome-basics) · 个人维护
 
 **德语计算机科学/AI 学习资源清单（本科层级）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyberlytics/awesome-basics 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

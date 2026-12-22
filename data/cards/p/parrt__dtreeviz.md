@@ -1,6 +1,6 @@
 # parrt/dtreeviz
 
-⭐ 3,162 · Jupyter Notebook · MIT · 推送 2026-01-02 · [GitHub](https://github.com/parrt/dtreeviz) · 个人维护
+⭐ 3,163 · Jupyter Notebook · MIT · 推送 2026-01-02 · [GitHub](https://github.com/parrt/dtreeviz) · 个人维护
 
 **决策树可视化与模型解释的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parrt/dtreeviz 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 3160 --> 3163
-    line [3161, 3162, 3161, 3162, 3162]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 3160 --> 3164
+    line [3161, 3162, 3161, 3162, 3163]
 ```
 
-2026-11-22 3,161 → 2026-12-21 3,162（+1）
+2026-11-23 3,161 → 2026-12-22 3,163（+2）
 
 
 ---

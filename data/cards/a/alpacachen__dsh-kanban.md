@@ -1,6 +1,6 @@
 # alpacachen/dsh-kanban
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alpacachen/dsh-kanban) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户与 AI Agent 共用的看板与工作流插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，提供两种协作模式：Kanban 模式由
 ```mermaid
 xychart-beta
     title "alpacachen/dsh-kanban 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 24 --> 27
-    line [26, 25, 26, 26]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 24 --> 28
+    line [26, 25, 26, 27]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 27（+1）
 
 
 ---

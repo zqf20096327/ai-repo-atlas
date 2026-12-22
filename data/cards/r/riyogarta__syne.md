@@ -1,6 +1,6 @@
 # riyogarta/syne
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/riyogarta/syne) · 个人维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/riyogarta/syne) · 个人维护
 
 **自托管的个人 AI Telegram 助手：长期记忆存在你自己的服务器上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "riyogarta/syne 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-22"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 16, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 16（+1）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aadilchallawala-cloud/diff-chat 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-06", "2026-12-21"]
+    title "aadilchallawala-cloud/diff-chat 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-06", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-12-03 4 → 2026-12-21 7（+3）
+2026-12-03 4 → 2026-12-22 7（+3）
 
 
 ---

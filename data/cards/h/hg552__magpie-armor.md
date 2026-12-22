@@ -1,6 +1,6 @@
 # hg552/magpie-armor
 
-⭐ 674 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
+⭐ 769 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hg552/magpie-armor) · [官网](https://github.com/hg552/magpie-armor/releases) · 个人维护 · 中文 README
 
 **Magpie 插件：改写请求、拒答重试与安全评测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hg552/magpie-armor 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 741
-    line [3, 5, 44, 138, 207, 231, 276, 346, 674]
+    title "hg552/magpie-armor 星数(近 10 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 845
+    line [3, 5, 44, 138, 207, 231, 276, 346, 674, 769]
 ```
 
-2026-12-13 3 → 2026-12-21 674（+671）
+2026-12-13 3 → 2026-12-22 769（+766）
 
 
 ---

@@ -1,6 +1,6 @@
 # sherifkozman/the-red-council
 
-⭐ 18 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/sherifkozman/the-red-council) · [官网](https://theredcouncil.com) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/sherifkozman/the-red-council) · [官网](https://theredcouncil.com) · 个人维护
 
 **LLM 对抗安全测试平台：攻击、判定、加固、验证闭环**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sherifkozman/the-red-council 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-22"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 18, 18]
+    line [18, 19, 18, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

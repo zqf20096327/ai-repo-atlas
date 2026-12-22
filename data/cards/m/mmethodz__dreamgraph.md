@@ -1,6 +1,6 @@
 # mmethodz/dreamgraph
 
-⭐ 129 · TypeScript · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/mmethodz/dreamgraph) · 个人维护
+⭐ 130 · TypeScript · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/mmethodz/dreamgraph) · 个人维护
 
 **面向开发者的图治理架构认知层：把项目知识固化为持久认知图**
 
@@ -45,12 +45,12 @@ DreamGraph 是一个 MCP 项目治理与架构认知环境，由实例级 daemon
 ```mermaid
 xychart-beta
     title "mmethodz/dreamgraph 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 127 --> 130
-    line [128, 129, 129]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 127 --> 131
+    line [128, 129, 130]
 ```
 
-2026-11-22 128 → 2026-12-21 129（+1）
+2026-11-23 128 → 2026-12-22 130（+2）
 
 
 ---

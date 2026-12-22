@@ -1,6 +1,6 @@
 # mitdbg/palimpzest
 
-⭐ 250 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/mitdbg/palimpzest) · [官网](https://palimpzest.org/) · 组织维护
+⭐ 251 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/mitdbg/palimpzest) · [官网](https://palimpzest.org/) · 组织维护
 
 **面向非结构化数据的声明式语义计算与优化系统**
 
@@ -44,12 +44,12 @@ Palimpzest（PZ）是一个语义计算系统：用声明式查询方式对非�
 ```mermaid
 xychart-beta
     title "mitdbg/palimpzest 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-21"]
-    y-axis "stars" 247 --> 251
-    line [248, 249, 250, 250]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-22"]
+    y-axis "stars" 247 --> 252
+    line [248, 249, 250, 251]
 ```
 
-2026-11-22 248 → 2026-12-21 250（+2）
+2026-11-23 248 → 2026-12-22 251（+3）
 
 
 ---

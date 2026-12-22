@@ -1,6 +1,6 @@
 # waterpare833/Novel-Assistant
 
-⭐ 58 · 推送 2025-12-25 · [GitHub](https://github.com/waterpare833/Novel-Assistant) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向小说创作者的本地文件夹 RAG 问答助手**
 

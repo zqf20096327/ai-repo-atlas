@@ -1,6 +1,6 @@
 # devteapot/slop
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/devteapot/slop) · [官网](https://slopai.dev) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/devteapot/slop) · [官网](https://slopai.dev) · 组织维护
 
 **让 AI 直接观察与操作应用状态的协议与 SDK 集合**
 
@@ -46,12 +46,12 @@ SLOP 定义了一个应用与 AI 之间的状态感知协议：应用发布语�
 ```mermaid
 xychart-beta
     title "devteapot/slop 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

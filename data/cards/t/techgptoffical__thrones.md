@@ -1,6 +1,6 @@
 # techgptoffical/thrones
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/techgptoffical/thrones) · [官网](https://github.com/techgptoffical/thrones/releases/latest) · 个人维护
+⭐ 8 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/techgptoffical/thrones) · [官网](https://github.com/techgptoffical/thrones/releases/latest) · 个人维护
 
 **在个人电脑本地运行的开源模型私人 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techgptoffical/thrones 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-11-22 6 → 2026-12-21 7（+1）
+2026-11-23 6 → 2026-12-22 8（+2）
 
 
 ---

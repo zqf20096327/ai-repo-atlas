@@ -1,6 +1,6 @@
 # sinabs/spring-agent-scope
 
-⭐ 102 · Java · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
+⭐ 102 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sinabs/spring-agent-scope) · 组织维护 · 中文 README
 
 **基于 AgentScope Java 2.0 的 Spring Boot agent 服务工程实践项目**
 
@@ -46,12 +46,12 @@ Yoke 是友客AI的开源项目，以逐课方式把 AgentScope Java V2 集成�
 ```mermaid
 xychart-beta
     title "sinabs/spring-agent-scope 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-16", "2026-12-22"]
     y-axis "stars" 98 --> 103
     line [99, 100, 101, 102, 102]
 ```
 
-2026-11-22 99 → 2026-12-21 102（+3）
+2026-11-23 99 → 2026-12-22 102（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ttttonyhe/ouorz-mono
 
-⭐ 1,067 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/ttttonyhe/ouorz-mono) · [官网](https://lipeng.ac) · 个人维护 · 中文 README
+⭐ 1,067 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ttttonyhe/ouorz-mono) · [官网](https://lipeng.ac) · 个人维护 · 中文 README
 
 **个人网站与学术主页的 monorepo（前端+WordPress+统计）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ttttonyhe/ouorz-mono 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-22"]
     y-axis "stars" 1065 --> 1070
     line [1069, 1068, 1069, 1068, 1067, 1066, 1067, 1067]
 ```
 
-2026-11-22 1,069 → 2026-12-21 1,067（-2）
+2026-11-23 1,069 → 2026-12-22 1,067（-2）
 
 
 ---

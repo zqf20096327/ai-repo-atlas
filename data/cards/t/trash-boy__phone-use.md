@@ -1,6 +1,6 @@
 # trash-boy/phone-use
 
-⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/trash-boy/phone-use) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/trash-boy/phone-use) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP 或浏览器控制真实 iPhone/Android/鸿蒙设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trash-boy/phone-use 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 3（+0）
 
 
 ---

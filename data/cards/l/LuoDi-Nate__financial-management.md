@@ -1,6 +1,6 @@
 # LuoDi-Nate/financial-management
 
-⭐ 385 · Java · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
+⭐ 386 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/LuoDi-Nate/financial-management) · [官网](https://beta.dixi-token.top) · 个人维护 · 中文 README
 
 **给家庭的月度资产自托管台账：全局图+真实年化+AI体检**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LuoDi-Nate/financial-management 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 377 --> 386
-    line [379, 378, 380, 381, 382, 383, 384, 385]
+    title "LuoDi-Nate/financial-management 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 377 --> 387
+    line [379, 378, 380, 381, 382, 383, 384, 385, 386]
 ```
 
-2026-11-22 379 → 2026-12-21 385（+6）
+2026-11-23 379 → 2026-12-22 386（+7）
 
 
 ---

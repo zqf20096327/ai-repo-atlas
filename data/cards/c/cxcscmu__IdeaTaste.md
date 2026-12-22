@@ -1,6 +1,6 @@
 # cxcscmu/IdeaTaste
 
-⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
 
 **评测 LLM agent 研究品味的研究提案基准（ICLR'27）**
 
@@ -11,7 +11,7 @@ IdeaTaste 是一个评测研究品味（research taste）的基准：LLM agent �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ IdeaTaste 是一个评测研究品味（research taste）的基准：LLM agent �
 ```mermaid
 xychart-beta
     title "cxcscmu/IdeaTaste 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-22 34 → 2026-12-21 35（+1）
+2026-11-23 34 → 2026-12-22 35（+1）
 
 
 ---

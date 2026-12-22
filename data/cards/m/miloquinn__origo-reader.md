@@ -1,6 +1,6 @@
 # miloquinn/origo-reader
 
-⭐ 300 · Dart · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
+⭐ 303 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
 
 **给多平台读者用的开源电子书阅读器，含 TTS 与 AI 辅助**
 
@@ -41,6 +41,18 @@
 > L46: - **无 WebView 原生排版引擎**：基于 Flutter 原生文本排版与分页，支持 TXT / EPUB 解析、可变字重精细调节（300–700）、自定义字体、居中/两端对齐，以及上下滚动、水平滑动、无动画与仿真折页翻页
 > L49: - **AI 辅助能力**：支持阅读辅助、正文长按查词与翻译、AI 书源诊断修复等智能能力。
 > L54: 为保障产品长期稳定的多端适配与持续迭代，自 `v2.4.6` 起，完整发行版转为闭源维护；本仓库当前同步保留**可独立编译的本地阅读核心源码**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "miloquinn/origo-reader 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 299 --> 304
+    line [300, 303]
+```
+
+2026-12-21 300 → 2026-12-22 303（+3）
 
 
 ---

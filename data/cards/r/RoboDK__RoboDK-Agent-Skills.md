@@ -1,6 +1,6 @@
 # RoboDK/RoboDK-Agent-Skills
 
-⭐ 18 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RoboDK/RoboDK-Agent-Skills) · [官网](https://robodk.com/) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RoboDK/RoboDK-Agent-Skills) · [官网](https://robodk.com/) · 组织维护
 
 **教 AI agent 操作 RoboDK 的技能包：建模、写 API 代码、生成机器人程序**
 
@@ -46,13 +46,13 @@ RoboDK 官方发布的 agent 技能集合，以 SKILL.md 格式供 Claude Code �
 
 ```mermaid
 xychart-beta
-    title "RoboDK/RoboDK-Agent-Skills 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-15", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 9 --> 19
-    line [10, 11, 12, 13, 18]
+    title "RoboDK/RoboDK-Agent-Skills 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 20
+    line [10, 11, 12, 13, 18, 19]
 ```
 
-2026-11-22 10 → 2026-12-21 18（+8）
+2026-11-23 10 → 2026-12-22 19（+9）
 
 
 ---

@@ -1,10 +1,10 @@
 # dbeaver/cloudbeaver
 
-⭐ 5,273 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
+⭐ 5,275 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
 
-**开源 Web 端云数据库管理平台，多库统一管理与 SQL 操作**
+**Web 端云数据库管理器：浏览器内管理多类数据库，含 AI 助手**
 
-基于 Java 服务端与 TypeScript/React 前端的 Web 数据库管理服务器，通过浏览器连接并管理多种数据库（PostgreSQL、MySQL/MariaDB、Oracle、SQL Server、ClickHouse、DuckDB 等），提供 SQL 编辑器、数据导入导出、DDL 生成、空间数据查看、连接与用户团队管理、LDAP/SSO 授权等功能。内含 AI Chat 助手功能：支持图片附件、管理员创建 AI 配置、用户自配 API token、Ollama 本地模型等。通过 Docker 部署或源码构建运行。
+CloudBeaver Community 是一个提供 Web 界面的云数据库管理服务器，服务端为 Java 应用，前端基于 TypeScript 与 React，采用 Apache 2.0 许可。功能覆盖多数据库连接与驱动管理、SQL 编辑器、数据编辑、数据导入导出、用户与团队管理及授权（LDAP、反向代理、SSO）。近期版本加入 AI Chat 功能：支持图片附件、用户自配 API token、Ollama 本地模型，管理员可控制进入 AI 上下文的数据库对象。可通过 Docker 运行，另有在线演示服务器。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- Web 界面统一管理多种数据库（PostgreSQL、Oracle、SQL Server、ClickHouse、DuckDB 等）
-- SQL 编辑器支持脚本执行、错误后续跑、多对象 SQL 生成
-- AI Chat 支持 Ollama 本地模型与用户自配 API token
-- 提供用户/团队管理与 LDAP、SSO 授权机制
+- Web 界面的多数据库管理服务器（Java 服务端 + TypeScript/React 前端）
+- AI Chat 支持图片附件、用户自配 API token 与克隆 AI profile
+- 支持 Ollama 运行本地 AI 模型（L101）
+- 提供 Docker 部署与在线演示服务器
 
 ## 适用场景
 
-- 在浏览器中统一管理团队的多种云数据库连接
-- 通过 Web 界面执行 SQL 查询与数据导入导出
-- 搭建供多人使用的在线数据库管理服务
+- 在浏览器中统一管理多种数据库连接与查询
+- 团队环境下集中管理数据库访问授权与用户
+- 通过 AI Chat 辅助 SQL 编写与数据分析
+- 本地运行 Ollama 模型辅助数据库操作
 
 ## 场景标签
 
-`数据分析` `聊天机器人` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: Cloud Database Manager - Community Edition.
 > L10: CloudBeaver is a web server that provides a rich web interface. The server itself is a Java application, and the we
-> L39:  - Added Ollama support for running local AI models.
+> L34: - AI Assistant:
+> L101:  - Added Ollama support for running local AI models.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dbeaver/cloudbeaver 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 5256 --> 5274
-    line [5257, 5258, 5260, 5261, 5262, 5267, 5269, 5271, 5270, 5273]
+    title "dbeaver/cloudbeaver 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 5256 --> 5276
+    line [5257, 5258, 5260, 5261, 5262, 5267, 5269, 5271, 5270, 5273, 5275]
 ```
 
-2026-12-04 5,257 → 2026-12-21 5,273（+16）
+2026-12-04 5,257 → 2026-12-22 5,275（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `21152ecd561f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d365f547df13` · [字段定义](../../DATASET.md)*

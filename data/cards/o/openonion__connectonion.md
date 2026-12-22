@@ -1,6 +1,6 @@
 # openonion/connectonion
 
-⭐ 1,574 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
+⭐ 1,574 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
 
 **给 AI agent 的 CLI 工具集：用一条 `co` 命令接入邮件、浏览器与聊天工具**
 
@@ -45,13 +45,13 @@ ConnectOnion 提供单一命令行工具 `co`，让 AI agent 通过 shell 命令
 
 ```mermaid
 xychart-beta
-    title "openonion/connectonion 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 1564 --> 1575
-    line [1565, 1567, 1566, 1567, 1568, 1569, 1568, 1573, 1574, 1574]
+    title "openonion/connectonion 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 1565 --> 1575
+    line [1567, 1566, 1567, 1568, 1569, 1568, 1573, 1574, 1574]
 ```
 
-2026-11-22 1,565 → 2026-12-21 1,574（+9）
+2026-11-23 1,567 → 2026-12-22 1,574（+7）
 
 
 ---

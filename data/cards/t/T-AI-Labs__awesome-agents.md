@@ -1,6 +1,6 @@
 # T-AI-Labs/awesome-agents
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/T-AI-Labs/awesome-agents) · [官网](https://t-ai-labs.github.io/awesome-agents/) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/T-AI-Labs/awesome-agents) · [官网](https://t-ai-labs.github.io/awesome-agents/) · 组织维护 · 中文 README
 
 **为 agent 开发者提供按热度排名的技能/插件/MCP 清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "T-AI-Labs/awesome-agents 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-22"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-17 5 → 2026-12-21 5（+0）
+2026-12-17 5 → 2026-12-22 5（+0）
 
 
 ---

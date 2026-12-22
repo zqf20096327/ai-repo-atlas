@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HoussemEddineChaouch/mini-agent-cli 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-15", "2026-12-20", "2026-12-21"]
+    title "HoussemEddineChaouch/mini-agent-cli 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 16
-    line [10, 13, 14, 15]
+    line [10, 13, 14, 15, 15]
 ```
 
-2026-12-09 10 → 2026-12-21 15（+5）
+2026-12-09 10 → 2026-12-22 15（+5）
 
 
 ---

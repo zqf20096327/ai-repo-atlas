@@ -1,6 +1,6 @@
 # xigh/herbert-rs
 
-⭐ 49 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/xigh/herbert-rs) · [官网](https://philippe-anel.fr/en/blog/2026/03/15/herbert-comprendre-avant-optimiser/) · 个人维护
+⭐ 52 · Rust · MIT · 推送 2026-11-01 · [GitHub](https://github.com/xigh/herbert-rs) · [官网](https://philippe-anel.fr/en/blog/2026/03/15/herbert-comprendre-avant-optimiser/) · 个人维护
 
 **本地 LLM 推理引擎：为交互使用优化解码速度**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xigh/herbert-rs 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 44 --> 50
-    line [45, 47, 48, 49, 49]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 44 --> 53
+    line [45, 47, 48, 49, 52]
 ```
 
-2026-11-22 45 → 2026-12-21 49（+4）
+2026-11-23 45 → 2026-12-22 52（+7）
 
 
 ---

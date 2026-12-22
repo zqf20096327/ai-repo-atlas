@@ -1,6 +1,6 @@
 # raffaelefarinaro/ciaobot
 
-⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/raffaelefarinaro/ciaobot) · [官网](https://www.raffaelefarinaro.com/ciaobot/) · 个人维护
 
 **围绕 Claude Code/OpenCode 的个人助理与第二大脑工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raffaelefarinaro/ciaobot 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 12, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

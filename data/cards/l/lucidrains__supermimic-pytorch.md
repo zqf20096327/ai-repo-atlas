@@ -1,6 +1,6 @@
 # lucidrains/supermimic-pytorch
 
-⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
 
 **研究者的 Supermimic 可微世界模型非官方 PyTorch 实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/supermimic-pytorch 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 14 --> 22
     line [15, 16, 17, 18, 20, 21, 21]
 ```
 
-2026-11-22 15 → 2026-12-21 21（+6）
+2026-11-23 15 → 2026-12-22 21（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # walnutpacket59/flux-1-schnell-comfyui
 
-⭐ 13 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/walnutpacket59/flux-1-schnell-comfyui) · [官网](https://inventory.helynhillinteriors.com/r/flux-1-schnell-comfyui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **FLUX.1 Schnell 的 Windows 本地推理运行时与工作流包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

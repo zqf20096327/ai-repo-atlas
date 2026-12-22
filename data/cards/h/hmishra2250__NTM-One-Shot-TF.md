@@ -40,6 +40,18 @@
 > L3: A TensorFlow implementation of *One-shot Learning with Memory-Augmented Neural Networks*, built by **Himadri Mishra 
 > L5: The implementation combines an LSTM controller, memory reads and writes, and an Omniglot experiment. It remains here
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hmishra2250/NTM-One-Shot-TF 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 236 --> 238
+    line [237, 237]
+```
+
+2026-12-21 237 → 2026-12-22 237（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fd24c36bac9b` · [字段定义](../../DATASET.md)*

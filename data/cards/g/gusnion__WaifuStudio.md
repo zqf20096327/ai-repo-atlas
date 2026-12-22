@@ -1,6 +1,6 @@
 # gusnion/WaifuStudio
 
-⭐ 152 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
 
 **动漫创作工作室：本地/私有云 GPU 生成图像、角色、音视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gusnion/WaifuStudio 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 148 --> 153
-    line [149, 150, 152, 152]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 148 --> 154
+    line [149, 150, 152, 153]
 ```
 
-2026-12-18 149 → 2026-12-21 152（+3）
+2026-12-18 149 → 2026-12-22 153（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # cyberofficial/Synthalingua
 
-⭐ 423 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/cyberofficial/Synthalingua) · [官网](https://x.com/SynthalinguaGH) · 个人维护
+⭐ 424 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/cyberofficial/Synthalingua) · [官网](https://x.com/SynthalinguaGH) · 个人维护
 
 **自托管的近实时语音翻译与转录工具（直播/麦克风/文件）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cyberofficial/Synthalingua 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 422 --> 424
-    line [423, 423]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 422 --> 425
+    line [423, 424]
 ```
 
-2026-11-22 423 → 2026-12-21 423（+0）
+2026-11-23 423 → 2026-12-22 424（+1）
 
 
 ---

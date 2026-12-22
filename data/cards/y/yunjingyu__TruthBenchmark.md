@@ -1,6 +1,6 @@
 # yunjingyu/TruthBenchmark
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
 
 **在 200 道题上对比 LLM 答案、准确率、token 与延迟的桌面评测工具**
 
@@ -39,6 +39,18 @@ Windows x64 桌面应用（Tauri 构建），通过 OpenAI 兼容 API 连接服�
 
 > L6:  Compare model answers, accuracy and token usage on the same questions.
 > L40: 3. Open **Connect & run**. Enter your OpenAI-compatible server's base URL (for example `http://127.0.0.1:8080/v1`) 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yunjingyu/TruthBenchmark 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 18 --> 29
+    line [19, 28]
+```
+
+2026-12-21 19 → 2026-12-22 28（+9）
 
 
 ---

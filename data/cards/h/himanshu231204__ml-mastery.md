@@ -1,6 +1,6 @@
 # himanshu231204/ml-mastery
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/himanshu231204/ml-mastery) · 个人维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/himanshu231204/ml-mastery) · 个人维护
 
 **机器学习学习与复习仓库：结构化 notebook 与速查指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "himanshu231204/ml-mastery 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

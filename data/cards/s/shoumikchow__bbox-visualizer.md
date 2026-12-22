@@ -1,6 +1,6 @@
 # shoumikchow/bbox-visualizer
 
-⭐ 411 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/shoumikchow/bbox-visualizer) · [官网](https://bbox-visualizer.readthedocs.io) · 个人维护
+⭐ 410 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/shoumikchow/bbox-visualizer) · [官网](https://bbox-visualizer.readthedocs.io) · 个人维护
 
 **在图像上绘制并标注边界框的 Python 可视化库**
 
@@ -45,12 +45,12 @@ Python 库 bbox-visualizer：读取图像与边界框坐标，绘制边界框并
 ```mermaid
 xychart-beta
     title "shoumikchow/bbox-visualizer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 410 --> 412
-    line [411, 411]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 409 --> 412
+    line [411, 410]
 ```
 
-2026-11-22 411 → 2026-12-21 411（+0）
+2026-11-23 411 → 2026-12-22 410（-1）
 
 
 ---

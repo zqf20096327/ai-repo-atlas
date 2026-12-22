@@ -1,6 +1,6 @@
 # itswenxin/mome-flow
 
-⭐ 4 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/itswenxin/mome-flow) · [官网](https://wenxinin.com) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/itswenxin/mome-flow) · [官网](https://wenxinin.com) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 通过本地桥驱动 After Effects 做动效**
 
@@ -45,12 +45,12 @@ Motion Agent 由 AE 面板、本地命令桥、agent 技能集和分析工具组
 ```mermaid
 xychart-beta
     title "itswenxin/mome-flow 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-07 3 → 2026-12-21 4（+1）
+2026-12-07 3 → 2026-12-22 5（+2）
 
 
 ---

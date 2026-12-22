@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MedTahiri/ai-launcher-android 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    title "MedTahiri/ai-launcher-android 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 19 --> 22
+    line [20, 21, 21]
 ```
 
-2026-11-22 19 → 2026-12-21 21（+2）
+2026-11-23 20 → 2026-12-22 21（+1）
 
 
 ---

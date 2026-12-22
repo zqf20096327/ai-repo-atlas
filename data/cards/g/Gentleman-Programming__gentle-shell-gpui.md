@@ -1,6 +1,6 @@
 # Gentleman-Programming/gentle-shell-gpui
 
-⭐ 774 · Rust · 推送 2026-12-20 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
+⭐ 783 · Rust · 推送 2026-12-21 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
 
 **AI 编程 agent 的原生桌面工作区：终端、文件、Git 一窗集成**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gentleman-Programming/gentle-shell-gpui 星数(近 13 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 114 --> 834
-    line [174, 408, 597, 648, 670, 680, 688, 697, 705, 743, 760, 764, 774]
+    title "Gentleman-Programming/gentle-shell-gpui 星数(近 14 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 114 --> 843
+    line [174, 408, 597, 648, 670, 680, 688, 697, 705, 743, 760, 764, 774, 783]
 ```
 
-2026-12-07 174 → 2026-12-21 774（+600）
+2026-12-07 174 → 2026-12-22 783（+609）
 
 
 ---

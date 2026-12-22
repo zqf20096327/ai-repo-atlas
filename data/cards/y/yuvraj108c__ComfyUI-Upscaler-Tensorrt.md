@@ -1,6 +1,6 @@
 # yuvraj108c/ComfyUI-Upscaler-Tensorrt
 
-⭐ 251 · Python · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Upscaler-Tensorrt) · 个人维护
+⭐ 250 · Python · NOASSERTION · 推送 2026-06-07 · [GitHub](https://github.com/yuvraj108c/ComfyUI-Upscaler-Tensorrt) · 个人维护
 
 **ComfyUI 节点：用 TensorRT 加速 ESRGAN 图像超分（2-4x）**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点，将 ESRGAN 架构超分模型（4x-UltraSharp、RealES
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Upscaler-Tensorrt 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 250 --> 253
-    line [252, 251, 251]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 249 --> 253
+    line [252, 251, 250]
 ```
 
-2026-11-22 252 → 2026-12-21 251（-1）
+2026-11-23 252 → 2026-12-22 250（-2）
 
 
 ---

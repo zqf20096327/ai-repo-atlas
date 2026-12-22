@@ -1,6 +1,6 @@
 # SaturnsVoid/LilyStrike
 
-⭐ 20 · C++ · NOASSERTION · 推送 2026-09-06 · [GitHub](https://github.com/SaturnsVoid/LilyStrike) · [官网](https://saturnsvoid.github.io/LilyStrike/flasher/) · 个人维护
+⭐ 21 · C++ · NOASSERTION · 推送 2026-09-06 · [GitHub](https://github.com/SaturnsVoid/LilyStrike) · [官网](https://saturnsvoid.github.io/LilyStrike/flasher/) · 个人维护
 
 **LILYGO T-Dongle-S3 渗透测试与 BadUSB 固件工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SaturnsVoid/LilyStrike 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 19, 20, 20]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 19, 20, 19, 20, 21]
 ```
 
-2026-11-22 17 → 2026-12-21 20（+3）
+2026-11-23 17 → 2026-12-22 21（+4）
 
 
 ---

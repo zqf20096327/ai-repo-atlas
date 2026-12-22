@@ -1,6 +1,6 @@
 # spec-ops-method/spec-ops
 
-⭐ 17 · JavaScript · MIT · 推送 2026-08-20 · [GitHub](https://github.com/spec-ops-method/spec-ops) · [官网](https://spec-ops.ai) · 组织维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/spec-ops-method/spec-ops) · [官网](https://spec-ops.ai) · 组织维护
 
 **面向政府遗留系统现代化的规范驱动方法论文档库**
 
@@ -45,12 +45,12 @@ SpecOps 是一套方法论与文档集合，主张用 AI 先将遗留系统（�
 ```mermaid
 xychart-beta
     title "spec-ops-method/spec-ops 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

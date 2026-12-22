@@ -1,6 +1,6 @@
 # trustabl/trustabl-cursor
 
-⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
+⭐ 30 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/trustabl/trustabl-cursor) · [官网](https://trustabl.ai) · 组织维护
 
 **为 Cursor 用户提供 AI 代理代码可靠性扫描的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trustabl/trustabl-cursor 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

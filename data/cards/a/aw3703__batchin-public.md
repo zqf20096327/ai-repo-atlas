@@ -1,6 +1,6 @@
 # aw3703/batchin-public
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
 **面向 agent 开发者的开源模型 API 网关与可验证计费回执工具链**
 
@@ -46,12 +46,12 @@ BatchIn 是一个开源模型网关项目，提供单一 USD 计费的 API 接�
 ```mermaid
 xychart-beta
     title "aw3703/batchin-public 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-20", "2026-12-22"]
     y-axis "stars" 72 --> 90
     line [89, 81, 73, 73]
 ```
 
-2026-11-22 89 → 2026-12-21 73（-16）
+2026-11-23 89 → 2026-12-22 73（-16）
 
 
 ---

@@ -1,6 +1,6 @@
 # JSONbored/awesome-claude
 
-⭐ 309 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
+⭐ 310 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
 **Claude 生态资源目录：MCP 服务器/技能/代理等 1494+ 条目**
 
@@ -45,13 +45,13 @@ HeyClaude 是面向 Claude 生态的策展目录与分发渠道，收录 agents�
 
 ```mermaid
 xychart-beta
-    title "JSONbored/awesome-claude 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-21"]
+    title "JSONbored/awesome-claude 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 307 --> 311
-    line [309, 310, 309, 308, 309, 308, 309, 309]
+    line [310, 309, 308, 309, 308, 309, 310]
 ```
 
-2026-11-22 309 → 2026-12-21 309（+0）
+2026-11-23 310 → 2026-12-22 310（+0）
 
 
 ---

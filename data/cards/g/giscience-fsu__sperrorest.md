@@ -1,6 +1,6 @@
 # giscience-fsu/sperrorest
 
-⭐ 21 · R · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/giscience-fsu/sperrorest) · [官网](https://giscience-fsu.github.io/sperrorest/) · 组织维护
+⭐ 21 · R · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/giscience-fsu/sperrorest) · [官网](https://giscience-fsu.github.io/sperrorest/) · 组织维护
 
 **R 空间模型验证包：面向部署条件的误差与变量重要性估计**
 
@@ -41,6 +41,18 @@ sperrorest 是一个 R 包，用于在设计条件与部署条件存在差异时
 > L5: **Spatial and deployment-oriented model validation in R.**
 > L13: - **Design validation experiments.** Use conventional nonspatial CV, spatial blocking, buffered resampling or targe
 > L15: - **Estimate deployment-oriented performance.** Use calibration or density-ratio weights, inspect empirical overlap
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "giscience-fsu/sperrorest 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-21 21 → 2026-12-22 21（+0）
 
 
 ---

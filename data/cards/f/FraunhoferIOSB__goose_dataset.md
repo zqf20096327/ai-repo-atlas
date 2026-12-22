@@ -1,6 +1,6 @@
 # FraunhoferIOSB/goose_dataset
 
-⭐ 26 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/FraunhoferIOSB/goose_dataset) · [官网](https://goose-dataset.de/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/FraunhoferIOSB/goose_dataset) · [官网](https://goose-dataset.de/) · 组织维护
 
 **面向机器人与深度学习的户外越野分割数据集**
 
@@ -46,12 +46,12 @@ GOOSE（German Outdoor and Offroad Dataset）数据集官方仓库：提供非�
 ```mermaid
 xychart-beta
     title "FraunhoferIOSB/goose_dataset 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-22 24 → 2026-12-21 26（+2）
+2026-11-23 24 → 2026-12-22 27（+3）
 
 
 ---

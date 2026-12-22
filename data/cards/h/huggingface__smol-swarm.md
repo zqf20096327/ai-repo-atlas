@@ -1,6 +1,6 @@
 # huggingface/smol-swarm
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/smol-swarm) · [官网](https://huggingface.co/HuggingFaceSwarms) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/smol-swarm) · [官网](https://huggingface.co/HuggingFaceSwarms) · 组织维护
 
 **在 Hugging Face 上训练与评估多智能体 swarm 的配方**
 
@@ -45,13 +45,13 @@ SmolSwarm 提供一套三阶段流程：用 Legion 在 HF Sandboxes 中以基座
 
 ```mermaid
 xychart-beta
-    title "huggingface/smol-swarm 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13 --> 38
-    line [15, 31, 36]
+    title "huggingface/smol-swarm 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 12 --> 50
+    line [15, 31, 36, 47]
 ```
 
-2026-12-19 15 → 2026-12-21 36（+21）
+2026-12-19 15 → 2026-12-22 47（+32）
 
 
 ---

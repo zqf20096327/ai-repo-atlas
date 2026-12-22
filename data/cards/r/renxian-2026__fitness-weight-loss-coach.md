@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "renxian-2026/fitness-weight-loss-coach 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-19 6 → 2026-12-21 6（+0）
+2026-12-19 6 → 2026-12-22 6（+0）
 
 
 ---

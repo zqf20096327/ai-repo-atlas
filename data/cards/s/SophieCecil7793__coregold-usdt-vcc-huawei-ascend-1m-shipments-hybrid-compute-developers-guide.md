@@ -1,6 +1,6 @@
 # SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide
 
-⭐ 56 · 推送 2026-12-14 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 65 · 推送 2026-12-14 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向混合算力开发者的海外美元账单管理（虚拟卡）使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SophieCecil7793/coregold-usdt-vcc-huawei-ascend-1m-shipments-hybrid-compute-developers-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 15 --> 59
-    line [18, 21, 49, 56, 56]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 14 --> 69
+    line [18, 21, 49, 56, 65]
 ```
 
-2026-12-16 18 → 2026-12-21 56（+38）
+2026-12-16 18 → 2026-12-22 65（+47）
 
 
 ---

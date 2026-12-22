@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChHsiching/grok-bot-0.18-original 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 55 --> 58
-    line [57, 56, 56]
+    title "ChHsiching/grok-bot-0.18-original 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 55 --> 57
+    line [56, 56]
 ```
 
-2026-11-22 57 → 2026-12-21 56（-1）
+2026-11-23 56 → 2026-12-22 56（+0）
 
 
 ---

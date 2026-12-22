@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **开源命令行编码 Agent：本地运行，接多家模型提供商**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fischerf/aar 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 36 --> 40
+    line [37, 39]
 ```
 
-2026-11-22 37 → 2026-12-21 37（+0）
+2026-11-23 37 → 2026-12-22 39（+2）
 
 
 ---

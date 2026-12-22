@@ -1,6 +1,6 @@
 # autonomous-ai/autonomous-workshop
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/autonomous-ai/autonomous-workshop) · [官网](www.autonomous.ai/toys) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/autonomous-ai/autonomous-workshop) · [官网](www.autonomous.ai/toys) · 组织维护
 
 **让用户创建并驱动自主 AI Inventor 持续设计玩具并发布的 CLI 引擎**
 
@@ -47,12 +47,12 @@ Autonomous Workshop 提供一套 CLI（create/start/daydream/fix/wish/publish/st
 ```mermaid
 xychart-beta
     title "autonomous-ai/autonomous-workshop 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-22 24 → 2026-12-21 26（+2）
+2026-11-23 24 → 2026-12-22 27（+3）
 
 
 ---

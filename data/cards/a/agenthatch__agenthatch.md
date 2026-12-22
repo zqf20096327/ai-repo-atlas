@@ -1,6 +1,6 @@
 # agenthatch/agenthatch
 
-⭐ 73 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/agenthatch/agenthatch) · 组织维护
+⭐ 72 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/agenthatch/agenthatch) · 组织维护
 
 **把 SKILL.md 编译为独立可运行 Python AI Agent 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agenthatch/agenthatch 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 71 --> 74
+    line [73, 72]
 ```
 
-2026-11-22 73 → 2026-12-21 73（+0）
+2026-11-23 73 → 2026-12-22 72（-1）
 
 
 ---

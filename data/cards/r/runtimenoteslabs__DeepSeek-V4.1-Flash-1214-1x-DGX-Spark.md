@@ -1,6 +1,6 @@
 # runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark
 
-⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark) · [官网](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark) · [官网](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 组织维护
 
 **在单台 DGX Spark 上运行 510GB DeepSeek 模型的推理引擎与脚本**
 
@@ -40,6 +40,18 @@
 > L3: The engine and scripts to run DeepSeek-V4.1-Flash-1214, a 510 GB model, on a single NVIDIA DGX Spark or another GB10
 > L7: - An OpenAI-compatible API with thinking, tool calls and prompts of up to 120,000 tokens.
 > L9:  The engine in seven parts with the speed after each step: expert routing 8.4 to 9.5 tok/s, speculative decoding 12.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "runtimenoteslabs/DeepSeek-V4.1-Flash-1214-1x-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

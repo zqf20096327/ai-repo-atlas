@@ -1,6 +1,6 @@
 # HanWu0430/AiReadLab
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/HanWu0430/AiReadLab) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HanWu0430/AiReadLab) · 个人维护 · 中文 README
 
 **研究者的本地优先论文阅读与 AI 文献管理桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HanWu0430/AiReadLab 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-21 4（+0）
+2026-12-18 4 → 2026-12-22 4（+0）
 
 
 ---

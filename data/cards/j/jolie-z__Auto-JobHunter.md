@@ -1,6 +1,6 @@
 # jolie-z/Auto-JobHunter
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/jolie-z/Auto-JobHunter) · 个人维护 · 中文 README
+⭐ 91 · Python · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/jolie-z/Auto-JobHunter) · 个人维护 · 中文 README
 
 **多平台（BOSS/51job/猎聘）全自动求职系统：抓取+LLM 评估+自动投递**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jolie-z/Auto-JobHunter 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
     y-axis "stars" 90 --> 93
-    line [91, 92, 92]
+    line [91, 92, 91]
 ```
 
-2026-11-22 91 → 2026-12-21 92（+1）
+2026-11-23 91 → 2026-12-22 91（+0）
 
 
 ---

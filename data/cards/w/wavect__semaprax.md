@@ -1,6 +1,6 @@
 # wavect/semaprax
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
 
 **面向 LLM 与编程代理的 AI 原生编程语言及编译器**
 
@@ -40,6 +40,18 @@
 > L3: ## An AI-native programming language for LLMs and AI coding agents
 > L7: Coding agents use a compiler-generated semantic program graph to trace callers,
 > L180: For tool builders, the repository includes MCP-connected review/publication
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wavect/semaprax 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
+```
+
+2026-12-21 25 → 2026-12-22 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # brunocampos01/porto-seguro-safe-driver-prediction
 
-⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/porto-seguro-safe-driver-prediction) · [官网](https://www.kaggle.com/c/porto-seguro-safe-driver-prediction) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/porto-seguro-safe-driver-prediction) · [官网](https://www.kaggle.com/c/porto-seguro-safe-driver-prediction) · 个人维护
 
 **Kaggle 车险索赔概率预测竞赛的 Python 建模方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brunocampos01/porto-seguro-safe-driver-prediction 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-13", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-13 12 → 2026-12-21 12（+0）
+2026-12-13 12 → 2026-12-22 13（+1）
 
 
 ---

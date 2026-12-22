@@ -1,6 +1,6 @@
 # microsoft/RetrievalAttention
 
-⭐ 161 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/RetrievalAttention) · [官网](https://aka.ms/RetroInfer) · 组织维护
+⭐ 162 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/RetrievalAttention) · [官网](https://aka.ms/RetroInfer) · 组织维护
 
 **给开发者加速长上下文 LLM 解码的稀疏注意力推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/RetrievalAttention 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 157 --> 162
-    line [158, 159, 160, 161, 161]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 157 --> 163
+    line [158, 159, 160, 161, 162]
 ```
 
-2026-11-22 158 → 2026-12-21 161（+3）
+2026-11-23 158 → 2026-12-22 162（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # RichardHruby/login-machine
 
-⭐ 291 · TypeScript · MIT · 推送 2026-02-19 · [GitHub](https://github.com/RichardHruby/login-machine) · [官网](https://login-machine.vercel.app) · 组织维护
+⭐ 290 · TypeScript · MIT · 推送 2026-02-19 · [GitHub](https://github.com/RichardHruby/login-machine) · [官网](https://login-machine.vercel.app) · 组织维护
 
 **通用网站登录的浏览器 Agent：LLM 分类页面，凭据不进模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RichardHruby/login-machine 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 290 --> 293
-    line [292, 291, 291]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 289 --> 293
+    line [292, 291, 290]
 ```
 
-2026-11-22 292 → 2026-12-21 291（-1）
+2026-11-23 292 → 2026-12-22 290（-2）
 
 
 ---

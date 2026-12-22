@@ -1,6 +1,6 @@
 # nsoybean/nira-ai
 
-⭐ 45 · TypeScript · 推送 2026-05-04 · [GitHub](https://github.com/nsoybean/nira-ai) · [官网](https://nira-ai.vercel.app) · 个人维护
+⭐ 46 · TypeScript · 推送 2026-05-04 · [GitHub](https://github.com/nsoybean/nira-ai) · [官网](https://nira-ai.vercel.app) · 个人维护
 
 **个人 Agent 式对话助手，多模型组合完成研究与创作任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nsoybean/nira-ai 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-22 45 → 2026-12-21 45（+0）
+2026-11-23 45 → 2026-12-22 46（+1）
 
 
 ---

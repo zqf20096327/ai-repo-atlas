@@ -1,6 +1,6 @@
 # zhangxjohn/LLM-Agent-Benchmark-List
 
-⭐ 175 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) · 个人维护
+⭐ 175 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zhangxjohn/LLM-Agent-Benchmark-List) · 个人维护
 
 **面向研究者整理 LLM 与 Agent 评测基准的论文清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "zhangxjohn/LLM-Agent-Benchmark-List 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 174 --> 176
     line [175, 175]
 ```
 
-2026-11-22 175 → 2026-12-21 175（+0）
+2026-11-23 175 → 2026-12-22 175（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # fangvv/Homepage
 
-⭐ 28 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/fangvv/Homepage) · [官网](https://fangvv.github.io/Homepage/) · 组织维护 · 中文 README
+⭐ 28 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/fangvv/Homepage) · [官网](https://fangvv.github.io/Homepage/) · 组织维护 · 中文 README
 
 **北京交通大学系统与网络实验室的主页仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/Homepage 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-22 27 → 2026-12-21 28（+1）
+2026-11-23 27 → 2026-12-22 28（+1）
 
 
 ---

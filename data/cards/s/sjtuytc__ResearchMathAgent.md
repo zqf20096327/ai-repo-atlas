@@ -1,6 +1,6 @@
 # sjtuytc/ResearchMathAgent
 
-⭐ 39 · Python · 推送 2026-11-03 · [GitHub](https://github.com/sjtuytc/ResearchMathAgent) · 组织维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sjtuytc/ResearchMathAgent) · 组织维护 · 中文 README
 
 **面向研究级数学难题的多智能体证明框架（论文官方代码）**
 
@@ -11,7 +11,7 @@ COLM 2026 Workshop 论文 RMA 的官方代码发布：以 Initializer/Proposer/V
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ COLM 2026 Workshop 论文 RMA 的官方代码发布：以 Initializer/Proposer/V
 ```mermaid
 xychart-beta
     title "sjtuytc/ResearchMathAgent 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-22"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-11-22 37 → 2026-12-21 39（+2）
+2026-11-23 37 → 2026-12-22 39（+2）
 
 
 ---

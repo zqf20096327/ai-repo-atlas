@@ -1,6 +1,6 @@
 # 1picassoai/orochi
 
-⭐ 20 · C++ · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
+⭐ 23 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
 **纯 C++17/Vulkan 的本地 LLM 引擎，8GB GPU 跑大模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "1picassoai/orochi 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 21
-    line [5, 13, 15, 20]
+    title "1picassoai/orochi 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 24
+    line [5, 13, 15, 20, 23]
 ```
 
-2026-12-18 5 → 2026-12-21 20（+15）
+2026-12-18 5 → 2026-12-22 23（+18）
 
 
 ---

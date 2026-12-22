@@ -1,6 +1,6 @@
 # calderbuild/VibeDoc
 
-⭐ 375 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/calderbuild/VibeDoc) · [官网](https://calderbuild.github.io/projects/) · 个人维护 · 中文 README
+⭐ 376 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/calderbuild/VibeDoc) · [官网](https://vibedoc-seven.vercel.app) · 个人维护 · 中文 README
 
 **开发者/产品经理用的一行想法生成 PRD 与架构图工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "calderbuild/VibeDoc 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
-    y-axis "stars" 374 --> 376
-    line [375, 375]
+    x-axis ["2026-12-16", "2026-12-22"]
+    y-axis "stars" 374 --> 377
+    line [375, 376]
 ```
 
-2026-12-16 375 → 2026-12-21 375（+0）
+2026-12-16 375 → 2026-12-22 376（+1）
 
 
 ---

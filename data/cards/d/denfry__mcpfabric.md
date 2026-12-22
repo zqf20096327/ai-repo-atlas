@@ -1,6 +1,6 @@
 # denfry/mcpfabric
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/denfry/mcpfabric) · [官网](https://modrinth.com/mod/mcpfabric) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/denfry/mcpfabric) · [官网](https://modrinth.com/mod/mcpfabric) · 个人维护
 
 **让 AI agent 通过 MCP 观察与操作 Minecraft 的 mod+MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "denfry/mcpfabric 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 20 --> 31
     line [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 30]
 ```
 
-2026-11-22 21 → 2026-12-21 30（+9）
+2026-11-23 21 → 2026-12-22 30（+9）
 
 
 ---

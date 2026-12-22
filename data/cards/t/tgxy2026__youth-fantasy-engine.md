@@ -1,6 +1,6 @@
 # tgxy2026/youth-fantasy-engine
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tgxy2026/youth-fantasy-engine) · [官网](https://youth-fantasy-engine.online) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tgxy2026/youth-fantasy-engine) · [官网](https://youth-fantasy-engine.online) · 个人维护 · 中文 README
 
 **网文作者的结构化长篇创作工作台，内置 AI 辅助续写与推演**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tgxy2026/youth-fantasy-engine 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-22 13 → 2026-12-21 16（+3）
+2026-11-23 13 → 2026-12-22 17（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mechres/ocak
 
-⭐ 110 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
+⭐ 122 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
 
 **为消费级 AMD GPU 用户从零实现的 Rust LLM 推理引擎与 API 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mechres/ocak 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 120
-    line [4, 16, 48, 102, 110]
+    title "Mechres/ocak 星数(近 6 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 133
+    line [4, 16, 48, 102, 110, 122]
 ```
 
-2026-12-14 4 → 2026-12-21 110（+106）
+2026-12-14 4 → 2026-12-22 122（+118）
 
 
 ---

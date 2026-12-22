@@ -40,6 +40,18 @@ Dororo V2 是一个桌面宠物应用：加载 resources/models/ 下的 Live2D C
 > L3: Minimal PySide6 desktop-pet foundation using `live2d-py`.
 > L19: - Provides toolbar actions for always-on-top, mouse-follow, chat, settings, and exit.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MelanTech/Dororo 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 147 --> 149
+    line [148, 148]
+```
+
+2026-12-21 148 → 2026-12-22 148（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1091c48cefdd` · [字段定义](../../DATASET.md)*

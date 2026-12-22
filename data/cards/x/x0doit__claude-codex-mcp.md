@@ -1,6 +1,6 @@
 # x0doit/claude-codex-mcp
 
-⭐ 7 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/x0doit/claude-codex-mcp) · [官网](https://x0do.it) · 个人维护
+⭐ 8 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/x0doit/claude-codex-mcp) · [官网](https://x0do.it) · 个人维护
 
 **把 Claude 客户端接入 OpenAI Codex 生成图片/动图/复核的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "x0doit/claude-codex-mcp 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    title "x0doit/claude-codex-mcp 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-19 5 → 2026-12-21 7（+2）
+2026-12-19 5 → 2026-12-22 8（+3）
 
 
 ---

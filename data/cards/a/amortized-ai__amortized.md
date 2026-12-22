@@ -1,6 +1,6 @@
 # amortized-ai/amortized
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amortized-ai/amortized) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/amortized-ai/amortized) · 组织维护
 
 **为 agent 任务微调小型模型的编排平台**
 
@@ -45,12 +45,12 @@ Amortized 是一个微调任务模型的编排工具：用户描述任务后，�
 ```mermaid
 xychart-beta
     title "amortized-ai/amortized 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

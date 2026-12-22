@@ -1,6 +1,6 @@
 # Rimagination/scansci-harness
 
-⭐ 35 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Rimagination/scansci-harness) · 个人维护 · 中文 README
+⭐ 36 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/scansci-harness) · 个人维护 · 中文 README
 
 **科研人员的文献综述桌面工作台：检索、证据问答与引用核验**
 
@@ -41,6 +41,18 @@
 > L9:  证据优先的科研 AI 工作台：从找论文到交付成果，每一步都能回到原文。
 > L10:  多源检索并获取全文，在本地知识库做句子级证据召回、原文高亮与引用核验，支撑证据问答和文献综述。
 > L20: **A desktop research assistant for literature reviews.** Search for papers, retrieve available full text and check 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rimagination/scansci-harness 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
+```
+
+2026-12-21 35 → 2026-12-22 36（+1）
 
 
 ---

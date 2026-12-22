@@ -1,6 +1,6 @@
 # woai3c/x-code-cli
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/woai3c/x-code-cli) · 个人维护
 
 **模型无关的编码 agent CLI：复用 Claude Code 扩展生态**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "woai3c/x-code-cli 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-22 50 → 2026-12-21 50（+0）
+2026-11-23 50 → 2026-12-22 50（+0）
 
 
 ---

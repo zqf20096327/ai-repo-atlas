@@ -46,12 +46,12 @@ MCPConnect 是一个以 Embarcadero Delphi 编写 Model Context Protocol (MCP) �
 ```mermaid
 xychart-beta
     title "delphi-blocks/MCPConnect 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 48 --> 53
     line [49, 50, 51, 52, 52]
 ```
 
-2026-11-22 49 → 2026-12-21 52（+3）
+2026-11-23 49 → 2026-12-22 52（+3）
 
 
 ---

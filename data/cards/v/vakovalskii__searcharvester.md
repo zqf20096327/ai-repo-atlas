@@ -1,6 +1,6 @@
 # vakovalskii/searcharvester
 
-⭐ 288 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/vakovalskii/searcharvester) · [官网](https://github.com/vakovalskii/searcharvester) · 个人维护 · 中文 README
+⭐ 289 · Python · AGPL-3.0 · 推送 2026-09-30 · [GitHub](https://github.com/vakovalskii/searcharvester) · [官网](https://github.com/vakovalskii/searcharvester) · 个人维护 · 中文 README
 
 **面向 AI agent 的自托管搜索/抽取/深度研究服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vakovalskii/searcharvester 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 282 --> 289
-    line [283, 284, 285, 286, 287, 288]
+    title "vakovalskii/searcharvester 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 282 --> 290
+    line [283, 284, 285, 286, 287, 288, 289]
 ```
 
-2026-11-22 283 → 2026-12-21 288（+5）
+2026-11-23 283 → 2026-12-22 289（+6）
 
 
 ---

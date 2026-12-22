@@ -1,6 +1,6 @@
 # DeezGit21/phantom-phone
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DeezGit21/phantom-phone) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DeezGit21/phantom-phone) · 个人维护
 
 **让 AI agent 自主操控真实 Android 手机的工具**
 
@@ -46,12 +46,12 @@ Phantom Phone 提供 gateway 服务器与 agent 运行时：agent 设定目标�
 ```mermaid
 xychart-beta
     title "DeezGit21/phantom-phone 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-21 3（+0）
+2026-12-07 3 → 2026-12-22 4（+1）
 
 
 ---

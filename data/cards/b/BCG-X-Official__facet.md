@@ -1,6 +1,6 @@
 # BCG-X-Official/facet
 
-⭐ 533 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/BCG-X-Official/facet) · [官网](https://bcg-x-official.github.io/facet) · 组织维护
+⭐ 533 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BCG-X-Official/facet) · [官网](https://bcg-x-official.github.io/facet) · 组织维护
 
 **监督学习模型的可解释性分析库：特征依赖量化与模型仿真**
 
@@ -46,12 +46,12 @@ FACET 是面向监督机器学习模型的可解释性 Python 库，包含三部
 ```mermaid
 xychart-beta
     title "BCG-X-Official/facet 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 532 --> 534
     line [533, 533]
 ```
 
-2026-11-22 533 → 2026-12-21 533（+0）
+2026-11-23 533 → 2026-12-22 533（+0）
 
 
 ---

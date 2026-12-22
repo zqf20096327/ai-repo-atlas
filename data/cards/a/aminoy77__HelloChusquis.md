@@ -1,6 +1,6 @@
 # aminoy77/HelloChusquis
 
-⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aminoy77/HelloChusquis) · [官网](https://aminoy77.github.io/HelloChusquis/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/aminoy77/HelloChusquis) · [官网](https://aminoy77.github.io/HelloChusquis/) · 个人维护
 
 **本地优先的终端 AI agent：对话、工具执行与记忆一体的工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aminoy77/HelloChusquis 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
+    title "aminoy77/HelloChusquis 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 11 --> 17
-    line [13, 14, 15, 16, 15, 14, 13, 12, 12]
+    line [14, 15, 16, 15, 14, 13, 12, 12]
 ```
 
-2026-11-22 13 → 2026-12-21 12（-1）
+2026-11-23 14 → 2026-12-22 12（-2）
 
 
 ---

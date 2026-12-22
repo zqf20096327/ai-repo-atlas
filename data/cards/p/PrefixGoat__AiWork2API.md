@@ -1,6 +1,6 @@
 # PrefixGoat/AiWork2API
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/PrefixGoat/AiWork2API) · [官网](https://github.com/PrefixGoat/AiWork2API#readme) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PrefixGoat/AiWork2API) · [官网](https://github.com/PrefixGoat/AiWork2API#readme) · 个人维护 · 中文 README
 
 **给 AiWork 账号提供 OpenAI/Anthropic 兼容 API 的自托管网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PrefixGoat/AiWork2API 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-11-22 4 → 2026-12-21 6（+2）
+2026-11-23 4 → 2026-12-22 6（+2）
 
 
 ---

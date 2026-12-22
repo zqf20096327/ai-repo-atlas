@@ -1,6 +1,6 @@
 # demoos415/lua-script-bridge
 
-⭐ 70 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/demoos415/lua-script-bridge) · 个人维护
+⭐ 70 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/demoos415/lua-script-bridge) · 个人维护
 
 **MCP 服务器：让 AI 助手接入运行中的 Roblox Luau 环境**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "demoos415/lua-script-bridge 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-11-22 69 → 2026-12-21 70（+1）
+2026-11-23 69 → 2026-12-22 70（+1）
 
 
 ---

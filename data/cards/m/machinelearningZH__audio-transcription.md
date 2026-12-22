@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "machinelearningZH/audio-transcription 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    title "machinelearningZH/audio-transcription 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-21", "2026-12-22"]
     y-axis "stars" 101 --> 104
-    line [103, 102, 103]
+    line [103, 102, 103, 103]
 ```
 
-2026-11-22 103 → 2026-12-21 103（+0）
+2026-11-23 103 → 2026-12-22 103（+0）
 
 
 ---

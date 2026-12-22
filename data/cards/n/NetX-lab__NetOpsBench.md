@@ -1,6 +1,6 @@
 # NetX-lab/NetOpsBench
 
-⭐ 38 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
 
 **网络故障排查 agent 的可复现基准测试场**
 
@@ -46,12 +46,12 @@ NetOpsBench 是面向 agentic 网络故障排查的开源基准竞技场：在 S
 ```mermaid
 xychart-beta
     title "NetX-lab/NetOpsBench 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-22 36 → 2026-12-21 38（+2）
+2026-11-23 36 → 2026-12-22 38（+2）
 
 
 ---

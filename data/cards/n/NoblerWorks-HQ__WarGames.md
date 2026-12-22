@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/WarGames
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
 
 **三大国由 LLM 指挥的地缘战略对战模拟游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NoblerWorks-HQ/WarGames 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 16 --> 22
-    line [17, 18, 20, 21, 21]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 16 --> 23
+    line [17, 18, 20, 21, 22]
 ```
 
-2026-11-22 17 → 2026-12-21 21（+4）
+2026-11-23 17 → 2026-12-22 22（+5）
 
 
 ---

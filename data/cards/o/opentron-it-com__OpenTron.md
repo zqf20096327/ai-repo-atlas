@@ -1,6 +1,6 @@
 # opentron-it-com/OpenTron
 
-⭐ 18 · Java · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
+⭐ 18 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
 
 **面向企业的 Java 多智能体编排引擎与机密计算运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "opentron-it-com/OpenTron 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-21"]
+    x-axis ["2026-12-04", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-04 18 → 2026-12-21 18（+0）
+2026-12-04 18 → 2026-12-22 18（+0）
 
 
 ---

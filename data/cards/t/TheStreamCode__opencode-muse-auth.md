@@ -1,6 +1,6 @@
 # TheStreamCode/opencode-muse-auth
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TheStreamCode/opencode-muse-auth) · [官网](https://www.npmjs.com/package/opencode-muse-auth) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TheStreamCode/opencode-muse-auth) · [官网](https://www.npmjs.com/package/opencode-muse-auth) · 个人维护
 
 **为 opencode 接入 Muse Code 订阅登录的认证插件**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 opencode 插件，为内置 meta provider 注册 Muse Code 
 ```mermaid
 xychart-beta
     title "TheStreamCode/opencode-muse-auth 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-22 14 → 2026-12-21 16（+2）
+2026-11-23 14 → 2026-12-22 16（+2）
 
 
 ---

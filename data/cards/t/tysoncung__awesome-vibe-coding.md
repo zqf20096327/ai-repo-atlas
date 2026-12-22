@@ -1,6 +1,6 @@
 # tysoncung/awesome-vibe-coding
 
-⭐ 28 · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/tysoncung/awesome-vibe-coding) · 个人维护
+⭐ 28 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/tysoncung/awesome-vibe-coding) · 个人维护
 
 **面向开发者的 AI 编码助手与工具清单（296+ 条，周更）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tysoncung/awesome-vibe-coding 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-22 25 → 2026-12-21 28（+3）
+2026-11-23 25 → 2026-12-22 28（+3）
 
 
 ---

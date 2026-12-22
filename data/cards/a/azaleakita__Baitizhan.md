@@ -42,6 +42,18 @@
 > L15: 你只需导入任意学科的试卷、PDF、Word、图片截图或复习笔记，内置 AI 即可自动提取结构化题库、生成该学科专属的系统提示词变量，并在刷题过程中提供**实时错题点拨、多轮追问、原生 LaTeX 公式渲染**以及**流式可视化 B
 > L52: - **答错即时点拨 + 多轮流式追问**：兼容所有 OpenAI 格式接口（支持直接填 Base URL 自动补全 `/chat/completions`，内置 DeepSeek / 通义千问 / Kimi / 硅基流动 / O
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "azaleakita/Baitizhan 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `48106680afb8` · [字段定义](../../DATASET.md)*

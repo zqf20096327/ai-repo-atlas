@@ -1,6 +1,6 @@
 # NVIDIA/torch-harmonics
 
-⭐ 735 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
+⭐ 736 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/NVIDIA/torch-harmonics) · 组织维护
 
 **PyTorch 球面可微信号处理库，含球谐变换与算子层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NVIDIA/torch-harmonics 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 728 --> 736
-    line [729, 731, 733, 734, 735, 734, 735, 735]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 728 --> 737
+    line [729, 731, 733, 734, 735, 734, 735, 736]
 ```
 
-2026-11-22 729 → 2026-12-21 735（+6）
+2026-11-23 729 → 2026-12-22 736（+7）
 
 
 ---

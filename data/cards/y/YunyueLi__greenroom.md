@@ -1,6 +1,6 @@
 # YunyueLi/greenroom
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-09-07 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
 
 **面试准备 agent 技能包：7 个技能+163 条岗位知识+Markdown 工作台格式**
 
@@ -11,7 +11,7 @@ greenroom core 是面向求职者面试准备的开放层，运行于用户自�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ greenroom core 是面向求职者面试准备的开放层，运行于用户自�
 ```mermaid
 xychart-beta
     title "YunyueLi/greenroom 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

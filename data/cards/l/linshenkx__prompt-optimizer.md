@@ -1,10 +1,10 @@
 # linshenkx/prompt-optimizer
 
-⭐ 43,909 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护 · 中文 README
+⭐ 43,960 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护
 
-**面向 AI 使用者的提示词优化、测试与评估工具**
+**优化 AI 提示词的工具，提升模型输出质量**
 
-提供提示词的优化、测试、评估与收藏管理，支持四种使用形态：Web 应用、桌面应用、Chrome 扩展和 Docker 部署。核心机制包括一键多轮迭代优化、变量模板复用、同一任务多模型并排对比（Arena）、分析与评估管线驱动的智能改写，并支持文生图与视频提示词工作区。数据默认本地存储，模型请求发往用户自行配置的服务；可通过 MCP 服务器供 Claude Desktop、Codex、Cursor 等客户端复用模型配置与收藏。
+一个提示词优化工具：从手写、模板、本地导入或 Prompt Garden 获取提示词，对其进行优化、测试、评估并保存为可复用的提示词资产。支持四种使用形态：Web 应用、桌面应用、Chrome 扩展与 Docker 部署。核心机制包括多轮迭代优化、变量模板复用、Arena 多模型同任务对比、评估驱动的智能改写，以及通过 MCP 服务器让 Claude Desktop/Codex/Cursor 等客户端复用已有模型配置与收藏历史。数据默认本地存储，模型请求发往用户自行配置的服务；运行需先接入至少一个文本模型。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 一键优化与多轮迭代、系统/用户提示词/变量模板/多消息上下文多种优化模式
-- Arena 多模型并排对比与评估管线（单结果评估、对比评估、评估驱动改写）
-- 四种形态：Web、桌面（Windows/macOS/Linux）、Chrome 扩展、Docker
-- MCP 服务器（stdio）供 MCP 客户端复用模型、收藏与历史
+- 一键提示词优化，支持多轮迭代与多模式（系统/用户提示词、变量模板、多消息上下文）
+- Arena 功能将同一提示词发给多个模型进行并排对比
+- 支持文本生成图像（T2I/I2I/多图）与视频提示词工作区
+- MCP 集成：AI 助手可复用桌面或 Web 端的模型、收藏与历史
 
 ## 适用场景
 
-- 把手头提示词优化后直接在常用模型上测试效果
-- 同一任务在多个模型间并排对比选择
-- 将提示词沉淀为带版本历史的可复用资产
-- 让 AI 助手通过 MCP 复用已有模型配置做提示词优化
+- 优化提示词后对比模型输出，判断提示词是否真正改进
+- 用变量模板把变化输入抽象成变量，复用指令与约束
+- 同一任务在多个模型间并排对比以选择模型
+- 在 Claude Desktop/Cursor 中通过 MCP 复用已有提示词资产
 
 ## 场景标签
 
@@ -44,22 +44,21 @@
 
 ## 证据(README 行号)
 
-> L21: Prompt Optimizer is a powerful AI prompt optimization tool that helps you write better AI prompts and improve the q
-> L48: - 🎯 **Intelligent Optimization**: One-click prompt optimization with multi-round iterative improvements to enhance 
-> L162: With the redesigned `@prompt-optimizer/mcp-server` (requires Node.js 24–26), AI assistants can directly reuse your
+> L34: Prompt Optimizer is a powerful AI prompt optimization tool that helps you write better AI prompts and improve the q
+> L74: - 🧩 **MCP Integration**: Connect Claude Desktop, Codex, Cursor, and other MCP clients via `@prompt-optimizer/mcp-se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "linshenkx/prompt-optimizer 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 41956 --> 44086
-    line [42133, 42216, 42313, 42496, 42601, 42669, 42738, 42795, 42873, 42982, 43099, 43150, 43195, 43240, 43308, 43445, 43510, 43558, 43596, 43628, 43702, 43729, 43805, 43831, 43856, 43909]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 42042 --> 44134
+    line [42216, 42313, 42496, 42601, 42669, 42738, 42795, 42873, 42982, 43099, 43150, 43195, 43240, 43308, 43445, 43510, 43558, 43596, 43628, 43702, 43729, 43805, 43831, 43856, 43909, 43960]
 ```
 
-2026-11-22 42,133 → 2026-12-21 43,909（+1,776）
+2026-11-23 42,216 → 2026-12-22 43,960（+1,744）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `cf01d7406a15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `342b02dc9b0a` · [字段定义](../../DATASET.md)*

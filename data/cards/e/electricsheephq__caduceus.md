@@ -42,6 +42,18 @@ Caduceus 是 Hermes Agent 的插件，将用户的 DNA 原始数据（23andMe、
 > L74: - **One answer from all your data:** your genotype, your weight curve, your lab results and published research, eac
 > L76: - **Your vault stays on your machine:** search, imports and reports run locally. The agent reads only the slices a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "electricsheephq/caduceus 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `0ebe5e3caf13` · [字段定义](../../DATASET.md)*

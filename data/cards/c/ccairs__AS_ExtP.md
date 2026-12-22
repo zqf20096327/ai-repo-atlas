@@ -1,6 +1,6 @@
 # ccairs/AS_ExtP
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ccairs/AS_ExtP) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ccairs/AS_ExtP) · 个人维护 · 中文 README
 
 **把 LLM Agent 与 ComfyUI 生成接入 After Effects 的 CEP 扩展平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ccairs/AS_ExtP 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-21 3（+0）
+2026-12-13 3 → 2026-12-22 3（+0）
 
 
 ---

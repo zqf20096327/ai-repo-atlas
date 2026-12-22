@@ -1,6 +1,6 @@
 # sakuga-software/kento
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/sakuga-software/kento) · [官网](https://kento-review.com) · 组织维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sakuga-software/kento) · [官网](https://kento-review.com) · 组织维护
 
 **以 GitHub App 形式对 PR 做 AI 代码审查的服务，可自托管**
 
@@ -46,12 +46,12 @@ Kentō 是一个面向 GitHub pull request 的 AI 代码审查系统，以 GitHu
 ```mermaid
 xychart-beta
     title "sakuga-software/kento 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

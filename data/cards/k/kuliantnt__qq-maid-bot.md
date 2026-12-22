@@ -1,6 +1,6 @@
 # kuliantnt/qq-maid-bot
 
-⭐ 136 · Rust · MIT · 推送 2026-10-23 · [GitHub](https://github.com/kuliantnt/qq-maid-bot) · 个人维护 · 中文 README
+⭐ 137 · Rust · MIT · 推送 2026-10-23 · [GitHub](https://github.com/kuliantnt/qq-maid-bot) · 个人维护 · 中文 README
 
 **自托管多入口 AI Agent 聊天机器人：QQ/OneBot/微信接入，带记忆、RAG 与工具调用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kuliantnt/qq-maid-bot 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 132 --> 137
-    line [133, 134, 135, 136, 136]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 132 --> 138
+    line [133, 134, 135, 136, 137]
 ```
 
-2026-11-22 133 → 2026-12-21 136（+3）
+2026-11-23 133 → 2026-12-22 137（+4）
 
 
 ---

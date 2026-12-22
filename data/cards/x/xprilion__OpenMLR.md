@@ -1,6 +1,6 @@
 # xprilion/OpenMLR
 
-⭐ 12 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/xprilion/OpenMLR) · [官网](https://openmlr.dev) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xprilion/OpenMLR) · [官网](https://openmlr.dev) · 个人维护
 
 **自托管的 ML 研究助手：规划任务、读论文、写稿、跑实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xprilion/OpenMLR 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

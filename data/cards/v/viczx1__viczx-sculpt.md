@@ -1,6 +1,6 @@
 # viczx1/viczx-sculpt
 
-⭐ 25 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/viczx1/viczx-sculpt) · 个人维护
+⭐ 28 · Rust · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/viczx1/viczx-sculpt) · 个人维护
 
 **为 AI agent 与开发者提供的脚本式文本生成 3D 模型引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "viczx1/viczx-sculpt 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 5 --> 26
-    line [6, 7, 15, 20, 22, 25]
+    title "viczx1/viczx-sculpt 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 30
+    line [6, 7, 15, 20, 22, 25, 28]
 ```
 
-2026-12-16 6 → 2026-12-21 25（+19）
+2026-12-16 6 → 2026-12-22 28（+22）
 
 
 ---

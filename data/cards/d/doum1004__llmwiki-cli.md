@@ -44,13 +44,13 @@ npm 安装的 CLI，提供 wiki init/read/write/search/lint/links 等命令，�
 
 ```mermaid
 xychart-beta
-    title "doum1004/llmwiki-cli 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    title "doum1004/llmwiki-cli 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 104 --> 106
+    line [105, 105]
 ```
 
-2026-11-22 104 → 2026-12-21 105（+1）
+2026-11-23 105 → 2026-12-22 105（+0）
 
 
 ---

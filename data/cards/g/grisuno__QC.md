@@ -1,6 +1,6 @@
 # grisuno/QC
 
-⭐ 14 · HTML · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/grisuno/QC) · [官网](https://doi.org/10.5281/zenodo.18407920) · 个人维护
+⭐ 14 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/grisuno/QC) · [官网](https://doi.org/10.5281/zenodo.18407920) · 个人维护
 
 **经典硬件上的量子计算模拟器，含教育 TUI 与 GPU 可视化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "grisuno/QC 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

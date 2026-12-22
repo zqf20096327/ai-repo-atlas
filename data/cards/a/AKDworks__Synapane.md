@@ -1,6 +1,6 @@
 # AKDworks/Synapane
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AKDworks/Synapane) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AKDworks/Synapane) · 个人维护
 
 **本地 llama.cpp 模型的 Windows 桌面聊天界面**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AKDworks/Synapane 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 3 --> 10
-    line [4, 9, 8, 8]
+    line [4, 9, 8, 9]
 ```
 
-2026-12-17 4 → 2026-12-21 8（+4）
+2026-12-17 4 → 2026-12-22 9（+5）
 
 
 ---

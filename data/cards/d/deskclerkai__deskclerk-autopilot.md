@@ -1,6 +1,6 @@
 # deskclerkai/deskclerk-autopilot
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/deskclerkai/deskclerk-autopilot) · [官网](https://deskclerkai.com) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/deskclerkai/deskclerk-autopilot) · [官网](https://deskclerkai.com) · 组织维护 · 中文 README
 
 **自托管 WhatsApp CRM 与 AI 客服工位，供团队管理客户对话**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "deskclerkai/deskclerk-autopilot 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 5 --> 14
-    line [6, 8, 9, 10, 11, 12, 13]
+    title "deskclerkai/deskclerk-autopilot 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 5 --> 15
+    line [6, 8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-12-03 6 → 2026-12-21 13（+7）
+2026-12-03 6 → 2026-12-22 14（+8）
 
 
 ---

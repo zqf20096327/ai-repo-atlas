@@ -46,12 +46,12 @@ TypeScript 工具库，面向构建 WhatsApp 对话机器人/聊天流程的开�
 ```mermaid
 xychart-beta
     title "daviddominguezh/llm-markdown-whatsapp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

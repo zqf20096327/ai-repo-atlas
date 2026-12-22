@@ -1,6 +1,6 @@
 # laozuzhen/xianyu-openclaw-channel
 
-⭐ 96 · Python · 推送 2026-03-08 · [GitHub](https://github.com/laozuzhen/xianyu-openclaw-channel) · 个人维护 · 中文 README
+⭐ 97 · Python · 推送 2026-03-08 · [GitHub](https://github.com/laozuzhen/xianyu-openclaw-channel) · 个人维护 · 中文 README
 
 **将闲鱼消息接入 OpenClaw AI Agent 的频道插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "laozuzhen/xianyu-openclaw-channel 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-22"]
     y-axis "stars" 95 --> 99
-    line [97, 98, 97, 96, 96]
+    line [97, 98, 97, 96, 97]
 ```
 
-2026-11-22 97 → 2026-12-21 96（-1）
+2026-11-23 97 → 2026-12-22 97（+0）
 
 
 ---

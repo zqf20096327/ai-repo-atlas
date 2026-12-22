@@ -1,6 +1,6 @@
 # WelliJohn/AI-Mate
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/WelliJohn/AI-Mate) · [官网](https://github.com/WelliJohn/AI-Mate/releases) · 组织维护 · 中文 README
 
 **本地优先桌面 AI 工作台：对话、Agent 与办公文档生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WelliJohn/AI-Mate 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-09 3 → 2026-12-21 5（+2）
+2026-12-09 3 → 2026-12-22 6（+3）
 
 
 ---

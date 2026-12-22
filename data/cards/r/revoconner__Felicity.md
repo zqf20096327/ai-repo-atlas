@@ -1,6 +1,6 @@
 # revoconner/Felicity
 
-⭐ 35 · 推送 2026-12-03 · [GitHub](https://github.com/revoconner/Felicity) · [官网](https://felicity-app.com) · 个人维护
+⭐ 36 · 推送 2026-12-03 · [GitHub](https://github.com/revoconner/Felicity) · [官网](https://felicity-app.com) · 个人维护
 
 **Windows 离线人脸识别照片整理工具：按人物自动分组照片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "revoconner/Felicity 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-11-22 32 → 2026-12-21 35（+3）
+2026-11-23 32 → 2026-12-22 36（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # asterisk-labs/rumi
 
-⭐ 62 · C · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
+⭐ 62 · C · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/asterisk-labs/rumi) · [官网](http://asterisk.coop/rumi/) · 组织维护
 
 **面向 AI4EO 的无状态栅格存储库：按帧压缩与索引读取**
 
@@ -45,13 +45,13 @@ Rumi 是面向 AI for Earth Observation 的栅格存储库（BSD 3-Clause，Pyth
 
 ```mermaid
 xychart-beta
-    title "asterisk-labs/rumi 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21"]
+    title "asterisk-labs/rumi 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 66
-    line [13, 46, 53, 55, 56, 57, 60, 61, 62]
+    line [13, 46, 53, 55, 56, 57, 60, 61, 62, 62]
 ```
 
-2026-11-22 13 → 2026-12-21 62（+49）
+2026-11-23 13 → 2026-12-22 62（+49）
 
 
 ---

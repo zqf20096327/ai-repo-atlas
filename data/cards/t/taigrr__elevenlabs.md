@@ -1,6 +1,6 @@
 # taigrr/elevenlabs
 
-⭐ 69 · Go · 0BSD · 推送 2026-12-14 · [GitHub](https://github.com/taigrr/elevenlabs) · [官网](https://pkg.go.dev/github.com/taigrr/elevenlabs) · 个人维护
+⭐ 69 · Go · 0BSD · 推送 2026-12-21 · [GitHub](https://github.com/taigrr/elevenlabs) · [官网](https://pkg.go.dev/github.com/taigrr/elevenlabs) · 个人维护
 
 **ElevenLabs API 的非官方 Go 客户端，提供语音合成等接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "taigrr/elevenlabs 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-22 69 → 2026-12-21 69（+0）
+2026-11-23 69 → 2026-12-22 69（+0）
 
 
 ---

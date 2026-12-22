@@ -1,6 +1,6 @@
 # liangtovi-debug/CutCat
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/liangtovi-debug/CutCat) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/liangtovi-debug/CutCat) · 个人维护 · 中文 README
 
 **面向视频创作者的免费本地桌面剪辑软件，内置剪辑 Agent 与 MCP 接口**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liangtovi-debug/CutCat 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-12-17 3 → 2026-12-21 6（+3）
+2026-12-17 3 → 2026-12-22 7（+4）
 
 
 ---

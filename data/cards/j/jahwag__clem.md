@@ -45,12 +45,12 @@ clem 以 systemd + tmux 为每个 agent 建立独立 Linux 用户并持续运行
 ```mermaid
 xychart-beta
     title "jahwag/clem 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-22 31 → 2026-12-21 31（+0）
+2026-11-23 31 → 2026-12-22 31（+0）
 
 
 ---

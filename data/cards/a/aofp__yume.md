@@ -1,6 +1,6 @@
 # aofp/yume
 
-⭐ 155 · HTML · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 组织维护
+⭐ 155 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/aofp/yume) · [官网](https://aofp.github.io/yume/) · 组织维护
 
 **多 agent CLI 的桌面工作台：并排管理 Claude Code 等会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aofp/yume 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 154 --> 156
     line [155, 155]
 ```
 
-2026-11-22 155 → 2026-12-21 155（+0）
+2026-11-23 155 → 2026-12-22 155（+0）
 
 
 ---

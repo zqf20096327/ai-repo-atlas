@@ -1,6 +1,6 @@
 # OrellBuehler/kerf
 
-⭐ 19 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
 
 **给剪辑者与 AI Agent 用的非破坏性视频/音频编辑器**
 
@@ -46,13 +46,13 @@ Rust + Tauri 的跨平台桌面 NLE：时间线为 EDL 编辑清单，导出前�
 
 ```mermaid
 xychart-beta
-    title "OrellBuehler/kerf 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
+    title "OrellBuehler/kerf 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 13 --> 20
-    line [15, 14, 15, 17, 18, 19]
+    line [15, 14, 15, 17, 18, 19, 19]
 ```
 
-2026-11-22 15 → 2026-12-21 19（+4）
+2026-11-23 15 → 2026-12-22 19（+4）
 
 
 ---

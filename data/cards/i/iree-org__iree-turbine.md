@@ -1,6 +1,6 @@
 # iree-org/iree-turbine
 
-⭐ 115 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/iree-org/iree-turbine) · [官网](https://iree.dev/guides/ml-frameworks/pytorch/) · 组织维护
+⭐ 116 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/iree-org/iree-turbine) · [官网](https://iree.dev/guides/ml-frameworks/pytorch/) · 组织维护
 
 **IREE 的 PyTorch 前端：将 PyTorch 模型编译为部署产物**
 
@@ -45,12 +45,12 @@ IREE Turbine 是 IREE 编译器/运行时的 PyTorch 前端，基于 Torch Dynam
 ```mermaid
 xychart-beta
     title "iree-org/iree-turbine 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 111 --> 116
-    line [112, 113, 114, 115, 115]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 115, 116]
 ```
 
-2026-11-22 112 → 2026-12-21 115（+3）
+2026-11-23 112 → 2026-12-22 116（+4）
 
 
 ---

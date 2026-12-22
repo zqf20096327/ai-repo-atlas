@@ -39,6 +39,18 @@
 > L3: Using OpenAI GPT models, from a description of a software system or other entity diagram, generate a design diagram 
 > L11: 1. Set the `OPENAI_KEY` environment variable or pass the key into the `generate` command with the `-k` flag.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jakecyr/gpt-text-to-diagram 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-21 17 → 2026-12-22 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b6ee8130f6b0` · [字段定义](../../DATASET.md)*

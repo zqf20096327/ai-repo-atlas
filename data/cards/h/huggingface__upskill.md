@@ -1,6 +1,6 @@
 # huggingface/upskill
 
-⭐ 775 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/upskill) · 组织维护
+⭐ 776 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/huggingface/upskill) · 组织维护
 
 **为代码 agent 生成并评测 SKILL.md 技能的 CLI 工具**
 
@@ -46,12 +46,12 @@ Hugging Face 维护的 Python CLI：从任务描述或既有 agent 轨迹生成 
 ```mermaid
 xychart-beta
     title "huggingface/upskill 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 769 --> 776
-    line [770, 771, 772, 773, 775, 775]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 769 --> 777
+    line [770, 771, 772, 773, 775, 776]
 ```
 
-2026-11-22 770 → 2026-12-21 775（+5）
+2026-11-23 770 → 2026-12-22 776（+6）
 
 
 ---

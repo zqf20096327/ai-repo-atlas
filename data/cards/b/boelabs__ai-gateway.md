@@ -1,6 +1,6 @@
 # boelabs/ai-gateway
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boelabs/ai-gateway) · [官网](https://boelabs.com/ai-gateway) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/boelabs/ai-gateway) · [官网](https://boelabs.com/ai-gateway) · 组织维护
 
 **给产品团队的多供应商 AI 网关：统一 API、路由与密钥管理**
 
@@ -47,12 +47,12 @@ Boelabs 构建的开源 AI 网关，作为部署在模型供应商之前的统�
 ```mermaid
 xychart-beta
     title "boelabs/ai-gateway 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-21"]
+    x-axis ["2026-12-09", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-21 3（+0）
+2026-12-09 3 → 2026-12-22 3（+0）
 
 
 ---

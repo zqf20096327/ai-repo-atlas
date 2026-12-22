@@ -1,6 +1,6 @@
 # PraveenElango/ros2-fast-stereo
 
-⭐ 32 · C++ · 推送 2026-07-27 · [GitHub](https://github.com/PraveenElango/ros2-fast-stereo) · 个人维护
+⭐ 33 · C++ · 推送 2026-07-27 · [GitHub](https://github.com/PraveenElango/ros2-fast-stereo) · 个人维护
 
 **给机器人开发者的 ROS2 实时双目深度估计工作空间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PraveenElango/ros2-fast-stereo 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-22 32 → 2026-12-21 32（+0）
+2026-11-23 32 → 2026-12-22 33（+1）
 
 
 ---

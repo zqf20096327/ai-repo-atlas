@@ -1,6 +1,6 @@
 # ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide) · [官网](https://artyomita.github.io) · 个人维护
 
 **GTX 1080 (sm_61, 8GB) 上运行与训练 AI 模型的实测优化指南**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    title "ArtyomITA/nvidia-gtx1080-sm61-ai-full-guide 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 7, 10, 10]
 ```
 
-2026-11-26 3 → 2026-12-13 7（+4）
+2026-11-26 3 → 2026-12-22 10（+7）
 
 
 ---

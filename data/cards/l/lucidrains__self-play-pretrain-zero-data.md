@@ -45,13 +45,13 @@ lucidrains 维护的论文复现库，实现 Self-Play Pretraining with Zero Dat
 
 ```mermaid
 xychart-beta
-    title "lucidrains/self-play-pretrain-zero-data 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    title "lucidrains/self-play-pretrain-zero-data 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

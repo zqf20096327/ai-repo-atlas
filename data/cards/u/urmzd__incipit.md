@@ -1,6 +1,6 @@
 # urmzd/incipit
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/urmzd/incipit) · [官网](https://urmzd.com/projects/incipit) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **结构化简历数据转多格式文档的 CLI，附可管道化的 AI 提示词**
 
@@ -11,7 +11,7 @@ Go 编写的命令行工具：读取 JSON/Markdown 格式的简历数据，通�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

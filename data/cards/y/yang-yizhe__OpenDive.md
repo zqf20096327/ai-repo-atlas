@@ -1,6 +1,6 @@
 # yang-yizhe/OpenDive
 
-⭐ 39 · Swift · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yang-yizhe/OpenDive) · 个人维护 · 中文 README
+⭐ 61 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yang-yizhe/OpenDive) · 个人维护 · 中文 README
 
 **macOS 语音优先桌面 AI 操作器：说话即可让 AI 操控 Mac**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yang-yizhe/OpenDive 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 12 --> 41
-    line [14, 22, 23, 39]
+    title "yang-yizhe/OpenDive 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 65
+    line [14, 22, 23, 39, 61]
 ```
 
-2026-12-17 14 → 2026-12-21 39（+25）
+2026-12-17 14 → 2026-12-22 61（+47）
 
 
 ---

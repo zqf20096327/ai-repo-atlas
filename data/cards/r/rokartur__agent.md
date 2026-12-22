@@ -1,6 +1,6 @@
 # rokartur/agent
 
-⭐ 27 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
+⭐ 27 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
 
 **单二进制 Rust 编码 agent：多账号轮换与可回滚的代码助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rokartur/agent 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    title "rokartur/agent 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 10 --> 28
-    line [11, 18, 20, 23, 26, 27]
+    line [11, 18, 20, 23, 26, 27, 27]
 ```
 
-2026-12-14 11 → 2026-12-21 27（+16）
+2026-12-14 11 → 2026-12-22 27（+16）
 
 
 ---

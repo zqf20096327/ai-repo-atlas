@@ -1,6 +1,6 @@
 # jroth1111/grokbot-BYOK
 
-⭐ 17 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/jroth1111/grokbot-BYOK) · 个人维护
+⭐ 18 · TypeScript · 推送 2026-08-23 · [GitHub](https://github.com/jroth1111/grokbot-BYOK) · 个人维护
 
 **本地推理代理：用自己的 LLM API 密钥接管 Grok Bot 的推理调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jroth1111/grokbot-BYOK 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 11 --> 18
-    line [12, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 11 --> 19
+    line [12, 14, 15, 16, 17, 18]
 ```
 
-2026-11-22 12 → 2026-12-21 17（+5）
+2026-11-23 12 → 2026-12-22 18（+6）
 
 
 ---

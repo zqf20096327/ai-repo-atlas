@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 226 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 230 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **单卡 RTX PRO 6000 运行 Qwen3.8 Flash-Next 的 SGLang 推理运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jpezzulli/pennyroyal 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 220 --> 227
-    line [221, 226]
+    title "jpezzulli/pennyroyal 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 220 --> 231
+    line [221, 226, 230]
 ```
 
-2026-12-20 221 → 2026-12-21 226（+5）
+2026-12-20 221 → 2026-12-22 230（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # omarbounawarapy/CrawlViz
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/omarbounawarapy/CrawlViz) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/omarbounawarapy/CrawlViz) · 个人维护
 
 **研究型主题爬虫：链接评分+实时可视化+全程可回放**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omarbounawarapy/CrawlViz 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-05", "2026-12-20", "2026-12-22"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-05 11 → 2026-12-21 12（+1）
+2026-12-05 11 → 2026-12-22 12（+1）
 
 
 ---

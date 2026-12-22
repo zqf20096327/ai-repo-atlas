@@ -1,6 +1,6 @@
 # shiguanggougouo/Time-CharStudio
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/shiguanggougouo/Time-CharStudio) · [官网](https://registry.comfy.org/nodes/time-charstudio) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的角色参考素材工作台自定义节点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shiguanggougouo/Time-CharStudio 星数(近 10 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 5 --> 17
-    line [6, 8, 9, 10, 11, 12, 13, 15, 16, 16]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 5 --> 18
+    line [6, 8, 9, 10, 11, 12, 13, 15, 16, 17]
 ```
 
-2026-12-06 6 → 2026-12-21 16（+10）
+2026-12-06 6 → 2026-12-22 17（+11）
 
 
 ---

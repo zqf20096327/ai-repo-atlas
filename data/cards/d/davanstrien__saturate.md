@@ -1,6 +1,6 @@
 # davanstrien/saturate
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
 **对任意 OpenAI 兼容端点批量推理数据集的 Python 库**
 
@@ -45,13 +45,13 @@ saturate 提供 pump() 接口：输入数据行，指向任一 OpenAI 兼容服�
 
 ```mermaid
 xychart-beta
-    title "davanstrien/saturate 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-10", "2026-12-19", "2026-12-21"]
+    title "davanstrien/saturate 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 57 --> 63
-    line [58, 59, 60, 61, 62]
+    line [58, 59, 60, 61, 62, 62]
 ```
 
-2026-11-22 58 → 2026-12-21 62（+4）
+2026-11-23 58 → 2026-12-22 62（+4）
 
 
 ---

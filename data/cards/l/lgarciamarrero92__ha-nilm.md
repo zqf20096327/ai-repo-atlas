@@ -1,6 +1,6 @@
 # lgarciamarrero92/ha-nilm
 
-⭐ 79 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/lgarciamarrero92/ha-nilm) · [官网](https://ha-nilm.bigwicho.com/) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lgarciamarrero92/ha-nilm) · [官网](https://ha-nilm.bigwicho.com/) · 个人维护
 
 **Home Assistant 本地 NILM：从总电表推测各电器活动与能耗**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lgarciamarrero92/ha-nilm 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 73 --> 80
-    line [74, 76, 77, 78, 79]
+    title "lgarciamarrero92/ha-nilm 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 73 --> 81
+    line [74, 76, 77, 78, 79, 80]
 ```
 
-2026-11-22 74 → 2026-12-21 79（+5）
+2026-11-23 74 → 2026-12-22 80（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # subbusainath/ouncemcp
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/subbusainath/ouncemcp) · [官网](https://subbusainath.github.io/ouncemcp/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/subbusainath/ouncemcp) · [官网](https://subbusainath.github.io/ouncemcp/) · 个人维护
 
 **给开发者构建对 agent 友好的 MCP 服务器/客户端的 Python 框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "subbusainath/ouncemcp 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 3（+0）
 
 
 ---

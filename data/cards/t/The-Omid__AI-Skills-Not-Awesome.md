@@ -1,6 +1,6 @@
 # The-Omid/AI-Skills-Not-Awesome
 
-⭐ 49 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/The-Omid/AI-Skills-Not-Awesome) · 个人维护
+⭐ 49 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/The-Omid/AI-Skills-Not-Awesome) · 个人维护
 
 **面向 LLM 助手的 16 个系统提示词技能集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "The-Omid/AI-Skills-Not-Awesome 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-30", "2026-12-22"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-30 49 → 2026-12-21 49（+0）
+2026-11-30 49 → 2026-12-22 49（+0）
 
 
 ---

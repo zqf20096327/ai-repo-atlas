@@ -1,6 +1,6 @@
 # NX-AI/KronLSTM
 
-⭐ 66 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NX-AI/KronLSTM) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NX-AI/KronLSTM) · 组织维护
 
 **KronLSTM：线性注意力模型与 Triton 内核，服务长上下文建模**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NX-AI/KronLSTM 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-11-22 65 → 2026-12-21 66（+1）
+2026-11-23 65 → 2026-12-22 66（+1）
 
 
 ---

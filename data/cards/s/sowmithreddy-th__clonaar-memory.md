@@ -1,6 +1,6 @@
 # sowmithreddy-th/clonaar-memory
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/sowmithreddy-th/clonaar-memory) · [官网](https://sowmithreddy-th.github.io/clonaar-memory/) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sowmithreddy-th/clonaar-memory) · [官网](https://sowmithreddy-th.github.io/clonaar-memory/) · 个人维护
 
 **为 AI 记忆提供逐条隐私分级过滤：shared/private/never_store**
 
@@ -40,6 +40,18 @@
 > L3:  A privacy filter for AI memory. Before a fact about a person is saved, it's placed <code>shared</code>, <code>priva
 > L20: all. It sits in front of any memory store: LangGraph, Mem0 or your own database.
 > L80: - **Already using LangGraph?** Put the filter in front of its store in about 10 lines
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sowmithreddy-th/clonaar-memory 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

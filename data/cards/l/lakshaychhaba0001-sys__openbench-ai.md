@@ -1,6 +1,6 @@
 # lakshaychhaba0001-sys/openbench-ai
 
-⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lakshaychhaba0001-sys/openbench-ai) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lakshaychhaba0001-sys/openbench-ai) · 个人维护
 
 **面向开发者的 Python LLM 基准评测工具，带统计显著性检验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lakshaychhaba0001-sys/openbench-ai 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-05 3 → 2026-12-21 5（+2）
+2026-12-05 3 → 2026-12-22 6（+3）
 
 
 ---

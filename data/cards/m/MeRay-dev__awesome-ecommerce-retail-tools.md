@@ -1,6 +1,6 @@
 # MeRay-dev/awesome-ecommerce-retail-tools
 
-⭐ 27 · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/MeRay-dev/awesome-ecommerce-retail-tools) · [官网](https://github.com/ray-lee-coder/awesome-ecommerce-retail-tools) · 个人维护 · 中文 README
+⭐ 28 · NOASSERTION · 推送 2026-06-09 · [GitHub](https://github.com/MeRay-dev/awesome-ecommerce-retail-tools) · [官网](https://github.com/ray-lee-coder/awesome-ecommerce-retail-tools) · 个人维护 · 中文 README
 
 **国内电商/零售开源小工具与 Workflow 配方策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MeRay-dev/awesome-ecommerce-retail-tools 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 21 --> 29
+    line [22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-22 22 → 2026-12-21 27（+5）
+2026-11-23 22 → 2026-12-22 28（+6）
 
 
 ---

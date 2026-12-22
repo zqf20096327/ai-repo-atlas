@@ -1,6 +1,6 @@
 # bide-ai/bide
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/bide-ai/bide) · [官网](https://bide-ai.com) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/bide-ai/bide) · [官网](https://bide-ai.com) · 组织维护
 
 **给金融等高风险场景的 Go 开发者构建可审计的持久化 AI Agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bide-ai/bide 星数(近 6 点)"
-    x-axis ["2026-10-25", "2026-10-26", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-21"]
+    title "bide-ai/bide 星数(近 5 点)"
+    x-axis ["2026-10-26", "2026-11-06", "2026-11-08", "2026-12-04", "2026-12-22"]
     y-axis "stars" 5 --> 11
-    line [6, 7, 6, 8, 10, 10]
+    line [7, 6, 8, 10, 10]
 ```
 
-2026-10-25 6 → 2026-12-21 10（+4）
+2026-10-26 7 → 2026-12-22 10（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # alanhuangyoo/OpenJev
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/alanhuangyoo/OpenJev) · 组织维护 · 中文 README
+⭐ 77 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/alanhuangyoo/OpenJev) · 组织维护 · 中文 README
 
 **开源本地决策模型：为浏览器 agent 输出校准概率**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alanhuangyoo/OpenJev 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 72 --> 77
-    line [73, 74, 75, 76, 76]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 72 --> 78
+    line [73, 74, 75, 76, 77]
 ```
 
-2026-11-22 73 → 2026-12-21 76（+3）
+2026-11-23 73 → 2026-12-22 77（+4）
 
 
 ---

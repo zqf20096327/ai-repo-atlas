@@ -1,6 +1,6 @@
 # AliceArchiveX/CausalElastic-750B
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护 · 中文 README
+⭐ 42 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护 · 中文 README
 
 **在消费级 Windows PC 上直接运行 748B DeepSeek 官方权重的本地推理引擎**
 
@@ -39,6 +39,18 @@
 
 > L5: **Run the official `DeepSeek-V4.1-Flash-1214` (748B / `475.26 GiB`) checkpoint directly on Windows consumer PCs from
 > L11: - **Full inference features & hardware scaling**: Full 40-layer routing, native thinking-effort control (`20 / 50 /
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AliceArchiveX/CausalElastic-750B 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 7 --> 45
+    line [10, 42]
+```
+
+2026-12-21 10 → 2026-12-22 42（+32）
 
 
 ---

@@ -1,6 +1,6 @@
 # vcaesar/codg
 
-⭐ 47 · Go · 推送 2026-11-26 · [GitHub](https://github.com/vcaesar/codg) · [官网](https://atomai.cc) · 个人维护 · 中文 README
+⭐ 48 · Go · 推送 2026-11-26 · [GitHub](https://github.com/vcaesar/codg) · [官网](https://atomai.cc) · 个人维护 · 中文 README
 
 **终端 AI agent 编排 CLI：多 provider 接入、异步并发多代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vcaesar/codg 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-22 46 → 2026-12-21 47（+1）
+2026-11-23 46 → 2026-12-22 48（+2）
 
 
 ---

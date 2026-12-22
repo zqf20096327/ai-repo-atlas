@@ -1,6 +1,6 @@
 # microsoft/working-with-ai
 
-⭐ 52 · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/microsoft/working-with-ai) · [官网](https://arxiv.org/abs/2507.07935) · 组织维护
+⭐ 53 · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/microsoft/working-with-ai) · [官网](https://arxiv.org/abs/2507.07935) · 组织维护
 
 **NeurIPS 论文数据：生成式 AI 对各职业适用度的度量结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/working-with-ai 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 45 --> 53
-    line [46, 47, 48, 49, 50, 52, 52]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 45 --> 54
+    line [46, 47, 48, 49, 50, 52, 53]
 ```
 
-2026-11-22 46 → 2026-12-21 52（+6）
+2026-11-23 46 → 2026-12-22 53（+7）
 
 
 ---

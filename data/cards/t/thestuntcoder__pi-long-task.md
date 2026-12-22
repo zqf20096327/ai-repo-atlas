@@ -1,6 +1,6 @@
 # thestuntcoder/pi-long-task
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thestuntcoder/pi-long-task) · [官网](https://www.npmjs.com/package/pi-long-task) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thestuntcoder/pi-long-task) · [官网](https://www.npmjs.com/package/pi-long-task) · 个人维护
 
 **Pi 编码 agent 的长任务编排扩展：拆分 TODO 并分派子会话执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thestuntcoder/pi-long-task 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-16", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-16 10 → 2026-12-21 10（+0）
+2026-12-16 10 → 2026-12-22 11（+1）
 
 
 ---

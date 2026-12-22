@@ -1,6 +1,6 @@
 # cypress-io/ai-toolkit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cypress-io/ai-toolkit) · [官网](https://www.cypress.io) · 组织维护
 
 **为 AI 编码工具提供 Cypress 专属技能与上下文的工具包**
 
@@ -46,12 +46,12 @@ Cypress 团队发布的开源 AI 技能集合：提供 6 个 SKILL.md 技能（�
 ```mermaid
 xychart-beta
     title "cypress-io/ai-toolkit 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-22 49 → 2026-12-21 50（+1）
+2026-11-23 49 → 2026-12-22 50（+1）
 
 
 ---

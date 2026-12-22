@@ -1,6 +1,6 @@
 # KelaoHu/dsh-lowtide
 
-⭐ 176 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
+⭐ 175 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KelaoHu/dsh-lowtide) · 个人维护 · 中文 README
 
 **给 dsh 用户做离峰定时批量执行任务并生成报告的插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness (dsh) 的插件：用户随时把任务放入队列，经人工
 ```mermaid
 xychart-beta
     title "KelaoHu/dsh-lowtide 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 175 --> 184
-    line [182, 183, 182, 181, 178, 176, 176]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 174 --> 184
+    line [182, 183, 182, 181, 178, 176, 175]
 ```
 
-2026-11-22 182 → 2026-12-21 176（-6）
+2026-11-23 182 → 2026-12-22 175（-7）
 
 
 ---

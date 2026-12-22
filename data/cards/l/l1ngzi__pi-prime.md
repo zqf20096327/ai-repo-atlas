@@ -1,6 +1,6 @@
 # l1ngzi/pi-prime
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/l1ngzi/pi-prime) · 个人维护 · 中文 README
 
 **Pi 编码代理的核心 harness 强化扩展：更低成本、更快执行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "l1ngzi/pi-prime 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-15", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    title "l1ngzi/pi-prime 星数(近 5 点)"
+    x-axis ["2026-12-04", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 6, 7, 8]
 ```
 
-2026-12-04 3 → 2026-12-21 7（+4）
+2026-12-04 3 → 2026-12-22 8（+5）
 
 
 ---

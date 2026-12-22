@@ -1,6 +1,6 @@
 # carolinacherry/local-ai
 
-⭐ 25 · Swift · MIT · 推送 2026-03-14 · [GitHub](https://github.com/carolinacherry/local-ai) · 个人维护
+⭐ 26 · Swift · MIT · 推送 2026-03-14 · [GitHub](https://github.com/carolinacherry/local-ai) · 个人维护
 
 **在 iPhone 上离线运行 Qwen3.5 对话的应用，零云端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "carolinacherry/local-ai 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 26（+1）
 
 
 ---

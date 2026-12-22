@@ -1,6 +1,6 @@
 # fenandoDesu/aikomate
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fenandoDesu/aikomate) · [官网](https://aikomate.com/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/fenandoDesu/aikomate) · [官网](https://aikomate.com/) · 个人维护
 
 **本地运行 AI 桌面伴侣：导入 VRM 角色对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fenandoDesu/aikomate 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 4（+1）
 
 
 ---

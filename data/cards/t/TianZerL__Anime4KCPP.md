@@ -1,10 +1,10 @@
 # TianZerL/Anime4KCPP
 
-⭐ 2,055 · C++ · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
+⭐ 2,055 · C++ · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
 
-**高性能动漫图像/视频超分辨率放大工具**
+**动画图像/视频超分辨率放大工具，基于 CNN 算法**
 
-基于 CNN 算法的动漫画面超分辨率工具，支持图像与视频放大，提供 CLI、Qt GUI、WebAssembly 浏览器版（Playground）以及 AviSynth/VapourSynth/DirectShow 滤镜等多种使用形态。核心支持 OpenCL/CUDA GPU 加速与 SSE/AVX/NEON 等 SIMD 指令集加速，通过 CMake 从源码构建，可编译为 Python/C 绑定。视频模块依赖 FFmpeg 库且采用 GPLv3 许可，其余模块为 MIT 许可。
+基于 CNN 算法的动画超分辨率工具，目标为简洁与效率。提供 CLI、GUI（Qt）、视频模块（FFmpeg 库）等多种构建形态，并可作为 AviSynth/VapourSynth 滤镜、DirectShow 滤镜（仅 Windows）及 Python/C 绑定构建；核心支持 OpenCL 与 CUDA 加速，可通过 WASM 在浏览器运行（Playground）。全部从源码以 CMake 构建，支持 x86/ARM/RISC-V 等多种 SIMD 指令集自动检测。视频模块采用 GPLv3，其余模块 MIT。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- CNN 算法的图像与视频动漫放大
-- 支持 OpenCL 与 CUDA GPU 加速及多平台 SIMD 指令集（SSE/AVX/NEON/RVV 等）
-- 多形态发布：CLI、Qt GUI、WASM 浏览器版、AviSynth/VapourSynth/DirectShow 滤镜、Python/C 绑定
-- 支持 Windows/Linux/macOS/Termux/WASM 多平台构建
+- CNN 算法的图像/视频动画超分辨率
+- OpenCL 与 CUDA GPU 加速构建选项
+- 多形态输出：CLI/GUI/视频模块/AviSynth/VapourSynth/DirectShow 滤镜/Python 绑定
+- 浏览器 WebAssembly Playground 在线放大图像
 
 ## 适用场景
 
-- 放大动漫风格图片提升清晰度
-- 处理动漫视频的分辨率转换
-- 在浏览器中通过 WebAssembly 直接放大图片
-- 嵌入视频处理流程（AviSynth/VapourSynth 滤镜）
+- 放大动画图片和视频
+- 在播放器中通过 AviSynth/VapourSynth/DirectShow 滤镜实时放大
+- 在浏览器里快速放大单张图片
 
 ## 场景标签
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "TianZerL/Anime4KCPP 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    title "TianZerL/Anime4KCPP 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 2045 --> 2056
-    line [2047, 2046, 2047, 2049, 2050, 2049, 2051, 2052, 2053, 2054, 2055, 2055]
+    line [2046, 2047, 2049, 2050, 2049, 2051, 2052, 2053, 2054, 2055, 2055]
 ```
 
-2026-11-22 2,047 → 2026-12-21 2,055（+8）
+2026-11-23 2,046 → 2026-12-22 2,055（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b1b8018e3e61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `29956f31bf1a` · [字段定义](../../DATASET.md)*

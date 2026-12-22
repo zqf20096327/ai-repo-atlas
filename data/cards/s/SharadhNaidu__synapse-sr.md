@@ -1,6 +1,6 @@
 # SharadhNaidu/synapse-sr
 
-⭐ 18 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/SharadhNaidu/synapse-sr) · [官网](https://sharadhnaidu.github.io/synapse-sr/) · 个人维护
+⭐ 19 · Python · CC0-1.0 · 推送 2026-12-16 · [GitHub](https://github.com/SharadhNaidu/synapse-sr) · [官网](https://sharadhnaidu.github.io/synapse-sr/) · 个人维护
 
 **Sentinel-2 卫星影像 10m→2m 超分辨率工具，附像素级信任图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SharadhNaidu/synapse-sr 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 14 --> 19
-    line [15, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 18, 19]
 ```
 
-2026-11-22 15 → 2026-12-21 18（+3）
+2026-11-23 15 → 2026-12-22 19（+4）
 
 
 ---

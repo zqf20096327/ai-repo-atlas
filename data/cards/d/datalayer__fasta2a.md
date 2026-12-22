@@ -1,6 +1,6 @@
 # datalayer/fasta2a
 
-⭐ 230 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/datalayer/fasta2a) · 组织维护
+⭐ 231 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/datalayer/fasta2a) · 组织维护
 
 **将任意 AI Agent 封装为 A2A 协议服务器的 Python 库**
 
@@ -44,13 +44,13 @@ Python 实现的 A2A 协议框架，与具体 agent 框架无关：基于 Starle
 
 ```mermaid
 xychart-beta
-    title "datalayer/fasta2a 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-10", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 225 --> 231
-    line [226, 227, 228, 229, 230, 230]
+    title "datalayer/fasta2a 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-10", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 226 --> 232
+    line [227, 228, 229, 230, 231]
 ```
 
-2026-11-22 226 → 2026-12-21 230（+4）
+2026-11-23 227 → 2026-12-22 231（+4）
 
 
 ---

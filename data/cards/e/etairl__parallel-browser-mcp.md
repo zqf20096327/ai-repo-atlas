@@ -1,6 +1,6 @@
 # etairl/parallel-browser-mcp
 
-⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/etairl/parallel-browser-mcp) · 个人维护
+⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/etairl/parallel-browser-mcp) · 个人维护
 
 **供 AI agent 并行多会话浏览器自动化的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "etairl/parallel-browser-mcp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-22 41 → 2026-12-21 41（+0）
+2026-11-23 41 → 2026-12-22 42（+1）
 
 
 ---

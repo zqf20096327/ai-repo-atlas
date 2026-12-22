@@ -1,6 +1,6 @@
 # chandewardnyanesh/kronos-nse-terminal
 
-⭐ 14 · Python · 推送 2026-05-31 · [GitHub](https://github.com/chandewardnyanesh/kronos-nse-terminal) · 个人维护
+⭐ 15 · Python · 推送 2026-05-31 · [GitHub](https://github.com/chandewardnyanesh/kronos-nse-terminal) · 个人维护
 
 **在 NSE/BSE 实时数据上运行 Kronos 模型做 K 线预测的 Python 交易终端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chandewardnyanesh/kronos-nse-terminal 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-22 12 → 2026-12-21 14（+2）
+2026-11-23 12 → 2026-12-22 15（+3）
 
 
 ---

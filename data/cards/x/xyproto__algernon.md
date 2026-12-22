@@ -1,10 +1,10 @@
 # xyproto/algernon
 
-⭐ 3,031 · JavaScript · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
+⭐ 3,032 · JavaScript · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/xyproto/algernon) · [官网](https://algernon.roboticoverlords.org) · 个人维护
 
-**给开发者的单文件 Web 服务器：零配置支持 Lua/Markdown/React 等多栈**
+**给开发者的单二进制 Go Web 服务器，内置 Lua 与多数据库**
 
-以单个可执行文件分发的纯 Go Web 服务器：内置 HTTP/2 与 HTTP/3(QUIC)、Lua/Teal 脚本处理、Markdown/Pongo2/Amber/Sass/JSX/TypeScript 渲染、npm-less React 19 打包（esbuild），以及 BoltDB（内置）/Redis/PostgreSQL/SQLite/MariaDB/MySQL/MSSQL 数据后端。带用户权限系统、限流、插件（JSON-RPC）、自动刷新预览与 REPL。可经 go install、系统包管理器、预编译发布或 Docker 镜像（<17MB）获取；auto-refresh 仅限 Linux/macOS。
+以单个可执行文件分发的纯 Go Web 服务器：默认 HTTPS+HTTP/2，可开 QUIC（HTTP/3），页面可用 Markdown、Pongo2、Amber、JSX/TSX、Teal/Lua 编写，内置 esbuild 转译 JSX/TSX 而无需 npm；数据后端可选 BoltDB（内置）、Redis、Valkey、PostgreSQL、SQLite、MariaDB/MySQL、MSSQL。带用户权限系统、限流、插件（JSON-RPC）、自动刷新预览与交互式 REPL。无需配置即可启动，安装方式覆盖 Homebrew、pacman、go install 与 Docker。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 单可执行文件，无外部依赖，支持 Linux/macOS/64-bit Windows 与 Raspberry Pi 等平台
-- 内置 index.prompt 文件机制：指定 content-type 与 Ollama 模型生成内容
-- 支持 HTTP/2、HTTP/3(QUIC)、IPv6、限流、插件与多线程缓存
-- 支持 BoltDB 内置数据库，无 Redis 时自动回退
+- 单文件自包含可执行文件，无外部依赖（纯 Go）
+- 内置 Lua 解释器，index.lua 可作为 HTTP handler
+- 支持 BoltDB/Redis/Valkey/PostgreSQL/SQLite/MariaDB/MySQL/MSSQL 多后端
+- 支持 index.prompt 文件调用 Ollama 模型生成内容
 
 ## 适用场景
 
-- 用 Lua/Teal 编写服务端逻辑的轻量网站
-- 本地预览 Markdown、React JSX/TSX 页面并自动刷新
-- 无需先部署数据库主机即可启动的应用（内置 Bolt）
-- 通过 index.prompt 让网页调用本地 LLM 生成内容
+- 零配置本地起一个支持 Lua 脚本的 Web 服务
+- 用 Markdown/Sass 快速预览和开发静态页面
+- 在树莓派等小平台上部署单二进制 Web 服务器
+- 通过 index.prompt 在页面中调用本地 LLM 生成内容
 
 ## 场景标签
 
- · 领域:Web 基础设施/服务器
+ · 领域:Web 服务器/开发工具
 
 ## 证据(README 行号)
 
 > L9: Web server with built-in support for HTTP/2, HTTP/3 (QUIC), Lua, Teal, Markdown, Pongo2, HyperApp, Amber, Sass(SCSS)
 > L73:  * index.prompt is a content-type, an Ollama model, a blank line and a prompt, for generating content with LLMs.
-> L91: * The server can be configured by command line flags or with a lua script, but no configuration should be needed fo
+> L122: * No external dependencies, only pure Go.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xyproto/algernon 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 3026 --> 3032
-    line [3028, 3027, 3028, 3029, 3030, 3029, 3031, 3031]
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 3026 --> 3033
+    line [3028, 3027, 3028, 3029, 3030, 3029, 3031, 3032]
 ```
 
-2026-11-22 3,028 → 2026-12-21 3,031（+3）
+2026-11-23 3,028 → 2026-12-22 3,032（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `3d8ab9a3fbc3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `662d16f309f0` · [字段定义](../../DATASET.md)*

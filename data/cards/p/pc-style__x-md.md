@@ -1,6 +1,6 @@
 # pc-style/x-md
 
-⭐ 205 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pc-style/x-md) · [官网](https://mdfromx.com) · 个人维护
+⭐ 206 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pc-style/x-md) · [官网](https://mdfromx.com) · 个人维护
 
 **把公开 X 内容转为 Markdown/JSON 供 agent 读取的 API 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pc-style/x-md 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-22"]
     y-axis "stars" 203 --> 207
-    line [204, 205, 206, 205, 205]
+    line [204, 205, 206, 205, 206]
 ```
 
-2026-11-22 204 → 2026-12-21 205（+1）
+2026-11-23 204 → 2026-12-22 206（+2）
 
 
 ---

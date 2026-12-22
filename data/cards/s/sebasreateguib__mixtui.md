@@ -1,6 +1,6 @@
 # sebasreateguib/mixtui
 
-⭐ 11 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sebasreateguib/mixtui) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/sebasreateguib/mixtui) · 个人维护
 
 **macOS 终端音乐播放器：管理 Apple Music/YouTube/电台并带 AI DJ 选歌**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sebasreateguib/mixtui 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-20 11 → 2026-12-21 11（+0）
+2026-12-20 11 → 2026-12-22 12（+1）
 
 
 ---

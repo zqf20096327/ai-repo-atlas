@@ -1,6 +1,6 @@
 # tgel0/crssnt
 
-⭐ 97 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tgel0/crssnt) · [官网](https://crssnt.com) · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tgel0/crssnt) · [官网](https://crssnt.com) · 个人维护
 
 **把 RSS/Atom 订阅源转为 LLM 友好 Markdown/JSON 的 API 服务**
 
@@ -46,12 +46,12 @@ crssnt 提供托管 API，将 RSS/Atom 订阅源转换为面向语言模型的 M
 ```mermaid
 xychart-beta
     title "tgel0/crssnt 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 96 --> 98
     line [97, 97]
 ```
 
-2026-11-22 97 → 2026-12-21 97（+0）
+2026-11-23 97 → 2026-12-22 97（+0）
 
 
 ---

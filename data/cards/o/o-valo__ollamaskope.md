@@ -42,6 +42,18 @@
 > L11: onto another endpoint. Pure Python 3 (standard library), no Flask, no
 > L14: The tool does not run inference and therefore does not belong on an inference
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "o-valo/ollamaskope 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `66e47c0804de` · [字段定义](../../DATASET.md)*

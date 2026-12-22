@@ -1,6 +1,6 @@
 # freed-dev-llc/turing-rk1-cluster
 
-⭐ 12 · Shell · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/freed-dev-llc/turing-rk1-cluster) · [官网](https://github.com/freed-dev-llc/turing-rk1-cluster) · 组织维护
+⭐ 12 · Shell · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/freed-dev-llc/turing-rk1-cluster) · [官网](https://github.com/freed-dev-llc/turing-rk1-cluster) · 组织维护
 
 **Turing RK1 四节点裸机 Kubernetes 集群的部署与运维配置库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "freed-dev-llc/turing-rk1-cluster 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

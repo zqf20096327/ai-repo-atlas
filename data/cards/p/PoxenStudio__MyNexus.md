@@ -1,6 +1,6 @@
 # PoxenStudio/MyNexus
 
-⭐ 24 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PoxenStudio/MyNexus) · [官网](https://mybooks.top) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PoxenStudio/MyNexus) · [官网](https://mybooks.top) · 组织维护 · 中文 README
 
 **私有部署的电子书 RAG 知识库：检索、问答、摘要与思维导图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PoxenStudio/MyNexus 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 25
-    line [10, 18, 22, 23, 24]
+    title "PoxenStudio/MyNexus 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 26
+    line [10, 18, 22, 23, 24, 25]
 ```
 
-2026-12-16 10 → 2026-12-21 24（+14）
+2026-12-16 10 → 2026-12-22 25（+15）
 
 
 ---

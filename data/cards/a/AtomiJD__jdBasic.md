@@ -1,6 +1,6 @@
 # AtomiJD/jdBasic
 
-⭐ 20 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
 
 **支持运行中热改与 AI agent 协作编程的 BASIC 解释器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AtomiJD/jdBasic 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 20（+1）
+2026-11-23 19 → 2026-12-22 20（+1）
 
 
 ---

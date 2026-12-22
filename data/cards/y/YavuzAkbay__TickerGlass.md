@@ -1,6 +1,6 @@
 # YavuzAkbay/TickerGlass
 
-⭐ 65 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
+⭐ 66 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/YavuzAkbay/TickerGlass) · [官网](https://github.com/YavuzAkbay/TickerGlass/releases/latest) · 个人维护
 
 **自托管股票图表、筛选、回测与持仓追踪工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YavuzAkbay/TickerGlass 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 59 --> 66
-    line [60, 61, 62, 63, 64, 65]
+    title "YavuzAkbay/TickerGlass 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 59 --> 67
+    line [60, 61, 62, 63, 64, 65, 66]
 ```
 
-2026-12-13 60 → 2026-12-21 65（+5）
+2026-12-13 60 → 2026-12-22 66（+6）
 
 
 ---

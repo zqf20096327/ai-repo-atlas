@@ -1,6 +1,6 @@
 # axisvela/praxo-core-typescript
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/axisvela/praxo-core-typescript) · [官网](https://axisvela.github.io/praxo-core/languages/typescript/) · 组织维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axisvela/praxo-core-typescript) · [官网](https://axisvela.github.io/praxo-core/languages/typescript/) · 组织维护
 
 **面向开发者的无依赖 TypeScript AI agent 框架**
 
@@ -45,13 +45,13 @@ PRAXO-CORE 的 TypeScript 实现，是一个零运行时依赖、用于构建工
 
 ```mermaid
 xychart-beta
-    title "axisvela/praxo-core-typescript 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-21"]
+    title "axisvela/praxo-core-typescript 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-23 3 → 2026-12-21 5（+2）
+2026-11-23 3 → 2026-12-22 5（+2）
 
 
 ---

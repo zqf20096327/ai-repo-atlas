@@ -1,6 +1,6 @@
 # Passion4ever/SiamProm
 
-⭐ 30 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/Passion4ever/SiamProm) · [官网](https://doi.org/10.1093/bib/bbae193) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Passion4ever/SiamProm) · [官网](https://doi.org/10.1093/bib/bbae193) · 组织维护
 
 **用孪生网络对比学习识别蓝藻启动子的深度学习模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Passion4ever/SiamProm 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

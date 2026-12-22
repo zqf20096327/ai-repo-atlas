@@ -1,6 +1,6 @@
 # udecode/ustack
 
-⭐ 1,167 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/udecode/ustack) · 组织维护
+⭐ 1,167 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/udecode/ustack) · 组织维护
 
 **面向 agent 的共享技能库：审计、视频转写与 pstack 同步**
 
@@ -45,12 +45,12 @@ udecode 维护的共享 agent 技能集合，覆盖 pstack 插件未包含的能
 ```mermaid
 xychart-beta
     title "udecode/ustack 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-18", "2026-12-22"]
     y-axis "stars" 1164 --> 1168
     line [1165, 1166, 1167, 1167]
 ```
 
-2026-11-28 1,165 → 2026-12-21 1,167（+2）
+2026-11-28 1,165 → 2026-12-22 1,167（+2）
 
 
 ---

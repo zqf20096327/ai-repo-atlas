@@ -1,6 +1,6 @@
 # stefanoamorelli/estonia-ai-kit
 
-⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/stefanoamorelli/estonia-ai-kit) · [官网](https://github.com/stefanoamorelli/estonia-ai-kit) · 个人维护
+⭐ 82 · TypeScript · AGPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/stefanoamorelli/estonia-ai-kit) · [官网](https://github.com/stefanoamorelli/estonia-ai-kit) · 个人维护
 
 **连接 AI 应用与爱沙尼亚政务/银行服务的 MCP 与 CLI 工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stefanoamorelli/estonia-ai-kit 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    line [82, 83, 82]
 ```
 
-2026-11-22 82 → 2026-12-21 83（+1）
+2026-11-23 82 → 2026-12-22 82（+0）
 
 
 ---

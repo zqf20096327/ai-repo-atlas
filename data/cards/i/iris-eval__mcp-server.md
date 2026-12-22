@@ -1,6 +1,6 @@
 # iris-eval/mcp-server
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/iris-eval/mcp-server) · [官网](https://iris-eval.com) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iris-eval/mcp-server) · [官网](https://iris-eval.com) · 组织维护
 
 **给 agent 输出打质量/安全/成本分的本地评估 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iris-eval/mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-22"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 13（+3）
+2026-11-23 10 → 2026-12-22 13（+3）
 
 
 ---

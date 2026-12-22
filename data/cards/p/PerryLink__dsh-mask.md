@@ -1,6 +1,6 @@
 # PerryLink/dsh-mask
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
 
 **为 DSH 智能体会话提供 PII 脱敏的中间件插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-mask 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-21"]
+    title "PerryLink/dsh-mask 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-21", "2026-12-22"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22]
+    line [19, 20, 21, 22, 22]
 ```
 
-2026-11-22 19 → 2026-12-21 22（+3）
+2026-11-23 19 → 2026-12-22 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # kks0488/vibe-claude
 
-⭐ 29 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/kks0488/vibe-claude) · [官网](http://aionda.blog) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kks0488/vibe-claude) · [官网](http://aionda.blog) · 个人维护
 
 **为不读代码的 AI 使用者核验 Claude Code 工作结果的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kks0488/vibe-claude 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 29（+0）
 
 
 ---

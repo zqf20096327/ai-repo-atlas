@@ -1,6 +1,6 @@
 # LrGenius/LrGeniusAI
 
-⭐ 69 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
+⭐ 72 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
 
 **面向摄影师的 Lightroom Classic AI 插件：打标/修图/语义搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LrGenius/LrGeniusAI 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 63 --> 70
-    line [64, 65, 66, 67, 68, 69, 69]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 63 --> 73
+    line [64, 65, 66, 67, 68, 69, 72]
 ```
 
-2026-11-22 64 → 2026-12-21 69（+5）
+2026-11-23 64 → 2026-12-22 72（+8）
 
 
 ---

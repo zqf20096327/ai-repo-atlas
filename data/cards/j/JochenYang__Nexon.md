@@ -1,6 +1,6 @@
 # JochenYang/Nexon
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JochenYang/Nexon) · 个人维护 · 中文 README
 
 **给开发者的本地优先 agent 工作台：小内核+模型自管上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JochenYang/Nexon 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "JochenYang/Nexon 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-20 3 → 2026-12-21 4（+1）
+2026-12-20 3 → 2026-12-22 4（+1）
 
 
 ---

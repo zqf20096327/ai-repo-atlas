@@ -46,13 +46,13 @@ Ruskel 从 Rust crate 中提取语法正确的公共 API 骨架：保留文档�
 
 ```mermaid
 xychart-beta
-    title "cortesi/ruskel 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "cortesi/ruskel 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-22 30 → 2026-12-21 31（+1）
+2026-11-23 30 → 2026-12-22 31（+1）
 
 
 ---

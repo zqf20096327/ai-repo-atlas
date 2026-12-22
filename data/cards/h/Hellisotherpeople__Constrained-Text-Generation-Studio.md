@@ -41,6 +41,18 @@
 > L15: At each generation step, a language model samples from a probability distribution over its entire vocabulary. **CTG
 > L38: CTGS supports any causal language model available on HuggingFace, with support for 32-bit, 16-bit, and 8-bit precis
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hellisotherpeople/Constrained-Text-Generation-Studio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 217 --> 219
+    line [218, 218]
+```
+
+2026-12-21 218 → 2026-12-22 218（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a86dfb6aae1a` · [字段定义](../../DATASET.md)*

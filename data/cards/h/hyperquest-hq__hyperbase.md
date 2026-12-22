@@ -45,12 +45,12 @@ Python 编写的基础库，用于构建和处理语义超图（Semantic Hypergr
 ```mermaid
 xychart-beta
     title "hyperquest-hq/hyperbase 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 651 --> 653
     line [652, 652]
 ```
 
-2026-11-22 652 → 2026-12-21 652（+0）
+2026-11-23 652 → 2026-12-22 652（+0）
 
 
 ---

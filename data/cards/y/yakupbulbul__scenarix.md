@@ -1,6 +1,6 @@
 # yakupbulbul/scenarix
 
-⭐ 21 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/yakupbulbul/scenarix) · [官网](https://scenarix.online) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/yakupbulbul/scenarix) · [官网](https://scenarix.online) · 个人维护
 
 **端到端生成短剧系列的工作室：剧本/图像/配音/字幕/配乐导出竖屏视频**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yakupbulbul/scenarix 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 18 --> 22
-    line [20, 19, 20, 21]
+    title "yakupbulbul/scenarix 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-14", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 18 --> 23
+    line [20, 19, 20, 21, 22]
 ```
 
-2026-11-22 20 → 2026-12-21 21（+1）
+2026-11-23 20 → 2026-12-22 22（+2）
 
 
 ---

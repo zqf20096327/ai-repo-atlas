@@ -1,6 +1,6 @@
 # tatopenn-cell/Dense-Armor
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/tatopenn-cell/Dense-Armor) · [官网](https://tatopenn-cell.github.io/Dense-Armor/) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/tatopenn-cell/Dense-Armor) · [官网](https://tatopenn-cell.github.io/Dense-Armor/) · 个人维护
 
 **给流式数据开发者的在线学习/信号防护原语库**
 
@@ -46,12 +46,12 @@ Python 工具库，提供三层原语：在线学习（逐样本 learn_one/score
 ```mermaid
 xychart-beta
     title "tatopenn-cell/Dense-Armor 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

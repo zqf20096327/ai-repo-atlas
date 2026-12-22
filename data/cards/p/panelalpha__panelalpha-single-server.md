@@ -1,6 +1,6 @@
 # panelalpha/panelalpha-single-server
 
-⭐ 9 · PHP · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/panelalpha/panelalpha-single-server) · [官网](https://www.panelalpha.com/documentation/single-server-edition/) · 组织维护
+⭐ 9 · PHP · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/panelalpha/panelalpha-single-server) · [官网](https://www.panelalpha.com/documentation/single-server-edition/) · 组织维护
 
 **自托管 VPS 的网站托管面板：WordPress、Git 部署、域名、备份与暂存**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "panelalpha/panelalpha-single-server 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-17", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 4 --> 10
     line [5, 6, 8, 9, 9]
 ```
 
-2026-11-22 5 → 2026-12-21 9（+4）
+2026-11-23 5 → 2026-12-22 9（+4）
 
 
 ---

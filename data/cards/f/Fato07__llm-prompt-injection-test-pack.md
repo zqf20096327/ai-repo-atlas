@@ -1,6 +1,6 @@
 # Fato07/llm-prompt-injection-test-pack
 
-⭐ 3 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Fato07/llm-prompt-injection-test-pack) · [官网](https://github.com/Fato07/llm-prompt-injection-test-pack) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Fato07/llm-prompt-injection-test-pack) · [官网](https://github.com/Fato07/llm-prompt-injection-test-pack) · 个人维护
 
 **给 LLM/RAG 工作流做提示注入扫描与 CI 回归门禁的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fato07/llm-prompt-injection-test-pack 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 3（+0）
 
 
 ---

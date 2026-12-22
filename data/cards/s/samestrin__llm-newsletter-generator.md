@@ -46,12 +46,12 @@ Python 包：读取 RSS/Atom 订阅源（也可配网页和 Hacker News），用
 ```mermaid
 xychart-beta
     title "samestrin/llm-newsletter-generator 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

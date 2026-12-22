@@ -1,6 +1,6 @@
 # manuelpaulo/awesome-skydive-alternatives
 
-⭐ 32 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
 
 **OpenAI Skydive 开源替代品对比索引（255 个项目，28 个重点对比）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "manuelpaulo/awesome-skydive-alternatives 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 17 --> 33
-    line [18, 22, 28, 32]
+    title "manuelpaulo/awesome-skydive-alternatives 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 17 --> 38
+    line [18, 22, 28, 32, 37]
 ```
 
-2026-12-18 18 → 2026-12-21 32（+14）
+2026-12-18 18 → 2026-12-22 37（+19）
 
 
 ---

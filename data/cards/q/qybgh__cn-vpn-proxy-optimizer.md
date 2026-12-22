@@ -1,6 +1,6 @@
 # qybgh/cn-vpn-proxy-optimizer
 
-⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qybgh/cn-vpn-proxy-optimizer) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qybgh/cn-vpn-proxy-optimizer) · 个人维护 · 中文 README
 
 **为中国大陆用户调优 Clash/VPN/iOS 代理配置的 AI Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qybgh/cn-vpn-proxy-optimizer 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 18 --> 25
-    line [19, 24, 24]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 18 --> 26
+    line [19, 24, 25]
 ```
 
-2026-12-18 19 → 2026-12-21 24（+5）
+2026-12-18 19 → 2026-12-22 25（+6）
 
 
 ---

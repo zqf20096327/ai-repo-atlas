@@ -1,6 +1,6 @@
 # git-jr/Projeto-Amadeus-Assistente-Android
 
-⭐ 19 · Kotlin · MIT · 推送 2026-10-12 · [GitHub](https://github.com/git-jr/Projeto-Amadeus-Assistente-Android) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-10-12 · [GitHub](https://github.com/git-jr/Projeto-Amadeus-Assistente-Android) · 个人维护
 
 **Android 虚拟助手 App：文本/语音对话与代理操作其他应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "git-jr/Projeto-Amadeus-Assistente-Android 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NimbleBrainInc/nimblebrain
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NimbleBrainInc/nimblebrain) · [官网](https://nimblebrain.ai) · 组织维护
 
 **自托管 agent 运行时：在自己的基础设施上运行 agent 与 MCP 应用**
 
@@ -46,12 +46,12 @@ NimbleBrain 是一个开源运行时平台，以 Docker 镜像（GHCR）或本�
 ```mermaid
 xychart-beta
     title "NimbleBrainInc/nimblebrain 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-22"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 29, 29]
 ```
 
-2026-11-22 28 → 2026-12-21 29（+1）
+2026-11-23 28 → 2026-12-22 29（+1）
 
 
 ---

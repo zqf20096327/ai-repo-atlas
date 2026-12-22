@@ -1,6 +1,6 @@
 # Novartis/UNIQUE
 
-⭐ 61 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/Novartis/UNIQUE) · [官网](https://opensource.nibr.com/UNIQUE) · 组织维护
+⭐ 61 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/Novartis/UNIQUE) · [官网](https://opensource.nibr.com/UNIQUE) · 组织维护
 
 **面向机器学习模型预测的不确定性量化基准评测库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Novartis/UNIQUE 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
     y-axis "stars" 60 --> 63
     line [62, 61, 61]
 ```
 
-2026-11-22 62 → 2026-12-21 61（-1）
+2026-11-23 62 → 2026-12-22 61（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SpectreHQ-sec/buglight
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/SpectreHQ-sec/buglight) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地运行的 LLM 驱动漏洞挖掘工作台：自动侦察并出具带证据的报告**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # xorcise-ai/xorcise
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/xorcise-ai/xorcise) · [官网](https://xorcise.ai) · 组织维护
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xorcise-ai/xorcise) · [官网](https://xorcise.ai) · 组织维护
 
 **网络安全 AI agent 实战评测平台：隔离环境执行任务并记录证据评分**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xorcise-ai/xorcise 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-21"]
+    title "xorcise-ai/xorcise 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 33, 34, 35]
+    line [33, 34, 33, 34, 35, 35]
 ```
 
-2026-11-22 33 → 2026-12-21 35（+2）
+2026-11-23 33 → 2026-12-22 35（+2）
 
 
 ---

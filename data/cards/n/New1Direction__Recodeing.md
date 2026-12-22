@@ -1,6 +1,6 @@
 # New1Direction/Recodeing
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/New1Direction/Recodeing) · [官网](https://new1direction.github.io/Recodeing/) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/New1Direction/Recodeing) · [官网](https://new1direction.github.io/Recodeing/) · 个人维护
 
 **可托管运行的编码 Agent：OS 沙箱隔离、限消费、留不可篡改日志**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "New1Direction/Recodeing 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-21 4（+0）
+2026-12-18 4 → 2026-12-22 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vgmakeev/katana
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/vgmakeev/katana) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/vgmakeev/katana) · 个人维护
 
 **给 AI 编程 agent 的确定性重构工具：源码结构图+按计划拆分大文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vgmakeev/katana 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 14（+1）
 
 
 ---

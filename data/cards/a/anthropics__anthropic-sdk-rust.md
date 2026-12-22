@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-rust
 
-⭐ 227 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/anthropics/anthropic-sdk-rust) · [官网](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) · 组织维护
+⭐ 238 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/anthropic-sdk-rust) · [官网](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) · 组织维护
 
 **Anthropic 官方 Rust 客户端库，用于调用 Claude API**
 
@@ -44,13 +44,13 @@ Anthropic 官方维护的 Rust SDK（公共 beta，Apache 2.0 许可），使 Ru
 
 ```mermaid
 xychart-beta
-    title "anthropics/anthropic-sdk-rust 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 139 --> 235
-    line [147, 186, 217, 227]
+    title "anthropics/anthropic-sdk-rust 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 138 --> 247
+    line [147, 186, 217, 227, 238]
 ```
 
-2026-12-18 147 → 2026-12-21 227（+80）
+2026-12-18 147 → 2026-12-22 238（+91）
 
 
 ---

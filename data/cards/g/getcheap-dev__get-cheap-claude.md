@@ -1,6 +1,6 @@
 # getcheap-dev/get-cheap-claude
 
-⭐ 334 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/getcheap-dev/get-cheap-claude) · [官网](https://getcheapclaude.dev/) · 个人维护 · 中文 README
+⭐ 660 · Astro · MIT · 推送 2026-12-21 · [GitHub](https://github.com/getcheap-dev/get-cheap-claude) · [官网](https://getcheapclaude.dev/) · 个人维护 · 中文 README
 
 **Claude 中转站实测对比站：可用率、探针一致率与报价并排查看**
 
@@ -40,6 +40,18 @@
 > L1: # Get Cheap Claude · Claude 中转站测评与 API 线路对比
 > L95: 数据来自 Folkbench。原榜可能含合作档位和运营加分，部分外链含返佣。
 > L97: Folkbench · 下载当日公开快照（JSON） · CC BY 4.0
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getcheap-dev/get-cheap-claude 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 302 --> 692
+    line [334, 660]
+```
+
+2026-12-21 334 → 2026-12-22 660（+326）
 
 
 ---

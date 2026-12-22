@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hallofcodes/acode-ai-agent-plugin 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    title "hallofcodes/acode-ai-agent-plugin 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 20（+1）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

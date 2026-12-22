@@ -1,10 +1,10 @@
 # jlcodes99/cockpit-tools
 
-⭐ 22,165 · Rust · 推送 2026-12-20 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
+⭐ 22,278 · Rust · 推送 2026-12-21 · [GitHub](https://github.com/jlcodes99/cockpit-tools) · [官网](https://github.com/jlcodes99/cockpit-tools#readme) · 个人维护 · 中文 README
 
-**管理 20 种 AI IDE/CLI 账号的切换与配额监控工具**
+**给重度 AI IDE 用户管理多账号、配额与多开的桌面工具**
 
-一款通用 AI IDE 账号管理工具，覆盖 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy、Qoder、Trae、Zed 等客户端，提供 OAuth/Token/JSON 导入、一键切号、配额与套餐展示、定时唤醒任务，以及各客户端的多实例并行运行与实例目录隔离。内置仪表盘汇总各平台账号状态；Codex 部分带本地 Rust 引擎 API 网关，兼容 Responses、Chat Completions、Claude、Gemini、Ollama 协议。支持 macOS、Windows、Linux 与 18 种语言界面。
+面向同时使用多个 AI 编程工具的用户，将 Antigravity、Codex、GitHub Copilot、Windsurf、Kiro、Cursor、Grok CLI、CodeBuddy 等 20 个客户端的账号集中到统一界面：支持 OAuth/Token/JSON 导入、一键切号、配额与套餐查询、应用多实例并行、唤醒任务与会话续跑。内置 Rust 引擎提供本地 API 网关，兼容 Responses/Chat Completions/Claude/Gemini/Ollama 协议，支持账号池与自动续接上下文。官方支持 macOS、Windows、Linux，界面支持 18 种语言。
 
 ## 筛选速览
 
@@ -26,39 +26,39 @@
 
 ## 能力要点
 
-- 支持 20 个 AI IDE/CLI 平台的账号导入、切换与配额监控
-- 多账号多实例并行运行，实例目录与登录状态隔离
-- Codex 本地 Rust 引擎网关兼容 Responses/Chat Completions/Claude/Gemini/Ollama 协议
-- 定时唤醒任务与自动 token 刷新
+- 20 个 AI IDE/CLI 客户端的统一账号管理与切号注入
+- 配额监控、套餐识别与定时唤醒任务
+- 应用多开：独立账号、独立目录与参数隔离
+- Rust 本地网关兼容 Chat Completions、Claude、Gemini、Ollama 协议
 
 ## 适用场景
 
-- 多个 AI IDE 订阅账号之间快速切换并监控剩余配额
-- 同一台机器并行运行多个绑定不同账号的 IDE 实例
-- 管理团队或个人的 AI 编程工具凭据与用量
+- 同时持有多个 Cursor/Copilot/Windsurf 账号，按项目切换使用
+- 监控各 AI IDE 的配额用量与重置时间
+- 为不同项目并行运行多个绑定了不同账号的 IDE 实例
+- 将 Codex/Grok CLI 账号接入本地 API 网关统一调度
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编程辅助基础设施
+ · 领域:开发工具/AI 编程辅助
 
 ## 证据(README 行号)
 
 > L10: 一款**通用的 AI IDE 账号管理工具**，目前支持 **Antigravity IDE**、**Codex**、**GitHub Copilot**、**Windsurf**、**Kiro**、**Cursor**、**Gr
-> L93: - **API 服务**：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。旧 
-> L178: - **OAuth 授权**：支持 xAI 官方 OIDC device flow，在浏览器完成验证后自动保存账号
+> L94: - **API 服务**：统一由宿主内的 Rust 引擎运行，支持 Responses HTTP/SSE/WebSocket、上下文压缩及 Chat Completions、Claude、Gemini、Ollama 协议兼容。旧 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jlcodes99/cockpit-tools 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 20060 --> 22356
-    line [20251, 20281, 20338, 20469, 20559, 20633, 20675, 20727, 20784, 20876, 20934, 20994, 21024, 21050, 21115, 21245, 21316, 21378, 21431, 21511, 21645, 21704, 21881, 21990, 22076, 22165]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 20082 --> 22477
+    line [20281, 20338, 20469, 20559, 20633, 20675, 20727, 20784, 20876, 20934, 20994, 21024, 21050, 21115, 21245, 21316, 21378, 21431, 21511, 21645, 21704, 21881, 21990, 22076, 22165, 22278]
 ```
 
-2026-11-22 20,251 → 2026-12-21 22,165（+1,914）
+2026-11-23 20,281 → 2026-12-22 22,278（+1,997）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4bd302359adf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0c77bccf874c` · [字段定义](../../DATASET.md)*

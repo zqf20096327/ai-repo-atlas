@@ -1,6 +1,6 @@
 # ShadowQuill/langchain-langgraph-tutorial
 
-⭐ 10 · Shell · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/ShadowQuill/langchain-langgraph-tutorial) · [官网](https://shadowquill.github.io/langchain-langgraph-tutorial/) · 个人维护 · 中文 README
+⭐ 11 · Shell · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/ShadowQuill/langchain-langgraph-tutorial) · [官网](https://shadowquill.github.io/langchain-langgraph-tutorial/) · 个人维护 · 中文 README
 
 **面向学习者的 LangChain/LangGraph 多智能体系统实战教程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ShadowQuill/langchain-langgraph-tutorial 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-21 10（+0）
+2026-12-03 10 → 2026-12-22 11（+1）
 
 
 ---

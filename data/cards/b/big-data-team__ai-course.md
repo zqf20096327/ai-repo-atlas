@@ -45,13 +45,13 @@ Big Data Team 用于其 AI Agents 工程师专项课程（Practical AI Course）
 
 ```mermaid
 xychart-beta
-    title "big-data-team/ai-course 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    title "big-data-team/ai-course 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 13（+3）
+2026-11-23 11 → 2026-12-22 13（+2）
 
 
 ---

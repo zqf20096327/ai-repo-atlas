@@ -1,6 +1,6 @@
 # blauwtje/bossy
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/blauwtje/bossy) · [官网](https://blauwtje.github.io/bossy/) · 个人维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/blauwtje/bossy) · [官网](https://blauwtje.github.io/bossy/) · 个人维护
 
 **Claude Code 插件：按任务难度在 Sonnet/Opus 间路由，降低编码成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blauwtje/bossy 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-16 15 → 2026-12-21 15（+0）
+2026-12-16 15 → 2026-12-22 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aimagelab/mammoth
 
-⭐ 855 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/aimagelab/mammoth) · 组织维护
+⭐ 855 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aimagelab/mammoth) · 组织维护
 
 **为持续学习研究者提供 70+ 方法与 23 个数据集的 PyTorch 基准框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aimagelab/mammoth 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-09", "2026-12-22"]
     y-axis "stars" 851 --> 856
     line [852, 853, 855, 855]
 ```
 
-2026-11-22 852 → 2026-12-21 855（+3）
+2026-11-23 852 → 2026-12-22 855（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # gabrieletiboni/MaskPlanner
 
-⭐ 33 · 推送 2026-12-20 · [GitHub](https://github.com/gabrieletiboni/MaskPlanner) · [官网](https://gabrieletiboni.github.io/MaskPlanner/) · 组织维护
+⭐ 33 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/gabrieletiboni/MaskPlanner) · [官网](https://gabrieletiboni.github.io/MaskPlanner/) · 组织维护
 
 **从 3D 点云生成多路径长时程轨迹的深度学习模型（机器人喷涂）**
 
@@ -45,12 +45,12 @@ MaskPlanner 是面向以物体为中心运动生成（OCMG）的深度学习方�
 ```mermaid
 xychart-beta
     title "gabrieletiboni/MaskPlanner 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

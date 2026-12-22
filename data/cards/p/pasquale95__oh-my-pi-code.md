@@ -1,6 +1,6 @@
 # pasquale95/oh-my-pi-code
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pasquale95/oh-my-pi-code) · [官网](https://pasquale95.github.io/oh-my-pi-code/) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pasquale95/oh-my-pi-code) · [官网](https://pasquale95.github.io/oh-my-pi-code/) · 个人维护
 
 **在 VS Code 中承载 oh-my-pi 编码代理的聊天扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pasquale95/oh-my-pi-code 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    title "pasquale95/oh-my-pi-code 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3 --> 10
-    line [4, 5, 6, 7, 8, 9]
+    line [4, 5, 6, 7, 8, 9, 9]
 ```
 
-2026-12-10 4 → 2026-12-21 9（+5）
+2026-12-10 4 → 2026-12-22 9（+5）
 
 
 ---

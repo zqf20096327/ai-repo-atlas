@@ -1,6 +1,6 @@
 # qqqqqf-q/MirrorFlow
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/qqqqqf-q/MirrorFlow) · [官网](https://qqqqqf-q.github.io/MirrorFlow/) · 个人维护 · 中文 README
+⭐ 72 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/qqqqqf-q/MirrorFlow) · [官网](https://qqqqqf-q.github.io/MirrorFlow/) · 个人维护 · 中文 README
 
 **聊天记录微调数字分身与模型蒸馏的训练工具链**
 
@@ -47,12 +47,12 @@ MirrorFlow（旧名 Qing-Digital-Self）提供从对话数据到模型训练的�
 ```mermaid
 xychart-beta
     title "qqqqqf-q/MirrorFlow 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 71]
+    line [72, 71, 72]
 ```
 
-2026-11-22 72 → 2026-12-21 71（-1）
+2026-11-23 72 → 2026-12-22 72（+0）
 
 
 ---

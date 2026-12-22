@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "liyupi/ai-desktop-outfit-video 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 55 --> 59
-    line [56, 57, 58, 58]
+    title "liyupi/ai-desktop-outfit-video 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 56 --> 59
+    line [57, 58, 58]
 ```
 
-2026-11-22 56 → 2026-12-21 58（+2）
+2026-11-23 57 → 2026-12-22 58（+1）
 
 
 ---

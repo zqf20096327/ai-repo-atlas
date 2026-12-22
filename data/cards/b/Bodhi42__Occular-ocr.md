@@ -1,6 +1,6 @@
 # Bodhi42/Occular-ocr
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/Bodhi42/Occular-ocr) · 个人维护
+⭐ 70 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/Bodhi42/Occular-ocr) · 个人维护
 
 **俄语文档 OCR 库：识别表单、证件、账单等俄文文档文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Bodhi42/Occular-ocr 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 66 --> 70
-    line [67, 68, 69, 69]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 66 --> 71
+    line [67, 68, 69, 70]
 ```
 
-2026-11-22 67 → 2026-12-21 69（+2）
+2026-11-23 67 → 2026-12-22 70（+3）
 
 
 ---

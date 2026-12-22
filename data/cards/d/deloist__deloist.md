@@ -1,6 +1,6 @@
 # deloist/deloist
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/deloist/deloist) · [官网](https://deloist.com) · 组织维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/deloist/deloist) · [官网](https://deloist.com) · 组织维护
 
 **Windows/Linux 本地优先多 Agent 桌面应用：用自有模型与订阅组建 AI 团队**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deloist/deloist 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-21 4（+1）
+2026-12-13 3 → 2026-12-22 4（+1）
 
 
 ---

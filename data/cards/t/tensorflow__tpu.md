@@ -1,6 +1,6 @@
 # tensorflow/tpu
 
-⭐ 5,282 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/tensorflow/tpu) · [官网](https://cloud.google.com/tpu/) · 组织维护
+⭐ 5,283 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/tensorflow/tpu) · [官网](https://cloud.google.com/tpu/) · 组织维护
 
 **Cloud TPU 官方参考模型与工具集合**
 
@@ -43,13 +43,13 @@ Google 维护的 Cloud TPU 参考模型与工具仓库，包含 models 子目录
 
 ```mermaid
 xychart-beta
-    title "tensorflow/tpu 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
+    title "tensorflow/tpu 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5280 --> 5284
-    line [5281, 5283, 5282, 5283, 5282, 5281, 5282]
+    line [5281, 5283, 5282, 5283, 5282, 5281, 5282, 5283]
 ```
 
-2026-11-22 5,281 → 2026-12-21 5,282（+1）
+2026-11-23 5,281 → 2026-12-22 5,283（+2）
 
 
 ---

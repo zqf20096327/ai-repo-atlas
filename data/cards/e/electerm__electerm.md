@@ -1,10 +1,10 @@
 # electerm/electerm
 
-⭐ 15,898 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
+⭐ 15,907 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**跨平台开源终端/SSH/SFTP/RDP/VNC 客户端，带 AI 助手**
+**开源终端/SSH/SFTP 客户端，跨六平台并集成 AI 助手**
 
-基于 Electron 的终端与远程连接客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice，覆盖 Linux/macOS/Windows/Android/HarmonyOS/iOS。功能包括多认证方式、Zmodem/Trzsz 传输、隧道与连接跳板、代理、书签同步、多语言界面。AI 部分：集成多种 LLM API 格式（OpenAI Chat Completions、OpenAI Responses、Anthropic Messages）提供命令建议、脚本编写、选中内容解释与 agent 模式执行终端操作，并提供 MCP widget 供外部工具接入。
+基于 Electron 的开源终端客户端，支持 SSH、SFTP、Telnet、串口、FTP、RDP、VNC、Spice 等连接方式，覆盖 Linux、macOS、Windows、Android、HarmonyOS、iOS。功能含远程文件双击编辑、多种 SSH 认证（公钥/密码/agent/证书/OTP/PKCS#11）、Zmodem/Trzsz 传输、隧道与连接跳板、代理、书签同步、快捷命令。AI 方面集成多格式 LLM API（OpenAI Chat Completions/Responses、Anthropic Messages）用于命令建议、脚本编写、终端内容解释与 Agent 模式直接执行终端操作，另提供 MCP widget。提供安装包、brew/snap/winget/npm 等多种安装途径。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@
 
 ## 能力要点
 
-- 终端/文件管理器与 SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 客户端合一
-- AI 助手支持 OpenAI 与 Anthropic 多种 API 格式，含直接执行终端操作的 agent 模式
-- MCP widget 支持 AI 助手与外部工具集成
-- 支持书签同步至 GitHub/Gitee gist/WebDAV/自定义服务器/electerm 云
+- SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议客户端
+- AI 助手支持 OpenAI Chat Completions/Responses 与 Anthropic Messages API 格式
+- Agent 模式直接执行终端操作，另有 MCP widget 供外部工具接入
+- 书签等数据同步至 GitHub/Gitee gist/WebDAV/自定义服务器/electerm 云
 
 ## 适用场景
 
 - 在多平台统一管理 SSH/SFTP 远程连接与文件传输
-- 用 AI 助手生成命令、解释终端输出并代为执行操作
-- 通过书签同步在多设备间共享连接配置
+- 让 AI 建议命令、写脚本或解释终端中的输出
+- 通过远程桌面/VNC 访问图形环境
+- 用深度链接或命令行快速发起连接
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发工具/终端与远程连接
 
 ## 证据(README 行号)
 
 > L13: electerm is an open-source terminal that supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP (
 > L65: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
-> L66: - MCP (Model Context Protocol) widget for AI assistants and external tools integration - see MCP Widget Usage Guide
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "electerm/electerm 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 15653 --> 15920
-    line [15675, 15682, 15693, 15712, 15725, 15732, 15733, 15740, 15749, 15760, 15770, 15781, 15784, 15790, 15805, 15826, 15834, 15838, 15847, 15851, 15864, 15869, 15880, 15885, 15891, 15898]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 15660 --> 15929
+    line [15682, 15693, 15712, 15725, 15732, 15733, 15740, 15749, 15760, 15770, 15781, 15784, 15790, 15805, 15826, 15834, 15838, 15847, 15851, 15864, 15869, 15880, 15885, 15891, 15898, 15907]
 ```
 
-2026-11-22 15,675 → 2026-12-21 15,898（+223）
+2026-11-23 15,682 → 2026-12-22 15,907（+225）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `baf035480ac2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ecab03d0ace5` · [字段定义](../../DATASET.md)*

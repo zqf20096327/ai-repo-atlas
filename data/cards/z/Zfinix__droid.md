@@ -1,6 +1,6 @@
 # Zfinix/droid
 
-⭐ 14 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Zfinix/droid) · [官网](https://droid.withaster.dev) · 组织维护
+⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/Zfinix/droid) · [官网](https://droid.withaster.dev) · 组织维护
 
 **让 AI agent 像用户一样操作 Android 手机的应用，支持任意模型与 MCP/ACP 接入**
 
@@ -45,13 +45,13 @@ Droid 是一个 Android 应用（dev.aster.probe），通过无障碍服务让 A
 
 ```mermaid
 xychart-beta
-    title "Zfinix/droid 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    title "Zfinix/droid 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-27 11 → 2026-12-21 14（+3）
+2026-11-27 11 → 2026-12-22 15（+4）
 
 
 ---

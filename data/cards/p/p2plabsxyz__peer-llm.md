@@ -1,6 +1,6 @@
 # p2plabsxyz/peer-llm
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/p2plabsxyz/peer-llm) · [官网](https://peersky.p2plabs.xyz/) · 组织维护
 
 **把多台设备的内存与算力组成 P2P 网格，共同运行本地 LLM**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "p2plabsxyz/peer-llm 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 8, 8]
+    title "p2plabsxyz/peer-llm 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 7, 8, 10, 10]
 ```
 
-2026-12-13 4 → 2026-12-19 8（+4）
+2026-12-13 4 → 2026-12-22 10（+6）
 
 
 ---

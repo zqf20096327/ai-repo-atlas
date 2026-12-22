@@ -1,6 +1,6 @@
 # chuckwu0/larkway
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
 
 **把本地 Claude Code/Codex 订阅接入飞书，团队 @ 即可用的代理桥**
 
@@ -46,12 +46,12 @@ Larkway 是一个桥接程序：把飞书群里的 @-mention 事件转发给本�
 ```mermaid
 xychart-beta
     title "chuckwu0/larkway 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-12", "2026-12-22"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-11-22 15 → 2026-12-21 18（+3）
+2026-11-23 15 → 2026-12-22 18（+3）
 
 
 ---

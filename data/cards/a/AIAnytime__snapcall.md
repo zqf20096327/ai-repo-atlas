@@ -46,13 +46,13 @@ Snapcall 是一个开源工具包，用于在任意开源模型上训练、评�
 
 ```mermaid
 xychart-beta
-    title "AIAnytime/snapcall 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    title "AIAnytime/snapcall 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-16 3 → 2026-12-21 4（+1）
+2026-12-16 3 → 2026-12-22 4（+1）
 
 
 ---

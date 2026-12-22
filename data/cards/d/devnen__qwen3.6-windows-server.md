@@ -1,6 +1,6 @@
 # devnen/qwen3.6-windows-server
 
-⭐ 232 · Python · 推送 2026-05-14 · [GitHub](https://github.com/devnen/qwen3.6-windows-server) · 个人维护
+⭐ 231 · Python · 推送 2026-05-14 · [GitHub](https://github.com/devnen/qwen3.6-windows-server) · 个人维护
 
 **Windows 一键本地运行 Qwen3.6-27B 的 vLLM 服务启动器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devnen/qwen3.6-windows-server 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-13", "2026-12-22"]
     y-axis "stars" 229 --> 233
-    line [230, 231, 232, 232]
+    line [230, 231, 232, 231]
 ```
 
-2026-11-22 230 → 2026-12-21 232（+2）
+2026-11-23 230 → 2026-12-22 231（+1）
 
 
 ---

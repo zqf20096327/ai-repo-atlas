@@ -1,6 +1,6 @@
 # existential-birds/daydream
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/existential-birds/daydream) · [官网](https://daydream.tools) · 个人维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/existential-birds/daydream) · [官网](https://daydream.tools) · 个人维护
 
 **对 Git 变更做 agentic AI 代码审查的开源 CLI**
 
@@ -45,12 +45,12 @@ daydream 是一个面向开发者的命令行工具，对 Git 仓库的变更运
 ```mermaid
 xychart-beta
     title "existential-birds/daydream 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 22（+0）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

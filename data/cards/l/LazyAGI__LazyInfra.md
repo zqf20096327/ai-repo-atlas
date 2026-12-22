@@ -1,6 +1,6 @@
 # LazyAGI/LazyInfra
 
-⭐ 6 · Python · 推送 2026-12-20 · [GitHub](https://github.com/LazyAGI/LazyInfra) · [官网](https://lazyagi.github.io/LazyInfra/) · 组织维护 · 中文 README
+⭐ 7 · Python · 推送 2026-12-21 · [GitHub](https://github.com/LazyAGI/LazyInfra) · [官网](https://lazyagi.github.io/LazyInfra/) · 组织维护 · 中文 README
 
 **面向工程师的中文大模型基础设施教程（7 篇 25 章）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LazyAGI/LazyInfra 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-16 4 → 2026-12-21 6（+2）
+2026-12-16 4 → 2026-12-22 7（+3）
 
 
 ---

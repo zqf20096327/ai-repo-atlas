@@ -1,6 +1,6 @@
 # CrowCall/crow-tools
 
-⭐ 32 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/CrowCall/crow-tools) · [官网](http://crowtools.org) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/CrowCall/crow-tools) · [官网](http://crowtools.org) · 个人维护
 
 **鸦科发声分析工具包：下载、降噪、检测、分类鸦叫并标注**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CrowCall/crow-tools 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 30 --> 34
+    line [31, 32, 33]
 ```
 
-2026-11-22 31 → 2026-12-21 32（+1）
+2026-11-23 31 → 2026-12-22 33（+2）
 
 
 ---

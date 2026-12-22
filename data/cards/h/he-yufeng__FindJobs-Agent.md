@@ -1,6 +1,6 @@
 # he-yufeng/FindJobs-Agent
 
-⭐ 251 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
+⭐ 252 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
 
 **面向求职者的职位抓取-技能分析-AI 模拟面试全流程工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "he-yufeng/FindJobs-Agent 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 241 --> 252
-    line [243, 242, 243, 244, 245, 250, 251]
+    title "he-yufeng/FindJobs-Agent 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 241 --> 253
+    line [243, 242, 243, 244, 245, 250, 251, 252]
 ```
 
-2026-11-22 243 → 2026-12-21 251（+8）
+2026-11-23 243 → 2026-12-22 252（+9）
 
 
 ---

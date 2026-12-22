@@ -1,6 +1,6 @@
 # drunkrhin0/antislop
 
-⭐ 25 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/drunkrhin0/antislop) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/drunkrhin0/antislop) · 个人维护
 
 **让 AI agent 写出少套话文本的两个技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drunkrhin0/antislop 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-22 24 → 2026-12-21 25（+1）
+2026-11-23 24 → 2026-12-22 26（+2）
 
 
 ---

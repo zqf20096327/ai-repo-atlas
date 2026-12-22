@@ -1,6 +1,6 @@
 # BlackTechX011/HacxGPT-Jailbreak-prompts
 
-⭐ 233 · MIT · 推送 2026-03-15 · [GitHub](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · [官网](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · 个人维护
+⭐ 232 · MIT · 推送 2026-03-15 · [GitHub](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · [官网](https://github.com/BlackTechX011/HacxGPT-Jailbreak-prompts) · 个人维护
 
 **LLM 越狱提示词研究集合：记录绕过模型安全协议的提示技术**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "BlackTechX011/HacxGPT-Jailbreak-prompts 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-22"]
     y-axis "stars" 229 --> 234
-    line [230, 231, 233, 232, 233, 233]
+    line [230, 231, 233, 232, 233, 232]
 ```
 
-2026-11-22 230 → 2026-12-21 233（+3）
+2026-11-23 230 → 2026-12-22 232（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AtlasCloudAI/awesome-gpt-image-2-prompts
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护 · 中文 README
 
 **为 OpenAI GPT Image 2 图像模型提供 1145 条社区提示词合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/awesome-gpt-image-2-prompts 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-22 57 → 2026-12-21 57（+0）
+2026-11-23 57 → 2026-12-22 57（+0）
 
 
 ---

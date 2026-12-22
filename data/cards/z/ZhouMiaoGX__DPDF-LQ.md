@@ -1,6 +1,6 @@
 # ZhouMiaoGX/DPDF-LQ
 
-⭐ 17 · Python · MIT · 推送 2026-02-24 · [GitHub](https://github.com/ZhouMiaoGX/DPDF-LQ) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-02-24 · [GitHub](https://github.com/ZhouMiaoGX/DPDF-LQ) · 组织维护
 
 **EMNLP 2025 多模态情感分析论文 DPDF-LQ 的官方代码与补充材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZhouMiaoGX/DPDF-LQ 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.
 
-⭐ 15 · 推送 2026-12-17 · [GitHub](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.) · [官网](https://wireonweblabs.netlify.app/app/vehox) · 组织维护
+⭐ 15 · 推送 2026-12-21 · [GitHub](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts.) · [官网](https://wireonweblabs.netlify.app/app/vehox) · 组织维护
 
 **拍照片识别车辆型号参数的 Android 应用，附短视频社区**
 
@@ -46,12 +46,12 @@ Vehox AI 是一款 Android 应用：用户拍摄车辆照片后由 AI 识别品�
 ```mermaid
 xychart-beta
     title "WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts. 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-12-18 14 → 2026-12-21 15（+1）
+2026-12-18 14 → 2026-12-22 15（+1）
 
 
 ---

@@ -45,12 +45,12 @@ Unity 编辑器内运行的 MCP 服务器包，使 Claude、Cursor 等 MCP 兼�
 ```mermaid
 xychart-beta
     title "game4automation/io.realvirtual.mcp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

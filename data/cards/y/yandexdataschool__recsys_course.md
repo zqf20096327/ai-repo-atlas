@@ -1,6 +1,6 @@
 # yandexdataschool/recsys_course
 
-⭐ 176 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/yandexdataschool/recsys_course) · [官网](https://rmnigm.github.io/recsys-course/) · 组织维护
+⭐ 177 · Jupyter Notebook · 推送 2026-12-10 · [GitHub](https://github.com/yandexdataschool/recsys_course) · [官网](https://rmnigm.github.io/recsys-course/) · 组织维护
 
 **面向学习者的推荐系统课程资料库（YSDA，13 周课程）**
 
@@ -45,12 +45,12 @@ Yandex 数据分析学院 2026 春季学期推荐系统课程的资料仓库，�
 ```mermaid
 xychart-beta
     title "yandexdataschool/recsys_course 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 173 --> 177
-    line [174, 175, 176, 176]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 173 --> 178
+    line [174, 175, 176, 177]
 ```
 
-2026-12-10 174 → 2026-12-21 176（+2）
+2026-12-10 174 → 2026-12-22 177（+3）
 
 
 ---

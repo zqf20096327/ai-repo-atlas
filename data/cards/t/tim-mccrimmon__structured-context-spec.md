@@ -46,12 +46,12 @@ SCS 是一份开放规范及其配套 CLI 校验器：将 AI 系统使用的上�
 ```mermaid
 xychart-beta
     title "tim-mccrimmon/structured-context-spec 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

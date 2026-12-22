@@ -1,6 +1,6 @@
 # sparelay/sparelay
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sparelay/sparelay) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sparelay/sparelay) · 个人维护
 
 **自托管搜索网关：为 OpenWebUI、LLM agent 与 RAG 聚合搜索 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sparelay/sparelay 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-12 3 → 2026-12-21 5（+2）
+2026-12-12 3 → 2026-12-22 5（+2）
 
 
 ---

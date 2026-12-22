@@ -1,6 +1,6 @@
 # santhoshse7en/news-fetch
 
-⭐ 231 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/santhoshse7en/news-fetch) · [官网](https://pypi.org/project/news-fetch/) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/santhoshse7en/news-fetch) · [官网](https://pypi.org/project/news-fetch/) · 个人维护
 
 **从任意新闻 URL 抽取标题/正文/作者等结构化数据的 Python 库**
 
@@ -46,12 +46,12 @@ news-fetch 将新闻网页解析为结构化数据：标题、正文、Markdown�
 ```mermaid
 xychart-beta
     title "santhoshse7en/news-fetch 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
-    y-axis "stars" 230 --> 232
-    line [231, 231]
+    x-axis ["2026-12-10", "2026-12-22"]
+    y-axis "stars" 229 --> 232
+    line [231, 230]
 ```
 
-2026-12-10 231 → 2026-12-21 231（+0）
+2026-12-10 231 → 2026-12-22 230（-1）
 
 
 ---

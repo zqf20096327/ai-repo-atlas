@@ -1,6 +1,6 @@
 # pavansreddy/llmserver
 
-⭐ 18 · Shell · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/pavansreddy/llmserver) · 个人维护
+⭐ 18 · Shell · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pavansreddy/llmserver) · 个人维护
 
 **单脚本在 Linux 上一键安装与运行本地 LLM 并提供网关与团队聊天**
 
@@ -47,12 +47,12 @@ llmserver 是一个 bash 脚本，为用户安装并管理 llama.cpp、vLLM、Ol
 ```mermaid
 xychart-beta
     title "pavansreddy/llmserver 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-03 18 → 2026-12-21 18（+0）
+2026-12-03 18 → 2026-12-22 18（+0）
 
 
 ---

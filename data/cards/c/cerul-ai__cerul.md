@@ -1,6 +1,6 @@
 # cerul-ai/cerul
 
-⭐ 165 · Rust · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/cerul-ai/cerul) · [官网](https://cerul.ai) · 组织维护 · 中文 README
+⭐ 166 · Rust · Apache-2.0 · 推送 2026-10-22 · [GitHub](https://github.com/cerul-ai/cerul) · [官网](https://cerul.ai) · 组织维护 · 中文 README
 
 **用自有模型端点把本地视频变成可搜索库的 CLI**
 
@@ -47,12 +47,12 @@ Rust 编写的开源视频处理核心与命令行工具：将本地视频文件
 ```mermaid
 xychart-beta
     title "cerul-ai/cerul 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
     y-axis "stars" 164 --> 167
-    line [166, 165, 165]
+    line [166, 165, 166]
 ```
 
-2026-11-22 166 → 2026-12-21 165（-1）
+2026-11-23 166 → 2026-12-22 166（+0）
 
 
 ---

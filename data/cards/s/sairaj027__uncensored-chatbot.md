@@ -1,6 +1,6 @@
 # sairaj027/uncensored-chatbot
 
-⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/sairaj027/uncensored-chatbot) · 个人维护
+⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/sairaj027/uncensored-chatbot) · 个人维护
 
 **经 abliteration 去审查的 LLM 集合，通过 API 提供文本生成**
 
@@ -45,12 +45,12 @@ Abitmodels 是一组经 abliteration 处理的语言模型集合：通过直接�
 ```mermaid
 xychart-beta
     title "sairaj027/uncensored-chatbot 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 6 --> 16
-    line [7, 15, 15]
+    line [7, 15, 13]
 ```
 
-2026-12-18 7 → 2026-12-21 15（+8）
+2026-12-18 7 → 2026-12-22 13（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # chrissoria/cat-llm
 
-⭐ 13 · HTML · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/chrissoria/cat-llm) · [官网](https://catllm.com) · 个人维护
+⭐ 14 · HTML · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/chrissoria/cat-llm) · [官网](https://catllm.com) · 个人维护
 
 **面向社科研究者的 LLM 开放文本分类/提取/摘要管线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chrissoria/cat-llm 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

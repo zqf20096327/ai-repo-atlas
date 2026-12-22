@@ -1,6 +1,6 @@
 # zhengbrody/multimodal-rag-system
 
-⭐ 41 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/zhengbrody/multimodal-rag-system) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/zhengbrody/multimodal-rag-system) · 个人维护
 
 **带 agent 循环的多模态 RAG 个人问答系统（文本+CLIP 图像检索）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhengbrody/multimodal-rag-system 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 40 --> 43
+    line [41, 42]
 ```
 
-2026-11-22 41 → 2026-12-21 41（+0）
+2026-11-23 41 → 2026-12-22 42（+1）
 
 
 ---

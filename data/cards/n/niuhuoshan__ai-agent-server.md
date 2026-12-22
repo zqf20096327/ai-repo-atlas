@@ -1,6 +1,6 @@
 # niuhuoshan/ai-agent-server
 
-⭐ 34 · Java · 推送 2026-08-27 · [GitHub](https://github.com/niuhuoshan/ai-agent-server) · 个人维护 · 中文 README
+⭐ 35 · Java · 推送 2026-08-27 · [GitHub](https://github.com/niuhuoshan/ai-agent-server) · 个人维护 · 中文 README
 
 **企业级通用智能体平台工程实践：多 Agent 协作与治理（Java 21）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "niuhuoshan/ai-agent-server 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 28 --> 36
+    line [29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-22 29 → 2026-12-21 34（+5）
+2026-11-23 29 → 2026-12-22 35（+6）
 
 
 ---

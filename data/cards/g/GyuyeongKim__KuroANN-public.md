@@ -41,6 +41,18 @@ KuroANN 是面向嵌入向量的带过滤近似最近邻（ANN）检索系统，
 > L15: KuroANN is an approximate nearest neighbor (ANN) search system for embedding vectors with filters, such as "reviews
 > L79: You need Linux with `liburing`, a C++17 compiler, CMake, OpenMP, and Python 3 with NumPy. The scan uses AVX-512 whe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GyuyeongKim/KuroANN-public 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dc94e5218832` · [字段定义](../../DATASET.md)*

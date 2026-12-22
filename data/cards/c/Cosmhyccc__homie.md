@@ -1,6 +1,6 @@
 # Cosmhyccc/homie
 
-⭐ 10 · Swift · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Cosmhyccc/homie) · [官网](https://homie-mac.vercel.app) · 个人维护
+⭐ 11 · Swift · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Cosmhyccc/homie) · [官网](https://homie-mac.vercel.app) · 个人维护
 
 **Mac 刘海中的本地离线语音助手：按住说话即完成操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cosmhyccc/homie 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 3 --> 11
-    line [4, 8, 10, 10]
+    title "Cosmhyccc/homie 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 7 --> 12
+    line [8, 10, 11]
 ```
 
-2026-11-22 4 → 2026-12-21 10（+6）
+2026-11-23 8 → 2026-12-22 11（+3）
 
 
 ---

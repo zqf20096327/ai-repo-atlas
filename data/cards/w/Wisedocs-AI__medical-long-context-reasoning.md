@@ -45,13 +45,13 @@ MLCR 是一个配置驱动的基准与评测框架，衡量 LLM 在真实文档�
 
 ```mermaid
 xychart-beta
-    title "Wisedocs-AI/medical-long-context-reasoning 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    title "Wisedocs-AI/medical-long-context-reasoning 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15, 15]
 ```
 
-2026-11-22 12 → 2026-12-21 15（+3）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

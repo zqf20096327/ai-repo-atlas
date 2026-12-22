@@ -1,6 +1,6 @@
 # lightagent-lab/web-llm-gateways
 
-⭐ 14 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/lightagent-lab/web-llm-gateways) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/lightagent-lab/web-llm-gateways) · 个人维护 · 中文 README
 
 **把豆包/DeepSeek/Kimi 网页版会话包装成 OpenAI 兼容接口的网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lightagent-lab/web-llm-gateways 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-22 12 → 2026-12-21 14（+2）
+2026-11-23 12 → 2026-12-22 15（+3）
 
 
 ---

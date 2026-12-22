@@ -1,6 +1,6 @@
 # openai/model_spec_evals
 
-⭐ 23 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/openai/model_spec_evals) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-03-24 · [GitHub](https://github.com/openai/model_spec_evals) · 组织维护
 
 **评测模型对 OpenAI Model Spec 合规度的套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/model_spec_evals 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

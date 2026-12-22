@@ -1,6 +1,6 @@
 # giftedunicorn/ai-news-bot
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-07-20 · [GitHub](https://github.com/giftedunicorn/ai-news-bot) · [官网](https://giftedunicorn.github.io/ai-news-bot/) · 个人维护 · 中文 README
+⭐ 29 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/giftedunicorn/ai-news-bot) · [官网](https://giftedunicorn.github.io/ai-news-bot/) · 个人维护 · 中文 README
 
 **自动抓取 RSS 并用 LLM 生成每日 AI 新闻摘要邮件的机器人**
 
@@ -11,7 +11,7 @@ Python 编写的自动化新闻摘要生成器：从 RSS 源（含 36Kr、机器
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 编写的自动化新闻摘要生成器：从 RSS 源（含 36Kr、机器
 ```mermaid
 xychart-beta
     title "giftedunicorn/ai-news-bot 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-22 28 → 2026-12-21 29（+1）
+2026-11-23 28 → 2026-12-22 29（+1）
 
 
 ---

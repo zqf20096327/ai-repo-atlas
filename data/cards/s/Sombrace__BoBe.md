@@ -1,6 +1,6 @@
 # Sombrace/BoBe
 
-⭐ 13 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Sombrace/BoBe) · [官网](https://www.bobebot.com) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Sombrace/BoBe) · [官网](https://www.bobebot.com) · 个人维护
 
 **macOS 本地优先的主动式 AI 桌面伴侣**
 
@@ -46,12 +46,12 @@ BoBe 是常驻 Mac 桌面的 AI 伴侣应用：以小脸形象驻留桌面，读
 ```mermaid
 xychart-beta
     title "Sombrace/BoBe 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-10", "2026-12-22"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 13（+3）
+2026-11-23 10 → 2026-12-22 13（+3）
 
 
 ---

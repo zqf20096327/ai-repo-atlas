@@ -1,6 +1,6 @@
 # zhimaAi/ChatClaw
 
-⭐ 319 · Go · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/zhimaAi/ChatClaw) · [官网](https://ichatclaw.com) · 组织维护 · 中文 README
+⭐ 320 · Go · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/zhimaAi/ChatClaw) · [官网](https://ichatclaw.com) · 组织维护 · 中文 README
 
 **本地知识库个人 AI 智能体桌面应用，接入多聊天渠道**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhimaAi/ChatClaw 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 315 --> 320
-    line [316, 318, 319, 319]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 315 --> 321
+    line [316, 318, 319, 320]
 ```
 
-2026-11-22 316 → 2026-12-21 319（+3）
+2026-11-23 316 → 2026-12-22 320（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vort3x-k/agy-stickers
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Vort3x-k/agy-stickers) · [官网](https://hol.org/registry/plugins/vort3x-k/agy-stickers) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Vort3x-k/agy-stickers) · [官网](https://hol.org/registry/plugins/vort3x-k/agy-stickers) · 个人维护 · 中文 README
 
 **Google Antigravity 的本地表情包/梗图斗图 MCP 插件**
 
@@ -40,6 +40,18 @@
 > L21: **AGY Stickers** brings **bidirectional meme & GIF chat** to **Google Antigravity** using your own local collection
 > L23: Drop in a local meme folder for **4-stage pixel dedup** and **16-in-1 no-key vision tagging** (16 images packed int
 > L118: |**Pure Manual Queue**|Zero-AI setups and hand-crafted cues|`0` quota / `$0` / `0` AI calls|Click **Manual Queue**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vort3x-k/agy-stickers 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

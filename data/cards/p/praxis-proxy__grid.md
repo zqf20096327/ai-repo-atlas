@@ -1,6 +1,6 @@
 # praxis-proxy/grid
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/praxis-proxy/grid) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/praxis-proxy/grid) · 组织维护
 
 **跨 Kubernetes 集群连接推理提供方的路由网络操作器**
 
@@ -46,12 +46,12 @@ AI Grid Network (AGN) 是一个 Rust 编写的 Kubernetes 操作器，跨集群�
 ```mermaid
 xychart-beta
     title "praxis-proxy/grid 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

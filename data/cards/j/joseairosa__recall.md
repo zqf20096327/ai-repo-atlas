@@ -1,6 +1,6 @@
 # joseairosa/recall
 
-⭐ 179 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/joseairosa/recall) · 个人维护
+⭐ 180 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/joseairosa/recall) · 个人维护
 
 **给 Claude/AI agent 的跨会话持久记忆 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joseairosa/recall 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 178 --> 181
-    line [179, 180, 179, 179]
+    line [179, 180, 179, 180]
 ```
 
-2026-11-22 179 → 2026-12-21 179（+0）
+2026-11-23 179 → 2026-12-22 180（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # incredible-one/STELLA
 
-⭐ 37 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/incredible-one/STELLA) · [官网](https://incredible-one.github.io/STELLA/) · 组织维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-11-06 · [GitHub](https://github.com/incredible-one/STELLA) · [官网](https://incredible-one.github.io/STELLA/) · 组织维护
 
 **面向开发者的多 Agent 对话框架，用 LLM 构建可扩展智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "incredible-one/STELLA 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 35 --> 38
+    line [37, 36]
 ```
 
-2026-11-22 37 → 2026-12-21 37（+0）
+2026-11-23 37 → 2026-12-22 36（-1）
 
 
 ---

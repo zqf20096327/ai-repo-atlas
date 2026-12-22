@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "landedjobs/ai-engineer-resume-examples 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21"]
+    title "landedjobs/ai-engineer-resume-examples 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 6, 7]
+    line [3, 4, 6, 7, 7]
 ```
 
-2026-12-10 3 → 2026-12-21 7（+4）
+2026-12-10 3 → 2026-12-22 7（+4）
 
 
 ---

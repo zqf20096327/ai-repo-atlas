@@ -1,6 +1,6 @@
 # 238SAMIxD/discord-ai-bot
 
-⭐ 293 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/238SAMIxD/discord-ai-bot) · [官网](https://github.com/ollama/ollama) · 个人维护
+⭐ 292 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/238SAMIxD/discord-ai-bot) · [官网](https://github.com/ollama/ollama) · 个人维护
 
 **接入 Ollama 与 Stable Diffusion 的 Discord 聊天/画图机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "238SAMIxD/discord-ai-bot 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 292 --> 295
-    line [294, 293, 293]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 291 --> 295
+    line [294, 293, 292]
 ```
 
-2026-11-22 294 → 2026-12-21 293（-1）
+2026-11-23 294 → 2026-12-22 292（-2）
 
 
 ---

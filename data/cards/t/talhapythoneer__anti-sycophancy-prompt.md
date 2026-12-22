@@ -1,6 +1,6 @@
 # talhapythoneer/anti-sycophancy-prompt
 
-⭐ 29 · MIT · 推送 2026-09-16 · [GitHub](https://github.com/talhapythoneer/anti-sycophancy-prompt) · 个人维护
+⭐ 30 · MIT · 推送 2026-09-16 · [GitHub](https://github.com/talhapythoneer/anti-sycophancy-prompt) · 个人维护
 
 **抑制 AI 谄媚行为的系统提示词，附 42 条来源文献**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "talhapythoneer/anti-sycophancy-prompt 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 23 --> 30
-    line [24, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-06", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 23 --> 31
+    line [24, 26, 27, 28, 29, 30]
 ```
 
-2026-11-22 24 → 2026-12-21 29（+5）
+2026-11-23 24 → 2026-12-22 30（+6）
 
 
 ---

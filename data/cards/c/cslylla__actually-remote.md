@@ -1,6 +1,6 @@
 # cslylla/actually-remote
 
-⭐ 14 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/cslylla/actually-remote) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cslylla/actually-remote) · 个人维护
 
 **自托管全球远程职位监控机器人：AI 打分并每日推送匹配职位**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cslylla/actually-remote 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lufox-digital/jira-skill
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
 
 **让 AI agent 操作 Jira 的技能插件：issue/工时/sprint 命令行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/jira-skill 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-21"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-12-05", "2026-12-22"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-12-05 93 → 2026-12-21 93（+0）
+2026-12-05 93 → 2026-12-22 94（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JamieLivingstone/ArchStudio
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JamieLivingstone/ArchStudio) · [官网](https://archstudio.app) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JamieLivingstone/ArchStudio) · [官网](https://archstudio.app) · 个人维护
 
 **理解系统架构的架构图编辑器，AI 改动可像 PR 逐条审阅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JamieLivingstone/ArchStudio 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-22"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-22 33 → 2026-12-21 35（+2）
+2026-11-23 33 → 2026-12-22 35（+2）
 
 
 ---

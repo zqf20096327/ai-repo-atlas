@@ -1,6 +1,6 @@
 # ngoducthangqt-maker/Morign
 
-⭐ 11 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ngoducthangqt-maker/Morign) · 个人维护 · 中文 README
+⭐ 49 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ngoducthangqt-maker/Morign) · 个人维护 · 中文 README
 
 **给团队搭建带知识库问答与 MCP 工具的聊天后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ngoducthangqt-maker/Morign 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-17", "2026-12-22"]
+    y-axis "stars" 8 --> 52
+    line [11, 49]
 ```
 
-2026-12-17 11 → 2026-12-21 11（+0）
+2026-12-17 11 → 2026-12-22 49（+38）
 
 
 ---

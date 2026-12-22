@@ -1,6 +1,6 @@
 # autodevx/legal-skills
 
-⭐ 24 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/autodevx/legal-skills) · [官网](https://github.com/autodevx) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-10-23 · [GitHub](https://github.com/autodevx/legal-skills) · [官网](https://github.com/autodevx) · 组织维护
 
 **巴西法律业务 Claude 技能集：CNJ 解析、合同审查、或有负债报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "autodevx/legal-skills 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-22 21 → 2026-12-21 24（+3）
+2026-11-23 21 → 2026-12-22 25（+4）
 
 
 ---

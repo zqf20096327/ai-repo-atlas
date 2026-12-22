@@ -1,6 +1,6 @@
 # summarizepaper/summarizepaper
 
-⭐ 321 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/summarizepaper/summarizepaper) · [官网](https://www.summarizepaper.com) · 个人维护
+⭐ 322 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/summarizepaper/summarizepaper) · [官网](https://www.summarizepaper.com) · 个人维护
 
 **面向研究人员的论文摘要、全文问答与文献追踪工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "summarizepaper/summarizepaper 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 317 --> 322
-    line [318, 319, 320, 321, 321]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 317 --> 323
+    line [318, 319, 320, 321, 322]
 ```
 
-2026-11-22 318 → 2026-12-21 321（+3）
+2026-11-23 318 → 2026-12-22 322（+4）
 
 
 ---

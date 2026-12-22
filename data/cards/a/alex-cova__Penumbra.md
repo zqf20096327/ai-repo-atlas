@@ -1,6 +1,6 @@
 # alex-cova/Penumbra
 
-⭐ 16 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
+⭐ 17 · C · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/alex-cova/Penumbra) · [官网](https://umbraeditor.com) · 个人维护
 
 **Mac 原生代码编辑器 Umbra 与底层文本引擎库 Penumbra**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alex-cova/Penumbra 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 9 --> 17
-    line [10, 12, 14, 15, 16, 16]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 9 --> 18
+    line [10, 12, 14, 15, 16, 17]
 ```
 
-2026-11-29 10 → 2026-12-21 16（+6）
+2026-11-29 10 → 2026-12-22 17（+7）
 
 
 ---

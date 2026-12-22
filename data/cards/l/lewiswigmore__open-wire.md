@@ -1,6 +1,6 @@
 # lewiswigmore/open-wire
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
 
 **把 VS Code 已注册的语言模型以 OpenAI 兼容 REST API 暴露给本机调用者**
 
@@ -46,12 +46,12 @@ VS Code 扩展，基于官方 Language Model API（vscode.lm.selectChatModels）
 ```mermaid
 xychart-beta
     title "lewiswigmore/open-wire 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-22 42 → 2026-12-21 42（+0）
+2026-11-23 42 → 2026-12-22 42（+0）
 
 
 ---

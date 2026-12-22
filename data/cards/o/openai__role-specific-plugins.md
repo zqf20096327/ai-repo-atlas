@@ -1,6 +1,6 @@
 # openai/role-specific-plugins
 
-⭐ 572 · 推送 2026-09-30 · [GitHub](https://github.com/openai/role-specific-plugins) · 组织维护
+⭐ 573 · 推送 2026-09-30 · [GitHub](https://github.com/openai/role-specific-plugins) · 组织维护
 
 **面向 Codex 的角色专用插件模板仓库（占位）**
 
@@ -40,13 +40,13 @@ openai 名下的 Role-Specific Plugins 仓库，README 仅说明这是即将推�
 
 ```mermaid
 xychart-beta
-    title "openai/role-specific-plugins 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 562 --> 573
-    line [563, 566, 572]
+    title "openai/role-specific-plugins 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 562 --> 574
+    line [563, 566, 572, 573]
 ```
 
-2026-11-22 563 → 2026-12-21 572（+9）
+2026-11-23 563 → 2026-12-22 573（+10）
 
 
 ---

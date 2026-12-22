@@ -1,6 +1,6 @@
 # wuwangzhang1216/claude-code-source-all-in-one
 
-⭐ 90 · TypeScript · 推送 2026-05-28 · [GitHub](https://github.com/wuwangzhang1216/claude-code-source-all-in-one) · 个人维护 · 中文 README
+⭐ 91 · TypeScript · 推送 2026-05-28 · [GitHub](https://github.com/wuwangzhang1216/claude-code-source-all-in-one) · 个人维护 · 中文 README
 
 **Claude Code 源码镜像+18篇架构解析文章，可本地从源码运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wuwangzhang1216/claude-code-source-all-in-one 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
 ```
 
-2026-11-22 90 → 2026-12-21 90（+0）
+2026-11-23 90 → 2026-12-22 91（+1）
 
 
 ---

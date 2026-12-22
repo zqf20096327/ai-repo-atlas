@@ -1,6 +1,6 @@
 # zeozeozeo/ellama
 
-⭐ 94 · Rust · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/zeozeozeo/ellama) · [官网](https://zeozeozeo.github.io/ellama/) · 个人维护
+⭐ 92 · Rust · Apache-2.0 · 推送 2026-04-08 · [GitHub](https://github.com/zeozeozeo/ellama) · [官网](https://zeozeozeo.github.io/ellama/) · 个人维护
 
 **与本地/远程 Ollama 实例对话的桌面聊天界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zeozeozeo/ellama 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 93 --> 95
-    line [94, 94]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 91 --> 95
+    line [94, 92]
 ```
 
-2026-11-22 94 → 2026-12-21 94（+0）
+2026-11-23 94 → 2026-12-22 92（-2）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Felix-Forever/hermes-agent-desktop 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-22 68 → 2026-12-21 68（+0）
+2026-11-23 68 → 2026-12-22 68（+0）
 
 
 ---

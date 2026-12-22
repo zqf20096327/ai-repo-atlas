@@ -1,6 +1,6 @@
 # matrixorigin/Astra
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/matrixorigin/Astra) · 组织维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/matrixorigin/Astra) · 组织维护
 
 **企业级 agent 的自托管运行时：管上下文、权限与执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matrixorigin/Astra 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-22"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-22 36 → 2026-12-21 38（+2）
+2026-11-23 36 → 2026-12-22 38（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ssmall256/mlx-audio-separator
 
-⭐ 27 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/ssmall256/mlx-audio-separator) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/ssmall256/mlx-audio-separator) · 个人维护
 
 **Apple Silicon 上 MLX 原生的人声/伴奏分轨工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ssmall256/mlx-audio-separator 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 24 --> 28
-    line [26, 25, 26, 27, 27]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 24 --> 29
+    line [26, 25, 26, 27, 28]
 ```
 
-2026-11-22 26 → 2026-12-21 27（+1）
+2026-11-23 26 → 2026-12-22 28（+2）
 
 
 ---

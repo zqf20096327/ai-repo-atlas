@@ -1,6 +1,6 @@
 # DocumentAtom/DocumentAtom
 
-⭐ 55 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DocumentAtom/DocumentAtom) · 组织维护
+⭐ 56 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DocumentAtom/DocumentAtom) · 组织维护
 
 **把各类文档拆解为结构化原子片段的解析与分块库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DocumentAtom/DocumentAtom 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-22 54 → 2026-12-21 55（+1）
+2026-11-23 54 → 2026-12-22 56（+2）
 
 
 ---

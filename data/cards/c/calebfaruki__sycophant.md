@@ -1,6 +1,6 @@
 # calebfaruki/sycophant
 
-⭐ 18 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/calebfaruki/sycophant) · 个人维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/calebfaruki/sycophant) · 个人维护
 
 **自托管运行的自主 AI agent 零信任隔离框架**
 
@@ -46,12 +46,12 @@ Sycophant 将自主 AI agent 托管在遵循最小权限、零知识与纵深防
 ```mermaid
 xychart-beta
     title "calebfaruki/sycophant 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

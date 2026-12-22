@@ -1,6 +1,6 @@
 # pieria-art/Pieria
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
 
 **自托管的数字画框系统：把电视/显示器/墨水屏变成博物馆展墙**
 
@@ -41,6 +41,18 @@
 > L11: Open source, self-hosted, no subscription, no account — and nothing a vendor can switch off.
 > L95: ### Connect a Model (optional, in-app — applies to both paths)
 > L96: Pieria works immediately without any AI — the starter art ships with full placards, and the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pieria-art/Pieria 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-21 12 → 2026-12-22 15（+3）
 
 
 ---

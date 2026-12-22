@@ -1,6 +1,6 @@
 # Luwi-developers/Luwi
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Luwi-developers/Luwi) · [官网](https://github.com/Luwi-developers/Luwi/releases) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luwi-developers/Luwi) · [官网](https://github.com/Luwi-developers/Luwi/releases) · 个人维护 · 中文 README
 
 **让 AI 操作安卓手机的端侧 Agent 应用（dsh 移植）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Luwi-developers/Luwi 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-22"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

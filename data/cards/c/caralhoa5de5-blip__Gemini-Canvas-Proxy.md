@@ -1,6 +1,6 @@
 # caralhoa5de5-blip/Gemini-Canvas-Proxy
 
-⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy) · 个人维护
 
 **把免费 Gemini Canvas 会话转为本地 OpenAI 兼容 API 端点**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "caralhoa5de5-blip/Gemini-Canvas-Proxy 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 11 --> 14
-    line [13, 12, 12]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 10 --> 43
+    line [13, 12, 41]
 ```
 
-2026-12-17 13 → 2026-12-21 12（-1）
+2026-12-17 13 → 2026-12-22 41（+28）
 
 
 ---

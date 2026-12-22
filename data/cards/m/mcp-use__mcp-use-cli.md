@@ -1,6 +1,6 @@
 # mcp-use/mcp-use-cli
 
-⭐ 53 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/mcp-use/mcp-use-cli) · [官网](https://github.com/mcp-use/mcp-use/tree/main/libraries/typescript/packages/cli) · 组织维护
+⭐ 53 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/mcp-use/mcp-use-cli) · [官网](https://github.com/mcp-use/mcp-use/tree/main/libraries/typescript/packages/cli) · 组织维护
 
 **mcp-use 框架的 CLI：开发服务器与 MCP 客户端工具**
 
@@ -45,12 +45,12 @@ mcp-use monorepo 中 @mcp-use/cli 包的只读镜像，提供预构建 CLI、开
 ```mermaid
 xychart-beta
     title "mcp-use/mcp-use-cli 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-22 53 → 2026-12-21 53（+0）
+2026-11-23 53 → 2026-12-22 53（+0）
 
 
 ---

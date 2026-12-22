@@ -1,6 +1,6 @@
 # ProjectChrysalis/Chrysalis-Engine
 
-⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ProjectChrysalis/Chrysalis-Engine) · [官网](https://projectchrysalis.github.io) · 组织维护
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ProjectChrysalis/Chrysalis-Engine) · [官网](https://projectchrysalis.github.io) · 组织维护
 
 **可通过对话改造的自托管 AI 前端：内置 agent 修改应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ProjectChrysalis/Chrysalis-Engine 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-13", "2026-12-22"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-22 33 → 2026-12-21 35（+2）
+2026-11-23 33 → 2026-12-22 35（+2）
 
 
 ---

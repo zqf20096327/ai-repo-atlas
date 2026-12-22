@@ -45,13 +45,13 @@ Vercel 维护的 provider-agnostic TypeScript 工具包，提供统一 API 生�
 
 ```mermaid
 xychart-beta
-    title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    title "NavyAccountant/AI-SDK-TypeScript-Toolkit 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-21", "2026-12-22"]
     y-axis "stars" 114 --> 142
-    line [116, 140]
+    line [116, 140, 140]
 ```
 
-2026-12-10 116 → 2026-12-21 140（+24）
+2026-12-10 116 → 2026-12-22 140（+24）
 
 
 ---

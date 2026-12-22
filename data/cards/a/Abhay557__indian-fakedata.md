@@ -1,6 +1,6 @@
 # Abhay557/indian-fakedata
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhay557/indian-fakedata) · [官网](https://abhay557.github.io/indian-fakedata/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Abhay557/indian-fakedata) · [官网](https://abhay557.github.io/indian-fakedata/) · 个人维护
 
 **面向测试与研究者生成符合印度人口统计的合成档案数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Abhay557/indian-fakedata 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # zum1nok41513-dotcom/japanese-feynman-tutor-skill
 
-⭐ 17 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/japanese-feynman-tutor-skill) · 个人维护 · 中文 README
+⭐ 18 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/japanese-feynman-tutor-skill) · 个人维护 · 中文 README
 
 **面向日语学习者的费曼五步法 Agent Skill，生成注音教学网页与 Obsidian 笔记**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zum1nok41513-dotcom/japanese-feynman-tutor-skill 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13 --> 18
-    line [14, 16, 17]
+    title "zum1nok41513-dotcom/japanese-feynman-tutor-skill 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 19
+    line [14, 16, 17, 18]
 ```
 
-2026-12-19 14 → 2026-12-21 17（+3）
+2026-12-19 14 → 2026-12-22 18（+4）
 
 
 ---

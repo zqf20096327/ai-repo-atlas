@@ -1,6 +1,6 @@
 # enricollen/rag-conversational-agent
 
-⭐ 49 · Python · 推送 2025-12-25 · [GitHub](https://github.com/enricollen/rag-conversational-agent) · [官网](https://medium.com/@nello.enrico/how-to-build-a-python-flask-rag-chat-with-documents-cf5de7b05399) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 RAG 聊天机器人：基于个人 PDF 文档问答**
 

@@ -1,6 +1,6 @@
 # Zhengyuuuui/minimax2api
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zhengyuuuui/minimax2api) · 个人维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Zhengyuuuui/minimax2api) · 个人维护 · 中文 README
 
 **给开发者的 MiniMax Agent 账号池反代网关，转换为 OpenAI/Anthropic API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zhengyuuuui/minimax2api 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19]
+    title "Zhengyuuuui/minimax2api 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-22 15 → 2026-12-21 19（+4）
+2026-11-23 15 → 2026-12-22 20（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeepL/deepl-cli
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DeepL/deepl-cli) · [官网](https://www.deepl.com) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DeepL/deepl-cli) · [官网](https://www.deepl.com) · 组织维护
 
 **面向开发者的命令行工具：调用 DeepL API 做翻译与写作润色**
 
@@ -47,12 +47,12 @@ DeepL 官方的 TypeScript 命令行客户端，封装 DeepL 翻译、Write 与 
 ```mermaid
 xychart-beta
     title "DeepL/deepl-cli 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 53 --> 59
-    line [55, 54, 55, 56, 57, 58, 58]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 53 --> 60
+    line [55, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-22 55 → 2026-12-21 58（+3）
+2026-11-23 55 → 2026-12-22 59（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Generated-Computers/GCPU
 
-⭐ 350 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
+⭐ 353 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
 
 **把 AI agent 的运行时整个搬进 GPU 的系统**
 
@@ -46,13 +46,13 @@ GCPU 将调度器、agent 内存、文件系统、shell 与工具全部构建在
 
 ```mermaid
 xychart-beta
-    title "Generated-Computers/GCPU 星数(近 10 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 383
-    line [17, 25, 86, 188, 207, 212, 297, 331, 343, 350]
+    title "Generated-Computers/GCPU 星数(近 11 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 386
+    line [17, 25, 86, 188, 207, 212, 297, 331, 343, 350, 353]
 ```
 
-2026-12-12 17 → 2026-12-21 350（+333）
+2026-12-12 17 → 2026-12-22 353（+336）
 
 
 ---

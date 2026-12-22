@@ -1,6 +1,6 @@
 # montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide
 
-⭐ 75 · 推送 2026-12-10 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 83 · 推送 2026-12-10 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向研发团队的 CoreGold 虚拟卡开卡充值教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "montimazumder14-del/coregold-usdt-vcc-mckinsey-12t-ai-economy-34b-ai-coding-tools-finops-guide 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 0 --> 82
-    line [5, 30, 38, 60, 62, 75, 75]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 0 --> 90
+    line [5, 30, 38, 60, 62, 75, 83]
 ```
 
-2026-12-12 5 → 2026-12-21 75（+70）
+2026-12-12 5 → 2026-12-22 83（+78）
 
 
 ---

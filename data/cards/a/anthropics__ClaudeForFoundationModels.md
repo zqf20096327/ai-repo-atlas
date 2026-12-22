@@ -1,6 +1,6 @@
 # anthropics/ClaudeForFoundationModels
 
-⭐ 394 · Swift · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/anthropics/ClaudeForFoundationModels) · 组织维护
+⭐ 396 · Swift · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/ClaudeForFoundationModels) · 组织维护
 
 **将 Claude 接入 Apple Foundation Models 框架的 Swift 适配包**
 
@@ -45,13 +45,13 @@ Anthropic 官方维护的 Swift 包，把 Claude 包装为符合 Apple Foundatio
 
 ```mermaid
 xychart-beta
-    title "anthropics/ClaudeForFoundationModels 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 368 --> 396
-    line [370, 371, 373, 375, 376, 378, 380, 382, 384, 385, 386, 389, 391, 393, 394]
+    title "anthropics/ClaudeForFoundationModels 星数(近 16 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 368 --> 398
+    line [370, 371, 373, 375, 376, 378, 380, 382, 384, 385, 386, 389, 391, 393, 394, 396]
 ```
 
-2026-11-22 370 → 2026-12-21 394（+24）
+2026-11-23 370 → 2026-12-22 396（+26）
 
 
 ---

@@ -45,12 +45,12 @@ Yuuri-EDA 运行在 Windows 电脑上的本地照片编辑器，将浏览器内�
 ```mermaid
 xychart-beta
     title "nguyenminhhieu19nht/Yuuri-EDA 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

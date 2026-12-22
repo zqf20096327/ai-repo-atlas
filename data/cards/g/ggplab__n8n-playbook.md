@@ -1,6 +1,6 @@
 # ggplab/n8n-playbook
 
-⭐ 117 · Python · 推送 2026-09-18 · [GitHub](https://github.com/ggplab/n8n-playbook) · 组织维护 · 中文 README
+⭐ 117 · Python · 推送 2026-12-21 · [GitHub](https://github.com/ggplab/n8n-playbook) · 组织维护 · 中文 README
 
 **n8n 书籍配套资源库：实例工作流、速查表与入门指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ggplab/n8n-playbook 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 115 --> 118
     line [116, 117, 117]
 ```
 
-2026-11-22 116 → 2026-12-21 117（+1）
+2026-11-23 116 → 2026-12-22 117（+1）
 
 
 ---

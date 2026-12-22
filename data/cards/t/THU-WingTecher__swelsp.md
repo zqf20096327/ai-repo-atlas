@@ -1,6 +1,6 @@
 # THU-WingTecher/swelsp
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护 · 中文 README
 
 **为编码 Agent 提供 LSP 语义代码导航工具的安装器**
 
@@ -45,12 +45,12 @@ SWELSP 通过一条安装命令为 Claude Code 等编码 Agent 接入三个基�
 ```mermaid
 xychart-beta
     title "THU-WingTecher/swelsp 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 20
+    line [3, 19]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 19（+16）
 
 
 ---

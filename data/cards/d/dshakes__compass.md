@@ -1,6 +1,6 @@
 # dshakes/compass
 
-⭐ 24 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/dshakes/compass) · [官网](https://dshakes.github.io/compass/) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dshakes/compass) · [官网](https://dshakes.github.io/compass/) · 个人维护
 
 **为 Claude Code/Codex/Gemini 编码代理提供护栏、预算上限与自修复 PR 循环的配置层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dshakes/compass 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

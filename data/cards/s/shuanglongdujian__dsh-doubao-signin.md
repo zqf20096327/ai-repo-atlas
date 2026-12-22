@@ -1,6 +1,6 @@
 # shuanglongdujian/dsh-doubao-signin
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shuanglongdujian/dsh-doubao-signin) · [官网](https://github.com/shuanglongdujian/dsh-doubao-signin) · 个人维护 · 中文 README
 
 **让 DeepSeek Harness 用户接入豆包账号的对话/识图/生图/签到插件**
 
@@ -47,12 +47,12 @@ DeepSeek Harness 的插件，使用用户自己的豆包账号在本机完成：
 ```mermaid
 xychart-beta
     title "shuanglongdujian/dsh-doubao-signin 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 6 --> 19
-    line [7, 12, 13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 6 --> 21
+    line [7, 12, 13, 14, 15, 16, 17, 18, 20]
 ```
 
-2026-12-10 7 → 2026-12-21 18（+11）
+2026-12-10 7 → 2026-12-22 20（+13）
 
 
 ---

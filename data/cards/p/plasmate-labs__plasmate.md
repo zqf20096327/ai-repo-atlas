@@ -1,6 +1,6 @@
 # plasmate-labs/plasmate
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/plasmate-labs/plasmate) · [官网](https://docs.plasmate.app) · 组织维护
 
 **面向 agent 的浏览器引擎：HTML 转结构化 SOM 输出**
 
@@ -45,13 +45,13 @@ Rust 编写的浏览器引擎，将 HTML 编译为可供 LLM 推理的结构化 
 
 ```mermaid
 xychart-beta
-    title "plasmate-labs/plasmate 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    title "plasmate-labs/plasmate 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 40 --> 43
+    line [41, 42, 42]
 ```
 
-2026-11-22 40 → 2026-12-21 42（+2）
+2026-11-23 41 → 2026-12-22 42（+1）
 
 
 ---

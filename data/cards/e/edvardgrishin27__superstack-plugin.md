@@ -1,6 +1,6 @@
 # edvardgrishin27/superstack-plugin
 
-⭐ 23 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/edvardgrishin27/superstack-plugin) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/edvardgrishin27/superstack-plugin) · 个人维护
 
 **面向非程序员的 Claude Code 插件：口述需求，验证通过才交付**
 
@@ -45,13 +45,13 @@ SUPERSTACK 是一个 Claude Code 插件（另支持 Google Antigravity 与 DeepS
 
 ```mermaid
 xychart-beta
-    title "edvardgrishin27/superstack-plugin 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 17 --> 24
-    line [18, 21, 22, 23]
+    title "edvardgrishin27/superstack-plugin 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 17 --> 25
+    line [18, 21, 22, 23, 24]
 ```
 
-2026-11-22 18 → 2026-12-21 23（+5）
+2026-11-23 18 → 2026-12-22 24（+6）
 
 
 ---

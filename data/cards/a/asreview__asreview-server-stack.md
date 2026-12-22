@@ -1,6 +1,6 @@
 # asreview/asreview-server-stack
 
-⭐ 10 · Dockerfile · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asreview/asreview-server-stack) · [官网](https://asreview.ai) · 组织维护
+⭐ 10 · Dockerfile · MIT · 推送 2026-12-21 · [GitHub](https://github.com/asreview/asreview-server-stack) · [官网](https://asreview.ai) · 组织维护
 
 **用 Docker Compose 部署带多用户认证的 ASReview LAB 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asreview/asreview-server-stack 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

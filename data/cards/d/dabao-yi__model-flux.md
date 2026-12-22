@@ -1,6 +1,6 @@
 # dabao-yi/model-flux
 
-⭐ 25 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dabao-yi/model-flux) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/dabao-yi/model-flux) · 个人维护 · 中文 README
 
 **面向 Codex 等客户端的 OpenAI 兼容流量路由与密钥池网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dabao-yi/model-flux 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-19", "2026-12-22"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    line [23, 24, 25, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 25（+2）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

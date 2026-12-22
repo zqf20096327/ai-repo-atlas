@@ -1,6 +1,6 @@
 # hypit-ai/hypitoken
 
-⭐ 98 · Go · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/hypit-ai/hypitoken) · [官网](https://github.com/cashdiffusion/hypitoken) · 组织维护 · 中文 README
+⭐ 99 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hypit-ai/hypitoken) · [官网](https://github.com/cashdiffusion/hypitoken) · 组织维护 · 中文 README
 
 **自托管多租户 LLM API 网关：Claude/Codex 凭据池与美元钱包计费**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hypit-ai/hypitoken 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 85 --> 99
-    line [86, 87, 88, 89, 90, 91, 93, 94, 96, 97, 98, 98]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 85 --> 100
+    line [86, 87, 88, 89, 90, 91, 93, 94, 96, 97, 98, 99]
 ```
 
-2026-11-22 86 → 2026-12-21 98（+12）
+2026-11-23 86 → 2026-12-22 99（+13）
 
 
 ---

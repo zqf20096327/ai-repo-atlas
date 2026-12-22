@@ -1,6 +1,6 @@
 # kyegomez/BitNet
 
-⭐ 1,955 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kyegomez/BitNet) · [官网](https://discord.gg/qUtxnK2NMf) · 个人维护
+⭐ 1,955 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/BitNet) · [官网](https://discord.gg/qUtxnK2NMf) · 个人维护
 
 **BitNet 论文的 PyTorch 实现：1-bit Transformer 模块库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kyegomez/BitNet 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 1948 --> 1957
-    line [1949, 1950, 1951, 1952, 1954, 1955, 1956, 1955, 1955]
+    title "kyegomez/BitNet 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 1949 --> 1957
+    line [1950, 1951, 1952, 1954, 1955, 1956, 1955, 1955]
 ```
 
-2026-11-22 1,949 → 2026-12-21 1,955（+6）
+2026-11-23 1,950 → 2026-12-22 1,955（+5）
 
 
 ---

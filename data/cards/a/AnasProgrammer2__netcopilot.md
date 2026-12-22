@@ -1,6 +1,6 @@
 # AnasProgrammer2/netcopilot
 
-⭐ 14 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AnasProgrammer2/netcopilot) · [官网](https://netcopilot.app) · 个人维护
+⭐ 15 · TypeScript · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/AnasProgrammer2/netcopilot) · [官网](https://netcopilot.app) · 个人维护
 
 **给网络工程师的 AI SSH 客户端，ARIA 只读诊断网络故障**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AnasProgrammer2/netcopilot 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

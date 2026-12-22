@@ -1,6 +1,6 @@
 # Arvincreator/project-golem
 
-⭐ 643 · JavaScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/Arvincreator/project-golem) · 个人维护 · 中文 README
+⭐ 642 · JavaScript · NOASSERTION · 推送 2026-06-22 · [GitHub](https://github.com/Arvincreator/project-golem) · 个人维护 · 中文 README
 
 **面向个人的 OS 级自主 AI 代理系统：可对话、行动、长期记忆**
 
@@ -47,12 +47,12 @@ Node.js 实现的 AI 工作系统，将语言模型与操作能力整合在同�
 ```mermaid
 xychart-beta
     title "Arvincreator/project-golem 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-22"]
     y-axis "stars" 641 --> 645
-    line [642, 643, 644, 643, 643]
+    line [642, 643, 644, 643, 642]
 ```
 
-2026-11-22 642 → 2026-12-21 643（+1）
+2026-11-23 642 → 2026-12-22 642（+0）
 
 
 ---

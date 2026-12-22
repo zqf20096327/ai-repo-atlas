@@ -1,6 +1,6 @@
 # MK2112/nn-zero-to-hero-notes
 
-⭐ 257 · Jupyter Notebook · MIT · 推送 2026-11-29 · [GitHub](https://github.com/MK2112/nn-zero-to-hero-notes) · 个人维护
+⭐ 258 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MK2112/nn-zero-to-hero-notes) · 个人维护
 
 **Karpathy「神经网络从零到英雄」课程的笔记合集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "MK2112/nn-zero-to-hero-notes 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 251 --> 258
-    line [252, 253, 254, 255, 256, 257]
+    title "MK2112/nn-zero-to-hero-notes 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 251 --> 259
+    line [252, 253, 254, 255, 256, 257, 258]
 ```
 
-2026-11-22 252 → 2026-12-21 257（+5）
+2026-11-23 252 → 2026-12-22 258（+6）
 
 
 ---

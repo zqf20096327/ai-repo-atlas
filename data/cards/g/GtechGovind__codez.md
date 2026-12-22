@@ -1,6 +1,6 @@
 # GtechGovind/codez
 
-⭐ 3 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/GtechGovind/codez) · [官网](https://gtechgovind.github.io/codez/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GtechGovind/codez) · [官网](https://gtechgovind.github.io/codez/) · 个人维护
 
 **开源 Rust 桌面端编码 Agent，自选模型自主改码跑测试**
 
@@ -40,6 +40,18 @@
 > L3: ### The open source AI coding agent, as a fast native desktop app.
 > L23: **Describe the task. Watch it ship.** Codez explores your code, writes the change, runs your build and your tests, 
 > L34: |**🔓 Every model, no lock-in**|Anthropic, OpenAI, Gemini, Groq, xAI, DeepSeek, OpenRouter, Ollama or your own serve
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GtechGovind/codez 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

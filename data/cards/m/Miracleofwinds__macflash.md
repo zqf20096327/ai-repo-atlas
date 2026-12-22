@@ -1,6 +1,6 @@
 # Miracleofwinds/macflash
 
-⭐ 19 · Objective-C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
+⭐ 22 · Objective-C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miracleofwinds/macflash) · [官网](https://miracleofwinds.github.io/macflash/) · 个人维护 · 中文 README
 
 **在 16–128 GB Mac 上本地运行 Qwen4-35B-A3B 的推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Miracleofwinds/macflash 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 14 --> 20
-    line [15, 17, 19]
+    title "Miracleofwinds/macflash 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 14 --> 23
+    line [15, 17, 19, 22]
 ```
 
-2026-12-18 15 → 2026-12-21 19（+4）
+2026-12-18 15 → 2026-12-22 22（+7）
 
 
 ---

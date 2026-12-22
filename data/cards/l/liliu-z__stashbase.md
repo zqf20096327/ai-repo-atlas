@@ -1,6 +1,6 @@
 # liliu-z/stashbase
 
-⭐ 1,538 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/liliu-z/stashbase) · [官网](https://stashbase.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI 工作台：为重复性工作沉淀指令与模板供 agent 复用**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，把指令、模板和历史产出保存在本地 Markdow
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

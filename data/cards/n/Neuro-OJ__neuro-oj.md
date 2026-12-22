@@ -1,6 +1,6 @@
 # Neuro-OJ/neuro-oj
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Neuro-OJ/neuro-oj) · [官网](https://neuro-oj.icu) · 组织维护 · 中文 README
+⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Neuro-OJ/neuro-oj) · [官网](https://neuro-oj.icu) · 组织维护 · 中文 README
 
 **面向 AI 竞赛与认证的在线评测平台**
 
@@ -47,12 +47,12 @@ Neuro OJ 是一个开源在线评测平台，覆盖注册、做题、提交、�
 ```mermaid
 xychart-beta
     title "Neuro-OJ/neuro-oj 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 25（+0）
 
 
 ---

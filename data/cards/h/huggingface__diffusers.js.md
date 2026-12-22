@@ -1,6 +1,6 @@
 # huggingface/diffusers.js
 
-⭐ 304 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
+⭐ 316 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/diffusers.js) · 组织维护
 
 **在浏览器中本地运行扩散模型生成图像/视频/音乐**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/diffusers.js 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 44 --> 327
-    line [67, 167, 258, 292, 304]
+    title "huggingface/diffusers.js 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 43 --> 340
+    line [67, 167, 258, 292, 304, 316]
 ```
 
-2026-12-17 67 → 2026-12-21 304（+237）
+2026-12-17 67 → 2026-12-22 316（+249）
 
 
 ---

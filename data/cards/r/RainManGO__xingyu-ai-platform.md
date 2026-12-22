@@ -1,6 +1,6 @@
 # RainManGO/xingyu-ai-platform
 
-⭐ 3,233 · Vue · MIT · 推送 2026-12-17 · [GitHub](https://github.com/RainManGO/xingyu-ai-platform) · [官网](https://rainmango.github.io/xingyu-ai-platform/) · 个人维护 · 中文 README
+⭐ 3,232 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/RainManGO/xingyu-ai-platform) · [官网](https://rainmango.github.io/xingyu-ai-platform/) · 个人维护 · 中文 README
 
 **基于 Vue3+TS+Element-Plus 的中后台管理系统模板**
 
@@ -45,12 +45,12 @@ vue3-composition-admin 是一个管理端模板解决方案，基于 vue3、Type
 ```mermaid
 xychart-beta
     title "RainManGO/xingyu-ai-platform 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 3232 --> 3234
-    line [3233, 3233]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 3231 --> 3234
+    line [3233, 3232]
 ```
 
-2026-12-18 3,233 → 2026-12-21 3,233（+0）
+2026-12-18 3,233 → 2026-12-22 3,232（-1）
 
 
 ---

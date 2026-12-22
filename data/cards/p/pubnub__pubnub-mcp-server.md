@@ -45,12 +45,12 @@ PubNub 官方提供的 Model Context Protocol 服务器，供 Cursor、Claude De
 ```mermaid
 xychart-beta
     title "pubnub/pubnub-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

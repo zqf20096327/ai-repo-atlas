@@ -1,6 +1,6 @@
 # wimo-dev/turno
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wimo-dev/turno) · [官网](https://turno.wimo.dev) · 组织维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wimo-dev/turno) · [官网](https://turno.wimo.dev) · 组织维护
 
 **给编码 agent 用户的 CLI：多账号切换且保留会话、MCP 登录与浏览器**
 
@@ -47,12 +47,12 @@ turno 是面向同时使用工作与个人账号运行编码 agent 的开发者�
 ```mermaid
 xychart-beta
     title "wimo-dev/turno 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 16
-    line [10, 13, 14, 15, 15]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 17
+    line [10, 13, 14, 15, 16]
 ```
 
-2026-11-22 10 → 2026-12-21 15（+5）
+2026-11-23 10 → 2026-12-22 16（+6）
 
 
 ---

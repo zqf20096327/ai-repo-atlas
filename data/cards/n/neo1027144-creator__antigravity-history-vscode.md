@@ -1,6 +1,6 @@
 # neo1027144-creator/antigravity-history-vscode
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/neo1027144-creator/antigravity-history-vscode) · [官网](https://open-vsx.org/extension/neo1027144/antigravity-history) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · Apache-2.0 · 推送 2026-03-30 · [GitHub](https://github.com/neo1027144-creator/antigravity-history-vscode) · [官网](https://open-vsx.org/extension/neo1027144/antigravity-history) · 个人维护 · 中文 README
 
 **VS Code 扩展：浏览、搜索、导出 Antigravity AI 对话记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neo1027144-creator/antigravity-history-vscode 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 49]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 50]
 ```
 
-2026-11-22 48 → 2026-12-21 49（+1）
+2026-11-23 48 → 2026-12-22 50（+2）
 
 
 ---

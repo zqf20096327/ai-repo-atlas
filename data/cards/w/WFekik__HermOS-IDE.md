@@ -1,6 +1,6 @@
 # WFekik/HermOS-IDE
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WFekik/HermOS-IDE) · [官网](https://hermos.is-a.dev/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/WFekik/HermOS-IDE) · [官网](https://hermos.is-a.dev/) · 个人维护
 
 **本地优先的 AI 编码桌面 IDE：自主 agent 本机改码、跑终端、操作浏览器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WFekik/HermOS-IDE 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-18", "2026-12-22"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-22 12 → 2026-12-21 14（+2）
+2026-11-23 12 → 2026-12-22 14（+2）
 
 
 ---

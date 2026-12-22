@@ -1,6 +1,6 @@
 # badgids/comfyui-setup-manager
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/badgids/comfyui-setup-manager) · [官网](https://github.com/badgids/comfyui-setup-manager) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/badgids/comfyui-setup-manager) · [官网](https://github.com/badgids/comfyui-setup-manager) · 个人维护
 
 **ComfyUI 安装管理器：安装、启动、更新、导出 ComfyUI 环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "badgids/comfyui-setup-manager 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 19（+2）
 
 
 ---

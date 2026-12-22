@@ -1,6 +1,6 @@
 # HyunSeob/droidpod
 
-⭐ 618 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
+⭐ 750 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
 **把闲置 Android 手机变成 AI agent 可操作的远程 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HyunSeob/droidpod 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 678
-    line [17, 196, 297, 404, 516, 559, 584, 618]
+    title "HyunSeob/droidpod 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 823
+    line [17, 196, 297, 404, 516, 559, 584, 618, 750]
 ```
 
-2026-12-14 17 → 2026-12-21 618（+601）
+2026-12-14 17 → 2026-12-22 750（+733）
 
 
 ---

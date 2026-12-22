@@ -1,6 +1,6 @@
 # google-deepmind/cryptids
 
-⭐ 84 · Lean · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
+⭐ 86 · Lean · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/google-deepmind/cryptids) · [官网](https://google-deepmind.github.io/cryptids/) · 组织维护
 
 **形式化数学猜想检验与 Busy Beaver 图灵机的 Lean 4 证明库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/cryptids 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 74 --> 85
-    line [75, 76, 75, 76, 75, 76, 77, 79, 81, 83, 84, 84]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 74 --> 87
+    line [75, 76, 75, 76, 75, 76, 77, 79, 81, 83, 84, 86]
 ```
 
-2026-11-22 75 → 2026-12-21 84（+9）
+2026-11-23 75 → 2026-12-22 86（+11）
 
 
 ---

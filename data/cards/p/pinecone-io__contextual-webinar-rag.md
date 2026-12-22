@@ -43,12 +43,12 @@ Pinecone 官方的 Contextual Video RAG 示例实现：将用户放入 data/vide
 ```mermaid
 xychart-beta
     title "pinecone-io/contextual-webinar-rag 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

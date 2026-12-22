@@ -46,12 +46,12 @@ AVC 是一个 Go 编写的命令行管道工具：读取 AI Agent 输出的 JSON
 ```mermaid
 xychart-beta
     title "study8677/Agent_View_Controller-AVC 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-22 69 → 2026-12-21 69（+0）
+2026-11-23 69 → 2026-12-22 69（+0）
 
 
 ---

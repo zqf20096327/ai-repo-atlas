@@ -1,6 +1,6 @@
 # microsoft/agent-forge
 
-⭐ 93 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/microsoft/agent-forge) · 组织维护
+⭐ 94 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/microsoft/agent-forge) · 组织维护
 
 **为 VS Code 项目生成 GitHub Copilot 定制配置文件的多智能体工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/agent-forge 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 90 --> 94
-    line [91, 92, 93, 93]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 90 --> 95
+    line [91, 92, 93, 94]
 ```
 
-2026-11-22 91 → 2026-12-21 93（+2）
+2026-11-23 91 → 2026-12-22 94（+3）
 
 
 ---

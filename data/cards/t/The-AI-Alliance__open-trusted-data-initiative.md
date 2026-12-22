@@ -46,12 +46,12 @@ AI Alliance 的 Open Trusted Data Initiative 工作仓库，目标是为 LLM 预
 ```mermaid
 xychart-beta
     title "The-AI-Alliance/open-trusted-data-initiative 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # amm10090/fanqie-publisher-skill
 
-⭐ 24 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/amm10090/fanqie-publisher-skill) · [官网](https://github.com/amm10090/fanqie-publisher-skill#readme) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-10-25 · [GitHub](https://github.com/amm10090/fanqie-publisher-skill) · [官网](https://github.com/amm10090/fanqie-publisher-skill#readme) · 个人维护 · 中文 README
 
 **AI Agent 用的番茄小说章节自动发布技能（Playwright）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amm10090/fanqie-publisher-skill 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 25（+1）
 
 
 ---

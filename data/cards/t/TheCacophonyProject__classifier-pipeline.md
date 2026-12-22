@@ -1,6 +1,6 @@
 # TheCacophonyProject/classifier-pipeline
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheCacophonyProject/classifier-pipeline) · 组织维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/TheCacophonyProject/classifier-pipeline) · 组织维护
 
 **热成像视频中动物识别分类的 CNN 训练与推理流水线**
 
@@ -46,12 +46,12 @@ TheCacophonyProject 的分类流水线，覆盖热成像（CPTV）动物识别�
 ```mermaid
 xychart-beta
     title "TheCacophonyProject/classifier-pipeline 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

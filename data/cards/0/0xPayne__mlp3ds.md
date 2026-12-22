@@ -1,6 +1,6 @@
 # 0xPayne/mlp3ds
 
-⭐ 11 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0xPayne/mlp3ds) · [官网](https://0xpayne.github.io/mlp3ds/) · 个人维护
+⭐ 10 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/0xPayne/mlp3ds) · [官网](https://0xpayne.github.io/mlp3ds/) · 个人维护
 
 **给 3DS 自制软件开发者的 C99 多层感知机库**
 
@@ -45,13 +45,13 @@ mlp3ds 是面向 Nintendo 3DS homebrew 的 C99 神经网络库，构建多层感
 
 ```mermaid
 xychart-beta
-    title "0xPayne/mlp3ds 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    title "0xPayne/mlp3ds 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 7 --> 12
-    line [8, 10, 11]
+    line [8, 10, 11, 10]
 ```
 
-2026-12-19 8 → 2026-12-21 11（+3）
+2026-12-19 8 → 2026-12-22 10（+2）
 
 
 ---

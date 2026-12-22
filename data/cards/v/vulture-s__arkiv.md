@@ -1,6 +1,6 @@
 # vulture-s/arkiv
 
-⭐ 86 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
+⭐ 86 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
 
 **本地优先的媒体素材管理器，AI 语义搜索找镜头**
 
@@ -47,12 +47,12 @@ arkiv 是面向 DIT 工作流的本地素材元数据层：摄取素材后用 Wh
 ```mermaid
 xychart-beta
     title "vulture-s/arkiv 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22"]
     y-axis "stars" 80 --> 87
     line [81, 82, 84, 85, 86, 86]
 ```
 
-2026-11-22 81 → 2026-12-21 86（+5）
+2026-11-23 81 → 2026-12-22 86（+5）
 
 
 ---

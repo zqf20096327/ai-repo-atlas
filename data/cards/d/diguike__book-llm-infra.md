@@ -1,6 +1,6 @@
 # diguike/book-llm-infra
 
-⭐ 22 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/diguike/book-llm-infra) · [官网](https://inferloop.dev/llm-infra) · 个人维护 · 中文 README
+⭐ 23 · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/diguike/book-llm-infra) · [官网](https://inferloop.dev/llm-infra) · 个人维护 · 中文 README
 
 **面向应用层工程师的 LLM 基础设施实战书（含代码示例）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "diguike/book-llm-infra 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 23（+2）
 
 
 ---

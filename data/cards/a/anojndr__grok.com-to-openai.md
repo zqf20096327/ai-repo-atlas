@@ -1,6 +1,6 @@
 # anojndr/grok.com-to-openai
 
-⭐ 19 · Python · 推送 2026-12-16 · [GitHub](https://github.com/anojndr/grok.com-to-openai) · 个人维护
+⭐ 20 · Python · 推送 2026-12-16 · [GitHub](https://github.com/anojndr/grok.com-to-openai) · 个人维护
 
 **把 grok.com 免费账号转为 OpenAI 兼容 API 的 FastAPI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anojndr/grok.com-to-openai 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-22 17 → 2026-12-21 19（+2）
+2026-11-23 17 → 2026-12-22 20（+3）
 
 
 ---

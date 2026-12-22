@@ -1,6 +1,6 @@
 # PAT0216/paper-trader
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/PAT0216/paper-trader) · [官网](https://paper-trader-ai.streamlit.app/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PAT0216/paper-trader) · [官网](https://paper-trader-ai.streamlit.app/) · 个人维护
 
 **在标普 500 股票上并行运行三种策略并每日自动执行的模拟交易系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PAT0216/paper-trader 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

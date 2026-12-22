@@ -1,6 +1,6 @@
 # x1zzdev/Xazz
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/x1zzdev/Xazz) · 个人维护 · 中文 README
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/x1zzdev/Xazz) · 个人维护 · 中文 README
 
 **Rust 编写的 AI 数据管道 DSL：预处理+训练+隐私治理一脚本**
 
@@ -47,12 +47,12 @@ Xazz 提供一种 .xzz DSL 与 Rust 编译器，将 Polars 预处理、Burn 深�
 ```mermaid
 xychart-beta
     title "x1zzdev/Xazz 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

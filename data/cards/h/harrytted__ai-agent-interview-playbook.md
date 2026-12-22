@@ -1,6 +1,6 @@
 # harrytted/ai-agent-interview-playbook
 
-⭐ 35 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/harrytted/ai-agent-interview-playbook) · [官网](https://harrytted.github.io/ai-agent-interview-playbook/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/harrytted/ai-agent-interview-playbook) · [官网](https://harrytted.github.io/ai-agent-interview-playbook/) · 个人维护 · 中文 README
 
 **面向 AI Agent 岗位求职者的中文面试题解手册（110 题）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harrytted/ai-agent-interview-playbook 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-22 34 → 2026-12-21 35（+1）
+2026-11-23 34 → 2026-12-22 36（+2）
 
 
 ---

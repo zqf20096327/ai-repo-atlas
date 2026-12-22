@@ -45,12 +45,12 @@ MasterMind 是一组纯 Markdown 文件，为 Claude Code、Cursor 和 Codex 三
 ```mermaid
 xychart-beta
     title "mehrad-dm/mastermind 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

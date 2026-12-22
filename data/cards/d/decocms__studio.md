@@ -1,6 +1,6 @@
 # decocms/studio
 
-⭐ 422 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
+⭐ 423 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
 
 **面向 AI agent 的开源上下文层：统一管理 MCP 连接与模型接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "decocms/studio 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 417 --> 423
-    line [418, 419, 420, 421, 422, 422]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 417 --> 424
+    line [418, 419, 420, 421, 422, 423]
 ```
 
-2026-11-22 418 → 2026-12-21 422（+4）
+2026-11-23 418 → 2026-12-22 423（+5）
 
 
 ---

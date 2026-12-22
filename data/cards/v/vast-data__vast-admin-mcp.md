@@ -1,6 +1,6 @@
 # vast-data/vast-admin-mcp
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/vast-data/vast-admin-mcp) · [官网](https://pypi.org/project/vast-admin-mcp/) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/vast-data/vast-admin-mcp) · [官网](https://pypi.org/project/vast-admin-mcp/) · 组织维护
 
 **面向 VAST Data 集群管理的 MCP 服务器，供 AI 助手调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vast-data/vast-admin-mcp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

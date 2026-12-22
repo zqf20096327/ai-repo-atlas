@@ -1,6 +1,6 @@
 # kiyoakii/is-gpt-nerfed
 
-⭐ 263 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/kiyoakii/is-gpt-nerfed) · 个人维护 · 中文 README
+⭐ 262 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/kiyoakii/is-gpt-nerfed) · 个人维护 · 中文 README
 
 **检测 Codex 实际应答模型是否被偷换的 macOS 工具**
 
@@ -45,12 +45,12 @@ macOS 菜单栏应用加 Codex 插件：读取 Codex 每轮会话记录（请求
 ```mermaid
 xychart-beta
     title "kiyoakii/is-gpt-nerfed 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-22"]
     y-axis "stars" 259 --> 264
-    line [262, 261, 260, 261, 263, 263]
+    line [262, 261, 260, 261, 263, 262]
 ```
 
-2026-11-22 262 → 2026-12-21 263（+1）
+2026-11-23 262 → 2026-12-22 262（+0）
 
 
 ---

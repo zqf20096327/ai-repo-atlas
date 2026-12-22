@@ -40,6 +40,18 @@
 > L5: MethodGraph is a local-first desktop app for people who need to understand, implement or reproduce machine-learning 
 > L27: The model never gets the last word. Every quote it returns is matched against the parsed text of the paper, exactly
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yasas-Sri/MethodGraph 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-21 7 → 2026-12-22 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ca750d01e49e` · [字段定义](../../DATASET.md)*

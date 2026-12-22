@@ -1,6 +1,6 @@
 # airmang/python-hwpx-automation
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/airmang/python-hwpx-automation) · [官网](https://pypi.org/project/hwpx-mcp-server/) · 个人维护
 
 **让 AI 代理读写、编辑、校验本地 HWPX 文档的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "airmang/python-hwpx-automation 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 68 --> 73
-    line [69, 70, 71, 72, 72]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 68 --> 74
+    line [69, 70, 71, 72, 73]
 ```
 
-2026-11-22 69 → 2026-12-21 72（+3）
+2026-11-23 69 → 2026-12-22 73（+4）
 
 
 ---

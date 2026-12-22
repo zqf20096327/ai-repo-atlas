@@ -1,6 +1,6 @@
 # morphz-ai/morphz
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
+⭐ 39 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
 
 **给 agent 开发者的结构化上下文运行时（Rust）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "morphz-ai/morphz 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-22 38 → 2026-12-21 38（+0）
+2026-11-23 38 → 2026-12-22 39（+1）
 
 
 ---

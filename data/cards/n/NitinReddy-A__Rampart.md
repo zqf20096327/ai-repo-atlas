@@ -1,6 +1,6 @@
 # NitinReddy-A/Rampart
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NitinReddy-A/Rampart) · [官网](https://rampart.dpdns.org) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NitinReddy-A/Rampart) · [官网](https://rampart.dpdns.org) · 个人维护
 
 **面向开发者的自托管 AppSec 代理：只报告可复现证明的 Web/API 漏洞**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NitinReddy-A/Rampart 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

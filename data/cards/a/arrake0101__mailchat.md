@@ -1,6 +1,6 @@
 # arrake0101/mailchat
 
-⭐ 3 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/arrake0101/mailchat) · 个人维护 · 中文 README
+⭐ 4 · Rust · MIT · 推送 2026-11-15 · [GitHub](https://github.com/arrake0101/mailchat) · 个人维护 · 中文 README
 
 **把标准邮箱做成即时通讯体验的桌面邮件客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arrake0101/mailchat 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-21 3（+0）
+2026-12-09 3 → 2026-12-22 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mxyhi/ok-skills
 
-⭐ 520 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mxyhi/ok-skills) · 个人维护 · 中文 README
+⭐ 521 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mxyhi/ok-skills) · 个人维护 · 中文 README
 
 **AI 编码 agent 的技能与 AGENTS.md 工作流清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mxyhi/ok-skills 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 515 --> 521
-    line [516, 517, 518, 519, 518, 520, 520]
+    title "mxyhi/ok-skills 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 516 --> 522
+    line [517, 518, 519, 518, 520, 521]
 ```
 
-2026-11-22 516 → 2026-12-21 520（+4）
+2026-11-23 517 → 2026-12-22 521（+4）
 
 
 ---

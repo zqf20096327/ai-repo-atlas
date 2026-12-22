@@ -1,6 +1,6 @@
 # QAInsights/awesome-ai-tools
 
-⭐ 38 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/QAInsights/awesome-ai-tools) · [官网](https://ai.dosa.dev) · 组织维护
+⭐ 38 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/QAInsights/awesome-ai-tools) · [官网](https://ai.dosa.dev) · 组织维护
 
 **面向开发者的 AI 编码工具分类策展清单（550+ 工具）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QAInsights/awesome-ai-tools 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38, 38]
+    title "QAInsights/awesome-ai-tools 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38, 38]
 ```
 
-2026-11-22 35 → 2026-12-21 38（+3）
+2026-11-23 36 → 2026-12-22 38（+2）
 
 
 ---

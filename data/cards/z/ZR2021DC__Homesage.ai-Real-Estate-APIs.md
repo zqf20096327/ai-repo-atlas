@@ -1,6 +1,6 @@
 # ZR2021DC/Homesage.ai-Real-Estate-APIs
 
-⭐ 15 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs) · [官网](https://app.homesage.ai/docs) · 组织维护
+⭐ 16 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ZR2021DC/Homesage.ai-Real-Estate-APIs) · [官网](https://app.homesage.ai/docs) · 组织维护
 
 **面向投资者/贷款方的美国房产估值与投资分析 REST API 和 MCP**
 
@@ -47,12 +47,12 @@ Homesage.ai 提供 160M+ 美国房产、200B+ 数据点的商业 API 服务：30
 ```mermaid
 xychart-beta
     title "ZR2021DC/Homesage.ai-Real-Estate-APIs 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 13 → 2026-12-22 16（+3）
 
 
 ---

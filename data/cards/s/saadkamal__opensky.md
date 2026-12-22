@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 6,524 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 7,045 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**语音/文字控制桌面操作的开源 AI 代理（macOS/Win/Linux）**
+**用语音或文字控制桌面操作的 AI 代理（macOS/Windows/Linux）**
 
-基于 Electron 的桌面代理，用户以语音或文字下指令，代理可打开应用、指向按钮、点击、滚动和跨窗口输入。关键机制：本地先行匹配活动窗口控件以减少截图发送，付款/删除等操作前弹出确认，支持按编号选择控件与保存重复工作流。内置语音转文字，可选 ChatGPT 登录、API key、或 Ollama/vLLM 等本地服务器。提供三平台安装包，MIT 许可，应用内 74 种语言文档与自动更新。
+Opensky 是跨 macOS、Windows 和 Linux 的免费桌面 AI 代理：用户通过语音或文字下达指令，它可打开应用、定位按钮、点击、滚动和输入。接入方式包括 ChatGPT 账号登录、OpenAI/Google/OpenRouter/DeepSeek 等 API key，或连接 Ollama、LM Studio、vLLM 等 OpenAI API 兼容服务器；Mac 与 Windows 内置本地语音转文字，本地模式需下载 1.9 GB。提供签名安装包（.dmg/.exe/AppImage），发送、购买、删除等操作前会请求确认，支持 74 种语言的文档与界面本地化。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 语音或文字控制桌面：打开应用、指向按钮、点击、滚动、输入
-- 本地控件匹配，可在不发新截图的情况下指向按钮
-- 发送/购买/删除等操作前展示确认，可选逐步批准
-- 四种 AI 接入方式：ChatGPT 登录、本地模型、API key、自建 OpenAI 兼容服务器
+- 语音或文字控制桌面：打开应用、定位按钮、点击、滚动、输入
+- 多种接入方式：ChatGPT 账号、API key、Ollama/vLLM 等本地服务器
+- Mac/Windows 默认本地语音识别；本地 AI 模式数据不出本机
+- 发送/购买/删除等敏感操作前显示并要求确认
 
 ## 适用场景
 
-- 语音操作电脑完成购物、填表等桌面任务
-- 不想让屏幕和语音离开本机时用本地模型运行
-- 把日常重复操作保存为工作流一键执行
-- Linux（含 Hyprland/GNOME Wayland）上替代仅限 macOS 的商业桌面代理
+- 用语音让 AI 帮我操作桌面应用和网页表单
+- 用本地模型离线控制电脑，数据不出本机
+- 把每天重复的本地命令序列保存为工作流自动执行
+- 在 Linux 上用 Hyprland/GNOME/Wayland 接入桌面控制
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
-> L64: |**Use an API key**|Paste a key from OpenAI, Google, OpenRouter, Vercel, DeepSeek or TrustedRouter. Opensky recogni
 > L65: |**Connect your own server**|Enter the address of Ollama, MonstarX Studio, LM Studio, vLLM, Azure OpenAI or anythin
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "saadkamal/opensky 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 7141
-    line [345, 1321, 4598, 5569, 6105, 6524]
+    title "saadkamal/opensky 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 7715
+    line [345, 1321, 4598, 5569, 6105, 6524, 7045]
 ```
 
-2026-12-16 345 → 2026-12-21 6,524（+6,179）
+2026-12-16 345 → 2026-12-22 7,045（+6,700）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `39f212fc1134` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8091d504a5d2` · [字段定义](../../DATASET.md)*

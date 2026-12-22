@@ -1,6 +1,6 @@
 # anhtester/antigravity-testing-kit
 
-⭐ 159 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/anhtester/antigravity-testing-kit) · [官网](https://anhtester.com) · 个人维护 · 中文 README
+⭐ 158 · JavaScript · MIT · 推送 2026-07-22 · [GitHub](https://github.com/anhtester/antigravity-testing-kit) · [官网](https://anhtester.com) · 个人维护 · 中文 README
 
 **面向越南 Tester 社区的 Antigravity AI Agent 测试配置套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anhtester/antigravity-testing-kit 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-22"]
     y-axis "stars" 154 --> 160
-    line [155, 156, 157, 158, 159, 159]
+    line [155, 156, 157, 158, 159, 158]
 ```
 
-2026-11-22 155 → 2026-12-21 159（+4）
+2026-11-23 155 → 2026-12-22 158（+3）
 
 
 ---

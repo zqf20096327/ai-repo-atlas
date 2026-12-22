@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingzhizhiren/teeho 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    title "mingzhizhiren/teeho 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-22 57 → 2026-12-21 58（+1）
+2026-11-23 58 → 2026-12-22 58（+0）
 
 
 ---

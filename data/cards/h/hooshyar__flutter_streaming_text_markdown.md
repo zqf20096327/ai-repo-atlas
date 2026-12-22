@@ -1,6 +1,6 @@
 # hooshyar/flutter_streaming_text_markdown
 
-⭐ 38 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hooshyar/flutter_streaming_text_markdown) · [官网](https://hooshyar.github.io/flutter_streaming_text_markdown/) · 个人维护
+⭐ 38 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hooshyar/flutter_streaming_text_markdown) · [官网](https://hooshyar.github.io/flutter_streaming_text_markdown/) · 个人维护
 
 **Flutter 组件：将 LLM 流式输出实时渲染为 markdown**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hooshyar/flutter_streaming_text_markdown 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-22 38 → 2026-12-21 38（+0）
+2026-11-23 38 → 2026-12-22 38（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BrainDAO/adk-ts
 
-⭐ 119 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/BrainDAO/adk-ts) · [官网](https://adk.iqai.com) · 组织维护
+⭐ 119 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BrainDAO/adk-ts) · [官网](https://adk.iqai.com) · 组织维护
 
 **TypeScript 原生的多 LLM AI Agent 开发框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BrainDAO/adk-ts 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-22 119 → 2026-12-21 119（+0）
+2026-11-23 119 → 2026-12-22 119（+0）
 
 
 ---

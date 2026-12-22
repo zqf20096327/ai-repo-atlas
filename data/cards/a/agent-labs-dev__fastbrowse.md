@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 239 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
+⭐ 239 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
 **给 agent 接入浏览器的工具：逐动作决策、答案逐条引用页面原文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agent-labs-dev/fastbrowse 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-19", "2026-12-22"]
     y-axis "stars" 231 --> 240
     line [232, 234, 235, 236, 237, 238, 239, 239]
 ```
 
-2026-11-22 232 → 2026-12-21 239（+7）
+2026-11-23 232 → 2026-12-22 239（+7）
 
 
 ---

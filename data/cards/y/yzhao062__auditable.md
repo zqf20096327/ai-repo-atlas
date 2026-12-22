@@ -1,6 +1,6 @@
 # yzhao062/auditable
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yzhao062/auditable) · [官网](https://auditable-ai.readthedocs.io/) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yzhao062/auditable) · [官网](https://auditable-ai.readthedocs.io/) · 个人维护
 
 **对 AI agent 运行做前/中/后三阶段审计的 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yzhao062/auditable 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-22 31 → 2026-12-21 31（+0）
+2026-11-23 31 → 2026-12-22 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucashuizinga/DNAdistiller
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/lucashuizinga/DNAdistiller) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-07-15 · [GitHub](https://github.com/lucashuizinga/DNAdistiller) · 个人维护
 
 **本地解析消费级 DNA 文件生成 12 项长寿基因概要的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lucashuizinga/DNAdistiller 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 13（-1）
 
 
 ---

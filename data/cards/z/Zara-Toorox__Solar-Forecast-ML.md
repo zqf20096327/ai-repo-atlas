@@ -1,6 +1,6 @@
 # Zara-Toorox/Solar-Forecast-ML
 
-⭐ 322 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
+⭐ 322 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Zara-Toorox/Solar-Forecast-ML) · [官网](https://solarforecastml.com/en/) · 个人维护
 
 **Home Assistant 本地 AI 光伏发电量预测集成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zara-Toorox/Solar-Forecast-ML 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
+    title "Zara-Toorox/Solar-Forecast-ML 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 317 --> 324
-    line [318, 319, 321, 322, 323, 322]
+    line [318, 319, 321, 322, 323, 322, 322]
 ```
 
-2026-11-22 318 → 2026-12-21 322（+4）
+2026-11-23 318 → 2026-12-22 322（+4）
 
 
 ---

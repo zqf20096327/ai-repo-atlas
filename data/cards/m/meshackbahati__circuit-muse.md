@@ -1,6 +1,6 @@
 # meshackbahati/circuit-muse
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meshackbahati/circuit-muse) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meshackbahati/circuit-muse) · 个人维护
 
 **桌面单片机电路搭建与仿真工具，内置可操作电路的 AI 助手**
 
@@ -46,12 +46,12 @@ CircuitMuse 是一款桌面应用，用于搭建单片机电路：画布、代�
 ```mermaid
 xychart-beta
     title "meshackbahati/circuit-muse 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-29", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-29 10 → 2026-12-21 11（+1）
+2026-11-29 10 → 2026-12-22 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # alloevil/AgentXRay
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/alloevil/AgentXRay) · [官网](https://alloevil.github.io/AgentXRay/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/alloevil/AgentXRay) · [官网](https://alloevil.github.io/AgentXRay/) · 个人维护 · 中文 README
 
 **本地查看 AI Agent 会话日志、追溯执行证据的 Web 面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alloevil/AgentXRay 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

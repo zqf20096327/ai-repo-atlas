@@ -1,6 +1,6 @@
 # lealone/Lealone
 
-⭐ 2,586 · Java · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/lealone/Lealone) · 组织维护 · 中文 README
+⭐ 2,587 · Java · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/lealone/Lealone) · 组织维护 · 中文 README
 
 **带 AI Agent 的全栈数据库：自然语言生成并运行应用**
 
@@ -45,12 +45,12 @@ Lealone 是一个 NewSQL 数据库项目，8.0 版本加入自进化通用智能
 ```mermaid
 xychart-beta
     title "lealone/Lealone 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-22"]
     y-axis "stars" 2584 --> 2589
-    line [2588, 2586, 2585, 2586, 2586]
+    line [2588, 2586, 2585, 2586, 2587]
 ```
 
-2026-11-22 2,588 → 2026-12-21 2,586（-2）
+2026-11-23 2,588 → 2026-12-22 2,587（-1）
 
 
 ---

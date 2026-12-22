@@ -1,6 +1,6 @@
 # hugomyb/Lume
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/hugomyb/Lume) · [官网](https://uselume.dev) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hugomyb/Lume) · [官网](https://uselume.dev) · 个人维护
 
 **带内联 AI 的本地优先开源终端模拟器，可用手机远程控制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hugomyb/Lume 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-22"]
     y-axis "stars" 22 --> 27
     line [23, 25, 26, 26]
 ```
 
-2026-11-22 23 → 2026-12-21 26（+3）
+2026-11-23 23 → 2026-12-22 26（+3）
 
 
 ---

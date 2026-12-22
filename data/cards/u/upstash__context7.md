@@ -1,10 +1,10 @@
 # upstash/context7
 
-⭐ 66,730 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/upstash/context7) · [官网](https://context7.com) · 组织维护 · 中文 README
+⭐ 66,782 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/upstash/context7) · [官网](https://context7.com) · 组织维护
 
-**为 AI 编码代理提供最新版本库文档的 MCP 服务**
+**为编码 Agent 提供最新版本库文档的 MCP 服务与 CLI**
 
-Context7 从源头拉取特定版本的最新文档与代码示例，注入到用户的编码代理上下文中，减少因训练数据过时导致的旧版示例与幻觉 API。支持两种模式：CLI+Skills（通过 ctx7 命令拉取文档，无需 MCP）与 MCP 服务器模式（resolve-library-id、query-docs 两个工具）。npx ctx7 setup 一条命令完成 OAuth 认证、API key 生成与 skill 安装，可用参数指定 Cursor、Claude 等客户端。本仓库只托管 MCP 服务器源码，API 后端与抓取引擎为私有组件，社区贡献文档的准确性不作保证。
+Context7 从源头拉取最新的、版本特定的库文档与代码示例，注入编码 Agent 的上下文。提供两种模式：CLI + Skills（通过 ctx7 命令取文档，无需 MCP）和 MCP 模式（注册 MCP 服务器，Agent 原生调用文档工具）。支持指定库 ID 与版本匹配，可通过规则自动触发。本仓库托管 MCP 服务器源码，API 后端与爬取引擎为私有组件。使用 MIT 许可，API key 可选以获得更高限速。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ Context7 从源头拉取特定版本的最新文档与代码示例，注入到�
 
 ## 能力要点
 
-- CLI+Skills 与 MCP 服务器两种接入模式
-- resolve-library-id 与 query-docs MCP 工具，支持库 ID 与版本精确匹配
-- npx ctx7 setup 一键配置，支持 --cursor/--claude/--opencode 指定客户端
-- 提供 MCP 服务器、CLI、TypeScript SDK、Vercel AI SDK 工具等多个包
+- CLI+Skills 与 MCP 两种接入模式
+- 按库 ID 与版本精确检索文档
+- 支持 30+ MCP 客户端的手动安装说明
+- 提供 MCP 服务器、CLI、TypeScript SDK 等多个 npm 包
 
 ## 适用场景
 
-- 编码时让代理直接读取所用库的最新版文档
-- 避免生成已废弃 API 或过时版本的代码示例
-- 在 Cursor/Claude Code 等客户端中配置文档检索规则
+- 让编码 Agent 检索所用库的最新文档和代码示例
+- 避免基于过时训练数据生成不存在的 API
+- 为特定库版本查询配置与使用步骤
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L21: Context7 pulls up-to-date, version-specific documentation and code examples straight from the source — and gives th
 > L41: - **CLI + Skills** — installs a skill that guides your agent to fetch docs using `ctx7` CLI commands (no MCP requir
 > L42: - **MCP** — registers a Context7 MCP server so your agent can call documentation tools natively
+> L138: 2- This repository hosts the MCP server’s source code. The supporting components — API backend, parsing engine, an
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "upstash/context7 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 65087 --> 66879
-    line [65236, 65285, 65351, 65461, 65522, 65555, 65587, 65647, 65712, 65785, 65827, 65883, 65938, 65983, 66064, 66188, 66236, 66267, 66325, 66367, 66442, 66479, 66556, 66616, 66673, 66730]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 65136 --> 66931
+    line [65285, 65351, 65461, 65522, 65555, 65587, 65647, 65712, 65785, 65827, 65883, 65938, 65983, 66064, 66188, 66236, 66267, 66325, 66367, 66442, 66479, 66556, 66616, 66673, 66730, 66782]
 ```
 
-2026-11-22 65,236 → 2026-12-21 66,730（+1,494）
+2026-11-23 65,285 → 2026-12-22 66,782（+1,497）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `000da52bcc0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c362564d5ccf` · [字段定义](../../DATASET.md)*

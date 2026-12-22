@@ -1,6 +1,6 @@
 # Pixfanthav/Metheus
 
-⭐ 49 · Kotlin · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Pixfanthav/Metheus) · 组织维护
+⭐ 56 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Pixfanthav/Metheus) · 组织维护
 
 **在骁龙手机 NPU 上离线运行图像生成模型的 Android 应用**
 
@@ -46,13 +46,13 @@ Metheus 是一个 Android 应用，在骁龙手机的 NPU 上运行图像生成�
 
 ```mermaid
 xychart-beta
-    title "Pixfanthav/Metheus 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 37 --> 50
-    line [38, 39, 41, 49]
+    title "Pixfanthav/Metheus 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 37 --> 57
+    line [38, 39, 41, 49, 56]
 ```
 
-2026-12-18 38 → 2026-12-21 49（+11）
+2026-12-18 38 → 2026-12-22 56（+18）
 
 
 ---

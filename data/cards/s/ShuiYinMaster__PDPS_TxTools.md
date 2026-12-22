@@ -1,6 +1,6 @@
 # ShuiYinMaster/PDPS_TxTools
 
-⭐ 18 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ShuiYinMaster/PDPS_TxTools) · 个人维护 · 中文 README
+⭐ 18 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ShuiYinMaster/PDPS_TxTools) · 个人维护 · 中文 README
 
 **给 PDPS 工程师的机器人焊接仿真与离线编程插件集**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "ShuiYinMaster/PDPS_TxTools 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-22"]
     y-axis "stars" 13 --> 19
     line [14, 16, 15, 16, 17, 18, 18]
 ```
 
-2026-11-22 14 → 2026-12-21 18（+4）
+2026-11-23 14 → 2026-12-22 18（+4）
 
 
 ---

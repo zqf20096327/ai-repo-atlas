@@ -1,6 +1,6 @@
 # robzilla1738/Memorwise
 
-⭐ 51 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/robzilla1738/Memorwise) · [官网](https://memorwise.com) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/robzilla1738/Memorwise) · [官网](https://memorwise.com) · 个人维护
 
 **本地优先的开源 NotebookLM 替代品：用任意 LLM 对话文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robzilla1738/Memorwise 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-10", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-10", "2026-12-19", "2026-12-22"]
     y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    line [48, 49, 50, 51, 49]
 ```
 
-2026-11-22 48 → 2026-12-21 51（+3）
+2026-11-23 48 → 2026-12-22 49（+1）
 
 
 ---

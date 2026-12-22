@@ -1,6 +1,6 @@
 # YanKaFei/kitten-punch-screenwriting
 
-⭐ 13 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/kitten-punch-screenwriting) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/YanKaFei/kitten-punch-screenwriting) · 个人维护 · 中文 README
 
 **中文编剧 Agent Skill：剧本开发、续写与证据式诊断**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "YanKaFei/kitten-punch-screenwriting 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-03", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-12-03 10 → 2026-12-21 13（+3）
+2026-12-03 10 → 2026-12-22 14（+4）
 
 
 ---

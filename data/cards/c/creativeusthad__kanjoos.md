@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "creativeusthad/kanjoos 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "creativeusthad/kanjoos 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-20 6 → 2026-12-21 7（+1）
+2026-12-20 6 → 2026-12-22 7（+1）
 
 
 ---

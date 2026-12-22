@@ -1,6 +1,6 @@
 # openai/openai-live-console
 
-⭐ 46 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/openai/openai-live-console) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/openai/openai-live-console) · 组织维护
 
 **面向 gpt-live-1 的本地语音控制台示例，含只读工具与后端委托**
 
@@ -45,13 +45,13 @@ OpenAI 官方提供的本地语音控制台教学示例：用户通过浏览器�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-live-console 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46, 46]
+    title "openai/openai-live-console 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-22 42 → 2026-12-21 46（+4）
+2026-11-23 43 → 2026-12-22 47（+4）
 
 
 ---

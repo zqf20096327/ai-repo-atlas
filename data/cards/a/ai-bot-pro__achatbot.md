@@ -46,12 +46,12 @@ Python 编写的聊天机器人架构库，以 pipeline 设计组织 VAD、ASR�
 ```mermaid
 xychart-beta
     title "ai-bot-pro/achatbot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-22 91 → 2026-12-21 91（+0）
+2026-11-23 91 → 2026-12-22 91（+0）
 
 
 ---

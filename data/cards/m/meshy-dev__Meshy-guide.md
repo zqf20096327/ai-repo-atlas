@@ -1,6 +1,6 @@
 # meshy-dev/Meshy-guide
 
-⭐ 41 · MIT · 推送 2026-05-21 · [GitHub](https://github.com/meshy-dev/Meshy-guide) · [官网](https://www.meshy.ai/) · 组织维护
+⭐ 43 · MIT · 推送 2026-05-21 · [GitHub](https://github.com/meshy-dev/Meshy-guide) · [官网](https://www.meshy.ai/) · 组织维护
 
 **Meshy 教程与工作流中心：AI 文生/图生 3D 资产生成指南**
 
@@ -45,12 +45,12 @@ Meshy 官方维护的使用指南聚合仓库，覆盖其 AI 3D 生成平台（M
 ```mermaid
 xychart-beta
     title "meshy-dev/Meshy-guide 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 43]
 ```
 
-2026-11-22 39 → 2026-12-21 41（+2）
+2026-11-23 39 → 2026-12-22 43（+4）
 
 
 ---

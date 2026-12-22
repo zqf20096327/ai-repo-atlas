@@ -1,6 +1,6 @@
 # weicanie/prisma-ai
 
-⭐ 415 · TypeScript · AGPL-3.0 · 推送 2026-02-17 · [GitHub](https://github.com/weicanie/prisma-ai) · [官网](https://ai.pinkprisma.com) · 个人维护 · 中文 README
+⭐ 414 · TypeScript · AGPL-3.0 · 推送 2026-02-17 · [GitHub](https://github.com/weicanie/prisma-ai) · [官网](https://ai.pinkprisma.com) · 个人维护 · 中文 README
 
 **求职AI co-pilot：简历优化、岗位匹配、面试备战一体平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "weicanie/prisma-ai 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 414 --> 419
-    line [418, 416, 415, 416, 415, 415]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 413 --> 419
+    line [418, 416, 415, 416, 415, 414]
 ```
 
-2026-11-22 418 → 2026-12-21 415（-3）
+2026-11-23 418 → 2026-12-22 414（-4）
 
 
 ---

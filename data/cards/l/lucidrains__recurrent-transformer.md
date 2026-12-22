@@ -1,6 +1,6 @@
 # lucidrains/recurrent-transformer
 
-⭐ 26 · Python · MIT · 推送 2026-10-11 · [GitHub](https://github.com/lucidrains/recurrent-transformer) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/recurrent-transformer) · 个人维护
 
 **哈佛提出的 Recurrent Transformer 的 PyTorch 探索实现（wip）**
 
@@ -43,12 +43,12 @@ lucidrains 对 Harvard 的 Costin-Andrei Oncescu 等人提出的 Recurrent Trans
 ```mermaid
 xychart-beta
     title "lucidrains/recurrent-transformer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 26（+0）
 
 
 ---

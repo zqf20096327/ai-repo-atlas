@@ -41,6 +41,18 @@
 > L5: This list also accompanies our survey on 3D Morphable models:
 > L13: # Morphable Models:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 979 --> 981
+    line [980, 980]
+```
+
+2026-12-21 980 → 2026-12-22 980（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e7f70a6787c8` · [字段定义](../../DATASET.md)*

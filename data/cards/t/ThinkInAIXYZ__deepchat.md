@@ -1,10 +1,10 @@
 # ThinkInAIXYZ/deepchat
 
-⭐ 6,457 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
+⭐ 6,457 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
-**本地优先的 AI Agent 桌面客户端，统一接入云端与本地模型**
+**连接云/本地大模型的本地优先 AI Agent 桌面客户端**
 
-基于 Electron 的开源桌面应用（Windows/macOS/Linux），把模型、工具、Skills、Agent 运行时与长时会话整合在一个应用中。会话遵循 Tape.systems 理念，保留可恢复、可追溯的工作历史与 token 预算检视。支持 MCP（多传输方式与一键安装）、可导入导出的 Skills、ACP 协议 Agent 接入，以及通过 Telegram/飞书/QQBot/Discord/微信 iLink 远程控制会话。模型侧支持多家云 API 与本地 Ollama 管理。许可证为 Apache 2.0。
+基于 Electron 的开源桌面客户端，将模型、工具、Skills、agent 运行时与会话 Tape 集成于一个应用。支持 MCP（Resources/Prompts/Tools、多传输、一键安装）、ACP 外部 agent 集成、可通过 Telegram/飞书/QQBot/Discord/微信 iLink 远程控制会话。按 Tape.systems 理念保存会话历史以便恢复与追溯。提供 Windows/macOS/Linux 安装包，亦可经 Homebrew 安装；模型接入以 API key 或本地 Ollama 配置。采用 Apache License 2.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 本地优先 Agent 桌面客户端，支持 Windows/macOS/Linux
-- Tape 会话记录：可恢复、可追溯、可检视 token 预算
-- 完整 MCP 支持（Resources/Prompts/Tools，多传输）与 Skills 导入导出
-- 通过 Telegram、飞书/Lark、QQBot、Discord、微信 iLink 远程控制会话
+- 统一入口管理云 API（OpenAI/Anthropic/Gemini/DeepSeek 等）与本地 Ollama 模型
+- 完整 MCP 支持：Resources/Prompts/Tools、StreamableHTTP/SSE/Stdio 传输与 DeepLink 一键安装
+- 兼容 Agent Skills 规范，可从文件夹/ZIP/URL 安装并与 Claude Code、Cursor 等工具互导
+- ACP agent 集成与消息应用远程控制会话
 
 ## 适用场景
 
-- 在一个桌面应用中管理多家云模型与本地 Ollama 模型
-- 为对话安装任务型 Skills（代码审查、Office/PDF 处理等）
-- 离开桌面时通过消息应用远程操控进行中的会话
-- 在模型选择器中直接运行 ACP 兼容的编码/任务 Agent
+- 在一个桌面应用中同时使用多个云模型与本地 Ollama 模型对话
+- 通过 MCP 与 Skills 扩展出文档处理、代码审查等任务能力
+- 离开电脑时用 Telegram/飞书等远程操控桌面 AI 会话
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L24: DeepChat is a powerful open-source, local-first AI agent desktop client that brings together models, tools, Skills,
 > L3:  DeepChat - Open-Source Local-First AI Agent Desktop Client
-> L89: - 🤖 **Local-First Agent Desktop Client**
+> L5:  DeepChat is an open-source, local-first AI agent desktop client with rich agent capabilities, designed around the T
+> L24: DeepChat is a powerful open-source, local-first AI agent desktop client that brings together models, tools, Skills,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ThinkInAIXYZ/deepchat 星数(近 25 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 6402 --> 6462
-    line [6407, 6409, 6410, 6407, 6409, 6412, 6414, 6413, 6417, 6422, 6426, 6428, 6429, 6431, 6435, 6440, 6443, 6442, 6440, 6442, 6445, 6446, 6450, 6454, 6457]
+    line [6409, 6410, 6407, 6409, 6412, 6414, 6413, 6417, 6422, 6426, 6428, 6429, 6431, 6435, 6440, 6443, 6442, 6440, 6442, 6445, 6446, 6450, 6454, 6457, 6457]
 ```
 
-2026-11-22 6,407 → 2026-12-21 6,457（+50）
+2026-11-23 6,409 → 2026-12-22 6,457（+48）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `a626a5a51f92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `caf49fe62b76` · [字段定义](../../DATASET.md)*

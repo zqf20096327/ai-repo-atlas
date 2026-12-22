@@ -1,6 +1,6 @@
 # tjdrhs90/flutter-flame-harness
 
-⭐ 61 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/tjdrhs90/flutter-flame-harness) · 个人维护
+⭐ 61 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tjdrhs90/flutter-flame-harness) · 个人维护
 
 **让 AI agent 把 Flutter/Flame 游戏从想法推进到上架的流程编排工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tjdrhs90/flutter-flame-harness 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-22 61 → 2026-12-21 61（+0）
+2026-11-23 61 → 2026-12-22 61（+0）
 
 
 ---

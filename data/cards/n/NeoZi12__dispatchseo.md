@@ -1,6 +1,6 @@
 # NeoZi12/dispatchseo
 
-⭐ 105 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
+⭐ 106 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NeoZi12/dispatchseo) · [官网](https://dispatchseo.com) · 个人维护
 
 **给网站主用的 SEO 自动化后端：AI 研究关键词并生成文章发到你仓库**
 
@@ -47,12 +47,12 @@ DispatchSEO 是一个自托管的 SEO 内容自动化后端：从 Search Console
 ```mermaid
 xychart-beta
     title "NeoZi12/dispatchseo 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 98 --> 106
-    line [99, 100, 102, 103, 104, 105, 105]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 98 --> 107
+    line [99, 100, 102, 103, 104, 105, 106]
 ```
 
-2026-11-22 99 → 2026-12-21 105（+6）
+2026-11-23 99 → 2026-12-22 106（+7）
 
 
 ---

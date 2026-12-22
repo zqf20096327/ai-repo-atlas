@@ -42,6 +42,18 @@
 > L19: - **Tự ghi sổ từ thông báo ngân hàng.** Phím tắt SoChi trên iOS 27 gửi thông báo của MyVIB, ACB ONE, VietinBank iPa
 > L25: - **Trợ lý AI** trả lời câu hỏi về số liệu tháng (Cloudflare Workers AI).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MinhOmega/sochi 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a9d628bad5ad` · [字段定义](../../DATASET.md)*

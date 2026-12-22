@@ -1,6 +1,6 @@
 # vitalii-honchar/go-agent
 
-⭐ 84 · Go · MIT · 推送 2026-05-09 · [GitHub](https://github.com/vitalii-honchar/go-agent) · [官网](https://pkg.go.dev/github.com/vitalii-honchar/go-agent) · 个人维护
+⭐ 85 · Go · MIT · 推送 2026-05-09 · [GitHub](https://github.com/vitalii-honchar/go-agent) · [官网](https://pkg.go.dev/github.com/vitalii-honchar/go-agent) · 个人维护
 
 **Go 语言 AI Agent 构建库：类型安全、可配工具与输出模式**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vitalii-honchar/go-agent 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 83 --> 85
-    line [84, 84]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 83 --> 86
+    line [84, 85]
 ```
 
-2026-11-22 84 → 2026-12-21 84（+0）
+2026-11-23 84 → 2026-12-22 85（+1）
 
 
 ---

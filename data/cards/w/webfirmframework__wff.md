@@ -44,12 +44,12 @@ webfirmframework 的开源模块 wffweb，面向 Java 开发者，用于实时 W
 ```mermaid
 xychart-beta
     title "webfirmframework/wff 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # analyticalrohit/pytorch_fundamentals
 
-⭐ 1,059 · Jupyter Notebook · MIT · 推送 2026-01-06 · [GitHub](https://github.com/analyticalrohit/pytorch_fundamentals) · [官网](https://awesomeneuron.substack.com) · 个人维护
+⭐ 1,058 · Jupyter Notebook · MIT · 推送 2026-01-06 · [GitHub](https://github.com/analyticalrohit/pytorch_fundamentals) · [官网](https://awesomeneuron.substack.com) · 个人维护
 
 **PyTorch 基础入门教程库：张量初始化、运算、索引与重塑**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "analyticalrohit/pytorch_fundamentals 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-22"]
     y-axis "stars" 1055 --> 1060
-    line [1057, 1058, 1056, 1057, 1058, 1059, 1059]
+    line [1057, 1058, 1056, 1057, 1058, 1059, 1058]
 ```
 
-2026-11-22 1,057 → 2026-12-21 1,059（+2）
+2026-11-23 1,057 → 2026-12-22 1,058（+1）
 
 
 ---

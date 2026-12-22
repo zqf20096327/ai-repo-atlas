@@ -1,6 +1,6 @@
 # fzn0x/watchtower
 
-⭐ 229 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/fzn0x/watchtower) · [官网](https://fzn0x.github.io/watchtower/) · 个人维护
+⭐ 230 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/fzn0x/watchtower) · [官网](https://fzn0x.github.io/watchtower/) · 个人维护
 
 **面向授权测试者的 LLM Agent 渗透测试自动化 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fzn0x/watchtower 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 223 --> 230
-    line [224, 225, 226, 227, 228, 227, 228, 229]
+    title "fzn0x/watchtower 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 223 --> 231
+    line [224, 225, 226, 227, 228, 227, 228, 229, 230]
 ```
 
-2026-11-22 224 → 2026-12-21 229（+5）
+2026-11-23 224 → 2026-12-22 230（+6）
 
 
 ---

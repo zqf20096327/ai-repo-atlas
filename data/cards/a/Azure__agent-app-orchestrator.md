@@ -1,6 +1,6 @@
 # Azure/agent-app-orchestrator
 
-⭐ 110 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Azure/agent-app-orchestrator) · [官网](https://aka.ms/agentlz) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Azure/agent-app-orchestrator) · [官网](https://aka.ms/agentlz) · 组织维护
 
 **为 Azure Agent Landing Zone 编排多 agent 的 Python 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure/agent-app-orchestrator 星数(近 5 点)"
-    x-axis ["2026-11-14", "2026-11-20", "2026-12-04", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-15", "2026-11-20", "2026-12-04", "2026-12-17", "2026-12-22"]
     y-axis "stars" 106 --> 111
     line [107, 108, 109, 110, 110]
 ```
 
-2026-11-14 107 → 2026-12-21 110（+3）
+2026-11-15 107 → 2026-12-22 110（+3）
 
 
 ---

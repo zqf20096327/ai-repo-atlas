@@ -1,6 +1,6 @@
 # madebywelch/guaca
 
-⭐ 59 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
+⭐ 61 · Rust · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/madebywelch/guaca) · [官网](https://guaca.bot/) · 个人维护
 
 **自托管多 agent 协作组：后台静默干活，重要事项才通知你**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madebywelch/guaca 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-16", "2026-12-22"]
     y-axis "stars" 58 --> 62
-    line [60, 61, 59, 59]
+    line [60, 61, 59, 61]
 ```
 
-2026-11-22 60 → 2026-12-21 59（-1）
+2026-11-23 60 → 2026-12-22 61（+1）
 
 
 ---

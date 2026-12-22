@@ -1,6 +1,6 @@
 # openedclaude/claude-reviews-claude
 
-⭐ 1,648 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/openedclaude/claude-reviews-claude) · [官网](https://openedclaude.github.io/claude-reviews-claude/) · 个人维护 · 中文 README
+⭐ 1,647 · MIT · 推送 2026-04-01 · [GitHub](https://github.com/openedclaude/claude-reviews-claude) · [官网](https://openedclaude.github.io/claude-reviews-claude/) · 个人维护 · 中文 README
 
 **Claude 撰写的 Claude Code v2.1.88 架构深度解析文档（17 章，中英双语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openedclaude/claude-reviews-claude 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 1645 --> 1651
-    line [1647, 1648, 1649, 1647, 1646, 1647, 1649, 1650, 1649, 1648, 1648]
+    line [1647, 1648, 1649, 1647, 1646, 1647, 1649, 1650, 1649, 1648, 1647]
 ```
 
-2026-11-22 1,647 → 2026-12-21 1,648（+1）
+2026-11-23 1,647 → 2026-12-22 1,647（+0）
 
 
 ---

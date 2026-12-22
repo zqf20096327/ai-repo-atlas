@@ -1,6 +1,6 @@
 # agentbay-ai/wuying-agentbay-sdk
 
-⭐ 1,148 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/agentbay-ai/wuying-agentbay-sdk) · [官网](https://www.aliyun.com/product/agentbay) · 组织维护 · 中文 README
+⭐ 1,149 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/agentbay-ai/wuying-agentbay-sdk) · [官网](https://www.aliyun.com/product/agentbay) · 组织维护 · 中文 README
 
 **面向 AI agent 的按需云沙箱 SDK：秒级创建隔离环境**
 
@@ -45,12 +45,12 @@ AgentBay 提供按需创建的云端沙箱，内含浏览器、桌面、移动�
 ```mermaid
 xychart-beta
     title "agentbay-ai/wuying-agentbay-sdk 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-05", "2026-12-22"]
     y-axis "stars" 1147 --> 1150
-    line [1148, 1149, 1148, 1148]
+    line [1148, 1149, 1148, 1149]
 ```
 
-2026-11-22 1,148 → 2026-12-21 1,148（+0）
+2026-11-23 1,148 → 2026-12-22 1,149（+1）
 
 
 ---

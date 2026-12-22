@@ -44,13 +44,13 @@ oneAPI Collective Communications Library (oneCCL) 提供深度学习中常用通
 
 ```mermaid
 xychart-beta
-    title "uxlfoundation/oneCCL 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 273 --> 278
-    line [274, 275, 276, 277, 277]
+    title "uxlfoundation/oneCCL 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 274 --> 278
+    line [275, 276, 277, 277]
 ```
 
-2026-11-22 274 → 2026-12-21 277（+3）
+2026-11-23 275 → 2026-12-22 277（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-pokko/open-pokko
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/open-pokko/open-pokko) · [官网](https://open-pokko.github.io/website/) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/open-pokko/open-pokko) · [官网](https://open-pokko.github.io/website/) · 个人维护
 
 **自托管的多 AI agent 团队：聊天、记忆、审批后执行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "open-pokko/open-pokko 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
+    title "open-pokko/open-pokko 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-19 3 → 2026-12-21 5（+2）
+2026-12-19 3 → 2026-12-22 5（+2）
 
 
 ---

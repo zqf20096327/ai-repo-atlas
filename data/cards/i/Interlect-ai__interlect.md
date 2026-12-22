@@ -1,6 +1,6 @@
 # Interlect-ai/interlect
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Interlect-ai/interlect) · [官网](https://interlect.ai) · 组织维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/Interlect-ai/interlect) · [官网](https://interlect.ai) · 组织维护
 
 **给投资团队的 AI 分析师：按投资论点筛选与深度分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Interlect-ai/interlect 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-12-16 4 → 2026-12-21 7（+3）
+2026-12-16 4 → 2026-12-22 8（+4）
 
 
 ---

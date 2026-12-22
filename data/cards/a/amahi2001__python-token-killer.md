@@ -1,6 +1,6 @@
 # amahi2001/python-token-killer
 
-⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/amahi2001/python-token-killer) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/amahi2001/python-token-killer) · 个人维护
 
 **零依赖 Python 库：压缩任意 Python 对象以减少 LLM token**
 
@@ -46,12 +46,12 @@ ptk 接收任意 Python 对象，自动检测内容类型（dict/list/code/log/d
 ```mermaid
 xychart-beta
     title "amahi2001/python-token-killer 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 15（+1）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

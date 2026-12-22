@@ -46,12 +46,12 @@ MrD Deep Learning Trainer Tool 的发布镜像与文档仓库：一个多后端�
 ```mermaid
 xychart-beta
     title "Sandeep9026/MrD-Deep-Trainer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-22 56 → 2026-12-21 56（+0）
+2026-11-23 56 → 2026-12-22 56（+0）
 
 
 ---

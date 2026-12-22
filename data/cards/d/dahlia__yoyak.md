@@ -1,6 +1,6 @@
 # dahlia/yoyak
 
-⭐ 83 · TypeScript · GPL-3.0 · 推送 2026-03-23 · [GitHub](https://github.com/dahlia/yoyak) · [官网](https://jsr.io/@hongminhee/yoyak) · 个人维护
+⭐ 82 · TypeScript · GPL-3.0 · 推送 2026-03-23 · [GitHub](https://github.com/dahlia/yoyak) · [官网](https://jsr.io/@hongminhee/yoyak) · 个人维护
 
 **给终端用户的 LLM 网页摘要与翻译 CLI 工具**
 
@@ -46,12 +46,12 @@ Yoyak 是一个使用 LLM 对网页进行摘要与翻译的命令行工具：用
 ```mermaid
 xychart-beta
     title "dahlia/yoyak 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 81 --> 84
+    line [83, 82]
 ```
 
-2026-11-22 83 → 2026-12-21 83（+0）
+2026-11-23 83 → 2026-12-22 82（-1）
 
 
 ---

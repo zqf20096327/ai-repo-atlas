@@ -1,6 +1,6 @@
 # Inia-AI/inia
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Inia-AI/inia) · [官网](https://www.inia.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向分析师的文档生成带引用草稿报告平台**
 
@@ -11,7 +11,7 @@ Inia AI 将一批文档转换为书面报告：分析师用工作流编辑器预
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

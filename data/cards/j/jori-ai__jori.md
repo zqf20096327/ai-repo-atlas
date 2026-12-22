@@ -1,6 +1,6 @@
 # jori-ai/jori
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jori-ai/jori) · [官网](https://getjori.ai) · 组织维护
+⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jori-ai/jori) · [官网](https://getjori.ai) · 组织维护
 
 **运行在已有 Claude 订阅上的常驻个人/团队 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jori-ai/jori 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 14（+1）
 
 
 ---

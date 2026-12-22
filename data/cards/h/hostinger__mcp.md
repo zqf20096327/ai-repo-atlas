@@ -1,6 +1,6 @@
 # hostinger/mcp
 
-⭐ 186 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/hostinger/mcp) · [官网](https://developers.hostinger.com) · 组织维护
+⭐ 186 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hostinger/mcp) · [官网](https://developers.hostinger.com) · 组织维护
 
 **把 Hostinger API 封装为 MCP server 供 AI 客户端调用**
 
@@ -45,13 +45,13 @@ Hostinger 官方发布的 Model Context Protocol server，把 Hostinger API 的 
 
 ```mermaid
 xychart-beta
-    title "hostinger/mcp 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-21"]
+    title "hostinger/mcp 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 181 --> 187
-    line [182, 183, 184, 186]
+    line [182, 183, 184, 186, 186]
 ```
 
-2026-12-13 182 → 2026-12-21 186（+4）
+2026-12-13 182 → 2026-12-22 186（+4）
 
 
 ---

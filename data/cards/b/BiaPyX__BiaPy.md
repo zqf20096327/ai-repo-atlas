@@ -1,6 +1,6 @@
 # BiaPyX/BiaPy
 
-⭐ 222 · Jupyter Notebook · MIT · 推送 2026-12-19 · [GitHub](https://github.com/BiaPyX/BiaPy) · [官网](https://BiaPyX.github.io) · 组织维护
+⭐ 222 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BiaPyX/BiaPy) · [官网](https://BiaPyX.github.io) · 组织维护
 
 **生物图像深度学习工作流库：覆盖分割/检测/去噪等任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BiaPyX/BiaPy 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 220 --> 223
     line [221, 222, 222]
 ```
 
-2026-11-22 221 → 2026-12-21 222（+1）
+2026-11-23 221 → 2026-12-22 222（+1）
 
 
 ---

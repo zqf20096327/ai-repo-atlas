@@ -1,6 +1,6 @@
 # yixuzang01-design/xuan
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
+⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
 
 **在 AMD RDNA4 单卡上原生运行 MiniMax-H3 视频生成的 C++20/HIP 推理引擎**
 
@@ -41,6 +41,18 @@
 > L3: **xuan** (*Xuan paper*, 宣纸 — traditional Chinese fine-art paper) is a standalone, zero-Python, pure native **C++20 /
 > L41:  - `T2VA` (text-to-video+audio)
 > L58: - AMD Radeon RDNA4 (`gfx1201`, e.g., Radeon AI PRO R9700 32GB)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yixuzang01-design/xuan 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

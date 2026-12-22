@@ -1,6 +1,6 @@
 # btcgallon/life-guide
 
-⭐ 5 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/btcgallon/life-guide) · 个人维护 · 中文 README
+⭐ 6 · HTML · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/btcgallon/life-guide) · 个人维护 · 中文 README
 
 **离线知识库网页：检索两本生活指南并分层给出结论与忠告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "btcgallon/life-guide 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-22 3 → 2026-12-21 5（+2）
+2026-11-23 3 → 2026-12-22 6（+3）
 
 
 ---

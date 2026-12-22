@@ -1,6 +1,6 @@
 # chen-luckymax/ClassMate
 
-⭐ 86 · Python · 推送 2026-12-20 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
+⭐ 86 · Python · 推送 2026-12-21 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪学工具：桌宠陪看课、做可溯源笔记与复盘**
 
@@ -41,6 +41,18 @@
 > L3: > 一个本地优先的 AI 陪学工具：桌面“小页”陪你看课、划词提问、做一题和小测，网页课堂把课程、笔记、复盘与学习统计连成一条线。
 > L10: 当前主线是 **P6.3 实测整改版**（2026-12-20）。日常入口已经切到 **PySide6 桌面小页 + 本地 FastAPI（8788）+ React/Vite 网页课堂**：
 > L24: - Python 流水线：抓取/本地视频、字幕解析、分段、抽帧、预筛、去重、审图、重抽、讲师生成、质检、汇总。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chen-luckymax/ClassMate 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
+```
+
+2026-12-21 86 → 2026-12-22 86（+0）
 
 
 ---

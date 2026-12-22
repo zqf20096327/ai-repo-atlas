@@ -1,6 +1,6 @@
 # yigitkucuk/zerogrep
 
-⭐ 62 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yigitkucuk/zerogrep) · [官网](https://yigitkucuk.com/zerogrep/) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yigitkucuk/zerogrep) · [官网](https://yigitkucuk.com/zerogrep/) · 个人维护
 
 **为编码 agent 提供仓库级上下文检索与代码审查的 MCP 服务器**
 
@@ -44,13 +44,13 @@ ZeroGrep 以 MCP 服务器形式运行，将仓库、兄弟依赖与 git 历史�
 
 ```mermaid
 xychart-beta
-    title "yigitkucuk/zerogrep 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 56 --> 63
-    line [57, 62]
+    title "yigitkucuk/zerogrep 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 56 --> 72
+    line [57, 62, 71]
 ```
 
-2026-12-20 57 → 2026-12-21 62（+5）
+2026-12-20 57 → 2026-12-22 71（+14）
 
 
 ---

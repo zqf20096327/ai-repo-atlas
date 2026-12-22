@@ -1,6 +1,6 @@
 # Armorys/MEIS
 
-⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Armorys/MEIS) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Armorys/MEIS) · [官网](https://r.lrbilool.com/) · 个人维护 · 中文 README
 
 **给 AI Agent 的本地优先记忆与技能进化层**
 
@@ -45,13 +45,13 @@ MEIS 以 Python 标准库与本地 SQLite 实现的 Agent 配套层，提供带�
 
 ```mermaid
 xychart-beta
-    title "Armorys/MEIS 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 8, 9, 10]
+    title "Armorys/MEIS 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 8, 9, 10, 12]
 ```
 
-2026-12-16 5 → 2026-12-21 10（+5）
+2026-12-16 5 → 2026-12-22 12（+7）
 
 
 ---

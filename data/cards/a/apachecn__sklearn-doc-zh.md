@@ -1,6 +1,6 @@
 # apachecn/sklearn-doc-zh
 
-⭐ 5,235 · CSS · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/apachecn/sklearn-doc-zh) · [官网](http://sklearn.apachecn.org) · 组织维护 · 中文 README
+⭐ 5,236 · CSS · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/apachecn/sklearn-doc-zh) · [官网](http://sklearn.apachecn.org) · 组织维护 · 中文 README
 
 **scikit-learn 0.21.3 官方文档中文翻译**
 
@@ -45,12 +45,12 @@ ApacheCN 组织维护的 scikit-learn 中文文档翻译项目，当前覆盖 0.
 ```mermaid
 xychart-beta
     title "apachecn/sklearn-doc-zh 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 5229 --> 5236
-    line [5233, 5231, 5232, 5230, 5231, 5232, 5233, 5235, 5235]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 5229 --> 5237
+    line [5233, 5231, 5232, 5230, 5231, 5232, 5233, 5235, 5236]
 ```
 
-2026-11-22 5,233 → 2026-12-21 5,235（+2）
+2026-11-23 5,233 → 2026-12-22 5,236（+3）
 
 
 ---

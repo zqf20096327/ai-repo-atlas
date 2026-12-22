@@ -1,10 +1,10 @@
 # i-am-bee/beeai-framework
 
-⭐ 3,468 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/i-am-bee/beeai-framework) · [官网](http://framework.beeai.dev) · 组织维护
+⭐ 3,469 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/i-am-bee/beeai-framework) · [官网](http://framework.beeai.dev) · 组织维护
 
-**用 Python/TypeScript 构建多智能体系统的开源框架**
+**给开发者用 Python/TypeScript 构建多智能体系统的框架**
 
-由 IBM 贡献、归属 LF AI & Data 的 Apache 2.0 框架，提供 Python 与 TypeScript 两个库，用于构建可推理、可执行动作的多智能体系统。能力覆盖统一接口接入任意 LLM 后端、内置与自定义工具、RAG（向量存储与文档处理）、模板化提示、记忆策略、缓存、序列化、事件与日志可观测性，以及通过 A2A/MCP 协议托管 agent。pip/npm 安装，示例可配合本地 ollama 模型运行。
+BeeAI Framework 是构建智能体与多智能体系统的 Python/TypeScript 双语言框架，隶属 LF AI & Data 基金会，代码由 IBM 以开源项目形式提供（Apache 2.0）。核心机制包括：统一 Backend 接口接入多种 LLM 服务、Requirement Agent 通过规则约束跨模型行为、Workflows 编排多智能体执行流，并内置工具扩展、RAG、提示模板、记忆策略、可观测性、缓存与状态序列化。支持以 A2A、MCP 等协议在服务器上托管 agent。安装方式为 pip 或 npm，仓库提供 starter 模板与示例目录。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@
 
 ## 能力要点
 
-- Python 与 TypeScript 双语言库
-- Requirement Agent 按规则约束不同 LLM 的行为
-- 支持 A2A、MCP、ACP 协议托管与集成
-- RAG、记忆、缓存、序列化、可观测性等内置模块
+- Requirement Agent 通过规则约束实现跨 LLM 的可控行为
+- 统一 Backend 接口连接多种 LLM 提供方
+- Workflows 编排多智能体执行流，支持 A2A/MCP 协议托管
+- 内置 RAG、记忆、缓存、序列化与可观测性模块
 
 ## 适用场景
 
-- 构建多智能体协作的工作流应用
-- 通过统一接口切换不同 LLM 提供商
-- 以 MCP/A2A 协议部署和暴露 agent 服务
+- 用 Python 或 TypeScript 快速搭建能推理、调用工具的多智能体系统
+- 构建检索增强生成（RAG）应用
+- 以 A2A/MCP 协议将 agent 部署为服务并与其他系统集成
+- 需要对 agent 行为做事件监控、日志与错误处理的生产化场景
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: BeeAI Framework is a comprehensive toolkit for building intelligent, autonomous agents and multi-agent systems. It 
 > L42: |🔌 **Backend**|Connect to any LLM provider with unified interfaces|
+> L48: |🚀 **Serve**|Host agents in servers with support for multiple protocols such as A2A and MCP|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "i-am-bee/beeai-framework 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3457 --> 3469
-    line [3459, 3458, 3459, 3461, 3460, 3461, 3460, 3461, 3464, 3465, 3466, 3468, 3468]
+    title "i-am-bee/beeai-framework 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 3457 --> 3470
+    line [3458, 3459, 3461, 3460, 3461, 3460, 3461, 3464, 3465, 3466, 3468, 3469]
 ```
 
-2026-11-22 3,459 → 2026-12-21 3,468（+9）
+2026-11-23 3,458 → 2026-12-22 3,469（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `48c1194b1c4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9900595f526e` · [字段定义](../../DATASET.md)*

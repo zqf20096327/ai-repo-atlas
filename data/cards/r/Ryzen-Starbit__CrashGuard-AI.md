@@ -1,6 +1,6 @@
 # Ryzen-Starbit/CrashGuard-AI
 
-⭐ 3 · Python · 推送 2026-11-09 · [GitHub](https://github.com/Ryzen-Starbit/CrashGuard-AI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 CCTV 视频转化为可解释事故告警的系统**
 

@@ -1,6 +1,6 @@
 # KalyanM45/Spam-Email-Detection
 
-⭐ 40 · Jupyter Notebook · 推送 2025-12-25 · [GitHub](https://github.com/KalyanM45/Spam-Email-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **垃圾邮件分类系统：多模型训练与 Streamlit 交互界面**
 

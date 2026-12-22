@@ -1,6 +1,6 @@
 # ZiwayZhao/agent-coworker
 
-⭐ 21 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/ZiwayZhao/agent-coworker) · [官网](https://ziwayzhao.github.io/agent-coworker/) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/ZiwayZhao/agent-coworker) · [官网](https://ziwayzhao.github.io/agent-coworker/) · 组织维护 · 中文 README
 
 **让 Agent 通过 P2P 安全共享 Skill 的协议：代码不传输只给结果**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZiwayZhao/agent-coworker 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

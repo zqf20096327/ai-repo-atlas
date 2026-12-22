@@ -45,13 +45,13 @@ MCP server 及配套 REST API：从数百个新闻源持续抓取文章，用向
 
 ```mermaid
 xychart-beta
-    title "pranciskus/newsmcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 31 --> 35
-    line [32, 34, 34]
+    title "pranciskus/newsmcp 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
 ```
 
-2026-11-22 32 → 2026-12-21 34（+2）
+2026-11-23 34 → 2026-12-22 34（+0）
 
 
 ---

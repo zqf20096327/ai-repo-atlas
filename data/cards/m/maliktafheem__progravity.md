@@ -1,6 +1,6 @@
 # maliktafheem/progravity
 
-⭐ 3 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/maliktafheem/progravity) · [官网](https://maliktafheem.github.io/progravity/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/maliktafheem/progravity) · [官网](https://maliktafheem.github.io/progravity/) · 个人维护
 
 **Windows 上的 Gemini 编码 agent，用 Google 账号免 API key**
 
@@ -40,6 +40,18 @@
 
 > L7: A free, open-source AI coding agent for Windows, in the spirit of Claude Code and Codex, that runs on Gemini.
 > L35: - **Real work on your code.** Gemini opens and searches files, makes changes, runs your tests and builds, and keeps
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maliktafheem/progravity 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

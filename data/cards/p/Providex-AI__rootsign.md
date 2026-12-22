@@ -1,6 +1,6 @@
 # Providex-AI/rootsign
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Providex-AI/rootsign) · [官网](https://getprovidex.com) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Providex-AI/rootsign) · [官网](https://getprovidex.com) · 组织维护
 
 **为 AI agent 工具调用记录防篡改溯源日志的 Python SDK**
 
@@ -46,12 +46,12 @@ RootSign 是 Python SDK，将 agent 的每次工具调用记录为哈希链条�
 ```mermaid
 xychart-beta
     title "Providex-AI/rootsign 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 12 --> 21
     line [13, 18, 19, 20, 20]
 ```
 
-2026-11-22 13 → 2026-12-21 20（+7）
+2026-11-23 13 → 2026-12-22 20（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # brycewang-stanford/StatsPAI
 
-⭐ 398 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
+⭐ 398 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
 **供研究者与 AI agent 共用的因果推断/计量经济学 Python 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brycewang-stanford/StatsPAI 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 376 --> 400
-    line [378, 379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397, 398, 398]
+    title "brycewang-stanford/StatsPAI 星数(近 14 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 378 --> 399
+    line [379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397, 398, 398]
 ```
 
-2026-11-22 378 → 2026-12-21 398（+20）
+2026-11-23 379 → 2026-12-22 398（+19）
 
 
 ---

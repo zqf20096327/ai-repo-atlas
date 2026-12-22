@@ -41,6 +41,18 @@
 > L12: then use statistics and machine learning on ledger data. 42 chapters in five parts.
 > L14: The book is written in simple English for developers who know basic Python
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmitXShukla/GeneralLedger 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-21 14 → 2026-12-22 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ea30de7877c6` · [字段定义](../../DATASET.md)*

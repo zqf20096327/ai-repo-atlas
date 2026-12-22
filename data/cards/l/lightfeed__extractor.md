@@ -1,6 +1,6 @@
 # lightfeed/extractor
 
-⭐ 323 · TypeScript · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/lightfeed/extractor) · [官网](https://lightfeed.ai) · 组织维护
+⭐ 324 · TypeScript · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/lightfeed/extractor) · [官网](https://lightfeed.ai) · 组织维护
 
 **给开发者的 TypeScript 库：用 LLM 从网页提取结构化数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lightfeed/extractor 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 320 --> 324
-    line [322, 321, 322, 323, 323]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 320 --> 325
+    line [322, 321, 322, 323, 324]
 ```
 
-2026-11-22 322 → 2026-12-21 323（+1）
+2026-11-23 322 → 2026-12-22 324（+2）
 
 
 ---

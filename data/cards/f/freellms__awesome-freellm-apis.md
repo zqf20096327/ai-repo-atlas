@@ -1,6 +1,6 @@
 # freellms/awesome-freellm-apis
 
-⭐ 82 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/freellms/awesome-freellm-apis) · [官网](https://www.freellms.org) · 组织维护 · 中文 README
 
 **330 个免费 LLM API 目录：找免费模型并配置接入**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "freellms/awesome-freellm-apis 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 80 --> 83
-    line [81, 82]
+    title "freellms/awesome-freellm-apis 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-12-20 81 → 2026-12-21 82（+1）
+2026-12-20 81 → 2026-12-22 83（+2）
 
 
 ---

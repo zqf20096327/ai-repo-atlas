@@ -46,13 +46,13 @@ GLLA 是 Pi 编码代理的扩展包，把一项实质工作变成被监督的�
 
 ```mermaid
 xychart-beta
-    title "DraconDev/pi-goal-list-loop-audit 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-18", "2026-12-21"]
+    title "DraconDev/pi-goal-list-loop-audit 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 30, 30]
+    line [31, 30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 31 → 2026-12-22 30（-1）
 
 
 ---

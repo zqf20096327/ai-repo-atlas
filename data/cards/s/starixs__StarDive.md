@@ -1,6 +1,6 @@
 # starixs/StarDive
 
-⭐ 49 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 个人维护 · 中文 README
+⭐ 87 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 个人维护 · 中文 README
 
 **给 Mac 用户的中文语音桌面助手：看屏幕、指导并代操作**
 
@@ -40,6 +40,18 @@
 > L8: **StarDive 0.0.9 源码版**由 Starixs 维护。macOS 客户端支持中文按住说话、连续语音、屏幕指引和经授权的桌面操作。Windows 与 Linux 提供命令行预览。上图是旧版浮窗的模拟画面，新版将指令、语
 > L24: - **配置模型**　在首次设置中选择「锐识 Dive 模型」，使用火山方舟北京地域的 API 密钥，核对模型 `coze-2-2-turbo-261215`。密钥保存在本机登录钥匙串。这个配置不要求 OpenAI 密钥。模型访问
 > L41: 选择「方舟按句」后，豆包会在停顿时收到录音片段。识别为请求后，再使用当前画面和控件文字规划。直接说话可以打断，单独说「停一下」可取消当前任务。**要关麦，请点「停止」或连按两次 Esc。** 已经执行的操作不会自动撤销。使用外接服
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "starixs/StarDive 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 46 --> 90
+    line [49, 87]
+```
+
+2026-12-21 49 → 2026-12-22 87（+38）
 
 
 ---

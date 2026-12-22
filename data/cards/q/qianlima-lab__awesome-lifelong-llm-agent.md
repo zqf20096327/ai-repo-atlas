@@ -1,6 +1,6 @@
 # qianlima-lab/awesome-lifelong-llm-agent
 
-⭐ 338 · Python · 推送 2026-12-20 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
+⭐ 339 · Python · 推送 2026-12-20 · [GitHub](https://github.com/qianlima-lab/awesome-lifelong-llm-agent) · [官网](https://arxiv.org/abs/2501.07278) · 组织维护 · 中文 README
 
 **LLM Agent 终身学习论文与资源清单（TPAMI 综述配套）**
 
@@ -46,12 +46,12 @@ qianlima-lab 团队为 TPAMI 2026 综述《Lifelong Learning of Large Language M
 ```mermaid
 xychart-beta
     title "qianlima-lab/awesome-lifelong-llm-agent 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
     y-axis "stars" 337 --> 340
-    line [339, 338, 338]
+    line [339, 338, 339]
 ```
 
-2026-11-22 339 → 2026-12-21 338（-1）
+2026-11-23 339 → 2026-12-22 339（+0）
 
 
 ---

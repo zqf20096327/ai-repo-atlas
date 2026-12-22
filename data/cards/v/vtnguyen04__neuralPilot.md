@@ -40,6 +40,18 @@
 > L5:  All-in-one PyTorch framework for self-driving.
 > L33: NeuroPilot unifies end-to-end driving planners, multi-task perception, semantic segmentation, monocular depth, cabi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vtnguyen04/neuralPilot 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `06c67fa4093b` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # yezz123/ai-template
 
-⭐ 258 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yezz123/ai-template) · 个人维护
+⭐ 258 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yezz123/ai-template) · 个人维护
 
 **多租户 SaaS 脚手架：FastAPI+Next.js，AI 为可选模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yezz123/ai-template 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-22"]
     y-axis "stars" 256 --> 260
     line [259, 258, 257, 258, 258]
 ```
 
-2026-11-22 259 → 2026-12-21 258（-1）
+2026-11-23 259 → 2026-12-22 258（-1）
 
 
 ---

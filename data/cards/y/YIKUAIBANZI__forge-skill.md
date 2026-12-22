@@ -1,6 +1,6 @@
 # YIKUAIBANZI/forge-skill
 
-⭐ 142 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/YIKUAIBANZI/forge-skill) · 个人维护 · 中文 README
+⭐ 143 · Python · MIT · 推送 2026-04-08 · [GitHub](https://github.com/YIKUAIBANZI/forge-skill) · 个人维护 · 中文 README
 
 **本地优先的 Claude Code 人格蒸馏引擎：蒸馏自己与他人**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "YIKUAIBANZI/forge-skill 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 135 --> 143
-    line [136, 137, 138, 139, 140, 141, 142, 142]
+    title "YIKUAIBANZI/forge-skill 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 136 --> 144
+    line [137, 138, 139, 140, 141, 142, 143]
 ```
 
-2026-11-22 136 → 2026-12-21 142（+6）
+2026-11-23 137 → 2026-12-22 143（+6）
 
 
 ---

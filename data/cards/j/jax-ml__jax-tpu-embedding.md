@@ -1,6 +1,6 @@
 # jax-ml/jax-tpu-embedding
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jax-ml/jax-tpu-embedding) · [官网](https://jax-tpu-embedding.readthedocs.io/) · 组织维护
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jax-ml/jax-tpu-embedding) · [官网](https://jax-tpu-embedding.readthedocs.io/) · 组织维护
 
 **为 JAX 提供 TPU SparseCore 大规模 embedding 加速的库**
 
@@ -46,12 +46,12 @@ JAX SparseCore（jax-tpu-embedding）使 JAX 用户能调用 TPU v5p 及之后�
 ```mermaid
 xychart-beta
     title "jax-ml/jax-tpu-embedding 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-22"]
     y-axis "stars" 39 --> 43
     line [40, 41, 42, 42]
 ```
 
-2026-11-22 40 → 2026-12-21 42（+2）
+2026-11-23 40 → 2026-12-22 42（+2）
 
 
 ---

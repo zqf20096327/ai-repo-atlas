@@ -1,6 +1,6 @@
 # lawglance/lawglance
 
-⭐ 344 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/lawglance/lawglance) · [官网](https://lawglance.com/) · 组织维护
+⭐ 343 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/lawglance/lawglance) · [官网](https://lawglance.com/) · 组织维护
 
 **面向大众的 RAG 法律问答助手，覆盖印度多部法律**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lawglance/lawglance 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 342 --> 345
-    line [343, 344, 344]
+    line [343, 344, 343]
 ```
 
-2026-11-22 343 → 2026-12-21 344（+1）
+2026-11-23 343 → 2026-12-22 343（+0）
 
 
 ---

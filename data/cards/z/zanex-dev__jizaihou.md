@@ -1,6 +1,6 @@
 # zanex-dev/jizaihou
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/zanex-dev/jizaihou) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/zanex-dev/jizaihou) · 个人维护 · 中文 README
 
 **让 AI 以原生接口控制与监控本地桌面应用的零依赖桥接工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zanex-dev/jizaihou 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-19 5 → 2026-12-21 5（+0）
+2026-12-19 5 → 2026-12-22 5（+0）
 
 
 ---

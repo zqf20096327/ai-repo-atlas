@@ -1,6 +1,6 @@
 # petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide
 
-⭐ 84 · 推送 2026-11-28 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 93 · 推送 2026-11-28 · [GitHub](https://github.com/petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向独立开发者的 USDT 虚拟卡开卡与绑卡操作指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "petergreiff3-pixel/coregold-usdt-vcc-agentic-economy-borderless-rails-guide 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 11 --> 97
-    line [18, 49, 64, 73, 81, 82, 84, 85, 90, 85, 84, 84]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 11 --> 100
+    line [18, 49, 64, 73, 81, 82, 84, 85, 90, 85, 84, 93]
 ```
 
-2026-12-02 18 → 2026-12-21 84（+66）
+2026-12-02 18 → 2026-12-22 93（+75）
 
 
 ---

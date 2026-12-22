@@ -1,6 +1,6 @@
 # Antaris-Analytics-LLC/Parsica-Chronicle
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Antaris-Analytics-LLC/Parsica-Chronicle) · [官网](https://parsica.ai/chronicle) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Antaris-Analytics-LLC/Parsica-Chronicle) · [官网](https://parsica.ai/chronicle) · 组织维护
 
 **为 AI 编码/聊天会话提供持久记忆与共享日志的 MCP 服务**
 
@@ -46,12 +46,12 @@ Chronicle 是一个通过 MCP 提供服务的单一小服务：Claude Code、Cla
 ```mermaid
 xychart-beta
     title "Antaris-Analytics-LLC/Parsica-Chronicle 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-20 4 → 2026-12-21 4（+0）
+2026-12-20 4 → 2026-12-22 5（+1）
 
 
 ---

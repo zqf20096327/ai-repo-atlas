@@ -1,6 +1,6 @@
 # ameshkov/tokenguard-copilot
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/ameshkov/tokenguard-copilot) · [官网](https://github.com/ameshkov/tokenguard-copilot) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ameshkov/tokenguard-copilot) · [官网](https://github.com/ameshkov/tokenguard-copilot) · 组织维护
 
 **让 VS Code Copilot Chat 接入第三方 OpenAI 兼容模型的扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ameshkov/tokenguard-copilot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

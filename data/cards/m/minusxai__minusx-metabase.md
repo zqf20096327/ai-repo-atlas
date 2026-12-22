@@ -1,6 +1,6 @@
 # minusxai/minusx-metabase
 
-⭐ 352 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/minusxai/minusx-metabase) · [官网](https://minusx.ai) · 组织维护
+⭐ 352 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/minusxai/minusx-metabase) · [官网](https://minusx.ai) · 组织维护
 
 **嵌入 Metabase 的 AI 数据分析师浏览器扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "minusxai/minusx-metabase 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-06", "2026-12-22"]
     y-axis "stars" 349 --> 353
     line [350, 351, 352, 352]
 ```
 
-2026-11-22 350 → 2026-12-21 352（+2）
+2026-11-23 350 → 2026-12-22 352（+2）
 
 
 ---

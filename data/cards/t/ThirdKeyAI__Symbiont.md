@@ -1,6 +1,6 @@
 # ThirdKeyAI/Symbiont
 
-⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
+⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
 
 **带策略治理、身份与审计的 Rust AI agent 运行时**
 
@@ -47,12 +47,12 @@ Symbiont 是一个 Rust 编写的生产级 agent 运行时，在显式的策略�
 ```mermaid
 xychart-beta
     title "ThirdKeyAI/Symbiont 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-22"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 60]
 ```
 
-2026-11-22 58 → 2026-12-21 60（+2）
+2026-11-23 58 → 2026-12-22 60（+2）
 
 
 ---

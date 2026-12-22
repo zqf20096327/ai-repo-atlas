@@ -1,6 +1,6 @@
 # santifer/watermark-remover
 
-⭐ 31 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/santifer/watermark-remover) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-01-29 · [GitHub](https://github.com/santifer/watermark-remover) · 个人维护
 
 **用 YOLO 检测+LaMa 修补去除图片水印的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "santifer/watermark-remover 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-22 31 → 2026-12-21 31（+0）
+2026-11-23 31 → 2026-12-22 32（+1）
 
 
 ---

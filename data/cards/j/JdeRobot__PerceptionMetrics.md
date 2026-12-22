@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JdeRobot/PerceptionMetrics 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 115 --> 119
-    line [116, 117, 118, 118]
+    title "JdeRobot/PerceptionMetrics 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 116 --> 119
+    line [117, 118, 118]
 ```
 
-2026-11-22 116 → 2026-12-21 118（+2）
+2026-11-23 117 → 2026-12-22 118（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Haidra-Org/hordelib
 
-⭐ 74 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Haidra-Org/hordelib) · [官网](https://hordelib.org) · 组织维护
+⭐ 74 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Haidra-Org/hordelib) · [官网](https://hordelib.org) · 组织维护
 
 **供 AI Horde 以编程方式运行 ComfyUI 推理管线的封装库**
 
@@ -46,12 +46,12 @@ horde-engine 将固定 commit 的 ComfyUI 封装为 Python 库（PyPI 包 horde-
 ```mermaid
 xychart-beta
     title "Haidra-Org/hordelib 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-11-22 73 → 2026-12-21 74（+1）
+2026-11-23 73 → 2026-12-22 74（+1）
 
 
 ---

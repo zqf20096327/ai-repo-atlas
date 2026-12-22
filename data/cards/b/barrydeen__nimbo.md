@@ -1,6 +1,6 @@
 # barrydeen/nimbo
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/barrydeen/nimbo) · 个人维护
+⭐ 4 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/barrydeen/nimbo) · 个人维护
 
 **自托管 Markdown 知识库与文件盘，附带 OpenAI 兼容 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "barrydeen/nimbo 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-21 4（+1）
+2026-12-04 3 → 2026-12-22 4（+1）
 
 
 ---

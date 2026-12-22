@@ -1,6 +1,6 @@
 # friedbotstudio/baseline
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-10-13 · [GitHub](https://github.com/friedbotstudio/baseline) · [官网](http://baseline.friedbotstudio.com/) · 组织维护
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/friedbotstudio/baseline) · [官网](http://baseline.friedbotstudio.com/) · 组织维护
 
 **Claude Code 的治理层：钩子拦截工具调用，三道人工同意门**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "friedbotstudio/baseline 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

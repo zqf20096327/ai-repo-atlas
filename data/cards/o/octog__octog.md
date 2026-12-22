@@ -1,6 +1,6 @@
 # octog/octog
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/octog/octog) · 组织维护 · 中文 README
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/octog/octog) · 组织维护 · 中文 README
 
 **Rust 个人 Agent 运行时：管理执行生命周期、审批与崩溃恢复**
 
@@ -40,6 +40,18 @@
 > L5: > Rust 原生的 **Personal Agent Runtime**：管执行生命周期、权限、资源、审批、状态持久化与崩溃恢复，Agent 能力由可插拔 Engine 提供。
 > L7: octog 不是模型 SDK，也不是某个 Coding Agent 的包装器。它把「Agent 执行过程中的安全与恢复」当成第一等问题：状态机、资源锁、审批票据、副作用账本、崩溃对账都必须能被检查和测试，而不是只写在文档里的承诺。
 > L58: - **双引擎**：ACP Engine（外部 Agent 进程，官方 `agent-client-protocol` SDK）与 ModelProviderEngine（直接调用模型）。两者对上层暴露同一组 Ports。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "octog/octog 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
 
 
 ---

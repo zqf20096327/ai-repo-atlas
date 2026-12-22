@@ -1,6 +1,6 @@
 # microsoft/copilot-studio-gallery
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/copilot-studio-gallery) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/copilot-studio-gallery) · 组织维护
 
 **Copilot Studio 代理与工作流的社区示例画廊站点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-studio-gallery 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-20", "2026-12-22"]
     y-axis "stars" 16 --> 22
     line [17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-22 17 → 2026-12-21 21（+4）
+2026-11-23 17 → 2026-12-22 21（+4）
 
 
 ---

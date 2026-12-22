@@ -1,6 +1,6 @@
 # roborick/hermes-vault-memory
 
-⭐ 37 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/roborick/hermes-vault-memory) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/roborick/hermes-vault-memory) · 个人维护
 
 **为 Hermes agent 记忆系统做基准对比，并产出 Markdown 库记忆插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roborick/hermes-vault-memory 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 20 --> 38
     line [21, 25, 28, 29, 30, 35, 36, 37, 37]
 ```
 
-2026-12-10 21 → 2026-12-21 37（+16）
+2026-12-10 21 → 2026-12-22 37（+16）
 
 
 ---

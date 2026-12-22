@@ -1,6 +1,6 @@
 # 520cxj/dsh-open
 
-⭐ 74 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
+⭐ 76 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：替换系统提示与权限默认、处理拒答重试**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "520cxj/dsh-open 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74]
+    title "520cxj/dsh-open 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 71 --> 77
+    line [72, 73, 74, 76]
 ```
 
-2026-12-19 72 → 2026-12-21 74（+2）
+2026-12-19 72 → 2026-12-22 76（+4）
 
 
 ---

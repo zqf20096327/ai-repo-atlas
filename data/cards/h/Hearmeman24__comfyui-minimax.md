@@ -1,6 +1,6 @@
 # Hearmeman24/comfyui-minimax
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/comfyui-minimax) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Hearmeman24/comfyui-minimax) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
 
 **RunPod 模板：在 ComfyUI 中运行 MiniMax H3 视频+音频一体化生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hearmeman24/comfyui-minimax 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-21 10（+0）
+2026-12-18 10 → 2026-12-22 10（+0）
 
 
 ---

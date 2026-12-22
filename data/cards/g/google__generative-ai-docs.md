@@ -1,6 +1,6 @@
 # google/generative-ai-docs
 
-⭐ 2,262 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-26 · [GitHub](https://github.com/google/generative-ai-docs) · [官网](https://ai.google.dev) · 组织维护
+⭐ 2,263 · Jupyter Notebook · Apache-2.0 · 推送 2026-01-26 · [GitHub](https://github.com/google/generative-ai-docs) · [官网](https://ai.google.dev) · 组织维护
 
 **Gemini API 官方文档与示例源码仓库（已弃用）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "google/generative-ai-docs 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2260 --> 2265
-    line [2263, 2264, 2263, 2262, 2261, 2262, 2262]
+    line [2263, 2264, 2263, 2262, 2261, 2262, 2263]
 ```
 
-2026-11-22 2,263 → 2026-12-21 2,262（-1）
+2026-11-23 2,263 → 2026-12-22 2,263（+0）
 
 
 ---

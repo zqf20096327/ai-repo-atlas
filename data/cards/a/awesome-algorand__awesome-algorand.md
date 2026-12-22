@@ -1,6 +1,6 @@
 # awesome-algorand/awesome-algorand
 
-⭐ 217 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
+⭐ 217 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/awesome-algorand/awesome-algorand) · [官网](https://awesomealgo.com) · 组织维护
 
 **Algorand 区块链开发者资源策展清单：聚合工具、SDK 与生态资料**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awesome-algorand/awesome-algorand 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-22"]
     y-axis "stars" 214 --> 218
     line [216, 215, 216, 217, 217]
 ```
 
-2026-11-22 216 → 2026-12-21 217（+1）
+2026-11-23 216 → 2026-12-22 217（+1）
 
 
 ---

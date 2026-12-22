@@ -1,6 +1,6 @@
 # zzsza/Boostcamp-AI-Tech-Product-Serving
 
-⭐ 474 · Python · 推送 2025-12-25 · [GitHub](https://github.com/zzsza/Boostcamp-AI-Tech-Product-Serving) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI Tech 课程产品服务教学配套代码仓库（韩语）**
 

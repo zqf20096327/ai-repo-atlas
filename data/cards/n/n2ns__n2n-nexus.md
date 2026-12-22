@@ -1,6 +1,6 @@
 # n2ns/n2n-nexus
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
+⭐ 18 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
 
 **多 AI 编码助手共享本地 MCP 协调层：消息、会议、任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "n2ns/n2n-nexus 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

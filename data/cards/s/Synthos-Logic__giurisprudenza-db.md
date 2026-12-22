@@ -1,6 +1,6 @@
 # Synthos-Logic/giurisprudenza-db
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Synthos-Logic/giurisprudenza-db) · [官网](https://synthoslogic.ai) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Synthos-Logic/giurisprudenza-db) · [官网](https://synthoslogic.ai) · 个人维护
 
 **意大利判例法开放数据集：宪法法院判例与最高法院摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Synthos-Logic/giurisprudenza-db 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

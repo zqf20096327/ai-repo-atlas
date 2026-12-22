@@ -1,6 +1,6 @@
 # perplext/LLMrecon
 
-⭐ 18 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/perplext/LLMrecon) · 组织维护
+⭐ 18 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/perplext/LLMrecon) · 组织维护
 
 **面向 LLM 安全研究者的自动化安全测试框架**
 
@@ -47,12 +47,12 @@ LLMrecon 是一个安全测试框架，用于发现大型语言模型中的漏�
 ```mermaid
 xychart-beta
     title "perplext/LLMrecon 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

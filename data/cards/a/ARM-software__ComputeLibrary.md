@@ -1,6 +1,6 @@
 # ARM-software/ComputeLibrary
 
-⭐ 3,217 · C++ · 推送 2026-12-18 · [GitHub](https://github.com/ARM-software/ComputeLibrary) · 组织维护
+⭐ 3,218 · C++ · 推送 2026-12-21 · [GitHub](https://github.com/ARM-software/ComputeLibrary) · 组织维护
 
 **面向 Arm CPU/GPU 优化的底层机器学习函数库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ARM-software/ComputeLibrary 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 3212 --> 3218
-    line [3213, 3214, 3215, 3216, 3217, 3217]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 3212 --> 3219
+    line [3213, 3214, 3215, 3216, 3217, 3218]
 ```
 
-2026-11-22 3,213 → 2026-12-21 3,217（+4）
+2026-11-23 3,213 → 2026-12-22 3,218（+5）
 
 
 ---

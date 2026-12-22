@@ -45,13 +45,13 @@ WordPress 管理后台内的代理式编码工作流：通过 Plan → Code → 
 
 ```mermaid
 xychart-beta
-    title "WP-Autoplugin/wp-autoplugin 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 399 --> 402
-    line [400, 401, 401]
+    title "WP-Autoplugin/wp-autoplugin 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 400 --> 402
+    line [401, 401]
 ```
 
-2026-11-22 400 → 2026-12-21 401（+1）
+2026-11-23 401 → 2026-12-22 401（+0）
 
 
 ---

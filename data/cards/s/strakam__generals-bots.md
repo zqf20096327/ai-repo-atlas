@@ -1,6 +1,6 @@
 # strakam/generals-bots
 
-⭐ 133 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/strakam/generals-bots) · 个人维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/strakam/generals-bots) · 个人维护
 
 **给 RL 研究者的 generals.io 游戏模拟器与 bot 开发平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "strakam/generals-bots 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 129 --> 134
-    line [130, 131, 133, 133]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 129 --> 135
+    line [130, 131, 133, 134]
 ```
 
-2026-11-22 130 → 2026-12-21 133（+3）
+2026-11-23 130 → 2026-12-22 134（+4）
 
 
 ---

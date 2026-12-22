@@ -1,6 +1,6 @@
 # mathaix/harness203
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mathaix/harness203) · [官网](https://claramap.com) · 组织维护
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mathaix/harness203) · [官网](https://claramap.com) · 组织维护
 
 **浏览器内运行的 Chrome 扩展 agent harness，用自己的模型读写网页**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mathaix/harness203 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 4 --> 19
-    line [5, 9, 11, 14, 15, 17, 18, 18]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 4 --> 23
+    line [5, 9, 11, 14, 15, 17, 18, 22]
 ```
 
-2026-12-10 5 → 2026-12-21 18（+13）
+2026-12-10 5 → 2026-12-22 22（+17）
 
 
 ---

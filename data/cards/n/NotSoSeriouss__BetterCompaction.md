@@ -45,13 +45,13 @@ pi 编码代理的扩展，改变上下文压缩方式：不另起一次性总�
 
 ```mermaid
 xychart-beta
-    title "NotSoSeriouss/BetterCompaction 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-25", "2026-12-21"]
+    title "NotSoSeriouss/BetterCompaction 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-25", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3 --> 11
-    line [5, 4, 10]
+    line [5, 4, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-21 10（+5）
+2026-10-18 5 → 2026-12-22 10（+5）
 
 
 ---

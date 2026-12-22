@@ -1,6 +1,6 @@
 # NVIDIA/nvalchemi-toolkit
 
-⭐ 286 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/nvalchemi-toolkit) · [官网](https://nvidia.github.io/nvalchemi-toolkit/) · 组织维护
+⭐ 289 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/nvalchemi-toolkit) · [官网](https://nvidia.github.io/nvalchemi-toolkit/) · 组织维护
 
 **面向化学/材料研究者的 GPU 原子模拟训练推理框架**
 
@@ -46,13 +46,13 @@ NVIDIA 出品的 GPU-first Python 框架，用于 AI 原子模拟：支持批量
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/nvalchemi-toolkit 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 240 --> 290
-    line [244, 248, 249, 252, 255, 256, 257, 259, 260, 264, 276, 286]
+    title "NVIDIA/nvalchemi-toolkit 星数(近 13 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 240 --> 293
+    line [244, 248, 249, 252, 255, 256, 257, 259, 260, 264, 276, 286, 289]
 ```
 
-2026-11-22 244 → 2026-12-21 286（+42）
+2026-11-23 244 → 2026-12-22 289（+45）
 
 
 ---

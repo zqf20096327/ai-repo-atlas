@@ -1,6 +1,6 @@
 # oxbshw/Open-Workflow-Library
 
-⭐ 559 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/oxbshw/Open-Workflow-Library) · 个人维护
+⭐ 561 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/oxbshw/Open-Workflow-Library) · 个人维护
 
 **n8n 工作流知识库与审计工具集：收集、索引、校验自动化工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oxbshw/Open-Workflow-Library 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 557 --> 561
-    line [559, 558, 559, 560, 559, 560, 559, 559]
+    title "oxbshw/Open-Workflow-Library 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 557 --> 562
+    line [558, 559, 560, 559, 560, 559, 561]
 ```
 
-2026-11-22 559 → 2026-12-21 559（+0）
+2026-11-23 558 → 2026-12-22 561（+3）
 
 
 ---

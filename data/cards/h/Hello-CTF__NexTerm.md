@@ -1,6 +1,6 @@
 # Hello-CTF/NexTerm
 
-⭐ 67 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
+⭐ 67 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
 
 **自托管一体化终端工作台：SSH、容器、数据库与 AI 助手集中管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hello-CTF/NexTerm 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 67, 67]
 ```
 
-2026-11-22 66 → 2026-12-21 67（+1）
+2026-11-23 66 → 2026-12-22 67（+1）
 
 
 ---

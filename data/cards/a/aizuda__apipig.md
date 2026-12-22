@@ -1,6 +1,6 @@
 # aizuda/apipig
 
-⭐ 25 · Vue · AGPL-3.0 · 推送 2026-09-12 · [GitHub](https://github.com/aizuda/apipig) · [官网](https://apipig.aizuda.com/) · 组织维护 · 中文 README
+⭐ 26 · Vue · AGPL-3.0 · 推送 2026-09-12 · [GitHub](https://github.com/aizuda/apipig) · [官网](https://apipig.aizuda.com/) · 组织维护 · 中文 README
 
 **面向企业的免费 AI 网关：多模型统一接入与调用治理**
 
@@ -46,12 +46,12 @@ Go 编写的 AI 网关与控制台，把多模型接入、账号池、API Key �
 ```mermaid
 xychart-beta
     title "aizuda/apipig 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26]
 ```
 
-2026-11-22 22 → 2026-12-21 25（+3）
+2026-11-23 22 → 2026-12-22 26（+4）
 
 
 ---

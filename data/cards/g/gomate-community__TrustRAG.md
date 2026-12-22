@@ -1,6 +1,6 @@
 # gomate-community/TrustRAG
 
-⭐ 1,286 · Python · 推送 2026-12-07 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
+⭐ 1,287 · Python · 推送 2026-12-07 · [GitHub](https://github.com/gomate-community/TrustRAG) · [官网](https://gomate-community.github.io/TrustRAG) · 组织维护 · 中文 README
 
 **模块化可配置的 RAG 框架，供开发者构建检索问答应用**
 
@@ -45,12 +45,12 @@ TrustRAG 是一个可配置、模块化的检索增强生成（RAG）框架，�
 ```mermaid
 xychart-beta
     title "gomate-community/TrustRAG 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-22"]
     y-axis "stars" 1284 --> 1288
-    line [1285, 1287, 1286, 1285, 1286, 1286]
+    line [1285, 1287, 1286, 1285, 1286, 1287]
 ```
 
-2026-11-22 1,285 → 2026-12-21 1,286（+1）
+2026-11-23 1,285 → 2026-12-22 1,287（+2）
 
 
 ---

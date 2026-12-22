@@ -41,6 +41,18 @@
 > L11: 1. **Training** (`cnn/`): a Keras CNN is trained on 28×28 grayscale images of 345 categories (up to 1,200 recognize
 > L14: 4. **Inference**: the browser runs the `.tflite` model with TensorFlow.js and shows the top 3 predictions.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "larswaechter/quickdraw-cnn 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-21 15 → 2026-12-22 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f41dded4871` · [字段定义](../../DATASET.md)*

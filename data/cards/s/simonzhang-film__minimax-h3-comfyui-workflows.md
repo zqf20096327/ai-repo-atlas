@@ -41,6 +41,18 @@
 > L16: 1. **12GB Consumer Edition (`RTX 3060 12GB`)** — Pruned INT8 UNET + INT8 Video VAE + 8-step Turbo LoRA for local `1
 > L17: 2. **High-VRAM Flagship Edition (`A100 80GB / Colab G4 96GB`)** — Full BF16 (or unpruned INT8) UNET + FP16 Video VA
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "simonzhang-film/minimax-h3-comfyui-workflows 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d5d1d4b2b06b` · [字段定义](../../DATASET.md)*

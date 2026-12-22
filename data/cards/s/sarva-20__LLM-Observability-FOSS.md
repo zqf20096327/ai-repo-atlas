@@ -1,6 +1,6 @@
 # sarva-20/LLM-Observability-FOSS
 
-⭐ 34 · Python · MIT · 推送 2026-01-07 · [GitHub](https://github.com/sarva-20/LLM-Observability-FOSS) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-01-07 · [GitHub](https://github.com/sarva-20/LLM-Observability-FOSS) · 个人维护
 
 **用 FOSS 工具逐步学习 LLM 可观测性的教程演示仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sarva-20/LLM-Observability-FOSS 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 32 --> 35
+    line [34, 33]
 ```
 
-2026-11-22 34 → 2026-12-21 34（+0）
+2026-11-23 34 → 2026-12-22 33（-1）
 
 
 ---

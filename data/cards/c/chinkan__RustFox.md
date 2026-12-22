@@ -1,6 +1,6 @@
 # chinkan/RustFox
 
-⭐ 17 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chinkan/RustFox) · 个人维护
 
 **自托管的 Telegram AI 助手：Rust 单二进制，带沙箱工具与记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chinkan/RustFox 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 14, 15, 16, 17, 17]
+    title "chinkan/RustFox 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-22 12 → 2026-12-21 17（+5）
+2026-11-23 13 → 2026-12-22 17（+4）
 
 
 ---

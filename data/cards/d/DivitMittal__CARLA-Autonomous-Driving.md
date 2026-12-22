@@ -1,6 +1,6 @@
 # DivitMittal/CARLA-Autonomous-Driving
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DivitMittal/CARLA-Autonomous-Driving) · [官网](https://deepwiki.com/DivitMittal/CARLA-Autonomous-Driving) · 个人维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DivitMittal/CARLA-Autonomous-Driving) · [官网](https://deepwiki.com/DivitMittal/CARLA-Autonomous-Driving) · 个人维护
 
 **CARLA 仿真中的自动驾驶系统：深度语义分割感知**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DivitMittal/CARLA-Autonomous-Driving 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-11-22 31 → 2026-12-21 33（+2）
+2026-11-23 31 → 2026-12-22 34（+3）
 
 
 ---

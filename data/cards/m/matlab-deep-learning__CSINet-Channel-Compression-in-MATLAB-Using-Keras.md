@@ -45,12 +45,12 @@ MathWorks 官方示例，演示 MATLAB 与 Python 共同执行的工作流：用
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/CSINet-Channel-Compression-in-MATLAB-Using-Keras 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 18（+0）
 
 
 ---

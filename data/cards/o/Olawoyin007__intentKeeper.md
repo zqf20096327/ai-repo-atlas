@@ -1,6 +1,6 @@
 # Olawoyin007/intentKeeper
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Olawoyin007/intentKeeper) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Olawoyin007/intentKeeper) · 个人维护
 
 **本地运行的浏览器扩展：标注社交媒体帖子的操纵手法**
 
@@ -46,12 +46,12 @@ intentKeeper 由分类服务器与浏览器扩展两部分组成：扩展读取 
 ```mermaid
 xychart-beta
     title "Olawoyin007/intentKeeper 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iii-hq/oh-my-harness
 
-⭐ 11 · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/iii-hq/oh-my-harness) · [官网](https://workers.iii.dev) · 组织维护
+⭐ 12 · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/iii-hq/oh-my-harness) · [官网](https://workers.iii.dev) · 组织维护
 
 **基于 iii 引擎的可组装 agent 回合循环与控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iii-hq/oh-my-harness 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    line [12, 11, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 11（-1）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

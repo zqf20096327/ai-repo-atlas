@@ -1,6 +1,6 @@
 # constructorfabric/gears-frontx
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/constructorfabric/gears-frontx) · [官网](https://cyberfabric.org) · 组织维护
+⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/constructorfabric/gears-frontx) · [官网](https://cyberfabric.org) · 组织维护
 
 **让 AI agent 按契约搭建并演进前端项目的开发生态**
 
@@ -45,13 +45,13 @@ FrontX 是面向 AI 驱动前端开发的生态系统，分三层：可组合微
 
 ```mermaid
 xychart-beta
-    title "constructorfabric/gears-frontx 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-08", "2026-11-27", "2026-12-21"]
+    title "constructorfabric/gears-frontx 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-11-27", "2026-12-22"]
     y-axis "stars" 29 --> 32
-    line [30, 31, 30, 30]
+    line [31, 30, 30]
 ```
 
-2026-11-07 30 → 2026-12-21 30（+0）
+2026-11-08 31 → 2026-12-22 30（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # deusyu/translate-book
 
-⭐ 2,613 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,618 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**供 Agent Skills 兼容代理使用的整本书并行翻译技能**
+**为 Claude Code 等 Agent 提供整本书并行翻译的技能**
 
-一个面向 Claude Code、Codex、Cursor、OpenClaw 等 Agent Skills 兼容代理的翻译技能：将 PDF/DOCX/EPUB 图书分块后由 8 个并行子代理翻译，每个子代理使用独立上下文窗口，配合 SHA-256 manifest 校验、chunk 级断点续跑与相邻上下文引用，最后合并并输出 HTML、DOCX、EPUB、PDF 及可选双语对照页。运行依赖 macOS/Linux、Calibre、Pandoc 与 Python 3.9+，通过 npx、git clone 或插件市场安装。
+一个面向 Agent Skills 兼容代理（Claude Code、Codex、Cursor、OpenClaw 等）的翻译技能：将 PDF/DOCX/EPUB/Markdown 整本书切块后由 8 个并行子代理翻译，通过 run_state.json 支持断点续翻与选择性重译，用 SHA-256 清单校验防止合并过期或损坏输出，最终构建 HTML、DOCX、EPUB、PDF 多格式结果，可生成双语对照页。依赖 Calibre 与 Pandoc 做格式转换，仅支持 macOS/Linux（Windows 需 WSL）。提供 npx、git clone 与插件市场三种安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个并行子代理分块翻译，各自隔离上下文窗口
-- SHA-256 manifest 校验与 chunk 级断点续跑（run_state.json）
-- 多格式输出：HTML/DOCX/EPUB/PDF，可选双语对照页
-- 命令仅含固定文本，书名等外部内容经文件传递以防注入
+- 8 个并行子代理分块翻译，各自独立上下文窗口
+- chunk 级断点续翻与术语敏感的选择性重译
+- SHA-256 manifest 校验，多格式输出（HTML/DOCX/EPUB/PDF）与双语对照页
+- 可选保留封面、版权页、目录等章节为原语言
 
 ## 适用场景
 
-- 把整本 PDF 或 EPUB 书籍翻译成中文等其他语言
-- 为翻译结果生成带目录的网页版和双语对照版
-- 在多个 Agent Skills 兼容代理之间复用同一套翻译流程
+- 把整本 PDF 或 EPUB 电子书翻译成中文等目标语言
+- 生成原文与译文对照的双语版本用于阅读
+- 只翻译书籍正文，保留封面与版权页为原文
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L5: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates ent
 > L7:  translate-book — a whole book, translated in parallel: split into chunks, translated by 8 parallel sub-agents, veri
-> L37: - **macOS or Linux** — native Windows is not supported, and the scripts stop as soon as they start there. On Window
+> L24: - **Parallel subagents** — 8 concurrent translators per batch, each with isolated context
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "deusyu/translate-book 星数(近 25 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2441 --> 2628
-    line [2456, 2461, 2473, 2474, 2487, 2486, 2498, 2505, 2515, 2524, 2529, 2532, 2537, 2536, 2552, 2558, 2569, 2573, 2574, 2581, 2584, 2592, 2598, 2603, 2613]
+    title "deusyu/translate-book 星数(近 26 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2440 --> 2634
+    line [2456, 2461, 2473, 2474, 2487, 2486, 2498, 2505, 2515, 2524, 2529, 2532, 2537, 2536, 2552, 2558, 2569, 2573, 2574, 2581, 2584, 2592, 2598, 2603, 2613, 2618]
 ```
 
-2026-11-23 2,456 → 2026-12-21 2,613（+157）
+2026-11-23 2,456 → 2026-12-22 2,618（+162）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4bf7135ada63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6428d87e45bd` · [字段定义](../../DATASET.md)*

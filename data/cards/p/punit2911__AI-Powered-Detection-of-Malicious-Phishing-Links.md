@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "punit2911/AI-Powered-Detection-of-Malicious-Phishing-Links 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-21"]
+    title "punit2911/AI-Powered-Detection-of-Malicious-Phishing-Links 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-16", "2026-12-20", "2026-12-22"]
     y-axis "stars" 74 --> 78
-    line [75, 76, 75, 76, 77, 77]
+    line [76, 75, 76, 77, 77]
 ```
 
-2026-11-22 75 → 2026-12-21 77（+2）
+2026-11-23 76 → 2026-12-22 77（+1）
 
 
 ---

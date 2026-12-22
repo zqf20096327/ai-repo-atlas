@@ -1,6 +1,6 @@
 # bgub/bengubler.com
 
-⭐ 13 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/bgub/bengubler.com) · [官网](https://bengubler.com) · 个人维护
+⭐ 14 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/bgub/bengubler.com) · [官网](https://bengubler.com) · 个人维护
 
 **个人博客网站：基于 TanStack Start 与 React 构建**
 
@@ -42,12 +42,12 @@ bengubler.com 的个人网站源码，使用 TanStack Start + React 19、Tailwin
 ```mermaid
 xychart-beta
     title "bgub/bengubler.com 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 14（+1）
 
 
 ---

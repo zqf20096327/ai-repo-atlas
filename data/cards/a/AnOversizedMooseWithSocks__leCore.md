@@ -1,6 +1,6 @@
 # AnOversizedMooseWithSocks/leCore
 
-⭐ 13 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/AnOversizedMooseWithSocks/leCore) · [官网](https://discoverleos.com/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AnOversizedMooseWithSocks/leCore) · [官网](https://discoverleos.com/) · 个人维护
 
 **纯 NumPy 的全息向量计算引擎：用超向量统一记忆、几何与物理**
 
@@ -47,12 +47,12 @@ leOS 抽出的核心引擎，用超向量（高维空间中的点）表示记忆
 ```mermaid
 xychart-beta
     title "AnOversizedMooseWithSocks/leCore 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 13（+1）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

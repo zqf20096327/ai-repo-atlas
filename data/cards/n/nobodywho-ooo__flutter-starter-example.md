@@ -45,13 +45,13 @@ NobodyWho 库的 Flutter 入门示例应用，演示在移动设备上本地运�
 
 ```mermaid
 xychart-beta
-    title "nobodywho-ooo/flutter-starter-example 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "nobodywho-ooo/flutter-starter-example 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-22 20 → 2026-12-21 21（+1）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

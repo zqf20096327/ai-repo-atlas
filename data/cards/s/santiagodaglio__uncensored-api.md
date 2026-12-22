@@ -1,6 +1,6 @@
 # santiagodaglio/uncensored-api
 
-⭐ 15 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/uncensored-api) · 个人维护
+⭐ 14 · 推送 2026-12-16 · [GitHub](https://github.com/santiagodaglio/uncensored-api) · 个人维护
 
 **面向研究者的无审查模型 API 服务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "santiagodaglio/uncensored-api 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 6 --> 16
-    line [7, 15, 15]
+    line [7, 15, 14]
 ```
 
-2026-12-18 7 → 2026-12-21 15（+8）
+2026-12-18 7 → 2026-12-22 14（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # cuolm/pi-sbx-llamacpp
 
-⭐ 38 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/cuolm/pi-sbx-llamacpp) · 个人维护
+⭐ 40 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/cuolm/pi-sbx-llamacpp) · 个人维护
 
 **在 Docker sbx 沙箱中运行 Pi 编程 agent 的配置指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cuolm/pi-sbx-llamacpp 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 37, 38]
+    title "cuolm/pi-sbx-llamacpp 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 34 --> 41
+    line [35, 36, 37, 38, 40]
 ```
 
-2026-11-22 35 → 2026-12-21 38（+3）
+2026-11-23 35 → 2026-12-22 40（+5）
 
 
 ---

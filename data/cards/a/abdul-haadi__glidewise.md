@@ -1,6 +1,6 @@
 # abdul-haadi/glidewise
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/abdul-haadi/glidewise) · [官网](https://abdul-haadi.github.io/glidewise/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/abdul-haadi/glidewise) · [官网](https://abdul-haadi.github.io/glidewise/) · 个人维护
 
 **Windows 开源语音+屏幕 AI 电脑操作代理（OpenAI Skydive 替代）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abdul-haadi/glidewise 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-21 4（+1）
+2026-12-18 3 → 2026-12-22 4（+1）
 
 
 ---

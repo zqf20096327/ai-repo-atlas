@@ -1,6 +1,6 @@
 # cursorvoice/cursor-voice
 
-⭐ 29 · Swift · MIT · 推送 2026-06-10 · [GitHub](https://github.com/cursorvoice/cursor-voice) · [官网](https://cursorvoice.app) · 组织维护
+⭐ 30 · Swift · MIT · 推送 2026-06-10 · [GitHub](https://github.com/cursorvoice/cursor-voice) · [官网](https://cursorvoice.app) · 组织维护
 
 **macOS 原生语音助手：看到屏幕、操控电脑并语音回答**
 
@@ -45,13 +45,13 @@ Swift 编写的 macOS 菜单栏语音助手：按热键唤醒后通过 gpt-realt
 
 ```mermaid
 xychart-beta
-    title "cursorvoice/cursor-voice 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29]
+    title "cursorvoice/cursor-voice 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 26 --> 31
+    line [27, 28, 29, 30]
 ```
 
-2026-11-22 27 → 2026-12-21 29（+2）
+2026-11-23 27 → 2026-12-22 30（+3）
 
 
 ---

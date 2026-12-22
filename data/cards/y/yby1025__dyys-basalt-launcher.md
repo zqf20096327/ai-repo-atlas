@@ -1,6 +1,6 @@
 # yby1025/dyys-basalt-launcher
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
 
 **Basalt 本地大模型的 Windows 便携启动控制面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yby1025/dyys-basalt-launcher 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-13 4 → 2026-12-21 5（+1）
+2026-12-13 4 → 2026-12-22 6（+2）
 
 
 ---

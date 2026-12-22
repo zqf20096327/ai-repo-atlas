@@ -1,6 +1,6 @@
 # LumioGames/LumioAgentSpec
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/LumioGames/LumioAgentSpec) · [官网](https://lumiogames.cn/studio/) · 组织维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/LumioGames/LumioAgentSpec) · [官网](https://lumio.games/studio/) · 组织维护 · 中文 README
 
 **给多编码 agent 用户的 spec 驱动项目管理框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LumioGames/LumioAgentSpec 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-22"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 18]
 ```
 
-2026-12-04 15 → 2026-12-21 18（+3）
+2026-12-04 15 → 2026-12-22 18（+3）
 
 
 ---

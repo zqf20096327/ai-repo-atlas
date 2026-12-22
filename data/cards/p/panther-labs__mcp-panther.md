@@ -1,6 +1,6 @@
 # panther-labs/mcp-panther
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/panther-labs/mcp-panther) · [官网](https://www.panther.com) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/panther-labs/mcp-panther) · [官网](https://www.panther.com) · 组织维护
 
 **给 AI agent 提供 Panther 安全平台操作能力的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Panther 的 Model Context Protocol 服务器，向 MCP 客户端暴露约 40 个
 ```mermaid
 xychart-beta
     title "panther-labs/mcp-panther 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-22 50 → 2026-12-21 50（+0）
+2026-11-23 50 → 2026-12-22 50（+0）
 
 
 ---

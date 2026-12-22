@@ -1,6 +1,6 @@
 # nirholas/robinhood-chain-trading-bot
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nirholas/robinhood-chain-trading-bot) · [官网](https://nirholas.github.io/robinhood-chain-trading-bot/) · 个人维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nirholas/robinhood-chain-trading-bot) · [官网](https://nirholas.github.io/robinhood-chain-trading-bot/) · 个人维护
 
 **面向 Robinhood Chain 交易者的自主交易 agent 框架（默认模拟盘）**
 
@@ -46,12 +46,12 @@ TypeScript 框架与可运行的 agent 舰队，针对 Robinhood Chain（chain I
 ```mermaid
 xychart-beta
     title "nirholas/robinhood-chain-trading-bot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-12 13 → 2026-12-21 13（+0）
+2026-12-12 13 → 2026-12-22 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@ crit-web 是本地优先 CLI 工具 Crit 的托管分享目标：用户在本地
 
 ```mermaid
 xychart-beta
-    title "tomasz-tomczyk/crit-web 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "tomasz-tomczyk/crit-web 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 37 --> 40
-    line [38, 39]
+    line [38, 39, 39]
 ```
 
-2026-11-22 38 → 2026-12-21 39（+1）
+2026-11-23 38 → 2026-12-22 39（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rikinshah787/open-skydive
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
+⭐ 42 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
 **macOS 上的实时语音+屏幕 computer-use agent，手机亦可操控**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rikinshah787/open-skydive 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 41
-    line [5, 17, 31, 34, 35, 38]
+    title "Rikinshah787/open-skydive 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 45
+    line [5, 17, 31, 34, 35, 38, 42]
 ```
 
-2026-12-16 5 → 2026-12-21 38（+33）
+2026-12-16 5 → 2026-12-22 42（+37）
 
 
 ---

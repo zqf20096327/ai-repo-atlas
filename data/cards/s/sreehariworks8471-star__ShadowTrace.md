@@ -46,12 +46,12 @@ Python 编写的终端防御安全监控台，读取 Cowrie 蜜罐的本地 JSON
 ```mermaid
 xychart-beta
     title "sreehariworks8471-star/ShadowTrace 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-21 3（+0）
+2026-12-14 3 → 2026-12-22 3（+0）
 
 
 ---

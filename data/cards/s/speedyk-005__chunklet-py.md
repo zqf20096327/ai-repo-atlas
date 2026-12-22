@@ -1,6 +1,6 @@
 # speedyk-005/chunklet-py
 
-⭐ 88 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/speedyk-005/chunklet-py) · [官网](https://speedyk-005.github.io/chunklet-py/latest) · 个人维护
 
 **面向 LLM/RAG 的多语言文本、代码、文档分块 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "speedyk-005/chunklet-py 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-22 88 → 2026-12-21 88（+0）
+2026-11-23 88 → 2026-12-22 88（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # meta-pytorch/torchx
 
-⭐ 430 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/meta-pytorch/torchx) · [官网](https://pytorch.org/torchx) · 组织维护
+⭐ 429 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/meta-pytorch/torchx) · [官网](https://pytorch.org/torchx) · 组织维护
 
 **面向 PyTorch 应用的通用作业启动器，覆盖训练到生产管线**
 
@@ -45,12 +45,12 @@ Meta/PyTorch 团队维护的 PyTorch 应用通用作业启动器：将训练与�
 ```mermaid
 xychart-beta
     title "meta-pytorch/torchx 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-22"]
     y-axis "stars" 427 --> 432
-    line [428, 429, 430, 431, 430, 430]
+    line [428, 429, 430, 431, 430, 429]
 ```
 
-2026-11-22 428 → 2026-12-21 430（+2）
+2026-11-23 428 → 2026-12-22 429（+1）
 
 
 ---

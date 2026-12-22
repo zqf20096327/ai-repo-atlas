@@ -1,6 +1,6 @@
 # Chulan-824/Jeff
 
-⭐ 4 · Swift · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Chulan-824/Jeff) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 菜单栏划词与截图话术助手，提供中文表达改写建议**
 
@@ -11,7 +11,7 @@ Jeff 是一个 macOS 菜单栏应用，支持划词（⌥D）、框选截图（�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

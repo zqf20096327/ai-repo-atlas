@@ -1,6 +1,6 @@
 # AURORAL793/AURORAL-Nostalgia
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/AURORAL793/AURORAL-Nostalgia) · [官网](https://civitai.com/models/3001800) · 个人维护 · 中文 README
 
 **Krea 2 电影感光影 LoRA：不改构图只改光照**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AURORAL793/AURORAL-Nostalgia 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 10
-    line [3, 5, 6, 7, 8, 9, 9]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 6, 7, 8, 9, 10]
 ```
 
-2026-12-09 3 → 2026-12-21 9（+6）
+2026-12-09 3 → 2026-12-22 10（+7）
 
 
 ---

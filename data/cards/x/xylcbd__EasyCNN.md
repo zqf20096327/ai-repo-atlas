@@ -1,6 +1,6 @@
 # xylcbd/EasyCNN
 
-⭐ 166 · C++ · 推送 2025-12-25 · [GitHub](https://github.com/xylcbd/EasyCNN) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **纯 C++ 实现的小型 CNN 框架，供学习与训练测试**
 

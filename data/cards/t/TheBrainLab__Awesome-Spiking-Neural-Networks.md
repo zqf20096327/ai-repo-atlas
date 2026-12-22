@@ -1,6 +1,6 @@
 # TheBrainLab/Awesome-Spiking-Neural-Networks
 
-⭐ 867 · 推送 2026-11-05 · [GitHub](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) · 组织维护 · 中文 README
+⭐ 868 · 推送 2026-11-05 · [GitHub](https://github.com/TheBrainLab/Awesome-Spiking-Neural-Networks) · 组织维护 · 中文 README
 
 **SNN（脉冲神经网络）研究者用的论文与代码持续更新清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheBrainLab/Awesome-Spiking-Neural-Networks 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 858 --> 868
-    line [859, 860, 861, 862, 863, 865, 866, 865, 866, 867, 867]
+    title "TheBrainLab/Awesome-Spiking-Neural-Networks 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 859 --> 869
+    line [860, 861, 862, 863, 865, 866, 865, 866, 867, 868]
 ```
 
-2026-11-22 859 → 2026-12-21 867（+8）
+2026-11-23 860 → 2026-12-22 868（+8）
 
 
 ---

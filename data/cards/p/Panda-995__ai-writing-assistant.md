@@ -46,12 +46,12 @@ React 18 + TypeScript + Vite 构建的单页写作助手：用户粘贴文章后
 ```mermaid
 xychart-beta
     title "Panda-995/ai-writing-assistant 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MeganSuen/GovWriter
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MeganSuen/GovWriter) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/MeganSuen/GovWriter) · 个人维护 · 中文 README
 
 **面向体制内机构的公文写作智能体：证据核验、可续写、可审校**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MeganSuen/GovWriter 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "MeganSuen/GovWriter 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 8]
 ```
 
-2026-12-18 3 → 2026-12-21 5（+2）
+2026-12-18 3 → 2026-12-22 8（+5）
 
 
 ---

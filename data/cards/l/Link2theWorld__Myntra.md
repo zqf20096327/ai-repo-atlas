@@ -1,6 +1,6 @@
 # Link2theWorld/Myntra
 
-⭐ 81 · Dart · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
+⭐ 125 · Dart · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
 
 **为运行 AI agent 的机器提供防泄漏 NaiveProxy 桌面客户端**
 
@@ -39,6 +39,18 @@ Windows/macOS 桌面 NaiveProxy 客户端，面向无法担保每个进程行为
 
 > L7: **A leak-proof NaiveProxy desktop client for Windows and macOS.** While connected, forced TUN strict routing and an 
 > L29: Myntra is built for machines where you cannot vouch for every process, such as those running AI coding agents,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Link2theWorld/Myntra 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 77 --> 129
+    line [81, 125]
+```
+
+2026-12-21 81 → 2026-12-22 125（+44）
 
 
 ---

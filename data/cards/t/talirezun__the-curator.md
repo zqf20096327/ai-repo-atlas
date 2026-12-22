@@ -1,6 +1,6 @@
 # talirezun/the-curator
 
-⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
+⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
 **把文档编译成可持续积累的 Markdown 知识库，供个人、团队与 AI agent 共用**
 
@@ -46,12 +46,12 @@ The Curator 是一个本地优先的知识管理应用：用户投入 PDF/Markdo
 ```mermaid
 xychart-beta
     title "talirezun/the-curator 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-19", "2026-12-22"]
     y-axis "stars" 104 --> 110
     line [105, 107, 108, 109, 109]
 ```
 
-2026-11-22 105 → 2026-12-21 109（+4）
+2026-11-23 105 → 2026-12-22 109（+4）
 
 
 ---

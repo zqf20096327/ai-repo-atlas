@@ -1,6 +1,6 @@
 # lifeidle/muse-glimmer-1.5-30b-benchmarks
 
-⭐ 33 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
+⭐ 36 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **Muse Glimmer 1.5 30B 本地推理的跨硬件量化基准数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lifeidle/muse-glimmer-1.5-30b-benchmarks 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 32 --> 37
+    line [33, 36]
 ```
 
-2026-12-20 33 → 2026-12-21 33（+0）
+2026-12-20 33 → 2026-12-22 36（+3）
 
 
 ---

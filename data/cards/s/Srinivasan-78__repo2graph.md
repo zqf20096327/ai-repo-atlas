@@ -1,6 +1,6 @@
 # Srinivasan-78/repo2graph
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Srinivasan-78/repo2graph) · [官网](https://srinidevops.com/repo2graph/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Srinivasan-78/repo2graph) · [官网](https://srinidevops.com/repo2graph/) · 个人维护
 
 **为 AI 编码代理构建代码库图谱，回答引用文件行号的代码问题**
 
@@ -41,6 +41,18 @@ repo2graph 用 tree-sitter 解析仓库生成调用/导入/共变图，再以 BM
 > L4:  Cited, token-bounded answers about a codebase, for coding agents and CI.
 > L13: - **Where you already work:** the CLI, an MCP server for Claude Code and Cursor, or a GitHub Action.
 > L15: - **Local:** no model, no API key, no network calls by default (details).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Srinivasan-78/repo2graph 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
 
 
 ---

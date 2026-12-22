@@ -1,6 +1,6 @@
 # abhi-abhi86/disease-predictor
 
-⭐ 13 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/abhi-abhi86/disease-predictor) · [官网](https://github.com/abhi-abhi86/disease-predictor.git) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-03-27 · [GitHub](https://github.com/abhi-abhi86/disease-predictor) · 个人维护
 
 **离线桌面应用：从图像检测植物、人、动物疾病**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abhi-abhi86/disease-predictor 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

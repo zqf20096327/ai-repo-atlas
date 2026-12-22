@@ -1,6 +1,6 @@
 # newrelic-experimental/preflight
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
 
 **为 AI 编码助手提供成本、效率与反模式观测的本地工具**
 
@@ -47,12 +47,12 @@ Preflight 以 hooks 与 MCP server 方式接入 AI 编码助手，自动捕获�
 ```mermaid
 xychart-beta
     title "newrelic-experimental/preflight 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 66 --> 73
     line [67, 68, 69, 70, 71, 72, 72]
 ```
 
-2026-11-22 67 → 2026-12-21 72（+5）
+2026-11-23 67 → 2026-12-22 72（+5）
 
 
 ---

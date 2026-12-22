@@ -1,6 +1,6 @@
 # ethanplusai/tempu
 
-⭐ 114 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
+⭐ 128 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
 
 **macOS 开源 DAW：用编程 Agent 对话式编曲与录音**
 
@@ -39,6 +39,18 @@
 
 > L3: **Make music with your own coding agent.** A Mac arrangement editor with a conversation beside it. Ask Local AI, Cod
 > L62: On first launch, the walkthrough introduces Studio chat and checks the agents on your Mac. Press **⌘,** for Setting
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ethanplusai/tempu 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 113 --> 129
+    line [114, 128]
+```
+
+2026-12-21 114 → 2026-12-22 128（+14）
 
 
 ---

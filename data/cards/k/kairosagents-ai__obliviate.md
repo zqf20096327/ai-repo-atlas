@@ -1,6 +1,6 @@
 # kairosagents-ai/obliviate
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kairosagents-ai/obliviate) · 组织维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/kairosagents-ai/obliviate) · 组织维护
 
 **本地医疗记录文件夹去标识工具，跨文件一致替换 PHI/PII**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kairosagents-ai/obliviate 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-17 3 → 2026-12-21 5（+2）
+2026-12-17 3 → 2026-12-22 6（+3）
 
 
 ---

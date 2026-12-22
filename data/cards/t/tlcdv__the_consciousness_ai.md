@@ -1,6 +1,6 @@
 # tlcdv/the_consciousness_ai
 
-⭐ 116 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
+⭐ 116 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
 
 **面向研究者的合成意识涌现研究框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tlcdv/the_consciousness_ai 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 113 --> 118
-    line [114, 115, 116, 117, 116, 116]
+    title "tlcdv/the_consciousness_ai 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 114 --> 118
+    line [115, 116, 117, 116, 116]
 ```
 
-2026-11-22 114 → 2026-12-21 116（+2）
+2026-11-23 115 → 2026-12-22 116（+1）
 
 
 ---

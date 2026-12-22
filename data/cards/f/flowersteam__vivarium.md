@@ -1,6 +1,6 @@
 # flowersteam/vivarium
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/flowersteam/vivarium) · 组织维护
+⭐ 34 · Jupyter Notebook · MIT · 推送 2026-04-11 · [GitHub](https://github.com/flowersteam/vivarium) · 组织维护
 
 **基于 Jax 的多智能体模拟框架，面向 AI/人工生命研究与教学**
 
@@ -45,12 +45,12 @@ Vivarium 是用 Jax 构建和运行多智能体模拟的框架：智能体配备
 ```mermaid
 xychart-beta
     title "flowersteam/vivarium 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 34（+1）
 
 
 ---

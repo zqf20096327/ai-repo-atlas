@@ -1,10 +1,10 @@
 # papersgpt/papersgpt-for-zotero
 
-⭐ 2,735 · JavaScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
+⭐ 2,734 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/papersgpt/papersgpt-for-zotero) · [官网](https://www.papersgpt.com) · 组织维护
 
-**Zotero 的 AI 研究插件：PDF 对话、全文库检索与深度研究**
+**面向 Zotero 用户的 AI 论文阅读与研究 agent 插件**
 
-以 .xpi 形式安装进 Zotero 的插件，在阅读界面右侧栏提供单篇 PDF 对话、页级 OCR 与选中文本解读；可对整个文献库提问、多 PDF 对比、跨文献执行 Deep Research 生成带引用的报告，AutoPilot 批量阅读集合并写入 Zotero Notes。解析、索引与库内检索在本地运行；模型可选 30+ 云端 LLM、内置本地模型、Ollama 或自定义 OpenAI 兼容端点。需要 Zotero 7+，手机远程需桌面保持运行。
+运行于 Zotero 7-10 的开源（AGPL-3.0）AI 研究插件：在右侧边栏与单篇 PDF 对话、按页 OCR 辅助阅读、跨全库提问、Deep Research 生成带引用的调研报告、AutoPilot 批量阅读集合并写入 Zotero Notes、Literature Radar 订阅 arXiv/PubMed 等来源。支持 30+ 云端模型、内置可离线下载的本地模型、Ollama 与自定义 OpenAI 兼容端点；解析、索引与检索在本地执行。内置 Zotero MCP Server，供 Claude Desktop/Cursor 等客户端接入。提供 .xpi 安装包，移动端需桌面 Zotero 保持运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 右侧栏 PDF 对话与页级 OCR 阅读
-- Deep Research 生成带可点击跳转引用的报告
-- 本地解析/索引/检索，支持内置本地模型完全离线运行
-- 内置 Zotero MCP Server，可对接 Claude Desktop/Cursor 等 MCP 客户端
+- PDF 侧边栏对话、页面级 OCR 与选中文本 AI 辅助阅读
+- Deep Research 与 AutoPilot 批量阅读，输出带可点击引用的结论
+- 内置 Zotero MCP Server，支持 Claude Desktop/Cursor 等 MCP 客户端
+- 本地解析/索引/检索；支持内置离线模型、Ollama 或自定义 OpenAI 兼容端点
 
 ## 适用场景
 
-- 在 Zotero 阅读时对单篇论文或选中段落提问
-- 跨整个文献库做综述性问题并核对引用出处
-- 夜间批处理文献集合并自动生成结构化笔记
-- 订阅主题跟踪 arXiv/PubMed 等来源的新论文
+- 在 Zotero 阅读论文时对段落、页面或整篇提问
+- 跨整个文献库提问并生成带引用的文献综述草稿
+- 批量阅读集合中的论文并提取结构化笔记
+- 在手机上向桌面 Zotero 中的 PapersGPT 发送研究任务
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L41: |**What it is**|Zotero AI plugin for AI-assisted PDF reading, Deep Research, whole-library questions and new-paper 
-> L46: |**LLM support**|30+ cloud models (GPT-6.1, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepS
+> L5: **PapersGPT** is a Zotero AI plugin and research assistant for reading papers where you already work. **New in Paper
+> L46: |**LLM support**|30+ cloud models (GPT-6.3, Claude Fable 5.2, Claude 5.5, Gemini 4 Carbon, Gemini 4 Hydrogen, DeepS
+> L81: ### 7. Zotero MCP Server & Agent Skills
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "papersgpt/papersgpt-for-zotero 星数(近 16 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
+    title "papersgpt/papersgpt-for-zotero 星数(近 17 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2712 --> 2737
-    line [2714, 2716, 2720, 2722, 2723, 2724, 2726, 2729, 2731, 2732, 2731, 2732, 2734, 2735, 2734, 2735]
+    line [2714, 2716, 2720, 2722, 2723, 2724, 2726, 2729, 2731, 2732, 2731, 2732, 2734, 2735, 2734, 2735, 2734]
 ```
 
-2026-11-22 2,714 → 2026-12-21 2,735（+21）
+2026-11-23 2,714 → 2026-12-22 2,734（+20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `aada51431943` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e7a6a832263b` · [字段定义](../../DATASET.md)*

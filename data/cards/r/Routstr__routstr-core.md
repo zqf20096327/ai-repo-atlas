@@ -1,6 +1,6 @@
 # Routstr/routstr-core
 
-⭐ 86 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Routstr/routstr-core) · [官网](http://docs.routstr.com/) · 组织维护
+⭐ 86 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Routstr/routstr-core) · [官网](http://docs.routstr.com/) · 组织维护
 
 **面向开发者/提供者的去中心化 AI 推理计费反向代理**
 
@@ -46,12 +46,12 @@ Routstr Core 是基于 FastAPI 的反向代理，部署在 OpenAI 兼容 API 前
 ```mermaid
 xychart-beta
     title "Routstr/routstr-core 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
     y-axis "stars" 84 --> 87
     line [85, 86, 86]
 ```
 
-2026-11-22 85 → 2026-12-21 86（+1）
+2026-11-23 85 → 2026-12-22 86（+1）
 
 
 ---

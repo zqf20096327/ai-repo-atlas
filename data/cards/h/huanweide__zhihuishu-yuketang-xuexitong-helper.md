@@ -1,6 +1,6 @@
 # huanweide/zhihuishu-yuketang-xuexitong-helper
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/huanweide/zhihuishu-yuketang-xuexitong-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huanweide/zhihuishu-yuketang-xuexitong-helper) · [官网](https://github.com/huanweide/rui-course-assistant) · 个人维护 · 中文 README
 
 **网课平台的油猴脚本：自动看课与弹题作答**
 
@@ -46,12 +46,12 @@ Tampermonkey 用户脚本，在智慧树/知到、超星学习通、雨课堂课
 ```mermaid
 xychart-beta
     title "huanweide/zhihuishu-yuketang-xuexitong-helper 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-06", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-12-06 21 → 2026-12-21 23（+2）
+2026-12-06 21 → 2026-12-22 23（+2）
 
 
 ---

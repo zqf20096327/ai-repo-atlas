@@ -1,6 +1,6 @@
 # tacssen/operit-purge
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/tacssen/operit-purge) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/tacssen/operit-purge) · 个人维护 · 中文 README
 
 **给 Operit 注入破甲提示词与拒答自动重答的 ToolPkg 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tacssen/operit-purge 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 5, 7, 8, 9, 10, 11]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-22 3 → 2026-12-21 11（+8）
+2026-11-23 4 → 2026-12-22 12（+8）
 
 
 ---

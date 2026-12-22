@@ -1,6 +1,6 @@
 # microsoft/DocAtlas-Harness
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
+⭐ 43 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/microsoft/DocAtlas-Harness) · 组织维护 · 中文 README
 
 **面向开发者的长文档多模态问答 Agent 运行框架**
 
@@ -46,12 +46,12 @@ DocAtlas 是微软开源的 model-agnostic agent harness，将 PDF 集合转为�
 ```mermaid
 xychart-beta
     title "microsoft/DocAtlas-Harness 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 36 --> 43
-    line [37, 38, 39, 38, 39, 40, 41, 42, 42]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 36 --> 44
+    line [37, 38, 39, 38, 39, 40, 41, 42, 43]
 ```
 
-2026-11-22 37 → 2026-12-21 42（+5）
+2026-11-23 37 → 2026-12-22 43（+6）
 
 
 ---

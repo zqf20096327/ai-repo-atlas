@@ -1,6 +1,6 @@
 # TAJD/projektor
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
 
 **面向 AI agent 与人类的自托管 issue 跟踪与 wiki**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TAJD/projektor 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-12-19 70 → 2026-12-21 70（+0）
+2026-12-19 70 → 2026-12-22 70（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Intelligent Internet 开发的开源深度搜索 agent：给定问题后自主�
 
 ```mermaid
 xychart-beta
-    title "Intelligent-Internet/ii-researcher 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-21"]
+    title "Intelligent-Internet/ii-researcher 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 504 --> 507
-    line [505, 506, 505, 505]
+    line [506, 505, 505]
 ```
 
-2026-11-22 505 → 2026-12-21 505（+0）
+2026-11-23 506 → 2026-12-22 505（-1）
 
 
 ---

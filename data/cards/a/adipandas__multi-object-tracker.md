@@ -1,6 +1,6 @@
 # adipandas/multi-object-tracker
 
-⭐ 696 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/adipandas/multi-object-tracker) · [官网](https://adipandas.github.io/multi-object-tracker/) · 个人维护
+⭐ 697 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/adipandas/multi-object-tracker) · [官网](https://adipandas.github.io/multi-object-tracker/) · 个人维护
 
 **Python 多目标跟踪库：提供多种跟踪器与检测器接口**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "adipandas/multi-object-tracker 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
     y-axis "stars" 695 --> 698
-    line [697, 696, 696]
+    line [697, 696, 697]
 ```
 
-2026-11-22 697 → 2026-12-21 696（-1）
+2026-11-23 697 → 2026-12-22 697（+0）
 
 
 ---

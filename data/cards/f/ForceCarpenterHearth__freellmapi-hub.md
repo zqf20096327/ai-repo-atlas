@@ -1,6 +1,6 @@
 # ForceCarpenterHearth/freellmapi-hub
 
-⭐ 224 · 推送 2026-12-04 · [GitHub](https://github.com/ForceCarpenterHearth/freellmapi-hub) · 个人维护
+⭐ 225 · 推送 2026-12-04 · [GitHub](https://github.com/ForceCarpenterHearth/freellmapi-hub) · 个人维护
 
 **一键运行的开源 LLM 网关 Windows 发行版，聚合免费供应商接口**
 
@@ -45,13 +45,13 @@ tashfeenahmed/freellmapi 的社区分支：把上游需自行部署的 LLM 网�
 
 ```mermaid
 xychart-beta
-    title "ForceCarpenterHearth/freellmapi-hub 星数(近 11 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 209 --> 225
-    line [213, 212, 211, 215, 210, 213, 215, 217, 218, 221, 224]
+    title "ForceCarpenterHearth/freellmapi-hub 星数(近 12 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 209 --> 226
+    line [213, 212, 211, 215, 210, 213, 215, 217, 218, 221, 224, 225]
 ```
 
-2026-12-05 213 → 2026-12-21 224（+11）
+2026-12-05 213 → 2026-12-22 225（+12）
 
 
 ---

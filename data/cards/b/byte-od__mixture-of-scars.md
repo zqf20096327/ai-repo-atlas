@@ -1,6 +1,6 @@
 # byte-od/mixture-of-scars
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://byte-od.github.io) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/byte-od/mixture-of-scars) · [官网](https://byte-od.github.io) · 个人维护
 
 **面向边缘与科研场景的 LLM 静态压缩与 O(1) KV 缓存库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "byte-od/mixture-of-scars 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

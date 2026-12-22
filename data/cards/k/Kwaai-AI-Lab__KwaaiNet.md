@@ -1,6 +1,6 @@
 # Kwaai-AI-Lab/KwaaiNet
 
-⭐ 28 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Kwaai-AI-Lab/KwaaiNet) · [官网](https://www.kwaai.org) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kwaai-AI-Lab/KwaaiNet) · [官网](https://www.kwaai.org) · 组织维护
 
 **让个人设备成为去中心化 AI 网络节点的基础设施**
 
@@ -46,12 +46,12 @@ Kwaai Foundation 开发的去中心化节点软件（kwaainet CLI 与守护进�
 ```mermaid
 xychart-beta
     title "Kwaai-AI-Lab/KwaaiNet 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-22 27 → 2026-12-21 28（+1）
+2026-11-23 27 → 2026-12-22 28（+1）
 
 
 ---

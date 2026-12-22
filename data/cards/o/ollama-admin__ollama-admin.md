@@ -1,6 +1,6 @@
 # ollama-admin/ollama-admin
 
-⭐ 34 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/ollama-admin/ollama-admin) · 组织维护
+⭐ 35 · TypeScript · 推送 2026-08-06 · [GitHub](https://github.com/ollama-admin/ollama-admin) · 组织维护
 
 **Ollama 服务器的 GPU 监控、代理网关与多服务器管理面板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ollama-admin/ollama-admin 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35]
 ```
 
-2026-11-22 31 → 2026-12-21 34（+3）
+2026-11-23 31 → 2026-12-22 35（+4）
 
 
 ---

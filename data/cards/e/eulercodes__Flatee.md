@@ -1,6 +1,6 @@
 # eulercodes/Flatee
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eulercodes/Flatee) · [官网](https://eulercodes.github.io/Flatee/) · 个人维护
 
 **把 3D 曲面展平为 3/4 边服装裁片的 Python 工具**
 
@@ -40,6 +40,18 @@ Flatee 读取 STL、OBJ、STEP 等网格模型，按曲率热图划分面板，�
 > L7: **Flatee** turns a 3D surface into flat garment pattern pieces. Every piece has **3 or 4 sides**, flat areas stay as
 > L95: ## AI agent skill
 > L97: `skills/flatee/SKILL.md` lets an agent make the cutting decisions under the same rules:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eulercodes/Flatee 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide
 
-⭐ 78 · 推送 2026-12-08 · [GitHub](https://github.com/dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 86 · 推送 2026-12-08 · [GitHub](https://github.com/dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向增长营销者的 USDT 虚拟卡开卡与支付操作指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dassamya860-netizen/coregold-usdt-vcc-google-search-ai-discovery-seo-growth-stack-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 15 --> 83
-    line [20, 35, 56, 63, 74, 73, 78, 78]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 14 --> 92
+    line [20, 35, 56, 63, 74, 73, 78, 86]
 ```
 
-2026-12-10 20 → 2026-12-21 78（+58）
+2026-12-10 20 → 2026-12-22 86（+66）
 
 
 ---

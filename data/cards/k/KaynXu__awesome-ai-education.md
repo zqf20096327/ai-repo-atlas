@@ -1,6 +1,6 @@
 # KaynXu/awesome-ai-education
 
-⭐ 42 · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/KaynXu/awesome-ai-education) · 个人维护 · 中文 README
+⭐ 44 · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/KaynXu/awesome-ai-education) · 个人维护 · 中文 README
 
 **面向教师与学生的教育 AI 工具策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KaynXu/awesome-ai-education 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 39 --> 43
-    line [40, 42, 42]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 39 --> 45
+    line [40, 42, 44]
 ```
 
-2026-12-19 40 → 2026-12-21 42（+2）
+2026-12-19 40 → 2026-12-22 44（+4）
 
 
 ---

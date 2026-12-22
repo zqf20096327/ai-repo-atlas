@@ -1,6 +1,6 @@
 # LukasVitek67/czek-ai-alpha
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LukasVitek67/czek-ai-alpha) · 个人维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/LukasVitek67/czek-ai-alpha) · 个人维护
 
 **面向学生的桌面编码 agent 安装器：聚合免费模型**
 
@@ -39,6 +39,18 @@
 
 > L11: **czek-ai** je desktopový kódovací agent (podobně jako Claude Code nebo Codex) nad **free modely** z mnoha
 > L17: - **Agent** je OpenCode, **směrování mezi modely** dělá OmniRoute.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LukasVitek67/czek-ai-alpha 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

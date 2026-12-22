@@ -1,6 +1,6 @@
 # warrenboswell/laravel-ai-guardrails
 
-⭐ 14 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/warrenboswell/laravel-ai-guardrails) · [官网](https://boswell.dev/laravel-ai-guardrails) · 个人维护
+⭐ 14 · PHP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/warrenboswell/laravel-ai-guardrails) · [官网](https://boswell.dev/laravel-ai-guardrails) · 个人维护
 
 **面向 Laravel 开发者的确定性 AI 输入输出防护 PHP 包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "warrenboswell/laravel-ai-guardrails 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-16", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-12-06", "2026-12-16", "2026-12-17", "2026-12-22"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-12-06 12 → 2026-12-21 14（+2）
+2026-12-06 12 → 2026-12-22 14（+2）
 
 
 ---

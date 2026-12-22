@@ -1,6 +1,6 @@
 # maciejtajber/ComfyUI-StudioLight
 
-⭐ 16 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
 
 **ComfyUI 3D 摄影棚布光与一致性重打光节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "maciejtajber/ComfyUI-StudioLight 星数(近 3 点)"
-    x-axis ["2026-11-08", "2026-11-21", "2026-12-21"]
-    y-axis "stars" 4 --> 17
-    line [5, 6, 16]
+    title "maciejtajber/ComfyUI-StudioLight 星数(近 4 点)"
+    x-axis ["2026-11-08", "2026-11-21", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 20
+    line [5, 6, 16, 19]
 ```
 
-2026-11-08 5 → 2026-12-21 16（+11）
+2026-11-08 5 → 2026-12-22 19（+14）
 
 
 ---

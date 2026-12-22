@@ -1,6 +1,6 @@
 # cad-lab-ai/kompas-mcp
 
-⭐ 12 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cad-lab-ai/kompas-mcp) · [官网](https://cad-lab.xyz/app/?utm_source=github&utm_medium=referral&utm_campaign=desktop_download&utm_content=kompas-mcp-about#download) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cad-lab-ai/kompas-mcp) · [官网](https://cad-lab.xyz/app/?utm_source=github&utm_medium=referral&utm_campaign=desktop_download&utm_content=kompas-mcp-about#download) · 组织维护
 
 **让 MCP 代理在已打开的 KOMPAS-3D 模型中设计与修改零件的连接器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cad-lab-ai/kompas-mcp 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 7 --> 13
-    line [8, 9, 10, 11, 12, 12]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 7 --> 14
+    line [8, 9, 10, 11, 12, 13]
 ```
 
-2026-11-22 8 → 2026-12-21 12（+4）
+2026-11-23 8 → 2026-12-22 13（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # xocketlabs/bupsy.si
 
-⭐ 14 · Swift · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/xocketlabs/bupsy.si) · [官网](https://bupsy.si) · 组织维护
+⭐ 14 · Swift · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xocketlabs/bupsy.si) · [官网](https://bupsy.si) · 组织维护
 
 **macOS 原生应用：在自己的 Claude Code/Codex 订阅上运行 AI bot 团队**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xocketlabs/bupsy.si 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-22"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-22 12 → 2026-12-21 14（+2）
+2026-11-23 12 → 2026-12-22 14（+2）
 
 
 ---

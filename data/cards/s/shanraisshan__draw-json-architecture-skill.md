@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shanraisshan/draw-json-architecture-skill 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    title "shanraisshan/draw-json-architecture-skill 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15, 15]
 ```
 
-2026-11-22 11 → 2026-12-21 15（+4）
+2026-11-23 12 → 2026-12-22 15（+3）
 
 
 ---

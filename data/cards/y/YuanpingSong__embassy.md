@@ -1,6 +1,6 @@
 # YuanpingSong/embassy
 
-⭐ 14 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/YuanpingSong/embassy) · [官网](https://yuanpingsong.github.io/embassy/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-09-28 · [GitHub](https://github.com/YuanpingSong/embassy) · [官网](https://yuanpingsong.github.io/embassy/) · 个人维护 · 中文 README
 
 **macOS 上让 Claude Code 会话与 Codex CLI agent 互相按名传信的本地消息代理**
 
@@ -45,12 +45,12 @@ Embassy 是一个运行在 macOS 上的消息代理（broker）：让在运行�
 ```mermaid
 xychart-beta
     title "YuanpingSong/embassy 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

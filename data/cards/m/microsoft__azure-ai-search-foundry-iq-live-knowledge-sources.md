@@ -1,6 +1,6 @@
 # microsoft/azure-ai-search-foundry-iq-live-knowledge-sources
 
-⭐ 17 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/azure-ai-search-foundry-iq-live-knowledge-sources) · [官网](https://microsoft.github.io/azure-ai-search-foundry-iq-live-knowledge-sources/) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/azure-ai-search-foundry-iq-live-knowledge-sources) · [官网](https://microsoft.github.io/azure-ai-search-foundry-iq-live-knowledge-sources/) · 组织维护
 
 **为 Azure 开发者部署 Foundry IQ 知识源的组合式加速器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/azure-ai-search-foundry-iq-live-knowledge-sources 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

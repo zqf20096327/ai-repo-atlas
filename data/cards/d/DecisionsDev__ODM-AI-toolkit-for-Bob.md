@@ -1,6 +1,6 @@
 # DecisionsDev/ODM-AI-toolkit-for-Bob
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DecisionsDev/ODM-AI-toolkit-for-Bob) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把自然语言业务规则生成为 IBM ODM 决策服务的 AI 工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

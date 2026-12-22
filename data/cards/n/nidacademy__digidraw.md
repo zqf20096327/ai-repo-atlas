@@ -1,6 +1,6 @@
 # nidacademy/digidraw
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nidacademy/digidraw) · [官网](https://digidraw.si) · 组织维护
 
 **面向创作者/团队的 AI 白板：提示词生成图表与思维导图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nidacademy/digidraw 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 8 --> 13
-    line [9, 11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 8 --> 14
+    line [9, 11, 12, 13]
 ```
 
-2026-12-09 9 → 2026-12-21 12（+3）
+2026-12-09 9 → 2026-12-22 13（+4）
 
 
 ---

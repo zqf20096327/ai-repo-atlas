@@ -1,6 +1,6 @@
 # velobase/velobase-harness
 
-⭐ 616 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/velobase/velobase-harness) · 组织维护 · 中文 README
+⭐ 617 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/velobase/velobase-harness) · 组织维护 · 中文 README
 
 **把 AI 原型变成付费 SaaS 的开源 Next.js 样板框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "velobase/velobase-harness 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-22"]
     y-axis "stars" 615 --> 628
-    line [624, 625, 624, 625, 627, 626, 616, 616]
+    line [624, 625, 624, 625, 627, 626, 616, 617]
 ```
 
-2026-11-22 624 → 2026-12-21 616（-8）
+2026-11-23 624 → 2026-12-22 617（-7）
 
 
 ---

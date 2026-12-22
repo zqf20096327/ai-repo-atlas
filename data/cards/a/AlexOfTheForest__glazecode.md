@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AlexOfTheForest/glazecode 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-16 5 → 2026-12-21 5（+0）
+2026-12-16 5 → 2026-12-22 5（+0）
 
 
 ---

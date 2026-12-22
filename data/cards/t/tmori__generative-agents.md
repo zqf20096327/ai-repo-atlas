@@ -41,6 +41,18 @@
 > L148: * You can input multiple existing documents
 > L5: Applaud's original planning, document QA, reflection and evaluation pipeline can
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tmori/generative-agents 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-21 19 → 2026-12-22 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f37844dbcc9a` · [字段定义](../../DATASET.md)*

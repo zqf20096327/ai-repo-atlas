@@ -1,6 +1,6 @@
 # yeuxuan/Ace-Mcp-Node
 
-⭐ 360 · TypeScript · 推送 2026-04-20 · [GitHub](https://github.com/yeuxuan/Ace-Mcp-Node) · 个人维护 · 中文 README
+⭐ 359 · TypeScript · 推送 2026-04-20 · [GitHub](https://github.com/yeuxuan/Ace-Mcp-Node) · 个人维护 · 中文 README
 
 **为 AI 助手提供代码库索引与语义搜索的 MCP Server**
 
@@ -46,12 +46,12 @@ Acemcp 的 Node.js/TypeScript 实现，作为 MCP 服务器向 Claude、GPT 等 
 ```mermaid
 xychart-beta
     title "yeuxuan/Ace-Mcp-Node 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 359 --> 361
-    line [360, 360]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 358 --> 361
+    line [360, 359]
 ```
 
-2026-11-22 360 → 2026-12-21 360（+0）
+2026-11-23 360 → 2026-12-22 359（-1）
 
 
 ---

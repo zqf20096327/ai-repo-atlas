@@ -40,6 +40,18 @@
 > L5: The repository preserves the original research notebooks, scripts, supporting documents, and saved experiment output
 > L30: This is a historical academic project. The original work used the **ISCX UNB botnet dataset** and explored behavior
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hmishra2250/Botnet-Detection-using-Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 180 --> 182
+    line [181, 181]
+```
+
+2026-12-21 181 → 2026-12-22 181（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8f2701f90764` · [字段定义](../../DATASET.md)*

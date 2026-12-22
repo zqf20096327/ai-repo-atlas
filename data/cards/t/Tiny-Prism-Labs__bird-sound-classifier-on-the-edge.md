@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tiny-Prism-Labs/bird-sound-classifier-on-the-edge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-10 14 → 2026-12-21 14（+0）
+2026-12-10 14 → 2026-12-22 14（+0）
 
 
 ---

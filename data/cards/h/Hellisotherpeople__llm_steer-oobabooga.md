@@ -40,6 +40,18 @@ oobabooga text-generation-webui 的扩展插件，基于 llm_steer 库实现激�
 > L2: Steer LLM outputs toward (or away from) specific topics, styles, or behaviors using activation engineering / steerin
 > L4: Built on `llm_steer` by @Mihaiii.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hellisotherpeople/llm_steer-oobabooga 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-21 46 → 2026-12-22 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `54fd56bc0adf` · [字段定义](../../DATASET.md)*

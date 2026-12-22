@@ -1,6 +1,6 @@
 # jakobhoeg/browser-ai
 
-⭐ 210 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/jakobhoeg/browser-ai) · [官网](https://browser-ai.dev) · 个人维护
+⭐ 211 · TypeScript · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/jakobhoeg/browser-ai) · [官网](https://browser-ai.dev) · 个人维护
 
 **为 Vercel AI SDK 提供浏览器内 AI 模型接入的 provider 库**
 
@@ -45,12 +45,12 @@ TypeScript 库集合，为 Vercel AI SDK 提供浏览器内 AI 模型的 provide
 ```mermaid
 xychart-beta
     title "jakobhoeg/browser-ai 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 207 --> 211
-    line [208, 209, 210, 210]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 207 --> 212
+    line [208, 209, 210, 211]
 ```
 
-2026-11-22 208 → 2026-12-21 210（+2）
+2026-11-23 208 → 2026-12-22 211（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # VinAIResearch/Anti-DreamBooth
 
-⭐ 336 · Python · AGPL-3.0 · 推送 2026-03-27 · [GitHub](https://github.com/VinAIResearch/Anti-DreamBooth) · [官网](https://vinairesearch.github.io/Anti-DreamBooth/) · 组织维护
+⭐ 337 · Python · AGPL-3.0 · 推送 2026-03-27 · [GitHub](https://github.com/VinAIResearch/Anti-DreamBooth) · [官网](https://vinairesearch.github.io/Anti-DreamBooth/) · 组织维护
 
 **给用户与研究者：在人像上加对抗扰动以阻止 DreamBooth 个性化生成**
 
@@ -45,12 +45,12 @@ ICCV 2023 论文 Anti-DreamBooth 的官方 PyTorch 实现：在用户发布照�
 ```mermaid
 xychart-beta
     title "VinAIResearch/Anti-DreamBooth 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 323 --> 337
-    line [324, 326, 327, 328, 329, 330, 331, 332, 333, 334, 336, 336]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 323 --> 338
+    line [324, 326, 327, 328, 329, 330, 331, 332, 333, 334, 336, 337]
 ```
 
-2026-11-22 324 → 2026-12-21 336（+12）
+2026-11-23 324 → 2026-12-22 337（+13）
 
 
 ---

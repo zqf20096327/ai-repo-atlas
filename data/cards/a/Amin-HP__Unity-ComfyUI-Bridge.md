@@ -1,6 +1,6 @@
 # Amin-HP/Unity-ComfyUI-Bridge
 
-⭐ 12 · C# · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Amin-HP/Unity-ComfyUI-Bridge) · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Amin-HP/Unity-ComfyUI-Bridge) · 个人维护
 
 **Unity 与 ComfyUI 的运行时桥接插件：在游戏内生成图像/音频/3D 模型**
 
@@ -45,12 +45,12 @@ Unity 资产形式的运行时桥接工具，通过 ComfyUI API 在游戏或应�
 ```mermaid
 xychart-beta
     title "Amin-HP/Unity-ComfyUI-Bridge 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

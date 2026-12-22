@@ -1,6 +1,6 @@
 # radlab-dev-group/llm-router
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/radlab-dev-group/llm-router) · [官网](https://llm-router.cloud/) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/radlab-dev-group/llm-router) · [官网](https://llm-router.cloud/) · 组织维护
 
 **可本地部署的开源 LLM 网关：统一接口、负载均衡与安全审查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "radlab-dev-group/llm-router 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

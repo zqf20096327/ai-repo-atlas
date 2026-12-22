@@ -1,6 +1,6 @@
 # FlipForensics/AIFT
 
-⭐ 70 · Python · AGPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/FlipForensics/AIFT) · [官网](https://github.com/FlipForensics/AIFT/wiki) · 组织维护
+⭐ 71 · Python · AGPL-3.0 · 推送 2026-06-13 · [GitHub](https://github.com/FlipForensics/AIFT) · [官网](https://github.com/FlipForensics/AIFT/wiki) · 组织维护
 
 **面向 DFIR 分析师的取证初筛工具，AI 解析证据生成线索报告**
 
@@ -45,12 +45,12 @@ AIFT 是数字取证与事件响应（DFIR）初筛工具，支持 GUI、CLI、R
 ```mermaid
 xychart-beta
     title "FlipForensics/AIFT 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 52 --> 71
-    line [53, 54, 56, 69, 70, 70]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 52 --> 72
+    line [53, 54, 56, 69, 70, 71]
 ```
 
-2026-11-22 53 → 2026-12-21 70（+17）
+2026-11-23 53 → 2026-12-22 71（+18）
 
 
 ---

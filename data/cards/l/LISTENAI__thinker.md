@@ -1,6 +1,6 @@
 # LISTENAI/thinker
 
-⭐ 30 · C · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/LISTENAI/thinker) · 组织维护 · 中文 README
+⭐ 30 · C · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LISTENAI/thinker) · 组织维护 · 中文 README
 
 **面向聆思端侧芯片的轻量级神经网络推理框架与配套工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LISTENAI/thinker 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

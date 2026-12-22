@@ -1,6 +1,6 @@
 # FlexMeasures/flexmeasures
 
-⭐ 221 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/FlexMeasures/flexmeasures) · [官网](https://flexmeasures.io) · 组织维护
+⭐ 222 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/FlexMeasures/flexmeasures) · [官网](https://flexmeasures.io) · 组织维护
 
 **能源 EMS 的调度优化与预测引擎：实时优化柔性资产**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlexMeasures/flexmeasures 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 217 --> 222
-    line [218, 219, 220, 219, 220, 221]
+    title "FlexMeasures/flexmeasures 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 217 --> 223
+    line [218, 219, 220, 219, 220, 221, 222]
 ```
 
-2026-11-22 218 → 2026-12-21 221（+3）
+2026-11-23 218 → 2026-12-22 222（+4）
 
 
 ---

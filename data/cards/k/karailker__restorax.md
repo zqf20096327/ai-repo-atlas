@@ -1,6 +1,6 @@
 # karailker/restorax
 
-⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/karailker/restorax) · [官网](https://karailker.github.io/restorax) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/karailker/restorax) · [官网](https://karailker.github.io/restorax) · 个人维护
 
 **开源 AI 视频/音频修复平台：老片与档案影像的复原管线**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "karailker/restorax 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "karailker/restorax 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-26 10 → 2026-12-21 13（+3）
+2026-11-26 10 → 2026-12-22 14（+4）
 
 
 ---

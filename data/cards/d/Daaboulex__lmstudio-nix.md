@@ -1,6 +1,6 @@
 # Daaboulex/lmstudio-nix
 
-⭐ 12 · Nix · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Daaboulex/lmstudio-nix) · 个人维护
+⭐ 13 · Nix · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Daaboulex/lmstudio-nix) · 个人维护
 
 **为 NixOS 打包 LM Studio：本地 LLM 推理的桌面应用与无头服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Daaboulex/lmstudio-nix 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 13（+2）
 
 
 ---

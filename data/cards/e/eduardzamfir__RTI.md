@@ -46,12 +46,12 @@ arXiv 论文 "Elastic Token Compression for Pixel-Space Diffusion Transformers" 
 ```mermaid
 xychart-beta
     title "eduardzamfir/RTI 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

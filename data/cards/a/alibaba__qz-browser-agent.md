@@ -1,6 +1,6 @@
 # alibaba/qz-browser-agent
 
-⭐ 243 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
+⭐ 244 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
 
 **本地优先的 Chrome 浏览器 AI 代理：自动化、研究与数据提取**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alibaba/qz-browser-agent 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 227 --> 244
-    line [228, 230, 232, 236, 237, 238, 239, 241, 242, 243, 243]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 227 --> 245
+    line [228, 230, 232, 236, 237, 238, 239, 241, 242, 243, 244]
 ```
 
-2026-11-22 228 → 2026-12-21 243（+15）
+2026-11-23 228 → 2026-12-22 244（+16）
 
 
 ---

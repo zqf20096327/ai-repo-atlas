@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/everything-claude-codex
 
-⭐ 155 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/saksham10arora-dotcom/everything-claude-codex) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为多个编码 Agent 提供共享记忆与危险命令防护的插件**
 
@@ -11,7 +11,7 @@ ECX 是一组 Claude Code / Codex 插件与安装脚本：让 Claude Code、Code
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

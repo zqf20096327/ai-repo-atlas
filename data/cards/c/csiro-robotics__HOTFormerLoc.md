@@ -46,12 +46,12 @@ CVPR 2025 论文 HOTFormerLoc 的官方 PyTorch 实现：基于层次八叉树�
 ```mermaid
 xychart-beta
     title "csiro-robotics/HOTFormerLoc 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-22 32 → 2026-12-21 32（+0）
+2026-11-23 32 → 2026-12-22 32（+0）
 
 
 ---

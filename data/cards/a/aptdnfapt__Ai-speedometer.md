@@ -1,6 +1,6 @@
 # aptdnfapt/Ai-speedometer
 
-⭐ 22 · TypeScript · 推送 2026-07-23 · [GitHub](https://github.com/aptdnfapt/Ai-speedometer) · 个人维护
+⭐ 23 · TypeScript · 推送 2026-07-23 · [GitHub](https://github.com/aptdnfapt/Ai-speedometer) · 个人维护
 
 **跨多个 AI 提供商的模型速度基准测试 CLI（TTFT/TPS/F1000）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aptdnfapt/Ai-speedometer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 22（+0）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

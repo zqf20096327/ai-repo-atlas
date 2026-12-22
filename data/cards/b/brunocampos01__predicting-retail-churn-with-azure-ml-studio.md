@@ -1,6 +1,6 @@
 # brunocampos01/predicting-retail-churn-with-azure-ml-studio
 
-⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/predicting-retail-churn-with-azure-ml-studio) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/predicting-retail-churn-with-azure-ml-studio) · 个人维护
 
 **用 Azure ML Studio 预测零售客户流失的求职挑战项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brunocampos01/predicting-retail-churn-with-azure-ml-studio 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-13", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-13 16 → 2026-12-21 16（+0）
+2026-12-13 16 → 2026-12-22 17（+1）
 
 
 ---

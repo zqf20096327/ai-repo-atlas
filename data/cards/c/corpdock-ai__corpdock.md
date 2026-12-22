@@ -1,6 +1,6 @@
 # corpdock-ai/corpdock
 
-⭐ 280 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
+⭐ 515 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
 
 **中小企业的私有化部署 AI Agent 办公工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "corpdock-ai/corpdock 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 157 --> 291
-    line [168, 184, 192, 200, 207, 280]
+    title "corpdock-ai/corpdock 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 134 --> 549
+    line [168, 184, 192, 200, 207, 280, 515]
 ```
 
-2026-12-16 168 → 2026-12-21 280（+112）
+2026-12-16 168 → 2026-12-22 515（+347）
 
 
 ---

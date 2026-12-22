@@ -1,6 +1,6 @@
 # taichengguo/AutoLLMResearch
 
-⭐ 17 · Python · 推送 2026-05-12 · [GitHub](https://github.com/taichengguo/AutoLLMResearch) · [官网](https://arxiv.org/abs/2605.11518) · 个人维护
+⭐ 18 · Python · 推送 2026-05-12 · [GitHub](https://github.com/taichengguo/AutoLLMResearch) · [官网](https://arxiv.org/abs/2605.11518) · 个人维护
 
 **训练可自动提出 LLM 实验配置的强化学习 agent 研究代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "taichengguo/AutoLLMResearch 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-22 16 → 2026-12-21 17（+1）
+2026-11-23 16 → 2026-12-22 18（+2）
 
 
 ---

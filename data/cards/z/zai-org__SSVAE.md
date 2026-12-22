@@ -1,6 +1,6 @@
 # zai-org/SSVAE
 
-⭐ 87 · Python · Apache-2.0 · 推送 2025-12-25 · [GitHub](https://github.com/zai-org/SSVAE) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **视频 VAE 论文官方实现：优化潜空间频谱提升扩散训练效率**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

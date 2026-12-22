@@ -1,6 +1,6 @@
 # hyeok-yoo/ha-gemini-decision
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hyeok-yoo/ha-gemini-decision) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/hyeok-yoo/ha-gemini-decision) · 个人维护
 
 **智能家居用户：把 Gemini Decision 接入 HA，问是/否得到概率**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hyeok-yoo/ha-gemini-decision 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-03", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-03 3 → 2026-12-21 3（+0）
+2026-12-03 3 → 2026-12-22 4（+1）
 
 
 ---

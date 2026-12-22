@@ -1,6 +1,6 @@
 # ethosagent/ethos
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ethosagent/ethos) · [官网](https://ethosagent.ai) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ethosagent/ethos) · [官网](https://ethosagent.ai) · 组织维护
 
 **TypeScript AI agent 框架：以「专业人格」组织多智能体团队**
 
@@ -46,12 +46,12 @@ Ethos 是一个 TypeScript 编写的 agent 框架，核心理念是将人格（p
 ```mermaid
 xychart-beta
     title "ethosagent/ethos 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

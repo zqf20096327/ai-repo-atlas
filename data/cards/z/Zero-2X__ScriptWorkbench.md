@@ -1,6 +1,6 @@
 # Zero-2X/ScriptWorkbench
 
-⭐ 6 · 推送 2026-12-16 · [GitHub](https://github.com/Zero-2X/ScriptWorkbench) · [官网](https://bianju.webaiproxy.top/) · 组织维护 · 中文 README
+⭐ 5 · 推送 2026-12-16 · [GitHub](https://github.com/Zero-2X/ScriptWorkbench) · [官网](https://bianju.webaiproxy.top/) · 组织维护 · 中文 README
 
 **短剧编剧团队的 AI 编剧 SaaS：拆剧、本土化改编到成稿交付**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zero-2X/ScriptWorkbench 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    line [3, 4, 5, 6, 5]
 ```
 
-2026-12-05 3 → 2026-12-21 6（+3）
+2026-12-05 3 → 2026-12-22 5（+2）
 
 
 ---

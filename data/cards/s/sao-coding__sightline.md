@@ -1,6 +1,6 @@
 # sao-coding/sightline
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/sao-coding/sightline) · 组织维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sao-coding/sightline) · 组织维护
 
 **给 Windows 上 AI 编码代理提供窗口截图与坐标映射的 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sao-coding/sightline 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-22"]
     y-axis "stars" 2 --> 21
     line [3, 15, 17, 19, 20, 20]
 ```
 
-2026-11-25 3 → 2026-12-21 20（+17）
+2026-11-25 3 → 2026-12-22 20（+17）
 
 
 ---

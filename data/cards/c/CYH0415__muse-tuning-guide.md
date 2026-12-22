@@ -1,6 +1,6 @@
 # CYH0415/muse-tuning-guide
 
-⭐ 6 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CYH0415/muse-tuning-guide) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CYH0415/muse-tuning-guide) · 个人维护 · 中文 README
 
 **帮助 Meta Muse 用户诊断修复记忆膨胀与规则冲突的指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "CYH0415/muse-tuning-guide 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "CYH0415/muse-tuning-guide 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 11]
 ```
 
-2026-12-20 5 → 2026-12-21 6（+1）
+2026-12-20 5 → 2026-12-22 11（+6）
 
 
 ---

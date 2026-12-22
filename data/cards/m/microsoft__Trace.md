@@ -1,6 +1,6 @@
 # microsoft/Trace
 
-⭐ 770 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/microsoft/Trace) · [官网](https://microsoft.github.io/Trace/) · 组织维护
+⭐ 771 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/microsoft/Trace) · [官网](https://microsoft.github.io/Trace/) · 组织维护
 
 **用自然语言反馈端到端优化 AI Agent 的 Python 库**
 
@@ -45,13 +45,13 @@ Trace 是微软研究团队随 NeurIPS 2024 论文发布的 Python 库，提供�
 
 ```mermaid
 xychart-beta
-    title "microsoft/Trace 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 763 --> 771
-    line [765, 764, 765, 766, 767, 768, 769, 770, 770]
+    title "microsoft/Trace 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 763 --> 772
+    line [764, 765, 766, 767, 768, 769, 770, 771]
 ```
 
-2026-11-22 765 → 2026-12-21 770（+5）
+2026-11-23 764 → 2026-12-22 771（+7）
 
 
 ---

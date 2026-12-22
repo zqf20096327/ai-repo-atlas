@@ -1,6 +1,6 @@
 # flyingriverhorse/Koloni
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/flyingriverhorse/Koloni) · [官网](https://koloni.skyulf.com) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/flyingriverhorse/Koloni) · [官网](https://koloni.skyulf.com) · 个人维护
 
 **让多个 AI 编码 CLI 以团队协作的本地工作台**
 
@@ -45,12 +45,12 @@ KOLONİ 在本机将 Claude Code、Codex、GitHub Copilot CLI、agy 及本地 ll
 ```mermaid
 xychart-beta
     title "flyingriverhorse/Koloni 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-21 3（+0）
+2026-12-03 3 → 2026-12-22 3（+0）
 
 
 ---

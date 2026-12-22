@@ -1,6 +1,6 @@
 # thomasfermi/Algorithms-for-Automated-Driving
 
-⭐ 504 · Jupyter Notebook · NOASSERTION · 推送 2026-02-08 · [GitHub](https://github.com/thomasfermi/Algorithms-for-Automated-Driving) · [官网](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Introduction/intro.html) · 个人维护
+⭐ 505 · Jupyter Notebook · NOASSERTION · 推送 2026-02-08 · [GitHub](https://github.com/thomasfermi/Algorithms-for-Automated-Driving) · [官网](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Introduction/intro.html) · 个人维护
 
 **自动驾驶算法迷你书：带读者实现车道检测与控制等模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "thomasfermi/Algorithms-for-Automated-Driving 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 502 --> 505
-    line [503, 504, 504]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 502 --> 506
+    line [503, 504, 505]
 ```
 
-2026-11-22 503 → 2026-12-21 504（+1）
+2026-11-23 503 → 2026-12-22 505（+2）
 
 
 ---

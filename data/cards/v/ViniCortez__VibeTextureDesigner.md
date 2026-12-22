@@ -1,6 +1,6 @@
 # ViniCortez/VibeTextureDesigner
 
-⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
 
 **面向 3D 美术与 AI agent 的 PBR 纹理生成 CLI 工具**
 
@@ -40,6 +40,18 @@
 > L18: VibeTextureDesigner lets an AI coding agent (or you) texture a 3D model by writing a short
 > L141: `skills/` holds agent skills (`SKILL.md` files). `vtd-texturing` teaches
 > L128: Requirements: Rust 1.85+, Python 3.11+, Blender 4.2+ (baking and previews), and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViniCortez/VibeTextureDesigner 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 22
+    line [14, 21]
+```
+
+2026-12-21 14 → 2026-12-22 21（+7）
 
 
 ---

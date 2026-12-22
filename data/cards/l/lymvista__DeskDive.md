@@ -1,6 +1,6 @@
 # lymvista/DeskDive
 
-⭐ 4,400 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护
+⭐ 4,955 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://lymvista.github.io/DeskDive/) · 个人维护
 
 **开源桌面控制工具：让 AI 模型低延迟观察和操作电脑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lymvista/DeskDive 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 4826
-    line [140, 2104, 3115, 3893, 4400]
+    title "lymvista/DeskDive 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 5436
+    line [140, 2104, 3115, 3893, 4400, 4955]
 ```
 
-2026-12-17 140 → 2026-12-21 4,400（+4,260）
+2026-12-17 140 → 2026-12-22 4,955（+4,815）
 
 
 ---

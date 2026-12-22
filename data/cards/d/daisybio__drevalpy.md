@@ -1,6 +1,6 @@
 # daisybio/drevalpy
 
-⭐ 49 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/daisybio/drevalpy) · [官网](https://www.nature.com/articles/s41467-026-72903-w) · 组织维护
+⭐ 49 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/daisybio/drevalpy) · [官网](https://www.nature.com/articles/s41467-026-72903-w) · 组织维护
 
 **药物响应预测模型的标准化评估与基准测试工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daisybio/drevalpy 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-22 48 → 2026-12-21 49（+1）
+2026-11-23 48 → 2026-12-22 49（+1）
 
 
 ---

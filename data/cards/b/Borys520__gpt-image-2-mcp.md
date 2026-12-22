@@ -1,6 +1,6 @@
 # Borys520/gpt-image-2-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Borys520/gpt-image-2-mcp) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Borys520/gpt-image-2-mcp) · 个人维护
 
 **把 OpenAI gpt-image-2 图像生成/编辑暴露给 MCP 客户端的服务器**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 MCP server，向 Claude Desktop、Claude Code、Cursor 等 
 ```mermaid
 xychart-beta
     title "Borys520/gpt-image-2-mcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-22 14 → 2026-12-21 15（+1）
+2026-11-23 14 → 2026-12-22 16（+2）
 
 
 ---

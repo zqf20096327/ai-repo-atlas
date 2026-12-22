@@ -46,12 +46,12 @@ AI agent 技能（SKILL.md）开放注册平台：聚合来自 Microsoft、OpenA
 ```mermaid
 xychart-beta
     title "ComeOnOliver/skillshub 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-22 67 → 2026-12-21 68（+1）
+2026-11-23 67 → 2026-12-22 68（+1）
 
 
 ---

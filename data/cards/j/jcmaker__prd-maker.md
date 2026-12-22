@@ -1,6 +1,6 @@
 # jcmaker/prd-maker
 
-⭐ 17 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/jcmaker/prd-maker) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/jcmaker/prd-maker) · 个人维护 · 中文 README
 
 **通过对话式访谈生成 AI 编程代理可执行的 PRD.md 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jcmaker/prd-maker 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-22 15 → 2026-12-21 17（+2）
+2026-11-23 15 → 2026-12-22 18（+3）
 
 
 ---

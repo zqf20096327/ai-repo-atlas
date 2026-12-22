@@ -1,6 +1,6 @@
 # benseverndev-oss/goldenmatch
 
-⭐ 142 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/benseverndev-oss/goldenmatch) · [官网](https://docs.bensevern.dev/) · 个人维护
+⭐ 143 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/benseverndev-oss/goldenmatch) · [官网](https://docs.bensevern.dev/) · 个人维护
 
 **零配置实体解析库：把杂乱记录合并成稳定黄金实体**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "benseverndev-oss/goldenmatch 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 138 --> 143
-    line [139, 140, 141, 142, 142]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 138 --> 144
+    line [139, 140, 141, 142, 143]
 ```
 
-2026-11-22 139 → 2026-12-21 142（+3）
+2026-11-23 139 → 2026-12-22 143（+4）
 
 
 ---

@@ -47,12 +47,12 @@ Sinew 是基于 Tauri 2 + React + Rust 的桌面 AI 编程 harness，面向希�
 ```mermaid
 xychart-beta
     title "Paseru/sinew 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-22 68 → 2026-12-21 68（+0）
+2026-11-23 68 → 2026-12-22 68（+0）
 
 
 ---

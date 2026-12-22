@@ -1,6 +1,6 @@
 # vanthree31/PaperLens
 
-⭐ 200 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/vanthree31/PaperLens) · 个人维护 · 中文 README
+⭐ 199 · Python · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/vanthree31/PaperLens) · 个人维护 · 中文 README
 
 **面向科研人员的本地优先 AI 文献检索与分析助手**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "vanthree31/PaperLens 星数(近 6 点)"
-    x-axis ["2026-11-14", "2026-11-29", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-21"]
+    title "vanthree31/PaperLens 星数(近 7 点)"
+    x-axis ["2026-11-15", "2026-11-29", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 194 --> 201
-    line [195, 196, 197, 198, 199, 200]
+    line [195, 196, 197, 198, 199, 200, 199]
 ```
 
-2026-11-14 195 → 2026-12-21 200（+5）
+2026-11-15 195 → 2026-12-22 199（+4）
 
 
 ---

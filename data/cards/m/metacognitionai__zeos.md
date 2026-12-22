@@ -1,6 +1,6 @@
 # metacognitionai/zeos
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/metacognitionai/zeos) · [官网](https://github.com/metacognitionai/zeos/tree/main/docs/ProjectDescription) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/metacognitionai/zeos) · [官网](https://github.com/metacognitionai/zeos/tree/main/docs/ProjectDescription) · 组织维护
 
 **给 LLM 任务提供内核级调度与确定性回放的 transformer 操作系统**
 
@@ -46,12 +46,12 @@ ZEOS 以实时操作系统的结构来编排由 transformer 驱动的复杂系�
 ```mermaid
 xychart-beta
     title "metacognitionai/zeos 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 29 --> 33
-    line [30, 31, 32, 32]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 29 --> 34
+    line [30, 31, 32, 33]
 ```
 
-2026-11-22 30 → 2026-12-21 32（+2）
+2026-11-23 30 → 2026-12-22 33（+3）
 
 
 ---

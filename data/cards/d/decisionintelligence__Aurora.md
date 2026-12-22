@@ -1,6 +1,6 @@
 # decisionintelligence/Aurora
 
-⭐ 86 · Python · 推送 2026-04-29 · [GitHub](https://github.com/decisionintelligence/Aurora) · [官网](https://arxiv.org/pdf/2509.22295) · 组织维护
+⭐ 87 · Python · 推送 2026-04-29 · [GitHub](https://github.com/decisionintelligence/Aurora) · [官网](https://arxiv.org/pdf/2509.22295) · 组织维护
 
 **多模态时间序列预测基础模型：生成式概率预测**
 
@@ -46,12 +46,12 @@ ICLR 2026 论文 Aurora 的官方代码仓库，提供预训练多模态时间�
 ```mermaid
 xychart-beta
     title "decisionintelligence/Aurora 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 79 --> 87
-    line [80, 81, 80, 82, 83, 85, 86, 86]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 79 --> 88
+    line [80, 81, 80, 82, 83, 85, 86, 87]
 ```
 
-2026-11-22 80 → 2026-12-21 86（+6）
+2026-11-23 80 → 2026-12-22 87（+7）
 
 
 ---

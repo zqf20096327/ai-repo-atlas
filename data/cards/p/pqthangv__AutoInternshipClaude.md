@@ -1,6 +1,6 @@
 # pqthangv/AutoInternshipClaude
 
-⭐ 435 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
+⭐ 442 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
 
 **给求职学生：用 Claude/ChatGPT 技能自动找实习、定制简历并填表跟踪**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pqthangv/AutoInternshipClaude 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 409 --> 437
-    line [411, 423, 427, 431, 435]
+    title "pqthangv/AutoInternshipClaude 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 408 --> 445
+    line [411, 423, 427, 431, 435, 442]
 ```
 
-2026-12-17 411 → 2026-12-21 435（+24）
+2026-12-17 411 → 2026-12-22 442（+31）
 
 
 ---

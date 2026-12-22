@@ -1,6 +1,6 @@
 # bernardopg/AiOverviewControl
 
-⭐ 41 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 组织维护 · 中文 README
+⭐ 41 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 组织维护 · 中文 README
 
 **Dux Shell 插件：在桌面栏聚合查看多个 AI 提供商的用量与余额**
 
@@ -46,12 +46,12 @@ Dux Shell（原 DankMaterialShell）的状态栏插件，从本机读取 50+ AI 
 ```mermaid
 xychart-beta
     title "bernardopg/AiOverviewControl 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 36 --> 42
     line [37, 39, 40, 41, 41]
 ```
 
-2026-11-22 37 → 2026-12-21 41（+4）
+2026-11-23 37 → 2026-12-22 41（+4）
 
 
 ---

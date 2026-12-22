@@ -1,6 +1,6 @@
 # dean-plude/NovaOS
 
-⭐ 11 · C · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dean-plude/NovaOS) · 个人维护
+⭐ 11 · C · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dean-plude/NovaOS) · 个人维护
 
 **从零编写的操作系统：原生直接运行 Windows 程序**
 
@@ -46,12 +46,12 @@ NovaOS 是一个 x86-64 操作系统，带自有内核、驱动与桌面环境�
 ```mermaid
 xychart-beta
     title "dean-plude/NovaOS 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-18 11 → 2026-12-21 11（+0）
+2026-12-18 11 → 2026-12-22 11（+0）
 
 
 ---

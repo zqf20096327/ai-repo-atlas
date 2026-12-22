@@ -1,6 +1,6 @@
 # jolokia/jolokia-mcp-server
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/jolokia/jolokia-mcp-server) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jolokia/jolokia-mcp-server) · [官网](https://jolokia.org/mcp.html) · 组织维护
 
 **让 LLM 通过 JMX/Jolokia 管理 Java 应用的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Jolokia 的 MCP 服务器实现，Jolokia 是面向 Java 应用的 JMX-HTTP 桥�
 ```mermaid
 xychart-beta
     title "jolokia/jolokia-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 18（+0）
 
 
 ---

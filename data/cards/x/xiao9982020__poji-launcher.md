@@ -1,6 +1,6 @@
 # xiao9982020/poji-launcher
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
 
 **本地优先的 AI 角色对话工作室：双角色同屏与积木自动化**
 
@@ -41,6 +41,18 @@
 > L3: > 一个本地运行、可以“搭积木”的 AI 角色对话工作室：双角色同屏、Scratch 风格自动化、CRT/胶片/VCD 滤镜、MIDI 编曲、世界电视台、世界电台搜索、SSH 终端、角色 AI 生图与联网搜图回退。
 > L10: Poji launcher 是一个**单人本地应用**：一个 Python 标准库 HTTP 服务 + 原生 HTML/CSS/JS 界面，所有角色、会话、故事线和 API Key 都只保存在你的电脑上。它把“AI 角色聊天”做成
 > L213: - OpenAI 兼容对话与视觉模型；自然口语约束、内心 OS、AI 表演导演（表情/情绪/场景）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xiao9982020/poji-launcher 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # brycewang-stanford/Free-Research-Crew
 
-⭐ 281 · Python · CC0-1.0 · 推送 2026-12-15 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
+⭐ 281 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
 
 **在 Claude Code 里运行的多智能体助研团队，协助完成 CS 与社科论文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brycewang-stanford/Free-Research-Crew 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 265 --> 282
-    line [266, 267, 268, 272, 273, 274, 276, 277, 279, 280, 281, 281]
+    title "brycewang-stanford/Free-Research-Crew 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 266 --> 282
+    line [267, 268, 272, 273, 274, 276, 277, 279, 280, 281, 281]
 ```
 
-2026-11-22 266 → 2026-12-21 281（+15）
+2026-11-23 267 → 2026-12-22 281（+14）
 
 
 ---

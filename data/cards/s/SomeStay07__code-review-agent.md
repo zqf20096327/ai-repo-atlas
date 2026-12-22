@@ -1,6 +1,6 @@
 # SomeStay07/code-review-agent
 
-⭐ 30 · MIT · 推送 2026-02-12 · [GitHub](https://github.com/SomeStay07/code-review-agent) · [官网](https://t.me/codeonvibes) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Claude Code 用的代码审查 agent：单 .md 文件，输出具体修复**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

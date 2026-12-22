@@ -1,6 +1,6 @@
 # flare-collection/flare-redact
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/flare-collection/flare-redact) · [官网](https://flare-collection.github.io/flare-redact/) · 个人维护
 
 **让开发者在日志、Sentry、LLM 提示与提交中拦截密钥与个人数据**
 
@@ -47,12 +47,12 @@ Node.js/TypeScript 脱敏库，按值而非字段名检测敏感信息：内置 
 ```mermaid
 xychart-beta
     title "flare-collection/flare-redact 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-18", "2026-12-22"]
     y-axis "stars" 52 --> 58
     line [53, 54, 55, 56, 57, 57]
 ```
 
-2026-11-22 53 → 2026-12-21 57（+4）
+2026-11-23 53 → 2026-12-22 57（+4）
 
 
 ---

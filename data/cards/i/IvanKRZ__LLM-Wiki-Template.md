@@ -1,6 +1,6 @@
 # IvanKRZ/LLM-Wiki-Template
 
-⭐ 10 · 推送 2026-04-19 · [GitHub](https://github.com/IvanKRZ/LLM-Wiki-Template) · 个人维护 · 中文 README
+⭐ 11 · 推送 2026-04-19 · [GitHub](https://github.com/IvanKRZ/LLM-Wiki-Template) · 个人维护 · 中文 README
 
 **Obsidian+Claude Code 的知识库 Wiki 模板，代替传统 RAG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IvanKRZ/LLM-Wiki-Template 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

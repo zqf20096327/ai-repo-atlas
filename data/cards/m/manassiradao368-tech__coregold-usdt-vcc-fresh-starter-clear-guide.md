@@ -1,6 +1,6 @@
 # manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide
 
-⭐ 84 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 91 · 推送 2026-11-30 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向新手的 CoreGold 虚拟卡开卡与钱包绑定教程**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide 星数(近 12 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 0 --> 98
-    line [8, 38, 55, 63, 70, 71, 73, 82, 90, 85, 84, 84]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 0 --> 99
+    line [8, 38, 55, 63, 70, 71, 73, 82, 90, 85, 84, 91]
 ```
 
-2026-12-02 8 → 2026-12-21 84（+76）
+2026-12-02 8 → 2026-12-22 91（+83）
 
 
 ---

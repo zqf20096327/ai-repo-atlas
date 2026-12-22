@@ -1,6 +1,6 @@
 # ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide
 
-⭐ 73 · 推送 2026-12-10 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 80 · 推送 2026-12-10 · [GitHub](https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向个人 AI 用户的海外订阅虚拟卡（CoreGold）使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ruletascasiteveo1-bot/coregold-usdt-vcc-google-minis-personal-ai-micro-apps-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 0 --> 79
-    line [6, 29, 36, 59, 61, 73, 73]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 0 --> 87
+    line [6, 29, 36, 59, 61, 73, 80]
 ```
 
-2026-12-12 6 → 2026-12-21 73（+67）
+2026-12-12 6 → 2026-12-22 80（+74）
 
 
 ---

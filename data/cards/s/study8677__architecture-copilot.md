@@ -1,6 +1,6 @@
 # study8677/architecture-copilot
 
-⭐ 90 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
+⭐ 90 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/study8677/architecture-copilot) · 个人维护 · 中文 README
 
 **给 AI 编程工具用的架构引导 skill，先想清楚再写代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "study8677/architecture-copilot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-22 90 → 2026-12-21 90（+0）
+2026-11-23 90 → 2026-12-22 90（+0）
 
 
 ---

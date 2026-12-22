@@ -1,6 +1,6 @@
 # nicepkg/ctxport
 
-⭐ 662 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/nicepkg/ctxport) · [官网](https://ctxport.xiaominglab.com) · 组织维护 · 中文 README
+⭐ 663 · TypeScript · MIT · 推送 2026-03-04 · [GitHub](https://github.com/nicepkg/ctxport) · [官网](https://ctxport.xiaominglab.com) · 组织维护 · 中文 README
 
 **浏览器扩展：一键把 AI 对话复制为结构化 Markdown**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicepkg/ctxport 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 652 --> 663
-    line [654, 655, 653, 654, 655, 657, 660, 662, 662]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 652 --> 664
+    line [654, 655, 653, 654, 655, 657, 660, 662, 663]
 ```
 
-2026-11-22 654 → 2026-12-21 662（+8）
+2026-11-23 654 → 2026-12-22 663（+9）
 
 
 ---

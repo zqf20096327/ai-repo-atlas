@@ -1,6 +1,6 @@
 # phelps-sg/claude-code-obsidian-skills
 
-⭐ 14 · 推送 2026-03-02 · [GitHub](https://github.com/phelps-sg/claude-code-obsidian-skills) · 个人维护
+⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/phelps-sg/claude-code-obsidian-skills) · 个人维护
 
 **把 Obsidian 库变为人/AI 共享知识库的 Claude Code 技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phelps-sg/claude-code-obsidian-skills 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

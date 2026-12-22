@@ -1,6 +1,6 @@
 # joepetrakovich/obsidian-lmstudio-connect
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/joepetrakovich/obsidian-lmstudio-connect) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/joepetrakovich/obsidian-lmstudio-connect) · 个人维护
 
 **Obsidian 插件：本地 LM Studio 私密离线对话笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joepetrakovich/obsidian-lmstudio-connect 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-22 26 → 2026-12-21 27（+1）
+2026-11-23 26 → 2026-12-22 28（+2）
 
 
 ---

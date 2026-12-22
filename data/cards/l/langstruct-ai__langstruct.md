@@ -1,6 +1,6 @@
 # langstruct-ai/langstruct
 
-⭐ 132 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/langstruct-ai/langstruct) · [官网](https://langstruct.dev) · 组织维护
+⭐ 132 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langstruct-ai/langstruct) · [官网](https://langstruct.dev) · 组织维护
 
 **面向开发者的 LLM 结构化数据抽取库，自动优化提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langstruct-ai/langstruct 星数(近 6 点)"
-    x-axis ["2026-10-29", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-10-30", "2026-11-08", "2026-11-15", "2026-11-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 129 --> 134
     line [130, 131, 132, 133, 132, 132]
 ```
 
-2026-10-29 130 → 2026-12-21 132（+2）
+2026-10-30 130 → 2026-12-22 132（+2）
 
 
 ---

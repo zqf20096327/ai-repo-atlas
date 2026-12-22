@@ -46,12 +46,12 @@ IEEE TGRS 2025 论文 DOGAN 的官方 PyTorch 实现：训练时用冻结的 DIN
 ```mermaid
 xychart-beta
     title "Saturn-He/DOGAN 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-22 6 → 2026-12-21 6（+0）
+2026-11-23 6 → 2026-12-22 6（+0）
 
 
 ---

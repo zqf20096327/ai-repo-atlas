@@ -1,6 +1,6 @@
 # benedekrozemberczki/awesome-decision-tree-papers
 
-⭐ 2,480 · Python · CC0-1.0 · 推送 2025-12-28 · [GitHub](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) · 个人维护
+⭐ 2,479 · Python · CC0-1.0 · 推送 2025-12-28 · [GitHub](https://github.com/benedekrozemberczki/awesome-decision-tree-papers) · 个人维护
 
 **决策/分类/回归树研究论文策展清单，附实现链接**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/awesome-decision-tree-papers 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-13", "2026-12-22"]
     y-axis "stars" 2478 --> 2482
-    line [2481, 2480, 2479, 2480, 2480]
+    line [2481, 2480, 2479, 2480, 2479]
 ```
 
-2026-11-22 2,481 → 2026-12-21 2,480（-1）
+2026-11-23 2,481 → 2026-12-22 2,479（-2）
 
 
 ---

@@ -44,12 +44,12 @@ Devinterview-io 维护的统计学面试准备知识仓库，收录 75 道题目
 ```mermaid
 xychart-beta
     title "Devinterview-io/statistics-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-22 56 → 2026-12-21 57（+1）
+2026-11-23 56 → 2026-12-22 57（+1）
 
 
 ---

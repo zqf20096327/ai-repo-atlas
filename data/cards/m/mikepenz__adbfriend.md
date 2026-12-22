@@ -1,6 +1,6 @@
 # mikepenz/adbfriend
 
-⭐ 77 · Kotlin · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/mikepenz/adbfriend) · 个人维护
+⭐ 77 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mikepenz/adbfriend) · 个人维护
 
 **带 MCP Server 的 Android ADB 命令行管理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikepenz/adbfriend 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-22 77 → 2026-12-21 77（+0）
+2026-11-23 77 → 2026-12-22 77（+0）
 
 
 ---

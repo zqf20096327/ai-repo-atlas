@@ -1,6 +1,6 @@
 # Azure-Samples/pizza-mcp-agents
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Azure-Samples/pizza-mcp-agents) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Azure-Samples/pizza-mcp-agents) · 组织维护
 
 **披萨订餐 MCP 服务器示例：教 AI agent 调用真实 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/pizza-mcp-agents 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 33（+0）
 
 
 ---

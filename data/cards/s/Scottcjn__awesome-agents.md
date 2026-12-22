@@ -1,6 +1,6 @@
 # Scottcjn/awesome-agents
 
-⭐ 105 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
+⭐ 105 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Scottcjn/awesome-agents) · [官网](https://rustchain.org) · 个人维护
 
 **AI agent 平台/框架/协议/工具的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scottcjn/awesome-agents 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-14", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-14", "2026-12-19", "2026-12-22"]
     y-axis "stars" 103 --> 107
     line [106, 105, 104, 105, 106, 105, 105]
 ```
 
-2026-11-22 106 → 2026-12-21 105（-1）
+2026-11-23 106 → 2026-12-22 105（-1）
 
 
 ---

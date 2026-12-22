@@ -1,6 +1,6 @@
 # microsoft/teams-sdk
 
-⭐ 744 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/teams-sdk) · 组织维护
+⭐ 744 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/teams-sdk) · 组织维护
 
 **为开发者构建 Microsoft Teams 应用与 AI Agent 的 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/teams-sdk 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-22"]
     y-axis "stars" 738 --> 745
     line [739, 740, 741, 742, 743, 744, 744]
 ```
 
-2026-11-22 739 → 2026-12-21 744（+5）
+2026-11-23 739 → 2026-12-22 744（+5）
 
 
 ---

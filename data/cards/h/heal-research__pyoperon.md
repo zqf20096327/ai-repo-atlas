@@ -44,13 +44,13 @@ Operon 是 Heal-Research（奥地利上奥地利应用科学大学）开发的 C
 
 ```mermaid
 xychart-beta
-    title "heal-research/pyoperon 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    title "heal-research/pyoperon 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-21", "2026-12-22"]
     y-axis "stars" 83 --> 86
-    line [84, 85, 84]
+    line [84, 85, 84, 84]
 ```
 
-2026-11-22 84 → 2026-12-21 84（+0）
+2026-11-23 84 → 2026-12-22 84（+0）
 
 
 ---

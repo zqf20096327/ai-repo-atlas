@@ -1,6 +1,6 @@
 # JadeHuang/RealPLC-Agent
 
-⭐ 51 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
+⭐ 51 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
 **Windows 本地组件：让 AI 生成的 PLC 程序在 CODESYS/TIA 完成验证闭环**
 
@@ -47,12 +47,12 @@ RealPLC Agent 是运行在 Windows 本地的工业软件连接组件，负责连
 ```mermaid
 xychart-beta
     title "JadeHuang/RealPLC-Agent 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22"]
     y-axis "stars" 44 --> 52
     line [45, 46, 47, 48, 49, 50, 51, 51]
 ```
 
-2026-11-22 45 → 2026-12-21 51（+6）
+2026-11-23 45 → 2026-12-22 51（+6）
 
 
 ---

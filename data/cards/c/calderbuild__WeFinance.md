@@ -45,13 +45,13 @@ WeFinance 是一个 AI 个人理财助手：用户拍摄账单照片，GPT-4o Vi
 
 ```mermaid
 xychart-beta
-    title "calderbuild/WeFinance 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    title "calderbuild/WeFinance 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 130 --> 133
-    line [131, 132]
+    line [131, 132, 132]
 ```
 
-2026-12-16 131 → 2026-12-21 132（+1）
+2026-12-16 131 → 2026-12-22 132（+1）
 
 
 ---

@@ -45,13 +45,13 @@ Lupen 是一款 macOS 菜单栏应用，直接读取本机的 Claude Code 与 Co
 
 ```mermaid
 xychart-beta
-    title "momoraul/Lupen 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    title "momoraul/Lupen 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-22 33 → 2026-12-21 32（-1）
+2026-11-23 32 → 2026-12-22 32（+0）
 
 
 ---

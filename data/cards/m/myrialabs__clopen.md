@@ -1,6 +1,6 @@
 # myrialabs/clopen
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
 
 **面向 AI 编码 agent 的一体化工作区，统一管理多引擎会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "myrialabs/clopen 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68, 68]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 64 --> 70
+    line [65, 66, 67, 68, 69]
 ```
 
-2026-11-22 65 → 2026-12-21 68（+3）
+2026-11-23 65 → 2026-12-22 69（+4）
 
 
 ---

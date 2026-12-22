@@ -1,6 +1,6 @@
 # Klark61/ComfyUI-Mobile-Pocket
 
-⭐ 13 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Klark61/ComfyUI-Mobile-Pocket) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Klark61/ComfyUI-Mobile-Pocket) · 个人维护
 
 **手机上使用 ComfyUI 的移动端界面（Android/iOS）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Klark61/ComfyUI-Mobile-Pocket 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

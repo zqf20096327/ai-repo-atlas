@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lukaszraczylo/llm-abliteration-patches 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
+    title "lukaszraczylo/llm-abliteration-patches 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-14 3 → 2026-12-21 6（+3）
+2026-12-14 3 → 2026-12-22 6（+3）
 
 
 ---

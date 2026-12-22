@@ -1,6 +1,6 @@
 # Krilliac/SparkEngine
 
-⭐ 37 · C++ · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/Krilliac/SparkEngine) · 个人维护
+⭐ 38 · C++ · NOASSERTION · 推送 2026-10-18 · [GitHub](https://github.com/Krilliac/SparkEngine) · 个人维护
 
 **源码可得的 C++23 3D 游戏引擎，面向 FPS 及多类型游戏开发**
 
@@ -44,12 +44,12 @@ C++23 编写的 3D 游戏引擎，最初围绕第一人称射击构建，现含 
 ```mermaid
 xychart-beta
     title "Krilliac/SparkEngine 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 34 --> 38
-    line [35, 36, 37, 37]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 34 --> 39
+    line [35, 36, 37, 38]
 ```
 
-2026-11-22 35 → 2026-12-21 37（+2）
+2026-11-23 35 → 2026-12-22 38（+3）
 
 
 ---

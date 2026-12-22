@@ -1,6 +1,6 @@
 # aallan/agentlanguages
 
-⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aallan/agentlanguages) · [官网](https://agentlanguages.dev/) · 个人维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/aallan/agentlanguages) · [官网](https://agentlanguages.dev/) · 个人维护
 
 **面向 AI agent 编程语言的社区编目站点**
 
@@ -44,13 +44,13 @@ agentlanguages.dev 是一个社区维护的编目站点，收录专为目标是�
 
 ```mermaid
 xychart-beta
-    title "aallan/agentlanguages 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-21"]
+    title "aallan/agentlanguages 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 27 --> 38
-    line [28, 29, 30, 31, 32, 33, 35, 37]
+    line [28, 29, 30, 31, 32, 33, 35, 37, 37]
 ```
 
-2026-11-22 28 → 2026-12-21 37（+9）
+2026-11-23 28 → 2026-12-22 37（+9）
 
 
 ---

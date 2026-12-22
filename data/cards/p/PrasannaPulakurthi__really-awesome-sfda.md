@@ -1,6 +1,6 @@
 # PrasannaPulakurthi/really-awesome-sfda
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PrasannaPulakurthi/really-awesome-sfda) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/PrasannaPulakurthi/really-awesome-sfda) · 个人维护
 
 **面向研究者的源Free域适应论文清单：收录论文/代码/基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PrasannaPulakurthi/really-awesome-sfda 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

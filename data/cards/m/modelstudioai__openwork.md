@@ -47,12 +47,12 @@ ModelStudio 推出的桌面应用，供用户在本地与 AI agent 协作：多�
 ```mermaid
 xychart-beta
     title "modelstudioai/openwork 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

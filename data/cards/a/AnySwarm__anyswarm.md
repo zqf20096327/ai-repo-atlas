@@ -1,6 +1,6 @@
 # AnySwarm/anyswarm
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
 **给开发者构建多智能体 Harness 的 TypeScript SDK 与 CLI**
 
@@ -46,12 +46,12 @@ AnySwarm 将智能体协作方式（Harness）与隔离运行时分离：用户�
 ```mermaid
 xychart-beta
     title "AnySwarm/anyswarm 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 16 --> 24
     line [17, 23, 23]
 ```
 
-2026-12-09 17 → 2026-12-21 23（+6）
+2026-12-09 17 → 2026-12-22 23（+6）
 
 
 ---

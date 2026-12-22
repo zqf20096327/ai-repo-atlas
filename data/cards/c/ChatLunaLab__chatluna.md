@@ -1,6 +1,6 @@
 # ChatLunaLab/chatluna
 
-⭐ 452 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ChatLunaLab/chatluna) · [官网](https://chatluna.chat) · 组织维护 · 中文 README
+⭐ 453 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/ChatLunaLab/chatluna) · [官网](https://chatluna.chat) · 组织维护 · 中文 README
 
 **Koishi 平台的多模型 LLM 聊天机器人插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChatLunaLab/chatluna 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 448 --> 453
-    line [449, 450, 449, 450, 451, 452]
+    title "ChatLunaLab/chatluna 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-15", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 448 --> 454
+    line [449, 450, 449, 450, 451, 452, 453]
 ```
 
-2026-11-22 449 → 2026-12-21 452（+3）
+2026-11-23 449 → 2026-12-22 453（+4）
 
 
 ---

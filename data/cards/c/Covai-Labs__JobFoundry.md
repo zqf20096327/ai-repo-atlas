@@ -1,6 +1,6 @@
 # Covai-Labs/JobFoundry
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Covai-Labs/JobFoundry) · [官网](https://jobfoundry.covai.org/) · 个人维护
 
 **求职者的本地 AI 求职副手：抓取职位、打分并生成真实定制简历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Covai-Labs/JobFoundry 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-12-13 10 → 2026-12-21 13（+3）
+2026-12-13 10 → 2026-12-22 13（+3）
 
 
 ---

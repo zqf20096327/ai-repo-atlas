@@ -1,6 +1,6 @@
 # chrono-foundry/WaferLLM
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/chrono-foundry/WaferLLM) · 组织维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/chrono-foundry/WaferLLM) · 组织维护
 
 **面向 Cerebras WSE-3 的晶圆级 LLM 推理内核与参考实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chrono-foundry/WaferLLM 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-22"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-12-17 131 → 2026-12-21 131（+0）
+2026-12-17 131 → 2026-12-22 131（+0）
 
 
 ---

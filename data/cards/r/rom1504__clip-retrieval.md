@@ -1,6 +1,6 @@
 # rom1504/clip-retrieval
 
-⭐ 2,803 · Jupyter Notebook · MIT · 推送 2026-03-28 · [GitHub](https://github.com/rom1504/clip-retrieval) · [官网](https://rom1504.github.io/clip-retrieval/) · 个人维护
+⭐ 2,804 · Jupyter Notebook · MIT · 推送 2026-03-28 · [GitHub](https://github.com/rom1504/clip-retrieval) · [官网](https://rom1504.github.io/clip-retrieval/) · 个人维护
 
 **计算 CLIP 嵌入并构建图文语义检索系统的工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rom1504/clip-retrieval 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 2798 --> 2804
-    line [2799, 2801, 2802, 2803, 2803]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 2798 --> 2805
+    line [2799, 2801, 2802, 2803, 2804]
 ```
 
-2026-11-22 2,799 → 2026-12-21 2,803（+4）
+2026-11-23 2,799 → 2026-12-22 2,804（+5）
 
 
 ---

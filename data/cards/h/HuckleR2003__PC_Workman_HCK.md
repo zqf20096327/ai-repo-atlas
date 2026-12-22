@@ -1,6 +1,6 @@
 # HuckleR2003/PC_Workman_HCK
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
 **学习本机常态的 Windows 系统监控器，附离线问答助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HuckleR2003/PC_Workman_HCK 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-16", "2026-12-22"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 77]
 ```
 
-2026-11-22 75 → 2026-12-21 77（+2）
+2026-11-23 75 → 2026-12-22 77（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # qdrant/go-client
 
-⭐ 350 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/qdrant/go-client) · 组织维护
+⭐ 350 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/go-client) · 组织维护
 
 **Qdrant 向量搜索引擎的官方 Go 客户端库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "qdrant/go-client 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-17", "2026-12-22"]
     y-axis "stars" 347 --> 351
     line [348, 349, 350, 350]
 ```
 
-2026-11-22 348 → 2026-12-21 350（+2）
+2026-11-23 348 → 2026-12-22 350（+2）
 
 
 ---

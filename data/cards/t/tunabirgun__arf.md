@@ -1,6 +1,6 @@
 # tunabirgun/arf
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tunabirgun/arf) · [官网](https://tunabirgun.com/arf/) · 个人维护
+⭐ 28 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tunabirgun/arf) · [官网](https://tunabirgun.com/arf/) · 个人维护
 
 **给研究写作者的本地优先 Markdown 笔记与知识图谱应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tunabirgun/arf 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-22 25 → 2026-12-21 27（+2）
+2026-11-23 25 → 2026-12-22 28（+3）
 
 
 ---

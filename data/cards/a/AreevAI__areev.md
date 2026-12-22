@@ -1,6 +1,6 @@
 # AreevAI/areev
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AreevAI/areev) · [官网](https://areev.ai/store) · 组织维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AreevAI/areev) · [官网](https://areev.ai/store) · 组织维护
 
 **构建垂直业务 AI 产品的开源引擎：记忆+工作流+人工审批**
 
@@ -47,12 +47,12 @@ Areev Core 是面向特定业务工作流（发票处理、对账、单据审核
 ```mermaid
 xychart-beta
     title "AreevAI/areev 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-22 27 → 2026-12-21 28（+1）
+2026-11-23 27 → 2026-12-22 29（+2）
 
 
 ---

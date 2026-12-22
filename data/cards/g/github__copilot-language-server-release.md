@@ -45,13 +45,13 @@ GitHub 官方发布的 Copilot 语言服务器：通过 Language Server Protocol
 
 ```mermaid
 xychart-beta
-    title "github/copilot-language-server-release 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 294 --> 299
-    line [295, 296, 297, 296, 297, 298, 298]
+    title "github/copilot-language-server-release 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 295 --> 299
+    line [296, 297, 296, 297, 298, 298]
 ```
 
-2026-11-22 295 → 2026-12-21 298（+3）
+2026-11-23 296 → 2026-12-22 298（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # reshaprio/reshapr
 
-⭐ 184 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/reshaprio/reshapr) · [官网](https://reshapr.io) · 组织维护
+⭐ 184 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/reshaprio/reshapr) · [官网](https://reshapr.io) · 组织维护
 
 **把现有 API 转为 MCP 工具的运行时，供 agent 接入**
 
@@ -45,13 +45,13 @@ reShapr 是一个开源运行时，将既有 REST/GraphQL/gRPC 服务转换为�
 
 ```mermaid
 xychart-beta
-    title "reshaprio/reshapr 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21"]
+    title "reshaprio/reshapr 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 179 --> 185
-    line [180, 181, 182, 183, 184]
+    line [180, 181, 182, 183, 184, 184]
 ```
 
-2026-11-22 180 → 2026-12-21 184（+4）
+2026-11-23 180 → 2026-12-22 184（+4）
 
 
 ---

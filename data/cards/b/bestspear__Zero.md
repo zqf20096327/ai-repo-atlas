@@ -1,6 +1,6 @@
 # bestspear/Zero
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
 
 **面向终端用户的桌面自主 AI Agent 工作区，长上下文持久运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bestspear/Zero 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 4（+1）
 
 
 ---

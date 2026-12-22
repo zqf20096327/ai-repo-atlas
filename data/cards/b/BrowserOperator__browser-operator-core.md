@@ -1,6 +1,6 @@
 # BrowserOperator/browser-operator-core
 
-⭐ 515 · TypeScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/BrowserOperator/browser-operator-core) · [官网](https://browseroperator.io/) · 组织维护
+⭐ 514 · TypeScript · BSD-3-Clause · 推送 2026-12-04 · [GitHub](https://github.com/BrowserOperator/browser-operator-core) · [官网](https://browseroperator.io/) · 组织维护
 
 **开源 AI 浏览器：内置多 Agent 平台做网页研究与自动化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BrowserOperator/browser-operator-core 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-22"]
     y-axis "stars" 512 --> 516
-    line [514, 513, 514, 515, 515]
+    line [514, 513, 514, 515, 514]
 ```
 
-2026-11-22 514 → 2026-12-21 515（+1）
+2026-11-23 514 → 2026-12-22 514（+0）
 
 
 ---

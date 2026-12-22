@@ -1,6 +1,6 @@
 # milvus-io/milvus.io
 
-⭐ 52 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/milvus-io/milvus.io) · [官网](https://milvus.io) · 组织维护
+⭐ 52 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/milvus-io/milvus.io) · [官网](https://milvus.io) · 组织维护
 
 **Milvus 官网的 Next.js 网站源码仓库**
 
@@ -45,12 +45,12 @@ milvus-io/milvus.io 是 Milvus 向量数据库官方网站的源码仓库，基�
 ```mermaid
 xychart-beta
     title "milvus-io/milvus.io 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 50 --> 53
     line [51, 52, 52]
 ```
 
-2026-11-22 51 → 2026-12-21 52（+1）
+2026-11-23 51 → 2026-12-22 52（+1）
 
 
 ---

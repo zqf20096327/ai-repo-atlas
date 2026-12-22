@@ -1,6 +1,6 @@
 # ZiChuanLan/meta-gateway
 
-⭐ 58 · Go · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ZiChuanLan/meta-gateway) · [官网](https://mg.015201314.xyz) · 个人维护 · 中文 README
+⭐ 58 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ZiChuanLan/meta-gateway) · [官网](https://mg.015201314.xyz) · 个人维护 · 中文 README
 
 **自托管多通道 LLM 中继网关：统一上游、单令牌透传**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZiChuanLan/meta-gateway 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-15", "2026-12-22"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-22 56 → 2026-12-21 58（+2）
+2026-11-23 56 → 2026-12-22 58（+2）
 
 
 ---

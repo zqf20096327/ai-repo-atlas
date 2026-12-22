@@ -1,6 +1,6 @@
 # asimonder/geometricVoFCartesian
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 23 · C++ · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/asimonder/geometricVoFCartesian) · 个人维护
 
 **OpenFOAM 两相流界面法向与曲率估计扩展库，含 MLP 模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "asimonder/geometricVoFCartesian 星数(近 2 点)"
-    x-axis ["2026-10-29", "2026-12-01"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    title "asimonder/geometricVoFCartesian 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-10-29 22 → 2026-12-01 22（+0）
+2026-10-31 22 → 2026-12-22 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HichTala/draw2
 
-⭐ 85 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/HichTala/draw2) · [官网](https://hichtala.github.io/draw2/) · 个人维护
+⭐ 86 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/HichTala/draw2) · [官网](https://hichtala.github.io/draw2/) · 个人维护
 
 **在各类图像（尤其对决画面）中检测识别游戏王卡牌的模型工具**
 
@@ -45,12 +45,12 @@ DRAW 2 是针对 Yu-Gi-Oh! 卡牌的目标检测器，支持从图片、视频�
 ```mermaid
 xychart-beta
     title "HichTala/draw2 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86]
 ```
 
-2026-11-22 84 → 2026-12-21 85（+1）
+2026-11-23 84 → 2026-12-22 86（+2）
 
 
 ---

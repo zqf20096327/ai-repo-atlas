@@ -1,6 +1,6 @@
 # tntexploding/StruInfo
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tntexploding/StruInfo) · 个人维护 · 中文 README
 
 **自托管个人文档知识库：整理检索、可选 AI 与知识图谱**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tntexploding/StruInfo 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-21"]
+    title "tntexploding/StruInfo 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 84 --> 93
-    line [91, 92, 91, 92, 87, 85, 89]
+    line [91, 92, 91, 92, 87, 85, 89, 90]
 ```
 
-2026-11-22 91 → 2026-12-21 89（-2）
+2026-11-23 91 → 2026-12-22 90（-1）
 
 
 ---

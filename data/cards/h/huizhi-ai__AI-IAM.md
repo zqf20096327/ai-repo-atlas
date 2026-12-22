@@ -1,6 +1,6 @@
 # huizhi-ai/AI-IAM
 
-⭐ 858 · Java · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huizhi-ai/AI-IAM) · 组织维护 · 中文 README
+⭐ 926 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huizhi-ai/AI-IAM) · 组织维护 · 中文 README
 
 **面向人类与 AI Agent 的多租户身份、RBAC 与网关治理平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huizhi-ai/AI-IAM 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 406 --> 899
-    line [447, 667, 819, 858]
+    title "huizhi-ai/AI-IAM 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 400 --> 973
+    line [447, 667, 819, 858, 926]
 ```
 
-2026-12-18 447 → 2026-12-21 858（+411）
+2026-12-18 447 → 2026-12-22 926（+479）
 
 
 ---

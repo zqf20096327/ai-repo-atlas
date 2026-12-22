@@ -1,6 +1,6 @@
 # input-systems/pen
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/input-systems/pen) · [官网](https://www.npmjs.com/package/@input/pen) · 组织维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/input-systems/pen) · [官网](https://www.npmjs.com/package/@input/pen) · 组织维护
 
 **给开发者用的富文本编辑器 SDK，支持人类与 AI Agent 协同写作**
 
@@ -46,12 +46,12 @@ Pen 是一个 block-native 富文本编辑器 SDK，运行时 headless，文档�
 ```mermaid
 xychart-beta
     title "input-systems/pen 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
     y-axis "stars" 49 --> 53
     line [50, 51, 52, 52]
 ```
 
-2026-11-22 50 → 2026-12-21 52（+2）
+2026-11-23 50 → 2026-12-22 52（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sboghossian/nomos
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sboghossian/nomos) · [官网](https://nomos.dashable.dev) · 个人维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sboghossian/nomos) · [官网](https://nomos.dashable.dev) · 个人维护
 
 **面向法律推理的实验性编程语言：带类型规则、LLM 事实抽取与可溯源证明树**
 
@@ -45,12 +45,12 @@ Nomos 是一门用 TypeScript 实现的领域编程语言，用于把法律规�
 ```mermaid
 xychart-beta
     title "sboghossian/nomos 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # shanraisshan/claude-code-best-practice
 
-⭐ 74,338 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 74,806 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shanraisshan/claude-code-best-practice) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
-**为 Claude Code 用户提供最佳实践与工作流编目**
+**面向 Claude Code 使用者的最佳实践与工作流策展清单**
 
-该仓库是对 Claude Code 功能与社区实践的策展清单：列出 Subagents/Commands/Skills/Hooks/MCP/Plugins 等特性的文件位置与指南入口，收集 13 种开发工作流方法论、跨模型协作机制（Plugin/MCP/Router）、技能与子代理仓库清单，以及 84 条来自 Boris Cherny、Thariq 等从业者的提示与技巧。内容以表格编目与外部链接为主，使用方式为在 Claude Code 中运行示例命令（如 /weather-orchestrator）或查阅条目。
+整理 Claude Code 的使用实践资源：以表格梳理 Subagents、Commands、Skills、Hooks、MCP、Memory 等概念的配置位置与实践入口，收录 Command→Agent→Skill 编排工作流的实现，汇总 13 个开源开发工作流（Research→Plan→Execute→Review→Ship 模式）、跨模型协作方式（Plugin/MCP/Router）与 84 条来自 Boris Cherny、Thariq 等来源的使用技巧。内容随 Claude Code 版本更新，不包含独立可运行的软件本体。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@
 
 ## 能力要点
 
-- 按 Subagents/Commands/Skills/Hooks/MCP 等特性列出配置文件位置
-- 收集 13 种社区工作流方法论并标注步骤链
-- 跨模型协作三机制：Plugin、MCP、Router
-- 84 条提示与技巧（提示、规划、上下文管理等）
+- 以表格梳理 Subagents/Skills/Hooks/MCP 等功能的配置文件位置
+- 收录 Command→Agent→Skill 编排工作流的实现与演示
+- 汇总 13 个社区开发工作流与 84 条使用技巧
+- 介绍 Plugin/MCP/Router 三种跨模型协作机制
 
 ## 适用场景
 
-- 查找 Claude Code 各特性的最佳实践与官方指南入口
-- 为开发团队选择一套 agent 工作流方法论
-- 了解如何让 Claude Code 搭配 Codex/Gemini 等其他模型工作
+- 查找 Claude Code 各功能的标准配置位置与用法
+- 为自己的项目挑选合适的 agentic 开发工作流
+- 让 Claude Code 配合 Codex、Gemini 等其他模型协作
+- 按社区技巧优化提示与上下文管理习惯
 
 ## 场景标签
 
@@ -44,21 +45,20 @@
 ## 证据(README 行号)
 
 > L20: ## 🧠 CONCEPTS
-> L104: |Name|★|Workflow||||
-> L152: Repos primarily known as curated libraries of `SKILL.md` files (distinct from full workflow methodologies above). 
+> L180: ## 💡 TIPS AND TRICKS (84)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "shanraisshan/claude-code-best-practice 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 68786 --> 74842
-    line [69290, 69315, 69362, 69411, 69442, 69463, 69474, 69510, 69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69817, 69834, 69846, 69865, 69910, 70559, 72257, 73310, 74010, 74338]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 68766 --> 75355
+    line [69315, 69362, 69411, 69442, 69463, 69474, 69510, 69557, 69607, 69634, 69657, 69677, 69708, 69735, 69790, 69817, 69834, 69846, 69865, 69910, 70559, 72257, 73310, 74010, 74338, 74806]
 ```
 
-2026-11-22 69,290 → 2026-12-21 74,338（+5,048）
+2026-11-23 69,315 → 2026-12-22 74,806（+5,491）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a095e6bbfca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d96bec901cf7` · [字段定义](../../DATASET.md)*

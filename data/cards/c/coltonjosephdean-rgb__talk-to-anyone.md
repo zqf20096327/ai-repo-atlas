@@ -1,6 +1,6 @@
 # coltonjosephdean-rgb/talk-to-anyone
 
-⭐ 74 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coltonjosephdean-rgb/talk-to-anyone) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/coltonjosephdean-rgb/talk-to-anyone) · 个人维护
 
 **Claude Code 插件：把任意公众人物研究成教练人格并对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coltonjosephdean-rgb/talk-to-anyone 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 69 --> 75
-    line [70, 71, 72, 73, 74, 74]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 69 --> 76
+    line [70, 71, 72, 73, 74, 75]
 ```
 
-2026-11-22 70 → 2026-12-21 74（+4）
+2026-11-23 70 → 2026-12-22 75（+5）
 
 
 ---

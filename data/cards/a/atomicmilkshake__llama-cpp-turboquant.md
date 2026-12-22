@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "atomicmilkshake/llama-cpp-turboquant 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-22 59 → 2026-12-21 59（+0）
+2026-11-23 59 → 2026-12-22 59（+0）
 
 
 ---

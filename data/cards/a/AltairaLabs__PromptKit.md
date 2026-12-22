@@ -1,6 +1,6 @@
 # AltairaLabs/PromptKit
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AltairaLabs/PromptKit) · [官网](http://promptkit.altairalabs.ai/) · 组织维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AltairaLabs/PromptKit) · [官网](http://promptkit.altairalabs.ai/) · 组织维护
 
 **面向开发者的 Go 语言 LLM 应用运行时与 SDK**
 
@@ -46,12 +46,12 @@ PromptKit 是一个 Go 库，提供多 provider 流式调用、带界压控制�
 ```mermaid
 xychart-beta
     title "AltairaLabs/PromptKit 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

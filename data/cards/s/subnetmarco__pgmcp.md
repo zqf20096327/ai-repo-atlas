@@ -1,6 +1,6 @@
 # subnetmarco/pgmcp
 
-⭐ 543 · Go · NOASSERTION · 推送 2026-05-26 · [GitHub](https://github.com/subnetmarco/pgmcp) · 个人维护
+⭐ 542 · Go · NOASSERTION · 推送 2026-05-26 · [GitHub](https://github.com/subnetmarco/pgmcp) · 个人维护
 
 **用自然语言查询任意 PostgreSQL 数据库的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "subnetmarco/pgmcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 542 --> 545
-    line [544, 543, 543]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 541 --> 545
+    line [544, 543, 542]
 ```
 
-2026-11-22 544 → 2026-12-21 543（-1）
+2026-11-23 544 → 2026-12-22 542（-2）
 
 
 ---

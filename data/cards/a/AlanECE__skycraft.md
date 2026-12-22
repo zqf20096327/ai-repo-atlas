@@ -45,13 +45,13 @@ Windows 上的桌面 AI 代理：按 Ctrl+Espace 输入或口述任务，代理�
 
 ```mermaid
 xychart-beta
-    title "AlanECE/skycraft 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "AlanECE/skycraft 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-20 4 → 2026-12-21 6（+2）
+2026-12-20 4 → 2026-12-22 6（+2）
 
 
 ---

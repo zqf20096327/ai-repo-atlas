@@ -1,6 +1,6 @@
 # hashgraph-online/hol-cigar
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hashgraph-online/hol-cigar) · [官网](https://hol.org/cigar) · 组织维护
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hashgraph-online/hol-cigar) · [官网](https://hol.org/cigar) · 组织维护
 
 **面向 AI agent 的上下文工程协议与运行时：受限检索+引用+审计**
 
@@ -45,13 +45,13 @@ CIGAR（Context Intelligence Graph Agentic Runtime）由 HOL 开发，是开源�
 
 ```mermaid
 xychart-beta
-    title "hashgraph-online/hol-cigar 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    title "hashgraph-online/hol-cigar 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-23 10 → 2026-12-21 13（+3）
+2026-11-23 10 → 2026-12-22 14（+4）
 
 
 ---

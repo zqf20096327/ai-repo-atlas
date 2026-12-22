@@ -1,6 +1,6 @@
 # soyenriquerocha/claude-banana
 
-⭐ 119 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/claude-banana) · [官网](https://www.tododeia.com) · 个人维护
+⭐ 120 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/claude-banana) · [官网](https://www.tododeia.com) · 个人维护
 
 **面向图像生成者的 Claude Code agent，把粗略想法转成图像生成提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/claude-banana 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 116 --> 120
-    line [117, 118, 119, 119]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 116 --> 121
+    line [117, 118, 119, 120]
 ```
 
-2026-12-12 117 → 2026-12-21 119（+2）
+2026-12-12 117 → 2026-12-22 120（+3）
 
 
 ---

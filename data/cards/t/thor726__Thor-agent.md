@@ -1,6 +1,6 @@
 # thor726/Thor-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/thor726/Thor-agent) · [官网](https://docs.thoragent.web.id) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/thor726/Thor-agent) · [官网](https://docs.thoragent.web.id) · 组织维护
 
 **自托管终端 AI 助手：带学习循环、技能与消息网关**
 
@@ -40,6 +40,18 @@
 > L14: **The self-improving AI agent by Thor Labs.** It's the only agent with a built-in learning loop — it creates skills
 > L19:  Lives where you do Telegram, Discord, Slack, WhatsApp, Signal, and CLI — all from a single gateway process. Voice 
 > L20:  A closed learning loop Agent-curated memory with periodic nudges. Autonomous skill creation after complex tasks. S
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thor726/Thor-agent 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-21 5 → 2026-12-22 5（+0）
 
 
 ---

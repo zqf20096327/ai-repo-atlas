@@ -1,6 +1,6 @@
 # little1d/MolAct
 
-⭐ 17 · Python · 推送 2026-04-13 · [GitHub](https://github.com/little1d/MolAct) · [官网](https://arxiv.org/abs/2512.20135) · 组织维护
+⭐ 18 · Python · 推送 2026-04-13 · [GitHub](https://github.com/little1d/MolAct) · [官网](https://arxiv.org/abs/2512.20135) · 组织维护
 
 **训练 LLM 做分子编辑与性质优化的 Agentic RL 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "little1d/MolAct 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

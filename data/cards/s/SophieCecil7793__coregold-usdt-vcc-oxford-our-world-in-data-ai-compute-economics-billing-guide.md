@@ -1,6 +1,6 @@
 # SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide
 
-⭐ 79 · 推送 2026-12-08 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 86 · 推送 2026-12-08 · [GitHub](https://github.com/SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **用 CoreGold USDT 虚拟卡管理 AI 算力账单的指南**
 
@@ -45,12 +45,12 @@ README 为一篇运营性指南，围绕 CoreGold 虚拟卡（以 USDT/TRON TRC2
 ```mermaid
 xychart-beta
     title "SophieCecil7793/coregold-usdt-vcc-oxford-our-world-in-data-ai-compute-economics-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 22 --> 84
-    line [27, 43, 65, 72, 77, 79, 79]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 22 --> 91
+    line [27, 43, 65, 72, 77, 79, 86]
 ```
 
-2026-12-10 27 → 2026-12-21 79（+52）
+2026-12-10 27 → 2026-12-22 86（+59）
 
 
 ---

@@ -1,6 +1,6 @@
 # driftkit-ai/driftkit-framework
 
-⭐ 51 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/driftkit-ai/driftkit-framework) · 个人维护
+⭐ 50 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/driftkit-ai/driftkit-framework) · 个人维护
 
 **Java LLM 智能体框架：内置提示词版本管理与测试追踪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "driftkit-ai/driftkit-framework 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 49 --> 52
+    line [51, 50]
 ```
 
-2026-11-22 51 → 2026-12-21 51（+0）
+2026-11-23 51 → 2026-12-22 50（-1）
 
 
 ---

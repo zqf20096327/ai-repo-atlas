@@ -1,6 +1,6 @@
 # runkids/skillshare-hub
 
-⭐ 24 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/runkids/skillshare-hub) · 个人维护
 
 **AI agent 技能策展目录：搜索发现并安装 221 个技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "runkids/skillshare-hub 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    title "runkids/skillshare-hub 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24]
+    line [22, 23, 24, 24]
 ```
 
-2026-11-22 22 → 2026-12-21 24（+2）
+2026-11-23 22 → 2026-12-22 24（+2）
 
 
 ---

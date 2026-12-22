@@ -1,6 +1,6 @@
 # SMTG-Bham/AmorphGen
 
-⭐ 21 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SMTG-Bham/AmorphGen) · [官网](https://smtg-bham.github.io/AmorphGen/) · 组织维护
 
 **为材料科研人员生成非晶结构的 Python 包**
 
@@ -46,12 +46,12 @@ AmorphGen 是一个 Python 包，通过熔融-淬火分子动力学（melt-quenc
 ```mermaid
 xychart-beta
     title "SMTG-Bham/AmorphGen 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-13", "2026-12-22"]
     y-axis "stars" 14 --> 22
     line [15, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-22 15 → 2026-12-21 21（+6）
+2026-11-23 15 → 2026-12-22 21（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlmogBaku/visual-plan
 
-⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AlmogBaku/visual-plan) · 个人维护
+⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AlmogBaku/visual-plan) · 个人维护
 
 **给编码 agent 用户的技能：把变更设计写成单页可交互 HTML 方案**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlmogBaku/visual-plan 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 27 --> 48
-    line [28, 29, 40, 41, 42, 43, 46, 47, 47]
+    title "AlmogBaku/visual-plan 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 28 --> 48
+    line [29, 40, 41, 42, 43, 46, 47, 47]
 ```
 
-2026-11-22 28 → 2026-12-21 47（+19）
+2026-11-23 29 → 2026-12-22 47（+18）
 
 
 ---

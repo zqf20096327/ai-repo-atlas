@@ -1,6 +1,6 @@
 # darkdarkcocoa/codex-routing-detector
 
-⭐ 25 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/darkdarkcocoa/codex-routing-detector) · [官网](https://github.com/darkdarkcocoa/codex-routing-detector/releases/latest) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkdarkcocoa/codex-routing-detector) · [官网](https://github.com/darkdarkcocoa/codex-routing-detector/releases/latest) · 个人维护
 
 **检测 Codex 请求实际由哪个模型响应的 Windows 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darkdarkcocoa/codex-routing-detector 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 23 --> 27
-    line [24, 26, 25, 25]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 23 --> 28
+    line [24, 26, 25, 27]
 ```
 
-2026-11-22 24 → 2026-12-21 25（+1）
+2026-11-23 24 → 2026-12-22 27（+3）
 
 
 ---

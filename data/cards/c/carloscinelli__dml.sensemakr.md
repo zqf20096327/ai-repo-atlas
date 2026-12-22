@@ -45,12 +45,12 @@ R 语言包 dml.sensemakr，实现 Chernozhukov、Cinelli 等人（2026，Review
 ```mermaid
 xychart-beta
     title "carloscinelli/dml.sensemakr 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

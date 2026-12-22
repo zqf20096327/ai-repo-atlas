@@ -1,6 +1,6 @@
 # lucialuka/OpenAssembler
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
+⭐ 234 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lucialuka/OpenAssembler) · 个人维护
 
 **把 Python/CUDA ML 代码编译为 NVIDIA SASS/cubin 的编译器**
 
@@ -46,12 +46,12 @@ OpenAssembler 是面向 NVIDIA A100（SM80）的开源编译器，将 typed Pyth
 ```mermaid
 xychart-beta
     title "lucialuka/OpenAssembler 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-22"]
     y-axis "stars" 220 --> 235
     line [221, 233, 234, 234]
 ```
 
-2026-11-22 221 → 2026-12-21 234（+13）
+2026-11-23 221 → 2026-12-22 234（+13）
 
 
 ---

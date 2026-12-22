@@ -1,6 +1,6 @@
 # noditlabs/nodit-mcp-server
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/noditlabs/nodit-mcp-server) · [官网](https://nodit.io) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/noditlabs/nodit-mcp-server) · [官网](https://nodit.io) · 组织维护
 
 **让 AI agent 通过 MCP 查询 Nodit 多链区块链数据的**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noditlabs/nodit-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

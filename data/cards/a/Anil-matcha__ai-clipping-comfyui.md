@@ -1,6 +1,6 @@
 # Anil-matcha/ai-clipping-comfyui
 
-⭐ 58 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Anil-matcha/ai-clipping-comfyui) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-07-21 · [GitHub](https://github.com/Anil-matcha/ai-clipping-comfyui) · 组织维护
 
 **ComfyUI 节点包：调 muapi.ai 把长视频切成热门短视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/ai-clipping-comfyui 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-14", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 47 --> 59
-    line [48, 50, 52, 53, 55, 56, 57, 58, 58]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-14", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 47 --> 60
+    line [48, 50, 52, 53, 55, 56, 57, 58, 59]
 ```
 
-2026-11-22 48 → 2026-12-21 58（+10）
+2026-11-23 48 → 2026-12-22 59（+11）
 
 
 ---

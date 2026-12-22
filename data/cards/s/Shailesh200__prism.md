@@ -1,6 +1,6 @@
 # Shailesh200/prism
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Shailesh200/prism) · [官网](https://www.prismhq.in/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Shailesh200/prism) · [官网](https://www.prismhq.in/) · 个人维护
 
 **为编码 agent 提供本地软件智能的 CLI/MCP 工具**
 
@@ -45,12 +45,12 @@ Prism 以 MCP 服务器与 CLI 形式接入编码 agent：编辑前给出任务�
 ```mermaid
 xychart-beta
     title "Shailesh200/prism 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

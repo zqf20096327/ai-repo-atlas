@@ -1,6 +1,6 @@
 # ArifiLabs/llama.cpp
 
-⭐ 11 · C++ · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ArifiLabs/llama.cpp) · [官网](https://arifilabs.com/llama-cpp/) · 组织维护
+⭐ 11 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ArifiLabs/llama.cpp) · [官网](https://arifilabs.com/llama-cpp/) · 组织维护
 
 **面向 iGPU 小主机/笔记本的本地 LLM 推理引擎**
 
@@ -39,6 +39,18 @@ llama.cpp 的便携 Vulkan 发行版，面向无独立显卡的消费级迷你�
 
 > L16: **ArifiLabs `llama.cpp`** is a portable Vulkan build of `llama.cpp` engineered for **consumer mini-PCs and laptops 
 > L36: 2. Start the OpenAI-compatible server on your built-in iGPU:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArifiLabs/llama.cpp 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-21 11 → 2026-12-22 11（+0）
 
 
 ---

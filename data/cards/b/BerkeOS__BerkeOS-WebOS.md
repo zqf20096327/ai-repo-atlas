@@ -1,6 +1,6 @@
 # BerkeOS/BerkeOS-WebOS
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/BerkeOS/BerkeOS-WebOS) · [官网](https://berkeos.github.io/BerkeOS-WebOS/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BerkeOS/BerkeOS-WebOS) · [官网](https://berkeos.github.io/BerkeOS-WebOS/) · 个人维护 · 中文 README
 
 **浏览器里的桌面操作系统，内置 BerkeAI 助手与 BYOM 本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BerkeOS/BerkeOS-WebOS 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-21"]
+    x-axis ["2026-12-07", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-07 4 → 2026-12-21 4（+0）
+2026-12-07 4 → 2026-12-22 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lihaiya/freeipcc
 
-⭐ 136 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/lihaiya/freeipcc) · [官网](https://www.freeipcc.com) · 组织维护 · 中文 README
+⭐ 137 · TypeScript · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/lihaiya/freeipcc) · [官网](https://www.freeipcc.com) · 组织维护 · 中文 README
 
 **面向企业的开源大模型呼叫中心与客服系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lihaiya/freeipcc 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 132 --> 137
-    line [133, 134, 135, 136, 136]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 132 --> 138
+    line [133, 134, 135, 136, 137]
 ```
 
-2026-11-22 133 → 2026-12-21 136（+3）
+2026-11-23 133 → 2026-12-22 137（+4）
 
 
 ---

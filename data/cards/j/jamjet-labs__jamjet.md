@@ -1,6 +1,6 @@
 # jamjet-labs/jamjet
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/jamjet-labs/jamjet) · [官网](https://jamjet.dev) · 组织维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jamjet-labs/jamjet) · [官网](https://jamjet.dev) · 组织维护
 
 **AI agent 工具调用安全层：拦截、审批、预算、审计、回放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jamjet-labs/jamjet 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-22 24 → 2026-12-21 26（+2）
+2026-11-23 24 → 2026-12-22 27（+3）
 
 
 ---

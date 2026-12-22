@@ -1,6 +1,6 @@
 # MontyGovernance/montycat_python
 
-⭐ 11 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/MontyGovernance/montycat_python) · [官网](https://montygovernance.com) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MontyGovernance/montycat_python) · [官网](https://montygovernance.com) · 组织维护
 
 **自托管 NoSQL+向量数据库 Montycat 的异步 Python 客户端**
 
@@ -47,12 +47,12 @@ Montycat 官方异步 Python 客户端，连接一个 Rust 编写的自托管服
 ```mermaid
 xychart-beta
     title "MontyGovernance/montycat_python 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

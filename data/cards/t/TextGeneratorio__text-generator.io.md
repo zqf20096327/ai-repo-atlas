@@ -1,6 +1,6 @@
 # TextGeneratorio/text-generator.io
 
-⭐ 38 · Python · 推送 2026-12-20 · [GitHub](https://github.com/TextGeneratorio/text-generator.io) · [官网](https://text-generator.io) · 组织维护
+⭐ 38 · Python · 推送 2026-12-21 · [GitHub](https://github.com/TextGeneratorio/text-generator.io) · [官网](https://text-generator.io) · 组织维护
 
 **自托管或 API 方式的文本/语音/视觉 LLM 服务**
 
@@ -46,12 +46,12 @@ Text Generator 是一个文本与语音生成及理解服务系统：在本机�
 ```mermaid
 xychart-beta
     title "TextGeneratorio/text-generator.io 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-22 38 → 2026-12-21 38（+0）
+2026-11-23 38 → 2026-12-22 38（+0）
 
 
 ---

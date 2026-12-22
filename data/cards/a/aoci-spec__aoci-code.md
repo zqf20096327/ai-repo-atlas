@@ -1,10 +1,10 @@
 # aoci-spec/aoci-code
 
-⭐ 3,343 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 个人维护 · 中文 README
+⭐ 3,381 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
 
-**给编码 agent 提供代码库与数据库索引的本地 MCP 服务**
+**给编码 agent 提供 Git 版本化代码库长期索引的本地 MCP 服务器**
 
-用 Go 编写的本地 MCP 服务器与 CLI，为编码 agent 维护一份随 Git 版本化的仓库索引：由模型逐文件撰写一条含职责、依赖、契约与约束的条目，agent 在每次任务前先读取索引以获取系统整体认知。索引存于项目内、随代码演进并由 MCP 服务器检测变更后触发增量维护。支持接入 Claude Code、Codex、Cursor、OpenCode 等 MCP 主机，可为 MySQL/PostgreSQL/openGauss/SQLite 建表级索引。本地运行、只读、不联网。首次索引约每 20 万行代码需一小时。
+以 Go 编写的本地 MCP 服务器与 CLI，为代码库生成由模型撰写、每文件一行的纯文本索引（记录职责、关联文件、公共契约与不可违反约束），索引存于仓库内由 Git 版本化，供 Codex、Claude Code、Cursor、OpenCode 等 agent 在任务开始前一次性读取。MCP 服务器检测代码变更并发布需更新的条目，agent 在完成任务后增量维护。另支持对 MySQL、PostgreSQL、MongoDB、openGauss、SQLite 建表级数据库索引。本地只读运行，不联网、不存数据库凭据。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- Git 版本化的逐文件/逐表索引，含 FRAS 四字段与分层标签
-- MCP 服务器检测代码变更并派发需更新的索引条目
-- 支持代码与数据库表结构联合索引
-- 本地只读运行：不联网、不上传、不存储数据库凭据
+- 每文件一行的纯文本索引（F/R/A/S 字段与层级标签），存于仓库并随 Git 版本化
+- MCP 服务器检测变更并发布更新条目，agent 完成任务后增量维护索引
+- 支持 MySQL/PostgreSQL/MongoDB/openGauss/SQLite 的表级数据库索引
+- 本地只读：不联网、不上传、数据库凭据仅以环境变量名引用
 
 ## 适用场景
 
-- 让编码 agent 接手已有大型代码库而无需反复通读
-- 换人、换 agent 或新会话时通过读索引恢复上下文
-- 为项目补充数据库表级认知供 agent 一并读取
+- 让 agent 接手数十万行的既有代码库并继续开发
+- 跨人员、跨 agent、跨会话保留对系统的理解
+- agent 修改代码后自动保持索引与代码同步
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L101: **AOCI (AI-Oriented Cognition Infrastructure)** is the method and protocol: a layer between coding agents and soft
-> L103: AOCI-CODE distills what actually matters for understanding and changing a system into a dense, plain-text index th
+> L20: **Build large systems without losing the plot.** In Codex, Claude Code, Cursor, OpenCode, and similar agents, your 
 > L135: - A supported MCP host, such as Codex, Claude Code, Cursor, or OpenCode.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aoci-spec/aoci-code 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2806 --> 3391
-    line [2854, 2903, 2970, 3038, 3063, 3088, 3103, 3125, 3152, 3181, 3191, 3212, 3223, 3232, 3252, 3278, 3301, 3315, 3317, 3323, 3325, 3331, 3335, 3341, 3343, 3343]
+    title "aoci-spec/aoci-code 星数(近 25 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2856 --> 3428
+    line [2903, 2970, 3038, 3063, 3088, 3103, 3125, 3152, 3181, 3191, 3212, 3223, 3232, 3252, 3278, 3301, 3315, 3317, 3323, 3325, 3331, 3335, 3341, 3343, 3381]
 ```
 
-2026-11-22 2,854 → 2026-12-21 3,343（+489）
+2026-11-23 2,903 → 2026-12-22 3,381（+478）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e92c85bf85d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9e7729d57ee7` · [字段定义](../../DATASET.md)*

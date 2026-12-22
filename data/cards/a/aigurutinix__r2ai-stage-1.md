@@ -44,13 +44,13 @@ AI Guru 主办的 Road to AI Stage 1 竞赛仓库：任务是构建越南语法�
 
 ```mermaid
 xychart-beta
-    title "aigurutinix/r2ai-stage-1 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "aigurutinix/r2ai-stage-1 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 40 --> 43
-    line [42, 41]
+    line [42, 41, 41]
 ```
 
-2026-11-22 42 → 2026-12-21 41（-1）
+2026-11-23 42 → 2026-12-22 41（-1）
 
 
 ---

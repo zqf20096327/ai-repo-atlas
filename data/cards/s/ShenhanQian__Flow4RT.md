@@ -1,6 +1,6 @@
 # ShenhanQian/Flow4RT
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ShenhanQian/Flow4RT) · [官网](https://shenhanqian.github.io/flow4rt) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ShenhanQian/Flow4RT) · [官网](https://shenhanqian.github.io/flow4rt) · 组织维护
 
 **从单目视频一次前向重建动态场景并追踪 3D 点的模型**
 
@@ -45,12 +45,12 @@ Flow4RT 的官方实现仓库：输入单目视频，单次前向预测每个视
 ```mermaid
 xychart-beta
     title "ShenhanQian/Flow4RT 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 5 --> 22
-    line [6, 12, 13, 15, 16, 17, 18, 21, 21]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 5 --> 23
+    line [6, 12, 13, 15, 16, 17, 18, 21, 22]
 ```
 
-2026-12-02 6 → 2026-12-21 21（+15）
+2026-12-02 6 → 2026-12-22 22（+16）
 
 
 ---

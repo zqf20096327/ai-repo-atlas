@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ 36 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **为 dsh 用户注入 15 个 obra/superpowers 工程纪律技能的插件**
 
@@ -45,12 +45,12 @@ obra/superpowers 的 DSH 移植：以 dsh.bundle 形式将 15 个工程方法论
 ```mermaid
 xychart-beta
     title "Wenaixi/dsh-superpower 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 29 --> 37
     line [30, 31, 33, 34, 35, 36, 36]
 ```
 
-2026-11-22 30 → 2026-12-21 36（+6）
+2026-11-23 30 → 2026-12-22 36（+6）
 
 
 ---

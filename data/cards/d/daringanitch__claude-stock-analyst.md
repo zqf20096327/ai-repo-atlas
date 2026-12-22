@@ -42,6 +42,18 @@
 > L113: Skills are powered by Claude's training data (through August 2025). Any output that depends on recent prices, earn
 > L117: - Claude Code (any plan)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daringanitch/claude-stock-analyst 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `21780d92ad26` · [字段定义](../../DATASET.md)*

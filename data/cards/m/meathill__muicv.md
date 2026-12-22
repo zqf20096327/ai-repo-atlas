@@ -1,6 +1,6 @@
 # meathill/muicv
 
-⭐ 16 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/meathill/muicv) · [官网](https://muicv.com) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/meathill/muicv) · [官网](https://muicv.com) · 个人维护 · 中文 README
 
 **在 AI agent 里管理简历素材并生成求职简历的技能集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "meathill/muicv 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-22"]
     y-axis "stars" 9 --> 17
-    line [10, 13, 14, 16, 16]
+    line [10, 13, 14, 16, 15]
 ```
 
-2026-11-22 10 → 2026-12-21 16（+6）
+2026-11-23 10 → 2026-12-22 15（+5）
 
 
 ---

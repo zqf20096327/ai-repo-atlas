@@ -1,6 +1,6 @@
 # SpaceCoder-Kafka/codex-co2
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/SpaceCoder-Kafka/codex-co2) · [官网](https://spacecoder-kafka.github.io/codex-co2/) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SpaceCoder-Kafka/codex-co2) · [官网](https://spacecoder-kafka.github.io/codex-co2/) · 个人维护 · 中文 README
 
 **把 Codex 会话共享给团队浏览器协作的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SpaceCoder-Kafka/codex-co2 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-22"]
     y-axis "stars" 39 --> 60
     line [40, 45, 46, 49, 48, 52, 55, 56, 58, 59, 59]
 ```
 
-2026-11-25 40 → 2026-12-21 59（+19）
+2026-11-25 40 → 2026-12-22 59（+19）
 
 
 ---

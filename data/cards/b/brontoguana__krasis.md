@@ -1,6 +1,6 @@
 # brontoguana/krasis
 
-⭐ 530 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/brontoguana/krasis) · 组织维护
+⭐ 531 · C++ · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/brontoguana/krasis) · 组织维护
 
 **在消费级 NVIDIA GPU 上本地运行大型 MoE 模型的推理运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brontoguana/krasis 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-13", "2026-12-22"]
     y-axis "stars" 529 --> 533
-    line [530, 531, 532, 531, 530, 530]
+    line [530, 531, 532, 531, 530, 531]
 ```
 
-2026-11-22 530 → 2026-12-21 530（+0）
+2026-11-23 530 → 2026-12-22 531（+1）
 
 
 ---

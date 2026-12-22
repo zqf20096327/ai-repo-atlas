@@ -1,6 +1,6 @@
 # LevelPixel/ComfyUI-LevelPixel
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-02-24 · [GitHub](https://github.com/LevelPixel/ComfyUI-LevelPixel) · [官网](https://www.patreon.com/LevelPixel) · 组织维护
+⭐ 35 · Python · GPL-3.0 · 推送 2026-02-24 · [GitHub](https://github.com/LevelPixel/ComfyUI-LevelPixel) · [官网](https://www.patreon.com/LevelPixel) · 组织维护
 
 **ComfyUI 节点包：提供图像处理与工作流逻辑的原子节点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LevelPixel/ComfyUI-LevelPixel 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-11-22 33 → 2026-12-21 34（+1）
+2026-11-23 33 → 2026-12-22 35（+2）
 
 
 ---

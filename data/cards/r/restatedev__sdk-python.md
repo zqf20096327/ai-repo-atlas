@@ -1,6 +1,6 @@
 # restatedev/sdk-python
 
-⭐ 88 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/restatedev/sdk-python) · 组织维护
+⭐ 89 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/restatedev/sdk-python) · 组织维护
 
 **Python SDK：用 durable async/await 构建弹性分布式应用**
 
@@ -45,12 +45,12 @@ Restate 系统的官方 Python SDK，用于编写服务、虚拟对象、工作�
 ```mermaid
 xychart-beta
     title "restatedev/sdk-python 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 84 --> 89
-    line [85, 86, 87, 88, 88]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 87, 88, 89]
 ```
 
-2026-11-22 85 → 2026-12-21 88（+3）
+2026-11-23 85 → 2026-12-22 89（+4）
 
 
 ---

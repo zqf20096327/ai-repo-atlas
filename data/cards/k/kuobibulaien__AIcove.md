@@ -1,6 +1,6 @@
 # kuobibulaien/AIcove
 
-⭐ 75 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
+⭐ 77 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪伴应用：主动联系、语音通话、记忆与漫画表达**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kuobibulaien/AIcove 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 73 --> 76
-    line [74, 75]
+    title "kuobibulaien/AIcove 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 73 --> 78
+    line [74, 75, 77]
 ```
 
-2026-12-20 74 → 2026-12-21 75（+1）
+2026-12-20 74 → 2026-12-22 77（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # john-rocky/coreai-kit
 
-⭐ 128 · Swift · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护 · 中文 README
+⭐ 127 · Swift · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/john-rocky/coreai-kit) · [官网](https://john-rocky.github.io/coreai-kit/) · 个人维护 · 中文 README
 
 **给 iOS/macOS 开发者的 Swift SDK：一行调用端侧聊天/视觉/语音模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/coreai-kit 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-22"]
     y-axis "stars" 124 --> 129
-    line [127, 126, 125, 126, 127, 128, 128]
+    line [127, 126, 125, 126, 127, 128, 127]
 ```
 
-2026-11-22 127 → 2026-12-21 128（+1）
+2026-11-23 127 → 2026-12-22 127（+0）
 
 
 ---

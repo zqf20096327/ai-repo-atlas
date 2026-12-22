@@ -47,12 +47,12 @@ agentpace 基于 3,383 条真实 Claude Code 子代理运行与 Codex 回合记�
 ```mermaid
 xychart-beta
     title "mohamedzhioua/agentpace 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-22 7 → 2026-12-21 7（+0）
+2026-11-23 7 → 2026-12-22 7（+0）
 
 
 ---

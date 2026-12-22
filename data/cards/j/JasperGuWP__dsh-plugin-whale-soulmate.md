@@ -1,6 +1,6 @@
 # JasperGuWP/dsh-plugin-whale-soulmate
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JasperGuWP/dsh-plugin-whale-soulmate) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JasperGuWP/dsh-plugin-whale-soulmate) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的模块化 AI 伴侣与透明视频桌宠插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JasperGuWP/dsh-plugin-whale-soulmate 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-11-25 3 → 2026-12-21 3（+0）
+2026-11-25 3 → 2026-12-22 5（+2）
 
 
 ---

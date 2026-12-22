@@ -1,6 +1,6 @@
 # kunalgoesbyken/pith
 
-⭐ 33 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/kunalgoesbyken/pith) · [官网](https://pithtype.com) · 个人维护
+⭐ 33 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/kunalgoesbyken/pith) · [官网](https://pithtype.com) · 个人维护
 
 **给 Windows/Linux 全系统文本框提供本地离线自动补全的工具**
 
@@ -46,12 +46,12 @@ Pith 在系统任意文本框中基于本地小模型生成灰色续写建议，
 ```mermaid
 xychart-beta
     title "kunalgoesbyken/pith 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
     y-axis "stars" 16 --> 34
     line [17, 22, 24, 27, 30, 32, 33, 33]
 ```
 
-2026-12-10 17 → 2026-12-21 33（+16）
+2026-12-10 17 → 2026-12-22 33（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # RFingAdam/meshwire
 
-⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/RFingAdam/meshwire) · 个人维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/RFingAdam/meshwire) · 个人维护
 
 **让 MCP 客户端控制 Blender 的 MCP 服务器，含 225 个工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RFingAdam/meshwire 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-22"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-22 34 → 2026-12-21 36（+2）
+2026-11-23 34 → 2026-12-22 36（+2）
 
 
 ---

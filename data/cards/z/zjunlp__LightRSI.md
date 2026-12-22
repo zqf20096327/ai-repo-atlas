@@ -1,6 +1,6 @@
 # zjunlp/LightRSI
 
-⭐ 89 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zjunlp/LightRSI) · [官网](https://zjunlp.github.io/LightRSI/) · 组织维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zjunlp/LightRSI) · [官网](https://zjunlp.github.io/LightRSI/) · 组织维护 · 中文 README
 
 **长程 LLM agent 的递归自改进运行时框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/LightRSI 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 85 --> 90
-    line [86, 87, 88, 89, 89]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 85 --> 91
+    line [86, 87, 88, 89, 90]
 ```
 
-2026-11-22 86 → 2026-12-21 89（+3）
+2026-11-23 86 → 2026-12-22 90（+4）
 
 
 ---

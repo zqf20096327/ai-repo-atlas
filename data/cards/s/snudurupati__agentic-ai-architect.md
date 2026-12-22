@@ -1,6 +1,6 @@
 # snudurupati/agentic-ai-architect
 
-⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/snudurupati/agentic-ai-architect) · [官网](https://nudurupati.co/) · 个人维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/snudurupati/agentic-ai-architect) · [官网](https://nudurupati.co/) · 个人维护
 
 **数据工程师转型 AI 架构师的 8 周开源课程与代码**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "snudurupati/agentic-ai-architect 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

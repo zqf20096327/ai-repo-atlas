@@ -1,6 +1,6 @@
 # openai/openai-guardrails-js
 
-⭐ 121 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/openai/openai-guardrails-js) · [官网](https://guardrails.openai.com) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openai/openai-guardrails-js) · [官网](https://guardrails.openai.com) · 组织维护
 
 **给 OpenAI TS/JS 应用加可配置输入输出安全检查的库**
 
@@ -45,12 +45,12 @@ OpenAI 官方的 TypeScript/JavaScript Guardrails 库（Preview），包装 Open
 ```mermaid
 xychart-beta
     title "openai/openai-guardrails-js 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 114 --> 123
-    line [115, 116, 117, 119, 121, 122, 121, 121]
+    line [115, 116, 117, 119, 121, 122, 121, 122]
 ```
 
-2026-11-22 115 → 2026-12-21 121（+6）
+2026-11-23 115 → 2026-12-22 122（+7）
 
 
 ---

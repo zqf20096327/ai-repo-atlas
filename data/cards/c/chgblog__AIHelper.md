@@ -1,6 +1,6 @@
 # chgblog/AIHelper
 
-⭐ 38 · C# · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/chgblog/AIHelper) · 个人维护 · 中文 README
+⭐ 39 · C# · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/chgblog/AIHelper) · 个人维护 · 中文 README
 
 **Windows 桌面工具：把网页版大模型接入划词、热键与截图流程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chgblog/AIHelper 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 35 --> 39
-    line [36, 37, 38, 38]
+    title "chgblog/AIHelper 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-22 36 → 2026-12-21 38（+2）
+2026-11-23 37 → 2026-12-22 39（+2）
 
 
 ---

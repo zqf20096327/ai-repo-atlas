@@ -1,6 +1,6 @@
 # fox-in-the-box-ai/fox-in-the-box
 
-⭐ 92 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
+⭐ 92 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
 
 **自托管个人 AI 助手平台：一键安装本地运行的助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fox-in-the-box-ai/fox-in-the-box 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-07", "2026-12-22"]
     y-axis "stars" 87 --> 93
     line [88, 89, 90, 91, 92, 92]
 ```
 
-2026-11-22 88 → 2026-12-21 92（+4）
+2026-11-23 88 → 2026-12-22 92（+4）
 
 
 ---

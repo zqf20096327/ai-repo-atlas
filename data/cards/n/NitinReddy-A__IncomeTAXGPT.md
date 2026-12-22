@@ -1,6 +1,6 @@
 # NitinReddy-A/IncomeTAXGPT
 
-⭐ 12 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/NitinReddy-A/IncomeTAXGPT) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-10-04 · [GitHub](https://github.com/NitinReddy-A/IncomeTAXGPT) · 个人维护
 
 **面向印度所得税的本地 RAG 问答助手，带页级引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NitinReddy-A/IncomeTAXGPT 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ysenman/feishu-muse-bridge
 
-⭐ 31 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ysenman/feishu-muse-bridge) · 个人维护 · 中文 README
 
 **把飞书机器人接入 Muse：聊天读文件写文档管任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ysenman/feishu-muse-bridge 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 19 --> 32
-    line [20, 21, 25, 26, 29, 30, 31, 31]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 19 --> 33
+    line [20, 21, 25, 26, 29, 30, 31, 32]
 ```
 
-2026-12-09 20 → 2026-12-21 31（+11）
+2026-12-09 20 → 2026-12-22 32（+12）
 
 
 ---

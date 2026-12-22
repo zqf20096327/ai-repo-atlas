@@ -1,6 +1,6 @@
 # Yasine8710/orbit
 
-⭐ 275 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
+⭐ 284 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
 
 **Windows/Linux 桌面划词 AI 助手：选中文本即得改写/翻译等结果**
 
@@ -46,13 +46,13 @@ Rust 编写的桌面工具，用户在任意应用中选中文字后按快捷键
 
 ```mermaid
 xychart-beta
-    title "Yasine8710/orbit 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 251 --> 277
-    line [253, 263, 275]
+    title "Yasine8710/orbit 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 250 --> 287
+    line [253, 263, 275, 284]
 ```
 
-2026-12-19 253 → 2026-12-21 275（+22）
+2026-12-19 253 → 2026-12-22 284（+31）
 
 
 ---

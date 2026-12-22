@@ -1,6 +1,6 @@
 # joenayer/computer-use-mini
 
-⭐ 5 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/joenayer/computer-use-mini) · [官网](https://joenayer.github.io/computer-use-mini/) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/joenayer/computer-use-mini) · [官网](https://joenayer.github.io/computer-use-mini/) · 个人维护
 
 **通过一个 HTTPS MCP 链接让 AI 客户端操控本地电脑与已登录 Chrome**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joenayer/computer-use-mini 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-18 5 → 2026-12-21 5（+0）
+2026-12-18 5 → 2026-12-22 5（+0）
 
 
 ---

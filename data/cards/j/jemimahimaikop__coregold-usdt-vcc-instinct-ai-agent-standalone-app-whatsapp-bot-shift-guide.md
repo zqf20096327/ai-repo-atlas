@@ -1,6 +1,6 @@
 # jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide
 
-⭐ 57 · 推送 2026-12-14 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 64 · 推送 2026-12-14 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **CoreGold 虚拟卡在 AI 独立开发者出海场景中的注册充值使用指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jemimahimaikop/coregold-usdt-vcc-instinct-ai-agent-standalone-app-whatsapp-bot-shift-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 17 --> 60
-    line [20, 23, 50, 57, 57]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 16 --> 68
+    line [20, 23, 50, 57, 64]
 ```
 
-2026-12-16 20 → 2026-12-21 57（+37）
+2026-12-16 20 → 2026-12-22 64（+44）
 
 
 ---

@@ -44,13 +44,13 @@ Audio Imperia Chorus 的 Windows 10/11 参考页与发布说明：一个以 VST3
 
 ```mermaid
 xychart-beta
-    title "kenneth-bhatt/audio-imperia-chorus 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    title "kenneth-bhatt/audio-imperia-chorus 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 76 --> 427
-    line [105, 234, 365, 398]
+    line [105, 234, 365, 398, 398]
 ```
 
-2026-12-18 105 → 2026-12-21 398（+293）
+2026-12-18 105 → 2026-12-22 398（+293）
 
 
 ---

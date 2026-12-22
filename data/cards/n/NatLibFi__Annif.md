@@ -1,6 +1,6 @@
 # NatLibFi/Annif
 
-⭐ 283 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/NatLibFi/Annif) · [官网](https://annif.org) · 组织维护
+⭐ 283 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NatLibFi/Annif) · [官网](https://annif.org) · 组织维护
 
 **为图书馆、档案馆、博物馆自动生成主题标引的工具包**
 
@@ -45,12 +45,12 @@ Annif 是一个多算法自动主题标引工具包，最初基于 Finna.fi 发�
 ```mermaid
 xychart-beta
     title "NatLibFi/Annif 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
     y-axis "stars" 278 --> 284
     line [279, 280, 283, 283]
 ```
 
-2026-11-22 279 → 2026-12-21 283（+4）
+2026-11-23 279 → 2026-12-22 283（+4）
 
 
 ---

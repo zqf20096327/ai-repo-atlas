@@ -1,6 +1,6 @@
 # danielarum740-lab/coregold-usdt-vcc-apple-wallet-face-id-pay-guide
 
-⭐ 116 · 推送 2026-11-19 · [GitHub](https://github.com/danielarum740-lab/coregold-usdt-vcc-apple-wallet-face-id-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 117 · 推送 2026-11-19 · [GitHub](https://github.com/danielarum740-lab/coregold-usdt-vcc-apple-wallet-face-id-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **将 CoreGold USDT 虚拟卡添加至美区 Apple Wallet 的教程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "danielarum740-lab/coregold-usdt-vcc-apple-wallet-face-id-pay-guide 星数(近 16 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
     y-axis "stars" 11 --> 136
-    line [21, 41, 68, 83, 96, 109, 112, 114, 115, 121, 126, 124, 122, 117, 116, 116]
+    line [21, 41, 68, 83, 96, 109, 112, 114, 115, 121, 126, 124, 122, 117, 116, 117]
 ```
 
-2026-11-22 21 → 2026-12-21 116（+95）
+2026-11-23 21 → 2026-12-22 117（+96）
 
 
 ---

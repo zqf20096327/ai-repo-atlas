@@ -1,10 +1,10 @@
 # zjunlp/LLMAgentPapers
 
-⭐ 3,153 · 推送 2026-12-20 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护
+⭐ 3,153 · 推送 2026-12-21 · [GitHub](https://github.com/zjunlp/LLMAgentPapers) · 组织维护 · 中文 README
 
 **面向研究者的 LLM Agent 论文精选清单**
 
-由 zjunlp 维护的论文列表仓库，收录大语言模型 Agent 相关的必读论文，按 Overview、Agent（含 Personality、Memory、Planning 等小节）等主题分类组织，每条列出作者、arXiv 链接与时间。仓库同时链接了同团队维护的 Prompt4ReasoningPapers、KnowledgeEditingPapers 等其他论文清单，并在 News 中记录仓库创建与相关论文发布动态。内容为纯文献编目，不含可运行代码。
+由 zjunlp 维护的论文聚合仓库，按 Overview、Agent（Personality/Memory/Planning 等）等主题分类收录 LLM Agent 相关论文，每条含标题、作者、arXiv 链接与时间；以 News 区记录维护动态，并链接同系列的推理与知识编辑论文清单。仓库本身不含代码或可运行组件，MIT 许可，用途限于文献检索与追踪。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Overview / Agent / Memory / Planning 等主题分类组织论文
-- 每条论文附 arXiv 摘要链接与作者列表
-- 关联同团队的其他论文清单（推理、知识编辑）
+- 按主题分类组织 LLM Agent 论文条目，附 arXiv 链接
+- 覆盖 survey、personality、memory、planning 等子方向
+- 关联同系列 Prompt4ReasoningPapers 与 KnowledgeEditingPapers 清单
 
 ## 适用场景
 
-- 系统了解 LLM Agent 研究方向的主要文献
-- 做论文调研时按主题快速定位相关 survey 与方法论文
-- 跟踪 Agent 领域新增论文的更新动态
+- 进入 LLM Agent 方向前系统性查找必读论文
+- 按 memory/planning 等子主题检索相关文献
+- 跟踪该领域新收录的论文与综述
 
 ## 场景标签
 
@@ -38,19 +38,20 @@
 
 > L6: Must-read Papers on Large Language Model Agents.
 > L25: ## 🌄 Papers
+> L81: ### 🤖 Agent
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zjunlp/LLMAgentPapers 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-21"]
+    title "zjunlp/LLMAgentPapers 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3148 --> 3156
-    line [3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3154, 3153]
+    line [3150, 3149, 3150, 3151, 3153, 3152, 3153, 3155, 3154, 3153, 3153]
 ```
 
-2026-11-22 3,150 → 2026-12-21 3,153（+3）
+2026-11-23 3,150 → 2026-12-22 3,153（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `37168925429c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0281e61baf68` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # skylight0331/RisuPost
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
+⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
 
 **PC와 폰에서 대화를 이어 가는 AI 채팅·롤플레이 앱**
 
@@ -41,6 +41,18 @@ RisuAI에서 갈라진 PocketRisu v1.17.0의 비공식 포크로, Tauri/Svelte/R
 > L3:  PC와 폰을 오가는 AI 채팅·롤플레이
 > L73: 2. **모델을 연결합니다.** 설정의 **모델 프리셋**에서 제공자와 모델을 고르고 필요한 API 키를 등록합니다. 채팅을 연 뒤 **채팅 패널 → 이 채팅 → 모델 바인딩**에서 주 모델을 고릅니다. 요
 > L207: RisuPost는 RisuAI에서 출발한 PocketRisu v1.17.0의 **비공식 포크**입니다. 두 프로젝트를 만든 분들께 감사합니다. RisuPost는 독립적으로 운영하며 두 프로젝트의 지원이나 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skylight0331/RisuPost 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-21 3 → 2026-12-22 5（+2）
 
 
 ---

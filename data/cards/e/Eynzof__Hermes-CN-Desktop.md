@@ -1,10 +1,10 @@
 # Eynzof/Hermes-CN-Desktop
 
-⭐ 1,843 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
+⭐ 1,846 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
 
-**Hermes Agent 中文社区桌面客户端，Windows/macOS 一键安装使用**
+**Hermes Agent 中文社区的 Windows/macOS 桌面客户端**
 
-Hermes Agent 中文社区推出的桌面端外壳，基于 Tauri v2、Rust、React 与 TypeScript 构建，内含社区修改版 Hermes-CN-Core 内核。桌面端负责 Dashboard 之外的原生窗口、本地进程管理、文件对话框、托管内核的安装/更新/签名校验/健康检查/回滚，以及生产模式下的 REST 代理与 WS 中继。提供安装包下载，安装后配置 API Key 或本地模型端点即可使用；内核源码位于独立仓库 Hermes-CN-Core。
+基于 Tauri v2、Rust、React 与 TypeScript 构建的桌面端外壳，内含中文社区修改版 Hermes Agent 内核（Hermes-CN-Core）。提供一键安装包（Windows x64 安装器、macOS 双架构 DMG），安装后配置 API Key 或本地模型端点即可使用；支持安装/更新/签名校验/回滚本地内核、聊天流式输出、附件、MCP 工具、Skills、Memory、定时任务、飞书接入、用量统计与运行时诊断。开发需 Rust、Node.js 20+、pnpm 9+。非商业使用采用 PolyForm NC 1.0.0，商业使用需单独授权。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Hermes Agent 中文社区推出的桌面端外壳，基于 Tauri v2、Rust、Rea
 
 ## 能力要点
 
-- 内置独立内核：支持安装、更新、签名校验、健康检查与回滚
-- 覆盖聊天、流式输出、附件、MCP 工具、Skills、Memory、定时任务等 Agent UI
-- 支持 Ollama、vLLM、LM Studio、llama.cpp 等本地部署方案接入与飞书平台配置
-- 提供 YOLO 模式开关，开启需二次确认以自动批准危险命令
+- 内置独立内核的安装、更新、签名校验、健康检查与回滚
+- 面向 Agent 的 UI：聊天、流式输出、附件、MCP 工具、Skills、Memory、定时任务
+- 覆盖云端模型服务商及 Ollama、vLLM、LM Studio、llama.cpp 本地部署方案，并提供飞书接入配置
+- Tauri 使用系统 WebView，安装包不打包 Chromium；YOLO 模式开关需二次确认
 
 ## 适用场景
 
-- 下载安装包后在 Windows/macOS 上本地运行 Hermes Agent
-- 配置本地模型端点或 API Key 进行对话与任务处理
-- 通过飞书接入将 Agent 工作流接入团队平台
-- 管理本地 Agent 内核的版本更新与回滚
+- 下载安装包后在 Windows/macOS 上本地运行 Hermes Agent 并对话
+- 通过界面管理本地模型服务商配置与内核版本
+- 将 Agent 对话与任务接入飞书平台
 
 ## 场景标签
 
@@ -47,13 +46,13 @@ Hermes Agent 中文社区推出的桌面端外壳，基于 Tauri v2、Rust、Rea
 ```mermaid
 xychart-beta
     title "Eynzof/Hermes-CN-Desktop 星数(近 19 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 1832 --> 1972
-    line [1944, 1945, 1944, 1946, 1947, 1946, 1948, 1952, 1953, 1954, 1957, 1958, 1960, 1961, 1884, 1887, 1888, 1843, 1843]
+    line [1944, 1945, 1944, 1946, 1947, 1946, 1948, 1952, 1953, 1954, 1957, 1958, 1960, 1961, 1884, 1887, 1888, 1843, 1846]
 ```
 
-2026-11-22 1,944 → 2026-12-21 1,843（-101）
+2026-11-23 1,944 → 2026-12-22 1,846（-98）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `163b84892c7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `51c6e85cc5e9` · [字段定义](../../DATASET.md)*

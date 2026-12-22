@@ -1,6 +1,6 @@
 # rolandbrake/pilang
 
-⭐ 24 · C · MIT · 推送 2026-12-11 · [GitHub](https://github.com/rolandbrake/pilang) · [官网](https://pi-lang.netlify.app/) · 个人维护
+⭐ 24 · C · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rolandbrake/pilang) · [官网](https://pi-lang.netlify.app/) · 个人维护
 
 **面向数值实验与可视化的轻量 C 实现脚本语言**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rolandbrake/pilang 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    title "rolandbrake/pilang 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhgqcn/awesome-NILM-with-code
 
-⭐ 149 · CC-BY-4.0 · 推送 2026-09-15 · [GitHub](https://github.com/zhgqcn/awesome-NILM-with-code) · 个人维护
+⭐ 148 · CC-BY-4.0 · 推送 2026-09-15 · [GitHub](https://github.com/zhgqcn/awesome-NILM-with-code) · 个人维护
 
 **NILM 论文与代码策展清单：能源分解研究一站式索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zhgqcn/awesome-NILM-with-code 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 148 --> 152
-    line [150, 151, 149, 149]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 147 --> 152
+    line [150, 151, 149, 148]
 ```
 
-2026-11-22 150 → 2026-12-21 149（-1）
+2026-11-23 150 → 2026-12-22 148（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vaddisrinivas/gtabs
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vaddisrinivas/gtabs) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/vaddisrinivas/gtabs) · 个人维护
 
 **用任意 LLM 自动分组的 Chrome 标签页管理扩展**
 
@@ -46,12 +46,12 @@ Chrome 扩展，调用用户配置的 LLM 将窗口内标签页按主题归入�
 ```mermaid
 xychart-beta
     title "vaddisrinivas/gtabs 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-22 18 → 2026-12-21 19（+1）
+2026-11-23 18 → 2026-12-22 20（+2）
 
 
 ---

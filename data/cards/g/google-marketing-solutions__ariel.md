@@ -46,12 +46,12 @@ Google gTech 出品的视频语音翻译重配音工具：通过 Web 界面上�
 ```mermaid
 xychart-beta
     title "google-marketing-solutions/ariel 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-22 66 → 2026-12-21 66（+0）
+2026-11-23 66 → 2026-12-22 66（+0）
 
 
 ---

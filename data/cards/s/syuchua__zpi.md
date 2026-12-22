@@ -1,6 +1,6 @@
 # syuchua/zpi
 
-⭐ 19 · Zig · MIT · 推送 2026-12-20 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpi.yuchu.me) · 个人维护
+⭐ 21 · Zig · MIT · 推送 2026-12-21 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpi.yuchu.me) · 个人维护
 
 **Zig 编写的终端编码 agent，供开发者以 CLI 完成编码任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "syuchua/zpi 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 8 --> 20
-    line [9, 13, 16, 19]
+    title "syuchua/zpi 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 8 --> 22
+    line [9, 13, 16, 19, 21]
 ```
 
-2026-12-18 9 → 2026-12-21 19（+10）
+2026-12-18 9 → 2026-12-22 21（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide
 
-⭐ 84 · 推送 2026-12-07 · [GitHub](https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 90 · 推送 2026-12-07 · [GitHub](https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **USDT 兑换 Visa/万事达虚拟卡的使用教程与产品介绍**
 
@@ -45,12 +45,12 @@ CoreGold 平台的使用指南文档：介绍将 USDT（TRON/TRC20）充值入�
 ```mermaid
 xychart-beta
     title "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 4 --> 91
-    line [11, 33, 50, 71, 79, 83, 82, 84, 84]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 4 --> 97
+    line [11, 33, 50, 71, 79, 83, 82, 84, 90]
 ```
 
-2026-12-09 11 → 2026-12-21 84（+73）
+2026-12-09 11 → 2026-12-22 90（+79）
 
 
 ---

@@ -1,6 +1,6 @@
 # RoboticWorx/PolyCast5
 
-⭐ 24 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 个人维护
+⭐ 25 · C · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/RoboticWorx/PolyCast5) · [官网](https://www.polycast5.com) · 个人维护
 
 **ESP32 多功能无线遥控器固件，控制红外/蓝牙/LoRa 设备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RoboticWorx/PolyCast5 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 25（+1）
 
 
 ---

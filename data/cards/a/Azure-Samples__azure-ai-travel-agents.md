@@ -1,6 +1,6 @@
 # Azure-Samples/azure-ai-travel-agents
 
-⭐ 485 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Azure-Samples/azure-ai-travel-agents) · [官网](https://azure-samples.github.io/azure-ai-travel-agents/) · 组织维护
+⭐ 485 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Azure-Samples/azure-ai-travel-agents) · [官网](https://azure-samples.github.io/azure-ai-travel-agents/) · 组织维护
 
 **旅行社 AI 多智能体参考应用：MCP 工具编排与本地免费预览**
 
@@ -44,13 +44,13 @@ Azure-Samples 出品的模块化企业参考应用：用 LangChain.js、LlamaInd
 
 ```mermaid
 xychart-beta
-    title "Azure-Samples/azure-ai-travel-agents 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 482 --> 487
-    line [483, 484, 485, 486, 485, 484, 485, 485]
+    title "Azure-Samples/azure-ai-travel-agents 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 483 --> 487
+    line [484, 485, 486, 485, 484, 485, 485]
 ```
 
-2026-11-22 483 → 2026-12-21 485（+2）
+2026-11-23 484 → 2026-12-22 485（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems
 
-⭐ 246 · 推送 2026-07-23 · [GitHub](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems) · [官网](https://arxiv.org/abs/2505.00753) · 组织维护 · 中文 README
+⭐ 247 · 推送 2026-07-23 · [GitHub](https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems) · [官网](https://arxiv.org/abs/2505.00753) · 组织维护 · 中文 README
 
 **LLM 人机协作与交互系统研究综述配套的论文资源清单**
 
@@ -46,12 +46,12 @@ ACL 2026 综述论文 'LLM-Based Human-Agent Collaboration and Interaction Syste
 ```mermaid
 xychart-beta
     title "HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 241 --> 247
-    line [242, 243, 244, 245, 246, 246]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 241 --> 248
+    line [242, 243, 244, 245, 246, 247]
 ```
 
-2026-11-22 242 → 2026-12-21 246（+4）
+2026-11-23 242 → 2026-12-22 247（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # devotuoma/Mall-Customers-Segmentation
 
-⭐ 14 · Jupyter Notebook · 推送 2026-12-02 · [GitHub](https://github.com/devotuoma/Mall-Customers-Segmentation) · 个人维护
+⭐ 14 · Jupyter Notebook · 推送 2026-12-20 · [GitHub](https://github.com/devotuoma/Mall-Customers-Segmentation) · 个人维护
 
 **K-means 客户分群教学项目：对商场客户数据聚类**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "devotuoma/Mall-Customers-Segmentation 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

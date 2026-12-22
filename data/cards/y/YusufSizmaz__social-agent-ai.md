@@ -1,6 +1,6 @@
 # YusufSizmaz/social-agent-ai
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/YusufSizmaz/social-agent-ai) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/YusufSizmaz/social-agent-ai) · 个人维护
 
 **自托管 AI 社媒自动化平台：Gemini 生成内容并多平台发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YusufSizmaz/social-agent-ai 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

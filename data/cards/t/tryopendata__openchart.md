@@ -1,6 +1,6 @@
 # tryopendata/openchart
 
-⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
+⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
 
 **从 JSON spec 生成出版级图表的无头引擎，支持多框架渲染**
 
@@ -39,6 +39,18 @@
 
 > L11: Because a chart is a JSON document, OpenChart works well as a render target for AI agents: the model writes the spe
 > L134: If you use Claude Code, the OpenChart skill gives Claude knowledge of the spec grammar, encoding rules, and design
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tryopendata/openchart 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
+```
+
+2026-12-21 68 → 2026-12-22 68（+0）
 
 
 ---

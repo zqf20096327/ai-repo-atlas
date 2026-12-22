@@ -1,6 +1,6 @@
 # DeepTrackAI/DeepLearningCrashCourse
 
-⭐ 210 · Jupyter Notebook · 推送 2026-09-22 · [GitHub](https://github.com/DeepTrackAI/DeepLearningCrashCourse) · [官网](https://nostarch.com/deep-learning-crash-course) · 组织维护
+⭐ 212 · Jupyter Notebook · 推送 2026-09-22 · [GitHub](https://github.com/DeepTrackAI/DeepLearningCrashCourse) · [官网](https://nostarch.com/deep-learning-crash-course) · 组织维护
 
 **深度学习教材《Deep Learning Crash Course》配套代码仓库**
 
@@ -45,12 +45,12 @@ No Starch Press 2026 年出版的深度学习入门书籍配套仓库，作者�
 ```mermaid
 xychart-beta
     title "DeepTrackAI/DeepLearningCrashCourse 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 208 --> 211
-    line [209, 210, 209, 210, 210]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 208 --> 213
+    line [209, 210, 209, 210, 212]
 ```
 
-2026-11-22 209 → 2026-12-21 210（+1）
+2026-11-23 209 → 2026-12-22 212（+3）
 
 
 ---

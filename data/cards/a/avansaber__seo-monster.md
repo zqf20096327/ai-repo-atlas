@@ -1,6 +1,6 @@
 # avansaber/seo-monster
 
-⭐ 485 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/avansaber/seo-monster) · [官网](https://seomonster.avansaber.com/) · 个人维护
+⭐ 486 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/avansaber/seo-monster) · [官网](https://seomonster.avansaber.com/) · 个人维护
 
 **本地运行的 SEO MCP 服务器：让 AI 助手直接操作 GSC/GA4/PageSpeed 数据**
 
@@ -46,12 +46,12 @@ SEOMonster 是一个以用户自身凭证驱动的本地 stdio MCP 服务器，�
 ```mermaid
 xychart-beta
     title "avansaber/seo-monster 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 479 --> 487
-    line [480, 481, 480, 481, 483, 484, 485, 486, 485, 485]
+    line [480, 481, 480, 481, 483, 484, 485, 486, 485, 486]
 ```
 
-2026-11-22 480 → 2026-12-21 485（+5）
+2026-11-23 480 → 2026-12-22 486（+6）
 
 
 ---

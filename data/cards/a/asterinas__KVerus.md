@@ -1,6 +1,6 @@
 # asterinas/KVerus
 
-⭐ 34 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/asterinas/KVerus) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/asterinas/KVerus) · 组织维护
 
 **将 Rust 代码迁移并形式化验证为 Verus 的 agent 技能工作流**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "asterinas/KVerus 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 33, 34, 34]
+    title "asterinas/KVerus 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 29 --> 37
+    line [30, 31, 32, 33, 34, 36]
 ```
 
-2026-11-22 29 → 2026-12-21 34（+5）
+2026-11-23 30 → 2026-12-22 36（+6）
 
 
 ---

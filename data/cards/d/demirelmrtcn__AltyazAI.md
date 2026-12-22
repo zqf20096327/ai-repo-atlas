@@ -1,6 +1,6 @@
 # demirelmrtcn/AltyazAI
 
-⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
 
 **给英文视频生成土耳其语字幕的本地桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "demirelmrtcn/AltyazAI 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-20 4 → 2026-12-21 4（+0）
+2026-12-20 4 → 2026-12-22 4（+0）
 
 
 ---

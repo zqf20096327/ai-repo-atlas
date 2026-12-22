@@ -1,6 +1,6 @@
 # whtsky/copilot2api
 
-⭐ 40 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whtsky/copilot2api) · 个人维护
+⭐ 41 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whtsky/copilot2api) · 个人维护
 
 **把 GitHub Copilot 转成 OpenAI/Anthropic 等兼容 API 的本地代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "whtsky/copilot2api 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 37 --> 41
-    line [38, 39, 40, 40]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41]
 ```
 
-2026-11-22 38 → 2026-12-21 40（+2）
+2026-11-23 38 → 2026-12-22 41（+3）
 
 
 ---

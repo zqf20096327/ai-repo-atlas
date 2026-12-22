@@ -1,6 +1,6 @@
 # caelangleason-spec/Privacy-Preserving-Control-Plane
 
-⭐ 9 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caelangleason-spec/Privacy-Preserving-Control-Plane) · 个人维护
+⭐ 33 · Java · MIT · 推送 2026-12-15 · [GitHub](https://github.com/caelangleason-spec/Privacy-Preserving-Control-Plane) · 个人维护
 
 **Java 库：云原生 ML 流水线的闭环控制面（预测扩缩/脱敏/发布治理/漂移检测）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "caelangleason-spec/Privacy-Preserving-Control-Plane 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-17", "2026-12-22"]
+    y-axis "stars" 7 --> 35
+    line [9, 33]
 ```
 
-2026-12-17 9 → 2026-12-21 9（+0）
+2026-12-17 9 → 2026-12-22 33（+24）
 
 
 ---

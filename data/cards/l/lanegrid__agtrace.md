@@ -1,6 +1,6 @@
 # lanegrid/agtrace
 
-⭐ 64 · Rust · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/lanegrid/agtrace) · 个人维护
+⭐ 65 · Rust · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/lanegrid/agtrace) · 个人维护
 
 **AI 编码 agent 的可观测性工具：实时查看 agent 行为与上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lanegrid/agtrace 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-11-22 64 → 2026-12-21 64（+0）
+2026-11-23 64 → 2026-12-22 65（+1）
 
 
 ---

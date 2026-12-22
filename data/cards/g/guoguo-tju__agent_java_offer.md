@@ -1,6 +1,6 @@
 # guoguo-tju/agent_java_offer
 
-⭐ 809 · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/guoguo-tju/agent_java_offer) · 个人维护 · 中文 README
+⭐ 811 · NOASSERTION · 推送 2026-04-23 · [GitHub](https://github.com/guoguo-tju/agent_java_offer) · 个人维护 · 中文 README
 
 **后端转 AI Agent 方向的面试结构化复习资料库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "guoguo-tju/agent_java_offer 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 805 --> 810
-    line [807, 808, 809, 808, 806, 807, 806, 808, 809, 809]
+    title "guoguo-tju/agent_java_offer 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 805 --> 812
+    line [808, 809, 808, 806, 807, 806, 808, 809, 811]
 ```
 
-2026-11-22 807 → 2026-12-21 809（+2）
+2026-11-23 808 → 2026-12-22 811（+3）
 
 
 ---

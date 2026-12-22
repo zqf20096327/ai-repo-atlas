@@ -1,6 +1,6 @@
 # Babelea/Babelea
 
-⭐ 10 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Babelea/Babelea) · [官网](https://crates.io/crates/babelea) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Babelea/Babelea) · [官网](https://crates.io/crates/babelea) · 个人维护
 
 **面向 LLM agent 的确定性检索知识层（RAG）**
 
@@ -46,12 +46,12 @@ Babelea 是以 Rust 编写的知识检索系统，自称面向 LLM agent 的下�
 ```mermaid
 xychart-beta
     title "Babelea/Babelea 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 5 --> 11
     line [6, 8, 9, 10, 10]
 ```
 
-2026-12-17 6 → 2026-12-21 10（+4）
+2026-12-17 6 → 2026-12-22 10（+4）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: 在 RTX 5060 Laptop（8 GB 显存、16 GB 内存）上用 ComfyUI 运行量化版 MiniMax H3。仓库保留了 Windows 实验记录、5 个权重文件的固定版本和校验值、启动脚本及两种工作流。模型需另行下
 > L25: 社区 150GB 整合包最低要求 **12GB 显存**，8GB 卡不可用。本方案走官方 ComfyUI（v0.30+ 内置 H3 支持）+ 社区量化权重，记录的是本机跑通的组合。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Danshiduzhi/minimax-h3-8g-deploy 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-21 16 → 2026-12-22 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `42f69719ca24` · [字段定义](../../DATASET.md)*

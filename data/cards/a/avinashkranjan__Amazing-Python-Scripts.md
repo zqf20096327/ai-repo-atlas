@@ -1,6 +1,6 @@
 # avinashkranjan/Amazing-Python-Scripts
 
-⭐ 3,743 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/avinashkranjan/Amazing-Python-Scripts) · [官网](https://amazing-python-scripts.avinashranjan.com) · 个人维护
+⭐ 3,744 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/avinashkranjan/Amazing-Python-Scripts) · [官网](https://amazing-python-scripts.avinashranjan.com) · 个人维护
 
 **给 Python 学习者与开发者提供 700+ 分类脚本合集及菜单运行器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "avinashkranjan/Amazing-Python-Scripts 星数(近 17 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3725 --> 3744
-    line [3726, 3728, 3730, 3731, 3732, 3734, 3735, 3734, 3735, 3737, 3738, 3739, 3740, 3743, 3742, 3743, 3743]
+    title "avinashkranjan/Amazing-Python-Scripts 星数(近 16 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 3727 --> 3745
+    line [3728, 3730, 3731, 3732, 3734, 3735, 3734, 3735, 3737, 3738, 3739, 3740, 3743, 3742, 3743, 3744]
 ```
 
-2026-11-22 3,726 → 2026-12-21 3,743（+17）
+2026-11-23 3,728 → 2026-12-22 3,744（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hearmeman24/ComfyUI-LoRAPlotNode
 
-⭐ 43 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Hearmeman24/ComfyUI-LoRAPlotNode) · 个人维护
+⭐ 44 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Hearmeman24/ComfyUI-LoRAPlotNode) · 个人维护
 
 **ComfyUI 节点：批量测试 LoRA 不同强度并生成对比图**
 
@@ -39,6 +39,18 @@
 
 > L3: A custom ComfyUI node for testing multiple LoRA models across different strength values. Automatically generates mod
 > L7: - Test multiple LoRAs with different strength values in a single workflow
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/ComfyUI-LoRAPlotNode 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
+```
+
+2026-12-21 43 → 2026-12-22 44（+1）
 
 
 ---

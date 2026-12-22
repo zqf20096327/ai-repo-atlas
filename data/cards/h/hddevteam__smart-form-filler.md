@@ -1,6 +1,6 @@
 # hddevteam/smart-form-filler
 
-⭐ 47 · JavaScript · ISC · 推送 2026-12-16 · [GitHub](https://github.com/hddevteam/smart-form-filler) · [官网](https://hddevteam.github.io/smart-form-filler/) · 组织维护 · 中文 README
+⭐ 47 · JavaScript · ISC · 推送 2026-12-21 · [GitHub](https://github.com/hddevteam/smart-form-filler) · [官网](https://hddevteam.github.io/smart-form-filler/) · 组织维护 · 中文 README
 
 **浏览器扩展：用 AI 抽取网页数据并自动填写表单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hddevteam/smart-form-filler 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-22 47 → 2026-12-21 47（+0）
+2026-11-23 47 → 2026-12-22 47（+0）
 
 
 ---

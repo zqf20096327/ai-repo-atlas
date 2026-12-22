@@ -1,6 +1,6 @@
 # Abolfazlrwm/stacksmith
 
-⭐ 6 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Abolfazlrwm/stacksmith) · [官网](https://stacksmith-demo.vercel.app) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Abolfazlrwm/stacksmith) · [官网](https://stacksmith-demo.vercel.app) · 个人维护
 
 **docubot 文档问答平台的一体化自托管部署套件**
 
@@ -46,12 +46,12 @@ StackSmith 是 docubot（自托管文档聊天平台）的生产部署套件：�
 ```mermaid
 xychart-beta
     title "Abolfazlrwm/stacksmith 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-10 6 → 2026-12-21 6（+0）
+2026-12-10 6 → 2026-12-22 6（+0）
 
 
 ---

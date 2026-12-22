@@ -1,6 +1,6 @@
 # feng-liu-1994/workbuddy-finance-workbench
 
-⭐ 28 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/feng-liu-1994/workbuddy-finance-workbench) · [官网](https://github.com/feng-liu-1994/workbuddy-finance-workbench/releases/latest) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/feng-liu-1994/workbuddy-finance-workbench) · [官网](https://github.com/feng-liu-1994/workbuddy-finance-workbench/releases/latest) · 个人维护 · 中文 README
 
 **面向财务人员的可视化财务工作台：20 模块、25 个 AI 工作流与异常闭环**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "feng-liu-1994/workbuddy-finance-workbench 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 17 --> 29
-    line [18, 19, 20, 22, 23, 24, 26, 27, 28, 28]
+    title "feng-liu-1994/workbuddy-finance-workbench 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 18 --> 30
+    line [19, 20, 22, 23, 24, 26, 27, 28, 29]
 ```
 
-2026-11-22 18 → 2026-12-21 28（+10）
+2026-11-23 19 → 2026-12-22 29（+10）
 
 
 ---

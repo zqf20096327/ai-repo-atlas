@@ -1,6 +1,6 @@
 # prateekjaindev/90DaysOfInference
 
-⭐ 8 · Astro · MIT · 推送 2026-12-19 · [GitHub](https://github.com/prateekjaindev/90DaysOfInference) · [官网](https://90daysofinference.com) · 个人维护
+⭐ 9 · Astro · MIT · 推送 2026-12-19 · [GitHub](https://github.com/prateekjaindev/90DaysOfInference) · [官网](https://90daysofinference.com) · 个人维护
 
 **面向 DevOps/SRE 的 90 天 LLM 推理生产化学习项目**
 
@@ -39,6 +39,18 @@
 
 > L3: A public learning journey and free resource set on serving LLMs in production, for DevOps, platform, and SRE enginee
 > L15: - Typed content collection (`days`) for upcoming daily entries
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prateekjaindev/90DaysOfInference 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-21 8 → 2026-12-22 9（+1）
 
 
 ---

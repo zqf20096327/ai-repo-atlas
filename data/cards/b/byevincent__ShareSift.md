@@ -1,6 +1,6 @@
 # byevincent/ShareSift
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/byevincent/ShareSift) · [官网](https://vincent03dinh.wordpress.com/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/byevincent/ShareSift) · [官网](https://vincent03dinh.wordpress.com/) · 个人维护
 
 **红队/渗透测试人员用：按含凭据概率对 SMB 共享文件排序的两阶段分类工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "byevincent/ShareSift 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

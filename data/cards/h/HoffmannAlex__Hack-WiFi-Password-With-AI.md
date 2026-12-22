@@ -45,13 +45,13 @@ Python 编写的 WiFi 密码破解工具，流程为捕获 WPA 四次握手（�
 
 ```mermaid
 xychart-beta
-    title "HoffmannAlex/Hack-WiFi-Password-With-AI 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-19", "2026-12-21"]
+    title "HoffmannAlex/Hack-WiFi-Password-With-AI 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 14（+3）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

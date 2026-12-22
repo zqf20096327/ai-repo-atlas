@@ -1,6 +1,6 @@
 # alphanome-ai/sec-parser
 
-⭐ 301 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/alphanome-ai/sec-parser) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **SEC EDGAR 财报 HTML 解析库：产出语义元素树**
 
@@ -11,7 +11,7 @@ Python 库 sec-parser，将 SEC EDGAR 的 10-Q、10-K 等 HTML 财报文档解�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

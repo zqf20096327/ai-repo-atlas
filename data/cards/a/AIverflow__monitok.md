@@ -42,6 +42,18 @@ Monitok 由本地 mitmproxy 代理捕获应用发出的 LLM API 调用，仅记�
 > L9: - **Capture:** a local mitmproxy logs every LLM API call. It keeps per-call metadata only (time, host, path, app, mo
 > L43: - Linux with systemd, `sudo` and Python 3.12+. Tested on Ubuntu 24.04.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AIverflow/monitok 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `19c462c79113` · [字段定义](../../DATASET.md)*

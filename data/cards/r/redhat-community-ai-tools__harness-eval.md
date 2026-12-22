@@ -46,12 +46,12 @@ harness-eval 读取引导 AI 编码代理的文件（CLAUDE.md、AGENTS.md、ski
 ```mermaid
 xychart-beta
     title "redhat-community-ai-tools/harness-eval 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-22"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-22 36 → 2026-12-21 38（+2）
+2026-11-23 36 → 2026-12-22 38（+2）
 
 
 ---

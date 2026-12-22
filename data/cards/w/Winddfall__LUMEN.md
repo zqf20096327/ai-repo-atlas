@@ -1,6 +1,6 @@
 # Winddfall/LUMEN
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Winddfall/LUMEN) · 个人维护 · 中文 README
+⭐ 5 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Winddfall/LUMEN) · 个人维护 · 中文 README
 
 **电脑端扫描手机端侧大模型并施加可回滚后台限制的审计工具**
 
@@ -40,6 +40,18 @@
 > L19: **手机端侧大模型本地审计工具。**
 > L22: LUMEN 运行在电脑端，默认通过普通 `adb` 扫描已连接的 Android 手机，把可见范围内的模型文件、推理引擎和配置线索整理成可复核的报告；针对有线索的应用，可按需生成并应用可回滚的后台限制。同时提供越狱 iOS 后端（
 > L30: - **无拉包静态扫描**：直接检索设备上的 APK / split APK 与可访问外部存储，不把大体积模型权重拉回电脑，Android 端无需 root。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Winddfall/LUMEN 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-21 3 → 2026-12-22 5（+2）
 
 
 ---

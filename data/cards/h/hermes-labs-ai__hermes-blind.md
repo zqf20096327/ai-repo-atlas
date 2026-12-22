@@ -1,6 +1,6 @@
 # hermes-labs-ai/hermes-blind
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/hermes-labs-ai/hermes-blind) · [官网](https://hermes-labs.ai/hermes-blind) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hermes-labs-ai/hermes-blind) · [官网](https://hermes-labs.ai/hermes-blind) · 组织维护
 
 **从长编码 agent 会话首轮恢复原始目标的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hermes-labs-ai/hermes-blind 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

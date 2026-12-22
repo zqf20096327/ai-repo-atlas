@@ -1,6 +1,6 @@
 # yakupzengin/fitness-trainer-pose-estimation
 
-⭐ 120 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yakupzengin/fitness-trainer-pose-estimation) · 个人维护
+⭐ 121 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yakupzengin/fitness-trainer-pose-estimation) · 个人维护
 
 **健身者的实时姿态估计锻炼计数与动作纠错 Web 应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yakupzengin/fitness-trainer-pose-estimation 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 112 --> 121
-    line [113, 114, 115, 116, 115, 116, 115, 116, 118, 119, 120, 120]
+    title "yakupzengin/fitness-trainer-pose-estimation 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 113 --> 122
+    line [114, 115, 116, 115, 116, 115, 116, 118, 119, 120, 121]
 ```
 
-2026-11-22 113 → 2026-12-21 120（+7）
+2026-11-23 114 → 2026-12-22 121（+7）
 
 
 ---

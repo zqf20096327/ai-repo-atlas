@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "djnightmare9909/Dungeon-master-OS-WFGY 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "djnightmare9909/Dungeon-master-OS-WFGY 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 20 --> 23
-    line [22, 21]
+    line [22, 21, 21]
 ```
 
-2026-11-22 22 → 2026-12-21 21（-1）
+2026-11-23 22 → 2026-12-22 21（-1）
 
 
 ---

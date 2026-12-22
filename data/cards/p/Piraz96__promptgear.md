@@ -1,6 +1,6 @@
 # Piraz96/promptgear
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Piraz96/promptgear) · [官网](https://andreapirazzini.it) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Piraz96/promptgear) · [官网](https://andreapirazzini.it) · 个人维护
 
 **Claude 桌面应用插件：按每条消息自动选择模型与档位以省费用**
 
@@ -39,6 +39,18 @@
 
 > L8: **Save tokens without thinking about it.** Promptgear is an automatic gearbox for Claude. You write. It reads the re
 > L36: Open a new chat in the **Code** tab of the Claude desktop app. That's it.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Piraz96/promptgear 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

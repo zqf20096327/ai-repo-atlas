@@ -1,6 +1,6 @@
 # Caistro-Labs/poros
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Caistro-Labs/poros) · [官网](https://caistrolabs.com) · 组织维护
 
 **流式 LoRA 微调引擎：显存放不下的模型也能训**
 
@@ -46,12 +46,12 @@ Poros 将 4-bit 量化冻结基座留在系统内存（或 SSD），按块把层
 ```mermaid
 xychart-beta
     title "Caistro-Labs/poros 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 4 --> 33
     line [6, 15, 23, 25, 30, 31, 31]
 ```
 
-2026-11-26 6 → 2026-12-21 31（+25）
+2026-11-26 6 → 2026-12-22 31（+25）
 
 
 ---

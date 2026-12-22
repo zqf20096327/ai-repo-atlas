@@ -1,6 +1,6 @@
 # bloodarea/static-to-25d-wallpaper
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bloodarea/static-to-25d-wallpaper) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/bloodarea/static-to-25d-wallpaper) · 个人维护 · 中文 README
 
 **将静态二次元插画转为 60fps 无缝循环 2.5D 动态壁纸 MP4 的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bloodarea/static-to-25d-wallpaper 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-21 3（+0）
+2026-12-09 3 → 2026-12-22 4（+1）
 
 
 ---

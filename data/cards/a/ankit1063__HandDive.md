@@ -1,6 +1,6 @@
 # ankit1063/HandDive
 
-⭐ 4 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
 
 **手势+语音全本地方案：用摄像头手势和本地模型操控 Windows 电脑**
 
@@ -40,6 +40,18 @@
 > L7: A native Rust desktop app that lets you drive Windows with easy hand gestures from your webcam, finger
 > L11: - LFM3-Omni-2B is the **ears and eyes**: it hears a command in
 > L88: architecture, so llama.cpp on CUDA stays the runtime.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ankit1063/HandDive 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

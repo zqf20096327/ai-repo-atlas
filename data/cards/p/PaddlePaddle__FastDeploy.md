@@ -1,6 +1,6 @@
 # PaddlePaddle/FastDeploy
 
-⭐ 3,729 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/PaddlePaddle/FastDeploy) · [官网](https://paddlepaddle.github.io/FastDeploy/) · 组织维护 · 中文 README
+⭐ 3,730 · Python · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/PaddlePaddle/FastDeploy) · [官网](https://paddlepaddle.github.io/FastDeploy/) · 组织维护 · 中文 README
 
 **基于飞桨的 LLM/VLM 高性能推理与部署工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PaddlePaddle/FastDeploy 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 3721 --> 3730
-    line [3722, 3723, 3724, 3725, 3726, 3729, 3728, 3727, 3726, 3727, 3729, 3729]
+    title "PaddlePaddle/FastDeploy 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 3722 --> 3731
+    line [3723, 3724, 3725, 3726, 3729, 3728, 3727, 3726, 3727, 3729, 3730]
 ```
 
-2026-11-22 3,722 → 2026-12-21 3,729（+7）
+2026-11-23 3,723 → 2026-12-22 3,730（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # pacphi/agentic-kit
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pacphi/agentic-kit) · 个人维护
+⭐ 61 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pacphi/agentic-kit) · 个人维护
 
 **一条命令安装、修复并验证 ruflo/agentic-qe 的多主机 agent 工具箱**
 
@@ -45,13 +45,13 @@ npm 包形式的 agent CLI 安装与维护工具箱：一条 ak setup 命令全�
 
 ```mermaid
 xychart-beta
-    title "pacphi/agentic-kit 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-21"]
+    title "pacphi/agentic-kit 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
     y-axis "stars" 59 --> 62
-    line [61, 60, 61, 61]
+    line [60, 61, 61]
 ```
 
-2026-11-22 61 → 2026-12-21 61（+0）
+2026-11-23 60 → 2026-12-22 61（+1）
 
 
 ---

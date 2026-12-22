@@ -1,6 +1,6 @@
 # EvilFreelancer/secas
 
-⭐ 15 · Makefile · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/EvilFreelancer/secas) · 个人维护
+⭐ 16 · Makefile · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/EvilFreelancer/secas) · 个人维护
 
 **把 AI 编码代理变成受授权约束的信息安全助手的配置集**
 
@@ -47,12 +47,12 @@ SECAS 是一套自包含配置：以 AGENTS.md 定义代理的行为守则（授
 ```mermaid
 xychart-beta
     title "EvilFreelancer/secas 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 13 → 2026-12-22 16（+3）
 
 
 ---

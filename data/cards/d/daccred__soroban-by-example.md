@@ -1,6 +1,6 @@
 # daccred/soroban-by-example
 
-⭐ 113 · Rust · MIT · 推送 2026-08-28 · [GitHub](https://github.com/daccred/soroban-by-example) · [官网](https://sorobanexamples.xyz) · 组织维护
+⭐ 113 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/daccred/soroban-by-example) · [官网](https://sorobanexamples.xyz) · 组织维护
 
 **Soroban 智能合约入门模板集，含 AI 助手生成合约模板**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "daccred/soroban-by-example 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 112 --> 118
     line [117, 113, 113]
 ```
 
-2026-11-22 117 → 2026-12-21 113（-4）
+2026-11-23 117 → 2026-12-22 113（-4）
 
 
 ---

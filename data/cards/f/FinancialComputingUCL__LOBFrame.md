@@ -1,6 +1,6 @@
 # FinancialComputingUCL/LOBFrame
 
-⭐ 273 · Python · 推送 2026-11-17 · [GitHub](https://github.com/FinancialComputingUCL/LOBFrame) · 组织维护
+⭐ 274 · Python · 推送 2026-11-17 · [GitHub](https://github.com/FinancialComputingUCL/LOBFrame) · 组织维护
 
 **限价订单簿（LOB）深度学习预测的实验复现框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FinancialComputingUCL/LOBFrame 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 263 --> 274
-    line [264, 265, 266, 267, 269, 270, 271, 272, 273]
+    title "FinancialComputingUCL/LOBFrame 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 263 --> 275
+    line [264, 265, 266, 267, 269, 270, 271, 272, 273, 274]
 ```
 
-2026-11-22 264 → 2026-12-21 273（+9）
+2026-11-23 264 → 2026-12-22 274（+10）
 
 
 ---

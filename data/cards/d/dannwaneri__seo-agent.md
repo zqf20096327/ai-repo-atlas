@@ -1,6 +1,6 @@
 # dannwaneri/seo-agent
 
-⭐ 60 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dannwaneri/seo-agent) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dannwaneri/seo-agent) · 个人维护
 
 **本地运行的 SEO 审计 agent：真实浏览器检查与多引擎 AI 引用追踪**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dannwaneri/seo-agent 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    title "dannwaneri/seo-agent 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
 ```
 
-2026-11-22 59 → 2026-12-21 60（+1）
+2026-11-23 60 → 2026-12-22 60（+0）
 
 
 ---

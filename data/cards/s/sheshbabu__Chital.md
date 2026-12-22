@@ -1,6 +1,6 @@
 # sheshbabu/Chital
 
-⭐ 417 · Swift · 推送 2026-10-18 · [GitHub](https://github.com/sheshbabu/Chital) · 个人维护
+⭐ 418 · Swift · 推送 2026-10-18 · [GitHub](https://github.com/sheshbabu/Chital) · 个人维护
 
 **macOS 原生应用：与本地 Ollama 模型对话**
 
@@ -45,12 +45,12 @@ SwiftUI 编写的 macOS 桌面客户端，连接本地 Ollama 服务进行 LLM �
 ```mermaid
 xychart-beta
     title "sheshbabu/Chital 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 415 --> 418
-    line [416, 417, 417]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 415 --> 419
+    line [416, 417, 418]
 ```
 
-2026-11-22 416 → 2026-12-21 417（+1）
+2026-11-23 416 → 2026-12-22 418（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # wookoinc/residential-egress
 
-⭐ 14 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/wookoinc/residential-egress) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/wookoinc/residential-egress) · 组织维护 · 中文 README
 
 **自建住宅网络出口的脚本工具集：海外住宅 IP 随身可用**
 
@@ -39,6 +39,18 @@
 
 > L7: 不熟悉网络配置也可以开始：**把这个仓库的 URL 交给一个能够操作终端的 AI Agent，让它按文档检查条件、生成配置并协助安装。** 项目提供交互式向导、分角色安装脚本、可执行的验收命令和 AI Skill。
 > L47: 首版只做全新安装，不自动迁移已有 sing-box / WireGuard。遇到已有路径、接口、端口或网段冲突会停止；请更换参数或使用干净机器。Windows/Linux 客户端、Linux 住宅节点尚未提供安装器。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wookoinc/residential-egress 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-21 14 → 2026-12-22 16（+2）
 
 
 ---

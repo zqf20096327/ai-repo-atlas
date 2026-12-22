@@ -1,6 +1,6 @@
 # JawherKl/ai-models-integration
 
-⭐ 114 · JavaScript · 推送 2026-11-24 · [GitHub](https://github.com/JawherKl/ai-models-integration) · 个人维护
+⭐ 114 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/JawherKl/ai-models-integration) · [官网](https://ai-models-integration.onrender.com) · 个人维护
 
 **Node.js 后端：统一 API 接入多个 AI 模型，附限流缓存监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/ai-models-integration 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-22"]
     y-axis "stars" 31 --> 121
     line [38, 45, 52, 70, 73, 106, 114, 114]
 ```
 
-2026-11-22 38 → 2026-12-21 114（+76）
+2026-11-23 38 → 2026-12-22 114（+76）
 
 
 ---

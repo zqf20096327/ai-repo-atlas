@@ -1,6 +1,6 @@
 # un1tz3r0/controlnetvideo
 
-⭐ 83 · Python · 推送 2026-06-09 · [GitHub](https://github.com/un1tz3r0/controlnetvideo) · 个人维护
+⭐ 82 · Python · 推送 2026-06-09 · [GitHub](https://github.com/un1tz3r0/controlnetvideo) · 个人维护
 
 **命令行工具：用 Stable Diffusion 重绘视频并保持帧间一致**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "un1tz3r0/controlnetvideo 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 82 --> 84
-    line [83, 83]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 81 --> 84
+    line [83, 82]
 ```
 
-2026-11-22 83 → 2026-12-21 83（+0）
+2026-11-23 83 → 2026-12-22 82（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # muandet-lab/ipml-course
 
-⭐ 150 · SCSS · MIT · 推送 2026-12-08 · [GitHub](https://github.com/muandet-lab/ipml-course) · 组织维护
+⭐ 151 · SCSS · MIT · 推送 2026-12-08 · [GitHub](https://github.com/muandet-lab/ipml-course) · 组织维护
 
 **不精确概率机器学习课程资料与课程网站仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "muandet-lab/ipml-course 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 149 --> 151
-    line [150, 150]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 149 --> 152
+    line [150, 151]
 ```
 
-2026-11-22 150 → 2026-12-21 150（+0）
+2026-11-23 150 → 2026-12-22 151（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mearlhq/mearl
 
-⭐ 145 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
+⭐ 155 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mearlhq/mearl) · [官网](https://mearlhq.github.io/mearl/) · 组织维护 · 中文 README
 
 **让 AI Agent 操作并验证网页、桌面与手机的工具**
 
@@ -45,13 +45,13 @@ Mearl 提供一套 CLI、Skill 与 MCP 接入方式，复用用户已登录的 C
 
 ```mermaid
 xychart-beta
-    title "mearlhq/mearl 星数(近 10 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 157
-    line [16, 27, 37, 50, 60, 70, 90, 119, 135, 145]
+    title "mearlhq/mearl 星数(近 11 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 168
+    line [16, 27, 37, 50, 60, 70, 90, 119, 135, 145, 155]
 ```
 
-2026-12-12 16 → 2026-12-21 145（+129）
+2026-12-12 16 → 2026-12-22 155（+139）
 
 
 ---

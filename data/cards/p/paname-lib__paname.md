@@ -1,6 +1,6 @@
 # paname-lib/paname
 
-⭐ 79 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/paname-lib/paname) · [官网](https://paname-lib.github.io) · 组织维护 · 中文 README
 
 **隐私审计库：评估 AI 模型对训练数据的记忆与泄露**
 
@@ -46,13 +46,13 @@ PANAME 由 ANSSI、CNIL、Inria 与 PEReN 联合开发，聚合并标准化 AI �
 
 ```mermaid
 xychart-beta
-    title "paname-lib/paname 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    title "paname-lib/paname 星数(近 10 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 35 --> 83
-    line [39, 48, 54, 62, 66, 74, 76, 78, 79]
+    line [39, 48, 54, 62, 66, 74, 76, 78, 79, 79]
 ```
 
-2026-12-10 39 → 2026-12-21 79（+40）
+2026-12-10 39 → 2026-12-22 79（+40）
 
 
 ---

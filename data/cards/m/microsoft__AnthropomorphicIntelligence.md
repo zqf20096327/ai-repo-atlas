@@ -1,6 +1,6 @@
 # microsoft/AnthropomorphicIntelligence
 
-⭐ 162 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/AnthropomorphicIntelligence) · 组织维护
+⭐ 163 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/AnthropomorphicIntelligence) · 组织维护
 
 **微软拟人化智能研究集合：模型、基准与社交模拟技术**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AnthropomorphicIntelligence 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 155 --> 163
-    line [156, 157, 159, 160, 161, 162, 162]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 155 --> 164
+    line [156, 157, 159, 160, 161, 162, 163]
 ```
 
-2026-11-22 156 → 2026-12-21 162（+6）
+2026-11-23 156 → 2026-12-22 163（+7）
 
 
 ---

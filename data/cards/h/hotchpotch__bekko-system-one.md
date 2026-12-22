@@ -1,6 +1,6 @@
 # hotchpotch/bekko-system-one
 
-⭐ 47 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/hotchpotch/bekko-system-one) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/hotchpotch/bekko-system-one) · 个人维护
 
 **17M–400M 小型决策模型套件：选择/判否/打分/重排及训练工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hotchpotch/bekko-system-one 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-30", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 42 --> 48
-    line [43, 44, 45, 46, 47, 47]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 42 --> 49
+    line [43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-22 43 → 2026-12-21 47（+4）
+2026-11-23 43 → 2026-12-22 48（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # karmaniverous/n8n-nodes-openclaw
 
-⭐ 19 · TypeScript · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/karmaniverous/n8n-nodes-openclaw) · [官网](https://docs.karmanivero.us/n8n-nodes-openclaw/) · 个人维护
+⭐ 19 · TypeScript · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/karmaniverous/n8n-nodes-openclaw) · [官网](https://docs.karmanivero.us/n8n-nodes-openclaw/) · 个人维护
 
 **n8n 社区节点包：在 n8n 工作流中调用 OpenClaw Gateway API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "karmaniverous/n8n-nodes-openclaw 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 19（+0）
 
 
 ---

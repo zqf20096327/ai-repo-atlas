@@ -1,6 +1,6 @@
 # n0connect/Yummi
 
-⭐ 13 · Go · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
 
 **AI 渗透测试指挥平台：自然语言驱动 Kali 沙箱红队作业**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "n0connect/Yummi 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 14（+1）
 
 
 ---

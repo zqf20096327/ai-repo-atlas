@@ -45,12 +45,12 @@ google-ai-edge/model-explorer 的 ONNX 适配器，读取 ONNX 模型并生成�
 ```mermaid
 xychart-beta
     title "justinchuby/model-explorer-onnx 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-22 73 → 2026-12-21 73（+0）
+2026-11-23 73 → 2026-12-22 73（+0）
 
 
 ---

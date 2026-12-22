@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "0937BOY/minimax-h3-8gb-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "0937BOY/minimax-h3-8gb-benchmark 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-22 9 → 2026-12-21 10（+1）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rmcmillan34/algorithmic-trading-learning-roadmap
 
-⭐ 269 · Shell · MIT · 推送 2026-02-07 · [GitHub](https://github.com/rmcmillan34/algorithmic-trading-learning-roadmap) · 个人维护
+⭐ 271 · Shell · MIT · 推送 2026-02-07 · [GitHub](https://github.com/rmcmillan34/algorithmic-trading-learning-roadmap) · 个人维护
 
 **面向独立算法交易者的自学路线图与资源模板库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rmcmillan34/algorithmic-trading-learning-roadmap 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 262 --> 270
-    line [263, 265, 266, 265, 266, 267, 268, 269, 269]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 262 --> 272
+    line [263, 265, 266, 265, 266, 267, 268, 269, 271]
 ```
 
-2026-11-22 263 → 2026-12-21 269（+6）
+2026-11-23 263 → 2026-12-22 271（+8）
 
 
 ---

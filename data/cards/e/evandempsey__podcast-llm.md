@@ -1,6 +1,6 @@
 # evandempsey/podcast-llm
 
-⭐ 154 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/evandempsey/podcast-llm) · [官网](https://evandempsey.github.io/podcast-llm/) · 个人维护
+⭐ 155 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/evandempsey/podcast-llm) · [官网](https://evandempsey.github.io/podcast-llm/) · 个人维护
 
 **仅凭标题自动生成 AI 播客对话的 CLI/Web 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "evandempsey/podcast-llm 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 154]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 152 --> 156
+    line [153, 154, 155]
 ```
 
-2026-11-23 153 → 2026-12-21 154（+1）
+2026-11-23 153 → 2026-12-22 155（+2）
 
 
 ---

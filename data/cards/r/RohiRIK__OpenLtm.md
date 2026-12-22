@@ -1,6 +1,6 @@
 # RohiRIK/OpenLtm
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/RohiRIK/OpenLtm) · 个人维护
 
 **给 Claude Code 等 AI 编码代理提供本地长期记忆的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RohiRIK/OpenLtm 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-22"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-22 30 → 2026-12-21 32（+2）
+2026-11-23 30 → 2026-12-22 32（+2）
 
 
 ---

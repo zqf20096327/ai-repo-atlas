@@ -1,6 +1,6 @@
 # AhmadHassan-BTed/MyAgentIsSchizophrenic
 
-⭐ 1,388 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic) · 个人维护
+⭐ 1,386 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic) · 个人维护
 
 **给遗忘规则、幻觉、谎报测试的 agent 做行为矫正的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AhmadHassan-BTed/MyAgentIsSchizophrenic 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
-    y-axis "stars" 1387 --> 1389
-    line [1388, 1388]
+    x-axis ["2026-12-19", "2026-12-22"]
+    y-axis "stars" 1385 --> 1389
+    line [1388, 1386]
 ```
 
-2026-12-19 1,388 → 2026-12-21 1,388（+0）
+2026-12-19 1,388 → 2026-12-22 1,386（-2）
 
 
 ---

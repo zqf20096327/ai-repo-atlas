@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "edwardcapriolo/reckoning 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 44 --> 52
-    line [45, 50, 51, 51]
+    title "edwardcapriolo/reckoning 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 49 --> 52
+    line [50, 51, 51]
 ```
 
-2026-11-22 45 → 2026-12-21 51（+6）
+2026-11-23 50 → 2026-12-22 51（+1）
 
 
 ---

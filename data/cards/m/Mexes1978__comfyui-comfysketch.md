@@ -1,6 +1,6 @@
 # Mexes1978/comfyui-comfysketch
 
-⭐ 126 · JavaScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Mexes1978/comfyui-comfysketch) · 个人维护
+⭐ 127 · JavaScript · MIT · 推送 2026-03-13 · [GitHub](https://github.com/Mexes1978/comfyui-comfysketch) · 个人维护
 
 **ComfyUI 的绘图/草稿画板节点，供手绘输入图像**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点：在 ComfyUI 内提供全屏绘图编辑器，支持 8 
 ```mermaid
 xychart-beta
     title "Mexes1978/comfyui-comfysketch 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 124 --> 128
+    line [125, 126, 127]
 ```
 
-2026-11-22 125 → 2026-12-21 126（+1）
+2026-11-23 125 → 2026-12-22 127（+2）
 
 
 ---

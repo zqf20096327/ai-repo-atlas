@@ -1,6 +1,6 @@
 # Abrechen2/sublarr
 
-⭐ 55 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
+⭐ 55 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
 
 **面向动漫媒体库的自托管字幕管理器，支持本地 AI 翻译**
 
@@ -45,13 +45,13 @@ Sublarr 是一个自托管的字幕管理器，面向动漫与媒体库：搜索
 
 ```mermaid
 xychart-beta
-    title "Abrechen2/sublarr 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-18", "2026-12-21"]
+    title "Abrechen2/sublarr 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 49 --> 56
-    line [50, 51, 52, 53, 55]
+    line [50, 51, 52, 53, 55, 55]
 ```
 
-2026-11-22 50 → 2026-12-21 55（+5）
+2026-11-23 50 → 2026-12-22 55（+5）
 
 
 ---

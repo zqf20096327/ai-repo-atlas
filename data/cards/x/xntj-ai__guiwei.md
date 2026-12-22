@@ -1,6 +1,6 @@
 # xntj-ai/guiwei
 
-⭐ 32 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/xntj-ai/guiwei) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/xntj-ai/guiwei) · 个人维护 · 中文 README
 
 **本地 AI 文件自动整理服务：读懂文件后改名、归类、建可撤销索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xntj-ai/guiwei 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-22 29 → 2026-12-21 32（+3）
+2026-11-23 29 → 2026-12-22 33（+4）
 
 
 ---

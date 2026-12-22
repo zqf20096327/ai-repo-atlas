@@ -1,6 +1,6 @@
 # BioTender-max/awesome-bio-agent-skills
 
-⭐ 246 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/BioTender-max/awesome-bio-agent-skills) · [官网](https://biotender-max.github.io/awesome-bio-agent-skills/) · 组织维护 · 中文 README
+⭐ 247 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/BioTender-max/awesome-bio-agent-skills) · [官网](https://biotender-max.github.io/awesome-bio-agent-skills/) · 组织维护 · 中文 README
 
 **为生物医学研究的 AI agent 提供技能目录检索与安装**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BioTender-max/awesome-bio-agent-skills 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 226 --> 247
-    line [227, 229, 230, 233, 235, 238, 239, 241, 243, 244, 245, 246]
+    title "BioTender-max/awesome-bio-agent-skills 星数(近 13 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 225 --> 249
+    line [227, 229, 230, 233, 235, 238, 239, 241, 243, 244, 245, 246, 247]
 ```
 
-2026-11-22 227 → 2026-12-21 246（+19）
+2026-11-23 227 → 2026-12-22 247（+20）
 
 
 ---

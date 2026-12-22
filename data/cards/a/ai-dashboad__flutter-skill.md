@@ -1,6 +1,6 @@
 # ai-dashboad/flutter-skill
 
-⭐ 418 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/flutter-skill) · [官网](https://ai-dashboad.github.io/flutter-skill/) · 组织维护
+⭐ 417 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/flutter-skill) · [官网](https://ai-dashboad.github.io/flutter-skill/) · 组织维护
 
 **AI Agent 跨 10 平台的 E2E 测试 MCP 服务器（253 工具）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-dashboad/flutter-skill 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 410 --> 421
-    line [411, 412, 413, 414, 415, 417, 418, 419, 420, 418, 418]
+    title "ai-dashboad/flutter-skill 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 411 --> 421
+    line [412, 413, 414, 415, 417, 418, 419, 420, 418, 417]
 ```
 
-2026-11-22 411 → 2026-12-21 418（+7）
+2026-11-23 412 → 2026-12-22 417（+5）
 
 
 ---

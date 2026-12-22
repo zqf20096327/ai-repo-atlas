@@ -1,6 +1,6 @@
 # rohansx/ctxgraph
 
-⭐ 41 · Rust · MIT · 推送 2026-06-23 · [GitHub](https://github.com/rohansx/ctxgraph) · [官网](https://ctxgraph.io) · 个人维护
+⭐ 42 · Rust · MIT · 推送 2026-06-23 · [GitHub](https://github.com/rohansx/ctxgraph) · [官网](https://ctxgraph.io) · 个人维护
 
 **面向 AI agent 的本地优先类型化知识图谱引擎（Rust 单二进制）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rohansx/ctxgraph 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42]
 ```
 
-2026-11-22 40 → 2026-12-21 41（+1）
+2026-11-23 40 → 2026-12-22 42（+2）
 
 
 ---

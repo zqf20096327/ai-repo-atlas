@@ -1,6 +1,6 @@
 # moming-Q/UniX-Campus
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/moming-Q/UniX-Campus) · [官网](https://github.com/moming-Q/UniX-Campus/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/moming-Q/UniX-Campus) · [官网](https://github.com/moming-Q/UniX-Campus/releases/latest) · 个人维护 · 中文 README
 
 **高校学生的课表教务直连 AI 学业工作台（西工大/北化）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "moming-Q/UniX-Campus 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 3（+0）
 
 
 ---

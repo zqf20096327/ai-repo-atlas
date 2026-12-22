@@ -1,6 +1,6 @@
 # Token173/doc-token173-api
 
-⭐ 30 · 推送 2026-12-17 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
+⭐ 30 · 推送 2026-12-21 · [GitHub](https://github.com/Token173/doc-token173-api) · [官网](https://token173.net) · 组织维护 · 中文 README
 
 **Token173 API 中转平台的接入文档镜像：配置教程与模型 ID 对照**
 
@@ -46,12 +46,12 @@ docs.token173.net 的 GitHub 镜像，是 Token173.net 中转 API 聚合平台�
 ```mermaid
 xychart-beta
     title "Token173/doc-token173-api 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-22 29 → 2026-12-21 30（+1）
+2026-11-23 29 → 2026-12-22 30（+1）
 
 
 ---

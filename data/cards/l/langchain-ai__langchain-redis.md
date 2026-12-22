@@ -1,6 +1,6 @@
 # langchain-ai/langchain-redis
 
-⭐ 67 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/langchain-ai/langchain-redis) · 组织维护
+⭐ 66 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/langchain-redis) · 组织维护
 
 **Redis 与 LangChain 的集成包，提供 Redis 向量存储等接入**
 
@@ -42,12 +42,12 @@ langchain-ai 组织下的 Redis 集成仓库，根 README 仅作索引：包含�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-redis 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-11-22 67 → 2026-12-21 67（+0）
+2026-11-23 67 → 2026-12-22 66（-1）
 
 
 ---

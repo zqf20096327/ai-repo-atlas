@@ -1,6 +1,6 @@
 # Tonieeie/sparedroid
 
-⭐ 7 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Tonieeie/sparedroid) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Tonieeie/sparedroid) · 个人维护 · 中文 README
 
 **把闲置安卓手机变成无接口应用的自动化 API，做群聊机器人**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Tonieeie/sparedroid 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-11-22 4 → 2026-12-21 7（+3）
+2026-11-23 4 → 2026-12-22 8（+4）
 
 
 ---

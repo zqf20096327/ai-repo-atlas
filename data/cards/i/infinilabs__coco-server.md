@@ -1,6 +1,6 @@
 # infinilabs/coco-server
 
-⭐ 151 · TypeScript · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/infinilabs/coco-server) · [官网](https://coco.rs/) · 组织维护
+⭐ 151 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/infinilabs/coco-server) · [官网](https://coco.rs/) · 组织维护
 
 **企业统一搜索与协作平台 Coco AI 的服务端组件**
 
@@ -47,12 +47,12 @@ Coco AI 项目（coco.rs）的服务端核心组件，定位为连接与协作�
 ```mermaid
 xychart-beta
     title "infinilabs/coco-server 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-16", "2026-12-21"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-12-22"]
     y-axis "stars" 149 --> 152
     line [150, 151, 151]
 ```
 
-2026-11-14 150 → 2026-12-21 151（+1）
+2026-11-15 150 → 2026-12-22 151（+1）
 
 
 ---

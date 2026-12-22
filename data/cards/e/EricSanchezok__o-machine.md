@@ -1,6 +1,6 @@
 # EricSanchezok/o-machine
 
-⭐ 3 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/EricSanchezok/o-machine) · 个人维护 · 中文 README
+⭐ 3 · Rust · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/EricSanchezok/o-machine) · 个人维护 · 中文 README
 
 **个人 AI 代理运行时：可自定技能、工具与设备的助手**
 
@@ -45,12 +45,12 @@ Rust 编写的个人 AI 代理：核心为事件记录内核，调度任务、�
 ```mermaid
 xychart-beta
     title "EricSanchezok/o-machine 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-21 3（+0）
+2026-12-19 3 → 2026-12-22 3（+0）
 
 
 ---

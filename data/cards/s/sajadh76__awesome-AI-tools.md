@@ -1,6 +1,6 @@
 # sajadh76/awesome-AI-tools
 
-⭐ 30 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护
+⭐ 31 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/sajadh76/awesome-AI-tools) · 个人维护
 
 **面向 AI 工具使用者的分周更新工具清单（110+ 条，16 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sajadh76/awesome-AI-tools 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-07", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-07", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-11-22 27 → 2026-12-21 30（+3）
+2026-11-23 27 → 2026-12-22 31（+4）
 
 
 ---

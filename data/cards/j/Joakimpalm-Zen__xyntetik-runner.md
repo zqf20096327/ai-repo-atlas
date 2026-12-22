@@ -1,6 +1,6 @@
 # Joakimpalm-Zen/xyntetik-runner
 
-⭐ 34 · C · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
+⭐ 35 · C · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
 **给本地跑 LLM 的开发者：单文件 C 语言 GGUF 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Joakimpalm-Zen/xyntetik-runner 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 28 --> 35
-    line [29, 30, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 28 --> 36
+    line [29, 30, 31, 32, 33, 34, 35]
 ```
 
-2026-11-22 29 → 2026-12-21 34（+5）
+2026-11-23 29 → 2026-12-22 35（+6）
 
 
 ---

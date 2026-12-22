@@ -1,6 +1,6 @@
 # epam/ai-dial
 
-⭐ 153 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/epam/ai-dial) · [官网](https://docs.dialx.ai/) · 组织维护
+⭐ 153 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/epam/ai-dial) · [官网](https://docs.dialx.ai/) · 组织维护
 
 **EPAM 开源企业级 AI 平台 DIAL 的官方文档仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "epam/ai-dial 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 149 --> 154
     line [150, 151, 152, 153, 153]
 ```
 
-2026-11-22 150 → 2026-12-21 153（+3）
+2026-11-23 150 → 2026-12-22 153（+3）
 
 
 ---

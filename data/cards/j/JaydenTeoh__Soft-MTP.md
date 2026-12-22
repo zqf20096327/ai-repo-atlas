@@ -1,6 +1,6 @@
 # JaydenTeoh/Soft-MTP
 
-⭐ 115 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/JaydenTeoh/Soft-MTP) · [官网](https://arxiv.org/abs/2610.38331) · 个人维护
+⭐ 116 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/JaydenTeoh/Soft-MTP) · [官网](https://arxiv.org/abs/2610.38331) · 个人维护
 
 **面向语言模型研究者的 Soft-MTP 训练与投机解码复现代码库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JaydenTeoh/Soft-MTP 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 107 --> 116
-    line [108, 109, 110, 111, 112, 114, 115, 115]
+    title "JaydenTeoh/Soft-MTP 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 108 --> 117
+    line [109, 110, 111, 112, 114, 115, 116]
 ```
 
-2026-11-22 108 → 2026-12-21 115（+7）
+2026-11-23 109 → 2026-12-22 116（+7）
 
 
 ---

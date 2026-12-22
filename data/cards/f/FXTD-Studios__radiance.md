@@ -1,6 +1,6 @@
 # FXTD-Studios/radiance
 
-⭐ 265 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/FXTD-Studios/radiance) · [官网](https://www.fxtdstudios.com) · 组织维护
+⭐ 266 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/FXTD-Studios/radiance) · [官网](https://www.fxtdstudios.com) · 组织维护
 
 **给 ComfyUI 加 HDR/色彩管理与 VFX 审片交付能力的节点套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FXTD-Studios/radiance 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 261 --> 266
-    line [263, 262, 264, 265, 264, 265, 265]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 261 --> 267
+    line [263, 262, 264, 265, 264, 265, 266]
 ```
 
-2026-11-22 263 → 2026-12-21 265（+2）
+2026-11-23 263 → 2026-12-22 266（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # mental2008/awesome-papers
 
-⭐ 242 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mental2008/awesome-papers) · [官网](https://paper.lingyunyang.com/) · 个人维护
+⭐ 243 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mental2008/awesome-papers) · [官网](https://paper.lingyunyang.com/) · 个人维护
 
 **个人论文阅读笔记仓库：ML 系统与 AI 基础设施方向**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mental2008/awesome-papers 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 239 --> 243
-    line [240, 241, 242, 242]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 239 --> 244
+    line [240, 241, 242, 243]
 ```
 
-2026-11-22 240 → 2026-12-21 242（+2）
+2026-11-23 240 → 2026-12-22 243（+3）
 
 
 ---

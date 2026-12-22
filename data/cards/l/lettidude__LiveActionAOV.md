@@ -1,6 +1,6 @@
 # lettidude/LiveActionAOV
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/lettidude/LiveActionAOV) · [官网](https://youtu.be/HnosSnK1MKs) · 个人维护
+⭐ 75 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/lettidude/LiveActionAOV) · [官网](https://youtu.be/HnosSnK1MKs) · 个人维护
 
 **给 VFX 合成师从实拍镜头生成 Nuke 可用 AOV 通道的本地工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lettidude/LiveActionAOV 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 66 --> 75
-    line [67, 69, 70, 71, 72, 73, 74]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 68 --> 76
+    line [69, 70, 71, 72, 73, 74, 75]
 ```
 
-2026-11-22 67 → 2026-12-21 74（+7）
+2026-11-23 69 → 2026-12-22 75（+6）
 
 
 ---

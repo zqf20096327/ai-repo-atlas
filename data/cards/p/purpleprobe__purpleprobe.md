@@ -1,6 +1,6 @@
 # purpleprobe/purpleprobe
 
-⭐ 7 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
+⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
 
 **给安全团队的开源 LLM 驱动自主渗透测试控制台**
 
@@ -40,6 +40,18 @@
 > L3: **An open-source, LLM-driven autonomous penetration-testing control room.**
 > L32: An agent loop plans recon and web checks, runs real tools (nmap, sqlmap) inside throwaway sandbox
 > L106: |Autonomous agent loop|**Simulated**: a deterministic heuristic (recon, then a web check), not yet a full LLM plan
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "purpleprobe/purpleprobe 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-21 7 → 2026-12-22 8（+1）
 
 
 ---

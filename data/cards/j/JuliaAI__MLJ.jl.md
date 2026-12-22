@@ -1,6 +1,6 @@
 # JuliaAI/MLJ.jl
 
-⭐ 1,949 · Julia · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/JuliaAI/MLJ.jl) · [官网](https://juliaml.ai) · 组织维护
+⭐ 1,949 · Julia · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JuliaAI/MLJ.jl) · [官网](https://juliaml.ai) · 组织维护
 
 **Julia 机器学习工具箱：统一接口组织 200+ 模型的调参与评估**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JuliaAI/MLJ.jl 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-13", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-13", "2026-12-19", "2026-12-22"]
     y-axis "stars" 1946 --> 1951
     line [1947, 1948, 1950, 1949, 1949]
 ```
 
-2026-11-22 1,947 → 2026-12-21 1,949（+2）
+2026-11-23 1,947 → 2026-12-22 1,949（+2）
 
 
 ---

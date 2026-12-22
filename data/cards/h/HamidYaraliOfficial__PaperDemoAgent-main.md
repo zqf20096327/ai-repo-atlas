@@ -42,6 +42,18 @@
 > L86: - 6 providers: Anthropic, OpenAI, Gemini, DeepSeek, Qwen, and MiniMax
 > L92: 1. Parse the source from arXiv, URL, local PDF, or raw text.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HamidYaraliOfficial/PaperDemoAgent-main 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1454777af291` · [字段定义](../../DATASET.md)*

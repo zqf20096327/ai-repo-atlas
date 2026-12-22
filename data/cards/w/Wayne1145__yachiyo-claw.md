@@ -1,6 +1,6 @@
 # Wayne1145/yachiyo-claw
 
-⭐ 16 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Wayne1145/yachiyo-claw) · 组织维护 · 中文 README
+⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/Wayne1145/yachiyo-claw) · 组织维护 · 中文 README
 
 **Android 端开源 AI 聊天与设备 Agent 应用，支持端侧模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Wayne1145/yachiyo-claw 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-22 14 → 2026-12-21 16（+2）
+2026-11-23 14 → 2026-12-22 17（+3）
 
 
 ---

@@ -47,12 +47,12 @@ Vertecs 是一个 TypeScript 3D ECS 游戏引擎，核心为可无头运行的�
 ```mermaid
 xychart-beta
     title "OrbisLoom/vertecs 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-10 9 → 2026-12-21 9（+0）
+2026-12-10 9 → 2026-12-22 9（+0）
 
 
 ---

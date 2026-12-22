@@ -1,6 +1,6 @@
 # rigwild/mcp-server-amazon
 
-⭐ 67 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/rigwild/mcp-server-amazon) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-07-25 · [GitHub](https://github.com/rigwild/mcp-server-amazon) · 个人维护
 
 **非官方 Amazon MCP 服务器：在 Claude 中搜索购买商品**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rigwild/mcp-server-amazon 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 62 --> 68
-    line [63, 64, 66, 67, 67]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 62 --> 69
+    line [63, 64, 66, 67, 68]
 ```
 
-2026-11-22 63 → 2026-12-21 67（+4）
+2026-11-23 63 → 2026-12-22 68（+5）
 
 
 ---

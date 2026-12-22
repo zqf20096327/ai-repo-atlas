@@ -1,6 +1,6 @@
 # pollinations/polli-image-bot
 
-⭐ 37 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/pollinations/polli-image-bot) · [官网](https://discord.com/application-directory/1123551005993357342) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/pollinations/polli-image-bot) · [官网](https://discord.com/application-directory/1123551005993357342) · 组织维护
 
 **在 Discord 中通过命令生成 AI 图片的机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pollinations/polli-image-bot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-22 37 → 2026-12-21 37（+0）
+2026-11-23 37 → 2026-12-22 38（+1）
 
 
 ---

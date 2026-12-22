@@ -1,6 +1,6 @@
 # chuxuan861119/zhichan-xiaozhan-work
 
-⭐ 327 · TypeScript · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/chuxuan861119/zhichan-xiaozhan-work) · [官网](https://zcxzz.cn/work/) · 组织维护 · 中文 README
+⭐ 327 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chuxuan861119/zhichan-xiaozhan-work) · [官网](https://zcxzz.cn/work/) · 组织维护 · 中文 README
 
 **面向中国专利代理师与工程师的本地专利撰写工作台编辑器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chuxuan861119/zhichan-xiaozhan-work 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 122 --> 345
-    line [140, 157, 209, 282, 294, 311, 317, 322, 327, 327]
+    title "chuxuan861119/zhichan-xiaozhan-work 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 140 --> 344
+    line [157, 209, 282, 294, 311, 317, 322, 327, 327]
 ```
 
-2026-11-22 140 → 2026-12-21 327（+187）
+2026-11-23 157 → 2026-12-22 327（+170）
 
 
 ---

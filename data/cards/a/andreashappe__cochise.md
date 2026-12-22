@@ -1,6 +1,6 @@
 # andreashappe/cochise
 
-⭐ 160 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/andreashappe/cochise) · 个人维护
+⭐ 161 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/andreashappe/cochise) · 个人维护
 
 **LLM 驱动的自主渗透测试原型：攻陷 Active Directory 域**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andreashappe/cochise 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 154 --> 161
-    line [155, 156, 157, 158, 159, 160, 160]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 154 --> 162
+    line [155, 156, 157, 158, 159, 160, 161]
 ```
 
-2026-11-22 155 → 2026-12-21 160（+5）
+2026-11-23 155 → 2026-12-22 161（+6）
 
 
 ---

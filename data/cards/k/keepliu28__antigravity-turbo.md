@@ -1,6 +1,6 @@
 # keepliu28/antigravity-turbo
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/keepliu28/antigravity-turbo) · [官网](https://x.com/Keep_Liu) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/keepliu28/antigravity-turbo) · [官网](https://x.com/Keep_Liu) · 个人维护 · 中文 README
 
 **让 Antigravity 调度本机 Gemini App 后台并发的双核效率工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "keepliu28/antigravity-turbo 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-21 4（+0）
+2026-12-18 4 → 2026-12-22 4（+0）
 
 
 ---

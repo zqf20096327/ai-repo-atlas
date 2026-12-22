@@ -1,6 +1,6 @@
 # aoreshkov/oracle-forms-mcp
 
-⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/aoreshkov/oracle-forms-mcp) · [官网](https://registry.modelcontextprotocol.io/) · 个人维护
+⭐ 13 · Kotlin · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aoreshkov/oracle-forms-mcp) · [官网](https://registry.modelcontextprotocol.io/) · 个人维护
 
 **把 Oracle Forms 模块内容暴露给 AI 助手的 MCP 服务器**
 
@@ -46,12 +46,12 @@ MCP 服务器，扫描目录中的 Oracle Forms 二进制模块（.fmb/.mmb/.pll
 ```mermaid
 xychart-beta
     title "aoreshkov/oracle-forms-mcp 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-17", "2026-12-22"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 13（+3）
+2026-11-23 10 → 2026-12-22 13（+3）
 
 
 ---

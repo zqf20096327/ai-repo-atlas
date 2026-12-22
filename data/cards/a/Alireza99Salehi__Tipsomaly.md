@@ -45,12 +45,12 @@ ICASSP 2026 论文 TIPS Over Tricks 的官方 PyTorch 实现：构建在 TIPS �
 ```mermaid
 xychart-beta
     title "Alireza99Salehi/Tipsomaly 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

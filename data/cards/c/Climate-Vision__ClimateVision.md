@@ -1,6 +1,6 @@
 # Climate-Vision/ClimateVision
 
-⭐ 381 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Climate-Vision/ClimateVision) · 组织维护
+⭐ 379 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Climate-Vision/ClimateVision) · 组织维护
 
 **卫星影像环境变化检测平台：监测毁林、冰融与洪水**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Climate-Vision/ClimateVision 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
     y-axis "stars" 377 --> 382
-    line [378, 379, 381, 381]
+    line [378, 379, 381, 379]
 ```
 
-2026-11-22 378 → 2026-12-21 381（+3）
+2026-11-23 378 → 2026-12-22 379（+1）
 
 
 ---

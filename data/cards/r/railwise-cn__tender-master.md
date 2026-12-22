@@ -1,6 +1,6 @@
 # railwise-cn/tender-master
 
-⭐ 18 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/railwise-cn/tender-master) · 组织维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/railwise-cn/tender-master) · 组织维护 · 中文 README
 
 **供 coding agent 调用的招投标技术标编制 Skill 与智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "railwise-cn/tender-master 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-22 13 → 2026-12-21 18（+5）
+2026-11-23 13 → 2026-12-22 19（+6）
 
 
 ---

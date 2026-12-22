@@ -1,6 +1,6 @@
 # synvia-corp/Open-Higgsfield
 
-⭐ 344 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/synvia-corp/Open-Higgsfield) · [官网](https://videorouter.sh/open-higgsfield/docs) · 组织维护 · 中文 README
+⭐ 383 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/synvia-corp/Open-Higgsfield) · [官网](https://videorouter.sh/open-higgsfield/docs) · 组织维护 · 中文 README
 
 **开源的 AI 图像/视频/音频生成工作室，含 240+ 模型与四个工作室**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "synvia-corp/Open-Higgsfield 星数(近 13 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 58 --> 370
-    line [84, 175, 243, 259, 278, 289, 291, 298, 300, 312, 318, 320, 344]
+    title "synvia-corp/Open-Higgsfield 星数(近 14 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 55 --> 412
+    line [84, 175, 243, 259, 278, 289, 291, 298, 300, 312, 318, 320, 344, 383]
 ```
 
-2026-12-07 84 → 2026-12-21 344（+260）
+2026-12-07 84 → 2026-12-22 383（+299）
 
 
 ---

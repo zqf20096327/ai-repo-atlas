@@ -1,6 +1,6 @@
 # Crepe950/flipwatch
 
-⭐ 10 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Crepe950/flipwatch) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/Crepe950/flipwatch) · 个人维护
 
 **自托管二手市场低价商品监控与 AI 交易分析工具**
 
@@ -46,12 +46,12 @@ FlipWatch 是一个自托管的本地二手交易平台监控工具：按关键�
 ```mermaid
 xychart-beta
     title "Crepe950/flipwatch 星数(近 5 点)"
-    x-axis ["2026-11-11", "2026-11-15", "2026-11-16", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 8, 10, 10]
+    x-axis ["2026-11-12", "2026-11-15", "2026-11-16", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 8, 10, 11]
 ```
 
-2026-11-11 5 → 2026-12-21 10（+5）
+2026-11-12 5 → 2026-12-22 11（+6）
 
 
 ---

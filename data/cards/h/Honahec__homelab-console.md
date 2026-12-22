@@ -1,6 +1,6 @@
 # Honahec/homelab-console
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Honahec/homelab-console) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Honahec/homelab-console) · 个人维护 · 中文 README
 
 **自托管者的 Docker Compose 无 Agent GitOps 管理控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Honahec/homelab-console 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-16 4 → 2026-12-21 4（+0）
+2026-12-16 4 → 2026-12-22 4（+0）
 
 
 ---

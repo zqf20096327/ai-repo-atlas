@@ -45,12 +45,12 @@ ClarityCode 是基于 Next.js 的 Web 应用，通过 GitHub API 扫描仓库，
 ```mermaid
 xychart-beta
     title "shreyashpatel5506/githubanalyzer 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 17（+1）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

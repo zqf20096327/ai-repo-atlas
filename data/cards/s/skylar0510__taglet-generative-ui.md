@@ -1,6 +1,6 @@
 # skylar0510/taglet-generative-ui
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/skylar0510/taglet-generative-ui) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/skylar0510/taglet-generative-ui) · 个人维护 · 中文 README
 
 **给自建聊天前端用的 LLM 生成式 UI 组件包**
 
@@ -40,6 +40,18 @@
 > L5: > 一套轻量、可自由魔改的聊天交互 UI 插件包：让大模型在普通对话里按需输出 `<option>`（单选卡）、`<action>`（追问胶囊 / 确认卡）和 `<widget>`（沙盒 HTML 小组件），可直接接入自建的 **R
 > L13: 这个仓库把一套已经跑通的三层交互组件拆了出来，你可以**直接当依赖引入**，也可以**直接 Fork 走改成自己的视觉风格**：
 > L56: JavaScript / TypeScript（纯前端即可解析，不强制依赖 Python 后端）：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skylar0510/taglet-generative-ui 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 14
+    line [4, 13]
+```
+
+2026-12-21 4 → 2026-12-22 13（+9）
 
 
 ---

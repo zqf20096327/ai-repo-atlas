@@ -40,6 +40,18 @@ semtree 是一个 Rust 库、CLI 与 MCP 服务器的组合：用 tree-sitter �
 > L3:  On-device semantic code intelligence - a composable Rust library, a CLI, and an MCP server.
 > L18: Most tools in this space ship as one monolithic binary. semtree is instead a set of small crates with clean traits 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Strawbang/semtree 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `30e3eea62847` · [字段定义](../../DATASET.md)*

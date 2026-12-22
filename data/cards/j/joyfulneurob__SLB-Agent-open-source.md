@@ -1,6 +1,6 @@
 # joyfulneurob/SLB-Agent-open-source
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joyfulneurob/SLB-Agent-open-source) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/joyfulneurob/SLB-Agent-open-source) · 个人维护 · 中文 README
 
 **本地运行的桌面 AI Agent，接入多厂商模型读写文件执行命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joyfulneurob/SLB-Agent-open-source 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-18 3 → 2026-12-21 5（+2）
+2026-12-18 3 → 2026-12-22 6（+3）
 
 
 ---

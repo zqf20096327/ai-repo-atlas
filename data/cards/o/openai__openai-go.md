@@ -1,10 +1,10 @@
 # openai/openai-go
 
-⭐ 3,569 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openai/openai-go) · 组织维护
+⭐ 3,572 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
-**OpenAI 官方 Go SDK：在 Go 应用中调用 OpenAI API**
+**OpenAI 官方 Go SDK：在 Go 应用中访问 OpenAI API**
 
-OpenAI 官方维护的 Go 语言库，通过封装 OpenAI REST API 供 Go 应用调用。支持 Responses API 生成文本、多轮对话、流式输出、工具调用与结构化输出，并提供 Responses WebSocket 长连接（支持 lanes、恢复与压缩）和 Realtime WebSocket 会话。要求 Go 1.26 或更高版本，通过 go get 安装，完整 API 列表见 api.md。
+OpenAI 官方维护的 Go 语言库，为 Go 应用提供对 OpenAI REST API 的访问。通过 go get 安装，要求 Go 1.26 及以上（旧版本 Go 需固定使用 v3 旧版 SDK）。README 展示 Responses API 文本生成、多轮对话、流式响应、工具调用、结构化输出，以及 Responses WebSockets（lanes/fork/恢复机制、服务端 compaction）和 Realtime WebSockets 会话连接。API 完整清单见 api.md。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ OpenAI 官方维护的 Go 语言库，通过封装 OpenAI REST API 供 Go 应用
 
 ## 能力要点
 
-- 封装 OpenAI REST API，提供 Responses API 文本生成
-- 支持流式输出、工具调用与结构化输出
-- 提供 Responses WebSockets 长连接（lanes 路由、错误恢复、服务端压缩）
-- 支持 Realtime WebSocket 会话
+- 提供 Responses API 的文本生成、多轮对话与流式响应访问
+- 支持工具调用与结构化输出（JSON 解码示例）
+- 支持 Responses WebSockets 连接，含 lanes、fork、错误恢复与缓冲配置
+- 提供 Realtime WebSockets 会话连接
 
 ## 适用场景
 
-- 在 Go 服务端应用中接入 OpenAI 模型生成文本
-- 构建需要流式输出与多轮对话的应用
-- 实现工具调用与 JSON 结构化输出
-- 建立长连接的实时交互会话
+- 在 Go 后端服务中调用 OpenAI 模型生成文本
+- 构建需要流式输出与工具调用的对话应用
+- 通过 WebSockets 建立长连接的多轮/实时会话
 
 ## 场景标签
 
- · 领域:开发者工具/LLM SDK
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
-> L1: # OpenAI Go API Library
 > L5: The OpenAI Go library provides convenient access to the OpenAI REST API
-> L47: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
+> L6: from applications written in Go.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-go 星数(近 19 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 3542 --> 3573
-    line [3544, 3545, 3547, 3549, 3554, 3556, 3557, 3558, 3557, 3558, 3561, 3562, 3563, 3566, 3565, 3569, 3570, 3571, 3569]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3543 --> 3574
+    line [3545, 3547, 3549, 3554, 3556, 3557, 3558, 3557, 3558, 3561, 3562, 3563, 3566, 3565, 3569, 3570, 3571, 3569, 3572]
 ```
 
-2026-11-22 3,544 → 2026-12-21 3,569（+25）
+2026-11-23 3,545 → 2026-12-22 3,572（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6cddc3a6f9f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8181ca4fa590` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ConstantineB6/comfy-pilot
 
-⭐ 232 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/ConstantineB6/comfy-pilot) · 个人维护
+⭐ 231 · Python · MIT · 推送 2026-02-16 · [GitHub](https://github.com/ConstantineB6/comfy-pilot) · 个人维护
 
 **让 Claude Code 查看、编辑和运行 ComfyUI 工作流的 MCP 服务器与内嵌终端**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点插件：内含 MCP 服务器与 xterm.js 嵌入式终端
 ```mermaid
 xychart-beta
     title "ConstantineB6/comfy-pilot 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-12", "2026-12-22"]
     y-axis "stars" 230 --> 233
-    line [232, 231, 232, 232]
+    line [232, 231, 232, 231]
 ```
 
-2026-11-22 232 → 2026-12-21 232（+0）
+2026-11-23 232 → 2026-12-22 231（-1）
 
 
 ---

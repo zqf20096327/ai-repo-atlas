@@ -1,6 +1,6 @@
 # tiagovilasboas/downshift-ai
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tiagovilasboas/downshift-ai) · [官网](https://downshift-ai.app/) · 个人维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tiagovilasboas/downshift-ai) · [官网](https://downshift-ai.app/) · 个人维护
 
 **为 Claude Code/Codex 等编码 agent 压缩命令输出、节省 token 的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tiagovilasboas/downshift-ai 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-12-16 8 → 2026-12-21 10（+2）
+2026-12-16 8 → 2026-12-22 11（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # local-llm-net/zigllm
 
-⭐ 13 · Zig · MIT · 推送 2026-12-16 · [GitHub](https://github.com/local-llm-net/zigllm) · [官网](https://www.local-llm.net) · 组织维护
+⭐ 13 · Zig · MIT · 推送 2026-12-21 · [GitHub](https://github.com/local-llm-net/zigllm) · [官网](https://www.local-llm.net) · 组织维护
 
 **用 Zig 从零构建 LLM 的教学实现，学习 transformer 原理**
 
@@ -46,12 +46,12 @@ zigllm 是 Zig 语言编写的 transformer 教学实现，按 6 个递进层次�
 ```mermaid
 xychart-beta
     title "local-llm-net/zigllm 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-03 13 → 2026-12-21 13（+0）
+2026-12-03 13 → 2026-12-22 13（+0）
 
 
 ---

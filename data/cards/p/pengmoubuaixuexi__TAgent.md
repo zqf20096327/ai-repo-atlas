@@ -1,6 +1,6 @@
 # pengmoubuaixuexi/TAgent
 
-⭐ 198 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pengmoubuaixuexi/TAgent) · [官网](https://tagentapp.cn/) · 个人维护 · 中文 README
+⭐ 199 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pengmoubuaixuexi/TAgent) · [官网](https://tagentapp.cn/) · 个人维护 · 中文 README
 
 **面向开发者的 Java/Spring AI Agent 工程化框架与实践项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pengmoubuaixuexi/TAgent 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-19", "2026-12-22"]
     y-axis "stars" 197 --> 206
-    line [204, 205, 204, 203, 199, 198, 198]
+    line [204, 205, 204, 203, 199, 198, 199]
 ```
 
-2026-11-22 204 → 2026-12-21 198（-6）
+2026-11-23 204 → 2026-12-22 199（-5）
 
 
 ---

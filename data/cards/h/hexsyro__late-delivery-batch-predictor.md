@@ -1,6 +1,6 @@
 # hexsyro/late-delivery-batch-predictor
 
-⭐ 60 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hexsyro/late-delivery-batch-predictor) · 个人维护
+⭐ 59 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/late-delivery-batch-predictor) · 个人维护
 
 **批量预测电商订单是否会延迟送达，结果存回 PostgreSQL**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hexsyro/late-delivery-batch-predictor 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    title "hexsyro/late-delivery-batch-predictor 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 19 --> 63
-    line [22, 47, 51, 57, 60]
+    line [22, 47, 51, 57, 60, 59]
 ```
 
-2026-12-17 22 → 2026-12-21 60（+38）
+2026-12-17 22 → 2026-12-22 59（+37）
 
 
 ---

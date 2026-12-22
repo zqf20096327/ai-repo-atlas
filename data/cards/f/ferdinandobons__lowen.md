@@ -1,6 +1,6 @@
 # ferdinandobons/lowen
 
-⭐ 22 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ferdinandobons/lowen) · [官网](https://ferdinandobons.github.io/lowen/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ferdinandobons/lowen) · [官网](https://ferdinandobons.github.io/lowen/) · 个人维护
 
 **让小内存 Apple Silicon Mac 本地运行大模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ferdinandobons/lowen 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-12-17 21 → 2026-12-21 22（+1）
+2026-12-17 21 → 2026-12-22 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # awesome-ai-tools/curated-local-ai
 
-⭐ 11 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/awesome-ai-tools/curated-local-ai) · [官网](https://awesome-ai-tools.github.io/curated-local-ai/) · 个人维护
+⭐ 13 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/awesome-ai-tools/curated-local-ai) · [官网](https://awesome-ai-tools.github.io/curated-local-ai/) · 个人维护
 
 **本地运行 AI 模型的工具清单：推理引擎、UI、量化等分类收录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "awesome-ai-tools/curated-local-ai 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-12-19 10 → 2026-12-21 11（+1）
+2026-12-19 10 → 2026-12-22 13（+3）
 
 
 ---

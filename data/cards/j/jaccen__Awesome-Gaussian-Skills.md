@@ -1,6 +1,6 @@
 # jaccen/Awesome-Gaussian-Skills
 
-⭐ 231 · HTML · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
+⭐ 246 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
 **面向 AI agent 的 3DGS 研究方法目录与技能包（1292 条）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaccen/Awesome-Gaussian-Skills 星数(近 14 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 186 --> 235
-    line [190, 191, 192, 193, 194, 198, 200, 204, 208, 209, 210, 211, 215, 231]
+    title "jaccen/Awesome-Gaussian-Skills 星数(近 15 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 185 --> 251
+    line [190, 191, 192, 193, 194, 198, 200, 204, 208, 209, 210, 211, 215, 231, 246]
 ```
 
-2026-11-22 190 → 2026-12-21 231（+41）
+2026-11-23 190 → 2026-12-22 246（+56）
 
 
 ---

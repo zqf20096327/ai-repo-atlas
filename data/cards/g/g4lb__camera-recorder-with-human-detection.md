@@ -40,6 +40,18 @@
 > L3: Give it a video, get only the clips with people. It runs on your computer, with no server and no account.
 > L34: 2. It looks for people with YOLOX-tiny (Apache-2.0).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "g4lb/camera-recorder-with-human-detection 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-21 17 → 2026-12-22 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f7d828fe4154` · [字段定义](../../DATASET.md)*

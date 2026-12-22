@@ -42,6 +42,18 @@
 > L110: ### 🧠 Data Correlation
 > L112: - **Analysis**: Uses OpenRouter/OpenAI models or a local FLAN model to analyze patterns in collected data.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShadowHorn-io/ShadowHorn 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-21 15 → 2026-12-22 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8c3ba7692ceb` · [字段定义](../../DATASET.md)*

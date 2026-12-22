@@ -1,6 +1,6 @@
 # gmidave/ai-motion-studio
 
-⭐ 214 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
+⭐ 388 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
 
 **为编程 Agent 提供 38 个开源动效/3D/音频工具的统一控制面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gmidave/ai-motion-studio 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 32 --> 230
-    line [48, 170, 214]
+    title "gmidave/ai-motion-studio 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 14 --> 422
+    line [48, 170, 214, 388]
 ```
 
-2026-12-19 48 → 2026-12-21 214（+166）
+2026-12-19 48 → 2026-12-22 388（+340）
 
 
 ---

@@ -1,6 +1,6 @@
 # cyeinfpro/codepier
 
-⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/cyeinfpro/codepier) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cyeinfpro/codepier) · 个人维护 · 中文 README
 
 **自托管工作台：让 MCP 客户端与编程 CLI 安全操作本地开发环境**
 
@@ -46,12 +46,12 @@ CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、
 ```mermaid
 xychart-beta
     title "cyeinfpro/codepier 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

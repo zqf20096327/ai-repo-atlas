@@ -1,6 +1,6 @@
 # SnoringCatGames/surfacer
 
-⭐ 119 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/SnoringCatGames/surfacer) · [官网](https://snoringcat.games/play/squirrel-away) · 个人维护
+⭐ 120 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/SnoringCatGames/surfacer) · [官网](https://snoringcat.games/play/squirrel-away) · 个人维护
 
 **Godot 2D 平台游戏的寻路与角色移动框架**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "SnoringCatGames/surfacer 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 117 --> 120
-    line [118, 119, 119]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 117 --> 121
+    line [118, 119, 120]
 ```
 
-2026-11-22 118 → 2026-12-21 119（+1）
+2026-11-23 118 → 2026-12-22 120（+2）
 
 
 ---

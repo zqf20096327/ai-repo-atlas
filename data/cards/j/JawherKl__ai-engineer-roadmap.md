@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JawherKl/ai-engineer-roadmap 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    title "JawherKl/ai-engineer-roadmap 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 7 --> 16
-    line [8, 12, 15]
+    line [8, 12, 15, 15]
 ```
 
-2026-12-17 8 → 2026-12-21 15（+7）
+2026-12-17 8 → 2026-12-22 15（+7）
 
 
 ---

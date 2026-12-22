@@ -41,6 +41,18 @@
 > L16: - **一句话价值 / What it does:** 装上后，电脑上的 DeepSeek Harness 多出一个手机控制台，人不在电脑前也能发消息派活、看进度、收通知、审批决策、管理会话。 / Adds a phone con
 > L27:  - 插件在电脑上开一个带访问口令的 HTTP 服务（默认只服务局域网），可读写本机 DSH 会话、模型与权限配置；口令泄露等于交出远程操作权。 / The plugin runs a token-protected HTTP s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GamePlayer-1001/DSH-Mobile-Agent-Remote 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1ca009e904f2` · [字段定义](../../DATASET.md)*

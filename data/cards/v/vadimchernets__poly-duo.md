@@ -1,6 +1,6 @@
 # vadimchernets/poly-duo
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/vadimchernets/poly-duo) · [官网](https://polyhelper.ai/duo) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vadimchernets/poly-duo) · [官网](https://polyhelper.ai/duo) · 个人维护
 
 **让手机上已有 ChatGPT 与 Claude 应用一键协同回答并互查**
 
@@ -45,13 +45,13 @@ Poly Duo 是一组开源 Apple Shortcuts（另有 Android 版）：调用 ChatGP
 
 ```mermaid
 xychart-beta
-    title "vadimchernets/poly-duo 星数(近 7 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 6 --> 15
-    line [7, 10, 11, 12, 13, 14, 14]
+    title "vadimchernets/poly-duo 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-15 7 → 2026-12-21 14（+7）
+2026-11-23 10 → 2026-12-22 14（+4）
 
 
 ---

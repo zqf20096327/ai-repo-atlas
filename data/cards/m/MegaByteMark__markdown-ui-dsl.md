@@ -1,6 +1,6 @@
 # MegaByteMark/markdown-ui-dsl
 
-⭐ 25 · MIT · 推送 2026-03-14 · [GitHub](https://github.com/MegaByteMark/markdown-ui-dsl) · 个人维护
+⭐ 26 · MIT · 推送 2026-03-14 · [GitHub](https://github.com/MegaByteMark/markdown-ui-dsl) · 个人维护
 
 **面向 AI 编码代理的文本 UI 线框 DSL 规范**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MegaByteMark/markdown-ui-dsl 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 26（+1）
 
 
 ---

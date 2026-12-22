@@ -1,6 +1,6 @@
 # Fortemi/fortemi
 
-⭐ 31 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Fortemi/fortemi) · 组织维护
+⭐ 32 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Fortemi/fortemi) · 组织维护
 
 **自托管 AI 知识库：混合检索+知识图谱+多模态摄取**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fortemi/fortemi 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 28 --> 32
-    line [30, 29, 30, 31, 31]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 28 --> 33
+    line [30, 29, 30, 31, 32]
 ```
 
-2026-11-22 30 → 2026-12-21 31（+1）
+2026-11-23 30 → 2026-12-22 32（+2）
 
 
 ---

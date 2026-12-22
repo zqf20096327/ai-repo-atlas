@@ -1,6 +1,6 @@
 # IgnazioDS/Substak-MCP
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/Substak-MCP) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/Substak-MCP) · 个人维护
 
 **让 Claude/Cursor 等 AI 客户端管理 Substack 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IgnazioDS/Substak-MCP 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-21 10（+0）
+2026-12-10 10 → 2026-12-22 11（+1）
 
 
 ---

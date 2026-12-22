@@ -1,6 +1,6 @@
 # whthomas/china-laws
 
-⭐ 23 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
 
 **为 Agent/RAG 提供每日同步的中国法律法规全文数据集**
 
@@ -40,6 +40,18 @@
 
 > L3: 每日从国家法律法规数据库（flk.npc.gov.cn）同步的中国法律法规全文数据集：宪法、法律、行政法规、监察法规、司法解释、地方性法规（31 个省级行政区），另补充国家发展改革委、商务部、公安部部门规章，共 3.2 万+ 部。每
 > L37: 4. **Agent-ready**：配套 SKILL.md，9 类只读查询配方可直接执行；也适合作为 RAG 语料或 LLM 微调（SFT）的原始语料。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "whthomas/china-laws 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
+```
+
+2026-12-21 23 → 2026-12-22 24（+1）
 
 
 ---

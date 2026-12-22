@@ -40,6 +40,18 @@
 > L3: A local command-line downloader for CivitAI LoRAs, checkpoints, embeddings, and
 > L10: - Model IDs, model-version IDs, AIR strings, model-page URLs, and download URLs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/CivitAI_Downloader 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-21 16 → 2026-12-22 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e4ce153634c2` · [字段定义](../../DATASET.md)*

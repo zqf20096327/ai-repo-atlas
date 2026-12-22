@@ -1,6 +1,6 @@
 # Sincromisor/Sincromisor
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Sincromisor/Sincromisor) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sincromisor/Sincromisor) · 组织维护
 
 **自托管网页平台：3D 角色语音对话、配音直播与实时语音翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sincromisor/Sincromisor 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 25（+0）
 
 
 ---

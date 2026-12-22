@@ -1,6 +1,6 @@
 # axisvela/praxo-core-nim
 
-⭐ 3 · Nim · MIT · 推送 2026-12-20 · [GitHub](https://github.com/axisvela/praxo-core-nim) · [官网](https://axisvela.github.io/praxo-core/languages/nim/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Nim 版可嵌入 AI agent 框架，带策略/工具/检查点**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 Nim 语言实现（v0.8.0，MIT 许可），提供原生 agent lo
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

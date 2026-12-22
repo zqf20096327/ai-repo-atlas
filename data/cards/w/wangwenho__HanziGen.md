@@ -1,6 +1,6 @@
 # wangwenho/HanziGen
 
-⭐ 177 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wangwenho/HanziGen) · [官网](https://deepwiki.com/wangwenho/HanziGen) · 个人维护 · 中文 README
+⭐ 177 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wangwenho/HanziGen) · [官网](https://deepwiki.com/wangwenho/HanziGen) · 个人维护 · 中文 README
 
 **漢字字型生成與補全系統：為缺字字型生成風格一致字形**
 
@@ -45,13 +45,13 @@ ICCE-Taiwan 2026 論文〈HanziGen〉官方實作，以潛在擴散模型（VQ-V
 
 ```mermaid
 xychart-beta
-    title "wangwenho/HanziGen 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 169 --> 178
-    line [170, 171, 172, 173, 174, 175, 177, 177]
+    title "wangwenho/HanziGen 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 170 --> 178
+    line [171, 172, 173, 174, 175, 177, 177]
 ```
 
-2026-11-22 170 → 2026-12-21 177（+7）
+2026-11-23 171 → 2026-12-22 177（+6）
 
 
 ---

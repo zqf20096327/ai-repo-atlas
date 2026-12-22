@@ -1,6 +1,6 @@
 # odtboun/app-harness
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/odtboun/app-harness) · [官网](https://leftspinai.com) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/odtboun/app-harness) · [官网](https://leftspinai.com) · 组织维护
 
 **移动应用 AI 功能的自托管后端：持久运行、用户隔离**
 
@@ -41,6 +41,18 @@
 > L5: **The self-hostable service behind mobile apps with AI features and agents.** One SDK instead of a
 > L60: **Not** an agent framework, not a BaaS, not an MMP. It is the harness your agent runs on — you bring
 > L49: A server-side execution layer a mobile app plugs into:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "odtboun/app-harness 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

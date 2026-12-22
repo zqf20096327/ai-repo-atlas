@@ -1,6 +1,6 @@
 # microsoft/ArgusAgent
 
-⭐ 162 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/microsoft/ArgusAgent) · [官网](https://argusbot.cn) · 组织维护 · 中文 README
+⭐ 162 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/ArgusAgent) · [官网](https://argusbot.cn) · 组织维护 · 中文 README
 
 **多智能体编排运行时：调度编码 CLI 长时执行研究工程任务**
 
@@ -45,13 +45,13 @@ TypeScript 编写的多智能体运行时，将任务拆分给 Manager、Planner
 
 ```mermaid
 xychart-beta
-    title "microsoft/ArgusAgent 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    title "microsoft/ArgusAgent 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 150 --> 163
-    line [151, 152, 153, 154, 155, 157, 158, 160, 161, 162]
+    line [151, 152, 153, 154, 155, 157, 158, 160, 161, 162, 162]
 ```
 
-2026-11-22 151 → 2026-12-21 162（+11）
+2026-11-23 151 → 2026-12-22 162（+11）
 
 
 ---

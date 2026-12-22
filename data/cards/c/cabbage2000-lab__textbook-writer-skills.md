@@ -1,6 +1,6 @@
 # cabbage2000-lab/textbook-writer-skills
 
-⭐ 60 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cabbage2000-lab/textbook-writer-skills) · [官网](https://github.com/cabbage2000-lab/textbook-writer-skills#readme) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/cabbage2000-lab/textbook-writer-skills) · [官网](https://github.com/cabbage2000-lab/textbook-writer-skills#readme) · 个人维护 · 中文 README
 
 **给教师/创作者的 Claude Code 教材写作 skill 套件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cabbage2000-lab/textbook-writer-skills 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 49 --> 61
-    line [50, 53, 54, 55, 57, 58, 59, 60, 60]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 49 --> 62
+    line [50, 53, 54, 55, 57, 58, 59, 60, 61]
 ```
 
-2026-11-22 50 → 2026-12-21 60（+10）
+2026-11-23 50 → 2026-12-22 61（+11）
 
 
 ---

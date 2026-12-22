@@ -1,10 +1,10 @@
 # YanWenKun/ComfyUI-Docker
 
-⭐ 1,717 · Dockerfile · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/YanWenKun/ComfyUI-Docker) · [官网](https://hub.docker.com/r/yanwk/comfyui-boot) · 个人维护 · 中文 README
+⭐ 1,717 · Dockerfile · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/YanWenKun/ComfyUI-Docker) · [官网](https://hub.docker.com/r/yanwk/comfyui-boot) · 个人维护 · 中文 README
 
-**ComfyUI 的 Docker 镜像集：覆盖 CUDA/ROCm/XPU/CPU 多后端**
+**为 ComfyUI 提供 Docker 镜像与启动脚本的容器化方案**
 
-为 ComfyUI（节点式 AIGC 工作流 GUI）提供预构建 Docker 镜像与 Dockerfile，发布于 Docker Hub。按后端分系列：CUDA（slim 仅含 ComfyUI 与 Manager，megapak 附带开发套件与数十个 Custom Node）、AMD ROCm 6/7、Intel XPU、CPU-only，另有 nightly 测试标签与已归档标签。README 以表格列出各 GPU 架构（Blackwell 至 Maxwell）与 CUDA 12.6/13.0/13.2 版本的兼容关系，说明限制来自 PyTorch 工具链。
+该仓库提供运行 ComfyUI（模块化内容创作引擎）的 Docker 镜像，按 GPU 架构与 CUDA 版本划分多个镜像标签：面向 NVIDIA GPU 的 slim（仅含 ComfyUI 与 ComfyUI-Manager，预装依赖便于后续装自定义节点）与 megapak（一体化打包开发套件与数十个自定义节点插件）两类，另有 nightly 测试版、AMD ROCm、Intel XPU 及纯 CPU 镜像；给出目录初始化的快速启动命令，并附 CUDA 与 GPU 架构的兼容对照表，采用木兰公共许可证第 2 版。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 覆盖 NVIDIA CUDA / AMD ROCm / Intel XPU / CPU 四类后端的镜像标签
-- slim 与 megapak 两种 CUDA 镜像（megapak 含数十个 Custom Node）
-- GPU 架构×CUDA 版本兼容性对照表（Blackwell 至 Maxwell）
-- 提供 nightly 测试标签与已归档 Dockerfile
+- 按 CUDA/ROCm/XPU/CPU 划分多种镜像标签
+- megapak 镜像一体化打包开发套件与数十个自定义节点
+- slim 镜像预装依赖以简化后续自定义节点安装
+- 提供 GPU 架构与 CUDA 版本兼容对照表
 
 ## 适用场景
 
-- 在 NVIDIA/AMD/Intel GPU 服务器上以容器方式运行 ComfyUI
-- 快速获得带常用 Custom Node 的 ComfyUI 一体化环境
-- 在不同 CUDA 版本间选择与显卡架构匹配的镜像
+- 在 NVIDIA/AMD/Intel GPU 环境下以容器方式运行 ComfyUI
+- 快速部署开箱即含大量插件的 ComfyUI 一体化环境
+- 在不同 CUDA 版本的显卡上选择匹配的镜像标签
 
 ## 场景标签
 
- · 领域:AIGC/容器化部署
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: that runs
+> L1: # Docker images for ComfyUI
 > L8: https://github.com/Comfy-Org/ComfyUI[ComfyUI] -
-> L69: * link:cu130-slim-v2/README.adoc[`cu130-slim-v2`] ⭐
+> L9: a modular AI engine for content creation.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "YanWenKun/ComfyUI-Docker 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 1699 --> 1718
-    line [1701, 1700, 1701, 1703, 1704, 1703, 1705, 1708, 1709, 1710, 1711, 1713, 1714, 1715, 1717]
+    line [1700, 1701, 1703, 1704, 1703, 1705, 1708, 1709, 1710, 1711, 1713, 1714, 1715, 1717, 1717]
 ```
 
-2026-11-22 1,701 → 2026-12-21 1,717（+16）
+2026-11-23 1,700 → 2026-12-22 1,717（+17）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `72b233852231` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f6bca25fdd56` · [字段定义](../../DATASET.md)*

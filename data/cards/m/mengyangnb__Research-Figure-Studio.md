@@ -1,6 +1,6 @@
 # mengyangnb/Research-Figure-Studio
 
-⭐ 14 · Python · 推送 2026-12-19 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
+⭐ 20 · Python · 推送 2026-12-19 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
 
 **把论文转成可逐格修改的科研框架图的编辑器与 Codex 技能**
 
@@ -39,6 +39,18 @@
 
 > L3: **把论文画成一张能继续修改的框架图。** 交给 Codex 一篇写好的论文，拿到独立 HTML。拖动模块，改一行公式，双击改一个格子，再导出 Python、SVG 和 PDF。
 > L37: 离线手改和导出不调用模型。启动器在本机发起独立的 Codex 请求，使用已有登录和账号额度，不要求额外 API Key，也不会自动继承当前对话。提交前可以检查选区文字、邻近样式和指令。HTML 与 Python 可能保留素材、图层
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mengyangnb/Research-Figure-Studio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 21
+    line [14, 20]
+```
+
+2026-12-21 14 → 2026-12-22 20（+6）
 
 
 ---

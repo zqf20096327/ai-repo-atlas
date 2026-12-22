@@ -1,6 +1,6 @@
 # lanl/hippynn
 
-⭐ 100 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/lanl/hippynn) · [官网](https://lanl.github.io/hippynn/) · 组织维护
+⭐ 100 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/lanl/hippynn) · [官网](https://lanl.github.io/hippynn/) · 组织维护
 
 **基于 PyTorch 的原子体系机器学习库，训练分子/材料模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lanl/hippynn 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-22"]
     y-axis "stars" 97 --> 101
     line [98, 99, 100, 100]
 ```
 
-2026-11-22 98 → 2026-12-21 100（+2）
+2026-11-23 98 → 2026-12-22 100（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "duartebarbosadev/deep-image-orientation-detection 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-07", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 46, 47, 47]
+    title "duartebarbosadev/deep-image-orientation-detection 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47, 47]
 ```
 
-2026-11-22 44 → 2026-12-21 47（+3）
+2026-11-23 45 → 2026-12-22 47（+2）
 
 
 ---

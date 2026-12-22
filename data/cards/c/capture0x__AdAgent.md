@@ -1,6 +1,6 @@
 # capture0x/AdAgent
 
-⭐ 12 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/capture0x/AdAgent) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/capture0x/AdAgent) · 个人维护
 
 **AI 驱动的 AD 攻防测试 agent，供授权红队自动化执行攻击链**
 
@@ -46,12 +46,12 @@ Standalone 自主 agent，将 59 个 Active Directory 攻击工具按杀伤链�
 ```mermaid
 xychart-beta
     title "capture0x/AdAgent 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 13（+2）
 
 
 ---

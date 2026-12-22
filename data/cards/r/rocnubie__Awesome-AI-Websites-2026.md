@@ -1,6 +1,6 @@
 # rocnubie/Awesome-AI-Websites-2026
 
-⭐ 10 · 推送 2026-05-19 · [GitHub](https://github.com/rocnubie/Awesome-AI-Websites-2026) · [官网](https://flowmusicai.app) · 个人维护
+⭐ 11 · 推送 2026-05-19 · [GitHub](https://github.com/rocnubie/Awesome-AI-Websites-2026) · [官网](https://flowmusicai.app) · 个人维护
 
 **2026 年免费在线 AI 工具网站的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rocnubie/Awesome-AI-Websites-2026 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-12", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-12 10 → 2026-12-21 10（+0）
+2026-12-12 10 → 2026-12-22 11（+1）
 
 
 ---

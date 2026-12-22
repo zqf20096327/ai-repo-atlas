@@ -1,6 +1,6 @@
 # mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide
 
-⭐ 35 · 推送 2026-12-16 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 44 · 推送 2026-12-16 · [GitHub](https://github.com/mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向电商/RPA开发者的 CoreGold 虚拟卡开户与计费隔离教程**
 
@@ -46,12 +46,12 @@ README 以 Google Gemini Decision 2 上线新闻为引子，实际内容是一�
 ```mermaid
 xychart-beta
     title "mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 28 --> 36
-    line [29, 35, 35]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 28 --> 45
+    line [29, 35, 44]
 ```
 
-2026-12-18 29 → 2026-12-21 35（+6）
+2026-12-18 29 → 2026-12-22 44（+15）
 
 
 ---

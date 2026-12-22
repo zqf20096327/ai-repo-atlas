@@ -1,6 +1,6 @@
 # Avyayalaya/agent-prime
 
-⭐ 10 · HTML · MIT · 推送 2026-05-19 · [GitHub](https://github.com/Avyayalaya/agent-prime) · [官网](https://avyayalaya.github.io/agent-prime/) · 个人维护
+⭐ 10 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Avyayalaya/agent-prime) · [官网](https://avyayalaya.github.io/agent-prime/) · 个人维护
 
 **纯 markdown 构建的持久化多 Agent 系统提示框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Avyayalaya/agent-prime 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

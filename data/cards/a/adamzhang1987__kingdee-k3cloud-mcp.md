@@ -1,6 +1,6 @@
 # adamzhang1987/kingdee-k3cloud-mcp
 
-⭐ 122 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/adamzhang1987/kingdee-k3cloud-mcp) · [官网](https://adamzhang1987.github.io/kingdee-k3cloud-mcp/) · 个人维护 · 中文 README
+⭐ 122 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/adamzhang1987/kingdee-k3cloud-mcp) · [官网](https://adamzhang1987.github.io/kingdee-k3cloud-mcp/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 自然语言操作金蝶云星空 ERP**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adamzhang1987/kingdee-k3cloud-mcp 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 109 --> 123
-    line [110, 111, 112, 113, 115, 116, 117, 118, 119, 120, 121, 122, 122]
+    title "adamzhang1987/kingdee-k3cloud-mcp 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 110 --> 123
+    line [111, 112, 113, 115, 116, 117, 118, 119, 120, 121, 122, 122]
 ```
 
-2026-11-22 110 → 2026-12-21 122（+12）
+2026-11-23 111 → 2026-12-22 122（+11）
 
 
 ---

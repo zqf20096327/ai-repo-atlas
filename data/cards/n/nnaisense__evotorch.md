@@ -1,6 +1,6 @@
 # nnaisense/evotorch
 
-⭐ 1,155 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nnaisense/evotorch) · [官网](https://evotorch.ai) · 组织维护
+⭐ 1,155 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nnaisense/evotorch) · [官网](https://evotorch.ai) · 组织维护
 
 **给研究与开发者的 PyTorch 进化计算与神经进化库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nnaisense/evotorch 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-17", "2026-12-22"]
     y-axis "stars" 1151 --> 1156
     line [1152, 1153, 1154, 1155, 1155]
 ```
 
-2026-11-22 1,152 → 2026-12-21 1,155（+3）
+2026-11-23 1,152 → 2026-12-22 1,155（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # peremartra/Rearchitecting-LLMs
 
-⭐ 85 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/peremartra/Rearchitecting-LLMs) · [官网](https://hubs.la/Q040tvsK0) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 结构化优化教程书配套代码：剪枝/蒸馏/量化实践**
 
@@ -11,7 +11,7 @@ Manning 图书《Rearchitecting LLMs》官方代码仓库，包含 13 章配套 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

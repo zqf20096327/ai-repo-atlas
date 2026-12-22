@@ -1,6 +1,6 @@
 # nums-ai/tfm-toolkit
 
-⭐ 4 · Python · 推送 2026-12-20 · [GitHub](https://github.com/nums-ai/tfm-toolkit) · 组织维护
+⭐ 4 · Python · 推送 2026-12-21 · [GitHub](https://github.com/nums-ai/tfm-toolkit) · 组织维护
 
 **为 AI agent 与研究者提供表格基础模型的上下文工程与可解释性工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nums-ai/tfm-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-21 4（+0）
+2026-12-18 4 → 2026-12-22 4（+0）
 
 
 ---

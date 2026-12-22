@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "aalbata/machine-learning-for-cybersecurity 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27, 27]
+    title "aalbata/machine-learning-for-cybersecurity 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-22 23 → 2026-12-21 27（+4）
+2026-11-23 24 → 2026-12-22 27（+3）
 
 
 ---

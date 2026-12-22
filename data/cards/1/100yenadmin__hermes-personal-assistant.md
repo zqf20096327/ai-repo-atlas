@@ -1,6 +1,6 @@
 # 100yenadmin/hermes-personal-assistant
 
-⭐ 406 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
+⭐ 407 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
 **Hermes 代理的个人事务插件：代填表单并在最后一步等待确认**
 
@@ -45,13 +45,13 @@ Hermes 的持久化个人事务层插件（v0.11.0，要求 Hermes >= 0.21.1）�
 
 ```mermaid
 xychart-beta
-    title "100yenadmin/hermes-personal-assistant 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21"]
+    title "100yenadmin/hermes-personal-assistant 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 0 --> 448
-    line [8, 10, 160, 159, 160, 224, 406, 408, 407, 406]
+    line [8, 10, 160, 159, 160, 224, 406, 408, 407, 406, 407]
 ```
 
-2026-11-22 8 → 2026-12-21 406（+398）
+2026-11-23 8 → 2026-12-22 407（+399）
 
 
 ---

@@ -1,6 +1,6 @@
 # isuzu-shiranui/UnityMCP
 
-⭐ 352 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
+⭐ 352 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
 
 **让 AI agent 与命令行直接操控 Unity Editor 的 MCP 框架**
 
@@ -45,12 +45,12 @@ Unity Editor 插件与配套 CLI：Editor 自身在 127.0.0.1 上以 Streamable 
 ```mermaid
 xychart-beta
     title "isuzu-shiranui/UnityMCP 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 343 --> 353
-    line [344, 345, 346, 347, 348, 350, 351, 352]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 344 --> 353
+    line [345, 346, 347, 348, 350, 351, 352, 352]
 ```
 
-2026-11-22 344 → 2026-12-21 352（+8）
+2026-11-23 345 → 2026-12-22 352（+7）
 
 
 ---

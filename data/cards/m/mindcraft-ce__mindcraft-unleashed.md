@@ -1,6 +1,6 @@
 # mindcraft-ce/mindcraft-unleashed
 
-⭐ 7 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mindcraft-ce/mindcraft-unleashed) · [官网](https://docs.mindcraft-ce.com/unleashed/) · 组织维护
+⭐ 8 · Kotlin · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mindcraft-ce/mindcraft-unleashed) · [官网](https://docs.mindcraft-ce.com/unleashed/) · 组织维护
 
 **让 AI 玩家运行在真实 Minecraft 客户端内的 Fabric/NeoForge 模组**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mindcraft-ce/mindcraft-unleashed 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 7, 7]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 7, 8]
 ```
 
-2026-12-16 3 → 2026-12-21 7（+4）
+2026-12-16 3 → 2026-12-22 8（+5）
 
 
 ---

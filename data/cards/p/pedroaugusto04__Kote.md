@@ -1,6 +1,6 @@
 # pedroaugusto04/Kote
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/pedroaugusto04/Kote) · [官网](https://pedro-duarte.ddns.net/kote/) · 个人维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/pedroaugusto04/Kote) · [官网](https://pedro-duarte.ddns.net/kote/) · 个人维护
 
 **自动捕获 AI 会话与开发上下文的开发者记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pedroaugusto04/Kote 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-22 19 → 2026-12-21 18（-1）
+2026-11-23 19 → 2026-12-22 18（-1）
 
 
 ---

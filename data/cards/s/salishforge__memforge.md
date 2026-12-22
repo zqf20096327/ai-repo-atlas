@@ -1,6 +1,6 @@
 # salishforge/memforge
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/salishforge/memforge) · [官网](https://github.com/salishforge/memforge#readme) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/salishforge/memforge) · [官网](https://github.com/salishforge/memforge#readme) · 组织维护
 
 **给 AI agent 的三层记忆系统：休眠周期改写强化知识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salishforge/memforge 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

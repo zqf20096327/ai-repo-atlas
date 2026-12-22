@@ -1,6 +1,6 @@
 # detroittommy879/aicodeprep-gui
 
-⭐ 274 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/detroittommy879/aicodeprep-gui) · [官网](https://wuu73.org/aicp) · 个人维护
+⭐ 275 · Python · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/detroittommy879/aicodeprep-gui) · [官网](https://wuu73.org/aicp) · 个人维护
 
 **把选定项目文件打包成单个上下文块的桌面 GUI，供粘贴到 AI 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "detroittommy879/aicodeprep-gui 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 273 --> 275
-    line [274, 274]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 273 --> 276
+    line [274, 275]
 ```
 
-2026-11-22 274 → 2026-12-21 274（+0）
+2026-11-23 274 → 2026-12-22 275（+1）
 
 
 ---

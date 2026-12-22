@@ -1,6 +1,6 @@
 # rigspark/rigspark
 
-⭐ 28 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/rigspark/rigspark) · [官网](https://www.rigspark.ai/) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rigspark/rigspark) · [官网](https://www.rigspark.ai/) · 个人维护
 
 **本地运行开源模型的桌面应用：聊天/图像/视频/语音与硬件适配检查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rigspark/rigspark 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-13", "2026-12-22"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-22 25 → 2026-12-21 28（+3）
+2026-11-23 25 → 2026-12-22 28（+3）
 
 
 ---

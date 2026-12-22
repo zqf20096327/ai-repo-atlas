@@ -1,6 +1,6 @@
 # ultralytics/yolo11
 
-⭐ 61 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护 · 中文 README
+⭐ 62 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolo11) · [官网](https://platform.ultralytics.com/ultralytics/yolo11) · 组织维护 · 中文 README
 
 **开发者用 YOLO11 快速上手页：六类视觉任务的发现与安装入口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ultralytics/yolo11 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 47 --> 62
-    line [48, 49, 50, 51, 54, 55, 56, 57, 61, 61]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 47 --> 63
+    line [48, 49, 50, 51, 54, 55, 56, 57, 61, 62]
 ```
 
-2026-11-22 48 → 2026-12-21 61（+13）
+2026-11-23 48 → 2026-12-22 62（+14）
 
 
 ---

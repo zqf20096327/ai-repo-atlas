@@ -1,6 +1,6 @@
 # teo-nex/Sky
 
-⭐ 125 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护
+⭐ 129 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护
 
 **为 Codex 等 MCP agent 降低代码与 PR 审查成本的工具**
 
@@ -40,6 +40,18 @@ Sky 是面向 Codex 及其他 MCP agent 的编码工具：主 agent 设定目标
 > L6: **Sky is a coding tool for Codex and other MCP agents.** Your agent sets the goal. Sky gives a lower-cost model the 
 > L18: ## Try it in Codex
 > L85: For another MCP client, `agent-config` prints settings. Use Docker or Podman on Linux x64 and Docker Desktop for ex
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "teo-nex/Sky 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 124 --> 130
+    line [125, 129]
+```
+
+2026-12-21 125 → 2026-12-22 129（+4）
 
 
 ---

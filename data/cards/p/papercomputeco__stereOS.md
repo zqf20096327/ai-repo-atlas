@@ -1,6 +1,6 @@
 # papercomputeco/stereOS
 
-⭐ 509 · Nix · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/papercomputeco/stereOS) · [官网](https://stereos.ai) · 组织维护
+⭐ 510 · Nix · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/papercomputeco/stereOS) · [官网](https://stereos.ai) · 组织维护
 
 **为 AI agent 定制加固的 Linux 操作系统（NixOS 构建）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "papercomputeco/stereOS 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 505 --> 510
-    line [506, 507, 508, 507, 508, 509, 509]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 505 --> 511
+    line [506, 507, 508, 507, 508, 509, 510]
 ```
 
-2026-11-22 506 → 2026-12-21 509（+3）
+2026-11-23 506 → 2026-12-22 510（+4）
 
 
 ---

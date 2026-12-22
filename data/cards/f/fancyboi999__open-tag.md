@@ -1,6 +1,6 @@
 # fancyboi999/open-tag
 
-⭐ 221 · TypeScript · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/fancyboi999/open-tag) · [官网](https://getopentag.com) · 个人维护 · 中文 README
+⭐ 220 · TypeScript · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/fancyboi999/open-tag) · [官网](https://getopentag.com) · 个人维护 · 中文 README
 
 **自托管的人机 AI agent 协作工作区，Claude Tag 开源替代**
 
@@ -47,12 +47,12 @@ Slack 风格的自托管协作平台，人与 AI agent（Claude Code、Codex、G
 ```mermaid
 xychart-beta
     title "fancyboi999/open-tag 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-22"]
     y-axis "stars" 217 --> 222
-    line [218, 220, 221, 220, 219, 221, 220, 221, 221]
+    line [218, 220, 221, 220, 219, 221, 220, 221, 220]
 ```
 
-2026-11-22 218 → 2026-12-21 221（+3）
+2026-11-23 218 → 2026-12-22 220（+2）
 
 
 ---

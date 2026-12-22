@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-claude-fable-5-1
 
-⭐ 18 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5-1) · 组织维护
+⭐ 17 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5-1) · 组织维护
 
 **Claude Fable 5.1 用例策展清单：104 条案例与迁移/定价证据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-claude-fable-5-1 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    line [17, 18, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

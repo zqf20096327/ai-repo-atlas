@@ -1,6 +1,6 @@
 # OrionStarAI/EasyCode
 
-⭐ 423 · TypeScript · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/OrionStarAI/EasyCode) · [官网](https://easycode.bot) · 组织维护 · 中文 README
+⭐ 422 · TypeScript · Apache-2.0 · 推送 2026-06-17 · [GitHub](https://github.com/OrionStarAI/EasyCode) · [官网](https://easycode.bot) · 组织维护 · 中文 README
 
 **给开发者的 CLI/VS Code AI 编程助手，支持多模型接入与任务派发**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrionStarAI/EasyCode 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 419 --> 424
-    line [420, 421, 422, 423, 423]
+    line [420, 421, 422, 423, 422]
 ```
 
-2026-11-22 420 → 2026-12-21 423（+3）
+2026-11-23 420 → 2026-12-22 422（+2）
 
 
 ---

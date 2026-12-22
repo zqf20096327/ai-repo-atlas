@@ -1,6 +1,6 @@
 # int2t05/Cognik
 
-⭐ 11 · Go · MIT · 推送 2026-09-06 · [GitHub](https://github.com/int2t05/Cognik) · 个人维护 · 中文 README
+⭐ 11 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/int2t05/Cognik) · 个人维护 · 中文 README
 
 **自托管 Agentic RAG 知识库：自动采集、检索并回写知识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "int2t05/Cognik 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

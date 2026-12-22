@@ -1,6 +1,6 @@
 # rpglab/ECE6378-ML4PS
 
-⭐ 18 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/rpglab/ECE6378-ML4PS) · [官网](https://rpglab.github.io/resources/ECE6378-ML4PS/) · 组织维护
+⭐ 19 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-13 · [GitHub](https://github.com/rpglab/ECE6378-ML4PS) · [官网](https://rpglab.github.io/resources/ECE6378-ML4PS/) · 组织维护
 
 **面向研究生的电力系统机器学习课程开源材料包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rpglab/ECE6378-ML4PS 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 10 --> 19
-    line [11, 15, 17, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 10 --> 20
+    line [11, 15, 17, 18, 19]
 ```
 
-2026-12-16 11 → 2026-12-21 18（+7）
+2026-12-16 11 → 2026-12-22 19（+8）
 
 
 ---

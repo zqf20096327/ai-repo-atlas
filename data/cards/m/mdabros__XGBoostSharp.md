@@ -1,6 +1,6 @@
 # mdabros/XGBoostSharp
 
-⭐ 23 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mdabros/XGBoostSharp) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mdabros/XGBoostSharp) · 个人维护
 
 **XGBoost 的 .NET 包装库，在 C# 中提供 Python 风格 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mdabros/XGBoostSharp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

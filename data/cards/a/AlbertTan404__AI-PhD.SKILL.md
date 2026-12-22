@@ -1,6 +1,6 @@
 # AlbertTan404/AI-PhD.SKILL
 
-⭐ 36 · 推送 2026-11-27 · [GitHub](https://github.com/AlbertTan404/AI-PhD.SKILL) · [官网](https://www.xiaohongshu.com/user/profile/673b4c44000000001d02d37e) · 个人维护 · 中文 README
+⭐ 37 · 推送 2026-11-27 · [GitHub](https://github.com/AlbertTan404/AI-PhD.SKILL) · [官网](https://www.xiaohongshu.com/user/profile/673b4c44000000001d02d37e) · 个人维护 · 中文 README
 
 **面向 AI 博士生与研究者的科研方法开放笔记集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlbertTan404/AI-PhD.SKILL 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    title "AlbertTan404/AI-PhD.SKILL 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37]
 ```
 
-2026-11-22 34 → 2026-12-21 36（+2）
+2026-11-23 34 → 2026-12-22 37（+3）
 
 
 ---

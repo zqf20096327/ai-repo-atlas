@@ -1,6 +1,6 @@
 # 2090-labs/forkbase
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/2090-labs/forkbase) · [官网](https://forkbase.tech) · 组织维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/2090-labs/forkbase) · [官网](https://forkbase.tech) · 组织维护
 
 **面向 AI Agent 的后端平台：数据 fork、策略合并、逐行撤销**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "2090-labs/forkbase 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21"]
+    title "2090-labs/forkbase 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 18
-    line [10, 11, 16, 17, 15, 16, 15]
+    line [10, 11, 16, 17, 15, 16, 15, 16]
 ```
 
-2026-12-07 10 → 2026-12-21 15（+5）
+2026-12-07 10 → 2026-12-22 16（+6）
 
 
 ---

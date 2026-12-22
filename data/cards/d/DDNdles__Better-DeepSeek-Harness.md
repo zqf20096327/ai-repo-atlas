@@ -1,6 +1,6 @@
 # DDNdles/Better-DeepSeek-Harness
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/DDNdles/Better-DeepSeek-Harness) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/DDNdles/Better-DeepSeek-Harness) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 用户的 21 插件一站式合集包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DDNdles/Better-DeepSeek-Harness 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 12
-    line [3, 5, 9, 10, 11, 11]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 13
+    line [3, 5, 9, 10, 11, 12]
 ```
 
-2026-12-16 3 → 2026-12-21 11（+8）
+2026-12-16 3 → 2026-12-22 12（+9）
 
 
 ---

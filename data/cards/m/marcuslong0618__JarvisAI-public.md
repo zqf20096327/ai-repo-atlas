@@ -1,6 +1,6 @@
 # marcuslong0618/JarvisAI-public
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/marcuslong0618/JarvisAI-public) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/marcuslong0618/JarvisAI-public) · 个人维护 · 中文 README
 
 **本地优先的跨端个人 AI 助手：手机+桌面+云账户**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "marcuslong0618/JarvisAI-public 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-21 4（+0）
+2026-12-10 4 → 2026-12-22 4（+0）
 
 
 ---

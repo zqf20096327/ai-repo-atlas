@@ -1,6 +1,6 @@
 # BOWLUNA/dsh-custom-mode
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/BOWLUNA/dsh-custom-mode) · [官网](https://www.npmjs.com/package/dsh-custom-mode) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/BOWLUNA/dsh-custom-mode) · [官网](https://www.npmjs.com/package/dsh-custom-mode) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：编辑助手的系统提示词与插件开关**
 
@@ -45,12 +45,12 @@ dsh-custom-mode 是 DeepSeek Harness（dsh）宿主的一个插件，版本 2.3.
 ```mermaid
 xychart-beta
     title "BOWLUNA/dsh-custom-mode 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

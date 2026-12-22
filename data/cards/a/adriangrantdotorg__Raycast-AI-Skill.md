@@ -1,6 +1,6 @@
 # adriangrantdotorg/Raycast-AI-Skill
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/adriangrantdotorg/Raycast-AI-Skill) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/adriangrantdotorg/Raycast-AI-Skill) · 个人维护
 
 **教 AI 编码助手正确生成 Raycast 命令与扩展的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adriangrantdotorg/Raycast-AI-Skill 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-18", "2026-12-22"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 14（+3）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

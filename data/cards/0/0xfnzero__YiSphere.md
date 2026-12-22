@@ -1,6 +1,6 @@
 # 0xfnzero/YiSphere
 
-⭐ 17 · Python · 推送 2026-10-22 · [GitHub](https://github.com/0xfnzero/YiSphere) · [官网](https://fnzero.dev/) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-21 · [GitHub](https://github.com/0xfnzero/YiSphere) · [官网](https://fnzero.dev/) · 个人维护 · 中文 README
 
 **面向用户的 AI 传统术数对话应用：易经占卜、八字排盘、择日取名**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xfnzero/YiSphere 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # TreeAI-Lab/Awesome-KV-Cache-Management
 
-⭐ 377 · 推送 2026-07-16 · [GitHub](https://github.com/TreeAI-Lab/Awesome-KV-Cache-Management) · 组织维护
+⭐ 378 · 推送 2026-07-16 · [GitHub](https://github.com/TreeAI-Lab/Awesome-KV-Cache-Management) · 组织维护
 
 **LLM KV Cache 管理加速方向的论文综述清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TreeAI-Lab/Awesome-KV-Cache-Management 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 372 --> 378
-    line [374, 373, 374, 376, 377, 377]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 372 --> 379
+    line [374, 373, 374, 376, 377, 378]
 ```
 
-2026-11-22 374 → 2026-12-21 377（+3）
+2026-11-23 374 → 2026-12-22 378（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # hogeheer499-commits/strix-halo-guide
 
-⭐ 386 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
+⭐ 386 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
 **面向 Strix Halo 硬件用户的本地 LLM 部署指南与基准集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hogeheer499-commits/strix-halo-guide 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 372 --> 387
     line [374, 373, 374, 375, 376, 379, 381, 382, 384, 386, 386]
 ```
 
-2026-11-22 374 → 2026-12-21 386（+12）
+2026-11-23 374 → 2026-12-22 386（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThinkFlowLab/openSkydive
 
-⭐ 166 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护
+⭐ 214 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护
 
 **开源桌面智能体：语音/文本/MCP 控制电脑操作，支持任意模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/openSkydive 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 181
-    line [12, 91, 126, 142, 166]
+    title "ThinkFlowLab/openSkydive 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 234
+    line [12, 91, 126, 142, 166, 214]
 ```
 
-2026-12-17 12 → 2026-12-21 166（+154）
+2026-12-17 12 → 2026-12-22 214（+202）
 
 
 ---

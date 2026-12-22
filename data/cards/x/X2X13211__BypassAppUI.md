@@ -1,6 +1,6 @@
 # X2X13211/BypassAppUI
 
-⭐ 35 · C# · 推送 2026-12-18 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
+⭐ 41 · C# · 推送 2026-12-20 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
 
 **Windows 图形界面，自动更新并统一管理 Zapret 与 Antigravity Bypass**
 
@@ -40,6 +40,18 @@
 > L37: ### 1. Antigravity Bypass
 > L47: ### 2. Zapret (YouTube / Discord)
 > L56: - **Две темы оформления**: переключатель в шапке плавно меняет оформление между темами **«Grafit»** и **«Ocean»**.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "X2X13211/BypassAppUI 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 34 --> 42
+    line [35, 41]
+```
+
+2026-12-21 35 → 2026-12-22 41（+6）
 
 
 ---

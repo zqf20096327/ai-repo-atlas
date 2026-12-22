@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21"]
+    title "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14]
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-12-13 11 → 2026-12-21 14（+3）
+2026-12-13 11 → 2026-12-22 14（+3）
 
 
 ---

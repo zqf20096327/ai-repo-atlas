@@ -1,6 +1,6 @@
 # zhu-j-faceonlive/diffusers.js
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/diffusers.js) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js) · 个人维护
+⭐ 130 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/diffusers.js) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js) · 个人维护
 
 **在浏览器中用 WebGPU 生成图像/视频/音乐的库**
 
@@ -39,6 +39,18 @@
 
 > L3: **Run diffusion models on the user's own GPU with WebGPU. No server, no API key, no per-image bill.**
 > L26: - **More than images.** Text to image, image editing, upscaling, text to video and text to music, all in one packag
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhu-j-faceonlive/diffusers.js 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 27 --> 139
+    line [36, 130]
+```
+
+2026-12-21 36 → 2026-12-22 130（+94）
 
 
 ---

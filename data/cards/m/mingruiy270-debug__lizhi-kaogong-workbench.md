@@ -1,6 +1,6 @@
 # mingruiy270-debug/lizhi-kaogong-workbench
 
-⭐ 16 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/mingruiy270-debug/lizhi-kaogong-workbench) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-08-18 · [GitHub](https://github.com/mingruiy270-debug/lizhi-kaogong-workbench) · 个人维护 · 中文 README
 
 **本地优先的公考学习工作台，可选接入云端或本地 AI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingruiy270-debug/lizhi-kaogong-workbench 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-09", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16]
+    title "mingruiy270-debug/lizhi-kaogong-workbench 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-09", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-22 12 → 2026-12-21 16（+4）
+2026-11-23 12 → 2026-12-22 17（+5）
 
 
 ---

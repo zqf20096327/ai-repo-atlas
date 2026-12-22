@@ -1,6 +1,6 @@
 # XXXzhouhan/dafeiyu-wechat-ai
 
-⭐ 24 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/XXXzhouhan/dafeiyu-wechat-ai) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/XXXzhouhan/dafeiyu-wechat-ai) · 个人维护 · 中文 README
 
 **在 Windows 微信小号上运行的微信群/私聊 AI 自动回复机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XXXzhouhan/dafeiyu-wechat-ai 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 19 --> 26
+    line [20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-22 20 → 2026-12-21 24（+4）
+2026-11-23 20 → 2026-12-22 25（+5）
 
 
 ---

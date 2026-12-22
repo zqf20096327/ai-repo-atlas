@@ -1,6 +1,6 @@
 # glitchoff/siora
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/glitchoff/siora) · [官网](https://sioralabs.com) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/glitchoff/siora) · [官网](https://sioralabs.com) · 个人维护
 
 **自托管 AI 聊天工作区：持久 agent、BYOK 模型与 MCP 连接器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "glitchoff/siora 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 5 --> 8
-    line [6, 7]
+    title "glitchoff/siora 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-20 6 → 2026-12-21 7（+1）
+2026-12-20 6 → 2026-12-22 8（+2）
 
 
 ---

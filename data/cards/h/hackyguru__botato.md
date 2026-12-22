@@ -1,6 +1,6 @@
 # hackyguru/botato
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/hackyguru/botato) · [官网](https://botato.hackyguru.com) · 个人维护
+⭐ 52 · TypeScript · Apache-2.0 · 推送 2026-09-24 · [GitHub](https://github.com/hackyguru/botato) · [官网](https://botato.hackyguru.com) · 个人维护
 
 **本地优先的常驻 AI bot 桌面应用：自管模型与机器人的聊天室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hackyguru/botato 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 48 --> 52
-    line [49, 51, 51]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 48 --> 53
+    line [49, 51, 52]
 ```
 
-2026-11-22 49 → 2026-12-21 51（+2）
+2026-11-23 49 → 2026-12-22 52（+3）
 
 
 ---

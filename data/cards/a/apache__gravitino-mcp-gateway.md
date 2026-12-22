@@ -1,6 +1,6 @@
 # apache/gravitino-mcp-gateway
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/apache/gravitino-mcp-gateway) · [官网](https://gravitino.apache.org) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/apache/gravitino-mcp-gateway) · [官网](https://gravitino.apache.org) · 组织维护
 
 **MCP 服务器的安全认证网关：统一登录、访问控制与审计**
 
@@ -46,12 +46,12 @@ Apache Gravitino 项目下的 MCP 网关：用户通过 Okta/Keycloak/Microsoft 
 ```mermaid
 xychart-beta
     title "apache/gravitino-mcp-gateway 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-03 4 → 2026-12-21 4（+0）
+2026-12-03 4 → 2026-12-22 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # stevereiner/flexible-graphrag
 
-⭐ 208 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
+⭐ 209 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/stevereiner/flexible-graphrag) · [官网](https://stevereiner.github.io/flexible-graphrag/) · 个人维护
 
 **面向企业的 GraphRAG/RAG 上下文平台：文档入图谱、混合检索与 AI 问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stevereiner/flexible-graphrag 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-04", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 203 --> 209
-    line [204, 205, 207, 208, 208]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-04", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 203 --> 210
+    line [204, 205, 207, 208, 209]
 ```
 
-2026-11-22 204 → 2026-12-21 208（+4）
+2026-11-23 204 → 2026-12-22 209（+5）
 
 
 ---

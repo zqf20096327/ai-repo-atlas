@@ -1,6 +1,6 @@
 # aigengame/aseprite-automation
 
-⭐ 32 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aigengame/aseprite-automation) · [官网](https://aigengame.xyz/aseprite-automation/) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/aigengame/aseprite-automation) · [官网](https://aigengame.xyz/aseprite-automation/) · 组织维护 · 中文 README
 
 **让 AI agent 通过 CLI/Skill/MCP 创建与导出 Aseprite 像素动画**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aigengame/aseprite-automation 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-03", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 26 --> 33
-    line [27, 28, 29, 30, 32]
+    title "aigengame/aseprite-automation 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 30, 32, 33]
 ```
 
-2026-11-22 27 → 2026-12-21 32（+5）
+2026-11-23 27 → 2026-12-22 33（+6）
 
 
 ---

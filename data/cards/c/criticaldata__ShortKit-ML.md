@@ -1,6 +1,6 @@
 # criticaldata/ShortKit-ML
 
-⭐ 19 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/criticaldata/ShortKit-ML) · [官网](https://criticaldata.github.io/ShortKit-ML/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/criticaldata/ShortKit-ML) · [官网](https://criticaldata.github.io/ShortKit-ML/) · 组织维护
 
 **检测嵌入中捷径学习/敏感属性泄漏的本地审计工具包**
 
@@ -45,12 +45,12 @@ ShortKit-ML 是一个检测机器学习嵌入中捷径学习的 Python 工具包
 ```mermaid
 xychart-beta
     title "criticaldata/ShortKit-ML 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 20（+1）
 
 
 ---

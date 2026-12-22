@@ -1,10 +1,10 @@
 # HKUDS/LightRAG
 
-⭐ 41,243 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
+⭐ 41,253 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
 
-**给开发者的图结构 RAG 框架：知识图谱+向量检索的问答服务**
+**给开发者用的图结构 RAG 框架与服务**
 
-HKUDS 出品的检索增强生成框架，将文档解析后抽取实体构建知识图谱，结合向量检索提供 naive/local/global/hybrid 等查询模式，并附带 lightrag-server（REST API + WebUI）。支持 PostgreSQL/Neo4j/MongoDB/OpenSearch 等统一存储后端、重排序、引用溯源、RAGAS 评测与 Langfuse 追踪，经 RAG-Anything 合并支持 MinerU/Docling 多模态解析。安装方式覆盖 PyPI、源码（uv 管理）与 Docker Compose；默认绑定 0.0.0.0 且认证关闭，README 提示需配置 API key 或绑定私有地址。
+HKUDS 团队开发的检索增强生成框架，将文档抽取为知识图谱并支持多模式检索查询，配套提供 REST API 服务器与 WebUI。支持多种存储后端（PostgreSQL、Neo4j、MongoDB、OpenSearch 及本地文件）、文本分块策略可选、角色化 LLM 配置、重排序、引用溯源与多模态解析（经 MinerU/Docling）。可通过 PyPI、源码或 Docker Compose 部署，默认需配置 LLM 与 embedding 的 API key。
 
 ## 筛选速览
 
@@ -27,39 +27,39 @@ HKUDS 出品的检索增强生成框架，将文档解析后抽取实体构建�
 
 ## 能力要点
 
-- 知识图谱抽取与多种查询模式，支持引用溯源
-- 多存储后端：PostgreSQL/Neo4j/MongoDB/OpenSearch 统一方案
-- RAGAS 评测与 Langfuse 追踪集成，API 返回检索上下文
-- 交互式 setup wizard 与 Docker 部署（含离线部署指引）
+- 知识图谱索引与检索流程，支持重排序查询模式
+- 四种存储角色可独立配置不同 LLM（EXTRACT/QUERY/KEYWORDS/VLM）
+- 内置 API 服务器与 WebUI，PyPI 包预编译前端
+- 集成 RAGAS 评估与 Langfuse 追踪
 
 ## 适用场景
 
-- 为自有文档库搭建带知识图谱的检索问答服务
-- 处理 PDF/Office/表格等多模态文档的 RAG 管道
-- 对 RAG 系统做检索质量评测与链路追踪
+- 把一批文档建成知识图谱做问答检索
+- 私有化部署一个带 WebUI 的 RAG 服务
+- 对 RAG 管道做检索精度评估与链路追踪
 
 ## 场景标签
 
-`RAG` `知识图谱` `文档解析` `模型评测` · 领域:评测与运维
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: # 🚀 LightRAG: Simple and Fast Retrieval-Augmented Generation
 > L31: - [2024.11]🎯[New Feature] Introducing the LightRAG WebUI — an interface that allows you to insert, query, and visua
-> L18: - [2025.11]🎯[New Feature]: Integrated **RAGAS for Evaluation** and **Langfuse for Tracing**. Updated the API to ret
+> L121: Open `http://localhost:9621/webui` for the WebUI. The interactive REST API docs are at `http://localhost:9621/docs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "HKUDS/LightRAG 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 40762 --> 41286
-    line [40805, 40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039, 41053, 41062, 41094, 41109, 41124, 41146, 41165, 41180, 41192, 41218, 41223, 41233, 41243]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 40772 --> 41296
+    line [40815, 40836, 40867, 40891, 40909, 40923, 40941, 40967, 40993, 41012, 41029, 41039, 41053, 41062, 41094, 41109, 41124, 41146, 41165, 41180, 41192, 41218, 41223, 41233, 41243, 41253]
 ```
 
-2026-11-22 40,805 → 2026-12-21 41,243（+438）
+2026-11-23 40,815 → 2026-12-22 41,253（+438）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1dd6ad1ae009` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1c354cf2cd55` · [字段定义](../../DATASET.md)*

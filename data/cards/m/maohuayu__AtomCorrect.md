@@ -1,6 +1,6 @@
 # maohuayu/AtomCorrect
 
-⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/maohuayu/AtomCorrect) · [官网](https://pypi.org/project/atomcorrect/) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/maohuayu/AtomCorrect) · [官网](https://pypi.org/project/atomcorrect/) · 个人维护 · 中文 README
 
 **面向大气科研的模型偏差校正与评估工具包**
 
@@ -47,12 +47,12 @@ Python 工具包，用于将大气模式（CMAQ/MCIP/WRF 生态）模拟与站�
 ```mermaid
 xychart-beta
     title "maohuayu/AtomCorrect 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-19 5 → 2026-12-21 5（+0）
+2026-12-19 5 → 2026-12-22 5（+0）
 
 
 ---

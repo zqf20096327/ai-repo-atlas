@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Arkya-AI/claude-additional-models-mcp 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-21"]
+    title "Arkya-AI/claude-additional-models-mcp 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 45 --> 48
-    line [47, 46, 47, 47]
+    line [46, 47, 47]
 ```
 
-2026-11-22 47 → 2026-12-21 47（+0）
+2026-11-23 46 → 2026-12-22 47（+1）
 
 
 ---

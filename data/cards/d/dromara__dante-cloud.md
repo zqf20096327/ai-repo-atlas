@@ -1,6 +1,6 @@
 # dromara/dante-cloud
 
-⭐ 971 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
+⭐ 971 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
 
 **企业级云原生微服务基座，一套代码切换微服务与单体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dromara/dante-cloud 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21"]
+    title "dromara/dante-cloud 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-22"]
     y-axis "stars" 970 --> 974
-    line [971, 972, 973, 972, 971, 971]
+    line [972, 973, 972, 971, 971]
 ```
 
-2026-11-22 971 → 2026-12-21 971（+0）
+2026-11-23 972 → 2026-12-22 971（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # xggaxlc/pi-bot
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xggaxlc/pi-bot) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xggaxlc/pi-bot) · 个人维护 · 中文 README
 
 **自托管多智能体平台：在自己的机器上长期运行一队 AI Bot**
 
@@ -47,12 +47,12 @@ Pi-Bot 是在本地机器上运行多个持久化 AI Agent（Bot）的自托管�
 ```mermaid
 xychart-beta
     title "xggaxlc/pi-bot 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-21 5（+2）
+2026-12-16 3 → 2026-12-22 5（+2）
 
 
 ---

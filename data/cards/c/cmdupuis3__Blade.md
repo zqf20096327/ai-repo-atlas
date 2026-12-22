@@ -1,6 +1,6 @@
 # cmdupuis3/Blade
 
-⭐ 11 · F# · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/cmdupuis3/Blade) · 个人维护
+⭐ 11 · F# · LGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/cmdupuis3/Blade) · 个人维护
 
 **面向科学与统计计算的数组函数式编程语言**
 
@@ -45,12 +45,12 @@ Blade 是一门通用数组函数式编程语言，主要面向复杂网格结�
 ```mermaid
 xychart-beta
     title "cmdupuis3/Blade 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

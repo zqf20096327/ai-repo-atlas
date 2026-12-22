@@ -1,6 +1,6 @@
 # xiaohanzhang2005/Minor-Detection
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/xiaohanzhang2005/Minor-Detection) · 个人维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/xiaohanzhang2005/Minor-Detection) · 个人维护 · 中文 README
 
 **为 AI 对话产品识别疑似未成年人用户并输出可审计证据链**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaohanzhang2005/Minor-Detection 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

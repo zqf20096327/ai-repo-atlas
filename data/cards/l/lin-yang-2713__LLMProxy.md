@@ -1,6 +1,6 @@
 # lin-yang-2713/LLMProxy
 
-⭐ 10 · Python · 推送 2026-12-07 · [GitHub](https://github.com/lin-yang-2713/LLMProxy) · 个人维护
+⭐ 10 · Python · 推送 2026-12-21 · [GitHub](https://github.com/lin-yang-2713/LLMProxy) · 个人维护
 
 **LLM 安全网关与 OpenAI 兼容代理：多供应商路由、故障转移与成本控制**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lin-yang-2713/LLMProxy 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-10-22", "2026-12-13", "2026-12-22"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-21 9 → 2026-12-21 10（+1）
+2026-10-22 9 → 2026-12-22 10（+1）
 
 
 ---

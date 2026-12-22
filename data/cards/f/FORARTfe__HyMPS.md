@@ -1,6 +1,6 @@
 # FORARTfe/HyMPS
 
-⭐ 339 · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/FORARTfe/HyMPS) · [官网](https://forart.it/HyMPS) · 个人维护
+⭐ 337 · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/FORARTfe/HyMPS) · [官网](https://forart.it/HyMPS) · 个人维护
 
 **音视频制作软件资源策展清单（AI 音频/视频分类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FORARTfe/HyMPS 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-22"]
     y-axis "stars" 336 --> 340
-    line [337, 338, 339, 339]
+    line [337, 338, 339, 337]
 ```
 
-2026-11-22 337 → 2026-12-21 339（+2）
+2026-11-23 337 → 2026-12-22 337（+0）
 
 
 ---

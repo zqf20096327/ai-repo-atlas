@@ -46,12 +46,12 @@ llmwiki 将 coding agent 的会话内容沉淀为 docs/wiki/ 下的 Markdown wik
 ```mermaid
 xychart-beta
     title "suwonleee/llmwiki 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 19（+1）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

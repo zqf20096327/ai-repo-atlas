@@ -1,6 +1,6 @@
 # StartLuxLabs/StartLux-Prism
 
-⭐ 493 · Python · 推送 2026-10-27 · [GitHub](https://github.com/StartLuxLabs/StartLux-Prism) · [官网](https://huggingface.co/startlux-models) · 组织维护
+⭐ 495 · Python · 推送 2026-10-27 · [GitHub](https://github.com/StartLuxLabs/StartLux-Prism) · [官网](https://huggingface.co/startlux-models) · 组织维护
 
 **面向 StartLux-Decision 模型的 NVIDIA GPU 确定性推理服务引擎**
 
@@ -46,12 +46,12 @@ StartLux-Prism 是一个推理服务引擎，直接加载 StartLux-Decision v1/v
 ```mermaid
 xychart-beta
     title "StartLuxLabs/StartLux-Prism 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 486 --> 570
-    line [560, 561, 560, 562, 563, 520, 519, 493, 493]
+    line [560, 561, 560, 562, 563, 520, 519, 493, 495]
 ```
 
-2026-11-22 560 → 2026-12-21 493（-67）
+2026-11-23 560 → 2026-12-22 495（-65）
 
 
 ---

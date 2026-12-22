@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bulutmuf/opencode-failover 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 54, 54]
+    title "bulutmuf/opencode-failover 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 52 --> 55
+    line [53, 54, 54]
 ```
 
-2026-11-22 52 → 2026-12-21 54（+2）
+2026-11-23 53 → 2026-12-22 54（+1）
 
 
 ---

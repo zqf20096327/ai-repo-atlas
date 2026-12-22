@@ -1,6 +1,6 @@
 # LSTM-Kirigaya/openmcp-client
 
-⭐ 749 · TypeScript · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/LSTM-Kirigaya/openmcp-client) · [官网](https://kirigaya.cn/openmcp) · 个人维护 · 中文 README
+⭐ 748 · TypeScript · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/LSTM-Kirigaya/openmcp-client) · [官网](https://kirigaya.cn/openmcp) · 个人维护 · 中文 README
 
 **VSCode/Trae/Cursor 的 MCP 开发调试一体化插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LSTM-Kirigaya/openmcp-client 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 748 --> 752
-    line [751, 749, 750, 751, 750, 749]
+    title "LSTM-Kirigaya/openmcp-client 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 747 --> 752
+    line [751, 749, 750, 751, 750, 749, 748]
 ```
 
-2026-11-22 751 → 2026-12-21 749（-2）
+2026-11-23 751 → 2026-12-22 748（-3）
 
 
 ---

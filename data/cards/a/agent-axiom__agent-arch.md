@@ -1,6 +1,6 @@
 # agent-axiom/agent-arch
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agent-axiom/agent-arch) · [官网](https://agent-axiom.github.io/agent-arch/) · 组织维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/agent-axiom/agent-arch) · [官网](https://agent-axiom.github.io/agent-arch/) · 组织维护 · 中文 README
 
 **面向生产环境的 AI agent 架构知识库：书籍+文档站+可运行参考实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agent-axiom/agent-arch 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

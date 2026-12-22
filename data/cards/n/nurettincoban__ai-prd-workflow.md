@@ -1,6 +1,6 @@
 # nurettincoban/ai-prd-workflow
 
-⭐ 320 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/nurettincoban/ai-prd-workflow) · [官网](https://nurettincoban.github.io/ai-prd-workflow/) · 个人维护 · 中文 README
+⭐ 321 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/nurettincoban/ai-prd-workflow) · [官网](https://nurettincoban.github.io/ai-prd-workflow/) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供 PRD→RFC 流程规范的工作流技能集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nurettincoban/ai-prd-workflow 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 315 --> 321
-    line [316, 317, 319, 317, 318, 319, 320, 320]
+    title "nurettincoban/ai-prd-workflow 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 316 --> 322
+    line [317, 319, 317, 318, 319, 320, 321]
 ```
 
-2026-11-22 316 → 2026-12-21 320（+4）
+2026-11-23 317 → 2026-12-22 321（+4）
 
 
 ---

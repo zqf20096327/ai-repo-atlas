@@ -1,6 +1,6 @@
 # YuvaDevelop/AgentEfficiency
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/YuvaDevelop/AgentEfficiency) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/YuvaDevelop/AgentEfficiency) · 个人维护
 
 **为 AI 编码 agent 降低 token 开销的技能+工具包**
 
@@ -40,6 +40,18 @@
 > L23: **AgentEfficiency** is the result: one skill + one tiny tool that route every task to the cheapest setup
 > L40: |**Claude Code** (everything: skill, agent, og tool, hook, MCP)|`python install.py --claude`|
 > L61: |**2. Router + lean agents**|who does the work|1-3 tool calls stay inline. Parallel work goes to `ae-worker` (5 too
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YuvaDevelop/AgentEfficiency 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-21 6 → 2026-12-22 8（+2）
 
 
 ---

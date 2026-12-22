@@ -1,6 +1,6 @@
 # openai/openai-quickstart-node
 
-⭐ 2,647 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-quickstart-node) · [官网](https://platform.openai.com/docs/quickstart?context=node) · 组织维护
+⭐ 2,646 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-quickstart-node) · [官网](https://platform.openai.com/docs/quickstart?context=node) · 组织维护
 
 **Node.js 开发者学用 OpenAI API 的官方示例集**
 
@@ -45,12 +45,12 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 ```mermaid
 xychart-beta
     title "openai/openai-quickstart-node 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2646 --> 2648
-    line [2647, 2647]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2645 --> 2648
+    line [2647, 2646]
 ```
 
-2026-12-20 2,647 → 2026-12-21 2,647（+0）
+2026-12-20 2,647 → 2026-12-22 2,646（-1）
 
 
 ---

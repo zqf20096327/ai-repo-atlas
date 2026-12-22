@@ -1,6 +1,6 @@
 # KazeKaze93/sd-webui-style-organizer
 
-⭐ 42 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/KazeKaze93/sd-webui-style-organizer) · 个人维护
+⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/KazeKaze93/sd-webui-style-organizer) · 个人维护
 
 **为 SD WebUI 提供可视化样式网格选择扩展**
 
@@ -45,12 +45,12 @@ AUTOMATIC1111/Forge/reForge 的 WebUI 扩展，用可搜索的卡片网格替代
 ```mermaid
 xychart-beta
     title "KazeKaze93/sd-webui-style-organizer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-11-22 42 → 2026-12-21 42（+0）
+2026-11-23 42 → 2026-12-22 41（-1）
 
 
 ---

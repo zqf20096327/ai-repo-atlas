@@ -1,6 +1,6 @@
 # Himanshu-Sangshetti/managed-deep-agents-templates
 
-⭐ 4 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Himanshu-Sangshetti/managed-deep-agents-templates) · [官网](https://ls-agents.pages.dev/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LangSmith 托管 Agent 的开源模板目录，可本地运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

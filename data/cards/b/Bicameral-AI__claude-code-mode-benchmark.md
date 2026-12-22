@@ -1,6 +1,6 @@
 # Bicameral-AI/claude-code-mode-benchmark
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bicameral-AI/claude-code-mode-benchmark) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/Bicameral-AI/claude-code-mode-benchmark) · 个人维护
 
 **对 Claude Code Code Mode 开关影响的可复现基准实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bicameral-AI/claude-code-mode-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-22"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    line [4, 5, 6, 5]
 ```
 
-2026-11-25 4 → 2026-12-21 6（+2）
+2026-11-25 4 → 2026-12-22 5（+1）
 
 
 ---

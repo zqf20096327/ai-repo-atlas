@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0
 
-⭐ 135 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0) · 组织维护
+⭐ 134 · Python · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0) · 组织维护
 
 **具身认知多模态基础模型：统一理解、世界状态预测与子目标规划**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hy-Embodied-RxBrain-1.0 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-15", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-15", "2026-12-19", "2026-12-22"]
     y-axis "stars" 133 --> 136
-    line [134, 135, 134, 135, 135]
+    line [134, 135, 134, 135, 134]
 ```
 
-2026-11-22 134 → 2026-12-21 135（+1）
+2026-11-23 134 → 2026-12-22 134（+0）
 
 
 ---

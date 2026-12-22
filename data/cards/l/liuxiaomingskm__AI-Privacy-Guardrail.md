@@ -41,6 +41,18 @@
 > L29:  🔒 Nothing leaves the tab
 > L39:  One HTML page, no build step, no <code>npm install</code>. The engine is also a reusable JS module.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liuxiaomingskm/AI-Privacy-Guardrail 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 98 --> 100
+    line [99, 99]
+```
+
+2026-12-21 99 → 2026-12-22 99（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5b95c54b184b` · [字段定义](../../DATASET.md)*

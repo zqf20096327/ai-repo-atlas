@@ -1,6 +1,6 @@
 # BetaStreetOmnis/xhs_ai_publisher
 
-⭐ 2,103 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/BetaStreetOmnis/xhs_ai_publisher) · [官网](https://xhs-ai-publisher.pages.dev/) · 个人维护 · 中文 README
+⭐ 2,104 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BetaStreetOmnis/xhs_ai_publisher) · [官网](https://xhs-ai-publisher.pages.dev/) · 个人维护 · 中文 README
 
 **小红书笔记的本地 AI 写稿、排版与发布工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BetaStreetOmnis/xhs_ai_publisher 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2097 --> 2104
-    line [2099, 2098, 2100, 2101, 2102, 2100, 2101, 2102, 2101, 2100, 2101, 2103, 2103]
+    title "BetaStreetOmnis/xhs_ai_publisher 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2097 --> 2105
+    line [2098, 2100, 2101, 2102, 2100, 2101, 2102, 2101, 2100, 2101, 2103, 2104]
 ```
 
-2026-11-22 2,099 → 2026-12-21 2,103（+4）
+2026-11-23 2,098 → 2026-12-22 2,104（+6）
 
 
 ---

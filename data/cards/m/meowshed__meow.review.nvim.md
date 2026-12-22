@@ -1,6 +1,6 @@
 # meowshed/meow.review.nvim
 
-⭐ 16 · Lua · MIT · 推送 2026-12-14 · [GitHub](https://github.com/meowshed/meow.review.nvim) · [官网](https://github.com/retran/meow.review.nvim) · 个人维护
+⭐ 16 · Lua · MIT · 推送 2026-12-21 · [GitHub](https://github.com/meowshed/meow.review.nvim) · [官网](https://github.com/retran/meow.review.nvim) · 个人维护
 
 **Neovim 代码批注插件：持久化审阅注释并导出给 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meowshed/meow.review.nvim 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-17", "2026-12-22"]
     y-axis "stars" 11 --> 17
     line [12, 15, 16, 16]
 ```
 
-2026-11-22 12 → 2026-12-21 16（+4）
+2026-11-23 12 → 2026-12-22 16（+4）
 
 
 ---

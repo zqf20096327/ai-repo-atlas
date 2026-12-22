@@ -1,6 +1,6 @@
 # mubarak-saeed/ai-pr-reviewer
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mubarak-saeed/ai-pr-reviewer) · [官网](https://github.com/mubarak-saeed/ai-pr-reviewer#readme) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mubarak-saeed/ai-pr-reviewer) · [官网](https://github.com/mubarak-saeed/ai-pr-reviewer#readme) · 个人维护
 
 **给开发者提供零服务器 AI 代码评审的 GitHub Action**
 
@@ -39,6 +39,18 @@
 
 > L8: An open-source, **zero-server** GitHub Action that reviews Pull Requests with AI.
 > L22: - 🔌 Providers: Google Gemini (default), OpenAI, Anthropic — behind one interface
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mubarak-saeed/ai-pr-reviewer 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

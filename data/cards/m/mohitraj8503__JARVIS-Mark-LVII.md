@@ -1,6 +1,6 @@
 # mohitraj8503/JARVIS-Mark-LVII
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/mohitraj8503/JARVIS-Mark-LVII) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨平台开源 AI 桌面助手：语音控制电脑与自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

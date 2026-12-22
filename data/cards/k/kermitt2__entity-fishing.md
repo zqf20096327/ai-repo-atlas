@@ -1,6 +1,6 @@
 # kermitt2/entity-fishing
 
-⭐ 270 · Java · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/kermitt2/entity-fishing) · [官网](http://nerd.readthedocs.io/) · 个人维护
+⭐ 271 · Java · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/kermitt2/entity-fishing) · [官网](http://nerd.readthedocs.io/) · 个人维护
 
 **面向 15 种语言的实体识别与消歧工具（基于 Wikidata）**
 
@@ -45,12 +45,12 @@ entity-fishing 是基于机器学习的实体识别与消歧服务：对原始�
 ```mermaid
 xychart-beta
     title "kermitt2/entity-fishing 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 269 --> 271
-    line [270, 270]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 269 --> 272
+    line [270, 271]
 ```
 
-2026-11-22 270 → 2026-12-21 270（+0）
+2026-11-23 270 → 2026-12-22 271（+1）
 
 
 ---

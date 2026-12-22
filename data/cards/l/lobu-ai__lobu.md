@@ -1,6 +1,6 @@
 # lobu-ai/lobu
 
-⭐ 244 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 244 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
 **企业数据的共享上下文层：为 agent 提供记忆与本体**
 
@@ -45,13 +45,13 @@ Lobu 是一个开源的共享数据层：连接器把 Slack、GitHub、CRM、设
 
 ```mermaid
 xychart-beta
-    title "lobu-ai/lobu 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-21"]
+    title "lobu-ai/lobu 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-22"]
     y-axis "stars" 239 --> 245
-    line [240, 241, 243, 244]
+    line [240, 241, 243, 244, 244]
 ```
 
-2026-12-02 240 → 2026-12-21 244（+4）
+2026-12-02 240 → 2026-12-22 244（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # lout33/writing-style-skill
 
-⭐ 13 · 推送 2026-01-27 · [GitHub](https://github.com/lout33/writing-style-skill) · 个人维护
+⭐ 14 · 推送 2026-01-27 · [GitHub](https://github.com/lout33/writing-style-skill) · 个人维护
 
 **把 AI 生成文本改写为个人写作风格的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lout33/writing-style-skill 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

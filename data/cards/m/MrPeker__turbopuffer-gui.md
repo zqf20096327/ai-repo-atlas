@@ -1,6 +1,6 @@
 # MrPeker/turbopuffer-gui
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MrPeker/turbopuffer-gui) · [官网](https://mrpeker.github.io/turbopuffer-gui/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MrPeker/turbopuffer-gui) · [官网](https://mrpeker.github.io/turbopuffer-gui/) · 个人维护
 
 **Turbopuffer 向量数据库的第三方桌面 GUI 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MrPeker/turbopuffer-gui 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-09", "2026-12-22"]
     y-axis "stars" 21 --> 24
     line [23, 22, 23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

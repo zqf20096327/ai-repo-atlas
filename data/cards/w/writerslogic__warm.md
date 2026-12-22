@@ -1,6 +1,6 @@
 # writerslogic/warm
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
 
 **本地优先的 agent 联想记忆与向量检索库**
 
@@ -46,12 +46,12 @@ Rust 引擎，将文本、向量与事实存储在本地目录中，提供词干
 ```mermaid
 xychart-beta
     title "writerslogic/warm 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-18", "2026-12-22"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-22 28 → 2026-12-21 30（+2）
+2026-11-23 28 → 2026-12-22 30（+2）
 
 
 ---

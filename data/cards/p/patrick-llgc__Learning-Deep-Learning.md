@@ -1,6 +1,6 @@
 # patrick-llgc/Learning-Deep-Learning
 
-⭐ 1,282 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/patrick-llgc/Learning-Deep-Learning) · 个人维护 · 中文 README
+⭐ 1,283 · Jupyter Notebook · 推送 2026-12-07 · [GitHub](https://github.com/patrick-llgc/Learning-Deep-Learning) · 个人维护 · 中文 README
 
 **深度学习与自动驾驶方向的论文阅读笔记清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patrick-llgc/Learning-Deep-Learning 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 1280 --> 1283
-    line [1281, 1282, 1281, 1282, 1282]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 1280 --> 1284
+    line [1281, 1282, 1281, 1282, 1283]
 ```
 
-2026-11-22 1,281 → 2026-12-21 1,282（+1）
+2026-11-23 1,281 → 2026-12-22 1,283（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jefkine/zeta-learn
 
-⭐ 41 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
 
 **面向研究者和学生的极简 Python 机器学习原型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jefkine/zeta-learn 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-22"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-12-14 40 → 2026-12-21 41（+1）
+2026-12-14 40 → 2026-12-22 41（+1）
 
 
 ---

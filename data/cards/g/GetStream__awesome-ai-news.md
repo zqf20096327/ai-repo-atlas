@@ -1,6 +1,6 @@
 # GetStream/awesome-ai-news
 
-⭐ 105 · 推送 2026-12-18 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 组织维护
+⭐ 105 · 推送 2026-12-21 · [GitHub](https://github.com/GetStream/awesome-ai-news) · 组织维护
 
 **面向开发者的 AI 新闻与资源月度汇总清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "GetStream/awesome-ai-news 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-21"]
+    title "GetStream/awesome-ai-news 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-21", "2026-12-22"]
     y-axis "stars" 101 --> 106
-    line [102, 103, 104, 105]
+    line [102, 103, 104, 105, 105]
 ```
 
-2026-11-22 102 → 2026-12-21 105（+3）
+2026-11-23 102 → 2026-12-22 105（+3）
 
 
 ---

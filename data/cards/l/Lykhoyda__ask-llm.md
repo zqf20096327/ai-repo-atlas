@@ -1,6 +1,6 @@
 # Lykhoyda/ask-llm
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
 
 **让编程助手向其他厂商模型征询第二意见的 MCP server 与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lykhoyda/ask-llm 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-22"]
     y-axis "stars" 19 --> 23
     line [21, 20, 21, 22, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

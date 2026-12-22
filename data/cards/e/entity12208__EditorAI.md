@@ -1,6 +1,6 @@
 # entity12208/EditorAI
 
-⭐ 43 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/entity12208/EditorAI) · [官网](https://editorai.pages.dev) · 个人维护
+⭐ 45 · C++ · MIT · 推送 2026-12-02 · [GitHub](https://github.com/entity12208/EditorAI) · [官网](https://editorai.pages.dev) · 个人维护
 
 **Geometry Dash 关卡编辑器 AI 模组：描述需求由 AI 生成关卡**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "entity12208/EditorAI 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 42 --> 45
-    line [44, 43, 44, 43, 43]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 42 --> 46
+    line [44, 43, 44, 43, 45]
 ```
 
-2026-11-22 44 → 2026-12-21 43（-1）
+2026-11-23 44 → 2026-12-22 45（+1）
 
 
 ---

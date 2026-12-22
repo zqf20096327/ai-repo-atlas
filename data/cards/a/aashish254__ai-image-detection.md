@@ -1,6 +1,6 @@
 # aashish254/ai-image-detection
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/aashish254/ai-image-detection) · 组织维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aashish254/ai-image-detection) · 组织维护
 
 **多模态 AI 生成图像取证分析平台，输出五档判定报告**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aashish254/ai-image-detection 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 73 --> 79
-    line [78, 77, 76, 74, 74]
+    title "aashish254/ai-image-detection 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 73 --> 78
+    line [77, 76, 74, 74]
 ```
 
-2026-11-22 78 → 2026-12-21 74（-4）
+2026-11-23 77 → 2026-12-22 74（-3）
 
 
 ---

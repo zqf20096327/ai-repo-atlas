@@ -1,6 +1,6 @@
 # state-alchemists/zrb
 
-⭐ 19 · Python · 推送 2026-12-20 · [GitHub](https://github.com/state-alchemists/zrb) · [官网](https://pypi.org/project/zrb/) · 组织维护
+⭐ 19 · Python · 推送 2026-12-21 · [GitHub](https://github.com/state-alchemists/zrb) · [官网](https://pypi.org/project/zrb/) · 组织维护
 
 **终端编码 Agent 与任务流水线框架，用 Python 编排**
 
@@ -47,12 +47,12 @@ Zrb 是一个可接入构建流水线的终端编码 Agent：`zrb llm chat` 提�
 ```mermaid
 xychart-beta
     title "state-alchemists/zrb 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 19（+0）
 
 
 ---

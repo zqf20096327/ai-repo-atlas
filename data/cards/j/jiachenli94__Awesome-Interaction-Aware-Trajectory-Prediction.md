@@ -1,6 +1,6 @@
 # jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction
 
-⭐ 1,697 · TeX · MIT · 推送 2026-08-24 · [GitHub](https://github.com/jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction) · 组织维护
+⭐ 1,698 · TeX · MIT · 推送 2026-08-24 · [GitHub](https://github.com/jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction) · 组织维护
 
 **交互感知轨迹预测研究资料清单（数据集/论文/代码）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiachenli94/Awesome-Interaction-Aware-Trajectory-Prediction 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-22"]
     y-axis "stars" 1695 --> 1699
-    line [1696, 1697, 1698, 1697, 1697]
+    line [1696, 1697, 1698, 1697, 1698]
 ```
 
-2026-11-22 1,696 → 2026-12-21 1,697（+1）
+2026-11-23 1,696 → 2026-12-22 1,698（+2）
 
 
 ---

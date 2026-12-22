@@ -1,6 +1,6 @@
 # ruvnet/RuLake
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ruvnet/RuLake) · [官网](https://ruv.io) · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/ruvnet/RuLake) · [官网](https://ruv.io) · 个人维护
 
 **为 AI agent 提供自学习共享记忆层的向量执行织物**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruvnet/RuLake 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 17, 17]
+    title "ruvnet/RuLake 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 16 → 2026-12-22 18（+2）
 
 
 ---

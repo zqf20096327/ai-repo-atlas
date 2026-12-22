@@ -1,6 +1,6 @@
 # alpozaydin/neatly
 
-⭐ 23 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/alpozaydin/neatly) · [官网](https://alpozaydin.github.io/neatly/) · 个人维护
+⭐ 23 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alpozaydin/neatly) · [官网](https://alpozaydin.github.io/neatly/) · 个人维护
 
 **Mac 文件自动重命名工具：为下载、截图、照片生成可读名称**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alpozaydin/neatly 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 13 --> 24
-    line [14, 15, 16, 18, 19, 21, 22, 23, 23]
+    title "alpozaydin/neatly 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 14 --> 24
+    line [15, 16, 18, 19, 21, 22, 23, 23]
 ```
 
-2026-11-22 14 → 2026-12-21 23（+9）
+2026-11-23 15 → 2026-12-22 23（+8）
 
 
 ---

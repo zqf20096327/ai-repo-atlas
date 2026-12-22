@@ -1,6 +1,6 @@
 # langgenius/graphon
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/langgenius/graphon) · 组织维护 · 中文 README
+⭐ 92 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/langgenius/graphon) · 组织维护 · 中文 README
 
 **面向 agentic AI 工作流的 Python 图执行引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langgenius/graphon 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22"]
     y-axis "stars" 89 --> 94
     line [90, 91, 92, 93, 92, 92]
 ```
 
-2026-11-22 90 → 2026-12-21 92（+2）
+2026-11-23 90 → 2026-12-22 92（+2）
 
 
 ---

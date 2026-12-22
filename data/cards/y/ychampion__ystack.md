@@ -1,6 +1,6 @@
 # ychampion/ystack
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ychampion/ystack) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ychampion/ystack) · 个人维护
 
 **为 Claude Code/Codex 等 agent 提供 mods/skills/守卫规则的增强工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ychampion/ystack 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22"]
     y-axis "stars" 5 --> 13
     line [6, 9, 10, 11, 12, 12]
 ```
 
-2026-11-22 6 → 2026-12-21 12（+6）
+2026-11-23 6 → 2026-12-22 12（+6）
 
 
 ---

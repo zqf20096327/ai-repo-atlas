@@ -41,6 +41,18 @@ VS Code 扩展，把外部 Muse agent 接入当前编辑器：提供实时工作
 > L41: - **`run_terminal`** — Muse runs commands in your workspace root (tests, builds, git) only after a modal shows you 
 > L183: |`run_terminal`|**approval**|Run a shell command in the workspace root; modal approval, timeout, exit code + stdou
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kaiumallimon/muse-vscode 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2c923b0ccd23` · [字段定义](../../DATASET.md)*

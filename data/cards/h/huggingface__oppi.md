@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 193 · TypeScript · 推送 2026-12-09 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 219 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **基于 Pi 1.2.0 并按排行榜发现优化工具与提示词的 agent 运行器**
 
@@ -11,7 +11,7 @@ oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@ oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个
 
 ```mermaid
 xychart-beta
-    title "huggingface/oppi 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 145 --> 197
-    line [149, 178, 193]
+    title "huggingface/oppi 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 142 --> 226
+    line [149, 178, 193, 219]
 ```
 
-2026-12-19 149 → 2026-12-21 193（+44）
+2026-12-19 149 → 2026-12-22 219（+70）
 
 
 ---

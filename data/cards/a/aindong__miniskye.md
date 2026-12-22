@@ -1,6 +1,6 @@
 # aindong/miniskye
 
-⭐ 39 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aindong/miniskye) · 个人维护
+⭐ 40 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aindong/miniskye) · 个人维护
 
 **用你选的模型操控 Android/iPhone 的手机 Agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aindong/miniskye 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 30 --> 40
-    line [31, 37, 39]
+    title "aindong/miniskye 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 30 --> 41
+    line [31, 37, 39, 40]
 ```
 
-2026-12-19 31 → 2026-12-21 39（+8）
+2026-12-19 31 → 2026-12-22 40（+9）
 
 
 ---

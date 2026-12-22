@@ -41,6 +41,18 @@
 > L30: 5. **AI 内容协同** 通过 MCP 接入 Cursor、Claude Code、Codex 等，也可在应用内接 DeepSeek、智谱 GLM、OpenRouter 或本机模型。
 > L146: 生图、剪片、埋点和统计不在当前产品范围内。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vsymbol/onebis 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-21 9 → 2026-12-22 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0be78202109e` · [字段定义](../../DATASET.md)*

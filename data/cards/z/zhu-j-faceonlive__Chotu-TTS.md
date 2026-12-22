@@ -1,6 +1,6 @@
 # zhu-j-faceonlive/Chotu-TTS
 
-⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/Chotu-TTS) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/Chotu-TTS) · 组织维护
+⭐ 178 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/Chotu-TTS) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/Chotu-TTS) · 组织维护
 
 **面向 LLM 语音代理的 1MB 流式离线英文 TTS 模型**
 
@@ -40,6 +40,18 @@
 
 > L19: **Chotu-TTS** is a tiny neural text-to-speech (TTS) model for English. The whole model, vocoder included, is a sing
 > L67: |**LLM voice agent**|Speak an LLM's answer while the LLM is still writing it (OpenAI, Ollama, vLLM, llama.cpp)|5 mi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhu-j-faceonlive/Chotu-TTS 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 37 --> 190
+    line [49, 178]
+```
+
+2026-12-21 49 → 2026-12-22 178（+129）
 
 
 ---

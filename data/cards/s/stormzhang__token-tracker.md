@@ -1,6 +1,6 @@
 # stormzhang/token-tracker
 
-⭐ 552 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/stormzhang/token-tracker) · 个人维护 · 中文 README
+⭐ 553 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/stormzhang/token-tracker) · 个人维护 · 中文 README
 
 **追踪 Claude Code/Codex/Kimi Code 本地 token 用量的 CLI 工具**
 
@@ -45,13 +45,13 @@ Python 编写的终端工具，只读解析 Claude Code、Codex、Kimi Code 的�
 
 ```mermaid
 xychart-beta
-    title "stormzhang/token-tracker 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 539 --> 553
-    line [540, 541, 543, 544, 545, 543, 545, 547, 548, 549, 551, 552, 552]
+    title "stormzhang/token-tracker 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 540 --> 554
+    line [541, 543, 544, 545, 543, 545, 547, 548, 549, 551, 552, 553]
 ```
 
-2026-11-22 540 → 2026-12-21 552（+12）
+2026-11-23 541 → 2026-12-22 553（+12）
 
 
 ---

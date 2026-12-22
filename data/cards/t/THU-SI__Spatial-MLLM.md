@@ -1,6 +1,6 @@
 # THU-SI/Spatial-MLLM
 
-⭐ 498 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/THU-SI/Spatial-MLLM) · [官网](https://diankun-wu.github.io/Spatial-MLLM/) · 组织维护 · 中文 README
+⭐ 499 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/THU-SI/Spatial-MLLM) · [官网](https://diankun-wu.github.io/Spatial-MLLM/) · 组织维护 · 中文 README
 
 **视频多模态大模型：提升视觉空间理解与推理能力**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THU-SI/Spatial-MLLM 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 497 --> 499
-    line [498, 498]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 497 --> 500
+    line [498, 499]
 ```
 
-2026-11-22 498 → 2026-12-21 498（+0）
+2026-11-23 498 → 2026-12-22 499（+1）
 
 
 ---

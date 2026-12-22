@@ -1,6 +1,6 @@
 # JSONbored/mem0-aio
 
-⭐ 21 · Python · 推送 2026-12-15 · [GitHub](https://github.com/JSONbored/mem0-aio) · [官网](https://aethereal.dev) · 个人维护
+⭐ 21 · Python · 推送 2026-12-21 · [GitHub](https://github.com/JSONbored/mem0-aio) · [官网](https://aethereal.dev) · 个人维护
 
 **为 homelab 用户提供 Mem0 OpenMemory 单容器自托管部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JSONbored/mem0-aio 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

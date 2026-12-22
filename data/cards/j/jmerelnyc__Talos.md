@@ -1,6 +1,6 @@
 # jmerelnyc/Talos
 
-⭐ 596 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/jmerelnyc/Talos) · [官网](https://usetalos.xyz) · 组织维护
+⭐ 595 · Python · MIT · 推送 2026-07-08 · [GitHub](https://github.com/jmerelnyc/Talos) · [官网](https://usetalos.xyz) · 组织维护
 
 **Talos 网络 GPU worker 客户端：共享本机 GPU 服务推理任务并赚取收益**
 
@@ -46,12 +46,12 @@ Talos 网络的可下载 worker 客户端：与用户的 Talos 账户通过设�
 ```mermaid
 xychart-beta
     title "jmerelnyc/Talos 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 595 --> 601
-    line [600, 599, 597, 598, 597, 596, 596]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 594 --> 601
+    line [600, 599, 597, 598, 597, 596, 595]
 ```
 
-2026-11-22 600 → 2026-12-21 596（-4）
+2026-11-23 600 → 2026-12-22 595（-5）
 
 
 ---

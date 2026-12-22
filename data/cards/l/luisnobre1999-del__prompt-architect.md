@@ -40,6 +40,18 @@
 > L14: Skill (padrão aberto `SKILL.md`) que transforma ideias brutas, ditados de voz e rascunhos em prompts e especificaçõ
 > L124: - **Testada no Claude Code e no Orca.** Em outros agentes o uso é experimental, e os caminhos de instalação acima 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luisnobre1999-del/prompt-architect 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b07c254e68c2` · [字段定义](../../DATASET.md)*

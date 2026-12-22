@@ -1,6 +1,6 @@
 # Astrotomic/php-deepface
 
-⭐ 58 · PHP · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 个人维护
+⭐ 58 · PHP · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Astrotomic/php-deepface) · [官网](https://github.com/serengil/deepface) · 个人维护
 
 **PHP 的人脸识别与面部属性分析适配库（封装 Python deepface）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Astrotomic/php-deepface 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-22 57 → 2026-12-21 58（+1）
+2026-11-23 57 → 2026-12-22 58（+1）
 
 
 ---

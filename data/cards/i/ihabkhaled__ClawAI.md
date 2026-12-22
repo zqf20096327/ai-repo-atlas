@@ -1,6 +1,6 @@
 # ihabkhaled/ClawAI
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ihabkhaled/ClawAI) · [官网](https://claw-ai.co) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ihabkhaled/ClawAI) · [官网](https://claw-ai.co) · 个人维护
 
 **本地优先的多模型 AI 工作区：统一编排聊天、路由与文件生成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ihabkhaled/ClawAI 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
 
 **开源文档解析与 IDP 库：为 LLM 提供带引用框的 PDF/扫描件提取**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arpitpatel25/ReadAnyDoc 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 10 --> 28
-    line [11, 12, 13, 26, 27]
+    title "arpitpatel25/ReadAnyDoc 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 29
+    line [11, 12, 13, 26, 27, 28]
 ```
 
-2026-11-22 11 → 2026-12-21 27（+16）
+2026-11-23 11 → 2026-12-22 28（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # joeyism/opencode-history-search
 
-⭐ 137 · TypeScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/joeyism/opencode-history-search) · [官网](https://www.npmjs.com/package/opencode-history-search) · 个人维护
+⭐ 138 · TypeScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/joeyism/opencode-history-search) · [官网](https://www.npmjs.com/package/opencode-history-search) · 个人维护
 
 **OpenCode 插件：按关键词/正则/模糊检索历史会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joeyism/opencode-history-search 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 131 --> 138
-    line [132, 133, 134, 135, 136, 137, 137]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 131 --> 139
+    line [132, 133, 134, 135, 136, 137, 138]
 ```
 
-2026-11-22 132 → 2026-12-21 137（+5）
+2026-11-23 132 → 2026-12-22 138（+6）
 
 
 ---

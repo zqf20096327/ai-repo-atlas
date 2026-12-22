@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hanspeterdietiker/open-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-22 4 → 2026-12-21 4（+0）
+2026-11-23 4 → 2026-12-22 4（+0）
 
 
 ---

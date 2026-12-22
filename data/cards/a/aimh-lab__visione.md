@@ -1,6 +1,6 @@
 # aimh-lab/visione
 
-⭐ 65 · JavaScript · EUPL-1.2 · 推送 2026-12-19 · [GitHub](https://github.com/aimh-lab/visione) · [官网](https://visione.isti.cnr.it/) · 组织维护
+⭐ 65 · JavaScript · EUPL-1.2 · 推送 2026-12-21 · [GitHub](https://github.com/aimh-lab/visione) · [官网](https://visione.isti.cnr.it/) · 组织维护
 
 **面向视频集合的交互式 AI 检索系统：文本/图像/对象多方式搜索视频**
 
@@ -46,12 +46,12 @@ VISIONE 是一个基于 AI 的交互式视频检索系统：用户通过 Web UI 
 ```mermaid
 xychart-beta
     title "aimh-lab/visione 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-22 65 → 2026-12-21 65（+0）
+2026-11-23 65 → 2026-12-22 65（+0）
 
 
 ---

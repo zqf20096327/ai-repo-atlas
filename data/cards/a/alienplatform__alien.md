@@ -1,6 +1,6 @@
 # alienplatform/alien
 
-⭐ 260 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/alienplatform/alien) · [官网](https://alien.dev) · 组织维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/alienplatform/alien) · [官网](https://alien.dev) · 组织维护
 
 **面向开发者：在客户云环境中部署并托管软件的数据平面基础设施**
 
@@ -45,13 +45,13 @@ Alien 提供BYOC（bring-your-own-cloud）部署基础设施：产品的部分�
 
 ```mermaid
 xychart-beta
-    title "alienplatform/alien 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 254 --> 261
-    line [255, 256, 257, 258, 259, 260, 260]
+    title "alienplatform/alien 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 255 --> 262
+    line [256, 257, 258, 259, 260, 261]
 ```
 
-2026-11-22 255 → 2026-12-21 260（+5）
+2026-11-23 256 → 2026-12-22 261（+5）
 
 
 ---

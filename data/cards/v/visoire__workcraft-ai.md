@@ -1,6 +1,6 @@
 # visoire/workcraft-ai
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/visoire/workcraft-ai) · [官网](https://github.com/visoire/workcraft-ai#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的 AI 聊天与多 agent 桌面应用，可操作文件与 Craft 应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

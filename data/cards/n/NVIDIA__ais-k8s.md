@@ -1,6 +1,6 @@
 # NVIDIA/ais-k8s
 
-⭐ 139 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/ais-k8s) · 组织维护
+⭐ 139 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/ais-k8s) · 组织维护
 
 **AIStore 在 Kubernetes 上大规模部署的运维工具集**
 
@@ -45,12 +45,12 @@ NVIDIA 维护的 AIStore（面向 AI 应用的轻量级可扩展对象存储）K
 ```mermaid
 xychart-beta
     title "NVIDIA/ais-k8s 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 138 --> 140
     line [139, 139]
 ```
 
-2026-11-22 139 → 2026-12-21 139（+0）
+2026-11-23 139 → 2026-12-22 139（+0）
 
 
 ---

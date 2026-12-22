@@ -1,6 +1,6 @@
 # Weizhi-T/roadmap-for-autonomous-driving-and-robotics
 
-⭐ 3 · HTML · 推送 2026-11-27 · [GitHub](https://github.com/Weizhi-T/roadmap-for-autonomous-driving-and-robotics) · [官网](https://weizhi-t.github.io/roadmap-for-autonomous-driving-and-robotics/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给自动驾驶与机器人研究者用的双语交互知识地图**
 

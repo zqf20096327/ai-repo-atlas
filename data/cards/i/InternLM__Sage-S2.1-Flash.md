@@ -1,6 +1,6 @@
 # InternLM/Sage-S2.1-Flash
 
-⭐ 44 · 推送 2026-11-17 · [GitHub](https://github.com/InternLM/Sage-S2.1-Flash) · [官网](https://internlm.github.io/Sage-S2.1-Flash/) · 组织维护 · 中文 README
+⭐ 45 · 推送 2026-11-17 · [GitHub](https://github.com/InternLM/Sage-S2.1-Flash) · [官网](https://internlm.github.io/Sage-S2.1-Flash/) · 组织维护 · 中文 README
 
 **科研多模态大模型：理解十余类科学数据并执行分析任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/Sage-S2.1-Flash 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 35 --> 45
-    line [36, 37, 39, 40, 41, 43, 44, 44]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 35 --> 46
+    line [36, 37, 39, 40, 41, 43, 44, 45]
 ```
 
-2026-11-22 36 → 2026-12-21 44（+8）
+2026-11-23 36 → 2026-12-22 45（+9）
 
 
 ---

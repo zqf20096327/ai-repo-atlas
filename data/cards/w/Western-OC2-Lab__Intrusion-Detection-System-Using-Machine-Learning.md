@@ -1,6 +1,6 @@
 # Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning
 
-⭐ 603 · Jupyter Notebook · MIT · 推送 2026-04-01 · [GitHub](https://github.com/Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning) · 组织维护
+⭐ 604 · Jupyter Notebook · MIT · 推送 2026-04-01 · [GitHub](https://github.com/Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning) · 组织维护
 
 **科研用户的车联网/网络入侵检测机器学习代码集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 601 --> 604
-    line [602, 603, 602, 603, 603]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 601 --> 605
+    line [602, 603, 602, 603, 604]
 ```
 
-2026-11-22 602 → 2026-12-21 603（+1）
+2026-11-23 602 → 2026-12-22 604（+2）
 
 
 ---

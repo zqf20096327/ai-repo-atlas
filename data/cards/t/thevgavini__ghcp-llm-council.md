@@ -1,6 +1,6 @@
 # thevgavini/ghcp-llm-council
 
-⭐ 17 · JavaScript · NOASSERTION · 推送 2026-05-30 · [GitHub](https://github.com/thevgavini/ghcp-llm-council) · 个人维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-05-30 · [GitHub](https://github.com/thevgavini/ghcp-llm-council) · 个人维护
 
 **Copilot CLI 多模型合议技能：五模型辩论加主席综合**
 
@@ -45,12 +45,12 @@ GitHub Copilot CLI 的技能（插件）：将用户问题分派给五个模型�
 ```mermaid
 xychart-beta
     title "thevgavini/ghcp-llm-council 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [17, 16]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 16（-1）
 
 
 ---

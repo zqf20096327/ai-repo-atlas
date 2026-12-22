@@ -1,6 +1,6 @@
 # qdrant/java-client
 
-⭐ 101 · Java · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/qdrant/java-client) · [官网](https://qdrant.github.io/java-client) · 组织维护
+⭐ 101 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/java-client) · [官网](https://qdrant.github.io/java-client) · 组织维护
 
 **Qdrant 向量数据库的官方 Java 客户端库**
 
@@ -46,12 +46,12 @@ Qdrant 官方提供的 Java 客户端库，封装 gRPC 交互并提供工具方�
 ```mermaid
 xychart-beta
     title "qdrant/java-client 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-11-22 100 → 2026-12-21 101（+1）
+2026-11-23 100 → 2026-12-22 101（+1）
 
 
 ---

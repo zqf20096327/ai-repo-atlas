@@ -1,6 +1,6 @@
 # yashsrivastavv/orbyte
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yashsrivastavv/orbyte) · [官网](https://getorbyte.dev) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yashsrivastavv/orbyte) · [官网](https://getorbyte.dev) · 个人维护
 
 **本地编排 Claude Code/Codex 多智能体，把 Jira 工单走到已测 PR**
 
@@ -45,12 +45,12 @@ Orbyte 是运行在本机的编码智能体编排工具：Core 智能体将 Jira
 ```mermaid
 xychart-beta
     title "yashsrivastavv/orbyte 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 4（+1）
 
 
 ---

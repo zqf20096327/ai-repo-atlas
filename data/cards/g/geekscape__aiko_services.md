@@ -46,12 +46,12 @@ Aiko Services 是一个 Python 分布式服务框架，基于 Actor 模型与消
 ```mermaid
 xychart-beta
     title "geekscape/aiko_services 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-22 32 → 2026-12-21 32（+0）
+2026-11-23 32 → 2026-12-22 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zkwi/VoxType
 
-⭐ 92 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zkwi/VoxType) · [官网](https://github.com/zkwi/VoxType/releases/latest) · 个人维护 · 中文 README
+⭐ 92 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zkwi/VoxType) · [官网](https://github.com/zkwi/VoxType/releases/latest) · 个人维护 · 中文 README
 
 **Windows 语音输入工具：按快捷键说话转文字并自动粘贴**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zkwi/VoxType 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 90 --> 93
     line [91, 92, 92]
 ```
 
-2026-11-22 91 → 2026-12-21 92（+1）
+2026-11-23 91 → 2026-12-22 92（+1）
 
 
 ---

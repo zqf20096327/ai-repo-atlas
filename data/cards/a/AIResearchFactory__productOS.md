@@ -1,6 +1,6 @@
 # AIResearchFactory/productOS
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AIResearchFactory/productOS) · [官网](https://productos-app.site/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AIResearchFactory/productOS) · [官网](https://productos-app.site/) · 组织维护
 
 **产品经理的本地优先 AI 工作台：写 PRD、做研究**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIResearchFactory/productOS 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-21 10（+0）
+2026-12-10 10 → 2026-12-22 10（+0）
 
 
 ---

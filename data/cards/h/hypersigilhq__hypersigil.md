@@ -1,6 +1,6 @@
 # hypersigilhq/hypersigil
 
-⭐ 28 · Vue · NOASSERTION · 推送 2026-04-17 · [GitHub](https://github.com/hypersigilhq/hypersigil) · [官网](https://hypersigilhq.github.io/hypersigil/introduction/) · 组织维护
+⭐ 29 · Vue · NOASSERTION · 推送 2026-04-17 · [GitHub](https://github.com/hypersigilhq/hypersigil) · [官网](https://hypersigilhq.github.io/hypersigil/introduction/) · 组织维护
 
 **带 UI 的多供应商提示词管理网关，面向技术与非技术用户**
 
@@ -46,12 +46,12 @@ AI 提示词管理平台：集中管理提示词、版本跟踪、Mustache 模�
 ```mermaid
 xychart-beta
     title "hypersigilhq/hypersigil 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-22 28 → 2026-12-21 28（+0）
+2026-11-23 28 → 2026-12-22 29（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # magicdrive/ark
 
-⭐ 26 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/magicdrive/ark) · 组织维护
+⭐ 26 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/magicdrive/ark) · 组织维护
 
 **为 AI 编码代理提供代码符号解析与调用关系图的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Ark 以单个静态二进制形式解析仓库，提取声明与引用，按各�
 ```mermaid
 xychart-beta
     title "magicdrive/ark 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 26（+0）
 
 
 ---

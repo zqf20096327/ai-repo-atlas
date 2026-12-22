@@ -1,6 +1,6 @@
 # open-resource-discovery/a2a-editor
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/open-resource-discovery/a2a-editor) · [官网](https://open-resource-discovery.github.io/a2a-editor/playground) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/open-resource-discovery/a2a-editor) · [官网](https://open-resource-discovery.github.io/a2a-editor/playground) · 组织维护
 
 **A2A 协议 agent 的编辑/查看/测试 UI 组件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "open-resource-discovery/a2a-editor 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-22 22 → 2026-12-21 22（+0）
+2026-11-23 22 → 2026-12-22 22（+0）
 
 
 ---

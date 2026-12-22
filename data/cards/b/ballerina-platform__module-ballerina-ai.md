@@ -1,6 +1,6 @@
 # ballerina-platform/module-ballerina-ai
 
-⭐ 24 · Ballerina · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ballerina-platform/module-ballerina-ai) · 组织维护
+⭐ 25 · Ballerina · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ballerina-platform/module-ballerina-ai) · 组织维护
 
 **Ballerina 语言的 AI agent 构建库**
 
@@ -44,12 +44,12 @@ Ballerina 平台下的 ai 模块源码仓库，提供用 Ballerina 语言构建�
 ```mermaid
 xychart-beta
     title "ballerina-platform/module-ballerina-ai 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 24, 24]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 24, 25]
 ```
 
-2026-11-22 19 → 2026-12-21 24（+5）
+2026-11-23 19 → 2026-12-22 25（+6）
 
 
 ---

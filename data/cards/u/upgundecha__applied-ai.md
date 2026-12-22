@@ -1,6 +1,6 @@
 # upgundecha/applied-ai
 
-⭐ 17 · TypeScript · CC0-1.0 · 推送 2026-12-18 · [GitHub](https://github.com/upgundecha/applied-ai) · [官网](https://unmesh.dev/applied-ai/) · 个人维护
+⭐ 17 · TypeScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/upgundecha/applied-ai) · [官网](https://unmesh.dev/applied-ai/) · 个人维护
 
 **收录企业 AI/ML 落地案例与工程实践的策展知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "upgundecha/applied-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-10 17 → 2026-12-21 17（+0）
+2026-12-10 17 → 2026-12-22 17（+0）
 
 
 ---

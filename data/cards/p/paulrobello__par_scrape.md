@@ -1,6 +1,6 @@
 # paulrobello/par_scrape
 
-⭐ 219 · Python · MIT · 推送 2026-07-12 · [GitHub](https://github.com/paulrobello/par_scrape) · 个人维护
+⭐ 219 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/paulrobello/par_scrape) · 个人维护
 
 **AI 辅助网页抓取与结构化数据提取命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "paulrobello/par_scrape 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 217 --> 220
     line [218, 219, 219]
 ```
 
-2026-11-22 218 → 2026-12-21 219（+1）
+2026-11-23 218 → 2026-12-22 219（+1）
 
 
 ---

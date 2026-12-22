@@ -1,6 +1,6 @@
 # alternbits/awesome-ai-newsletters
 
-⭐ 414 · CC0-1.0 · 推送 2026-07-04 · [GitHub](https://github.com/alternbits/awesome-ai-newsletters) · 个人维护
+⭐ 414 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/alternbits/awesome-ai-newsletters) · 个人维护
 
 **AI 相关邮件通讯（Newsletter）策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alternbits/awesome-ai-newsletters 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 406 --> 415
-    line [407, 408, 409, 410, 411, 412, 413, 414]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-17", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 407 --> 415
+    line [408, 409, 410, 411, 412, 413, 414, 414]
 ```
 
-2026-11-22 407 → 2026-12-21 414（+7）
+2026-11-23 408 → 2026-12-22 414（+6）
 
 
 ---

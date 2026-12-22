@@ -1,6 +1,6 @@
 # microsoft/dstoolkit-text2sql-and-imageprocessing
 
-⭐ 110 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/dstoolkit-text2sql-and-imageprocessing) · [官网](https://www.ds-toolkit.com/) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/dstoolkit-text2sql-and-imageprocessing) · [官网](https://www.ds-toolkit.com/) · 组织维护
 
 **给 RAG 开发者的示例代码库：Text2SQL 与文档图像处理插件**
 
@@ -46,12 +46,12 @@ Microsoft 维护的示例代码仓库，面向构建 RAG 应用（新建或已�
 ```mermaid
 xychart-beta
     title "microsoft/dstoolkit-text2sql-and-imageprocessing 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-09", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-09", "2026-12-19", "2026-12-22"]
     y-axis "stars" 106 --> 111
     line [107, 108, 109, 110, 110]
 ```
 
-2026-11-22 107 → 2026-12-21 110（+3）
+2026-11-23 107 → 2026-12-22 110（+3）
 
 
 ---

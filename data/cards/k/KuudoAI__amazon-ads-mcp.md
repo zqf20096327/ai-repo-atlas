@@ -1,6 +1,6 @@
 # KuudoAI/amazon-ads-mcp
 
-⭐ 81 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KuudoAI/amazon-ads-mcp) · [官网](https://www.kuudo.com/features/amazon-ads-mcp/) · 组织维护
 
 **把 Claude/ChatGPT/Cursor 接到 Amazon Ads API 的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Kuudo 开源的 Amazon Ads MCP 服务器，通过 Model Context Protocol 将 AI 
 ```mermaid
 xychart-beta
     title "KuudoAI/amazon-ads-mcp 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 74 --> 82
-    line [75, 76, 77, 78, 79, 81, 81]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 74 --> 83
+    line [75, 76, 77, 78, 79, 81, 82]
 ```
 
-2026-11-22 75 → 2026-12-21 81（+6）
+2026-11-23 75 → 2026-12-22 82（+7）
 
 
 ---

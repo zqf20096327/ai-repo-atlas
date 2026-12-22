@@ -1,6 +1,6 @@
 # ReSerendipity/SeedVR2-Turbo
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ReSerendipity/SeedVR2-Turbo) · [官网](https://reserendipity.github.io/SeedVR2-Turbo/) · 组织维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ReSerendipity/SeedVR2-Turbo) · [官网](https://reserendipity.github.io/SeedVR2-Turbo/) · 组织维护 · 中文 README
 
 **本地视频与图像超分工具：上传素材即完成修复，数据不出本机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ReSerendipity/SeedVR2-Turbo 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 19 --> 25
     line [20, 21, 22, 23, 22, 24, 23, 24, 24]
 ```
 
-2026-11-26 20 → 2026-12-21 24（+4）
+2026-11-26 20 → 2026-12-22 24（+4）
 
 
 ---

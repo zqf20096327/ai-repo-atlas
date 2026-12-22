@@ -1,6 +1,6 @@
 # bashrusakh/hfdesk
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/bashrusakh/hfdesk) · [官网](https://github.com/bashrusakh/hfdesk/releases) · 个人维护
+⭐ 13 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/bashrusakh/hfdesk) · [官网](https://github.com/bashrusakh/hfdesk/releases) · 个人维护
 
 **本地 Hugging Face 模型搜索、分析与下载管理仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bashrusakh/hfdesk 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-10", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-28", "2026-12-10", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-28 10 → 2026-12-21 12（+2）
+2026-11-28 10 → 2026-12-22 13（+3）
 
 
 ---

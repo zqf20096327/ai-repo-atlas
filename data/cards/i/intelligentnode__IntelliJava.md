@@ -40,6 +40,18 @@ IntelliJava 是一个 Java 库，提供 RemoteLanguageModel、RemoteImageModel�
 > L22: The supported models:
 > L23: - **OpenAI**: Access ChatGPT, GPT3 to generate text and DALL·E to generate images. OpenAI is preferred for quality 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "intelligentnode/IntelliJava 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 63 --> 65
+    line [64, 64]
+```
+
+2026-12-21 64 → 2026-12-22 64（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4ae0e0a2c95d` · [字段定义](../../DATASET.md)*

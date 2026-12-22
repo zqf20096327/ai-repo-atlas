@@ -46,12 +46,12 @@ Vadoo Text-to-Video API 的使用文档仓库：通过一个 POST 端点，传�
 ```mermaid
 xychart-beta
     title "SamurAIGPT/Text-To-Video-API 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-22 31 → 2026-12-21 31（+0）
+2026-11-23 31 → 2026-12-22 31（+0）
 
 
 ---

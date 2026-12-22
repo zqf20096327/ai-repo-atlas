@@ -1,6 +1,6 @@
 # alex-on-ai/WebReaper
 
-⭐ 153 · C# · MIT · 推送 2026-10-04 · [GitHub](https://github.com/alex-on-ai/WebReaper) · [官网](https://webreaper.ai) · 组织维护
+⭐ 152 · C# · MIT · 推送 2026-10-04 · [GitHub](https://github.com/alex-on-ai/WebReaper) · [官网](https://webreaper.ai) · 组织维护
 
 **AI 增强的网页抓取工具：单二进制 CLI/.NET 库，输出 Markdown 与结构化数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alex-on-ai/WebReaper 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 153, 153]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 151 --> 155
+    line [153, 154, 153, 152]
 ```
 
-2026-11-22 153 → 2026-12-21 153（+0）
+2026-11-23 153 → 2026-12-22 152（-1）
 
 
 ---

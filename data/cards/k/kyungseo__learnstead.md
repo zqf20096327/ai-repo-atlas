@@ -1,6 +1,6 @@
 # kyungseo/learnstead
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/kyungseo/learnstead) · 个人维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kyungseo/learnstead) · 个人维护 · 中文 README
 
 **本地 LLM·RAG·AI Agent 实践学习资料合集（韩文）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kyungseo/learnstead 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-22 46 → 2026-12-21 46（+0）
+2026-11-23 46 → 2026-12-22 46（+0）
 
 
 ---

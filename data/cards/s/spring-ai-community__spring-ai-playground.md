@@ -1,6 +1,6 @@
 # spring-ai-community/spring-ai-playground
 
-⭐ 149 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/spring-ai-community/spring-ai-playground) · [官网](https://spring-ai-community.github.io/spring-ai-playground/) · 组织维护
+⭐ 150 · Java · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/spring-ai-community/spring-ai-playground) · [官网](https://spring-ai-community.github.io/spring-ai-playground/) · 组织维护
 
 **本地 MCP 工具安全执行层：构建、审核、托管并监控 agent 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "spring-ai-community/spring-ai-playground 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-11-18", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 145 --> 150
-    line [146, 147, 149, 149]
+    x-axis ["2026-11-15", "2026-11-18", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 145 --> 151
+    line [146, 147, 149, 150]
 ```
 
-2026-11-14 146 → 2026-12-21 149（+3）
+2026-11-15 146 → 2026-12-22 150（+4）
 
 
 ---

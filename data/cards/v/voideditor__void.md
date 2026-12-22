@@ -1,10 +1,10 @@
 # voideditor/void
 
-⭐ 28,677 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,676 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
-**开源 AI IDE：面向开发者集成多模型与本地模型**
+**开源 AI IDE：团队共享 agent 记忆与技能的开发环境**
 
-Void 是一个开源 AI IDE，仓库包含其完整源代码。README 说明其功能方向包括与 swarm、review bots、manager agents 协作，支持团队聊天与记忆的实时同步，并可接入任意模型或本地托管模型。早期版本基于 VS Code 构建，现版本源码在仓库中，旧版本可通过指定 commit 与备份访问，另有社区延续的 Void Forks。安装与下载需通过网站或 Download 入口获取，README 未提供具体安装命令。
+Void 是一个开源 AI IDE，仓库包含完整源码。核心机制围绕团队协作：项目记忆按账号/团队/项目目录组织，每个 Markdown 文件记录记忆内容、作者与来源会话，全队可读；技能（Skills）以 SKILL.md 形式存于项目设置中，agent 通过 `read_skill` 读取共享指令，并带编辑冲突保护。数据同步基于 Supabase，README 给出迁移脚本与 GitHub Actions 上的桌面端 e2e 测试流程。此前版本基于 VS Code 构建，现仍可从旧提交查看。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Void 是一个开源 AI IDE，仓库包含其完整源代码。README 说明其�
 
 ## 能力要点
 
-- 开源 AI IDE，仓库含完整源代码
-- 支持接入任意模型或本地托管模型
-- 团队聊天与记忆实时同步
-- 支持 swarm、review bots、manager agents 协作
+- 团队项目记忆：按账号/团队/项目分层存储并可实时同步
+- 共享技能机制：agent 通过 read_skill 读取团队指令
+- 基于 Supabase 的 Realtime 同步与迁移脚本
+- README 提供 e2e 测试的 GitHub Actions 运行方式
 
 ## 适用场景
 
-- 在 IDE 中使用自选或本地模型辅助编码
-- 团队间同步 AI 聊天与记忆
-- 获取旧版基于 VS Code 的代码或社区 fork
+- 团队成员共享项目记忆与上下文
+- 为团队 agent 维护统一的技能指令库
+- 从源码构建和参与该项目开发
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Void is the open source AI IDE. Work with swarms, review bots, and manager agents.
-> L12: Void lets you sync your team's chats and memories in realtime, and bring any model or host locally.
+> L22: ## Team project memories and skills
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "voideditor/void 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 28676 --> 28694
-    line [28683, 28684, 28686, 28689, 28692, 28693, 28680, 28677]
+    title "voideditor/void 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 28675 --> 28694
+    line [28683, 28684, 28686, 28689, 28692, 28693, 28680, 28677, 28676]
 ```
 
-2026-12-13 28,683 → 2026-12-21 28,677（-6）
+2026-12-13 28,683 → 2026-12-22 28,676（-7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `f9ee149eeeba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ad79da0afc43` · [字段定义](../../DATASET.md)*

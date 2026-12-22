@@ -1,6 +1,6 @@
 # focu-app/focu
 
-⭐ 96 · TypeScript · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/focu-app/focu) · [官网](https://focu.app) · 组织维护
+⭐ 97 · TypeScript · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/focu-app/focu) · [官网](https://focu.app) · 组织维护
 
 **macOS 端本地 AI 正念生产力应用（待办/日记/反思）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "focu-app/focu 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 95 --> 97
-    line [96, 96]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 95 --> 98
+    line [96, 97]
 ```
 
-2026-11-22 96 → 2026-12-21 96（+0）
+2026-11-23 96 → 2026-12-22 97（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aduverger/lumiere
 
-⭐ 26 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
 **终端内并排 diff 查看器：在 diff 中直接与编码 agent 双向对话**
 
@@ -45,13 +45,13 @@ Rust 编写的终端 TUI 工具，用于在 diff 视图中审查代码并与正�
 
 ```mermaid
 xychart-beta
-    title "aduverger/lumiere 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 28
-    line [4, 6, 7, 8, 12, 24, 26]
+    title "aduverger/lumiere 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 33
+    line [4, 6, 7, 8, 12, 24, 26, 31]
 ```
 
-2026-12-13 4 → 2026-12-21 26（+22）
+2026-12-13 4 → 2026-12-22 31（+27）
 
 
 ---

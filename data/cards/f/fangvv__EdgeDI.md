@@ -1,6 +1,6 @@
 # fangvv/EdgeDI
 
-⭐ 18 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/EdgeDI) · [官网](https://fangvv.github.io/EdgeDI/) · 个人维护 · 中文 README
+⭐ 19 · Python · 推送 2026-12-08 · [GitHub](https://github.com/fangvv/EdgeDI) · [官网](https://fangvv.github.io/EdgeDI/) · 个人维护 · 中文 README
 
 **为工业物联网设备集群提供分区式分布式 DNN 推理的研究代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fangvv/EdgeDI 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

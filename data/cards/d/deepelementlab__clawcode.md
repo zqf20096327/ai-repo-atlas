@@ -1,6 +1,6 @@
 # deepelementlab/clawcode
 
-⭐ 126 · Python · GPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/deepelementlab/clawcode) · [官网](https://ideepe.com/clawcode.html) · 组织维护 · 中文 README
+⭐ 127 · Python · GPL-3.0 · 推送 2026-05-21 · [GitHub](https://github.com/deepelementlab/clawcode) · [官网](https://ideepe.com/clawcode.html) · 组织维护 · 中文 README
 
 **面向开发者的开源编码 agent 平台，带经验学习与多 agent 协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deepelementlab/clawcode 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 125 --> 128
+    line [126, 127]
 ```
 
-2026-11-22 126 → 2026-12-21 126（+0）
+2026-11-23 126 → 2026-12-22 127（+1）
 
 
 ---

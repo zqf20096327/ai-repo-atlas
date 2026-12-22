@@ -1,6 +1,6 @@
 # Lummenna/Lummenna
 
-⭐ 9 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Lummenna/Lummenna) · [官网](https://lummenna.com) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Lummenna/Lummenna) · [官网](https://lummenna.com) · 个人维护
 
 **为本地 LLM agent 提供本地优先的结构化记忆存储框架**
 
@@ -39,6 +39,18 @@
 
 > L22: Lummenna is a **local-first memory store for LLM agents** — it organizes agent memories in a structured memory pala
 > L29: - **Integrations.** LangGraph checkpoint saver, LangChain memory adapter, MCP server, FastAPI REST API.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lummenna/Lummenna 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-12-21 9 → 2026-12-22 13（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # rigour-labs/rigour
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
 
 **给编码 Agent 提供团队评审经验简报的代码评审工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rigour-labs/rigour 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-19", "2026-12-10", "2026-12-22"]
     y-axis "stars" 28 --> 32
     line [29, 31, 31]
 ```
 
-2026-11-18 29 → 2026-12-21 31（+2）
+2026-11-19 29 → 2026-12-22 31（+2）
 
 
 ---

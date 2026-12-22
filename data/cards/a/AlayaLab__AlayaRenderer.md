@@ -1,6 +1,6 @@
 # AlayaLab/AlayaRenderer
 
-⭐ 657 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/AlayaLab/AlayaRenderer) · [官网](https://alaya-studio.github.io/renderer/) · 组织维护 · 中文 README
+⭐ 658 · Python · Apache-2.0 · 推送 2026-05-05 · [GitHub](https://github.com/AlayaLab/AlayaRenderer) · [官网](https://alaya-studio.github.io/renderer/) · 组织维护 · 中文 README
 
 **面向游戏与虚拟世界的数据集与生成式渲染框架（逆向渲染+游戏编辑）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AlayaLab/AlayaRenderer 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 652 --> 658
-    line [653, 654, 653, 654, 655, 656, 657, 657]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 652 --> 659
+    line [653, 654, 653, 654, 655, 656, 657, 658]
 ```
 
-2026-11-22 653 → 2026-12-21 657（+4）
+2026-11-23 653 → 2026-12-22 658（+5）
 
 
 ---

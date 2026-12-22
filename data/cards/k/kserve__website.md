@@ -1,6 +1,6 @@
 # kserve/website
 
-⭐ 113 · MDX · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kserve/website) · [官网](https://kserve.github.io/website/) · 组织维护
+⭐ 113 · MDX · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kserve/website) · [官网](https://kserve.github.io/website/) · 组织维护
 
 **KServe 模型推理平台的用户文档站点源码仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kserve/website 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 112 --> 114
     line [113, 113]
 ```
 
-2026-11-22 113 → 2026-12-21 113（+0）
+2026-11-23 113 → 2026-12-22 113（+0）
 
 
 ---

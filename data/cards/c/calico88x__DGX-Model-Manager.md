@@ -1,6 +1,6 @@
 # calico88x/DGX-Model-Manager
 
-⭐ 60 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/calico88x/DGX-Model-Manager) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/calico88x/DGX-Model-Manager) · 个人维护
 
 **面向 DGX Spark 的模型与推理部署管理 Web 控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "calico88x/DGX-Model-Manager 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-22"]
     y-axis "stars" 56 --> 62
-    line [57, 58, 60, 61, 60, 60]
+    line [57, 58, 60, 61, 60, 59]
 ```
 
-2026-11-22 57 → 2026-12-21 60（+3）
+2026-11-23 57 → 2026-12-22 59（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # vericontext/vibeframe
 
-⭐ 186 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
+⭐ 185 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
 
 **供人与编码 agent 调用的视频生成执行层，自带成本上限**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vericontext/vibeframe 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-16", "2026-12-21"]
+    title "vericontext/vibeframe 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-16", "2026-12-22"]
     y-axis "stars" 184 --> 187
-    line [185, 186, 185, 186, 185, 186, 186]
+    line [186, 185, 186, 185, 186, 185]
 ```
 
-2026-11-22 185 → 2026-12-21 186（+1）
+2026-11-23 186 → 2026-12-22 185（-1）
 
 
 ---

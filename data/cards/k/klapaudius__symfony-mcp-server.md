@@ -1,6 +1,6 @@
 # klapaudius/symfony-mcp-server
 
-⭐ 32 · PHP · MIT · 推送 2026-12-14 · [GitHub](https://github.com/klapaudius/symfony-mcp-server) · 个人维护
+⭐ 32 · PHP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/klapaudius/symfony-mcp-server) · 个人维护
 
 **给 Symfony 开发者的 MCP Server 构建包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "klapaudius/symfony-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-22 32 → 2026-12-21 32（+0）
+2026-11-23 32 → 2026-12-22 32（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # SwissDataScienceCenter/hiraku
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/SwissDataScienceCenter/hiraku) · [官网](https://swissdatasciencecenter.github.io/hiraku/) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/SwissDataScienceCenter/hiraku) · [官网](https://swissdatasciencecenter.github.io/hiraku/) · 组织维护
 
 **人机协作的数据科学研究工作流工具包**
 
@@ -44,13 +44,13 @@ Hiraku 由瑞士数据科学中心维护，为人类与 agent 协作的数据科
 
 ```mermaid
 xychart-beta
-    title "SwissDataScienceCenter/hiraku 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-21"]
+    title "SwissDataScienceCenter/hiraku 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-02 10 → 2026-12-21 12（+2）
+2026-12-02 10 → 2026-12-22 12（+2）
 
 
 ---

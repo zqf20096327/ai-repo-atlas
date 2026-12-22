@@ -1,6 +1,6 @@
 # agentcathq/agentcat-python-sdk
 
-⭐ 53 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/agentcathq/agentcat-python-sdk) · [官网](https://agentcat.com) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agentcathq/agentcat-python-sdk) · [官网](https://agentcat.com) · 组织维护
 
 **面向 MCP server 拥有者的行为分析平台 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentcathq/agentcat-python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-22 53 → 2026-12-21 53（+0）
+2026-11-23 53 → 2026-12-22 53（+0）
 
 
 ---

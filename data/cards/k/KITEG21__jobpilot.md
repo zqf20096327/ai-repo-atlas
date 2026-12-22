@@ -1,6 +1,6 @@
 # KITEG21/jobpilot
 
-⭐ 16 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/KITEG21/jobpilot) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-21 · [GitHub](https://github.com/KITEG21/jobpilot) · 个人维护 · 中文 README
 
 **自托管求职驾驶舱：抓取职位、AI 评分并生成定制简历求职信**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KITEG21/jobpilot 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 7 --> 17
-    line [8, 13, 15, 16, 16]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 7 --> 18
+    line [8, 13, 15, 16, 17]
 ```
 
-2026-12-14 8 → 2026-12-21 16（+8）
+2026-12-14 8 → 2026-12-22 17（+9）
 
 
 ---

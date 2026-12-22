@@ -1,6 +1,6 @@
 # lov-alt/skill-distill
 
-⭐ 10 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/lov-alt/skill-distill) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-07-03 · [GitHub](https://github.com/lov-alt/skill-distill) · 个人维护
 
 **为 agent 技能编写者提供技能描述 lint/diff/优化/评测的 CLI**
 
@@ -39,6 +39,18 @@
 
 > L10: **skill-distill** is a CLI toolkit that helps you write clear, distinguishable skill descriptions so AI agents (Cla
 > L45: ### `lint` — check description quality (with scoring)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lov-alt/skill-distill 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-21 10 → 2026-12-22 11（+1）
 
 
 ---

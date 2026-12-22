@@ -1,6 +1,6 @@
 # kwami-labs/kwami
 
-⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kwami-labs/kwami) · [官网](https://kwami.io) · 个人维护
+⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kwami-labs/kwami) · [官网](https://kwami.io) · 个人维护
 
 **浏览器端 3D AI 伴侣 TypeScript 库，含语音与化身**
 
@@ -46,12 +46,12 @@ Kwami 是一个运行在浏览器的 TypeScript ESM 库，用于构建 3D AI 伴
 ```mermaid
 xychart-beta
     title "kwami-labs/kwami 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-22 50 → 2026-12-21 50（+0）
+2026-11-23 50 → 2026-12-22 50（+0）
 
 
 ---

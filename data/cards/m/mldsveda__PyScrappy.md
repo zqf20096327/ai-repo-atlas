@@ -1,6 +1,6 @@
 # mldsveda/PyScrappy
 
-⭐ 267 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/mldsveda/PyScrappy) · [官网](https://pyscrappy.vercel.app) · 个人维护
+⭐ 268 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/mldsveda/PyScrappy) · [官网](https://pyscrappy.vercel.app) · 个人维护
 
 **自愈式 Python 爬虫工具包兼 MCP 服务器：给 AI agent 供给结构化网页数据**
 
@@ -47,12 +47,12 @@ Python 网页抓取工具包（需 Python 3.9+），可将任意 URL 转为结�
 ```mermaid
 xychart-beta
     title "mldsveda/PyScrappy 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 264 --> 268
-    line [265, 266, 267, 267]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 264 --> 269
+    line [265, 266, 267, 268]
 ```
 
-2026-11-22 265 → 2026-12-21 267（+2）
+2026-11-23 265 → 2026-12-22 268（+3）
 
 
 ---

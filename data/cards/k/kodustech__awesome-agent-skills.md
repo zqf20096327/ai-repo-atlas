@@ -1,6 +1,6 @@
 # kodustech/awesome-agent-skills
 
-⭐ 127 · 推送 2026-10-01 · [GitHub](https://github.com/kodustech/awesome-agent-skills) · [官网](https://ai-skills.io/) · 组织维护
+⭐ 128 · 推送 2026-10-01 · [GitHub](https://github.com/kodustech/awesome-agent-skills) · [官网](https://ai-skills.io/) · 组织维护
 
 **面向软件工程 AI 编码 agent 的技能策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kodustech/awesome-agent-skills 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 121 --> 128
-    line [122, 123, 124, 125, 126, 127, 127]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 121 --> 129
+    line [122, 123, 124, 125, 126, 127, 128]
 ```
 
-2026-11-22 122 → 2026-12-21 127（+5）
+2026-11-23 122 → 2026-12-22 128（+6）
 
 
 ---

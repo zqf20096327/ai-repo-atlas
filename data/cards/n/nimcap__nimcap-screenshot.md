@@ -1,6 +1,6 @@
 # nimcap/nimcap-screenshot
 
-⭐ 41 · C# · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nimcap/nimcap-screenshot) · [官网](https://jietu.nimcap.com/) · 个人维护 · 中文 README
+⭐ 42 · C# · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nimcap/nimcap-screenshot) · [官网](https://jietu.nimcap.com/) · 个人维护 · 中文 README
 
 **Windows 离线截图工具：截图标注贴图录屏加本地 OCR/翻译/抠图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nimcap/nimcap-screenshot 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 31 --> 42
-    line [32, 33, 35, 37, 38, 39, 40, 41]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 32 --> 43
+    line [33, 35, 37, 38, 39, 40, 41, 42]
 ```
 
-2026-11-22 32 → 2026-12-21 41（+9）
+2026-11-23 33 → 2026-12-22 42（+9）
 
 
 ---

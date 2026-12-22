@@ -1,6 +1,6 @@
 # AISquare-Studio/rlx
 
-⭐ 33 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://aisquare.studio/rlx) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://gorlx.ai/) · 组织维护
 
 **给开发者的 AI 编码 agent 管理器：管 Claude Code 与 Codex 车队**
 
@@ -47,12 +47,12 @@ rlx 是运行于终端的 AI 编码 agent 管理工具：用户向 manager 用�
 ```mermaid
 xychart-beta
     title "AISquare-Studio/rlx 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 18 --> 34
     line [19, 28, 30, 32, 33, 33]
 ```
 
-2026-12-13 19 → 2026-12-21 33（+14）
+2026-12-13 19 → 2026-12-22 33（+14）
 
 
 ---

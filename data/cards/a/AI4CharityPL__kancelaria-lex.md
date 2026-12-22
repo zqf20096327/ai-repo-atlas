@@ -1,6 +1,6 @@
 # AI4CharityPL/kancelaria-lex
 
-⭐ 60 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AI4CharityPL/kancelaria-lex) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/AI4CharityPL/kancelaria-lex) · 个人维护
 
 **波兰律师的全本地法律案卷问答系统：回答逐句精确引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AI4CharityPL/kancelaria-lex 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-22 60 → 2026-12-21 60（+0）
+2026-11-23 60 → 2026-12-22 61（+1）
 
 
 ---

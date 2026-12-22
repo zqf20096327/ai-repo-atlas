@@ -1,6 +1,6 @@
 # Pipe5linger/ComfyUI-Dataset-Workstation
 
-⭐ 21 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
 
 **为角色 LoRA 数据集构建提供 ComfyUI 节点套件与策展工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pipe5linger/ComfyUI-Dataset-Workstation 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
+    title "Pipe5linger/ComfyUI-Dataset-Workstation 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-12-18 19 → 2026-12-21 21（+2）
+2026-12-18 19 → 2026-12-22 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # serverlessclaw/serverlessclaw
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/serverlessclaw/serverlessclaw) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/serverlessclaw/serverlessclaw) · 组织维护
 
 **AWS 上的无服务器自主多智能体框架，闲置零成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serverlessclaw/serverlessclaw 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

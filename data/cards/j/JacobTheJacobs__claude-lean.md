@@ -1,6 +1,6 @@
 # JacobTheJacobs/claude-lean
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JacobTheJacobs/claude-lean) · [官网](https://www.npmjs.com/package/claude-lean) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JacobTheJacobs/claude-lean) · [官网](https://www.npmjs.com/package/claude-lean) · 个人维护
 
 **为 Claude Code 用户降低 token 与编码成本的优化插件**
 
@@ -45,12 +45,12 @@ Claude Code 的优化插件：通过关闭 next-prompt 建议、自动会话标�
 ```mermaid
 xychart-beta
     title "JacobTheJacobs/claude-lean 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 8 --> 13
-    line [9, 11, 12, 12]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 8 --> 14
+    line [9, 11, 12, 13]
 ```
 
-2026-12-13 9 → 2026-12-21 12（+3）
+2026-12-13 9 → 2026-12-22 13（+4）
 
 
 ---

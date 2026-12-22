@@ -1,6 +1,6 @@
 # ai-runway/airunway
 
-⭐ 109 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/ai-runway/airunway) · [官网](https://ai-runway.github.io/airunway/) · 组织维护
+⭐ 109 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ai-runway/airunway) · [官网](https://ai-runway.github.io/airunway/) · 组织维护
 
 **Kubernetes 上部署管理多后端 LLM 推理的 Web 平台**
 
@@ -45,13 +45,13 @@ AI Runway 提供 Web UI 与统一的 Kubernetes CRD（ModelDeployment），用�
 
 ```mermaid
 xychart-beta
-    title "ai-runway/airunway 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-11-30", "2026-12-21"]
-    y-axis "stars" 104 --> 110
-    line [105, 106, 108, 109, 109]
+    title "ai-runway/airunway 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-22"]
+    y-axis "stars" 105 --> 110
+    line [106, 108, 109, 109]
 ```
 
-2026-11-22 105 → 2026-12-21 109（+4）
+2026-11-23 106 → 2026-12-22 109（+3）
 
 
 ---

@@ -41,6 +41,18 @@
 > L16: FastAI picks models that fit your RAM, downloads them, measures what is fastest on your machine and keeps everythin
 > L18: Under the hood it runs llama.cpp's `llama-server`, wrapped in a small Tauri app.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Heron4gf/FastAI 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-21 5 → 2026-12-22 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d5cb52cc8348` · [字段定义](../../DATASET.md)*

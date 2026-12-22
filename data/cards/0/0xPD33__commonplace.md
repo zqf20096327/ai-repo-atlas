@@ -1,6 +1,6 @@
 # 0xPD33/commonplace
 
-⭐ 45 · Rust · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/0xPD33/commonplace) · [官网](https://askcommonplace.app/) · 个人维护
+⭐ 46 · Rust · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/0xPD33/commonplace) · [官网](https://askcommonplace.app/) · 个人维护
 
 **Android 离线 AI 研究助手：从本地参考资料生成带引文回答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xPD33/commonplace 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 39 --> 46
-    line [40, 41, 42, 43, 45, 45]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 39 --> 47
+    line [40, 41, 42, 43, 45, 46]
 ```
 
-2026-11-22 40 → 2026-12-21 45（+5）
+2026-11-23 40 → 2026-12-22 46（+6）
 
 
 ---

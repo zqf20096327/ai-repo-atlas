@@ -1,6 +1,6 @@
 # chorus-codes/chorus
 
-⭐ 537 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/chorus-codes/chorus) · [官网](https://chorus.codes) · 组织维护
+⭐ 536 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/chorus-codes/chorus) · [官网](https://chorus.codes) · 组织维护
 
 **多 LLM 交叉评审工具：多厂商 AI 并行审查代码后才放行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chorus-codes/chorus 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 533 --> 539
-    line [534, 535, 536, 537, 538, 537, 537]
+    line [534, 535, 536, 537, 538, 537, 536]
 ```
 
-2026-11-22 534 → 2026-12-21 537（+3）
+2026-11-23 534 → 2026-12-22 536（+2）
 
 
 ---

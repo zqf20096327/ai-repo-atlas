@@ -1,6 +1,6 @@
 # secmon-lab/warren
 
-⭐ 136 · Go · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/secmon-lab/warren) · 组织维护
+⭐ 139 · Go · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/secmon-lab/warren) · 组织维护
 
 **AI 原生安全告警管理系统：自动分诊与调查告警**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "secmon-lab/warren 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 135 --> 137
-    line [136, 136]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 135 --> 140
+    line [136, 139]
 ```
 
-2026-11-22 136 → 2026-12-21 136（+0）
+2026-11-23 136 → 2026-12-22 139（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # nmayp/onism
 
-⭐ 6 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nmayp/onism) · [官网](https://onism.online/quickstart/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nmayp/onism) · [官网](https://onism.online/quickstart/) · 个人维护
 
 **分析本地 AI 聊天日志，判断任务该跑本地模型还是付费模型**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "nmayp/onism 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-19 6 → 2026-12-21 6（+0）
+2026-12-19 6 → 2026-12-22 6（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-remotion
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-remotion) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DSH 插件：用 React+Remotion 生成并本机渲染 MP4 视频**
 
@@ -44,13 +44,13 @@ DeepSeek Harness 的视频制作插件：从模板起步编排镜头、素材与
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-remotion 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 39 --> 52
-    line [40, 41, 42, 43, 45, 44, 45, 46, 47, 49, 50, 51, 51]
+    title "STARDUSTLC666/dsh-remotion 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 40 --> 53
+    line [41, 42, 43, 45, 44, 45, 46, 47, 49, 50, 51, 52]
 ```
 
-2026-11-22 40 → 2026-12-21 51（+11）
+2026-11-23 41 → 2026-12-22 52（+11）
 
 
 ---

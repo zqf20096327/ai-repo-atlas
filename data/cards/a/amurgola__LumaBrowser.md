@@ -1,6 +1,6 @@
 # amurgola/LumaBrowser
 
-⭐ 160 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/amurgola/LumaBrowser) · [官网](https://lumabyte.com) · 组织维护
+⭐ 160 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/amurgola/LumaBrowser) · [官网](https://lumabyte.com) · 组织维护
 
 **本地 AI 桌面应用：内置模型运行时的 Chromium 浏览器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "amurgola/LumaBrowser 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 153 --> 161
     line [154, 155, 157, 158, 159, 160, 160]
 ```
 
-2026-11-22 154 → 2026-12-21 160（+6）
+2026-11-23 154 → 2026-12-22 160（+6）
 
 
 ---

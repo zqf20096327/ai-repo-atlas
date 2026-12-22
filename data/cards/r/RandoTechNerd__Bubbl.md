@@ -1,6 +1,6 @@
 # RandoTechNerd/Bubbl
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/RandoTechNerd/Bubbl) · [官网](https://bubbl.my) · 个人维护
+⭐ 4 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/RandoTechNerd/Bubbl) · [官网](https://bubbl.my) · 个人维护
 
 **Windows 语音操控工具：说出指令，气泡透镜预览后替你点击**
 
@@ -41,6 +41,18 @@
 > L8: **Talk to your PC and watch it work.** Bubbl is a free, open-source voice steerer for Windows.
 > L57: No account is needed for everyday commands. Speech recognition runs on your own PC (no graphics
 > L68: |save this **and then** open the settings|Longer requests go to an AI model that plans the steps|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RandoTechNerd/Bubbl 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

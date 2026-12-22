@@ -1,6 +1,6 @@
 # jonfairbanks/local-rag
 
-⭐ 767 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/jonfairbanks/local-rag) · 个人维护
+⭐ 767 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/jonfairbanks/local-rag) · 个人维护
 
 **本地离线 RAG 应用：用 Ollama 模型对本地文件问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jonfairbanks/local-rag 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 764 --> 768
     line [765, 766, 765, 767, 767]
 ```
 
-2026-11-22 765 → 2026-12-21 767（+2）
+2026-11-23 765 → 2026-12-22 767（+2）
 
 
 ---

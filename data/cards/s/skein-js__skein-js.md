@@ -1,6 +1,6 @@
 # skein-js/skein-js
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/skein-js/skein-js) · [官网](https://skein.js.org/) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/skein-js/skein-js) · [官网](https://skein.js.org/) · 组织维护
 
 **自托管 LangGraph.js agent 的开源 TypeScript 运行时**
 
@@ -46,12 +46,12 @@ skein-js 为 LangGraph.js 定义的图提供托管后端：以 Agent Protocol HT
 ```mermaid
 xychart-beta
     title "skein-js/skein-js 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-22"]
     y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    line [23, 24, 25, 26, 25]
 ```
 
-2026-11-22 23 → 2026-12-21 26（+3）
+2026-11-23 23 → 2026-12-22 25（+2）
 
 
 ---

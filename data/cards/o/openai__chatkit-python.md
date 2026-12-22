@@ -1,6 +1,6 @@
 # openai/chatkit-python
 
-⭐ 398 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openai/chatkit-python) · [官网](https://openai.github.io/chatkit-python/) · 组织维护
+⭐ 399 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/openai/chatkit-python) · [官网](https://openai.github.io/chatkit-python/) · 组织维护
 
 **OpenAI 的 Python 聊天界面工具包（README 仅含许可证信息）**
 
@@ -41,12 +41,12 @@
 ```mermaid
 xychart-beta
     title "openai/chatkit-python 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 394 --> 399
-    line [395, 396, 397, 396, 397, 398, 398]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 394 --> 400
+    line [395, 396, 397, 396, 397, 398, 399]
 ```
 
-2026-11-22 395 → 2026-12-21 398（+3）
+2026-11-23 395 → 2026-12-22 399（+4）
 
 
 ---

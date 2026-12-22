@@ -1,6 +1,6 @@
 # Coding-Doctor-Omar/brave-client
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Coding-Doctor-Omar/brave-client) · [官网](https://pypi.org/project/brave-client/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Coding-Doctor-Omar/brave-client) · [官网](https://pypi.org/project/brave-client/) · 个人维护
 
 **给开发者的 Brave Search 异步 Python 客户端（含 MCP 服务器）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Coding-Doctor-Omar/brave-client 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-21 3（+0）
+2026-12-12 3 → 2026-12-22 4（+1）
 
 
 ---

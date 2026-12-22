@@ -45,12 +45,12 @@ Communications Biology 2023 论文 Fast detection of slender bodies in high dens
 ```mermaid
 xychart-beta
     title "kirkegaardlab/deeptangle 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-22 43 → 2026-12-21 43（+0）
+2026-11-23 43 → 2026-12-22 43（+0）
 
 
 ---

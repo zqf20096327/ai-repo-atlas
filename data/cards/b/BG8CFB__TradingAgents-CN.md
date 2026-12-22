@@ -42,6 +42,18 @@
 > L48:  - **预测验证（`Verification`）**：基于历史时点（`as_of`）防未来函数分析，到期对照真实行情自动结算并支持人工审核，统计方向命中率、收益分布以及 **Brier / ECE 置信度校准指标**。
 > L150: |**模型兼容**|支持在 Web UI「系统设置 → 大模型」中动态配置任意 Anthropic 或 OpenAI 兼容服务（DeepSeek、通义千问、Claude、OpenAI、火山方舟、Gemini、SiliconFlo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BG8CFB/TradingAgents-CN 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 77 --> 79
+    line [78, 78]
+```
+
+2026-12-21 78 → 2026-12-22 78（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f7314fe6027b` · [字段定义](../../DATASET.md)*

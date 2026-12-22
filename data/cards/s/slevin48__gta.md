@@ -1,6 +1,6 @@
 # slevin48/gta
 
-⭐ 49 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/slevin48/gta) · 个人维护
+⭐ 49 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/slevin48/gta) · 个人维护
 
 **在 GTA V 中录制数据并训练自动驾驶模型的工具集**
 
@@ -40,6 +40,18 @@
 > L8: The goal of this project is to develop a self-driving car in Grand Theft Auto V like in this example:
 > L56: ## 3. Train model
 > L58: ### Tensorflow
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "slevin48/gta 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-21 49 → 2026-12-22 49（+0）
 
 
 ---

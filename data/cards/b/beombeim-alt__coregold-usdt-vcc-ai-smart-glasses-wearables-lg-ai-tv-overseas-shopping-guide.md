@@ -1,6 +1,6 @@
 # beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide
 
-⭐ 80 · 推送 2026-12-08 · [GitHub](https://github.com/beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 88 · 推送 2026-12-08 · [GitHub](https://github.com/beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向跨境买手的海外 AI 硬件海淘虚拟卡支付指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beombeim-alt/coregold-usdt-vcc-ai-smart-glasses-wearables-lg-ai-tv-overseas-shopping-guide 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 10 --> 86
-    line [16, 32, 54, 62, 78, 77, 79, 80, 80]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 9 --> 95
+    line [16, 32, 54, 62, 78, 77, 79, 80, 88]
 ```
 
-2026-12-10 16 → 2026-12-21 80（+64）
+2026-12-10 16 → 2026-12-22 88（+72）
 
 
 ---

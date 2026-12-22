@@ -1,6 +1,6 @@
 # ZigRazor/CXXGraph
 
-⭐ 743 · C++ · MPL-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ZigRazor/CXXGraph) · [官网](https://zigrazor.github.io/CXXGraph/) · 个人维护
+⭐ 743 · C++ · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ZigRazor/CXXGraph) · [官网](https://zigrazor.github.io/CXXGraph/) · 个人维护
 
 **给 C++ 开发者的头文件图算法库：图表示与常用算法**
 
@@ -46,12 +46,12 @@ CXXGraph 是一个 header-only 的 C++17 图算法库，提供节点/边图对�
 ```mermaid
 xychart-beta
     title "ZigRazor/CXXGraph 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 741 --> 744
     line [742, 743, 743]
 ```
 
-2026-11-22 742 → 2026-12-21 743（+1）
+2026-11-23 742 → 2026-12-22 743（+1）
 
 
 ---

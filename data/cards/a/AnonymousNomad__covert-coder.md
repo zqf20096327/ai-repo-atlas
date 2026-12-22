@@ -1,6 +1,6 @@
 # AnonymousNomad/covert-coder
 
-⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AnonymousNomad/covert-coder) · 个人维护
+⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AnonymousNomad/covert-coder) · 个人维护
 
 **本地优先的治理型 AI 软件工程工作台：模型作为可替换执行者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnonymousNomad/covert-coder 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-22 54 → 2026-12-21 54（+0）
+2026-11-23 54 → 2026-12-22 54（+0）
 
 
 ---

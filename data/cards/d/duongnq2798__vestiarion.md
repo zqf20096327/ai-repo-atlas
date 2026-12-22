@@ -1,6 +1,6 @@
 # duongnq2798/vestiarion
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/duongnq2798/vestiarion) · [官网](https://www.vestiarion.xyz/) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/duongnq2798/vestiarion) · [官网](https://www.vestiarion.xyz/) · 组织维护
 
 **小企业账单与支付的 AI 代理：付款前核验并在限额合约内以 USDC 支付**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duongnq2798/vestiarion 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-14", "2026-12-22"]
     y-axis "stars" 14 --> 21
     line [15, 18, 20, 20]
 ```
 
-2026-12-02 15 → 2026-12-21 20（+5）
+2026-12-02 15 → 2026-12-22 20（+5）
 
 
 ---

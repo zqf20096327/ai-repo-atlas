@@ -1,6 +1,6 @@
 # Wyh-4/secretgator
 
-⭐ 65 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wyh-4/secretgator) · [官网](https://github.com/Wyh-4/secretgator) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wyh-4/secretgator) · [官网](https://github.com/Wyh-4/secretgator) · 个人维护 · 中文 README
 
 **本地脱敏桌面工具：日志送 LLM 前先抹掉密钥与隐私**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wyh-4/secretgator 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 37 --> 69
-    line [39, 67, 65, 65]
+    line [39, 67, 65, 67]
 ```
 
-2026-12-18 39 → 2026-12-21 65（+26）
+2026-12-18 39 → 2026-12-22 67（+28）
 
 
 ---

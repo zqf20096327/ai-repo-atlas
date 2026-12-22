@@ -1,6 +1,6 @@
 # basketikun/chatgpt2api
 
-⭐ 7,168 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
+⭐ 7,178 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
 
 **为开发者提供 ChatGPT 官网能力的 OpenAI 兼容 API 代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "basketikun/chatgpt2api 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 7155 --> 7169
-    line [7156, 7168]
+    title "basketikun/chatgpt2api 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 7154 --> 7180
+    line [7156, 7168, 7178]
 ```
 
-2026-12-20 7,156 → 2026-12-21 7,168（+12）
+2026-12-20 7,156 → 2026-12-22 7,178（+22）
 
 
 ---

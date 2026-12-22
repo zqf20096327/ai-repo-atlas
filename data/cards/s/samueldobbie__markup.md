@@ -1,6 +1,6 @@
 # samueldobbie/markup
 
-⭐ 271 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
+⭐ 271 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/samueldobbie/markup) · [官网](https://getmarkup.com) · 个人维护
 
 **面向 NLP/ML 工作者的 AI 辅助文本标注工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samueldobbie/markup 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 270 --> 272
     line [271, 271]
 ```
 
-2026-11-22 271 → 2026-12-21 271（+0）
+2026-11-23 271 → 2026-12-22 271（+0）
 
 
 ---

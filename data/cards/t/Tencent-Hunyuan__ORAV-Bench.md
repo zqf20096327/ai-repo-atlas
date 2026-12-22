@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/ORAV-Bench
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/ORAV-Bench) · [官网](https://orav-bench.github.io) · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/ORAV-Bench) · [官网](https://orav-bench.github.io) · 组织维护 · 中文 README
 
 **音频-视频生成模型的基准评测流水线工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/ORAV-Bench 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-21 10（+0）
+2026-12-02 10 → 2026-12-22 11（+1）
 
 
 ---

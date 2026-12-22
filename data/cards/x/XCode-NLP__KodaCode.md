@@ -1,6 +1,6 @@
 # XCode-NLP/KodaCode
 
-⭐ 18 · 推送 2026-12-16 · [GitHub](https://github.com/XCode-NLP/KodaCode) · [官网](https://kodacode.ru/) · 组织维护
+⭐ 17 · 推送 2026-12-16 · [GitHub](https://github.com/XCode-NLP/KodaCode) · [官网](https://kodacode.ru/) · 组织维护
 
 **KodaCode（AI 编程助手）的官方错误与功能建议追踪仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "XCode-NLP/KodaCode 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-22"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    line [16, 17, 18, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

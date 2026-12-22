@@ -1,6 +1,6 @@
 # Nanboy-Ronan/awesome-medical-imaging-agents
 
-⭐ 96 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
+⭐ 97 · Python · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents) · 个人维护
 
 **医学影像 Agent 研究资源的分类策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nanboy-Ronan/awesome-medical-imaging-agents 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-10", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 89 --> 97
-    line [90, 91, 92, 94, 96, 96]
+    title "Nanboy-Ronan/awesome-medical-imaging-agents 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-10", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 90 --> 98
+    line [91, 92, 94, 96, 97]
 ```
 
-2026-11-22 90 → 2026-12-21 96（+6）
+2026-11-23 91 → 2026-12-22 97（+6）
 
 
 ---

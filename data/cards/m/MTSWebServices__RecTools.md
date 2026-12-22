@@ -1,6 +1,6 @@
 # MTSWebServices/RecTools
 
-⭐ 461 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/MTSWebServices/RecTools) · 组织维护
+⭐ 460 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/MTSWebServices/RecTools) · 组织维护
 
 **Python 推荐系统构建库：统一接口提供多种推荐模型**
 
@@ -45,12 +45,12 @@ RecTools 是用于构建推荐系统的 Python 库，面向推荐系统开发与
 ```mermaid
 xychart-beta
     title "MTSWebServices/RecTools 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 459 --> 462
-    line [460, 461, 461]
+    line [460, 461, 460]
 ```
 
-2026-11-22 460 → 2026-12-21 461（+1）
+2026-11-23 460 → 2026-12-22 460（+0）
 
 
 ---

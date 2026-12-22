@@ -1,6 +1,6 @@
 # simranjeet97/Awsome_AI_Agents
 
-⭐ 238 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/simranjeet97/Awsome_AI_Agents) · 个人维护
+⭐ 239 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/simranjeet97/Awsome_AI_Agents) · 个人维护
 
 **AI Agent 教学与 15+ Agent 项目合集（含视频课程）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "simranjeet97/Awsome_AI_Agents 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 231 --> 239
-    line [232, 233, 234, 235, 236, 235, 237, 238, 238]
+    title "simranjeet97/Awsome_AI_Agents 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 232 --> 240
+    line [233, 234, 235, 236, 235, 237, 238, 239]
 ```
 
-2026-11-22 232 → 2026-12-21 238（+6）
+2026-11-23 233 → 2026-12-22 239（+6）
 
 
 ---

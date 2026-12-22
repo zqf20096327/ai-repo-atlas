@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pytholic/Machine-Learning-Curriculum 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-06", "2026-12-21"]
+    title "pytholic/Machine-Learning-Curriculum 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 70 --> 73
-    line [72, 71, 72, 72]
+    line [71, 72, 72]
 ```
 
-2026-11-22 72 → 2026-12-21 72（+0）
+2026-11-23 71 → 2026-12-22 72（+1）
 
 
 ---

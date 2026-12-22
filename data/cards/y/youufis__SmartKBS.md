@@ -1,6 +1,6 @@
 # youufis/SmartKBS
 
-⭐ 138 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
+⭐ 139 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
 
 **面向 K12 师生的 AI 智慧教学平台，覆盖教学练评管**
 
@@ -41,6 +41,18 @@
 > L5: > **面向小学、初中、高中三个学段的 AI 智慧教学平台** — 学科、年级、班级均由配置驱动，**不限定任何一门学科**。
 > L45: **AI 三级检索，双引擎。** AI 经统一调用服务接入：先查云端百炼知识库，未命中转本地文库，再不行才直接调用大模型——三级递进、逐级降级，回答标注引用来源。生成侧可在云端（DashScope / DeepSeek）与本地 O
 > L16: > 课堂并发由 SSE 流式输出与 WebSocket 实时链路支撑；接入阿里云 DashScope（通义千问 / 通义万相）、DeepSeek 与本地 Ollama 引擎，按云端 / 混合 / 本地三档切换；数据全部落在本地 S
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youufis/SmartKBS 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 137 --> 140
+    line [138, 139]
+```
+
+2026-12-21 138 → 2026-12-22 139（+1）
 
 
 ---

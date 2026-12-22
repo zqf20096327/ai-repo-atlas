@@ -1,6 +1,6 @@
 # rohansx/nullbox
 
-⭐ 13 · Rust · 推送 2026-04-05 · [GitHub](https://github.com/rohansx/nullbox) · [官网](https://nullbox.sh) · 个人维护
+⭐ 14 · Rust · 推送 2026-04-05 · [GitHub](https://github.com/rohansx/nullbox) · [官网](https://nullbox.sh) · 个人维护
 
 **专用于运行自主 AI agent 的不可变极简 Linux 发行版**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rohansx/nullbox 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 11 → 2026-12-22 14（+3）
 
 
 ---

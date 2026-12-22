@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hexsyro/kaggle-dress-rehearsal 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 43 --> 47
-    line [46, 45, 44, 44]
+    title "hexsyro/kaggle-dress-rehearsal 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 43 --> 46
+    line [45, 44, 44]
 ```
 
-2026-11-22 46 → 2026-12-21 44（-2）
+2026-11-23 45 → 2026-12-22 44（-1）
 
 
 ---

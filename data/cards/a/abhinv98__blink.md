@@ -1,6 +1,6 @@
 # abhinv98/blink
 
-⭐ 6 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/abhinv98/blink) · [官网](https://use2blink.dev) · 个人维护
+⭐ 7 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/abhinv98/blink) · [官网](https://use2blink.dev) · 个人维护
 
 **macOS 语音/文本控制电脑的开源 agent，本地命令免 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abhinv98/blink 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-19", "2026-12-22"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-19 6 → 2026-12-21 6（+0）
+2026-12-19 6 → 2026-12-22 7（+1）
 
 
 ---

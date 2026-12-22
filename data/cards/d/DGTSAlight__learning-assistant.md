@@ -42,6 +42,18 @@
 > L152: Copy the block below into your agent (Claude Code, WorkBuddy, Codex, Cursor, Gemini CLI, …). It
 > L217: ├── SKILL.md                          metadata, core loop, selection table, resource index
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DGTSAlight/learning-assistant 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `7f04968f6229` · [字段定义](../../DATASET.md)*

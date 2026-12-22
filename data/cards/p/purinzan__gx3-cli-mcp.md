@@ -1,6 +1,6 @@
 # purinzan/gx3-cli-mcp
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/purinzan/gx3-cli-mcp) · [官网](https://zenn.dev/purinzan/articles/gx-works3-ladder-cli-mcp) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/purinzan/gx3-cli-mcp) · [官网](https://zenn.dev/purinzan/articles/gx-works3-ladder-cli-mcp) · 个人维护
 
 **不开 GX Works3 即可分析三菱 PLC 梯形图的只读 CLI + MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "purinzan/gx3-cli-mcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    title "purinzan/gx3-cli-mcp 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 12（+2）
+2026-11-23 10 → 2026-12-22 12（+2）
 
 
 ---

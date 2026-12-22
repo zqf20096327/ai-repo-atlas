@@ -45,12 +45,12 @@ mlquantify 是用于 quantification（supervised prevalence estimation）的 Pyt
 ```mermaid
 xychart-beta
     title "coenlab/mlquantify 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

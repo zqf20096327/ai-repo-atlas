@@ -1,6 +1,6 @@
 # openclaw/ask-molty
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
 
 **OpenClaw 文档站问答 agent：检索文档与源码后回答**
 
@@ -46,12 +46,12 @@ Ask Molty 是 OpenClaw 的文档 agent，运行 docs-chat.openclaw.ai 背后的 
 ```mermaid
 xychart-beta
     title "openclaw/ask-molty 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-22 29 → 2026-12-21 30（+1）
+2026-11-23 29 → 2026-12-22 30（+1）
 
 
 ---

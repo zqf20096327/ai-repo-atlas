@@ -1,6 +1,6 @@
 # RWKV-APP/RWKV_APP
 
-⭐ 139 · Dart · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RWKV-APP/RWKV_APP) · [官网](https://rwkv.halowang.cloud) · 组织维护 · 中文 README
+⭐ 140 · Dart · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RWKV-APP/RWKV_APP) · [官网](https://rwkv.halowang.cloud) · 组织维护 · 中文 README
 
 **跨平台本地 RWKV 聊天应用：手机/桌面端离线推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RWKV-APP/RWKV_APP 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 135 --> 140
-    line [136, 137, 138, 139, 138, 139, 139]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 135 --> 141
+    line [136, 137, 138, 139, 138, 139, 140]
 ```
 
-2026-11-22 136 → 2026-12-21 139（+3）
+2026-11-23 136 → 2026-12-22 140（+4）
 
 
 ---

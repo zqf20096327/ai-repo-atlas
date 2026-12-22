@@ -1,6 +1,6 @@
 # Hejunlong27/SoloDrama
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Hejunlong27/SoloDrama) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Hejunlong27/SoloDrama) · 个人维护 · 中文 README
 
 **给个人创作者的短剧批量生产流水线工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hejunlong27/SoloDrama 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-10-29", "2026-11-02", "2026-11-08", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 11
     line [3, 4, 5, 10, 10]
 ```
 
-2026-10-29 3 → 2026-12-21 10（+7）
+2026-10-29 3 → 2026-12-22 10（+7）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankushthakur2007/miyami_websearch_tool 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-22 50 → 2026-12-21 50（+0）
+2026-11-23 50 → 2026-12-22 50（+0）
 
 
 ---

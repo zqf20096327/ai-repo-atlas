@@ -1,6 +1,6 @@
 # Naton1/printer
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Naton1/printer) · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Naton1/printer) · 个人维护
 
 **自托管 LLM 交易 agent 运行时：带风控、记忆与仪表盘**
 
@@ -40,6 +40,18 @@
 > L3: Printer runs LLM agents that trade stocks, options, and crypto through Alpaca and prediction markets through Kalshi.
 > L24: - Each **cycle**, one agent gets the session's context (positions, market state, its own notes and memory), researc
 > L28: - Agents run on pluggable **harnesses**: Printer's own loop on OpenAI's Responses API, the Claude Agent SDK, the Co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Naton1/printer 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 46 --> 84
+    line [49, 81]
+```
+
+2026-12-21 49 → 2026-12-22 81（+32）
 
 
 ---

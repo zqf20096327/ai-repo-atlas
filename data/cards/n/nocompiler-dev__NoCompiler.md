@@ -1,6 +1,6 @@
 # nocompiler-dev/NoCompiler
 
-⭐ 189 · Lean · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 191 · Lean · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **供 AI agent 直接编辑优化机器码并在 Lean 4 中形式化验证的类型化汇编框架**
 
@@ -46,13 +46,13 @@ NoCompiler 提供类型化汇编（带函数签名、内存权限与循环不变
 
 ```mermaid
 xychart-beta
-    title "nocompiler-dev/NoCompiler 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 173 --> 190
-    line [174, 175, 182, 183, 187, 189]
+    title "nocompiler-dev/NoCompiler 星数(近 7 点)"
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 173 --> 192
+    line [174, 175, 182, 183, 187, 189, 191]
 ```
 
-2026-12-12 174 → 2026-12-21 189（+15）
+2026-12-12 174 → 2026-12-22 191（+17）
 
 
 ---

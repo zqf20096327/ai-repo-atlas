@@ -1,6 +1,6 @@
 # Agora-Lab-AI/OmegaViT
 
-⭐ 15 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Agora-Lab-AI/OmegaViT) · [官网](https://agoralab.xyz) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Agora-Lab-AI/OmegaViT) · [官网](https://agoralab.xyz) · 组织维护
 
 **融合 MQA、SSM 与 MoE 的视觉 Transformer 架构库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Agora-Lab-AI/OmegaViT 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

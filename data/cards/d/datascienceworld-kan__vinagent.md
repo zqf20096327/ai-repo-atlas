@@ -45,13 +45,13 @@ Vinagent 是用于构建 Agent 助手的 Python 库，提供三类工具注册�
 
 ```mermaid
 xychart-beta
-    title "datascienceworld-kan/vinagent 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-12", "2026-12-21"]
+    title "datascienceworld-kan/vinagent 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-22"]
     y-axis "stars" 76 --> 81
-    line [77, 78, 79, 80]
+    line [77, 78, 79, 80, 80]
 ```
 
-2026-11-22 77 → 2026-12-21 80（+3）
+2026-11-23 77 → 2026-12-22 80（+3）
 
 
 ---

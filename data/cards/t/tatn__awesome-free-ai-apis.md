@@ -1,6 +1,6 @@
 # tatn/awesome-free-ai-apis
 
-⭐ 11 · 推送 2026-04-18 · [GitHub](https://github.com/tatn/awesome-free-ai-apis) · 个人维护
+⭐ 12 · 推送 2026-04-18 · [GitHub](https://github.com/tatn/awesome-free-ai-apis) · 个人维护
 
 **免费 AI/LLM API 资源清单：列出限额与定价**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tatn/awesome-free-ai-apis 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-18 10 → 2026-12-21 11（+1）
+2026-12-18 10 → 2026-12-22 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # however-yir/forgepilot-studio
 
-⭐ 23 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/however-yir/forgepilot-studio) · [官网](https://github.com/however-yir/forgepilot-studio/tree/main/docs) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/however-yir/forgepilot-studio) · [官网](https://github.com/however-yir/forgepilot-studio/tree/main/docs) · 个人维护 · 中文 README
 
 **面向研发团队的可审计 AI 工程执行工作台（OpenHands 深度分叉）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "however-yir/forgepilot-studio 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

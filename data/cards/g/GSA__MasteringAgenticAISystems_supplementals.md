@@ -1,6 +1,6 @@
 # GSA/MasteringAgenticAISystems_supplementals
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/GSA/MasteringAgenticAISystems_supplementals) · [官网](https://gsa.github.io/MasteringAgenticAISystems_supplementals/) · 组织维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/GSA/MasteringAgenticAISystems_supplementals) · [官网](https://gsa.github.io/MasteringAgenticAISystems_supplementals/) · 组织维护
 
 **面向多厂商 Agentic AI 认证考试的公开学习指南与配套资料库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "GSA/MasteringAgenticAISystems_supplementals 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 50 --> 59
-    line [51, 52, 53, 55, 56, 57, 58, 58]
+    title "GSA/MasteringAgenticAISystems_supplementals 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 51 --> 60
+    line [52, 53, 55, 56, 57, 58, 59]
 ```
 
-2026-11-22 51 → 2026-12-21 58（+7）
+2026-11-23 52 → 2026-12-22 59（+7）
 
 
 ---

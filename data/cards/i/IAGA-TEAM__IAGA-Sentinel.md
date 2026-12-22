@@ -1,6 +1,6 @@
 # IAGA-TEAM/IAGA-Sentinel
 
-⭐ 196 · Rust · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/IAGA-TEAM/IAGA-Sentinel) · [官网](https://www.iaga.tech/) · 组织维护
+⭐ 197 · Rust · NOASSERTION · 推送 2026-09-11 · [GitHub](https://github.com/IAGA-TEAM/IAGA-Sentinel) · [官网](https://www.iaga.tech/) · 组织维护
 
 **AI 代理合规证据层：为代理操作生成签名收据链，支持 EU AI Act 记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IAGA-TEAM/IAGA-Sentinel 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 195 --> 197
-    line [196, 196]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 195 --> 198
+    line [196, 197]
 ```
 
-2026-11-22 196 → 2026-12-21 196（+0）
+2026-11-23 196 → 2026-12-22 197（+1）
 
 
 ---

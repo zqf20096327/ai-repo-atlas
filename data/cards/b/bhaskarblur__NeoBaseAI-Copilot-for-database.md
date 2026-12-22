@@ -1,6 +1,6 @@
 # bhaskarblur/NeoBaseAI-Copilot-for-database
 
-⭐ 69 · Go · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/bhaskarblur/NeoBaseAI-Copilot-for-database) · [官网](https://neobase.cloud) · 个人维护
+⭐ 70 · Go · NOASSERTION · 推送 2026-10-06 · [GitHub](https://github.com/bhaskarblur/NeoBaseAI-Copilot-for-database) · [官网](https://neobase.cloud) · 个人维护
 
 **自托管 AI 数据库 Copilot：自然语言查库、分析与可视化**
 
@@ -46,12 +46,12 @@ NeoBase 是开源自托管的数据库对话式分析工具：通过自然语言
 ```mermaid
 xychart-beta
     title "bhaskarblur/NeoBaseAI-Copilot-for-database 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-22 69 → 2026-12-21 69（+0）
+2026-11-23 69 → 2026-12-22 70（+1）
 
 
 ---

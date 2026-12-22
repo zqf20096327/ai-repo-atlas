@@ -1,6 +1,6 @@
 # alvertogit/deeplearning_flask
 
-⭐ 21 · Jupyter Notebook · 推送 2026-12-06 · [GitHub](https://github.com/alvertogit/deeplearning_flask) · 个人维护
+⭐ 21 · Jupyter Notebook · 推送 2026-12-20 · [GitHub](https://github.com/alvertogit/deeplearning_flask) · 个人维护
 
 **在 Flask 上以微服务部署手写数字识别模型的演示项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvertogit/deeplearning_flask 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

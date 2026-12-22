@@ -1,6 +1,6 @@
 # Eximius-Labs/fusion-embedding
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Eximius-Labs/fusion-embedding) · [官网](https://huggingface.co/EximiusLabs) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/Eximius-Labs/fusion-embedding) · [官网](https://huggingface.co/EximiusLabs) · 组织维护
 
 **开源权重多模态嵌入模型：七种模态统一到单一向量空间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Eximius-Labs/fusion-embedding 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

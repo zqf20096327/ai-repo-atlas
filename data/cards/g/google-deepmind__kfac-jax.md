@@ -1,6 +1,6 @@
 # google-deepmind/kfac-jax
 
-⭐ 335 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/kfac-jax) · 组织维护
+⭐ 336 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/kfac-jax) · 组织维护
 
 **面向研究者的 JAX 二阶优化与曲率估计库（K-FAC）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/kfac-jax 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-10", "2026-12-22"]
     y-axis "stars" 331 --> 337
-    line [332, 334, 335, 336, 335, 335]
+    line [332, 334, 335, 336, 335, 336]
 ```
 
-2026-11-22 332 → 2026-12-21 335（+3）
+2026-11-23 332 → 2026-12-22 336（+4）
 
 
 ---

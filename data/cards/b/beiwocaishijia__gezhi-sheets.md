@@ -1,6 +1,6 @@
 # beiwocaishijia/gezhi-sheets
 
-⭐ 608 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/beiwocaishijia/gezhi-sheets) · [官网](https://beiwocaishijia.github.io/gezhi-sheets/) · 个人维护 · 中文 README
+⭐ 610 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/beiwocaishijia/gezhi-sheets) · [官网](https://beiwocaishijia.github.io/gezhi-sheets/) · 个人维护 · 中文 README
 
 **本地 AI 表格助手：选区说话，AI 提取整理计算后确认写入**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "beiwocaishijia/gezhi-sheets 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 534 --> 614
-    line [540, 556, 600, 604, 605, 606, 607, 608, 608]
+    title "beiwocaishijia/gezhi-sheets 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 551 --> 615
+    line [556, 600, 604, 605, 606, 607, 608, 610]
 ```
 
-2026-11-22 540 → 2026-12-21 608（+68）
+2026-11-23 556 → 2026-12-22 610（+54）
 
 
 ---

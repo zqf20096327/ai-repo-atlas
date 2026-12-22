@@ -1,6 +1,6 @@
 # google-deepmind/physics-IQ-benchmark
 
-⭐ 403 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
+⭐ 403 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/physics-IQ-benchmark) · [官网](https://physics-iq.github.io/) · 组织维护
 
 **评测生成式视频模型物理理解能力的基准数据集**
 
@@ -46,12 +46,12 @@ Physics-IQ 是评估生成式视频模型物理理解能力的高质量实拍基
 ```mermaid
 xychart-beta
     title "google-deepmind/physics-IQ-benchmark 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-22"]
     y-axis "stars" 393 --> 404
     line [394, 395, 397, 398, 400, 401, 402, 403, 403]
 ```
 
-2026-11-22 394 → 2026-12-21 403（+9）
+2026-11-23 394 → 2026-12-22 403（+9）
 
 
 ---

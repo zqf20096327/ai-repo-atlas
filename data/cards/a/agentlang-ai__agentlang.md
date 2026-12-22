@@ -1,6 +1,6 @@
 # agentlang-ai/agentlang
 
-⭐ 59 · JavaScript · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/agentlang-ai/agentlang) · [官网](https://fractl.io/agentlang) · 组织维护 · 中文 README
+⭐ 58 · JavaScript · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/agentlang-ai/agentlang) · [官网](https://fractl.io/agentlang) · 组织维护 · 中文 README
 
 **面向开发者的声明式 AI Agent 与 Agentic 应用 DSL**
 
@@ -45,12 +45,12 @@ Agentlang 是构建在 TypeScript 之上的声明式 DSL，用于定义、版本
 ```mermaid
 xychart-beta
     title "agentlang-ai/agentlang 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 57 --> 60
+    line [59, 58]
 ```
 
-2026-11-22 59 → 2026-12-21 59（+0）
+2026-11-23 59 → 2026-12-22 58（-1）
 
 
 ---

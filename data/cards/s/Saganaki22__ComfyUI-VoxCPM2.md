@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-VoxCPM2
 
-⭐ 210 · Python · Apache-2.0 · 推送 2026-04-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-VoxCPM2) · [官网](https://huggingface.co/openbmb/VoxCPM2) · 个人维护 · 中文 README
+⭐ 209 · Python · Apache-2.0 · 推送 2026-04-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-VoxCPM2) · [官网](https://huggingface.co/openbmb/VoxCPM2) · 个人维护 · 中文 README
 
 **ComfyUI 的 VoxCPM2 文本转语音节点：30 语言合成、克隆与 LoRA 训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-VoxCPM2 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-22"]
     y-axis "stars" 206 --> 211
-    line [207, 208, 209, 210, 209, 210, 210]
+    line [207, 208, 209, 210, 209, 210, 209]
 ```
 
-2026-11-22 207 → 2026-12-21 210（+3）
+2026-11-23 207 → 2026-12-22 209（+2）
 
 
 ---

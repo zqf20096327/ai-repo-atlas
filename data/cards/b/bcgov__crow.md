@@ -1,6 +1,6 @@
 # bcgov/crow
 
-⭐ 13 · PowerShell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bcgov/crow) · 组织维护
+⭐ 13 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bcgov/crow) · 组织维护
 
 **面向开发者的 agentic 软件开发 agents/skills 软件包**
 
@@ -47,12 +47,12 @@ CROW（Continuous Remediation & Optimization Workflows）是 bcgov（不列颠�
 ```mermaid
 xychart-beta
     title "bcgov/crow 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

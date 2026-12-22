@@ -41,6 +41,18 @@ HACKDAY 2.0 FIN06 题目的研究原型：生成可复现的合成银行数据�
 > L90: |**Detection**|Behavioural engine: 22 account features, Isolation Forest anomaly score, seven behavioural indicator
 > L211: - **Isolation Forest** (scikit-learn, 200 trees, `random_state=42`) finds accounts whose overall profile is unusua
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayushk-spec/sentry-cross-bank-mule-detection 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2879b1ee3fe5` · [字段定义](../../DATASET.md)*

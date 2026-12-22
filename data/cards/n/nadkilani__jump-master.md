@@ -1,6 +1,6 @@
 # nadkilani/jump-master
 
-⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
 
 **Windows 11 语音控制桌面助手：说话即操作电脑与自动化任务**
 
@@ -40,6 +40,18 @@
 
 > L5: Jump Master is a free, MIT open-source desktop assistant for **Windows 11 x64**. Speak naturally to control any desk
 > L57: |**Zero-cloud instant controls**|Local commands (Windows UI Automation)|No model, no key, no network ($0) — includi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nadkilani/jump-master 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
 
 
 ---

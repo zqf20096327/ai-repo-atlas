@@ -1,6 +1,6 @@
 # Bredrumb/TomoriBot
 
-⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://docs.tomoribot.app) · 个人维护
+⭐ 88 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://tomoribot.app) · 个人维护
 
 **自托管 Discord 个人 AI 助手：记忆/人设/工具调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bredrumb/TomoriBot 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 66 --> 87
-    line [67, 68, 69, 70, 71, 70, 71, 75, 86]
+    title "Bredrumb/TomoriBot 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 65 --> 90
+    line [67, 68, 69, 70, 71, 70, 71, 75, 86, 88]
 ```
 
-2026-11-22 67 → 2026-12-21 86（+19）
+2026-11-23 67 → 2026-12-22 88（+21）
 
 
 ---

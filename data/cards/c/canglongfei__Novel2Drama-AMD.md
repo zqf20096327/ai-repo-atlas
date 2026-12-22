@@ -1,6 +1,6 @@
 # canglongfei/Novel2Drama-AMD
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/canglongfei/Novel2Drama-AMD) · [官网](https://novel2drama-amd-prompts.pages.dev) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/canglongfei/Novel2Drama-AMD) · [官网](https://novel2drama-amd-prompts.pages.dev) · 个人维护 · 中文 README
 
 **面向 AMD 用户的小说转短剧本地全自动流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "canglongfei/Novel2Drama-AMD 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 3（+0）
 
 
 ---

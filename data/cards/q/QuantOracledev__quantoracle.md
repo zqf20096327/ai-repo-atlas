@@ -1,6 +1,6 @@
 # QuantOracledev/quantoracle
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/QuantOracledev/quantoracle) · [官网](https://quantoracle.dev) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuantOracledev/quantoracle) · [官网](https://quantoracle.dev) · 个人维护
 
 **面向金融 agent 的 63 个确定性量化计算 API 服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "QuantOracledev/quantoracle 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 14（+0）
 
 
 ---

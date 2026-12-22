@@ -1,6 +1,6 @@
 # vonwen/gufeng-design
 
-⭐ 4 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vonwen/gufeng-design) · 个人维护 · 中文 README
+⭐ 5 · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/vonwen/gufeng-design) · 个人维护 · 中文 README
 
 **古风游戏美术与章节设计 Skill：让 AI 助手生成统一风格的游戏资产**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vonwen/gufeng-design 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-04", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-04 3 → 2026-12-21 4（+1）
+2026-12-04 3 → 2026-12-22 5（+2）
 
 
 ---

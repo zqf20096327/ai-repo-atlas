@@ -1,6 +1,6 @@
 # OpenEnvision/BlogrXiv
 
-⭐ 167 · JavaScript · 推送 2026-11-30 · [GitHub](https://github.com/OpenEnvision/BlogrXiv) · [官网](https://openenvision.org/BlogrXiv) · 组织维护
+⭐ 167 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/OpenEnvision/BlogrXiv) · [官网](https://openenvision.org/BlogrXiv) · 组织维护
 
 **面向研究者的 AI 技术博客策展索引：按分类组织可检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenEnvision/BlogrXiv 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 165 --> 168
     line [166, 167, 167]
 ```
 
-2026-11-22 166 → 2026-12-21 167（+1）
+2026-11-23 166 → 2026-12-22 167（+1）
 
 
 ---

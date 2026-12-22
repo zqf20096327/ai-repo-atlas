@@ -1,6 +1,6 @@
 # fiorastudio/buddy
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
+⭐ 120 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
 **为 AI 编码客户端提供跨会话虚拟宠物与上下文反馈的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fiorastudio/buddy 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-19", "2026-12-22"]
     y-axis "stars" 119 --> 122
     line [120, 121, 120, 120]
 ```
 
-2026-11-22 120 → 2026-12-21 120（+0）
+2026-11-23 120 → 2026-12-22 120（+0）
 
 
 ---

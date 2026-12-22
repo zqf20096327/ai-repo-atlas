@@ -1,6 +1,6 @@
 # darkfibr/blackadder
 
-⭐ 24 · C++ · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
+⭐ 39 · C++ · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
 
 **面向 AMD RDNA2/RADV 的 Vulkan LLM 推理引擎与 drop-in 服务器**
 
@@ -39,6 +39,18 @@
 
 > L5:  Bare-Metal C++17 + Vulkan 1.2 LLM Inference Engine &amp; Drop-In Server for AMD RDNA2 / Mesa RADV
 > L27: - **100% Drop-In Server Compatibility (OpenAI + Ollama + `llama-server` + Phoenix Bouncer):** Single-binary drop-in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "darkfibr/blackadder 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 23 --> 40
+    line [24, 39]
+```
+
+2026-12-21 24 → 2026-12-22 39（+15）
 
 
 ---

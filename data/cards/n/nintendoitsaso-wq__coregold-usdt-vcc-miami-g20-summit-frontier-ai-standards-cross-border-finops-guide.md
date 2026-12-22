@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide
 
-⭐ 51 · 推送 2026-12-14 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 61 · 推送 2026-12-14 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向跨境团队的 CoreGold 虚拟卡充值使用指南**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nintendoitsaso-wq/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 10 --> 54
-    line [13, 16, 44, 51, 51]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 9 --> 65
+    line [13, 16, 44, 51, 61]
 ```
 
-2026-12-16 13 → 2026-12-21 51（+38）
+2026-12-16 13 → 2026-12-22 61（+48）
 
 
 ---

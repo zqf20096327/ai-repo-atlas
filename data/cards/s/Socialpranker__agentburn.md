@@ -1,6 +1,6 @@
 # Socialpranker/agentburn
 
-⭐ 77 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Socialpranker/agentburn) · [官网](https://socialpranker.github.io/agentburn/) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Socialpranker/agentburn) · [官网](https://socialpranker.github.io/agentburn/) · 个人维护
 
 **本地 AI agent 用量剖析器：定位限额窗口与花费去向**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Socialpranker/agentburn 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-22"]
     y-axis "stars" 76 --> 82
     line [81, 79, 78, 77, 77]
 ```
 
-2026-11-22 81 → 2026-12-21 77（-4）
+2026-11-23 81 → 2026-12-22 77（-4）
 
 
 ---

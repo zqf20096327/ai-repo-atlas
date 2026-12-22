@@ -1,6 +1,6 @@
 # Tinananan873/AlphaGBM
 
-⭐ 82 · 推送 2026-02-26 · [GitHub](https://github.com/Tinananan873/AlphaGBM) · 组织维护 · 中文 README
+⭐ 83 · 推送 2026-02-26 · [GitHub](https://github.com/Tinananan873/AlphaGBM) · 组织维护 · 中文 README
 
 **面向期权交易者的 AI 期权分析与量化软件，实时 Greeks 与 IV 曲面拟合**
 
@@ -45,12 +45,12 @@ README 以第三方测评文章格式介绍 AlphaGBM：面向专业期权交易�
 ```mermaid
 xychart-beta
     title "Tinananan873/AlphaGBM 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83]
 ```
 
-2026-11-22 81 → 2026-12-21 82（+1）
+2026-11-23 81 → 2026-12-22 83（+2）
 
 
 ---

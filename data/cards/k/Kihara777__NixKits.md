@@ -1,6 +1,6 @@
 # Kihara777/NixKits
 
-⭐ 29 · Nix · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
+⭐ 29 · Nix · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
 **Nix/NixOS 用户集成软件包、补丁与 AI 编码助手技能的合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kihara777/NixKits 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
     y-axis "stars" 28 --> 31
     line [29, 30, 29, 29]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 29（+0）
 
 
 ---

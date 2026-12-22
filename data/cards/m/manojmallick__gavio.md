@@ -41,6 +41,18 @@ Gavio 位于应用与 LLM 提供商之间，请求经 pre/post 拦截器链处�
 > L35: - **Provider-agnostic** — OpenAI, Anthropic, Gemini, Azure, Discovery Engine / Vertex AI Search, OpenRouter, Ollama
 > L40: - **Ecosystem integrations** — compatibility matrix, dependency-light metadata helpers, adapter payloads, generated
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manojmallick/gavio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e00292896ef9` · [字段定义](../../DATASET.md)*

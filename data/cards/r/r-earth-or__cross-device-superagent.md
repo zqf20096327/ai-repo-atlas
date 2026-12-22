@@ -1,6 +1,6 @@
 # r-earth-or/cross-device-superagent
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/r-earth-or/cross-device-superagent) · 个人维护 · 中文 README
 
 **自托管中心：一句话跨设备调度 Claude Code 与 Codex 会话**
 
@@ -40,6 +40,18 @@
 > L94: - **中心**（本仓库）：Node.js 服务，内嵌 Pi Agent SDK，负责主 Agent 路由、任务 watcher、项目摘要、夜间做梦和状态持久化（SQLite + 文件）。
 > L95: - **Worker**：约 1 MB 的纯 JavaScript 单文件 ES 模块，由各设备自带 Node.js 24+ 运行，主动通过 WebSocket 单向出站连接中心。
 > L114: - **Harness**：已支持 Claude Code、Codex。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "r-earth-or/cross-device-superagent 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-21 5 → 2026-12-22 5（+0）
 
 
 ---

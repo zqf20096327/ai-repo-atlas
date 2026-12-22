@@ -1,6 +1,6 @@
 # aigengame/BYOMocap
 
-⭐ 12 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 组织维护 · 中文 README
 
 **游戏开发者用 AI 视频生成免服装动作捕捉，导出游戏可用 3D 动画**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aigengame/BYOMocap 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 7 --> 13
-    line [8, 10, 12, 12]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 7 --> 17
+    line [8, 10, 12, 16]
 ```
 
-2026-12-10 8 → 2026-12-21 12（+4）
+2026-12-10 8 → 2026-12-22 16（+8）
 
 
 ---

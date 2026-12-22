@@ -1,10 +1,10 @@
 # EverMind-AI/EverOS
 
-⭐ 14,119 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
+⭐ 14,126 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
 
-**给各 AI Agent 提供共享本地长期记忆的 Markdown 记忆层**
+**为 AI agent 提供本地 Markdown 长期记忆的运行时**
 
-EverOS 为多个 AI Agent 提供一个共享的本地持久记忆层：记忆以纯 Markdown 文件写入 ~/.everos/，配合 SQLite 与 LanceDB 同步，支持按 user_id/app_id/project_id 隔离。通过插件、MCP 端点或本地 HTTP API v2 接入 Claude Code、Cursor、Codex、Dify 等 30+ 环境；需要 Python 3.12+ 与一个 OpenRouter API key，嵌入/重排/多模态能力需额外配置对应服务。自报 LoCoMo 94.61%、LongMemEval 94.00% 召回基准。
+本地优先的 agent 共享记忆运行时：将每个 agent 的长期记忆以可读的 Markdown 文件存于 ~/.everos/，用 user_id/app_id/project_id 划分作用域，本地 SQLite 与 LanceDB 自动同步，无需 MongoDB、Redis 或外部向量库；支持文本、图片、PDF、音频与 Office 文件的多模态摄入，并有后台 reflection 机制随时间精炼 profile 与 skills。以 Python 包提供本地服务器（默认端口 8000），另提供 MCP server、多款 agent 宿主插件与 EverOS Cloud。需要 Python 3.12+ 与一个 LLM API key。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ EverOS 为多个 AI Agent 提供一个共享的本地持久记忆层：记忆以
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,16 @@ EverOS 为多个 AI Agent 提供一个共享的本地持久记忆层：记忆以
 
 ## 能力要点
 
-- 记忆以可编辑 Markdown 落盘，可用 Git 追踪/Obsidian 浏览
-- 一个记忆层跨 Claude Code、Cursor、Dify 等 30+ Agent 环境
-- 本地栈 Markdown+SQLite+LanceDB，无需 MongoDB/Redis/外部向量集群
-- 支持文本、图像、PDF、音频、Office 文件多模态摄入
+- 记忆以纯 Markdown 文件存储，可用编辑器/Obsidian 查看并用 Git 版本管理
+- 多 agent 共享记忆，按 user_id/app_id/project_id 清晰划分作用域
+- 零基础设施：Markdown + SQLite + LanceDB，无需外部数据库
+- 提供 MCP server、Claude Code/Codex/OpenClaw 等 10 余款宿主插件与 Cloud MCP 接入
 
 ## 适用场景
 
-- 让多个编码 Agent 共享同一份偏好与上下文记忆
-- 把长期记忆接入自建应用或智能体（HTTP API/SDK）
-- 车载、可穿戴、机器人等硬件场景的按用户隔离记忆
+- 让 Claude Code 与 Codex 等多个 agent 共享同一份长期记忆
+- 为车载座舱、智能眼镜等共享硬件设备按用户隔离记忆
+- 为 Dify 工作流接入长期记忆能力
 
 ## 场景标签
 
@@ -44,22 +44,23 @@ EverOS 为多个 AI Agent 提供一个共享的本地持久记忆层：记忆以
 
 ## 证据(README 行号)
 
-> L12: **Give every AI agent you already use one shared, local-first memory—starting today.**
-> L22: One shared memory layer across **30+ coding agents, personal agent hosts, workflow platforms, and observability sta
-> L121: Run EverOS locally and integrate long-term memory directly into your own apps, agents, or devices via HTTP API v2 
+> L1: EverOS: shared, local-first Markdown memory for every AI agent
+> L53: Every memory is stored as readable `.md` files in `~/.everos/` — inspect in your editor, browse in Obsidian, or ver
+> L101: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
+> L198:  EverOS (this repo) Local-first, Markdown-native long-term memory runtime for agents and devices.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EverMind-AI/EverOS 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13945 --> 14134
-    line [13960, 13969, 13980, 14003, 14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 13954 --> 14141
+    line [13969, 13980, 14003, 14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119, 14126]
 ```
 
-2026-11-22 13,960 → 2026-12-21 14,119（+159）
+2026-11-23 13,969 → 2026-12-22 14,126（+157）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e1a22a974e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7d686efe3d9c` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # needsbuilder/easyclaw
 
-⭐ 132 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/needsbuilder/easyclaw) · [官网](https://easyclaw.kr) · 个人维护
+⭐ 131 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/needsbuilder/easyclaw) · [官网](https://easyclaw.kr) · 个人维护
 
 **非官方桌面安装器：免终端命令安装 OpenClaw AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "needsbuilder/easyclaw 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 131 --> 133
-    line [132, 132]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 130 --> 133
+    line [132, 131]
 ```
 
-2026-11-22 132 → 2026-12-21 132（+0）
+2026-11-23 132 → 2026-12-22 131（-1）
 
 
 ---

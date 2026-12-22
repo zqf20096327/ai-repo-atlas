@@ -1,6 +1,6 @@
 # mesa-dot-dev/saguaro
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/mesa-dot-dev/saguaro) · [官网](https://www.mesa.dev/review-cli) · 组织维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-07-27 · [GitHub](https://github.com/mesa-dot-dev/saguaro) · [官网](https://www.mesa.dev/review-cli) · 组织维护
 
 **面向编码 agent 的本地 AI 代码审查规则引擎**
 
@@ -47,13 +47,13 @@ Saguaro 是本地运行的代码审查工具：以 markdown+YAML frontmatter 形
 
 ```mermaid
 xychart-beta
-    title "mesa-dot-dev/saguaro 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "mesa-dot-dev/saguaro 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 27]
 ```
 
-2026-11-22 27 → 2026-12-21 28（+1）
+2026-11-23 27 → 2026-12-22 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # liuxiaomingskm/MedRedact
 
-⭐ 245 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
+⭐ 243 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liuxiaomingskm/MedRedact) · 个人维护
 
 **给临床笔记在浏览器内做 HIPAA Safe Harbor 脱敏再一键还原**
 
@@ -39,6 +39,18 @@
 
 > L29: **MedRedact** de-identifies the note *in your browser*, against the 18 identifiers of the **HIPAA Safe Harbor** met
 > L148:  MIT © 2026 liuxiaomingskm · No server · No analytics · No PHI leaves your device
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liuxiaomingskm/MedRedact 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 242 --> 246
+    line [245, 243]
+```
+
+2026-12-21 245 → 2026-12-22 243（-2）
 
 
 ---

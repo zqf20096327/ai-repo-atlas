@@ -1,6 +1,6 @@
 # Poushali-02/seedreach
 
-⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
 
 **帮求职者的 CLI：找初创、生成个性化冷邮件存入 Gmail 草稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Poushali-02/seedreach 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 13 --> 22
     line [14, 15, 16, 17, 18, 19, 21, 21]
 ```
 
-2026-11-22 14 → 2026-12-21 21（+7）
+2026-11-23 14 → 2026-12-22 21（+7）
 
 
 ---

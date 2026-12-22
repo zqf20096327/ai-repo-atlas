@@ -1,6 +1,6 @@
 # arielshakaramiro/hf-model-watcher
 
-⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/arielshakaramiro/hf-model-watcher) · 个人维护
 
 **每日自动收录 Hugging Face 新模型的目录：视觉/语音/印尼语 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arielshakaramiro/hf-model-watcher 星数(近 8 点)"
-    x-axis ["2026-10-21", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-14", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-10-22", "2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-12-14", "2026-12-17", "2026-12-22"]
     y-axis "stars" 3 --> 13
     line [4, 6, 7, 4, 8, 11, 12, 12]
 ```
 
-2026-10-21 4 → 2026-12-21 12（+8）
+2026-10-22 4 → 2026-12-22 12（+8）
 
 
 ---

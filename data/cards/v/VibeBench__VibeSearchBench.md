@@ -1,6 +1,6 @@
 # VibeBench/VibeSearchBench
 
-⭐ 98 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/VibeBench/VibeSearchBench) · [官网](https://vibebench.github.io/VibeSearchBench.github.io/) · 组织维护
+⭐ 99 · Python · MIT · 推送 2026-05-28 · [GitHub](https://github.com/VibeBench/VibeSearchBench) · [官网](https://vibebench.github.io/VibeSearchBench.github.io/) · 组织维护
 
 **多轮主动搜索 agent 评测基准：200 长程任务，三元组 F1 评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VibeBench/VibeSearchBench 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 97 --> 109
-    line [107, 108, 99, 98, 98]
+    line [107, 108, 99, 98, 99]
 ```
 
-2026-11-22 107 → 2026-12-21 98（-9）
+2026-11-23 107 → 2026-12-22 99（-8）
 
 
 ---

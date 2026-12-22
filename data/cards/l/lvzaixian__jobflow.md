@@ -1,6 +1,6 @@
 # lvzaixian/jobflow
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
 
 **本地优先的 AI 求职工作台：寻岗、定制简历与投递留证**
 
@@ -40,6 +40,18 @@
 > L2:  本地优先的 AI 求职工作台
 > L10:  JobFlow 构造哲学：通用 AI 助手即后端引擎，本地工作台看与审，双闸门守住每次外发
 > L14: 打开 **Claude Code、Codex、Antigravity、Cursor、WorkBuddy** 或任意能读写本机文件并执行命令的本地 AI 助手。各客户端用法完全一致，发一句自然语言即可启动流程。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lvzaixian/jobflow 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 18
+    line [10, 17]
+```
+
+2026-12-21 10 → 2026-12-22 17（+7）
 
 
 ---

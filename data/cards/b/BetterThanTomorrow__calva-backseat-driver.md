@@ -45,12 +45,12 @@ VS Code 扩展，将 Calva 的 Clojure 工具暴露给 AI 代理：Copilot 走 V
 ```mermaid
 xychart-beta
     title "BetterThanTomorrow/calva-backseat-driver 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-22 66 → 2026-12-21 67（+1）
+2026-11-23 66 → 2026-12-22 67（+1）
 
 
 ---

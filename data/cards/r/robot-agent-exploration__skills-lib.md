@@ -1,6 +1,6 @@
 # robot-agent-exploration/skills-lib
 
-⭐ 26 · Python · 推送 2026-10-19 · [GitHub](https://github.com/robot-agent-exploration/skills-lib) · [官网](https://robot-agent-exploration.com/) · 组织维护
+⭐ 27 · Python · 推送 2026-10-19 · [GitHub](https://github.com/robot-agent-exploration/skills-lib) · [官网](https://robot-agent-exploration.com/) · 组织维护
 
 **机器人 agent 在真机上习得的任务技能库，按机器人本体分库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robot-agent-exploration/skills-lib 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-14", "2026-12-22"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-14 26 → 2026-12-21 26（+0）
+2026-12-14 26 → 2026-12-22 27（+1）
 
 
 ---

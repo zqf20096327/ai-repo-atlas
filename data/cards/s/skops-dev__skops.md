@@ -1,6 +1,6 @@
 # skops-dev/skops
 
-⭐ 532 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/skops-dev/skops) · [官网](https://skops.readthedocs.io/en/stable/) · 组织维护
+⭐ 532 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/skops-dev/skops) · [官网](https://skops.readthedocs.io/en/stable/) · 组织维护
 
 **帮助共享与部署 scikit-learn 模型的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "skops-dev/skops 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 531 --> 533
     line [532, 532]
 ```
 
-2026-11-22 532 → 2026-12-21 532（+0）
+2026-11-23 532 → 2026-12-22 532（+0）
 
 
 ---

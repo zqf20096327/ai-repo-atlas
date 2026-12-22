@@ -1,6 +1,6 @@
 # dropjoin/bebas-render-muse
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dropjoin/bebas-render-muse) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/dropjoin/bebas-render-muse) · 个人维护
 
 **给 AI agent 的竖版视频本地渲染技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dropjoin/bebas-render-muse 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-18 4 → 2026-12-21 4（+0）
+2026-12-18 4 → 2026-12-22 5（+1）
 
 
 ---

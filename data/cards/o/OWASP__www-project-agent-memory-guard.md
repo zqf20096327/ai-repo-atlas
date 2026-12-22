@@ -1,6 +1,6 @@
 # OWASP/www-project-agent-memory-guard
 
-⭐ 222 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
+⭐ 222 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
 **AI agent 记忆投毒的运行时防御库（OWASP ASI06）**
 
@@ -47,12 +47,12 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 ```mermaid
 xychart-beta
     title "OWASP/www-project-agent-memory-guard 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 208 --> 223
-    line [209, 210, 211, 212, 214, 215, 214, 216, 219, 220, 221, 222]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 209 --> 223
+    line [210, 211, 212, 214, 215, 214, 216, 219, 220, 221, 222, 222]
 ```
 
-2026-11-22 209 → 2026-12-21 222（+13）
+2026-11-23 210 → 2026-12-22 222（+12）
 
 
 ---

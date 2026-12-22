@@ -1,6 +1,6 @@
 # alexanderizh/spark-agent
 
-⭐ 111 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/alexanderizh/spark-agent) · [官网](https://www.yiqibyte.com/) · 个人维护 · 中文 README
+⭐ 111 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alexanderizh/spark-agent) · [官网](https://www.yiqibyte.com/) · 个人维护 · 中文 README
 
 **本地优先桌面 Agent 工作台：编排工作流、多会话协作与模型路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexanderizh/spark-agent 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22"]
     y-axis "stars" 110 --> 123
     line [121, 122, 121, 122, 113, 111, 111]
 ```
 
-2026-11-22 121 → 2026-12-21 111（-10）
+2026-11-23 121 → 2026-12-22 111（-10）
 
 
 ---

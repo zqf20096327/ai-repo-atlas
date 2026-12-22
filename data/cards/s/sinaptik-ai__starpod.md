@@ -1,6 +1,6 @@
 # sinaptik-ai/starpod
 
-⭐ 88 · Rust · MIT · 推送 2026-04-08 · [GitHub](https://github.com/sinaptik-ai/starpod) · [官网](https://starpod.sh) · 组织维护
+⭐ 89 · Rust · MIT · 推送 2026-04-08 · [GitHub](https://github.com/sinaptik-ai/starpod) · [官网](https://starpod.sh) · 组织维护
 
 **Rust 编写的个人 AI agent 运行时，本地或云端部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sinaptik-ai/starpod 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 82 --> 89
-    line [83, 84, 85, 86, 87, 88, 88]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 82 --> 90
+    line [83, 84, 85, 86, 87, 88, 89]
 ```
 
-2026-11-22 83 → 2026-12-21 88（+5）
+2026-11-23 83 → 2026-12-22 89（+6）
 
 
 ---

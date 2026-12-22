@@ -1,6 +1,6 @@
 # truman-t3/keyshot-mcp
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/truman-t3/keyshot-mcp) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/truman-t3/keyshot-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 无头脚本控制 KeyShot 渲染**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "truman-t3/keyshot-mcp 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-27", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34, 34]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 34, 35]
 ```
 
-2026-11-22 31 → 2026-12-21 34（+3）
+2026-11-23 31 → 2026-12-22 35（+4）
 
 
 ---

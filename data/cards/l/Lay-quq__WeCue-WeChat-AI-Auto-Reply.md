@@ -1,6 +1,6 @@
 # Lay-quq/WeCue-WeChat-AI-Auto-Reply
 
-⭐ 9 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
+⭐ 11 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/Lay-quq/WeCue-WeChat-AI-Auto-Reply) · [官网](https://wecue.top) · 组织维护 · 中文 README
 
 **给微信用户：AI 自动回复私聊群聊消息的桌面软件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lay-quq/WeCue-WeChat-AI-Auto-Reply 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 6, 9, 9]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 6, 9, 11]
 ```
 
-2026-12-13 3 → 2026-12-21 9（+6）
+2026-12-13 3 → 2026-12-22 11（+8）
 
 
 ---

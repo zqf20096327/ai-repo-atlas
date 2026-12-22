@@ -1,6 +1,6 @@
 # origin-corps/origin-router
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/origin-corps/origin-router) · [官网](https://origin-labs-ai.vercel.app/projects/side-projects/origin-router) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地 AI 网关：一个端点接入 192+ 提供商并自动路由回退**
 
@@ -11,7 +11,7 @@ OriginRouter 是运行在本机的 OpenAI/Anthropic 兼容网关，将 Claude Co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

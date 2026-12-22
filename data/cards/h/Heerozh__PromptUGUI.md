@@ -1,6 +1,6 @@
 # Heerozh/PromptUGUI
 
-⭐ 96 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Heerozh/PromptUGUI) · 个人维护 · 中文 README
+⭐ 96 · C# · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Heerozh/PromptUGUI) · 个人维护 · 中文 README
 
 **面向 Code Agent 的 Unity uGUI 框架：用文本描述直接生成界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Heerozh/PromptUGUI 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-22"]
     y-axis "stars" 92 --> 97
     line [93, 94, 95, 96, 96]
 ```
 
-2026-11-22 93 → 2026-12-21 96（+3）
+2026-11-23 93 → 2026-12-22 96（+3）
 
 
 ---

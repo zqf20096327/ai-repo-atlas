@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/document-ai-samples
 
-⭐ 332 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/GoogleCloudPlatform/document-ai-samples) · [官网](https://cloud.google.com/document-ai) · 组织维护
+⭐ 331 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/GoogleCloudPlatform/document-ai-samples) · [官网](https://cloud.google.com/document-ai) · 组织维护
 
 **Google Cloud Document AI 的示例代码与演示集**
 
@@ -45,12 +45,12 @@ GoogleCloudPlatform 维护的 Document AI 示例仓库，收录 15 个官方示�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/document-ai-samples 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 331 --> 333
-    line [332, 332]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 330 --> 333
+    line [332, 331]
 ```
 
-2026-11-22 332 → 2026-12-21 332（+0）
+2026-11-23 332 → 2026-12-22 331（-1）
 
 
 ---

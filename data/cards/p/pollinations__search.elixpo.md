@@ -1,6 +1,6 @@
 # pollinations/search.elixpo
 
-⭐ 25 · Python · CC0-1.0 · 推送 2026-10-27 · [GitHub](https://github.com/pollinations/search.elixpo) · [官网](https://search.elixpo.com) · 组织维护
+⭐ 25 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/pollinations/search.elixpo) · [官网](https://search.elixpo.com) · 组织维护
 
 **开源自托管 AI 搜索引擎：联网检索并合成带来源的回答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pollinations/search.elixpo 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-22 24 → 2026-12-21 25（+1）
+2026-11-23 24 → 2026-12-22 25（+1）
 
 
 ---

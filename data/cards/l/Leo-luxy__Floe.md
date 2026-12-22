@@ -1,6 +1,6 @@
 # Leo-luxy/Floe
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Leo-luxy/Floe) · [官网](https://myfloeapp.com) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Leo-luxy/Floe) · [官网](https://myfloeapp.com) · 个人维护 · 中文 README
 
 **A股投资者本地量化选股与五维 AI 决策桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Leo-luxy/Floe 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

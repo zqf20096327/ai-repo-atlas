@@ -1,6 +1,6 @@
 # alicewe1/alice_skill
 
-⭐ 73 · Python · GPL-3.0 · 推送 2026-09-29 · [GitHub](https://github.com/alicewe1/alice_skill) · 个人维护 · 中文 README
+⭐ 74 · Python · GPL-3.0 · 推送 2026-09-29 · [GitHub](https://github.com/alicewe1/alice_skill) · 个人维护 · 中文 README
 
 **AI 编程 agent 的 drop-in 攻防技能包（423 模块，六类）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alicewe1/alice_skill 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 65 --> 74
-    line [66, 67, 68, 69, 70, 71, 72, 73]
+    title "alicewe1/alice_skill 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 65 --> 75
+    line [66, 67, 68, 69, 70, 71, 72, 73, 74]
 ```
 
-2026-11-22 66 → 2026-12-21 73（+7）
+2026-11-23 66 → 2026-12-22 74（+8）
 
 
 ---

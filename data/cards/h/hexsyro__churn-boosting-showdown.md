@@ -1,6 +1,6 @@
 # hexsyro/churn-boosting-showdown
 
-⭐ 30 · Jupyter Notebook · MIT · 推送 2026-11-14 · [GitHub](https://github.com/hexsyro/churn-boosting-showdown) · 个人维护
+⭐ 30 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexsyro/churn-boosting-showdown) · 个人维护
 
 **XGBoost/LightGBM/CatBoost 客户流失预测对比实验项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexsyro/churn-boosting-showdown 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dovvnloading/Graphite
 
-⭐ 146 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dovvnloading/Graphite) · [官网](https://github.com/dovvnloading/Graphlink) · 个人维护
+⭐ 145 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dovvnloading/Graphite) · [官网](https://github.com/dovvnloading/Graphlink) · 个人维护
 
 **节点画布式本地 LLM 对话工作区，供思考与创作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dovvnloading/Graphite 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 145 --> 149
-    line [147, 148, 147, 146, 146]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 144 --> 149
+    line [147, 148, 147, 146, 145]
 ```
 
-2026-11-22 147 → 2026-12-21 146（-1）
+2026-11-23 147 → 2026-12-22 145（-2）
 
 
 ---

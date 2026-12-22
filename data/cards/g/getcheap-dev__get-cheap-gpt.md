@@ -1,6 +1,6 @@
 # getcheap-dev/get-cheap-gpt
 
-⭐ 319 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/getcheap-dev/get-cheap-gpt) · [官网](https://getcheapgpt.dev/) · 组织维护 · 中文 README
+⭐ 647 · Astro · MIT · 推送 2026-12-21 · [GitHub](https://github.com/getcheap-dev/get-cheap-gpt) · [官网](https://getcheapgpt.dev/) · 组织维护 · 中文 README
 
 **为 GPT/Codex 用户提供中转站实测数据与价格查询站点**
 
@@ -40,6 +40,18 @@
 > L1: # Get Cheap GPT · GPT / Codex 中转站测评与七日走势
 > L5: > 为 GPT 或 Codex 选线路时，可以对照同一分组过去七天的可用率、稳定性和样本数，看看单日的好成绩能否持续。
 > L11: 实测数据来自 **Folkbench** · 降智监控 · 数据安全榜
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getcheap-dev/get-cheap-gpt 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 287 --> 679
+    line [319, 647]
+```
+
+2026-12-21 319 → 2026-12-22 647（+328）
 
 
 ---

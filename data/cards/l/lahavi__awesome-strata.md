@@ -1,6 +1,6 @@
 # lahavi/awesome-strata
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/lahavi/awesome-strata) · 个人维护 · 中文 README
+⭐ 3 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/lahavi/awesome-strata) · 个人维护 · 中文 README
 
 **本地推理引擎 Strata 的资源、指南与工具策展清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lahavi/awesome-strata 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 3（+0）
 
 
 ---

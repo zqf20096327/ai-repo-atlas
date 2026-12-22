@@ -1,6 +1,6 @@
 # synrise25/rss-pod
 
-⭐ 66 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/synrise25/rss-pod) · [官网](https://rss-pod.ssyserver.com) · 个人维护 · 中文 README
+⭐ 66 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/synrise25/rss-pod) · [官网](https://rss-pod.ssyserver.com) · 个人维护 · 中文 README
 
 **自托管 RSS 转对话式播客应用，通勤收听资讯**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "synrise25/rss-pod 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-22"]
     y-axis "stars" 62 --> 67
     line [63, 64, 65, 66, 66]
 ```
 
-2026-11-22 63 → 2026-12-21 66（+3）
+2026-11-23 63 → 2026-12-22 66（+3）
 
 
 ---

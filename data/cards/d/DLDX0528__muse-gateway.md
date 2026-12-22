@@ -1,6 +1,6 @@
 # DLDX0528/muse-gateway
 
-⭐ 32 · Python · 推送 2026-12-17 · [GitHub](https://github.com/DLDX0528/muse-gateway) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-17 · [GitHub](https://github.com/DLDX0528/muse-gateway) · 个人维护 · 中文 README
 
 **自托管网关：把 muse.ai 会话转成 OpenAI/Anthropic 兼容 API**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DLDX0528/muse-gateway 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13 --> 33
-    line [14, 20, 32]
+    title "DLDX0528/muse-gateway 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 34
+    line [14, 20, 32, 33]
 ```
 
-2026-12-19 14 → 2026-12-21 32（+18）
+2026-12-19 14 → 2026-12-22 33（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # chmonitor/chmonitor
 
-⭐ 310 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
+⭐ 310 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
 
 **ClickHouse 集群监控仪表盘与运维建议工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chmonitor/chmonitor 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21"]
+    title "chmonitor/chmonitor 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 304 --> 311
-    line [305, 306, 307, 308, 309, 310]
+    line [305, 306, 307, 308, 309, 310, 310]
 ```
 
-2026-11-22 305 → 2026-12-21 310（+5）
+2026-11-23 305 → 2026-12-22 310（+5）
 
 
 ---

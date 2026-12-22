@@ -1,6 +1,6 @@
 # licyk/SDNote
 
-⭐ 70 · Python · GFDL-1.3 · 推送 2026-12-14 · [GitHub](https://github.com/licyk/SDNote) · [官网](https://sdnote.netlify.app) · 个人维护 · 中文 README
+⭐ 70 · Python · GFDL-1.3 · 推送 2026-12-21 · [GitHub](https://github.com/licyk/SDNote) · [官网](https://sdnote.netlify.app) · 个人维护 · 中文 README
 
 **AI 绘画（Stable Diffusion）中文使用文档与资源合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "licyk/SDNote 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-22 70 → 2026-12-21 70（+0）
+2026-11-23 70 → 2026-12-22 70（+0）
 
 
 ---

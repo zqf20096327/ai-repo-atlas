@@ -1,6 +1,6 @@
 # Agile-V/agile_v_skills
 
-⭐ 60 · Python · CC-BY-SA-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/Agile-V/agile_v_skills) · [官网](https://agile-v.org/) · 组织维护
+⭐ 60 · Python · CC-BY-SA-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/Agile-V/agile_v_skills) · [官网](https://agile-v.org/) · 组织维护
 
 **为 AI 辅助工程提供可审计需求、独立验证与人工审批门的技能库**
 
@@ -46,13 +46,13 @@ Agile V 是一套面向 AI 辅助工程的治理/保障技能集合：49 个 Age
 
 ```mermaid
 xychart-beta
-    title "Agile-V/agile_v_skills 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-21"]
+    title "Agile-V/agile_v_skills 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-22"]
     y-axis "stars" 55 --> 61
-    line [56, 57, 58, 59, 60]
+    line [56, 57, 58, 59, 60, 60]
 ```
 
-2026-11-22 56 → 2026-12-21 60（+4）
+2026-11-23 56 → 2026-12-22 60（+4）
 
 
 ---

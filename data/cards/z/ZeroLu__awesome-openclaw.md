@@ -1,6 +1,6 @@
 # ZeroLu/awesome-openclaw
 
-⭐ 79 · 推送 2026-03-10 · [GitHub](https://github.com/ZeroLu/awesome-openclaw) · 个人维护 · 中文 README
+⭐ 80 · 推送 2026-03-10 · [GitHub](https://github.com/ZeroLu/awesome-openclaw) · 个人维护 · 中文 README
 
 **OpenClaw 教程、技能与用例的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ZeroLu/awesome-openclaw 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 76 --> 81
+    line [77, 78, 79, 80]
 ```
 
-2026-11-22 77 → 2026-12-21 79（+2）
+2026-11-23 77 → 2026-12-22 80（+3）
 
 
 ---

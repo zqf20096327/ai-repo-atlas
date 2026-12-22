@@ -1,10 +1,10 @@
 # srbhr/Resume-Matcher
 
-⭐ 29,646 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/srbhr/Resume-Matcher) · [官网](https://resumematcher.fyi/) · 组织维护 · 中文 README
+⭐ 29,670 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/srbhr/Resume-Matcher) · [官网](https://resumematcher.fyi/) · 个人维护
 
-**面向求职者的本地自托管 AI 简历定制与简历构建工具**
+**求职者本地定制简历与求职信的 AI 工具**
 
-自托管的简历定制工具：用户先建一份 master resume，粘贴目标职位描述后由 LLM 生成针对该岗位的定制简历与求职信，并支持面试准备、后台批量定制队列。关键机制包括纯代码实现的 ATS 评分（关键词 40%/技能 20%/职位名 15%/章节完整性 15%/日期一致性 10%）与 ATS 解析检查（经 pdfminer 提取文本）、防止编造经历的定制提示词约束、多种可解析 PDF 模板。技术栈为 FastAPI + Next.js + SQLite，支持多语言 UI 与内容生成。
+自托管的开源简历定制应用：用户上传主简历（PDF/DOCX），粘贴目标职位描述，由 LLM 生成针对该职位的简历修改建议、求职信与面试准备内容，并导出可被 ATS 解析的 PDF。ATS 评分与 ATS 检查为纯代码实现（不调用 LLM），定稿提示词禁止添加主简历中不存在的经历。架构为 FastAPI 后端 + Next.js 前端 + SQLite，支持 100+ 模型（API key 或 Ollama 本地运行），也可通过 MCP 由 Claude Code 等编码代理驱动。要求 Python 3.14+、Node.js 26.13.1 与 uv。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 支持 100+ LLM：API key（OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Groq）或本地 Ollama
-- 纯代码 ATS 评分与解析检查，不做 LLM 调用
-- MCP 服务器让 Claude Code/Cursor/Codex 驱动，无需 API key
-- 七种模板提供可编辑 pdfLaTeX 项目，支持 A4/US Letter 文本型 PDF 导出
+- 针对职位描述定制简历、生成求职信与面试准备内容
+- ATS 评分/检查与关键词高亮均为纯代码路径，无 LLM 调用
+- 支持 API key 云端模型或 Ollama 本地模型，数据留存本地 SQLite
+- MCP 服务器支持 Claude Code/Cursor/Codex 驱动写入
 
 ## 适用场景
 
-- 针对不同职位描述定制同一份 master resume
-- 本地运行 Ollama 让简历数据不出本机
-- 批量粘贴多个 JD 在后台依次生成定制简历
-- 用 ATS 检查核验 PDF 能否被招聘系统正确解析
+- 为每个投递的职位定制一份主简历副本
+- 根据职位描述生成 200–300 词的求职信
+- 投递多个岗位时用队列批量后台定制
+- 用 ATS 检查确认 PDF 可被招聘系统正确解析
 
 ## 场景标签
 
@@ -44,22 +44,21 @@
 
 ## 证据(README 行号)
 
-> L9: Free, open-source resume builder that tailors your resume (CV) to each job description. A self-hosted AI harness for
-> L47: - **It runs on your machine.** A FastAPI backend, a Next.js frontend and a SQLite file. Clone the repo or start one
-> L151: ### ATS Score, ATS Check & Keyword Highlighting
+> L33: You keep one master resume, and Resume Matcher tailors a copy of it to each job you apply for. To set it up, see Ho
+> L100: Paste a job description, and Resume Matcher tailors your master resume to that role. You stay in charge of the res
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "srbhr/Resume-Matcher 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 29338 --> 29674
-    line [29366, 29381, 29399, 29419, 29428, 29440, 29443, 29453, 29463, 29486, 29511, 29515, 29513, 29521, 29527, 29557, 29569, 29579, 29586, 29594, 29602, 29611, 29638, 29643, 29642, 29646]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 29353 --> 29698
+    line [29381, 29399, 29419, 29428, 29440, 29443, 29453, 29463, 29486, 29511, 29515, 29513, 29521, 29527, 29557, 29569, 29579, 29586, 29594, 29602, 29611, 29638, 29643, 29642, 29646, 29670]
 ```
 
-2026-11-22 29,366 → 2026-12-21 29,646（+280）
+2026-11-23 29,381 → 2026-12-22 29,670（+289）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `1cbc73713f51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `530fb5a52af7` · [字段定义](../../DATASET.md)*

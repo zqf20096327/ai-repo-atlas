@@ -1,6 +1,6 @@
 # AlleyBo55/BMO-ESP32
 
-⭐ 11 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/AlleyBo55/BMO-ESP32) · [官网](https://bmo-esp-32.vercel.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/AlleyBo55/BMO-ESP32) · [官网](https://bmo-esp-32.vercel.app) · 个人维护
 
 **给爱好者的 ESP32 语音对话玩具：说话即云端回答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlleyBo55/BMO-ESP32 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11]
+    title "AlleyBo55/BMO-ESP32 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 12（+2）
 
 
 ---

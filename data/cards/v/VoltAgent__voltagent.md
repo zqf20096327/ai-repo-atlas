@@ -1,10 +1,10 @@
 # VoltAgent/voltagent
 
-⭐ 11,195 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/VoltAgent/voltagent) · [官网](https://voltagent.dev) · 组织维护
+⭐ 11,200 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VoltAgent/voltagent) · [官网](https://voltagent.dev) · 组织维护
 
-**TypeScript AI Agent 框架与运维平台：构建、观测、部署 Agent**
+**TypeScript AI Agent 框架与运维平台，助开发者构建多智能体系统**
 
-VoltAgent 由两部分组成：开源 TypeScript Agent 框架（@voltagent/core）提供 Memory、RAG、Guardrails、工具注册、MCP 连接、Workflow 引擎、Supervisor 多 Agent 协调与可恢复流式输出；VoltOps Console（Cloud/Self-Hosted）提供可观测性、追踪、日志、Prompt 管理、评测、自动化触发与一键部署。面向开发者，通过 create-voltagent-app CLI 创建项目，npm run dev 启动本地服务器，在控制台查看与调试运行中的 Agent。
+VoltAgent 由两部分组成：开源 TypeScript Agent 框架（@voltagent/core 提供记忆、RAG、Guardrails、工具注册、MCP 连接、语音、工作流引擎、Supervisor/Sub-Agent 多智能体协调、可恢复流式输出、Evals）和 VoltOps Console（云端或自托管，提供可观测性、追踪、日志、提示词管理、部署、触发器与监控）。通过 create-voltagent-app CLI 创建项目，npm run dev 启动本地服务器，并在 Console 中聊天与调试。MIT 许可，提供交互式教程、文档与示例仓库。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ VoltAgent 由两部分组成：开源 TypeScript Agent 框架（@voltagent/core�
 
 ## 能力要点
 
-- TypeScript 框架内置 Memory/RAG/Guardrails/Workflow/MCP 等模块
-- Supervisor 与 Sub-Agent 多 Agent 协调运行时
-- VoltOps 控制台提供追踪、日志、评测、Prompt 与部署
-- 可恢复流式输出：客户端刷新后可重连续传
+- 框架提供 Workflow 引擎、Supervisor/Sub-Agent 多智能体协调与 Zod 类型化工具注册
+- 通过改配置切换 OpenAI、Anthropic、Google 等 provider，不改 agent 逻辑
+- VoltOps Console 提供执行追踪、日志、Prompt Builder、部署与 Evals，支持云端与自托管
+- 提供 MCP docs server 供 Claude/Cursor/Windsurf 等 AI 编码助手读取文档
 
 ## 适用场景
 
-- 用 TypeScript 构建带工具与记忆的生产级 Agent
-- 在控制台追踪调试多步工作流与 human-in-the-loop 流程
-- 接入 Airtable/Slack/WhatsApp 等渠道构建自动化 Agent
+- 用 TypeScript 构建带记忆和工具的多智能体应用
+- 在生产环境监控和调试 agent 的执行链路与性能
+- 用工作流引擎实现含人工审批的多步骤自动化
+- 通过知识库给 agent 接入私有文档做 RAG 问答
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `LLM 可观测性` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L23: VoltAgent is an end-to-end AI Agent Engineering Platform that consists of two main parts:
-> L25: - **Open-Source TypeScript Framework** – Memory, RAG, Guardrails, Tools, MCP, Voice, Workflow, and more.
-> L26: - **VoltOps Console** `Cloud` `Self-Hosted` – Observability, Automation, Deployment, Evals, Guardrails, Prompts, an
+> L32: With the open-source framework, you can build intelligent agents with memory, tools, and multi-step workflows while
+> L149: VoltOps Console is the platform side of VoltAgent, providing observability, automation, and deployment so you can 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "VoltAgent/voltagent 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 10982 --> 11214
-    line [11001, 11003, 11006, 11012, 11014, 11016, 11021, 11022, 11028, 11031, 11047, 11058, 11067, 11075, 11084, 11100, 11119, 11124, 11135, 11143, 11158, 11165, 11170, 11179, 11188, 11195]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 10984 --> 11219
+    line [11003, 11006, 11012, 11014, 11016, 11021, 11022, 11028, 11031, 11047, 11058, 11067, 11075, 11084, 11100, 11119, 11124, 11135, 11143, 11158, 11165, 11170, 11179, 11188, 11195, 11200]
 ```
 
-2026-11-22 11,001 → 2026-12-21 11,195（+194）
+2026-11-23 11,003 → 2026-12-22 11,200（+197）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `46b7f07cc684` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `deefa5c6f3af` · [字段定义](../../DATASET.md)*

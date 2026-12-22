@@ -1,6 +1,6 @@
 # ciaren-labs/Ciaren
 
-⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ciaren-labs/Ciaren) · [官网](https://ciaren.com) · 组织维护
+⭐ 38 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ciaren-labs/Ciaren) · [官网](https://ciaren.com) · 组织维护
 
 **本地运行的可视化 ETL 工具，拖拽建数据/ML 流水线并导出 Python 代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ciaren-labs/Ciaren 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-22 37 → 2026-12-21 38（+1）
+2026-11-23 37 → 2026-12-22 38（+1）
 
 
 ---

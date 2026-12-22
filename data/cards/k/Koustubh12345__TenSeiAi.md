@@ -1,6 +1,6 @@
 # Koustubh12345/TenSeiAi
 
-⭐ 10 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/Koustubh12345/TenSeiAi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **纯 Python/NumPy 的离线 MoE 语言模型引擎，可在手机 CPU 运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

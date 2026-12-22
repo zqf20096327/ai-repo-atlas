@@ -1,6 +1,6 @@
 # neokrasav4ik/aibrush
 
-⭐ 187 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
+⭐ 188 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/neokrasav4ik/aibrush) · 个人维护 · 中文 README
 
 **供 AI 模型用 Python 逐笔作画的油画引擎**
 
@@ -40,6 +40,18 @@
 > L3: **For people:** to let a model use the engine, give it a link to this repository, or download the latest version and
 > L5: **For models:** an oil-painting engine for AI models. Paintings are created from Python, and every stroke is built f
 > L7: Requires Python 3.10+, NumPy and SciPy; the examples also need Pillow (`pip install -r requirements.txt`).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neokrasav4ik/aibrush 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 186 --> 189
+    line [187, 188]
+```
+
+2026-12-21 187 → 2026-12-22 188（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # solplum/anything2video
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/solplum/anything2video) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/solplum/anything2video) · 个人维护 · 中文 README
 
 **用 AI Agent 与 Remotion 把故事、网页、PDF、代码仓库做成动画视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "solplum/anything2video 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-12-18 18 → 2026-12-21 18（+0）
+2026-12-18 18 → 2026-12-22 19（+1）
 
 
 ---

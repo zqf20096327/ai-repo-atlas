@@ -1,6 +1,6 @@
 # isdaniel/mcp_weather_server
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isdaniel/mcp_weather_server) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/isdaniel/mcp_weather_server) · 个人维护
 
 **面向 MCP 客户端与 Web 应用的天气/空气质量/时区工具服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isdaniel/mcp_weather_server 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 59 --> 62
-    line [61, 60, 60]
+    line [61, 60, 61]
 ```
 
-2026-11-22 61 → 2026-12-21 60（-1）
+2026-11-23 61 → 2026-12-22 61（+0）
 
 
 ---

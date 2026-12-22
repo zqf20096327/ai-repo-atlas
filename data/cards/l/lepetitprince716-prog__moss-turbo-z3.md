@@ -1,6 +1,6 @@
 # lepetitprince716-prog/moss-turbo-z3
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lepetitprince716-prog/moss-turbo-z3) · [官网](https://lepetitprince716-prog.github.io/moss-turbo-z3/) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lepetitprince716-prog/moss-turbo-z3) · [官网](https://lepetitprince716-prog.github.io/moss-turbo-z3/) · 个人维护 · 中文 README
 
 **给 MOSS-Image-Base 用户提供 10 步加速蒸馏模型与 ComfyUI 工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lepetitprince716-prog/moss-turbo-z3 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-19 3 → 2026-12-21 4（+1）
+2026-12-19 3 → 2026-12-22 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # anahata-os/anahata-asi
 
-⭐ 29 · Java · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anahata-os/anahata-asi) · [官网](http://asi.anahata.uno) · 个人维护
+⭐ 30 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/anahata-os/anahata-asi) · [官网](http://asi.anahata.uno) · 个人维护
 
 **纯 Java 的气隙 ASI/AGI 容器与 agent 运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anahata-os/anahata-asi 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 30（+1）
 
 
 ---

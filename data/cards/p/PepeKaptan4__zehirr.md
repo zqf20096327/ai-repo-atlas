@@ -1,6 +1,6 @@
 # PepeKaptan4/zehirr
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PepeKaptan4/zehirr) · [官网](https://pepekaptan4.github.io/zehirr/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PepeKaptan4/zehirr) · [官网](https://pepekaptan4.github.io/zehirr/) · 个人维护
 
 **22 关本地 LLM 攻防训练场：学提示注入与护栏防御**
 
@@ -40,6 +40,18 @@
 > L94:     L[Attack library] & G[garak DAN probes] & A[LangGraph adaptive agent] & P[PyRIT Crescendo]
 > L102: |**Blue team**|An OpenAI-compatible proxy with five toggleable guardrail layers, ordered cheapest first, plus any 
 > L103: |**zehirr core** (Rust)|A deterministic judge that decodes base64, hex, reversed and spaced-out secrets, so encodi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PepeKaptan4/zehirr 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

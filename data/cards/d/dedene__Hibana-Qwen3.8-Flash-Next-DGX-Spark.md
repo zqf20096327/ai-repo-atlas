@@ -1,6 +1,6 @@
 # dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark
 
-⭐ 8 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上用 Docker Compose 部署 Qwen3.8-Flash-Next 推理服务的方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dedene/Hibana-Qwen3.8-Flash-Next-DGX-Spark 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 10
-    line [3, 5, 6, 8, 9, 8, 8]
+    line [3, 5, 6, 8, 9, 8, 9]
 ```
 
-2026-11-23 3 → 2026-12-21 8（+5）
+2026-11-23 3 → 2026-12-22 9（+6）
 
 
 ---

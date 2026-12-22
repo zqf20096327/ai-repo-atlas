@@ -1,6 +1,6 @@
 # Vincentqyw/cv-arxiv-daily
 
-⭐ 1,525 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Vincentqyw/cv-arxiv-daily) · [官网](https://papers.vincentqin.tech) · 个人维护 · 中文 README
+⭐ 1,525 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Vincentqyw/cv-arxiv-daily) · [官网](https://papers.vincentqin.tech) · 个人维护 · 中文 README
 
 **为 CV 研究者自动每日更新的 arXiv 论文追踪清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vincentqyw/cv-arxiv-daily 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 1518 --> 1526
-    line [1519, 1520, 1521, 1520, 1521, 1523, 1524, 1525, 1525]
+    title "Vincentqyw/cv-arxiv-daily 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 1519 --> 1526
+    line [1520, 1521, 1520, 1521, 1523, 1524, 1525, 1525]
 ```
 
-2026-11-22 1,519 → 2026-12-21 1,525（+6）
+2026-11-23 1,520 → 2026-12-22 1,525（+5）
 
 
 ---

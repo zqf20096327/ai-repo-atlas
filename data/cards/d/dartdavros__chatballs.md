@@ -1,6 +1,6 @@
 # dartdavros/chatballs
 
-⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/dartdavros/chatballs) · [官网](https://chatballs.ru) · 组织维护
+⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/dartdavros/chatballs) · [官网](https://chatballs.ru) · 组织维护
 
 **自托管的 AI 客服平台：多渠道消息与知识库问答集中处理**
 
@@ -45,12 +45,12 @@ Chatballs 是一个开源客服平台，员工在单一窗口处理来自 Telegr
 ```mermaid
 xychart-beta
     title "dartdavros/chatballs 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22"]
     y-axis "stars" 19 --> 43
     line [21, 22, 40, 41, 41]
 ```
 
-2026-11-22 21 → 2026-12-21 41（+20）
+2026-11-23 21 → 2026-12-22 41（+20）
 
 
 ---

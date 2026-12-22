@@ -1,6 +1,6 @@
 # eee1723/dsh-houdini
 
-⭐ 128 · Python · 推送 2026-12-18 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
+⭐ 129 · Python · 推送 2026-12-18 · [GitHub](https://github.com/eee1723/dsh-houdini) · 个人维护 · 中文 README
 
 **DSH Desktop 插件：用自然语言构建与维护 Houdini 工程**
 
@@ -46,12 +46,12 @@ DeepSeek Harness Desktop 的官方插件，为 Desktop 增加 Houdini 模式，�
 ```mermaid
 xychart-beta
     title "eee1723/dsh-houdini 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 123 --> 129
-    line [124, 125, 126, 127, 128, 128]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 123 --> 130
+    line [124, 125, 126, 127, 128, 129]
 ```
 
-2026-11-22 124 → 2026-12-21 128（+4）
+2026-11-23 124 → 2026-12-22 129（+5）
 
 
 ---

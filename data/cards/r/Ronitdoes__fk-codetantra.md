@@ -1,6 +1,6 @@
 # Ronitdoes/fk-codetantra
 
-⭐ 42 · PowerShell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Ronitdoes/fk-codetantra) · 个人维护
+⭐ 43 · PowerShell · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/Ronitdoes/fk-codetantra) · 个人维护
 
 **Windows 屏幕捕获排除的 AI 桌面悬浮窗，支持 Groq/Gemini**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ronitdoes/fk-codetantra 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 41 --> 44
+    line [42, 43]
 ```
 
-2026-12-18 42 → 2026-12-21 42（+0）
+2026-12-18 42 → 2026-12-22 43（+1）
 
 
 ---

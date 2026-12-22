@@ -1,6 +1,6 @@
 # HKUDS/CatchMe
 
-⭐ 530 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/HKUDS/CatchMe) · [官网](https://bingxi.life/blog/catchme.html) · 组织维护 · 中文 README
+⭐ 531 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/HKUDS/CatchMe) · [官网](https://bingxi.life/blog/catchme.html) · 组织维护 · 中文 README
 
 **本地记录全屏活动并构建可查询活动记忆树的工具，供 AI agent 调用**
 
@@ -45,13 +45,13 @@ CatchMe 通过六个后台录制器（窗口、键盘、鼠标、截图、剪贴
 
 ```mermaid
 xychart-beta
-    title "HKUDS/CatchMe 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 524 --> 531
-    line [525, 526, 527, 528, 529, 530, 530]
+    title "HKUDS/CatchMe 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 525 --> 532
+    line [526, 527, 528, 529, 530, 531]
 ```
 
-2026-11-22 525 → 2026-12-21 530（+5）
+2026-11-23 526 → 2026-12-22 531（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # dewzor/claude-desktop-fedora
 
-⭐ 266 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dewzor/claude-desktop-fedora) · [官网](https://copr.fedorainfracloud.org/coprs/dewzor/claude-desktop/) · 个人维护
+⭐ 267 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dewzor/claude-desktop-fedora) · [官网](https://copr.fedorainfracloud.org/coprs/dewzor/claude-desktop/) · 个人维护
 
 **把 Anthropic 官方 Linux 版 Claude Desktop 打包为 Fedora 原生 RPM**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dewzor/claude-desktop-fedora 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 236 --> 268
-    line [238, 243, 246, 248, 249, 251, 252, 253, 254, 256, 260, 263, 264, 266, 266]
+    title "dewzor/claude-desktop-fedora 星数(近 14 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 241 --> 269
+    line [243, 246, 248, 249, 251, 252, 253, 254, 256, 260, 263, 264, 266, 267]
 ```
 
-2026-11-22 238 → 2026-12-21 266（+28）
+2026-11-23 243 → 2026-12-22 267（+24）
 
 
 ---

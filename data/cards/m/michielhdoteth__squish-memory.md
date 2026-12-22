@@ -1,6 +1,6 @@
 # michielhdoteth/squish-memory
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/michielhdoteth/squish-memory) · [官网](https://squishplugin.dev) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/michielhdoteth/squish-memory) · [官网](https://squishplugin.dev) · 个人维护
 
 **为 AI agent 提供校准置信度记忆的本地运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "michielhdoteth/squish-memory 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

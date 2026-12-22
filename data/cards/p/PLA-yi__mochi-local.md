@@ -1,6 +1,6 @@
 # PLA-yi/mochi-local
 
-⭐ 7 · 推送 2026-12-20 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-12-21 · [GitHub](https://github.com/PLA-yi/mochi-local) · [官网](https://github.com/PLA-yi/mochi-local/releases/latest) · 个人维护 · 中文 README
 
 **Mac 上的 AI 自媒体创作平台：选题、图文与视频一站式**
 
@@ -41,6 +41,18 @@
 > L3:  Mochi Local · 一站式 AI 自媒体创作平台
 > L17: ### 01　Agent Harness · 从一句要求到可审阅的修改
 > L57: 系统架构图。Electron 界面与命令行共用本地工作台。作品、素材、设置与索引保存在本机，按需连接公开信息源、模型和下载服务。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PLA-yi/mochi-local 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 6 --> 21
+    line [7, 20]
+```
+
+2026-12-21 7 → 2026-12-22 20（+13）
 
 
 ---

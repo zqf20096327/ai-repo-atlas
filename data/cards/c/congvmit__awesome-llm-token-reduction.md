@@ -1,6 +1,6 @@
 # congvmit/awesome-llm-token-reduction
 
-⭐ 14 · CC0-1.0 · 推送 2026-06-13 · [GitHub](https://github.com/congvmit/awesome-llm-token-reduction) · 个人维护
+⭐ 15 · CC0-1.0 · 推送 2026-06-13 · [GitHub](https://github.com/congvmit/awesome-llm-token-reduction) · 个人维护
 
 **降低 LLM token 用量的技术、工具与论文清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "congvmit/awesome-llm-token-reduction 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    title "congvmit/awesome-llm-token-reduction 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-22 12 → 2026-12-21 14（+2）
+2026-11-23 12 → 2026-12-22 15（+3）
 
 
 ---

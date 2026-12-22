@@ -1,6 +1,6 @@
 # FunnySaltyFish/Better-Ruozhiba
 
-⭐ 267 · Apache-2.0 · 推送 2026-02-21 · [GitHub](https://github.com/FunnySaltyFish/Better-Ruozhiba) · 个人维护 · 中文 README
+⭐ 268 · Apache-2.0 · 推送 2026-02-21 · [GitHub](https://github.com/FunnySaltyFish/Better-Ruozhiba) · 个人维护 · 中文 README
 
 **人工审核修订的中文弱智吧问答数据集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "FunnySaltyFish/Better-Ruozhiba 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-22"]
     y-axis "stars" 266 --> 269
-    line [267, 268, 267, 267]
+    line [267, 268, 267, 268]
 ```
 
-2026-11-22 267 → 2026-12-21 267（+0）
+2026-11-23 267 → 2026-12-22 268（+1）
 
 
 ---

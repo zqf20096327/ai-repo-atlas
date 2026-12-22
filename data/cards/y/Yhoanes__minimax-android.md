@@ -1,6 +1,6 @@
 # Yhoanes/minimax-android
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yhoanes/minimax-android) · [官网](https://yhoanes.github.io/minimax-android/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Yhoanes/minimax-android) · [官网](https://yhoanes.github.io/minimax-android/) · 个人维护
 
 **MiniMax Code 桌面版 Agentic IDE 的原生 ARM64 Android 移植**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yhoanes/minimax-android 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-12", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-12 3 → 2026-12-21 4（+1）
+2026-12-12 3 → 2026-12-22 5（+2）
 
 
 ---

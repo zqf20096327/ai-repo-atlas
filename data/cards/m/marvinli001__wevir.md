@@ -1,6 +1,6 @@
 # marvinli001/wevir
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/marvinli001/wevir) · [官网](https://wevir.si) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/marvinli001/wevir) · [官网](https://wevir.si) · 个人维护 · 中文 README
 
 **本地优先桌面工作区：统一运行多个 AI 编码 agent**
 
@@ -46,13 +46,13 @@ Wevir 是开源、本地优先的 agent 工作区，可在同一界面并排运�
 
 ```mermaid
 xychart-beta
-    title "marvinli001/wevir 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-18", "2026-12-21"]
+    title "marvinli001/wevir 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 8 --> 14
-    line [9, 10, 11, 12, 13]
+    line [9, 10, 11, 12, 13, 13]
 ```
 
-2026-11-22 9 → 2026-12-21 13（+4）
+2026-11-23 9 → 2026-12-22 13（+4）
 
 
 ---

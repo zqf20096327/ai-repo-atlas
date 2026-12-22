@@ -1,6 +1,6 @@
 # hashgraph-online/standards-sdk
 
-⭐ 1,287 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/hashgraph-online/standards-sdk) · [官网](https://hol.org) · 组织维护
+⭐ 1,288 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/hashgraph-online/standards-sdk) · [官网](https://hol.org) · 组织维护
 
 **Hedera HCS 标准的官方 TypeScript SDK：实现文件、注册与代理通信标准**
 
@@ -44,13 +44,13 @@ HOL 维护的 Hashgraph 共识标准（HCS）参考实现 SDK，覆盖 HCS-1 文
 
 ```mermaid
 xychart-beta
-    title "hashgraph-online/standards-sdk 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-20", "2026-12-21"]
+    title "hashgraph-online/standards-sdk 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-20", "2026-12-22"]
     y-axis "stars" 1285 --> 1289
-    line [1288, 1287, 1286, 1287, 1286, 1287, 1287]
+    line [1287, 1286, 1287, 1286, 1287, 1288]
 ```
 
-2026-11-22 1,288 → 2026-12-21 1,287（-1）
+2026-11-23 1,287 → 2026-12-22 1,288（+1）
 
 
 ---

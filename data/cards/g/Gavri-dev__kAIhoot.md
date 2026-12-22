@@ -1,6 +1,6 @@
 # Gavri-dev/kAIhoot
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Gavri-dev/kAIhoot) · [官网](https://github.com/Gavri-dev/kAIhoot/releases) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gavri-dev/kAIhoot) · [官网](https://github.com/Gavri-dev/kAIhoot/releases) · 个人维护
 
 **Kahoot 实时答题的 AI Chrome 扩展，自动作答全题型**
 
@@ -45,12 +45,12 @@ Chrome MV3 浏览器扩展：加入 Kahoot 游戏后拦截浏览器与服务器�
 ```mermaid
 xychart-beta
     title "Gavri-dev/kAIhoot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

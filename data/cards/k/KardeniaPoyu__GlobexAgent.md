@@ -1,6 +1,6 @@
 # KardeniaPoyu/GlobexAgent
 
-⭐ 22 · Python · 推送 2026-11-19 · [GitHub](https://github.com/KardeniaPoyu/GlobexAgent) · 个人维护 · 中文 README
+⭐ 24 · Python · 推送 2026-11-19 · [GitHub](https://github.com/KardeniaPoyu/GlobexAgent) · 个人维护 · 中文 README
 
 **基于 AgentScope 2.0 的跨境电商多 Agent 对话购物系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KardeniaPoyu/GlobexAgent 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 16 --> 23
-    line [17, 18, 19, 20, 21, 22, 22]
+    title "KardeniaPoyu/GlobexAgent 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-07", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 17 --> 25
+    line [18, 19, 20, 21, 22, 24]
 ```
 
-2026-11-22 17 → 2026-12-21 22（+5）
+2026-11-23 18 → 2026-12-22 24（+6）
 
 
 ---

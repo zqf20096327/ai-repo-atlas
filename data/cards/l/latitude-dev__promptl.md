@@ -1,6 +1,6 @@
 # latitude-dev/promptl
 
-⭐ 104 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/latitude-dev/promptl) · [官网](https://promptl.ai) · 组织维护
+⭐ 105 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/latitude-dev/promptl) · [官网](https://promptl.ai) · 组织维护
 
 **面向 LLM 提示词的动态模板语言，供开发者定义提示**
 
@@ -44,12 +44,12 @@ PromptL 是一种专为 LLM 提示定义设计的模板语言：以人类可读�
 ```mermaid
 xychart-beta
     title "latitude-dev/promptl 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 103 --> 106
+    line [104, 105]
 ```
 
-2026-11-22 104 → 2026-12-21 104（+0）
+2026-11-23 104 → 2026-12-22 105（+1）
 
 
 ---

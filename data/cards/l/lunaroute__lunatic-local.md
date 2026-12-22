@@ -1,6 +1,6 @@
 # lunaroute/lunatic-local
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
 **纯 Rust 单二进制本地推理服务器：跑 LLM、视觉与语音转写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lunaroute/lunatic-local 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-12-20 14 → 2026-12-21 14（+0）
+2026-12-20 14 → 2026-12-22 15（+1）
 
 
 ---

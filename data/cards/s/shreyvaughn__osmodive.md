@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 46 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 73 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音操控电脑的 computer-use agent，支持 Claude/ChatGPT/本地模型**
 
@@ -44,13 +44,13 @@ OsmoDive 是一款 macOS 语音控制计算机使用代理：按住右 Option �
 
 ```mermaid
 xychart-beta
-    title "shreyvaughn/osmodive 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 18 --> 48
-    line [20, 46]
+    title "shreyvaughn/osmodive 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 15 --> 78
+    line [20, 46, 73]
 ```
 
-2026-12-20 20 → 2026-12-21 46（+26）
+2026-12-20 20 → 2026-12-22 73（+53）
 
 
 ---

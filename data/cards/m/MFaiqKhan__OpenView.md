@@ -1,6 +1,6 @@
 # MFaiqKhan/OpenView
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
 
 **开源语音桌面操作 agent，Linux/Windows 可用本地模型**
 
@@ -40,6 +40,18 @@
 > L5: **You talk. Your computer does the work.**
 > L73: |Your choice of model|✅ local (Ollama, LM Studio) or Claude, Gemini, OpenAI, DeepSeek, OpenRouter, Groq and more|❌ 
 > L95: - **It reads the screen like a screen reader.** Buttons, fields and lists come from the accessibility tree, so a sm
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MFaiqKhan/OpenView 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

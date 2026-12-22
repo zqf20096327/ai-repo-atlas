@@ -1,6 +1,6 @@
 # nums-ai/causilo
 
-⭐ 154 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nums-ai/causilo) · 组织维护
+⭐ 155 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nums-ai/causilo) · 组织维护
 
 **表格数据基础模型库：分类与回归预测，scikit-learn API**
 
@@ -45,12 +45,12 @@ Nums AI 发布的预训练表格基础模型，提供 CausiloClassifier 与 Caus
 ```mermaid
 xychart-beta
     title "nums-ai/causilo 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 150 --> 155
-    line [151, 153, 154, 154]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 150 --> 156
+    line [151, 153, 154, 155]
 ```
 
-2026-12-18 151 → 2026-12-21 154（+3）
+2026-12-18 151 → 2026-12-22 155（+4）
 
 
 ---

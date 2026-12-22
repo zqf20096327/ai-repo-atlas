@@ -1,6 +1,6 @@
 # 0xnbk/localATS
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/0xnbk/localATS) · [官网](https://localats.com) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-06-01 · [GitHub](https://github.com/0xnbk/localATS) · [官网](https://localats.com) · 个人维护
 
 **浏览器本地运行的 AI 简历 ATS 匹配评分工具**
 
@@ -46,12 +46,12 @@ localATS 是一个在浏览器端运行的 ATS 简历分析工具：用户粘贴
 ```mermaid
 xychart-beta
     title "0xnbk/localATS 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

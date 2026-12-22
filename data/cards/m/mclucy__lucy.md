@@ -1,6 +1,6 @@
 # mclucy/lucy
 
-⭐ 59 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 组织维护 · 中文 README
+⭐ 59 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mclucy/lucy) · [官网](https://lucy.lc/docs) · 组织维护 · 中文 README
 
 **Minecraft 服务器的声明式包管理器 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mclucy/lucy 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-22"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-11-22 57 → 2026-12-21 59（+2）
+2026-11-23 57 → 2026-12-22 59（+2）
 
 
 ---

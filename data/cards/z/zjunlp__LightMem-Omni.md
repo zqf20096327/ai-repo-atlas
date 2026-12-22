@@ -1,6 +1,6 @@
 # zjunlp/LightMem-Omni
 
-⭐ 139 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
+⭐ 140 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
 
 **智能眼镜/手机/桌面 agent 的可自托管多模态记忆系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/LightMem-Omni 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 138 --> 141
+    line [139, 140]
 ```
 
-2026-12-20 139 → 2026-12-21 139（+0）
+2026-12-20 139 → 2026-12-22 140（+1）
 
 
 ---

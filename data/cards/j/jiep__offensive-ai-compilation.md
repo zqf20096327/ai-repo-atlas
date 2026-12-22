@@ -1,6 +1,6 @@
 # jiep/offensive-ai-compilation
 
-⭐ 1,455 · HTML · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
+⭐ 1,456 · HTML · CC-BY-SA-4.0 · 推送 2026-12-07 · [GitHub](https://github.com/jiep/offensive-ai-compilation) · [官网](https://jiep.github.io/offensive-ai-compilation/) · 个人维护
 
 **面向安全研究者的攻击性 AI 资源清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiep/offensive-ai-compilation 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 1448 --> 1456
-    line [1449, 1452, 1451, 1452, 1453, 1454, 1455, 1454, 1455, 1455]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 1448 --> 1457
+    line [1449, 1452, 1451, 1452, 1453, 1454, 1455, 1454, 1455, 1456]
 ```
 
-2026-11-22 1,449 → 2026-12-21 1,455（+6）
+2026-11-23 1,449 → 2026-12-22 1,456（+7）
 
 
 ---

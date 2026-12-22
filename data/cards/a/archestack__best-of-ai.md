@@ -1,6 +1,6 @@
 # archestack/best-of-ai
 
-⭐ 16 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/archestack/best-of-ai) · [官网](https://archestack.com/best-of-ai/) · 组织维护
+⭐ 16 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/archestack/best-of-ai) · [官网](https://archestack.com/best-of-ai/) · 组织维护
 
 **面向选型者的开源 AI 项目排名清单（1,801 个，21 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "archestack/best-of-ai 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-20", "2026-11-22", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22"]
     y-axis "stars" 7 --> 17
     line [8, 9, 10, 13, 14, 15, 16, 16]
 ```
 
-2026-11-19 8 → 2026-12-21 16（+8）
+2026-11-20 8 → 2026-12-22 16（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # Forge-Audio/mp-forge
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Forge-Audio/mp-forge) · [官网](https://forge-audio.github.io/mp-forge/) · 组织维护
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Forge-Audio/mp-forge) · [官网](https://forge-audio.github.io/mp-forge/) · 组织维护
 
 **为 Akai MPC 生成乐器/效果器插件的桌面 AI 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Forge-Audio/mp-forge 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 5 --> 12
-    line [6, 7, 8, 9, 10, 11, 11]
+    title "Forge-Audio/mp-forge 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-22 6 → 2026-12-21 11（+5）
+2026-11-23 7 → 2026-12-22 12（+5）
 
 
 ---

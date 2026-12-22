@@ -1,6 +1,6 @@
 # cconsta1/SexEst
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/cconsta1/SexEst) · [官网](https://sexest.cyi.ac.cy/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/cconsta1/SexEst) · [官网](https://sexest.cyi.ac.cy/) · 个人维护
 
 **从骨骼测量数据预测生物性别的机器学习 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cconsta1/SexEst 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-22"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    line [11, 12, 13, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 13（+2）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

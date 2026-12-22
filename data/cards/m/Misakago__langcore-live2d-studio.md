@@ -1,6 +1,6 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 3,770 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 个人维护 · 中文 README
+⭐ 3,842 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 个人维护 · 中文 README
 
 **开源 WebGL2 Live2D 动画与本地面捕工作台，让角色跟随用户动作**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Misakago/langcore-live2d-studio 星数(近 11 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 356 --> 4080
-    line [666, 2092, 2719, 2963, 3133, 3388, 3478, 3608, 3646, 3712, 3770]
+    title "Misakago/langcore-live2d-studio 星数(近 12 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 349 --> 4159
+    line [666, 2092, 2719, 2963, 3133, 3388, 3478, 3608, 3646, 3712, 3770, 3842]
 ```
 
-2026-12-10 666 → 2026-12-21 3,770（+3,104）
+2026-12-10 666 → 2026-12-22 3,842（+3,176）
 
 
 ---

@@ -1,6 +1,6 @@
 # chatbotkit/node-sdk
 
-⭐ 78 · JavaScript · 推送 2026-12-14 · [GitHub](https://github.com/chatbotkit/node-sdk) · [官网](https://chatbotkit.com) · 组织维护
+⭐ 77 · JavaScript · 推送 2026-12-14 · [GitHub](https://github.com/chatbotkit/node-sdk) · [官网](https://chatbotkit.com) · 组织维护
 
 **ChatBotKit 官方 JS/TS SDK 套件：构建会话 AI 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chatbotkit/node-sdk 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-14", "2026-12-22"]
     y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    line [76, 77, 78, 77]
 ```
 
-2026-11-22 76 → 2026-12-21 78（+2）
+2026-11-23 76 → 2026-12-22 77（+1）
 
 
 ---

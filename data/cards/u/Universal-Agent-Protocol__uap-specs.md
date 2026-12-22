@@ -1,6 +1,6 @@
 # Universal-Agent-Protocol/uap-specs
 
-⭐ 12 · 推送 2026-02-16 · [GitHub](https://github.com/Universal-Agent-Protocol/uap-specs) · [官网](https://uap-protocol.com) · 组织维护
+⭐ 13 · 推送 2026-02-16 · [GitHub](https://github.com/Universal-Agent-Protocol/uap-specs) · [官网](https://uap-protocol.com) · 组织维护
 
 **多智能体系统互操作协议规范：通信、发现、协调三协议**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Universal-Agent-Protocol/uap-specs 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

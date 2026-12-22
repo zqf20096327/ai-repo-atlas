@@ -1,6 +1,6 @@
 # Swival/calibra
 
-⭐ 17 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Swival/calibra) · [官网](https://calibra.swival.dev) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Swival/calibra) · [官网](https://calibra.swival.dev) · 组织维护
 
 **面向编码 agent 的评测基准工具：矩阵化测模型与配置**
 
@@ -45,12 +45,12 @@ Calibra 是一个开源的编码 agent 基准测试 harness：用户定义模型
 ```mermaid
 xychart-beta
     title "Swival/calibra 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zerowand01/markplane
 
-⭐ 199 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zerowand01/markplane) · 个人维护
+⭐ 200 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/zerowand01/markplane) · 个人维护
 
 **仓库内 Markdown 项目管理工具，为 AI 编程助手提供项目上下文**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zerowand01/markplane 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 194 --> 200
-    line [195, 196, 197, 198, 199]
+    title "zerowand01/markplane 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 194 --> 201
+    line [195, 196, 197, 198, 199, 200]
 ```
 
-2026-11-22 195 → 2026-12-21 199（+4）
+2026-11-23 195 → 2026-12-22 200（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # cdavid817/AI-Infra-Tutorial
 
-⭐ 20 · JavaScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/cdavid817/AI-Infra-Tutorial) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-09-02 · [GitHub](https://github.com/cdavid817/AI-Infra-Tutorial) · 个人维护 · 中文 README
 
 **面向平台建设方的中文 AI 基础设施书稿（31 章+附录+估算器）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cdavid817/AI-Infra-Tutorial 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-22 18 → 2026-12-21 20（+2）
+2026-11-23 18 → 2026-12-22 21（+3）
 
 
 ---

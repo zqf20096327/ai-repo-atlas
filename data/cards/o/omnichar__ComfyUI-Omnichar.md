@@ -1,6 +1,6 @@
 # omnichar/ComfyUI-Omnichar
 
-⭐ 147 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://www.omnichar.org) · 组织维护
+⭐ 148 · Python · GPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/omnichar/ComfyUI-Omnichar) · [官网](https://www.omnichar.org) · 组织维护
 
 **ComfyUI 自定义节点：把角色打包为 .char 文件实现跨模型一致角色**
 
@@ -44,13 +44,13 @@ ComfyUI 官方 OmniChar 自定义节点，将角色的参考图像、锁定描�
 
 ```mermaid
 xychart-beta
-    title "omnichar/ComfyUI-Omnichar 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 140 --> 148
-    line [141, 142, 144, 145, 146, 147, 147]
+    title "omnichar/ComfyUI-Omnichar 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 141 --> 149
+    line [142, 144, 145, 146, 147, 148]
 ```
 
-2026-11-22 141 → 2026-12-21 147（+6）
+2026-11-23 142 → 2026-12-22 148（+6）
 
 
 ---

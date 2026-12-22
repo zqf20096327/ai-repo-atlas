@@ -1,6 +1,6 @@
 # stefanoginella/aicontainer
 
-⭐ 26 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
+⭐ 26 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/stefanoginella/aicontainer) · [官网](https://www.npmjs.com/package/aicontainer) · 个人维护
 
 **让 Claude Code/Codex/OpenCode 在沙箱容器内安全跑 bypass 模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stefanoginella/aicontainer 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-16", "2026-12-22"]
     y-axis "stars" 22 --> 27
     line [23, 24, 26, 26]
 ```
 
-2026-11-22 23 → 2026-12-21 26（+3）
+2026-11-23 23 → 2026-12-22 26（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # zou-handy/threads-cli
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/zou-handy/threads-cli) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/zou-handy/threads-cli) · 个人维护 · 中文 README
 
 **只读 Meta Threads 命令行工具：为人类与 AI agent 读取并归档公开内容**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zou-handy/threads-cli 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-22"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-12 6 → 2026-12-21 7（+1）
+2026-12-12 6 → 2026-12-22 7（+1）
 
 
 ---

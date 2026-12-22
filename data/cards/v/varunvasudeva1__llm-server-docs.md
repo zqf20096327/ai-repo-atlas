@@ -1,6 +1,6 @@
 # varunvasudeva1/llm-server-docs
 
-⭐ 859 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/varunvasudeva1/llm-server-docs) · 个人维护
+⭐ 861 · MIT · 推送 2026-06-30 · [GitHub](https://github.com/varunvasudeva1/llm-server-docs) · 个人维护
 
 **Debian 本地私有 LLM 服务器的端到端搭建教程文档**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "varunvasudeva1/llm-server-docs 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 852 --> 860
-    line [853, 854, 855, 854, 855, 856, 858, 859, 859]
+    title "varunvasudeva1/llm-server-docs 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 853 --> 862
+    line [854, 855, 854, 855, 856, 858, 859, 861]
 ```
 
-2026-11-22 853 → 2026-12-21 859（+6）
+2026-11-23 854 → 2026-12-22 861（+7）
 
 
 ---

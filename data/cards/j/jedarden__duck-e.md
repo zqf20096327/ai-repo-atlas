@@ -1,6 +1,6 @@
 # jedarden/duck-e
 
-⭐ 56 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/duck-e) · [官网](https://jedarden.com/projects/ducke/) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jedarden/duck-e) · [官网](https://jedarden.com/projects/ducke/) · 个人维护
 
 **浏览器语音橡皮鸭调试助手，经 OpenAI Realtime API 实时对话**
 
@@ -46,12 +46,12 @@ DUCK-E 是一个面向开发者的浏览器语音助手：用户口头描述问�
 ```mermaid
 xychart-beta
     title "jedarden/duck-e 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 55 --> 58
-    line [57, 56, 56]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 54 --> 58
+    line [57, 56, 55]
 ```
 
-2026-11-22 57 → 2026-12-21 56（-1）
+2026-11-23 57 → 2026-12-22 55（-2）
 
 
 ---

@@ -40,6 +40,18 @@ PLI Labs 关于在 2018 年 Tesla V100（Volta, sm_70）上运行大型模型的
 > L8: This repository is the single home of PLI Labs' research on the Tesla V100 (Volta, sm_70). It holds documents, not
 > L17: |index.md|The post: Volta's architecture, how it compares with newer chips, how it was made to work under 1Cat-vLLM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ProprietaryLegal/volta-v100-research 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `72a5a4631f59` · [字段定义](../../DATASET.md)*

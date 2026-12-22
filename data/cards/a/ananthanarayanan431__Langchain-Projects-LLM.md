@@ -1,6 +1,6 @@
 # ananthanarayanan431/Langchain-Projects-LLM
 
-⭐ 125 · Jupyter Notebook · Unlicense · 推送 2026-10-25 · [GitHub](https://github.com/ananthanarayanan431/Langchain-Projects-LLM) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 LangChain 的 LLM 示例项目集合（GPT/LLAMA/HuggingFace）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Unlicense |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

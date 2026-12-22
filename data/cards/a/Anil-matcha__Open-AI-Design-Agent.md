@@ -1,6 +1,6 @@
 # Anil-matcha/Open-AI-Design-Agent
 
-⭐ 505 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/Open-AI-Design-Agent) · [官网](https://muapi.ai/assistant?utm_source=github&utm_medium=about&utm_campaign=open-ai-design-agent) · 组织维护
+⭐ 506 · JavaScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Anil-matcha/Open-AI-Design-Agent) · [官网](https://muapi.ai/assistant?utm_source=github&utm_medium=about&utm_campaign=open-ai-design-agent) · 组织维护
 
 **开源 AI 设计 Agent：自然语言生成海报、品牌套件与视频**
 
@@ -44,13 +44,13 @@ MIT 许可的自托管 AI 设计 Agent，将自然语言简报转化为完整创
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/Open-AI-Design-Agent 星数(近 14 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 487 --> 506
-    line [488, 489, 490, 493, 495, 496, 498, 499, 500, 501, 502, 503, 505, 505]
+    title "Anil-matcha/Open-AI-Design-Agent 星数(近 13 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 488 --> 507
+    line [489, 490, 493, 495, 496, 498, 499, 500, 501, 502, 503, 505, 506]
 ```
 
-2026-11-22 488 → 2026-12-21 505（+17）
+2026-11-23 489 → 2026-12-22 506（+17）
 
 
 ---

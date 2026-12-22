@@ -1,6 +1,6 @@
 # nengong/download-anything
 
-⭐ 285 · Python · 推送 2026-11-08 · [GitHub](https://github.com/nengong/download-anything) · [官网](https://github.com/nengong/download-anything#readme) · 个人维护 · 中文 README
+⭐ 286 · Python · 推送 2026-11-08 · [GitHub](https://github.com/nengong/download-anything) · [官网](https://github.com/nengong/download-anything#readme) · 个人维护 · 中文 README
 
 **个人与 AI Agent 用的全能下载与结构化归档 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nengong/download-anything 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 262 --> 287
-    line [264, 269, 270, 272, 273, 274, 275, 276, 279, 281, 282, 283, 284, 285, 285]
+    title "nengong/download-anything 星数(近 14 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 268 --> 287
+    line [269, 270, 272, 273, 274, 275, 276, 279, 281, 282, 283, 284, 285, 286]
 ```
 
-2026-11-22 264 → 2026-12-21 285（+21）
+2026-11-23 269 → 2026-12-22 286（+17）
 
 
 ---

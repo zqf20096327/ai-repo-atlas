@@ -1,6 +1,6 @@
 # chalie-ai/chalie
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/chalie-ai/chalie) · [官网](https://chalie.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/chalie-ai/chalie) · [官网](https://chalie.ai) · 组织维护
 
 **本地运行的个人 AI 助手：带长期记忆与 Allow/Ask/Deny 规则**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chalie-ai/chalie 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 25（+0）
 
 
 ---

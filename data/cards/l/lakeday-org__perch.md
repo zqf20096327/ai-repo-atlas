@@ -1,6 +1,6 @@
 # lakeday-org/perch
 
-⭐ 307 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lakeday-org/perch) · [官网](https://perchscan.com) · 组织维护
+⭐ 307 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lakeday-org/perch) · [官网](https://perchscan.com) · 组织维护
 
 **面向开发者的语义代码与安全扫描 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lakeday-org/perch 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 304 --> 310
-    line [309, 308, 307, 306, 305, 306, 307, 307]
+    title "lakeday-org/perch 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 304 --> 309
+    line [308, 307, 306, 305, 306, 307, 307]
 ```
 
-2026-11-22 309 → 2026-12-21 307（-2）
+2026-11-23 308 → 2026-12-22 307（-1）
 
 
 ---

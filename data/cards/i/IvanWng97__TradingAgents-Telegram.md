@@ -1,6 +1,6 @@
 # IvanWng97/TradingAgents-Telegram
 
-⭐ 47 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/IvanWng97/TradingAgents-Telegram) · [官网](https://t.me/TheTradingAgents_bot) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/IvanWng97/TradingAgents-Telegram) · [官网](https://t.me/TheTradingAgents_bot) · 个人维护
 
 **在 Telegram 中运行 TradingAgents 多智能体股票分析的 bot**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IvanWng97/TradingAgents-Telegram 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-22 47 → 2026-12-21 47（+0）
+2026-11-23 47 → 2026-12-22 48（+1）
 
 
 ---

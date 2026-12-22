@@ -1,6 +1,6 @@
 # idan-rubin/browserclaw
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/idan-rubin/browserclaw) · 个人维护
 
 **为 AI agent 提供基于文本快照与 ref 定位的浏览器操作库**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 npm 库，将网页转为带编号 ref 的文本快照，�
 ```mermaid
 xychart-beta
     title "idan-rubin/browserclaw 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-18", "2026-12-22"]
     y-axis "stars" 81 --> 84
     line [83, 82, 83, 83]
 ```
 
-2026-11-22 83 → 2026-12-21 83（+0）
+2026-11-23 83 → 2026-12-22 83（+0）
 
 
 ---

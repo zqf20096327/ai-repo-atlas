@@ -1,6 +1,6 @@
 # Robusr/Vulcan
 
-⭐ 26 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 组织维护 · 中文 README
+⭐ 27 · C# · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Robusr/Vulcan) · [官网](https://robusr.github.io/Vulcan/) · 组织维护 · 中文 README
 
 **SolidWorks 用户：一句自然语言生成可编辑参数化特征树**
 
@@ -46,12 +46,12 @@ Vulcan 是一个 SolidWorks AI 插件，将工程语句转换为可在 SolidWork
 ```mermaid
 xychart-beta
     title "Robusr/Vulcan 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-22 25 → 2026-12-21 26（+1）
+2026-11-23 25 → 2026-12-22 27（+2）
 
 
 ---

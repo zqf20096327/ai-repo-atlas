@@ -1,6 +1,6 @@
 # teskor-hub/minimax-h3-skill
 
-⭐ 18 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/teskor-hub/minimax-h3-skill) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/teskor-hub/minimax-h3-skill) · 个人维护
 
 **面向 Claude Code 的 MiniMax H3 视频生成提示词技能与工作流模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "teskor-hub/minimax-h3-skill 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 16 → 2026-12-22 19（+3）
 
 
 ---

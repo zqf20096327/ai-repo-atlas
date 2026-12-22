@@ -1,6 +1,6 @@
 # hyperionaidev/smol-metal
 
-⭐ 39 · Objective-C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hyperionaidev/smol-metal) · 个人维护
+⭐ 39 · Objective-C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hyperionaidev/smol-metal) · 个人维护
 
 **在小内存 Apple Silicon Mac 上运行大 MoE 模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyperionaidev/smol-metal 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-17", "2026-12-22"]
     y-axis "stars" 36 --> 40
     line [37, 38, 39, 39]
 ```
 
-2026-12-10 37 → 2026-12-21 39（+2）
+2026-12-10 37 → 2026-12-22 39（+2）
 
 
 ---

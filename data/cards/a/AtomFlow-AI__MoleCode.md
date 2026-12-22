@@ -1,6 +1,6 @@
 # AtomFlow-AI/MoleCode
 
-⭐ 312 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/AtomFlow-AI/MoleCode) · [官网](https://arxiv.org/pdf/2605.16480) · 组织维护 · 中文 README
+⭐ 314 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/AtomFlow-AI/MoleCode) · [官网](https://arxiv.org/pdf/2605.16480) · 组织维护 · 中文 README
 
 **面向 LLM 的图显式分子表示语言库，让模型直接读写分子结构**
 
@@ -46,12 +46,12 @@ MoleCode 是一种以 Mermaid 图序列化的分子表示格式：原子与化�
 ```mermaid
 xychart-beta
     title "AtomFlow-AI/MoleCode 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 309 --> 313
-    line [311, 310, 311, 312, 311, 312, 312]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 309 --> 315
+    line [311, 310, 311, 312, 311, 312, 314]
 ```
 
-2026-11-22 311 → 2026-12-21 312（+1）
+2026-11-23 311 → 2026-12-22 314（+3）
 
 
 ---

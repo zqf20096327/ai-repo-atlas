@@ -1,6 +1,6 @@
 # kubedoio/rustchat
 
-⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/kubedoio/rustchat) · [官网](https://rustchat.io) · 组织维护
+⭐ 51 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kubedoio/rustchat) · [官网](https://rustchat.io) · 组织维护
 
 **为技术团队提供自托管的实时沟通基础设施（含 AI Agent）**
 
@@ -45,13 +45,13 @@ Rust 后端 + Vue 前端的自托管团队沟通系统，覆盖频道、线程�
 
 ```mermaid
 xychart-beta
-    title "kubedoio/rustchat 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 48, 49, 50, 50]
+    title "kubedoio/rustchat 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 47 --> 52
+    line [49, 48, 49, 50, 51]
 ```
 
-2026-11-22 48 → 2026-12-21 50（+2）
+2026-11-23 49 → 2026-12-22 51（+2）
 
 
 ---

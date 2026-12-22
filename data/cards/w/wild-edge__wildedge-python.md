@@ -1,6 +1,6 @@
 # wild-edge/wildedge-python
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/wild-edge/wildedge-python) · [官网](https://wildedge.dev) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wild-edge/wildedge-python) · [官网](https://wildedge.dev) · 组织维护
 
 **监控本地与远程 ML 推理的 Python 可观测性 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wild-edge/wildedge-python 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

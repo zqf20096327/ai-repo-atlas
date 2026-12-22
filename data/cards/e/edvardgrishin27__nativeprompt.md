@@ -1,6 +1,6 @@
 # edvardgrishin27/nativeprompt
 
-⭐ 135 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/edvardgrishin27/nativeprompt) · [官网](https://pypi.org/project/nativeprompt/) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/edvardgrishin27/nativeprompt) · [官网](https://pypi.org/project/nativeprompt/) · 个人维护
 
 **按各厂商官方规则检查提示词并给出修改建议的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "edvardgrishin27/nativeprompt 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 128 --> 136
-    line [129, 130, 134, 135, 135]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 128 --> 138
+    line [129, 130, 134, 135, 137]
 ```
 
-2026-11-22 129 → 2026-12-21 135（+6）
+2026-11-23 129 → 2026-12-22 137（+8）
 
 
 ---

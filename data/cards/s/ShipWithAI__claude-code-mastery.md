@@ -1,6 +1,6 @@
 # ShipWithAI/claude-code-mastery
 
-⭐ 104 · MDX · MIT · 推送 2026-10-01 · [GitHub](https://github.com/ShipWithAI/claude-code-mastery) · [官网](https://course.shipwithai.io) · 组织维护
+⭐ 105 · MDX · MIT · 推送 2026-10-01 · [GitHub](https://github.com/ShipWithAI/claude-code-mastery) · [官网](https://course.shipwithai.io) · 组织维护
 
 **面向开发者的 Claude Code 系统化免费课程（16 阶段 64 模块）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShipWithAI/claude-code-mastery 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 101 --> 105
-    line [102, 104, 104]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 101 --> 106
+    line [102, 104, 105]
 ```
 
-2026-11-22 102 → 2026-12-21 104（+2）
+2026-11-23 102 → 2026-12-22 105（+3）
 
 
 ---

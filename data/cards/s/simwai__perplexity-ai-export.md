@@ -1,6 +1,6 @@
 # simwai/perplexity-ai-export
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/simwai/perplexity-ai-export) · 个人维护
+⭐ 65 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/simwai/perplexity-ai-export) · 个人维护
 
 **导出 Perplexity 对话历史为 Markdown 并支持语义检索/RAG 问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "simwai/perplexity-ai-export 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 63 --> 66
+    line [64, 65]
 ```
 
-2026-11-22 64 → 2026-12-21 64（+0）
+2026-11-23 64 → 2026-12-22 65（+1）
 
 
 ---

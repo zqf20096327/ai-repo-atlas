@@ -1,6 +1,6 @@
 # Oldcircle/holmes-skill
 
-⭐ 29 · TypeScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/Oldcircle/holmes-skill) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/Oldcircle/holmes-skill) · 个人维护 · 中文 README
 
 **让 agent 像福尔摩斯一样读照片推理的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Oldcircle/holmes-skill 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 22 --> 30
-    line [23, 24, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 22 --> 31
+    line [23, 24, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-11-22 23 → 2026-12-21 29（+6）
+2026-11-23 23 → 2026-12-22 30（+7）
 
 
 ---

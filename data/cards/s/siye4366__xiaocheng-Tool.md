@@ -1,6 +1,6 @@
 # siye4366/xiaocheng-Tool
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/siye4366/xiaocheng-Tool) · 个人维护 · 中文 README
+⭐ 3 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/siye4366/xiaocheng-Tool) · 个人维护 · 中文 README
 
 **面向学生的校园通知整理与 AI 日程 Android 应用**
 
@@ -46,12 +46,12 @@ Android 端校园信息聚合工具：用户粘贴群消息、通知文本或公
 ```mermaid
 xychart-beta
     title "siye4366/xiaocheng-Tool 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 3（+0）
 
 
 ---

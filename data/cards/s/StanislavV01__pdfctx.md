@@ -1,6 +1,6 @@
 # StanislavV01/pdfctx
 
-⭐ 967 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
+⭐ 1,051 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
 
 **供 AI agent 检索 PDF/Word/PPT 文档的本地 MCP 服务器**
 
@@ -45,13 +45,13 @@ pdfctx 将 PDF、Word、PowerPoint、HTML 与 Markdown 文档解析为带页码�
 
 ```mermaid
 xychart-beta
-    title "StanislavV01/pdfctx 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 125 --> 1043
-    line [201, 211, 530, 729, 730, 858, 967]
+    title "StanislavV01/pdfctx 星数(近 8 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 116 --> 1136
+    line [201, 211, 530, 729, 730, 858, 967, 1051]
 ```
 
-2026-12-14 201 → 2026-12-21 967（+766）
+2026-12-14 201 → 2026-12-22 1,051（+850）
 
 
 ---

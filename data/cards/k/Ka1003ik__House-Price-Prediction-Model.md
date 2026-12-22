@@ -1,6 +1,6 @@
 # Ka1003ik/House-Price-Prediction-Model
 
-⭐ 3 · Python · 推送 2026-11-07 · [GitHub](https://github.com/Ka1003ik/House-Price-Prediction-Model) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Scikit-learn 与 Streamlit 的房价回归预测应用**
 

@@ -1,6 +1,6 @@
 # bgts-ai-org/bgts-context-engine
 
-⭐ 181 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/bgts-ai-org/bgts-context-engine) · 组织维护
+⭐ 181 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bgts-ai-org/bgts-context-engine) · 组织维护
 
 **为 AI 编码 agent 提供确定性代码图上下文的检索引擎**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "bgts-ai-org/bgts-context-engine 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 179 --> 182
     line [180, 181, 181]
 ```
 
-2026-11-22 180 → 2026-12-21 181（+1）
+2026-11-23 180 → 2026-12-22 181（+1）
 
 
 ---

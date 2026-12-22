@@ -1,6 +1,6 @@
 # ansuman-shukla/Suki
 
-⭐ 29 · Swift · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ansuman-shukla/Suki) · 个人维护
+⭐ 29 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ansuman-shukla/Suki) · 个人维护
 
 **macOS 全局语音听写工具，自带 API Key，支持多模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ansuman-shukla/Suki 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 28 --> 31
     line [30, 29, 29]
 ```
 
-2026-11-22 30 → 2026-12-21 29（-1）
+2026-11-23 30 → 2026-12-22 29（-1）
 
 
 ---

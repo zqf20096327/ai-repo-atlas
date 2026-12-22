@@ -1,6 +1,6 @@
 # eyalshub/commons-
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/eyalshub/commons-) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 LLM 网关：记录调用、记忆注入、路由模型并统计成本**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

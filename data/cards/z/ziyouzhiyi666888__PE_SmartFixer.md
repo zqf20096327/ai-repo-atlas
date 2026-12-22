@@ -1,6 +1,6 @@
 # ziyouzhiyi666888/PE_SmartFixer
 
-⭐ 11 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ziyouzhiyi666888/PE_SmartFixer) · 个人维护 · 中文 README
+⭐ 12 · Go · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/ziyouzhiyi666888/PE_SmartFixer) · 个人维护 · 中文 README
 
 **给维修技术员的 WinPE AI 视觉蓝屏诊断与离线注册表修复工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ziyouzhiyi666888/PE_SmartFixer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

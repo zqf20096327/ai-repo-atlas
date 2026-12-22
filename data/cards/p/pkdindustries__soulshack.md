@@ -1,6 +1,6 @@
 # pkdindustries/soulshack
 
-⭐ 29 · Go · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/pkdindustries/soulshack) · 个人维护
+⭐ 29 · Go · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/pkdindustries/soulshack) · 个人维护
 
 **给 IRC 频道接入 LLM 多模型聊天与工具的机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pkdindustries/soulshack 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 29（+0）
 
 
 ---

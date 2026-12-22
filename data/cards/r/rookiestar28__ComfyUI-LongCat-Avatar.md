@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-LongCat-Avatar
 
-⭐ 50 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rookiestar28/ComfyUI-LongCat-Avatar) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rookiestar28/ComfyUI-LongCat-Avatar) · 个人维护
 
 **把 LongCat Avatar 音频驱动数字人生成接入 ComfyUI 的自定义节点包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rookiestar28/ComfyUI-LongCat-Avatar 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 42 --> 51
-    line [43, 44, 45, 46, 47, 49, 50, 50]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 42 --> 52
+    line [43, 44, 45, 46, 47, 49, 50, 51]
 ```
 
-2026-11-22 43 → 2026-12-21 50（+7）
+2026-11-23 43 → 2026-12-22 51（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # garyblankenship/awesome-php-ai
 
-⭐ 58 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/garyblankenship/awesome-php-ai) · [官网](https://garyblankenship.github.io/awesome-php-ai/) · 个人维护
+⭐ 59 · HTML · 推送 2026-12-14 · [GitHub](https://github.com/garyblankenship/awesome-php-ai) · [官网](https://garyblankenship.github.io/awesome-php-ai/) · 个人维护
 
 **PHP 开发者的 AI/ML/NLP 库与工具策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "garyblankenship/awesome-php-ai 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 56 --> 59
-    line [58, 57, 58, 58]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 56 --> 60
+    line [58, 57, 58, 59]
 ```
 
-2026-11-22 58 → 2026-12-21 58（+0）
+2026-11-23 58 → 2026-12-22 59（+1）
 
 
 ---

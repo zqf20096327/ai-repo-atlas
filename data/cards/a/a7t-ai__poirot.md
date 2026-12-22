@@ -1,6 +1,6 @@
 # a7t-ai/poirot
 
-⭐ 218 · Swift · MIT · 推送 2026-10-27 · [GitHub](https://github.com/a7t-ai/poirot) · [官网](https://poirot.fyi) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Claude Code 用户提供会话浏览/差异查看/命令重跑的 macOS 原生伴侣应用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

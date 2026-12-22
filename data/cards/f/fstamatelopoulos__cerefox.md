@@ -1,6 +1,6 @@
 # fstamatelopoulos/cerefox
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fstamatelopoulos/cerefox) · [官网](https://cerefox.org/) · 个人维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fstamatelopoulos/cerefox) · [官网](https://cerefox.org/) · 个人维护
 
 **为多个 AI agent 提供可共享读写与检索的持久记忆库**
 
@@ -46,12 +46,12 @@ Cerefox 是一个用户自有的共享知识记忆层，基于 Postgres + pgvect
 ```mermaid
 xychart-beta
     title "fstamatelopoulos/cerefox 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

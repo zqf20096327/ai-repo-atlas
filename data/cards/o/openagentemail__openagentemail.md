@@ -1,6 +1,6 @@
 # openagentemail/openagentemail
 
-⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/openagentemail/openagentemail) · [官网](https://openagent.email) · 个人维护 · 中文 README
+⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openagentemail/openagentemail) · [官网](https://openagent.email) · 个人维护 · 中文 README
 
 **为 AI agent 提供自托管邮件、任务交接与审批的 MCP/REST 基础设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "openagentemail/openagentemail 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 55 --> 63
-    line [56, 57, 58, 59, 61, 62, 62]
+    title "openagentemail/openagentemail 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 56 --> 63
+    line [57, 58, 59, 61, 62, 62]
 ```
 
-2026-11-22 56 → 2026-12-21 62（+6）
+2026-11-23 57 → 2026-12-22 62（+5）
 
 
 ---

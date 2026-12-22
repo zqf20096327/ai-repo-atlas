@@ -1,6 +1,6 @@
 # eigencore/Tlama_124M
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/eigencore/Tlama_124M) · [官网](https://eigencore.org) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-05-16 · [GitHub](https://github.com/eigencore/Tlama_124M) · [官网](https://eigencore.org) · 组织维护
 
 **面向资源受限硬件的 124M 参数 LLaMa 架构小型语言模型**
 
@@ -45,12 +45,12 @@ EigenCore 发布的 124M 参数语言模型，架构基于 LLaMa，训练数据�
 ```mermaid
 xychart-beta
     title "eigencore/Tlama_124M 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

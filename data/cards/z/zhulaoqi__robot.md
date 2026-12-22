@@ -1,6 +1,6 @@
 # zhulaoqi/robot
 
-⭐ 10 · Java · 推送 2025-12-25 · [GitHub](https://github.com/zhulaoqi/robot) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Langchain4j 的 Java 智能对话机器人学习项目**
 

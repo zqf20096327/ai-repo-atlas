@@ -1,6 +1,6 @@
 # Jumbomuffin777/Frontier-UI
 
-⭐ 79 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Jumbomuffin777/Frontier-UI) · [官网](https://openwebui.com/posts/35572bd7-6dc8-42dc-9e54-bebfb9e978cb) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Jumbomuffin777/Frontier-UI) · [官网](https://openwebui.com/posts/35572bd7-6dc8-42dc-9e54-bebfb9e978cb) · 个人维护
 
 **Open WebUI 的生成式 UI 工具：把模型输出的 JSON 渲染为富交互卡片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jumbomuffin777/Frontier-UI 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 73 --> 80
-    line [74, 75, 76, 77, 78, 79, 79]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 73 --> 81
+    line [74, 75, 76, 77, 78, 79, 80]
 ```
 
-2026-11-22 74 → 2026-12-21 79（+5）
+2026-11-23 74 → 2026-12-22 80（+6）
 
 
 ---

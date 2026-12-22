@@ -1,6 +1,6 @@
 # etkecc/baibot
 
-⭐ 258 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/etkecc/baibot) · 组织维护
+⭐ 258 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/etkecc/baibot) · 组织维护
 
 **对接多家 AI 能力的 Matrix 聊天机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "etkecc/baibot 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-14", "2026-12-22"]
     y-axis "stars" 255 --> 259
     line [256, 257, 258, 258]
 ```
 
-2026-11-22 256 → 2026-12-21 258（+2）
+2026-11-23 256 → 2026-12-22 258（+2）
 
 
 ---

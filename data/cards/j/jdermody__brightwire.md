@@ -1,6 +1,6 @@
 # jdermody/brightwire
 
-⭐ 129 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
+⭐ 129 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
 
 **.NET 机器学习库：神经网络/贝叶斯/聚类等多算法，可选 CUDA/MKL 加速**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jdermody/brightwire 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-11-22 129 → 2026-12-21 129（+0）
+2026-11-23 129 → 2026-12-22 129（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kareem-g/swooplet
 
-⭐ 76 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/kareem-g/swooplet) · [官网](https://huggingface.co/kareemgameel/Swooplet-Omni-2B) · 个人维护
+⭐ 78 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/kareem-g/swooplet) · [官网](https://huggingface.co/kareemgameel/Swooplet-Omni-2B) · 个人维护
 
 **本地运行的语音/文字操控电脑的小型 AI 模型与应用**
 
@@ -45,13 +45,13 @@ Swooplet 由一个 2.2B 参数的 Swooplet-Omni 模型和一个桌面应用（Ru
 
 ```mermaid
 xychart-beta
-    title "kareem-g/swooplet 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 82
-    line [15, 68, 72, 76]
+    title "kareem-g/swooplet 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 84
+    line [15, 68, 72, 76, 78]
 ```
 
-2026-12-18 15 → 2026-12-21 76（+61）
+2026-12-18 15 → 2026-12-22 78（+63）
 
 
 ---

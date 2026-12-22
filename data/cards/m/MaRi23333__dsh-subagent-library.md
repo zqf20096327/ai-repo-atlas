@@ -1,6 +1,6 @@
 # MaRi23333/dsh-subagent-library
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MaRi23333/dsh-subagent-library) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/MaRi23333/dsh-subagent-library) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的具名子代理名册插件：按名字派遣角色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MaRi23333/dsh-subagent-library 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-21 10（+0）
+2026-12-20 10 → 2026-12-22 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ollie-shop/discovery
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ollie-shop/discovery) · [官网](https://ollie.shop/discovery-ai) · 组织维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ollie-shop/discovery) · [官网](https://ollie.shop/discovery-ai) · 组织维护
 
 **电商体验发现 agent 工具：分析数据并产出可检验的转化假设**
 
@@ -46,12 +46,12 @@ Rust 编写的 CLI+TUI 工具，将目标网页、分析数据源与 LLM agent �
 ```mermaid
 xychart-beta
     title "ollie-shop/discovery 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-22"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-12-05 18 → 2026-12-21 22（+4）
+2026-12-05 18 → 2026-12-22 22（+4）
 
 
 ---

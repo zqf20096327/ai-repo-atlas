@@ -1,6 +1,6 @@
 # Heek1/pulse
 
-⭐ 3 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Heek1/pulse) · [官网](https://heek1.github.io/pulse/) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Heek1/pulse) · [官网](https://heek1.github.io/pulse/) · 个人维护
 
 **面向 LLM 应用的开源可观测平台：追踪、成本、预算与隐私**
 
@@ -47,12 +47,12 @@ Pulse 是一个自托管的 LLM 应用可观测平台，由 Python/TypeScript SD
 ```mermaid
 xychart-beta
     title "Heek1/pulse 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 3（+0）
 
 
 ---

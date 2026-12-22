@@ -41,6 +41,18 @@
 > L11: **18 paid tools · 18 free alternatives · every category · prices checked 2026-12-11.** Save this list, you will wan
 > L117: ## Install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flxrnc/unsubscribe 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-21 11 → 2026-12-22 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `5ec9d7a0eca3` · [字段定义](../../DATASET.md)*

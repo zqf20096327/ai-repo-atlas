@@ -1,6 +1,6 @@
 # actus7/orca-autocomplete
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/actus7/orca-autocomplete) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/actus7/orca-autocomplete) · 个人维护
 
 **为 Orca IDE 提供内联 AI 代码补全（灰字建议）的插件**
 
@@ -47,12 +47,12 @@ Orca IDE 的插件，在用户输入时以灰色文字显示 AI 生成的代码�
 ```mermaid
 xychart-beta
     title "actus7/orca-autocomplete 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-21"]
+    x-axis ["2026-12-04", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-21 3（+0）
+2026-12-04 3 → 2026-12-22 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Shuijing725/awesome-robot-social-navigation
 
-⭐ 478 · BSD-3-Clause · 推送 2026-08-31 · [GitHub](https://github.com/Shuijing725/awesome-robot-social-navigation) · 个人维护
+⭐ 479 · BSD-3-Clause · 推送 2026-08-31 · [GitHub](https://github.com/Shuijing725/awesome-robot-social-navigation) · 个人维护
 
 **机器人社交导航研究论文策展清单，面向科研人员**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Shuijing725/awesome-robot-social-navigation 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 475 --> 479
-    line [476, 477, 478, 478]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 475 --> 480
+    line [476, 477, 478, 479]
 ```
 
-2026-11-22 476 → 2026-12-21 478（+2）
+2026-11-23 476 → 2026-12-22 479（+3）
 
 
 ---

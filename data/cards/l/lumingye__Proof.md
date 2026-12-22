@@ -1,6 +1,6 @@
 # lumingye/Proof
 
-⭐ 23 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/lumingye/Proof) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/lumingye/Proof) · 个人维护 · 中文 README
 
 **给 AI 角色用的饮酒状态引擎：结算、代谢并向模型投递状态**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lumingye/Proof 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 18 --> 24
-    line [19, 20, 21, 22, 23, 23]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 18 --> 25
+    line [19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-22 19 → 2026-12-21 23（+4）
+2026-11-23 19 → 2026-12-22 24（+5）
 
 
 ---

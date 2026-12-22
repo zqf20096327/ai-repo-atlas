@@ -1,6 +1,6 @@
 # timchosen/freeaitokens
 
-⭐ 3 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/timchosen/freeaitokens) · [官网](https://freeaitokens.co) · 个人维护
+⭐ 4 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/timchosen/freeaitokens) · [官网](https://freeaitokens.co) · 个人维护
 
 **把各家 AI 免费额度汇成一个本地端点，供编程工具调用的路由网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timchosen/freeaitokens 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-09 3 → 2026-12-21 3（+0）
+2026-12-09 3 → 2026-12-22 4（+1）
 
 
 ---

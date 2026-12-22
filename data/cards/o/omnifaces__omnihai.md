@@ -1,6 +1,6 @@
 # omnifaces/omnihai
 
-⭐ 37 · Java · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/omnifaces/omnihai) · [官网](https://omnihai.org) · 组织维护
+⭐ 37 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/omnifaces/omnihai) · [官网](https://omnihai.org) · 组织维护
 
 **Java 开发者的多 AI 供应商统一 API 工具库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "omnifaces/omnihai 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-22 37 → 2026-12-21 37（+0）
+2026-11-23 37 → 2026-12-22 37（+0）
 
 
 ---

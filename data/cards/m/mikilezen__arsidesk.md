@@ -1,6 +1,6 @@
 # mikilezen/arsidesk
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mikilezen/arsidesk) · [官网](https://mikilezen.github.io/arsidesk-web/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mikilezen/arsidesk) · [官网](https://mikilezen.github.io/arsidesk-web/) · 个人维护
 
 **自然语言驱动的 Windows 桌面自动化 AI agent，人人可用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mikilezen/arsidesk 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
     y-axis "stars" 4 --> 20
     line [5, 13, 18, 19, 19]
 ```
 
-2026-12-17 5 → 2026-12-21 19（+14）
+2026-12-17 5 → 2026-12-22 19（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # ratschlab/DeepSpotM
 
-⭐ 73 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/ratschlab/DeepSpotM) · [官网](https://doi.org/10.64898/2026.06.19.26356060 ) · 组织维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ratschlab/DeepSpotM) · [官网](https://doi.org/10.64898/2026.06.19.26356060 ) · 组织维护
 
 **从病理图像预测全转录组虚拟空间基因表达的基础模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratschlab/DeepSpotM 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 64 --> 74
-    line [65, 67, 68, 69, 73, 73]
+    title "ratschlab/DeepSpotM 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 66 --> 75
+    line [67, 68, 69, 73, 74]
 ```
 
-2026-11-22 65 → 2026-12-21 73（+8）
+2026-11-23 67 → 2026-12-22 74（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # STARKTANG108/kindle-token-panel
 
-⭐ 11 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/STARKTANG108/kindle-token-panel) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/STARKTANG108/kindle-token-panel) · 个人维护 · 中文 README
 
 **将闲置 Kindle 改造成 AI Token 用量与 Agent 任务进度墨水屏看板**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "STARKTANG108/kindle-token-panel 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 13（+3）
 
 
 ---

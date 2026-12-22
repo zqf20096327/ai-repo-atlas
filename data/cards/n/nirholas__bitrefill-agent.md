@@ -1,6 +1,6 @@
 # nirholas/bitrefill-agent
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/nirholas/bitrefill-agent) · [官网](https://github.com/nirholas/bitrefill-agent#readme) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nirholas/bitrefill-agent) · [官网](https://github.com/nirholas/bitrefill-agent#readme) · 个人维护
 
 **SperaxOS 上的 Bitrefill 购物助手 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/bitrefill-agent 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-23", "2026-12-21"]
+    x-axis ["2026-10-18", "2026-10-23", "2026-12-22"]
     y-axis "stars" 13 --> 17
     line [14, 16, 16]
 ```
 
-2026-10-18 14 → 2026-12-21 16（+2）
+2026-10-18 14 → 2026-12-22 16（+2）
 
 
 ---

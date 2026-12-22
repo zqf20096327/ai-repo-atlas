@@ -1,6 +1,6 @@
 # AltoRank/altorank
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
+⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AltoRank/altorank) · [官网](https://altorank.co) · 组织维护
 
 **自托管 AI SEO 内容引擎：关键词研究到事实核查文章**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AltoRank/altorank 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
+    title "AltoRank/altorank 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 11 --> 22
-    line [12, 17, 18, 19, 20, 21]
+    line [12, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-12-13 12 → 2026-12-21 21（+9）
+2026-12-13 12 → 2026-12-22 21（+9）
 
 
 ---

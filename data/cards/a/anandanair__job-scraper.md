@@ -1,6 +1,6 @@
 # anandanair/job-scraper
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/anandanair/job-scraper) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管求职工具：抓取职位、AI 改写简历并生成 ATS PDF**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

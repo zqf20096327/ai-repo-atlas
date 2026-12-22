@@ -1,6 +1,6 @@
 # zacharytamas/spindle-runtime
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zacharytamas/spindle-runtime) · [官网](https://spindle.tools) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zacharytamas/spindle-runtime) · [官网](https://spindle.tools) · 个人维护
 
 **在 Node/Bun 上运行 Standard Agent 规范项目的自托管运行时**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 Standard Agent Specification 0.2.0 运行时：从 agents/ 
 ```mermaid
 xychart-beta
     title "zacharytamas/spindle-runtime 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-21 3（+0）
+2026-12-19 3 → 2026-12-22 3（+0）
 
 
 ---

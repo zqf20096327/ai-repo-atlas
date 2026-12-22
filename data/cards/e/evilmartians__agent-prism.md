@@ -1,6 +1,6 @@
 # evilmartians/agent-prism
 
-⭐ 414 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/evilmartians/agent-prism) · [官网](https://storybook.agent-prism.evilmartians.io/?utm_source=github&utm_medium=social) · 组织维护
+⭐ 415 · TypeScript · MIT · 推送 2026-10-08 · [GitHub](https://github.com/evilmartians/agent-prism) · [官网](https://storybook.agent-prism.evilmartians.io/?utm_source=github&utm_medium=social) · 组织维护
 
 **可视化 AI agent 追踪数据的 React 组件库，用于调试**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "evilmartians/agent-prism 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 408 --> 415
-    line [409, 410, 411, 410, 411, 412, 411, 412, 414, 414]
+    title "evilmartians/agent-prism 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 409 --> 416
+    line [410, 411, 410, 411, 412, 411, 412, 414, 415]
 ```
 
-2026-11-22 409 → 2026-12-21 414（+5）
+2026-11-23 410 → 2026-12-22 415（+5）
 
 
 ---

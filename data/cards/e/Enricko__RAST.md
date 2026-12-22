@@ -1,6 +1,6 @@
 # Enricko/RAST
 
-⭐ 109 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
+⭐ 109 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Enricko/RAST) · [官网](https://runrast.com) · 个人维护
 
 **给 Linux 服务器用户的自托管网页桌面：文件/邮件/Docker/终端一体管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Enricko/RAST 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-06", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 65 --> 113
     line [69, 92, 98, 109, 109]
 ```
 
-2026-12-06 69 → 2026-12-21 109（+40）
+2026-12-06 69 → 2026-12-22 109（+40）
 
 
 ---

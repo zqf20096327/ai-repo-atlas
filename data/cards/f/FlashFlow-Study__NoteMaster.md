@@ -1,6 +1,6 @@
 # FlashFlow-Study/NoteMaster
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/FlashFlow-Study/NoteMaster) · [官网](https://notemaster.flashflowstudy.com) · 组织维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/FlashFlow-Study/NoteMaster) · [官网](https://notemaster.flashflowstudy.com) · 组织维护
 
 **学生用 AI 把 PDF/链接/笔记变成带引用答案与学习资料**
 
@@ -46,12 +46,12 @@ NoteMaster 是一个面向学习者的网页应用：用户添加 PDF、链接�
 ```mermaid
 xychart-beta
     title "FlashFlow-Study/NoteMaster 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 10 --> 40
     line [12, 37, 38, 37, 38, 38]
 ```
 
-2026-12-14 12 → 2026-12-21 38（+26）
+2026-12-14 12 → 2026-12-22 38（+26）
 
 
 ---

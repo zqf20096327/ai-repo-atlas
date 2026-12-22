@@ -1,6 +1,6 @@
 # nicolay-r/ARElight
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/nicolay-r/ARElight) · [官网](https://link.springer.com/chapter/10.1007/978-3-031-56069-9_23) · 个人维护
 
 **面向研究者的实体间情感态度抽取与细粒度展示工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nicolay-r/ARElight 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-22 39 → 2026-12-21 39（+0）
+2026-11-23 39 → 2026-12-22 39（+0）
 
 
 ---

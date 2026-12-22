@@ -1,6 +1,6 @@
 # Admire-ljb/VoLN-UAV
 
-⭐ 67 · Python · MIT · 推送 2026-08-04 · [GitHub](https://github.com/Admire-ljb/VoLN-UAV) · 组织维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Admire-ljb/VoLN-UAV) · 组织维护 · 中文 README
 
 **视觉长时程无人机导航的基准与 VoLN-MLLM 智能体官方代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Admire-ljb/VoLN-UAV 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-22"]
     y-axis "stars" 47 --> 68
     line [48, 66, 67, 67]
 ```
 
-2026-11-22 48 → 2026-12-21 67（+19）
+2026-11-23 48 → 2026-12-22 67（+19）
 
 
 ---

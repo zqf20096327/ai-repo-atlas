@@ -1,6 +1,6 @@
 # br3ndonland/dotfiles
 
-⭐ 87 · Shell · MIT · 推送 2026-12-13 · [GitHub](https://github.com/br3ndonland/dotfiles) · 个人维护
+⭐ 87 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/br3ndonland/dotfiles) · 个人维护
 
 **个人 macOS/Linux 开发环境配置文件集与一键初始化脚本**
 
@@ -46,12 +46,12 @@ Brendon Smith 的 dotfiles 仓库：存放应用配置与设置文件，兼容 L
 ```mermaid
 xychart-beta
     title "br3ndonland/dotfiles 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 86 --> 88
     line [87, 87]
 ```
 
-2026-11-22 87 → 2026-12-21 87（+0）
+2026-11-23 87 → 2026-12-22 87（+0）
 
 
 ---

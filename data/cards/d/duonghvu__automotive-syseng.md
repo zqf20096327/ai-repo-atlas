@@ -1,6 +1,6 @@
 # duonghvu/automotive-syseng
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · MIT · 推送 2026-04-21 · [GitHub](https://github.com/duonghvu/automotive-syseng) · 个人维护
 
 **为汽车系统工程师提供需求/安全/合规分析的 AI 技能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duonghvu/automotive-syseng 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-13"]
+    x-axis ["2026-12-04", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-13 10（+0）
+2026-12-04 10 → 2026-12-22 10（+0）
 
 
 ---

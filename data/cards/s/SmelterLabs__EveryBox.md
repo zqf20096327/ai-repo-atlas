@@ -1,6 +1,6 @@
 # SmelterLabs/EveryBox
 
-⭐ 3 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/SmelterLabs/EveryBox) · 组织维护
+⭐ 3 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/SmelterLabs/EveryBox) · 组织维护
 
 **多账号邮箱与日历合一的 Windows 桌面客户端，带本地私有 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SmelterLabs/EveryBox 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-21 3（+0）
+2026-12-10 3 → 2026-12-22 3（+0）
 
 
 ---

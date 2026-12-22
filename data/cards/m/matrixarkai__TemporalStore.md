@@ -1,6 +1,6 @@
 # matrixarkai/TemporalStore
 
-⭐ 213 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
+⭐ 214 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
 
 **为在线特征服务与 LLM 上下文/Agent 记忆提供存储的 Rust 引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "matrixarkai/TemporalStore 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 211 --> 214
-    line [212, 213, 213]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 211 --> 215
+    line [212, 213, 214]
 ```
 
-2026-11-22 212 → 2026-12-21 213（+1）
+2026-11-23 212 → 2026-12-22 214（+2）
 
 
 ---

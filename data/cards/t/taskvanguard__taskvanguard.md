@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "taskvanguard/taskvanguard 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-21"]
+    title "taskvanguard/taskvanguard 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 44 --> 47
-    line [45, 46, 45, 45]
+    line [46, 45, 45]
 ```
 
-2026-11-22 45 → 2026-12-21 45（+0）
+2026-11-23 46 → 2026-12-22 45（-1）
 
 
 ---

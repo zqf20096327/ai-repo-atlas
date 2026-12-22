@@ -46,13 +46,13 @@ TypeScript/Node.js 多智能体编排器，向任意 agent 栈添加协调、护
 
 ```mermaid
 xychart-beta
-    title "Jovancoding/Network-AI 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 89 --> 93
-    line [90, 91, 92, 92]
+    title "Jovancoding/Network-AI 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 90 --> 93
+    line [91, 92, 92]
 ```
 
-2026-11-22 90 → 2026-12-21 92（+2）
+2026-11-23 91 → 2026-12-22 92（+1）
 
 
 ---

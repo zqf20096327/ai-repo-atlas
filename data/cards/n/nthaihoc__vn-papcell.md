@@ -1,6 +1,6 @@
 # nthaihoc/vn-papcell
 
-⭐ 4 · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/nthaihoc/vn-papcell) · [官网](https://www.kaggle.com/datasets/nguyenthaihoc/datasets-iast) · 组织维护
+⭐ 5 · CC-BY-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/nthaihoc/vn-papcell) · [官网](https://www.kaggle.com/datasets/nguyenthaihoc/datasets-iast) · 组织维护
 
 **越南单细胞宫颈细胞学数据集，服务宫颈癌筛查研究**
 
@@ -39,6 +39,18 @@
 
 > L5:  A Large-Scale Vietnamese Single-Cell Cervical Cytology Dataset
 > L18: **VN-PapCell** (initially published on Kaggle as `CC-VN2025`) is an open-source medical imaging dataset of single-c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nthaihoc/vn-papcell 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-21 4 → 2026-12-22 5（+1）
 
 
 ---

@@ -43,13 +43,13 @@ Python 编写的本地模型管理小工具：扫描 HuggingFace、Ollama 与 LM
 
 ```mermaid
 xychart-beta
-    title "ctx-o1/lazyllama 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "ctx-o1/lazyllama 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 17 --> 20
-    line [19, 18]
+    line [19, 18, 18]
 ```
 
-2026-11-22 19 → 2026-12-21 18（-1）
+2026-11-23 19 → 2026-12-22 18（-1）
 
 
 ---

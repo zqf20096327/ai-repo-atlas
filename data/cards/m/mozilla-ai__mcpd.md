@@ -1,6 +1,6 @@
 # mozilla-ai/mcpd
 
-⭐ 201 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mozilla-ai/mcpd) · [官网](https://docs.mozilla.ai/mcpd) · 组织维护
+⭐ 200 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/mozilla-ai/mcpd) · [官网](https://docs.mozilla.ai/mcpd) · 组织维护
 
 **AI Agent 开发者的 MCP 服务器声明式运行守护进程**
 
@@ -46,12 +46,12 @@ mcpd 是一个守护进程，通过 .mcpd.toml 声明式配置管理 MCP 服务�
 ```mermaid
 xychart-beta
     title "mozilla-ai/mcpd 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22"]
     y-axis "stars" 194 --> 202
-    line [195, 196, 197, 198, 200, 201, 201]
+    line [195, 196, 197, 198, 200, 201, 200]
 ```
 
-2026-11-22 195 → 2026-12-21 201（+6）
+2026-11-23 195 → 2026-12-22 200（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # itallstartedwithaidea/ContextOS
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/itallstartedwithaidea/ContextOS) · [官网](https://itallstartedwithaidea.com/work/contextos/) · 个人维护
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/itallstartedwithaidea/ContextOS) · [官网](https://itallstartedwithaidea.com/work/contextos/) · 个人维护
 
 **为 AI agent 提供记忆/路由/规划能力的统一 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/ContextOS 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

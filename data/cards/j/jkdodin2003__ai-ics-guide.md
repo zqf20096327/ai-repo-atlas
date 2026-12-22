@@ -1,6 +1,6 @@
 # jkdodin2003/ai-ics-guide
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
 
 **给 PLC/HMI/EPLAN 工程师的 AI 工具选型与部署提示词引导工具**
 
@@ -40,6 +40,18 @@
 > L7: 面向 PLC / HMI / EPLAN 工程师的桌面小工具。它**不修改系统配置、不在后台跑任何脚本**，只做一件事：
 > L8: 带你走完「选工具 → 勾选开源仓库 → 自动拼装大白话提示词 → 一键复制给 Agent 回车 → 打卡推进」的完整闭环。
 > L27: |S2 工控开源弹药库|通用必装 2 个 Skill + 作者开源 5 个 + 社区精选 10 个，按领域 / 来源筛选、品牌搜索；右侧实时拼装「一键部署提示词」|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jkdodin2003/ai-ics-guide 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-21 7 → 2026-12-22 9（+2）
 
 
 ---

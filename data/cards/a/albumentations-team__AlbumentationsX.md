@@ -1,6 +1,6 @@
 # albumentations-team/AlbumentationsX
 
-⭐ 613 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/albumentations-team/AlbumentationsX) · [官网](https://albumentations.ai/pricing) · 组织维护
+⭐ 613 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/albumentations-team/AlbumentationsX) · [官网](https://albumentations.ai/pricing) · 组织维护
 
 **给计算机视觉开发者用的图像数据增强 Python 库**
 
@@ -44,13 +44,13 @@ Python 图像增强库，从已有数据生成新训练样本，覆盖像素级�
 
 ```mermaid
 xychart-beta
-    title "albumentations-team/AlbumentationsX 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 595 --> 614
-    line [596, 597, 601, 604, 605, 607, 606, 608, 609, 610, 612, 611, 612, 613, 613]
+    title "albumentations-team/AlbumentationsX 星数(近 14 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 596 --> 614
+    line [597, 601, 604, 605, 607, 606, 608, 609, 610, 612, 611, 612, 613, 613]
 ```
 
-2026-11-22 596 → 2026-12-21 613（+17）
+2026-11-23 597 → 2026-12-22 613（+16）
 
 
 ---

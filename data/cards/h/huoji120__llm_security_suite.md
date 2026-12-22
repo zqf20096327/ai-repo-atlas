@@ -1,6 +1,6 @@
 # huoji120/llm_security_suite
 
-⭐ 119 · Go · 推送 2026-12-20 · [GitHub](https://github.com/huoji120/llm_security_suite) · 个人维护 · 中文 README
+⭐ 120 · Go · 推送 2026-12-20 · [GitHub](https://github.com/huoji120/llm_security_suite) · 个人维护 · 中文 README
 
 **给安全团队的 LLM 辅助代码审计与内网评估套件**
 
@@ -39,6 +39,18 @@
 
 > L3: LLM Security Suite 是一套由大模型辅助的代码审计和内网安全评估工具。你可以在 **Review Desk** 网页工作台里分派任务、跟踪多个 Agent 的工作，查看每条风险的证据，并决定如何处置。
 > L89: 2. **模型服务**：填写 API 地址和密钥，选择模型及接口，确认模型支持原生工具调用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huoji120/llm_security_suite 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 118 --> 121
+    line [119, 120]
+```
+
+2026-12-21 119 → 2026-12-22 120（+1）
 
 
 ---

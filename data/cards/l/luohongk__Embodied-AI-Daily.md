@@ -1,6 +1,6 @@
 # luohongk/Embodied-AI-Daily
 
-⭐ 528 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
+⭐ 528 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
 **具身 AI 研究者的每日 arXiv 论文聚合清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "luohongk/Embodied-AI-Daily 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 509 --> 529
     line [510, 512, 513, 516, 518, 519, 520, 522, 525, 528, 528]
 ```
 
-2026-11-22 510 → 2026-12-21 528（+18）
+2026-11-23 510 → 2026-12-22 528（+18）
 
 
 ---

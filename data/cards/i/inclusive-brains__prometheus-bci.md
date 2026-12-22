@@ -1,6 +1,6 @@
 # inclusive-brains/prometheus-bci
 
-⭐ 15 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/inclusive-brains/prometheus-bci) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/inclusive-brains/prometheus-bci) · 组织维护
 
 **面向辅助神经科技的多模态 BCI 平台：EEG/PPG/ECG/摄像数据实时采集分析**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "inclusive-brains/prometheus-bci 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "inclusive-brains/prometheus-bci 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 15（+1）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

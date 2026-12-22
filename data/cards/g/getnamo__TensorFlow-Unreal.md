@@ -1,6 +1,6 @@
 # getnamo/TensorFlow-Unreal
 
-⭐ 1,221 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/getnamo/TensorFlow-Unreal) · 个人维护
+⭐ 1,220 · C++ · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/getnamo/TensorFlow-Unreal) · 个人维护
 
 **让 Unreal Engine 开发者从蓝图/C++ 运行和训练 TensorFlow/Keras 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "getnamo/TensorFlow-Unreal 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 1219 --> 1225
-    line [1224, 1223, 1221, 1220, 1221, 1221]
+    title "getnamo/TensorFlow-Unreal 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 1219 --> 1224
+    line [1223, 1221, 1220, 1221, 1220]
 ```
 
-2026-11-22 1,224 → 2026-12-21 1,221（-3）
+2026-11-23 1,223 → 2026-12-22 1,220（-3）
 
 
 ---

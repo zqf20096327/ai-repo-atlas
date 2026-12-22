@@ -1,6 +1,6 @@
 # yolilin642-byte/screen-handoff
 
-⭐ 22 · JavaScript · LGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/yolilin642-byte/screen-handoff) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · LGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/yolilin642-byte/screen-handoff) · 个人维护 · 中文 README
 
 **自托管方案：让 AI 操作你的电脑，手机实时旁观并随时接手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yolilin642-byte/screen-handoff 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    title "yolilin642-byte/screen-handoff 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-22 19 → 2026-12-21 22（+3）
+2026-11-23 20 → 2026-12-22 23（+3）
 
 
 ---

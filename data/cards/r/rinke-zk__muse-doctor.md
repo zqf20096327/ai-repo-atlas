@@ -1,6 +1,6 @@
 # rinke-zk/muse-doctor
 
-⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rinke-zk/muse-doctor) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rinke-zk/muse-doctor) · 个人维护 · 中文 README
 
 **为 AI agent 工作区做安全与结构体检的扫描工具**
 
@@ -40,6 +40,18 @@
 > L14: **muse-doctor** scans it all in one command and gives you a graded fix list —
 > L44: |🔐 **Security 安全**|Leaked secrets (API keys, GitHub tokens, AWS keys, private keys — always masked in reports), dan
 > L68: - `--json` — machine-readable report for CI / 机器可读报告，适合 CI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rinke-zk/muse-doctor 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-21 5 → 2026-12-22 10（+5）
 
 
 ---

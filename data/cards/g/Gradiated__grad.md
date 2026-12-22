@@ -1,10 +1,10 @@
 # Gradiated/grad
 
-⭐ 1,531 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
+⭐ 1,571 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gradiated/grad) · [官网](https://gradiated.com/docs/training) · 组织维护
 
-**开发者的开源后训练栈：训练、评估、部署任务专用小模型**
+**面向开发者的开源后训练工具链：训练、评估并部署任务专用小模型**
 
-`grad` 提供面向任务小模型（100M-27B）的后训练工具链：CLI 管理训练任务，Recipes（SFT/Router/DecisionModel/DPO/GRPO 等）将生产数据转为模型，另提供 Python/TypeScript/Go/Rust 四种 SDK。数据可从 jsonl/parquet、Hugging Face 或 Langfuse、LangSmith、Braintrust、PostHog 等导入。运行方式包括本地（`grad local`）、Kubernetes 自托管（需 Postgres+S3）或使用 Gradiated 云。产物为 LoRA 适配器，可导出 merged_hf/gguf/ollama 格式或用 vLLM/SGLang 自行服务。当前处于 Beta，API 可能变动。
+grad 是一个开源后训练（post-training）工具链：通过 CLI 管理训练任务，将生产 trace 数据（Langfuse/LangSmith/Braintrust/PostHog）与 JSONL/Parquet/Hugging Face 数据集转换为 LoRA 微调模型（100M-27B），提供 SFT、Router、Decision 等预设 recipe 及 GRPO/DAPO 等 Trainer API 训练方法。可在本地（CPU/MPS/CUDA/ROCm）、Kubernetes 自托管或 Gradiated 云端运行；提供 Python/TypeScript/Go/Rust SDK，导出格式含 merged_hf、peft_dir、gguf、ollama，支持自建推理服务。当前为 Beta，API 可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CLI + Recipes 覆盖路由、决策模型、SFT 微调与多种 RL 方法（GRPO/DAPO/Dr. GRPO/GKD/SDFT）
-- Trainer API 支持自定义训练循环，训练循环本地运行、权重更新在云端 GPU
-- 导出 LoRA 适配器或 merged_hf/gguf/ollama 格式，支持 --push-to 发布到 Hugging Face
-- 本地队列与仪表盘：grad-server + 私有 Valkey，自动下载 PostgreSQL 17，无需 Docker/Node.js
+- 本地/Self-host/云三种运行方式，Rust CLI 无需 Docker、Node.js 或服务端即可直接运行
+- SFT/Router/DecisionModel 等预设 recipe，Trainer API 支持 GRPO/DAPO/Dr. GRPO/GKD/SDFT
+- 训练产物导出为 merged_hf/peft_dir/gguf/ollama 多种格式，可经 vLLM/SGLang 自行服务
+- Python/TypeScript/Go/Rust 四种 SDK，支持在 CI 中自动化训练
 
 ## 适用场景
 
-- 把生产 trace 训练成模型路由或安全分类器
-- 从 Hugging Face 数据集训练任务专用小模型并下载 LoRA 到自有 GPU 服务
-- 用 Trainer API/SDK 在 CI 中自动化训练流程
-- 在本地（CPU/MPS/CUDA/ROCm）跑完整训练与导出流程
+- 把生产环境的调用 trace 转成低成本的任务专用小模型
+- 训练模型路由器，在质量达标前提下选择更便宜模型
+- 在本地 GPU 上做 LoRA/QLoRA 微调并导出适配器权重
+- 用 SDK 在 CI 流水线中编排训练与评估任务
 
 ## 场景标签
 
@@ -38,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L23: `grad` is an open-source post-training stack for building task-specific models.
-> L27: `grad` makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and
-> L29: You can run it locally (`grad local`), self-host on Kubernetes, or use Gradiated. You keep your data and own your m
+> L24: `grad` is an open-source post-training stack for building task-specific models.
+> L28: `grad` makes training and deploying these models easy. It does that by providing a CLI to manage training jobs, and
+> L30: You can run it locally (`grad local`), self-host on Kubernetes, or use Gradiated. You keep your data and own your m
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Gradiated/grad 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 1683
-    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531]
+    title "Gradiated/grad 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 1727
+    line [8, 9, 829, 1128, 1394, 1480, 1509, 1531, 1571]
 ```
 
-2026-12-10 8 → 2026-12-21 1,531（+1,523）
+2026-12-10 8 → 2026-12-22 1,571（+1,563）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f51108a3bb06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `d4ac80a5ca90` · [字段定义](../../DATASET.md)*

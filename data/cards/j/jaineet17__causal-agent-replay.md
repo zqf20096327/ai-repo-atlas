@@ -1,6 +1,6 @@
 # jaineet17/causal-agent-replay
 
-⭐ 18 · Python · 推送 2026-07-09 · [GitHub](https://github.com/jaineet17/causal-agent-replay) · 个人维护
+⭐ 19 · Python · 推送 2026-07-09 · [GitHub](https://github.com/jaineet17/causal-agent-replay) · 个人维护
 
 **LLM agent 轨迹的反事实重放与因果归因调试库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaineet17/causal-agent-replay 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 16 → 2026-12-22 19（+3）
 
 
 ---

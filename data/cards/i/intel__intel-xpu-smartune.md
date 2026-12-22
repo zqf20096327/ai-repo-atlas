@@ -1,6 +1,6 @@
 # intel/intel-xpu-smartune
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/intel/intel-xpu-smartune) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/intel-xpu-smartune) · 组织维护
 
 **AI NAS 平台资源治理与调优工具：监控压力、限流应用、基准测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intel/intel-xpu-smartune 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

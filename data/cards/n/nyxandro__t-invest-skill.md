@@ -1,6 +1,6 @@
 # nyxandro/t-invest-skill
 
-⭐ 50 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/nyxandro/t-invest-skill) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/nyxandro/t-invest-skill) · 个人维护
 
 **让 AI 代理经 T-Invest API 查询与操作券商账户的技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nyxandro/t-invest-skill 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-22 49 → 2026-12-21 50（+1）
+2026-11-23 49 → 2026-12-22 51（+2）
 
 
 ---

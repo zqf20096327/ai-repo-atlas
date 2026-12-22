@@ -1,6 +1,6 @@
 # jmrenouard/MicroLLM
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jmrenouard/MicroLLM) · [官网](https://microllm.lightpath.fr) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/jmrenouard/MicroLLM) · [官网](https://microllm.lightpath.fr) · 个人维护
 
 **为 AI Agent 提供本地 CPU 低延迟校准决策引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jmrenouard/MicroLLM 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-22"]
     y-axis "stars" 7 --> 14
     line [8, 9, 10, 11, 12, 13, 13]
 ```
 
-2026-11-22 8 → 2026-12-21 13（+5）
+2026-11-23 8 → 2026-12-22 13（+5）
 
 
 ---

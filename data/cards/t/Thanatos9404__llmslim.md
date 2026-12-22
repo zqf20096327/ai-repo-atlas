@@ -1,6 +1,6 @@
 # Thanatos9404/llmslim
 
-⭐ 27 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
 
 **给 AI 代理提供免 LLM 调用长期记忆与上下文压缩的 MCP 服务器/库**
 
@@ -47,12 +47,12 @@ LLMSlim 逐字存储用户与代理消息到 SQLite/Postgres/MongoDB，检索时
 ```mermaid
 xychart-beta
     title "Thanatos9404/llmslim 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-22"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-11-22 27 → 2026-12-21 27（+0）
+2026-11-23 27 → 2026-12-22 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ATASTECH/pitroom
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ATASTECH/pitroom) · [官网](https://www.npmjs.com/package/pitroom) · 组织维护
 
 **为贵价编码 agent 配免费工人的任务分发 CLI**
 
@@ -46,12 +46,12 @@ Pitroom 是一个 TypeScript CLI，把编码 agent 的读取、修复、测试�
 ```mermaid
 xychart-beta
     title "ATASTECH/pitroom 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-22 53 → 2026-12-21 54（+1）
+2026-11-23 53 → 2026-12-22 54（+1）
 
 
 ---

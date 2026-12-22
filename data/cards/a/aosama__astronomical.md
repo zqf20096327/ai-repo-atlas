@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **给 Apple Silicon Mac 用户的本地 AI 工作室：按内存上限运行大模型**
 
@@ -34,7 +34,7 @@
 
 ## 场景标签
 
- · 领域:本地 LLM 桌面应用/推理
+`编码 Agent` `语音识别` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aosama/astronomical 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 27 --> 34
     line [28, 29, 31, 32, 33, 33]
 ```
 
-2026-11-22 28 → 2026-12-21 33（+5）
+2026-11-23 28 → 2026-12-22 33（+5）
 
 
 ---

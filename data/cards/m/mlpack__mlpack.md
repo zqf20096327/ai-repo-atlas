@@ -1,10 +1,10 @@
 # mlpack/mlpack
 
-⭐ 5,748 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/mlpack/mlpack) · [官网](https://www.mlpack.org/) · 组织维护
+⭐ 5,748 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/mlpack/mlpack) · [官网](https://www.mlpack.org/) · 组织维护
 
-**C++ 机器学习库：面向研究与生产部署的多语言绑定 ML 工具集**
+**给 C++ 机器学习开发者的 header-only 多语言绑定 ML 库**
 
-header-only 的 C++ 机器学习库，定位为机器学习领域的 LAPACK 类基础库，实现多种机器学习方法（如回归、最近邻搜索、神经网络等）。除 C++ 接口外提供命令行程序及 Python、Julia、Go、R 绑定，可用于生产部署与交互式原型（C++ notebook）。依赖 C++17 编译器及 Armadillo、ensmallen、cereal 库；编译安装（make install），自带 STB/httplib/dr_libs 头文件库支持图像与音频加载。由 NumFOCUS 赞助，采用开放治理模型，附 JOSS 论文供引用。
+header-only 的 C++ 机器学习库，定位为机器学习领域的 LAPACK 式通用工具集，实现多种机器学习方法与函数，并附带命令行程序及 Python、Julia、Go、R 语言绑定。使用方式为安装头文件后 `#include <mlpack.hpp>` 并链接 Armadillo 编译。依赖 C++17 编译器、Armadillo、ensmallen 与 cereal；文档提供缩短模板编译时间的策略（按需包含头文件、extern template、预编译头等）。项目由 NumFOCUS 财政赞助，附 JOSS 论文引用要求。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ header-only 的 C++ 机器学习库，定位为机器学习领域的 LAPACK 类�
 
 ## 能力要点
 
-- header-only C++ 实现，适合部署与生产环境
-- 提供 Python/Julia/Go/R 绑定与命令行程序
-- 依赖 Armadillo/ensmallen/cereal，C++17 编译
-- JOSS 2023 论文（doi:10.21105/joss.05026）
+- header-only C++17 库，安装后仅靠包含头文件即可使用
+- 提供 CLI 程序及 Python/Julia/Go/R 绑定
+- 支持神经网络序列化（需显式定义 MLPACK_ENABLE_ANN_SERIALIZATION）
+- 由 NumFOCUS 财政赞助，采用开放治理模式
 
 ## 适用场景
 
-- 在 C++ 项目中直接集成各类机器学习算法
-- 通过 Python/Julia/Go/R 绑定使用 mlpack
-- 研究与教学中引用并复现机器学习方法
+- 在 C++ 生产环境中部署机器学习方法
+- 为 Python/R/Julia/Go 程序接入 C++ 实现的机器学习算法
+- 研究原型阶段的交互式 C++ notebook 实验
 
 ## 场景标签
 
- · 领域:机器学习/科学计算
+ · 领域:机器学习基础库/科学计算
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@ header-only 的 C++ 机器学习库，定位为机器学习领域的 LAPACK 类�
 
 ```mermaid
 xychart-beta
-    title "mlpack/mlpack 星数(近 15 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
+    title "mlpack/mlpack 星数(近 16 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5728 --> 5749
-    line [5729, 5731, 5732, 5733, 5735, 5736, 5738, 5739, 5741, 5740, 5741, 5744, 5746, 5747, 5748]
+    line [5729, 5731, 5732, 5733, 5735, 5736, 5738, 5739, 5741, 5740, 5741, 5744, 5746, 5747, 5748, 5748]
 ```
 
-2026-11-22 5,729 → 2026-12-21 5,748（+19）
+2026-11-23 5,729 → 2026-12-22 5,748（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `06b24869f58f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c1e0ad181051` · [字段定义](../../DATASET.md)*

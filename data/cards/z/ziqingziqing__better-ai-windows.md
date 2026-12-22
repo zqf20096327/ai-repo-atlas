@@ -1,6 +1,6 @@
 # ziqingziqing/better-ai-windows
 
-⭐ 31 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ziqingziqing/better-ai-windows) · 个人维护 · 中文 README
+⭐ 35 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ziqingziqing/better-ai-windows) · 个人维护 · 中文 README
 
 **把 Windows 10/11 一次对话升级为适配 AI Coding Agent 的工作站**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ziqingziqing/better-ai-windows 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 23 --> 32
-    line [24, 31]
+    title "ziqingziqing/better-ai-windows 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 23 --> 36
+    line [24, 31, 35]
 ```
 
-2026-12-20 24 → 2026-12-21 31（+7）
+2026-12-20 24 → 2026-12-22 35（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-PJiT
 
-⭐ 4 · Python · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-PJiT) · [官网](https://huggingface.co/PedroMarinhoDev/P-JiT-21K-ComfyUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 ComfyUI 中原生运行 Linum P-JiT 21K 像素空间文生图模型**
 
@@ -11,7 +11,7 @@ ComfyUI 自定义节点包，将 Linum 的 P-JiT 21K（2B 参数、无 VAE、直
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

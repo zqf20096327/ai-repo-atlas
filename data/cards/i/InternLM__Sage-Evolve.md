@@ -1,6 +1,6 @@
 # InternLM/Sage-Evolve
 
-⭐ 44 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
+⭐ 45 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/InternLM/Sage-Evolve) · [官网](https://sage-evolve.github.io/) · 组织维护 · 中文 README
 
 **面向模型训练者的自动后训练自进化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/Sage-Evolve 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 7 --> 47
-    line [10, 19, 24, 29, 31, 33, 35, 42, 44, 44]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 7 --> 48
+    line [10, 19, 24, 29, 31, 33, 35, 42, 44, 45]
 ```
 
-2026-12-04 10 → 2026-12-21 44（+34）
+2026-12-04 10 → 2026-12-22 45（+35）
 
 
 ---

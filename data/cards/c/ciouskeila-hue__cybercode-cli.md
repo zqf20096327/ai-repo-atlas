@@ -1,6 +1,6 @@
 # ciouskeila-hue/cybercode-cli
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/ciouskeila-hue/cybercode-cli) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ciouskeila-hue/cybercode-cli) · 个人维护 · 中文 README
 
 **本地运行的浏览器 AI Agent，通过 32+ 模型执行文件、代码与多媒体任务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ciouskeila-hue/cybercode-cli 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-13", "2026-12-22"]
     y-axis "stars" 44 --> 47
     line [46, 45, 46, 46]
 ```
 
-2026-11-22 46 → 2026-12-21 46（+0）
+2026-11-23 46 → 2026-12-22 46（+0）
 
 
 ---

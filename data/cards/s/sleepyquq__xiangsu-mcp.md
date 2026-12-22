@@ -1,6 +1,6 @@
 # sleepyquq/xiangsu-mcp
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sleepyquq/xiangsu-mcp) · 个人维护 · 中文 README
+⭐ 34 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sleepyquq/xiangsu-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 操作抖音像塑编辑器的社区服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sleepyquq/xiangsu-mcp 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 27 --> 34
-    line [28, 29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 27 --> 35
+    line [28, 29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-22 28 → 2026-12-21 33（+5）
+2026-11-23 28 → 2026-12-22 34（+6）
 
 
 ---

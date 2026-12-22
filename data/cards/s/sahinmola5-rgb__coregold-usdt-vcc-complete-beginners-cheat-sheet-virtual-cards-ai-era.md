@@ -1,6 +1,6 @@
 # sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era
 
-⭐ 27 · 推送 2026-12-16 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 36 · 推送 2026-12-16 · [GitHub](https://github.com/sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 CoreGold 虚拟卡使用教程（USDT 充值开卡）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 19 --> 28
-    line [20, 27, 27]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 19 --> 37
+    line [20, 27, 36]
 ```
 
-2026-12-18 20 → 2026-12-21 27（+7）
+2026-12-18 20 → 2026-12-22 36（+16）
 
 
 ---

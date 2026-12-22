@@ -1,6 +1,6 @@
 # nodo-labs-uk/awesome-socratic-tutor
 
-⭐ 6 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/nodo-labs-uk/awesome-socratic-tutor) · 个人维护
+⭐ 7 · CC0-1.0 · 推送 2026-11-13 · [GitHub](https://github.com/nodo-labs-uk/awesome-socratic-tutor) · 个人维护
 
 **苏格拉底式教学资源清单：方法、研究、提示词与 tutor 应用**
 
@@ -45,13 +45,13 @@ Awesome 清单，收录苏格拉底式辅导相关资源：方法源头（柏拉
 
 ```mermaid
 xychart-beta
-    title "nodo-labs-uk/awesome-socratic-tutor 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "nodo-labs-uk/awesome-socratic-tutor 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-12-18 4 → 2026-12-21 6（+2）
+2026-12-18 4 → 2026-12-22 7（+3）
 
 
 ---

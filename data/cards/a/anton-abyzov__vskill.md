@@ -1,6 +1,6 @@
 # anton-abyzov/vskill
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
 
 **给 AI agent 平台安装技能的 CLI 包管理器，安装前先安全扫描**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "anton-abyzov/vskill 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22"]
     y-axis "stars" 46 --> 50
     line [47, 48, 47, 48, 49, 49]
 ```
 
-2026-11-22 47 → 2026-12-21 49（+2）
+2026-11-23 47 → 2026-12-22 49（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # umacloud/umadev
 
-⭐ 267 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/umacloud/umadev) · [官网](https://studio.umayun.com) · 个人维护 · 中文 README
+⭐ 266 · Rust · MIT · 推送 2026-12-09 · [GitHub](https://github.com/umacloud/umadev) · [官网](https://studio.umayun.com) · 个人维护 · 中文 README
 
 **已停止更新的项目存档页，指向新项目地址**
 
@@ -40,12 +40,12 @@ README 仅含项目名与一条停止更新声明，说明该项目已停止维�
 ```mermaid
 xychart-beta
     title "umacloud/umadev 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-22"]
     y-axis "stars" 264 --> 268
-    line [267, 266, 265, 266, 267, 267]
+    line [267, 266, 265, 266, 267, 266]
 ```
 
-2026-11-22 267 → 2026-12-21 267（+0）
+2026-11-23 267 → 2026-12-22 266（-1）
 
 
 ---

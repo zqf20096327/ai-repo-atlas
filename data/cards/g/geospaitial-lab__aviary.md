@@ -1,6 +1,6 @@
 # geospaitial-lab/aviary
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/geospaitial-lab/aviary) · [官网](https://geospaitial-lab.github.io/aviary) · 组织维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/geospaitial-lab/aviary) · [官网](https://geospaitial-lab.github.io/aviary) · 组织维护
 
 **地理空间数据的 ML 推理模块化框架，少样板跑 AI 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geospaitial-lab/aviary 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 18（+0）
 
 
 ---

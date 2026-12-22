@@ -1,6 +1,6 @@
 # Bytgon/bytgon
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Bytgon/bytgon) · [官网](bytgon.com) · 组织维护 · 中文 README
+⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Bytgon/bytgon) · [官网](bytgon.com) · 组织维护 · 中文 README
 
 **自托管开源个人 AI agent：对话并在本机执行任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Bytgon/bytgon 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-22"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-14 4 → 2026-12-21 5（+1）
+2026-12-14 4 → 2026-12-22 5（+1）
 
 
 ---

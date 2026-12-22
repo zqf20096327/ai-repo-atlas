@@ -1,6 +1,6 @@
 # PerryLink/dsh-defend
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 提供提示注入/越狱/密钥泄露的检测防护插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-defend 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21"]
+    title "PerryLink/dsh-defend 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22"]
     y-axis "stars" 29 --> 36
-    line [30, 31, 32, 33, 34, 35]
+    line [30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-22 30 → 2026-12-21 35（+5）
+2026-11-23 30 → 2026-12-22 35（+5）
 
 
 ---

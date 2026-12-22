@@ -1,6 +1,6 @@
 # Neruvik/Neruvik-IDE
 
-⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Neruvik/Neruvik-IDE) · [官网](https://neruvik.github.io/Neruvik-IDE/) · 个人维护
 
 **开发者用的 Rust 原生桌面 IDE，集成编辑器、Git、数据库与 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Neruvik/Neruvik-IDE 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-21 3（+0）
+2026-12-13 3 → 2026-12-22 3（+0）
 
 
 ---

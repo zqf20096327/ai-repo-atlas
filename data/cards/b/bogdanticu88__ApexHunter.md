@@ -1,6 +1,6 @@
 # bogdanticu88/ApexHunter
 
-⭐ 12 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/bogdanticu88/ApexHunter) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/bogdanticu88/ApexHunter) · 个人维护
 
 **为 SOC/DFIR 分析师执行 YAML 威胁狩猎剧本的本地 LLM 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bogdanticu88/ApexHunter 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

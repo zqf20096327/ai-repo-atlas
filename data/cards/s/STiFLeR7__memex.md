@@ -1,6 +1,6 @@
 # STiFLeR7/memex
 
-⭐ 12 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/STiFLeR7/memex) · [官网](https://memex.stifler.in) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/STiFLeR7/memex) · [官网](https://memex.stifler.in) · 个人维护
 
 **为编码 Agent 维护代码库工程上下文的 MCP 服务器与钩子服务**
 
@@ -46,12 +46,12 @@ memex 以守护进程、钩子服务和 MCP 服务器形态，把仓库的提交
 ```mermaid
 xychart-beta
     title "STiFLeR7/memex 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

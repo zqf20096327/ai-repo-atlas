@@ -1,6 +1,6 @@
 # Zoe4370/TransInterp
 
-⭐ 21 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zoe4370/TransInterp) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zoe4370/TransInterp) · 个人维护
 
 **给机制可解释性研究者：可验证可复现的激活修补实验工具**
 
@@ -45,13 +45,13 @@ Python 库与 CLI，用于运行因果可解释性实验：提供四种诊断 re
 
 ```mermaid
 xychart-beta
-    title "Zoe4370/TransInterp 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 12 --> 22
-    line [13, 16, 20, 21]
+    title "Zoe4370/TransInterp 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 12 --> 23
+    line [13, 16, 20, 21, 22]
 ```
 
-2026-12-18 13 → 2026-12-21 21（+8）
+2026-12-18 13 → 2026-12-22 22（+9）
 
 
 ---

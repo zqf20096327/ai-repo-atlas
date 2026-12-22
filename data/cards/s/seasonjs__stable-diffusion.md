@@ -44,13 +44,13 @@ sd.go 是 stable-diffusion.cpp（基于 ggml）的纯 Go（无 cgo）封装库�
 
 ```mermaid
 xychart-beta
-    title "seasonjs/stable-diffusion 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 71 --> 74
-    line [73, 72, 72]
+    title "seasonjs/stable-diffusion 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
 ```
 
-2026-11-22 73 → 2026-12-21 72（-1）
+2026-11-23 72 → 2026-12-22 72（+0）
 
 
 ---

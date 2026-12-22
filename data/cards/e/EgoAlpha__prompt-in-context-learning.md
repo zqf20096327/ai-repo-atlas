@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,259 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,259 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者的上下文学习与提示工程论文资源清单**
+**面向学习者的上下文学习与提示工程论文资源清单**
 
-EgoAlpha Lab 维护的 awesome 类资源清单，每日更新，内容分为五部分：In-Context Learning、Prompt Engineering、Agent 与 Foundation Models 相关论文，可实验提示词的 LLM Playground，提示技巧汇总，可应用于工作与日常的 ChatGPT 提示示例，以及基于 LangChain 的大模型快速上手指南。主体为按 Survey、Prompt Design、Chain of Thought、RAG、Evaluation、Agent、Multimodal Prompt 等类别组织的论文列表，条目附 arXiv/PDF 链接，另含 AI Spotlight 热门研究板块。
+EgoAlpha Lab 维护的 Awesome 清单，每日更新。收录 In-Context Learning、Prompt Engineering、Agent、Foundation Models 相关论文，按 Survey、Chain of Thought、Retrieval Augmented Generation、Evaluation & Reliability、Multimodal Prompt 等类别组织，每条附 arXiv 链接。另含 Playground（可试验提示的 LLM）、ChatGPT 提示示例与基于 LangChain 的 LLM 入门指南板块。以论文索引为主体，不含可安装运行的代码。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@ EgoAlpha Lab 维护的 awesome 类资源清单，每日更新，内容分为五�
 
 ## 能力要点
 
-- 按 Survey/Prompt Design/Chain of Thought/RAG/Agent 等类别组织的论文列表
-- 每日更新的 AI Spotlight 热门研究板块
-- ChatGPT 提示示例与基于 LangChain 的 LLM 使用指南
+- 按 CoT、RAG、评测、多模态提示等类别组织的论文索引，附 arXiv 链接
+- AI Spotlight 板块按日期列出趋势研究论文
+- 含 ChatGPT 提示示例与 LangChain 入门指南板块
 
 ## 适用场景
 
-- 查找上下文学习与提示工程方向的最新论文
-- 为提示词实验寻找可用的 LLM Playground
-- 入门时按 LangChain 指南快速上手大模型
+- 查找 in-context learning 与 prompt engineering 方向的论文
+- 了解 LLM 评测、多模态提示等子领域的最新进展
+- 按主题浏览提示技巧与 ChatGPT 用法示例
 
 ## 场景标签
 
-`提示工程` `精选清单` `教程课程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -44,14 +44,14 @@ EgoAlpha Lab 维护的 awesome 类资源清单，每日更新，内容分为五�
 
 ```mermaid
 xychart-beta
-    title "EgoAlpha/prompt-in-context-learning 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
+    title "EgoAlpha/prompt-in-context-learning 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2250 --> 2260
-    line [2251, 2252, 2253, 2254, 2255, 2256, 2257, 2258, 2259]
+    line [2251, 2252, 2253, 2254, 2255, 2256, 2257, 2258, 2259, 2259]
 ```
 
-2026-11-22 2,251 → 2026-12-21 2,259（+8）
+2026-11-23 2,251 → 2026-12-22 2,259（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7f3f90230314` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e0b91ae3c256` · [字段定义](../../DATASET.md)*

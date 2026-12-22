@@ -1,6 +1,6 @@
 # aidos-lab/pytorch-topological
 
-⭐ 216 · Python · BSD-3-Clause · 推送 2026-02-11 · [GitHub](https://github.com/aidos-lab/pytorch-topological) · [官网](https://pytorch-topological.readthedocs.io/) · 组织维护
+⭐ 217 · Python · BSD-3-Clause · 推送 2026-02-11 · [GitHub](https://github.com/aidos-lab/pytorch-topological) · [官网](https://pytorch-topological.readthedocs.io/) · 组织维护
 
 **给ML研究者的PyTorch拓扑机器学习框架：损失项与网络层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aidos-lab/pytorch-topological 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 215 --> 217
-    line [216, 216]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 215 --> 218
+    line [216, 217]
 ```
 
-2026-11-22 216 → 2026-12-21 216（+0）
+2026-11-23 216 → 2026-12-22 217（+1）
 
 
 ---

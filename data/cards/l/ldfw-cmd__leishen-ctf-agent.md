@@ -1,6 +1,6 @@
 # ldfw-cmd/leishen-ctf-agent
 
-⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ldfw-cmd/leishen-ctf-agent) · 个人维护 · 中文 README
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/ldfw-cmd/leishen-ctf-agent) · 个人维护 · 中文 README
 
 **本地优先的 CTF 自主解题控制台，多 Agent 闭环解题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ldfw-cmd/leishen-ctf-agent 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 8 --> 17
-    line [9, 12, 16, 16]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 8 --> 18
+    line [9, 12, 16, 17]
 ```
 
-2026-12-10 9 → 2026-12-21 16（+7）
+2026-12-10 9 → 2026-12-22 17（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mattbusel/llm-cpp
 
-⭐ 14 · C++ · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Mattbusel/llm-cpp) · [官网](https://mattbusel.github.io/llm-cpp/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **单头文件 C++17 库集：在 C++ 应用中接入 OpenAI/Anthropic LLM 功能**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # seeyaSisyphus/cyberslots
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
+⭐ 110 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
 **把 8 款 AI 编程 Agent CLI 装进同一桌面与手机工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "seeyaSisyphus/cyberslots 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 93
-    line [4, 5, 6, 8, 48, 85]
+    title "seeyaSisyphus/cyberslots 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 120
+    line [4, 5, 6, 8, 48, 85, 110]
 ```
 
-2026-12-13 4 → 2026-12-21 85（+81）
+2026-12-13 4 → 2026-12-22 110（+106）
 
 
 ---

@@ -41,6 +41,18 @@ ComfyUI 自定义节点：在画布上绘制区域，为每个区域分配独立
 > L7: **Regional prompting and regional LoRAs for ComfyUI.** Draw regions on a canvas, type a prompt for each, and the nod
 > L34: |Krea 2, Flux.1, Flux.2 / Klein, Flux 3|By attention: the **Separate** button ties each prompt to its region (it tu
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TheGhostOfSmittyWerbenjagermanjensen/ComfyUI-Region-Genie 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `20b19af5ddbe` · [字段定义](../../DATASET.md)*

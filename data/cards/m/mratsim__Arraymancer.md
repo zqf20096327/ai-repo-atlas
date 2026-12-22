@@ -1,6 +1,6 @@
 # mratsim/Arraymancer
 
-⭐ 1,421 · Nim · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/mratsim/Arraymancer) · [官网](https://mratsim.github.io/Arraymancer/) · 个人维护
+⭐ 1,422 · Nim · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/mratsim/Arraymancer) · [官网](https://mratsim.github.io/Arraymancer/) · 个人维护
 
 **Nim 语言的张量计算与深度学习库，支持 CPU/CUDA/OpenCL**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mratsim/Arraymancer 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 1417 --> 1422
-    line [1418, 1419, 1420, 1421, 1421]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 1417 --> 1423
+    line [1418, 1419, 1420, 1421, 1422]
 ```
 
-2026-11-22 1,418 → 2026-12-21 1,421（+3）
+2026-11-23 1,418 → 2026-12-22 1,422（+4）
 
 
 ---

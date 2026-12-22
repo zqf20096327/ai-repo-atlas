@@ -1,6 +1,6 @@
 # SoDevLog/PyTrading
 
-⭐ 12 · Python · 推送 2026-12-17 · [GitHub](https://github.com/SoDevLog/PyTrading) · [官网](https://www.trading-et-data-analyses.com/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-17 · [GitHub](https://github.com/SoDevLog/PyTrading) · [官网](https://www.trading-et-data-analyses.com/) · 个人维护
 
 **给交易者的 Python 技术分析与回测平台，含 AI 价格预测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SoDevLog/PyTrading 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

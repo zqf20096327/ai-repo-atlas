@@ -1,6 +1,6 @@
 # Cycatz/Altype
 
-⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Cycatz/Altype) · [官网](https://altype.org) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Cycatz/Altype) · [官网](https://altype.org) · 个人维护
 
 **Linux 输入法内嵌的行内文本助手，按键调用 LLM 改写翻译**
 
@@ -47,12 +47,12 @@ Altype 是一个以 fcitx5 模块形式运行的行内文本助手：在任意�
 ```mermaid
 xychart-beta
     title "Cycatz/Altype 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-22"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-13 5 → 2026-12-21 6（+1）
+2026-12-13 5 → 2026-12-22 6（+1）
 
 
 ---

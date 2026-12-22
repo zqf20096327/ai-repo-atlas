@@ -1,6 +1,6 @@
 # seisbench/seisbench
 
-⭐ 434 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/seisbench/seisbench) · 组织维护
+⭐ 435 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/seisbench/seisbench) · 组织维护
 
 **为地震学研究者提供机器学习统一工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seisbench/seisbench 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 430 --> 435
-    line [431, 433, 434, 434]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 430 --> 436
+    line [431, 433, 434, 435]
 ```
 
-2026-11-22 431 → 2026-12-21 434（+3）
+2026-11-23 431 → 2026-12-22 435（+4）
 
 
 ---

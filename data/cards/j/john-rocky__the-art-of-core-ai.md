@@ -1,6 +1,6 @@
 # john-rocky/the-art-of-core-ai
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Shell · 推送 2026-09-14 · [GitHub](https://github.com/john-rocky/the-art-of-core-ai) · [官网](https://john-rocky.github.io/the-art-of-core-ai/) · 个人维护 · 中文 README
 
 **面向 iOS/macOS 开发者的 Core AI 端侧部署实战书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/the-art-of-core-ai 星数(近 2 点)"
-    x-axis ["2026-11-21", "2026-12-01"]
+    x-axis ["2026-11-21", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-21 10 → 2026-12-01 10（+0）
+2026-11-21 10 → 2026-12-22 10（+0）
 
 
 ---

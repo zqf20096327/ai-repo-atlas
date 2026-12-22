@@ -1,6 +1,6 @@
 # ming1091/Flint
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ming1091/Flint) · 个人维护 · 中文 README
+⭐ 71 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ming1091/Flint) · 个人维护 · 中文 README
 
 **本地优先的个人 AI skills 资产管理器：统一管理与部署技能**
 
@@ -45,13 +45,13 @@ Flint 将多个 agent 所使用的 skills 集中到本地文件系统管理：�
 
 ```mermaid
 xychart-beta
-    title "ming1091/Flint 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 24 --> 42
-    line [25, 31, 28, 37, 41]
+    title "ming1091/Flint 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 21 --> 75
+    line [25, 31, 28, 37, 41, 71]
 ```
 
-2026-12-17 25 → 2026-12-21 41（+16）
+2026-12-17 25 → 2026-12-22 71（+46）
 
 
 ---

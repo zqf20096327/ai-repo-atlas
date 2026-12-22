@@ -1,6 +1,6 @@
 # li2092/one-prompt-video
 
-⭐ 7 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/li2092/one-prompt-video) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/li2092/one-prompt-video) · 个人维护 · 中文 README
 
 **给 agent 用户的技能：一句话生成带配乐字幕的 MP4 短视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "li2092/one-prompt-video 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-11-22 5 → 2026-12-21 7（+2）
+2026-11-23 5 → 2026-12-22 8（+3）
 
 
 ---

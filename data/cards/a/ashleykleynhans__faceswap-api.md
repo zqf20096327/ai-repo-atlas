@@ -1,6 +1,6 @@
 # ashleykleynhans/faceswap-api
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ashleykleynhans/faceswap-api) · 个人维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ashleykleynhans/faceswap-api) · 个人维护
 
 **给开发者用的 GPU 加速换脸 API：14 模型+人脸修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashleykleynhans/faceswap-api 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-22 33 → 2026-12-21 34（+1）
+2026-11-23 33 → 2026-12-22 34（+1）
 
 
 ---

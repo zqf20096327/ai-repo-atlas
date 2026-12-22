@@ -43,12 +43,12 @@ Home Assistant 自定义集成：接入 Swatch（基于图像颜色检测已知�
 ```mermaid
 xychart-beta
     title "NickM-27/swatch-hass-integration 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

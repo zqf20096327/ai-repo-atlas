@@ -1,6 +1,6 @@
 # TheUncharted/zapcode
 
-⭐ 113 · Rust · MIT · 推送 2026-08-29 · [GitHub](https://github.com/TheUncharted/zapcode) · 组织维护
+⭐ 114 · Rust · MIT · 推送 2026-08-29 · [GitHub](https://github.com/TheUncharted/zapcode) · 组织维护
 
 **供 AI agent 安全执行 TypeScript 代码的 Rust 解释器与沙箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TheUncharted/zapcode 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 107 --> 114
-    line [108, 109, 110, 111, 112, 113, 113]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 107 --> 115
+    line [108, 109, 110, 111, 112, 113, 114]
 ```
 
-2026-11-22 108 → 2026-12-21 113（+5）
+2026-11-23 108 → 2026-12-22 114（+6）
 
 
 ---

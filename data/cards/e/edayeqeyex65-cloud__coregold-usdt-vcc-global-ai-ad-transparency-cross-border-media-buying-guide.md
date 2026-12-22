@@ -1,6 +1,6 @@
 # edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide
 
-⭐ 81 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 89 · 推送 2026-12-07 · [GitHub](https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向跨境广告投放者的 USDT 充值虚拟卡使用指南**
 
@@ -46,12 +46,12 @@ README 描述 CoreGold 平台面向跨境媒体购买者与电商卖家的虚拟
 ```mermaid
 xychart-beta
     title "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 1 --> 88
-    line [8, 31, 47, 69, 77, 81, 80, 81, 81]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 0 --> 97
+    line [8, 31, 47, 69, 77, 81, 80, 81, 89]
 ```
 
-2026-12-09 8 → 2026-12-21 81（+73）
+2026-12-09 8 → 2026-12-22 89（+81）
 
 
 ---

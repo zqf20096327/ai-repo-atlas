@@ -1,6 +1,6 @@
 # nietzsci/AiContestInfo
 
-⭐ 7 · Python · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/nietzsci/AiContestInfo) · [官网](https://aicontest.info) · 个人维护 · 中文 README
+⭐ 8 · Python · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/nietzsci/AiContestInfo) · [官网](https://aicontest.info) · 个人维护 · 中文 README
 
 **给参赛者汇总当前可报名的 AI 竞赛、黑客松与 Kaggle 挑战**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nietzsci/AiContestInfo 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7]
+    title "nietzsci/AiContestInfo 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 9
+    line [3, 5, 6, 7, 8]
 ```
 
-2026-12-16 3 → 2026-12-21 7（+4）
+2026-12-16 3 → 2026-12-22 8（+5）
 
 
 ---

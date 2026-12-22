@@ -1,6 +1,6 @@
 # yyexee/stocks-agent
 
-⭐ 200 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yyexee/stocks-agent) · 个人维护 · 中文 README
+⭐ 199 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yyexee/stocks-agent) · 个人维护 · 中文 README
 
 **美股 LLM 交易智能体的基准测试与排行榜工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "yyexee/stocks-agent 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-21"]
+    title "yyexee/stocks-agent 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 0 --> 219
-    line [9, 103, 200]
+    line [9, 103, 200, 199]
 ```
 
-2026-12-16 9 → 2026-12-21 200（+191）
+2026-12-16 9 → 2026-12-22 199（+190）
 
 
 ---

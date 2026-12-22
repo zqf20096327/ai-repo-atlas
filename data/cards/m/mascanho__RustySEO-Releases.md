@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mascanho/RustySEO-Releases 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    title "mascanho/RustySEO-Releases 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 18]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

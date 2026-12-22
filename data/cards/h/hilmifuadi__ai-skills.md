@@ -1,6 +1,6 @@
 # hilmifuadi/ai-skills
 
-⭐ 5 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hilmifuadi/ai-skills) · 个人维护
+⭐ 6 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/hilmifuadi/ai-skills) · 个人维护
 
 **面向消费者的二手 PC/手机比价选购 agent 技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hilmifuadi/ai-skills 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-04", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-04 3 → 2026-12-21 5（+2）
+2026-12-04 3 → 2026-12-22 6（+3）
 
 
 ---

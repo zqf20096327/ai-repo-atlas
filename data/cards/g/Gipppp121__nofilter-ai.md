@@ -1,6 +1,6 @@
 # Gipppp121/nofilter-ai
 
-⭐ 15 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Gipppp121/nofilter-ai) · [官网](https://nofilter-ai.space.fast/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Gipppp121/nofilter-ai) · [官网](https://nofilter-ai.space.fast/) · 个人维护
 
 **一条命令接入无审查开源模型：免费云端聊天或本地安装**
 
@@ -47,12 +47,12 @@ Python CLI 工具，提供两条使用路径：通过 AI Horde 众包网络免�
 ```mermaid
 xychart-beta
     title "Gipppp121/nofilter-ai 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 16
-    line [3, 9, 12, 15, 15]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 17
+    line [3, 9, 12, 15, 16]
 ```
 
-2026-12-17 3 → 2026-12-21 15（+12）
+2026-12-17 3 → 2026-12-22 16（+13）
 
 
 ---

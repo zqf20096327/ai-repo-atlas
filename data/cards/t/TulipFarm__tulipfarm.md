@@ -1,6 +1,6 @@
 # TulipFarm/tulipfarm
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/TulipFarm/tulipfarm) · [官网](https://tulipfarm.ai) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TulipFarm/tulipfarm) · [官网](https://tulipfarm.ai) · 组织维护
 
 **自托管工作区：AI 代理操作共享记录前需人工审批**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TulipFarm/tulipfarm 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-21"]
-    y-axis "stars" 12 --> 15
-    line [13, 14]
+    title "TulipFarm/tulipfarm 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 17]
 ```
 
-2026-10-18 13 → 2026-12-21 14（+1）
+2026-10-18 13 → 2026-12-22 17（+4）
 
 
 ---

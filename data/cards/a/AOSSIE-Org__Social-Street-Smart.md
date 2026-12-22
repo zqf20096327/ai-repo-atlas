@@ -1,6 +1,6 @@
 # AOSSIE-Org/Social-Street-Smart
 
-⭐ 54 · Jupyter Notebook · GPL-3.0 · 推送 2026-02-11 · [GitHub](https://github.com/AOSSIE-Org/Social-Street-Smart) · [官网](https://chromewebstore.google.com/detail/social-street-smart/ddjcjpfkmcgpgpjhlmdenmionhbnpagm?hl=ml) · 组织维护
+⭐ 54 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/Social-Street-Smart) · [官网](https://chromewebstore.google.com/detail/social-street-smart/ddjcjpfkmcgpgpjhlmdenmionhbnpagm?hl=ml) · 组织维护
 
 **检测网络有害内容的 Chrome 扩展：假新闻/仇恨言论/标题党识别**
 
@@ -44,12 +44,12 @@ Chrome 扩展加多服务后端的两层结构：前端用 React/TypeScript 构�
 ```mermaid
 xychart-beta
     title "AOSSIE-Org/Social-Street-Smart 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-22 54 → 2026-12-21 54（+0）
+2026-11-23 54 → 2026-12-22 54（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bytedance/xpu-perf
 
-⭐ 408 · Python · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/bytedance/xpu-perf) · [官网](https://xpu-perf.ai/) · 组织维护 · 中文 README
+⭐ 409 · Python · Apache-2.0 · 推送 2026-04-22 · [GitHub](https://github.com/bytedance/xpu-perf) · [官网](https://xpu-perf.ai/) · 组织维护 · 中文 README
 
 **面向生产的 AI 加速器评测基准，覆盖算子到业务层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bytedance/xpu-perf 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 404 --> 409
-    line [405, 406, 407, 408, 408]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 404 --> 410
+    line [405, 406, 407, 408, 409]
 ```
 
-2026-11-22 405 → 2026-12-21 408（+3）
+2026-11-23 405 → 2026-12-22 409（+4）
 
 
 ---

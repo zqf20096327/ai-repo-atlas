@@ -1,6 +1,6 @@
 # ashworks1706/piramid
 
-⭐ 16 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ashworks1706/piramid) · [官网](https://piramiddb.com) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ashworks1706/piramid) · [官网](https://piramiddb.com) · 个人维护
 
 **面向开发者的 Rust 推理系统：让语言模型在计算中直接使用外部信息**
 
@@ -45,12 +45,12 @@ Piramid 是一个 Rust 编写的 AI 推理系统项目，研究语言模型在�
 ```mermaid
 xychart-beta
     title "ashworks1706/piramid 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

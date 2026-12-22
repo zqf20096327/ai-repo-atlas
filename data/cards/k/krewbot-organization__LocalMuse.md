@@ -1,6 +1,6 @@
 # krewbot-organization/LocalMuse
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/krewbot-organization/LocalMuse) · [官网](https://krewbot.com) · 组织维护
 
 **开源个人 AI 代理：Mac+iPhone 本地运行，管理邮件日历与浏览器**
 
@@ -45,13 +45,13 @@ Mac 上运行的个人代理应用，连接收件箱、日历与浏览器，在�
 
 ```mermaid
 xychart-beta
-    title "krewbot-organization/LocalMuse 星数(近 12 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 3 --> 34
-    line [5, 7, 5, 7, 8, 13, 20, 22, 30, 31, 30, 32]
+    title "krewbot-organization/LocalMuse 星数(近 13 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 35
+    line [5, 7, 5, 7, 8, 13, 20, 22, 30, 31, 30, 32, 33]
 ```
 
-2026-12-05 5 → 2026-12-21 32（+27）
+2026-12-05 5 → 2026-12-22 33（+28）
 
 
 ---

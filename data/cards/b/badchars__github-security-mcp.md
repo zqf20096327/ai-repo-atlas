@@ -1,6 +1,6 @@
 # badchars/github-security-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/github-security-mcp) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/github-security-mcp) · 个人维护
 
 **给 AI agent 用的 GitHub 安全态势审计 MCP 服务器（39 工具/45 检查）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "badchars/github-security-mcp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

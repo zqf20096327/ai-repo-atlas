@@ -1,6 +1,6 @@
 # RayYoh/Awesome-Robot-Learning
 
-⭐ 210 · MIT · 推送 2026-08-20 · [GitHub](https://github.com/RayYoh/Awesome-Robot-Learning) · 个人维护
+⭐ 211 · MIT · 推送 2026-08-20 · [GitHub](https://github.com/RayYoh/Awesome-Robot-Learning) · 个人维护
 
 **机器人学习（侧重操作）研究资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RayYoh/Awesome-Robot-Learning 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 208 --> 211
-    line [209, 210, 209, 210, 210]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 208 --> 212
+    line [209, 210, 209, 210, 211]
 ```
 
-2026-11-22 209 → 2026-12-21 210（+1）
+2026-11-23 209 → 2026-12-22 211（+2）
 
 
 ---

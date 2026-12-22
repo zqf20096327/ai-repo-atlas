@@ -1,6 +1,6 @@
 # dynatrace-oss/dt-evals
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/dynatrace-oss/dt-evals) · 组织维护
+⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dynatrace-oss/dt-evals) · 组织维护
 
 **为 Dynatrace AI Observability 用户评估 LLM 应用与 Agent 的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dt-evals 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-22 53 → 2026-12-21 53（+0）
+2026-11-23 53 → 2026-12-22 53（+0）
 
 
 ---

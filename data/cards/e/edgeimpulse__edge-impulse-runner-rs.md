@@ -1,6 +1,6 @@
 # edgeimpulse/edge-impulse-runner-rs
 
-⭐ 15 · Rust · BSD-3-Clause-Clear · 推送 2026-12-08 · [GitHub](https://github.com/edgeimpulse/edge-impulse-runner-rs) · [官网](https://edgeimpulse.com) · 组织维护
+⭐ 16 · Rust · BSD-3-Clause-Clear · 推送 2026-12-08 · [GitHub](https://github.com/edgeimpulse/edge-impulse-runner-rs) · [官网](https://edgeimpulse.com) · 组织维护
 
 **Rust 库：在 Linux/macOS 上运行 Edge Impulse 模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "edgeimpulse/edge-impulse-runner-rs 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

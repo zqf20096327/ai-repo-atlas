@@ -44,13 +44,13 @@ Abitmodels 是一个托管模型服务平台：提供三个经 abliteration（�
 
 ```mermaid
 xychart-beta
-    title "rtgdgh/no-refusal-llm 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    title "rtgdgh/no-refusal-llm 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 7 --> 18
-    line [8, 17, 16]
+    line [8, 17, 16, 16]
 ```
 
-2026-12-18 8 → 2026-12-21 16（+8）
+2026-12-18 8 → 2026-12-22 16（+8）
 
 
 ---

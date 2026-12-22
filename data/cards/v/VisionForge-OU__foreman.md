@@ -1,6 +1,6 @@
 # VisionForge-OU/foreman
 
-⭐ 361 · Python · NOASSERTION · 推送 2026-06-29 · [GitHub](https://github.com/VisionForge-OU/foreman) · 组织维护
+⭐ 360 · Python · NOASSERTION · 推送 2026-06-29 · [GitHub](https://github.com/VisionForge-OU/foreman) · 组织维护
 
 **监督 headless Claude Code agents 的门控交付编排 TUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VisionForge-OU/foreman 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 360 --> 363
-    line [362, 361, 361]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 359 --> 363
+    line [362, 361, 360]
 ```
 
-2026-11-22 362 → 2026-12-21 361（-1）
+2026-11-23 362 → 2026-12-22 360（-2）
 
 
 ---

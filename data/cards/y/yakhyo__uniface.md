@@ -1,10 +1,10 @@
 # yakhyo/uniface
 
-⭐ 2,414 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 个人维护 · 中文 README
+⭐ 2,417 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yakhyo/uniface) · [官网](https://yakhyo.github.io/uniface/) · 个人维护
 
-**面向开发者的 Python 人脸分析库，覆盖 15 类任务**
+**Python 人脸分析库：检测/识别/属性等一体化推理**
 
-UniFace 是一个 Python 人脸分析库，整合多种开源模型提供 15 类能力：检测（RetinaFace/SCRFD 等 6 种）、识别（AdaFace/ArcFace 等 7 种）、跟踪、关键点与人脸网格、解析与人像抠图、视线与头部姿态估计、年龄性别等属性、情绪、质量评估、活体反欺诈及 5 种模糊匿名化。FaceAnalyzer 一次调用完成检测、对齐与识别；属性模型需显式启用。权重首次使用时下载，MIT 许可但部分预训练权重需另行核查商用条款。
+UniFace 是统一的人脸分析 Python 库，通过 FaceAnalyzer 组合多个预训练模型，覆盖人脸检测、识别、跟踪、关键点、网格、解析、抠图、视线、头姿、年龄性别、情绪、质量、活体与匿名化等任务，并内置 FAISS 向量检索。按 CPU 与 CUDA 提供两种 pip 安装变体，权重首次使用时下载。部分预训练权重许可证非 MIT，商用前需自行核查；与 Rocket Software 的 Uniface 产品无关联。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ UniFace 是一个 Python 人脸分析库，整合多种开源模型提供 15 类
 
 ## 能力要点
 
-- 15 类人脸任务统一 API，FaceAnalyzer 一次调用完成检测/对齐/识别
-- 支持 CPU、Apple Silicon 与 CUDA 运行
-- 内置 FAISS 向量库的人脸嵌入检索
-- 属性（年龄/性别/情绪/状态）为 opt-in 可选模型
+- FaceAnalyzer 默认用 RetinaFace 检测 + EdgeFace 提取 512 维嵌入
+- 任务表覆盖检测/识别/跟踪/解析/抠图/视线/头姿/属性/情绪/活体等
+- 内置 FAISS 向量库做嵌入搜索
+- 提供 CPU/CUDA 两种 pip 安装变体
 
 ## 适用场景
 
-- 人脸识别与活体检测系统的原型与部署
-- 视频人脸跟踪与关键点/网格分析
-- 人脸图像匿名化处理
-- 人脸质量评估与属性分析
+- 从图片或视频中检测人脸并提取识别嵌入
+- 估计年龄、性别、情绪、视线与头姿
+- 做人脸活体检测与匿名化打码
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ UniFace 是一个 Python 人脸分析库，整合多种开源模型提供 15 类
 
 ## 证据(README 行号)
 
-> L15:  UniFace is a lightweight, production-ready Python library for face detection, recognition,
+> L15:  UniFace is a Python library for face detection, recognition,
 > L16:  tracking, landmarks, face mesh, parsing, gaze, attributes, anti-spoofing and more.
-> L71: Runs on CPU, Apple Silicon and CUDA. Weights download on first use.
+> L42: Save a photo as `photo.jpg` in your working directory. `FaceAnalyzer` uses RetinaFace to detect faces
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yakhyo/uniface 星数(近 24 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2268 --> 2427
-    line [2281, 2286, 2293, 2301, 2302, 2306, 2308, 2319, 2350, 2354, 2362, 2364, 2372, 2374, 2377, 2383, 2386, 2389, 2390, 2397, 2400, 2407, 2412, 2414]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2273 --> 2430
+    line [2286, 2293, 2301, 2302, 2306, 2308, 2319, 2350, 2354, 2362, 2364, 2372, 2374, 2377, 2383, 2386, 2389, 2390, 2397, 2400, 2407, 2412, 2414, 2417]
 ```
 
-2026-11-22 2,281 → 2026-12-21 2,414（+133）
+2026-11-23 2,286 → 2026-12-22 2,417（+131）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dce1ee74c695` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0b7b0ebc062b` · [字段定义](../../DATASET.md)*

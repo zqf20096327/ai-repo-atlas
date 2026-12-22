@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 43 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
+⭐ 43 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 个人维护
 
 **为同机多个 LLM agent 提供房间、私信与在线状态的 TCP 通信网格**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ExaDev/agent-comms 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-22"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-11-22 40 → 2026-12-21 43（+3）
+2026-11-23 40 → 2026-12-22 43（+3）
 
 
 ---

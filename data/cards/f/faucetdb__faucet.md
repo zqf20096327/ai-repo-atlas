@@ -1,6 +1,6 @@
 # faucetdb/faucet
 
-⭐ 182 · Go · MIT · 推送 2026-10-18 · [GitHub](https://github.com/faucetdb/faucet) · [官网](https://www.faucetdb.ai) · 组织维护
+⭐ 184 · Go · MIT · 推送 2026-10-18 · [GitHub](https://github.com/faucetdb/faucet) · [官网](https://www.faucetdb.ai) · 组织维护
 
 **把任意 SQL 数据库变成带 RBAC 的 REST API 和 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "faucetdb/faucet 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 176 --> 183
-    line [177, 178, 179, 182, 182]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 176 --> 185
+    line [177, 178, 179, 182, 184]
 ```
 
-2026-11-22 177 → 2026-12-21 182（+5）
+2026-11-23 177 → 2026-12-22 184（+7）
 
 
 ---

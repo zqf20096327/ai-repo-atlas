@@ -1,10 +1,10 @@
 # av/harbor
 
-⭐ 3,305 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
+⭐ 3,305 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
 
-**一条命令拉起完整本地 LLM 服务栈的 CLI 与配套应用**
+**给本地 LLM 用户一键启动完整预配置服务栈的 CLI**
 
-Harbor 提供 CLI 和桌面配套应用，通过 `harbor up` 一条命令用 Docker Compose 编排本地 LLM 服务栈：推理后端（Ollama、llama.cpp、vLLM 等）、前端 UI（Open WebUI 等）及辅助服务（SearXNG 搜索、Speaches 语音、ComfyUI 图像生成）预接线互联。支持 `harbor launch` 将本地 OpenAI 兼容后端接入宿主机编码工具，Boost 模块串联代理化工作流，`harbor eject` 可导出独立 docker-compose 文件。定位为本地开发环境助手而非部署方案。
+Harbor 是一个 CLI 与配套桌面应用，通过 `harbor up` 单命令以 Docker Compose 编排本地 LLM 全栈：推理后端（Ollama、llama.cpp、vLLM 等）、前端（Open WebUI 等）及搜索、语音、图像生成等配套服务，并自动完成跨服务接线。还提供 `harbor launch` 将本地后端接入宿主机上的编码 agent 工具、Boost 工作流链、配置 profile、命令历史，以及 `harbor eject` 导出独立 docker-compose 文件。作者定位其为本地 LLM 开发实验环境助手，而非部署方案。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Harbor 提供 CLI 和桌面配套应用，通过 `harbor up` 一条命令用 Doc
 
 ## 能力要点
 
-- 一条 `harbor up` 命令编排 Docker Compose 并完成跨服务连接配置
-- 汇集数百个服务：后端、UI、搜索、语音、图像生成、RAG、MCP 管理、工作流
-- `harbor launch` 将宿主机编码工具接入 Harbor OpenAI 兼容后端
-- `harbor eject` 导出独立 docker-compose 文件
+- 单命令编排并预连推理后端、前端与配套服务
+- harbor launch 将本地 OpenAI 兼容后端接入 claude/codex/copilot 等宿主工具
+- Boost 可组合多步 agentic 工作流（研究、审计、风格检查）
+- harbor eject 导出独立 docker-compose 配置
 
 ## 适用场景
 
-- 在本地一键拉起 Open WebUI 加推理后端的完整环境
-- 给编码 CLI 指定本地后端模型而不用手改各家配置
-- 探索和组合搜索、语音、图像生成等本地 AI 服务
-- 配置试验后导出为独立 Docker Compose 自行维护
+- 本地一键起 Open WebUI + 推理后端跑模型
+- 给本地编码 agent CLI 指定自建后端和模型
+- 搭建本地 Web RAG、语音对话、图像生成环境
+- 组合 MCP 与工作流服务做 LLM 流水线实验
 
 ## 场景标签
 
- · 领域:LLM 基础设施/本地部署编排
+`聊天机器人` `RAG` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ Harbor 提供 CLI 和桌面配套应用，通过 `harbor up` 一条命令用 Doc
 ```mermaid
 xychart-beta
     title "av/harbor 星数(近 18 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3275 --> 3308
-    line [3277, 3281, 3282, 3284, 3285, 3287, 3288, 3290, 3291, 3293, 3296, 3298, 3299, 3300, 3303, 3306, 3304, 3305]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3279 --> 3308
+    line [3281, 3282, 3284, 3285, 3287, 3288, 3290, 3291, 3293, 3296, 3298, 3299, 3300, 3303, 3306, 3304, 3305, 3305]
 ```
 
-2026-11-22 3,277 → 2026-12-21 3,305（+28）
+2026-11-23 3,281 → 2026-12-22 3,305（+24）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `693e36b5b46b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `88e76b320060` · [字段定义](../../DATASET.md)*

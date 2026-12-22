@@ -1,6 +1,6 @@
 # Adarsh1Y/kali-opencode-usb
 
-⭐ 16 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/Adarsh1Y/kali-opencode-usb) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-04-03 · [GitHub](https://github.com/Adarsh1Y/kali-opencode-usb) · 个人维护
 
 **可启动 Kali Linux Live USB 构建工具，预置 AI 渗透测试工具链**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Adarsh1Y/kali-opencode-usb 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

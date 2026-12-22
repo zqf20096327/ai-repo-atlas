@@ -1,6 +1,6 @@
 # go-appsec/toolbox
 
-⭐ 44 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/go-appsec/toolbox) · 组织维护
+⭐ 44 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/go-appsec/toolbox) · 组织维护
 
 **人机协作应用安全测试工具集：CLI 与 MCP 服务器加内置代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "go-appsec/toolbox 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 42 --> 45
     line [43, 44, 44]
 ```
 
-2026-11-22 43 → 2026-12-21 44（+1）
+2026-11-23 43 → 2026-12-22 44（+1）
 
 
 ---

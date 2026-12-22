@@ -1,6 +1,6 @@
 # TradingGoose/TradingGoose.github.io
 
-⭐ 85 · TypeScript · AGPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/TradingGoose/TradingGoose.github.io) · [官网](https://tradinggoose.github.io/) · 组织维护
+⭐ 86 · TypeScript · AGPL-3.0 · 推送 2026-04-22 · [GitHub](https://github.com/TradingGoose/TradingGoose.github.io) · [官网](https://tradinggoose.github.io/) · 组织维护
 
 **面向个人股票分析与组合管理的多 AI Agent 交易平台**
 
@@ -46,12 +46,12 @@ TradingGoose 是开源的 AI 交易工作流平台：多个专业 Agent（宏观
 ```mermaid
 xychart-beta
     title "TradingGoose/TradingGoose.github.io 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86]
 ```
 
-2026-11-22 83 → 2026-12-21 85（+2）
+2026-11-23 83 → 2026-12-22 86（+3）
 
 
 ---

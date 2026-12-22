@@ -1,6 +1,6 @@
 # targed/Awesome-Plugins
 
-⭐ 154 · JSON · MIT · 推送 2026-12-20 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
+⭐ 154 · JSON · MIT · 推送 2026-12-21 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
 **ChatGPT 插件清单仓库，附带插件站点的在线状态监控页**
 
@@ -46,12 +46,12 @@ README 可见部分是一个由 Upptime 驱动的在线状态监控与状态页�
 ```mermaid
 xychart-beta
     title "targed/Awesome-Plugins 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-22 154 → 2026-12-21 154（+0）
+2026-11-23 154 → 2026-12-22 154（+0）
 
 
 ---

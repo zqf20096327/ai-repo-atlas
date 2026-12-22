@@ -1,6 +1,6 @@
 # nuxdie/ai-pricing
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nuxdie/ai-pricing) · [官网](https://ai.tsatsin.com/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nuxdie/ai-pricing) · [官网](https://ai.tsatsin.com/) · 个人维护
 
 **对比各厂商 AI 模型价格与性能的交互式 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nuxdie/ai-pricing 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

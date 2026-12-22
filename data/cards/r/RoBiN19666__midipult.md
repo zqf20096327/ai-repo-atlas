@@ -1,6 +1,6 @@
 # RoBiN19666/midipult
 
-⭐ 17 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/RoBiN19666/midipult) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/RoBiN19666/midipult) · 个人维护
 
 **为已 root 的雅 station Midi 提供本地 Web 控制面板**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RoBiN19666/midipult 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-07", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 15, 16, 17, 17]
+    title "RoBiN19666/midipult 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 12 --> 18
+    line [13, 15, 16, 17, 17]
 ```
 
-2026-11-22 12 → 2026-12-21 17（+5）
+2026-11-23 13 → 2026-12-22 17（+4）
 
 
 ---

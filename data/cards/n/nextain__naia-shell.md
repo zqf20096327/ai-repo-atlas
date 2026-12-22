@@ -1,6 +1,6 @@
 # nextain/naia-shell
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nextain/naia-shell) · [官网](https://www.naia.land) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nextain/naia-shell) · [官网](https://www.naia.land) · 组织维护
 
 **给任意 AI agent 加上虚拟形象与语音的开源可视化外壳与本地工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nextain/naia-shell 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-12-18 17 → 2026-12-21 17（+0）
+2026-12-18 17 → 2026-12-22 18（+1）
 
 
 ---

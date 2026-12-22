@@ -1,6 +1,6 @@
 # rjcuff/easeui
 
-⭐ 23 · TypeScript · NOASSERTION · 推送 2026-10-22 · [GitHub](https://github.com/rjcuff/easeui) · [官网](https://easeui.dev) · 个人维护
+⭐ 23 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/rjcuff/easeui) · [官网](https://easeui.dev) · 个人维护
 
 **带缓动/弹簧动画的 React 组件库，含 AI 界面组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rjcuff/easeui 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 23（+1）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

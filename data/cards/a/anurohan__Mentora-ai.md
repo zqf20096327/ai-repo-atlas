@@ -1,6 +1,6 @@
 # anurohan/Mentora-ai
 
-⭐ 3 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/anurohan/Mentora-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生的本地优先 AI 学习工作台：文档提取与带引文检索**
 

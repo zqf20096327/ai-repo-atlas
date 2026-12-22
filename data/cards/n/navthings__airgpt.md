@@ -1,6 +1,6 @@
 # navthings/airgpt
 
-⭐ 28 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/navthings/airgpt) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/navthings/airgpt) · 个人维护
 
 **在 Mac 上从零训练个人聊天机器人的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "navthings/airgpt 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-22"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    line [26, 27, 28, 27]
 ```
 
-2026-11-22 26 → 2026-12-21 28（+2）
+2026-11-23 26 → 2026-12-22 27（+1）
 
 
 ---

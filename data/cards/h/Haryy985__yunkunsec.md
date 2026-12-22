@@ -1,6 +1,6 @@
 # Haryy985/yunkunsec
 
-⭐ 18 · 推送 2026-08-08 · [GitHub](https://github.com/Haryy985/yunkunsec) · 组织维护 · 中文 README
+⭐ 19 · 推送 2026-08-08 · [GitHub](https://github.com/Haryy985/yunkunsec) · 组织维护 · 中文 README
 
 **LLM 驱动的全栈自动化网络安全智能体平台，面向授权安全测试**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "Haryy985/yunkunsec 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

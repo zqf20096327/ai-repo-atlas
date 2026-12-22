@@ -1,10 +1,10 @@
 # kortix-ai/CompanyOS
 
-⭐ 20,939 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/kortix-ai/CompanyOS) · [官网](https://kortix.com) · 组织维护
+⭐ 20,945 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/kortix-ai/CompanyOS) · [官网](https://kortix.com) · 组织维护
 
-**企业 AI agent 操作系统：编排 agent、连接数据、git 仓库管理**
+**开源的 AI 原生公司操作系统：编排智能体与公司记忆**
 
-开源的『AI 原生公司操作系统』：以 git 仓库声明 agent、技能、记忆与连接器（company as code），通过云原生 agent harness pi 构建自定义 agent，由调度、webhook、连接器事件触发，各会话运行在独立云电脑上并可数千并行。核心机制包括 My Kortix 路由 agent、swarm 后台协作、独立 verifier 会话核验结果、LLM 网关统一管理模型密钥与预算。提供云托管与 Docker Compose 自托管两种部署方式，支持 SAML SSO、审计日志等企业控制。
+以 git 仓库为核心的智能体编排平台：用户在 pi 智能体框架上编写自定义智能体，平台将其部署到各自独立的云端计算机，由调度、签名 webhook、连接器事件等触发器启动，My Kortix 作为统一入口路由任务，多智能体 swarm 可并行运行并支持长上下文延续。技能、记忆、连接器均以文件形式存于用户自有的仓库，支持 Kortix Cloud、VPC 或本地自托管，模型通过自带密钥接入并经 LLM 网关管理。提供 CLI、REST API 与 TypeScript SDK。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- agent/技能/记忆/连接器全部以文件形式存于单一 git 仓库
-- 每会话独立云电脑，空闲休眠、事件唤醒且状态持久
-- 3,000+ 应用连接器，另支持 MCP、OpenAPI、GraphQL 与 HTTP
-- kortix CLI、REST API 与 TypeScript SDK 供二次开发
+- 智能体、技能、记忆与连接器以文件形式存于单一 git 仓库
+- 每个会话运行在独立云端计算机，空闲休眠、事件唤醒
+- 3,000+ 应用连接器，另支持 MCP、OpenAPI、GraphQL、HTTP
+- 提供 kortix CLI、REST API、@kortix/sdk 与自托管 Docker Compose 栈
 
 ## 适用场景
 
-- 把公司流程定义为 agent 工作流并 24/7 无人值守运行
-- 在自有 VPC/本地网络自托管部署企业 agent 平台
-- 让团队通过 Slack/Teams/web 与同一组共享 agent 协作
+- 让团队共享同一批智能体、技能与公司记忆协作办公
+- 用调度与 webhook 让智能体 24/7 处理周期性任务
+- 在自有 VPC 或本地网络自托管整套智能体平台
+- 用变更请求流程审核智能体对代码与配置的改动
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **The open-source CompanyOS: the operating system for the AI-native company.**
 > L35: Kortix CompanyOS takes the session out of the person's hands. It is a **cloud-native agent harness**: you
+> L69: |**Agents**|Custom pi agents: a prompt, a model, permissions, and the skills, tools, commands and pi extensions the
 > L76: |**Models**|Kortix-managed models, your own provider keys, a ChatGPT subscription or a Claude subscription. Every r
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "kortix-ai/CompanyOS 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 20767 --> 20954
-    line [20782, 20785, 20789, 20798, 20807, 20812, 20818, 20826, 20835, 20846, 20851, 20859, 20863, 20865, 20869, 20885, 20893, 20901, 20905, 20908, 20921, 20927, 20930, 20931, 20932, 20939]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 20769 --> 20961
+    line [20785, 20789, 20798, 20807, 20812, 20818, 20826, 20835, 20846, 20851, 20859, 20863, 20865, 20869, 20885, 20893, 20901, 20905, 20908, 20921, 20927, 20930, 20931, 20932, 20939, 20945]
 ```
 
-2026-11-22 20,782 → 2026-12-21 20,939（+157）
+2026-11-23 20,785 → 2026-12-22 20,945（+160）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `efed5304c789` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0254ced27064` · [字段定义](../../DATASET.md)*

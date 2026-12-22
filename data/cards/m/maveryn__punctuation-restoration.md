@@ -40,6 +40,18 @@ W-NUT 2020 (EMNLP workshop) 论文的官方实现：微调 BERT/RoBERTa/XLM-RoBE
 > L14: We fine-tune a Transformer architecture based language model (e.g., BERT) for the punctuation restoration task.
 > L62: You can run inference on unprocessed text file to produce punctuated text using `inference` module. Note that if th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "maveryn/punctuation-restoration 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 226 --> 228
+    line [227, 227]
+```
+
+2026-12-21 227 → 2026-12-22 227（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b9b4a82bd089` · [字段定义](../../DATASET.md)*

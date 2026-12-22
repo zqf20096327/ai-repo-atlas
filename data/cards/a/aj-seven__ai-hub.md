@@ -1,6 +1,6 @@
 # aj-seven/ai-hub
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/aj-seven/ai-hub) · [官网](https://ai-hubx.vercel.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aj-seven/ai-hub) · [官网](https://ai-hubx.vercel.app) · 个人维护
 
 **面向用户的多模型聊天与内容生成 Web/桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aj-seven/ai-hub 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 11]
+    line [12, 11, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 11（-1）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

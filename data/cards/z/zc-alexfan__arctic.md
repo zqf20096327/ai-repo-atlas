@@ -1,6 +1,6 @@
 # zc-alexfan/arctic
 
-⭐ 536 · Python · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/zc-alexfan/arctic) · [官网](https://arctic.is.tue.mpg.de) · 组织维护
+⭐ 537 · Python · NOASSERTION · 推送 2026-03-04 · [GitHub](https://github.com/zc-alexfan/arctic) · [官网](https://arctic.is.tue.mpg.de) · 组织维护
 
 **双手灵巧操作数据集 ARCTIC 的下载处理与基线训练代码库**
 
@@ -45,12 +45,12 @@ CVPR 2023 ARCTIC 数据集的官方仓库：提供数据集下载说明、预处
 ```mermaid
 xychart-beta
     title "zc-alexfan/arctic 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 532 --> 537
-    line [533, 534, 535, 536, 536]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 532 --> 538
+    line [533, 534, 535, 536, 537]
 ```
 
-2026-11-22 533 → 2026-12-21 536（+3）
+2026-11-23 533 → 2026-12-22 537（+4）
 
 
 ---

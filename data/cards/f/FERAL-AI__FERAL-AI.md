@@ -1,6 +1,6 @@
 # FERAL-AI/FERAL-AI
 
-⭐ 132 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FERAL-AI/FERAL-AI) · [官网](https://docs.feral.sh) · 组织维护
+⭐ 133 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/FERAL-AI/FERAL-AI) · [官网](https://docs.feral.sh) · 组织维护
 
 **本地优先的个人 AI 代理运行时：统一记忆、策略受控执行与设备连接**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FERAL-AI/FERAL-AI 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-03", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-16", "2026-12-22"]
     y-axis "stars" 131 --> 137
-    line [135, 136, 135, 132, 132]
+    line [135, 136, 135, 132, 133]
 ```
 
-2026-11-22 135 → 2026-12-21 132（-3）
+2026-11-23 135 → 2026-12-22 133（-2）
 
 
 ---

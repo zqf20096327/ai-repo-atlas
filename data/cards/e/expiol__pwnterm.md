@@ -1,6 +1,6 @@
 # expiol/pwnterm
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 72 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
 **终端红队 CLI Agent，记住渗透过程并锁定代理与范围**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "expiol/pwnterm 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-19"]
-    y-axis "stars" 68 --> 71
-    line [69, 70]
+    title "expiol/pwnterm 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 68 --> 73
+    line [69, 70, 72, 72]
 ```
 
-2026-12-18 69 → 2026-12-19 70（+1）
+2026-12-18 69 → 2026-12-22 72（+3）
 
 
 ---

@@ -43,13 +43,13 @@ Polarion 2612 起内置的官方 MCP 服务器，运行在 Polarion 服务器内
 
 ```mermaid
 xychart-beta
-    title "siemens/polarion-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    title "siemens/polarion-mcp-server 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-19 6 → 2026-12-21 7（+1）
+2026-12-19 6 → 2026-12-22 7（+1）
 
 
 ---

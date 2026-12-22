@@ -1,6 +1,6 @@
 # Fangyuan025/Chaty
 
-⭐ 63 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
 **本地开源模型桌面应用：聊天、编程 agent、图像/音乐/语音一体化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Fangyuan025/Chaty 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-20", "2026-12-21"]
+    title "Fangyuan025/Chaty 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 57 --> 64
-    line [58, 59, 60, 61, 62, 63]
+    line [58, 59, 60, 61, 62, 63, 63]
 ```
 
-2026-11-22 58 → 2026-12-21 63（+5）
+2026-11-23 58 → 2026-12-22 63（+5）
 
 
 ---

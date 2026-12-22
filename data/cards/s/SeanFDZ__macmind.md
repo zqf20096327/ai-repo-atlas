@@ -1,6 +1,6 @@
 # SeanFDZ/macmind
 
-⭐ 108 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/SeanFDZ/macmind) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/SeanFDZ/macmind) · 个人维护
 
 **纯 HyperTalk 实现的单层 transformer，在经典 Macintosh 上训练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SeanFDZ/macmind 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 107 --> 109
-    line [108, 108]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 107 --> 110
+    line [108, 109]
 ```
 
-2026-11-22 108 → 2026-12-21 108（+0）
+2026-11-23 108 → 2026-12-22 109（+1）
 
 
 ---

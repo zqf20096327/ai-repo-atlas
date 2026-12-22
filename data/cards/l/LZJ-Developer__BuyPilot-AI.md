@@ -1,6 +1,6 @@
 # LZJ-Developer/BuyPilot-AI
 
-⭐ 29 · Kotlin · 推送 2026-06-17 · [GitHub](https://github.com/LZJ-Developer/BuyPilot-AI) · 组织维护 · 中文 README
+⭐ 30 · Kotlin · 推送 2026-06-17 · [GitHub](https://github.com/LZJ-Developer/BuyPilot-AI) · 组织维护 · 中文 README
 
 **多模态电商导购 Agent：把模糊购物需求转为可解释的推荐决策**
 
@@ -47,12 +47,12 @@ ByteDance AI Challenge 参赛项目，面向终端购物用户的对话式导购
 ```mermaid
 xychart-beta
     title "LZJ-Developer/BuyPilot-AI 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-22 28 → 2026-12-21 29（+1）
+2026-11-23 28 → 2026-12-22 30（+2）
 
 
 ---

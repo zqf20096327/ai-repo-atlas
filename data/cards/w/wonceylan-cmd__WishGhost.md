@@ -1,6 +1,6 @@
 # wonceylan-cmd/WishGhost
 
-⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/wonceylan-cmd/WishGhost) · 个人维护
+⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wonceylan-cmd/WishGhost) · 个人维护
 
 **让 AI Agent 在 Android 虚拟第二屏后台操控手机的执行器**
 
@@ -40,6 +40,18 @@
 > L16: WishGhost lets any AI agent operate an Android phone in the background:
 > L53: - **MCP server**: 32 tools for Claude Code / Codex / any MCP agent.
 > L93:     A[Brain: any AI agent<br/>MCP / brain-client] -->|encrypted tasks| B[Blind relay<br/>your VPS, ciphertext only]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wonceylan-cmd/WishGhost 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

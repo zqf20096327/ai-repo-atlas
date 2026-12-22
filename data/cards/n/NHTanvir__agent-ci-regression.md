@@ -1,6 +1,6 @@
 # NHTanvir/agent-ci-regression
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NHTanvir/agent-ci-regression) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/NHTanvir/agent-ci-regression) · 个人维护
 
 **把 AI agent 运行录制成回放的 pytest CI 回归测试插件**
 
@@ -39,6 +39,18 @@ Python pytest 插件，用于将 AI agent 的运行轨迹转为离线 CI 回归�
 
 > L1: # agent-ci-regression: regression tests for AI agents with recorded LLM and tool calls in pytest
 > L23: It intercepts the HTTP layer, so it works with the official OpenAI and Anthropic Python SDKs (sync, async and strea
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/agent-ci-regression 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-21 3 → 2026-12-22 6（+3）
 
 
 ---

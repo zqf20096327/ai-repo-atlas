@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "transcriptionstream/transcriptionstream 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 948 --> 952
-    line [949, 950, 951, 950, 950]
+    title "transcriptionstream/transcriptionstream 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 949 --> 952
+    line [950, 951, 950, 950]
 ```
 
-2026-11-22 949 → 2026-12-21 950（+1）
+2026-11-23 950 → 2026-12-22 950（+0）
 
 
 ---

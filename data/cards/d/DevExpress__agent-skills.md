@@ -1,6 +1,6 @@
 # DevExpress/agent-skills
 
-⭐ 73 · PowerShell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
+⭐ 73 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
 
 **为 AI 编码助手提供 DevExpress 产品知识的技能包集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DevExpress/agent-skills 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 68 --> 74
     line [69, 70, 71, 72, 73, 73]
 ```
 
-2026-11-22 69 → 2026-12-21 73（+4）
+2026-11-23 69 → 2026-12-22 73（+4）
 
 
 ---

@@ -41,6 +41,18 @@
 > L11: |bancs/|Les bancs de test réutilisables d'une vidéo à l'autre|
 > L24: Chaque banc se passe sur la machine où tourne ton modèle, derrière une API compatible OpenAI (llama.cpp, LM Studio,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "svoer/opensource-lab 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `40eb4e102f57` · [字段定义](../../DATASET.md)*

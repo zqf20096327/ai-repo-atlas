@@ -1,6 +1,6 @@
 # ckaraca/awesome-jev
 
-⭐ 19 · Python · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/ckaraca/awesome-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
+⭐ 19 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/ckaraca/awesome-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
 
 **基于 Jev 决策模型的工具与集成项目策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ckaraca/awesome-jev 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-22 18 → 2026-12-21 19（+1）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

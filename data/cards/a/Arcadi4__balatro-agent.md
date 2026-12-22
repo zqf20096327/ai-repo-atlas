@@ -1,6 +1,6 @@
 # Arcadi4/balatro-agent
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护
 
 **让 AI agent 通过 MCP 玩 Balatro 的模组服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Arcadi4/balatro-agent 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 21 --> 30
-    line [22, 24, 25, 28, 29, 29]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 21 --> 31
+    line [22, 24, 25, 28, 29, 30]
 ```
 
-2026-11-22 22 → 2026-12-21 29（+7）
+2026-11-23 22 → 2026-12-22 30（+8）
 
 
 ---

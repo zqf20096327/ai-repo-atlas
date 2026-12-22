@@ -1,6 +1,6 @@
 # huggingface/pi-swarm
 
-⭐ 65 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/pi-swarm) · 组织维护
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/pi-swarm) · 组织维护
 
 **Pi 扩展：在消息板上协作的多 agent 编程团队**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/pi-swarm 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 6 --> 70
-    line [11, 41, 58, 65]
+    title "huggingface/pi-swarm 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 5 --> 78
+    line [11, 41, 58, 65, 72]
 ```
 
-2026-12-18 11 → 2026-12-21 65（+54）
+2026-12-18 11 → 2026-12-22 72（+61）
 
 
 ---

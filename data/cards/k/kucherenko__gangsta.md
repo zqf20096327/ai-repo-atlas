@@ -1,6 +1,6 @@
 # kucherenko/gangsta
 
-⭐ 90 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
+⭐ 89 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/kucherenko/gangsta) · [官网](https://gangsta.page) · 个人维护
 
 **面向开发者的规范驱动 AI Agent 技能框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kucherenko/gangsta 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
     y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    line [89, 90, 89]
 ```
 
-2026-11-22 89 → 2026-12-21 90（+1）
+2026-11-23 89 → 2026-12-22 89（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wizrads/MouseSeg
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/wizrads/MouseSeg) · [官网](https://mouseseg.joeyschulz.com) · 个人维护
 
 **小鼠 CT 器官与皮下肿瘤 3D 分割命令行工具，CPU 十秒内完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wizrads/MouseSeg 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-21 4（+1）
+2026-12-13 3 → 2026-12-22 4（+1）
 
 
 ---

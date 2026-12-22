@@ -45,13 +45,13 @@ Crow 是一个自托管的模块化 agentic 框架与 MCP 平台，基于 Model 
 
 ```mermaid
 xychart-beta
-    title "maestro-press/grajo 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 26 --> 30
-    line [27, 28, 29, 29]
+    title "maestro-press/grajo 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 27 --> 30
+    line [28, 29, 29]
 ```
 
-2026-11-22 27 → 2026-12-21 29（+2）
+2026-11-23 28 → 2026-12-22 29（+1）
 
 
 ---

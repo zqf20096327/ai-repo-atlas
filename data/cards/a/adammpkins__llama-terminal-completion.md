@@ -1,6 +1,6 @@
 # adammpkins/llama-terminal-completion
 
-⭐ 194 · Go · MIT · 推送 2026-05-31 · [GitHub](https://github.com/adammpkins/llama-terminal-completion) · [官网](https://adammpkins.github.io/llamaterm/) · 个人维护
+⭐ 194 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/adammpkins/llama-terminal-completion) · [官网](https://adammpkins.github.io/llamaterm/) · 个人维护
 
 **终端里的 AI 助手 CLI：接入任意 OpenAI 兼容 API 问答与生成命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adammpkins/llama-terminal-completion 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
     y-axis "stars" 192 --> 195
     line [193, 194, 194]
 ```
 
-2026-11-22 193 → 2026-12-21 194（+1）
+2026-11-23 193 → 2026-12-22 194（+1）
 
 
 ---

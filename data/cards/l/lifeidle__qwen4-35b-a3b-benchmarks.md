@@ -1,6 +1,6 @@
 # lifeidle/qwen4-35b-a3b-benchmarks
 
-⭐ 34 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
+⭐ 34 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **面向本地部署者的 Qwen4-35B-A3B 量化×硬件×引擎基准数据集**
 
@@ -40,6 +40,18 @@
 > L1: # Qwen4-35B-A3B Benchmark Matrix: Quantization × Hardware × Engine
 > L21: > 114 runs (84 community/author first-hand, 30 official/institutional); each carries three tags L1 hardware/VRAM x 
 > L25: > Main content: public "quant tier x hardware x engine" quick-reference tables and detail (below and BENCHMARKS.md)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lifeidle/qwen4-35b-a3b-benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-21 34 → 2026-12-22 34（+0）
 
 
 ---

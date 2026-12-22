@@ -1,6 +1,6 @@
 # liunian-Jay/Awesome-RAG
 
-⭐ 523 · 推送 2026-12-20 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
+⭐ 524 · 推送 2026-12-21 · [GitHub](https://github.com/liunian-Jay/Awesome-RAG) · 个人维护
 
 **面向 LLM 研究者的 RAG 论文与资源跟踪清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liunian-Jay/Awesome-RAG 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 520 --> 524
-    line [521, 522, 523, 523]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 520 --> 525
+    line [521, 522, 523, 524]
 ```
 
-2026-11-22 521 → 2026-12-21 523（+2）
+2026-11-23 521 → 2026-12-22 524（+3）
 
 
 ---

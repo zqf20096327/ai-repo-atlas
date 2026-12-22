@@ -1,6 +1,6 @@
 # icodehq/icode-dive
 
-⭐ 570 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
+⭐ 577 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
 **开源语音优先桌面操作 harness：语音驱动桌面动作与编码 agent**
 
@@ -45,13 +45,13 @@ iCode Dive 是开源的语音优先 computer-use harness：浮动的 Dive Bar、
 
 ```mermaid
 xychart-beta
-    title "icodehq/icode-dive 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 415 --> 584
-    line [429, 536, 561, 565, 570]
+    title "icodehq/icode-dive 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 415 --> 591
+    line [429, 536, 561, 565, 570, 577]
 ```
 
-2026-12-17 429 → 2026-12-21 570（+141）
+2026-12-17 429 → 2026-12-22 577（+148）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/rag-experiment-accelerator
 
-⭐ 321 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/microsoft/rag-experiment-accelerator) · [官网](https://github.com/microsoft/rag-experiment-accelerator) · 组织维护
+⭐ 321 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/rag-experiment-accelerator) · [官网](https://github.com/microsoft/rag-experiment-accelerator) · 组织维护
 
 **加速基于 Azure AI Search 与 RAG 模式的实验与评测工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/rag-experiment-accelerator 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-22"]
     y-axis "stars" 318 --> 322
     line [320, 319, 320, 321, 321]
 ```
 
-2026-11-22 320 → 2026-12-21 321（+1）
+2026-11-23 320 → 2026-12-22 321（+1）
 
 
 ---

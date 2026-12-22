@@ -1,6 +1,6 @@
 # capyBearista/opencode-plugins
 
-⭐ 10 · MDX · MPL-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/capyBearista/opencode-plugins) · [官网](https://github.com/capybearista/opencode-plugins/) · 个人维护
+⭐ 10 · MDX · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/capyBearista/opencode-plugins) · [官网](https://github.com/capybearista/opencode-plugins/) · 个人维护
 
 **为 OpenCode 终端编码代理提供独立安装的功能增强插件集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "capyBearista/opencode-plugins 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-21 10（+0）
+2026-12-10 10 → 2026-12-22 10（+0）
 
 
 ---

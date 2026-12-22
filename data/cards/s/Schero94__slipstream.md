@@ -1,6 +1,6 @@
 # Schero94/slipstream
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Schero94/slipstream) · [官网](https://schero94.github.io/slipstream/) · 个人维护
+⭐ 16 · Rust · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/Schero94/slipstream) · [官网](https://schero94.github.io/slipstream/) · 个人维护
 
 **从 SSD 流式加载 MoE 专家的 llama.cpp 分支，让 Mac 本地跑超 RAM 编码模型**
 
@@ -45,12 +45,12 @@ Slipstream 是 llama.cpp 的一个分支，将 MoE 专家权重放在 SSD 上按
 ```mermaid
 xychart-beta
     title "Schero94/slipstream 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 15, 15]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 15, 16]
 ```
 
-2026-11-22 11 → 2026-12-21 15（+4）
+2026-11-23 11 → 2026-12-22 16（+5）
 
 
 ---

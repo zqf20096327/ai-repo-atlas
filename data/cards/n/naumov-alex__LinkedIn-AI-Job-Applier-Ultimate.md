@@ -1,6 +1,6 @@
 # naumov-alex/LinkedIn-AI-Job-Applier-Ultimate
 
-⭐ 192 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
+⭐ 193 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/naumov-alex/LinkedIn-AI-Job-Applier-Ultimate) · 个人维护
 
 **求职者的 LinkedIn/Indeed 自动投递机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naumov-alex/LinkedIn-AI-Job-Applier-Ultimate 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 186 --> 193
-    line [187, 188, 189, 190, 191, 192, 192]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 186 --> 194
+    line [187, 188, 189, 190, 191, 192, 193]
 ```
 
-2026-11-22 187 → 2026-12-21 192（+5）
+2026-11-23 187 → 2026-12-22 193（+6）
 
 
 ---

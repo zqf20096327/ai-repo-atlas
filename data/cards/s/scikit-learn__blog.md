@@ -1,6 +1,6 @@
 # scikit-learn/blog
 
-⭐ 24 · SCSS · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/scikit-learn/blog) · [官网](https://blog.scikit-learn.org) · 组织维护
+⭐ 24 · SCSS · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/scikit-learn/blog) · [官网](https://blog.scikit-learn.org) · 组织维护
 
 **scikit-learn 官方博客的开发托管仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "scikit-learn/blog 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

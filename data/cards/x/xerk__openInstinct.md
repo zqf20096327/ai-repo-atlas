@@ -1,6 +1,6 @@
 # xerk/openInstinct
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/xerk/openInstinct) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-09 · [GitHub](https://github.com/xerk/openInstinct) · 个人维护
 
 **可自托管的个人 AI 助手：自带浏览器与终端，密码对模型保密**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xerk/openInstinct 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-19", "2026-12-22"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-12 3 → 2026-12-21 4（+1）
+2026-12-12 3 → 2026-12-22 3（+0）
 
 
 ---

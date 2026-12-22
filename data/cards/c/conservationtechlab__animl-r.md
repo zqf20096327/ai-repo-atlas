@@ -1,6 +1,6 @@
 # conservationtechlab/animl-r
 
-⭐ 26 · R · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/conservationtechlab/animl-r) · 组织维护
+⭐ 26 · R · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/conservationtechlab/animl-r) · 组织维护
 
 **相机陷阱图像/视频动物自动识别的 R 机器学习包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "conservationtechlab/animl-r 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 26（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # shaneconner/fold
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/shaneconner/fold) · [官网](https://shaneconner.com/projects/pi-fold/) · 个人维护
 
 **Pi 编码 agent 的无损上下文折叠扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shaneconner/fold 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 20（+1）
+2026-11-23 19 → 2026-12-22 20（+1）
 
 
 ---

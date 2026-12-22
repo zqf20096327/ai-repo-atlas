@@ -1,6 +1,6 @@
 # iFayens/ComfyUI-PuLID-Flux2
 
-⭐ 129 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/iFayens/ComfyUI-PuLID-Flux2) · 个人维护
+⭐ 130 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/iFayens/ComfyUI-PuLID-Flux2) · 个人维护
 
 **ComfyUI 节点：为 FLUX.2 图像生成保持人脸一致性**
 
@@ -45,13 +45,13 @@ PuLID 方法在 FLUX.2（Klein 4B/9B 与 Dev）上的 ComfyUI 自定义节点实
 
 ```mermaid
 xychart-beta
-    title "iFayens/ComfyUI-PuLID-Flux2 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 127 --> 130
-    line [128, 129, 129]
+    title "iFayens/ComfyUI-PuLID-Flux2 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 128 --> 131
+    line [129, 130]
 ```
 
-2026-11-22 128 → 2026-12-21 129（+1）
+2026-11-23 129 → 2026-12-22 130（+1）
 
 
 ---

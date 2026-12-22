@@ -1,6 +1,6 @@
 # bdaly3412/tokenscope
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/bdaly3412/tokenscope) · [官网](https://benjaminbaker.dev/work/tokenscope) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/bdaly3412/tokenscope) · [官网](https://benjaminbaker.dev/work/tokenscope) · 个人维护
 
 **本地优先的 AI Agent token 用量剖析器：定位上下文浪费与缓存低效**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bdaly3412/tokenscope 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-21 3（+0）
+2026-12-14 3 → 2026-12-22 3（+0）
 
 
 ---

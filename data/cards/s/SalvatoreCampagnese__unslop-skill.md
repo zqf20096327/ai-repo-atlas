@@ -1,6 +1,6 @@
 # SalvatoreCampagnese/unslop-skill
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SalvatoreCampagnese/unslop-skill) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/SalvatoreCampagnese/unslop-skill) · 个人维护
 
 **检测并修复 UI 与文案中的 AI 模板化痕迹的编码 agent 技能**
 
@@ -47,12 +47,12 @@ unslop 是一个面向编码 agent（Claude Code 及任何读取 SKILL.md 的 ag
 ```mermaid
 xychart-beta
     title "SalvatoreCampagnese/unslop-skill 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-22 12 → 2026-12-21 13（+1）
+2026-11-23 12 → 2026-12-22 14（+2）
 
 
 ---

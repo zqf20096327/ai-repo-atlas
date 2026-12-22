@@ -1,6 +1,6 @@
 # networking-incubator/coraza-kubernetes-operator
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
 
 **为 Kubernetes Gateways 提供声明式 WAF 管理的运维器**
 
@@ -45,12 +45,12 @@ Coraza Kubernetes Operator 通过 CRD 对 Kubernetes 集群上的 Web 应用防�
 ```mermaid
 xychart-beta
     title "networking-incubator/coraza-kubernetes-operator 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-22"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 24, 25, 25]
 ```
 
-2026-11-22 23 → 2026-12-21 25（+2）
+2026-11-23 23 → 2026-12-22 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # FareedKhan-dev/small-gpu
 
-⭐ 79 · SystemVerilog · MIT · 推送 2026-01-22 · [GitHub](https://github.com/FareedKhan-dev/small-gpu) · [官网](https://medium.com/@fareedkhandev/building-a-tiny-gpu-to-learn-understand-ai-hardware-engineering-for-ai-computation-fundamental-62bb08f2d1d1) · 个人维护
+⭐ 80 · SystemVerilog · MIT · 推送 2026-01-22 · [GitHub](https://github.com/FareedKhan-dev/small-gpu) · [官网](https://medium.com/@fareedkhandev/building-a-tiny-gpu-to-learn-understand-ai-hardware-engineering-for-ai-computation-fundamental-62bb08f2d1d1) · 个人维护
 
 **面向 AI 工程师的 GPU 硬件教程：用 SystemVerilog 从零构建迷你 GPU**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/small-gpu 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 75 --> 80
-    line [76, 78, 79, 79]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 75 --> 81
+    line [76, 78, 79, 80]
 ```
 
-2026-11-22 76 → 2026-12-21 79（+3）
+2026-11-23 76 → 2026-12-22 80（+4）
 
 
 ---

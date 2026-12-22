@@ -1,6 +1,6 @@
 # firstops-dev/whittle
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/firstops-dev/whittle) · [官网](https://github.com/firstops-dev/whittle) · 组织维护
+⭐ 62 · Go · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/firstops-dev/whittle) · [官网](https://github.com/firstops-dev/whittle) · 组织维护
 
 **为 Claude Code 压缩工具输出与路由模型以降低 token 用量的本地工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "firstops-dev/whittle 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-22 61 → 2026-12-21 61（+0）
+2026-11-23 61 → 2026-12-22 62（+1）
 
 
 ---

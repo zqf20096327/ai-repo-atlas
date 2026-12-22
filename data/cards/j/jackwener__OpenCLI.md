@@ -1,10 +1,10 @@
 # jackwener/OpenCLI
 
-⭐ 33,652 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
+⭐ 33,697 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jackwener/OpenCLI) · [官网](https://opencli.info/) · 个人维护 · 中文 README
 
-**把任意网站变成 CLI，供人与 AI 代理自动化已登录的 Chrome**
+**给开发者的网站转 CLI 工具，让 AI agent 操控已登录 Chrome**
 
-通用浏览器自动化 CLI（Apache-2.0），内置 170+ 站点适配器（Bilibili、知乎、Reddit、HackerNews 等），并提供通用浏览器原语（导航、点击、填表、抽取、截图）。命令默认输出 JSON，供 AI 代理（Claude Code、Cursor）通过安装技能调用，复用用户已登录的 Chrome 会话，无需导出 cookie。桌面端提供 OpenCLIApp（macOS/Windows 安装包），CLI 场景通过 npm 全局安装，要求 Node.js ≥ 20.18.1，并需安装 Browser Bridge 浏览器扩展。另提供适配器编写与修复技能。
+通用浏览器自动化 CLI：将网站转换为确定性命令行接口，并让 AI agent（Claude Code、Cursor 等）通过已登录 Chrome 操作网页。内置 170+ 站点适配器（Bilibili、知乎、Reddit 等），提供 opencli browser 原语（导航、点击、填表、提取、截图）。命令默认输出 JSON，带退出码契约。通过 Browser Bridge 扩展加本地守护进程连接 Chrome/Edge/Brave/Arc；可经 npm 全局安装或使用 OpenCLIApp 桌面应用，npm 安装需 Node.js >= 20.18.1。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- 170+ 内置站点适配器，命令默认输出 JSON 并带统一错误结构
-- opencli-browser 技能让 AI 代理通过已登录 Chrome 操作任意页面
-- opencli-adapter-author / opencli-autofix 技能支持编写与修复适配器
-- 提供桌面应用 OpenCLIApp（系统托盘、诊断、更新、会话保活）
+- 170+ 内置站点适配器，覆盖 Bilibili、知乎、小红书、Twitter/X 等
+- opencli-browser 技能让 agent 通过登录态 Chrome 导航、点击、填表、提取
+- 命令默认 JSON 输出并带结构化错误契约（ok/error/hint）
+- 提供 opencli-adapter-author / opencli-autofix 等技能编写与修复适配器
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 代理代替我操作已登录的网站页面
-- 用命令行抓取 Bilibili/知乎/HackerNews 等站点内容
-- 为未覆盖的网站编写并测试自己的适配器
-- 在 CI/服务器上以 CLI 方式批量访问网页数据
+- 让 AI agent 代我操作需登录的网站（查通知、填表单）
+- 把常用网站操作固化成可复用的命令行命令
+- 为新站点编写适配器或自动修复失效的内置适配器
 
 ## 场景标签
 
@@ -45,22 +44,22 @@
 
 ## 证据(README 行号)
 
-> L30: OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-
-> L166: OpenCLI's browser commands are designed to be used by AI Agents — not run manually. Install skills into your AI ag
-> L35: - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor
+> L34: OpenCLI is a **general-purpose browser automation CLI for AI agents** and an **agent-browser alternative** (Apache-
+> L39: - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor
+> L170: OpenCLI's browser commands are designed to be used by AI Agents — not run manually. Install skills into your AI ag
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jackwener/OpenCLI 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 30973 --> 33895
-    line [31216, 31225, 31244, 31281, 31309, 31342, 31356, 31391, 31516, 31553, 31574, 31605, 31766, 31891, 32303, 33051, 33106, 33197, 33253, 33359, 33477, 33518, 33582, 33609, 33627, 33652]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 30978 --> 33944
+    line [31225, 31244, 31281, 31309, 31342, 31356, 31391, 31516, 31553, 31574, 31605, 31766, 31891, 32303, 33051, 33106, 33197, 33253, 33359, 33477, 33518, 33582, 33609, 33627, 33652, 33697]
 ```
 
-2026-11-22 31,216 → 2026-12-21 33,652（+2,436）
+2026-11-23 31,225 → 2026-12-22 33,697（+2,472）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e17c3be5a0ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af884dc76fa6` · [字段定义](../../DATASET.md)*

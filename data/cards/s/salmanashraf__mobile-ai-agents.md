@@ -1,6 +1,6 @@
 # salmanashraf/mobile-ai-agents
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
 **移动应用开发的 AI 代理工具集：规划到真机验证**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "salmanashraf/mobile-ai-agents 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 40, 41, 41]
+    title "salmanashraf/mobile-ai-agents 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41, 41]
 ```
 
-2026-11-22 37 → 2026-12-21 41（+4）
+2026-11-23 38 → 2026-12-22 41（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # hyperautomationlabs-a11y/ai-engineer-map
 
-⭐ 3 · HTML · MIT · 推送 2026-11-05 · [GitHub](https://github.com/hyperautomationlabs-a11y/ai-engineer-map) · [官网](https://hyperautomationlabs.co/university/ai-engineer-map) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **AI 工程师学习路线图：229 个概念按前置关系连接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

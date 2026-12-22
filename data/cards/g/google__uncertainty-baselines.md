@@ -1,6 +1,6 @@
 # google/uncertainty-baselines
 
-⭐ 1,607 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/google/uncertainty-baselines) · 组织维护
+⭐ 1,607 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/uncertainty-baselines) · 组织维护
 
 **深度学习不确定性与鲁棒性基准方法实现库，面向科研者**
 
@@ -44,13 +44,13 @@ Google 维护的不确定性与鲁棒性基准集合：提供标准与先进方�
 
 ```mermaid
 xychart-beta
-    title "google/uncertainty-baselines 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-21"]
+    title "google/uncertainty-baselines 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-22"]
     y-axis "stars" 1600 --> 1608
-    line [1602, 1601, 1602, 1603, 1605, 1607, 1607]
+    line [1601, 1602, 1603, 1605, 1607, 1607]
 ```
 
-2026-11-22 1,602 → 2026-12-21 1,607（+5）
+2026-11-23 1,601 → 2026-12-22 1,607（+6）
 
 
 ---

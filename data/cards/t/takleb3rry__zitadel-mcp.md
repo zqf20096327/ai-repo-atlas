@@ -1,6 +1,6 @@
 # takleb3rry/zitadel-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/takleb3rry/zitadel-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/takleb3rry/zitadel-mcp) · 个人维护
 
 **让 AI 工具用自然语言管理 Zitadel 身份平台的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "takleb3rry/zitadel-mcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 13（+1）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

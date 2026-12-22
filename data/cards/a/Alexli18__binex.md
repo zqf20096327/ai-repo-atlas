@@ -1,6 +1,6 @@
 # Alexli18/binex
 
-⭐ 64 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
 
 **本地优先的 AI agent 工作流可视化编排与调试运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Alexli18/binex 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 62 --> 65
     line [64, 63, 64, 64]
 ```
 
-2026-11-22 64 → 2026-12-21 64（+0）
+2026-11-23 64 → 2026-12-22 64（+0）
 
 
 ---

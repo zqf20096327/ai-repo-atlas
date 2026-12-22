@@ -1,6 +1,6 @@
 # ammaarreshi/SkyRoads-Codex
 
-⭐ 198 · Rust · 推送 2026-03-08 · [GitHub](https://github.com/ammaarreshi/SkyRoads-Codex) · 个人维护
+⭐ 199 · Rust · 推送 2026-03-08 · [GitHub](https://github.com/ammaarreshi/SkyRoads-Codex) · 个人维护
 
 **用 Codex 辅助逆向 DOS 游戏 SkyRoads 并用 Rust 原生重制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ammaarreshi/SkyRoads-Codex 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-21"]
-    y-axis "stars" 196 --> 199
-    line [197, 198, 197, 198, 198]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-22"]
+    y-axis "stars" 196 --> 200
+    line [197, 198, 197, 198, 199]
 ```
 
-2026-11-22 197 → 2026-12-21 198（+1）
+2026-11-23 197 → 2026-12-22 199（+2）
 
 
 ---

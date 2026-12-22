@@ -1,6 +1,6 @@
 # ShaoDingBao/ComfyUI-MoBack
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/ShaoDingBao/ComfyUI-MoBack) · [官网](https://orange-3dv-team.github.io/MoBack/) · 组织维护
 
 **ComfyUI 节点：4 步无掩码替换视频背景并重新打光**
 
@@ -44,13 +44,13 @@ MoBack-Turbo 模型的官方 ComfyUI 节点插件，提供文本引导背景替�
 
 ```mermaid
 xychart-beta
-    title "ShaoDingBao/ComfyUI-MoBack 星数(近 10 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 0 --> 113
-    line [7, 15, 21, 32, 54, 63, 83, 88, 98, 104]
+    title "ShaoDingBao/ComfyUI-MoBack 星数(近 11 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 130
+    line [7, 15, 21, 32, 54, 63, 83, 88, 98, 104, 119]
 ```
 
-2026-12-12 7 → 2026-12-21 104（+97）
+2026-12-12 7 → 2026-12-22 119（+112）
 
 
 ---

@@ -1,6 +1,6 @@
 # EliisWilis/Frostgate
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/EliisWilis/Frostgate) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/EliisWilis/Frostgate) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 用的本地隐私网关，减少数据外泄**
 
@@ -39,6 +39,18 @@
 
 > L16: Frostgate is an early-stage local gateway for AI coding agents, designed to help reduce accidental user-data exposu
 > L78: Built-in Chat Completions destinations are **OpenAI, OpenRouter, Groq, Google, Cerebras, loopback-only Ollama, and 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EliisWilis/Frostgate 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
 
 
 ---

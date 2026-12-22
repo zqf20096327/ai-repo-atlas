@@ -1,6 +1,6 @@
 # Aimino-Tech/opendocswork-mcp
 
-⭐ 167 · Rust · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/Aimino-Tech/opendocswork-mcp) · [官网](https://github.com/Aimino-Tech/opendocwork-mcp) · 组织维护
+⭐ 168 · Rust · GPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/Aimino-Tech/opendocswork-mcp) · [官网](https://github.com/Aimino-Tech/opendocwork-mcp) · 组织维护
 
 **Rust 实现的 Office/PDF 文档处理 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aimino-Tech/opendocswork-mcp 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-20", "2026-12-22"]
     y-axis "stars" 164 --> 169
-    line [165, 166, 167, 168, 167, 167]
+    line [165, 166, 167, 168, 167, 168]
 ```
 
-2026-11-22 165 → 2026-12-21 167（+2）
+2026-11-23 165 → 2026-12-22 168（+3）
 
 
 ---

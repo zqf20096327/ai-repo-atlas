@@ -1,6 +1,6 @@
 # tymas365-debug/opencode-studio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tymas365-debug/opencode-studio) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tymas365-debug/opencode-studio) · [官网](https://tymas365-debug.github.io/opencode-studio/) · 个人维护 · 中文 README
 
 **OpenCode 的桌面 GUI 客户端：语音播报、问题卡片与会话搜索**
 
@@ -41,6 +41,18 @@
 > L9: **Hear your agent's answers, answer its questions in one click, and find any conversation again.** OpenCode Studio i
 > L11: Studio does not replace OpenCode. It shows the real thing: messages, tool calls, tokens, sessions and checks come f
 > L56: 1. Have **OpenCode** installed and working in a terminal - it is the only dependency.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tymas365-debug/opencode-studio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
 
 
 ---

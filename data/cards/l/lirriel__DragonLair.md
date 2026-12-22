@@ -1,6 +1,6 @@
 # lirriel/DragonLair
 
-⭐ 4 · Swift · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/lirriel/DragonLair) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 iOS 用户把截图转为书籍/影视等书签的应用**
 
@@ -11,7 +11,7 @@ iOS 原生应用，将用户截取的屏幕截图识别为书签条目：调用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

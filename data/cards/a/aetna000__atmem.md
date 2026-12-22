@@ -1,6 +1,6 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
 
 **AI agent 团队的共享记忆库：检索、隔离污染记忆、权限审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aetna000/atmem 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 14 --> 28
     line [15, 16, 17, 27, 27]
 ```
 
-2026-11-22 15 → 2026-12-21 27（+12）
+2026-11-23 15 → 2026-12-22 27（+12）
 
 
 ---

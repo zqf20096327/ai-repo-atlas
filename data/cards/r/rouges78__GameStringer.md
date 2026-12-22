@@ -1,6 +1,6 @@
 # rouges78/GameStringer
 
-⭐ 150 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/rouges78/GameStringer) · [官网](https://gamestringer.ai) · 个人维护
+⭐ 149 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/rouges78/GameStringer) · [官网](https://gamestringer.ai) · 个人维护
 
 **面向玩家的游戏文本 AI 翻译桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rouges78/GameStringer 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-22"]
     y-axis "stars" 143 --> 152
-    line [144, 145, 146, 148, 149, 151, 150, 150]
+    line [144, 145, 146, 148, 149, 151, 150, 149]
 ```
 
-2026-11-22 144 → 2026-12-21 150（+6）
+2026-11-23 144 → 2026-12-22 149（+5）
 
 
 ---

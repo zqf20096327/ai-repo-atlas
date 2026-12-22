@@ -1,6 +1,6 @@
 # MinghuiChen43/awesome-trustworthy-deep-learning
 
-⭐ 395 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
+⭐ 396 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
 
 **可信深度学习论文策展清单，按主题分类持续更新**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MinghuiChen43/awesome-trustworthy-deep-learning 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 393 --> 396
-    line [394, 395, 395]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 393 --> 397
+    line [394, 395, 396]
 ```
 
-2026-11-22 394 → 2026-12-21 395（+1）
+2026-11-23 394 → 2026-12-22 396（+2）
 
 
 ---

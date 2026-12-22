@@ -1,6 +1,6 @@
 # obaid1dev/Code-Security-Auditor-skill
 
-⭐ 6 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/obaid1dev/Code-Security-Auditor-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 AI 代码安全审计技能：定位漏洞并应用最小修复补丁**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

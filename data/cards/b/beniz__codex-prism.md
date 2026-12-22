@@ -1,6 +1,6 @@
 # beniz/codex-prism
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/beniz/codex-prism) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/beniz/codex-prism) · 个人维护
 
 **科研写作桌面应用：并行 Codex 会话协作写 LaTeX 论文/幻灯片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beniz/codex-prism 星数(近 7 点)"
-    x-axis ["2026-10-26", "2026-11-08", "2026-11-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 4 --> 12
-    line [5, 6, 8, 11, 10, 11, 11]
+    x-axis ["2026-10-27", "2026-11-08", "2026-11-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 8, 11, 10, 11, 12]
 ```
 
-2026-10-26 5 → 2026-12-21 11（+6）
+2026-10-27 5 → 2026-12-22 12（+7）
 
 
 ---

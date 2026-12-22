@@ -1,6 +1,6 @@
 # heerte869-droid/qwen4-mlx-qat
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/heerte869-droid/qwen4-mlx-qat) · [官网](https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX) · 个人维护
 
 **面向 Mac 用户的 Qwen4-35B-A3B MLX 量化审计与启动工具包**
 
@@ -40,6 +40,18 @@
 > L3: **Zero-Drift Native-BF16 Pure-KL QAT Recipe, Zero-Download MLX Safetensors Auditor, and Auto-Tuned Apple Silicon (`S
 > L56: `qwen4-mlx-audit` reads **only the Safetensors JSON headers via HTTP Range requests** (~200 KB total) on **any** Hu
 > L116: ## 3. One-Command Auto-Tuned Apple Silicon Launcher
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heerte869-droid/qwen4-mlx-qat 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

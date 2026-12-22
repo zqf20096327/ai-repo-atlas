@@ -1,6 +1,6 @@
 # PxA-Labs/safetypulse
 
-⭐ 6 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/PxA-Labs/safetypulse) · [官网](https://huggingface.co/blog/purvansh01/safetypulse-safety-drift-monitor) · 组织维护
+⭐ 6 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PxA-Labs/safetypulse) · [官网](https://huggingface.co/blog/purvansh01/safetypulse-safety-drift-monitor) · 组织维护
 
 **LLM 微调安全漂移的早期预警与修复审计工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PxA-Labs/safetypulse 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-11-22 6 → 2026-12-21 6（+0）
+2026-11-23 6 → 2026-12-22 6（+0）
 
 
 ---

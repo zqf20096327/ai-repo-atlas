@@ -41,6 +41,18 @@
 > L12: Omega Helix (`ollm` / `ollm-gb10`, with the local **`Omega Studio`** desktop app) is not a SaaS framework or a libr
 > L16: > **Repo Scope & Language Disclosure:** `omega-helix` is the standalone pure-Omega LLM training, DNA specialist, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drakestapleton/omega-helix 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7037daa09d9e` · [字段定义](../../DATASET.md)*

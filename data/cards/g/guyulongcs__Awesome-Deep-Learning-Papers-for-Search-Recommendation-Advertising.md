@@ -1,6 +1,6 @@
 # guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising
 
-⭐ 2,642 · Python · 推送 2026-12-12 · [GitHub](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) · 个人维护
+⭐ 2,644 · Python · 推送 2026-12-12 · [GitHub](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) · 个人维护
 
 **面向工业搜索/推荐/广告的深度学习排序论文清单**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2635 --> 2643
-    line [2636, 2637, 2638, 2639, 2638, 2639, 2640, 2641, 2642, 2641, 2642]
+    title "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2635 --> 2645
+    line [2636, 2637, 2638, 2639, 2638, 2639, 2640, 2641, 2642, 2641, 2642, 2644]
 ```
 
-2026-11-22 2,636 → 2026-12-21 2,642（+6）
+2026-11-23 2,636 → 2026-12-22 2,644（+8）
 
 
 ---

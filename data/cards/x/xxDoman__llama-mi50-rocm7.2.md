@@ -1,6 +1,6 @@
 # xxDoman/llama-mi50-rocm7.2
 
-⭐ 3 · Shell · 推送 2026-12-08 · [GitHub](https://github.com/xxDoman/llama-mi50-rocm7.2) · 个人维护
+⭐ 4 · Shell · 推送 2026-12-08 · [GitHub](https://github.com/xxDoman/llama-mi50-rocm7.2) · 个人维护
 
 **为 MI50/MI60/Radeon VII (gfx906) 预构建的 llama.cpp Docker 镜像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xxDoman/llama-mi50-rocm7.2 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 4（+1）
 
 
 ---

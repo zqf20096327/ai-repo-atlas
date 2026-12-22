@@ -1,6 +1,6 @@
 # Nikhil-creat/synthetic-data-pipeline
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Nikhil-creat/synthetic-data-pipeline) · [官网](https://nikhil-creat.github.io/synthetic-data-pipeline/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向严重不平衡数据集的 agentic 合成数据流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

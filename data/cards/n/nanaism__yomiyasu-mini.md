@@ -1,6 +1,6 @@
 # nanaism/yomiyasu-mini
 
-⭐ 31 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-mini) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/nanaism/yomiyasu-mini) · 个人维护
 
 **精简版日语 AI 文风推敲技能，适配字数受限的 agent 环境**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nanaism/yomiyasu-mini 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 23 --> 32
-    line [24, 25, 26, 27, 28, 29, 30, 31, 31]
+    title "nanaism/yomiyasu-mini 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 24 --> 33
+    line [25, 26, 27, 28, 29, 30, 31, 32]
 ```
 
-2026-11-22 24 → 2026-12-21 31（+7）
+2026-11-23 25 → 2026-12-22 32（+7）
 
 
 ---

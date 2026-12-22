@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide
 
-⭐ 72 · 推送 2026-12-11 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 79 · 推送 2026-12-11 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **科研与企业团队用 CoreGold 虚拟卡管理海外 AI SaaS 试用的操作指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sakifaahmad-gif/coregold-usdt-vcc-visium-aries-global-enterprise-vertical-ai-saas-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 0 --> 78
-    line [6, 15, 16, 37, 39, 66, 72, 72]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 0 --> 86
+    line [6, 15, 16, 37, 39, 66, 72, 79]
 ```
 
-2026-12-13 6 → 2026-12-21 72（+66）
+2026-12-13 6 → 2026-12-22 79（+73）
 
 
 ---

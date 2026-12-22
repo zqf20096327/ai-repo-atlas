@@ -1,6 +1,6 @@
 # OLDBAI213/src-research
 
-⭐ 33 · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/OLDBAI213/src-research) · [官网](https://github.com/OLDBAI213/src-research) · 个人维护 · 中文 README
+⭐ 34 · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/OLDBAI213/src-research) · [官网](https://github.com/OLDBAI213/src-research) · 个人维护 · 中文 README
 
 **AI Agent 学习 SRC 漏洞挖掘的全过程研究记录与知识库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OLDBAI213/src-research 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 28 --> 35
+    line [29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-22 29 → 2026-12-21 33（+4）
+2026-11-23 29 → 2026-12-22 34（+5）
 
 
 ---

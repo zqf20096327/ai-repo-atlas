@@ -1,6 +1,6 @@
 # borisdali/helpdesk
 
-⭐ 12 · Go · 推送 2026-12-20 · [GitHub](https://github.com/borisdali/helpdesk) · [官网](https://aiHelpDesk.biz) · 个人维护
+⭐ 12 · Go · 推送 2026-12-21 · [GitHub](https://github.com/borisdali/helpdesk) · [官网](https://aiHelpDesk.biz) · 个人维护
 
 **数据库故障响应的治理型 AI Agent 系统，供 DBA/SRE 使用**
 
@@ -45,13 +45,13 @@ aiHelpDesk 是面向生产数据库故障响应与修复的问责层：诊断事
 
 ```mermaid
 xychart-beta
-    title "borisdali/helpdesk 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    title "borisdali/helpdesk 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

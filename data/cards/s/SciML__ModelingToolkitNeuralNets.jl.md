@@ -45,12 +45,12 @@ ModelingToolkitNeuralNets.jl 是一个 Julia 包，用于创建类似 MTKStandar
 ```mermaid
 xychart-beta
     title "SciML/ModelingToolkitNeuralNets.jl 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-22 43 → 2026-12-21 43（+0）
+2026-11-23 43 → 2026-12-22 43（+0）
 
 
 ---

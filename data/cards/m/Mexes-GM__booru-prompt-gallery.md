@@ -1,6 +1,6 @@
 # Mexes-GM/booru-prompt-gallery
 
-⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Mexes-GM/booru-prompt-gallery) · [官网](https://booru-prompt-gallery.vercel.app/) · 个人维护
+⭐ 36 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mexes-GM/booru-prompt-gallery) · [官网](https://booru-prompt-gallery.vercel.app/) · 个人维护
 
 **为图像生成者从 booru 站点提取并清洗可用提示词**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mexes-GM/booru-prompt-gallery 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-10", "2026-12-21"]
+    title "Mexes-GM/booru-prompt-gallery 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-21", "2026-12-22"]
     y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36]
+    line [33, 34, 35, 36, 36]
 ```
 
-2026-11-22 33 → 2026-12-21 36（+3）
+2026-11-23 33 → 2026-12-22 36（+3）
 
 
 ---

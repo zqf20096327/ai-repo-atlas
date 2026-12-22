@@ -1,6 +1,6 @@
 # Iturintel/qix
 
-⭐ 117 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Iturintel/qix) · [官网](https://iturintel.github.io/qix/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自调优 GPU 的 LLM 推理引擎，一条命令启动推理服务**
 
@@ -11,7 +11,7 @@ qix 是本地 LLM 推理引擎：启动时读取 GPU 与 checkpoint，自动选�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

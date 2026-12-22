@@ -1,6 +1,6 @@
 # codeably-ai/codeably
 
-⭐ 53 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
+⭐ 55 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/codeably-ai/codeably) · [官网](https://codeably.ai) · 个人维护
 
 **自托管的 agentic 软件工厂：工单进去，验证过的 PR 出来**
 
@@ -45,12 +45,12 @@ codeably 是一个开源 agentic 软件工厂：从任务跟踪器读取工单�
 ```mermaid
 xychart-beta
     title "codeably-ai/codeably 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 46 --> 54
-    line [47, 50, 51, 53, 53]
+    x-axis ["2026-12-02", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 46 --> 56
+    line [47, 50, 51, 53, 55]
 ```
 
-2026-12-02 47 → 2026-12-21 53（+6）
+2026-12-02 47 → 2026-12-22 55（+8）
 
 
 ---

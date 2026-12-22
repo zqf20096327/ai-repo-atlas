@@ -1,6 +1,6 @@
 # dev-aly3n/aipager
 
-⭐ 25 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
 
 **通过 Telegram 在手机上远程操控本机 Claude Code 会话**
 
@@ -46,12 +46,12 @@ aipager 在用户自己的计算机上运行一个守护进程，把 Telegram �
 ```mermaid
 xychart-beta
     title "dev-aly3n/aipager 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-22"]
     y-axis "stars" 20 --> 26
     line [21, 22, 25, 25]
 ```
 
-2026-11-22 21 → 2026-12-21 25（+4）
+2026-11-23 21 → 2026-12-22 25（+4）
 
 
 ---

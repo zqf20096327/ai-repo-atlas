@@ -45,13 +45,13 @@ Toston（原 Cleverbill.ing）的后端服务：记录支出、收入与转账�
 
 ```mermaid
 xychart-beta
-    title "Toston-App/lake 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "Toston-App/lake 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 22 --> 25
-    line [23, 24]
+    line [23, 24, 24]
 ```
 
-2026-11-22 23 → 2026-12-21 24（+1）
+2026-11-23 23 → 2026-12-22 24（+1）
 
 
 ---

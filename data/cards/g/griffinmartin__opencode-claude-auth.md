@@ -1,6 +1,6 @@
 # griffinmartin/opencode-claude-auth
 
-⭐ 1,330 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/griffinmartin/opencode-claude-auth) · 个人维护
+⭐ 1,331 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/griffinmartin/opencode-claude-auth) · 个人维护
 
 **OpenCode 2 插件：复用 Claude Code 订阅凭据登录 Anthropic**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "griffinmartin/opencode-claude-auth 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 1325 --> 1331
-    line [1328, 1327, 1328, 1329, 1328, 1326, 1327, 1328, 1329, 1330]
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 1325 --> 1332
+    line [1327, 1328, 1329, 1328, 1326, 1327, 1328, 1329, 1330, 1331]
 ```
 
-2026-11-22 1,328 → 2026-12-21 1,330（+2）
+2026-11-23 1,327 → 2026-12-22 1,331（+4）
 
 
 ---

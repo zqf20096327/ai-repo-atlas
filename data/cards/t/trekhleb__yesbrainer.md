@@ -1,6 +1,6 @@
 # trekhleb/yesbrainer
 
-⭐ 39 · HTML · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/trekhleb/yesbrainer) · [官网](https://yesbrainer.ai) · 个人维护
+⭐ 38 · HTML · AGPL-3.0 · 推送 2026-10-11 · [GitHub](https://github.com/trekhleb/yesbrainer) · [官网](https://yesbrainer.ai) · 个人维护
 
 **浏览器端多模型议事应用：一个问题并发多模型辩论出共识或裁决**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trekhleb/yesbrainer 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 37 --> 41
-    line [38, 39, 40, 39, 39]
+    line [38, 39, 40, 39, 38]
 ```
 
-2026-11-22 38 → 2026-12-21 39（+1）
+2026-11-23 38 → 2026-12-22 38（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gabe-santana/arkdraw
 
-⭐ 50 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/gabe-santana/arkdraw) · [官网](https://arkdraw.com/) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/gabe-santana/arkdraw) · [官网](https://arkdraw.com/) · 个人维护
 
 **带 AI 助手的本地优先开源图表编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gabe-santana/arkdraw 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 43 --> 51
-    line [44, 45, 46, 47, 49, 50, 50]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-17", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 43 --> 52
+    line [44, 45, 46, 47, 49, 50, 51]
 ```
 
-2026-11-22 44 → 2026-12-21 50（+6）
+2026-11-23 44 → 2026-12-22 51（+7）
 
 
 ---

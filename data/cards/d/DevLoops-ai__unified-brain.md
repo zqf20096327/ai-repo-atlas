@@ -1,6 +1,6 @@
 # DevLoops-ai/unified-brain
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/DevLoops-ai/unified-brain) · [官网](https://www.devloops.ai) · 个人维护
 
 **给编码 agent 的 SQLite 持久记忆层，做低成本证据检索**
 
@@ -46,12 +46,12 @@ DevLoops 开源的编码 agent 感知层架构：为 agent 提供 SQLite 本地�
 ```mermaid
 xychart-beta
     title "DevLoops-ai/unified-brain 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 36 --> 43
     line [37, 38, 39, 42, 42]
 ```
 
-2026-11-22 37 → 2026-12-21 42（+5）
+2026-11-23 37 → 2026-12-22 42（+5）
 
 
 ---

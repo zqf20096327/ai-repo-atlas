@@ -1,6 +1,6 @@
 # yuzeguitarist/Deck
 
-⭐ 1,561 · Swift · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
+⭐ 1,561 · Swift · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
 
 **macOS 隐私优先的原生剪贴板管理器，内置 AI 语义搜索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yuzeguitarist/Deck 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 1541 --> 1562
     line [1543, 1542, 1544, 1550, 1553, 1555, 1560, 1561, 1561]
 ```
 
-2026-12-12 1,543 → 2026-12-21 1,561（+18）
+2026-12-12 1,543 → 2026-12-22 1,561（+18）
 
 
 ---

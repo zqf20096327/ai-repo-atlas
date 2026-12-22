@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain4j/langchain4j-community 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-21"]
+    title "langchain4j/langchain4j-community 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-21", "2026-12-22"]
     y-axis "stars" 229 --> 232
-    line [231, 230]
+    line [231, 230, 230]
 ```
 
-2026-12-03 231 → 2026-12-21 230（-1）
+2026-12-03 231 → 2026-12-22 230（-1）
 
 
 ---

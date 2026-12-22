@@ -1,6 +1,6 @@
 # a1exsun/dsh-council
 
-⭐ 160 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/a1exsun/dsh-council) · 个人维护
+⭐ 161 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/a1exsun/dsh-council) · 个人维护
 
 **DSH 多模型审议插件：独立作答、匿名互评、可审查的最终裁定**
 
@@ -45,13 +45,13 @@ DeepSeek Harness（dsh）的插件，实现多模型合议流程：2–8 个模�
 
 ```mermaid
 xychart-beta
-    title "a1exsun/dsh-council 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 157 --> 161
-    line [158, 159, 160]
+    title "a1exsun/dsh-council 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 157 --> 162
+    line [158, 159, 160, 161]
 ```
 
-2026-11-22 158 → 2026-12-21 160（+2）
+2026-11-23 158 → 2026-12-22 161（+3）
 
 
 ---

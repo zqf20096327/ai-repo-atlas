@@ -1,6 +1,6 @@
 # paiml/minimal-python
 
-⭐ 74 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
+⭐ 73 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
 
 **《minimal Python》书籍的公开配套源码，供读者练习**
 
@@ -45,12 +45,12 @@ Pragmatic AI Labs 出版的《minimal Python》一书的公开源码仓库，按
 ```mermaid
 xychart-beta
     title "paiml/minimal-python 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-22"]
     y-axis "stars" 72 --> 75
-    line [74, 73, 74, 74]
+    line [74, 73, 74, 73]
 ```
 
-2026-11-25 74 → 2026-12-21 74（+0）
+2026-11-25 74 → 2026-12-22 73（-1）
 
 
 ---

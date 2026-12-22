@@ -1,6 +1,6 @@
 # nguyenvuthientrang/cliffcompaction
 
-⭐ 84 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nguyenvuthientrang/cliffcompaction) · 组织维护
+⭐ 85 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/nguyenvuthientrang/cliffcompaction) · 组织维护
 
 **透明 API 代理：自动压缩长会话编码 agent 的上下文**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "nguyenvuthientrang/cliffcompaction 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 76 --> 85
-    line [77, 78, 80, 82, 83, 84]
+    title "nguyenvuthientrang/cliffcompaction 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 76 --> 86
+    line [77, 78, 80, 82, 83, 84, 85]
 ```
 
-2026-11-22 77 → 2026-12-21 84（+7）
+2026-11-23 77 → 2026-12-22 85（+8）
 
 
 ---

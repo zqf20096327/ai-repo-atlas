@@ -1,6 +1,6 @@
 # Mark-Life/telegram-claude-codex
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mark-Life/telegram-claude-codex) · [官网](https://andrey-markin.com/projects/telegram-claude) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mark-Life/telegram-claude-codex) · [官网](https://andrey-markin.com/projects/telegram-claude) · 个人维护
 
 **在 VPS 上通过 Telegram bot 运行 Claude Code/Codex 的接入层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mark-Life/telegram-claude-codex 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

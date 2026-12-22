@@ -1,6 +1,6 @@
 # zJay26/douyin-skills
 
-⭐ 60 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zJay26/douyin-skills) · 个人维护 · 中文 README
+⭐ 61 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zJay26/douyin-skills) · 个人维护 · 中文 README
 
 **给 Agent 技能接抖音网页操作的本地技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zJay26/douyin-skills 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-16", "2026-12-22"]
     y-axis "stars" 59 --> 63
-    line [62, 61, 60, 60]
+    line [62, 61, 60, 61]
 ```
 
-2026-11-22 62 → 2026-12-21 60（-2）
+2026-11-23 62 → 2026-12-22 61（-1）
 
 
 ---

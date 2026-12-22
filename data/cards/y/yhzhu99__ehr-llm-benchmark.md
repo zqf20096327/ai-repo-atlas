@@ -46,12 +46,12 @@ npj Digital Medicine 2026 论文 ClinicRealm 的官方代码仓库：在 MIMIC-I
 ```mermaid
 xychart-beta
     title "yhzhu99/ehr-llm-benchmark 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 16（+1）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

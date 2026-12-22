@@ -1,6 +1,6 @@
 # tgm-team/tgm
 
-⭐ 129 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/tgm-team/tgm) · [官网](https://tgm.readthedocs.io/en/latest/) · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tgm-team/tgm) · [官网](https://tgm.readthedocs.io/en/latest/) · 组织维护
 
 **时序图机器学习研究库：动态图上高效训练与原型开发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tgm-team/tgm 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-15", "2026-12-22"]
     y-axis "stars" 124 --> 130
     line [126, 125, 127, 128, 129, 129]
 ```
 
-2026-11-22 126 → 2026-12-21 129（+3）
+2026-11-23 126 → 2026-12-22 129（+3）
 
 
 ---

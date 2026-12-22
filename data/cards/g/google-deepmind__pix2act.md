@@ -1,6 +1,6 @@
 # google-deepmind/pix2act
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/google-deepmind/pix2act) · 组织维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-09-09 · [GitHub](https://github.com/google-deepmind/pix2act) · 组织维护
 
 **GUI 指令跟随模型代码：从像素截图生成界面操作**
 
@@ -45,12 +45,12 @@ NeurIPS 2023 论文 From Pixels to UI Actions 的官方代码库。基于 Pix2St
 ```mermaid
 xychart-beta
     title "google-deepmind/pix2act 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 61 --> 63
-    line [62, 62]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 60 --> 63
+    line [62, 61]
 ```
 
-2026-11-22 62 → 2026-12-21 62（+0）
+2026-11-23 62 → 2026-12-22 61（-1）
 
 
 ---

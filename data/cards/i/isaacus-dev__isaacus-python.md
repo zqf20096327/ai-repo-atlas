@@ -1,6 +1,6 @@
 # isaacus-dev/isaacus-python
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/isaacus-dev/isaacus-python) · [官网](https://docs.isaacus.com) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/isaacus-dev/isaacus-python) · [官网](https://docs.isaacus.com) · 组织维护
 
 **面向 Isaacus 法律 AI API 的 Python SDK，供开发者接入**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "isaacus-dev/isaacus-python 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

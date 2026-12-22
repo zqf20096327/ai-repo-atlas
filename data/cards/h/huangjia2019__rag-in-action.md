@@ -1,6 +1,6 @@
 # huangjia2019/rag-in-action
 
-⭐ 868 · Jupyter Notebook · 推送 2026-08-25 · [GitHub](https://github.com/huangjia2019/rag-in-action) · [官网](https://u.geekbang.org/subject/airag/1009927) · 个人维护 · 中文 README
+⭐ 869 · Jupyter Notebook · 推送 2026-08-25 · [GitHub](https://github.com/huangjia2019/rag-in-action) · [官网](https://u.geekbang.org/subject/airag/1009927) · 个人维护 · 中文 README
 
 **RAG 系统实战课程代码库：10 大组件模块化拆解与实操**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "huangjia2019/rag-in-action 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 859 --> 870
-    line [860, 861, 862, 864, 866, 867, 868, 869, 868, 868]
+    title "huangjia2019/rag-in-action 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 860 --> 870
+    line [861, 862, 864, 866, 867, 868, 869, 868, 869]
 ```
 
-2026-11-22 860 → 2026-12-21 868（+8）
+2026-11-23 861 → 2026-12-22 869（+8）
 
 
 ---

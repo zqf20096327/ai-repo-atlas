@@ -1,6 +1,6 @@
 # AnuragTimilsina/deutsch-cv-tailor
 
-⭐ 25 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AnuragTimilsina/deutsch-cv-tailor) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/AnuragTimilsina/deutsch-cv-tailor) · 个人维护
 
 **面向德国求职市场的本地 AI 简历定制工作室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnuragTimilsina/deutsch-cv-tailor 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 17 --> 26
-    line [18, 23, 24, 25, 25]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 17 --> 27
+    line [18, 23, 24, 25, 26]
 ```
 
-2026-12-10 18 → 2026-12-21 25（+7）
+2026-12-10 18 → 2026-12-22 26（+8）
 
 
 ---

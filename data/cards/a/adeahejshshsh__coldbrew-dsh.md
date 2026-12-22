@@ -1,6 +1,6 @@
 # adeahejshshsh/coldbrew-dsh
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/adeahejshshsh/coldbrew-dsh) · [官网](https://github.com/adeahejshshsh/coldbrew-dsh#readme) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/adeahejshshsh/coldbrew-dsh) · [官网](https://github.com/adeahejshshsh/coldbrew-dsh#readme) · 个人维护 · 中文 README
 
 **DeepSeekHarness 插件：三档强度提示词执行核与 86 条技能路由**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adeahejshshsh/coldbrew-dsh 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

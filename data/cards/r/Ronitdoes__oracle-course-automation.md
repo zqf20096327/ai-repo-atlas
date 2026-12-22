@@ -40,6 +40,18 @@
 > L3: Browser Agent is a Windows app that works through your Oracle Academy courses for you. It opens your classes, answer
 > L26: 1. **Provider** — pick `gemini`, `groq`, or `openai`. The app fills in the model by itself.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ronitdoes/oracle-course-automation 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-21 14 → 2026-12-22 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff6fad3506dc` · [字段定义](../../DATASET.md)*

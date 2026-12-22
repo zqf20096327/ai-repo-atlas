@@ -1,6 +1,6 @@
 # ankane/xgboost-ruby
 
-⭐ 122 · Ruby · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/ankane/xgboost-ruby) · 个人维护
+⭐ 122 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ankane/xgboost-ruby) · 个人维护
 
 **Ruby 版 XGBoost 绑定库：在 Ruby 中训练与预测梯度提升模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ankane/xgboost-ruby 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
     y-axis "stars" 120 --> 123
     line [121, 122, 122]
 ```
 
-2026-11-22 121 → 2026-12-21 122（+1）
+2026-11-23 121 → 2026-12-22 122（+1）
 
 
 ---

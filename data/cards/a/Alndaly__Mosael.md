@@ -1,6 +1,6 @@
 # Alndaly/Mosael
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Alndaly/Mosael) · [官网](https://mosael.com) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Alndaly/Mosael) · [官网](https://mosael.com) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI 视频创作软件：生成、剪辑、配音一站式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alndaly/Mosael 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-22"]
     y-axis "stars" 15 --> 19
     line [17, 18, 17, 18, 17, 16, 16]
 ```
 
-2026-11-22 17 → 2026-12-21 16（-1）
+2026-11-23 17 → 2026-12-22 16（-1）
 
 
 ---

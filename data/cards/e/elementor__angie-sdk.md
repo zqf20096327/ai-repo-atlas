@@ -1,6 +1,6 @@
 # elementor/angie-sdk
 
-⭐ 28 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/elementor/angie-sdk) · [官网](https://elementor.github.io/angie-sdk/demo/) · 组织维护
+⭐ 28 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/elementor/angie-sdk) · [官网](https://elementor.github.io/angie-sdk/demo/) · 组织维护
 
 **WordPress 插件开发者接入 Angie AI 助手的 MCP SDK**
 
@@ -46,12 +46,12 @@ Elementor 发布的 JavaScript SDK，用于扩展 WordPress AI 助手 Angie 的�
 ```mermaid
 xychart-beta
     title "elementor/angie-sdk 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-22 28 → 2026-12-21 28（+0）
+2026-11-23 28 → 2026-12-22 28（+0）
 
 
 ---

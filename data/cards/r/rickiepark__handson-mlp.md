@@ -1,6 +1,6 @@
 # rickiepark/handson-mlp
 
-⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/rickiepark/handson-mlp) · [官网](https://tensorflow.blog/handson-mlp/) · 个人维护
+⭐ 12 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rickiepark/handson-mlp) · [官网](https://tensorflow.blog/handson-mlp/) · 个人维护
 
 **《핸즈온 머신러닝》PyTorch 版书籍示例代码与习题解答仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rickiepark/handson-mlp 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-09 10 → 2026-12-21 12（+2）
+2026-12-09 10 → 2026-12-22 12（+2）
 
 
 ---

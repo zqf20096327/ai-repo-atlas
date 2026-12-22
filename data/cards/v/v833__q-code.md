@@ -1,6 +1,6 @@
 # v833/q-code
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/v833/q-code) · [官网](https://q-code.wq1115.com/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/v833/q-code) · [官网](https://q-code.wq1115.com/) · 个人维护 · 中文 README
 
 **面向开发者的命令行 Agent 框架，提供工具调用与多智能体协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "v833/q-code 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyegomez/Prometheus
 
-⭐ 17 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kyegomez/Prometheus) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/Prometheus) · [官网](https://discord.com/servers/agora-999382051935506503) · 个人维护
 
 **按自然语言描述生成想象生物 DNA 序列的 AI 模型**
 
@@ -46,12 +46,12 @@ Prometheus 是一个生成式 AI 模型，接受自然语言描述（如“粉�
 ```mermaid
 xychart-beta
     title "kyegomez/Prometheus 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

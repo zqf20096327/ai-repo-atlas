@@ -1,6 +1,6 @@
 # apowerb/apowerb
 
-⭐ 159 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/apowerb/apowerb) · [官网](https://docs.apowerb.com/) · 组织维护
+⭐ 160 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/apowerb/apowerb) · [官网](https://docs.apowerb.com/) · 组织维护
 
 **给开发/运营团队构建、编排与运行生产级 AI agent 的开源框架**
 
@@ -47,12 +47,12 @@ apowerb 是构建、运行和治理生产级 AI agent 的开源平台，核心�
 ```mermaid
 xychart-beta
     title "apowerb/apowerb 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 149 --> 161
-    line [150, 152, 153, 156, 160, 159, 159]
+    line [150, 152, 153, 156, 160, 159, 160]
 ```
 
-2026-11-22 150 → 2026-12-21 159（+9）
+2026-11-23 150 → 2026-12-22 160（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # MedITSolutionsKurman/llama-pruning
 
-⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MedITSolutionsKurman/llama-pruning) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MedITSolutionsKurman/llama-pruning) · 组织维护
 
 **给开发者裁剪稠密与 MoE 大模型的结构化剪枝工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MedITSolutionsKurman/llama-pruning 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-20 10 → 2026-12-21 10（+0）
+2026-12-20 10 → 2026-12-22 11（+1）
 
 
 ---

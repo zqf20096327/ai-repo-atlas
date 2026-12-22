@@ -43,13 +43,13 @@ AWS 官方 samples 组织发布的动手研讨会材料，包含数据并行与�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sagemaker-distributed-training-workshop 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 152 --> 155
-    line [153, 154, 154]
+    title "aws-samples/sagemaker-distributed-training-workshop 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 153 --> 155
+    line [154, 154]
 ```
 
-2026-11-22 153 → 2026-12-21 154（+1）
+2026-11-23 154 → 2026-12-22 154（+0）
 
 
 ---

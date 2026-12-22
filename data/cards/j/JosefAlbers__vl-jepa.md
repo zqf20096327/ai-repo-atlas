@@ -1,6 +1,6 @@
 # JosefAlbers/vl-jepa
 
-⭐ 97 · Python · Apache-2.0 · 推送 2025-12-31 · [GitHub](https://github.com/JosefAlbers/vl-jepa) · [官网](https://youtube.com/shorts/aHkfDrOB9Lg?feature=share) · 个人维护
+⭐ 98 · Python · Apache-2.0 · 推送 2025-12-31 · [GitHub](https://github.com/JosefAlbers/vl-jepa) · [官网](https://youtube.com/shorts/aHkfDrOB9Lg?feature=share) · 个人维护
 
 **Apple MLX 上的 VL-JEPA 教育性简化实现**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "JosefAlbers/vl-jepa 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 96 --> 99
-    line [98, 97, 97]
+    line [98, 97, 98]
 ```
 
-2026-11-22 98 → 2026-12-21 97（-1）
+2026-11-23 98 → 2026-12-22 98（+0）
 
 
 ---

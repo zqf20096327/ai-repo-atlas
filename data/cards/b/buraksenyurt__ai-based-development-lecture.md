@@ -1,6 +1,6 @@
 # buraksenyurt/ai-based-development-lecture
 
-⭐ 33 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
+⭐ 35 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/buraksenyurt/ai-based-development-lecture) · 个人维护
 
 **面向本科生的 AI 辅助软件开发课程讲义与示例代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buraksenyurt/ai-based-development-lecture 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 30 --> 36
+    line [31, 32, 33, 35]
 ```
 
-2026-11-22 31 → 2026-12-21 33（+2）
+2026-11-23 31 → 2026-12-22 35（+4）
 
 
 ---

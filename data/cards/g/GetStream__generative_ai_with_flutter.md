@@ -44,12 +44,12 @@ GetStream 维护的示例工程，演示 Google Generative AI SDK（google_gener
 ```mermaid
 xychart-beta
     title "GetStream/generative_ai_with_flutter 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 16（+1）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

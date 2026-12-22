@@ -1,6 +1,6 @@
 # spanlens/Spanlens
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/spanlens/Spanlens) · [官网](https://spanlens.io) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/spanlens/Spanlens) · [官网](https://spanlens.io) · 个人维护
 
 **面向 LLM 应用的可观测与成本监控代理，一键自托管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "spanlens/Spanlens 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

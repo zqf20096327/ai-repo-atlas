@@ -1,6 +1,6 @@
 # open-free-llm-api/free-llm-models-python
 
-⭐ 16 · Python · 推送 2026-10-18 · [GitHub](https://github.com/open-free-llm-api/free-llm-models-python) · [官网](https://freellm.net) · 组织维护
+⭐ 16 · Python · 推送 2026-12-21 · [GitHub](https://github.com/open-free-llm-api/free-llm-models-python) · [官网](https://freellm.net) · 组织维护
 
 **免费 LLM API 目录库：Python/CLI 查询 537+ 模型数据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "open-free-llm-api/free-llm-models-python 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 8 --> 17
-    line [9, 10, 13, 14, 15, 16, 16]
+    title "open-free-llm-api/free-llm-models-python 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 9 --> 17
+    line [10, 13, 14, 15, 16, 16]
 ```
 
-2026-11-22 9 → 2026-12-21 16（+7）
+2026-11-23 10 → 2026-12-22 16（+6）
 
 
 ---

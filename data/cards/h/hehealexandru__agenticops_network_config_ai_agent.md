@@ -1,6 +1,6 @@
 # hehealexandru/agenticops_network_config_ai_agent
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/hehealexandru/agenticops_network_config_ai_agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 GNS3 实验室的 AI 网络配置 Agent：自然语言驱动设备配置**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # OskarGroth/ZeroKit
 
-⭐ 96 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
+⭐ 194 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
 
 **面向 agentic 时代的 Apple 平台直连 Metal UI 展示项目**
 
@@ -39,6 +39,18 @@ ZeroKit 是一套 Swift + Metal 编写的直接渲染到 GPU 的 UI 实现与展
 
 > L38: - **Pair it with your coding agent:** Copy `skills/zerokit/` into `~/.claude/skills/`, `~/.gemini/config/skills/`, 
 > L30: The point is the opposite: every piece of `ZeroKitCore` is small, readable, zero-dependency Swift + Metal that your
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OskarGroth/ZeroKit 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 87 --> 203
+    line [96, 194]
+```
+
+2026-12-21 96 → 2026-12-22 194（+98）
 
 
 ---

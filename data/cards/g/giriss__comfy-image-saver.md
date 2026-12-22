@@ -1,6 +1,6 @@
 # giriss/comfy-image-saver
 
-⭐ 348 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/giriss/comfy-image-saver) · 个人维护
+⭐ 349 · Python · MIT · 推送 2026-07-17 · [GitHub](https://github.com/giriss/comfy-image-saver) · 个人维护
 
 **ComfyUI 保存图像及生成元数据的自定义节点**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "giriss/comfy-image-saver 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 346 --> 349
-    line [347, 348, 348]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 346 --> 350
+    line [347, 348, 349]
 ```
 
-2026-11-22 347 → 2026-12-21 348（+1）
+2026-11-23 347 → 2026-12-22 349（+2）
 
 
 ---

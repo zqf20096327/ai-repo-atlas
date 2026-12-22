@@ -1,6 +1,6 @@
 # modl-org/modl
 
-⭐ 29 · Rust · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/modl-org/modl) · [官网](https://modl.pedroalonso.net) · 个人维护
+⭐ 30 · Rust · AGPL-3.0 · 推送 2026-11-20 · [GitHub](https://github.com/modl-org/modl) · [官网](https://modl.pedroalonso.net) · 个人维护
 
 **本地 GPU 用户的 AI 图像生成 CLI+Web UI 工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "modl-org/modl 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-22 28 → 2026-12-21 29（+1）
+2026-11-23 28 → 2026-12-22 30（+2）
 
 
 ---

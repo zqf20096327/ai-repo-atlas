@@ -1,6 +1,6 @@
 # gszr/lunar
 
-⭐ 21 · Rust · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gszr/lunar) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gszr/lunar) · 个人维护
 
 **面向开发者的可自定义 Lua 配置编码 agent CLI**
 
@@ -46,12 +46,12 @@ Lunar 是一个用 Rust 编写的编码 harness（CLI 工具）：宿主程序�
 ```mermaid
 xychart-beta
     title "gszr/lunar 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # qxii2027/Qxai-Screen-Control
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/qxii2027/Qxai-Screen-Control) · [官网](https://qxai-screen-control.pages.dev/) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/qxii2027/Qxai-Screen-Control) · [官网](https://qxai-screen-control.pages.dev/) · 个人维护 · 中文 README
 
 **Windows 桌面自动化工具：把重复屏幕操作做成可复用 AI 流程**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "qxii2027/Qxai-Screen-Control 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
-    y-axis "stars" 3 --> 7
-    line [4, 6]
+    title "qxii2027/Qxai-Screen-Control 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 9]
 ```
 
-2026-12-14 4 → 2026-12-21 6（+2）
+2026-12-14 4 → 2026-12-22 9（+5）
 
 
 ---

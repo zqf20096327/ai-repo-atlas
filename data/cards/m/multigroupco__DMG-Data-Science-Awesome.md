@@ -1,6 +1,6 @@
 # multigroupco/DMG-Data-Science-Awesome
 
-⭐ 528 · MIT · 推送 2026-05-11 · [GitHub](https://github.com/multigroupco/DMG-Data-Science-Awesome) · 组织维护
+⭐ 529 · MIT · 推送 2026-05-11 · [GitHub](https://github.com/multigroupco/DMG-Data-Science-Awesome) · 组织维护
 
 **数据科学学习资源清单：土耳其语的学习路线与教程合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "multigroupco/DMG-Data-Science-Awesome 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 526 --> 529
-    line [528, 527, 528, 528]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 526 --> 530
+    line [528, 527, 528, 529]
 ```
 
-2026-11-22 528 → 2026-12-21 528（+0）
+2026-11-23 528 → 2026-12-22 529（+1）
 
 
 ---

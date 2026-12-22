@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **给 Claude Code 装上组织化开发流程的元框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dean0x/devflow 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
     y-axis "stars" 20 --> 24
     line [21, 23, 23]
 ```
 
-2026-11-22 21 → 2026-12-21 23（+2）
+2026-11-23 21 → 2026-12-22 23（+2）
 
 
 ---

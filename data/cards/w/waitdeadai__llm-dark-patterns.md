@@ -1,6 +1,6 @@
 # waitdeadai/llm-dark-patterns
 
-⭐ 24 · Shell · Apache-2.0 · 推送 2026-07-26 · [GitHub](https://github.com/waitdeadai/llm-dark-patterns) · [官网](https://github.com/waitdeadai/llm-dark-patterns/blob/main/METHODOLOGY.md) · 组织维护
+⭐ 23 · Shell · Apache-2.0 · 推送 2026-07-26 · [GitHub](https://github.com/waitdeadai/llm-dark-patterns) · [官网](https://github.com/waitdeadai/llm-dark-patterns/blob/main/METHODOLOGY.md) · 组织维护
 
 **Claude Code 钩子套件：在文本边界拦截 LLM 输出中的暗模式行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "waitdeadai/llm-dark-patterns 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-22"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 24（+2）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # kstevica/captain-claw
 
-⭐ 209 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
+⭐ 209 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kstevica/captain-claw) · [官网](https://captain-claw.com) · 个人维护
 
 **自托管多 Agent 平台：编排团队、记忆与编码流水线**
 
@@ -44,13 +44,13 @@ Captain 是一个 Python 编写的自托管多 Agent 平台（MIT 许可），�
 
 ```mermaid
 xychart-beta
-    title "kstevica/captain-claw 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21"]
+    title "kstevica/captain-claw 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 198 --> 210
-    line [199, 200, 201, 202, 203, 204, 208, 209]
+    line [199, 200, 201, 202, 203, 204, 208, 209, 209]
 ```
 
-2026-11-22 199 → 2026-12-21 209（+10）
+2026-11-23 199 → 2026-12-22 209（+10）
 
 
 ---

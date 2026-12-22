@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmanhype/ace-playbook 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "jmanhype/ace-playbook 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-22 38 → 2026-12-21 39（+1）
+2026-11-23 39 → 2026-12-22 39（+0）
 
 
 ---

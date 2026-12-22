@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AEON-7/aeon-music-maker 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 12 --> 16
-    line [13, 15, 15]
+    title "AEON-7/aeon-music-maker 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

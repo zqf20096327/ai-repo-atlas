@@ -1,6 +1,6 @@
 # ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide
 
-⭐ 79 · 推送 2026-12-08 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 86 · 推送 2026-12-08 · [GitHub](https://github.com/ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向硬件采购团队的 USDT 充值虚拟卡使用教程**
 
@@ -46,12 +46,12 @@ CoreGold 平台的使用教程：用户以 USDT（TRON/TRC20）充值，申请�
 ```mermaid
 xychart-beta
     title "ObiGeorgette0043/coregold-usdt-vcc-ai-compute-embodied-robotics-supply-chain-procurement-guide 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 21 --> 84
-    line [26, 43, 64, 71, 78, 79, 79]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 20 --> 92
+    line [26, 43, 64, 71, 78, 79, 86]
 ```
 
-2026-12-10 26 → 2026-12-21 79（+53）
+2026-12-10 26 → 2026-12-22 86（+60）
 
 
 ---

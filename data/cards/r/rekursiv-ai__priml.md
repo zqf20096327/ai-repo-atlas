@@ -1,6 +1,6 @@
 # rekursiv-ai/priml
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
 
 **面向 ML 研究者的类型化训练实验构件库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rekursiv-ai/priml 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-22 55 → 2026-12-21 56（+1）
+2026-11-23 55 → 2026-12-22 56（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # griver/Q-RAG
 
-⭐ 74 · Jupyter Notebook · 推送 2026-09-04 · [GitHub](https://github.com/griver/Q-RAG) · 组织维护
+⭐ 75 · Jupyter Notebook · 推送 2026-09-04 · [GitHub](https://github.com/griver/Q-RAG) · 组织维护
 
 **ICLR 2026 论文官方库：RL 训练嵌入器实现多步检索的 RAG 方法**
 
@@ -45,12 +45,12 @@ Q-RAG 论文的训练与评测代码：在文本块嵌入的潜空间中用价�
 ```mermaid
 xychart-beta
     title "griver/Q-RAG 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-22 73 → 2026-12-21 74（+1）
+2026-11-23 73 → 2026-12-22 75（+2）
 
 
 ---

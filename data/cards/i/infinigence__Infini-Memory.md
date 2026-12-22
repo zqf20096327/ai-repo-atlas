@@ -1,6 +1,6 @@
 # infinigence/Infini-Memory
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/infinigence/Infini-Memory) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/infinigence/Infini-Memory) · 组织维护 · 中文 README
 
 **面向 LLM agent 的文本化持久记忆架构，按主题文档组织**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "infinigence/Infini-Memory 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

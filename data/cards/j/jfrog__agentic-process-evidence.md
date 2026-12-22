@@ -1,6 +1,6 @@
 # jfrog/agentic-process-evidence
 
-⭐ 18 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/jfrog/agentic-process-evidence) · 组织维护
+⭐ 19 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jfrog/agentic-process-evidence) · 组织维护
 
 **为组织治理 AI agent 参与 SDLC 流程的取证标准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jfrog/agentic-process-evidence 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 14 --> 19
-    line [15, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 18, 19]
 ```
 
-2026-11-22 15 → 2026-12-21 18（+3）
+2026-11-23 15 → 2026-12-22 19（+4）
 
 
 ---

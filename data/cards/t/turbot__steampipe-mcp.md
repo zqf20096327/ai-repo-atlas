@@ -1,6 +1,6 @@
 # turbot/steampipe-mcp
 
-⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/turbot/steampipe-mcp) · 组织维护
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/turbot/steampipe-mcp) · 组织维护
 
 **连接 Claude 等 AI 助手与 Steampipe 云数据的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Turbot 开源的 Model Context Protocol 服务器，在 AI 助手与 Steampipe �
 ```mermaid
 xychart-beta
     title "turbot/steampipe-mcp 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-22 48 → 2026-12-21 48（+0）
+2026-11-23 48 → 2026-12-22 48（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Diyago/Tabular-data-generation
 
-⭐ 570 · Python · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/Diyago/Tabular-data-generation) · [官网](https://towardsdatascience.com/review-of-gans-for-tabular-data-a30a2199342) · 个人维护
+⭐ 569 · Python · Apache-2.0 · 推送 2026-03-29 · [GitHub](https://github.com/Diyago/Tabular-data-generation) · [官网](https://towardsdatascience.com/review-of-gans-for-tabular-data-a30a2199342) · 个人维护
 
 **给数据科学家的表格数据合成库：GAN/扩散/LLM 生成与过滤**
 
@@ -47,12 +47,12 @@ Python 库 tabgan，提供统一接口用多种生成方法合成表格数据：
 ```mermaid
 xychart-beta
     title "Diyago/Tabular-data-generation 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 569 --> 571
-    line [570, 570]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 568 --> 571
+    line [570, 569]
 ```
 
-2026-11-22 570 → 2026-12-21 570（+0）
+2026-11-23 570 → 2026-12-22 569（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # opsllama/opsllama
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/opsllama/opsllama) · [官网](https://opsllama.ai) · 组织维护
 
 **面向 SRE 的本地模型 Kubernetes/AWS 故障诊断 CLI**
 
@@ -46,12 +46,12 @@ Go 编写的单二进制 CLI，供 SRE 与平台工程师排查 Kubernetes 与 A
 ```mermaid
 xychart-beta
     title "opsllama/opsllama 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-22"]
     y-axis "stars" 20 --> 26
     line [21, 23, 24, 25, 25]
 ```
 
-2026-12-10 21 → 2026-12-21 25（+4）
+2026-12-10 21 → 2026-12-22 25（+4）
 
 
 ---

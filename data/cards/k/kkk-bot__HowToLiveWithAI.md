@@ -1,6 +1,6 @@
 # kkk-bot/HowToLiveWithAI
 
-⭐ 41 · HTML · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/kkk-bot/HowToLiveWithAI) · [官网](https://kkk-bot.github.io/HowToLiveWithAI/) · 个人维护 · 中文 README
+⭐ 42 · HTML · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/kkk-bot/HowToLiveWithAI) · [官网](https://kkk-bot.github.io/HowToLiveWithAI/) · 个人维护 · 中文 README
 
 **写给普通年轻人的中文 AI 学习指南（6 章 29 节）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kkk-bot/HowToLiveWithAI 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41, 41]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 37 --> 43
+    line [38, 39, 40, 41, 42]
 ```
 
-2026-11-22 38 → 2026-12-21 41（+3）
+2026-11-23 38 → 2026-12-22 42（+4）
 
 
 ---

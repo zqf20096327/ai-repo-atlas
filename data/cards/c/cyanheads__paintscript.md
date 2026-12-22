@@ -46,12 +46,12 @@ Paintscript 提供一个模拟画布，以 passage 为单位的 JavaScript 脚�
 ```mermaid
 xychart-beta
     title "cyanheads/paintscript 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-27 3 → 2026-12-21 4（+1）
+2026-11-27 3 → 2026-12-22 4（+1）
 
 
 ---

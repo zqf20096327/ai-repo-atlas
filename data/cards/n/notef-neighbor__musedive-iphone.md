@@ -1,6 +1,6 @@
 # notef-neighbor/musedive-iphone
 
-⭐ 145 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/notef-neighbor/musedive-iphone) · 个人维护
+⭐ 154 · Swift · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/notef-neighbor/musedive-iphone) · 个人维护
 
 **让 Muse 语音 agent 通过 ESP32 控制 iPhone 的桥接应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "notef-neighbor/musedive-iphone 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 139 --> 146
-    line [140, 145]
+    title "notef-neighbor/musedive-iphone 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 139 --> 155
+    line [140, 145, 154]
 ```
 
-2026-12-20 140 → 2026-12-21 145（+5）
+2026-12-20 140 → 2026-12-22 154（+14）
 
 
 ---

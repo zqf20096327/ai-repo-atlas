@@ -1,6 +1,6 @@
 # identArk/identark-js
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/identArk/identark-js) · [官网](https://identark.io) · 个人维护
 
 **零密钥 Agent 执行的 TypeScript SDK：经网关路由 LLM 调用**
 
@@ -47,12 +47,12 @@ TypeScript SDK，定义 AgentGateway 接口用于构建不持有密钥与状态�
 ```mermaid
 xychart-beta
     title "identArk/identark-js 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-22 27 → 2026-12-21 28（+1）
+2026-11-23 27 → 2026-12-22 28（+1）
 
 
 ---

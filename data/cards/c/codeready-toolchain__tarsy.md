@@ -1,6 +1,6 @@
 # codeready-toolchain/tarsy
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/codeready-toolchain/tarsy) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/codeready-toolchain/tarsy) · 组织维护
 
 **面向 SRE 的告警自动处理 agent 系统：多阶段调查与分析**
 
@@ -45,12 +45,12 @@ TARSy（Thoughtful Alert Response System）接收来自监控系统的告警，�
 ```mermaid
 xychart-beta
     title "codeready-toolchain/tarsy 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

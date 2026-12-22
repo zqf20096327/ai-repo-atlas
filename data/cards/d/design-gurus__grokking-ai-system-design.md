@@ -46,12 +46,12 @@ DesignGurus.io 维护的《Grokking the AI System Design Interview》课程免�
 ```mermaid
 xychart-beta
     title "design-gurus/grokking-ai-system-design 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-21 10（+0）
+2026-12-16 10 → 2026-12-22 10（+0）
 
 
 ---

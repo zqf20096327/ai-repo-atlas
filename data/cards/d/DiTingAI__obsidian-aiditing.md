@@ -41,6 +41,18 @@ Obsidian 桌面版插件，把 Vault 内音视频文件或 B站/抖音/小红书
 > L10: > Desktop only. Requires an API key from <https://aiditing.cn/workspace?from=github&c=20261216-github-obsidian> (fr
 > L47: This plugin uploads the file you select (or the platform link you paste) to `api.diting.cc` for transcription.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DiTingAI/obsidian-aiditing 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `09c9077339ed` · [字段定义](../../DATASET.md)*

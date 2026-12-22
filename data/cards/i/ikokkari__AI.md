@@ -1,6 +1,6 @@
 # ikokkari/AI
 
-⭐ 17 · Java · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ikokkari/AI) · 个人维护
+⭐ 17 · Java · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/ikokkari/AI) · 个人维护
 
 **大学 AI 课程的教学材料集：讲义、阅读与 Prolog/Java/Python 代码**
 
@@ -43,12 +43,12 @@ Ryerson University（Chang School）CCPS 721 Artificial Intelligence I 课程资
 ```mermaid
 xychart-beta
     title "ikokkari/AI 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

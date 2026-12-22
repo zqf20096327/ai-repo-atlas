@@ -1,6 +1,6 @@
 # yanshengjia/artificial-intelligence
 
-⭐ 530 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-28 · [GitHub](https://github.com/yanshengjia/artificial-intelligence) · 个人维护
+⭐ 528 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-28 · [GitHub](https://github.com/yanshengjia/artificial-intelligence) · 个人维护
 
 **AI 教学练习项目集：搜索/遗传算法/神经网络等多类实现**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanshengjia/artificial-intelligence 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-14", "2026-12-21"]
+    title "yanshengjia/artificial-intelligence 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
     y-axis "stars" 527 --> 531
-    line [528, 529, 530, 530]
+    line [529, 530, 528]
 ```
 
-2026-11-22 528 → 2026-12-21 530（+2）
+2026-11-23 529 → 2026-12-22 528（-1）
 
 
 ---

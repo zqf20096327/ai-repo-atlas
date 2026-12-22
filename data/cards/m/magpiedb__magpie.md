@@ -1,6 +1,6 @@
 # magpiedb/magpie
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/magpiedb/magpie) · [官网](https://magpiedb.com) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/magpiedb/magpie) · [官网](https://magpiedb.com) · 组织维护
 
 **AI agent 追踪数据存储：全文检索、整链路查询与 token/成本汇总**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "magpiedb/magpie 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21"]
+    title "magpiedb/magpie 星数(近 5 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-12-09 4 → 2026-12-21 7（+3）
+2026-12-09 4 → 2026-12-22 7（+3）
 
 
 ---

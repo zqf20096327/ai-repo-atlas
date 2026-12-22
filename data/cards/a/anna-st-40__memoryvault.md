@@ -1,6 +1,6 @@
 # anna-st-40/memoryvault
 
-⭐ 20 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
 
 **自托管视频档案库：自动转录与语义搜索本地视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anna-st-40/memoryvault 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-14", "2026-12-22"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-22 18 → 2026-12-21 20（+2）
+2026-11-23 18 → 2026-12-22 20（+2）
 
 
 ---

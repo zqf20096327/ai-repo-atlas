@@ -1,6 +1,6 @@
 # occludra/gateway
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/occludra/gateway) · [官网](https://occludra.ai) · 组织维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/occludra/gateway) · [官网](https://occludra.ai) · 组织维护
 
 **自托管 AI 安全网关：PII 脱敏、注入拦截后转发 LLM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "occludra/gateway 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 51 --> 55
+    line [52, 53, 54]
 ```
 
-2026-11-22 52 → 2026-12-21 53（+1）
+2026-11-23 52 → 2026-12-22 54（+2）
 
 
 ---

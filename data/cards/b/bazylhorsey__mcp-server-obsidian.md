@@ -1,6 +1,6 @@
 # bazylhorsey/mcp-server-obsidian
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/bazylhorsey/mcp-server-obsidian) · [官网](https://www.npmjs.com/package/mcp-server-obsidian) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bazylhorsey/mcp-server-obsidian) · [官网](https://www.npmjs.com/package/mcp-server-obsidian) · 个人维护
 
 **让 MCP 客户端直接读写 Obsidian 笔记库的 server**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bazylhorsey/mcp-server-obsidian 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-21"]
+    x-axis ["2026-12-06", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-06 23 → 2026-12-21 23（+0）
+2026-12-06 23 → 2026-12-22 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucidrains/slot-attention
 
-⭐ 501 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/lucidrains/slot-attention) · 个人维护
+⭐ 502 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/lucidrains/slot-attention) · 个人维护
 
 **PyTorch 实现的 Slot Attention 注意力/聚类模块，供研究者使用**
 
@@ -44,13 +44,13 @@ GoogleAI 论文《Object-Centric Learning with Slot Attention》的 PyTorch 实�
 
 ```mermaid
 xychart-beta
-    title "lucidrains/slot-attention 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-18", "2026-12-21"]
+    title "lucidrains/slot-attention 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 500 --> 504
-    line [502, 503, 501, 501]
+    line [503, 501, 502]
 ```
 
-2026-11-22 502 → 2026-12-21 501（-1）
+2026-11-23 503 → 2026-12-22 502（-1）
 
 
 ---

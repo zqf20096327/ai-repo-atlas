@@ -1,6 +1,6 @@
 # xinghaochen/awesome-hand-pose-estimation
 
-⭐ 3,424 · Python · 推送 2026-06-28 · [GitHub](https://github.com/xinghaochen/awesome-hand-pose-estimation) · [官网](https://xinghaochen.github.io/awesome-hand-pose-estimation/) · 个人维护
+⭐ 3,425 · Python · 推送 2026-06-28 · [GitHub](https://github.com/xinghaochen/awesome-hand-pose-estimation) · [官网](https://xinghaochen.github.io/awesome-hand-pose-estimation/) · 个人维护
 
 **手势姿态估计/跟踪研究论文与资源的策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xinghaochen/awesome-hand-pose-estimation 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 3419 --> 3426
-    line [3420, 3421, 3422, 3423, 3424, 3423, 3424, 3425, 3424, 3423, 3424, 3424]
+    title "xinghaochen/awesome-hand-pose-estimation 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 3420 --> 3426
+    line [3421, 3422, 3423, 3424, 3423, 3424, 3425, 3424, 3423, 3424, 3425]
 ```
 
-2026-11-22 3,420 → 2026-12-21 3,424（+4）
+2026-11-23 3,421 → 2026-12-22 3,425（+4）
 
 
 ---

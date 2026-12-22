@@ -1,6 +1,6 @@
 # compoodment/agent-group-interface
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/compoodment/agent-group-interface) · [官网](https://agi.putment.com/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/compoodment/agent-group-interface) · [官网](https://agi.putment.com/) · 个人维护
 
 **终端里的人与编码 agent 群聊界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "compoodment/agent-group-interface 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-21 3（+0）
+2026-12-14 3 → 2026-12-22 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ssmall256/demucs-mlx
 
-⭐ 52 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/ssmall256/demucs-mlx) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-10-05 · [GitHub](https://github.com/ssmall256/demucs-mlx) · 个人维护
 
 **在 Apple Silicon 上分离歌曲人声/鼓/贝斯等分轨的 MLX 移植**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ssmall256/demucs-mlx 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 46 --> 53
-    line [47, 48, 49, 50, 51, 52]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 47 --> 54
+    line [48, 49, 50, 51, 52, 53]
 ```
 
-2026-11-22 47 → 2026-12-21 52（+5）
+2026-11-23 48 → 2026-12-22 53（+5）
 
 
 ---

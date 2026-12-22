@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-javascript
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/langchain-ai/langsmith-javascript) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/langsmith-javascript) · 组织维护
 
 **开发者与 LLM 应用追踪、评测的 LangSmith TypeScript 客户端**
 
@@ -46,12 +46,12 @@ LangSmith 平台的 TypeScript 客户端 SDK，用于与该平台交互：记录
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-javascript 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-10", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-10", "2026-12-18", "2026-12-22"]
     y-axis "stars" 19 --> 25
     line [20, 22, 23, 24, 24]
 ```
 
-2026-11-22 20 → 2026-12-21 24（+4）
+2026-11-23 20 → 2026-12-22 24（+4）
 
 
 ---

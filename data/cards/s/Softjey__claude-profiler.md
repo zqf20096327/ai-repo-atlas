@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Softjey/claude-profiler 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "Softjey/claude-profiler 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 13 --> 16
-    line [14, 15]
+    line [14, 15, 15]
 ```
 
-2026-12-20 14 → 2026-12-21 15（+1）
+2026-12-20 14 → 2026-12-22 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # VectorInstitute/vector-inference
 
-⭐ 111 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/VectorInstitute/vector-inference) · [官网](https://vectorinstitute.github.io/vector-inference/) · 组织维护
+⭐ 111 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/VectorInstitute/vector-inference) · [官网](https://vectorinstitute.github.io/vector-inference/) · 组织维护
 
 **在 Slurm 集群上部署 LLM 推理服务的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VectorInstitute/vector-inference 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-22 111 → 2026-12-21 111（+0）
+2026-11-23 111 → 2026-12-22 111（+0）
 
 
 ---

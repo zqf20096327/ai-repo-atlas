@@ -1,6 +1,6 @@
 # yzfly/structured-prompt-skill
 
-⭐ 13 · MIT · 推送 2026-01-11 · [GitHub](https://github.com/yzfly/structured-prompt-skill) · 个人维护 · 中文 README
+⭐ 12 · MIT · 推送 2026-01-11 · [GitHub](https://github.com/yzfly/structured-prompt-skill) · 个人维护 · 中文 README
 
 **给提示词编写者的 Claude Code 技能与 300+ 提示词模板库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yzfly/structured-prompt-skill 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 12（-1）
 
 
 ---

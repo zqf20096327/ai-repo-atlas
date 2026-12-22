@@ -1,10 +1,10 @@
 # altic-dev/FluidVoice
 
-⭐ 13,702 · Swift · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
+⭐ 13,717 · Swift · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/altic-dev/FluidVoice) · [官网](https://www.fluidvoice.com) · 组织维护
 
-**macOS 本地语音听写应用：设备端转写与本地 AI 文本清理**
+**macOS 本地语音听写应用：设备端转录与本地文本清理**
 
-开源（GPLv3）的 macOS 听写应用，将语音在设备端转为文本并可选地进行本地清理（去填充词、格式化、按应用应用写作风格）。提供多种本地语音模型（Fluid Speech Pro/Mini/Pico、Parakeet、Qwen3 ASR、Whisper 等）与本地清理模型 Fluid 1.1 Ripple/Splash；可选接入用户自己的云端 AI 做后处理。附 FluidMeet 会议录制与转写、fluidvoice CLI、全局热键、命令模式与编辑模式。本地模型下载后可离线使用；清理模型与 Fluid Speech 需要 Apple Silicon。
+开源（GPLv3）的 macOS 听写应用，将语音在本地转为文本并可选做本地 AI 清理（去口头语、格式化列表、按应用应用写作风格），另提供 FluidMeet 会议记录、Command Mode 语音控制、Edit Mode 改写等功能。转录模型包括 Fluid Speech Pro/Mini/Pico 及 Nemotron、Parakeet、Qwen3 ASR、Whisper 等，多数要求 Apple Silicon；Intel Mac 可用 Whisper 与 Apple Speech。首次下载模型后可离线运行，也可接入用户自选的云 AI 提供商。iPhone/Windows/Linux/Android 有不同阶段的 beta。
 
 ## 筛选速览
 
@@ -24,16 +24,16 @@
 
 ## 能力要点
 
-- 设备端语音识别与本地文本清理，无云端账号或 API key 也可用
-- 多种本地 STT 模型可选，覆盖 25–40 种语言
-- FluidMeet 本地会议录制、转写、说话人标注与 Markdown/文本/JSON 导出
-- CLI 供 Claude Code、Codex 等本地工具读取会议转写
+- 本地两步流程：Fluid Speech 转录 + Fluid 1.1 本地文本清理，无需云账号或 API key
+- 支持多种本地语音模型（Fluid Speech、Nemotron、Parakeet、Qwen3 ASR、Whisper 等）
+- FluidMeet 会议本地录制、转录、说话人标注，并可导出 Markdown/文本/JSON
+- 提供 fluidvoice CLI，供 Claude Code 等本地工具读取会议转录
 
 ## 适用场景
 
-- 在任意应用中用语音输入并自动清理文字
-- 本地录制并转写会议、生成摘要
-- 离线环境下进行语音听写与文件转写
+- 在不联网的情况下把语音口述转为格式化文本并插入任意应用
+- 本地录制并转录会议，按说话人生成带时间戳的记录
+- 用语音控制 Mac 启动应用、运行快捷指令等系统操作
 
 ## 场景标签
 
@@ -43,20 +43,20 @@
 
 > L12: **Free, private dictation that runs on your device.** Speak into the apps you already use, clean up your words loca
 > L70: Two separate steps, both available locally:
-> L155: - **Fluid Intelligence** — on-device AI enhancement for smart formatting, context-aware capitalization, and post-p
+> L72: 1. **Fluid Speech** turns your audio into text. Choose Pro for accuracy, Mini for a smaller download, or Pico for t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "altic-dev/FluidVoice 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13144 --> 13752
-    line [13194, 13205, 13218, 13286, 13310, 13330, 13346, 13366, 13389, 13411, 13434, 13452, 13454, 13472, 13480, 13525, 13535, 13547, 13557, 13562, 13577, 13591, 13645, 13671, 13688, 13702]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 13154 --> 13768
+    line [13205, 13218, 13286, 13310, 13330, 13346, 13366, 13389, 13411, 13434, 13452, 13454, 13472, 13480, 13525, 13535, 13547, 13557, 13562, 13577, 13591, 13645, 13671, 13688, 13702, 13717]
 ```
 
-2026-11-22 13,194 → 2026-12-21 13,702（+508）
+2026-11-23 13,205 → 2026-12-22 13,717（+512）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `a2ea415891ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `26aab6ef7437` · [字段定义](../../DATASET.md)*

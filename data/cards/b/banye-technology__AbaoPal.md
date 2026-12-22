@@ -1,6 +1,6 @@
 # banye-technology/AbaoPal
 
-⭐ 11 · Kotlin · MIT · 推送 2026-08-04 · [GitHub](https://github.com/banye-technology/AbaoPal) · 组织维护 · 中文 README
+⭐ 12 · Kotlin · MIT · 推送 2026-08-04 · [GitHub](https://github.com/banye-technology/AbaoPal) · 组织维护 · 中文 README
 
 **Android 手机自动化 Agent：自然语言驱动跨应用执行操作**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "banye-technology/AbaoPal 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

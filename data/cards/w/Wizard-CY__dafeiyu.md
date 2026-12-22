@@ -1,6 +1,6 @@
 # Wizard-CY/dafeiyu
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Wizard-CY/dafeiyu) · [官网](https://github.com/Wizard-CY/dafeiyu/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跑在 QQ 上的自托管 AI 聊天角色整合包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

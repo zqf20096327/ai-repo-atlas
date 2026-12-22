@@ -1,6 +1,6 @@
 # Alex-2t/home-twin
 
-⭐ 43 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
+⭐ 44 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
 **为 Home Assistant 生成实时 3D 户型图的可视化面板**
 
@@ -45,13 +45,13 @@ Home Assistant 集成：在照片底图上描画房间、墙、门、窗生成 3
 
 ```mermaid
 xychart-beta
-    title "Alex-2t/home-twin 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 26 --> 44
-    line [27, 33, 40, 41, 43]
+    title "Alex-2t/home-twin 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 26 --> 45
+    line [27, 33, 40, 41, 43, 44]
 ```
 
-2026-12-17 27 → 2026-12-21 43（+16）
+2026-12-17 27 → 2026-12-22 44（+17）
 
 
 ---

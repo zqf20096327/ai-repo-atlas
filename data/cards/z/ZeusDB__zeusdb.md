@@ -1,6 +1,6 @@
 # ZeusDB/zeusdb
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ZeusDB/zeusdb) · [官网](https://docs.zeusdb.com) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ZeusDB/zeusdb) · [官网](https://docs.zeusdb.com) · 组织维护
 
 **面向 RAG 与相似度检索的高性能向量数据库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZeusDB/zeusdb 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

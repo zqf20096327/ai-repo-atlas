@@ -1,6 +1,6 @@
 # PFund-Software-Ltd/pfund
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PFund-Software-Ltd/pfund) · [官网](https://pfund.ai) · 组织维护
 
 **面向个人交易者的 Polars 量化交易框架：回测到实盘全流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PFund-Software-Ltd/pfund 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 68 --> 71
     line [69, 70, 69, 69]
 ```
 
-2026-11-22 69 → 2026-12-21 69（+0）
+2026-11-23 69 → 2026-12-22 69（+0）
 
 
 ---

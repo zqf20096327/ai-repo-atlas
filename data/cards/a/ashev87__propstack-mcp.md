@@ -1,6 +1,6 @@
 # ashev87/propstack-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashev87/propstack-mcp) · [官网](https://www.npmjs.com/package/propstack-mcp-server) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ashev87/propstack-mcp) · [官网](https://www.npmjs.com/package/propstack-mcp-server) · 个人维护
 
 **通过 MCP 将 AI 助手接入 Propstack 房产 CRM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ashev87/propstack-mcp 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-10", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-10", "2026-12-16", "2026-12-22"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-22 10 → 2026-12-21 13（+3）
+2026-11-23 10 → 2026-12-22 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # NeptuneHub/audiomuse-ai-plugin
 
-⭐ 152 · C# · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/NeptuneHub/audiomuse-ai-plugin) · 组织维护
+⭐ 152 · C# · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NeptuneHub/audiomuse-ai-plugin) · 组织维护
 
 **将 AudioMuse-AI 音乐声学分析功能集成到 Jellyfin 的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeptuneHub/audiomuse-ai-plugin 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 148 --> 153
-    line [149, 150, 151, 152, 152]
+    title "NeptuneHub/audiomuse-ai-plugin 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 149 --> 153
+    line [150, 151, 152, 152]
 ```
 
-2026-11-22 149 → 2026-12-21 152（+3）
+2026-11-23 150 → 2026-12-22 152（+2）
 
 
 ---

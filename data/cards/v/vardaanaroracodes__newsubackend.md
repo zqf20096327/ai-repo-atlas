@@ -1,6 +1,6 @@
 # vardaanaroracodes/newsubackend
 
-⭐ 10 · Python · 推送 2025-12-25 · [GitHub](https://github.com/vardaanaroracodes/newsubackend) · [官网](https://www.newsu.live/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **按兴趣回答新闻问题的 AI 新闻聚合后端服务**
 

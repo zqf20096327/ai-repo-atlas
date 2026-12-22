@@ -1,6 +1,6 @@
 # leo-kuang-ai/spec-first
 
-⭐ 118 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 组织维护 · 中文 README
+⭐ 118 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/leo-kuang-ai/spec-first) · [官网](http://spec-first.cn/) · 组织维护 · 中文 README
 
 **研发团队的 AI Coding 工作流框架：留存意图、证据与交接**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leo-kuang-ai/spec-first 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 112 --> 119
-    line [113, 114, 115, 114, 115, 116, 117, 118, 118]
+    title "leo-kuang-ai/spec-first 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 113 --> 119
+    line [114, 115, 114, 115, 116, 117, 118, 118]
 ```
 
-2026-11-22 113 → 2026-12-21 118（+5）
+2026-11-23 114 → 2026-12-22 118（+4）
 
 
 ---

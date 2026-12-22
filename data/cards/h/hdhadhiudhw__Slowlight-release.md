@@ -42,6 +42,18 @@
 > L14: 不是"你问一句、它答一句"的聊天机器人，而是一个放在你电脑上的 agent：
 > L36: |联网|搜索网页、读网页正文（DeepSeek 官方接口；按次计费）；回答带来源链接|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hdhadhiudhw/Slowlight-release 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e429e27ac6a` · [字段定义](../../DATASET.md)*

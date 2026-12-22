@@ -1,6 +1,6 @@
 # EliHei2/segger_dev
 
-⭐ 90 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EliHei2/segger_dev) · [官网](https://elihei2.github.io/segger_dev/) · 个人维护
+⭐ 91 · HTML · MIT · 推送 2026-12-07 · [GitHub](https://github.com/EliHei2/segger_dev) · [官网](https://elihei2.github.io/segger_dev/) · 个人维护
 
 **GNN 细胞分割模型：处理图像型空间转录组学数据**
 
@@ -45,12 +45,12 @@ segger_dev 是 segger 的开发版仓库：基于图神经网络的空间转录�
 ```mermaid
 xychart-beta
     title "EliHei2/segger_dev 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 89 --> 92
-    line [91, 90, 90]
+    line [91, 90, 91]
 ```
 
-2026-11-22 91 → 2026-12-21 90（-1）
+2026-11-23 91 → 2026-12-22 91（+0）
 
 
 ---

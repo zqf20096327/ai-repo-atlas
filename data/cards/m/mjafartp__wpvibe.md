@@ -1,6 +1,6 @@
 # mjafartp/wpvibe
 
-⭐ 10 · PHP · GPL-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/mjafartp/wpvibe) · [官网](https://www.wpvibe.net) · 个人维护
+⭐ 11 · PHP · GPL-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/mjafartp/wpvibe) · [官网](https://www.wpvibe.net) · 个人维护
 
 **面向 WordPress 用户的 AI 主题生成插件，对话即可产出主题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mjafartp/wpvibe 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # pegainfer-project/kern-omni
 
-⭐ 56 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/pegainfer-project/kern-omni) · 组织维护
+⭐ 57 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/pegainfer-project/kern-omni) · 组织维护
 
 **面向语音/图像场景的 Rust 推理服务，提供 OpenAI 兼容接口**
 
@@ -46,12 +46,12 @@ pegainfer 项目下的 pega-omni，以 Rust 实现 OpenAI 兼容的语音与图�
 ```mermaid
 xychart-beta
     title "pegainfer-project/kern-omni 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 56, 57]
 ```
 
-2026-11-22 54 → 2026-12-21 56（+2）
+2026-11-23 54 → 2026-12-22 57（+3）
 
 
 ---

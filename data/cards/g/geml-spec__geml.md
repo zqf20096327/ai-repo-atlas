@@ -1,6 +1,6 @@
 # geml-spec/geml
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/geml-spec/geml) · [官网](https://geml-spec.github.io/) · 个人维护 · 中文 README
 
 **面向人机协作的块级可寻址轻量标记语言与 CLI**
 
@@ -46,12 +46,12 @@ GEML 定义了一种带统一可寻址块和标准动词的轻量文本格式，
 ```mermaid
 xychart-beta
     title "geml-spec/geml 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-22 31 → 2026-12-21 31（+0）
+2026-11-23 31 → 2026-12-22 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ruby570bocadito/Wormy-Network-ML
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-09-13 · [GitHub](https://github.com/Ruby570bocadito/Wormy-Network-ML) · [官网](https://github.com/Ruby570bocadito/Wormy-ML-Network-Worm#readme) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-09-13 · [GitHub](https://github.com/Ruby570bocadito/Wormy-Network-ML) · [官网](https://github.com/Ruby570bocadito/Wormy-ML-Network-Worm#readme) · 个人维护
 
 **面向授权安全实验室的强化学习驱动网络传播模拟框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ruby570bocadito/Wormy-Network-ML 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

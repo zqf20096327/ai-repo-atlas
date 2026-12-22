@@ -1,6 +1,6 @@
 # leehack/llamadart
 
-⭐ 97 · Dart · MIT · 推送 2026-12-20 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
+⭐ 97 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/leehack/llamadart) · [官网](https://llamadart.leehack.com) · 个人维护
 
 **Flutter/Dart 开发者的设备端 LLM 推理统一 API 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leehack/llamadart 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-22"]
     y-axis "stars" 91 --> 98
     line [92, 93, 94, 95, 97, 97]
 ```
 
-2026-11-22 92 → 2026-12-21 97（+5）
+2026-11-23 92 → 2026-12-22 97（+5）
 
 
 ---

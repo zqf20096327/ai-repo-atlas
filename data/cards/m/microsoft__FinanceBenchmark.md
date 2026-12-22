@@ -41,6 +41,18 @@
 > L22: |Stage|Script|Output|
 > L25: |Evaluation|`scripts/evaluation/evaluate.py`|`results/eval_results_{model}_{inf_slug}_{eval_slug}.json`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/FinanceBenchmark 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cbdae415d0d8` · [字段定义](../../DATASET.md)*

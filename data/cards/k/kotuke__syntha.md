@@ -1,6 +1,6 @@
 # kotuke/syntha
 
-⭐ 12 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kotuke/syntha) · 个人维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kotuke/syntha) · 个人维护 · 中文 README
 
 **macOS 菜单栏工具：管理本地 LLM 服务并接入编码 agent**
 
@@ -45,13 +45,13 @@ Syntha（前身为 Lumilo）是一款运行于 macOS 菜单栏的开源应用，
 
 ```mermaid
 xychart-beta
-    title "kotuke/syntha 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
+    title "kotuke/syntha 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-21", "2026-12-22"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-17 11 → 2026-12-21 12（+1）
+2026-12-17 11 → 2026-12-22 12（+1）
 
 
 ---

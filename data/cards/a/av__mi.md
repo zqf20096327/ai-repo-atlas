@@ -1,6 +1,6 @@
 # av/mi
 
-⭐ 107 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/av/mi) · 个人维护
+⭐ 109 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/av/mi) · 个人维护
 
 **给开发者的极简沙箱化 agentic coding 工具：循环+两工具+LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "av/mi 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 105 --> 108
-    line [106, 107, 107]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 105 --> 110
+    line [106, 107, 109]
 ```
 
-2026-11-22 106 → 2026-12-21 107（+1）
+2026-11-23 106 → 2026-12-22 109（+3）
 
 
 ---

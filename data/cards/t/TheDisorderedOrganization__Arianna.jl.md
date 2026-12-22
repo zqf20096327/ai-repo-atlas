@@ -45,12 +45,12 @@ Julia 编写的通用蒙特卡洛模拟框架：提供 Metropolis-Hastings 等�
 ```mermaid
 xychart-beta
     title "TheDisorderedOrganization/Arianna.jl 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-22 40 → 2026-12-21 40（+0）
+2026-11-23 40 → 2026-12-22 40（+0）
 
 
 ---

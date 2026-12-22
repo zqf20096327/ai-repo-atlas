@@ -1,6 +1,6 @@
 # dipy/dipy
 
-⭐ 859 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/dipy/dipy) · [官网](https://dipy.org) · 组织维护
+⭐ 860 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/dipy/dipy) · [官网](https://dipy.org) · 组织维护
 
 **Python 医学弥散 MRI 分析库，供科研图像处理**
 
@@ -45,12 +45,12 @@ DIPY 是用于 MR 弥散成像分析的 Python 库，提供空间归一化、信
 ```mermaid
 xychart-beta
     title "dipy/dipy 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 853 --> 860
-    line [854, 855, 856, 857, 859, 859]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 853 --> 861
+    line [854, 855, 856, 857, 859, 860]
 ```
 
-2026-11-22 854 → 2026-12-21 859（+5）
+2026-11-23 854 → 2026-12-22 860（+6）
 
 
 ---

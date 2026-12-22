@@ -1,6 +1,6 @@
 # Xqqqskye/wuhan-smart-city-digital-twin
 
-⭐ 50 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Xqqqskye/wuhan-smart-city-digital-twin) · 个人维护 · 中文 README
+⭐ 50 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Xqqqskye/wuhan-smart-city-digital-twin) · 个人维护 · 中文 README
 
 **武汉智慧出行的多智能体 3D 数字孪生平台**
 
@@ -40,6 +40,18 @@
 
 > L10: > **项目简介**：面向武汉市智慧出行与空间探索场景的 **WebGIS 3D 数字孪生 + 统一多智能体编排平台**。系统将 **1 个主管编排智能体 + 4 个均衡领域专家（出行决策 / 空间地图 / 城市知识 / 多日行程
 > L14: - **统一单运行时多智能体状态图**：废弃“聊天薄壳 + 多日重服务”割裂结构，全部 4 个专家运行在同一 Python `StateGraph` + SQLite WAL Checkpointer 之上，支持单轮最多 2 个专
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xqqqskye/wuhan-smart-city-digital-twin 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
+```
+
+2026-12-21 50 → 2026-12-22 50（+0）
 
 
 ---

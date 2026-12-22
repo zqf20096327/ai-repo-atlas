@@ -1,6 +1,6 @@
 # gmasson/systemprompt
 
-⭐ 16 · MIT · 推送 2026-05-11 · [GitHub](https://github.com/gmasson/systemprompt) · [官网](https://github.com/gmasson/systemprompt/) · 个人维护
+⭐ 17 · MIT · 推送 2026-05-11 · [GitHub](https://github.com/gmasson/systemprompt) · [官网](https://github.com/gmasson/systemprompt/) · 个人维护
 
 **通用系统提示词模板：让 LLM 回答更严谨诚实的两版提示文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gmasson/systemprompt 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 17（+1）
 
 
 ---

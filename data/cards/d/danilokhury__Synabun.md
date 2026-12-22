@@ -1,6 +1,6 @@
 # danilokhury/Synabun
 
-⭐ 78 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
+⭐ 77 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/danilokhury/Synabun) · [官网](https://synabun.ai) · 个人维护
 
 **给编码 Agent 的本地 Agent 编排层：持久记忆+多 Worker 调度**
 
@@ -46,12 +46,12 @@ SynaBun 是一个自托管的 AI 编码 Agent 编排层（ADE），围绕 Claude
 ```mermaid
 xychart-beta
     title "danilokhury/Synabun 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-22"]
     y-axis "stars" 74 --> 79
-    line [75, 76, 77, 78, 78]
+    line [75, 76, 77, 78, 77]
 ```
 
-2026-11-22 75 → 2026-12-21 78（+3）
+2026-11-23 75 → 2026-12-22 77（+2）
 
 
 ---

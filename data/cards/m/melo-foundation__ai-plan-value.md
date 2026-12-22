@@ -1,6 +1,6 @@
 # melo-foundation/ai-plan-value
 
-⭐ 3 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/melo-foundation/ai-plan-value) · [官网](https://melo-foundation.github.io/ai-plan-value/) · 组织维护
+⭐ 3 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/melo-foundation/ai-plan-value) · [官网](https://melo-foundation.github.io/ai-plan-value/) · 组织维护
 
 **按每任务真实成本对 AI 编程订阅排名的对比站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "melo-foundation/ai-plan-value 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

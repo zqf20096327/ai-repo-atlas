@@ -1,6 +1,6 @@
 # Dusk-Theory/duskcode
 
-⭐ 12 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Dusk-Theory/duskcode) · [官网](https://dusk-theory.github.io/duskcode/) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Dusk-Theory/duskcode) · [官网](https://dusk-theory.github.io/duskcode/) · 组织维护
 
 **Rust 开源编码 agent：桌面/终端/浏览器三客户端，接任意模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dusk-Theory/duskcode 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "Dusk-Theory/duskcode 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-12-20 10 → 2026-12-21 12（+2）
+2026-12-20 10 → 2026-12-22 12（+2）
 
 
 ---

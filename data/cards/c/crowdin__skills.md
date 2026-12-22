@@ -1,6 +1,6 @@
 # crowdin/skills
 
-⭐ 11 · Shell · MIT · 推送 2026-12-10 · [GitHub](https://github.com/crowdin/skills) · 组织维护
+⭐ 11 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/crowdin/skills) · 组织维护
 
 **为 AI 编码 agent 提供 Crowdin 本地化知识的技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "crowdin/skills 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

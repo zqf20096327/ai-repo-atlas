@@ -1,6 +1,6 @@
 # linto-ai/whisper-timestamped
 
-⭐ 2,867 · Python · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/linto-ai/whisper-timestamped) · 组织维护
+⭐ 2,868 · Python · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/linto-ai/whisper-timestamped) · 组织维护
 
 **为 Whisper 转录添加词级时间戳与置信度的 Python 扩展**
 
@@ -46,13 +46,13 @@ openai-whisper 的 Python 包扩展，通过在交叉注意力权重上应用 Dy
 
 ```mermaid
 xychart-beta
-    title "linto-ai/whisper-timestamped 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2858 --> 2868
-    line [2860, 2859, 2860, 2861, 2863, 2864, 2865, 2866, 2867, 2867]
+    title "linto-ai/whisper-timestamped 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2858 --> 2869
+    line [2859, 2860, 2861, 2863, 2864, 2865, 2866, 2867, 2868]
 ```
 
-2026-11-22 2,860 → 2026-12-21 2,867（+7）
+2026-11-23 2,859 → 2026-12-22 2,868（+9）
 
 
 ---

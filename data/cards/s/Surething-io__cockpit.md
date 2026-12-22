@@ -1,6 +1,6 @@
 # Surething-io/cockpit
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
+⭐ 50 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
 
 **自托管 AI 编码驾驶舱：一界面运行多模型并审查 agent 改动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Surething-io/cockpit 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-14", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-14", "2026-12-22"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-11-22 48 → 2026-12-21 50（+2）
+2026-11-23 48 → 2026-12-22 50（+2）
 
 
 ---

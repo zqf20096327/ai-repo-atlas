@@ -1,6 +1,6 @@
 # ChuckHend/pg_vectorize
 
-⭐ 836 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/ChuckHend/pg_vectorize) · [官网](https://chuckhend.github.io/pg_vectorize/) · 个人维护
+⭐ 837 · Rust · 推送 2026-12-05 · [GitHub](https://github.com/ChuckHend/pg_vectorize) · [官网](https://chuckhend.github.io/pg_vectorize/) · 个人维护
 
 **在 Postgres 上自动做向量/全文/混合搜索的扩展与 HTTP 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChuckHend/pg_vectorize 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-22"]
     y-axis "stars" 834 --> 838
-    line [835, 836, 837, 836, 836]
+    line [835, 836, 837, 836, 837]
 ```
 
-2026-11-22 835 → 2026-12-21 836（+1）
+2026-11-23 835 → 2026-12-22 837（+2）
 
 
 ---

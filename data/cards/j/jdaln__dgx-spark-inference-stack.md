@@ -1,6 +1,6 @@
 # jdaln/dgx-spark-inference-stack
 
-⭐ 52 · JavaScript · AGPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护
+⭐ 51 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护
 
 **DGX Spark 单机的本地 LLM 推理栈：OpenAI 兼容 API 按需起停模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jdaln/dgx-spark-inference-stack 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 50 --> 53
+    line [52, 51]
 ```
 
-2026-11-22 52 → 2026-12-21 52（+0）
+2026-11-23 52 → 2026-12-22 51（-1）
 
 
 ---

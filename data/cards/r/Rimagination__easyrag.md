@@ -1,6 +1,6 @@
 # Rimagination/easyrag
 
-⭐ 9 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Rimagination/easyrag) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/easyrag) · 个人维护 · 中文 README
 
 **本地文献库 Agentic RAG 插件：AI 检索并给出可回跳 PDF 原页的引文**
 
@@ -41,6 +41,18 @@
 > L18: EasyRAG 是一款面向本地文献库的开源 **Agentic RAG** 插件。论文、报告和笔记只需接入一次，换个对话也能继续查。
 > L20: 你的 AI 助手（Agent）根据问题决定怎么查、读哪些章节、证据不足时还要补查什么。EasyRAG 在本机检索、核对原文，并提供直达原页的引文。
 > L24: 可接入文件夹、Zotero、EndNote、Obsidian 等。已在 **Windows x64 + Codex** 上验证安装。其他客户端通过 MCP 接入
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rimagination/easyrag 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-21 9 → 2026-12-22 9（+0）
 
 
 ---

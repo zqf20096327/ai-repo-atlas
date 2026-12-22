@@ -1,6 +1,6 @@
 # pogzyb/tourist
 
-⭐ 29 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/pogzyb/tourist) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-06-02 · [GitHub](https://github.com/pogzyb/tourist) · 个人维护
 
 **面向 LLM 工具调用的开源自建 SERP/网页抓取服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pogzyb/tourist 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 30（+1）
 
 
 ---

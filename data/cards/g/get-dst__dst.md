@@ -46,12 +46,12 @@ dst 部署在团队使用的 AI（Claude、ChatGPT、Copilot、自建 agent）�
 ```mermaid
 xychart-beta
     title "get-dst/dst 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BUAA-CI-LAB/EmbodiInfer
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/BUAA-CI-LAB/EmbodiInfer) · [官网](https://embodiinfer.readthedocs.io/) · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/BUAA-CI-LAB/EmbodiInfer) · [官网](https://embodiinfer.readthedocs.io/) · 组织维护 · 中文 README
 
 **具身模型推理与 RL rollout 引擎：加速 VLA/VLN 执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BUAA-CI-LAB/EmbodiInfer 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-06", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 5 --> 11
-    line [7, 6, 10, 10]
+    x-axis ["2026-11-02", "2026-11-06", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 5 --> 12
+    line [7, 6, 10, 11]
 ```
 
-2026-11-01 7 → 2026-12-21 10（+3）
+2026-11-02 7 → 2026-12-22 11（+4）
 
 
 ---

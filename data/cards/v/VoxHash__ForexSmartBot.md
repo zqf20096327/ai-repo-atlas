@@ -1,6 +1,6 @@
 # VoxHash/ForexSmartBot
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/VoxHash/ForexSmartBot) · 组织维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/VoxHash/ForexSmartBot) · 组织维护
 
 **面向交易者的多市场桌面交易台：外汇、加密现货与 DEX 交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VoxHash/ForexSmartBot 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

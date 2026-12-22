@@ -1,6 +1,6 @@
 # IGNF/myria3d
 
-⭐ 303 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
+⭐ 302 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/IGNF/myria3d) · [官网](https://ignf.github.io/myria3d/) · 组织维护
 
 **面向航空激光雷达点云的深度学习语义分割库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IGNF/myria3d 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 298 --> 304
-    line [299, 300, 301, 302, 303, 303]
+    line [299, 300, 301, 302, 303, 302]
 ```
 
-2026-11-22 299 → 2026-12-21 303（+4）
+2026-11-23 299 → 2026-12-22 302（+3）
 
 
 ---

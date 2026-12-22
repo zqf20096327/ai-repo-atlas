@@ -1,10 +1,10 @@
 # ranuts/document
 
-⭐ 2,070 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护 · 中文 README
+⭐ 2,071 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ranuts/document) · [官网](https://edit.chaxus.com/) · 个人维护 · 中文 README
 
-**浏览器本地编辑 Office 文档与 PDF 的编辑器，带可选 AI 助手**
+**浏览器本地编辑 Word/Excel/PPT/PDF，带实验性 AI 助手**
 
-在浏览器中打开、编辑、转换并保存 Word/Excel/PowerPoint 文件并注释 PDF，核心文档处理在本地运行，无需账号或 Office 安装。提供实验性 AI 助手（默认关闭）用于起草文本、处理表格数据、生成幻灯片及询问 PDF 内容，并支持 WebMCP 让浏览器 agent 调用文档工具。可安装为 PWA 离线使用，也可自托管或通过 iframe API 嵌入应用。基于 OnlyOffice 编辑器的修改版本，AGPL-3.0 许可。
+基于 OnlyOffice 编辑器（sdkjs/web-apps）改造的纯前端文档工作区：在浏览器中打开、编辑、转换并保存 .docx/.xlsx/.pptx，可标注、测量、填写并导出 PDF，文档处理在本地完成，无需账号或 Office 安装。提供实验性 AI 助手（默认关闭，可选端侧模型或自接服务）、WebMCP 工具接口供浏览器 agent 调用、PWA 离线缓存、iframe 嵌入 API 与自托管部署。恢复副本仅存于浏览器 7 天，不构成备份。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- docx/xlsx/pptx 本地编辑与 PDF 注释，可导出 PDF
-- 实验性 AI 助手支持本机模型或自选 AI 服务，应用前可审查与撤销
-- WebMCP 使浏览器 agent 能打开、转换、导出文件并读取内容
-- Docker 一行命令自托管，或通过 iframe API 嵌入
+- 文档处理本地运行，无需上传或账号
+- 实验性 AI 助手支持端侧模型与自定义 AI 服务
+- WebMCP 接口让浏览器 agent 读写/转换文档
+- PWA 离线缓存、iframe 嵌入与自托管静态站点
 
 ## 适用场景
 
-- 不安装 Office 在浏览器里编辑和转换文档
-- 离线环境下作为 PWA 处理本地文档
-- 让浏览器 AI agent 批量处理文档读取与导出
-- 把文档编辑能力嵌入自己的应用
+- 在浏览器里直接编辑和导出 Office 文档而不安装 Office
+- 让浏览器 AI agent 通过工具接口处理文档
+- 内网或离线环境下自托管文档编辑器
 
 ## 场景标签
 
- · 领域:办公/文档工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L27: Open, edit, convert and save Word, Excel and PowerPoint files, and annotate PDFs in your browser. Core document pro
-> L29: Use optional AI assistance (Experimental Beta), let browser agents call document tools through WebMCP, or install i
-> L85: **Experimental Beta.** Off by default. Answers and edits can be wrong; check important results.
+> L37: - **Work with AI (Experimental Beta).** Draft and refine text, work with spreadsheet data, create slides or ask abo
+> L38: - **Let agents handle documents.** In WebMCP-compatible browsers, AI agents can open, convert and export files, and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ranuts/document 星数(近 20 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2028 --> 2073
-    line [2031, 2032, 2033, 2037, 2039, 2040, 2042, 2045, 2047, 2049, 2050, 2053, 2058, 2060, 2061, 2063, 2065, 2067, 2068, 2070]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2029 --> 2074
+    line [2032, 2033, 2037, 2039, 2040, 2042, 2045, 2047, 2049, 2050, 2053, 2058, 2060, 2061, 2063, 2065, 2067, 2068, 2070, 2071]
 ```
 
-2026-11-22 2,031 → 2026-12-21 2,070（+39）
+2026-11-23 2,032 → 2026-12-22 2,071（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `68572b4f8206` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `68f80782deea` · [字段定义](../../DATASET.md)*

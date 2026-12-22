@@ -1,6 +1,6 @@
 # alirezatheh/perke
 
-⭐ 76 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
 
 **给波斯语文本做无监督关键词抽取并生成 RTL 可视化的 Python 工具包**
 
@@ -46,12 +46,12 @@ perke 是面向波斯语的无监督图模型关键短语抽取工具包，实�
 ```mermaid
 xychart-beta
     title "alirezatheh/perke 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-18", "2026-12-22"]
     y-axis "stars" 73 --> 77
     line [74, 75, 76, 76]
 ```
 
-2026-11-22 74 → 2026-12-21 76（+2）
+2026-11-23 74 → 2026-12-22 76（+2）
 
 
 ---

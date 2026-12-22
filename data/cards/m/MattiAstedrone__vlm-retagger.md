@@ -1,6 +1,6 @@
 # MattiAstedrone/vlm-retagger
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MattiAstedrone/vlm-retagger) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/MattiAstedrone/vlm-retagger) · 个人维护
 
 **用本地视觉语言模型为 PhotoPrism 图库重新打标签与写描述**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MattiAstedrone/vlm-retagger 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-21 3（+0）
+2026-12-18 3 → 2026-12-22 4（+1）
 
 
 ---

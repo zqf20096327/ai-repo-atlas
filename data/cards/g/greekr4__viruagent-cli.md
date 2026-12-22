@@ -1,6 +1,6 @@
 # greekr4/viruagent-cli
 
-⭐ 47 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/greekr4/viruagent-cli) · 个人维护
+⭐ 48 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/greekr4/viruagent-cli) · 个人维护
 
 **供 AI agent 调用的博客与社交平台自动发布 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "greekr4/viruagent-cli 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-16", "2026-12-22"]
     y-axis "stars" 44 --> 49
-    line [45, 46, 47, 48, 47, 47]
+    line [45, 46, 47, 48, 47, 48]
 ```
 
-2026-11-22 45 → 2026-12-21 47（+2）
+2026-11-23 45 → 2026-12-22 48（+3）
 
 
 ---

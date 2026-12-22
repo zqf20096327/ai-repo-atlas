@@ -1,6 +1,6 @@
 # S-L-A-K-E-R/CODEX_C
 
-⭐ 4 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/S-L-A-K-E-R/CODEX_C) · [官网](https://s-l-a-k-e-r.github.io/CODEX_C/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学生与课堂教学的浏览器端 C 语言学习平台**
 

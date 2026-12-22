@@ -1,6 +1,6 @@
 # zilliztech/milvus-skill
 
-⭐ 51 · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/zilliztech/milvus-skill) · 组织维护
+⭐ 52 · Apache-2.0 · 推送 2026-03-24 · [GitHub](https://github.com/zilliztech/milvus-skill) · 组织维护
 
 **教 LLM 用 pymilvus 操作 Milvus 向量库的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zilliztech/milvus-skill 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 47 --> 52
-    line [48, 49, 50, 51, 51]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 47 --> 53
+    line [48, 49, 50, 51, 52]
 ```
 
-2026-11-22 48 → 2026-12-21 51（+3）
+2026-11-23 48 → 2026-12-22 52（+4）
 
 
 ---

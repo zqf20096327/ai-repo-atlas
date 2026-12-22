@@ -1,6 +1,6 @@
 # sannyuntwin/uncensored-mistral
 
-⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/sannyuntwin/uncensored-mistral) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的去审查（abliterated）模型 API 服务**
 

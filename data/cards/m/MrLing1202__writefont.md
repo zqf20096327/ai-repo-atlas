@@ -1,6 +1,6 @@
 # MrLing1202/writefont
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/MrLing1202/writefont) · [官网](https://github.com/MrLing1202/writefont) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-06-24 · [GitHub](https://github.com/MrLing1202/writefont) · [官网](https://github.com/MrLing1202/writefont) · 个人维护 · 中文 README
 
 **拍照生成个人手写字体文件的字体生成工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MrLing1202/writefont 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-18", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-18 10 → 2026-12-21 10（+0）
+2026-12-18 10 → 2026-12-22 11（+1）
 
 
 ---

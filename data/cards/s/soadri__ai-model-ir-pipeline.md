@@ -1,6 +1,6 @@
 # soadri/ai-model-ir-pipeline
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/soadri/ai-model-ir-pipeline) · [官网](https://soadri.github.io/ai-model-ir-pipeline/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **将 PyTorch 模型 lowering 到 NPU IR 并在模拟器上验证的转换流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

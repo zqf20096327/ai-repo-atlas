@@ -1,6 +1,6 @@
 # SomeB1oody/RustyML
 
-⭐ 349 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SomeB1oody/RustyML) · 个人维护 · 中文 README
+⭐ 350 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SomeB1oody/RustyML) · 个人维护 · 中文 README
 
 **纯 Rust 实现的机器学习与深度学习库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SomeB1oody/RustyML 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 347 --> 350
-    line [348, 349, 349]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 347 --> 351
+    line [348, 349, 350]
 ```
 
-2026-11-22 348 → 2026-12-21 349（+1）
+2026-11-23 348 → 2026-12-22 350（+2）
 
 
 ---

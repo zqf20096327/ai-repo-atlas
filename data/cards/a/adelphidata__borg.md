@@ -1,6 +1,6 @@
 # adelphidata/borg
 
-⭐ 11 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/adelphidata/borg) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/adelphidata/borg) · 组织维护
 
 **本地运行的安全优先个人 AI 助理，可接管任务与设备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "adelphidata/borg 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-21 11（+1）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # KamiSama-97/centrex-docs
 
-⭐ 5 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/KamiSama-97/centrex-docs) · [官网](https://goateddev.com/centrex/) · 组织维护
+⭐ 6 · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/KamiSama-97/centrex-docs) · [官网](https://goateddev.com/centrex/) · 组织维护
 
 **给客服中心管理员用的 Genesys Cloud MCP 服务器，AI 安全读写组织**
 
@@ -47,12 +47,12 @@ Centrex 是一个面向 Genesys Cloud 联络中心组织的 MCP 服务器与 CLI
 ```mermaid
 xychart-beta
     title "KamiSama-97/centrex-docs 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-09 3 → 2026-12-21 5（+2）
+2026-12-09 3 → 2026-12-22 6（+3）
 
 
 ---

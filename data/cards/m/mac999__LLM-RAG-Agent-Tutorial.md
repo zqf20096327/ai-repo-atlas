@@ -1,6 +1,6 @@
 # mac999/LLM-RAG-Agent-Tutorial
 
-⭐ 37 · Jupyter Notebook · MIT · 推送 2026-07-05 · [GitHub](https://github.com/mac999/LLM-RAG-Agent-Tutorial) · 个人维护
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-07-05 · [GitHub](https://github.com/mac999/LLM-RAG-Agent-Tutorial) · 个人维护
 
 **LLM/RAG/Agent/MCP 开发教程与课程大纲仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mac999/LLM-RAG-Agent-Tutorial 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
     y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    line [36, 37, 36]
 ```
 
-2026-11-22 36 → 2026-12-21 37（+1）
+2026-11-23 36 → 2026-12-22 36（+0）
 
 
 ---

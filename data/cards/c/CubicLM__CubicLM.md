@@ -1,6 +1,6 @@
 # CubicLM/CubicLM
 
-⭐ 22 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
+⭐ 23 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
 
 **跨平台 AI 聊天应用：Android/Windows 本地与云端推理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CubicLM/CubicLM 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 23（+2）
 
 
 ---

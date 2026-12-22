@@ -1,6 +1,6 @@
 # buynao/aipath
 
-⭐ 555 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/buynao/aipath) · [官网](https://aipath.buynao.com) · 个人维护 · 中文 README
+⭐ 554 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/buynao/aipath) · [官网](https://aipath.buynao.com) · 个人维护 · 中文 README
 
 **面向零基础学习者的30课中文双语交互式 AI 通识课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buynao/aipath 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-16", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-16", "2026-12-17", "2026-12-22"]
     y-axis "stars" 550 --> 556
-    line [551, 553, 554, 555, 555]
+    line [551, 553, 554, 555, 554]
 ```
 
-2026-11-22 551 → 2026-12-21 555（+4）
+2026-11-23 551 → 2026-12-22 554（+3）
 
 
 ---

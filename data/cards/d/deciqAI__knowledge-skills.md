@@ -1,6 +1,6 @@
 # deciqAI/knowledge-skills
 
-⭐ 23 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/deciqAI/knowledge-skills) · [官网](https://www.deciqai.com/skills) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/deciqAI/knowledge-skills) · [官网](https://www.deciqai.com/skills) · 组织维护
 
 **AI agent 思维框架技能库：253 个可安装的推理心智模型**
 
@@ -45,12 +45,12 @@ deciqAI 维护的开源 Agent Skills 集合：将 253 个思维框架（第一�
 ```mermaid
 xychart-beta
     title "deciqAI/knowledge-skills 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 15 --> 24
-    line [16, 17, 18, 19, 20, 21, 23, 23]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 15 --> 25
+    line [16, 17, 18, 19, 20, 21, 23, 24]
 ```
 
-2026-11-22 16 → 2026-12-21 23（+7）
+2026-11-23 16 → 2026-12-22 24（+8）
 
 
 ---

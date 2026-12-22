@@ -1,6 +1,6 @@
 # Itz-Agasta/OpenDiagram
 
-⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Itz-Agasta/OpenDiagram) · [官网](https://opendiagram.ink) · 个人维护
+⭐ 83 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Itz-Agasta/OpenDiagram) · [官网](https://opendiagram.ink) · 个人维护
 
 **自然语言生成可编辑软件架构图的 AI 工具，可自托管**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Itz-Agasta/OpenDiagram 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 74 --> 84
     line [75, 77, 78, 79, 80, 81, 82, 83, 83]
 ```
 
-2026-11-22 75 → 2026-12-21 83（+8）
+2026-11-23 75 → 2026-12-22 83（+8）
 
 
 ---

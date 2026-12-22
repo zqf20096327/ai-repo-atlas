@@ -1,6 +1,6 @@
 # google-deepmind/alphaprotein-novo
 
-⭐ 334 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/google-deepmind/alphaprotein-novo) · 组织维护
+⭐ 335 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/google-deepmind/alphaprotein-novo) · 组织维护
 
 **从头酶设计的生成式扩散模型流水线**
 
@@ -45,13 +45,13 @@ DeepMind 发布的酶从头设计工具：扩散模型以催化 motif 和配体�
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/alphaprotein-novo 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 324 --> 335
-    line [325, 326, 327, 328, 329, 330, 332, 333, 334, 334]
+    title "google-deepmind/alphaprotein-novo 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 325 --> 336
+    line [326, 327, 328, 329, 330, 332, 333, 334, 335]
 ```
 
-2026-11-22 325 → 2026-12-21 334（+9）
+2026-11-23 326 → 2026-12-22 335（+9）
 
 
 ---

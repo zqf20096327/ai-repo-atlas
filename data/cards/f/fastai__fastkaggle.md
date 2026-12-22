@@ -1,6 +1,6 @@
 # fastai/fastkaggle
 
-⭐ 57 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/fastai/fastkaggle) · [官网](https://fastai.github.io/fastkaggle/) · 个人维护
+⭐ 56 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/fastai/fastkaggle) · [官网](https://fastai.github.io/fastkaggle/) · 个人维护
 
 **简化 Kaggle 竞赛与数据集操作的 Python 工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fastai/fastkaggle 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
     y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    line [56, 57, 56]
 ```
 
-2026-11-22 56 → 2026-12-21 57（+1）
+2026-11-23 56 → 2026-12-22 56（+0）
 
 
 ---

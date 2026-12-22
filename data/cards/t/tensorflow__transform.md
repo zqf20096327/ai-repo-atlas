@@ -1,6 +1,6 @@
 # tensorflow/transform
 
-⭐ 993 · Python · Apache-2.0 · 推送 2026-08-14 · [GitHub](https://github.com/tensorflow/transform) · 组织维护
+⭐ 993 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/transform) · 组织维护
 
 **给机器学习开发者的 TensorFlow 数据预处理流水线库**
 
@@ -46,12 +46,12 @@ TensorFlow Transform（tf.Transform）是用于 TensorFlow 数据预处理的 Py
 ```mermaid
 xychart-beta
     title "tensorflow/transform 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 991 --> 994
     line [992, 993, 993]
 ```
 
-2026-11-22 992 → 2026-12-21 993（+1）
+2026-11-23 992 → 2026-12-22 993（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # intel/neural-compressor
 
-⭐ 2,742 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护
+⭐ 2,742 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护
 
 **面向开发者的深度学习模型低比特量化与压缩库**
 
@@ -45,13 +45,13 @@ Intel 开源的 Python 模型压缩库，为 PyTorch 与 JAX 提供权重仅量�
 
 ```mermaid
 xychart-beta
-    title "intel/neural-compressor 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2732 --> 2743
-    line [2733, 2734, 2735, 2734, 2735, 2737, 2738, 2741, 2742, 2742]
+    title "intel/neural-compressor 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2733 --> 2743
+    line [2734, 2735, 2734, 2735, 2737, 2738, 2741, 2742, 2742]
 ```
 
-2026-11-22 2,733 → 2026-12-21 2,742（+9）
+2026-11-23 2,734 → 2026-12-22 2,742（+8）
 
 
 ---

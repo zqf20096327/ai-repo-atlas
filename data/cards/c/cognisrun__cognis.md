@@ -1,6 +1,6 @@
 # cognisrun/cognis
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cognisrun/cognis) · [官网](https://docs.cognis.run/) · 组织维护
 
 **自托管的多智能体工作平台：让 Agent 执行、协作、产出可审阅成果**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cognisrun/cognis 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-10 20 → 2026-12-21 20（+0）
+2026-12-10 20 → 2026-12-22 20（+0）
 
 
 ---

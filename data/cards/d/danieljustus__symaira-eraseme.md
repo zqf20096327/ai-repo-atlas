@@ -1,6 +1,6 @@
 # danieljustus/symaira-eraseme
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/danieljustus/symaira-eraseme) · [官网](https://symaira.com) · 个人维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/danieljustus/symaira-eraseme) · [官网](https://symaira.com) · 个人维护
 
 **行使 GDPR/CCPA 删除权、向数据中介发起数据删除请求的本地 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "danieljustus/symaira-eraseme 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 11, 12, 13, 14, 15, 15]
+    title "danieljustus/symaira-eraseme 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-22 10 → 2026-12-21 15（+5）
+2026-11-23 11 → 2026-12-22 16（+5）
 
 
 ---

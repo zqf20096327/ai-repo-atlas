@@ -1,6 +1,6 @@
 # YosefLab/scviva-tools
 
-⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/YosefLab/scviva-tools) · [官网](https://yoseflab.github.io/scviva-tools/) · 组织维护
+⭐ 19 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/YosefLab/scviva-tools) · [官网](https://yoseflab.github.io/scviva-tools/) · 组织维护
 
 **面向空间转录组学研究的统一 Python 分析工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YosefLab/scviva-tools 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-22"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-22 17 → 2026-12-21 19（+2）
+2026-11-23 17 → 2026-12-22 19（+2）
 
 
 ---

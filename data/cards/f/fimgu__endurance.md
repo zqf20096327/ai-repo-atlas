@@ -1,6 +1,6 @@
 # fimgu/endurance
 
-⭐ 4 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fimgu/endurance) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fimgu/endurance) · 个人维护
 
 **在 TARS 集群上操作 agent 的桌面客户端**
 
@@ -40,6 +40,18 @@ Endurance 是连接 TARS 部署的桌面客户端，基于 Tauri 与 SolidJS 构
 > L3: Endurance is a desktop client for TARS. Choose a profile and workspace, send a task, follow the reply and answer req
 > L5: The client targets the merged TARS v1 contract. A TARS deployment must provide the workers, workspace access, isolat
 > L15: |Connect to your cluster|Run `npm run tauri -- dev` or open the bundled app. Choose **Connect to TARS** and enter t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fimgu/endurance 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-21 4 → 2026-12-22 4（+0）
 
 
 ---

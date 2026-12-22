@@ -1,6 +1,6 @@
 # anthroos/claude-code-review-skill
 
-⭐ 47 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/anthroos/claude-code-review-skill) · 个人维护
+⭐ 48 · MIT · 推送 2026-02-27 · [GitHub](https://github.com/anthroos/claude-code-review-skill) · 个人维护
 
 **给 Claude Code 的代码审查技能：280+ 检查项的本地免费审查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anthroos/claude-code-review-skill 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-22 46 → 2026-12-21 47（+1）
+2026-11-23 46 → 2026-12-22 48（+2）
 
 
 ---

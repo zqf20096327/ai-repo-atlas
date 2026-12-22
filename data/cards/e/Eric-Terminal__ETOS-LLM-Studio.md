@@ -1,6 +1,6 @@
 # Eric-Terminal/ETOS-LLM-Studio
 
-⭐ 226 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Eric-Terminal/ETOS-LLM-Studio) · 个人维护 · 中文 README
+⭐ 227 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Eric-Terminal/ETOS-LLM-Studio) · 个人维护 · 中文 README
 
 **iOS/Apple Watch 原生 LLM 客户端：云端模型+本地 GGUF 推理与 Agent 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eric-Terminal/ETOS-LLM-Studio 星数(近 10 点)"
-    x-axis ["2026-11-14", "2026-11-15", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 218 --> 228
-    line [219, 220, 221, 222, 224, 225, 226, 227, 226, 226]
+    title "Eric-Terminal/ETOS-LLM-Studio 星数(近 9 点)"
+    x-axis ["2026-11-15", "2026-11-19", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 219 --> 228
+    line [220, 221, 222, 224, 225, 226, 227, 226, 227]
 ```
 
-2026-11-14 219 → 2026-12-21 226（+7）
+2026-11-15 220 → 2026-12-22 227（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # pretty021/FaceLookup.online
 
-⭐ 32 · 推送 2026-12-14 · [GitHub](https://github.com/pretty021/FaceLookup.online) · [官网](https://facelookup.online) · 组织维护
+⭐ 41 · 推送 2026-12-14 · [GitHub](https://github.com/pretty021/FaceLookup.online) · [官网](https://facelookup.online) · 组织维护
 
 **网页版反向人脸搜索工具：上传照片查找全网相似人脸**
 
@@ -45,12 +45,12 @@ FaceLookup 是一个托管在 facelookup.online 的反向人脸搜索网站：�
 ```mermaid
 xychart-beta
     title "pretty021/FaceLookup.online 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 26 --> 33
-    line [27, 32, 32]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 26 --> 42
+    line [27, 32, 41]
 ```
 
-2026-12-16 27 → 2026-12-21 32（+5）
+2026-12-16 27 → 2026-12-22 41（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # savannah-i-g/HyperCat-Agent
 
-⭐ 53 · C++ · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/savannah-i-g/HyperCat-Agent) · 个人维护
+⭐ 54 · C++ · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/savannah-i-g/HyperCat-Agent) · 个人维护
 
 **给桌面用户的本地多 agent 协作工作台（C/C++ 编写）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "savannah-i-g/HyperCat-Agent 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 52 --> 55
+    line [53, 54]
 ```
 
-2026-11-22 53 → 2026-12-21 53（+0）
+2026-11-23 53 → 2026-12-22 54（+1）
 
 
 ---

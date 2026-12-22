@@ -1,6 +1,6 @@
 # virtengine/bosun
 
-⭐ 286 · JavaScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/virtengine/bosun) · [官网](https://bosun.engineer) · 组织维护
+⭐ 286 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/virtengine/bosun) · [官网](https://bosun.engineer) · 组织维护
 
 **自主软件工程师的控制平面：调度多个 AI 执行器完成交付**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "virtengine/bosun 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 284 --> 287
     line [285, 286, 286]
 ```
 
-2026-11-22 285 → 2026-12-21 286（+1）
+2026-11-23 285 → 2026-12-22 286（+1）
 
 
 ---

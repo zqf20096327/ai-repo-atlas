@@ -1,6 +1,6 @@
 # francordel/myrtia
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
 **给安全测试者的 LLM 红队框架：多模型议会协作攻击目标**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "francordel/myrtia 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 36 --> 41
-    line [37, 39, 40]
+    title "francordel/myrtia 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-12-14", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 36 --> 42
+    line [37, 39, 40, 41]
 ```
 
-2026-11-22 37 → 2026-12-21 40（+3）
+2026-11-23 37 → 2026-12-22 41（+4）
 
 
 ---

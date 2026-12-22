@@ -1,6 +1,6 @@
 # playxoft/ai-proxy
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/playxoft/ai-proxy) · [官网](https://ai-proxy.playxoft.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **部署在 Cloudflare Workers 的 AI API 代理网关**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

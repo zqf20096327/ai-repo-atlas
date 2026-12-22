@@ -1,6 +1,6 @@
 # giovanni-norbedo/gtsrb-formal-verification
 
-⭐ 3 · Jupyter Notebook · 推送 2026-11-16 · [GitHub](https://github.com/giovanni-norbedo/gtsrb-formal-verification) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **GTSRB 交通标志神经网络的 PGD 鲁棒性与形式化验证课程项目**
 

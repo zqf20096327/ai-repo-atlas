@@ -1,6 +1,6 @@
 # kiaashkan/LectureFlow
 
-⭐ 52 · 推送 2026-12-19 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
+⭐ 59 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
 
 **给学生：把课堂录音转成完整文字稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L8: AI-powered speech-to-text for lectures.
 > L24: * 🎙 **Transcription** — converts audio to text using Groq Whisper. You choose the model:
 > L33: * ☁️ **Serverless deployment on Cloudflare Workers**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kiaashkan/LectureFlow 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 51 --> 60
+    line [52, 59]
+```
+
+2026-12-21 52 → 2026-12-22 59（+7）
 
 
 ---

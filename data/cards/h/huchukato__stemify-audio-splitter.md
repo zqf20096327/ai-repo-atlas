@@ -1,6 +1,6 @@
 # huchukato/stemify-audio-splitter
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · 个人维护
 
 **音乐人/开发者用 AI 将歌曲分离成人声鼓贝斯等音轨**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huchukato/stemify-audio-splitter 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 25, 25]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 20 --> 27
+    line [21, 22, 23, 25, 26]
 ```
 
-2026-11-22 21 → 2026-12-21 25（+4）
+2026-11-23 21 → 2026-12-22 26（+5）
 
 
 ---

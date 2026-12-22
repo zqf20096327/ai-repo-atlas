@@ -1,6 +1,6 @@
 # apex-engine-dev/apex-verify
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/apex-engine-dev/apex-verify) · [官网](https://dev.to/amit_spitzer/are-ai-written-tests-really-tests-what-the-research-says-and-what-happened-when-we-tested-it-4ph5) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用另一个 AI 为 AI 代码改动补写缺失检查并给出 ready/not ready 判定的 CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

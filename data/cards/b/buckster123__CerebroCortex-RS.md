@@ -1,6 +1,6 @@
 # buckster123/CerebroCortex-RS
 
-⭐ 17 · Rust · 推送 2026-12-20 · [GitHub](https://github.com/buckster123/CerebroCortex-RS) · [官网](http://www.apexaurum.no) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/buckster123/CerebroCortex-RS) · [官网](http://www.apexaurum.no) · 个人维护
 
 **给 AI agent 的脑类比记忆系统（纯 Rust 单二进制+SQLite）**
 
@@ -11,7 +11,7 @@ CerebroCortex 的纯 Rust 移植版，为 AI agent 提供记忆存取：通过 M
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ CerebroCortex 的纯 Rust 移植版，为 AI agent 提供记忆存取：通过 M
 ```mermaid
 xychart-beta
     title "buckster123/CerebroCortex-RS 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-22 16 → 2026-12-21 17（+1）
+2026-11-23 16 → 2026-12-22 18（+2）
 
 
 ---

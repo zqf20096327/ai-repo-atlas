@@ -1,6 +1,6 @@
 # oskar26/hain
 
-⭐ 10 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
+⭐ 11 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
 
 **Android 端完全本地运行的隐私 AI 聊天助手**
 
@@ -40,6 +40,18 @@
 > L7: A private AI assistant for Android that runs entirely on your phone.
 > L28: Hain is a chat assistant like ChatGPT, except the AI lives **on your phone** instead of in a data centre. Your ques
 > L70: |🧠 Choose the brain|Tap "Hain · On this phone" at the top: a small frosted menu lists the brains on your phone with
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oskar26/hain 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-21 10 → 2026-12-22 11（+1）
 
 
 ---

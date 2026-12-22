@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "e49nana/Algorithmic-trading 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-21"]
+    title "e49nana/Algorithmic-trading 星数(近 3 点)"
+    x-axis ["2026-12-09", "2026-12-21", "2026-12-22"]
     y-axis "stars" 46 --> 49
-    line [47, 48]
+    line [47, 48, 48]
 ```
 
-2026-12-09 47 → 2026-12-21 48（+1）
+2026-12-09 47 → 2026-12-22 48（+1）
 
 
 ---

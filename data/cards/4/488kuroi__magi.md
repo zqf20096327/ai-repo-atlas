@@ -1,6 +1,6 @@
 # 488kuroi/magi
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/488kuroi/magi) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/488kuroi/magi) · 个人维护
 
 **让三个 AI 编码代理并行工作、互评并合并最优结果的自托管 Web 应用**
 
@@ -39,6 +39,18 @@
 
 > L13: MAGI is a self-hosted web app that runs **three AI coding agents at once** on the same request:
 > L29: - **Any agent, any model** per Magus, and for the Synthesizer. API keys are set from the Agents page.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "488kuroi/magi 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-21 6 → 2026-12-22 9（+3）
 
 
 ---

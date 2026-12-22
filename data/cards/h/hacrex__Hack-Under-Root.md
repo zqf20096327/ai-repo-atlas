@@ -1,6 +1,6 @@
 # hacrex/Hack-Under-Root
 
-⭐ 34 · Python · 推送 2026-12-19 · [GitHub](https://github.com/hacrex/Hack-Under-Root) · [官网](http://hackunderroot.blogspot.in/) · 组织维护
+⭐ 34 · Python · 推送 2026-12-21 · [GitHub](https://github.com/hacrex/Hack-Under-Root) · [官网](http://hackunderroot.blogspot.in/) · 组织维护
 
 **面向安全与开发者的十年技术博客内容存档库**
 
@@ -46,12 +46,12 @@ Hack-Under-Root 博客的配套内容仓库，按年份归档 2013 年至今的�
 ```mermaid
 xychart-beta
     title "hacrex/Hack-Under-Root 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-14", "2026-12-20", "2026-12-22"]
     y-axis "stars" 31 --> 35
     line [33, 32, 33, 34, 34]
 ```
 
-2026-11-22 33 → 2026-12-21 34（+1）
+2026-11-23 33 → 2026-12-22 34（+1）
 
 
 ---

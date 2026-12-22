@@ -1,6 +1,6 @@
 # bhuvan-somisetty/crucible
 
-⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bhuvan-somisetty/crucible) · [官网](https://bhuvan-somisetty.github.io/crucible/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/bhuvan-somisetty/crucible) · [官网](https://bhuvan-somisetty.github.io/crucible/) · 个人维护
 
 **工具调用 LLM agent 的评测框架：沙箱任务+状态评分+安全检查**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bhuvan-somisetty/crucible 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22"]
     y-axis "stars" 5 --> 12
-    line [6, 8, 11, 10, 10]
+    line [6, 8, 11, 10, 11]
 ```
 
-2026-12-12 6 → 2026-12-21 10（+4）
+2026-12-12 6 → 2026-12-22 11（+5）
 
 
 ---

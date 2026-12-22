@@ -1,6 +1,6 @@
 # Blazity/shadcn-chatbot-kit
 
-⭐ 806 · TypeScript · MIT · 推送 2026-02-26 · [GitHub](https://github.com/Blazity/shadcn-chatbot-kit) · [官网](https://shadcn-chatbot-kit.vercel.app) · 组织维护
+⭐ 807 · TypeScript · MIT · 推送 2026-02-26 · [GitHub](https://github.com/Blazity/shadcn-chatbot-kit) · [官网](https://shadcn-chatbot-kit.vercel.app) · 组织维护
 
 **给前端开发者：基于 shadcn/ui 的聊天机器人组件套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Blazity/shadcn-chatbot-kit 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 805 --> 807
-    line [806, 806]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 805 --> 808
+    line [806, 807]
 ```
 
-2026-11-22 806 → 2026-12-21 806（+0）
+2026-11-23 806 → 2026-12-22 807（+1）
 
 
 ---

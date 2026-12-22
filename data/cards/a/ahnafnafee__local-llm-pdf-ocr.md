@@ -1,6 +1,6 @@
 # ahnafnafee/local-llm-pdf-ocr
 
-⭐ 143 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ahnafnafee/local-llm-pdf-ocr) · [官网](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ahnafnafee/local-llm-pdf-ocr) · [官网](https://www.ahnafnafee.dev/blog/local-llm-pdf-ocr) · 个人维护
 
 **用本地视觉 LLM 将扫描 PDF/图片转为可搜索文档的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahnafnafee/local-llm-pdf-ocr 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 134 --> 144
-    line [135, 136, 137, 138, 139, 140, 141, 142, 143, 143]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 134 --> 145
+    line [135, 136, 137, 138, 139, 140, 141, 142, 143, 144]
 ```
 
-2026-11-22 135 → 2026-12-21 143（+8）
+2026-11-23 135 → 2026-12-22 144（+9）
 
 
 ---

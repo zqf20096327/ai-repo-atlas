@@ -1,6 +1,6 @@
 # unimaginative-artist/SOMA
 
-⭐ 29 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/unimaginative-artist/SOMA) · 个人维护
+⭐ 29 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/unimaginative-artist/SOMA) · 个人维护
 
 **本地优先的认知操作系统：百余个认知仲裁器并行运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "unimaginative-artist/SOMA 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-22 29 → 2026-12-21 29（+0）
+2026-11-23 29 → 2026-12-22 29（+0）
 
 
 ---

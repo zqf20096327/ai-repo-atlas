@@ -1,6 +1,6 @@
 # argahv/sisyphus-academica
 
-⭐ 84 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/argahv/sisyphus-academica) · [官网](https://argahv.github.io/sisyphus-academica/) · 个人维护
+⭐ 87 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/argahv/sisyphus-academica) · [官网](https://argahv.github.io/sisyphus-academica/) · 个人维护
 
 **多 agent 科研论文生成管道：文献综述、新颖性生成与引用验证**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "argahv/sisyphus-academica 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 77 --> 85
-    line [78, 79, 80, 81, 82, 84, 84]
+    title "argahv/sisyphus-academica 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 78 --> 88
+    line [79, 80, 81, 82, 84, 87]
 ```
 
-2026-11-22 78 → 2026-12-21 84（+6）
+2026-11-23 79 → 2026-12-22 87（+8）
 
 
 ---

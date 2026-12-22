@@ -1,6 +1,6 @@
 # Alex8791-cyber/cognithor
 
-⭐ 157 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Alex8791-cyber/cognithor) · [官网](https://cognithor.ai) · 个人维护
+⭐ 157 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Alex8791-cyber/cognithor) · [官网](https://cognithor.ai) · 个人维护
 
 **本地优先的自主 agent 操作系统：私有 AI 助手与自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alex8791-cyber/cognithor 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
     y-axis "stars" 155 --> 158
     line [156, 157, 157]
 ```
 
-2026-11-22 156 → 2026-12-21 157（+1）
+2026-11-23 156 → 2026-12-22 157（+1）
 
 
 ---

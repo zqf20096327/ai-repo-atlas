@@ -1,6 +1,6 @@
 # 403errors/repomind
 
-⭐ 293 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/403errors/repomind) · [官网](https://repomind.in) · 组织维护
+⭐ 293 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/403errors/repomind) · [官网](https://repomind.in) · 组织维护
 
 **用 Agentic CAG 与公开 GitHub 仓库/开发者对话的 AI 分析平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "403errors/repomind 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-20", "2026-12-22"]
     y-axis "stars" 290 --> 294
     line [291, 292, 293, 293]
 ```
 
-2026-11-22 291 → 2026-12-21 293（+2）
+2026-11-23 291 → 2026-12-22 293（+2）
 
 
 ---

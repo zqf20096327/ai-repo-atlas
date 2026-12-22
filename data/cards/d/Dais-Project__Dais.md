@@ -1,6 +1,6 @@
 # Dais-Project/Dais
 
-⭐ 87 · TypeScript · 推送 2026-11-26 · [GitHub](https://github.com/Dais-Project/Dais) · 组织维护 · 中文 README
+⭐ 87 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/Dais-Project/Dais) · 组织维护 · 中文 README
 
 **桌面多 Agent AI 员工应用：管理技能与工作区并行处理任务**
 
@@ -45,12 +45,12 @@ Dais 是一款桌面端多 Agent 应用，定位为'桌面 AI 员工'。功能�
 ```mermaid
 xychart-beta
     title "Dais-Project/Dais 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-11-22 86 → 2026-12-21 87（+1）
+2026-11-23 86 → 2026-12-22 87（+1）
 
 
 ---

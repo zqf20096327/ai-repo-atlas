@@ -1,6 +1,6 @@
 # tensorflow/fairness-indicators
 
-⭐ 359 · Python · Apache-2.0 · 推送 2026-07-10 · [GitHub](https://github.com/tensorflow/fairness-indicators) · 组织维护
+⭐ 359 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/fairness-indicators) · 组织维护
 
 **评估二分类/多分类模型公平性指标的 TensorFlow 工具包**
 
@@ -45,12 +45,12 @@ TensorFlow 生态下的模型公平性评测与可视化工具：面向二分类
 ```mermaid
 xychart-beta
     title "tensorflow/fairness-indicators 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 357 --> 360
     line [358, 359, 359]
 ```
 
-2026-11-22 358 → 2026-12-21 359（+1）
+2026-11-23 358 → 2026-12-22 359（+1）
 
 
 ---

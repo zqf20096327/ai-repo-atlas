@@ -1,6 +1,6 @@
 # PBJ-2/tabripple-desktop
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/PBJ-2/tabripple-desktop) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PBJ-2/tabripple-desktop) · 个人维护
 
 **macOS Rust 浏览器：冻结标签页即时可读，并为 AI agent 提供隐藏工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PBJ-2/tabripple-desktop 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-12-17 4 → 2026-12-21 6（+2）
+2026-12-17 4 → 2026-12-22 6（+2）
 
 
 ---

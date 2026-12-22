@@ -1,6 +1,6 @@
 # notaaaronfr/koel
 
-⭐ 7 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/notaaaronfr/koel) · [官网](https://www.charlesaarondavid.com/koel) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/notaaaronfr/koel) · [官网](https://www.charlesaarondavid.com/koel) · 个人维护
 
 **面向癌症突变评分的开放校准检查工具：度量预测分数的可信证据量**
 
@@ -46,12 +46,12 @@ Koel 是一个可复现的分析流水线，用 CIViC、ClinVar、MaveDB 等开�
 ```mermaid
 xychart-beta
     title "notaaaronfr/koel 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-11-22 7 → 2026-12-21 7（+0）
+2026-11-23 7 → 2026-12-22 8（+1）
 
 
 ---

@@ -41,6 +41,18 @@ codeknit 是 AWS Labs 出品的静态代码结构提取器，将源码解析为�
 > L3: A static code structure extractor. `codeknit` parses source code and extracts structural information (functions, cla
 > L13: codeknit ships as a plugin for Claude Code, Codex, and Kiro. It contains a single `codeknit` skill that teaches the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awslabs/codeknit 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e4819024ec3f` · [字段定义](../../DATASET.md)*

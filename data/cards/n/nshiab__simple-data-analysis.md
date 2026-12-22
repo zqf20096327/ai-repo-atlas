@@ -1,6 +1,6 @@
 # nshiab/simple-data-analysis
 
-⭐ 361 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
+⭐ 360 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nshiab/simple-data-analysis) · [官网](https://nshiab.github.io/simple-data-analysis/) · 个人维护
 
 **面向数据从业者的 TypeScript 数据分析库，集成 AI 辅助分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nshiab/simple-data-analysis 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 358 --> 362
-    line [359, 360, 361, 360, 361, 361]
+    line [359, 360, 361, 360, 361, 360]
 ```
 
-2026-11-22 359 → 2026-12-21 361（+2）
+2026-11-23 359 → 2026-12-22 360（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CVHub520/X-AnyLabeling-Server
 
-⭐ 351 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/CVHub520/X-AnyLabeling-Server) · [官网](https://xanylabeling.com) · 个人维护
+⭐ 351 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/CVHub520/X-AnyLabeling-Server) · [官网](https://xanylabeling.com) · 个人维护
 
 **面向 X-AnyLabeling 的 AI 推理服务框架：自动标注后端**
 
@@ -44,13 +44,13 @@ X-AnyLabeling 的服务端框架，负责 AI 模型推理的托管：框架层�
 
 ```mermaid
 xychart-beta
-    title "CVHub520/X-AnyLabeling-Server 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21"]
+    title "CVHub520/X-AnyLabeling-Server 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 339 --> 352
-    line [340, 341, 344, 346, 347, 348, 349, 350, 351]
+    line [340, 341, 344, 346, 347, 348, 349, 350, 351, 351]
 ```
 
-2026-11-22 340 → 2026-12-21 351（+11）
+2026-11-23 340 → 2026-12-22 351（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # gossageangrej-eng/virtual-card-usdt-nvidia-shakeup-multi-cloud-gpu-vcc
 
-⭐ 116 · 推送 2026-11-16 · [GitHub](https://github.com/gossageangrej-eng/virtual-card-usdt-nvidia-shakeup-multi-cloud-gpu-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 117 · 推送 2026-11-16 · [GitHub](https://github.com/gossageangrej-eng/virtual-card-usdt-nvidia-shakeup-multi-cloud-gpu-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 ML 工程师的云 GPU 租用支付风险管理指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gossageangrej-eng/virtual-card-usdt-nvidia-shakeup-multi-cloud-gpu-vcc 星数(近 14 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
     y-axis "stars" 28 --> 136
-    line [37, 60, 85, 100, 111, 113, 114, 122, 127, 124, 122, 117, 116, 116]
+    line [37, 60, 85, 100, 111, 113, 114, 122, 127, 124, 122, 117, 116, 117]
 ```
 
-2026-11-22 37 → 2026-12-21 116（+79）
+2026-11-23 37 → 2026-12-22 117（+80）
 
 
 ---

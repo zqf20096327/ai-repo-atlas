@@ -46,12 +46,12 @@ langchain-ai 维护的演示项目：FastAPI WebSocket 桥接浏览器麦克风�
 ```mermaid
 xychart-beta
     title "langchain-ai/google-adk-realtime-deepagents-example 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-19", "2026-12-22"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-22 32 → 2026-12-21 34（+2）
+2026-11-23 32 → 2026-12-22 34（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # PacktPublishing/Building-Natural-Language-and-LLM-Pipelines
 
-⭐ 71 · Jupyter Notebook · MIT · 推送 2026-01-01 · [GitHub](https://github.com/PacktPublishing/Building-Natural-Language-and-LLM-Pipelines) · 组织维护
+⭐ 72 · Jupyter Notebook · MIT · 推送 2026-01-01 · [GitHub](https://github.com/PacktPublishing/Building-Natural-Language-and-LLM-Pipelines) · 组织维护
 
 **Packt 图书配套代码：用 Haystack/LangGraph 构建 RAG 与 agent 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PacktPublishing/Building-Natural-Language-and-LLM-Pipelines 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-15", "2026-12-22"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 71, 71]
+    line [71, 72, 71, 72]
 ```
 
-2026-11-22 71 → 2026-12-21 71（+0）
+2026-11-23 71 → 2026-12-22 72（+1）
 
 
 ---

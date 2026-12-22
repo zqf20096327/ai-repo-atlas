@@ -1,6 +1,6 @@
 # ethan0xbuilds/ai-context-vault-cn
 
-⭐ 25 · HTML · MIT · 推送 2026-04-19 · [GitHub](https://github.com/ethan0xbuilds/ai-context-vault-cn) · [官网](http://vault.oasaka.xyz/) · 个人维护 · 中文 README
+⭐ 26 · HTML · MIT · 推送 2026-04-19 · [GitHub](https://github.com/ethan0xbuilds/ai-context-vault-cn) · [官网](http://vault.oasaka.xyz/) · 个人维护 · 中文 README
 
 **中文用户 AI 个人上下文档案库：9 个访谈 Prompt 生成结构化个人档案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ethan0xbuilds/ai-context-vault-cn 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-22 23 → 2026-12-21 25（+2）
+2026-11-23 23 → 2026-12-22 26（+3）
 
 
 ---

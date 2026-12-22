@@ -45,12 +45,12 @@ torchode 提供一组单步 ODE 求解器（如 dopri5、tsit5），兼容 torch
 ```mermaid
 xychart-beta
     title "martenlienen/torchode 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 289 --> 291
     line [290, 290]
 ```
 
-2026-11-22 290 → 2026-12-21 290（+0）
+2026-11-23 290 → 2026-12-22 290（+0）
 
 
 ---

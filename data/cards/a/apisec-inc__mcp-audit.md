@@ -1,6 +1,6 @@
 # apisec-inc/mcp-audit
 
-⭐ 168 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/apisec-inc/mcp-audit) · [官网](https://apisec-inc.github.io/mcp-audit) · 组织维护
+⭐ 169 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/apisec-inc/mcp-audit) · [官网](https://apisec-inc.github.io/mcp-audit) · 组织维护
 
 **扫描 AI 开发工具 MCP 配置的安全审计 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apisec-inc/mcp-audit 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 167 --> 169
-    line [168, 168]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 167 --> 170
+    line [168, 169]
 ```
 
-2026-11-22 168 → 2026-12-21 168（+0）
+2026-11-23 168 → 2026-12-22 169（+1）
 
 
 ---

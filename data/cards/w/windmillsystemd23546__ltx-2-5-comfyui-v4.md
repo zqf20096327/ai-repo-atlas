@@ -1,6 +1,6 @@
 # windmillsystemd23546/ltx-2-5-comfyui-v4
 
-⭐ 33 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/windmillsystemd23546/ltx-2-5-comfyui-v4) · [官网](https://caisse.numaktech.com/r/ltx-2-5-comfyui-v4) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows x64 本地推理运行时与工作流包（待核实下载源）**
 
@@ -11,7 +11,7 @@ README 描述为一个面向 Windows 10/11 x64 的本地推理运行时与工作
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

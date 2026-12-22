@@ -1,6 +1,6 @@
 # time-series-machine-learning/tsml-py
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/time-series-machine-learning/tsml-py) · 个人维护
+⭐ 11 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/time-series-machine-learning/tsml-py) · 个人维护
 
 **时间序列机器学习算法的实验性 Python 工具箱**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "time-series-machine-learning/tsml-py 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

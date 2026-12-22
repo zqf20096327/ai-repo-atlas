@@ -1,6 +1,6 @@
 # kengio/dp-800-study-guide
 
-⭐ 41 · JavaScript · MIT · 推送 2026-07-11 · [GitHub](https://github.com/kengio/dp-800-study-guide) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-07-11 · [GitHub](https://github.com/kengio/dp-800-study-guide) · 个人维护
 
 **Microsoft DP-800 认证备考社区学习指南，含题库与模拟考**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kengio/dp-800-study-guide 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 35 --> 42
-    line [36, 37, 38, 39, 40, 41, 41]
+    title "kengio/dp-800-study-guide 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 36 --> 43
+    line [37, 38, 39, 40, 41, 42]
 ```
 
-2026-11-22 36 → 2026-12-21 41（+5）
+2026-11-23 37 → 2026-12-22 42（+5）
 
 
 ---

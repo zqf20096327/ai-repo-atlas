@@ -1,6 +1,6 @@
 # collectiveai-team/coro
 
-⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/collectiveai-team/coro) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/collectiveai-team/coro) · 组织维护
 
 **自托管 ASR + 说话人分离服务器，兼容 OpenAI/Deepgram API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "collectiveai-team/coro 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 11（+0）
 
 
 ---

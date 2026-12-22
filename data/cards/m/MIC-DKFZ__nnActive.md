@@ -1,6 +1,6 @@
 # MIC-DKFZ/nnActive
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/MIC-DKFZ/nnActive) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-03-12 · [GitHub](https://github.com/MIC-DKFZ/nnActive) · 组织维护
 
 **3D 生物医学分割主动学习评测框架与基准**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MIC-DKFZ/nnActive 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
     y-axis "stars" 22 --> 25
-    line [24, 23, 23]
+    line [24, 23, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 23（-1）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

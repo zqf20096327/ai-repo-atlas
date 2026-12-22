@@ -1,6 +1,6 @@
 # AVADSA25/codec
 
-⭐ 107 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 个人维护
 
 **macOS 本地语音控制 AI 工作站：语音操作电脑与多智能体**
 
@@ -47,12 +47,12 @@ CODEC 引擎把 Mac 变成完全本地运行的语音控制 AI 工作站，包�
 ```mermaid
 xychart-beta
     title "AVADSA25/codec 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-22 107 → 2026-12-21 107（+0）
+2026-11-23 107 → 2026-12-22 107（+0）
 
 
 ---

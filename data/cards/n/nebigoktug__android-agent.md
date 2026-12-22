@@ -45,13 +45,13 @@ android-agent 通过 Android 无障碍树以文本形式读取屏幕，替代截
 
 ```mermaid
 xychart-beta
-    title "nebigoktug/android-agent 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 5 --> 11
-    line [6, 8, 9, 10, 10]
+    title "nebigoktug/android-agent 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10, 10]
 ```
 
-2026-11-22 6 → 2026-12-21 10（+4）
+2026-11-23 8 → 2026-12-22 10（+2）
 
 
 ---

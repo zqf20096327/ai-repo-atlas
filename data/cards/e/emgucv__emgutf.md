@@ -1,6 +1,6 @@
 # emgucv/emgutf
 
-⭐ 220 · C# · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/emgucv/emgutf) · [官网](https://www.emgu.com/wiki/index.php/Emgu_TF) · 组织维护
+⭐ 220 · C# · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/emgucv/emgutf) · [官网](https://www.emgu.com/wiki/index.php/Emgu_TF) · 组织维护
 
 **TensorFlow 的 .Net 跨平台封装库，供 C#/VB 等调用**
 
@@ -43,12 +43,12 @@ Emgu TF 是 Google TensorFlow 库的跨平台 .Net 封装，使 TensorFlow 函�
 ```mermaid
 xychart-beta
     title "emgucv/emgutf 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 219 --> 222
     line [221, 220, 220]
 ```
 
-2026-11-22 221 → 2026-12-21 220（-1）
+2026-11-23 221 → 2026-12-22 220（-1）
 
 
 ---

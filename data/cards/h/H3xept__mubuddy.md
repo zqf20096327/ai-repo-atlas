@@ -1,6 +1,6 @@
 # H3xept/mubuddy
 
-⭐ 5 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/H3xept/mubuddy) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/H3xept/mubuddy) · 个人维护
 
 **让 AI agent 通过蓝牙键鼠操控真实 iPhone 的软硬件套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "H3xept/mubuddy 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-19", "2026-12-22"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-19 5 → 2026-12-21 5（+0）
+2026-12-19 5 → 2026-12-22 6（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L23: That's the whole setup. Your sessions are already recorded — Claude Code writes a full transcript of every session 
 > L35: - 🚨 **Anomaly detection** — tool loops, error streaks, context bloat, token spikes, cache thrash, file churn, inten
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kamihork/agentfdr 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `97683d2b40dd` · [字段定义](../../DATASET.md)*

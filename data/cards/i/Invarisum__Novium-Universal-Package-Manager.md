@@ -1,6 +1,6 @@
 # Invarisum/Novium-Universal-Package-Manager
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Invarisum/Novium-Universal-Package-Manager) · [官网](https://x.com/Invarisum) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Invarisum/Novium-Universal-Package-Manager) · [官网](https://x.com/Invarisum) · 个人维护
 
 **把全新 Windows/Linux 电脑配置为可编码、本地 AI 开发环境的包管理器**
 
@@ -47,12 +47,12 @@ NUPM 是一个跨 Windows 与 Linux 的通用包管理器：`nupm setup` 探测 
 ```mermaid
 xychart-beta
     title "Invarisum/Novium-Universal-Package-Manager 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

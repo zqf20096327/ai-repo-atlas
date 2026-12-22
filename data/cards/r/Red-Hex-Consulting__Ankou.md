@@ -1,6 +1,6 @@
 # Red-Hex-Consulting/Ankou
 
-⭐ 245 · TypeScript · BSD-3-Clause · 推送 2026-04-24 · [GitHub](https://github.com/Red-Hex-Consulting/Ankou) · [官网](https://ankou.ai) · 组织维护
+⭐ 252 · TypeScript · BSD-3-Clause · 推送 2026-04-24 · [GitHub](https://github.com/Red-Hex-Consulting/Ankou) · [官网](https://ankou.ai) · 组织维护
 
 **带 AI 助手的模块化 C2 框架，供红队与安全测试人员使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Red-Hex-Consulting/Ankou 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-06", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 241 --> 246
-    line [242, 243, 244, 245, 245]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 241 --> 253
+    line [242, 243, 244, 245, 252]
 ```
 
-2026-11-22 242 → 2026-12-21 245（+3）
+2026-11-23 242 → 2026-12-22 252（+10）
 
 
 ---

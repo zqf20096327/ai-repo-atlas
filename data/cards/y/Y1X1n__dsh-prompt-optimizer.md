@@ -1,6 +1,6 @@
 # Y1X1n/dsh-prompt-optimizer
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Y1X1n/dsh-prompt-optimizer) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Y1X1n/dsh-prompt-optimizer) · 个人维护 · 中文 README
 
 **DeepSeek Harness 发送栏插件：一键流式优化提示词草稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Y1X1n/dsh-prompt-optimizer 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 33 --> 42
-    line [34, 35, 36, 41, 41]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 33 --> 43
+    line [34, 35, 36, 41, 42]
 ```
 
-2026-11-22 34 → 2026-12-21 41（+7）
+2026-11-23 34 → 2026-12-22 42（+8）
 
 
 ---

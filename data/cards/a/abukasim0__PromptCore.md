@@ -1,6 +1,6 @@
 # abukasim0/PromptCore
 
-⭐ 3 · C# · 推送 2026-11-27 · [GitHub](https://github.com/abukasim0/PromptCore) · [官网](https://linktr.ee/abukasim) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给写 AI 提示词的用户：把一句话想法转成结构化提示词**
 

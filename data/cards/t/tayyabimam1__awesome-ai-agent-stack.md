@@ -1,6 +1,6 @@
 # tayyabimam1/awesome-ai-agent-stack
 
-⭐ 41 · HTML · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/tayyabimam1/awesome-ai-agent-stack) · [官网](https://tayyabimam1.github.io/awesome-ai-agent-stack/) · 个人维护
+⭐ 41 · HTML · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/tayyabimam1/awesome-ai-agent-stack) · [官网](https://tayyabimam1.github.io/awesome-ai-agent-stack/) · 个人维护
 
 **面向 agent 开发者的 6,000+ 开源工具分层选型目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tayyabimam1/awesome-ai-agent-stack 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 34 --> 42
-    line [35, 36, 37, 38, 39, 40, 41, 41]
+    title "tayyabimam1/awesome-ai-agent-stack 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 35 --> 42
+    line [36, 37, 38, 39, 40, 41, 41]
 ```
 
-2026-11-22 35 → 2026-12-21 41（+6）
+2026-11-23 36 → 2026-12-22 41（+5）
 
 
 ---

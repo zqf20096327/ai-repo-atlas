@@ -1,6 +1,6 @@
 # pu-han/recallnest
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pu-han/recallnest) · [官网](https://pu-han.github.io/recallnest/) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pu-han/recallnest) · [官网](https://pu-han.github.io/recallnest/) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness Agent 的本地长期记忆插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pu-han/recallnest 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-20 4 → 2026-12-21 4（+0）
+2026-12-20 4 → 2026-12-22 6（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # primerhq/primer
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/primerhq/primer) · [官网](https://primerhq.github.io) · 组织维护
 
 **自托管的小型上下文优化 agent 舰队编排平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "primerhq/primer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

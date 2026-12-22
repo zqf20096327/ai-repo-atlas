@@ -1,6 +1,6 @@
 # mai211/flux-1-dev-gguf-portable-dararin
 
-⭐ 109 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/mai211/flux-1-dev-gguf-portable-dararin) · 个人维护
+⭐ 109 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/mai211/flux-1-dev-gguf-portable-dararin) · 个人维护
 
 **为 Windows 用户提供 Flux.1 Dev 的 GGUF 量化权重包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mai211/flux-1-dev-gguf-portable-dararin 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-12-10 109 → 2026-12-21 109（+0）
+2026-12-10 109 → 2026-12-22 109（+0）
 
 
 ---

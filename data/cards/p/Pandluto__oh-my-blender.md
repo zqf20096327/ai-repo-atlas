@@ -1,6 +1,6 @@
 # Pandluto/oh-my-blender
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Pandluto/oh-my-blender) · 个人维护 · 中文 README
+⭐ 37 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Pandluto/oh-my-blender) · 个人维护 · 中文 README
 
 **Agent 驱动的 Blender 2D/3D 动效框架，可编辑输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pandluto/oh-my-blender 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 29 --> 35
-    line [30, 34, 34]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 29 --> 38
+    line [30, 34, 37]
 ```
 
-2026-12-18 30 → 2026-12-21 34（+4）
+2026-12-18 30 → 2026-12-22 37（+7）
 
 
 ---

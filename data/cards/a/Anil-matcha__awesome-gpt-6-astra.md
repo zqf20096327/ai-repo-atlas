@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-gpt-6-astra
 
-⭐ 21 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-gpt-6-astra) · 个人维护
+⭐ 22 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-gpt-6-astra) · 个人维护
 
 **面向开发者与团队的 GPT-6 Astra 用例/提示/评测资料合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-gpt-6-astra 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-22 19 → 2026-12-21 21（+2）
+2026-11-23 19 → 2026-12-22 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Dhunu/gitOS
 
-⭐ 23 · Swift · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Dhunu/gitOS) · [官网](https://gitos.angelsaikia.com) · 个人维护
+⭐ 23 · Swift · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Dhunu/gitOS) · [官网](https://gitos.angelsaikia.com) · 个人维护
 
 **按文件夹/仓库自动切换 GitHub 多账户的 macOS 原生 git 客户端**
 
@@ -47,12 +47,12 @@ SwiftUI 编写的原生 macOS git 客户端，核心机制是通过文件夹规�
 ```mermaid
 xychart-beta
     title "Dhunu/gitOS 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-15", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-15", "2026-12-17", "2026-12-22"]
     y-axis "stars" 22 --> 25
     line [24, 23, 24, 23, 23]
 ```
 
-2026-11-22 24 → 2026-12-21 23（-1）
+2026-11-23 24 → 2026-12-22 23（-1）
 
 
 ---

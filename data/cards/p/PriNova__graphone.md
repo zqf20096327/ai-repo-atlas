@@ -1,6 +1,6 @@
 # PriNova/graphone
 
-⭐ 91 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/PriNova/graphone) · 个人维护
+⭐ 90 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/PriNova/graphone) · 个人维护
 
 **面向 agent 运行的可视化工作台桌面应用（pi 运行时）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PriNova/graphone 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 90 --> 92
-    line [91, 91]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 89 --> 92
+    line [91, 90]
 ```
 
-2026-11-22 91 → 2026-12-21 91（+0）
+2026-11-23 91 → 2026-12-22 90（-1）
 
 
 ---

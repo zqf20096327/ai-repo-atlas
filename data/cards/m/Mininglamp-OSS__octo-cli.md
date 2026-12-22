@@ -1,6 +1,6 @@
 # Mininglamp-OSS/octo-cli
 
-⭐ 924 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Mininglamp-OSS/octo-cli) · [官网](https://pkg.go.dev/github.com/Mininglamp-OSS/octo-cli) · 组织维护 · 中文 README
+⭐ 924 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mininglamp-OSS/octo-cli) · [官网](https://pkg.go.dev/github.com/Mininglamp-OSS/octo-cli) · 组织维护 · 中文 README
 
 **供 AI Agent 通过 exec 调用的元数据驱动 REST CLI 客户端**
 
@@ -46,12 +46,12 @@ Octo 生态的命令行客户端，面向 AI Agent 运行时（OpenClaw、Claude
 ```mermaid
 xychart-beta
     title "Mininglamp-OSS/octo-cli 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 923 --> 925
     line [924, 924]
 ```
 
-2026-11-22 924 → 2026-12-21 924（+0）
+2026-11-23 924 → 2026-12-22 924（+0）
 
 
 ---

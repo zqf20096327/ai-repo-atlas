@@ -1,6 +1,6 @@
 # bzdvdn/reactifact
 
-⭐ 70 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
 **给 Python 开发者的类型化流程图 agent 运行时，强调可审计与可重放**
 
@@ -46,12 +46,12 @@ Reactifact 是一个 Python 库形式的 agent 运行时：用户声明类型化
 ```mermaid
 xychart-beta
     title "bzdvdn/reactifact 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 53 --> 71
-    line [55, 54, 68, 69, 70, 70]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 52 --> 84
+    line [55, 54, 68, 69, 70, 82]
 ```
 
-2026-12-05 55 → 2026-12-21 70（+15）
+2026-12-05 55 → 2026-12-22 82（+27）
 
 
 ---

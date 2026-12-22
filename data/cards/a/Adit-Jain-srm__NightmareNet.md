@@ -1,6 +1,6 @@
 # Adit-Jain-srm/NightmareNet
 
-⭐ 45 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Adit-Jain-srm/NightmareNet) · [官网](https://frontend-aj5.vercel.app) · 个人维护
 
 **面向研究者的循环式对抗鲁棒性训练平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Adit-Jain-srm/NightmareNet 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-16", "2026-12-22"]
     y-axis "stars" 42 --> 46
     line [44, 43, 45, 45]
 ```
 
-2026-11-22 44 → 2026-12-21 45（+1）
+2026-11-23 44 → 2026-12-22 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # h4rcakedv/muse2gate
 
-⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/h4rcakedv/muse2gate) · 个人维护
 
 **自托管网关：将 Muse 账号接入 WhatsApp/Telegram 等 11 个聊天渠道**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "h4rcakedv/muse2gate 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 22 --> 29
-    line [23, 28]
+    title "h4rcakedv/muse2gate 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 22 --> 30
+    line [23, 28, 29]
 ```
 
-2026-12-20 23 → 2026-12-21 28（+5）
+2026-12-20 23 → 2026-12-22 29（+6）
 
 
 ---

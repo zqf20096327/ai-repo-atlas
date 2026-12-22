@@ -1,6 +1,6 @@
 # ChensirJ/FaceFusionAndroid
 
-⭐ 7 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChensirJ/FaceFusionAndroid) · 个人维护 · 中文 README
+⭐ 8 · Kotlin · MIT · 推送 2026-12-10 · [GitHub](https://github.com/ChensirJ/FaceFusionAndroid) · 个人维护 · 中文 README
 
 **安卓用户：纯离线照片视频换脸工具，端侧推理不上传**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChensirJ/FaceFusionAndroid 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 7, 8]
 ```
 
-2026-12-13 4 → 2026-12-21 7（+3）
+2026-12-13 4 → 2026-12-22 8（+4）
 
 
 ---

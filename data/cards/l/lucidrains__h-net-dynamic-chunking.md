@@ -1,6 +1,6 @@
 # lucidrains/h-net-dynamic-chunking
 
-⭐ 80 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/lucidrains/h-net-dynamic-chunking) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/h-net-dynamic-chunking) · 个人维护
 
 **给研究者提供 H-Net 动态分块的 PyTorch 实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/h-net-dynamic-chunking 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-22 80 → 2026-12-21 80（+0）
+2026-11-23 80 → 2026-12-22 80（+0）
 
 
 ---

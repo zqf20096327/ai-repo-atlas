@@ -1,6 +1,6 @@
 # trowel344/weaver
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/trowel344/weaver) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/trowel344/weaver) · 个人维护
 
 **本地 MoE 大模型推理引擎：热专家驻显存、其余从 NVMe 流式读取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trowel344/weaver 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-12", "2026-12-22"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-12 4 → 2026-12-21 4（+0）
+2026-12-12 4 → 2026-12-22 5（+1）
 
 
 ---

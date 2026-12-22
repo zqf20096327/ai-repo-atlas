@@ -1,6 +1,6 @@
 # ToruAI/toru-claude-agents
 
-⭐ 15 · Shell · MIT · 推送 2026-07-26 · [GitHub](https://github.com/ToruAI/toru-claude-agents) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ToruAI/toru-claude-agents) · 组织维护
 
 **Claude Code 多智能体开发工作流插件：7 个专家代理与机器可验证的完成门槛**
 
@@ -47,12 +47,12 @@ ToruAI 发布的 Claude Code 插件，包含 7 个专职代理（规划、构建
 ```mermaid
 xychart-beta
     title "ToruAI/toru-claude-agents 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

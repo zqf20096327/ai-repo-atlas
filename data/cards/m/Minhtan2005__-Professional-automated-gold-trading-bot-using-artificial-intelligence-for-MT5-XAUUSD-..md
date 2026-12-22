@@ -1,6 +1,6 @@
 # Minhtan2005/-Professional-automated-gold-trading-bot-using-artificial-intelligence-for-MT5-XAUUSD-.
 
-⭐ 28 · Python · 推送 2026-02-03 · [GitHub](https://github.com/Minhtan2005/-Professional-automated-gold-trading-bot-using-artificial-intelligence-for-MT5-XAUUSD-.) · 个人维护 · 中文 README
+⭐ 29 · Python · 推送 2026-02-03 · [GitHub](https://github.com/Minhtan2005/-Professional-automated-gold-trading-bot-using-artificial-intelligence-for-MT5-XAUUSD-.) · 个人维护 · 中文 README
 
 **面向 MT5 黄金交易的随机森林自动交易机器人（标准版）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Minhtan2005/-Professional-automated-gold-trading-bot-using-artificial-intelligence-for-MT5-XAUUSD-. 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-10", "2026-12-22"]
     y-axis "stars" 27 --> 30
-    line [28, 29, 28, 28]
+    line [28, 29, 28, 29]
 ```
 
-2026-11-22 28 → 2026-12-21 28（+0）
+2026-11-23 28 → 2026-12-22 29（+1）
 
 
 ---

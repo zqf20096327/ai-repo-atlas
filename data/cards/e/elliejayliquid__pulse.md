@@ -1,6 +1,6 @@
 # elliejayliquid/pulse
 
-⭐ 15 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/elliejayliquid/pulse) · 个人维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/elliejayliquid/pulse) · 个人维护
 
 **本地/云端 AI 陪伴对象的常驻守护进程，经 Telegram 对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "elliejayliquid/pulse 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-20", "2026-12-22"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-22 13 → 2026-12-21 15（+2）
+2026-11-23 13 → 2026-12-22 15（+2）
 
 
 ---

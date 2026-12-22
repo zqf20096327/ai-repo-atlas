@@ -1,6 +1,6 @@
 # OWASP/www-project-machine-learning-security-top-10
 
-⭐ 113 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OWASP/www-project-machine-learning-security-top-10) · [官网](http://owasp.org/www-project-machine-learning-security-top-10/) · 组织维护
+⭐ 114 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/OWASP/www-project-machine-learning-security-top-10) · [官网](http://owasp.org/www-project-machine-learning-security-top-10/) · 组织维护
 
 **OWASP 机器学习系统安全十大风险清单项目**
 
@@ -44,12 +44,12 @@ OWASP 孵化项目，目标是给出机器学习系统的十大安全风险概�
 ```mermaid
 xychart-beta
     title "OWASP/www-project-machine-learning-security-top-10 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 114]
 ```
 
-2026-11-22 112 → 2026-12-21 113（+1）
+2026-11-23 112 → 2026-12-22 114（+2）
 
 
 ---

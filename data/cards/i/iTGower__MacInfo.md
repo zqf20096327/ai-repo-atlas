@@ -1,6 +1,6 @@
 # iTGower/MacInfo
 
-⭐ 10 · Swift · MIT · 推送 2026-12-19 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
 
 **macOS 系统监控工具，内置离线本地 AI 助手**
 
@@ -40,6 +40,18 @@
 > L12: A comprehensive native macOS system telemetry, hardware monitoring, cooling control, local AI diagnostics, and main
 > L29: MacInfo integrates an **autonomous local AI engine powered by Colibri** that runs 100% offline on your Mac with zer
 > L95: 1. Go to the **Releases** page and download the appropriate `.dmg` installer:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iTGower/MacInfo 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sjq148632-ai/vizor-hermes-suite
 
-⭐ 30 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sjq148632-ai/vizor-hermes-suite) · 个人维护 · 中文 README
+⭐ 31 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/sjq148632-ai/vizor-hermes-suite) · 个人维护 · 中文 README
 
 **Hermes Desktop 的高定主题、开机动画与全双工语音套件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sjq148632-ai/vizor-hermes-suite 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 4 --> 32
-    line [6, 10, 19, 23, 28, 30]
+    title "sjq148632-ai/vizor-hermes-suite 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 33
+    line [6, 10, 19, 23, 28, 30, 31]
 ```
 
-2026-12-16 6 → 2026-12-21 30（+24）
+2026-12-16 6 → 2026-12-22 31（+25）
 
 
 ---

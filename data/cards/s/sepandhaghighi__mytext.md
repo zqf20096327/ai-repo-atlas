@@ -1,6 +1,6 @@
 # sepandhaghighi/mytext
 
-⭐ 25 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护
 
 **面向 CLI 与 Python 的轻量 LLM 文本改写/润色/语气调整工具**
 
@@ -46,12 +46,12 @@ MyText 是一个用 Python3 编写的文本处理工具，调用多家 LLM 提�
 ```mermaid
 xychart-beta
     title "sepandhaghighi/mytext 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-15", "2026-12-22"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-22 23 → 2026-12-21 25（+2）
+2026-11-23 23 → 2026-12-22 25（+2）
 
 
 ---

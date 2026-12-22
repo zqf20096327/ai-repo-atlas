@@ -1,6 +1,6 @@
 # hitsz-ids/synthetic-data-generator
 
-⭐ 2,444 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/hitsz-ids/synthetic-data-generator) · 组织维护 · 中文 README
+⭐ 2,444 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hitsz-ids/synthetic-data-generator) · 组织维护 · 中文 README
 
 **为开发者生成结构化表格合成数据的框架，保护隐私**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hitsz-ids/synthetic-data-generator 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-09", "2026-12-22"]
     y-axis "stars" 2441 --> 2445
     line [2442, 2443, 2444, 2444]
 ```
 
-2026-11-22 2,442 → 2026-12-21 2,444（+2）
+2026-11-23 2,442 → 2026-12-22 2,444（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # NVIDIA/warp
 
-⭐ 7,478 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NVIDIA/warp) · [官网](https://nvidia.github.io/warp/stable/) · 组织维护
+⭐ 7,482 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/warp) · [官网](https://nvidia.github.io/warp/stable/) · 组织维护
 
-**给仿真/机器人/ML 开发者的 GPU 可微分 Python 核框架**
+**面向仿真、机器人与机器学习的 Python GPU 加速框架**
 
-Warp 将普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的 kernel，提供物理仿真、机器人学、几何处理等领域的原语集合，kernel 可微分并可与 PyTorch、JAX、Paddle 组成机器学习管线。通过 PyPI 以 warp-lang 包分发，支持 Windows/Linux（CUDA 加速）与 macOS（仅 CPU），要求 Python 3.11+；示例覆盖流体、FEM、优化与 tile GPU 编程，并托管可在 Colab 打开的教程笔记本。
+NVIDIA 开发的 Python 框架，将普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的内核代码，提供物理仿真、机器人、几何处理等领域的原语集。内核可微分，可接入 PyTorch、JAX、Paddle 等框架参与机器学习流水线。通过 PyPI 发布 wheel，支持 Windows/Linux/macOS；CUDA 加速需 Turing 或更新架构 GPU 与 R580 系列以上驱动；另提供示例目录、Colab 教程笔记本与从源码构建路径。
 
 ## 筛选速览
 
@@ -20,38 +20,40 @@ Warp 将普通 Python 函数 JIT 编译为可在 CPU 或 GPU 上运行的 kernel
 
 ## 能力要点
 
-- Python 函数 JIT 编译为 CPU/GPU kernel
-- kernel 可微分，接入 PyTorch/JAX/Paddle 机器学习管线
-- 提供物理仿真、机器人、几何处理原语与多类示例（流体/FEM/优化/tile）
-- 教程笔记本可在 Colab 打开
+- Python 函数 JIT 编译为 CPU/GPU 内核
+- 内核可微分，支持 PyTorch/JAX/Paddle 互操作
+- 含物理仿真、几何处理、FEM、优化、tile 编程示例
+- 提供 Colab 教程笔记本与源码构建
 
 ## 适用场景
 
-- 编写 GPU 加速的物理仿真（粒子、流体、接触）
-- 把可微分仿真嵌入机器学习训练管线
-- 学习 tile-based GPU 编程与几何处理
+- 编写百万粒子级的 GPU 物理仿真
+- 构建可微仿真并接入深度学习训练流水线
+- 学习基于 tile 的 GPU 并行编程
+- 处理网格、等值面等几何计算任务
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:仿真/机器学习框架
 
 ## 证据(README 行号)
 
 > L12: Warp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes
 > L16: and more. Warp kernels are differentiable and can be used as part of machine-learning pipelines
+> L17: with frameworks such as PyTorch, JAX and Paddle.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/warp 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 7323 --> 7492
-    line [7337, 7338, 7345, 7355, 7361, 7365, 7369, 7374, 7379, 7388, 7393, 7406, 7410, 7414, 7416, 7431, 7435, 7440, 7441, 7444, 7449, 7455, 7462, 7469, 7473, 7478]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 7324 --> 7496
+    line [7338, 7345, 7355, 7361, 7365, 7369, 7374, 7379, 7388, 7393, 7406, 7410, 7414, 7416, 7431, 7435, 7440, 7441, 7444, 7449, 7455, 7462, 7469, 7473, 7478, 7482]
 ```
 
-2026-11-22 7,337 → 2026-12-21 7,478（+141）
+2026-11-23 7,338 → 2026-12-22 7,482（+144）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `ec82da94197b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b6d8af7f4590` · [字段定义](../../DATASET.md)*

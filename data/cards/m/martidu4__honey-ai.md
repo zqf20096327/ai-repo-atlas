@@ -1,6 +1,6 @@
 # martidu4/honey-ai
 
-⭐ 18 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/martidu4/honey-ai) · 个人维护
+⭐ 19 · JavaScript · AGPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/martidu4/honey-ai) · 个人维护
 
 **本地 LLM 驱动的多协议 AI 蜜罐，用于诱捕与溯源攻击者**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "martidu4/honey-ai 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "martidu4/honey-ai 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 18 → 2026-12-22 19（+1）
 
 
 ---

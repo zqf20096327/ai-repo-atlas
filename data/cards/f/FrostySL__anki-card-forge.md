@@ -1,6 +1,6 @@
 # FrostySL/anki-card-forge
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/FrostySL/anki-card-forge) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/FrostySL/anki-card-forge) · 个人维护
 
 **配合 AI 助手把 PDF 和讲义生成 Anki 卡片组的本地工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FrostySL/anki-card-forge 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-18", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-21 10（+0）
+2026-12-18 10 → 2026-12-22 10（+0）
 
 
 ---

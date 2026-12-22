@@ -1,6 +1,6 @@
 # AdamBien/airails
 
-⭐ 81 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
+⭐ 81 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
 **为 Java/Web 项目向 AI agent 安装开发规范技能包的向导**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdamBien/airails 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21"]
+    title "AdamBien/airails 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 70 --> 82
-    line [71, 72, 76, 77, 78, 80, 81]
+    line [71, 72, 76, 77, 78, 80, 81, 81]
 ```
 
-2026-11-22 71 → 2026-12-21 81（+10）
+2026-11-23 71 → 2026-12-22 81（+10）
 
 
 ---

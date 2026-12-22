@@ -1,6 +1,6 @@
 # crisandrews/ClawCode
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/crisandrews/ClawCode) · [官网](https://github.com/crisandrews/ClawCode#quick-setup) · 个人维护
 
 **把 Claude Code 变成持久化 agent 的插件：记忆、人格、多渠道消息**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "crisandrews/ClawCode 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-22 64 → 2026-12-21 64（+0）
+2026-11-23 64 → 2026-12-22 64（+0）
 
 
 ---

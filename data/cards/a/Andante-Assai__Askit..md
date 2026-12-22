@@ -1,6 +1,6 @@
 # Andante-Assai/Askit.
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Andante-Assai/Askit.) · 个人维护 · 中文 README
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Andante-Assai/Askit.) · 个人维护 · 中文 README
 
 **AI 驱动的交互式数学/物理动画教学软件**
 
@@ -47,12 +47,12 @@ Askit 是一款面向学习与教学场景的交互式数学动画软件：内�
 ```mermaid
 xychart-beta
     title "Andante-Assai/Askit. 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 13（+1）
 
 
 ---

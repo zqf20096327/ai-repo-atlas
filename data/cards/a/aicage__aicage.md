@@ -1,6 +1,6 @@
 # aicage/aicage
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/aicage/aicage) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aicage/aicage) · 组织维护
 
 **在 Docker 容器中运行 AI 编码代理并隔离其访问范围**
 
@@ -47,12 +47,12 @@ aicage 是一个 CLI 包装器，让用户在容器中运行 AI 编码代理（�
 ```mermaid
 xychart-beta
     title "aicage/aicage 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-17", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-17", "2026-12-22"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 12（+2）
+2026-11-23 10 → 2026-12-22 12（+2）
 
 
 ---

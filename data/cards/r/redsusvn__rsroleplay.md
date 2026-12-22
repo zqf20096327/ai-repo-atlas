@@ -1,6 +1,6 @@
 # redsusvn/rsroleplay
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/redsusvn/rsroleplay) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/redsusvn/rsroleplay) · 个人维护
 
 **部署在 Cloudflare Workers 上的自托管 AI 角色扮演聊天客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "redsusvn/rsroleplay 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

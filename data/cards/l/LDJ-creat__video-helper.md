@@ -1,6 +1,6 @@
 # LDJ-creat/video-helper
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/LDJ-creat/video-helper) · [官网](https://ldj-creat.github.io/video-helper-landing/) · 个人维护 · 中文 README
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/LDJ-creat/video-helper) · [官网](https://ldj-creat.github.io/video-helper-landing/) · 个人维护 · 中文 README
 
 **AI 视频学习助手：自动生成思维导图、笔记与总结**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LDJ-creat/video-helper 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 52 --> 55
-    line [54, 53, 54, 54]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 52 --> 56
+    line [54, 53, 54, 55]
 ```
 
-2026-11-22 54 → 2026-12-21 54（+0）
+2026-11-23 54 → 2026-12-22 55（+1）
 
 
 ---

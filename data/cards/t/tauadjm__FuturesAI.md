@@ -1,6 +1,6 @@
 # tauadjm/FuturesAI
 
-⭐ 20 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/tauadjm/FuturesAI) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-04-21 · [GitHub](https://github.com/tauadjm/FuturesAI) · 个人维护 · 中文 README
 
 **LLM 驱动的中国商品期货自动交易与回测系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tauadjm/FuturesAI 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
     y-axis "stars" 19 --> 22
-    line [21, 20, 20]
+    line [21, 20, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 20（-1）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

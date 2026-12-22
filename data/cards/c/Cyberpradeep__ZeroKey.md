@@ -1,6 +1,6 @@
 # Cyberpradeep/ZeroKey
 
-⭐ 18 · Python · 推送 2026-09-18 · [GitHub](https://github.com/Cyberpradeep/ZeroKey) · 个人维护
+⭐ 18 · Python · 推送 2026-12-21 · [GitHub](https://github.com/Cyberpradeep/ZeroKey) · 个人维护
 
 **把 ChatGPT 网页订阅转成本地 OpenAI 兼容 API 的桥接工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Cyberpradeep/ZeroKey 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 16, 17, 18, 18]
+    title "Cyberpradeep/ZeroKey 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18, 18]
 ```
 
-2026-11-22 14 → 2026-12-21 18（+4）
+2026-11-23 15 → 2026-12-22 18（+3）
 
 
 ---

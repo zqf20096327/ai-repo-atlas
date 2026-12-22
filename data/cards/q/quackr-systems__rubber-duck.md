@@ -46,12 +46,12 @@ Rubber Duck 是一组可安装到 Claude Code、GitHub Copilot、OpenCode 等编
 ```mermaid
 xychart-beta
     title "quackr-systems/rubber-duck 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-19", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-19 10 → 2026-12-21 10（+0）
+2026-12-19 10 → 2026-12-22 10（+0）
 
 
 ---

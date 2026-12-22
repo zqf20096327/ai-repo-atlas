@@ -1,6 +1,6 @@
 # eth-siplab/EgoPoser
 
-⭐ 62 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
+⭐ 64 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
 
 **从头/手部稀疏观测预测全身姿态的实时估计模型**
 
@@ -40,6 +40,18 @@ ECCV 2024 论文的官方实现：从头戴设备的头部轨迹与视场内间�
 > L11: > Full-body egocentric pose estimation from head and hand poses alone has become an active area of research to powe
 > L14: **From egocentric video to full-body motion.** SLAM gives the head pose in every frame. Hand tracking gives the han
 > L41: **Try it on your own data.** You only need a head trajectory:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eth-siplab/EgoPoser 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 61 --> 65
+    line [62, 64]
+```
+
+2026-12-21 62 → 2026-12-22 64（+2）
 
 
 ---

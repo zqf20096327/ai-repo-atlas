@@ -1,6 +1,6 @@
 # LEv145/images-grid-comfy-plugin
 
-⭐ 208 · Python · 推送 2026-09-17 · [GitHub](https://github.com/LEv145/images-grid-comfy-plugin) · [官网](https://civitai.com/models/31126) · 个人维护
+⭐ 207 · Python · 推送 2026-09-17 · [GitHub](https://github.com/LEv145/images-grid-comfy-plugin) · [官网](https://civitai.com/models/31126) · 个人维护
 
 **ComfyUI 的图像网格/X/Y Plot 对比节点插件**
 
@@ -45,12 +45,12 @@ ComfyUI 的自定义节点插件，用于生成图像网格与类似 auto1111 �
 ```mermaid
 xychart-beta
     title "LEv145/images-grid-comfy-plugin 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-15", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 207 --> 210
-    line [208, 209, 208, 208]
+    x-axis ["2026-11-23", "2026-12-15", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 206 --> 210
+    line [208, 209, 208, 207]
 ```
 
-2026-11-22 208 → 2026-12-21 208（+0）
+2026-11-23 208 → 2026-12-22 207（-1）
 
 
 ---

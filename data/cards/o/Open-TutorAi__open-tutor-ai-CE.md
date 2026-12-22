@@ -1,6 +1,6 @@
 # Open-TutorAi/open-tutor-ai-CE
 
-⭐ 126 · JavaScript · BSD-3-Clause · 推送 2026-06-26 · [GitHub](https://github.com/Open-TutorAi/open-tutor-ai-CE) · [官网](https://opentutorai.com) · 组织维护
+⭐ 127 · JavaScript · BSD-3-Clause · 推送 2026-06-26 · [GitHub](https://github.com/Open-TutorAi/open-tutor-ai-CE) · [官网](https://opentutorai.com) · 组织维护
 
 **面向教育的开源 AI 辅导平台（社区版）**
 
@@ -46,12 +46,12 @@ OpenTutorAI-CE 是社区版开源项目，作为商业企业版（EE）的基础
 ```mermaid
 xychart-beta
     title "Open-TutorAi/open-tutor-ai-CE 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 119 --> 127
-    line [120, 121, 122, 123, 124, 126, 126]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 119 --> 128
+    line [120, 121, 122, 123, 124, 126, 127]
 ```
 
-2026-11-22 120 → 2026-12-21 126（+6）
+2026-11-23 120 → 2026-12-22 127（+7）
 
 
 ---

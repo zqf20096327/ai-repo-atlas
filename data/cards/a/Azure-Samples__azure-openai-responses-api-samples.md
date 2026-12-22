@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Azure-Samples/azure-openai-responses-api-samples 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 77 --> 79
     line [78, 78]
 ```
 
-2026-11-22 78 → 2026-12-21 78（+0）
+2026-11-23 78 → 2026-12-22 78（+0）
 
 
 ---

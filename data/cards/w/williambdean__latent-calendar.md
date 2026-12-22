@@ -1,6 +1,6 @@
 # williambdean/latent-calendar
 
-⭐ 20 · Python · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/williambdean/latent-calendar) · [官网](https://williambdean.github.io/latent-calendar/) · 个人维护
+⭐ 20 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/williambdean/latent-calendar) · [官网](https://williambdean.github.io/latent-calendar/) · 个人维护
 
 **Python 库：分析与建模周历分布数据（潜在成分混合模型）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "williambdean/latent-calendar 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 19 --> 22
     line [21, 20, 20]
 ```
 
-2026-11-22 21 → 2026-12-21 20（-1）
+2026-11-23 21 → 2026-12-22 20（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ollama/ollama-claude-code
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
 
 **让 Claude Code 使用 Ollama 本地/云端模型的插件**
 
@@ -40,6 +40,18 @@ Ollama 官方发布的 Claude Code 插件，通过 claude plugin marketplace 安
 > L3: Ollama models in Claude Code, in the terminal and Claude Desktop.
 > L17: In Claude Code, run `/ollama model` to choose a local or cloud model, then `/ollama full` to use it for the whole c
 > L27: By default, **Subagents** uses Inkling 2 Small and **Full** uses Kimi K3.1 Pro. Both run on Ollama Cloud. Once you 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ollama/ollama-claude-code 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-21 14 → 2026-12-22 14（+0）
 
 
 ---

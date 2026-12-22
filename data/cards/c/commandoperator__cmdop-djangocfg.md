@@ -1,6 +1,6 @@
 # commandoperator/cmdop-djangocfg
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
 
 **一条命令启动 Django+Next.js SaaS 开发栈，供 AI agent 协同开发**
 
@@ -46,12 +46,12 @@ Django CFG 是可复用的 Python 库与 Docker 开发工作区，提供 Django 
 ```mermaid
 xychart-beta
     title "commandoperator/cmdop-djangocfg 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-21"]
+    x-axis ["2026-12-02", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-21 23（+0）
+2026-12-02 23 → 2026-12-22 23（+0）
 
 
 ---

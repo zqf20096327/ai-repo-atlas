@@ -1,6 +1,6 @@
 # Milos5611/hoply
 
-⭐ 21 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Milos5611/hoply) · [官网](https://hoply.dev) · 个人维护
+⭐ 21 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Milos5611/hoply) · [官网](https://hoply.dev) · 个人维护
 
 **macOS 菜单栏面板：监控多个 AI 编码 agent 的会话、用量与费用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Milos5611/hoply 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

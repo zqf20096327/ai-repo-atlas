@@ -41,6 +41,18 @@
 > L51: |Codex|`~/.codex/skills/`|
 > L57: **技能（Skill）** 和 **提示词（Prompt）** 的区别：提示词是一次性的，技能是可被 AI 自主发现、组合、复用的工作流单元。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cnanjie22/anxiansheng 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4c664f350212` · [字段定义](../../DATASET.md)*

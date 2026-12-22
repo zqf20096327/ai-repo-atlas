@@ -1,6 +1,6 @@
 # Alaa-Eldeen-Essam/hibr
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
 
 **本地拉取、运行并对比 25+ OCR 引擎的多语言 OCR 工具**
 
@@ -40,6 +40,18 @@
 > L17: **Hibr is like Ollama, but for OCR**:¹ pull an OCR model, run it on your own computer, offline, and compare it with
 > L21: OCR.space), through the same command line, REST API, Python library and desktop app.
 > L31:  ¹ Hibr is an independent project and is not affiliated with or endorsed by Ollama.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Alaa-Eldeen-Essam/hibr 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-21 3 → 2026-12-22 5（+2）
 
 
 ---

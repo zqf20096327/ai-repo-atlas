@@ -1,6 +1,6 @@
 # datawhalechina/code-your-own-llm
 
-⭐ 233 · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/code-your-own-llm) · 组织维护 · 中文 README
+⭐ 234 · NOASSERTION · 推送 2026-01-15 · [GitHub](https://github.com/datawhalechina/code-your-own-llm) · 组织维护 · 中文 README
 
 **从零训练大语言模型的全栈式教学参考指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "datawhalechina/code-your-own-llm 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 229 --> 234
-    line [230, 231, 232, 233, 233]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 229 --> 235
+    line [230, 231, 232, 233, 234]
 ```
 
-2026-11-22 230 → 2026-12-21 233（+3）
+2026-11-23 230 → 2026-12-22 234（+4）
 
 
 ---

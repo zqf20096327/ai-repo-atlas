@@ -1,6 +1,6 @@
 # framerslab/agentos
 
-⭐ 698 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
+⭐ 699 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
 **TypeScript AI agent 运行时：跨会话记忆、多智能体编排与工具锻造**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "framerslab/agentos 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 690 --> 699
-    line [691, 693, 692, 693, 694, 695, 696, 698, 698]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 690 --> 700
+    line [691, 693, 692, 693, 694, 695, 696, 698, 699]
 ```
 
-2026-11-22 691 → 2026-12-21 698（+7）
+2026-11-23 691 → 2026-12-22 699（+8）
 
 
 ---

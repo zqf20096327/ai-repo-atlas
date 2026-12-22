@@ -1,6 +1,6 @@
 # hummat/paperpipe
 
-⭐ 39 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/hummat/paperpipe) · [官网](https://hummat.github.io/paperpipe/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hummat/paperpipe) · [官网](https://hummat.github.io/paperpipe/) · 个人维护
 
 **为编码 Agent 提供论文公式与上下文的本地文献数据库**
 
@@ -46,12 +46,12 @@ paperpipe 通过 CLI 维护本地论文库，存储 PDF、LaTeX 源码、提取�
 ```mermaid
 xychart-beta
     title "hummat/paperpipe 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-22 39 → 2026-12-21 39（+0）
+2026-11-23 39 → 2026-12-22 39（+0）
 
 
 ---

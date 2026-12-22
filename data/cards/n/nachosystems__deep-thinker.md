@@ -1,6 +1,6 @@
 # nachosystems/deep-thinker
 
-⭐ 15 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/nachosystems/deep-thinker) · [官网](https://www.npmjs.com/package/deep-thinker) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-05-23 · [GitHub](https://github.com/nachosystems/deep-thinker) · [官网](https://www.npmjs.com/package/deep-thinker) · 组织维护
 
 **为 MCP 客户端提供结构化深度推理服务的认知思考服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nachosystems/deep-thinker 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 14（-1）
 
 
 ---

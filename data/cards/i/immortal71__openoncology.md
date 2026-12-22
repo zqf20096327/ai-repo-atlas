@@ -1,6 +1,6 @@
 # immortal71/openoncology
 
-⭐ 75 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/immortal71/openoncology) · [官网](https://www.oncopurpose.com/) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/immortal71/openoncology) · [官网](https://www.oncopurpose.com/) · 个人维护
 
 **为测序实验室与肿瘤医生匹配肿瘤基因变异的证据与药物排序**
 
@@ -46,12 +46,12 @@ OpenOncology 从肿瘤基因组检测结果（支持 VCF 等文件）生成排�
 ```mermaid
 xychart-beta
     title "immortal71/openoncology 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-22"]
     y-axis "stars" 73 --> 81
     line [80, 79, 77, 76, 75, 74, 75, 75]
 ```
 
-2026-11-22 80 → 2026-12-21 75（-5）
+2026-11-23 80 → 2026-12-22 75（-5）
 
 
 ---

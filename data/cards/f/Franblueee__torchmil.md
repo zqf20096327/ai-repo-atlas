@@ -1,6 +1,6 @@
 # Franblueee/torchmil
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Franblueee/torchmil) · [官网](https://torchmil.readthedocs.io) · 组织维护
+⭐ 93 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/Franblueee/torchmil) · [官网](https://torchmil.readthedocs.io) · 组织维护
 
 **面向 PyTorch 的深度多示例学习（MIL）库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Franblueee/torchmil 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 91 --> 94
+    line [92, 93]
 ```
 
-2026-11-22 92 → 2026-12-21 92（+0）
+2026-11-23 92 → 2026-12-22 93（+1）
 
 
 ---

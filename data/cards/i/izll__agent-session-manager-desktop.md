@@ -1,6 +1,6 @@
 # izll/agent-session-manager-desktop
 
-⭐ 30 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/izll/agent-session-manager-desktop) · [官网](https://github.com/izll/agent-session-manager-desktop/releases) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/izll/agent-session-manager-desktop) · [官网](https://github.com/izll/agent-session-manager-desktop/releases) · 个人维护
 
 **在桌面窗口集中管理多个 AI 编码代理会话的 GUI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "izll/agent-session-manager-desktop 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-22 30 → 2026-12-21 30（+0）
+2026-11-23 30 → 2026-12-22 30（+0）
 
 
 ---

@@ -46,12 +46,12 @@ ComfyUI 自定义节点，用于图像生成工作流中快速选择分辨率并
 ```mermaid
 xychart-beta
     title "bradsec/ComfyUI_ResolutionSelectorPlus 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

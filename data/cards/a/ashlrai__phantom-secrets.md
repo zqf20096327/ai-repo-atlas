@@ -1,6 +1,6 @@
 # ashlrai/phantom-secrets
 
-⭐ 20 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ashlrai/phantom-secrets) · [官网](https://phm.dev/secrets) · 个人维护
 
 **给 AI 编码代理的本地密钥保险库：.env 换占位符，代理按路由注入**
 
@@ -45,12 +45,12 @@ Phantom Secrets 将托管 .env 中的真实密钥移入本地保险库（OS 凭�
 ```mermaid
 xychart-beta
     title "ashlrai/phantom-secrets 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-22"]
     y-axis "stars" 19 --> 22
     line [20, 21, 20, 20]
 ```
 
-2026-11-22 20 → 2026-12-21 20（+0）
+2026-11-23 20 → 2026-12-22 20（+0）
 
 
 ---

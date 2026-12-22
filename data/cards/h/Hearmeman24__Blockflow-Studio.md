@@ -40,6 +40,18 @@ BlockFlow Studio 是一个运行在本地电脑上的可视化流水线编辑应
 > L8: Open source visual pipelines for AI image and video generation, with your own API keys.
 > L42: BlockFlow Studio is a local app for chaining blocks that load references,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/Blockflow-Studio 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-21 43 → 2026-12-22 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f78c6f18d62e` · [字段定义](../../DATASET.md)*

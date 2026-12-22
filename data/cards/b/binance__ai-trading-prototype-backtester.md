@@ -45,13 +45,13 @@ Binance 维护的开源回测工具，为配套实盘项目 ai-trading-prototype
 
 ```mermaid
 xychart-beta
-    title "binance/ai-trading-prototype-backtester 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 66, 66]
+    title "binance/ai-trading-prototype-backtester 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 65 --> 68
+    line [66, 67, 66, 66]
 ```
 
-2026-11-22 65 → 2026-12-21 66（+1）
+2026-11-23 66 → 2026-12-22 66（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rogers-kain/cn-frontier
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rogers-kain/cn-frontier) · 个人维护 · 中文 README
+⭐ 54 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/rogers-kain/cn-frontier) · 个人维护 · 中文 README
 
 **让只用国产模型的 AI 编码助手交付更可靠的质量门禁层**
 
@@ -40,6 +40,18 @@
 > L9: > **`cn-frontier` 专治这三件事——不造新聊天壳、不搬家，直接挂进你正在用的 `dsh` / `WorkBuddy` / `OpenCode` / `Cline` / 任意 MCP：集各家所长，从多家里按专长精挑最多
 > L131: - **模型池无限扩展**：`profiles/` 按 JSON Schema 动态加载，零改核心代码即可新增家族或同家族多尺寸（`flash` + `pro`）。目前仓库已内置 **7 个国产家族 + 1 个本地未知权重**：
 > L162: 通过**通用标准层（CLI + 7 个 MCP Tools + 5 个 MCP Prompts + Markdown Rules）+ 宿主导出器**适配现有生态：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rogers-kain/cn-frontier 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 0 --> 59
+    line [4, 54]
+```
+
+2026-12-21 4 → 2026-12-22 54（+50）
 
 
 ---

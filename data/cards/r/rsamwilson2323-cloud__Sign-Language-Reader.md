@@ -1,6 +1,6 @@
 # rsamwilson2323-cloud/Sign-Language-Reader
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rsamwilson2323-cloud/Sign-Language-Reader) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rsamwilson2323-cloud/Sign-Language-Reader) · 个人维护
 
 **实时识别 ASL 手势字母并转文字朗读的桌面工具**
 
@@ -39,6 +39,18 @@
 
 > L5: ASL Sign Language Reader is a real-time computer vision application that recognizes American Sign Language alphabet 
 > L13: - 🧠 **Machine Learning Model** – Uses MediaPipe hand landmarks and a trained classifier.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rsamwilson2323-cloud/Sign-Language-Reader 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

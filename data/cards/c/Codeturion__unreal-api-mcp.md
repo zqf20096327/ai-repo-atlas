@@ -1,6 +1,6 @@
 # Codeturion/unreal-api-mcp
 
-⭐ 102 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Codeturion/unreal-api-mcp) · [官网](https://www.fuatcankoseoglu.com/) · 个人维护
+⭐ 103 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Codeturion/unreal-api-mcp) · [官网](https://www.fuatcankoseoglu.com/) · 个人维护
 
 **给 AI agent 提供虚幻引擎 C++ API 文档查询的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Codeturion/unreal-api-mcp 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 99 --> 103
-    line [100, 101, 102, 102]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 99 --> 104
+    line [100, 101, 102, 103]
 ```
 
-2026-11-22 100 → 2026-12-21 102（+2）
+2026-11-23 100 → 2026-12-22 103（+3）
 
 
 ---

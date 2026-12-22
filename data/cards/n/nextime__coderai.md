@@ -1,6 +1,6 @@
 # nextime/coderai
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/nextime/coderai) · [官网](https://aisbf.cloud/coderai/) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/nextime/coderai) · [官网](https://aisbf.cloud/coderai/) · 个人维护
 
 **多后端本地/云端 GPU 模型编排器，暴露 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@ CoderAI 是一个多模态、多后端的模型编排器，通过 OpenAI 兼容 
 ```mermaid
 xychart-beta
     title "nextime/coderai 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

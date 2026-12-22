@@ -1,6 +1,6 @@
 # SweetSophia/noosphere
 
-⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/SweetSophia/noosphere) · [官网](https://noosphere-memory.com) · 个人维护
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/SweetSophia/noosphere) · [官网](https://noosphere-memory.com) · 个人维护
 
 **为 AI agent 与人共用的自托管记忆/知识层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SweetSophia/noosphere 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-22 28 → 2026-12-21 28（+0）
+2026-11-23 28 → 2026-12-22 28（+0）
 
 
 ---

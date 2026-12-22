@@ -1,6 +1,6 @@
 # charleszhang309/Vitals
 
-⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/charleszhang309/Vitals) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/charleszhang309/Vitals) · 个人维护 · 中文 README
 
 **本地优先的个人状态面板与跨设备控制中心，带可选 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "charleszhang309/Vitals 星数(近 5 点)"
-    x-axis ["2026-11-28", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-28", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-22"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-11-28 4 → 2026-12-21 7（+3）
+2026-11-28 4 → 2026-12-22 7（+3）
 
 
 ---

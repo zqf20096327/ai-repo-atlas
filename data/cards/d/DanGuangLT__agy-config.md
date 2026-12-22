@@ -40,6 +40,18 @@
 > L3: A Windows setup for the Antigravity CLI (`agy`), with shared working rules, skills, and plugins.
 > L116: The repo also installs its own `agy-self-config` plugin, shared rules, the profile's rules, and eight read-only Gi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DanGuangLT/agy-config 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `98f1cc688bb0` · [字段定义](../../DATASET.md)*

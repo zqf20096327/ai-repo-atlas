@@ -47,12 +47,12 @@ Perxona Connect Kit 为 AI agent 提供可视化形象：将 `<sv-presenter>` We
 ```mermaid
 xychart-beta
     title "XRSPACE-Inc/perxona-connect-kit 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 71 --> 74
     line [72, 73, 73]
 ```
 
-2026-11-22 72 → 2026-12-21 73（+1）
+2026-11-23 72 → 2026-12-22 73（+1）
 
 
 ---

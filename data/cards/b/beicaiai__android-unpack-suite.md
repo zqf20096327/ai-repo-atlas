@@ -1,6 +1,6 @@
 # beicaiai/android-unpack-suite
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beicaiai/android-unpack-suite) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/beicaiai/android-unpack-suite) · 个人维护 · 中文 README
 
 **装进 AI Agent 的 Android 逆向/加壳对抗技能包**
 
@@ -41,6 +41,18 @@
 > L8: 一套装到任意 AI Agent 就能用的 **Android / 原生二进制逆向对抗** 技能包。
 > L10: 不是教程，是给 Agent 执行时读的操作手册——每个技能都写成「判据 → 命令 → 完成标准」的可执行形态。
 > L40: 支持平台：`dsh` / `claude` / `codex` / `cursor` / `gemini` / `windsurf` / `cline`，或任意目录。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "beicaiai/android-unpack-suite 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-21 3 → 2026-12-22 4（+1）
 
 
 ---

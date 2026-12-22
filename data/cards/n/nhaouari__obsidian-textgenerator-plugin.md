@@ -1,6 +1,6 @@
 # nhaouari/obsidian-textgenerator-plugin
 
-⭐ 1,999 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin) · [官网](https://text-gen.com/) · 个人维护
+⭐ 2,001 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/nhaouari/obsidian-textgenerator-plugin) · [官网](https://text-gen.com/) · 个人维护
 
 **Obsidian 插件：在笔记库中调用 AI 生成与组织文本内容**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "nhaouari/obsidian-textgenerator-plugin 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-21"]
-    y-axis "stars" 1995 --> 2000
-    line [1996, 1997, 1998, 1997, 1998, 1999, 1999]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-22"]
+    y-axis "stars" 1995 --> 2002
+    line [1996, 1997, 1998, 1997, 1998, 1999, 2001]
 ```
 
-2026-11-22 1,996 → 2026-12-21 1,999（+3）
+2026-11-23 1,996 → 2026-12-22 2,001（+5）
 
 
 ---

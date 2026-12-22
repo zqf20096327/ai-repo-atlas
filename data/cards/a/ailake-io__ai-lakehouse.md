@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
+⭐ 46 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
 
 **向量原生 Lakehouse 文件格式：单文件统一表格数据、嵌入与向量检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ailake-io/ai-lakehouse 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-22 46 → 2026-12-21 46（+0）
+2026-11-23 46 → 2026-12-22 46（+0）
 
 
 ---

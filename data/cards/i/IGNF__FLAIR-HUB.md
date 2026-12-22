@@ -1,6 +1,6 @@
 # IGNF/FLAIR-HUB
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/IGNF/FLAIR-HUB) · [官网](https://ignf.github.io/FLAIR/FLAIR-HUB/flairhub.html) · 组织维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/IGNF/FLAIR-HUB) · [官网](https://ignf.github.io/FLAIR/FLAIR-HUB/flairhub.html) · 组织维护
 
 **面向科研人员的 FLAIR-HUB 多模态遥感影像语义分割训练与推理代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IGNF/FLAIR-HUB 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 53 --> 55
-    line [54, 54]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 53 --> 56
+    line [54, 55]
 ```
 
-2026-11-22 54 → 2026-12-21 54（+0）
+2026-11-23 54 → 2026-12-22 55（+1）
 
 
 ---

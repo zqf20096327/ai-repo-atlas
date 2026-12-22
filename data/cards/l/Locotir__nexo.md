@@ -1,6 +1,6 @@
 # Locotir/nexo
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Locotir/nexo) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Locotir/nexo) · 个人维护
 
 **面向开发者的 Rust 终端编码 agent，长会话上下文不溢出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Locotir/nexo 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-05", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 11, 12]
 ```
 
-2026-11-22 8 → 2026-12-21 11（+3）
+2026-11-23 8 → 2026-12-22 12（+4）
 
 
 ---

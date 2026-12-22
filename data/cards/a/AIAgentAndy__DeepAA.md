@@ -1,6 +1,6 @@
 # AIAgentAndy/DeepAA
 
-⭐ 108 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/AIAgentAndy/DeepAA) · [官网](https://deepaa.dev) · 个人维护 · 中文 README
+⭐ 114 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/AIAgentAndy/DeepAA) · [官网](https://deepaa.dev) · 个人维护 · 中文 README
 
 **本地运行的 AI Agent 网关与可观测分析工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AIAgentAndy/DeepAA 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 98 --> 112
-    line [109, 110, 111, 99, 100, 109, 107, 108]
+    title "AIAgentAndy/DeepAA 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 98 --> 115
+    line [109, 110, 111, 99, 100, 109, 107, 108, 114]
 ```
 
-2026-11-22 109 → 2026-12-21 108（-1）
+2026-11-23 109 → 2026-12-22 114（+5）
 
 
 ---

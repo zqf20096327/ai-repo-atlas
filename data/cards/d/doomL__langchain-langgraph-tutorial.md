@@ -1,6 +1,6 @@
 # doomL/langchain-langgraph-tutorial
 
-⭐ 111 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
+⭐ 112 · Jupyter Notebook · 推送 2026-11-20 · [GitHub](https://github.com/doomL/langchain-langgraph-tutorial) · 个人维护
 
 **LangChain/LangGraph/LangSmith 中文外的28篇上手教程集，配 Groq 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "doomL/langchain-langgraph-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 109 --> 112
-    line [110, 111, 111]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 109 --> 113
+    line [110, 111, 112]
 ```
 
-2026-11-22 110 → 2026-12-21 111（+1）
+2026-11-23 110 → 2026-12-22 112（+2）
 
 
 ---

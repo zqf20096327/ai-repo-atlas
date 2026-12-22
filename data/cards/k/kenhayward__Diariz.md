@@ -1,6 +1,6 @@
 # kenhayward/Diariz
 
-⭐ 11 · C# · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/kenhayward/Diariz) · 个人维护
+⭐ 12 · C# · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/kenhayward/Diariz) · 个人维护
 
 **自托管多人会议转写平台：说话人标注、摘要与对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kenhayward/Diariz 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-10", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-10 10 → 2026-12-21 11（+1）
+2026-12-10 10 → 2026-12-22 12（+2）
 
 
 ---

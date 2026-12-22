@@ -1,6 +1,6 @@
 # ChildishGirl/sa-portfolio
 
-⭐ 36 · HTML · 推送 2026-05-23 · [GitHub](https://github.com/ChildishGirl/sa-portfolio) · [官网](https://childishgirl-portfolio.vercel.app) · 个人维护
+⭐ 37 · HTML · 推送 2026-05-23 · [GitHub](https://github.com/ChildishGirl/sa-portfolio) · [官网](https://childishgirl-portfolio.vercel.app) · 个人维护
 
 **AWS 解决方案架构师作品集：含多个数据/AI 真实案例研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChildishGirl/sa-portfolio 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-11-22 35 → 2026-12-21 36（+1）
+2026-11-23 35 → 2026-12-22 37（+2）
 
 
 ---

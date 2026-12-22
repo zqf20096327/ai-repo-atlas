@@ -1,6 +1,6 @@
 # Rimagination/h3lite
 
-⭐ 547 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Rimagination/h3lite) · 个人维护 · 中文 README
+⭐ 547 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/h3lite) · 个人维护 · 中文 README
 
 **用 MiniMax H3 与 ComfyUI 在本机生成有声视频的 AI 助手技能**
 
@@ -40,6 +40,18 @@
 > L9: **Generate video with audio locally using MiniMax H3 and ComfyUI.** Start with text or an opening frame. H3 Lite che
 > L11: **H3 Lite 让你在自己的电脑上制作有声 AI 视频。** 告诉 AI 助手你想拍什么，或给它一张图作为开场。助手会根据你的显卡选择合适的方案，用 MiniMax H3 生成带环境声、音效或对白的片段。想做一条多镜头短片，也
 > L79: 先按 **NVIDIA 显卡的显存**选一组模型。系统内存和工作流也会影响可用分辨率。先跑通 640×352，再尝试更大的画面。用 `h3-workstation` 检查显卡、模型组件和 ComfyUI 环境。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rimagination/h3lite 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 546 --> 548
+    line [547, 547]
+```
+
+2026-12-21 547 → 2026-12-22 547（+0）
 
 
 ---

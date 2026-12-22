@@ -1,6 +1,6 @@
 # EvoMap/awesome-agent-evolution
 
-⭐ 255 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护
+⭐ 257 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/EvoMap/awesome-agent-evolution) · 组织维护
 
 **AI Agent 自进化与记忆系统的开源项目清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EvoMap/awesome-agent-evolution 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 242 --> 256
-    line [243, 244, 245, 246, 247, 249, 250, 252, 253, 254, 255]
+    title "EvoMap/awesome-agent-evolution 星数(近 12 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 242 --> 258
+    line [243, 244, 245, 246, 247, 249, 250, 252, 253, 254, 255, 257]
 ```
 
-2026-11-22 243 → 2026-12-21 255（+12）
+2026-11-23 243 → 2026-12-22 257（+14）
 
 
 ---

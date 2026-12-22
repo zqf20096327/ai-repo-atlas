@@ -1,6 +1,6 @@
 # brunocampos01/inteligencia-artificial
 
-⭐ 15 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/inteligencia-artificial) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/inteligencia-artificial) · 个人维护
 
 **智能系统课程的教学材料库：讲义笔记与练习合集**
 
@@ -46,12 +46,12 @@ ufsc INE5633「智能系统」课程的课堂笔记与习题仓库（葡萄牙�
 ```mermaid
 xychart-beta
     title "brunocampos01/inteligencia-artificial 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-13", "2026-12-22"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-13 15 → 2026-12-21 15（+0）
+2026-12-13 15 → 2026-12-22 16（+1）
 
 
 ---

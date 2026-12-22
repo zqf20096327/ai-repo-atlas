@@ -41,6 +41,18 @@
 > L24: 1. Detects local file references in your workflow and uploads them to S3
 > L253: All commands output JSON to **stdout**. Human-readable progress goes to **stderr**. This makes comfy-gen composabl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hearmeman24/ComfyGen 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
+```
+
+2026-12-21 33 → 2026-12-22 33（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a162d546e4d2` · [字段定义](../../DATASET.md)*

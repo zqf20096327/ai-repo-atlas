@@ -1,6 +1,6 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 100 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
+⭐ 100 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness MCP client 提供的服务器管理与工具试用控制台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-mcp-panel 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-21"]
+    title "PerryLink/dsh-mcp-panel 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 97 --> 102
-    line [99, 98, 99, 100, 101, 100, 101, 100, 101, 100, 100]
+    line [98, 99, 100, 101, 100, 101, 100, 101, 100, 100]
 ```
 
-2026-11-22 99 → 2026-12-21 100（+1）
+2026-11-23 98 → 2026-12-22 100（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # cnkang/nginx-markdown-for-agents
 
-⭐ 25 · Python · BSD-2-Clause · 推送 2026-12-20 · [GitHub](https://github.com/cnkang/nginx-markdown-for-agents) · 个人维护 · 中文 README
+⭐ 25 · Python · BSD-2-Clause · 推送 2026-12-21 · [GitHub](https://github.com/cnkang/nginx-markdown-for-agents) · 个人维护 · 中文 README
 
 **为站点管理员按需向 AI agent 提供 Markdown 版网页的 NGINX 模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cnkang/nginx-markdown-for-agents 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-22 25 → 2026-12-21 25（+0）
+2026-11-23 25 → 2026-12-22 25（+0）
 
 
 ---

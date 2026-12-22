@@ -1,6 +1,6 @@
 # kyegomez/AudioMamba
 
-⭐ 15 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/kyegomez/AudioMamba) · [官网](https://github.com/kyegomez/swarms) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/AudioMamba) · [官网](https://github.com/kyegomez/swarms) · 个人维护
 
 **AudioMamba 论文的 PyTorch 实现：音频表示学习**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/AudioMamba 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

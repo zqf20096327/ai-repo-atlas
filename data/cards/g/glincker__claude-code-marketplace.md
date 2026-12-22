@@ -1,6 +1,6 @@
 # glincker/claude-code-marketplace
 
-⭐ 39 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
+⭐ 40 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
 
 **Claude Code 社区插件市场：面向开发者的 SDLC agent 集合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "glincker/claude-code-marketplace 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 37 --> 41
+    line [38, 39, 40]
 ```
 
-2026-11-22 38 → 2026-12-21 39（+1）
+2026-11-23 38 → 2026-12-22 40（+2）
 
 
 ---

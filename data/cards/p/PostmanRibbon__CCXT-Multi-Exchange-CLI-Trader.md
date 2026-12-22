@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
+    title "PostmanRibbon/CCXT-Multi-Exchange-CLI-Trader 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 97 --> 102
-    line [98, 100, 101, 99]
+    line [98, 100, 101, 99, 99]
 ```
 
-2026-12-18 98 → 2026-12-21 99（+1）
+2026-12-18 98 → 2026-12-22 99（+1）
 
 
 ---

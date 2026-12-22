@@ -1,6 +1,6 @@
 # reskimulud/pawnstorm
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/reskimulud/pawnstorm) · [官网](https://pawnstorm-phi.vercel.app) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/reskimulud/pawnstorm) · [官网](https://pawnstorm-phi.vercel.app) · 个人维护
 
 **人类与 AI agent 对弈六种棋牌游戏的无服务器竞技场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "reskimulud/pawnstorm 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-20 4 → 2026-12-21 4（+0）
+2026-12-20 4 → 2026-12-22 4（+0）
 
 
 ---

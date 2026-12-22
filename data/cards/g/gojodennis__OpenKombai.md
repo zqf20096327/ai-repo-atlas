@@ -1,6 +1,6 @@
 # gojodennis/OpenKombai
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/gojodennis/OpenKombai) · [官网](https://openkombai.vercel.app) · 个人维护
 
 **本地 LLM 将截图/设计稿转为 React+Tailwind 代码的工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gojodennis/OpenKombai 星数(近 6 点)"
-    x-axis ["2026-11-13", "2026-11-16", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-12"]
+    x-axis ["2026-11-15", "2026-11-16", "2026-11-23", "2026-12-04", "2026-12-06", "2026-12-22"]
     y-axis "stars" 22 --> 28
     line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-13 23 → 2026-12-12 27（+4）
+2026-11-15 23 → 2026-12-22 27（+4）
 
 
 ---

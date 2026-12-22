@@ -1,6 +1,6 @@
 # huangciallo67-dotcom/freefall-windows
 
-⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.4.1) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
 
 **Windows 中文语音控屏桌面 Agent，本地离线识别与 OCR 路由**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "huangciallo67-dotcom/freefall-windows 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 12 --> 18
-    line [13, 17]
+    title "huangciallo67-dotcom/freefall-windows 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 12 --> 20
+    line [13, 17, 19]
 ```
 
-2026-12-20 13 → 2026-12-21 17（+4）
+2026-12-20 13 → 2026-12-22 19（+6）
 
 
 ---

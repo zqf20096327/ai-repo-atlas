@@ -1,6 +1,6 @@
 # citedy/citedy-seo-agent
 
-⭐ 23 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/citedy/citedy-seo-agent) · [官网](https://www.citedy.com) · 组织维护
+⭐ 24 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/citedy/citedy-seo-agent) · [官网](https://www.citedy.com) · 组织维护
 
 **把 AI agent 接入 Citedy 平台的 SEO 内容营销技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "citedy/citedy-seo-agent 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-22 21 → 2026-12-21 23（+2）
+2026-11-23 21 → 2026-12-22 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/representations4d
 
-⭐ 450 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/representations4d) · 组织维护
+⭐ 451 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/google-deepmind/representations4d) · 组织维护
 
 **DeepMind 4D 视觉表征模型库：跟踪/深度/位姿估计等任务**
 
@@ -45,13 +45,13 @@ Google DeepMind 官方的 4D 时空视觉任务基础模型集合，包含六个
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/representations4d 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 431 --> 451
-    line [432, 434, 436, 437, 439, 442, 444, 445, 447, 448, 449, 450]
+    title "google-deepmind/representations4d 星数(近 13 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 431 --> 452
+    line [432, 434, 436, 437, 439, 442, 444, 445, 447, 448, 449, 450, 451]
 ```
 
-2026-11-22 432 → 2026-12-21 450（+18）
+2026-11-23 432 → 2026-12-22 451（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # verivus-oss/llm-cli-gateway
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/verivus-oss/llm-cli-gateway) · [官网](https://llm-cli-gateway.dev) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/verivus-oss/llm-cli-gateway) · [官网](https://llm-cli-gateway.dev) · 组织维护
 
 **统一操控多家 AI 编码 agent CLI 的单用户 MCP 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "verivus-oss/llm-cli-gateway 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 21, 21]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 17 --> 23
+    line [18, 19, 21, 22]
 ```
 
-2026-11-22 18 → 2026-12-21 21（+3）
+2026-11-23 18 → 2026-12-22 22（+4）
 
 
 ---

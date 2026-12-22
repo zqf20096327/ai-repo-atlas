@@ -45,12 +45,12 @@ FastColabCopy 是一个 Python3 脚本，用于在两个位置之间以多线程
 ```mermaid
 xychart-beta
     title "LunarWerxs/FastColabCopy 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-22 34 → 2026-12-21 34（+0）
+2026-11-23 34 → 2026-12-22 34（+0）
 
 
 ---

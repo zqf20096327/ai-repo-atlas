@@ -1,6 +1,6 @@
 # iprajax/quantonedge
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-19 · [GitHub](https://github.com/iprajax/quantonedge) · [官网](https://iprajax.github.io/quantonedge/) · 个人维护
+⭐ 11 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iprajax/quantonedge) · [官网](https://iprajax.github.io/quantonedge/) · 个人维护
 
 **本地运行 AI 的印度股市私人顾问：浏览器/安卓端问询行情**
 
@@ -42,6 +42,18 @@
 > L6:  Ask about the Indian market in plain words. It makes a plan, runs every step on your device against real NSE and BS
 > L13:  AI: on-device
 > L56: - **The AI runs on the phone.** Gemma 4 E2B (Google LiteRT-LM), downloaded once and checked by SHA-256. Your questi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iprajax/quantonedge 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 12
+    line [4, 11]
+```
+
+2026-12-21 4 → 2026-12-22 11（+7）
 
 
 ---

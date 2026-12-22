@@ -1,6 +1,6 @@
 # Open-Habitat/open-habitat
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Open-Habitat/open-habitat) · [官网](https://open-habitat.ai) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Open-Habitat/open-habitat) · [官网](https://open-habitat.ai) · 个人维护
 
 **团队自托管的浏览器端 coding agent 多用户托管平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Open-Habitat/open-habitat 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 3 --> 15
-    line [4, 8, 10, 11, 12, 14, 14]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 3 --> 16
+    line [4, 8, 10, 11, 12, 14, 15]
 ```
 
-2026-12-12 4 → 2026-12-21 14（+10）
+2026-12-12 4 → 2026-12-22 15（+11）
 
 
 ---

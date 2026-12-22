@@ -1,6 +1,6 @@
 # Unclecheng-li/DeepSec
 
-⭐ 529 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/Unclecheng-li/DeepSec) · [官网](https://unclecheng-li.github.io/deepsec.com/) · 个人维护 · 中文 README
+⭐ 528 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/Unclecheng-li/DeepSec) · [官网](https://unclecheng-li.github.io/deepsec.com/) · 个人维护 · 中文 README
 
 **AI 代码审计与授权渗透测试一体的安全平台**
 
@@ -46,12 +46,12 @@ DeepSec 将 Shield（AI 代码安全审计）与 Spear（授权渗透测试引�
 ```mermaid
 xychart-beta
     title "Unclecheng-li/DeepSec 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-22"]
     y-axis "stars" 517 --> 530
-    line [518, 519, 520, 521, 525, 526, 527, 529, 529]
+    line [518, 519, 520, 521, 525, 526, 527, 529, 528]
 ```
 
-2026-11-22 518 → 2026-12-21 529（+11）
+2026-11-23 518 → 2026-12-22 528（+10）
 
 
 ---

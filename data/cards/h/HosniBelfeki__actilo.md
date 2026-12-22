@@ -1,6 +1,6 @@
 # HosniBelfeki/actilo
 
-⭐ 5 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
+⭐ 9 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
 **面向桌面用户的语音/屏幕 computer-use agent，单 Go 二进制**
 
@@ -40,6 +40,18 @@ Go 编写的桌面计算机操作 agent：读取屏幕截图、活动窗口与�
 > L50: Actilo sees your screen, understands what you ask, and acts: it clicks, types and scrolls while you watch. The mode
 > L55: - **Any model.** OpenAI, Anthropic, Google Gemini and Gemini Live, OpenRouter, Vercel AI Gateway, Ollama on your ow
 > L57: - **Safety in code, not in the prompt.** Approval for risky steps, an egress allowlist, secret redaction, and a HUD
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HosniBelfeki/actilo 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-21 5 → 2026-12-22 9（+4）
 
 
 ---

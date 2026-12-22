@@ -1,6 +1,6 @@
 # flagdizero/jenny-android-ai-agent
 
-⭐ 135 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/flagdizero/jenny-android-ai-agent) · [官网](https://jenny.flagdizero.com) · 个人维护
+⭐ 136 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/flagdizero/jenny-android-ai-agent) · [官网](https://jenny.flagdizero.com) · 个人维护
 
 **运行在 Android 手机上的 local-first 个人 AI agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "flagdizero/jenny-android-ai-agent 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 126 --> 136
-    line [127, 128, 129, 130, 131, 133, 134, 135, 135]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 126 --> 137
+    line [127, 128, 129, 130, 131, 133, 134, 135, 136]
 ```
 
-2026-11-22 127 → 2026-12-21 135（+8）
+2026-11-23 127 → 2026-12-22 136（+9）
 
 
 ---

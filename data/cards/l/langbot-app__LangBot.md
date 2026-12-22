@@ -1,10 +1,10 @@
 # langbot-app/LangBot
 
-⭐ 26,268 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
+⭐ 26,533 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**把 AI 助手/Agent 接入聊天平台的自托管机器人框架**
+**把 AI 机器人接入聊天平台的部署运行时，支持多模型与插件**
 
-面向聊天平台的开源机器人运行时：将大模型驱动的助手接入 Discord、Telegram、Slack、QQ、微信/企业微信、飞书、钉钉等渠道，承担社区问答、内部文档检索、定时任务工作流和客服应答。支持直接选模型、接入 Dify/Coze/n8n/Langflow 已有应用、本地知识库，以及可视化工作流画布；提供 Web 仪表盘管理多平台机器人、异常处理、限流、敏感词过滤与调用日志监控。部署方式包括云端、桌面应用、一键脚本、Docker Compose 及 Zeabur/Railway 等，并内置 MCP Server、lbctl CLI 与 llms.txt 供 coding agent 部署和管理实例。
+自托管的聊天机器人运行时：将 LLM/Agent 接入 Discord、Telegram、Slack、QQ、微信、企业微信、飞书、钉钉等聊天平台，提供 Web 控制台统一管理 Bot、处理器（Chat/Agent/Workflow）与知识库。支持工作流编排（可视化画布或复用 n8n 流程）、多轮上下文、工具调用、流式响应、代码沙箱，并提供异常处理、限流、敏感词过滤、调用日志监控、多用户角色协作与 CSV 导出。部署方式含云服务、桌面应用、一键脚本与 Docker Compose。
 
 ## 筛选速览
 
@@ -26,40 +26,40 @@
 
 ## 能力要点
 
-- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/WeCom/Lark/钉钉适配器，另有 KOOK/Matrix/WhatsApp 等社区适配器
-- 支持多轮上下文、工具调用、图片文件、流式输出与代码沙箱
-- 可视化工作流画布与 Workspace 助手自动构建流程，可对接 n8n
-- 内置 MCP Server、lbctl CLI、AGENTS.md 与 llms.txt 的 agent 管理接口
+- 9 个官方维护的聊天平台适配（Discord/Telegram/Slack/LINE/QQ/WeChat/WeCom/Lark/DingTalk）
+- 可接入 Dify、Coze、n8n、Langflow 已有应用，支持 MCP 外部工具
+- 可视化 Workflow 画布与 Workspace 助手自动生成流程
+- 内置 MCP Server、lbctl CLI、llms.txt 与 AGENTS.md 供 AI Agent 部署管理
 
 ## 适用场景
 
-- 在 QQ/微信/Discord 群里部署回答社区问题的 AI 机器人
-- 在 Slack/飞书/钉钉让团队检索内部文档、总结讨论
-- 把产品 FAQ 和定价建成知识库做客服自动应答
-- 用定时与事件触发的工作流自动处理提醒、报名、告警转发
+- 在 QQ/Discord 群里做基于社区文档的问答机器人
+- 把团队知识库接入企业微信或公众号做客服应答
+- 定时提醒、报名、告警转发等例行任务的自动化流程
+- 让 Claude Code/Cursor 等 coding agent 自动完成 LangBot 的安装配置
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` · 领域:效率与自动化
+`聊天机器人` `工作流自动化` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
-> L121: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
-> L131: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
+> L122: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
+> L132: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "langbot-app/LangBot 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 18424 --> 26981
-    line [19137, 19150, 19171, 19211, 19233, 19248, 19262, 19281, 19300, 19326, 19353, 19369, 19382, 19414, 19892, 20805, 22327, 23311, 24074, 24522, 24937, 25139, 25556, 25803, 26045, 26268]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 18412 --> 27271
+    line [19150, 19171, 19211, 19233, 19248, 19262, 19281, 19300, 19326, 19353, 19369, 19382, 19414, 19892, 20805, 22327, 23311, 24074, 24522, 24937, 25139, 25556, 25803, 26045, 26268, 26533]
 ```
 
-2026-11-22 19,137 → 2026-12-21 26,268（+7,131）
+2026-11-23 19,150 → 2026-12-22 26,533（+7,383）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d0b297d6e03d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `03899f6a9e83` · [字段定义](../../DATASET.md)*

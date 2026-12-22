@@ -1,6 +1,6 @@
 # FAHTHIZ/oasis
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/FAHTHIZ/oasis) · 个人维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/FAHTHIZ/oasis) · 个人维护
 
 **接任意模型的终端与自托管 Web 编码代理**
 
@@ -46,13 +46,13 @@ OASIS 是一个开源编码代理，提供终端 CLI 与自托管的 Web 应用�
 
 ```mermaid
 xychart-beta
-    title "FAHTHIZ/oasis 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-29", "2026-12-21"]
-    y-axis "stars" 3 --> 13
-    line [4, 9, 10, 12, 12]
+    title "FAHTHIZ/oasis 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-22"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 12, 12]
 ```
 
-2026-11-22 4 → 2026-12-21 12（+8）
+2026-11-23 9 → 2026-12-22 12（+3）
 
 
 ---

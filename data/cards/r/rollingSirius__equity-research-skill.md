@@ -1,6 +1,6 @@
 # rollingSirius/equity-research-skill
 
-⭐ 502 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/rollingSirius/equity-research-skill) · [官网](https://x.com/rollingSirius) · 个人维护 · 中文 README
+⭐ 503 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/rollingSirius/equity-research-skill) · [官网](https://x.com/rollingSirius) · 个人维护 · 中文 README
 
 **供 AI 工具使用的个股深度研究技能包，产出可溯源估值报告**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rollingSirius/equity-research-skill 星数(近 13 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 483 --> 503
-    line [484, 485, 487, 488, 489, 492, 494, 495, 497, 499, 500, 501, 502]
+    title "rollingSirius/equity-research-skill 星数(近 14 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 483 --> 504
+    line [484, 485, 487, 488, 489, 492, 494, 495, 497, 499, 500, 501, 502, 503]
 ```
 
-2026-11-22 484 → 2026-12-21 502（+18）
+2026-11-23 484 → 2026-12-22 503（+19）
 
 
 ---

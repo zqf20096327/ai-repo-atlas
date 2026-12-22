@@ -1,6 +1,6 @@
 # asigalov61/Tegridy-MIDI-Dataset
 
-⭐ 308 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/asigalov61/Tegridy-MIDI-Dataset) · [官网](https://soundcloud.com/aleksandr-sigalov-61/) · 个人维护
+⭐ 309 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/asigalov61/Tegridy-MIDI-Dataset) · [官网](https://soundcloud.com/aleksandr-sigalov-61/) · 个人维护
 
 **面向 MIR 与音乐 AI 研究者的多乐器 MIDI 数据集与资源目录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asigalov61/Tegridy-MIDI-Dataset 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 302 --> 309
-    line [303, 304, 305, 306, 307, 308, 308]
+    x-axis ["2026-11-23", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 302 --> 310
+    line [303, 304, 305, 306, 307, 308, 309]
 ```
 
-2026-11-22 303 → 2026-12-21 308（+5）
+2026-11-23 303 → 2026-12-22 309（+6）
 
 
 ---

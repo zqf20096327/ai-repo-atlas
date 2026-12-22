@@ -1,6 +1,6 @@
 # blixvip/BlendClone
 
-⭐ 66 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/blixvip/BlendClone) · [官网](https://discord.gg/grokbot) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/blixvip/BlendClone) · [官网](https://discord.gg/grokbot) · 个人维护
 
 **把参考视频转换为可编辑 Blender 工程的 AI 重建应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blixvip/BlendClone 星数(近 3 点)"
-    x-axis ["2026-11-13", "2026-11-15", "2026-12-21"]
+    x-axis ["2026-11-13", "2026-11-15", "2026-12-22"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-11-13 65 → 2026-12-21 66（+1）
+2026-11-13 65 → 2026-12-22 66（+1）
 
 
 ---

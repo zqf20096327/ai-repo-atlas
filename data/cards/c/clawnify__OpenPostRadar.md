@@ -1,6 +1,6 @@
 # clawnify/OpenPostRadar
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/clawnify/OpenPostRadar) · [官网](https://www.clawnify.com/v1/linkedin-social-listening?utm_source=github&utm_medium=repo&utm_campaign=OpenPostRadar) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/clawnify/OpenPostRadar) · [官网](https://www.clawnify.com/v1/linkedin-social-listening?utm_source=github&utm_medium=repo&utm_campaign=OpenPostRadar) · 组织维护
 
 **为 B2B 获客检索 LinkedIn/Reddit 求助帖并起草评论的社交监听应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "clawnify/OpenPostRadar 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-21 3（+0）
+2026-12-12 3 → 2026-12-22 3（+0）
 
 
 ---

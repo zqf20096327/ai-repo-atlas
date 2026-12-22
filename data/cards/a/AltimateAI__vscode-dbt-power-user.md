@@ -1,6 +1,6 @@
 # AltimateAI/vscode-dbt-power-user
 
-⭐ 586 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AltimateAI/vscode-dbt-power-user) · [官网](https://www.altimate.ai) · 组织维护
+⭐ 586 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AltimateAI/vscode-dbt-power-user) · [官网](https://www.altimate.ai) · 组织维护
 
 **让 VSCode 与 dbt 协同开发的扩展，含 AI 文档生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AltimateAI/vscode-dbt-power-user 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-20", "2026-12-22"]
     y-axis "stars" 584 --> 587
     line [586, 585, 586, 586]
 ```
 
-2026-11-22 586 → 2026-12-21 586（+0）
+2026-11-23 586 → 2026-12-22 586（+0）
 
 
 ---

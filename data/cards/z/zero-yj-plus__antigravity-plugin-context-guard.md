@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zero-yj-plus/antigravity-plugin-context-guard 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-22"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-10 6 → 2026-12-21 7（+1）
+2026-12-10 6 → 2026-12-22 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # storyicon/comfyui_segment_anything
 
-⭐ 1,122 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/storyicon/comfyui_segment_anything) · 个人维护
+⭐ 1,123 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/storyicon/comfyui_segment_anything) · 个人维护
 
 **ComfyUI 节点：用语义文本描述分割图像任意元素**
 
@@ -39,6 +39,18 @@
 
 > L3: This project is a ComfyUI version of
 > L8: I have ensured consistency with `sd-webui-segment-anything` in terms of output when given the same input.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "storyicon/comfyui_segment_anything 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 1121 --> 1124
+    line [1122, 1123]
+```
+
+2026-12-21 1,122 → 2026-12-22 1,123（+1）
 
 
 ---

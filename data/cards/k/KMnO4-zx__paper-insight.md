@@ -1,6 +1,6 @@
 # KMnO4-zx/paper-insight
 
-⭐ 144 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/KMnO4-zx/paper-insight) · [官网](https://paper-insight.herobase.tech/) · 个人维护 · 中文 README
+⭐ 145 · TypeScript · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/KMnO4-zx/paper-insight) · [官网](https://paper-insight.herobase.tech/) · 个人维护 · 中文 README
 
 **帮研究者快速初筛 AI 会议论文并管理精读候选的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KMnO4-zx/paper-insight 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 142 --> 145
-    line [143, 144, 144]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 142 --> 146
+    line [143, 144, 145]
 ```
 
-2026-11-22 143 → 2026-12-21 144（+1）
+2026-11-23 143 → 2026-12-22 145（+2）
 
 
 ---

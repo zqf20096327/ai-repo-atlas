@@ -1,6 +1,6 @@
 # sinanuozdemir/oreilly-ai-agents
 
-⭐ 329 · Jupyter Notebook · 推送 2026-07-10 · [GitHub](https://github.com/sinanuozdemir/oreilly-ai-agents) · [官网](https://learning.oreilly.com/live-events/ai-agents-a-z/0642572007604/) · 个人维护
+⭐ 330 · Jupyter Notebook · 推送 2026-07-10 · [GitHub](https://github.com/sinanuozdemir/oreilly-ai-agents) · [官网](https://learning.oreilly.com/live-events/ai-agents-a-z/0642572007604/) · 个人维护
 
 **AI Agent 课程配套代码库：O'Reilly 培训与视频系列示例**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "sinanuozdemir/oreilly-ai-agents 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 327 --> 330
-    line [328, 329]
+    title "sinanuozdemir/oreilly-ai-agents 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 327 --> 331
+    line [328, 329, 330]
 ```
 
-2026-11-22 328 → 2026-12-21 329（+1）
+2026-11-23 328 → 2026-12-22 330（+2）
 
 
 ---

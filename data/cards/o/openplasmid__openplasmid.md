@@ -1,6 +1,6 @@
 # openplasmid/openplasmid
 
-⭐ 4 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
+⭐ 5 · Python · BSD-3-Clause · 推送 2026-12-15 · [GitHub](https://github.com/openplasmid/openplasmid) · [官网](https://openplasmid.org) · 个人维护
 
 **本地运行的质粒设计与分子克隆桌面软件及 Python 引擎**
 
@@ -46,13 +46,13 @@ OpenPlasmid 提供离线桌面工作区与配套 Python 引擎，覆盖九个功
 
 ```mermaid
 xychart-beta
-    title "openplasmid/openplasmid 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "openplasmid/openplasmid 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-20 3 → 2026-12-21 4（+1）
+2026-12-20 3 → 2026-12-22 5（+2）
 
 
 ---

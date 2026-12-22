@@ -1,6 +1,6 @@
 # langman650/score-analyzer
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langman650/score-analyzer) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langman650/score-analyzer) · 个人维护 · 中文 README
 
 **给家长拍照分析孩子成绩单与试卷错题的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langman650/score-analyzer 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-14 3 → 2026-12-21 4（+1）
+2026-12-14 3 → 2026-12-22 5（+2）
 
 
 ---

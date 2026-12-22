@@ -1,6 +1,6 @@
 # Alekla0126/alchemist-coder
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Alekla0126/alchemist-coder) · [官网](https://coder.alekla.com) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Alekla0126/alchemist-coder) · [官网](https://coder.alekla.com) · 组织维护
 
 **管理 Claude Code/Codex 等 coding agent 的桌面客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Alekla0126/alchemist-coder 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-22"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 12（+2）
+2026-11-23 10 → 2026-12-22 12（+2）
 
 
 ---

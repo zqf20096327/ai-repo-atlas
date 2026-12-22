@@ -1,6 +1,6 @@
 # conahmorgan2304/sentient
 
-⭐ 48 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
 **为 Home Assistant 多语音助手提供共享记忆与居家感知的组件**
 
@@ -46,12 +46,12 @@ Home Assistant 自定义集成，为多个 Assist 语音代理提供共享记忆
 ```mermaid
 xychart-beta
     title "conahmorgan2304/sentient 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-22"]
     y-axis "stars" 42 --> 49
     line [43, 45, 46, 47, 48, 48]
 ```
 
-2026-11-22 43 → 2026-12-21 48（+5）
+2026-11-23 43 → 2026-12-22 48（+5）
 
 
 ---

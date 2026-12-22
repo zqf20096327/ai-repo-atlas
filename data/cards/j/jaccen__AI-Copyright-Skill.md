@@ -1,6 +1,6 @@
 # jaccen/AI-Copyright-Skill
 
-⭐ 21 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/jaccen/AI-Copyright-Skill) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/jaccen/AI-Copyright-Skill) · 个人维护 · 中文 README
 
 **面向 AI 项目的 Agent 知识产权技能：生成专利与软著文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaccen/AI-Copyright-Skill 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-22 20 → 2026-12-21 21（+1）
+2026-11-23 20 → 2026-12-22 22（+2）
 
 
 ---

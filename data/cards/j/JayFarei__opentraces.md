@@ -1,6 +1,6 @@
 # JayFarei/opentraces
 
-⭐ 108 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/JayFarei/opentraces) · [官网](https://www.opentraces.ai/) · 个人维护
+⭐ 109 · Python · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/JayFarei/opentraces) · [官网](https://www.opentraces.ai/) · 个人维护
 
 **本地优先的 agent 工作证据层：捕获代理所见/所做/所改**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JayFarei/opentraces 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 105 --> 109
-    line [107, 106, 107, 108, 108]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 105 --> 110
+    line [107, 106, 107, 108, 109]
 ```
 
-2026-11-22 107 → 2026-12-21 108（+1）
+2026-11-23 107 → 2026-12-22 109（+2）
 
 
 ---

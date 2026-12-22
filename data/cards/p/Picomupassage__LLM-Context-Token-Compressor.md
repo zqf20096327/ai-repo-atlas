@@ -1,6 +1,6 @@
 # Picomupassage/LLM-Context-Token-Compressor
 
-⭐ 98 · 推送 2026-12-18 · [GitHub](https://github.com/Picomupassage/LLM-Context-Token-Compressor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 编码 agent 压缩上下文、降低 token 用量的本地 SQLite 插件**
 

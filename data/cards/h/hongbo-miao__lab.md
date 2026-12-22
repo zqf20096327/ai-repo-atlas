@@ -1,6 +1,6 @@
 # hongbo-miao/lab
 
-⭐ 303 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
+⭐ 303 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
 **个人研发实验室仓库：分享跨多领域技术栈与实践**
 
@@ -39,6 +39,18 @@
 > L36: A personal research and development (R&D) lab that facilitates the sharing of knowledge.
 > L40: The diagram illustrates the repository's architecture, which is considered overly complex. It is essential to thoro
 > L47: # 🧱 Tech Stack
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hongbo-miao/lab 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 302 --> 304
+    line [303, 303]
+```
+
+2026-12-21 303 → 2026-12-22 303（+0）
 
 
 ---

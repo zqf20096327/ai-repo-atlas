@@ -1,6 +1,6 @@
 # lycorp-jp/awx-mcp
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lycorp-jp/awx-mcp) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lycorp-jp/awx-mcp) · 组织维护
 
 **连接 AI 助手与 AWX 自动化平台的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lycorp-jp/awx-mcp 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-21"]
+    x-axis ["2026-12-12", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-21 10（+0）
+2026-12-12 10 → 2026-12-22 10（+0）
 
 
 ---

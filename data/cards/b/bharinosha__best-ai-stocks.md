@@ -1,6 +1,6 @@
 # bharinosha/best-ai-stocks
 
-⭐ 199 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/bharinosha/best-ai-stocks) · [官网](https://bharinosha.github.io/best-ai-stocks/) · 个人维护
+⭐ 198 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bharinosha/best-ai-stocks) · [官网](https://bharinosha.github.io/best-ai-stocks/) · 个人维护
 
 **给美股 AI 标的打分排序的开源命令行选股筛选器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bharinosha/best-ai-stocks 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
+    title "bharinosha/best-ai-stocks 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 0 --> 218
-    line [6, 102, 199]
+    line [6, 102, 199, 198]
 ```
 
-2026-12-18 6 → 2026-12-21 199（+193）
+2026-12-18 6 → 2026-12-22 198（+192）
 
 
 ---

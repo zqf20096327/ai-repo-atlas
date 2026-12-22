@@ -1,6 +1,6 @@
 # julianmb/ds4fa
 
-⭐ 22 · C · MIT · 推送 2026-08-28 · [GitHub](https://github.com/julianmb/ds4fa) · 个人维护
+⭐ 21 · C · MIT · 推送 2026-08-28 · [GitHub](https://github.com/julianmb/ds4fa) · 个人维护
 
 **在 AMD Strix Halo 上本地推理 DeepSeek V4 Flash 的引擎 fork**
 
@@ -45,12 +45,12 @@ antirez/ds4 的 gfx1151（Strix Halo）优化分支：为 AMD APU 添加 ROCmFPX
 ```mermaid
 xychart-beta
     title "julianmb/ds4fa 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    line [21, 22, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

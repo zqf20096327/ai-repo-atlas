@@ -1,6 +1,6 @@
 # georgeguimaraes/hallmark
 
-⭐ 19 · Elixir · MIT · 推送 2026-12-18 · [GitHub](https://github.com/georgeguimaraes/hallmark) · 个人维护
+⭐ 19 · Elixir · MIT · 推送 2026-12-21 · [GitHub](https://github.com/georgeguimaraes/hallmark) · 个人维护
 
 **Elixir 幻觉检测库：本地运行 HHEM 模型评估文本一致性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/hallmark 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-22 19 → 2026-12-21 19（+0）
+2026-11-23 19 → 2026-12-22 19（+0）
 
 
 ---

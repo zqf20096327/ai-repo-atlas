@@ -1,6 +1,6 @@
 # 3IVIS/buildaharness
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/3IVIS/buildaharness) · [官网](https://buildaharness.com) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/3IVIS/buildaharness) · [官网](https://buildaharness.com/studio/) · 个人维护 · 中文 README
 
 **开源 11 层 agent 治理控制层与可视化画布，及参考助手 Aielia**
 
@@ -11,7 +11,7 @@ Build A Harness 是围绕自主 agent 的治理与可靠性控制平面：提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Build A Harness 是围绕自主 agent 的治理与可靠性控制平面：提供
 ```mermaid
 xychart-beta
     title "3IVIS/buildaharness 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-22 16 → 2026-12-21 16（+0）
+2026-11-23 16 → 2026-12-22 16（+0）
 
 
 ---

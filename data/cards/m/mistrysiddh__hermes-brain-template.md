@@ -1,6 +1,6 @@
 # mistrysiddh/hermes-brain-template
 
-⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mistrysiddh/hermes-brain-template) · [官网](hermes-second-brain.mistrysiddh.in) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mistrysiddh/hermes-brain-template) · [官网](hermes-second-brain.mistrysiddh.in) · 个人维护
 
 **给 Hermes/OpenClaw agent 配套的 Obsidian 记忆库模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mistrysiddh/hermes-brain-template 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 12（+1）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

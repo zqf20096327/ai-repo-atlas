@@ -1,6 +1,6 @@
 # PlateerLab/synaptic-memory
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/PlateerLab/synaptic-memory) · [官网](https://pypi.org/project/synaptic-memory/) · 组织维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/PlateerLab/synaptic-memory) · [官网](https://pypi.org/project/synaptic-memory/) · 组织维护
 
 **给 LLM agent 的知识图谱+MCP 工具服务器，零 LLM 索引**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PlateerLab/synaptic-memory 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-22 33 → 2026-12-21 33（+0）
+2026-11-23 33 → 2026-12-22 34（+1）
 
 
 ---

@@ -45,12 +45,12 @@ RunPod 官方 worker 仓库之一，把 faster-whisper 语音转录封装为 ser
 ```mermaid
 xychart-beta
     title "runpod-workers/worker-faster_whisper 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 144 --> 146
     line [145, 145]
 ```
 
-2026-11-22 145 → 2026-12-21 145（+0）
+2026-11-23 145 → 2026-12-22 145（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # adityaax/free-ai-tools
 
-⭐ 10 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/adityaax/free-ai-tools) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/adityaax/free-ai-tools) · 个人维护
 
 **免费 AI 工具策展清单：汇总 ChatGPT 之外的免费工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adityaax/free-ai-tools 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-12-20 10 → 2026-12-21 10（+0）
+2026-12-20 10 → 2026-12-22 12（+2）
 
 
 ---

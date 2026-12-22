@@ -1,6 +1,6 @@
 # PierpaoloPernici/bexe
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PierpaoloPernici/bexe) · 个人维护
+⭐ 6 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PierpaoloPernici/bexe) · 个人维护
 
 **本地终端 TUI：启动并监控 Basalt 推理服务器**
 
@@ -40,6 +40,18 @@
 > L9: Bexe is a lightweight terminal UI written in Rust for launching and monitoring Basalt inference servers.
 > L11: Browse configurations, preview model settings, launch inference servers and monitor live performance — all without 
 > L45: configurations without Basalt, Rex or a GPU. Serving requires a working local
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PierpaoloPernici/bexe 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-21 5 → 2026-12-22 6（+1）
 
 
 ---

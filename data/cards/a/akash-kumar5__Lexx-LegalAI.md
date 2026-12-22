@@ -1,6 +1,6 @@
 # akash-kumar5/Lexx-LegalAI
 
-⭐ 10 · TypeScript · 推送 2025-12-25 · [GitHub](https://github.com/akash-kumar5/Lexx-LegalAI) · [官网](https://lexi-weld-zeta.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向印度法律的 RAG 法律问答与文书起草助手**
 

@@ -1,6 +1,6 @@
 # ScarletVIS/CareerAssist
 
-⭐ 11 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护 · 中文 README
+⭐ 11 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ScarletVIS/CareerAssist) · 个人维护 · 中文 README
 
 **本地优先的求职管理桌面应用：匹配经历、定制简历、追踪投递**
 
@@ -45,13 +45,13 @@ Tauri 2 构建的跨平台求职管理桌面应用，核心机制是把职位要
 
 ```mermaid
 xychart-beta
-    title "ScarletVIS/CareerAssist 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
+    title "ScarletVIS/CareerAssist 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5 --> 12
-    line [6, 10, 11]
+    line [6, 10, 11, 11]
 ```
 
-2026-12-18 6 → 2026-12-21 11（+5）
+2026-12-18 6 → 2026-12-22 11（+5）
 
 
 ---

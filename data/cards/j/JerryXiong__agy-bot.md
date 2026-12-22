@@ -1,6 +1,6 @@
 # JerryXiong/agy-bot
 
-⭐ 50 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
 
 **面向 Antigravity 订阅者的 Telegram 风格多 Agent 聊天工作台**
 
@@ -39,6 +39,18 @@
 
 > L5: A Telegram-style multi-agent IM workbench inside **Antigravity**, powered by **Official Antigravity ACP (`agy acp --
 > L21: - **Clean CEO-First Onboarding, Delegation & Group Chats**: Starts with a single **Chief (CEO)** orchestrator. In *
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JerryXiong/agy-bot 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 49 --> 70
+    line [50, 69]
+```
+
+2026-12-21 50 → 2026-12-22 69（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # yuchenlin/rebiber
 
-⭐ 3,048 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yuchenlin/rebiber) · [官网](https://yuchenlin.xyz/) · 个人维护
+⭐ 3,048 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuchenlin/rebiber) · [官网](https://yuchenlin.xyz/) · 个人维护
 
 **将非正式 arXiv BibTeX 条目替换为官方 DBLP/ACL 记录的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuchenlin/rebiber 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 3041 --> 3049
     line [3042, 3043, 3044, 3045, 3046, 3048, 3048]
 ```
 
-2026-11-22 3,042 → 2026-12-21 3,048（+6）
+2026-11-23 3,042 → 2026-12-22 3,048（+6）
 
 
 ---

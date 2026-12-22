@@ -41,6 +41,18 @@
 > L101: Math To Manim turns a math or physics question into a carefully reasoned visual explanation.
 > L236: Mythos uses the Claude CLI and a six agent charter chain. It reasons through
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HarleyCoops/Math-To-Manim.backup 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-21 37 → 2026-12-22 37（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c42b64f40944` · [字段定义](../../DATASET.md)*

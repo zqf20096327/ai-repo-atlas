@@ -1,6 +1,6 @@
 # alfaro96/scikit-lr
 
-⭐ 15 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/alfaro96/scikit-lr) · [官网](https://alfaro96.github.io/scikit-lr/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alfaro96/scikit-lr) · [官网](https://alfaro96.github.io/scikit-lr/) · 个人维护
 
 **scikit-learn 兼容的标签排序与偏标签排序机器学习库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "alfaro96/scikit-lr 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

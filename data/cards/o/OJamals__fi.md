@@ -1,6 +1,6 @@
 # OJamals/fi
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 组织维护
 
 **将现有 AI 订阅账号接入一个开源编码工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OJamals/fi 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-21"]
-    y-axis "stars" 4 --> 11
-    line [5, 10]
+    title "OJamals/fi 星数(近 3 点)"
+    x-axis ["2026-11-15", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 12
+    line [5, 10, 11]
 ```
 
-2026-11-15 5 → 2026-12-21 10（+5）
+2026-11-15 5 → 2026-12-22 11（+6）
 
 
 ---

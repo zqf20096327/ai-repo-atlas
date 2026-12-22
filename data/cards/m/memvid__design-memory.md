@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "memvid/design-memory 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 130 --> 133
-    line [132, 131, 131]
+    title "memvid/design-memory 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 130 --> 132
+    line [131, 131]
 ```
 
-2026-11-22 132 → 2026-12-21 131（-1）
+2026-11-23 131 → 2026-12-22 131（+0）
 
 
 ---

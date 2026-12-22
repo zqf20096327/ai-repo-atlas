@@ -1,6 +1,6 @@
 # boshi-xixixi/TraeSkill
 
-⭐ 292 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/boshi-xixixi/TraeSkill) · 个人维护 · 中文 README
+⭐ 291 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/boshi-xixixi/TraeSkill) · 个人维护 · 中文 README
 
 **为 Trae IDE 提供全流程标准化 AI 编码技能库**
 
@@ -46,13 +46,13 @@ TraeSkill 是面向 Trae IDE `.trae/Skills` 机制的标准化技能集合，按
 
 ```mermaid
 xychart-beta
-    title "boshi-xixixi/TraeSkill 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 283 --> 293
-    line [284, 285, 287, 286, 288, 289, 290, 291, 292, 292]
+    title "boshi-xixixi/TraeSkill 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 284 --> 293
+    line [285, 287, 286, 288, 289, 290, 291, 292, 291]
 ```
 
-2026-11-22 284 → 2026-12-21 292（+8）
+2026-11-23 285 → 2026-12-22 291（+6）
 
 
 ---

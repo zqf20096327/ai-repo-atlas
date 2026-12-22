@@ -1,6 +1,6 @@
 # FeatherHunter/dsh-mattpocock-skills-deck
 
-⭐ 483 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
+⭐ 484 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
 **DSH 插件：把 mattpocock/skills 变成 issue 任务面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FeatherHunter/dsh-mattpocock-skills-deck 星数(近 24 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 393 --> 491
-    line [401, 403, 412, 421, 420, 423, 426, 428, 434, 442, 447, 453, 456, 457, 460, 467, 468, 471, 474, 477, 482, 480, 481, 483]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 395 --> 492
+    line [403, 412, 421, 420, 423, 426, 428, 434, 442, 447, 453, 456, 457, 460, 467, 468, 471, 474, 477, 482, 480, 481, 483, 484]
 ```
 
-2026-11-22 401 → 2026-12-21 483（+82）
+2026-11-23 403 → 2026-12-22 484（+81）
 
 
 ---

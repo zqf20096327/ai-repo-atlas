@@ -1,6 +1,6 @@
 # HaseebKhalid1507/SynapsCLI
 
-⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/HaseebKhalid1507/SynapsCLI) · 个人维护
+⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/HaseebKhalid1507/SynapsCLI) · 个人维护
 
 **给开发者的终端 AI agent 运行时：并行编排与自主监督**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HaseebKhalid1507/SynapsCLI 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 58 --> 65
-    line [59, 60, 61, 62, 63, 64, 63, 63]
+    title "HaseebKhalid1507/SynapsCLI 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 59 --> 65
+    line [60, 61, 62, 63, 64, 63, 63]
 ```
 
-2026-11-22 59 → 2026-12-21 63（+4）
+2026-11-23 60 → 2026-12-22 63（+3）
 
 
 ---

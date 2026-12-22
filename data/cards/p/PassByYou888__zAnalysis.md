@@ -1,6 +1,6 @@
 # PassByYou888/zAnalysis
 
-⭐ 63 · Pascal · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PassByYou888/zAnalysis) · [官网](https://www.zpascal.net) · 个人维护 · 中文 README
+⭐ 63 · Pascal · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/PassByYou888/zAnalysis) · [官网](https://www.zpascal.net) · 个人维护 · 中文 README
 
 **纯 Pascal 科学计算库：数据分析、渲染引擎与统计学习**
 
@@ -40,6 +40,18 @@
 
 > L3: 用纯 Pascal 编写的开源科学计算库：数据分析、渲染引擎与统计学习。不依赖任何第三方 Pascal 库，Delphi 与 FPC（Lazarus）双编译器支持，跨平台、可并行计算。
 > L25: `Source/Learn/` 是统计学习与行业解决方案，共 188 个文件（143 个单元、45 个 inc）。`Z.Learn` 系列覆盖线性代数、FFT、统计分布与假设检验、插值拟合、回归、KDTree、KMeans、SVM
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PassByYou888/zAnalysis 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 62 --> 64
+    line [63, 63]
+```
+
+2026-12-21 63 → 2026-12-22 63（+0）
 
 
 ---

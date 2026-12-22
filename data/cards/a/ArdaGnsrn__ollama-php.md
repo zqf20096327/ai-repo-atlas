@@ -1,6 +1,6 @@
 # ArdaGnsrn/ollama-php
 
-⭐ 215 · PHP · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ArdaGnsrn/ollama-php) · [官网](https://packagist.org/packages/ardagnsrn/ollama-php) · 个人维护
+⭐ 216 · PHP · MIT · 推送 2026-09-14 · [GitHub](https://github.com/ArdaGnsrn/ollama-php) · [官网](https://packagist.org/packages/ardagnsrn/ollama-php) · 个人维护
 
 **Ollama 的 PHP 客户端库，供 PHP 应用调用本地 LLM 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArdaGnsrn/ollama-php 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 211 --> 216
-    line [212, 213, 214, 215, 215]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 211 --> 217
+    line [212, 213, 214, 215, 216]
 ```
 
-2026-11-22 212 → 2026-12-21 215（+3）
+2026-11-23 212 → 2026-12-22 216（+4）
 
 
 ---

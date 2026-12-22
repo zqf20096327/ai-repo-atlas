@@ -1,6 +1,6 @@
 # l531001482-max/Agent-hub
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/l531001482-max/Agent-hub) · [官网](https://agentsworkspace.dev) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地自托管的多智能体群聊与任务协作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

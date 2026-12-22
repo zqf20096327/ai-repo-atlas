@@ -1,10 +1,10 @@
 # anthropics/prompt-eng-interactive-tutorial
 
-⭐ 40,881 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/anthropics/prompt-eng-interactive-tutorial) · 组织维护
+⭐ 40,911 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/prompt-eng-interactive-tutorial) · 组织维护
 
-**面向开发者的 Claude 提示词工程交互式教程**
+**面向开发者的 Anthropic Claude 提示工程交互式教程**
 
-Anthropic 官方的提示词工程交互式课程，共 9 章（初级到高级）加附录，每章配练习与答案，按章节顺序学习。每节课末尾提供 Example Playground，可修改提示词并观察 Claude 响应变化；示例使用 Claude 3 Haiku 模型，另提供基于 Claude for Sheets 扩展的 Google Sheets 版本。内容覆盖提示词结构、消除幻觉、思维链、示例使用及法律/金融/编码等行业用例。
+Anthropic 官方出品的提示工程交互教程，含 9 章课程与配套练习及进阶附录，按章节顺序学习。每课底部提供 Example Playground 供修改提示并观察 Claude 响应变化，附答案解析；教程使用 Claude 3 Haiku 模型，也提供基于 Claude for Sheets 的 Google Sheets 版本。覆盖基础结构、角色设定、格式化输出、分步思考、示例运用、幻觉规避及行业复杂提示（聊天机器人、法律、金融、编码）。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ Anthropic 官方的提示词工程交互式课程，共 9 章（初级到高级�
 
 ## 能力要点
 
-- 9 章分级课程，每章配练习与答案
-- 每课附带 Example Playground 供实验
-- 行业用例章节含法律、金融、编码复杂提示练习
-- 附录覆盖提示链、工具使用、检索
+- 9 章课程加附录，含配套练习与答案解析
+- 每课自带 Example Playground 供实验提示效果
+- 另有 Google Sheets（Claude for Sheets）版本
+- 附录涵盖提示链接、工具使用、搜索与检索
 
 ## 适用场景
 
-- 从头学习 Claude 提示词的编写与调试
-- 为客服机器人、法律、金融等场景构建复杂提示
-- 了解常见提示失效模式及应对方法
+- 系统学习如何为 Claude 编写与调试提示词
+- 练习规避幻觉、结构化输出等常见失败模式
+- 参考法律、金融、编码等行业复杂提示案例
 
 ## 场景标签
 
@@ -43,21 +43,22 @@ Anthropic 官方的提示词工程交互式课程，共 9 章（初级到高级�
 
 ## 证据(README 行号)
 
-> L1: # Welcome to Anthropic's Prompt Engineering Interactive Tutorial
-> L19: Note: This tutorial uses our smallest, fastest, and cheapest model, Claude 3 Haiku. Anthropic has two other models,
+> L3: # Welcome to Anthropic's Prompt Engineering Interactive Tutorial
+> L7: This course is intended to provide you with a comprehensive step-by-step understanding of how to engineer optimal pr
+> L17: This course is structured to allow you many chances to practice writing and troubleshooting prompts yourself. The c
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "anthropics/prompt-eng-interactive-tutorial 星数(近 26 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 39494 --> 41007
-    line [39620, 39656, 39672, 39776, 39853, 39927, 39958, 40004, 40080, 40141, 40175, 40215, 40247, 40272, 40315, 40371, 40396, 40451, 40547, 40644, 40706, 40736, 40794, 40823, 40850, 40881]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 39531 --> 41036
+    line [39656, 39672, 39776, 39853, 39927, 39958, 40004, 40080, 40141, 40175, 40215, 40247, 40272, 40315, 40371, 40396, 40451, 40547, 40644, 40706, 40736, 40794, 40823, 40850, 40881, 40911]
 ```
 
-2026-11-22 39,620 → 2026-12-21 40,881（+1,261）
+2026-11-23 39,656 → 2026-12-22 40,911（+1,255）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `9fb028bf0092` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `998648a6878e` · [字段定义](../../DATASET.md)*

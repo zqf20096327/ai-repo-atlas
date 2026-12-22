@@ -1,6 +1,6 @@
 # blrchen/chatgpt-lite
 
-⭐ 271 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/blrchen/chatgpt-lite) · [官网](https://gptlite.vercel.app) · 个人维护 · 中文 README
+⭐ 272 · TypeScript · MIT · 推送 2026-04-19 · [GitHub](https://github.com/blrchen/chatgpt-lite) · [官网](https://gptlite.vercel.app) · 个人维护 · 中文 README
 
 **可私有部署的 ChatGPT 网页应用（Next.js）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "blrchen/chatgpt-lite 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 270 --> 272
-    line [271, 271]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 270 --> 273
+    line [271, 272]
 ```
 
-2026-11-22 271 → 2026-12-21 271（+0）
+2026-11-23 271 → 2026-12-22 272（+1）
 
 
 ---

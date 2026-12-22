@@ -1,6 +1,6 @@
 # matthewmcq/upscalemp3_v2
 
-⭐ 28 · Jupyter Notebook · MIT · 推送 2026-09-08 · [GitHub](https://github.com/matthewmcq/upscalemp3_v2) · [官网](https://huggingface.co/spaces/matthewmcq/upscalemp3_v2/tree/main) · 个人维护
+⭐ 29 · Jupyter Notebook · MIT · 推送 2026-09-08 · [GitHub](https://github.com/matthewmcq/upscalemp3_v2) · [官网](https://huggingface.co/spaces/matthewmcq/upscalemp3_v2/tree/main) · 个人维护
 
 **去除 MP3 压缩伪影的深度学习音频修复模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matthewmcq/upscalemp3_v2 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-22 26 → 2026-12-21 28（+2）
+2026-11-23 26 → 2026-12-22 29（+3）
 
 
 ---

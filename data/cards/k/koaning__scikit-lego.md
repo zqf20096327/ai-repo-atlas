@@ -1,6 +1,6 @@
 # koaning/scikit-lego
 
-⭐ 1,413 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/koaning/scikit-lego) · [官网](https://koaning.github.io/scikit-lego/) · 组织维护
+⭐ 1,412 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/koaning/scikit-lego) · [官网](https://koaning.github.io/scikit-lego/) · 组织维护
 
 **给 scikit-learn 用户提供额外的 transformers/模型/指标组件库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "koaning/scikit-lego 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "koaning/scikit-lego 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 1411 --> 1414
-    line [1412, 1413]
+    line [1412, 1413, 1412]
 ```
 
-2026-11-22 1,412 → 2026-12-21 1,413（+1）
+2026-11-23 1,412 → 2026-12-22 1,412（+0）
 
 
 ---

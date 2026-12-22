@@ -1,6 +1,6 @@
 # fastmachinelearning/hls4ml-tutorial
 
-⭐ 459 · Jupyter Notebook · 推送 2026-12-18 · [GitHub](https://github.com/fastmachinelearning/hls4ml-tutorial) · [官网](http://fastmachinelearning.org/hls4ml-tutorial/) · 组织维护
+⭐ 459 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/fastmachinelearning/hls4ml-tutorial) · [官网](http://fastmachinelearning.org/hls4ml-tutorial/) · 组织维护
 
 **hls4ml 的教程笔记本：教用户把 ML 模型部署到 FPGA**
 
@@ -44,13 +44,13 @@ hls4ml 的官方教程仓库，以 Jupyter Notebook 形式提供一系列练习�
 
 ```mermaid
 xychart-beta
-    title "fastmachinelearning/hls4ml-tutorial 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-14", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 454 --> 460
-    line [455, 456, 457, 458, 459, 459]
+    title "fastmachinelearning/hls4ml-tutorial 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-14", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 455 --> 460
+    line [456, 457, 458, 459, 459]
 ```
 
-2026-11-22 455 → 2026-12-21 459（+4）
+2026-11-23 456 → 2026-12-22 459（+3）
 
 
 ---

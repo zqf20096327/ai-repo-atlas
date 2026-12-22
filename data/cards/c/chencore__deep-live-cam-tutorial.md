@@ -1,6 +1,6 @@
 # chencore/deep-live-cam-tutorial
 
-⭐ 139 · 推送 2026-04-04 · [GitHub](https://github.com/chencore/deep-live-cam-tutorial) · 个人维护 · 中文 README
+⭐ 141 · 推送 2026-04-04 · [GitHub](https://github.com/chencore/deep-live-cam-tutorial) · 个人维护 · 中文 README
 
 **Deep-Live-Cam 实时换脸工具的中文安装使用教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chencore/deep-live-cam-tutorial 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 135 --> 140
-    line [136, 137, 136, 137, 138, 139, 139]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 135 --> 142
+    line [136, 137, 136, 137, 138, 139, 141]
 ```
 
-2026-11-22 136 → 2026-12-21 139（+3）
+2026-11-23 136 → 2026-12-22 141（+5）
 
 
 ---

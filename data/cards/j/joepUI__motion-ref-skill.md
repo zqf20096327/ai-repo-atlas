@@ -1,6 +1,6 @@
 # joepUI/motion-ref-skill
 
-⭐ 13 · MIT · 推送 2026-06-26 · [GitHub](https://github.com/joepUI/motion-ref-skill) · [官网](https://joepui.github.io/motion-ref-skill/) · 个人维护 · 中文 README
+⭐ 14 · MIT · 推送 2026-06-26 · [GitHub](https://github.com/joepUI/motion-ref-skill) · [官网](https://joepui.github.io/motion-ref-skill/) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 用的 UI 动效参考技能：描述场景即得 CSS/JS 代码**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "joepUI/motion-ref-skill 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    title "joepUI/motion-ref-skill 星数(近 4 点)"
+    x-axis ["2026-11-28", "2026-12-13", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-28 11 → 2026-12-21 13（+2）
+2026-11-28 11 → 2026-12-22 14（+3）
 
 
 ---

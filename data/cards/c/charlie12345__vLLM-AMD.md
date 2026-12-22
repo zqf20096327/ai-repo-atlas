@@ -1,6 +1,6 @@
 # charlie12345/vLLM-AMD
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/charlie12345/vLLM-AMD) · 个人维护
 
 **面向 AMD Strix/Gorgon Halo 的 vLLM 插件推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "charlie12345/vLLM-AMD 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-22"]
     y-axis "stars" 4 --> 9
     line [5, 6, 8, 8]
 ```
 
-2026-12-04 5 → 2026-12-21 8（+3）
+2026-12-04 5 → 2026-12-22 8（+3）
 
 
 ---

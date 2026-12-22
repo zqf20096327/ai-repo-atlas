@@ -1,6 +1,6 @@
 # google-deepmind/fusion_surrogates
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/google-deepmind/fusion_surrogates) · 组织维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/fusion_surrogates) · 组织维护
 
 **托卡马克聚变模拟的输运替代模型库（含权重与推理代码）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/fusion_surrogates 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-22"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-11-22 45 → 2026-12-21 47（+2）
+2026-11-23 45 → 2026-12-22 47（+2）
 
 
 ---

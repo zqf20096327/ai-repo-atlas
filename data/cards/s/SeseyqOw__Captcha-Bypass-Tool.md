@@ -39,6 +39,18 @@
 > L4: Modern, stealthy, and powerful solution for bypassing Cloudflare, reCAPTCHA, hCaptcha, Turnstile, DataDome, and more
 > L14: - **Multi-CAPTCHA Engine** — Cloudflare Turnstile • reCAPTCHA v2/v3/Enterprise • hCaptcha • GeeTest • DataDome • AW
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SeseyqOw/Captcha-Bypass-Tool 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-21 10 → 2026-12-22 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `3af06b47c544` · [字段定义](../../DATASET.md)*

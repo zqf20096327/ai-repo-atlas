@@ -1,6 +1,6 @@
 # b-data/jupyterlab-r-docker-stack
 
-⭐ 36 · Dockerfile · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/b-data/jupyterlab-r-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/r-project/docker-stack) · 组织维护
+⭐ 36 · Dockerfile · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/b-data/jupyterlab-r-docker-stack) · [官网](https://gitlab.com/b-data/jupyterlab/r-project/docker-stack) · 组织维护
 
 **面向 R 用户的 JupyterLab 多架构 Docker 镜像栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-r-docker-stack 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-22 36 → 2026-12-21 36（+0）
+2026-11-23 36 → 2026-12-22 36（+0）
 
 
 ---

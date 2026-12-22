@@ -1,6 +1,6 @@
 # fundamental-research-labs/langdag
 
-⭐ 35 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fundamental-research-labs/langdag) · [官网](https://langdag.com) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fundamental-research-labs/langdag) · [官网](https://langdag.com) · 个人维护
 
 **把 LLM 对话持久化为 DAG 的 Go 工具与 API 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fundamental-research-labs/langdag 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-22 34 → 2026-12-21 35（+1）
+2026-11-23 34 → 2026-12-22 35（+1）
 
 
 ---

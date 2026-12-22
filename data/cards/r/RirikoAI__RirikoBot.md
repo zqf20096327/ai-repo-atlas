@@ -1,6 +1,6 @@
 # RirikoAI/RirikoBot
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/RirikoAI/RirikoBot) · [官网](https://ririko.ai) · 组织维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RirikoAI/RirikoBot) · [官网](https://ririko.ai) · 组织维护
 
 **自托管的多功能 Discord 机器人，含 AI 聊天与音乐等功能**
 
@@ -46,12 +46,12 @@ Ririko 是一个用户自行托管的多功能 Discord 机器人：播放音乐�
 ```mermaid
 xychart-beta
     title "RirikoAI/RirikoBot 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-22 57 → 2026-12-21 58（+1）
+2026-11-23 57 → 2026-12-22 58（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # toolod-glitch/freefall_mac
 
-⭐ 7 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/toolod-glitch/freefall_mac) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/toolod-glitch/freefall_mac) · 组织维护
 
 **macOS 语音驱动的屏幕操作代理：说话即点击**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "toolod-glitch/freefall_mac 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-20 7 → 2026-12-21 7（+0）
+2026-12-20 7 → 2026-12-22 7（+0）
 
 
 ---

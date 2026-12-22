@@ -1,6 +1,6 @@
 # FredAntB/Spec-Driven-Development
 
-⭐ 160 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/FredAntB/Spec-Driven-Development) · 个人维护
+⭐ 161 · Python · MIT · 推送 2026-05-23 · [GitHub](https://github.com/FredAntB/Spec-Driven-Development) · 个人维护
 
 **Claude 技能：写代码前先生成需求/设计/任务规格，统一多款 AI 编码工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FredAntB/Spec-Driven-Development 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-20", "2026-12-22"]
     y-axis "stars" 159 --> 162
-    line [160, 161, 160, 160]
+    line [160, 161, 160, 161]
 ```
 
-2026-11-22 160 → 2026-12-21 160（+0）
+2026-11-23 160 → 2026-12-22 161（+1）
 
 
 ---

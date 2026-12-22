@@ -42,6 +42,18 @@ DL-Lean 以 Python 库与 CLI（atlas-dl-lean）形式运行：输入答案键�
 > L76: |Did the implementation change the math?|Numerical checks · `eq-check`, `grad-check`, `property-check`|
 > L82: `atlas-dl-lean registry` lists 18 replay checks and their ordered inputs. The panel example shows why eight success
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HongnanLin/DL-Lean 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7c61648e5c22` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # IDinsight/ask-a-question
 
-⭐ 37 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/IDinsight/ask-a-question) · [官网](https://ask-a-question.com) · 组织维护
+⭐ 37 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/IDinsight/ask-a-question) · [官网](https://ask-a-question.com) · 组织维护
 
 **面向社会部门的 FAQ 问答系统：LLM 检索并生成公民咨询回复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IDinsight/ask-a-question 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 36 --> 39
     line [38, 37, 37]
 ```
 
-2026-11-22 38 → 2026-12-21 37（-1）
+2026-11-23 38 → 2026-12-22 37（-1）
 
 
 ---

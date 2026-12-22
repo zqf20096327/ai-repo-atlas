@@ -1,6 +1,6 @@
 # fabienfrfr/tptt
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-06-07 · [GitHub](https://github.com/fabienfrfr/tptt) · 个人维护
+⭐ 67 · Python · Apache-2.0 · 推送 2026-06-07 · [GitHub](https://github.com/fabienfrfr/tptt) · 个人维护
 
 **将线性化注意力（LiZA）注入预训练 Transformer 的 PyTorch 库**
 
@@ -45,12 +45,12 @@ TPTT 是一个模块化 Python 库，把 Titans 论文中的 Memory as Gate 等�
 ```mermaid
 xychart-beta
     title "fabienfrfr/tptt 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 65 --> 67
-    line [66, 66]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 65 --> 68
+    line [66, 67]
 ```
 
-2026-11-22 66 → 2026-12-21 66（+0）
+2026-11-23 66 → 2026-12-22 67（+1）
 
 
 ---

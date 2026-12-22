@@ -1,6 +1,6 @@
 # ratneshjha/Clapboard
 
-⭐ 73 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
 **把故事文本变成分镜、静帧与 AI 视频片段的本地桌面应用**
 
@@ -41,6 +41,18 @@
 > L5: Your story -> beats -> dialogue -> stills -> MiniMax H3 clips (ComfyUI or fal.ai) -> one finished film.
 > L21: Clapboard itself is a small app that runs on your computer and opens in your browser. The writer can be Ollama (off
 > L14: - **Makes the video clips** with a MiniMax H3 workflow in ComfyUI, then joins them into one film.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ratneshjha/Clapboard 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 72 --> 78
+    line [73, 77]
+```
+
+2026-12-21 73 → 2026-12-22 77（+4）
 
 
 ---

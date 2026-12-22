@@ -44,13 +44,13 @@ kevala 是一个零依赖的 Rust 引擎，编译为 WebAssembly 并附带 WebGP
 
 ```mermaid
 xychart-beta
-    title "bvolpato/kevala 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-21"]
+    title "bvolpato/kevala 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-21 10（+1）
+2026-10-18 9 → 2026-12-22 10（+1）
 
 
 ---

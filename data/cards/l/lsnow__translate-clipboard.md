@@ -1,6 +1,6 @@
 # lsnow/translate-clipboard
 
-⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/lsnow/translate-clipboard) · 个人维护
+⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/lsnow/translate-clipboard) · 个人维护
 
 **GNOME 剪贴板内容翻译的桌面扩展，支持 Google 或 LLM**
 
@@ -42,12 +42,12 @@ GNOME Shell 桌面扩展，读取剪贴板内容并显示翻译结果；翻译�
 ```mermaid
 xychart-beta
     title "lsnow/translate-clipboard 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 23（+1）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

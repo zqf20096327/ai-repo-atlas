@@ -1,6 +1,6 @@
 # kiyeonjeon21/noetaxis
 
-⭐ 27 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
 
 **面向 agent 的本地优先数据工作区：理解数据并跨设备续接分析**
 
@@ -45,12 +45,12 @@ Rust 构建的本地优先数据工作区，解决人与 agent 不理解数据�
 ```mermaid
 xychart-beta
     title "kiyeonjeon21/noetaxis 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-16 27 → 2026-12-21 27（+0）
+2026-12-16 27 → 2026-12-22 27（+0）
 
 
 ---

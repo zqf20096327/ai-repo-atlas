@@ -1,6 +1,6 @@
 # Romzhou/hero_quant
 
-⭐ 20 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Romzhou/hero_quant) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/Romzhou/hero_quant) · 个人维护 · 中文 README
 
 **单机部署的自然语言量化投研 Agent：行情到回测报告**
 
@@ -45,12 +45,12 @@ hero-quant 是面向量化研究者的 Agent 服务：输入一句自然语言�
 ```mermaid
 xychart-beta
     title "Romzhou/hero_quant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-21"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-29", "2026-12-22"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-29 20 → 2026-12-21 20（+0）
+2026-11-29 20 → 2026-12-22 19（-1）
 
 
 ---

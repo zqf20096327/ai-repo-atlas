@@ -1,6 +1,6 @@
 # haoyiyin/basjoo
 
-⭐ 169 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haoyiyin/basjoo) · [官网](https://basjoo.de) · 个人维护 · 中文 README
+⭐ 168 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/haoyiyin/basjoo) · [官网](https://basjoo.de) · 个人维护 · 中文 README
 
 **自托管 AI 客服平台：文档+网站生成可嵌入的支持对话机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "haoyiyin/basjoo 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-22"]
     y-axis "stars" 166 --> 170
-    line [167, 168, 169, 169]
+    line [167, 168, 169, 168]
 ```
 
-2026-11-22 167 → 2026-12-21 169（+2）
+2026-11-23 167 → 2026-12-22 168（+1）
 
 
 ---

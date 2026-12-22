@@ -1,6 +1,6 @@
 # ntars/ondra
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 11 · Dart · MIT · 推送 2026-12-18 · [GitHub](https://github.com/ntars/ondra) · [官网](https://ai.ntars.cn/) · 组织维护 · 中文 README
 
 **本地运行的 AI 长期陪伴桌面应用，面向孤独人群**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L5: **让 AI 通过空谷变成你想见的任何人——逝去的亲人、见不到的人、任意虚拟角色，都能长期陪伴且数据只留本机；面向留守儿童、空巢老人等孤独人群，是孤独经济、陪伴经济与银发经济的最佳解决方案。**
 > L135: |中栏对话|在输入盒发送消息|拉起 `dsh --profile ondra` 子进程，JSON-RPC over stdio，默认路由到本机网关|
 > L226: |界面|Flutter（桌面 + Web）|Dart SDK ^3.14.0|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ntars/ondra 星数(近 2 点)"
+    x-axis ["2026-12-19", "2026-12-22"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-19 11 → 2026-12-22 11（+0）
 
 
 ---

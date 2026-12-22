@@ -1,6 +1,6 @@
 # ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF) · 个人维护
+⭐ 21 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF) · 个人维护
 
 **单目视觉-惯性里程计 MSCKF 实现，实时位姿估计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ValerioSpagnoli/Monocular-Visual-Inertial-MSCKF 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-14", "2026-12-21"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-10-18", "2026-12-14", "2026-12-22"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-10-18 19 → 2026-12-21 20（+1）
+2026-10-18 19 → 2026-12-22 21（+2）
 
 
 ---

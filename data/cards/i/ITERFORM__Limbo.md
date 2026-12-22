@@ -1,6 +1,6 @@
 # ITERFORM/Limbo
 
-⭐ 3 · Cuda · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ITERFORM/Limbo) · 组织维护
+⭐ 3 · Cuda · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ITERFORM/Limbo) · 组织维护
 
 **面向消费级硬件的 C++20/CUDA 从零实现 LLM 推理引擎**
 
@@ -47,12 +47,12 @@ Limbo 是一个独立实现的推理引擎，自行承担 GGUF 加载校验、�
 ```mermaid
 xychart-beta
     title "ITERFORM/Limbo 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-21 3（+0）
+2026-12-10 3 → 2026-12-22 3（+0）
 
 
 ---

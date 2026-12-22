@@ -1,6 +1,6 @@
 # Harvey-Will/workbuddy-tools
 
-⭐ 54 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Harvey-Will/workbuddy-tools) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Harvey-Will/workbuddy-tools) · 个人维护 · 中文 README
 
 **管理 WorkBuddy 多账号与数据迁移的本地桌面工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Harvey-Will/workbuddy-tools 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 41 --> 55
-    line [43, 42, 44, 45, 46, 47, 48, 50, 51, 54, 54]
+    title "Harvey-Will/workbuddy-tools 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 41 --> 56
+    line [42, 44, 45, 46, 47, 48, 50, 51, 54, 55]
 ```
 
-2026-11-22 43 → 2026-12-21 54（+11）
+2026-11-23 42 → 2026-12-22 55（+13）
 
 
 ---

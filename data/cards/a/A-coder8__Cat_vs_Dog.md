@@ -1,6 +1,6 @@
 # A-coder8/Cat_vs_Dog
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/A-coder8/Cat_vs_Dog) · 个人维护
+⭐ 4 · Jupyter Notebook · 推送 2026-12-16 · [GitHub](https://github.com/A-coder8/Cat_vs_Dog) · 个人维护
 
 **猫狗图像二分类的深度学习入门项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "A-coder8/Cat_vs_Dog 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-21 3（+0）
+2026-12-20 3 → 2026-12-22 4（+1）
 
 
 ---

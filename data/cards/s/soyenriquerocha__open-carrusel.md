@@ -1,6 +1,6 @@
 # soyenriquerocha/open-carrusel
 
-⭐ 549 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/open-carrusel) · 个人维护
+⭐ 550 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/open-carrusel) · 个人维护
 
 **与 Claude 对话生成 Instagram 轮播图并导出精确尺寸 PNG 的本地应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "soyenriquerocha/open-carrusel 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 544 --> 550
-    line [545, 546, 547, 549]
+    title "soyenriquerocha/open-carrusel 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 544 --> 551
+    line [545, 546, 547, 549, 550]
 ```
 
-2026-12-12 545 → 2026-12-21 549（+4）
+2026-12-12 545 → 2026-12-22 550（+5）
 
 
 ---

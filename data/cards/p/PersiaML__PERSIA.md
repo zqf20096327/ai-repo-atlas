@@ -1,6 +1,6 @@
 # PersiaML/PERSIA
 
-⭐ 411 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/PersiaML/PERSIA) · 组织维护 · 中文 README
+⭐ 412 · Rust · MIT · 推送 2026-12-08 · [GitHub](https://github.com/PersiaML/PERSIA) · 组织维护 · 中文 README
 
 **训练万亿至百万亿参数推荐模型的 PyTorch 分布式框架**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "PersiaML/PERSIA 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 410 --> 412
-    line [411, 411]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 410 --> 413
+    line [411, 412]
 ```
 
-2026-11-22 411 → 2026-12-21 411（+0）
+2026-11-23 411 → 2026-12-22 412（+1）
 
 
 ---

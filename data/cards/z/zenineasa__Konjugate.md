@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 49 · JavaScript · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 组织维护
+⭐ 50 · JavaScript · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 组织维护
 
 **工程仿真工具：把动力学系统画成图并用 C++ 引擎求解**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zenineasa/Konjugate 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-21"]
-    y-axis "stars" 38 --> 50
-    line [39, 40, 41, 47, 49, 49]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-22"]
+    y-axis "stars" 38 --> 51
+    line [39, 40, 41, 47, 49, 50]
 ```
 
-2026-11-22 39 → 2026-12-21 49（+10）
+2026-11-23 39 → 2026-12-22 50（+11）
 
 
 ---

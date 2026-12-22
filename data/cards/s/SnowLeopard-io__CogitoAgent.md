@@ -1,6 +1,6 @@
 # SnowLeopard-io/CogitoAgent
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SnowLeopard-io/CogitoAgent) · [官网](https://snowleopard-io.github.io/CogitoAgent/) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SnowLeopard-io/CogitoAgent) · [官网](https://snowleopard-io.github.io/CogitoAgent/) · 组织维护 · 中文 README
 
 **本地优先的自主 AI 智能体，替用户持续思考并操作工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SnowLeopard-io/CogitoAgent 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-22"]
     y-axis "stars" 29 --> 33
-    line [31, 30, 31, 32, 32]
+    line [31, 30, 31, 32, 31]
 ```
 
-2026-11-22 31 → 2026-12-21 32（+1）
+2026-11-23 31 → 2026-12-22 31（+0）
 
 
 ---

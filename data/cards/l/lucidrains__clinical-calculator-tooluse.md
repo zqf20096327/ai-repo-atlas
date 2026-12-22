@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/clinical-calculator-tooluse 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 315 --> 317
     line [316, 316]
 ```
 
-2026-11-22 316 → 2026-12-21 316（+0）
+2026-11-23 316 → 2026-12-22 316（+0）
 
 
 ---

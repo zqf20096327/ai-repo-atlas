@@ -1,6 +1,6 @@
 # SaschaHeyer/model-bunker
 
-⭐ 70 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
+⭐ 71 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SaschaHeyer/model-bunker) · [官网](https://saschaheyer.com/log/vault-offline-open-weight-models) · 个人维护
 
 **按硬件分档归档开源权重模型与离线工具链的备份脚本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SaschaHeyer/model-bunker 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 47 --> 72
-    line [49, 62, 64, 68, 70, 70]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 47 --> 73
+    line [49, 62, 64, 68, 70, 71]
 ```
 
-2026-12-13 49 → 2026-12-21 70（+21）
+2026-12-13 49 → 2026-12-22 71（+22）
 
 
 ---

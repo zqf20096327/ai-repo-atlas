@@ -1,6 +1,6 @@
 # pyg-team/pyg-lib
 
-⭐ 244 · C++ · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
+⭐ 244 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/pyg-team/pyg-lib) · [官网](https://pyg-lib.readthedocs.io) · 组织维护
 
 **PyG 的底层图神经网络算子库，供 PyTorch 用户构建 GNN**
 
@@ -44,12 +44,12 @@ pyg-lib 是 PyG（PyTorch Geometric）体系的底层图神经网络算子库，
 ```mermaid
 xychart-beta
     title "pyg-team/pyg-lib 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
     y-axis "stars" 242 --> 245
     line [243, 244, 244]
 ```
 
-2026-11-22 243 → 2026-12-21 244（+1）
+2026-11-23 243 → 2026-12-22 244（+1）
 
 
 ---

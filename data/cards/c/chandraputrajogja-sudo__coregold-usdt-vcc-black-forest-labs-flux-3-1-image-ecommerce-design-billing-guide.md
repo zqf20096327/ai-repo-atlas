@@ -1,6 +1,6 @@
 # chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide
 
-⭐ 42 · 推送 2026-12-15 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 50 · 推送 2026-12-15 · [GitHub](https://github.com/chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **跨境电商卖家用 USDT 虚拟卡分账付费的操作指南（借 FLUX 3.1 话题引流 CoreGold）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 0 --> 45
-    line [3, 6, 35, 42, 42]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 0 --> 54
+    line [3, 6, 35, 42, 50]
 ```
 
-2026-12-16 3 → 2026-12-21 42（+39）
+2026-12-16 3 → 2026-12-22 50（+47）
 
 
 ---

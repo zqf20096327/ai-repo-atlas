@@ -1,6 +1,6 @@
 # dtnewman/zev
 
-⭐ 723 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dtnewman/zev) · 个人维护
+⭐ 721 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dtnewman/zev) · 个人维护
 
 **CLI 工具：用自然语言查回终端命令**
 
@@ -46,12 +46,12 @@ Zev 是一个终端 CLI 工具，用户以自然语言描述想做的事，工�
 ```mermaid
 xychart-beta
     title "dtnewman/zev 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-21"]
-    y-axis "stars" 722 --> 725
-    line [724, 723, 723]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    y-axis "stars" 720 --> 725
+    line [724, 723, 721]
 ```
 
-2026-11-22 724 → 2026-12-21 723（-1）
+2026-11-23 724 → 2026-12-22 721（-3）
 
 
 ---

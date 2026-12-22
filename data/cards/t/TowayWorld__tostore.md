@@ -1,6 +1,6 @@
 # TowayWorld/tostore
 
-⭐ 77 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护 · 中文 README
+⭐ 79 · Dart · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/TowayWorld/tostore) · [官网](https://pub.dev/packages/tostore) · 组织维护 · 中文 README
 
 **面向端边云的 Dart/Flutter 多模型数据引擎，支撑 RAG 与 Agent 存储**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TowayWorld/tostore 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 79]
 ```
 
-2026-12-13 76 → 2026-12-21 77（+1）
+2026-12-13 76 → 2026-12-22 79（+3）
 
 
 ---

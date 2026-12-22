@@ -1,6 +1,6 @@
 # diginno-net/grokbot-dsh-orchestrator-vn
 
-⭐ 30 · Shell · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/diginno-net/grokbot-dsh-orchestrator-vn) · 组织维护
+⭐ 31 · Shell · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/diginno-net/grokbot-dsh-orchestrator-vn) · 组织维护
 
 **让 Grok Bot 当调度层、DeepSeek Harness 做廉价 worker 的编排方案（含技能/脚本/配置）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diginno-net/grokbot-dsh-orchestrator-vn 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 27 --> 31
-    line [29, 28, 29, 30, 30]
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 27 --> 32
+    line [29, 28, 29, 30, 31]
 ```
 
-2026-11-22 29 → 2026-12-21 30（+1）
+2026-11-23 29 → 2026-12-22 31（+2）
 
 
 ---

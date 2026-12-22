@@ -45,13 +45,13 @@ forkit-core 为 AI 模型与 Agent 提供本地优先的护照身份层：由稳
 
 ```mermaid
 xychart-beta
-    title "Forkit-Dev-Core/Forkit_Dev 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    title "Forkit-Dev-Core/Forkit_Dev 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-22 20 → 2026-12-21 21（+1）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

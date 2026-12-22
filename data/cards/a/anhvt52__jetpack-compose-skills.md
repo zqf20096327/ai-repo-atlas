@@ -1,6 +1,6 @@
 # anhvt52/jetpack-compose-skills
 
-⭐ 104 · MIT · 推送 2026-03-12 · [GitHub](https://github.com/anhvt52/jetpack-compose-skills) · 个人维护
+⭐ 105 · MIT · 推送 2026-03-12 · [GitHub](https://github.com/anhvt52/jetpack-compose-skills) · 个人维护
 
 **面向 AI agent 的 Jetpack Compose 最佳实践参考技能**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "anhvt52/jetpack-compose-skills 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 99 --> 105
-    line [101, 100, 101, 102, 103, 104]
+    title "anhvt52/jetpack-compose-skills 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 99 --> 106
+    line [101, 100, 101, 102, 103, 104, 105]
 ```
 
-2026-11-22 101 → 2026-12-21 104（+3）
+2026-11-23 101 → 2026-12-22 105（+4）
 
 
 ---

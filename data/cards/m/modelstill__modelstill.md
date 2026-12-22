@@ -1,6 +1,6 @@
 # modelstill/modelstill
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelstill/modelstill) · [官网](https://docs.modelstill.com) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/modelstill/modelstill) · [官网](https://docs.modelstill.com) · 个人维护
 
 **LLM 变更的 CI 发布门禁：用黄金数据集回归测试每次改动**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "modelstill/modelstill 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    x-axis ["2026-11-30", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 2 --> 8
+    line [3, 6, 7]
 ```
 
-2026-11-30 3 → 2026-12-21 6（+3）
+2026-11-30 3 → 2026-12-22 7（+4）
 
 
 ---

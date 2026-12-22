@@ -1,6 +1,6 @@
 # kyegomez/Aurora
 
-⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kyegomez/Aurora) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyegomez/Aurora) · 个人维护
 
 **大气基础模型 Aurora 的 PyTorch 社区开源实现**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/Aurora 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Klimentios/talemondo-studio
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Klimentios/talemondo-studio) · [官网](https://github.com/Klimentios/Klimentios/blob/main/writing/talemondo-studio.md) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Klimentios/talemondo-studio) · [官网](https://github.com/Klimentios/Klimentios/blob/main/writing/talemondo-studio.md) · 个人维护
 
 **面向创作者的本地 AI 电影制作工作台（MiniMax H3）**
 
@@ -47,12 +47,12 @@ TaleMondo Studio 是运行在 Mac 上的 AI 视频制作工作区，覆盖创意
 ```mermaid
 xychart-beta
     title "Klimentios/talemondo-studio 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-21"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-26", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-26 3 → 2026-12-21 3（+0）
+2026-11-26 3 → 2026-12-22 4（+1）
 
 
 ---

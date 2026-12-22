@@ -1,6 +1,6 @@
 # getcheap-dev/get-cheap-ai
 
-⭐ 333 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/getcheap-dev/get-cheap-ai) · [官网](https://getcheapai.dev/) · 组织维护 · 中文 README
+⭐ 657 · Astro · MIT · 推送 2026-12-21 · [GitHub](https://github.com/getcheap-dev/get-cheap-ai) · [官网](https://getcheapai.dev/) · 组织维护 · 中文 README
 
 **给 API 使用者比较各中转站实测数据与费用的排行站**
 
@@ -40,6 +40,18 @@
 > L1: # Get Cheap AI · AI 中转站测评与推荐
 > L17: 每个型号列出综合推荐的前 3 家。有实测记录的站点不足 3 家时，只列出已有结果。
 > L52: |Folkbench|中转站综合榜单、数据安全等级与模型降智监控|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getcheap-dev/get-cheap-ai 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 301 --> 689
+    line [333, 657]
+```
+
+2026-12-21 333 → 2026-12-22 657（+324）
 
 
 ---

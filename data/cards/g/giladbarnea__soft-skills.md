@@ -1,6 +1,6 @@
 # giladbarnea/soft-skills
 
-⭐ 11 · MIT · 推送 2026-12-14 · [GitHub](https://github.com/giladbarnea/soft-skills) · 个人维护
+⭐ 11 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/giladbarnea/soft-skills) · 个人维护
 
 **教 AI 编码代理如何汇报、委派与长期协作的 Markdown 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "giladbarnea/soft-skills 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-14 10 → 2026-12-21 11（+1）
+2026-12-14 10 → 2026-12-22 11（+1）
 
 
 ---

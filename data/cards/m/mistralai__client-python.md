@@ -1,6 +1,6 @@
 # mistralai/client-python
 
-⭐ 785 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mistralai/client-python) · 组织维护
+⭐ 785 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mistralai/client-python) · 组织维护
 
 **为开发者提供的 Mistral AI 平台官方 Python SDK**
 
@@ -45,13 +45,13 @@ Mistral AI 平台的官方 Python 客户端库，封装 Chat Completion、Embedd
 
 ```mermaid
 xychart-beta
-    title "mistralai/client-python 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 776 --> 786
-    line [777, 778, 781, 782, 783, 782, 783, 784, 785, 784, 785, 785]
+    title "mistralai/client-python 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 777 --> 786
+    line [778, 781, 782, 783, 782, 783, 784, 785, 784, 785, 785]
 ```
 
-2026-11-22 777 → 2026-12-21 785（+8）
+2026-11-23 778 → 2026-12-22 785（+7）
 
 
 ---

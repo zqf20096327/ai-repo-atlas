@@ -1,16 +1,16 @@
 # NVIDIA/NOCA
 
-⭐ 2,113 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
+⭐ 6,169 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
 
-**面向研究者的计算机使用 Agent 实验工具包与 CLI**
+**面向研究者的隔离环境 computer-use agent 实验工具包与 CLI**
 
-NOCA 是 NVIDIA-Labs 发布的实验性工具包，供研究者在隔离目标机上研究 AI agent 的安全计算机使用：CLI（Go）创建并管理 VM 与 agent 沙箱、路由模型请求、监控任务；Python agent 基于 Pydantic AI 构建，含 planner/executor/assessor 三种角色，通过 computer、browser、terminal 工具操作目标 VM。目标机（Multipass 或 SSH 接入的自有机器）与 agent 沙箱分离，工具审批、执行事件与结果均可检视。不捆绑模型权重，规划与执行角色可配置不同的 OpenAI 兼容端点，支持 MCP 服务器工具与无模型的 Lite 模式。
+NOCA 是面向研究计算机使用（computer use）安全性的实验工具包：CLI（Go）创建并管理目标 VM 与 OpenShell 沙箱、路由模型请求并监控任务；Python agent 在沙箱内以 planner/executor/assessor 三角色通过 computer、browser、terminal 工具执行自然语言任务。提供工具审批、动作录制、事件日志检查，支持多 OpenAI 兼容端点与 MCP 工具接入，CLI router 使模型凭据不进入沙箱。OSWorld、WebArena 等基准结果随文档给出，模型权重不捆绑，配 arXiv 论文。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,40 @@ NOCA 是 NVIDIA-Labs 发布的实验性工具包，供研究者在隔离目标�
 
 ## 能力要点
 
-- CLI 一终端管理多台 VM 与沙箱并并行运行任务
-- planner/executor/assessor 三角色可配置不同模型端点
-- 沙箱与目标机分离，凭据不经沙箱，支持工具审批与输入反馈
-- 支持 MCP 服务器接入工具与无模型的 Lite 模式
+- planner/executor/assessor 三角色架构，规划与执行可用不同端点
+- CLI 拉取并验证签名的 ghcr.io/nvidia/noca agent 容器镜像
+- 工具审批与输入请求机制，任务动作与结果可录制回放
+- 通过 HTTPS VM 服务控制目标机的屏幕、浏览器与终端
 
 ## 适用场景
 
-- 研究沙箱策略与工具审批如何约束 agent 行为
-- 对比不同模型在规划与执行角色上的表现
-- 检视 recorded actions 与中间状态分析 agent 失败案例
+- 在隔离目标机上研究沙箱策略与工具审批对 agent 行为的约束
+- 对比不同模型在规划、执行、评估角色下的任务表现
+- 检查录制的 agent 轨迹，分析失败案例
+- 运行照片调色、订票、CAD 建模等可复现示例任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `GUI 自动化` `模型评测` · 领域:Agent 开发
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: **NOCA** is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applic
-> L42: |**CLI** (Go)|Creates and manages VMs and agent sandboxes, routes model requests, and starts and monitors tasks.|CL
-> L72: - **Model configuration:** planning and execution roles can use different OpenAI-compatible endpoints. The assessor
+> L64: 1. You or your automation run CLI commands. The CLI provisions a target VM (Multipass, or your own machine over SSH
+> L66: 3. The agent in the sandbox calls the VM's services over HTTPS and asks the model endpoint you configured what to d
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/NOCA 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
-    y-axis "stars" 505 --> 2259
-    line [651, 2113]
+    title "NVIDIA/NOCA 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 100 --> 6720
+    line [651, 2113, 6169]
 ```
 
-2026-12-20 651 → 2026-12-21 2,113（+1,462）
+2026-12-20 651 → 2026-12-22 6,169（+5,518）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `1d4b971ea615` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bcc8ecab2ff2` · [字段定义](../../DATASET.md)*

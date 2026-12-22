@@ -1,6 +1,6 @@
 # Kaademos/secure-sdlc-agents
 
-⭐ 15 · JavaScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/Kaademos/secure-sdlc-agents) · [官网](https://owasp.org/www-project-application-security-verification-standard/) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kaademos/secure-sdlc-agents) · [官网](https://owasp.org/www-project-application-security-verification-standard/) · 组织维护
 
 **8 个覆盖全 SDLC 的 AI 安全 sub-agent 团队，供 Claude Code 等 IDE 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kaademos/secure-sdlc-agents 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-22 15 → 2026-12-21 15（+0）
+2026-11-23 15 → 2026-12-22 15（+0）
 
 
 ---

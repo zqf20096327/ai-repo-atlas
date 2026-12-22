@@ -1,6 +1,6 @@
 # JakeNesler/OpenProphet
 
-⭐ 121 · JavaScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/JakeNesler/OpenProphet) · 个人维护
+⭐ 121 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JakeNesler/OpenProphet) · 个人维护
 
 **自主运行的 AI 股票/期权交易代理，带实时 Web 面板**
 
@@ -44,13 +44,13 @@ OpenProphet 以心跳循环驱动 AI 代理自主交易：按市场阶段定时�
 
 ```mermaid
 xychart-beta
-    title "JakeNesler/OpenProphet 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-21"]
+    title "JakeNesler/OpenProphet 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-21", "2026-12-22"]
     y-axis "stars" 115 --> 122
-    line [117, 116, 117, 118, 120, 121]
+    line [117, 116, 117, 118, 120, 121, 121]
 ```
 
-2026-11-22 117 → 2026-12-21 121（+4）
+2026-11-23 117 → 2026-12-22 121（+4）
 
 
 ---

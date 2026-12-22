@@ -1,6 +1,6 @@
 # RamaAditya49/titen
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/RamaAditya49/titen) · [官网](https://titen.dev) · 个人维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/RamaAditya49/titen) · [官网](https://titen.dev) · 个人维护
 
 **自托管 agent 记忆库：无 API key、无 LLM，MCP/SQLite 本地运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RamaAditya49/titen 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-22 19 → 2026-12-21 20（+1）
+2026-11-23 19 → 2026-12-22 21（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # aarora79/my-ai-assets
 
-⭐ 24 · HTML · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aarora79/my-ai-assets) · 个人维护
+⭐ 24 · HTML · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aarora79/my-ai-assets) · 个人维护
 
 **面向 Claude 等 LLM 用户的提示词模板与 Agent 技能合集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aarora79/my-ai-assets 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-22 24 → 2026-12-21 24（+0）
+2026-11-23 24 → 2026-12-22 24（+0）
 
 
 ---

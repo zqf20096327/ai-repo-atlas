@@ -1,6 +1,6 @@
 # FeijiangHan/PaperForge
 
-⭐ 932 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
+⭐ 934 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
 
 **面向 LLM 用户的论文深度阅读 Prompt 与 Agent 技能集**
 
@@ -40,6 +40,18 @@
 
 > L5: **The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of A
 > L13: 安装 .agents/skills/paper-reading-zh/SKILL.md（中文）或 .agents/skills/paper-reading/SKILL.md（English），并放在对应的 Skill 目录中。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FeijiangHan/PaperForge 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 931 --> 935
+    line [932, 934]
+```
+
+2026-12-21 932 → 2026-12-22 934（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # SII-ljh/MANTA
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SII-ljh/MANTA) · 组织维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/SII-ljh/MANTA) · 组织维护 · 中文 README
 
 **MANTA 上下文压缩方法官方代码：ICLR 2027 论文实现**
 
@@ -40,6 +40,18 @@ MANTA（MAtryoshka Nesting with Tolerance-conditioned Allocation）的官方代�
 > L24: **MANTA** (**MA**tryoshka **N**esting with **T**olerance-conditioned **A**llocation) introduces *information-adapti
 > L26: - **Matryoshka Tokens** — Encode each context chunk into nested, importance-ordered Matryoshka tokens, where any pr
 > L44: ## Quick Start
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SII-ljh/MANTA 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 3 --> 11
+    line [4, 10]
+```
+
+2026-12-21 4 → 2026-12-22 10（+6）
 
 
 ---

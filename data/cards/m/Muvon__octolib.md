@@ -46,13 +46,13 @@ Octolib 是一个 Rust 库，通过 `provider:model` 字符串（如 `openai:gpt
 
 ```mermaid
 xychart-beta
-    title "Muvon/octolib 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "Muvon/octolib 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-11-22 10 → 2026-12-21 12（+2）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

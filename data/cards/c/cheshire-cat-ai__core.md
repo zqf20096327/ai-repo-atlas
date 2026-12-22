@@ -1,6 +1,6 @@
 # cheshire-cat-ai/core
 
-⭐ 3,094 · Python · GPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/cheshire-cat-ai/core) · [官网](https://cheshirecat.ai) · 组织维护
+⭐ 3,093 · Python · GPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/cheshire-cat-ai/core) · [官网](https://cheshirecat.ai) · 组织维护
 
 **教学与研究向的 AI agent 微服务框架（v2 alpha）**
 
@@ -44,12 +44,12 @@ Cheshire Cat AI（Stregatto）是一个用 Python 编写的 AI agent 微服务�
 ```mermaid
 xychart-beta
     title "cheshire-cat-ai/core 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 3093 --> 3098
-    line [3095, 3097, 3096, 3094, 3094]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 3092 --> 3098
+    line [3095, 3097, 3096, 3094, 3093]
 ```
 
-2026-11-22 3,095 → 2026-12-21 3,094（-1）
+2026-11-23 3,095 → 2026-12-22 3,093（-2）
 
 
 ---

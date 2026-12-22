@@ -1,6 +1,6 @@
 # cnighswonger/claude-code-cache-fix
 
-⭐ 450 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cnighswonger/claude-code-cache-fix) · [官网](https://github.com/cnighswonger/claude-code-cache-fix) · 个人维护
+⭐ 451 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/cnighswonger/claude-code-cache-fix) · [官网](https://github.com/cnighswonger/claude-code-cache-fix) · 个人维护
 
 **Claude Code 提示词缓存修复代理，降低配额消耗**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cnighswonger/claude-code-cache-fix 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-29", "2026-12-10", "2026-12-21"]
+    title "cnighswonger/claude-code-cache-fix 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-10", "2026-12-22"]
     y-axis "stars" 448 --> 452
-    line [451, 449, 450, 449, 450, 450]
+    line [449, 450, 449, 450, 451]
 ```
 
-2026-11-22 451 → 2026-12-21 450（-1）
+2026-11-23 449 → 2026-12-22 451（+2）
 
 
 ---

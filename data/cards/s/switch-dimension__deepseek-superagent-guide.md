@@ -1,6 +1,6 @@
 # switch-dimension/deepseek-superagent-guide
 
-⭐ 36 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/switch-dimension/deepseek-superagent-guide) · 个人维护
+⭐ 35 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/switch-dimension/deepseek-superagent-guide) · 个人维护
 
 **教 AI 编程助手搭建 DeepSeek 超级代理模式的指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "switch-dimension/deepseek-superagent-guide 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 31 --> 37
-    line [32, 33, 34, 35, 36, 36]
+    title "switch-dimension/deepseek-superagent-guide 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 32 --> 37
+    line [33, 34, 35, 36, 35]
 ```
 
-2026-11-22 32 → 2026-12-21 36（+4）
+2026-11-23 33 → 2026-12-22 35（+2）
 
 
 ---

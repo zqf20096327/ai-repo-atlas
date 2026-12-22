@@ -1,6 +1,6 @@
 # brunocampos01/forecast-of-time-series-with-stock-data
 
-⭐ 37 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/forecast-of-time-series-with-stock-data) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/brunocampos01/forecast-of-time-series-with-stock-data) · 个人维护 · 中文 README
 
 **金融市场时间序列预测技术比较研究仓库（VALE3/IBOVESPA）**
 
@@ -45,12 +45,12 @@ UFSC 2020/2 学期研究项目的公开仓库，目标是比较金融市场时�
 ```mermaid
 xychart-beta
     title "brunocampos01/forecast-of-time-series-with-stock-data 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-13", "2026-12-22"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-12-13 37 → 2026-12-21 37（+0）
+2026-12-13 37 → 2026-12-22 38（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Extraltodeus/Skimmed_CFG 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 233 --> 236
-    line [234, 235, 235]
+    title "Extraltodeus/Skimmed_CFG 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 234 --> 236
+    line [235, 235]
 ```
 
-2026-11-22 234 → 2026-12-21 235（+1）
+2026-11-23 235 → 2026-12-22 235（+0）
 
 
 ---

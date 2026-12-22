@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "catmariusantor2/awesome-nsfw-ai-generators 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    title "catmariusantor2/awesome-nsfw-ai-generators 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 1030 --> 1392
-    line [1060, 1362]
+    line [1060, 1362, 1362]
 ```
 
-2026-12-20 1,060 → 2026-12-21 1,362（+302）
+2026-12-20 1,060 → 2026-12-22 1,362（+302）
 
 
 ---

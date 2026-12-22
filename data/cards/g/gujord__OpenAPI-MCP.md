@@ -1,6 +1,6 @@
 # gujord/OpenAPI-MCP
 
-⭐ 70 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gujord/OpenAPI-MCP) · [官网](https://github.com/gujord/OpenAPI-MCP) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/gujord/OpenAPI-MCP) · [官网](https://github.com/gujord/OpenAPI-MCP) · 个人维护
 
 **把 OpenAPI 规格转成 MCP 工具的代理，供 AI agent 调用外部 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gujord/OpenAPI-MCP 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-22"]
     y-axis "stars" 68 --> 72
-    line [69, 70, 71, 70, 70]
+    line [69, 70, 71, 70, 69]
 ```
 
-2026-11-22 69 → 2026-12-21 70（+1）
+2026-11-23 69 → 2026-12-22 69（+0）
 
 
 ---

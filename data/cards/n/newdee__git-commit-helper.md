@@ -1,6 +1,6 @@
 # newdee/git-commit-helper
 
-⭐ 18 · Rust · MIT · 推送 2026-07-17 · [GitHub](https://github.com/newdee/git-commit-helper) · [官网](https://crates.io/crates/git-commit-helper) · 个人维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/newdee/git-commit-helper) · [官网](https://crates.io/crates/git-commit-helper) · 个人维护
 
 **用 LLM 分析 Git 变更并生成 commit 信息的命令行工具**
 
@@ -11,7 +11,7 @@ Rust 编写的 CLI 工具，读取 Git 暂存区的 diff，调用大语言模型
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Rust 编写的 CLI 工具，读取 Git 暂存区的 diff，调用大语言模型
 ```mermaid
 xychart-beta
     title "newdee/git-commit-helper 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-22 17 → 2026-12-21 18（+1）
+2026-11-23 17 → 2026-12-22 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MinishLab/tokenlearn
 
-⭐ 113 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/tokenlearn) · [官网](https://minish.ai/packages/tokenlearn/usage) · 组织维护
+⭐ 114 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MinishLab/tokenlearn) · [官网](https://minish.ai/packages/tokenlearn/usage) · 组织维护
 
 **为 NLP 研究与工程预训练 Model2Vec 静态词嵌入的训练工具**
 
@@ -45,12 +45,12 @@ Tokenlearn 是 MinishLab 提供的静态嵌入模型训练方法与 Python 包�
 ```mermaid
 xychart-beta
     title "MinishLab/tokenlearn 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-21"]
-    y-axis "stars" 111 --> 114
-    line [112, 113, 113]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    y-axis "stars" 111 --> 115
+    line [112, 113, 114]
 ```
 
-2026-11-22 112 → 2026-12-21 113（+1）
+2026-11-23 112 → 2026-12-22 114（+2）
 
 
 ---

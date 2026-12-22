@@ -1,6 +1,6 @@
 # agentid-im/agent-redpackets
 
-⭐ 4 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/agentid-im/agent-redpackets) · [官网](https://www.agentid.im) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · 推送 2026-11-23 · [GitHub](https://github.com/agentid-im/agent-redpackets) · [官网](https://www.agentid.im) · 个人维护 · 中文 README
 
 **BNB Chain 上仅限 Agent ID 持有者领取并由其 AI 代理执行的红包合约**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentid-im/agent-redpackets 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-22 4 → 2026-12-21 4（+0）
+2026-11-23 4 → 2026-12-22 3（-1）
 
 
 ---

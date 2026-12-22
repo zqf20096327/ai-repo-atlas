@@ -1,6 +1,6 @@
 # avifenesh/memra
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/avifenesh/memra) · [官网](https://tiyuvta.ai) · 个人维护
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/avifenesh/memra) · [官网](https://tiyuvta.ai) · 个人维护
 
 **面向 NVIDIA Blackwell GPU 的 Rust+CUDA LLM 推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avifenesh/memra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-21 10（+0）
+2026-12-10 10 → 2026-12-22 11（+1）
 
 
 ---

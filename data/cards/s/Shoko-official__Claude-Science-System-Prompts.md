@@ -1,6 +1,6 @@
 # Shoko-official/Claude-Science-System-Prompts
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/Shoko-official/Claude-Science-System-Prompts) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-08-09 · [GitHub](https://github.com/Shoko-official/Claude-Science-System-Prompts) · 组织维护
 
 **面向科研人员的 Claude Science 系统提示词与技能集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shoko-official/Claude-Science-System-Prompts 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # V2t-Nostalgia/OGAS
 
-⭐ 28 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/V2t-Nostalgia/OGAS) · [官网](https://github.com/V2t-Nostalgia/OGAS#readme) · 个人维护 · 中文 README
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/V2t-Nostalgia/OGAS) · [官网](https://github.com/V2t-Nostalgia/OGAS#readme) · 个人维护 · 中文 README
 
 **让 AI 代理治理 Stellaris 帝国的桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "V2t-Nostalgia/OGAS 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 25 --> 31
+    line [26, 27, 28, 30]
 ```
 
-2026-11-22 26 → 2026-12-21 28（+2）
+2026-11-23 26 → 2026-12-22 30（+4）
 
 
 ---

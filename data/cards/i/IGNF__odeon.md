@@ -1,6 +1,6 @@
 # IGNF/odeon
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/IGNF/odeon) · 组织维护
+⭐ 23 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/IGNF/odeon) · 组织维护
 
 **面向 GIS 遥感深度学习的任务无关框架（语义分割转型中）**
 
@@ -44,12 +44,12 @@ ODEON（Object Delineation on Earth Observations with Neural network）是法国
 ```mermaid
 xychart-beta
     title "IGNF/odeon 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-22 23 → 2026-12-21 23（+0）
+2026-11-23 23 → 2026-12-22 23（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tohnee/investagent
 
-⭐ 12 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/tohnee/investagent) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tohnee/investagent) · 个人维护 · 中文 README
 
 **面向个人投资者的多框架 AI 投研 Agent（A股/港股为主）**
 
@@ -11,7 +11,7 @@ Python 编写的开源投研 Agent，将五个开源研究框架（Serenity 产�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ Python 编写的开源投研 Agent，将五个开源研究框架（Serenity 产�
 ```mermaid
 xychart-beta
     title "tohnee/investagent 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

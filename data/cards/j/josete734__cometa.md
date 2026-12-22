@@ -1,6 +1,6 @@
 # josete734/cometa
 
-⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/josete734/cometa) · [官网](https://josete734.github.io/cometa/) · 个人维护
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/josete734/cometa) · [官网](https://josete734.github.io/cometa/) · 个人维护
 
 **开源无人机地面站：实时视频、遥测、离线地图与端侧视觉**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "josete734/cometa 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
     y-axis "stars" 10 --> 15
     line [11, 13, 14, 14]
 ```
 
-2026-12-16 11 → 2026-12-21 14（+3）
+2026-12-16 11 → 2026-12-22 14（+3）
 
 
 ---

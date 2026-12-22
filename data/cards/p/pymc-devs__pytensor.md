@@ -1,6 +1,6 @@
 # pymc-devs/pytensor
 
-⭐ 660 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
+⭐ 660 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/pymc-devs/pytensor) · [官网](https://pytensor.readthedocs.io) · 组织维护
 
 **多维数组数学表达式的定义、优化与编译求值库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pymc-devs/pytensor 星数(近 7 点)"
-    x-axis ["2026-11-21", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-21"]
+    title "pymc-devs/pytensor 星数(近 8 点)"
+    x-axis ["2026-11-22", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-22"]
     y-axis "stars" 653 --> 661
-    line [654, 655, 656, 657, 658, 659, 660]
+    line [654, 655, 656, 657, 658, 659, 660, 660]
 ```
 
-2026-11-21 654 → 2026-12-21 660（+6）
+2026-11-22 654 → 2026-12-22 660（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # AmeNetwork/aser
 
-⭐ 471 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AmeNetwork/aser) · [官网](https://ame.network/) · 组织维护 · 中文 README
+⭐ 472 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/AmeNetwork/aser) · [官网](https://ame.network/) · 组织维护 · 中文 README
 
 **轻量模块化 AI Agent 框架：几行代码组装智能体**
 
@@ -46,12 +46,12 @@ Aser 是一个模块化的 AI Agent 构建框架，通过 Agent 类以少量代�
 ```mermaid
 xychart-beta
     title "AmeNetwork/aser 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-22"]
     y-axis "stars" 469 --> 473
-    line [471, 472, 470, 471, 472, 471, 471]
+    line [471, 472, 470, 471, 472, 471, 472]
 ```
 
-2026-11-22 471 → 2026-12-21 471（+0）
+2026-11-23 471 → 2026-12-22 472（+1）
 
 
 ---

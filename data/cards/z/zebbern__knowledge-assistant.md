@@ -46,12 +46,12 @@ Next.js 实现的文件知识库聊天应用：将 .md/.txt 文件放入 content
 ```mermaid
 xychart-beta
     title "zebbern/knowledge-assistant 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-22 13 → 2026-12-21 13（+0）
+2026-11-23 13 → 2026-12-22 13（+0）
 
 
 ---

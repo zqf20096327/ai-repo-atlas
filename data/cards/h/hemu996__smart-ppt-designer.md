@@ -1,6 +1,6 @@
 # hemu996/smart-ppt-designer
 
-⭐ 33 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hemu996/smart-ppt-designer) · 个人维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/hemu996/smart-ppt-designer) · 个人维护 · 中文 README
 
 **面向参赛者：把材料转成原生可编辑 PPT 的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hemu996/smart-ppt-designer 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-17", "2026-12-21"]
-    y-axis "stars" 21 --> 34
-    line [22, 31, 32, 33, 33]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-17", "2026-12-22"]
+    y-axis "stars" 16 --> 90
+    line [22, 31, 32, 33, 84]
 ```
 
-2026-11-23 22 → 2026-12-21 33（+11）
+2026-11-23 22 → 2026-12-22 84（+62）
 
 
 ---

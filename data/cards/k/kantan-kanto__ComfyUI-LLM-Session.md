@@ -41,6 +41,18 @@
 > L35: - **ComfyUI-native nodes**: chat and model-to-model dialogue run inside ComfyUI
 > L48: ### LLM Session Chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kantan-kanto/ComfyUI-LLM-Session 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-21 39 → 2026-12-22 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `ef136fc98e76` · [字段定义](../../DATASET.md)*

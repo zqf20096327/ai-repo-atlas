@@ -1,6 +1,6 @@
 # oribi-oss/Oribi
 
-⭐ 24 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/oribi-oss/Oribi) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/oribi-oss/Oribi) · 个人维护
 
 **为 pandas DataFrame 生成 AI 可用数据画像与上下文的 Python 库**
 
@@ -46,12 +46,12 @@ Oribi 是一个开源 Python 库：对 pandas DataFrame 做本地画像，输出
 ```mermaid
 xychart-beta
     title "oribi-oss/Oribi 星数(近 5 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-22"]
     y-axis "stars" 21 --> 26
     line [22, 24, 25, 24, 24]
 ```
 
-2026-12-03 22 → 2026-12-21 24（+2）
+2026-12-03 22 → 2026-12-22 24（+2）
 
 
 ---

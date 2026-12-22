@@ -1,6 +1,6 @@
 # dashscope/dashscope-agenticx
 
-⭐ 3 · Python · 推送 2026-12-17 · [GitHub](https://github.com/dashscope/dashscope-agenticx) · [官网](https://dashscope.github.io/dashscope-agenticx/) · 组织维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dashscope/dashscope-agenticx) · [官网](https://dashscope.github.io/dashscope-agenticx/) · 组织维护 · 中文 README
 
 **面向开发者的 Python Agent 运行时：构建并运行领域专家应用**
 
@@ -11,7 +11,7 @@ AgenticX 1.0 是用于构建和运行领域专家的 Python Agent Runtime：在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ AgenticX 1.0 是用于构建和运行领域专家的 Python Agent Runtime：在�
 ```mermaid
 xychart-beta
     title "dashscope/dashscope-agenticx 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-22 3 → 2026-12-21 3（+0）
+2026-11-23 3 → 2026-12-22 3（+0）
 
 
 ---

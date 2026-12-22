@@ -1,6 +1,6 @@
 # querymt/querymt
 
-⭐ 14 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/querymt/querymt) · [官网](https://query.mt) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/querymt/querymt) · [官网](https://query.mt) · 组织维护
 
 **面向开发者的统一 LLM 接口框架与插件式 provider 架构**
 
@@ -44,12 +44,12 @@ QueryMaTe 是以 Rust 编写的 LLM 统一接口库与 agent 运行时：通过�
 ```mermaid
 xychart-beta
     title "querymt/querymt 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-22 13 → 2026-12-21 14（+1）
+2026-11-23 13 → 2026-12-22 14（+1）
 
 
 ---

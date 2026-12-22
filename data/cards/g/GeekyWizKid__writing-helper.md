@@ -1,6 +1,6 @@
 # GeekyWizKid/writing-helper
 
-⭐ 646 · TypeScript · MIT · 推送 2026-02-06 · [GitHub](https://github.com/GeekyWizKid/writing-helper) · [官网](https://writing.chixitown.com/) · 个人维护 · 中文 README
+⭐ 645 · TypeScript · MIT · 推送 2026-02-06 · [GitHub](https://github.com/GeekyWizKid/writing-helper) · [官网](https://writing.chixitown.com/) · 个人维护 · 中文 README
 
 **基于 Next.js 的 AI 写作助手与 AI 文本风格优化器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GeekyWizKid/writing-helper 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22"]
     y-axis "stars" 644 --> 649
-    line [646, 645, 646, 647, 648, 647, 646, 646]
+    line [646, 645, 646, 647, 648, 647, 646, 645]
 ```
 
-2026-11-22 646 → 2026-12-21 646（+0）
+2026-11-23 646 → 2026-12-22 645（-1）
 
 
 ---

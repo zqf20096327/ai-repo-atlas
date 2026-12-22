@@ -1,6 +1,6 @@
 # 0xnici/lean-agent
 
-⭐ 3 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/0xnici/lean-agent) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/0xnici/lean-agent) · 个人维护
 
 **跨平台 AI agent 架构起步套件：控制上下文膨胀与 token 开销**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xnici/lean-agent 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

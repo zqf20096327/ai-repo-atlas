@@ -1,6 +1,6 @@
 # bowen-upenn/PersonaMem-v2
 
-⭐ 58 · Python · 推送 2026-09-06 · [GitHub](https://github.com/bowen-upenn/PersonaMem-v2) · [官网](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2) · 组织维护
+⭐ 59 · Python · 推送 2026-09-06 · [GitHub](https://github.com/bowen-upenn/PersonaMem-v2) · [官网](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2) · 组织维护
 
 **LLM 个性化基准：1000 用户画像、2 万+偏好、300+场景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bowen-upenn/PersonaMem-v2 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-12", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 52 --> 59
-    line [53, 54, 55, 56, 57, 58, 58]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-12", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 52 --> 60
+    line [53, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-22 53 → 2026-12-21 58（+5）
+2026-11-23 53 → 2026-12-22 59（+6）
 
 
 ---

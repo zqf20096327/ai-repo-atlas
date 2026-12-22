@@ -1,6 +1,6 @@
 # Sayed-Husain/AI-and-Deep-Learning-Bootcamp
 
-⭐ 10 · Jupyter Notebook · 推送 2025-12-25 · [GitHub](https://github.com/Sayed-Husain/AI-and-Deep-Learning-Bootcamp) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 与深度学习入门训练营：Python+TensorFlow 笔记本课程**
 

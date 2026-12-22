@@ -1,6 +1,6 @@
 # pileax-ai/pileax
 
-⭐ 40 · Vue · MIT · 推送 2026-12-15 · [GitHub](https://github.com/pileax-ai/pileax) · [官网](https://www.pileax.ai) · 组织维护 · 中文 README
+⭐ 40 · Vue · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pileax-ai/pileax) · [官网](https://www.pileax.ai) · 组织维护 · 中文 README
 
 **本地优先的 AI 知识库：整合 AI 聊天、笔记与电子书阅读管理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pileax-ai/pileax 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-22 40 → 2026-12-21 40（+0）
+2026-11-23 40 → 2026-12-22 40（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # arielshakaramiro/trending-ai-repos
 
-⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/arielshakaramiro/trending-ai-repos) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/arielshakaramiro/trending-ai-repos) · 个人维护
 
 **每日追踪 GitHub AI 仓库趋势并生成周度分析报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arielshakaramiro/trending-ai-repos 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-02", "2026-12-03", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-15", "2026-12-22"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-22 19 → 2026-12-21 22（+3）
+2026-11-23 19 → 2026-12-22 22（+3）
 
 
 ---

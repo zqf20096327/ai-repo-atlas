@@ -1,6 +1,6 @@
 # vllm-project/zero-mismatch-rl
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
 
 **让 vLLM rollout 与训练器 token 概率位级一致的技能与配方库**
 
@@ -46,12 +46,12 @@ vllm-project 下的仓库，包含三部分：可被 agent 执行的 skill 工�
 ```mermaid
 xychart-beta
     title "vllm-project/zero-mismatch-rl 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 60 --> 66
-    line [61, 63, 64, 65, 65]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 60 --> 70
+    line [61, 63, 64, 65, 69]
 ```
 
-2026-12-16 61 → 2026-12-21 65（+4）
+2026-12-16 61 → 2026-12-22 69（+8）
 
 
 ---

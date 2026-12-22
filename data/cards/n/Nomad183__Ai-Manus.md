@@ -1,6 +1,6 @@
 # Nomad183/Ai-Manus
 
-⭐ 11 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Nomad183/Ai-Manus) · 个人维护
+⭐ 45 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Nomad183/Ai-Manus) · 个人维护
 
 **沙盒中自主执行代码与浏览器的通用个人 AI Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nomad183/Ai-Manus 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-17", "2026-12-22"]
+    y-axis "stars" 8 --> 48
+    line [11, 45]
 ```
 
-2026-12-17 11 → 2026-12-21 11（+0）
+2026-12-17 11 → 2026-12-22 45（+34）
 
 
 ---

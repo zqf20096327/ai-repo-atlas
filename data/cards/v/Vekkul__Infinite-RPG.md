@@ -1,6 +1,6 @@
 # Vekkul/Infinite-RPG
 
-⭐ 14 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/Vekkul/Infinite-RPG) · [官网](https://ai.studio/apps/69cade97-8fd3-4bb2-94eb-dd011e82cb49) · 个人维护
+⭐ 15 · TypeScript · 推送 2026-04-11 · [GitHub](https://github.com/Vekkul/Infinite-RPG) · [官网](https://ai.studio/apps/69cade97-8fd3-4bb2-94eb-dd011e82cb49) · 个人维护
 
 **基于 Gemini 程序化生成的无限文字 RPG，浏览器中游玩**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vekkul/Infinite-RPG 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-03", "2026-12-21"]
+    title "sparklingcoffee777/ComfyUI-Anima-2.9B-loraPatch 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-21", "2026-12-22"]
     y-axis "stars" 55 --> 58
-    line [56, 57, 56, 57]
+    line [56, 57, 56, 57, 57]
 ```
 
-2026-11-22 56 → 2026-12-21 57（+1）
+2026-11-23 56 → 2026-12-22 57（+1）
 
 
 ---

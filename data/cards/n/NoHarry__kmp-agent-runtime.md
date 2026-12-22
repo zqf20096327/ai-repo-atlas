@@ -1,6 +1,6 @@
 # NoHarry/kmp-agent-runtime
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-20 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护
+⭐ 17 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NoHarry/kmp-agent-runtime) · 个人维护
 
 **面向 Android 与 JVM 的可嵌入 agent 运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NoHarry/kmp-agent-runtime 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-20", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-20 17 → 2026-12-21 17（+0）
+2026-12-20 17 → 2026-12-22 17（+0）
 
 
 ---

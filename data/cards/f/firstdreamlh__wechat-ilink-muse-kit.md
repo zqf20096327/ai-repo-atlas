@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "firstdreamlh/wechat-ilink-muse-kit 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21"]
+    title "firstdreamlh/wechat-ilink-muse-kit 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
     y-axis "stars" 5 --> 11
-    line [6, 9, 10]
+    line [6, 9, 10, 10]
 ```
 
-2026-12-18 6 → 2026-12-21 10（+4）
+2026-12-18 6 → 2026-12-22 10（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # sethupavan12/Markdownify
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sethupavan12/Markdownify) · [官网](https://clickpy.clickhouse.com/dashboard/llm-markdownify) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sethupavan12/Markdownify) · [官网](https://clickpy.clickhouse.com/dashboard/llm-markdownify) · 个人维护
 
 **用视觉 LLM 把 PDF/扫描件/图片转成 Markdown 的工具库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sethupavan12/Markdownify 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

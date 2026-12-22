@@ -1,6 +1,6 @@
 # vericle/intellyweave
 
-⭐ 80 · Python · BSD-3-Clause · 推送 2026-09-02 · [GitHub](https://github.com/vericle/intellyweave) · 组织维护
+⭐ 81 · Python · BSD-3-Clause · 推送 2026-09-02 · [GitHub](https://github.com/vericle/intellyweave) · 组织维护
 
 **面向情报分析员的 OSINT 分析平台：实体抽取、地图与档案调查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vericle/intellyweave 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-09", "2026-12-21"]
-    y-axis "stars" 78 --> 81
-    line [79, 80, 79, 80, 80]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-09", "2026-12-22"]
+    y-axis "stars" 78 --> 82
+    line [79, 80, 79, 80, 81]
 ```
 
-2026-11-22 79 → 2026-12-21 80（+1）
+2026-11-23 79 → 2026-12-22 81（+2）
 
 
 ---

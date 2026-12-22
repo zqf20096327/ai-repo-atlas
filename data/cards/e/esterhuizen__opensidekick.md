@@ -1,6 +1,6 @@
 # esterhuizen/opensidekick
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
+⭐ 21 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/esterhuizen/opensidekick) · 个人维护
 
 **自带模型的 Chrome 侧边栏 AI 浏览器代理扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "esterhuizen/opensidekick 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-22"]
     y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    line [19, 20, 21, 22, 21]
 ```
 
-2026-11-22 19 → 2026-12-21 22（+3）
+2026-11-23 19 → 2026-12-22 21（+2）
 
 
 ---

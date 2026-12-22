@@ -1,6 +1,6 @@
 # wahhheee/aint
 
-⭐ 30 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wahhheee/aint) · 个人维护 · 中文 README
+⭐ 31 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wahhheee/aint) · 个人维护 · 中文 README
 
 **本地运行的 AI 互动小说与角色扮演应用**
 
@@ -44,13 +44,13 @@ AINT 是一款在 Windows 和 Android 本机运行的 AI 互动小说与角色�
 
 ```mermaid
 xychart-beta
-    title "wahhheee/aint 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 24 --> 31
-    line [25, 26, 27, 28, 29, 30]
+    title "wahhheee/aint 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 24 --> 32
+    line [25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-22 25 → 2026-12-21 30（+5）
+2026-11-23 25 → 2026-12-22 31（+6）
 
 
 ---

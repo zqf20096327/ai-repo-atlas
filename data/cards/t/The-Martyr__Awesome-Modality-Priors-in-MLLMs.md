@@ -1,6 +1,6 @@
 # The-Martyr/Awesome-Modality-Priors-in-MLLMs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 30 · 推送 2026-12-21 · [GitHub](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · [官网](https://github.com/The-Martyr/Awesome-Modality-Priors-in-MLLMs) · 个人维护
 
 **MLLM 模态先验研究论文清单：收录缓解、评测与相关工作**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Martyr/Awesome-Modality-Priors-in-MLLMs 星数(近 2 点)"
-    x-axis ["2026-11-06", "2026-12-06"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    title "The-Martyr/Awesome-Modality-Priors-in-MLLMs 星数(近 3 点)"
+    x-axis ["2026-11-08", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 29 --> 32
+    line [31, 30, 30]
 ```
 
-2026-11-06 31 → 2026-12-06 31（+0）
+2026-11-08 31 → 2026-12-22 30（-1）
 
 
 ---

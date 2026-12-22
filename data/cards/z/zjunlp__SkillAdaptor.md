@@ -1,6 +1,6 @@
 # zjunlp/SkillAdaptor
 
-⭐ 22 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/zjunlp/SkillAdaptor) · 组织维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/zjunlp/SkillAdaptor) · 组织维护 · 中文 README
 
 **从失败轨迹自动演化 LLM Agent 技能文件的 Python CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/SkillAdaptor 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-22 21 → 2026-12-21 22（+1）
+2026-11-23 21 → 2026-12-22 23（+2）
 
 
 ---

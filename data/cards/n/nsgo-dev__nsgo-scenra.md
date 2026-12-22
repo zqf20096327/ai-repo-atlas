@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-scenra
 
-⭐ 39 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nsgo-dev/nsgo-scenra) · [官网](https://nsgo.dev/scenra/) · 组织维护 · 中文 README
+⭐ 42 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nsgo-dev/nsgo-scenra) · [官网](https://nsgo.dev/scenra/) · 组织维护 · 中文 README
 
 **对话式设计应用界面与流程图的桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nsgo-dev/nsgo-scenra 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 34 --> 40
-    line [35, 37, 38, 39, 39]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 34 --> 43
+    line [35, 37, 38, 39, 42]
 ```
 
-2026-12-10 35 → 2026-12-21 39（+4）
+2026-12-10 35 → 2026-12-22 42（+7）
 
 
 ---

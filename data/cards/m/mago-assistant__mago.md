@@ -1,6 +1,6 @@
 # mago-assistant/mago
 
-⭐ 31 · PHP · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
+⭐ 31 · PHP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mago-assistant/mago) · [官网](https://askmago.com) · 组织维护
 
 **给 Magento 商家的免费 AI 后台助手：问答与执行管理操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mago-assistant/mago 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-22"]
     y-axis "stars" 22 --> 32
     line [23, 24, 25, 26, 27, 28, 31, 31]
 ```
 
-2026-11-22 23 → 2026-12-21 31（+8）
+2026-11-23 23 → 2026-12-22 31（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # excalimate/excalimate
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/excalimate/excalimate) · [官网](https://excalimate.com) · 个人维护
+⭐ 122 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/excalimate/excalimate) · [官网](https://excalimate.com) · 个人维护
 
 **把 Excalidraw 手绘图变成关键帧动画，并带 AI 驱动创建的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "excalimate/excalimate 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 107 --> 121
-    line [108, 110, 111, 112, 113, 114, 115, 118, 119, 120, 120]
+    title "excalimate/excalimate 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 109 --> 123
+    line [110, 111, 112, 113, 114, 115, 118, 119, 120, 122]
 ```
 
-2026-11-22 108 → 2026-12-21 120（+12）
+2026-11-23 110 → 2026-12-22 122（+12）
 
 
 ---

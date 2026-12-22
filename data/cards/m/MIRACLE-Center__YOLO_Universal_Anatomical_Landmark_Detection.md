@@ -44,13 +44,13 @@ MICCAI 2021 论文 You Only Learn Once 的官方 PyTorch 实现：在混合数�
 
 ```mermaid
 xychart-beta
-    title "MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    title "MIRACLE-Center/YOLO_Universal_Anatomical_Landmark_Detection 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 98 --> 101
+    line [99, 100, 100]
 ```
 
-2026-11-22 98 → 2026-12-21 100（+2）
+2026-11-23 99 → 2026-12-22 100（+1）
 
 
 ---

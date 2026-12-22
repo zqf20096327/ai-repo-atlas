@@ -1,6 +1,6 @@
 # laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide
 
-⭐ 24 · 推送 2026-12-17 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 34 · 推送 2026-12-17 · [GitHub](https://github.com/laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **写给小白的 CoreGold 虚拟卡注册充值开卡教程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "laloli2145-star/coregold-usdt-vcc-2026-ai-beginners-all-in-one-virtual-card-starter-guide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 15 --> 25
-    line [16, 24, 24]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 15 --> 35
+    line [16, 24, 34]
 ```
 
-2026-12-18 16 → 2026-12-21 24（+8）
+2026-12-18 16 → 2026-12-22 34（+18）
 
 
 ---

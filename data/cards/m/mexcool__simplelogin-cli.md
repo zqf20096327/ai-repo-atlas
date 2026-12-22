@@ -1,6 +1,6 @@
 # mexcool/simplelogin-cli
 
-⭐ 10 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/mexcool/simplelogin-cli) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mexcool/simplelogin-cli) · 个人维护
 
 **SimpleLogin 邮件别名的终端管理 CLI，供人类与 agent 使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mexcool/simplelogin-cli 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 10（+0）
 
 
 ---

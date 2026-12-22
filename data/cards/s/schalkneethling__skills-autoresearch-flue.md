@@ -1,6 +1,6 @@
 # schalkneethling/skills-autoresearch-flue
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/schalkneethling/skills-autoresearch-flue) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/schalkneethling/skills-autoresearch-flue) · 个人维护
 
 **基于 Flue 的 agent 技能自动研究评测框架（alpha）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "schalkneethling/skills-autoresearch-flue 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-22 17 → 2026-12-21 17（+0）
+2026-11-23 17 → 2026-12-22 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # arjun988/Kev
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/arjun988/Kev) · [官网](https://kev-notjev.vercel.app/) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/arjun988/Kev) · [官网](https://kev-notjev.vercel.app/) · 个人维护
 
 **自托管的 System One 决策引擎：把 LLM 变成带校准概率的类型化判定 API**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arjun988/Kev 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 21 --> 28
-    line [22, 23, 24, 25, 26, 27]
+    title "arjun988/Kev 星数(近 7 点)"
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 21 --> 29
+    line [22, 23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-22 22 → 2026-12-21 27（+5）
+2026-11-23 22 → 2026-12-22 28（+6）
 
 
 ---

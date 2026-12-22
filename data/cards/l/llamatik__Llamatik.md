@@ -1,6 +1,6 @@
 # llamatik/Llamatik
 
-⭐ 252 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/llamatik/Llamatik) · [官网](https://www.llamatik.com) · 组织维护
+⭐ 256 · Kotlin · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/llamatik/Llamatik) · [官网](https://www.llamatik.com) · 组织维护
 
 **Kotlin 多平台端侧 AI SDK：LLM/语音/图像/Agent 一套 API**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "llamatik/Llamatik 星数(近 11 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 224 --> 254
-    line [226, 227, 228, 229, 234, 237, 243, 249, 251, 252, 252]
+    title "llamatik/Llamatik 星数(近 10 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 225 --> 258
+    line [227, 228, 229, 234, 237, 243, 249, 251, 252, 256]
 ```
 
-2026-11-22 226 → 2026-12-21 252（+26）
+2026-11-23 227 → 2026-12-22 256（+29）
 
 
 ---

@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/cymbal-air-toolbox-demo
 
-⭐ 350 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) · [官网](https://github.com/googleapis/genai-toolbox/) · 组织维护
+⭐ 351 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/GoogleCloudPlatform/cymbal-air-toolbox-demo) · [官网](https://github.com/googleapis/genai-toolbox/) · 组织维护
 
 **面向开发者的 Agentic+RAG+MCP Toolbox 数据库客服演示项目**
 
@@ -46,12 +46,12 @@ GoogleCloudPlatform 提供的演示项目（声明非官方支持产品）：构
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/cymbal-air-toolbox-demo 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-18", "2026-12-22"]
     y-axis "stars" 349 --> 352
-    line [350, 351, 350, 350]
+    line [350, 351, 350, 351]
 ```
 
-2026-11-22 350 → 2026-12-21 350（+0）
+2026-11-23 350 → 2026-12-22 351（+1）
 
 
 ---

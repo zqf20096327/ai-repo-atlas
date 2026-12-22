@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ludengz/awesome-epub-translator-skill 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-12", "2026-12-21"]
+    title "ludengz/awesome-epub-translator-skill 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-12", "2026-12-21", "2026-12-22"]
     y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15]
+    line [12, 13, 14, 15, 15]
 ```
 
-2026-11-22 12 → 2026-12-21 15（+3）
+2026-11-23 12 → 2026-12-22 15（+3）
 
 
 ---

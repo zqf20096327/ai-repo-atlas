@@ -1,6 +1,6 @@
 # kerlos/pordee
 
-⭐ 331 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/kerlos/pordee) · 个人维护
+⭐ 332 · JavaScript · MIT · 推送 2026-07-09 · [GitHub](https://github.com/kerlos/pordee) · 个人维护
 
 **让 Claude Code 用泰语简短回答以减少 output token 的插件**
 
@@ -46,12 +46,12 @@ pordee（พอดี）是 Claude Code 插件，通过 hooks 机制让 agent �
 ```mermaid
 xychart-beta
     title "kerlos/pordee 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 330 --> 333
-    line [332, 331, 331]
+    line [332, 331, 332]
 ```
 
-2026-11-22 332 → 2026-12-21 331（-1）
+2026-11-23 332 → 2026-12-22 332（+0）
 
 
 ---

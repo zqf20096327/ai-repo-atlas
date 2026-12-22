@@ -1,6 +1,6 @@
 # Andrea010725/tokendiet
 
-⭐ 49 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Andrea010725/tokendiet) · [官网](https://andrea010725.github.io/tokendiet/) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Andrea010725/tokendiet) · [官网](https://andrea010725.github.io/tokendiet/) · 个人维护
 
 **为 Python/ML 编码代理提供上下文蒸馏与数值验证门禁的 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andrea010725/tokendiet 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 8 --> 52
-    line [11, 12, 20, 30, 34, 49]
+    title "Andrea010725/tokendiet 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 7 --> 58
+    line [11, 12, 20, 30, 34, 49, 54]
 ```
 
-2026-12-16 11 → 2026-12-21 49（+38）
+2026-12-16 11 → 2026-12-22 54（+43）
 
 
 ---

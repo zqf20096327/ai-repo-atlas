@@ -1,6 +1,6 @@
 # istitov/stuff
 
-⭐ 50 · Shell · GPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
+⭐ 51 · Shell · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/istitov/stuff) · [官网](https://istitov.github.io/stuff/) · 个人维护
 
 **面向 Gentoo 用户的 ebuild 覆盖层：打包本地 AI、科学计算等软件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "istitov/stuff 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 48 --> 52
+    line [49, 50, 51]
 ```
 
-2026-11-22 49 → 2026-12-21 50（+1）
+2026-11-23 49 → 2026-12-22 51（+2）
 
 
 ---

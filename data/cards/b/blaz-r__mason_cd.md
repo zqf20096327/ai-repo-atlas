@@ -1,6 +1,6 @@
 # blaz-r/mason_cd
 
-⭐ 25 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/blaz-r/mason_cd) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/blaz-r/mason_cd) · 组织维护
 
 **无需标注变化掩膜的无监督遥感变化检测方法（IEEE TGRS 2026）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "blaz-r/mason_cd 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-21"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-22 24 → 2026-12-21 25（+1）
+2026-11-23 24 → 2026-12-22 26（+2）
 
 
 ---

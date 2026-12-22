@@ -1,6 +1,6 @@
 # fadhiilahahmadzikri/mortemtrimmer
 
-⭐ 18 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/fadhiilahahmadzikri/mortemtrimmer) · [官网](https://mortemtrimmer.pages.dev) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/fadhiilahahmadzikri/mortemtrimmer) · [官网](https://mortemtrimmer.pages.dev) · 个人维护
 
 **Windows 离线工具：一键移除视频/音频静默段并降噪**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fadhiilahahmadzikri/mortemtrimmer 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-15", "2026-12-21"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-15", "2026-12-22"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-22 16 → 2026-12-21 18（+2）
+2026-11-23 16 → 2026-12-22 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # davegoldblatt/total-recall
 
-⭐ 202 · Shell · 推送 2026-02-12 · [GitHub](https://github.com/davegoldblatt/total-recall) · 个人维护
+⭐ 202 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davegoldblatt/total-recall) · 个人维护
 
 **给 Claude Code 的持久记忆插件：分层存储与写入门控**
 
@@ -11,7 +11,7 @@ Claude Code 的记忆插件，解决会话间遗忘问题。采用四层存储�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ Claude Code 的记忆插件，解决会话间遗忘问题。采用四层存储�
 ```mermaid
 xychart-beta
     title "davegoldblatt/total-recall 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 201 --> 204
     line [203, 202, 202]
 ```
 
-2026-11-22 203 → 2026-12-21 202（-1）
+2026-11-23 203 → 2026-12-22 202（-1）
 
 
 ---

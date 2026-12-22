@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 31 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 46 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **Windows 桌面灵动岛小组件：监控 Antigravity 额度、AirPods 电量与多源歌词**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Miruku-H/Shima 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 4 --> 33
-    line [6, 7, 9, 12, 13, 31]
+    title "Miruku-H/Shima 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 50
+    line [6, 7, 9, 12, 13, 31, 46]
 ```
 
-2026-12-09 6 → 2026-12-21 31（+25）
+2026-12-09 6 → 2026-12-22 46（+40）
 
 
 ---

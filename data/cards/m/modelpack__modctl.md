@@ -1,6 +1,6 @@
 # modelpack/modctl
 
-⭐ 87 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/modelpack/modctl) · [官网](https://modelpack.github.io/modctl/) · 组织维护 · 中文 README
+⭐ 87 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/modelpack/modctl) · [官网](https://modelpack.github.io/modctl/) · 组织维护 · 中文 README
 
 **管理 OCI 模型制品的命令行工具（build/pull/push）**
 
@@ -44,12 +44,12 @@ ModelPack 维护的 CLI 工具 modctl，将按 Model Spec 打包的 AI 模型转
 ```mermaid
 xychart-beta
     title "modelpack/modctl 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-15", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-15", "2026-12-22"]
     y-axis "stars" 84 --> 88
     line [85, 86, 87, 87]
 ```
 
-2026-11-22 85 → 2026-12-21 87（+2）
+2026-11-23 85 → 2026-12-22 87（+2）
 
 
 ---

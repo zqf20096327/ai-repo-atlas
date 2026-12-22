@@ -1,6 +1,6 @@
 # frandika06/docs-ai
 
-⭐ 229 · Shell · MIT · 推送 2026-12-20 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护 · 中文 README
+⭐ 235 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护 · 中文 README
 
 **给 AI 编码代理的可即插即用 AGENTS.md 规则集**
 
@@ -41,6 +41,18 @@ docs-ai 是一套以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules
 > L3: Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Oh My Pi (omp), Windsurf, Cline, Roo Co
 > L20: `docs-ai` is a drop-in rulebook that makes AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot, OpenC
 > L30: - **Plan before code, QA before done** — every feature gets a written spec with acceptance criteria before coding; 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frandika06/docs-ai 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 228 --> 236
+    line [229, 235]
+```
+
+2026-12-21 229 → 2026-12-22 235（+6）
 
 
 ---

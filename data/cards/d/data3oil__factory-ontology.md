@@ -1,6 +1,6 @@
 # data3oil/factory-ontology
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
 
 **中小企业把台账/MES/ERP 数据变成可自然语言问答的知识图谱**
 
@@ -47,12 +47,12 @@ CSV 台账驱动的确定性数据问答框架：将结构化数据建模为知�
 ```mermaid
 xychart-beta
     title "data3oil/factory-ontology 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-22"]
     y-axis "stars" 21 --> 27
-    line [22, 23, 24, 25, 26, 26]
+    line [22, 23, 24, 25, 26, 25]
 ```
 
-2026-11-22 22 → 2026-12-21 26（+4）
+2026-11-23 22 → 2026-12-22 25（+3）
 
 
 ---

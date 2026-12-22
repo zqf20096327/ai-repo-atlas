@@ -1,6 +1,6 @@
 # SwampertR/hanyue-insight
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/SwampertR/hanyue-insight) · [官网](https://hanyue.icu/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SwampertR/hanyue-insight) · [官网](https://hanyue.icu/) · 个人维护 · 中文 README
 
 **面向金融企业的 ChatBI 问数、数据治理与 RAG 知识图谱平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SwampertR/hanyue-insight 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-21"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-22"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-12-03 9 → 2026-12-21 11（+2）
+2026-12-03 9 → 2026-12-22 11（+2）
 
 
 ---

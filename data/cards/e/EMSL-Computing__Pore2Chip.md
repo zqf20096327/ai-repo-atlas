@@ -1,6 +1,6 @@
 # EMSL-Computing/Pore2Chip
 
-⭐ 14 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/EMSL-Computing/Pore2Chip) · [官网](https://www.emsl.pnnl.gov/science/instruments-resources/terraforms-pore2chip) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/EMSL-Computing/Pore2Chip) · [官网](https://www.emsl.pnnl.gov/science/instruments-resources/terraforms-pore2chip) · 组织维护
 
 **土壤 XCT 图像分析并生成微流控芯片设计的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EMSL-Computing/Pore2Chip 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-22 14 → 2026-12-21 14（+0）
+2026-11-23 14 → 2026-12-22 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Z4YT0N/OpenGrokBot
 
-⭐ 38 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Z4YT0N/OpenGrokBot) · [官网](https://z4yt0n.github.io/OpenGrokBot/) · 个人维护 · 中文 README
+⭐ 39 · TypeScript · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Z4YT0N/OpenGrokBot) · [官网](https://z4yt0n.github.io/OpenGrokBot/) · 个人维护 · 中文 README
 
 **开源 Grok Bot 替代：本地群聊里运行一队可协作的 AI 员工**
 
@@ -44,13 +44,13 @@ Electron/浏览器的多 Agent 群聊应用：内置经理、全栈、DevOps、�
 
 ```mermaid
 xychart-beta
-    title "Z4YT0N/OpenGrokBot 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 24 --> 39
-    line [25, 28, 29, 30, 33, 34, 35, 37, 38, 38]
+    title "Z4YT0N/OpenGrokBot 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 27 --> 40
+    line [28, 29, 30, 33, 34, 35, 37, 38, 39]
 ```
 
-2026-11-22 25 → 2026-12-21 38（+13）
+2026-11-23 28 → 2026-12-22 39（+11）
 
 
 ---

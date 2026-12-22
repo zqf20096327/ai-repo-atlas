@@ -1,6 +1,6 @@
 # cameleonnbss/Portable-USB-AI-Studio
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cameleonnbss/Portable-USB-AI-Studio) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cameleonnbss/Portable-USB-AI-Studio) · 个人维护
 
 **从 U 盘运行的完全离线本地 AI 工作室（文生图/聊天/语音）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cameleonnbss/Portable-USB-AI-Studio 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 9 --> 18
-    line [10, 11, 12, 13, 14, 16, 17]
+    title "cameleonnbss/Portable-USB-AI-Studio 星数(近 8 点)"
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9 --> 19
+    line [10, 11, 12, 13, 14, 16, 17, 18]
 ```
 
-2026-12-12 10 → 2026-12-21 17（+7）
+2026-12-12 10 → 2026-12-22 18（+8）
 
 
 ---

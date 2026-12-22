@@ -41,6 +41,18 @@
 > L22: Cada sección agrupa los materiales por temática, y dentro encontrarás PDFs descargables organizados por carpetas.
 > L166: ## 🗺️ Rutas de Estudio Estructuradas
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jotis86/CerebroyCodigo 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 35 --> 37
+    line [36, 36]
+```
+
+2026-12-21 36 → 2026-12-22 36（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3b2743bc1398` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ariannamethod/postgpt
 
-⭐ 26 · C · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/ariannamethod/postgpt) · [官网](http://x.com/@olegataeff) · 个人维护
+⭐ 27 · C · GPL-3.0 · 推送 2026-10-04 · [GitHub](https://github.com/ariannamethod/postgpt) · [官网](http://x.com/@olegataeff) · 个人维护
 
 **无需训练的 BPE transformer：从共现统计构造"元权重"生成文本**
 
@@ -46,12 +46,12 @@ Python/C 双实现的约 140K 参数小型 transformer（2 层、4 头，含 Con
 ```mermaid
 xychart-beta
     title "ariannamethod/postgpt 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-22 26 → 2026-12-21 26（+0）
+2026-11-23 26 → 2026-12-22 27（+1）
 
 
 ---

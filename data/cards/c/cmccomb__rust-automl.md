@@ -1,6 +1,6 @@
 # cmccomb/rust-automl
 
-⭐ 41 · Rust · MIT · 推送 2026-09-20 · [GitHub](https://github.com/cmccomb/rust-automl) · [官网](https://crates.io/crates/automl) · 个人维护
+⭐ 41 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cmccomb/rust-automl) · [官网](https://crates.io/crates/automl) · 个人维护
 
 **Rust 自动化机器学习库：训练、比较模型并预测**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cmccomb/rust-automl 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "cmccomb/rust-automl 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-22 40 → 2026-12-21 41（+1）
+2026-11-23 41 → 2026-12-22 41（+0）
 
 
 ---

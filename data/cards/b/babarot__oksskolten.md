@@ -1,6 +1,6 @@
 # babarot/oksskolten
 
-⭐ 521 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/babarot/oksskolten) · [官网](https://oksskolten.com) · 个人维护
+⭐ 522 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/babarot/oksskolten) · [官网](https://oksskolten.com) · 个人维护
 
 **自托管 AI RSS 阅读器：默认全文抓取+AI 摘要翻译**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "babarot/oksskolten 星数(近 9 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 509 --> 522
-    line [510, 512, 514, 515, 518, 519, 520, 521, 521]
+    title "babarot/oksskolten 星数(近 8 点)"
+    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 511 --> 523
+    line [512, 514, 515, 518, 519, 520, 521, 522]
 ```
 
-2026-11-22 510 → 2026-12-21 521（+11）
+2026-11-23 512 → 2026-12-22 522（+10）
 
 
 ---

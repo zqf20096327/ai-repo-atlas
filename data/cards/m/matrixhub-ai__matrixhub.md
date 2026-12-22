@@ -1,6 +1,6 @@
 # matrixhub-ai/matrixhub
 
-⭐ 372 · Go · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/matrixhub-ai/matrixhub) · [官网](https://matrixhub.ai) · 组织维护
+⭐ 373 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/matrixhub-ai/matrixhub) · [官网](https://matrixhub.ai) · 组织维护
 
 **自托管企业级 AI 模型仓库，兼容 Hugging Face**
 
@@ -44,13 +44,13 @@ MatrixHub 是一个开源、自托管的模型注册中心，面向大规模企�
 
 ```mermaid
 xychart-beta
-    title "matrixhub-ai/matrixhub 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21"]
+    title "matrixhub-ai/matrixhub 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22"]
     y-axis "stars" 367 --> 374
-    line [368, 369, 370, 371, 372, 373, 371, 372]
+    line [368, 369, 370, 371, 372, 373, 371, 372, 373]
 ```
 
-2026-11-22 368 → 2026-12-21 372（+4）
+2026-11-23 368 → 2026-12-22 373（+5）
 
 
 ---

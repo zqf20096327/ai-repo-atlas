@@ -1,6 +1,6 @@
 # foundation-model-stack/fms-model-optimizer
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/foundation-model-stack/fms-model-optimizer) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/foundation-model-stack/fms-model-optimizer) · 组织维护
 
 **神经网络模型量化压缩框架，面向开发低精度模型**
 
@@ -45,12 +45,12 @@ FMS Model Optimizer（fms-model-optimizer）是用于开发低精度神经网络
 ```mermaid
 xychart-beta
     title "foundation-model-stack/fms-model-optimizer 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 22（+1）
 
 
 ---

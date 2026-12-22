@@ -1,6 +1,6 @@
 # sgInnora/sentinel-reverse
 
-⭐ 87 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/sgInnora/sentinel-reverse) · [官网](https://innora.ai) · 组织维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/sgInnora/sentinel-reverse) · [官网](https://innora.ai) · 组织维护 · 中文 README
 
 **面向 Apple Silicon 的本地 LLM 二进制逆向分析 CLI**
 
@@ -46,12 +46,12 @@ Innora-Sentinel 平台逆向引擎的开源抽取版，以 CLI 与 Python API �
 ```mermaid
 xychart-beta
     title "sgInnora/sentinel-reverse 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-28", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 85 --> 88
-    line [86, 87, 86, 87, 87]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 85 --> 89
+    line [86, 87, 86, 87, 88]
 ```
 
-2026-11-22 86 → 2026-12-21 87（+1）
+2026-11-23 86 → 2026-12-22 88（+2）
 
 
 ---

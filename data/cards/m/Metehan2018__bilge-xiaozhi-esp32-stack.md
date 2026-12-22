@@ -41,6 +41,18 @@
 > L10: - **LLM (8080):** `llama-server.exe` (`llama-b13269-bin-win-cuda-12.4-x64`) + `bilge-9b-sohbet-v1.gguf`
 > L12: - **App / WebSocket (8000 / 8003):** `xiaozhi-server/app.py`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Metehan2018/bilge-xiaozhi-esp32-stack 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-21 5 → 2026-12-22 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `84ed48aecfa9` · [字段定义](../../DATASET.md)*

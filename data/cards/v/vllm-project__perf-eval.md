@@ -1,6 +1,6 @@
 # vllm-project/perf-eval
 
-⭐ 20 · Python · 推送 2026-12-19 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
+⭐ 20 · Python · 推送 2026-12-21 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
 
 **为 vLLM 生成性能基准与精度评测的 YAML 配方仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/perf-eval 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-22 19 → 2026-12-21 20（+1）
+2026-11-23 19 → 2026-12-22 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/Broadcast-Skills
 
-⭐ 22 · Standard ML · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/Broadcast-Skills) · [官网](https://www.nvidia.com/broadcast-app/) · 组织维护
+⭐ 23 · Standard ML · NOASSERTION · 推送 2026-10-02 · [GitHub](https://github.com/NVIDIA/Broadcast-Skills) · [官网](https://www.nvidia.com/broadcast-app/) · 组织维护
 
 **让 AI Agent 通过 MCP 驱动 NVIDIA Broadcast 应用音视频 AI 特效**
 
@@ -45,12 +45,12 @@ NVIDIA 维护的 agent 技能包：通过 NVIDIA Broadcast 2.3+ 在本地回环�
 ```mermaid
 xychart-beta
     title "NVIDIA/Broadcast-Skills 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 22（+0）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

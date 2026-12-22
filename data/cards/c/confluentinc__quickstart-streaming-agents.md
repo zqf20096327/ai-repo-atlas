@@ -45,12 +45,12 @@ Confluent 官方的 Streaming Agents 快速上手仓库，以四个 hands-on lab
 ```mermaid
 xychart-beta
     title "confluentinc/quickstart-streaming-agents 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
     y-axis "stars" 90 --> 98
     line [91, 97, 97]
 ```
 
-2026-11-22 91 → 2026-12-21 97（+6）
+2026-11-23 91 → 2026-12-22 97（+6）
 
 
 ---

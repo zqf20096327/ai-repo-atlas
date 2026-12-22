@@ -1,6 +1,6 @@
 # molML/ChemLint
 
-⭐ 39 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/molML/ChemLint) · [官网](https://pubs.acs.org/jcisd8/article/66/19/12568/5346216/ChemLint-Conversational-Cheminformatics-with-Large) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/molML/ChemLint) · [官网](https://pubs.acs.org/jcisd8/article/66/19/12568/5346216/ChemLint-Conversational-Cheminformatics-with-Large) · 组织维护
 
 **让 LLM 通过 MCP 对话式完成分子机器学习工作流的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "molML/ChemLint 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 36 --> 40
-    line [37, 38, 39, 39]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 39, 40]
 ```
 
-2026-11-22 37 → 2026-12-21 39（+2）
+2026-11-23 37 → 2026-12-22 40（+3）
 
 
 ---

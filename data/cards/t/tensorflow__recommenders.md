@@ -1,6 +1,6 @@
 # tensorflow/recommenders
 
-⭐ 2,039 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tensorflow/recommenders) · 组织维护
+⭐ 2,039 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tensorflow/recommenders) · 组织维护
 
 **基于 TensorFlow 的推荐系统模型构建库**
 
@@ -43,13 +43,13 @@ TensorFlow Recommenders 是构建推荐系统模型的 TensorFlow 库，覆盖�
 
 ```mermaid
 xychart-beta
-    title "tensorflow/recommenders 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    title "tensorflow/recommenders 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2038 --> 2041
-    line [2040, 2039]
+    line [2040, 2039, 2039]
 ```
 
-2026-11-22 2,040 → 2026-12-21 2,039（-1）
+2026-11-23 2,040 → 2026-12-22 2,039（-1）
 
 
 ---

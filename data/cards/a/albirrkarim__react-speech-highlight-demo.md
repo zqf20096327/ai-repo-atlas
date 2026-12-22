@@ -1,6 +1,6 @@
 # albirrkarim/react-speech-highlight-demo
 
-⭐ 190 · JavaScript · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/albirrkarim/react-speech-highlight-demo) · [官网](https://react-speech-highlight.vercel.app) · 个人维护
+⭐ 191 · JavaScript · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/albirrkarim/react-speech-highlight-demo) · [官网](https://react-speech-highlight.vercel.app) · 个人维护
 
 **给 Web/React 开发者提供朗读时同步高亮词句的 TTS 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "albirrkarim/react-speech-highlight-demo 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-21"]
-    y-axis "stars" 188 --> 191
-    line [189, 190, 190]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    y-axis "stars" 188 --> 192
+    line [189, 190, 191]
 ```
 
-2026-11-22 189 → 2026-12-21 190（+1）
+2026-11-23 189 → 2026-12-22 191（+2）
 
 
 ---

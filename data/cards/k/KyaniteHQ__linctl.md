@@ -1,6 +1,6 @@
 # KyaniteHQ/linctl
 
-⭐ 12 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/KyaniteHQ/linctl) · [官网](https://github.com/KyaniteHQ/linctl) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/KyaniteHQ/linctl) · [官网](https://github.com/KyaniteHQ/linctl) · 组织维护
 
 **给 AI agent 用的 Linear CLI：写入仅限仓库内钉定的团队**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KyaniteHQ/linctl 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-22 12 → 2026-12-21 12（+0）
+2026-11-23 12 → 2026-12-22 12（+0）
 
 
 ---

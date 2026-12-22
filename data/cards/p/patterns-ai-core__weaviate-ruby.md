@@ -1,6 +1,6 @@
 # patterns-ai-core/weaviate-ruby
 
-⭐ 60 · Ruby · MIT · 推送 2026-10-21 · [GitHub](https://github.com/patterns-ai-core/weaviate-ruby) · [官网](https://rubydoc.info/gems/weaviate-ruby) · 个人维护
+⭐ 59 · Ruby · MIT · 推送 2026-10-21 · [GitHub](https://github.com/patterns-ai-core/weaviate-ruby) · [官网](https://rubydoc.info/gems/weaviate-ruby) · 个人维护
 
 **Weaviate 向量数据库 API 的 Ruby 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "patterns-ai-core/weaviate-ruby 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
     y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    line [59, 60, 59]
 ```
 
-2026-11-22 59 → 2026-12-21 60（+1）
+2026-11-23 59 → 2026-12-22 59（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # acryldev/acrylaxi
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/acryldev/acrylaxi) · [官网](https://acryl.dev/acrylaxi) · 组织维护
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/acryldev/acrylaxi) · [官网](https://acryl.dev/acrylaxi) · 组织维护
 
 **给 agent 的 HTML 交互式评审界面：把用户批注反馈回传给 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "acryldev/acrylaxi 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-21"]
+    x-axis ["2026-12-13", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-21 3（+0）
+2026-12-13 3 → 2026-12-22 3（+0）
 
 
 ---

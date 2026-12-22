@@ -1,6 +1,6 @@
 # lornshrimp/Lorn.NovelWriteSkills
 
-⭐ 268 · PowerShell · 推送 2026-09-04 · [GitHub](https://github.com/lornshrimp/Lorn.NovelWriteSkills) · 个人维护 · 中文 README
+⭐ 270 · PowerShell · 推送 2026-09-04 · [GitHub](https://github.com/lornshrimp/Lorn.NovelWriteSkills) · 个人维护 · 中文 README
 
 **长篇网文/小说创作的 AI 写作资产库：Skill+Prompt+脚本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lornshrimp/Lorn.NovelWriteSkills 星数(近 12 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 255 --> 269
-    line [256, 257, 259, 261, 262, 263, 265, 264, 265, 267, 268, 268]
+    title "lornshrimp/Lorn.NovelWriteSkills 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 256 --> 271
+    line [257, 259, 261, 262, 263, 265, 264, 265, 267, 268, 270]
 ```
 
-2026-11-22 256 → 2026-12-21 268（+12）
+2026-11-23 257 → 2026-12-22 270（+13）
 
 
 ---

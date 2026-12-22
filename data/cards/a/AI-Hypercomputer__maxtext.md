@@ -1,10 +1,10 @@
 # AI-Hypercomputer/maxtext
 
-⭐ 2,508 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
+⭐ 2,511 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AI-Hypercomputer/maxtext) · [官网](https://maxtext.readthedocs.io) · 组织维护
 
 **面向 LLM 研究与生产的 JAX 训练与后训练库**
 
-纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 和 GPU 提供预训练（可达数万芯片）与可扩展后训练（SFT、GRPO、GSPO 等强化学习技术）。内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型库，基于 JAX 与 XLA 编译器在单机到超大规模集群上运行。提供 vLLM 解码、评估框架（lm-eval、evalchemy）及多模态 VLM 训练支持，训练后可经 vLLM 部署服务。
+MaxText 是以纯 Python/JAX 编写的开源 LLM 库与参考实现，面向 Google Cloud TPU 与 GPU 做预训练与后训练。提供 Gemma、Llama、Qwen、DeepSeek、Mistral 等模型库，预训练可扩展至数万芯片规模，后训练支持 SFT、GRPO、GSPO 等技术；RL 采样借助 vLLM。基于 JAX/XLA 编译器实现单主机到大型集群的扩展。安装方式为 PyPI 的 pip 安装或预构建容器镜像，推荐 Python 3.12，main 分支声明非生产就绪。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持预训练（最高数万 TPU 芯片）与 SFT/GRPO/GSPO 后训练
-- 内置 Gemma、Llama、DeepSeek、Qwen、Mistral 等多厂商模型库
-- 支持 Gemma 3/4、Llama 4 多模态 VLM 训练
-- 提供 agent skills 库供 AI 编码助手使用（model-bringup、remat 估算等）
+- 支持 Gemma、Llama、DeepSeek、Qwen、Mistral 等模型家族的预训练与后训练
+- SFT、GRPO、GSPO 等后训练技术，RL 采样借助 vLLM
+- 支持多模态 VLM 训练（Gemma 3/4、Llama 4）
+- 提供 Streaming DiLoCo 跨多切片 TPU 集群的分布式训练
 
 ## 适用场景
 
-- 在 TPU/GPU 上从零预训练或实验大模型架构
-- 对开源或私有模型做可扩展的 SFT 与 RL 后训练
-- 将 Hugging Face 模型移植为 JAX 参考实现并做 checkpoint 转换
-- 跨多 TPU slice 与低带宽网络做分布式训练
+- 在 TPU/GPU 上从零预训练大语言或 MoE 模型
+- 对已有模型做 SFT 或 GRPO 等强化学习后训练
+- 作为参考实现 fork 后修改训练自己的模型
 
 ## 场景标签
 
@@ -40,19 +39,20 @@
 
 > L9: MaxText is a high performance, highly scalable, open-source LLM library and reference implementation written in pure
 > L11: MaxText provides a library of high performance models to choose from, including Gemma, Llama, DeepSeek, Qwen, and M
+> L93: MaxText leverages JAX AI libraries and presents a cohesive and comprehensive demonstration of training at scale by 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "AI-Hypercomputer/maxtext 星数(近 19 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2466 --> 2511
-    line [2469, 2472, 2473, 2477, 2478, 2480, 2481, 2485, 2490, 2494, 2495, 2498, 2500, 2502, 2504, 2505, 2506, 2507, 2508]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 2469 --> 2514
+    line [2472, 2473, 2477, 2478, 2480, 2481, 2485, 2490, 2494, 2495, 2498, 2500, 2502, 2504, 2505, 2506, 2507, 2508, 2511]
 ```
 
-2026-11-22 2,469 → 2026-12-21 2,508（+39）
+2026-11-23 2,472 → 2026-12-22 2,511（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c2af51397640` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `73661ad2ec53` · [字段定义](../../DATASET.md)*

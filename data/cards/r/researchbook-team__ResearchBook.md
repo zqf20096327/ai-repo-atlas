@@ -1,6 +1,6 @@
 # researchbook-team/ResearchBook
 
-⭐ 5 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://www.npmjs.com/package/researchbook) · 组织维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://www.npmjs.com/package/researchbook) · 组织维护 · 中文 README
 
 **本地优先的 NotebookLM 替代品：对文档提问并附可点击引用**
 
@@ -41,6 +41,18 @@
 > L5:  **Chat with your PDFs, Word files, slides and web pages. Every answer cites the exact passage, so you can check it 
 > L34: - ✅ **Bring your own AI** - Gemini (free tier), OpenAI, Claude, DeepSeek, Grok, Mistral, Qwen and 10+ more, plus an
 > L101: ResearchBook ships a local **MCP** (Model Context Protocol) server. Claude Code, Claude Desktop, OpenAI Codex, Goo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "researchbook-team/ResearchBook 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-21 5 → 2026-12-22 8（+3）
 
 
 ---

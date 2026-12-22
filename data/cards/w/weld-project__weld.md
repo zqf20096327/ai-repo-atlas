@@ -1,6 +1,6 @@
 # weld-project/weld
 
-⭐ 3,012 · Rust · BSD-3-Clause · 推送 2026-04-13 · [GitHub](https://github.com/weld-project/weld) · [官网](https://www.weld.rs) · 组织维护
+⭐ 3,013 · Rust · BSD-3-Clause · 推送 2026-04-13 · [GitHub](https://github.com/weld-project/weld) · [官网](https://www.weld.rs) · 组织维护
 
 **跨库优化数据分析工作流的语言与运行时**
 
@@ -45,12 +45,12 @@ Weld 是一种语言与运行时，面向数据密集型应用：各库的核心
 ```mermaid
 xychart-beta
     title "weld-project/weld 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-20", "2026-12-22"]
     y-axis "stars" 3011 --> 3014
-    line [3012, 3013, 3012, 3012]
+    line [3012, 3013, 3012, 3013]
 ```
 
-2026-11-22 3,012 → 2026-12-21 3,012（+0）
+2026-11-23 3,012 → 2026-12-22 3,013（+1）
 
 
 ---

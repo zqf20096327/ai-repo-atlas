@@ -1,6 +1,6 @@
 # langfuse/langfuse-terraform-gcp
 
-⭐ 34 · HCL · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
+⭐ 34 · HCL · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langfuse/langfuse-terraform-gcp) · 组织维护
 
 **在 GCP 上一键部署 Langfuse 可观测平台的 Terraform 模块**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-terraform-gcp 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-22 33 → 2026-12-21 34（+1）
+2026-11-23 33 → 2026-12-22 34（+1）
 
 
 ---

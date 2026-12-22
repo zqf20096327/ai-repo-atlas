@@ -1,6 +1,6 @@
 # Ipsedo/MARLClassification
 
-⭐ 49 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Ipsedo/MARLClassification) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Ipsedo/MARLClassification) · 个人维护
 
 **复现多智能体强化学习图像分类研究的 PyTorch 库**
 
@@ -47,12 +47,12 @@ Mousavi et al. 2019 论文的 PyTorch 实现：多个智能体各自仅观察图
 ```mermaid
 xychart-beta
     title "Ipsedo/MARLClassification 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-22 49 → 2026-12-21 49（+0）
+2026-11-23 49 → 2026-12-22 49（+0）
 
 
 ---

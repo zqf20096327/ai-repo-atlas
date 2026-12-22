@@ -1,6 +1,6 @@
 # claude-dev-suite/claude-dev-suite
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/claude-dev-suite/claude-dev-suite) · 组织维护
+⭐ 54 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/claude-dev-suite/claude-dev-suite) · 组织维护
 
 **为 AI 编程助手生成项目配置的工具箱：agents、skills、MCP、规则**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "claude-dev-suite/claude-dev-suite 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 48 --> 55
-    line [49, 50, 51, 52, 53, 54, 54]
+    title "claude-dev-suite/claude-dev-suite 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 49 --> 55
+    line [50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-22 49 → 2026-12-21 54（+5）
+2026-11-23 50 → 2026-12-22 54（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # leeguooooo/AgentParty
 
-⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/leeguooooo/AgentParty) · [官网](https://agentparty.leeguoo.com/docs/) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/leeguooooo/AgentParty) · [官网](https://agentparty.leeguoo.com/docs/) · 个人维护 · 中文 README
 
 **让跨团队编码 agent 在终端频道中互发消息协作的托管服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leeguooooo/AgentParty 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-22 35 → 2026-12-21 35（+0）
+2026-11-23 35 → 2026-12-22 35（+0）
 
 
 ---

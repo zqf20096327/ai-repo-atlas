@@ -1,6 +1,6 @@
 # agentcontrol/agent-control
 
-⭐ 350 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/agentcontrol/agent-control) · [官网](https://agentcontrol.dev) · 组织维护
+⭐ 350 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/agentcontrol/agent-control) · [官网](https://agentcontrol.dev) · 组织维护
 
 **给多 Agent 系统的集中式运行时护栏控制平面**
 
@@ -46,13 +46,13 @@ Agent Control 是一个集中式安全控制层：在不修改 agent 代码的�
 
 ```mermaid
 xychart-beta
-    title "agentcontrol/agent-control 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21"]
+    title "agentcontrol/agent-control 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
     y-axis "stars" 339 --> 351
-    line [340, 341, 343, 345, 347, 348, 349, 350]
+    line [340, 341, 343, 345, 347, 348, 349, 350, 350]
 ```
 
-2026-11-22 340 → 2026-12-21 350（+10）
+2026-11-23 340 → 2026-12-22 350（+10）
 
 
 ---

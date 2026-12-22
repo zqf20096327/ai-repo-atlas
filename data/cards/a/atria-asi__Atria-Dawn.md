@@ -1,6 +1,6 @@
 # atria-asi/Atria-Dawn
 
-⭐ 644 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/atria-asi/Atria-Dawn) · [官网](https://atria-asi.ai/) · 组织维护 · 中文 README
+⭐ 646 · MIT · 推送 2026-10-23 · [GitHub](https://github.com/atria-asi/Atria-Dawn) · [官网](https://atria-asi.ai/) · 组织维护 · 中文 README
 
 **面向科研与工程场景的 744B MoE agentic 大模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "atria-asi/Atria-Dawn 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-21"]
-    y-axis "stars" 639 --> 645
-    line [640, 641, 640, 642, 643, 644, 644]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-22"]
+    y-axis "stars" 639 --> 647
+    line [640, 641, 640, 642, 643, 644, 646]
 ```
 
-2026-11-22 640 → 2026-12-21 644（+4）
+2026-11-23 640 → 2026-12-22 646（+6）
 
 
 ---

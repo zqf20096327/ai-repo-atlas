@@ -1,6 +1,6 @@
 # Mithoslol/Filmworkbench
 
-⭐ 39 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mithoslol/Filmworkbench) · 个人维护
 
 **在自己电脑上用 Agent 与 ComfyUI 生成有对白的 AI 短片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mithoslol/Filmworkbench 星数(近 8 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 15 --> 41
-    line [17, 25, 29, 30, 31, 33, 34, 39]
+    title "Mithoslol/Filmworkbench 星数(近 9 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 15 --> 42
+    line [17, 25, 29, 30, 31, 33, 34, 39, 40]
 ```
 
-2026-12-12 17 → 2026-12-21 39（+22）
+2026-12-12 17 → 2026-12-22 40（+23）
 
 
 ---

@@ -1,6 +1,6 @@
 # WTFox/claude-chat.nvim
 
-⭐ 24 · Lua · 推送 2026-03-27 · [GitHub](https://github.com/WTFox/claude-chat.nvim) · [官网](https://www.afox.dev/posts/claude-chat-nvim) · 个人维护
+⭐ 23 · Lua · 推送 2026-03-27 · [GitHub](https://github.com/WTFox/claude-chat.nvim) · [官网](https://www.afox.dev/posts/claude-chat-nvim) · 个人维护
 
 **在 Neovim 中包装 Claude Code CLI 的对话插件**
 
@@ -46,12 +46,12 @@ Neovim 插件，封装 Claude Code CLI 的调用流程：自动收集当前文�
 ```mermaid
 xychart-beta
     title "WTFox/claude-chat.nvim 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-04", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-19", "2026-12-22"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-11-22 22 → 2026-12-21 24（+2）
+2026-11-23 22 → 2026-12-22 23（+1）
 
 
 ---

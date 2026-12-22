@@ -1,6 +1,6 @@
 # Multicorewareinc/M-Stack
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Multicorewareinc/M-Stack) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/Multicorewareinc/M-Stack) · 组织维护
 
 **在自有服务器上声明式搭建 K8s AI 推理平台的 Python SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Multicorewareinc/M-Stack 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    line [22, 23, 22]
 ```
 
-2026-11-22 22 → 2026-12-21 23（+1）
+2026-11-23 22 → 2026-12-22 22（+0）
 
 
 ---

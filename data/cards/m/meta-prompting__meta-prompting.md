@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meta-prompting/meta-prompting 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-06", "2026-12-21"]
-    y-axis "stars" 331 --> 335
-    line [332, 333, 334, 334]
+    title "meta-prompting/meta-prompting 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    y-axis "stars" 332 --> 335
+    line [333, 334, 334]
 ```
 
-2026-11-22 332 → 2026-12-21 334（+2）
+2026-11-23 333 → 2026-12-22 334（+1）
 
 
 ---

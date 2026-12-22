@@ -46,12 +46,12 @@ TypeScript 编写的编码代理，构建于 Pi Coding Agent 之上，支持在 
 ```mermaid
 xychart-beta
     title "abdu6666/Bunny-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-22 18 → 2026-12-21 18（+0）
+2026-11-23 18 → 2026-12-22 18（+0）
 
 
 ---

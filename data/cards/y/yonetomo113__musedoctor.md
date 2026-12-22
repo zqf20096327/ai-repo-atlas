@@ -42,6 +42,18 @@ musedoctor 是一个仅依赖 Python 3 标准库的 CLI 工具，用于检查、
 > L9: The tool uses Python 3's standard library only. It does not require external dependencies, API keys, network access,
 > L23: 5. Avoid semantic rewriting. The tool does not summarize, reinterpret, or rewrite memory entries using AI.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yonetomo113/musedoctor 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-21 3 → 2026-12-22 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `271cf89ddb4e` · [字段定义](../../DATASET.md)*

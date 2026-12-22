@@ -1,6 +1,6 @@
 # agentcathq/agentcat-typescript-sdk
 
-⭐ 129 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/agentcathq/agentcat-typescript-sdk) · [官网](https://agentcat.com) · 组织维护
+⭐ 129 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agentcathq/agentcat-typescript-sdk) · [官网](https://agentcat.com) · 组织维护
 
 **MCP 服务器所有者的行为分析 SDK：记录 agent 会话与意图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "agentcathq/agentcat-typescript-sdk 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-22"]
     y-axis "stars" 126 --> 130
     line [127, 128, 129, 128, 129, 129]
 ```
 
-2026-11-22 127 → 2026-12-21 129（+2）
+2026-11-23 127 → 2026-12-22 129（+2）
 
 
 ---

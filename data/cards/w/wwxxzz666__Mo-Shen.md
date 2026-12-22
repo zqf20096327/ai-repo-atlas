@@ -1,6 +1,6 @@
 # wwxxzz666/Mo-Shen
 
-⭐ 16 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/wwxxzz666/Mo-Shen) · 个人维护 · 中文 README
+⭐ 16 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wwxxzz666/Mo-Shen) · 个人维护 · 中文 README
 
 **面向 Web/微信小程序的多智能体协作小说生成工作台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wwxxzz666/Mo-Shen 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-22 15 → 2026-12-21 16（+1）
+2026-11-23 15 → 2026-12-22 16（+1）
 
 
 ---

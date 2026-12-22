@@ -40,6 +40,18 @@
 > L5: A batch-one decoder for Apple silicon. It returns generated text, token IDs and the 50 highest FP32 scores at every 
 > L33: Use native arm64 Python 3.11, macOS 15 or later, Xcode Command Line Tools and a compatible Apple GPU. The tested se
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YellowDuckStudio/deferred-topk 星数(近 2 点)"
+    x-axis ["2026-12-21", "2026-12-22"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-21 20 → 2026-12-22 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fab53bc60443` · [字段定义](../../DATASET.md)*

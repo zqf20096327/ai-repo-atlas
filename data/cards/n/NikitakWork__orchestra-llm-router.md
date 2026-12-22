@@ -46,12 +46,12 @@ ORCHESTRA 是一个 LLM 推理路由器与控制平面：将 OpenAI 兼容的推
 ```mermaid
 xychart-beta
     title "NikitakWork/orchestra-llm-router 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-22"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-21 3（+0）
+2026-12-16 3 → 2026-12-22 3（+0）
 
 
 ---

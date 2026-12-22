@@ -1,6 +1,6 @@
 # AndyShaman/senior-fable
 
-⭐ 30 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AndyShaman/senior-fable) · [官网](https://ai-handler.com/#senior-fable) · 个人维护
+⭐ 29 · MIT · 推送 2026-10-29 · [GitHub](https://github.com/AndyShaman/senior-fable) · [官网](https://ai-handler.com/#senior-fable) · 个人维护
 
 **Claude Code 插件：贵模型做决策，便宜子代理干活省 token**
 
@@ -45,12 +45,12 @@ Senior Fable 是一个 Claude Code 插件，将顶层会话模型设为 tech lea
 ```mermaid
 xychart-beta
     title "AndyShaman/senior-fable 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    line [29, 30, 29]
 ```
 
-2026-11-22 29 → 2026-12-21 30（+1）
+2026-11-23 29 → 2026-12-22 29（+0）
 
 
 ---

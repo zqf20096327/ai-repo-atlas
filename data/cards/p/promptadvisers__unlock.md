@@ -1,6 +1,6 @@
 # promptadvisers/unlock
 
-⭐ 35 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/promptadvisers/unlock) · 个人维护
+⭐ 36 · Python · AGPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/promptadvisers/unlock) · 个人维护
 
 **通过 Claude Code/Codex 编辑本地模型行为的技能：改副本、留原件**
 
@@ -45,13 +45,13 @@ Unlock 是一组安装到 Claude Code 或 Codex 技能目录的指令与辅助�
 
 ```mermaid
 xychart-beta
-    title "promptadvisers/unlock 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 20 --> 36
-    line [21, 25, 26, 29, 31, 32, 33, 34, 35, 35]
+    title "promptadvisers/unlock 星数(近 9 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 24 --> 37
+    line [25, 26, 29, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-22 21 → 2026-12-21 35（+14）
+2026-11-23 25 → 2026-12-22 36（+11）
 
 
 ---

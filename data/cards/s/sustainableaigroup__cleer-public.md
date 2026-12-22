@@ -1,6 +1,6 @@
 # sustainableaigroup/cleer-public
 
-⭐ 21 · HTML · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/sustainableaigroup/cleer-public) · [官网](https://cleerdash.sustainableaigroup.com/) · 组织维护
+⭐ 21 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sustainableaigroup/cleer-public) · [官网](https://cleerdash.sustainableaigroup.com/) · 组织维护
 
 **估算 AI 推理能耗与碳排放的公开数据仪表盘**
 
@@ -46,12 +46,12 @@ Sustainable AI Group 的 CLEER Dashboard 公开数据与代码仓库，用于估
 ```mermaid
 xychart-beta
     title "sustainableaigroup/cleer-public 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-10", "2026-12-20", "2026-12-22"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-10 20 → 2026-12-21 21（+1）
+2026-12-10 20 → 2026-12-22 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/global-capacity-orchestrator-on-aws
 
-⭐ 60 · Python · MIT-0 · 推送 2026-12-18 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
+⭐ 60 · Python · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
 **在多 AWS 区域编排 GPU 等算力，运行 LLM 训练推理与 HPC 负载**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aws-solutions-library-samples/global-capacity-orchestrator-on-aws 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-22"]
     y-axis "stars" 54 --> 61
     line [55, 56, 57, 58, 59, 60, 60]
 ```
 
-2026-11-22 55 → 2026-12-21 60（+5）
+2026-11-23 55 → 2026-12-22 60（+5）
 
 
 ---

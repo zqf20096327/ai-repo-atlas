@@ -1,6 +1,6 @@
 # ALPERDURUKAN/LiveFacer
 
-⭐ 22 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ALPERDURUKAN/LiveFacer) · [官网](https://durq.gumroad.com/l/livefacer) · 个人维护
+⭐ 23 · Python · 推送 2026-10-31 · [GitHub](https://github.com/ALPERDURUKAN/LiveFacer) · [官网](https://durq.gumroad.com/l/livefacer) · 个人维护
 
 **给主播/创作者的 Windows 实时人脸交换应用，离线运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ALPERDURUKAN/LiveFacer 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-15", "2026-12-18", "2026-12-22"]
     y-axis "stars" 21 --> 27
-    line [26, 24, 23, 24, 23, 22, 22]
+    line [26, 24, 23, 24, 23, 22, 23]
 ```
 
-2026-11-22 26 → 2026-12-21 22（-4）
+2026-11-23 26 → 2026-12-22 23（-3）
 
 
 ---

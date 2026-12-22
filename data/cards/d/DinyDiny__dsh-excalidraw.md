@@ -45,13 +45,13 @@ DSH 的插件，在右侧边栏挂载真正的 Excalidraw 编辑器（@excalidra
 
 ```mermaid
 xychart-beta
-    title "DinyDiny/dsh-excalidraw 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-21"]
+    title "DinyDiny/dsh-excalidraw 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 2 --> 6
-    line [3, 5, 4]
+    line [3, 5, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-21 4（+1）
+2026-12-13 3 → 2026-12-22 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ray-project/Ray-Forward
 
-⭐ 38 · Apache-2.0 · 推送 2025-12-25 · [GitHub](https://github.com/ray-project/Ray-Forward) · 组织维护 · 中文 README
+⭐ 40 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ray-project/Ray-Forward) · 组织维护 · 中文 README
 
 **Ray Forward 年度社区活动资源汇总页**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "ray-project/Ray-Forward 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 36 --> 41
+    line [37, 38, 40]
 ```
 
-2026-11-22 37 → 2026-12-21 38（+1）
+2026-11-23 37 → 2026-12-22 40（+3）
 
 
 ---

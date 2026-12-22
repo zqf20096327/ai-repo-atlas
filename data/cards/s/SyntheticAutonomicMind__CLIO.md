@@ -1,6 +1,6 @@
 # SyntheticAutonomicMind/CLIO
 
-⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
+⭐ 235 · Perl · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/SyntheticAutonomicMind/CLIO) · 个人维护
 
 **纯 Perl 终端 AI 编码代理，端到端完成代码任务**
 
@@ -47,12 +47,12 @@ CLIO 是运行在终端中的 AI 开发代理与代理框架：给定任务后�
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/CLIO 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-06", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
     y-axis "stars" 233 --> 236
     line [234, 235, 235]
 ```
 
-2026-11-22 234 → 2026-12-21 235（+1）
+2026-11-23 234 → 2026-12-22 235（+1）
 
 
 ---

@@ -45,12 +45,12 @@ LangChain Academy 的 LangSmith Essentials 课程配套练习仓库，围绕一�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-langsmith-essentials 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-20", "2026-12-21"]
+    x-axis ["2026-12-02", "2026-12-20", "2026-12-22"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-02 10 → 2026-12-21 11（+1）
+2026-12-02 10 → 2026-12-22 11（+1）
 
 
 ---

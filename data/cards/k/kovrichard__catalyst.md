@@ -1,6 +1,6 @@
 # kovrichard/catalyst
 
-⭐ 471 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kovrichard/catalyst) · [官网](https://catalyst.konvert7.com) · 个人维护
+⭐ 471 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kovrichard/catalyst) · [官网](https://catalyst.konvert7.com) · 个人维护
 
 **面向开发者的 Agentic Next.js 全栈脚手架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kovrichard/catalyst 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 469 --> 473
-    line [470, 471, 472, 471, 471]
+    title "kovrichard/catalyst 星数(近 4 点)"
+    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 470 --> 473
+    line [471, 472, 471, 471]
 ```
 
-2026-11-22 470 → 2026-12-21 471（+1）
+2026-11-23 471 → 2026-12-22 471（+0）
 
 
 ---

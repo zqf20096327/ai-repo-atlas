@@ -1,6 +1,6 @@
 # MANMAY01-bug/local-llm-chat-ui
 
-⭐ 225 · CMake · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
+⭐ 226 · CMake · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
 
 **便携 Windows exe：运行本地 GGUF 模型的浏览器聊天/Agent 界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MANMAY01-bug/local-llm-chat-ui 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 222 --> 226
-    line [223, 224, 225, 225]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 222 --> 227
+    line [223, 224, 225, 226]
 ```
 
-2026-12-13 223 → 2026-12-21 225（+2）
+2026-12-13 223 → 2026-12-22 226（+3）
 
 
 ---

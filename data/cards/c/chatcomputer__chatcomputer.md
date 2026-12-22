@@ -1,6 +1,6 @@
 # chatcomputer/chatcomputer
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/chatcomputer/chatcomputer) · [官网](https://chatcomputer.github.io/) · 个人维护
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/chatcomputer/chatcomputer) · [官网](https://chatcomputer.github.io/) · 个人维护
 
 **AI 代理操作的 macOS 虚拟机：你对话，它点击打字交付成果**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chatcomputer/chatcomputer 星数(近 5 点)"
-    x-axis ["2026-10-19", "2026-10-24", "2026-11-13", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10, 10]
+    x-axis ["2026-10-20", "2026-10-24", "2026-11-13", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 10, 11]
 ```
 
-2026-10-19 7 → 2026-12-21 10（+3）
+2026-10-20 7 → 2026-12-22 11（+4）
 
 
 ---

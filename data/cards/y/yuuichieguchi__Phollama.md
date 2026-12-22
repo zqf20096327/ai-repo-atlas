@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 39 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 42 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **单二进制本地 LLM 服务器：跑 GGUF/SafeTensors/Ollama 模型并提供 OpenAI/Anthropic API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuuichieguchi/Phollama 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 2 --> 42
-    line [5, 6, 7, 8, 12, 15, 37, 39, 39]
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 2 --> 45
+    line [5, 6, 7, 8, 12, 15, 37, 39, 42]
 ```
 
-2026-12-09 5 → 2026-12-21 39（+34）
+2026-12-09 5 → 2026-12-22 42（+37）
 
 
 ---

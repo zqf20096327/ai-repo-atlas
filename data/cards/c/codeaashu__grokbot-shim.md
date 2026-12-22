@@ -1,6 +1,6 @@
 # codeaashu/grokbot-shim
 
-⭐ 31 · JavaScript · ISC · 推送 2026-08-29 · [GitHub](https://github.com/codeaashu/grokbot-shim) · 个人维护
+⭐ 32 · JavaScript · ISC · 推送 2026-08-29 · [GitHub](https://github.com/codeaashu/grokbot-shim) · 个人维护
 
 **让 Grok Bot 桌面代理在本地接入自选模型后端运行的垫片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codeaashu/grokbot-shim 星数(近 4 点)"
-    x-axis ["2026-11-22", "2026-12-07", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-23", "2026-12-07", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-22 29 → 2026-12-21 31（+2）
+2026-11-23 29 → 2026-12-22 32（+3）
 
 
 ---

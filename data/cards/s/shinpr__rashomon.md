@@ -1,6 +1,6 @@
 # shinpr/rashomon
 
-⭐ 21 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
 
 **给 agent 开发者：盲评 A/B 对比检验 skill 与 prompt 改动是否有效**
 
@@ -45,12 +45,12 @@ Rashomon 是一个 Claude Code 插件（Codex 侧仅含 prompt-optimization）�
 ```mermaid
 xychart-beta
     title "shinpr/rashomon 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-22 21 → 2026-12-21 21（+0）
+2026-11-23 21 → 2026-12-22 21（+0）
 
 
 ---

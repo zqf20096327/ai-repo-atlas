@@ -1,6 +1,6 @@
 # ni-c/imap-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ni-c/imap-mcp) · [官网](https://imap-mcp.ni-c.de) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ni-c/imap-mcp) · [官网](https://imap-mcp.ni-c.de) · 个人维护
 
 **给 MCP 客户端接入 IMAP 邮箱的 server：读信/检索/整理/存草稿，不可发信**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ni-c/imap-mcp 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-21"]
+    x-axis ["2026-12-07", "2026-12-22"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-21 10（+0）
+2026-12-07 10 → 2026-12-22 10（+0）
 
 
 ---

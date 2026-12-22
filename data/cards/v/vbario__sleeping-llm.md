@@ -1,6 +1,6 @@
 # vbario/sleeping-llm
 
-⭐ 87 · Python · 推送 2026-10-11 · [GitHub](https://github.com/vbario/sleeping-llm) · 个人维护
+⭐ 88 · Python · 推送 2026-10-11 · [GitHub](https://github.com/vbario/sleeping-llm) · 个人维护
 
 **通过睡眠周期将对话事实固化为持久权重记忆的语言模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vbario/sleeping-llm 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-21"]
-    y-axis "stars" 83 --> 88
-    line [85, 84, 85, 86, 87, 87]
+    title "vbario/sleeping-llm 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-22"]
+    y-axis "stars" 83 --> 89
+    line [84, 85, 86, 87, 88]
 ```
 
-2026-11-22 85 → 2026-12-21 87（+2）
+2026-11-23 84 → 2026-12-22 88（+4）
 
 
 ---

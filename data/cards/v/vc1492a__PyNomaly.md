@@ -1,6 +1,6 @@
 # vc1492a/PyNomaly
 
-⭐ 331 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/vc1492a/PyNomaly) · 个人维护
+⭐ 332 · Python · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/vc1492a/PyNomaly) · 个人维护
 
 **LoOP 局部离群概率异常检测的 Python 实现**
 
@@ -45,12 +45,12 @@ Python 3 库，实现 Kriegel 等人提出的 LoOP（Local Outlier Probabilities
 ```mermaid
 xychart-beta
     title "vc1492a/PyNomaly 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 330 --> 332
-    line [331, 331]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 330 --> 333
+    line [331, 332]
 ```
 
-2026-11-22 331 → 2026-12-21 331（+0）
+2026-11-23 331 → 2026-12-22 332（+1）
 
 
 ---

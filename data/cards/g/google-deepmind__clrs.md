@@ -1,6 +1,6 @@
 # google-deepmind/clrs
 
-⭐ 561 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/clrs) · 组织维护
+⭐ 562 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/clrs) · 组织维护
 
 **算法推理研究者的图神经网络基准（30 种算法）**
 
@@ -48,12 +48,12 @@ DeepMind 维护的 CLRS 算法推理基准：以图表示实现源自《算法�
 ```mermaid
 xychart-beta
     title "google-deepmind/clrs 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 554 --> 562
-    line [555, 556, 557, 558, 560, 561, 561]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 554 --> 563
+    line [555, 556, 557, 558, 560, 561, 562]
 ```
 
-2026-11-22 555 → 2026-12-21 561（+6）
+2026-11-23 555 → 2026-12-22 562（+7）
 
 
 ---

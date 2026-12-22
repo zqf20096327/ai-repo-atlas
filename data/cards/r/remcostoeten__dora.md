@@ -1,6 +1,6 @@
 # remcostoeten/dora
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
 
 **面向开发者的开源多数据库桌面客户端，含 AI SQL 生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "remcostoeten/dora 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-30", "2026-12-05", "2026-12-16", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-05", "2026-12-16", "2026-12-22"]
     y-axis "stars" 16 --> 21
     line [17, 18, 19, 20, 20]
 ```
 
-2026-11-22 17 → 2026-12-21 20（+3）
+2026-11-23 17 → 2026-12-22 20（+3）
 
 
 ---

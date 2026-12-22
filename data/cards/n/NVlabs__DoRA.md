@@ -1,6 +1,6 @@
 # NVlabs/DoRA
 
-⭐ 1,009 · Python · NOASSERTION · 推送 2026-03-24 · [GitHub](https://github.com/NVlabs/DoRA) · [官网](https://nbasyl.github.io/DoRA-project-page/) · 组织维护
+⭐ 1,010 · Python · NOASSERTION · 推送 2026-03-24 · [GitHub](https://github.com/NVlabs/DoRA) · [官网](https://nbasyl.github.io/DoRA-project-page/) · 组织维护
 
 **将预训练权重分解为幅度与方向进行微调的参数高效微调方法官方实现**
 
@@ -45,13 +45,13 @@ NVIDIA 研究团队发布的 DoRA（ICML 2024 Oral）官方 PyTorch 实现：将
 
 ```mermaid
 xychart-beta
-    title "NVlabs/DoRA 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-21"]
-    y-axis "stars" 1005 --> 1010
-    line [1007, 1006, 1007, 1008, 1009, 1009]
+    title "NVlabs/DoRA 星数(近 5 点)"
+    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-22"]
+    y-axis "stars" 1005 --> 1011
+    line [1006, 1007, 1008, 1009, 1010]
 ```
 
-2026-11-22 1,007 → 2026-12-21 1,009（+2）
+2026-11-23 1,006 → 2026-12-22 1,010（+4）
 
 
 ---

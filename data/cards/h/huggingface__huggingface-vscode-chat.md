@@ -1,6 +1,6 @@
 # huggingface/huggingface-vscode-chat
 
-⭐ 98 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface-vscode-chat) · 组织维护
+⭐ 97 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/huggingface-vscode-chat) · 组织维护
 
 **在 VS Code Copilot Chat 中接入 Hugging Face Inference Providers 的扩展**
 
@@ -44,12 +44,12 @@ Hugging Face 官方维护的 VS Code 扩展，将 Hugging Face Inference Provide
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-vscode-chat 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-21"]
-    y-axis "stars" 97 --> 100
-    line [99, 98, 98]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    y-axis "stars" 96 --> 100
+    line [99, 98, 97]
 ```
 
-2026-11-22 99 → 2026-12-21 98（-1）
+2026-11-23 99 → 2026-12-22 97（-2）
 
 
 ---

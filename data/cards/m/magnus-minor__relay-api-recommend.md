@@ -1,6 +1,6 @@
 # magnus-minor/relay-api-recommend
 
-⭐ 5 · 推送 2026-12-05 · [GitHub](https://github.com/magnus-minor/relay-api-recommend) · [官网](https://folkbench.com/?utm_source=github&utm_medium=repo&utm_campaign=relay-recommend) · 个人维护 · 中文 README
+⭐ 6 · 推送 2026-12-05 · [GitHub](https://github.com/magnus-minor/relay-api-recommend) · [官网](https://folkbench.com/?utm_source=github&utm_medium=repo&utm_campaign=relay-recommend) · 个人维护 · 中文 README
 
 **帮开发者挑选 Claude/GPT/Gemini API 中转站的选站指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "magnus-minor/relay-api-recommend 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-19", "2026-12-21"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-19", "2026-12-22"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-25 3 → 2026-12-21 5（+2）
+2026-11-25 3 → 2026-12-22 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
 **为 AI 编码 agent 提供 /retro 会话复盘的技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lufox-digital/retro-skill 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21"]
+    title "lufox-digital/retro-skill 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22"]
     y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37]
+    line [33, 34, 35, 36, 37, 37]
 ```
 
-2026-12-05 33 → 2026-12-21 37（+4）
+2026-12-05 33 → 2026-12-22 37（+4）
 
 
 ---

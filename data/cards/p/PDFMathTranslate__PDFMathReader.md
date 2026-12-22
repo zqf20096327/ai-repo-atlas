@@ -1,6 +1,6 @@
 # PDFMathTranslate/PDFMathReader
 
-⭐ 100 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护
+⭐ 101 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护
 
 **科研 PDF 实时翻译阅读器：保留版式读外文文献**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PDFMathTranslate/PDFMathReader 星数(近 10 点)"
-    x-axis ["2026-11-22", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21"]
+    title "PDFMathTranslate/PDFMathReader 星数(近 11 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22"]
     y-axis "stars" 98 --> 102
-    line [99, 100, 101, 100, 101, 100, 101, 100, 101, 100]
+    line [99, 100, 101, 100, 101, 100, 101, 100, 101, 100, 101]
 ```
 
-2026-11-22 99 → 2026-12-21 100（+1）
+2026-11-23 99 → 2026-12-22 101（+2）
 
 
 ---

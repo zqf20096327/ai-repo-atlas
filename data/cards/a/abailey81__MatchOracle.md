@@ -1,6 +1,6 @@
 # abailey81/MatchOracle
 
-⭐ 10 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/abailey81/MatchOracle) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-03-15 · [GitHub](https://github.com/abailey81/MatchOracle) · 个人维护
 
 **基于 13 个基学习器集成模型的英超比赛结果预测引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abailey81/MatchOracle 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-22 10 → 2026-12-21 10（+0）
+2026-11-23 10 → 2026-12-22 11（+1）
 
 
 ---

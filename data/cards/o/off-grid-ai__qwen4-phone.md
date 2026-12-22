@@ -1,6 +1,6 @@
 # off-grid-ai/qwen4-phone
 
-⭐ 76 · C · 推送 2026-12-15 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 个人维护
+⭐ 83 · C · 推送 2026-12-15 · [GitHub](https://github.com/off-grid-ai/qwen4-phone) · [官网](https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone) · 个人维护
 
 **把闲置 Android 手机变成可远程访问的本地 AI 推理服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "off-grid-ai/qwen4-phone 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 47 --> 78
-    line [49, 53, 60, 68, 71, 76]
+    title "off-grid-ai/qwen4-phone 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 46 --> 86
+    line [49, 53, 60, 68, 71, 76, 83]
 ```
 
-2026-12-16 49 → 2026-12-21 76（+27）
+2026-12-16 49 → 2026-12-22 83（+34）
 
 
 ---

@@ -1,6 +1,6 @@
 # Vela-Research/think-reason-learn
 
-⭐ 25 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Vela-Research/think-reason-learn) · [官网](https://thinkreasonlearn.com/) · 组织维护
 
 **面向预测任务的决策库：用 LLM 推理给出可解释预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vela-Research/think-reason-learn 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-17", "2026-12-20", "2026-12-22"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26]
 ```
 
-2026-11-22 22 → 2026-12-21 25（+3）
+2026-11-23 22 → 2026-12-22 26（+4）
 
 
 ---

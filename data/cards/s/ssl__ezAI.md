@@ -1,6 +1,6 @@
 # ssl/ezAI
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ssl/ezAI) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ssl/ezAI) · 个人维护
 
 **多账号聚合的本地 AI 聊天与代码 Agent 客户端**
 
@@ -47,12 +47,12 @@ ezAI 是一个本地优先的 AI 客户端应用：将 Claude、ChatGPT、Google
 ```mermaid
 xychart-beta
     title "ssl/ezAI 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-16 3 → 2026-12-21 4（+1）
+2026-12-16 3 → 2026-12-22 4（+1）
 
 
 ---

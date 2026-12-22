@@ -1,6 +1,6 @@
 # ooples/token-optimizer-mcp
 
-⭐ 610 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ooples/token-optimizer-mcp) · [官网](https://www.npmjs.com/package/@ooples/token-optimizer-mcp) · 个人维护
+⭐ 610 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ooples/token-optimizer-mcp) · [官网](https://www.npmjs.com/package/@ooples/token-optimizer-mcp) · 个人维护
 
 **为 AI 编码代理降低 token 成本的 hooks/proxy/MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ooples/token-optimizer-mcp 星数(近 16 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 588 --> 612
-    line [590, 591, 594, 595, 596, 597, 598, 599, 600, 604, 605, 606, 607, 609, 610, 610]
+    title "ooples/token-optimizer-mcp 星数(近 15 点)"
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 590 --> 611
+    line [591, 594, 595, 596, 597, 598, 599, 600, 604, 605, 606, 607, 609, 610, 610]
 ```
 
-2026-11-22 590 → 2026-12-21 610（+20）
+2026-11-23 591 → 2026-12-22 610（+19）
 
 
 ---

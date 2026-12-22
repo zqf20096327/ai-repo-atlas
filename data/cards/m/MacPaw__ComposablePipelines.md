@@ -1,6 +1,6 @@
 # MacPaw/ComposablePipelines
 
-⭐ 30 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/MacPaw/ComposablePipelines) · 组织维护
+⭐ 32 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/MacPaw/ComposablePipelines) · 组织维护
 
 **Swift 开发者的 AI 管线组合 DSL、IR 与编译器包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MacPaw/ComposablePipelines 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-18", "2026-12-21"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 32]
 ```
 
-2026-11-22 29 → 2026-12-21 30（+1）
+2026-11-23 29 → 2026-12-22 32（+3）
 
 
 ---

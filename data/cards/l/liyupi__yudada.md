@@ -1,6 +1,6 @@
 # liyupi/yudada
 
-⭐ 391 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yudada) · [官网](https://yudada.code-nav.cn) · 个人维护 · 中文 README
+⭐ 390 · Java · 推送 2026-11-23 · [GitHub](https://github.com/liyupi/yudada) · [官网](https://yudada.code-nav.cn) · 个人维护 · 中文 README
 
 **给全栈开发者的 AI 答题/测评应用平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liyupi/yudada 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-21"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-22"]
     y-axis "stars" 386 --> 392
-    line [387, 388, 391, 391]
+    line [387, 388, 391, 390]
 ```
 
-2026-11-25 387 → 2026-12-21 391（+4）
+2026-11-25 387 → 2026-12-22 390（+3）
 
 
 ---

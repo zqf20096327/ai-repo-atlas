@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdaptInfer/CompBioDatasetsForMachineLearning 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-21"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    title "AdaptInfer/CompBioDatasetsForMachineLearning 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 211 --> 213
+    line [212, 212]
 ```
 
-2026-11-22 211 → 2026-12-21 212（+1）
+2026-11-23 212 → 2026-12-22 212（+0）
 
 
 ---

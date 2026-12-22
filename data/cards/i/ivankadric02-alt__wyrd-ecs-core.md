@@ -1,6 +1,6 @@
 # ivankadric02-alt/wyrd-ecs-core
 
-⭐ 119 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/ivankadric02-alt/wyrd-ecs-core) · 个人维护
+⭐ 119 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/ivankadric02-alt/wyrd-ecs-core) · 个人维护
 
 **面向 AI 世界模型的 ECS 实时数据架构方案（概念蓝图）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ivankadric02-alt/wyrd-ecs-core 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-22"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-22 119 → 2026-12-21 119（+0）
+2026-11-23 119 → 2026-12-22 119（+0）
 
 
 ---

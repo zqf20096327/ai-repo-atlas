@@ -1,6 +1,6 @@
 # thePM001/AEP-agent-element-protocol
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/thePM001/AEP-agent-element-protocol) · [官网](https://aep.newlisbon.agency) · 个人维护
 
 **AI Agent 输出治理协议：未批准的模型动作不执行**
 
@@ -45,12 +45,12 @@ AEP v2.9 是一套确定性的 Agent 输出控制协议库：任何 Agent 提议
 ```mermaid
 xychart-beta
     title "thePM001/AEP-agent-element-protocol 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-21"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-22"]
     y-axis "stars" 10 --> 41
     line [12, 25, 32, 36, 38, 39, 39]
 ```
 
-2026-11-27 12 → 2026-12-21 39（+27）
+2026-11-27 12 → 2026-12-22 39（+27）
 
 
 ---

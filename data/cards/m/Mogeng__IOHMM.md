@@ -1,6 +1,6 @@
 # Mogeng/IOHMM
 
-⭐ 179 · Python · BSD-3-Clause · 推送 2026-05-23 · [GitHub](https://github.com/Mogeng/IOHMM) · 个人维护
+⭐ 180 · Python · BSD-3-Clause · 推送 2026-05-23 · [GitHub](https://github.com/Mogeng/IOHMM) · 个人维护
 
 **Python 的输入-输出隐马尔可夫模型（IOHMM）实现包**
 
@@ -45,12 +45,12 @@ Python 包，实现输入-输出隐马尔可夫模型：在标准 HMM 基础上�
 ```mermaid
 xychart-beta
     title "Mogeng/IOHMM 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 178 --> 180
-    line [179, 179]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 178 --> 181
+    line [179, 180]
 ```
 
-2026-11-22 179 → 2026-12-21 179（+0）
+2026-11-23 179 → 2026-12-22 180（+1）
 
 
 ---

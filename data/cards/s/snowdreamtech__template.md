@@ -1,6 +1,6 @@
 # snowdreamtech/template
 
-⭐ 15 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/snowdreamtech/template) · [官网](https://snowdreamtech.github.io/template/) · 组织维护 · 中文 README
+⭐ 15 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/snowdreamtech/template) · [官网](https://snowdreamtech.github.io/template/) · 组织维护 · 中文 README
 
 **面向多 AI IDE 协作的企业级项目基础模板（50+ IDE 规则统一）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snowdreamtech/template 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-13", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-22 16 → 2026-12-21 15（-1）
+2026-11-23 16 → 2026-12-22 15（-1）
 
 
 ---

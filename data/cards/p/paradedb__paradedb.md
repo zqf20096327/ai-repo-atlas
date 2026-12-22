@@ -1,16 +1,16 @@
 # paradedb/paradedb
 
-⭐ 9,622 · Rust · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
+⭐ 9,628 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/paradedb/paradedb) · [官网](https://paradedb.com) · 组织维护
 
-**面向应用数据、全文搜索、向量检索与分析的一体化 Postgres 扩展**
+**让 Postgres 一个库同时承担应用数据、全文搜索与向量检索**
 
-ParadeDB 以 Postgres 扩展形式提供，通过自定义索引为 Postgres 增加全文搜索与向量检索能力，支持 BM25 评分、分词过滤、高亮、过滤向量搜索、混合搜索、聚合与 JOIN，应用数据与搜索引擎共存于单一数据库并保留 SQL 与 ACID 事务。底层集成 Rust 生态库 Tantivy（搜索）与 Apache DataFusion（OLAP），通过 pgrx 桥接。提供 Docker 本地运行脚本，另有托管云与自托管部署选项，采用 AGPLv3 许可。
+以 Postgres 扩展（pg_search）形式提供的数据库增强方案：通过自定义索引在库内实现全文搜索、BM25 评分、高亮、分词、向量检索（含过滤向量搜索、距离度量、量化、pgvector 兼容）、混合搜索、聚合（列式存储、facets）与 JOIN，保持标准 SQL 与 ACID 事务。底层集成 Rust 生态的 Tantivy（搜索）与 Apache DataFusion（OLAP），通过 pgrx 桥接。提供 Docker 本地运行脚本、云端托管与自托管部署，采用 AGPLv3 许可并有商业授权通道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@ ParadeDB 以 Postgres 扩展形式提供，通过自定义索引为 Postgres 增
 
 ## 能力要点
 
-- pg_search 扩展提供 BM25 全文搜索与向量搜索
-- 支持混合搜索、过滤、聚合、列式存储与 JOIN
-- 基于 Tantivy 与 Apache DataFusion 的 Rust 依赖栈
-- 与多种 ORM/框架及 PaaS 平台集成
+- 以 Postgres 扩展形式提供 BM25 全文搜索与向量检索
+- 混合搜索与过滤向量搜索，兼容 pgvector
+- 聚合能力含列式存储、bucket/metrics 与 facets
+- 集成 Tantivy 与 Apache DataFusion 实现 OLAP 处理
 
 ## 适用场景
 
-- 为应用在同一 Postgres 中叠加全文与向量搜索
-- 构建需要 BM25 与向量混合检索的检索服务
-- 在 Postgres 上做聚合分析与 HTAP 负载
+- 用单个 Postgres 替代独立搜索引擎维护应用数据与检索
+- 在库内实现全文+向量混合搜索
+- 对结构化数据做带 facets 的聚合分析
+- 通过 ORM（Prisma/Django/SQLAlchemy 等）接入现有项目
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8:  One Postgres for your application data, full-text search, vector retrieval, and aggregations.
 > L33: ParadeDB upgrades Postgres with a custom index for fast full-text and vector search, BM25 scoring, filters, facets,
-> L40: - [x] Vector Search
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "paradedb/paradedb 星数(近 23 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"]
-    y-axis "stars" 9547 --> 9631
-    line [9554, 9555, 9559, 9568, 9572, 9573, 9571, 9573, 9579, 9584, 9591, 9593, 9594, 9600, 9602, 9604, 9606, 9612, 9617, 9620, 9622, 9624, 9622]
+    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    y-axis "stars" 9548 --> 9635
+    line [9555, 9559, 9568, 9572, 9573, 9571, 9573, 9579, 9584, 9591, 9593, 9594, 9600, 9602, 9604, 9606, 9612, 9617, 9620, 9622, 9624, 9622, 9628]
 ```
 
-2026-11-22 9,554 → 2026-12-21 9,622（+68）
+2026-11-23 9,555 → 2026-12-22 9,628（+73）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2628927f6cc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6bd6d264bd34` · [字段定义](../../DATASET.md)*

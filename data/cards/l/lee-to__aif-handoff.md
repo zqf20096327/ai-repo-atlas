@@ -1,6 +1,6 @@
 # lee-to/aif-handoff
 
-⭐ 318 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/lee-to/aif-handoff) · [官网](https://aif.cutcode.dev) · 个人维护
+⭐ 317 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/lee-to/aif-handoff) · [官网](https://aif.cutcode.dev) · 个人维护
 
 **AI 代理自动规划、实现、审查任务的看板工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lee-to/aif-handoff 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-22"]
     y-axis "stars" 311 --> 319
-    line [312, 313, 314, 316, 318, 318]
+    line [312, 313, 314, 316, 318, 317]
 ```
 
-2026-11-22 312 → 2026-12-21 318（+6）
+2026-11-23 312 → 2026-12-22 317（+5）
 
 
 ---

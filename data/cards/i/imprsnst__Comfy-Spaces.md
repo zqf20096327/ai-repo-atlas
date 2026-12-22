@@ -1,6 +1,6 @@
 # imprsnst/Comfy-Spaces
 
-⭐ 46 · TypeScript · MIT · 推送 2026-04-30 · [GitHub](https://github.com/imprsnst/Comfy-Spaces) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-04-30 · [GitHub](https://github.com/imprsnst/Comfy-Spaces) · 个人维护
 
 **隔离运行多个 ComfyUI 工作区的管理工具，含自定义节点依赖检查**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imprsnst/Comfy-Spaces 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-12-09", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
     y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    line [45, 46, 45]
 ```
 
-2026-11-22 45 → 2026-12-21 46（+1）
+2026-11-23 45 → 2026-12-22 45（+0）
 
 
 ---

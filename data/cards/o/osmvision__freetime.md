@@ -1,6 +1,6 @@
 # osmvision/freetime
 
-⭐ 5 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/osmvision/freetime) · [官网](https://osmvision.github.io/freetime/) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/osmvision/freetime) · [官网](https://osmvision.github.io/freetime/) · 个人维护
 
 **按时间/精力/预算推荐休闲活动的桌面与终端应用**
 
@@ -46,12 +46,12 @@ freetime 根据用户输入的可用时间、精力、同行者、是否外出�
 ```mermaid
 xychart-beta
     title "osmvision/freetime 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-11-23 4 → 2026-12-21 5（+1）
+2026-11-23 4 → 2026-12-22 5（+1）
 
 
 ---

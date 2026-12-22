@@ -1,6 +1,6 @@
 # autogluon/autogluon-assistant
 
-⭐ 317 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/autogluon/autogluon-assistant) · 组织维护
+⭐ 318 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/autogluon/autogluon-assistant) · 组织维护
 
 **多智能体自动完成端到端多模态机器学习工作流的系统**
 
@@ -45,12 +45,12 @@ AutoGluon Assistant（又名 MLZero）是由多智能体驱动的自动化机器
 ```mermaid
 xychart-beta
     title "autogluon/autogluon-assistant 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21"]
-    y-axis "stars" 313 --> 318
-    line [314, 315, 316, 317, 317]
+    x-axis ["2026-11-23", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-22"]
+    y-axis "stars" 313 --> 319
+    line [314, 315, 316, 317, 318]
 ```
 
-2026-11-22 314 → 2026-12-21 317（+3）
+2026-11-23 314 → 2026-12-22 318（+4）
 
 
 ---

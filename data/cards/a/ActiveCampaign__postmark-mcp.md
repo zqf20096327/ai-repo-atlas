@@ -1,6 +1,6 @@
 # ActiveCampaign/postmark-mcp
 
-⭐ 67 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ActiveCampaign/postmark-mcp) · [官网](https://postmarkapp.com/lp/mcp) · 组织维护
+⭐ 67 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ActiveCampaign/postmark-mcp) · [官网](https://postmarkapp.com/lp/mcp) · 组织维护
 
 **Postmark 官方 MCP 服务器：让 AI 助手收发与诊断事务邮件**
 
@@ -46,12 +46,12 @@ ActiveCampaign 官方提供的 Postmark MCP 服务器，以 npm 包和源码两�
 ```mermaid
 xychart-beta
     title "ActiveCampaign/postmark-mcp 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-21"]
+    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-22"]
     y-axis "stars" 63 --> 68
     line [64, 65, 66, 67, 67]
 ```
 
-2026-11-22 64 → 2026-12-21 67（+3）
+2026-11-23 64 → 2026-12-22 67（+3）
 
 
 ---

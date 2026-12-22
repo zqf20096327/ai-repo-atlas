@@ -1,6 +1,6 @@
 # JustMeme-wtf/justmeme-api
 
-⭐ 11 · MIT · 推送 2026-05-12 · [GitHub](https://github.com/JustMeme-wtf/justmeme-api) · [官网](https://justmeme.wtf/api-docs) · 个人维护
+⭐ 10 · MIT · 推送 2026-05-12 · [GitHub](https://github.com/JustMeme-wtf/justmeme-api) · [官网](https://justmeme.wtf/api-docs) · 个人维护
 
 **免费免鉴权的梗图模板 API，附 AI 生成梗图端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JustMeme-wtf/justmeme-api 星数(近 2 点)"
-    x-axis ["2026-11-22", "2026-12-21"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-23", "2026-12-22"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-22 11 → 2026-12-21 11（+0）
+2026-11-23 11 → 2026-12-22 10（-1）
 
 
 ---
