@@ -2,9 +2,9 @@
 
 ⭐ 244 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
-**开源桌面 agent：语音/文本/MCP 驱动电脑执行任务**
+**开源桌面代理：用语音/文字/MCP 让任意模型操控桌面应用**
 
-面向 macOS、Windows 和 Linux 的免费桌面 agent：用户说出或输入任务，agent 通过读取应用的无障碍树和截图、驱动原生接口来点击与输入，跨应用完成任务；提供屏幕顶部悬浮输入条、敏感操作前确认、鼠标触碰暂停等机制。模型可自选，包括本地 Ollama/LM Studio 或经 OpenRouter 的云端模型；Claude Code 等 MCP 客户端也能通过其 MCP server 驱动它。安装包为 macOS DMG、Windows setup .exe、Linux .deb，安装包未签名。
+Apache-2.0 许可的免费桌面 agent，覆盖 macOS、Windows、Linux。用户说或输入任务，代理通过点击和键入操作本机应用完成；读取应用的无障碍树与截图，一次模型调用可执行多步。支持任意模型（OpenRouter、Anthropic、OpenAI、Google、DeepSeek、Ollama、LM Studio 或 OpenAI 兼容服务器），本地模型无需 API key。提供 MCP server 供 Claude Code 等客户端驱动；发送/删除/支付等操作前询问，鼠标触碰暂停，Esc Esc 停止。提供安装包，也可源码运行。
 
 ## 筛选速览
 
@@ -15,32 +15,31 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 支持语音、文本与 MCP 三种任务输入方式，覆盖 macOS/Windows/Linux
-- 自研 agent (v2) 基于 openJiuwen DeepAgent，一次模型调用执行多步操作
-- 可接入任意模型，含本地 Ollama/LM Studio（无需 API key）
-- 提供 MCP server，供 Claude Code/Codex/Cursor 等客户端调用
+- 支持任意模型，含 Ollama/LM Studio 本地模型且无需 API key
+- MCP server 使 Claude Code、Codex、Cursor 等客户端可驱动桌面任务
+- 读取应用无障碍树与截图，单次模型调用执行多步
+- 危险操作前询问、Dry run 预览、鼠标触碰暂停
 
 ## 适用场景
 
-- 用一句话让 agent 跨应用填表、归档邮件、提交报销
-- 在支付、发送、删除等操作前让 agent 先向用户确认
-- 让 Claude Code 等 MCP 客户端通过工具直接操控桌面任务
-- 用本地模型在自有电脑上运行桌面自动化
+- 说一句话让代理填表单、归档邮件、提交报销申请
+- 通过 Claude Code 等 MCP 客户端发起桌面自动化任务
+- 用本地模型在本机运行桌面代理而不上云
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: **openSkydive is a free desktop agent for macOS, Windows and Linux.** Say or type a task, and an agent clicks
-> L62: The agent is openSkydive's own (v2), built on openJiuwen's `DeepAgent` and the native drivers of
-> L64: and screenshots, then clicks and types through those drivers. You pick the model.
+> L8: and types through your apps to do it. Use any model, including one that runs on your own computer with Ollama
+> L9: or LM Studio. Claude Code, Codex, Cursor and other MCP clients can drive it too.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `75651ff2f3e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9bceefa3be0c` · [字段定义](../../DATASET.md)*

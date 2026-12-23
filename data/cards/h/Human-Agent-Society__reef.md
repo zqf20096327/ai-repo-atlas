@@ -2,9 +2,9 @@
 
 ⭐ 7,617 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
 
-**让 agent 从使用反馈中持续自我改进的推理+训练基础设施**
+**让 agent 从使用反馈中持续自我改进的推理与训练基础设施**
 
-Reef 将 agent 视为 harness 与模型的组合，记录每次模型调用及其反馈（测试结果、评分、用户评级），再据此训练新的模型权重或演化 harness（提示词、规则、技能），并在 agent 不停机的情况下切换服务版本。学习闭环分四步：推理记录、样本生成、训练、评估上线。权重训练用 Slime/SGLang 或 Tinker（需 GPU），harness 演化只需模型 API 无需 GPU。通过 uv 从源码或 PyPI 安装，训练环节运行于 Docker 容器与 GPU 镜像。
+Reef 把 agent 视为 harness 与模型的组合，以服务形式运行在模型之前：记录每次模型调用及其反馈（测试结果、评分、用户报告），据此训练新的模型权重或演进 harness（提示、规则、技能），并在 agent 持续运行时切换所服务的版本。学习循环含推理、采样、训练、评估四步。权重训练需要 GPU 栈（Slime/SGLang）或 Tinker，harness 演进仅需模型 API。提供 PyPI 包 reef-infra 与源码安装方式。
 
 ## 筛选速览
 
@@ -16,31 +16,29 @@ Reef 将 agent 视为 harness 与模型的组合，记录每次模型调用及�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 推理-样本-训练-评估四步闭环，版本不停机切换
-- 权重训练（Slime/Tinker）与 harness 演化（GEPA/Meta-Harness）双路径
-- 通过 OpenAI 兼容 /v1/chat/completions 端点代理模型调用并记录回执
-- 内置 sft/tttd/sdpo/gepa/ace 等 10 种训练算法
+- 记录模型调用与反馈的 receipt 机制，并将反馈转为训练样本
+- 同时支持权重训练（Slime/Tinker）与无 GPU 的 harness 演进
+- 版本管理与评估：新版本经评估后上线，保留全部版本历史
+- 内置 sft、tttd、gepa、ace 等多种训练/演进算法
 
 ## 适用场景
 
-- 让线上 agent 从用户使用中持续改进模型权重
-- 用模型 API 无 GPU 演化编码 agent 的规则与技能
-- 需要科学发现类任务上的 test-time training 流程
-- 为 agent 服务做模型版本管理与流量切分
+- 让生产环境中的 agent 从用户反馈里持续改进模型或提示
+- 在无 GPU 条件下用模型 API 演进编码 agent 的技能与规则
+- 搭建从推理到训练再到评估的在线学习闭环
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: An AI agent is a harness and a model. Reef encompasses both. It records each model call and the feedback on it, suc
 > L98: |Ability|Inference engine (vLLM, SGLang, …)|RL training framework (Slime, veRL, AReaL, …)|**Reef**|
-> L119: ## 📦 Installation
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3ed2e1ab7953` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cbdc09e1f22f` · [字段定义](../../DATASET.md)*

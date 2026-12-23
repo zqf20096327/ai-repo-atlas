@@ -2,9 +2,9 @@
 
 ⭐ 18,094 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
 
-**Python 实时语音与多模态 AI Agent 开发框架**
+**实时语音与多模态 AI 代理的开源 Python 构建框架**
 
-pipecat 是一个用于构建实时语音与多模态对话 Agent 的开源 Python 框架：以可组合管线编排语音识别、文本转语音、LLM 调用、传输层（WebSocket/WebRTC）与会话逻辑，支持单 Agent 或跨进程/跨机器的多 Agent 协作（handoff、并行分发、共享总线）。默认只装核心框架，按需以 extras 添加第三方 AI 服务；配套 JavaScript/React/Swift/Kotlin 等客户端 SDK、CLI 脚手架与部署工具、Pipecat Flows 结构化对话组件。要求 Python 3.11–3.14。
+pipecat 是一个用于构建实时语音和多模态对话代理的 Python 框架，支持单代理或多代理系统（handoff、并行 fan-out、共享总线、跨进程分布式部署）。框架按管道组织语音识别、TTS、LLM、传输（WebRTC/WebSocket）等组件；维护方 Daily 提供多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）、CLI 脚手架与 Pipecat Cloud 部署，并通过 extras 按需安装第三方服务依赖。运行要求 Python 3.11–3.14。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@ pipecat 是一个用于构建实时语音与多模态对话 Agent 的开源 Pyth
 
 ## 能力要点
 
-- 可组合管线编排 STT/TTS/LLM/传输层，支持单机与分布式多 Agent
-- 语音优先：集成语音识别、TTS 与会话处理，低延迟传输（WebSocket/WebRTC）
-- 多平台客户端 SDK（JavaScript/React/Swift/Kotlin/C++/ESP32）
-- CLI 脚手架与 Pipecat Cloud 部署，Pipecat Flows 结构化对话
+- 语音/视频管道编排：STT、LLM、TTS、传输组件可组合
+- 多代理系统：handoff、并行 fan-out、sidecar、分布式部署
+- 内置 Pipecat Flows 结构化对话与多平台客户端 SDK
+- CLI 脚手架项目并支持部署到 Pipecat Cloud
 
 ## 适用场景
 
-- 构建电话客服或外呼语音 Agent（对接 Twilio 等）
-- 开发流式语音助手与 AI 陪伴类应用
-- 搭建语音+视频+图像的多模态交互界面
-- 组合多个专职 Agent 的复杂对话系统
+- 构建电话客服/外呼语音机器人
+- 开发带语音与视频的多模态对话助手
+- 搭建多代理协作的复杂对话系统
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` `多智能体` `多模态` · 领域:Agent 开发
+`语音 Agent` `多模态` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Pipecat** is an open-source Python framework for building real-time voice and multimodal conversational agents. Bu
 > L24: - **Pluggable**: Supports many AI services and tools
-> L87: ## 🧩 Available services
+> L92: |LLMs|Anthropic, AWS, Azure, Baseten, Cerebras, Crusoe, Deepgram, DeepSeek, Fireworks AI, Gemini, Grok, Groq, Incep
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `88d6e3d30f06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `17b3ca490a51` · [字段定义](../../DATASET.md)*

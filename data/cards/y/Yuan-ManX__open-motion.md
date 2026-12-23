@@ -2,9 +2,9 @@
 
 ⭐ 279 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Yuan-ManX/open-motion) · [官网](https://yuan-manx.github.io/open-motion/) · 个人维护 · 中文 README
 
-**给设计师/开发者的 AI 原生动效编辑器：描述场景生成可编辑动画时间线**
+**AI 原生动效编辑器：Agent 起草，逐帧精调动画与 3D 标题**
 
-开源的 AI 原生动效编辑器：用户输入自然语言描述，Motion Agent 将请求拆解为图层与动画步骤并生成计划，用户随后可在画布、图层栈、多轨时间线与曲线编辑器中逐帧接管调整。提供模板、Motion DNA（跨图层迁移运动）、Smart Timeline（时长与缓动建议）、Shader Studio 等机制；支持导出 CSS/React/Framer/JSON/Lottie、渲染 MP4/WebM/GIF、打包为可复用动效 skill。本地运行需 Node.js 22.12+ 与 npm，视频渲染依赖 Chrome/Chromium 与 FFmpeg，连接模型需自配 provider 密钥。
+开源的 AI 原生动效编辑器，面向动态文字、数据故事与 3D 标题的动画制作。关键机制是 Agent 对话起草与人工精调结合：用户在设置中接入模型，用自然语言生成或调整图层、关键帧与相机路径，并通过 Review/Run plan 流程在执行前检查步骤；内置 Mock agent 处理预设请求，本地重定时与混剪无需 API key。支持导入 GLB 网格，导出 MP4/WebM/GIF、独立 HTML，以及 CSS/React/Framer/Lottie/JSON 等 UI 动效格式。本地运行需 Node.js 22.12+ 与 npm，离线视频渲染需 Chrome/Chromium 与 FFmpeg。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Motion Agent 将自然语言拆解为图层与动画步骤，生成可编辑时间线
-- 支持导出 HTML/CSS/React/Framer/JSON/Lottie，渲染 MP4/WebM/GIF
-- Motion DNA 可跨图层比较并迁移时序、缓动与变换
-- 内置 Mock agent 无需 API key 即可体验预设命令
+- Agent 对话起草动画，人工精调图层、关键帧与相机
+- 本地重定时与混剪无需 API key，内置 Mock agent 处理预设请求
+- 导出 MP4/WebM/GIF、独立 HTML 及 CSS/React/Framer/Lottie/JSON
+- 支持 GLB 网格导入与相机关键帧、光照调节
 
 ## 适用场景
 
-- 为产品落地页生成并微调动效，导出 CSS 或 React
-- 为应用制作动画并导出 Lottie/JSON 在目标播放器验证
-- 制作片头、演示或循环动画并渲染为视频
-- 将一套动效节奏打包为可复用的 motion skill
+- 用一句话为 20 个圆环生成分层错开的动画节奏
+- 把可编辑分镜渲染成短片并逐帧对比修改前后
+- 为 UI 动效导出 CSS/React/Lottie 并在目标播放器中核对
+- 离线浏览器中回放、对比 reduced-motion 并添加帧备注
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:创意工具/动效设计
 
 ## 证据(README 行号)
 
-> L4:  An open-source, AI-native motion editor. Describe a scene, then take control of every layer and keyframe.
-> L17: The **Motion Agent** breaks the request into layers and animation steps. Follow the plan in chat, then take over on
-> L60:  Run the editor locally · Node.js 22.12+ and npm
+> L4:  An open-source, AI-native motion editor for animated type, data stories and 3D titles. Draft with the Agent, then f
+> L85: - **AI generation** — Connect a model in **Settings** for custom scenes and open-ended edits. The built-in Mock age
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d29b690f6598` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `54b838db797c` · [字段定义](../../DATASET.md)*

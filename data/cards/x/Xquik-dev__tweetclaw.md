@@ -2,9 +2,9 @@
 
 ⭐ 98 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
-**给 OpenClaw 用的 X (Twitter) 数据与机器人插件**
+**给 OpenClaw agent 提供 X (Twitter) 搜索/抓取/发推能力的插件**
 
-TweetClaw 将 Xquik 的 X (Twitter) 数据 API 与抓取服务以 OpenClaw 插件形式接入：按日期搜索推文、抓取推文、导出关注者、发推/回复、监控账号与关键词并推送 webhook。公共读取按结果计费（$0.00015/条），无需 X 开发者账号，仅需 Xquik API key 或 MPP/USDC 按次支付；写入、私信回复与账号操作需逐次审批。插件含免费本地目录工具 `explore`，另提供 MCP 端点与 npm/ClawHub/skills.sh 多种安装途径。
+TweetClaw 是 OpenClaw 的 X (Twitter) 数据 API 插件与 Twitter 机器人工具：提供推文按日期搜索、抓取、关注者导出、账号与关键词监控、发推与回复等能力，读取走 Xquik 托管的 REST/MCP 接口，写操作连接已登录的 X 账号且每次写动作需人工批准。计费按量（每条结果 $0.00015），支持 API key 预付、MPP/USDC 直付与访客钱包。插件经 ClawHub/npm 安装，另提供 SKILL.md 与 4 个命令（/xstatus、/xtrends 等）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 与抓取服务以 OpenClaw 插�
 
 ## 能力要点
 
-- 无需 X 开发者账号即可执行 X 高级搜索与抓取
-- 写入/私信/账号操作经 OpenClaw 双门控（工具暴露 + 逐次审批）
-- MPP HTTP 402 以 Tempo USDC 无账号按次支付固定价格路由
-- 带轮询监控（60 秒）与签名 webhook 事件推送
+- 搜索/抓取推文、导出关注者、监控账号与关键词、发推回复
+- 双工具设计：本地免费目录 `explore` 与计费调用 `tweetclaw`，写操作逐次审批
+- 三种付费方式：Xquik API key 预付、MPP HTTP 402（Tempo USDC）、预付访客钱包
+- 支持 ClawHub/npm/Skills.sh 安装与版本固定，含 MCP 远程接入端点
 
 ## 适用场景
 
-- 让 agent 用自然语言搜索推文并导出账号关注者
-- 经审批后自动回复、发推与监控关键词告警
-- 无 X 开发者账号时以按次付费方式读取推文数据
+- 让 agent 无 X 开发者账号运行高级搜索并抓取推文
+- 导出指定账号的关注者/关注列表
+- 为账号配置带人工审批的发推与 DM 自动回复
+- 监控关键词并生成趋势报告
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 与抓取服务以 OpenClaw 插�
 
 ## 证据(README 行号)
 
-> L6: TweetClaw brings the Xquik X (Twitter) data API & Twitter scraper to OpenClaw.
+> L6: TweetClaw brings the Xquik X (Twitter) data API and Twitter scraper to OpenClaw, documented at docs.xquik.com.
 > L133: TweetClaw is an OpenClaw plugin, not an MCP server.
-> L22: ## Install the OpenClaw Twitter plugin
+> L135: Code Mode loads 4 tools (`docs`, `search`, `execute`, and `whoami`) to keep agent context small.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `798b9d078d6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1008d3180647` · [字段定义](../../DATASET.md)*

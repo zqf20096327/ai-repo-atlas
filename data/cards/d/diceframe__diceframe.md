@@ -2,9 +2,9 @@
 
 ⭐ 203 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/diceframe/diceframe) · [官网](https://diceframe.com) · 组织维护 · 中文 README
 
-**可自部署的 AI 跑团引擎，让玩家用浏览器跑 COC/DND 等团**
+**自部署 AI 跑团引擎：多规则 TRPG 主持与多人游玩**
 
-DiceFrame 是一个可自部署的 AI 桌面角色扮演（TRPG）引擎，支持 D&D、CoC 及自定义规则。用户在浏览器中自然语言描述行动，系统执行自动骰子检定并生成 GM 回复；支持多人房间与共享游戏状态、世界书与冒险构建、角色卡复用、战役摘要与可选记忆召回、文本转语音，以及插件与群聊 Bot。运行依赖配置一个 OpenAI 兼容的 Chat Completions 端点作为模型后端。Windows 提供安装包/便携版，亦可用 Docker 或源码部署。
+DiceFrame 是一个可自托管的桌面角色扮演游戏（TRPG）引擎，支持 D&D、COC 及自定义规则，提供浏览器多人 WebUI、邀请加入与共享游戏状态。玩家用自然语言描述行动，由规则引擎执行骰子检定与角色状态追踪；支持世界书与冒险构建、导入脚本/PDF/模组、AI 辅助生成角色卡与世界观、长战役摘要、记忆召回与文本转语音，并可扩展插件与群聊 Bot。安装提供 Windows 安装包/便携版、Docker 与源码三种方式，运行需配置 OpenAI 兼容的模型端点。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DiceFrame 是一个可自部署的 AI 桌面角色扮演（TRPG）引擎，支�
 
 ## 能力要点
 
-- 自然语言行动触发自动骰子检定与状态追踪
-- 多人 Web UI：邀请加入、共享游戏状态
-- 世界书、冒险构建与导入脚本/PDF/支持的模组
-- 插件系统、群聊 Bot 与 owner-only DF Agent
+- 支持 D&D/CoC/自定义规则的自然语言行动与自动骰子检定
+- 多人 WebUI，邀请加入并共享游戏状态
+- 世界书/冒险构建，可导入脚本、PDF 与受支持的模组
+- 插件系统与群聊 Bot，含 owner-only DF Agent 审核操作
 
 ## 适用场景
 
-- 和朋友自部署开一局 COC 或 DND 团
-- 用 AI 辅助创建世界、规则和角色卡
-- 通过群聊 Bot 接入跑团流程
+- 自托管一个可以和朋友联机跑 COC/DND 团的平台
+- 用 AI 生成世界书、角色卡和自定义规则来开新战役
+- 跑长团时用摘要和记忆召回延续剧情，顺便开个群聊 Bot
 
 ## 场景标签
 
-`聊天机器人` `语音合成` · 领域:对话与助手
+ · 领域:游戏/TRPG 平台
 
 ## 证据(README 行号)
 
 > L9: DiceFrame is a self-hostable **AI tabletop RPG engine** supporting **D&D / CoC / custom rules** with a **multiplayer
-> L11: A play round: type an action, reveal an automatic dice check, and receive the GM reply
+> L17: - Describe actions naturally; rules handle automatic dice checks and character state.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3c4866b8ed2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `baf8b62428d6` · [字段定义](../../DATASET.md)*

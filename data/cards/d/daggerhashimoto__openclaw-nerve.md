@@ -2,9 +2,9 @@
 
 ⭐ 874 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**给 OpenClaw 用户的多 agent 实时网页控制台**
+**OpenClaw 的实时 Web 控制台：语音、看板、会话与用量管理**
 
-面向 OpenClaw gateway 的自托管 Web 控制面：浏览器中提供流式对话、语音（本地 Whisper 转写、唤醒词、四种 TTS）、多 agent 编队管理（每个 agent 有独立工作区/子代理/记忆）、kanban 任务板、cron 会话视图、工作区文件编辑、内联图表与 token 用量/成本可见性。需 OpenClaw gateway 与 Node.js 22+，提供一键安装脚本或手动 git clone + npm 构建，默认绑定 127.0.0.1，暴露网络需开启密码认证。
+以浏览器界面运行在 OpenClaw 网关之前的控制平面：提供流式聊天、语音输入与 TTS、每个 agent 独立的工作区文件浏览器与编辑器、子代理会话树、kanban 任务板、cron 调度、审批/评审流程，以及 token 用量与成本跟踪。通过 WS/SSE/REST 代理网关接口，绑定 127.0.0.1 运行，支持密码认证。需 Node.js 22+、git 与 openclaw CLI 及一个 OpenClaw 网关，支持本地/混合/云端部署，提供脚本安装与手动源码安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 单一控制面：工作区、子代理、会话树、身份与技能检查
-- 语音内置：Push-to-talk、唤醒词、本地 Whisper 转写、四种 TTS 提供商
-- kanban 工作流、review 流程、proposal 收件箱与 cron 调度
-- 用量可观测：token、成本、上下文压力与 plan limits
+- 多 agent 单一控制平面：工作区、记忆、会话树、看板与审批流
+- 语音交互：push-to-talk、唤醒词、本地 Whisper 转写、多 TTS 提供方
+- 内联图表、diff、地图、公式等富输出渲染与 live 工作区编辑
+- token 用量、成本、上下文压力与 Claude Code/Codex 计划额度可见
 
 ## 适用场景
 
-- 在浏览器里同时操作多个 OpenClaw agent 而不翻聊天记录
-- 把任务派到看板上让 agent 执行并审批结果
-- 语音与 agent 对话并查看内联图表/地图输出
-- 跟踪长任务的 token 花费与上下文压力
+- 在浏览器里集中管理多个 OpenClaw agent 的会话与任务
+- 通过看板给 agent 派活并审批其提交的结果
+- 跟踪长时间任务的 token 消耗与成本
+- 用语音与 agent 对话并获取图表/地图等富格式回复
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L34: The moment you care about visibility, control and coordination over your agents, the thread gets too small. You wan
 > L173: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
 > L183: OpenClaw remains the engine. Nerve gives it a cockpit.
+> L118: **Requires:** Node.js 22+ (OpenClaw itself needs 24.16+, so use Node.js 24 where both run), git and the `openclaw`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cda1a606afad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e8ea23f218a4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 105 · PHP · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iazaran/trace-replay) · [官网](https://iazaran.github.io/trace-replay/) · 个人维护
 
-**Laravel 应用的步骤级追踪、HTTP 回放与 AI 调试提示生成包**
+**为 Laravel 提供步骤级追踪、HTTP 确定性重放与 AI 调试提示**
 
-面向 Laravel 应用的执行追踪包：通过 TraceReplay::step() 等 API 手动插桩，或经中间件自动追踪 HTTP 请求、队列任务与 Artisan 命令，记录每步耗时、内存、DB 查询与错误，并以瀑布时间线仪表盘展示。支持确定性 HTTP 回放（默认阻止变更类方法、剥离敏感头、JSON diff）与敏感字段掩码。对失败 trace 生成结构化 AI 修复提示，无需 API key 即可复制使用；配置驱动后可在仪表盘内直接调用。另提供面向 AI agent 的 JSON-RPC API。
+面向 Laravel 应用的执行追踪包：通过 TraceReplay::step() 手动插桩或中间件自动追踪 HTTP 请求、队列任务与 Artisan 命令，记录每步耗时、内存、DB 查询与状态快照，在自带仪表盘中以瀑布时间线展示，并可安全重放已捕获的 HTTP 请求（默认阻断变更类方法、剥离敏感头）。失败追踪可一键生成结构化 AI 修复提示，无需 API key 即可复制到外部助手；配置驱动后也可直接在仪表盘内获取模型回答，并对外暴露 MCP JSON-RPC 端点供 AI agent 调用。安装走 Composer，数据保留支持定时清理。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 步骤级追踪与瀑布时间线仪表盘，含失败通知与概率采样
-- 确定性 HTTP 回放：默认阻止非 GET、剥离敏感头、输出 JSON diff
-- AI Fix Prompt 无需 API key，可复制到任意 AI 助手使用
-- 面向 AI agent 的 JSON-RPC 2.0 端点（list_traces/generate_fix_prompt 等 4 个方法）
+- 步骤级追踪：手动插桩 API 与队列/Artisan 自动追踪，瀑布时间线 UI
+- 确定性 HTTP 重放：默认阻断非 GET 方法、限制目标主机、剥离敏感头
+- AI Fix Prompt 生成无需 API key；可选 OpenAI/Anthropic/Ollama 驱动直连
+- PII/敏感字段脱敏、概率采样、多租户作用域、W3C Traceparent 支持
 
 ## 适用场景
 
-- 排查 Laravel 复杂业务流程中哪一步出错、耗时多少
-- 在生产低干扰下以采样方式追踪请求并脱敏存储
-- 将失败 trace 的执行上下文交给 AI 助手生成修复建议
-- 测试中用 fake() 与断言验证插桩是否生效
+- 排查 Laravel 生产环境复杂业务流程的失败与慢请求
+- 重放线上捕获的 HTTP 请求并对比响应 JSON 差异
+- 将失败追踪上下文交给 ChatGPT/Claude 生成修复建议
+- 通过 MCP 端点让自主 AI agent 查询追踪与触发重放
 
 ## 场景标签
 
- · 领域:开发工具/调试与追踪
+ · 领域:开发工具/Web 开发调试
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `1f3b689fabfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `95381bd2930c` · [字段定义](../../DATASET.md)*

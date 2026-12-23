@@ -2,9 +2,9 @@
 
 ⭐ 262 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 用户加第二模型审批复核插件**
+**DeepSeek Harness 审批链上的第二模型只读复核插件**
 
-面向 DeepSeek Harness 的社区审批插件：当工具调用越过沙箱边界并命中 ai 策略时，只读审查子代理（或本地 Phocinae 决策模型）读取工作区证据与脱敏参数，返回带理由的结构化 allow/deny 裁决。超时/崩溃按 fallbackPolicy 默认失败关闭，全链路写入会话日志可回放。通过 dsh plugin 安装，需宿主 >=0.3.0-rc.4、Node >=24.9.0，声明自身为建议性策略而非安全内核。
+面向 DeepSeek Harness 宿主的社区插件（与 DeepSeek 官方无关）：当动作越过沙箱边界且命中 ai 策略时，启动只读审查子代理（仅 read/glob/grep）读取工作区证据与脱敏参数，返回 {decision, reason, riskLevel} 结构化裁决；超时/崩溃/畸形输出按 fallbackPolicy 失败关闭。可选本机 Phocinae 非生成式决策后端。审计事件写入会话日志可完整回放；附 dsh-eval 评估 CLI 与独立 MCP 服务器。声明为建议性策略、非安全内核，要求宿主 0.3.0-rc.4 与 Node 24.9.x。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 只读审查子代理返回结构化裁决 {decision, reason, riskLevel}
-- 失败关闭：超时/崩溃/畸形输出默认 rejected 收口
-- 全链路审计事件可从会话日志完整回放
-- 可选本地 Phocinae 后端无需 API key，支持 36 个配置键
+- 只读审查子代理返回结构化 allow/deny 裁决，拒绝理由反馈给调用模型
+- 失败关闭默认策略与可审计标记（[auto-review] 系列注入）
+- 可选本机 Phocinae 后端：91 命令基准 58 条破坏性命令 0 条放行
+- 附 dsh-eval 评估 CLI 与供 Claude Desktop/Codex 消费的 MCP 服务器
 
 ## 适用场景
 
-- 让第二模型复核 agent 的 bash/write 等越界操作
-- 需要可审计的自动化审批决策链
-- 不想每次手动确认低风险工具调用的开发者
+- 让第二模型复核 AI 代理越界执行 bash/write 的审批请求
+- 为代理工具调用建立可从会话日志重建的审计链
+- 用 dsh-eval 在 CI 中对代理会话做回归与压测断言
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11: 面向 DeepSeek Harness 的第二模型 AI 审批插件：当动作越过沙箱边界，一个只读审查子代理（或本地 Phocinae 决策模型）读取证据并返回带理由的裁决，默认失败关闭。在 `>=0.3.0-rc.4` 宿主上开箱
-> L92: 1. **官方接缝** —— 只认领解析为 `ai` 策略的请求，其余一律经 `next()` 委派，人类审批链永不短路。
+> L31: `dsh-auto-review` 的核心是 **DeepSeek Harness 审批审查插件**（随包另附两个可选伴生 CLI：`dsh-eval` 代理评估引擎与 `dsh-auto-review-mcp` 规则缓存版独立 
+> L92: `dsh-auto-review` 在 `approval/request` answerer 链上加入第二模型：
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c5230f1aa8d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a7db7782ab7c` · [字段定义](../../DATASET.md)*

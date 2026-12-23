@@ -2,9 +2,9 @@
 
 ⭐ 89 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
 
-**给本地 LLM 用户的 llama.cpp 服务器桌面启动与管理工具**
+**跨平台桌面工具：图形化管理 llama.cpp llama-server 实例**
 
-基于 Avalonia UI 与 .NET 8 的跨平台桌面应用，用于启动和管理多个 llama.cpp llama-server 实例。功能包括：启动配置档案、从应用内下载 llama.cpp 构建与 HuggingFace 模型（支持 .part 断点续传）、读取 GGUF 元数据与张量表估算 VRAM 占用并在启动前给出判定、多实例管理（健康轮询、每秒 token 统计、崩溃自动重启、系统托盘）、基准测试运行与保存对比、为模型配置 MCP 服务器以在 llama.cpp WebUI 中调用外部工具。Windows、Linux、macOS 可用。
+基于 Avalonia UI 与 .NET 10 的桌面应用，用于启动和管理 llama.cpp llama-server 实例：提供启动配置（模型路径、HuggingFace 下载、网络/API Key）、模型与生成参数的图形化设置、基于 GGUF 元数据的显存占用估算与可行性提示、多实例并行管理与实时推理统计、基准测试运行与对比，以及为模型附加 MCP 服务器调用外部工具。通过解析 `llama-server --help` 自动检测当前构建支持的参数，内置帮助可离线使用。支持 Windows、Linux、macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取 GGUF 元数据与张量表，启动前估算模型是否装入当前可用 VRAM
-- HuggingFace 下载器支持搜索、量化列表、断点续传与 gated 仓库 token
-- 多实例管理：/health 轮询、推理速率统计、崩溃重启、进程树清理
-- 基准测试记录 /metrics 与 token 速率，支持 Markdown 报告对比与导出
+- 图形化配置并启动多个 llama-server 实例，支持启动/停止/自动重启/托盘控制
+- 读取 GGUF 元数据与张量表，给出 VRAM 占用分解与启动前适配判定
+- 从 HuggingFace 搜索并下载 .gguf 模型，支持断点续传与门控仓库 token
+- 基准测试记录 /metrics 与每秒 token 数，支持多运行对比并导出 Markdown
 
 ## 适用场景
 
-- 本地运行多个 llama-server 实例并逐一切换配置档案
-- 下载模型前判断自己的显卡能否装下该量化版本
-- 对不同的启动参数做基准测试并保存对比报告
-- 给本地模型挂 MCP 工具服务器在 WebUI 中调用
+- 本地管理多个 llama-server 实例及其启动配置
+- 下载模型前估算显存占用，判断能否在当前显卡上运行
+- 对不同参数配置做基准测试并对比性能
+- 为本地模型配置 MCP 服务器以调用外部工具
 
 ## 场景标签
 
- · 领域:LLM 推理基础设施/本地部署工具
+ · 领域:LLM 基础设施/本地推理管理
 
 ## 证据(README 行号)
 
 > L14: A cross-platform desktop application for launching and managing llama.cpp server instances with an intuitive graphi
-> L16: Built with Avalonia UI and .NET 8.
+> L16: Built with Avalonia UI and .NET 10.
 > L111: ### Multi-Instance Server Management
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `a180e31d043c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `688e9f4986fb` · [字段定义](../../DATASET.md)*

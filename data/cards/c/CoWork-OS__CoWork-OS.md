@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 584 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
+⭐ 584 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
 
-**本地运行的桌面 AI agent，替代 Claude Cowork 执行文件/邮件/浏览器任务**
+**本地运行的桌面 AI agent，Claude Cowork 开源替代**
 
-面向 macOS 与 Windows 的开源桌面 AI agent 应用：在用户本机运行，操作文件、文档、浏览器、邮箱与定时任务，产出表格、报告等成品文件。关键机制包括时间线展示每步操作、Ask for approval 等访问档案控制风险动作审批、本地 markdown 记忆、Bot 定时任务，以及通过 Telegram/Slack/Discord/WhatsApp 收发消息。模型可自带 API key 或经 Ollama/LM Studio 本地运行。安装包未经 Apple 公证或 Windows 代码签名，首次运行需手动放行。
+面向 macOS 与 Windows 的开源桌面 AI agent 应用，在本机执行文件处理、文档表格生成、浏览器研究、邮件分拣起草与定时 bot 等任务。模型可自选：粘贴 API key、OpenRouter 登录或经 Ollama/LM Studio 运行本地模型。关键机制包括时间线可视化每步操作、访问档位（默认 Ask for approval）在工作区外动作前请求确认、本地 git 存储的 markdown 记忆、以及从 Hermes/OpenClaw/Claude Code/Cursor 导入既有配置。安装器未经公证或代码签名。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本机运行，支持自带 API key 或 Ollama/LM Studio 本地模型
-- 时间线可见每步操作，默认 Ask for profile 在越界动作前请求批准
-- 支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置
-- 通过 WhatsApp/Telegram/Slack/Discord 收发消息的定时 Bot
+- 每个动作实时可见，工作区外操作（发送/网络/凭据）先经审批卡确认
+- 多模型接入：OpenRouter 免 key 免费模型、ChatGPT 登录、Ollama/LM Studio 本地模型、各家 API key
+- 支持 Telegram/Slack/Discord/WhatsApp 频道接入的定时 bot
+- 记忆以本地 git 文件夹中的 markdown 存储，可读可改可删
 
 ## 适用场景
 
-- 把一堆发票整理成带汇总的电子表格
-- 让 agent 分拣邮件并起草回复，发送前由我批准
-- 定时 Bot 每天向 Telegram/Slack 发摘要
-- 在本机跑本地模型处理私人文件，数据不出机器
+- 把一堆发票文件整理成带汇总的电子表格
+- 让 agent 分拣邮箱并起草回复，发送前逐条批准
+- 在可视浏览器窗口里跑调研并回收带来源的报告
+- 给 bot 排程，每天定时在 Telegram/Slack 发摘要
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  The free, open-source Claude Cowork alternative that runs on your own machine.
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
 > L43: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
+> L95: 2. **Pick a model.** Choose **Continue with OpenRouter** for free models with no API key to copy (from 0.5.61), sig
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64f3e5924159` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b23924961ba6` · [字段定义](../../DATASET.md)*

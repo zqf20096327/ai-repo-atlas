@@ -2,9 +2,9 @@
 
 ⭐ 205 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
-**给 Windows/Linux 用户的本地 LLM 一键推理与 OpenAI 兼容 API 网关**
+**给 Windows/Linux 用户一键本地运行 LLM 并提供 OpenAI 兼容 API 的桌面工具**
 
-Tauri/Rust 桌面应用加命令行，下载 Hugging Face（可选 ModelScope）上的 GGUF/safetensors 模型，先读文件头判断本机硬件能否运行并给出显存与量化建议，再启动内置推理引擎（llama.cpp、Strata、PolyStrata、Basalt，含 CUDA/AMD HIP 构建），在固定的 127.0.0.1:17870 地址提供 OpenAI 兼容与 Anthropic Messages 接口。带每秒采样的速度/显存监视、引擎基准对比、一键可回滚的引擎更新、可选 LAN 共享与管理页。Windows 免管理员安装，Linux 需 glibc 2.39+。
+Plinth 是桌面应用加命令行，运行本地语言模型：从 Hugging Face 读取 GGUF/safetensors 头部判断本机能否运行某模型、估计显存并推荐量化档，校验下载（SHA-256、可断点续传、内容寻址硬链接导入）后启动推理引擎。对外暴露固定的本地地址 http://127.0.0.1:17870/v1（OpenAI 兼容，另有 Anthropic Messages 格式转换），供 Cherry Studio、Chatbox、VS Code、Open WebUI、Claude Code 等客户端接入。支持实时监控速度与显存、内置引擎基准测试、多实例网关与嵌入端点。限制：同一时间运行一个模型（可通过实例网关并存多模型），Linux 对部分引擎为尽力支持。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Tauri/Rust 桌面应用加命令行，下载 Hugging Face（可选 ModelScope）
 
 ## 能力要点
 
-- 下载前读取模型头文件判断硬件兼容性与所需显存
-- 固定本地地址提供 OpenAI 兼容与 Anthropic Messages API
-- 内置引擎基准测试与一键更新/回滚机制
-- SHA-256 校验、断点续传与内容寻址硬链接导入
+- 下载前读取模型头部判断本机兼容性并推荐量化
+- 固定本地端口提供 OpenAI 兼容与 Anthropic Messages API
+- 实时监控 prefill/decode 速度、VRAM 并内置引擎基准测试
+- 支持多实例网关并发与 /v1/embeddings 端点
 
 ## 适用场景
 
-- 在 Windows/Linux 上一键运行本地模型并通过 API 接入客户端
-- 为 Cherry Studio、Chatbox、VS Code、Claude Code 等提供统一本地后端
-- 下载前评估模型在本机 GPU 上的可运行性与量化选择
-- 在可信局域网内共享模型服务并管理连接设备
+- 在本机一键下载并运行 Hugging Face 上的 GGUF 模型
+- 给本地聊天客户端和编码工具提供一个固定的 API 地址
+- 对比不同推理引擎在本机的运行速度
+- 同时运行聊天与嵌入模型供多个客户端使用
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L19: Plinth is a desktop app and command line for Windows 10/11 x64 and Linux x86_64 (Ubuntu 24.04+, Debian 13+) that ru
 > L31:  One address for every app The port does not change when the model does: OpenAI-compatible on <code>/v1</code>, plu
+> L105: **Several models at once.** To keep two or more registered local instances running behind one gateway, write their
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6b58c39dcf37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `732e5f12f2b5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 89 · Cuda · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**在单张消费级 GPU 上分层卸载运行超大 MoE 模型的推理引擎**
+**在单张消费级 GPU 上运行超大 MoE 模型的本地推理引擎**
 
-面向单 PC 的 MoE 大模型推理引擎：将高频专家驻留显存、次高频存于锁定内存、其余置于 NVMe SSD，按对话需要迁移，使超出显存容量的模型可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。通过 git clone + 脚本安装，脚本检查硬件、装 Python 依赖、拉取 llama.cpp 源码编译并下载 GGUF 模型；无编译器时可下载预编译引擎。支持 Linux 与 Windows 11，CUDA 与 ROCm 后端。
+面向单机场景的 MoE 大模型推理引擎：将专家权重分层存放于 VRAM、锁定内存页与 NVMe SSD，按对话需要调度，使 50-280 GB 的模型在一张消费级显卡上以可用速度运行。提供浏览器聊天界面及 OpenAI/Anthropic 兼容 API，支持思维链与工具调用。自带 setup 脚本一键下载 Hugging Face GGUF 量化模型并按 PC 规格（GPU/RAM）选尺寸；可在 RTX 5090 上与 llama.cpp 对比测速，支持 DGX Spark 与 AMD HIP，无编译器时可下载预编译引擎。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家分层卸载：VRAM + 锁定内存 + NVMe SSD
-- 浏览器聊天与 OpenAI/Anthropic 兼容 API，含思考与工具调用
-- 提供按 GPU/内存规格命名的自有 GGUF 与一键 setup 脚本
-- 支持 CUDA、ROCm/HIP 后端及 DGX Spark
+- 专家权重在 VRAM/RAM/NVMe SSD 间自动分载与调度
+- OpenAI/Anthropic 兼容 API + 浏览器聊天，含 thinking 与 tool calls
+- setup 脚本按 GPU/RAM 规格自动匹配 GGUF 量化文件并校验 SHA-256
+- 支持 CUDA/ROCm/DGX Spark，无编译器可用预编译引擎
 
 ## 适用场景
 
-- 在 12-32 GB 显存的消费级显卡上本地运行 50-280 GB 的 MoE 模型
+- 在 16-32 GB 显存的消费级显卡上本地运行 DeepSeek/GLM/Qwen 大模型
 - 本地起一个 OpenAI 兼容 API 给自己的应用调用
-- 在 DGX Spark 上部署 Qwen3.8 / GLM-5.3-Flash 等模型
+- 没有大显存时用 NVMe SSD 换取超大 MoE 模型的可用推理速度
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L125: 3. compiles the engine for your GPU (`120a` on RTX 50)
+> L59: RTX 5090 capped at 8 / 12 / 16 GB, 4K prompt + 512 tokens: decode 156 / 209 / 262 tok/s against llama.cpp's 106 / 1
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b0d9b1a1bb43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `841dc8d5e9ad` · [字段定义](../../DATASET.md)*

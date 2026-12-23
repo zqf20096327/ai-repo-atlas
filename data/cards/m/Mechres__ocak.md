@@ -2,9 +2,9 @@
 
 ⭐ 125 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
 
-**Rust 从零实现的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务器**
+**给消费级 GPU 用户的本地 LLM 推理引擎与 API 服务器**
 
-Ocak 是用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自带 Vulkan GLSL 计算内核（可选 HIP 后端、x86-64 CPU 回退）在 GPU 上运行 GGUF 模型，构建与运行不依赖 CUDA/ROCm/llama.cpp。支持 Llama/Qwen/Gemma/DeepSeek/gpt-oss 等多种架构与 24 种权重格式，提供 MTP/prompt-lookup 投机解码、量化 KV 缓存与 MoE 专家内存溢出机制，覆盖嵌入、音频转录、工具调用、流式输出。目标用户是在消费级 AMD GPU 上本地运行模型的开发者。
+用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自研 Vulkan 计算内核（可选 HIP 后端、x86-64 CPU 回退）在 GPU 上运行 GGUF 模型，无需 CUDA/ROCm/llama.cpp。提供 OpenAI 与 Anthropic 兼容 API（chat/completions/embeddings/audio、tool calling、流式输出）、内置 Web UI（聊天、模型下载、GPU 监控）、投机解码、KV 量化与长上下文管理。针对消费级 AMD GPU（RX 6700 XT）开发调优，也在 RDNA3 与 NVIDIA 卡上验证。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ Ocak 是用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自研 100+ Vulkan GLSL 计算内核，构建运行无需 CUDA/ROCm/llama.cpp
-- 提供 OpenAI 与 Anthropic 兼容 API（chat/embeddings/audio/工具调用/流式）
-- 支持投机解码（MTP/DFlash/prompt-lookup）与量化 KV 缓存扩展长上下文
-- MoE 专家可在 VRAM/GTT/主机内存自动分层放置
+- 100+ 自研 GLSL 计算着色器，经 Vulkan 驱动，不依赖 CUDA/ROCm/llama.cpp
+- 提供 OpenAI 与 Anthropic 兼容 API，支持 tool calling、JSON mode、连续批处理
+- 投机解码（原生 MTP、DFlash、prompt-lookup）与多级 KV cache 量化
+- 支持 MoE 专家分层放置于 VRAM/GTT/主机内存，12 GB 卡可运行 30-95B 模型
 
 ## 适用场景
 
-- 在消费级 AMD GPU 上本地运行 GGUF 大模型
-- 为 Open WebUI、Claude Code 等工具提供本地模型 API 后端
-- 在 12 GB 显卡上运行超出显存容量的 MoE 模型
+- 在没有 CUDA 的消费级 AMD 显卡上本地运行 GGUF 大模型
+- 给 OpenAI SDK、Open WebUI、Claude Code 等工具接本地模型后端
+- 在 12 GB 显存上跑超显存的 MoE 模型与 50 万级长上下文
+- 本地部署语音识别（Qwen3-ASR）与图像输入多模态模型
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dbe122609520` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0da556b860fa` · [字段定义](../../DATASET.md)*

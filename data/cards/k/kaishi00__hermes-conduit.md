@@ -2,9 +2,9 @@
 
 ⭐ 923 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
-**自托管 Hermes Agent 的原生 iOS/iPadOS/Watch 客户端**
+**自托管 Hermes Agent 的原生 iOS/Apple Watch 客户端**
 
-一个原生 SwiftUI 编写的 iPhone、iPad 与 Apple Watch 应用，用于连接用户自托管的 Hermes Agent 面板：登录后同步桌面端的会话、bot、工具与定时任务。聊天部分支持流式回复、Markdown/数学公式/Mermaid、图片视频附件、文件与文件夹浏览；语音部分提供基于 Gemini Live、Qwen Live、GPT-Live、Grok Live 或本地语音服务器的实时通话、CallKit 来电、CarPlay 与 Siri 集成。免费分发于 App Store 与 TestFlight，桌面端另有 Mac/Windows/Linux 版本。
+Conduit 是连接用户自托管 Hermes Agent 仪表盘的原生 SwiftUI 应用，覆盖 iPhone、iPad 与 Apple Watch，提供流式聊天（Markdown、代码高亮、数学公式、Mermaid、富卡片、diff 审核卡片）、语音通话（Gemini/Qwen/GPT/Grok/本地 Live）、任务看板、Artifacts 文件浏览、Live Pages 与跨设备会话同步等。基础功能独立于插件可用；在主机上安装免费 Notifier 插件后解锁通知、实时语音、Watch 通话与项目等手机端功能。通过 App Store 与 TestFlight 分发，另有 Mac/Windows/Linux 桌面版。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 与自托管 Hermes 面板共用同一会话数据库，跨设备接续对话
-- 支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器的实时语音通话
-- Apple Watch 独立通话、命令审批、CarPlay 与 Siri/快捷指令集成
-- 工具调用、委派 agent 进度、diff 审核卡与 Live Pages 展示
+- 原生 SwiftUI 客户端，连接自托管 Hermes 仪表盘，会话与桌面版同一数据库
+- 流式回复支持 Markdown、数学公式、Mermaid、HTML 预览与 diff 审核卡片
+- 语音通话接入 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器
+- 支持 CarPlay、Apple Watch、Siri、小组件与 Live Activities
 
 ## 适用场景
 
-- 在手机上随时与自己的 Hermes agent 聊天和派任务
-- 开车时通过 CarPlay 语音查询收件箱报告
-- 在手表上审批 agent 发起的命令
-- 手机、平板、桌面间同步同一套会话与项目文件
+- 在手机和手表上与自己部署的 Hermes Agent 对话和审批命令
+- 通过语音通话启动、查询和取消 Agent 任务
+- 在移动端浏览、编辑 Hermes 主机上的项目文件与 Artifacts
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `AI 助手` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6: A native iPhone, iPad and Apple Watch app for Hermes Agent. Free, no ads, no tracking.
 > L32: Conduit is a touch-first app for your own Hermes agent on iPhone, iPad and Apple Watch, with CarPlay, widgets and L
+> L34: The app works with any Hermes dashboard on its own. The free Hermes Conduit Notifier plugin on your host adds notif
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `5cd4424ace0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `1daf95dd3bf6` · [字段定义](../../DATASET.md)*

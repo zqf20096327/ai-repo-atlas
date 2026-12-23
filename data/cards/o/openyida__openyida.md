@@ -2,9 +2,9 @@
 
 ⭐ 238 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
 
-**连接 AI 编码 agent 与宜搭的 CLI，对话式构建低代码应用**
+**AI 编码代理与钉钉宜搭间的 CLI 桥梁：聊天式构建应用**
 
-OpenYida 为 AI 编码工具提供一个稳定的 openyida/yida CLI，使 agent 能创建宜搭应用、表单、审批流、React 自定义页面、报表与集成连接器，并完成 schema 检查、编译、发布与环境诊断。产物是原生宜搭应用，可继续在宜搭平台编辑并沿用企业安全控制。安装需 Node.js >=18，通过 npm 全局安装并支持自动更新；登录采用钉钉 OAuth 令牌模式，另有 --device 离线授权与 QwenWork 沙箱身份复用路径。
+OpenYida 是面向开发者的 CLI 工具，为 AI 编码代理提供稳定的 openyida 命令集，用于在宜搭（Yida）平台上创建应用、表单、工作流、自定义页面、报表、集成与部署配置。产物为原生宜搭应用，可继续在宜搭内编辑并走企业安全控制部署。通过 OAuth/设备码登录 DingTalk 与 QwenWork 组织，支持 Fast/Plan 两种构建模式、外观定制与备份恢复机制。通过 npm 安装，要求 Node.js >=18。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ OpenYida 为 AI 编码工具提供一个稳定的 openyida/yida CLI，使 agent 
 
 ## 能力要点
 
-- 为 9 种 AI 编码工具提供统一的 openyida CLI 能力
-- 覆盖应用、表单、流程、自定义页面、数据与集成连接器的创建与管理
-- OAuth 令牌登录、设备码授权与 QwenWork 沙箱身份三种认证路径
-- 已装 Codex 时 postinstall 自动导入本地插件，@宜搭 上下文注入
+- 为 AI 编码代理提供 CLI：建应用、检 schema、生成源码、编译发布、诊断问题
+- 支持 Codex、Claude Code、Cursor、QwenWork 等多种 AI 编码工具（Full support）
+- OAuth/设备码登录，支持 DingTalk 与 QwenWork 组织、ODS 与个人空间
+- 支持钉钉数字员工连接宜搭工作流的审批技能与 A2UI 验证
 
 ## 适用场景
 
-- 让 coding agent 从自然语言描述生成完整的宜搭 CRM/审批应用
-- 在保留企业安全控制的前提下用对话式工作流交付低代码应用
-- 用 agent 改进现有宜搭应用的外观与页面，改动前自动备份
-- 把钉钉数字员工接入宜搭审批流做初审与材料补齐跟进
+- 用自然语言让编码代理在宜搭中创建 CRM 等业务应用
+- 对已有宜搭应用做外观改造并在变更前备份
+- 将钉钉数字员工接入宜搭审批流程做初审与材料跟催
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **AI-native CLI for building applications with AI Yida.**
 > L21: OpenYida is a bridge between AI coding tools and Yida. It gives agents a stable `openyida` CLI to create resources,
-> L182: ## Supported AI Coding Tools
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e2a32063c19a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a4ad4b245cac` · [字段定义](../../DATASET.md)*

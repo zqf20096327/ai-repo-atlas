@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 487 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
+⭐ 487 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
 
-**在聊天应用中运行个人 AI agent，复用已有订阅**
+**在聊天应用内运行的本地个人 agent，接你已有的订阅**
 
-基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，可登录已有订阅、使用 API key 或本地模型驱动。核心机制包括：本地 SQLite 消息日志、三种唤醒方式（被 @、主动判断、定时巡逻）、judge 分类器过滤群消息、code mode 让 agent 自己写脚本并使用 shell/浏览器/屏幕，以及 task 工具派生后台子 agent。崩溃后可从断点恢复，跨渠道共享单一记忆。需要 Node 24+。
+基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，通过 Slack、Discord、Telegram、Feishu/Lark、微信、邮件等渠道收发消息，跨渠道共享一份本地 SQLite 记忆。支持订阅登录（pots login）、40+ 提供商 API key、OpenAI 兼容端点或本地模型。采用 code mode：agent 拿到通用工具（read/write/edit/bash/screen 等）自己写脚本完成任务，长任务交后台子 agent，崩溃后可从断点恢复；含 judge 分类器控制群聊唤醒。需要 Node 24+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一个 bot 同时接入 Slack/Discord/Telegram/飞书/微信/邮件等多渠道，共享一份记忆
-- 订阅登录（ChatGPT/Claude/Grok/Kimi 等）、40+ provider API key 或本地模型（Ollama/LM Studio/llama.cpp）三种模型来源
-- code mode：agent 用 read/write/bash/screen 等通用工具自写脚本并持久保留
-- judge 分类器与本地 SQLite 日志，支持崩溃恢复与后台子 agent
+- 一个 bot 同时驻留多个聊天应用，共享本地 SQLite 记忆与消息日志
+- code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具，在沙箱执行
+- 三种唤醒机制：被 @、自主判断（可设 judge 分类器）、定时自检与例程
+- 崩溃断点恢复、消息不重发，长任务交后台 children agent 处理
 
 ## 适用场景
 
-- 在手机上派任务给 bot，让它主动跑腿只在必要时通知我
-- 把群聊里的重复性工作交给带分工的 bot（如开发/市场各一个）
-- 用已有 AI 订阅或本地模型自建持久运行的个人助理
+- 在 Telegram/Slack 上让 agent 帮我找货比价、装软件、跟进待办
+- 群聊里放一个只在该说话时说话的同事 bot（dev/marketing 分工）
+- 用本地模型让 agent 在自己电脑上跑，数据不出机器
+- 让 bot 定时盯价格、盯网页变化并发提醒
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+ · 领域:个人 AI agent / 消息渠道自动化
 
 ## 证据(README 行号)
 
 > L9: The full personal agent, right inside the chat apps you already use,
-> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
-> L121: |**It notices**|overhears something that is their job|Every message that does not mention it comes to it too, and 
+> L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
+> L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5ad54baa9a60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a827c8ec7d46` · [字段定义](../../DATASET.md)*

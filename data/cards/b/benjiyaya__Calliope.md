@@ -2,9 +2,9 @@
 
 ⭐ 332 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/benjiyaya/Calliope) · 个人维护
 
-**本地运行的从故事创意到视频生成的工作室，驱动自有 ComfyUI**
+**本地优先的故事转视频工作室：连接自建 ComfyUI 生成影片**
 
-Calliope 是本地优先的故事转视频工作室：输入故事创意后，由 LLM 起草带节拍、角色、地点的故事线，逐场景生成剧本并切分为 5–10 秒的镜头片段，再通过用户自装的 ComfyUI 为每个片段生成视频，最后用 ffmpeg 拼接成片（叠化转场与响度归一）。项目存于 SQLite，媒体存于本地文件夹，无云端服务（LLM 端点除外）。需 Python 3.11+、Node.js 18+、运行中的 ComfyUI、OpenAI 兼容 LLM 端点与 ffmpeg，从源码安装运行。
+Calliope 是一个本地运行的故事转视频工作室：用户输入故事想法，系统生成含节拍、角色、地点的故事线，撰写逐场景剧本并拆分为镜头片段，通过驱动用户自己的 ComfyUI 安装逐片段生成视频，最后用 ffmpeg 拼接、交叉淡入与响度归一化导出成片。项目数据存于 SQLite、媒体存于本地文件夹。依赖 Python 3.11+、Node.js、运行中的 ComfyUI 与 OpenAI 兼容 LLM 端点。提供时间线剪辑器、3D 分镜预览，以及通过工具操作全流程的对话式生产 Agent。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Calliope 是本地优先的故事转视频工作室：输入故事创意后，�
 
 ## 能力要点
 
-- 四阶段流水线：Story→Assets→Script→Video，逐镜头生成并一键成片
-- 通过工作流节点标题中的角色标签（Input:role/Output:role）动态发现 ComfyUI 可编辑节点
-- Agent 对话模式：子代理按授权工具执行工作室操作，写操作经数据库校验
-- 可选 Comfy Router 云端模型（MiniMax H3 / FLUX 3）与本地工作流并存
+- 从故事线、剧本、镜头拆分到逐片段视频生成的四阶段流水线
+- 通过 Comfy SDK 驱动用户自装的 ComfyUI，任务队列可配置并发/轮询/重试
+- 时间线剪辑器支持裁剪、变速、转场、配音/BGM/字幕并经 ffmpeg 渲染导出
+- 对话式 Agent 按角色分配 LLM，经沙盒工作区与数据库校验操作项目
 
 ## 适用场景
 
-- 用自有 ComfyUI 工作流把故事创意批量生成为分镜头短片
-- 通过对话让 agent 代为操作项目创建、剧本与渲染队列
-- 在离线/本地环境管理素材引用图与视频生成任务
+- 把一个故事想法本地生成为带转场和字幕的成片
+- 在时间线上对自动拼接的剪辑做修剪、调色和配乐后再导出
+- 用自建 ComfyUI 工作流为角色和场景批量生成参考图
+- 通过对话让生产 Agent 代为执行创建项目、写剧本、排队渲染等操作
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+ · 领域:AI 视频/内容创作工具
 
 ## 证据(README 行号)
 
 > L3: Calliope is a local-first story-to-video studio. You type a story idea; Calliope drafts a storyline with beats, char
 > L26: - An OpenAI-compatible LLM endpoint — local (LM Studio, Ollama, etc.) or hosted
+> L95: - **Video:** each clip gets rendered by a **Generate** pass that queues a job on ComfyUI with the right prompt and 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `763fe2ca398d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `246bbe9034b0` · [字段定义](../../DATASET.md)*

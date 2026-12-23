@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/JK-Ai-Era/octopi) · [官网](https://octopi-agent.com/en/) · 个人维护 · 中文 README
 
-**面向开发者的 agent 运行时引擎：会话、记忆与治理一体**
+**构建 AI 应用的 Agent 引擎：运行时、记忆与治理一体**
 
-Octopi 定位为可嵌入产品的 agent 引擎（组件），而非独立应用：提供会话连续性、Memory/Cognition/Wisdom 学习基底（SQLite 存储）、可检查的上下文管线、不可绕过的权限治理与无人值守监督。Host 负责身份与 IAM，引擎通过结构化 Intent 接收请求。提供 npm 安装、CLI 初始化向导（CLI/Web 两种模式）、网关与 Web 控制台、TUI 聊天、headless 单次运行（以退出码与 JSON 摘要为契约）以及 TypeScript 库接口。Agent 以目录与 Markdown 文件定义；多进程共享会话存储的跨进程锁尚未实现。
+Octopi 是一个 agent 引擎组件，供开发者在之上构建 AI 产品，而非独立应用或编排 DSL。引擎负责会话持续性、SQLite 存储的记忆/认知/智慧基底、可检查的上下文管线、工具权限约束（effectPolicy）与运行监督；宿主应用保留身份边界（Principal/Intent/IAM）。Agent 以 Markdown 文件目录定义，可通过 CLI 向导初始化、TUI 聊天、headless 单次运行（带退出码契约）或 TypeScript 库嵌入；支持内置工具、宿主注册工具与 MCP 服务器接入。需要 Node.js ≥ 24。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Octopi 定位为可嵌入产品的 agent 引擎（组件），而非独立应用
 
 ## 能力要点
 
-- 会话、记忆、上下文、工具、安全、预算、监督作为引擎内置运行时概念
-- Agent 以目录+Markdown 定义，人格与技能可 diff/版本化
-- octopi run 提供 headless 执行，退出码 0-6 区分失败类别并输出 JSON 摘要
-- 工具接入含内置 harness 工具、host 注册与 MCP 服务器（命名空间隔离）
+- 会话持续性、记忆基底、治理与监督作为引擎内置运行时
+- Agent 以 Markdown 目录定义，人格与技能可 diff/版本化
+- octopi run 提供 headless 单次运行，退出码映射结果类别
+- 支持内置工具、agent.registerTool 与 MCP SDK 客户端三种工具来源
 
 ## 适用场景
 
-- 在自己的产品中嵌入带持久会话与记忆的 agent 运行时
-- CI/脚本中以 headless 方式运行单次 agent 任务
-- 为团队或组织部署带共享知识库的多用户 agent 服务
-- 通过 MCP 服务器为 agent 扩展外部工具
+- 在产品中嵌入带持久记忆与权限约束的 agent 运行时
+- 用 CI 脚本以 headless 方式执行 agent 任务并按退出码判断结果
+- 为组织或多组织部署搭建共享知识库的 agent 服务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L34: Octopi is an **agent engine** — a component you build AI-powered
-> L43: ```text
-> L183: import { AgentBuilder, JsonlSessionStore, OpenAIProvider } from 'octopi-agent';
+> L40: - **The engine keeps the runtime.** Session, Run, memory, context, tools,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `c9337502b6a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3e348e44ea1b` · [字段定义](../../DATASET.md)*

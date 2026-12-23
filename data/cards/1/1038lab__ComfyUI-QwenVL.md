@@ -2,9 +2,9 @@
 
 ⭐ 944 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/1038lab/ComfyUI-QwenVL) · 个人维护 · 中文 README
 
-**ComfyUI 自定义节点：在 ComfyUI 中运行 Qwen-VL 视觉语言模型**
+**ComfyUI 节点：接入 Qwen-VL 系列做多模态图像视频理解**
 
-面向 ComfyUI 用户的自定义节点套件，将 Qwen-VL 系列（Qwen3-VL 2B-32B、Qwen3.5/3.6/3.8-VL、Qwen2.5-VL）接入工作流，提供图像理解、视频帧序列分析与文本提示增强。推理采用双引擎：Transformers (PyTorch，可选 SageAttention) 与 llama.cpp 的 GGUF 路径。模型首次使用时从 Hugging Face 自动下载，支持 4-bit/8-bit/FP16 量化、自定义模型 JSON 配置、视频 token 预算自动缩放以防上下文溢出与 CUDA OOM。通过 git clone 到 custom_nodes 目录并 pip 安装依赖完成部署。
+为 ComfyUI 提供 Qwen-VL 系列视觉语言模型的自定义节点集，覆盖 Qwen2.5-VL、Qwen3-VL（2B–32B，Instruct/Thinking）、Qwen3.5/3.6(MoE)/3.8-VL 及文本-only 的 Qwen3 prompt 增强节点。采用双推理引擎：GGUF 走 llama.cpp（llama-cpp-python），HF 模型走 Transformers，并支持 SageAttention/Flash Attention/FP8 与 4/8-bit 量化。节点接收图像或视频帧序列输入，用户经 preset/custom prompt 获得文本输出；模型首次使用时自动从 Hugging Face 下载，也提供手动下载节点与 CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 Qwen3-VL 至 Qwen3.8-VL 多规格模型的视觉语言推理节点
-- Transformers 与 llama.cpp (GGUF) 双推理后端
-- 视频输入的 token 预算自动估算与自动缩放，防止上下文溢出与 CUDA OOM
-- custom_models.json 自定义模型扩展与 HuggingFace 模型自动下载
+- 双引擎架构：GGUF（llama.cpp）与 PyTorch（Transformers+SageAttention）
+- 支持 4-bit/8-bit/FP16 量化与 FP8 模型的硬件感知回退
+- 视频输入自动缩放与 token 预算估算，防上下文溢出与 OOM
+- HuggingFace 模型自动下载及 hf-mirror.com 国内加速选项
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中用 Qwen-VL 做图像理解或视频分析
-- 用 Prompt Enhancer 节点改写文本提示
-- GGUF 量化模型在本地显存受限环境下推理
+- 在 ComfyUI 工作流里用 Qwen-VL 做图像理解与描述生成
+- 用 GGUF 量化模型在显存受限时运行视觉语言推理
+- 对视频帧序列做长序列分析
+- 用文本模型节点增强图像生成 prompt
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: The ComfyUI-QwenVL suite brings Alibaba Cloud’s next-generation vision-language and reasoning models into ComfyUI. F
-> L92: - **QwenVL**: Quick vision-language inference (image/video + preset/custom prompts).
-> L100: - **QwenVL (GGUF)**: GGUF vision-language inference.
+> L64: * **Image & Video Support**: Accepts both single images and video frame sequences as input.
+> L96: - **QwenVL**: Quick vision-language inference (image/video + preset/custom prompts).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `8d4bcc10ab0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d691e7b7ac89` · [字段定义](../../DATASET.md)*

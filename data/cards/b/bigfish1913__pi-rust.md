@@ -4,7 +4,7 @@
 
 **给开发者的 Rust 编码 agent 运行时与终端 CLI**
 
-以 Rust 编写的 library-first 编码 agent 运行时，附带基于其构建的终端 agent；由十一个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的持久 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI，同一实现可作为嵌入式 SDK 或可直接运行的 `rpi` 命令使用。会话以 JSONL 持久化并在崩溃后从最近提交帧恢复；项目始于 Pi TypeScript SDK 的 Rust 重实现，并包含自己的 Rust 插件 ABI 与执行基础设施。提供预编译二进制、npm、crates.io、Homebrew/Scoop 及源码等多种安装途径。
+以 Rust 编写的 library-first 编码 agent 运行时，包含 11 个可组合 crate（provider 适配、可崩溃恢复的 agent 循环、运行时、终端 UI、稳定插件 ABI），同一实现可作为嵌入式 SDK 或 `rpi` 命令使用。项目最初是对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现，后加入自有插件 ABI。安装覆盖预编译二进制脚本、npm、crates.io、brew/scoop 与源码构建；会话以 JSONL 持久化并支持崩溃恢复，模型可通过 OpenAI/Anthropic 兼容网关配置。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 十一个 crate 的单向依赖分层：provider 适配、agent 循环、运行时、TUI、插件 ABI
-- 崩溃可恢复的持久会话（JSONL），从最近提交帧恢复
-- 三种使用方式：终端编码 agent、进程内嵌入式 SDK、扩展所有会话的 cdylib 插件
-- faux provider 支持无 API key、无网络的确定性离线运行与测试
+- 11 个可组合 crate：provider 适配、可恢复 agent 循环、插件 ABI
+- 同一代码可作为嵌入式 SDK、终端 CLI 与全局插件扩展
+- 会话以 JSONL 持久化，崩溃后从最后提交帧恢复
+- 支持 OpenAI/Anthropic 兼容网关与自定义 models.json 配置
 
 ## 适用场景
 
-- 在终端里以 TUI 或 console 方式运行编码 agent 读写项目文件
-- 在自己的 Rust 进程中嵌入一个可扩展工具与 provider 的 agent
-- 开发编译为插件的工具或 provider，供所有 rpi 会话加载
+- 在终端中运行编码 agent 辅助读写代码
+- 在自己进程内嵌入 agent（rpi-agent SDK）
+- 开发工具或 provider 插件扩展每个会话
+- 离线示例与 faux provider 做无网络的确定性测试
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ef659e02e3b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c61511bf5521` · [字段定义](../../DATASET.md)*

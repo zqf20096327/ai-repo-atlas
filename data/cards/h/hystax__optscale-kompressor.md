@@ -2,9 +2,9 @@
 
 ⭐ 100 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
-**为编码 agent 压缩 API 账单的本地确定性提示压缩代理**
+**为编码 agent 压缩 prompt、降低 API 账单的本地代理**
 
-以单个 Rust 二进制实现的本地代理，位于编码 agent 与模型提供方之间：移除 agent 每轮重复发送的工具输出，并在 Claude Code 场景下维持提供方的提示缓存以减少缓存失效。README 称在 Terminal-Bench 2.1 上按真实账单测得 Codex 与 Claude Code 账单下降约 20%+，确定性运行、不含模型。安装覆盖 Linux/macOS/Windows/FreeBSD 的多种包格式，也支持 cargo 与源码构建；`wrap` 子命令支持 codex、claude、opencode、aider 等客户端接入。
+以单个 Rust 二进制运行的本地代理，置于编码 agent（Codex、Claude Code、opencode、aider、Cursor）与模型 provider 之间：删除 agent 每轮重复发送的工具输出、维持 prompt cache 以降低账单，或以压缩换取更多上下文空间；README 称在 Terminal-Bench 2.1 上测量账单降幅约 20%+。`wrap` 按会话包装 agent，`setup` 永久配置全部 agent；提供 install.sh、各平台系统包与 Cargo 源码构建，支持 Linux/macOS/Windows/FreeBSD。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单个 Rust 二进制，本地确定性压缩，不含模型
-- 支持 OpenAI 24 小时提示缓存保留（可配置，默认关闭）
-- wrap 子命令接入 codex/claude/opencode/aider/cursor 等客户端
-- 可作为 MCP 服务器前置并压缩工具返回结果
+- 单 Rust 二进制本地运行，确定性压缩，不含模型
+- 对 Claude Code 维持 prompt cache 并提供 keep-warm 与自适应 TTL 配置
+- wrap 支持 codex/claude/opencode/aider/cursor，setup 可一次性配置所有 agent
+- 为 Claude Desktop Code tab 提供 TLS 拦截代理，并以 MCP server 形式提供 retrieve 工具
 
 ## 适用场景
 
-- 降低 Codex / Claude Code 编码会话的 API 账单
-- 在订阅计划下腾出更多可用上下文空间
-- 为任意客户端配置本地代理以压缩请求流量
-- 查看单文件压缩的解释与省略标记输出
+- 降低 Codex/Claude Code 的 API 账单
+- 在订阅额度内为 agent 腾出更多上下文空间
+- 统一配置多台机器上所有编码 agent 走压缩代理
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: OptScale Kompressor sits between a coding agent and its model provider. It
-> L277: kompressor serve                                    # every surface on 127.0.0.1:8817
+> L26: `wrap` also knows `claude`, `opencode` and `aider`. When the session ends it
+> L137: then points Claude Code, Codex and opencode at it — the CLIs and the desktop
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `996479143266` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2862d88ba48b` · [字段定义](../../DATASET.md)*

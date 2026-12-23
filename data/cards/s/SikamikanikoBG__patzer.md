@@ -2,9 +2,9 @@
 
 ⭐ 110 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管国际象棋平台：复盘、对弈、课程与本地 LLM 教练**
+**自托管国际象棋平台：复盘、对弈、教学与本地 LLM 教练**
 
-单 Docker 容器运行的自托管国际象棋应用，覆盖 Chess.com/Lichess 式工作流：复盘（导入公开棋局或粘贴 PGN，用内置 Stockfish 分类着法、算准确率与 Elo）、七档 Bot 对弈、同服 WebSocket 实时对战、69 节交互式课程与开局训练器。AI 教练接入用户自有的 Ollama/LM Studio/vLLM 主机（或可选托管 API），事实由服务端 Stockfish 与 chess.js 计算，LLM 仅作解说并在展示前与引擎结论核对，小本地模型即可使用。家庭多用户、九种语言、家长模式。
+单 Docker 容器的自托管国际象棋应用，复刻 Chess.com/Lichess 工作流：拉取 Chess.com/Lichess 对局或粘贴 PGN，用内置 Stockfish 做逐手分类（Brilliant 到 Blunder）、准确率、估计 Elo 与评估曲线；支持人机对弈（7 个 Stockfish 档位）、WebSocket 实时对战、69 节互动课程与开局训练器。AI 教练接入用户自备的 Ollama/LM Studio/vLLM 主机（或 DeepSeek/Gemini/OpenRouter），LLM 只解释服务器侧由 chess.js 与 Stockfish 计算出的事实，答案显示前会对照引擎判定校验。多用户家庭化设计，含 kid-mode，9 种语言。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 教练接入自有 Ollama/LM Studio/vLLM 主机，事实由服务端引擎计算、答案经引擎核对
-- 单 Docker 容器自托管，支持树莓派/NAS/旧笔记本，无遥测
-- 复盘功能：着法分类、准确率、Elo 估算、评估曲线、引擎主变
-- 69 节交互式课程与开局训练器，多用户与儿童模式
+- AI 教练只基于服务器侧引擎事实讲解，显示前对照 Stockfish 判定校验
+- 接入自备 Ollama/LM Studio/vLLM 主机，向导校验 URL 并列出可用模型
+- 单容器部署，可运行于 Pi/NAS/旧笔记本，无云、无遥测
+- 逐手分类、准确率、估计 Elo、评估曲线与主线引擎变化
 
 ## 适用场景
 
-- 在家中服务器上搭建自己的 Chess.com/Lichess 复盘与对弈平台
-- 用本地小模型获得不编造着法的开局与失误讲解
-- 家庭多成员共用一个棋类服务器，儿童档案启用防误着警告
-- 导入 Chess.com/Lichess 公开棋局进行 Stockfish 复盘
+- 在家里服务器上管理家人多账户的对弈与复盘
+- 用自己的本地模型给棋局错误做教练式讲解
+- 导入 Chess.com/Lichess 公开对局做复盘分析
+- 给孩子开 kid-mode 并用简化课程学棋
 
 ## 场景标签
 
- · 领域:游戏/自托管服务
+ · 领域:游戏/自托管应用
 
 ## 证据(README 行号)
 
 > L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
 > L26: - **Bring your own LLM.** The AI coach runs against your own Ollama, LM Studio or vLLM host. The coach teaches, but
-> L31: Patzer is a tiny, self-hosted take on the Chess.com / Lichess workflow you actually use:
+> L105: > **What works without any extras:** play vs Stockfish, play vs friend on the same server,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f22e1176e1d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1db3d1ec0b38` · [字段定义](../../DATASET.md)*

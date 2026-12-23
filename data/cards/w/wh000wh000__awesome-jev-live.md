@@ -1,10 +1,10 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 347 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 组织维护 · 中文 README
+⭐ 347 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 组织维护
 
-**面向开发者的 Jev/System One 模型生态证据分级目录，每2小时重建**
+**面向开发者的 Jev/System One 生态证据分级索引清单，每2小时自动重建**
 
-围绕 TypeSafe AI 的 System One 模型 Jev 构建的自动更新清单：收录 SDK、MCP 工具、agent、应用与开源复现等 790 个条目，覆盖 24 种实现语言，由仓库内流水线每 2 小时采集、过滤与复核。每个条目按证据等级（official/observed/inferred/unverified）标注验证程度，按类别组织并提供各类目榜首推荐。README 说明了 Jev 的接口形态（Choice/Score/Noul 原语、官方 endpoint）及其已知局限。
+该仓库是一个 awesome 类策展清单，围绕 TypeSafe AI 的 System One 模型 Jev 生态收录 787 条条目，覆盖官方 SDK、社区客户端、MCP 工具、agent、应用与开源复现，支持 20 种语言界面。其特点是由本仓库的流水线自动收集、过滤与复核，每两小时重建，条目按 official/observed/inferred/unverified 四级证据分级标注，并附星数、最近推送时间等来自源头的数值。README 同时解释了 Jev 模型的接口形态（Choice/Score/Noul 原语）与已知的局限。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 790 个条目、24 种实现语言，每 2 小时自动重建
-- 四档证据分级（official/observed/inferred/unverified）供过滤
-- 条目附星数、最近推送、首次收录时间等数据
-- 提供 20 种语言的 README 版本
+- 787 条条目、23 种实现语言，流水线每两小时自动重建
+- 四级证据分级（official/observed/inferred/unverified）供筛选
+- 20 种界面语言，含简体中文
+- 每类目按证据等级与星数重算的 Picks 榜单
 
 ## 适用场景
 
-- 查找接入 Jev / System One API 的官方与社区 SDK
-- 按证据等级筛选可信的 Jev 生态工具与项目
-- 追踪 Jev 相关开源复现与评测项目的更新
+- 查找接入 Jev/System One API 的官方与社区 SDK
+- 按证据等级筛选可信的生态工具与复现项目
+- 跟踪 Jev 生态每日新增项目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  The evidence-graded Jev index that rebuilds itself every two hours.
-> L17: > **Live index** · Last sync: `2026-12-22T05:52:59+08:00` (UTC+8)
-> L83: |Grade|What it means|
+> L20:  Every entry below was collected, filtered and re-checked by the pipeline in this repository. Numbers and timestamp
+> L79: ## How entries are graded
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9ee18e1f153c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8d74e642f101` · [字段定义](../../DATASET.md)*

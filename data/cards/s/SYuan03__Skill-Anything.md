@@ -1,10 +1,10 @@
 # SYuan03/Skill-Anything
 
-⭐ 358 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SYuan03/Skill-Anything) · [官网](https://SYuan03.github.io/Skill-Anything/) · 个人维护
+⭐ 358 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SYuan03/Skill-Anything) · [官网](https://SYuan03.github.io/Skill-Anything/) · 个人维护 · 中文 README
 
-**把任意来源（PDF/视频/网页/音频/文本/仓库）转成学习包与 Agent 技能的 CLI 工具**
+**把 PDF/视频/网页等任意资料转成测验、闪卡与间隔重复学习包的 CLI**
 
-面向学习者与开发者的 Python CLI 工具：一条命令把 PDF、视频、网页、音频、文本或代码仓库解析为分章节输入，经 map-reduce LLM 流水线（并发 + 磁盘缓存、双层模型路由）生成 12 节学习包（笔记、词汇表、测验、闪卡、练习、学习路径），并核验每条 LLM 生成项的原文引用。支持导出为 SKILL.md 形式的 agent 技能、离线单文件 HTML 学习站、Anki 卡组。v0.3 起支持长文档分章节配额覆盖；兼容任何 OpenAI 兼容 API，需自配 API key。
+以 Python CLI（sa 命令）提供的知识提取与学习材料生成工具：输入 PDF、视频、音频讲座、网页、Markdown、GitHub 仓库等来源，生成 12 节学习指南、结构化 YAML、单文件离线 HTML 学习站点、Anki TSV 与 SKILL.md 包。每条生成的题目/闪卡须带经原文逐字核验的引用，sa audit --strict 提供确定性审计门；长文档走分节 map-reduce 与磁盘缓存。默认学习包输出，Agent Skill 导出为可选项。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多源输入（PDF/视频/网页/音频/文本/仓库）→ 12 节结构化学习包（6 种测验题型）
-- map-reduce 流水线：并发执行 + sha256 磁盘缓存 + FAST/SMART 双层模型路由
-- 引用验证：每条测验/闪卡/练习须含原文引文，`sa audit --strict` 提供 CI 门禁
-- 多格式输出：离线单文件 HTML 站、Anki TSV、SKILL.md agent 技能导出与 lint
+- 任意来源一键生成含测验、闪卡、练习的 12 节学习包
+- 逐字引用核验与 sa audit --strict 确定性审计
+- 单文件零依赖离线 HTML 学习站点与 Anki TSV 导出
+- 跨语言输出（--lang）与 CJK 分句/分块支持
 
 ## 适用场景
 
-- 把整本书或长 PDF 转成带测验和闪卡的学习包用于主动回忆
-- 把代码仓库转成入职学习笔记、术语表和学习路径
-- 把学习包导出为 Claude Code/Cursor 可用的 SKILL.md 技能
+- 把论文 PDF 转成带测验和闪卡的复习材料
+- 为团队新人从仓库生成上手学习包
+- 把讲座录音整理成可离线访问的互动学习站
+- 生成可导入 Anki 的间隔重复卡片
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`教程课程` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L199: **Skill-Anything automates the entire pipeline.** One command. Any source. Structured study pack by default, optio
-> L214: 1. **Study Pack (default)**: a structured learning package built from raw source material
-> L287: Skill-Anything works with **any OpenAI-compatible API**:
+> L14:  Turn any PDF, video, webpage, audio lecture, Markdown note, GitHub repo, or <code>SKILL.md</code> into a citation-
+> L38: - **Verifiable citations & strict audit (`sa audit --strict`)** — Every LLM-generated quiz question, flashcard, and
+> L143: 1. **Study Pack (default)**: a structured learning package built from raw source material
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `920695dc5f6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `507649850910` · [字段定义](../../DATASET.md)*

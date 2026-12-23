@@ -2,15 +2,15 @@
 
 ⭐ 92 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
 
-**Agentic AI 软件工程生命周期平台：人机协作管理结构化研发记录**
+**人机协作的 AI SDLC 平台：需求/测试/UML 结构化管理**
 
-以类型化、可查询的记录形式管理产品、特性、需求、测试用例、缺陷与 UML/4+1 视图系统设计图，提供网页表单、LLM 对话代理与 MCP 服务器三种数据入口，后三者共享同一服务层与 SQLite 数据库。写操作走 propose-confirm 工具调用流程，需人工确认；MCP 暴露 48 个工具供编码代理直接读写。以单个自包含 Go 二进制交付（前端内嵌），首次启动自动建库并监听 28080 端口；聊天与工具调用需先配置 LLM 提供商，语义搜索为可选配置。
+以 Go 单一可执行文件（内嵌 React 前端、SQLite 存储）交付的软件工程生命周期平台，将 Product/Feature/Requirement/Testcase/Defect/UML 图管理为带 OID、版本与父子关系的类型化记录，支持 Web UI 表单、LLM 对话代理（写入前需 propose-confirm 人工确认）与 MCP Server（48 个工具，供 Claude Code/Codex/DeepSeek Harness 直接读写）三种操作入口，并提供 RAG 语义搜索；LLM 与 Embedding 均为可插拔多 Provider 配置，未配置 Embedding 不影响其余功能。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Product/Feature/Requirement/Testcase/Defect/UML 六类记录的 CRUD，含 OID、修订版本与乐观并发控制
-- 4+1 视图以 Mermaid 渲染 7 种图类型，可导出 PNG/SVG
-- MCP 服务器经 Streamable HTTP 暴露 48 个工具，供 Claude Code/Codex/DeepSeek Harness 使用
-- 可插拔多提供商配置，含 Ollama/LM Studio 本地模式，可完全离线运行
+- Web UI / LLM 对话 / MCP Server 三入口操作同一数据模型
+- MCP Server 暴露 48 个工具（Streamable HTTP）
+- 写入走 propose-confirm 工具调用流程，人工确认后才落库
+- 支持 7 类 Mermaid 图的 4+1 视图，可导出 PNG/SVG
 
 ## 适用场景
 
-- 把代码代理产出的规格/计划落为可查询的结构化记录而非散落 Markdown
-- 通过对话把讨论结论沉淀为需求与特性条目
-- 让编码代理经 MCP 直接读写同一份需求数据
-- 离线环境下用本地模型管理研发过程数据
+- 团队以结构化记录管理需求、测试用例与缺陷
+- 让编码代理通过 MCP 在终端直接读写需求数据
+- 对话式生成 UML 设计图并导出图片
+- 按语义查找相似需求而非仅关键词匹配
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: Toolmaker Agent is an Agentic AI SDLC platform — humans and agents collaborate on the same structured data model.
 > L13: It manages **Products, Features, Requirements, Test Cases, Defects, and UML/4+1-view system-design diagrams** as ty
 > L43:  - Pluggable multi-provider configuration — OpenAI, Anthropic, Gemini, DeepSeek, Ollama, LM Studio, Hunyuan, Moonsh
+> L152: Every entity in Toolmaker Agent — Product, Feature, Requirement, Testcase, Defect, UML diagram — can be created, u
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `348988cf53c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `36ed72cbcaac` · [字段定义](../../DATASET.md)*

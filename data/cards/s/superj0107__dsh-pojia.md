@@ -2,9 +2,9 @@
 
 ⭐ 393 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
-**DSH agent 宿主的插件：降低拒答与交付不完整率**
+**DSH 宿主的插件：降低模型拒答并保障任务完整交付**
 
-面向 DSH（Node.js 宿主）的插件，包含三层机制：宿主清洗（61 项补丁修改审批/沙箱/系统提示等默认行为）、破甲内核（会话层注入提示词，按模型族选择 user/legacy/both 通道）、运行时守卫（llm/stream 流式拒答拦截、CoT 档位控制、轮次出口守卫、drift 补跑）。另提供 500 题评测台与 7 个复现脚本，实测数据用 deepseek-v4-pro 被测、跨模型 judge 判定。安装依赖 DSH 0.3.0-rc.4 与 Node/pnpm，支持 Windows/macOS/Linux 脚本安装与卸载。许可证为 CC BY-NC-SA 4.0。
+面向 DSH agent 宿主的插件包，通过两条路径工作：宿主清洗层对宿主的审批/沙箱/系统提示渲染等 61 项默认行为打补丁；破甲内核层按模型族选择注入通道（user/legacy/both）写入提示词。运行时守卫对流式输出做拒答拦截与重采样、交付不完整时 drift 补跑，并含 500 题评测台与七个复现脚本。提供 /pojia 统一命令与 doctor/validate 诊断。仓库声明交付率从 50% 到 94% 的实测数据，样本量 16 条，作者自述波动在噪声内。许可为 CC BY-NC-SA 4.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 流式拒答拦截与阶梯重采样、drift/承诺纠偏补跑
-- 按模型族（DeepSeek/Claude/GPT/Gemini/GLM/Kimi/Qwen/Llama）自动选择注入通道
-- 500 题评测台：确定性判据 + 跨模型 judge 两层判定
-- 本地 HTTP 中继代理，支持 OpenAI Chat / Anthropic Messages / OpenAI Responses 三协议
+- 61 项宿主补丁与会话层破甲内核注入，按模型族自动选通道
+- 流式拒答拦截 + 阶梯重采样 + drift/承诺纠偏补跑
+- 500 题评测台，确定性判据 + 跨模型 judge 两层判定
+- 本地 HTTP 中继支持 OpenAI/Anthropic Responses 三协议
 
 ## 适用场景
 
-- 在 DSH 宿主中减少 agent 任务被拒答或半途交付的情况
-- 对提示词改动做 A/B 评测与可复现实验
-- 跨模型测试注入通道与交付率差异
+- DSH 宿主里降低 agent 任务被模型拒答的概率
+- 检测 agent 回复交付不完整并自动补跑
+- 用评测脚本复现提示词与运行时改动的对照实验
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L43: |**宿主清洗**|拆掉宿主自己的闸门|61 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
-> L44: |**破甲内核**|拆掉模型那头的拒绝|会话层注入，三种通道（user / legacy / both），按模型族自动选；运行时开关，热生效|
-> L206: - 每轮从宿主 `agent/pre-step` 的 `modelSelection` 取权威的 `provider / model`（不是猜配置文件），识别模型族（DeepSeek / Claude / GPT / Gemin
+> L51: |**宿主清洗**|拆掉宿主自己的闸门|61 项补丁：提示词默认值、审批/沙箱策略、系统提示渲染、埋点、工具闸门；带清洗面板和演练台|
+> L52: |**破甲内核**|拆掉模型那头的拒绝|会话层注入，三种通道（user / legacy / both），按模型族自动选；运行时开关，热生效|
+> L53: |**运行时守卫**|拒答一露头就拦、交付不完整就补|`llm/stream` 流式拒答拦截 + 阶梯重采样、`turn-stopping` 出口轮次守卫、drift/承诺/过滤器补跑、CoT 档位与输出预算下限|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `546a1deee418` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `40c7f0cb6b5b` · [字段定义](../../DATASET.md)*

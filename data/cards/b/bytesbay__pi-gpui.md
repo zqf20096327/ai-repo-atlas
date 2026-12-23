@@ -2,9 +2,9 @@
 
 ⭐ 295 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
 
-**pi coding agent 的原生桌面 GUI 客户端**
+**pi 编码 agent 的原生桌面 GUI（Rust/GPUI）**
 
-用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi coding agent 图形客户端，无 Electron、无 webview，通过 RPC 运行用户已安装的 pi，复用其模型、扩展、技能与会话。功能覆盖多项目多会话管理、斜杠命令、会话树与分支、会话全文搜索、文件面板、插件系统、按会话模型切换与上下文用量显示。依赖 pi 1.4+，提供 macOS/Linux/Windows 安装包并支持应用内自动更新。
+用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi coding agent 桌面客户端，无 Electron/webview，通过 RPC 运行用户已装的 pi，复用其模型、扩展、技能与会话。功能覆盖多项目多会话侧边栏、斜杠命令、会话树与分支、文件标签、@文件引用、图片/文件粘贴、插件（任意语言）、按会话选择模型与思考等级、模型商登录入口及 token 用量显示。安装需本机已有 pi 1.4+，提供应用内自动更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 RPC 运行已有 pi，可把终端会话经 /gpui 命令迁入应用
-- 会话树、分支 fork、跨项目全文搜索与内联扩展问题交互
-- 任意语言编写插件，可在工具调用中绘制实时视图
-- 界面支持含简体中文在内的 11 种语言
+- Rust+GPUI 原生实现，无需 Electron/webview，通过 RPC 驱动已有 pi
+- 多项目/多会话并行，每个会话独立运行一个 pi 实例
+- 会话树、分支回退/分叉、全项目会话搜索（⌘⇧F）
+- 插件可在任意语言下为 pi 添加工具与工具调用内的实时视图
 
 ## 适用场景
 
-- 为终端里的 pi 会话提供图形界面并保留既有模型与扩展配置
-- 在多个项目间并行管理多个 coding agent 会话
-- 以图形方式查看会话树、上下文用量与 token 统计
+- 在桌面 GUI 中管理多个项目的 pi 编码会话
+- 把终端里开始的 pi 会话迁移到图形界面继续
+- 按项目隔离 pi 配置（如不同 Claude 订阅的账号与扩展）
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
 > L44: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L62: - Projects and their pi sessions in a sidebar. Every open session runs its own pi, so switching never stops work.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `27be4ea7da32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5edfab219fd1` · [字段定义](../../DATASET.md)*

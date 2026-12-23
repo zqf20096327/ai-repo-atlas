@@ -1,10 +1,10 @@
 # sagents-ai/sagents
 
-⭐ 281 · Elixir · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sagents-ai/sagents) · 个人维护
+⭐ 281 · Elixir · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sagents-ai/sagents) · 组织维护
 
-**为 Elixir 开发者提供构建交互式 AI Agent 的编排框架**
+**Elixir 交互式 AI agent 编排库：OTP 监督+HITL 审批**
 
-基于 Elixir LangChain 库之上的 Agent 编排层：每个 Agent 以受监督的 OTP GenServer 进程运行，提供 HITL 审批中间件（支持并行工具调用逐项批准/拒绝）、SubAgent 委托、`until_tool` 结构化完成、可组合的执行模式流水线、Phoenix LiveView/PubSub 实时事件、Horde 集群分发与可选状态持久化。通过 `mix sagents.setup` 生成器生成持久化层、工厂与协调器模块。文档说明简单 CLI/批处理场景可仅用 LangChain，非交互后台 Agent 可省略 UI 中间件运行。
+基于 Elixir LangChain 库的 agent 编排层：每个 agent 运行为受监督的 OTP GenServer，执行循环由可组合的管道步骤构成，提供 HumanInTheLoop 审批（可对并行工具调用逐项 approve/edit/reject）、SubAgent 委派、until_tool 结构化终止、虚拟文件系统、状态持久化、Horde 集群分发与 Phoenix LiveView/PubSub 实时事件推送。面向构建交互式 AI 应用的 Elixir 开发者；CLI 或批处理场景提示可直接用核心 LangChain 库。通过 mix.exs 依赖引入，LLM 需配置 API key。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- HITL 权限系统，可对并行工具调用逐项 approve/edit/reject，中断可向父级传播
-- Agent 运行循环为显式 Elixir 流水线，内置步骤可混合替换或自定义
-- 基于 Horde 的可选集群分发，含状态迁移与角色/分区成员配置
-- mix sagents.setup 一键生成会话持久化、工厂与协调器模块
+- HITL 权限系统，支持并行工具调用的逐项审批与中断向上传播
+- 显式管道式执行模式（call_llm/execute_tools/check_pre_tool_hitl 等步骤可混搭或自写）
+- SubAgent 委派与 until_tool 结构化完成契约
+- 可选 Horde 集群分发、状态持久化与 LiveView 实时事件
 
 ## 适用场景
 
-- 在 Phoenix LiveView 应用中实现带人工审批的实时 AI 对话
-- 需要每个会话有隔离、可持久化 Agent 进程的多并发场景
-- 跨 Elixir 集群节点运行并迁移 Agent 状态
-- 后台运行无 UI 的 Agent 并用调试器查看其状态与事件流
+- 在 Phoenix 应用中构建需人工审批敏感操作的对话式 agent
+- 多并发会话需要隔离 agent 进程与跨会话状态持久化
+- 后台批量 agent 任务需要 OTP 监督与集群分发
+- 需要结构化输出契约（强制调用指定工具收尾）的 agent 流程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L9: - **Human-In-The-Loop (HITL)** - Customizable permission system that pauses execution for approval on sensitive oper
 > L29: Sagents is designed for Elixir developers building **interactive AI applications** where:
+> L37: If you're building a simple CLI tool or batch processing pipeline, the core LangChain library may be sufficient. Sa
 > L71: Sagents builds on the Elixir LangChain library for LLM integration. To use Sagents, you need to configure an LLM pr
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d2ee9773c11a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `da789c33f055` · [字段定义](../../DATASET.md)*

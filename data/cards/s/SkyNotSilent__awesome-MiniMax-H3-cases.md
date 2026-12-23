@@ -2,9 +2,9 @@
 
 ⭐ 209 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases) · [官网](https://awesome-minimax-h3-cases.zzskysilent.com) · 个人维护 · 中文 README
 
-**MiniMax H3 视频案例库：案例、公开 Prompt 与教程的溯源聚合**
+**MiniMax H3 视频案例与提示词双语编目库**
 
-以目录站点形式聚合 MiniMax H3（Hailuo H3）的公开视频案例、完整公开 Prompt 与教程，共 3145 个可播放案例、781 条完整 Prompt、26 篇教程，双语呈现，标注来源与创作者，不重建或推断缺失的 Prompt。提供按日期/时长/风格/场景筛选、收藏同步，及按目标与硬件（NVIDIA/Apple Silicon/低显存）分路径的教程索引。提供三个可安装到 Codex/Claude Code 的 Agent Skill，作为查询客户端返回真实来源内容。案例数据每日自动发现并经人工源核查。
+以画廊形式编目 MiniMax H3（Hailuo H3）生成视频案例：每个案例保留原始来源与创作者链接，区分完整公开 Prompt 与未公开 Prompt，不重建或改写缺失内容。提供按日期、时长、类别、风格、场景的过滤，附双语来源核查教程与按硬件路线的入门指引；附带三个 Agent Skill（案例检索/教程路由/投稿辅助），含 CI 数量校验与本地运行说明。代码 MIT，收录内容归属原权利方，社区项目、非 MiniMax 官方。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3145 个来源可溯源的 H3 可播放案例，保留原出处与创作者
-- 781 条完整逐字公开 Prompt，与未公开 Prompt 明确区分
-- 按目标与硬件（NVIDIA/Apple Silicon/8-12GB 显存/Turbo）分路的教程索引
-- 三个 Agent Skill（Prompt 库/教程导航/投稿助手）可装入 Codex 与 Claude Code
+- 3171 个可播放案例、782 个完整公开 Prompt，含来源与创作者归属
+- 明确区分完整 Prompt 与未公开 Prompt，不重建缺失文本
+- 按目标与硬件（NVIDIA/Apple Silicon/低显存）组织教程路线
+- 提供 npm 可安装的三个仓库 Agent Skill
 
 ## 适用场景
 
-- 先看真实 H3 生成结果，再查完整 Prompt 学习创作
-- 按自己显卡和目标挑选教程路线生成视频
-- 投稿自己的 H3 教程或案例获得展示
+- 查找并观看 H3 真实生成案例获取灵感
+- 按完整 Prompt 文本学习视频生成写法
+- 按自己的显卡条件选择本地生成教程路线
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **A source-attributed MiniMax H3 library with 3145 playable videos, 781 complete public Prompts, and 26 practical gu
+> L5: **A source-attributed MiniMax H3 library with 3171 playable videos, 782 complete public Prompts, and 26 practical gu
 > L26: MiniMax H3 is also searched as **Hailuo H3**, **Hailuo 3.0**, and **海螺 H3**. Every published case plays inside the 
-> L64: ## Agent Skills
+> L78: |`minimax-h3-prompt-library`|Finds real cases and returns a complete source-published Prompt when available|Never g
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `35246d8cc53b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `41634ce495e9` · [字段定义](../../DATASET.md)*

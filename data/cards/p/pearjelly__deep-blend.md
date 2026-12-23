@@ -2,45 +2,44 @@
 
 ⭐ 93 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
 
-**DSH 插件：在 DeepSeek Harness 内用 Blender 制作产品场景**
+**在 DeepSeek Harness 内创建与迭代 Blender 产品场景的插件**
 
-DeepBlend Studio 是一个 DSH（DeepSeek Harness）插件，将 Blender 工作台接入 agent 会话：可从内置配方或导入 glTF/GLB/OBJ 模型开始，编辑尺寸、材质、相机与灯光，每次修改生成不可变修订，比较真实渲染预览，最终交付 PNG 帧与 MP4 及可编辑 Blender ZIP。Agent 预设提供 21 个工具；工作台预设支持手动操作。需 Node.js、pnpm、DSH 与 Blender 环境；MP4 编码另需 FFmpeg。
+以 DSH 插件形式提供的 Blender 工作台：从内置产品配方或导入的 glTF/GLB/OBJ 模型出发，编辑尺寸、材质、相机与灯光，每接受一次修改保存一个不可变场景修订；场景以 SceneSpec 为源真值，.blend 为编译产物，可从声明输入重建。提供工作台预设与 Agent 预设（21 个模型可见工具），渲染 PNG 帧并编码 MP4，交付记录可校验恢复。要求 Node.js、pnpm、DSH 与 Blender 就绪。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 SceneSpec 为源的场景描述，.blend 为编译产物，可从声明输入重建
-- 每次接受的修改生成不可变修订，支持恢复与历史保留
-- Agent 预设提供 21 个模型可见工具，覆盖场景、资产、预览、审查与交付
-- 交付阶段逐帧校验，支持取消、重试与断点续渲
+- Agent 预设提供 21 个模型可见工具，覆盖场景、预览、视觉评审与交付
+- SceneSpec 为源真值、.blend 为编译产物，场景可重建
+- 每次接受编辑生成不可变修订，支持版本恢复与历史保留
+- 渲染帧逐帧校验，缺失或无效帧可续渲，支持取消与恢复
 
 ## 适用场景
 
-- 电商产品图：从配方或自有模型出发生成渲染图与视频
-- 通过对话让 agent 修改场景并保存为可回溯的修订
-- 导入 glTF/OBJ 模型后调整灯光材质并输出 1080p 动画
-- 下载含已验证视频的可编辑 Blender 工程继续编辑
+- 用配方快速搭建产品渲染场景并保存可编辑 ZIP
+- 通过对话让 Agent 描述并修改场景、对比渲染预览
+- 导入自有 glTF/GLB/OBJ 模型生成图片与视频交付
+- 用类型化公共 SDK 编写自定义配方或工具
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9:  Your Blender studio, inside DeepSeek Harness.
-> L140: The agent preset provides **21 model-visible tools** for scenes, assets, complete fitted views, previews, visual r
-> L28: With **Node.js 24.22.3 or newer**, **DSH 0.3.0-rc.2**, **pnpm 10.28.2** and **Blender 5.2.1** ready:
+> L137: |**Work with an agent**|Describe a scene, inspect previews and make bounded changes with the DeepBlend Studio pres
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eff767d74316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0bba3328e935` · [字段定义](../../DATASET.md)*

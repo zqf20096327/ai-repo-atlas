@@ -1,10 +1,10 @@
 # JSv4/Docxodus
 
-⭐ 131 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JSv4/Docxodus) · [官网](https://jsv4.github.io/Docxodus/) · 个人维护
+⭐ 131 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JSv4/Docxodus) · [官网](https://jsv4.github.io/Docxodus/) · 组织维护
 
-**面向开发者与 agent 的 .docx 多形态工具包：渲染、编辑、比对**
+**面向开发者的 .docx 结构化引擎：渲染、编辑、比较与修订标记**
 
-基于结构感知 OOXML 引擎的 .docx 处理工具集，提供 DOCX→HTML 保真渲染、浏览器内块编辑器、生成 Word 原生 tracked-changes 的文档比对，以及带稳定锚点 id 的 markdown 投影供 agent 定位编辑。同一引擎以 .NET 库、浏览器 WASM 模块、npm/TypeScript 包、Python 客户端、MCP server 和三个 CLI 工具分发。npm 包内嵌 WASM，无需安装 .NET 或运行服务端；旧 WmlComparer 引擎已在 v11.0.0 移除。
+一个结构感知的 OOXML 引擎，读取 Word 文档、无损写回，并以多种形态暴露同一引擎：.NET 库、浏览器 WebAssembly 模块、npm/TypeScript 包、Python 客户端、MCP 服务器和三个 CLI 工具。核心能力包括生成原生 Word tracked-changes 修订标记的文档比较（docx diff/redline）、保留法律编号与脚注的 DOCX→HTML 渲染、带稳定块级锚点 id 的 markdown 投影，以及有状态的锚点寻址编辑会话与浏览器内编辑器。文档以 NVCA 风险投资法律文书为示例场景，属于开源法律工具栈的一部分。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 结构比对生成 Word 原生 w:ins/w:del 等修订标记，可被 Word 打开接受/拒绝
-- markdown 投影中每个块携带内容派生的稳定锚点 id，跨渲染、diff、编辑目标共享
-- MCP server 提供 23 个 stdio 工具（open/search/edit/compare/save 等），本地运行且安装后无网络调用
-- 浏览器编辑器只重渲染变更块，save() 返回无损字节
+- 文档比较输出原生 Word tracked-changes 标记（w:ins/w:del/moveFrom 等），可在 Word 中接受/拒绝
+- markdown 投影中每个块携带内容派生的稳定锚点 id，跨渲染 DOM、diff、编辑目标共享
+- 同一 OOXML 引擎以 .NET/WASM/npm/Python/MCP/CLI 六种形态提供
+- 支持 N-way 多审阅者合并、交付变更回执的哈希校验
 
 ## 适用场景
 
-- 将合同类 .docx 渲染为浏览器中可翻页预览的 HTML
-- 对两份 Word 文档做可交付给律师的红线比对
-- 让 LLM agent 通过锚点 id 定位并改写文档条款后无损保存
-- 将文档导出为带 token 位置的 OpenContracts 格式供 NLP 流程使用
+- 对合同等 Word 文档做可被 Word 打开接受的红线比较
+- 让 AI agent 按锚点编辑 .docx 而不破坏原有格式
+- 在浏览器中直接编辑 DOCX 且保存无损字节
+- 为 NLP/文档分析管线导出带 token 位置的 OpenContracts 格式
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L13: A `.docx` is a zip full of XML that only one program really understands. Docxodus is the toolkit that
-> L20: a **Python client**, an **MCP server for AI agents**, and three **CLI tools** — all over the same
+> L19: It runs as a **.NET library**, a **WebAssembly module in the browser**, an **npm/TypeScript package**,
 > L173: |Call tools over the Model Context Protocol|`Docxodus.McpServer` — 23 tools over stdio: open, search, edit, format
+> L13: A `.docx` is a zip full of XML that only one program really understands. Docxodus is the toolkit that
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `60b4d86e0eb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1448f9c22e7c` · [字段定义](../../DATASET.md)*

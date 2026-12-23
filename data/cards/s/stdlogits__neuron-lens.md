@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/neuron-lens) · [官网](https://neuron-lens.com) · 个人维护
 
-**Qwen3/Gemma 等模型每个神经元与注意力头的机制可解释性目录**
+**Qwen3/Gemma 等模型全部神经元与注意力头的公开解读目录**
 
-该项目从权重、激活统计与精确 token 驱动三个角度，对 Qwen3、Qwen3.5、Gemma 4、OLMo 3、Olmicro、Olmo Hybrid 与 Pythia 各模型族的全部 MLP 神经元和注意力头进行读取，生成按模型族组织的公开数据集目录，并提供 R-lens/S-lens 两种 Jacobian 透镜的模型仓库。用户可查询单个神经元/头的作用、定位概念对应的单元、自动打标签，或把同一流水线运行到其他模型；目录可通过网站浏览或经 MCP 服务器接入 AI 助手。
+对多个开源模型家族的每个 MLP 神经元与注意力头从三个侧面进行读取：仅从权重经 R-lens 与 S-lens 两种雅可比透镜、从 15M token 真实文本上的激活统计、以及从精确 token 驱动源。对 Qwen3-8B 与 Gemma 4 12B 逐神经元编目，其余 Qwen3/Qwen3.5/OLMo 3/Olmicro/Pythia 等走同一流程。产物包括按家族发布的透镜模型仓库、数据集目录、可浏览网站与 MCP 服务器；标签由 Claude Haiku 5.5 生成。拟合在单张 H100 上进行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 Qwen3-8B（442,368 神经元/1,152 头）与 Gemma 4 12B（737,280 神经元/768 头）等 7 个模型族
-- 三种读取方式：权重（R/S-lens）、15M token 激活统计、精确 token 驱动
-- 每个模型族一个数据集目录（stdlogits/neuron-lens-<family>）与透镜仓库（rs-lenses-<family>）
-- 提供 MCP 服务器 https://neuron-lens.com/mcp 供 AI 助手访问
+- 每个神经元/注意力头有三侧读取：权重透镜、激活统计、精确 token 驱动源
+- R-lens 与 S-lens 两种基于雅可比的权重读取方法
+- 提供网站 neuron-lens.com 与 MCP 服务器供 AI 助手查询
+- 覆盖 Qwen3、Qwen3.5、Gemma 4、OLMo 3、Olmicro、Olmo Hybrid、Pythia 七个家族
 
 ## 适用场景
 
-- 查询某个神经元或注意力头在模型中做什么
-- 为某概念或行为找到背后的神经元单元
-- 不运行模型、直接从权重读取一个方向
-- 将同一读取流水线运行到其他开源模型上
+- 查找某个神经元或注意力头的功能
+- 定位支撑某概念或行为的模型内部单元
+- 不运行模型、直接从权重读取方向
+- 将同一流程迁移到其他模型上运行
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:AI 可解释性研究
 
 ## 证据(README 行号)
 
+> L3: What does each part of a large language model do? This project reads every MLP neuron and every attention head of
 > L9: see what changes with size, architecture and training. The result is a public catalog, the lenses that produced it, 
 > L26: - **Catalog:** a dataset per family, `stdlogits/neuron-lens-<family>`:
-> L39: - **Browse it:** neuron-lens.com, or from an AI assistant through its MCP server,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `07b871ffbb06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e6222a4e447c` · [字段定义](../../DATASET.md)*

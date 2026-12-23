@@ -2,9 +2,9 @@
 
 ⭐ 668 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JakeATX/llamAmpere) · 个人维护
 
-**面向 RTX 30 系显卡的 llama.cpp 定制分支，本地运行长上下文 LLM**
+**为 RTX 30 系显卡调优的 llama.cpp 推理运行时 fork**
 
-llama.cpp 主线 v1.0 的分支，针对 NVIDIA RTX 30 系（sm_86）8–24 GB 显存显卡调整：包含自定义 Ampere CUDA 内核、4 位 SJ-KVaRN KV 缓存、动态分层 KV 主机内存回退、SSD 流式专家加载、EXL3 权重加载与 MTP 投机解码等机制。通过 Releases 提供 Linux tar、Windows zip 与 Docker 镜像，内置 OpenAI 兼容 API 服务器与网页聊天界面，附多档量化模型下载清单与基准数据表。
+面向 NVIDIA Ampere（sm_86）消费级 GPU 的 llama.cpp（mainline v1.0）定制版，集成自研 Ampere CUDA kernel、4-bit SJ-KVaRN KV cache、动态分层 KV 内存溢出、MTP/MoE 相关加速与 `--preset` 一键预设，支持 8 GB 到 24+ GB 显存的卡。以 Linux tar、Windows zip（内置 CUDA 12.4 运行时）、Docker 镜像三种形式发布，启动 llama-server 后提供 OpenAI 兼容 API 与 Web UI；README 列出各模型的量化下载与 RTX 30 系实测基准数据。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@ llama.cpp 主线 v1.0 的分支，针对 NVIDIA RTX 30 系（sm_86）8–24 GB �
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对 RTX 30 系 sm_86 的自定义 CUDA 内核与 4 位 KV 缓存
-- 提供 Linux tar / Windows zip / Docker 镜像三种发布形式
-- 内置 OpenAI 兼容 API 服务器与浏览器聊天界面
-- 按显存档位（8–24 GB）提供 --preset 一键预设
+- 4-bit SJ-KVaRN KV cache 与分层 KV host-RAM failover
+- 为 RTX 30 系提供 `--preset` 预设与 DFlash 2/MTP 加速
+- 提供 OpenAI 兼容 server、Web UI 与 vision `--mmproj` 支持
+- 发布 Linux tar、Windows zip 与 Docker 镜像
 
 ## 适用场景
 
-- 在消费级 RTX 30 系显卡上本地运行大上下文对话模型
-- 8–12 GB 显存配置下加载 26 万级上下文窗口
-- 通过 OpenAI 兼容接口在本地暴露 llama-server 服务
+- 在 RTX 3090/3080/3070 等显卡上本地运行大模型推理
+- 低显存（8–12 GB）配置下运行长上下文模型
+- 搭建本地 OpenAI 兼容 API 服务与聊天界面
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ llama.cpp 主线 v1.0 的分支，针对 NVIDIA RTX 30 系（sm_86）8–24 GB �
 ## 证据(README 行号)
 
 > L3: **llamAmpere** is llama.cpp (mainline v1.0) tuned for **NVIDIA RTX 30-series (Ampere, `sm_86`)** GPUs from 8 GB to 2
-> L69: 1. Download the **Linux tar** (Ubuntu 22.04+), **Windows zip** (`llama-server.exe`, bundled CUDA 12.4 runtime), or 
+> L71: 1. Download the **Linux tar** (Ubuntu 22.04+), **Windows zip** (`llama-server.exe`, bundled CUDA 12.4 runtime), or 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e745d1f89164` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `068c44d8ef78` · [字段定义](../../DATASET.md)*

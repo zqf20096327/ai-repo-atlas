@@ -2,9 +2,9 @@
 
 ⭐ 675 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/carlos-algms/agentic.nvim) · 个人维护
 
-**Neovim 内的 AI Agent 聊天界面，经 ACP 协议接入多家 CLI**
+**Neovim 内的 AI Agent 聊天界面，对接任意 ACP 协议提供商**
 
-基于 Agent Client Protocol (ACP) 的 Neovim 插件，在编辑器内提供 AI agent 聊天侧栏。插件本身只做界面与协议客户端，智能由外部 ACP provider CLI（Claude、Gemini、Codex、OpenCode、Cursor Agent 等）承担，复用终端已有配置、登录态、MCP 服务器与子 agent。支持会话在 Neovim 与终端间互换、会话中切换 provider 与模型、工具调用交互审批、diff 预览、图片粘贴、@ 文件补全与斜杠命令。要求 Neovim ≥0.11 且用户自行安装 ACP provider CLI。
+以 Lua 编写的 Neovim 插件，通过实现 Agent Client Protocol（ACP）在编辑器内提供聊天界面。自身定位为接口层，实际的智能体由用户已在终端安装并登录的 ACP Provider CLI 承担，复用其认证、MCP 服务器、技能与子代理配置。支持会话在 Neovim 与终端间互换、中途切换提供商与模型、图片粘贴进上下文、工具调用的交互式审批与 diff 预览。要求 Neovim v0.11+，且用户需自行安装所选提供商的 CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 兼容任何实现 Agent Client Protocol 的 provider
-- 会话可在 Neovim 与终端间互换恢复，provider 原生管理会话
-- 复用终端已有登录与配置（MCP 服务器、命令、skills、子 agent），无需 API key
-- AI 工具调用交互审批系统与 diff 预览、图片/文件上下文添加
+- 支持任意实现 ACP 的提供商：Claude、Gemini、Codex、OpenCode、Cursor Agent、Copilot、Cline、Goose 等
+- 会话可在 Neovim 与终端之间互换恢复，由 ACP 提供商原生管理
+- 复用终端已有的登录认证与 MCP/技能配置，无需 API key
+- 工具调用审批系统与 diff 预览、@ 文件引用、slash 命令补全、多会话并行
 
 ## 适用场景
 
-- 在 Neovim 中不切终端直接与 Claude/Gemini 等 coding agent 对话
-- 把当前文件或选中代码作为上下文交给 agent 处理
-- 在编辑器内审批 agent 的文件修改并查看 diff
-- 多任务并行运行多个独立聊天会话
+- 在 Neovim 编辑器内直接与 Claude/Gemini 等 coding agent 对话改代码
+- 同一个智能体会话在终端和编辑器之间来回继续
+- 为不同的 agent 任务并行运行多个独立聊天会话
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L12: **Agentic.nvim** brings your AI assistant to Neovim through the implementation
-> L18: Agentic.nvim is the interface, your agent is the Brain. This plugin will use all
-> L88: - **🔌 Any ACP Provider** - Works with any AI provider that implements the Agent
+> L34: Works with **any** AI provider that implements the
+> L177: - **ACP Provider CLI** - Install the CLI for any ACP-compatible provider of your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `876854fa61ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5f33ffe5dd30` · [字段定义](../../DATASET.md)*

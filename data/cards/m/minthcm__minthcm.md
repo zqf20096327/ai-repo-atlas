@@ -2,15 +2,15 @@
 
 ⭐ 441 · PHP · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/minthcm/minthcm) · [官网](https://minthcm.org/) · 组织维护
 
-**开源 HCM 平台：企业以 AI Agent 驱动 HR 流程并保有数据主权**
+**给中小企业和集成商的开源 HCM 人力资源管理系统**
 
-基于 SugarCRM CE 与 SuiteCRM 代码重构的开源人力资本管理系统，覆盖招聘、入离职、员工档案、考勤、请假、绩效、组织架构、资源预订、报表分析等 HR 功能，并提供 iOS/Android 移动端。AI 相关机制包括：原生 MCP/WebMCP 接口把 HR 数据接入兼容的 AI agent、A2A 多 agent 编排、内置开箱即用的 AI agent 与自定义 agent 支持，模型与供应商不锁定（OpenAI/Anthropic/Mistral/本地 Llama 等）。依赖 Apache2、PHP 8.2、MySQL/MariaDB、ElasticSearch，采用 AGPL v3，宣称无企业专属闭源分支。
+MintHCM 是一个以 AGPL-3.0 发布的开源人力资本管理系统，覆盖员工全生命周期：招聘、入职离职、考勤、请假、绩效、组织架构、差旅报销、报表分析等 50 多个模块，提供 REST API、移动应用，可自托管或使用官方云。AI 部分核心机制是内置 MCP server（4.2.0 起）：Claude 等 MCP 客户端可在其账号权限下查询、读写记录和运行报告。薪酬模块不含在内，需外部系统对接。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MCP/WebMCP 接口将 HR 数据与流程接入任意 MCP 兼容 AI agent
-- A2A 多 agent 工作流编排与内置 AI agent
-- LLM-agnostic：支持 OpenAI、Anthropic、Mistral、本地 Llama 等
-- AGPL v3 单一开源许可，可本地/云/混合部署
+- 内置 MCP server（自 4.2.0 起为核心组件），MCP 客户端可搜索、读写记录、运行报告
+- 50+ 模块覆盖招聘到离职的员工全生命周期
+- AGPL-3.0，无功能门槛，支持本地/云端自部署或 MintHCM Cloud
+- 基于 SugarCRM CE 与 SuiteCRM 代码重建，提供 REST API 与 iOS/Android 应用
 
 ## 适用场景
 
-- 为复杂 HR 流程的企业搭建可定制的开源人力资本管理系统
-- 在自有基础设施上部署接入 AI agent 的招聘或员工生命周期平台
-- 构建内部 HR copilot 与自动化 HR 工作流
+- 中小企业自托管管理 HR 数据与员工生命周期
+- 在自己权限体系下把 AI 助手接入 HR 数据
+- 系统集成为客户实施定制化 HR 系统
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:企业应用/人力资源
 
 ## 证据(README 行号)
 
-> L18: minthcm.org is an **open-source, AI-native HCM platform** designed for **Agentic Engineering**.
-> L44: - 🔗 MCP / WebMCP — connect HR data and processes to any MCP-compatible AI agent
-> L47: - 🧠 Built-in AI agent — ready to use out of the box
+> L18: MintHCM is a free, **AI-enabled open source HCM** (Human Capital Management) system for organizations that care abo
+> L27: - 🤖 **AI-enabled today:** an MCP server is part of the core since version 4.2.0
+> L35: - 🔗 **MCP server (available):** any MCP client, such as Claude, can search, count and read records, run reports, an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9d99abfe0e8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3213b977bc05` · [字段定义](../../DATASET.md)*

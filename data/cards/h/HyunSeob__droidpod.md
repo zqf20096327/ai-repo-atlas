@@ -2,9 +2,9 @@
 
 ⭐ 871 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
-**把闲置安卓手机变成 AI Agent 可控的远程 MCP 服务器**
+**把备用 Android 手机变成远程 MCP 服务器，供 AI agent 操作**
 
-一个安卓应用（APK）：在手机端内嵌 MCP 服务器，通过 Streamable HTTP + OAuth 2.0 暴露 23 个工具，让远程 AI Agent 打开原生应用、读取屏幕树/截图、回复通知、执行点击与输入。依赖 Tailscale 提供网络端点（Public Funnel 或 Tailnet Only）。安全机制包括六位配对码同意页、Sensitive App Guard 保护应用列表、Pause/Revoke All 立即断连、本地活动记录，以及可选音量键暂停。支持 Android 9+，无需 PC 与 root；早期版本存在截图授权、PIN 输入等已知限制。
+一个 Android 应用（APK），在手机本地运行 MCP 服务器，通过 Streamable HTTP 与 OAuth 2.0 暴露接口，使配对的 AI agent 能打开原生应用、读取屏幕树或截图、回复通知、执行点按/输入等操作。依赖 Tailscale 提供网络与 HTTPS 证书，支持 Tailnet Only 私有端点或 Public Funnel 公网暴露。内置六位配对码授权、受保护应用守卫、Pause/Revoke、活动记录等安全机制，提供 26 个 MCP 工具。要求 Android 9+ 设备，通过 GitHub Releases 安装 APK。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手机端内嵌 MCP 服务器，提供 23 个工具（屏幕读取、点击输入、通知回复等）
-- Streamable HTTP + OAuth 2.0 远程接入，配六位配对码同意页
-- Sensitive App Guard 保护应用、Pause/Revoke All 与本地活动记录
-- 通知 webhook 可将指定应用的新提醒转发到自有端点
+- 手机端内嵌 MCP 服务器，无需 PC 与 root
+- OAuth 2.0 + 六位配对码授权，支持只读与控制两级权限
+- 26 个 MCP 工具，含屏幕树读取、通知内联回复与安全检查
+- 通知 webhook 可将选定应用的新通知转发到自定义端点
 
 ## 适用场景
 
-- 让 Agent 帮我汇总手机上错过的通知并代为回复
-- 出差时远程让 Agent 查手机上的订单、日历和优惠券
-- 通过 webhook 把某些应用的通知转发到自己的自动化流程
+- 让 agent 代读并汇总错过的手机通知
+- 通过对话让 agent 在手机应用中查询并发送消息
+- 将备用手机作为自托管的 agent 设备操作节点
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12:  MCP Streamable HTTP + OAuth 2.0
 > L14: Turn a spare Android phone into a remote MCP server. Your agent can open native apps,
-> L157: |MCP tools|All 23 tools, selectors, list reading, scripts, screen trees, action results and safety checks|
+> L42: DroidPod runs the MCP server on the phone itself. You can leave the phone on Wi-Fi
+> L49: |How the agent connects|Through the computer’s ADB tools|Over HTTPS with MCP and OAuth|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2e15baf5cd13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d4ac0960a8df` · [字段定义](../../DATASET.md)*

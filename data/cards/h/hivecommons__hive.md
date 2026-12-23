@@ -2,9 +2,9 @@
 
 ⭐ 107 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hivecommons/hive) · [官网](https://hive.hivecommons.dev/) · 组织维护
 
-**给 AI coding agent 提供工作治理与审计的开源平台**
+**AI coding agent 的仓库维护治理平台**
 
-Hive 定位为 AI 编码代理的工作治理层（work-governance plane），明确声明自己不是模型网关或推理服务器。它把共享任务队列、项目规则、权限控制与评审记录连接起来，接入 GitHub/GitHub Enterprise，任务来源支持 GitHub Issues、GitHub Projects、Linear 与 Jira。机制包括任务认领防重复、预算与重试上限、外部文本的隐藏指令过滤、活动日志与评审审计记录（需启用）。代码与 agent 保留在用户侧，模型 key 不上传。Go 编写，支持 Docker Compose、Podman、Kubernetes 与托管部署。
+Hive 是面向维护代码仓库的 AI coding agent 的工作治理层：将 agent 接入共享任务队列、项目规则与评审记录，支持从 GitHub Issues/Projects、Linear、Jira 接入任务，覆盖 issue 处理、PR 修订与失败检查。提供权限治理（设置谁能查看、修改与合并，保留人工 hold 与分支规则）、任务认领防重复、预算与重试上限、对 agent 读取的外部文本做隐藏指令过滤，以及动作日志与评审记录的审计链。自带评审通过率、拦截测试等统计，并明确说明其统计局限。明确定位非模型网关或推理服务器，agent 与模型密钥由使用者自带。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Hive 定位为 AI 编码代理的工作治理层（work-governance plane），�
 
 ## 能力要点
 
-- 任务认领、预算与重试限制，避免重复与失控运行
-- 外部文本进入 agent 前做隐藏指令（prompt injection）过滤
-- 权限治理：可设定查看/设置/合并权限并保留分支规则
-- 活动日志与评审记录链接变更、评审与检查（需显式启用）
+- 将 agent 连接共享队列、项目规则与评审记录
+- 权限治理与人工 hold、分支规则保留
+- 对外部文本做隐藏指令（prompt injection）过滤
+- 审计日志链接变更与评审、检查记录
 
 ## 适用场景
 
-- 让多个 AI agent 与人协作维护仓库并防止撞车
-- 在放开 agent 自主性前先设定谁能做什么的边界
-- 追踪 agent 提交的 PR 评审通过率与变更历史
+- 让多个 AI agent 与人协作处理 issue 和 PR
+- 在开放 agent 维护仓库前设定权限边界
+- 跟踪 agent PR 的评审修订与批准记录
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Hive is the work-governance plane for AI coding agents that maintain repositories. It is not a model gateway or an 
 > L103: An agent can write code. Hive connects agents to a shared queue, project rules and review records.
-> L130: |Docker Compose|Compose quick start|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fd28921f6632` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a75cf8eff5b7` · [字段定义](../../DATASET.md)*

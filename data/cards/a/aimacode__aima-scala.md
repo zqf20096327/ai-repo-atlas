@@ -2,9 +2,9 @@
 
 ⭐ 90 · Scala · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aimacode/aima-scala) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**AIMA 教材算法的 Scala 实现：为学习者复现书中算法**
+**AIMA 教材算法的 Scala 实现库，供学习者对照使用**
 
-aimacode 组织下《人工智能：一种现代方法》一书的 Scala 实现库，按书中章节顺序以表格索引各算法及其对应代码与测试，覆盖搜索、博弈、约束满足、逻辑推理、规划、贝叶斯网络、时序模型、马尔可夫决策过程等部分。需 JDK 11 与 sbt，跨构建 JVM 与 Scala.js，通过 sbt test 运行测试，publishLocal 后可作为库被其他 sbt 项目引用，与 aima-pseudocode 仓库的伪代码相互链接。
+Russell 与 Norvig 所著《人工智能：一种现代方法》中算法的 Scala 实现，与 aima-pseudocode 仓库的伪ocode 按图号一一对应，覆盖搜索、博弈、CSP、逻辑推理、规划、概率推理、HMM/滤波、MDP 等章节。代码同时面向 JVM 与 Scala.js 交叉构建，可作为 sbt 库被其他项目引用，每个算法附带 ScalaTest 测试。需 JDK 11 与 sbt 构建。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ aimacode 组织下《人工智能：一种现代方法》一书的 Scala 实现�
 
 ## 能力要点
 
-- 按教材章节组织的算法索引表，每行对应代码与测试
-- 覆盖搜索、CSP、逻辑、规划、概率推理、MDP 等多章算法
-- 交叉构建 JVM 与 Scala.js，publishLocal 后可作依赖引用
-- 算法名链接到 aima-pseudocode 的伪代码
+- 按教材章节组织 100+ 算法索引表，与第 3/4 版图号及伪ocode 链接对应
+- 每个算法附 ScalaTest 测试用例
+- JVM 与 Scala.js 双平台交叉构建
+- 经 publishLocal 后可作为 io.github.aimacode 库依赖
 
 ## 适用场景
 
-- 学习 AIMA 教材时对照 Scala 代码理解算法实现
-- 在 JVM 或 Scala.js 项目中引用书中算法实现
-- 通过 sbt 测试验证各算法行为
+- 配合 AIMA 教材学习算法时对照 Scala 实现
+- 需要现成实现来验证教材伪ocode 的行为
+- 在 Scala 项目中复用搜索、CSP、贝叶斯推理等算法
 
 ## 场景标签
 
- · 领域:教育/人工智能算法
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `467c608ebbe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7caf7bbe7df8` · [字段定义](../../DATASET.md)*

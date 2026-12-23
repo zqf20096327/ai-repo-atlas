@@ -2,9 +2,9 @@
 
 ⭐ 798 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/FlashQLA) · 组织维护 · 中文 README
 
-**基于 TileLang 的线性注意力高性能算子库，加速 GDN 训练推理**
+**基于 TileLang 的线性注意力 GPU 算子库，加速 GDN 训练与推理**
 
-FlashQLA 是构建在 TileLang 之上的线性注意力 kernel 库，针对 GDN Chunked Prefill 的前向与反向传播做算子融合与性能优化。关键机制包括门控驱动的单卡内上下文并行、跨卡/卡内两级 Dual CP 序列并行（支持 1M token 上下文、8 卡扩展）、硬件友好的代数重写以及 warp-specialized 融合 kernel。要求 SM90/SM100/SM103/SM120/SM121 GPU、CUDA 12.8+、PyTorch 2.8+。提供高级与低级 Python API、测试与基准脚本，作为 flash-linear-attention GDN 的后端通过 FLA API 使用。
+FlashQLA 是基于 TileLang 构建的线性注意力 kernel 库，针对 GDN Chunked Prefill 的前向与反向传播做算子融合优化，提供单卡内部上下文并行（利用 GDN 门控指数衰减自动启用）、跨卡两级 Dual CP 序列并行、以及融合的 warp-specialized kernel。支持 SM90/SM100/SM120 等 NVIDIA GPU 及 T-Head 玄铁 M890P，可作为 flash-linear-attention 的后端通过 FLA API 即插即用。需 CUDA 12.8+ 与 PyTorch 2.8+，pip 或源码安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ FlashQLA 是构建在 TileLang 之上的线性注意力 kernel 库，针对 GDN 
 
 ## 能力要点
 
-- TileLang 融合 warp-specialized kernel，覆盖 GDN Chunked Prefill 前向与反向
-- Dual CP 两级上下文并行，支持 8 卡与 1M token 上下文
-- 作为 flash-linear-attention GDN 后端，经标准 FLA API 即插即用
-- 提供单卡/多卡基准脚本与 profiling 工具
+- 单卡前向 1.7-3.1×、反向最高 4.4× 相对 FLA Triton kernel 的加速（H200 实测）
+- Dual CP 两级上下文并行，8 卡下支持最长 1M token 上下文
+- TileLang 融合 kernel 与 warp 专门化实现，覆盖前向与反向
+- 兼容玄铁 M890P（PPU）与 SM90-SM121 GPU
 
 ## 适用场景
 
-- 为 GDN 模型训练加速前向/反向计算
-- 长上下文（百万 token 级）多 GPU 预训练场景
-- 通过 FLA API 无改动替换后端获得加速
+- 预训练 GDN 线性注意力模型时加速前向/反向计算
+- 长上下文（百万 token 级）多卡训练中的序列并行
+- 边缘端 agentic 推理场景下的 GDN kernel 加速
+- 作为 FLA 后端为现有 flash-linear-attention 工作流加速
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L12: FlashQLA is a high-performance linear attention kernel library built on TileLang. FlashQLA applies **reasonable ope
-> L7: - [2026-07] 🚀 Release FlashQLA v0.1.2 — adds forward pass for SM120 (Blackwell, thanks @minatoyukinaa) and now serve
+> L22: 4. **TileLang fused warp-specialized kernels**. Rather than following the step-by-step decomposition into independe
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `c05576d1eff0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `12c008c7924e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 160 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BrendownFerreira/transcriber) · 个人维护
 
-**自托管 Whisper 语音转文字 Web 应用，本地转录音视频与 YouTube**
+**本地自托管音频/视频转录工具，用 Whisper 生成文本与字幕**
 
-基于 FastAPI 与 OpenAI Whisper 的自托管 Web 应用：转写 YouTube 链接或上传的 mp3/mp4/wav 等文件，全程在本机运行，不依赖云服务。支持 openai-whisper（默认，需 FFmpeg）与 faster-whisper 双引擎自动切换，NVIDIA GPU 自动启用 CUDA 加速并带 CPU 回退；通过 WebSockets 提供实时进度，附带媒体库管理与转写历史，结果可下载为 .txt。需 Python 3.10-3.12（GPU 场景），FFmpeg 首次运行自动下载，提供 Docker 多阶段构建镜像。
+基于 FastAPI 的自托管 Web 应用：上传本地音视频文件或粘贴 YouTube 等链接（经 yt-dlp 下载），由 faster-whisper 在 CPU 或 GPU 上转录，输出带时间戳的文本，可导出 TXT、SRT、VTT、JSON。内置行级播放校对编辑器与字幕拆分/合并/重定时功能，本地库存储媒体与文本并支持搜索。提供 Windows 安装包、pipx/uvx 源码运行与 Docker 部署；无说话人标签、无登录鉴权，字幕不烧录进视频。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- openai-whisper 与 faster-whisper 双引擎，faster-whisper 作为快速回退
-- 支持 YouTube URL 与本地上传（mp3/mp4/wav 等格式）转写
-- NVIDIA GPU 自动 CUDA 加速，CPU 回退；WebSockets 实时进度
-- FFmpeg 首次运行自动检测/安装，Docker 多阶段构建镜像
+- faster-whisper 转录，支持 tiny 至 large-v3-turbo 六档模型与翻译为英文
+- 行级播放校对，可整篇替换拼写并导出 SRT/VTT 字幕
+- yt-dlp 链接导入与 REST API/WebSocket 任务接口
+- 离线运行，模型缓存与 Hugging Face 共享目录
 
 ## 适用场景
 
-- 在本机私有化转写音视频或 YouTube 内容，避免数据上云
-- 实时查看转写进度并下载 .txt 文本
-- 管理历史转写记录与音文配对文件库
+- 把访谈、课程、会议录音转成文字稿
+- 为视频生成 SRT/VTT 字幕并校对时间轴
+- 通过 API 批量提交转录任务
+- 在无网络环境离线转录本地文件
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: **AI transcription without the cloud.**
-> L10: An open-source, **privacy-first** web application powered by **OpenAI Whisper** and **FastAPI**. Transcribe YouTube
-> L24: * 🤖 **Dual AI Engine:**
+> L3: Turn audio, video and YouTube links into text with Whisper, on your own computer. Read it, copy it, correct it while
+> L82: 1. The local server queues your file or downloads a single video with yt-dlp when its turn comes.
+> L83: 2. One worker runs faster-whisper on your CPU or GPU and saves the media and timed transcript together.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `13c10aaca46c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9dbb6c957f27` · [字段定义](../../DATASET.md)*

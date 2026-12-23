@@ -2,9 +2,9 @@
 
 ⭐ 634 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
 
-**一行命令让各 Agent 运行本地或托管模型，模型以 OCI 镜像存储**
+**本地或托管模型上运行各类 coding agent 的命令行工具**
 
-以 Rust 编写的命令行工具（亦提供桌面应用与 Android 包），在 Claude Code、Codex、OpenCode 等 Agent 与模型之间建立统一接入层：一条命令拉起本地推理服务（llama.cpp、vllm、sglang、mlx-lm），加载模型并启动 Agent。模型以标准 OCI 制品形式存储于任意容器镜像仓库，支持从 Hugging Face 直接 transfer 到自建 registry、cosign 签名校验、静态恶意载荷扫描，以及多节点 serve 聚合成单一端点。提供 Ollama/OpenAI/Anthropic 兼容接口与 CSI 驱动挂载模型。
+以 Rust/Go 编写的 CLI 工具：将模型打包为标准 OCI 镜像存放在任意容器 registry（Docker Hub、GHCR、quay、Harbor、自建镜像源），一条命令启动本地推理后端（llama.cpp/vllm/sglang/mlx-lm）并让 Claude Code、Codex、OpenCode 等 agent 指向该模型。支持从 Hugging Face 直接拉取、registry 间免落盘 transfer、cosign 签名验证、静态恶意载荷扫描，多个 serve 守护进程可组成聚合池。目标用户是需要本地推理与模型供应链管理的开发者及合规/气隙环境。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一条命令启动本地推理服务并 exec Agent（launch/run/serve）
-- 模型以标准 OCI Image Layout 存储于 Docker Hub、GHCR、quay、Harbor 等任意 registry
-- Hugging Face 到 OCI registry 的免落地 transfer，支持 cosign 签名与 verify 信任策略
-- llmman scan 静态扫描模型文件中的隐藏载荷（聊天模板、tensor 后数据、pickle 操作码等）
+- 模型以标准 OCI artifact 存储，可推送到任意容器 registry，复用现有镜像供应链基础设施
+- 一条命令拉取并启动 llama.cpp 等推理后端，自动匹配 GPU 获取对应构建
+- 支持 Claude Code/Codex/OpenCode 等 agent 指向本地或托管 provider，同一套命令
+- 附带模型签名验证（cosign 格式）与静态恶意载荷扫描
 
 ## 适用场景
 
-- 在气隙或合规环境内通过自有 registry 分发和管理模型
-- 让 Claude Code / OpenCode 等编程 Agent 跑在本机开源模型上
-- 把多台机器的 serve 守护进程聚合成一个推理端点
-- 为 Kubernetes Pod 以 CSI 卷方式挂载模型目录供 vLLM 等读取
+- 在气隙或合规环境中通过自有 registry 分发和校验模型
+- 用本地 GPU 运行 GGUF 模型给 coding agent 使用
+- 在多台机器间组成推理池，统一为一个端点
+- 拉取模型前扫描 chat template 中的隐藏载荷
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Run any agent on any model.
-> L31: - **Provider agnostic.** The same `launch`, `run` and `list` commands work
-> L127: llmman serve                          # an Ollama/OpenAI/Anthropic-compatible endpoint
+> L14: That starts a local inference server, fetches the tested `llama.cpp` release for
+> L41:  `llama-server` already on your `PATH`), `vllm`, `sglang` and `mlx-lm` as-is, serving
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ba7bd5d4d663` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `1dd4b6354bf1` · [字段定义](../../DATASET.md)*

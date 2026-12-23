@@ -1,10 +1,10 @@
 # oujingzhou/ai-coding-for-beginners
 
-⭐ 214 · Python · 推送 2026-12-22 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护 · 中文 README
+⭐ 214 · Python · 推送 2026-12-22 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护
 
-**Stanford CS146S 现代 AI 软件开发中文教程**
+**基于斯坦福 CS146S 的 AI 编程课程资料集**
 
-基于 Stanford University CS146S 课程整理的中文学习教程：讲解大语言模型时代的软件开发范式，覆盖编程 LLM 入门、编程智能体架构、AI IDE、智能体模式、AI 测试与安全、Agent 运维等 10 章，配学习资料与幻灯片链接。课程强调 Human-agent engineering，即工程师作为 AI 的管理者需审查代码、理解优秀软件。提供学习检查清单与资源汇总，面向想系统学习 AI 辅助软件工程的学生与开发者。
+整理自 Stanford University CS146S（The Modern Software Developer）的课程资料仓库，覆盖 Fall 2025 与 Fall 2026 两学期内容。主题围绕 AI-native software development，包括 MCP、agent skills、spec-driven development、loop engineering、software factory 等实践，按周组织为笔记（Chapter 1-10）、slides、讲座逐字稿与 guest lecture 材料。课程强调 principles over tools，要求学生作为 human-agent engineering 的管理者阅读审查代码。材料来源于课程官网与作业仓库的链接汇总。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 10 章课程结构，覆盖智能体架构、AI IDE、测试安全、运维
-- 强调 Human-agent engineering：人类作为 AI 管理者与决策者
-- 多语言版本（英语/日语/中文）与学习检查清单
+- 10 周课程体系：coding agents 内部机制、上下文工程、agent skills、agentic code review 等
+- 提供 Fall 2025 与 Fall 2026 两版课程大纲与slides/笔记索引
+- 含讲座逐字稿（transcripts/）、课程材料（materials/fall2026/）与 guest lecture 汇总
+- 多语言版本（英文/日文/中文）与学习检查清单、资源汇总
 
 ## 适用场景
 
-- 系统学习 AI 时代的软件开发流程与工具
-- 跟随 Stanford CS146S 课程获取学习资料与幻灯片
-- 了解编程智能体的架构与工作模式
+- 系统学习 AI-native 软件开发工作流（MCP、spec-driven development 等）
+- 查阅各周课程笔记、slides 与讲座逐字稿
+- 了解 coding agents 的能力与局限及 agent-driven 工作流设计
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: 近年来，大语言模型为软件开发引入了革命性的新范式。传统的软件开发生命周期正在各个阶段被 AI 自动化所改变，这引发了一个问题：下一代软件工程师应该如何工作？
-> L15: ## 课程概览
+> L3: > 基于 Stanford University CS146S: The Modern Software Developer
+> L13: 本课程考察 AI-native software development 背后的新兴实践与技术，包括 **MCP、agent skills、spec-driven development、loop engineering 和 so
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `b6a55f3a1430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d35aa74695aa` · [字段定义](../../DATASET.md)*

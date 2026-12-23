@@ -2,9 +2,9 @@
 
 ⭐ 237 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
 
-**构建受治理权威知识记录的开源框架，供人与 AI agent 共用**
+**给企业和教育机构构建人与 AI agent 共用的治理型权威知识系统的 SDK**
 
-KSoR 是一个 vendor-neutral 的知识基础设施 SDK，面向企业和教育机构，用一份受治理的权威知识记录（政策、规程、课程、评分标准等）供人类和 AI agent 使用。机制上以 Markdown 编写知识，经治理边界控制版本、审批、受众与可见性，draft 文档在人工批准前不会进入 agent 可读的机器表面（llms.txt 等）；后续可加 Postgres 与 embedding key，通过 provision/refresh/serve 向 agent 提供查询。限制：需要 Node 24 或更新版本。
+KSoR 是一个开源 SDK，用于搭建有治理边界的权威知识记录（Knowledge System of Record）：以 Markdown 维护知识条目，经人工审批后发布到面向人、网站与 AI agent 的多种投影（llms.txt、markdown 等），未审批的 draft 不进入任何机器可读表面。支持配置 Postgres 与 embedding key 后让 agent 直接查询，并附带 MCP 相关主题与 AGENTS.md 供编码 agent 使用。面向企业与教育机构的 agent 系统建设者；需 Node 24+，运行网站本身无需额外系统依赖。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ KSoR 是一个 vendor-neutral 的知识基础设施 SDK，面向企业和教育�
 
 ## 能力要点
 
-- 治理边界控制版本、审批人、受众与可见性，draft 文档未经人工批准不进入任何 agent 读取面
-- 一条权威记录通过多种开放投影（含 llms.txt、markdown twins）供人、agent 与机器使用
-- 以 npx/pnpm/bun 一条命令初始化项目，产出普通可自有的网站工程（构建时无下载、不回传）
-- 支持 abstention：知识不足时系统拒绝而非即兴编造
+- 治理发布机制：草稿未经人工审批不进入任何机器表面
+- 同一权威记录的多投影：网站、llms.txt、markdown、agent 查询
+- npx init 生成完整项目，含 CI 工作流与 AGENTS.md 编码 agent 规则
+- 可选 Postgres + embedding key 路径让 AI agent 直接查询知识
 
 ## 适用场景
 
-- 让企业 agent 基于同一份受治理的制度与规程知识运行
-- 让教育机构的 AI 助教与评测 agent 基于同一份课程权威记录教学
-- 把散落在文档、wiki、PDF 中的知识收敛为带版本与审批的单一记录
+- 为企业 agent 提供统一的政策、规程、定义等权威知识来源
+- 为教育机构维护课程大纲、评分标准等学术权威记录
+- 让编码 agent 从自有文档回答并标注出处
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`RAG` `知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L15: A **Knowledge System of Record (KSoR)** solves that problem by giving an organization **one governed, authoritative
 > L60: > **KSoR is an open knowledge infrastructure framework that makes governed knowledge usable by people, AI agents, a
+> L141: a Postgres database and an embedding API key, then run three commands:
+> L142: `pnpm provision` once, `pnpm refresh` to publish, and `pnpm serve`. The full
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `a1300c8acc0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `982f9e97baa9` · [字段定义](../../DATASET.md)*

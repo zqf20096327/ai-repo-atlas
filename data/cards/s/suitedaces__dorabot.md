@@ -2,9 +2,9 @@
 
 ⭐ 251 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/suitedaces/dorabot) · [官网](https://dora.so) · 组织维护
 
-**macOS 常驻自主 AI agent 桌面应用，带 IDE 工作区与多渠道消息**
+**macOS 用户的 24/7 常驻 AI agent 桌面应用**
 
-运行在 macOS 上的 Electron 桌面应用：内置 IDE 式工作区（文件浏览、Monaco 编辑器、Git 面板、PTY 终端），agent 可自主设定目标、执行计划、运行定时任务、进行浏览器自动化，并通过 WhatsApp/Telegram 与用户交互。提供跨会话持久记忆（SOUL.md/USER.md/MEMORY.md）、内置技能与 MCP 服务器接入（Smithery）。模型依赖用户自有的 Claude Code / OpenAI Codex 订阅或 API key，本体不附带模型。数据本地运行，无云端中转。
+基于 Electron 的 macOS 桌面应用，内置 IDE 式工作区（Monaco 编辑器、文件管理、Git 面板、PTY 终端），核心是常驻运行的自主 agent：管理目标与任务、维护研究知识库、执行 cron 定时任务、跨会话持久记忆（SOUL/USER/MEMORY.md）、通过 Telegram/Slack 多通道收发消息。复用用户已有的 Claude Code 或 OpenAI Codex 订阅，也接受任意 API key，本地运行不上传数据。仅提供 macOS 安装包，也支持源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- agent 自主目标/计划/执行流水线，含研究与任务调度（cron、iCal RRULE、Apple Calendar 同步）
-- 跨会话持久记忆与全文检索（SOUL/USER/MEMORY 配置文件）
-- 浏览器自动化 40+ 操作，使用用户已登录的 Chrome profile
-- 本地运行、token 认证网关、macOS 原生沙箱，依赖锁定精确版本
+- 内置 IDE 工作区：Monaco 编辑器、Git 面板、PTY 终端、diff 视图
+- 持久记忆与个性化配置（SOUL.md/USER.md/MEMORY.md）
+- cron 定时任务与 Apple Calendar 同步，agent 主动通过 Telegram 消息通知
+- 40+ 动作的浏览器自动化，复用真实 Chrome 登录态
 
 ## 适用场景
 
-- 让 AI agent 全天候自主处理研究与任务并主动发消息汇报
-- 通过 Telegram/WhatsApp 与同一 agent 保持连续记忆的对话
-- 在集成了 agent 的 IDE 工作区中管理和执行工作
+- 让 agent 7×24 常驻执行定时任务并主动通知我
+- 在 Telegram 上与桌面同记忆的 agent 对话
+- 用真实 Chrome 配置做登录态下的网页自动化操作
+- 让 agent 自主管理研究课题和目标清单
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `编码 Agent` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  **A 24/7 self-learning AI agent with an integrated IDE workspace that runs itself.**
-> L16: The agent manages its own goals, tracks research, messages you on Telegram and WhatsApp, runs scheduled tasks, and 
-> L56: - **Multi-provider.** Claude, OpenAI Codex, MiniMax. Use the model you're already paying for.
+> L16: The agent manages its own goals, tracks research, messages you on Telegram, runs scheduled tasks, and remembers eve
+> L119: If you have a Claude Code or OpenAI Codex subscription, you're good to go. Otherwise, any API key works (Claude, O
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d04be60e2225` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0b0187da9a49` · [字段定义](../../DATASET.md)*

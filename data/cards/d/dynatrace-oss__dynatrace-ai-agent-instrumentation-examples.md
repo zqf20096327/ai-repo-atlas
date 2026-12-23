@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**为 AI agent 接入 Dynatrace 可观测性的 OTel 埋点示例集**
+**面向 AI agent 开发者的 Dynatrace 可观测性接入示例集**
 
-Dynatrace 官方示例仓库，演示如何为 AI agent 添加埋点以获得性能、成本与运行时行为监控。覆盖多种接入路径：OneAgent、OpenTelemetry SDK、OTel Collector（含 Dynatrace 发行版）。内容分三类演示：模型 SDK 监控、agent 框架监控（每项标注支持的信号通道）、编码 agent 的零代码接入；另含 LLM 评估（忠实度、PII、偏见等指标）。运行依赖 Dynatrace 租户、make 与 uv。
+Dynatrace 官方维护的示例仓库，演示如何为 AI agent 添加可观测性埋点：通过 OneAgent、OpenTelemetry SDK 或 OTel Collector 上报遥测数据，覆盖 agent 执行链路追踪、工具调用、token 消耗与成本分析，并支持 LLM 评估（忠实度、PII 泄露、偏见等指标）。示例分三类：模型 SDK 埋点、agent 框架埋点、编码 agent 零代码接入。统一以 make install/run/request 流程运行各 demo，需 uv、make、Docker 与 Dynatrace 租户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Dynatrace 官方示例仓库，演示如何为 AI agent 添加埋点以获得性
 
 ## 能力要点
 
-- 三类演示：模型 SDK、agent 框架、零代码编码 agent 观测
-- 统一 make install / make run / make request 的演示接口
-- 编码 agent 场景通过内置 OTel 信号实现零代码接入
-- LLM 评估：忠实度、PII 泄露、偏见、上下文相关性
+- 覆盖约 30 个模型 SDK 与 agent 框架的埋点示例（Python/TypeScript）
+- 编码 agent（Claude Code、Cursor 等）零代码接入，捕获内置 OTel 信号
+- 支持按 user.id/session.id/organization.id 做会话级成本归因
+- 内置 LLM 评估：忠实度、PII 泄露、偏见、上下文相关性
 
 ## 适用场景
 
-- 为自建 AI agent 接入 Dynatrace 监控
-- 跟踪编码 agent 的 token 消耗与团队成本
-- 调试复杂 agent 工作流中的工具调用链路
+- 为生产环境中的 AI agent 接入链路追踪与成本监控
+- 调试多步骤 agent 工作流中的工具调用与服务依赖
+- 按模型/用户/团队统计 token 与成本开销
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
 > L7: By integrating Dynatrace with AI agents, developers can monitor agent execution, understand tool interactions, trace
-> L89: |Framework|SDK version|OneAgent|OpenInference|OpenTelemetry|
+> L66: Monitor specific AI provider SDKs with Dynatrace.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1ab4d83288ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `28106485e2ff` · [字段定义](../../DATASET.md)*

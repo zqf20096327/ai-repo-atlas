@@ -2,9 +2,9 @@
 
 ⭐ 125 · Zig · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
-**本地执行工具的桌面 AI 代理应用：聊天、定时任务与多代理协作**
+**桌面 AI agent 应用：本地执行工具，托管模型驱动聊天/定时任务/多 agent**
 
-用 Zig 编写的单程序桌面应用：启动本地服务器并叠加桌面窗口。聊天代理可在本机运行 shell 命令与 Python、读写文件、抓取网页，并可选用账户侧工具；支持按计划执行提示的定时任务、多代理协作的 swarms（需 Max 计划）、只读导入网页聊天记录、可选浏览器扩展驱动后台标签页。默认使用托管推理并计入额度，也提供本地推理服务器模式与一次性托管提问模式。覆盖 Windows/macOS/Linux 及移动端 Web 应用，MIT 许可。
+单一 Zig 程序 `garrett`，在本机启动服务器并打开桌面窗口。聊天可执行 shell 命令与 Python、读写工作目录文件、抓取网页；支持定时任务（按计划运行 prompt）、多 agent 协作（swarms，需 Max plan）、可选浏览器扩展驱动后台标签页。桌面聊天默认使用托管推理并计入额度；`garrett private` 可连接用户自备的本地推理服务器并跳过登录与托管回退。分发覆盖 Windows/macOS/Linux/移动 Web 应用，也可用 Zig 0.16 从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 代理在本机运行 shell/Python、读写文件与抓取网页
-- 定时任务与多代理 swarms 协作（swarms 需 Max 计划）
-- 本地推理模式：接入自建的本地推理服务器并跳过登录
-- 可选浏览器扩展以用户登录驱动后台标签页
+- 本地运行工具：shell、Python、文件读写、网页抓取
+- 定时任务与多 agent swarms 协作（swarms 需 Max plan）
+- private 模式接入自备本地推理服务器，跳过登录与历史
+- winget/brew/APT/DNF/Flatpak/AppImage 等多平台安装渠道
 
 ## 适用场景
 
-- 让聊天代理在本机执行命令、处理文件与网页抓取
-- 为提示词设置计划定时自动执行
-- 多个代理协同完成同一目标
-- 通过本地推理服务器避免对话进入托管服务
+- 让桌面 agent 代为执行本机命令与文件操作
+- 按计划定时运行固定 prompt 任务
+- 多个 agent 协作完成同一目标
+- 用本地推理服务器做不经过托管的私密聊天
 
 ## 场景标签
 
@@ -38,9 +38,10 @@
 
 ## 证据(README 行号)
 
+> L3: The Agent Garrett desktop app runs tools on your computer. Regular chats, scheduled tasks and
 > L21: - **Chat.** A chat that can act: it runs shell commands and Python, reads and writes files in its
-> L25: - **Tasks.** Give a prompt a schedule and the app runs it for you.
 > L26: - **Swarms.** Several agents working one goal together. Swarms need the Max plan, and only
+> L47: Models: `cyber-general-1` is the default. In **Settings > Models** you can choose the model for coding,
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `bcb8a9c60071` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `f7cedcc7e3e4` · [字段定义](../../DATASET.md)*

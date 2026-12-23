@@ -1,10 +1,10 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 263 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护
+⭐ 263 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护 · 中文 README
 
-**Android 上的开源 AI 手机代理：读屏、点击、输入代替你操作手机**
+**Android 手机上的 AI 代理应用：替你读屏、点按、输入完成任务**
 
-一款 MIT 许可的免费 Android 应用（Android 11+），通过无障碍权限读取屏幕并代替用户点击、输入、切换应用，以自然语言完成任务，无需 PC、root 或 ADB。安全机制包括支付/删除/发送前确认、Stop 按钮、密码由用户输入。模型可选 ChatGPT 登录或 API key，含 OpenRouter、Groq 及手机端本地服务器（如 Ollama），模型需支持工具调用；安装 APK 时可能需临时关闭 Play Protect。
+开源 Android 应用，通过无障碍服务读取屏幕并执行点按、输入、滚动、切换应用等操作，按自然语言指令完成比价、改设置、设闹钟等任务，无需 PC、root 或 ADB。AI 模型由用户自选（ChatGPT 登录或 API key），除模型外全部计算在本机运行。内置支付/删除/发送前的强制确认、Stop 按钮、密码由用户输入等安全机制；依赖 Android 11+，需开启无障碍权限，屏蔽截屏的应用（部分银行/支付类）无法操作。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 通过无障碍权限直接操作任意已安装应用的界面
-- 支付、删除、发送前强制确认，密码由用户手动输入
-- 支持 ChatGPT 登录或多家服务 API key，可接手机端本地模型服务器
-- Routines 例行任务：按时间、地点、通知、设备或日历事件触发
+- 通过 AccessibilityService 读取屏幕并执行点按/输入/滚动/切换应用
+- 支持 ChatGPT、Claude、Gemini、Grok、OpenRouter、Ollama 等模型接入
+- 支付与安全变更前强制确认，无自有服务器
+- 支持按时/地/通知/日历触发的 Routine 重复任务
 
 ## 适用场景
 
-- 用一句话让手机自动比较多家商店价格
-- 为家人配置手机的大字体和无障碍设置
-- 按地点或时间自动执行静音等例行操作
-- 查信息后直接代为完成设置动作（如按日落时间设闹钟）
+- 用自然语言让手机自动比价、设闹钟、改系统设置
+- 为长辈一键调大字体与显示尺寸
+- 把重复操作固化为由时间/地点/通知触发的例行任务
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  OpenPhoneUse is a free, open-source Android app that lets an AI agent use your phone for you.
-> L8:  Say what you want in plain words. It reads the screen, taps, types and moves between your apps until it is done.
-> L150: ChatGPT, Claude, Gemini, Grok and services compatible with OpenAI's API, such as OpenRouter and Groq. It can also 
+> L117: 1. **It reads the screen.** Android's AccessibilityService gives it the text and buttons, and a screenshot shows i
+> L122: Everything except the AI model runs on the phone. Architecture
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e4c8f138876b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5e2ebf20c22d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # 1mrnewton/cutlass
 
-⭐ 116 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护 · 中文 README
+⭐ 116 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/1mrnewton/cutlass) · [官网](https://cutlass.sh) · 个人维护
 
-**开源时间线视频编辑器，内置可对话的剪辑助手**
+**开源多平台时间线视频剪辑器：内置 AI 助手与 MCP 服务器**
 
-Cutlass 是用 Rust 编写的时间线视频编辑器，覆盖轨道剪辑、变速/关键帧、调色、效果转场、文字字幕、跟踪、导出等流程，全部操作也可手动完成。内置 assistant 可用自然语言描述剪辑并直接在时间线上执行，默认连接本机模型运行时（Ollama、llama.cpp server、LM Studio），也可用自有 key 接入云端模型；通过 `cutlass mcp` 以 stdio 暴露工具给任意 MCP 客户端。编解码器为仓库内 Rust 自研，不捆绑 FFmpeg。提供各平台安装包，也可从源码构建；部分 AI 功能仅限桌面端。
+以 Rust 编写的时间线视频剪辑器，覆盖桌面（macOS/Windows/Linux）与 iOS/Android。剪辑、变速、调色、276 种效果、211 种转场、字幕、跟踪、画面与声音处理、导出等功能均可手动完成，也可用自然语言让助手在时间线上生成可撤销的编辑。编解码器为仓库内自研 Rust 实现，不打包 FFmpeg；机器学习模型在本地设备运行，素材不上传。助手默认连接本机模型运行器，也可配自己的密钥用云端模型，并可经 `cutlass mcp` 被外部 agent 驱动。部分功能（录音、生成式工具、手机端助手等）尚未实现。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Cutlass 是用 Rust 编写的时间线视频编辑器，覆盖轨道剪辑、变
 
 ## 能力要点
 
-- 自然语言剪辑助手，每次修改为一个 undo 步骤
-- 默认本地模型运行时（Ollama/llama.cpp server/LM Studio），提示词不出本机
-- `cutlass mcp` 将剪辑工具以 MCP stdio 服务暴露
-- 自研 Rust 编解码器（H.264/HEVC/AV1/ProRes 等），不捆绑 FFmpeg
+- 内置 AI 助手：自然语言编辑项目，每轮变更一步可撤销
+- 自研 Rust 编解码器（H.264/HEVC/AV1/ProRes 等），不依赖 FFmpeg
+- 设备端模型：字幕（Parakeet/Whisper）、背景移除、跟踪、语音处理
+- `cutlass mcp` 提供 MCP 服务器，Claude 等 MCP 客户端可编辑项目
 
 ## 适用场景
 
-- 在本地离线环境下剪辑视频并生成字幕
-- 用自然语言让助手代为完成时间线剪辑操作
-- 通过 MCP 客户端程序化批量创建和编辑视频项目
+- 在本地离线剪辑视频并导出多种格式
+- 用对话描述剪辑意图，由助手在时间线上完成
+- 让外部 MCP 客户端批量操作 Cutlass 项目
 
 ## 场景标签
 
- · 领域:视频编辑/桌面创作工具
+`AI 助手` `语音识别` `图像视频处理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
-> L67: ## The assistant
-> L71: - **It runs on your machine.** By default the assistant talks to a model runner on your own computer, such as Ollam
-> L76: - **Other agents can drive Cutlass too.** `cutlass mcp` serves the same tools over stdio with no window, so Claude 
+> L23: Cutlass is a timeline video editor. Bring in footage, sound and pictures, cut them on tracks, add text, effects and
+> L79: - **It runs on your machine.** By default the assistant talks to a model runner on your own computer, such as Ollam
+> L149: |`crates/agent`, `crates/agent-cloud`|The assistant: its tools, skills and MCP, and the cloud model with your own 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `fc3ff51c5b54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e9cce0c68ec1` · [字段定义](../../DATASET.md)*

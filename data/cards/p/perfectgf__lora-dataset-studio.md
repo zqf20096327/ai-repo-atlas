@@ -2,9 +2,9 @@
 
 ⭐ 476 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/perfectgf/lora-dataset-studio) · [官网](https://perfectgf.github.io/lora-dataset-studio/) · 个人维护
 
-**面向 LoRA 训练者的本地数据集构建与训练工作台**
+**给创作者本地自托管的数据集构建与 LoRA 训练工作台**
 
-运行于浏览器的自托管 AI 图像/视频工作室：从单张参考照片生成数据集、整理与打标图像、以预设配方训练 LoRA 并对比 checkpoint。本地生成通过向 ComfyUI 发送现成工作流实现，本地训练底层使用 ai-toolkit；核心功能无需 GPU，自动打标与本地训练有显存门槛（约 8–48 GB），无 NVIDIA GPU 时可租用 vast.ai/RunPod 云端 GPU。Windows 提供压缩包安装，另支持 Docker、Pinokio、Linux/macOS 启动脚本。
+基于 ComfyUI 的自托管浏览器工作台：从照片、文件夹或视频出发，提供图像整理评分（Image Bank）、自动打标、水印去除、数据集缺失视角生成、多引擎批量生成，以及无配置化的 LoRA 训练（经 ai-toolkit）与 checkpoint 对比测试。核心功能无 GPU 可运行，自动打标约需 8 GB、本地生成约 16 GB、训练视模型 10–48 GB；无本地显卡可通过 LDS Cloud 租用 vast.ai GPU。含 17 个公开插件，会员插件经 Patreon 提供，公开功能免会员可用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 从单张参考照片生成数据集，支持多种主体类型与 shot catalog
-- Image Bank 对大文件夹评分、去重、聚类并筛选进入数据集
-- 无需写配置的训练配方，底层为 ai-toolkit，支持本地与云端训练
-- 浏览器单页操作，本地生成走 ComfyUI 现成工作流，无节点图
+- 从单张参考照生成缺失视角并构建 Character/Concept/Style 数据集
+- Image Bank 单次评分输出美学/NSFW/风格排序、重复分组与嵌入
+- 无配置训练：按模型预设填充 ai-toolkit 设置并按数据集规模缩放步数
+- 本地生成经 ComfyUI 预置工作流，无需搭建节点图
 
 ## 适用场景
 
-- 给角色/概念/风格训练 LoRA 前构建和清洗数据集
-- 批量整理几千张图片并挑选均衡子集
-- 在同一数据集上并行跑多个云端训练对比配置
+- 从一组人像照片训练角色 LoRA 并逐帧对比 checkpoint 效果
+- 整理数千张图片的文件夹，筛选平衡的候选集进入数据集
+- 替换视频中的角色并核对动作与时序还原度
+- 无本地显卡时在租用的云 GPU 上完成训练与生成
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A local AI studio with built-in LoRA training, 16 public plugins and add-ons like Creative Library.**
-> L68: LDS runs in your browser. You can use a generated image as the first frame of a video or add it to a training datas
-> L126: Pick a recipe for Krea 2, FLUX.1, FLUX.2 Klein, Qwen-Image 2.1, Z-Image, SDXL or Anima. LDS fills in the ai-toolki
+> L3: **Build training datasets from your photos and videos, train LoRAs locally or in the cloud, and compare the results 
+> L72: Start with a portrait, a folder of images or a video. In your browser, select training examples, write captions, tr
+> L130: Pick a recipe for Krea 2, FLUX.1, FLUX.2 Klein, Qwen-Image 2.1, Z-Image, SDXL or Anima. LDS fills in the ai-toolki
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `de61bb05eed8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `36fd1474bf46` · [字段定义](../../DATASET.md)*

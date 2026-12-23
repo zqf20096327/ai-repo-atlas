@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
-**183 个 AI API 网关的每日探测排行清单**
+**200+ AI API 网关的中转站清单与每日可达性排行**
 
-面向 AI API 中转/网关（中转站）使用者的聚合清单：收录 183 个网关条目，每日定时探测其 OpenAI 兼容的 /v1/models 端点，据此生成含延迟、模型数、引擎指纹、30 天可用性的排行榜，并提供黑名单、举报流程与基准测试脚本。条目按目标市场、专长、支付方式分类，含中英文双语与原始 JSON 数据，接受社区 PR 提交新网关。内容 MIT 许可，无付费置顶。
+以清单形式聚合 AI API 网关（中转站）：每日定时探测各网关的 OpenAI 兼容 /v1/models 端点，结合延迟、模型数、30 天存活率计算评分并自动生成排行榜，另含引擎指纹（one-api/new-api 等）、支付方式分类、黑名单与举报机制。中英双语，覆盖欧美与中国市场。内容 MIT 许可，无付费位，网关经 PR 提交或自动发现收录；README 提示该行业存在跑路风险，建议小额充值验证。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 每日自动探测全部收录网关的 /v1/models 真实端点
-- 排行榜含延迟、模型数、引擎指纹与 30 天可用性
-- 提供黑名单机制与诈骗举报流程
-- 原始数据经 Git 历史追踪，附基准测试脚本
+- 每日自动探测 186 个网关的 /v1/models 真实端点并生成排行榜
+- 评分公式公开于 scripts/generate_leaderboard.py，原始数据有 Git 历史可追溯
+- 黑名单机制：两次独立举报加 14 天运营方响应期即拉黑
+- 按目标市场、专业方向、支付方式多维分类
 
 ## 适用场景
 
-- 挑选支持微信/支付宝付款的 LLM API 中转站
-- 验证某个网关是否提供真实可用的 API 端点
-- 查询各网关延迟与在线稳定性数据
+- 挑选一个 OpenAI 兼容接口访问多家模型
+- 在中国市场选择支持支付宝/微信支付的网关
+- 充值前核实某中转站是否真实可用、是否有跑路记录
+- 向清单提交自己的网关或举报欺诈网关
 
 ## 场景标签
 
-`模型评测` `精选清单` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # awesome-ai-api
 > L18: We don't just list gateways — **we probe every one of them daily** for a real OpenAI-compatible `/v1/models` endpoi
-> L66: **Total: 183 gateways** · 🔌 **87 with confirmed `/v1/models` endpoint** · 🟢 119 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L66: **Total: 186 gateways** · 🔌 **90 with confirmed `/v1/models` endpoint** · 🟢 122 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L131: A third-party service that exposes Claude, GPT, Gemini, DeepSeek, Qwen, and other frontier LLMs through a **single
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `632aff83c123` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `02f006cd2d07` · [字段定义](../../DATASET.md)*

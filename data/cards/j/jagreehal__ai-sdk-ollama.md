@@ -4,7 +4,7 @@
 
 **让 Vercel AI SDK 接入 Ollama 的 provider 库**
 
-基于官方 ollama 包构建的 Vercel AI SDK provider，开发者通过统一的 AI SDK 接口调用本地或云端 Ollama 模型。在标准 provider 之上提供包装函数：工具调用后合成完整响应、级联 JSON 修复、网页搜索工具、基于嵌入的文档重排、带概率的 typed 决策模型、中间件系统与 ToolLoopAgent 循环。类型安全，Node.js 与浏览器均可运行。版本与 AI SDK 主版本一一对应，旧主版本仅维护性修复。
+基于官方 ollama npm 包实现的 Vercel AI SDK provider，使开发者用统一的 AI SDK 接口调用本地或云端 Ollama 模型。按 AI SDK 主版本维护对应大版本（4.x 对 ai@^7，3.x 对 ai@^6）。在标准 provider 之上提供增强 generateText/streamText 包装、工具调用响应合成、JSON 级联修复、基于 Ollama web search API 的搜索工具、重排序、决策模型、中间件与 ToolLoopAgent。支持 Node.js 与浏览器（浏览器需处理 CORS）。前置要求本地运行 Ollama 与 Node.js 22+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供 generateText/streamText 包装函数，为工具调用合成完整响应
-- 级联 JSON 修复（jsonrepair + Ollama 专属回退）处理畸形输出
-- 内置基于 Ollama web search API 的搜索/抓取工具与嵌入重排
-- 暴露 mirostat、repeat_penalty、num_ctx 等 Ollama 原生参数
+- 跨 provider 兼容的 Ollama provider，保留 mirostat/repeat_penalty/num_ctx 等原生参数
+- 工具调用响应合成与自动 JSON 修复（jsonrepair + Ollama 专属回退）
+- 基于 Ollama web search API 的内置搜索/fetch 工具与重排序
+- ToolLoopAgent 自主 agent 与中间件系统（defaultSettings/extractReasoning）
 
 ## 适用场景
 
 - 用 Vercel AI SDK 统一接口调用本地 Ollama 模型
-- 构建需要工具调用与结构化输出的 agent 应用
-- 为 RAG 流水线添加文档重排
-- 接入 MCP 工具并在浏览器中运行 AI 应用
+- 在浏览器应用中通过 Ollama 生成文本（含 CORS 配置）
+- 为 Ollama 模型构建带工具循环的自主 agent
+- 对文档做嵌入重排序以改进 RAG 检索
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/推理接入
 
 ## 证据(README 行号)
 
 > L8: A Vercel AI SDK provider for Ollama, built on the official `ollama` package. Type-safe, cross-provider compatible, w
 > L12: > Each `ai-sdk-ollama` major targets one AI SDK major. Every line stays published on npm, so pick the one that matc
+> L235: - Ollama installed and running locally
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89bb64c67492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f099a96cace3` · [字段定义](../../DATASET.md)*

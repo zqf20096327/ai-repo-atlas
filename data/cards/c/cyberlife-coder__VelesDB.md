@@ -1,10 +1,10 @@
 # cyberlife-coder/VelesDB
 
-⭐ 106 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 个人维护
+⭐ 106 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 组织维护
 
-**本地优先的 AI agent 可解释记忆引擎数据库**
+**AI agent 的本地优先可解释记忆引擎，向量+图+列存合一**
 
-单二进制融合向量、图与列式三种引擎，用统一查询语言 VelesQL 访问；why() 通过图链接返回每条召回背后的证据路径，压缩决策带规则 id、原因与风险级别。写入路径无模型调用，默认离线 hash 嵌入器为词法匹配，可选 Ollama 等本地嵌入模型做语义召回。记忆路径无云、无 API key，数据不出本机。提供 Python/Node SDK、MCP 服务器、REST 接口、WASM 浏览器构建与 Docker 镜像，面向为 AI agent 提供持久记忆的开发者。
+单二进制数据库，在 VelesQL 下融合向量（HNSW+SIMD）、图与列存三种引擎；为 agent 提供持久记忆层，write path 无模型调用，数据不出本机。why() 通过图链接返回每条 recall 的证据路径；上下文编译器在超预算时按规则压缩并逐片段记录决策。提供 Python/Node/MCP/REST/WASM 多形态，安装向导可为 Claude Code、Codex、Cursor、Windsurf 等 harness 配置 hooks 与共享 daemon。默认 hash 嵌入器是词法匹配，语义 recall 需接本地 Ollama 模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 向量+图+列式三引擎单二进制，统一 VelesQL 查询
-- why() 返回每条召回的证据路径，含无共同词汇的关联事实
-- 本地优先：无云、无 API key，记忆路径无 LLM 调用
-- 确定性上下文编译器按 token 预算压缩并记录逐片段决策
+- 单二进制融合向量+图+列存，一条语句跨三引擎
+- why() 返回每条 recall 的证据路径，压缩决策带规则 id 与风险等级
+- 本地优先：无云、无 API key，内存路径无 LLM 调用
+- 提供 Python/Node/MCP/REST/WASM/桌面/浏览器多运行形态
 
 ## 适用场景
 
-- 给 AI agent 加可审计的跨会话持久记忆
-- 在离线/隔离环境中本地运行 agent 记忆库
-- 压缩超长工具结果与上下文以降低 token 开销
-- 用一条查询同时做语义相似、图关系与列过滤
+- 给 agent 配置跨会话持久且可审计的记忆
+- 本地/离线环境下做语义召回与事实图谱检索
+- 在 token 预算内确定性压缩工具结果与上下文
+- 为多个 MCP 客户端共享同一份本地记忆
 
 ## 场景标签
 
-`Agent 记忆` `向量数据库` · 领域:Agent 开发
+`向量数据库` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  One ~14 MB binary fuses vector + graph + columnar under a single query language — with an agent memory that shows i
-> L74: **Memory used *continuously*, not just available:** `integrations/agent-hooks/` wires six Claude Code hooks — `Sess
-> L66: claude mcp add velesdb-memory -- ~/.cargo/bin/velesdb-memory    # any MCP client works
+> L52: The wizard detects your platform (macOS / Linux / Windows) and which harnesses are installed (Claude Code, Codex, C
+> L84: - **One database instead of three.** Vectors for *"what feels similar"*, a graph for *"what is connected"*, typed c
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f83c8d3b45ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b07ac2f6c40e` · [字段定义](../../DATASET.md)*

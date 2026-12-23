@@ -2,9 +2,9 @@
 
 ⭐ 677 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**可视化构建私有 AI Agent 与自动化流程的本地工作台**
+**给开发者的可视化多智能体编排工作台：构建、调试并自动化 AI agent**
 
-FLUJO 是开源、本地优先的 AI 工作区：一次保存模型与应用连接，用自然语言步骤或图节点构建可复用 Agent，支持分支、循环、子流与多 Agent 交接。通过 MCP（Model Context Protocol）接入文件、浏览器、API 等工具，内置可视化调试器、断点与工具审批。同一套 Agent 可在聊天、定时/事件自动化和外部软件中复用，并提供 OpenAI 兼容 API 与 MCP 传输供其他客户端调用。工作区存储在本机；云端模型请求仍会发送至相应服务商。
+开源、本地优先的 AI 工作区：保存模型与应用连接后，以自然语言步骤或可视化节点图构建可复用 agent，支持分支、循环、子流与多专家编排。通过 MCP 连接文件、浏览器、API 等工具，提供对话执行视图与可视化调试（断点、单步、工具审批）、定时/文件/网站变更等自动化触发，并提供 OpenAI 兼容 API 与 MCP 传输供外部客户端复用。工作区数据存于本机；Meetings、Personas、Waves 为实验功能。提供桌面安装包、npm、Docker 与源码构建等安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ FLUJO 是开源、本地优先的 AI 工作区：一次保存模型与应用连�
 
 ## 能力要点
 
-- 图形化 Agent Builder：Easy 模式逐步描述，Expert 模式连接 Start/AI/应用/子流/Finish 节点
-- MCP-native 工具接入：MCP Registry、远程 URL、GitHub 仓库或本地命令，带工具检查器
-- 可视化调试：断点、逐节点步进、执行前后的状态检查，可选工具调用审批
-- 自动化触发器：定时 cron、Webhook、文件变更、工具轮询、网页变更、流程完成事件
+- Agent Builder：普通语言步骤与图节点两种模式，支持分支/循环/子流编排
+- MCP 原生接入：curated 应用、Registry、远程 URL、GitHub 仓库或本地命令，含工具检查器
+- 自动化触发：cron、webhook、文件变化、工具轮询、网页变化、流完成事件
+- OpenAI 兼容端点与 MCP 代理，供 Cline、Roo Code、Cursor 等客户端复用
 
 ## 适用场景
 
-- 不写代码、用图形界面搭建自己的多 Agent 工作流
-- 把保存的 Agent 通过 OpenAI 兼容 API 接入 Cline、Cursor 等外部工具
-- 定时任务自动化，如每日报告生成、文件夹文件出现时自动处理
-- 通过 WhatsApp MCP 服务器搭建自动回复流程
+- 把模型、工具和子流程组装成可视化多步骤 agent
+- 定时或事件驱动的后台自动化（如 WhatsApp 自动回复示例）
+- 在 Cursor/Cline 等兼容客户端中调用本地编排好的流程
+- 对话调试 agent：断点、单步、检查状态与工具结果
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: FLUJO is an open-source, local-first AI workspace. Save your model and app connections once, build reusable agents 
 > L60: - **Choose your provider:** OpenAI, Azure OpenAI, Anthropic, Google Gemini, X.ai, OpenRouter, supported subscriptio
-> L99: - **Expert visual mode:** connect Start, AI, connected-app, Static, Subflow and Finish nodes in a graph.
+> L72: Give agents access to files, browsers, APIs and other services through the **Model Context Protocol**.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aa08e3b3a576` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1cc5ebc9b49f` · [字段定义](../../DATASET.md)*

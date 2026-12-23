@@ -2,9 +2,9 @@
 
 ⭐ 6,458 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
-**连接云/本地大模型的本地优先 AI Agent 桌面客户端**
+**开源本地优先 AI Agent 桌面客户端：整合模型、MCP 与 Skills**
 
-基于 Electron 的开源桌面客户端，将模型、工具、Skills、agent 运行时与会话 Tape 集成于一个应用。支持 MCP（Resources/Prompts/Tools、多传输、一键安装）、ACP 外部 agent 集成、可通过 Telegram/飞书/QQBot/Discord/微信 iLink 远程控制会话。按 Tape.systems 理念保存会话历史以便恢复与追溯。提供 Windows/macOS/Linux 安装包，亦可经 Homebrew 安装；模型接入以 API key 或本地 Ollama 配置。采用 Apache License 2.0。
+基于 Electron 的跨平台 AI 助手桌面客户端，将云端 API 模型与本地 Ollama 模型统一接入，会话遵循 Tape.systems 理念保存可恢复、可追溯的工作记录。功能包括 MCP 服务管理（多种传输方式）、可安装/导入导出的 Skills、ACP 兼容 Agent 以模型形式接入，以及通过 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话。提供 Windows/macOS/Linux 安装包，Apache 2.0 协议，本地数据存储并支持网络代理。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一入口管理云 API（OpenAI/Anthropic/Gemini/DeepSeek 等）与本地 Ollama 模型
-- 完整 MCP 支持：Resources/Prompts/Tools、StreamableHTTP/SSE/Stdio 传输与 DeepLink 一键安装
-- 兼容 Agent Skills 规范，可从文件夹/ZIP/URL 安装并与 Claude Code、Cursor 等工具互导
-- ACP agent 集成与消息应用远程控制会话
+- 统一接入 40+ 云端模型提供商与本地 Ollama，含 Ollama 模型下载/部署管理
+- 完整 MCP 支持：Resources/Prompts/Tools、StreamableHTTP/SSE/Stdio 传输、一键安装
+- Skills 按 Agent Skills 规范安装，可与 Claude Code、Cursor 等工具互导
+- 通过 Telegram/飞书/QQBot/Discord/微信 iLink 远程绑定并控制桌面会话
 
 ## 适用场景
 
-- 在一个桌面应用中同时使用多个云模型与本地 Ollama 模型对话
-- 通过 MCP 与 Skills 扩展出文档处理、代码审查等任务能力
-- 离开电脑时用 Telegram/飞书等远程操控桌面 AI 会话
+- 在桌面端统一使用多个云端与本地模型对话
+- 通过消息应用远程操控家里电脑上的 AI 会话
+- 为对话安装领域 Skills 处理文档、代码审查等任务
+- 接入 ACP 兼容的编码 Agent 并在界面内查看计划与工具调用
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `caf49fe62b76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `49199b218f19` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 299 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/securade/hub) · [官网](https://securadeai.com) · 组织维护
 
-**接驳现有 CCTV 的边缘计算机视觉平台，做安全事件检测**
+**连接现有摄像头的边缘计算机视觉平台，为工业安全提供实时检测**
 
-面向工业安全场景的生成式 AI 边缘视觉平台：连接 D-link、Tapo、TP-Link、Axis、HikVision 等摄像头，通过自然语言描述零样本训练/微调模型并部署到边缘设备，实现 PPE 合规检测（安全帽/背心/口罩）、近距离告警、禁区监控、人脸遮挡保护、Telegram 实时通知与分析面板。支持插件系统扩展图像处理能力（内置 YOLOv7 目标检测、OpenCV 边缘检测）。安装为 git clone + pip，CPU 可跑；GPU/Jetson 路径需自装 Jetpack、CUDA、cuDNN、Torch 等，要求至少 8GB 内存的 Jetson 设备。
+基于生成式 AI 的边缘计算机视觉平台，接入现有 CCTV 摄像头，用自然语言描述自动训练和微调视觉模型，免除人工数据标注。提供实时检测、PPE 合规检测、邻近预警、禁区监控、分析面板、Telegram 通知与人脸自动遮蔽等工业安全功能，本地处理不依赖云端。通过 git clone 源码配合 pip 安装，可在 Jetson GPU 设备上部署，并支持自定义图像处理插件。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 零样本学习：用自然语言描述训练模型，无需人工标注
-- PPE 检测、近距离告警、禁区监控等实时安全事件识别
-- 兼容 D-link/Tapo/TP-Link/Axis/HikVision 多品牌摄像头
-- 插件系统支持扩展检测能力，本地边缘处理不依赖云端
+- 零样本训练：用自然语言描述生成模型，无需人工标注
+- 实时检测：PPE 合规、邻近预警、禁区监控
+- 多摄像头兼容：D-link、Tapo、TP-Link、Axis、HikVision
+- 插件系统：内置 YOLOv7 检测器与 OpenCV 边缘检测，支持自定义插件
 
 ## 适用场景
 
-- 工地/工厂接入现有 CCTV 做工人安全帽背心等合规检测
-- 监控工人与机械车辆的安全距离并实时告警
-- 配置禁区并在闯入时通过 Telegram 收到通知
+- 工厂车间自动检测安全帽、背心、口罩佩戴合规
+- 监控工人与机械/车辆之间的安全距离并即时告警
+- 在边缘设备上本地处理视频流保护工人隐私
+- 为特定摄像头画面定制专属检测模型
 
 ## 场景标签
 
-`目标检测` `微调` · 领域:感知与多模态
+`目标检测` `人脸识别` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3: Securade.ai HUB is a generative AI based edge platform for computer vision that connects to existing CCTV cameras an
 > L4: It uses natural language text and generative AI to automatically train and fine-tune state-of-the-art computer visio
+> L12: 🤖 **Zero-Shot Learning** - No manual data labeling needed - train models using natural language descriptions
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `6899cd6a8b25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `25775f8bc581` · [字段定义](../../DATASET.md)*

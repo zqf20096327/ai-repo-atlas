@@ -2,9 +2,9 @@
 
 ⭐ 444 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/minikin/cargo-crap) · 个人维护
 
-**为 Rust/TS/JS 代码计算 CRAP 分数、定位复杂未测函数的工具**
+**为 Rust/TS/JS 函数计算 CRAP 分数，找出复杂且无测试的代码**
 
-cargo-crap 与 crapts 分别计算 Rust 与 TypeScript/JavaScript 函数的 CRAP 分数（圈复杂度与行覆盖率的组合公式），从 LCOV 或 Istanbul 覆盖文件读取数据，不运行测试本身。支持本地报告、CI 门禁（基线回归、变更函数门）、PR 评论、SARIF 上传与六项结构信号；自 0.6.0 起可列出结构重复的函数组，并可通过 TypeSafe 或 OpenAI 对重复对做分类裁定，该功能需配置开启。MIT 许可。
+提供两个命令行工具：cargo-crap 基于 syn 解析 Rust 代码，crapts 基于 oxc 解析 TypeScript/JavaScript 代码，结合 LCOV（或 Istanbul JSON）覆盖率文件按公式计算每个函数的 CRAP 分数，标记复杂且未覆盖的函数。支持基线对比的回归门禁、变更函数门禁、GitHub Action 在 PR 中评论并失败构建、SARIF 上传，以及结构相同的重复函数分组。可选开启 LLM triage（TypeSafe 默认或 OpenAI）对重复函数回答三个分类问题；该功能默认关闭，需配置 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ cargo-crap 与 crapts 分别计算 Rust 与 TypeScript/JavaScript 函数的 CRAP
 
 ## 能力要点
 
-- 计算 CRAP 分数：comp² × (1−cov/100)³ + comp，定位复杂且未测的函数
-- 读取 LCOV（Rust）或 LCOV/Istanbul JSON（TS/JS），不运行测试
-- CI 门禁：阈值失败、基线回归、变更函数门与 PR 评论
-- 结构重复函数分组，可选 TypeSafe/OpenAI 三问 triage
+- CRAP 分数公式：复杂度平方乘以未覆盖率，输出可排序的函数表格
+- CI 门禁：回归基线门禁与无需基线的变更函数门禁，GitHub Action 一步接入
+- 重复函数结构分组，可用 TypeSafe/OpenAI 模型做 triage（默认关闭，不改分数与退出码）
+- 六个结构信号（嵌套深度、长度、bumps、条件复杂度、stub、panic 点）及 uncovered 行提示
 
 ## 适用场景
 
-- 在 CI 中当 CRAP 分数越过阈值或上升时使构建失败
-- 查看代码库中哪些复杂函数缺少测试覆盖
-- 找出结构重复的函数并判断是否值得合并
+- 在 PR 中拦截分数超阈值或上升的函数
+- 找出 AI 生成代码中复杂且无测试覆盖的函数
+- 对重复函数分组并判断哪些值得合并
 
 ## 场景标签
 
- · 领域:开发工具/代码质量分析
+ · 领域:开发工具/代码质量
 
 ## 证据(README 行号)
 
-> L18: cargo-crap and crapts find the functions that are both complex and
-> L185: triage on, a model from TypeSafe (the default)
-> L201: Triage sends both function bodies to the provider you pick, so it stays off
+> L22: with `oxc`. Run either locally to see where tests are missing, or in CI to
+> L234: Triage sends both function bodies to the provider you pick, so it stays off
+> L235: until `.cargo-crap.toml` sets `[duplicates.triage] enabled = true` and that
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `32fa22fb28ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f0deb5acd46c` · [字段定义](../../DATASET.md)*

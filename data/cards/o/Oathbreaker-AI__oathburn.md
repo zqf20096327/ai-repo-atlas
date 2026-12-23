@@ -2,9 +2,9 @@
 
 ⭐ 550 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
-**自动去除开源权重 LLM 拒绝行为的本地工具**
+**给本地 LLM 做自动去拒答/abliteration 的无训练修改工具**
 
-Oathburn 是 Heretic 的维护分支，自动对语言模型做 abliteration 处理：无需训练，通过 ARA 或方向消融修改器结合 Optuna 的 TPE 优化器搜索参数，移除模型拒绝行为，也可通过配置降低冗词、谄媚、幽默或缩短回复。用户需自备 Python 3.10+ 与 PyTorch 2.6+ 环境运行，修改的是自己硬件上可运行的模型；无 GPU 时可通过维护方 Oathbreaker 的 OpenAI 兼容付费 API 调用已处理模型。支持 scorer 插件自定义优化目标，并可生成可复现模型清单。
+Oathburn 是 Heretic 的维护分支，通过 ARA 或经典 abliteration 修改模型参数来抑制拒答与审查行为，无需训练；还提供减少 slop、谄媚、缩短回答等可配置目标，以及自写 scorer 插件机制。内部用 Optuna 的 TPE 优化器搜索修改参数，默认 100 次试验。支持多数稠密、多模态、MoE 与混合架构模型，可量化以降低显存需求，支持可复现模型（约 9 KB manifest）。维护方另通过 OpenAI 兼容 API 提供托管 abliterated 模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Oathburn 是 Heretic 的维护分支，自动对语言模型做 abliteration 处
 
 ## 能力要点
 
-- 无需训练的自动 abliteration，ARA 与方向消融两种修改器
-- scorer 插件系统可自定义行为优化目标（拒绝率、KL 散度等）
-- 可复现模型：9 KB manifest 重建逐字节一致的结果
-- 与 Heretic 2.x 配置、插件、环境变量向后兼容
+- 无需训练的自动拒绝移除：ARA 与方向消融（abliteration）两种修改器
+- 基于 Optuna TPE 优化器自动搜索最小改动方案，可多 scorer 协同优化
+- 可复现模型：9 KB manifest 即可在匹配环境下逐字节重建
+- Heretic 配置、插件与环境变量的无缝迁移兼容
 
 ## 适用场景
 
-- 在本地 GPU 上对 Hugging Face 开源模型做拒绝行为移除
-- 按配置批量调整模型风格，如减少冗词或缩短回复
-- 无需本地 GPU，直接调用已 abliterated 模型的托管 API
-- 重建或收集社区已发布模型的复现清单
+- 在自己的 GPU 上把开源模型处理成不拒答的版本
+- 批量调整模型回答风格（更简短、少谄媚、少套话）
+- 无本地 GPU 时按 token 调用托管的 abliterated 模型
+- 为 coding agent 添加第二个 abliterated 模型作为对照意见
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: **Oathburn removes refusals and censorship from LLMs automatically**, and can steer
-> L115: Oathburn is free and runs on your own hardware, but a run needs a capable GPU,
-> L222: Oathburn combines a pluggable modifier (interface in
+> L18: Oathburn is a maintained fork of Heretic,
+> L223: `modifier.py`) with a TPE-based optimizer powered
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `588f0b1124fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a29d2538753a` · [字段定义](../../DATASET.md)*

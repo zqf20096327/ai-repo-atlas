@@ -2,15 +2,15 @@
 
 ⭐ 469 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
-**面向浏览器开发者的去中心化 Web 应用 SDK，无需服务器**
+**面向浏览器开发者的去中心化 Web 应用 SDK，无需自建服务器**
 
-web-dc-api 是运行在现代浏览器中的 TypeScript SDK，将钱包登录、用户私有数据库（ThreadDB）、共享 KeyValue、加密文件、评论、消息箱、实时消息、音视频、白板、支付等能力封装进单一 DC 实例。AI 相关能力仅为其中一个模块（dc.aiproxy），提供流式模型调用、MCP 与实时语音接入。错误处理采用元组或异常两种约定；包提供 ESM/CommonJS/类型声明，SSR 框架需从客户端加载。
+web-dc-api 是面向浏览器的去中心化应用 SDK，将钱包登录、用户私有数据库、共享 KeyValue、加密文件、评论、消息箱、AI 代理、实时通信、白板与支付整合在单个 DC 实例中。可先用项目运维团队提供的默认配置接入，钱包/登录、支付、链节点和云服务节点均可逐项替换或自建；数据通过应用公钥、主题命名和 CID 定位，切换接入地址不会丢失用户数据。主要运行目标是现代浏览器（ES2020、Web Crypto、IndexedDB、WebSocket），SSR 框架须从客户端组件加载。通过 npm/pnpm/yarn 或 CDN 分发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ web-dc-api 是运行在现代浏览器中的 TypeScript SDK，将钱包登录、
 
 ## 能力要点
 
-- 统一 DC 实例集成身份、数据库、文件、消息、RTC、支付等模块
-- 三种数据能力：用户私有 ThreadDB、按写作者隔离的 KeyValue、全局共享 KeyValue
-- dc.aiproxy 模块支持流式模型调用、MCP、异步资源与实时语音
-- 支持钱包登录、微信/短信登录与自动登录恢复机制
+- 统一 DC 实例提供数据库、文件、消息、RTC、白板、支付等模块
+- 钱包登录支持密码、短信、微信三种方式与自动登录恢复
+- AI 代理模块提供流式模型调用、MCP、异步资源与实时语音
+- 服务可独立替换或全部自建，切换接入地址不丢失数据
 
 ## 适用场景
 
-- 在浏览器中开发无需自建服务器的 DApp
-- 为应用接入钱包身份与用户私有数据存储
-- 在应用中调用 AI 模型与 MCP 能力
-- 实现评论时间线、私信、音视频通话等社交功能
+- 开发无需服务器的去中心化 DApp
+- 为应用接入钱包登录与用户私有数据库
+- 搭建带实时通信、音视频或协作白板的 Web 应用
+- 在去中心化环境中接入 AI 模型调用与 MCP
 
 ## 场景标签
 
- · 领域:去中心化 Web 开发/SDK
+ · 领域:Web3/去中心化应用开发
 
 ## 证据(README 行号)
 
 > L3: `web-dc-api` 是面向浏览器的去中心化应用 SDK。它把钱包身份、用户私有数据库、共享 KeyValue、文件、评论、消息、AI 代理、实时通信、白板和支付能力统一在一个 `DC` 实例中。
-> L21: |AI 与 MCP|`dc.aiproxy`|流式模型调用、MCP、异步资源、实时语音|`DoAIProxyCall`、`GenerateAndPollAIResource`|服务配置和用户授权|
-> L40: - SDK 的主要运行目标是现代浏览器，而不是纯 Node.js 服务端。
+> L23: |AI 与 MCP|`dc.aiproxy`|流式模型调用、MCP、异步资源、实时语音|`DoAIProxyCall`、`GenerateAndPollAIResource`|服务配置和用户授权|
+> L73: - SDK 的主要运行目标是现代浏览器，而不是纯 Node.js 服务端。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `830254021648` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6b51338e6401` · [字段定义](../../DATASET.md)*

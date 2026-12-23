@@ -2,9 +2,9 @@
 
 ⭐ 472 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · [官网](https://fiscal.dehor.dev) · 组织维护
 
-**面向 AI 助手与 ERP 的巴西财税 MCP 服务器，提供 44 个工具**
+**面向 AI 助手与 ERP 的巴西财税 MCP 服务器：查 CNPJ、验 NF-e、析 SPED**
 
-MCP 服务器，将巴西财税数据（CNPJ、CPF、NF-e、NFS-e、SPED、eSocial、Simples Nacional、2026 税改 IBS/CBS）封装为 44 个工具供 AI 助理、ERP、CRM 调用。默认无注册、无 API key，含离线 XML 解析、XSD 校验、DANFE PDF 生成与离线参考表（NCM/CFOP/CNAE）；SEFAZ 相关工具可选启用 A1 证书做本地 mTLS 与 XMLDSig。同一核心另提供 CLI、REST API、Web UI 与 Node.js wrapper。通过 uvx 从 PyPI 运行，配置 Claude Desktop 即可使用。
+以 MCP 服务器形式提供的巴西财税数据接入层，共 44 个工具，默认零注册、零 API key：CNPJ/CPF 查询、NF-e 键值校验、XML 解析、DANFE PDF 生成、XMLDSig 签名验证、SPED/eSocial 离线分析、Simples Nacional/MEI 判定、税制比较与供应商风险评分等，部分工具离线运行。另提供 CLI（mcp-fiscal）、REST API 与 Web UI demo；本地生成 DANFE 与签名校验不需外部密钥，SEFAZ mTLS 相关工具需 opt-in 的 A1 证书，cpfcnpj.com.br 为可选付费数据源。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MCP 服务器，将巴西财税数据（CNPJ、CPF、NF-e、NFS-e、SPED、eSoci
 
 ## 能力要点
 
-- 44 个工具，含 6 个高层 agentic 工具（供应商风险评分、批量 CNPJ 筛查、税制对比等）
-- NF-e XML 解析、XSD 校验、XMLDSig 签名验证与 DANFE PDF 生成为离线能力
-- 内嵌离线参考表（NCM、CFOP、CNAE），支持 2026 税改（IBS/CBS）字段
-- A1 证书 mTLS 在本地完成，证书与密码不外发
+- 44 个财税工具，默认零注册、零必填 API key
+- NF-e 解析/验证/DANFE 生成/签名校验离线可用
+- 6 个高层 agent 工具：合规报告、供应商风险评分、批量 CNPJ 筛查、税制比较
+- 多种接口：MCP 服务器、CLI、REST API、Web UI demo 与 Node.js 包装器（preview）
 
 ## 适用场景
 
-- 在 Claude Desktop 中用自然语言查询 CNPJ、Simples Nacional 与 NF-e 状态
-- 供应商尽调：批量给供应商打风险分并给出合规建议
-- 解析与校验 NF-e XML、验证签名、生成 DANFE PDF
-- 对比 MEI、Simples、Lucro Presumido、Lucro Real 做税务规划
+- 在 Claude Desktop 里用自然语言查询 CNPJ、Simples Nacional 与 NF-e 状态
+- ERP/采购流程中批量筛查供应商资质与风险评分
+- 离线解析与校验 NF-e XML、生成 DANFE、验证 XMLDSig 签名
+- 分析 SPED/EFD/ECD 文件并生成执行摘要与不一致项清单
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ MCP 服务器，将巴西财税数据（CNPJ、CPF、NF-e、NFS-e、SPED、eSoci
 ## 证据(README 行号)
 
 > L68: `mcp-fiscal-brasil` conecta assistentes de IA, ERPs, CRMs e automações internas ao universo fiscal brasileiro: **CN
-> L70: Ele não tenta ser um catálogo genérico de dados públicos. A proposta é ser uma vertical de produto: transformar con
 > L99: - **Múltiplas interfaces**: além do servidor MCP, agora CLI (`mcp-fiscal`), REST API (`mcp-fiscal-api`) com Web UI 
+> L117: **MCP Fiscal Brasil** resolve isso em uma linha: instale o servidor, conecte ao seu assistente de IA, e comece a f
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `008ccdc3f15d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `dcafc3fcdae3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 118 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
 
-**面向 coding agent 的原生终端多路复用器**
+**面向编程 agent 的原生终端多路复用器**
 
-用 Rust 与 GPUI 构建的原生终端复用器，面向 coding agent 工作流：以标签页与分窗组织项目，并行运行多个 CLI agent，关闭应用后经独立宿主进程保持会话存活，Changes 面板对比 checkout 与 HEAD 的 diff，Files 面板提供带 Git 标记的集成编辑器。提供 paneflow CLI 让脚本或其他 agent 读取、检索、写入任意窗格，配套 hooks、status line 与 paneflow-conductor skill 集成；文本注入与提示提交均为显式、需授权触发。GPL-3.0-or-later，提供 Linux/macOS/Windows 原生安装包。
+Paneflow 是用 Rust 与 GPUI 构建的本地终端多路复用器，面向并行运行 CLI 编码 agent 的场景：按项目组织标签页与分屏，支持 Git worktree 隔离任务，提供 Changes（对比 HEAD 的 diff）、Files（集成编辑器）与终端的 dock 面板。会话驻留在独立宿主进程中，可关闭应用后保留。通过 paneflow CLI 支持脚本或 agent 读取、监控、注入文本到面板，并提供 agent 间互读/互写集成与 flow.toml 声明式编排。终端引擎使用 libghostty-vt。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 并行运行任意 CLI agent，关闭应用后会话由宿主进程保持存活
-- paneflow CLI 支持 agent 间读取窗格回滚、搜索与受限写入
-- Changes 面板 diff 审阅 + 带 Git 标记的集成编辑器
-- flow.toml 声明式工作区编排，提交显式且需授权
+- 并行运行多个 CLI agent，关闭应用后会话仍在宿主进程中存活
+- paneflow CLI 供脚本/agent 读取面板、搜索输出、发送消息与提问
+- Changes/Files dock：diff 阅读、逐块回退与带 Git 标记的集成编辑器
+- flow.toml 声明式编排面板生成、依赖排序与就绪等待
 
 ## 适用场景
 
-- 在同一界面并行管理多个 coding agent 会话
-- 让一个 agent 读取/指挥另一个 agent 的窗格而无需复制粘贴
-- 审阅 agent 修改的代码 diff 并回退个别代码块
-- 用 flow.toml 编排多窗格自动化流程
+- 同时运行多个编码 agent 并跟踪哪些会话需要关注
+- 让一个 agent 读取另一个 agent 的面板输出，避免手动复制粘贴
+- 用 worktree 为每个任务隔离分支并审查 agent 的代码改动
+- 用脚本编排一组 agent 面板按依赖顺序执行步骤
 
 ## 场景标签
 
- · 领域:开发者工具/终端
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `88125f4cd443` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `abee6839dc2b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 271 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/theBGuy/GitDesktop) · [官网](https://gitdesktop.app) · 个人维护
 
-**键盘优先的跨平台 Git 桌面客户端，集成 PR/issue/Actions 与可选 AI**
+**键盘优先的 Git 桌面客户端，覆盖 PR 循环与可选 AI**
 
-基于 Tauri + React 的开源 Git 桌面客户端，覆盖 Windows/macOS/Linux。核心功能：暂存、diff、分支与历史管理，在应用内完成 GitHub、GitLab、Bitbucket 的完整 PR 流程（评审、checks、合并）、issue/Discussions/Projects 管理、GitHub Actions 运行控制与本地离线 PR。AI 部分可选：起草 commit 与 PR 描述、迭代式代码评审、CI 失败日志分析、托管编码 agent CLI，支持多家云 API 与本地 Ollama，可通过设置整体隐藏。安装需系统 git，各集成按需补 CLI/令牌。
+基于 Tauri + React 的开源 Git 桌面客户端，支持 Windows/macOS/Linux。核心功能是暂存、diff、分支与历史管理，并在应用内完成 GitHub、GitLab、Bitbucket 的完整 PR 流程（评审、检查、合并），集成 Issues、Discussions、Jira、GitHub Actions 面板与本地离线 PR。AI 部分提供提交信息与 PR 描述起草、迭代式代码评审、CI 失败日志归因，以及托管 Claude Code 等编码 agent 在独立 worktree 中工作；可在设置中隐藏全部 AI 功能。签名校验后台更新，token 不落地、经 gh/glab 代理。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 应用内完成 GitHub/GitLab/Bitbucket PR 评审、checks 与合并
-- 支持云 API、OpenAI 兼容端点与本地/LAN Ollama 的多供应商 AI 配置
-- 双向 MCP：向 Claude Desktop/Cursor/Claude Code 暴露只读仓库
-- API 密钥存于 OS keychain，含 Allowed hosts 与 AI 上下文排除规则
+- 在应用内完成 GitHub/GitLab/Bitbucket 的评审-检查-合并完整 PR 循环
+- AI 起草提交信息与 PR 描述，迭代式评审与 CI 失败归因
+- 托管 Claude Code/Codex/Copilot 等 agent 在独立 worktree 或容器中运行
+- 双向 MCP：向 agent 注入服务器或将仓库只读暴露给外部工具
 
 ## 适用场景
 
-- 不开浏览器完成跨多个代码托管的 PR 评审与合并
-- 用 AI 从 diff 起草 commit 信息和 PR 描述
-- 把失败的 CI 日志交给 AI 找根因和修复建议
-- 在隔离 worktree 中托管 Claude Code/Codex 等 agent 任务
+- 不切浏览器完成多平台托管仓库的 PR 评审与合并
+- 让 AI 起草提交信息和 PR 描述并调试失败的 CI 任务
+- 在应用内统一管理 GitHub/GitLab 的 PR、issue 和通知收件箱
+- 为编码 agent 提供带隔离 worktree 的受监督执行环境
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: GitDesktop is a free, open-source Git client for Windows, macOS and Linux.
-> L20: CI failures with the provider you choose, local models included. One switch
 > L21: hides all of it.
+> L128: - **Hide AI features** (Settings → General) hides every AI surface, mutes AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 low · 依据 README sha `439e68e6df1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6030adba0516` · [字段定义](../../DATASET.md)*

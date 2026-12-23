@@ -2,15 +2,15 @@
 
 ⭐ 480 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/NickCharlie/astrbot_plugin_self_learning) · 个人维护 · 中文 README
 
-**AstrBot 插件：让群聊机器人持续学习表达风格与社交关系**
+**AstrBot 插件：自主学习群聊风格、黑话与好感度**
 
-以 AstrBot 插件形式运行，在消息进入、回复发送后、下一次 LLM 请求前三个位置采集群聊消息，学习表达模式与群组黑话，经审查队列批准后注入后续 LLM 请求（few-shot、社交上下文、记忆、临时人格增量）。提供 WebUI 管理界面（14 个路由）、审查/回滚机制、好感度与情绪系统、记忆与知识图谱。默认 PostgreSQL 数据库，可切换 SQLite/MySQL。插件不替换 AstrBot 回复逻辑；Provider 未配置时 LLM 相关功能降级。安装方式为 clone 到 AstrBot 插件目录后重载。
+以 AstrBot 插件形式运行，在消息进入、回复发送后、LLM 请求前三个位置增强宿主：从群聊上下文提取表达模式与黑话解释，经审查队列批准/拒绝/回滚后注入 LLM 请求；另记录社交关系、好感度、心情与记忆/知识图谱。提供独立 WebUI（端口 7833）与内嵌面板共 14 个路由，支持 PostgreSQL/SQLite/MySQL 三种后端。Provider 未配置时功能降级但仍可加载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 表达/黑话学习结果先经审查队列批准、支持回滚
-- 在 on_llm_request 阶段注入社交、黑话、记忆与 few-shot 内容
-- WebUI 提供独立端口版与 AstrBot 内嵌版两套一致界面
-- 支持 PostgreSQL/SQLite/MySQL，自动建表与列级迁移
+- 学习结果先经审查队列，支持批准、拒绝、回滚与自动应用策略
+- 在 on_llm_request 阶段注入社交、黑话、记忆与 few-shot 上下文
+- SQLite/MySQL/PostgreSQL 多数据库支持，自动建表与列级迁移
+- 独立 WebUI 与 AstrBot 内嵌面板功能一致（14 个路由）
 
 ## 适用场景
 
-- 让群聊 bot 学会本群的表达习惯与黑话
-- 给 bot 维护好感度、情绪与社交关系档案
-- 通过审查队列控制人格与风格内容的更新
+- 让群聊 Bot 学习群内表达习惯和黑话后再回复
+- 人工审查批准 Bot 的人格与风格更新
+- 记录群成员好感度与社交关系并可视化图谱
+- 与 LivingMemory 等插件组合分工记忆与回复决策
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d39d066ce5cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8669036beb62` · [字段定义](../../DATASET.md)*

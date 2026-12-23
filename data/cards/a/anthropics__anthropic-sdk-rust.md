@@ -2,9 +2,9 @@
 
 ⭐ 241 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-rust) · [官网](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) · 组织维护
 
-**Anthropic 官方 Rust 客户端库，用于调用 Claude API**
+**Anthropic 官方 Rust SDK：在 Rust 应用中调用 Claude API**
 
-Anthropic 官方维护的 Rust SDK（公共 beta，Apache 2.0 许可），使 Rust 应用程序能够访问 Claude API。0.1.0 起由 Anthropic 接管此前社区版（0.0.9 及以下）并更换了 API。通过 cargo add 安装，文档覆盖每个类型、方法与 Cargo feature。要求 Rust 1.94.1+，默认 TLS 库需 C 编译器，默认 HTTP 客户端基于 tokio 运行时。仍处预发布阶段，后续可能出现破坏性变更。
+Anthropic 官方维护的 Rust 客户端库，让 Rust 应用接入 Claude API。自 0.1.0 起由 Anthropic 接管此前社区版（0.0.x，已归档），API 与旧版不同。当前为公开 beta 预发布软件，采用 Apache 2.0 许可，开发中可能出现破坏性变更。通过 crates.io 分发，cargo add 即可安装；要求 Rust 1.94.1+、C 编译器（默认 TLS 库）与 tokio 运行时（默认 HTTP 客户端）。文档位于 docs.rs 与 platform.claude.com，鼓励用户提交 issue 反馈。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Anthropic 官方维护的 Rust SDK（公共 beta，Apache 2.0 许可），使 Ru
 
 ## 能力要点
 
-- Anthropic 官方开发与维护的 Claude API Rust 客户端
-- 通过 crates.io 以 cargo add anthropic 安装
-- 文档完整覆盖类型、方法与 Cargo feature
-- Apache 2.0 许可，处于公共 beta 阶段
+- Anthropic 官方维护的 Claude API Rust 客户端库
+- 通过 crates.io 分发，cargo add anthropic 一行安装
+- Apache 2.0 许可，公开 beta 阶段
 
 ## 适用场景
 
-- 在 Rust 应用中接入 Claude API
-- 从社区版 0.0.x SDK 迁移到官方 SDK
-- 查阅 Rust 调用 Claude API 的类型与方法参考
+- 在 Rust 应用中集成 Claude API 调用
+- 为 Rust 服务接入 Anthropic 消息 API
+- 需要官方维护与文档支持的 Rust SDK
 
 ## 场景标签
 
- · 领域:LLM 基础设施/SDK
+ · 领域:LLM 基础设施/客户端 SDK
 
 ## 证据(README 行号)
 
-> L16: The Anthropic SDK for Rust provides access to the Claude API from Rust applications.
 > L7: > As of version 0.1.0, the `anthropic` crate is developed and maintained by Anthropic, with a different API from 0.0
+> L16: The Anthropic SDK for Rust provides access to the Claude API from Rust applications.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9574f98c514a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bd20775104ca` · [字段定义](../../DATASET.md)*

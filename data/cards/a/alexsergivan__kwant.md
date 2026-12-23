@@ -2,9 +2,9 @@
 
 ⭐ 741 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队应用：多机器人协作与任务验证**
+**自托管的多 AI bot 团队应用：协作、交接与审批**
 
-以单个 Rust 二进制（内嵌 React 应用，约 40 MB）自托管的机器人团队工具：机器人按角色分工、@mention 交接任务，Mission board 以卡片管理工作，任务仅在 kwant 本身运行检查（如测试、文件校验）后才标记 Verified。支持多空间隔离、计划例程、风险步骤审批卡（支付类始终询问）、网页事实逐字核验来源引文。可搭配已有的 Claude/Codex/Grok CLI 或 API key 账号，账号按优先级故障转移。提供 macOS/Linux/Windows 桌面应用与服务器部署。
+以单个 Rust 二进制（内嵌 React 网页应用）提供的自托管 AI bot 团队：多个 bot 各有角色、声音与模型，通过 @mention 互相交接工作，任务只有在本体验证检查通过后才标记 Verified 并保留凭据。支持 spaces 隔离、定时例程、审批卡（支付类命令始终询问）、IMAP/GitHub 只读线索整理、MCP 工具服务器与共享浏览器。面向想在自有设备上运行 AI bot 团队的个人用户。限制：Linux 桌面版与 Windows 版为 beta，部分功能在 Windows 不可用。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单 Rust 二进制自托管，无遥测、无需注册（AGPL-3.0）
-- 任务仅在 kwant 自行运行检查后才标记 Verified 并保留凭证
-- 多账号按优先级排序，用量耗尽自动切换到下一个
-- 风险步骤与支付命令的审批卡机制，支持分空间/分机器人策略
+- 单 ~40 MB Rust 二进制，无遥测、无需注册，AGPL-3.0
+- bot @mention 交接与 @fit 路由，任务验证通过才标记 Verified
+- 审批机制：git push、网络调用、支付类命令显示审批卡
+- 多账户/多引擎配置：Claude/Codex/Grok CLI 登录或 API key，含默认与优先级回退
 
 ## 适用场景
 
-- 在本地或服务器搭建自己的多机器人协作团队
-- 让机器人按计划执行日常任务并汇总到收件箱
-- 需要审批卡管控 git push、网络调用等风险操作
+- 在个人电脑或 VPS 上自托管一组分工协作的 AI bot
+- 为家庭与工作分别建立隔离的 bot 空间与账户
+- 夜间定时运行巡检例程并通过 Inbox 查看结果
+- 让 bot 写代码但对 push/部署等生产操作保留人工审批
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L44: - **A team, not a chat tab.** Each bot has its own role, voice ("soul") and model. Bots @mention each other to hand
+> L45: - **"Done" means checked.** The Mission board turns work into cards, one per hand-off. A card turns **Verified** on
+> L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `adb2fe8efa99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6791b5502aa9` · [字段定义](../../DATASET.md)*

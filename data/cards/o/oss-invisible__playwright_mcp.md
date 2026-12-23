@@ -2,15 +2,15 @@
 
 ⭐ 609 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/oss-invisible/playwright_mcp) · [官网](https://github.com/feder-cr/invisible_playwright_mcp/wiki) · 个人维护
 
-**给 AI 助手接入反检测隐身 Firefox 的浏览器自动化 MCP 服务器**
+**抗反爬检测的 Playwright MCP 浏览器代理服务器**
 
-以 MCP 服务器形式接入 Claude Code/Codex/Gemini CLI 等客户端，让 AI agent 在隐身 Firefox 中驱动网页；也可独立运行自带 Web UI（左侧对话、右侧实时浏览器），需自备 OpenRouter key。通过 uvx 运行，支持代理、seed 固定浏览器指纹、profile 目录保留登录态、浏览器网络流量被动记录与过滤。引擎首次启动时从 GitHub release 下载，本地运行，无自有服务器。
+以 MCP 服务器与独立 Web UI 两种形态提供浏览器自动化：接入 Claude Code、Codex、Gemini CLI 等助手由 AI 代理操作，或用 OpenRouter key 通过 Web UI 独立运行。基于 stealth Firefox 引擎模拟真人操作（指针移动、键盘输入），支持代理、固定浏览器身份的 seed、profile 持久化，并可被动录制网络流量（脱敏 cookie/授权头）。本地运行，无自有服务器，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 作为 MCP 服务器接入 Claude Code/Codex/Gemini CLI
-- 独立 Web UI 模式，浏览器窗口实时可见
-- seed 固定浏览器指纹，--proxy 使时区/地区随代理出口
-- browser_network 被动记录流量，cookie/授权头在捕获时脱敏
+- 对反爬机制不可见的 stealth Firefox 浏览器引擎
+- 两种使用方式：MCP 接入 AI 助手 / 带 Web UI 独立运行
+- seed 固定浏览器指纹，代理跟随时区/地区/出口
+- browser_network 被动捕获流量，cookie 与授权头脱敏
 
 ## 适用场景
 
-- 让 Claude Code 里的 agent 逐日点击日历查询票价等需真实浏览器操作的任务
-- 用自带 Web UI 直接对话让 agent 浏览网页
-- 为自动化配置代理与固定指纹以保持会话一致
+- 让 AI 助手代为查询机票等需真实网页操作的信息
+- 被反爬拦截场景下的浏览器自动化与数据采集
+- 用固定浏览器身份跑可复现的自动化任务
+- 捕获并过滤浏览器网络请求的响应内容
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L1: invisible_playwright_mcp, a browser agent anti-bots cannot see. An animation: asked in Claude Code for the cheapest 
 > L11: ### 1. From your assistant, over MCP
-> L145: The MCP server from option 1 ships inside this package: `invisible_playwright_mcp` with no
+> L54: We bring the interface, you bring an OpenRouter key.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d765d6fc68a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `05454a312051` · [字段定义](../../DATASET.md)*

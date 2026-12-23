@@ -2,9 +2,9 @@
 
 ⭐ 554 · Python · 推送 2026-12-22 · [GitHub](https://github.com/AaronGIG/pdf2zh-desktop) · [官网](https://aarongig.github.io/pdf2zh-desktop/) · 个人维护 · 中文 README
 
-**给科研用户的桌面版 PDF 学术翻译工具，保留公式排版**
+**PDF 学术论文翻译桌面应用，保留公式排版**
 
-基于 PDFMathTranslate（EMNLP 2025）打造的桌面 GUI 翻译工具，面向需要阅读外文学术文献的用户。内置 Python 3.12 运行时，Windows/macOS 解压即用，无需配置环境。支持 35 种语言、20+ 翻译服务（含免费 Google/Bing 与 API Key 服务），输出单语/双语/并排三种 PDF；提供分块翻译、扫描件 OCR（RapidOCR）、表格翻译、术语库、Zotero 联动（译文自动回写为附件）、阅读页 AI 助手等功能。限制：使用在线翻译服务需联网，软件未购买商业签名证书，首次打开需手动放行。
+基于 PDFMathTranslate 的跨平台桌面客户端，将学术论文 PDF 翻译为 35 种语言并保留公式与排版，提供纯译文、双语对照、左右并排三种输出。支持 20+ 翻译服务（API Key、国内服务、本地部署），内置 RapidOCR 处理扫描件、独立表格翻译管线、分块翻译与断点续传，并与 Zotero 联动自动回写译文。提供 Windows/macOS 免安装压缩包，无需 Python 环境；使用在线服务需联网。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 拖入 PDF 即译，输出单语/双语/并排三种 PDF，公式排版保留
-- 20+ 预设翻译模型与 OpenAI 兼容格式，支持 Ollama 等本地部署服务
-- 扫描版 PDF 自动识别并启用内置 RapidOCR
-- Zotero 深度联动：拖入条目翻译后译文自动回写为附件
+- 拖入 PDF 即可翻译，输出 mono/dual/side_by_side 三种格式
+- 内置 RapidOCR 识别纯图片扫描件，表格按单元格独立翻译
+- Zotero 深度联动：拖入条目翻译后自动回写为附件
+- 支持 35 种语言与本地离线服务（Ollama/Argos Translate）
 
 ## 适用场景
 
-- 翻译外文学术论文用于阅读和文献综述
-- 批量翻译文件夹中的 PDF 并对失败项重试
-- 在 Zotero 文献库中对 PDF 右键直接翻译并自动归档译文
-- 翻译专利、检测报告等表格密集型 PDF
+- 批量翻译外文学术论文并保留公式排版
+- 扫描版老论文的 OCR 识别与翻译
+- Zotero 文献库内一键翻译并自动挂载译文附件
+- 无 Python 环境的用户离线使用翻译工具本体
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: ### 开箱即用的 PDF 学术翻译神器 🚀
-> L79: - 🧩 **20+ 预设模型**：DeepSeek V3/R1、GPT-4o、GLM-4、Gemini、Mistral、Ollama 等，下拉框直接选
-> L144: 拖入 PDF → 选翻译服务 → 点「开始翻译」→ 搞定！🎉
+> L39: > 基于 PDFMathTranslate（EMNLP 2025）打造，在原项目基础上大幅增强桌面体验。
+> L150: ## 🌍 支持 35 种语言、20+ 翻译服务
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4a6f3519114e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c655c5da43c7` · [字段定义](../../DATASET.md)*

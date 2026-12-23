@@ -2,9 +2,9 @@
 
 ⭐ 4,061 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/iree-org/iree) · [官网](http://iree.dev/) · 组织维护
 
-**面向 ML 模型的 MLIR 编译器与运行时工具链**
+**面向数据中心到边缘部署的 MLIR 端到端机器学习编译器与运行时工具包**
 
-基于 MLIR 的端到端编译器和运行时，将机器学习模型 lowering 到统一 IR，可部署于数据中心也可满足移动/边缘设备的约束。以 PyPI 包（iree-base-compiler、iree-base-runtime、iree-base-core）与 GitHub 稳定版/nightly 版发布；项目为 LF AI & Data Foundation sandbox 项目，社区提供 Discord、邮件列表等沟通渠道，代码以 Apache 2.0（含 LLVM 例外）许可发布。
+IREE（Intermediate Representation Execution Environment）是基于 MLIR 的端到端编译器与运行时，将机器学习模型降低到统一 IR，向上可扩展到数据中心需求，向下可满足移动与边缘部署的约束。项目已加入 LF AI & Data Foundation（sandbox 阶段），提供 GitHub 稳定版与 nightly 发布，编译器与运行时以 PyPI 包（iree-base-compiler / iree-base-runtime / iree-base-core）分发，支持从源码构建，社区通过 Discord、邮件列表与 GitHub issues 协作。
 
 ## 筛选速览
 
@@ -20,26 +20,28 @@
 
 ## 能力要点
 
-- 基于 MLIR 的端到端编译器与运行时，模型 lowering 到统一 IR
-- 覆盖数据中心到移动/边缘的部署尺度
-- 提供 PyPI 包与 GitHub 稳定/nightly 发布渠道
+- 基于 MLIR 的端到端编译器与运行时，输出统一 IR
+- 覆盖数据中心到移动/边缘的部署伸缩范围
+- 编译器与运行时通过 PyPI 包发布，另有稳定与 nightly GitHub release
 - LF AI & Data Foundation sandbox 项目
 
 ## 适用场景
 
-- 将训练好的 ML 模型编译部署到移动或边缘设备
-- 为数据中心场景编译运行机器学习模型
-- 参与 MLIR/编译器生态的研究与开发
+- 将机器学习模型编译到统一 IR 后部署到移动或边缘设备
+- 在数据中心环境中运行编译后的机器学习负载
+- 基于 MLIR 进行编译器与代码生成相关研究
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:机器学习基础设施/编译器
 
 ## 证据(README 行号)
 
+> L3: IREE (**I**ntermediate **R**epresentation **E**xecution **E**nvironment,
 > L4: pronounced as "eerie") is an MLIR-based end-to-end
 > L5: compiler and runtime that lowers Machine Learning (ML) models to a unified IR
 > L6: that scales up to meet the needs of the datacenter and down to satisfy the
+> L7: constraints and special considerations of mobile and edge deployments.
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1022e4ee0ee1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2a71f7796b8e` · [字段定义](../../DATASET.md)*

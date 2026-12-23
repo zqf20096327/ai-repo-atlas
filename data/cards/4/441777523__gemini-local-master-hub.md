@@ -2,9 +2,9 @@
 
 ⭐ 187 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
-**让 Gemini 等云端 AI 通过 MCP 操控本地电脑的 53 工具服务器**
+**让 Gemini 等云端 AI 通过 MCP 操控本地电脑的服务**
 
-一个本地运行的 MCP 服务器，将 53 个本地工具（9 大功能组）接入 Gemini 网页/桌面/手机端，并兼容 Meta Muse、Today、Manus Cue、Claude、ChatGPT、Open WebUI 等云端 AI。功能组覆盖文件/代码操作、持久中文终端、浏览器调试与自动化、Win32 桌面操控、多本机 AI 派单（Claude Code/Codex/Antigravity 等）与共享备忘录。提供 Mission Control 本机控制面板、目录白名单、OAuth 2.1 PIN 门禁、改动检查点回滚与公网隧道接入。支持远程 MCP 与 --stdio 本地模式。
+一个本地运行的 MCP 服务器，提供 53 个工具（分 9 组）：文件读写与代码修改（改动验证失败自动回滚）、持久中文终端、浏览器调试与操作、桌面软件控制（含离线识字）、外部 AI 派单等。通过远程 MCP 或 stdio 方式接入 Gemini 网页/桌面/手机端，并为多款云端 AI 提供独立接入链接，附带本机控制面板查看执行状态、权限与审计日志。支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 53 个本地工具分 9 组按需开关，支持多云端 AI 各自独立接入链接
-- 反向派单：Antigravity 可将重活甩给本地 Gemini Desktop（ask-gemini-mcp）
-- 浏览器双栈控制 + 桌面操控（~9ms Win32 引擎、离线 OCR、找图标）
-- 代码修改自动跑检查、失败回滚，带检查点一键还原
+- 53 个本地工具按 9 组开关，覆盖文件、终端、浏览器、桌面操控
+- 支持 Gemini 及多款云端 AI 各自独立链接接入，可按链接勾选工具
+- 改动验证失败自动回滚，检查点一键还原
+- 本机控制面板提供实时状态、权限管理与审计日志
 
 ## 适用场景
 
-- 在手机或网页版 Gemini 里直接读写本地项目、跑终端命令
-- 让云端 AI 操作浏览器调试网页、操控桌面软件
-- 把大工程派给本机 Claude Code/Codex 等 AI 后台执行
-- 多款云端 AI 共用一台电脑并隔离各自权限与工具
+- 让网页版 Gemini 读写本地项目文件并运行命令
+- 在浏览器里操作需要登录的网页并请人处理验证码
+- 让云端 AI 把批量改代码等任务派给本机其他 AI 工具
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`多智能体` `浏览器自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L52: **Gemini Local Master Hub（v2.11.5）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
-> L57: - **当「总指挥」，把电脑里所有 AI 和工具串起来**：遇到大工程，可以让 Gemini 直接派活给你自己勾选的本机 AI（Claude Code / Codex / Cline / OpenCode / Aider / DS
+> L5: **让 Gemini 网页版 / 桌面端 / 手机端直接操作你的本地电脑 —— 一键拥有「本机 Antigravity（反重力）级」全能开发与自动化能力**
+> L52: **Gemini Local Master Hub（v2.11.6）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
 > L98: |**本地 IDE / 桌面端（Cursor / Claude Desktop / VS Code / Antigravity）**|标准本地模式（`--stdio`）|一行命令 `npx -y gemini-local-mast
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `36ee09e88ba5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `afd1c072626f` · [字段定义](../../DATASET.md)*

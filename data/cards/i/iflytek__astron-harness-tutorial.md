@@ -2,9 +2,9 @@
 
 ⭐ 364 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
 
-**科大讯飞 AStudio/Loomy/AstronClaw 三款 AI 产品的双语教程站**
+**讯飞 Astron 三产品的中英文图文教程站**
 
-为讯飞 Astron 系列三款 AI 助手产品（AStudio 工作台、Loomy 桌面搭子、AstronClaw 云端助手）提供图文教程：按产品分章节讲解工作模式、项目与目标规划、权限、自动化、插件、本地文件连接、技能接入与消息渠道等，配官方截图与中英文对照页面。每日巡检官方资料以同步文档与配图。基于 VitePress 构建，可本地预览，并内置使用 Spark-X2.6-4B 模型的学习助手。
+为科大讯飞 Astron 系列产品（AStudio、Loomy、AstronClaw）提供中英双语文档教程，配有官方截图，按产品划分学习路径，覆盖工作模式、插件、本地资料协作、云端任务与消息渠道接入等内容。文档更新采用每日巡检机制，通过 GitHub Actions 的 doc-watch 工作流检测上游页面变更，调用 Spark-X2.6-4B 生成并翻译双语文稿，经构建校验后以 PR 形式发布。站点基于 VitePress 构建，附本地预览方式与学习助手模型配置说明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 覆盖 AStudio、Loomy、AstronClaw 三款产品的入门到进阶指南
-- 保存本地的官方截图，中英文页面按步骤对照操作
-- 每日巡检官方资料并报告新增与替换的图片
-- 内置学习助手，使用 Spark-X2.6-4B 模型流式回答
+- AStudio/Loomy/AstronClaw 三产品的分路径图文教程，中英双语
+- doc-watch 每日巡检上游官方页面并报告图片与协议变更
+- Spark-X2.6-4B 起草中文并翻译英文，经来源哈希与图注校验后以 PR 上线
+- 基于 VitePress 构建，提供本地预览与学习助手配置流程
 
 ## 适用场景
 
-- 开始使用 AStudio 完成第一个任务并学习项目与自动化
-- 把 Loomy 接入本地文件与办公工具构建个人搭子
-- 为 AstronClaw 托管助手接入技能与消息渠道
-- 本地预览并贡献改进教程内容
+- 按步骤学习 AStudio 的任务推进与交付功能
+- 了解 Loomy 本地资料与办公协作的使用方法
+- 接入 AstronClaw 的云端助手与消息渠道
+- 复用上游变更驱动的双语教程更新流程
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: # Astron Harness Tutorial
-> L5: **AStudio → Loomy → AstronClaw。** 从完成一个任务开始，学习如何交付真实成果，再建立适合自己的 AI 工作流。
 > L40: 每日巡检按 AStudio、Loomy、AstronClaw 检查官方资料。AStudio 覆盖全部 15 个指南与协议页面，并检查图片内容；新增图片和同地址替换图片都会报告，供人工核对。详见巡检说明与图片来源清单。
+> L46: 上游协议一改，双语教程的两个版本都要跟上。2026 年 12 月 22 日，`doc-watch` 在 **4 个上游页面**发现变更，把官方原文交给 **Spark-X2.6-4B**。模型先起草中文阅读指引，再翻成英文。构建和
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `f07aa6ccada5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8612f18301aa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 766 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/toolsdk-ai/toolsdk-mcp-registry) · [官网](https://toolsdk.ai) · 组织维护
 
-**MCP 服务器注册表与网关：发现 MCP 服务并通过统一网关执行工具**
+**给 AI 应用开发者用的 MCP 服务器注册表与统一网关**
 
-提供 6620 个 MCP 服务器的结构化 JSON 注册表，以及可自托管的 MCP Gateway：通过 HTTP API 检查服务器、发现工具并执行调用，将本地 STDIO 包与远程 Streamable HTTP 服务器桥接为标准 MCP 端点供 MCP 客户端连接。支持 OAuth 2.1 代理、Sandbox 隔离执行（Sandock/Daytona/E2B）、本地与官方 MCP Registry 的联合发现。部署方式为 Docker Compose（含 Meilisearch），亦提供 npm 包与公开 JSON 索引读取目录。
+收录 6620 个 MCP 服务器的结构化 JSON 注册表，可自部署的 MCP Gateway 将本地 STDIO 包与远程 Streamable HTTP 服务器桥接为标准 MCP 端点供客户端连接。提供 HTTP API 检索/发现/执行工具、OAuth 2.1 代理授权、经 Sandock/Daytona/E2B 的沙箱隔离执行，以及联邦发现（本地条目+官方 MCP Registry）。注册表索引可经 GitHub Pages JSON、npm 包或托管 API 读取，含 Vercel AI SDK 工具适配。Docker Compose 一键部署，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 6620 个 MCP 服务器的结构化 JSON 注册表与分类目录
-- 统一网关将 STDIO 与 Streamable HTTP 工具桥接为 MCP 端点
-- OAuth 2.1 代理与沙箱隔离工具执行
-- 提供 HTTP API、npm 包与公开 JSON 索引三种读取方式
+- 6620 个 MCP 服务器的结构化 JSON 注册表，按类别组织并含工具元数据
+- 自部署统一网关：/mcp/<registry-key> 暴露 STDIO 与远程服务器给 MCP 客户端
+- HTTP API 支持检查服务器、发现工具与执行工具，附 OpenAPI 文档
+- OAuth 2.1 代理与 Sandock/Daytona/E2B 沙箱隔离执行
 
 ## 适用场景
 
-- 为 AI 应用查找并接入 MCP 工具
-- 自托管一个统一的 MCP 网关管理工具调用
-- 构建基于 MCP 目录的发现服务或集成
+- 为自己的 AI 应用查找并接入现成的 MCP 工具
+- 私有化部署一个 MCP 网关统一管理内部与外部工具
+- 把注册表 JSON 索引用于构建目录或发现服务
+- 向社区提交自己的 MCP 服务器获得索引与徽章
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Discover MCP servers. Connect AI applications. Execute tools through one gateway.
-> L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP 
 > L148: - **Structured Registry** - 6620 MCP servers organized by category, with reusable JSON configurations and tool met
+> L150: - **Unified Gateway** - Access local STDIO and remote Streamable HTTP tools through an HTTP API or a standard MCP 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 mid · 依据 README sha `594950856158` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `afaa6ca00b72` · [字段定义](../../DATASET.md)*

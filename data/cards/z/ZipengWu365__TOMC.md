@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 AI 编程助手提供 CPU 上下文压缩与任务记忆的 MCP 服务器**
+**给 AI 编码助手提供上下文压缩与任务记忆的 MCP 服务器**
 
-以 MCP 服务器形式运行的上下文压缩与任务记忆工具：将用户提供的历史对话与保存的笔记压缩后注入模型请求，只保留事实的最新取值并标注来源行，支持 prepare_context/recall_memory/remember_memory 等 Python API。接入方式覆盖 Claude Code 插件、Codex 安装器及通用 MCP 客户端配置写入。限制：不改变助手当前会话自身管理的聊天；约 10K token 以下的短历史收益有限；匹配基于词语而非语义，改写式更新可能遗漏；Cursor/TRAE 等客户端未在真实环境核验。
+以 MCP 服务器形式为 Codex、Claude Code、Cursor、TRAE、WorkBuddy 等客户端提供任务记忆与上下文压缩：从 handed-in 历史与笔记中提取最新事实值（如 framework = Litestar）并附出处行，默认预算保留 80%（10K tokens）至 60%（1M）的历史，改写型更新标记 STATE? 待人工核验。提供 Claude Code 插件、Codex 安装包、源码安装与 Python API，笔记存于本地 sqlite，v0.3.1 为 research preview，论文未公开。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 任务导向的记忆编译：事实变更后仅返回最新取值并附来源行
-- 默认预算下 144 题离线自测全部保留最新值，无需模型调用可复现
-- MCP 客户端配置写入前自动备份，支持 Cursor/Claude Desktop/WorkBuddy 等
-- 笔记本地存储于 ~/.tomc/memory.sqlite3，可按笔记本或全量擦除
+- MCP 服务器形式接入 Claude Code/Codex/Cursor 等客户端
+- 只返回变更事实的最新值并附来源行，可离线复现检查
+- 本地存储 ~/.tomc/memory.sqlite3，支持逐条或全量删除
+- 提供 Python API（prepare_context，无依赖）与 tomc doctor 自检
 
 ## 适用场景
 
-- 让 AI 编程助手记住项目技术选型的最新决定，避免重新解释项目背景
-- 长历史对话送入模型前压缩请求输入
-- 在不同助手（Codex 与 Claude Code）间延续同一份任务笔记
-- 离线复现上下文压缩的评测结果
+- 换新会话时不用重复向 AI 助手解释项目背景
+- 长项目历史中让助手拿到决策的最新版本而非旧值
+- 在 Codex 与 Claude Code 之间迁移并保留已存笔记
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
-> L26: 4. **What gets stored, and how to erase it.** Results of `prepare_context` and `recall_memory` are not saved unless
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eaf60f3419ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8a884f3cc922` · [字段定义](../../DATASET.md)*

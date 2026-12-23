@@ -2,9 +2,9 @@
 
 ⭐ 161 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zoonk/zoonk) · [官网](https://zoonk.com) · 组织维护
 
-**输入学习目标，生成每日学习计划的应用**
+**输入想学的内容，AI 生成课程与学习计划的教育应用**
 
-Zoonk 是一个学习类 Web 应用：用户用自己的话描述目标，应用按目标日期生成每日计划，包含课程、练习和复习内容。生成类功能（计划与课程）通过 Vercel AI Gateway 调用模型，可使用 Zoonk 的 Vercel 团队接入或自行配置 AI_GATEWAY_API_KEY。技术栈为 Next.js monorepo（pnpm + Prisma + PostgreSQL），README 主要面向本地开发与贡献者，涵盖依赖安装、数据库初始化、开发/构建/测试命令、Git worktree 支持，以及供 Codex、T3 Code、Claude Code 等 agent 使用的工作树配置。
+面向学习者的应用：用户输入想学的主题，几分钟内获得第一课，随后生成完整学习计划。技术栈为 Next.js monorepo（pnpm 管理），依赖本机 PostgreSQL，课程与计划等生成内容经由 Vercel AI Gateway 调用模型，未配置的默认关闭，无需环境变量即可本地启动。提供登录码本地邮箱、E2E 测试、i18n 翻译脚本，并为 Codex/Claude Code 等 agent 配置了 worktree 自动初始化。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Zoonk 是一个学习类 Web 应用：用户用自己的话描述目标，应用
 
 ## 能力要点
 
-- 按目标与截止日期生成每日学习计划、课程、练习与复习
-- 生成类功能统一走 Vercel AI Gateway，可自配 AI_GATEWAY_API_KEY
-- 零环境变量即可本地启动，未配置的服务自动关闭
-- 为 Codex / T3 Code / Claude Code 提供 worktree 自动化配置
+- 输入主题即可生成首课与后续学习计划
+- 生成内容统一经由 Vercel AI Gateway
+- 无需环境变量即可本地启动，未配置服务默认关闭
+- 为 Codex/T3 Code/Claude Code 提供 worktree 自动配置
 
 ## 适用场景
 
-- 为某个学习目标（如备考、学语言）生成每日计划并跟练
-- 开发者本地跑起该应用进行二次开发或贡献
-- 让 AI agent 在 worktree 中协助开发该项目
+- 想学一个新主题时快速获得入门课程
+- 按生成的学习计划系统推进学习进度
 
 ## 场景标签
 
@@ -37,7 +36,7 @@ Zoonk 是一个学习类 Web 应用：用户用自己的话描述目标，应用
 
 ## 证据(README 行号)
 
-> L3:  Tell us your goal in your own words. Zoonk plans every day until your date, with lessons, practice and reviews shap
+> L3:  Type what you want to learn. Your first lesson is ready in a few minutes, and a study plan follows it.
 > L25: No environment variable is required: the apps use local defaults, sign-in codes land in the local mailbox, and serv
 
 ## 星数曲线
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8e91a0906b3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `f76d83c29561` · [字段定义](../../DATASET.md)*

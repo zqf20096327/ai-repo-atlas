@@ -2,45 +2,45 @@
 
 ⭐ 203 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/loupistai/loupist) · [官网](https://loupist.com) · 组织维护
 
-**面向投资者的本地优先 AI 投研桌面应用**
+**给投资者的本地优先 AI 投研工作台**
 
-本地优先的桌面投资研究应用，将带引用的研究、K线图、自选股与组合集中在一个工作区，跨聊天与投资 bot 共享。核心机制：开启 Knowledge 后 AI agent 将核验过的事实与数据写入 World 知识图谱与 Lens Markdown wiki，配 0-LLM 精确小数数值检查；支持在原生图表上作画供 agent 读取、Chart Script 自定义指标语言、本地脚本采集与券商/交易所 Open API 及自定义 MCP 接入、定时自动化。使用用户已有的 AI CLI agent 订阅，数据留在本机、无遥测，不提供投资建议与自动执行。
+Loupist 是一款本地优先的桌面投研应用，将 AI 对话、知识图谱（World）、Obsidian 风格 Markdown wiki（Lens）、原生 K 线图与图表脚本、自选列表和组合管理整合在同一工作区。用户接入已有的 CLI AI agent（OpenAI Codex、Claude、Gemini、Grok、OpenCode），agent 读取财报、电话会纪要等材料后把带逐字引用的事实写入本地图谱；数字校验采用 0-LLM 精确十进制规则，规避幻觉。支持券商/交易所 Open API、自定义 MCP、本地 Python/Node 脚本收集器与定时自动化。提供 macOS（Apple Silicon）与 Windows 安装包，无遥测、无托管账户。README 声明不提供投资建议与自动交易执行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- World 图谱存储可验证事实与带逐字节来源引用的数据
-- Lens Obsidian 风格 wiki + 0-LLM 精确小数检查（零 token）
-- AI 读取用户图表绘制并编写 Chart Script 自定义指标与信号
-- 本地脚本采集、券商/交易所 Open API 与自定义 MCP 接入
+- World 图谱存储带逐字字节范围来源引用的可验证事实，跨对话复用
+- Lens 提供 0-LLM 精确十进制数字校验，无 token 成本
+- agent 可读写图表绘制与 Chart Script 自定义指标、信号告警
+- 本地 collector/bridge 脚本以草稿启动并校验 SHA-256，实盘下单需人工批准
 
 ## 适用场景
 
-- 把带出处的财报研究与自选股集中在一个本地工作区管理
-- 让 agent 持续积累供应链知识图谱并核验来源
-- 为券商账户写本地只读脚本跟踪持仓与估值
-- 设置每日开盘前的行情与财报监控简报
+- 让 AI agent 持续阅读财报与研报并沉淀可溯源的供应链知识图谱
+- 在本地跟踪全球股票、外汇与数字资产的组合与自选列表
+- 通过券商 Open API 同步只读持仓，并配置定时晨报自动化
+- 在 K 线图上画趋势线并让 agent 生成自定义指标与突破信号
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3:  The local-first AI Investment OS.
-> L43: Turn on **Knowledge** in chat and your AI agent stops starting from zero. As it reads earnings calls, filings, tran
-> L139: Loupist is local-first. Your workspaces, World graph, Lens wiki, scripts, and API credentials stay on your compute
+> L40: Turn on **Knowledge** in chat and your AI agent stops starting from zero. As it reads earnings calls, filings, tran
+> L74: - **Broker / Exchange Open API & Custom MCP**: Connect your own broker or exchange Open API or any custom MCP serve
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `40bddafa310a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1efa2376ec43` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 8,467 · Go · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.sparkmemory.top) · 个人维护 · 中文 README
 
-**面向个人投资者的桌面 AI 股票分析工作台**
+**面向个人投资者的本地股票 AI 分析桌面工作台**
 
-基于 Wails、Vue 3 与大语言模型构建的桌面应用，覆盖 A股/港股/美股/ETF/基金/合约行情、K 线技术分析、AI 智能体研究、每日复盘与盘前策略、买卖点信号监控与预警推送、提示词回测等。AI 智能体支持 React、PlanExecute、DeepAgents 三种模式，接入 150+ 数据工具与知识库。启动后在本机提供 REST 与 MCP 接口，可被 MCP 客户端调用同一套工具。数据保留本地，提供 Windows/Linux/macOS 发布产物，仅用于学习研究、不构成投资建议。
+基于 Wails、Vue 3 与大语言模型构建的桌面应用，覆盖 A 股、港股、美股、ETF、基金与合约行情，提供 K 线技术分析、龙虎榜、资金流向、每日复盘、盘前策略、15 路买卖点信号监控与飞书/钉钉/桌面通知推送。AI 侧提供 React/PlanExecute/DeepAgents 三种智能体模式、150+ 数据工具、知识库与长期记忆、提示词回测；通过本地 REST 与 MCP 接口（127.0.0.1:32168）暴露 170+ 工具供 MCP 客户端调用。数据保留在本地，声明仅用于学习研究、不构成投资建议。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- AI 智能体三种模式（React/PlanExecute/DeepAgents），150+ 数据工具、技能与 MCP
-- 15 路买卖点信号监控与飞书/钉钉/桌面预警推送
-- 提示词模板回测与推荐收益回测统计
-- 本地 REST + MCP Streamable HTTP 接入，回环监听 + Token 鉴权 + 三级权限
+- AI 智能体三种模式（React/PlanExecute/DeepAgents），150+ 数据工具与多轮记忆
+- 本地 REST + MCP Streamable HTTP 接入，回环监听 + Token 鉴权 + 三级授权
+- 15 路买卖点信号监控与飞书/钉钉/桌面通知推送
+- 支持 Ollama/LMStudio 本地模型及 OpenAI 兼容接口等 17 类平台
 
 ## 适用场景
 
-- 盯盘时让 AI 智能体分析个股、解读资讯和研报
-- 后台监控买卖点信号并推送到飞书/钉钉
-- 对多组提示词模板做历史行情回测对比
-- 通过 MCP 把行情与选股工具接入其他 AI 客户端
+- 跟踪 A 股/港美股行情并做 K 线技术分析
+- 让 AI 智能体做个股深度研究与每日复盘报告
+- 后台常驻监控买卖点信号并接收预警推送
+- 通过 MCP 客户端调用本地行情与选股工具
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`金融量化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: ### 面向个人投资研究的桌面智能分析工作台
-> L5: 基于 Wails、Vue 3 和大语言模型，覆盖股票、基金、行情、K 线、资讯、AI 智能体、知识库与本地工具集成能力。
 > L21: |AI 智能体|React、PlanExecute、DeepAgents 三种模式；150+ 数据工具、技能、MCP、视觉理解与多轮记忆|
 > L117: 启动后在本机 `127.0.0.1:32168` 提供接口，同时支持 REST 与 MCP Streamable HTTP，可把 go-stock 作为连接器接入 WorkBuddy 等 MCP 客户端。
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `89a9cc8d1e45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `22c60c0919ee` · [字段定义](../../DATASET.md)*

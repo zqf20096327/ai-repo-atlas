@@ -2,9 +2,9 @@
 
 ⭐ 222 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
 
-**AI agent 的记忆层：SDK、CLI 与 MCP 服务器**
+**为 AI agent 提供统一记忆层的 SDK、CLI 与 MCP server**
 
-为 AI agent 提供统一记忆层的开发者套件：Python/TypeScript 客户端、`membase` 命令行和 MCP 服务器。用户可添加事实、文档、网页及 Claude/ChatGPT 聊天导出到同一记忆，支持按 Memory 分组、搜索与提问，并可让多个 AI 客户端通过 SDK 或 MCP 读取同一份记忆。记忆可存于 Membase 托管账户（需 MEMBASE_API_KEY），也可用 `membase-ai[local]` 在本机运行（需 OPENAI_API_KEY）。README 列出 LoCoMo 93.1% 等基准数字；MIT 许可。
+Membase 为 AI agent 提供记忆层：事实、文档、网页与 Claude/ChatGPT 聊天导出写入单一记忆，各 AI 通过 SDK 或 MCP 读取，避免在模型或工具间切换时重复说明。本仓库是开发者侧组件，提供 Python 与 TypeScript 客户端、membase 命令行和 MCP server；记忆存于托管账户或本地（membase-ai[local]，需 OPENAI_API_KEY）。自报在 LoCoMo/LongMemEval_S/DMR 上的准确率数字。MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Python/TypeScript SDK、`membase` CLI 与 MCP 服务器三种接入方式
-- 托管与本地（`membase-ai[local]`）两种记忆存储模式
-- 提供 Claude、ChatGPT、Cursor、Codex、Gemini CLI、OpenCode、Cline 等客户端的 MCP 接入说明
-- README 给出 LoCoMo/LongMemEval_S/DMR 基准结果与 token 用量数字
+- Python/Type SDK、membase CLI 与 MCP server 三种接入方式
+- 托管与本地（membase-ai[local]）两种记忆存储模式
+- 写入后异步学习，支持 wait=True 与状态/原因反馈
+- 提供 Claude、ChatGPT、Cursor、Codex、Gemini CLI、OpenCode、Cline 的 MCP 配置说明
 
 ## 适用场景
 
-- 为多模型工作流维护一份跨工具共享的长期记忆
-- 把 Claude/ChatGPT 聊天记录导入统一记忆并供其他 agent 检索
-- 通过 MCP 在 Claude Code、Cursor 等客户端中读写记忆
-- 本地运行记忆引擎避免数据离开本机
+- 让多个 AI 客户端共享同一份用户/项目记忆
+- 为自建 agent 应用加入长期记忆能力
+- 在本地环境离线保存与检索 agent 记忆
+- 导入 Claude/ChatGPT 聊天记录建立记忆
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L21: Membase is the memory layer for AI agents. It keeps one memory for everything you and your agents
 > L29: This repository is the developer side: Python and TypeScript clients, the `membase` command line
+> L97: ## MCP
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `97ca8409ac02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4f1adb2f7379` · [字段定义](../../DATASET.md)*

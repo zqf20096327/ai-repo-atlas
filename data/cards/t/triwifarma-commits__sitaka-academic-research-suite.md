@@ -1,0 +1,46 @@
+# triwifarma-commits/sitaka-academic-research-suite
+
+⭐ 79 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
+
+**面向研究者的零幻觉学术研究套件：核查引用并产出论文**
+
+将 25 个学术数据库、10 个 MCP 服务器与 11 种端到端学术工作流（A–K）统一到单个 CLI、MCP 服务器与桌面安装向导中。核心机制是对每个 DOI、作者、年份、期刊等元数据实时调用学术 API 核验，标记撤稿与文献缺口；提供 APA 7th 引用生成、DOI 验证、差距分析、模块化起草、三道门期刊投稿打包与 DOCX 导出。18/25 数据库仅需 1 个邮箱即可使用，其余需可选 API key。支持 Windows/macOS/Linux 一行安装脚本。
+
+## 筛选速览
+
+| 维度 | 判定 | 备注 |
+|---|---|---|
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
+
+## 能力要点
+
+- 对 DOI/作者/年份/期刊逐项实时核验，透明标记撤稿与文献缺口
+- 11 种模式覆盖文献调研、引用、起草、润色到投稿打包全流程
+- 内置 10 个 MCP 模板与桌面 Setup Wizard，含自动备份的配置同步
+- 18 个免费学术数据库开箱即用，仅需 1 个邮箱
+
+## 适用场景
+
+- 检索文献并生成带真实引用的调研报告
+- 核查论文草稿中每条引用的真实性
+- 按目标期刊规范打包盲审投稿材料并导出 DOCX
+- 为 AI agent 提供 MCP 接入的学术检索与核验工具
+
+## 场景标签
+
+`科研工具` · 领域:学习与行业
+
+## 证据(README 行号)
+
+> L5: **Stop hallucinated citations — verified academic research across 25 scholarly databases, from literature discovery 
+> L22: **Sitaka** unifies **25 scholarly databases**, **biomedical & classical heritage companions**, **10 MCP servers**, 
+
+
+---
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `921b266e0d28` · [字段定义](../../DATASET.md)*

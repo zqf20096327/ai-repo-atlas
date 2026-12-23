@@ -2,16 +2,16 @@
 
 ⭐ 253 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
-**基于 Pi 1.2.0 并按排行榜发现优化工具与提示词的 agent 运行器**
+**基于 Pi 1.2.0 的 agent harness 变体，按榜单轨迹优化工具与提示**
 
-oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个工具与系统提示词，改动均来自 Harness Leaderboard 轨迹分析得出的发现：超时改为仅终止前台进程以保留后台服务器、命令默认 300 秒超时、输出截断保留头 1/3 与尾 2/3、 进度条帧压缩、图片标注文件名、编辑后返回带行号 diff、接受参数别名、降低每次调用的提示词开销等。模型、压缩、reasoning replay、会话与 JSON 输出沿用 Pi，可作 Pi 包加载或经 Harbor/HLB 接入评测。
+oppi 在 Pi 1.2.0 之上仅添加一个扩展（extension/oppi.ts），替换 Pi 的四个工具与系统提示；每项改动对应 Harness Leaderboard 轨迹中的发现，如后台进程超时存活策略、默认 300 秒 bash 超时、输出截断保留头部 1/3 与尾部 2/3、进度条去重、编辑返回 diff 等。模型、压缩、推理回放、会话与 JSON 输出沿用 Pi，Pi 从榜单相同的 lockfile 安装。可独立运行，也可作为 Pi 包或 Harbor 适配器使用，并提供注册进榜单的补丁。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,27 @@ oppi 在 Pi 1.2.0 之上加一个扩展（extension/oppi.ts），替换其四个
 
 ## 能力要点
 
-- 基于 Pi 1.2.0 的同一 lockfile 安装，仅替换工具与系统提示词
-- 超时仅终止前台进程、保留后台服务器（SIGINT→SIGKILL 策略）
-- 默认 300 秒命令超时与 12,000 字符头部/尾部保留截断，可经 OPPI_BASH_TIMEOUT 等环境变量配置
-- 支持作为 Pi 包加载、Harbor 适配器及 Harness Leaderboard 补丁三种接入方式
+- 替换 Pi 的四个工具与系统提示，其余机制保持 Pi 原样
+- 后台进程超时处理改为文件输出 + SIGINT，使服务器在两项测试中存活
+- bash 默认 300 秒超时（OPPI_BASH_TIMEOUT），输出按头部/尾部 1/3 与 2/3 截断
+- 作为 Pi 包可通过 pi -e / pi install 加载，另有 Harbor 适配器与 HLB 补丁
 
 ## 适用场景
 
-- 为 agent 基准评测提供经过排行榜结果改进的 harness 配置
-- 在现有 Pi 安装上以扩展形式替换工具与提示词
-- 在长时任务中运行后台服务并避免超时被误杀
+- 在 Pi 上运行代码修复类 agent 任务（如 --print 'fix the failing test'）
+- 为现有 Pi 安装加载优化后的工具与提示扩展
+- 在 Harbor 中以 Oppi/PiLocked 适配器对比运行 agent
+- 向 Harness Leaderboard 注册为隐藏 harness 参与测试
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: oppi is Pi 1.2.0 plus one Pi extension (`extension/oppi.ts`). The extension
-> L10: already among the cheapest harnesses and replays reasoning, so oppi starts from it and changes only the tools
-> L38: bin/oppi --print "fix the failing test"         # any pi flag works; it is pi --extension extension/oppi.ts
+> L6: replaces Pi's four tools and its system prompt. Each change comes from a finding in the Harness Leaderboard
+> L9: The model, compaction, reasoning replay, sessions and JSON output all stay Pi's. On the leaderboard, Pi is
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4a9e413f692a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3cc2428d2f50` · [字段定义](../../DATASET.md)*

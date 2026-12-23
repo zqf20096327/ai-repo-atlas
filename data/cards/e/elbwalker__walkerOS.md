@@ -2,9 +2,9 @@
 
 ⭐ 360 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/elbwalker/walkerOS) · [官网](https://www.walkeros.io/) · 组织维护
 
-**面向开发者的开源事件采集/标签管理器，经 MCP 供 AI agent 使用**
+**面向开发者与 agent 的开源代码化标签管理器**
 
-自托管的事件采集层：以 Config-as-code 方式用版本控制管理埋点，声明式 HTML 标签、采集时 schema 校验、consent 队列与多目的地路由，事件可送入 BigQuery 等数据仓库及 GA4、Meta CAPI、Google Ads 等广告平台。提供两种安装模式：TypeScript 应用内集成或从 JSON 配置用 npx walkeros 构建独立脚本。另暴露 MCP 接口，AI agent 可读取事件 schema、建议埋点定义并生成集成代码，本地运行无需账号。
+以代码替代传统标签管理器（GTM）的数据采集管道：用一个 JSON flow 文件声明事件来源、处理规则与目标端，支持浏览器与服务端部署、同意（consent）管理与数据路由，运行在自有基础设施上。提供 CLI 的 validate/push/bundle 命令与 TypeScript 包（@walkeros/collector）。AI 部分：通过 MCP 服务器与 Claude Code 插件让 agent 安装配置该管道。旧 GTM 用户可通过 walker.js 渐进迁移。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Config-as-code 埋点配置，可走 PR 审查与版本控制
-- 单一事件定义路由到数据仓库与多个广告平台目的地
-- consent 队列与采集时 schema 校验
-- MCP 接口让 AI agent 读取 schema、建议埋点、生成集成代码
+- 一个 JSON flow 文件声明事件采集、映射与投递规则
+- CLI 提供 validate/push/bundle 命令，配置可进 git 审查
+- MCP 服务器与 Claude Code 插件支持 agent 自动配置
+- 服务端可运行于 Express、AWS Lambda 或 GCP Functions
 
 ## 适用场景
 
-- 统一管理网站/应用埋点，替代分散的标签与像素配置
-- 将事件干净地落入自有数据仓库供分析
-- 让 AI agent 通过 MCP 参与埋点定义与集成代码生成
+- 替代云托管标签管理器，自托管采集分析事件
+- 在同意（consent）授予前暂存事件，合规路由到 GA4/Meta
+- 让 agent 通过 MCP 生成并校验采集配置
+- 从 GTM 渐进迁移，先增强 dataLayer 再逐个切换目标端
 
 ## 场景标签
 
- · 领域:数据分析/标签管理
+ · 领域:数据分析基础设施/标签管理
 
 ## 证据(README 行号)
 
-> L23: From browser to BigQuery and ad platforms - warehouse-native, and ready for AI
-> L108: walkerOS exposes a Model Context Protocol (MCP) interface. AI agents can read
+> L20: walkerOS replaces your tag manager with code you own. Collect events, enforce
+> L49: In Claude Code, install the walkerOS plugin. It adds the walkerOS MCP servers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `ddfcbf554f5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8c197b817f11` · [字段定义](../../DATASET.md)*

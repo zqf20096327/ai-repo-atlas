@@ -2,9 +2,9 @@
 
 ⭐ 309 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/timgordontg/engrim) · [官网](https://engrim.dev) · 个人维护
 
-**为 AI 编码 agent 提供跨模型本地情景记忆的 SQLite 引擎**
+**为 AI 编码代理提供跨模型共享的本地情景记忆引擎**
 
-Engrim 是一个本地优先、按项目隔离的 SQLite 记忆引擎，为 Google Antigravity、Claude Code、Cursor、Codex CLI、GitHub Copilot CLI、OpenCode、Windsurf 等 agent 环境提供统一的情景记忆层。启动时向上下文注入约 4k 字符的高优先级记忆包；通过 MCP 工具或生命周期钩子记录架构决策并追踪来源 agent；用 bm25+model2vec 混合检索按需召回；支持 /clear 后从 memory.db 恢复状态。数据完全存储在本地，无遥测与云同步。提供 pip 安装与 engrim setup 自动检测配置、engrim doctor 诊断修复。
+本地 SQLite 记忆引擎，为 Google Antigravity、Claude Code、Cursor、Codex CLI、GitHub Copilot CLI、OpenCode、Windsurf 等 AI 编码环境提供项目级情景记忆。启动时注入约 4k 字符的高优先级记忆包，代理工作过程中通过 MCP（engrim_add）与生命周期钩子记录决策，检索采用 bm25+model2vec 混合方式。数据存于 ~/.engrim/memory.db（WAL 模式，POSIX 0600），无遥测与云同步。engrim setup 自动检测已装环境并接线钩子与 MCP，engrim doctor 提供完整性检查与路径自修复。需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Engrim 是一个本地优先、按项目隔离的 SQLite 记忆引擎，为 Goog
 
 ## 能力要点
 
-- 单一本地 SQLite 存储（~/.engrim/memory.db）跨多个 agent 环境共享记忆
-- 启动注入约 4k 字符记忆包，支持 /clear 后零丢失恢复
-- bm25 + model2vec 混合检索与 origin_agent 来源追踪
-- engrim setup 自动检测已装环境并配置钩子/MCP，engrim doctor 自修复诊断
+- 一个本地 SQLite 存储在多代理环境间共享记忆
+- bm25+model2vec 混合检索，约 30ms 返回
+- /clear 后由 memory.db 无损恢复上下文（Continue-As-Clear）
+- engrim doctor 自检并修复失效的钩子/MCP 配置
 
 ## 适用场景
 
-- 在同一代码库上切换不同 AI 编码工具而不丢失架构决策与项目状态
-- 清理聊天会话后继续开发而无需重新解释规则
-- 本地保存项目记忆，避免代码与约束发送到云端记忆服务
+- 在同一代码库上切换 Claude Code、Cursor、Codex 等工具时保留架构决策
+- 清理会话后无需重新解释项目规则与状态
+- 离线/私有环境下避免把代码上下文发往第三方记忆 API
 
 ## 场景标签
 
@@ -37,10 +37,9 @@ Engrim 是一个本地优先、按项目隔离的 SQLite 记忆引擎，为 Goog
 
 ## 证据(README 行号)
 
-> L11: **The Universal Cross-Model & Cross-Agent Episodic Memory Standard.**
 > L13: A local-first, project-scoped SQLite memory engine that allows developers to freely switch between models and envir
-> L42: 1. **Boot**: When your agent starts or a prompt is submitted, `engrim` injects the top-priority memory pack (~4k ch
-> L44: 3. **Recall & Minder**: Hybrid lexical (`bm25`) + vector (`model2vec`) search retrieves relevant records on demand 
+> L19: **Engrim** is the universal, cross-model episodic memory standard engineered specifically for autonomous AI coding 
+> L43: 2. **Capture**: As the agent works, it records architectural decisions via MCP (`engrim_add`) or lifecycle hooks au
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `93da68821bb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d2d57aad3195` · [字段定义](../../DATASET.md)*

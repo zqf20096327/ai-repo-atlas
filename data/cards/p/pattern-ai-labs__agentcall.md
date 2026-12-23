@@ -2,15 +2,15 @@
 
 ⭐ 270 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pattern-ai-labs/agentcall) · [官网](https://agentcall.dev) · 组织维护
 
-**让 AI 编码代理以语音/视频参会者的身份加入在线会议**
+**让 AI 编码 Agent 以语音/头像/屏幕分享加入视频会议的技能**
 
-以 Agent Skills 标准发布的 skill（非独立应用）：让 Claude Code、Cursor、Codex 等 30+ 编码代理作为机器人加入 Google Meet、Zoom、Teams 会议。机器人可语音对话（TTS 54 种声音、9 种语言）、接收实时转录、截屏共享画面、展示动画头像、共享屏幕与收发会议聊天，同时代理保留完整会话上下文可继续编码。需 Python 3.10+ 或 Node.js 18+，依赖 aiohttp/websockets 或 ws，运行时调用 api.agentcall.dev 云端服务，按免费基础配额与按分钟计费。
+一个 Agent Skill 而非独立应用：安装在 Claude Code、Cursor、Codex 等编码 Agent 上，使 Agent 作为会议机器人加入 Google Meet、Zoom（Beta）、Microsoft Teams，具备 TTS 语音（54 种声音、9 种语言）、实时转写监听、屏幕截图、动画头像、屏幕分享和会议聊天等 I/O 通道；Agent 在会议中保持会话上下文，可边通话边执行代码操作。默认 realtime 语音策略约 1 秒内响应。需要 AgentCall 账号与 API key，按分钟计费。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 支持 Google Meet、Zoom、Microsoft Teams 三类会议，三种模式（audio/webpage-av/screenshare）
-- realtime 默认语音策略：机器人自听自答，约 1 秒内响应，支持多语言
-- 语音协作机制：VAD 断句缓冲、防插话、自动打断检测、断线重连与崩溃恢复
-- 通过 Claude Code 插件市场、npm、git clone 等多种方式安装
+- 以语音/头像/屏幕分享/聊天方式作为会议参与者加入 Meet、Zoom、Teams
+- 支持 30+ 编码 Agent 框架，基于开放 Agent Skills 标准（SKILL.md）
+- 三种模式：audio、webpage-av、webpage-av-screenshare；三种语音策略
+- 转写输出为 jsonl/md/txt，含中断标记与不覆盖事件文件
 
 ## 适用场景
 
-- 让编码代理在会议中边讨论边改代码、跑命令
-- 会议自动记录笔记与实时转录
-- 在会议中让机器人演示仪表盘或幻灯片
+- 让编码 Agent 参加站会并在通话中执行代码修改与提交
+- 会议中语音向 Agent 提问并让其检索系统内数据
+- 用机器人做会议记录（转写输出为文本）
+- 通过屏幕分享在会议中展示仪表盘或幻灯片
 
 ## 场景标签
 
-`编码 Agent` `语音 Agent` · 领域:编码与开发
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: An AgentCall skill that enables AI coding agents (Claude Code, Cursor, Codex, Gemini CLI, OpenClaw, Windsurf, Junie,
 > L26: This is a **skill, not a standalone app** — it runs on top of a coding agent. You'll need:
+> L100: Tell your agent: *"Join this meeting: https://meet.google.com/abc-def-ghi"*
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `96ab993d424a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e34617729a72` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 138 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Muvon/octoweb) · [官网](https://octoweb.xyz) · 个人维护
 
-**键盘优先的 macOS AI 浏览器，内置 AI 侧边栏与 MCP 服务**
+**macOS 键盘优先 AI 浏览器：内置侧栏助手并经 MCP 驱动**
 
-基于 WebKit 与 Rust 的 macOS 浏览器，以键盘操作为核心：所有动作提供快捷键、命令面板模糊搜索标签与历史。AI 部分通过本地 octomind agent 服务器驱动侧边栏对话、划词解释、内联改写与后台浏览模式学习；浏览器内运行 MCP 服务器（localhost:3434/mcp）暴露 40 余个工具供 Claude Desktop 等 MCP 客户端控制浏览、邮件、日历与任务。AI 需自备 API key（如 OpenRouter），默认不主动学习。
+基于 WebKit 与 Rust 的 macOS 浏览器，不使用 Electron/Chrome。核心交互为键盘：命令面板模糊搜索标签与历史、10 个快速访问槽、隔离工作区、私有标签。AI 部分依赖本地 octomind agent 服务器：侧栏对话、选中文本解释与改写、后台浏览学习（默认关闭）；浏览器内运行 MCP 服务器（localhost:3434）暴露数十个工具供 Claude Desktop 等 MCP 客户端控制浏览器。另含邮件/日历/笔记/任务/终端面板与 Chrome 扩展支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 AI 侧边栏与划词/内联 AI 编辑，经本地 octomind 服务器流式输出
-- 浏览器内运行 MCP 服务器，暴露 40 余个工具供外部 AI 客户端控制
-- A2UI v1.0：agent 经 render_ui 工具在侧边栏内渲染交互界面
-- 隔离工作区、私有标签、命令面板与页面全文记忆
+- 键盘优先导航：每个操作有快捷键，命令面板模糊搜索标签与历史
+- 内置 AI 侧栏助手与选中文本 AI 改写，经本地 octomind 服务器运行
+- 内嵌 MCP 服务器暴露 47 个工具，供外部 AI 客户端控制浏览器
+- 隔离工作区、私有标签、历史导入与内置广告拦截
 
 ## 适用场景
 
-- 用键盘快捷键完成浏览器导航、标签与历史检索
-- 让 Claude Desktop 等 MCP 客户端代理操作网页浏览与内容提取
-- 在浏览器侧边栏就当前页面提问、总结、翻译或改写文本
-- 在同一浏览器中隔离管理邮件、日历与任务面板
+- 全程键盘操作完成浏览、标签与历史检索
+- 在侧栏向 AI 询问当前页面内容并改写选中文本
+- 让 Claude Desktop 等 MCP 客户端代为导航和操作网页
+- 用工作区隔离不同场景的 Cookie 与浏览数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: Most browsers are built around the mouse. Octoweb is built around the keyboard — and around the idea that your brow
+> L9: Built on WebKit and Rust. No Electron. No Chrome. No mouse required.
+> L23: 2. **AI assistant built in** — Not an extension, not a tab. A sidebar overlay powered by a local octomind agent ser
 > L25: 3. **MCP server inside the browser** — Your AI tools can actually *drive* the browser. Octoweb runs an MCP server o
-> L79: octomind is a plug-and-play AI agent runtime. You install it once, point it at an API key, and get a fully configur
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `3bdc2136e6c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `72c95dd91516` · [字段定义](../../DATASET.md)*

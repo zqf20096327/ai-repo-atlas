@@ -2,9 +2,9 @@
 
 ⭐ 158 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ZhangShenao/harness9) · [官网](https://zhangshenao.github.io/harness9/) · 个人维护 · 中文 README
 
-**Go 服务中嵌入的本地优先 Agent 运行时 SDK**
+**Go 开发者的工具调用 Agent 运行时：SDK/服务器/桌面三形态**
 
-以 Go SDK（go get /v2）、harness9-server（HTTP/SSE）与 macOS 桌面应用三种形态提供工具调用 Agent 循环：流式事件、context 取消、工具超时与并发工具执行，工具错误以 observation 回传给模型自动重试。内置 SQLite 会话持久化与摘要压缩、跨会话记忆（SQLite+FTS5）、规划模块、子 Agent 委派、MCP 集成（.mcp.json）、OpenTelemetry 可观测性导出、风险分级的人工审批。公共 SDK 无沙箱选项，本地运行 bash 与文件工具；桌面应用可将 bash 经 Docker 或 Seatbelt 路由。
+面向 Go 开发者的工具调用 Agent 运行时：为 Agent 配置模型、提示与工具集后，通过 Run/RunStream 获取回答、文本、工具调用与用量，支持 context 取消、回合数、工具超时与并行调用限制。提供三种入口：go get 嵌入 SDK、HTTP/SSE 服务器（含 Web 控制台）、macOS 桌面应用（持久会话、工具审批、Plan/Diff 审查）。README 提及自带自评测报告（SWE-bench Lite，88.7%）及文档与社区资源。Bash 在宿主机执行，沙箱默认 Docker。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 可嵌入 Go 服务的显式 Agent 循环（Agent、Run/RunStream、NewFuncTool 自定义工具）
-- SQLite 会话持久化与 LLM 摘要压缩（80% 阈值）、跨会话长期记忆
-- MCP 服务器经 .mcp.json 接入，OpenTelemetry spans+metrics 与 Langfuse/Grafana/Jaeger 导出器
-- 三种运行入口：Go SDK、HTTP/SSE server（Linux/macOS 预编译二进制）、macOS 桌面应用
+- Run/RunStream 两种执行入口，支持流式输出与取消
+- SDK、HTTP/SSE 服务器、macOS 桌面应用三种运行形态
+- 内置文件、shell、web 默认工具（WithDefaultTools）
+- 桌面工作区默认 Docker 沙箱 bash 后端，可切换本地执行
 
 ## 适用场景
 
-- 在自己的 Go 服务里内嵌一个可控制取消与超时的工具调用 Agent
-- 通过 HTTP/SSE 让任意 Web 客户端创建、订阅和取消运行
-- 本地工作区场景下用桌面应用审查 Plan/Diff 并审批命令
+- 在 Go 模块中嵌入工具调用 Agent 能力
+- 通过 HTTP/SSE 服务器连接浏览器控制 Agent 会话
+- 在桌面应用中审批工具调用并审查变更
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10:  An explicit, embeddable Agent loop for Go services.
-> L17: harness9 embeds a tool-calling Agent loop in your own Go service, with streaming events, `context` cancellation, to
-> L37: |**Three ways to run**|The Go SDK, the `harness9-server` HTTP/SSE service, and a macOS desktop app. OpenTelemetry t
+> L11: **A tool-calling agent runtime for Go**
+> L13: Give an agent a model, a prompt and the tools it may call. Get the answer with `Run` or follow text, tool calls and
+> L33: |Embed in Go|`go get github.com/ZhangShenao/harness9/v2` · SDK guide|You select tools and supply conversation histo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c14daf3182a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8617c71b1cbb` · [字段定义](../../DATASET.md)*

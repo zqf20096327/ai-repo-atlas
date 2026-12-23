@@ -2,9 +2,9 @@
 
 ⭐ 236 · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/amitshekhariitbhu/ai-agents-tutorial) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**从零分步学习 AI Agent 的博客/视频教程清单**
+**从零学习 AI Agent 的分步教程集（博客+视频）**
 
-由 Outcome School 创始人 Amit Shekhar 维护的教程系列仓库，以博客和视频链接形式组织 AI Agent 学习路径：从 LLM、RAG、MCP 基础，到 function calling、agent loop、ReAct/Reflection/Plan-and-Execute 等单智能体模式，再到记忆、上下文工程、Agentic RAG、GraphRAG、多智能体系统与子智能体。每个主题列出讲解要点并以链接指向外部博客或视频，仓库本身不含可运行的代码工程，内容随作者持续更新。
+由 Outcome School 创始人 Amit Shekhar 撰写并维护的 AI Agent 学习教程系列，以博客文章和视频形式组织，主题按顺序覆盖 LLM/RAG/MCP 基础、Function Calling、Agent Loop、ReAct/Reflection/Plan-and-Execute 等 Agent 模式、Agent Memory、Context Engineering、Agentic RAG、GraphRAG、多智能体系统、SubAgents 与 MCP 协议。README 本体为目录结构，每节列出小节大纲并链接到外部文章/视频，作者声明系列会持续扩充。仓库不包含可安装的软件或代码运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从 function calling 到多智能体系统的分步学习路径
-- 单智能体模式（ReAct/Reflection/Plan-and-Execute）逐篇讲解
-- 涵盖记忆、上下文工程、Agentic RAG 与 GraphRAG
-- 含 MCP 协议原理的专题讲解
+- 按从零到进阶顺序组织的 Agent 主题系列（function calling → agent loop → 多智能体）
+- 覆盖 ReAct、Reflection、Plan-and-Execute 等 Agent 模式与常见失败模式
+- 包含 Agentic RAG、GraphRAG、Context Engineering、MCP 等专题文章
+- 每篇文章附带小节大纲，作者声明系列持续更新
 
 ## 适用场景
 
-- 系统入门 AI Agent 的概念与工作机制
-- 了解 agent loop、记忆与上下文工程的常见模式
-- 对比不同 agent 类型以选择适合任务的方案
+- 从零系统学习 AI Agent 的概念与工作机制
+- 了解 ReAct、Reflection 等常见 Agent 模式的区别
+- 补齐 Function Calling、MCP、Context Engineering 等 Agent 基础知识
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `95a9f66daa73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8fec4e9d9947` · [字段定义](../../DATASET.md)*

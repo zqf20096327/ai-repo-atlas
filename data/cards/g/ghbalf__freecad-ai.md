@@ -2,9 +2,9 @@
 
 ⭐ 670 · Python · LGPL-2.1 · 推送 2026-12-22 · [GitHub](https://github.com/ghbalf/freecad-ai) · 个人维护
 
-**FreeCAD 的 AI 助手工作台：从自然语言生成 3D 模型**
+**FreeCAD 的 AI 助手工作台：自然语言生成 3D 模型**
 
-以 FreeCAD 工作台（Mod）形式安装的插件，通过聊天界面接收自然语言描述，生成并执行 Python 代码创建 3D 模型。提供 Plan/Act 两种模式（先审阅代码或自动执行）、50 个结构化 FreeCAD 工具调用、错误自纠正重试、技能（Skills）系统与技能优化器、MCP 服务器接入、会话保存恢复。仅依赖 Python 标准库，零外部依赖；要求 FreeCAD 1.0+ 及一个 LLM 提供商（本地 Ollama 或云端 API key）。主要在 Linux 上开发测试，macOS/Windows 未经维护者验证。
+以 FreeCAD Workbench 形式安装的 AI 助手插件，把自然语言描述转成 Python 代码并在 FreeCAD 中执行以生成 3D 模型。提供聊天界面、Plan/Act 两级执行模式、50 个结构化 FreeCAD 工具调用、技能系统与技能优化器、错误自动重试（最多 3 次）、上下文压缩与会话恢复。无外部 Python 依赖，仅用标准库；接入 28 个 LLM 提供商及任意 OpenAI 兼容端点，支持本地 Ollama。声明为 Alpha 阶段软件，LLM 生成的代码可能导致 FreeCAD 崩溃。
 
 ## 筛选速览
 
@@ -24,26 +24,25 @@
 
 ## 能力要点
 
-- 自然语言生成并执行 FreeCAD Python 代码建模
-- 50 个结构化工具调用 + Plan/Act 双模式执行
-- 27 个 LLM 提供商接入，含本地 Ollama 与任意 OpenAI 兼容端点
-- MCP 服务器接入与视觉路由回退机制
+- 50 个结构化 FreeCAD 工具调用与 Plan/Act 执行模式
+- 28 个 LLM 提供商接入，支持本地 Ollama 与 OpenAI 兼容端点
+- 技能系统与 /optimize-skill 迭代优化器
+- 错误自纠正：失败代码回传 LLM 自动重试
 
 ## 适用场景
 
-- 在 FreeCAD 中用对话方式生成 3D 零件模型
-- 让 AI 自动执行参数化建模操作（齿轮、紧固件孔等）
-- 本地 Ollama 离线环境下做 CAD 辅助设计
+- 用自然语言在 FreeCAD 中生成 3D 模型
+- 本地离线环境下通过 Ollama 驱动 CAD 建模助手
+- 为常用建模流程编写可复用的技能指令集
 
 ## 场景标签
 
-`AI 助手` `代码生成` `编码 Agent` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: An AI-powered assistant workbench for FreeCAD that generates and executes Python code to create 3D models from natur
-> L24: - **27 LLM providers** — Anthropic, OpenAI, Ollama, Gemini, OpenRouter, Requesty, Opper, Cloudflare Workers AI, Moo
-> L30: - **Zero external dependencies** — uses only Python stdlib (`urllib`, `json`, `threading`, `ssl`)
+> L24: - **28 LLM providers** — Anthropic, OpenAI, Ollama, Gemini, OpenRouter, Requesty, Opper, Cloudflare Workers AI, Moo
 
 ## 星数曲线
 
@@ -59,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d06d715e96f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0d761968fa62` · [字段定义](../../DATASET.md)*

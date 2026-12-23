@@ -2,9 +2,9 @@
 
 ⭐ 593 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/worldbench/awesome-ai-auto-research) · [官网](https://worldbench.github.io/awesome-ai-auto-research) · 组织维护
 
-**AI 自动化科研综述论文的配套论文清单，覆盖研究全流程八个阶段**
+**AI 自动化科研综述配套论文清单（全生命周期八阶段）**
 
-伴随综述论文《AI for Auto-Research: Roadmap & User Guide》的论文追踪仓库，按科研生命周期组织为八个阶段、四个认识论阶段：创意生成、文献综述、编程实验、图表制作、论文写作、同行评审、反驳修订与成果传播。以表格形式收录各阶段模型/论文条目，附 venue、网站与 GitHub 链接，按时间排序，并提供 BibTeX 引用信息。
+伴随综述论文 "AI for Auto-Research: Roadmap & User Guide" 的资源清单仓库，跟踪 AI 辅助与自动化科研领域的论文。将学术研究生命周期组织为八个阶段、四个认识论阶段：创意生成（含 LLM 内部知识驱动、外部信号驱动、多智能体协作、新颖性/可行性评估四类）、文献检索与综述、写作、同行评审与修改、成果传播（幻灯片/海报/视频等）。条目按时间顺序排列，逐条给出论文名、发表 venue、项目页与 GitHub 链接。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 按科研生命周期八阶段/四阶段组织条目
-- 每条论文附 venue、Project Page 与 GitHub 链接
-- 提供 BibTeX 引用与 Project Page
+- 按研究全生命周期八阶段组织论文条目
+- 创意生成类目下细分四种方法论路径
+- 每条记录 venue、项目页与代码仓库链接
+- 配套 arXiv 综述论文与项目主页
 
 ## 适用场景
 
-- 调研 AI 辅助科研各阶段的代表性工作
-- 为科研自动化工具选型查找候选论文与代码仓库
-- 跟踪 AI Scientist 方向的最新进展
+- 查找科研创意生成或文献检索方向的 LLM 相关论文
+- 调研 AI 辅助同行评审工具的研究进展
+- 为 AI 科研代理系统寻找相关基准与已有工作
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L12: This repository accompanies the survey paper **"AI for Auto-Research: Roadmap & User Guide"** and tracks papers on 
 > L16: We organize the academic research lifecycle as eight interconnected stages grouped into four epistemological phases
+> L39: # 1. Idea Generation
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `8ac284b6e246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c4205dea49b5` · [字段定义](../../DATASET.md)*

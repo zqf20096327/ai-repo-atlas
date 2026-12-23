@@ -1,10 +1,10 @@
 # benmaster82/Kwipu
 
-⭐ 617 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护
+⭐ 617 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护 · 中文 README
 
-**面向 Obsidian 笔记的本地 Graph RAG 问答工具**
+**本地 Graph RAG 引擎：让 Markdown 笔记可被自然语言提问**
 
-将 Markdown/TXT/PDF/DOCX 文档夹构建为属性图 RAG 索引：从 wikilink 与 YAML frontmatter 抽取结构化关系，用 LLM 抽取语义关系，并以向量+BM25+时间元数据的混合检索返回带引用的回答。提供终端、3D Web 界面与 MCP server 三种访问方式，支持多语言模式与文件夹监听增量更新。LLM 通过 Ollama（嵌入必需）或 Pithos（OpenAI 兼容端点）本地运行，默认云模型模式会外发数据，需用户在建索引前选择。安装依赖 Python 3.12+、Git，Web 界面另需 Node.js。
+将 Markdown 文档文件夹（含 Obsidian vault）构建为属性图 RAG 索引：从 wikilink 与 YAML frontmatter 抽取结构化关系，用 LLM 抽取语义关系，检索融合向量相似度、BM25 与时间元数据，答案附来源引用。提供终端、3D Web 界面与 MCP 三种入口，支持 .md/.txt/.pdf/.docx，默认经 Ollama 使用嵌入模型，LLM 可选云端或本地（Pithos/Ollama）。默认云端 LLM 会外发文档片段，需在索引前选择模式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从 wikilink 与 YAML frontmatter 抽取结构关系，LLM 抽取语义关系并保留来源链接
-- 向量+BM25+时间元数据混合检索，回答附带引用
-- 终端、3D Web 图谱与 MCP server 三种访问入口
-- 支持英/意/法/德/西/葡语的关系抽取模式
+- 属性图构建：wikilink/frontmatter 结构关系 + LLM 语义关系抽取
+- 混合检索：向量 + BM25 + 时间元数据 + 可选同义词检索
+- 三种访问入口：交互终端、3D Web 图谱界面、MCP 服务
+- 中文 Han 字符二元组参与 BM25 检索，无需额外分词依赖
 
 ## 适用场景
 
-- 在终端里对自己的 Obsidian vault 提问并获得带出处的回答
-- 在 3D 图谱中浏览笔记实体、关系与回链
-- 通过 MCP 客户端把本地笔记知识接入 AI 工具
-- 索引会议与项目笔记后重建决策时间线
+- 对我的 Obsidian 笔记直接用自然语言提问并查看出处
+- 从会议记录中重建决策时间线与责任人
+- 对比不同笔记中的人物、角色与关联文档
+- 通过 MCP 客户端把知识库接入 AI 助手
 
 ## 场景标签
 
-`RAG` `知识图谱` `文档问答` · 领域:知识与检索
+`RAG` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: Kwipu turns a folder of documents into a property-graph RAG index that you can explore and query from an interactiv
-> L97: - Builds a property graph from `.md`, `.txt`, `.pdf`, and `.docx` documents.
-> L100: - Grounds answers in source chunks and returns citations.
+> L113: - Combines vector similarity, BM25, temporal metadata, and optional synonym retrieval.
+> L114: - Grounds answers in source chunks and returns citations.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3ac3e87972ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fccf4e5eb1cd` · [字段定义](../../DATASET.md)*

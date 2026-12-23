@@ -2,9 +2,9 @@
 
 ⭐ 776 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**为 AI 应用开发者整理可查证的 MCP 服务器清单**
+**MCP 服务器策展清单：为 AI 助手接入工具与数据源提供经核验的目录**
 
-一份按类别组织的 MCP（Model Context Protocol）服务器、工具、框架与资源清单，分类覆盖数据库、开发者工具等。与单纯罗列不同，它声明了收录门槛：真实实现 MCP、有开源许可、180 天内有提交且未归档、有安装配置文档、每条目只归入一类；这些规则由 CI 强制执行，并有月度复审清除失效条目。托管无源码的服务器作为例外被标记为 Remote。项目同时提供一个可搜索站点，每小时从 README 重建。
+收录 MCP（Model Context Protocol）服务器、工具、框架与资源的策展清单。每条收录标准由 CI 强制执行：真实实现 MCP、声明开源许可、180 天内有推送且未归档、有安装配置文档、每类只出现一次；每月复审下线失效条目。提供 finder skill（npx 安装后由 agent 检索清单）与每小时从 README 重建的网页版（搜索、分类与语言过滤、实时 star）。无托管服务器须标记 Remote 并链接运营方文档。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录标准由 CI 检查强制执行：格式、死链、许可缺失的 PR 不予通过
-- 月度复审机制检查所有列出仓库并剔除失效条目
-- Remote 类条目需链接操作方文档并由 CI 验证端点可用
-- 提供可搜索站点，支持分类与语言过滤及实时 stars 展示
+- 全部条目经 CI 核验：真实实现 MCP、开源许可、180 天活跃、可运行文档
+- npx 安装的 finder skill，可在 Claude Code/Codex/Cursor 等加载 skills 的 agent 中检索本清单
+- 网页目录每小时从 README 重建，支持搜索、分类与语言过滤
+- 每月复审所有条目并处理失效仓库
 
 ## 适用场景
 
-- 为 Claude/Cursor 等 AI 客户端查找经过筛选的 MCP 服务器
-- 提交自己的 MCP server 项目进入目录
-- 查阅数据库、开发者工具等类别的 MCP 生态现状
+- 为 Claude、Cursor 等 AI 应用查找可接入的工具与数据源 MCP 服务器
+- 开发者将自己的 MCP 服务器提交收录（无最低 star 门槛）
+- 按类别浏览数据库、开发工具等领域的 MCP 生态条目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Awesome MCP Servers Awesome
-> L7: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that 
-> L17: Those rules are enforced by CI, not by good intentions: a pull request that breaks the format, adds a dead link, or
+> L5: Awesome MCP Servers: every server checked before it is listed
+> L22: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c8f009360c95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5bc69402deec` · [字段定义](../../DATASET.md)*

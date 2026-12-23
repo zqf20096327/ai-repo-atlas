@@ -2,9 +2,9 @@
 
 ⭐ 97 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PensiveFei/deep-read-summarize) · [官网](https://pensivefei.github.io/deep-read-summarize/) · 个人维护 · 中文 README
 
-**DSH 精读插件：把书籍论文视频网页转成结构化 Markdown 笔记**
+**DSH 精读插件：把书、论文、视频、网页转成结构化笔记**
 
-运行在 DeepSeek Harness（DSH）中的第三方插件，通过工作流获取来源全文、分块精读并合并为带 YAML frontmatter 的结构化笔记，输出可放入 Obsidian、Notion、Logseq 的 Markdown。内置质检机制：独立核验代理给出引文证据，插件工具入口在宿主侧对照原文逐字引文，返回 qualityPassed、sourceStatus 与 citationVerification 状态；本地语音转写在本机运行，云端模型路径需配置 DEEPSEEK_API_KEY。README 明确标注生成内容需人工对照原文复核。
+运行在 DeepSeek Harness（DSH）中的第三方插件，获取论文、书籍、视频、博客、仓库或网页的全文，分块精读后合并为带 YAML frontmatter 的 Markdown 笔记，可放入 Obsidian/Notion/Logseq。内置质量检查机制：程序检查格式与篇幅，独立核验代理比对逐字引文与原文行号，输出 qualityPassed、sourceStatus 与 citationVerification 等状态；也提供 Node CLI 本地文本精读路径。README 明确说明其为独立第三方项目，与 DeepSeek 无隶属关系，且笔记可能遗漏或误解原文。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 支持书籍（PDF/EPUB/MOBI）、论文、视频、博客、仓库、网页六类输入的解析器工作流
-- 独立核验代理与宿主侧原文读取的引文核验，输出 qualityPassed/citationVerification
-- Token 与结构感知分块，支持 contextBudget、断点续跑与可选 readCache
-- 提供 Node CLI 直连 DeepSeek 路线，与 DSH 宿主共用 DeepRead Core
+- 支持书籍/论文/视频/博客/仓库/网页六类输入，分块精读合并为 Markdown 笔记
+- 引文核验机制：对照原文行号验证逐字引用，报告 qualityPassed/sourceStatus/citationVerification
+- Token 与结构感知分块，可按模型上下文预算配置 maxChunks 与 contextBudget
+- 无字幕视频可本地转写（whisper small，可配置设备与线程）
 
 ## 适用场景
 
-- 把 arXiv 论文精读成带引文与来源状态的阅读笔记
-- 对无字幕视频做本地转写后生成带时间戳的内容拆解
-- 读取代码仓库生成带文件路径与行号的项目阅读笔记
-- 将结果整理进 Obsidian/Notion 等个人知识库
+- 精读 arXiv 论文并生成可回查的阅读笔记
+- 把讲座视频自动字幕整理成带时间戳的内容拆解
+- 对开源仓库生成带文件路径与行号的项目阅读笔记
+- 将结果导入 Obsidian 等工具做个人知识管理
 
 ## 场景标签
 
-`工作流自动化` `文档解析` · 领域:效率与自动化
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L17: 这是一个运行在 DeepSeek Harness（DSH） 中的第三方精读插件。它尝试获取来源全文，将长内容分块阅读，再合并成带 YAML frontmatter 的结构化笔记。你可以把结果放进 Obsidian、Notion,L
-> L52: 笔记通常包含概述、结构拆解、术语表、关键引用、批判性分析和应用思考。最终内容仍由模型生成，不同输入和配置可能产生不同结果。
 > L145: 工作流会规范化分块范围，程序检查格式和篇幅，独立核验代理读取取得的文本并给出分块与引文证据。插件工具入口还会在宿主侧读取本次原文，对照文件实际行数和第 4 节提取出的逐字引文；读取失败、原文变化或引文不匹配时不会标为通过。结果可
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5c3e005fed34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c8e101408083` · [字段定义](../../DATASET.md)*

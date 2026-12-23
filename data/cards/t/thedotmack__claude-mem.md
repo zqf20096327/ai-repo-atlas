@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 123,855 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护 · 中文 README
+⭐ 123,855 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为编码 Agent 提供跨会话持久记忆的插件工具**
+**为 AI 编码 agent 提供跨会话持久记忆的插件工具**
 
-在编码 Agent 旁运行一个记录用的旁路 Agent：捕获会话中的操作与观察，用 AI 压缩为索引与细节分层，在新会话开始时注入相关上下文，并按需展开。支持 Claude Code、Codex、OpenCode、Cursor 等 13+ 个 Agent，部分客户端（Copilot CLI、Goose 等）仅提供记忆搜索。本地存储于 ~/.claude-mem，可选付费云同步（30 天试用后 $12/月），支持通过 npx 安装器或 Claude Code 插件市场安装，含 My Work 工作面板与自然语言记忆检索。
+Claude-Mem 在编码 agent 工作时运行一个记录 agent，将每个会话中发生的事情压缩为观察记录，下次会话开始时注入紧凑的过往观察索引，按需展开细节。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ 个 agent；部分 agent（Copilot CLI、Goose、Roo Code、Warp、Zed、Amp）仅支持记忆搜索、不录制会话。提供本地 worker 与 My Work 网页面板、mem-search 三步检索、Cloud Sync 订阅（$12/月）与 <private> 隐私过滤。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 旁路 Agent 记录会话，AI 压缩后注入后续会话
-- 支持 13+ 编码 Agent；部分客户端仅限记忆搜索
-- 本地记忆存储，云同步为可选付费功能
-- My Work 面板：待办请求、焦点区域、规则管理与审查卡片
+- 会话观察自动捕获、压缩并注入下一次会话
+- 支持 13+ 编码 agent，安装器自动发现本机 agent
+- My Work 本地面板：焦点区、请求列表、审查卡、规则管理
+- mem-search 分三步（索引/时间线/详情）按需消耗 token
 
 ## 适用场景
 
-- 让新会话延续上一次编码会话的上下文，不必重读文件
-- 用自然语言检索过去的项目工作记录
-- 团队间共享部分工作记录与发现
+- 让 Claude Code 新会话直接延续上一个会话的上下文
+- 跨多个 agent 统一检索项目历史工作记录
+- 团队共享 agent 工作清单与发现（TeamBrain 可选）
 
 ## 场景标签
 
@@ -44,7 +44,6 @@
 
 ## 证据(README 行号)
 
-> L46:  Your coding agent forgets everything between sessions. Claude-Mem remembers for it.
 > L104:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
 > L215: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3252d9bcb416` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7a3d7254ee33` · [字段定义](../../DATASET.md)*

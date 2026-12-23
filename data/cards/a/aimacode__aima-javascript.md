@@ -2,9 +2,9 @@
 
 ⭐ 575 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**《AI: A Modern Approach》教材算法的 JavaScript 可视化与实现**
+**AIMA 教材算法的 JavaScript 可视化与实现**
 
-对 Russell 与 Norvig 教材《Artificial Intelligence: A Modern Approach》中算法的可视化与 JavaScript 实现项目：按书章节逐条索引算法，覆盖智能体、搜索、博弈、CSP、逻辑、规划、概率、MDP、博弈论与学习等主题，每条给出对应图号、代码与测试文件；算法代码为无依赖的 ES 模块库，用 Node 22 测试运行器测试；可视化按章节一页发布在项目网站上。面向学习该教材的学生与教学者，主要价值在可视化而非代码本身。
+aimacode 官方子项目之一，为 Russell 与 Norvig《人工智能：一种现代方法》提供 JavaScript 版算法实现与可视化。可视化按教材章节组织，部署在项目站点，每章一个页面；算法代码为 aima/ 目录下的纯 ES modules，无依赖，用 Node 22 测试运行器测试。项目定位以可视化为先、代码为次，算法索引表与 aima-pseudocode、aima-python 等姊妹仓库保持同行对应，覆盖搜索、博弈、CSP、逻辑、规划、概率、决策与博弈论等领域。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 覆盖教材第 2-19 章算法的逐条索引，含图号、代码与测试文件
-- 算法库为无依赖纯 ES 模块，可直接 import 单个算法
-- 每个章节一页的可视化页面，托管在项目网站上
-- 算法名称链接到 aima-pseudocode 仓库的伪代码
+- 纯 ES modules、零依赖的算法库，配 Node 22 测试
+- 按教材章节组织的可视化，每章一个页面
+- 算法索引表与 aima-pseudocode 等姊妹仓库行行对应，标注第 3/4 版图号与章节
 
 ## 适用场景
 
-- 配合教材学习时在浏览器中观察搜索、博弈、概率等算法的执行过程
-- 把单个算法模块（如 astarSearch）导入自己的 JavaScript 项目
-- 教学中按章节演示算法行为
+- 学习 AIMA 教材时交互式观察搜索、CSP、概率等算法运行过程
+- 在 JavaScript 项目中直接 import 教材算法实现
+- 对照伪ocode仓库核对算法的测试覆盖情况
 
 ## 场景标签
 
@@ -39,7 +38,6 @@
 
 > L3: Visualizations of concepts from the book *Artificial Intelligence: A Modern Approach*, and JavaScript code for its a
 > L19: The visualizations are on the project site, one page per chapter; their code is in the folders of the chapters.
-> L30: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `80cc9c3edf4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `71309ea7d780` · [字段定义](../../DATASET.md)*

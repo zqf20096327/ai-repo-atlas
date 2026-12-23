@@ -2,9 +2,9 @@
 
 ⭐ 222 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**给 AI Agent 的记忆投毒运行时防护库（OWASP ASI06）**
+**为 AI agent 提供运行时记忆投毒防御的安全库**
 
-OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防御：作为中间层位于 Agent 与记忆存储之间，每个写操作经检测器管线与声明式策略检查，动作包括 allow/redact/quarantine/block。提供提示注入、敏感数据泄露、受保护键篡改、尺寸异常、自我强化循环等检测，SHA-256 完整性基线与可回滚快照。无需 API key、无外部调用、本地运行（README 自称中位延迟 62 µs）。附带 AMSB 基准工具 amg-bench 可对其他记忆系统打分。以 PyPI 包形式提供，含 LangChain 中间件包。
+OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实现：在 agent 与记忆存储之间插入拦截层，用检测器管线加 YAML 声明式策略过滤每次写入/读取，支持 SHA-256 完整性基线、来源类别溯源、自我强化冷却与 retire_if 回滚。无需 API key，本地运行，中位延迟 62µs。以 PyPI 包提供，附带 amg-bench 基准工具与 Memory Poisoning Lab 在线演示。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 
 ## 能力要点
 
-- 对 Agent 记忆写入做检测器管线+YAML 策略的运行时筛查
-- 为 LangChain 提供 GuardedChatMessageHistory 与 MemoryGuardMiddleware 集成包
-- 提供 OpenAI Agents SDK、AutoGen、mem0、CrewAI 的接入示例
-- 附带 amg-bench 基准，可对任意实现三方法适配器的记忆系统评级
+- 内置检测器覆盖提示注入、敏感数据泄露、受保护键篡改、大小异常与自我强化循环
+- YAML 策略将发现映射为 allow/redact/quarantine/block 动作
+- 提供 LangChain 中间件及 OpenAI Agents/AutoGen/mem0/CrewAI 集成
+- 附带 amg-bench 基准，可对 mem0/Letta/Zep 等记忆系统打分
 
 ## 适用场景
 
-- 为持久化记忆的 Agent 加上写入口的投毒防护
-- 用 YAML 策略控制记忆键的读写与隔离动作
-- 用 amg-bench 给自家记忆系统做韧性评分
+- 给持久化记忆的 agent 加一道防记忆投毒的运行时防线
+- 上下文重置后仍需拦截已植入记忆的攻击
+- 通过 OpenTelemetry 导出与 SIEM 关联安全事件
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ OWASP 官方 Lab 项目，针对 ASI06 记忆与上下文投毒的运行时防�
 
 > L83: Agent Memory Guard sits between the agent and its memory store, screening every operation through a pipeline of det
 > L149: - **Drop-in middleware** — ships with `GuardedChatMessageHistory` for LangChain; framework-agnostic `MemoryStore` 
-> L19:  pip install agent-memory-guard
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `44acaacabdd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `185c6199d3a2` · [字段定义](../../DATASET.md)*

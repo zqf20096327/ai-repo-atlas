@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-ai
 
-⭐ 10,082 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Gentleman-Programming/gentle-ai) · [官网](https://gentlemanprogramming.com/gentle-ai/) · 组织维护 · 中文 README
+⭐ 10,082 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Gentleman-Programming/gentle-ai) · [官网](https://gentlemanprogramming.com/gentle-ai/) · 组织维护
 
-**为已有 AI 编码 agent 配置持久记忆与工作流的工具**
+**为已有 AI 编码 agent 配置记忆、工作流与审查的工具**
 
-Gentle-AI 是一个对现有 AI 编码 agent 进行配置的开源工具，覆盖 Pi、OpenCode、Claude Code、Codex 等 17 个集成目标。核心组件包括：Engram 持久项目记忆层、ODD 有机驱动开发工作流（按理解与风险确定任务规模）、基于风险分级的 RDD 审查机制、测试优先默认策略，以及技能库、CodeGraph、安全拒绝清单、配置备份等附属组件。通过 `gentle-ai` 二进制读取磁盘状态并返回四种工作状态，提供 Homebrew、安装脚本与 Go 源码安装方式；Windows 官方二进制因签名问题暂不可用。
+一个为用户已有的 AI 编码 agent（Claude Code、Cursor、Codex、OpenCode、Pi 等 17 个集成）写入配置的 CLI 工具：提供 Engram 项目记忆层、ODD 有机驱动开发工作流、按风险分级的 RDD 审查（默认开启，可关闭）、按理由触发的子代理委派规则、技能库、Context7 MCP、CodeGraph 符号图与安全拒绝列表（拦截 ~/.ssh 与 .env）。核心是 gentle-ai 二进制从磁盘状态读取唯一有效下一步，输出 Working/Checking/Ready/Needs decision 四种状态。MIT 许可，macOS 走 Homebrew，Windows 暂从源码安装（官方二进制因签名要求暂不可用）。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Gentle-AI 是一个对现有 AI 编码 agent 进行配置的开源工具，覆�
 
 ## 能力要点
 
-- Engram 持久记忆层跨会话保留项目决策上下文
-- ODD/RDD 工作流：任务按风险定级，审查深度与风险挂钩
-- 17 个 agent 集成，使用各 agent 原生能力，无锁定
-- 配置写入前自动快照备份，附带只读健康检查 `gentle-ai doctor`
+- Engram 记忆层跨会话保留项目决策上下文
+- ODD 工作流按可恢复性而非文件数决定任务规模
+- RDD 审查按风险分级（被动/中等/4R），默认开启可关闭
+- 17 个 agent 集成，各用其原生能力，无锁定
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等编码 agent 记住项目决策，避免反复重新解释
-- 为 agent 编码工作建立统一的工作流与审查流程
-- 在新机器上一次性为多个编码 agent 完成配置
+- 让编码 agent 跨会话记住项目决策，不用每天重新解释
+- 为小改动与大型授权工作分别配置轻量/可恢复的流程
+- 按风险等级对 agent 完成的变更做比例化审查
+- 在多个编码 agent 间共享同一套工作流配置
 
 ## 场景标签
 
-`代码审查` `Agent 记忆` · 领域:Agent 开发
+`工作流自动化` `代码审查` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The deterministic engineering environment for the AI agent you already use.
 > L169: Gentle-AI brings its shared workflow to Pi, OpenCode, Claude Code, Codex, and thirteen more agents. Each integrati
+> L151: A model that guesses the next step guesses differently tomorrow, and differently again for your teammate. That is 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `2799a2515ba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `fd184921123c` · [字段定义](../../DATASET.md)*

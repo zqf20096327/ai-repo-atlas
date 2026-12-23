@@ -1,10 +1,10 @@
 # iPythoning/b2b-sdr-agent-template
 
-⭐ 201 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/audit) · 个人维护 · 中文 README
+⭐ 201 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iPythoning/b2b-sdr-agent-template) · [官网](https://pulseagent.io/audit) · 个人维护
 
-**B2B 销售团队的 AI SDR 模板：六名数字工人跑完整销售流程**
+**面向 B2B 销售的六角色 AI SDR 代理模板**
 
-一个以 Markdown + shell 打包的开源 B2B 销售 Agent 模板，将 10 阶段 SDR 工作流（线索捕获、BANT 资格审定、CRM 录入、调研富化、报价、谈判、报告、培育、冷邮件、多渠道编排）组织为 7 层上下文文件。设计上与运行时无关：同一份上下文可加载到 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI 等 agent 运行时。提供 WhatsApp、Telegram、邮件通道、14 项定时检查、4 层记忆（MemOS/摘要/ChromaDB/CRM 快照）与 ICP 动态评分；另有 pulseagent.io 托管版（$49/mo 起），自托管免费。
+以 Markdown+shell 打包的 10 阶段 B2B 销售代理模板：线索获取、BANT 资质判定、CRM 录入、调研补全、报价、谈判、报表、培育、冷邮件、多渠道编排（WhatsApp/Email/Telegram），含 14 项定时任务、5 维 ICP 动态评分与 4 层记忆架构（MemOS/摘要/ChromaDB/CRM 快照）。通过渲染脚本生成上下文包，可加载到 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI、Hermes 等运行时；提供 OpenClaw/Hermes 一条命令安装及 VPS 参考部署。托管版在 pulseagent.io 从 $49/mo 提供，本仓库可自托管，MIT + No Claude 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 6 名数字工人覆盖勘探、调研、触达、资格审定、策略、成交六种角色
-- 10 阶段销售流水线 + 14 项定时任务（报告、跟进、渠道切换、备份）
-- 4 层反遗忘记忆架构：MemOS、主动摘要、ChromaDB、CRM 快照
-- 运行时无关：脚本一键渲染 7 层上下文，适配 7 种 agent 运行时
+- 10 阶段销售流水线与 14 项自动化定时检查
+- 4 层防遗忘记忆系统（MemOS + 主动摘要 + ChromaDB + CRM 快照）
+- 同一上下文可加载到 OpenClaw/Claude Code/Codex/Cursor/Gemini CLI/Hermes 等运行时
+- 7 层上下文系统，全部为可自定义的 Markdown 文件
 
 ## 适用场景
 
-- 在自有服务器上运行 24/7 的 WhatsApp/邮件/Telegram 销售代理
-- 用 BANT 对话与 ICP 评分自动筛选入站线索
-- 生成多语言 PDF 报价单并跟进谈判与催单
-- 定制自己的销售上下文文件后接入已有 agent 运行时
+- 在 WhatsApp/Telegram/邮件上自动接待与转化 B2B 询盘
+- 自动执行冷邮件序列与多渠道跟进培育
+- 每天生成销售管线报告并标记停滞线索
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 ## 证据(README 行号)
 
 > L11: **An open-source AI sales team for B2B.** Six digital workers — prospecting, research, outreach, qualification, str
+> L54: The same 10-stage SDR workflow is packaged here as plain Markdown + shell. Inspect it, fork it, run it on your own 
 > L56: **Runtime-agnostic by design.** Load the same context into OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, Hermes
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1ebc80840239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a5fb0ea6c38d` · [字段定义](../../DATASET.md)*

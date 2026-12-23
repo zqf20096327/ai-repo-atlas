@@ -2,9 +2,9 @@
 
 ⭐ 251 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dialectmaterial/extensa) · 组织维护
 
-**在 8GB 显存 GPU 上以 200+ tok/s 本地运行 35B 模型的推理服务**
+**在 8GB 显存 GPU 上运行 35B 模型的本地推理引擎，提供 OpenAI/Anthropic API**
 
-C++20/CUDA 编写的本地 LLM 推理引擎，直接读取 Hugging Face safetensors（无需 GGUF 转换），通过三层内存层级将 MoE 专家分配到 VRAM/主机内存/NVMe，支持 DFlash2 无损投机解码与需求分页 KV 缓存。内置服务器提供 OpenAI 与 Anthropic 兼容端点，附带 setup 子命令为 Pi、Claude Code、Codex CLI 等编码 agent 生成配置。Linux 与 Windows 原生构建，无运行时 Python 依赖；README 披露 GPU 基准数据来自单台笔记本。
+以单个 C++20/CUDA 原生二进制运行 Qwen4-35B-A3B（NVFP4 格式，直接读取 Hugging Face safetensors，无需 GGUF 转换），通过三级内存层次（VRAM 热专家、pinned 主存、NVMe io_uring 流式读取）与 DFlash2 无损推测解码实现低显存占用下的推理。本地 serve 进程同时暴露 OpenAI Chat/Responses 与 Anthropic Messages 端点，支持流式 tool calls、JSON Schema 约束、LoRA 加载与最多 1M 上下文；空闲后释放全部 VRAM。仅覆盖 Linux 与 Windows，GPU 数据来自单台笔记本（README 自述无 GPU CI）。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ C++20/CUDA 编写的本地 LLM 推理引擎，直接读取 Hugging Face safetens
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 三层内存层级：VRAM + 主机 RAM + NVMe io_uring 流式读取专家
-- DFlash2 投机解码与弹性 1M 上下文（分页 KV + NVMe 前缀缓存）
-- 提供 OpenAI /v1 与 Anthropic /v1/messages 兼容 API，支持流式工具调用与 JSON Schema 约束
-- 内置 setup 助手一键接入 Pi/Claude Code/Codex CLI/OpenCode
+- 单二进制、运行时零 Python，直接读取 Hugging Face safetensors
+- 同时提供 OpenAI /v1 与 Anthropic Messages API 端点及流式 tool calls
+- NVMe io_uring 流式专家读取与 INT4/INT8 按需分页 KV，上下文可扩展至 1M
+- 内置为 Pi/Oh My Pi/Claude Code/Codex CLI/OpenCode 写配置的 setup 助手
 
 ## 适用场景
 
-- 在 8GB 显存笔记本 GPU 上本地跑编码 agent 的后端模型
-- 为 Claude Code/Codex 等工具提供本地推理端点
-- 需要长上下文（470K+ token）的本地推理与基准测试
+- 在 8GB 显存笔记本 GPU 上本地运行 35B 级模型
+- 为本地 coding agent 提供兼容 OpenAI/Anthropic 格式的本地后端
+- 需要长上下文（470K–1M）与 JSON Schema 受限输出的本地推理场景
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10: **Extensa** runs **Qwen4-35B-A3B** (~36 GB of active weights) on an **8 GB laptop GPU** at **200+ tok/s**, straight
-> L63: Extensa ships a built-in zero-dependency setup helper for **Pi**, **Oh My Pi (`omp`)**, **Claude Code**, **Codex CL
-> L136: - `POST /v1/chat/completions` — OpenAI Chat Completions (SSE streaming, `<think>` separation, `reasoning_effort`, 
+> L71: Or connect any OpenAI (`/v1`) or Anthropic Messages client directly:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b620b009caf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `308fc96313dc` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 429 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/guaardvark/guaardvark) · [官网](https://guaardvark.com) · 个人维护
 
-**自托管本地 AI 工作室：在你的 GPU 上聊天、生成与训练**
+**自托管本地 GPU 的 AI 工作室：文件问答、agent 与媒体生成**
 
-以 Docker/脚本在本机 GPU 上运行的一体化 AI 工作室：本地 RAG（pgvector，混合检索+交叉编码器重排+页面级引用）、屏幕/浏览器 agent、并行编码 agent 集群、15 个本地视频模型与多类图像/音乐/语音生成、LoRA 训练，并内置 MCP 服务器与 31 个 agent 技能供 Claude Code、Cursor 等编码 agent 驱动。按硬件分档标注可用功能：无 GPU 仅聊天/RAG/MCP，16 GB NVIDIA 可跑全部图像与多数视频模型。默认无遥测，出站通道集中在 egress.json 声明。
+面向想在自己硬件上运行 AI 的用户：通过 Ollama、ComfyUI 与自带 GPU 服务，在本地运行语言模型、RAG、屏幕/浏览器 agent、并行编码 agent 群（各自 git worktree），以及视频、图像、音乐、语音生成与 LoRA 训练。内置 MCP 服务器（50+ 工具、31 个 agent skills）供 Claude Code、Cursor 等 agent 调用；提供 Android 手机端远程提交任务。按 GPU 档位（8/16/24 GB、AMD ROCm、无 GPU）分级可用功能，出站连接集中在 egress.json 声明，无遥测。安装走 install.sh 或 Docker/PyPI CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地 RAG：关键词+向量融合检索、交叉编码器重排、引用到页码
-- 内置 MCP 服务器（50+ 工具）与 31 个 agent skills，可被外部编码 agent 调用
-- 15 个本地视频模型（Wan 2.2、LTX、HunyuanVideo、CogVideoX 等）与多款图像模型
-- GPU 编排器按任务分配 VRAM，支持 NVIDIA 与 AMD ROCm
+- 本地 RAG：pgvector 混合检索、cross-encoder 重排、页级引用
+- MCP 双向：服务器接外部编码 agent，客户端调用其他服务器工具
+- 15 个本地视频模型、8 个图像模型、LoRA 训练与 GPU 编排
+- 屏幕 agent 使用带视觉模型的独立 Ubuntu 桌面与真实浏览器
 
 ## 适用场景
 
-- 在本地 GPU 上与自己的文档问答并要求可溯源引用
-- 让 Claude Code/Cursor 以自然语言调用本机图像、视频、音乐生成流程
-- 用几张参考照片训练角色 LoRA 并跨图像/视频保持一致性
-- 让屏幕 agent 在独立桌面与浏览器中执行任务
+- 在自己电脑上与本地文档问答并保留出处引用
+- 让编码 agent 用自然语言生成音乐视频或训练 LoRA
+- 用一台 16 GB 显卡跑完整套本地图像/视频/语音生成
+- 手机远程向家里 GPU 提交生成任务并监控进度
 
 ## 场景标签
 
-`RAG` `图像生成` `视频生成` `微调` · 领域:内容生成
+`多智能体` `GUI 自动化` `编码 Agent` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **The self-hosted AI studio.** Chat with your own files, hand tasks to agents that use a real desktop and browser, r
-> L26: - **It runs on your machine.** Language models, retrieval, agents and every generator run on your own hardware, thr
-> L74: - **Chat with your own files.** Local RAG on pgvector: keyword and vector search fused per query, cross-encoder rer
+> L27: - **It runs on your machine.** Language models, retrieval, agents and every generator run on your own hardware, thr
+> L46: Guaardvark serves more than 50 tools over MCP and ships 31 agent skills, so the agent you already code with can ask
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b0d5d2a3d9b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7eeb79d1d6eb` · [字段定义](../../DATASET.md)*

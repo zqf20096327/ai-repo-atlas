@@ -2,15 +2,15 @@
 
 ⭐ 91 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
-**自托管的常驻 Claude Code Agent 插件，多渠道接入**
+**自托管的常驻 Claude Code 插件 agent，可定制**
 
-以 Claude Code 插件形式运行的常驻 agent，部署在用户自己的机器上并使用其 Claude 订阅或 API key。通过 heartbeat、routines、watches 提供主动式定时工作，可接入 Discord、Telegram、iMessage 等 chat 渠道分配和接收任务，内置 managed browser、会话持久化与外部 watchdog 恢复。可自定义 prompt、skills、hooks、MCP servers 等，并通过插件导入机制复用 OpenClaw/Hermes 的技能包。
+以 Claude Code 插件形式安装的常驻 agent，运行在用户自己的机器和 Claude 订阅（或 API key）上。通过心跳、例程、watch 与 watchdog 实现主动工作与会话恢复；可接入 Discord、Telegram、iMessage 等聊天渠道并支持多用户与审批策略；自带 agent-browser 浏览器，支持保存可重放的查询流。通过 skills、hooks、MCP servers、routines、mods 等扩展点构建自己的 agent。运行依赖 tmux（本机）或 Docker Compose v2.17+（容器）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 常驻 agent：heartbeat 检查职责、routines 定时执行、watches 监控变更
-- 多渠道接入：Discord、Telegram、iMessage 及 OpenClaw 支持的平台（经 hermitd-relay）
-- 自带 managed browser，重复查询可保存为可重放的 flows
-- 复用 OpenClaw/Hermes 的 skills 与工具插件，经 MCP 服务接入
+- 以 Claude Code 插件安装，复用同一会话、原生插件、Artifacts 与 evals
+- 多用户、多渠道接入（Discord/Telegram/iMessage/OpenClaw 中继），按渠道配置权限与审批策略
+- 心跳/例程/watch 主动工作，Monitor 与 prechecks 在模型外运行以节省 token
+- 自带浏览器（agent-browser），重复查询可保存为一键重放流程
 
 ## 适用场景
 
-- 在团队 chat 渠道中给 agent 分派任务并接收结果
-- 定时巡检 CI 报错、供应商门户发票等重复性工作
-- 让 agent 操作本地数据库、SSH、局域网设备等资源
+- 让团队在现有聊天渠道中向常驻 agent 分派任务并接收结果
+- 定时例程与页面监控（如跟踪 CI 失败、PR 阻塞状态）
+- 用自己仓库的工具与权限构建定制 agent 并跑 Claude Code evals
+- 在 Docker 中安全运行无人值守 agent，凭据留在容器外
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L8: # Always-on Claude Code agent, local, fully customizable.
-> L10: Run it on your own machine and your **Claude subscription**, for **you** or **your team**.
-> L14: **Multi-user, channel-agnostic.** Connect **Discord, Telegram, iMessage, any compatible Claude Code channel**, or a
+> L4:  Claude Code Plugin
+> L10: # Always-on Claude Code agent, local, fully customizable.
+> L14: Make it yours: change its prompt and container, add skills, routines, hooks, MCP servers and mods, and build your o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f8050cac9e2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d5366bb0dc02` · [字段定义](../../DATASET.md)*

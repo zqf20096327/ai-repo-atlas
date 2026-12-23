@@ -2,9 +2,9 @@
 
 ⭐ 211 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
 
-**面向多种 AI 智能体的外挂式长期记忆边车系统**
+**给 AI Agent 外挂持久记忆的 sidecar：归档会话并分层召回**
 
-以 sidecar 形式运行在 AI 智能体旁、不修改智能体核心的外部记忆系统：读取 AGENT_HOME 下的 state.db 与会话文件，把会话归档到 gbrain 与检索索引，重建治理索引，并为下一轮交互生成分层召回上下文；召回层覆盖热/温/冷数据与精选知识笔记，可融合 FTS5、Hindsight、gbrain 与可选语义嵌入检索。面向运行自有 Hindsight + gbrain + PostgreSQL 环境的技术用户，通过 install.sh 安装 28 个运行与可观测性脚本，附带告警、指标面板与 Prometheus/Grafana 模板。
+以 sidecar 形式部署在 AI Agent 旁的外部记忆系统，不修改 Agent 本体：读取 AGENT_HOME 下的 state.db 与会话文件，归档到 gbrain 与会话搜索索引，按热/温/冷/精选知识四层生成召回上下文注入后续轮次，并通过健康检查、验收检查、OpenMetrics 指标与 Grafana 面板使归档/召回/压缩的失效可见。安装脚本部署 43 个 Python 脚本，支持交互/非交互与中英双语输出。运行依赖 Python 3.9+、PostgreSQL 16+（pgvector）以及独立运行的 Hindsight 与 gbrain 服务。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 跨智能体通用（Hermes/Claude Code/Codex/Cursor），仅依赖 AGENT_HOME 数据边界
-- hot/warm/curated 多层召回与语义嵌入可选支持
-- 健康检查、告警队列、OpenMetrics 与 Grafana 面板等可观测性组件
-- 安装器提供三档依赖模式与中英双语输出
+- agent-agnostic 安装流程，通过 AGENT_HOME 数据边界兼容多种 Agent
+- hot/warm/cold/curated 知识四层召回，精选 markdown 笔记参与检索
+- 无嵌入模型时可经 FTS5 会话搜索、Hindsight、gbrain 关键词检索
+- 43 个脚本含告警队列、webhook 转发（Slack/飞书/钉钉/Telegram）与 SLO 汇总
 
 ## 适用场景
 
-- 让长期运行的 AI 智能体在多会话、多项目间保留可召回记忆
-- 把项目 playbook 与 wiki 笔记纳入智能体检索上下文
-- 对记忆归档与召回运行做健康监控和告警
+- 让长期运行的 Agent 跨会话保留项目上下文
+- 监控归档、召回、压缩等记忆任务是否静默失效
+- 把项目 playbook/wiki 纳入 Agent 可召回的知识层
+- 为多 Agent 环境搭建统一的外挂记忆与可观测设施
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: Memory Sidecar is an external memory system that runs next to an AI agent without patching the agent itself. It rea
-> L35: Memory Sidecar was built to make memory an installable, observable sidecar rather than a hidden agent-core modifica
+> L24: - agent-agnostic install flow driven by `AGENT_HOME`
+> L76: - Hindsight running and reachable (`HINDSIGHT_URL`, default `http://localhost:8890`)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c57d0202cff9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2bc30d567781` · [字段定义](../../DATASET.md)*

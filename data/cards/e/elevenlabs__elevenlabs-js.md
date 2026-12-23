@@ -2,9 +2,9 @@
 
 ⭐ 456 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
 
-**Node 开发者接入 ElevenLabs 语音 API 的官方 SDK**
+**面向 Node.js 开发者的 ElevenLabs 官方 SDK：语音合成与语音 Agent 接入**
 
-ElevenLabs 官方 Node.js SDK：封装文本转语音、语音转文本（Scribe v2）、音乐生成（Eleven Music）等模型调用，提供实时音频流式输出、语音列表查询；支持 Speech Engine 搭建语音对话代理（可对接自定义 LLM，示例使用 OpenAI）；提供 Workflow/Tool/Agent 的链式代码化定义、校验与 git 存储（兼容 ElevenLabs CLI 项目格式），以及 OIDC 工作负载身份联邦认证。播放音频需本机安装 MPV 与 ffmpeg。另有 @elevenlabs/client 与 @elevenlabs/react 分别面向浏览器与 React。
+ElevenLabs API 的官方 Node.js 库，提供 TTS 模型调用（Eleven v4、Multilingual v2、Flash v2.5）、流式音频输出、实时语音转文字（含断线恢复的会话续传）等功能；另含 Speech Engine WebSocket 服务器（可挂载到 Express/Next.js 或独立运行）、以链式代码定义 Agent 工作流/工具/Agent 并推送至 API 的能力。安装通过 npm/yarn，播放音频需 MPV 与 ffmpeg。依赖 ElevenLabs 服务与 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ ElevenLabs 官方 Node.js SDK：封装文本转语音、语音转文本（Scribe
 
 ## 能力要点
 
-- 封装 TTS、语音转文本、音乐生成等 ElevenLabs 模型调用与实时流式输出
-- Speech Engine：WebSocket 语音代理服务器，可接自定义 LLM（示例用 OpenAI）
-- Workflow/Tool/Agent 链式代码化定义，含 build() 校验与 CLI 项目格式互通
-- 支持 OIDC 工作负载身份联邦，替代静态 API key
+- 支持 TTS、流式音频与实时语音转文字（含会话断线恢复）
+- Speech Engine：WebSocket 服务器接入自定义 LLM 提供语音 Agent
+- 以链式代码定义 Agent 工作流、工具与 Agent 并推送到 API
+- 支持 90+ 语言的语音合成模型调用
 
 ## 适用场景
 
-- 在 Node 应用中调用 ElevenLabs 生成语音与实时音频流
-- 用 Speech Engine 为已有聊天代理添加语音能力
-- 以代码方式定义并版本化管理对话代理与工具配置
+- 在 Node.js 应用中集成 ElevenLabs 文字转语音
+- 为聊天 Agent 添加语音交互能力
+- 构建实时语音转文字会话并处理断线重连
+- 以代码方式管理对话 Agent 的工作流与工具配置
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音 Agent` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: The official Node SDK for ElevenLabs. ElevenLabs brings the most compelling, rich and lifelike voices to creators a
-> L93: Speech Engine lets you build voice-powered AI agents with a custom LLM or add voice to your existing chat agent. Th
+> L129: Speech Engine lets you build voice-powered AI agents with a custom LLM or add voice to your existing chat agent. T
+> L21: npm install @elevenlabs/elevenlabs-js
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `4aca53bf6c43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `859c8804ccd1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # symisc/pixlab
 
-⭐ 127 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/symisc/pixlab) · [官网](https://pixlab.io)
+⭐ 127 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/symisc/pixlab) · [官网](https://pixlab.io) · 组织维护
 
-**PixLab 视觉 API 的教程与示例代码集合仓库**
+**给开发者用的 PixLab/FACEIO API 教程与代码示例目录**
 
-该仓库汇集 PixLab 与 FACEIO 产品的公告、指南与教程列表，内容覆盖人脸识别认证、ID 证件扫描（DOCSCAN）、图像标注（Annotate）、NSFW 过滤、OCR 等主题；仓库本身指向 pixlab.io/examples 的多语言示例代码集（Java/JavaScript/PHP/Python 等），供读者复制运行以熟悉 PixLab REST API 的用法。仓库不包含可安装的产品本体，仅提供资源链接与教程目录。
+PixLab 官方资源索引仓库：以新闻公告与教程列表形式汇总 PixLab 系列 API（人脸识别认证、证件扫描 DOCSCAN、NSFW 过滤、背景移除、OCR 等）及 FACEIO 面部认证框架的用法；下半部分链接到官方示例集（pixlab.io/examples），示例以多种编程语言提供，读者可直接复制运行以了解 API 调用方式。仓库本身不包含可安装的软件或库，仅提供文档与代码样例入口。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 汇总 PixLab 与 FACEIO 的公告、教程与集成指南列表
-- 提供多语言示例代码集（Java/JavaScript/PHP/Python 等）
-- 覆盖人脸认证、ID 扫描、图像标注、OCR、NSFW 过滤等 API 主题
+- 汇总 PixLab 与 FACEIO 的教程、公告与指南列表
+- 链接官方多语言代码示例集（pixlab.io/examples）
+- 覆盖人脸认证、ID 扫描、图像处理等 API 用法教程
 
 ## 适用场景
 
-- 查阅如何在 React/Vue/Next.js 中接入人脸认证 API
-- 按教程学习 ID 证件扫描与 KYC 集成流程
-- 获取 PixLab API 各端点的示例代码
+- 查找 PixLab API 各端点的入门教程与示例代码
+- 学习在 React/Vue/Next.js 等前端集成面部认证
+- 了解证件扫描与 eKYC API 的接入方式
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `人脸识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # PixLab & FACEIO Guides, Announcements & Tutorials
-> L146: # PixLab Resources & Code Samples
-> L149: The Sample Set are practical usage, working code available in various programming languages intended to familiariz
+> L148: # PixLab Resources & Code Samples
+> L151: The Sample Set are practical usage, working code available in various programming languages intended to familiariz
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d51ceafab9fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `863d192d1bae` · [字段定义](../../DATASET.md)*

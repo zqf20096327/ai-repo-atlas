@@ -2,9 +2,9 @@
 
 ⭐ 457 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
 
-**为 AI 编码 CLI 提供技能路由、意图校验与安全门控的工具集**
+**为 Claude Code 等 AI 编码 CLI 提供技能路由、流程管控与安全门禁的工具包**
 
-面向 AI 编码 CLI 用户的技能与流程工具集：`/do` 路由器读取 43 个技能与 26 条管线的实时清单，按任务规模选择直答、主线程或派发 worker 执行；`/d` 通过 TypeSafe 的 Jev 对请求意图做独立对齐校验并签发回执；`/prompt` 将模糊请求编译为 5 行任务契约。安装脚本向多个 CLI 运行时目录写入技能、钩子与脚本，并启用阻止性安全门控（如禁止直接提交 main、CI 未通过禁止合并）。需 Python 3.10+、git、bash；Jev 插件需 TYPESAFE_API_KEY。
+一套安装到多个 AI 编码 CLI（Claude Code、Antigravity、Codex、Factory、Reasonix、Hermes、Cline）的技能/管线/hook 工具包，包含 37 个技能、18 条管线、48 个 hook、185 个脚本。`/do` 命令将自然语言请求分类并路由到对应技能与执行模式；`/d` 借助 TypeSafe Jev 做意图对齐校验；`/prompt` 把模糊请求编译为任务契约。安装脚本向 `~/.claude/` 等运行时目录写入文件并注册阻止性安全 hook（如禁止直接提交 main、CI 未通过禁止合并）。需 Python 3.10+、git、bash。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- `/do` 路由器按任务规模选择执行模式并加载匹配技能与验证门
-- `/d` 用 Jev 做独立意图对齐校验，回执存入 learning.db
-- 阻止性安全钩子：main 分支禁提交、PR 合并前须 CI 通过
-- 支持 Claude Code、Antigravity、Codex、Factory、Reasonix、Hermes、Cline 七个 CLI 运行时
+- `/do` 路由器读取技能清单并按任务规模分派执行模式
+- 48 个 hook 中的阻止性安全门禁（commit/push/merge 拦截）
+- 支持 7 个 AI 编码 CLI，按 Tier 1/Tier 2 划分支持级别
+- `/d` 用 TypeSafe Jev 独立校验意图并存储对齐回执
 
 ## 适用场景
 
-- 让 AI 编码 CLI 按技能清单与多阶段管线执行调试、审查、部署任务
-- 防止模型偏离原始请求或跳过验证步骤
-- 在团队仓库中强制提交/PR/合并的安全规则
+- 让 AI 编码 CLI 按既定流程完成调试、测试、PR 审查等任务
+- 阻止 AI 助手直接提交 main 或在 CI 未通过时合并 PR
+- 约束 AI 对请求范围的偏离（避免扩大或缩小改动范围）
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `代码审查` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: AI coding CLIs fail in three predictable ways when left on autopilot: they ignore passive skill catalogs, cut verifi
-> L9: 43 skills, 26 pipelines, 48 hooks, 189 scripts. Works across Claude Code (`/do`), Antigravity CLI (`/do`), Codex (`$
-> L30: You do not need to memorize skill names or slash commands. `/do` reads the live catalog, loads the matching skills 
+> L9: 37 skills, 18 pipelines, 48 hooks, 185 scripts. Works across Claude Code (`/do`), Antigravity CLI (`/do`), Codex (`$
+> L177: `AGENTS.md` is the single canonical rule file, and Claude Code, Antigravity CLI, and Codex all read it natively. T
+> L179: |Tier|CLI|Entry point|Support level|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a10d1b54790f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4f5ab06098b7` · [字段定义](../../DATASET.md)*

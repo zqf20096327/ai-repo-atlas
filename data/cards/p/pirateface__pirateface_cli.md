@@ -1,10 +1,10 @@
 # pirateface/pirateface_cli
 
-⭐ 214 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 个人维护
+⭐ 214 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
-**用 BitTorrent P2P 分享/下载 Hugging Face 模型的 CLI**
+**用 BitTorrent P2P 从 swarm 下载 Hugging Face 模型的 CLI**
 
-基于 libtorrent 的 Python CLI，通过 Pirate Face 的 magnet 索引以 BitTorrent 下载 Hugging Face 模型到 HF 缓存目录，提供下载钩子使 transformers/diffusers/hf download 走 P2P 群 Swarm；文件先按 HF 的 SHA-256 校验，HF 不可用时按 torrent piece hash 校验，模型不在索引中则回退 HF 常规下载。功能含构建种子、smart-seed 预算管理、离线 magnet 索引镜像、通过 BEP 44 在 DHT 上发布模型指针以保持模型可寻址。需 Python 3.12/3.13，经 uv 安装。
+pirateface_cli 是一个 Python CLI 工具，通过 BitTorrent 从 Pirate Face 种子网络下载 Hugging Face 模型。安装后可挂接 transformers、diffusers 与 hf download，使 HF 下载从 swarm 拉取；文件经 HF SHA-256 校验，模型不在 swarm 或 peer 停滞时回退到 HF 官方源。提供下载、做种（smart-seed）、后台构建任务（pf work）、JSON 事件监控、断点续传、离线磁力索引，以及基于 BEP 44 的 DHT 指针发布（pf keep），使模型在离开 HF 后仍可被发现。需 Python 3.12/3.13，使用 uv 安装。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- HF 钩子：transformers/diffusers/hf download 自动改走 P2P Swarm
-- SHA-256 与 piece hash 双重校验，Swarm 失败自动回退 HF
-- pf keep 通过 BitTorrent DHT（BEP 44）发布模型 magnet 指针
-- pf work 流式建种支持断点续传与并行哈希（1–256 线程）
+- 挂接 transformers/diffusers/hf download，使 HF 下载走 P2P swarm
+- HF SHA-256 校验与回退机制，模型缺失时从 Hugging Face 正常下载
+- pf work/seed 支持队列构建、断点续传、预算控制与 JSON 状态监控
+- pf keep 通过 DHT（BEP 44）发布模型指针，模型下架后仍可解析
 
 ## 适用场景
 
-- 大模型权重通过 P2P 加速下载到本地 HF 缓存
-- 为 HF 上的模型长期做种以保持其可获取
-- HF 仓库被删除/无法访问时从离线索引恢复模型
+- 在 P2P 网络中下载 Hugging Face 模型并保留 HF 缓存格式
+- 为模型 swarm 做种，设置磁盘预算与做种目录
+- 在 Pirate Face 站点不可达时用本地镜像索引继续下载
+- 为可能从 HF 消失的模型在 DHT 上保留可发现性
 
 ## 场景标签
 
- · 领域:AI 基础设施/模型分发
+ · 领域:机器学习基础设施/模型分发
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
-> L37: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
+> L29: For the Hugging Face hook (transformers, diffusers, `hf download` pulling from the swarm), install into the environ
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `db3fb9802f05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af5c387e76f5` · [字段定义](../../DATASET.md)*

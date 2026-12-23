@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
-**给 LLM 做混合精度量化的工具链，产出可在 vLLM 上部署的模型**
+**面向 LLM 的混合精度量化工具：在未分叉 vLLM 上原生服务压缩权重**
 
-PrismaQuant 是一个 LLM 量化工具，用 PACT v2 速率-失真分配方法替代逐层手工精度启发式：对每个 Linear 层与 MoE 栈在 NVFP4、FP8、BF16 三种格式间求解精确的多约束前沿（线字节、常驻显存、核混合开销），求解器为 Rust 实现的 pact-solve-rs，发布前用 held-out 全词表 vLLM KL 门禁。产物通过 compressed-tensors 或 Tessera 容器在未分叉 vLLM 上服务；覆盖 Qwen、GLM、DeepSeek、MiniMax 等多个模型 profile，另在 Hugging Face 发布约 40 万下载量的量化产物。
+PrismaQuant 提供 LLM 混合精度量化流程，以 PACT v2 速率-失真分配在 FP4、FP8 与 BF16 之间为每个 Linear 与 MoE 栈选择格式与码率，替代人工逐层精度启发式。输出 compressed-tensors 容器在未分叉 vLLM 上原生服务，另提供 PQX/UTQ trellis 通道（尚未接入 main 导出注册表）与 Tessera 前代通道。求解由 Rust 引擎 pact-solve-rs 完成，发布前以 held-out 完整词表 vLLM KL 验证。提供 Rust 求解/I/O 引擎与 Bazel/BuildBuddy CI；GGUF 容器已弃用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PrismaQuant 是一个 LLM 量化工具，用 PACT v2 速率-失真分配方法�
 
 ## 能力要点
 
-- PACT v2 五阶段 fail-closed 流水线：敏感性探测、物理定价、精确求解、真实 KL 筛选、shipcard 封存
-- 14 个 Rust crates 实现搜索/定价/I/O 热路径，pact-solve-rs 禁用 unsafe
-- 支持 compressed-tensors（NVFP4/FP8/BF16）与 Tessera trellis 两种服务容器
-- 首类支持 Qwen/LFM/GLM/Tencent Hy3/DeepSeek/Gemma/MiniMax 等模型的 profile 注册
+- PACT v2 五阶段 fail-closed 流程做全局精度分配（格式/码率/激活契约）
+- 输出 compressed-tensors 容器在未分叉 vLLM 上原生运行 NVFP4/FP8/BF16
+- Rust 求解器 pact-solve-rs 基于精确整数字节数与实时 VRAM 普查求解
+- 25 个已发布模型覆盖 Qwen/LFM/GLM/DeepSeek 等架构 profile
 
 ## 适用场景
 
-- 把大模型量化到 4–6 bpp 并在 vLLM 上部署服务
-- 在显存受限设备上按 wire/VRAM/延迟约束求解精度分配
-- 为新增模型架构注册量化 profile 并做导出前 KL 门禁
+- 将大模型量化为 FP8/NVFP4/BF16 混合精度并在 vLLM 上直接服务
+- 在显存受限环境下为 MoE 模型做逐栈精度预算分配
+- 为支持的模型架构生成可在未分叉 vLLM 加载的量化工件
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ PrismaQuant 是一个 LLM 量化工具，用 PACT v2 速率-失真分配方法�
 
 ## 证据(README 行号)
 
-> L3: **Mixed-precision LLM quantization with PACT v2 rate-distortion allocation across NVFP4, FP8, and BF16 — shipping ar
-> L41: Mixed-precision quantization has two orthogonal parts: **local rounding** (given a fixed format, how to encode one 
+> L3: **Mixed-precision LLM quantization (PQ) with PACT v2 rate-distortion allocation — serving `compressed-tensors` nativ
+> L60: Mixed-precision quantization has two orthogonal parts: **local rounding** (given a fixed format, how to encode one 
+> L79: |**`compressed-tensors`**|Production (`main`)|Stock unforked vLLM (`--quantization compressed-tensors`)|Native `NVF
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bbd2af108b00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c822a069386c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 153 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/llopresto87/Cypress) · 个人维护
 
-**给 AI 编码工具注入多角色专家方法与知识图谱的种子安装器**
+**给 AI 编码工具植入角色分工与项目记忆的 Markdown 种子文件**
 
-CYPRESS 是一个安装器：向开发者现有仓库复制指令文件、Markdown 方法文档和约二十个仅依赖标准库的 Python 脚本（需 Python 3.14+）。它不是被导入的库、服务或模型。安装后，用户在 Claude Code、opencode、Prime Agent、Codex CLI 等工具会话中粘贴一条入口提示，首个会话读取仓库构建知识图谱；此后每次会话按路由脚本只加载所需笔记、按 T0-T3 分级定流程、先写规范再写代码、把需干净上下文的步骤交给独立 agent。工具侧仅对部分环节做强制检查。
+一组复制进任意代码仓库的 Markdown 文件加约二十个仅用标准库的 Python 脚本，供 Claude Code、OpenCode、Codex、Prime Agent 等 AI 编码工具使用。首次会话读取代码并生成互相链接的项目笔记，后续会话按任务检索所需笔记。按任务规模分 T0–T3 四档流程：小改动直接编辑加检查，新功能走规格、计划、编码、独立评审的多 agent 分工（architect/implementer/tester/reviewer/security）。无服务注册、无库依赖；可选项含 Java/.NET/Node.js/Python 参考笔记与法律笔记。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ CYPRESS 是一个安装器：向开发者现有仓库复制指令文件、Markdo
 
 ## 能力要点
 
-- 向任意仓库以纯文件方式安装，作用于已使用的 AI 编码工具
-- 路由脚本按任务关键词选择知识图谱笔记，控制上下文消耗
-- T0-T3 任务风险分级，T3 全流程交由干净上下文 specialist agent
-- growth-audit.py 审计首个会话是否实际完成图谱构建
+- 按关键词匹配任务并打印应读笔记的 Router 脚本
+- T0–T3 分级流程与多角色 agent 分工（含独立评审）
+- Hooks 可阻止部分高风险动作并按请求推荐笔记
+- Workspace 桌面应用（Linux/macOS/Windows，含已构建副本）
 
 ## 适用场景
 
-- 让多个 AI 编码会话复用同一套项目笔记与工作顺序
-- 控制每次会话的上下文读取量，避免反复重读代码
-- 按任务风险决定流程严格程度，小改动不跑完整流程
+- 让 AI 编码工具跨会话记住项目决策与结构
+- 为较大功能强制规格、计划与独立评审流程
+- 给每个变更配备能暴露错误的检查或测试
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `知识库管理` `知识图谱` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: CYPRESS is an installer for the AI coding tool you already use. It copies three kinds of file into the repository: 
-> L63: It is for developers who work in a code repository through a coding harness. Claude Code, opencode (OpenCode 2), Pr
-> L67: It is not for someone who does not use an AI coding tool, because nothing in the install acts until a session in th
+> L18: CYPRESS is a set of files you add to your repository to change that. It works with the tool you already use: Claude
+> L22: It also fits the process to the task. Changing a setting takes one edit and one check. A new feature gets a written
+> L24: There is no service to sign up for and no library to import. CYPRESS is Markdown, plus about twenty Python scripts 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `70cd319fe27a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `15151506ef3e` · [字段定义](../../DATASET.md)*

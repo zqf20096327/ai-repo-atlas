@@ -2,15 +2,15 @@
 
 ⭐ 107 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的 MiniApp 社区插件目录**
+**MiniMax Code 桌面应用的官方 MiniApp 插件社区目录**
 
-MiniMax Code 桌面应用的官方社区仓库：开发者通过 Pull Request 贡献打包为 MiniMax Plugin 的交互式小程序，按 plugins/<github用户>/<插件id>/ 目录组织，包含源码与使用说明，可下载后手动安装进 MiniMax Code。仓库提出 Agent OS 与 Human-in-the-Loop 理念，说明宿主、渲染层、Node 应用层、能力/数据访问层四层架构，并提供约 29 个插件条目（直播控制、Token 用量看板、视频编辑、CAD 查看器等），部分标注为官方插件或要求 MiniMax Code 3.1.2+。
+为 MiniMax Code 桌面应用收集社区贡献的 MiniApp 插件包：每个插件以 MiniMax Plugin 形式打包，按 `plugins/<github-username>/<plugin-id>/` 组织，附带源码与使用说明，可下载后手动安装进 MiniMax Code。README 给出 Agent OS 理念（Human-in-the-Loop、专业 IDE 框架）与四层架构说明（Electron 宿主、Chromium 展示层、Node.js 应用层、能力与数据接入），并列出约 28 个插件条目，部分为官方插件且要求 MiniMax Code 3.1.2+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ MiniMax Code 桌面应用的官方社区仓库：开发者通过 Pull Request �
 
 ## 能力要点
 
-- 社区贡献的 MiniApp 插件目录，按作者目录结构组织并附源码
-- 四层架构：Electron 宿主、Chromium 渲染、Node.js 应用层、Connector/MCP 能力接入
-- 包含多个标注 Official plugin 的插件与多语言界面插件
-- 插件通过宿主 MCP 客户端与 Agent 通信，凭证由宿主管理
+- 社区贡献的插件包按作者目录组织，含源码与使用说明
+- 四层架构：宿主管理、Chromium 展示层、Node.js 应用层、能力与数据接入
+- 插件通过宿主 MCP 客户端与 Agent 通信，凭据保留在宿主侧
+- 部分插件标注为官方插件并要求 MiniMax Code 3.1.2+
 
 ## 适用场景
 
-- 为 MiniMax Code 桌面应用查找并安装社区插件
-- 以现有插件源码为起点开发自己的 MiniApp
-- 用插件扩展直播、视频剪辑、项目管理等专业工作台
+- 为 MiniMax Code 桌面应用查找并安装现成插件
+- 下载插件源码作为自己开发 MiniApp 的起点
+- 通过 pull request 向社区提交自制插件
 
 ## 场景标签
 
@@ -37,7 +37,8 @@ MiniMax Code 桌面应用的官方社区仓库：开发者通过 Pull Request �
 
 ## 证据(README 行号)
 
-> L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
+> L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
+> L13: Packages are organized by author under `plugins/<github-username>/<plugin-id>/`. You can download an app, install i
 > L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `450274526efd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `548dd0972d5a` · [字段定义](../../DATASET.md)*

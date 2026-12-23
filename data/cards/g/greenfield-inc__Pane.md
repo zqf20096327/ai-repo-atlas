@@ -2,9 +2,9 @@
 
 ⭐ 752 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/greenfield-inc/Pane) · [官网](https://runpane.com/) · 组织维护
 
-**跨平台 AI coding agent 管理器：并行运行多 agent**
+**面向开发者的终端优先多编码 agent 并行管理器**
 
-开源桌面应用，用于在同一界面运行多个命令行编码 agent。核心机制：Session 中的 lead agent 规划任务并启动其他 agent，每个功能对应独立 Pane（独立分支/worktree，自动创建与清理）；支持本地或自托管 Remote Pane，从桌面、手机浏览器、Apple Watch 或智能眼镜接收审批请求。通过 runpane 命令与 MCP 服务器供 agent 调用，含 API 密钥掩码卡管理、机器健康监控。macOS/Windows/Linux 提供安装包，AGPL-3.0 许可。
+开源桌面应用，用于并行运行多个命令行编码 agent：以 Session（主导 agent 对话）与 Pane（单功能工作区，含独立分支）组织任务，底层自动管理 git worktree。支持 macOS/Windows/Linux 桌面端与 iPhone/Android 移动端，可通过自托管 Remote Pane 从手机或浏览器管理 agent；提供密钥遮蔽卡（兼容 1Password）、审批通知、MCP 服务器与 `runpane` CLI。采用 AGPL-3.0 许可，桌面端免费且无需账号。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持运行任意命令行 agent（Claude Code、Codex、Cursor、OpenCode 等）
-- 每功能独立 worktree/分支，git worktree 操作自动化
-- 自托管 Remote Pane，可从手机、浏览器或智能眼镜审批
-- runpane CLI 与 MCP 服务器供 agent 发现与调用
+- Lead agent 编排多个 agent，每个功能独立分支与 worktree，创建与清理自动完成
+- 多机协作：加密中继、Tailscale 或 SSH 连接多台计算机于同一侧栏
+- 移动端与智能眼镜审批：iPhone/Android 应用、Apple Watch 与 Even G2 眼镜
+- 提供 MCP 工具与 `runpane` 命令行，agent 可自动创建 Pane 与发起审批
 
 ## 适用场景
 
-- 在同一界面并行运行我已付费使用的多个编码 agent
-- 夜间让 agent 持续工作，手机接收审批通知
-- 为每个功能自动创建隔离分支并统一 review 提交
+- 并行运行多个编码 agent 分别开发不同功能分支
+- 离开电脑后从手机或浏览器继续处理 agent 的审批请求
+- 把 API 密钥交给 agent 执行命令而不暴露在聊天中
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  The open-source AI agent manager. Run any coding agent, on any OS, from desktop or phone.
 > L26: Pane is a free, open-source app for running coding agents. Tell one agent what you want built. It starts the others
-> L69: Agents can start other agents, open Panes, use browser tabs, ask you a question, and commit and push, through the `
+> L113: |**Agent-Operable CLI**|Pane ships with `runpane agent-context`, `runpane repos add`, and `runpane panes create`, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b4fe431b09e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `c1651fb52625` · [字段定义](../../DATASET.md)*

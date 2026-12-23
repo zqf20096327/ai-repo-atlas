@@ -2,9 +2,9 @@
 
 ⭐ 151 · Kotlin · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**把 Codex CLI 与跨应用自动化代理带到手机上的 Android/iOS/鸿蒙客户端**
+**无需 ChatGPT 登录的 Android 实时语音操控与虚拟屏 GUI 代理 App**
 
-独立开发的移动端 AI 代理应用：Android 端内置 Skydive 类虚拟屏引擎（1–4 个隔离后台虚拟屏），可执行语音驱动的多步跨应用自动化任务，同时提供 Dot 云电脑伴侣、设备内自编译源码（可自行补丁并重编 APK）与内置免费试用额度；支持 BYOK 接入 DeepSeek、Claude、Gemini、Qwen、OpenAI API、本地模型及官方 ChatGPT 登录。iOS 与鸿蒙版暂不支持虚拟屏任务，仅提供低延迟多协议编码/推理。Android 提供 APK 安装包，iOS 通过侧载 .ipa 安装，鸿蒙 NEXT 需 DevEco Studio 构建。
+一款 Android（ARM64 APK）为主的应用，通过任意模型 API 实现实时语音指令驱动的跨应用自动化：在 1–4 个隔离的后台虚拟屏中运行多步任务，主屏不受干扰；支持敏感操作保护、即时停止。内置免费试用额度（BYOK 可换 DeepSeek/Claude/Gemini/Qwen/OpenAI/本地模型），APK 内自带可自编译源码与设备端自构建脚本，另有 Dot 云电脑伴侣。iOS（.ipa）与 HarmonyOS 版本暂不支持虚拟屏任务，仅提供多协议编码/推理功能。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Android 端 1–4 个隔离后台虚拟屏执行跨应用自动化任务，无需 root
-- APK 内置完整可编译源码与设备内自构建脚本，可在手机上补丁并重编译自身
-- BYOK 支持多模型接入，附带内置免费试用额度（宣称 ~709ms TTFT，最高 268.6 tok/s）
-- 跨平台分发：Android APK、iOS .ipa（AltStore/SideStore 等侧载）、鸿蒙 ArkTS 源码
+- 后台隔离虚拟屏（1–4 个）运行跨应用任务，主屏不受影响
+- BYOK 多模型接入：DeepSeek/Claude/Gemini/Qwen/OpenAI/本地模型，含内置免费试用额度
+- APK 内置可编译源码与设备端自构建脚本（self-build-on-device.sh）
+- Android/iOS/HarmonyOS 多平台分发，Android 10–17 支持完整虚拟屏引擎
 
 ## 适用场景
 
-- 在手机上用语音让 AI 代理执行跨应用的多步任务
-- 没有 ChatGPT 订阅时用自己的 API key 驱动移动端代理
-- 让设备端代理自行诊断、修改并重新编译应用
-- 在 iOS/鸿蒙设备上使用低延迟多协议编码与推理客户端
+- 用语音指挥手机在后台自动完成多步跨应用操作
+- 无 ChatGPT 订阅账号时用 DeepSeek 等轻量模型驱动实时语音代理
+- 在手机上运行设备端编码代理并自行编译修改应用
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: **Bring Codex to your phone — now across Android, native iOS (SwiftUI · `.ipa`), and native HarmonyOS NEXT (ArkTS).
+> L15: **Built for everyone — Skydive-grade real-time mobile voice & background virtual screens WITHOUT requiring an offic
 > L20: > - **No Account Lock-In, True Real-Time Piloting**: Speak naturally, interrupt or redirect anytime, and run contin
-> L44: |**All-in-One Mobile Agent**|Single-purpose wrapper|Full **on-device Codex CLI**, **Dot cloud-computer companion**,
+> L93: > **Important Platform Scope**: **iOS and HarmonyOS versions do not support virtual-screen tasks yet (`iOS 和鸿蒙版本暂不支
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `fcf7c46ef534` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `520e47dedd23` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 529 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
-**研究者追踪具身 AI（VLN/VLA/SLAM 等）arXiv 论文的每日更新清单**
+**每日自动抓取具身智能相关 arXiv 论文的清单仓库**
 
-按预定义关键词自动抓取 arXiv 上 VLN、VLA、World Model、SLAM、Gaussian Splatting 等主题论文的每日更新仓库：README 按 keyword 分节展示（每节至多 20 篇），全量列表（每关键词至多 80 篇）存于 papers/ 目录，issue 区提供最新 10 篇；每篇附 AI 深度总结（调用 DeepSeek API，产生付费开销），并提供 Web 站点与 Watch 邮件订阅。仓库本身不运行模型，属于论文聚合与知识整理型项目。
+该仓库按预设关键词（VLN、VLA、SLAM、3D、World Model、Gaussian Splatting、非线性优化等）自动抓取 arXiv 最新论文，README 分节展示每关键词最多 20 篇，papers/ 目录提供最多 80 篇的完整列表，issue 区域发布最新 10 篇，并提供每日更新 Web 页面。每篇论文附带 AI 深度总结，其生成调用 DeepSeek API 并产生付费开销，作者接受赞助支持服务器与 API 成本。用户可通过 Watch 订阅每日邮件通知。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 每日自动抓取 arXiv 论文，按 VLN/VLA/SLAM/3D 等关键词分节
-- 每篇论文附 AI 深度总结（调用 DeepSeek API）
-- papers/ 目录存全量列表，issue 区提供最新 10 篇
-- 提供 Web 站点与 GitHub Watch 邮件订阅
+- 按关键词自动每日抓取 arXiv 论文并更新
+- 每篇论文附带 AI 生成的中文深度总结
+- README/issues/papers 目录三层内容组织
+- Watch 订阅可获取每日邮件通知
 
 ## 适用场景
 
-- 每天快速浏览具身 AI 领域最新 arXiv 论文
-- 查看论文的中文 AI 深度总结以辅助筛选阅读
-- 通过邮件订阅跟踪 VLN/VLA/SLAM 主题动态
+- 跟踪具身智能方向（VLN/VLA/SLAM 等）的每日新论文
+- 通过 AI 总结快速了解论文内容
+- 订阅邮件获取每日论文更新
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: _Automatically fetches the latest arXiv papers on **VLN · VLA · SLAM · 3D · Embodied AI**_
 > L29: This project automatically fetches the latest papers from **arXiv** based on predefined keywords.
-> L30: - Each section in the README corresponds to a **search keyword** (up to **20 per keyword**).
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e1a97ff4f800` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2876d030f322` · [字段定义](../../DATASET.md)*

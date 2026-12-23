@@ -2,9 +2,9 @@
 
 ⭐ 92 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/adamczhang/Brilliance) · [官网](https://brilliance.azhang.me) · 组织维护
 
-**AMD RDNA4 GPU 的 Windows 原生本地 LLM 推理服务器**
+**给 Windows+AMD RDNA4 用户的本地 LLM 推理服务器**
 
-Radiance（C++/HIP 推理引擎）的 Windows 11 原生构建，面向 Radeon AI PRO R9700（RDNA4）及 RX 9070/9060XT 等显卡，不依赖 WSL、Linux 或 Docker。以 ZIP 包分发，含 Desktop 桌面应用、API 服务器与命令行，提供基于 .rad 容器的模型配置档，单卡到四卡 32GB 显存的分工配置。服务 OpenAI 风格 Chat Completions/Responses 与 Anthropic 风格 Messages 接口，任何可设 base URL 与模型名的客户端均可接入。支持内置模型下载、KTQ 量化档、分 GGUF 检查点与插件 SDK（ABI 2）。
+Radiance（C++/HIP LLM 推理引擎）的 Windows 11 原生构建，面向 Radeon AI PRO R9700（RDNA4, gfx1201）并扩展支持 RX 9070/9060XT，明确无需 WSL、Linux 或 Docker。以 .rad 容器组织模型，提供 OpenAI 风格 Chat Completions/Responses 与 Anthropic 风格 Messages API，任何可设 base URL 的客户端可接入。包含 Desktop 界面、命令行、Windows 服务安装方式、多卡配置档与插件 SDK，以 win64 ZIP 二进制分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Radiance（C++/HIP 推理引擎）的 Windows 11 原生构建，面向 Radeon AI
 
 ## 能力要点
 
-- 提供 OpenAI 风格与 Anthropic 风格的本地 API 服务，客户端仅需设置 base URL 与模型名
-- 支持单卡至四卡 32GB RDNA4 显卡的 process-per-card 分工配置
-- 读取本地 .rad 容器并自动匹配兼容补丁与内核插件
-- 提供带聊天/Agent 模式切换的 Windows Desktop 应用与固定版本内置下载
+- Windows 原生运行，无需 WSL/Linux/Docker
+- 同时提供 OpenAI 风格与 Anthropic 风格 API 端点
+- 内置 1/2/4 卡（32 GB）多档配置档与 KTQ 插件体系
+- ZIP 内同时含 gfx1201 与 gfx1200 GPU 代码
 
 ## 适用场景
 
-- 在没有 WSL/Docker 的 Windows 11 机器上用 AMD R9700 卡跑本地大模型推理
-- 给支持自定义 base URL 的客户端提供一个本地 OpenAI 兼容接口
-- 在多张 32GB 显卡上部署 DeepSeek 等大参数模型的量化配置档
+- 在 R9700/9070XT 等卡上本地跑 LLM 推理服务
+- 让任意 OpenAI 兼容客户端接入本地模型
+- 多卡部署运行大参数模型配置档
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Radiance（C++/HIP 推理引擎）的 Windows 11 原生构建，面向 Radeon AI
 
 > L8: A native Windows 11 build of Radiance, the C++/HIP LLM
 > L9: inference engine, for AMD Radeon AI PRO R9700 cards (RDNA4, `gfx1201`): no WSL, no Linux, no Docker. It
-> L132: **Brilliance Runtime** is the only runtime on Windows. It powers Desktop, the API server,
+> L10: serves OpenAI-style Chat Completions and Responses and Anthropic-style Messages, so any client that lets you
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `abe876693447` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3f2d7d54205b` · [字段定义](../../DATASET.md)*

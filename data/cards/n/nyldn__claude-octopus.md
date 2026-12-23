@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,603 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,603 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护 · 中文 README
 
-**Claude Code 多模型共识编排插件：交叉审查减少单模型盲区**
+**让多个 AI 模型对同一任务给出意见并在交付前暴露分歧的 Claude Code 插件**
 
-以 Claude Code 插件和 npm CLI（@nyldn/octopus）形式分发的多模型编排工具：将同一任务并行分派给 Claude、Codex、Antigravity 等 3+ 模型家族及 12 个外部 provider 集成，收集带署名的结论并执行 75% 共识门控。提供 49 个命令、64 个技能、31 个角色，覆盖多模型代码评审、多角色议事、Double Diamond 四阶段交付流程，支持 GitHub Actions PR 共识门与预算上限控制。要求 Claude Code v2.1.346+ 与 Node 20+。
+以 Claude Code 插件与 npm CLI 两种形式提供的多模型共识工具：将同一编码、评审、研究任务并行分派给 Claude 及 12 个外部 provider（Codex、Copilot、Qwen、Ollama、OpenRouter 等），汇总带归属的结论并施加 75% 共识门槛，分歧在报告中显式呈现。核心工作流包括多模型对抗式 PR 评审（可接入 GitHub Actions）、多模型人格议事面板（法定人数、否决门、预算上限）与四阶段 Double Diamond 生命周期。默认休眠，仅手动 /octo:* 调用；要求 Claude Code v2.1.346+，Node 20+。
 
 ## 筛选速览
 
@@ -16,29 +16,29 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 并行分派多模型家族并执行 75% 共识门控与署名归因
-- 12 个外部 provider 集成（含本地 Ollama 离线运行）
-- GitHub Actions 多模型 PR 共识门与预算/成本控制
-- 31 角色、49 命令、64 技能及多宿主适配（Cursor/Codex CLI/OpenCode/MCP）
+- 12 个外部 provider 集成加内置 Claude Code 宿主，并行分派后应用 75% 共识门
+- /octo:council 多模型人格面板，支持 quorum 规则、critical-veto 门与预算上限
+- GitHub Actions 多模型 PR 共识门（GitHub Action 可复用）
+- 31 个 persona、49 个命令、64 个技能；octopus doctor/agent-summary 提供诊断与 provider 归属
 
 ## 适用场景
 
-- 合并 PR 前用多个模型交叉审查代码与安全漏洞
-- 重大架构决策前组织多模型多角色议事
-- 在本地用 Ollama 免费参与多模型共识流程
+- 合并前让多模型交叉评审 PR，暴露单模型漏掉的逻辑与安全问题
+- 架构决策前召集多模型家族的议事面板（如是否拆分服务）
+- 以多模型共识门控驱动四阶段任务交付流程
 
 ## 场景标签
 
-`代码审查` `多智能体` · 领域:Agent 开发
+`代码审查` `多智能体` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity 
-> L13: **Claude-native first, Octopus for escalation.** Use Claude-native `/init`, `/review`, and `/security-review` for o
+> L121: Single-model reviews share correlated blind spots. Octopus dispatches independent model families in parallel (for 
 > L138: Claude Octopus coordinates twelve external provider integrations alongside the built-in Claude Code host (with twe
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1794e7d68f25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `546523b5f349` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 792 · Rust · 推送 2026-12-22 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
 
-**AI 编程 agent 的原生桌面工作区：终端、文件、Git 一窗集成**
+**运行 AI 编码 agent 的原生 Rust+GPUI 桌面工作区**
 
-以 Rust + GPUI 构建的原生桌面应用，为 AI 编程 agent 提供宿主窗口：每个 agent 标签通过 RPC 协议与 gentle-shell 通信，不重新实现其逻辑。功能包括平铺面板布局、PTY 终端、Git 图形化操作与提交审查、生成式 UI（图表/表格/表单面板可直接编辑回传 agent）、应用内浏览器与移动/模拟器预览。agent 运行在独立服务端，可跨机器（SSH/Tailscale）并通过手机 Web 应用访问。macOS 未公证需手动放行，Windows 用户级安装。
+以 Rust 与 GPUI 构建的桌面应用，为编码 agent 提供原生窗口宿主：每个 agent 标签页通过 RPC 协议连接 gentle-shell 进程，不重新实现 agent 本体。窗口内集成平铺面板、终端（真实 PTY）、文件树、Git 图形化操作、生成式 UI 面板（图表/表格/表单）与应用内浏览器，agent 运行在 gentle-shell-server 上，关闭应用后仍持续运行，可通过 SSH/Tailscale 从其他设备或手机访问。macOS/Windows/Linux 提供安装包，应用未经公证需手动放行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个 agent 标签以 `gentle-shell --mode rpc` 启动，经 Pi RPC 协议通信，扩展与技能原样运行
-- 平铺面板（dwindle 式分割）、命令面板、可自定义 keymap.json
-- 生成式 UI：图表、表格、看板、HTML 沙箱页，编辑结果回传 agent
-- agent 运行于 gentle-shell-server，关窗后持续运行，支持手机端 Web Push 审批
+- 每个 agent 标签页经 Pi RPC 协议连接 gentle-shell，权限/记忆/review/skills 原样运行
+- 平铺面板布局（类 Hyprland dwindle）、可自定义 keymap.json 的 leader key
+- 生成式 UI：agent 在对话内绘制图表/表格/表单，用户编辑后回传
+- agent 运行于服务端，支持多机器、手机 Web 应用与锁屏审批通知
 
 ## 适用场景
 
-- 在一个原生窗口里同时管理多个项目的 AI 编程 agent
-- 通过图形界面查看 agent 的 Git 改动并逐块审查接受
-- 离开电脑后用手机查看会话状态并批准/拒绝 agent 请求
+- 在一个原生窗口中同时管理终端、文件、Git 与多个编码 agent
+- 需要 agent 生成的图表、表格以可视化面板呈现并可直接编辑
+- 关闭笔记本后让 agent 在服务器上继续运行并从手机查看进度
+- 在 WSL2、Linux VM 或容器中运行 agent 而桌面端保持原生
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb7787b138f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ac61d072e56f` · [字段定义](../../DATASET.md)*

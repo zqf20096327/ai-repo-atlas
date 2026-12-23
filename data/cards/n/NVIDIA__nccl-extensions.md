@@ -2,9 +2,9 @@
 
 ⭐ 94 · Cuda · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/nccl-extensions) · 组织维护
 
-**面向 AI 工作负载的 NCCL 通信模式扩展库**
+**基于 NCCL 的 AI 通信模式扩展库：加速 MoE 与 RL 通信**
 
-NVIDIA 维护的 NCCL 扩展仓库，基于 NCCL Device/Host API 提供 AI 场景的通信原语：MoE token 路由的 dispatch/combine（nccl_ep）、两组 GPU 进程间零拷贝张量重分片（nccl_m2n）、N 维集合通信（nccl_nd）与容错集合通信（nccl_ft，含超时与活跃秩掩码、成员收缩/重加入、torch.distributed 后端）。提供 Python 包 nccl-extensions，PyPI 有 Linux x86-64/aarch64 预编译 wheel，也可从源码用 make 构建；CUDA 版本与 NCCL 版本有对应要求。
+NVIDIA 维护的通信模式仓库，构建于 NCCL 设备与主机 API 之上，包含四个子项目：MoE token 路由的专家并行 Dispatch/Combine 原语、训练与推理进程组之间零拷贝 tensor 重分片的 Mesh-to-Mesh、N 维集合通信、以及对等故障时不挂起的容错集合通信（含 torch.distributed 后端）。提供 Python 绑定，PyPI 预编译 wheel 支持按 CUDA 大版本选择 extra；亦可从源码用 Make 构建，源码构建需要匹配的 CUDA toolkit（含 nvcc）与 NCCL 2.31+/2.32+ 头文件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NVIDIA 维护的 NCCL 扩展仓库，基于 NCCL Device/Host API 提供 AI 场�
 
 ## 能力要点
 
-- nccl_ep 提供 MoE token 路由的 dispatch/combine 原语
-- nccl_m2n 支持两组 GPU 进程间单次零拷贝张量重分片
-- nccl_ft 集合通信在节点故障时返回贡献秩集合而非挂起
-- 提供 Python 绑定包 nccl-extensions，按 CUDA 大版本提供 extras
+- MoE 专家并行的 Dispatch/Combine 设备函数，可与计算融合
+- Mesh-to-Mesh 单次零拷贝 tensor 重分片
+- 容错集合通信：peer 失败时返回贡献 rank 集而非挂起
+- Python 绑定与按 CUDA 版本选择的 PyPI wheel
 
 ## 适用场景
 
-- MoE 训练中的 token shuffle 通信加速
-- 训练与推理进程组之间的权重 rollout/重分片
+- MoE 训练中加速 token shuffle 通信
+- 强化学习 rollout 中在训练与推理 rank 间重分片权重
 - 需要容错集合通信的分布式训练任务
 
 ## 场景标签
 
- · 领域:AI 基础设施/分布式通信
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: NCCL Extensions is a repository of communication patterns for AI use cases,
 > L4: built on top of NCCL device and host APIs. It speeds up tensor communication
-> L33: Python package (`nccl-extensions`) providing Pythonic wrappers for `nccl_ep`
+> L40: Python package (`nccl-extensions`) providing Pythonic wrappers for `nccl_ep`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e54451b0d865` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5df96bd4c531` · [字段定义](../../DATASET.md)*

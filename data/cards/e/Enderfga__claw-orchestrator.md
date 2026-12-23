@@ -2,9 +2,9 @@
 
 ⭐ 674 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Enderfga/claw-orchestrator) · [官网](https://github.com/Enderfga/claw-orchestrator#readme) · 个人维护
 
-**一个运行时统一调度多家编码 Agent CLI**
+**为开发者统一调度多个编码代理 CLI 的运行时**
 
-把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A agent 作为持久会话接入同一 API 之下，支持跨引擎委托、群 swarm、会话在不同引擎间交接与用量超限后接力。任务完成以运行时执行的验收合同（命令、HTTP 探针、diff 策略等，agent 不可编辑）判定为 verified/refuted/unverified；每轮记录模型、token、成本与 CLI 版本，支持预算上限与崩溃后恢复。以 npm 包分发，需 Node 22+ 及至少一个已登录的引擎 CLI。
+把 Claude Code、Codex、Antigravity、Grok Build、Cursor、OpenCode 及任意 ACP/A2A 代理作为持久会话统一挂在一个 API 后：跨引擎分发任务、代理中途把工作委托给其他引擎、用量上限时会话移交下一引擎。运行时强制执行代理无法自行编写的验收检查（命令、HTTP 探针、diff 策略等），逐轮记录模型、tokens、成本与 CLI 版本，并支持 maxBudgetUsd 花费上限、断点恢复与无人值守 goal 循环。通过 CLI、MCP server、ACP agent、OpenAI 兼容端点、TypeScript SDK 等方式提供。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨引擎 fan-out、群协作与会话在引擎间交接（含用量超限 fallback）
-- 由运行时执行、agent 不可编辑的验收合同验证（verified/refuted/unverified）
-- 每轮记录模型、token、成本与 CLI 版本的账本，maxBudgetUsd 预算上限
-- 提供 CLI、MCP server、ACP agent、A2A agent、OpenAI 兼容端点与 TypeScript SDK
+- 多个编码代理引擎挂到一个运行时，可在一个任务中跨引擎协作与会话移交
+- 运行时执行的验收检查，运行结果为 verified/refuted/unverified
+- 跨引擎逐轮成本与来源账本及 maxBudgetUsd 预算上限
+- 工作流检查点，支持 resume、retry、timeout、cancel 与 steer
 
 ## 适用场景
 
-- 让不同厂商的编码 agent 在同一任务中协作分工
-- 任务完成必须通过独立验收检查的自动化修码流程
-- 一个引擎用量超限时把会话无缝切到另一个引擎
-- 在编辑器或 MCP 宿主里按引擎切换调用多家 agent
+- 在一个任务里让不同引擎的编码代理分工协作
+- 某引擎达到用量上限时把会话移交给另一引擎继续
+- 用代理无法篡改的验收检查判定任务是否完成
+- 在编辑器（Zed/JetBrains/Neovim 等）里通过 MCP 或 ACP 调用多个引擎
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A Unified Runtime for Coding Agent CLIs
-> L19: **Claw Orchestrator** runs Claude Code, Codex, Antigravity, Grok Build, Cursor, OpenCode, any
-> L82: subagents and Codex's parallel attempts stay within one vendor. Claw Orchestrator is a headless runtime underneath:
+> L21: as persistent sessions behind one API. Agents on different engines work together inside one task: an agent hands
+> L78: - 🔌 **Fits your tools**: a CLI, an MCP server, an ACP agent for editors, an A2A agent, an OpenAI-compatible endpoin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `06919771508d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c4b04051df47` · [字段定义](../../DATASET.md)*

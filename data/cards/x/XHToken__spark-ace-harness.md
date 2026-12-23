@@ -2,9 +2,9 @@
 
 ⭐ 141 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
 
-**面向 1.7B 本地模型的开源端侧 Agent 运行时框架**
+**面向 1.7B 本地模型的边缘端 agent 运行时与办公基准**
 
-为边缘小模型设计的本地 Agent 运行时：通过行为硬约束（预算强制、流重复守卫）、注意力管理（技能路由、任务状态卡）、声明式结构化技能（确定性脚本处理数学与排版）与磁盘级交付校验四层机制，使 1.7B 本地模型运行办公工作流。支持云上编译工作流为技能包、端侧离线重复执行，并提供同基座的本地文本脱敏模型与 OfficeBench 基准。需 Node.js 24.11+ 与 pnpm，支持 macOS ARM64 与 Windows x64。
+针对本地小模型的 on-device agent 运行时：通过行为硬约束（流式重复守卫、预算强推）、注意力管理（技能路由、任务状态卡）、声明式结构化技能（确定性脚本处理计算与排版）、磁盘交付门（文件落盘校验与缺陷返工）四层机制运行本地 agent，覆盖表格计算、Word 报告、文件操作等办公任务。配套 Spark-ACE OfficeBench V1.1 20 任务基准与本地文本脱敏模块。支持任意 GGUF 模型或 OpenAI 兼容端点，原生 MCP 与 Agent Skills，Apache-2.0。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四层设计：行为硬约束、注意力管理、声明式技能、磁盘交付校验
-- 云编译技能包 + 端侧离线执行，零边际成本重复运行
-- 本地 GGUF / OpenAI 兼容端点接入，原生 MCP 与 Agent Skills 支持
-- 附 Spark-ACE OfficeBench V1.1 基准与本地文本脱敏工作区
+- 磁盘交付门：检查生成文件而非采信模型自报，缺陷自动返工
+- 云端编译 Skills、边缘离线执行：确定性脚本承担计算与排版
+- 本地脱敏门：1.7B 权重+LoRA 的字符级实体脱敏
+- 支持任意本地 GGUF 或 OpenAI 兼容端点，原生 MCP
 
 ## 适用场景
 
-- 在 16GB 内存笔记本上离线运行办公自动化 Agent
-- 把云端验证过的业务工作流固化为本地重复执行的技能包
-- 敏感文档在脱敏后再交云端协作
-- 对小型模型与 Agent 框架做可复现的办公任务评测
+- 在 16GB 笔记本上离线运行办公自动化 agent
+- 敏感文件不出设备地批量处理文档/表格/幻灯片
+- 可复现地评测小模型与 agent harness 的办公任务能力
+- 云端验证过的流程固化为 Skills 离线重复执行
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `模型评测` · 领域:Agent 开发
+`模型评测` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Edge Models Need Edge-Native Agent Harnesses · High-Floor, Low-Burden Runtime for 1.7B Local Models
 > L81:  A reusable on-device harness reference—ships with Spark-X2.6-1.7B and works with any local GGUF or OpenAI-compatib
-> L142: ## Quick Start
+> L156: First launch automatically fetches the prebuilt inference runtime and opens the local web UI. Download or import a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7dd8970b6189` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d0791cf2ffe3` · [字段定义](../../DATASET.md)*

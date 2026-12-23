@@ -2,9 +2,9 @@
 
 ⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
-**自托管的人机协作工作区：创建 bots 与团队共同工作**
+**自托管工作区：团队与多个 AI 机器人协作办公**
 
-Sugabots 是一个自托管工作区，成员与 bots 在项目中协作：聊天记录、结果与审批对全员可见；bot 可通过 @ 提及互相协助。每个 bot 可绑定不同模型（Anthropic、OpenAI、兼容服务或本地模型），支持接入 Linear/Notion/Stripe/Jira/MCP/HTTP API 并设置工具审批，支持 webhook/GitHub 事件触发的自动化，bot 可在独立计算机上运行代码和浏览网页。Docker 一键安装，数据存储在本地安装中。
+自托管服务器，用于为团队创建工作区：在项目（project）中把成员与机器人聚集在一起，机器人在聊天中可互相 @ 求助并回复，成员可查看全部上下文。每个机器人可绑定不同模型（Anthropic、OpenAI、兼容服务或本机模型）；可接入 Linear、Notion、Stripe、Sentry、Jira、任意 MCP 服务器或 HTTP API，工具调用支持人工审批；另有 webhook/GitHub 事件触发的自动化、机器人共享计算环境、代码运行与网页浏览、按日/机器人/模型的用量统计。数据存于本地部署。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Sugabots 是一个自托管工作区，成员与 bots 在项目中协作：聊�
 
 ## 能力要点
 
-- 项目内多 bot 协作，bot 间可通过提及互相请求帮助
-- 每个 bot 可配置不同模型，包括 OpenAI/Anthropic 兼容服务与本地模型
-- MCP 连接器与工具审批机制，区分自动执行与需人工确认
-- webhook/GitHub 事件触发的自动化与按 bot/模型统计的成本面板
+- 机器人在同一聊天中互相提及协作，谁说了什么可追溯
+- 每个机器人可绑定不同模型，含本机运行的模型
+- 连接器工具调用支持人工审批开关
+- webhook/GitHub 事件触发的自动化与机器人共享计算机
 
 ## 适用场景
 
-- 团队在共享项目中让 bot 起草回复并互相协作审核
-- 把内部 API 和 SaaS 工具接入 bot 并控制审批流程
-- 用定时或事件触发的自动化让 bot 执行例行任务
+- 团队在项目中与多个 AI 机器人协作起草和审阅内容
+- 让机器人按例行或事件触发自动执行任务并回帖
+- 给不同机器人分配不同模型以匹配任务与隐私需求
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `聊天机器人` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Sugabots is a self-hosted workspace where members and bots work together.
-> L52: Connect Anthropic, OpenAI, any OpenAI- or Anthropic-compatible service, or a
+> L3: Sugabots is a self-hosted server where you can create workspaces for your teams.
+> L4: Create bots, bring them into projects and work together in chats using built-in
+> L53: Connect Anthropic, OpenAI, any OpenAI- or Anthropic-compatible service, or a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bd2e429a8ea4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `16d08bd4c97c` · [字段定义](../../DATASET.md)*

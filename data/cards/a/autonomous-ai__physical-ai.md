@@ -2,9 +2,9 @@
 
 ⭐ 674 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
-**给 AI 智能体连接机器人身体的机器人操作系统与 SDK**
+**给机器人装上 AI agent 的开源机器人操作系统（SDK+CLI）**
 
-PhysicalAI 是面向机器人开发的操作系统与 SDK：通过 pai CLI 管理机器人实例（含虚拟 lamp），以 topics/services/actions 三种通信方式组织 pai-eyes、pai-voice、pai-body 等内置程序，用户程序可与其并行运行。支持接入 Claude Code、Codex、OpenClaw、Hermes 等智能体，以及 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人；提供 Python 与 JavaScript SDK、Physical Skill 部署、模拟器与浏览器查看器。Windows 用 pip 安装 SDK，macOS/Linux 用 shell 脚本装 CLI。
+PhysicalAI 定位为 agentic robotics 的开源操作系统：把 Claude Code、Codex、OpenClaw 等 agent 连接到虚拟或真实机器人（Lamp、Intern、Reachy Mini、Unitree Go2-W）。核心机制包括 pai CLI 与 Python/JavaScript SDK、topics/services 通信模型、两个文件定义的 Physical Skill（支持主动触发）、以及可部署到机器人本体的程序运行。无需硬件即可在浏览器环境 FILAMENT 中使用虚拟机器人，真实机器人通过局域网 Wi-Fi 连接。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ PhysicalAI 是面向机器人开发的操作系统与 SDK：通过 pai CLI 管�
 
 ## 能力要点
 
-- 支持 Claude Code、Codex、OpenClaw、Hermes 等智能体接入，可自带
-- 适配 Lamp、Intern、Reachy Mini、Unitree Go2-W 等机器人，并提供默认虚拟 lamp
-- Python（3.10+）与 JavaScript（Node.js 22+）SDK，其他语言可经 WebSocket 接入
-- pai CLI 支持技能/程序部署到机器人本体运行，无需笔记本
+- pip 安装 SDK，无需机器人即可用虚拟 Lamp/Reachy Mini 开发
+- topics/services 两种进程间通信：pai-eyes/pai-voice/pai-body 分工运行
+- 两个小文件定义 Physical Skill，支持感知触发的主动技能
+- Python/JavaScript SDK 及任意语言经 WebSocket 接入，程序可部署到机器人本体
 
 ## 适用场景
 
-- 在桌面机器人上运行语音、灯光、动作等交互程序
-- 让现有 AI 智能体获得摄像头、麦克风与身体动作能力
-- 无硬件时用模拟器开发和测试机器人程序
+- 没有真机时在虚拟环境里开发机器人程序
+- 让编码 agent（如 Claude Code）帮自己改进机器人行为
+- 给桌面小机器人编写技能并部署到设备上长期运行
 
 ## 场景标签
 
-`语音 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `语音 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **PhysicalAI** is the open-source operating system that brings them together. **Give any agent a body**: eyes, ears,
-> L111: **Programs** are the robot's apps, one job each: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves
-> L131: Python, JavaScript or any language over WebSocket.
+> L112: |**Robot**|A body: a real one on your network, or a virtual one on your computer.|`pai robot`|
+> L117: On the robot, programs each do one job: `pai-eyes` sees, `pai-voice` listens and speaks, `pai-body` moves. Yours r
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `904e6222ab00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ff546d6d8fd3` · [字段定义](../../DATASET.md)*

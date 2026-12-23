@@ -2,9 +2,9 @@
 
 ⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.rs) · 组织维护
 
-**给 Rust 开发者接入 txtai API 的官方客户端绑定**
+**txtai 语义搜索/LLM 编排框架的 Rust 客户端**
 
-txtai（语义搜索、LLM 编排与语言模型工作流框架）的 Rust 客户端绑定库，通过 Cargo.toml 以 crate 形式提供。客户端连接到运行中的 txtai API 实例，依赖 tokio 进行异步 IO。仓库附带示例目录，覆盖语义搜索概览、抽取式问答、零样本分类标注与流水线工作流，示例通过 git clone 后以 cargo run 运行。
+为 txtai API 提供 Rust 绑定的客户端库：txtai 是覆盖语义搜索、LLM 编排与语言模型工作流的一体化框架，本仓库使 Rust 项目可通过 Cargo 依赖接入 txtai api 实例，依赖 tokio 进行异步 IO。示例目录提供抽取式问答、零样分类标注、管道工作流等用例，需先运行一个 txtai api 实例后通过 cargo 运行示例。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@ txtai（语义搜索、LLM 编排与语言模型工作流框架）的 Rust 客�
 
 ## 能力要点
 
-- 为 txtai API 提供 Rust 绑定（crate 版本 9.15）
-- 基于 tokio 的异步 IO
-- 示例覆盖抽取式问答与零样本分类等场景
+- 通过 Cargo.toml 添加依赖接入 txtai API
+- 提供抽取式问答、零样分类、管道工作流等示例
+- 基于 tokio 的异步 IO 客户端
 
 ## 适用场景
 
-- 在 Rust 项目中调用 txtai 的语义搜索 API
-- 用 Rust 客户端运行问答与零样本分类示例
-- 将 txtai 工作流接入 Rust 服务端
+- 在 Rust 项目中调用 txtai 的语义搜索能力
+- 通过 Rust 客户端运行 txtai 的问答与标注管道
+- 运行示例了解 txtai 功能概览
 
 ## 场景标签
 
@@ -36,8 +36,9 @@ txtai（语义搜索、LLM 编排与语言模型工作流框架）的 Rust 客�
 
 ## 证据(README 行号)
 
+> L1: Rust client for txtai
+> L16: txtai is an all-in-one AI framework for semantic search, LLM orchestration and language model workflows.
 > L18: This repository contains Rust bindings for the txtai API.
-> L42: txtai.rs connects to a txtai api instance. See this link for details on how to start a new api instance.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `38ba4297d938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `525b44521230` · [字段定义](../../DATASET.md)*

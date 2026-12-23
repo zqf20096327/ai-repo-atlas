@@ -2,9 +2,9 @@
 
 ⭐ 229 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cramt/m365-copilot-proxy) · 个人维护
 
-**把 M365 Copilot 转成 OpenAI 兼容 API 的代理，供编程 agent 使用**
+**把已有 M365 Copilot 许可封装为 OpenAI 兼容后端供编码 agent 使用**
 
-将 Microsoft 365 Copilot 的 SignalR WebSocket 协议封装为 OpenAI 兼容接口，提供 /v1/chat/completions、/v1/models、/v1/responses 与 /v1/messages 端点，面向 pi、OpenClaw、Codex、Claude Code 等 OpenAI 兼容客户端。工具调用经 Markdown 围栏格式模拟，并通过 Copilot Studio agent 注入服务端系统提示维持多轮循环；每会话复用 M365 对话以节省每会话 600 条消息配额。要求 Entra ID 工作或学校账户与 M365 Copilot Chat 许可，个人账户不被支持；登录支持 TOTP 自动化或交互式浏览器批准。
+一个 TypeScript 代理，将 Microsoft 365 Copilot 的 SignalR WebSocket 协议转译为 OpenAI 兼容接口，提供 /v1/chat/completions、/v1/models、/v1/responses 与 /v1/messages 端点，供 pi、OpenClaw、Codex、Claude Code 等 OpenAI 兼容客户端调用。由于 M365 Copilot 不原生支持 tool_calls，项目通过 Markdown fence 格式与 shell-routing 提示注入模拟工具调用，并在首次使用时经 PowerPlatform API 创建带工具指令的 Copilot Studio agent。每个会话复用同一 M365 对话以节省 600 条/会话配额。要求工作/学校 Entra ID 账户，个人 Microsoft 账户不支持；认证支持 TOTP 种子自动化登录或交互式浏览器审批，部分租户需客户端证书。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 提供 OpenAI、Responses 与 Anthropic Messages 三种兼容 API 端点
-- 以 Markdown 围栏 + shell 块路由模拟 tool_calls，并经 PowerPlatform API 创建 Copilot Studio agent 承载指令
-- 会话复用使 600 条消息限额按对话计
-- 返回 reasoning_content 并在工具轮解析流式回答
+- 提供 /v1/chat/completions、/v1/responses 与 /v1/messages 三种兼容端点
+- 通过 Markdown fence 与 shell-routing 框架模拟 tool_calls
+- 经 BAP 与 Copilot Studio API 自动创建带服务端系统提示的 agent
+- 会话级对话复用以节省 600 条/会话的消息配额
 
 ## 适用场景
 
-- 用已有的 M365 Copilot 许可给 pi/OpenClaw 等编程 agent 当后端
-- 给 Codex 或 Claude Code 提供本地代理端点
-- 在无额外 LLM API 订阅的环境下跑多轮 agent 任务
+- 让 pi/OpenClaw 等编码 agent 使用已有的 M365 Copilot 企业许可作为后端
+- 为 Codex 或 Claude Code 接入 M365 Copilot 聊天服务
+- 在企业 Entra ID 环境下自动化 M365 Copilot 登录（TOTP 或交互式审批）
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Use Microsoft 365 Copilot as an LLM backend for OpenAI-compatible coding agents like pi and OpenClaw. Wraps M365 Cop
 > L11: 1. **Standalone proxy** — HTTP server with `/v1/chat/completions` and `/v1/models` endpoints. Works with any OpenAI
-> L74: - A **work or school (Entra ID) account** with M365 Copilot Chat. Personal Microsoft
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `3e1a2724b30d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d3efecc3b741` · [字段定义](../../DATASET.md)*

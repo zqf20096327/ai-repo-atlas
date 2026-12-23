@@ -2,9 +2,9 @@
 
 ⭐ 506 · Kotlin · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
-**在安卓手机 NPU 上以节点图本地生成图像/视频/音乐**
+**安卓手机上的 ComfyUI 式节点图，本地生成图像/视频/音乐**
 
-一款 Android 应用，提供 ComfyUI 风格的触摸节点图，在骁龙 Hexagon NPU 上本地运行文本到图像、视频与音乐生成，覆盖 FLUX.2、Z-Image、SDXL、Wan 2.2、ACE-Step 等模型，无服务器、无账号、不上传数据。引擎源自 Local Dream 的 C++ 推理服务器分叉，作者对 stable-diffusion.cpp 与 ggml Hexagon 后端做了 85 项补丁，并实现存储流式加载使 14B 视频模型可在 12 GB 内存手机上运行。提供 APK 下载，模型按需在应用内下载；许可为 CC BY-NC 4.0。
+面向 Android 手机的本地生成应用：以 ComfyUI 风格的触控节点图运行文生图、视频与音乐生成，基于 Snapdragon Hexagon NPU（部分芯片 INT8），无服务器、无账户、不上云。内置 CivitAI/Hugging Face 模型下载、inpaint/outpaint、ControlNet、IP-Adapter、LoRA、指令编辑与上行采样等工具；本地 API 兼容 AUTOMATIC1111 的 /sdapi/v1/txt2img。要求 Android 12+ 且搭载 Hexagon NPU 的 Snapdragon 芯片；无 Snapdragon 时可用导入的 SDXL MNN 或 SD 1.5 CPU 模型在 GPU/CPU 运行。模型不打包在 APK 内，按需下载。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- ComfyUI 风格触摸节点图，支持一键 Default 视图
-- 图像、视频（含音频）、音乐生成均在手机 NPU/GPU 本地运行
-- 支持 CivitAI/Hugging Face 的 safetensors 与 GGUF 微调直接导入，无需转换
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img
+- ComfyUI 风格节点图与一键 Default 视图，每个结果可还原为生成流程
+- Wan 2.2 14B 双专家从存储流式加载，可在 12 GB 手机上运行
+- 对 stable-diffusion.cpp 与 ggml Hexagon 后端超 180 个补丁，含 INT8 内核
+- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img，可作为其他应用的图像生成器
 
 ## 适用场景
 
-- 在手机上离线本地生成图像和视频
-- 用文字与歌词在手机上生成歌曲
-- 对照片做 inpaint、背景移除、换背景等编辑
-- 把手机作为其他应用的本地图像生成后端
+- 在手机上离线生成图像、视频和歌曲
+- 用触控节点图编排多模型生成流程
+- 在 CivitAI 下载的微调模型上直接出图，无需转换
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
 > L5: touch. No server, no account, no cloud.
-> L46: The app started from Local Dream's NPU server (SD 1.5 and SDXL) and its early DiT engine (FLUX.2 Klein and
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2d2391f6021e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2279efeef1b7` · [字段定义](../../DATASET.md)*

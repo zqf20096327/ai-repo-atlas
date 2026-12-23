@@ -2,9 +2,9 @@
 
 ⭐ 119 · Assembly · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
 
-**用十余种主流语言实现同一个入门级神经网络的教学仓库**
+**用主流编程语言实现同一神经网络的入门教程集**
 
-以教学为目标的代码集：在 Rust、F#、C#、C/C++、Go、Java、Kotlin、Zig、COBOL、x86-64 汇编、Python 等语言中实现同一个全连接单隐层 Sigmoid 网络，并用随机数生成器规范使各实现学到相同权重以便交叉验证。用逻辑函数表和 Semeion 手写数字数据集训练与检验，附带按 Level 0-4 划分的成熟度模型和 Python+NumPy 参考实现。定位为爱好者与业余程序员的 AI 编程入门材料，不面向高性能或生产用途，依赖尽量为零。
+仓库目标是在所有主流编程语言中实现同一个基础全连接神经网络（单隐层、sigmoid 激活），作为 AI 编程的入门示例。训练采用随机梯度（逐样本更新权重）反向传播，配有两套数据集：逻辑函数真值表与 Semeion 手写数字数据集；并规定统一的随机数生成器，使各语言实现收敛到相同权重以便互相验证。维护 Level 0-4 成熟度模型，标注 11 种语言实现状态。定位为爱好者/业余程序员的学习项目，作者声明不应期待高性能。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一网络在 11 种语言中的对照实现（含 COBOL 与 x86-64 汇编）
-- 统一种子随机数生成器使各语言学到相同权重，便于验证
-- 逻辑函数作为实现的'石蕊测试'（24 权重判据）
-- Level 0-4 成熟度模型标注每种语言完成度
+- 同一网络在 11 种语言的实现（C#/Rust/Go/Java/Zig/COBOL/x86-64 汇编等）
+- 统一随机数生成器保证各实现学习到相同权重，便于交叉验证
+- 逻辑函数真值表作为实现的'石蕊测试'
+- Semeion 手写数字识别，README 报告 99.1% 识别准确率
 
 ## 适用场景
 
-- 学习反向传播的最简代码实现
-- 对比同一算法在不同语言中的写法
-- 为现有语言贡献新的对照实现
+- 学习反向传播与神经网络的最小实现
+- 对比同一算法在不同编程语言中的写法
+- 给缺少实现的语言补一个版本练手
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L37: This repository aims to implement a vanilla neural network in all major
-> L43: level into ai programming, i.e. for the enthusiast or hobby programmer (you and
-> L44: me). More advanced use cases should look elsewhere as there are infinitely more
+> L38: This repository aims to implement a vanilla neural network in all major
+> L44: level into ai programming, i.e. for the enthusiast or hobby programmer (you and
+> L235: This is the current status of the implementations available. We follow a maturity model based on these criteria:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `712732c800a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0933f63e7ac6` · [字段定义](../../DATASET.md)*

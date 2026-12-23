@@ -2,15 +2,15 @@
 
 ⭐ 98 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/erroralex/Latent-Library) · [官网](https://github.com/erroralex/Latent-Library/releases) · 个人维护
 
-**AI 生成图像的本地桌面素材管理器**
+**本地优先的 AI 生图资产管理桌面应用**
 
-面向 AI 图像生成用户的桌面端素材管理应用：统一解析 ComfyUI、Automatic1111/Forge、InvokeAI、SwarmUI、NovelAI 等格式的生成元数据，基于 SQLite FTS5 提供即时搜索，支持智能集合、重复图检测、热键快速分类、隐私元数据清除与实时文件夹监控。内置 WD14 ONNX 模型在本地离线生成图像标签，无外部 API 调用。提供 Windows/Linux/macOS 免安装包，自带 Java 21 运行时。许可为 MIT 加 Commons Clause，限制转售与付费托管。
+面向 AI 图像生成生态的桌面资产管理器，提供跨格式元数据解析（ComfyUI/A1111/InvokeAI/SwarmUI/NovelAI）、SQLite FTS5 即时搜索、Smart Collections 动态合集、重复图检测、元数据清洗与实时热文件夹同步。内置 WD14 ONNX 模型在本地 CPU 完成自动打标，全程离线无遥测。本仓库为 Java/Electron 版本（1.x），另有重写为 Rust/Tauri 的 2.x；提供 Windows/Linux/macOS 免安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一解析 ComfyUI/A1111/InvokeAI/SwarmUI/NovelAI 等生成元数据
+- 通用元数据引擎：解析 ComfyUI 节点图与 A1111/Forge 文本块
+- 内置 WD14 ONNX 模型本地自动打标，无外部 API 调用
 - SQLite FTS5 全文搜索与虚拟滚动支持数万张图
-- 内置 WD14 ONNX 模型本地离线自动打标，无需外部 API
-- 智能集合、重复检测、热键排序与元数据隐私清除
+- 数据存于本地 data/ 文件夹，可便携迁移
 
 ## 适用场景
 
-- 集中管理本地 AI 生成图像并按模型/采样器/LoRA 过滤
-- 清理准备分享图片中的隐藏提示词与工作流信息
-- 离线为整个图库批量生成描述性标签
-- 配合 Docker 化 ComfyUI 输出目录实时归档新图
+- 整理和检索海量 Stable Diffusion 生成图片
+- 按模型/采样器/LoRA 等元数据筛选建合集
+- 分享图片前清除隐藏的提示词与工作流信息
+- 在生成器旁实时监控新产出图片入库
 
 ## 场景标签
 
- · 领域:AI 图像生态/桌面工具
+ · 领域:AI 图像生成工具/资产管理
 
 ## 证据(README 行号)
 
 > L12: A high-performance desktop asset manager built for the AI image generation ecosystem. It unifies metadata parsing a
-> L69: * **AI Auto-Tagger:** Integrated **WD14 ONNX** model for local image interrogation. Automatically generate descript
+> L80: * **AI Auto-Tagger:** Integrated **WD14 ONNX** model for local image interrogation. Automatically generate descript
+> L101: * **OS:** Windows 10/11 (64-bit), Linux (AppImage), or macOS (13+).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b386a4557f08` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `74dcf7d89668` · [字段定义](../../DATASET.md)*

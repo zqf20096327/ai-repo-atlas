@@ -2,9 +2,9 @@
 
 ⭐ 321 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AgentSwarms-fyi/agentswarms) · [官网](https://agentswarms.fyi) · 组织维护
 
-**自托管数据与 AI 代理平台：BI、ETL、湖仓与多代理工作流一体**
+**自托管的 AI agent 与数据分析一体平台**
 
-部署在自有基础设施上的统一数据平台，包含数据连接器（40 个）、ETL 流水线、Parquet 湖仓、BI 仪表盘、语义层、无代码机器学习，以及 AI 分析师与多代理工作流：AI 分析师将问题拆解为步骤、生成并运行 SQL、自查并给出引用，代理工作流在画布上编排代理、路由、循环、工具与人审批准步骤。基于 Supabase/DuckDB/pgvector 构建，经 Docker Compose、Helm 或 Terraform 部署。许可为管理员免费、团队成员按席位授权。
+在自有基础设施上运行的一体化数据与 agent 平台，覆盖数据源连接（40 个连接器）、ETL 管道、Parquet 湖仓、BI 仪表盘、语义层、RAG 知识库、多 agent 工作流画布与无代码机器学习。AI 部分包括：可展示所执行 SQL 并自检的 AI 分析师、带人工审批步骤的 agent 流程、OpenAI 兼容的 AI 网关端点、每次 AI 调用的追踪（模型/token/成本）。面向企业与数据团队，部署依赖 Docker Compose 或 Helm/Kubernetes；许可证对管理员免费、团队成员按席位授权。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 分析师：拆解问题、生成运行 SQL、自查并逐数字引用
-- 多代理工作流画布，支持人审批准步骤与断点恢复
-- OpenAI 兼容端点作为 AI 网关，支持 Ollama/vLLM 自托管模型
-- 40 个数据连接器与 Parquet 湖仓（快照与时间旅行）
+- 40 个数据连接器（22 数据库 + 18 应用）与可视化 ETL 画布
+- AI 分析师生成 SQL 并自检，每个数字可溯源引用
+- 多 agent 工作流画布支持人工审批步骤与检查点恢复
+- OpenAI 兼容网关端点及向 LangGraph/CrewAI 导出 swarm
 
 ## 适用场景
 
-- 财务月度报表生成与差异原因追溯
-- 客服工单自动分类起草，人工批准后发送
-- 自助式 BI 仪表盘与指标语义层管理
-- 数据目录、血缘追踪与 PII 标记
+- 财务团队做预算-实际对比仪表盘并解释数字变动原因
+- 客服工单分类与回复起草（人工审批后发出）
+- 在自有服务器上搭建数据仓库、目录与 BI 报表
+- 用无代码方式对湖仓表做预测、聚类与异常检测
 
 ## 场景标签
 
-`工作流自动化` `数据分析` `多智能体` · 领域:Agent 开发
+`多智能体` `数据分析` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: AgentSwarms — self-hosted agentic AI and data platform: AI agents, multi-agent swarms, RAG, ETL pipelines, a lakehou
+> L48:  Dashboards and reports — multi-page dashboards with 38 visual types, paginated reports, schedules that email a PDF
 > L51:  AI analyst — plans a question into steps, writes and runs the SQL, checks its own work, and cites a step for every
-> L66:  ML Models — no-code machine learning on your lakehouse tables: predict, forecast, cluster and flag anomalies, watc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a7ed9faad3a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `2fb50b6d9a44` · [字段定义](../../DATASET.md)*

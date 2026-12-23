@@ -2,9 +2,9 @@
 
 ⭐ 528 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Interactive-Active-AI/NextTransformer) · [官网](https://interactive-active-ai.github.io/NextTransformer/) · 组织维护 · 中文 README
 
-**面向研究者的下一代 Transformer/LLM 统一评测与研究框架**
+**面向研究者的下一代 Transformer/LLM 框架与算力匹配基准平台**
 
-一个用于下一代 Transformer/LLM 架构研究的开源框架与基准平台：在相同数据（49.152B tokens）、相同训练 FLOPs 与相同检查点下训练与评估 65 种 Dense/MoE 架构方法，结果以可审计的文件记录形式发布。提供 PyPI 库与 PyTorch/Hugging Face Transformers 双 API、排行榜、observatory 可视化站点，以及供 AI agent 在同一协议下做架构研究的 Arena（带 MCP 工具、计量算力与研究轨迹）。GPU 训练路径依赖 Linux、NVIDIA GPU 与 uv 环境。
+以统一协议训练与评估下一代语言模型架构的 PyTorch 框架与基准平台：在相同数据（49.152B tokens）、相同理论 FLOPs、相同 checkpoint 下对比递归深度、稀疏/线性注意力、残差变体与混合模型，结果为经审计的文件记录。0.2.0 版在 PyPI 提供 65 个 Dense/MoE 方法，与 PyTorch 和 Hugging Face Transformers 共用同一 ID，另含观测站（学习曲线、排行榜、模型卡）与 Agent 原生研究 Arena（MCP 工具、计量算力）。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一框架接入 65 种 Dense/MoE 方法，PyTorch 与 HF Transformers 同 ID
-- compute-matched 训练协议（±1% 算力匹配、审计式结果记录）
-- Arena v2 支持 AI agent 自主架构研究（MCP 工具、计量算力、研究轨迹）
-- observatory 提供学习曲线、排行榜、模型图谱与模型卡
+- 65 个 Dense/MoE 方法在 PyTorch 与 Hugging Face Transformers 间统一 API
+- 算力匹配协议：训练算力对齐 ±1%，全程审计
+- Agent 原生 Arena v2：通过带 MCP 工具的研究 gym 自主研究架构
+- 模型动物园按 Baseline/Residual/Looped/Sparse/Linear/Hybrid 等家族组织
 
 ## 适用场景
 
-- 在固定训练预算下公平对比不同注意力/残差/循环深度架构
-- 复现并贡献新的语言模型架构到统一排行榜
-- 让 AI agent 在同一协议下自动探索新架构
+- 在相同训练预算下对比不同注意力与架构变体
+- 复用 HC、mHC、AttnRes 等模块构建自己的模型
+- 让 AI agent 在统一协议下开展架构研究
+- 查询排行榜与训练曲线选择参考配置
 
 ## 场景标签
 
-`模型评测` `模型训练` `科研工具` · 领域:评测与运维
+`模型训练` `模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Tra
-> L25: result is an audited, file-backed record, and AI agents can research new architectures under the very same rules.
-> L50: Agent-native research: hand the arena task to your agent; the full version, Arena v2, has been live since November 
+> L44: Many architectures, one framework: attention, sparse, linear, looped, residual and hybrid models such as GQA, NSA, 
+> L79: NextTransformer 0.2.0 on PyPI includes **65 methods**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7f4e0380d1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7a1b0b991209` · [字段定义](../../DATASET.md)*

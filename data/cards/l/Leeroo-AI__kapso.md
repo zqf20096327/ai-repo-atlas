@@ -1,10 +1,10 @@
 # Leeroo-AI/kapso
 
-⭐ 231 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护
+⭐ 231 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护 · 中文 README
 
-**面向 ML 开发者的自主实验引擎：跑实验、部署最优解、沉淀经验**
+**面向 ML/算法目标的自主实验引擎：跑实验、部署最优解并沉淀经验**
 
-以领域 harness 和经验库为起点，给定目标与成功标准后自动运行实验树：提出假设、在分支上实现并验证、将最优解部署到目标栈；每次运行的结果以带 credence 分数和适用边界的 lesson 形式存入基于 git 的经验库，并通过 A/B 重建衡量改动收益。推理经由 Claude Code/Codex 等 coding-agent CLI 完成（无直接 API 回退），支持 budget 上限、经验库索引（Weaviate/Neo4j，可选）与多目标部署（Docker/Modal/BentoCloud/LangGraph）。
+以 Python 包（PyPI: leeroo-kapso）形式提供的实验引擎：给定目标与成功标准后，在领域 harness 中运行假设驱动的实验树并逐一验证，将最优解适配部署到目标栈，再从每次运行中归纳带 credence 分数与适用边界的经验库。经验库建在 git 上，可分享与更新；推理通过编码代理 CLI（Claude Code/Codex）执行，无直接 API 回退；模型与代理均可通过配置替换。预算可按迭代数、时间与美元成本约束。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实验树搜索：假设生成、分支实现、指纹化 evaluator 验证
-- 经验库 lesson 带 credence 分数与适用边界，learn() 对每次改动做 A/B 验证
-- 部署支持 Docker、Modal、BentoCloud、LangGraph Platform，含健康检查与可用性证明
-- 模型无关与 coding-agent 无关，模型配置集中在单一 config 文件
+- 假设驱动的实验树搜索，由带指纹的独立评估器验证结果
+- 经验库（bank of lessons）带 credence 分数与适用边界，基于 git 分享/更新
+- 支持 Docker/Modal/BentoCloud/LangGraph Platform 多种部署目标
+- 模型无关、编码代理无关，全部模型名集中在单一配置文件
 
 ## 适用场景
 
-- 自动跑通 Kaggle 类 ML 竞赛并产出可提交方案
-- 对关系数据做预测建模并部署最优模型
-- 为特定领域编写 harness 积累可复用实验经验
+- 让引擎自主跑 MLE-Bench/RelBench 类 ML 竞赛与建模任务
+- 把实验得到的最优方案自动适配部署到本地或云端运行时
+- 在团队内积累可复用、可度量改进的领域实验经验库
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型训练` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L50: Kapso is an open-source engine that runs experiments, deploys the best solution, and learns from every run. It star
-> L56: Over time the domain harness carries a bank of lessons: the experimented best practices of that environment. Kapso 
-> L87: **1. Prerequisites.** Kapso runs its inference through coding-agent CLIs
+> L47: Kapso is an open-source engine that runs experiments, deploys the best solution, and learns from every run. It star
+> L53: Over time the domain harness carries a bank of lessons: the experimented best practices of that environment. Kapso 
+> L84: **1. Prerequisites.** Kapso runs its inference through coding-agent CLIs
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `d4035c962e3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8712ec592d4f` · [字段定义](../../DATASET.md)*

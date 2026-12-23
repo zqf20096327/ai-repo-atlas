@@ -2,9 +2,9 @@
 
 ⭐ 386 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/griddynamics/rosetta) · [官网](https://griddynamics.github.io/rosetta/) · 组织维护
 
-**给 AI 编码 agent 的工程治理与上下文框架：统一团队指令与流程**
+**为 AI 编码代理提供团队级工程规范与上下文的治理框架**
 
-面向工程团队的开源治理与上下文框架：将团队的共享指令、架构规范、工作流与守门点（gates）以 Git 版本化方式加载进每次 agent 会话，兼容 Claude Code、Cursor、Copilot、Codex 等 MCP 兼容工具。机制上提供三类要素：route（分阶段工作流）、tools（可单独调用的 skills）、gates（需用户显式批准的决策点，'ok' 不算批准）。按任务规模分轻量/完整两条路线，含 15 类请求自动路由；插件安装，每仓库需初始化一次。
+面向已在用 Claude Code、Cursor、Copilot、Codex 等 MCP 兼容编码代理的团队，把共享的工程指令、架构约定、工作流与门禁装入每次会话，全部内容以 Git 版本管理、可在自有边界内运行。核心机制分三层：Route（按任务规模选择轻量或完整工作流）、Tools（可单独调用的技能）、Gates（代理停下来等用户明确批准语句，"ok" 不算批准）。以插件形式安装，含 fifteen 种请求类型的路由器，不向外部服务器传输代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- route/tools/gates 三要素：工作流、技能与显式审批门
-- 共享指令 Git 版本化，可在企业边界内运行
-- 轻量/完整双路线，含 15 类请求自动分流
-- 提供 MCP 接入与团队定制插件能力
+- Route/Tools/Gates 三层机制：工作流、技能与审批门禁
+- 兼容 Claude Code、Cursor、Copilot、Codex 等 MCP 兼容代理
+- 按任务规模自动选择轻量或完整路线，三处独立审批门禁
+- 全部指令以 Git 版本管理，代码不出本地边界
 
 ## 适用场景
 
-- 为团队统一 AI 编码 agent 的指令与规范
-- 让 agent 遵循团队架构与中间件约定再做改动
-- 在大任务中按阶段审批 agent 的计划与产出
+- 团队统一管理散落在个人 prompt 里的工程规范
+- 让编码代理在改代码前先读架构约定并提交计划审批
+- 为新仓库初始化共享工作流并按任务匹配合适技能
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Engineering governance and context for AI coding agents — shared instructions, architecture, standards, workflows, 
 > L16: That's why we built Rosetta — open-source engineering governance and context for AI coding agents. It's not another
+> L24: Rosetta gives your agent a **route**, **tools** and **gates**.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6d35090f5ed5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `74c1996c58bf` · [字段定义](../../DATASET.md)*

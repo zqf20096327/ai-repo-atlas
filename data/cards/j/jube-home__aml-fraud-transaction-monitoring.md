@@ -2,9 +2,9 @@
 
 ⭐ 121 · C# · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
 
-**开源实时反洗钱与欺诈交易监控平台，带 AI 代理问答**
+**面向合规团队的开源实时反洗钱与欺诈交易监控平台**
 
-面向合规/反欺诈场景的开源实时交易监控平台：混合检测引擎结合规则、速率与制裁名单筛查以及有监督/无监督 ML（含可解释 ML），提供案例管理、合规人员可编辑的规则构建器、云原生多租户架构与横向扩展。其 agentic AI 层“Ask Jooby”由 150+ Joobriks AI 代理组成，以自然语言问答替代菜单与查询语言，每一步经平台验证；默认推理后端为 DigitalOcean Serverless Inference，可切换至任意 OpenAI 兼容端点。通过 Docker Compose 从源码构建部署，单节点用于评估，生产环境提供 Jube Cluster（Docker Swarm 高可用集群）。AGPLv3 许可。
+Jube 提供实时交易监控平台：混合检测（规则、速度与制裁名单，加监督与无监督 ML）、可解释 ML、案例管理、合规人员可编辑的规则构建器，云端原生、多租户，可部署在自有基础设施。其交互层为 agentic AI「Ask Jooby」：自然语言提问，由 150+ Joobriks agent 跨五个领域执行 700+ 平台功能，每步经平台验证且过程可追溯给监管方。单节点 Docker 评估栈可用，生产需 Jube Cluster（Docker Swarm + HAProxy/Patroni/Redis Sentinel）。许可证 AGPLv3。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 混合检测：规则+速率+制裁筛查，叠加有监督与无监督可解释 ML
-- Ask Jooby：150+ AI 代理（Joobriks）自然语言执行监控任务，推理端点可切换为任意 OpenAI 兼容服务
-- 案例管理与合规人员可编辑的规则构建器
-- 生产级 Jube Cluster：Docker Swarm 高可用、Patroni/PostgreSQL 自动故障转移与 WAL 时间点恢复
+- 混合检测：规则/速度/制裁 + 监督与无监督 ML，实时水平可扩展
+- Ask Jooby：自然语言驱动 150+ agent，每步操作平台验证且可追溯
+- 案例管理与合规可编辑的规则构建器
+- 单节点 Docker 一键部署，生产为基于仲裁的 Docker Swarm 高可用集群
 
 ## 适用场景
 
-- 金融机构实时监控交易以履行反洗钱合规义务
-- 合规团队通过自然语言提问完成调查与取证步骤
-- 在自有基础设施上部署可解释、可审计的欺诈检测系统
+- 对交易流做实时反洗钱与欺诈监控并出可解释结果
+- 合规团队通过自然语言查询与操作监控平台
+- 在自有基础设施部署多租户交易监控系统并随量扩容
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:金融风控/合规科技
 
 ## 证据(README 行号)
 
 > L5: **Open-source agentic AI for transaction monitoring. “Just ask Jooby.”** Real-time AML and fraud monitoring, run by 
-> L19: on it, and all of it is in the open: explainable ML, hybrid detection (rules, velocity and sanctions, plus supervis
-> L20: and unsupervised ML), real-time and horizontally scalable, case management, a rule builder compliance can edit,
+> L17: on it, and all of it is in the open: explainable ML, hybrid detection (rules, velocity and sanctions, plus supervis
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `42c10f056dbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7438d17ed8ae` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 878 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/VPSDance/ai-proxy-rules) · [官网](https://vps.dance/) · 个人维护 · 中文 README
 
-**AI 服务分流规则集：为代理客户端按服务/地区/用途分流**
+**覆盖 200+ AI 服务的每日更新代理分流规则集**
 
-面向代理客户端用户的域名分流规则集，每日自动同步。整合多个上游规则源（v2fly、MetaCubeX 等），自动比对补漏并依据官方文档与 IP 段数据纠错。按海外/中国/全部三种地区维度，以及 coding（编程工具）、model（模型与 API）、media（音视频与图片生成）三类用途组织，也可按单个服务订阅。提供 Clash/Mihomo、sing-box、Surge、Loon、Quantumult X 等 9 类客户端的格式。README 说明分流顺序需置于 MATCH 兜底规则之前。
+面向代理客户端的 AI 服务分流规则集，每日自动同步。整合 v2fly domain-list-community、MetaCubeX meta-rules-dat 等多源规则并自动比对补漏，结合官方文档纠错。提供海外/中国/全部三档订阅，并按用途（编程工具、模型平台与推理 API、音视频与图片生成）或单个服务组织规则文件，输出 Clash/Mihomo、sing-box、Surge 等 9 种客户端格式。README 给出规则订阅链接、分流顺序配置示例与 jsDelivr CDN 替换方案，规则每日更新并接受贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每日自动同步更新，整合多源规则并补漏纠错
-- 覆盖约 100 个海外与中国 AI 服务的域名规则
-- 支持 9 类代理客户端格式（Clash/Mihomo、sing-box、Surge 等）
-- 可按地区、用途（coding/model/media）或单个服务订阅
+- 覆盖 200+ 海外与中国 AI 服务，按地区/用途/单个服务三维度订阅
+- 输出 Clash/Mihomo、sing-box、Surge 等 9 种客户端格式
+- 整合多源规则自动比对补漏，每日自动更新
+- 提供分流顺序配置示例（含 rule-providers 写法）
 
 ## 适用场景
 
-- 让代理客户端中的 ChatGPT、Claude 等海外 AI 服务走指定节点
-- 只想分流 AI 流量而不影响其他网站路由
-- 为中国 AI 服务（DeepSeek、Kimi 等）单独配置分流策略
+- 给 Clash/Mihomo 配置海外 AI 服务的分流规则
+- 只让 OpenAI 或 Claude 单独走指定策略组
+- 区分中国与海外 AI 服务走不同出口
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: AI 服务分流规则集，每日自动更新。整合多源规则，自动比对补漏，结合官方文档纠错。可按地区、用途或单个服务订阅，适配 Clash / Mihomo、sing-box、Surge、Surfboard、Shadowrocket、Loon
-> L29: |按用途（含海外和中国）|`coding` 编程工具、`model` 模型与 API、`media` 音视频与图片生成|
-> L184: 规则每日自动更新，详见同步状态。欢迎参考贡献指南参与完善。
+> L11: 复制下表中对应的链接地址，添加到客户端的规则集订阅中。只需分流海外 AI 服务时，选择 `global` 即可。
+> L29: |按用途（含海外和中国）|`coding` 编程工具、`model` 模型平台与推理 API、`media` 音视频与图片生成|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `caf8f204a1a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `089df9c479a8` · [字段定义](../../DATASET.md)*

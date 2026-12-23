@@ -1,10 +1,10 @@
 # electricsheephq/heartbeat2
 
-⭐ 427 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
+⭐ 427 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
 
-**给 Hermes agent 增加定时唤醒、监视器与角色管理的插件**
+**为 Hermes 代理提供消息间隙自主唤醒、监视与角色的插件**
 
-HeartBeat 2.0 是 Hermes agent 的插件，让 agent 在消息之间持续工作：支持一次性与周期性 follow-up、基于文件/进程/URL/命令/事件的确定性 watcher（条件满足前不消耗模型调用）、长期角色（带章程与笔记本）以及自主安排工作的 own time 模式。调度存于 SQLite，按墙钟时间恢复；内置每日轮次/消息/花费上限、静默时段、未应答静音等预算控制。需要 Hermes ≥ 0.21.6 与消息网关（或 0.23+ 桌面/TUI），Python ≥ 3.11。
+HeartBeat 2.0 是 Hermes 代理的插件，让代理在消息之间持续工作：一次性提醒、周期性跟进、确定性文件/进程/URL/事件监视器，以及带章程和笔记的常设角色。关键机制：无任务时不调用模型，监视器条件判定零模型开销；调度与声明持久化在 SQLite 中；按日设置模型轮次、消息与支出上限，支持静默时段与未回复静音。需 Hermes ≥ 0.21.6 及消息网关或 Desktop/TUI 会话，Python ≥ 3.11，无需额外 API key。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ HeartBeat 2.0 是 Hermes agent 的插件，让 agent 在消息之间持续工作
 
 ## 能力要点
 
-- 确定性 watcher 在条件满足前不消耗模型调用
-- 调度与声明持久化于 SQLite，重启后错过的触发合并为一次
-- 每日轮次、消息与定价花费上限，静默时段与未应答静音
-- /pulse 命令查看队列、状态与角色桌面
+- 确定性监视器（文件/进程/URL/命令/事件）在条件满足前零模型调用
+- SQLite 持久化调度，重启/休眠后错过触发合并为一次
+- 角色（roles）与自主时间机制，代理自行安排工作节奏
+- 日轮次/消息/支出预算与静默时段护栏
 
 ## 适用场景
 
-- 让 agent 监视构建/日志/URL，仅在变化时主动报告
-- 给 agent 分派长期职责（如维护发布说明）并设每日预算
-- 设置稍后提醒并让 agent 主动发起到期消息
+- 让代理盯测试日志，失败时主动报错
+- 给代理分派发布说明等常设职责
+- 在 Telegram/Discord 等聊天中设置自然语言提醒
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI 代理基础设施/插件
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6e4cf13fa99d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9e4670fd564b` · [字段定义](../../DATASET.md)*

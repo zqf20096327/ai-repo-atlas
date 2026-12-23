@@ -2,9 +2,9 @@
 
 ⭐ 411 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
 
-**为用 Convex 交付应用的开发者提供编码 agent 的技能包**
+**为使用 Convex 开发的编程 agent 提供工作流/安全/写作技能包**
 
-面向使用 Convex 开发应用的开发者，提供 14 个供编码 agent 读取的技能（SKILL.md 格式）：工作流管理（PRD、task.md/changelog.md/files.md 文档同步）、git 安全防护、发布前安全检查（sec-check 密钥扫描与攻击路径验证）、设备应用安全审查（lapis-sec-check）、写作辅助与 PR 证据图生成（pr-evidence）、AI 编码会话统计卡片（wrap）。通过 npx CLI 安装到 Claude Code、Codex、Cursor、OpenCode 等目标目录。Convex API 相关技能已迁至官方，3.0 起仅保留周边交付技能。
+面向 shipping Convex 应用的开发者的 14 个 agent 技能集合：工作流类（PRD、task.md/changelog.md/files.md 文档同步、git 安全防护）、编码类（根因分析、代码风格）、安全类（sec-check 密钥扫描与攻击路径验证、lapis 设备安全审查）、写作与分享类（文章起草、PR 证据截图、编码会话年度卡片）。通过 npx CLI 安装到 Claude Code/Codex/Cursor/OpenCode 等 agent 目录，3.0 起将 Convex API 技能移交官方仓库，只保留非 Convex API 部分。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 14 个 SKILL.md 技能，覆盖工作流、编码、安全与写作四类
-- sec-check 密钥扫描器与攻击路径验证，覆盖泄露密钥、无鉴权函数、prompt 注入等规则
-- pr-evidence 从本地页面截图拼接成标注对比图，默认不上传不发布
-- wrap 读取本地 agent 日志生成 PNG/Markdown/HTML 会话统计卡片
+- 14 个 SKILL.md 技能，覆盖工作流、编码、安全、写作四类
+- npx CLI 自动探测项目中的 agent 目录并安装技能，支持 --target/--link
+- sec-check 自带密钥扫描脚本并审查仓库内其他 agent 技能
+- wrap 读取本地 Claude Code/Codex 等 agent 日志生成 PNG/Markdown/HTML 统计卡片
 
 ## 适用场景
 
-- 用 Claude Code/Codex 等 agent 开发 Convex 应用时规范工作流与文档
-- 部署前或仓库公开前做安全检查
-- 为 issue/PR 生成修改前后对比图
-- 生成个人 AI 编码会话的统计卡片
+- 让编程 agent 按固定流程管理任务、文档与 git 操作
+- 部署或开源前对仓库做安全检查
+- 为 issue/PR 生成前后对比截图证据
+- 统计一周或一年内的 AI 编码会话
 
 ## 场景标签
 
-`编码 Agent` `网络安全` · 领域:编码与开发
+`工作流自动化` `编码 Agent` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Workflow, coding, security, and writing skills for builders shipping Convex apps. By Wayne Sutton.
-> L9: Fourteen skills that teach a coding agent how to run a project: plan before code, keep `task.md`, `changelog.md`, an
-> L80: `--target` takes `claude` (`.claude/skills`), `codex` (`.codex/skills`), `cursor` (`.cursor/skills`), `opencode` (`
+> L6: Workflow, coding, security, and writing skills for builders shipping Convex apps. By Wayne Sutton.
+> L8: Fourteen skills that teach a coding agent how to run a project: plan before code, keep `task.md`, `changelog.md`, an
+> L79: `--target` takes `claude` (`.claude/skills`), `codex` (`.codex/skills`), `cursor` (`.cursor/skills`), `opencode` (`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `62f0d62b7aef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c1a483f85b2a` · [字段定义](../../DATASET.md)*

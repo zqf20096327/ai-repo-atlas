@@ -2,9 +2,9 @@
 
 ⭐ 174 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**面向 AMD Strix Halo 的本地 LLM 推理引擎，提供 OpenAI/Anthropic 兼容 API**
+**面向 AMD Strix Halo 单一 GPU 的本地 LLM 推理引擎与 API 服务**
 
-针对 AMD Ryzen AI Max+ 395（gfx1151）单 GPU 架构的原生 C++/HIP 与 Rust 推理引擎：Rust 服务端进程内加载 EXL3 与 MXFP4 插件，服务 Mistral 5 Nano、Qwen4、Flash-Next、GLM-5.3、DeepSeek-V4.1 五个 MoE 模型家族，输出 OpenAI Chat/Responses 与 Anthropic Messages API。机制包括经目标模型验证的精确投机解码（MTP/DSpark）、带前缀共享与 SSD 卸载的统一动态 GPU KV 池、最多 16 流并发，附 Kilomulti 网关与仪表盘。要求 96–128 GB 统一内存与 ROCm 10.2，README 声明为面向单一 GPU 架构的研究软件。
+为 AMD Ryzen AI Max+ 395（gfx1151）编写的 C++/HIP 与 Rust 推理引擎：Rust 服务端在进程内加载 C++20 ROCm/HIP 的 EXL3 与 MXFP4 插件，本地服务五个 MoE 模型家族，对外提供 OpenAI Chat/Responses 与 Anthropic Messages API，含视觉输入、最多 16 路流。关键机制包括经目标模型校验的精确投机解码（MTP/DSpark/DFlash2）与统一动态 GPU KV 池（前缀共享、暂停恢复、SSD 溢出）。限 Linux x86_64 与 ROCm 10.2，自述为面向单一 GPU 架构的研究软件，默认仅监听 127.0.0.1。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 OpenAI Chat/Responses 与 Anthropic Messages API，含视觉与 --lora
-- 精确投机解码（MTP、DSpark、DFlash2）由目标模型验证
-- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 卸载
-- 源码构建与预编译发布两种安装方式，后者内置私有 ROCm 运行时
+- 进程内加载 ROCm/HIP EXL3 与 MXFP4 插件的 Rust 服务端
+- 精确投机解码（MTP/DSpark/DFlash2），由目标模型校验
+- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 溢出
+- OpenAI 与 Anthropic Messages API，视觉输入与最多 16 路流
 
 ## 适用场景
 
-- 在 AMD Strix Halo APU 上本地部署并服务大型 MoE 模型
-- 为本地模型提供 OpenAI/Anthropic 兼容接口供客户端调用
-- 多客户端并发访问时的 KV 缓存与流式吞吐管理
+- 在 AMD Ryzen AI Max+ 395 机器上本地运行并服务大模型
+- 用 OpenAI/Anthropic 兼容 API 接入本地推理服务
+- 需要长上下文（最高 1M）与多流并发解码的本地部署
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: A native C++/HIP and Rust inference engine for AMD Strix Halo (`gfx1151`), serving Mistral 5 Nano and four other MoE
-> L76: - Rust `crucible` server loads C++20 ROCm/HIP EXL3 and native MXFP4 plugins (`libcrucible_*.so`) in-process.
 > L79: - OpenAI Chat, OpenAI Responses (including Codex `namespace` tools), and Anthropic Messages APIs with vision, `--lo
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d2a2a63c5bb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `38917ff672f5` · [字段定义](../../DATASET.md)*

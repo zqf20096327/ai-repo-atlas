@@ -2,9 +2,9 @@
 
 ⭐ 2,634 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/study8677/awesome-architecture) · [官网](https://study8677.github.io/awesome-architecture/) · 组织维护 · 中文 README
 
-**AI 时代系统架构知识库：教程+架构模板+案例**
+**AI 时代的系统架构教程与真实系统架构图知识库**
 
-一个专注系统架构的开源知识库，内容由三部分组成：40 章架构师教程（含分布式、AI 协同设计、技术栈选型、AI 原生组织等篇章）、31 个真实系统的架构模板（含 Claude Code、Codex、RAG、Agent、推理服务、向量库等 AI 类条目）、6 个从 0 到上线的端到端案例推演。提供中英双语在线阅读站点，另附可在 Claude Code/Cursor/Codex 中使用的交互式架构引导 skill（architecture-copilot）。面向学习架构思维、设计新系统或准备系统设计面试的工程师。
+以「架构而非代码」为定位的开源知识库，内容分三部分：tutorial 提供 40 章架构思维与选型教程（含 AI 原生系统与 AI 协同设计章节）；templates 收录 31 张真实系统的架构地图，覆盖经典系统、AI 原生（RAG/网关/推理服务/向量库）、AI 编码 Agent 与工业嵌入式；cases 提供 6 个从 0 到上线的完整推演案例。全站中英双语，提供在线阅读站点与社区 EPUB，另附可在 Claude Code/Cursor/Codex 中使用的 architecture-copilot 交互式 skill。内容为静态知识，不含可运行代码。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 40 章双语教程覆盖架构思维、分布式、AI 协同与技术选型
-- 31 个真实系统架构模板，含 AI 原生与 AI 编码 Agent 类目
+- 40 章双语架构教程，含 AI 原生组织与 AI 协同设计篇
+- 31 张真实系统架构地图（16 经典 + 5 AI 原生 + 4 AI 编码 Agent 等）
 - 6 个端到端案例推演（抢票、RAG 知识库、编码 Agent 平台等）
-- 配套 architecture-copilot skill 在编码工具中引导架构设计
+- 配套 architecture-copilot skill 供 Claude Code/Cursor/Codex 使用
 
 ## 适用场景
 
-- 系统学习架构思维并对照真实系统练眼
-- 设计新系统时找相近架构模板作起点
-- 准备系统设计面试做系统性复习
-- 在 Claude Code 等工具中获得逐步架构设计引导
+- 系统性学习架构思维并准备系统设计面试
+- 设计新系统前查阅同类系统的架构地图作起点
+- 了解 Claude Code、RAG、Agent 平台等 AI 原生系统的架构模式
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > 一个专注「**架构**」而非「代码」的开源知识库。
-> L42: ├── tutorial/      📚 教程 —— 系统地教你「怎么像架构师一样思考」
-> L150: > 目前共 **31** 个模板(16 经典 / 通用 + 5 AI 原生 + 4 AI 编码 / 自治 Agent + 1 系统提示词架构 + 5 工业 / 嵌入式),每个都在末尾附**真实开源项目 / 工程文档链接**,可顺
+> L44: ├── tutorial/      📚 教程 —— 系统地教你「怎么像架构师一样思考」
+> L152: > 目前共 **31** 个模板(16 经典 / 通用 + 5 AI 原生 + 4 AI 编码 / 自治 Agent + 1 系统提示词架构 + 5 工业 / 嵌入式),每个都在末尾附**真实开源项目 / 工程文档链接**,可顺
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `0025949138a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a1eb18ee9db6` · [字段定义](../../DATASET.md)*

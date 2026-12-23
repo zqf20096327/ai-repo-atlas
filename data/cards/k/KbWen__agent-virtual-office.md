@@ -2,9 +2,9 @@
 
 ⭐ 87 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KbWen/agent-virtual-office) · 个人维护 · 中文 README
 
-**在浏览器中以像素办公室实时展示 AI 编码代理状态的仪表盘**
+**浏览器中的像素办公室：实时可视化 AI 编码 agent 状态**
 
-基于 Node.js 与 React 19 的本地 Web 应用：将 Claude Code、Codex、Gemini CLI 等编码代理映射为像素办公室中的角色，通过状态环、角色行为与活动记录实时反映代理工作状态。通过 npx 从 GitHub 仓库直接运行，或 git clone 后 npm install/dev 运行；提供 setup 命令为 Claude Code、Codex、Gemini CLI 安装生命周期 hooks，也可经 HTTP Status API 手动上报。无托管后端、数据库或 WebSocket。
+Node.js/React 19 构建的浏览器端可视化工具，将 Claude Code、Codex、Gemini CLI 等编码 agent 显示为像素办公室中的角色，状态来自 agent 通过 hooks、HTTP Status API 或文件监听上报的工具事件。提供 Classic/Pixel 两种外观、角色互动（点击/戳/明信片）与活动列表。不托管后端、无数据库或 WebSocket；GitHub dev 启动器无鉴权且默认暴露到 LAN，需用 --no-host 限定本地。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 浏览器内实时像素办公室展示代理状态与活动 roster
-- setup 命令为 Claude Code/Codex/Gemini CLI 一键安装生命周期 hooks
-- 任意工具可通过 HTTP Status API 上报状态
-- 支持 Classic/Pixel 两种外观与简繁中文界面
+- 通过 Claude Code/Codex/Gemini CLI 生命周期 hooks 自动上报状态
+- 任何工具可经 HTTP POST /api/status 手动上报
+- Antigravity 桌面版只读观察本地 transcript.jsonl（需 Node.js ≥ 22）
+- 支持 npx 直接从 GitHub 仓库运行，无 clone 无安装
 
 ## 适用场景
 
-- 同时运行多个编码代理时查看各代理当前状态
-- 在 IDE 侧边栏查看代理近期活动记录
-- 团队部署共享代理工作状态视图（Docker/Nginx/PM2）
+- 编码时在浏览器或 IDE 侧栏看到 agent 的当前状态
+- 为团队部署一个共享的 agent 活动面板
+- 通过 hooks 一条命令接入 Claude Code 项目
 
 ## 场景标签
 
- · 领域:开发者工具/代理状态可视化
+ · 领域:开发者工具/agent 可视化
 
 ## 证据(README 行号)
 
-> L7: **A little office for your coding agents.**
-> L101: ## Connect Your Agent
-> L112: - **Claude Code** → `npx github:KbWen/agent-virtual-office setup` for lifecycle hooks.
+> L104: ## Connect Your Agent
+> L106: The office reacts to any tool that can send an HTTP request:
+> L115: - **Claude Code** → `npx github:KbWen/agent-virtual-office setup` for lifecycle hooks.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `647ed226b701` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0d134e83b696` · [字段定义](../../DATASET.md)*

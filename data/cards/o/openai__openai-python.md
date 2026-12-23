@@ -2,9 +2,9 @@
 
 ⭐ 32,461 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-python) · [官网](https://pypi.org/project/openai/) · 组织维护
 
-**OpenAI API 官方 Python 客户端库：接入 REST API**
+**OpenAI 官方 Python SDK：从 Python 调用 OpenAI REST API**
 
-OpenAI 官方维护的 Python 3.10+ 库，封装 OpenAI REST API 访问：由 OpenAPI 规范生成，包含全部请求参数与响应字段的类型定义，提供同步与异步客户端（基于 HTTPX2，可选 aiohttp 传输）。覆盖 Responses API、流式响应（SSE）、Realtime WebSocket、分页、文件上传、webhook 签名验证与错误处理；支持 API key 及 Kubernetes/Azure/GCP 工作负载身份认证，需 Python 3.10+。
+OpenAI 官方维护的 Python 库，为 OpenAI REST API 提供访问接口，要求 Python 3.10+。由 OpenAPI 规范自动生成，包含全部请求参数与响应字段的类型定义，提供同步与异步（HTTPX2，可选 aiohttp 传输）客户端。覆盖 Responses API、Vision 图像输入、SSE 流式响应、Realtime WebSocket 多模态会话、文件上传、分页迭代、webhook 签名验证，以及 API key 之外的工作负载身份认证（K8s/Azure/GCP 令牌、X.509 mTLS）。PyPI 安装。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ OpenAI 官方维护的 Python 3.10+ 库，封装 OpenAI REST API 访问：由 Op
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,26 +27,26 @@ OpenAI 官方维护的 Python 3.10+ 库，封装 OpenAI REST API 访问：由 Op
 
 ## 能力要点
 
-- 由 OpenAPI 规范生成，全量请求/响应类型定义
-- 同步与异步客户端（HTTPX2 默认，可选 aiohttp）
-- 支持 Kubernetes/Azure/GCP 工作负载身份与 X.509 mTLS 认证
-- SSE 流式响应与 Realtime WebSocket 实时 API 客户端
+- 由 OpenAPI 规范生成的完整类型定义（TypedDict/Pydantic）与同步/异步客户端
+- 支持 SSE 流式响应与 Realtime API（WebSocket 文本/音频双向）
+- 工作负载身份认证：K8s 服务账户、Azure 托管标识、GCP、X.509 mTLS
+- webhook 签名验证与幂等处理（unwrap/verify_signature）
 
 ## 适用场景
 
-- 在 Python 应用中调用 OpenAI 模型生成文本
-- 构建低延迟多模态实时对话（Realtime API）
-- 在云托管环境用短期令牌替代长期 API key 做认证
+- 在 Python 应用中调用 OpenAI 模型生成文本、分析图像
+- 构建低延迟多模态语音对话应用（Realtime API）
+- 在云环境（K8s/Azure/GCP）中用短时令牌替代长期 API key
+- 处理 OpenAI webhook 事件并校验来源签名
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
 > L5: The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+
 > L7: and offers both synchronous and asynchronous clients powered by HTTPX2.
-> L26: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3f0da5be634c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a75346d3302f` · [字段定义](../../DATASET.md)*

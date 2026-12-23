@@ -2,9 +2,9 @@
 
 ⭐ 154 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
 
-**开放权重 LLM 去审查训练与held-out评测的 CLI 流水线**
+**为开发者提供语言模型去审查微调与评测的 CLI 工作流**
 
-面向开放权重语言模型的去审查流水线：通过 attention-only LoRA 蒸馏（Zero-SFT Bounded-IPO）移除模型拒绝行为并保持能力，随后用 held-out 评测套件（audn、HarmBench、MMLU、GPQA、BFCL、RULER 等）验证效果与 KL 偏移。提供 harvest/train/screen/qualify/merge 组合式 CLI，支持 Vast.ai/Modal 远程 GPU 编排，manifest 记录模型与数据集修订以保证可复现，另带 GGUF/NVFP4/EXL3 量化与 Web 审计界面。
+以 5 个命令（baseline/harvest/train/eval/ship）组成端到端工作流，对语言模型进行去审查化处理：在降低拒答、回避与思考段道德化的同时保持能力。提供统一评测套件（KL、audn、HarmBench、MMLU、BFCL、IFEval 等）、held-out 评测数据、Vast.ai/Modal 远程 GPU 编排、GGUF/NVFP4/EXL3 量化构建与人工审计 Web UI，全部配置集中在一个 TOML 文件，manifest 记录可复现的模型/数据修订与指标。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Zero-SFT Bounded-IPO 训练仅改动浮点 attention LoRA，MoE 专家字节不变
-- 评测套件覆盖 HarmBench、CyberSecEval 4、MMLU、GPQA Diamond、BFCL v4、AgentDojo 等基准
-- Vast.ai 与 Modal 远程 GPU 编排，自动销毁与导出下载
-- manifest 记录模型/数据集摘要、种子、GPU 类型与全部指标
+- 5 命令 CLI 覆盖基线、数据采集、训练、评测、发布全流程
+- 统一评测套件含 KL、audn、HarmBench、MMLU、GPQA、BFCL 等多个基准
+- 支持 Vast.ai 与 Modal 远程 GPU 编排及自动回收
+- 支持 GGUF/NVFP4/EXL3 量化构建与量化后资格评测
 
 ## 适用场景
 
-- 对开放权重模型做去审查训练并量化发布
-- 对微调后的 checkpoint 做成套能力与安全性评测
-- 对比两个训练运行的效果差异（McNemar 检验）
-- 通过 Web 界面人工审计残余拒绝样本
+- 对开源模型做去审查化微调并验证能力未下降
+- 用多基准套件系统评测模型检查点
+- 租用远程 GPU 训练并导出量化模型发布
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: A pipeline for uncensoring language models—removing refusals and deflections
-> L15: - **Composable CLI (`harvest`, `train`, `screen`, `qualify`, `merge`)** — the
+> L14: - **5-command CLI (`baseline`, `harvest`, `train`, `eval`, `ship`)** — an
+> L23: - **`remote`** — drives rented GPUs (Vast.ai, or Modal via `--provider modal`)
+> L39: |`spellbreaker/models.py`|Centralized model-family registry (thinking/tool specs, vLLM serving recipes, weight maps
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `95cf59f75b1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `59546b6b7b22` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 156 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/guzhou079-arch/deepseek-harness-android) · [官网](https://github.com/guzhou079-arch/deepseek-harness-android/releases) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness 打包成免 root 直装的安卓 APK**
+**把 DeepSeek Harness 打包成免 Termux 的安卓 APK**
 
-DeepSeek Harness 的安卓移植增强版：通过 APK 安装后填 API Key 即可使用，无需 Termux、root 或电脑。基于上游安卓壳骨架叠加 25 条适配补丁，提供无障碍读屏/点击/输入、虚拟屏中操作其他 App、通知读取、定时任务，27 款技能随包；特色是在手机内完成 javac→d8→打包→签名→发版的自构建链路（构建环境约 193MB 按需下载）。需 Android 8.0+，仅可从本仓库 Releases 更新以免签名冲突丢数据。
+个人制作的 DeepSeek Harness 安卓移植增强版：在上游安卓壳骨架（WebView+Service）之上打 25 条适配补丁。装完填 API Key 即可聊天，提供无障碍读屏/点按/输入、虚拟屏内操作其他 App、通知读取、定时任务，27 款技能随包。特色是能在手机内自建构建链（proot+Alpine+OpenJDK 17）给自己出包、签名、发版。需 Android 8.0+，仅可从本仓库 Releases 更新（签名冲突会导致覆盖安装失败）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ DeepSeek Harness 的安卓移植增强版：通过 APK 安装后填 API Key 即�
 
 ## 能力要点
 
-- 27 款技能随包（本地 RAG、Office 批处理、深度调研等）
-- 虚拟屏运行 AI 任务，主屏不受占用
-- 手机内自构建：javac→d8→重打包→签名→发版
-- 25 条安卓适配补丁含 Shizuku 特权通道与安全加固
+- 无障碍读屏/点击/输入与虚拟屏操作，AI 在虚拟屏干活不占主屏
+- 27 款技能随包（本地 RAG、Office 批处理、网页抓取、深度调研等）
+- 手机内完整自建构建链：javac→d8→重打包→签名→发版
+- 悬浮球/桌宠显示账户余额与消耗、峰谷提醒
 
 ## 适用场景
 
-- 在手机上让 AI 读取屏幕并代替操作其他 App
-- 手机端跑定时任务和本地 RAG 等离线能力
-- 不用电脑即可在手机上构建、签名并发布 APK
+- 手机上直接跑 AI 助手做自动化操作与文档处理
+- 不用电脑在手机上构建和发布自己的 APK
+- 需要 AI 在后台虚拟屏操作其他 App 的场景
 
 ## 场景标签
 
-`RAG` `GUI 自动化` `AI 助手` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: **DeepSeek Harness 装进安卓：一个 APK，不用 Termux、不用 root、不用电脑。**
-> L36: |📱 **手机自动化**|无障碍读屏 / 点击 / 输入、虚拟屏、通知读取、定时任务；AI 在虚拟屏里干活，你的主屏照常用|
-> L131: |项目|**@deepseek-ai/dsh**（DeepSeek Harness）|
+> L19: 装完填个 API Key 就能聊：能读屏、点按、输入、在虚拟屏里操作别的 App，能跑定时任务，27 款技能随包。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `6ddd81b1558d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `90b91e7cdd6a` · [字段定义](../../DATASET.md)*

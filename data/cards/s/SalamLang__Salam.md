@@ -2,9 +2,9 @@
 
 ⭐ 115 · TeX · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
-**支持波斯语/英语关键字、内置页面 DSL 的通用编译型编程语言**
+**面向波斯语开发者的通用/系统编程语言与编译器**
 
-Salam 是静态类型的通用与系统编程语言，内置将 page: 块编译为 HTML/CSS/JS 的领域专用语言，关键字支持英语与波斯语两套。编译器提供五个后端：LLVM、C、自研原生代码生成、JavaScript 输出和字节码 VM/树遍历解释器（解释器无需 C 工具链）。编译器、标准库与工具链均用 Salam 自身实现，通过种子二进制进行自举构建。提供 curl/powershell 安装脚本、 Iranian 网络下的官方 CDN 镜像（带 sha256 校验）、VS Code 等 11+ 编辑器扩展，以及 salam new/init 项目脚手架，支持 web/android/ios/linux/macos/windows 多平台目标。
+Salam 是一门静态类型、可编译的通用编程语言，内建 DSL（page: 块编译为 HTML/CSS/JS），支持英文与波斯语关键词包，定位为面向波斯语使用者与初学者。编译器提供五种后端：LLVM、C、原生机器码、JavaScript 与字节码 VM 解释器；提供 shell/PowerShell/cmd 安装脚本、自建 CDN 镜像（供伊朗等受限网络回退）、salam new/init 项目脚手架，以及 VS Code 等 11 个编辑器的语法高亮集成。编译器、标准库与工具链均以 Salam 自举实现。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Salam 是静态类型的通用与系统编程语言，内置将 page: 块编译�
 
 ## 能力要点
 
-- 五个编译后端（LLVM/C/native/JS/解释器），解释器无需 C 工具链
-- 英语与波斯语双语关键字，编辑器词表由编译器表生成
-- 内置 page: DSL 编译为 HTML/CSS/JS，--platform 覆盖 web 与移动/桌面端
-- 官方 CDN 镜像服务受限网络下载，校验失败自动回退 GitHub
+- 五种执行后端：LLVM/C/native/JS/字节码 VM
+- 支持英文与波斯语两套关键词，面向波斯语用户本地化
+- 自建 CDN 镜像并带 sha256 校验回退机制
+- page: 块编译为 HTML/CSS/JS，支持 web/android/ios/linux/macos/windows 多平台目标
 
 ## 适用场景
 
-- 波斯语母语者用母语关键字学习与编写程序
-- 用一套 page: 代码构建 web、移动与桌面应用
-- 受限网络环境下通过官方镜像下载安装编译器
+- 用母语（波斯语/英语）编写并编译通用程序
+- 初学者入门系统编程
+- 将同一 page: 程序构建为网页与桌面/移动端应用
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `a15bba18d29e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `96cb15e5a392` · [字段定义](../../DATASET.md)*

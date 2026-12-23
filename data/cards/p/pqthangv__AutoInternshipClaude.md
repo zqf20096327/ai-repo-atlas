@@ -2,9 +2,9 @@
 
 ⭐ 445 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pqthangv/AutoInternshipClaude) · 个人维护
 
-**给求职学生：用 Claude/ChatGPT 技能自动找实习、定制简历并填表跟踪**
+**帮求职者的 Claude/ChatGPT 技能：找实习、定制简历、自动填表并跟踪**
 
-由两个 Claude 技能（internship-application、internship-tracker）和一个 Chrome 扩展组成的求职自动化工具集：技能用 Python 完成职位查找与筛选，由 Claude 定制一页简历并生成求职信，Chrome 扩展即时填充常规表单字段，Claude 完成其余填写；tracker 技能维护 tracker.xlsx 记录申请状态。需要付费 Claude 计划、Claude 桌面应用与 Chrome；ChatGPT 路径为 beta。支持 Claude Code 命令行部署。
+由两个 Claude skills（internship-application、internship-tracker）和一个 Chrome 扩展组成：六步流程中，查找与筛选在 Python 中运行，简历定制、填表与记录在 Claude 中完成，扩展即时填充固定字段并记录录入内容，tracker 维护 tracker.xlsx 的状态与跟进。运行需要付费 Claude 计划、桌面应用与 Chrome；也支持 ChatGPT（beta）与 Claude Code 命令行方式。用户负责审核与提交，或授权 Claude 全自动提交。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 两个 Claude 技能：申请定制（简历/求职信/填表/记录）与申请跟踪（tracker.xlsx）
-- Chrome 扩展离线填充常规字段，无需调用 Claude
-- 六步流程：查找/筛选在 Python 运行，定制/填写/记录在 Claude 运行
-- 支持 Claude Code 部署与 ChatGPT beta 路径
+- 两个可上传的 Claude skills：简历定制/事实核查 + 申请状态跟踪（tracker.xlsx）
+- Chrome 扩展不调用 Claude 即可填充固定字段（姓名、联系方式、下拉、是非题）
+- 支持 ChatGPT（beta）与 Claude Code 两种替代运行方式
+- tailor 阶段支持 Overleaf（Tectonic 编译）或 Word 简历
 
 ## 适用场景
 
-- 为多个实习岗位批量生成每岗一份的定制简历
-- 自动填写申请表并逐条记录申请状态与后续跟进
-- 让 Claude 自动提交申请或保留人工审核后再提交
+- 批量向实习职位投递并逐份定制简历与附信
+- 自动填写申请表单并保留逐项录入记录
+- 集中跟踪各申请的状态、跟进与面试准备
 
 ## 场景标签
 
-`AI 写作` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d6cc00a5a0fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `32ac4c792905` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Porabuild/Poracode) · [官网](https://poracode.com) · 组织维护
 
-**多 AI 编码 Agent 的桌面聚合窗口：并排运行与管理**
+**多 AI 编码 agent 的统一桌面窗口：并行运行与编排**
 
-跨平台桌面应用，将 Claude、Codex、Gemini、Copilot 等多个 AI 编码 Agent 汇聚在同一窗口并排运行，支持 TUI/GUI 混合布局、后台会话、会话持久化与检查点回滚。通过 ACP 注册表接入任意 Agent，内置 MCP 服务器让 Agent 操作线程、Git worktree、PR 与调度任务；另含并行对比实验、定时运行、技能市场、本地 Whisper 语音输入、Monaco 编辑器、SSH 远程机器与无 Electron 的独立服务器。用户需自备各 Agent 的订阅与 API key。
+面向同时使用多个 AI 编码 agent 的开发者：把 Claude Code、Codex、OpenCode、Gemini 等十余个 agent 收进一个桌面应用，支持 TUI/GUI 混合、任意分屏布局、后台会话，并提供内置 MCP 服务器让 agent 操作线程、Git worktree、PR 与设置。其他机制包括跨 agent 委派（Crossagents）、多 agent 并行实验与 AI 评审、定时任务、技能市场、本地 Whisper 语音输入、检查点回滚、SSH 远程机器与独立服务器。无遥测默认关闭。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 14+ 个 Agent 并排运行，并可通过 ACP 注册表接入任意 Agent
-- 内置 MCP 服务器：Agent 可创建线程、管理 Git worktree、开 PR、调度任务
-- Crossagents 跨供应商委派与并行实验（AI judge 对比合并）
-- 本地 Whisper 语音输入与 Apache-2.0 许可
+- 支持 14 个以上 AI 编码 agent 及任意 ACP registry 中的 agent，可同屏并行运行
+- 内置 MCP 服务器：agent 可创建线程、管理 worktree、提交 PR、改设置
+- Crossagents 跨 provider 委派与并行实验（AI judge 评选并合并结果）
+- 本地 Whisper 语音输入，音频不出机器
 
 ## 适用场景
 
-- 把多个 AI 编码 Agent 的会话集中到一个窗口管理
-- 同一提示并行跑多个 Agent 并比较结果后合并
-- 在手机或浏览器上远程跟进桌面端的 Agent 会话
+- 在多个 AI 编码 agent 之间切换开发而不开多个终端
+- 同一 prompt 在多个 agent 上并行测试并比较代码结果
+- 用定时任务跑夜间代码评审与依赖巡检
+- 通过手机或浏览器远程跟进桌面上的 agent 线程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `代码审查` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  Run Claude, Codex, OpenCode, Gemini, Grok Build, Kimi Code, Qwen Code, Pi, Qoder, Factory Droid, Antigravity, Comma
-> L14: ## Supported Agents
+> L5:  One window for all your AI coding agents.
+> L36: Poracode ships its own MCP servers. Point any agent at them to create and steer threads, organize projects, list an
 > L116: Install and run any agent from the Agent Client Protocol registry directly from settings.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b4af924a3e64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `14cedd2f8de0` · [字段定义](../../DATASET.md)*

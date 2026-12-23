@@ -1,10 +1,10 @@
 # NeverSight/NeverD
 
-⭐ 472 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/NeverSight/NeverD) · 组织维护 · 中文 README
+⭐ 472 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护
 
-**基于 LLVM 的二进制分析与反编译引擎，供逆向工程师与 AI agent 调用**
+**面向 AI/集成方的二进制分析与反编译引擎（LLVM 构建，WIP）**
 
-NeverD 是一个原生程序与智能合约的分析、反编译引擎，核心机制为 1:1 指令级语义提升：每条指令的语义手工编写，未覆盖指令在严格模式下直接抛错而非跳过。支持 PE/ELF/Mach-O/EVM/SBF 输入，输出 LLVM IR、C、Solidity、Rust 或重写后的二进制；通过统一 C API（libneverd）同时服务 CLI、集成方与 agent。首次构建需本地编译 LLVM fork，耗时约 30–60 分钟；另有可选的 Qt 桌面工作台，处于待验证状态。
+NeverD 基于 1:1 指令级提升构建二进制与智能合约分析反编译引擎：手工编写语义，加载 PE/ELF/Mach-O/EVM 字节码/SBF 程序，输出 LLVM IR、C、Solidity（EVM）、Rust（SBF）或重写后的二进制。CLI、集成方与 agent 共享同一引擎 libneverd，通过纯 C API 提供确定性错误与结构化输出，另提供 C 与 Python SDK。strict 模式默认开启，无法提升的指令抛异常而非跳过；首次构建需本地编译 LLVM fork，耗时约 30-60 分钟；标注为 WIP 项目。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ NeverD 是一个原生程序与智能合约的分析、反编译引擎，核心�
 
 ## 能力要点
 
-- 1:1 指令级语义提升，严格模式下未提升指令抛 UnliftedInstruction 而非跳过
-- 单一流水线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
-- 纯 C API（libneverd）供 CLI、集成方与 agent 共用，输出结构化 JSON
-- 支持 EVM 全部 150 个操作码及 Solana SBF v0–v4
+- 一条流水线多个出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
+- libneverd 纯 C API 供 CLI、集成方与 agent 共享，结构化 C/LLVM IR/JSON 输出
+- 支持多架构与实验性目标：x86-64/i386/AArch64/ARM32/MIPS/RISC-V/PowerPC/SPARC/Xtensa/EVM/SBF
+- 可选桌面工作台：反汇编/图/伪代码/IR/hex 视图，11 种 UI 语言
 
 ## 适用场景
 
-- 把 PE/ELF/Mach-O 二进制反编译为可读的 C 伪代码或 LLVM IR
-- 分析 EVM 字节码并生成 Solidity 源码
-- 通过 patch 命令重写二进制中的机器码
-- 在 agent 工作流中通过 C API 或 CLI 集成二进制分析
+- 将 PE/ELF/Mach-O 二进制提升为 LLVM IR 或反编译为 C
+- 反编译 EVM 合约为 Solidity、SBF 程序为 Rust
+- 为 agent 或集成工具提供二进制分析能力的 C API/SDK
+- 恶意软件与 Claude Code 等安全分析（限合规用途）
 
 ## 场景标签
 
-`网络安全` `代码生成` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ca05ebfe239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `a2fbdf829eda` · [字段定义](../../DATASET.md)*

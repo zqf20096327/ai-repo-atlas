@@ -2,9 +2,9 @@
 
 ⭐ 371 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mlco2/ecologits) · [官网](https://ecologits.ai/) · 组织维护
 
-**为通过 API 调用生成式 AI 的开发者估算能耗与环境足迹**
+**为开发者估算生成式 AI API 调用能耗与环境足迹的 Python 库**
 
-Python 库，追踪经 API 使用生成式 AI 模型时的能耗与环境影响。以 pip 安装后可叠加在 OpenAI 等客户端调用上，估算每次请求的能耗与排放指标。支持与特定 provider 集成的可选安装项，当前覆盖 anthropic、cohere、google-genai、huggingface-hub、mistralai、openai。隶属于 Code Carbon 非营利组织，由志愿者维护并有赞助方支持；本地计算场景则指向同组织的 CodeCarbon。
+EcoLogits 以 Python 库形式提供，通过封装主流模型 API 的客户端调用来追踪能耗与环境影响估算。安装后可配合 openai、anthropic、cohere、google-genai、huggingface-hub、mistralai 等 provider 使用，按需以 extras 方式安装对应集成。项目隶属 Code Carbon 非营利组织，由志愿者维护并获赞助商支持；本地算力的碳核算被指引到姊妹项目 CodeCarbon。采用 MPL-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Python 库，追踪经 API 使用生成式 AI 模型时的能耗与环境影响�
 
 ## 能力要点
 
-- 以 pip 库形式追踪 API 调用生成式 AI 的能耗与环境影响
-- 提供按 provider 的可选集成安装（openai/anthropic/cohere 等）
-- 提供配套工具：EcoLogits API、EcoLogits.js、Calculator
-- 隶属 Code Carbon 非营利组织，由志愿者维护
+- 通过 API 调用追踪生成式 AI 的能耗与环境影响
+- 支持 6 个 provider 的 pip extras 集成（openai/anthropic/cohere/google-genai/huggingface-hub/mistralai）
+- 提供 Colab 入口、文档站与 Discord 社区
+- 生态含 EcoLogits API、EcoLogits.js、Calculator 等配套工具
 
 ## 适用场景
 
-- 在调用生成式 AI API 的应用中估算每次请求的能耗
-- 统计团队使用大模型 API 的环境足迹
-- 本地部署场景改用同组织 CodeCarbon 统计排放
+- 为调用 LLM API 的应用加上能耗与碳排放估算
+- 对比不同 provider 调用的环境足迹
+- 本地算力场景改用 CodeCarbon 做碳核算
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `0fd2da2d3949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af828d27ab63` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 97 · JavaScript · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
 
-**为 AI 编码助手收录 agent 工具的分类清单（848 条，9 类）**
+**AI 编程助手的工具目录：922 条 skills/MCP/插件**
 
-一个 awesome 型聚合清单，收录 848 个可安装组件，按 skills（124）、MCP servers（287）、agent loops（103）、subagents（32）、hooks（28）、plugins（67）、prompts（85）、tools（121）、Claude Code mods（1）九个类别组织，每条目均标注来源开源项目并附 catalog.json 机器可读目录。面向使用 Claude Code、Cursor、Codex、Gemini CLI 等 30+ AI 编码助手的开发者，用于查找与发现生态中的工具资源。README 未给出自身安装命令。
+面向使用 AI 编程助手的开发者的开源组件聚合清单：从真实开源项目收录 922 个可安装组件，分为 Skills（130）、MCP servers（346）、Agent Loops（103）、Agents（32）、Hooks（28）、Plugins（70）、Prompts（85）、Tools（127）、Claude Code Mods（1）共 9 类，按子目录组织并附带 catalog.json 机读目录。声明兼容 Claude Code、Codex、Cursor、Gemini CLI、Copilot 等 30+ 助手。README 未给出安装命令，仅提供目录浏览路径。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 848 个条目分 9 类，每条均注明来源开源项目
-- 每个类别提供 catalog.json 机器可读目录
-- 声明兼容 Claude Code、Cursor、Codex、Gemini CLI 等 30+ 助手
+- 922 个条目全部来自真实开源项目，9 大类组织
+- 每类附 catalog.json 机读目录
+- 346 个 MCP servers 覆盖 20 个类别
+- 声明兼容 30+ AI 编程助手
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 查找可安装的 skills 与 MCP servers
-- 发现社区中的 agent loops 与 subagent 定义
-- 按安全、DevOps 等类别浏览 hooks 与插件
+- 为 Claude Code 或 Cursor 查找可安装的 skills 与 MCP
+- 按类别浏览 agent 工作流与 hooks 生态
+- 通过机读目录做工具生态的批量检索
 
 ## 场景标签
 
@@ -36,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: **848** installable components across **9** categories. Every entry is sourced from a real open-source project. Wor
-> L18: 124 skills across 9 categories: Development (36) · Productivity (22) · Design (14) · Content (13) · Marketing (12) 
-> L34: 287 mcps across 20 categories: Research & Data (41) · Developer Tools (33) · Search (23) · Marketing (22) · Communi
+> L8: Skills, MCP servers, agent workflows, agents, hooks, plugins, prompts, CLI tools, and Claude Code mods for AI coding
+> L10: **922** installable components across **9** categories. Every entry is sourced from a real open-source project. Wor
+> L18: 130 skills across 9 categories: Development (36) · Productivity (22) · Design (15) · Content (15) · Marketing (13) 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d03a41da9489` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6d630e063084` · [字段定义](../../DATASET.md)*

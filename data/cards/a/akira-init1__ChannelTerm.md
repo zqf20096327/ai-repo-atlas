@@ -2,9 +2,9 @@
 
 ⭐ 560 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/akira-init1/ChannelTerm) · 个人维护
 
-**人与 AI agent 共享串口/SSH 终端的调试工具**
+**让人与 AI 客户端共享串口/SSH 终端的调试工具**
 
-Go 编写的 CLI 工具，让人与 MCP 客户端共享同一串口或 SSH 终端会话：双方读取相同设备输出，AI 命令以独立块显示，写租约机制实现轮换操作。支持多 Host 并行管理多块开发板的独立会话、SHA-256 校验的串口文件传输、SFTP/SCP、SSH 密钥管理，以及串口桥/网络/托管 GDB 三种远程调试路径。通过 Releases 压缩包分发，无需安装 Go，注册 AI 客户端为可选步骤。
+用 Go 编写的终端共享工具：本地运行 Host，把串口或 SSH 终端会话通过 MCP 暴露给外部 AI 客户端，人与 AI 可读取同一设备输出并轮流操作板卡，AI 命令在本地以 AI 块标注。功能覆盖 GDB 调试、内核诊断、SHA-256 校验的文件传输、SFTP/SCP、多板多会话 Host 隔离与后台/开机自启。提供 Windows/Linux/macOS 二进制安装，另有 Skills 按调试任务划分。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Go 编写的 CLI 工具，让人与 MCP 客户端共享同一串口或 SSH 终�
 
 ## 能力要点
 
-- 通过 MCP 连接外部 AI 客户端，共享实时串口/SSH 终端
-- 写租约机制：AI 命令完成后人才可输入，AI 写入以独立块显示
-- 一个 Host 管理五个独立会话，支持多 Host 并行调试多块板子
-- 串口文件传输带 SHA-256 校验，另有 SFTP/SCP 独立连接
+- 通过 MCP（HTTP/stdio）接入 Codex、Claude Code 等客户端共享终端会话
+- 串口/SSH/SCP 传输，SHA-256 校验，GDB 与内核诊断 Skills
+- 多板调试：单 Host 五会话，或按项目隔离多 Host
+- 支持 U-Boot 中断、诊断 ZIP 导出、会话 Keep 与空闲超时策略
 
 ## 适用场景
 
-- 让 AI 客户端协助调试开发板的串口控制台
-- 在 U-Boot 短启动窗口内由 Host 自动中断并验证提示符
-- 人与 AI 轮流在共享 SSH 会话中操作板子
-- 跨多台设备并行调试并按别名定位会话
+- 让 AI 客户端帮忙调试开发板串口输出与驱动问题
+- 与 AI 轮流操作同一 SSH 会话排查 Linux 板卡
+- 短启动窗口下让 Agent 中断 U-Boot 并验证提示符
+- 多项目板卡按 Host 隔离共享调试
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/嵌入式调试
 
 ## 证据(README 行号)
 
-> L5: **Debug your board with AI. Stay in the same terminal.**
-> L7: ChannelTerm lets you and your AI client share a live serial or SSH terminal. Read the same device output, follow AI 
-> L167: cterm init --mcp
+> L12: ChannelTerm lets you and your AI client share a live serial or SSH terminal. Read the same device output, follow AI
+> L218: ## ⭐ Connect an AI client
+> L224: Press Enter to select HTTP, then reload the detected clients (Codex, Claude Code, OpenCode or Zoo Code). Keep the 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b8cf8a09c45a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6822917b1fc5` · [字段定义](../../DATASET.md)*

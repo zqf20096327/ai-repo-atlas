@@ -2,9 +2,9 @@
 
 ⭐ 521 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mxyhi/ok-skills) · 个人维护 · 中文 README
 
-**AI 编码 agent 的技能与 AGENTS.md 工作流清单**
+**AI 编码 agent 的技能与 AGENTS.md 玩法合集**
 
-收录并整理 20 个可复用的 SKILL.md 技能目录，面向 Codex、Claude Code、Cursor、OpenClaw 等兼容工具，通过 git clone 到 ~/.agents/skills/ 目录即可使用。技能按研究文档、规划提示、自动化测试、前端设计等用例分类，含文件式规划、文档检索、浏览器自动化、安全审计等；另提供 CLAUDE_AGENTS.md 全局指令模板，部分技能从上游仓库 vendored 并保留原许可。
+策展式的 AI 编码 agent 技能仓库：捆绑 17 个可复用技能目录，覆盖文件式规划、文档查询、浏览器自动化、安全审计、图标检索、TDD 等用途，按场景分类组织并给出触发规则写法。以 git clone 方式装入 ~/.agents/skills 目录即可被 Codex、Claude Code、Cursor 等兼容 SKILL.md 的工具识别；另提供面向 Claude Code 的 CLAUDE_AGENTS.md 全局指令模板。部分技能为 vendor 自上游仓库并保留原始许可；部分技能依赖外部 CLI（ax、gh）或浏览器环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20 个顶层技能目录，clone 后目录布局即符合 AGENTS.md 工作流约定
-- 按用例分类：Research & Docs、Planning & Prompting、Automation & QA、Frontend & Design
-- 提供 CLAUDE_AGENTS.md 全局指令模板（多 agent 偏好、TypeScript 约定等）
-- 部分技能 vendored 自上游仓库并注明来源与提交哈希
+- 17 个可复用技能，按研究文档/规划提示/自动化QA/前端设计分类
+- git clone 至 ~/.agents/skills 即被多款编码 agent 识别
+- CLAUDE_AGENTS.md 提供可合并的 Claude Code/Codex 全局指令模板
+- 标注 vendor 技能的上游来源与保留许可（MIT、CC BY 4.0）
 
 ## 适用场景
 
-- 为多个 AI 编码 agent 沉淀可跨项目复用的技能
-- 在 AGENTS.md/CLAUDE.md 中配置技能触发规则
-- 让 agent 使用浏览器自动化、文档检索、安全审计等能力
+- 为 Codex/Claude Code/Cursor 挑选即装即用的编码技能
+- 维护跨项目可移植的 AGENTS.md/CLAUDE.md 工作流
+- 复用文件式规划、文档查询、浏览器自动化等技能触发规则
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: Curated AI coding agent skills and `CLAUDE.md` / `AGENTS.md` playbooks for Codex, Claude Code, Cursor, OpenClaw, Aut
-> L11: This repo currently bundles **20 reusable skills**, all maintained as top-level skill directories in this repo. Clo
+> L11: This repo currently bundles **17 reusable skills**, all maintained as top-level skill directories in this repo. Clo
+> L124: ### Top-Level Skills
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `391f77c39fc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c0405d2d6b7a` · [字段定义](../../DATASET.md)*

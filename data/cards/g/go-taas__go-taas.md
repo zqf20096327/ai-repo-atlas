@@ -1,10 +1,10 @@
 # go-taas/go-taas
 
-⭐ 101 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护
+⭐ 101 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/go-taas/go-taas) · [官网](https://go-taas.com) · 组织维护 · 中文 README
 
-**面向运营者的 Kubernetes 上 LLM 部署、计量与计费平台**
+**Kubernetes 上的开源 LLM 推理与计量计费平台**
 
-Go TaaS 是一个部署在 Kubernetes 上的开源 LLM 推理与计量计费平台。管理员将开源模型（Qwen、DeepSeek、LLaMA 等）部署到多种异构加速卡上，按模型×卡型定价；Agent 与 SDK 通过 OpenAI 兼容 API 消费模型，平台在网关侧按 API Key 做隔离、token 计量与结算。推理服务以 KServe LLMInferenceService 运行，控制面与数据面网关分离，计量与路由由 Wasm 插件承担；附带用户/管理双控制台、批推理、压测与成本优化建议。
+面向在 Kubernetes 上运营 LLM 服务的平台：管理员将开源模型部署到异构加速卡，按模型×卡类型定价；Agent 与 SDK 通过 OpenAI 兼容 API（/v1/chat/completions）消费模型，网关侧 Wasm 插件完成认证、令牌计量与路由，计量凭证异步结算。控制面/数据面分离为两个独立 Envoy 网关，推理服务以 KServe LLMInferenceService 运行，HAMi 仅用于 GPU 切片。组件包括 taas-server（20+ 微服务单 Deployment）、taas-controller（RabbitMQ 驱动调谐）、PostgreSQL/Redis。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Go TaaS 是一个部署在 Kubernetes 上的开源 LLM 推理与计量计费平�
 
 ## 能力要点
 
-- OpenAI 兼容 /v1/chat/completions 网关，认证、计量、路由在 Wasm 插件内执行
-- 按模型×卡型的价格矩阵，token 计量以防篡改凭证记录并按 API Key 异步结算
-- 基于 HAMI 的 vGPU 切片池，多小推理任务共调度到单卡（binpack/spread）
-- 路由组提供加权/成本优先/延迟优先策略与关键词意图规则
+- OpenAI 兼容推理网关：认证、计量、路由在数据面 Wasm 插件中完成
+- 模型×卡类型价格矩阵、令牌计量凭证、预付费/后付费结算与发票
+- 路由组支持加权/成本/延迟优先策略与关键词意图规则
+- vGPU 切片池、扩缩容至零、批推理与成本优化建议引擎
 
 ## 适用场景
 
-- 在企业内部搭建统一的 LLM 网关并按租户计量计费
-- 将多个异构 GPU 集群上的模型统一注册、定价与发布
-- 对推理服务做批量异步推理与吞吐/延迟压测
+- 在企业 Kubernetes 集群上向内部团队或租户提供按量计费的 LLM API
+- 统一管理多厂商加速卡上的模型部署与推理服务
+- 为 AI Agent 平台提供多租户 API Key 隔离、配额与用量分析
+- 通过提示词库与 Playground 做模型对比与提示词评测
 
 ## 场景标签
 
-`模型网关` `推理引擎` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3: **Token as a Service — an open-source LLM inference and metering/billing platform for AI agents and applications, bu
 > L10: **Go TaaS** is an open-source platform for serving and billing large language models on Kubernetes. Administrators 
-> L98: - The **gRPC Server's single Deployment hosts all 26 microservices** — `auth`, `tenancy`, `account`, `model`, `imag
+> L95: - Inference traffic flows **Envoy data plane → Wasm plugin (auth · rate limits · metering · routing) → model-router
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cb12008afc85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `45e49284894f` · [字段定义](../../DATASET.md)*

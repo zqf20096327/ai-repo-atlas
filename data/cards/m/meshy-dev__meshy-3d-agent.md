@@ -1,16 +1,16 @@
 # meshy-dev/meshy-3d-agent
 
-⭐ 174 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护
+⭐ 174 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meshy-dev/meshy-3d-agent) · 组织维护 · 中文 README
 
-**为 agent 提供 Meshy 3D 生成与 3D 打印技能集**
+**让 AI agent 调用 Meshy 平台生成 3D 资产与准备打印的技能包**
 
-驱动 Meshy CLI（npm 安装的原生二进制）与 Meshy v2 API 的一组 agent 技能（SKILL.md 指令与参考，不含运行时脚本），覆盖两个工作流：3D 生成（文本/图像/2D/动作输入、贴图、重网格、UV、绑定与动画、格式转换）与 3D 打印（白模、多色 3MF、分析修复、切片器准备）。会话中若存在 Meshy 托管 MCP 服务器工具则优先调用。要求付费 Meshy 计划，生成消耗 credits；本地打印处理无需账号。提供 Claude Code/Cursor/Codex 等主机安装方式与浏览器 OAuth 登录。
+为 Claude Code、Codex、Cursor、OpenClaw 等 agent 主机提供两个 SKILL.md 技能：meshy-3d-generation（文/图/2D/动作生成 3D、纹理、重网格、UV、绑骨动画）与 meshy-3d-printing（白模、多色 3MF、分析修复、切片器对接）。技能本身只是指令与参考、无内置脚本，通过驱动 Meshy CLI（npm 安装的原生二进制）调用 Meshy v2 API；会话中若列出 Meshy 托管 MCP 服务器工具则优先使用。CLI 需付费 Meshy 计划（Pro 及以上），生成消耗 Meshy 积分；本地打印处理不需账号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 两个技能工作流：3D 生成与 3D 打印准备，基于 Meshy CLI 与 v2 API
-- 支持托管 MCP 服务器与 CLI 的自动分工（SKILL.md 内 How to run it 规则）
-- 浏览器 OAuth 登录，凭据加密存储，技能不读取或打印令牌
-- 仓库兼作 Cursor 插件，含内嵌预览规则
+- 两个技能覆盖 3D 资产生成与 3D 打印准备两条工作流
+- 驱动 meshy-cli 原生二进制并可选搭配 Meshy 托管 MCP 服务器
+- 浏览器 OAuth 登录，凭证由 CLI 加密存储，技能不读取/打印令牌
+- 支持中国站点（api.meshy.cn）与 --region cn 登录
 
 ## 适用场景
 
-- 通过 Claude Code 等对话把照片转成带贴图的 GLB 模型
-- 为 3D 打印准备白模或多色 3MF 并接入切片器
-- 在 agent 会话中查询余额、估算 credits 并在预算内执行生成任务
+- 让 agent 把照片转成带纹理的 GLB/FBX 模型文件
+- 在 agent 会话中完成缩放、LOD、格式转换等模型处理
+- 准备 3D 打印：重缩放 OBJ、生成多色 3MF、对接切片器
 
 ## 场景标签
 
- · 领域:3D 生成/AI agent 技能
+ · 领域:3D 内容生成/agent 技能
 
 ## 证据(README 行号)
 
 > L3: Meshy skills for creating digital assets and preparing 3D prints. The skills drive
-> L4: **Meshy CLI 1.x** (1.1.1 or later, `meshy`), a native binary installed with npm, and the Meshy v2
-> L20: Paste this into Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, Meta Muse or another agent:
+> L78: |meshy-3d-generation|Text/image/2D/motion, textures, remesh, conversion, sizing, UV, rigging and animation|
+> L104: Meshy's hosted MCP server gives an agent Meshy's tools with nothing to install: generating,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `7879323432db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `619f324ec75f` · [字段定义](../../DATASET.md)*

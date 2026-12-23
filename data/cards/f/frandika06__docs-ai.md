@@ -1,10 +1,10 @@
 # frandika06/docs-ai
 
-⭐ 252 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护
+⭐ 252 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/frandika06/docs-ai) · 个人维护 · 中文 README
 
-**给 AI 编码 agent 的即用型 AGENTS.md 规则手册**
+**给 AI 编码 agent 的即插 AGENTS.md 规则集**
 
-一份以纯 Markdown 编写的 AGENTS.md 规则集，复制 ai-rules/ 文件夹到项目根目录后，被 Claude Code、Codex、Cursor、Gemini CLI 等支持读取 AGENTS.md 的编码 agent 加载执行。规则覆盖 git 分支与提交约束、OWASP/ISO 27001 安全基线、UUID 主键数据模型、先计划后编码与 QA 门槛、分层文档同步，并要求 agent 的输出文档写入独立目录且不得改动规则本身。提供 9 种使用场景说明与英文/印尼文双语版本，自定义需通过 PROJECT_CONFIG 与 STANDING_RULES 文件而非修改规则集。
+一份可复制的 Markdown 规则集（ai-rules/ 文件夹），放入项目根目录后被 Claude Code、Codex、Cursor、Gemini CLI 等 AI 编码 agent 读取，约束其工作流程：先写规格再编码、测试通过才算完成、默认应用 OWASP/ISO 27001 安全基线、UUID 主键等数据模型规范、提交与分支流程规则。各工具的专属入口文件（CLAUDE.md 等）通过一行指针统一指向 AGENTS.md。支持 9 种工作场景（新项目、旧系统改造、合并、维护、服务器运维等），规则集本身对 agent 只读，定制写入独立配置文件。提供英文与印尼文两个版本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一 AGENTS.md 规则源，其他入口文件通过一行指针指向同一规则
-- 内置 OWASP Top 10/ASVS L2/ISO 27001 安全与合规基线规则
-- 先写规格再编码、测试证据前置的 QA 门槛机制
-- 提供新项目、遗留系统改造、合并、运维等 9 种场景的提示词示例
+- 单文件夹复制安装，兼容任何能读取 AGENTS.md 的 agent
+- 默认安全基线：OWASP Top 10/API Security/ASVS L2/ISO 27001
+- 9 个预定义场景提示词：新项目、旧系统审计、合并、维护、服务器运维等
+- check.sh 一条命令检查文件放置、暂存文件、密钥与文档时效
 
 ## 适用场景
 
-- 在新项目中让 AI 编码 agent 按固定工程规范工作
-- 用 agent 审计并重写无文档的遗留应用
-- 让 agent 管理服务器并生成运维与审计报告
-- 将现有散乱文档迁移到统一的项目文档结构
+- 新项目让 AI agent 按统一规范从规划开始开发
+- 审计并迁移无文档的遗留系统
+- 对已有项目补充规划与文档结构而不改动代码
+- 用 agent 做服务器运维并留档
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L3: Works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Oh My Pi (omp), Windsurf, Cline, Roo Co
-> L5: AI coding agents are fast, but left on their own they skip planning, forget tests, reach for auto-increment IDs and 
 > L20: `docs-ai` is a drop-in rulebook that makes AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Copilot, OpenC
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `29a0707e85c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9ae1a41fa394` · [字段定义](../../DATASET.md)*

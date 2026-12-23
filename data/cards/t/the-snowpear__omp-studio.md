@@ -2,15 +2,15 @@
 
 ⭐ 353 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 个人维护 · 中文 README
 
-**oh-my-pi AI 编程 Agent 的跨平台桌面工作台 GUI**
+**oh-my-pi 编程 Agent 的桌面工作台：多窗口对话与代码审查**
 
-oh-my-pi（omp）编程 Agent 的开源桌面外壳，支持 Windows/macOS/Linux。提供可拖拽停靠的多窗口工作台：多场对话并排、子 Agent 集中管理（Agent Hub）、Git/Worktree、终端、聊天浏览器、电脑操作、SSH/WSL 2 远程工作区、MCP 动态挂载、语音听写与评测工作区。模型与登录沿用 OMP 的 models.yml/omp login，仓库不内置供应商密钥。另有可独立启动的 Web 工作台，支持局域网 HTTPS 与设备配对。提供安装包与源码运行两条路径。
+面向 oh-my-pi（omp）AI 编程 Agent 的开源桌面 GUI 与可编排工作台，支持 Windows、macOS 与 Linux。核心机制是把对话、Git、终端、浏览器等工具做成可拖拽吸附、停靠与浮窗化的窗口，并提供 Agent Hub 管理子 Agent、按回合保存快照的 Time Travel 恢复、统一模型配置与 Skills/Plugins/MCP 管理中心。模型与登录沿用 OMP 的 models.yml / omp login，仓库不内置供应商密钥；桌面端提供安装包，也可从源码运行或以独立 Web 工作台在浏览器中使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@ oh-my-pi（omp）编程 Agent 的开源桌面外壳，支持 Windows/macOS/Linux
 
 ## 能力要点
 
-- 可拖拽为浮窗、分屏、独立系统窗口的工作台布局，重启后恢复
-- Agent Hub 集中查看主对话与子 Agent 状态、Token 用量与花费
-- 按回合保存工作区快照的 Time Travel 恢复功能
-- 独立 Web 工作台支持局域网 HTTPS、设备配对与撤销授权
+- 可拖拽编排的窗口化工作台：浮窗、分屏吸附、布局模板、重启后恢复
+- Agent Hub 集中查看主对话与子 Agent 的状态、Token 用量与花费
+- Time Travel 按回合快照，可分别恢复代码或对话
+- 独立 Web 工作台：局域网 HTTPS、设备配对与接管
 
 ## 适用场景
 
-- 在桌面端并行运行多个编程 Agent 并审查代码改动
-- 通过 SSH/WSL 2 在远程项目上运行 Agent、编辑文件和使用 Git
-- 用手机或浏览器在局域网内接管本地会话
-- 集中管理 MCP、Skills、插件与模型供应商账户
+- 并行运行多个编程 Agent 并集中跟进任务与审批
+- 在同一工作台内审查 Agent 的文件改动并完成 Git 操作
+- 通过 SSH/WSL 2 在远程项目上运行 Agent
+- 局域网内用手机或平板接管桌面上的会话
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `34e716f0902f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5bacc8088917` · [字段定义](../../DATASET.md)*

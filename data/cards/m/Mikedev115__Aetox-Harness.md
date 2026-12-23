@@ -2,9 +2,9 @@
 
 ⭐ 154 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护 · 中文 README
 
-**让 AI agent 在本机真实终端/浏览器中完成任务的桌面工作台**
+**让 AI 在本机真实终端/浏览器中执行任务的桌面 harness**
 
-Aetox harness 是一个让 AI 在用户电脑上实际操作的桌面环境：读取项目、规划步骤，通过真实终端、真实浏览器执行，直接写出文档与代码文件，并在报告完成前运行项目自身测试自检。支持 Assistant（文件/文档/网页）与 Code（项目文件夹）两种模式，记忆按项目分节点索引，skills 与 MCP 工具以名称+摘要形式按需加载（progressive disclosure），附带 63 个 skills、37 个 /commands 与 152 个 MCP 服务器目录。自带 Thai/English/Chinese 三语公文排版模板与电子表格写入器。模型自带（BYOM），数据留在本机。
+Aetox harness 是一个桌面应用环境，AI 在其中读取项目、规划步骤、使用真实终端与浏览器、写入文档或编辑代码，并在声明完成前自行检查（运行测试、读取语言服务器错误、打开生成的页面）。上下文架构将记忆拆分为带索引的节点，技能与 MCP 工具以名称形式驻留，按需加载正文；以技能（SKILL.md）、提示词（prompts/）、worker、房间等文件形式支持自定义扩展。通过 Microsoft Store、Windows 安装包、Scoop、便携 zip 或 Linux 渠道分发，模型由用户自备（账号登录、API key 或本地 LM Studio/Ollama）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Aetox harness 是一个让 AI 在用户电脑上实际操作的桌面环境：�
 
 ## 能力要点
 
-- 五步执行流程：读取→规划→逐步执行→自检（运行测试/浏览器点验）→如实报告
-- 上下文按需加载：工具与技能仅以名称进提示词，细节任务打开时才载入
-- 内置 Thai（TH Sarabun New）、English、Chinese GB/T 9704-2012 三语公文排版与 .docx/.xlsx/.pptx 写入器
-- BYOM：可登录 ChatGPT、GitHub Copilot、OpenRouter 或连接本机 LM Studio/Ollama
+- 真实终端、浏览器、.docx/.xlsx/.pptx 写入器，完成前运行测试并如实报告未验证项
+- 上下文按需加载：工具保留为索引与名称，token 成本最高降 10×，152 个 MCP 服务器待装
+- 内置 61 个技能与 37 条 /commands，支持自定义 SKILL.md、提示词与 worker 打包
+- 按语言页面标准生成文档（泰文印刷标准、GB/T 9704-2012 公文）并回读打印件校验
 
 ## 适用场景
 
-- 让 agent 在真实项目里改 bug 并跑测试验证后才交付
-- 把会议录音转写整理成带时间点与负责人的行动项文件
-- 按各国公文标准生成可打印的报价单/报告/函件
-- 构建多步网页调研任务并输出对比表格 .xlsx
+- 让 AI 在真实项目里修 bug 并跑通项目自身测试后再交付
+- 把会议录音转写为带时间戳的决定与行动项文件
+- 按泰/中/英页面标准生成可打印的报价单、公文与报告
+- 驱动浏览器做多竞品调研并产出 .xlsx 对比表
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `语音识别` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: Aetox harness is the environment that lets AI actually work on your computer — it reads the project, plans, then wor
+> L91: |**3. Works step by step**|Edits files, writes migrations, runs commands, calls the MCP servers you connected, driv
 > L77: 2. **Connect a model.** Open **Settings › Models** and sign in with ChatGPT, GitHub Copilot or OpenRouter, or paste
-> L159: - **Hands.** A real browser with its own tabs and profile, a real terminal, real writers for `.docx`, `.xlsx` and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `6b168cb7d9b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `18b654a56c8c` · [字段定义](../../DATASET.md)*

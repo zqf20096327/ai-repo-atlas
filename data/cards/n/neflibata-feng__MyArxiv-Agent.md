@@ -2,43 +2,43 @@
 
 ⭐ 119 · Python · Apache-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/neflibata-feng/MyArxiv-Agent) · [官网](https://myarxiv.2006.site) · 个人维护 · 中文 README
 
-**个人 arXiv 论文自动化知识空间模板：抓取、筛选、归档与笔记**
+**arXiv 论文个人知识空间：抓取筛选归档并提供研究 Agent 问答综述**
 
-由个人维护的 arXiv 论文知识空间：通过 GitHub Actions 每日定时抓取指定领域（默认 AI Agent）的 arXiv 论文元数据写入 SQLite，经 Inbox.md 人工筛选后自动归档至 Papers/ 并生成 Notes/ 笔记模板与目录索引；配置集中在 config.yaml，支持环境变量覆盖。可作为 fork 模板建立独立仓库，并提供 GitHub Pages 网页版（依赖 PAT 鉴权）。agent/ 目录沉淀文献综述、文档转换、引用管理等 skill 模块，标注为开发中且未与主流程强绑定。仓库声明一般不接受贡献。
+基于 GitHub 模板仓库的 arXiv 论文个人知识空间：定时抓取 arXiv API 论文入 SQLite 数据库与 Inbox，人工勾选后自动归档并生成笔记与目录，可发布网页客户端通过 PAT 连接仓库。研究助手在 GitHub Actions 中运行，支持基于反馈排序的论文推荐（不训练模型）、本地资料与 arXiv 在线检索的研究问答、引用须来自本次检索的综述草稿，任务有 token 预算与 25 分钟时限。模型密钥存于 GitHub Secrets。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | Apache-2.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `library` | 以包/库形式分发 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每日定时抓取 arXiv 论文元数据并按 ID 去重写入 SQLite
-- Inbox.md 筛选后自动归档至 Papers/ 并生成笔记模板与目录索引
-- config.yaml 集中配置，支持 ARXIV_AGENT__ 前缀环境变量覆盖
-- agent/ 目录含文献综述、MarkItDown 转换、OpenAlex 检索、引用管理等 skills（开发中）
+- GitHub Actions 定时抓取 arXiv 论文，SQLite 保存完整状态
+- 研究 Agent 支持论文推荐、资料检索、研究问答与综述草稿
+- 网页客户端通过 GitHub PAT 连接私有/公开仓库，笔记经 PR 保存
+- 综述引用须来自本次检索，预算与用量由供应商统计控制
 
 ## 适用场景
 
-- 我每天想自动追踪某个领域的最新 arXiv 论文并筛选阅读
-- fork 一个模板搭建自己的论文归档与研究笔记仓库
-- 通过网页版在浏览器中筛选与管理论文 Inbox
+- 长期跟踪自己关注领域的 arXiv 新论文并归档笔记
+- 输入研究问题让 Agent 检索本地笔记与 arXiv 并生成综述草稿
+- 通过反馈排序获得个性化论文推荐
 
 ## 场景标签
 
-`科研工具` `知识库管理` · 领域:知识与检索
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L11: - 这是一个由 **neflibata-feng** 个人维护和自用的 arXiv 论文知识空间，用于自动整理 AI Agent 相关论文、筛选阅读内容并持续撰写研究笔记。
-> L62: 1. **每日抓取**：每日固定时间（默认为北京时间9：25）自动抓取特定领域（默认为AI Agent）的最新论文并写入 SQLite。默认最大抓取量为每日最新的150篇论文，且按 arXiv ID 去重。
+> L6: 由 @neflibata-feng 开发的开源 arXiv 论文个人知识空间：抓取、筛选和归档论文，管理阅读笔记，并通过完整的研究 Agent 完成个性化推荐、资料检索、研究问答和综述草稿。
+> L119: 研究助手在 GitHub Actions 中执行任务，网页用于配置、发起研究和查看结果。支持基于兴趣与可撤销反馈的论文推荐、本地资料与 arXiv 检索、研究问答、结构化综述，以及确认后创建笔记 PR。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `8eea2fa553eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `05e65b966978` · [字段定义](../../DATASET.md)*

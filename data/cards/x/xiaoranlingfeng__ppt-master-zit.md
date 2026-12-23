@@ -2,15 +2,15 @@
 
 ⭐ 194 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoranlingfeng/ppt-master-zit) · 个人维护 · 中文 README
 
-**本机 ComfyUI 配图的 PPT 生成技能，产出可编辑 PPTX**
+**ppt-master 分支：本地 ComfyUI 为 PPT 配图，无需 API Key**
 
-ppt-master v6.11.0 的 fork，整条可编辑 PPTX 生成工作流与上游一致，差异在于把 AI 配图后端替换为本机 ComfyUI：默认 Qwen-Image-2.1 文生图（7B DiT int8 + Qwen3-VL 8B int8，原生 RGBA），可按 deck 切换 MOSS-Image SFT 与 Z-Image Turbo。通过 D0–D9 访谈门禁逐项确认大纲、页数、动效与模型选择，导出后经 PDF 逐页渲染校验，支持 manifest 断点续跑与参考图 DAG 排序。以 agent 技能目录形式安装，无需 API Key。
+ppt-master (v8.0.1, MIT) 的个人机分支，可编辑 PPTX 生成流程与上游一致，差异在图片后端：默认接入本机 ComfyUI 运行 Qwen-Image-2.1 文生图工作流，另可按 deck 切换 MOSS-Image SFT 与 Z-Image Turbo 工作流。提示词可声明透明区域以配合版式；导出后经 PDF 转换与逐页检查门；带 prompt 签名清单以支持断点续跑。使用需自装 ComfyUI 及对应模型权重文件；Qwen/MOSS 权重许可禁止未经协议的商业使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ ppt-master v6.11.0 的 fork，整条可编辑 PPTX 生成工作流与上游一�
 
 ## 能力要点
 
-- 三个本地 ComfyUI 工作流可按 deck 通过 COMFY_MODEL 切换
-- ComfyUI 未运行时自动启动集成包并可打开 Web UI
-- manifest 签名续跑：编辑单个 prompt 不必重渲整套 deck
-- 导出后经 soffice 转 PDF 并用 pymupdf 逐页校验
+- 本地 ComfyUI 后端默认启用，无需 API Key，数据不出本机
+- 三种本地文生图工作流可选：Qwen-Image-2.1 / MOSS-Image SFT / Z-Image Turbo
+- RGBA 透明度驱动的版式控制（为幻灯片文字预留空区）
+- manifest 续跑机制避免单次编辑触发全 deck 重渲染
 
 ## 适用场景
 
-- 在个人机器上离线生成带 AI 配图的可编辑演示文稿
-- 不希望 prompt 离开本机的隐私敏感配图场景
-- 需要用参考图控制版面留白与透明 PNG 素材的幻灯片制作
+- 在无云端 API 的环境为本机生成的 PPTX 配图
+- 需要可编辑 PPTX 交付且配图全本机生成的场景
+- 想按 deck 切换不同本地文图模型的演示制作
 
 ## 场景标签
 
-`工作流自动化` `图像生成` · 领域:效率与自动化
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: **PPT Master + local ComfyUI image backend.** This is a personal-machine fork of ppt-master (v6.11.0 + `f266a329`, 
-> L18: |Generation engine|cloud models|local ComfyUI = **Qwen-Image-2.1** (7B DiT int8 + Qwen3-VL 8B int8, native RGBA) by
+> L11: **PPT Master + local ComfyUI image backend.** This is a personal-machine fork of ppt-master (v8.0.1, `9b53ddce`, MI
+> L53: 2. Drop this folder into your agent's skills directory (e.g. `~/.hermes/skills/`, `~/.agents/skills/`), or use it w
+> L56:    IMAGE_BACKEND=comfyui
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6bfc3f8b2380` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d8602190ffd1` · [字段定义](../../DATASET.md)*

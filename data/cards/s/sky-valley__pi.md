@@ -2,9 +2,9 @@
 
 ⭐ 103 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sky-valley/pi) · 个人维护
 
-**pi 多提供商 LLM API 与编码 Agent 的纯 Go 移植**
+**pi 的纯 Go 移植：多 provider LLM API、agent 循环与编码 agent CLI**
 
-将 pi（统一多提供商 LLM API、agent 循环运行时与编码 Agent CLI）完整移植为惯用 Go，无需 Node.js 运行时。包含 ai（消息/工具/模型目录与 SSE 提供商实现）、agent（AgentLoop、工具调度、steering 队列）、coding（8 个内置编码工具、会话 JSONL 持久化、AGENTS.md 上下文）与 pi CLI（REPL、会话恢复）。面向 Go 技术栈的开发者，提供 SDK 门面以嵌入自有应用；TUI 与部分提供商 API 尚未移植。
+将 Mario Zechner 的 pi（pi-ai 统一多 provider LLM API、pi-agent-core agent 循环、pi-coding-agent CLI）移植为纯 Go，无需 Node.js 运行时，面向希望在 Go 技术栈中原生运行 pi 的团队。包含统一流式协议、带工具调用的 agent 运行时、八个内置编码工具、JSONL 会话持久化、SDK 门面（coding.NewSession）、SSH 远程执行环境模块，以及用于与上游逐字节对比的 difftest 差分验证。未移植上游的交互式 TUI、扩展运行时及部分依赖第三方协议的 provider。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一多提供商 LLM API，内置 1,599 个聊天模型目录（42 提供商）
-- Anthropic/OpenAI（双 API）/Google 提供商的 SSE 请求构造与解析
-- Agent 循环运行时：顺序/并行工具执行、hooks、steering/follow-up 队列
-- 编码 Agent 的 8 个内置工具与 JSONL 会话持久化、会话恢复
+- 统一多 provider LLM API，覆盖 999 模型目录（Anthropic Messages、OpenAI Chat Completions/Responses、Google Gemini 的 SSE 实现）
+- agent 运行时：AgentLoop、工具调用、steering/follow-up 队列、串行+并行工具执行、hooks
+- 编码 agent：read/write/edit/bash/powershell/ls/find/grep 八个内置工具，AGENTS.md/CLAUDE.md 上下文与 Agent Skills 支持
+- SDK 门面 coding.NewSession：自定义工具、流式订阅、会话持久化/恢复与上下文压缩
 
 ## 适用场景
 
-- 在 Go 项目中嵌入多提供商 LLM 调用与 Agent 会话
-- 在无 Node.js 环境运行 pi 式编码 Agent
-- 通过 difftest 差分基准核验与上游 pi 的行为一致性
+- Go 技术栈团队在不引入 Node.js 的情况下嵌入 pi 的编码 agent
+- 为应用构建跨 Anthropic/OpenAI/Google 的统一 LLM 调用层
+- 通过 SSH 远程执行环境在远程主机上运行 agent 文件/命令操作
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: |`ai`|`@earendil-works/pi-ai`|Unified multi-provider LLM API: message/content/tool/model types, the channel-based `
-> L23: |`coding`|`@earendil-works/pi-coding-agent`|The coding agent: the eight built-in tools (`read`, `write`, `edit`, `b
+> L4: > unified multi-provider LLM API, the `pi-agent-core` agent loop, and the `pi-coding-agent` CLI —
+> L8: harness and self-extensible coding agent — built so heavy Go shops can run pi natively
+> L22: |`agent`|`@earendil-works/pi-agent-core`|The agent runtime: low-level `AgentLoop`, the stateful `Agent` with tool c
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `89d38dbfee7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `46412c4b35a5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 329 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**免费 LLM API 每日更新清单：按质量评分排序并标注数据政策**
+**每日更新的免费 LLM API 清单：按质量评分排名并标注数据用途**
 
-每日更新的免费 LLM API 清单：以可复算的评分文件（基准测试与 LM Arena 评分混合）对模型排序，并标注各免费端点的服务方是否可能用用户提示训练、保留时长、上下文/输出上限、工具支持与当天是否可用。数据以 models.json 形式提供并保留每日快照，模型 id 为 OpenRouter id，可直接用于 OpenAI SDK、LiteLLM 与 Cline 等编码工具。README 另附各直连服务商的免费额度与限制表。
+收录当前可用的免费 AI 模型（免费 LLM API），每日由仓库内的评分脚本重新排名；评分基于公开 benchmark 指数与 LM Arena 评分的混合公式（55/45），无测量数据时按模型家族或参数规模折算。每行标注服务方是否可能用用户 prompt 训练、保留时长、上下文窗口、是否支持工具调用及当日可用状态。数据以 models.json 输出并保留每日快照，可用 curl/jq/Python 读取。附各免费服务商的 base URL、限额与条款对照表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每日重新生成的 models.json 评分数据与历史快照
-- 标注每个免费端点的提示词训练政策与保留时长
-- 评分方法为可读可运行的纯函数脚本，支持自行调整权重
-- 附 OpenRouter/Groq/Google AI Studio 等直连端点的免费额度表
+- models.json 每日再生，含评分输入与每日快照，可直接以 JSON 读取
+- 标注每个免费端点的服务方数据政策（是否用 prompt 训练、保留时长）
+- 评分方法为可读可重跑的纯函数脚本，权重可自行修改后提交
+- 附 OpenRouter/Groq/Google AI Studio 等服务商的限额与条款对照表
 
 ## 适用场景
 
-- 挑选支持工具调用且不训练用户数据的免费模型
-- 在应用中以 OpenRouter id 直接接入免费模型端点
-- 按项目需求重新计算或调整免费模型排名
+- 为项目挑选当前可用的免费 LLM API 并比较限额与数据政策
+- 以 JSON 数据方式在脚本中自动选取当日最佳免费模型
+- 避免把客户数据发给会用 prompt 训练的服务方
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: **A daily-updated list of every free AI model (free LLM API) available right now,
 > L26: - **It is data, not just a page.** `data/models.json` is
-> L32: ## Free models (auto-updated daily)
+> L34: > Last updated: **Tue, 22 Dec 2026 11:08:26 UTC** · 15 free chat models · ranked by the open score in this repo · f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d1faef4a0cbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4441a1784ee7` · [字段定义](../../DATASET.md)*

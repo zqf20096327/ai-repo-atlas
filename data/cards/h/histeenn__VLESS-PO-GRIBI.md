@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/histeenn/VLESS-PO-GRIBI) · [官网](https://t.me/histeenn) · 个人维护
 
-**面向俄语用户的免费 VPN 服务器订阅配置聚合清单**
+**面向俄罗斯用户的免费 VPN 订阅配置聚合清单**
 
-该项目自动从 25 个公开来源收集并检查免费 VPN 服务器配置，每 3 小时通过 GitHub Actions 更新一次，以 25 个订阅文件（1.txt–25.txt）的形式提供约 4400+ 个 VLESS/Shadowsocks 等协议的服务器条目。README 按 Android（v2rayNG）、iOS（V2Box）、Windows（Throne）、Linux（NekoRay）分别给出订阅导入、更新与连接的操作步骤，并列出 19 个上游来源。声明仅供教育与技术学习用途。
+该项目通过 GitHub Actions 每 3 小时自动从 25 个公开来源收集并检测免费 VPN 服务器（VLESS/V2Ray/Shadowsocks 协议），当前收录约 4400+ 个节点，以 25 个原始订阅文件形式发布，可直接导入 v2rayNG（Android）、V2Box（iOS）、Throne（Windows）、NekoRay（Linux）等客户端。README 提供各平台的订阅导入、更新与连接操作步骤，并声明项目仅供教育与技术学习，不鼓励违反所在国法律。注意：SS 协议因被限速可能暂不可用。
 
 ## 筛选速览
 
@@ -20,20 +20,19 @@
 
 ## 能力要点
 
-- 25 个订阅文件，收录约 4400+ 个服务器条目
-- 每 3 小时经 GitHub Actions 自动收集与更新
-- 覆盖 Android/iOS/Windows/Linux 四平台的客户端使用步骤
-- 列出 19 个上游来源清单
+- GitHub Actions 每 3 小时自动收集并验证免费 VPN 节点
+- 25 个来源、约 4400+ 服务器，按文件提供原始订阅链接
+- 覆盖 v2rayNG/V2Box/Throne/NekoRay 四平台的导入与使用教程
 
 ## 适用场景
 
-- 在 v2rayNG/V2Box 中导入订阅获取免费代理节点
-- 需要定期自动更新的代理配置列表
-- 整理与追踪多个公开代理配置来源
+- 在 v2rayNG/V2Box 等客户端导入免费订阅节点
+- 定期刷新订阅获取可用的代理服务器
+- 查看多个开源节点收集仓库的来源清单
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:网络工具/代理配置聚合
 
 ## 证据(README 行号)
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ac6125594763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `16cb2486775a` · [字段定义](../../DATASET.md)*

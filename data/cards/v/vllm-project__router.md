@@ -1,10 +1,10 @@
 # vllm-project/router
 
-⭐ 573 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vllm-project/router) · 组织维护 · 中文 README
+⭐ 573 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vllm-project/router) · 组织维护
 
-**为 vLLM 大规模部署提供请求路由与负载均衡的路由器**
+**vLLM 大规模部署的请求路由器：负载均衡与 P/D 分离**
 
-vLLM Router 是面向 vLLM 大规模部署的请求转发系统，以 Rust 实现并提供 Python 包（vllm-router）。核心机制包括六种负载均衡策略（round_robin、kv_aware、cache_aware、consistent_hash 等）、prefill/decode 分离路由、Kubernetes 服务发现与健康监测、熔断器与指数退避重试、Prometheus 指标端点及可鉴权的 Bearer token 校验；另支持 WASM 中间件插件与 gRPC worker 后端，面向 agent 工作负载提供 Program 调度选项。使用需 Rust/Cargo 工具链或直接从 PyPI 安装。
+面向 vLLM 大规模部署的请求转发系统：提供多种负载均衡策略（kv-aware、cache-aware、consistent_hash、power_of_two、round_robin、random），支持 prefill/decode 分离路由、Kubernetes 服务发现、重试与熔断、Prometheus 指标、请求 ID 追踪，以及可选的 WASM 中间件插件。Rust 实现，附 Axum HTTP API，Python 包经 PyPI 分发；gRPC worker 通过 grpc:// URL 路由到 vLLM Rust Inference 后端。为 vLLM 生态的运维与接入层提供组件。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ vLLM Router 是面向 vLLM 大规模部署的请求转发系统，以 Rust 实�
 
 ## 能力要点
 
-- 六种负载均衡策略，含 KV 感知与前缀缓存感知路由
-- prefill/decode 分离部署的专用路由
-- Kubernetes 原生服务发现、熔断器、重试与 Prometheus 指标
-- 可选 WASM OnRequest 中间件插件与 gRPC worker 后端
+- 六种负载均衡策略，含会话亲和与 KV 缓存感知路由
+- prefill/decode 分离的专用路由与 Kubernetes 服务发现
+- 熔断、重试（408/429/5xx）与 Prometheus 指标端点
+- 可选 WASM OnRequest 中间件，默认 fail-closed
 
 ## 适用场景
 
-- 为大规模 vLLM 推理集群做请求分发与负载均衡
-- 部署 prefill/decode 分离的推理架构
-- 在 Kubernetes 中自动发现并管理推理 worker
-- 为多轮对话或 agent 工作负载做会话亲和路由
+- 在 Kubernetes 中为多副本 vLLM worker 做负载均衡
+- prefill 与 decode 阶段分离部署时的请求路由
+- 需要熔断、重试与请求追踪的推理网关层
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理部署
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: A high-performance and light-weight request forwarding system for vLLM large scale deployments, providing advanced l
+> L10: - **Load Balancing**: Multiple algorithms (kv-aware, cache-aware, power of two, consistent hashing, random, round r
 > L13: - **Service Discovery**: Kubernetes-native worker management and health monitoring
-> L15: - **gRPC workers**: Route to vLLM Rust Inference workers via `grpc://` URLs
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c89067fc810e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `53afc8f8d1ef` · [字段定义](../../DATASET.md)*

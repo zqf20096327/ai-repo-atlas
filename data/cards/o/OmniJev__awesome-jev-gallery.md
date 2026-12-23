@@ -2,9 +2,9 @@
 
 ⭐ 453 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/OmniJev/awesome-jev-gallery) · [官网](https://omnijev.github.io/awesome-jev-gallery/) · 个人维护
 
-**面向关注 Jev/System One 模型的开发者：汇总论文、开源模型与评测清单**
+**System One/Jev 决策模型的开源项目与论文策展清单**
 
-按 awesome-list 形式组织的 Jev 与 System One 模型资源目录，条目分为官方发布（发布文、原语规范、失败模式文档、适配器）、开源复现（OneJev、Flide、各规模决策模型与推理引擎）与基于 Jev 构建的软件三部分，另设 Benchmark & Leaderboard 与论文专列。每条附作者报告的精度与延迟数据及代码/模型/数据集链接，通过 PR 接受社区增补。内容为索引与外部链接，不包含可安装本体。
+由社区维护的 awesome 清单，围绕 TypeSafe 发布的 System One 模型与 Jev 决策接口，收录论文、开源模型、推理引擎、基准评测与第三方集成。条目覆盖从 0.6B 到 31B 的开放权重决策模型、兼容 /v1/systemone 接口的本地运行时、LoRA 适配器与 GGUF 构建，并按 System One & Jev、Open Source、Benchmarks、Built with Jev 等类别组织。清单持续更新并接受 PR 投稿，另附仅论文子清单 Awesome JEV Papers。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 收录论文、开源模型、基准评测三类条目并持续更新
-- 每个条目标注作者报告的精度、延迟与硬件数据
-- 含 Benchmark & Leaderboard 区块与独立论文清单 Awesome JEV Papers
+- 收录 60 余个开源 Jev 兼容决策模型与推理运行时条目
+- 条目附代码、模型权重、数据集与评测结果链接
+- 包含 Benchmark & Leaderboard 板块与仅论文子清单
+- 按原版、开源复现、应用、基准、评论、谱系分类组织
 
 ## 适用场景
 
-- 查找 Jev 兼容的开源决策模型与推理引擎
-- 了解各开源实现报告的精度与延迟对比数据
-- 跟踪 System One/Jev 相关论文与社区项目动态
+- 为构建分类/打分类决策应用查找 Jev 兼容的开源模型
+- 查找能在本地 CPU/GPU/Apple Silicon 运行的决策模型构建
+- 跟踪 System One 模型生态的论文与独立评测进展
 
 ## 场景标签
 
-`精选清单` `模型评测` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: # Awesome JEV Awesome
 > L5: > Papers, open models and evaluations behind System One models and Jev.
-> L23: 🆕 **2026-09-29.** We added a Benchmark & Leaderboard section and a papers-only list, Awesome JEV Papers. PRs welcom
+> L40: ## 🧪 Open Source
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5955f281ecd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `22b91f67405c` · [字段定义](../../DATASET.md)*

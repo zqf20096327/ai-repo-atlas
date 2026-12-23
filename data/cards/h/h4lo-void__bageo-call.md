@@ -1,10 +1,10 @@
 # h4lo-void/bageo-call
 
-⭐ 88 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/h4lo-void/bageo-call) · 中文 README
+⭐ 88 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/h4lo-void/bageo-call) · 个人维护 · 中文 README
 
-**用你自己的号码接听/拨打 AI 电话，需已 root 备用安卓机**
+**用自己的号码在备用 Android 上由 AI 接听和拨打电话**
 
-Bageo 是一个自托管的开源 AI 电话助手：运行在已 root 的备用 Android 手机（装 KernelSU/Magisk 模块）上，用机主自己的 SIM 卡通过 Gemini Live 接听和拨打电话。功能包括来电接听、销售/诈骗电话拖延对话、通话转录与摘要、按对方语言应答（限语音模型官方支持的语言）、代打电话。需要用户提供自己的 Gemini API key，无网络即不可用；不含紧急呼出。桌面端提供 Windows/macOS/Linux 安装包，也可全手机独立运行。
+Bageo 是自托管的开源 AI 电话助手：在带自己 SIM 卡的已 root 备用 Android（Pixel）上，通过 KernelSU/Magisk 模块将 Gemini Live 接入真实通话，实现接听来电、筛选推销与诈骗电话（可让对方持续空谈）、代打电话、生成通话转录与摘要，并按来电者语言应答。桌面端管理台有 Windows/macOS/Linux 安装包，手机端也可独立运行全部功能；必须联网使用 Gemini key，不支持 iPhone。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Bageo 是一个自托管的开源 AI 电话助手：运行在已 root 的备用 
 
 ## 能力要点
 
-- 通过备用 root Android 手机用机主 SIM 接听/拨打 AI 电话
-- 销售与诈骗来电的"拖延对话"策略，不泄露信息、不代为承诺
-- 通话实时转录与摘要
-- 提供 KernelSU/Magisk 模块安装与全手机独立运行模式
+- 接听真实号码来电，识别对方道别后自动挂断
+- 推销/诈骗电话筛选模式：只提问、不透露信息、不答应任何事
+- 提供通话实时转录与摘要
+- 通过 KernelSU/Magisk 模块安装，支持桌面端或手机独立两种部署
 
 ## 适用场景
 
-- 漏接来电由 AI 代接并给出摘要
-- 把销售和诈骗电话交给 AI 拖延对话
-- 让 AI 按交代事项代打电话
+- 漏接的电话转交给 AI 代接并拿到摘要
+- 拦截推销和诈骗电话并拖延对方
+- 让 AI 按写好的事项代打电话
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Bageo 是一个自托管的开源 AI 电话助手：运行在已 root 的备用 
 
 > L10: Bageo answers calls on your own number, and can place calls for you. Self-hosted and open source. You need a rooted
 > L24: - **Answers calls.** It lets the phone ring once, then picks up in the answer style you chose. It hangs up when the
-> L26: - **Places calls for you.** Write down what needs doing, and it makes the call. If it is not sure, it asks you on s
+> L74: **Can it run offline, without Google?** No. Calls go through Gemini Live. You need a network and a key. See the Roa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `93039a4fe6b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `67418c3631f9` · [字段定义](../../DATASET.md)*

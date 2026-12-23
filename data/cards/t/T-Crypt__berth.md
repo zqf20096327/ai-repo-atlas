@@ -2,9 +2,9 @@
 
 ⭐ 317 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/T-Crypt/berth) · [官网](https://t-crypt.github.io/berth/) · 个人维护
 
-**给本机 GPU 程序排队的资源管理器，避免显存冲突**
+**给单机 GPU 程序排队的租约管理器，避免显存冲突**
 
-用 Go 编写的单机 GPU 资源管理器：以租约（lease）机制控制模型服务、ComfyUI、游戏、渲染等程序轮流使用显卡，仅当驱动报告显存空闲时授予下一租约。按 hold/foreground/interactive/batch 四级优先级排队，支持排水切换、RAM 驻留、抢占检测（stowaway）与模型下载校验。面向拥有 1-8 块 GPU 的工作站或小型服务器用户；Linux + NVIDIA 为受支持路径，AMD/Windows/多卡为实验性，非集群调度器。
+用 Go 编写的单机 GPU 资源管理器，通过租约（lease）机制让模型服务、ComfyUI 工作流、游戏、渲染等程序轮流使用显卡：请求按 hold/foreground/interactive/batch 优先级入队，排空当前占用者并等 GPU 驱动报告显存空闲后才授予下一租约。单二进制部署，读取 llama.cpp、Ollama、vLLM 等引擎默认端口，提供 OpenAI 兼容网关、RAM 停车加速切换、模型下载校验、Web UI 与 Prometheus 指标。Linux+NVIDIA 为支持路径，AMD/Windows/多卡为实验性；定位单机 1-8 卡，非集群调度器。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 按驱动显存读数授予租约，程序轮流使用单卡
-- 优先级队列与安全排水（drain），避免 OOM 崩溃
-- 自动识别 llama.cpp、Ollama、vLLM、SGLang、ComfyUI 等引擎默认端口
-- OpenAI 兼容网关（preview）与 Agent 租卡技能集成
+- 基于 GPU 驱动显存读数的租约排队与优先级排空机制
+- OpenAI 兼容网关按需拉起引擎（/v1/chat/completions 等路由）
+- 引擎 RAM 停车与 cuda-checkpoint 加速模型切换
+- 自动检测 Steam/Lutris 等游戏并让 AI 引擎让卡
 
 ## 适用场景
 
-- 本地同时跑 LLM 服务、ComfyUI 和游戏时排解显存冲突
-- 游戏/渲染前临时让 AI 引擎让出显卡
-- 给多台引擎按日程预约 GPU 使用时段
+- 单机上让模型服务、ComfyUI 和游戏共用一张卡不爆显存
+- 本地多引擎切换时缩短模型加载等待
+- 给 agent/脚本提供预约与租用 GPU 的接口
+- 排查占着显存不释放的进程
 
 ## 场景标签
 
- · 领域:系统工具/GPU 基础设施
+`图像生成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1f6854989403` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `76cea4b721a5` · [字段定义](../../DATASET.md)*

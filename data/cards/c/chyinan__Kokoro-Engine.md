@@ -1,10 +1,10 @@
 # chyinan/Kokoro-Engine
 
-⭐ 207 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 个人维护 · 中文 README
+⭐ 207 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chyinan/Kokoro-Engine) · 组织维护 · 中文 README
 
-**给普通用户和角色创作者的桌面 AI 虚拟角色运行时，支持长期记忆对话**
+**桌面 AI 虚拟角色互动引擎：形象+语音+长期记忆**
 
-基于 Tauri v2 + Rust + React 的跨平台桌面应用：导入或选择 Live2D/VRM 角色，连接本地或云端 LLM，进行文本、语音、图片与视觉多模态对话，记忆以 SQLite 底座的本地优先记忆层持久化并通过混合检索提供长期上下文。支持 SillyTavern 角色卡导入、MOD 扩展（QuickJS 沙箱）、MCP 工具调用，以及 QQ/Telegram/Discord 等 Bot 接入。限制：Live2D Core 需用户自行从 Cubism SDK 下载并接受协议；社区版与 Steam 版在 Live2D 模型与审核行为上不同。
+跨平台桌面上运行的虚拟角色互动引擎，角色具备形象、声音与长期记忆。内置 Live2D（Kokoro）与 VRM（Tsumugi）两个角色，支持导入角色卡，可文字/语音聊天、分享图片，通过「探索」入口下载角色、主题和模组（含共同日记、专注钟）。首次启动可无 API 密钥试聊，正式使用需在设置中连接本地模型或云端服务。核心代码 MIT 许可，但内置 VRM/Live2D 模型受各自单独条款约束，发行需核对 Live2D 许可。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 部署形态 | `None` |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 集成 Live2D、VRM、LLM、TTS 和 STT 的桌面角色运行时
-- MOD 系统（HTML/CSS/JS + QuickJS）与 MCP Server 工具调用
-- SQLite + embedding + FTS5 BM25 + RRF 的本地长期记忆层
-- 内置 QQ、Telegram、Discord、LINE、Webhook 五种 Bot 服务
+- Live2D 与 VRM 两种角色格式，支持导入角色卡
+- 每个角色独立的对话与长期记忆
+- 文字/语音聊天与图片分享，桌面宠物形态
+- 模组/主题/角色下载机制（Mod 扩展）
 
 ## 适用场景
 
-- 在桌面上养一个能记住我、有形象有声音的 AI 角色
-- 导入 SillyTavern 角色卡，用不同人格延续各自的对话
-- 把 AI 角色接到 QQ 或 Telegram 上做 Bot
+- 在桌面养一个有记忆的 AI 桌宠陪我工作
+- 导入自己的角色卡与其语音对话
+- 下载社区模组扩展共同日记、专注钟等功能
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` · 领域:对话与助手
+`聊天机器人` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  在桌面上运行有形象、有声音、有长期记忆的 AI 角色。
-> L31: Kokoro Engine 不是“聊天壳子 + 桌宠皮肤”。它是一个完整的桌面角色运行时：
-> L43: |交互能力|文本、语音、图片、视觉输入、多模态对话|
+> L19: - 选择 **Kokoro**（Live2D）或 **Tsumugi**（VRM），也可以导入自己的角色卡。每个角色都有独立的对话和记忆。
+> L25: 首次启动选「快速体验」，无需 API 密钥即可试聊。想自由对话时，在「设置 → 模型与 API」连接本地模型或云端服务。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9f17abfda8a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ccab966c4e25` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 746 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/pardnchiu/Agenvoy) · [官网](https://agenvoy.com/) · 个人维护 · 中文 README
 
-**本地运行的 Go 单二进制 AI agent，自动化工作流**
+**本地运行的 Go 单二进制 AI agent，用于自动化工作流**
 
-以单个 Go 二进制运行的本地 AI agent harness：将请求拆解为步骤、调用工具并交付结果，数据（会话、记忆、调度）存于本机 SQLite，密钥存于系统 keychain，命令默认在 macOS sandbox-exec / Linux bubblewrap 沙箱中运行。当无现成工具时，agent 调用无密钥公共 API 或自动编写并沙箱测试脚本工具；内建 MCP server，使 Claude Code、Codex 等 agent 共享同一工具库；支持一句话创建 cron 调度任务并推送结果到 Telegram/Discord。安装命令针对 macOS/Linux，Windows 走 WSL，Android 走内置 Terminal 或 Termux+Ubuntu。
+以单个 Go 二进制常驻本地运行，将对话拆解为步骤并调用工具完成任务：无现成工具时自动寻找无密钥公共 API 或编写脚本工具并在沙箱中测试后复用。数据（记忆、日程、工具、凭据）存于本机 SQLite 与系统钥匙串；命令默认在 macOS sandbox-exec/Linux bubblewrap 沙箱中运行。内置 MCP server，可将工具共享给 Claude Code、Codex 等 agent；支持 cron 调度、三层记忆、多模型按任务分发，并通过 Telegram/Discord 向外连接。Windows 经 WSL、Android 经 Termux+Ubuntu 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 工具自动生成：检测能力缺口→调用公共 API 或编写、沙箱测试并注册新工具
-- 内建 MCP server 与 client，工具库可与 Claude Code/Codex 等 agent 共享
+- 自动生成工具：检测能力缺口→调用公共 API 或编写并沙箱测试脚本工具
+- 内置 MCP server，与 Claude Code/Codex 共享同一工具库
+- 一句话创建 cron 调度任务并推送结果
 - 三层记忆：上下文窗口、语义向量检索与 SQLite 全文归档
-- 本地数据与沙箱执行：SQLite 本地存储、OS 原生沙箱、密钥入系统 keychain
 
 ## 适用场景
 
-- 一句话创建定时任务并把结果推送到 Telegram/Discord
-- 本地文件问答与检索（RAG）
-- 让 Claude Code/Codex 复用同一套自定义工具库
-- 连接 GitHub/Notion/Linear/Stripe 等 12 个连接器完成多步工作
+- 让 agent 自动完成多步骤任务并汇报结果
+- 一句话把重复工作变成定时自动化并推送到 Telegram
+- 对本地文件做检索问答（RAG）
+- 为多个 AI agent 提供统一的沙箱工具库
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L3:  Agenvoy — a local AI agent for workflow automation
 > L110: Agenvoy is a Taiwan-developed AI Agent Harness by Pardn Chiu, built to turn conversation into completed work on yo
-> L229: OpenClaw, Hermes Agent, DeepSeek Harness and pi are TypeScript or Python projects; Agenvoy's core is a single Go b
-> L234: |MCP server & client|Shares every sandboxed tool with Claude Code, Codex and any MCP client; calls external MCP se
+> L116: - **Turns conversation into deliverable work** — Research live data, organize files, and complete multi-step tasks
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ab5b870d6d48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b943c4b4ee7d` · [字段定义](../../DATASET.md)*

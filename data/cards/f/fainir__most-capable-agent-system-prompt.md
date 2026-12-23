@@ -2,9 +2,9 @@
 
 ⭐ 902 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://aiyourwork.chat/guides/lead-follow-up-for-service-companies?utm_source=github&utm_medium=about&utm_campaign=lead-follow-up-demo-en#sample-enquiry) · 个人维护
 
-**让编码代理自建自改进 agent 系统的系统提示词**
+**给 coding agent 用户的系统提示词，让 agent 自建自我改进 agent 系统**
 
-一份可直接粘贴的系统提示词，供使用 Claude Code、Codex、Cursor 等编码代理的用户使用：粘贴后指示代理为通用计算机工作搭建一套可长期运行的 agent 系统，包含任务图、验证机制、基于文件的记忆（AGENTS.md/tasks.md 等）、评测、治理与自改进循环。支持作为现有代理的 harness 包装或从零构建，并给出 BUILD ORDER 构建顺序与首个端到端闭环验证里程碑。README 还提供终端复制命令与多项练习任务。
+一份可复制粘贴的系统提示词：粘贴到 Claude Code、Codex、Cursor 等 coding agent 中，agent 会立即开始搭建一个持久化的自我改进 agent 系统。提示词给出完整架构与运行规则：任务图、验证闭环、文件式记忆（AGENTS.md/plan.md/tasks.md 等）、evals、治理与自我改进循环。README 另提供 macOS/Linux 终端复制命令，以及大量可执行的验证练习示例（CSV 清理、发布检查、SQL 报表核查等）。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 粘贴即用的系统提示词，指示代理立即开始搭建 agent 系统
-- 文件式项目操作系统（AGENTS.md、plan.md、tasks.md 等）使任意兼容代理可续接工作
-- 首个里程碑要求证明完整闭环：目标→任务图→执行→验证→记忆更新
-- 提供 macOS/Linux 终端复制命令与 CSV 清理等入门练习
+- 单份系统提示词驱动 agent 搭建任务图、验证、记忆、治理与自我改进循环
+- 文件式项目操作系统（AGENTS.md、plan.md、tasks.md 等）使任意兼容 agent 可接续工作
+- 提供 macOS/Linux 终端一键复制提示词的命令
+- 附带多个带验证步骤的首个任务练习
 
 ## 适用场景
 
-- 让编码代理为自己搭建带记忆与验证的长任务 agent 系统
-- 解决代理会话间遗忘进度、未经检查即宣告完成的问题
-- 让代理团队按统一规则续接同一项目的长期工作
+- 让 coding agent 为日常计算机工作搭建可跨会话延续的 agent 系统
+- 为长周期项目建立带验证与记忆的工作流
+- 试用提示词的示例任务来验证 agent 输出
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e902e69b68d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b2d4692bdce7` · [字段定义](../../DATASET.md)*

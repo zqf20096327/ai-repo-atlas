@@ -2,9 +2,9 @@
 
 ⭐ 189 · Svelte · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/leaningtech/browsercode) · [官网](https://browsercode.io) · 组织维护
 
-**在浏览器沙箱中运行 AI 编程 CLI 的 IDE**
+**浏览器内运行 AI 编程 CLI 的 WASM 沙箱 IDE**
 
-BrowserCode 是基于 BrowserPod（WebAssembly 多语言沙箱）的浏览器端编码沙箱与 IDE，可在客户端运行未修改的 Claude Code、Codex CLI 和 Pi，并提供 Node.js、Rust、Python（预览）、Java（CheerpJ）、Go 等运行时，支持 bash/git/npm 等 CLI 工具、POSIX 式文件系统、URL 即时预览与 iframe 嵌入。通过 BYOK 方式接入各家 AI 提供商 API，出站网络仅限白名单主机。当前为 beta 版本，不支持原生二进制与 iOS/iPadOS，代理与 Node.js 项目需要支持 JSPI 的浏览器。
+基于 BrowserPod（多语言 WebAssembly 沙箱）的浏览器端开发环境，可在客户端运行未修改的 Claude Code、Codex CLI 和 Pi，并通过 IDE 直接启动与预览 Node.js、Go、Rust（预览）、Python（预览）及 CheerpJ 运行的 Java 项目。提供 POSIX 风格文件系统、bash/git/npm 等命令行工具、仅允许白名单主机的出站网络，以及 iframe 嵌入能力。采用 BYOK 方式接入 AI 提供商；当前为 beta 版，需支持 WASM JSPI 的桌面浏览器。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ BrowserCode 是基于 BrowserPod（WebAssembly 多语言沙箱）的浏览器端
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 客户端运行未修改的 Claude Code、Codex CLI、Pi（BYOK）
-- BrowserPod WASM 沙箱：Node.js v22、Rust、Python（预览）与 POSIX 式文件系统
-- Java 经 CheerpJ、Go 经其工具链在浏览器内编译运行
-- 通过查询字符串组合的 /embed iframe 嵌入
+- 浏览器内客户端运行 Claude Code、Codex CLI 与 Pi，无需服务器与云算力
+- 多语言运行时：Node.js/Go（Rust、Python 预览），Java 经 CheerpJ 编译运行
+- 仅放行 npm registry、GitHub 与主要 AI 提供商 API 的出站网络白名单
+- 通过 /embed 与查询串参数组合嵌入任意页面
 
 ## 适用场景
 
-- 在浏览器里直接试用 AI 编程代理而无需本地安装
-- 克隆任意 GitHub 仓库到浏览器中运行与编辑
-- 快速原型化代理生成的全栈应用并即时分享预览
-- 把可运行的代码环境嵌入到其他网页
+- 在浏览器中原型化 AI agent 生成的全栈应用并即时预览
+- 克隆任意 GitHub 仓库在浏览器内运行与编辑
+- 将可运行的代码环境嵌入自己的网站页面
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `37899d4bb687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c25f8d054baf` · [字段定义](../../DATASET.md)*

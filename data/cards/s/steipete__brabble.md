@@ -2,9 +2,9 @@
 
 ⭐ 179 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/steipete/brabble) · [官网](https://brabble.dev) · 个人维护
 
-**本机唤醒词语音转写工具，触发自定义命令**
+**本地唤醒词语音输入工具：转写语音并触发命令**
 
-面向 macOS 与 Linux 的语音触发工具：监听唤醒词，用 whisper.cpp 在本地转写语音，音频不出机器；转写文本作为参数交给用户配置的 hook 命令执行。提供 CLI 管理 daemon 生命周期、麦克风选择、whisper.cpp 模型下载与切换、launchd/systemd 服务安装；支持 WebRTC VAD 分段、多条 hook 规则按唤醒词匹配、Prometheus 指标端点与 PII 遮蔽开关。需自行编译 Go 源码并准备 whisper.cpp 库。
+面向 macOS 与 Linux 的语音输入工具：监听唤醒词后用 whisper.cpp 在本机转写语音，将转写文本作为参数传给用户配置的 hook 命令（如 agent CLI），音频不出本机。以 Go 编写，需先安装并编译 whisper.cpp 库（macOS 需 Metal，Linux 关闭 Metal），依赖 PortAudio 采集、WebRTC VAD 分段。提供 daemon 生命周期管理、麦克风/模型管理、launchd/systemd 服务安装、Prometheus 指标端点，以及针对 WAV 文件的离线转写测试路径。无默认 hook 命令，需在 config.toml 中自行配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- whisper.cpp 本地转写，音频不出机器
-- 唤醒词剥离后把文本作为参数传给可配置 hook 命令
-- launchd/systemd 用户服务安装与 PID+UNIX socket daemon 管理
-- 内置模型注册表：下载/切换 5 个量化 whisper 模型
+- 唤醒词监听 + whisper.cpp 本地转写，音频不出本机
+- 转写文本经 hook 命令下发，支持多条 hook 规则与 PII 掩码开关
+- launchd/systemd 用户服务安装与 Prometheus 指标端点
+- WAV 文件离线转写路径便于测试（8/16/24/32-bit PCM）
 
 ## 适用场景
 
-- 本机语音唤醒后触发自定义 agent 命令
-- 离线场景下对 WAV 文件做本地转写
-- 以自托管服务常驻监听麦克风并记录转写日志
+- 语音说出唤醒词后口述任务给本地 agent 命令
+- 对 WAV 录音文件离线跑转写并送入自定义处理命令
+- 在本地以服务方式常驻麦克风监听，不出云端
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: Brabble listens for a wake word on macOS and Linux, transcribes speech locally with whisper.cpp, and runs a command 
-> L66: - Set `hook.command` to an executable and `hook.args` to its argument list. Brabble appends the prefixed text as a 
+> L64: - Wake word (case-insensitive) is stripped before dispatch; disable with `--no-wake` or `BRABBLE_WAKE_ENABLED=0`. I
+> L68: - Set `hook.command` to an executable and `hook.args` to its argument list. Brabble appends the prefixed text as a 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4ae5ad96011b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c8ddfa7f95dc` · [字段定义](../../DATASET.md)*

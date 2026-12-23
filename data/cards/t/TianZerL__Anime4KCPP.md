@@ -2,9 +2,9 @@
 
 ⭐ 2,055 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TianZerL/Anime4KCPP) · 个人维护
 
-**动画图像/视频超分辨率放大工具，基于 CNN 算法**
+**基于 CNN 的动漫图像/视频超分辨率放大工具**
 
-基于 CNN 算法的动画超分辨率工具，目标为简洁与效率。提供 CLI、GUI（Qt）、视频模块（FFmpeg 库）等多种构建形态，并可作为 AviSynth/VapourSynth 滤镜、DirectShow 滤镜（仅 Windows）及 Python/C 绑定构建；核心支持 OpenCL 与 CUDA 加速，可通过 WASM 在浏览器运行（Playground）。全部从源码以 CMake 构建，支持 x86/ARM/RISC-V 等多种 SIMD 指令集自动检测。视频模块采用 GPLv3，其余模块 MIT。
+Anime4KCPP 是一个面向动漫图像放大的 C++ 项目，v3 采用基于 CNN 的算法，提供 CLI、可选 Qt GUI、视频模块（基于 FFmpeg 库）以及 AviSynth/VapourSynth/DirectShow 滤镜与 Python/C 绑定。通过 CMake 从源码构建，支持 Windows/Linux/macOS/Termux/WASM，可通过 OpenCL 或 CUDA 启用 GPU 加速，并提供多种 CPU SIMD 指令集的自动检测选项。浏览器端另有基于 WebAssembly 的 Playground 可直接放大图片。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CNN 算法的图像/视频动画超分辨率
-- OpenCL 与 CUDA GPU 加速构建选项
-- 多形态输出：CLI/GUI/视频模块/AviSynth/VapourSynth/DirectShow 滤镜/Python 绑定
-- 浏览器 WebAssembly Playground 在线放大图像
+- CNN 算法的动漫图像放大，支持浏览器 WebAssembly 运行
+- OpenCL/CUDA GPU 加速与多 CPU SIMD 指令集自动检测
+- 以滤镜形式集成 AviSynth/VapourSynth/DirectShow，提供 Python 绑定
+- 支持 Windows/Linux/macOS/Termux/WASM 多平台构建
 
 ## 适用场景
 
-- 放大动画图片和视频
-- 在播放器中通过 AviSynth/VapourSynth/DirectShow 滤镜实时放大
-- 在浏览器里快速放大单张图片
+- 放大动漫截图和图片
+- 批量处理动漫视频的分辨率提升
+- 在视频播放管线中通过 AviSynth/VapourSynth 滤镜调用放大
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L7: Anime4KCPP is a high performance anime upscaler.
 > L9: Anime4KCPP v3 uses CNN based algorithm, and aims to be simple and efficient.
-> L12: Use Anime4KCPP Playground to upscale images in your browser with WebAssembly.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `29956f31bf1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3424769eb9bf` · [字段定义](../../DATASET.md)*

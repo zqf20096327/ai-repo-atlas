@@ -1,10 +1,10 @@
 # niuwoai/willdeep-cli
 
-⭐ 253 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护
+⭐ 253 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/niuwoai/willdeep-cli) · [官网](https://willdeep.com) · 个人维护 · 中文 README
 
-**面向开发者的自托管常驻 Runtime 编码 Agent，支持终端/浏览器/手机三端**
+**自托管 AI 编码 Agent 运行时，终端/浏览器/手机三端共用会话**
 
-以 Rust 实现的常驻 Runtime Daemon 承载长时编码任务，TUI、Web 客户端与手机中继共享同一会话、审批与任务状态，客户端断开后任务可继续运行。每行改动可追溯到具体 Agent 与工具调用，子 Agent 委派由退出码验证，检查点回退与目标 token 预算跨重启累计，审批与用量账本留存本地。接任意 OpenAI 兼容或 Anthropic 端点，Web 模式无应用级多用户认证，设计为单可信操作者使用。
+以 Rust 实现的常驻 Runtime Daemon 承载长时间编码任务：TUI、Web 客户端与手机中继共享同一会话、审批与任务状态，客户端断开后 Runtime 可继续执行。支持通过 @ 菜单把任务委派给 Codex、Claude Code 等 CLI 并以退出码裁决子 Agent 结果；提供每行改动归因、审批/工具调用审计记录、检查点回退与跨重启的目标 token 预算，浏览器自动化为受限无头 CDP 路径。面向在私有机器上单人可信操作的运维者，Web 模式不含应用级多用户认证。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 常驻 Runtime Daemon，客户端断开后任务继续执行
-- 每行改动可溯源到 Agent 与工具调用，含审计记录
-- 子 Agent 委派带允许清单与退出码验证
-- 支持 TUI、Web、手机中继、CLI JSON 输出四类客户端
+- 常驻 Runtime Daemon：会话持久化、恢复与结构化事件
+- 委派外部 CLI（Codex/Claude Code/AGY），失败时报告而不切换内置工具
+- 每行改动可归因到具体 Agent 与工具调用，附审批与验证审计记录
+- Skills、MCP、插件、多工作区与隔离子 Agent worktree
 
 ## 适用场景
 
-- 在终端发起编码任务，手机上审批，浏览器里回看结果
-- 需要本地留存 Agent 用量与审批账本的团队
-- 用 CLI/JSON 输出把编码任务接入脚本与 CI
+- 在终端发起任务、手机审批、浏览器里复查结果
+- 把回归审查或链接修复等任务委派给指定编码 CLI
+- 要求编码过程留下可审计的改动与验证证据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` `浏览器自动化` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: WillDeep runs long-lived coding tasks on a local Runtime. The TUI, Web client and phone relay share the same sessio
-> L114: - Rust Runtime Daemon with durable sessions, recovery and structured events
+> L17: ### Delegate tasks to Codex, Claude Code or AGY
+> L126: - Rust Runtime Daemon with durable sessions, recovery and structured events
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ea9ebcff9444` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `376a0f9cf0f5` · [字段定义](../../DATASET.md)*

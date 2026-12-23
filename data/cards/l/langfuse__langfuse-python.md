@@ -2,9 +2,9 @@
 
 ⭐ 531 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langfuse/langfuse-python) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
-**为 Python 开发者提供 Langfuse 平台的 LLM 可观测 SDK**
+**Langfuse 平台的 Python SDK：接入 LLM 可观测与评测**
 
-Langfuse 官方 Python SDK（v5，基于 OpenTelemetry），覆盖 Langfuse 平台全部能力：基于 OpenTelemetry 的追踪观测（含 OpenAI 与 LangChain 集成）、数据集与实验（提示/模型变更的离线评估与回归测试，可经 GitHub Actions 接入 CI）、LLM-as-a-judge 及自定义评分、提示管理，以及完整 REST API 客户端。需 Python 3.11+，连接 Langfuse Cloud 或自托管 Langfuse 4.59.0+；legacy v2 客户端 API 已弃用，多数 GET API 数据可延迟达 10 分钟，实时路径仅限 OpenTelemetry 摄取。
+面向将应用接入 Langfuse 平台（云或自托管）的开发者：基于 OpenTelemetry 做 observability/tracing，覆盖数据集与实验（提示/模型变更的离线评估与回归测试，支持 GitHub Actions CI）、LLM-as-a-judge 与自定义评分、提示管理及完整 REST API 客户端。v5 为当前主版本，要求 Python 3.11+ 且服务端为 Langfuse Cloud 或自托管 4.59.0+；旧 v2 客户端 API 已弃用。除实时 ingestion 外，多数 GET API 可有最长 10 分钟延迟。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Langfuse 官方 Python SDK（v5，基于 OpenTelemetry），覆盖 Langfuse 平�
 
 ## 能力要点
 
-- 基于 OpenTelemetry 的 LLM 追踪，提供 OpenAI 与 LangChain 集成
-- 数据集与实验支持离线评估、回归测试并接入 GitHub Actions CI
-- 内置 LLM-as-a-judge 与自定义评分、提示管理
-- 提供完整 REST API 客户端与 Observations API v2 查询
+- 基于 OpenTelemetry 的 tracing，含 OpenAI 与 LangChain 集成
+- 数据集与实验：离线评估与回归测试，支持 CI 接入
+- LLM-as-a-judge 与自定义评分、提示管理、REST API 客户端
+- AI Gateway：托管 provider 密钥、预算与限流并记录调用 trace
 
 ## 适用场景
 
-- 为调用 LLM 的 Python 应用接入追踪与可观测性
-- 对提示与模型变更做离线评估和回归测试
-- 集中管理提示词并对模型输出打分
+- 为我的 LLM 应用接入 tracing 与评估的 Python 侧 SDK
+- 在 CI 中对提示/模型改动做回归测试
+- 通过网关统一管理 provider 密钥与预算并留痕调用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Langfuse 官方 Python SDK（v5，基于 OpenTelemetry），覆盖 Langfuse 平�
 
 ## 证据(README 行号)
 
+> L3: # Langfuse Python SDK
 > L23: The Langfuse Python SDK covers the full platform: **observability/tracing** (OpenTelemetry-based, with OpenAI and L
-> L17: > **Latest Python SDK (OpenTelemetry):** `pip install langfuse`. Use `get_client()` + `start_as_current_observation
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `d993631348f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0ece2a99467a` · [字段定义](../../DATASET.md)*

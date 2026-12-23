@@ -2,9 +2,9 @@
 
 ⭐ 156 · Kotlin · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
 
-**本地优先的开源输入法：Rime 双引擎打字 + 离线/BYOK AI 语音与写作**
+**本地优先的 Android/桌面端输入法：Rime 打字+离线/BYOK AI 语音**
 
-基于 Kotlin + Jetpack Compose + C++ librime 的输入法，Android 8.0+，Windows/macOS 桌面端同源发布。打字引擎内置智能英文、雾凇全拼、九键 T9、6 种双拼，支持 Rime 方案与自定义词库导入。AI 部分：8 款 sherpa-onnx 离线语音引擎与 llama.cpp 本地 Qwen 0.8B 净写（零 API Key 断网可用），也可填自有 API Key 直连多家云端服务商实现 0.3s 流式听写、帮写与问 AI。附带悬浮语音胶囊、剪贴板管理、扫码 mTLS 局域网跨端协同、主题工坊。采用 Open-Core 模式：GPL-3.0 纯开源版 APK 与官方完整版/Pro 买断版并存。
+基于 Kotlin、Jetpack Compose 与 C++ librime 的开源输入法，GPL-3.0，Android 8.0+ 并提供 Windows/macOS 原生桌面端。打字引擎完全离线，内置智能英文、雾凇全拼、九键 T9 与 6 种双拼，支持导入 Rime 方案与自定义词库。AI 部分提供两条路径：内置 sherpa-onnx 离线语音引擎与 llama.cpp 运行本地 Qwen 0.8B 实现断网听写净写；或填写自有 API Key 直连云端服务商实现 0.3s 流式听写、帮写与划词问 AI。另含悬浮语音胶囊、剪贴板工具、扫码 mTLS 手机-电脑协同与主题工坊。官方完整版含 Pro 一次买断模块，另有纯 GPL 源码编译的 foss-libre 版。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- C++ librime 双引擎打字：全拼/双拼/九键/五笔方案与自定义词库直装
-- 8 款 sherpa-onnx 离线语音 + llama.cpp 本地 Qwen 0.8B 净写，零 Key 断网可用
-- BYOK 直连 DeepSeek/Gemini/百炼/豆包/OpenAI/本地 Ollama，流式听写与帮写
-- 扫码 mTLS 局域网手机-电脑跨端协同（无线麦/剪贴板/OCR）
+- C++ librime 1.17.0 双引擎离线打字：智能英文、雾凇全拼、九键 T9、6 种双拼
+- 8 款 sherpa-onnx 离线语音引擎 + llama.cpp 本地 Qwen 0.8B 离线净写
+- BYOK 直连多服务商实现流式听写、帮写与划词问 AI
+- 扫码 mTLS/蓝牙 BLE 手机-电脑协同：无线语音麦、双向剪贴板、拍图 OCR
 
 ## 适用场景
 
-- 想要零云端、数据不出手机的中文语音听写与输入法
-- Rime 用户在 Android/桌面端使用自定义方案与词库
-- 填自有 API Key 在键盘内直接调用大模型帮写与翻译
-- 手机与电脑之间无线传语音、剪贴板与拍图 OCR
+- 在 Android 手机上使用可离线、可装 Rime 方案和自定义词库的输入法
+- 开会或无网环境下用本地模型做语音听写与文字润色
+- 手机与电脑之间免服务器传语音、剪贴板和截图文字
+- 自定义键盘主题、2D 键位配列并离线分享
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  本地优先的原生双引擎输入法：高效打字（智能英文 + C++ librime）× 端侧离线 / BYOK AI 语音与写作
+> L42: - **双引擎流畅打字（完全离线）**：原生 C++ `librime 1.17.0 + librime-lua`，开箱内置 **智能英文 QWERTY（滑行/纠错/预测）**、**雾凇全拼**、**原生九键 T9** 与 **6
 > L43: - **零 Key 端侧离线 AI + BYOK 极速语音**：内置 8 款 `sherpa-onnx` 离线语音引擎 + `llama.cpp` 本地 `Qwen 0.8B` 免费净写（断网可用、零 API 费）；也可填自有 A
-> L90: - **纯开源版（`TypeFree-vX.Y.Z-foss-libre.apk`）**：100% 由本仓库 GPL-3.0 源码直接编译，不含任何闭源扩展或激活模块。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `946f6eeadccc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `57b5fde2e064` · [字段定义](../../DATASET.md)*

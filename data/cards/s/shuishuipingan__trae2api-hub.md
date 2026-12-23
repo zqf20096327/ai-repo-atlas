@@ -2,9 +2,9 @@
 
 ⭐ 137 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shuishuipingan/trae2api-hub) · [官网](https://trae2api-hub-eybpg15659n.qoder.zone/) · 个人维护 · 中文 README
 
-**面向 Trae 用户的 OpenAI 兼容多账号反代网关**
+**把 Trae 国际/国内版模型封装成 OpenAI 兼容 API 的多账号网关**
 
-把 Trae 国际版与国内版的原生模型服务封装成 OpenAI 兼容 API（Chat Completions / Responses / Anthropic Messages），提供双区账号池、自动换区、模型目录、额度预警与自动降级、API Key 配额与模型白名单，并附带 8 页签 Web 监控看板。标准库实现、CN/INTL 推理链路零 pip 依赖，支持本机脚本、Docker Compose 与 GHCR 镜像部署。支持范围为 Trae 个人账号，Enterprise/SaaS 未接入。
+将 Trae 国际版与国内版的原生模型服务封装为 OpenAI 兼容 API（Chat Completions、Responses、Anthropic Messages），供 Cursor、Claude Code、Codex、OpenAI SDK 等客户端接入。核心机制包括：双区账号池与自动换区路由、浏览器 OAuth 登录导入凭证、额度快照与预警及自动降级到备用模型、API Key 级模型白名单与日配额、玻璃拟态 Web 监控看板（8 页签）。单进程标准库实现，CN/INTL 推理链路无 pip 依赖；国内版/国际版仅支持个人账号，企业账号明确报错不支持。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 双区账号池、自动换区与额度预警自动降级
-- OpenAI/Anthropic 三种协议端点，兼容 Cursor、Claude Code、Codex 等客户端
-- API Key 日配额、模型白名单与按 Key 用量看板
-- 标准库实现零 pip 依赖，GHCR 多架构镜像
+- 双区账号池：多账号、权重、冷却、失败重试与自动轮换
+- OpenAI Chat Completions / Responses / Anthropic Messages 三协议端点
+- 额度预警与自动降级，响应头 X-Trae-Degraded 标记
+- API Key 级模型白名单（fnmatch 通配）与日配额，配 Web 看板
 
 ## 适用场景
 
-- 把 Trae 账号统一为 OpenAI 兼容 API 供编程助手调用
-- 多账号轮换与额度耗尽时自动切换备用模型
-- 按 API Key 管理配额、白名单并查看用量趋势
+- 给 Cursor/Cline 等客户端配置 Trae 账号的统一 API 入口
+- 多个 Trae 账号池化管理并按 Key 分配配额与模型权限
+- 免费额度用尽时自动切换备用模型保证服务连续
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L11: **Trae2API-Hub** 把 Trae **国际版**与**国内版**的原生模型服务封装成标准 **OpenAI 兼容 API**，支持 Chat Completions、Responses（Codex / Claude 
 > L67: - OpenAI **Chat Completions**：`/v1/chat/completions`
-> L77: - 单进程、标准库实现，CN/INTL 推理链路零 pip 依赖
+> L78: - Docker Compose / GHCR 多架构镜像（amd64 + arm64）
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5bcbbf08fbe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `033100e8f108` · [字段定义](../../DATASET.md)*

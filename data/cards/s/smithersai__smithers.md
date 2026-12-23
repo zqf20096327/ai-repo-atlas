@@ -2,9 +2,9 @@
 
 ⭐ 472 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**给开发者的持久化编码 Agent 工作流引擎，带类构建系统缓存**
+**给开发者的持久化 TypeScript 工作流引擎，缓存编码 agent 流程步骤**
 
-基于 TypeScript 与 Effect 的持久化工作流引擎，把编码 Agent 的编排定义为带类型的 flow：先声明纯 schema 生成可打印的步骤图再执行，步骤按所读内容（幂等键、文件边界 SHA-256 摘要、实现版本）识别，使修改 flow 或上游重跑后仍保留输入未变的已完成步骤。附 smithers-ci 增量 CI 工具、smithers.sh 网页应用与 @smthrs SDK，需 Node.js 22.19+，库从 npm 安装，发布候选版本认证于 Linux。
+基于 Effect 4 的 TypeScript 持久化工作流引擎，把编码 agent 流程定义为带类型的 flow，通过步骤的幂等键、文件边界 SHA-256 摘要与实现版本声明来复用输入未变化的已完成步骤，崩溃重启或修改流程时避免从头重跑。提供 Plan-before-run 的步骤图预览、smthrs CLI、smithers-ci 增量 CI 工具与浏览器端 Open Smithers 应用；面向使用 Node.js 22.19+ 的 TypeScript 开发者，需为 flow 的 model 字段配置凭据。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 步骤按读取内容的哈希识别，flow 修改后复用未变步骤
-- 执行前在内存中构建可打印的步骤计划图
-- smithers-ci 追踪文件输入复用未变检查并预测失败顺序
-- 网页端可挂接 Claude Code/Codex/Cursor 等 agent（BYOA MCP）
+- 按输入字节哈希复用已完成步骤，修改流程不清零重跑
+- 运行前打印步骤图（--plan），不建库不耗 token
+- smithers-ci 追踪文件输入并按历史 PR 优先运行可能失败的检查
+- 生态含 VibeLang DSL、GitHub Action 分发、PTY 多路复用器等仓库
 
 ## 适用场景
 
-- 让编码 Agent 自动把 issue 转为待审查的代码改动
-- 为 TypeScript 仓库做增量 CI，跳过未变文件的检查
-- 编排需要人工审批、重试与崩溃恢复的多步骤 Agent 流程
+- 把 issue 转成带测试的代码变更供人工审核
+- 编码 agent 流程修改后保留未受影响的步骤结果
+- 为 TypeScript 仓库做增量式 CI 检查缓存
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Smithers maintains your codebase. It turns issues into tested changes for you to review. Flows beside your code def
 > L23: Smithers runs coding-agent backpressure as a typed **flow** on Effect 4 built around two choices:
+> L120: Smithers (`smithersai/smithers`, smithers.sh) is the general-purpose core of the `smithersai/*` ecosystem: durable
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b9558a8902a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7075ca1de19e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,486 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lupinemachines/lupine) · [官网](https://lupine.sh) · 组织维护
 
-**GPU over IP 网桥：让无 GPU 机器远程挂载远端 GPU**
+**让无 GPU 机器远程挂载远端 GPU 的 IP 桥接工具**
 
-LUPINE 通过 libcuda.so.1/NVML 等 shim 拦截 CUDA 驱动调用并经 HTTP/2/TCP 转发到远端 GPU 服务器，使 CPU-only 机器上的程序（如 PyTorch 训练、nvidia-smi）直接使用远程 GPU；程序自带 CUDA runtime，仅驱动调用跨网络。支持多服务器多 GPU 聚合为本地序号列表、跨服务器 DtoD/peer 拷贝、TLS 代理、Prometheus 指标、SIGTERM 优雅排水与可选 checkpoint provider、TCP keepalive 与连接重试。提供 GHCR server/client 镜像与 Python wheel；服务器镜像可经 ROCm HIP 服务 AMD GPU。跨服务器直传与 cuMemcpy3DPeer 尚未实现。
+LUPINE 以服务端/客户端形式把远程主机上的 GPU 通过网络暴露给 CPU-only 机器：客户端实现 CUDA driver API、NVML 及 Linux 上的 NCCL/nvSHMEM shim，程序自带 CUDA runtime，仅驱动调用走网络。通过官方 GHCR 镜像以 Docker 运行，支持多服务器多 GPU 聚合为统一设备序号、跨服务器设备间拷贝（经客户端中转）、TLS 代理、TCP keepalive 与连接重试、zstd 压缩、Prometheus 指标、设备 printf 转发及可选 checkpoint provider。服务器镜像可服务 NVIDIA 或 AMD GPU。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ LUPINE 通过 libcuda.so.1/NVML 等 shim 拦截 CUDA 驱动调用并经 HTTP/2/T
 
 ## 能力要点
 
-- shim 拦截 CUDA 驱动调用，仅驱动调用跨网络传输
-- 多服务器 GPU 聚合为单一本地序号列表，支持跨服务器 DtoD/peer 拷贝
-- 内置 TCP keepalive、连接重试、zstd 压缩与 Prometheus /metrics 端点
-- server 镜像经 ROCm HIP 同时支持 NVIDIA 与 AMD GPU
+- 客户端实现 libcuda/NVML/NCCL/nvSHMEM shim，仅驱动调用过网络
+- 多服务器 GPU 聚合为单一设备序号列表，支持跨服务器拷贝（客户端中转）
+- TCP keepalive、指数退避连接重试与 zstd 压缩保障长连接
+- 服务端暴露 Prometheus GPU 指标与 SIGTERM 优雅排水
 
 ## 适用场景
 
-- 让 CPU-only 服务器或笔记本远程使用机房/云上 GPU 跑 CUDA 程序
-- 将多台 GPU 机器的设备聚合给单进程训练任务使用
-- 在 NAT/防火墙等中间盒环境下保持长连接训练稳定
-- 通过 /metrics 监控远程 GPU 的内存与利用率
+- 让 CPU-only 机器使用远端机器上的 GPU 跑 CUDA 程序
+- 在 PyTorch 训练中把计算放到另一台 GPU 机器
+- 通过单一入口管理多台 GPU 主机的设备访问
 
 ## 场景标签
 
- · 领域:GPU/网络基础设施
+ · 领域:计算基础设施/GPU 虚拟化
 
 ## 证据(README 行号)
 
 > L3: LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached
-> L60: work through the driver by itself. Programs run their own CUDA runtime and
-> L248: This path derives a small PyTorch client image from the published LUPINE client
+> L61: libraries against it, so only driver calls cross the wire. The Python
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `944249a14448` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `c51fcf013466` · [字段定义](../../DATASET.md)*

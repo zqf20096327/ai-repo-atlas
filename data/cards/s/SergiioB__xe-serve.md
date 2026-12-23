@@ -4,7 +4,7 @@
 
 **面向 Intel Arc Battlemage GPU 的 C++ LLM 推理引擎**
 
-基于 Intel Level-Zero 的 C++20 独立 LLM 推理引擎，针对 Linux 下的 Intel Arc Battlemage 独显（B570/B580/Pro B50/B60/B65/B65 Super/B70）预编译 Xe2 kernel。直接读取 Hugging Face 的 EXL3 (mul1) 检查点，支持 10 个模型架构、多模态、视觉、LoRA 与多种无损投机解码路径；对外提供 OpenAI Chat、Anthropic Messages、OpenAI Responses 三种 API，并可将本地服务直接接入 claude/codex 等编码 agent。通过 VRAM→RAM→NVMe 三级 MoE 流式加载支持 16 GB 内存 PC 与多卡。不依赖 oneAPI/SYCL/Python/PyTorch。
+基于 Intel Level-Zero 构建的独立 C++20 LLM 推理引擎，为 Linux 上的 Intel Arc Battlemage 离散显卡提供预编译 AOT 内核，原生运行 EXL3 与 XeBit 量化权重，无需 oneAPI/SYCL/Python/PyTorch。以 OpenAI Chat、Anthropic Messages、OpenAI Responses 兼容 API 提供服务，支持无损投机解码、三层 MoE 专家流（VRAM→RAM→NVMe）、多卡张量/流水线/专家并行，可直接对接 claude、codex 等 coding agent 命令。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 原生加载 Hugging Face EXL3 (mul1) 检查点，覆盖 9 个 EXL3 模型家族，无需离线权重转换
-- 纯 C++20 二进制 + 预编译 AOT kernel 包，无需 oneAPI/SYCL/Python/PyTorch
-- VRAM→RAM→O_DIRECT NVMe 三级 MoE 流式与 NVMe prefix-cache 溢出，适配 10–32 GB 显存与 16 GB 内存 PC
-- 提供 OpenAI Chat / Anthropic Messages / OpenAI Responses 三种 API，可用 xe-serve agent 接入编码 agent
+- 纯 C++20 + Level-Zero，无需 oneAPI/SYCL/Python/PyTorch 运行时
+- 原生运行 Hugging Face EXL3 (mul1) 检查点，零离线转换，覆盖 11 个模型家族
+- 暴露 OpenAI Chat / Anthropic Messages / OpenAI Responses 兼容 API
+- 三层 VRAM→RAM→NVMe 专家流，支持 10–32 GB 显存与 16 GB RAM 主机，单卡 1M 上下文
 
 ## 适用场景
 
-- 在 Intel Arc Battlemage 显卡上本地运行量化 LLM 并以 OpenAI 兼容 API 提供服务
-- 给 claude/codex/opencode 等编码 agent 接入本地模型后端
-- 在 16 GB 内存、10–16 GB 显存的 PC 上通过 MoE 流式运行较大模型
-- 多卡 Arc 机器上用 TP/PP 并行服务超大参数模型
+- 在 Intel Arc B570/B580/Pro B 系列显卡上本地部署运行大语言模型
+- 为本地编码 agent（claude/codex/opencode）提供自托管推理后端
+- 低显存/低内存 PC 上通过 NVMe 卸载运行大参数 MoE 模型
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L14: **`xe-serve`** is a standalone C++20 LLM inference engine built directly on Intel **Level-Zero** with prebuilt, har
-> L17: - **Zero Intel oneAPI, SYCL, Python, or PyTorch:** Ships as a small C++20 binary (`g++` + `libze1`) + SHA-256-verif
-> L19: - **10 architectures + multimodal + agentic APIs:** **Meta Muse Glimmer 1.5 (`30B` dense hybrid SWA/Global-NoPE + 5
+> L1: xe-serve: Standalone C++20 Level-Zero Inference Engine for Intel Arc
+> L14: `xe-serve` is a standalone C++20 LLM inference engine built directly on Intel Level-Zero with prebuilt, 0-spill Xe2
+> L19: - **Quality-first serving:** exposes OpenAI Chat, Anthropic Messages (`/v1/messages`), and OpenAI Responses (`/v1/r
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b1aba7f10de4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `b8e4a87e64dc` · [字段定义](../../DATASET.md)*

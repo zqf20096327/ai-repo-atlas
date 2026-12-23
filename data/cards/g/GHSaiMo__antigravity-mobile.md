@@ -2,9 +2,9 @@
 
 ⭐ 298 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GHSaiMo/antigravity-mobile) · [官网](https://multigravity.app) · 个人维护 · 中文 README
 
-**给 Antigravity AI Agent 用户的原生 iOS/Android 移动伴侣应用**
+**Google Antigravity AI Agent 的 iOS/Android 原生移动伴侣客户端**
 
-Multigravity 是 Google Antigravity AI Agent 的移动与远程伴侣客户端，覆盖 iOS、Android、PWA 与桌面 Web 四端。本地 Go 网关 `mgy` 通过 ConnectRPC 连接本机 Antigravity 运行时，声明不提取 OAuth 凭据、不做 API 代理；中继路径强制 `mgy-e2ee-v1` 端到端加密。功能含实时聊天流式输出、Dynamic Island/APNs 审批通知、5h/7d 配额组件、多主机切换与二维码配对。iOS 已上架 App Store，Android 提供 APK，网关经 Homebrew 或脚本安装。
+Multigravity 为 Google Antigravity AI Agent 提供移动端远程伴侣：实时会话、决策审批（Dynamic Island 一键 Allow/Deny）、多 Agent 工作流、5h/7d 配额组件与令牌消耗统计。架构为本机 Go 网关 mgy 通过 ConnectRPC 连接官方 Antigravity 运行时，中继走 mgy-e2ee-v1 端到端加密，不代理 API、不做账号池。提供 App Store/TestFlight、Android APK、PWA/桌面 Web 客户端，含离线 Demo Mode。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Multigravity 是 Google Antigravity AI Agent 的移动与远程伴侣客户端�
 
 ## 能力要点
 
-- 本地 Go 网关 mgy 经 ConnectRPC 直连官方 Antigravity 运行时，声明零凭据提取
-- Dynamic Island、锁屏 Live Activity 与 APNs 高风险命令审批（Allow/Deny）
-- 5h/7d 配额仪表、20 周令牌热力图与多账户切换
-- 多主机解耦切换、二维码配对、内置离线 Demo 模式与 20 语言 UI
+- 本地 Go 网关 mgy 经 ConnectRPC 直连官方 Antigravity 运行时，不暴露 OAuth 令牌
+- APNs 推送与 Dynamic Island/Lock Screen Live Activity 高危命令审批
+- 5h/周配额仪表、20 周令牌热力图与多账号切换
+- iPhone Duo 折叠屏双栏适配与 20 语言界面
 
 ## 适用场景
 
-- 在手机上远程查看和审批 Antigravity Agent 的决策与高风险命令
-- 出门时通过移动端监控多台机器上 Agent 会话与配额消耗
-- 在iPad 或浏览器 PWA 上续聊桌面端 Agent 的任务
+- 离开电脑时通过手机审批 AI Agent 的高危命令
+- 在移动端查看多 Agent 会话进度与配额消耗
+- 远程切换多个 Antigravity 主机并保持配对
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:AI Agent 工具/移动客户端
 
 ## 证据(README 行号)
 
 > L7: > **The Full-Stack Mobile & Remote Companion for Google Antigravity AI Agent.**
-> L9: > 🔒 **Official Local ConnectRPC Bridge · Zero Credential Extraction**: The local Go gateway talks directly to the of
-> L39: ### 1. Install Desktop / Server Gateway (`mgy`)
+> L9: > 🔒 **Self-Hosted E2EE Remote Control · Zero OAuth Exposure**: The local Go gateway talks directly to the official A
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `256964b30d7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `31e49539ff2e` · [字段定义](../../DATASET.md)*

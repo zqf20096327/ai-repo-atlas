@@ -2,9 +2,9 @@
 
 ⭐ 634 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/liuda30201/AI-Coding) · [官网](https://liuda30201.github.io/AI-Coding/) · 个人维护 · 中文 README
 
-**AI 编程中转/公益站福利导航：汇总额度活动与看板**
+**面向 AI 编程用户的中转站/公益站福利导航清单**
 
-面向使用 Claude Code、Codex、Cursor 等编程工具的用户，收录 10 个中转站与公益站的注册福利、签到活动、邀请码和评测记录，并附注册方式、计费口径与风险注意事项。页面由 HTML 看板加 README 组成，GitHub Actions 每 3 小时探测站点在线状态与公告快照，持久化数据存于 JSON；仓库提供 Python 脚本从本地 JSON 重新生成页面，另有测试与 GitHub 同步脚本。README 明确说明评分为编辑推荐指数、赠额信息可能过期，不承诺到账。
+汇总 Claude Code、Codex、Cursor 可用的中转站与公益站，按推荐指数排列 10 个站点，逐条记录注册方式、注册/签到/邀请福利、接口协议与网页评测口径，并附风险提示（站内额度非现金、赠额未实测）。维护机制：GitHub Actions 每 3 小时探测站点在线状态并自动更新 JSON 数据、HTML 看板与公告摘要，部署到 GitHub Pages；提供 Python 脚本从本地 JSON 重新生成页面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 站推荐榜单含注册福利、邀请码与注册方式（OAuth/邮箱验证/人机验证）
-- GitHub Actions 每 3 小时探测站点状态并自动更新 JSON、看板与公告快照
-- 站点分轮公告与历史快照并列，标注信息可能过期或存在冲突
-- 附 Python 脚本：页面再生成、单元测试与仓库同步
+- 10 个中转站点的福利、邀请码与注册方式结构化整理
+- GitHub Actions 每 3 小时自动探测在线状态并更新看板
+- 站点公告快照与接口公告混合展示，标注探测时间与口径差异
+- 提供 python main.py 从 JSON 重新生成页面的维护脚本
 
 ## 适用场景
 
-- 找 Claude Code/Codex 兼容的中转站并对比注册赠额
-- 按在线状态与最新公告挑选可用的公益站
-- 参考注意事项规避充值与赠额口径差异
+- 查找 Claude Code / Codex / Cursor 可用的中转站及注册福利
+- 对比各站点的倍率、计费方式与退款规则后再决定是否充值
+- 了解各站点当前在线状态与最新公告活动
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: # 🎁 AI Coding 福利站导航
 > L3: 免费额度 · Claude Code / Codex / Cursor 中转站与公益站合集
-> L164: - 🌐 在线首页（HTML 看板）：GitHub Pages
+> L169: - ⚙️ 自动更新：`.github/workflows/refresh-relay-dashboard.yml` 每 3 小时探测一次，更新 JSON、看板和公告摘要，并部署 Pages；首次启用请在仓库 **Settings
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f51ed0708c9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `770cf6a3d3e2` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 228 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/esa/torchquad) · [官网](https://www.esa.int/gsp/ACT/open_source/torchquad/) · 组织维护
 
-**面向科研与 ML 社区的 GPU 高维数值积分库**
+**面向 ML 社区与研究组的多维 GPU 数值积分库**
 
-torchquad 提供 GPU 上的任意维数值积分，基于 autoray 构建，支持 PyTorch、JAX、TensorFlow 与 NumPy 后端，在选用 ML 后端时可完全微分。集成多种求积方法（梯形、Simpson、Boole、Gauss-Legendre、Monte Carlo、Sobol 准蒙特卡洛、VEGAS 等），面向物理、金融、医学统计等需高维积分的研究群体与机器学习社区。通过 pip/uv/conda 安装，无固定硬依赖后端，也可在 CPU 上运行但以 GPU 为优化目标。
+基于 autoray 的数值积分模块，提供同一套 API 调用 PyTorch、JAX、TensorFlow 或 NumPy 作为数值后端，支持任意维度积分与全可微分计算。面向需要高维积分的机器学习社区和研究组（物理、应用金融、医学统计等）。安装需 Python 3.11+，后端不是硬依赖，CPU 可运行但针对 GPU 优化，GPU 支持仅在 NVIDIA CUDA 卡上经过测试，并提供 Monte Carlo、Sobol 准蒙特卡洛、高阶 Newton-Cotes、Gauss-Legendre、VEGAS 等积分器及多 GPU 使用方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ torchquad 提供 GPU 上的任意维数值积分，基于 autoray 构建，支�
 
 ## 能力要点
 
-- 基于 autoray 支持 NumPy/PyTorch/JAX/TensorFlow 多后端，单 API 覆盖
-- 后端可用时完全可微分
-- 内置 Monte Carlo、准蒙特卡洛（Sobol）、VEGAS 与高阶 Newton-Cotes 等方法
-- 多 GPU 使用支持（CUDA_VISIBLE_DEVICES 与多进程并行）
+- 单套 API 支持 PyTorch/JAX/TensorFlow/NumPy 四个后端，全可微分
+- 提供 Monte Carlo、Sobol 准蒙特卡洛、Newton-Cotes、Gauss-Legendre、VEGAS 等积分器
+- 支持通过 CUDA_VISIBLE_DEVICES 与多进程进行多 GPU 并行
+- 支持批量向量化积分调用与日志级别配置
 
 ## 适用场景
 
-- 物理、金融、医学统计中的高维数值积分计算
-- 需要与可微分计算图结合的积分计算
-- 大规模积分问题利用 GPU 并行加速
-- 同一 API 下切换不同数值后端做基准对比
+- 为物理、金融、医学统计中的高维积分计算加速
+- 在深度学习管线中做可微分数值积分
+- 将大量被积函数批量积分以利用 GPU
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `12e63f00359e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `67e848308286` · [字段定义](../../DATASET.md)*

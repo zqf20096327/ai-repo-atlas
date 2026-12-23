@@ -2,9 +2,9 @@
 
 ⭐ 378 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BerriAI/moyai) · 组织维护
 
-**自托管编码 agent 编排层：在 K8s 沙箱中运行 Claude Code 等工具**
+**自托管编码代理编排层：在 K8s 沙箱中运行 Claude Code 等工具**
 
-面向团队的编码 harness（Claude Code、Codex、Hermes、OpenCode 及自定义 ACP harness）编排层，在 Kubernetes 隔离沙箱中运行。提供暖 Pod 池与 Firecracker microVM 两种沙箱运行档位，后台执行任务（浏览器断开后仍继续）、SSE 断线重连回放、检查点持久化、空闲沙箱回收，并通过 Temporal 支持定时自动化与 bot 聊天；每次模型调用携带用户/团队/会话归属头。部署需 Kubernetes 1.30+、PostgreSQL，默认依赖 Temporal，接入 LiteLLM、GitHub、Slack、Okta。
+面向团队的编码 harness 编排平台：把 Claude Code、Codex、OpenCode、Hermes 及自定义 ACP harness 运行在 Kubernetes 隔离沙箱中，通过 Temporal 驱动任务执行，支持后台运行、cron 自动化、会话检索 MCP 工具、LiteLLM Skills Hub 技能接入，以及 Microsoft Entra ID/Okta、GitHub/GitLab、Slack 集成。提供两种沙箱运行档（OpenSandbox Pod 池与 Firecracker microVM），经 Helm 部署，要求 Kubernetes 1.30+ 与 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 在 Kubernetes 隔离沙箱中运行 Claude Code/Codex/OpenCode 等 ACP harness
-- 断线韧性执行与 SSE 回放、沙箱检查点与空闲回收探测
-- 模型调用带 user/team/session/traceparent 归属头的网关审计
-- Temporal 定时自动化、bot 聊天与后台任务委派（delegate_task）
+- 将 Claude Code/Codex 等 ACP harness 运行于 K8s 隔离沙箱
+- 后台执行与会话断线恢复（SSE 重连按 cursor 回放）
+- cron 自动化经 Temporal Schedules 协调，支持并发限额
+- sessions MCP 服务器提供只读会话搜索与转录读取
 
 ## 适用场景
 
-- 企业内自托管编码 agent 的统一编排与沙箱隔离运行
-- 为每次模型调用记录用户与团队归属以便审计
-- 后台运行编码任务，浏览器关闭后任务继续执行
-- 通过定时自动化向团队聊天交付任务结果
+- 团队自托管编码代理并集中管理沙箱与权限
+- 把长任务交给后台会话，结果回送到聊天
+- 通过 LiteLLM Skills Hub 向内部用户分发技能
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Self-hosted orchestration layer for coding harnesses (Claude Code, Codex, Hermes, OpenCode, and custom ACP harnesses
-> L27: - **AI gateway attribution**: Every model call carries user, team, session, run, harness, and W3C `traceparent` hea
+> L3: Self-hosted orchestration layer for coding harnesses (Claude Code, Codex, Hermes, OpenCode, Pi, and custom ACP harne
+> L38: Moyai runs turns through Temporal by default. For local development, start a Temporal dev server in a separate term
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `263aee961f2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `87ba4fb66eaf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 309 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**安卓后台虚拟屏运行时：让任意 AI agent 替你操作应用**
+**给 AI agent 提供安卓后台虚拟屏，代操作应用不打扰主屏**
 
-在 Android 11+ 设备上创建隔离的虚拟显示屏，AI agent 可在其中打开应用、点击、滑动、输入并校验结果，主屏不受干扰；悬浮窗实时镜像并支持长按接管。需 Shizuku（或兼容分支）或 Root 授权，手机本身不运行任何模型，通过 vscreen CLI、MCP 或 HTTP 接入任意 agent。提供每 agent 令牌与权限表、高危操作生物识别确认，远程连接支持 Tailscale/SSH，源码构建需 JDK 21 与 Android SDK。
+在 Android 手机上创建不可见的虚拟显示屏，供手机本机、电脑或云端的 AI agent 通过 CLI、MCP 或 HTTP 连接并操作应用（打开、点击、滑动、输入），主屏使用不受影响。悬浮小窗实时镜像执行过程，用户可随时接管或停止。权限模型按 agent 分配 token 与六行权限表，支付等高风险操作需生物识别/PIN 确认。手机端不运行任何 AI 模型。需 Android 11+ 且通过 Shizuku 或 root 授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在隔离虚拟显示屏上后台执行应用操作，主屏不受干扰
-- 支持 vscreen CLI、MCP、HTTP 三种接入方式，模型无关
-- 每 agent 独立令牌与 6 行权限表，支付等高危操作需生物识别/PIN 确认
-- 集成端上 OCR（PP-OCRv6 / ML Kit）与只读无障碍用于屏幕感知
+- 虚拟显示屏上的真实后台执行：打开应用、点击、滑动、输入并逐步校验
+- 模型无关：手机端不运行模型，任何支持 CLI/MCP/HTTP 的 agent 均可接入
+- 悬浮窗接管/停止、ask 提问、teach 录制、handoff 密码验证等人在环控制
+- 按 agent 的 token 与权限表，支持 Tailscale/SSH 私有远程与实验性公共 MCP
 
 ## 适用场景
 
-- 让手机、电脑或云端的 agent 在后台代为操作手机应用
-- 边用手机阅读/浏览，边让 agent 并行完成任务并随时接管
-- 多 agent 通过一套授权分别驱动后台屏幕
+- 让手机上的 agent 在后台屏操作应用，同时自己继续用主屏
+- 从电脑或云端通过 Tailscale/SSH 远程驱动手机应用
+- 为多个 Android agent（Minis、Eta、RikkaHub、Muse）统一提供操作通道
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L9:  MCP
 > L17: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
 > L48: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3607c333b560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4585c20456fb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 98 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexei-led/claude-router) · 个人维护
 
-**Claude Code 插件：按提示难度自动选模型与推理档位**
+**为 Claude Code 每轮对话自动选模型与努力等级的路由插件**
 
-Claude Code 的模型路由插件：每轮对话先由小型分类器给出难度档位（micro/low/medium/high）与活动类型，再查路由表决定使用哪个模型与 effort，仅在证据充分、上下文匹配且缓存成本可接受时切换，且本身不是代理，请求仍由 Claude Code 发出。路由表全部可配置，提供 cost/balanced/quality 模式、档位锁定、会话成本估算与决策记录。支持 Jev、Clef、OpenAI、Valar 或本地 Ollama 作为分类器；需 Claude Code 与一个分类器凭据。
+以 Claude Code 插件形式安装，内置小型分类器对每轮 prompt 评定难度档（micro/low/medium/high）与活动类型，再按可编辑的路由表切换模型与 effort；仅当证据充分、上下文匹配且缓存成本可接受时才切换，自称非代理。支持 Jev（默认）、Clef、OpenAI、Valar 或本地 Ollama 分类器，发送前对疑似密钥文本做遮蔽。提供桌面横幅显示当前路由、成本估算与 /router 系列命令控制，成本为按标价的估算值，README 明确不构成节省证明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Claude Code 的模型路由插件：每轮对话先由小型分类器给出难�
 
 ## 能力要点
 
-- 每轮提示自动分类并路由到对应模型与 effort 档位
-- 支持本地 Ollama 分类器，无需云凭据
-- 发送前掩码疑似密钥文本
-- 提供用量与成本估算面板及逐轮决策记录
+- 每轮自动评定 tier 与 activity，按可编辑路由表切换模型与 effort
+- 分类器可选 Jev/Clef/OpenAI/Valar/本地 Ollama，Ollama 默认不出本机
+- /router 命令行与 desktop band：开关、pin、effort 调整、成本报告与决策追溯
+- 发送前遮蔽疑似密钥文本
 
 ## 适用场景
 
-- 让提交信息等简单任务自动用低配模型以控制成本
-- 复杂调试任务自动切到更强模型
-- 在 Claude Code 中统计各轮模型选择与估算成本
+- 让 Claude Code 里简单提交信息走低配模型、复杂调试走高配模型
+- 按 cost 或 quality 模式控制路由倾向
+- 本地 Ollama 分类器避免 prompt 文本外发
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Claude Code 的模型路由插件：每轮对话先由小型分类器给出难�
 ## 证据(README 行号)
 
 > L6: **A Claude Code plugin that picks a fitting model and effort for each turn, and shows its choice above your prompt.*
+> L23: 1. A small classifier rates the turn: a **tier** (how hard) and an **activity** (what kind of work).
 > L25: 3. Claude Code sends the request itself. Router selects the model and effort. It is not a proxy.
-> L102: |Use DeepSeek, z.ai, MiniMax, MiMo, Kimi or my own endpoint|Providers|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ffb741e3eb06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e0818c4e3fa7` · [字段定义](../../DATASET.md)*

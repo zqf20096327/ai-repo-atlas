@@ -2,15 +2,15 @@
 
 ⭐ 704 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/henrydaum/second-brain) · 个人维护
 
-**自托管 AI agent 框架：以微内核+插件构建个人助手**
+**自托管的微内核 AI Agent 框架，插件化扩展能力**
 
-自托管 AI agent，结构模仿操作系统：内核约 10,700 行标准库 Python，负责任务分发与安全策略；agent 循环、浏览器、模型后端、前端均为可替换插件。提供聊天、文件浏览、共享 Chrome 浏览器自动化、后台定时任务、手机通知，并可通过对话让 agent 自己编写新插件、保存即热加载。零第三方依赖，无 pip/npm 安装，跨平台以源码运行。MIT 许可，2026 年 11 月从零重写为当前内核。
+一个以操作系统结构组织的自托管 AI Agent：约 10,700 行标准库 Python 的微内核内核，加上全部以插件形式实现的 agent 循环、模型后端、浏览器、终端与 Web 前端。插件可互相组合，内核通过单一调用链分发器执行安全策略（free/ask/never），插件保存即热加载。面向想自托管并定制自己 agent 的个人用户；可通过对话让 agent 编写新插件与页面。零第三方依赖，模型后端直接调用各厂商 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 微内核+插件架构，插件保存即热加载、可由 agent 对话生成
-- 与用户共享真实 Chrome 浏览器，手机端可实时接管
-- 基于调用链的安全策略（free/ask/never），无人在场时自动拒绝
-- 零第三方依赖：模型后端直连各厂商 API，无 vendor SDK
+- 微内核+插件架构，插件保存即热加载、可替换可删除
+- 与 agent 共享真实 Chrome 浏览器，手机可接管同组标签页
+- 安全策略按调用链判定 free/ask/never，无人值守时默认拒绝
+- 零第三方依赖，后端直连各模型厂商 API，约 435 个内核测试
 
 ## 适用场景
 
-- 让 agent 在自己的浏览器里代为执行网页任务
-- 把每日定时报告推送到手机通知
-- 通过对话给助手新增自定义工具与页面
+- 自托管一个可定制的个人 AI 助手并从手机访问
+- 让 agent 浏览网页、执行后台定时任务并发手机通知
+- 通过对话让 agent 编写新插件扩展自身能力
+- 借用其内核思路嵌入游戏、机器人或网站后端
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: Second Brain is a self-hosted AI agent built like an operating system. This GitHub repository comes with two parts: 
-> L21: **Any model you like.** Sign in with a ChatGPT plan and no API key, or use Claude, OpenAI, Gemini, OpenRouter, Deep
-> L73: - **Zero dependencies.** Every line of Python, kernel and plugins alike, uses the standard library alone. The model
+> L74: - **A microkernel.** The kernel is about 10,700 lines of standard library Python. Everything else is a plugin in `b
+> L90: Read on in docs/KERNEL.md (the map), docs/SDK.md (writing plugins), docs/POLICY.md (the security policy) and AGENTS
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `5cf93c4a5c63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `849b0887f92b` · [字段定义](../../DATASET.md)*

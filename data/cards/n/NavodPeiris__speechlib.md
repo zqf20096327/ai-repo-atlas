@@ -2,9 +2,9 @@
 
 ⭐ 271 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
 
-**统一说话人分离、转录与识别的 Python 语音转写库**
+**统一说话人分离、转录与识别的 Python 语音处理库**
 
-Python 库，将说话人分离、说话人识别与转录统一到一个 pipeline，生成带真实说话人姓名与时间标签的转写文本，输出 .txt/.json/.srt。默认后端为 faster-whisper 加基于 ONNX Runtime 的 Nemotron 分离器与 ECAPA 识别器，无需 PyTorch；另有 pyannote、SpeechBrain、openai-whisper、Hugging Face、AssemblyAI 等可插拔后端，通过 extras 安装。支持 stream() 流式输出（首段约 2 秒返回）与 run() 整文件处理，CPU 或 GPU 运行，依赖 Python 3.10+ 与 ffmpeg。
+将说话人分离、说话人识别与语音转录整合到单个 Python 流水线中，输出带真实说话人姓名与时间戳的转录文本，支持 .txt/.json/.srt 格式输出。默认使用基于 ONNX Runtime 的原生后端（Nemotron 分离器与 ECAPA 识别器），无需 PyTorch；支持 faster-whisper、OpenAI Whisper、Hugging Face、AssemblyAI、pyannote、SpeechBrain 等可插拔后端。提供 stream() 流式模式与 run() 整文件模式。安装需 Python 3.10+，ffmpeg 用于转换非 WAV 文件，GPU 路径需 CUDA 12 与 cuDNN 9。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python 库，将说话人分离、说话人识别与转录统一到一个 pipeli
 
 ## 能力要点
 
-- 参考录音匹配真实说话人姓名，替代 SPEAKER_XX 匿名标签
-- stream() 流式转写，后台线程分离、并行 worker 转写、按序产出分段
-- 原生后端运行于 ONNX Runtime，核心安装不含 PyTorch
-- 通过 pip extras 可插拔 faster-whisper/OpenAI Whisper/Hugging Face/AssemblyAI/pyannote/SpeechBrain 后端
+- 说话人分离、识别与转录单一流水线，输出带真实说话人名的转录
+- 原生后端基于 ONNX Runtime，核心安装不依赖 PyTorch
+- stream() 流式输出，首段转录先于整文件处理返回
+- 支持 faster-whisper/Whisper/Hugging Face/AssemblyAI/pyannote/SpeechBrain 多后端
 
 ## 适用场景
 
-- 为会议或访谈录音生成带说话人姓名与时间戳的转写文件
-- 需要对多个说话人语音归属标注的场景
-- 无 GPU 环境下在笔记本 CPU 上批量转写长音频
+- 为会议、访谈音频生成带真实说话人名的带时间戳转录
+- 生成 .txt/.json/.srt 格式的多说话人字幕
+- 在 CPU 上对长对话音频做分离与转录
+- 通过参考录音给每个说话人标注真实姓名
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ Python 库，将说话人分离、说话人识别与转录统一到一个 pipeli
 ## 证据(README 行号)
 
 > L8:  Speaker diarization, speaker recognition and transcription in one Python pipeline.
-> L30: - **Pluggable.** Use faster-whisper, OpenAI Whisper, Hugging Face, AssemblyAI, pyannote or SpeechBrain, or bring yo
+> L9:  Transcripts with real speaker names and timestamps, streamed as they are ready, on CPU or GPU.
+> L31: - **Pluggable.** Use faster-whisper, OpenAI Whisper, Hugging Face, AssemblyAI, pyannote or SpeechBrain, or bring yo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8c1fada8615a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3eefcaab8e4e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 207 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/linuztx/alter-zero) · 个人维护
 
-**Rust 编写的终端 AI 编码代理，兼顾网络安全与自动化**
+**给终端用户的 Rust 轻量编码 agent，兼顾安全研究与自动化**
 
-以单个 Rust 二进制运行的终端 agent：在项目内读取文件、编辑代码、执行命令并检查结果，默认聚焦编码任务，也可用于安全研究、技术调查与日常自动化。提供权限模式、变更审批、任务清单、持久会话、子代理/技能/钩子/MCP 扩展机制。模型来源支持订阅、API key、Ollama/LM Studio 本地服务及任意 OpenAI 兼容 provider；未配置模型时提供离线演示模式。
+用 Rust 编写的开源终端 AI 编码 agent：在项目目录内读取文件、编辑代码、运行命令并检查结果，以权限模式与审批提示控制执行，支持子 agent、技能、hooks 与 MCP 服务器扩展。定位为 Claude Code 与 Codex CLI 的灵感之作，主场景为编码与调试，也适用于安全漏洞排查、技术调查和日常自动化。提供 install.sh/PowerShell/npm/AUR/源码及 Kali Docker 容器多种安装方式，单个二进制，支持持久会话与内联图片。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制 Rust 实现，支持 Linux/macOS/Windows 原生构建
-- 可扩展子代理、技能、生命周期钩子与 MCP 服务器
-- 支持 Ollama/LM Studio 本地模型及自定义 OpenAI 兼容 provider（providers.toml）
-- 提供 Kali Linux 容器镜像用于安全研究场景
+- Rust 单二进制终端 agent，README 给出启动 19ms、空闲内存约 12 MiB 的基准数据
+- 支持订阅/API key/本地模型（Ollama、LM Studio）及 OpenAI 兼容自定义 provider 接入
+- 可扩展子 agent、技能、生命周期 hooks 与 MCP 服务器
+- 提供 Kali Linux 容器运行方式，面向安全研究场景
 
 ## 适用场景
 
-- 在终端中让 agent 定位测试失败原因并修复
-- 审查仓库安全漏洞并将发现追溯到代码
-- 追踪并讲解项目中的认证流程
+- 定位并修复失败的测试，跑通相关测试套件
+- 审查仓库安全漏洞并追踪到代码位置
+- 追踪项目中鉴权流程并解释访问检查逻辑
 - 编写脚本汇总日志并标记重复错误
 
 ## 场景标签
@@ -40,7 +40,7 @@
 
 > L37: Alter Zero is an open-source AI coding agent written in Rust, inspired by Claude Code and Codex CLI. It works direc
 > L43: |**Your choice of model**|Connect with a supported subscription or API key, run local models with Ollama or LM Stud
-> L185: |Provider|How you connect|Good to know|
+> L183: Connect to a supported subscription service, API provider, or local model server. Use `/login` to connect and `/mo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3890499527d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cf385fe7cf71` · [字段定义](../../DATASET.md)*

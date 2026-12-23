@@ -2,15 +2,15 @@
 
 ⭐ 348 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
-**Rust 原生 coding-agent：CLI/TUI/桌面一体，多代理协同**
+**Rust 原生编码代理 harness：CLI/TUI/桌面 + MCP/ACP/多代理**
 
-以原生 Rust 编译的编码代理框架：单一守护进程持有 append-only SQLite 日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器基于同一日志保持同步。自动探测 Ollama/LM Studio 等本地服务并连接 330 个 provider；内置 /swarm 多代理协调（orchestrator/planner/critic/git worktree worker）；文件写入使用 LINE#HASH 锚点与变更前检查点。提供 Linux/macOS/Windows 安装脚本及 brew/scoop/cargo 安装方式。AGPL-3.0-or-later 许可。
+以单一 Rust 工作区构建的编码代理 harness：一个 daemon 维护 append-only SQLite 事件日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器基于同一日志保持同步。文件写入使用 LINE#HASH 锚点并在变更前自动生成检查点；内置 /swarm 编排（orchestrator/planner/critic/git worktree worker）；自动探测本地 Ollama/LM Studio/llama.cpp/vLLM，或通过 /connect 目录接入云端服务商；附 6 个零凭据内置 MCP preset 与外部 MCP 客户端。安装脚本覆盖 Linux/macOS/Windows，另有 brew/scoop/cargo 与桌面安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一守护进程 + 事件溯源 SQLite 日志，多界面同步
-- 自动探测本地 Ollama/LM Studio/llama.cpp/vLLM，可连 330 个 provider
-- 内置 /swarm 多代理协调与 critic 否决机制
-- 6 个零凭据内置 MCP 预设及远程 MCP 服务器接入
+- 单一 daemon + append-only SQLite 日志驱动多界面同步
+- LINE#HASH 锚点编辑与自动检查点（声称 57,201 edits/s）
+- 内置 /swarm 多代理协调，含 critic veto 与文件锁
+- 330 个服务商目录，自动探测 Ollama/LM Studio/llama.cpp/vLLM 本地服务
 
 ## 适用场景
 
-- 在终端或桌面用自然语言驱动代理修改代码
-- 本地模型环境下运行编码代理而不依赖 Node/Python
-- 多代理并行任务与代码评审工作流
+- 在终端或桌面中以 CLI/TUI 运行编码代理
+- 接入本地或云端 LLM 服务商进行代码编辑任务
+- 用多代理 swarm 在 git worktree 上并行开发
+- 通过 MCP/ACP 与编辑器及其他工具集成
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and multi-agent /swarm on one event
+> L17: Most coding agents wrap a Node.js or Python loop around shell calls and keep separate UI histories. `fcode` compile
 > L21: - **Zero-config launch, 330 providers:** Pick up existing env keys or local servers automatically (`Ollama`, `LM St
-> L22: - **Built-in `/swarm` coordination:** An orchestrator, planner, cross-family critic, and git worktree workers run a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9290efaf80c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6f1497e3d42e` · [字段定义](../../DATASET.md)*

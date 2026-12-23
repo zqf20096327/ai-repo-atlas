@@ -2,9 +2,9 @@
 
 ⭐ 148 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
-**在手机上远程查看与控制本地 AI 编码代理的工具**
+**用手机远程查看与控制本地 AI 编码代理的工具**
 
-Sesori 由手机应用（iOS/Android）与桌面端 Bridge CLI 组成：Bridge 与本机上的 AI 编码助手连接，经 WebSocket 中继服务器在手机与电脑之间转发端到端加密消息（X25519 密钥交换 + XChaCha20-Poly1305）。用户可在手机上浏览项目与会话、回答代理提问、批准或停止任务、接收完成通知，支持语音或键盘输入。Bridge 采用 Functional Source License 1.1 许可，中继不存储应用数据。
+由手机应用（iOS/Android）、桌面端（macOS/Linux）与 Bridge CLI 三部分组成：Bridge 在本地与各编码代理对接，经 WebSocket 连到中继服务器，手机经同一中继配对；应用数据以 X25519 密钥交换加 XChaCha20-Poly1305 端到端加密，中继只转发加密帧。用户可在手机上浏览项目与会话、回答代理提问、批准步骤、停止或重启任务，并接收实时通知。Bridge 以 source-available 的 FSL-1.1-ALv2 许可发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Sesori 由手机应用（iOS/Android）与桌面端 Bridge CLI 组成：Bridge �
 
 ## 能力要点
 
-- 支持 OpenCode、Codex CLI、Copilot CLI、Claude Code、Cursor 等 12 种编码助手集成
-- 端到端加密：X25519 密钥交换与 XChaCha20-Poly1305 加密，中继仅路由不透明帧
-- 手机端实时通知、任务批准/停止/重启与语音输入
-- macOS/Linux 脚本安装，Windows PowerShell 脚本，亦支持 npx/bunx 启动
+- 支持 OpenCode、Codex CLI、Claude Code、Cursor、Copilot CLI 等 12 种编码代理接入
+- X25519 + XChaCha20-Poly1305 端到端加密，中继仅路由加密帧
+- 支持语音或键盘从手机回答代理、批准步骤、停止/重启任务
+- 本地优先：代码、提示词与响应保留在本机
 
 ## 适用场景
 
-- 离开电脑时用手机继续响应编码代理的提问与审批
-- 长时间运行任务完成时接收推送通知
-- 在多台助手会话之间切换并并行管理
+- 离开电脑后继续跟进长时间运行的 AI 编码会话
+- 在手机上批准代理的执行步骤或回答其提问
+- 同时管理多个编码代理的项目与会话通知
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Sesori 由手机应用（iOS/Android）与桌面端 Bridge CLI 组成：Bridge �
 
 ## 证据(README 行号)
 
-> L7:  Sesori is the mobile cockpit for your AI coding sessions — OpenCode, OpenAI Codex CLI, GitHub Copilot CLI, Google A
-> L92: A lightweight Bridge runs on your laptop alongside your AI coding assistant. It connects to a relay server over Web
+> L7:  Sesori is the mobile cockpit for your AI coding sessions — Claude Code, OpenAI Codex CLI, Cursor, GitHub Copilot CL
+> L54: The Bridge is a small source-available command-line tool that connects the app to your AI coding assistants — the f
 > L92: A lightweight Bridge runs on your laptop alongside your AI coding assistant. It connects to a relay server over Web
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0f269ff25d0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a72cb5d5d8eb` · [字段定义](../../DATASET.md)*

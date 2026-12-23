@@ -2,9 +2,9 @@
 
 ⭐ 372 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Sanuu7/AndroidHarness) · [官网](https://androidharness.pages.dev/) · 个人维护
 
-**在 Android 手机上运行的 AI 编程代理与聊天助手应用**
+**Android 上的本地 AI 编码 Agent 与聊天助手，无需 PC 和 Root**
 
-Kotlin + Jetpack Compose 编写的原生 Android 应用，分 Code 与 Chat 两个模块：Code 在项目文件夹内通过文件编辑、shell、git、测试与浏览器工具执行编码任务；Chat 处理日常问答与研究，可移交任务给 Code。shell 通过 Shizuku、Wireless ADB、可选 root 或 Termux Linux 工具链运行；模型可用内置免密 provider、云端 API key 或设备端 GGUF 本地模型离线运行。支持插件、MCP、21 种语言，敏感操作需审批且改动可撤销。
+Kotlin/Jetpack Compose 编写的原生 Android 应用，包含 Code 与 Chat 两个部分：Code 在项目文件夹内读写文件、经 Shizuku/无线 ADB/Termux 等环境运行 bash/git/python/node、推送 GitHub 并驱动浏览器，每步以工具卡片展示；Chat 提供日常问答、网络检索与语音。支持内置免密 provider、云端 API key 或设备端 GGUF 离线模型。敏感操作需审批，改动可 diff 审查并撤销；本地模型需 64 位设备。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Kotlin + Jetpack Compose 编写的原生 Android 应用，分 Code 与 Chat 两�
 
 ## 能力要点
 
-- 文件编辑、shell、git、测试、浏览器控制与子代理的完整编码代理工具链
-- 内置免密 provider 与设备端 GGUF 模型离线运行
-- 11 个搜索 provider 的网页研究流程，读取页面并引用来源
-- 插件/skills/MCP 安装管理，命令经 Shizuku/Wireless ADB/Termux 多级 shell 执行
+- 手机端完整编码 agent：文件编辑、shell、git、测试、浏览器控制与子 agent
+- 多环境 shell：Shizuku、Wireless ADB、可选 root、Termux Linux 工具链、toybox 回退
+- 内置免密 provider 免注册即用，GGUF 模型可完全离线运行
+- MCP 服务器（stdio/HTTP）与 npm/GitHub 插件安装，21 种界面语言
 
 ## 适用场景
 
-- 没有 PC 时在手机上修改代码、跑测试并推送到 GitHub
-- 用本地模型在离线环境运行编码代理
-- 把应用设为数字助理，随时询问当前屏幕内容
-- 通过 Chat 做网页研究并获取带引用的答案
+- 在手机上直接修改和运行代码项目，无需电脑
+- 无网络环境下用本地模型继续编码和问答
+- 把应用设为系统助手，跨应用提问屏幕内容
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ Kotlin + Jetpack Compose 编写的原生 Android 应用，分 Code 与 Chat 两�
 
 > L5: **An AI coding agent and chat assistant that runs on your Android phone.**
 > L21: AndroidHarness is a native Android app, written in Kotlin with Jetpack Compose, for working on real code projects f
-> L28: You can start for free with the built-in provider, which needs no account, or run models fully offline on the devic
+> L50: - **Free to start.** The built-in keyless provider works without sign-up, and local GGUF models run offline. Cloud 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `3c6b51611439` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0d0a2b1b051a` · [字段定义](../../DATASET.md)*

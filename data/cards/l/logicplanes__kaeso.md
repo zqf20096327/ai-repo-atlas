@@ -2,9 +2,9 @@
 
 ⭐ 106 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
 
-**自托管 AI 网关：一套 API 接入 51 家模型提供方**
+**自托管 AI 网关：统一 API 接入多家模型并管控预算路由**
 
-用 Rust 编写的开源自托管 AI 网关，MIT 许可且无可付费版本。应用保留原有 OpenAI/Anthropic/Gemini/ElevenLabs SDK，由网关翻译请求到 51 家提供方及本地运行时。提供路由回退、重试、密钥池、按组织/项目/成员/密钥的硬软预算、数据脱敏护栏、成本日志、SSO/SCIM/审计、MCP portal 和版本化 evals。依赖 PostgreSQL、ClickHouse 与 Valkey，通过安装脚本在 Linux/Docker 部署，并支持 Kubernetes 及多平台一键部署。
+用 Rust 编写的开源自托管 AI 网关，MIT 许可且无付费版。将 OpenAI、Anthropic、Gemini 等 51 家提供商与本地运行时统一到一个 API，应用保留原有 SDK 即可接入；提供硬/软预算控制、fallback 与重试路由、密钥池、数据脱敏 guardrails、日志与成本统计、SSO/SCIM 与审计日志、MCP portal、版本化 evals。通过安装脚本部署，依赖 PostgreSQL、ClickHouse 与 Valkey，支持 Docker、Kubernetes 及多家云平台一键部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 51 个提供方走同一 API，保留各家 SDK 由网关翻译
-- 硬/软预算控制，按组织、项目、成员或密钥划分
-- MCP portal 为 claude.ai、ChatGPT 等客户端托管 MCP 服务器
-- 发布文件带签名构建来源，TLS 优先后量子密钥交换
+- 51 家提供商统一到一个 API，并转译各家 SDK 请求
+- 按组织/项目/成员/密钥设置硬或软预算
+- fallback、重试、加权分流与密钥池路由
+- MCP portal 面向 claude.ai、ChatGPT 等客户端暴露 MCP 服务器
 
 ## 适用场景
 
-- 给团队统一管理多家 LLM 密钥、预算与回退路由
-- 自托管网关接入本地 vLLM/Ollama 模型
-- 为 claude.ai 和 ChatGPT 提供自托管 MCP 服务器入口
+- 企业内自托管统一 LLM 接入点并控制各团队预算
+- 为应用配置多提供商 fallback 与密钥池
+- 在网关层屏蔽密钥与个人数据后再转发请求
+- 通过 MCP portal 向 claude.ai、ChatGPT 提供内部 MCP 服务器
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3cbf06c842bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `62492f02cbab` · [字段定义](../../DATASET.md)*

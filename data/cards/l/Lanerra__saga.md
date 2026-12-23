@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
 
-**用本地模型写小说的桌面/CLI 工具：计划、逐章审阅、图谱记忆**
+**让小说作者用本地模型辅助规划与撰写章节故事的桌面/CLI 工具**
 
-Semantic And Graph-enhanced Authoring 是面向虚构写作的桌面与命令行系统：从设定（premise）生成计划，逐章撰写并审阅，支持回溯到段落改动点、改写结局、分支成新书并导出 Markdown。每本书维护独立的本地 Neo4j 图与可选嵌入检索，通过 Ollama、LM Studio、llama.cpp 或 OpenAI 兼容服务器调用本地模型，不下载模型权重。Linux 提供安装脚本（自动准备 Python、Java、Neo4j），macOS 经 Homebrew 与 uv 从源码运行，工作流检查点存于 SQLite。
+SAGA（Semantic And Graph-enhanced Authoring）为写作者提供基于本地模型的小说创作流程：从设定开始，生成并编辑章节计划，逐章起草、审阅、修订，支持追回某段情节变更、分支尝试不同结局，最终导出 Markdown。每本书使用独立的本地 Neo4j 图存储与可选嵌入检索；模型由用户自行在 Ollama、LM Studio、llama.cpp 或其他 OpenAI 兼容服务器上运行，SAGA 不下载权重。提供 Linux 安装脚本与 macOS 源码运行方式，另有命令行界面与离线样例故事。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Semantic And Graph-enhanced Authoring 是面向虚构写作的桌面与命令行
 
 ## 能力要点
 
-- 计划→逐章生成→审阅→接受的写作工作流，支持场景级改写与结局分支
-- 每本书独立本地 Neo4j 图存储与可选嵌入语义搜索
-- 支持 Ollama/LM Studio/llama.cpp 等 OpenAI 兼容本地服务器，不下载模型权重
-- Linux 一键安装脚本自带 SHA-256 校验，数据存放于 XDG 目录
+- 逐章计划—起草—审阅—修订的工作流，支持段落级溯源与分支改写
+- 每本书独立本地 Neo4j 图存储，可选 Ollama/OpenAI 兼容嵌入做语义检索
+- 支持 Ollama、LM Studio、llama.cpp 等 OpenAI 兼容本地服务作为写作模型后端
+- Linux 一键安装脚本自带 Java 与 Neo4j，无需 sudo；支持中日泰等无空格语言写作
 
 ## 适用场景
 
-- 在本地模型上按章节计划创作小说并逐段审阅修改
-- 追踪角色线索回到原文段落，尝试不同结局或分支新书
-- 离线环境下用本地模型和知识图谱辅助写作
+- 用本地模型逐章规划并撰写小说，审阅后再接受
+- 回溯某个角色的情节变化并尝试不同结局
+- 离线环境下将完成的书籍导出为 Markdown
 
 ## 场景标签
 
-`知识图谱` `AI 写作` · 领域:内容生成
+`AI 写作` `知识图谱` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Semantic And Graph-enhanced Authoring** helps you write fiction with a local
-> L4: model. Start with a premise, shape the plan and review one chapter at a time.
 > L14: Have a writing model running in **Ollama, LM Studio, llama.cpp** or another
+> L100: 4. **Approve and draft** locks the plan and writes the first chapter.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3582925418dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f0a69d876a72` · [字段定义](../../DATASET.md)*

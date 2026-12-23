@@ -1,10 +1,10 @@
 # jundot/omlx
 
-⭐ 26,137 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护 · 中文 README
+⭐ 26,137 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
 
-**macOS 菜单栏管理的 Apple Silicon 本地 LLM 推理服务器**
+**面向 Mac 用户的菜单栏本地 LLM 推理服务器**
 
-面向 Apple Silicon Mac 的本地 LLM 推理服务器，支持文本 LLM、VLM、OCR、embedding 与 reranker，暴露 OpenAI 兼容 API（localhost:8000/v1），并附内置聊天 UI 与管理面板。核心机制：连续批处理（基于 mlx-lm BatchGenerator）、热内存+冷 SSD 两级 KV 缓存（前缀共享、重启后可恢复）、多模型共载与 LRU 驱逐/固定/TTL 管理。提供 DMG 安装包（含自动更新与 CLI shim）、Homebrew 及源码安装；要求 macOS 15+、Python 3.11–3.13、M1–M5 芯片。源码构建支持跨 Mac 流水线分布式推理（实验性）。
+运行在 Apple Silicon 上的本地推理服务器，通过 macOS 菜单栏应用管理：支持文本 LLM、VLM、OCR、embedding 与 reranker 同机共载，提供连续批处理与热内存+冷 SSD 两级 KV 缓存（重启后可复用）。服务器自动发现模型目录，暴露 OpenAI 兼容接口，内置 Web 管理面板、聊天 UI、HuggingFace 模型下载器，并可一键接入多款编码 Agent CLI。要求 macOS 15+、Python 3.11–3.13。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API + 管理面板 Web UI（8 种界面语言，离线可用）
-- 热 RAM + 冷 SSD 两级 KV 缓存，前缀缓存跨请求/重启复用
-- 多模型共载：LRU 驱逐、模型固定、按模型 TTL、总内存上限
-- 一键集成 OpenClaw/Codex/Copilot CLI 等客户端，含模型目录注入
+- 两级 KV 缓存：内存热层 + SSD 冷层（safetensors），跨请求/重启复用
+- 连续批处理与多模型共载：LRU 驱逐、手动加载/卸载、模型钉住与按模型 TTL
+- OpenAI 兼容 API（/v1），内置 /admin 监控、聊天、基准测试面板
+- 实验性多 Mac 流水线推理与 Prefill 加速器（可搭配 Linux+GPU 助手机）
 
 ## 适用场景
 
-- 在 Mac 上本地托管 LLM 供编码工具（如 Claude Code）调用
-- 菜单栏管理多个本地模型的加载、卸载与切换
-- 同一服务器同时服务 LLM、VLM、embedding 与 reranker
-- 多台 unequal-memory Mac 间拆分大模型做分布式推理（实验性）
+- 在 Mac 菜单栏一键管理本地模型的加载、切换与下载
+- 为本地编码工具提供 OpenAI 兼容 API 后端
+- 多 Mac 场景下拆分或加速超大模型的推理
+- 本地同时运行 LLM、VLM、OCR、embedding 等多类模型
 
 ## 场景标签
 
-`OCR` `推理引擎` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L4:  LLM inference, optimized for your Mac Continuous batching and tiered KV caching, managed directly from your menu ba
 > L94: The server discovers LLMs, VLMs, embedding models, and rerankers from subdirectories automatically. Any OpenAI-comp
-> L57: Requires macOS 15.0+ (Sequoia), Python 3.11–3.13, and Apple Silicon (M1/M2/M3/M4/M5).
+> L115: Supports text LLMs, vision-language models (VLM), OCR models, embeddings, and rerankers on Apple Silicon.
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd6391f53f1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f41fbb85dd73` · [字段定义](../../DATASET.md)*

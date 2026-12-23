@@ -1,10 +1,10 @@
 # PiSugar/whisplay-ai-chatbot
 
-⭐ 555 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护 · 中文 README
+⭐ 555 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PiSugar/whisplay-ai-chatbot) · 组织维护
 
-**基于树莓派 Zero 2W/5 的口袋 AI 对讲机器人**
+**基于树莓派的掌上 AI 语音聊天机器人**
 
-以 Raspberry Pi Zero 2W / 5 为核心的口袋尺寸 AI 聊天设备，按下按钮说话即获得语音回复。语音链路覆盖 ASR、聊天与 TTS（Pi 5 离线镜像内置本地模型），并支持唤醒词、自动收听、文生图与摄像头拍摄。提供 GitHub Actions 预构建镜像（按 HAT 型号与是否捆绑离线模型分四种），也可克隆仓库经 Node.js 22 与脚本手动构建；支持 EAI182X-M2、LLM8850、Hailo-10H 等离线加速卡。
+运行在 Raspberry Pi Zero 2w / 5 上的掌上聊天机器人设备：按住按钮说话即可获得语音回答。提供预构建镜像（Basic 与 Pi 5 Offline 两类，分别适配 Whisplay HAT 与 HAT+），离线镜像内置本地语音识别、对话与语音合成模型。功能覆盖唤醒词、自动听写、文生图、摄像头拍照并接入视觉模型对话。手动安装需克隆仓库、运行依赖安装脚本（Node.js 22+）、配置 .env 并构建启动。可选 EAI182X-M2、LLM8850、Hailo-10H 加速卡实现离线推理。
 
 ## 筛选速览
 
@@ -15,30 +15,31 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按钮说话即回复的语音交互，支持唤醒词与自动收听
-- 预构建镜像分 Basic 与 Pi 5 Offline（捆绑本地 ASR/聊天/TTS 模型）
-- 支持 EAI182X-M2、LLM8850、Raspberry Pi AI HAT+ 2（Hailo-10H）离线加速卡
-- 触屏 UI 支持音量/亮度调节与摄像头拍照
+- 按住按钮说话、松开获得语音回答的交互方式
+- GitHub Actions 为每个版本构建 4 种可烧录镜像，离线镜像内置本地模型
+- 支持唤醒词、自动听写、文生图与摄像头拍照对话
+- 支持 EAI182X-M2、LLM8850、Raspberry Pi AI HAT+ 2 三种 AI 加速卡离线运行 ASR/TTS/聊天/视觉
 
 ## 适用场景
 
-- 组装一台可手持对话的语音聊天机器人
-- 在无网络环境下用离线模型完成语音对话
-- 在树莓派上体验语音识别、对话与语音合成的完整链路
+- 给树莓派 Zero 2w / 5 加装 HAT 后组装一台可对话的小型 AI 语音设备
+- 在无网络环境下用本地模型实现语音问答
+- 用摄像头拍照并让视觉模型描述照片内容
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` `语音识别` `语音合成` · 领域:对话与助手
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: This is a pocket-sized AI chatbot device built using a Raspberry Pi Zero 2w / 5. Just press the button, speak, and i
-> L223: - Run Whisper ASR, MeloTTS, Qwen3 text inference, Qwen3-VL vision inference, and image generation on LLM8850. LLM8
+> L264: - Run Whisper ASR, MeloTTS, Qwen3 text inference, Qwen3-VL vision inference, and image generation on LLM8850. LLM8
+> L38: The Pi 5 Offline images require a Raspberry Pi 5 and bundle models for local speech recognition, chat, and speech s
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `070d57618518` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7b85dacb9f87` · [字段定义](../../DATASET.md)*

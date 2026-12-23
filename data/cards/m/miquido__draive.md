@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/miquido/draive) · [官网](https://www.miquido.com/) · 组织维护
 
-**面向开发者的 Python LLM Agent 与工作流框架**
+**面向开发者的 Python LLM 框架：构建生产级 agent 与工作流**
 
-由 Miquido 开发的 Python 框架，用于构建 LLM agent 与工作流：提供类型化结构化输出、Python 函数即工具、多模态内容处理、Step 流水线、guardrails（含内容审核与运行时评估）、内置 embeddings 与 VectorIndex 的检索支持，以及日志/指标/追踪的可观测性钩子（兼容 OpenTelemetry）。通过 extras 提供多家模型服务商与服务的集成，含托管 agent 集成与 agent skill 文件。要求 Python 3.15+，MIT 许可，文档与示例仓库另附。
+Miquido 开发的 Python 框架，用于构建 LLM agent 与工作流，覆盖类型化结构化输出、Python 函数转工具、Step 流水线、guardrails、评估器与 OpenTelemetry 可观测性，并内置嵌入与 VectorIndex 检索工具。通过 optional extras 接入 OpenAI、Anthropic、Gemini、Mistral、Ollama、vLLM、Bedrock 等服务，还可托管 Claude Code 与 Codex CLI 为受管 agent，集成 MCP、Qdrant、SurrealDB、Postgres 等。要求 Python 3.15 以上。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@
 ## 能力要点
 
 - Python 函数加注解即定义为 LLM 可调用工具
-- 多服务商集成：OpenAI、Anthropic、Gemini、Mistral、Cohere、Ollama、vLLM、Bedrock 等 extras
-- 内置评估器、guardrails 与 OpenTelemetry 兼容的可观测性
-- 内置 embeddings 与 VectorIndex 支持 RAG 工作流
+- 类型化结构化输出与 Step/StepState 可组合工作流
+- 内置评估器、guardrails 与 OpenTelemetry 遥测钩子
+- 通过 optional extras 接入多家服务商并支持托管 Claude Code/Codex 为 agent
 
 ## 适用场景
 
-- 构建自主 agent 与结构化工作流
+- 构建自主 agent 与结构化 LLM 工作流
 - 文档信息抽取与多模态（文本/图像/音频）处理
-- 在 CI 中对 LLM 应用做质量评估与回归监测
-- 在多个模型服务商之间切换而不改业务代码
+- 为 LLM 应用接入评估、guardrails 与可观测性
+- 在多家模型服务商间切换而不改业务代码
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: Draive helps teams move from prompt experiments to dependable AI features: typed outputs, tool
-> L45: Draive is built for developers who want clarity, flexibility, and control when working with LLMs.
+> L9: 🏎️ Build production-ready GenAI systems with strict typing, clean architecture, and fast iteration.
+> L54: - **🔄 Switch between providers** like OpenAI, Claude, Gemini, or Mistral in seconds
 > L74: - **Model-Agnostic by Design**: Built-in support for major hosted and self-hosted providers.
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4ae2a65b7d93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `589e695e3a4b` · [字段定义](../../DATASET.md)*

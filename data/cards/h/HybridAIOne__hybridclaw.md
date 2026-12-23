@@ -2,9 +2,9 @@
 
 ⭐ 166 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HybridAIOne/hybridclaw) · [官网](https://www.hybridclaw.io/) · 组织维护
 
-**自托管企业 AI 助手运行时：沙箱执行、凭据隔离、审批与记忆**
+**面向企业的自托管 AI 助手运行时，带沙箱、审批与记忆**
 
-以 Node.js 运行的自托管 AI 助手运行时，提供网关服务、Web 聊天、TUI、管理控制台与 OpenAI 兼容 API 等多种使用面。内置 CRM、营销、分析、财务等业务技能包，带评测场景、凭据边界与审批分级；凭据经加密存储并在执行时以 SecretRef 解析，不进入模型上下文。支持本地/代理/对等实例间的加密 A2A 通信、Apple silicon 上由 MLX 管理的本地模型，以及 Discord、Slack、Teams、Telegram、邮件、语音等渠道接入。要求 Node.js >=22，Docker 推荐用于默认沙箱。
+自托管的多渠道 AI 助手运行时：一个本地网关同时支撑 Web 聊天、TUI、Discord、Slack、Teams、Telegram、邮件等接入面，内置 CRM、营销、财务、办公等业务技能包，技能以带测试与 eval 场景的确定性助手实现，并针对 Qwen 小模型基线验证。安全机制包括加密凭证存储（SecretRef，凭证不进入模型上下文）、审批策略、沙箱执行与哈希链审计。支持 Apple silicon 上 MLX 本地推理、多 Agent A2A 加密通信，Node.js >=22 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- SecretRef 凭据隔离：API key 等不进入模型上下文
-- 加密 A2A 信封的多智能体通信与对等实例互信
-- Apple silicon 上内存感知的 MLX 本地模型管理
-- OpenAI 兼容 API 与 Docker/主机两种执行方式
+- 凭证与模型上下文隔离：SecretRef 保证密钥不进入 prompt
+- 内置经 eval 验证的业务技能包（CRM/营销/财务/办公）
+- 本地 MLX 模型管理（Apple silicon，macOS 15+）与 OpenAI 兼容 API
+- 多 Agent A2A 加密通信与审批分级、哈希链审计
 
 ## 适用场景
 
-- 企业自托管助手并接入 Slack/Teams/邮件等渠道
-- 让小模型通过结构化技能执行 CRM、财务、办公等业务操作
-- 对敏感操作配置审批策略与沙箱边界
-- 在 Mac 上本地运行模型并保持凭据不出上下文
+- 自托管一个可接入 Slack/Teams/邮件的企业助手
+- 让小模型通过结构化技能完成 CRM、发票等业务操作
+- 在 Mac 上本地运行模型驱动的助手而无需暴露 API 密钥
+- 管理多个角色分工的 Agent 团队并保留审计记录
 
 ## 场景标签
 
-`AI 助手` `多智能体` `Agent 记忆` · 领域:Agent 开发
+`多智能体` `AI 助手` `编码 Agent` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: HybridClaw - Enterprise-ready self-hosted AI assistant runtime
 > L68: |Assistants that can act, not just chat|A gateway, web chat, Apps gallery, TUI, admin console, scheduler, tools, an
-> L109: |Web Chat|`http://127.0.0.1:9090/chat`|Chat, ideas, outputs, notifications, model and agent switching|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a3113d532927` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e87172bdd1e8` · [字段定义](../../DATASET.md)*

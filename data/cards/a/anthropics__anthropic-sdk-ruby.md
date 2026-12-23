@@ -2,9 +2,9 @@
 
 ⭐ 384 · Ruby · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-ruby) · 组织维护
 
-**让 Ruby 应用接入 Claude API 的官方 SDK**
+**Ruby 开发者接入 Claude API 的官方 SDK**
 
-Anthropic 官方 Ruby SDK，通过 gem "anthropic" 提供从 Ruby 应用访问 Claude API 的能力，含入门示例与完整文档链接。要求 Ruby 3.2.0+，通过 Gemfile/Bundler 安装。许可证为 Apache-2.0，但更早发布的版本及合并的第三方贡献仍保留 MIT 许可（见 LICENSE-MIT）。
+Anthropic 官方 Ruby SDK，让 Ruby 应用通过 SDK 访问 Claude API。通过 Gemfile 引入 anthropic gem 即可使用，README 给出 require 与调用的入门示例代码。要求 Ruby 3.2.0 及以上版本。采用 Apache-2.0 许可，更早版本及此前的第三方贡献保留 MIT 许可（见 LICENSE-MIT）。完整文档位于 platform.claude.com，由 Anthropic 团队维护。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Anthropic 官方 Ruby SDK，通过 gem "anthropic" 提供从 Ruby 应用访问 C
 
 ## 能力要点
 
-- 提供从 Ruby 应用访问 Claude API 的通道
-- 通过 Gemfile 以 gem 形式安装
-- 要求 Ruby 3.2.0 及以上版本
-- Apache-2.0 许可，早期版本保留 MIT 许可
+- 官方 SDK，从 Ruby 应用访问 Claude API
+- 通过 Gemfile 以 gem 形式安装，附带入门示例
+- Apache-2.0 许可，历史版本保留 MIT 许可
+- 要求 Ruby 3.2.0+
 
 ## 适用场景
 
-- 在 Ruby 项目中调用 Claude API
-- 为 Ruby 应用接入 Anthropic 模型服务
+- 在 Ruby/Rails 应用中调用 Claude API
+- 为已有 Ruby 服务接入 Anthropic 模型能力
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:AI 生态/开发工具
 
 ## 证据(README 行号)
 
 > L5: The Anthropic SDK for Ruby provides access to the Claude API from Ruby applications.
-> L16: gem "anthropic", "~> 2.24.0"
+> L35: This project is licensed under the Apache License, Version 2.0. See the LICENSE file for details. Versions released
 
 ## 星数曲线
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2c8196947a6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2d2942e4e854` · [字段定义](../../DATASET.md)*

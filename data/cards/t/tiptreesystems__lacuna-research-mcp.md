@@ -2,15 +2,15 @@
 
 ⭐ 105 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
 
-**面向 coding agent 的 ML 研究知识图谱 MCP server**
+**面向编码 agent 的机器学习研究图谱 MCP 服务器**
 
-Tiptree Systems 开发的 MCP server，将 Lacuna（机器学习研究知识图谱）接入编码 agent：通过 search_lacuna、get_resource、get_paper、get_hypothesis 等工具检索论文、研究方向、作者、会议与 AI 生成的研究提案，每个派生对象带回到原文与页码的 source trail。图谱来自 OpenAlex、OpenReview、DBLP、arXiv 的调和，覆盖 229 万+ 论文、21.5 万+ 作者档案、2.8 万+ 研究方向。支持 Cursor、VS Code、Claude 等客户端的托管连接或本地 uvx 运行。范围仅限 ML/AI 研究内容，不含传记或新闻。
+由 Tiptree Systems 构建的 MCP 服务器，把 Lacuna（机器学习研究知识图谱）暴露给编码 agent：检索论文、研究方向、作者、机构、venue 及 AI 生成的研究提案，每个派生对象带回到原始论文页面的来源链。图谱覆盖 229 万论文、21.5 万作者档案、2.8 万研究方向、2.5 万提案。支持托管 HTTP 端点或本地 uvx 运行，提供 Cursor/VS Code/Claude Code/Codex 等客户端配置方式，需 Python 3.11+。仅覆盖 ML/AI 学术内容，不含传记或新闻。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ Tiptree Systems 开发的 MCP server，将 Lacuna（机器学习研究知识图�
 
 ## 能力要点
 
-- 将 229 万+ 论文、21.5 万+ 作者档案的 ML 研究图谱通过 MCP 工具暴露给 agent
-- 每个派生对象提供回到论文与页码的 source trail
-- 支持托管 HTTP server 与本地 uvx 运行两种接入方式
-- 提供 repo→论文溯源、文献检索、读前调研等研究技能（skills）
+- 以 MCP 工具（search_lacuna/get_resource/get_paper 等）向 agent 暴露研究图谱
+- 来源追踪：每个派生对象可回溯到具体论文与页面
+- 图谱规模 229 万论文、21.5 万作者、2.8 万研究方向、2.5 万生成提案
+- 托管端点与本地 stdio/streamable-http 两种部署方式
 
 ## 适用场景
 
-- 实现某个方法前让 agent 检索最近相关工作和基线
-- 从 GitHub 仓库追溯到其对应的原始论文与来源
-- 为长上下文注意力等主题生成阅读清单
-- 对比会议、机构的发表活动与研究人员分布
+- 实现前让 agent 检索最接近的已有工作与基线
+- 从 GitHub 仓库追溯到其实现的原始论文与来源
+- 比较 venue、机构与研究者产出，绘制领域版图
+- 检索 AI 生成的研究提案作为选题线索
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Tiptree Systems 开发的 MCP server，将 Lacuna（机器学习研究知识图�
 
 ## 证据(README 行号)
 
-> L9: Lacuna, built by Tiptree Systems, is a research map of machine learning: a heterogeneous knowledge graph linking pap
+> L4:  MCP server
 > L11: Lacuna Research MCP gives AI researchers' coding agents:
 > L302: Lacuna's pipeline reconciles scholarly records from OpenAlex, OpenReview, DBLP, and arXiv; extracts concept elemen
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `131c09f0165f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9d2ef2b85fc0` · [字段定义](../../DATASET.md)*

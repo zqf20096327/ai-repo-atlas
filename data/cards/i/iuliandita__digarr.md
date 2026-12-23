@@ -2,9 +2,9 @@
 
 ⭐ 352 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
 
-**自托管音乐发现工具：从听歌历史找艺人专辑并推送**
+**自托管音乐发现工具：从听歌记录生成推荐并送入 Lidarr**
 
-面向自建音乐库的单容器音乐发现应用：连接 ListenBrainz、Last.fm、Spotify、Plex、Jellyfin 等收听与媒体库来源，按评分生成艺人与专辑建议，支持试听、批准/拒绝/屏蔽，并将批准结果发送到 Lidarr 或 slskd，或生成播放列表（Spotify、Navidrome、Jellyfin 等目标，可导出 M3U/XSPF）。内嵌 PGlite 数据库，支持多用户隔离、OIDC/SSO、审批策略与调度运行。AI 推荐为可选：自带 Anthropic/OpenAI/Gemini/Ollama/OpenAI 兼容端点，也可跳过仅依赖收听数据。不含下载器与完整播放器。
+面向自建音乐库的音乐发现服务：接入 ListenBrainz/Last.fm/Spotify 等听歌来源，扫描后生成带评分的艺人/专辑推荐，用户预览、批准或拒绝后可发送至 Lidarr、slskd 或导出为播放列表。支持按心情/艺人搜索、定时发现模式、多用户实例与 OIDC/SSO。AI 推荐可配置 Anthropic、OpenAI、Gemini、Ollama 或本地模型，可跳过；不含下载器与完整播放器，Lidarr 为可选。单容器运行，内置 PGlite 数据库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从收听历史或心情出发生成评分建议，含 Release Radar 与专辑补缺模式
-- 批准结果发送到 Lidarr/slskd，或生成/刷新播放列表并支持 M3U/XSPF 导出
-- AI 推荐为可选，支持 Ollama 等本地模型使 AI 请求本地化
-- 内嵌 PGlite 数据库单容器运行，多用户隔离与 OIDC/SSO、15 种语言
+- AI 推荐支持云端与本地模型（Ollama、OpenAI 兼容端点）
+- 推荐需人工审核：预览、批准、拒绝或永久屏蔽
+- 多来源扫描：ListenBrainz/Last.fm/Spotify/Plex/Jellyfin/Emby/Subsonic/Discogs
+- 多用户实例：独立队列与偏好，支持 OIDC/SSO 与 15 种语言
 
 ## 适用场景
 
-- 为家庭媒体服务器（Plex/Jellyfin/Emby）发现新发行和缺失专辑
-- 用 Lidarr 或 slskd 补齐音乐库并先行人工审核建议
-- 生成并同步到 Spotify/Navidrome 等的发现类播放列表
-- 多人共享实例，各用户独立队列与目标
+- 从我的听歌历史里找新艺人和遗漏专辑
+- 把审核过的推荐一键发到 Lidarr 或 slskd
+- 给 Spotify 或 Navidrome 生成并同步播放列表
+- 家庭服务器上自托管、多人共用的发现服务
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dcb477f6f219` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9d91a62d3c5e` · [字段定义](../../DATASET.md)*

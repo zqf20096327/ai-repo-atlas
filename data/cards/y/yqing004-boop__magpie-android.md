@@ -2,9 +2,9 @@
 
 ⭐ 199 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
 
-**在安卓手机上无需 Root 运行 magpie 本地 AI 网关的非官方客户端**
+**安卓上的 magpie AI 网关移植：聚合多家供应商 API 为统一接口**
 
-将 magpie gateway 本地 AI 网关移植到 Android 的非官方客户端：前台服务在应用私有目录运行 magpie serve，提供 OpenAI/Anthropic/Gemini 等 API 格式的本地网关（默认端口 3425），支持局域网共享与网关密钥鉴权。原生界面（不套 WebView）展示用量、账号、路由等信息；支持 App 内更新内核（SHA-256 校验与回滚），内核更新无需重装 APK。提供三种 APK（完整版/内置 bun/轻量包），仅支持 arm64，最低 Android 7.0；构建不使用 Gradle。上游核心来自 yetone/magpie，MIT 许可。
+yetone/magpie 的非官方 Android 移植客户端：通过前台服务在手机上运行 magpie serve 网关，把多家 AI 供应商账号与 API Key 聚合为 OpenAI / Anthropic / Gemini 兼容接口，默认地址 127.0.0.1:3425/v1，无需 Root 或 Termux。App 提供原生绘制的概览、用量、账号、路由四页管理与局域网共享；内核可在 App 内更新（含 SHA-256 校验与回滚）。仅提供 Android arm64 包，最低 Android 7.0；不含 API 额度，模型费用由用户自己的供应商账号承担。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 无需 Root/Magisk/Termux，前台服务托管 magpie 网关并异常退避重启
-- OpenAI/Anthropic/Gemini 兼容 API 网关，默认地址 http://127.0.0.1:3425/v1
-- 原生四标签界面：概览/用量/账号/路由，实时请求面板与上下文明细
-- App 内更新 arm64 内核：断点续传、SHA-256 校验、备份回滚
+- 聚合多家供应商账号与 API Key，对外提供 OpenAI / Anthropic / Gemini 兼容 API
+- 无需 Root、Magisk、Termux，前台服务托管网关并自动退避重启
+- 原生主界面查看用量、账号、路由与请求明细，另保留完整 Web UI
+- App 内更新内核：断点续传、SHA-256 校验、运行前验证与回滚
 
 ## 适用场景
 
-- 在手机上管理 AI 网关的供应商、账号、模型与路由
-- 给手机上的 AI 客户端提供本地 OpenAI 兼容接口
-- 同一 Wi-Fi 下给其他手机或电脑提供网关服务
+- 在手机上给 AI 客户端提供本地 OpenAI 兼容网关
+- 同一 Wi-Fi 下向其他手机或电脑共享网关服务
+- 统一管理多个供应商账号的用量、路由与费用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L79: Magpie 是一个本地 AI 网关：你可以在一个地址上管理供应商、账号、模型和路由，再让本机或局域网里的客户端按 OpenAI / Anthropic / Gemini 等 API 格式调用。
-> L81: 这个仓库做的是 **Android 版 App**：前台服务直接在手机应用私有目录运行 `magpie serve`。
-> L94: - 想给手机上的 AI 客户端提供本地 OpenAI 兼容网关；
+> L94: 如果你在找 **AI 中转站**（也写 AI中转站，常被叫作 AI API 中转站、AI 代理、API 聚合网关、OpenAI 中转、Claude 中转、LLM API 网关），它一般指的是把多个模型供应商的账号 / API Ke
+> L100: - 对外提供 OpenAI / Anthropic / Gemini 兼容的 API，默认地址 `http://127.0.0.1:3425/v1`，同一 Wi-Fi 下其他设备也能连；
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9d12618d8c92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5d34b6af6be2` · [字段定义](../../DATASET.md)*

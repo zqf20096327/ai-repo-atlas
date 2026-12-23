@@ -2,9 +2,9 @@
 
 ⭐ 393 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/goruck/home-generative-agent) · [官网](https://community.home-assistant.io/t/a-generative-agent-integration-based-on-langchain-and-langgraph/864923) · 个人维护
 
-**给 Home Assistant 用户的生成式 AI agent 集成，用自然语言控制家居**
+**面向 Home Assistant 用户的家庭 AI agent 集成：对话控制、自动化生成与摄像头分析**
 
-以 Home Assistant 集成形式安装的生成式 AI agent，基于 LangGraph 构建：通过工具控制 HA 实体、用自然语言创建并注册自动化、分析摄像头画面并做人脸识别，Sentinel 引擎以确定性规则监测安全隐患并通过 LLM 辅助判断。依赖 pgvector 提供跨会话的长期语义记忆，内置 STT/TTS provider 可接入 Assist 语音管线。需 Home Assistant 2026.8+、HACS 与 PostgreSQL/pgvector，人脸识别与本地语音服务为可选组件。
+作为 Home Assistant 集成，通过 HACS 安装后在 HA 中提供基于 LangGraph 的 AI agent：自然语言控制实体、代写并注册自动化 YAML、摄像头图像与运动触发分析、人脸识别、基于 pgvector 的长期语义记忆，以及 Sentinel 异常检测引擎（确定性规则加可选 LLM 分诊）。支持 OpenAI、Gemini、Anthropic、Ollama 或任意 OpenAI 兼容服务器作为模型提供方，可全本地运行。需要 HA 2026.8+、PostgreSQL with pgvector，需 HA OS 或 Supervised 安装配套 app。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- LangGraph agent 通过工具控制 HA 实体并写真实自动化 YAML（含关键操作的 PIN 确认）
-- 摄像头运动触发分析与异常检测，支持 Axis/Ring/Reolink/UniFi Protect 等摄像头
-- Sentinel 确定性规则引擎做安全审计与手机告警，LLM 仅建议不执行
-- pgvector 长期语义记忆，可按人管理、查询与遗忘
+- 自然语言创建自动化：agent 生成并注册 YAML，关键动作支持 PIN 确认
+- 摄像头分析与运动触发异常检测，兼容 Axis/Ring/Reolink/UniFi Protect 等
+- Sentinel 确定性规则引擎加内置 HA 安全审计，MAC/IP 对 LLM 脱敏
+- 内置 STT/TTS provider，语音管线可全本地化
 
 ## 适用场景
 
-- 用对话直接控制家里所有接入 Assist 的设备
-- 用一句话创建智能家居自动化
-- 摄像头识别家人并对陌生人触发告警
-- 让 AI 定期审计家庭网络安全状况
+- 用对话直接控制家里的灯、开关、传感器等实体
+- 用一句英文描述让 agent 生成家庭自动化
+- 让 agent 分析摄像头画面并识别人脸推送告警
+- 接收门锁未锁、陌生人出现等安全异常提醒
 
 ## 场景标签
 
-`人脸识别` `图像视频处理` · 领域:感知与多模态
+`AI 助手` `工作流自动化` `人脸识别` `图像视频处理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: A Home Assistant integration that brings a generative AI agent into your smart home. Talk to your home, create auto
 > L21: Most AI conversation integrations are prompt passthroughs: they forward your words to an LLM and read back the answ
-> L72: |Model provider|At least one of: OpenAI, Gemini, Anthropic, Ollama, or any OpenAI-compatible server|
+> L37: |**Cloud and edge models**|Use OpenAI, Gemini, Anthropic, or run everything locally with Ollama or any OpenAI-compa
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `d1bdaa7de71e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d87e97e20fe2` · [字段定义](../../DATASET.md)*

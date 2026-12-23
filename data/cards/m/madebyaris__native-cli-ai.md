@@ -1,16 +1,16 @@
 # madebyaris/native-cli-ai
 
-⭐ 216 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 个人维护
+⭐ 216 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护
 
-**Rust 单二进制编码 agent CLI，可编排多 provider 与后台会话**
+**开发者用的 Rust 单二进制终端编码 agent，管理多项目 AI 会话**
 
-以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务与可后续 attach 的后台会话四种运行方式。会话以 JSON 与事件日志持久化，支持 resume、父子会话谱系和 git worktree 隔离子 agent；上下文按模型窗口自动压缩。通过 Agent Client Protocol 服务桌面客户端（Zed 等），并以 JSON/NDJSON 供脚本消费。内置文件、搜索、shell、web、MCP 工具，MiniMax 为默认 provider，也支持自定义端点。
+以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务和可后续 attach 的后台会话四种运行方式。会话以 JSON 加事件日志持久化，支持恢复、父子会话谱系，子 agent 在 git worktree 中隔离工作并独立提交。上下文按模型窗口自动压缩，内置文件、搜索、shell、web 等工具并支持 stdio/HTTP 的 MCP 服务器与 AGENTS.md 技能发现。MiniMax 为默认 provider，另支持 OpenAI、Anthropic 等，密钥经环境变量配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单 Rust 二进制，TUI/REPL/一次性/后台四种运行模式
-- 会话持久化：resume、父子谱系、git worktree 隔离子 agent
-- 内置工具与 MCP（stdio/HTTP），技能从 AGENTS.md 与项目目录发现
-- 通过 ACP 服务桌面客户端，支持流式回复、工具卡片与审批
+- 单 Rust 二进制，支持 TUI/REPL/一次性/后台会话四种运行方式
+- 会话持久化为 JSON 与事件日志，可恢复并有父子谱系与 git-worktree 隔离
+- 多 provider 支持：MiniMax（默认）、OpenAI、Anthropic、OpenRouter、DashScope 及自定义端点
+- 通过 Agent Client Protocol 服务 T3 Code、Zed 等桌面客户端
 
 ## 适用场景
 
-- 在终端中运行编码任务并稍后恢复或 attach 会话
-- 在 Zed 等桌面编辑器中以本地子进程方式接入 agent
-- 脚本中一次性调用 agent 并读取 JSON/NDJSON 输出
-- 用 worktree 隔离并行运行多个子 agent
+- 在终端中以 TUI 方式运行编码 agent 完成构建、评审、修复任务
+- 后台派发长任务后稍后 attach 查看进度与日志
+- 让子 agent 在独立 git worktree 分支上并行改动
+- 脚本中以 JSON/NDJSON 输出集成 agent 运行结果
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L5:  Rust-native coding agent. Single binary. Terminal-first.
 > L15: `nca` is a coding agent that ships as one Rust binary. Run it in a full-screen TUI, a line REPL, a one-shot task, o
 > L22: - **Many providers:** MiniMax (default), Command Code, OpenAI, Anthropic, OpenRouter, Alibaba DashScope, and custom
-> L236: The built-in tools cover file editing, search, diffs, patches, shell, web access, `ask_question`, and `spawn_subag
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2a96ffd38702` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2ee989f86700` · [字段定义](../../DATASET.md)*

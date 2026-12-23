@@ -2,9 +2,9 @@
 
 ⭐ 335 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://demo.propvectorai.com) · 个人维护
 
-**开源 AI 房产问答助手：自然语言检索自有房源并做财务分析**
+**自托管房产搜索问答助手：自然语言查询并在地图上匹配房源与官方成交价**
 
-基于 RAG 与向量检索的房产对话助手：对自有房源目录做语义索引，支持自然语言查询并自动抽取过滤条件，检索层为 ChromaDB 混合语义+关键词检索加 MMR 重排；聊天背后挂载按揭计算、租买对比、ROI、TCO、估值与多年预测等工具，另有地图聚类、城市行情分析和 9 种语言界面。技术栈为 FastAPI + Next.js + PostgreSQL/SQLite，19 个 LLM 提供方带自动回退链，支持 Docker 自托管、托管平台与 Kubernetes 部署，MIT 许可。
+开源自托管房产搜索应用：自然语言查询经自动过滤提取，在 ChromaDB 上做语义+关键词混合检索与 MMR 重排，匹配房源展示在地图上，并对照波兰公证成交价登记数据提供每平方米中位数与离散度。聊天后端挂载房贷、租购对比、ROI、TCO、估值与多年预测等工具，支持 9 种语言；浏览器端提供 5 个只读 WebMCP 工具。FastAPI + Next.js + Docker Compose 部署，19 个 LLM 提供商带自动回退链，无需 API key 即可启动内置演示模型；房源目录为演示数据而非实时挂牌。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言查询房源，混合语义+关键词检索（ChromaDB + MMR 重排）
-- 19 个 LLM 提供方，按请求头/参数选择模型并自动回退
-- 聊天内置财务工具：按揭、租买对比、ROI、TCO、AI 估值与多年预测
-- 查询复杂度分类器在纯 RAG、增强 RAG 与带工具 Agent 间路由
+- 自然语言查询 → 过滤提取 → 混合 RAG 检索（ChromaDB + MMR 重排）
+- 19 个 LLM 提供商自动回退链，可按请求头/参数逐请求选提供商
+- 聊天后端工具链：房贷、租购对比、ROI、TCO、估值与多年价格预测
+- 官方公证成交价登记的每平方米中位数统计，9 种语言界面
 
 ## 适用场景
 
-- 在自己的服务器上搭建房源问答与搜索站点
-- 让客户用一句话按预算和户型筛选房源
-- 上传自己的房源表格（xlsx/csv）建立语义索引
-- 为房源生成估值、ROI 与城市行情分析
+- 用一句话在地图上找符合条件的二手房并对照官方成交价
+- 自托管一套带房贷与 ROI 计算器的房产问答助手
+- 上传自己的房源表（xlsx/csv）建立语义搜索目录
+- 作为 FastAPI + Next.js + ChromaDB 的 RAG 参考部署栈
 
 ## 场景标签
 
-`聊天机器人` `RAG` · 领域:对话与助手
+`聊天机器人` `RAG` `语义搜索` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: An open-source conversational assistant for property search, financial analysis
-> L122: |**Conversational search**|Natural-language queries with automatic filter extraction; hybrid semantic + keyword re
-> L137: 3. **A complete reference stack** — FastAPI + Next.js `16` + ChromaDB, Docker
+> L88: |**Conversational search**|Natural-language queries with automatic filter extraction; hybrid semantic + keyword ret
+> L97: 1. **Multi-provider LLM routing** — `19` providers with an automatic fallback
+> L115: |LLM providers|OpenAI, Anthropic, Google, Grok, DeepSeek, MiniMax, OpenRouter, Together AI, Fireworks AI, HuggingF
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `62c0b5d3dd20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6a93f136ee20` · [字段定义](../../DATASET.md)*

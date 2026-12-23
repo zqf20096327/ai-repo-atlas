@@ -2,15 +2,15 @@
 
 ⭐ 429 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
 
-**装进 Personal Agent 的思考决策 Skill：帮个人理顺判断与写作**
+**给 Personal Agent 装的思考与决策外挂 Skill**
 
-以 SKILL.md 与 references 文件形式分发的个人 Agent Skill（提示词包），提供判断形成、内容写作改稿、情绪接住、假设校准、结构梳理、业务判断与咨询诊断资料整理等协作姿态，通过路由规则按场景渐进加载。安装器检测本机 Claude Code、Codex、Cursor、Qoder 等多个宿主的 skill 目录并安装；不支持 npx 的宿主可下载 Skill ZIP 导入。不含读取私有消息或自动发帖的脚本，需配合宿主自带的工具使用。
+以 SKILL.md 加 references 形式分发的个人 Agent Skill 包：沉淀一套判断与思考方式，支持形成判断、内容写作改稿、澄清事实与感受、搭建问题结构、业务判断及诊断资料整理等协作姿态。安装器检测本机 Claude Code、Codex、Qoder、Cursor、Grok Build 等 skill 目录并写入，兼容文本 Bot 的 ZIP 导入；不含读取私有消息或自动发帖的脚本，隐私边界与渐进式加载规则写在其核心文件中。另提供零依赖的实验性桌宠模式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
+- npx 一行安装，自动检测 7 类宿主的 skill 目录并备份旧版
 - Witness/Clarify/Audit/Architect/Act 五种协作姿态按需路由
-- 一次安装覆盖 Claude Code、Codex、Cursor、Qoder、Grok Build 等多个宿主
-- SKILL.md 通用规则 + references 分场景渐进式加载
-- 实验性桌宠模式，零依赖本地运行
+- 规则渐进式加载：通用判断在 SKILL.md，场景细则在 references/
+- 实验性桌宠模式，零依赖本地运行，随 Codex/DSH 会话事件点亮
 
 ## 适用场景
 
-- 想法混乱时让 Agent 陪自己梳理事实、解释与未知
-- 自媒体长文写作与改稿时获得读者导向的点评
-- 品牌营销与业务中的模糊问题需要判断时
-- 预约咨询前生成标准化的诊断资料包
+- 脑子里的想法或业务问题理不顺时让 Agent 帮我梳理并给判断
+- 写长文、公众号或内容改稿时获得点评与结构调整
+- 准备咨询诊断前生成标准化的资料包
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: - **形成判断**：给出当前最有依据的结论，指出决定性的原因；重要信息不足时，明确补什么或怎样验证。
-> L44: 经过 4 轮内测打磨，**赛博小晚 3.0 正式版**现已上线 `main`。她不只是换了一套提示词，而是重做了一遍思考调度方式，更适合长期常驻，作为你 **Personal Agent 的思考主脑**。
-> L57: npx github:cyberxiaowan/cyber-xiaowan
+> L22: > 面向 **Personal Agent（Grok Bot / Antigravity 等）** 以及 **Codex、Claude Code、Cursor、Qoder** 等环境。她不拥有小晚的私人记忆，也不会冒充小晚本人，但
+> L65: > **小提示**：赛博小晚 3.0 是纯粹的**思考与决策主脑**（不自带读取私有消息或自动发帖的脚本）。把她装进你的 Agent，再配合你自己的飞书、日历、笔记或浏览器工具一起用，大脑和手脚就齐了。
+> L131: 详细规则采用渐进式加载：通用判断写在 `SKILL.md`，对话、商业判断、隐私和诊断资料整理分别放在 `references/` 中，只在相关场景读取。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1822ad6385e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ec1cb56f465c` · [字段定义](../../DATASET.md)*

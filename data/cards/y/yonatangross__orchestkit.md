@@ -2,9 +2,9 @@
 
 ⭐ 324 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
-**给 Claude Code 等 coding agent 提供 35 技能/30 agent/9 钩子的开源插件**
+**为 Claude Code 等编程 agent 提供技能、agent 与 hook 的开源插件集**
 
-以 MIT 许可发布的 Claude Code 插件，打包为 skills、agents 与 hooks 三类组件：skills 覆盖 FastAPI、React 19、测试、安全、数据库设计等开发流程并按需加载；agents 为按任务路由的专职角色；hooks 仅做防护（密钥写入、破坏性命令、网络获取代码、输出脱敏），不注入上下文、不发网络请求。除 Claude Code 完整插件外，还通过插件市场、skills.sh 等方式分发到 Cursor、Codex、Devin、OpenCode 等多个宿主，各宿主的 skills/agents/hooks 支持程度以实测矩阵列出。
+以 `ork` 插件形式发布的免费开源（MIT）工具集：35 个技能（FastAPI、React 19、测试、安全、数据库设计等工作流）、30 个专用 agent 角色（backend-architect、security-auditor 等）和 10 个 hook（密钥防护、破坏性命令拦截、输出脱敏等）。面向使用 Claude Code、Cursor、Codex 等编程 agent 的开发者，为其提供对项目技术栈的持久化知识。README 给出各 host 的实测支持矩阵（skills/agents/hooks 覆盖度），Claude Code 为完整插件，其他 host 通过 skills.sh 或各平台插件方式安装；Context7 MCP 服务器是 25 个 agent 工具授权的前置条件，但由用户自行配置。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 35 skills 按需加载，覆盖 FastAPI/React 19/测试/安全等开发场景
-- 9 个防护型 hooks：密钥守卫、破坏性命令拦截、输出脱敏
-- README 提供按日期实测的多宿主支持矩阵（Claude Code/Cursor/Codex/Devin 等）
-- hooks 仅写本地文件，无网络调用与遥测
+- 35 技能、30 agent、10 hook 的单一插件，MIT 许可无需账号
+- 8 个编程 host 的实测支持矩阵与安装路径（Claude Code 全量，其他按 host 裁剪）
+- 10 个 hook 仅做事故防护：密钥拦截、破坏性命令、网络防护、输出脱敏，无遥测无网络调用
+- `/ork:setup` 向导扫描仓库、推荐技能并写入 MCP 配置
 
 ## 适用场景
 
-- 给 Claude Code 配置持久化的团队编码模式与工作流技能
-- 在编码 agent 中自动拦截密钥泄露与破坏性命令
-- 让 PR 审查、提交、部署等环节走固定的技能流程
+- 在 Claude Code 中免于每次会话重复解释技术栈与规范
+- 为 Cursor/Codex/OpenCode 等 host 按需安装技能子集
+- 为团队编码工作流添加密钥泄露与破坏性命令的防护层
 
 ## 场景标签
 
-`Agent 框架` `代码审查` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L18: OrchestKit is free and open source (MIT, no account): skills and agents for Claude Code, Cursor, Codex and five mor
-> L104: |Component|Details|
-> L171: OrchestKit registers 9 hooks, all harm prevention: one process runs the
+> L34: Pick the host you actually use. Claude Code is the full plugin (skills + agents + hooks). Cursor gets the same `ork
+> L107: |** 30 Agents**|Specialized personas (backend-architect, frontend-dev, security-auditor) — route tasks to the righ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3dc7d7c8b6a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `13f5ccc08021` · [字段定义](../../DATASET.md)*

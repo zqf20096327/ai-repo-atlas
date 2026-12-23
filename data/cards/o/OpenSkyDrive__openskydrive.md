@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OpenSkyDrive/openskydrive) · [官网](https://openskydrive.com) · 个人维护
 
-**macOS 语音助手：听你说话并实时操作屏幕**
+**macOS 语音助手：看屏幕、对话并代你操作鼠标键盘**
 
-用 Rust 编写的开源 macOS 语音助手：无聊天窗口与唤醒词，启动后通过语音对话让助手看屏幕、说话回应，并实时移动指针、敲键盘、在屏幕上画圈标注。机制上麦克风音频流接入 OpenAI Realtime 语音模型，模型输出小型命令语言逐行即时执行为 macOS 事件，每次执行后回传截图与新界面报告；支持 Escape 双击/抢鼠标等即时中止手段与本地会话日志。限制：仅支持 macOS 14+，需 OpenAI API key，运行时屏幕与麦克风音频发送给模型服务商。
+用 Rust 编写的 macOS 语音助手，无聊天窗口和唤醒词：启动后直接语音对话，应用截取主屏画面发给实时语音模型，模型以语音和小型命令语言（click/text/open/rect 等）回应，命令逐行即时执行为真实鼠标键盘事件并在透明覆盖层上绘图标注。依赖 OpenAI Realtime API 与 API key，会话按 key 计费，屏幕与麦克风音频会发送给模型提供方；明确声明处于早期实验阶段且控制真实输入设备，并非沙箱。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 语音对话驱动的实时屏幕操作（点击、拖拽、输入、快捷键）
-- 点击穿透式屏幕绘图覆盖层，圈画并标注目标位置
-- 小型命令语言可脱离模型手工驱动，用于测试与自动化
-- 密码管理器/钥匙串访问窗口自动屏蔽与批量中止保护
+- 语音对话驱动屏幕操作：命令在模型输出时逐行即时执行
+- 在屏幕上绘制圆圈、方框、箭头等点击穿透覆盖层进行指点
+- 命令语言可脱离模型直接运行（osd run）用于测试
+- 密码管理器前台时拒绝命令且其窗口不进入截图
 
 ## 适用场景
 
-- 说一句话让助手打开应用、搜索并填写内容
-- 询问界面上某项设置在哪里，助手圈出并讲解
-- 让助手演示棋步、打游戏或边画板边解释视频内容
-- 在打开的文档里口述让助手直接代写内容
+- 语音口述让助手打开应用、输入文字、点按界面元素
+- 让助手圈出界面上某个设置的位置并口头解释
+- 演示/教学场景：在暂停的视频上画黑板讲解
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: OpenSkyDrive is an open-source voice assistant for macOS, written in Rust. There is no chat
-> L57: |🖱️ **Uses the mouse and keyboard**|Clicks, drags, scrolls, types and presses shortcuts as real macOS events, one l
-> L171: 1. The app streams your microphone to a realtime voice model (OpenAI Realtime today; the
+> L173: 1. The app streams your microphone to a realtime voice model (OpenAI Realtime today; the
+> L175: 2. The model replies with speech and with lines of a small command language, such as
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a37b8bc8bfde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d36d160f79cd` · [字段定义](../../DATASET.md)*

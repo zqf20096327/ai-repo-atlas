@@ -2,9 +2,9 @@
 
 ⭐ 210 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ningzimu/awesome-ai-ppt) · [官网](https://ningzimu.github.io/awesome-ai-ppt/) · 个人维护 · 中文 README
 
-**为 agent 和开发者筛选 AI PPT 工具的精选清单**
+**AI PPT 与演示自动化工具的精选清单**
 
-以精选列表形式收录帮助 agent 或开发者创建、编辑、转换、检查演示文稿的 GitHub 项目，按三条技术路线组织：先生成 HTML 再导出 PPT 的方案、以图像模型生成整页图片的方案、通过 PptxGenJS/python-pptx/Office XML 直接生成原生 PPTX 的方案。每条条目标注可编辑性与是否附带 Skill/MCP。仓库自身提供 awesome-ai-ppt skill，可通过 npx 安装后由 AI 结合清单做个性化推荐与贡献辅助。
+面向开发者与 agent 用户的精选清单，收录帮助创建、编辑、转换或检查演示文稿的 GitHub 项目，按 HTML 风格方案、图片生成式方案、PPTX 库生成式方案三类组织，条目标注可编辑性、是否提供 Skill/MCP 及 Star 数。仓库另提供 awesome-ai-ppt skill，可通过 npx 安装后由 AI 根据场景、材料与偏好推荐合适的工具，并辅助提交问题与准备 PR。
 
 ## 筛选速览
 
@@ -13,23 +13,22 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 HTML-first、图片生成式、PPTX 库生成式三类组织收录条目
-- 每条目标注可编辑性（源码/部分/图片式/可编辑）与 Skill/MCP 支持
-- 提供 npx 安装的 awesome-ai-ppt skill，由 AI 结合清单做工具推荐
-- 条目附许可证与 Star 数据说明
+- 按 HTML-first、Image-first、PPTX-native 三类组织收录项目
+- 条目标注可编辑性、Skill/MCP 支持与 Star 数
+- 提供可安装的 awesome-ai-ppt skill 用于个性化推荐
 
 ## 适用场景
 
-- 我想把文章或论文转成可编辑 PPT，请帮我挑合适的工具
-- 为 coding agent 挑选生成幻灯片的 skill 或模板
-- 需要把图片式幻灯片重建为可编辑 PPTX 时查方案
+- 让 agent 根据我的材料与偏好推荐合适的 AI PPT 工具
+- 评估收录项目是否适合加入清单
+- 对比图片式与原生可编辑 PPTX 两类生成方案
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 
 > L9: 一个关于 AI PPT、PowerPoint 自动化、PPTX 编辑和幻灯片工作流工具的开源项目精选清单。
 > L11: 这是一个精选列表，不是“所有相关链接大全”。本仓库重点收集能帮助 agent 或开发者创建、编辑、转换或检查演示文稿的 GitHub 仓库与技术项目。
-> L15: ## Agent / Skill 接入
+> L17: 本仓库提供 `awesome-ai-ppt` skill。告诉 AI 你的场景、材料和偏好，它会结合这个清单帮你个性化推荐合适的 AI PPT 工具；也可以在你需要时辅助提交问题、准备 PR，一起贡献这个项目。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7d58b634d103` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ee273abb6c84` · [字段定义](../../DATASET.md)*

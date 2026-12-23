@@ -2,9 +2,9 @@
 
 ⭐ 382 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/art-msra) · 组织维护
 
-**多层透明图像生成模型 ART 的官方仓库（权重与代码已撤除）**
+**多图层透明图像生成模型 ART 的官方论文仓库**
 
-CVPR 2025 论文 ART（Anonymous Region Transformer）官方仓库：基于全局文本提示与匿名区域布局（无逐层说明的边界框）生成由多层 RGBA 图像层构成的多层透明图像，支持 50+ 层，布局可由 LLM 预测或人工指定。2025/07/23 起因训练数据来源问题，预训练权重、推理与训练代码均已移除，当前无可运行或可复现的模型使用途径。
+微软 MSRA 的 CVPR 2025 论文 ART 官方仓库：基于全局文本提示与匿名区域布局（无逐层标注的边界框，可由 LLM 预测或用户手动指定）生成由多个 RGBA 图层构成的多层透明图像。原特性包含仅需单一全局描述、支持生成 50+ 图层。2025/07/23 仓库维护者声明因训练数据来源问题已移除模型权重、推理与训练代码及所有下载链接，当前无任何可运行或复现途径，仓库现以论文与安全维护说明形式存在。
 
 ## 筛选速览
 
@@ -20,14 +20,15 @@ CVPR 2025 论文 ART（Anonymous Region Transformer）官方仓库：基于全�
 
 ## 能力要点
 
-- 全局提示 + 匿名区域布局生成多层 RGBA 透明图像
-- 支持 50+ 层的复杂多层输出
-- 布局可由 LLM 预测或用户手动指定
+- 生成多层 RGBA 透明图像，仅需单一全局文本提示与匿名区域布局
+- 匿名区域布局可由 LLM 预测或用户手动指定
+- 2025/07/23 起模型权重与推理/训练代码均已移除
+- README 附带 PyTorch>=2.6 与 safetensors 的安全加载说明
 
 ## 适用场景
 
-- 查阅 ART 多层透明图像生成方法的论文与说明
-- 了解匿名区域布局机制的设计思路
+- 查阅 ART 论文对应的官方实现说明
+- 了解匿名区域布局的多图层生成方法设计
 
 ## 场景标签
 
@@ -35,8 +36,9 @@ CVPR 2025 论文 ART（Anonymous Region Transformer）官方仓库：基于全�
 
 ## 证据(README 行号)
 
-> L1: ART: Anonymous Region Transformer for Variable Multi-Layer Transparent Image Generation
 > L5:  This repository supports generating multi-layer transparent images (constructed with multiple RGBA image layers) ba
+> L14: This repository previously contained code and pretrained model weights for generating multi-layer transparent image
+> L19: - No runnable or usable code for inference or training is provided.
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b7e73e56dc93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7b4c9b10a45d` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,46 @@
 
 ⭐ 604 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fancyboi999/goofish-cli) · 个人维护 · 中文 README
 
-**闲鱼自动化 CLI：17 个命令并以 MCP/Skill 接入 AI Agent**
+**为 AI Agent 提供闲鱼自动化操作的 CLI 与 MCP 工具集**
 
-把闲鱼（Xianyu/Goofish）的运营操作封装成 17 个结构化 CLI 命令，覆盖商品发布/下架/查询、图片上传、类目识别、默认地址、IM 收发与会话列表。同一份命令注册表以四种入口输出：人类 CLI、MCP server（uvx 一行接入 Claude Code/Cursor 等）、5 个内置 Claude Skills、OpenClaw bundle。内置风控护栏（发布 1 次/分钟、媒体 9 次/分钟限流与 RGV587 自动熔断），输出支持 json/yaml/table/md/csv 多格式。搜索与商品视图走 Playwright + 系统 Chrome 浏览器路径。仅限用户自有账号使用，不提供绕过风控能力。
+将闲鱼的核心运营流程封装为 17 个结构化命令，覆盖商品发布/下架/查询、图片上传、AI 类目识别、默认地址、IM 收发与会话列表。同一命令注册表同时提供 CLI、MCP server（uvx 启动，接入 Claude Code/Cursor/Codex 等 Agent 客户端）、5 个 Claude Skill 与 OpenClaw bundle 四种入口。内置限流护栏（经营 1 次/分、媒体 9 次/分）与 RGV587 风控自动熔断，输出支持 json/yaml/table/md/csv 多格式；可选 Docker 沙箱模式在容器虚拟桌面中隔离运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 17 个命令覆盖发布、下架、查询、图片、IM 收发等闲鱼核心链路
-- 同一 registry 输出 CLI / MCP / Claude Skill / OpenClaw bundle 四种入口
-- WebSocket 长连实时 IM，三类事件 JSONL 分类输出并自动重连
-- 内置账号业务桶限流与 RGV587 自动熔断风控护栏
+- 同一 registry 输出 CLI / MCP / Skill / OpenClaw 四种入口
+- 17 个命令覆盖发布、下架、查询、图片上传、IM 收发链路
+- WebSocket 长连 IM，message/read/new_msg 三类事件 JSONL 输出
+- 账号业务桶限流 + RGV587 风控自动熔断
 
 ## 适用场景
 
-- 用 Claude Code 等客户端对话式管理我的闲鱼商品和回复买家消息
-- 给自有闲鱼账号做商品批量发布、下架和图片更新
-- 监听闲鱼 IM 消息流并对接自动化处理
-- 分析店铺曝光下滑原因并获取修复建议清单
+- 在 Claude Code 里对话式查询和发布闲鱼商品
+- 用 WebSocket 长连实时接收买家消息与已读回执
+- 发布前用 risk-guard skill 做违禁词与风控扫描
+- 通过 Docker 沙箱隔离运行闲鱼自动化操作
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L18: `goofish-cli` 把闲鱼（Xianyu/Goofish）的核心运营能力抽成一套结构化命令，
 > L22: - 🤖 **AI Agent（Claude Code / Cursor / Codex）**：`uvx goofish-cli` → 自动注册成 MCP tool
 > L42: - 🔐 **17 个命令覆盖核心链路**：发布、下架、查询、图片上传、AI 类目识别、默认地址、IM 收发 + 会话列表、skills 安装
+> L47: - ⚡ **一次定义，三种入口**：CLI / MCP / Skill 共享同一 registry
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `74d2914df66d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `85707070328e` · [字段定义](../../DATASET.md)*

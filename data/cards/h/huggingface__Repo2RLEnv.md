@@ -2,9 +2,9 @@
 
 ⭐ 903 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
 
-**把代码仓库转成可训练评测的 RL 环境任务**
+**把代码仓库转成可验证 RL 环境的任务生成工具**
 
-Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式任务，每个任务含指令、起始环境、验证器与参考解；生成后经检查与审查流程，任务带 unverified/verified/needs_repair/blocked 标签。提供 pr_diff、pr_runtime、Tasksmith 及多项研究配方等 pipeline，可发布数据集到 Hugging Face Hub。需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker 与模型裁判 API key，PR-diff 评分依赖模型裁判，缺席则判为未评分。
+将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式任务，每个任务含指令、起始环境、验证器与参考方案；内置 pr_diff、pr_runtime、Tasksmith 等多条流水线与一批研究配方。生成后可校验任务质量并按 unverified/verified 等标签分级，任务可发布到 Hugging Face Hub 数据集。需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker，PR-diff 评分需模型裁判 API key。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,26 @@ Repo2RLEnv 将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式�
 
 ## 能力要点
 
-- 多类 pipeline：pr_diff/pr_runtime/code_instruct/trajectory_to_env 等
-- Tasksmith 用 agent 自动调研 PR 并构建任务与验证器
-- 任务统一标签体系（unverified/verified/needs_repair/blocked）
-- 内置 SWE-smith、R2E-Gym 等多项研究配方的实现
+- 多条任务生成流水线：pr_diff、pr_runtime、cve_patches、trajectory_to_env 等
+- Tasksmith 用 LangGraph 驱动 agent 自动设计任务与验证器
+- 任务带 unverified/verified/needs_repair/blocked 统一标签与质量审查流程
+- 支持通过 HF Jobs 远程构建并发布私有任务数据集
 
 ## 适用场景
 
-- 为编码 agent 构建可验证的强化学习训练任务
-- 把已合并的 PR 或 agent 轨迹转换成评测环境
-- 在 Hugging Face Hub 上发布和分享任务数据集
+- 为自己的代码库批量生成可训练/评测的 coding agent 任务
+- 复现 SWE-smith、R2E-Gym 等研究配方构建 RL 环境
+- 把生成任务发布为 Hub 数据集供他人训练评测
 
 ## 场景标签
 
-`模型评测` `强化学习` · 领域:评测与运维
+`强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L21: Repo2RLEnv turns repositories, pull requests, agent trajectories and task seeds into
 > L24: Repo2RLEnv generates and reviews the tasks; Harbor runs agents against them.
+> L95: Native generation uses local Docker when it executes code. Tasksmith and research
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `4cca81380b96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `cb337cf3cf1c` · [字段定义](../../DATASET.md)*

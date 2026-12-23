@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
 
-**面向 FPGA 开发者的开源端到端 NPU 加速器与部署栈**
+**开源端到端 NPU 设计：量化模型编译部署到 FPGA 加速器**
 
-面向 LiteX FPGA 系统的可配置量化神经网络加速器：提供 Migen/LiteX tile 计算引擎、量化 ONNX 模型编译器、C 推理运行时，以及裸机、RISC-V Linux、PCIe、AXI 四类部署集成。位流按 feature 集构建一次，换模型通过编译 .pkg.bin 包运行时加载，不支持的算子走 CPU 回退。仅支持静态量化 INT8/UINT8 与 W4A8 权重，不执行 FP32/FP16。安装需 Python 3.10+、RISC-V GCC、dtc，生成 FPGA 位流还需厂商工具链（如 Vivado）。
+基于 LiteX 构建的可配置神经网络加速器与部署栈，由 Migen/LiteX tile 引擎、ONNX 编译器和 C99 运行时组成；一次综合 FPGA 比特流后，可通过编译加载 .pkg.bin 模型包切换不同量化模型（INT8/UINT8/W4A8）。提供裸机 FPGA、RISC-V Linux、PCIe 主机、Zynq 等部署方式，无板卡时可用 Python 模拟器与 mock 后端做位精确验证。面向 FPGA/嵌入式推理开发与研究者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 量化 ONNX 图编译为 .pkg.bin 包，一次位流可运行时换模型加载
-- 四种部署形态：裸机 SoC、RISC-V Linux、PCIe 主机、AXI IP 导出
-- --features 可选 POINTWISE/SPATIAL2D/TRANSFORMER/LOWBIT 模块与预设组合
-- 无板卡时可用 mock:// 后端在主机上开发与测试
+- 一次综合比特流，秒级换载量化模型包（v6 .pkg.bin）
+- 静态量化 ONNX 编译支持 INT8/UINT8（QDQ/QLinear）与 W4A8
+- GoldenTileEmulator、mock://、RTL 仿真与硬件结果位精确一致
+- 提供 AGENTS.md 使项目可被 AI agent 操作
 
 ## 适用场景
 
-- 在 FPGA 上部署摄像头/ISP 直连的量化模型推理
-- 为 LiteX SoC 设计接入可配置 NPU 引擎
-- 无 FPGA 板卡时在主机上验证模型编译与精度
+- 在 FPGA 上部署量化神经网络的端到端推理
+- 无板卡时先在模拟器/mock 后端验证模型包
+- 通过 add_litenpu 将 NPU 集成到自定义 LiteX SoC
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A configurable, quantized neural-network accelerator and deployment stack for LiteX FPGA systems.**
-> L5: LiteNPU gives you a reusable Migen/LiteX tile engine, an ONNX model compiler, a C inference runtime, and ready-to-ru
-> L34: > **Integer-only dataflow:** LiteNPU targets statically quantized ONNX graphs—specifically INT8/UINT8 (QDQ and QLin
+> L15: LiteNPU is a configurable neural-network accelerator and deployment stack built on LiteX. It pairs a reusable Migen
+> L29: - **Integer-only quantized dataflow:** Statically quantized ONNX graphs — `INT8`/`UINT8` (QDQ / QLinear) and `W4A8`
+> L59: LiteNPU requires Python 3.10+, standard build tools, RISC-V GCC (for BIOS/firmware), and `dtc` (for Linux device tr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1d258f2242b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2df80012bc14` · [字段定义](../../DATASET.md)*

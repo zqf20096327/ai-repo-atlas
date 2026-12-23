@@ -2,9 +2,9 @@
 
 ⭐ 110 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/GGZ14/BetterBench) · [官网](https://discord.gg/launch80) · 个人维护
 
-**面向 LLM 推理服务器的实测百分位基准工具**
+**LLM 推理服务器的百分位性能基准工具，输出离线 HTML 报告**
 
-针对 OpenAI 兼容 /v1 端点的基准测试工具，测量首 token 时间、流式解码速率与并发吞吐，覆盖代码、数学、推理、JSON、摘要、聊天等八类工作负载。提供单流、prefill 深度扫描（2K→64K）与并发扫描三个可独立运行的阶段；配对 A/B 测试输出 95% 置信区间，落在噪声带内拒绝判定胜者。结果保存为 JSON，并生成单文件离线 HTML 报告。以 Python 包形式分发，需 Python 3.10+，仅依赖 stdlib 与 numpy。
+面向 LLM 推理服务器的基准测试 CLI 工具：通过任意 OpenAI 兼容 /v1 端点测量首 token 时间、流式解码速率、并发吞吐等指标，覆盖代码、数学、推理、JSON、摘要等八类工作负载。核心机制包括配对 A/B 测试（95% 置信区间、噪声带内拒绝判定胜负）、prefill 深度扫描（2K→64K）、并发扫描，以及每次运行生成的单文件离线 HTML 报告。仅需 Python 3.10+ 与 numpy，以 pip 可编辑安装方式提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 配对 A/B 测试带 95% CI，噪声带内拒绝给出胜负结论
-- prefill 扫描覆盖 2K→64K 输入深度，冷前缀缓存设计
-- 支持投机解码场景的 update/tok-per-update 延迟指标与 reasoning/answer 拆分（TTFA）
-- 每次运行生成单文件离线 HTML 报告，含逐 pass 散点与 IQR/CV
+- 配对 A/B 测试输出 95% CI 并在噪声带内拒绝判定胜负
+- 八类工作负载与 prefill（2K→64K）、并发（1→8+）扫描
+- 每次运行生成单文件离线 HTML 报告与 results.json
+- 支持 reasoning/answer 分离检测 TTFA 与推理占比
 
 ## 适用场景
 
-- 部署 vLLM 或 llama.cpp 后测量端点的 TTFT、解码速率与并发吞吐
-- 用配对 A/B 测试验证推理服务器调参或内核改动是否带来显著差异
-- 生成分享用的离线 HTML 报告展示基准结果
+- 部署 vLLM 或 llama.cpp 后评估其响应速度与并发承载
+- 对两个推理服务器做 A/B 对比并判断差异是否超出噪声
+- 测试长上下文/RAG 场景下的 prompt 处理吞吐扩展性
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: BetterBench measures how quickly an LLM server starts answering, how smoothly it
 > L5: **OpenAI-compatible `/v1` endpoint**, including vLLM, llama.cpp, SGLang, TGI,
-> L22: pip install -e .          # editable install works out of the box; needs Python 3.10+, stdlib + numpy only
+> L8: Run eight workloads spanning code, file edits, math, reasoning, JSON, prose,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ac6b8fd323e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ca4464bc141d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
-**macOS 语音控制的电脑操作 Agent，免费开源替代 Skydive**
+**macOS 语音控制电脑操作 agent，可跑在 Claude/ChatGPT/本地模型上**
 
-OsmoDive 是面向 macOS 的语音控制 computer-use agent：按住快捷键（默认右 Option）或免提模式下说出指令，AI 代为点击、输入、滚动。通过 macOS Accessibility 读取控件名称执行操作，需要图像时按需请求截图。简单指令不经 AI 调用直接执行。后端可选 Claude Code、Codex CLI（ChatGPT plan）、本地模型（Ollama/LM Studio）或任意 OpenAI chat 格式的 API 服务器。默认开启危险步骤确认，密码字段与未指定的网址被代码规则拦截。自述为早期版本，Windows 版本刚起步。源码安装，需 Xcode 与 Swift 6.2。
+语音控制的 macOS computer-use agent：按住快捷键说话，AI 代为点击、输入、滚动。通过 macOS Accessibility 读取控件名称执行操作，需要图片时才请求截图；简单命令不经 AI 调用直接执行。后端可选 Claude Code/Codex CLI 登录、Anthropic API key、本地 Ollama/LM Studio 或任意 OpenAI 格式服务器。语音默认本地识别，Apple silicon 可装 Parakeet；可选接入 Gemini Live/ElevenLabs/OpenAI Realtime 语音模型。需 macOS 13+、Xcode 6.2，README 标注为早期版本并有风险提示。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OsmoDive 是面向 macOS 的语音控制 computer-use agent：按住快捷键（
 
 ## 能力要点
 
-- 语音指令驱动 macOS 点击/输入/滚动，支持免提与唤醒词过滤
-- 四种 AI 后端：Claude plan、ChatGPT plan、本地模型（Ollama/LM Studio）、OpenAI 格式 API key
-- 经 macOS Accessibility 读取控件名称，图像仅在需要时获取（最多 8 张）
-- 两档安全模式：默认危险步骤（发送/删除/支付）需确认
+- 语音控制 AI 代为点击、输入、滚动，默认走 macOS Accessibility 读取控件名
+- 多后端：Claude plan、ChatGPT plan（Codex CLI）、Ollama/LM Studio 本地模型或 API key
+- 本地语音识别，可选 NVIDIA Parakeet（Apple silicon 约 2.5 GB）
+- 支持并行请求、Instant mode 分段执行与最长 60 轮/20 分钟的长任务
 
 ## 适用场景
 
-- 用语音操作 Mac 上的应用完成日常任务
-- 免提模式下连续口述多步操作
-- 用本地模型实现全程不出机的语音控制
+- 用手语音操作 Mac 完成打开应用、输入文本等日常任务
+- 无障碍场景下免手操作电脑
+- 在本地模型上离线运行电脑操作 agent
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **Talk to your Mac and AI clicks, types and scrolls for you.** OsmoDive is a voice-controlled computer-use agent for
 > L17: - **Your choice of AI:** a Claude plan, a ChatGPT plan, a local model, or an API key.
-> L50: ## Choose your AI
+> L51: Pick it in the OsmoDive window under "AI Model". On first start OsmoDive checks what is already set up on this Mac 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1b4bedea0bc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9db9959356ce` · [字段定义](../../DATASET.md)*

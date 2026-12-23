@@ -2,15 +2,15 @@
 
 ⭐ 340 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/tui-test) · [官网](https://tui-test.dev) · 组织维护
 
-**控制、测试与录制终端应用的工具库，向 AI Agent 开放终端操作**
+**让 AI 代理控制、录制与测试终端 TUI/CLI 应用的工具**
 
-tui-test 提供 CLI 与六种语言（Rust/Python/JavaScript/Go/C/C++）库，用于在 Windows/Linux/macOS 上控制、检查、测试和录制真实 shell 会话与全屏终端应用：可运行命令、等待文本、点击、截图，并为终端应用创建端到端测试，同时向 AI Agent 提供终端操作与结构化状态访问能力。提供脚本安装、Homebrew、npm/PyPI/cargo/go get 及 GitHub Releases 的 C SDK 多渠道安装，并支持以 Agent skill 形式安装。
+Microsoft 出品的终端自动化工具：控制、检查、测试并录制真实 shell 会话与全屏终端应用，支持 Windows/Linux/macOS。提供 CLI 与 Rust/Python/JavaScript/Go/C/C++ 库绑定，支持会话操作（运行、等待文本、点击、截图、关闭）、生成端到端测试，并可为 AI 代理暴露终端状态的结构化访问与录制能力；另提供以 agent skill 形式安装的技能包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ tui-test 提供 CLI 与六种语言（Rust/Python/JavaScript/Go/C/C++）库，�
 
 ## 能力要点
 
-- CLI 与 Rust/Python/JavaScript/Go/C/C++ 六种语言库，多语言共享同一原生适配引擎
-- 支持运行、文本断言、点击、截图、关闭等终端会话操作
-- 可作为 Agent skill 安装（npx skills add 或 CLI 内置命令）
-- 跨平台支持 Windows、Linux、macOS
+- CLI 支持会话式操作：run/expect/click/screenshot/close
+- 提供 Rust、Python、JavaScript、Go、C/C++ 六种语言库
+- 支持录制终端视频/GIF 与生成端到端测试
+- 提供 Vercel skills CLI 安装的 agent skill
 
 ## 适用场景
 
-- 为终端/CLI 应用编写端到端测试
-- 录制终端操作的 GIF/视频
-- 让 AI Agent 结构化地操作与检查终端状态
+- 为终端应用编写端到端测试
+- 让 AI 代理操作并检查真实 shell 会话
+- 录制终端操作过程的视频或 GIF
 
 ## 场景标签
 
- · 领域:开发者工具/测试自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: `tui-test` controls, inspects, tests, and records real shell sessions and full-screen terminal apps on Windows, Linu
-> L32: ### Agent skill
+> L34: ### Agent skill
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `98c841224ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6ea361d37269` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 484 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) · [官网](https://featherhunter.github.io/dsh-mattpocock-skills-deck/architecture/MattSkills-architecture.html) · 个人维护 · 中文 README
 
-**DSH 插件：把 mattpocock/skills 变成 issue 任务面板**
+**DSH 插件：把 mattpocock/skills 变成任务面板管理开发任务**
 
-面向 DSH CLI 的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能，无需手动安装。将 GitHub/GitLab issue 与本地 Markdown 后端呈现为游戏风格任务板：探索/实施地图、单票详情、状态栏胶囊、需求引导流程、技能面板、版本管理与多后端切换。依赖本机 gh 账号权限，只读账号下改票/打标签不可用。GitLab 与 Markdown 后端仍在完善中。
+面向 DSH（DeepSeek CLI）用户的插件，安装即内置 mattpocock/skills v1.3.2 的 27 个技能，无需手动安装。提供侧边栏任务板、胶囊状态栏、需求引导流程（探索/实施二选一）、技能面板（含原文查看）、多后端（GitHub/GitLab/本地 Markdown 预览版）切换、环境自检与版本管理页面；通过技能拆分任务支持多工作区多会话并发。使用 GitHub 后端需本机 gh 登录账号具备 push/triage 权限。经 npm 安装 DSH CLI 后装入。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 安装即内置 27 个 mattpocock/skills 技能（v1.3.2）
-- GitHub/GitLab/本地 Markdown 多后端 issue 任务板
-- 内置技能任务拆分支持多工作区多会话并发
-- 六步初始化流程与环境逐项自检
+- 内置 27 个 mattpocock/skills v1.3.2 技能，附技能原文查看
+- 任务板支持任务拆分、多工作区多会话并发与一键注入 prompt
+- 支持 GitHub、GitLab、本地 Markdown 三种后端与环境自检
+- 六步初始化流程与标签颜色调色板设置
 
 ## 适用场景
 
-- 在 DSH 里把仓库 issue 变成可视化任务板并并发处理
-- 直接使用 mattpocock/skills 技能套件而无需手动安装
-- 新手通过技能原文页面学习技能用法
+- 在 DSH 中以任务板方式拆分并并发执行开发 issue
+- 用 GitHub/GitLab issue 作为任务后端管理需求
+- 新手直接使用 mattpocock 技能套件并学习技能原文
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L6: 让 mattpocock/skills 在 DSH 里化作游戏系统的任务面板。
 > L30: DSH侧边栏-总览任务面板全貌。通过插件内置SKILLS的任务拆分，可以做到session并发处理。效率加倍省心。
-> L54: 内置 27 个技能（v1.3.2）：同时提供技能原文，在使用过程中提供便利的学习原文途径。
+> L21: npm install -g @deepseek-ai/dsh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `e0f7e9633dae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `0e6a81db507b` · [字段定义](../../DATASET.md)*

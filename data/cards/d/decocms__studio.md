@@ -2,9 +2,9 @@
 
 ⭐ 423 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/decocms/studio) · [官网](https://decocms.com/studio) · 组织维护
 
-**面向 AI agent 的开源上下文层：统一管理 MCP 连接与模型接入**
+**给 AI agent 与组织提供统一 MCP 接入层的开源平台**
 
-为 AI agent 提供受管访问的上下文层：通过 MCP 连接 GitHub、Slack、Postgres 等系统，token 存于加密保险库并按组织/角色授予工具级权限。提供模型路由（OpenRouter 或直连多家 provider）、Virtual MCPs 工具集组合、SSO/RBAC、审计日志与用量成本核算。以 Bun/TypeScript 编写，含 Web 管理界面与 Hono API，支持本地自托管、Docker Compose 与 Kubernetes 部署；本身不创建 agent、不提供对话界面。
+deco Studio 是面向 AI agent 的开源 context layer：通过 MCP 连接 GitHub、Slack、Postgres、Sentry 等系统，集中管理认证、令牌保管与工具级授权；提供模型路由（OpenRouter 或直连各家 provider）、SSO/RBAC、审计日志、用量与成本核算、Virtual MCP 与多租户隔离。本身不创建 agent、不含对话界面，deco Chat 是独立产品。支持 Docker Compose 本地自托管及 Helm/Kubernetes 部署，MIT 许可。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 组织级注册 MCP 服务器，一键 OAuth，token 存于加密保险库
-- Virtual MCPs：一个端点按策略暴露工具集（全量/智能筛选/沙箱按需加载）
-- 模型路由可互换：OpenRouter 或直连 Anthropic/OpenAI/Google
-- 按用户、模型、工具追踪延迟、错误、token 与成本的观测面板
+- 组织级 MCP 注册与一键 OAuth，令牌存于加密 vault，共享能力而非凭据
+- Virtual MCP 单端点暴露工具集，支持全量/智能选择/沙箱代码执行三种策略
+- OpenRouter 或直连 Anthropic/OpenAI/Google 的可替换模型路由
+- 按用户、模型、工具追踪延迟、错误、令牌与成本的观测面板
 
 ## 适用场景
 
-- 为组织内的 agent 统一管理工具与数据连接而不共享凭据
-- 自托管网关集中记录与核算模型和工具调用的成本
-- 以 SSO 与 RBAC 控制团队成员对工具的访问范围
+- 团队统一管理 agent 可用的 MCP 工具接入而不下发凭据
+- 企业以 SSO/RBAC 和审计日志治理 agent 对内部系统的访问
+- 自托管平台集中核算各团队/连接的模型与工具调用成本
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `1488d17b3cc4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `041ba98ecfc0` · [字段定义](../../DATASET.md)*

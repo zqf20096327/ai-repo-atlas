@@ -2,9 +2,9 @@
 
 ⭐ 356 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
 
-**面向开源权重 LLM 的评测与推理服务性能基准测试工具**
+**给开源权重 LLM 做评测与推理性能基准的工具套件**
 
-Google DeepMind 发布的开源基准测试套件，针对开源 LLM 与 VLM 测量两方面：在本机硬件上的推理服务性能（开环压力扫描、P99 SLO 门控、投机解码/MTP 加速测量），以及三层能力评测（143 个学术评测套件、49 项确定性 Golden Set 冒烟检查、基于 GemmaClaw QA 场景的 agentic 质量套件）。通过 --remote-endpoint 接入任何 OpenAI 兼容 /v1 服务器，也可自行启动本地 vLLM 服务器；提供 CLI、本地 Web UI 与 Cloud Run 部署，Python 3.11+ 从 PyPI 安装。
+gBench 是面向开放权重 LLM 与 VLM 的基准测试与评测套件：通过 OpenAI 兼容 /v1 端点（--remote-endpoint，经 vLLM 和 Ollama 验证）或自启动本地 vLLM 服务器，测量所在硬件上的推理服务性能。能力评测分三层：143 个内置学术/领域评测套件（9 大支柱）、49 项 Golden Set 确定性冒烟检查、基于 GemmaClaw 的 agentic 质量套件；另含 GPU 选型建议、可重复性统计（CV 校验）、开环压力扫描与投机解码基准。以 CLI 为主，附带本地 Web UI 与 Cloud Run 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Google DeepMind 发布的开源基准测试套件，针对开源 LLM 与 VLM 测
 
 ## 能力要点
 
-- 143 个内置评测套件，覆盖 9 个能力支柱，支持自定义 JSONL 数据集与评测插件
-- 开环压力扫描以 P99 TTFT/ITL SLO 门控认证吞吐上限，输出 P50/P95/P99 与变异系数
-- Golden Set 49 项确定性检查区分能力问题与 chat template/API 合同问题
-- 投机解码与 MTP 基准：接受长度 tau、逐位衰减、配对基线加速比
+- 143 个内置评测套件，覆盖 9 大能力支柱（含 audio/safety 元目标）
+- 开环压力扫描：Poisson 负载逐步加倍直到失败点，按 P99 SLO 认证极限
+- 投机解码/MTP 基准：接受长度 tau、逐位置衰减、配对加速比
+- 模型发现与 GPU 分层检查：从 HuggingFace config.json 读取参数量与拓扑
 
 ## 适用场景
 
-- 部署 vLLM/Ollama 前测定硬件上的推理吞吐与延迟上限
-- 发布模型前跑冒烟测试检查 API 合同与 chat template 正确性
-- 用学术套件与 agentic QA 场景评估模型能力并保证结果可复现
+- 上线前测一下模型在自家 GPU 上的吞吐与延迟极限
+- 按 9 大支柱跑学术评测套件对比模型能力
+- 用 Golden Set 冒烟检查服务的 API 合同与聊天模板是否正常
+- 测投机解码（eagle/mtp/ngram 等）的实际加速效果
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Google DeepMind 发布的开源基准测试套件，针对开源 LLM 与 VLM 测
 
 ## 证据(README 行号)
 
-> L3: # gBench: performance and capability benchmarks for open models
 > L5: gBench is an open-source benchmarking and evaluation suite for open large language models (LLMs) and vision-language
+> L7: It works with any OpenAI-compatible `/v1` server through `--remote-endpoint` (validated on vLLM and Ollama; on Cloud
+> L13: - OpenAI API compatibility: measure any OpenAI-compatible `/v1` endpoint with `--remote-endpoint <URL>/v1` (validat
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `83bee3a88c44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e8c8c4fd886b` · [字段定义](../../DATASET.md)*

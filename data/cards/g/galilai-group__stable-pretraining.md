@@ -2,9 +2,9 @@
 
 ⭐ 412 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/galilai-group/stable-pretraining) · [官网](https://galilai-group.github.io/stable-pretraining/) · 组织维护
 
-**研究者在 PyTorch Lightning 上比较与定制自监督预训练方法的库**
+**研究者用 PyTorch 自监督预训练库：换目标函数不改训练管线**
 
-面向研究人员的自监督学习库，构建于 PyTorch、Lightning、HuggingFace、TorchMetrics 等依赖之上：用户只需定义返回 dict 的 forward 函数即可替换 SSL 目标（SimCLR、DINO、MAE、BYOL、VICReg、LeJEPA 等），保留训练、评估与 checkpoint 流程；提供 OnlineProbe、OnlineKNN、RankMe 等在线评估回调，以及 Manager 负责断点续训与本地实验注册表。支持 GPU 端批量化数据增强，另有 opt-in 的实验性 JAX/Flax-NNX 后端。方法目录中 DINO/MAE 等在 JAX 路径尚未实现。
+面向研究人员的自监督学习库，构建在 PyTorch Lightning 之上：用户只需定义返回 dict 的 forward 函数即可替换 SSL 目标（SimCLR、DINO、MAE、BYOL、VICReg、DIET、LeJEPA 等），训练、评估与 checkpointing 管线保持不变。内置在线探针（OnlineProbe、OnlineKNN）、表示诊断（RankMe、LiDAR）、断点续训与本地实验注册表；提供实验性 JAX/Flax-NNX 后端（opt-in）、GPU 批量增强与 SLURM 抢占恢复支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 只定义 forward 函数即可替换 SSL 目标，训练/评估/断点流程保持不变
-- 在线探针与表征诊断回调（OnlineProbe/OnlineKNN/RankMe/LiDAR 等）
-- GPU 端批量化增强（kornia + on_after_batch_transfer）以缓解 CPU DataLoader 瓶颈
-- 实验性 JAX/Flax-NNX 后端，opt-in 且与 torch 路径有数值一致性回归测试
+- 只定义 forward 函数即可更换 SSL 目标，复用训练/评估/checkpoint 管线
+- 在线探针与表示诊断回调（OnlineProbe/OnlineKNN/RankMe/LiDAR）
+- 实验性 JAX/Flax-NNX 后端，带 torch↔JAX 数值一致性回归测试
+- GPU 侧批量增强（kornia）提升多视图吞吐
 
 ## 适用场景
 
-- 在同一训练框架下对比多种自监督学习方法的表征质量
-- 为自己的 SSL 目标函数接入现成的 checkpoint、在线评估与日志设施
-- 在多 GPU/SLURM 环境下运行大规模自监督预训练实验
+- 对比多种自监督学习方法在同一数据管线下的表现
+- 自定义对比学习目标函数并复用 checkpoint 与评估组件
+- 在 SLURM 集群上管理可恢复的预训练实验
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L15: `stable-pretraining` helps researchers compare and customize self-supervised
-> L26: The method catalog includes SimCLR, DINO, MAE, BYOL, VICReg, LeJEPA, and more.
-> L33: To reach flexibility, scalability and stability, we rely on battle-tested third party libraries: `PyTorch`, `Lightn
+> L26: The method catalog includes SimCLR, DINO, MAE, BYOL, VICReg, DIET, LeJEPA,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75202ee932f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f5334cfe352b` · [字段定义](../../DATASET.md)*

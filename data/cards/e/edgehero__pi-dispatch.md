@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自有基础设施上批量编排 AI 编码代理的控制平面**
+**在自有基础设施上批量运行编码 agent 的控制平面**
 
-pi-dispatch 是运行 pi 编码代理的后台调度工具：用户将任务从人工陪跑逐步过渡到后台自动运行，支持按计划、issue 标签或评论触发任务，每个任务在一次性隔离容器中执行，设有花费上限，结果经第二个代理审查后以建议变更形式交付。提供 Web 控制台监控任务队列与运行状态，支持 GitHub/GitLab 项目。需常开主机、Docker、Node.js 22.19+ 及 AI 提供商密钥或订阅。
+pi-dispatch 是一个开源控制平面，用于在用户自己的计算机或服务器后台运行 pi 编码 agent。任务按调度、issue 标签或评论触发，在一次性隔离容器（sealed box）中执行，达到用户设定的消费上限即停止，进度实时显示在一个网页控制台。GitHub/GitLab 项目上默认停在变更提案阶段，由人决定是否合入；支持第二 agent 复审、提问挂起等待人工回答、Zero touch 指标统计人工介入率。依赖 Docker 与 Node.js 22.19+，通过 npm 安装，AI 费用由用户自己的 provider key 或订阅承担。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ pi-dispatch 是运行 pi 编码代理的后台调度工具：用户将任务从�
 
 ## 能力要点
 
-- 三种参与模式：in loop / near loop / out of the loop 逐级放权
-- 每个任务在用后即弃的密封容器中运行并受花费上限约束
-- 支持按计划、issue 标签、评论等触发任务，AI 审查后人工决定是否合入
-- Web 控制台提供 Zero touch 指标统计需人工介入比例
+- 任务在一次性密封容器中运行，到达消费上限自动停止
+- 支持 in loop / near loop / out of loop 三级参与度，按工作类型选择
+- 触发规则：定时、issue 标签、评论、告警驱动任务
+- 第二 agent 复审 + Zero touch 指标统计人工介入频率
 
 ## 适用场景
 
-- 夜间定时批量修复 issue 并汇总待审变更
-- 给 issue 打标签自动触发修复任务
-- 在自有服务器上托管多个编码代理并控制预算
+- 夜间定时批量整理代码库任务
+- issue 打标签后自动触发修复任务
+- 在自有服务器上托管多个后台编码 agent 并控制预算
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L16: A dark factory runs with the lights off, because nobody needs to stand on the floor. pi-dispatch brings that idea t
+> L9: **Go from sitting next to one AI coding agent to running many in the background.**
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
-> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
+> L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cb24df2bd170` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `488abf643ae1` · [字段定义](../../DATASET.md)*

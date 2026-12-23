@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 AI 编码代理提供跨会话持久化记忆的伴随工具**
+**为 OpenCode/Claude Code 等 agent 提供跨会话持久编码记忆**
 
-codemem 为 OpenCode、Claude Code、Codex 和 Pi 编码代理提供持久化记忆：捕获决策、死路与仓库陷阱，并在后续提示中自动注入相关上下文。检索采用 FTS5 BM25 词法搜索与 sqlite-vec 语义搜索混合重排；记忆以 SQLite 本地存储，支持 P2P 同步在机器与队友间共享。以 OpenCode 插件、Claude Code 插件与 MCP 服务器形式提供，需 Node.js 24.15+；observer 处理使用用户配置的模型，可能产生费用。
+codemem 为 OpenCode、Claude Code、Codex、Pi 编码 agent 提供跨会话、跨机器的持久记忆：自动捕获编码决策、失败路径与仓库陷阱，通过 FTS5 BM25 词法检索与 sqlite-vec 语义检索的混合召回，将相关上下文自动注入后续 prompt。记忆存于本机 SQLite，支持 P2P 同步与团队共享，提供本地 Web 查看器与 MCP 端点。Observer 处理使用用户配置的模型提供方，可能产生费用；Linux 需设置 ONNX Runtime 环境变量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ codemem 为 OpenCode、Claude Code、Codex 和 Pi 编码代理提供持久化记
 
 ## 能力要点
 
-- 自动上下文注入，无需手动搜索即可让记忆到达代理
-- FTS5 BM25 + sqlite-vec 语义搜索的混合检索与重排
-- 本地 SQLite 存储，可选 P2P 同步与队友共享
-- 本地 Web 查看器可浏览记忆、会话与 observer 输出
+- 自动上下文注入，无需手动搜索即可召回相关记忆
+- FTS5 BM25 + sqlite-vec 语义检索的混合召回与重排
+- 本地 SQLite 存储，支持 P2P 同步与团队共享
+- OpenCode/Claude Code/Codex/Pi 多 agent 共享一个项目级存储
 
 ## 适用场景
 
-- 让编码代理在新会话中回忆之前会话做出的技术决策
-- 在多台机器间同步某个项目的编码经验记忆
-- 与队友共享仓库相关的陷阱与决策知识
+- 新会话中自动召回此前任务的决策与原因
+- 团队间共享仓库陷阱与编码经验
+- 在本地 Web UI 浏览捕获的记忆与会话记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ codemem 为 OpenCode、Claude Code、Codex 和 Pi 编码代理提供持久化记
 
 > L8: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and t
 > L13: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
-> L15: - **Claude Code plugin support** — install from the codemem marketplace source
+> L16: - **Multi-agent** — OpenCode, Claude Code, Codex, and pi share one project-scoped store
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e1a2b90d39e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b1a8089eefe2` · [字段定义](../../DATASET.md)*

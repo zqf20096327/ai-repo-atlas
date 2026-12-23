@@ -2,9 +2,9 @@
 
 ⭐ 99 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/BraaMohammed/bricks) · [官网](https://usebricks.xyz) · 个人维护
 
-**本地运行的开源线索富化与冷邮件自动化表格工具**
+**本地自托管的开源线索数据增强与冷邮件自动化表格工具**
 
-Bricks 是一个本地运行的表格式数据富化工具：每列可配置 AI 提示、网络搜索 agent、Puppeteer 脚本或 JavaScript 公式，覆盖线索富化、邮件查找验证、双 agent 冷邮件撰写与浏览器自动化。后端内置 OpenAI 兼容网关，跨 6 家免费额度推理服务商做瀑布式故障转移；数据留在本机，使用自己的 API key 或 Ollama 本地模型。需 Node.js 18+ 本地运行后端，Chromium 浏览器需修改本地网络访问设置，使用 Ollama 时需配置跨域。
+Bricks 是一个本地运行的销售线索数据增强与外联自动化工具：以表格为界面，每列可配置 AI 提示词、自主网络搜索 agent、Puppeteer 浏览器脚本、JavaScript 公式或 Provider Mode 数据查询，用于公司信息调研、邮箱查找验证与个性化邮件撰写。后端提供 OpenAI 兼容网关，按级联顺序调用 6 家免费额度的推理服务，也可接入 Ollama 本地模型。需要 Node.js 18+ 与 npm，后端本地运行，前端已部署或可自托管；数据全程不离开本机。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Bricks 是一个本地运行的表格式数据富化工具：每列可配置 AI 
 
 ## 能力要点
 
-- 每列可编程：JavaScript 公式、AI 提示、搜索 agent、Puppeteer 脚本
-- Writer/Prospect 双 agent 循环审核冷邮件文案直至通过
-- OpenAI 兼容网关跨 6 家免费服务商自动瀑布切换
-- 邮件验证瀑布（Hunter→MillionVerifier→QuickEmailVerification）
+- 自主网络搜索 agent：按列指令检索并回填答案
+- 双 agent 邮件写作循环（writer 与 prospect 互相审改）
+- OpenAI 兼容级联网关串接 6 家免费推理服务并自动故障转移
+- 内置 Puppeteer 隐身浏览器池与邮箱验证瀑布（Hunter/MillionVerifier/QuickEmailVerification）
 
 ## 适用场景
 
-- 用 CSV 表格批量查找并验证潜在客户邮箱
-- 本地生成经 persona 审核的冷邮件文案
-- 在自有机器上抓取并整理公司调研信息
+- 上传 CSV 批量补充公司融资、联系人等信息
+- 查找并验证潜在客户的可送达邮箱
+- 针对每个线索生成并通过角色扮演压力测试的冷邮件
+- 用本地模型零成本运行 AI 数据增强列
 
 ## 场景标签
 
-`浏览器自动化` `AI 写作` `模型网关` · 领域:Agent 开发
+`浏览器自动化` `数据分析` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: > Bricks is the open-source Clay.com alternative for lead enrichment, cold email and outreach automation, running en
 > L9: Bricks runs the same workflows — web scraping, AI agents, browser automation, data synthesis — entirely on your own 
-> L13: ### Autonomous Web Research Agent
 > L60: The backend ships an OpenAI-compatible gateway at `/api/ai/v1` that waterfalls every chat completion across 6 free-
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0eec4af731fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d118bb0117d5` · [字段定义](../../DATASET.md)*

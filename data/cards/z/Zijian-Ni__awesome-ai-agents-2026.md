@@ -2,9 +2,9 @@
 
 ⭐ 261 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Zijian-Ni/awesome-ai-agents-2026) · [官网](https://zijian-ni.github.io/awesome-ai-agents-2026/) · 个人维护 · 中文 README
 
-**面向开发者的 2026 AI Agent 生态策展清单（40+ 类别）**
+**面向 AI Agent 开发者的 2026 年框架工具资源策展清单**
 
-以 awesome-list 形式收录 2026 年 AI 模型、Agent 框架、协议、工具与学习资源的策展目录，按 Foundation Models、Agent Protocols（MCP/A2A）、Frameworks、Coding Agents、RAG、本地运行时、评测等 40 余个类别组织，条目附分类计数。设有状态标签体系（New/Stale/Archived/Unverified/Audited 等）标注项目成熟度，并提供 Scenario Guide、Stack Recipes、Compare 表与 Anti-Picks 辅助选型，含中文生态与多语言版本。
+一份按类别组织的 AI Agent 生态目录，收录模型、agent 框架、协议（MCP/A2A）、工具与学习资源，分 40 余个类别并附条目数量。每个条目可带状态标签（New/Stale/Archived/Unverified/Freemium/Audited 等）标注维护状态与成熟度线索。还提供场景指南、技术栈组合配方、对比表与 Anti-Picks（不推荐清单），并以入门路径指引新读者从理解概念到选型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 40+ 类别的模型/框架/工具策展条目（345+ 基础模型、70+ Agent 框架等）
-- 状态标签体系区分 New/Stale/Archived/Unverified/Audited 等项目状态
-- 提供 Scenario Guide（117 项）、Stack Recipes（23 项）与 Compare 对比表
-- 含中文生态专区与多语言版本入口
+- 40+ 类别组织条目，覆盖模型、框架、协议、托管、评测等
+- 条目状态标签系统：New/Stale/Archived/Unverified/Freemium/Audited 等
+- 含 117 条场景指南、23 个栈配方与 42 条 Anti-Picks
+- 单列中文 AI 生态类别（60+ 条）
 
 ## 适用场景
 
-- 按场景为 Agent 项目查找合适的框架或工具
-- 了解某类别下有哪些活跃或已归档的项目
-- 通过对比表与 Anti-Picks 辅助技术选型
+- 为 agent 项目按场景查找合适的框架或工具
+- 通过状态标签快速判断条目是否仍在维护
+- 查看 2026 年 agent 生态的类别覆盖与条目规模
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5ea0cc3f97bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `46da740ca578` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28,680 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
-**开源 AI IDE：团队共享 agent 记忆与技能的开发环境**
+**面向开发者的开源 AI IDE，支持接入任意模型或本地托管**
 
-Void 是一个开源 AI IDE，仓库包含完整源码。核心机制围绕团队协作：项目记忆按账号/团队/项目目录组织，每个 Markdown 文件记录记忆内容、作者与来源会话，全队可读；技能（Skills）以 SKILL.md 形式存于项目设置中，agent 通过 `read_skill` 读取共享指令，并带编辑冲突保护。数据同步基于 Supabase，README 给出迁移脚本与 GitHub Actions 上的桌面端 e2e 测试流程。此前版本基于 VS Code 构建，现仍可从旧提交查看。
+Void 是一个开源 AI IDE，仓库包含其完整源码。功能围绕团队协作与模型接入：支持实时同步团队聊天与记忆（memories），可接入任意模型或在本地托管模型，并涉及 swarm、review bot 与 manager agent 等协作形态。旧版本基于 VS Code 构建，现已在特定 commit 归档，存在若干社区续作（Void Forks）。安装途径为通过官网下载，未在 README 中给出具体安装命令。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Void 是一个开源 AI IDE，仓库包含完整源码。核心机制围绕团�
 
 ## 能力要点
 
-- 团队项目记忆：按账号/团队/项目分层存储并可实时同步
-- 共享技能机制：agent 通过 read_skill 读取团队指令
-- 基于 Supabase 的 Realtime 同步与迁移脚本
-- README 提供 e2e 测试的 GitHub Actions 运行方式
+- 开源 AI IDE，仓库含完整源码
+- 实时同步团队聊天与记忆
+- 支持接入任意模型或本地托管模型
+- 旧版本基于 VS Code，已归档并有社区续作
 
 ## 适用场景
 
-- 团队成员共享项目记忆与上下文
-- 为团队 agent 维护统一的技能指令库
-- 从源码构建和参与该项目开发
+- 团队协作开发时共享 AI 对话上下文与记忆
+- 在 IDE 中使用自选模型或本地模型辅助编码
+- 基于 VS Code 旧版源码寻找社区分支
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Void is the open source AI IDE. Work with swarms, review bots, and manager agents.
-> L22: ## Team project memories and skills
+> L12: Void lets you sync your team's chats and memories in realtime, and bring any model or host locally.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ad79da0afc43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `41e1eab94d6e` · [字段定义](../../DATASET.md)*

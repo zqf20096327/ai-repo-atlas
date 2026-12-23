@@ -1,10 +1,10 @@
 # sysnet4admin/_Book_k8sInfra
 
-⭐ 535 · Shell · 推送 2026-12-22 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 组织维护
+⭐ 535 · Shell · 推送 2026-12-22 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 个人维护
 
-**韩国 Kubernetes/Docker 图书配套的动手实验代码库**
+**Kubernetes/Docker 图书的配套实践代码仓库**
 
-韩国图书《요즘 개발자를 위한 쿠버네티스/도커》的配套实践代码库：提供各章节的实验文件，包括用 Vagrant 构建虚拟机、部署 Kubernetes 集群、Docker/Harbor 镜像构建、Jenkins CI/CD、Prometheus/Grafana 监控套件，第 7 章涵盖 Operator 模式、OpenTelemetry、Argo CD/Rollouts 与小型 LLM。同时提供 OVA 虚拟机镜像（arm64/x86）供跳过 Vagrant 直接搭建实验环境，并附勘误表、参考文档与安装问题说明。面向购买该书并跟随实验的开发者。
+《面向当下开发者的 Kubernetes/Docker》一书配套的实践代码仓库：提供各章节练习所用文件，通过 Vagrant 创建虚拟机并搭建 Kubernetes 集群，涵盖 Docker/Harbor 镜像构建、Jenkins 持续集成、Prometheus/Grafana 监控，以及第 7 章的 Operator 模式、OpenTelemetry、Argo CD/Rollouts 和小型 LLM 实践。除代码下载外，还提供 Vagrant 之外的 OVA 镜像方案、勘误表及补充视频与文档。适用于购买该书的读者及希望按照章节流程搭建容器基础设施实验环境的人群。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供按章节组织的 Kubernetes/Docker 实验代码与配置文件
-- 提供 VirtualBox OVA 镜像（arm64/x86）替代 Vagrant 搭建 4 节点集群
-- 第 7 章含 Argo CD/Rollouts、Cilium、OpenTelemetry 与小型 LLM 实验
-- 附勘误表、kubespray 多控制面附录与参考文档
+- 提供按章节组织的 Vagrantfile、部署脚本及实践文件
+- 提供包含 4 台虚拟机并已预先配置好的 OVA 镜像（支持 arm64/x86 架构）
+- 提供 GitOps、Cilium 网络策略及小型 LLM 实验内容
+- 提供勘误表和补充说明视频/文档
 
 ## 适用场景
 
-- 跟随图书章节搭建本地 Kubernetes 实验环境
-- 用 OVA 镜像跳过 Vagrant 安装问题直接获得集群
-- 学习 GitOps、监控栈与网络策略的动手实验
+- 跟随书籍章节学习搭建 Kubernetes 集群
+- 使用 Harbor/Jenkins 搭建 CI/CD 与镜像仓库环境
+- 通过 Argo CD/Rollouts 实践 GitOps 及蓝绿部署
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: # 요즘 개발자를 위한 쿠버네티스/도커
 > L23: 이 저장소는 요즘 개발자를 위한 쿠버네티스/도커 책의 실습을 위한 코드를 제공합니다.
 > L25: 베이그런트로 만든 가상 머신 위에 쿠버네티스 클러스터를 직접 구성하고, 도커와 하버, 젠킨스, 프로메테우스와 그라파나 제품군을 실습합니다. 7장에서는 오퍼레이터 패턴, 오픈텔레메트리, 아르고 CD와 아르고 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `1df45f8c7283` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6b39622f6619` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # InfernalAzazel/ghost-job
 
-⭐ 317 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/InfernalAzazel/ghost-job) · 个人维护 · 中文 README
+⭐ 317 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/InfernalAzazel/ghost-job) · 个人维护
 
-**给求职者的 BOSS 直聘自动投递桌面软件，AI 筛岗并代回 HR**
+**给求职者的 BOSS 直聘 AI 自动投递桌面软件**
 
-面向 BOSS 直聘的自动投递桌面应用，覆盖 Windows/macOS/Linux，从 Releases 下载安装包使用，源码不公开。按用户设定的关键词与城市自动浏览岗位并通过本机 Chrome 打招呼；AI（默认 DeepSeek，亦可接通义千问、Kimi、智谱、OpenAI 兼容服务或本地 Ollama）阅读职位描述打匹配分、按问答库自动回复 HR、优化简历与解读求职数据。数据全部保存在本机；仅限个人非商业使用，投满每天 150 次即结束一轮。
+一款闭源免费的 BOSS 直聘自动投递桌面应用，支持 Windows/macOS/Linux，安装后填入大模型 API Key 即可使用。核心流程：按关键词与城市自动搜索岗位，LLM（默认 DeepSeek）阅读职位描述并给出 0–100 匹配度，达标岗位自动打招呼；HR 回复后按问答库自动回复、发送简历与作品。附带 Markdown 简历工作台（5 套模板、AI 按六项重排改写、导出 PDF）、企业风险查询、贝叶斯求职分析与今日数据解读。投递通过本机 Chrome 完成，数据全部保存在本机，仅供个人非商业使用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自动浏览岗位、匹配度打分（0–100）并只投达标岗位
-- AI 按问答库自动回复 HR、自动发简历与作品
-- 内置 Markdown 简历工作台，5 套模板、AI 改写并导出 PDF
-- 求职数据分析（贝叶斯估计、漏斗）与 AI 解读
+- AI 岗位筛选与匹配度打分，低于阈值不投递
+- HR 消息自动回复，问答库约束回答口径、自动发简历与作品
+- 简历工作台：Markdown 编辑、5 套模板、AI 六项重排优化、导出 PDF
+- 多账号管理、多城市/关键词轮换与定时自动接续投递
 
 ## 适用场景
 
-- 按关键词和城市自动投递 BOSS 直聘岗位
-- 让 AI 替我筛选岗位并回复 HR 消息
-- 在软件里写简历、AI 优化后导出 PDF
-- 复盘投递漏斗和回复率，调整求职策略
+- 让程序按我的求职条件替我筛选并投递 BOSS 直聘岗位
+- HR 常见问题由 AI 按我预设的口径自动回复
+- 在软件里写简历、AI 改写后导出 PDF 投递
+- 复盘投递漏斗数据并让 AI 解读瓶颈
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`浏览器自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L24: Ghost Job 是一款**免费的 BOSS 直聘自动投递桌面软件**，支持 Windows、macOS 和 Linux。它按你设定的岗位关键词和城市自动搜索岗位，用 AI（默认 DeepSeek）阅读职位描述、按求职方向打出岗
-> L31: |软件类型|桌面应用，无需编程，也不是浏览器插件或脚本|
 > L34: |AI 模型|DeepSeek、通义千问、Kimi、智谱、OpenAI 或本地 Ollama|
+> L139: 2. 安装 Google Chrome（自动投递通过本机 Chrome 完成）
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `76a319413dd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `23a016fb742d` · [字段定义](../../DATASET.md)*

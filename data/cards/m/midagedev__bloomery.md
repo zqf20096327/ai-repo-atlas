@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 87 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/midagedev/bloomery) · 组织维护
+⭐ 87 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
 
-**单机运行超大 MoE 模型的 Rust 推理服务器，兼容 llama-server API**
+**单工作站运行前沿 MoE 大模型的 GPU+CPU 混合推理服务器**
 
-以 Rust 实现的本地 LLM 推理引擎，从 HTTP 层到 CUDA 与 Metal 内核均为自有实现，定位为 llama-server 的即插即换替代。核心机制是把 MoE 专家在 GPU、主机内存与 NVMe 之间自动分层放置，并按访问热度动态提升常驻专家，从而在单张工作站显卡上运行超出显存容量的模型。直接加载 GGUF、NVFP4/MXFP4 safetensors 与 MLX 4-bit 目录，提供 OpenAI 与 Anthropic 兼容 HTTP API、多槽并发、KV 缓存量化与提示缓存管理。支持 Linux/WSL2、DGX Spark、Apple Silicon 与 Windows 预览版。
+用 Rust 从 HTTP 层写到 CUDA/Metal 内核的本地推理服务器，作为 llama-server 的 drop-in 替换，暴露 OpenAI 与 Anthropic 兼容 API。核心机制是 MoE 专家在 GPU、主机内存与 NVMe 间自动分层放置，并按热专家动态驻留 GPU，支持加载超出显存的模型；直接读取 GGUF、NVFP4/MXFP4 safetensors 与 MLX 4-bit 目录，无需转换。面向本地运行前沿 LLM 的开发者和编码 agent 用户。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- MoE 专家在 GPU/RAM/NVMe 自动分层并动态提升热专家
-- Drop-in OpenAI 与 Anthropic API（llama-server 兼容）
-- 直接加载 GGUF / NVFP4 / MXFP4 / MLX 4-bit，零转换
-- Hadamard 旋转 KV 缓存量化（-ctk/-ctv）与多槽并发
+- MoE 专家跨 GPU/内存/NVMe 自动分层与热专家动态驻留
+- OpenAI 与 Anthropic 兼容 HTTP API，可直接接入 Claude Code 等编码 agent
+- 直接加载 GGUF、NVFP4/MXFP4、MLX 4-bit 目录，自动发现 mmproj 与推测草稿
+- KV 量化（-ctk/-ctv）与 --output-lang 解码期文字脚本控制
 
 ## 适用场景
 
-- 在单张消费级显卡的工作站上运行超过显存容量的 MoE 模型
-- 为 Claude Code 或其他编码 agent 提供本地 OpenAI/Anthropic API 后端
-- 在 Apple Silicon 上通过 Metal 运行 MLX 4-bit 量化模型
-- 对同一模型提供多槽并发服务并管理会话缓存释放
+- 在单张显卡的工作站上运行超出显存容量的 MoE 大模型
+- 为 Claude Code 或其他编码 agent 提供本地 API 后端
+- Apple Silicon 上通过 Metal 服务量化大模型
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  Run frontier LLMs on one workstation or a Mac — fast on-GPU, and larger than your VRAM.
-> L46: - **Run models larger than your VRAM (and RAM).** Routed MoE experts automatically tier across GPU, host RAM, and N
-> L127: - **GPUs supported:** NVIDIA (`sm_86+`, driver R580+ / CUDA 13) and Apple Silicon Metal (macOS 26.2+). AMD GPUs ar
+> L4:  Drop-in <code>llama-server</code> (OpenAI &amp; Anthropic API), written in pure Rust from HTTP to CUDA and Metal ke
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aa4175f1b4fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bf44ab86864a` · [字段定义](../../DATASET.md)*

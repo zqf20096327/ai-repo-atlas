@@ -2,9 +2,9 @@
 
 ⭐ 146 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
-**面向桌面与终端的 Go 语言开源 AI 编码 agent**
+**给开发者的开源 Go 编码 agent，覆盖桌面、终端与 Android**
 
-以 Go 编写的编码 agent，内置文件编辑、shell、会话、providers、审批与 OS 沙箱等标准能力。提供原生桌面 GUI（项目/会话导航、流式对话、diff 卡片）、agent+shell+浏览器并排的终端工作区、原生 Android 应用（JNI 运行同一 Go Agent），以及 Manager 模式对多个 worker 会话进行任务分配、进度跟踪与每仓库单一写租约管理。附带第一方 MCP 助手（飞书/Lark、docx）与第三方 golder-extras 应用生态。
+Go 编写的开源 AI 编码 agent，提供三种形态：原生桌面 GUI、终端工作区（agent+shell+浏览器分 pane）、通过 JNI 运行同一 Go agent 的原生 Android 应用。内置文件编辑、shell、会话、审批门、OS 沙箱与凭据脱敏；Manager 模式可管理多个 worker 并按仓库施加单一写租约。插件生态含飞书/Lark、Word 等官方 MCP 助手与第三方应用。CLI 安装脚本需要 curl，Windows 不支持该脚本。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 终端工作区将 agent、shell 与浏览器并排，支持具名会话与分离守护进程
-- Manager 模式管理多个 worker，强制每仓库一个写租约
-- 原生 Android 应用经 JNI 运行同一 Go Agent，含 Keystore 凭据与 GitHub Actions APK 构建
-- 第一方 MCP 助手（飞书/Lark、Word 文档）与 golder-extras 第三方应用生态
+- 终端工作区将 agent、shell、浏览器置于同一分 pane 界面，支持命名会话与分离 daemon
+- Manager 模式审查 worker 产出、分配任务并强制每仓库单一写租约
+- 原生 Android 应用经 JNI 进程内运行 Go agent，含 Keystore 凭据与 GitHub Actions APK 构建
+- /extensions 统一管理 CLI 工具、MCP 服务、RPC 插件与 Skills，均经审批门
 
 ## 适用场景
 
-- 在终端或桌面 GUI 中让 agent 读写代码、执行 shell 与浏览网页
-- 用 Manager 模式给多个 worker 分配任务并跟踪进度
-- 在 Android 手机上运行 agent 并构建/安装 APK
-- 通过飞书/Lark 与 Word 文档助手处理办公内容
+- 在终端或桌面以 agent 方式修改代码、运行测试、查看 diff
+- 用 Manager 模式协调多个 agent worker 并行处理任务
+- 在 Android 手机上运行编码 agent 并构建/安装 APK
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9aed82fa5a2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `31013f18e6df` · [字段定义](../../DATASET.md)*

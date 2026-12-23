@@ -2,9 +2,9 @@
 
 ⭐ 185 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langfuse/langfuse-js) · [官网](https://langfuse.com/docs/observability/sdk/overview) · 组织维护
 
-**面向 JS/TS 开发者的 Langfuse 可观测性 SDK 单仓库**
+**Langfuse 官方 JS/TS SDK 单仓库：接入 LLM 可观测平台**
 
-Langfuse JS/TS 客户端库的 monorepo，包含 7 个包：通用 API 客户端、浏览器公钥打分 SDK、基于 OpenTelemetry 的埋点与导出包，以及 OpenAI SDK、LangChain、Vercel AI SDK 的集成包。v6 为当前主版本，需 Node.js 22+，并要求 Langfuse Cloud 或 v4.59.0+ 的自托管服务端；无作用域的旧包（langfuse 等）为已废弃的 v3 客户端。实时数据路径仅限 OpenTelemetry 摄取配合 Observations API v2，其余 GET API 可延迟达 10 分钟。
+Langfuse JS/TS 客户端库的模块化 monorepo，包含 7 个 npm 包：API 客户端（@langfuse/client）、浏览器公钥打分 SDK、基于 OpenTelemetry 的插桩（@langfuse/tracing）与导出（@langfuse/otel），以及 OpenAI SDK、LangChain、Vercel AI SDK 的集成包。当前主版本 v6 要求 Node.js 22+，且需要 Langfuse v4.59.0+ 服务端配合；旧的无作用域包已标记 deprecated。README 另含 AI Gateway 使用说明与 pnpm 开发流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Langfuse JS/TS 客户端库的 monorepo，包含 7 个包：通用 API 客户端
 
 ## 能力要点
 
-- 7 个包覆盖通用客户端、浏览器打分与 OpenTelemetry 埋点导出
-- 提供 OpenAI SDK、LangChain、Vercel AI SDK 三种框架集成包
-- 实时路径基于 OTel 摄取 + Observations API v2 / Metrics API v2
-- v5→v6 提供迁移指南，明确废弃 v3 无作用域包
+- 7 个 npm 包覆盖 Node/浏览器/通用 JS 环境
+- 基于 OpenTelemetry 的实时 ingest 路径（@langfuse/otel）
+- 提供 OpenAI SDK、LangChain、Vercel AI SDK 集成包
+- v5→v6 迁移指南与旧 v3 包 deprecation 声明
 
 ## 适用场景
 
 - 为 LLM 应用接入 Langfuse 追踪与打分
-- 在浏览器端用公钥上传用户打分
-- 将 LangChain 或 Vercel AI SDK 的调用链路导出到 Langfuse
+- 在 Node.js 22+ 环境通过 OpenTelemetry 上报调用链
+- 浏览器端用公钥上报用户评分
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Langfuse JS/TS 客户端库的 monorepo，包含 7 个包：通用 API 客户端
 ## 证据(README 行号)
 
 > L11: Modular mono repo for the Langfuse JS/TS client libraries.
-> L30: |@langfuse/client|NPM|Langfuse API client for universal JavaScript environments|Universal JS|
+> L20: > **Latest install:** `npm install @langfuse/tracing @langfuse/otel "@opentelemetry/sdk-node@<0.300"` (OpenTelemetr
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `13d5ccd0afa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `11e81956474d` · [字段定义](../../DATASET.md)*
