@@ -1,6 +1,6 @@
 # fkie-cad/COMIDDS
 
-⭐ 61 · HTML · MIT · 推送 2026-05-29 · [GitHub](https://github.com/fkie-cad/COMIDDS) · 组织维护
+⭐ 62 · HTML · MIT · 推送 2026-05-29 · [GitHub](https://github.com/fkie-cad/COMIDDS) · 组织维护
 
 **面向研究者的入侵检测数据集综述清单（企业网络场景）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fkie-cad/COMIDDS 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61]
+    title "fkie-cad/COMIDDS 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 58 --> 63
+    line [59, 60, 61, 62]
 ```
 
-2026-11-23 59 → 2026-12-22 61（+2）
+2026-11-24 59 → 2026-12-23 62（+3）
 
 
 ---

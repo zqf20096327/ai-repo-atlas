@@ -1,6 +1,6 @@
 # ai-screams/HwpForge
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ai-screams/HwpForge) · [官网](https://ai-scream.ai/HwpForge/) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ai-screams/HwpForge) · [官网](https://ai-scream.ai/HwpForge/) · 个人维护
 
 **用代码与 AI agent 生成、编辑、转换韩文 HWP/HWPX 文档的 Rust 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ai-screams/HwpForge 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 20（+0）
 
 
 ---

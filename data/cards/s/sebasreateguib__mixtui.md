@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sebasreateguib/mixtui 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    title "sebasreateguib/mixtui 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-20 11 → 2026-12-22 12（+1）
+2026-12-20 11 → 2026-12-23 12（+1）
 
 
 ---

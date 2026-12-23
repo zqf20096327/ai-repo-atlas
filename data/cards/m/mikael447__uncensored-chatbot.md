@@ -1,6 +1,6 @@
 # mikael447/uncensored-chatbot
 
-⭐ 17 · 推送 2026-12-21 · [GitHub](https://github.com/mikael447/uncensored-chatbot) · 组织维护
+⭐ 29 · 推送 2026-12-21 · [GitHub](https://github.com/mikael447/uncensored-chatbot) · 组织维护
 
 **面向需要无审查输出的用户托管 abliterated 模型的 API**
 
@@ -44,12 +44,12 @@ Abitmodels 提供去除拒绝行为的 abliterated 语言模型的托管推理�
 ```mermaid
 xychart-beta
     title "mikael447/uncensored-chatbot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 16 --> 30
+    line [17, 29]
 ```
 
-2026-12-21 17 → 2026-12-22 17（+0）
+2026-12-21 17 → 2026-12-23 29（+12）
 
 
 ---

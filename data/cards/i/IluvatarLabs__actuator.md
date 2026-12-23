@@ -1,6 +1,6 @@
 # IluvatarLabs/actuator
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/IluvatarLabs/actuator) · [官网](https://iluvatarlabs.com/actuator/docs/quickstart/) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/IluvatarLabs/actuator) · [官网](https://iluvatarlabs.com/actuator/docs/quickstart/) · 组织维护
 
 **在自有硬件上后训练、评估并导出开源权重大模型的工具链**
 
@@ -47,12 +47,12 @@ Actuator 面向需要在本地 GPU/Apple Silicon 上后训练开源模型的用�
 ```mermaid
 xychart-beta
     title "IluvatarLabs/actuator 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-22 5（+0）
+2026-12-21 5 → 2026-12-23 5（+0）
 
 
 ---

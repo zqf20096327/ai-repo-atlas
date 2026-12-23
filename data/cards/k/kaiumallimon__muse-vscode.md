@@ -46,12 +46,12 @@ VS Code 扩展，把外部 Muse agent 接入当前编辑器：提供实时工作
 ```mermaid
 xychart-beta
     title "kaiumallimon/muse-vscode 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 4（+0）
 
 
 ---

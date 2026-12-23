@@ -1,10 +1,10 @@
 # Sudhendra/pretrain-index
 
-⭐ 1,623 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrain-index.pages.dev) · 个人维护
+⭐ 1,729 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
 
-**面向 agent 的预训练技术知识库与轻量图谱**
+**面向 agent 的预训练技术知识库与轻量图，354 条规范**
 
-以 Markdown 为核心的基础模型预训练知识索引：收录 354 项技术规范、1,450 条类型化图谱边、24 个前沿实验室档案与 1,104 条经核验的一手文献，按 8 大支柱、9 种模态与规模区间组织。每条声明带 T1–T5 认知分级与强制 source_url 溯源，配 SQLite FTS5 REST API、Scalar 文档、本地 CLI 及 stdio/HTTP 双模式 MCP 服务器（13 个只读工具）。需 Node.js 22.12+，可部署至 Cloudflare Pages/Workers。
+以 Markdown 为核心的基础模型预训练技术索引与轻量图知识库：收录 354 条一手来源技术规范、1,450 条类型化图谱边、24 个前沿实验室档案（含加速器集群与互连拓扑）、39 个端到端配方与 1,104 条经核验的一手来源。声明分 T1–T5 认识层级，来源强制 schema 校验出处。提供 SQLite FTS5 REST API、Scalar 文档、CLI 与 MCP 服务器（stdio/HTTP），可部署至 Cloudflare Pages。需 Node.js 22.12+，零原生编译依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 354 项技术规范均引用可公开访问的一手文献，带 T1–T5 认知分级
-- 四类 YAML 边表编译为 SQLite 边表与 graph.json，支持冲突检查与谱系追溯
-- MCP 服务器提供 13 个只读工具与 3 个资源（stdio 与远程 HTTP）
-- 提供 sources 在线核验命令与 npm 分发的本地 CLI
+- 354 条技术规范 + 1,450 条类型化图谱边（synergizes_with/evolved_from/requires/conflicts_with）
+- T1–T5 认识层级区分受控消融与实践者经验
+- MCP 服务器提供 13 个只读工具（check_stack、trace_lineage、diagnose_symptom 等）
+- 1,104 条一手来源经 arXiv API 标题匹配与 DOI 验证
 
 ## 适用场景
 
-- 为 AI agent 接入 MCP 查询预训练技术与文献溯源
-- 训练前排查技术栈冲突或诊断 loss-spike 等症状
-- 按规模区间与模态浏览技术谱系与开源问题清单
+- 训练前检索某技术在特定参数规模下的已验证结论与陷阱
+- 用 check_stack 检查技术组合是否存在冲突
+- 通过 MCP 让 AI agent 查询预训练知识与溯源文献
 
 ## 场景标签
 
@@ -44,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "Sudhendra/pretrain-index 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 356 --> 1738
-    line [471, 1623]
+    title "Sudhendra/pretrain-index 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 346 --> 1854
+    line [471, 1623, 1729]
 ```
 
-2026-12-21 471 → 2026-12-22 1,623（+1,152）
+2026-12-21 471 → 2026-12-23 1,729（+1,258）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `191adf62da6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b61cc207b8e` · [字段定义](../../DATASET.md)*

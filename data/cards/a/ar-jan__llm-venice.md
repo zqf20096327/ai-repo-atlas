@@ -1,6 +1,6 @@
 # ar-jan/llm-venice
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ar-jan/llm-venice) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ar-jan/llm-venice) · 个人维护
 
 **为 llm CLI 接入 Venice AI API 的插件**
 
@@ -45,12 +45,12 @@ LLM 工具的插件，通过 Venice AI API 提供聊天、结构化输出、图�
 ```mermaid
 xychart-beta
     title "ar-jan/llm-venice 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-23 30 → 2026-12-22 30（+0）
+2026-11-24 30 → 2026-12-23 31（+1）
 
 
 ---

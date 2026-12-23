@@ -1,6 +1,6 @@
 # PhamHuynhAnh16/Vietnamese-RVC
 
-⭐ 36 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/PhamHuynhAnh16/Vietnamese-RVC) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/PhamHuynhAnh16/Vietnamese-RVC) · 个人维护
 
 **面向越南语用户的 RVC 语音转换工具：训练、转换与实时变声**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PhamHuynhAnh16/Vietnamese-RVC 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-23 36 → 2026-12-22 36（+0）
+2026-11-24 36 → 2026-12-23 37（+1）
 
 
 ---

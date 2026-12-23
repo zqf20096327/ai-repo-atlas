@@ -1,6 +1,6 @@
 # FaustoS88/Pydantic-AI-Gmail-Agent
 
-⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Gmail-Agent) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Gmail-Agent) · 个人维护
 
 **为 Gmail 用户自动分类加星邮件并起草回复的 Pydantic AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FaustoS88/Pydantic-AI-Gmail-Agent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-23"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-26 13 → 2026-12-22 14（+1）
+2026-11-26 13 → 2026-12-23 14（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ollama/ollama-claude-code
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
 
 **让 Claude Code 使用 Ollama 本地/云端模型的插件**
 
@@ -46,12 +46,12 @@ Ollama 官方发布的 Claude Code 插件，通过 claude plugin marketplace 安
 ```mermaid
 xychart-beta
     title "ollama/ollama-claude-code 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-21 14 → 2026-12-22 14（+0）
+2026-12-21 14 → 2026-12-23 14（+0）
 
 
 ---

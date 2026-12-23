@@ -1,6 +1,6 @@
 # deephyper/deephyper
 
-⭐ 312 · Python · BSD-3-Clause · 推送 2026-03-27 · [GitHub](https://github.com/deephyper/deephyper) · [官网](https://deephyper.readthedocs.io) · 组织维护
+⭐ 311 · Python · BSD-3-Clause · 推送 2026-03-27 · [GitHub](https://github.com/deephyper/deephyper) · [官网](https://deephyper.readthedocs.io) · 组织维护
 
 **面向机器学习的可大规模并行超参数优化 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deephyper/deephyper 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 310 --> 313
-    line [311, 312, 312]
+    line [311, 312, 311]
 ```
 
-2026-11-23 311 → 2026-12-22 312（+1）
+2026-11-24 311 → 2026-12-23 311（+0）
 
 
 ---

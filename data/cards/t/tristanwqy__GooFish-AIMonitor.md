@@ -1,6 +1,6 @@
 # tristanwqy/GooFish-AIMonitor
 
-⭐ 49 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tristanwqy/GooFish-AIMonitor) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/tristanwqy/GooFish-AIMonitor) · 个人维护 · 中文 README
 
 **本地运行的闲鱼二手监控控制台：大模型选品 + 降价提醒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tristanwqy/GooFish-AIMonitor 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 46, 47, 48, 49, 49]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 45 --> 52
+    line [46, 47, 46, 47, 48, 49, 51]
 ```
 
-2026-11-23 46 → 2026-12-22 49（+3）
+2026-11-24 46 → 2026-12-23 51（+5）
 
 
 ---

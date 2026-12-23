@@ -1,6 +1,6 @@
 # MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide
 
-⭐ 85 · 推送 2026-12-08 · [GitHub](https://github.com/MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 90 · 推送 2026-12-08 · [GitHub](https://github.com/MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向独立开发者/跨境团队的 USDT 充值开卡操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 22 --> 90
-    line [27, 43, 62, 69, 75, 74, 77, 85]
+    title "MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 9 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 21 --> 96
+    line [27, 43, 62, 69, 75, 74, 77, 85, 90]
 ```
 
-2026-12-10 27 → 2026-12-22 85（+58）
+2026-12-10 27 → 2026-12-23 90（+63）
 
 
 ---

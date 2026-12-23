@@ -45,12 +45,12 @@ TypeScript 编写的 Standard Agent Specification 0.2.0 运行时：从 agents/ 
 ```mermaid
 xychart-beta
     title "zacharytamas/spindle-runtime 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

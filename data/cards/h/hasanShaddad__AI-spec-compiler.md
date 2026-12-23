@@ -1,6 +1,6 @@
 # hasanShaddad/AI-spec-compiler
 
-⭐ 3 · C# · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/hasanShaddad/AI-spec-compiler) · 个人维护 · 中文 README
+⭐ 3 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hasanShaddad/AI-spec-compiler) · 个人维护 · 中文 README
 
 **为 AI 编码 agent 编译可校验规格的确定性编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hasanShaddad/AI-spec-compiler 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

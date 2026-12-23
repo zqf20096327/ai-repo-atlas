@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "swastiksingh-dev/Aura-Components-MCP 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "swastiksingh-dev/Aura-Components-MCP 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 12 --> 15
-    line [13, 14]
+    line [13, 14, 14]
 ```
 
-2026-11-23 13 → 2026-12-22 14（+1）
+2026-11-24 13 → 2026-12-23 14（+1）
 
 
 ---

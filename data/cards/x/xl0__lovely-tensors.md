@@ -1,6 +1,6 @@
 # xl0/lovely-tensors
 
-⭐ 1,403 · Jupyter Notebook · MIT · 推送 2026-04-09 · [GitHub](https://github.com/xl0/lovely-tensors) · [官网](https://xl0.github.io/lovely-tensors) · 个人维护
+⭐ 1,402 · Jupyter Notebook · MIT · 推送 2026-04-09 · [GitHub](https://github.com/xl0/lovely-tensors) · [官网](https://xl0.github.io/lovely-tensors) · 个人维护
 
 **面向人类的 PyTorch 张量调试可视化库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xl0/lovely-tensors 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-23"]
     y-axis "stars" 1399 --> 1404
-    line [1400, 1401, 1402, 1400, 1401, 1402, 1403, 1403]
+    line [1400, 1401, 1402, 1400, 1401, 1402, 1403, 1402]
 ```
 
-2026-11-23 1,400 → 2026-12-22 1,403（+3）
+2026-11-24 1,400 → 2026-12-23 1,402（+2）
 
 
 ---

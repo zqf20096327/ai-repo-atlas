@@ -46,12 +46,12 @@ NTT CS Lab 发布的 Masked Spectrogram Modeling using Masked Autoencoders（MSM
 ```mermaid
 xychart-beta
     title "nttcslab/msm-mae 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-23 99 → 2026-12-22 99（+0）
+2026-11-24 99 → 2026-12-23 99（+0）
 
 
 ---

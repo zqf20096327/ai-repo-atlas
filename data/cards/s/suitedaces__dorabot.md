@@ -1,6 +1,6 @@
 # suitedaces/dorabot
 
-⭐ 251 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/suitedaces/dorabot) · [官网](https://dora.so) · 组织维护
+⭐ 251 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/suitedaces/dorabot) · [官网](https://dora.so) · 组织维护
 
 **macOS 常驻自主 AI agent 桌面应用，带 IDE 工作区与多渠道消息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suitedaces/dorabot 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-23"]
     y-axis "stars" 248 --> 253
     line [249, 250, 251, 252, 251, 251]
 ```
 
-2026-11-23 249 → 2026-12-22 251（+2）
+2026-11-24 249 → 2026-12-23 251（+2）
 
 
 ---

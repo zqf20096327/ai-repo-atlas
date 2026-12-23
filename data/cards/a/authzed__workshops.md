@@ -1,6 +1,6 @@
 # authzed/workshops
 
-⭐ 14 · Python · 推送 2026-11-12 · [GitHub](https://github.com/authzed/workshops) · 组织维护
+⭐ 14 · Python · 推送 2026-12-22 · [GitHub](https://github.com/authzed/workshops) · 组织维护
 
 **SpiceDB 细粒度授权的动手自学工坊集合**
 
@@ -45,12 +45,12 @@ AuthZed 维护的自导式实践教程仓库，围绕 SpiceDB 细粒度授权提
 ```mermaid
 xychart-beta
     title "authzed/workshops 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

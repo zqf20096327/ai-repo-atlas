@@ -1,6 +1,6 @@
 # muellerberndt/cadence-demos
 
-⭐ 22 · Python · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
+⭐ 22 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/muellerberndt/cadence-demos) · [官网](https://cadence.floatingpragma.ai/) · 个人维护
 
 **在浏览器中实时演示 Cadence 神经网络持续学习的示例集**
 
@@ -45,12 +45,12 @@ Cadence 神经网络库的示例应用集合：同一套脑设计驱动十余个
 ```mermaid
 xychart-beta
     title "muellerberndt/cadence-demos 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-23 21 → 2026-12-22 22（+1）
+2026-11-24 21 → 2026-12-23 22（+1）
 
 
 ---

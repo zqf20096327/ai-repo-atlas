@@ -1,6 +1,6 @@
 # 0xcro3dile/answerui
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/0xcro3dile/answerui) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/0xcro3dile/answerui) · 个人维护
 
 **开源生成式 UI 聊天前端：以图表/3D 场景等界面回答提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xcro3dile/answerui 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 45]
 ```
 
-2026-11-23 42 → 2026-12-22 44（+2）
+2026-11-24 42 → 2026-12-23 45（+3）
 
 
 ---

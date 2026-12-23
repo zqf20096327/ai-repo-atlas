@@ -1,6 +1,6 @@
 # Joopinhontas/tokenveil-oss
 
-⭐ 29 · HTML · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
 
 **自托管匿名化 LLM 聊天代理：敏感数据先脱敏再出网**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Joopinhontas/tokenveil-oss 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

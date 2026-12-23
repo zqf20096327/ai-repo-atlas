@@ -1,6 +1,6 @@
 # pedieth/x402-weather-agent
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pedieth/x402-weather-agent) · [官网](https://x402-weather-agent.onrender.com) · 个人维护
 
 **在 Celo 上用 x402 按次购买数据并出售天气简报的 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pedieth/x402-weather-agent 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-22"]
+    x-axis ["2026-12-06", "2026-12-23"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-06 6 → 2026-12-22 6（+0）
+2026-12-06 6 → 2026-12-23 6（+0）
 
 
 ---

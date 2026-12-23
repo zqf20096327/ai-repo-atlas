@@ -1,6 +1,6 @@
 # filonux/LinuxMint-Scripter
 
-⭐ 38 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
+⭐ 39 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
 
 **面向 Linux/Mint 用户的单文件 AI 脚本生成与审计工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "filonux/LinuxMint-Scripter 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 34 --> 39
-    line [35, 36, 35, 36, 37, 38]
+    title "filonux/LinuxMint-Scripter 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 34 --> 40
+    line [35, 36, 35, 36, 37, 38, 39]
 ```
 
-2026-11-23 35 → 2026-12-22 38（+3）
+2026-11-24 35 → 2026-12-23 39（+4）
 
 
 ---

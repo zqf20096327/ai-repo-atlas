@@ -1,6 +1,6 @@
 # bitwize-ai/Logue
 
-⭐ 177 · Swift · MIT · 推送 2026-10-07 · [GitHub](https://github.com/bitwize-ai/Logue) · [官网](https://bitwize.ai) · 组织维护
+⭐ 176 · Swift · MIT · 推送 2026-10-07 · [GitHub](https://github.com/bitwize-ai/Logue) · [官网](https://bitwize.ai) · 组织维护
 
 **macOS 本地优先工作区：文档/任务/会议记录+端侧AI转录与代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bitwize-ai/Logue 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-14", "2026-12-22"]
+    title "bitwize-ai/Logue 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-23"]
     y-axis "stars" 173 --> 178
-    line [174, 175, 176, 177]
+    line [174, 175, 176, 177, 176]
 ```
 
-2026-11-23 174 → 2026-12-22 177（+3）
+2026-11-24 174 → 2026-12-23 176（+2）
 
 
 ---

@@ -45,12 +45,12 @@ macOS 原生 SwiftUI 应用，将多个 Claude Code 会话状态以 Dynamic Isla
 ```mermaid
 xychart-beta
     title "eyadhammouda/pookify 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-23 40 → 2026-12-22 39（-1）
+2026-11-24 40 → 2026-12-23 39（-1）
 
 
 ---

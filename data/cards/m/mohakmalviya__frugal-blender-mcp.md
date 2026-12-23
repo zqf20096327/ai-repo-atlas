@@ -1,6 +1,6 @@
 # mohakmalviya/frugal-blender-mcp
 
-⭐ 22 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/mohakmalviya/frugal-blender-mcp) · [官网](https://pypi.org/project/frugal-blender-mcp/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/mohakmalviya/frugal-blender-mcp) · [官网](https://pypi.org/project/frugal-blender-mcp/) · 个人维护
 
 **让 AI 代理用 4 个 MCP 工具操控 Blender 建场景**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohakmalviya/frugal-blender-mcp 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22, 22]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 17 --> 24
+    line [18, 20, 21, 22, 23]
 ```
 
-2026-11-23 18 → 2026-12-22 22（+4）
+2026-11-24 18 → 2026-12-23 23（+5）
 
 
 ---

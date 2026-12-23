@@ -1,6 +1,6 @@
 # led14900/dich-thuat-ai
 
-⭐ 30 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/led14900/dich-thuat-ai) · [官网](https://tapgo10ngon.com) · 个人维护
+⭐ 30 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/led14900/dich-thuat-ai) · [官网](https://tapgo10ngon.com) · 个人维护
 
 **Windows 桌面 PDF 翻译工具：AI 逐页翻译并保留排版**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "led14900/dich-thuat-ai 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-23 30 → 2026-12-22 30（+0）
+2026-11-24 30 → 2026-12-23 30（+0）
 
 
 ---

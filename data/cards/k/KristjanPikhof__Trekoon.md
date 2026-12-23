@@ -1,6 +1,6 @@
 # KristjanPikhof/Trekoon
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/KristjanPikhof/Trekoon) · [官网](https://www.npmjs.com/package/trekoon) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KristjanPikhof/Trekoon) · [官网](https://www.npmjs.com/package/trekoon) · 个人维护
 
 **AI agent 与人共享任务图的执行工作流 CLI 任务管理器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KristjanPikhof/Trekoon 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-22"]
+    x-axis ["2026-12-07", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-22 10（+0）
+2026-12-07 10 → 2026-12-23 10（+0）
 
 
 ---

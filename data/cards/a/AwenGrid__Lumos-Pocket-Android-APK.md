@@ -1,6 +1,6 @@
 # AwenGrid/Lumos-Pocket-Android-APK
 
-⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/AwenGrid/Lumos-Pocket-Android-APK) · [官网](https://doi.org/10.5281/zenodo.25140711) · 个人维护
+⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AwenGrid/Lumos-Pocket-Android-APK) · [官网](https://doi.org/10.5281/zenodo.25140711) · 个人维护
 
 **8GB 安卓手机上的离线 air-gapped 本地 AI 应用（APK+Termux）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AwenGrid/Lumos-Pocket-Android-APK 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA-Merlin/HugeCTR
 
-⭐ 1,073 · C++ · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/NVIDIA-Merlin/HugeCTR) · 组织维护
+⭐ 1,072 · C++ · Apache-2.0 · 推送 2026-08-03 · [GitHub](https://github.com/NVIDIA-Merlin/HugeCTR) · 组织维护
 
 **GPU 加速的推荐系统深度学习训练与推理框架**
 
@@ -45,12 +45,12 @@ NVIDIA 维护的 GPU 加速推荐系统框架，面向 CTR 估计等大规模深
 ```mermaid
 xychart-beta
     title "NVIDIA-Merlin/HugeCTR 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 1072 --> 1077
-    line [1076, 1075, 1074, 1073, 1073]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 1071 --> 1077
+    line [1076, 1075, 1074, 1073, 1072]
 ```
 
-2026-11-23 1,076 → 2026-12-22 1,073（-3）
+2026-11-24 1,076 → 2026-12-23 1,072（-4）
 
 
 ---

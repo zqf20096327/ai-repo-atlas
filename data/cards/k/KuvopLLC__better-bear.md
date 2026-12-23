@@ -1,6 +1,6 @@
 # KuvopLLC/better-bear
 
-⭐ 69 · Swift · MIT · 推送 2026-11-09 · [GitHub](https://github.com/KuvopLLC/better-bear) · [官网](https://better-bear.com/) · 组织维护
+⭐ 68 · Swift · MIT · 推送 2026-11-09 · [GitHub](https://github.com/KuvopLLC/better-bear) · [官网](https://better-bear.com/) · 组织维护
 
 **为 Claude 接入 Bear 笔记的 MCP 服务器与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KuvopLLC/better-bear 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    line [68, 69, 68]
 ```
 
-2026-11-23 68 → 2026-12-22 69（+1）
+2026-11-24 68 → 2026-12-23 68（+0）
 
 
 ---

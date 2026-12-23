@@ -1,6 +1,6 @@
 # safreita1/TIGER
 
-⭐ 166 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/safreita1/TIGER) · [官网](https://graph-tiger.readthedocs.io) · 个人维护
+⭐ 166 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/safreita1/TIGER) · [官网](https://graph-tiger.readthedocs.io) · 个人维护
 
 **图脆弱性与鲁棒性研究工具箱：量化、攻击模拟与防御增强**
 
@@ -46,12 +46,12 @@ Python 图分析工具箱（CIKM 2021 资源论文配套），面向图结构数
 ```mermaid
 xychart-beta
     title "safreita1/TIGER 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 165 --> 167
     line [166, 166]
 ```
 
-2026-11-23 166 → 2026-12-22 166（+0）
+2026-11-24 166 → 2026-12-23 166（+0）
 
 
 ---

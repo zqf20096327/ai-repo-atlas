@@ -1,6 +1,6 @@
 # CommonstackAI/UncommonRoute
 
-⭐ 704 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/CommonstackAI/UncommonRoute) · 组织维护 · 中文 README
+⭐ 705 · Python · MIT · 推送 2026-06-26 · [GitHub](https://github.com/CommonstackAI/UncommonRoute) · 组织维护 · 中文 README
 
 **本地 LLM 路由代理：按请求难度自动选模型以降低 API 费用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CommonstackAI/UncommonRoute 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 702 --> 705
-    line [703, 704, 704]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 702 --> 706
+    line [703, 704, 705]
 ```
 
-2026-11-23 703 → 2026-12-22 704（+1）
+2026-11-24 703 → 2026-12-23 705（+2）
 
 
 ---

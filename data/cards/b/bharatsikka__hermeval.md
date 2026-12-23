@@ -1,6 +1,6 @@
 # bharatsikka/hermeval
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/bharatsikka/hermeval) · [官网](https://bharatsikka.github.io/hermeval/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bharatsikka/hermeval) · [官网](https://bharatsikka.github.io/hermeval/) · 个人维护
 
 **为开发者提供可复现的 LLM 评测：记录并核验分数依赖的全部输入**
 
@@ -47,12 +47,12 @@ hermeval 将构建系统的封闭性概念应用于 LLM 评测：评测用单个
 ```mermaid
 xychart-beta
     title "bharatsikka/hermeval 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pibotspace/PiBot
 
-⭐ 1,027 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护 · 中文 README
+⭐ 1,032 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/pibotspace/PiBot) · [官网](https://pibot.space) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI Bot 团队应用，风险操作需手机或桌面确认**
 
@@ -46,13 +46,13 @@ Electron 桌面应用：在用户自己的电脑上运行一组命名 Bot（开�
 
 ```mermaid
 xychart-beta
-    title "pibotspace/PiBot 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1010 --> 1028
-    line [1011, 1019, 1024, 1025, 1027]
+    title "pibotspace/PiBot 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 1009 --> 1034
+    line [1011, 1019, 1024, 1025, 1027, 1032]
 ```
 
-2026-12-18 1,011 → 2026-12-22 1,027（+16）
+2026-12-18 1,011 → 2026-12-23 1,032（+21）
 
 
 ---

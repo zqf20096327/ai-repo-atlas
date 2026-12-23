@@ -1,6 +1,6 @@
 # coolight7/agentxx
 
-⭐ 10 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/coolight7/agentxx) · 个人维护 · 中文 README
+⭐ 10 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/coolight7/agentxx) · 个人维护 · 中文 README
 
 **C++ 实现的低内存占用 Agent 运行时，可独立运行或嵌入 App**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "coolight7/agentxx 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-22"]
+    x-axis ["2026-12-03", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-22 10（+0）
+2026-12-03 10 → 2026-12-23 10（+0）
 
 
 ---

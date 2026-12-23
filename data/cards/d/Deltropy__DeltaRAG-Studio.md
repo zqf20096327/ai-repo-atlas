@@ -1,6 +1,6 @@
 # Deltropy/DeltaRAG-Studio
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Deltropy/DeltaRAG-Studio) · [官网](https://studio.deltropy.com) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Deltropy/DeltaRAG-Studio) · [官网](https://studio.deltropy.com) · 个人维护 · 中文 README
 
 **面向频繁修订文档的知识引擎：确定性增量摄取与双时态检索**
 
@@ -47,12 +47,12 @@ DeltaRAG 是一个面向持续修订语料的知识引擎与研究平台，附 R
 ```mermaid
 xychart-beta
     title "Deltropy/DeltaRAG-Studio 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-19 4 → 2026-12-22 4（+0）
+2026-12-19 4 → 2026-12-23 4（+0）
 
 
 ---

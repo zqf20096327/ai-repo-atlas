@@ -1,6 +1,6 @@
 # Codesteward/codesteward
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Codesteward/codesteward) · [官网](https://docs.codesteward.ai/) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Codesteward/codesteward) · [官网](https://docs.codesteward.ai/) · 组织维护
 
 **自托管的 AI 代码评审平台：PR 门禁 + 分支治理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Codesteward/codesteward 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-23 16 → 2026-12-22 15（-1）
+2026-11-24 16 → 2026-12-23 15（-1）
 
 
 ---

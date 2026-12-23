@@ -1,6 +1,6 @@
 # arielshakaramiro/ai-paper-digest
 
-⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/arielshakaramiro/ai-paper-digest) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/arielshakaramiro/ai-paper-digest) · 个人维护
 
 **自动抓取 arXiv 论文并每日生成双语 AI 研究摘要**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arielshakaramiro/ai-paper-digest 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

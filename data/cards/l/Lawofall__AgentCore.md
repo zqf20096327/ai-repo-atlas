@@ -1,6 +1,6 @@
 # Lawofall/AgentCore
 
-⭐ 90 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Lawofall/AgentCore) · [官网](https://fashitianxia.xyz) · 个人维护 · 中文 README
+⭐ 90 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Lawofall/AgentCore) · [官网](https://fashitianxia.xyz) · 个人维护 · 中文 README
 
 **给个人用户的多 Agent 协作 AI 工作台**
 
@@ -46,12 +46,12 @@ NEXUS 是一个桌面端多 Agent 工作空间：用户只面对一个主 Agent�
 ```mermaid
 xychart-beta
     title "Lawofall/AgentCore 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-11-23 90 → 2026-12-22 90（+0）
+2026-11-24 90 → 2026-12-23 90（+0）
 
 
 ---

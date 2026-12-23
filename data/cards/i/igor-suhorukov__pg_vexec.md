@@ -1,6 +1,6 @@
 # igor-suhorukov/pg_vexec
 
-⭐ 15 · C · 推送 2026-12-21 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
+⭐ 16 · C · 推送 2026-12-22 · [GitHub](https://github.com/igor-suhorukov/pg_vexec) · [官网](https://igor-suhorukov.github.io/blog/2026/10/07/vectorized-postgresql-extension/) · 个人维护
 
 **PostgreSQL 19 向量化查询执行扩展，加速 OLAP 分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "igor-suhorukov/pg_vexec 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-21 15 → 2026-12-22 15（+0）
+2026-12-21 15 → 2026-12-23 16（+1）
 
 
 ---

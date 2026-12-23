@@ -1,6 +1,6 @@
 # Md-Emon-Hasan/BookSage-AI
 
-⭐ 22 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/Md-Emon-Hasan/BookSage-AI) · [官网](https://booksage-ai.onrender.com/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/Md-Emon-Hasan/BookSage-AI) · [官网](https://booksage-ai.onrender.com/) · 个人维护
 
 **混合图书推荐系统：协同过滤+内容过滤加权融合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Md-Emon-Hasan/BookSage-AI 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-23 21 → 2026-12-22 22（+1）
+2026-11-24 21 → 2026-12-23 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # gravion-ux/gravion-ai
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gravion-ux/gravion-ai) · [官网](https://gravion-ux.github.io/gravion-ai/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gravion-ux/gravion-ai) · [官网](https://gravion-ux.github.io/gravion-ai/) · 个人维护
 
 **为初创公司提供的模块化 AI 平台，含许可与身份层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/gravion-ai 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-22"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-25", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-25 4 → 2026-12-22 4（+0）
+2026-11-25 4 → 2026-12-23 3（-1）
 
 
 ---

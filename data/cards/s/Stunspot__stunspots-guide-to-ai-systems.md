@@ -1,6 +1,6 @@
 # Stunspot/stunspots-guide-to-ai-systems
 
-⭐ 52 · PowerShell · CC-BY-4.0 · 推送 2026-08-30 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-ai-systems) · [官网](https://stunspot.github.io/stunspots-guide-to-ai-systems/) · 个人维护
+⭐ 52 · PowerShell · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-ai-systems) · [官网](https://stunspot.github.io/stunspots-guide-to-ai-systems/) · 个人维护
 
 **面向 AI 工程师的生产级 AI 系统设计知识典（37 篇/12 卷）**
 
@@ -45,13 +45,13 @@ Markdown 原生的 AI 系统工程操作典（canon），含 12 卷、37 篇报�
 
 ```mermaid
 xychart-beta
-    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-13", "2026-12-22"]
+    title "Stunspot/stunspots-guide-to-ai-systems 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-13", "2026-12-22", "2026-12-23"]
     y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52]
+    line [49, 50, 51, 52, 52]
 ```
 
-2026-11-23 49 → 2026-12-22 52（+3）
+2026-11-24 49 → 2026-12-23 52（+3）
 
 
 ---

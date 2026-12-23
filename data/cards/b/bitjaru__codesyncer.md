@@ -1,6 +1,6 @@
 # bitjaru/codesyncer
 
-⭐ 69 · TypeScript · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/bitjaru/codesyncer) · [官网](https://www.npmjs.com/package/codesyncer) · 个人维护 · 中文 README
+⭐ 68 · TypeScript · NOASSERTION · 推送 2026-01-23 · [GitHub](https://github.com/bitjaru/codesyncer) · [官网](https://www.npmjs.com/package/codesyncer) · 个人维护 · 中文 README
 
 **让 Claude Code 跨会话保留项目记忆与规则的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bitjaru/codesyncer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 67 --> 70
+    line [69, 68]
 ```
 
-2026-11-23 69 → 2026-12-22 69（+0）
+2026-11-24 69 → 2026-12-23 68（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sagargupta16/claude-cost-optimizer
 
-⭐ 53 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Sagargupta16/claude-cost-optimizer) · [官网](https://sagargupta.online/claude-cost-optimizer/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Sagargupta16/claude-cost-optimizer) · [官网](https://sagargupta.online/claude-cost-optimizer/) · 个人维护
 
 **为 Claude Code 用户评分配置并核算近 30 天用量成本**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sagargupta16/claude-cost-optimizer 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-23"]
     y-axis "stars" 45 --> 54
     line [46, 47, 48, 49, 50, 51, 52, 53, 53]
 ```
 
-2026-11-23 46 → 2026-12-22 53（+7）
+2026-11-24 46 → 2026-12-23 53（+7）
 
 
 ---

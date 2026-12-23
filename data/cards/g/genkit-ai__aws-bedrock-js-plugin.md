@@ -1,6 +1,6 @@
 # genkit-ai/aws-bedrock-js-plugin
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/genkit-ai/aws-bedrock-js-plugin) · [官网](https://genkit-ai.github.io/aws-bedrock-js-plugin/) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/genkit-ai/aws-bedrock-js-plugin) · [官网](https://genkit-ai.github.io/aws-bedrock-js-plugin/) · 个人维护
 
 **让 Genkit 框架接入 AWS Bedrock 模型 API 的社区插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "genkit-ai/aws-bedrock-js-plugin 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

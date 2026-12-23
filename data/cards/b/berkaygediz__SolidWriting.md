@@ -1,6 +1,6 @@
 # berkaygediz/SolidWriting
 
-⭐ 46 · Python · GPL-3.0 · 推送 2026-05-13 · [GitHub](https://github.com/berkaygediz/SolidWriting) · 个人维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/berkaygediz/SolidWriting) · 个人维护
 
 **带离线 AI 助手的跨平台文字处理器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "berkaygediz/SolidWriting 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 44 --> 47
     line [45, 46, 46]
 ```
 
-2026-11-23 45 → 2026-12-22 46（+1）
+2026-11-24 45 → 2026-12-23 46（+1）
 
 
 ---

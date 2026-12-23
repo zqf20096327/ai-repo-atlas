@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArchieIndian/openclaw-superpowers 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-23 75 → 2026-12-22 75（+0）
+2026-11-24 75 → 2026-12-23 75（+0）
 
 
 ---

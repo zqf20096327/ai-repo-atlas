@@ -1,6 +1,6 @@
 # JdeRobot/PerceptionMetrics
 
-⭐ 118 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/JdeRobot/PerceptionMetrics) · [官网](https://jderobot.github.io/PerceptionMetrics/) · 组织维护
+⭐ 119 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/JdeRobot/PerceptionMetrics) · [官网](https://jderobot.github.io/PerceptionMetrics/) · 组织维护
 
 **面向感知模型的统一评测工具箱：跨模态跨框架评测检测与分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JdeRobot/PerceptionMetrics 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-11-23 117 → 2026-12-22 118（+1）
+2026-11-24 117 → 2026-12-23 119（+2）
 
 
 ---

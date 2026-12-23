@@ -1,6 +1,6 @@
 # ahrefs/ocannl
 
-⭐ 120 · OCaml · BSD-2-Clause · 推送 2026-12-21 · [GitHub](https://github.com/ahrefs/ocannl) · [官网](https://ahrefs.github.io/ocannl/docs/) · 组织维护
+⭐ 120 · OCaml · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/ahrefs/ocannl) · [官网](https://ahrefs.github.io/ocannl/docs/) · 组织维护
 
 **OCaml 从零编译的深度学习框架：自动微分+形状推断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ahrefs/ocannl 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-18", "2026-12-23"]
     y-axis "stars" 116 --> 121
     line [117, 118, 119, 120, 120]
 ```
 
-2026-11-23 117 → 2026-12-22 120（+3）
+2026-11-24 117 → 2026-12-23 120（+3）
 
 
 ---

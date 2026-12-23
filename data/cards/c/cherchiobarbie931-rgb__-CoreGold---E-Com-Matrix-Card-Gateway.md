@@ -1,6 +1,6 @@
 # cherchiobarbie931-rgb/-CoreGold---E-Com-Matrix-Card-Gateway
 
-⭐ 122 · 推送 2026-10-29 · [GitHub](https://github.com/cherchiobarbie931-rgb/-CoreGold---E-Com-Matrix-Card-Gateway) · [官网](CoreGold - VCC Infrastructure for Dropshipping, Proxy IPs & Social Matrix) · 组织维护 · 中文 README
+⭐ 109 · 推送 2026-10-29 · [GitHub](https://github.com/cherchiobarbie931-rgb/-CoreGold---E-Com-Matrix-Card-Gateway) · [官网](CoreGold - VCC Infrastructure for Dropshipping, Proxy IPs & Social Matrix) · 组织维护 · 中文 README
 
 **面向跨境卖家的虚拟信用卡管理与预算控制服务**
 
@@ -45,12 +45,12 @@ CoreGold 是一个商业虚拟信用卡（VCC）服务，面向跨境电商 Drop
 ```mermaid
 xychart-beta
     title "cherchiobarbie931-rgb/-CoreGold---E-Com-Matrix-Card-Gateway 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 102 --> 133
-    line [104, 120, 121, 122, 128, 131, 129, 127, 123, 122, 122]
+    line [104, 120, 121, 122, 128, 131, 129, 127, 123, 122, 109]
 ```
 
-2026-11-23 104 → 2026-12-22 122（+18）
+2026-11-24 104 → 2026-12-23 109（+5）
 
 
 ---

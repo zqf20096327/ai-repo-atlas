@@ -1,6 +1,6 @@
 # LvvUP/academic-writing-assistant
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 个人维护 · 中文 README
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 个人维护 · 中文 README
 
 **给科研作者的学术写作 Skill：润色翻译但不改数据结论**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LvvUP/academic-writing-assistant 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-23"]
     y-axis "stars" 21 --> 31
     line [22, 24, 25, 26, 28, 29, 30, 30]
 ```
 
-2026-11-23 22 → 2026-12-22 30（+8）
+2026-11-24 22 → 2026-12-23 30（+8）
 
 
 ---

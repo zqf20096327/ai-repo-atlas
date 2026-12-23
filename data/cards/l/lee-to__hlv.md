@@ -1,6 +1,6 @@
 # lee-to/hlv
 
-⭐ 82 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lee-to/hlv) · [官网](https://hlv.cutcode.dev) · 个人维护
+⭐ 83 · Rust · MIT · 推送 2026-10-07 · [GitHub](https://github.com/lee-to/hlv) · [官网](https://hlv.cutcode.dev) · 个人维护
 
 **校验 LLM 生成代码是否符合规格的 Rust 命令行工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lee-to/hlv 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82, 82]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 78 --> 84
+    line [79, 80, 81, 82, 83]
 ```
 
-2026-11-23 79 → 2026-12-22 82（+3）
+2026-11-24 79 → 2026-12-23 83（+4）
 
 
 ---

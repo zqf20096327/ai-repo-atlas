@@ -1,6 +1,6 @@
 # ngocsangyem/MeowKit
 
-⭐ 18 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
 
 **为 AI 编码 agent 安装技能/代理/规则/钩子工具包**
 
@@ -46,12 +46,12 @@ MeowKit 是面向 AI 编码 agent 的技能、代理、规则与钩子套件：�
 ```mermaid
 xychart-beta
     title "ngocsangyem/MeowKit 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-23"]
     y-axis "stars" 15 --> 19
     line [17, 16, 17, 18, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

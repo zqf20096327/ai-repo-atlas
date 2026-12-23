@@ -1,6 +1,6 @@
 # CloudLLM-ai/mentisdb
 
-⭐ 93 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
+⭐ 94 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
 
 **给 AI agent 提供持久记忆与版本化技能注册库的引擎**
 
@@ -45,12 +45,12 @@ MentisDB 以守护进程形式为 AI 编码代理提供两类存储：append-onl
 ```mermaid
 xychart-beta
     title "CloudLLM-ai/mentisdb 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 91 --> 94
-    line [92, 93, 93]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 91 --> 95
+    line [92, 93, 94]
 ```
 
-2026-11-23 92 → 2026-12-22 93（+1）
+2026-11-24 92 → 2026-12-23 94（+2）
 
 
 ---

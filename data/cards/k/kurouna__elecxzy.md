@@ -1,6 +1,6 @@
 # kurouna/elecxzy
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kurouna/elecxzy) · 个人维护
 
 **Windows 上 Emacs 键位绑定、可被 AI 通过 MCP 驱动的文本编辑器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kurouna/elecxzy 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-23"]
     y-axis "stars" 21 --> 25
     line [24, 23, 22, 23, 23]
 ```
 
-2026-11-23 24 → 2026-12-22 23（-1）
+2026-11-24 24 → 2026-12-23 23（-1）
 
 
 ---

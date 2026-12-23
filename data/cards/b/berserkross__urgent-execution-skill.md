@@ -1,6 +1,6 @@
 # berserkross/urgent-execution-skill
 
-⭐ 3 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/berserkross/urgent-execution-skill) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/berserkross/urgent-execution-skill) · 个人维护
 
 **为 AI agent 提供会话级执行提速开关的提示词技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "berserkross/urgent-execution-skill 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-22 3（+0）
+2026-12-20 3 → 2026-12-23 3（+0）
 
 
 ---

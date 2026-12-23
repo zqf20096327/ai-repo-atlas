@@ -1,6 +1,6 @@
 # DearVa/LiveMarkdown.Avalonia
 
-⭐ 191 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
+⭐ 192 · C# · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/DearVa/LiveMarkdown.Avalonia) · 个人维护 · 中文 README
 
 **给 Avalonia 应用提供的实时 Markdown 流式渲染控件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DearVa/LiveMarkdown.Avalonia 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 185 --> 192
-    line [186, 187, 188, 189, 190, 191, 191]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 185 --> 193
+    line [186, 187, 188, 189, 190, 191, 192]
 ```
 
-2026-11-23 186 → 2026-12-22 191（+5）
+2026-11-24 186 → 2026-12-23 192（+6）
 
 
 ---

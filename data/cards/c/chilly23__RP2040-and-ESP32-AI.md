@@ -1,6 +1,6 @@
 # chilly23/RP2040-and-ESP32-AI
 
-⭐ 55 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/chilly23/RP2040-and-ESP32-AI) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/chilly23/RP2040-and-ESP32-AI) · 个人维护
 
 **ESP32-S3 上本地运行 28.9M 参数 TinyLM 的双板嵌入式演示**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chilly23/RP2040-and-ESP32-AI 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 53 --> 56
+    line [55, 54]
 ```
 
-2026-11-23 55 → 2026-12-22 55（+0）
+2026-11-24 55 → 2026-12-23 54（-1）
 
 
 ---

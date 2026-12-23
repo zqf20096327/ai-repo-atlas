@@ -1,6 +1,6 @@
 # athlan20/slg
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/athlan20/slg) · [官网](https://slg.yuntianyou.cc) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/athlan20/slg) · [官网](https://slg.yuntianyou.cc) · 个人维护 · 中文 README
 
 **可让 AI Agent 代玩的网页三国策略游戏**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "athlan20/slg 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-18", "2026-12-22"]
+    title "athlan20/slg 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48]
+    line [43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-23 43 → 2026-12-22 48（+5）
+2026-11-24 43 → 2026-12-23 48（+5）
 
 
 ---

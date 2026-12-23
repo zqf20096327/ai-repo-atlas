@@ -1,6 +1,6 @@
 # Tarun450/Qwen4-35B-A3B-Fable-In-Opencode
 
-⭐ 9 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Tarun450/Qwen4-35B-A3B-Fable-In-Opencode) · 个人维护
 
 **在 Kaggle 免费 T4 上用 llama.cpp 跑 Qwen4-35B 并接入 OpenCode 的部署指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tarun450/Qwen4-35B-A3B-Fable-In-Opencode 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 5 --> 10
-    line [6, 8, 9, 9]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 9, 10]
 ```
 
-2026-12-16 6 → 2026-12-22 9（+3）
+2026-12-16 6 → 2026-12-23 10（+4）
 
 
 ---

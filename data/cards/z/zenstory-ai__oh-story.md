@@ -1,10 +1,10 @@
 # zenstory-ai/oh-story
 
-⭐ 9,641 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
+⭐ 9,680 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zenstory-ai/oh-story) · [官网](https://zenstory.ai/zh/oh-story) · 组织维护 · 中文 README
 
-**网文写作 Agent 技能包：扫榜拆文写作去AI味全流程**
+**装进编程 Agent 的网文写作 skill 包，覆盖扫榜到成稿**
 
-以 14 个 skill 的形式装入编程 Agent（Claude Code、Codex CLI、Antigravity 等 7 款）的网文写作流程包，复用宿主工具的模型产出正文。覆盖扫榜选材、拆解爆款、大纲细纲、长/短篇连载写作、去AI味、封面生成全流程；用文件系统做记忆，追踪数据统一存于 _tracking-state.json，含「作者真相/读者已知」双时间线与伏笔清单；写前有细纲缺失与状态异常拦截，写后自动扫断章、大纲词漏入与 AI 腔。依赖零依赖 Node.js 18+，封面出图走 GPT-Image-2.6（Codex 内置额度/API）。
+以 14 个 skill 形式装入 Claude Code、Codex CLI 等 7 款编程 Agent 的网文写作流程包，复用宿主工具的模型。流程覆盖扫榜选材、拆解爆款、大纲细纲、长短篇正文写作、去 AI 味改稿与封面生成；用文件系统保存设定、大纲与追踪状态（伏笔清单、角色状态、作者真相/读者已知双时间线），跨会话续写不丢上下文。内置 62 份题材包，本地脚本做句式与一致性检查。零依赖 Node.js 18+，Python 3 仅拆文关系图为可选。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 14 个 skill 覆盖扫榜→拆文→大纲→正文→去AI味→封面全流程
-- 文件系统当记忆：状态卡、伏笔清单、双时间线自动维护
-- 62 份五段题材包（38 长篇 + 24 短篇）按阶段分节读取
-- 本地脚本扫描 AI 句式并按语境改稿，硬伤阻断/文风提示分级
+- 14 个 skill 覆盖扫榜、拆文、大纲细纲、长短篇连载、去 AI 味与封面生成
+- 文件系统当记忆：追踪状态存 _tracking-state.json，压缩上下文后可接着写
+- 62 份五段题材包（38 长篇 + 24 短篇），适配起点/番茄/晋江/七猫/刺猬猫等平台
+- 适配 7 款编程 Agent，核心检查基于零依赖 Node.js 18+
 
 ## 适用场景
 
-- 开新书前扫榜单摸题材与开篇切入点
-- 导入已有连载书稿，接着写且防前后矛盾漏伏笔
-- 把 AI 味重的段落改成具体对话与现场反应
-- 拆解爆款小说抽成可复用的结构与技法报告
+- 开新书前扫榜摸题材风口、拆解爆款结构与写法
+- 长篇连载中保持伏笔、角色状态与前后一致
+- 把已有旧稿导入后接着续写
+- 改掉正文里总结腔等 AI 味重的段落
 
 ## 场景标签
 
-`AI 写作` `提示工程` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  网文写作 skill 包：扫榜、拆文、写作、去AI味、封面图一套流程，装进你正在用的编程 Agent。
-> L25: Oh Story 覆盖长篇与短篇网文全流程：**扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图**。它以 14 个 skill 的形式装进你正在用的编程 Agent，直接复用该工具的模型。
-> L29: - **零依赖 Node.js 18+ 运行时，适配 7 款编程 Agent** — Claude Code · Codex CLI · Google Antigravity · OpenCode · ZCode · OpenCl
+> L24: Oh Story 覆盖长篇与短篇网文全流程：**扫榜选材 → 拆解爆款 → 搭大纲写正文 → 去AI味 → 生成封面图**。它以 14 个 skill 的形式装进你正在用的编程 Agent，直接复用该工具的模型。
+> L28: - **零依赖 Node.js 18+ 运行时，适配 7 款编程 Agent** — Claude Code · Codex CLI · Google Antigravity · OpenCode · ZCode · OpenCl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "zenstory-ai/oh-story 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9640 --> 9642
-    line [9641, 9641]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9638 --> 9683
+    line [9641, 9680]
 ```
 
-2026-12-21 9,641 → 2026-12-22 9,641（+0）
+2026-12-21 9,641 → 2026-12-23 9,680（+39）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `24759f4a9f53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e40150418527` · [字段定义](../../DATASET.md)*

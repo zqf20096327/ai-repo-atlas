@@ -1,6 +1,6 @@
 # jian935/wb-token-attributor
 
-⭐ 36 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jian935/wb-token-attributor) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/jian935/wb-token-attributor) · 个人维护 · 中文 README
 
 **面向 agent 会话的 token 成本三层归因脚本集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jian935/wb-token-attributor 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-23"]
     y-axis "stars" 23 --> 37
-    line [24, 32, 35, 36, 36]
+    line [24, 32, 35, 36, 33]
 ```
 
-2026-12-14 24 → 2026-12-22 36（+12）
+2026-12-14 24 → 2026-12-23 33（+9）
 
 
 ---

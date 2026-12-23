@@ -1,6 +1,6 @@
 # ViniCortez/VibeTextureDesigner
 
-⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
 
 **面向 3D 美术与 AI agent 的 PBR 纹理生成 CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ViniCortez/VibeTextureDesigner 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 13 --> 22
-    line [14, 21]
+    title "ViniCortez/VibeTextureDesigner 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 13 --> 23
+    line [14, 21, 22]
 ```
 
-2026-12-21 14 → 2026-12-22 21（+7）
+2026-12-21 14 → 2026-12-23 22（+8）
 
 
 ---

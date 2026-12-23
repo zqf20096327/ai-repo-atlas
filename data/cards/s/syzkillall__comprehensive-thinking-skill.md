@@ -1,6 +1,6 @@
 # syzkillall/comprehensive-thinking-skill
 
-⭐ 49 · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/syzkillall/comprehensive-thinking-skill) · 个人维护 · 中文 README
+⭐ 51 · Apache-2.0 · 推送 2026-06-06 · [GitHub](https://github.com/syzkillall/comprehensive-thinking-skill) · 个人维护 · 中文 README
 
 **为 AI agent 设计的推理思维模式 skill，提升复杂判断质量**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "syzkillall/comprehensive-thinking-skill 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
-    y-axis "stars" 47 --> 50
-    line [49, 48, 49]
+    title "syzkillall/comprehensive-thinking-skill 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 47 --> 52
+    line [49, 48, 49, 51]
 ```
 
-2026-11-23 49 → 2026-12-22 49（+0）
+2026-11-24 49 → 2026-12-23 51（+2）
 
 
 ---

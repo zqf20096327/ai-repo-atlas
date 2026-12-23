@@ -45,12 +45,12 @@ HYY（industrialtablet）的硬件产品目录页：涵盖六大产品线——�
 ```mermaid
 xychart-beta
     title "industrialtablet/AI-Screen 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-23 23 → 2026-12-22 23（+0）
+2026-11-24 23 → 2026-12-23 23（+0）
 
 
 ---

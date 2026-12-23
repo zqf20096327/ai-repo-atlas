@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DivitMittal/Driver-Drowsiness-Detection 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-20", "2026-12-22"]
+    title "DivitMittal/Driver-Drowsiness-Detection 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19]
+    line [16, 17, 18, 19, 19]
 ```
 
-2026-11-23 16 → 2026-12-22 19（+3）
+2026-11-24 16 → 2026-12-23 19（+3）
 
 
 ---

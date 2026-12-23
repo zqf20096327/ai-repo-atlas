@@ -1,6 +1,6 @@
 # axoncraft/axon
 
-⭐ 104 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axoncraft/axon) · 组织维护 · 中文 README
+⭐ 102 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axoncraft/axon) · 组织维护 · 中文 README
 
 **跨桌面/移动/终端的个人 AI 助理，统一会话与任务执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "axoncraft/axon 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 5 --> 113
-    line [14, 71, 104, 104]
+    line [14, 71, 104, 102]
 ```
 
-2026-12-17 14 → 2026-12-22 104（+90）
+2026-12-17 14 → 2026-12-23 102（+88）
 
 
 ---

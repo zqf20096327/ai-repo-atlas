@@ -1,6 +1,6 @@
 # InternLM/Sage-SciPerception
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
 
 **面向科研人员：把晶体/光谱/生信序列等 9 类模态接入语言模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/Sage-SciPerception 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-23"]
     y-axis "stars" 13 --> 33
     line [14, 30, 31, 32, 32]
 ```
 
-2026-11-23 14 → 2026-12-22 32（+18）
+2026-11-24 14 → 2026-12-23 32（+18）
 
 
 ---

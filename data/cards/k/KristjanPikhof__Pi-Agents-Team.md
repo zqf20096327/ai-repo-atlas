@@ -1,6 +1,6 @@
 # KristjanPikhof/Pi-Agents-Team
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KristjanPikhof/Pi-Agents-Team) · [官网](https://npmjs.com/package/pi-agents-team) · 个人维护
 
 **Pi 编辑器的多 agent 扩展：主会话编排后台 RPC 工作进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KristjanPikhof/Pi-Agents-Team 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

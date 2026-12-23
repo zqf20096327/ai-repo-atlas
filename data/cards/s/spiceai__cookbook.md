@@ -1,6 +1,6 @@
 # spiceai/cookbook
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
 
 **Spice.ai OSS 的示例食谱集：数据与 AI 应用上手教程**
 
@@ -47,12 +47,12 @@ Spice.ai OSS 项目的官方示例集合，按指南、核心场景、模型接�
 ```mermaid
 xychart-beta
     title "spiceai/cookbook 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-23 28 → 2026-12-22 28（+0）
+2026-11-24 28 → 2026-12-23 28（+0）
 
 
 ---

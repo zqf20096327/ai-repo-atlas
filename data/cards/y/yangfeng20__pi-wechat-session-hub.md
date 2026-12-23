@@ -1,6 +1,6 @@
 # yangfeng20/pi-wechat-session-hub
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/yangfeng20/pi-wechat-session-hub) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/yangfeng20/pi-wechat-session-hub) · 个人维护 · 中文 README
 
 **给 Pi 用户用微信远程管理本机多个 Pi 会话**
 
@@ -46,12 +46,12 @@ Pi 扩展，在独立后台 daemon 中运行微信 Gateway，使用户在微信�
 ```mermaid
 xychart-beta
     title "yangfeng20/pi-wechat-session-hub 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-23"]
     y-axis "stars" 21 --> 27
-    line [22, 23, 26, 25, 25]
+    line [22, 23, 26, 25, 26]
 ```
 
-2026-11-23 22 → 2026-12-22 25（+3）
+2026-11-24 22 → 2026-12-23 26（+4）
 
 
 ---

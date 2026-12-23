@@ -1,6 +1,6 @@
 # webworn/openfoam-mcp-server
 
-⭐ 133 · C++ · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/webworn/openfoam-mcp-server) · 个人维护
+⭐ 134 · C++ · NOASSERTION · 推送 2026-01-18 · [GitHub](https://github.com/webworn/openfoam-mcp-server) · 个人维护
 
 **面向 CFD 教学的 OpenFOAM MCP 服务器，提供苏格拉底式提问与错误诊断**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "webworn/openfoam-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 130 --> 134
-    line [131, 132, 133, 133]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 130 --> 135
+    line [131, 132, 133, 134]
 ```
 
-2026-11-23 131 → 2026-12-22 133（+2）
+2026-11-24 131 → 2026-12-23 134（+3）
 
 
 ---

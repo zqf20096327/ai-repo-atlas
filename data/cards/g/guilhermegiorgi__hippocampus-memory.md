@@ -1,6 +1,6 @@
 # guilhermegiorgi/hippocampus-memory
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/guilhermegiorgi/hippocampus-memory) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/guilhermegiorgi/hippocampus-memory) · 个人维护
 
 **给 AI 代理提供共享 Markdown 记忆的 MCP/REST 服务**
 
@@ -46,12 +46,12 @@ Hippocampus 以服务器形式为多个 AI 代理提供共享记忆：笔记为�
 ```mermaid
 xychart-beta
     title "guilhermegiorgi/hippocampus-memory 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-19", "2026-12-23"]
     y-axis "stars" 5 --> 9
     line [6, 7, 8, 8]
 ```
 
-2026-12-10 6 → 2026-12-22 8（+2）
+2026-12-10 6 → 2026-12-23 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # bunkerlab-net/mempalace
 
-⭐ 69 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bunkerlab-net/mempalace) · 组织维护
+⭐ 70 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bunkerlab-net/mempalace) · 组织维护
 
 **Rust 实现的本地优先 AI 助手记忆库（MCP 记忆服务器）**
 
@@ -46,12 +46,12 @@ MemPalace 的 Rust 重实现：以单个约 13MB 静态二进制提供本地记�
 ```mermaid
 xychart-beta
     title "bunkerlab-net/mempalace 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 64 --> 70
-    line [65, 67, 68, 69, 69]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 64 --> 71
+    line [65, 67, 68, 69, 70]
 ```
 
-2026-11-23 65 → 2026-12-22 69（+4）
+2026-11-24 65 → 2026-12-23 70（+5）
 
 
 ---

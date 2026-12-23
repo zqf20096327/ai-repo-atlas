@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oyedelemartins480-lab/doc-qa-mini 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-22 4（+0）
+2026-12-18 4 → 2026-12-23 4（+0）
 
 
 ---

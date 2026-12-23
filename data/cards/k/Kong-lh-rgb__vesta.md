@@ -1,6 +1,6 @@
 # Kong-lh-rgb/vesta
 
-⭐ 71 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Kong-lh-rgb/vesta) · 个人维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/Kong-lh-rgb/vesta) · 个人维护 · 中文 README
 
 **面向长期工作的本地 AI Agent Harness：记忆、恢复与技能学习**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Kong-lh-rgb/vesta 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 70, 71, 71]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 70, 71, 72]
 ```
 
-2026-11-23 70 → 2026-12-22 71（+1）
+2026-11-24 70 → 2026-12-23 72（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sumedhachugh/Lithography-Hotspot-Detection
 
-⭐ 50 · Jupyter Notebook · 推送 2025-12-26 · [GitHub](https://github.com/sumedhachugh/Lithography-Hotspot-Detection) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **深度学习检测光刻热点的研究代码：ViT/CNN/ANN 对比**
 

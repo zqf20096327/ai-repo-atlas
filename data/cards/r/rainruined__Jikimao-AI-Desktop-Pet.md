@@ -1,6 +1,6 @@
 # rainruined/Jikimao-AI-Desktop-Pet
 
-⭐ 4 · Python · 推送 2026-12-18 · [GitHub](https://github.com/rainruined/Jikimao-AI-Desktop-Pet) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-22 · [GitHub](https://github.com/rainruined/Jikimao-AI-Desktop-Pet) · 个人维护 · 中文 README
 
 **Windows AI 桌宠：角色扮演、长期记忆、语音聊天与陪看番**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rainruined/Jikimao-AI-Desktop-Pet 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-22 4（+1）
+2026-12-17 3 → 2026-12-23 4（+1）
 
 
 ---

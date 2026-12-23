@@ -1,6 +1,6 @@
 # onebrain-ai/onebrain
 
-⭐ 31 · Shell · Apache-2.0 · 推送 2026-08-28 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
 
 **给 AI 编码助手的持久记忆与技能扩展层**
 
@@ -46,12 +46,12 @@ OneBrain 是开源的 AI OS 层（MIT/Apache-2.0），扩展 Claude Code、Gemin
 ```mermaid
 xychart-beta
     title "onebrain-ai/onebrain 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-23 31 → 2026-12-22 31（+0）
+2026-11-24 31 → 2026-12-23 31（+0）
 
 
 ---

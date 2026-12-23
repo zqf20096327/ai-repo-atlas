@@ -1,6 +1,6 @@
 # KatherLab/STAMP
 
-⭐ 134 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/KatherLab/STAMP) · 组织维护
+⭐ 135 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/KatherLab/STAMP) · 组织维护
 
 **病理全切片图像到生物标志物预测的弱监督深度学习流程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KatherLab/STAMP 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 133 --> 135
-    line [134, 134]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 133 --> 136
+    line [134, 135]
 ```
 
-2026-11-23 134 → 2026-12-22 134（+0）
+2026-11-24 134 → 2026-12-23 135（+1）
 
 
 ---

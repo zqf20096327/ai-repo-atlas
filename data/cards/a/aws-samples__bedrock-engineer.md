@@ -1,6 +1,6 @@
 # aws-samples/bedrock-engineer
 
-⭐ 487 · TypeScript · MIT-0 · 推送 2026-11-16 · [GitHub](https://github.com/aws-samples/bedrock-engineer) · [官网](https://speakerdeck.com/gawa/introducing-bedrock-engineer-en) · 组织维护
+⭐ 488 · TypeScript · MIT-0 · 推送 2026-11-16 · [GitHub](https://github.com/aws-samples/bedrock-engineer) · [官网](https://speakerdeck.com/gawa/introducing-bedrock-engineer-en) · 组织维护
 
 **基于 Amazon Bedrock 的自主软件开发 Agent 桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aws-samples/bedrock-engineer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 486 --> 488
-    line [487, 487]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 486 --> 489
+    line [487, 488]
 ```
 
-2026-11-23 487 → 2026-12-22 487（+0）
+2026-11-24 487 → 2026-12-23 488（+1）
 
 
 ---

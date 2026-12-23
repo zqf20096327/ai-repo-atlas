@@ -1,6 +1,6 @@
 # nixvarghese01/k8s-ai-agent-platform
 
-⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/nixvarghese01/k8s-ai-agent-platform) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nixvarghese01/k8s-ai-agent-platform) · 个人维护
 
 **单笔记本自托管的 AI Agent 与 RAG 平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nixvarghese01/k8s-ai-agent-platform 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-10-18", "2026-12-17", "2026-12-23"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-10-18 9 → 2026-12-22 10（+1）
+2026-10-18 9 → 2026-12-23 10（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MaximilianLindholz/weight-space-programming-medical
 
-⭐ 9 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MaximilianLindholz/weight-space-programming-medical) · [官网](https://arxiv.org/abs/2611.12066) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **论文复现仓库：LLM 直接写出医学影像分类器权重，免训练**
 
@@ -11,7 +11,7 @@ arXiv:2611.12066 的代码、LLM 调用与结果集合：让 Claude Opus 与 GPT
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

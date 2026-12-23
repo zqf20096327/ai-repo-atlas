@@ -1,6 +1,6 @@
 # node9-ai/node9-proxy
 
-⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
+⭐ 231 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/node9-ai/node9-proxy) · [官网](https://node9.ai/) · 组织维护
 
 **为 AI agent 设置访问控制的网关与扫描工具**
 
@@ -46,12 +46,12 @@ node9 提供 CLI 与 GitHub Action 两种形态：CLI 通过 agent 的 hook 机�
 ```mermaid
 xychart-beta
     title "node9-ai/node9-proxy 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 224 --> 232
     line [225, 226, 227, 228, 229, 230, 231, 231]
 ```
 
-2026-11-23 225 → 2026-12-22 231（+6）
+2026-11-24 225 → 2026-12-23 231（+6）
 
 
 ---

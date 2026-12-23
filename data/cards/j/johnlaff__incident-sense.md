@@ -1,6 +1,6 @@
 # johnlaff/incident-sense
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/johnlaff/incident-sense) · [官网](https://incident-sense.joaoaraxaiba.workers.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/johnlaff/incident-sense) · [官网](https://incident-sense.joaoaraxaiba.workers.dev) · 个人维护
 
 **IT 运维 AI 副驾演示：变更打分、带引用的 RAG 工单建议与重复故障聚类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "johnlaff/incident-sense 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-14 11 → 2026-12-22 11（+0）
+2026-12-14 11 → 2026-12-23 11（+0）
 
 
 ---

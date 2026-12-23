@@ -1,6 +1,6 @@
 # pusucip25/USB-AI-Agent
 
-⭐ 14 · Python · 推送 2026-11-21 · [GitHub](https://github.com/pusucip25/USB-AI-Agent) · 个人维护
+⭐ 15 · Python · 推送 2026-11-21 · [GitHub](https://github.com/pusucip25/USB-AI-Agent) · 个人维护
 
 **从 USB/SSD 启动的免安装离线自主 AI agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pusucip25/USB-AI-Agent 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-23 13 → 2026-12-22 14（+1）
+2026-11-24 13 → 2026-12-23 15（+2）
 
 
 ---

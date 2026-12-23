@@ -1,6 +1,6 @@
 # chetstriker/PenPeeper
 
-⭐ 20 · Dart · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/chetstriker/PenPeeper) · [官网](https://penpeeper.com/) · 个人维护
+⭐ 21 · Dart · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/chetstriker/PenPeeper) · [官网](https://penpeeper.com/) · 个人维护
 
 **面向安全从业者的渗透测试项目管理系统，集成 AI 漏洞分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chetstriker/PenPeeper 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 21（+2）
 
 
 ---

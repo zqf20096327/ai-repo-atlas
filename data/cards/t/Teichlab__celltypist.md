@@ -1,6 +1,6 @@
 # Teichlab/celltypist
 
-⭐ 518 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Teichlab/celltypist) · [官网](https://www.celltypist.org/) · 组织维护
+⭐ 517 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Teichlab/celltypist) · [官网](https://www.celltypist.org/) · 组织维护
 
 **scRNA-seq 数据的细胞类型自动注释工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Teichlab/celltypist 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 517 --> 520
-    line [518, 519, 518, 519, 518, 518]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 516 --> 520
+    line [518, 519, 518, 519, 518, 517]
 ```
 
-2026-11-23 518 → 2026-12-22 518（+0）
+2026-11-24 518 → 2026-12-23 517（-1）
 
 
 ---

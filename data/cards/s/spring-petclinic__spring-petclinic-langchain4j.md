@@ -1,6 +1,6 @@
 # spring-petclinic/spring-petclinic-langchain4j
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
+⭐ 27 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
 
 **Java 开发者的 LangChain4j 聊天机器人示例应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "spring-petclinic/spring-petclinic-langchain4j 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-23 26 → 2026-12-22 27（+1）
+2026-11-24 26 → 2026-12-23 27（+1）
 
 
 ---

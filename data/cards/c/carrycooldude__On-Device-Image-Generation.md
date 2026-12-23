@@ -1,6 +1,6 @@
 # carrycooldude/On-Device-Image-Generation
 
-⭐ 4 · Kotlin · 推送 2026-11-06 · [GitHub](https://github.com/carrycooldude/On-Device-Image-Generation) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在骁龙 NPU 上本地运行扩散模型生成图像的 Android 应用**
 

@@ -1,6 +1,6 @@
 # vmiguellima/paperpuff
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vmiguellima/paperpuff) · [官网](https://paperpuff.me) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vmiguellima/paperpuff) · [官网](https://paperpuff.me) · 个人维护
 
 **为求职者本地定制、预览与导出针对不同职位的简历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vmiguellima/paperpuff 星数(近 8 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 6, 7, 8, 9, 10, 10]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-12-07 3 → 2026-12-22 10（+7）
+2026-12-07 3 → 2026-12-23 11（+8）
 
 
 ---

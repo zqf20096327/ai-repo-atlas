@@ -1,6 +1,6 @@
 # XCode-NLP/KodaSkills
 
-⭐ 29 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru) · 组织维护
 
 **Koda AI 助手的 Agent 技能集合仓库（俄语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XCode-NLP/KodaSkills 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-23"]
     y-axis "stars" 25 --> 30
     line [26, 27, 28, 29, 29]
 ```
 
-2026-11-23 26 → 2026-12-22 29（+3）
+2026-11-24 26 → 2026-12-23 29（+3）
 
 
 ---

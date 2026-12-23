@@ -1,6 +1,6 @@
 # ageerle/ruoyi-web
 
-⭐ 427 · Vue · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-web) · [官网](https://web.ruoyiai.chat) · 个人维护 · 中文 README
+⭐ 426 · Vue · MIT · 推送 2026-11-19 · [GitHub](https://github.com/ageerle/ruoyi-web) · [官网](https://web.ruoyiai.chat) · 个人维护 · 中文 README
 
 **RuoYi-AI 的用户前端：AI 对话、Agent 交互与知识库问答界面**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ageerle/ruoyi-web 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 426 --> 429
-    line [427, 428, 427, 427]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 425 --> 429
+    line [427, 428, 427, 426]
 ```
 
-2026-11-23 427 → 2026-12-22 427（+0）
+2026-11-24 427 → 2026-12-23 426（-1）
 
 
 ---

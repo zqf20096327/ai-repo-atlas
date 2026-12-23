@@ -1,6 +1,6 @@
 # MoonshotAI/pykaos
 
-⭐ 20 · 推送 2025-12-26 · [GitHub](https://github.com/MoonshotAI/pykaos) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 agent 的轻量操作系统抽象层（已迁移）**
 

@@ -46,12 +46,12 @@ ICLR 2026 论文 Anchored Supervised Fine-Tuning 的官方代码：在 DFT 基�
 ```mermaid
 xychart-beta
     title "zhuchichi56/ASFT 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-12-18 51 → 2026-12-22 51（+0）
+2026-12-18 51 → 2026-12-23 51（+0）
 
 
 ---

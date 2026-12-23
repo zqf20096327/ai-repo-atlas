@@ -1,6 +1,6 @@
 # Wayn-Git/Amethyst
 
-⭐ 60 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Wayn-Git/Amethyst) · [官网](https://vault-silk-nine.vercel.app) · 个人维护
+⭐ 60 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Wayn-Git/Amethyst) · [官网](https://vault-silk-nine.vercel.app) · 个人维护
 
 **本地优先的个人 AI 助手系统：一个 agent 管理文件、任务与日历**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Wayn-Git/Amethyst 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-23"]
     y-axis "stars" 59 --> 64
     line [62, 63, 62, 61, 60, 60]
 ```
 
-2026-11-23 62 → 2026-12-22 60（-2）
+2026-11-24 62 → 2026-12-23 60（-2）
 
 
 ---

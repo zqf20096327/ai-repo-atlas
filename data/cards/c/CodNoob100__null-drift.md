@@ -1,6 +1,6 @@
 # CodNoob100/null-drift
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/CodNoob100/null-drift) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/CodNoob100/null-drift) · 个人维护
 
 **自托管的 AI agent 记忆状态服务：超维表示存储与召回**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CodNoob100/null-drift 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-23 23 → 2026-12-22 23（+0）
+2026-11-24 23 → 2026-12-23 23（+0）
 
 
 ---

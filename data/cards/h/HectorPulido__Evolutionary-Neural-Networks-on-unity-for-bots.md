@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HectorPulido/Evolutionary-Neural-Networks-on-unity-for-bots 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 85 --> 88
     line [87, 86, 86]
 ```
 
-2026-11-23 87 → 2026-12-22 86（-1）
+2026-11-24 87 → 2026-12-23 86（-1）
 
 
 ---

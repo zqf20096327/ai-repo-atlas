@@ -1,10 +1,10 @@
 # rocketride-org/rocketride-server
 
-⭐ 19,822 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
+⭐ 19,811 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rocketride-org/rocketride-server) · [官网](https://rocketride.ai) · 组织维护
 
-**给企业与开发者的开源 AI agent 编排运行时与流水线框架**
+**构建、测试、部署生产级 AI Agent 的开源编排运行时平台**
 
-RocketRide 是一个开源 AI meta-harness，覆盖构建、暂存、测试、发布与维护的完整 AI 开发生命周期。核心机制是以 `.pipe` JSON 文件定义流水线，将 agent、模型、向量/图/SQL 数据库、OCR、NER 等节点连接成可运行流程，运行在 C++ 引擎进程之上，可通过 IDE 扩展、MCP 编码代理、CLI 或 Python/TypeScript SDK 驱动。MIT 许可，可自托管（Docker/独立进程）或部署到官方云；agent 暂不支持引擎停止后恢复或人工暂停。
+RocketRide 以 MIT 许可开源的 AI 元编排框架（meta-harness），覆盖构建、暂存、测试、发布与维护的开发全流程。核心机制：以 JSON 格式的 .pipe 文件定义 Agent 流水线，节点可连线组成单/多 Agent 工作流；引擎为独立进程，可本地、Docker 或 RocketRide Cloud 运行，通过内置 MCP 服务器接受 Claude Code、Cursor 等编码 Agent 操作，并提供 Python/TypeScript SDK、CLI 与 IDE 扩展。节点库包含模型提供方、向量数据库、OCR、NER、PII 匿名化等，可用 Python 扩展。README 说明部分 Agent 能力尚不支持引擎停止后恢复或人工暂停。
 
 ## 筛选速览
 
@@ -27,40 +27,39 @@ RocketRide 是一个开源 AI meta-harness，覆盖构建、暂存、测试、�
 
 ## 能力要点
 
-- `.pipe` JSON 流水线文件，可版本控制、可移植到本地/自托管/云
-- 内置 MCP server，可由 Claude Code、Cursor 等编码代理以自然语言构建与运行流水线
-- 节点库含 LLM 提供商、向量数据库、OCR、NER、PII 匿名化等，可用 Python 扩展
-- 多 agent 工作流内置 CrewAI、LangChain、LlamaIndex、Deep Agents 支持
+- 以可移植的 .pipe JSON 文件定义 Agent 与多 Agent 工作流，可版本控制与共享
+- 内置 MCP 服务器，编码 Agent（Claude Code/Cursor）经自然语言构建与部署流水线
+- C++ 引擎独立进程运行，支持本地、Docker 自托管或 RocketRide Cloud
+- 节点库覆盖 LLM 提供方、向量数据库、OCR、NER、PII 匿名化、分块策略，支持 Python 扩展
 
 ## 适用场景
 
-- 用可视画布和 .pipe 文件构建并部署多 agent 工作流
-- 在编码代理里通过 MCP 让 AI 助手搭建和调试流水线
-- 搭建对文档做 RAG 问答或 PII 匿名化的流水线
-- 将流水线以 SDK 调用形式嵌入 Python/TypeScript 应用
+- 用 .pipe 模板快速搭建带记忆与工具的 Agent 并从 Python/TS 代码调用
+- 在 IDE 可视化画布上编排多 Agent 工作流并追踪 token 用量与延迟
+- 本地模型跑文档处理流水线，对 PDF/图片做 PII 匿名化
+- 搭建对文档进行语义检索问答的 RAG 流水线（配 Qdrant）
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14:  RocketRide gives you one place to build, run, debug and deploy AI agents, alone or as multi-agent systems, from th
 > L16:  Under the hood, RocketRide is an open source meta-harness spanning the full AI Development Lifecycle (AIDLC): buil
-> L66: |**Multi-Agent Workflows**|Built-in CrewAI, LangChain, LlamaIndex and Deep Agents support. Chain agents and manage 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "rocketride-org/rocketride-server 星数(近 25 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 19805 --> 20009
-    line [19991, 19992, 19984, 19976, 19971, 19965, 19955, 19948, 19942, 19934, 19921, 19915, 19904, 19898, 19892, 19886, 19880, 19873, 19865, 19862, 19845, 19843, 19835, 19830, 19822]
+    title "rocketride-org/rocketride-server 星数(近 26 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 19793 --> 20010
+    line [19991, 19992, 19984, 19976, 19971, 19965, 19955, 19948, 19942, 19934, 19921, 19915, 19904, 19898, 19892, 19886, 19880, 19873, 19865, 19862, 19845, 19843, 19835, 19830, 19822, 19811]
 ```
 
-2026-11-23 19,991 → 2026-12-22 19,822（-169）
+2026-11-24 19,991 → 2026-12-23 19,811（-180）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5b5e28df262a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `56439fba2fc3` · [字段定义](../../DATASET.md)*

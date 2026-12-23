@@ -1,6 +1,6 @@
 # fy-agent/fyagent
 
-⭐ 209 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/fy-agent/fyagent) · [官网](https://github.com/fy-agent/fyagent/releases/latest) · 组织维护 · 中文 README
+⭐ 209 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/fy-agent/fyagent) · [官网](https://github.com/fy-agent/fyagent/releases/latest) · 组织维护 · 中文 README
 
 **集中管理本机 AI 工具配置的桌面控制中心**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fy-agent/fyagent 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-13", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-13", "2026-12-16", "2026-12-23"]
     y-axis "stars" 208 --> 220
     line [218, 219, 218, 209, 209]
 ```
 
-2026-11-23 218 → 2026-12-22 209（-9）
+2026-11-24 218 → 2026-12-23 209（-9）
 
 
 ---

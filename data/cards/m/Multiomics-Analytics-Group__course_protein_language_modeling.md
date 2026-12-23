@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Multiomics-Analytics-Group/course_protein_language_modeling 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-23 52 → 2026-12-22 53（+1）
+2026-11-24 52 → 2026-12-23 53（+1）
 
 
 ---

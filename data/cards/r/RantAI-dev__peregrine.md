@@ -1,6 +1,6 @@
 # RantAI-dev/peregrine
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RantAI-dev/peregrine) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向开发者/终端用户的 CPU 端语言模型推理引擎（Rust/GGUF）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

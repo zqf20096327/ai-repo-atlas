@@ -1,6 +1,6 @@
 # Starlight0798/CandyWatch
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
 
 **自托管 LLM 降智监控：定时同题对比各中转线路质量**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Starlight0798/CandyWatch 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-22 3（+0）
+2026-12-20 3 → 2026-12-23 4（+1）
 
 
 ---

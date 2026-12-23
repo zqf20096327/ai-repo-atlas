@@ -1,6 +1,6 @@
 # maxsitt/insect-detect
 
-⭐ 74 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/maxsitt/insect-detect) · [官网](https://maxsitt.github.io/insect-detect-docs/) · 个人维护
+⭐ 75 · Python · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/maxsitt/insect-detect) · [官网](https://maxsitt.github.io/insect-detect-docs/) · 个人维护
 
 **太阳能 DIY 相机陷阱软件：设备端实时检测跟踪昆虫并拍摄**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maxsitt/insect-detect 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74, 74]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 74, 75]
 ```
 
-2026-11-23 72 → 2026-12-22 74（+2）
+2026-11-24 72 → 2026-12-23 75（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # NatLee/simply-blur-detector
 
-⭐ 10 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/NatLee/simply-blur-detector) · [官网](https://natlee.github.io/simply-blur-detector/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NatLee/simply-blur-detector) · [官网](https://natlee.github.io/simply-blur-detector/) · 个人维护
 
 **给需要区分清晰/模糊图片的开发者的轻量 CNN 模糊检测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NatLee/simply-blur-detector 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

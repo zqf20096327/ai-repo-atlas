@@ -1,6 +1,6 @@
 # leonardocardoso/poirot
 
-⭐ 218 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/leonardocardoso/poirot) · [官网](https://poirot.fyi) · 个人维护
+⭐ 217 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/leonardocardoso/poirot) · [官网](https://poirot.fyi) · 个人维护
 
 **Claude Code 的原生 macOS 伴侣应用：浏览会话、查看 diff、重跑命令**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "leonardocardoso/poirot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 216 --> 219
+    line [218, 217]
 ```
 
-2026-12-21 218 → 2026-12-22 218（+0）
+2026-12-21 218 → 2026-12-23 217（-1）
 
 
 ---

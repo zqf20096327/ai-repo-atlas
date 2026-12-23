@@ -1,6 +1,6 @@
 # i-anasop/aeris
 
-⭐ 6 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/i-anasop/aeris) · [官网](https://getaeris.vercel.app) · 个人维护
+⭐ 6 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/i-anasop/aeris) · [官网](https://getaeris.vercel.app) · 个人维护
 
 **基于 ESP32 Wi-Fi CSI 的无接触活动识别研究原型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "i-anasop/aeris 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-12-18 4 → 2026-12-22 6（+2）
+2026-12-18 4 → 2026-12-23 6（+2）
 
 
 ---

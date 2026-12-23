@@ -1,6 +1,6 @@
 # Omni-Scientist/OmniScientist
 
-⭐ 176 · TypeScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Omni-Scientist/OmniScientist) · [官网](https://omni-scientist.github.io/) · 组织维护 · 中文 README
+⭐ 177 · TypeScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Omni-Scientist/OmniScientist) · [官网](https://omni-scientist.github.io/) · 组织维护 · 中文 README
 
 **本地运行的全模态 AI 科学家：自动完成科研并产出论文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Omni-Scientist/OmniScientist 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
-    y-axis "stars" 174 --> 177
-    line [175, 176, 176]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    y-axis "stars" 174 --> 178
+    line [175, 176, 177]
 ```
 
-2026-11-23 175 → 2026-12-22 176（+1）
+2026-11-24 175 → 2026-12-23 177（+2）
 
 
 ---

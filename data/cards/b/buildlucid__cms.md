@@ -1,6 +1,6 @@
 # buildlucid/cms
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/buildlucid/cms) · 组织维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/buildlucid/cms) · 组织维护
 
 **面向团队开发者的 TypeScript 无头 CMS，管理结构化内容**
 
@@ -45,12 +45,12 @@ TypeScript 优先的无头 CMS，以代码定义集合与字段进行内容建�
 ```mermaid
 xychart-beta
     title "buildlucid/cms 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-16 24 → 2026-12-22 24（+0）
+2026-12-16 24 → 2026-12-23 24（+0）
 
 
 ---

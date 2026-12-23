@@ -1,6 +1,6 @@
 # NoorQureshi/security-skills
 
-⭐ 39 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/NoorQureshi/security-skills) · [官网](https://noorqureshi.github.io/security-skills/) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/NoorQureshi/security-skills) · [官网](https://noorqureshi.github.io/security-skills/) · 个人维护 · 中文 README
 
 **面向 AI agent 的 206 条安全技能库（渗透/赏金/CTF/逆向/防御）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NoorQureshi/security-skills 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 28 --> 40
-    line [29, 30, 31, 32, 33, 34, 37, 38, 39, 39]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 28 --> 41
+    line [29, 30, 31, 32, 33, 34, 37, 38, 39, 40]
 ```
 
-2026-11-23 29 → 2026-12-22 39（+10）
+2026-11-24 29 → 2026-12-23 40（+11）
 
 
 ---

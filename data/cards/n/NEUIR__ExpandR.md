@@ -46,12 +46,12 @@ EMNLP 2025 Oral 论文 ExpandR 的官方代码库：用 LLM（Llama-3-8B-Instruc
 ```mermaid
 xychart-beta
     title "NEUIR/ExpandR 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-12-20 39 → 2026-12-22 39（+0）
+2026-12-20 39 → 2026-12-23 39（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bytedance/Invariant-kernel
 
-⭐ 42 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/bytedance/Invariant-kernel) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bytedance/Invariant-kernel) · 组织维护
 
 **面向 LLM 强化学习的位一致 GPU 算子库：消除 rollout 与训练数值不一致**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bytedance/Invariant-kernel 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 27 --> 43
-    line [28, 36, 41, 42, 42]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 27 --> 45
+    line [28, 36, 41, 42, 44]
 ```
 
-2026-12-18 28 → 2026-12-22 42（+14）
+2026-12-18 28 → 2026-12-23 44（+16）
 
 
 ---

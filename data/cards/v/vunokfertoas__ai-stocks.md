@@ -1,6 +1,6 @@
 # vunokfertoas/ai-stocks
 
-⭐ 392 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/vunokfertoas/ai-stocks) · [官网](https://vunokfertoas.github.io/ai-stocks/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给投资者的开源股票排名 CLI：为 AI 股票打增长/动量/估值分**
 
@@ -11,7 +11,7 @@ Python CLI 工具，基于内置快照 CSV 对 NVIDIA、AMD、Broadcom、Microso
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

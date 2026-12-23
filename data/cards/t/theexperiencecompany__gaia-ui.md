@@ -1,6 +1,6 @@
 # theexperiencecompany/gaia-ui
 
-⭐ 228 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/theexperiencecompany/gaia-ui) · [官网](https://ui.heygaia.io) · 组织维护
+⭐ 229 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/theexperiencecompany/gaia-ui) · [官网](https://ui.heygaia.io) · 组织维护
 
 **面向 AI 助手/聊天界面的 React UI 组件注册表**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "theexperiencecompany/gaia-ui 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 224 --> 229
-    line [226, 225, 226, 227, 228, 227, 228, 228]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 224 --> 230
+    line [226, 225, 226, 227, 228, 227, 228, 229]
 ```
 
-2026-11-23 226 → 2026-12-22 228（+2）
+2026-11-24 226 → 2026-12-23 229（+3）
 
 
 ---

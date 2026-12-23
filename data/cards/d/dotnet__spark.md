@@ -1,6 +1,6 @@
 # dotnet/spark
 
-⭐ 2,094 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dotnet/spark) · [官网](https://dot.net/spark) · 组织维护
+⭐ 2,095 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dotnet/spark) · [官网](https://dot.net/spark) · 组织维护
 
 **让 .NET 开发者用 C#/F# 使用 Apache Spark 的绑定库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dotnet/spark 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-10", "2026-12-23"]
     y-axis "stars" 2093 --> 2097
-    line [2096, 2095, 2094, 2094]
+    line [2096, 2095, 2094, 2095]
 ```
 
-2026-11-23 2,096 → 2026-12-22 2,094（-2）
+2026-11-24 2,096 → 2026-12-23 2,095（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # arminkhayyer/pg_maxsim
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/arminkhayyer/pg_maxsim) · [官网](https://pgxn.org/dist/pg_maxsim/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/arminkhayyer/pg_maxsim) · [官网](https://pgxn.org/dist/pg_maxsim/) · 个人维护
 
 **PostgreSQL 的多向量 MaxSim 扩展：为 pgvector 补充 late-interaction 检索评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arminkhayyer/pg_maxsim 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-22 3（+0）
+2026-12-10 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Invarisum/Novium-Universal-Package-Manager
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Invarisum/Novium-Universal-Package-Manager) · [官网](https://x.com/Invarisum) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把全新 Windows/Linux 电脑配置为可编码、本地 AI 开发环境的包管理器**
 
@@ -11,7 +11,7 @@ NUPM 是一个跨 Windows 与 Linux 的通用包管理器：`nupm setup` 探测 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

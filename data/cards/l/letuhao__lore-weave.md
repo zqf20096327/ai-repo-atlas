@@ -1,6 +1,6 @@
 # letuhao/lore-weave
 
-⭐ 49 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/letuhao/lore-weave) · [官网](https://github.com/letuhao/lore-weave/blob/main/README.md) · 个人维护
+⭐ 50 · Python · AGPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/letuhao/lore-weave) · [官网](https://github.com/letuhao/lore-weave/blob/main/README.md) · 个人维护
 
 **面向小说作者与世界构建者的自托管 AI 共创写作平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "letuhao/lore-weave 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 39 --> 50
-    line [40, 41, 42, 43, 47, 48, 49, 49]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 39 --> 51
+    line [40, 41, 42, 43, 47, 48, 49, 50]
 ```
 
-2026-11-23 40 → 2026-12-22 49（+9）
+2026-11-24 40 → 2026-12-23 50（+10）
 
 
 ---

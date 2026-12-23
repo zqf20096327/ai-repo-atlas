@@ -1,6 +1,6 @@
 # weitse-hsu/MDArena
 
-⭐ 16 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weitse-hsu/MDArena) · [官网](https://github.com/weitse-hsu/MDArena) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/weitse-hsu/MDArena) · [官网](https://github.com/weitse-hsu/MDArena) · 组织维护
 
 **评估 AI agent 在分子动力学工作流上表现的基准（50 任务）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weitse-hsu/MDArena 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 17（+1）
 
 
 ---

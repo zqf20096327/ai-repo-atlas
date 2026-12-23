@@ -46,12 +46,12 @@ TauricResearch/TradingAgents 的轻量 fork，保留 CLI 架构并新增 A 股�
 ```mermaid
 xychart-beta
     title "cy-Yin/TradingAgents-CN-lite 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 26（+1）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

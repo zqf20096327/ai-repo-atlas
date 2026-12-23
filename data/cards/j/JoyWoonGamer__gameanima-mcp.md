@@ -1,6 +1,6 @@
 # JoyWoonGamer/gameanima-mcp
 
-⭐ 4 · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/JoyWoonGamer/gameanima-mcp) · [官网](https://gameanima.com/public/docs.html) · 组织维护 · 中文 README
+⭐ 4 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/JoyWoonGamer/gameanima-mcp) · [官网](https://gameanima.com/public/docs.html) · 组织维护 · 中文 README
 
 **给游戏设计师与 AI agent 提供带出处的游戏设计决策知识 MCP 接入材料**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoyWoonGamer/gameanima-mcp 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-12 4 → 2026-12-22 4（+0）
+2026-12-12 4 → 2026-12-23 4（+0）
 
 
 ---

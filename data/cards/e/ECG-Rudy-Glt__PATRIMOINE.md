@@ -1,6 +1,6 @@
 # ECG-Rudy-Glt/PATRIMOINE
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/ECG-Rudy-Glt/PATRIMOINE) · [官网](https://patrimoine-open.gault-rudy.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **家庭自托管财富追踪器，带 AI 邮件理财建议**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

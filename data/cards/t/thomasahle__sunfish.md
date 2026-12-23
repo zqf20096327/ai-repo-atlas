@@ -1,6 +1,6 @@
 # thomasahle/sunfish
 
-⭐ 3,325 · Python · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/thomasahle/sunfish) · [官网](https://www.chessprogramming.org/Sunfish) · 个人维护
+⭐ 3,326 · Python · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/thomasahle/sunfish) · [官网](https://www.chessprogramming.org/Sunfish) · 个人维护
 
 **用约 126 行 Python 实现的极简国际象棋引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thomasahle/sunfish 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 3315 --> 3326
-    line [3316, 3317, 3319, 3321, 3320, 3321, 3324, 3323, 3324, 3325]
+    title "thomasahle/sunfish 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3315 --> 3327
+    line [3316, 3317, 3319, 3321, 3320, 3321, 3324, 3323, 3324, 3325, 3326]
 ```
 
-2026-11-23 3,316 → 2026-12-22 3,325（+9）
+2026-11-24 3,316 → 2026-12-23 3,326（+10）
 
 
 ---

@@ -1,10 +1,10 @@
 # openai/openai-cookbook
 
-⭐ 78,619 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
+⭐ 78,641 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-cookbook) · [官网](https://cookbook.openai.com) · 组织维护
 
 **面向 OpenAI API 用户的示例代码与任务指南合集**
 
-OpenAI 官方 Cookbook 仓库，提供使用 OpenAI API 完成常见任务的示例代码与指南，以 notebook 形式组织，配套站点 cookbook.openai.com 提供导航。运行示例需要 OpenAI 账号与 API key，通过 OPENAI_API_KEY 环境变量或 .env 文件配置。示例大多以 Python 编写，概念可迁移到其他语言。仓库采用 MIT 许可证，并收录来自社区的相关工具、指南与课程资源链接。
+提供使用 OpenAI API 完成常见任务的示例代码与指南，配套站点 cookbook.openai.com 提供导航。运行示例需要 OpenAI 账号及 API key，通过 OPENAI_API_KEY 环境变量或仓库根目录的 .env 文件配置。示例大多以 Python 编写，概念可迁移到其他语言。另设归档区收录历史示例，注明其使用的模型、API 或依赖可能已过时；项目采用 MIT 许可证。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@ OpenAI 官方 Cookbook 仓库，提供使用 OpenAI API 完成常见任务的示
 
 ## 能力要点
 
-- 提供 OpenAI API 常见任务的示例代码与指南
-- 配套 cookbook.openai.com 站点导航
-- API key 通过环境变量或 .env 文件配置
-- 示例以 Python 为主，概念适用于任意语言
+- 覆盖 OpenAI API 常见任务的示例代码与指南
+- 支持环境变量或 .env 文件配置 API key
+- 多数示例为 Python，概念可应用于其他语言
+- 维护归档区，可按标题在注册表中检索历史示例
 
 ## 适用场景
 
-- 查找用 OpenAI API 完成某类任务的参考示例
-- 按官方指南学习 API 的使用方式
-- 复制 notebook 代码到自己的项目改造使用
+- 查找用 OpenAI API 实现某类任务的示例代码
+- 通过官方教程学习 API 使用方法
+- 查阅历史示例了解旧版 API 的用法
 
 ## 场景标签
 
@@ -43,21 +43,21 @@ OpenAI 官方 Cookbook 仓库，提供使用 OpenAI API 完成常见任务的示
 
 ## 证据(README 行号)
 
+> L4: > ✨ Navigate at cookbook.openai.com
 > L6: Example code and guides for accomplishing common tasks with the OpenAI API. To run these examples, you'll need an Op
-> L10: For other useful tools, guides and courses, check out these related resources from around the web.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openai/openai-cookbook 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 77246 --> 78743
-    line [77370, 77435, 77497, 77530, 77543, 77549, 77562, 77580, 77601, 77627, 77644, 77670, 77696, 77722, 77764, 77782, 77796, 77846, 77901, 78311, 78356, 78413, 78448, 78497, 78553, 78619]
+    title "openai/openai-cookbook 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 77243 --> 78768
+    line [77370, 77435, 77497, 77530, 77543, 77549, 77562, 77580, 77601, 77627, 77644, 77670, 77696, 77722, 77764, 77782, 77796, 77846, 77901, 78311, 78356, 78413, 78448, 78497, 78553, 78619, 78641]
 ```
 
-2026-11-23 77,370 → 2026-12-22 78,619（+1,249）
+2026-11-24 77,370 → 2026-12-23 78,641（+1,271）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `55ac3ebe9e86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0212cbcf17d0` · [字段定义](../../DATASET.md)*

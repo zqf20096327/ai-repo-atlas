@@ -1,10 +1,10 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,765 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护 · 中文 README
+⭐ 1,774 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
 
-**浏览器 3D 预演（previs）工具：先摆块运镜再交 AI 视频模型生成**
+**给影视预演作者的浏览器 3D 分镜工具，导出参考供 AI 视频模型使用**
 
-在浏览器中完成影视预演流程的 3D Studio：通过 agent 或手动搭建场景（Stage）、用一句话生成并校验角色动作（Move）、在时间线上铺设镜头与切点（Shoot），随后导出 AI 视频参考、深度视频或 mp4（Export）。agent 可通过面板、MCP server 或终端三种方式驱动场景编辑。运行需 Node.js 22.19+ 与 Chromium 浏览器，无需 GPU、Python 或模型下载；macOS/Windows 提供安装包。CozyClay Desktop 为独立产品，不在此仓库开发。
+浏览器中运行的开源 3D 预演（previs）工作室：按 Stage/Move/Shoot/Export 流程搭建场景、给方块角色编排动作、铺设相机轨道与剪辑时间线，再导出 AI 视频参考视频、深度视频与 mp4。AI 部分以 Agent 面板、MCP 服务器与终端三种方式驱动场景编辑，需 Node.js 22.19+ 与 Chromium 浏览器，无需 GPU 或模型下载；仓库不含 CozyClay Desktop Mac 应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 导出 AI 视频参考 zip：参考视频 + 每镜头 prompt + 场景数据
-- 三种 agent 驱动方式：面板、MCP server（npx -y cozyclay mcp）、终端 JSON 协议
-- 动作生成含脚部着地与手持物校验
-- 导出含深度视频、故事板与 OTIO 切点列表
+- 浏览器内 3D 分镜：场景搭建、角色动作、相机轨道与剪辑时间线
+- 导出 AI 视频参考（参考视频+prompt）、深度视频与 mp4
+- Agent 面板 / MCP 服务器（npx -y cozyclay mcp）/ 终端三种方式驱动场景
+- macOS 与 Windows 安装包可下载
 
 ## 适用场景
 
-- 拍片前先在 3D 里定机位、走位和切点，再交给视频模型
-- 用自然语言让 agent 搭建场景并生成角色动作
-- 为视频模型生成深度图或参考视频控制镜头一致性
+- 在生成 AI 视频前先用 3D 分镜确定走位、镜头与剪辑
+- 通过对话让 agent 搭建场景并编排角色动作
+- 为视频模型提供相机与剪辑一致的参考片段
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 
 > L16:  Free, open source previs. Tell the agent the scene, set the camera and cuts,
 > L24: > **This repository is the open source 3D Studio** (block, pose, camera and cuts in the browser).
-> L78: **4. Export.** Hand the shot to the video model. **File › Export** gives three files. Hold Alt
+> L68:  Build the place and the cast. Tell the agent what is there, or put the blocks down yourself: buildings, props, lig
+> L104: The same scene can be driven from three places, live in the viewport. Bring ChatGPT, Anthropic,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HaD0Yun/CozyClay 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "HaD0Yun/CozyClay 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 1706 --> 2138
-    line [2089, 2102, 2037, 2070, 2074, 1904, 1855, 1868, 1887, 1906, 1912, 1916, 1920, 1930, 1940, 1949, 1811, 1821, 1834, 1873, 1893, 1742, 1758, 1770, 1779, 1765]
+    line [2089, 2102, 2037, 2070, 2074, 1904, 1855, 1868, 1887, 1906, 1912, 1916, 1920, 1930, 1940, 1949, 1811, 1821, 1834, 1873, 1893, 1742, 1758, 1770, 1779, 1765, 1774]
 ```
 
-2026-11-23 2,089 → 2026-12-22 1,765（-324）
+2026-11-24 2,089 → 2026-12-23 1,774（-315）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `92208d7cd401` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e61b791a1673` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # yPin9/Learning-with-Claude
 
-⭐ 48 · Python · 推送 2026-12-15 · [GitHub](https://github.com/yPin9/Learning-with-Claude) · [官网](https://ypin9.github.io/Learning-with-Claude/) · 个人维护 · 中文 README
+⭐ 49 · Python · 推送 2026-12-15 · [GitHub](https://github.com/yPin9/Learning-with-Claude) · [官网](https://ypin9.github.io/Learning-with-Claude/) · 个人维护 · 中文 README
 
 **以 Claude 協作的 88 門繁中技術教材庫**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yPin9/Learning-with-Claude 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 43 --> 49
-    line [44, 45, 46, 47, 48]
+    title "yPin9/Learning-with-Claude 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 43 --> 50
+    line [44, 45, 46, 47, 48, 49]
 ```
 
-2026-12-17 44 → 2026-12-22 48（+4）
+2026-12-17 44 → 2026-12-23 49（+5）
 
 
 ---

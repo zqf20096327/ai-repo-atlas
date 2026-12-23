@@ -1,6 +1,6 @@
 # avs-abhishek123/Computer-Vision-Projects
 
-⭐ 240 · Jupyter Notebook · 推送 2026-05-02 · [GitHub](https://github.com/avs-abhishek123/Computer-Vision-Projects) · 个人维护
+⭐ 241 · Jupyter Notebook · 推送 2026-05-02 · [GitHub](https://github.com/avs-abhishek123/Computer-Vision-Projects) · 个人维护
 
 **计算机视觉项目合集仓库（初学者到进阶）**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "avs-abhishek123/Computer-Vision-Projects 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 235 --> 241
-    line [236, 237, 239, 240, 240]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 235 --> 242
+    line [236, 237, 239, 240, 241]
 ```
 
-2026-11-23 236 → 2026-12-22 240（+4）
+2026-11-24 236 → 2026-12-23 241（+5）
 
 
 ---

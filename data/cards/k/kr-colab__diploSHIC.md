@@ -45,12 +45,12 @@ Kern and Schrider (2018) 论文的 diploS/HIC 实现：用深度卷积神经网�
 ```mermaid
 xychart-beta
     title "kr-colab/diploSHIC 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 59 --> 61
     line [60, 60]
 ```
 
-2026-11-23 60 → 2026-12-22 60（+0）
+2026-11-24 60 → 2026-12-23 60（+0）
 
 
 ---

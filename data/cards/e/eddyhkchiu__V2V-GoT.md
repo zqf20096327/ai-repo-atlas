@@ -1,6 +1,6 @@
 # eddyhkchiu/V2V-GoT
 
-⭐ 33 · Python · 推送 2026-04-01 · [GitHub](https://github.com/eddyhkchiu/V2V-GoT) · [官网](https://arxiv.org/abs/2509.18053) · 组织维护
+⭐ 34 · Python · 推送 2026-04-01 · [GitHub](https://github.com/eddyhkchiu/V2V-GoT) · [官网](https://arxiv.org/abs/2509.18053) · 组织维护
 
 **车联网协同自动驾驶的 MLLM 图思维推理框架（ICRA2026 论文代码）**
 
@@ -45,12 +45,12 @@ NVIDIA 与 CMU 研究者的论文官方代码：提出首个面向 MLLM 协同�
 ```mermaid
 xychart-beta
     title "eddyhkchiu/V2V-GoT 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 29 --> 35
+    line [30, 31, 32, 33, 34]
 ```
 
-2026-11-23 30 → 2026-12-22 33（+3）
+2026-11-24 30 → 2026-12-23 34（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # deepsense-ai/ragbits
 
-⭐ 1,680 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/deepsense-ai/ragbits) · [官网](https://ragbits.deepsense.ai) · 组织维护
+⭐ 1,681 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/deepsense-ai/ragbits) · [官网](https://ragbits.deepsense.ai) · 组织维护
 
 **面向开发者的 GenAI 应用构建模块库（LLM/RAG/Agent/评测）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "deepsense-ai/ragbits 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 1677 --> 1681
-    line [1678, 1680, 1679, 1680, 1679, 1680, 1680]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 1677 --> 1682
+    line [1678, 1680, 1679, 1680, 1679, 1680, 1681]
 ```
 
-2026-11-23 1,678 → 2026-12-22 1,680（+2）
+2026-11-24 1,678 → 2026-12-23 1,681（+3）
 
 
 ---

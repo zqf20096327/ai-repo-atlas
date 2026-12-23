@@ -1,6 +1,6 @@
 # Hmbown/aleph
 
-⭐ 219 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/Hmbown/aleph) · [官网](https://aleph-web.pages.dev/) · 个人维护
+⭐ 220 · Python · MIT · 推送 2026-04-11 · [GitHub](https://github.com/Hmbown/aleph) · [官网](https://aleph-web.pages.dev/) · 个人维护
 
 **把 agent 变成递归语言模型的 MCP 服务器与技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hmbown/aleph 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 218 --> 221
-    line [220, 219, 219]
+    line [220, 219, 220]
 ```
 
-2026-11-23 220 → 2026-12-22 219（-1）
+2026-11-24 220 → 2026-12-23 220（+0）
 
 
 ---

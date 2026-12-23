@@ -1,6 +1,6 @@
 # WildPino/SiliconLLM
 
-⭐ 18 · C · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
+⭐ 18 · C · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/WildPino/SiliconLLM) · 个人维护
 
 **面向消费级 CPU 的原生 LLM 架构研究项目与 C 推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WildPino/SiliconLLM 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-21", "2026-12-23"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-12-04 17 → 2026-12-22 18（+1）
+2026-12-04 17 → 2026-12-23 18（+1）
 
 
 ---

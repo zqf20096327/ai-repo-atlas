@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefanoamorelli/estonia-ai-kit 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    title "stefanoamorelli/estonia-ai-kit 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-22", "2026-12-23"]
     y-axis "stars" 81 --> 84
-    line [82, 83, 82]
+    line [82, 83, 82, 82]
 ```
 
-2026-11-23 82 → 2026-12-22 82（+0）
+2026-11-24 82 → 2026-12-23 82（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # docling-project/docling-java
 
-⭐ 144 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/docling-project/docling-java) · [官网](https://docling-project.github.io/docling-java/) · 组织维护
+⭐ 145 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/docling-project/docling-java) · [官网](https://docling-project.github.io/docling-java/) · 组织维护
 
 **Java 开发者使用的 Docling 文档解析 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "docling-project/docling-java 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-16", "2026-12-23"]
     y-axis "stars" 143 --> 146
-    line [144, 145, 144, 144]
+    line [144, 145, 144, 145]
 ```
 
-2026-11-23 144 → 2026-12-22 144（+0）
+2026-11-24 144 → 2026-12-23 145（+1）
 
 
 ---

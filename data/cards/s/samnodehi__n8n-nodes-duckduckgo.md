@@ -1,6 +1,6 @@
 # samnodehi/n8n-nodes-duckduckgo
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
 
 **给 n8n 用户的 DuckDuckGo 搜索社区节点：网页/图片/新闻/视频四类搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "samnodehi/n8n-nodes-duckduckgo 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iflytek/dolphin-mcp-pilot
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/iflytek/dolphin-mcp-pilot) · 组织维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/iflytek/dolphin-mcp-pilot) · 组织维护 · 中文 README
 
 **让 AI agent 通过 MCP 操作 DolphinScheduler 工作流的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iflytek/dolphin-mcp-pilot 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 24 --> 31
-    line [25, 26, 25, 26, 27, 28, 29, 30, 30]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 24 --> 32
+    line [25, 26, 25, 26, 27, 28, 29, 30, 31]
 ```
 
-2026-11-23 25 → 2026-12-22 30（+5）
+2026-11-24 25 → 2026-12-23 31（+6）
 
 
 ---

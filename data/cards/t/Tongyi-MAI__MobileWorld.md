@@ -1,6 +1,6 @@
 # Tongyi-MAI/MobileWorld
 
-⭐ 311 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Tongyi-MAI/MobileWorld) · [官网](https://tongyi-mai.github.io/MobileWorld/) · 组织维护 · 中文 README
+⭐ 312 · Python · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/Tongyi-MAI/MobileWorld) · [官网](https://tongyi-mai.github.io/MobileWorld/) · 组织维护 · 中文 README
 
 **评测自主移动 Agent 的基准：201 任务、20 应用、MCP 与人机交互**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tongyi-MAI/MobileWorld 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 306 --> 312
-    line [307, 308, 310, 309, 310, 311]
+    title "Tongyi-MAI/MobileWorld 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 306 --> 313
+    line [307, 308, 310, 309, 310, 311, 312]
 ```
 
-2026-11-23 307 → 2026-12-22 311（+4）
+2026-11-24 307 → 2026-12-23 312（+5）
 
 
 ---

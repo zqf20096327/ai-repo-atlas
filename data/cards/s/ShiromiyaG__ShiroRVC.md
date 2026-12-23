@@ -46,12 +46,12 @@ Applio 的声音转换分支，围绕修正流（rectified-flow）语音模型�
 ```mermaid
 xychart-beta
     title "ShiromiyaG/ShiroRVC 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-22 10（+0）
+2026-12-20 10 → 2026-12-23 10（+0）
 
 
 ---

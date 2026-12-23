@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pop123-ux/HuggingFace-Project-Learning 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    title "pop123-ux/HuggingFace-Project-Learning 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 16 --> 21
-    line [17, 19, 20]
+    line [17, 19, 20, 20]
 ```
 
-2026-11-23 17 → 2026-12-22 20（+3）
+2026-11-24 17 → 2026-12-23 20（+3）
 
 
 ---

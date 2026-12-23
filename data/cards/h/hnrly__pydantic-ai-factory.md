@@ -1,6 +1,6 @@
 # hnrly/pydantic-ai-factory
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hnrly/pydantic-ai-factory) · [官网](https://hnrly.github.io/pydantic-ai-factory/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hnrly/pydantic-ai-factory) · [官网](https://hnrly.github.io/pydantic-ai-factory/) · 个人维护
 
 **基于 Pydantic AI 的 AI 工厂流程编排库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hnrly/pydantic-ai-factory 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-22"]
+    x-axis ["2026-12-03", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-22 3（+0）
+2026-12-03 3 → 2026-12-23 3（+0）
 
 
 ---

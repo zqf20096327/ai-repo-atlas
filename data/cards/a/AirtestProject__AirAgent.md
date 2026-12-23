@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AirtestProject/AirAgent 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    title "AirtestProject/AirAgent 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-19 15 → 2026-12-22 16（+1）
+2026-12-19 15 → 2026-12-23 16（+1）
 
 
 ---

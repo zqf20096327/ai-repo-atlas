@@ -1,6 +1,6 @@
 # PxA-Labs/AgentsScope
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PxA-Labs/AgentsScope) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PxA-Labs/AgentsScope) · 组织维护
 
 **自托管的多智能体流水线可观测性仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PxA-Labs/AgentsScope 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 20（+0）
 
 
 ---

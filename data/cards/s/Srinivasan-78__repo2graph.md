@@ -1,6 +1,6 @@
 # Srinivasan-78/repo2graph
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Srinivasan-78/repo2graph) · [官网](https://srinidevops.com/repo2graph/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Srinivasan-78/repo2graph) · [官网](https://srinidevops.com/repo2graph/) · 个人维护
 
 **为 AI 编码代理构建代码库图谱，回答引用文件行号的代码问题**
 
@@ -47,12 +47,12 @@ repo2graph 用 tree-sitter 解析仓库生成调用/导入/共变图，再以 BM
 ```mermaid
 xychart-beta
     title "Srinivasan-78/repo2graph 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

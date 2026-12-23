@@ -46,12 +46,12 @@ ICLR 2025 论文 Concept Bottleneck Large Language Models 的官方代码库，�
 ```mermaid
 xychart-beta
     title "Trustworthy-ML-Lab/CB-LLMs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-23 37 → 2026-12-22 37（+0）
+2026-11-24 37 → 2026-12-23 37（+0）
 
 
 ---

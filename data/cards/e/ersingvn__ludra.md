@@ -1,6 +1,6 @@
 # ersingvn/ludra
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ersingvn/ludra) · 个人维护
 
 **面向 AI agent 的游戏引擎：游戏即 JSON，可无头自测**
 
@@ -46,12 +46,12 @@ Ludra 是一个以 AI agent 为主要操作者的 2D/3D 游戏引擎：场景以
 ```mermaid
 xychart-beta
     title "ersingvn/ludra 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 20 --> 25
+    line [21, 23, 24]
 ```
 
-2026-11-23 21 → 2026-12-22 23（+2）
+2026-11-24 21 → 2026-12-23 24（+3）
 
 
 ---

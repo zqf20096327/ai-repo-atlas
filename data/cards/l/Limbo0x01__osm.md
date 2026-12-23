@@ -1,6 +1,6 @@
 # Limbo0x01/osm
 
-⭐ 40 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
+⭐ 80 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
 **面向渗透测试与 CTF 的终端 AI 安全代理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Limbo0x01/osm 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 36 --> 84
+    line [40, 80]
 ```
 
-2026-12-21 40 → 2026-12-22 40（+0）
+2026-12-21 40 → 2026-12-23 80（+40）
 
 
 ---

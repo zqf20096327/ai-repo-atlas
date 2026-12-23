@@ -1,6 +1,6 @@
 # lshhhhhhh/ai-school-op
 
-⭐ 96 · Python · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/lshhhhhhh/ai-school-op) · 个人维护 · 中文 README
+⭐ 98 · Python · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/lshhhhhhh/ai-school-op) · 个人维护 · 中文 README
 
 **AI 翻拍动画 OP 的制作过程开源：分镜、提示词与流水线代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lshhhhhhh/ai-school-op 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 90 --> 97
-    line [91, 92, 93, 94, 95, 96, 96]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 90 --> 99
+    line [91, 92, 93, 94, 95, 96, 98]
 ```
 
-2026-11-23 91 → 2026-12-22 96（+5）
+2026-11-24 91 → 2026-12-23 98（+7）
 
 
 ---

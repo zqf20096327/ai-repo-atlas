@@ -45,12 +45,12 @@ Apache SkyWalking 生态下的 MCP 服务器，用 Go 编写，将 SkyWalking OA
 ```mermaid
 xychart-beta
     title "apache/skywalking-mcp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-23 42 → 2026-12-22 43（+1）
+2026-11-24 42 → 2026-12-23 43（+1）
 
 
 ---

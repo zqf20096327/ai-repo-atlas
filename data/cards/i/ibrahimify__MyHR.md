@@ -1,6 +1,6 @@
 # ibrahimify/MyHR
 
-⭐ 10 · Python · 推送 2026-12-19 · [GitHub](https://github.com/ibrahimify/MyHR) · [官网](https://ibrahimify.github.io/MyHR) · 个人维护
+⭐ 14 · Python · 推送 2026-12-22 · [GitHub](https://github.com/ibrahimify/MyHR) · [官网](https://ibrahimify.github.io/MyHR) · 个人维护
 
 **本地运行的人事记录与晋升/薪酬管理桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ibrahimify/MyHR 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 14（+4）
 
 
 ---

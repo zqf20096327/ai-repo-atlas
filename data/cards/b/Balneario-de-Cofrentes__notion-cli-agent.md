@@ -1,6 +1,6 @@
 # Balneario-de-Cofrentes/notion-cli-agent
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Balneario-de-Cofrentes/notion-cli-agent) · [官网](https://www.npmjs.com/package/notion-cli-agent) · 个人维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Balneario-de-Cofrentes/notion-cli-agent) · [官网](https://www.npmjs.com/package/notion-cli-agent) · 个人维护
 
 **面向 AI agent 的 Notion CLI：读写工作区、批量操作与自然语言查询**
 
@@ -47,12 +47,12 @@ Node.js 编写的 Notion 命令行工具，供需要读写 Notion 工作区的 A
 ```mermaid
 xychart-beta
     title "Balneario-de-Cofrentes/notion-cli-agent 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 91 --> 93
-    line [92, 92]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 90 --> 93
+    line [92, 91]
 ```
 
-2026-11-23 92 → 2026-12-22 92（+0）
+2026-11-24 92 → 2026-12-23 91（-1）
 
 
 ---

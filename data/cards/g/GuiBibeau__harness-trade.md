@@ -1,6 +1,6 @@
 # GuiBibeau/harness-trade
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/GuiBibeau/harness-trade) · [官网](https://harness.trade) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/GuiBibeau/harness-trade) · [官网](https://harness.trade) · 个人维护
 
 **开源 Solana 交易终端：单账户交易 Phoenix 永续与 Jupiter 现货**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GuiBibeau/harness-trade 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 19（+2）
 
 
 ---

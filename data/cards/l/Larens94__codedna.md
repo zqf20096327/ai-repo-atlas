@@ -1,6 +1,6 @@
 # Larens94/codedna
 
-⭐ 152 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Larens94/codedna) · [官网](https://larens94.github.io/codedna) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Larens94/codedna) · [官网](https://larens94.github.io/codedna) · 个人维护
 
 **源码内注释协议：让 AI agent 跨会话共享代码库架构上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Larens94/codedna 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 150 --> 153
     line [151, 152, 152]
 ```
 
-2026-11-23 151 → 2026-12-22 152（+1）
+2026-11-24 151 → 2026-12-23 152（+1）
 
 
 ---

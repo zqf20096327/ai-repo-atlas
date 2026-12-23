@@ -1,6 +1,6 @@
 # loopgain-ai/loopgain
 
-⭐ 127 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/loopgain-ai/loopgain) · [官网](https://loopgain.ai) · 组织维护
+⭐ 126 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/loopgain-ai/loopgain) · [官网](https://loopgain.ai) · 组织维护
 
 **AI agent 循环的开源成本控制器：收敛即停、劣化前回滚**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loopgain-ai/loopgain 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 126 --> 128
-    line [127, 127]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 125 --> 128
+    line [127, 126]
 ```
 
-2026-11-23 127 → 2026-12-22 127（+0）
+2026-11-24 127 → 2026-12-23 126（-1）
 
 
 ---

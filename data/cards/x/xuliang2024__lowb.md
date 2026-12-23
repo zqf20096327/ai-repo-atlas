@@ -1,6 +1,6 @@
 # xuliang2024/lowb
 
-⭐ 877 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xuliang2024/lowb) · [官网](https://lowb.cc) · 个人维护 · 中文 README
+⭐ 1,014 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/xuliang2024/lowb) · [官网](https://lowb.cc) · 个人维护 · 中文 README
 
 **为 AI 订阅与 API 采购提供卡网比价与中转站监控行情**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xuliang2024/lowb 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 121 --> 945
-    line [189, 515, 710, 845, 877]
+    title "xuliang2024/lowb 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 107 --> 1096
+    line [189, 515, 710, 845, 877, 1014]
 ```
 
-2026-12-18 189 → 2026-12-22 877（+688）
+2026-12-18 189 → 2026-12-23 1,014（+825）
 
 
 ---

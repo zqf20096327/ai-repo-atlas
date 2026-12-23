@@ -1,6 +1,6 @@
 # DannylydST/sorftime-seller-agent
 
-⭐ 57 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
 
 **跨境电商卖家的 MCP 数据服务器：147 个工具做多平台选品与竞品分析**
 
@@ -47,12 +47,12 @@ Sorftime Seller Agent 是一个 MCP 服务器，提供 147 个工具、覆盖 8 
 ```mermaid
 xychart-beta
     title "DannylydST/sorftime-seller-agent 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 49 --> 58
-    line [50, 51, 52, 53, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 49 --> 59
+    line [50, 51, 52, 53, 54, 55, 56, 57, 58]
 ```
 
-2026-11-23 50 → 2026-12-22 57（+7）
+2026-11-24 50 → 2026-12-23 58（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # NavodPeiris/speechlib
 
-⭐ 269 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
+⭐ 271 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
 
 **统一说话人分离、转录与识别的 Python 语音转写库**
 
@@ -44,13 +44,13 @@ Python 库，将说话人分离、说话人识别与转录统一到一个 pipeli
 
 ```mermaid
 xychart-beta
-    title "NavodPeiris/speechlib 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 266 --> 270
-    line [268, 267, 268, 269]
+    title "NavodPeiris/speechlib 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 266 --> 272
+    line [268, 267, 268, 269, 271]
 ```
 
-2026-11-23 268 → 2026-12-22 269（+1）
+2026-11-24 268 → 2026-12-23 271（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeveloperSarim/FlowForge
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · PHP · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/DeveloperSarim/FlowForge) · [官网](https://developersarim.github.io/FlowForge/) · 个人维护
 
 **PHP 共享主机上的自托管工作流自动化与 AI 语音代理平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DeveloperSarim/FlowForge 星数(近 5 点)"
-    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-11", "2026-11-27"]
-    y-axis "stars" 2 --> 8
-    line [3, 5, 6, 7, 7]
+    x-axis ["2026-10-30", "2026-10-31", "2026-11-01", "2026-11-11", "2026-12-23"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 6, 7, 10]
 ```
 
-2026-10-30 3 → 2026-11-27 7（+4）
+2026-10-30 3 → 2026-12-23 10（+7）
 
 
 ---

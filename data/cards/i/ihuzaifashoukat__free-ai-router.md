@@ -1,6 +1,6 @@
 # ihuzaifashoukat/free-ai-router
 
-⭐ 23 · TypeScript · 推送 2026-03-28 · [GitHub](https://github.com/ihuzaifashoukat/free-ai-router) · 个人维护
+⭐ 24 · TypeScript · 推送 2026-03-28 · [GitHub](https://github.com/ihuzaifashoukat/free-ai-router) · 个人维护
 
 **Node.js 库：在 20+ 免费层 AI 提供商间自动路由与降级**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ihuzaifashoukat/free-ai-router 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-23 22 → 2026-12-22 23（+1）
+2026-11-24 22 → 2026-12-23 24（+2）
 
 
 ---

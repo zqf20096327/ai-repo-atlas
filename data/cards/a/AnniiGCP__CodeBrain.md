@@ -1,6 +1,6 @@
 # AnniiGCP/CodeBrain
 
-⭐ 16 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/AnniiGCP/CodeBrain) · [官网](https://codebrain-dev.vercel.app/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AnniiGCP/CodeBrain) · [官网](https://codebrain-dev.vercel.app/) · 个人维护
 
 **给开发者的代码库理解与文档生成引擎：AST 分析+RAG 问答+CI/CD 诊断**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "AnniiGCP/CodeBrain 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 16（+1）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

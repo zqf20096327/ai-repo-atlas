@@ -1,6 +1,6 @@
 # ANSSI-FR/DECODE
 
-⭐ 13 · Python · BSD-3-Clause · 推送 2026-03-07 · [GitHub](https://github.com/ANSSI-FR/DECODE) · 组织维护
+⭐ 14 · Python · BSD-3-Clause · 推送 2026-03-07 · [GitHub](https://github.com/ANSSI-FR/DECODE) · 组织维护
 
 **基于 DFIR-ORC 数据检测 Windows PE 文件异常的取证工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ANSSI-FR/DECODE 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 14（+2）
 
 
 ---

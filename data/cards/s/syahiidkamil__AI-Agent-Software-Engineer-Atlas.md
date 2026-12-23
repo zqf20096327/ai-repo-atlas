@@ -45,12 +45,12 @@ SWE-ATLAS 以 skills、subagents、slash commands、hooks 与工程约定等纯�
 ```mermaid
 xychart-beta
     title "syahiidkamil/AI-Agent-Software-Engineer-Atlas 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 407 --> 412
     line [408, 409, 410, 411, 411]
 ```
 
-2026-12-14 408 → 2026-12-22 411（+3）
+2026-12-14 408 → 2026-12-23 411（+3）
 
 
 ---

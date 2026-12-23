@@ -1,6 +1,6 @@
 # dinhanhthi/mooc-de
 
-⭐ 10 · Jupyter Notebook · 推送 2026-06-27 · [GitHub](https://github.com/dinhanhthi/mooc-de) · [官网](https://dinhanhthi.com/tag/mooc-de/) · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-06-27 · [GitHub](https://github.com/dinhanhthi/mooc-de) · [官网](https://dinhanhthi.com/tag/mooc-de/) · 个人维护
 
 **学习笔记：DeepLearning.AI 数据工程课程资源整理**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "dinhanhthi/mooc-de 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

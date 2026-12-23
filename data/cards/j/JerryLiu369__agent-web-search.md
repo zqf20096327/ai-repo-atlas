@@ -1,6 +1,6 @@
 # JerryLiu369/agent-web-search
 
-⭐ 19 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/JerryLiu369/agent-web-search) · [官网](https://pypi.org/project/agent-web-search-mcp/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JerryLiu369/agent-web-search) · [官网](https://pypi.org/project/agent-web-search-mcp/) · 个人维护 · 中文 README
 
 **给 AI agent 提供统一 web_search 工具的多后端搜索聚合层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JerryLiu369/agent-web-search 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-23"]
     y-axis "stars" 16 --> 20
     line [18, 17, 18, 19, 19]
 ```
 
-2026-11-23 18 → 2026-12-22 19（+1）
+2026-11-24 18 → 2026-12-23 19（+1）
 
 
 ---

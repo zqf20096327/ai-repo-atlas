@@ -1,6 +1,6 @@
 # casoukmilert/downloader
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 个人维护
 
 **为视频下载规划 URL→格式→文件名并生成 yt-dlp 风格命令的工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "casoukmilert/downloader 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

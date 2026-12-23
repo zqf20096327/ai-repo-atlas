@@ -1,6 +1,6 @@
 # managelm/claude-plugin
 
-⭐ 10 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/managelm/claude-plugin) · [官网](https://www.managelm.com/plugins/claude.html) · 组织维护
+⭐ 10 · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/managelm/claude-plugin) · [官网](https://www.managelm.com/plugins/claude.html) · 组织维护
 
 **让 Claude 通过自然语言管理 Linux/Windows 服务器的插件**
 
@@ -46,12 +46,12 @@ ManageLM 发布的 Claude 插件：通过 MCP、云端控制台与装在服务�
 ```mermaid
 xychart-beta
     title "managelm/claude-plugin 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

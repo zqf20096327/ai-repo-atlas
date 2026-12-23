@@ -1,6 +1,6 @@
 # TurboKach/claude-code-setup
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TurboKach/claude-code-setup) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TurboKach/claude-code-setup) · 个人维护
 
 **Claude Code 多智能体编排配置套件：规划→执行→评审→合并流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TurboKach/claude-code-setup 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-23"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 15, 15]
 ```
 
-2026-11-23 11 → 2026-12-22 15（+4）
+2026-11-24 11 → 2026-12-23 15（+4）
 
 
 ---

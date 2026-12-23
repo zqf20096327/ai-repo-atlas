@@ -1,6 +1,6 @@
 # huizhi-ai/AI-Auto-Testcase
 
-⭐ 5 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/huizhi-ai/AI-Auto-Testcase) · 组织维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/huizhi-ai/AI-Auto-Testcase) · 组织维护 · 中文 README
 
 **让 AI 按个人习惯从需求生成功能测试用例的规则套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huizhi-ai/AI-Auto-Testcase 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-17 3 → 2026-12-22 5（+2）
+2026-12-17 3 → 2026-12-23 5（+2）
 
 
 ---

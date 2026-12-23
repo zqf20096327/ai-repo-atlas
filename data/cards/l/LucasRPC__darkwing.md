@@ -1,6 +1,6 @@
 # LucasRPC/darkwing
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/LucasRPC/darkwing) · [官网](https://lucasrpc.github.io/darkwing/) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/LucasRPC/darkwing) · [官网](https://lucasrpc.github.io/darkwing/) · 个人维护
 
 **本地优先的 AI 编码 agent 运行壳，统一接入本地与云端 LLM**
 
@@ -46,12 +46,12 @@ Darkwing 是一个终端 CLI 形态的 AI 编码 agent 运行壳（harness），
 ```mermaid
 xychart-beta
     title "LucasRPC/darkwing 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 3（+0）
 
 
 ---

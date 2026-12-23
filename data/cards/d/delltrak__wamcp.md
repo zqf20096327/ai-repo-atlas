@@ -1,6 +1,6 @@
 # delltrak/wamcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
 
 **将 WhatsApp 以 MCP 工具/资源/事件形式暴露给 AI agent 的自托管服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "delltrak/wamcp 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-09", "2026-12-23"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-23 31 → 2026-12-22 33（+2）
+2026-11-24 31 → 2026-12-23 33（+2）
 
 
 ---

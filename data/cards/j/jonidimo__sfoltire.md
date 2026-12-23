@@ -1,6 +1,6 @@
 # jonidimo/sfoltire
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
 
 **本地 OpenAI 兼容上下文网关：让编码 agent 长会话在单张消费级 GPU 上运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jonidimo/sfoltire 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-19 4 → 2026-12-22 4（+0）
+2026-12-19 4 → 2026-12-23 4（+0）
 
 
 ---

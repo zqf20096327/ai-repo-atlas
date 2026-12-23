@@ -1,6 +1,6 @@
 # john-rocky/CoreML-Models
 
-⭐ 1,910 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 1,909 · Swift · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **面向 iOS/macOS 开发者的 Core ML 模型库目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "john-rocky/CoreML-Models 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
+    title "john-rocky/CoreML-Models 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 1901 --> 1911
-    line [1903, 1902, 1903, 1904, 1905, 1908, 1909, 1910]
+    line [1903, 1902, 1903, 1904, 1905, 1908, 1909, 1910, 1909]
 ```
 
-2026-11-23 1,903 → 2026-12-22 1,910（+7）
+2026-11-24 1,903 → 2026-12-23 1,909（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # jangviktor-web/huxishu
 
-⭐ 54 · HTML · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/huxishu) · [官网](https://jangviktor-web.github.io/huxishu/) · 个人维护 · 中文 README
+⭐ 55 · HTML · 推送 2026-08-23 · [GitHub](https://github.com/jangviktor-web/huxishu) · [官网](https://jangviktor-web.github.io/huxishu/) · 个人维护 · 中文 README
 
 **将胡希恕六经八纲经方辨证体系注入 AI Agent 的技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jangviktor-web/huxishu 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 50 --> 55
-    line [51, 52, 53, 54]
+    title "jangviktor-web/huxishu 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 50 --> 56
+    line [51, 52, 53, 54, 55]
 ```
 
-2026-11-23 51 → 2026-12-22 54（+3）
+2026-11-24 51 → 2026-12-23 55（+4）
 
 
 ---

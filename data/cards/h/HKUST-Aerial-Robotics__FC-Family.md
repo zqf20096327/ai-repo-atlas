@@ -1,6 +1,6 @@
 # HKUST-Aerial-Robotics/FC-Family
 
-⭐ 14 · 推送 2026-08-29 · [GitHub](https://github.com/HKUST-Aerial-Robotics/FC-Family) · 组织维护
+⭐ 13 · 推送 2026-08-29 · [GitHub](https://github.com/HKUST-Aerial-Robotics/FC-Family) · 组织维护
 
 **无人机主动感知与空中操作系列研究项目合集**
 
@@ -43,12 +43,12 @@ HKUST-Aerial-Robotics 维护的空中机器人研究项目集合，目标是让�
 ```mermaid
 xychart-beta
     title "HKUST-Aerial-Robotics/FC-Family 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 12 --> 15
+    line [14, 13]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 13（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tninja/aider.el
 
-⭐ 687 · Emacs Lisp · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/tninja/aider.el) · 个人维护 · 中文 README
+⭐ 687 · Emacs Lisp · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tninja/aider.el) · 个人维护 · 中文 README
 
 **在 Emacs 中使用 Aider 进行 AI 辅助编程的界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tninja/aider.el 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-23"]
     y-axis "stars" 685 --> 689
     line [688, 687, 686, 687, 687]
 ```
 
-2026-11-23 688 → 2026-12-22 687（-1）
+2026-11-24 688 → 2026-12-23 687（-1）
 
 
 ---

@@ -1,10 +1,10 @@
 # Arize-ai/phoenix
 
-⭐ 12,754 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
+⭐ 12,766 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
 
-**AI agent 的追踪、评测与改进开源平台**
+**给 AI agent 开发者做追踪、评估与改进的开源平台**
 
-Arize Phoenix 是用于追踪、评测和改进 AI agent 的开源平台。核心工作流：记录每次 agent 运行的逐步 trace（模型调用、检索、工具调用），用 LLM/代码/内置 evaluator、人工标注和用户反馈打分；将失败运行存为数据集样例，通过实验对比变更前后分数，通过后发布并持续对新流量评分。基于 OpenTelemetry 构建，与框架、语言、供应商无关；提供 Python 与 TypeScript 子包（otel/client/evals/cli），支持 pip/uvx 本地运行及 Docker/Kubernetes 团队部署，内置 MCP 服务器与应用内 agent PXI。
+Phoenix 是一个开源平台，用于追踪、评估和改进 AI agent：记录每次运行中的模型调用、检索、工具调用与自有代码，提供 LLM/代码/内置/决策型评估器对线上流量持续打分，支持人工标注与用户反馈；将失败 trace 存为数据集示例，通过实验对比改动前后的分数，并支持在 CI 中把评估写成测试。基于 OpenTelemetry 构建，框架与语言无关，提供 Python/TypeScript 子包、MCP server、px CLI 及应用内 agent PXI。可用 pip/uvx 本地运行，也支持 Docker/Kubernetes 部署给团队使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Arize Phoenix 是用于追踪、评测和改进 AI agent 的开源平台。核�
 
 ## 能力要点
 
-- 逐步 trace 记录模型/检索/工具调用，含会话分组与成本累计
-- 项目 evaluator 对实时流量打分，支持 LLM、代码、内置与决策 evaluator
-- 数据集+实验机制对比变更前后分数，评测可写成 pytest/Vitest/Jest 测试进 CI
-- 基于 OpenTelemetry，提供 Python/TypeScript SDK、MCP 服务器与 px CLI
+- 基于 OpenTelemetry 的 agent 追踪：span 树、会话聚合、成本统计
+- 项目评估器对线上 trace/span/session 实时打分，支持 LLM/代码/内置/决策评估器
+- 数据集与实验机制：失败 trace 存为示例，对比改动对各项分数的影响
+- 提供 Python/TypeScript 子包、MCP server、px CLI 与应用内 agent PXI
 
 ## 适用场景
 
-- 排查 agent 生产环境中失败的具体步骤和耗时/token去向
-- 对线上 agent 流量做持续评测并收集人工标注与用户反馈
-- 将生产失败 trace 沉淀为数据集，用实验验证 prompt 或版本变更
-- 在 CI 中运行评测测试，防止 agent 回归
+- 追踪并定位 agent 生产运行中出错的步骤与 token 花费
+- 把线上失败的运行存成数据集，实验验证 prompt 改动后再发布
+- 在 CI 中运行评估测试，防止 agent 改动造成分数回退
+- 为团队自托管部署一个 LLM 可观测与评估平台
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ Arize Phoenix 是用于追踪、评测和改进 AI agent 的开源平台。核�
 ## 证据(README 行号)
 
 > L21:  Phoenix is an open-source platform to trace, evaluate, and improve AI agents.
+> L30: Trace every agent run, and score it with evaluators, human annotation, and user feedback. Save the runs that fail a
 > L139: Phoenix is built on OpenTelemetry and is vendor, language, and framework agnostic. Add the OpenInference instrumen
-> L143: Popular integrations include agent frameworks (OpenAI Agents SDK, Claude Agent SDK, LangGraph, Vercel AI SDK, Mast
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Arize-ai/phoenix 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 12338 --> 12791
-    line [12375, 12387, 12426, 12445, 12463, 12471, 12482, 12500, 12521, 12531, 12541, 12551, 12561, 12578, 12609, 12622, 12630, 12638, 12648, 12670, 12684, 12700, 12722, 12734, 12743, 12754]
+    title "Arize-ai/phoenix 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 12336 --> 12805
+    line [12375, 12387, 12426, 12445, 12463, 12471, 12482, 12500, 12521, 12531, 12541, 12551, 12561, 12578, 12609, 12622, 12630, 12638, 12648, 12670, 12684, 12700, 12722, 12734, 12743, 12754, 12766]
 ```
 
-2026-11-23 12,375 → 2026-12-22 12,754（+379）
+2026-11-24 12,375 → 2026-12-23 12,766（+391）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a0f48e301888` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `490be04d9158` · [字段定义](../../DATASET.md)*

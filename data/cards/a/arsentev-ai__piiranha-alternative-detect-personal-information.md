@@ -1,6 +1,6 @@
 # arsentev-ai/piiranha-alternative-detect-personal-information
 
-⭐ 5 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information) · [官网](https://huggingface.co/arsentev-ai/piiranha-alternative-detect-personal-information) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information) · [官网](https://huggingface.co/arsentev-ai/piiranha-alternative-detect-personal-information) · 个人维护
 
 **面向需处理英文文本的开发者的开源 PII 检测与脱敏模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arsentev-ai/piiranha-alternative-detect-personal-information 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
 ```
 
-2026-12-21 5 → 2026-12-22 5（+0）
+2026-12-21 5 → 2026-12-23 11（+6）
 
 
 ---

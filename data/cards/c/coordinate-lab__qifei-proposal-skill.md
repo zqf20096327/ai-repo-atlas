@@ -1,6 +1,6 @@
 # coordinate-lab/qifei-proposal-skill
 
-⭐ 143 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 个人维护 · 中文 README
+⭐ 142 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/coordinate-lab/qifei-proposal-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 的提案生产与演播系统：从想法到可上台演示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coordinate-lab/qifei-proposal-skill 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22"]
+    title "coordinate-lab/qifei-proposal-skill 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 138 --> 144
-    line [139, 140, 142, 143]
+    line [139, 140, 142, 143, 142]
 ```
 
-2026-12-16 139 → 2026-12-22 143（+4）
+2026-12-16 139 → 2026-12-23 142（+3）
 
 
 ---

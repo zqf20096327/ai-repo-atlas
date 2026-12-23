@@ -1,6 +1,6 @@
 # microsoft/FSQ
 
-⭐ 31 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
 
 **让 AI 操作真实应用并核验结果的 UI 自动化测试工具**
 
@@ -46,12 +46,12 @@ FSQ 由微软（FSQ Lab）发布的开源 Agent Harness：用户描述目标与�
 ```mermaid
 xychart-beta
     title "microsoft/FSQ 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 29 --> 32
     line [30, 31, 31]
 ```
 
-2026-11-23 30 → 2026-12-22 31（+1）
+2026-11-24 30 → 2026-12-23 31（+1）
 
 
 ---

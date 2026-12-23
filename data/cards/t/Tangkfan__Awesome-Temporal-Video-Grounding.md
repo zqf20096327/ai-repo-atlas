@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tangkfan/Awesome-Temporal-Video-Grounding 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-23 49 → 2026-12-22 49（+0）
+2026-11-24 49 → 2026-12-23 49（+0）
 
 
 ---

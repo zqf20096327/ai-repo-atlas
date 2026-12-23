@@ -1,6 +1,6 @@
 # BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer
 
-⭐ 137 · Jupyter Notebook · MIT · 推送 2026-10-28 · [GitHub](https://github.com/BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer) · [官网](https://www.bishopbook.com) · 个人维护 · 中文 README
+⭐ 138 · Jupyter Notebook · MIT · 推送 2026-10-28 · [GitHub](https://github.com/BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer) · [官网](https://www.bishopbook.com) · 个人维护 · 中文 README
 
 **深度学习教材《Deep Learning: Foundations and Concepts》配套资源仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BreCaspian/Deep_Learning_Foundation_and_Concepts-Springer 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 124 --> 138
-    line [125, 126, 127, 128, 130, 131, 132, 133, 134, 135, 137, 137]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 124 --> 139
+    line [125, 126, 127, 128, 130, 131, 132, 133, 134, 135, 137, 138]
 ```
 
-2026-11-23 125 → 2026-12-22 137（+12）
+2026-11-24 125 → 2026-12-23 138（+13）
 
 
 ---

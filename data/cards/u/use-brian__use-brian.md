@@ -1,6 +1,6 @@
 # use-brian/use-brian
 
-⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/use-brian/use-brian) · [官网](https://usebrian.ai) · 组织维护
+⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/use-brian/use-brian) · [官网](https://usebrian.ai) · 组织维护
 
 **团队共享记忆与 AI agent 协作工作台，可托管或自托管**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "use-brian/use-brian 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "use-brian/use-brian 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 27 --> 30
-    line [28, 29]
+    line [28, 29, 29]
 ```
 
-2026-11-23 28 → 2026-12-22 29（+1）
+2026-11-24 28 → 2026-12-23 29（+1）
 
 
 ---

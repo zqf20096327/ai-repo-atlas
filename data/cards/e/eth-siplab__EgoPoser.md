@@ -45,13 +45,13 @@ EgoPoser 是 ETH 苏黎世 SIPLab 发布的 ECCV 2024 论文官方实现：从�
 
 ```mermaid
 xychart-beta
-    title "eth-siplab/EgoPoser 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    title "eth-siplab/EgoPoser 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 61 --> 65
-    line [62, 64]
+    line [62, 64, 64]
 ```
 
-2026-12-21 62 → 2026-12-22 64（+2）
+2026-12-21 62 → 2026-12-23 64（+2）
 
 
 ---

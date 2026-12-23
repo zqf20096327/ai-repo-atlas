@@ -47,12 +47,12 @@ devops-skills 是一组可复用的 DevOps 技能指令文件（SKILL.md），�
 ```mermaid
 xychart-beta
     title "abdullahkhawer/devops-skills 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

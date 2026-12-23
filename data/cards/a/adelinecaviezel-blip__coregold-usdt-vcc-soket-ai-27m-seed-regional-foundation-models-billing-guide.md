@@ -1,6 +1,6 @@
 # adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide
 
-⭐ 78 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 83 · 推送 2026-12-11 · [GitHub](https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向新兴市场开发者的 USDT 充值虚拟卡（CoreGold）付费指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 0 --> 85
-    line [3, 11, 33, 36, 63, 70, 78]
+    title "adelinecaviezel-blip/coregold-usdt-vcc-soket-ai-27m-seed-regional-foundation-models-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 91
+    line [3, 11, 33, 36, 63, 70, 78, 83]
 ```
 
-2026-12-13 3 → 2026-12-22 78（+75）
+2026-12-13 3 → 2026-12-23 83（+80）
 
 
 ---

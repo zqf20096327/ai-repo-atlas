@@ -1,6 +1,6 @@
 # kknee-dev/recruit-hub
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kknee-dev/recruit-hub) · [官网](https://xiaozhaobao.com.cn) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kknee-dev/recruit-hub) · [官网](https://xiaozhaobao.com.cn) · 个人维护 · 中文 README
 
 **给应届生与 AI 助手的中国校招信息聚合站（MCP 只读检索）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kknee-dev/recruit-hub 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-20", "2026-12-23"]
     y-axis "stars" 11 --> 17
     line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-23 12 → 2026-12-22 16（+4）
+2026-11-24 12 → 2026-12-23 16（+4）
 
 
 ---

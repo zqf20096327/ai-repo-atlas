@@ -1,6 +1,6 @@
 # fnnx-ai/scikit-llm
 
-⭐ 3,541 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fnnx-ai/scikit-llm) · [官网](https://fnnx.ai/) · 组织维护
+⭐ 3,542 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fnnx-ai/scikit-llm) · [官网](https://fnnx.ai/) · 组织维护
 
 **将 LLM 封装为 scikit-learn 估计器的文本处理库**
 
@@ -45,12 +45,12 @@ Scikit-LLM 是一个 Python 库，把大语言模型封装为符合 scikit-learn
 ```mermaid
 xychart-beta
     title "fnnx-ai/scikit-llm 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-19", "2026-12-23"]
     y-axis "stars" 3540 --> 3544
-    line [3542, 3543, 3541, 3542, 3541, 3541]
+    line [3542, 3543, 3541, 3542, 3541, 3542]
 ```
 
-2026-11-23 3,542 → 2026-12-22 3,541（-1）
+2026-11-24 3,542 → 2026-12-23 3,542（+0）
 
 
 ---

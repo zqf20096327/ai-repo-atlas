@@ -1,6 +1,6 @@
 # hlangdev/h-lang
 
-⭐ 31 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
+⭐ 33 · Ruby · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
 **面向系统与通用编程的混合层级语言 H，带集成工具链**
 
@@ -45,13 +45,13 @@ H（.hln）编程语言的官方仓库，提供可读语法的静态类型语言
 
 ```mermaid
 xychart-beta
-    title "hlangdev/h-lang 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 17 --> 32
-    line [18, 19, 31]
+    title "hlangdev/h-lang 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 17 --> 34
+    line [18, 19, 31, 33]
 ```
 
-2026-12-19 18 → 2026-12-22 31（+13）
+2026-12-19 18 → 2026-12-23 33（+15）
 
 
 ---

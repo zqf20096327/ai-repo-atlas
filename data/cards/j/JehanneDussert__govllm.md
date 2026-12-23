@@ -1,6 +1,6 @@
 # JehanneDussert/govllm
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
 **面向受监管环境的自托管 LLM 治理持续监测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JehanneDussert/govllm 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-23"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-23 30 → 2026-12-22 33（+3）
+2026-11-24 30 → 2026-12-23 33（+3）
 
 
 ---

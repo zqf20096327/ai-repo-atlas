@@ -1,6 +1,6 @@
 # djethino/UnityGameTranslator
 
-⭐ 30 · C# · AGPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/djethino/UnityGameTranslator) · [官网](https://unitygametranslator.asymptomatikgames.com/) · 个人维护
+⭐ 31 · C# · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/djethino/UnityGameTranslator) · [官网](https://unitygametranslator.asymptomatikgames.com/) · 个人维护
 
 **装进 Unity 游戏的实时翻译模组，支持本地 AI 与社区共享**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "djethino/UnityGameTranslator 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-23 30 → 2026-12-22 30（+0）
+2026-11-24 30 → 2026-12-23 31（+1）
 
 
 ---

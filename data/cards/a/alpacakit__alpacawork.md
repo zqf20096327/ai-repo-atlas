@@ -1,6 +1,6 @@
 # alpacakit/alpacawork
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alpacakit/alpacawork) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alpacakit/alpacawork) · 个人维护
 
 **让协调 AI 为你分派和跟踪 Claude Code/Codex 任务的开源工具**
 
@@ -45,12 +45,12 @@ alpacawork 是运行在个人 PC 上的 AI harness：调用已安装的 Claude C
 ```mermaid
 xychart-beta
     title "alpacakit/alpacawork 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-23"]
     y-axis "stars" 7 --> 13
     line [8, 9, 10, 12, 12]
 ```
 
-2026-11-23 8 → 2026-12-22 12（+4）
+2026-11-24 8 → 2026-12-23 12（+4）
 
 
 ---

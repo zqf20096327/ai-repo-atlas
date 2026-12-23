@@ -1,6 +1,6 @@
 # PatBall1/detectree2
 
-⭐ 279 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/PatBall1/detectree2) · [官网](https://patball1.github.io/detectree2/) · 组织维护 · 中文 README
+⭐ 279 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PatBall1/detectree2) · [官网](https://patball1.github.io/detectree2/) · 组织维护 · 中文 README
 
 **基于 Mask R-CNN 的树冠自动检测与分割 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PatBall1/detectree2 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 275 --> 280
     line [276, 277, 278, 279, 279]
 ```
 
-2026-11-23 276 → 2026-12-22 279（+3）
+2026-11-24 276 → 2026-12-23 279（+3）
 
 
 ---

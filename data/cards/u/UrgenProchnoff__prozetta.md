@@ -1,6 +1,6 @@
 # UrgenProchnoff/prozetta
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/UrgenProchnoff/prozetta) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/UrgenProchnoff/prozetta) · 个人维护 · 中文 README
 
 **面向小说翻译者的 LLM 分章流水线，含术语表与自检循环**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "UrgenProchnoff/prozetta 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

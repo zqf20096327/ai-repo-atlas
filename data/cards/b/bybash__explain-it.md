@@ -1,6 +1,6 @@
 # bybash/explain-it
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bybash/explain-it) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bybash/explain-it) · 个人维护
 
 **把流程描述生成为等距风格解说视频的自托管工具，自带配音与字幕**
 
@@ -47,12 +47,12 @@ explAIn-it 接受用户以自然语言或 Mermaid 流程图描述的流程（登
 ```mermaid
 xychart-beta
     title "bybash/explain-it 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

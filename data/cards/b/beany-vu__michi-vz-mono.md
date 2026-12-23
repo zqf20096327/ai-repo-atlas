@@ -1,6 +1,6 @@
 # beany-vu/michi-vz-mono
 
-⭐ 113 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/beany-vu/michi-vz-mono) · [官网](https://michi-vz.netlify.app/) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/beany-vu/michi-vz-mono) · [官网](https://michi-vz.netlify.app/) · 个人维护
 
 **跨框架 D3 图表库：React/Vue/Svelte/Angular/Web Components 通用渲染引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "beany-vu/michi-vz-mono 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 112 --> 117
-    line [116, 115, 114, 113, 113]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 111 --> 117
+    line [116, 115, 114, 113, 112]
 ```
 
-2026-11-23 116 → 2026-12-22 113（-3）
+2026-11-24 116 → 2026-12-23 112（-4）
 
 
 ---

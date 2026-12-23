@@ -1,6 +1,6 @@
 # p-poss/dj-claude
 
-⭐ 39 · TypeScript · AGPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/p-poss/dj-claude) · [官网](https://www.claude.dj/) · 个人维护
+⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/p-poss/dj-claude) · [官网](https://www.claude.dj/) · 个人维护
 
 **供 AI agent 即时作曲演奏的音乐 MCP 服务器，支持多 agent 合奏**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "p-poss/dj-claude 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-23 39 → 2026-12-22 39（+0）
+2026-11-24 39 → 2026-12-23 40（+1）
 
 
 ---

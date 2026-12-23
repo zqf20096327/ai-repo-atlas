@@ -1,6 +1,6 @@
 # stillwater-sc/universal
 
-⭐ 507 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/stillwater-sc/universal) · [官网](https://stillwater-sc.github.io/universal/) · 组织维护
+⭐ 507 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/stillwater-sc/universal) · [官网](https://stillwater-sc.github.io/universal/) · 组织维护
 
 **为 AI/DSP/HPC 混合精度算法提供自定义数值类型运算的 C++ 库**
 
@@ -46,12 +46,12 @@ header-only C++ 模板库，提供对原生整数和浮点类型的即插即用�
 ```mermaid
 xychart-beta
     title "stillwater-sc/universal 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-23"]
     y-axis "stars" 504 --> 508
     line [505, 506, 505, 506, 507, 507]
 ```
 
-2026-11-23 505 → 2026-12-22 507（+2）
+2026-11-24 505 → 2026-12-23 507（+2）
 
 
 ---

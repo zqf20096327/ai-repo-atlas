@@ -1,6 +1,6 @@
 # ggml-org/llama-pages
 
-⭐ 24 · Svelte · 推送 2026-12-18 · [GitHub](https://github.com/ggml-org/llama-pages) · [官网](https://llama.app) · 组织维护
+⭐ 24 · Svelte · 推送 2026-12-22 · [GitHub](https://github.com/ggml-org/llama-pages) · [官网](https://llama.app) · 组织维护
 
 **llama.cpp 官方网站（建设中）**
 
@@ -40,12 +40,12 @@ llama.cpp 项目的官方网站代码库，README 标注为 Work In Progress，�
 ```mermaid
 xychart-beta
     title "ggml-org/llama-pages 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-10", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-20", "2026-12-23"]
     y-axis "stars" 20 --> 25
     line [21, 22, 23, 24, 24]
 ```
 
-2026-11-23 21 → 2026-12-22 24（+3）
+2026-11-24 21 → 2026-12-23 24（+3）
 
 
 ---

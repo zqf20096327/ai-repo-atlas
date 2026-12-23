@@ -1,6 +1,6 @@
 # SignalLayerLabs/CYMONIA
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SignalLayerLabs/CYMONIA) · [官网](https://cymonia.pages.dev/) · 组织维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SignalLayerLabs/CYMONIA) · [官网](https://cymonia.pages.dev/) · 组织维护
 
 **观察 AI 公民自主演化并自我改写世界规则的人工生命模拟**
 
@@ -45,12 +45,12 @@ CYMONIA 是一个持续运行的人工文明模拟，从 100 个自主 AI 公民
 ```mermaid
 xychart-beta
     title "SignalLayerLabs/CYMONIA 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-21 16 → 2026-12-22 16（+0）
+2026-12-21 16 → 2026-12-23 16（+0）
 
 
 ---

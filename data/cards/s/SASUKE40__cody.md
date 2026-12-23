@@ -1,6 +1,6 @@
 # SASUKE40/cody
 
-⭐ 10 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SASUKE40/cody) · [官网](http://edward40.com/cody/) · 个人维护
 
 **面向开发者的 Rust 编码 agent，围绕持久 Python 会话运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SASUKE40/cody 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-23"]
     y-axis "stars" 3 --> 11
     line [4, 5, 8, 10, 10]
 ```
 
-2026-12-13 4 → 2026-12-22 10（+6）
+2026-12-13 4 → 2026-12-23 10（+6）
 
 
 ---

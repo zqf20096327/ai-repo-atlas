@@ -47,13 +47,13 @@ Saguaro 是本地运行的代码审查工具：以 markdown+YAML frontmatter 形
 
 ```mermaid
 xychart-beta
-    title "mesa-dot-dev/saguaro 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    title "mesa-dot-dev/saguaro 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 26 --> 29
-    line [27, 28, 27]
+    line [27, 28, 27, 27]
 ```
 
-2026-11-23 27 → 2026-12-22 27（+0）
+2026-11-24 27 → 2026-12-23 27（+0）
 
 
 ---

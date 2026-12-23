@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter
 
-⭐ 26 · Dart · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 26 · Dart · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **为 Flutter 开发者提供设备端人脸识别与活体检测 SDK**
 
@@ -45,12 +45,12 @@ FacePlugin 的 Flutter 插件（face_recognition_sdk），将人脸识别与被�
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-Flutter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-25 25 → 2026-12-22 26（+1）
+2026-11-25 25 → 2026-12-23 26（+1）
 
 
 ---

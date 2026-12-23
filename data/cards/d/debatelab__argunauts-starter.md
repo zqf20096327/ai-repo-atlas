@@ -1,6 +1,6 @@
 # debatelab/argunauts-starter
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/debatelab/argunauts-starter) · 组织维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/debatelab/argunauts-starter) · 组织维护
 
 **用 AI agents 分析文本论证结构的多智能体项目模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "debatelab/argunauts-starter 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-02 3 → 2026-12-22 4（+1）
+2026-12-02 3 → 2026-12-23 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # HarlonWang/TrendingAI
 
-⭐ 281 · Kotlin · MIT · 推送 2026-12-01 · [GitHub](https://github.com/HarlonWang/TrendingAI) · [官网](https://trendingai.cn/app) · 个人维护 · 中文 README
+⭐ 281 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HarlonWang/TrendingAI) · [官网](https://trendingai.cn/app) · 个人维护 · 中文 README
 
 **聚合 GitHub/HN/Product Hunt 热点并附 AI 摘要与精选的跨平台应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HarlonWang/TrendingAI 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 278 --> 282
     line [279, 280, 281, 280, 281, 281]
 ```
 
-2026-11-23 279 → 2026-12-22 281（+2）
+2026-11-24 279 → 2026-12-23 281（+2）
 
 
 ---

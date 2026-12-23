@@ -1,10 +1,10 @@
 # easystats/performance
 
-⭐ 1,163 · R · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
+⭐ 1,163 · R · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/easystats/performance) · [官网](https://easystats.github.io/performance/) · 组织维护
 
-**给统计/回归模型使用者计算拟合质量指标的 R 包**
+**R 包：为回归/混合模型计算拟合质量与性能指标**
 
-easystats 生态中的 R 包，提供模型质量与拟合优度指标的统一计算入口：R2（含混合模型的 conditional/marginal 变体）、ICC、RMSE、AIC/BIC、LOOIC 等，并可检查过离散、零膨胀、奇异拟合、异方差等诊断问题。支持线性、广义线性、混合效应及 Bayesian（rstanarm/brms）模型对象，提供 model_performance() 汇总、compare_performance() 比较与排名、check_model() 综合诊断图。通过 CRAN 安装，可视化依赖 see 包。
+easystats 生态中的 R 包，统一计算模型质量与拟合优度指标：R²（含边际/条件 R²、贝叶斯 R²）、ICC、RMSE、AIC/BIC、LOOIC 等，并提供过离散、零膨胀、奇异拟合、异方差等假设检查函数，check_model() 可输出综合诊断图；model_performance() 汇总指标，compare_performance() 支持多模型对比与排序，test_performance() 依据模型是否嵌套自动选择检验。支持线性、广义线性、混合效应及 Bayesian（stanreg/brmsfit）模型。通过 CRAN 与 R-universe 安装。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ easystats 生态中的 R 包，提供模型质量与拟合优度指标的统一�
 
 ## 能力要点
 
-- 统一 r2()/icc() 接口覆盖线性、混合效应与 Bayesian 模型
-- check_model() 输出六类诊断面板（后验预测、共线性、残差正态性等）
-- compare_performance() 支持跨类型模型比较、排名与可视化
-- test_performance()/test_bf 按嵌套与否自动选择检验方式
+- 统一的 r2()/icc() 支持混合效应与贝叶斯模型（含边际/条件 R²）
+- check_overdispersion()/check_zeroinflation()/check_singularity()/check_heteroscedasticity() 等假设检查
+- model_performance() 汇总 AIC、BIC、RMSE、ICC、LOOIC 等指标
+- compare_performance() 多模型对比与综合指数排序
 
 ## 适用场景
 
-- 论文中报告混合模型的 marginal/conditional R2 与 ICC
-- 检查计数模型是否存在过离散或零膨胀
-- 多个候选模型间用 AIC/BIC/R2 汇总表比较择优
-- 回归建模后可视化检验模型假设
+- 回归建模后计算并报告 R²、ICC 等拟合指标
+- 混合效应模型诊断奇异拟合、过离散与零膨胀
+- 多个候选模型之间比较 AIC/BIC 并排序
+- 论文中引用 citation('performance') 获取引文信息
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:统计学/数据分析工具
 
 ## 证据(README 行号)
 
 > L16: The primary goal of the **performance** package is to fill this gap and
-> L17: to provide utilities for computing **indices of model quality** and
-> L243: `model_performance()` computes indices of model performance for
+> L242: `model_performance()` computes indices of model performance for
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "easystats/performance 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22"]
+    title "easystats/performance 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
     y-axis "stars" 1159 --> 1164
-    line [1160, 1161, 1162, 1163, 1162, 1163]
+    line [1160, 1161, 1162, 1163, 1162, 1163, 1163]
 ```
 
-2026-11-23 1,160 → 2026-12-22 1,163（+3）
+2026-11-24 1,160 → 2026-12-23 1,163（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a8be2fc95dbf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `19c92dcb1541` · [字段定义](../../DATASET.md)*

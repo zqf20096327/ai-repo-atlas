@@ -1,6 +1,6 @@
 # emil-a-dev/lama-loca
 
-⭐ 59 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/emil-a-dev/lama-loca) · 个人维护
+⭐ 60 · Python · MIT · 推送 2026-03-04 · [GitHub](https://github.com/emil-a-dev/lama-loca) · 个人维护
 
 **离线学习 AI 助手：基于自有教材生成报告、演示与笔记**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emil-a-dev/lama-loca 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 57 --> 60
-    line [59, 58, 59, 59]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 57 --> 61
+    line [59, 58, 59, 60]
 ```
 
-2026-11-23 59 → 2026-12-22 59（+0）
+2026-11-24 59 → 2026-12-23 60（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # the-protobuf-project/mcp
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/the-protobuf-project/mcp) · [官网](https://the-protobuf-project.org/ecosystem/mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **protoc 插件：从 .proto 生成 Go/Rust/C++ 的 MCP 服务器**
 
@@ -11,7 +11,7 @@ spec-first 的 protoc-gen-mcp 插件，读取带 MCP 注解的 .proto 文件，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

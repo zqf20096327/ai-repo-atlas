@@ -47,12 +47,12 @@ Windows 桌面聊天应用（Tauri 2 + React + Rust），让用户连接 Groq、
 ```mermaid
 xychart-beta
     title "AkshitIreddy/cupcake-chat 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 126 --> 128
     line [127, 127]
 ```
 
-2026-11-23 127 → 2026-12-22 127（+0）
+2026-11-24 127 → 2026-12-23 127（+0）
 
 
 ---

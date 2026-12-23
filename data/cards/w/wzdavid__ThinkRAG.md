@@ -1,6 +1,6 @@
 # wzdavid/ThinkRAG
 
-⭐ 351 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/wzdavid/ThinkRAG) · 个人维护 · 中文 README
+⭐ 352 · Python · MIT · 推送 2026-01-28 · [GitHub](https://github.com/wzdavid/ThinkRAG) · 个人维护 · 中文 README
 
 **可部署在笔记本上的本地知识库 RAG 问答系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wzdavid/ThinkRAG 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 350 --> 352
-    line [351, 351]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 350 --> 353
+    line [351, 352]
 ```
 
-2026-11-23 351 → 2026-12-22 351（+0）
+2026-11-24 351 → 2026-12-23 352（+1）
 
 
 ---

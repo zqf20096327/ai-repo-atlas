@@ -44,13 +44,13 @@ hero-quant 是面向量化研究者的 Agent 服务：输入一句自然语言�
 
 ```mermaid
 xychart-beta
-    title "Romzhou/hero_quant 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-22"]
+    title "Romzhou/hero_quant 星数(近 3 点)"
+    x-axis ["2026-11-29", "2026-12-22", "2026-12-23"]
     y-axis "stars" 18 --> 21
-    line [20, 19]
+    line [20, 19, 19]
 ```
 
-2026-11-29 20 → 2026-12-22 19（-1）
+2026-11-29 20 → 2026-12-23 19（-1）
 
 
 ---

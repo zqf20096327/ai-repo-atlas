@@ -1,6 +1,6 @@
 # Fonction-Labs/yt-chat
 
-⭐ 45 · Python · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/Fonction-Labs/yt-chat) · [官网](https://yt.chat) · 组织维护
+⭐ 44 · Python · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/Fonction-Labs/yt-chat) · [官网](https://yt.chat) · 组织维护
 
 **供 Codex/Claude Code 使用的 YouTube 视频总结问答技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fonction-Labs/yt-chat 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-23 45 → 2026-12-22 45（+0）
+2026-11-24 45 → 2026-12-23 44（-1）
 
 
 ---

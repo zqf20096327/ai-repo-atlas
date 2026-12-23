@@ -1,6 +1,6 @@
 # kenqia/bilibili-drum-score-to-pdf
 
-⭐ 70 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kenqia/bilibili-drum-score-to-pdf) · [官网](https://drum.kenqia.top) · 个人维护 · 中文 README
+⭐ 71 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/kenqia/bilibili-drum-score-to-pdf) · [官网](https://drum.kenqia.top) · 个人维护 · 中文 README
 
 **给鼓手：把B站滚动鼓谱视频整理成可打印A4 PDF**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kenqia/bilibili-drum-score-to-pdf 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 56 --> 71
-    line [57, 58, 59, 61, 62, 63, 64, 66, 67, 69, 70]
+    title "kenqia/bilibili-drum-score-to-pdf 星数(近 12 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 56 --> 72
+    line [57, 58, 59, 61, 62, 63, 64, 66, 67, 69, 70, 71]
 ```
 
-2026-11-23 57 → 2026-12-22 70（+13）
+2026-11-24 57 → 2026-12-23 71（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # markab21/rpn-gpt
 
-⭐ 3 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/markab21/rpn-gpt) · [官网](https://huggingface.co/collections/markab/rpn-gpt-6aee2a080aedf1d6e4694814) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把精确 Forth 栈机编译进模型权重，让 LLM 免工具调用做精确算术**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

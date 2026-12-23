@@ -1,6 +1,6 @@
 # ZhenHaoFu810/StataFlow
 
-⭐ 169 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
+⭐ 170 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhenHaoFu810/StataFlow) · [官网](https://pypi.org/project/StataFlow/) · 个人维护 · 中文 README
 
 **对齐 Stata 的 Python 计量经济学回归库，供研究者拟合模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhenHaoFu810/StataFlow 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-23"]
     y-axis "stars" 168 --> 173
-    line [171, 172, 171, 170, 169, 169]
+    line [171, 172, 171, 170, 169, 170]
 ```
 
-2026-11-23 171 → 2026-12-22 169（-2）
+2026-11-24 171 → 2026-12-23 170（-1）
 
 
 ---

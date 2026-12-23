@@ -1,6 +1,6 @@
 # ketle-man/comfyui-comic-creator
 
-⭐ 38 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
+⭐ 38 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
 
 **运行于 ComfyUI 的漫画页面制作 SPA：编辑、生成、排版一站完成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ketle-man/comfyui-comic-creator 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 31 --> 39
     line [32, 33, 35, 36, 38, 38]
 ```
 
-2026-11-23 32 → 2026-12-22 38（+6）
+2026-11-24 32 → 2026-12-23 38（+6）
 
 
 ---

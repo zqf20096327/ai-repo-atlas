@@ -1,6 +1,6 @@
 # ashanpicture-hue/narrowband
 
-⭐ 60 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 个人维护
 
 **MCP 代理：压缩工具 schema 并限制超长响应，节省 token**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ashanpicture-hue/narrowband 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "ashanpicture-hue/narrowband 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 14 --> 64
-    line [18, 34, 46, 48, 55, 56, 60]
+    line [18, 34, 46, 48, 55, 56, 60, 59]
 ```
 
-2026-12-16 18 → 2026-12-22 60（+42）
+2026-12-16 18 → 2026-12-23 59（+41）
 
 
 ---

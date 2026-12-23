@@ -1,6 +1,6 @@
 # gumieri/nenya
 
-⭐ 38 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/gumieri/nenya) · 个人维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/gumieri/nenya) · 个人维护
 
 **给本地 AI 编码客户端做密钥脱敏与多供应商路由的 API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gumieri/nenya 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-23 38 → 2026-12-22 38（+0）
+2026-11-24 38 → 2026-12-23 38（+0）
 
 
 ---

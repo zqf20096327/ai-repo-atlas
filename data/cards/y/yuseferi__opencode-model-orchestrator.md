@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yuseferi/opencode-model-orchestrator 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-22"]
+    title "yuseferi/opencode-model-orchestrator 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-23"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-12-10 5 → 2026-12-22 8（+3）
+2026-12-10 5 → 2026-12-23 8（+3）
 
 
 ---

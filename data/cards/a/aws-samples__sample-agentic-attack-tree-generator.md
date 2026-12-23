@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-attack-tree-generator
 
-⭐ 86 · TypeScript · MIT-0 · 推送 2026-10-30 · [GitHub](https://github.com/aws-samples/sample-agentic-attack-tree-generator) · [官网](http://aws-samples.github.io/sample-agentic-attack-tree-generator/) · 组织维护
+⭐ 87 · TypeScript · MIT-0 · 推送 2026-10-30 · [GitHub](https://github.com/aws-samples/sample-agentic-attack-tree-generator) · [官网](http://aws-samples.github.io/sample-agentic-attack-tree-generator/) · 组织维护
 
 **基于多 Agent 的威胁建模平台：从代码库自动生成攻击树**
 
@@ -44,13 +44,13 @@ ThreatForest 是构建在 Strands agent 框架之上的威胁建模平台：指�
 
 ```mermaid
 xychart-beta
-    title "aws-samples/sample-agentic-attack-tree-generator 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 81 --> 87
-    line [82, 83, 84, 85, 86]
+    title "aws-samples/sample-agentic-attack-tree-generator 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 81 --> 88
+    line [82, 83, 84, 85, 86, 87]
 ```
 
-2026-11-23 82 → 2026-12-22 86（+4）
+2026-11-24 82 → 2026-12-23 87（+5）
 
 
 ---

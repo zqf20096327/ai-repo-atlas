@@ -1,6 +1,6 @@
 # rickiepark/llm-from-scratch
 
-⭐ 143 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/rickiepark/llm-from-scratch) · [官网](https://tensorflow.blog/llm-from-scratch) · 个人维护
+⭐ 144 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-08 · [GitHub](https://github.com/rickiepark/llm-from-scratch) · [官网](https://tensorflow.blog/llm-from-scratch) · 个人维护
 
 **韩文 LLM 教科书的官方代码仓库：从零实现 GPT 类模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rickiepark/llm-from-scratch 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 136 --> 144
-    line [137, 138, 139, 142, 143, 143]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 136 --> 145
+    line [137, 138, 139, 142, 143, 144]
 ```
 
-2026-11-23 137 → 2026-12-22 143（+6）
+2026-11-24 137 → 2026-12-23 144（+7）
 
 
 ---

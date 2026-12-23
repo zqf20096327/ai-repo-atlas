@@ -1,6 +1,6 @@
 # krishnanlab/obnb
 
-⭐ 23 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/krishnanlab/obnb) · [官网](https://obnb.readthedocs.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/krishnanlab/obnb) · [官网](https://obnb.readthedocs.io) · 组织维护
 
 **生物医学网络基准图数据集构建的 Python 工具包**
 
@@ -45,12 +45,12 @@ OBNB 面向网络生物学研究者，提供基于生物医学网络与基因注
 ```mermaid
 xychart-beta
     title "krishnanlab/obnb 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-23 22 → 2026-12-22 23（+1）
+2026-11-24 22 → 2026-12-23 23（+1）
 
 
 ---

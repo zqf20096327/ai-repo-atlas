@@ -1,6 +1,6 @@
 # daturkel/learning-papers
 
-⭐ 726 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/daturkel/learning-papers) · 个人维护
+⭐ 725 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/daturkel/learning-papers) · 个人维护
 
 **机器学习里程碑论文策展清单，按技术分类整理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "daturkel/learning-papers 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 725 --> 727
-    line [726, 726]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 724 --> 727
+    line [726, 725]
 ```
 
-2026-11-23 726 → 2026-12-22 726（+0）
+2026-11-24 726 → 2026-12-23 725（-1）
 
 
 ---

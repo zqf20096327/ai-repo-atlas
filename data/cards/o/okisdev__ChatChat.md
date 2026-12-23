@@ -1,6 +1,6 @@
 # okisdev/ChatChat
 
-⭐ 1,268 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/okisdev/ChatChat) · [官网](https://chat.okisdev.com) · 个人维护
+⭐ 1,269 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/okisdev/ChatChat) · [官网](https://chat.okisdev.com) · 个人维护
 
 **自托管的统一 AI 聊天与搜索平台**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "okisdev/ChatChat 星数(近 7 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-17", "2026-12-22"]
+    title "okisdev/ChatChat 星数(近 6 点)"
+    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-17", "2026-12-23"]
     y-axis "stars" 1266 --> 1270
-    line [1267, 1268, 1267, 1268, 1269, 1268, 1268]
+    line [1268, 1267, 1268, 1269, 1268, 1269]
 ```
 
-2026-11-22 1,267 → 2026-12-22 1,268（+1）
+2026-11-23 1,268 → 2026-12-23 1,269（+1）
 
 
 ---

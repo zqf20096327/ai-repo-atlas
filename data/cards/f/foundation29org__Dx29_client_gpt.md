@@ -1,6 +1,6 @@
 # foundation29org/Dx29_client_gpt
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/foundation29org/Dx29_client_gpt) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/foundation29org/Dx29_client_gpt) · 组织维护
 
 **给医疗专业人员用症状描述生成鉴别诊断列表的 Web 客户端**
 
@@ -45,12 +45,12 @@ DxGPT 的 Angular Web 客户端（API 在独立服务端仓库）：用户输入
 ```mermaid
 xychart-beta
     title "foundation29org/Dx29_client_gpt 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-21 13 → 2026-12-22 13（+0）
+2026-12-21 13 → 2026-12-23 13（+0）
 
 
 ---

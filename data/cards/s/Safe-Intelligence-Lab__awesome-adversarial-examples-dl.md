@@ -1,6 +1,6 @@
 # Safe-Intelligence-Lab/awesome-adversarial-examples-dl
 
-⭐ 268 · 推送 2026-10-29 · [GitHub](https://github.com/Safe-Intelligence-Lab/awesome-adversarial-examples-dl) · 组织维护
+⭐ 267 · 推送 2026-10-29 · [GitHub](https://github.com/Safe-Intelligence-Lab/awesome-adversarial-examples-dl) · 组织维护
 
 **深度学习对抗样本研究论文策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Safe-Intelligence-Lab/awesome-adversarial-examples-dl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 267 --> 269
-    line [268, 268]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 266 --> 269
+    line [268, 267]
 ```
 
-2026-11-23 268 → 2026-12-22 268（+0）
+2026-11-24 268 → 2026-12-23 267（-1）
 
 
 ---

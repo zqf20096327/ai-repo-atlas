@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thomasfermi/Algorithms-for-Automated-Driving 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
+    title "thomasfermi/Algorithms-for-Automated-Driving 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-22", "2026-12-23"]
     y-axis "stars" 502 --> 506
-    line [503, 504, 505]
+    line [503, 504, 505, 505]
 ```
 
-2026-11-23 503 → 2026-12-22 505（+2）
+2026-11-24 503 → 2026-12-23 505（+2）
 
 
 ---

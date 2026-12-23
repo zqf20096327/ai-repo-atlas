@@ -1,6 +1,6 @@
 # itsramananshul/flick
 
-⭐ 5 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/itsramananshul/flick) · [官网](https://flick.anshullabs.com/) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itsramananshul/flick) · [官网](https://flick.anshullabs.com/) · 个人维护
 
 **语音/文字驱动的桌面电脑使用 Agent：代用户点击和输入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsramananshul/flick 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    title "itsramananshul/flick 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-20 4 → 2026-12-22 5（+1）
+2026-12-20 4 → 2026-12-23 5（+1）
 
 
 ---

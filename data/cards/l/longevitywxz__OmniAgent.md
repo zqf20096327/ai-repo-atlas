@@ -1,6 +1,6 @@
 # longevitywxz/OmniAgent
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/longevitywxz/OmniAgent) · [官网](https://longevitywxz.github.io/OmniAgent/) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/longevitywxz/OmniAgent) · [官网](https://longevitywxz.github.io/OmniAgent/) · 个人维护 · 中文 README
 
 **为 AI agent 报告做证据核验的本地工具库**
 
@@ -47,12 +47,12 @@ OmniAgent 是一个报告核验工具：将 agent 生成的最终报告、引用
 ```mermaid
 xychart-beta
     title "longevitywxz/OmniAgent 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-18", "2026-12-23"]
+    y-axis "stars" 29 --> 53
+    line [51, 31]
 ```
 
-2026-12-18 51 → 2026-12-22 51（+0）
+2026-12-18 51 → 2026-12-23 31（-20）
 
 
 ---

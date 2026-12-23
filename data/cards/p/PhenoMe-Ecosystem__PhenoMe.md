@@ -1,6 +1,6 @@
 # PhenoMe-Ecosystem/PhenoMe
 
-⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/PhenoMe-Ecosystem/PhenoMe) · [官网](https://phenome-ecosystem.github.io/PhenoMe/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PhenoMe-Ecosystem/PhenoMe) · [官网](https://phenome-ecosystem.github.io/PhenoMe/) · 组织维护
 
 **面向显微成像表型分析的深度学习嵌入框架**
 
@@ -45,12 +45,12 @@ PhenoMe 是模块化、数据集与模型无关的表型分析框架：用 DINOv
 ```mermaid
 xychart-beta
     title "PhenoMe-Ecosystem/PhenoMe 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

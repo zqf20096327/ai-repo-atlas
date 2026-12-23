@@ -1,6 +1,6 @@
 # EqualifyEverything/equalify-iris
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/EqualifyEverything/equalify-iris) · [官网](https://philosophers.group/iris-beyond-solving-blindness/) · 组织维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/EqualifyEverything/equalify-iris) · [官网](https://philosophers.group/iris-beyond-solving-blindness/) · 组织维护
 
 **将 PDF 页面经视觉模型转为 WCAG 2.2 AA 可访问 HTML**
 
@@ -45,12 +45,12 @@ Iris 把 PDF 各页交给视觉模型读取，结合可改进的提示词生成�
 ```mermaid
 xychart-beta
     title "EqualifyEverything/equalify-iris 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 16（+1）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

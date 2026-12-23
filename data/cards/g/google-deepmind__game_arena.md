@@ -1,6 +1,6 @@
 # google-deepmind/game_arena
 
-⭐ 118 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/google-deepmind/game_arena) · [官网](https://kaggle.com/game-arena) · 组织维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-02-02 · [GitHub](https://github.com/google-deepmind/game_arena) · [官网](https://kaggle.com/game-arena) · 组织维护
 
 **Google DeepMind 开发的 LLM 博弈对战评测框架**
 
@@ -46,12 +46,12 @@ Game Arena（Kaggle 平台）所用的 harness，开源于此仓库：编排游�
 ```mermaid
 xychart-beta
     title "google-deepmind/game_arena 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-16", "2026-12-23"]
     y-axis "stars" 117 --> 120
-    line [118, 119, 118, 118]
+    line [118, 119, 118, 119]
 ```
 
-2026-11-23 118 → 2026-12-22 118（+0）
+2026-11-24 118 → 2026-12-23 119（+1）
 
 
 ---

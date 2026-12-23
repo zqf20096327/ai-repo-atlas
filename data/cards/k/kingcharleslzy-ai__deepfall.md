@@ -1,6 +1,6 @@
 # kingcharleslzy-ai/deepfall
 
-⭐ 27 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
+⭐ 28 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kingcharleslzy-ai/deepfall) · [官网](https://github.com/kingcharleslzy-ai/deepfall/releases/latest) · 个人维护 · 中文 README
 
 **Mac 语音驱动电脑操作 Agent，按快捷键让 DeepSeek 跨应用替你干活**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "kingcharleslzy-ai/deepfall 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 29
-    line [7, 12, 15, 27]
+    title "kingcharleslzy-ai/deepfall 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 30
+    line [7, 12, 15, 27, 28]
 ```
 
-2026-12-19 7 → 2026-12-22 27（+20）
+2026-12-19 7 → 2026-12-23 28（+21）
 
 
 ---

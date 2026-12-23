@@ -1,6 +1,6 @@
 # KevinXC5/plume
 
-⭐ 12 · Go · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
+⭐ 14 · Go · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/KevinXC5/plume) · [官网](https://kevinxc5.github.io/plume-site/) · 个人维护 · 中文 README
 
 **给需要多邮箱管理的用户一款轻量原生桌面邮件客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KevinXC5/plume 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 8, 9, 10, 11, 12]
+    title "KevinXC5/plume 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3 --> 15
+    line [4, 5, 8, 9, 10, 11, 12, 14]
 ```
 
-2026-12-13 4 → 2026-12-22 12（+8）
+2026-12-13 4 → 2026-12-23 14（+10）
 
 
 ---

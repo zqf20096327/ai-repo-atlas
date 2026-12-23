@@ -1,6 +1,6 @@
 # x66ccff/liveideabench
 
-⭐ 43 · Jupyter Notebook · MIT · 推送 2026-04-21 · [GitHub](https://github.com/x66ccff/liveideabench) · [官网](https://liveideabench.com/) · 组织维护
+⭐ 43 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/x66ccff/liveideabench) · [官网](https://liveideabench.com/) · 组织维护
 
 **评测 LLM 科学创造力与观点生成能力的基准框架**
 
@@ -11,7 +11,7 @@ LiveIdeaBench 是以极简上下文（关键词）评测 LLM 科学发散思维�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@ LiveIdeaBench 是以极简上下文（关键词）评测 LLM 科学发散思维�
 ```mermaid
 xychart-beta
     title "x66ccff/liveideabench 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-07", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-07", "2026-12-19", "2026-12-23"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-11-23 40 → 2026-12-22 43（+3）
+2026-11-24 40 → 2026-12-23 43（+3）
 
 
 ---

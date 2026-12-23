@@ -1,6 +1,6 @@
 # pytraveler/LlamaServerLauncherAvalonia
 
-⭐ 89 · C# · MIT · 推送 2026-11-05 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
+⭐ 89 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pytraveler/LlamaServerLauncherAvalonia) · 个人维护
 
 **给本地 LLM 用户的 llama.cpp 服务器桌面启动与管理工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pytraveler/LlamaServerLauncherAvalonia 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-22"]
+    title "pytraveler/LlamaServerLauncherAvalonia 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-22", "2026-12-23"]
     y-axis "stars" 82 --> 90
-    line [83, 85, 86, 88, 89]
+    line [83, 85, 86, 88, 89, 89]
 ```
 
-2026-11-23 83 → 2026-12-22 89（+6）
+2026-11-24 83 → 2026-12-23 89（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # langchain-ai/langchain-mongodb
 
-⭐ 126 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langchain-mongodb) · [官网](https://docs.langchain.com/oss/python/integrations/providers/mongodb_atlas) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langchain-mongodb) · [官网](https://docs.langchain.com/oss/python/integrations/providers/mongodb_atlas) · 组织维护
 
 **MongoDB 与 LangChain/LangGraph 的官方集成包集合**
 
@@ -44,12 +44,12 @@ Monorepo 形式提供 MongoDB 与 LangChainAI 的伙伴包：langchain-mongodb�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-mongodb 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-23 126 → 2026-12-22 126（+0）
+2026-11-24 126 → 2026-12-23 126（+0）
 
 
 ---

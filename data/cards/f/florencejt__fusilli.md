@@ -1,6 +1,6 @@
 # florencejt/fusilli
 
-⭐ 204 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/florencejt/fusilli) · [官网](https://fusilli.readthedocs.io/en/latest/) · 组织维护
+⭐ 204 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/florencejt/fusilli) · [官网](https://fusilli.readthedocs.io/en/latest/) · 组织维护
 
 **给科研者的多模态数据融合方法比较与训练库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "florencejt/fusilli 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
     y-axis "stars" 203 --> 206
     line [205, 204, 204]
 ```
 
-2026-11-23 205 → 2026-12-22 204（-1）
+2026-11-24 205 → 2026-12-23 204（-1）
 
 
 ---

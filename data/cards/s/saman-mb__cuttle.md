@@ -1,6 +1,6 @@
 # saman-mb/cuttle
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/saman-mb/cuttle) · [官网](https://github.com/saman-mb/cuttle/blob/main/docs/install.md) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/saman-mb/cuttle) · [官网](https://github.com/saman-mb/cuttle/blob/main/docs/install.md) · 个人维护
 
 **家庭局域网本地 LLM 编排守护进程：多机多引擎统一路由**
 
@@ -46,12 +46,12 @@ cuttle 是把家中多台机器组成一个本地 LLM 服务集群的 Rust 守�
 ```mermaid
 xychart-beta
     title "saman-mb/cuttle 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-22 3（+0）
+2026-12-20 3 → 2026-12-23 3（+0）
 
 
 ---

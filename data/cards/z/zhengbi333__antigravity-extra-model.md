@@ -1,6 +1,6 @@
 # zhengbi333/antigravity-extra-model
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhengbi333/antigravity-extra-model) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zhengbi333/antigravity-extra-model) · 个人维护 · 中文 README
 
 **为 Google Antigravity 接入自有 OpenAI/Claude/DeepSeek/Ollama API 的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhengbi333/antigravity-extra-model 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-22 3（+0）
+2026-12-17 3 → 2026-12-23 3（+0）
 
 
 ---

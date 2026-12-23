@@ -1,6 +1,6 @@
 # bentoml/llm-optimizer
 
-⭐ 206 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/llm-optimizer) · [官网](https://www.bentoml.com/llm-perf/) · 组织维护
+⭐ 207 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/bentoml/llm-optimizer) · [官网](https://www.bentoml.com/llm-perf/) · 组织维护
 
 **开源 LLM 推理性能的基准测试与调优工具**
 
@@ -46,12 +46,12 @@ BentoML 维护的 Python CLI 工具：跨 SGLang 与 vLLM 等推理框架，使�
 ```mermaid
 xychart-beta
     title "bentoml/llm-optimizer 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 204 --> 207
-    line [205, 206, 205, 206, 206]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 204 --> 208
+    line [205, 206, 205, 206, 207]
 ```
 
-2026-11-23 205 → 2026-12-22 206（+1）
+2026-11-24 205 → 2026-12-23 207（+2）
 
 
 ---

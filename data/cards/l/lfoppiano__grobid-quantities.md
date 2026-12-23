@@ -1,6 +1,6 @@
 # lfoppiano/grobid-quantities
 
-⭐ 85 · JavaScript · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/lfoppiano/grobid-quantities) · [官网](https://grobid-quantities.readthedocs.io) · 组织维护
+⭐ 86 · JavaScript · Apache-2.0 · 推送 2026-09-13 · [GitHub](https://github.com/lfoppiano/grobid-quantities) · [官网](https://grobid-quantities.readthedocs.io) · 组织维护
 
 **GROBID 扩展：从科技文献中识别并归一化物理量测量表达**
 
@@ -45,12 +45,12 @@ GROBID 的扩展模块，面向技术与科学文献和专利（支持文本、X
 ```mermaid
 xychart-beta
     title "lfoppiano/grobid-quantities 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 84 --> 87
+    line [85, 86]
 ```
 
-2026-11-23 85 → 2026-12-22 85（+0）
+2026-11-24 85 → 2026-12-23 86（+1）
 
 
 ---

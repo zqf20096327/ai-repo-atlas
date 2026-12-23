@@ -1,10 +1,10 @@
 # firecrawl/firecrawl
 
-⭐ 222,711 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/firecrawl/firecrawl) · [官网](https://firecrawl.dev) · 组织维护
+⭐ 223,062 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/firecrawl/firecrawl) · [官网](https://firecrawl.dev) · 组织维护
 
 **为 AI agent 提供网页抓取与数据接入的基础设施**
 
-Firecrawl 提供 web 搜索、页面抓取、全站爬取、URL 发现、批量抓取、页面交互（Interact）与无需 URL 的 Agent 检索能力，输出干净的 Markdown 或结构化数据，另通过 Alexandria 让 agent 调用公司文件、法院记录、论文等数据提供方。提供三种使用方式：本地单二进制（Firecrawl Local）、自托管服务器（apps/api）与云服务（Cloud，含搜索与 Alexandria）。通过 Python/Node 等 SDK、CLI 与 MCP 服务器接入 Claude Code、Cursor 等 agent 工具。
+Firecrawl 将 agent 连接到网页与其 Alexandria 数据源库：提供 search、scrape、crawl、map、batch scrape、Interact 与 Agent 等 API，输出 Markdown、结构化 JSON、截图等格式。提供三种使用方式：Firecrawl Local（本机单个二进制，含本地 MCP 服务器与 localhost API）、Firecrawl Cloud（托管、含搜索与 Alexandria）、自托管（apps/api 部署到自有基础设施）。通过 CLI、MCP 与多语言 SDK 接入，SDK 覆盖 Python、Node.js、Go、Java 等。Cloud 提供 Keyless 免密使用与免费额度；Local 的 JavaScript 渲染依赖本机已有的 Chrome/Chromium。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ Firecrawl 提供 web 搜索、页面抓取、全站爬取、URL 发现、批量�
 
 ## 能力要点
 
-- 支持搜索、抓取、爬取、URL 映射、批量抓取与 AI 提示驱动的页面交互
-- 提供 MCP 服务器与 CLI，一键接入 Claude Code、Cursor、Gemini CLI 等 agent 工具
-- 提供 Python/Node/Go/Rust 等多语言 SDK，并支持本地 localhost API（端口 3002）
-- Alexandria 数据提供方库：agent 直接从来源获取公司文件、法院记录、论文等
+- 支持 search/scrape/crawl/map/batch scrape 等 API 与 CLI、MCP 接入
+- 提供 Python/Node.js/Go/Java/Rust 等 8 种语言 SDK
+- Firecrawl Local 可本地运行，无需数据库、队列或容器，并可本地解析 PDF 与 Office 文档
+- Alexandria 数据源库提供公司申报、法院记录、研究论文等原始数据调用
 
 ## 适用场景
 
-- 为 RAG 或 agent 应用抓取并清洗网页为 Markdown
-- 爬取整站文档并按页保存为本地文件
-- 让 agent 通过 MCP 在本地或云端执行搜索与抓取任务
-- 以结构化 JSON 从页面提取数据供后续处理
+- 为 LLM agent 提供可搜索、可抓取的网页数据管道
+- 将整站爬取为 Markdown 供知识库或 RAG 使用
+- 让 agent 通过 MCP 在 Claude Code、Cursor 等工具中调用抓取能力
+- 通过 Agent 接口用自然语言检索并返回结构化数据
 
 ## 场景标签
 
@@ -47,20 +47,20 @@ Firecrawl 提供 web 搜索、页面抓取、全站爬取、URL 发现、批量�
 
 > L31: **Knowledge infrastructure to make your agents smarter.**
 > L33: Firecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agen
-> L37: - **Firecrawl Local.** One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecr
+> L35: You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "firecrawl/firecrawl 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 205316 --> 224292
-    line [206897, 207936, 209970, 210879, 211628, 212218, 212897, 213875, 214932, 216036, 216839, 217199, 217549, 218022, 218734, 219149, 219549, 219832, 220124, 220552, 220835, 221345, 221672, 221927, 222282, 222711]
+    title "firecrawl/firecrawl 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 205281 --> 224678
+    line [206897, 207936, 209970, 210879, 211628, 212218, 212897, 213875, 214932, 216036, 216839, 217199, 217549, 218022, 218734, 219149, 219549, 219832, 220124, 220552, 220835, 221345, 221672, 221927, 222282, 222711, 223062]
 ```
 
-2026-11-23 206,897 → 2026-12-22 222,711（+15,814）
+2026-11-24 206,897 → 2026-12-23 223,062（+16,165）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 mid · 依据 README sha `fa6c5b7097b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6628025ebe3a` · [字段定义](../../DATASET.md)*

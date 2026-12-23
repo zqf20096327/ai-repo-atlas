@@ -1,6 +1,6 @@
 # HsienW/chat-gun
 
-⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
+⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
 
 **全端 AI Agent 应用：售后客服示例带引用 RAG 与人工核准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HsienW/chat-gun 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 140 --> 142
     line [141, 141]
 ```
 
-2026-11-23 141 → 2026-12-22 141（+0）
+2026-11-24 141 → 2026-12-23 141（+0）
 
 
 ---

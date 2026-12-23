@@ -1,6 +1,6 @@
 # sQUlearn/squlearn
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sQUlearn/squlearn) · [官网](https://squlearn.github.io) · 组织维护
+⭐ 107 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sQUlearn/squlearn) · [官网](https://squlearn.github.io) · 组织维护
 
 **面向 NISQ 量子机器学习的 Python 库，兼容 scikit-learn 接口**
 
@@ -45,12 +45,12 @@ sQUlearn 是量子机器学习（QML）Python 库，提供与 scikit-learn 兼�
 ```mermaid
 xychart-beta
     title "sQUlearn/squlearn 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-23 107 → 2026-12-22 107（+0）
+2026-11-24 107 → 2026-12-23 107（+0）
 
 
 ---

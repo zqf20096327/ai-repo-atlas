@@ -1,6 +1,6 @@
 # AndrewDryga/coop
 
-⭐ 101 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](http://coop.dryga.com/) · 个人维护
+⭐ 101 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AndrewDryga/coop) · [官网](https://coop.dryga.com/) · 个人维护
 
 **在沙箱容器中安全运行编程 agent 并管理任务队列的工具**
 
@@ -44,13 +44,13 @@ co:op 用容器沙箱隔离编程 agent（Claude Code、Codex CLI、Antigravity 
 
 ```mermaid
 xychart-beta
-    title "AndrewDryga/coop 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-22"]
+    title "AndrewDryga/coop 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-22", "2026-12-23"]
     y-axis "stars" 99 --> 105
-    line [104, 101, 102, 101, 100, 101]
+    line [104, 101, 102, 101, 100, 101, 101]
 ```
 
-2026-11-23 104 → 2026-12-22 101（-3）
+2026-11-24 104 → 2026-12-23 101（-3）
 
 
 ---

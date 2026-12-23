@@ -1,6 +1,6 @@
 # ztcs-software/loach
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ztcs-software/loach) · [官网](https://loach.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ztcs-software/loach) · [官网](https://loach.dev) · 组织维护
 
 **面向桌面用户的本地优先 AI 工作区，管理本地与远程 LLM 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ztcs-software/loach 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 12（+2）
 
 
 ---

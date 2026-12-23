@@ -1,6 +1,6 @@
 # mobiledevloperlab/nimotehost
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/mobiledevloperlab/nimotehost) · [官网](https://nimotecode.com/docs/host) · 个人维护 · 中文 README
+⭐ 3 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mobiledevloperlab/nimotehost) · [官网](https://nimotecode.com/docs/host) · 个人维护 · 中文 README
 
 **自托管主机端 companion：在服务器上保持 AI 编码 agent 会话持续运行**
 
@@ -46,12 +46,12 @@ NimoteHost 是 NimoteCode 的主机端配套程序，以独立 Go CLI 和 Fyne �
 ```mermaid
 xychart-beta
     title "mobiledevloperlab/nimotehost 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-22 3（+0）
+2026-12-09 3 → 2026-12-23 3（+0）
 
 
 ---

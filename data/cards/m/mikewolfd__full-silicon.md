@@ -1,6 +1,6 @@
 # mikewolfd/full-silicon
 
-⭐ 7 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/mikewolfd/full-silicon) · [官网](https://mikewolfd.github.io/full-silicon/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mikewolfd/full-silicon) · [官网](https://mikewolfd.github.io/full-silicon/) · 个人维护
 
 **让 Apple Silicon 全芯片并行运转的离线批量推理引擎套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mikewolfd/full-silicon 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-17", "2026-12-23"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-12 6 → 2026-12-22 7（+1）
+2026-12-12 6 → 2026-12-23 7（+1）
 
 
 ---

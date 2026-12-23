@@ -1,6 +1,6 @@
 # Naton1/printer
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Naton1/printer) · 个人维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Naton1/printer) · 个人维护
 
 **自托管运行时：运行带记忆与风控的 LLM 交易 Agent**
 
@@ -46,13 +46,13 @@ Printer 以 YAML 策略文件（自然语言授权+风险限额）驱动 LLM Age
 
 ```mermaid
 xychart-beta
-    title "Naton1/printer 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 46 --> 84
-    line [49, 81]
+    title "Naton1/printer 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 46 --> 90
+    line [49, 81, 87]
 ```
 
-2026-12-21 49 → 2026-12-22 81（+32）
+2026-12-21 49 → 2026-12-23 87（+38）
 
 
 ---

@@ -1,6 +1,6 @@
 # Baba88611/detroit-ai-player
 
-⭐ 78 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Baba88611/detroit-ai-player) · [官网](https://github.com/Baba88611/detroit-ai-player) · 个人维护 · 中文 README
+⭐ 79 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/Baba88611/detroit-ai-player) · [官网](https://github.com/Baba88611/detroit-ai-player) · 个人维护 · 中文 README
 
 **让 LLM 自主游玩《底特律：变人》剧情决策树的实验框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Baba88611/detroit-ai-player 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 74 --> 79
-    line [75, 77, 78, 78]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 74 --> 80
+    line [75, 77, 78, 79]
 ```
 
-2026-11-23 75 → 2026-12-22 78（+3）
+2026-11-24 75 → 2026-12-23 79（+4）
 
 
 ---

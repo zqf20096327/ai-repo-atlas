@@ -1,6 +1,6 @@
 # qa-aman/claude-skills
 
-⭐ 34 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
 
 **面向 PM/QA/工程/设计等 19 个职业角色的 Claude Code 技能合集（187 个）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qa-aman/claude-skills 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-22"]
+    title "qa-aman/claude-skills 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23"]
     y-axis "stars" 26 --> 35
-    line [27, 28, 29, 30, 34]
+    line [27, 28, 29, 30, 34, 34]
 ```
 
-2026-11-23 27 → 2026-12-22 34（+7）
+2026-11-24 27 → 2026-12-23 34（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # treesoop/hwp-mcp
 
-⭐ 121 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/treesoop/hwp-mcp) · [官网](https://github.com/treesoop/hwp-mcp) · 组织维护
+⭐ 122 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/treesoop/hwp-mcp) · [官网](https://github.com/treesoop/hwp-mcp) · 组织维护
 
 **让 Claude/Cursor/ChatGPT 等AI 读取和编写韩文 HWP/HWPX 文档的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "treesoop/hwp-mcp 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 109 --> 122
-    line [110, 113, 114, 115, 116, 117, 118, 120, 121, 121]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 109 --> 123
+    line [110, 113, 114, 115, 116, 117, 118, 120, 121, 122]
 ```
 
-2026-11-23 110 → 2026-12-22 121（+11）
+2026-11-24 110 → 2026-12-23 122（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # DPIRD-DMA/OmniCloudMask
 
-⭐ 222 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/DPIRD-DMA/OmniCloudMask) · 组织维护
+⭐ 223 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/DPIRD-DMA/OmniCloudMask) · 组织维护
 
 **对遥感影像做云与云影分割的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DPIRD-DMA/OmniCloudMask 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 212 --> 223
-    line [213, 218, 219, 220, 222, 222]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 212 --> 224
+    line [213, 218, 219, 220, 222, 223]
 ```
 
-2026-11-23 213 → 2026-12-22 222（+9）
+2026-11-24 213 → 2026-12-23 223（+10）
 
 
 ---

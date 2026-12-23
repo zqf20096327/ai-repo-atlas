@@ -1,6 +1,6 @@
 # whiteboxlab/whitebox-live2d
 
-⭐ 4 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/whiteboxlab/whitebox-live2d) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/whiteboxlab/whitebox-live2d) · 组织维护 · 中文 README
 
 **给 VTuber/创作者：一张角色图生成 Live2D 皮套与 Cubism 5 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whiteboxlab/whitebox-live2d 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-18", "2026-12-23"]
+    y-axis "stars" 3 --> 14
+    line [4, 13]
 ```
 
-2026-12-18 4 → 2026-12-22 4（+0）
+2026-12-18 4 → 2026-12-23 13（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # dev-formata-io/limitr
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dev-formata-io/limitr) · [官网](https://limitr.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dev-formata-io/limitr) · [官网](https://limitr.dev) · 组织维护
 
 **面向 AI 应用的用量计量与计费引擎：额度、上限与定价策略**
 
@@ -46,12 +46,12 @@ Limitr 是一个以库形式嵌入应用的开源引擎（TypeScript/JavaScript 
 ```mermaid
 xychart-beta
     title "dev-formata-io/limitr 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-23"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

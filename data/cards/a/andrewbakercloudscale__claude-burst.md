@@ -1,6 +1,6 @@
 # andrewbakercloudscale/claude-burst
 
-⭐ 19 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/andrewbakercloudscale/claude-burst) · [官网](https://andrewbaker.ninja/2026/08/28/two-prices-for-the-same-model-building-claude-burst/) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/andrewbakercloudscale/claude-burst) · [官网](https://andrewbaker.ninja/2026/08/28/two-prices-for-the-same-model-building-claude-burst/) · 个人维护
 
 **Mac 上全天运行 Claude Code/Codex 的本地网关运维层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andrewbakercloudscale/claude-burst 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-18", "2026-12-23"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-23 17 → 2026-12-22 19（+2）
+2026-11-24 17 → 2026-12-23 19（+2）
 
 
 ---

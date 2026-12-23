@@ -1,10 +1,10 @@
 # lucidrains/vit-pytorch
 
-⭐ 25,601 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/vit-pytorch) · 个人维护
+⭐ 25,600 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/vit-pytorch) · 个人维护
 
-**研究者的 Vision Transformer 多变体 PyTorch 实现合集**
+**研究者的 Vision Transformer 及其变体的 PyTorch 实现库**
 
-lucidrains 维护的 Vision Transformer 及其后续论文变体的 PyTorch 实现库，通过 pip 以 vit-pytorch 发布。除基础 ViT 外收录 SimpleViT、NaViT、DistillableViT、DeepViT、CaiT、CCT、CrossViT、MaxViT、MobileViT 等十余种结构变体，每个变体给出参数说明与最小化使用示例。定位为模型实现参考代码，不附带预训练权重（README 指向其他仓库获取），训练配置（如 patch_size 约束、dropout 参数）由使用者自行设置。
+以 PyTorch 实现 Vision Transformer 图像分类架构，并通过 import 提供论文复现的多种 ViT 变体：SimpleViT、NaViT（多分辨率序列打包训练）、可蒸馏 ViT、DeepViT、CaiT、CCT、CrossViT、MaxViT、MobileViT 等数十种。每个变体附构造参数说明与示例代码，供研究者阅读与实验使用；不含预训练权重，需要预训练模型的读者被指向另一个仓库。通过 pip 安装，依赖 PyTorch。
 
 ## 筛选速览
 
@@ -26,38 +26,39 @@ lucidrains 维护的 Vision Transformer 及其后续论文变体的 PyTorch 实�
 
 ## 能力要点
 
-- 提供基础 ViT 与 10+ 篇论文变体的 PyTorch 实现（SimpleViT/NaViT/CaiT/CCT 等）
-- 支持从 Resnet 等教师网络蒸馏训练小型 ViT（DistillableViT）
+- 提供 ViT 原始架构与数十种论文变体的 PyTorch 实现
 - NaViT 支持多分辨率图像打包训练与嵌套张量路径
-- pip install vit-pytorch 安装，逐变体给出最小使用示例
+- 提供从卷积网络（如 ResNet50）向 ViT 蒸馏的 DistillableViT 接口
+- pip install vit-pytorch 一行安装
 
 ## 适用场景
 
-- 在图像分类任务中搭建和训练 Vision Transformer
-- 复现或实验 ViT 系列论文的架构变体
-- 从卷积网络教师模型蒸馏得到小型视觉 Transformer
+- 为图像分类实验搭建并训练 ViT 及其变体
+- 按论文复现新的 vision transformer 架构
+- 将 ResNet 教师网络蒸馏为小型 ViT
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:计算机视觉/深度学习模型实现
 
 ## 证据(README 行号)
 
 > L7: Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single trans
 > L20: $ pip install vit-pytorch
+> L57: ## Simple ViT
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lucidrains/vit-pytorch 星数(近 21 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    title "lucidrains/vit-pytorch 星数(近 22 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 25588 --> 25607
-    line [25589, 25593, 25595, 25596, 25598, 25600, 25601, 25602, 25599, 25593, 25595, 25592, 25595, 25597, 25601, 25604, 25606, 25605, 25604, 25600, 25601]
+    line [25589, 25593, 25595, 25596, 25598, 25600, 25601, 25602, 25599, 25593, 25595, 25592, 25595, 25597, 25601, 25604, 25606, 25605, 25604, 25600, 25601, 25600]
 ```
 
-2026-11-23 25,589 → 2026-12-22 25,601（+12）
+2026-11-24 25,589 → 2026-12-23 25,600（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `4d512ce2b4e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3894b74d685e` · [字段定义](../../DATASET.md)*

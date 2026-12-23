@@ -1,6 +1,6 @@
 # badchars/osint-mcp-server
 
-⭐ 77 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/badchars/osint-mcp-server) · [官网](https://github.com/badchars/osint-mcp) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/badchars/osint-mcp-server) · [官网](https://github.com/badchars/osint-mcp) · 个人维护
 
 **为 AI agent 提供 37 个 OSINT 工具的统一 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "badchars/osint-mcp-server 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 64 --> 78
-    line [65, 67, 66, 67, 68, 69, 72, 73, 74, 75, 76, 77]
+    title "badchars/osint-mcp-server 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 64 --> 79
+    line [65, 67, 66, 67, 68, 69, 72, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-11-23 65 → 2026-12-22 77（+12）
+2026-11-24 65 → 2026-12-23 78（+13）
 
 
 ---

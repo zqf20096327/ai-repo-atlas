@@ -1,6 +1,6 @@
 # Yunado/dsh-local-qol
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
 
 **DeepSeek Harness 插件：管理本地 Qwen3.8 等模型的 thinking 预算与压缩**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Yunado/dsh-local-qol 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 30 --> 33
     line [32, 31, 31]
 ```
 
-2026-12-17 32 → 2026-12-22 31（-1）
+2026-12-17 32 → 2026-12-23 31（-1）
 
 
 ---

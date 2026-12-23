@@ -1,6 +1,6 @@
 # brainlid/langchain
 
-⭐ 1,220 · Elixir · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/brainlid/langchain) · [官网](https://hexdocs.pm/langchain/) · 个人维护
+⭐ 1,220 · Elixir · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/brainlid/langchain) · [官网](https://hexdocs.pm/langchain/) · 个人维护
 
 **Elixir 开发者用 LLM 接入框架，链接多模型与应用数据**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brainlid/langchain 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-23"]
     y-axis "stars" 1214 --> 1221
     line [1216, 1215, 1216, 1217, 1219, 1218, 1219, 1220, 1220]
 ```
 
-2026-11-23 1,216 → 2026-12-22 1,220（+4）
+2026-11-24 1,216 → 2026-12-23 1,220（+4）
 
 
 ---

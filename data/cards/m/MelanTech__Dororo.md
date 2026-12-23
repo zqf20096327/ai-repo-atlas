@@ -45,12 +45,12 @@ Dororo V2 是一个桌面宠物应用：加载 resources/models/ 下的 Live2D C
 ```mermaid
 xychart-beta
     title "MelanTech/Dororo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-12-21 148 → 2026-12-22 148（+0）
+2026-12-21 148 → 2026-12-23 148（+0）
 
 
 ---

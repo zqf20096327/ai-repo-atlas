@@ -1,6 +1,6 @@
 # groundlens-dev/groundlens
 
-⭐ 158 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
+⭐ 186 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/groundlens-dev/groundlens) · [官网](https://groundlens.dev) · 组织维护
 
 **面向 AI 回答的确定性校验引擎：核对数字、日期与结构化字段**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "groundlens-dev/groundlens 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 23 --> 170
-    line [35, 57, 75, 95, 126, 158]
+    title "groundlens-dev/groundlens 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 20 --> 201
+    line [35, 57, 75, 95, 126, 158, 186]
 ```
 
-2026-12-16 35 → 2026-12-22 158（+123）
+2026-12-16 35 → 2026-12-23 186（+151）
 
 
 ---

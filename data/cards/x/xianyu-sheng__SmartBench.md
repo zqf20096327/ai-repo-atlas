@@ -1,6 +1,6 @@
 # xianyu-sheng/SmartBench
 
-⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
 **给代码审计者的证据约束诊断工具：LLM 假设须绑定源码事实**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xianyu-sheng/SmartBench 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-23"]
     y-axis "stars" 25 --> 55
-    line [27, 53, 53]
+    line [27, 53, 45]
 ```
 
-2026-12-14 27 → 2026-12-22 53（+26）
+2026-12-14 27 → 2026-12-23 45（+18）
 
 
 ---

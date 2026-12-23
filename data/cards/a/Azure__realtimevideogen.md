@@ -1,6 +1,6 @@
 # Azure/realtimevideogen
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Azure/realtimevideogen) · 组织维护
+⭐ 10 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Azure/realtimevideogen) · 组织维护
 
 **面向研究者的多模态生成实时推理服务栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure/realtimevideogen 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

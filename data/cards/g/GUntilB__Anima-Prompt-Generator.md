@@ -1,6 +1,6 @@
 # GUntilB/Anima-Prompt-Generator
 
-⭐ 14 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/GUntilB/Anima-Prompt-Generator) · [官网](https://registry.comfy.org/nodes/anima-prompt-generator) · 个人维护
+⭐ 15 · Python · GPL-3.0 · 推送 2026-11-24 · [GitHub](https://github.com/GUntilB/Anima-Prompt-Generator) · [官网](https://registry.comfy.org/nodes/anima-prompt-generator) · 个人维护
 
 **给 ComfyUI 用户把简短创意转成经校验的 Anima Danbooru 标签提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GUntilB/Anima-Prompt-Generator 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

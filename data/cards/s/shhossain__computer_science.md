@@ -1,6 +1,6 @@
 # shhossain/computer_science
 
-⭐ 291 · Jupyter Notebook · MIT · 推送 2026-05-18 · [GitHub](https://github.com/shhossain/computer_science) · 个人维护 · 中文 README
+⭐ 292 · Jupyter Notebook · MIT · 推送 2026-05-18 · [GitHub](https://github.com/shhossain/computer_science) · 个人维护 · 中文 README
 
 **计算机科学知识文档：面向学习者的主题百科式讲解**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "shhossain/computer_science 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 288 --> 292
-    line [290, 289, 290, 291, 291]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 288 --> 293
+    line [290, 289, 290, 291, 292]
 ```
 
-2026-11-23 290 → 2026-12-22 291（+1）
+2026-11-24 290 → 2026-12-23 292（+2）
 
 
 ---

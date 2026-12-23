@@ -1,6 +1,6 @@
 # fabdendev/dagster-mcp
 
-⭐ 21 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fabdendev/dagster-mcp) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fabdendev/dagster-mcp) · 个人维护
 
 **封装 Dagster GraphQL API 的 MCP server，供 AI agent 运维数据管道**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fabdendev/dagster-mcp 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-22"]
-    y-axis "stars" 16 --> 22
-    line [18, 17, 18, 19, 20, 21, 21]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-23"]
+    y-axis "stars" 16 --> 23
+    line [18, 17, 18, 19, 20, 21, 22]
 ```
 
-2026-11-23 18 → 2026-12-22 21（+3）
+2026-11-24 18 → 2026-12-23 22（+4）
 
 
 ---

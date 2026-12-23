@@ -1,6 +1,6 @@
 # openreachtech/hora-boilerplate
 
-⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
+⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **以规格驱动、由 Claude Code 技能逐特性构建 Web 应用的模板仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openreachtech/hora-boilerplate 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-23"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-23 62 → 2026-12-22 64（+2）
+2026-11-24 62 → 2026-12-23 64（+2）
 
 
 ---

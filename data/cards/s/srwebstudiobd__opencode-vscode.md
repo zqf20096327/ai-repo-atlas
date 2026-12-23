@@ -1,6 +1,6 @@
 # srwebstudiobd/opencode-vscode
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/srwebstudiobd/opencode-vscode) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **非官方 VS Code 客户端，连接 OpenCode 服务器管理 AI 会话**
 
@@ -11,7 +11,7 @@ SR Web Studio 开发的非官方 VS Code 扩展，在侧边栏提供 OpenCode V2
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

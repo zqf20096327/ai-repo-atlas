@@ -1,6 +1,6 @@
 # superfang-119/DirectCut
 
-⭐ 18 · C++ · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 个人维护 · 中文 README
+⭐ 19 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/superfang-119/DirectCut) · [官网](https://github.com/superfang-119/DirectCut/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 控制全部功能的本地视频剪辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "superfang-119/DirectCut 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 19
-    line [6, 11, 13, 16, 18]
+    title "superfang-119/DirectCut 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 20
+    line [6, 11, 13, 16, 18, 19]
 ```
 
-2026-12-18 6 → 2026-12-22 18（+12）
+2026-12-18 6 → 2026-12-23 19（+13）
 
 
 ---

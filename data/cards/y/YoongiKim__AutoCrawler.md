@@ -1,6 +1,6 @@
 # YoongiKim/AutoCrawler
 
-⭐ 1,699 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/YoongiKim/AutoCrawler) · 个人维护
+⭐ 1,698 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/YoongiKim/AutoCrawler) · 个人维护
 
 **Google/Naver 多进程图片爬虫，用于构建图像数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YoongiKim/AutoCrawler 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 1698 --> 1703
-    line [1700, 1701, 1702, 1700, 1699, 1699]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 1697 --> 1703
+    line [1700, 1701, 1702, 1700, 1699, 1698]
 ```
 
-2026-11-23 1,700 → 2026-12-22 1,699（-1）
+2026-11-24 1,700 → 2026-12-23 1,698（-2）
 
 
 ---

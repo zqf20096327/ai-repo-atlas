@@ -1,6 +1,6 @@
 # chamanthmvs/Phishing-Website-Detection
 
-⭐ 213 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/chamanthmvs/Phishing-Website-Detection) · [官网](https://chamanthmvs.github.io/Phishing-Website-Detection/) · 个人维护
+⭐ 214 · Jupyter Notebook · MIT · 推送 2026-11-08 · [GitHub](https://github.com/chamanthmvs/Phishing-Website-Detection) · [官网](https://chamanthmvs.github.io/Phishing-Website-Detection/) · 个人维护
 
 **机器学习 URL 分类服务：识别钓鱼网站链接**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chamanthmvs/Phishing-Website-Detection 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 211 --> 214
-    line [212, 213, 212, 213, 213]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 211 --> 215
+    line [212, 213, 212, 213, 214]
 ```
 
-2026-11-23 212 → 2026-12-22 213（+1）
+2026-11-24 212 → 2026-12-23 214（+2）
 
 
 ---

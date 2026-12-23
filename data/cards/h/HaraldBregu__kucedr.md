@@ -1,6 +1,6 @@
 # HaraldBregu/kucedr
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HaraldBregu/kucedr) · [官网](https://kucedr.com) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HaraldBregu/kucedr) · [官网](https://kucedr.com) · 个人维护
 
 **跨平台桌面个人 AI 助手：对话驱动文件、研究与媒体创作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HaraldBregu/kucedr 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

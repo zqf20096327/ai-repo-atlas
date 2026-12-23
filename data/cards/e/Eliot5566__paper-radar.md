@@ -1,6 +1,6 @@
 # Eliot5566/paper-radar
 
-⭐ 50 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/JEV-Paper-Radar/try/) · 个人维护 · 中文 README
 
 **给研究者把 arXiv 论文流筛成带理由和来源的排序阅读清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eliot5566/paper-radar 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    title "Eliot5566/paper-radar 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 48 --> 51
-    line [49, 50]
+    line [49, 50, 50]
 ```
 
-2026-12-18 49 → 2026-12-22 50（+1）
+2026-12-18 49 → 2026-12-23 50（+1）
 
 
 ---

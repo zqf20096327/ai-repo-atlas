@@ -1,6 +1,6 @@
 # vertica/VerticaPy
 
-⭐ 225 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vertica/VerticaPy) · [官网](https://www.vertica.com/python/) · 组织维护
+⭐ 225 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vertica/VerticaPy) · [官网](https://www.vertica.com/python/) · 组织维护
 
 **面向 Vertica 数据库的 scikit-learn 风格 Python 数据科学库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vertica/VerticaPy 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 224 --> 227
     line [226, 225, 225]
 ```
 
-2026-11-23 226 → 2026-12-22 225（-1）
+2026-11-24 226 → 2026-12-23 225（-1）
 
 
 ---

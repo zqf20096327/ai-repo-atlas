@@ -1,6 +1,6 @@
 # Sekolah76/tokenharbor-farmer
 
-⭐ 12 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/Sekolah76/tokenharbor-farmer) · [官网](https://github.com/Sekolah76/tokenharbor-farmer) · 个人维护
 
 **批量注册 TokenHarbor 账号生成 API key 并注入 9Router 的 CLI 工具**
 
@@ -46,12 +46,12 @@ Python CLI 工具，自动化完成：通过 Next.js Server Action 批量注册 
 ```mermaid
 xychart-beta
     title "Sekolah76/tokenharbor-farmer 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-13", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 11, 12, 12]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-13", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 11, 12, 13]
 ```
 
-2026-11-29 10 → 2026-12-22 12（+2）
+2026-11-29 10 → 2026-12-23 13（+3）
 
 
 ---

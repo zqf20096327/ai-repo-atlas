@@ -1,6 +1,6 @@
 # tatn/awesome-ai-benchmarks
 
-⭐ 15 · 推送 2026-10-06 · [GitHub](https://github.com/tatn/awesome-ai-benchmarks) · 个人维护
+⭐ 17 · 推送 2026-10-06 · [GitHub](https://github.com/tatn/awesome-ai-benchmarks) · 个人维护
 
 **面向 AI 使用者的模型基准测试与排行榜精选清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tatn/awesome-ai-benchmarks 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 10 --> 18
+    line [11, 12, 13, 14, 15, 17]
 ```
 
-2026-11-23 11 → 2026-12-22 15（+4）
+2026-11-24 11 → 2026-12-23 17（+6）
 
 
 ---

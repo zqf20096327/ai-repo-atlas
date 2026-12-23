@@ -1,6 +1,6 @@
 # dynalm-project/dynalm
 
-⭐ 18 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
+⭐ 20 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
 
 **本地 LLM 推理引擎：CPU/GPU 跑 GGUF 模型并提供 OpenAI 兼容 API**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dynalm-project/dynalm 星数(近 5 点)"
-    x-axis ["2026-10-20", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 19
-    line [3, 4, 13, 15, 18]
+    title "dynalm-project/dynalm 星数(近 6 点)"
+    x-axis ["2026-10-21", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 21
+    line [3, 4, 13, 15, 18, 20]
 ```
 
-2026-10-20 3 → 2026-12-22 18（+15）
+2026-10-21 3 → 2026-12-23 20（+17）
 
 
 ---

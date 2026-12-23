@@ -1,6 +1,6 @@
 # jaeseok614/ai-hardware-fit
 
-⭐ 44 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jaeseok614/ai-hardware-fit) · [官网](https://jaeseok614.github.io/ai-hardware-fit/) · 个人维护
 
 **选一块 GPU，得到可运行的 AI 模型、量化、VRAM 与速度估算**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jaeseok614/ai-hardware-fit 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-23 44 → 2026-12-22 44（+0）
+2026-11-24 44 → 2026-12-23 44（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hubforge-labs/Knitz
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/hubforge-labs/Knitz) · [官网](hubforge.tech) · 个人维护
+⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hubforge-labs/Knitz) · [官网](hubforge.tech) · 个人维护
 
 **多账号工作区桌面应用：聚合管理多家 AI 网页版账号**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hubforge-labs/Knitz 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # cgoliver/rnaglib
 
-⭐ 47 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cgoliver/rnaglib) · [官网](https://rnaglib.org) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cgoliver/rnaglib) · [官网](https://rnaglib.org) · 组织维护
 
 **面向研究者的 RNA 结构深度学习 Python 工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cgoliver/rnaglib 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-23 46 → 2026-12-22 47（+1）
+2026-11-24 46 → 2026-12-23 47（+1）
 
 
 ---

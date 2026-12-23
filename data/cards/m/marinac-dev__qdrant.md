@@ -1,6 +1,6 @@
 # marinac-dev/qdrant
 
-⭐ 33 · Elixir · MIT · 推送 2026-08-10 · [GitHub](https://github.com/marinac-dev/qdrant) · 个人维护
+⭐ 34 · Elixir · MIT · 推送 2026-08-10 · [GitHub](https://github.com/marinac-dev/qdrant) · 个人维护
 
 **Qdrant 向量数据库的 Elixir REST 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marinac-dev/qdrant 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 34（+1）
 
 
 ---

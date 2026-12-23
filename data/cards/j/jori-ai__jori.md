@@ -1,6 +1,6 @@
 # jori-ai/jori
 
-⭐ 14 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jori-ai/jori) · [官网](https://getjori.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **运行在已有 Claude 订阅上的常驻个人/团队 AI 助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # CoderLuii/HolyCode
 
-⭐ 95 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/CoderLuii/HolyCode) · [官网](https://holycode.cloud) · 个人维护
 
 **预装 OpenCode 与开发工具链的 AI 编码工作区容器镜像**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CoderLuii/HolyCode 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 88 --> 96
-    line [89, 90, 91, 92, 93, 95, 95]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 88 --> 97
+    line [89, 90, 91, 92, 93, 95, 96]
 ```
 
-2026-11-23 89 → 2026-12-22 95（+6）
+2026-11-24 89 → 2026-12-23 96（+7）
 
 
 ---

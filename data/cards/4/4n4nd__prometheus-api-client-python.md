@@ -1,6 +1,6 @@
 # 4n4nd/prometheus-api-client-python
 
-⭐ 279 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/4n4nd/prometheus-api-client-python) · 组织维护
+⭐ 279 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/4n4nd/prometheus-api-client-python) · 组织维护
 
 **Prometheus HTTP API 的 Python 封装库，用于获取与处理监控指标**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "4n4nd/prometheus-api-client-python 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 277 --> 280
     line [278, 279, 279]
 ```
 
-2026-11-23 278 → 2026-12-22 279（+1）
+2026-11-24 278 → 2026-12-23 279（+1）
 
 
 ---

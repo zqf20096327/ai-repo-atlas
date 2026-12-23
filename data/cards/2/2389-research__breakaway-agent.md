@@ -1,6 +1,6 @@
 # 2389-research/breakaway-agent
 
-⭐ 12 · TypeScript · 推送 2026-09-19 · [GitHub](https://github.com/2389-research/breakaway-agent) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-09-19 · [GitHub](https://github.com/2389-research/breakaway-agent) · 个人维护
 
 **极简可魔改的编码 agent 实验平台，核心循环一处可读**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "2389-research/breakaway-agent 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

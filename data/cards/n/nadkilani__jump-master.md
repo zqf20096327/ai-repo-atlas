@@ -1,6 +1,6 @@
 # nadkilani/jump-master
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
 
 **Windows 11 语音控制桌面助手：说话即操作电脑与自动化任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nadkilani/jump-master 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 4（+0）
 
 
 ---

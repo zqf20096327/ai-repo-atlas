@@ -1,6 +1,6 @@
 # niksbanna/medidiet-app
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/niksbanna/medidiet-app) · 个人维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/niksbanna/medidiet-app) · 个人维护
 
 **面向糖尿病/高血压等病患的 AI 营养管理移动应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "niksbanna/medidiet-app 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mloda-ai/mloda
 
-⭐ 106 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
+⭐ 106 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mloda-ai/mloda) · [官网](https://mloda.ai) · 组织维护
 
 **AI agent 与数据源之间的插件化数据访问层**
 
@@ -45,13 +45,13 @@ mloda 是一个位于 AI agent 与数据源之间的开源数据层：agent 按�
 
 ```mermaid
 xychart-beta
-    title "mloda-ai/mloda 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-22"]
+    title "mloda-ai/mloda 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-23"]
     y-axis "stars" 100 --> 107
-    line [101, 102, 103, 104, 105, 106]
+    line [101, 102, 103, 104, 105, 106, 106]
 ```
 
-2026-11-23 101 → 2026-12-22 106（+5）
+2026-11-24 101 → 2026-12-23 106（+5）
 
 
 ---

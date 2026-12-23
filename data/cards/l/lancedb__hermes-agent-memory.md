@@ -1,6 +1,6 @@
 # lancedb/hermes-agent-memory
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/lancedb/hermes-agent-memory) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-06-15 · [GitHub](https://github.com/lancedb/hermes-agent-memory) · 组织维护
 
 **给 Hermes Agent 提供基于 LanceDB 的长期记忆插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lancedb/hermes-agent-memory 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-22 10（+0）
+2026-12-10 10 → 2026-12-23 11（+1）
 
 
 ---

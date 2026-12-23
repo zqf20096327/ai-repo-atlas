@@ -1,6 +1,6 @@
 # Brontir/NInferno
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Brontir/NInferno) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **单张 NVIDIA GPU 上的本地 LLM 推理服务器，开箱投机解码**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

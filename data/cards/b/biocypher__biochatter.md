@@ -1,6 +1,6 @@
 # biocypher/biochatter
 
-⭐ 228 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/biocypher/biochatter) · [官网](http://biochatter.org/) · 组织维护
+⭐ 229 · Jupyter Notebook · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/biocypher/biochatter) · [官网](http://biochatter.org/) · 组织维护
 
 **连接生物医学应用与对话式 AI 的 Python 后端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biocypher/biochatter 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 223 --> 229
-    line [224, 225, 227, 228, 228]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 223 --> 230
+    line [224, 225, 227, 228, 229]
 ```
 
-2026-11-23 224 → 2026-12-22 228（+4）
+2026-11-24 224 → 2026-12-23 229（+5）
 
 
 ---

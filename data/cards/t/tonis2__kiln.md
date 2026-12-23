@@ -1,6 +1,6 @@
 # tonis2/kiln
 
-⭐ 5 · C3 · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/tonis2/kiln) · 个人维护
+⭐ 6 · C3 · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/tonis2/kiln) · 个人维护
 
 **给 AI Agent 用的纯 CPU 无头 3D 游戏资产生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tonis2/kiln 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-19 3 → 2026-12-22 5（+2）
+2026-12-19 3 → 2026-12-23 6（+3）
 
 
 ---

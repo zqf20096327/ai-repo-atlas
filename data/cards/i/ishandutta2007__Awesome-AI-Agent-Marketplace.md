@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ishandutta2007/Awesome-AI-Agent-Marketplace 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-22 10（+0）
+2026-12-10 10 → 2026-12-23 10（+0）
 
 
 ---

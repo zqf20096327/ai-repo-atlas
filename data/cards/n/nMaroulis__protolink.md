@@ -1,6 +1,6 @@
 # nMaroulis/protolink
 
-⭐ 85 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
 **以 A2A 通信为核心的 Python 多智能体框架**
 
@@ -47,12 +47,12 @@ ProtoLink 是一个以 Agent-to-Agent（A2A）协议为核心原语的 Python �
 ```mermaid
 xychart-beta
     title "nMaroulis/protolink 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-23"]
     y-axis "stars" 84 --> 87
     line [85, 86, 85, 86, 85, 85]
 ```
 
-2026-11-23 85 → 2026-12-22 85（+0）
+2026-11-24 85 → 2026-12-23 85（+0）
 
 
 ---

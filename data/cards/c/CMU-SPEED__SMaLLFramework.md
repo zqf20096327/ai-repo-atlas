@@ -1,6 +1,6 @@
 # CMU-SPEED/SMaLLFramework
 
-⭐ 12 · C++ · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/CMU-SPEED/SMaLLFramework) · 组织维护
+⭐ 12 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CMU-SPEED/SMaLLFramework) · 组织维护
 
 **为边缘设备快速实例化 DNN 推理库的 C++ 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CMU-SPEED/SMaLLFramework 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

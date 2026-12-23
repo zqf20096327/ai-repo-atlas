@@ -1,6 +1,6 @@
 # ilyautov/agents-manual-lab
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ilyautov/agents-manual-lab) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ilyautov/agents-manual-lab) · 个人维护
 
 **俄语 LLM Agent 工程书籍，附 TypeScript 实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ilyautov/agents-manual-lab 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 2 --> 11
     line [3, 6, 8, 9, 10, 10]
 ```
 
-2026-12-12 3 → 2026-12-22 10（+7）
+2026-12-12 3 → 2026-12-23 10（+7）
 
 
 ---

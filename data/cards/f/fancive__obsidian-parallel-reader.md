@@ -45,12 +45,12 @@ Obsidian 社区插件（TypeScript），将当前笔记分栏显示，调用 LLM
 ```mermaid
 xychart-beta
     title "fancive/obsidian-parallel-reader 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 19 --> 22
     line [21, 20, 20]
 ```
 
-2026-11-23 21 → 2026-12-22 20（-1）
+2026-11-24 21 → 2026-12-23 20（-1）
 
 
 ---

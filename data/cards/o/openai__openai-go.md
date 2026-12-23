@@ -1,10 +1,10 @@
 # openai/openai-go
 
-⭐ 3,572 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/openai-go) · 组织维护
+⭐ 3,573 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-go) · 组织维护
 
-**OpenAI 官方 Go SDK：在 Go 应用中访问 OpenAI API**
+**供 Go 开发者访问 OpenAI REST API 的官方 SDK**
 
-OpenAI 官方维护的 Go 语言库，为 Go 应用提供对 OpenAI REST API 的访问。通过 go get 安装，要求 Go 1.26 及以上（旧版本 Go 需固定使用 v3 旧版 SDK）。README 展示 Responses API 文本生成、多轮对话、流式响应、工具调用、结构化输出，以及 Responses WebSockets（lanes/fork/恢复机制、服务端 compaction）和 Realtime WebSockets 会话连接。API 完整清单见 api.md。
+OpenAI 官方 Go 语言 SDK，封装 OpenAI REST API 的调用。提供 Responses API（文本生成、多轮对话、流式输出、工具调用、结构化输出）、Conversations 会话管理、Responses WebSockets 连接（lane 机制、恢复与重连、压缩续链）以及 Realtime WebSockets 会话。安装通过 go get 引入，要求 Go 1.26 及以上版本，旧 Go 版本需固定旧 SDK 版本。维护者为 OpenAI 公司。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 官方维护的 Go 语言库，为 Go 应用提供对 OpenAI REST API 的
 
 ## 能力要点
 
-- 提供 Responses API 的文本生成、多轮对话与流式响应访问
-- 支持工具调用与结构化输出（JSON 解码示例）
-- 支持 Responses WebSockets 连接，含 lanes、fork、错误恢复与缓冲配置
-- 提供 Realtime WebSockets 会话连接
+- Responses API：文本生成、多轮对话、流式输出、工具调用、结构化输出
+- Responses WebSockets：lane 路由、断线恢复、压缩续链
+- Realtime WebSockets 会话支持
+- 提供完整 API 参考文档（api.md）
 
 ## 适用场景
 
-- 在 Go 后端服务中调用 OpenAI 模型生成文本
-- 构建需要流式输出与工具调用的对话应用
-- 通过 WebSockets 建立长连接的多轮/实时会话
+- 在 Go 应用中调用 OpenAI 模型生成文本
+- 构建带工具调用与结构化输出的 Agent 应用
+- 通过 WebSocket 维持长连接的多轮对话服务
 
 ## 场景标签
 
@@ -38,20 +38,20 @@ OpenAI 官方维护的 Go 语言库，为 Go 应用提供对 OpenAI REST API 的
 ## 证据(README 行号)
 
 > L5: The OpenAI Go library provides convenient access to the OpenAI REST API
-> L6: from applications written in Go.
+> L47: The primary API for interacting with OpenAI models is the Responses API. You can generate text from the model with 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "openai/openai-go 星数(近 19 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 3543 --> 3574
-    line [3545, 3547, 3549, 3554, 3556, 3557, 3558, 3557, 3558, 3561, 3562, 3563, 3566, 3565, 3569, 3570, 3571, 3569, 3572]
+    title "openai/openai-go 星数(近 20 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3543 --> 3575
+    line [3545, 3547, 3549, 3554, 3556, 3557, 3558, 3557, 3558, 3561, 3562, 3563, 3566, 3565, 3569, 3570, 3571, 3569, 3572, 3573]
 ```
 
-2026-11-23 3,545 → 2026-12-22 3,572（+27）
+2026-11-24 3,545 → 2026-12-23 3,573（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8181ca4fa590` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f131a05b0e05` · [字段定义](../../DATASET.md)*

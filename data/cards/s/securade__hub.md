@@ -1,6 +1,6 @@
 # securade/hub
 
-⭐ 298 · Python · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/securade/hub) · [官网](https://securadeai.com) · 组织维护
+⭐ 299 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/securade/hub) · [官网](https://securadeai.com) · 组织维护
 
 **接驳现有 CCTV 的边缘计算机视觉平台，做安全事件检测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "securade/hub 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 296 --> 299
-    line [298, 297, 298, 298]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 296 --> 300
+    line [298, 297, 298, 299]
 ```
 
-2026-11-23 298 → 2026-12-22 298（+0）
+2026-11-24 298 → 2026-12-23 299（+1）
 
 
 ---

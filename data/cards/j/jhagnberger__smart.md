@@ -1,6 +1,6 @@
 # jhagnberger/smart
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/jhagnberger/smart) · 组织维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-05-18 · [GitHub](https://github.com/jhagnberger/smart) · 组织维护
 
 **ICML 2026 论文 SMART 官方实现：从原始几何做空气动力学仿真的 Transformer 代理模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jhagnberger/smart 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-23 27 → 2026-12-22 28（+1）
+2026-11-24 27 → 2026-12-23 29（+2）
 
 
 ---

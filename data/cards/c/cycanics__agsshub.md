@@ -45,12 +45,12 @@ agsshub 是一个 agent 间消息系统：hub 为单个 Go 守护进程（agsshu
 ```mermaid
 xychart-beta
     title "cycanics/agsshub 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-23 4 → 2026-12-22 4（+0）
+2026-11-24 4 → 2026-12-23 4（+0）
 
 
 ---

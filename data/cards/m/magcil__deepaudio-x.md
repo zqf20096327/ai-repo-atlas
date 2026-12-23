@@ -45,12 +45,12 @@ PyTorch 库，用预训练音频基础模型（BEATs、PaSST、MobileNet-AudioSe
 ```mermaid
 xychart-beta
     title "magcil/deepaudio-x 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-23 32 → 2026-12-22 32（+0）
+2026-11-24 32 → 2026-12-23 32（+0）
 
 
 ---

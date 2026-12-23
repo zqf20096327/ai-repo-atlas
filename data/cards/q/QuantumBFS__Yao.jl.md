@@ -1,6 +1,6 @@
 # QuantumBFS/Yao.jl
 
-⭐ 1,051 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/QuantumBFS/Yao.jl) · [官网](https://yaoquantum.org) · 组织维护 · 中文 README
+⭐ 1,051 · Julia · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/QuantumBFS/Yao.jl) · [官网](https://yaoquantum.org) · 组织维护 · 中文 README
 
 **面向量子信息研究者的 Julia 量子算法设计框架**
 
@@ -46,12 +46,12 @@ Yao 是 QuantumBFS 开源组织维护的 Julia 语言量子计算框架，目标
 ```mermaid
 xychart-beta
     title "QuantumBFS/Yao.jl 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-23"]
     y-axis "stars" 1048 --> 1052
     line [1049, 1050, 1051, 1049, 1050, 1051, 1051]
 ```
 
-2026-11-23 1,049 → 2026-12-22 1,051（+2）
+2026-11-24 1,049 → 2026-12-23 1,051（+2）
 
 
 ---

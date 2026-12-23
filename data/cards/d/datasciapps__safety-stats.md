@@ -1,6 +1,6 @@
 # datasciapps/safety-stats
 
-⭐ 43 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/datasciapps/safety-stats) · 组织维护
+⭐ 44 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/datasciapps/safety-stats) · 组织维护
 
 **为 pass/fail 式 LLM 评估计算置信区间与判定结论**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "datasciapps/safety-stats 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 34 --> 44
-    line [35, 43, 43]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 34 --> 45
+    line [35, 43, 44]
 ```
 
-2026-12-18 35 → 2026-12-22 43（+8）
+2026-12-18 35 → 2026-12-23 44（+9）
 
 
 ---

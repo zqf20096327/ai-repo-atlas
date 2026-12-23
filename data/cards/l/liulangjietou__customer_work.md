@@ -1,6 +1,6 @@
 # liulangjietou/customer_work
 
-⭐ 186 · Java · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
+⭐ 186 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/liulangjietou/customer_work) · 个人维护 · 中文 README
 
 **基于 AgentScope Java 的企业级智能客服与 Agent 平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liulangjietou/customer_work 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    title "liulangjietou/customer_work 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 178 --> 187
-    line [179, 180, 181, 183, 184, 185, 186]
+    line [179, 180, 181, 183, 184, 185, 186, 186]
 ```
 
-2026-12-13 179 → 2026-12-22 186（+7）
+2026-12-13 179 → 2026-12-23 186（+7）
 
 
 ---

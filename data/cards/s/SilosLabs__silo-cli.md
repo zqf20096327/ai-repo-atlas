@@ -1,6 +1,6 @@
 # SilosLabs/silo-cli
 
-⭐ 36 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/SilosLabs/silo-cli) · [官网](https://siloslabs.com/) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/SilosLabs/silo-cli) · [官网](https://siloslabs.com/) · 组织维护
 
 **在本地加固 Docker 沙箱中运行不可信 AI agent 的自托管 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SilosLabs/silo-cli 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 33 --> 37
-    line [34, 35, 36, 36]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37]
 ```
 
-2026-11-23 34 → 2026-12-22 36（+2）
+2026-11-24 34 → 2026-12-23 37（+3）
 
 
 ---

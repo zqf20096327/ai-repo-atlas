@@ -1,6 +1,6 @@
 # aic0d3r/local-ai-harness
 
-⭐ 51 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aic0d3r/local-ai-harness) · [官网](https://aic0d3r.github.io/local-ai-harness/) · 个人维护
 
 **为本地 GPU 安装调优的 LLM 引擎并自动配置编码 agent 的工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aic0d3r/local-ai-harness 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 37 --> 52
-    line [38, 39, 40, 43, 44, 46, 48, 49, 50, 51]
+    title "aic0d3r/local-ai-harness 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 37 --> 53
+    line [38, 39, 40, 43, 44, 46, 48, 49, 50, 51, 52]
 ```
 
-2026-11-23 38 → 2026-12-22 51（+13）
+2026-11-24 38 → 2026-12-23 52（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # Frihet-io/frihet-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Frihet-io/frihet-mcp) · [官网](https://www.frihet.io/en/mcp) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Frihet-io/frihet-mcp) · [官网](https://www.frihet.io/en/mcp) · 组织维护
 
 **Frihet ERP 的官方 MCP 服务器：让 AI 客户端自然语言操作企业数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Frihet-io/frihet-mcp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
     y-axis "stars" 12 --> 16
     line [13, 15, 15]
 ```
 
-2026-11-23 13 → 2026-12-22 15（+2）
+2026-11-24 13 → 2026-12-23 15（+2）
 
 
 ---

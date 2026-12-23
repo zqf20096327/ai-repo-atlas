@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hellisotherpeople/Constrained-Text-Generation-Studio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 217 --> 219
     line [218, 218]
 ```
 
-2026-12-21 218 → 2026-12-22 218（+0）
+2026-12-21 218 → 2026-12-23 218（+0）
 
 
 ---

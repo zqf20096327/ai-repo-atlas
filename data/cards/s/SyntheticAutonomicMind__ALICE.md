@@ -46,12 +46,12 @@ ALICE 是一个 Python 服务，在本机运行 Stable Diffusion 图像生成与
 ```mermaid
 xychart-beta
     title "SyntheticAutonomicMind/ALICE 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

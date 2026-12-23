@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "htsecurity/freevibe 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
+    title "htsecurity/freevibe 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-22", "2026-12-23"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-10 6 → 2026-12-22 7（+1）
+2026-12-10 6 → 2026-12-23 7（+1）
 
 
 ---

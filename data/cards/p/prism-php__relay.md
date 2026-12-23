@@ -45,12 +45,12 @@ Prism PHP 的 MCP 客户端扩展包，将 Model Context Protocol 服务器提�
 ```mermaid
 xychart-beta
     title "prism-php/relay 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 152 --> 154
     line [153, 153]
 ```
 
-2026-11-23 153 → 2026-12-22 153（+0）
+2026-11-24 153 → 2026-12-23 153（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Usmansayed/scubiee
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Usmansayed/scubiee) · [官网](https://scubiee.com) · 个人维护
+⭐ 156 · Python · Apache-2.0 · 推送 2026-10-25 · [GitHub](https://github.com/Usmansayed/scubiee) · [官网](https://scubiee.com) · 个人维护
 
 **给 AI 编码 agent 提供本地代码语义检索的上下文引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Usmansayed/scubiee 星数(近 5 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-12-04", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 148 --> 156
-    line [149, 151, 152, 155, 155]
+    x-axis ["2026-11-16", "2026-11-23", "2026-12-04", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 148 --> 157
+    line [149, 151, 152, 155, 156]
 ```
 
-2026-11-15 149 → 2026-12-22 155（+6）
+2026-11-16 149 → 2026-12-23 156（+7）
 
 
 ---

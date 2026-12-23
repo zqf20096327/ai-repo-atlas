@@ -1,6 +1,6 @@
 # BetterThanTomorrow/calva-backseat-driver
 
-⭐ 67 · Clojure · MIT · 推送 2026-12-04 · [GitHub](https://github.com/BetterThanTomorrow/calva-backseat-driver) · [官网](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva-backseat-driver) · 个人维护
+⭐ 67 · Clojure · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BetterThanTomorrow/calva-backseat-driver) · [官网](https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva-backseat-driver) · 个人维护
 
 **给 VS Code AI 代理提供 Clojure REPL 工具的扩展/MCP 服务器**
 
@@ -45,12 +45,12 @@ VS Code 扩展，将 Calva 的 Clojure 工具暴露给 AI 代理：Copilot 走 V
 ```mermaid
 xychart-beta
     title "BetterThanTomorrow/calva-backseat-driver 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
     y-axis "stars" 65 --> 68
     line [66, 67, 67]
 ```
 
-2026-11-23 66 → 2026-12-22 67（+1）
+2026-11-24 66 → 2026-12-23 67（+1）
 
 
 ---

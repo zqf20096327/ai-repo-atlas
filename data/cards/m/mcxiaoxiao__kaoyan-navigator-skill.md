@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mcxiaoxiao/kaoyan-navigator-skill 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "mcxiaoxiao/kaoyan-navigator-skill 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 39 --> 42
-    line [40, 41]
+    line [40, 41, 41]
 ```
 
-2026-11-23 40 → 2026-12-22 41（+1）
+2026-11-24 40 → 2026-12-23 41（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # RandallLiuXin/GodotMaker
 
-⭐ 567 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/RandallLiuXin/GodotMaker) · [官网](https://randallliuxin.github.io/GodotMaker/) · 个人维护 · 中文 README
+⭐ 569 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/RandallLiuXin/GodotMaker) · [官网](https://randallliuxin.github.io/GodotMaker/) · 个人维护 · 中文 README
 
 **用 AI agent 从文字想法自动生成可玩 Godot 游戏的流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RandallLiuXin/GodotMaker 星数(近 13 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 563 --> 569
-    line [564, 565, 566, 567, 568, 566, 567, 568, 565, 567, 568, 567, 567]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 563 --> 570
+    line [564, 565, 566, 567, 568, 566, 567, 568, 565, 567, 568, 567, 569]
 ```
 
-2026-11-23 564 → 2026-12-22 567（+3）
+2026-11-24 564 → 2026-12-23 569（+5）
 
 
 ---

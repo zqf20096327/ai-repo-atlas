@@ -1,6 +1,6 @@
 # fishzjp/qa-skills
 
-⭐ 74 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fishzjp/qa-skills) · [官网](https://fishzjp.github.io/qa-skills/) · 个人维护 · 中文 README
+⭐ 75 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fishzjp/qa-skills) · [官网](https://fishzjp.github.io/qa-skills/) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 装载测试工程技能的框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fishzjp/qa-skills 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 67 --> 75
-    line [68, 69, 70, 71, 72, 74, 74]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 67 --> 76
+    line [68, 69, 70, 71, 72, 74, 75]
 ```
 
-2026-11-23 68 → 2026-12-22 74（+6）
+2026-11-24 68 → 2026-12-23 75（+7）
 
 
 ---

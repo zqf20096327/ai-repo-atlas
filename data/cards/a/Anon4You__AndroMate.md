@@ -1,6 +1,6 @@
 # Anon4You/AndroMate
 
-⭐ 36 · Python · MIT · 推送 2026-06-12 · [GitHub](https://github.com/Anon4You/AndroMate) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Anon4You/AndroMate) · 个人维护
 
 **运行在 Termux 上的 Android 语音/聊天 AI 助手，可控制设备**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anon4You/AndroMate 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-06", "2026-12-23"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-11-23 34 → 2026-12-22 36（+2）
+2026-11-24 34 → 2026-12-23 36（+2）
 
 
 ---

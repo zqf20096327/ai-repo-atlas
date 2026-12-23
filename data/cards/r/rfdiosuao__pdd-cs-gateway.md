@@ -1,6 +1,6 @@
 # rfdiosuao/pdd-cs-gateway
 
-⭐ 20 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/pdd-cs-gateway) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/pdd-cs-gateway) · 个人维护 · 中文 README
 
 **拼多多客服消息网关：自动回复、人工接管与飞书通知**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rfdiosuao/pdd-cs-gateway 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-23 18 → 2026-12-22 20（+2）
+2026-11-24 18 → 2026-12-23 21（+3）
 
 
 ---

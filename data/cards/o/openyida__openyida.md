@@ -1,6 +1,6 @@
 # openyida/openyida
 
-⭐ 238 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
+⭐ 238 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openyida/openyida) · [官网](https://demo.aliwork.com/o/openyida/helpCenter) · 组织维护 · 中文 README
 
 **连接 AI 编码 agent 与宜搭的 CLI，对话式构建低代码应用**
 
@@ -47,12 +47,12 @@ OpenYida 为 AI 编码工具提供一个稳定的 openyida/yida CLI，使 agent 
 ```mermaid
 xychart-beta
     title "openyida/openyida 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-09", "2026-12-17", "2026-12-23"]
     y-axis "stars" 233 --> 239
     line [234, 236, 237, 238, 238]
 ```
 
-2026-11-23 234 → 2026-12-22 238（+4）
+2026-11-24 234 → 2026-12-23 238（+4）
 
 
 ---

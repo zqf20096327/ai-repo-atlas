@@ -1,6 +1,6 @@
 # haodehaode378/ai-paper-coach
 
-⭐ 45 · Python · 推送 2026-07-29 · [GitHub](https://github.com/haodehaode378/ai-paper-coach) · 个人维护 · 中文 README
+⭐ 46 · Python · 推送 2026-07-29 · [GitHub](https://github.com/haodehaode378/ai-paper-coach) · 个人维护 · 中文 README
 
 **给学生和研究者的 AI 论文阅读与复现助手**
 
@@ -47,12 +47,12 @@ Web 应用（Vue 3 前端 + FastAPI 后端）：输入 arXiv/PDF 链接或上传
 ```mermaid
 xychart-beta
     title "haodehaode378/ai-paper-coach 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 43 --> 46
-    line [44, 45, 45]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 43 --> 47
+    line [44, 45, 46]
 ```
 
-2026-11-23 44 → 2026-12-22 45（+1）
+2026-11-24 44 → 2026-12-23 46（+2）
 
 
 ---

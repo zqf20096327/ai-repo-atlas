@@ -1,6 +1,6 @@
 # allanjsx/awesome-ai-for-design
 
-⭐ 19 · 推送 2026-03-16 · [GitHub](https://github.com/allanjsx/awesome-ai-for-design) · [官网](https://github.com/allanjsx/awesome-ai-for-design) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-03-16 · [GitHub](https://github.com/allanjsx/awesome-ai-for-design) · [官网](https://github.com/allanjsx/awesome-ai-for-design) · 个人维护 · 中文 README
 
 **AI 设计工具策展清单：网页/图形/幻灯/视频设计工具收录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "allanjsx/awesome-ai-for-design 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

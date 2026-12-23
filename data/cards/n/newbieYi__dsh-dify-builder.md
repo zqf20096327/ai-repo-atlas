@@ -1,6 +1,6 @@
 # newbieYi/dsh-dify-builder
 
-⭐ 19 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/newbieYi/dsh-dify-builder) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/newbieYi/dsh-dify-builder) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中对话式构建本地 Dify 工作流的安装器与插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "newbieYi/dsh-dify-builder 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-23 17 → 2026-12-22 19（+2）
+2026-11-24 17 → 2026-12-23 20（+3）
 
 
 ---

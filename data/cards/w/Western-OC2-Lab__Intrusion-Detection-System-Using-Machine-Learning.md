@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-22"]
+    title "Western-OC2-Lab/Intrusion-Detection-System-Using-Machine-Learning 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-22", "2026-12-23"]
     y-axis "stars" 601 --> 605
-    line [602, 603, 602, 603, 604]
+    line [602, 603, 602, 603, 604, 604]
 ```
 
-2026-11-23 602 → 2026-12-22 604（+2）
+2026-11-24 602 → 2026-12-23 604（+2）
 
 
 ---

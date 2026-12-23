@@ -1,6 +1,6 @@
 # cohere-ai/human-feedback-paper
 
-⭐ 21 · Jupyter Notebook · 推送 2026-08-09 · [GitHub](https://github.com/cohere-ai/human-feedback-paper) · 组织维护
+⭐ 22 · Jupyter Notebook · 推送 2026-08-09 · [GitHub](https://github.com/cohere-ai/human-feedback-paper) · 组织维护
 
 **论文《Human Feedback is not Gold Standard》代码与标注数据仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cohere-ai/human-feedback-paper 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-23 21 → 2026-12-22 21（+0）
+2026-11-24 21 → 2026-12-23 22（+1）
 
 
 ---

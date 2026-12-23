@@ -1,6 +1,6 @@
 # QubridAI-Inc/qubrid-cookbook
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QubridAI-Inc/qubrid-cookbook) · [官网](https://www.qubrid.com/docs) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/QubridAI-Inc/qubrid-cookbook) · [官网](https://www.qubrid.com/docs) · 组织维护
 
 **面向开发者的 OpenAI 兼容 API 调用示例集，附每日模型价格**
 
@@ -46,12 +46,12 @@ Qubrid 平台的示例手册：以 Python、JavaScript 与 cURL 提供调用多�
 ```mermaid
 xychart-beta
     title "QubridAI-Inc/qubrid-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

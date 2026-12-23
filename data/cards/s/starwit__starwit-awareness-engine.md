@@ -1,6 +1,6 @@
 # starwit/starwit-awareness-engine
 
-⭐ 13 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/starwit/starwit-awareness-engine) · 组织维护
+⭐ 13 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/starwit/starwit-awareness-engine) · 组织维护
 
 **计算机视觉管道编排仓库：视频目标检测、跟踪与地理映射**
 
@@ -45,12 +45,12 @@ Starwit Awareness Engine 的伞形仓库，汇集文档与编排代码，链接�
 ```mermaid
 xychart-beta
     title "starwit/starwit-awareness-engine 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

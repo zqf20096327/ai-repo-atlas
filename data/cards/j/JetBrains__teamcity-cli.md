@@ -1,6 +1,6 @@
 # JetBrains/teamcity-cli
 
-⭐ 134 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JetBrains/teamcity-cli) · [官网](https://jb.gg/tc/docs) · 组织维护
+⭐ 135 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JetBrains/teamcity-cli) · [官网](https://jb.gg/tc/docs) · 组织维护
 
 **TeamCity 官方命令行客户端，支持 AI 编码代理调用**
 
@@ -47,12 +47,12 @@ JetBrains 官方的 TeamCity CLI（Go 编写），通过 REST API 覆盖 CI/CD �
 ```mermaid
 xychart-beta
     title "JetBrains/teamcity-cli 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 130 --> 135
-    line [131, 132, 133, 134, 134]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 130 --> 136
+    line [131, 132, 133, 134, 135]
 ```
 
-2026-11-23 131 → 2026-12-22 134（+3）
+2026-11-24 131 → 2026-12-23 135（+4）
 
 
 ---

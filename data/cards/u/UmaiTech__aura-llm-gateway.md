@@ -1,6 +1,6 @@
 # UmaiTech/aura-llm-gateway
 
-⭐ 13 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UmaiTech/aura-llm-gateway) · [官网](https://aura-llm.dev) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/UmaiTech/aura-llm-gateway) · [官网](https://aura-llm.dev) · 组织维护
 
 **Rust 实现的 LLM 网关：统一 Open Responses API 接入多家提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "UmaiTech/aura-llm-gateway 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 14（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # puranikyashaswin/ferrotensor
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/puranikyashaswin/ferrotensor) · [官网](https://ferrotensor.dev) · 个人维护
 
 **在自有 GPU 上预训练/微调/运行语言模型的 Rust CLI 与张量框架**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "puranikyashaswin/ferrotensor 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-23"]
     y-axis "stars" 9 --> 19
     line [10, 11, 12, 13, 17, 18, 18]
 ```
 
-2026-11-27 10 → 2026-12-22 18（+8）
+2026-11-27 10 → 2026-12-23 18（+8）
 
 
 ---

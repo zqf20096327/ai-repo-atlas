@@ -1,6 +1,6 @@
 # harnessprotocol/harness-kit
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/harnessprotocol/harness-kit) · [官网](https://harnesskit.ai) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/harnessprotocol/harness-kit) · [官网](https://harnesskit.ai) · 组织维护
 
 **AI 编码工具配置的打包与同步工具：一份配置应用到多端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harnessprotocol/harness-kit 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 10 --> 16
     line [11, 13, 14, 15, 15]
 ```
 
-2026-11-23 11 → 2026-12-22 15（+4）
+2026-11-24 11 → 2026-12-23 15（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # catmariusantor2/awesome-nsfw-ai-generators
 
-⭐ 1,362 · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/catmariusantor2/awesome-nsfw-ai-generators) · [官网](https://aicompanionexplorer.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向成年用户的 NSFW AI 工具分类清单（托管平台+本地栈）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC0-1.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

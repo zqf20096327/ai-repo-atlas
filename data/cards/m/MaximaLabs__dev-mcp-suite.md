@@ -1,6 +1,6 @@
 # MaximaLabs/dev-mcp-suite
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 96 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MaximaLabs/dev-mcp-suite) · [官网](https://maximalabs.tech) · 个人维护
 
 **给 AI 编程代理提供持久记忆、会话交接与检查点的本地 MCP 服务器套件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaximaLabs/dev-mcp-suite 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-20"]
+    x-axis ["2026-11-23", "2026-12-23"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-23 96 → 2026-12-20 96（+0）
+2026-11-23 96 → 2026-12-23 96（+0）
 
 
 ---

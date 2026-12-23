@@ -1,6 +1,6 @@
 # DarkCaster/Perpetual
 
-⭐ 11 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DarkCaster/Perpetual) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DarkCaster/Perpetual) · 个人维护
 
 **开发者的命令行 AI 编码助手：按文字描述生成与修改代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DarkCaster/Perpetual 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

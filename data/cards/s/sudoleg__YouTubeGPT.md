@@ -1,6 +1,6 @@
 # sudoleg/YouTubeGPT
 
-⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sudoleg/YouTubeGPT) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sudoleg/YouTubeGPT) · 个人维护
 
 **本地可运行的 YouTube 视频摘要与问答 Web 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sudoleg/YouTubeGPT 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-23 16 → 2026-12-22 17（+1）
+2026-11-24 16 → 2026-12-23 17（+1）
 
 
 ---

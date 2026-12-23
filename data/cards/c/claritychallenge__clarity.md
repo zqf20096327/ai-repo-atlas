@@ -1,6 +1,6 @@
 # claritychallenge/clarity
 
-⭐ 201 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/claritychallenge/clarity) · [官网](https://claritychallenge.github.io/clarity) · 组织维护
+⭐ 202 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/claritychallenge/clarity) · [官网](https://claritychallenge.github.io/clarity) · 组织维护
 
 **听障辅助与语音增强机器学习挑战赛的工具包与基线系统集合**
 
@@ -45,12 +45,12 @@ Clarity/Cadenza 系列机器学习挑战赛的支持代码库：收录历届挑�
 ```mermaid
 xychart-beta
     title "claritychallenge/clarity 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 198 --> 202
-    line [199, 200, 201, 201]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 198 --> 203
+    line [199, 200, 201, 202]
 ```
 
-2026-11-23 199 → 2026-12-22 201（+2）
+2026-11-24 199 → 2026-12-23 202（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ataturhan21/Cifar10-Image-Classification
 
-⭐ 29 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/Cifar10-Image-Classification) · 个人维护
+⭐ 29 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Cifar10-Image-Classification) · [官网](https://ataturhan21.github.io/Cifar10-Image-Classification/) · 个人维护
 
 **面向 Kaggle CIFAR-10 比赛的 CNN 图像分类训练 notebook**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ataturhan21/Cifar10-Image-Classification 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    title "SyedShaheerHussain/Ransomware-Simulation-and-Defense-Mechanism-Python-GUI 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-22", "2026-12-23"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

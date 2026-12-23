@@ -1,6 +1,6 @@
 # Dukotah/hv
 
-⭐ 8 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Dukotah/hv) · 个人维护
+⭐ 8 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Dukotah/hv) · 个人维护
 
 **为 coding agent 用户提供统一终端收件箱与多会话管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dukotah/hv 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 3 --> 9
     line [4, 7, 8, 8]
 ```
 
-2026-12-18 4 → 2026-12-22 8（+4）
+2026-12-18 4 → 2026-12-23 8（+4）
 
 
 ---

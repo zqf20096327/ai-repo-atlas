@@ -1,6 +1,6 @@
 # sweatco/archie-hq
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/sweatco/archie-hq) · 组织维护
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/sweatco/archie-hq) · 组织维护
 
 **在 Slack 中委派任务给 Claude 驱动的 AI 员工**
 
@@ -47,12 +47,12 @@ Archie 是一个运行在 Slack/CLI/GitHub 之上的 AI 员工系统：用户在
 ```mermaid
 xychart-beta
     title "sweatco/archie-hq 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-23 18 → 2026-12-22 19（+1）
+2026-11-24 18 → 2026-12-23 19（+1）
 
 
 ---

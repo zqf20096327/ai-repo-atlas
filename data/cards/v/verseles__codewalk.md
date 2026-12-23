@@ -1,6 +1,6 @@
 # verseles/codewalk
 
-⭐ 195 · Dart · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
+⭐ 195 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/verseles/codewalk) · 个人维护
 
 **在手机/桌面/浏览器远程操控 OpenCode 等 AI 编码代理的客户端**
 
@@ -46,12 +46,12 @@ CodeWalk 是面向 OpenCode、Codex、Claude Code 和 Antigravity CLI 的跨平�
 ```mermaid
 xychart-beta
     title "verseles/codewalk 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-23"]
     y-axis "stars" 190 --> 196
     line [191, 192, 193, 194, 195, 195]
 ```
 
-2026-11-23 191 → 2026-12-22 195（+4）
+2026-11-24 191 → 2026-12-23 195（+4）
 
 
 ---

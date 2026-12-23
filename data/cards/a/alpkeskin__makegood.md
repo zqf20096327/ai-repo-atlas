@@ -1,6 +1,6 @@
 # alpkeskin/makegood
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/alpkeskin/makegood) · [官网](https://www.alpkeskin.com/writing/ai-agent-api-call-dies-halfway) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/alpkeskin/makegood) · [官网](https://www.alpkeskin.com/writing/ai-agent-api-call-dies-halfway) · 个人维护
 
 **为 AI agent 的外部操作提供事务、补偿与审批的自托管服务器**
 
@@ -46,12 +46,12 @@ makegood 是一个运行在 AI agent 与其调用的 API/MCP 服务之间的自�
 ```mermaid
 xychart-beta
     title "alpkeskin/makegood 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

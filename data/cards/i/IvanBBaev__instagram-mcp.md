@@ -1,6 +1,6 @@
 # IvanBBaev/instagram-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/IvanBBaev/instagram-mcp) · [官网](https://ivanbbaev.github.io/instagram-mcp/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/IvanBBaev/instagram-mcp) · [官网](https://ivanbbaev.github.io/instagram-mcp/) · 个人维护
 
 **MCP 服务器：让 LLM agent 通过官方 API 管理 Instagram 专业账户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IvanBBaev/instagram-mcp 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-22 10（+0）
+2026-12-20 10 → 2026-12-23 10（+0）
 
 
 ---

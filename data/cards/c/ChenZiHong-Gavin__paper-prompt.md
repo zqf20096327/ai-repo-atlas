@@ -1,6 +1,6 @@
 # ChenZiHong-Gavin/paper-prompt
 
-⭐ 304 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChenZiHong-Gavin/paper-prompt) · 个人维护 · 中文 README
+⭐ 307 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ChenZiHong-Gavin/paper-prompt) · 个人维护 · 中文 README
 
 **给论文写作者的学术写作 prompt 集合（37 个，7 阶段）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChenZiHong-Gavin/paper-prompt 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 298 --> 305
-    line [299, 301, 303, 304, 304]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 298 --> 308
+    line [299, 301, 303, 304, 307]
 ```
 
-2026-12-18 299 → 2026-12-22 304（+5）
+2026-12-18 299 → 2026-12-23 307（+8）
 
 
 ---

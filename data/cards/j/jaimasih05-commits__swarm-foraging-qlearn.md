@@ -1,6 +1,6 @@
 # jaimasih05-commits/swarm-foraging-qlearn
 
-⭐ 119 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/jaimasih05-commits/swarm-foraging-qlearn) · 个人维护
+⭐ 119 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/jaimasih05-commits/swarm-foraging-qlearn) · 个人维护
 
 **多智能体 Q-Learning 觅食仿真：网格环境中研究群体涌现行为**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jaimasih05-commits/swarm-foraging-qlearn 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-23 119 → 2026-12-22 119（+0）
+2026-11-24 119 → 2026-12-23 119（+0）
 
 
 ---

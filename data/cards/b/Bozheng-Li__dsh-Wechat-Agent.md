@@ -1,6 +1,6 @@
 # Bozheng-Li/dsh-Wechat-Agent
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Bozheng-Li/dsh-Wechat-Agent) · [官网](https://www.npmjs.com/package/dsh-plugin-wechat-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 助手接入微信的插件：聊天、记忆、任务与朋友圈自动化**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

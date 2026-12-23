@@ -1,6 +1,6 @@
 # xuiltul/animaworks
 
-⭐ 269 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/xuiltul/animaworks) · 个人维护
+⭐ 269 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xuiltul/animaworks) · 个人维护
 
 **多模型 AI agent 团队运行框架：给 AI 团队分工与记忆**
 
@@ -46,12 +46,12 @@ AnimaWorks 是一个开源框架，用于运行一支由多个 AI agent 组成�
 ```mermaid
 xychart-beta
     title "xuiltul/animaworks 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-23"]
     y-axis "stars" 266 --> 270
     line [268, 267, 268, 269, 269]
 ```
 
-2026-11-23 268 → 2026-12-22 269（+1）
+2026-11-24 268 → 2026-12-23 269（+1）
 
 
 ---

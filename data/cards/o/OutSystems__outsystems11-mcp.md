@@ -1,6 +1,6 @@
 # OutSystems/outsystems11-mcp
 
-⭐ 45 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
+⭐ 45 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OutSystems/outsystems11-mcp) · 组织维护
 
 **让编程 Agent 读取和演化 OutSystems 11 应用的 MCP 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OutSystems/outsystems11-mcp 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 35 --> 46
     line [36, 37, 38, 40, 42, 44, 45, 45]
 ```
 
-2026-11-23 36 → 2026-12-22 45（+9）
+2026-11-24 36 → 2026-12-23 45（+9）
 
 
 ---

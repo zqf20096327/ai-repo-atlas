@@ -1,6 +1,6 @@
 # NTU-Siqiang-Group/AsterVec
 
-⭐ 38 · C++ · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/NTU-Siqiang-Group/AsterVec) · [官网](https://lsmvec.com) · 组织维护
+⭐ 39 · C++ · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/NTU-Siqiang-Group/AsterVec) · [官网](https://lsmvec.com) · 组织维护
 
 **面向端侧 AI 记忆与本地 RAG 的磁盘型向量检索引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NTU-Siqiang-Group/AsterVec 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-23 38 → 2026-12-22 38（+0）
+2026-11-24 38 → 2026-12-23 39（+1）
 
 
 ---

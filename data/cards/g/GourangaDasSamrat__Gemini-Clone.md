@@ -1,6 +1,6 @@
 # GourangaDasSamrat/Gemini-Clone
 
-⭐ 21 · JavaScript · MIT · 推送 2025-12-26 · [GitHub](https://github.com/GourangaDasSamrat/Gemini-Clone) · [官网](https://geminiclonebygouranga.netlify.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **网页版 Gemini 聊天界面：HTML/CSS/JS 调用 Gemini API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

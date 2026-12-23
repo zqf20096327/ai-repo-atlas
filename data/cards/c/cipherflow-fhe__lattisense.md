@@ -1,6 +1,6 @@
 # cipherflow-fhe/lattisense
 
-⭐ 17 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cipherflow-fhe/lattisense) · [官网](https://cipherflow.ai/docs/) · 组织维护
+⭐ 17 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cipherflow-fhe/lattisense) · [官网](https://cipherflow.ai/docs/) · 组织维护
 
 **全同态加密（FHE）全栈开发框架：密文上执行计算**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cipherflow-fhe/lattisense 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-23 16 → 2026-12-22 17（+1）
+2026-11-24 16 → 2026-12-23 17（+1）
 
 
 ---

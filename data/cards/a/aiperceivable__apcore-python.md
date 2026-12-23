@@ -45,12 +45,12 @@ apcore 是一个 schema 驱动的 Python 模块开发与治理运行时：开发
 ```mermaid
 xychart-beta
     title "aiperceivable/apcore-python 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

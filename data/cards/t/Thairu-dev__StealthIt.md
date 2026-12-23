@@ -1,6 +1,6 @@
 # Thairu-dev/StealthIt
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Thairu-dev/StealthIt) · [官网](https://stealthit-web.vercel.app/) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Thairu-dev/StealthIt) · [官网](https://stealthit-web.vercel.app/) · 个人维护
 
 **面向会议/面试的隐形桌面 AI 助手，防截屏检测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Thairu-dev/StealthIt 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 21（+2）
 
 
 ---

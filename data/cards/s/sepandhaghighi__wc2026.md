@@ -1,6 +1,6 @@
 # sepandhaghighi/wc2026
 
-⭐ 11 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sepandhaghighi/wc2026) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-07-30 · [GitHub](https://github.com/sepandhaghighi/wc2026) · 个人维护
 
 **用多个 LLM 预测世界杯 2026 比赛并排名的基准工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sepandhaghighi/wc2026 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-23"]
     y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    line [10, 11, 10]
 ```
 
-2026-12-10 10 → 2026-12-22 11（+1）
+2026-12-10 10 → 2026-12-23 10（+0）
 
 
 ---

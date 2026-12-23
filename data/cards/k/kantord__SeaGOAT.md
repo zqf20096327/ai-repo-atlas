@@ -1,6 +1,6 @@
 # kantord/SeaGOAT
 
-⭐ 1,320 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kantord/SeaGOAT) · [官网](https://kantord.github.io/SeaGOAT/) · 个人维护
+⭐ 1,319 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kantord/SeaGOAT) · [官网](https://kantord.github.io/SeaGOAT/) · 个人维护
 
 **本地运行的语义代码搜索引擎，向量化检索代码库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kantord/SeaGOAT 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-12", "2026-12-15", "2026-12-20", "2026-12-23"]
     y-axis "stars" 1317 --> 1321
-    line [1320, 1319, 1318, 1319, 1320, 1320]
+    line [1320, 1319, 1318, 1319, 1320, 1319]
 ```
 
-2026-11-23 1,320 → 2026-12-22 1,320（+0）
+2026-11-24 1,320 → 2026-12-23 1,319（-1）
 
 
 ---

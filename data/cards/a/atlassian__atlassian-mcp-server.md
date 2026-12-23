@@ -1,10 +1,10 @@
 # atlassian/atlassian-mcp-server
 
-⭐ 1,221 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/atlassian/atlassian-mcp-server) · [官网](https://atlassian.com/platform/rovo-mcp) · 组织维护
+⭐ 1,222 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/atlassian/atlassian-mcp-server) · [官网](https://atlassian.com/platform/rovo-mcp) · 组织维护
 
 **Atlassian 官方远程 MCP 服务器：让 AI 工具安全访问 Jira/Confluence 等**
 
-Atlassian 官方提供的云托管 Model Context Protocol 服务器，将 Jira、Confluence、Jira Service Management、Bitbucket、Compass、Loom 及 Teamwork Graph 数据实时暴露给 MCP 兼容客户端。通过 OAuth 2.1 或 API token 认证，操作遵循用户现有访问控制；支持搜索摘要、自然语言创建/更新工作项、Loom 录音检索等工具，按产品与权限组组织，delete/manage 类工具默认关闭需管理员启用。提供 Cursor、VS Code、ChatGPT、Claude 等客户端一键安装链接及多种插件打包格式。
+Atlassian 官方的 Model Context Protocol 服务器，以 Atlassian 云端托管形式运行（mcp.atlassian.com/v2/mcp），通过 OAuth 2.1 或 API token 认证，将 Jira、Confluence、Jira Service Management、Bitbucket、Compass、Loom 及 Teamwork Graph 数据接入 Claude、ChatGPT、Cursor、VS Code 等兼容客户端。工具按产品与权限组组织，采用按需发现机制减少上下文占用；支持 Agent Plugins、Claude Code、Cursor、Gemini 等多种插件打包格式，本地客户端可经 mcp-remote 代理（Node.js v18+）连接。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@ Atlassian 官方提供的云托管 Model Context Protocol 服务器，将 Jira�
 
 ## 能力要点
 
-- 云托管 MCP 服务器，OAuth 2.1 或 API token 认证，基于 Teamwork Graph
-- 覆盖 Jira/Confluence/JSM/Bitbucket/Compass/Loom 等产品的读、写、搜索、删除工具
-- 按需工具发现机制，连接时仅暴露常用 Primary 工具以节省客户端上下文
-- 提供 Cursor/VS Code/ChatGPT/Claude 一键安装及多种插件打包格式（Agent Plugins、Claude Code、Gemini CLI 等）
+- 云端托管 MCP 服务器，OAuth 2.1 或 API token 双认证
+- 覆盖 Jira/Confluence/JSM/Bitbucket/Compass/Loom/Teamwork Graph 的读写搜索工具
+- 按需工具发现机制，避免一次性下发全部工具定义
+- 多种插件打包格式：Agent Plugins/Claude Code/Cursor/Gemini CLI/MCP Registry
 
 ## 适用场景
 
-- 在 IDE 或 AI 工具中直接搜索、摘要 Jira 与 Confluence 内容
-- 用自然语言创建和更新工作项或页面
-- 从会议纪要或规格文档自动生成 Jira 工作项
-- 在编码工作流中引用 issue 并记录工时
+- 在 IDE 里引用 Jira issue 并记录工时
+- 用自然语言创建和更新 Jira 工作项或 Confluence 页面
+- 从会议纪要自动生成工作项
 
 ## 场景标签
 
- · 领域:开发者工具/项目管理集成
+ · 领域:开发者工具/AI 工具集成
 
 ## 证据(README 行号)
 
 > L5:  The official Model Context Protocol (MCP) server for Atlassian: a cloud-hosted bridge that gives your AI tools secu
 > L30: The **official Atlassian MCP Server** is a cloud-based bridge between your Atlassian Cloud site and compatible exte
-> L118: The Atlassian MCP Server also supports any **local MCP-compatible client** that can run on `localhost` and connect
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "atlassian/atlassian-mcp-server 星数(近 19 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1182 --> 1224
-    line [1185, 1186, 1191, 1194, 1195, 1198, 1201, 1204, 1206, 1208, 1212, 1214, 1215, 1216, 1217, 1220, 1221, 1220, 1221]
+    title "atlassian/atlassian-mcp-server 星数(近 20 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 1182 --> 1225
+    line [1185, 1186, 1191, 1194, 1195, 1198, 1201, 1204, 1206, 1208, 1212, 1214, 1215, 1216, 1217, 1220, 1221, 1220, 1221, 1222]
 ```
 
-2026-11-23 1,185 → 2026-12-22 1,221（+36）
+2026-11-24 1,185 → 2026-12-23 1,222（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-02 · 置信度 high · 依据 README sha `530ababe2e95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `15de06ea36e9` · [字段定义](../../DATASET.md)*

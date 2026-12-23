@@ -1,6 +1,6 @@
 # cudamgr/cudamgr
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
 
 **免 root 安装、固定与切换多个 CUDA toolkit 版本的命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cudamgr/cudamgr 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-20 13 → 2026-12-22 13（+0）
+2026-12-20 13 → 2026-12-23 13（+0）
 
 
 ---

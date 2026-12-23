@@ -1,6 +1,6 @@
 # Approaching-AI/AIMA
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/Approaching-AI/AIMA) · [官网](https://aimaservice.ai) · 组织维护 · 中文 README
+⭐ 20 · Go · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/Approaching-AI/AIMA) · [官网](https://aimaservice.ai) · 组织维护 · 中文 README
 
 **单 Go 二进制管理边缘设备 AI 推理，供 Agent 调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Approaching-AI/AIMA 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

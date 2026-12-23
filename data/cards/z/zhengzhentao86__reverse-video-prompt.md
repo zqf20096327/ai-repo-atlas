@@ -1,6 +1,6 @@
 # zhengzhentao86/reverse-video-prompt
 
-⭐ 73 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/reverse-video-prompt) · 个人维护 · 中文 README
+⭐ 74 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/reverse-video-prompt) · 个人维护 · 中文 README
 
 **短视频反推提示词的 Codex 技能：从参考片还原镜头**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhengzhentao86/reverse-video-prompt 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 67 --> 74
-    line [68, 69, 71, 72, 73, 73]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 67 --> 75
+    line [68, 69, 71, 72, 73, 74]
 ```
 
-2026-12-12 68 → 2026-12-22 73（+5）
+2026-12-12 68 → 2026-12-23 74（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # DollarDill/beads-superpowers
 
-⭐ 35 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DollarDill/beads-superpowers) · [官网](https://algocents.com/beads-superpowers/) · 个人维护
+⭐ 36 · Shell · MIT · 推送 2026-12-09 · [GitHub](https://github.com/DollarDill/beads-superpowers) · [官网](https://algocents.com/beads-superpowers/) · 个人维护
 
 **为 AI 编程 agent 提供流程纪律与跨会话任务记忆的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DollarDill/beads-superpowers 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 31 --> 37
+    line [32, 33, 34, 35, 36]
 ```
 
-2026-11-23 32 → 2026-12-22 35（+3）
+2026-11-24 32 → 2026-12-23 36（+4）
 
 
 ---

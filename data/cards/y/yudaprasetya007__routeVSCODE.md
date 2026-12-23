@@ -1,6 +1,6 @@
 # yudaprasetya007/routeVSCODE
 
-⭐ 172 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/yudaprasetya007/routeVSCODE) · [官网](https://github.com/yudaprasetya007/routeVSCODE#readme) · 个人维护
+⭐ 167 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/yudaprasetya007/routeVSCODE) · [官网](https://github.com/yudaprasetya007/routeVSCODE#readme) · 个人维护
 
 **为 VSCode Copilot Chat 提供零重载切换模型与本地代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yudaprasetya007/routeVSCODE 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 171 --> 173
-    line [172, 172]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 166 --> 173
+    line [172, 167]
 ```
 
-2026-11-23 172 → 2026-12-22 172（+0）
+2026-11-24 172 → 2026-12-23 167（-5）
 
 
 ---

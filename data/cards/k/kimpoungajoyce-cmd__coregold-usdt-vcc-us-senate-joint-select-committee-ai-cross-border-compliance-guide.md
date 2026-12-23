@@ -1,6 +1,6 @@
 # kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide
 
-⭐ 82 · 推送 2026-12-10 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 88 · 推送 2026-12-10 · [GitHub](https://github.com/kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海 SaaS/跨境团队的虚拟卡分账运营指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 0 --> 89
-    line [4, 29, 36, 58, 60, 74, 82]
+    title "kimpoungajoyce-cmd/coregold-usdt-vcc-us-senate-joint-select-committee-ai-cross-border-compliance-guide 星数(近 8 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 96
+    line [4, 29, 36, 58, 60, 74, 82, 88]
 ```
 
-2026-12-12 4 → 2026-12-22 82（+78）
+2026-12-12 4 → 2026-12-23 88（+84）
 
 
 ---

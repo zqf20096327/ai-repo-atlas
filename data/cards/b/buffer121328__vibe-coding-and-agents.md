@@ -1,6 +1,6 @@
 # buffer121328/vibe-coding-and-agents
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/buffer121328/vibe-coding-and-agents) · 个人维护 · 中文 README
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/buffer121328/vibe-coding-and-agents) · 个人维护 · 中文 README
 
 **中文 Vibe Coding 与 AI Agent 学习教程知识库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "buffer121328/vibe-coding-and-agents 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25]
+    title "buffer121328/vibe-coding-and-agents 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26]
 ```
 
-2026-11-23 22 → 2026-12-22 25（+3）
+2026-11-24 22 → 2026-12-23 26（+4）
 
 
 ---

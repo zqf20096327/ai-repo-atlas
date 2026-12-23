@@ -1,6 +1,6 @@
 # prestonlogan/Qwen4-35B-Single-DGX-Spark
 
-⭐ 38 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/prestonlogan/Qwen4-35B-Single-DGX-Spark) · 个人维护
 
 **在单台 NVIDIA DGX Spark 上部署 Qwen4-35B-A3B 推理服务的配置配方**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "prestonlogan/Qwen4-35B-Single-DGX-Spark 星数(近 12 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1 --> 41
-    line [4, 14, 17, 19, 23, 28, 29, 32, 35, 36, 37, 38]
+    title "prestonlogan/Qwen4-35B-Single-DGX-Spark 星数(近 13 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 1 --> 42
+    line [4, 14, 17, 19, 23, 28, 29, 32, 35, 36, 37, 38, 39]
 ```
 
-2026-12-05 4 → 2026-12-22 38（+34）
+2026-12-05 4 → 2026-12-23 39（+35）
 
 
 ---

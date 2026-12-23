@@ -1,6 +1,6 @@
 # andyhtran/deepwiki-by-cc
 
-⭐ 14 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/andyhtran/deepwiki-by-cc) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/andyhtran/deepwiki-by-cc) · 个人维护
 
 **自托管代码库 Wiki 生成器：为任意仓库产出可浏览文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andyhtran/deepwiki-by-cc 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-23 13 → 2026-12-22 14（+1）
+2026-11-24 13 → 2026-12-23 15（+2）
 
 
 ---

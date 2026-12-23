@@ -1,6 +1,6 @@
 # wehhew/moonbit-corpus
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/wehhew/moonbit-corpus) · [官网](https://wehhew.github.io/moonbit-corpus-site/) · 个人维护 · 中文 README
 
 **编译器与 Wasm 沙箱校验的 MoonBit 1.0 LLM 训练语料与评测集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wehhew/moonbit-corpus 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-09 4 → 2026-12-22 4（+0）
+2026-12-09 4 → 2026-12-23 4（+0）
 
 
 ---

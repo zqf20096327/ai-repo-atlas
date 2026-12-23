@@ -1,6 +1,6 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
 
 **表格基础模型的 PyTorch 定义与运行框架，覆盖训练到推理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LAMDA-Tabular/TabKit 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 13 --> 58
-    line [16, 32, 44, 55]
+    title "LAMDA-Tabular/TabKit 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 12 --> 64
+    line [16, 32, 44, 55, 60]
 ```
 
-2026-12-19 16 → 2026-12-22 55（+39）
+2026-12-19 16 → 2026-12-23 60（+44）
 
 
 ---

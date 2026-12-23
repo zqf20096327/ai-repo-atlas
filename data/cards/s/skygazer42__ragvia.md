@@ -1,6 +1,6 @@
 # skygazer42/ragvia
 
-⭐ 651 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 个人维护 · 中文 README
+⭐ 652 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/skygazer42/ragvia) · [官网](https://skygazer42.github.io/ragvia/handbook/) · 个人维护 · 中文 README
 
 **面向中文文档的企业知识库与本体管理 RAG 平台**
 
@@ -46,13 +46,13 @@ Ragvia 是一个企业级 RAG 知识库平台，覆盖文档预检、解析、�
 
 ```mermaid
 xychart-beta
-    title "skygazer42/ragvia 星数(近 9 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 627 --> 653
-    line [629, 634, 635, 636, 641, 643, 646, 647, 651]
+    title "skygazer42/ragvia 星数(近 10 点)"
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 627 --> 654
+    line [629, 634, 635, 636, 641, 643, 646, 647, 651, 652]
 ```
 
-2026-12-07 629 → 2026-12-22 651（+22）
+2026-12-07 629 → 2026-12-23 652（+23）
 
 
 ---

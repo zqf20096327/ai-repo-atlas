@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "git-jr/Projeto-Amadeus-Assistente-Android 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "git-jr/Projeto-Amadeus-Assistente-Android 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 18 --> 21
-    line [19, 20]
+    line [19, 20, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

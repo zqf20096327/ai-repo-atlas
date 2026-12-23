@@ -1,6 +1,6 @@
 # LLMQuant/llmquant-hermes
 
-⭐ 32 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/LLMQuant/llmquant-hermes) · [官网](https://llmquantdata.com) · 组织维护 · 中文 README
+⭐ 31 · MIT · 推送 2026-07-22 · [GitHub](https://github.com/LLMQuant/llmquant-hermes) · [官网](https://llmquantdata.com) · 组织维护 · 中文 README
 
 **把 Hermes agent 配置成金融分析师的技能与部署套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LLMQuant/llmquant-hermes 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-23"]
     y-axis "stars" 26 --> 33
-    line [27, 29, 30, 31, 32, 32]
+    line [27, 29, 30, 31, 32, 31]
 ```
 
-2026-11-23 27 → 2026-12-22 32（+5）
+2026-11-24 27 → 2026-12-23 31（+4）
 
 
 ---

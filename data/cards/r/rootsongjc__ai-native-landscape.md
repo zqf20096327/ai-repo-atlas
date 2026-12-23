@@ -1,6 +1,6 @@
 # rootsongjc/ai-native-landscape
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rootsongjc/ai-native-landscape) · [官网](https://landscape.jimmysong.io) · 个人维护 · 中文 README
 
 **AI Native 开源项目策展目录：600+ 项目多维评分浏览**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rootsongjc/ai-native-landscape 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-23"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-11-23 40 → 2026-12-22 43（+3）
+2026-11-24 40 → 2026-12-23 43（+3）
 
 
 ---

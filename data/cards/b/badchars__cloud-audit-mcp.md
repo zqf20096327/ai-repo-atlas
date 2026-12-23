@@ -1,6 +1,6 @@
 # badchars/cloud-audit-mcp
 
-⭐ 27 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/cloud-audit-mcp) · [官网](https://github.com/badchars/cloud-audit-mcp) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-03-14 · [GitHub](https://github.com/badchars/cloud-audit-mcp) · [官网](https://github.com/badchars/cloud-audit-mcp) · 个人维护
 
 **供 AI agent 调用的多云安全审计 MCP 服务器（AWS/Azure/GCP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "badchars/cloud-audit-mcp 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27, 27]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-14", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 22 --> 29
+    line [23, 24, 25, 26, 27, 28]
 ```
 
-2026-11-23 23 → 2026-12-22 27（+4）
+2026-11-24 23 → 2026-12-23 28（+5）
 
 
 ---

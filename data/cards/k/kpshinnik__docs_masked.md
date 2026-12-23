@@ -1,6 +1,6 @@
 # kpshinnik/docs_masked
 
-⭐ 29 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/kpshinnik/docs_masked) · [官网](https://github.com/kpshinnik/docs_masked#readme) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-08-18 · [GitHub](https://github.com/kpshinnik/docs_masked) · [官网](https://github.com/kpshinnik/docs_masked#readme) · 个人维护 · 中文 README
 
 **本地文档脱敏工具：发给 LLM 前替换个人信息，回答后还原**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kpshinnik/docs_masked 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 23 --> 30
-    line [24, 27, 29, 29]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 23 --> 31
+    line [24, 27, 29, 30]
 ```
 
-2026-11-23 24 → 2026-12-22 29（+5）
+2026-11-24 24 → 2026-12-23 30（+6）
 
 
 ---

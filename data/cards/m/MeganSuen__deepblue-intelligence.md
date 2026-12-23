@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MeganSuen/deepblue-intelligence 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-22"]
+    title "MeganSuen/deepblue-intelligence 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 8
-    line [3, 5, 7]
+    line [3, 5, 7, 7]
 ```
 
-2026-12-18 3 → 2026-12-22 7（+4）
+2026-12-18 3 → 2026-12-23 7（+4）
 
 
 ---

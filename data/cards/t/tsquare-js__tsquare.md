@@ -1,6 +1,6 @@
 # tsquare-js/tsquare
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/tsquare-js/tsquare) · [官网](https://tsquare.dev) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/tsquare-js/tsquare) · [官网](https://tsquare.dev) · 个人维护
 
 **供 LLM 撰写线框图的纯文本 DSL，渲染为 SVG/PNG**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tsquare-js/tsquare 星数(近 4 点)"
-    x-axis ["2026-11-02", "2026-12-09", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 6 --> 12
-    line [7, 10, 11, 11]
+    x-axis ["2026-11-02", "2026-12-09", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 6 --> 13
+    line [7, 10, 11, 12]
 ```
 
-2026-11-02 7 → 2026-12-22 11（+4）
+2026-11-02 7 → 2026-12-23 12（+5）
 
 
 ---

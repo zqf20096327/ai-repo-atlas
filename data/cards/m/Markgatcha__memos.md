@@ -1,6 +1,6 @@
 # Markgatcha/memos
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Markgatcha/memos) · [官网](https://context-core.dev/memos/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Markgatcha/memos) · [官网](https://context-core.dev/memos/) · 个人维护
 
 **为 AI agent 提供本地 SQLite 持久记忆层的工具**
 
@@ -46,12 +46,12 @@ MemOS 以单个 SQLite 文件为存储，为 MCP 客户端与 agent 提供跨会
 ```mermaid
 xychart-beta
     title "Markgatcha/memos 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-23"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

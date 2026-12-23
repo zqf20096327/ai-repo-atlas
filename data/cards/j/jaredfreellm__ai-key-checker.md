@@ -1,6 +1,6 @@
 # jaredfreellm/ai-key-checker
 
-⭐ 104 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jaredfreellm/ai-key-checker) · 个人维护
+⭐ 80 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jaredfreellm/ai-key-checker) · 个人维护
 
 **给需要验证 AI 供应商 API key 的人检查 key 是否有效**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaredfreellm/ai-key-checker 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-12-19", "2026-12-23"]
+    y-axis "stars" 78 --> 106
+    line [104, 80]
 ```
 
-2026-12-19 104 → 2026-12-22 104（+0）
+2026-12-19 104 → 2026-12-23 80（-24）
 
 
 ---

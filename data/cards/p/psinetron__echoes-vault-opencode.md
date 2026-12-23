@@ -44,13 +44,13 @@ EchoesVault 的 OpenCode 适配器：将架构决策、验证过的修复、每�
 
 ```mermaid
 xychart-beta
-    title "psinetron/echoes-vault-opencode 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    title "psinetron/echoes-vault-opencode 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-22", "2026-12-23"]
     y-axis "stars" 158 --> 162
-    line [159, 160, 161]
+    line [159, 160, 161, 161]
 ```
 
-2026-11-23 159 → 2026-12-22 161（+2）
+2026-11-24 159 → 2026-12-23 161（+2）
 
 
 ---

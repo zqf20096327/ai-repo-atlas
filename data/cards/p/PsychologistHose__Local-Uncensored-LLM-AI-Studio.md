@@ -1,6 +1,6 @@
 # PsychologistHose/Local-Uncensored-LLM-AI-Studio
 
-⭐ 103 · 推送 2026-12-18 · [GitHub](https://github.com/PsychologistHose/Local-Uncensored-LLM-AI-Studio) · 个人维护
+⭐ 68 · 推送 2026-12-18 · [GitHub](https://github.com/PsychologistHose/Local-Uncensored-LLM-AI-Studio) · 个人维护
 
 **本地离线运行 LLM 与图像、视频生成模型的桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PsychologistHose/Local-Uncensored-LLM-AI-Studio 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 97 --> 104
-    line [98, 101, 103, 103]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 65 --> 106
+    line [98, 101, 103, 68]
 ```
 
-2026-12-18 98 → 2026-12-22 103（+5）
+2026-12-18 98 → 2026-12-23 68（-30）
 
 
 ---

@@ -1,6 +1,6 @@
 # stoyan-stoyanov/wavefunction
 
-⭐ 24 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stoyan-stoyanov/wavefunction) · [官网](https://www.wavefunction.si) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/stoyan-stoyanov/wavefunction) · [官网](https://www.wavefunction.si) · 个人维护
 
 **macOS/Linux 桌面编码 agent：并行子任务与独立桌面**
 
@@ -47,12 +47,12 @@ Tauri 桌面应用，内置编码 agent：每个聊天是独立会话（各自�
 ```mermaid
 xychart-beta
     title "stoyan-stoyanov/wavefunction 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-13", "2026-12-23"]
     y-axis "stars" 20 --> 25
     line [21, 22, 23, 24, 24]
 ```
 
-2026-11-23 21 → 2026-12-22 24（+3）
+2026-11-24 21 → 2026-12-23 24（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # JunyangLian/SourceLoom
 
-⭐ 122 · Python · 推送 2026-12-19 · [GitHub](https://github.com/JunyangLian/SourceLoom) · [官网](https://yangzz.online/SourceLoom/) · 个人维护 · 中文 README
+⭐ 104 · Python · 推送 2026-12-22 · [GitHub](https://github.com/JunyangLian/SourceLoom) · [官网](https://yangzz.online/SourceLoom/) · 个人维护 · 中文 README
 
 **Windows 本地优先个人知识工作台：收集解析文档，答案可溯源核对**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JunyangLian/SourceLoom 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-23"]
     y-axis "stars" 11 --> 132
-    line [21, 121, 122, 122]
+    line [21, 121, 122, 104]
 ```
 
-2026-12-14 21 → 2026-12-22 122（+101）
+2026-12-14 21 → 2026-12-23 104（+83）
 
 
 ---

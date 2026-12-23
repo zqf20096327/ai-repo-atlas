@@ -1,6 +1,6 @@
 # bobuk/pi-jewter
 
-⭐ 9 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bobuk/pi-jewter) · [官网](https://www.npmjs.com/package/pi-jewter) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/bobuk/pi-jewter) · [官网](https://www.npmjs.com/package/pi-jewter) · 个人维护
 
 **Pi 编码代理的模型路由扩展：按任务与角色自动选模型**
 
@@ -46,12 +46,12 @@ Jewter 是 Pi 编码代理的扩展插件，在会话推进时用 Jev 分类器�
 ```mermaid
 xychart-beta
     title "bobuk/pi-jewter 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 4 --> 10
-    line [5, 6, 7, 9, 9]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 9, 10]
 ```
 
-2026-11-26 5 → 2026-12-22 9（+4）
+2026-11-26 5 → 2026-12-23 10（+5）
 
 
 ---

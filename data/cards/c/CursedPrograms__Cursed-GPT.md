@@ -1,6 +1,6 @@
 # CursedPrograms/Cursed-GPT
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/CursedPrograms/Cursed-GPT) · [官网](https://cursedprograms.github.io/cursedgpt-pr/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/CursedPrograms/Cursed-GPT) · [官网](https://cursedprograms.github.io/cursedgpt-pr/) · 个人维护
 
 **交互式 GPT-2 文本生成脚本，支持终端与 Flask 网页运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CursedPrograms/Cursed-GPT 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

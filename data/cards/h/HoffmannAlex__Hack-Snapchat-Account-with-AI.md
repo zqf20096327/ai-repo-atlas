@@ -1,6 +1,6 @@
 # HoffmannAlex/Hack-Snapchat-Account-with-AI
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/HoffmannAlex/Hack-Snapchat-Account-with-AI) · [官网](https://www.passwordrevelator.net/en/passdecoder) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向授权测试的 Snapchat 密码强度评估工具**
 
@@ -11,7 +11,7 @@ README 自述为网络安全训练用途的密码评估工具，围绕 Snapchat 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

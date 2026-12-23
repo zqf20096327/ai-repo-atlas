@@ -1,6 +1,6 @@
 # victormunoz-sec/tokenscalpel
 
-⭐ 11 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/tokenscalpel) · 个人维护
+⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/victormunoz-sec/tokenscalpel) · 个人维护
 
 **面向 AI 编码代理的 token 削减 CLI：结构性大纲与日志压缩**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "victormunoz-sec/tokenscalpel 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 5 --> 12
-    line [6, 11, 11]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 5 --> 13
+    line [6, 11, 12]
 ```
 
-2026-12-09 6 → 2026-12-22 11（+5）
+2026-12-09 6 → 2026-12-23 12（+6）
 
 
 ---

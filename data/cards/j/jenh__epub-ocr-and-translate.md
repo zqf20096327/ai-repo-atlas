@@ -1,6 +1,6 @@
 # jenh/epub-ocr-and-translate
 
-⭐ 45 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jenh/epub-ocr-and-translate) · [官网](https://sevenminuteserver.com/post/2019-10-17-machine-translation-on-a-budget-google-colab-and-aws-spot-instances-with-opennmt-py/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jenh/epub-ocr-and-translate) · [官网](https://sevenminuteserver.com/post/2019-10-17-machine-translation-on-a-budget-google-colab-and-aws-spot-instances-with-opennmt-py/) · 个人维护
 
 **本地优先的 PDF/EPUB OCR 翻译与双语书制作工具包**
 
@@ -46,12 +46,12 @@ eoat 是一个 Python CLI 工具链：读取扫描版或数字版 PDF/EPUB，用
 ```mermaid
 xychart-beta
     title "jenh/epub-ocr-and-translate 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-22"]
+    x-axis ["2026-12-05", "2026-12-23"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-12-05 45 → 2026-12-22 45（+0）
+2026-12-05 45 → 2026-12-23 45（+0）
 
 
 ---

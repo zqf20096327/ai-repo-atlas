@@ -1,6 +1,6 @@
 # Kisahime/promptmaker
 
-⭐ 14 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/Kisahime/promptmaker) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Kisahime/promptmaker) · 个人维护
 
 **本地桌面工作室：把想法整理成面向图像/视频模型的提示词**
 
@@ -47,12 +47,12 @@ PromptMaker 是一个运行在本地的桌面应用：用户用自然语言描�
 ```mermaid
 xychart-beta
     title "Kisahime/promptmaker 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-23"]
     y-axis "stars" 9 --> 15
     line [10, 11, 13, 14, 14]
 ```
 
-2026-11-23 10 → 2026-12-22 14（+4）
+2026-11-24 10 → 2026-12-23 14（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhyd1997/poros
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zhyd1997/poros) · [官网](https://poros-mcp.vercel.app) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zhyd1997/poros) · [官网](https://poros-mcp.vercel.app) · 个人维护
 
 **面向 AI agent 的多来源职位搜索引擎，支持 MCP 接入**
 
@@ -45,12 +45,12 @@ Poros 是一个可扩展的多数据源职位搜索引擎（v0.3.2），提供 C
 ```mermaid
 xychart-beta
     title "zhyd1997/poros 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 4 --> 14
-    line [5, 7, 11, 12, 13, 13]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 4 --> 15
+    line [5, 7, 11, 12, 13, 14]
 ```
 
-2026-12-09 5 → 2026-12-22 13（+8）
+2026-12-09 5 → 2026-12-23 14（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # iflytek/astron-harness-tutorial
 
-⭐ 364 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
+⭐ 364 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/iflytek/astron-harness-tutorial) · [官网](https://astronclaw-tutorial.space/) · 组织维护 · 中文 README
 
 **科大讯飞 AStudio/Loomy/AstronClaw 三款 AI 产品的双语教程站**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iflytek/astron-harness-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 363 --> 366
     line [365, 364, 364]
 ```
 
-2026-11-23 365 → 2026-12-22 364（-1）
+2026-11-24 365 → 2026-12-23 364（-1）
 
 
 ---

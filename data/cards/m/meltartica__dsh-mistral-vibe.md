@@ -1,6 +1,6 @@
 # meltartica/dsh-mistral-vibe
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meltartica/dsh-mistral-vibe) · [官网](https://www.npmjs.com/package/dsh-mistral-vibe) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/meltartica/dsh-mistral-vibe) · [官网](https://www.npmjs.com/package/dsh-mistral-vibe) · 个人维护
 
 **为 DeepSeek Harness 接入 Mistral La Plateforme 的模型提供插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "meltartica/dsh-mistral-vibe 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-05 3 → 2026-12-22 5（+2）
+2026-12-05 3 → 2026-12-23 6（+3）
 
 
 ---

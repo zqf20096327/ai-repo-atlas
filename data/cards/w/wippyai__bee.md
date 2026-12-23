@@ -1,6 +1,6 @@
 # wippyai/bee
 
-⭐ 10 · Lua · MIT · 推送 2026-12-21 · [GitHub](https://github.com/wippyai/bee) · [官网](https://bee.wippy.ai) · 组织维护
+⭐ 10 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wippyai/bee) · [官网](https://bee.wippy.ai) · 组织维护
 
 **给开发者集中托管和编排多个编码 agent 的工作区**
 
@@ -46,12 +46,12 @@ Bee 是一个持久化的分布式工作区，运行在 Wippy 运行时上，把
 ```mermaid
 xychart-beta
     title "wippyai/bee 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-10-18", "2026-12-17", "2026-12-23"]
     y-axis "stars" 3 --> 11
     line [4, 10, 10]
 ```
 
-2026-10-18 4 → 2026-12-22 10（+6）
+2026-10-18 4 → 2026-12-23 10（+6）
 
 
 ---

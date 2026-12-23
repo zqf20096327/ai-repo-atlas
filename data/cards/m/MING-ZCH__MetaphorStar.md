@@ -1,6 +1,6 @@
 # MING-ZCH/MetaphorStar
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/MING-ZCH/MetaphorStar) · [官网](https://metaphorstar.github.io/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MING-ZCH/MetaphorStar) · [官网](https://metaphorstar.github.io/) · 个人维护
 
 **图像隐喻理解的视觉强化学习框架：数据集、基准与模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MING-ZCH/MetaphorStar 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-23 12 → 2026-12-22 11（-1）
+2026-11-24 12 → 2026-12-23 11（-1）
 
 
 ---

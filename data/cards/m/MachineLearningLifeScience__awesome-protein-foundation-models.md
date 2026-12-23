@@ -1,6 +1,6 @@
 # MachineLearningLifeScience/awesome-protein-foundation-models
 
-⭐ 12 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MachineLearningLifeScience/awesome-protein-foundation-models) · [官网](https://www.sciencedirect.com/science/article/pii/S0959440X25000223) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MachineLearningLifeScience/awesome-protein-foundation-models) · [官网](https://www.sciencedirect.com/science/article/pii/S0959440X25000223) · 个人维护
 
 **蛋白质基础模型与生成模型的论文策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MachineLearningLifeScience/awesome-protein-foundation-models 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-05", "2026-12-17", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-05 11 → 2026-12-22 12（+1）
+2026-12-05 11 → 2026-12-23 12（+1）
 
 
 ---

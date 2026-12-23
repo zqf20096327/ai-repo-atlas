@@ -1,6 +1,6 @@
 # aws-samples/sample-connector-for-bedrock
 
-⭐ 104 · TypeScript · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
+⭐ 104 · TypeScript · MIT-0 · 推送 2026-12-22 · [GitHub](https://github.com/aws-samples/sample-connector-for-bedrock) · [官网](https://aws-samples.github.io/sample-connector-for-bedrock/) · 组织维护
 
 **面向 AWS 用户的 Bedrock API 转发与虚拟密钥管理工具**
 
@@ -46,12 +46,12 @@ AWS 示例仓库提供的 API 转发工具，将请求转发到 Amazon Bedrock �
 ```mermaid
 xychart-beta
     title "aws-samples/sample-connector-for-bedrock 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-23 104 → 2026-12-22 104（+0）
+2026-11-24 104 → 2026-12-23 104（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # EternalNight996/autokill-purge
 
-⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/EternalNight996/autokill-purge) · [官网](https://www.npmjs.com/package/autokill-purge) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/EternalNight996/autokill-purge) · [官网](https://www.npmjs.com/package/autokill-purge) · 个人维护 · 中文 README
 
 **面向 DSH/MengBot/AutoKill 三宿主的补丁控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EternalNight996/autokill-purge 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 6 --> 19
-    line [7, 9, 11, 13, 14, 16, 17, 18, 18]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 6 --> 20
+    line [7, 9, 11, 13, 14, 16, 17, 18, 19]
 ```
 
-2026-11-23 7 → 2026-12-22 18（+11）
+2026-11-24 7 → 2026-12-23 19（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # chenlongapps/opencode-token-usage
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/chenlongapps/opencode-token-usage) · [官网](https://www.npmjs.com/package/@chenlongapps/opencode-token-usage) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chenlongapps/opencode-token-usage) · [官网](https://www.npmjs.com/package/@chenlongapps/opencode-token-usage) · 个人维护 · 中文 README
 
 **OpenCode 2 终端插件：监控会话树 token 用量与成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chenlongapps/opencode-token-usage 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-11-30", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-10-29", "2026-11-30", "2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 12
     line [3, 10, 11, 11]
 ```
 
-2026-10-29 3 → 2026-12-22 11（+8）
+2026-10-29 3 → 2026-12-23 11（+8）
 
 
 ---

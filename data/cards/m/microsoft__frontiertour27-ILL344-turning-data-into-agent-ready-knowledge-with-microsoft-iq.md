@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL344-turning-data-into-agent-ready-knowledge-with-microsoft-iq 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

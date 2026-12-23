@@ -1,6 +1,6 @@
 # neuml/txtai.py
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.py) · 组织维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.py) · 组织维护
 
 **txtai API 的 Python 客户端绑定库**
 
@@ -45,12 +45,12 @@ txtai 是面向语义搜索、LLM 编排与语言模型工作流的 AI 框架，
 ```mermaid
 xychart-beta
     title "neuml/txtai.py 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

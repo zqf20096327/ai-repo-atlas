@@ -1,6 +1,6 @@
 # microsoft/art-msra
 
-⭐ 382 · Jupyter Notebook · MIT · 推送 2026-04-08 · [GitHub](https://github.com/microsoft/art-msra) · 组织维护
+⭐ 382 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/art-msra) · 组织维护
 
 **多层透明图像生成模型 ART 的官方仓库（权重与代码已撤除）**
 
@@ -43,12 +43,12 @@ CVPR 2025 论文 ART（Anonymous Region Transformer）官方仓库：基于全�
 ```mermaid
 xychart-beta
     title "microsoft/art-msra 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-23"]
     y-axis "stars" 379 --> 383
     line [381, 380, 381, 382, 382]
 ```
 
-2026-11-23 381 → 2026-12-22 382（+1）
+2026-11-24 381 → 2026-12-23 382（+1）
 
 
 ---

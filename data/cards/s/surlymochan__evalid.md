@@ -45,13 +45,13 @@ evalid 是面向编码 agent 的运行时验证工具：测试运行时对文件
 
 ```mermaid
 xychart-beta
-    title "surlymochan/evalid 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    title "surlymochan/evalid 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-18 10 → 2026-12-22 11（+1）
+2026-12-18 10 → 2026-12-23 11（+1）
 
 
 ---

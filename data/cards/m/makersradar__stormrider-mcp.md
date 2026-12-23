@@ -1,6 +1,6 @@
 # makersradar/stormrider-mcp
 
-⭐ 8 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/makersradar/stormrider-mcp) · [官网](https://makersradar.github.io/stormrider-mcp/) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/makersradar/stormrider-mcp) · [官网](https://makersradar.github.io/stormrider-mcp/) · 个人维护
 
 **给 MCP agent 提供 Windows 桌面实时视觉与操作的本地服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "makersradar/stormrider-mcp 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "makersradar/stormrider-mcp 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 3 --> 10
-    line [4, 6, 9, 8]
+    line [4, 6, 9, 8, 9]
 ```
 
-2026-12-19 4 → 2026-12-22 8（+4）
+2026-12-19 4 → 2026-12-23 9（+5）
 
 
 ---

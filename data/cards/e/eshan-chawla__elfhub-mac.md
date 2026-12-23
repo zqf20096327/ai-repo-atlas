@@ -1,6 +1,6 @@
 # eshan-chawla/elfhub-mac
 
-⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/eshan-chawla/elfhub-mac) · [官网](https://elfhub.ai/os) · 个人维护
+⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/eshan-chawla/elfhub-mac) · [官网](https://elfhub.ai/os) · 个人维护
 
 **macOS 桌面 AI agent：看屏对话、标注指示、逐步代操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "eshan-chawla/elfhub-mac 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-23 4 → 2026-12-22 4（+0）
+2026-11-24 4 → 2026-12-23 4（+0）
 
 
 ---

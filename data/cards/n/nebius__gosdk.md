@@ -1,6 +1,6 @@
 # nebius/gosdk
 
-⭐ 17 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nebius/gosdk) · [官网](https://nebius.com) · 组织维护
+⭐ 17 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nebius/gosdk) · [官网](https://nebius.com) · 组织维护
 
 **Nebius AI Cloud 的 Go 客户端 SDK：管理云资源与鉴权**
 
@@ -45,12 +45,12 @@ Nebius AI Cloud 官方 Go SDK，基于 gRPC 封装 nebius.com 全部 API，供�
 ```mermaid
 xychart-beta
     title "nebius/gosdk 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

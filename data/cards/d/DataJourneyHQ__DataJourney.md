@@ -1,6 +1,6 @@
 # DataJourneyHQ/DataJourney
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
 
 **开源 AI 与数据系统设计的教学环境与工作流工具包**
 
@@ -45,12 +45,12 @@ DataJourney 将数据与 AI 系统设计组织为一系列可运行的工作流�
 ```mermaid
 xychart-beta
     title "DataJourneyHQ/DataJourney 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-23"]
     y-axis "stars" 90 --> 95
     line [91, 92, 94, 94]
 ```
 
-2026-11-23 91 → 2026-12-22 94（+3）
+2026-11-24 91 → 2026-12-23 94（+3）
 
 
 ---

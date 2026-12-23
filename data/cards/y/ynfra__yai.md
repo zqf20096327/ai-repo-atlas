@@ -1,6 +1,6 @@
 # ynfra/yai
 
-⭐ 15 · Shell · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ynfra/yai) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ynfra/yai) · 个人维护
 
 **自托管 Docker 化 AI 基础设施栈：单一 CLI 编排十余个服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ynfra/yai 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

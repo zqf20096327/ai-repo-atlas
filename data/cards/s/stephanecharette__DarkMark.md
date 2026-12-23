@@ -1,6 +1,6 @@
 # stephanecharette/DarkMark
 
-⭐ 233 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/stephanecharette/DarkMark) · [官网](https://www.ccoderun.ca/darkmark/Summary.html) · 个人维护
+⭐ 234 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/stephanecharette/DarkMark) · [官网](https://www.ccoderun.ca/darkmark/Summary.html) · 个人维护
 
 **为 Darknet/YOLO 标注图像的 C++ 桌面工具**
 
@@ -45,12 +45,12 @@ C++ GUI 图像标注工具，面向使用 Darknet 神经网络框架的用户：
 ```mermaid
 xychart-beta
     title "stephanecharette/DarkMark 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 232 --> 235
-    line [234, 233, 233]
+    line [234, 233, 234]
 ```
 
-2026-11-23 234 → 2026-12-22 233（-1）
+2026-11-24 234 → 2026-12-23 234（+0）
 
 
 ---

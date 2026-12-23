@@ -1,6 +1,6 @@
 # Himanshu-Sangshetti/knowledge-factory
 
-⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Himanshu-Sangshetti/knowledge-factory) · 个人维护
 
 **让团队 agent 从每次纠正中沉淀知识的 LangChain 工厂**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Himanshu-Sangshetti/knowledge-factory 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22"]
+    title "Himanshu-Sangshetti/knowledge-factory 星数(近 5 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-13 3 → 2026-12-22 6（+3）
+2026-12-13 3 → 2026-12-23 6（+3）
 
 
 ---

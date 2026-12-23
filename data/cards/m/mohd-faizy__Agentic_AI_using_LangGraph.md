@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mohd-faizy/Agentic_AI_using_LangGraph 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-23 51 → 2026-12-22 51（+0）
+2026-11-24 51 → 2026-12-23 51（+0）
 
 
 ---

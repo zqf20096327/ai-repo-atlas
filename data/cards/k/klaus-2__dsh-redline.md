@@ -1,6 +1,6 @@
 # klaus-2/dsh-redline
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/klaus-2/dsh-redline) · [官网](https://www.npmjs.com/package/dsh-redline) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/klaus-2/dsh-redline) · [官网](https://www.npmjs.com/package/dsh-redline) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 用户的浏览器可视化反馈与设计评审插件**
 
@@ -46,12 +46,12 @@ dsh-redline 是 DeepSeek Harness 的插件，在 harness 浏览器渲染的页�
 ```mermaid
 xychart-beta
     title "klaus-2/dsh-redline 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 16
     line [4, 6, 7, 8, 9, 10, 11, 14, 15, 15]
 ```
 
-2026-11-23 4 → 2026-12-22 15（+11）
+2026-11-24 4 → 2026-12-23 15（+11）
 
 
 ---

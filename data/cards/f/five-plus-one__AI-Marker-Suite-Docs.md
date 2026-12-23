@@ -1,6 +1,6 @@
 # five-plus-one/AI-Marker-Suite-Docs
 
-⭐ 12 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/five-plus-one/AI-Marker-Suite-Docs) · [官网](https://aimarking.five-plus-one.com/) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/five-plus-one/AI-Marker-Suite-Docs) · [官网](https://aimarking.five-plus-one.com/) · 个人维护 · 中文 README
 
 **AI 批改助手的文档站：查找脚本安装、评分设置与平台阅卷步骤**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "five-plus-one/AI-Marker-Suite-Docs 星数(近 4 点)"
-    x-axis ["2026-11-20", "2026-12-07", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-20", "2026-12-07", "2026-12-13", "2026-12-23"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-20 10 → 2026-12-22 12（+2）
+2026-11-20 10 → 2026-12-23 12（+2）
 
 
 ---

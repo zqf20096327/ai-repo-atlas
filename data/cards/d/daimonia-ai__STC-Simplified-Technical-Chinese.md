@@ -1,6 +1,6 @@
 # daimonia-ai/STC-Simplified-Technical-Chinese
 
-⭐ 136 · JavaScript · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/daimonia-ai/STC-Simplified-Technical-Chinese) · [官网](https://daimonia.ai/open-source/stc/?utm_source=github&utm_medium=repository&utm_campaign=stc) · 组织维护 · 中文 README
+⭐ 137 · JavaScript · CC-BY-4.0 · 推送 2026-12-15 · [GitHub](https://github.com/daimonia-ai/STC-Simplified-Technical-Chinese) · [官网](https://daimonia.ai/open-source/stc/?utm_source=github&utm_medium=repository&utm_campaign=stc) · 组织维护 · 中文 README
 
 **给 AI 用的中文写作规范：规则、词表与检查工具**
 
@@ -46,12 +46,12 @@ STC 提供供 AI 生成、审阅和改写中文使用的表达规则、词表与
 ```mermaid
 xychart-beta
     title "daimonia-ai/STC-Simplified-Technical-Chinese 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 129 --> 137
-    line [130, 131, 133, 135, 134, 133, 134, 135, 136, 136]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-17", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 129 --> 138
+    line [130, 131, 133, 135, 134, 133, 134, 135, 136, 137]
 ```
 
-2026-11-23 130 → 2026-12-22 136（+6）
+2026-11-24 130 → 2026-12-23 137（+7）
 
 
 ---

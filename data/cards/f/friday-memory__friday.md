@@ -1,6 +1,6 @@
 # friday-memory/friday
 
-⭐ 67 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/friday-memory/friday) · [官网](https://pypi.org/project/friday-memory/) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/friday-memory/friday) · [官网](https://pypi.org/project/friday-memory/) · 组织维护
 
 **为 AI 编程 agent 提供跨会话持久记忆层的自托管服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "friday-memory/friday 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 66 --> 69
     line [68, 67, 67]
 ```
 
-2026-11-23 68 → 2026-12-22 67（-1）
+2026-11-24 68 → 2026-12-23 67（-1）
 
 
 ---

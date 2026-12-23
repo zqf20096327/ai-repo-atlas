@@ -1,6 +1,6 @@
 # realcodebear/qwen4-35b-rtx-4070-ti-super
 
-⭐ 8 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super) · [官网](https://realcodebear.github.io/qwen4-35b-rtx-4070-ti-super/) · 组织维护
+⭐ 9 · HTML · 推送 2026-12-11 · [GitHub](https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super) · [官网](https://realcodebear.github.io/qwen4-35b-rtx-4070-ti-super/) · 组织维护
 
 **在单张 16GB 显卡上运行 Qwen4-35B 的实操笔记与脚本合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "realcodebear/qwen4-35b-rtx-4070-ti-super 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 6, 7, 8]
+    title "realcodebear/qwen4-35b-rtx-4070-ti-super 星数(近 6 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 6, 7, 8, 9]
 ```
 
-2026-12-13 3 → 2026-12-22 8（+5）
+2026-12-13 3 → 2026-12-23 9（+6）
 
 
 ---

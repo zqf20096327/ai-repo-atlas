@@ -1,6 +1,6 @@
 # DaoCloud/DaoCloud-docs
 
-⭐ 206 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/DaoCloud/DaoCloud-docs) · [官网](https://docs.daocloud.io) · 组织维护 · 中文 README
+⭐ 206 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/DaoCloud/DaoCloud-docs) · [官网](https://docs.daocloud.io) · 组织维护 · 中文 README
 
 **DaoCloud 云原生与 AI 服务官方文档站仓库**
 
@@ -46,12 +46,12 @@ DaoCloud 的文档仓库，内容覆盖其 Kubernetes 与 AI 服务的使用文�
 ```mermaid
 xychart-beta
     title "DaoCloud/DaoCloud-docs 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-23"]
     y-axis "stars" 203 --> 208
     line [204, 205, 206, 207, 206, 206]
 ```
 
-2026-11-23 204 → 2026-12-22 206（+2）
+2026-11-24 204 → 2026-12-23 206（+2）
 
 
 ---

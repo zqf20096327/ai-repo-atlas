@@ -1,6 +1,6 @@
 # Dsadd4/AgentFigureGallery
 
-⭐ 240 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://huggingface.co/datasets/dsadd4/AgentFigureGallery) · 个人维护 · 中文 README
+⭐ 254 · Python · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Dsadd4/AgentFigureGallery) · [官网](https://huggingface.co/datasets/dsadd4/AgentFigureGallery) · 个人维护 · 中文 README
 
 **给编程 agent 的科研绘图参考库技能：供其生成出版级图表**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dsadd4/AgentFigureGallery 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 176 --> 245
-    line [184, 185, 186, 188, 189, 190, 189, 190, 181, 198, 207, 216, 227, 240]
+    title "Dsadd4/AgentFigureGallery 星数(近 15 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 174 --> 261
+    line [184, 185, 186, 188, 189, 190, 189, 190, 181, 198, 207, 216, 227, 240, 254]
 ```
 
-2026-11-23 184 → 2026-12-22 240（+56）
+2026-11-24 184 → 2026-12-23 254（+70）
 
 
 ---

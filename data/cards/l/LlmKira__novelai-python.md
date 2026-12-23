@@ -1,6 +1,6 @@
 # LlmKira/novelai-python
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LlmKira/novelai-python) · [官网](https://novelai.net) · 个人维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LlmKira/novelai-python) · [官网](https://novelai.net) · 个人维护
 
 **访问 NovelAI API 的 Python SDK：生成图片/文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LlmKira/novelai-python 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 49 --> 54
+    line [50, 51, 52, 53]
 ```
 
-2026-11-23 50 → 2026-12-22 52（+2）
+2026-11-24 50 → 2026-12-23 53（+3）
 
 
 ---

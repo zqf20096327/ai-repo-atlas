@@ -1,6 +1,6 @@
 # SujalXplores/v0.diy
 
-⭐ 172 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SujalXplores/v0.diy) · [官网](https://v0-diy.vercel.app) · 个人维护
+⭐ 172 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SujalXplores/v0.diy) · [官网](https://v0-diy.vercel.app) · 个人维护
 
 **自托管的 v0.app 克隆：自然语言生成 React 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SujalXplores/v0.diy 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 171 --> 174
     line [173, 172, 172]
 ```
 
-2026-11-23 173 → 2026-12-22 172（-1）
+2026-11-24 173 → 2026-12-23 172（-1）
 
 
 ---

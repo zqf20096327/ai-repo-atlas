@@ -1,6 +1,6 @@
 # baodq97/tencentdb-agent-memory
 
-⭐ 12 · JavaScript · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/baodq97/tencentdb-agent-memory) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/baodq97/tencentdb-agent-memory) · 个人维护
 
 **Claude Code 四层长期记忆插件，本地 FTS5+向量混合召回**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baodq97/tencentdb-agent-memory 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-23 13 → 2026-12-22 12（-1）
+2026-11-24 13 → 2026-12-23 12（-1）
 
 
 ---

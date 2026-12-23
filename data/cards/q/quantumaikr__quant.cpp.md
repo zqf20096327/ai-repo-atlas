@@ -1,6 +1,6 @@
 # quantumaikr/quant.cpp
 
-⭐ 405 · C · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/quantumaikr/quant.cpp) · 组织维护
+⭐ 404 · C · Apache-2.0 · 推送 2026-04-26 · [GitHub](https://github.com/quantumaikr/quant.cpp) · 组织维护
 
 **纯 C 实现的 LLM 推理库：KV 缓存压缩实现长上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "quantumaikr/quant.cpp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 404 --> 407
-    line [406, 405, 405]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 403 --> 407
+    line [406, 405, 404]
 ```
 
-2026-11-23 406 → 2026-12-22 405（-1）
+2026-11-24 406 → 2026-12-23 404（-2）
 
 
 ---

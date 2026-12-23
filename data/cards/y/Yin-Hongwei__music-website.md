@@ -1,6 +1,6 @@
 # Yin-Hongwei/music-website
 
-⭐ 6,786 · Vue · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Yin-Hongwei/music-website) · 个人维护 · 中文 README
+⭐ 6,785 · Vue · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Yin-Hongwei/music-website) · 个人维护 · 中文 README
 
 **给音乐网站使用者的全栈音乐平台，含 AI 作曲工坊**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yin-Hongwei/music-website 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22"]
+    title "Yin-Hongwei/music-website 星数(近 7 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 6779 --> 6787
-    line [6780, 6782, 6783, 6785, 6784, 6786]
+    line [6780, 6782, 6783, 6785, 6784, 6786, 6785]
 ```
 
-2026-12-12 6,780 → 2026-12-22 6,786（+6）
+2026-12-12 6,780 → 2026-12-23 6,785（+5）
 
 
 ---

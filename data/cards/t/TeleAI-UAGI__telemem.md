@@ -1,6 +1,6 @@
 # TeleAI-UAGI/telemem
 
-⭐ 498 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
+⭐ 499 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
 
 **Agent 长期记忆管理层：多角色隔离记忆与视频多模态记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TeleAI-UAGI/telemem 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-22"]
-    y-axis "stars" 494 --> 499
-    line [495, 496, 495, 496, 497, 498, 498]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-23"]
+    y-axis "stars" 494 --> 500
+    line [495, 496, 495, 496, 497, 498, 499]
 ```
 
-2026-11-23 495 → 2026-12-22 498（+3）
+2026-11-24 495 → 2026-12-23 499（+4）
 
 
 ---

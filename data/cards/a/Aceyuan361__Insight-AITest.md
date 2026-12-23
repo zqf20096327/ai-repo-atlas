@@ -1,6 +1,6 @@
 # Aceyuan361/Insight-AITest
 
-⭐ 29 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Aceyuan361/Insight-AITest) · [官网](https://github.com/Aceyuan361/Insight-AITest) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Aceyuan361/Insight-AITest) · [官网](https://github.com/Aceyuan361/Insight-AITest) · 个人维护 · 中文 README
 
 **模块化 AI 测试与监控平台：性能监控、AI 测试用例生成、API/UI 自动化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Aceyuan361/Insight-AITest 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
-    y-axis "stars" 26 --> 30
-    line [27, 29, 29]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    y-axis "stars" 26 --> 31
+    line [27, 29, 30]
 ```
 
-2026-11-23 27 → 2026-12-22 29（+2）
+2026-11-24 27 → 2026-12-23 30（+3）
 
 
 ---

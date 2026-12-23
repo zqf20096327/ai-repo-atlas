@@ -1,6 +1,6 @@
 # wsxiaoys/awesome-ai-coding
 
-⭐ 766 · CC0-1.0 · 推送 2026-03-02 · [GitHub](https://github.com/wsxiaoys/awesome-ai-coding) · 个人维护
+⭐ 765 · CC0-1.0 · 推送 2026-03-02 · [GitHub](https://github.com/wsxiaoys/awesome-ai-coding) · 个人维护
 
 **AI 编程主题资源清单：项目/数据集/模型/论文/产品聚合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "wsxiaoys/awesome-ai-coding 星数(近 5 点)"
-    x-axis ["2026-11-22", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 765 --> 770
-    line [769, 768, 767, 766, 766]
+    x-axis ["2026-11-23", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 764 --> 770
+    line [769, 768, 767, 766, 765]
 ```
 
-2026-11-22 769 → 2026-12-22 766（-3）
+2026-11-23 769 → 2026-12-23 765（-4）
 
 
 ---

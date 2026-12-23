@@ -44,12 +44,12 @@ CIKM 2021 论文 "The Shapley Value of Classifiers in Ensemble Games" 的官方�
 ```mermaid
 xychart-beta
     title "benedekrozemberczki/shapley 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-07", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-07", "2026-12-23"]
     y-axis "stars" 227 --> 230
     line [228, 229, 228, 228]
 ```
 
-2026-11-23 228 → 2026-12-22 228（+0）
+2026-11-24 228 → 2026-12-23 228（+0）
 
 
 ---

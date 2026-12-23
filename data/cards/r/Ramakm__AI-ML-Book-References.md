@@ -1,6 +1,6 @@
 # Ramakm/AI-ML-Book-References
 
-⭐ 551 · MIT · 推送 2026-01-16 · [GitHub](https://github.com/Ramakm/AI-ML-Book-References) · [官网](https://growtechie.substack.com/) · 个人维护
+⭐ 552 · MIT · 推送 2026-01-16 · [GitHub](https://github.com/Ramakm/AI-ML-Book-References) · [官网](https://growtechie.substack.com/) · 个人维护
 
 **面向各阶段学习者的 AI/ML 书籍参考清单（33 条）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Ramakm/AI-ML-Book-References 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 545 --> 552
-    line [548, 546, 548, 549, 550, 551, 551]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 545 --> 553
+    line [548, 546, 548, 549, 550, 551, 552]
 ```
 
-2026-11-23 548 → 2026-12-22 551（+3）
+2026-11-24 548 → 2026-12-23 552（+4）
 
 
 ---

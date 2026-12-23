@@ -1,6 +1,6 @@
 # YawLabs/caddy-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/YawLabs/caddy-mcp) · [官网](https://yaw.sh/mcp-servers/caddy-mcp/) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YawLabs/caddy-mcp) · [官网](https://yaw.sh/mcp-servers/caddy-mcp/) · 组织维护
 
 **通过 MCP 客户端管理 Caddy Web 服务器的 MCP 服务器**
 
@@ -45,12 +45,12 @@ Yaw Labs 开发的 Caddy admin API MCP server，供 Claude Code、Cursor 等 MCP
 ```mermaid
 xychart-beta
     title "YawLabs/caddy-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

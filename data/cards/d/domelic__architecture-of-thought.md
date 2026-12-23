@@ -46,12 +46,12 @@ The Dialectical Cognition Framework（DCF）是一套以苏格拉底式对话取
 ```mermaid
 xychart-beta
     title "domelic/architecture-of-thought 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-23 21 → 2026-12-22 21（+0）
+2026-11-24 21 → 2026-12-23 21（+0）
 
 
 ---

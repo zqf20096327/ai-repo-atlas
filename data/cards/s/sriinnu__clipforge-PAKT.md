@@ -47,12 +47,12 @@ PAKT 将 JSON、YAML、CSV、Markdown 和文本转换为管道分隔的紧凑形
 ```mermaid
 xychart-beta
     title "sriinnu/clipforge-PAKT 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 20（+0）
 
 
 ---

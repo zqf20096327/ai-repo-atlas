@@ -1,6 +1,6 @@
 # HA2345567/awesome-autonomus-ai-agents
 
-⭐ 19 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
+⭐ 19 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
 
 **自主 AI Agent 生态策展清单：380+ 框架、协议与设计模式**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HA2345567/awesome-autonomus-ai-agents 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22"]
+    title "HA2345567/awesome-autonomus-ai-agents 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19]
+    line [15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-23 15 → 2026-12-22 19（+4）
+2026-11-24 15 → 2026-12-23 19（+4）
 
 
 ---

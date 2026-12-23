@@ -47,12 +47,12 @@ MachineAuth 是面向 AI agent 的认证与权限基础设施，提供 OAuth 2.0
 ```mermaid
 xychart-beta
     title "mandarwagh9/MachineAuth 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-23 61 → 2026-12-22 61（+0）
+2026-11-24 61 → 2026-12-23 61（+0）
 
 
 ---

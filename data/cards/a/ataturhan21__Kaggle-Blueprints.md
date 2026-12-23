@@ -1,6 +1,6 @@
 # ataturhan21/Kaggle-Blueprints
 
-⭐ 25 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · 个人维护
+⭐ 25 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · [官网](https://ataturhan21.github.io/Kaggle-Blueprints/) · 个人维护
 
 **Kaggle 表格分类笔记本蓝图：EDA 到集成一键流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ataturhan21/Kaggle-Blueprints 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-23 25 → 2026-12-22 25（+0）
+2026-11-24 25 → 2026-12-23 25（+0）
 
 
 ---

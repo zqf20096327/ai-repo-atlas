@@ -1,6 +1,6 @@
 # Naotsun19B/UnrealAIIntegrationPlatform-Document
 
-⭐ 13 · Shell · 推送 2026-12-21 · [GitHub](https://github.com/Naotsun19B/UnrealAIIntegrationPlatform-Document) · 个人维护
+⭐ 13 · Shell · 推送 2026-12-22 · [GitHub](https://github.com/Naotsun19B/UnrealAIIntegrationPlatform-Document) · 个人维护
 
 **让 AI 代理通过 MCP/HTTP 驱动 UE 编辑器与运行时的插件**
 
@@ -46,12 +46,12 @@ Unreal AI Integration Platform（UAIP）是一个 Unreal Engine 插件，让 Cla
 ```mermaid
 xychart-beta
     title "Naotsun19B/UnrealAIIntegrationPlatform-Document 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-14 13 → 2026-12-22 13（+0）
+2026-12-14 13 → 2026-12-23 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lucifertrj/xqcstack
 
-⭐ 49 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
 
 **给编码 Agent 安装 xQc 风格提示词技能包（7 个技能）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucifertrj/xqcstack 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 15 --> 52
-    line [18, 20, 29, 40, 44, 47, 49]
+    title "lucifertrj/xqcstack 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 15 --> 55
+    line [18, 20, 29, 40, 44, 47, 49, 52]
 ```
 
-2026-12-16 18 → 2026-12-22 49（+31）
+2026-12-16 18 → 2026-12-23 52（+34）
 
 
 ---

@@ -1,6 +1,6 @@
 # Pushp-Kharat1/DRB
 
-⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Pushp-Kharat1/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
+⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Pushp-Kharat1/DRB) · [官网](https://pkboost.vercel.app/) · 个人维护
 
 **面向不平衡数据的 Rust 原生梯度提升库**
 
@@ -45,12 +45,12 @@ Rust 实现的梯度提升项目，面向不平衡数据与分布变化场景：
 ```mermaid
 xychart-beta
     title "Pushp-Kharat1/DRB 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-12-18 73 → 2026-12-22 73（+0）
+2026-12-18 73 → 2026-12-23 73（+0）
 
 
 ---

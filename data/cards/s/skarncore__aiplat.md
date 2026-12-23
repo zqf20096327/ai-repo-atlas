@@ -1,6 +1,6 @@
 # skarncore/aiplat
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/skarncore/aiplat) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/skarncore/aiplat) · 个人维护
 
 **为 AI 编码代理提供代码图谱、记忆与任务管理的本地平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skarncore/aiplat 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-22 4（+1）
+2026-12-10 3 → 2026-12-23 4（+1）
 
 
 ---

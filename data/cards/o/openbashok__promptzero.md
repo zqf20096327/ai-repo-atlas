@@ -1,6 +1,6 @@
 # openbashok/promptzero
 
-⭐ 69 · Python · 推送 2026-05-18 · [GitHub](https://github.com/openbashok/promptzero) · [官网](https://openbash.com) · 组织维护
+⭐ 70 · Python · 推送 2026-05-18 · [GitHub](https://github.com/openbashok/promptzero) · [官网](https://openbash.com) · 组织维护
 
 **给渗透测试者的 Claude API 本地脱敏代理，出站前替换敏感数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openbashok/promptzero 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 68 --> 71
-    line [70, 69, 69]
+    line [70, 69, 70]
 ```
 
-2026-11-23 70 → 2026-12-22 69（-1）
+2026-11-24 70 → 2026-12-23 70（+0）
 
 
 ---

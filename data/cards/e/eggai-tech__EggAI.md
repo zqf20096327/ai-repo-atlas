@@ -1,6 +1,6 @@
 # eggai-tech/EggAI
 
-⭐ 57 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/eggai-tech/EggAI) · [官网](https://docs.egg-ai.com/) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/eggai-tech/EggAI) · [官网](https://docs.egg-ai.com/) · 组织维护
 
 **面向企业的异步优先多智能体元框架与Python SDK**
 
@@ -47,12 +47,12 @@ EggAI 是构建企业级多智能体系统的 Python 元框架，采用异步优
 ```mermaid
 xychart-beta
     title "eggai-tech/EggAI 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 56 --> 59
     line [58, 57, 57]
 ```
 
-2026-11-23 58 → 2026-12-22 57（-1）
+2026-11-24 58 → 2026-12-23 57（-1）
 
 
 ---

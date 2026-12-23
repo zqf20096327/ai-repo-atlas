@@ -1,6 +1,6 @@
 # polyaxon/haupt
 
-⭐ 451 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/polyaxon/haupt) · 组织维护
+⭐ 451 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/polyaxon/haupt) · 组织维护
 
 **Polyaxon 的元数据与制品服务：谱系 API、制品流、沙箱与工作区**
 
@@ -45,12 +45,12 @@ Polyaxon 平台的组成服务 Haupt，提供谱系元数据 API、artifacts/met
 ```mermaid
 xychart-beta
     title "polyaxon/haupt 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 450 --> 452
     line [451, 451]
 ```
 
-2026-11-23 451 → 2026-12-22 451（+0）
+2026-11-24 451 → 2026-12-23 451（+0）
 
 
 ---

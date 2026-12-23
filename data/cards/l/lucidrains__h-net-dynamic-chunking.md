@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/h-net-dynamic-chunking 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-11-23 80 → 2026-12-22 80（+0）
+2026-11-24 80 → 2026-12-23 80（+0）
 
 
 ---

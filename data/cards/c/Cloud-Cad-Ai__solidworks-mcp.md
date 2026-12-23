@@ -1,6 +1,6 @@
 # Cloud-Cad-Ai/solidworks-mcp
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Cloud-Cad-Ai/solidworks-mcp) · [官网](https://www.cloudcadai.com/product/solidworks-mcp/) · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Cloud-Cad-Ai/solidworks-mcp) · [官网](https://www.cloudcadai.com/product/solidworks-mcp/) · 组织维护
 
 **让 Claude/Cursor/Codex 用自然语言操控 SolidWorks 的本地 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Cloud-Cad-Ai/solidworks-mcp 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-23"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-11-16 8 → 2026-12-22 10（+2）
+2026-11-17 8 → 2026-12-23 10（+2）
 
 
 ---

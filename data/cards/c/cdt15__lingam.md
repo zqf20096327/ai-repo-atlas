@@ -1,6 +1,6 @@
 # cdt15/lingam
 
-⭐ 514 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdt15/lingam) · [官网](https://sites.google.com/view/sshimizu06/lingam) · 组织维护
+⭐ 515 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdt15/lingam) · [官网](https://sites.google.com/view/sshimizu06/lingam) · 组织维护
 
 **基于非高斯数据的线性因果结构发现 Python 库**
 
@@ -46,12 +46,12 @@ LiNGAM 官方 Python 包，实现基于数据非高斯性的结构方程模型/�
 ```mermaid
 xychart-beta
     title "cdt15/lingam 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 510 --> 515
-    line [511, 513, 514, 514]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 510 --> 516
+    line [511, 513, 514, 515]
 ```
 
-2026-11-23 511 → 2026-12-22 514（+3）
+2026-11-24 511 → 2026-12-23 515（+4）
 
 
 ---

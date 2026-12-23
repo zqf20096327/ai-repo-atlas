@@ -1,6 +1,6 @@
 # ThreeFish-AI/negentropy
 
-⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ThreeFish-AI/negentropy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
+⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThreeFish-AI/negentropy) · [官网](https://threefish-ai.github.io/) · 组织维护 · 中文 README
 
 **面向开发者的多智能体认知框架：一体五翼架构对抗信息熵增**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ThreeFish-AI/negentropy 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

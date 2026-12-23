@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "sarva-20/LLM-Observability-FOSS 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "sarva-20/LLM-Observability-FOSS 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 32 --> 35
-    line [34, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-23 34 → 2026-12-22 33（-1）
+2026-11-24 34 → 2026-12-23 33（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # TreatTrick/KotobaSenpai
 
-⭐ 14 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
+⭐ 14 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TreatTrick/KotobaSenpai) · [官网](https://treattrick.github.io/KotobaSenpai/) · 个人维护 · 中文 README
 
 **日文 galgame 的 AI 阅读伴侣：注音、音调与译文覆盖显示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TreatTrick/KotobaSenpai 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-22"]
+    title "TreatTrick/KotobaSenpai 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-13", "2026-12-16", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14]
+    line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-23 10 → 2026-12-22 14（+4）
+2026-11-24 10 → 2026-12-23 14（+4）
 
 
 ---

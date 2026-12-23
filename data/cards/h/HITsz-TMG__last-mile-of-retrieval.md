@@ -1,6 +1,6 @@
 # HITsz-TMG/last-mile-of-retrieval
 
-⭐ 11 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HITsz-TMG/last-mile-of-retrieval) · [官网](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · 组织维护
+⭐ 11 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HITsz-TMG/last-mile-of-retrieval) · [官网](https://www.alphaxiv.org/abs/2611.retrieval-roles-llm-era) · 组织维护
 
 **面向 IR 研究者的 LLM 时代检索角色演变综述**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HITsz-TMG/last-mile-of-retrieval 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-07 10 → 2026-12-22 11（+1）
+2026-12-07 10 → 2026-12-23 11（+1）
 
 
 ---

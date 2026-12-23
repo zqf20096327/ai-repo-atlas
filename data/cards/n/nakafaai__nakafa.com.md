@@ -1,6 +1,6 @@
 # nakafaai/nakafa.com
 
-⭐ 82 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nakafaai/nakafa.com) · [官网](https://nakafa.com) · 组织维护
+⭐ 81 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nakafaai/nakafa.com) · [官网](https://nakafa.com) · 组织维护
 
 **面向 K-12 至大学学生的结构化学习平台（结构化课程/测评/古兰经/政治分析）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nakafaai/nakafa.com 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    line [81, 82, 81]
 ```
 
-2026-11-23 81 → 2026-12-22 82（+1）
+2026-11-24 81 → 2026-12-23 81（+0）
 
 
 ---

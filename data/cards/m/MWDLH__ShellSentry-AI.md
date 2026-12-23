@@ -1,6 +1,6 @@
 # MWDLH/ShellSentry-AI
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/MWDLH/ShellSentry-AI) · 组织维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/MWDLH/ShellSentry-AI) · 组织维护 · 中文 README
 
 **恶意代码审计智能体：确定性取证+LLM定性+反证复核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MWDLH/ShellSentry-AI 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 52 --> 58
-    line [53, 54, 56, 57, 54, 54]
+    line [53, 54, 56, 57, 54, 56]
 ```
 
-2026-11-23 53 → 2026-12-22 54（+1）
+2026-11-24 53 → 2026-12-23 56（+3）
 
 
 ---

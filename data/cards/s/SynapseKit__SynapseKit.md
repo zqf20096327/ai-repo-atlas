@@ -47,12 +47,12 @@ SynapseKit 是一个 async-first 的 Python LLM 应用框架，提供 RAG 管线
 ```mermaid
 xychart-beta
     title "SynapseKit/SynapseKit 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-23 23 → 2026-12-22 23（+0）
+2026-11-24 23 → 2026-12-23 23（+0）
 
 
 ---

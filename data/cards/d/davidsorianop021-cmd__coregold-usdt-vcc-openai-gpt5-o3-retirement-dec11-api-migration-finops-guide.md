@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide
 
-⭐ 82 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 87 · 推送 2026-12-11 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向开发者的模型迁移期 API 支出控制指南（推广 CoreGold 虚拟卡）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 8 --> 88
-    line [14, 21, 44, 47, 73, 74, 82]
+    title "davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 7 --> 94
+    line [14, 21, 44, 47, 73, 74, 82, 87]
 ```
 
-2026-12-13 14 → 2026-12-22 82（+68）
+2026-12-13 14 → 2026-12-23 87（+73）
 
 
 ---

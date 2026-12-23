@@ -1,6 +1,6 @@
 # lufox-digital/composer-agent-skill-plugin
 
-⭐ 12 · PHP · MIT · 推送 2026-12-08 · [GitHub](https://github.com/lufox-digital/composer-agent-skill-plugin) · 组织维护
+⭐ 12 · PHP · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lufox-digital/composer-agent-skill-plugin) · 组织维护
 
 **为 PHP 项目通过 Composer 分发管理 AI Agent 技能的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/composer-agent-skill-plugin 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-12-05", "2026-12-13", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-05 11 → 2026-12-22 12（+1）
+2026-12-05 11 → 2026-12-23 12（+1）
 
 
 ---

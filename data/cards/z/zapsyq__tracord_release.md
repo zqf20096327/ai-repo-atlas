@@ -1,6 +1,6 @@
 # zapsyq/tracord_release
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/zapsyq/tracord_release) · 个人维护 · 中文 README
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zapsyq/tracord_release) · 个人维护 · 中文 README
 
 **本地小模型多智能体的移动端旅行规划助手**
 
@@ -47,12 +47,12 @@ Flutter 移动端 + FastAPI 后端的旅行应用：地图点亮去过城市、�
 ```mermaid
 xychart-beta
     title "zapsyq/tracord_release 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 16（+1）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

@@ -1,10 +1,10 @@
 # conorbronsdon/avoid-ai-writing
 
-⭐ 6,856 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
+⭐ 6,861 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
 
-**供 AI agent 审计并改写文本、去除 AI 写作痕迹的技能**
+**为 AI agent 提供的去 AI 腔写作审计与改写技能**
 
-一个目录式 agent 技能（SKILL.md + 规则目录），用于检测并改写英文文本中的 AI 写作模式。内置检测器按 13 类模式打分（0-100），规则覆盖 78 个模式类别与 116 词条替换表，分 4 种模式：rewrite（默认，最多两轮编辑并验证）、detect（仅标记）、edit（原位最小编辑）、structure（只审结构不出分）。支持 5 种语气 voice profile 与 --receipt 编辑记录。仅适用于英文，声明为'信号而非证明'，不得单独用于对人的判定。
+以目录式 skill 形式分发的写作工具：内置检测引擎按 78 个模式类别、116 条三级词替换表标记英文 AI 写作痕迹，并提供四种模式——改写（最多两轮编辑并验证）、仅检测、原位编辑（拒绝源码等结构化内容）、结构审计。通过 voice profile 控制语域，支持 --receipt 输出编辑记录，浏览器端可离线运行且文本不出浏览器。安装方式为 clone 到各 agent 的 skills 目录或插件市场；仅校准英文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4 种模式：rewrite/detect/edit/structure，编辑轮数上限可用 --iterate 控制
-- 116 词条三级替换表 + 78 个模式类别，目录在 CI 中强制核对
-- 5 种语气 voice profile，支持 Write Like Me 自定义样例
-- 可安装到 Claude Code、Codex、OpenClaw、Cursor、Hermes 等多个 agent 平台
+- 78 个模式类别与 116 条三级词替换表，检测目录由 CI 强制对齐
+- 四种模式：改写/仅检测/原位编辑/结构审计，--iterate 控制编辑轮次上限
+- 可选 voice profile（casual/professional/technical/warm/blunt）
+- 浏览器 playground 离线运行，文本留在本地
 
 ## 适用场景
 
-- 发布博客或 newsletter 前去除草稿中的 AI 腔
-- 只扫描不改动地审计既有文案中的 AI 痕迹
-- 按语气档案让改写后的文字保持特定风格
+- 发布前清理博客或通讯稿中的 AI 写作痕迹
+- 只标记不改写地快速扫描他人草稿
+- 用自定义语料建立 Write Like Me 风格档案后统一润色
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: Audit & rewrite content to remove AI writing patterns. A practical skill for any AI agent. Supports detect-only and 
 > L14: A portable writing skill for Claude Code, Codex, OpenClaw, Hermes, and any other agentskills.io-compatible agent. A
-> L21: - **Rewrite** (default) — flags AI patterns, applies up to two editing passes, verifies the result when possible, a
+> L22: - **Detect** — flags AI patterns without rewriting. Shows which flags are real problems vs. judgment calls. Useful 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "conorbronsdon/avoid-ai-writing 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 5891 --> 6943
-    line [5978, 6107, 6311, 6347, 6380, 6404, 6423, 6447, 6491, 6509, 6531, 6541, 6566, 6587, 6627, 6658, 6677, 6696, 6705, 6733, 6747, 6778, 6797, 6822, 6841, 6856]
+    title "conorbronsdon/avoid-ai-writing 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5890 --> 6949
+    line [5978, 6107, 6311, 6347, 6380, 6404, 6423, 6447, 6491, 6509, 6531, 6541, 6566, 6587, 6627, 6658, 6677, 6696, 6705, 6733, 6747, 6778, 6797, 6822, 6841, 6856, 6861]
 ```
 
-2026-11-23 5,978 → 2026-12-22 6,856（+878）
+2026-11-24 5,978 → 2026-12-23 6,861（+883）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1fdcf7dba7a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `96ebe0146fc5` · [字段定义](../../DATASET.md)*

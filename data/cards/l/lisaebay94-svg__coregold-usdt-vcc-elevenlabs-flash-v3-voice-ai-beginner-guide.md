@@ -1,6 +1,6 @@
 # lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide
 
-⭐ 22 · 推送 2026-12-17 · [GitHub](https://github.com/lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 28 · 推送 2026-12-17 · [GitHub](https://github.com/lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向创作者的教程：用 CoreGold 虚拟卡支付 AI 配音订阅费用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 3 --> 23
-    line [4, 12, 22]
+    title "lisaebay94-svg/coregold-usdt-vcc-elevenlabs-flash-v3-voice-ai-beginner-guide 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 30
+    line [4, 12, 22, 28]
 ```
 
-2026-12-18 4 → 2026-12-22 22（+18）
+2026-12-18 4 → 2026-12-23 28（+24）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/phasecoder
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/google-deepmind/phasecoder) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/google-deepmind/phasecoder) · 组织维护
 
 **麦克风阵列几何无关的空间音频定位编码器（多模态 LLM 用）**
 
@@ -46,12 +46,12 @@ Google DeepMind 发布的 transformer 空间音频编码器：输入原始多通
 ```mermaid
 xychart-beta
     title "google-deepmind/phasecoder 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-11-23 30 → 2026-12-22 31（+1）
+2026-11-24 30 → 2026-12-23 32（+2）
 
 
 ---

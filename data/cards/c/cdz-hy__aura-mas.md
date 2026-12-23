@@ -1,6 +1,6 @@
 # cdz-hy/aura-mas
 
-⭐ 12 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/cdz-hy/aura-mas) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-07-28 · [GitHub](https://github.com/cdz-hy/aura-mas) · 个人维护 · 中文 README
 
 **面向学习者的多智能体个性化学习资源生成平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cdz-hy/aura-mas 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

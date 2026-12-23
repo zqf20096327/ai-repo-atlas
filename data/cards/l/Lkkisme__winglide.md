@@ -1,6 +1,6 @@
 # Lkkisme/winglide
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lkkisme/winglide) · [官网](https://winglide.dev/) · 个人维护 · 中文 README
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lkkisme/winglide) · [官网](https://winglide.dev/) · 个人维护 · 中文 README
 
 **MCP 服务器：后台自动化 Windows 应用，不占用鼠标**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lkkisme/winglide 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-18 3 → 2026-12-22 4（+1）
+2026-12-18 3 → 2026-12-23 5（+2）
 
 
 ---

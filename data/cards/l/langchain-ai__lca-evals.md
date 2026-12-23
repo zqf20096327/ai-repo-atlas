@@ -43,12 +43,12 @@ LangChain Academy 官方 Agent Evals 课程的配套代码，提供一个旅行�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-evals 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-22 10（+0）
+2026-12-18 10 → 2026-12-23 10（+0）
 
 
 ---

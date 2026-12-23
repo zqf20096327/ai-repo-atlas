@@ -1,6 +1,6 @@
 # nmayp/carpool
 
-⭐ 8 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nmayp/carpool) · [官网](https://nmayp.vercel.app/docs) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nmayp/carpool) · [官网](https://nmayp.vercel.app/docs) · 个人维护
 
 **降低 LLM 调用成本的分组调用与校验工具，面向 Claude Code 用户**
 
@@ -46,12 +46,12 @@ Carpool 以 Claude Code 插件、CLI 与 Python/MCP 工具形式提供：将可�
 ```mermaid
 xychart-beta
     title "nmayp/carpool 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-14 8 → 2026-12-22 8（+0）
+2026-12-14 8 → 2026-12-23 8（+0）
 
 
 ---

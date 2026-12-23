@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "deepelementlab/clawcode 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "deepelementlab/clawcode 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 125 --> 128
-    line [126, 127]
+    line [126, 127, 127]
 ```
 
-2026-11-23 126 → 2026-12-22 127（+1）
+2026-11-24 126 → 2026-12-23 127（+1）
 
 
 ---

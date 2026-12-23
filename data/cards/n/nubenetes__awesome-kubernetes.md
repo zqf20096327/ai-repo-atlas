@@ -1,6 +1,6 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
 **为工程师策展的 Kubernetes/云原生/Agentic AI 资源档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nubenetes/awesome-kubernetes 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-23"]
     y-axis "stars" 674 --> 679
     line [675, 676, 677, 678, 677, 677]
 ```
 
-2026-11-23 675 → 2026-12-22 677（+2）
+2026-11-24 675 → 2026-12-23 677（+2）
 
 
 ---

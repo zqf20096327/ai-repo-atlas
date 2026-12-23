@@ -1,6 +1,6 @@
 # openbenchmarks-labs/OB-Code-WebSearch
 
-⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/openbenchmarks-labs/OB-Code-WebSearch) · [官网](https://openbenchmarks.com/web-search-for-coding-agents) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openbenchmarks-labs/OB-Code-WebSearch) · [官网](https://openbenchmarks.com/web-search-for-coding-agents) · 组织维护
 
 **面向开发者的网络搜索 API 独立基准评测与排行榜**
 
@@ -45,12 +45,12 @@ OpenBenchmarks Labs 维护的公开基准：给定针对企业产品 API（Workd
 ```mermaid
 xychart-beta
     title "openbenchmarks-labs/OB-Code-WebSearch 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-06", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-27 3 → 2026-12-22 5（+2）
+2026-11-27 3 → 2026-12-23 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit
 
-⭐ 87 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit) · 组织维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-09-30 · [GitHub](https://github.com/TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit) · 组织维护 · 中文 README
 
 **让 AI 代理闭环开发 STM32：编译、烧录、上板验证、崩溃定位到源码行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 64 --> 89
-    line [66, 68, 69, 73, 80, 81, 82, 83, 84, 85, 86, 87]
+    title "TaoCosmo-Dev/STM32_AutoDebug_Universal_Kit 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 64 --> 90
+    line [66, 68, 69, 73, 80, 81, 82, 83, 84, 85, 86, 87, 88]
 ```
 
-2026-11-23 66 → 2026-12-22 87（+21）
+2026-11-24 66 → 2026-12-23 88（+22）
 
 
 ---

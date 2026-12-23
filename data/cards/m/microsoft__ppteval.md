@@ -1,6 +1,6 @@
 # microsoft/ppteval
 
-⭐ 22 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/ppteval) · [官网](https://microsoft.github.io/ppteval/) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/ppteval) · [官网](https://microsoft.github.io/ppteval/) · 组织维护
 
 **评测计算机使用 Agent 的 PowerPoint 任务基准**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ppteval 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-29", "2026-12-23"]
     y-axis "stars" 16 --> 23
     line [17, 20, 22, 22]
 ```
 
-2026-11-23 17 → 2026-12-22 22（+5）
+2026-11-24 17 → 2026-12-23 22（+5）
 
 
 ---

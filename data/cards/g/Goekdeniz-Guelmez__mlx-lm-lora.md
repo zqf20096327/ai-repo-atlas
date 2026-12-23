@@ -1,6 +1,6 @@
 # Goekdeniz-Guelmez/mlx-lm-lora
 
-⭐ 476 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Goekdeniz-Guelmez/mlx-lm-lora) · [官网](https://goekdeniz-guelmez.github.io/mlx-lm-lora/) · 个人维护
+⭐ 478 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Goekdeniz-Guelmez/mlx-lm-lora) · [官网](https://goekdeniz-guelmez.github.io/mlx-lm-lora/) · 个人维护
 
 **在 Apple Silicon 上本地微调大语言模型的 MLX 训练工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Goekdeniz-Guelmez/mlx-lm-lora 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 473 --> 477
-    line [474, 476, 475, 474, 475, 476, 476]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 473 --> 479
+    line [474, 476, 475, 474, 475, 476, 478]
 ```
 
-2026-11-23 474 → 2026-12-22 476（+2）
+2026-11-24 474 → 2026-12-23 478（+4）
 
 
 ---

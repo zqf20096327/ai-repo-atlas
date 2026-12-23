@@ -46,12 +46,12 @@ attnroute 是面向 Claude Code 的本地零外发钩子套件，通过注意力
 ```mermaid
 xychart-beta
     title "jeranaias/attnroute 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

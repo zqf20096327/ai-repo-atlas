@@ -45,12 +45,12 @@ DSH（DeepSeek Harness）的第三方插件：将 Mistral 订阅（Vibe Pro / Te
 ```mermaid
 xychart-beta
     title "01NGVI-QINGYI/dsh-mistral-pro 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-23 9 → 2026-12-22 10（+1）
+2026-11-24 9 → 2026-12-23 10（+1）
 
 
 ---

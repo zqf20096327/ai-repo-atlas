@@ -1,6 +1,6 @@
 # ShiJieWorld/SekaiBlender
 
-⭐ 26 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ShiJieWorld/SekaiBlender) · [官网](https://space.bilibili.com/3707009566247512) · 个人维护 · 中文 README
+⭐ 27 · C++ · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/ShiJieWorld/SekaiBlender) · [官网](https://space.bilibili.com/3707009566247512) · 个人维护 · 中文 README
 
 **面向 MMD 创作者的 Blender 源级分支，内置 PMX/VMD 工作流**
 
@@ -46,12 +46,12 @@ SekaiBlender 是 Blender 的源码级分支，以独立 Windows 应用发布（�
 ```mermaid
 xychart-beta
     title "ShiJieWorld/SekaiBlender 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-23 23 → 2026-12-22 26（+3）
+2026-11-24 23 → 2026-12-23 27（+4）
 
 
 ---

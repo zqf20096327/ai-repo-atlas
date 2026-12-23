@@ -1,6 +1,6 @@
 # fanispapaspyrou/lineup
 
-⭐ 3 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/fanispapaspyrou/lineup) · [官网](https://www.meetlineup.app) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/fanispapaspyrou/lineup) · [官网](https://www.meetlineup.app) · 个人维护
 
 **为学生与开发者每日筛选并个性化评分科技活动机会的 PWA**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fanispapaspyrou/lineup 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-22 3（+0）
+2026-12-14 3 → 2026-12-23 3（+0）
 
 
 ---

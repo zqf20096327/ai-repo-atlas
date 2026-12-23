@@ -1,6 +1,6 @@
 # Shuijing725/CrowdNav_HEIGHT
 
-⭐ 126 · Python · MIT · 推送 2025-12-26 · [GitHub](https://github.com/Shuijing725/CrowdNav_HEIGHT) · [官网](https://sites.google.com/view/crowdnav-height/home) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **拥挤受限环境中机器人导航的深度强化学习策略代码**
 
@@ -11,7 +11,7 @@ T-ASE 论文 HEIGHT 的官方代码：用异构时空图建模人-机器人-障�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

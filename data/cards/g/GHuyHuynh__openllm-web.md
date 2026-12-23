@@ -1,6 +1,6 @@
 # GHuyHuynh/openllm-web
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GHuyHuynh/openllm-web) · [官网](https://openllm-web.vercel.app/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GHuyHuynh/openllm-web) · [官网](https://openllm-web.vercel.app/) · 个人维护
 
 **自托管浏览器内 LLM 聊天应用：模型在用户 GPU 上推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GHuyHuynh/openllm-web 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-22"]
+    x-axis ["2026-12-02", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-22 10（+0）
+2026-12-02 10 → 2026-12-23 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vinpatel/aeorank
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
 **给开发者的网站 AI 可见度扫描 CLI，评分并生成修复文件**
 
@@ -46,12 +46,12 @@ AEOrank 是一个 AEO（答案引擎优化）工具：通过 CLI 扫描任意 UR
 ```mermaid
 xychart-beta
     title "vinpatel/aeorank 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-23 20 → 2026-12-22 22（+2）
+2026-11-24 20 → 2026-12-23 22（+2）
 
 
 ---

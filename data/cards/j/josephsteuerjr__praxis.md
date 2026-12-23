@@ -1,6 +1,6 @@
 # josephsteuerjr/praxis
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
 
 **本地自主 AI 代理桌面应用：语音、记忆与桌面工具**
 
@@ -44,13 +44,13 @@ Hélène 是由 Praxis 驱动的桌面代理宿主，为代理提供独立性格
 
 ```mermaid
 xychart-beta
-    title "josephsteuerjr/praxis 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-03", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 18 --> 24
-    line [19, 20, 21, 22, 23]
+    title "josephsteuerjr/praxis 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 18 --> 25
+    line [19, 20, 21, 22, 23, 24]
 ```
 
-2026-11-23 19 → 2026-12-22 23（+4）
+2026-11-24 19 → 2026-12-23 24（+5）
 
 
 ---

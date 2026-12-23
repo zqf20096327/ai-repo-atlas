@@ -1,10 +1,10 @@
 # bugkeep/ai-draw
 
-⭐ 994 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/bugkeep/ai-draw) · 个人维护 · 中文 README
+⭐ 994 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bugkeep/ai-draw) · 个人维护 · 中文 README
 
-**通过对话创建和编辑图表与插画的画布应用**
+**对话生成与手绘结合的自托管 Excalidraw 绘图应用**
 
-Draw Agent Studio 是一个自托管的 Web 画布应用：用户以自然语言描述生成素描、插画与流程图，并通过对话移动对象、改色、删除、撤销重做；同时保留手绘能力，可在画布上选择、拖拽、用笔绘制与添加文字。画布自动保存，可导出 PNG/JPG/WebP/SVG 及可编辑的 Excalidraw 文件。需 Python 3.11+ 与 Node.js 20.19+，模型调用按所选服务商计费，要求模型具备图像输入与工具调用能力。
+自托管绘图应用：通过自然语言对话生成流程图、插画等，在 Excalidraw 画布上手动拖拽编辑，再让 agent 继续修改，标签、箭头与笔迹保持可编辑。每个画布有独立对话与撤销历史；主 agent 可直接编辑形状/文字/连接线，手绘部分分配给带私有草稿的子 agent，人工与 agent 编辑共享同一版本化文档。需 Python 3.11+、Node.js 20.19+ 及支持图像输入和工具调用的模型；导出支持 Excalidraw/SVG/PNG/JPG/WebP。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Draw Agent Studio 是一个自托管的 Web 画布应用：用户以自然语言
 
 ## 能力要点
 
-- 文本描述生成素描、插画与流程图
-- 对话式编辑：移动、改色、删除、撤销/重做
-- 画布手绘与文字添加，自动保存
-- 导出 PNG/JPG/WebP/SVG 与可编辑 Excalidraw 文件
+- 对话生成图形，结果在 Excalidraw 画布上保持可编辑
+- 子 agent 私有草稿协作手绘，预览-修订-应用的工作流
+- 人工编辑与 agent 操作共用同一版本化文档
+- 多格式导出（Excalidraw/SVG/PNG/JPG/WebP）
 
 ## 适用场景
 
-- 用自然语言生成科研流程图并迭代修改
-- 对话生成插画草稿后手工补画完成
-- 将作品导出为 Excalidraw 继续编辑
+- 用自然语言生成并迭代科研流程图
+- 对话绘制插画后在画布上手动微调
+- 自托管环境下的文字转图表工具
 
 ## 场景标签
 
@@ -37,22 +37,21 @@ Draw Agent Studio 是一个自托管的 Web 画布应用：用户以自然语言
 
 ## 证据(README 行号)
 
-> L2:  Draw and edit through conversation.
-> L21: - **Describe**: Create sketches, illustrations, and flowcharts from text.
-> L58: Choose OpenAI, Claude, Gemini, Ark, or another provider, or connect a local service or custom compatible endpoint. 
+> L17: **ai-draw** is a self-hosted drawing app. Ask for a flowchart, drag a box into place, then ask the agent to add a f
+> L71: 1. Open **Settings** (`设置`). Choose a provider, enter the model ID and supply the endpoint and credentials it needs
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "bugkeep/ai-draw 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-17", "2026-12-23"]
     y-axis "stars" 987 --> 995
     line [989, 988, 990, 991, 992, 993, 994, 994]
 ```
 
-2026-11-23 989 → 2026-12-22 994（+5）
+2026-11-24 989 → 2026-12-23 994（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `e74bab78c524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fb0bbd248c57` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # MiniMax-AI/mcode-agent-table
 
-⭐ 63 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MiniMax-AI/mcode-agent-table) · 组织维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MiniMax-AI/mcode-agent-table) · 组织维护 · 中文 README
 
 **多智能体共享协作桌协议（BYOB）及 TypeScript 参考实现**
 
@@ -46,12 +46,12 @@ MiniMax Code 团队提出的 BYOB Table Protocol v0.1 及其 TypeScript 参考�
 ```mermaid
 xychart-beta
     title "MiniMax-AI/mcode-agent-table 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-23"]
     y-axis "stars" 58 --> 64
-    line [59, 60, 61, 62, 63, 63]
+    line [59, 60, 61, 62, 63, 62]
 ```
 
-2026-11-23 59 → 2026-12-22 63（+4）
+2026-11-24 59 → 2026-12-23 62（+3）
 
 
 ---

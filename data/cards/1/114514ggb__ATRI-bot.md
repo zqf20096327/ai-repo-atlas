@@ -1,6 +1,6 @@
 # 114514ggb/ATRI-bot
 
-⭐ 69 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护
+⭐ 69 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护
 
 **深度定制的 QQ 群聊 LLM 机器人，含记忆、工具调用与 Web 面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "114514ggb/ATRI-bot 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
     y-axis "stars" 68 --> 71
     line [70, 69, 69]
 ```
 
-2026-11-23 70 → 2026-12-22 69（-1）
+2026-11-24 70 → 2026-12-23 69（-1）
 
 
 ---

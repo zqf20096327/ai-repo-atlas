@@ -1,6 +1,6 @@
 # drisskhattabi6/Chat-with-PDF-Locally
 
-⭐ 20 · Python · 推送 2026-11-10 · [GitHub](https://github.com/drisskhattabi6/Chat-with-PDF-Locally) · 个人维护
+⭐ 21 · Python · 推送 2026-11-10 · [GitHub](https://github.com/drisskhattabi6/Chat-with-PDF-Locally) · 个人维护
 
 **本地优先的 PDF 对话 RAG 应用：上传、索引并问答 PDF**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "drisskhattabi6/Chat-with-PDF-Locally 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

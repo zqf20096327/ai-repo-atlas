@@ -47,12 +47,12 @@ Renderify 是 generative UI 的浏览器端渲染层：接收 RuntimePlan JSON �
 ```mermaid
 xychart-beta
     title "webllm/renderify 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

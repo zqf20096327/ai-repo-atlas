@@ -1,6 +1,6 @@
 # felipebossolani/roadmap-engenharia-ia
 
-⭐ 150 · Astro · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
+⭐ 151 · Astro · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
 
 **葡萄牙语 AI 工程学习路线图：11 阶段从后端到生产部署**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "felipebossolani/roadmap-engenharia-ia 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 53 --> 158
-    line [61, 92, 96, 101, 102, 125, 140, 146, 150]
+    title "felipebossolani/roadmap-engenharia-ia 星数(近 10 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 52 --> 160
+    line [61, 92, 96, 101, 102, 125, 140, 146, 150, 151]
 ```
 
-2026-12-09 61 → 2026-12-22 150（+89）
+2026-12-09 61 → 2026-12-23 151（+90）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZhuYichuan/infinite-canvas
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhuYichuan/infinite-canvas) · [官网](https://canvas.imihoo.com) · 个人维护 · 中文 README
+⭐ 77 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhuYichuan/infinite-canvas) · [官网](https://canvas.imihoo.com) · 个人维护 · 中文 README
 
 **面向 ComfyUI 的无限画布 AI 创作工作台，纯前端直连生图/视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhuYichuan/infinite-canvas 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 59 --> 77
-    line [60, 61, 62, 65, 66, 71, 72, 73, 74, 75, 76, 76]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 59 --> 78
+    line [60, 61, 62, 65, 66, 71, 72, 73, 74, 75, 76, 77]
 ```
 
-2026-11-23 60 → 2026-12-22 76（+16）
+2026-11-24 60 → 2026-12-23 77（+17）
 
 
 ---

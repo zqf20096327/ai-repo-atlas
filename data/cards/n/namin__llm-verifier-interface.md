@@ -44,12 +44,12 @@ FoPSS 2026 暑期学校课程配套仓库，围绕 LLM 与验证器（Verifier�
 ```mermaid
 xychart-beta
     title "namin/llm-verifier-interface 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

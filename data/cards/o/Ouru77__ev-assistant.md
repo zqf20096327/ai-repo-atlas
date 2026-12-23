@@ -1,6 +1,6 @@
 # Ouru77/ev-assistant
 
-⭐ 70 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Ouru77/ev-assistant) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-08-10 · [GitHub](https://github.com/Ouru77/ev-assistant) · 个人维护
 
 **本地离线语音助手：Whisper+Ollama 驱动，可控制 PC 并记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ouru77/ev-assistant 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 67 --> 71
-    line [68, 69, 70, 69, 70, 70]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 67 --> 72
+    line [68, 69, 70, 69, 70, 71]
 ```
 
-2026-11-23 68 → 2026-12-22 70（+2）
+2026-11-24 68 → 2026-12-23 71（+3）
 
 
 ---

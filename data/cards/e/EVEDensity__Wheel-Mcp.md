@@ -1,6 +1,6 @@
 # EVEDensity/Wheel-Mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/EVEDensity/Wheel-Mcp) · [官网](https://evedensity.github.io/Wheel-Mcp) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/EVEDensity/Wheel-Mcp) · [官网](https://evedensity.github.io/Wheel-Mcp) · 个人维护 · 中文 README
 
 **连接 AI 助手与 Godot 项目的 MCP 服务器，用于运行游戏与验证修改**
 
@@ -47,12 +47,12 @@ Wheel-mcp 是一个 Godot MCP 服务器，将 Codex、Cursor 等 MCP 客户端�
 ```mermaid
 xychart-beta
     title "EVEDensity/Wheel-Mcp 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-02", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-02 10 → 2026-12-22 10（+0）
+2026-12-02 10 → 2026-12-23 11（+1）
 
 
 ---

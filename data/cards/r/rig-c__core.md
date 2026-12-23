@@ -1,6 +1,6 @@
 # rig-c/core
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
 
 **让 AI agent 编写并自校验 2D 骨骼绑定的 rig 编译器**
 
@@ -46,12 +46,12 @@ rigc 是 rig-c 工具链中的编译器：输入零件 PNG、rig spec 与 motion
 ```mermaid
 xychart-beta
     title "rig-c/core 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-23"]
     y-axis "stars" 28 --> 35
     line [29, 30, 31, 32, 34, 34]
 ```
 
-2026-11-23 29 → 2026-12-22 34（+5）
+2026-11-24 29 → 2026-12-23 34（+5）
 
 
 ---

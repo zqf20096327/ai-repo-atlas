@@ -1,6 +1,6 @@
 # wilhelm-lab/koina
 
-⭐ 59 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/wilhelm-lab/koina) · [官网](https://koina.wilhelmlab.org/) · 组织维护
+⭐ 60 · Jupyter Notebook · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/wilhelm-lab/koina) · [官网](https://koina.wilhelmlab.org/) · 组织维护
 
 **蛋白质组学深度学习推理服务器：在线/自托管获取模型预测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wilhelm-lab/koina 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 58 --> 60
-    line [59, 59]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 58 --> 61
+    line [59, 60]
 ```
 
-2026-11-23 59 → 2026-12-22 59（+0）
+2026-11-24 59 → 2026-12-23 60（+1）
 
 
 ---

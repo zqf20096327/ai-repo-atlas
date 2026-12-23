@@ -1,6 +1,6 @@
 # wiesion/NemoChonkXe2
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/wiesion/NemoChonkXe2) · 个人维护
+⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/wiesion/NemoChonkXe2) · 个人维护
 
 **在 Intel Arc Xe2 GPU 上运行 NemoChonk 95B 模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wiesion/NemoChonkXe2 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

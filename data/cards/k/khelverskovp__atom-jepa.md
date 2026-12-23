@@ -1,6 +1,6 @@
 # khelverskovp/atom-jepa
 
-⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/khelverskovp/atom-jepa) · [官网](https://arxiv.org/abs/2610.08400) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/khelverskovp/atom-jepa) · [官网](https://arxiv.org/abs/2610.08400) · 组织维护
 
 **3D 原子体系的自监督预训练模型：分子与晶体嵌入及性质预测**
 
@@ -44,13 +44,13 @@ Atom-JEPA 是面向 3D 原子体系（分子与无机晶体）的自监督预训
 
 ```mermaid
 xychart-beta
-    title "khelverskovp/atom-jepa 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    title "khelverskovp/atom-jepa 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-23 16 → 2026-12-22 18（+2）
+2026-11-24 16 → 2026-12-23 19（+3）
 
 
 ---

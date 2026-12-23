@@ -1,6 +1,6 @@
 # andreibesleaga/GABBE
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/andreibesleaga/GABBE) · [官网](https://andreibesleaga.github.io/GABBE/) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/andreibesleaga/GABBE) · [官网](https://andreibesleaga.github.io/GABBE/) · 个人维护
 
 **把 AI 编码 agent 组装成有治理的软件工程团队的技能套件**
 
@@ -47,12 +47,12 @@ GABBE 是一套面向软件研发流程的 agentic 工程套件：包含 231 个
 ```mermaid
 xychart-beta
     title "andreibesleaga/GABBE 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-23"]
     y-axis "stars" 22 --> 25
     line [24, 23, 24, 24]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 24（+0）
 
 
 ---

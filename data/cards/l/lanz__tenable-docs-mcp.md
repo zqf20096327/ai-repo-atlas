@@ -1,6 +1,6 @@
 # lanz/tenable-docs-mcp
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lanz/tenable-docs-mcp) · [官网](https://github.com/lanz/tenable-docs-mcp/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 MCP 客户端查询 Tenable 产品文档的本地服务器，带引用链接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

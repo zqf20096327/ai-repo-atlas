@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22"]
+    title "FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 4 --> 11
-    line [5, 6, 7, 8, 9, 10]
+    line [5, 6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-04 5 → 2026-12-22 10（+5）
+2026-12-04 5 → 2026-12-23 10（+5）
 
 
 ---

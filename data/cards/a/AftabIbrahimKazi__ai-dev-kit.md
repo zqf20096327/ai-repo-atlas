@@ -1,6 +1,6 @@
 # AftabIbrahimKazi/ai-dev-kit
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AftabIbrahimKazi/ai-dev-kit) · [官网](https://ai-dev-kit-docs.vercel.app) · 个人维护
 
 **为 AI 编码代理提供 64 个技能、分层规范与可选 MCP 工具的工具包**
 
@@ -45,12 +45,12 @@ MIT 许可的工具包，让读取 markdown 的编码代理（Claude Code、Open
 ```mermaid
 xychart-beta
     title "AftabIbrahimKazi/ai-dev-kit 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-23"]
     y-axis "stars" 11 --> 17
     line [12, 14, 15, 16, 16]
 ```
 
-2026-11-23 12 → 2026-12-22 16（+4）
+2026-11-24 12 → 2026-12-23 16（+4）
 
 
 ---

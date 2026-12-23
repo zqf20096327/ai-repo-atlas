@@ -1,6 +1,6 @@
 # AI-Decomps-or-Ports/Java-Unleashed-Decomp
 
-⭐ 3 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AI-Decomps-or-Ports/Java-Unleashed-Decomp) · 个人维护
+⭐ 3 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AI-Decomps-or-Ports/Java-Unleashed-Decomp) · 个人维护
 
 **为逆向移植者提供 Sonic Unleashed J2ME 版的可验证反编译源码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Decomps-or-Ports/Java-Unleashed-Decomp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

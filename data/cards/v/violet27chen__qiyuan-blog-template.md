@@ -1,6 +1,6 @@
 # violet27chen/qiyuan-blog-template
 
-⭐ 20 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/violet27chen/qiyuan-blog-template) · [官网](https://www.qiyuan.icu) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/violet27chen/qiyuan-blog-template) · [官网](https://www.qiyuan.icu) · 个人维护 · 中文 README
 
 **带 RAG 站内 AI 问答的全功能 Astro 博客模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "violet27chen/qiyuan-blog-template 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

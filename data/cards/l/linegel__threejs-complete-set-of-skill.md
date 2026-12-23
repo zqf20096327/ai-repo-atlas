@@ -1,6 +1,6 @@
 # linegel/threejs-complete-set-of-skill
 
-⭐ 35 · JavaScript · ISC · 推送 2026-09-24 · [GitHub](https://github.com/linegel/threejs-complete-set-of-skill) · [官网](https://linegel.github.io/threejs-complete-set-of-skill/) · 个人维护
+⭐ 36 · JavaScript · ISC · 推送 2026-09-24 · [GitHub](https://github.com/linegel/threejs-complete-set-of-skill) · [官网](https://linegel.github.io/threejs-complete-set-of-skill/) · 个人维护
 
 **面向 agent 的 Three.js WebGPU/TSL 技能包（27 个可安装技能）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "linegel/threejs-complete-set-of-skill 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 12 --> 37
-    line [14, 15, 16, 17, 18, 19, 20, 26, 27, 29, 33, 34, 35, 35]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 12 --> 38
+    line [14, 15, 16, 17, 18, 19, 20, 26, 27, 29, 33, 34, 35, 36]
 ```
 
-2026-11-23 14 → 2026-12-22 35（+21）
+2026-11-24 14 → 2026-12-23 36（+22）
 
 
 ---

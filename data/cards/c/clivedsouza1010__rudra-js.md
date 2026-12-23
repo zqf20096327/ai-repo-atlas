@@ -1,6 +1,6 @@
 # clivedsouza1010/rudra-js
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/clivedsouza1010/rudra-js) · [官网](https://rudrajs.com) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/clivedsouza1010/rudra-js) · [官网](https://rudrajs.com) · 个人维护
 
 **让 LLM 设计推荐文案、以目录校验防编造的电商 React 推荐库**
 
@@ -46,12 +46,12 @@ TypeScript 库（MIT，多包组成）：LLM 仅输出受限的 spec（无价格
 ```mermaid
 xychart-beta
     title "clivedsouza1010/rudra-js 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # saaslabsco/justcall-mcp-server
 
-⭐ 26 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/saaslabsco/justcall-mcp-server) · [官网](https://justcall.io) · 组织维护
+⭐ 26 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/saaslabsco/justcall-mcp-server) · [官网](https://justcall.io) · 组织维护
 
 **让 LLM/agent 通过 MCP 直接打电话、发短信的官方服务器**
 
@@ -45,12 +45,12 @@ JustCall 官方的 MCP Server：以函数调用接口向 LLM 与 AI agent 开放
 ```mermaid
 xychart-beta
     title "saaslabsco/justcall-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

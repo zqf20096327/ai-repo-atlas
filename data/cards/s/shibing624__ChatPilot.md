@@ -1,6 +1,6 @@
 # shibing624/ChatPilot
 
-⭐ 604 · Svelte · Apache-2.0 · 推送 2026-01-27 · [GitHub](https://github.com/shibing624/ChatPilot) · [官网](https://chat.mulanai.com) · 个人维护 · 中文 README
+⭐ 605 · Svelte · Apache-2.0 · 推送 2026-01-27 · [GitHub](https://github.com/shibing624/ChatPilot) · [官网](https://chat.mulanai.com) · 个人维护 · 中文 README
 
 **Chat Agent Web UI：支持搜索/RAG/代码解释器的对话前端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shibing624/ChatPilot 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-22"]
+    title "shibing624/ChatPilot 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-22", "2026-12-23"]
     y-axis "stars" 602 --> 606
-    line [603, 604, 605, 604]
+    line [603, 604, 605, 604, 605]
 ```
 
-2026-11-23 603 → 2026-12-22 604（+1）
+2026-11-24 603 → 2026-12-23 605（+2）
 
 
 ---

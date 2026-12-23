@@ -1,6 +1,6 @@
 # ai-forever/easy_sign
 
-⭐ 36 · Python · CC-BY-SA-4.0 · 推送 2026-09-01 · [GitHub](https://github.com/ai-forever/easy_sign) · [官网](https://habr.com/ru/companies/sberbank/articles/775688/) · 组织维护
+⭐ 35 · Python · CC-BY-SA-4.0 · 推送 2026-09-01 · [GitHub](https://github.com/ai-forever/easy_sign) · [官网](https://habr.com/ru/companies/sberbank/articles/775688/) · 组织维护
 
 **俄语手语识别开源项目：轻量 CPU 模型 + Streamlit 部署**
 
@@ -45,12 +45,12 @@ ai-forever（Sber）团队的俄语手语单个手势识别项目：使用在约
 ```mermaid
 xychart-beta
     title "ai-forever/easy_sign 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 35 --> 38
-    line [37, 36, 36]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 34 --> 38
+    line [37, 36, 35]
 ```
 
-2026-11-23 37 → 2026-12-22 36（-1）
+2026-11-24 37 → 2026-12-23 35（-2）
 
 
 ---

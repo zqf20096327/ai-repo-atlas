@@ -1,6 +1,6 @@
 # doganarif/vectordb
 
-⭐ 12 · Python · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/vectordb) · 个人维护
+⭐ 13 · Python · 推送 2026-12-13 · [GitHub](https://github.com/doganarif/vectordb) · 个人维护
 
 **内存向量数据库：可插拔索引、元数据过滤、FastAPI REST 接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "doganarif/vectordb 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

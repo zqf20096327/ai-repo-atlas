@@ -1,6 +1,6 @@
 # Ishannaik/agent-sweep
 
-⭐ 90 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Ishannaik/agent-sweep) · 个人维护
+⭐ 91 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/Ishannaik/agent-sweep) · 个人维护
 
 **扫描并就地脱敏 AI 编程助手本地历史中泄露密钥的离线 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ishannaik/agent-sweep 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 87 --> 91
-    line [88, 89, 90]
+    title "Ishannaik/agent-sweep 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 87 --> 92
+    line [88, 89, 90, 91]
 ```
 
-2026-11-23 88 → 2026-12-22 90（+2）
+2026-11-24 88 → 2026-12-23 91（+3）
 
 
 ---

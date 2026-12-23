@@ -1,6 +1,6 @@
 # Spaksu/maskink
 
-⭐ 3 · PHP · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Spaksu/maskink) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在文本发送给 AI 前做规则化脱敏并还原回复的工具**
 
@@ -11,7 +11,7 @@ Maskink 用 95 条内置规则（regex、key=value、字典）把日志、bash/P
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

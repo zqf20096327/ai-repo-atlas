@@ -1,6 +1,6 @@
 # diqierjia/StrataGate-AgentMemory
 
-⭐ 124 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/diqierjia/StrataGate-AgentMemory) · 个人维护 · 中文 README
+⭐ 125 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/diqierjia/StrataGate-AgentMemory) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的跨会话分层记忆插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diqierjia/StrataGate-AgentMemory 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 119 --> 125
-    line [120, 123, 124, 122, 121, 122, 123, 124, 124]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 119 --> 126
+    line [120, 123, 124, 122, 121, 122, 123, 124, 125]
 ```
 
-2026-11-23 120 → 2026-12-22 124（+4）
+2026-11-24 120 → 2026-12-23 125（+5）
 
 
 ---

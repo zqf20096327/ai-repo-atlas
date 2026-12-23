@@ -1,6 +1,6 @@
 # inboxpraveen/ML-Algorithms-from-scratch
 
-⭐ 28 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
+⭐ 29 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
 
 **用纯 NumPy 从零实现 28 个机器学习算法的教学代码库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "inboxpraveen/ML-Algorithms-from-scratch 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-23 28 → 2026-12-22 28（+0）
+2026-11-24 28 → 2026-12-23 29（+1）
 
 
 ---

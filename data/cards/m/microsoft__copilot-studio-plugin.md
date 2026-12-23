@@ -1,6 +1,6 @@
 # microsoft/copilot-studio-plugin
 
-⭐ 109 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/copilot-studio-plugin) · 组织维护
+⭐ 110 · JavaScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/microsoft/copilot-studio-plugin) · 组织维护
 
 **Copilot Studio 插件：创建、编辑、验证与迁移 GHCP Harness agent**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-studio-plugin 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 104 --> 110
-    line [105, 107, 108, 109, 109]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 104 --> 111
+    line [105, 107, 108, 109, 110]
 ```
 
-2026-11-23 105 → 2026-12-22 109（+4）
+2026-11-24 105 → 2026-12-23 110（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # AlexeyPerov/Unity-Open-MCP
 
-⭐ 21 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AlexeyPerov/Unity-Open-MCP) · 个人维护
+⭐ 22 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AlexeyPerov/Unity-Open-MCP) · 个人维护
 
 **让 AI agent 操控 Unity 的 MCP 工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlexeyPerov/Unity-Open-MCP 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-23"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    line [20, 21, 22, 21, 22]
 ```
 
-2026-11-23 20 → 2026-12-22 21（+1）
+2026-11-24 20 → 2026-12-23 22（+2）
 
 
 ---

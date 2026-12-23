@@ -1,6 +1,6 @@
 # XiangyuYue/boardwise
 
-⭐ 19 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
 
 **让 AI 助手离线审查 EasyEDA Pro 原理图/PCB 并安全落地修改**
 
@@ -47,12 +47,12 @@ boardwise 是面向 EasyEDA Pro（及部分 KiCad）的 AI 助手 harness：把�
 ```mermaid
 xychart-beta
     title "XiangyuYue/boardwise 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-23"]
     y-axis "stars" 12 --> 20
     line [13, 14, 15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-23 13 → 2026-12-22 19（+6）
+2026-11-24 13 → 2026-12-23 19（+6）
 
 
 ---

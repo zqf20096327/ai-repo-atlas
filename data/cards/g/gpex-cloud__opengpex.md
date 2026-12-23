@@ -1,6 +1,6 @@
 # gpex-cloud/opengpex
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/gpex-cloud/opengpex) · [官网](https://gpex.cloud) · 组织维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/gpex-cloud/opengpex) · [官网](https://gpex.cloud) · 组织维护
 
 **浏览器端开源图像编辑器，含图层编辑与可选 AI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gpex-cloud/opengpex 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-22 10（+0）
+2026-12-04 10 → 2026-12-23 10（+0）
 
 
 ---

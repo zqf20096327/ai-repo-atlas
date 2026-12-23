@@ -1,6 +1,6 @@
 # danbiocchi/hermes-vcc-engine
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
 **Hermes Agent 插件：无 LLM 调用的毫秒级上下文压缩**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "danbiocchi/hermes-vcc-engine 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 31 --> 49
-    line [32, 34, 35, 36, 37, 38, 39, 41, 43, 45, 48]
+    title "danbiocchi/hermes-vcc-engine 星数(近 12 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 31 --> 51
+    line [32, 34, 35, 36, 37, 38, 39, 41, 43, 45, 48, 50]
 ```
 
-2026-11-23 32 → 2026-12-22 48（+16）
+2026-11-24 32 → 2026-12-23 50（+18）
 
 
 ---

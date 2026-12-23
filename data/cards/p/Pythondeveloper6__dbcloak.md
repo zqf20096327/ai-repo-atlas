@@ -1,6 +1,6 @@
 # Pythondeveloper6/dbcloak
 
-⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Pythondeveloper6/dbcloak) · [官网](https://pythondeveloper6.github.io/dbcloak/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Pythondeveloper6/dbcloak) · [官网](https://pythondeveloper6.github.io/dbcloak/) · 个人维护
 
 **给开发者提供数据库与 LLM 间的可逆数据脱敏中间件**
 
@@ -46,13 +46,13 @@ dbcloak 位于 Python 应用与 LLM SDK 之间的数据脱敏中间件：在数�
 
 ```mermaid
 xychart-beta
-    title "Pythondeveloper6/dbcloak 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
+    title "Pythondeveloper6/dbcloak 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-18 3 → 2026-12-22 5（+2）
+2026-12-18 3 → 2026-12-23 5（+2）
 
 
 ---

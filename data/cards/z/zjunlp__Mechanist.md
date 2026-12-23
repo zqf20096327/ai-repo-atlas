@@ -1,6 +1,6 @@
 # zjunlp/Mechanist
 
-⭐ 84 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zjunlp/Mechanist) · [官网](http://mechanist.openkg.cn/) · 组织维护 · 中文 README
 
 **研究 LLM 内部机制的 Claude Code 插件**
 
@@ -46,12 +46,12 @@ Mechanist 是面向大模型机制可解释性研究的 Claude Code 插件，把
 ```mermaid
 xychart-beta
     title "zjunlp/Mechanist 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 81 --> 85
-    line [82, 83, 84, 84]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 81 --> 86
+    line [82, 83, 84, 85]
 ```
 
-2026-11-23 82 → 2026-12-22 84（+2）
+2026-11-24 82 → 2026-12-23 85（+3）
 
 
 ---

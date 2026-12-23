@@ -1,6 +1,6 @@
 # Raessan/dinov3_deepstream
 
-⭐ 29 · C++ · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/Raessan/dinov3_deepstream) · 个人维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-02-05 · [GitHub](https://github.com/Raessan/dinov3_deepstream) · 个人维护
 
 **DINOv3 多任务视觉推理的 DeepStream C++/CUDA 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Raessan/dinov3_deepstream 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-23 28 → 2026-12-22 29（+1）
+2026-11-24 28 → 2026-12-23 30（+2）
 
 
 ---

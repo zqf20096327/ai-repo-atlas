@@ -1,6 +1,6 @@
 # kubeflow/katib
 
-⭐ 1,706 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kubeflow/katib) · [官网](https://www.kubeflow.org/docs/components/katib) · 组织维护
+⭐ 1,706 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kubeflow/katib) · [官网](https://www.kubeflow.org/docs/components/katib) · 组织维护
 
 **Kubernetes 原生 AutoML 系统：超参调优与神经架构搜索**
 
@@ -47,12 +47,12 @@ Kubeflow 旗下的 Kubernetes 原生 AutoML 项目，提供超参数调优、早
 ```mermaid
 xychart-beta
     title "kubeflow/katib 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-23"]
     y-axis "stars" 1705 --> 1708
     line [1707, 1706, 1707, 1706, 1706]
 ```
 
-2026-11-23 1,707 → 2026-12-22 1,706（-1）
+2026-11-24 1,707 → 2026-12-23 1,706（-1）
 
 
 ---

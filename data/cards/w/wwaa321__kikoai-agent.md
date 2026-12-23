@@ -1,6 +1,6 @@
 # wwaa321/kikoai-agent
 
-⭐ 7 · Vue · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wwaa321/kikoai-agent) · [官网](http://www.moaono.com/) · 个人维护 · 中文 README
+⭐ 8 · Vue · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/wwaa321/kikoai-agent) · [官网](http://www.moaono.com/) · 个人维护 · 中文 README
 
 **本地运行的个人知识管理与长期协作 AI Agent 桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wwaa321/kikoai-agent 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
-    y-axis "stars" 5 --> 8
-    line [6, 7]
+    title "wwaa321/kikoai-agent 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-19 6 → 2026-12-22 7（+1）
+2026-12-19 6 → 2026-12-23 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Alex188dot/ziggy-llm
 
-⭐ 24 · Zig · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/Alex188dot/ziggy-llm) · [官网](https://alex188dot.github.io/ziggy-llm/) · 个人维护
+⭐ 25 · Zig · Apache-2.0 · 推送 2026-04-27 · [GitHub](https://github.com/Alex188dot/ziggy-llm) · [官网](https://alex188dot.github.io/ziggy-llm/) · 个人维护
 
 **Zig 编写的 Apple Silicon GGUF 本地推理引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alex188dot/ziggy-llm 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 25（+1）
 
 
 ---

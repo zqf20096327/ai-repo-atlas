@@ -1,6 +1,6 @@
 # 3bdulrahmanOthman/design-director
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/3bdulrahmanOthman/design-director) · [官网](https://design-director-six.vercel.app) · 个人维护
 
 **给 AI agent 提供结构化设计创意指导流程的 agent skill**
 
@@ -46,12 +46,12 @@ Design Director 是一个 provider-neutral 的 agent skill，以 SKILL.md 为入
 ```mermaid
 xychart-beta
     title "3bdulrahmanOthman/design-director 星数(近 8 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 4 --> 17
-    line [5, 7, 8, 13, 14, 15, 16, 16]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 4 --> 18
+    line [5, 7, 8, 13, 14, 15, 16, 17]
 ```
 
-2026-12-04 5 → 2026-12-22 16（+11）
+2026-12-04 5 → 2026-12-23 17（+12）
 
 
 ---

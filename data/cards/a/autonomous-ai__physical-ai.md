@@ -1,6 +1,6 @@
 # autonomous-ai/physical-ai
 
-⭐ 669 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
+⭐ 674 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/autonomous-ai/physical-ai) · [官网](https://autonomous.ai/lamp) · 组织维护
 
 **给 AI 智能体连接机器人身体的机器人操作系统与 SDK**
 
@@ -45,13 +45,13 @@ PhysicalAI 是面向机器人开发的操作系统与 SDK：通过 pai CLI 管�
 
 ```mermaid
 xychart-beta
-    title "autonomous-ai/physical-ai 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 609 --> 674
-    line [614, 617, 618, 653, 669]
+    title "autonomous-ai/physical-ai 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 608 --> 680
+    line [614, 617, 618, 653, 669, 674]
 ```
 
-2026-12-17 614 → 2026-12-22 669（+55）
+2026-12-17 614 → 2026-12-23 674（+60）
 
 
 ---

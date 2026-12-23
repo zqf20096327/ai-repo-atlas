@@ -1,6 +1,6 @@
 # Open-Self/Open-Self
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Open-Self/Open-Self) · [官网](https://github.com/Open-Self/Open-Self) · 组织维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Open-Self/Open-Self) · [官网](https://github.com/Open-Self/Open-Self) · 组织维护
 
 **面向 AI agent 的用户私有个人上下文/记忆层（MCP 提供）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Open-Self/Open-Self 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 21（+2）
 
 
 ---

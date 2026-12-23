@@ -1,6 +1,6 @@
 # HansenChow/SafeLens
 
-⭐ 53 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HansenChow/SafeLens) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HansenChow/SafeLens) · 个人维护 · 中文 README
 
 **工厂视觉安全监控：禁区闯入与烟火检测告警系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HansenChow/SafeLens 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 52 --> 54
-    line [53, 53]
+    x-axis ["2026-12-16", "2026-12-23"]
+    y-axis "stars" 47 --> 54
+    line [53, 48]
 ```
 
-2026-12-16 53 → 2026-12-22 53（+0）
+2026-12-16 53 → 2026-12-23 48（-5）
 
 
 ---

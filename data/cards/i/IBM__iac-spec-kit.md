@@ -1,6 +1,6 @@
 # IBM/iac-spec-kit
 
-⭐ 96 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IBM/iac-spec-kit) · 组织维护
+⭐ 97 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/IBM/iac-spec-kit) · 组织维护
 
 **面向基础设施即代码的规格驱动开发工具包：用 AI 助手把需求转为 IaC 代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IBM/iac-spec-kit 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-22"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96, 96]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-23"]
+    y-axis "stars" 93 --> 98
+    line [94, 95, 96, 97]
 ```
 
-2026-11-23 94 → 2026-12-22 96（+2）
+2026-11-24 94 → 2026-12-23 97（+3）
 
 
 ---

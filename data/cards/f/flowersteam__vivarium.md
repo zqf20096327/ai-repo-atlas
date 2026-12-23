@@ -44,13 +44,13 @@ Vivarium 是用 Jax 构建和运行多智能体模拟的框架：智能体配备
 
 ```mermaid
 xychart-beta
-    title "flowersteam/vivarium 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "flowersteam/vivarium 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 32 --> 35
-    line [33, 34]
+    line [33, 34, 34]
 ```
 
-2026-11-23 33 → 2026-12-22 34（+1）
+2026-11-24 33 → 2026-12-23 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # conceptcountry/weight-space-programming
 
-⭐ 46 · Typst · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/conceptcountry/weight-space-programming) · 个人维护
+⭐ 47 · Typst · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/conceptcountry/weight-space-programming) · 个人维护
 
 **Qwen3.8-27B 无梯度权重编辑的复现分析与评测产物**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "conceptcountry/weight-space-programming 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 36 --> 47
-    line [37, 40, 41, 42, 43, 44, 45, 46, 46]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 36 --> 48
+    line [37, 40, 41, 42, 43, 44, 45, 46, 47]
 ```
 
-2026-11-23 37 → 2026-12-22 46（+9）
+2026-11-24 37 → 2026-12-23 47（+10）
 
 
 ---

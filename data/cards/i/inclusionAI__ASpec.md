@@ -1,6 +1,6 @@
 # inclusionAI/ASpec
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/inclusionAI/ASpec) · [官网](https://github.com/inclusionAI/ASpec) · 组织维护 · 中文 README
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/inclusionAI/ASpec) · [官网](https://github.com/inclusionAI/ASpec) · 组织维护 · 中文 README
 
 **面向投机采样草稿模型的高吞吐训练框架**
 
@@ -46,12 +46,12 @@ ASpec 是用于投机采样（speculative decoding）Draft 模型的训练框架
 ```mermaid
 xychart-beta
     title "inclusionAI/ASpec 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-23"]
     y-axis "stars" 57 --> 61
     line [58, 59, 60, 59, 60, 60]
 ```
 
-2026-11-23 58 → 2026-12-22 60（+2）
+2026-11-24 58 → 2026-12-23 60（+2）
 
 
 ---

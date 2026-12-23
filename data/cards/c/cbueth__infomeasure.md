@@ -1,6 +1,6 @@
 # cbueth/infomeasure
 
-⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/cbueth/infomeasure) · [官网](https://infomeasure.org/) · 组织维护
+⭐ 84 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cbueth/infomeasure) · [官网](https://infomeasure.org/) · 组织维护
 
 **面向研究者计算熵、互信息、传递熵等信息度量的 Python 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cbueth/infomeasure 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-10", "2026-12-23"]
     y-axis "stars" 79 --> 85
     line [80, 81, 82, 84, 84]
 ```
 
-2026-11-23 80 → 2026-12-22 84（+4）
+2026-11-24 80 → 2026-12-23 84（+4）
 
 
 ---

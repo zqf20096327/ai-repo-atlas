@@ -1,6 +1,6 @@
 # langfuse/langfuse-k8s
 
-⭐ 291 · Go Template · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langfuse/langfuse-k8s) · [官网](https://langfuse.com/self-hosting/deployment/kubernetes-helm) · 组织维护
+⭐ 291 · Go Template · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langfuse/langfuse-k8s) · [官网](https://langfuse.com/self-hosting/deployment/kubernetes-helm) · 组织维护
 
 **社区维护的 Langfuse Kubernetes 部署配置与 Helm chart**
 
@@ -45,12 +45,12 @@ langfuse 官方仓库之外的社区维护仓库，提供在 Kubernetes 上部�
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-k8s 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-23"]
     y-axis "stars" 287 --> 292
     line [288, 289, 290, 291, 291]
 ```
 
-2026-11-23 288 → 2026-12-22 291（+3）
+2026-11-24 288 → 2026-12-23 291（+3）
 
 
 ---

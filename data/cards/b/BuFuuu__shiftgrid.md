@@ -1,6 +1,6 @@
 # BuFuuu/shiftgrid
 
-⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
 **渗透测试 agent 的任务编排 harness，人可全程监督**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BuFuuu/shiftgrid 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22"]
+    title "BuFuuu/shiftgrid 星数(近 6 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 45 --> 54
-    line [46, 48, 50, 52, 53]
+    line [46, 48, 50, 52, 53, 53]
 ```
 
-2026-12-13 46 → 2026-12-22 53（+7）
+2026-12-13 46 → 2026-12-23 53（+7）
 
 
 ---

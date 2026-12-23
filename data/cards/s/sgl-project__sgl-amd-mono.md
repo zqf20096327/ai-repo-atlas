@@ -1,6 +1,6 @@
 # sgl-project/sgl-amd-mono
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sgl-project/sgl-amd-mono) · 组织维护
 
 **SGLang 的 AMD GPU 单内核解码插件，加速小批量推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sgl-project/sgl-amd-mono 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 20 --> 29
-    line [21, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 20 --> 30
+    line [21, 25, 26, 27, 28, 29]
 ```
 
-2026-11-23 21 → 2026-12-22 28（+7）
+2026-11-24 21 → 2026-12-23 29（+8）
 
 
 ---

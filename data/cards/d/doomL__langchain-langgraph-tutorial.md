@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "doomL/langchain-langgraph-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    title "doomL/langchain-langgraph-tutorial 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-22", "2026-12-23"]
     y-axis "stars" 109 --> 113
-    line [110, 111, 112]
+    line [110, 111, 112, 112]
 ```
 
-2026-11-23 110 → 2026-12-22 112（+2）
+2026-11-24 110 → 2026-12-23 112（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # google/cybernetic-agent-governance-engine
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/cybernetic-agent-governance-engine) · 组织维护
 
 **为 AI Agent 提供 Agent 与工具调用之间的运行时治理控制面**
 
@@ -45,13 +45,13 @@ CAGE 是一个部署在 Agent 与其可执行动作之间的运行时控制面�
 
 ```mermaid
 xychart-beta
-    title "google/cybernetic-agent-governance-engine 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "google/cybernetic-agent-governance-engine 星数(近 15 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 53 --> 78
-    line [56, 55, 56, 58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76]
+    line [56, 55, 56, 58, 59, 61, 60, 61, 62, 65, 66, 68, 72, 76, 76]
 ```
 
-2026-11-23 56 → 2026-12-22 76（+20）
+2026-11-24 56 → 2026-12-23 76（+20）
 
 
 ---

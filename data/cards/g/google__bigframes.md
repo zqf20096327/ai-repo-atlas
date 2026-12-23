@@ -1,6 +1,6 @@
 # google/bigframes
 
-⭐ 302 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/google/bigframes) · [官网](https://dataframes.bigquery.dev/) · 组织维护
+⭐ 302 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/google/bigframes) · [官网](https://dataframes.bigquery.dev/) · 组织维护
 
 **给数据分析师/科学家：用 pandas 风格 API 在 BigQuery 上做大规模分析与 ML**
 
@@ -47,12 +47,12 @@ Google 开源的 Python DataFrame 库，将 pandas 风格代码转译为 SQL 在
 ```mermaid
 xychart-beta
     title "google/bigframes 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-23"]
     y-axis "stars" 298 --> 303
     line [299, 300, 301, 302, 302]
 ```
 
-2026-11-23 299 → 2026-12-22 302（+3）
+2026-11-24 299 → 2026-12-23 302（+3）
 
 
 ---

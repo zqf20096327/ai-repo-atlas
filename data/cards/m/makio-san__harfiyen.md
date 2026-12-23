@@ -1,6 +1,6 @@
 # makio-san/harfiyen
 
-⭐ 7 · Python · 推送 2026-12-17 · [GitHub](https://github.com/makio-san/harfiyen) · 个人维护
+⭐ 8 · Python · 推送 2026-12-17 · [GitHub](https://github.com/makio-san/harfiyen) · 个人维护
 
 **让小语言模型学会遵循土耳其语指令的训练与评测项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "makio-san/harfiyen 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-12 6 → 2026-12-22 7（+1）
+2026-12-12 6 → 2026-12-23 8（+2）
 
 
 ---

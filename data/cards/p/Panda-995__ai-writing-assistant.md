@@ -1,6 +1,6 @@
 # Panda-995/ai-writing-assistant
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/Panda-995/ai-writing-assistant) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Panda-995/ai-writing-assistant) · 个人维护 · 中文 README
 
 **写作分析网页应用：对长文给出评分、逻辑树与润色稿**
 
@@ -46,12 +46,12 @@ React 18 + TypeScript + Vite 构建的单页写作助手：用户粘贴文章后
 ```mermaid
 xychart-beta
     title "Panda-995/ai-writing-assistant 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

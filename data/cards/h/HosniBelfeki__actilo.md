@@ -1,6 +1,6 @@
 # HosniBelfeki/actilo
 
-⭐ 9 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
 **面向桌面用户的语音/屏幕 computer-use agent，单 Go 二进制**
 
@@ -45,13 +45,13 @@ Go 编写的桌面计算机操作 agent：读取屏幕截图、活动窗口与�
 
 ```mermaid
 xychart-beta
-    title "HosniBelfeki/actilo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "HosniBelfeki/actilo 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 4 --> 11
+    line [5, 9, 10]
 ```
 
-2026-12-21 5 → 2026-12-22 9（+4）
+2026-12-21 5 → 2026-12-23 10（+5）
 
 
 ---

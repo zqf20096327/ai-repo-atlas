@@ -1,6 +1,6 @@
 # Second-Origin/PARTHA
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Second-Origin/PARTHA) · [官网](https://www.partha.uk) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Second-Origin/PARTHA) · [官网](https://www.partha.uk) · 组织维护
 
 **面向工程师的仓库智能平台：一次分析生成可查询的代码库快照**
 
@@ -46,12 +46,12 @@ PARTHA 将单个仓库版本解析为不可变的快照（ri.v1），所有功�
 ```mermaid
 xychart-beta
     title "Second-Origin/PARTHA 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-17 10 → 2026-12-22 10（+0）
+2026-12-17 10 → 2026-12-23 10（+0）
 
 
 ---

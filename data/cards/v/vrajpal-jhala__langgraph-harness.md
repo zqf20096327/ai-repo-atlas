@@ -1,6 +1,6 @@
 # vrajpal-jhala/langgraph-harness
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vrajpal-jhala/langgraph-harness) · [官网](https://vrajpal-jhala.github.io/langgraph-harness/) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vrajpal-jhala/langgraph-harness) · [官网](https://vrajpal-jhala.github.io/langgraph-harness/) · 个人维护
 
 **自托管 AI 编码代理平台：审查 MR/PR 并自主处理 issue**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vrajpal-jhala/langgraph-harness 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-23 33 → 2026-12-22 34（+1）
+2026-11-24 33 → 2026-12-23 34（+1）
 
 
 ---

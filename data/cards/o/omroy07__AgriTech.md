@@ -1,6 +1,6 @@
 # omroy07/AgriTech
 
-⭐ 129 · Jupyter Notebook · NOASSERTION · 推送 2026-10-20 · [GitHub](https://github.com/omroy07/AgriTech) · [官网](https://agri-tech-6rs5.vercel.app/) · 组织维护 · 中文 README
+⭐ 129 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/omroy07/AgriTech) · [官网](https://agri-tech-6rs5.vercel.app/) · 组织维护 · 中文 README
 
 **面向农民的 AI 农业平台：作物推荐、产量预测、病害检测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "omroy07/AgriTech 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-13", "2026-12-23"]
     y-axis "stars" 128 --> 132
     line [130, 131, 130, 129, 129]
 ```
 
-2026-11-23 130 → 2026-12-22 129（-1）
+2026-11-24 130 → 2026-12-23 129（-1）
 
 
 ---

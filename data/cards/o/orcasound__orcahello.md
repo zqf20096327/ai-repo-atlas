@@ -1,6 +1,6 @@
 # orcasound/orcahello
 
-⭐ 63 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/orcasound/orcahello) · [官网](http://ai4orcas.net/orcahello) · 组织维护
+⭐ 63 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/orcasound/orcahello) · [官网](http://ai4orcas.net/orcahello) · 组织维护
 
 **实时虎鲸叫声 AI 检测与通知系统（模型+审核门户）**
 
@@ -46,12 +46,12 @@ Orcasound 维护的水听器网络实时推断系统：从 Puget Sound 水听器
 ```mermaid
 xychart-beta
     title "orcasound/orcahello 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
     y-axis "stars" 61 --> 64
     line [62, 63, 63]
 ```
 
-2026-11-23 62 → 2026-12-22 63（+1）
+2026-11-24 62 → 2026-12-23 63（+1）
 
 
 ---

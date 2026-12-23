@@ -1,6 +1,6 @@
 # huggingface/computer-vision-course
 
-⭐ 925 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/computer-vision-course) · 组织维护
+⭐ 926 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/computer-vision-course) · 组织维护
 
 **社区共创的计算机视觉课程，覆盖 CNN 到视觉 Transformer**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/computer-vision-course 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 913 --> 926
-    line [914, 916, 917, 918, 919, 921, 922, 923, 924, 925, 925]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 913 --> 927
+    line [914, 916, 917, 918, 919, 921, 922, 923, 924, 925, 926]
 ```
 
-2026-11-23 914 → 2026-12-22 925（+11）
+2026-11-24 914 → 2026-12-23 926（+12）
 
 
 ---

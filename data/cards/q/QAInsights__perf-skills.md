@@ -1,6 +1,6 @@
 # QAInsights/perf-skills
 
-⭐ 25 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QAInsights/perf-skills) · [官网](https://jmeter.ai) · 组织维护
+⭐ 24 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/QAInsights/perf-skills) · [官网](https://jmeter.ai) · 组织维护
 
 **给 AI 编码助手注入性能测试专业知识库的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "QAInsights/perf-skills 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-18", "2026-12-23"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    line [23, 24, 25, 24]
 ```
 
-2026-11-23 23 → 2026-12-22 25（+2）
+2026-11-24 23 → 2026-12-23 24（+1）
 
 
 ---

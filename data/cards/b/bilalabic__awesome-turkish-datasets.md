@@ -1,6 +1,6 @@
 # bilalabic/awesome-turkish-datasets
 
-⭐ 12 · JavaScript · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/bilalabic/awesome-turkish-datasets) · [官网](https://bilalabic.github.io/awesome-turkish-datasets/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **土耳其语数据集核验目录：覆盖 NLP、语音、视觉与 OCR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | CC-BY-4.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

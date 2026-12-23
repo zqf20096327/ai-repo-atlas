@@ -1,6 +1,6 @@
 # Withoutbytes/acoustic-esp
 
-⭐ 11 · Python · 推送 2026-04-26 · [GitHub](https://github.com/Withoutbytes/acoustic-esp) · 个人维护
+⭐ 10 · Python · 推送 2026-04-26 · [GitHub](https://github.com/Withoutbytes/acoustic-esp) · 个人维护
 
 **用机器学习从立体声脚步声估算方位的 FPS 游戏声学雷达工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Withoutbytes/acoustic-esp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 10（-1）
 
 
 ---

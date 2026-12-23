@@ -1,6 +1,6 @@
 # tianye1999/callpilot
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tianye1999/callpilot) · [官网](https://tianye1999.github.io/callpilot/) · 个人维护 · 中文 README
+⭐ 50 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/tianye1999/callpilot) · [官网](https://tianye1999.github.io/callpilot/) · 个人维护 · 中文 README
 
 **把 4G 模组变成 AI 电话代理：接打电话、收发短信、过 IVR**
 
@@ -46,13 +46,13 @@ CallPilot 通过 Quectel EC20/EG25 4G 模组的 AT 指令事件驱动真实蜂�
 
 ```mermaid
 xychart-beta
-    title "tianye1999/callpilot 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 42 --> 50
-    line [43, 44, 45, 46, 47, 48, 49]
+    title "tianye1999/callpilot 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 42 --> 51
+    line [43, 44, 45, 46, 47, 48, 49, 50]
 ```
 
-2026-11-23 43 → 2026-12-22 49（+6）
+2026-11-24 43 → 2026-12-23 50（+7）
 
 
 ---

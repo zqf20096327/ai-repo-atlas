@@ -1,6 +1,6 @@
 # zwolf25/tokenminning
 
-⭐ 38 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zwolf25/tokenminning) · [官网](https://medium.com/@zwolf25) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zwolf25/tokenminning) · [官网](https://medium.com/@zwolf25) · 个人维护
 
 **给 AI 系统提升每 token 信息密度的上下文工程方法论与工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zwolf25/tokenminning 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-23"]
     y-axis "stars" 35 --> 39
     line [36, 37, 38, 38]
 ```
 
-2026-11-23 36 → 2026-12-22 38（+2）
+2026-11-24 36 → 2026-12-23 38（+2）
 
 
 ---

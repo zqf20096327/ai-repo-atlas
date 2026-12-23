@@ -1,6 +1,6 @@
 # render-examples/software-factory
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/render-examples/software-factory) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/render-examples/software-factory) · 组织维护
 
 **在 Render 上运行编码 agent 工作流的 GitHub 模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "render-examples/software-factory 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

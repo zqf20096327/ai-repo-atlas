@@ -1,6 +1,6 @@
 # lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide
 
-⭐ 9 · 推送 2026-12-21 · [GitHub](https://github.com/lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-21 · [GitHub](https://github.com/lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教企业用 CoreGold 虚拟卡管理办公 AI 按量账单的指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lepatjing828-beep/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 8 --> 10
-    line [9, 9]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 8 --> 17
+    line [9, 16]
 ```
 
-2026-12-21 9 → 2026-12-22 9（+0）
+2026-12-21 9 → 2026-12-23 16（+7）
 
 
 ---

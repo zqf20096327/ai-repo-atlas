@@ -1,6 +1,6 @@
 # glossyio/traffic-monitor
 
-⭐ 139 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/glossyio/traffic-monitor) · [官网](https://www.trafficmonitor.ai) · 组织维护
+⭐ 139 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/glossyio/traffic-monitor) · [官网](https://www.trafficmonitor.ai) · 组织维护
 
 **开源路边计数器：摄像头+雷达统计行人/骑行/车辆及车速**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "glossyio/traffic-monitor 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
     y-axis "stars" 137 --> 140
     line [138, 139, 139]
 ```
 
-2026-11-23 138 → 2026-12-22 139（+1）
+2026-11-24 138 → 2026-12-23 139（+1）
 
 
 ---

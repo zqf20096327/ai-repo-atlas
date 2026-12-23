@@ -1,6 +1,6 @@
 # Karanjot786/agent-skills-cli
 
-⭐ 196 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Karanjot786/agent-skills-cli) · [官网](https://www.npmjs.com/package/agent-skills-cli) · 个人维护
+⭐ 197 · TypeScript · MIT · 推送 2026-10-11 · [GitHub](https://github.com/Karanjot786/agent-skills-cli) · [官网](https://www.npmjs.com/package/agent-skills-cli) · 个人维护
 
 **跨 45 个编码 agent 统一安装管理 AI 技能的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Karanjot786/agent-skills-cli 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 192 --> 197
-    line [194, 193, 194, 195, 196, 196]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 192 --> 198
+    line [194, 193, 194, 195, 196, 197]
 ```
 
-2026-11-23 194 → 2026-12-22 196（+2）
+2026-11-24 194 → 2026-12-23 197（+3）
 
 
 ---

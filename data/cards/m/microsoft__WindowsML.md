@@ -1,6 +1,6 @@
 # microsoft/WindowsML
 
-⭐ 60 · C# · MIT · 推送 2026-12-01 · [GitHub](https://github.com/microsoft/WindowsML) · [官网](https://aka.ms/winml) · 组织维护
+⭐ 60 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/WindowsML) · [官网](https://aka.ms/winml) · 组织维护
 
 **Windows 本地 AI 推理框架：开发者在本地硬件运行模型**
 
@@ -46,12 +46,12 @@ Windows ML 是微软提供的 Windows 本地 AI 推理框架，基于 ONNX Runti
 ```mermaid
 xychart-beta
     title "microsoft/WindowsML 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23"]
     y-axis "stars" 53 --> 61
     line [54, 55, 57, 56, 59, 60, 60]
 ```
 
-2026-11-23 54 → 2026-12-22 60（+6）
+2026-11-24 54 → 2026-12-23 60（+6）
 
 
 ---

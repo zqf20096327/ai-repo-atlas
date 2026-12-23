@@ -1,6 +1,6 @@
 # google/lightflow
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
 **AI agent 的本地 DAG 工作流编译执行引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "google/lightflow 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 18 --> 36
-    line [19, 20, 21, 22, 25, 27, 31, 35]
+    title "google/lightflow 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 18 --> 38
+    line [19, 20, 21, 22, 25, 27, 31, 35, 37]
 ```
 
-2026-11-23 19 → 2026-12-22 35（+16）
+2026-11-24 19 → 2026-12-23 37（+18）
 
 
 ---

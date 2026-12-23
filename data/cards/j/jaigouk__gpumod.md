@@ -1,6 +1,6 @@
 # jaigouk/gpumod
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/jaigouk/gpumod) · [官网](http://jaigouk.com/gpumod/) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jaigouk/gpumod) · [官网](http://jaigouk.com/gpumod/) · 个人维护
 
 **Linux/NVIDIA 上 LLM 推理服务的 GPU 管理器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaigouk/gpumod 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

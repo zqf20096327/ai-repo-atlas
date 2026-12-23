@@ -1,6 +1,6 @@
 # WooooDyy/AgentGym-RL
 
-⭐ 900 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/WooooDyy/AgentGym-RL) · [官网](https://agentgym-rl.github.io/) · 组织维护
+⭐ 901 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/WooooDyy/AgentGym-RL) · [官网](https://agentgym-rl.github.io/) · 组织维护
 
 **多轮强化学习训练 LLM Agent 的框架（ICLR 2026 论文）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WooooDyy/AgentGym-RL 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 891 --> 901
-    line [894, 893, 892, 893, 897, 900, 900]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 891 --> 902
+    line [894, 893, 892, 893, 897, 900, 901]
 ```
 
-2026-11-23 894 → 2026-12-22 900（+6）
+2026-11-24 894 → 2026-12-23 901（+7）
 
 
 ---

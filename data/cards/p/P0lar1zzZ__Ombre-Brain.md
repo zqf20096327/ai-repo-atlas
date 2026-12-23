@@ -1,6 +1,6 @@
 # P0lar1zzZ/Ombre-Brain
 
-⭐ 162 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/P0lar1zzZ/Ombre-Brain) · 个人维护 · 中文 README
+⭐ 163 · Python · MIT · 推送 2026-04-06 · [GitHub](https://github.com/P0lar1zzZ/Ombre-Brain) · 个人维护 · 中文 README
 
 **给 Claude 用的长期情绪记忆 MCP 服务器，基于 Obsidian 存储**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "P0lar1zzZ/Ombre-Brain 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 157 --> 163
-    line [158, 159, 160, 162, 162]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 157 --> 164
+    line [158, 159, 160, 162, 163]
 ```
 
-2026-11-23 158 → 2026-12-22 162（+4）
+2026-11-24 158 → 2026-12-23 163（+5）
 
 
 ---

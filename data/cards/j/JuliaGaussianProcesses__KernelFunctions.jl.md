@@ -1,6 +1,6 @@
 # JuliaGaussianProcesses/KernelFunctions.jl
 
-⭐ 277 · Julia · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JuliaGaussianProcesses/KernelFunctions.jl) · [官网](https://juliagaussianprocesses.github.io/KernelFunctions.jl/stable/) · 组织维护
+⭐ 277 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JuliaGaussianProcesses/KernelFunctions.jl) · [官网](https://juliagaussianprocesses.github.io/KernelFunctions.jl/stable/) · 组织维护
 
 **Julia 机器学习核函数库：灵活构建与组合各类核函数**
 
@@ -45,12 +45,12 @@ Julia 生态的通用核函数包，提供创建与操作核函数的框架及�
 ```mermaid
 xychart-beta
     title "JuliaGaussianProcesses/KernelFunctions.jl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 276 --> 278
     line [277, 277]
 ```
 
-2026-11-23 277 → 2026-12-22 277（+0）
+2026-11-24 277 → 2026-12-23 277（+0）
 
 
 ---

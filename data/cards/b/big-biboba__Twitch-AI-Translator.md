@@ -47,12 +47,12 @@ Chrome 扩展加本地 FastAPI 后端组成的系统：扩展缓冲视频并叠�
 ```mermaid
 xychart-beta
     title "big-biboba/Twitch-AI-Translator 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 4（+0）
 
 
 ---

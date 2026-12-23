@@ -44,12 +44,12 @@ IBM Granite 基础模型 AI 研讨会的源码仓库，使用 Material for MkDoc
 ```mermaid
 xychart-beta
     title "IBM/granite-workshop 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-23 48 → 2026-12-22 48（+0）
+2026-11-24 48 → 2026-12-23 48（+0）
 
 
 ---

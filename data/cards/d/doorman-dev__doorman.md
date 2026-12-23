@@ -1,6 +1,6 @@
 # doorman-dev/doorman
 
-⭐ 247 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/doorman-dev/doorman) · [官网](https://doorman.dev) · 组织维护
+⭐ 248 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/doorman-dev/doorman) · [官网](https://doorman.dev) · 组织维护
 
 **团队 AI/API 网关：统一密钥、预算与支出管控**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "doorman-dev/doorman 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 244 --> 248
-    line [245, 246, 247, 247]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 244 --> 249
+    line [245, 246, 247, 248]
 ```
 
-2026-11-23 245 → 2026-12-22 247（+2）
+2026-11-24 245 → 2026-12-23 248（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # palewire/datawrapper-mcp
 
-⭐ 65 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/palewire/datawrapper-mcp) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/palewire/datawrapper-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 创建 Datawrapper 图表的服务器与应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "palewire/datawrapper-mcp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-23 64 → 2026-12-22 65（+1）
+2026-11-24 64 → 2026-12-23 66（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # qq836629074/AGY-Tavern
 
-⭐ 49 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
 
 **零依赖本地 AI 角色扮演/跑团引擎，兼容 SillyTavern**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qq836629074/AGY-Tavern 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 44 --> 50
-    line [45, 46, 49, 49]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 44 --> 52
+    line [45, 46, 49, 51]
 ```
 
-2026-12-18 45 → 2026-12-22 49（+4）
+2026-12-18 45 → 2026-12-23 51（+6）
 
 
 ---

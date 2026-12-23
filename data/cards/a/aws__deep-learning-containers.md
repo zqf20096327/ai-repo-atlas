@@ -1,6 +1,6 @@
 # aws/deep-learning-containers
 
-⭐ 1,214 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
+⭐ 1,214 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aws/deep-learning-containers) · [官网](https://aws.github.io/deep-learning-containers/) · 组织维护
 
 **面向 AWS 用户的预构建 AI/ML Docker 镜像集**
 
@@ -47,12 +47,12 @@ AWS 官方维护的深度学习容器镜像仓库：提供内置匹配 CUDA/NCCL
 ```mermaid
 xychart-beta
     title "aws/deep-learning-containers 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-23"]
     y-axis "stars" 1209 --> 1215
     line [1211, 1212, 1211, 1210, 1212, 1213, 1214, 1214]
 ```
 
-2026-11-23 1,211 → 2026-12-22 1,214（+3）
+2026-11-24 1,211 → 2026-12-23 1,214（+3）
 
 
 ---

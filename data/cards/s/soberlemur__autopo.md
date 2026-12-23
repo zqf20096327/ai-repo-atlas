@@ -1,6 +1,6 @@
 # soberlemur/autopo
 
-⭐ 19 · Java · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/soberlemur/autopo) · [官网](https://autopo.ooo) · 个人维护
+⭐ 19 · Java · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/soberlemur/autopo) · [官网](https://autopo.ooo) · 个人维护
 
 **用 AI 自动翻译 .po 本地化文件的桌面应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "soberlemur/autopo 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

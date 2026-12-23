@@ -1,6 +1,6 @@
 # bunkerity/bunkerweb-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bunkerity/bunkerweb-mcp) · [官网](https://www.bunkerweb.io) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bunkerity/bunkerweb-mcp) · [官网](https://www.bunkerweb.io) · 组织维护
 
 **向 MCP 客户端暴露 BunkerWeb API 的服务器**
 
@@ -46,12 +46,12 @@ BunkerWeb 官方 MCP 服务器：将 BunkerWeb 的 REST API 以 36 个工具、1
 ```mermaid
 xychart-beta
     title "bunkerity/bunkerweb-mcp 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-15", "2026-12-23"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-23 10 → 2026-12-22 12（+2）
+2026-11-24 10 → 2026-12-23 12（+2）
 
 
 ---

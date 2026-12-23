@@ -1,6 +1,6 @@
 # egesabanci/reap-mlx
 
-⭐ 23 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/egesabanci/reap-mlx) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/egesabanci/reap-mlx) · 个人维护
 
 **Apple Silicon 上对 MLX-LM MoE 模型做 REAP 专家剪枝的 Python 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "egesabanci/reap-mlx 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
     y-axis "stars" 22 --> 25
     line [24, 23, 23]
 ```
 
-2026-11-23 24 → 2026-12-22 23（-1）
+2026-11-24 24 → 2026-12-23 23（-1）
 
 
 ---

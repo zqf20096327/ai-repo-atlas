@@ -1,6 +1,6 @@
 # 05shizuku/wanjuan
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/05shizuku/wanjuan) · [官网](https://github.com/05shizuku/wanjuan/releases/tag/v0.10.0) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/05shizuku/wanjuan) · [官网](https://github.com/05shizuku/wanjuan/releases/tag/v0.10.0) · 个人维护 · 中文 README
 
 **为 DSH 宿主设计的上下文压缩内核：折叠长对话控制窗口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "05shizuku/wanjuan 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-17", "2026-12-23"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-22 5（+2）
+2026-11-26 3 → 2026-12-23 5（+2）
 
 
 ---

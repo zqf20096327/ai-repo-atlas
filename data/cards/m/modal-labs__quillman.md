@@ -1,6 +1,6 @@
 # modal-labs/quillman
 
-⭐ 1,216 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modal-labs/quillman) · [官网](https://modal.com/docs/examples/llm-voice-chat) · 组织维护
+⭐ 1,217 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/modal-labs/quillman) · [官网](https://modal.com/docs/examples/llm-voice-chat) · 组织维护
 
 **基于 Moshi 语音大模型的全双工语音聊天应用**
 
@@ -45,12 +45,12 @@ Modal Labs 提供的语音对话示例应用：后端运行 Kyutai Labs 的 Mosh
 ```mermaid
 xychart-beta
     title "modal-labs/quillman 星数(近 6 点)"
-    x-axis ["2026-11-22", "2026-11-27", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-23"]
     y-axis "stars" 1213 --> 1218
-    line [1214, 1215, 1216, 1217, 1216, 1216]
+    line [1214, 1215, 1216, 1217, 1216, 1217]
 ```
 
-2026-11-22 1,214 → 2026-12-22 1,216（+2）
+2026-11-23 1,214 → 2026-12-23 1,217（+3）
 
 
 ---

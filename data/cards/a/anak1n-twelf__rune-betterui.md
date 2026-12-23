@@ -1,6 +1,6 @@
 # anak1n-twelf/rune-betterui
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anak1n-twelf/rune-betterui) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anak1n-twelf/rune-betterui) · 个人维护 · 中文 README
 
 **OpenCode Rune 插件：把模型回复渲染成可交互的原生卡片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anak1n-twelf/rune-betterui 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 39 --> 43
+    line [40, 42]
 ```
 
-2026-12-21 40 → 2026-12-22 40（+0）
+2026-12-21 40 → 2026-12-23 42（+2）
 
 
 ---

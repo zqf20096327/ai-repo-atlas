@@ -1,6 +1,6 @@
 # tier4/t4-devkit
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tier4/t4-devkit) · [官网](https://tier4.github.io/t4-devkit/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tier4/t4-devkit) · [官网](https://tier4.github.io/t4-devkit/) · 组织维护
 
 **自动驾驶 T4 数据集的加载与操作工具包**
 
@@ -45,12 +45,12 @@ TIER4 维护的 Python 工具包，用于加载和操作 T4 自动驾驶数据�
 ```mermaid
 xychart-beta
     title "tier4/t4-devkit 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

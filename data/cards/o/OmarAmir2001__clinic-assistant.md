@@ -1,6 +1,6 @@
 # OmarAmir2001/clinic-assistant
 
-⭐ 3 · Python · 推送 2026-12-18 · [GitHub](https://github.com/OmarAmir2001/clinic-assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 工程课程的诊所预约助手教学项目（阿拉伯语/英语）**
 

@@ -44,13 +44,13 @@ NeurIPS 2023 论文 From Pixels to UI Actions 的官方代码库。基于 Pix2St
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/pix2act 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "google-deepmind/pix2act 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 60 --> 63
-    line [62, 61]
+    line [62, 61, 61]
 ```
 
-2026-11-23 62 → 2026-12-22 61（-1）
+2026-11-24 62 → 2026-12-23 61（-1）
 
 
 ---

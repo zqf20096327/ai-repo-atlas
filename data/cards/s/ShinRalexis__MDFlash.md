@@ -1,6 +1,6 @@
 # ShinRalexis/MDFlash
 
-⭐ 14 · C · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/ShinRalexis/MDFlash) · [官网](https://www.elecktrastudio.com) · 个人维护 · 中文 README
+⭐ 15 · C · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/ShinRalexis/MDFlash) · [官网](https://www.elecktrastudio.com) · 个人维护 · 中文 README
 
 **Windows 平台的所见即所得 Markdown 编辑器，带离线 AI 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShinRalexis/MDFlash 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-23 11 → 2026-12-22 14（+3）
+2026-11-24 11 → 2026-12-23 15（+4）
 
 
 ---

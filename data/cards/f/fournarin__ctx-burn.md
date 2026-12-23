@@ -1,6 +1,6 @@
 # fournarin/ctx-burn
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/fournarin/ctx-burn) · [官网](https://www.npmjs.com/package/ctx-burn) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fournarin/ctx-burn) · [官网](https://www.npmjs.com/package/ctx-burn) · 个人维护
 
 **审计 AI 编码代理第0轮上下文窗口消耗的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fournarin/ctx-burn 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-23"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-10 3 → 2026-12-22 5（+2）
+2026-12-10 3 → 2026-12-23 5（+2）
 
 
 ---

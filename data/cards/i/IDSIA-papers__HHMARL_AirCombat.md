@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IDSIA-papers/HHMARL_AirCombat 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
+    title "IDSIA-papers/HHMARL_AirCombat 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-22", "2026-12-23"]
     y-axis "stars" 25 --> 29
-    line [26, 27, 28]
+    line [26, 27, 28, 28]
 ```
 
-2026-11-23 26 → 2026-12-22 28（+2）
+2026-11-24 26 → 2026-12-23 28（+2）
 
 
 ---

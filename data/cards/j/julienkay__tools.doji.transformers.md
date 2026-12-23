@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "julienkay/tools.doji.transformers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-22"]
+    title "julienkay/tools.doji.transformers 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-23"]
     y-axis "stars" 23 --> 26
-    line [25, 24]
+    line [25, 24, 24]
 ```
 
-2026-11-26 25 → 2026-12-22 24（-1）
+2026-11-26 25 → 2026-12-23 24（-1）
 
 
 ---

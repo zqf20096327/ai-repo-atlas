@@ -1,6 +1,6 @@
 # Techopolis/afm-Server
 
-⭐ 197 · Swift · MIT · 推送 2026-06-02 · [GitHub](https://github.com/Techopolis/afm-Server) · [官网](https://github.com/Techopolis-Online/Perspective-Intelligence) · 个人维护
+⭐ 198 · Swift · MIT · 推送 2026-06-02 · [GitHub](https://github.com/Techopolis/afm-Server) · [官网](https://github.com/Techopolis-Online/Perspective-Intelligence) · 个人维护
 
 **把 Apple 本地 Foundation Models 暴露为 OpenAI/Ollama 兼容 API 的 macOS 菜单栏应用**
 
@@ -46,12 +46,12 @@ macOS 菜单栏应用，在本地启动 HTTP 服务器（默认端口 11435）�
 ```mermaid
 xychart-beta
     title "Techopolis/afm-Server 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 195 --> 198
-    line [196, 197, 197]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 195 --> 199
+    line [196, 197, 198]
 ```
 
-2026-11-23 196 → 2026-12-22 197（+1）
+2026-11-24 196 → 2026-12-23 198（+2）
 
 
 ---

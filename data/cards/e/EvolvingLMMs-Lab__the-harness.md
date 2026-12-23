@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/the-harness
 
-⭐ 237 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
+⭐ 238 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
 
 **常驻自主 Agent 运行框架：本地记忆、技能与自动化**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "EvolvingLMMs-Lab/the-harness 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 189 --> 241
-    line [193, 209, 210, 216, 221, 227, 232, 233, 235, 237]
+    title "EvolvingLMMs-Lab/the-harness 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 189 --> 242
+    line [193, 209, 210, 216, 221, 227, 232, 233, 235, 237, 238]
 ```
 
-2026-12-10 193 → 2026-12-22 237（+44）
+2026-12-10 193 → 2026-12-23 238（+45）
 
 
 ---

@@ -1,6 +1,6 @@
 # movclantian/mastra-desktop
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/movclantian/mastra-desktop) · [官网](https://mastrawork-notebook.sorryios-4070.chatgpt.site) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/movclantian/mastra-desktop) · [官网](https://mastrawork-notebook.sorryios-4070.chatgpt.site) · 个人维护 · 中文 README
 
 **本地优先的多 Agent 桌面 AI 工作台，面向软件工程与知识工作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "movclantian/mastra-desktop 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 19（+1）
 
 
 ---

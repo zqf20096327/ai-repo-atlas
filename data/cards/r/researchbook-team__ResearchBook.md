@@ -1,6 +1,6 @@
 # researchbook-team/ResearchBook
 
-⭐ 8 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://www.npmjs.com/package/researchbook) · 组织维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/researchbook-team/ResearchBook) · [官网](https://www.npmjs.com/package/researchbook) · 组织维护 · 中文 README
 
 **本地优先的 NotebookLM 替代品：对文档提问并附可点击引用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "researchbook-team/ResearchBook 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 4 --> 9
-    line [5, 8]
+    title "researchbook-team/ResearchBook 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 4 --> 10
+    line [5, 8, 9]
 ```
 
-2026-12-21 5 → 2026-12-22 8（+3）
+2026-12-21 5 → 2026-12-23 9（+4）
 
 
 ---

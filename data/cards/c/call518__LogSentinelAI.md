@@ -1,6 +1,6 @@
 # call518/LogSentinelAI
 
-⭐ 70 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/call518/LogSentinelAI) · [官网](https://deepwiki.com/call518/LogSentinelAI) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/call518/LogSentinelAI) · [官网](https://deepwiki.com/call518/LogSentinelAI) · 个人维护
 
 **用 Pydantic 声明式 Schema 让 LLM 分析安全日志的 DevSecOps 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "call518/LogSentinelAI 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-19", "2026-12-23"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 70]
 ```
 
-2026-11-23 68 → 2026-12-22 70（+2）
+2026-11-24 68 → 2026-12-23 70（+2）
 
 
 ---

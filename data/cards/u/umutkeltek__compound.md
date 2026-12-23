@@ -1,6 +1,6 @@
 # umutkeltek/compound
 
-⭐ 6 · Go · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/umutkeltek/compound) · 个人维护
+⭐ 6 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/umutkeltek/compound) · 个人维护
 
 **为编码 agent 会话留下可复用结构记忆的本地工具**
 
@@ -46,12 +46,12 @@ Compound 是一个本地运行的 CLI 工具，通过 `compound init` 向 Claude
 ```mermaid
 xychart-beta
     title "umutkeltek/compound 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-23"]
     y-axis "stars" 4 --> 7
     line [6, 5, 6, 6]
 ```
 
-2026-11-23 6 → 2026-12-22 6（+0）
+2026-11-24 6 → 2026-12-23 6（+0）
 
 
 ---

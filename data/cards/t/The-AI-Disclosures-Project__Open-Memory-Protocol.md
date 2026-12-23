@@ -1,6 +1,6 @@
 # The-AI-Disclosures-Project/Open-Memory-Protocol
 
-⭐ 75 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
+⭐ 75 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
 **面向 AI Agent 开发者的跨系统记忆可移植开放协议**
 
@@ -46,12 +46,12 @@ Open Memory Protocol Initiative 制定 OMP 开放协议，用于在不同 AI 系
 ```mermaid
 xychart-beta
     title "The-AI-Disclosures-Project/Open-Memory-Protocol 星数(近 19 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23"]
     y-axis "stars" 37 --> 78
     line [40, 48, 49, 52, 53, 54, 55, 56, 57, 58, 61, 63, 64, 68, 69, 73, 74, 75, 75]
 ```
 
-2026-11-23 40 → 2026-12-22 75（+35）
+2026-11-24 40 → 2026-12-23 75（+35）
 
 
 ---

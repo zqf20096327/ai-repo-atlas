@@ -1,6 +1,6 @@
 # abundantbeing/sauce
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/abundantbeing/sauce) · [官网](https://abundantbeing.github.io/sauce/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/abundantbeing/sauce) · [官网](https://abundantbeing.github.io/sauce/) · 个人维护
 
 **为编码 agent 提供设计技能包，生成网站与应用**
 
@@ -46,12 +46,12 @@ Sauce 是一套面向编码 agent 的设计技能集：17 个技能与 15 种完
 ```mermaid
 xychart-beta
     title "abundantbeing/sauce 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 6（+3）
 
 
 ---

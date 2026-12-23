@@ -1,6 +1,6 @@
 # deadsoul44/perpetual
 
-⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
+⭐ 721 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/deadsoul44/perpetual) · [官网](https://deadsoul44.github.io/perpetual/) · 个人维护
 
 **免调参梯度提升机：单次运行即可训练，供数据科学家使用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deadsoul44/perpetual 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 719 --> 722
     line [721, 720, 721, 721]
 ```
 
-2026-12-10 721 → 2026-12-22 721（+0）
+2026-12-10 721 → 2026-12-23 721（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NooBlock/astrbot-rag-kb
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/NooBlock/astrbot-rag-kb) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/NooBlock/astrbot-rag-kb) · 个人维护 · 中文 README
 
 **中文互联网梗/黑话 RAG 语料库（4544 chunk）附 AstrBot 导入工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NooBlock/astrbot-rag-kb 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-23 15 → 2026-12-22 17（+2）
+2026-11-24 15 → 2026-12-23 18（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # belliedmonkey/belliedmonkey-translator
 
-⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/belliedmonkey/belliedmonkey-translator) · [官网](https://belliedmonkey.cc) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/belliedmonkey/belliedmonkey-translator) · [官网](https://belliedmonkey.cc) · 个人维护 · 中文 README
 
 **双语文翻译与浏览器扩展：对照阅读、双语字幕、口语互译与复习卡片**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "belliedmonkey/belliedmonkey-translator 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 15 --> 23
     line [16, 17, 18, 19, 21, 22, 22]
 ```
 
-2026-11-23 16 → 2026-12-22 22（+6）
+2026-11-24 16 → 2026-12-23 22（+6）
 
 
 ---

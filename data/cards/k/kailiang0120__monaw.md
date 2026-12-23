@@ -1,6 +1,6 @@
 # kailiang0120/monaw
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护 · 中文 README
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kailiang0120/monaw) · 个人维护 · 中文 README
 
 **面向 Windows 用户的文件/浏览器/桌面自动化 AI Agent 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kailiang0120/monaw 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-23"]
     y-axis "stars" 87 --> 92
     line [88, 89, 90, 91, 91]
 ```
 
-2026-11-23 88 → 2026-12-22 91（+3）
+2026-11-24 88 → 2026-12-23 91（+3）
 
 
 ---

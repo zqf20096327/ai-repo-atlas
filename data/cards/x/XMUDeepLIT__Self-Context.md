@@ -1,6 +1,6 @@
 # XMUDeepLIT/Self-Context
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/XMUDeepLIT/Self-Context) · [官网](https://self-context.github.io/) · 组织维护 · 中文 README
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/XMUDeepLIT/Self-Context) · [官网](https://self-context.github.io/) · 组织维护 · 中文 README
 
 **面向长程 agent 的图式上下文自管理框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "XMUDeepLIT/Self-Context 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    title "XMUDeepLIT/Self-Context 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-12-14 19 → 2026-12-22 21（+2）
+2026-12-14 19 → 2026-12-23 22（+3）
 
 
 ---

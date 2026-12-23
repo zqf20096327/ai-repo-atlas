@@ -1,6 +1,6 @@
 # Smart-AI-Memory/attune-ai
 
-⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Smart-AI-Memory/attune-ai) · [官网](https://attune-ai.dev) · 组织维护
+⭐ 12 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Smart-AI-Memory/attune-ai) · [官网](https://attune-ai.dev) · 组织维护
 
 **为 Claude Code 提供持久记忆与凭证验证工作流的插件/CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Smart-AI-Memory/attune-ai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # seunghyuns98/VideoColorGrading
 
-⭐ 109 · Python · Apache-2.0 · 推送 2025-12-29 · [GitHub](https://github.com/seunghyuns98/VideoColorGrading) · 组织维护
+⭐ 110 · Python · Apache-2.0 · 推送 2025-12-29 · [GitHub](https://github.com/seunghyuns98/VideoColorGrading) · 组织维护
 
 **基于扩散模型的参考引导视频调色框架（ICCV 2025）**
 
@@ -44,13 +44,13 @@ ICCV 2025 论文的官方实现：给定参考图像与输入视频，通过扩�
 
 ```mermaid
 xychart-beta
-    title "seunghyuns98/VideoColorGrading 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 107 --> 110
-    line [108, 109]
+    title "seunghyuns98/VideoColorGrading 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 107 --> 111
+    line [108, 109, 110]
 ```
 
-2026-11-23 108 → 2026-12-22 109（+1）
+2026-11-24 108 → 2026-12-23 110（+2）
 
 
 ---

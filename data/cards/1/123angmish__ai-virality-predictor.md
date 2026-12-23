@@ -1,6 +1,6 @@
 # 123angmish/ai-virality-predictor
 
-⭐ 24 · JavaScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/123angmish/ai-virality-predictor) · [官网](https://ai-virality-predictor.vercel.app/) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-09-12 · [GitHub](https://github.com/123angmish/ai-virality-predictor) · [官网](https://ai-virality-predictor.vercel.app/) · 个人维护
 
 **给短视频创作者做发布前病毒式传播预测的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "123angmish/ai-virality-predictor 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 14 --> 25
-    line [15, 16, 17, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 14 --> 26
+    line [15, 16, 17, 21, 22, 23, 24, 25]
 ```
 
-2026-11-23 15 → 2026-12-22 24（+9）
+2026-11-24 15 → 2026-12-23 25（+10）
 
 
 ---

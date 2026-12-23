@@ -1,6 +1,6 @@
 # apanariello4/merge-and-rebase
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/apanariello4/merge-and-rebase) · 组织维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/apanariello4/merge-and-rebase) · 组织维护
 
 **面向研究者的模型合并、task-vector 重定位与微调代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apanariello4/merge-and-rebase 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-23 41 → 2026-12-22 43（+2）
+2026-11-24 41 → 2026-12-23 44（+3）
 
 
 ---

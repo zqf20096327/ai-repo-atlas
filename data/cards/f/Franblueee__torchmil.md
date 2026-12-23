@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Franblueee/torchmil 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "Franblueee/torchmil 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 91 --> 94
-    line [92, 93]
+    line [92, 93, 93]
 ```
 
-2026-11-23 92 → 2026-12-22 93（+1）
+2026-11-24 92 → 2026-12-23 93（+1）
 
 
 ---

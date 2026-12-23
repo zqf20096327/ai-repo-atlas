@@ -1,6 +1,6 @@
 # noworneverev/graphrag-visualizer
 
-⭐ 431 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/noworneverev/graphrag-visualizer) · [官网](https://noworneverev.github.io/graphrag-visualizer/) · 个人维护
+⭐ 430 · TypeScript · MIT · 推送 2026-02-25 · [GitHub](https://github.com/noworneverev/graphrag-visualizer) · [官网](https://noworneverev.github.io/graphrag-visualizer/) · 个人维护
 
 **可视化探索 Microsoft GraphRAG 产物的网页工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "noworneverev/graphrag-visualizer 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
     y-axis "stars" 429 --> 432
-    line [430, 431, 431]
+    line [430, 431, 430]
 ```
 
-2026-11-23 430 → 2026-12-22 431（+1）
+2026-11-24 430 → 2026-12-23 430（+0）
 
 
 ---

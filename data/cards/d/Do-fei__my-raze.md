@@ -1,6 +1,6 @@
 # Do-fei/my-raze
 
-⭐ 13 · TypeScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Do-fei/my-raze) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-09-05 · [GitHub](https://github.com/Do-fei/my-raze) · 个人维护 · 中文 README
 
 **可自托管的 AI 虚拟女友应用：对话、场景自拍、语音与亲密度养成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Do-fei/my-raze 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # ciouskeila-hue/cybercode-cli
 
-⭐ 46 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ciouskeila-hue/cybercode-cli) · 个人维护 · 中文 README
+⭐ 46 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ciouskeila-hue/cybercode-cli) · 个人维护 · 中文 README
 
 **终端里的开源 AI 编码 Agent CLI，基于 Claw Code 发行**
 
@@ -46,12 +46,12 @@ Claw Code 项目（v0.1.210，MIT）的重命名发行版，以 Rust workspace �
 ```mermaid
 xychart-beta
     title "ciouskeila-hue/cybercode-cli 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-13", "2026-12-23"]
     y-axis "stars" 44 --> 47
     line [46, 45, 46, 46]
 ```
 
-2026-11-23 46 → 2026-12-22 46（+0）
+2026-11-24 46 → 2026-12-23 46（+0）
 
 
 ---

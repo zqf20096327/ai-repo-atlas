@@ -1,6 +1,6 @@
 # amitshekhariitbhu/build-your-own-x-machine-learning
 
-⭐ 836 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning) · [官网](https://outcomeschool.com) · 个人维护
+⭐ 838 · Python · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning) · [官网](https://outcomeschool.com) · 个人维护
 
 **机器学习从零实现教程清单：覆盖算法到 LLM 的项目列表**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "amitshekhariitbhu/build-your-own-x-machine-learning 星数(近 16 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 805 --> 838
-    line [807, 808, 811, 812, 814, 815, 820, 821, 824, 828, 829, 831, 833, 834, 835, 836]
+    title "amitshekhariitbhu/build-your-own-x-machine-learning 星数(近 17 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 804 --> 841
+    line [807, 808, 811, 812, 814, 815, 820, 821, 824, 828, 829, 831, 833, 834, 835, 836, 838]
 ```
 
-2026-11-23 807 → 2026-12-22 836（+29）
+2026-11-24 807 → 2026-12-23 838（+31）
 
 
 ---

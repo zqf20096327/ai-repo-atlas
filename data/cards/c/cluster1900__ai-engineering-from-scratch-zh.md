@@ -47,12 +47,12 @@ Fork 自 rohitg00/ai-engineering-from-scratch 的中文课程仓库，覆盖 20 
 ```mermaid
 xychart-beta
     title "cluster1900/ai-engineering-from-scratch-zh 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-21", "2026-12-23"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-23 14 → 2026-12-22 16（+2）
+2026-11-24 14 → 2026-12-23 16（+2）
 
 
 ---

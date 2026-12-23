@@ -1,6 +1,6 @@
 # google-deepmind/neural_testbed
 
-⭐ 192 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google-deepmind/neural_testbed) · 组织维护
+⭐ 192 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/neural_testbed) · 组织维护
 
 **评估贝叶斯深度学习 agent 联合预测质量的测试库**
 
@@ -45,12 +45,12 @@ DeepMind 发布的 Python 库，用于系统性评估生成后验预测分布的
 ```mermaid
 xychart-beta
     title "google-deepmind/neural_testbed 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 191 --> 193
     line [192, 192]
 ```
 
-2026-11-23 192 → 2026-12-22 192（+0）
+2026-11-24 192 → 2026-12-23 192（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Unsupervisedcom/deepwork
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/Unsupervisedcom/deepwork) · 组织维护
+⭐ 53 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Unsupervisedcom/deepwork) · 组织维护
 
 **给 Claude 用户的多步任务自动化插件：工作流+审查+文件契约**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Unsupervisedcom/deepwork 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-23 52 → 2026-12-22 53（+1）
+2026-11-24 52 → 2026-12-23 53（+1）
 
 
 ---

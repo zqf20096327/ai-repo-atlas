@@ -1,6 +1,6 @@
 # eole-nlp/eole
 
-⭐ 202 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/eole-nlp/eole) · [官网](https://eole-nlp.github.io/eole) · 组织维护
+⭐ 202 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/eole-nlp/eole) · [官网](https://eole-nlp.github.io/eole) · 组织维护
 
 **基于 PyTorch 的开源语言建模训练与推理工具包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "eole-nlp/eole 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    title "eole-nlp/eole 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 200 --> 203
-    line [202, 201, 202]
+    line [202, 201, 202, 202]
 ```
 
-2026-11-23 202 → 2026-12-22 202（+0）
+2026-11-24 202 → 2026-12-23 202（+0）
 
 
 ---

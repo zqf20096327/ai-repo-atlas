@@ -1,6 +1,6 @@
 # grainulation/grainulator
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
+⭐ 89 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/grainulation/grainulator) · [官网](https://grainulator.dev) · 组织维护
 
 **为 AI 代理的模型辅助工作提供证据记录与核验的 CLI/插件**
 
@@ -46,12 +46,12 @@ Grainulator 为模型辅助的研究与工程任务提供流程化工具：以�
 ```mermaid
 xychart-beta
     title "grainulation/grainulator 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-21", "2026-12-23"]
     y-axis "stars" 85 --> 90
     line [86, 87, 88, 89, 89]
 ```
 
-2026-11-23 86 → 2026-12-22 89（+3）
+2026-11-24 86 → 2026-12-23 89（+3）
 
 
 ---

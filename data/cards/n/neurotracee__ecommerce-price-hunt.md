@@ -1,6 +1,6 @@
 # neurotracee/ecommerce-price-hunt
 
-⭐ 8 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/neurotracee/ecommerce-price-hunt) · [官网](https://github.com/ccch1mneyyy/dsh-go/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/neurotracee/ecommerce-price-hunt) · [官网](https://github.com/ccch1mneyyy/dsh-go/) · 个人维护 · 中文 README
 
 **给 AI Agent 用的电商全网比价 Skill 包（含国药准字药品专项）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neurotracee/ecommerce-price-hunt 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-15", "2026-12-23"]
     y-axis "stars" 2 --> 9
     line [3, 4, 5, 7, 8, 8]
 ```
 
-2026-11-23 3 → 2026-12-22 8（+5）
+2026-11-24 3 → 2026-12-23 8（+5）
 
 
 ---

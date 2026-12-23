@@ -1,6 +1,6 @@
 # weishuyue/SkydiveKit
 
-⭐ 79 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
+⭐ 85 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/weishuyue/SkydiveKit) · [官网](https://weishuyue.github.io/SkydiveKit/) · 个人维护 · 中文 README
 
 **Mac 语音控制的桌面助手，接 DeepSeek 执行屏幕操作**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weishuyue/SkydiveKit 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 20 --> 84
-    line [25, 43, 56, 64, 71, 79]
+    title "weishuyue/SkydiveKit 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 19 --> 91
+    line [25, 43, 56, 64, 71, 79, 85]
 ```
 
-2026-12-17 25 → 2026-12-22 79（+54）
+2026-12-17 25 → 2026-12-23 85（+60）
 
 
 ---

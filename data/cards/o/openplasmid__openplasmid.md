@@ -46,13 +46,13 @@ OpenPlasmid 提供离线桌面工作区与配套 Python 引擎，覆盖九个功
 
 ```mermaid
 xychart-beta
-    title "openplasmid/openplasmid 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    title "openplasmid/openplasmid 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-20 3 → 2026-12-22 5（+2）
+2026-12-20 3 → 2026-12-23 5（+2）
 
 
 ---

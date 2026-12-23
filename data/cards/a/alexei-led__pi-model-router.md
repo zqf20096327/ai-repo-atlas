@@ -1,6 +1,6 @@
 # alexei-led/pi-model-router
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alexei-led/pi-model-router) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexei-led/pi-model-router) · 个人维护
 
 **Pi 编码 agent 的四档模型路由扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexei-led/pi-model-router 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

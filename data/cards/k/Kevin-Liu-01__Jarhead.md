@@ -1,6 +1,6 @@
 # Kevin-Liu-01/Jarhead
 
-⭐ 93 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
+⭐ 94 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Kevin-Liu-01/Jarhead) · [官网](https://jarhead.kevinliu.studio) · 个人维护
 
 **语音指挥 AI 代理替你操作 Mac 的 macOS 助手**
 
@@ -46,12 +46,12 @@ macOS 14+ 上的语音助手：说出唤醒词"jarhead"并通过 Touch ID 验证
 ```mermaid
 xychart-beta
     title "Kevin-Liu-01/Jarhead 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 24 --> 99
-    line [30, 31, 34, 38, 75, 83, 89, 93, 93]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 24 --> 100
+    line [30, 31, 34, 38, 75, 83, 89, 93, 94]
 ```
 
-2026-11-23 30 → 2026-12-22 93（+63）
+2026-11-24 30 → 2026-12-23 94（+64）
 
 
 ---

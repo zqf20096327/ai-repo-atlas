@@ -1,6 +1,6 @@
 # Onyxoacolander/ai-image-upscaler
 
-⭐ 171 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
+⭐ 128 · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Onyxoacolander/ai-image-upscaler) · 个人维护
 
 **Windows 本地 AI 图片放大器：离线将照片放大 2x/4x**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Onyxoacolander/ai-image-upscaler 星数(近 8 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 170 --> 179
-    line [178, 176, 175, 176, 171, 172, 171, 171]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 123 --> 183
+    line [178, 176, 175, 176, 171, 172, 171, 128]
 ```
 
-2026-12-06 178 → 2026-12-22 171（-7）
+2026-12-06 178 → 2026-12-23 128（-50）
 
 
 ---

@@ -1,6 +1,6 @@
 # Algorythm-Canada/OpenJevSwift
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Algorythm-Canada/OpenJevSwift) · [官网](https://algorythm-canada.github.io/OpenJevSwift/) · 组织维护 · 中文 README
+⭐ 11 · Swift · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/Algorythm-Canada/OpenJevSwift) · [官网](https://algorythm-canada.github.io/OpenJevSwift/) · 组织维护 · 中文 README
 
 **macOS/iOS 本地运行的 Jev 兼容型判定服务器（Swift 原生）**
 
@@ -46,12 +46,12 @@ OpenJev 的原生 Swift 实现：对文本发起类型化问题（yes/no、选�
 ```mermaid
 xychart-beta
     title "Algorythm-Canada/OpenJevSwift 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

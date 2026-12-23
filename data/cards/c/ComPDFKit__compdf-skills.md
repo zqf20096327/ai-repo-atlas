@@ -45,13 +45,13 @@ ComPDFKit 公司发布的 AI 代理技能（Skills）集合：以 SKILL.md 目�
 
 ```mermaid
 xychart-beta
-    title "ComPDFKit/compdf-skills 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    title "ComPDFKit/compdf-skills 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-22", "2026-12-23"]
     y-axis "stars" 110 --> 114
-    line [111, 112, 113]
+    line [111, 112, 113, 113]
 ```
 
-2026-11-23 111 → 2026-12-22 113（+2）
+2026-11-24 111 → 2026-12-23 113（+2）
 
 
 ---

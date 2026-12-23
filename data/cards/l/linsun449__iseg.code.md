@@ -46,12 +46,12 @@ T-PAMI2026 论文 iSeg 的官方实现：利用 Stable Diffusion 2.1-base 的自
 ```mermaid
 xychart-beta
     title "linsun449/iseg.code 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-23 42 → 2026-12-22 42（+0）
+2026-11-24 42 → 2026-12-23 42（+0）
 
 
 ---

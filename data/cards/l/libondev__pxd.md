@@ -1,6 +1,6 @@
 # libondev/pxd
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/libondev/pxd) · [官网](https://pxd.libondev.cn/) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/libondev/pxd) · [官网](https://pxd.libondev.cn/) · 个人维护 · 中文 README
 
 **Vue 3 组件库，附带 AI agent 驱动 UI 的桥接层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "libondev/pxd 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 20（+0）
 
 
 ---

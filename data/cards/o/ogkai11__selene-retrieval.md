@@ -1,6 +1,6 @@
 # ogkai11/selene-retrieval
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ogkai11/selene-retrieval) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让本地 AI 应用隐私搜索本机文件的 Windows 桌面应用与 MCP 服务器**
 
@@ -11,7 +11,7 @@ Windows 桌面应用与 MCP 服务器，索引本机文件夹并供 Claude Deskt
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

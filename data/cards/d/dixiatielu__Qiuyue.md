@@ -1,6 +1,6 @@
 # dixiatielu/Qiuyue
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dixiatielu/Qiuyue) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dixiatielu/Qiuyue) · [官网](https://qiuyue-os.vercel.app) · 个人维护 · 中文 README
 
 **托管单一数字生命的操作系统：跨平台注意力与长期记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dixiatielu/Qiuyue 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-17 10 → 2026-12-22 10（+0）
+2026-12-17 10 → 2026-12-23 10（+0）
 
 
 ---

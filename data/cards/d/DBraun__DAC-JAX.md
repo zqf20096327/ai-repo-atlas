@@ -1,6 +1,6 @@
 # DBraun/DAC-JAX
 
-⭐ 38 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/DBraun/DAC-JAX) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/DBraun/DAC-JAX) · 个人维护
 
 **DAC 与 EnCodec 神经音频编解码器的 JAX 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DBraun/DAC-JAX 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 36 --> 39
+    line [38, 37]
 ```
 
-2026-11-23 38 → 2026-12-22 38（+0）
+2026-11-24 38 → 2026-12-23 37（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/eval-guide
 
-⭐ 147 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
+⭐ 149 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
 
 **给 Copilot Studio 代理做评估规划与测试生成的 Claude Code 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/eval-guide 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 142 --> 148
-    line [143, 144, 145, 146, 147, 147]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 142 --> 150
+    line [143, 144, 145, 146, 147, 149]
 ```
 
-2026-11-23 143 → 2026-12-22 147（+4）
+2026-11-24 143 → 2026-12-23 149（+6）
 
 
 ---

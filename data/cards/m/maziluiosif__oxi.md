@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 38 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **让开发者在同一对话中切换多个编程 Agent 并保留上下文的桌面应用**
 
@@ -47,12 +47,12 @@ oxi 是一个 Rust 编写的桌面工作区，将 Claude Code、Codex、Cursor�
 ```mermaid
 xychart-beta
     title "maziluiosif/oxi 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-23"]
     y-axis "stars" 33 --> 39
-    line [34, 36, 37, 38, 38]
+    line [34, 36, 37, 38, 37]
 ```
 
-2026-11-23 34 → 2026-12-22 38（+4）
+2026-11-24 34 → 2026-12-23 37（+3）
 
 
 ---

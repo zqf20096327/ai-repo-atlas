@@ -1,6 +1,6 @@
 # noisesfromspace/yap
 
-⭐ 30 · Lua · MIT · 推送 2026-12-20 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
+⭐ 32 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
 
 **以 Neovim 缓冲区为对话载体的 LLM agent 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "noisesfromspace/yap 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 22 --> 31
-    line [23, 30, 30]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 22 --> 33
+    line [23, 30, 32]
 ```
 
-2026-12-20 23 → 2026-12-22 30（+7）
+2026-12-20 23 → 2026-12-23 32（+9）
 
 
 ---

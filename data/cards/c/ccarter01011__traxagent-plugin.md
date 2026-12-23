@@ -1,6 +1,6 @@
 # ccarter01011/traxagent-plugin
 
-⭐ 244 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
+⭐ 244 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ccarter01011/traxagent-plugin) · [官网](https://ccarter01011.github.io/traxagent-plugin/) · 个人维护
 
 **面向 AI 团队的支出审计与 agent 安全扫描工具（Claude Code 插件）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ccarter01011/traxagent-plugin 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 243 --> 247
     line [246, 245, 244, 244]
 ```
 
-2026-12-19 246 → 2026-12-22 244（-2）
+2026-12-19 246 → 2026-12-23 244（-2）
 
 
 ---

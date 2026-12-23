@@ -1,6 +1,6 @@
 # DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture
 
-⭐ 91 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture) · 个人维护 · 中文 README
+⭐ 91 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture) · 个人维护 · 中文 README
 
 **无标注数据下检测图像缺陷的 VAE-CycleGAN 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "DEVILENMO/Unsupervised-Defect-Detection-Project-Based-on-VAE-GAN-Architecture 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 89 --> 92
-    line [90, 91]
+    line [90, 91, 91]
 ```
 
-2026-11-23 90 → 2026-12-22 91（+1）
+2026-11-24 90 → 2026-12-23 91（+1）
 
 
 ---

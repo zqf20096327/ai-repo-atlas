@@ -1,6 +1,6 @@
 # sesori-ai/sesori_apps_monorepo
 
-⭐ 148 · Dart · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
+⭐ 148 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sesori-ai/sesori_apps_monorepo) · [官网](https://sesori.com) · 组织维护
 
 **在手机上远程查看与控制本地 AI 编码代理的工具**
 
@@ -46,12 +46,12 @@ Sesori 由手机应用（iOS/Android）与桌面端 Bridge CLI 组成：Bridge �
 ```mermaid
 xychart-beta
     title "sesori-ai/sesori_apps_monorepo 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-23"]
     y-axis "stars" 142 --> 149
     line [143, 144, 145, 146, 147, 148, 148]
 ```
 
-2026-11-23 143 → 2026-12-22 148（+5）
+2026-11-24 143 → 2026-12-23 148（+5）
 
 
 ---

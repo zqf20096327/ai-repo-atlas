@@ -1,6 +1,6 @@
 # gobuildwp/wordpress-mcp-ai-gobuildwp
 
-⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
+⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
 
 **把 WordPress 站点变成 MCP 服务器，供 AI 客户端构建和编辑站点**
 
@@ -46,12 +46,12 @@ GoBuildWP（前身为 WPPilot）是一个自托管的 WordPress 插件，将站�
 ```mermaid
 xychart-beta
     title "gobuildwp/wordpress-mcp-ai-gobuildwp 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-16", "2026-12-23"]
     y-axis "stars" 65 --> 69
     line [66, 67, 68, 68]
 ```
 
-2026-11-23 66 → 2026-12-22 68（+2）
+2026-11-24 66 → 2026-12-23 68（+2）
 
 
 ---

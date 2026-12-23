@@ -1,6 +1,6 @@
 # microsoft/Accera
 
-⭐ 119 · C++ · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/Accera) · [官网](https://microsoft.github.io/Accera) · 组织维护
+⭐ 120 · C++ · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/Accera) · [官网](https://microsoft.github.io/Accera) · 组织维护
 
 **面向计算密集循环的跨平台优化编译器（Python 库）**
 
@@ -45,12 +45,12 @@ Accera 是微软研究院开源的编译器，以 Python 库形式提供，让�
 ```mermaid
 xychart-beta
     title "microsoft/Accera 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 118 --> 120
-    line [119, 119]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 118 --> 121
+    line [119, 120]
 ```
 
-2026-11-23 119 → 2026-12-22 119（+0）
+2026-11-24 119 → 2026-12-23 120（+1）
 
 
 ---

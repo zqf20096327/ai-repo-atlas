@@ -1,6 +1,6 @@
 # dante-compass/dante-engine
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dante-compass/dante-engine) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dante-compass/dante-engine) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
 **给企业开发者提供微服务与 AI Agent 基座的核心组件库**
 
@@ -46,12 +46,12 @@ Dante Engine 是 Dante Cloud 微服务项目的核心组件库工程，从主工
 ```mermaid
 xychart-beta
     title "dante-compass/dante-engine 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 22（+0）
 
 
 ---

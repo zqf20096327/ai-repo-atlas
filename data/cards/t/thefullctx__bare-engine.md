@@ -1,6 +1,6 @@
 # thefullctx/bare-engine
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/thefullctx/bare-engine) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/thefullctx/bare-engine) · 组织维护
 
 **面向 NVIDIA DGX Spark/GB10 的单二进制本地 LLM 推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "thefullctx/bare-engine 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "thefullctx/bare-engine 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 20]
 ```
 
-2026-12-16 16 → 2026-12-22 17（+1）
+2026-12-16 16 → 2026-12-23 20（+4）
 
 
 ---

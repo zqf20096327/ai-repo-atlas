@@ -47,12 +47,12 @@ vim-ai 的 fork，用 TypeScript 重写并接入 coc.nvim 扩展系统，为 Vim
 ```mermaid
 xychart-beta
     title "Kuro96/coc-ai 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

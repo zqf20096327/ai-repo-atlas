@@ -1,6 +1,6 @@
 # context-dot-dev/context-dev-cli
 
-⭐ 13 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/context-dot-dev/context-dev-cli) · [官网](https://context.dev) · 组织维护
 
 **为开发者提供终端内网页抓取/搜索并输出 LLM 就绪数据的 CLI**
 
@@ -45,12 +45,12 @@ Context Dev REST API 的官方命令行客户端，由 Stainless 生成。终端
 ```mermaid
 xychart-beta
     title "context-dot-dev/context-dev-cli 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-23 10 → 2026-12-22 13（+3）
+2026-11-24 10 → 2026-12-23 13（+3）
 
 
 ---

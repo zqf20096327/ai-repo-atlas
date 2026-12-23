@@ -1,6 +1,6 @@
 # yanhuoya/BALONG-AI-e-commerce-customer-service
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yanhuoya/BALONG-AI-e-commerce-customer-service) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/yanhuoya/BALONG-AI-e-commerce-customer-service) · 个人维护 · 中文 README
 
 **给电商中小商家的多店铺 AI 客服桌面工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanhuoya/BALONG-AI-e-commerce-customer-service 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 7 --> 20
-    line [8, 9, 10, 12, 13, 14, 15, 17, 18, 19]
+    title "yanhuoya/BALONG-AI-e-commerce-customer-service 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 7 --> 22
+    line [8, 9, 10, 12, 13, 14, 15, 17, 18, 19, 21]
 ```
 
-2026-12-10 8 → 2026-12-22 19（+11）
+2026-12-10 8 → 2026-12-23 21（+13）
 
 
 ---

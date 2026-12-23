@@ -1,6 +1,6 @@
 # langchain-ai/retrieval-agent-template-js
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/retrieval-agent-template-js) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/retrieval-agent-template-js) · 组织维护
 
 **LangGraph.js 检索问答 agent 起步模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/retrieval-agent-template-js 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-23 36 → 2026-12-22 37（+1）
+2026-11-24 36 → 2026-12-23 37（+1）
 
 
 ---

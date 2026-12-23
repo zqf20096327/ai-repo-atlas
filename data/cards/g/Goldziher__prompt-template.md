@@ -1,6 +1,6 @@
 # Goldziher/prompt-template
 
-⭐ 29 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Goldziher/prompt-template) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Goldziher/prompt-template) · 个人维护
 
 **零依赖 Python 库：管理 LLM 提示词模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Goldziher/prompt-template 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

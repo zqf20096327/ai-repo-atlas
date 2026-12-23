@@ -1,6 +1,6 @@
 # diegopetrucci/the-last-harness
 
-⭐ 40 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
 
 **基于 Pi 的 coding agent 编排 CLI：与 architect 讨论后自动完成实现**
 
@@ -45,12 +45,12 @@ TLH 是构建在 Pi 之上的开发工作流 harness，围绕 architect 主 agen
 ```mermaid
 xychart-beta
     title "diegopetrucci/the-last-harness 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-21", "2026-12-23"]
     y-axis "stars" 38 --> 41
     line [40, 39, 40, 40]
 ```
 
-2026-11-23 40 → 2026-12-22 40（+0）
+2026-11-24 40 → 2026-12-23 40（+0）
 
 
 ---

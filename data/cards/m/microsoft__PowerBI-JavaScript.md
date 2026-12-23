@@ -1,6 +1,6 @@
 # microsoft/PowerBI-JavaScript
 
-⭐ 1,140 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/microsoft/PowerBI-JavaScript) · 组织维护
+⭐ 1,141 · TypeScript · NOASSERTION · 推送 2026-10-07 · [GitHub](https://github.com/microsoft/PowerBI-JavaScript) · 组织维护
 
 **将 Power BI 报表嵌入 Web 应用的 JavaScript/TypeScript 客户端库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/PowerBI-JavaScript 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 1139 --> 1144
-    line [1141, 1142, 1143, 1142, 1141, 1140, 1140]
+    line [1141, 1142, 1143, 1142, 1141, 1140, 1141]
 ```
 
-2026-11-23 1,141 → 2026-12-22 1,140（-1）
+2026-11-24 1,141 → 2026-12-23 1,141（+0）
 
 
 ---

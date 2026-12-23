@@ -1,6 +1,6 @@
 # tsaijamey/frago
 
-⭐ 117 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护 · 中文 README
+⭐ 117 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tsaijamey/frago) · [官网](https://github.com/tsaijamey/frago) · 个人维护 · 中文 README
 
 **本地 Agent OS：驻留数字员工驱动机器与浏览器执行任务**
 
@@ -46,12 +46,12 @@ frago 在本机为 AI agent 提供运行环境：内置 CoreAgent 作为默认�
 ```mermaid
 xychart-beta
     title "tsaijamey/frago 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-23"]
     y-axis "stars" 113 --> 118
     line [114, 115, 116, 117, 117]
 ```
 
-2026-11-23 114 → 2026-12-22 117（+3）
+2026-11-24 114 → 2026-12-23 117（+3）
 
 
 ---

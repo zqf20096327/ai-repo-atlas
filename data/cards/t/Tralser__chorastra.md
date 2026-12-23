@@ -1,6 +1,6 @@
 # Tralser/chorastra
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Tralser/chorastra) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Tralser/chorastra) · 个人维护
 
 **统一调度已有 Claude/Codex/Gemini 订阅与本地模型的桌面应用和 CLI**
 
@@ -47,12 +47,12 @@ Chorastra 是桌面应用加 CLI，协调用户已有的付费 AI 订阅与本�
 ```mermaid
 xychart-beta
     title "Tralser/chorastra 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-21 7 → 2026-12-22 7（+0）
+2026-12-21 7 → 2026-12-23 7（+0）
 
 
 ---

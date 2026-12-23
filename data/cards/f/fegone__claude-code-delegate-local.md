@@ -1,6 +1,6 @@
 # fegone/claude-code-delegate-local
 
-⭐ 22 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fegone/claude-code-delegate-local) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fegone/claude-code-delegate-local) · 个人维护
 
 **MCP server：把 Claude Code 子任务委派给本地模型或云端 API 执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fegone/claude-code-delegate-local 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 22, 22]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 22, 23]
 ```
 
-2026-11-23 19 → 2026-12-22 22（+3）
+2026-11-24 19 → 2026-12-23 23（+4）
 
 
 ---

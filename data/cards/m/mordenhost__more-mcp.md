@@ -1,6 +1,6 @@
 # mordenhost/more-mcp
 
-⭐ 10 · PHP · NOASSERTION · 推送 2026-10-14 · [GitHub](https://github.com/mordenhost/more-mcp) · 组织维护
+⭐ 10 · PHP · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/mordenhost/more-mcp) · 组织维护
 
 **把 WordPress 变成 MCP 服务器，供 AI 助手安全操作站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mordenhost/more-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

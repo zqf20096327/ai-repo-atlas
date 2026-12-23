@@ -1,6 +1,6 @@
 # unbreaking-lab/blunderbuss
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
+⭐ 15 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/unbreaking-lab/blunderbuss) · [官网](https://unbreakinglab.org/project/blunderbuss) · 个人维护
 
 **面向开发者的安全约束型 LLM 编码任务执行器**
 
@@ -46,12 +46,12 @@ Rust 编写的 LLM 编码 harness：用户在 blunderbuss.local.md 中以 markdo
 ```mermaid
 xychart-beta
     title "unbreaking-lab/blunderbuss 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 4 --> 16
     line [5, 6, 9, 12, 11, 15, 15]
 ```
 
-2026-11-28 5 → 2026-12-22 15（+10）
+2026-11-28 5 → 2026-12-23 15（+10）
 
 
 ---

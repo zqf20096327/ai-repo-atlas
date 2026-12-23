@@ -1,6 +1,6 @@
 # anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide
 
-⭐ 68 · 推送 2026-12-12 · [GitHub](https://github.com/anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 73 · 推送 2026-12-12 · [GitHub](https://github.com/anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向东南亚出海团队的 CoreGold 虚拟卡开卡用卡操作指南**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 0 --> 74
-    line [3, 25, 28, 53, 60, 68]
+    title "anqimouty907-byte/coregold-usdt-vcc-china-indonesia-ai-cooperation-center-sea-ecommerce-guide 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 80
+    line [3, 25, 28, 53, 60, 68, 73]
 ```
 
-2026-12-14 3 → 2026-12-22 68（+65）
+2026-12-14 3 → 2026-12-23 73（+70）
 
 
 ---

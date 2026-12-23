@@ -1,6 +1,6 @@
 # itgoyo/awesome-ai-nav
 
-⭐ 42 · 推送 2026-07-08 · [GitHub](https://github.com/itgoyo/awesome-ai-nav) · [官网](https://ai.0xnav.com) · 个人维护 · 中文 README
+⭐ 43 · 推送 2026-07-08 · [GitHub](https://github.com/itgoyo/awesome-ai-nav) · [官网](https://ai.0xnav.com) · 个人维护 · 中文 README
 
 **AI 工具导航清单：分门别类收录数百个国内外 AI 工具站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itgoyo/awesome-ai-nav 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-11-23 39 → 2026-12-22 42（+3）
+2026-11-24 39 → 2026-12-23 43（+4）
 
 
 ---

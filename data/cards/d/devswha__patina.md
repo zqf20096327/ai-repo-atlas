@@ -1,6 +1,6 @@
 # devswha/patina
 
-⭐ 399 · JavaScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/devswha/patina) · [官网](https://patina.vibetip.help/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 KO/EN/ZH/JA 的模式化文本改写工具，去除 AI 腔调**
 
@@ -11,7 +11,7 @@ patina 是一个基于 189 个命名模式的确定性文本改写器，覆盖�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

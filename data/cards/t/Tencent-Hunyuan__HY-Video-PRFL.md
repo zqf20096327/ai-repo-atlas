@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY-Video-PRFL
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-01-13 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Video-PRFL) · 组织维护 · 中文 README
+⭐ 98 · Python · NOASSERTION · 推送 2026-01-13 · [GitHub](https://github.com/Tencent-Hunyuan/HY-Video-PRFL) · 组织维护 · 中文 README
 
 **视频生成模型隐空间过程奖励反馈学习（PRFL）训练与推理代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HY-Video-PRFL 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 94 --> 98
-    line [96, 95, 96, 97, 97]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-12", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 94 --> 99
+    line [96, 95, 96, 97, 98]
 ```
 
-2026-11-23 96 → 2026-12-22 97（+1）
+2026-11-24 96 → 2026-12-23 98（+2）
 
 
 ---

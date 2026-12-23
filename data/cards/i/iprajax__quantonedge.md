@@ -1,6 +1,6 @@
 # iprajax/quantonedge
 
-⭐ 11 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iprajax/quantonedge) · [官网](https://iprajax.github.io/quantonedge/) · 个人维护
+⭐ 13 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iprajax/quantonedge) · [官网](https://iprajax.github.io/quantonedge/) · 个人维护
 
 **本地运行 AI 的印度股市私人顾问：浏览器/安卓端问询行情**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "iprajax/quantonedge 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 3 --> 12
-    line [4, 11]
+    title "iprajax/quantonedge 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3 --> 14
+    line [4, 11, 13]
 ```
 
-2026-12-21 4 → 2026-12-22 11（+7）
+2026-12-21 4 → 2026-12-23 13（+9）
 
 
 ---

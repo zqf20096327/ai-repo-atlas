@@ -1,6 +1,6 @@
 # MarcoPorcellato/logseq-matryca-parser
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 个人维护
 
 **为 RAG 场景解析 Logseq 笔记的确定性 Python 解析器**
 
@@ -47,12 +47,12 @@ Python 库与 CLI，将 Logseq Markdown 图谱解析为保留父子层级的类�
 ```mermaid
 xychart-beta
     title "MarcoPorcellato/logseq-matryca-parser 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-23 30 → 2026-12-22 30（+0）
+2026-11-24 30 → 2026-12-23 30（+0）
 
 
 ---

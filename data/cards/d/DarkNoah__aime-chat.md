@@ -1,6 +1,6 @@
 # DarkNoah/aime-chat
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/DarkNoah/aime-chat) · [官网](https://darknoah.github.io/aime-chat/) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DarkNoah/aime-chat) · [官网](https://darknoah.github.io/aime-chat/) · 个人维护 · 中文 README
 
 **跨平台 AI 桌面协作应用：多模型对话、RAG 知识库与 MCP 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DarkNoah/aime-chat 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-23 48 → 2026-12-22 49（+1）
+2026-11-24 48 → 2026-12-23 49（+1）
 
 
 ---

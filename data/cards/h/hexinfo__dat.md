@@ -1,6 +1,6 @@
 # hexinfo/dat
 
-⭐ 257 · Java · Apache-2.0 · 推送 2025-12-26 · [GitHub](https://github.com/hexinfo/dat) · [官网](https://deepwiki.com/hexinfo/dat) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向企业智能问数的语义建模框架：自然语言查数据库**
 
@@ -11,7 +11,7 @@ Java 编写的智能问数（ChatBI/NL2SQL）框架，而非平台：通过 YAML
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

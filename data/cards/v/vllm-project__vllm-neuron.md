@@ -1,6 +1,6 @@
 # vllm-project/vllm-neuron
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/vllm-neuron) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/vllm-project/vllm-neuron) · 组织维护
 
 **vLLM 的 AWS Neuron 硬件插件：在 Trainium/Inferentia 上提供 LLM 推理服务**
 
@@ -45,12 +45,12 @@ vLLM 的 Neuron 后端插件，为 AWS Trainium/Inferentia 实例上的大模型
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-neuron 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 68 --> 77
-    line [69, 70, 71, 72, 73, 75, 76, 76]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 68 --> 78
+    line [69, 70, 71, 72, 73, 75, 76, 77]
 ```
 
-2026-11-23 69 → 2026-12-22 76（+7）
+2026-11-24 69 → 2026-12-23 77（+8）
 
 
 ---

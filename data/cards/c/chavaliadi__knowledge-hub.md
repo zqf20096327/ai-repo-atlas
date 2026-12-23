@@ -1,6 +1,6 @@
 # chavaliadi/knowledge-hub
 
-⭐ 14 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/chavaliadi/knowledge-hub) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/chavaliadi/knowledge-hub) · 个人维护
 
 **面向开发者的 AI 个人知识库：笔记书签文件的 RAG 问答与混合检索**
 
@@ -46,12 +46,12 @@ KnowledgeHub 是一个开发者个人知识库与书签管理应用，支持将�
 ```mermaid
 xychart-beta
     title "chavaliadi/knowledge-hub 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-16", "2026-12-23"]
+    y-axis "stars" 13 --> 22
+    line [14, 21]
 ```
 
-2026-12-16 14 → 2026-12-22 14（+0）
+2026-12-16 14 → 2026-12-23 21（+7）
 
 
 ---

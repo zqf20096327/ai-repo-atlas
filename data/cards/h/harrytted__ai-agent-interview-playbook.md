@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "harrytted/ai-agent-interview-playbook 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
+    title "harrytted/ai-agent-interview-playbook 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-22", "2026-12-23"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-11-23 34 → 2026-12-22 36（+2）
+2026-11-24 34 → 2026-12-23 36（+2）
 
 
 ---

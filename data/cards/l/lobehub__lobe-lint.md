@@ -46,12 +46,12 @@ LobeHub 开源的共享配置集合：ESLint、Prettier、Stylelint、Commitlint
 ```mermaid
 xychart-beta
     title "lobehub/lobe-lint 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-23 45 → 2026-12-22 45（+0）
+2026-11-24 45 → 2026-12-23 45（+0）
 
 
 ---

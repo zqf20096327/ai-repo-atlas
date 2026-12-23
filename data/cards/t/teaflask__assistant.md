@@ -1,6 +1,6 @@
 # teaflask/assistant
 
-⭐ 12 · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/teaflask/assistant) · [官网](https://docs.teaflask.com/assistant-ui) · 组织维护
+⭐ 12 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/teaflask/assistant) · [官网](https://docs.teaflask.com/assistant-ui) · 组织维护
 
 **可嵌入 SaaS 产品的 AI 助手前端组件，由平台托管**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "teaflask/assistant 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-20", "2026-12-23"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-04 10 → 2026-12-22 12（+2）
+2026-12-04 10 → 2026-12-23 12（+2）
 
 
 ---

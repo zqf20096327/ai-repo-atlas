@@ -47,12 +47,12 @@ Apache-2.0 的本地控制平面，围绕零输出 token 的 ActionGate 核心�
 ```mermaid
 xychart-beta
     title "radeksixi/laya-as-judge 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-25", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-25 19 → 2026-12-22 19（+0）
+2026-11-25 19 → 2026-12-23 19（+0）
 
 
 ---

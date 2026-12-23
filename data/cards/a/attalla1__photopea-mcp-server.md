@@ -1,6 +1,6 @@
 # attalla1/photopea-mcp-server
 
-⭐ 60 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/attalla1/photopea-mcp-server) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/attalla1/photopea-mcp-server) · 个人维护
 
 **让 AI agent 通过 MCP 驱动 Photopea 进行图像编辑的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "attalla1/photopea-mcp-server 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 55 --> 61
-    line [56, 57, 58, 57, 58, 59, 60, 60]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 55 --> 62
+    line [56, 57, 58, 57, 58, 59, 60, 61]
 ```
 
-2026-11-23 56 → 2026-12-22 60（+4）
+2026-11-24 56 → 2026-12-23 61（+5）
 
 
 ---

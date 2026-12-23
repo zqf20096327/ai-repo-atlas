@@ -1,6 +1,6 @@
 # DikshitRJ/arkivector
 
-⭐ 6 · C · MIT · 推送 2026-11-13 · [GitHub](https://github.com/DikshitRJ/arkivector) · [官网](https://arkivector.dikshitrj.in) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Arkiv 区块链上做向量检索的 pgvector 式引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

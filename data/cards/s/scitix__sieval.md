@@ -1,6 +1,6 @@
 # scitix/sieval
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scitix/sieval) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/scitix/sieval) · 组织维护
 
 **LLM 交付质量验证系统：评测训练到推理全流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scitix/sieval 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

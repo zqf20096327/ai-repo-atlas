@@ -1,6 +1,6 @@
 # datawhalechina/agentic-robotics
 
-⭐ 47 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
+⭐ 48 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
 
 **面向工程师与学生的具身智能体中文开源教程**
 
@@ -45,13 +45,13 @@ Datawhale 出品的《机器人智能体》教程，讲解大模型如何通过�
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/agentic-robotics 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 0 --> 51
-    line [3, 4, 5, 8, 9, 11, 12, 13, 19, 25, 32, 34, 36, 41, 42, 43, 44, 47]
+    title "datawhalechina/agentic-robotics 星数(近 19 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 52
+    line [3, 4, 5, 8, 9, 11, 12, 13, 19, 25, 32, 34, 36, 41, 42, 43, 44, 47, 48]
 ```
 
-2026-11-26 3 → 2026-12-22 47（+44）
+2026-11-26 3 → 2026-12-23 48（+45）
 
 
 ---

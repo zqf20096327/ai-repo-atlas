@@ -1,6 +1,6 @@
 # softcite/software-mentions
 
-⭐ 85 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/softcite/software-mentions) · 组织维护
+⭐ 86 · JavaScript · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/softcite/software-mentions) · 组织维护
 
 **从学术文献 PDF/XML 中识别软件提及与引用的服务**
 
@@ -45,12 +45,12 @@ GROBID 模块形式的服务，识别学术文本、出版商 XML 和 PDF 中的
 ```mermaid
 xychart-beta
     title "softcite/software-mentions 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 83 --> 87
+    line [84, 85, 86]
 ```
 
-2026-11-23 84 → 2026-12-22 85（+1）
+2026-11-24 84 → 2026-12-23 86（+2）
 
 
 ---

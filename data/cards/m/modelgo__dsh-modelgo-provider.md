@@ -1,6 +1,6 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 754 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 787 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
 **为 DeepSeek Harness 接入 ModelGo 模型的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "modelgo/dsh-modelgo-provider 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 0 --> 828
-    line [5, 425, 616, 754]
+    title "modelgo/dsh-modelgo-provider 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 865
+    line [5, 425, 616, 754, 787]
 ```
 
-2026-12-18 5 → 2026-12-22 754（+749）
+2026-12-18 5 → 2026-12-23 787（+782）
 
 
 ---

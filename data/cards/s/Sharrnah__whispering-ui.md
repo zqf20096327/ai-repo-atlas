@@ -1,6 +1,6 @@
 # Sharrnah/whispering-ui
 
-⭐ 346 · Go · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Sharrnah/whispering-ui) · [官网](https://whispering-tiger.github.io/) · 个人维护
+⭐ 347 · Go · MIT · 推送 2026-10-01 · [GitHub](https://github.com/Sharrnah/whispering-ui) · [官网](https://whispering-tiger.github.io/) · 个人维护
 
 **本地实时语音转写/翻译桌面应用（Whispering Tiger 原生 UI）**
 
@@ -45,12 +45,12 @@ Windows/Linux 桌面应用，包含 Go/Fyne 原生 UI 与运行 AI 模型的 Pyt
 ```mermaid
 xychart-beta
     title "Sharrnah/whispering-ui 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 337 --> 347
-    line [338, 340, 341, 342, 341, 342, 344, 345, 346, 346]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 337 --> 348
+    line [338, 340, 341, 342, 341, 342, 344, 345, 346, 347]
 ```
 
-2026-11-23 338 → 2026-12-22 346（+8）
+2026-11-24 338 → 2026-12-23 347（+9）
 
 
 ---

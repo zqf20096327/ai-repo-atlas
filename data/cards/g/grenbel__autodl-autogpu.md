@@ -1,6 +1,6 @@
 # grenbel/autodl-autogpu
 
-⭐ 81 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/grenbel/autodl-autogpu) · 个人维护 · 中文 README
+⭐ 82 · Python · MIT · 推送 2026-10-07 · [GitHub](https://github.com/grenbel/autodl-autogpu) · 个人维护 · 中文 README
 
 **让 Claude Code 自动开关 AutoDL GPU 实例的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "grenbel/autodl-autogpu 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-23"]
     y-axis "stars" 80 --> 97
-    line [95, 96, 85, 81, 81]
+    line [95, 96, 85, 81, 82]
 ```
 
-2026-11-23 95 → 2026-12-22 81（-14）
+2026-11-24 95 → 2026-12-23 82（-13）
 
 
 ---

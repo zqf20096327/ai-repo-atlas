@@ -1,6 +1,6 @@
 # HansSJTU/wechat-reply
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HansSJTU/wechat-reply) · [官网](https://hanssjtu.github.io/wechat-reply/) · 个人维护 · 中文 README
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/HansSJTU/wechat-reply) · [官网](https://hanssjtu.github.io/wechat-reply/) · 个人维护 · 中文 README
 
 **自托管的微信 AI 助手：语音转写、图文视频理解与克制的群聊发言**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HansSJTU/wechat-reply 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-12-21 16 → 2026-12-22 16（+0）
+2026-12-21 16 → 2026-12-23 16（+0）
 
 
 ---

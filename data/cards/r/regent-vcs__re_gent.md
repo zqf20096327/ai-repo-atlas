@@ -1,6 +1,6 @@
 # regent-vcs/re_gent
 
-⭐ 808 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/regent-vcs/re_gent) · 组织维护
+⭐ 809 · Go · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/regent-vcs/re_gent) · 组织维护
 
 **给 AI 编码代理做版本控制：记录每步操作并溯源到提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "regent-vcs/re_gent 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-23"]
     y-axis "stars" 807 --> 811
-    line [809, 810, 808, 808]
+    line [809, 810, 808, 809]
 ```
 
-2026-11-23 809 → 2026-12-22 808（-1）
+2026-11-24 809 → 2026-12-23 809（+0）
 
 
 ---

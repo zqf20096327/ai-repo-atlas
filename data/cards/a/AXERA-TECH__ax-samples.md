@@ -1,6 +1,6 @@
 # AXERA-TECH/ax-samples
 
-⭐ 308 · CMake · BSD-3-Clause · 推送 2026-10-13 · [GitHub](https://github.com/AXERA-TECH/ax-samples) · 组织维护 · 中文 README
+⭐ 309 · CMake · BSD-3-Clause · 推送 2026-10-13 · [GitHub](https://github.com/AXERA-TECH/ax-samples) · 组织维护 · 中文 README
 
 **爱芯元智 AI SoC 上的深度学习算法示例代码集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AXERA-TECH/ax-samples 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-05", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 303 --> 309
-    line [304, 305, 306, 307, 308]
+    title "AXERA-TECH/ax-samples 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-13", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 303 --> 310
+    line [304, 305, 306, 307, 308, 309]
 ```
 
-2026-11-23 304 → 2026-12-22 308（+4）
+2026-11-24 304 → 2026-12-23 309（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # mengjian-github/xiaomo-starter-kit
 
-⭐ 363 · 推送 2026-02-01 · [GitHub](https://github.com/mengjian-github/xiaomo-starter-kit) · [官网](https://xiaomo.dev) · 个人维护 · 中文 README
+⭐ 364 · 推送 2026-02-01 · [GitHub](https://github.com/mengjian-github/xiaomo-starter-kit) · [官网](https://xiaomo.dev) · 个人维护 · 中文 README
 
 **中文用户友好的 OpenClaw AI 私人助手预配置模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mengjian-github/xiaomo-starter-kit 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 362 --> 366
-    line [364, 365, 364, 363, 363]
+    line [364, 365, 364, 363, 364]
 ```
 
-2026-11-23 364 → 2026-12-22 363（-1）
+2026-11-24 364 → 2026-12-23 364（+0）
 
 
 ---

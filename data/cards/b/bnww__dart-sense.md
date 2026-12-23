@@ -1,6 +1,6 @@
 # bnww/dart-sense
 
-⭐ 78 · Python · NOASSERTION · 推送 2026-06-06 · [GitHub](https://github.com/bnww/dart-sense) · 个人维护
+⭐ 79 · Python · NOASSERTION · 推送 2026-06-06 · [GitHub](https://github.com/bnww/dart-sense) · 个人维护
 
 **用手机摄像头自动计分飞镖比赛的计算机视觉应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bnww/dart-sense 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-11-23 76 → 2026-12-22 78（+2）
+2026-11-24 76 → 2026-12-23 79（+3）
 
 
 ---

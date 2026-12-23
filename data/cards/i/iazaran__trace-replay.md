@@ -1,6 +1,6 @@
 # iazaran/trace-replay
 
-⭐ 105 · PHP · MIT · 推送 2026-11-25 · [GitHub](https://github.com/iazaran/trace-replay) · [官网](https://iazaran.github.io/trace-replay/) · 个人维护
+⭐ 105 · PHP · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iazaran/trace-replay) · [官网](https://iazaran.github.io/trace-replay/) · 个人维护
 
 **Laravel 应用的步骤级追踪、HTTP 回放与 AI 调试提示生成包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iazaran/trace-replay 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 103 --> 106
     line [104, 105, 105]
 ```
 
-2026-11-23 104 → 2026-12-22 105（+1）
+2026-11-24 104 → 2026-12-23 105（+1）
 
 
 ---

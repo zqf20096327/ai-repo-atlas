@@ -1,6 +1,6 @@
 # ranajahanzaib/llm-chat-template-compatibility
 
-⭐ 4 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ranajahanzaib/llm-chat-template-compatibility) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ranajahanzaib/llm-chat-template-compatibility) · 个人维护
 
 **比较 MLX-LM 与 llama.cpp 渲染与分词差异的调试工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/llm-chat-template-compatibility 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-23 4 → 2026-12-22 4（+0）
+2026-11-24 4 → 2026-12-23 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # god4claw/onwin
 
-⭐ 3 · Kotlin · 推送 2026-11-08 · [GitHub](https://github.com/god4claw/onwin) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Android 离线会议转写应用：说话人分离、时间戳与本地 LLM 整理**
 

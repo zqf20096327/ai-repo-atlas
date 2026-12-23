@@ -1,6 +1,6 @@
 # stdlogits/neuron-lens.com
 
-⭐ 26 · Svelte · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
+⭐ 26 · Svelte · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
 
 **探索 Qwen3/Gemma 等开源模型中每个神经元与注意力头的激活解释**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stdlogits/neuron-lens.com 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-23"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

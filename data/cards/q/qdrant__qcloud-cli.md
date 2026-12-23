@@ -1,6 +1,6 @@
 # qdrant/qcloud-cli
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qdrant/qcloud-cli) · 组织维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/qdrant/qcloud-cli) · 组织维护
 
 **面向 Qdrant Cloud 用户的集群管理命令行工具**
 
@@ -46,12 +46,12 @@ qdrant 官方的 Qdrant Cloud 命令行接口，通过终端管理集群的创�
 ```mermaid
 xychart-beta
     title "qdrant/qcloud-cli 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 22（+0）
 
 
 ---

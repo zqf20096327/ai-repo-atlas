@@ -1,6 +1,6 @@
 # DanielOu1208/stardive
 
-⭐ 620 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
+⭐ 696 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
 
 **在 iPhone 上实时运行的语音驱动手机操作 agent**
 
@@ -44,13 +44,13 @@ Stardive 是一款运行在 iPhone 上的语音 agent：用户说出指令后，
 
 ```mermaid
 xychart-beta
-    title "DanielOu1208/stardive 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 187 --> 659
-    line [226, 368, 511, 564, 620]
+    title "DanielOu1208/stardive 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 179 --> 743
+    line [226, 368, 511, 564, 620, 696]
 ```
 
-2026-12-18 226 → 2026-12-22 620（+394）
+2026-12-18 226 → 2026-12-23 696（+470）
 
 
 ---

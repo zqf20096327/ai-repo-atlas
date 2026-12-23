@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
 **面向 Mac 用户的本地 LLM 工作室：设 RAM 上限、SSD 流式跑大 MoE 模型**
 
@@ -46,12 +46,12 @@ Apache 2.0 的本地 AI 工作室，针对 Apple silicon Mac：用户设定内�
 ```mermaid
 xychart-beta
     title "aosama/astronomical 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 27 --> 34
     line [28, 29, 31, 32, 33, 33]
 ```
 
-2026-11-23 28 → 2026-12-22 33（+5）
+2026-11-24 28 → 2026-12-23 33（+5）
 
 
 ---

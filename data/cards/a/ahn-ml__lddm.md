@@ -46,12 +46,12 @@ ICLR 2026 论文《Loopholing Discrete Diffusion》的官方 PyTorch 代码库�
 ```mermaid
 xychart-beta
     title "ahn-ml/lddm 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

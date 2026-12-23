@@ -1,6 +1,6 @@
 # thomas-villani/all2md
 
-⭐ 34 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/thomas-villani/all2md) · [官网](https://all2md.readthedocs.io/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/thomas-villani/all2md) · [官网](https://all2md.readthedocs.io/) · 个人维护
 
 **把 40+ 格式文档转 Markdown，供 LLM/RAG 流水线使用**
 
@@ -46,12 +46,12 @@ all2md 提供 PDF、Office 文件、电子书、邮件等 40+ 格式与 Markdown
 ```mermaid
 xychart-beta
     title "thomas-villani/all2md 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-18", "2026-12-23"]
     y-axis "stars" 32 --> 35
     line [34, 33, 34, 34]
 ```
 
-2026-11-23 34 → 2026-12-22 34（+0）
+2026-11-24 34 → 2026-12-23 34（+0）
 
 
 ---

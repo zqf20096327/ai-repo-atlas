@@ -1,6 +1,6 @@
 # pnp/sharepoint-skills
 
-⭐ 176 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/pnp/sharepoint-skills) · [官网](https://pnp.github.io/sharepoint-skills/) · 组织维护
+⭐ 176 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pnp/sharepoint-skills) · [官网](https://pnp.github.io/sharepoint-skills/) · 组织维护
 
 **面向 SharePoint Copilot 的 AI 技能策展库，技能可直接安装**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "pnp/sharepoint-skills 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-22"]
+    title "pnp/sharepoint-skills 星数(近 10 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-22", "2026-12-23"]
     y-axis "stars" 161 --> 177
-    line [162, 165, 168, 169, 171, 173, 174, 175, 176]
+    line [162, 165, 168, 169, 171, 173, 174, 175, 176, 176]
 ```
 
-2026-11-23 162 → 2026-12-22 176（+14）
+2026-11-24 162 → 2026-12-23 176（+14）
 
 
 ---

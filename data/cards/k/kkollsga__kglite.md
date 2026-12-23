@@ -1,6 +1,6 @@
 # kkollsga/kglite
 
-⭐ 82 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
+⭐ 81 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/kkollsga/kglite) · 个人维护
 
 **面向 LLM agent 的嵌入式 Cypher 知识图谱库**
 
@@ -47,12 +47,12 @@ KGLite 是 Python/Rust 双语言的嵌入式图数据库引擎，进程内运行
 ```mermaid
 xychart-beta
     title "kkollsga/kglite 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 80 --> 83
-    line [81, 82, 82]
+    line [81, 82, 81]
 ```
 
-2026-11-23 81 → 2026-12-22 82（+1）
+2026-11-24 81 → 2026-12-23 81（+0）
 
 
 ---

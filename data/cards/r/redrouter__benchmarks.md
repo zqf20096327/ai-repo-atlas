@@ -1,6 +1,6 @@
 # redrouter/benchmarks
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/redrouter/benchmarks) · [官网](https://benchmarks.redrouter.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 refusal-reduced 模型 API 的速度/可靠性/价格持续基准测量工具**
 
@@ -11,7 +11,7 @@ RedRouter 维护的持续基准测量项目：每 8 小时从 us-east-1 与 us-w
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

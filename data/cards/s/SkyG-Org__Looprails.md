@@ -1,6 +1,6 @@
 # SkyG-Org/Looprails
 
-⭐ 5 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SkyG-Org/Looprails) · [官网](https://looprails.io/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **把 agent 工作流固化为可执行流程文件的工具：强制检查、断点续跑**
 
@@ -11,7 +11,7 @@ Looprails 将 agent 技能从『模型自行遵循的指令文件』转为『由
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

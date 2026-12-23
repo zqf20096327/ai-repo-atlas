@@ -1,10 +1,10 @@
 # Mereithhh/vanblog
 
-⭐ 3,582 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,582 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
-**自托管博客与无头 CMS，内置 AI 编辑与 Agent 管理**
+**自托管的 AI 辅助博客与无头 CMS，支持对话管理博客**
 
-以 Docker 容器运行的自托管博客系统与无头 CMS，提供 Markdown/富文本编辑、12 套主题、插件市场、评论管理与静态 HTML 渲染发布。AI 部分：草稿内选中段落做缩短/翻译并逐行比对修改、内置 VanBlog Agent 可按对话查找文章/建议标签/管理评论（默认编辑前询问）、通过 MCP 接入外部 AI 客户端操作站点，公开文章提供 Markdown 版本与 llms.txt。支持 SQLite，兼容既有 MongoDB 站点。
+开源自托管博客平台与无头 CMS：提供 Markdown/富文本编辑、实时预览、修订历史、评论管理、图片处理（本地或 S3 兼容存储）、15 套主题与 12 个内置插件。AI 部分：编辑器内选中段落做缩短/翻译等改写并逐行对比、内置 VanBlog Agent 可查找文章、整理标签、管理评论（默认编辑前询问）、通过 MCP 接入外部客户端，公开文章提供 Markdown 版本与 /llms.txt 供 AI 工具读取。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可完全不用模型写作。Docker 单容器运行，支持 SQLite 或沿用 MongoDB。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 草稿内 AI 编辑：逐行比对修改，可接受或撤销
-- 内置 VanBlog Agent 对话式管理文章、标签与评论
-- 通过 MCP 暴露 50 个工具，供 Claude Code/Cursor/Codex 等客户端操作站点
-- 公开文章输出 /post/:id.md、/llms.txt 与 feed 供 AI 工具读取
+- 编辑器内 AI 改写：逐行对比、接受或撤销
+- VanBlog Agent 对话式管理文章标签与评论，默认操作前询问
+- 内置 MCP 服务器提供 50 个工具，可接入 Claude Code/Cursor/Codex
+- 公开文章提供 Markdown 版本与 /llms.txt，兼容 WebMCP 检索
 
 ## 适用场景
 
-- 搭建可完全自托管的个人博客或作品集站点
-- 把现有前端接为无头 CMS 内容源
-- 用对话式 Agent 批量整理文章标签与审核评论
-- 让外部 AI 客户端通过 MCP 管理博客内容
+- 搭建个人博客并用对话方式整理标签、管理评论
+- 把已有前端接成无头 CMS，通过 API 导出文章
+- 在写作时用 AI 对段落做改写并逐行审阅
+- 让外部 MCP 客户端把一组 commit 转成草稿
 
 ## 场景标签
 
- · 领域:内容管理/博客
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7:  An open-source, self-hosted AI-native blog and headless CMS.
+> L30: - **Edit in place.** Select a paragraph, shorten or translate it, then compare the changes line by line. Save your 
 > L35: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
-> L44: 2. Start your blog. A new site can run in one Docker container with a local SQLite database. Existing MongoDB sites
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Mereithhh/vanblog 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 3579 --> 3584
     line [3582, 3583, 3580, 3581, 3582, 3582]
 ```
 
-2026-12-16 3,582 → 2026-12-22 3,582（+0）
+2026-12-16 3,582 → 2026-12-23 3,582（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `66a351bbe3c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `943f4ace1b46` · [字段定义](../../DATASET.md)*

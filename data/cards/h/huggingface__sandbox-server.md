@@ -1,6 +1,6 @@
 # huggingface/sandbox-server
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/huggingface/sandbox-server) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/sandbox-server) · 组织维护
 
 **Hugging Face Jobs 沙箱内运行的静态代理服务器：命令执行、文件传输、端口转发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/sandbox-server 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-23"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-23 14 → 2026-12-22 17（+3）
+2026-11-24 14 → 2026-12-23 17（+3）
 
 
 ---

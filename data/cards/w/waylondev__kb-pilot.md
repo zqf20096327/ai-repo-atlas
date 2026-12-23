@@ -46,12 +46,12 @@ kb-pilot 是一组面向 AI Agent 的技能（kb-ingest/kb-chat，可选 kb-poli
 ```mermaid
 xychart-beta
     title "waylondev/kb-pilot 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-18 33 → 2026-12-22 33（+0）
+2026-12-18 33 → 2026-12-23 33（+0）
 
 
 ---

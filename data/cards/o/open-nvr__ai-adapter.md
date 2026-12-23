@@ -1,6 +1,6 @@
 # open-nvr/ai-adapter
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/open-nvr/ai-adapter) · [官网](https://opennvr.org) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-nvr/ai-adapter) · [官网](https://opennvr.org) · 组织维护
 
 **让任意 AI 模型接入 OpenNVR 监控系统的可插拔推理适配层**
 
@@ -45,13 +45,13 @@ OpenNVR 的模型侧集成层：定义 AI Adapter Contract v1 线协议（六个
 
 ```mermaid
 xychart-beta
-    title "open-nvr/ai-adapter 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "open-nvr/ai-adapter 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

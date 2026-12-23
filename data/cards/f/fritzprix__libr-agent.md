@@ -1,6 +1,6 @@
 # fritzprix/libr-agent
 
-⭐ 12 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fritzprix/libr-agent) · [官网](https://fritzprix.github.io/libr-agent/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fritzprix/libr-agent) · [官网](https://fritzprix.github.io/libr-agent/) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI agent 运行环境：选模型、装工具、选编排模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fritzprix/libr-agent 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

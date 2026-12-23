@@ -1,6 +1,6 @@
 # gravion-ux/Her--Him
 
-⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gravion-ux/Her--Him) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gravion-ux/Her--Him) · [官网](https://gravion-ux.github.io/portfolio/) · 个人维护
 
 **面向消费者的 AI 伴侣人格目录：48 个人格与情绪引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gravion-ux/Her--Him 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-22"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-11-25", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-11-25 4 → 2026-12-22 4（+0）
+2026-11-25 4 → 2026-12-23 3（-1）
 
 
 ---

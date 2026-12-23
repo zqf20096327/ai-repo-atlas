@@ -1,6 +1,6 @@
 # gotonote/awesome-agent-boom
 
-⭐ 36 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/gotonote/awesome-agent-boom) · [官网](https://gotonote.github.io/awesome-agent-boom/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gotonote/awesome-agent-boom) · [官网](https://gotonote.github.io/awesome-agent-boom/) · 个人维护 · 中文 README
 
 **AI Agent 开源书单与课程合集，按 Star 每日更新**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gotonote/awesome-agent-boom 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 27 --> 37
     line [28, 29, 30, 31, 32, 33, 35, 36, 36]
 ```
 
-2026-11-23 28 → 2026-12-22 36（+8）
+2026-11-24 28 → 2026-12-23 36（+8）
 
 
 ---

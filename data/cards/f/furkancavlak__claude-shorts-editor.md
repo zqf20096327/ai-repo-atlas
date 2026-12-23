@@ -1,6 +1,6 @@
 # furkancavlak/claude-shorts-editor
 
-⭐ 6 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/furkancavlak/claude-shorts-editor) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/furkancavlak/claude-shorts-editor) · 个人维护
 
 **让个人 Claude Code 代理从原始录像剪辑竖版 Short 的本地剪辑引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "furkancavlak/claude-shorts-editor 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 6, 7]
 ```
 
-2026-11-23 3 → 2026-12-22 6（+3）
+2026-11-24 3 → 2026-12-23 7（+4）
 
 
 ---

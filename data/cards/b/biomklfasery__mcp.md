@@ -1,6 +1,6 @@
 # biomklfasery/mcp
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/biomklfasery/mcp) · [官网](https://biomklfasery.github.io/mcp/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/biomklfasery/mcp) · [官网](https://biomklfasery.github.io/mcp/) · 个人维护
 
 **为开发者提供 MCP 服务器目录浏览、打分与客户端配置生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biomklfasery/mcp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-21 11 → 2026-12-22 11（+0）
+2026-12-21 11 → 2026-12-23 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 851-labs/tokenmaxxing
 
-⭐ 106 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
+⭐ 106 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/851-labs/tokenmaxxing) · [官网](https://tokenmaxxing.sh) · 组织维护
 
 **同步并公示 coding agent token 用量的本地 CLI 与排行榜**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "851-labs/tokenmaxxing 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-22"]
+    title "851-labs/tokenmaxxing 星数(近 10 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 96 --> 107
-    line [97, 98, 99, 100, 101, 102, 104, 105, 106]
+    line [97, 98, 99, 100, 101, 102, 104, 105, 106, 106]
 ```
 
-2026-11-23 97 → 2026-12-22 106（+9）
+2026-11-24 97 → 2026-12-23 106（+9）
 
 
 ---

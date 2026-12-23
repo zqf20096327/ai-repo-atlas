@@ -1,6 +1,6 @@
 # exasol/ai-lab
 
-⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/exasol/ai-lab) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/exasol/ai-lab) · 组织维护
 
 **面向数据科学家的预配置 AI/ML 开发容器环境**
 
@@ -45,12 +45,12 @@ Exasol 提供的预配置容器，内含 Jupyter Notebook 环境、Exasol 数据
 ```mermaid
 xychart-beta
     title "exasol/ai-lab 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

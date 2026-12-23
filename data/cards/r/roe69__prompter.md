@@ -1,6 +1,6 @@
 # roe69/prompter
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/roe69/prompter) · [官网](https://roe69.github.io/prompter/) · 个人维护
 
 **给开发者的 AI 编码 agent 桌面客户端：统一管理与控制指令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roe69/prompter 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-12 3 → 2026-12-22 4（+1）
+2026-12-12 3 → 2026-12-23 4（+1）
 
 
 ---

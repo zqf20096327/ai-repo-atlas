@@ -1,6 +1,6 @@
 # MuseLinn/MusePi
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MuseLinn/MusePi) · [官网](https://muselinn.github.io/MusePi/) · 组织维护 · 中文 README
 
 **面向开发者的桌面优先 AI 编码助手（Electron+TUI+守护进程）**
 
@@ -47,12 +47,12 @@ MusePi 是 pi 的 fork，提供编码 agent、Electron 桌面工作台、终端 
 ```mermaid
 xychart-beta
     title "MuseLinn/MusePi 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 22, 23, 23]
 ```
 
-2026-11-23 21 → 2026-12-22 23（+2）
+2026-11-24 21 → 2026-12-23 23（+2）
 
 
 ---

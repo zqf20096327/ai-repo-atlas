@@ -1,6 +1,6 @@
 # openai/tart-guest-agent
 
-⭐ 47 · Go · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
+⭐ 47 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/openai/tart-guest-agent) · 组织维护
 
 **Tart 虚拟机的客户机代理：宿主与虚拟机通信及磁盘自动扩容**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/tart-guest-agent 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-23"]
     y-axis "stars" 42 --> 48
     line [43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-23 43 → 2026-12-22 47（+4）
+2026-11-24 43 → 2026-12-23 47（+4）
 
 
 ---

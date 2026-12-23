@@ -1,6 +1,6 @@
 # Bria-AI/bria-skill
 
-⭐ 79 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Bria-AI/bria-skill) · 组织维护
+⭐ 80 · Python · 推送 2026-12-16 · [GitHub](https://github.com/Bria-AI/bria-skill) · 组织维护
 
 **为编程 Agent 接入 Bria AI 图像生成与编辑能力的技能集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Bria-AI/bria-skill 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 75 --> 80
-    line [76, 78, 79, 79]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 75 --> 81
+    line [76, 78, 79, 80]
 ```
 
-2026-11-23 76 → 2026-12-22 79（+3）
+2026-11-24 76 → 2026-12-23 80（+4）
 
 
 ---

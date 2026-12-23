@@ -1,6 +1,6 @@
 # astro-weights/astro-weights
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/astro-weights/astro-weights) · [官网](https://astro-weights.dev) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/astro-weights/astro-weights) · [官网](https://astro-weights.dev) · 个人维护
 
 **对开源 LLM 权重做小型低秩编辑的工具库**
 
@@ -46,12 +46,12 @@ astro-weights 提供面向开源 LLM 权重编辑的 Python 工具集：从 nump
 ```mermaid
 xychart-beta
     title "astro-weights/astro-weights 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-11-23 9 → 2026-12-22 11（+2）
+2026-11-24 9 → 2026-12-23 11（+2）
 
 
 ---

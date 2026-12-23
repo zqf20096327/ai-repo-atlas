@@ -1,6 +1,6 @@
 # dnotitia/akb
 
-⭐ 170 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
+⭐ 171 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/dnotitia/akb) · 组织维护
 
 **供 AI agent 读写组织知识的 MCP 知识库**
 
@@ -46,12 +46,12 @@ AKB 是一个 PostgreSQL 原生的知识库服务，通过 Model Context Protoco
 ```mermaid
 xychart-beta
     title "dnotitia/akb 星数(近 4 点)"
-    x-axis ["2026-11-15", "2026-11-23", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 167 --> 171
-    line [168, 169, 170, 170]
+    x-axis ["2026-11-16", "2026-11-23", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 167 --> 172
+    line [168, 169, 170, 171]
 ```
 
-2026-11-15 168 → 2026-12-22 170（+2）
+2026-11-16 168 → 2026-12-23 171（+3）
 
 
 ---

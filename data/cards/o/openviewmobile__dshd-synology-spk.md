@@ -1,6 +1,6 @@
 # openviewmobile/dshd-synology-spk
 
-⭐ 3 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/openviewmobile/dshd-synology-spk) · 组织维护
+⭐ 4 · Shell · MIT · 推送 2026-11-29 · [GitHub](https://github.com/openviewmobile/dshd-synology-spk) · 组织维护
 
 **把 DeepSeek Harness 以原生 SPK 包运行在群晖 DSM 7.2 上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "openviewmobile/dshd-synology-spk 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 4（+1）
 
 
 ---

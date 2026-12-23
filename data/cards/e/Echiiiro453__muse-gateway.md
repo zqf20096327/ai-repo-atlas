@@ -1,6 +1,6 @@
 # Echiiiro453/muse-gateway
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Echiiiro453/muse-gateway) · [官网](https://github.com/Echiiiro453/muse-gateway#readme) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Echiiiro453/muse-gateway) · [官网](https://github.com/Echiiiro453/muse-gateway#readme) · 个人维护
 
 **将 Muse (Meta) 会话封装为 OpenAI/Anthropic 兼容本地 API 网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Echiiiro453/muse-gateway 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 3 --> 15
-    line [4, 6, 11, 13, 14]
+    title "Echiiiro453/muse-gateway 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3 --> 17
+    line [4, 6, 11, 13, 14, 16]
 ```
 
-2026-12-16 4 → 2026-12-22 14（+10）
+2026-12-16 4 → 2026-12-23 16（+12）
 
 
 ---

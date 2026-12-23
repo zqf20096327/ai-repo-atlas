@@ -1,6 +1,6 @@
 # sentinel-hub/eo-learn
 
-⭐ 1,257 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/sentinel-hub/eo-learn) · [官网](https://eo-learn.readthedocs.io/en/latest/) · 组织维护
+⭐ 1,256 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/sentinel-hub/eo-learn) · [官网](https://eo-learn.readthedocs.io/en/latest/) · 组织维护
 
 **面向遥感卫星影像与机器学习的 Python 地球观测处理框架**
 
@@ -46,12 +46,12 @@ eo-learn 是一组开源 Python 包，将卫星影像等时空数据以 NumPy �
 ```mermaid
 xychart-beta
     title "sentinel-hub/eo-learn 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-18", "2026-12-23"]
     y-axis "stars" 1254 --> 1258
-    line [1257, 1256, 1255, 1256, 1257, 1257]
+    line [1257, 1256, 1255, 1256, 1257, 1256]
 ```
 
-2026-11-23 1,257 → 2026-12-22 1,257（+0）
+2026-11-24 1,257 → 2026-12-23 1,256（-1）
 
 
 ---

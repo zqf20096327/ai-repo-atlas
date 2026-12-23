@@ -1,6 +1,6 @@
 # hao-ai-lab/rsipod-to-be-archived
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/hao-ai-lab/rsipod-to-be-archived) · [官网](https://haoailab.com/blogs/rsipod/) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/hao-ai-lab/rsipod-to-be-archived) · [官网](https://haoailab.com/blogs/rsipod/) · 组织维护
 
 **给 ML 引擎热更新与多 Agent 共享 GPU 池的基础设施工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hao-ai-lab/rsipod-to-be-archived 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-09", "2026-12-19", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-09", "2026-12-19", "2026-12-21", "2026-12-23"]
     y-axis "stars" 14 --> 21
-    line [15, 18, 19, 20, 20]
+    line [15, 18, 19, 20, 19]
 ```
 
-2026-12-04 15 → 2026-12-22 20（+5）
+2026-12-04 15 → 2026-12-23 19（+4）
 
 
 ---

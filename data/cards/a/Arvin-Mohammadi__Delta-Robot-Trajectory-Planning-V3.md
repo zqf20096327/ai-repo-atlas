@@ -1,6 +1,6 @@
 # Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3
 
-⭐ 15 · Python · 推送 2026-11-29 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Trajectory-Planning-V3) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Delta 机器人轨迹规划方法的实验对比研究资料库**
 

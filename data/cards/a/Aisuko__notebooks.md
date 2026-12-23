@@ -1,6 +1,6 @@
 # Aisuko/notebooks
 
-⭐ 24 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Aisuko/notebooks) · [官网](https://www.kaggle.com/aisuko/code) · 个人维护
+⭐ 24 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Aisuko/notebooks) · [官网](https://www.kaggle.com/aisuko/code) · 个人维护
 
 **在 Kaggle 免费 GPU 上实践 LLM 工具与量化技术的 notebook 集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Aisuko/notebooks 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 24（+0）
 
 
 ---

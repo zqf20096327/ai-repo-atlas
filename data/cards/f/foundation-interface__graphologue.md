@@ -1,6 +1,6 @@
 # foundation-interface/graphologue
 
-⭐ 369 · TypeScript · MIT · 推送 2026-03-06 · [GitHub](https://github.com/foundation-interface/graphologue) · [官网](https://graphologue.app) · 组织维护
+⭐ 370 · TypeScript · MIT · 推送 2026-03-06 · [GitHub](https://github.com/foundation-interface/graphologue) · [官网](https://graphologue.app) · 组织维护
 
 **把 LLM 回答实时转为可交互节点连线图的界面系统（UIST 2023）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "foundation-interface/graphologue 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 365 --> 370
-    line [366, 367, 368, 367, 368, 369, 369]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 365 --> 371
+    line [366, 367, 368, 367, 368, 369, 370]
 ```
 
-2026-11-23 366 → 2026-12-22 369（+3）
+2026-11-24 366 → 2026-12-23 370（+4）
 
 
 ---

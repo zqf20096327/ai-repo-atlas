@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taichengguo/AutoLLMResearch 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    title "taichengguo/AutoLLMResearch 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 15 --> 19
-    line [16, 17, 18]
+    line [16, 17, 18, 18]
 ```
 
-2026-11-23 16 → 2026-12-22 18（+2）
+2026-11-24 16 → 2026-12-23 18（+2）
 
 
 ---

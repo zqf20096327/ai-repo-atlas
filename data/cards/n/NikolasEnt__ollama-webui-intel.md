@@ -1,6 +1,6 @@
 # NikolasEnt/ollama-webui-intel
 
-⭐ 54 · Python · 推送 2026-12-10 · [GitHub](https://github.com/NikolasEnt/ollama-webui-intel) · 个人维护
+⭐ 54 · Python · 推送 2026-12-22 · [GitHub](https://github.com/NikolasEnt/ollama-webui-intel) · 个人维护
 
 **在 Intel (i)GPU 上以 Docker 运行 Ollama 并附基准测试**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NikolasEnt/ollama-webui-intel 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-23 53 → 2026-12-22 54（+1）
+2026-11-24 53 → 2026-12-23 54（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wkentaro/imgviz
 
-⭐ 270 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/wkentaro/imgviz) · 个人维护
+⭐ 270 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wkentaro/imgviz) · 个人维护
 
 **轻量图像可视化库：为深度学习/视觉任务提供低依赖绘图**
 
@@ -45,12 +45,12 @@ Python 图像可视化工具库，最小依赖仅 cmap/numpy/Pillow（不依赖 
 ```mermaid
 xychart-beta
     title "wkentaro/imgviz 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 269 --> 271
     line [270, 270]
 ```
 
-2026-11-23 270 → 2026-12-22 270（+0）
+2026-11-24 270 → 2026-12-23 270（+0）
 
 
 ---

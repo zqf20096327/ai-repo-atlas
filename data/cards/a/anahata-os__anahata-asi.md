@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "anahata-os/anahata-asi 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "anahata-os/anahata-asi 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-11-23 29 → 2026-12-22 30（+1）
+2026-11-24 29 → 2026-12-23 30（+1）
 
 
 ---

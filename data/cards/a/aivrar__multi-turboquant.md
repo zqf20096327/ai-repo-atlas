@@ -1,6 +1,6 @@
 # aivrar/multi-turboquant
 
-⭐ 30 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/aivrar/multi-turboquant) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/aivrar/multi-turboquant) · 个人维护
 
 **LLM 推理 KV cache 压缩工具包：12 种压缩方法统一 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aivrar/multi-turboquant 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-23 30 → 2026-12-22 30（+0）
+2026-11-24 30 → 2026-12-23 31（+1）
 
 
 ---

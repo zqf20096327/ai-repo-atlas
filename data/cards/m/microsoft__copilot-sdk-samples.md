@@ -1,6 +1,6 @@
 # microsoft/copilot-sdk-samples
 
-⭐ 26 · TypeScript · 推送 2026-09-12 · [GitHub](https://github.com/microsoft/copilot-sdk-samples) · [官网](https://copilot-sdk-samples.coreai.diy) · 组织维护
+⭐ 27 · TypeScript · 推送 2026-09-12 · [GitHub](https://github.com/microsoft/copilot-sdk-samples) · [官网](https://copilot-sdk-samples.coreai.diy) · 组织维护
 
 **GitHub Copilot SDK 官方示例集：演示 agent 应用开发**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-sdk-samples 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 27（+1）
 
 
 ---

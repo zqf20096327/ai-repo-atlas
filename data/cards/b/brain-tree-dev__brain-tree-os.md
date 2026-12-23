@@ -1,6 +1,6 @@
 # brain-tree-dev/brain-tree-os
 
-⭐ 75 · TypeScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/brain-tree-dev/brain-tree-os) · [官网](https://brain-tree.ai) · 组织维护
+⭐ 76 · TypeScript · MIT · 推送 2026-06-21 · [GitHub](https://github.com/brain-tree-dev/brain-tree-os) · [官网](https://brain-tree.ai) · 组织维护
 
 **给 AI agent 建本地持久知识库的浏览器大脑查看器与项目管理系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brain-tree-dev/brain-tree-os 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 74 --> 76
-    line [75, 75]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 74 --> 77
+    line [75, 76]
 ```
 
-2026-11-23 75 → 2026-12-22 75（+0）
+2026-11-24 75 → 2026-12-23 76（+1）
 
 
 ---

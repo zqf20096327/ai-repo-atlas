@@ -1,6 +1,6 @@
 # nikolai-vysotskyi/trace-mcp
 
-⭐ 210 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
+⭐ 211 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
 **为 AI 编码代理提供代码索引的 MCP 服务器，减少重复读取**
 
@@ -47,12 +47,12 @@ trace-mcp 对代码库一次性构建跨语言依赖图（91 个框架集成、8
 ```mermaid
 xychart-beta
     title "nikolai-vysotskyi/trace-mcp 星数(近 6 点)"
-    x-axis ["2026-11-15", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 203 --> 211
-    line [204, 206, 205, 209, 210, 210]
+    x-axis ["2026-11-16", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 203 --> 212
+    line [204, 206, 205, 209, 210, 211]
 ```
 
-2026-11-15 204 → 2026-12-22 210（+6）
+2026-11-16 204 → 2026-12-23 211（+7）
 
 
 ---

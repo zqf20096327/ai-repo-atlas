@@ -44,12 +44,12 @@ InferOpt.jl 是 Julia 语言工具箱，用于在机器学习流水线中使用�
 ```mermaid
 xychart-beta
     title "JuliaDecisionFocusedLearning/InferOpt.jl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 135 --> 137
     line [136, 136]
 ```
 
-2026-11-23 136 → 2026-12-22 136（+0）
+2026-11-24 136 → 2026-12-23 136（+0）
 
 
 ---

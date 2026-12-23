@@ -1,6 +1,6 @@
 # gabrielkasmi/deeppvmapper
 
-⭐ 43 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gabrielkasmi/deeppvmapper) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gabrielkasmi/deeppvmapper) · 个人维护
 
 **从法国航拍影像大规模检测屋顶光伏并登记建库的流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gabrielkasmi/deeppvmapper 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 38 --> 44
     line [39, 40, 41, 43, 43]
 ```
 
-2026-11-23 39 → 2026-12-22 43（+4）
+2026-11-24 39 → 2026-12-23 43（+4）
 
 
 ---

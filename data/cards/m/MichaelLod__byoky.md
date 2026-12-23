@@ -1,6 +1,6 @@
 # MichaelLod/byoky
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MichaelLod/byoky) · [官网](https://byoky.com) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MichaelLod/byoky) · [官网](https://byoky.com) · 个人维护
 
 **给开发者的本地 API 密钥钱包：应用经批准调用 LLM，密钥不出设备**
 
@@ -46,12 +46,12 @@ Byoky（Bring Your Own Key）是一个 AI API 密钥管理钱包，提供浏览�
 ```mermaid
 xychart-beta
     title "MichaelLod/byoky 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-23"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-23 16 → 2026-12-22 19（+3）
+2026-11-24 16 → 2026-12-23 19（+3）
 
 
 ---

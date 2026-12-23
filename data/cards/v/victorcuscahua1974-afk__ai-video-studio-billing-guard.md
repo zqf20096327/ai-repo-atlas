@@ -1,6 +1,6 @@
 # victorcuscahua1974-afk/ai-video-studio-billing-guard
 
-⭐ 121 · 推送 2026-11-03 · [GitHub](https://github.com/victorcuscahua1974-afk/ai-video-studio-billing-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 108 · 推送 2026-11-03 · [GitHub](https://github.com/victorcuscahua1974-afk/ai-video-studio-billing-guard) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI 视频工作室的虚拟卡开卡推广页（CoreGold）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "victorcuscahua1974-afk/ai-video-studio-billing-guard 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 65 --> 137
-    line [71, 93, 115, 116, 117, 118, 120, 126, 131, 128, 126, 122, 121, 121]
+    line [71, 93, 115, 116, 117, 118, 120, 126, 131, 128, 126, 122, 121, 108]
 ```
 
-2026-11-23 71 → 2026-12-22 121（+50）
+2026-11-24 71 → 2026-12-23 108（+37）
 
 
 ---

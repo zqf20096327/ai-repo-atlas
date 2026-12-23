@@ -1,6 +1,6 @@
 # Mohamed-Eltelb/yap-yap
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Mohamed-Eltelb/yap-yap) · [官网](https://yapyapapp.site) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mohamed-Eltelb/yap-yap) · [官网](https://yapyapapp.site) · 个人维护
 
 **桌面语音听写工具：按键说话，文字与翻译输入到光标处**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mohamed-Eltelb/yap-yap 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-22 3（+0）
+2026-12-12 3 → 2026-12-23 3（+0）
 
 
 ---

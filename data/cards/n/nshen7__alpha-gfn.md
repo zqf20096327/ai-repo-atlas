@@ -1,6 +1,6 @@
 # nshen7/alpha-gfn
 
-⭐ 126 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/nshen7/alpha-gfn) · 个人维护
+⭐ 127 · Jupyter Notebook · 推送 2026-01-23 · [GitHub](https://github.com/nshen7/alpha-gfn) · 个人维护
 
 **用 GFlowNet 深度强化学习挖掘量化投资公式型 alpha 因子的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nshen7/alpha-gfn 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 123 --> 127
-    line [124, 125, 126, 126]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 123 --> 128
+    line [124, 125, 126, 127]
 ```
 
-2026-11-23 124 → 2026-12-22 126（+2）
+2026-11-24 124 → 2026-12-23 127（+3）
 
 
 ---

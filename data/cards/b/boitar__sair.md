@@ -1,6 +1,6 @@
 # boitar/sair
 
-⭐ 54 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
 
 **为国行 Apple 智能替换底层大模型的代理客户端重写插件**
 
@@ -45,13 +45,13 @@ SAIR 是面向 Surge、Loon、Stash、Shadowrocket、Quantumult X 与 Egern 六�
 
 ```mermaid
 xychart-beta
-    title "boitar/sair 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "boitar/sair 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 1 --> 58
-    line [5, 6, 10, 41, 48, 51, 52, 54]
+    line [5, 6, 10, 41, 48, 51, 52, 54, 54]
 ```
 
-2026-11-23 5 → 2026-12-22 54（+49）
+2026-11-24 5 → 2026-12-23 54（+49）
 
 
 ---

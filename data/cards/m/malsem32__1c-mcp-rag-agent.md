@@ -1,6 +1,6 @@
 # malsem32/1c-mcp-rag-agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/malsem32/1c-mcp-rag-agent) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/malsem32/1c-mcp-rag-agent) · 个人维护 · 中文 README
 
 **让 AI 客户端检索和解释你的 1C:Enterprise 配置的 MCP 服务器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "malsem32/1c-mcp-rag-agent 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-18", "2026-12-22"]
+    title "malsem32/1c-mcp-rag-agent 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-11-23 3 → 2026-12-22 6（+3）
+2026-11-24 3 → 2026-12-23 6（+3）
 
 
 ---

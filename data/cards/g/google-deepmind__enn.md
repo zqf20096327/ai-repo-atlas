@@ -1,6 +1,6 @@
 # google-deepmind/enn
 
-⭐ 325 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/enn) · 组织维护
+⭐ 325 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/enn) · 组织维护
 
 **认知神经网络库：训练知道自身不确定性的神经网络**
 
@@ -45,12 +45,12 @@ DeepMind 开源的基于 JAX 与 Haiku 的研究库，提供认知神经网络�
 ```mermaid
 xychart-beta
     title "google-deepmind/enn 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 323 --> 326
     line [324, 325, 325]
 ```
 
-2026-11-23 324 → 2026-12-22 325（+1）
+2026-11-24 324 → 2026-12-23 325（+1）
 
 
 ---

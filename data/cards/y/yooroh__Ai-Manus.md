@@ -1,6 +1,6 @@
 # yooroh/Ai-Manus
 
-⭐ 41 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yooroh/Ai-Manus) · 个人维护
+⭐ 45 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/yooroh/Ai-Manus) · 个人维护
 
 **给个人用户的沙箱环境通用 AI Agent，可执行代码与控制浏览器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yooroh/Ai-Manus 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 5 --> 44
-    line [9, 8, 41]
+    title "yooroh/Ai-Manus 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 48
+    line [9, 8, 41, 45]
 ```
 
-2026-12-17 9 → 2026-12-22 41（+32）
+2026-12-17 9 → 2026-12-23 45（+36）
 
 
 ---

@@ -1,6 +1,6 @@
 # yangcaoai/CoDA_NeurIPS2023
 
-⭐ 224 · Jupyter Notebook · MIT · 推送 2026-05-28 · [GitHub](https://github.com/yangcaoai/CoDA_NeurIPS2023) · [官网](https://yangcaoai.github.io/publications/CoDA.html) · 组织维护
+⭐ 223 · Jupyter Notebook · MIT · 推送 2026-05-28 · [GitHub](https://github.com/yangcaoai/CoDA_NeurIPS2023) · [官网](https://yangcaoai.github.io/publications/CoDA.html) · 组织维护
 
 **开放词汇 3D 目标检测论文官方代码（NeurIPS2023/TPAMI2025）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yangcaoai/CoDA_NeurIPS2023 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 223 --> 225
-    line [224, 224]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 222 --> 225
+    line [224, 223]
 ```
 
-2026-11-23 224 → 2026-12-22 224（+0）
+2026-11-24 224 → 2026-12-23 223（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lsuen/sugt
 
-⭐ 159 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lsuen/sugt) · [官网](https://github.com/lsuen/sugt) · 个人维护 · 中文 README
+⭐ 160 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/lsuen/sugt) · [官网](https://github.com/lsuen/sugt) · 个人维护 · 中文 README
 
 **给多 Agent 开发者的本机 AI 网关与技能中控台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lsuen/sugt 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
-    y-axis "stars" 153 --> 160
-    line [154, 159, 159]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
+    y-axis "stars" 153 --> 161
+    line [154, 159, 160]
 ```
 
-2026-11-23 154 → 2026-12-22 159（+5）
+2026-11-24 154 → 2026-12-23 160（+6）
 
 
 ---

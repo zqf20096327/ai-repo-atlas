@@ -1,6 +1,6 @@
 # monbooru/monworker
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/monbooru/monworker) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **monbooru 的机器学习打标 worker，CPU/GPU 运行 ONNX 自动打标模型**
 
@@ -11,7 +11,7 @@ monbooru 图像集合自托管体系中的机器学习组件，负责运行自�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # naganandy/graph-based-deep-learning-literature
 
-⭐ 5,122 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/naganandy/graph-based-deep-learning-literature) · 个人维护
+⭐ 5,121 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/naganandy/graph-based-deep-learning-literature) · 个人维护
 
 **图深度学习会议论文链接汇总清单，供研究者查阅**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "naganandy/graph-based-deep-learning-literature 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-23"]
     y-axis "stars" 5115 --> 5123
-    line [5116, 5118, 5117, 5119, 5120, 5121, 5122, 5122]
+    line [5116, 5118, 5117, 5119, 5120, 5121, 5122, 5121]
 ```
 
-2026-11-23 5,116 → 2026-12-22 5,122（+6）
+2026-11-24 5,116 → 2026-12-23 5,121（+5）
 
 
 ---

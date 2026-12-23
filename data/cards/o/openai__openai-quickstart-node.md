@@ -44,13 +44,13 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 
 ```mermaid
 xychart-beta
-    title "openai/openai-quickstart-node 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    title "openai/openai-quickstart-node 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2645 --> 2648
-    line [2647, 2646]
+    line [2647, 2646, 2646]
 ```
 
-2026-12-20 2,647 → 2026-12-22 2,646（-1）
+2026-12-20 2,647 → 2026-12-23 2,646（-1）
 
 
 ---

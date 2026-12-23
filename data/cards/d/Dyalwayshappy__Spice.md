@@ -1,6 +1,6 @@
 # Dyalwayshappy/Spice
 
-⭐ 246 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/Dyalwayshappy/Spice) · [官网](https://pypi.org/project/spice-runtime/) · 个人维护 · 中文 README
+⭐ 247 · Python · NOASSERTION · 推送 2026-06-19 · [GitHub](https://github.com/Dyalwayshappy/Spice) · [官网](https://pypi.org/project/spice-runtime/) · 个人维护 · 中文 README
 
 **Agent 系统的决策层运行时：感知上下文、比较选项、审批后委托执行**
 
@@ -46,12 +46,12 @@ Spice 是面向 agentic AI 系统的决策运行时，运行 perception → stat
 ```mermaid
 xychart-beta
     title "Dyalwayshappy/Spice 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 245 --> 249
-    line [246, 247, 248, 247, 246, 246]
+    line [246, 247, 248, 247, 246, 247]
 ```
 
-2026-11-23 246 → 2026-12-22 246（+0）
+2026-11-24 246 → 2026-12-23 247（+1）
 
 
 ---

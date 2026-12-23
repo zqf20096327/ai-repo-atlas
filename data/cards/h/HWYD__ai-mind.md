@@ -1,6 +1,6 @@
 # HWYD/ai-mind
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/HWYD/ai-mind) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HWYD/ai-mind) · 个人维护 · 中文 README
 
 **面向开发者的 AI Runtime 骨架：验证聊天应用的分层与受控执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HWYD/ai-mind 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-11-23 20 → 2026-12-22 19（-1）
+2026-11-24 20 → 2026-12-23 19（-1）
 
 
 ---

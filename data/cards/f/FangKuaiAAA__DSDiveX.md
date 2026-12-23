@@ -1,6 +1,6 @@
 # FangKuaiAAA/DSDiveX
 
-⭐ 25 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/FangKuaiAAA/DSDiveX) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/FangKuaiAAA/DSDiveX) · 个人维护 · 中文 README
 
 **macOS 电脑操作 Agent：截图轮次驱动 LLM 操控桌面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FangKuaiAAA/DSDiveX 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 24 --> 40
+    line [25, 39]
 ```
 
-2026-12-21 25 → 2026-12-22 25（+0）
+2026-12-21 25 → 2026-12-23 39（+14）
 
 
 ---

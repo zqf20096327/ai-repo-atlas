@@ -1,6 +1,6 @@
 # kotobarsik/openchamber-ru-installer
 
-⭐ 19 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/kotobarsik/openchamber-ru-installer) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/kotobarsik/openchamber-ru-installer) · 个人维护
 
 **为 OpenChamber 桌面版安装俄语界面翻译的 Windows 安装器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kotobarsik/openchamber-ru-installer 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 12 --> 20
-    line [14, 13, 14, 16, 18, 19, 19]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 12 --> 21
+    line [14, 13, 14, 16, 18, 19, 20]
 ```
 
-2026-11-23 14 → 2026-12-22 19（+5）
+2026-11-24 14 → 2026-12-23 20（+6）
 
 
 ---

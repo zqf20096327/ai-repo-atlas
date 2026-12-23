@@ -1,6 +1,6 @@
 # lancedb/vectordb-recipes
 
-⭐ 994 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/lancedb/vectordb-recipes) · 组织维护
+⭐ 993 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/lancedb/vectordb-recipes) · 组织维护
 
 **面向 GenAI 开发者的多模态/RAG/Agent 示例与教程合集**
 
@@ -46,12 +46,12 @@ LanceDB 团队维护的示例与教程仓库：以 LanceDB（开源无服务器�
 ```mermaid
 xychart-beta
     title "lancedb/vectordb-recipes 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 993 --> 996
-    line [994, 995, 994, 994]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 992 --> 996
+    line [994, 995, 994, 993]
 ```
 
-2026-11-23 994 → 2026-12-22 994（+0）
+2026-11-24 994 → 2026-12-23 993（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # SAP/custom-agentic-cookbook
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/SAP/custom-agentic-cookbook) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/SAP/custom-agentic-cookbook) · 组织维护
 
 **为开发者在 SAP BTP 上构建自定义 AI Agent 的菜谱集**
 
@@ -46,12 +46,12 @@ SAP 维护的 Cookbook，提供菜谱、可运行样例与 Agent Skills，用于
 ```mermaid
 xychart-beta
     title "SAP/custom-agentic-cookbook 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-22 10（+0）
+2026-12-16 10 → 2026-12-23 10（+0）
 
 
 ---

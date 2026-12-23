@@ -1,6 +1,6 @@
 # PotterSkxawng/chat-unleashed
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/PotterSkxawng/chat-unleashed) · 个人维护
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/PotterSkxawng/chat-unleashed) · 个人维护
 
 **让 ChatGPT 经 MCP 隧道操作本地 Apple Silicon Mac 的开源服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PotterSkxawng/chat-unleashed 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-22 3（+0）
+2026-12-14 3 → 2026-12-23 3（+0）
 
 
 ---

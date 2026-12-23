@@ -1,6 +1,6 @@
 # RavanaYogan/kumbha
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/RavanaYogan/kumbha) · [官网](https://ravanayogan.github.io/projects/#kumbha) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/RavanaYogan/kumbha) · [官网](https://ravanayogan.github.io/projects/#kumbha) · 个人维护
 
 **Windows 离线语音助手：唤醒词+本地 Qwen3 执行语音命令**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RavanaYogan/kumbha 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-19 4 → 2026-12-22 4（+0）
+2026-12-19 4 → 2026-12-23 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # purahan/ros2_lingua
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/purahan/ros2_lingua) · [官网](https://purahan.github.io/ros2_lingua/) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/purahan/ros2_lingua) · [官网](https://purahan.github.io/ros2_lingua/) · 个人维护
 
 **把自然语言指令接地为 ROS 2 机器人执行计划的 LLM 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "purahan/ros2_lingua 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

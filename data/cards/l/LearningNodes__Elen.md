@@ -1,6 +1,6 @@
 # LearningNodes/Elen
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/LearningNodes/Elen) · [官网](https://elen.learningnodes.com) · 组织维护
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/LearningNodes/Elen) · [官网](https://elen.learningnodes.com) · 组织维护
 
 **为 AI 编码 agent 记录决策、检索先例的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Elen 是一个开源 MCP 服务器，记录编码 agent 做出的决策及其约
 ```mermaid
 xychart-beta
     title "LearningNodes/Elen 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-22"]
+    x-axis ["2026-12-02", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-02 10 → 2026-12-22 10（+0）
+2026-12-02 10 → 2026-12-23 10（+0）
 
 
 ---

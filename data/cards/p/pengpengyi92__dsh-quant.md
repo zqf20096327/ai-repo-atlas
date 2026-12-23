@@ -1,6 +1,6 @@
 # pengpengyi92/dsh-quant
 
-⭐ 81 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护 · 中文 README
 
 **面向 AI agent 的量化研究插件工具集（59 个 quant 工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pengpengyi92/dsh-quant 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 74 --> 82
-    line [75, 76, 77, 78, 79, 80, 81, 81]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 74 --> 83
+    line [75, 76, 77, 78, 79, 80, 81, 82]
 ```
 
-2026-11-23 75 → 2026-12-22 81（+6）
+2026-11-24 75 → 2026-12-23 82（+7）
 
 
 ---

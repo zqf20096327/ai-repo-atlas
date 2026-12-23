@@ -1,6 +1,6 @@
 # oubeyd123/photo_search
 
-⭐ 10 · Python · 推送 2026-06-06 · [GitHub](https://github.com/oubeyd123/photo_search) · 个人维护
+⭐ 11 · Python · 推送 2026-06-06 · [GitHub](https://github.com/oubeyd123/photo_search) · 个人维护
 
 **本地隐私照片库的自然语言/人脸图像搜索桌面应用**
 
@@ -46,12 +46,12 @@ Electron + FastAPI 构建的本地照片搜索应用：用 CLIP ViT-B/32 实现�
 ```mermaid
 xychart-beta
     title "oubeyd123/photo_search 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 11（+1）
 
 
 ---

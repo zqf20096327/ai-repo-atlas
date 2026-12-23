@@ -1,6 +1,6 @@
 # wwhenxuan/PySDKit
 
-⭐ 228 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/wwhenxuan/PySDKit) · [官网](https://pysdkit.readthedocs.io/en/stable/index.html) · 个人维护
+⭐ 229 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/wwhenxuan/PySDKit) · [官网](https://pysdkit.readthedocs.io/en/stable/index.html) · 个人维护
 
 **面向信号分解算法的 Python 库：一维/多维信号与图像分解**
 
@@ -45,12 +45,12 @@ Python 信号分解算法库，收录 EMD、VMD、MVMD、SSA、EWT 等 30 余种
 ```mermaid
 xychart-beta
     title "wwhenxuan/PySDKit 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 225 --> 229
-    line [226, 227, 228, 228]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 225 --> 230
+    line [226, 227, 228, 229]
 ```
 
-2026-11-23 226 → 2026-12-22 228（+2）
+2026-11-24 226 → 2026-12-23 229（+3）
 
 
 ---

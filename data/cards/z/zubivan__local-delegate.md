@@ -45,12 +45,12 @@ ldg 是单一 Rust 二进制，同时作为 MCP 服务器与 CLI：向 Claude Co
 ```mermaid
 xychart-beta
     title "zubivan/local-delegate 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-14 7 → 2026-12-22 7（+0）
+2026-12-14 7 → 2026-12-23 7（+0）
 
 
 ---

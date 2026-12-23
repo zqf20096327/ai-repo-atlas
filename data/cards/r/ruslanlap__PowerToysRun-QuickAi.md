@@ -1,6 +1,6 @@
 # ruslanlap/PowerToysRun-QuickAi
 
-⭐ 21 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ruslanlap/PowerToysRun-QuickAi) · [官网](https://ruslanlap.github.io/ruslanlap_buymeacoffe/) · 个人维护
+⭐ 21 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ruslanlap/PowerToysRun-QuickAi) · [官网](https://ruslanlap.github.io/ruslanlap_buymeacoffe/) · 个人维护
 
 **Windows PowerToys Run 的 AI 问答插件：快捷键即时获取多供应商 AI 回答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruslanlap/PowerToysRun-QuickAi 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 21（+1）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

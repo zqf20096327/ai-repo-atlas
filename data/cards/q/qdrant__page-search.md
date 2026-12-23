@@ -1,6 +1,6 @@
 # qdrant/page-search
 
-⭐ 161 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
+⭐ 161 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/qdrant/page-search) · 组织维护
 
 **为文档站点提供语义搜索服务与 MCP/Markdown 接口**
 
@@ -46,12 +46,12 @@ Qdrant 官网背后运行的语义搜索系统，由两部分组成：Rust 编�
 ```mermaid
 xychart-beta
     title "qdrant/page-search 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
     y-axis "stars" 159 --> 162
     line [160, 161, 161]
 ```
 
-2026-11-23 160 → 2026-12-22 161（+1）
+2026-11-24 160 → 2026-12-23 161（+1）
 
 
 ---

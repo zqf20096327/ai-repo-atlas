@@ -1,6 +1,6 @@
 # realchendahuang/dsh-provider-studio
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/realchendahuang/dsh-provider-studio) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/realchendahuang/dsh-provider-studio) · 个人维护 · 中文 README
 
 **为 DSH 用户管理 LLM 供应商配置与 API 密钥的插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）的供应商管理插件，替换内置 Models 设置�
 ```mermaid
 xychart-beta
     title "realchendahuang/dsh-provider-studio 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangjue520/sd-webui-zh-tag-autocomplete
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/wangjue520/sd-webui-zh-tag-autocomplete) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/wangjue520/sd-webui-zh-tag-autocomplete) · 个人维护 · 中文 README
 
 **给 SD WebUI 用户的中文打标扩展：中文补全 Danbooru 标签并中译英**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangjue520/sd-webui-zh-tag-autocomplete 星数(近 6 点)"
-    x-axis ["2026-10-26", "2026-10-28", "2026-11-08", "2026-11-21", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-10-26", "2026-10-28", "2026-11-08", "2026-11-21", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 11
     line [3, 4, 5, 6, 10, 10]
 ```
 
-2026-10-26 3 → 2026-12-22 10（+7）
+2026-10-26 3 → 2026-12-23 10（+7）
 
 
 ---

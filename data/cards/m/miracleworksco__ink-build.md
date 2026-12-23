@@ -1,6 +1,6 @@
 # miracleworksco/ink-build
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/miracleworksco/ink-build) · [官网](https://ink.build) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/miracleworksco/ink-build) · [官网](https://ink.build) · 组织维护
 
 **面向 AI agent 的开源硬件设计桌面应用**
 
@@ -46,12 +46,12 @@ Ink Build 是一个开源硬件设计应用，用户通过编码 agent（如 Cla
 ```mermaid
 xychart-beta
     title "miracleworksco/ink-build 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/predictingthepast
 
-⭐ 224 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/google-deepmind/predictingthepast) · 组织维护
+⭐ 224 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/predictingthepast) · 组织维护
 
 **古文本修复与断代归因的生成神经网络（Aeneas）**
 
@@ -46,12 +46,12 @@ Google DeepMind 等机构发布的 Aeneas 模型官方代码库：面向拉丁�
 ```mermaid
 xychart-beta
     title "google-deepmind/predictingthepast 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-23"]
     y-axis "stars" 219 --> 225
     line [220, 221, 222, 223, 224, 224]
 ```
 
-2026-11-23 220 → 2026-12-22 224（+4）
+2026-11-24 220 → 2026-12-23 224（+4）
 
 
 ---

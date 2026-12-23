@@ -1,6 +1,6 @@
 # geekwenjie/SmartJavaAI
 
-⭐ 946 · Java · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/geekwenjie/SmartJavaAI) · [官网](http://smartjavaai.cn) · 个人维护 · 中文 README
+⭐ 947 · Java · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/geekwenjie/SmartJavaAI) · [官网](http://smartjavaai.cn) · 个人维护 · 中文 README
 
 **面向 Java 开发者的离线 AI 算法工具箱：人脸/检测/OCR/语音开箱即用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geekwenjie/SmartJavaAI 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 940 --> 947
-    line [941, 942, 941, 942, 944, 946, 945, 946, 946]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 940 --> 948
+    line [941, 942, 941, 942, 944, 946, 945, 946, 947]
 ```
 
-2026-11-23 941 → 2026-12-22 946（+5）
+2026-11-24 941 → 2026-12-23 947（+6）
 
 
 ---

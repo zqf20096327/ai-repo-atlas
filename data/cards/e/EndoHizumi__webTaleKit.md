@@ -1,6 +1,6 @@
 # EndoHizumi/webTaleKit
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EndoHizumi/webTaleKit) · [官网](https://endohizumi.github.io/webTaleKit/) · 个人维护 · 中文 README
+⭐ 61 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EndoHizumi/webTaleKit) · [官网](https://endohizumi.github.io/webTaleKit/) · 个人维护 · 中文 README
 
 **用 HTML/CSS/JS 自定义 UI 的视觉小说游戏引擎**
 
@@ -46,12 +46,12 @@ TypeScript/JavaScript 编写的视觉小说游戏引擎，UI 可用普通 HTML/C
 ```mermaid
 xychart-beta
     title "EndoHizumi/webTaleKit 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-11-23 60 → 2026-12-22 61（+1）
+2026-11-24 60 → 2026-12-23 61（+1）
 
 
 ---

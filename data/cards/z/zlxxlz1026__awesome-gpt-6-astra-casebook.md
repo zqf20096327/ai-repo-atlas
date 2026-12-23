@@ -1,6 +1,6 @@
 # zlxxlz1026/awesome-gpt-6-astra-casebook
 
-⭐ 20 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zlxxlz1026/awesome-gpt-6-astra-casebook) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/zlxxlz1026/awesome-gpt-6-astra-casebook) · 个人维护 · 中文 README
 
 **GPT-6 Astra 实战案例与提示词策展清单（61 例，7 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zlxxlz1026/awesome-gpt-6-astra-casebook 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 20, 20]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 20, 21]
 ```
 
-2026-11-23 17 → 2026-12-22 20（+3）
+2026-11-24 17 → 2026-12-23 21（+4）
 
 
 ---

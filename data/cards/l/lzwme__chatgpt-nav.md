@@ -1,6 +1,6 @@
 # lzwme/chatgpt-nav
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lzwme/chatgpt-nav) · [官网](https://lzw.me/x/chatgpt-sites/) · 个人维护 · 中文 README
+⭐ 77 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lzwme/chatgpt-nav) · [官网](https://lzw.me/x/chatgpt-sites/) · 个人维护 · 中文 README
 
 **面向 AI 应用使用者的在线工具网址导航清单（917 个站点）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lzwme/chatgpt-nav 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77]
 ```
 
-2026-11-23 75 → 2026-12-22 76（+1）
+2026-11-24 75 → 2026-12-23 77（+2）
 
 
 ---

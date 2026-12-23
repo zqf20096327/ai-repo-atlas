@@ -1,6 +1,6 @@
 # benthecarman/spellbreaker
 
-⭐ 133 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
+⭐ 154 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
 
 **开放权重 LLM 去审查训练与held-out评测的 CLI 流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "benthecarman/spellbreaker 星数(近 11 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 41 --> 141
-    line [49, 64, 73, 78, 89, 114, 119, 122, 127, 131, 133]
+    title "benthecarman/spellbreaker 星数(近 12 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 39 --> 164
+    line [49, 64, 73, 78, 89, 114, 119, 122, 127, 131, 133, 154]
 ```
 
-2026-12-10 49 → 2026-12-22 133（+84）
+2026-12-10 49 → 2026-12-23 154（+105）
 
 
 ---

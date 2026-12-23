@@ -47,12 +47,12 @@ m-gpux 将 Modal 的 Sandboxes、Functions、Volumes 等原语封装为 CLI 工�
 ```mermaid
 xychart-beta
     title "PuxHocDL/m-gpux 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

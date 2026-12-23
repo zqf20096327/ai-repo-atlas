@@ -1,6 +1,6 @@
 # postory-io/postory
 
-⭐ 58 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
+⭐ 77 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
 **自托管 AI 社媒排程器：AI 生成帖子/视频/图片并统一排期发布**
 
@@ -46,13 +46,13 @@ Postory 是开源（AGPL-3.0）社交媒体排程与内容创建工具，支持 
 
 ```mermaid
 xychart-beta
-    title "postory-io/postory 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 39 --> 59
-    line [40, 58]
+    title "postory-io/postory 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 37 --> 80
+    line [40, 58, 77]
 ```
 
-2026-12-21 40 → 2026-12-22 58（+18）
+2026-12-21 40 → 2026-12-23 77（+37）
 
 
 ---

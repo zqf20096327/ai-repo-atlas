@@ -1,6 +1,6 @@
 # tabtin-ai/TabTin
 
-⭐ 459 · TypeScript · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/tabtin-ai/TabTin) · [官网](https://www.tabtin.com/) · 组织维护 · 中文 README
+⭐ 460 · TypeScript · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/tabtin-ai/TabTin) · [官网](https://www.tabtin.com/) · 组织维护 · 中文 README
 
 **人与多 Agent 团队协作平台：让 Agent 参与真实工作并支持任务交接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tabtin-ai/TabTin 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 456 --> 460
-    line [457, 458, 457, 459, 459]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 456 --> 461
+    line [457, 458, 457, 459, 460]
 ```
 
-2026-11-23 457 → 2026-12-22 459（+2）
+2026-11-24 457 → 2026-12-23 460（+3）
 
 
 ---

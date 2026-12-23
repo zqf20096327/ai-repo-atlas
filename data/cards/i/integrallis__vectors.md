@@ -1,6 +1,6 @@
 # integrallis/vectors
 
-⭐ 18 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/integrallis/vectors) · [官网](https://integrallis.github.io/vectors/) · 组织维护
+⭐ 18 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/integrallis/vectors) · [官网](https://integrallis.github.io/vectors/) · 组织维护
 
 **JVM 应用内嵌的向量搜索与持久化库，免独立向量数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "integrallis/vectors 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow
 
-⭐ 95 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 99 · 推送 2026-12-03 · [GitHub](https://github.com/jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向出海团队的 OpenAI Dots 与 AI Agent 工作流介绍文章**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow 星数(近 11 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 7 --> 103
-    line [15, 24, 35, 44, 60, 82, 90, 85, 84, 86, 95]
+    title "jmarianodaa-ctrl/openai-dots-ai-agent-automation-overseas-business-workflow 星数(近 12 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 7 --> 107
+    line [15, 24, 35, 44, 60, 82, 90, 85, 84, 86, 95, 99]
 ```
 
-2026-12-04 15 → 2026-12-22 95（+80）
+2026-12-04 15 → 2026-12-23 99（+84）
 
 
 ---

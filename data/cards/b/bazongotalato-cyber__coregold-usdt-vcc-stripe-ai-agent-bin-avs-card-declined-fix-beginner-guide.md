@@ -1,6 +1,6 @@
 # bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide
 
-⭐ 18 · 推送 2026-12-18 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 23 · 推送 2026-12-18 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手讲解用 CoreGold 虚拟卡解决 AI 服务 Stripe 支付被拒的教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
-    y-axis "stars" 7 --> 19
-    line [8, 18]
+    title "bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 7 --> 24
+    line [8, 18, 23]
 ```
 
-2026-12-19 8 → 2026-12-22 18（+10）
+2026-12-19 8 → 2026-12-23 23（+15）
 
 
 ---

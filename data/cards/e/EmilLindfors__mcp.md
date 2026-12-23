@@ -1,6 +1,6 @@
 # EmilLindfors/mcp
 
-⭐ 18 · Rust · 推送 2026-12-21 · [GitHub](https://github.com/EmilLindfors/mcp) · [官网](https://crates.io/crates/mcp_rs) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EmilLindfors/mcp) · [官网](https://crates.io/crates/mcp_rs) · 个人维护
 
 **面向微控制器的 Rust MCP 协议实现栈**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EmilLindfors/mcp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-21 18 → 2026-12-22 18（+0）
+2026-12-21 18 → 2026-12-23 18（+0）
 
 
 ---

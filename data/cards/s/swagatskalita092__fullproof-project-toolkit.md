@@ -1,6 +1,6 @@
 # swagatskalita092/fullproof-project-toolkit
 
-⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/swagatskalita092/fullproof-project-toolkit) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/swagatskalita092/fullproof-project-toolkit) · 个人维护
 
 **为求职者自动构建并验证作品集项目的 Claude agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swagatskalita092/fullproof-project-toolkit 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 5 --> 13
+    line [6, 12]
 ```
 
-2026-12-21 6 → 2026-12-22 6（+0）
+2026-12-21 6 → 2026-12-23 12（+6）
 
 
 ---

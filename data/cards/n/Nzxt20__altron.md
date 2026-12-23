@@ -1,6 +1,6 @@
 # Nzxt20/altron
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Nzxt20/altron) · [官网](https://github.com/Nzxt20/altron/releases/tag/v3.0.0) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nzxt20/altron) · [官网](https://github.com/Nzxt20/altron/releases/tag/v3.0.0) · 个人维护
 
 **macOS 刘海处的语音 AI 助手，可离线控制 Mac**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nzxt20/altron 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

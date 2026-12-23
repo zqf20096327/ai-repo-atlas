@@ -1,6 +1,6 @@
 # realchendahuang/cleanyourdroid
 
-⭐ 4 · CSS · MIT · 推送 2026-12-14 · [GitHub](https://github.com/realchendahuang/cleanyourdroid) · 个人维护 · 中文 README
+⭐ 4 · CSS · MIT · 推送 2026-12-22 · [GitHub](https://github.com/realchendahuang/cleanyourdroid) · [官网](https://realchendahuang.github.io/cleanyourdroid/) · 个人维护 · 中文 README
 
 **免 Root Android 设备的 AI 引导 ADB 精简优化工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "realchendahuang/cleanyourdroid 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-22 4（+0）
+2026-12-18 4 → 2026-12-23 4（+0）
 
 
 ---

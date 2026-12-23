@@ -1,6 +1,6 @@
 # TwillAI/agentbox-sdk
 
-⭐ 166 · TypeScript · 推送 2026-10-14 · [GitHub](https://github.com/TwillAI/agentbox-sdk) · [官网](https://twill.ai) · 组织维护
+⭐ 165 · TypeScript · 推送 2026-10-14 · [GitHub](https://github.com/TwillAI/agentbox-sdk) · [官网](https://twill.ai) · 组织维护
 
 **在沙箱中运行 AI 编码代理的 TypeScript SDK，统一 API 切换代理与沙箱**
 
@@ -46,12 +46,12 @@ AgentBox 是一个开源 TypeScript SDK，用于在沙箱环境中运行 AI 编�
 ```mermaid
 xychart-beta
     title "TwillAI/agentbox-sdk 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 165 --> 167
-    line [166, 166]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 164 --> 167
+    line [166, 165]
 ```
 
-2026-11-23 166 → 2026-12-22 166（+0）
+2026-11-24 166 → 2026-12-23 165（-1）
 
 
 ---

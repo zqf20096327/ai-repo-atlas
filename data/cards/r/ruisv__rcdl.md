@@ -1,6 +1,6 @@
 # ruisv/rcdl
 
-⭐ 85 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ruisv/rcdl) · 组织维护 · 中文 README
+⭐ 91 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ruisv/rcdl) · 组织维护 · 中文 README
 
 **RK3588 NPU 上的 C++/Python 通用 AI 开发框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ruisv/rcdl 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 84 --> 86
-    line [85, 85]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 84 --> 92
+    line [85, 91]
 ```
 
-2026-12-21 85 → 2026-12-22 85（+0）
+2026-12-21 85 → 2026-12-23 91（+6）
 
 
 ---

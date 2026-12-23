@@ -1,6 +1,6 @@
 # yangdcm/dsh-expert-team
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yangdcm/dsh-expert-team) · [官网](https://dsh-plugin.org/zh/plugins/yangdcm/dsh-expert-team) · 个人维护 · 中文 README
 
 **给中小团队/接单者的多角色 agent 团队插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangdcm/dsh-expert-team 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 19 --> 27
-    line [20, 21, 22, 24, 25, 26, 26]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 19 --> 28
+    line [20, 21, 22, 24, 25, 26, 27]
 ```
 
-2026-11-23 20 → 2026-12-22 26（+6）
+2026-11-24 20 → 2026-12-23 27（+7）
 
 
 ---

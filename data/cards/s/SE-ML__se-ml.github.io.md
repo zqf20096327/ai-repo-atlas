@@ -1,6 +1,6 @@
 # SE-ML/se-ml.github.io
 
-⭐ 17 · HTML · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SE-ML/se-ml.github.io) · [官网](https://se-ml.github.io) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SE-ML/se-ml.github.io) · [官网](https://se-ml.github.io) · 组织维护
 
 **Software Engineering for Machine Learning 社区主页（Jekyll 站点）**
 
@@ -43,12 +43,12 @@ SE-ML 组织的项目官网源码仓库，基于 Jekyll 静态站点生成器构
 ```mermaid
 xychart-beta
     title "SE-ML/se-ml.github.io 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

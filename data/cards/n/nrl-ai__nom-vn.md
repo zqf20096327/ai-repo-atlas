@@ -1,6 +1,6 @@
 # nrl-ai/nom-vn
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/nrl-ai/nom-vn) · [官网](https://nom-vn.nrl.ai/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-08-16 · [GitHub](https://github.com/nrl-ai/nom-vn) · [官网](https://nom-vn.nrl.ai/) · 组织维护
 
 **越南语 AI 工具包：本地优先的越南语 RAG、OCR、声调恢复管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nrl-ai/nom-vn 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 14（+1）
 
 
 ---

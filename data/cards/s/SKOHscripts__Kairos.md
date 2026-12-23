@@ -1,6 +1,6 @@
 # SKOHscripts/Kairos
 
-⭐ 32 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
+⭐ 33 · Kotlin · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/SKOHscripts/Kairos) · [官网](https://skohscripts.github.io/Kairos/) · 个人维护
 
 **离线优先任务管理应用，自动排序并推荐当下该做什么**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SKOHscripts/Kairos 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 20 --> 33
-    line [21, 23, 24, 25, 26, 27, 29, 31, 32]
+    title "SKOHscripts/Kairos 星数(近 10 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 20 --> 34
+    line [21, 23, 24, 25, 26, 27, 29, 31, 32, 33]
 ```
 
-2026-11-23 21 → 2026-12-22 32（+11）
+2026-11-24 21 → 2026-12-23 33（+12）
 
 
 ---

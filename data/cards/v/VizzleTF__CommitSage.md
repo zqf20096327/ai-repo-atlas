@@ -1,6 +1,6 @@
 # VizzleTF/CommitSage
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/VizzleTF/CommitSage) · [官网](https://marketplace.visualstudio.com/items?itemName=VizzleTF.geminicommit) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/VizzleTF/CommitSage) · [官网](https://marketplace.visualstudio.com/items?itemName=VizzleTF.geminicommit) · 个人维护
 
 **用 AI 从 Git 改动生成 commit 信息的 VS Code 扩展**
 
@@ -45,12 +45,12 @@ VS Code 扩展，读取暂存的 diff，经用户选择的 AI 提供商生成 co
 ```mermaid
 xychart-beta
     title "VizzleTF/CommitSage 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-23 53 → 2026-12-22 53（+0）
+2026-11-24 53 → 2026-12-23 53（+0）
 
 
 ---

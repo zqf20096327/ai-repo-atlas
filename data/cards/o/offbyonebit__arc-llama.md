@@ -1,6 +1,6 @@
 # offbyonebit/arc-llama
 
-⭐ 22 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/offbyonebit/arc-llama) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/offbyonebit/arc-llama) · 个人维护
 
 **给 Intel Arc GPU 用户提供一条命令运行本地 LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "offbyonebit/arc-llama 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-23"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-23 20 → 2026-12-22 22（+2）
+2026-11-24 20 → 2026-12-23 22（+2）
 
 
 ---

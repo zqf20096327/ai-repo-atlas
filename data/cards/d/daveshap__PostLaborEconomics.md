@@ -1,6 +1,6 @@
 # daveshap/PostLaborEconomics
 
-⭐ 166 · Python · CC0-1.0 · 推送 2026-10-26 · [GitHub](https://github.com/daveshap/PostLaborEconomics) · [官网](https://daveshap.github.io/PostLaborEconomics/) · 个人维护
+⭐ 166 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/daveshap/PostLaborEconomics) · [官网](https://daveshap.github.io/PostLaborEconomics/) · 个人维护
 
 **后劳动经济学研究资料库：103 篇报告与图表供公开查阅**
 
@@ -45,12 +45,12 @@ David Shapiro 的个人研究仓库，为其多本书籍（含 Labor Zero）收�
 ```mermaid
 xychart-beta
     title "daveshap/PostLaborEconomics 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-15", "2026-12-23"]
     y-axis "stars" 162 --> 167
     line [163, 164, 165, 166, 166]
 ```
 
-2026-11-23 163 → 2026-12-22 166（+3）
+2026-11-24 163 → 2026-12-23 166（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # NiharShrotri/llm-wiki
 
-⭐ 58 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/NiharShrotri/llm-wiki) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/NiharShrotri/llm-wiki) · 个人维护
 
 **本地 LLM 维护的个人知识库：把文档编译成可查询的 Obsidian wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NiharShrotri/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-11-23 58 → 2026-12-22 58（+0）
+2026-11-24 58 → 2026-12-23 59（+1）
 
 
 ---

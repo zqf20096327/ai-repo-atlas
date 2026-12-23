@@ -1,6 +1,6 @@
 # atcXiGua/ai-frontier-forge
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/atcXiGua/ai-frontier-forge) · [官网](https://atcxigua.github.io/ai-frontier-forge/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/atcXiGua/ai-frontier-forge) · [官网](https://atcxigua.github.io/ai-frontier-forge/) · 个人维护 · 中文 README
 
 **给 AI Agent 工程学习者的结构化知识库与模拟面试台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "atcXiGua/ai-frontier-forge 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-22 3（+0）
+2026-12-17 3 → 2026-12-23 3（+0）
 
 
 ---

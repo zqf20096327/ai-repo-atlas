@@ -1,6 +1,6 @@
 # arbrain-ai/arbrain
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/arbrain-ai/arbrain) · [官网](https://arbrain.ai) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/arbrain-ai/arbrain) · [官网](https://arbrain.ai) · 个人维护
 
 **个人 AI 二脑：Agent 帮你定目标、排计划并执行复盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arbrain-ai/arbrain 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # supabase/supabase-py
 
-⭐ 2,648 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
+⭐ 2,648 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/supabase/supabase-py) · [官网](https://supabase.com/docs/reference/python) · 组织维护
 
 **Python 开发者的 Supabase SDK：从 Python 查询 Postgres 与鉴权**
 
@@ -46,13 +46,13 @@ Supabase 官方 Python 库的 monorepo，包含 supabase、realtime、supabase_f
 
 ```mermaid
 xychart-beta
-    title "supabase/supabase-py 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-22"]
+    title "supabase/supabase-py 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2637 --> 2649
-    line [2638, 2639, 2638, 2639, 2643, 2642, 2643, 2644, 2645, 2646, 2647, 2648]
+    line [2638, 2639, 2638, 2639, 2643, 2642, 2643, 2644, 2645, 2646, 2647, 2648, 2648]
 ```
 
-2026-11-23 2,638 → 2026-12-22 2,648（+10）
+2026-11-24 2,638 → 2026-12-23 2,648（+10）
 
 
 ---

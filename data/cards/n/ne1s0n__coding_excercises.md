@@ -1,6 +1,6 @@
 # ne1s0n/coding_excercises
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ne1s0n/coding_excercises) · 个人维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ne1s0n/coding_excercises) · 个人维护
 
 **面向生物学家深度学习课程的教学资料库**
 
@@ -45,12 +45,12 @@ Physalia 课程《Introduction to deep learning for biologists》的公开配套
 ```mermaid
 xychart-beta
     title "ne1s0n/coding_excercises 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-23 26 → 2026-12-22 27（+1）
+2026-11-24 26 → 2026-12-23 28（+2）
 
 
 ---

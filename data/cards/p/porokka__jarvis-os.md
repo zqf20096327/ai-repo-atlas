@@ -1,6 +1,6 @@
 # porokka/jarvis-os
 
-⭐ 25 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/porokka/jarvis-os) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/porokka/jarvis-os) · 个人维护
 
 **全本地多模型 AI 助手系统，带技能模块与家庭自动化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "porokka/jarvis-os 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
     y-axis "stars" 24 --> 27
-    line [26, 25, 25]
+    line [26, 25, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 25（-1）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

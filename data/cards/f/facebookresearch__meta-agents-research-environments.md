@@ -1,6 +1,6 @@
 # facebookresearch/meta-agents-research-environments
 
-⭐ 601 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/facebookresearch/meta-agents-research-environments) · [官网](https://facebookresearch.github.io/meta-agents-research-environments/) · 组织维护
+⭐ 603 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/facebookresearch/meta-agents-research-environments) · [官网](https://facebookresearch.github.io/meta-agents-research-environments/) · 组织维护
 
 **供研究者在动态场景中评测 AI agent 的平台**
 
@@ -44,13 +44,13 @@ Meta 开源的 agent 评测平台：在随时间演化、含动态事件的环�
 
 ```mermaid
 xychart-beta
-    title "facebookresearch/meta-agents-research-environments 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 581 --> 602
-    line [582, 585, 587, 586, 588, 590, 593, 594, 596, 597, 599, 598, 600, 601]
+    title "facebookresearch/meta-agents-research-environments 星数(近 15 点)"
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 580 --> 605
+    line [582, 585, 587, 586, 588, 590, 593, 594, 596, 597, 599, 598, 600, 601, 603]
 ```
 
-2026-11-23 582 → 2026-12-22 601（+19）
+2026-11-24 582 → 2026-12-23 603（+21）
 
 
 ---

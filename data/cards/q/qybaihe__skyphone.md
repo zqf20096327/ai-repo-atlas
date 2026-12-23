@@ -1,6 +1,6 @@
 # qybaihe/skyphone
 
-⭐ 348 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
+⭐ 767 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
 
 **用语音/文本让 ChatGPT Skydive 实时操控 Android/iPhone 的 Rust CLI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qybaihe/skyphone 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 347 --> 349
-    line [348, 348]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 307 --> 808
+    line [348, 767]
 ```
 
-2026-12-21 348 → 2026-12-22 348（+0）
+2026-12-21 348 → 2026-12-23 767（+419）
 
 
 ---

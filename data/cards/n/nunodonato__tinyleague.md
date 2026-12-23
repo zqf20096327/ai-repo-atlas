@@ -1,6 +1,6 @@
 # nunodonato/tinyleague
 
-⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nunodonato/tinyleague) · [官网](https://tinyleague.org) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/nunodonato/tinyleague) · [官网](https://tinyleague.org) · 个人维护
 
 **近期小型开源权重模型的基准测试分数知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nunodonato/tinyleague 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 6, 7, 8, 9, 10, 10]
+    x-axis ["2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 5, 6, 7, 8, 9, 10, 11]
 ```
 
-2026-12-02 3 → 2026-12-22 10（+7）
+2026-12-02 3 → 2026-12-23 11（+8）
 
 
 ---

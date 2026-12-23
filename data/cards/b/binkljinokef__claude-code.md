@@ -1,6 +1,6 @@
 # binkljinokef/claude-code
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/binkljinokef/claude-code) · [官网](https://binkljinokef.github.io/claude-code/) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/binkljinokef/claude-code) · [官网](https://binkljinokef.github.io/claude-code/) · 个人维护
 
 **面向 Claude Code 用户的配置生成与技能审计 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "binkljinokef/claude-code 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-21 11 → 2026-12-22 11（+0）
+2026-12-21 11 → 2026-12-23 11（+0）
 
 
 ---

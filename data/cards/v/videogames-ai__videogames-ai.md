@@ -1,6 +1,6 @@
 # videogames-ai/videogames-ai
 
-⭐ 42 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/videogames-ai/videogames-ai) · [官网](https://www.videogames.ai) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/videogames-ai/videogames-ai) · [官网](https://www.videogames.ai) · 组织维护
 
 **在复古游戏上训练对战智能体的 Python SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "videogames-ai/videogames-ai 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-23"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-12-20 42 → 2026-12-22 42（+0）
+2026-12-20 42 → 2026-12-23 42（+0）
 
 
 ---

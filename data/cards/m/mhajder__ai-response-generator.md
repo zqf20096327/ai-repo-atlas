@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mhajder/ai-response-generator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-22"]
+    title "mhajder/ai-response-generator 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-23"]
     y-axis "stars" 11 --> 14
-    line [13, 12]
+    line [13, 12, 12]
 ```
 
-2026-11-26 13 → 2026-12-22 12（-1）
+2026-11-26 13 → 2026-12-23 12（-1）
 
 
 ---

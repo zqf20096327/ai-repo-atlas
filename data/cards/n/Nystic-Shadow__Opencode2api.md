@@ -46,12 +46,12 @@ OpenCode2API 将标准 OpenAI（/v1/chat/completions）与 Anthropic（/v1/messa
 ```mermaid
 xychart-beta
     title "Nystic-Shadow/Opencode2api 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-19", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

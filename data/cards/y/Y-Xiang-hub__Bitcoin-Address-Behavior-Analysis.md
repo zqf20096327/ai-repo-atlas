@@ -46,12 +46,12 @@ IEEE TIFS 论文 BABD 的配套源码：从 BTC.com 采集比特币账本数据�
 ```mermaid
 xychart-beta
     title "Y-Xiang-hub/Bitcoin-Address-Behavior-Analysis 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-23 31 → 2026-12-22 31（+0）
+2026-11-24 31 → 2026-12-23 31（+0）
 
 
 ---

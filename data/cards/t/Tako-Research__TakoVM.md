@@ -1,6 +1,6 @@
 # Tako-Research/TakoVM
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Tako-Research/TakoVM) · [官网](https://tako-research.github.io/TakoVM/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Tako-Research/TakoVM) · [官网](https://tako-research.github.io/TakoVM/) · 组织维护
 
 **为 AI agent 提供安全代码执行与文件系统的自托管平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tako-Research/TakoVM 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
     y-axis "stars" 89 --> 92
     line [90, 91, 91]
 ```
 
-2026-11-23 90 → 2026-12-22 91（+1）
+2026-11-24 90 → 2026-12-23 91（+1）
 
 
 ---

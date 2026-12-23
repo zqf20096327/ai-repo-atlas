@@ -1,6 +1,6 @@
 # SciML/ModelingToolkitNeuralNets.jl
 
-⭐ 43 · Julia · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
+⭐ 43 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SciML/ModelingToolkitNeuralNets.jl) · [官网](https://docs.sciml.ai/ModelingToolkitNeuralNets/stable/) · 组织维护
 
 **面向科研的 Julia 库：在符号建模系统中嵌入神经网络求解 UDE**
 
@@ -45,12 +45,12 @@ ModelingToolkitNeuralNets.jl 是一个 Julia 包，用于创建类似 MTKStandar
 ```mermaid
 xychart-beta
     title "SciML/ModelingToolkitNeuralNets.jl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-23 43 → 2026-12-22 43（+0）
+2026-11-24 43 → 2026-12-23 43（+0）
 
 
 ---

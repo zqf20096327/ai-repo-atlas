@@ -1,6 +1,6 @@
 # planetf1/otelite
 
-⭐ 102 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/planetf1/otelite) · [官网](https://github.com/planetf1/otelite) · 个人维护
+⭐ 103 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/planetf1/otelite) · [官网](https://github.com/planetf1/otelite) · 个人维护
 
 **本地 LLM 开发用的轻量 OpenTelemetry 接收与可视化工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "planetf1/otelite 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-18", "2026-12-23"]
     y-axis "stars" 98 --> 104
-    line [99, 100, 101, 102, 103, 102, 102]
+    line [99, 100, 101, 102, 103, 102, 103]
 ```
 
-2026-11-23 99 → 2026-12-22 102（+3）
+2026-11-24 99 → 2026-12-23 103（+4）
 
 
 ---

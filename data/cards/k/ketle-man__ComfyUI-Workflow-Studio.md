@@ -1,6 +1,6 @@
 # ketle-man/ComfyUI-Workflow-Studio
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ketle-man/ComfyUI-Workflow-Studio) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ketle-man/ComfyUI-Workflow-Studio) · 个人维护 · 中文 README
 
 **ComfyUI 的工作流与素材管理、批量生成插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ketle-man/ComfyUI-Workflow-Studio 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-22"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 22]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
+    y-axis "stars" 19 --> 24
+    line [20, 21, 22, 23]
 ```
 
-2026-11-23 20 → 2026-12-22 22（+2）
+2026-11-24 20 → 2026-12-23 23（+3）
 
 
 ---

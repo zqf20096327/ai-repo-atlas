@@ -1,6 +1,6 @@
 # lumibrew/EditDJI
 
-⭐ 34 · Python · 推送 2026-12-18 · [GitHub](https://github.com/lumibrew/EditDJI) · 个人维护 · 中文 README
+⭐ 35 · Python · 推送 2026-12-18 · [GitHub](https://github.com/lumibrew/EditDJI) · 个人维护 · 中文 README
 
 **面向大疆素材的视频剪辑 Agent，本地分析一次即可反复出片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lumibrew/EditDJI 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 12 --> 36
-    line [14, 28, 33, 34]
+    title "lumibrew/EditDJI 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 12 --> 37
+    line [14, 28, 33, 34, 35]
 ```
 
-2026-12-19 14 → 2026-12-22 34（+20）
+2026-12-19 14 → 2026-12-23 35（+21）
 
 
 ---

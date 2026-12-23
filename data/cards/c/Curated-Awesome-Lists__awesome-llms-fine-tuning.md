@@ -1,6 +1,6 @@
 # Curated-Awesome-Lists/awesome-llms-fine-tuning
 
-⭐ 533 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) · 组织维护
+⭐ 535 · 推送 2026-09-04 · [GitHub](https://github.com/Curated-Awesome-Lists/awesome-llms-fine-tuning) · 组织维护
 
 **LLM 微调资源策展清单：教程、论文、工具与课程汇编**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Curated-Awesome-Lists/awesome-llms-fine-tuning 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 531 --> 534
-    line [532, 533, 533]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 531 --> 536
+    line [532, 533, 535]
 ```
 
-2026-11-23 532 → 2026-12-22 533（+1）
+2026-11-24 532 → 2026-12-23 535（+3）
 
 
 ---

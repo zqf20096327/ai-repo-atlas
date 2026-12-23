@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-Windows
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-Windows) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-Windows) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **给需要本地人脸识别的开发者提供离线 1:1/1:N 识别的 Windows SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-Windows 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-22"]
+    x-axis ["2026-12-06", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-22 10（+0）
+2026-12-06 10 → 2026-12-23 10（+0）
 
 
 ---

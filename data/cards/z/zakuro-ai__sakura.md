@@ -1,6 +1,6 @@
 # zakuro-ai/sakura
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/zakuro-ai/sakura) · [官网](https://docs.zakuro-ai.com/sakura/overview) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/zakuro-ai/sakura) · [官网](https://docs.zakuro-ai.com/sakura/overview) · 组织维护
 
 **面向 PyTorch/Lightning/HF Trainer 的异步分布式训练加速库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zakuro-ai/sakura 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-11-23 18 → 2026-12-22 17（-1）
+2026-11-24 18 → 2026-12-23 17（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BaronCyrus/dsh-kimi-subscription
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BaronCyrus/dsh-kimi-subscription) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BaronCyrus/dsh-kimi-subscription) · 个人维护 · 中文 README
 
 **DSH 插件：用 Kimi Code 订阅接入 DeepSeek Harness 并查看额度**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的社区插件，通过订阅 API Key 或设备登录�
 ```mermaid
 xychart-beta
     title "BaronCyrus/dsh-kimi-subscription 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-16", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

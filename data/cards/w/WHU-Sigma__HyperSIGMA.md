@@ -1,6 +1,6 @@
 # WHU-Sigma/HyperSIGMA
 
-⭐ 401 · Python · Apache-2.0 · 推送 2026-05-20 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
+⭐ 401 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/WHU-Sigma/HyperSIGMA) · 组织维护 · 中文 README
 
 **高光谱遥感智能理解基础模型（首个十亿级参数）**
 
@@ -11,7 +11,7 @@ WHU-Sigma 团队发布的高光谱图像（HSI）理解基础模型，发表于 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ WHU-Sigma 团队发布的高光谱图像（HSI）理解基础模型，发表于 
 ```mermaid
 xychart-beta
     title "WHU-Sigma/HyperSIGMA 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-23"]
     y-axis "stars" 395 --> 402
     line [396, 397, 398, 399, 400, 401, 401]
 ```
 
-2026-11-23 396 → 2026-12-22 401（+5）
+2026-11-24 396 → 2026-12-23 401（+5）
 
 
 ---

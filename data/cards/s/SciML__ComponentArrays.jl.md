@@ -1,6 +1,6 @@
 # SciML/ComponentArrays.jl
 
-⭐ 378 · Julia · MIT · 推送 2026-12-18 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
+⭐ 378 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
 
 **给 Julia 用户的嵌套命名分量数组库，用于模型组合与求解器**
 
@@ -45,12 +45,12 @@ Julia 包，核心导出 ComponentArray 类型：数组块可按命名索引访�
 ```mermaid
 xychart-beta
     title "SciML/ComponentArrays.jl 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 377 --> 379
     line [378, 378]
 ```
 
-2026-11-23 378 → 2026-12-22 378（+0）
+2026-11-24 378 → 2026-12-23 378（+0）
 
 
 ---

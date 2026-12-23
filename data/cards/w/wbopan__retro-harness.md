@@ -45,12 +45,12 @@ RHO（Retrospective Harness Optimization）研究代码库：利用 agent 自身
 ```mermaid
 xychart-beta
     title "wbopan/retro-harness 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
     y-axis "stars" 70 --> 73
     line [71, 72, 72]
 ```
 
-2026-11-23 71 → 2026-12-22 72（+1）
+2026-11-24 71 → 2026-12-23 72（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # HarleyCoops/Math-To-Manim
 
-⭐ 3,354 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
+⭐ 3,380 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
 
 **把数学/物理论文文本转成 3D Manim 动画影片的 agent 流水线**
 
@@ -44,13 +44,13 @@ Math-To-Manim 将数学论文、Lean 4 声明或研究问题交给六阶段规�
 
 ```mermaid
 xychart-beta
-    title "HarleyCoops/Math-To-Manim 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 3336 --> 3355
-    line [3337, 3354]
+    title "HarleyCoops/Math-To-Manim 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3333 --> 3384
+    line [3337, 3354, 3380]
 ```
 
-2026-12-21 3,337 → 2026-12-22 3,354（+17）
+2026-12-21 3,337 → 2026-12-23 3,380（+43）
 
 
 ---

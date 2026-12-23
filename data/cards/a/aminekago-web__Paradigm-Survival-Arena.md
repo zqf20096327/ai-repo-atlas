@@ -1,6 +1,6 @@
 # aminekago-web/Paradigm-Survival-Arena
 
-⭐ 117 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/aminekago-web/Paradigm-Survival-Arena) · 个人维护
+⭐ 117 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/aminekago-web/Paradigm-Survival-Arena) · 个人维护
 
 **六种机器学习范式在浏览器生存竞技场中对抗演化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aminekago-web/Paradigm-Survival-Arena 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
     y-axis "stars" 115 --> 118
     line [116, 117, 117]
 ```
 
-2026-11-23 116 → 2026-12-22 117（+1）
+2026-11-24 116 → 2026-12-23 117（+1）
 
 
 ---

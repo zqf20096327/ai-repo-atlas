@@ -1,6 +1,6 @@
 # aka-kika/akakika-skills
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aka-kika/akakika-skills) · [官网](https://akakika-skills.vercel.app) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-30 · [GitHub](https://github.com/aka-kika/akakika-skills) · [官网](https://akakika-skills.vercel.app) · 个人维护
 
 **面向 AI 编码 agent 用户的 40 个 SKILL.md 技能合集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aka-kika/akakika-skills 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

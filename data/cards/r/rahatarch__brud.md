@@ -1,6 +1,6 @@
 # rahatarch/brud
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
 **构建 agent 原生软件的可嵌入运行时/内核框架**
 
@@ -46,12 +46,12 @@ BrudOS 是嵌入 Node.js 应用或以本地守护进程运行的内核，用内�
 ```mermaid
 xychart-beta
     title "rahatarch/brud 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-23"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 45, 45]
 ```
 
-2026-11-23 44 → 2026-12-22 45（+1）
+2026-11-24 44 → 2026-12-23 45（+1）
 
 
 ---

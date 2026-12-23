@@ -1,6 +1,6 @@
 # Jellman86/YetAnother-WhosAtMyFeeder
 
-⭐ 74 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Jellman86/YetAnother-WhosAtMyFeeder) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Jellman86/YetAnother-WhosAtMyFeeder) · 个人维护
 
 **为 Frigate NVR 摄像头喂鸟器提供本地鸟类识别与访问记录看板**
 
@@ -46,13 +46,13 @@ YA-WAMF 从 Frigate NVR 事件中识别鸟类：使用本地模型（默认捆�
 
 ```mermaid
 xychart-beta
-    title "Jellman86/YetAnother-WhosAtMyFeeder 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22"]
+    title "Jellman86/YetAnother-WhosAtMyFeeder 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 63 --> 76
-    line [64, 65, 66, 67, 68, 69, 70, 73, 75, 74]
+    line [64, 65, 66, 67, 68, 69, 70, 73, 75, 74, 74]
 ```
 
-2026-11-23 64 → 2026-12-22 74（+10）
+2026-11-24 64 → 2026-12-23 74（+10）
 
 
 ---

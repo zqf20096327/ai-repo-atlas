@@ -1,6 +1,6 @@
 # meysamhadeli/awesome-dotnet-tips
 
-⭐ 1,311 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · [官网](https://meysamhadeli.github.io/awesome-dotnet-tips) · 个人维护
+⭐ 1,312 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/meysamhadeli/awesome-dotnet-tips) · [官网](https://meysamhadeli.github.io/awesome-dotnet-tips) · 个人维护
 
 **.NET/架构/云原生/数据与 AI 资源策展清单**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "meysamhadeli/awesome-dotnet-tips 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22"]
+    title "meysamhadeli/awesome-dotnet-tips 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 1307 --> 1313
-    line [1308, 1309, 1310, 1312, 1311, 1312, 1311]
+    line [1308, 1309, 1310, 1312, 1311, 1312, 1311, 1312]
 ```
 
-2026-11-23 1,308 → 2026-12-22 1,311（+3）
+2026-11-24 1,308 → 2026-12-23 1,312（+4）
 
 
 ---

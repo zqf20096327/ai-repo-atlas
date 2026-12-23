@@ -1,6 +1,6 @@
 # PytorchConnectomics/pytorch_connectomics
 
-⭐ 202 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PytorchConnectomics/pytorch_connectomics) · [官网](https://pytorchconnectomics.github.io/pytorch_connectomics/) · 组织维护
+⭐ 202 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PytorchConnectomics/pytorch_connectomics) · [官网](https://pytorchconnectomics.github.io/pytorch_connectomics/) · 组织维护
 
 **电镜连接组学分割工具箱：训练、推理与评估流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PytorchConnectomics/pytorch_connectomics 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 201 --> 203
     line [202, 202]
 ```
 
-2026-11-23 202 → 2026-12-22 202（+0）
+2026-11-24 202 → 2026-12-23 202（+0）
 
 
 ---

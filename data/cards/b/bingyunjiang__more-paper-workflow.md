@@ -1,6 +1,6 @@
 # bingyunjiang/more-paper-workflow
 
-⭐ 36 · Python · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/bingyunjiang/more-paper-workflow) · 个人维护 · 中文 README
+⭐ 37 · Python · NOASSERTION · 推送 2026-08-14 · [GitHub](https://github.com/bingyunjiang/more-paper-workflow) · 个人维护 · 中文 README
 
 **面向中文/双语论文的八步证据闭环 AI 写作工作流 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bingyunjiang/more-paper-workflow 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 34 --> 37
-    line [35, 36, 36]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 34 --> 38
+    line [35, 36, 37]
 ```
 
-2026-11-23 35 → 2026-12-22 36（+1）
+2026-11-24 35 → 2026-12-23 37（+2）
 
 
 ---

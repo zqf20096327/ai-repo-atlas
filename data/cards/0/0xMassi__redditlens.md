@@ -46,12 +46,12 @@ redditlens 是一个 Node.js CLI，兼作 Claude Code 技能：通过 Serper（G
 ```mermaid
 xychart-beta
     title "0xMassi/redditlens 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

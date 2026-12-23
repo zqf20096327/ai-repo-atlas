@@ -1,6 +1,6 @@
 # httpsphl/botloft
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 个人维护
+⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/httpsphl/botloft) · [官网](https://github.com/httpsphl/botloft/releases/latest) · 个人维护
 
 **本地常驻多 AI 编码 agent 编排桌面应用（Claude Code/Antigravity/Codex）**
 
@@ -45,12 +45,12 @@ Tauri+React 桌面应用配合 Rust 守护进程 botloftd，在用户电脑上�
 ```mermaid
 xychart-beta
     title "httpsphl/botloft 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-09", "2026-12-23"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-23 15 → 2026-12-22 17（+2）
+2026-11-24 15 → 2026-12-23 17（+2）
 
 
 ---

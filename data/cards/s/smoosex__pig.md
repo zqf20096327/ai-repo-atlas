@@ -1,6 +1,6 @@
 # smoosex/pig
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/smoosex/pig) · [官网](https://smoosex.github.io/pig/) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/smoosex/pig) · [官网](https://smoosex.github.io/pig/) · 个人维护 · 中文 README
 
 **基于 Pi SDK 的个人 Agent 桌面应用，统一管理会话与任务**
 
@@ -44,13 +44,13 @@ Pig 是构建在 Pi SDK 之上的个人 Agent 桌面应用（Electron），提�
 
 ```mermaid
 xychart-beta
-    title "smoosex/pig 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 13 --> 32
-    line [14, 17, 22, 31]
+    title "smoosex/pig 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 12 --> 44
+    line [14, 17, 22, 31, 42]
 ```
 
-2026-12-19 14 → 2026-12-22 31（+17）
+2026-12-19 14 → 2026-12-23 42（+28）
 
 
 ---

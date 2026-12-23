@@ -44,12 +44,12 @@ GitSense 是一个 Python CLI（pip 安装）：根据用户声明的技能构�
 ```mermaid
 xychart-beta
     title "he-yufeng/GitSense 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 90 --> 92
     line [91, 91]
 ```
 
-2026-11-23 91 → 2026-12-22 91（+0）
+2026-11-24 91 → 2026-12-23 91（+0）
 
 
 ---

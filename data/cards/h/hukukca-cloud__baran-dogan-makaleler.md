@@ -1,6 +1,6 @@
 # hukukca-cloud/baran-dogan-makaleler
 
-⭐ 28 · Python · 推送 2026-12-20 · [GitHub](https://github.com/hukukca-cloud/baran-dogan-makaleler) · 个人维护
+⭐ 29 · Python · 推送 2026-12-20 · [GitHub](https://github.com/hukukca-cloud/baran-dogan-makaleler) · 个人维护
 
 **土耳其律师文章的 AI 友好法律档案，按法律领域分类**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hukukca-cloud/baran-dogan-makaleler 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-22"]
-    y-axis "stars" 23 --> 29
-    line [24, 25, 26, 28]
+    title "hukukca-cloud/baran-dogan-makaleler 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 23 --> 30
+    line [24, 25, 26, 28, 29]
 ```
 
-2026-11-23 24 → 2026-12-22 28（+4）
+2026-11-24 24 → 2026-12-23 29（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # perkel666/MegaCapybara
 
-⭐ 87 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/perkel666/MegaCapybara) · [官网](https://huggingface.co/perkel/Qwen3.8-27B-MC) · 个人维护
+⭐ 86 · MIT · 推送 2026-11-04 · [GitHub](https://github.com/perkel666/MegaCapybara) · [官网](https://huggingface.co/perkel/Qwen3.8-27B-MC) · 个人维护
 
 **面向 RTX 5090 的 Qwen3.8 推理引擎，多 agent 共享上下文高并发服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "perkel666/MegaCapybara 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-13", "2026-12-23"]
     y-axis "stars" 83 --> 88
-    line [85, 84, 86, 87, 87]
+    line [85, 84, 86, 87, 86]
 ```
 
-2026-11-23 85 → 2026-12-22 87（+2）
+2026-11-24 85 → 2026-12-23 86（+1）
 
 
 ---

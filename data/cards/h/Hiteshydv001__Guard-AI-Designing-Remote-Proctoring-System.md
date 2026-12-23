@@ -1,6 +1,6 @@
 # Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System
 
-⭐ 17 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System) · [官网](https://guard-ai-proctor.vercel.app/) · 组织维护
+⭐ 17 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System) · [官网](https://guard-ai-proctor.vercel.app/) · 组织维护
 
 **面向远程考试的 AI 监考系统：检测作弊行为并生成报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hiteshydv001/Guard-AI-Designing-Remote-Proctoring-System 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

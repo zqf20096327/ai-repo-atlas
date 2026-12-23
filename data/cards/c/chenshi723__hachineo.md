@@ -1,6 +1,6 @@
 # chenshi723/hachineo
 
-⭐ 18 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
+⭐ 20 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
 **把 Android 手机变成本地 AI 编码工作站的应用**
 
@@ -46,12 +46,12 @@ HachiNeo 是一个原生 Android 应用，在设备上运行官方未修改的 A
 ```mermaid
 xychart-beta
     title "chenshi723/hachineo 星数(近 7 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 20
-    line [3, 10, 14, 19, 17, 18, 18]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 2 --> 21
+    line [3, 10, 14, 19, 17, 18, 20]
 ```
 
-2026-12-14 3 → 2026-12-22 18（+15）
+2026-12-14 3 → 2026-12-23 20（+17）
 
 
 ---

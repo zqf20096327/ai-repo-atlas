@@ -1,6 +1,6 @@
 # Hearmeman24/CivitAI_Downloader
 
-⭐ 16 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Hearmeman24/CivitAI_Downloader) · 个人维护
+⭐ 17 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Hearmeman24/CivitAI_Downloader) · 个人维护
 
 **CivitAI 模型文件下载 CLI：按 ID/URL 下载 LoRA 并校验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hearmeman24/CivitAI_Downloader 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-12-21 16 → 2026-12-22 16（+0）
+2026-12-21 16 → 2026-12-23 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # avikeid2007/KaiROS-AI
 
-⭐ 30 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/avikeid2007/KaiROS-AI) · [官网](https://avikeid2007.github.io/KaiROS-AI/) · 个人维护
+⭐ 31 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/avikeid2007/KaiROS-AI) · [官网](https://avikeid2007.github.io/KaiROS-AI/) · 个人维护
 
 **Windows/Android 本地运行 LLM 的离线聊天助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avikeid2007/KaiROS-AI 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 26 --> 31
-    line [27, 28, 29, 30, 30]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 26 --> 32
+    line [27, 28, 29, 30, 31]
 ```
 
-2026-11-23 27 → 2026-12-22 30（+3）
+2026-11-24 27 → 2026-12-23 31（+4）
 
 
 ---

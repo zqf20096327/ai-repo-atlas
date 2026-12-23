@@ -1,6 +1,6 @@
 # neucine/affon
 
-⭐ 47 · TypeScript · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/neucine/affon) · [官网](https://affon.ai) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neucine/affon) · [官网](https://affon.ai) · 个人维护 · 中文 README
 
 **TypeScript 科学计算与机器学习运行时：定义程序并在设备上训练运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neucine/affon 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-23"]
     y-axis "stars" 25 --> 49
     line [27, 37, 43, 46, 47, 47]
 ```
 
-2026-11-23 27 → 2026-12-22 47（+20）
+2026-11-24 27 → 2026-12-23 47（+20）
 
 
 ---

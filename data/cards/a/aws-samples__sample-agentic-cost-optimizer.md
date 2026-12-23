@@ -1,6 +1,6 @@
 # aws-samples/sample-agentic-cost-optimizer
 
-⭐ 18 · Python · MIT-0 · 推送 2026-12-21 · [GitHub](https://github.com/aws-samples/sample-agentic-cost-optimizer) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **分析 AWS Lambda 成本并生成优化建议报告的 AI agent 示例**
 
@@ -11,7 +11,7 @@ AWS 官方 samples 组织的示例项目：基于 Strands Agents 与 Amazon Bedr
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT-0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

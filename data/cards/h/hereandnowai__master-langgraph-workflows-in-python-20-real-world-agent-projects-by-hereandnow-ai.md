@@ -1,6 +1,6 @@
 # hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai
 
-⭐ 59 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai) · [官网](https://hereandnowai.com) · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-01-30 · [GitHub](https://github.com/hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai) · [官网](https://hereandnowai.com) · 组织维护
 
 **LangGraph 入门教程库：20 个 Python AI agent 实战项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59]
+    title "hereandnowai/master-langgraph-workflows-in-python-20-real-world-agent-projects-by-hereandnow-ai 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-23 57 → 2026-12-22 59（+2）
+2026-11-24 57 → 2026-12-23 60（+3）
 
 
 ---

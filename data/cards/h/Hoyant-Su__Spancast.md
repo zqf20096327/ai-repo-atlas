@@ -1,6 +1,6 @@
 # Hoyant-Su/Spancast
 
-⭐ 3 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Hoyant-Su/Spancast) · [官网](https://hoyant-su.github.io/Spancast/) · 个人维护
+⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Hoyant-Su/Spancast) · [官网](https://hoyant-su.github.io/Spancast/) · 个人维护
 
 **为多款目标 LLM 提供推测解码加速的非 Transformer 草稿架构**
 
@@ -45,12 +45,12 @@ Spancast 是用于推测解码的原生非 Transformer 草稿架构，在纯文�
 ```mermaid
 xychart-beta
     title "Hoyant-Su/Spancast 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ivan-chongmx/SoccerMap
 
-⭐ 54 · Python · 推送 2026-12-15 · [GitHub](https://github.com/ivan-chongmx/SoccerMap) · [官网](https://ivan-chongmx.github.io/SoccerMap/) · 个人维护
+⭐ 55 · Python · 推送 2026-12-15 · [GitHub](https://github.com/ivan-chongmx/SoccerMap) · [官网](https://ivan-chongmx.github.io/SoccerMap/) · 个人维护
 
 **足球比赛视频同步的实时分析工具：控球、控区与预期威胁**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivan-chongmx/SoccerMap 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 18 --> 57
-    line [21, 51, 52, 54]
+    title "ivan-chongmx/SoccerMap 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 18 --> 58
+    line [21, 51, 52, 54, 55]
 ```
 
-2026-12-17 21 → 2026-12-22 54（+33）
+2026-12-17 21 → 2026-12-23 55（+34）
 
 
 ---

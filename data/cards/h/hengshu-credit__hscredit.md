@@ -1,6 +1,6 @@
 # hengshu-credit/hscredit
 
-⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
 
 **信贷风控人员的 Python 全流程工具箱：分箱建模到 Excel 报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hengshu-credit/hscredit 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 23 --> 29
     line [24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-23 24 → 2026-12-22 28（+4）
+2026-11-24 24 → 2026-12-23 28（+4）
 
 
 ---

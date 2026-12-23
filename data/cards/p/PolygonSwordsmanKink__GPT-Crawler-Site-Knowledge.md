@@ -1,6 +1,6 @@
 # PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge
 
-⭐ 141 · 推送 2026-12-09 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 组织维护
+⭐ 77 · 推送 2026-12-22 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 组织维护
 
 **爬取网站文本生成知识文件，供自定义 GPT 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 114 --> 143
-    line [116, 117, 141, 141]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 71 --> 147
+    line [116, 117, 141, 77]
 ```
 
-2026-12-10 116 → 2026-12-22 141（+25）
+2026-12-10 116 → 2026-12-23 77（-39）
 
 
 ---

@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-ui
 
-⭐ 6 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nsgo-dev/nsgo-ui) · [官网](https://nsgo.dev/ui/) · 组织维护
+⭐ 6 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/nsgo-dev/nsgo-ui) · [官网](https://nsgo.dev/ui/) · 组织维护
 
 **为 NSGo 开发者提供无样式 UI 组件与语义 Agent 桥接库**
 
@@ -46,12 +46,12 @@ Vercel UI SDK 的 NSGo 移植版，提供无样式（headless）UI 组件、可�
 ```mermaid
 xychart-beta
     title "nsgo-dev/nsgo-ui 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-19 5 → 2026-12-22 6（+1）
+2026-12-19 5 → 2026-12-23 6（+1）
 
 
 ---

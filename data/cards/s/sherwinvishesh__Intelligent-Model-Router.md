@@ -1,6 +1,6 @@
 # sherwinvishesh/Intelligent-Model-Router
 
-⭐ 1,111 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
+⭐ 1,110 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
 **本地给提示词打分，自动路由到最便宜的可用模型以省费**
 
@@ -46,12 +46,12 @@ imr 是一个开源 LLM 路由工具：在本机运行的小模型（IMR-MODEL�
 ```mermaid
 xychart-beta
     title "sherwinvishesh/Intelligent-Model-Router 星数(近 10 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 135 --> 1199
-    line [223, 559, 682, 813, 831, 836, 940, 1027, 1111, 1111]
+    line [223, 559, 682, 813, 831, 836, 940, 1027, 1111, 1110]
 ```
 
-2026-12-13 223 → 2026-12-22 1,111（+888）
+2026-12-13 223 → 2026-12-23 1,110（+887）
 
 
 ---

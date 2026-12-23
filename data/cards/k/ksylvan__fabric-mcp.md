@@ -1,6 +1,6 @@
 # ksylvan/fabric-mcp
 
-⭐ 88 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/ksylvan/fabric-mcp) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ksylvan/fabric-mcp) · 个人维护
 
 **把 Fabric AI 框架接入 MCP 客户端的协议桥接服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ksylvan/fabric-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-23 88 → 2026-12-22 88（+0）
+2026-11-24 88 → 2026-12-23 88（+0）
 
 
 ---

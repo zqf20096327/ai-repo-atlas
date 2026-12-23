@@ -1,6 +1,6 @@
 # melandlabs/opencontext
 
-⭐ 81 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/melandlabs/opencontext) · [官网](https://openloomi.ai) · 组织维护 · 中文 README
+⭐ 82 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/melandlabs/opencontext) · [官网](https://openloomi.ai) · 组织维护 · 中文 README
 
 **给 AI agent 开发者的时序上下文图与记忆运行时库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "melandlabs/opencontext 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 80 --> 83
+    line [81, 82]
 ```
 
-2026-11-23 81 → 2026-12-22 81（+0）
+2026-11-24 81 → 2026-12-23 82（+1）
 
 
 ---

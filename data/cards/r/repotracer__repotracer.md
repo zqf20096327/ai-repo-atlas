@@ -1,6 +1,6 @@
 # repotracer/repotracer
 
-⭐ 37 · Rust · MIT · 推送 2026-10-08 · [GitHub](https://github.com/repotracer/repotracer) · [官网](https://repotracer.tech) · 组织维护
+⭐ 38 · Rust · MIT · 推送 2026-10-08 · [GitHub](https://github.com/repotracer/repotracer) · [官网](https://repotracer.tech) · 组织维护
 
 **为 Claude Code / Codex 分流代码库调查的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "repotracer/repotracer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-23 37 → 2026-12-22 37（+0）
+2026-11-24 37 → 2026-12-23 38（+1）
 
 
 ---

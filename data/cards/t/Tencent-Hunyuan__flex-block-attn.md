@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/flex-block-attn
 
-⭐ 133 · Jupyter Notebook · NOASSERTION · 推送 2025-12-26 · [GitHub](https://github.com/Tencent-Hunyuan/flex-block-attn) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向 Hunyuan Video 的块稀疏注意力 GPU 计算库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

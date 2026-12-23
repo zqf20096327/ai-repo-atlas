@@ -1,6 +1,6 @@
 # xsser/cliproxyapi-cloudflare-stack
 
-⭐ 122 · Shell · 推送 2026-07-12 · [GitHub](https://github.com/xsser/cliproxyapi-cloudflare-stack) · 个人维护 · 中文 README
+⭐ 121 · Shell · 推送 2026-07-12 · [GitHub](https://github.com/xsser/cliproxyapi-cloudflare-stack) · 个人维护 · 中文 README
 
 **自托管 OpenAI 兼容 LLM API 网关部署栈（Cloudflare）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xsser/cliproxyapi-cloudflare-stack 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-14", "2026-12-22"]
+    title "xsser/cliproxyapi-cloudflare-stack 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-14", "2026-12-22", "2026-12-23"]
     y-axis "stars" 119 --> 124
-    line [120, 121, 122, 123, 122]
+    line [120, 121, 122, 123, 122, 121]
 ```
 
-2026-11-23 120 → 2026-12-22 122（+2）
+2026-11-24 120 → 2026-12-23 121（+1）
 
 
 ---

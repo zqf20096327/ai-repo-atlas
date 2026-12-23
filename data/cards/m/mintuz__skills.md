@@ -1,6 +1,6 @@
 # mintuz/skills
 
-⭐ 40 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/mintuz/skills) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mintuz/skills) · 个人维护
 
 **面向 Web/iOS 开发的 Claude Code、Codex、OMP 通用 Agent 技能合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mintuz/skills 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
+    title "mintuz/skills 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 36 --> 41
-    line [37, 38, 39, 38, 39, 40]
+    line [37, 38, 39, 38, 39, 40, 40]
 ```
 
-2026-11-23 37 → 2026-12-22 40（+3）
+2026-11-24 37 → 2026-12-23 40（+3）
 
 
 ---

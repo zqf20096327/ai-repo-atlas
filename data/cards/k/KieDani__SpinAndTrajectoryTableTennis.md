@@ -1,6 +1,6 @@
 # KieDani/SpinAndTrajectoryTableTennis
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-07-15 · [GitHub](https://github.com/KieDani/SpinAndTrajectoryTableTennis) · [官网](https://kiedani.github.io/CVPRW2025/) · 组织维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-07-15 · [GitHub](https://github.com/KieDani/SpinAndTrajectoryTableTennis) · [官网](https://kiedani.github.io/CVPRW2025/) · 组织维护
 
 **CVPR 2025 论文官方代码：从乒乓球转播视频估计球旋转与轨迹**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KieDani/SpinAndTrajectoryTableTennis 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 30（+1）
 
 
 ---

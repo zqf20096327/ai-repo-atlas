@@ -1,6 +1,6 @@
 # linmy666/madcop
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/linmy666/madcop) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-09-10 · [GitHub](https://github.com/linmy666/madcop) · 个人维护 · 中文 README
 
 **本地优先的桌面 AI agent 工作站，数据留在本机**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "linmy666/madcop 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 16 --> 27
-    line [26, 20, 19, 17, 17]
+    line [26, 20, 19, 17, 18]
 ```
 
-2026-11-23 26 → 2026-12-22 17（-9）
+2026-11-24 26 → 2026-12-23 18（-8）
 
 
 ---

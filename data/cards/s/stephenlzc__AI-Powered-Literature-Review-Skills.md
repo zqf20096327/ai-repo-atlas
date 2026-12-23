@@ -1,6 +1,6 @@
 # stephenlzc/AI-Powered-Literature-Review-Skills
 
-⭐ 255 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills) · 个人维护 · 中文 README
+⭐ 254 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/stephenlzc/AI-Powered-Literature-Review-Skills) · 个人维护 · 中文 README
 
 **面向科研用户的系统性文献综述 Skill：8阶段工作流自动检索与撰写综述**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stephenlzc/AI-Powered-Literature-Review-Skills 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
+    title "stephenlzc/AI-Powered-Literature-Review-Skills 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 240 --> 256
-    line [241, 242, 244, 245, 246, 247, 248, 249, 251, 252, 254, 255]
+    line [241, 242, 244, 245, 246, 247, 248, 249, 251, 252, 254, 255, 254]
 ```
 
-2026-11-23 241 → 2026-12-22 255（+14）
+2026-11-24 241 → 2026-12-23 254（+13）
 
 
 ---

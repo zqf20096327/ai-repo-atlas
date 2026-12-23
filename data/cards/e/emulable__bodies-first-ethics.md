@@ -1,6 +1,6 @@
 # emulable/bodies-first-ethics
 
-⭐ 17 · CC-BY-4.0 · 推送 2026-12-18 · [GitHub](https://github.com/emulable/bodies-first-ethics) · [官网](https://github.com/emulable/bodies-first-ethics) · 个人维护
+⭐ 17 · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/emulable/bodies-first-ethics) · [官网](https://github.com/emulable/bodies-first-ethics) · 个人维护
 
 **面向语言模型的伦理分析框架：以承受负担的人为起点审视决策**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emulable/bodies-first-ethics 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

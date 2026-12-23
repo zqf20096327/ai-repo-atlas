@@ -1,6 +1,6 @@
 # SecurityRonin/alaya
 
-⭐ 20 · Rust · MIT · 推送 2026-07-16 · [GitHub](https://github.com/SecurityRonin/alaya) · 个人维护
+⭐ 21 · Rust · MIT · 推送 2026-07-16 · [GitHub](https://github.com/SecurityRonin/alaya) · 个人维护
 
 **面向 AI agent 的记忆引擎库：SQLite 单文件存储与遗忘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SecurityRonin/alaya 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # loopmark-opensource/loopmark-agent
 
-⭐ 13 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/loopmark-opensource/loopmark-agent) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/loopmark-opensource/loopmark-agent) · 组织维护
 
 **面向营销人员的 LangGraph AI 助手：社媒/邮件/客诉/线索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "loopmark-opensource/loopmark-agent 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-18", "2026-12-23"]
     y-axis "stars" 9 --> 14
     line [10, 12, 13, 13]
 ```
 
-2026-11-23 10 → 2026-12-22 13（+3）
+2026-11-24 10 → 2026-12-23 13（+3）
 
 
 ---

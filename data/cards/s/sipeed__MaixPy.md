@@ -1,6 +1,6 @@
 # sipeed/MaixPy
 
-⭐ 888 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sipeed/MaixPy) · [官网](https://wiki.sipeed.com/maixpy/) · 组织维护 · 中文 README
+⭐ 889 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/sipeed/MaixPy) · [官网](https://wiki.sipeed.com/maixpy/) · 组织维护 · 中文 README
 
 **让开发者在边缘设备上用 Python 构建 AI 项目的 SDK**
 
@@ -46,13 +46,13 @@ MaixPy v4 是面向 MaixCAM/MaixCAM2/MaixCAM-Pro 硬件平台的 Python SDK，�
 
 ```mermaid
 xychart-beta
-    title "sipeed/MaixPy 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 877 --> 889
-    line [878, 879, 880, 879, 881, 882, 884, 885, 886, 887, 888]
+    title "sipeed/MaixPy 星数(近 12 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 877 --> 890
+    line [878, 879, 880, 879, 881, 882, 884, 885, 886, 887, 888, 889]
 ```
 
-2026-11-23 878 → 2026-12-22 888（+10）
+2026-11-24 878 → 2026-12-23 889（+11）
 
 
 ---

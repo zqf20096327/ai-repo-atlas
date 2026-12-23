@@ -1,6 +1,6 @@
 # marswjf/agent-year-film
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/marswjf/agent-year-film) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/marswjf/agent-year-film) · 个人维护 · 中文 README
 
 **为 AI 编码工具用户生成年度回顾短片的 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marswjf/agent-year-film 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-22 3（+0）
+2026-12-14 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pavel-logachev/dsh-mobile
 
-⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
+⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
 
 **Android 客户端：通过手机向桌面 DeepSeek Harness agent 派任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pavel-logachev/dsh-mobile 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-23"]
     y-axis "stars" 19 --> 28
     line [20, 21, 22, 23, 24, 25, 27, 27]
 ```
 
-2026-11-23 20 → 2026-12-22 27（+7）
+2026-11-24 20 → 2026-12-23 27（+7）
 
 
 ---

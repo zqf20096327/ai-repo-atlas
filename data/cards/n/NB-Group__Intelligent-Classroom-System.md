@@ -1,6 +1,6 @@
 # NB-Group/Intelligent-Classroom-System
 
-⭐ 20 · Python · GPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/NB-Group/Intelligent-Classroom-System) · 个人维护 · 中文 README
+⭐ 21 · Python · GPL-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/NB-Group/Intelligent-Classroom-System) · 个人维护 · 中文 README
 
 **课堂学生行为检测系统：YOLOv8+CNN 识别听课/走神等行为**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NB-Group/Intelligent-Classroom-System 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

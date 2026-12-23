@@ -1,6 +1,6 @@
 # sbenodiz/ai_agent_ha
 
-⭐ 173 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/sbenodiz/ai_agent_ha) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/sbenodiz/ai_agent_ha) · 个人维护
 
 **Home Assistant 集成：用自然语言生成自动化与仪表盘的 AI agent**
 
@@ -47,12 +47,12 @@ Home Assistant 自定义组件，将实例连接到多种 AI 提供商（OpenAI�
 ```mermaid
 xychart-beta
     title "sbenodiz/ai_agent_ha 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-10", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-21", "2026-12-23"]
     y-axis "stars" 171 --> 175
-    line [172, 173, 174, 173, 173]
+    line [172, 173, 174, 173, 174]
 ```
 
-2026-11-23 172 → 2026-12-22 173（+1）
+2026-11-24 172 → 2026-12-23 174（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # doccker/cc-use-exp
 
-⭐ 1,057 · Python · NOASSERTION · 推送 2026-08-26 · [GitHub](https://github.com/doccker/cc-use-exp) · [官网](https://github.com/dev-agent-kit/recipes.git) · 个人维护 · 中文 README
+⭐ 1,056 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/doccker/cc-use-exp) · 个人维护 · 中文 README
 
-**六款 AI 编码 CLI/IDE 的开箱即用分层配置模板体系**
+**六款 AI 编码工具共用的规则与技能配置集（已停止更新）**
 
-为 Claude Code、Antigravity CLI、Gemini CLI、Codex、Cursor、GitHub Copilot 提供统一维护的 rules、skills、workflow 配置模板：一次维护，通过 Plugin Marketplace、会话内命令或 Shell 脚本同步到各工具用户级目录。配置分层加载（rules 常驻 + skills 按需 + commands 显式调用），内置防御性规则与多种语言/安全技能，支持 skill 单向跨平台同步。README 声明本仓库已停止更新，新能力迁移至 dev-agent-kit/recipes，以付费小群（¥699）方式提供。
+为 Claude Code、Codex、Cursor、Gemini CLI、Antigravity CLI 与 GitHub Copilot 提供一套共享配置：rules 常驻约束危险操作，skills 按任务加载语言与专项规范（支付回调、时区、租户隔离、N+1 等），commands 提供显式工作流命令。提供 Plugin 安装、会话内安装与 shell 脚本三条安装路径，脚本将配置同步到各工具的用户级目录；内容为中文，部分模板含作者署名，Claude Code 与 Gemini CLI 同步会直接替换用户已有配置且无备份。仓库已声明停止更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次维护，六套 AI 工具（Claude Code/Antigravity/Gemini CLI/Codex/Cursor/Copilot）分别同步
-- 分层加载：rules 常驻 + skills 按需 + commands 显式触发
-- 内置防御性规则（危险命令确认、测试篡改防护）与多语言/安全 skills
-- skill 单向同步脚本，Claude 为权威源分发到其他平台
+- 一套配置同步到六款 AI 编码工具的用户级入口
+- 分层加载：rules 常驻 + skills 按需 + commands 显式调用
+- 提供跨平台 skill 单向同步脚本（Claude 为权威源）
+- 安装前给出中文语言规则与无备份替换的提示
 
 ## 适用场景
 
-- 同时在多个 AI 编码工具间复用统一的编码规范和协作约定
-- 把团队协作方式沉淀为可维护的 rules、skills 和 workflow
-- 降低 AI 常见错误操作与危险命令风险
+- 同时使用多款 AI 编码 CLI/IDE 并想共用同一套规范
+- 把团队的编码约定沉淀为可维护的 rules 与 skills
+- 降低 AI 修改测试、危险命令、过度重构等操作风险
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L5: > 保留你熟悉的 CLI/IDE，让 Claude Code、Gemini CLI、Codex、Cursor、GitHub Copilot 开箱即用
-> L50: - 一次维护，六套工具分别同步到各自用户级入口
-> L247: |Claude Code|`.claude/`|`~/.claude/`|会话内或 Plugin|✅ 完整支持|
+> L3: One set of rules, skills and workflows for six AI coding tools
+> L19: Shared configuration for Claude Code, Codex, Cursor, Gemini CLI, Antigravity CLI and GitHub Copilot. You keep the t
+> L74: - 分层加载（rules 常驻 + skills 按需 + workflow 显式调用），减少常驻上下文负担
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "doccker/cc-use-exp 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1056 --> 1063
-    line [1062, 1061, 1062, 1061, 1059, 1058, 1059, 1058, 1057, 1058, 1057, 1057]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 1055 --> 1063
+    line [1062, 1061, 1062, 1061, 1059, 1058, 1059, 1058, 1057, 1058, 1057, 1056]
 ```
 
-2026-11-23 1,062 → 2026-12-22 1,057（-5）
+2026-11-24 1,062 → 2026-12-23 1,056（-6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0b75de7aa7e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9248559a6a47` · [字段定义](../../DATASET.md)*

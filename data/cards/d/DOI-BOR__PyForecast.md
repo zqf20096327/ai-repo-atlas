@@ -1,6 +1,6 @@
 # DOI-BOR/PyForecast
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-10-30 · [GitHub](https://github.com/DOI-BOR/PyForecast) · 组织维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DOI-BOR/PyForecast) · 组织维护
 
 **水资源管理者的季节性径流统计预测建模工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DOI-BOR/PyForecast 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-23 34 → 2026-12-22 34（+0）
+2026-11-24 34 → 2026-12-23 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # steipete/brabble
 
-⭐ 179 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/steipete/brabble) · [官网](https://brabble.dev) · 个人维护
+⭐ 179 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/steipete/brabble) · [官网](https://brabble.dev) · 个人维护
 
 **本机唤醒词语音转写工具，触发自定义命令**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "steipete/brabble 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-07", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-07", "2026-12-12", "2026-12-23"]
     y-axis "stars" 175 --> 180
     line [176, 177, 178, 179, 179]
 ```
 
-2026-11-23 176 → 2026-12-22 179（+3）
+2026-11-24 176 → 2026-12-23 179（+3）
 
 
 ---

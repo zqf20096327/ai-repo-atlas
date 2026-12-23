@@ -1,6 +1,6 @@
 # Razee4315/NetLogo-MCP
 
-⭐ 29 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Razee4315/NetLogo-MCP) · [官网](https://razee4315.github.io/NetLogo-MCP/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Razee4315/NetLogo-MCP) · [官网](https://razee4315.github.io/NetLogo-MCP/) · 个人维护
 
 **让 AI 助手通过对话创建、运行并分析 NetLogo 模型的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Razee4315/NetLogo-MCP 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-23 28 → 2026-12-22 29（+1）
+2026-11-24 28 → 2026-12-23 30（+2）
 
 
 ---

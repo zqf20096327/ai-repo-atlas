@@ -1,6 +1,6 @@
 # vadimlitvimov-spec/ai-video-factory
 
-⭐ 6 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vadimlitvimov-spec/ai-video-factory) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/vadimlitvimov-spec/ai-video-factory) · 个人维护
 
 **多智能体短视频生成工厂：从文本/链接自动产出带配音的 MP4 与图文轮播**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vadimlitvimov-spec/ai-video-factory 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-17 4 → 2026-12-22 6（+2）
+2026-12-17 4 → 2026-12-23 7（+3）
 
 
 ---

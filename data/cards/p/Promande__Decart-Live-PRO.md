@@ -1,6 +1,6 @@
 # Promande/Decart-Live-PRO
 
-⭐ 15 · NOASSERTION · 推送 2026-07-25 · [GitHub](https://github.com/Promande/Decart-Live-PRO) · [官网](https://sdproweb.io/decartlivepro) · 个人维护
+⭐ 15 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Promande/Decart-Live-PRO) · [官网](https://sdproweb.io/decartlivepro) · 个人维护
 
 **面向直播的实时 AI 换脸与全身变换商业软件（Decart Live PRO）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Promande/Decart-Live-PRO 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 15（+1）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

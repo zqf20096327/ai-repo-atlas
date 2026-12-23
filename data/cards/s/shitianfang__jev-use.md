@@ -1,6 +1,6 @@
 # shitianfang/jev-use
 
-⭐ 90 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/shitianfang/jev-use) · [官网](https://www.npmjs.com/package/jev-use) · 个人维护 · 中文 README
+⭐ 91 · JavaScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/shitianfang/jev-use) · [官网](https://www.npmjs.com/package/jev-use) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex/pi 把无需文本输出的步骤交给 Jev 判决模型的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shitianfang/jev-use 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 85 --> 91
-    line [86, 87, 88, 89, 90, 90]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 85 --> 92
+    line [86, 87, 88, 89, 90, 91]
 ```
 
-2026-11-23 86 → 2026-12-22 90（+4）
+2026-11-24 86 → 2026-12-23 91（+5）
 
 
 ---

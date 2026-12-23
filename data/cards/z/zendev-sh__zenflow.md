@@ -1,6 +1,6 @@
 # zendev-sh/zenflow
 
-⭐ 60 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/zendev-sh/zenflow) · [官网](https://zenflow.sh) · 个人维护
+⭐ 61 · Go · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/zendev-sh/zenflow) · [官网](https://zenflow.sh) · 个人维护
 
 **用 YAML 声明式编排多智能体工作流的 Go 引擎**
 
@@ -47,12 +47,12 @@ zenflow 是一个 Go 编写的多智能体编排与工作流引擎：工作流�
 ```mermaid
 xychart-beta
     title "zendev-sh/zenflow 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 58 --> 61
-    line [59, 60, 60]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 58 --> 62
+    line [59, 60, 61]
 ```
 
-2026-11-23 59 → 2026-12-22 60（+1）
+2026-11-24 59 → 2026-12-23 61（+2）
 
 
 ---

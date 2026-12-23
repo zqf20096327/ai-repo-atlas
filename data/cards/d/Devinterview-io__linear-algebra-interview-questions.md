@@ -44,12 +44,12 @@ Devinterview.io 维护的线性代数面试题仓库：收录 70 道核心问题
 ```mermaid
 xychart-beta
     title "Devinterview-io/linear-algebra-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-23 25 → 2026-12-22 25（+0）
+2026-11-24 25 → 2026-12-23 25（+0）
 
 
 ---

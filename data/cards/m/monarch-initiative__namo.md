@@ -1,6 +1,6 @@
 # monarch-initiative/namo
 
-⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-19 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
+⭐ 18 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/monarch-initiative/namo) · [官网](https://monarch-initiative.github.io/namo/) · 组织维护
 
 **面向毒理学与生物医学研究的模型系统本体与模式**
 
@@ -46,12 +46,12 @@ NAMO 是描述毒理学、药物发现与生物医学研究中使用的模型系
 ```mermaid
 xychart-beta
     title "monarch-initiative/namo 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

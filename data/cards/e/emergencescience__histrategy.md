@@ -1,6 +1,6 @@
 # emergencescience/histrategy
 
-⭐ 41 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/emergencescience/histrategy) · [官网](https://emergence.science/play/histrategy) · 组织维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/emergencescience/histrategy) · [官网](https://emergence.science/play/histrategy) · 组织维护 · 中文 README
 
 **AI 驱动的历史叙事策略游戏，含三国、罗马与南明剧本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "emergencescience/histrategy 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-06", "2026-12-14", "2026-12-15", "2026-12-23"]
     y-axis "stars" 36 --> 42
     line [37, 38, 39, 40, 41, 41]
 ```
 
-2026-11-23 37 → 2026-12-22 41（+4）
+2026-11-24 37 → 2026-12-23 41（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # DoubleData/doublecrawl-cli
 
-⭐ 8 · 推送 2026-12-15 · [GitHub](https://github.com/DoubleData/doublecrawl-cli) · [官网](https://doublecrawl.com) · 组织维护
+⭐ 8 · 推送 2026-12-22 · [GitHub](https://github.com/DoubleData/doublecrawl-cli) · [官网](https://doublecrawl.com) · 组织维护
 
 **给终端脚本和 AI agent 提供网页抓取的命令行工具**
 
@@ -46,12 +46,12 @@ Go 编写的单文件静态二进制 CLI：发送 URL 经 DoubleCrawl 服务端�
 ```mermaid
 xychart-beta
     title "DoubleData/doublecrawl-cli 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-09", "2026-12-23"]
     y-axis "stars" 5 --> 9
     line [6, 7, 8, 8]
 ```
 
-2026-11-23 6 → 2026-12-22 8（+2）
+2026-11-24 6 → 2026-12-23 8（+2）
 
 
 ---

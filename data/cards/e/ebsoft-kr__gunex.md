@@ -1,6 +1,6 @@
 # ebsoft-kr/gunex
 
-⭐ 15 · 推送 2026-12-14 · [GitHub](https://github.com/ebsoft-kr/gunex) · 组织维护
+⭐ 15 · 推送 2026-12-22 · [GitHub](https://github.com/ebsoft-kr/gunex) · 组织维护
 
 **Windows 上的本地 LLM 办公自动化 AI 工作代理**
 
@@ -46,12 +46,12 @@ EBSoft 开发的 AI 工作代理，在用户 PC 上运行，将用户请求转�
 ```mermaid
 xychart-beta
     title "ebsoft-kr/gunex 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 11 --> 16
     line [12, 15, 15]
 ```
 
-2026-12-16 12 → 2026-12-22 15（+3）
+2026-12-16 12 → 2026-12-23 15（+3）
 
 
 ---

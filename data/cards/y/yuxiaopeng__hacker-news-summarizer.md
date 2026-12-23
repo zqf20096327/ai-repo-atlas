@@ -1,6 +1,6 @@
 # yuxiaopeng/hacker-news-summarizer
 
-⭐ 33 · Python · 推送 2026-12-20 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-21 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
 
 **为中文读者自动生成 Hacker News 热文摘要与翻译的每日内容仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "yuxiaopeng/hacker-news-summarizer 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-29", "2026-12-18", "2026-12-23"]
     y-axis "stars" 31 --> 34
     line [32, 33, 32, 33, 33]
 ```
 
-2026-11-23 32 → 2026-12-22 33（+1）
+2026-11-24 32 → 2026-12-23 33（+1）
 
 
 ---

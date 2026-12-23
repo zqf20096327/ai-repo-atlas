@@ -1,6 +1,6 @@
 # tapilot-ai/tapilot
 
-⭐ 147 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tapilot-ai/tapilot) · [官网](https://tapilot.lifeos.md) · 组织维护 · 中文 README
+⭐ 149 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tapilot-ai/tapilot) · [官网](https://tapilot.lifeos.md) · 组织维护 · 中文 README
 
 **用自然语言操控 Android 手机屏幕的 AI agent 应用**
 
@@ -46,12 +46,12 @@ Tapilot 是一个 Android 应用，用户以自然语言下达任务，由 Midsc
 ```mermaid
 xychart-beta
     title "tapilot-ai/tapilot 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 141 --> 148
-    line [142, 144, 145, 146, 147, 147]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 141 --> 150
+    line [142, 144, 145, 146, 147, 149]
 ```
 
-2026-11-23 142 → 2026-12-22 147（+5）
+2026-11-24 142 → 2026-12-23 149（+7）
 
 
 ---

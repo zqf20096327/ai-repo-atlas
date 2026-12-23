@@ -1,6 +1,6 @@
 # guanyilun/agent-sh
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/guanyilun/agent-sh) · [官网](https://agent-sh.dev) · 个人维护
 
 **可组合 agent 运行时：终端里一键接入任意 agent 后端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guanyilun/agent-sh 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-23 67 → 2026-12-22 68（+1）
+2026-11-24 67 → 2026-12-23 68（+1）
 
 
 ---

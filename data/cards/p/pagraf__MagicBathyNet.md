@@ -45,12 +45,12 @@ MagicBathyNet 是由 MagicBathy 项目（欧盟 HORIZON Europe 资助）发布�
 ```mermaid
 xychart-beta
     title "pagraf/MagicBathyNet 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-23 54 → 2026-12-22 54（+0）
+2026-11-24 54 → 2026-12-23 54（+0）
 
 
 ---

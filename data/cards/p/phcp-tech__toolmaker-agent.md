@@ -1,6 +1,6 @@
 # phcp-tech/toolmaker-agent
 
-⭐ 92 · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
+⭐ 92 · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/phcp-tech/toolmaker-agent) · [官网](https://toolmaker.io) · 组织维护 · 中文 README
 
 **Agentic AI 软件工程生命周期平台：人机协作管理结构化研发记录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "phcp-tech/toolmaker-agent 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-23 92 → 2026-12-22 92（+0）
+2026-11-24 92 → 2026-12-23 92（+0）
 
 
 ---

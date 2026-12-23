@@ -1,6 +1,6 @@
 # Alessmorelab/CareerFlow
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Alessmorelab/CareerFlow) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Alessmorelab/CareerFlow) · 个人维护 · 中文 README
 
 **本地运行的求职工作台：采集岗位、按简历评分、人工确认后投递**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alessmorelab/CareerFlow 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 4（+0）
 
 
 ---

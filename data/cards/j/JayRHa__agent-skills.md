@@ -1,6 +1,6 @@
 # JayRHa/agent-skills
 
-⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JayRHa/agent-skills) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/JayRHa/agent-skills) · 个人维护
 
 **面向编码 agent 的技能合集：74 个 SKILL.md 即插即用包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JayRHa/agent-skills 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-23 14 → 2026-12-22 16（+2）
+2026-11-24 14 → 2026-12-23 17（+3）
 
 
 ---

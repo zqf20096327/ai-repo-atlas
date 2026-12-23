@@ -1,6 +1,6 @@
 # Ludo-AI/ludo-cli
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Ludo-AI/ludo-cli) · [官网](https://ludo.ai/developers/cli) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ludo-AI/ludo-cli) · [官网](https://ludo.ai/developers/cli) · 组织维护
 
 **给游戏开发者与编程代理的 AI 游戏资产生成 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ludo-AI/ludo-cli 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-23"]
     y-axis "stars" 13 --> 19
     line [14, 16, 18, 18]
 ```
 
-2026-11-23 14 → 2026-12-22 18（+4）
+2026-11-24 14 → 2026-12-23 18（+4）
 
 
 ---

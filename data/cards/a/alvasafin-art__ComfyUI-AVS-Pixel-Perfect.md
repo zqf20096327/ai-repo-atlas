@@ -1,6 +1,6 @@
 # alvasafin-art/ComfyUI-AVS-Pixel-Perfect
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/alvasafin-art/ComfyUI-AVS-Pixel-Perfect) · 个人维护
 
 **ComfyUI 节点：AI 局部编辑时保留原图像素，免画遮罩**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alvasafin-art/ComfyUI-AVS-Pixel-Perfect 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    title "alvasafin-art/ComfyUI-AVS-Pixel-Perfect 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 14
-    line [3, 10, 13]
+    line [3, 10, 13, 13]
 ```
 
-2026-12-20 3 → 2026-12-22 13（+10）
+2026-12-20 3 → 2026-12-23 13（+10）
 
 
 ---

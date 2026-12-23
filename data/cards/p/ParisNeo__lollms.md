@@ -1,6 +1,6 @@
 # ParisNeo/lollms
 
-⭐ 110 · Vue · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ParisNeo/lollms) · [官网](https://lollms.com) · 个人维护
+⭐ 110 · Vue · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ParisNeo/lollms) · [官网](https://lollms.com) · 个人维护
 
 **多用户自托管 LLM 聊天服务：RAG、人格系统、多模态**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ParisNeo/lollms 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-22"]
+    title "ParisNeo/lollms 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-06", "2026-12-12", "2026-12-22", "2026-12-23"]
     y-axis "stars" 105 --> 111
-    line [106, 107, 108, 109, 110]
+    line [106, 107, 108, 109, 110, 110]
 ```
 
-2026-11-23 106 → 2026-12-22 110（+4）
+2026-11-24 106 → 2026-12-23 110（+4）
 
 
 ---

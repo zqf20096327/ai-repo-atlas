@@ -1,6 +1,6 @@
 # Sh1fuIs/urPal
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
+⭐ 19 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
 **Windows 端 Gemini 驱动的个人 AI 助手：研究、规划并执行任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Sh1fuIs/urPal 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 5 --> 19
-    line [6, 8, 12, 13, 15, 18]
+    title "Sh1fuIs/urPal 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 20
+    line [6, 8, 12, 13, 15, 18, 19]
 ```
 
-2026-12-14 6 → 2026-12-22 18（+12）
+2026-12-14 6 → 2026-12-23 19（+13）
 
 
 ---

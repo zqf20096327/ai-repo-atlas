@@ -1,6 +1,6 @@
 # bbalouki/bbstrader
 
-⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bbalouki/bbstrader) · [官网](https://github.com/bbalouki/bbstrader) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bbalouki/bbstrader) · [官网](https://github.com/bbalouki/bbstrader) · 个人维护
 
 **面向量化交易者的 C++/Python 混合交易与回测工具包**
 
@@ -47,12 +47,12 @@ bbstrader 是用 C++ 与 Python 构建的投资交易工具包：C++ 层承担�
 ```mermaid
 xychart-beta
     title "bbalouki/bbstrader 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

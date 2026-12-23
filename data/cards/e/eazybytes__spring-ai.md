@@ -1,6 +1,6 @@
 # eazybytes/spring-ai
 
-⭐ 193 · Java · 推送 2026-11-01 · [GitHub](https://github.com/eazybytes/spring-ai) · [官网](https://www.udemy.com/course/java-spring-ai/?referralCode=144430555105E7ADD679) · 组织维护
+⭐ 194 · Java · 推送 2026-11-01 · [GitHub](https://github.com/eazybytes/spring-ai) · [官网](https://www.udemy.com/course/java-spring-ai/?referralCode=144430555105E7ADD679) · 组织维护
 
 **Spring AI 课程的参考资源与工具链接汇总**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "eazybytes/spring-ai 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 185 --> 194
-    line [186, 187, 188, 189, 191, 192, 193, 193]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 185 --> 195
+    line [186, 187, 188, 189, 191, 192, 193, 194]
 ```
 
-2026-11-23 186 → 2026-12-22 193（+7）
+2026-11-24 186 → 2026-12-23 194（+8）
 
 
 ---

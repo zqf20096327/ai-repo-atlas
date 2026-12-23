@@ -1,6 +1,6 @@
 # uav4geo/OpenPointClass
 
-⭐ 204 · C++ · AGPL-3.0 · 推送 2026-06-11 · [GitHub](https://github.com/uav4geo/OpenPointClass) · 组织维护
+⭐ 205 · C++ · AGPL-3.0 · 推送 2026-06-11 · [GitHub](https://github.com/uav4geo/OpenPointClass) · 组织维护
 
 **三维点云语义分割工具：从标注点云训练模型并分类新数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "uav4geo/OpenPointClass 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 203 --> 205
-    line [204, 204]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 203 --> 206
+    line [204, 205]
 ```
 
-2026-11-23 204 → 2026-12-22 204（+0）
+2026-11-24 204 → 2026-12-23 205（+1）
 
 
 ---

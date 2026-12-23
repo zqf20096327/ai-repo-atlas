@@ -1,6 +1,6 @@
 # dkapo88/WonderWhisper
 
-⭐ 11 · Kotlin · MIT · 推送 2026-05-02 · [GitHub](https://github.com/dkapo88/WonderWhisper) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2026-05-02 · [GitHub](https://github.com/dkapo88/WonderWhisper) · 个人维护
 
 **安卓系统级语音听写应用：录音转文字并插入任意输入框**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dkapo88/WonderWhisper 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BaLaurent/agent-desktop
 
-⭐ 60 · TypeScript · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/BaLaurent/agent-desktop) · [官网](https://agent-desktop.site) · 个人维护
+⭐ 61 · TypeScript · AGPL-3.0 · 推送 2026-08-31 · [GitHub](https://github.com/BaLaurent/agent-desktop) · [官网](https://agent-desktop.site) · 个人维护
 
 **面向 agent 的可配置 LLM 桌面客户端，默认 Claude**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BaLaurent/agent-desktop 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 57 --> 62
+    line [58, 59, 60, 61]
 ```
 
-2026-11-23 58 → 2026-12-22 60（+2）
+2026-11-24 58 → 2026-12-23 61（+3）
 
 
 ---

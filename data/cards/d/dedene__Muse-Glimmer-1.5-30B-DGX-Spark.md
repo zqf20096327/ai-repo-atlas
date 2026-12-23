@@ -1,6 +1,6 @@
 # dedene/Muse-Glimmer-1.5-30B-DGX-Spark
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dedene/Muse-Glimmer-1.5-30B-DGX-Spark) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dedene/Muse-Glimmer-1.5-30B-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上部署 Muse Glimmer 1.5 30B 的 Docker 部署套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dedene/Muse-Glimmer-1.5-30B-DGX-Spark 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

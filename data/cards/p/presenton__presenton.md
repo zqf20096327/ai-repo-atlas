@@ -1,10 +1,10 @@
 # presenton/presenton
 
-⭐ 12,396 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
+⭐ 12,406 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/presenton/presenton) · [官网](https://presenton.ai) · 组织维护
 
-**开源自托管 AI 演示文稿生成器与生成 API，Gamma 的替代品**
+**开源自托管 AI 演示文稿生成器与生成 API**
 
-Presenton 提供 Web、桌面与 API 三种形态的 AI 演示文稿生成服务：从提示词或上传文档生成可编辑的 PPTX/PDF 幻灯片，内置商业与教育类模板，支持 HTML+Tailwind CSS 自定义模板、拖拽编辑与导出。模型接入采用 BYOK 机制，支持 OpenAI、Gemini、Anthropic、Ollama 等多种供应商及任意 OpenAI 兼容端点，文本与图像生成可分别配置；内置 MCP Server 可通过 Model Context Protocol 调用生成能力。部署方式包括 Docker（含 GPU 镜像与 docker-compose）、Electron 桌面应用、Railway/DigitalOcean 一键部署；企业版提供 Kubernetes Helm chart、审计日志与 SSO/OIDC/SCIM 认证。
+从提示词、上传文档或自定义 PowerPoint 模板生成可编辑的 PPTX/PDF 演示文稿，提供拖拽编辑器与内置模板库。支持 BYOK 接入多种模型服务商及 OpenAI 兼容端点，可通过 Docker、Electron 桌面应用或云端使用，并内置 MCP Server、多用户工作区与 Helm/Kubernetes 企业部署选项。Apache 2.0 许可，另有 Enterprise 商业版。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Presenton 提供 Web、桌面与 API 三种形态的 AI 演示文稿生成服务
 
 ## 能力要点
 
-- 从提示词或文档生成完全可编辑的 PPTX/PDF 演示文稿
-- BYOK 多供应商接入（OpenAI/Gemini/Anthropic/Ollama/任意 OpenAI 兼容端点）
-- 内置 MCP Server 与 AI 演示文稿生成 API，可作团队 API 服务部署
-- Docker 一键部署（含 GPU 镜像）与 Electron 桌面应用（Mac/Windows/Linux）
+- 从提示词或文档生成完全可编辑的 PPTX/PDF
+- 支持 Ollama/LM Studio 本地模型及多家云端服务商（BYOK）
+- 内置 MCP Server，可通过 Model Context Protocol 生成演示文稿
+- Docker 一条命令部署，支持 GPU 与本地模型运行
 
 ## 适用场景
 
-- 自托管生成商业报告、路演与教学幻灯片并导出 PPTX
-- 把演示文稿生成能力作为 API 接入自己的产品流程
-- 本地运行开源模型，保证生成内容不出本机
-- 通过 MCP 在其他 agent 应用中调用幻灯片生成
+- 为商业报告和路演快速生成初稿幻灯片再用编辑器润色
+- 自托管部署以掌控模型选择与数据隐私
+- 通过 API 为团队提供演示文稿生成服务
 
 ## 场景标签
 
- · 领域:办公/内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: # Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternativ
-> L29: - Works with Ollama, LM Studio, OpenAI, Gemini, Vertex AI, Azure OpenAI, Amazon Bedrock, Fireworks, Together AI, An
-> L30: - Comes with AI Presentation Generation API
+> L44: Create presentations from a prompt, an uploaded document, or your own PowerPoint design. Choose from built-in templ
+> L170: - Built-In MCP Server — Generate presentations over Model Context Protocol
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "presenton/presenton 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 11965 --> 12435
-    line [12004, 12037, 12050, 12062, 12073, 12078, 12084, 12102, 12122, 12137, 12150, 12167, 12184, 12202, 12240, 12249, 12261, 12277, 12293, 12313, 12327, 12352, 12363, 12376, 12382, 12396]
+    title "presenton/presenton 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 11964 --> 12446
+    line [12004, 12037, 12050, 12062, 12073, 12078, 12084, 12102, 12122, 12137, 12150, 12167, 12184, 12202, 12240, 12249, 12261, 12277, 12293, 12313, 12327, 12352, 12363, 12376, 12382, 12396, 12406]
 ```
 
-2026-11-23 12,004 → 2026-12-22 12,396（+392）
+2026-11-24 12,004 → 2026-12-23 12,406（+402）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4e48723bbfc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `67e89fa106b3` · [字段定义](../../DATASET.md)*

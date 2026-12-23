@@ -1,6 +1,6 @@
 # sjkncs/worldmonitor
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/sjkncs/worldmonitor) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-03-06 · [GitHub](https://github.com/sjkncs/worldmonitor) · 个人维护 · 中文 README
 
 **实时全球情报仪表盘：新闻聚合、地缘监控与 AI 简报**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sjkncs/worldmonitor 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
     y-axis "stars" 23 --> 26
-    line [25, 24, 24]
+    line [25, 24, 25]
 ```
 
-2026-11-23 25 → 2026-12-22 24（-1）
+2026-11-24 25 → 2026-12-23 25（+0）
 
 
 ---

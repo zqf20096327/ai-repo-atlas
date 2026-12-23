@@ -1,6 +1,6 @@
 # justin13601/ACES
 
-⭐ 51 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/justin13601/ACES) · [官网](https://eventstreamaces.readthedocs.io/en/latest/) · 组织维护
 
 **为医疗研究者从事件流 EHR 数据自动提取任务队列的 Python 库**
 
@@ -46,12 +46,12 @@ ACES（Automatic Cohort Extraction System）是一个 Python 库，用于从事�
 ```mermaid
 xychart-beta
     title "justin13601/ACES 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-23 51 → 2026-12-22 51（+0）
+2026-11-24 51 → 2026-12-23 51（+0）
 
 
 ---

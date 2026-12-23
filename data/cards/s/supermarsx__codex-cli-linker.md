@@ -1,6 +1,6 @@
 # supermarsx/codex-cli-linker
 
-⭐ 13 · Python · MIT · 推送 2026-01-18 · [GitHub](https://github.com/supermarsx/codex-cli-linker) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/supermarsx/codex-cli-linker) · [官网](https://supermarsx.github.io/codex-cli-linker/) · 个人维护
 
 **为 Codex CLI 生成接入 LM Studio/Ollama 等本地模型的配置文件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "supermarsx/codex-cli-linker 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

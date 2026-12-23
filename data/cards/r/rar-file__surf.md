@@ -1,6 +1,6 @@
 # rar-file/surf
 
-⭐ 38 · Python · MIT · 推送 2026-05-21 · [GitHub](https://github.com/rar-file/surf) · [官网](https://surf-web-jade.vercel.app/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rar-file/surf) · [官网](https://surf.rar.md) · 个人维护
 
 **自托管 AI 聊天客户端：网页 UI 与终端 CLI，多模型接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rar-file/surf 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-23 37 → 2026-12-22 38（+1）
+2026-11-24 37 → 2026-12-23 38（+1）
 
 
 ---

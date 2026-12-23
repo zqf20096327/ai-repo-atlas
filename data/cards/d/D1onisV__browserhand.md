@@ -45,12 +45,12 @@ BrowserHand 由一个 Chromium 扩展和一个仅监听 127.0.0.1 的本地 Node
 ```mermaid
 xychart-beta
     title "D1onisV/browserhand 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-22 3（+0）
+2026-11-24 3 → 2026-12-23 3（+0）
 
 
 ---

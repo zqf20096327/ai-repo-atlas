@@ -1,6 +1,6 @@
 # speleoalex/myagent
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/speleoalex/myagent) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/speleoalex/myagent) · 个人维护
 
 **自托管离线个人 AI 助手：本地模型+离线知识库+IoT 控制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "speleoalex/myagent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # levimackay/lydia-cli
 
-⭐ 38 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/levimackay/lydia-cli) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/levimackay/lydia-cli) · 个人维护
 
 **终端本地 AI 编程代理：用本地 Ollama 读写代码、跑命令、驱动 git**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "levimackay/lydia-cli 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-23 38 → 2026-12-22 38（+0）
+2026-11-24 38 → 2026-12-23 39（+1）
 
 
 ---

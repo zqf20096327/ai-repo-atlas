@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-java
 
-⭐ 35 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/langsmith-java) · 组织维护
+⭐ 35 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langsmith-java) · 组织维护
 
 **给 Java 开发者接入 LangSmith 平台 REST API 的官方 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-java 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 35（+1）
 
 
 ---

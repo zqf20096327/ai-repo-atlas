@@ -1,6 +1,6 @@
 # zvec-ai/zvec-mcp-server
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/zvec-ai/zvec-mcp-server) · [官网](https://zvec.org/en/) · 组织维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zvec-ai/zvec-mcp-server) · [官网](https://zvec.org/en/) · 组织维护 · 中文 README
 
 **让 LLM 通过 MCP 操作 Zvec 向量数据库的服务器**
 
@@ -45,12 +45,12 @@ Zvec（阿里巴巴嵌入式向量数据库）官方 MCP 服务器，向 LLM 提
 ```mermaid
 xychart-beta
     title "zvec-ai/zvec-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

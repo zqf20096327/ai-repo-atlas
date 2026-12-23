@@ -1,10 +1,10 @@
 # apache/maka
 
-⭐ 6,115 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护
+⭐ 6,123 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/apache/maka) · [官网](https://maka.apache.org) · 组织维护 · 中文 README
 
-**本地优先的 Rust 原生 AI agent 工作台，多端统一运行**
+**本地优先的 AI agent 工作台：统一桌面/终端/iOS/Web 运行 agent 并完整留痕**
 
-Apache 孵化项目，以单一 Rust Runtime Host 支撑桌面（macOS/Windows/Linux）、终端、iOS 与自托管 Web 等多端前端，后台负责模型执行、权限与 OS 沙箱，所有运行、审批和工具回执记录在追加式 SQLite 日志中。提供个人 agent（Baka）与待办审批队列、共享房间与并行 Git worktree worker、IM 桥接、笔记、插件与技能系统；70+ 内置模型供应商接入，可驱动 Claude Code/Codex 等外部编码 agent。桌面安装包与 npm CLI 均为便捷构建，正式发布为 ASF 签名源码包。
+以单一 Rust Runtime Host 为核心的 AI agent 工作区，覆盖 macOS、Windows、Linux、iOS、终端与自托管 Web 六端，统一管理模型执行、权限、OS 沙箱与 SQLite 状态。每次运行、审批与工具调用以 append-only 日志记录，前端关闭后台任务继续执行。内置 70+ 模型接入、MCP/ACP 协议、浏览器与桌面自动化、Git worktree 并行 worker、六通道 IM 桥接与个人代理 Baka。桌面提供安装包，CLI 经 npm 安装；官方发布为 ASF 签名的源码包。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ Apache 孵化项目，以单一 Rust Runtime Host 支撑桌面（macOS/Windows/L
 
 ## 能力要点
 
-- Rust Runtime Host 统一多端，关闭窗口不中断后台运行
-- 追加式 SQLite 日志记录每次运行、审批与工具回执
-- 70+ 内置模型供应商（含 Anthropic/OpenAI/Ollama 等）与 MCP/ACP 协议支持
-- 基于 Seatbelt/bubblewrap/MXC 的 fail-close 命令级 OS 沙箱
+- Rust Runtime Host 统一六端，SQLite append-only 记录每次运行、审批与工具凭证
+- 70+ 内置模型接入，含 Ollama/LM Studio 本地后端与 OpenAI/Anthropic 兼容端点
+- 原生 GUI（AppKit/Direct2D/GTK4）零 Electron，终端内运行图形工作台
+- Seatbelt/bubblewrap/MXC 逐命令 OS 沙箱隔离与出站网络白名单
 
 ## 适用场景
 
-- 在桌面、终端与手机之间切换并接续未完成的 agent 任务
-- 把本地工作区接入微信/飞书/Slack 等 IM 通道
-- 多 agent 并行 worktree 协作与审批队列管理
-- 通过自有服务器 Fleet 控制台管理多台机器
+- 跨桌面与终端切换而不中断正在运行的 agent 任务
+- 通过 IM（微信/飞书/钉钉等）接收审批并远程驱动本地工作区
+- 用并行 worktree worker 分派多个编码代理处理同一仓库
+- 审计 agent 的全部历史运行记录与工具调用凭证
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`GUI 自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  One Rust Runtime Host and one native UI engine across macOS, Windows, Linux, iOS, Terminal, and self-hosted Web ,
 > L20: Most agent tools are either a thin chat box wrapped in Electron or a headless CLI that loses state the moment a ter
 > L45: - **70+ Built-in Model Providers**: Anthropic, OpenAI, Google Gemini, DeepSeek, Kimi, MiniMax, Qwen, GLM, Groq, Ope
 
@@ -46,14 +45,14 @@ Apache 孵化项目，以单一 Rust Runtime Host 支撑桌面（macOS/Windows/L
 
 ```mermaid
 xychart-beta
-    title "apache/maka 星数(近 24 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 5986 --> 6126
-    line [5997, 6000, 6005, 6011, 6014, 6017, 6021, 6026, 6031, 6030, 6028, 6027, 6029, 6033, 6032, 6035, 6036, 6039, 6041, 6043, 6048, 6060, 6092, 6115]
+    title "apache/maka 星数(近 25 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5985 --> 6135
+    line [5997, 6000, 6005, 6011, 6014, 6017, 6021, 6026, 6031, 6030, 6028, 6027, 6029, 6033, 6032, 6035, 6036, 6039, 6041, 6043, 6048, 6060, 6092, 6115, 6123]
 ```
 
-2026-11-23 5,997 → 2026-12-22 6,115（+118）
+2026-11-24 5,997 → 2026-12-23 6,123（+126）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d89b704da7ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `46c2df25aaf5` · [字段定义](../../DATASET.md)*

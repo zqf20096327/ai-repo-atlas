@@ -1,6 +1,6 @@
 # faceair/oh-my-antigravity
 
-⭐ 3 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/faceair/oh-my-antigravity) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/faceair/oh-my-antigravity) · 个人维护 · 中文 README
 
 **给 Antigravity 编码 agent 加持久记忆、运行时与跨模型审查的扩展套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "faceair/oh-my-antigravity 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-22 3（+0）
+2026-12-10 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Quasynvo/Quasnooze
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Quasynvo/Quasnooze) · [官网](https://quasynvo.github.io/Quasnooze/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Quasynvo/Quasnooze) · [官网](https://quasynvo.github.io/Quasnooze/) · 个人维护
 
 **本地优先的个人 AI 语音助手，多渠道接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Quasynvo/Quasnooze 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-12", "2026-12-23"]
     y-axis "stars" 11 --> 15
     line [14, 13, 12, 12]
 ```
 
-2026-11-23 14 → 2026-12-22 12（-2）
+2026-11-24 14 → 2026-12-23 12（-2）
 
 
 ---

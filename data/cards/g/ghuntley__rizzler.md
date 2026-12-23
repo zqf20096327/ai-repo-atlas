@@ -45,12 +45,12 @@ Rust 编写的 Git merge driver：注册为 Git 自定义合并驱动后，在 m
 ```mermaid
 xychart-beta
     title "ghuntley/rizzler 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-23 69 → 2026-12-22 69（+0）
+2026-11-24 69 → 2026-12-23 69（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W
 
-⭐ 56 · 推送 2026-09-02 · [GitHub](https://github.com/Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W) · 个人维护
+⭐ 57 · 推送 2026-09-02 · [GitHub](https://github.com/Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W) · 个人维护
 
 **树莓派 Zero 2 W 上部署本地 LLM 的教程指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Gilzone/Installing-a-LLM-on-Raspberry-Pi-Zero-2-W 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 50 --> 57
-    line [51, 52, 53, 54, 55, 56, 56]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 50 --> 58
+    line [51, 52, 53, 54, 55, 56, 57]
 ```
 
-2026-11-23 51 → 2026-12-22 56（+5）
+2026-11-24 51 → 2026-12-23 57（+6）
 
 
 ---

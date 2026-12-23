@@ -1,6 +1,6 @@
 # heypandax/pairlet
 
-⭐ 163 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heypandax/pairlet) · [官网](https://pairlet.org/) · 个人维护 · 中文 README
+⭐ 162 · Kotlin · MIT · 推送 2026-12-13 · [GitHub](https://github.com/heypandax/pairlet) · [官网](https://pairlet.org/) · 个人维护 · 中文 README
 
 **让开发者从手机/平板远程掌控本机命令行编码代理**
 
@@ -46,12 +46,12 @@ Pairlet 是一个开源、本地优先的命令行编码代理控制平面：代
 ```mermaid
 xychart-beta
     title "heypandax/pairlet 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-23"]
     y-axis "stars" 159 --> 165
-    line [160, 162, 163, 164, 163, 163]
+    line [160, 162, 163, 164, 163, 162]
 ```
 
-2026-11-23 160 → 2026-12-22 163（+3）
+2026-11-24 160 → 2026-12-23 162（+2）
 
 
 ---

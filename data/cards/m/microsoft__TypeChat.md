@@ -1,6 +1,6 @@
 # microsoft/TypeChat
 
-⭐ 8,693 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
+⭐ 8,693 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
 
 **帮开发者用类型定义构建自然语言接口的库**
 
@@ -45,13 +45,13 @@ TypeChat 是微软提供的 TypeScript/JavaScript 库，用类型（schema）替
 
 ```mermaid
 xychart-beta
-    title "microsoft/TypeChat 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-22"]
+    title "microsoft/TypeChat 星数(近 12 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-22", "2026-12-23"]
     y-axis "stars" 8690 --> 8697
-    line [8693, 8695, 8694, 8695, 8696, 8695, 8694, 8693, 8692, 8691, 8693]
+    line [8693, 8695, 8694, 8695, 8696, 8695, 8694, 8693, 8692, 8691, 8693, 8693]
 ```
 
-2026-11-23 8,693 → 2026-12-22 8,693（+0）
+2026-11-24 8,693 → 2026-12-23 8,693（+0）
 
 
 ---

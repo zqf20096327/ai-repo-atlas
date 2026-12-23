@@ -1,6 +1,6 @@
 # test1card/femis-skill
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
 **为 AI agent 提供 FEM/CAE 结果治理规则的文本化技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "test1card/femis-skill 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23"]
     y-axis "stars" 8 --> 38
     line [10, 11, 13, 24, 35, 36, 36]
 ```
 
-2026-11-23 10 → 2026-12-22 36（+26）
+2026-11-24 10 → 2026-12-23 36（+26）
 
 
 ---

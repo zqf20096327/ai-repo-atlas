@@ -1,6 +1,6 @@
 # ayyitong888/VRCForge
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 组织维护 · 中文 README
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 组织维护 · 中文 README
 
 **给 VRChat Avatar 创作者的 AI 辅助改模与 Unity MCP 工具**
 
@@ -46,12 +46,12 @@ VRCForge 是面向 VRChat Avatar 创作者的开源改模工具，由 Windows Ap
 ```mermaid
 xychart-beta
     title "ayyitong888/VRCForge 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-23 22 → 2026-12-22 24（+2）
+2026-11-24 22 → 2026-12-23 25（+3）
 
 
 ---

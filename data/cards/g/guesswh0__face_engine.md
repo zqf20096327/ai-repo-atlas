@@ -1,6 +1,6 @@
 # guesswh0/face_engine
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/guesswh0/face_engine) · [官网](https://face-engine.readthedocs.io) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/guesswh0/face_engine) · [官网](https://face-engine.readthedocs.io) · 个人维护
 
 **Python 人脸识别库：检测、嵌入比对、活体检测接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "guesswh0/face_engine 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

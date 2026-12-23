@@ -1,6 +1,6 @@
 # sajid5669/AutoShorts-Studio
 
-⭐ 17 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/sajid5669/AutoShorts-Studio) · 个人维护
+⭐ 17 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/sajid5669/AutoShorts-Studio) · 个人维护
 
 **面向社媒的自动化短视频生成平台（AI 脚本+配音+发布）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sajid5669/AutoShorts-Studio 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-12", "2026-12-23"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-23 15 → 2026-12-22 17（+2）
+2026-11-24 15 → 2026-12-23 17（+2）
 
 
 ---

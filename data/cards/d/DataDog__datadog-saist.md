@@ -1,6 +1,6 @@
 # DataDog/datadog-saist
 
-⭐ 111 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/DataDog/datadog-saist) · [官网](https://docs.datadoghq.com/security/code_security/) · 组织维护
+⭐ 111 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/DataDog/datadog-saist) · [官网](https://docs.datadoghq.com/security/code_security/) · 组织维护
 
 **AI-native SAST 工具：用 LLM 扫描代码漏洞**
 
@@ -46,12 +46,12 @@ Datadog 开源的静态安全测试（SAST）工具，通过 LLM 而非纯规则
 ```mermaid
 xychart-beta
     title "DataDog/datadog-saist 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-10", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-10", "2026-12-19", "2026-12-23"]
     y-axis "stars" 108 --> 112
     line [109, 110, 111, 110, 111, 111]
 ```
 
-2026-11-23 109 → 2026-12-22 111（+2）
+2026-11-24 109 → 2026-12-23 111（+2）
 
 
 ---

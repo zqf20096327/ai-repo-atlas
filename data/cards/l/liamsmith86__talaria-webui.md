@@ -44,13 +44,13 @@ Talaria WebUI 是一个轻量的 Web 前端，通过 Hermes Agent 的 API server
 
 ```mermaid
 xychart-beta
-    title "liamsmith86/talaria-webui 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-18", "2026-12-22"]
+    title "liamsmith86/talaria-webui 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13]
+    line [10, 11, 12, 13, 13]
 ```
 
-2026-11-23 10 → 2026-12-22 13（+3）
+2026-11-24 10 → 2026-12-23 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # getbridgekit/bridgekit
 
-⭐ 10 · Python · MIT · 推送 2026-09-19 · [GitHub](https://github.com/getbridgekit/bridgekit) · [官网](https://usebridgekit.com) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/getbridgekit/bridgekit) · [官网](https://usebridgekit.com) · 组织维护
 
 **给数据科学家的 Jupyter AI 工具集：评审/规划/检索/红队**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getbridgekit/bridgekit 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-22"]
+    x-axis ["2026-12-06", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-06 10 → 2026-12-22 10（+0）
+2026-12-06 10 → 2026-12-23 10（+0）
 
 
 ---

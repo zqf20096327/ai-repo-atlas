@@ -1,6 +1,6 @@
 # Karnemorkon/holos-tts-core
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Karnemorkon/holos-tts-core) · 个人维护
 
 **乌克兰语 TTS 服务：C++20+ONNX 本地语音合成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Karnemorkon/holos-tts-core 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-13", "2026-11-16", "2026-11-22", "2026-11-29"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-08", "2026-11-13", "2026-11-16", "2026-11-22", "2026-12-23"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 6, 7, 11]
 ```
 
-2026-11-08 4 → 2026-11-29 7（+3）
+2026-11-08 4 → 2026-12-23 11（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # twinsant/ML
 
-⭐ 137 · Jupyter Notebook · 推送 2026-05-30 · [GitHub](https://github.com/twinsant/ML) · [官网](https://www.twinsant.com) · 个人维护 · 中文 README
+⭐ 137 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/twinsant/ML) · [官网](https://www.twinsant.com) · 个人维护 · 中文 README
 
 **个人深度学习/空间智能学习笔记与资源清单**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "twinsant/ML 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-23"]
     y-axis "stars" 135 --> 139
     line [138, 137, 136, 137, 137]
 ```
 
-2026-11-23 138 → 2026-12-22 137（-1）
+2026-11-24 138 → 2026-12-23 137（-1）
 
 
 ---

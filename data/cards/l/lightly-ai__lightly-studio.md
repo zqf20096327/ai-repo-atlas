@@ -1,6 +1,6 @@
 # lightly-ai/lightly-studio
 
-⭐ 918 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lightly-ai/lightly-studio) · [官网](https://docs.lightly.ai/studio/) · 组织维护
+⭐ 918 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lightly-ai/lightly-studio) · [官网](https://docs.lightly.ai/studio/) · 组织维护
 
 **面向多模态 ML 团队的图像数据管理与标注平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lightly-ai/lightly-studio 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-23"]
     y-axis "stars" 912 --> 919
     line [913, 914, 915, 917, 918, 918]
 ```
 
-2026-11-23 913 → 2026-12-22 918（+5）
+2026-11-24 913 → 2026-12-23 918（+5）
 
 
 ---

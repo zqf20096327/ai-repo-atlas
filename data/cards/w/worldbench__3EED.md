@@ -1,6 +1,6 @@
 # worldbench/3EED
 
-⭐ 215 · Python · Apache-2.0 · 推送 2025-12-26 · [GitHub](https://github.com/worldbench/3EED) · [官网](https://project-3eed.github.io) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **跨车辆/无人机/四足平台的 3D 视觉定位数据集与基线**
 
@@ -11,7 +11,7 @@ NeurIPS 2025 Dataset & Benchmark Track 论文 3EED 的官方仓库：发布首�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

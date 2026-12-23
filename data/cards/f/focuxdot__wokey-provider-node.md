@@ -1,6 +1,6 @@
 # focuxdot/wokey-provider-node
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/focuxdot/wokey-provider-node) · [官网](https://wokey.ai/r/NODE) · 组织维护 · 中文 README
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/focuxdot/wokey-provider-node) · [官网](https://wokey.ai/r/NODE) · 组织维护 · 中文 README
 
 **供 Wokey 平台的共享闲置 AI 订阅流量出口节点**
 
@@ -46,12 +46,12 @@ Wokey 平台的提供方节点软件：用户在本机运行节点，将 Claude/
 ```mermaid
 xychart-beta
     title "focuxdot/wokey-provider-node 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-23"]
     y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 18, 18]
+    line [16, 17, 18, 19, 18, 19]
 ```
 
-2026-11-23 16 → 2026-12-22 18（+2）
+2026-11-24 16 → 2026-12-23 19（+3）
 
 
 ---

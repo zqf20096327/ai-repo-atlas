@@ -46,12 +46,12 @@ Pragmatic AI Labs 出品的 9 门课程专项，覆盖 Git 工作流、安全与
 ```mermaid
 xychart-beta
     title "paiml/mastering-github 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-22 10（+0）
+2026-12-18 10 → 2026-12-23 10（+0）
 
 
 ---

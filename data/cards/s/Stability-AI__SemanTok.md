@@ -46,12 +46,12 @@ Stability AI 发布的 SemanTok 推理与评测代码库：提供 tokenizer 重�
 ```mermaid
 xychart-beta
     title "Stability-AI/SemanTok 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-22 10（+0）
+2026-12-12 10 → 2026-12-23 10（+0）
 
 
 ---

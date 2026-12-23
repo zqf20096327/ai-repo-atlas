@@ -1,6 +1,6 @@
 # Jcorderop02/packet-tracer-mcp
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Jcorderop02/packet-tracer-mcp) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/Jcorderop02/packet-tracer-mcp) · 个人维护
 
 **控制 Cisco Packet Tracer 9 的 MCP 服务器，供 Claude 等 AI 客户端搭建网络拓扑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jcorderop02/packet-tracer-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

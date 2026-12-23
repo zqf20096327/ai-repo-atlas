@@ -1,10 +1,10 @@
 # yfedoseev/pdf_oxide
 
-⭐ 1,248 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
+⭐ 1,249 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/yfedoseev/pdf_oxide) · [官网](https://oxide.fyi) · 个人维护
 
-**给开发者的 Rust 内核 PDF 工具库：提取文本/图像、转 Markdown、创建编辑**
+**给 Python/Rust 等 20 种语言开发者的 PDF 提取/生成/编辑工具库**
 
-以 Rust 为内核、提供 19 种语言绑定（Python、Go、JS/TS、C#、Java 等）的 PDF 工具集，功能覆盖文本与图像提取、Markdown/HTML 转换、PDF 创建与编辑（注释、表单、书签等）。附带 CLI 工具与 MCP server，供 AI 助手读取 PDF。README 声明在 3,830 个 PDF 的一致性语料上 100% 通过，并给出与其他提取库的基准对比及多种限制说明。支持 pip、cargo、npm、brew 等多渠道安装，提供 Linux/macOS/Windows 预编译 wheel。
+以 Rust 为核心的 PDF 工具库，提供文本与图像提取、Markdown/HTML 转换、PDF 创建与编辑功能，并附带 CLI 工具与面向 AI 助手的 MCP server。核心机制是单一 Rust 实现配 19 种语言绑定（pip/npm/gem/go get 等分发），README 给出在 3,830 个 PDF 一致性语料上的基准数据，并单独报告真实文档面板的结果与局限（文本忠实度排名、长文档场景下其他引擎更快）。预编译 wheels 覆盖 Linux/macOS/Windows，Python 支持 3.11–3.15。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Rust 内核 + 19 种语言绑定，另含 CLI 与 MCP server
-- 文本/图像提取、Markdown/HTML 转换、PDF 创建与编辑
-- 3,830 个 PDF 一致性语料测试，Python 3.11–3.15 提供 Linux/macOS/Windows wheel
-- 多渠道安装：pip、cargo、npm、brew、go get、Maven、gem、composer 等
+- Rust 核心 + 19 种语言绑定（Python/Go/JS/C#/Java 等），另提供 CLI 与 MCP server
+- 支持文本/图像提取、Markdown 与 HTML 转换、PDF 创建、注释与表单字段编辑
+- 提供按文档类型预调的提取配置（ExtractionProfile）与区域限定提取 API
+- README 附 3,830 文件一致性语料与真实文档面板两套基准，并声明其局限
 
 ## 适用场景
 
-- 从 PDF 批量提取文本与图像用于数据处理流水线
-- 把 PDF 文档转换为 Markdown/HTML 供下游系统读取
-- 通过 MCP server 让 AI 助手读取本地 PDF 文件
-- 程序化创建或编辑 PDF（注释、表单、书签）
+- 从 PDF 批量提取文本、图片或转换为 Markdown 供后续处理
+- 在 Python/Rust 项目中创建或编辑 PDF（注释、表单、书签）
+- 通过 MCP server 让 AI 助手读取和检索本地 PDF 文档
 
 ## 场景标签
 
@@ -40,20 +39,20 @@
 
 > L3: A fast PDF library for text extraction, image extraction, and markdown conversion. A Rust core with bindings for **1
 > L52: ### MCP Server (for AI assistants)
-> L64: - **Complete** — Text extraction, image extraction, PDF creation, and editing in one library
+> L65: - **Multi-platform** — 20 languages (Rust core + 19 bindings: Python, Go, JS/TS, C#/.NET, Java, Kotlin, Scala, Cloj
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "yfedoseev/pdf_oxide 星数(近 21 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1206 --> 1251
-    line [1209, 1212, 1215, 1216, 1219, 1220, 1224, 1223, 1224, 1225, 1226, 1228, 1230, 1231, 1234, 1236, 1243, 1245, 1247, 1248, 1248]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 1205 --> 1253
+    line [1209, 1212, 1215, 1216, 1219, 1220, 1224, 1223, 1224, 1225, 1226, 1228, 1230, 1231, 1234, 1236, 1243, 1245, 1247, 1248, 1249]
 ```
 
-2026-11-23 1,209 → 2026-12-22 1,248（+39）
+2026-11-24 1,209 → 2026-12-23 1,249（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8b2bcbfa0310` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9e93b9a061f8` · [字段定义](../../DATASET.md)*

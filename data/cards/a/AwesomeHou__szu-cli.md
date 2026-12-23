@@ -1,6 +1,6 @@
 # AwesomeHou/szu-cli
 
-⭐ 24 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/AwesomeHou/szu-cli) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/AwesomeHou/szu-cli) · 个人维护 · 中文 README
 
 **深圳大学校园网页服务的 agent 友好 CLI 与 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AwesomeHou/szu-cli 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 25（+1）
 
 
 ---

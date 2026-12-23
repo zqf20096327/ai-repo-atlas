@@ -1,6 +1,6 @@
 # google/rrg
 
-⭐ 74 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/google/rrg) · 组织维护
+⭐ 75 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/google/rrg) · 组织维护
 
 **GRR 取证 agent 的 Rust 重写实验项目**
 
@@ -43,12 +43,12 @@ RRG 是 GRR 远程实时取证框架客户端 agent 的 Rust 重写，属于实�
 ```mermaid
 xychart-beta
     title "google/rrg 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 71 --> 75
-    line [72, 73, 74, 74]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 71 --> 76
+    line [72, 73, 74, 75]
 ```
 
-2026-11-23 72 → 2026-12-22 74（+2）
+2026-11-24 72 → 2026-12-23 75（+3）
 
 
 ---

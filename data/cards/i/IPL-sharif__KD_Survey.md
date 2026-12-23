@@ -1,6 +1,6 @@
 # IPL-sharif/KD_Survey
 
-⭐ 84 · 推送 2026-06-08 · [GitHub](https://github.com/IPL-sharif/KD_Survey) · 组织维护
+⭐ 85 · 推送 2026-06-08 · [GitHub](https://github.com/IPL-sharif/KD_Survey) · 组织维护
 
 **知识蒸馏综述论文的配套资源仓库**
 
@@ -44,12 +44,12 @@ TMLR 2025 综述论文《A Comprehensive Survey on Knowledge Distillation》的�
 ```mermaid
 xychart-beta
     title "IPL-sharif/KD_Survey 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
-    y-axis "stars" 82 --> 85
-    line [83, 84, 84]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-23 83 → 2026-12-22 84（+1）
+2026-11-24 83 → 2026-12-23 85（+2）
 
 
 ---

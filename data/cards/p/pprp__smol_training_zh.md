@@ -1,6 +1,6 @@
 # pprp/smol_training_zh
 
-⭐ 66 · TeX · 推送 2026-05-15 · [GitHub](https://github.com/pprp/smol_training_zh) · [官网](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) · 个人维护 · 中文 README
+⭐ 67 · TeX · 推送 2026-05-15 · [GitHub](https://github.com/pprp/smol_training_zh) · [官网](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) · 个人维护 · 中文 README
 
 **SmolLM3 训练博客中文翻译：LLM 预训练/后训练/基础设施指南**
 
@@ -45,13 +45,13 @@ Hugging Face《Smol 训练手册》的中文翻译仓库，讲述 SmolLM3（3B �
 
 ```mermaid
 xychart-beta
-    title "pprp/smol_training_zh 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-22"]
-    y-axis "stars" 61 --> 67
-    line [62, 63, 64, 65, 66]
+    title "pprp/smol_training_zh 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-07", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 61 --> 68
+    line [62, 63, 64, 65, 66, 67]
 ```
 
-2026-11-23 62 → 2026-12-22 66（+4）
+2026-11-24 62 → 2026-12-23 67（+5）
 
 
 ---

@@ -46,12 +46,12 @@ Unreal Engine 插件，通过 Model Context Protocol 暴露 36 个工具，覆�
 ```mermaid
 xychart-beta
     title "TomLeeLive/openclaw-unreal-plugin 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-23 13 → 2026-12-22 14（+1）
+2026-11-24 13 → 2026-12-23 14（+1）
 
 
 ---

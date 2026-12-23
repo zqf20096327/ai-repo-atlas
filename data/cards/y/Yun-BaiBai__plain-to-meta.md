@@ -1,6 +1,6 @@
 # Yun-BaiBai/plain-to-meta
 
-⭐ 8 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yun-BaiBai/plain-to-meta) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Yun-BaiBai/plain-to-meta) · 个人维护 · 中文 README
 
 **给 AI 编程用户的元知识提示词库：把大白话转译为专业方法钥匙**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yun-BaiBai/plain-to-meta 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 5, 6, 7, 8]
+    title "Yun-BaiBai/plain-to-meta 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 5, 6, 7, 8, 9]
 ```
 
-2026-11-23 5 → 2026-12-22 8（+3）
+2026-11-24 5 → 2026-12-23 9（+4）
 
 
 ---

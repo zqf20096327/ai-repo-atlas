@@ -1,6 +1,6 @@
 # microsoft/mcsmcp
 
-⭐ 343 · 推送 2026-03-08 · [GitHub](https://github.com/microsoft/mcsmcp) · 组织维护
+⭐ 342 · 推送 2026-03-08 · [GitHub](https://github.com/microsoft/mcsmcp) · 组织维护
 
 **创建 MCP Server 并在 Copilot Studio 使用的实验教程（已迁移）**
 
@@ -40,13 +40,13 @@ Microsoft 维护的实验室教程仓库，主题为创建 MCP Server 并在 Mic
 
 ```mermaid
 xychart-beta
-    title "microsoft/mcsmcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "microsoft/mcsmcp 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 341 --> 344
-    line [342, 343]
+    line [342, 343, 342]
 ```
 
-2026-11-23 342 → 2026-12-22 343（+1）
+2026-11-24 342 → 2026-12-23 342（+0）
 
 
 ---

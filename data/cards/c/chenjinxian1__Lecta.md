@@ -1,6 +1,6 @@
 # chenjinxian1/Lecta
 
-⭐ 6 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chenjinxian1/Lecta) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chenjinxian1/Lecta) · 个人维护 · 中文 README
 
 **面向英语学习学生的课件精读工具：AI 笔记+查词+间隔复习**
 
@@ -46,12 +46,12 @@ Lecta 把 .pptx/.ppt/.pdf 课件渲染为阅读页，为每页幻灯片生成 AI
 ```mermaid
 xychart-beta
     title "chenjinxian1/Lecta 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-04", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-15", "2026-12-23"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-11-27 4 → 2026-12-22 6（+2）
+2026-11-27 4 → 2026-12-23 6（+2）
 
 
 ---

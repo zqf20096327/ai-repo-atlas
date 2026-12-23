@@ -46,12 +46,12 @@ AgiMate 平台的后端服务，按 Gradle 多模块组织：user-api 提供账�
 ```mermaid
 xychart-beta
     title "AgiMateIo/agimate-backend 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

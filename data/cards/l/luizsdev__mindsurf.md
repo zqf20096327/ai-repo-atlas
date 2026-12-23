@@ -1,6 +1,6 @@
 # luizsdev/mindsurf
 
-⭐ 20 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/luizsdev/mindsurf) · 个人维护
+⭐ 21 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luizsdev/mindsurf) · 个人维护
 
 **macOS 开源语音桌面代理：本地路由加云 AI 控制电脑**
 
@@ -46,12 +46,12 @@ Swift 编写的原生 macOS 语音与桌面控制代理：语音识别（内置 
 ```mermaid
 xychart-beta
     title "luizsdev/mindsurf 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-12-21 20 → 2026-12-22 20（+0）
+2026-12-21 20 → 2026-12-23 21（+1）
 
 
 ---

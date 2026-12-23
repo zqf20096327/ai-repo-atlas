@@ -47,12 +47,12 @@ IROS'25 论文 Learning to Initialize Trajectory Optimization 的官方代码库
 ```mermaid
 xychart-beta
     title "Amos-Chen98/neo-planner 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-23 36 → 2026-12-22 36（+0）
+2026-11-24 36 → 2026-12-23 36（+0）
 
 
 ---

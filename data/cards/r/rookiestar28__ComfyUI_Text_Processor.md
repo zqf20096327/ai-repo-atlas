@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI_Text_Processor
 
-⭐ 20 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rookiestar28/ComfyUI_Text_Processor) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rookiestar28/ComfyUI_Text_Processor) · 个人维护
 
 **ComfyUI 的文本处理节点包：文本解析、动态提示与图像自动化工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rookiestar28/ComfyUI_Text_Processor 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-23"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-23 18 → 2026-12-22 20（+2）
+2026-11-24 18 → 2026-12-23 20（+2）
 
 
 ---

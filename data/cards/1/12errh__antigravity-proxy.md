@@ -1,6 +1,6 @@
 # 12errh/antigravity-proxy
 
-⭐ 50 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/12errh/antigravity-proxy) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/12errh/antigravity-proxy) · 个人维护
 
 **让 Antigravity 2.0 使用任意 AI 提供商的 TypeScript 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "12errh/antigravity-proxy 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 43 --> 51
-    line [44, 45, 46, 47, 48, 49, 50, 50]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 43 --> 52
+    line [44, 45, 46, 47, 48, 49, 50, 51]
 ```
 
-2026-11-23 44 → 2026-12-22 50（+6）
+2026-11-24 44 → 2026-12-23 51（+7）
 
 
 ---

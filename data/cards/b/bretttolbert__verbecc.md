@@ -1,6 +1,6 @@
 # bretttolbert/verbecc
 
-⭐ 108 · Python · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
+⭐ 108 · Python · LGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/bretttolbert/verbecc) · [官网](http://verbe.cc) · 个人维护
 
 **六种罗曼语动词变位 Python 库，支持未知动词的 ML 预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bretttolbert/verbecc 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 106 --> 109
     line [107, 108, 108]
 ```
 
-2026-11-23 107 → 2026-12-22 108（+1）
+2026-11-24 107 → 2026-12-23 108（+1）
 
 
 ---

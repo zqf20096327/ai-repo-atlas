@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）的插件：将 obra/superpowers v6.3.0 的 14 个技�
 ```mermaid
 xychart-beta
     title "codeAnqiang-ma/dsh-superpowers 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-23 12 → 2026-12-22 14（+2）
+2026-11-24 12 → 2026-12-23 14（+2）
 
 
 ---

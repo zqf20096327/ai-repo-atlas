@@ -1,6 +1,6 @@
 # lifeidle/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2
 
-⭐ 35 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/lifeidle/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2) · [官网](https://lifeidle.github.io/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2/) · 个人维护 · 中文 README
+⭐ 36 · HTML · MIT · 推送 2026-11-02 · [GitHub](https://github.com/lifeidle/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2) · [官网](https://lifeidle.github.io/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2/) · 个人维护 · 中文 README
 
 **24GB 显存笔记本 GPU 上跑通生成模型的 ComfyUI 实测手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lifeidle/comfyui-5090-laptop-24gb-minimax-h3-qwen-image-wan2.2 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 26 --> 36
-    line [27, 31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 26 --> 37
+    line [27, 31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-23 27 → 2026-12-22 35（+8）
+2026-11-24 27 → 2026-12-23 36（+9）
 
 
 ---

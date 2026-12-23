@@ -1,6 +1,6 @@
 # grymmjack/pixelmon
 
-⭐ 70 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/grymmjack/pixelmon) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/grymmjack/pixelmon) · 个人维护
 
 **给游戏开发者的文本生成像素风 sprite 的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "grymmjack/pixelmon 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-23"]
     y-axis "stars" 65 --> 71
     line [66, 67, 68, 69, 70, 70]
 ```
 
-2026-11-23 66 → 2026-12-22 70（+4）
+2026-11-24 66 → 2026-12-23 70（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # soycodetrail/vibe-coding-gallery
 
-⭐ 18 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/soycodetrail/vibe-coding-gallery) · [官网](https://soycodetrail.top/vibe-coding) · 个人维护 · 中文 README
+⭐ 18 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/soycodetrail/vibe-coding-gallery) · [官网](https://soycodetrail.top/vibe-coding) · 个人维护 · 中文 README
 
 **面向开发者与学习者的 AI 辅助开发（vibe coding）作品精选清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soycodetrail/vibe-coding-gallery 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-23"]
     y-axis "stars" 10 --> 19
     line [11, 12, 13, 15, 16, 17, 18, 18]
 ```
 
-2026-11-23 11 → 2026-12-22 18（+7）
+2026-11-24 11 → 2026-12-23 18（+7）
 
 
 ---

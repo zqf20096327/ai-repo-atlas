@@ -46,12 +46,12 @@ Rust 实现的 AI agent 开发框架：提供多 LLM 接入（Claude/Anthropic A
 ```mermaid
 xychart-beta
     title "koki7o/mcp-framework 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-23 25 → 2026-12-22 25（+0）
+2026-11-24 25 → 2026-12-23 25（+0）
 
 
 ---

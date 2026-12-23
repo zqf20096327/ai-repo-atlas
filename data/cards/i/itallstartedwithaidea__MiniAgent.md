@@ -1,6 +1,6 @@
 # itallstartedwithaidea/MiniAgent
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/itallstartedwithaidea/MiniAgent) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/MiniAgent) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 个人维护
 
 **广告领域可训练 LLM + 14 广告平台 MCP 服务器 + agent 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itallstartedwithaidea/MiniAgent 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MooreSi/forex-gold
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MooreSi/forex-gold) · 个人维护
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/MooreSi/forex-gold) · 个人维护
 
 **XAUUSD 自动化交易应用：解析 Telegram 信号并经 MT5 下单管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MooreSi/forex-gold 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-23"]
     y-axis "stars" 13 --> 20
     line [14, 15, 16, 17, 19, 19]
 ```
 
-2026-11-23 14 → 2026-12-22 19（+5）
+2026-11-24 14 → 2026-12-23 19（+5）
 
 
 ---

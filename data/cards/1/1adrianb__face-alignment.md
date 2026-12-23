@@ -1,6 +1,6 @@
 # 1adrianb/face-alignment
 
-⭐ 7,550 · Python · BSD-3-Clause · 推送 2026-04-06 · [GitHub](https://github.com/1adrianb/face-alignment) · [官网](https://www.adrianbulat.com) · 个人维护
+⭐ 7,548 · Python · BSD-3-Clause · 推送 2026-04-06 · [GitHub](https://github.com/1adrianb/face-alignment) · [官网](https://www.adrianbulat.com) · 个人维护
 
 **PyTorch 实现的 2D/3D 人脸关键点检测库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "1adrianb/face-alignment 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 7548 --> 7553
-    line [7549, 7550, 7552, 7551, 7550, 7550]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 7547 --> 7553
+    line [7549, 7550, 7552, 7551, 7550, 7548]
 ```
 
-2026-11-23 7,549 → 2026-12-22 7,550（+1）
+2026-11-24 7,549 → 2026-12-23 7,548（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # runningpixels/conduit
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/runningpixels/conduit) · [官网](https://conduitllm.com) · 组织维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/runningpixels/conduit) · [官网](https://conduitllm.com) · 组织维护
 
 **本地优先的桌面 AI 客户端与 MCP 宿主，自带密钥接入多家模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "runningpixels/conduit 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-19", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-19 10 → 2026-12-22 10（+0）
+2026-12-19 10 → 2026-12-23 11（+1）
 
 
 ---

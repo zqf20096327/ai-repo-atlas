@@ -44,13 +44,13 @@ Go 编写的服务端渲染 Web 应用：按用户位置选取食品店（Kroger
 
 ```mermaid
 xychart-beta
-    title "paulgmiller/careme 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "paulgmiller/careme 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

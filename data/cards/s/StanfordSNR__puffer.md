@@ -1,6 +1,6 @@
 # StanfordSNR/puffer
 
-⭐ 926 · C++ · 推送 2026-12-18 · [GitHub](https://github.com/StanfordSNR/puffer) · [官网](https://puffer.stanford.edu) · 组织维护
+⭐ 927 · C++ · 推送 2026-12-18 · [GitHub](https://github.com/StanfordSNR/puffer) · [官网](https://puffer.stanford.edu) · 组织维护
 
 **斯坦福研究项目：免费直播电视流媒体网站，用 ML 改进视频流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "StanfordSNR/puffer 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 922 --> 927
-    line [923, 925, 926, 926]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 922 --> 928
+    line [923, 925, 926, 927]
 ```
 
-2026-11-23 923 → 2026-12-22 926（+3）
+2026-11-24 923 → 2026-12-23 927（+4）
 
 
 ---

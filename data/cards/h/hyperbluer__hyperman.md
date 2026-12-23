@@ -1,6 +1,6 @@
 # hyperbluer/hyperman
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/hyperbluer/hyperman) · [官网](https://www.hyperman.space) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hyperbluer/hyperman) · [官网](https://www.hyperman.space) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 工作台：整合助手、笔记、理财与辅导**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hyperbluer/hyperman 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-14 5 → 2026-12-22 5（+0）
+2026-12-14 5 → 2026-12-23 5（+0）
 
 
 ---

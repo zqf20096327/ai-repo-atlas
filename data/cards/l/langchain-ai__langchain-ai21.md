@@ -1,6 +1,6 @@
 # langchain-ai/langchain-ai21
 
-⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/langchain-ai21) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langchain-ai21) · 组织维护
 
 **LangChain 官方的 AI21 模型接入集成包**
 
@@ -41,12 +41,12 @@ langchain-ai 机构维护的仓库，包含一个 Python 包 langchain-ai21，�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-ai21 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mendiak/less-is-more-ui
 
-⭐ 11 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Mendiak/less-is-more-ui) · [官网](https://mendiak.github.io/less-is-more-ui/) · 个人维护
+⭐ 11 · HTML · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Mendiak/less-is-more-ui) · [官网](https://mendiak.github.io/less-is-more-ui/) · 个人维护
 
 **为 AI agent 提供极简主义网页 UI 设计技能与 CSS 系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mendiak/less-is-more-ui 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ozankenangungor/ClearScroll
 
-⭐ 163 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
+⭐ 162 · TypeScript · ISC · 推送 2026-12-07 · [GitHub](https://github.com/ozankenangungor/ClearScroll) · [官网](https://chromewebstore.google.com/detail/clearscroll/imngnmadkcegefgdncacgogpipgbadaj) · 个人维护
 
 **浏览器扩展：在本地按语义过滤网页文本，隐私优先**
 
@@ -46,12 +46,12 @@ Chrome 扩展（Manifest V3），让用户配置不希望看到的主题（如 c
 ```mermaid
 xychart-beta
     title "ozankenangungor/ClearScroll 星数(近 12 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
     y-axis "stars" 138 --> 165
-    line [140, 141, 145, 146, 145, 151, 152, 155, 158, 161, 163, 163]
+    line [140, 141, 145, 146, 145, 151, 152, 155, 158, 161, 163, 162]
 ```
 
-2026-12-06 140 → 2026-12-22 163（+23）
+2026-12-06 140 → 2026-12-23 162（+22）
 
 
 ---

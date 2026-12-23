@@ -1,6 +1,6 @@
 # chuang44-tiff/optivibe-mcp
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/chuang44-tiff/optivibe-mcp) · [官网](https://github.com/chuang44-tiff/optivibe-mcp/blob/main/demos/demo-0-2-8/README.md) · 个人维护
 
 **让 AI agent 通过 MCP 驱动 Zemax OpticStudio 做镜头设计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chuang44-tiff/optivibe-mcp 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 22 --> 32
     line [23, 28, 30, 31, 31]
 ```
 
-2026-12-10 23 → 2026-12-22 31（+8）
+2026-12-10 23 → 2026-12-23 31（+8）
 
 
 ---

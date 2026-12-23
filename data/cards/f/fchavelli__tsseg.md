@@ -1,6 +1,6 @@
 # fchavelli/tsseg
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
 
 **时间序列分割 Python 库：40+ 算法统一 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fchavelli/tsseg 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-23"]
     y-axis "stars" 17 --> 26
     line [18, 19, 20, 21, 23, 24, 25, 25]
 ```
 
-2026-11-23 18 → 2026-12-22 25（+7）
+2026-11-24 18 → 2026-12-23 25（+7）
 
 
 ---

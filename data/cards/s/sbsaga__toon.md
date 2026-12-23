@@ -1,6 +1,6 @@
 # sbsaga/toon
 
-⭐ 71 · PHP · MIT · 推送 2026-04-19 · [GitHub](https://github.com/sbsaga/toon) · [官网](https://packagist.org/packages/sbsaga/toon) · 个人维护
+⭐ 72 · PHP · MIT · 推送 2026-04-19 · [GitHub](https://github.com/sbsaga/toon) · [官网](https://packagist.org/packages/sbsaga/toon) · 个人维护
 
 **Laravel 包：JSON ⇄ TOON 紧凑格式转换，压缩 AI 提示词 token**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sbsaga/toon 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72]
 ```
 
-2026-11-23 70 → 2026-12-22 71（+1）
+2026-11-24 70 → 2026-12-23 72（+2）
 
 
 ---

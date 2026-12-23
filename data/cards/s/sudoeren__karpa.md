@@ -1,6 +1,6 @@
 # sudoeren/karpa
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sudoeren/karpa) · [官网](https://karpa.erencakar.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sudoeren/karpa) · [官网](https://karpa.erencakar.com) · 个人维护
 
 **隐私优先的本地 AI 翻译桌面应用，数据不离设备**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sudoeren/karpa 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [12, 11, 11]
 ```
 
-2026-11-23 12 → 2026-12-22 11（-1）
+2026-11-24 12 → 2026-12-23 11（-1）
 
 
 ---

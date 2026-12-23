@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nahcmon/inkling-fast-llama.cpp 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    title "nahcmon/inkling-fast-llama.cpp 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-22", "2026-12-23"]
     y-axis "stars" 4 --> 7
-    line [6, 5]
+    line [6, 5, 5]
 ```
 
-2026-12-12 6 → 2026-12-22 5（-1）
+2026-12-12 6 → 2026-12-23 5（-1）
 
 
 ---

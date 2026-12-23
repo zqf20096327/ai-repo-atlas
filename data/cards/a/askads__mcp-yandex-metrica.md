@@ -1,6 +1,6 @@
 # askads/mcp-yandex-metrica
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/askads/mcp-yandex-metrica) · [官网](https://www.npmjs.com/package/mcp-yandex-metrica) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/askads/mcp-yandex-metrica) · [官网](https://www.npmjs.com/package/mcp-yandex-metrica) · 组织维护
 
 **将 AI 应用接入 Yandex Metrica 网站分析的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "askads/mcp-yandex-metrica 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-29", "2026-12-17", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-29 10 → 2026-12-22 11（+1）
+2026-11-29 10 → 2026-12-23 11（+1）
 
 
 ---

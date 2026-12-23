@@ -1,6 +1,6 @@
 # prometheion/ares
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/prometheion/ares) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/prometheion/ares) · 个人维护
 
 **面向消费级 GPU 的 GGUF 模型本地推理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prometheion/ares 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-16 6 → 2026-12-22 6（+0）
+2026-12-16 6 → 2026-12-23 6（+0）
 
 
 ---

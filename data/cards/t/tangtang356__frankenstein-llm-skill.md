@@ -1,6 +1,6 @@
 # tangtang356/frankenstein-llm-skill
 
-⭐ 10 · MIT · 推送 2026-11-11 · [GitHub](https://github.com/tangtang356/frankenstein-llm-skill) · 个人维护 · 中文 README
+⭐ 11 · MIT · 推送 2026-11-11 · [GitHub](https://github.com/tangtang356/frankenstein-llm-skill) · 个人维护 · 中文 README
 
 **指导 AI Agent 部署并持续优化本地 LLM 的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tangtang356/frankenstein-llm-skill 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10, 10]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 6 --> 12
+    line [7, 8, 9, 10, 11]
 ```
 
-2026-11-23 7 → 2026-12-22 10（+3）
+2026-11-24 7 → 2026-12-23 11（+4）
 
 
 ---

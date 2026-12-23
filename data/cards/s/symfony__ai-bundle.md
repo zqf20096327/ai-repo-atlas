@@ -43,12 +43,12 @@ Symfony 官方组织的集成 Bundle，用于将 Symfony AI 组件接入 Symfony
 ```mermaid
 xychart-beta
     title "symfony/ai-bundle 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-23 34 → 2026-12-22 34（+0）
+2026-11-24 34 → 2026-12-23 34（+0）
 
 
 ---

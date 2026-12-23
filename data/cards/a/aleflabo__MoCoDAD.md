@@ -1,6 +1,6 @@
 # aleflabo/MoCoDAD
 
-⭐ 93 · Jupyter Notebook · MIT · 推送 2026-05-17 · [GitHub](https://github.com/aleflabo/MoCoDAD) · [官网](https://openaccess.thecvf.com/content/ICCV2023/html/Flaborea_Multimodal_Motion_Conditioned_Diffusion_Model_for_Skeleton-based_Video_Anomaly_Detection_ICCV_2023_paper.html) · 组织维护
+⭐ 94 · Jupyter Notebook · MIT · 推送 2026-05-17 · [GitHub](https://github.com/aleflabo/MoCoDAD) · [官网](https://openaccess.thecvf.com/content/ICCV2023/html/Flaborea_Multimodal_Motion_Conditioned_Diffusion_Model_for_Skeleton-based_Video_Anomaly_Detection_ICCV_2023_paper.html) · 组织维护
 
 **基于骨架与扩散模型的视频异常检测 PyTorch 官方实现**
 
@@ -45,12 +45,12 @@ ICCV '23 论文 Multimodal Motion Conditioned Diffusion Model for Skeleton-based
 ```mermaid
 xychart-beta
     title "aleflabo/MoCoDAD 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 92 --> 94
-    line [93, 93]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 92 --> 95
+    line [93, 94]
 ```
 
-2026-11-23 93 → 2026-12-22 93（+0）
+2026-11-24 93 → 2026-12-23 94（+1）
 
 
 ---

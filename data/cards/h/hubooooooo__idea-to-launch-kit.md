@@ -1,6 +1,6 @@
 # hubooooooo/idea-to-launch-kit
 
-⭐ 35 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hubooooooo/idea-to-launch-kit) · 个人维护 · 中文 README
+⭐ 38 · Shell · MIT · 推送 2026-11-18 · [GitHub](https://github.com/hubooooooo/idea-to-launch-kit) · 个人维护 · 中文 README
 
 **不懂代码者用编码 AI 从想法做到上线的规则卡与手册工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hubooooooo/idea-to-launch-kit 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 35, 35]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 31 --> 39
+    line [32, 33, 35, 38]
 ```
 
-2026-11-23 32 → 2026-12-22 35（+3）
+2026-11-24 32 → 2026-12-23 38（+6）
 
 
 ---

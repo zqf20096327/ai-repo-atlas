@@ -1,6 +1,6 @@
 # dtrail/Neon-Ash
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
 
 **浏览器中的免费 AI 文字 RPG，手机优先，可自生成世界**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dtrail/Neon-Ash 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

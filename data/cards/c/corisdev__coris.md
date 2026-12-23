@@ -1,6 +1,6 @@
 # corisdev/coris
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/corisdev/coris) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/corisdev/coris) · 组织维护
 
 **并行运行与监督 AI 编码代理的桌面开发环境**
 
@@ -46,12 +46,12 @@ Coris 是一个用 Rust 与 GPUI 构建的桌面应用（ADE），用于运行�
 ```mermaid
 xychart-beta
     title "corisdev/coris 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

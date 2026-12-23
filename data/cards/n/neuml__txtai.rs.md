@@ -1,6 +1,6 @@
 # neuml/txtai.rs
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.rs) · 组织维护
+⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.rs) · 组织维护
 
 **给 Rust 开发者接入 txtai API 的官方客户端绑定**
 
@@ -44,12 +44,12 @@ txtai（语义搜索、LLM 编排与语言模型工作流框架）的 Rust 客�
 ```mermaid
 xychart-beta
     title "neuml/txtai.rs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-23 114 → 2026-12-22 114（+0）
+2026-11-24 114 → 2026-12-23 114（+0）
 
 
 ---

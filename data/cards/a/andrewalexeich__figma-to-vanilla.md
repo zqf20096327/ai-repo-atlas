@@ -1,6 +1,6 @@
 # andrewalexeich/figma-to-vanilla
 
-⭐ 11 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/andrewalexeich/figma-to-vanilla) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/andrewalexeich/figma-to-vanilla) · 个人维护
 
 **面向 AI 编码代理的 Figma 转原生 HTML/CSS/JS 技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "andrewalexeich/figma-to-vanilla 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-03", "2026-12-23"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-11-23 9 → 2026-12-22 11（+2）
+2026-11-24 9 → 2026-12-23 11（+2）
 
 
 ---

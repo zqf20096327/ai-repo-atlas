@@ -1,6 +1,6 @@
 # martynpekala/OpenLens
 
-⭐ 125 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/martynpekala/OpenLens) · [官网](https://tryopenlens.site) · 个人维护
+⭐ 126 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/martynpekala/OpenLens) · [官网](https://tryopenlens.site) · 个人维护
 
 **OpenCode 的 iOS 客户端：手机上与 AI 编码助手对话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "martynpekala/OpenLens 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 120 --> 127
-    line [121, 122, 123, 124, 126, 125, 124, 125, 125]
+    line [121, 122, 123, 124, 126, 125, 124, 125, 126]
 ```
 
-2026-11-23 121 → 2026-12-22 125（+4）
+2026-11-24 121 → 2026-12-23 126（+5）
 
 
 ---

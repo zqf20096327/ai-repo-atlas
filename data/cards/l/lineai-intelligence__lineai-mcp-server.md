@@ -1,6 +1,6 @@
 # lineai-intelligence/lineai-mcp-server
 
-⭐ 37 · Python · MPL-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/lineai-intelligence/lineai-mcp-server) · [官网](https://codelogic.com/) · 组织维护
+⭐ 37 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lineai-intelligence/lineai-mcp-server) · [官网](https://codelogic.com/) · 组织维护
 
 **把 Lineai 软件依赖数据接入 AI 编程助手的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lineai-intelligence/lineai-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-23 37 → 2026-12-22 37（+0）
+2026-11-24 37 → 2026-12-23 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # montimazumder14-del/coregold-cloud-gpu-pay
 
-⭐ 122 · 推送 2026-11-02 · [GitHub](https://github.com/montimazumder14-del/coregold-cloud-gpu-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 109 · 推送 2026-11-02 · [GitHub](https://github.com/montimazumder14-del/coregold-cloud-gpu-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海外云 GPU 租用付费的虚拟卡（VCC）推广页**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "montimazumder14-del/coregold-cloud-gpu-pay 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 75 --> 138
-    line [80, 94, 119, 120, 121, 128, 133, 130, 128, 123, 122, 122]
+    line [80, 94, 119, 120, 121, 128, 133, 130, 128, 123, 122, 109]
 ```
 
-2026-11-23 80 → 2026-12-22 122（+42）
+2026-11-24 80 → 2026-12-23 109（+29）
 
 
 ---

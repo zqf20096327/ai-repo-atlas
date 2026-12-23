@@ -1,6 +1,6 @@
 # sionic-ai/opengateway
 
-⭐ 9 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sionic-ai/opengateway) · [官网](https://opengateway.ai) · 组织维护
+⭐ 9 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sionic-ai/opengateway) · [官网](https://opengateway.ai) · 组织维护
 
 **为编码 agent 提供调用 OpenGateway 网关 API 的技能参考集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sionic-ai/opengateway 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 10
     line [3, 7, 9, 9]
 ```
 
-2026-12-14 3 → 2026-12-22 9（+6）
+2026-12-14 3 → 2026-12-23 9（+6）
 
 
 ---

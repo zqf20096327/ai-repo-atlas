@@ -1,6 +1,6 @@
 # unytics/bi-components
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/unytics/bi-components) · [官网](https://unytics.io/bi-components/) · 组织维护
 
 **可嵌入的仪表盘 HTML 标签库，供 LLM 安全生成仪表盘**
 
@@ -45,12 +45,12 @@ BI Components 以标准 Web Components 形式提供 `<score-card>`、`<bar-chart
 ```mermaid
 xychart-beta
     title "unytics/bi-components 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-16", "2026-12-23"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-04 13 → 2026-12-22 14（+1）
+2026-12-04 13 → 2026-12-23 14（+1）
 
 
 ---

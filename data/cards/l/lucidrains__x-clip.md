@@ -1,6 +1,6 @@
 # lucidrains/x-clip
 
-⭐ 727 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lucidrains/x-clip) · 个人维护
+⭐ 727 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/x-clip) · 个人维护
 
 **面向研究者的 CLIP 对比学习模型实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/x-clip 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
     y-axis "stars" 725 --> 728
     line [726, 727, 727]
 ```
 
-2026-11-23 726 → 2026-12-22 727（+1）
+2026-11-24 726 → 2026-12-23 727（+1）
 
 
 ---

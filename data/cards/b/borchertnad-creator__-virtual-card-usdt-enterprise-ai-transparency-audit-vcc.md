@@ -1,6 +1,6 @@
 # borchertnad-creator/-virtual-card-usdt-enterprise-ai-transparency-audit-vcc
 
-⭐ 116 · 推送 2026-11-16 · [GitHub](https://github.com/borchertnad-creator/-virtual-card-usdt-enterprise-ai-transparency-audit-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 105 · 推送 2026-11-16 · [GitHub](https://github.com/borchertnad-creator/-virtual-card-usdt-enterprise-ai-transparency-audit-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **推广 CoreGold 商业虚拟卡（VCC）+USDT 的营销文稿仓库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "borchertnad-creator/-virtual-card-usdt-enterprise-ai-transparency-audit-vcc 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 35 --> 135
-    line [43, 65, 93, 107, 113, 114, 115, 122, 127, 124, 122, 117, 116, 116]
+    line [43, 65, 93, 107, 113, 114, 115, 122, 127, 124, 122, 117, 116, 105]
 ```
 
-2026-11-23 43 → 2026-12-22 116（+73）
+2026-11-24 43 → 2026-12-23 105（+62）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sys-dissect/gemini-notebook-sandbox-architecture 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-18 9 → 2026-12-22 9（+0）
+2026-12-18 9 → 2026-12-23 9（+0）
 
 
 ---

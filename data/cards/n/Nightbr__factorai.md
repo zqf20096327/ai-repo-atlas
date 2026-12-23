@@ -1,6 +1,6 @@
 # Nightbr/factorai
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 个人维护
 
 **多 agent 开发会话管理桌面应用：统一运行与审计 Claude/Codex CLI**
 
@@ -45,13 +45,13 @@ factorai 是一款开源桌面应用（alpha 阶段），以会话而非文件�
 
 ```mermaid
 xychart-beta
-    title "Nightbr/factorai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
+    title "Nightbr/factorai 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-22", "2026-12-23"]
     y-axis "stars" 33 --> 37
-    line [34, 35, 36]
+    line [34, 35, 36, 36]
 ```
 
-2026-11-23 34 → 2026-12-22 36（+2）
+2026-11-24 34 → 2026-12-23 36（+2）
 
 
 ---

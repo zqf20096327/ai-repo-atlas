@@ -1,6 +1,6 @@
 # lukachi/openGPUI
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/lukachi/openGPUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给终端编码 Agent 渲染原生 UI 面板的 Herdr mod**
 
@@ -11,7 +11,7 @@ openGPUI 是 Herdr 终端里的一个原生 UI 渲染 mod：Agent 写一段 Open
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

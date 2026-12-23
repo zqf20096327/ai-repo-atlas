@@ -1,6 +1,6 @@
 # Code-MonkeyZhang/persona-agent
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Code-MonkeyZhang/persona-agent) · [官网](https://code-monkeyzhang.github.io/persona-agent/) · 个人维护 · 中文 README
 
 **面向普通用户的 AI 角色扮演 Personal Agent 桌面/移动应用**
 
@@ -46,12 +46,12 @@ Persona Agent 将 AI 角色扮演与 Personal Agent 功能结合：用户可定�
 ```mermaid
 xychart-beta
     title "Code-MonkeyZhang/persona-agent 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 16 --> 24
-    line [18, 17, 18, 20, 21, 22, 23, 23]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 16 --> 25
+    line [18, 17, 18, 20, 21, 22, 23, 24]
 ```
 
-2026-11-23 18 → 2026-12-22 23（+5）
+2026-11-24 18 → 2026-12-23 24（+6）
 
 
 ---

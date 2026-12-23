@@ -1,6 +1,6 @@
 # microsoft/llm-42
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/llm-42) · [官网](https://www.arxiv.org/pdf/2601.17768) · 组织维护
+⭐ 36 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/llm-42) · [官网](https://www.arxiv.org/pdf/2601.17768) · 组织维护
 
 **为 SGLang 增加可验证确定性的 LLM 推理系统（decode–verify–rollback）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/llm-42 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 33 --> 36
-    line [34, 35]
+    title "microsoft/llm-42 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 36（+2）
 
 
 ---

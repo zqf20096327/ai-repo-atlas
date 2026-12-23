@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "awesome-ai-tools/curated-local-ai 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    title "awesome-ai-tools/curated-local-ai 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 14
-    line [10, 11, 13]
+    line [10, 11, 13, 13]
 ```
 
-2026-12-19 10 → 2026-12-22 13（+3）
+2026-12-19 10 → 2026-12-23 13（+3）
 
 
 ---

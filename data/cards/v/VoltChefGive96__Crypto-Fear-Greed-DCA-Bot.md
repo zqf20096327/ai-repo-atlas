@@ -1,6 +1,6 @@
 # VoltChefGive96/Crypto-Fear-Greed-DCA-Bot
 
-⭐ 100 · 推送 2026-12-18 · [GitHub](https://github.com/VoltChefGive96/Crypto-Fear-Greed-DCA-Bot) · 个人维护
+⭐ 65 · 推送 2026-12-18 · [GitHub](https://github.com/VoltChefGive96/Crypto-Fear-Greed-DCA-Bot) · 个人维护
 
 **根据恐慌贪婪指数动态调整 BTC/SOL 定投买入规模的加密机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VoltChefGive96/Crypto-Fear-Greed-DCA-Bot 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 62 --> 103
+    line [98, 99, 100, 65]
 ```
 
-2026-12-18 98 → 2026-12-22 100（+2）
+2026-12-18 98 → 2026-12-23 65（-33）
 
 
 ---

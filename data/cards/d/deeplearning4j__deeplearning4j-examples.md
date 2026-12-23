@@ -1,6 +1,6 @@
 # deeplearning4j/deeplearning4j-examples
 
-⭐ 2,502 · Java · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
+⭐ 2,502 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
 
 **Eclipse DL4J 官方示例集：演示 JVM 深度学习全流程用法**
 
@@ -44,12 +44,12 @@ Eclipse Deeplearning4J 生态的官方示例仓库，由多个独立 Maven Java 
 ```mermaid
 xychart-beta
     title "deeplearning4j/deeplearning4j-examples 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-07", "2026-12-13", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2501 --> 2505
     line [2502, 2503, 2504, 2503, 2502, 2502]
 ```
 
-2026-11-23 2,502 → 2026-12-22 2,502（+0）
+2026-11-24 2,502 → 2026-12-23 2,502（+0）
 
 
 ---

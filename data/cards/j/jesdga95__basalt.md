@@ -1,6 +1,6 @@
 # jesdga95/basalt
 
-⭐ 9,155 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jesdga95/basalt) · [官网](https://basaltllm.com) · 个人维护
+⭐ 9,391 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jesdga95/basalt) · [官网](https://basaltllm.com) · 个人维护
 
 **面向 NVIDIA Blackwell GPU 的本地大模型推理引擎**
 
@@ -46,13 +46,13 @@ Basalt 是一个在 NVIDIA Blackwell GPU（sm_120，含 DGX Spark/RTX Spark 的 
 
 ```mermaid
 xychart-beta
-    title "jesdga95/basalt 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 8504 --> 9214
-    line [8563, 8843, 9155]
+    title "jesdga95/basalt 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 8481 --> 9473
+    line [8563, 8843, 9155, 9391]
 ```
 
-2026-12-20 8,563 → 2026-12-22 9,155（+592）
+2026-12-20 8,563 → 2026-12-23 9,391（+828）
 
 
 ---

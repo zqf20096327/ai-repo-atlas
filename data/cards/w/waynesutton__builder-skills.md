@@ -1,6 +1,6 @@
 # waynesutton/builder-skills
 
-⭐ 411 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
+⭐ 411 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/waynesutton/builder-skills) · [官网](https://www.npmjs.com/package/@waynesutton/builder-skills) · 个人维护
 
 **为用 Convex 交付应用的开发者提供编码 agent 的技能包**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "waynesutton/builder-skills 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-22"]
+    title "waynesutton/builder-skills 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 404 --> 412
-    line [405, 406, 407, 408, 409, 410, 411]
+    line [405, 406, 407, 408, 409, 410, 411, 411]
 ```
 
-2026-11-23 405 → 2026-12-22 411（+6）
+2026-11-24 405 → 2026-12-23 411（+6）
 
 
 ---

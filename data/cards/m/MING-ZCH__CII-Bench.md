@@ -1,6 +1,6 @@
 # MING-ZCH/CII-Bench
 
-⭐ 26 · Python · 推送 2026-04-09 · [GitHub](https://github.com/MING-ZCH/CII-Bench) · [官网](https://aclanthology.org/2025.acl-long.700.pdf) · 组织维护 · 中文 README
+⭐ 26 · Python · 推送 2026-12-22 · [GitHub](https://github.com/MING-ZCH/CII-Bench) · [官网](https://aclanthology.org/2025.acl-long.700.pdf) · 组织维护 · 中文 README
 
 **评测 MLLM 对中文图像深层寓意理解能力的基准数据集**
 
@@ -45,12 +45,12 @@ ACL 2025 论文配套的多模态大模型评测基准：698 张来自中文互�
 ```mermaid
 xychart-beta
     title "MING-ZCH/CII-Bench 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

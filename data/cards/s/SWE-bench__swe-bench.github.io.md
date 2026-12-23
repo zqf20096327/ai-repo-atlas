@@ -1,6 +1,6 @@
 # SWE-bench/swe-bench.github.io
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/SWE-bench/swe-bench.github.io) · [官网](https://www.swebench.com/) · 组织维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/SWE-bench/swe-bench.github.io) · [官网](https://www.swebench.com/) · 组织维护
 
 **SWE-bench 基准榜单官网：展示自动解决 GitHub issue 的评测排行**
 
@@ -45,12 +45,12 @@ SWE-bench 基准的官方网站代码库，展示各系统在自动解决 GitHub
 ```mermaid
 xychart-beta
     title "SWE-bench/swe-bench.github.io 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

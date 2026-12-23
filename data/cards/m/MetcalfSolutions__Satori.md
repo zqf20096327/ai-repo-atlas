@@ -1,6 +1,6 @@
 # MetcalfSolutions/Satori
 
-⭐ 133 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MetcalfSolutions/Satori) · [官网](https://metcalf.solutions/satori/) · 个人维护
+⭐ 135 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/MetcalfSolutions/Satori) · [官网](https://metcalf.solutions/satori/) · 个人维护
 
 **给 AI agent 装上的心理哲学反思对话技能，供开发者与终端用户使用**
 
@@ -46,12 +46,12 @@ Satori 是一个 SKILL.md 形式的开源 AI 技能（v6.8.0，Apache 2.0），�
 ```mermaid
 xychart-beta
     title "MetcalfSolutions/Satori 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 123 --> 134
-    line [124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 133]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 123 --> 136
+    line [124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 135]
 ```
 
-2026-11-23 124 → 2026-12-22 133（+9）
+2026-11-24 124 → 2026-12-23 135（+11）
 
 
 ---

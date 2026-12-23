@@ -1,6 +1,6 @@
 # Picovoice/llm-compression-benchmark
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/Picovoice/llm-compression-benchmark) · [官网](https://picovoice.ai/) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Picovoice/llm-compression-benchmark) · [官网](https://picovoice.ai/) · 组织维护
 
 **LLM 压缩算法基准评测框架，比较 GPTQ 与 picoLLM**
 
@@ -45,12 +45,12 @@ Picovoice 维护的 LLM 压缩（量化）算法基准评测框架：对 GPTQ �
 ```mermaid
 xychart-beta
     title "Picovoice/llm-compression-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 22（+0）
 
 
 ---

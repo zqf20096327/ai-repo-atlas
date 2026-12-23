@@ -1,6 +1,6 @@
 # bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide
 
-⭐ 52 · 推送 2026-12-15 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 58 · 推送 2026-12-15 · [GitHub](https://github.com/bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向跨境团队的 CoreGold USDT 虚拟卡开卡与用卡教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 1 --> 56
-    line [5, 8, 36, 42, 52]
+    title "bassignanaluca7002-rgb/coregold-usdt-vcc-miami-g20-summit-frontier-ai-standards-cross-border-finops-guide 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 63
+    line [5, 8, 36, 42, 52, 58]
 ```
 
-2026-12-16 5 → 2026-12-22 52（+47）
+2026-12-16 5 → 2026-12-23 58（+53）
 
 
 ---

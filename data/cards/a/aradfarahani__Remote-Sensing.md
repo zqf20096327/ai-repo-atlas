@@ -1,6 +1,6 @@
 # aradfarahani/Remote-Sensing
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
 
 **Python 遥感学习项目：覆盖影像导入到 CNN 岩性分类的 15 个主题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aradfarahani/Remote-Sensing 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-23 39 → 2026-12-22 39（+0）
+2026-11-24 39 → 2026-12-23 39（+0）
 
 
 ---

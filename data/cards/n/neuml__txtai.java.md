@@ -1,6 +1,6 @@
 # neuml/txtai.java
 
-⭐ 42 · Java · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.java) · 组织维护
+⭐ 42 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.java) · 组织维护
 
 **txtai 语义搜索/LLM 工作流框架的 Java 客户端绑定**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neuml/txtai.java 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-23 42 → 2026-12-22 42（+0）
+2026-11-24 42 → 2026-12-23 42（+0）
 
 
 ---

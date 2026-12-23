@@ -1,6 +1,6 @@
 # Illuminus7/ComfyUI-AppleSilicon-int8-Fast
 
-⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast) · 个人维护
 
 **Apple Silicon 上 ComfyUI 的 int8 加速自定义节点包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Illuminus7/ComfyUI-AppleSilicon-int8-Fast 星数(近 4 点)"
-    x-axis ["2026-11-14", "2026-12-04", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    x-axis ["2026-11-15", "2026-12-04", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12]
 ```
 
-2026-11-14 9 → 2026-12-22 11（+2）
+2026-11-15 9 → 2026-12-23 12（+3）
 
 
 ---

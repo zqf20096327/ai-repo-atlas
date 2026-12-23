@@ -1,6 +1,6 @@
 # MohammadAliUstad/Quill
 
-⭐ 28 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/MohammadAliUstad/Quill) · 个人维护
+⭐ 29 · Kotlin · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/MohammadAliUstad/Quill) · 个人维护
 
 **Android EPUB 阅读器，内置随读进度防剧透的 AI 伴读**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MohammadAliUstad/Quill 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 21 --> 29
-    line [22, 23, 24, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 21 --> 30
+    line [22, 23, 24, 25, 26, 27, 28, 29]
 ```
 
-2026-11-23 22 → 2026-12-22 28（+6）
+2026-11-24 22 → 2026-12-23 29（+7）
 
 
 ---

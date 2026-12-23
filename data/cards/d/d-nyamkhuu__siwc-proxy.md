@@ -1,6 +1,6 @@
 # d-nyamkhuu/siwc-proxy
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/d-nyamkhuu/siwc-proxy) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/d-nyamkhuu/siwc-proxy) · 个人维护
 
 **本地 OpenAI 兼容代理：用 ChatGPT 登录凭证供任意 SDK 调用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "d-nyamkhuu/siwc-proxy 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-11-11", "2026-11-18", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 3 --> 12
-    line [4, 5, 6, 10, 11]
+    title "d-nyamkhuu/siwc-proxy 星数(近 6 点)"
+    x-axis ["2026-11-10", "2026-11-11", "2026-11-18", "2026-12-06", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 6, 10, 11, 12]
 ```
 
-2026-11-08 4 → 2026-12-22 11（+7）
+2026-11-10 4 → 2026-12-23 12（+8）
 
 
 ---

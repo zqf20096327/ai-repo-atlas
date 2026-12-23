@@ -1,6 +1,6 @@
 # DVPombo/SOLETE
 
-⭐ 31 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/DVPombo/SOLETE) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/DVPombo/SOLETE) · 个人维护
 
 **面向新能源研究者的 SOLETE 数据集质控与预测工具包**
 
@@ -47,12 +47,12 @@ SOLETE 项目的统一仓库，包含两部分：其一为数据清洗与质量�
 ```mermaid
 xychart-beta
     title "DVPombo/SOLETE 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 31, 32]
 ```
 
-2026-11-23 29 → 2026-12-22 31（+2）
+2026-11-24 29 → 2026-12-23 32（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # jessepinkman9900/claude-second-brain
 
-⭐ 200 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jessepinkman9900/claude-second-brain) · [官网](https://jessepinkman9900.github.io/claude-second-brain/) · 个人维护
+⭐ 201 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/jessepinkman9900/claude-second-brain) · [官网](https://jessepinkman9900.github.io/claude-second-brain/) · 个人维护
 
 **脚手架工具：搭建由 AI agent 维护的个人知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jessepinkman9900/claude-second-brain 星数(近 15 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 177 --> 202
-    line [179, 180, 184, 185, 187, 189, 190, 191, 192, 194, 196, 197, 198, 199, 200]
+    title "jessepinkman9900/claude-second-brain 星数(近 16 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 177 --> 203
+    line [179, 180, 184, 185, 187, 189, 190, 191, 192, 194, 196, 197, 198, 199, 200, 201]
 ```
 
-2026-11-23 179 → 2026-12-22 200（+21）
+2026-11-24 179 → 2026-12-23 201（+22）
 
 
 ---

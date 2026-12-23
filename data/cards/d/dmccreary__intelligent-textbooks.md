@@ -1,6 +1,6 @@
 # dmccreary/intelligent-textbooks
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/dmccreary/intelligent-textbooks) · 个人维护
+⭐ 38 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/dmccreary/intelligent-textbooks) · 个人维护
 
 **教教师用 AI 与 MkDocs 构建智能教科书的指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dmccreary/intelligent-textbooks 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-23 38 → 2026-12-22 38（+0）
+2026-11-24 38 → 2026-12-23 38（+0）
 
 
 ---

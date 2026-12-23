@@ -1,6 +1,6 @@
 # Exponential-OS/prompt-engineering-in-action
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Exponential-OS/prompt-engineering-in-action) · [官网](https://thewhyman.blog) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Exponential-OS/prompt-engineering-in-action) · [官网](https://thewhyman.blog) · 个人维护
 
 **面向 AI 对话用户的提示词优化与谄媚检测技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Exponential-OS/prompt-engineering-in-action 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    title "Exponential-OS/prompt-engineering-in-action 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11]
+    line [11, 12, 11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

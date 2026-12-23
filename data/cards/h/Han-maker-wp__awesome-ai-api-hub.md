@@ -1,6 +1,6 @@
 # Han-maker-wp/awesome-ai-api-hub
 
-⭐ 10 · HTML · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Han-maker-wp/awesome-ai-api-hub) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Han-maker-wp/awesome-ai-api-hub) · 个人维护 · 中文 README
 
 **面向开发者的 AI API 中转站/聚合网关精选清单（102 站）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Han-maker-wp/awesome-ai-api-hub 星数(近 6 点)"
-    x-axis ["2026-10-31", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 11
-    line [4, 3, 6, 7, 10, 10]
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 12
+    line [4, 3, 6, 7, 10, 11]
 ```
 
-2026-10-31 4 → 2026-12-22 10（+6）
+2026-11-01 4 → 2026-12-23 11（+7）
 
 
 ---

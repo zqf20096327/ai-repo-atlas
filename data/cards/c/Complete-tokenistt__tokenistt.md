@@ -1,6 +1,6 @@
 # Complete-tokenistt/tokenistt
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Complete-tokenistt/tokenistt) · [官网](tokenistt.com) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Complete-tokenistt/tokenistt) · [官网](tokenistt.com) · 组织维护
 
 **自托管 AI 成本治理网关：追踪 LLM 支出、预算与策略审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Complete-tokenistt/tokenistt 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-23 16 → 2026-12-22 15（-1）
+2026-11-24 16 → 2026-12-23 15（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # malthee/evolutionary-diffusion
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/malthee/evolutionary-diffusion) · 个人维护
+⭐ 16 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/malthee/evolutionary-diffusion) · 个人维护
 
 **用进化算法优化扩散模型嵌入的图像/音频生成研究库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "malthee/evolutionary-diffusion 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

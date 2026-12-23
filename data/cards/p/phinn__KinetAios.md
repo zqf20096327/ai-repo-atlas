@@ -1,6 +1,6 @@
 # phinn/KinetAios
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/phinn/KinetAios) · [官网](https://phinn.github.io/KinetAios/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/phinn/KinetAios) · [官网](https://phinn.github.io/KinetAios/) · 个人维护 · 中文 README
 
 **本地优先的多引擎 AI agent 桌面工作台，无账号无中转**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "phinn/KinetAios 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-23 16 → 2026-12-22 17（+1）
+2026-11-24 16 → 2026-12-23 18（+2）
 
 
 ---

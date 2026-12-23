@@ -1,6 +1,6 @@
 # closedloop-ai/claude-plugins
 
-⭐ 124 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/closedloop-ai/claude-plugins) · 组织维护
+⭐ 124 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/closedloop-ai/claude-plugins) · 组织维护
 
 **给软件开发团队用的 Claude Code 多智能体插件集**
 
@@ -45,12 +45,12 @@ ClosedLoop.AI 以开源 Claude Code 插件形式发布的一组多智能体 SDLC
 ```mermaid
 xychart-beta
     title "closedloop-ai/claude-plugins 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-12", "2026-12-23"]
     y-axis "stars" 121 --> 125
     line [122, 123, 124, 124]
 ```
 
-2026-11-23 122 → 2026-12-22 124（+2）
+2026-11-24 122 → 2026-12-23 124（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening
 
-⭐ 10 · 推送 2026-12-21 · [GitHub](https://github.com/lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 16 · 推送 2026-12-21 · [GitHub](https://github.com/lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡新手选对 USDT 虚拟卡 BIN 卡段绑 AI 服务的教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 17
+    line [10, 16]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 16（+6）
 
 
 ---

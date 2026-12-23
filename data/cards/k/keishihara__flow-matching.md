@@ -45,12 +45,12 @@ PyTorch 实现 Flow Matching for Generative Modeling 论文的方法：支持 Co
 ```mermaid
 xychart-beta
     title "keishihara/flow-matching 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-10", "2026-12-23"]
     y-axis "stars" 130 --> 133
     line [131, 132, 131, 131]
 ```
 
-2026-11-23 131 → 2026-12-22 131（+0）
+2026-11-24 131 → 2026-12-23 131（+0）
 
 
 ---

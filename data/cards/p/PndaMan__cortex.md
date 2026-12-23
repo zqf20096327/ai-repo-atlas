@@ -1,6 +1,6 @@
 # PndaMan/cortex
 
-⭐ 59 · Svelte · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/PndaMan/cortex) · [官网](https://cortexos.study) · 个人维护
+⭐ 60 · Svelte · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/PndaMan/cortex) · [官网](https://cortexos.study) · 个人维护
 
 **本地优先的桌面学习系统：把课件资料变成备考材料与引用溯源对话**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PndaMan/cortex 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 53 --> 60
-    line [54, 55, 56, 57, 58, 59]
+    title "PndaMan/cortex 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 53 --> 61
+    line [54, 55, 56, 57, 58, 59, 60]
 ```
 
-2026-11-23 54 → 2026-12-22 59（+5）
+2026-11-24 54 → 2026-12-23 60（+6）
 
 
 ---

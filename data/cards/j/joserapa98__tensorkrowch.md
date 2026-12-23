@@ -46,12 +46,12 @@ TensorKrowch 是构建在 PyTorch 之上的 Python 库，提供 Nodes、Edges、
 ```mermaid
 xychart-beta
     title "joserapa98/tensorkrowch 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
     y-axis "stars" 51 --> 54
     line [53, 52, 52]
 ```
 
-2026-11-23 53 → 2026-12-22 52（-1）
+2026-11-24 53 → 2026-12-23 52（-1）
 
 
 ---

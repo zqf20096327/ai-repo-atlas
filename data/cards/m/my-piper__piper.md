@@ -1,6 +1,6 @@
 # my-piper/piper
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/my-piper/piper) · [官网](https://piper.my) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/my-piper/piper) · [官网](https://piper.my) · 组织维护
 
 **给开发者用的可视化 AI 流水线编辑与运行平台**
 
@@ -47,12 +47,12 @@ Piper 是开源的 AI 流水线构建器：在画布上拖拽节点并连线组�
 ```mermaid
 xychart-beta
     title "my-piper/piper 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # RUSOCIAL-SU/RUSocial-Panel
 
-⭐ 136 · 推送 2026-11-20 · [GitHub](https://github.com/RUSOCIAL-SU/RUSocial-Panel) · [官网](https://panel.rusocial.io) · 组织维护
+⭐ 137 · 推送 2026-11-20 · [GitHub](https://github.com/RUSOCIAL-SU/RUSocial-Panel) · [官网](https://panel.rusocial.io) · 组织维护
 
 **面向 OFM/Fame 运营团队的社媒管理面板**
 
@@ -43,12 +43,12 @@ RUSocial 的 OFM / Fame Panel 产品，README 仅提供 Discord 邀请链接与�
 ```mermaid
 xychart-beta
     title "RUSOCIAL-SU/RUSocial-Panel 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 135 --> 137
-    line [136, 136]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 135 --> 138
+    line [136, 137]
 ```
 
-2026-11-23 136 → 2026-12-22 136（+0）
+2026-11-24 136 → 2026-12-23 137（+1）
 
 
 ---

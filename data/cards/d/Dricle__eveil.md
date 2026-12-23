@@ -1,6 +1,6 @@
 # Dricle/eveil
 
-⭐ 13 · PHP · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/Dricle/eveil) · [官网](https://eveil.cloud) · 个人维护
+⭐ 13 · PHP · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Dricle/eveil) · [官网](https://eveil.cloud) · 个人维护
 
 **自托管的 B2B 冷触达营销 agent：读产品站、找线索、写序列并经自有邮箱发送**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Dricle/eveil 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-21", "2026-12-23"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

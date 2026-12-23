@@ -1,6 +1,6 @@
 # clivejefferies/mobile-debug-tools
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/clivejefferies/mobile-debug-tools) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/clivejefferies/mobile-debug-tools) · 个人维护
 
 **让 MCP 客户端/agent 操作 Android 与 iOS 设备的调试工具服务器**
 
@@ -45,12 +45,12 @@ MCP 服务器（stdio），把 MCP 客户端连接到本地移动设备工具链
 ```mermaid
 xychart-beta
     title "clivejefferies/mobile-debug-tools 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-21", "2026-12-23"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-23 14 → 2026-12-22 16（+2）
+2026-11-24 14 → 2026-12-23 16（+2）
 
 
 ---

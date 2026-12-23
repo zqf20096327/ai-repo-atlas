@@ -1,6 +1,6 @@
 # agentogami/agentogami
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/agentogami/agentogami) · [官网](https://agentogami.com) · 组织维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/agentogami/agentogami) · [官网](https://agentogami.com) · 组织维护 · 中文 README
 
 **帮助开发者以对话方式设计、测试并部署受治理的 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agentogami/agentogami 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 2 --> 9
     line [3, 4, 8, 8]
 ```
 
-2026-12-14 3 → 2026-12-22 8（+5）
+2026-12-14 3 → 2026-12-23 8（+5）
 
 
 ---

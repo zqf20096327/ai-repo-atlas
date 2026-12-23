@@ -1,6 +1,6 @@
 # Genefold/genefold-vd-community
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Genefold/genefold-vd-community) · [官网](https://www.genefold.ai) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Genefold/genefold-vd-community) · [官网](https://www.genefold.ai) · 个人维护
 
 **自托管谱向量数据库：为长期上下文记录提供相似检索**
 
@@ -46,12 +46,12 @@ GeneFold-VD 是一个开源谱向量数据库（Community 版），从嵌入向�
 ```mermaid
 xychart-beta
     title "Genefold/genefold-vd-community 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

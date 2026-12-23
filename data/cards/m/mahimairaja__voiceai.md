@@ -1,6 +1,6 @@
 # mahimairaja/voiceai
 
-⭐ 350 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
+⭐ 351 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
 
 **实时语音 Agent 开发的学习资源策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahimairaja/voiceai 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22"]
+    title "mahimairaja/voiceai 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 342 --> 352
-    line [343, 346, 347, 348, 349, 351, 350]
+    line [343, 346, 347, 348, 349, 351, 350, 351]
 ```
 
-2026-11-23 343 → 2026-12-22 350（+7）
+2026-11-24 343 → 2026-12-23 351（+8）
 
 
 ---

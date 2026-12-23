@@ -1,6 +1,6 @@
 # brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples
 
-⭐ 273 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples) · [官网](https://d.at/ref/github-python-examples) · 个人维护
+⭐ 272 · Python · Apache-2.0 · 推送 2026-07-24 · [GitHub](https://github.com/brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples) · [官网](https://d.at/ref/github-python-examples) · 个人维护
 
 **机器学习与神经网络股价预测的 Python 教学示例集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 272 --> 276
-    line [274, 275, 273, 273]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 271 --> 276
+    line [274, 275, 273, 272]
 ```
 
-2026-11-23 274 → 2026-12-22 273（-1）
+2026-11-24 274 → 2026-12-23 272（-2）
 
 
 ---

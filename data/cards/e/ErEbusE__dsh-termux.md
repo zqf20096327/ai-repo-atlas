@@ -46,12 +46,12 @@ dsh-termux 是一个安装与运行环境封装项目：通过 Termux 的 glibc 
 ```mermaid
 xychart-beta
     title "ErEbusE/dsh-termux 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

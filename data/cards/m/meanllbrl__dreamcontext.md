@@ -1,6 +1,6 @@
 # meanllbrl/dreamcontext
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/meanllbrl/dreamcontext) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/meanllbrl/dreamcontext) · 个人维护
 
 **让 Claude/agent 以文件为“大脑”运行整个项目的 CLI 记忆层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "meanllbrl/dreamcontext 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

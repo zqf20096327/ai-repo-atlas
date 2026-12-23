@@ -1,6 +1,6 @@
 # msobkyy/react-native-shader-orbs
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-11-01 · [GitHub](https://github.com/msobkyy/react-native-shader-orbs) · [官网](react-native-shader-orbs.vercel.app) · 个人维护
 
 **为 React Native/Expo 开发者提供 33 个 WebGPU shader 球组件**
 
@@ -11,7 +11,7 @@ React Native 与 Expo 的 GPU shader 球组件库，提供 33 个 WebGPU shader�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@ React Native 与 Expo 的 GPU shader 球组件库，提供 33 个 WebGPU shader�
 ```mermaid
 xychart-beta
     title "msobkyy/react-native-shader-orbs 星数(近 5 点)"
-    x-axis ["2026-11-18", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-17"]
-    y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7, 7]
+    x-axis ["2026-11-19", "2026-11-21", "2026-11-25", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 7, 10]
 ```
 
-2026-11-18 4 → 2026-12-17 7（+3）
+2026-11-19 4 → 2026-12-23 10（+6）
 
 
 ---

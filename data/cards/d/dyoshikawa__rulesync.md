@@ -1,10 +1,10 @@
 # dyoshikawa/rulesync
 
-⭐ 1,753 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,757 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为 AI 编码工具统一生成配置文件的 CLI**
+**为多种 AI 编码工具统一生成配置文件的 CLI**
 
-一个 Node.js CLI，从统一的 AI 规则文件（.rulesync/ 目录）自动生成多种 AI 开发工具的配置文件，覆盖 rules、ignore、MCP、commands、subagents、skills、hooks、permissions 等特性。支持从已有配置（CLAUDE.md、.cursorrules 等）导入，支持不经 .rulesync/ 的直接转换模式；也提供全局模式、模拟模式与插件打包目标。通过 npm、Homebrew 或单二进制安装；npm 包需要特定版本 Node.js，后两种方式不需要。
+Node.js CLI 工具：从统一的 .rulesync/ 规则文件自动生成各 AI 开发工具的配置文件，支持 rules、commands、MCP、ignore、subagents、skills 等特性，覆盖 Claude Code、Cursor、Copilot 等数十个工具，并单独列出 AGENTS.md 等开放标准。提供 init、import（从现有配置导入）、convert（工具间直接转换）等命令。安装方式含 npm、Homebrew tap 与免 Node.js 的单二进制脚本；ignore 特性声明弃用，转向 permissions。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 从 .rulesync/ 单一来源生成 70+ 个 AI 编码工具的配置
-- rulesync import 从 CLAUDE.md/.cursorrules 等既有配置导入
-- rulesync convert 在工具间直接转换（如 Cursor→Copilot/Claude Code）
-- 提供 npm、Homebrew tap 与单二进制三种安装方式
+- 从 .rulesync/ 统一规则生成数十个 AI 编码工具的配置文件
+- import 命令从 CLAUDE.md、.cursorrules 等现有配置导入
+- convert 命令在工具间直接转换配置而无需落地 .rulesync/ 文件
+- 支持 rules/commands/MCP/subagents/skills/hooks/permissions 等多类特性
 
 ## 适用场景
 
-- 在多个 AI 编码工具间维护一份统一的规则配置
-- 把现有 Cursor/Claude Code 配置迁移到其他工具
-- 团队为不同成员使用的 AI 工具统一生成规范文件
+- 团队用一套统一规则文件同步多个 AI 编码工具的配置
+- 把已有 Cursor 规则一次性转换给 Copilot 和 Claude Code
+- 把现有各工具配置导入到 .rulesync/ 作为唯一配置源
 
 ## 场景标签
 
- · 领域:开发者工具/配置管理
+ · 领域:开发者工具/AI 编码工作流
 
 ## 证据(README 行号)
 
 > L14: A Node.js CLI tool that automatically generates configuration files for various AI development tools from unified A
-> L76: ## Supported Tools and Features
+> L78: The tables below show whether each tool supports a given feature (✅ = supported, blank = not supported). A ✅ means 
 > L82: |Tool|rules|ignore|mcp|models|commands|subagents|skills|hooks|permissions|checks|workflows|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dyoshikawa/rulesync 星数(近 25 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1626 --> 1764
-    line [1637, 1640, 1649, 1655, 1660, 1662, 1663, 1669, 1674, 1680, 1687, 1691, 1697, 1710, 1715, 1716, 1725, 1724, 1726, 1732, 1735, 1739, 1744, 1747, 1753]
+    title "dyoshikawa/rulesync 星数(近 26 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 1625 --> 1769
+    line [1637, 1640, 1649, 1655, 1660, 1662, 1663, 1669, 1674, 1680, 1687, 1691, 1697, 1710, 1715, 1716, 1725, 1724, 1726, 1732, 1735, 1739, 1744, 1747, 1753, 1757]
 ```
 
-2026-11-23 1,637 → 2026-12-22 1,753（+116）
+2026-11-24 1,637 → 2026-12-23 1,757（+120）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a69c6d03d704` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `17c6f69e52b4` · [字段定义](../../DATASET.md)*

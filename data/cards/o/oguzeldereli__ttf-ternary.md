@@ -1,6 +1,6 @@
 # oguzeldereli/ttf-ternary
 
-⭐ 54 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/oguzeldereli/ttf-ternary) · 个人维护
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/oguzeldereli/ttf-ternary) · 个人维护
 
 **TTF 训练器：低显存训练/转换三元 LLM，权重无需主权重**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "oguzeldereli/ttf-ternary 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 49 --> 55
-    line [50, 51, 52, 53, 54, 54]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 49 --> 56
+    line [50, 51, 52, 53, 54, 55]
 ```
 
-2026-11-23 50 → 2026-12-22 54（+4）
+2026-11-24 50 → 2026-12-23 55（+5）
 
 
 ---

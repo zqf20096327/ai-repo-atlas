@@ -45,12 +45,12 @@ Cyberdelia AI Lab 开发的 ComfyUI 自定义节点包，通过 LM Studio、Olla
 ```mermaid
 xychart-beta
     title "cyberdeliaAI/comfyui-cyberdelia-z-engineer 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-23 16 → 2026-12-22 17（+1）
+2026-11-24 16 → 2026-12-23 17（+1）
 
 
 ---

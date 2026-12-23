@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vorobeevich/ml-snippets-classification 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-21 13 → 2026-12-22 13（+0）
+2026-12-21 13 → 2026-12-23 13（+0）
 
 
 ---

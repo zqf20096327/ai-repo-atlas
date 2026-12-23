@@ -1,6 +1,6 @@
 # brossign/dadAI
 
-⭐ 43 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/brossign/dadAI) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/brossign/dadAI) · 个人维护
 
 **面向新手爸爸的本地微调育儿 AI 助手（Qwen 14B + RAG）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brossign/dadAI 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-23 43 → 2026-12-22 43（+0）
+2026-11-24 43 → 2026-12-23 44（+1）
 
 
 ---

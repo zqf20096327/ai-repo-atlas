@@ -1,6 +1,6 @@
 # TimMikeladze/devbar
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TimMikeladze/devbar) · [官网](https://devbar.sh) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TimMikeladze/devbar) · [官网](https://devbar.sh) · 个人维护
 
 **网站内嵌标注工具栏：采集 UI 信息生成 agent 可用的提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TimMikeladze/devbar 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

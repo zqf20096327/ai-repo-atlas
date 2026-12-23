@@ -1,6 +1,6 @@
 # hoornet/home-mind
 
-⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
+⭐ 100 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hoornet/home-mind) · [官网](https://hoornet.github.io) · 个人维护
 
 **为 Home Assistant 用户提供带持久记忆的 AI 语音/对话助理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoornet/home-mind 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 98 --> 101
     line [99, 100, 100]
 ```
 
-2026-11-23 99 → 2026-12-22 100（+1）
+2026-11-24 99 → 2026-12-23 100（+1）
 
 
 ---

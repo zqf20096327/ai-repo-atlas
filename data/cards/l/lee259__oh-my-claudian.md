@@ -1,6 +1,6 @@
 # lee259/oh-my-claudian
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
 
 **在 Obsidian 中运行 Codex/Claude Code 等 agent 的插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "lee259/oh-my-claudian 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-21", "2026-12-22"]
+    title "lee259/oh-my-claudian 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23]
+    line [20, 21, 22, 23, 23]
 ```
 
-2026-11-23 20 → 2026-12-22 23（+3）
+2026-11-24 20 → 2026-12-23 23（+3）
 
 
 ---

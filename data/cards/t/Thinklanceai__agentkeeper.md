@@ -1,6 +1,6 @@
 # Thinklanceai/agentkeeper
 
-⭐ 125 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/Thinklanceai/agentkeeper) · [官网](https://pypi.org/project/agentkeeper-ai/) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-06-09 · [GitHub](https://github.com/Thinklanceai/agentkeeper) · [官网](https://pypi.org/project/agentkeeper-ai/) · 组织维护
 
 **长生命周期 AI agent 的认知连续性基础设施库**
 
@@ -47,12 +47,12 @@ Python 库（pip 安装，MIT），为长生命周期 agent 提供跨模型/跨�
 ```mermaid
 xychart-beta
     title "Thinklanceai/agentkeeper 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 122 --> 126
-    line [123, 124, 125, 125]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 122 --> 127
+    line [123, 124, 125, 126]
 ```
 
-2026-11-23 123 → 2026-12-22 125（+2）
+2026-11-24 123 → 2026-12-23 126（+3）
 
 
 ---

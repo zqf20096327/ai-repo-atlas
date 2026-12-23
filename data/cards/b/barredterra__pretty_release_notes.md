@@ -1,6 +1,6 @@
 # barredterra/pretty_release_notes
 
-⭐ 39 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/barredterra/pretty_release_notes) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/barredterra/pretty_release_notes) · 个人维护
 
 **把 GitHub 自动生成的发布说明改写为可读句子的 CLI/库/API 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "barredterra/pretty_release_notes 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-23 39 → 2026-12-22 39（+0）
+2026-11-24 39 → 2026-12-23 39（+0）
 
 
 ---

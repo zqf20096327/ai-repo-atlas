@@ -1,6 +1,6 @@
 # xiaotianna/pi-harness
 
-⭐ 33 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/xiaotianna/pi-harness) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · 推送 2026-10-08 · [GitHub](https://github.com/xiaotianna/pi-harness) · 个人维护 · 中文 README
 
 **本地优先的 AI Agent 工作台，读写本地项目并并行派发 Sub Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaotianna/pi-harness 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 28 --> 35
+    line [29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-23 29 → 2026-12-22 33（+4）
+2026-11-24 29 → 2026-12-23 34（+5）
 
 
 ---

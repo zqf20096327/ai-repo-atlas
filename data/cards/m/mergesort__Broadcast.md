@@ -1,6 +1,6 @@
 # mergesort/Broadcast
 
-⭐ 51 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mergesort/Broadcast) · [官网](https://build.ms/broadcast/docs) · 个人维护
+⭐ 50 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mergesort/Broadcast) · [官网](https://build.ms/broadcast/docs) · 个人维护
 
 **面向 Swift 应用与编码代理的结构化日志库**
 
@@ -46,12 +46,12 @@ Swift 结构化日志库，提供 Log 类型与可组合的日志目的地（Con
 ```mermaid
 xychart-beta
     title "mergesort/Broadcast 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
     y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    line [50, 51, 50]
 ```
 
-2026-11-23 50 → 2026-12-22 51（+1）
+2026-11-24 50 → 2026-12-23 50（+0）
 
 
 ---

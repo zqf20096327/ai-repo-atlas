@@ -1,6 +1,6 @@
 # sirambrosio/humanink
 
-⭐ 11 · MIT · 推送 2026-03-23 · [GitHub](https://github.com/sirambrosio/humanink) · 个人维护
+⭐ 12 · MIT · 推送 2026-03-23 · [GitHub](https://github.com/sirambrosio/humanink) · 个人维护
 
 **给写作者的 Claude Code 技能：检测并改写 AI 痕迹文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sirambrosio/humanink 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 9 --> 13
+    line [11, 10, 11, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

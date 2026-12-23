@@ -1,6 +1,6 @@
 # eddyhkchiu/V2V-LLM
 
-⭐ 19 · 推送 2026-03-03 · [GitHub](https://github.com/eddyhkchiu/V2V-LLM) · [官网](https://arxiv.org/abs/2502.09980) · 组织维护
+⭐ 20 · 推送 2026-03-03 · [GitHub](https://github.com/eddyhkchiu/V2V-LLM) · [官网](https://arxiv.org/abs/2502.09980) · 组织维护
 
 **面向车联网协同驾驶的多模态大语言模型基线与问答数据集**
 
@@ -44,12 +44,12 @@ ICRA2026 论文官方代码：提出将 LLM 融入多车协同自动驾驶的问
 ```mermaid
 xychart-beta
     title "eddyhkchiu/V2V-LLM 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-23 18 → 2026-12-22 19（+1）
+2026-11-24 18 → 2026-12-23 20（+2）
 
 
 ---

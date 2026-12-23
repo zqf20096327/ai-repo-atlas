@@ -1,6 +1,6 @@
 # Ray-zuo/DeepDive
 
-⭐ 31 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ray-zuo/DeepDive) · [官网](https://www.apidetect.top/deepdive/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ray-zuo/DeepDive) · [官网](https://www.apidetect.top/deepdive/) · 个人维护 · 中文 README
 
 **Windows 原生 AI 桌面 Agent：语音常驻+UIA 感知+MCP**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ray-zuo/DeepDive 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 20 --> 32
-    line [21, 27, 28, 30, 31]
+    title "Ray-zuo/DeepDive 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 20 --> 33
+    line [21, 27, 28, 30, 31, 32]
 ```
 
-2026-12-18 21 → 2026-12-22 31（+10）
+2026-12-18 21 → 2026-12-23 32（+11）
 
 
 ---

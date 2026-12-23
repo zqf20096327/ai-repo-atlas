@@ -1,6 +1,6 @@
 # linkedin/venice
 
-⭐ 623 · Java · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/linkedin/venice) · [官网](https://venicedb.org) · 组织维护
+⭐ 624 · Java · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/linkedin/venice) · [官网](https://venicedb.org) · 组织维护
 
 **面向在线推断的衍生数据存储平台，支撑特征存储**
 
@@ -45,12 +45,12 @@ LinkedIn 开源的衍生数据存储平台：从批处理（Hadoop/Spark）与�
 ```mermaid
 xychart-beta
     title "linkedin/venice 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 621 --> 624
-    line [622, 623, 623]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 621 --> 625
+    line [622, 623, 624]
 ```
 
-2026-11-23 622 → 2026-12-22 623（+1）
+2026-11-24 622 → 2026-12-23 624（+2）
 
 
 ---

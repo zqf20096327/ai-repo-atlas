@@ -1,6 +1,6 @@
 # sgl-project/sglang-neuron
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
 **SGLang 在 AWS Trainium 上运行 LLM 与扩散模型的平台插件**
 
@@ -46,12 +46,12 @@ sglang-neuron 是 SGLang 的平台插件，通过 pyproject.toml 入口点被 SG
 ```mermaid
 xychart-beta
     title "sgl-project/sglang-neuron 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 17 --> 25
-    line [18, 19, 20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 17 --> 26
+    line [18, 19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-23 18 → 2026-12-22 24（+6）
+2026-11-24 18 → 2026-12-23 25（+7）
 
 
 ---

@@ -43,12 +43,12 @@ Pl@ntNet 维护的 GeoLifeCLEF 竞赛配套工具库：提供访问竞赛数据�
 ```mermaid
 xychart-beta
     title "plantnet/GeoLifeCLEF 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-23 59 → 2026-12-22 59（+0）
+2026-11-24 59 → 2026-12-23 59（+0）
 
 
 ---

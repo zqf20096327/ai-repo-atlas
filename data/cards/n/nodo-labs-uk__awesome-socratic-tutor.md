@@ -45,13 +45,13 @@ Awesome 清单，收录苏格拉底式辅导相关资源：方法源头（柏拉
 
 ```mermaid
 xychart-beta
-    title "nodo-labs-uk/awesome-socratic-tutor 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-22"]
+    title "nodo-labs-uk/awesome-socratic-tutor 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-12-18 4 → 2026-12-22 7（+3）
+2026-12-18 4 → 2026-12-23 7（+3）
 
 
 ---

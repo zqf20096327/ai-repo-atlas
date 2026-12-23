@@ -1,6 +1,6 @@
 # Yaro-lu/ruanruan
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Yaro-lu/ruanruan) · [官网](https://github.com/Yaro-lu/ruanruan#readme) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **微信上的长期拟人人物 Agent：连续人格、动态生活与独立审稿**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

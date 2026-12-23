@@ -1,6 +1,6 @@
 # directed-games/comfy-ui-ai-video-3d-workflows
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/directed-games/comfy-ui-ai-video-3d-workflows) · [官网](https://directedgames.com/build/) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/directed-games/comfy-ui-ai-video-3d-workflows) · [官网](https://directedgames.com/build/) · 组织维护
 
 **面向游戏开发的本地 ComfyUI 工作流合集：图像、视频与 3D 资产生成**
 
@@ -46,12 +46,12 @@ Directed Games 发布的一组 ComfyUI 工作流，覆盖三类任务：Ideogram
 ```mermaid
 xychart-beta
     title "directed-games/comfy-ui-ai-video-3d-workflows 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iktok90-design/ai-smart-contract-auditor
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/iktok90-design/ai-smart-contract-auditor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude Code 的智能合约安全审计插件**
 
@@ -11,7 +11,7 @@ AuditSentry 是运行于 Claude Code 的安全审计工具，通过 13 个 MCP �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

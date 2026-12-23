@@ -1,6 +1,6 @@
 # PHOENIX-collab-bot/Una
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PHOENIX-collab-bot/Una) · [官网](https://myuna.ggff.net/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PHOENIX-collab-bot/Una) · [官网](https://myuna.ggff.net/) · 个人维护 · 中文 README
 
 **给 QQ/Telegram 用户提供 24/7 双人格 AI 陪伴机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PHOENIX-collab-bot/Una 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-15", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-12 3 → 2026-12-22 4（+1）
+2026-12-12 3 → 2026-12-23 4（+1）
 
 
 ---

@@ -45,12 +45,12 @@ DayDayOS 是 Nous Research 开源的 Hermes Agent 的客户端插件，以 Herme
 ```mermaid
 xychart-beta
     title "sobadgirl/DayDayOS 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-12 7 → 2026-12-22 7（+0）
+2026-12-12 7 → 2026-12-23 7（+0）
 
 
 ---

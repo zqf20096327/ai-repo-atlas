@@ -1,6 +1,6 @@
 # eidonix-ai/go-llm-proxy
 
-⭐ 44 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eidonix-ai/go-llm-proxy) · [官网](https://go-llm-proxy.com) · 组织维护 · 中文 README
+⭐ 45 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eidonix-ai/go-llm-proxy) · [官网](https://go-llm-proxy.com) · 组织维护 · 中文 README
 
 **为编码助手与 agent 接入本地/上游模型的单二进制 LLM 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eidonix-ai/go-llm-proxy 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-22"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-12-03", "2026-12-23"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-12-03 44 → 2026-12-22 44（+0）
+2026-12-03 44 → 2026-12-23 45（+1）
 
 
 ---

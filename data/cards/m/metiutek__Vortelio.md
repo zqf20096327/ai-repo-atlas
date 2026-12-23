@@ -1,6 +1,6 @@
 # metiutek/Vortelio
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 个人维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/metiutek/Vortelio) · [官网](https://vortelio.netlify.app/) · 个人维护
 
 **本地离线运行 LLM/图像/语音/视频/3D 模型的单二进制 AI 平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "metiutek/Vortelio 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-10", "2026-12-23"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-23 22 → 2026-12-22 24（+2）
+2026-11-24 22 → 2026-12-23 24（+2）
 
 
 ---

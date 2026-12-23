@@ -1,6 +1,6 @@
 # regenrek/codefetch
 
-⭐ 451 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/regenrek/codefetch) · 个人维护
+⭐ 451 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/regenrek/codefetch) · 个人维护
 
 **把代码仓库转成 LLM 友好 Markdown 的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "regenrek/codefetch 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-14", "2026-12-23"]
     y-axis "stars" 450 --> 453
     line [452, 451, 452, 451, 451]
 ```
 
-2026-11-23 452 → 2026-12-22 451（-1）
+2026-11-24 452 → 2026-12-23 451（-1）
 
 
 ---

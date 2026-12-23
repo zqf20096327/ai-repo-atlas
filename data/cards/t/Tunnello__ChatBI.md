@@ -1,6 +1,6 @@
 # Tunnello/ChatBI
 
-⭐ 45 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Tunnello/ChatBI) · 组织维护 · 中文 README
+⭐ 44 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/Tunnello/ChatBI) · 组织维护 · 中文 README
 
 **自然语言查询本地 SQLite 的对话式 BI Agent，自动生成 SQL 与图表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tunnello/ChatBI 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-18", "2026-12-23"]
     y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    line [43, 44, 45, 44]
 ```
 
-2026-11-23 43 → 2026-12-22 45（+2）
+2026-11-24 43 → 2026-12-23 44（+1）
 
 
 ---

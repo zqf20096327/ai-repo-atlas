@@ -1,6 +1,6 @@
 # YounesBensafia/arxiv-reader-mcp
 
-⭐ 25 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/YounesBensafia/arxiv-reader-mcp) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-06-07 · [GitHub](https://github.com/YounesBensafia/arxiv-reader-mcp) · 个人维护
 
 **让 MCP 客户端直接检索 arXiv 论文并提取 PDF 全文的服务器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "YounesBensafia/arxiv-reader-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 25（+0）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

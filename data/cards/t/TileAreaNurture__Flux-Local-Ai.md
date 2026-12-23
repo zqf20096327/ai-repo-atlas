@@ -1,6 +1,6 @@
 # TileAreaNurture/Flux-Local-Ai
 
-⭐ 140 · 推送 2026-12-09 · [GitHub](https://github.com/TileAreaNurture/Flux-Local-Ai) · 个人维护
+⭐ 76 · 推送 2026-12-22 · [GitHub](https://github.com/TileAreaNurture/Flux-Local-Ai) · 个人维护
 
 **面向 Windows 用户的本地便携工具包：热键、悬浮面板与配置管理**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "TileAreaNurture/Flux-Local-Ai 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 76 --> 145
-    line [92, 112, 81, 140, 140]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 70 --> 146
+    line [92, 112, 81, 140, 76]
 ```
 
-2026-12-07 92 → 2026-12-22 140（+48）
+2026-12-07 92 → 2026-12-23 76（-16）
 
 
 ---

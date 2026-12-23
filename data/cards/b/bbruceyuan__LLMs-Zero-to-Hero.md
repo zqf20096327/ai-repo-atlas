@@ -1,6 +1,6 @@
 # bbruceyuan/LLMs-Zero-to-Hero
 
-⭐ 2,337 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) · [官网](https://yuanchaofa.com/llms-zero-to-hero/) · 个人维护 · 中文 README
+⭐ 2,338 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) · [官网](https://yuanchaofa.com/llms-zero-to-hero/) · 个人维护 · 中文 README
 
 **面向初学者的从零手写大模型中文教程仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bbruceyuan/LLMs-Zero-to-Hero 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 2330 --> 2339
-    line [2331, 2333, 2332, 2333, 2334, 2335, 2336, 2338, 2337, 2337]
+    line [2331, 2333, 2332, 2333, 2334, 2335, 2336, 2338, 2337, 2338]
 ```
 
-2026-11-23 2,331 → 2026-12-22 2,337（+6）
+2026-11-24 2,331 → 2026-12-23 2,338（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # yohasebe/tmux-ccm
 
-⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
 
 **为并行运行 Claude Code 的开发者管理多会话状态的 tmux 插件**
 
@@ -46,12 +46,12 @@ ccm 是面向在多个项目同时运行 Claude Code 的开发者的 tmux 插件
 ```mermaid
 xychart-beta
     title "yohasebe/tmux-ccm 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

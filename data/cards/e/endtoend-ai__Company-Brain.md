@@ -1,6 +1,6 @@
 # endtoend-ai/Company-Brain
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/endtoend-ai/Company-Brain) · [官网](https://aiengstore.com/projects/company-brain) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **本地优先的企业文档知识工作区：三种检索引擎+带引用问答**
 
@@ -11,7 +11,7 @@ CompanyBrain 是一个 local-first 知识工作区：上传公司文档后，通
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

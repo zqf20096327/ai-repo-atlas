@@ -1,6 +1,6 @@
 # langchain-ai/langchain-pinecone
 
-⭐ 27 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/langchain-ai/langchain-pinecone) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langchain-pinecone) · 组织维护
 
 **Pinecone 向量数据库的 LangChain 官方集成包**
 
@@ -41,12 +41,12 @@ langchain-ai 组织维护的 LangChain 与 Pinecone 集成包，仓库内含单�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-pinecone 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-23 27 → 2026-12-22 27（+0）
+2026-11-24 27 → 2026-12-23 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # rorkai/rork-markdown
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rorkai/rork-markdown) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rorkai/rork-markdown) · 组织维护
 
 **为流式 AI 回复提供 iOS/Android 原生 Markdown 渲染**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rorkai/rork-markdown 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-22 4（+0）
+2026-12-18 4 → 2026-12-23 4（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Ruby on Rails 引擎形式的 LLM 评测框架：以 ActiveRecord 记录构建�
 ```mermaid
 xychart-beta
     title "kieranklaassen/leva 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 147 --> 149
     line [148, 148]
 ```
 
-2026-11-23 148 → 2026-12-22 148（+0）
+2026-11-24 148 → 2026-12-23 148（+0）
 
 
 ---

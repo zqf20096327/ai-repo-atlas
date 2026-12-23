@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference
 
-⭐ 143 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
+⭐ 143 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **机器人应用的 ROS 2 DNN 推理加速包**
 
@@ -45,12 +45,12 @@ NVIDIA Isaac ROS 的一组 ROS 2 包，用于在机器人应用中执行 DNN 推
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 142 --> 144
     line [143, 143]
 ```
 
-2026-11-23 143 → 2026-12-22 143（+0）
+2026-11-24 143 → 2026-12-23 143（+0）
 
 
 ---

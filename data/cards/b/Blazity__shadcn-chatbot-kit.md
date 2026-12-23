@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Blazity/shadcn-chatbot-kit 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "Blazity/shadcn-chatbot-kit 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 805 --> 808
-    line [806, 807]
+    line [806, 807, 807]
 ```
 
-2026-11-23 806 → 2026-12-22 807（+1）
+2026-11-24 806 → 2026-12-23 807（+1）
 
 
 ---

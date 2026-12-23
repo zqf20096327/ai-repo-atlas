@@ -47,12 +47,12 @@ Fooocus（mashb1t 1-Up Edition）的继续维护分支，定位为文生图与�
 ```mermaid
 xychart-beta
     title "micha42-dot/Fooocus_Advanced 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-17 17 → 2026-12-22 17（+0）
+2026-12-17 17 → 2026-12-23 17（+0）
 
 
 ---

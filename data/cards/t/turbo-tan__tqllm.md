@@ -1,6 +1,6 @@
 # turbo-tan/tqllm
 
-⭐ 224 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
+⭐ 225 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
 **在自有 GPU 上本地运行大模型推理并提供 OpenAI 兼容 API 的 C++ 引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "turbo-tan/tqllm 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 214 --> 225
-    line [215, 217, 219, 220, 224]
+    title "turbo-tan/tqllm 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 214 --> 226
+    line [215, 217, 219, 220, 224, 225]
 ```
 
-2026-12-18 215 → 2026-12-22 224（+9）
+2026-12-18 215 → 2026-12-23 225（+10）
 
 
 ---

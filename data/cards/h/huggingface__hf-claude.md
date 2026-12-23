@@ -1,6 +1,6 @@
 # huggingface/hf-claude
 
-⭐ 25 · Shell · 推送 2026-08-13 · [GitHub](https://github.com/huggingface/hf-claude) · 组织维护
+⭐ 26 · Shell · 推送 2026-08-13 · [GitHub](https://github.com/huggingface/hf-claude) · 组织维护
 
 **hf CLI 扩展：通过 HF Inference Providers 启动 Claude Code**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/hf-claude 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-23 24 → 2026-12-22 25（+1）
+2026-11-24 24 → 2026-12-23 26（+2）
 
 
 ---

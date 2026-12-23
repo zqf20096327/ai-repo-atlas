@@ -1,6 +1,6 @@
 # Yuralume/yuralume-core
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/Yuralume/yuralume-core) · [官网](https://yuralume.com/) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/Yuralume/yuralume-core) · [官网](https://yuralume.com/) · 个人维护
 
 **自托管 AI 陪伴平台：角色拥有日程、记忆与主动消息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Yuralume/yuralume-core 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 40 --> 46
-    line [41, 42, 43, 45, 44, 45, 45]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 40 --> 47
+    line [41, 42, 43, 45, 44, 45, 46]
 ```
 
-2026-11-23 41 → 2026-12-22 45（+4）
+2026-11-24 41 → 2026-12-23 46（+5）
 
 
 ---

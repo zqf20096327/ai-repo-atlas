@@ -1,6 +1,6 @@
 # yeshwanth95/Pix2Poly
 
-⭐ 139 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yeshwanth95/Pix2Poly) · 个人维护
+⭐ 140 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/yeshwanth95/Pix2Poly) · 个人维护
 
 **从遥感影像端到端提取建筑物多边形轮廓的深度学习模型**
 
@@ -45,12 +45,12 @@ WACV 2025 论文 Pix2Poly 的官方 PyTorch 实现：基于编码器-解码器 t
 ```mermaid
 xychart-beta
     title "yeshwanth95/Pix2Poly 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 137 --> 140
-    line [138, 139, 139]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 137 --> 141
+    line [138, 139, 140]
 ```
 
-2026-11-23 138 → 2026-12-22 139（+1）
+2026-11-24 138 → 2026-12-23 140（+2）
 
 
 ---

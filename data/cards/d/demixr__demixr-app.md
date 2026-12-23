@@ -1,6 +1,6 @@
 # demixr/demixr-app
 
-⭐ 109 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
+⭐ 110 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demixr/demixr-app) · [官网](https://demixr.github.io/) · 组织维护
 
 **在手机/桌面本地把歌曲分离成人声/鼓/贝斯/其他四轨的应用**
 
@@ -45,13 +45,13 @@ Demixr 是一个跨平台（Android/iOS/macOS）音乐源分离应用，在设�
 
 ```mermaid
 xychart-beta
-    title "demixr/demixr-app 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 101 --> 110
-    line [102, 103, 104, 105, 107, 108, 109]
+    title "demixr/demixr-app 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 101 --> 111
+    line [102, 103, 104, 105, 107, 108, 109, 110]
 ```
 
-2026-11-23 102 → 2026-12-22 109（+7）
+2026-11-24 102 → 2026-12-23 110（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # FerroxLabs/wayland
 
-⭐ 622 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/wayland) · [官网](https://getwayland.com) · 组织维护
+⭐ 623 · TypeScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/FerroxLabs/wayland) · [官网](https://getwayland.com) · 组织维护
 
 **本地优先的桌面 AI agent 指挥中心，统一驱动机器上的各 AI CLI**
 
@@ -47,12 +47,12 @@ Wayland 是一个 local-first 的桌面 AI agent 应用（Rust 引擎 + Electron
 ```mermaid
 xychart-beta
     title "FerroxLabs/wayland 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 617 --> 623
-    line [618, 619, 618, 619, 620, 621, 622, 622]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 617 --> 624
+    line [618, 619, 618, 619, 620, 621, 622, 623]
 ```
 
-2026-11-23 618 → 2026-12-22 622（+4）
+2026-11-24 618 → 2026-12-23 623（+5）
 
 
 ---

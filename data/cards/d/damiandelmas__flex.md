@@ -46,12 +46,12 @@ flex 将 coding agent 会话（Claude Code、Codex）、文件夹、仓库等数
 ```mermaid
 xychart-beta
     title "damiandelmas/flex 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

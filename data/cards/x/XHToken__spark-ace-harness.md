@@ -1,6 +1,6 @@
 # XHToken/spark-ace-harness
 
-⭐ 120 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
+⭐ 141 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
 
 **面向 1.7B 本地模型的开源端侧 Agent 运行时框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XHToken/spark-ace-harness 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 0 --> 131
-    line [6, 8, 120]
+    title "XHToken/spark-ace-harness 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 154
+    line [6, 8, 120, 141]
 ```
 
-2026-12-19 6 → 2026-12-22 120（+114）
+2026-12-19 6 → 2026-12-23 141（+135）
 
 
 ---

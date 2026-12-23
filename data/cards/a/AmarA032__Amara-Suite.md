@@ -1,6 +1,6 @@
 # AmarA032/Amara-Suite
 
-⭐ 4 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/AmarA032/Amara-Suite) · [官网](https://amara032.itch.io/amara-suite) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向创作者的离线桌面媒体与 AI 工具集（27 个工具）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

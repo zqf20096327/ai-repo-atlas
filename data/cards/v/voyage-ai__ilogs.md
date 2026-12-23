@@ -1,6 +1,6 @@
 # voyage-ai/ilogs
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
 **面向 AI/Agent 日志的压缩、分类与检索工具包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "voyage-ai/ilogs 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "voyage-ai/ilogs 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 12 --> 72
-    line [17, 47, 55, 59, 62, 67]
+    line [17, 47, 55, 59, 62, 67, 67]
 ```
 
-2026-12-17 17 → 2026-12-22 67（+50）
+2026-12-17 17 → 2026-12-23 67（+50）
 
 
 ---

@@ -1,6 +1,6 @@
 # scikit-learn-contrib/metric-learn
 
-⭐ 1,428 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/scikit-learn-contrib/metric-learn) · [官网](http://contrib.scikit-learn.org/metric-learn/) · 组织维护
+⭐ 1,427 · Python · MIT · 推送 2026-03-19 · [GitHub](https://github.com/scikit-learn-contrib/metric-learn) · [官网](http://contrib.scikit-learn.org/metric-learn/) · 组织维护
 
 **Python 度量学习算法库：多种监督/弱监督度量学习实现**
 
@@ -44,12 +44,12 @@ scikit-learn-contrib 下的 Python 库，提供 LMNN、ITML、NCA、LFDA 等十�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/metric-learn 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 1427 --> 1430
-    line [1429, 1428, 1428]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 1426 --> 1430
+    line [1429, 1428, 1427]
 ```
 
-2026-11-23 1,429 → 2026-12-22 1,428（-1）
+2026-11-24 1,429 → 2026-12-23 1,427（-2）
 
 
 ---

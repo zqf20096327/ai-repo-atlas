@@ -1,6 +1,6 @@
 # REASY/k8s-ariadne-rs
 
-⭐ 22 · Rust · MIT · 推送 2026-07-23 · [GitHub](https://github.com/REASY/k8s-ariadne-rs) · 组织维护
+⭐ 23 · Rust · MIT · 推送 2026-07-23 · [GitHub](https://github.com/REASY/k8s-ariadne-rs) · 组织维护
 
 **把 Kubernetes 集群状态建模为属性图的 MCP 服务器，供编码代理用 Cypher 查询**
 
@@ -45,12 +45,12 @@ Ariadne 是一个 Rust 编写的 MCP 服务器，面向编码代理：将 Kubern
 ```mermaid
 xychart-beta
     title "REASY/k8s-ariadne-rs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 23（+1）
 
 
 ---

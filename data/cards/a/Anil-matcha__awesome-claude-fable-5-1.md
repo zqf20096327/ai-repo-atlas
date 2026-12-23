@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/awesome-claude-fable-5-1 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    title "Anil-matcha/awesome-claude-fable-5-1 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 16 --> 19
-    line [17, 18, 17]
+    line [17, 18, 17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

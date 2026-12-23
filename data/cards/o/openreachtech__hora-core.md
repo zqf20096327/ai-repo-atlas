@@ -1,6 +1,6 @@
 # openreachtech/hora-core
 
-⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
+⭐ 56 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openreachtech/hora-core) · [官网](https://openreach.tech/#hora) · 组织维护
 
 **给 Claude Code 仓库安装 Hora 规范驱动开发技能与 agent 的分发包**
 
@@ -46,12 +46,12 @@ Hora 是一个从规范出发、由 AI agent 逐个功能构建应用的工具�
 ```mermaid
 xychart-beta
     title "openreachtech/hora-core 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-23 56 → 2026-12-22 56（+0）
+2026-11-24 56 → 2026-12-23 56（+0）
 
 
 ---

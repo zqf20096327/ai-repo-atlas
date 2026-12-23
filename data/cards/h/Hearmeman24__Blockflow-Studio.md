@@ -45,12 +45,12 @@ BlockFlow Studio 是一个运行在本地电脑上的可视化流水线编辑应
 ```mermaid
 xychart-beta
     title "Hearmeman24/Blockflow-Studio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-21 43 → 2026-12-22 43（+0）
+2026-12-21 43 → 2026-12-23 43（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brunocampos01/predicting-retail-churn-with-azure-ml-studio 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-22"]
+    title "brunocampos01/predicting-retail-churn-with-azure-ml-studio 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-22", "2026-12-23"]
     y-axis "stars" 15 --> 18
-    line [16, 17]
+    line [16, 17, 17]
 ```
 
-2026-12-13 16 → 2026-12-22 17（+1）
+2026-12-13 16 → 2026-12-23 17（+1）
 
 
 ---

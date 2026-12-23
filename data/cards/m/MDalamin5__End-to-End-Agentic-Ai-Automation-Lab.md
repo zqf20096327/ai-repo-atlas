@@ -1,6 +1,6 @@
 # MDalamin5/End-to-End-Agentic-Ai-Automation-Lab
 
-⭐ 107 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MDalamin5/End-to-End-Agentic-Ai-Automation-Lab) · [官网](https://www.linkedin.com/in/mdalamin5/) · 个人维护
+⭐ 107 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MDalamin5/End-to-End-Agentic-Ai-Automation-Lab) · [官网](https://www.linkedin.com/in/mdalamin5/) · 个人维护
 
 **从 LLM API 调用到多 Agent 生产部署的实战教程仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MDalamin5/End-to-End-Agentic-Ai-Automation-Lab 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 105 --> 108
     line [106, 107, 107]
 ```
 
-2026-11-23 106 → 2026-12-22 107（+1）
+2026-11-24 106 → 2026-12-23 107（+1）
 
 
 ---

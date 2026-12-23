@@ -44,13 +44,13 @@ Windows 平台的本地屏幕历史工具：每 5 秒截屏并做感知哈希去
 
 ```mermaid
 xychart-beta
-    title "anshupriyan/Local-Recall 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "anshupriyan/Local-Recall 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-11-23 21 → 2026-12-22 22（+1）
+2026-11-24 21 → 2026-12-23 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # haoruilee/DeepInfer-Mac
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/haoruilee/DeepInfer-Mac) · 个人维护 · 中文 README
 
 **在单台 Apple Silicon Mac 上以 SSD 专家流式运行 DeepSeek-V4.1-Flash**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "haoruilee/DeepInfer-Mac 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 8 --> 17
-    line [9, 10, 11, 12, 13, 15, 16]
+    title "haoruilee/DeepInfer-Mac 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 8 --> 18
+    line [9, 10, 11, 12, 13, 15, 16, 17]
 ```
 
-2026-11-23 9 → 2026-12-22 16（+7）
+2026-11-24 9 → 2026-12-23 17（+8）
 
 
 ---

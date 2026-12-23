@@ -1,6 +1,6 @@
 # skill-desktop/skill-desktop
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skill-desktop/skill-desktop) · [官网](https://skill-desktop.com) · 组织维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skill-desktop/skill-desktop) · [官网](https://skill-desktop.com) · 组织维护 · 中文 README
 
 **桌面端 AI agent 技能管理平台：集中管理与同步 SKILL.md 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skill-desktop/skill-desktop 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 25（+0）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

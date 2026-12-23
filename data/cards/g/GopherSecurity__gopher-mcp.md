@@ -1,6 +1,6 @@
 # GopherSecurity/gopher-mcp
 
-⭐ 160 · C++ · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/GopherSecurity/gopher-mcp) · [官网](https://gopher.security) · 组织维护
+⭐ 161 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/GopherSecurity/gopher-mcp) · [官网](https://gopher.security) · 组织维护
 
 **面向 C++ 开发者的 MCP SDK：构建 MCP 服务器与客户端**
 
@@ -46,12 +46,12 @@ Model Context Protocol 的 C++ 实现（C++14），用于构建 MCP 服务器与
 ```mermaid
 xychart-beta
     title "GopherSecurity/gopher-mcp 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 155 --> 161
-    line [156, 157, 158, 160, 159, 160, 159, 160, 160]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 155 --> 162
+    line [156, 157, 158, 160, 159, 160, 159, 160, 161]
 ```
 
-2026-11-23 156 → 2026-12-22 160（+4）
+2026-11-24 156 → 2026-12-23 161（+5）
 
 
 ---

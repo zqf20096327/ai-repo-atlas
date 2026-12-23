@@ -1,6 +1,6 @@
 # hookprobe/hookprobe
 
-⭐ 56 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
 
 **面向家庭/高校网络的本地优先安全操作系统与入侵防护**
 
@@ -46,12 +46,12 @@ HookProbe OS 是一个本地优先的安全操作系统（当前 v0.0-26 预发�
 ```mermaid
 xychart-beta
     title "hookprobe/hookprobe 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-23"]
     y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    line [54, 55, 56, 55]
 ```
 
-2026-11-23 54 → 2026-12-22 56（+2）
+2026-11-24 54 → 2026-12-23 55（+1）
 
 
 ---

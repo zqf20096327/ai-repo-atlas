@@ -1,10 +1,10 @@
 # LaurentMazare/tch-rs
 
-⭐ 5,535 · Rust · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/LaurentMazare/tch-rs) · 个人维护
+⭐ 5,535 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LaurentMazare/tch-rs) · 个人维护
 
-**PyTorch C++ API 的 Rust 绑定库，用 Rust 训练和运行模型**
+**为 Rust 开发者提供 PyTorch C++ API 的绑定库**
 
-对 libtorch（PyTorch C++ API）提供接近原 API 的薄封装，支持张量运算、自动微分、nn 模块定义与 SGD/Adam 等优化器训练。附带的示例覆盖 MNIST 训练、ResNet/CIFAR-10、char-rnn、神经风格迁移、强化学习、minGPT 与 Stable Diffusion 实现，并提供 TorchScript 部署教程。依赖系统中的 libtorch v2.15.0，可通过系统安装、Python PyTorch 环境或 download-libtorch 特性下载预编译二进制接入，支持 CUDA 版本选择与静态链接。
+tch-rs 是对 PyTorch C++ API（libtorch）的 Rust 薄封装，目标是在 Rust 中尽可能贴近原始 C++ API，并在其上发展更符合 Rust 习惯的绑定。提供张量操作、自动微分、nn 模块（如 VarStore、SGD/Adam 优化器）等能力，附带的示例覆盖梯度下降训练、MNIST 神经网络、预训练 ResNet 图像分类、safetensors 权重导入、char-rnn、风格迁移、强化学习、GPT 与 Stable Diffusion 实现等。运行依赖 libtorch v2.16.0，可通过系统安装、Python PyTorch 安装或下载预编译二进制提供，并支持 CUDA 与静态链接配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 libtorch C++ API 的薄封装，接口贴近原 C++ API
-- 支持从 PyTorch 导出的 safetensors 权重导入
-- 预训练模型示例：ResNet 图像分类、VGG-16 风格迁移、TorchScript 部署
-- 支持 LIBTORCH_STATIC 静态链接与 CUDA 预编译二进制（cu117）
+- 封装 libtorch C++ API，提供张量、自动微分与 nn 模块
+- 支持通过 safetensors 导入 PyTorch 预训练权重
+- 支持 CUDA（cu117 预编译版本）与静态链接（LIBTORCH_STATIC）
+- 附 char-rnn、GPT、Stable Diffusion、强化学习等多个示例
 
 ## 适用场景
 
-- 在 Rust 项目中执行张量运算与梯度下降训练模型
-- 加载 Python 训练的权重在 Rust 中推理
-- 在 Rust 中复现 minGPT、Stable Diffusion 等模型实现
+- 在 Rust 项目中进行张量计算与神经网络训练
+- 用 Rust 加载并运行 Python 训练好的模型（含 TorchScript 部署）
+- 为 Rust 生态开发更上层的深度学习封装库
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L2: Rust bindings for the C++ api of PyTorch. The goal of the `tch` crate is to
 > L97: This crate provides a tensor type which wraps PyTorch tensors. Here is a minimal
-> L134: The `nn` api can be used to create neural network architectures, e.g. the following code defines
+> L109: PyTorch provides automatic differentiation for most tensor operations
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "LaurentMazare/tch-rs 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 5519 --> 5536
     line [5520, 5521, 5522, 5521, 5522, 5523, 5525, 5526, 5527, 5530, 5531, 5532, 5535, 5535]
 ```
 
-2026-11-23 5,520 → 2026-12-22 5,535（+15）
+2026-11-24 5,520 → 2026-12-23 5,535（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 mid · 依据 README sha `a431f1a27861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `f687380fd68f` · [字段定义](../../DATASET.md)*

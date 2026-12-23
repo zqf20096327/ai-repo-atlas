@@ -1,6 +1,6 @@
 # ccobcode/ocellus
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ccobcode/ocellus) · 个人维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ccobcode/ocellus) · 个人维护 · 中文 README
 
 **自托管 AI 安全审计平台：多智能体团队执行渗透与代码审计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ccobcode/ocellus 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-17", "2026-12-23"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-17 6 → 2026-12-22 6（+0）
+2026-12-17 6 → 2026-12-23 6（+0）
 
 
 ---

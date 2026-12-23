@@ -1,6 +1,6 @@
 # Vkuparin/gamepause-for-local-ai
 
-⭐ 28 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Vkuparin/gamepause-for-local-ai) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Vkuparin/gamepause-for-local-ai) · 个人维护
 
 **Windows 托盘工具：游戏时卸载本地 AI 模型释放显存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Vkuparin/gamepause-for-local-ai 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-23 26 → 2026-12-22 28（+2）
+2026-11-24 26 → 2026-12-23 29（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # app-vitals/shipwright
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/app-vitals/shipwright) · [官网](https://shipwrightharness.com) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/app-vitals/shipwright) · [官网](https://shipwrightharness.com) · 组织维护
 
 **基于 Claude Code 的自主编码工厂：规划→构建→评审流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "app-vitals/shipwright 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-23"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-23 16 → 2026-12-22 19（+3）
+2026-11-24 16 → 2026-12-23 19（+3）
 
 
 ---

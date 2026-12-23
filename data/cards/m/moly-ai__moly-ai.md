@@ -1,6 +1,6 @@
 # moly-ai/moly-ai
 
-⭐ 429 · Rust · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/moly-ai/moly-ai) · [官网](https://moly-ai.github.io/moly-ai/) · 组织维护
+⭐ 430 · Rust · Apache-2.0 · 推送 2026-03-27 · [GitHub](https://github.com/moly-ai/moly-ai) · [官网](https://moly-ai.github.io/moly-ai/) · 组织维护
 
 **纯 Rust 编写的本地+云端 LLM 多平台 GUI 客户端**
 
@@ -46,13 +46,13 @@ Moly 是用 Rust 编写、基于 Makepad UI 与 Robius 框架的 AI LLM 客户�
 
 ```mermaid
 xychart-beta
-    title "moly-ai/moly-ai 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 425 --> 430
-    line [426, 427, 426, 427, 428, 429]
+    title "moly-ai/moly-ai 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 425 --> 431
+    line [426, 427, 426, 427, 428, 429, 430]
 ```
 
-2026-11-23 426 → 2026-12-22 429（+3）
+2026-11-24 426 → 2026-12-23 430（+4）
 
 
 ---

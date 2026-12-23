@@ -1,6 +1,6 @@
 # undsky/doudou-remotion-whiteboard-skill
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/undsky/doudou-remotion-whiteboard-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/undsky/doudou-remotion-whiteboard-skill) · [官网](https://www.undsky.com) · 个人维护 · 中文 README
 
 **供 AI Agent 调用的 Remotion 手绘白板动画技能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "undsky/doudou-remotion-whiteboard-skill 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-23 11 → 2026-12-22 13（+2）
+2026-11-24 11 → 2026-12-23 14（+3）
 
 
 ---

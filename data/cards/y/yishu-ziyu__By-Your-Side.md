@@ -1,6 +1,6 @@
 # yishu-ziyu/By-Your-Side
 
-⭐ 14 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/yishu-ziyu/By-Your-Side) · 个人维护 · 中文 README
 
 **Chrome 侧边栏 AI agent：读网页并代你在登录浏览器中执行多步操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yishu-ziyu/By-Your-Side 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 10 --> 15
     line [11, 12, 14, 14]
 ```
 
-2026-12-09 11 → 2026-12-22 14（+3）
+2026-12-09 11 → 2026-12-23 14（+3）
 
 
 ---

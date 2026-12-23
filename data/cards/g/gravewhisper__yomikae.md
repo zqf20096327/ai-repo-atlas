@@ -1,6 +1,6 @@
 # gravewhisper/yomikae
 
-⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/gravewhisper/yomikae) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gravewhisper/yomikae) · 个人维护
 
 **浏览器内日文漫画原位翻译工具：OCR+LLM+图像修复**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gravewhisper/yomikae 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

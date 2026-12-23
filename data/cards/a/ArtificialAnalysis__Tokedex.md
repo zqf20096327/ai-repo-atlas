@@ -1,6 +1,6 @@
 # ArtificialAnalysis/Tokedex
 
-⭐ 313 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ArtificialAnalysis/Tokedex) · [官网](https://tokedex.artificialanalysis.ai/) · 组织维护
+⭐ 322 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ArtificialAnalysis/Tokedex) · [官网](https://tokedex.artificialanalysis.ai/) · 组织维护
 
 **自托管 LLM 网关与路由器：让任意 agent 使用任意模型**
 
@@ -45,13 +45,13 @@ Artificial Analysis 开源的模型路由与 token 管理网关：以 OpenAI Cha
 
 ```mermaid
 xychart-beta
-    title "ArtificialAnalysis/Tokedex 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 285 --> 315
-    line [287, 292, 301, 313]
+    title "ArtificialAnalysis/Tokedex 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 284 --> 325
+    line [287, 292, 301, 313, 322]
 ```
 
-2026-12-19 287 → 2026-12-22 313（+26）
+2026-12-19 287 → 2026-12-23 322（+35）
 
 
 ---

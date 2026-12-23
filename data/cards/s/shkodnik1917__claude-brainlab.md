@@ -47,12 +47,12 @@ BRAIn Lab 发布的 agent 技能集合，配合 Claude Code 与 Codex 使用：�
 ```mermaid
 xychart-beta
     title "shkodnik1917/claude-brainlab 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-23 37 → 2026-12-22 38（+1）
+2026-11-24 37 → 2026-12-23 38（+1）
 
 
 ---

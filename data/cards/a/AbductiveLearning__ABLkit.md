@@ -1,6 +1,6 @@
 # AbductiveLearning/ABLkit
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/AbductiveLearning/ABLkit) · [官网](https://ablkit.readthedocs.io/) · 组织维护
+⭐ 104 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/AbductiveLearning/ABLkit) · [官网](https://ablkit.readthedocs.io/) · 组织维护
 
 **给研究者的机器学习+逻辑推理（ABL）Python 工具包**
 
@@ -45,12 +45,12 @@ ABLkit 是实现 Abductive Learning（归纳学习）范式的 Python 工具包�
 ```mermaid
 xychart-beta
     title "AbductiveLearning/ABLkit 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 101 --> 104
-    line [102, 103, 103]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104]
 ```
 
-2026-11-23 102 → 2026-12-22 103（+1）
+2026-11-24 102 → 2026-12-23 104（+2）
 
 
 ---

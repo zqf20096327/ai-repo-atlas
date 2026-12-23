@@ -1,6 +1,6 @@
 # jaseyou/tela-rocm
 
-⭐ 16 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
+⭐ 17 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
 
 **AMD RDNA 3/4 GPU 上的图像视频生成推理引擎社区移植版**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jaseyou/tela-rocm 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 4 --> 17
-    line [5, 7, 11, 14, 16]
+    title "jaseyou/tela-rocm 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 4 --> 18
+    line [5, 7, 11, 14, 16, 17]
 ```
 
-2026-12-18 5 → 2026-12-22 16（+11）
+2026-12-18 5 → 2026-12-23 17（+12）
 
 
 ---

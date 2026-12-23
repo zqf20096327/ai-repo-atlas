@@ -1,6 +1,6 @@
 # penteos/penteos
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/penteos/penteos) · [官网](https://penteos.com) · 组织维护
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/penteos/penteos) · [官网](https://penteos.com) · 组织维护
 
 **给渗透测试者的 AI 测试工作台：侦察到报告一站完成**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "penteos/penteos 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-23"]
     y-axis "stars" 6 --> 17
     line [7, 14, 16, 16]
 ```
 
-2026-11-23 7 → 2026-12-22 16（+9）
+2026-11-24 7 → 2026-12-23 16（+9）
 
 
 ---

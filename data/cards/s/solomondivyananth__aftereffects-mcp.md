@@ -1,6 +1,6 @@
 # solomondivyananth/aftereffects-mcp
 
-⭐ 105 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/solomondivyananth/aftereffects-mcp) · [官网](https://solomondivyananth.github.io/aftereffects-mcp/) · 个人维护
+⭐ 106 · JavaScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/solomondivyananth/aftereffects-mcp) · [官网](https://solomondivyananth.github.io/aftereffects-mcp/) · 个人维护
 
 **让 AI agent 实时读写 Adobe After Effects 工程的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "solomondivyananth/aftereffects-mcp 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 91 --> 106
-    line [92, 94, 95, 97, 98, 99, 100, 102, 103, 104, 105, 105]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 91 --> 107
+    line [92, 94, 95, 97, 98, 99, 100, 102, 103, 104, 105, 106]
 ```
 
-2026-11-23 92 → 2026-12-22 105（+13）
+2026-11-24 92 → 2026-12-23 106（+14）
 
 
 ---

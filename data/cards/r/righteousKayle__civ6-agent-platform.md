@@ -1,6 +1,6 @@
 # righteousKayle/civ6-agent-platform
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/righteousKayle/civ6-agent-platform) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/righteousKayle/civ6-agent-platform) · 个人维护 · 中文 README
 
 **连接本地模型与文明6单机对局的 AI agent 平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "righteousKayle/civ6-agent-platform 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-19 3 → 2026-12-22 4（+1）
+2026-12-19 3 → 2026-12-23 4（+1）
 
 
 ---

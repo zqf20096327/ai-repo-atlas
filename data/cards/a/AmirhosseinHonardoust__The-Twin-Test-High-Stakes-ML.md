@@ -1,6 +1,6 @@
 # AmirhosseinHonardoust/The-Twin-Test-High-Stakes-ML
 
-⭐ 18 · MIT · 推送 2025-12-26 · [GitHub](https://github.com/AmirhosseinHonardoust/The-Twin-Test-High-Stakes-ML) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **提出 Twin Test 的长文：高风险 ML 需展示相似案例证据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

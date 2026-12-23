@@ -1,6 +1,6 @@
 # KyleNesium/AIBattery
 
-⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
+⭐ 26 · Swift · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/KyleNesium/AIBattery) · [官网](https://aibattery.dev) · 个人维护
 
 **macOS 菜单栏显示 Claude Code 与 Codex 用量、限额与上下文健康**
 
@@ -45,12 +45,12 @@ macOS 菜单栏工具，聚合 Claude Code 与 OpenAI Codex 账号的速率限�
 ```mermaid
 xychart-beta
     title "KyleNesium/AIBattery 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 26（+1）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

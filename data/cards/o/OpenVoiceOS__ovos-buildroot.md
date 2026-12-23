@@ -1,6 +1,6 @@
 # OpenVoiceOS/ovos-buildroot
 
-⭐ 283 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/OpenVoiceOS/ovos-buildroot) · 组织维护
+⭐ 284 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/OpenVoiceOS/ovos-buildroot) · 组织维护
 
 **基于 Buildroot 的精简 Linux OS，将 OVOS 语音助手带到嵌入式设备**
 
@@ -44,12 +44,12 @@ OpenVoiceOS 项目维护的 64 位精简 Linux 发行版构建工程：以 Linux
 ```mermaid
 xychart-beta
     title "OpenVoiceOS/ovos-buildroot 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 282 --> 284
-    line [283, 283]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 282 --> 285
+    line [283, 284]
 ```
 
-2026-11-23 283 → 2026-12-22 283（+0）
+2026-11-24 283 → 2026-12-23 284（+1）
 
 
 ---

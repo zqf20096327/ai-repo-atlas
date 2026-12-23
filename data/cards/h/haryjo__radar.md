@@ -1,6 +1,6 @@
 # haryjo/radar
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/haryjo/radar) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haryjo/radar) · 个人维护
 
 **AI 求职监控 agent：用 Markdown 描述需求，定时搜索并评分职位**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "haryjo/radar 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-22 3（+0）
+2026-12-18 3 → 2026-12-23 3（+0）
 
 
 ---

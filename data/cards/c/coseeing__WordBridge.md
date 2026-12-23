@@ -1,6 +1,6 @@
 # coseeing/WordBridge
 
-⭐ 12 · Python · GPL-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/coseeing/WordBridge) · 组织维护 · 中文 README
+⭐ 12 · Python · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/coseeing/WordBridge) · 组织维护 · 中文 README
 
 **NVDA 插件：识别并纠正中文同音字错别字**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "coseeing/WordBridge 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

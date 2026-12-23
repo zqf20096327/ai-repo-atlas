@@ -1,6 +1,6 @@
 # jiji262/awesome-deepseek-harness
 
-⭐ 17 · 推送 2026-08-19 · [GitHub](https://github.com/jiji262/awesome-deepseek-harness) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-08-19 · [GitHub](https://github.com/jiji262/awesome-deepseek-harness) · 个人维护 · 中文 README
 
 **DeepSeek Harness 生态精选清单：插件、客户端、教程聚合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "jiji262/awesome-deepseek-harness 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

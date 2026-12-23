@@ -1,6 +1,6 @@
 # Seeed-Studio/AcousticsLab
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Seeed-Studio/AcousticsLab) · [官网](https://seeed-studio.github.io/AcousticsLab/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Seeed-Studio/AcousticsLab) · [官网](https://seeed-studio.github.io/AcousticsLab/) · 组织维护
 
 **嵌入式 Linux 上的本地声学 AI 工具包：声音事件检测的开发与部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Seeed-Studio/AcousticsLab 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 24（+0）
 
 
 ---

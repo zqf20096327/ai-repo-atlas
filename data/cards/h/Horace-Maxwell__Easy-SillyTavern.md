@@ -1,6 +1,6 @@
 # Horace-Maxwell/Easy-SillyTavern
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Horace-Maxwell/Easy-SillyTavern) · 个人维护 · 中文 README
 
 **给非技术用户的 SillyTavern 一键安装与维护工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Horace-Maxwell/Easy-SillyTavern 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-23"]
     y-axis "stars" 8 --> 16
     line [9, 10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-23 9 → 2026-12-22 15（+6）
+2026-11-24 9 → 2026-12-23 15（+6）
 
 
 ---

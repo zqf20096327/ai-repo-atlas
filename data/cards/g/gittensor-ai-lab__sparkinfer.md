@@ -1,6 +1,6 @@
 # gittensor-ai-lab/sparkinfer
 
-⭐ 96 · C++ · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gittensor-ai-lab/sparkinfer) · [官网](https://sparkinfer.com/) · 组织维护
+⭐ 95 · C++ · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gittensor-ai-lab/sparkinfer) · [官网](https://sparkinfer.com/) · 组织维护
 
 **面向消费级/边缘 Blackwell GPU 的 C++/CUDA MoE/LLM 推理运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gittensor-ai-lab/sparkinfer 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-23"]
     y-axis "stars" 92 --> 97
-    line [93, 94, 93, 94, 95, 96, 96]
+    line [93, 94, 93, 94, 95, 96, 95]
 ```
 
-2026-11-23 93 → 2026-12-22 96（+3）
+2026-11-24 93 → 2026-12-23 95（+2）
 
 
 ---

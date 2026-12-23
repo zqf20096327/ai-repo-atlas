@@ -1,6 +1,6 @@
 # Kaleidophon/deep-significance
 
-⭐ 345 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Kaleidophon/deep-significance) · [官网](https://deep-significance.rtfd.io/en/latest/) · 个人维护
+⭐ 346 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Kaleidophon/deep-significance) · [官网](https://deep-significance.rtfd.io/en/latest/) · 个人维护
 
 **面向深度学习研究者的模型分数统计显著性检验库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kaleidophon/deep-significance 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 343 --> 346
-    line [344, 345, 345]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 343 --> 347
+    line [344, 345, 346]
 ```
 
-2026-11-23 344 → 2026-12-22 345（+1）
+2026-11-24 344 → 2026-12-23 346（+2）
 
 
 ---

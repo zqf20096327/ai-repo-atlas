@@ -1,6 +1,6 @@
 # TorchIO-project/torchio
 
-⭐ 2,461 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/TorchIO-project/torchio) · [官网](https://docs.torchio.org/) · 组织维护
+⭐ 2,462 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/TorchIO-project/torchio) · [官网](https://docs.torchio.org/) · 组织维护
 
 **面向 PyTorch 的 3D 医学图像读取/预处理/增强 Python 库**
 
@@ -44,12 +44,12 @@ TorchIO 是基于 PyTorch 的 Python 库，为深度学习应用提供 3D 医学
 ```mermaid
 xychart-beta
     title "TorchIO-project/torchio 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 2457 --> 2462
-    line [2458, 2459, 2460, 2461, 2461]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 2457 --> 2463
+    line [2458, 2459, 2460, 2461, 2462]
 ```
 
-2026-11-23 2,458 → 2026-12-22 2,461（+3）
+2026-11-24 2,458 → 2026-12-23 2,462（+4）
 
 
 ---

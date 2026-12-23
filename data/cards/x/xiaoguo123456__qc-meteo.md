@@ -1,6 +1,6 @@
 # xiaoguo123456/qc-meteo
 
-⭐ 218 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xiaoguo123456/qc-meteo) · [官网](https://meteo.weishenai.cn/weather-api/) · 个人维护 · 中文 README
+⭐ 235 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoguo123456/qc-meteo) · [官网](https://meteo.weishenai.cn/weather-api/) · 个人维护 · 中文 README
 
 **面向开发者与 AI Agent 的免费中国天气/数值预报 API 平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaoguo123456/qc-meteo 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 155 --> 223
-    line [160, 174, 190, 218]
+    title "xiaoguo123456/qc-meteo 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 153 --> 242
+    line [160, 174, 190, 218, 235]
 ```
 
-2026-12-19 160 → 2026-12-22 218（+58）
+2026-12-19 160 → 2026-12-23 235（+75）
 
 
 ---

@@ -1,6 +1,6 @@
 # tum-pbs/tadpole
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/tum-pbs/tadpole) · [官网](https://tum-pbs.github.io/tadpole/) · 组织维护
 
 **面向科研的 3D PDE 基础模型（自编码器预训练+在线数据生成）**
 
@@ -45,12 +45,12 @@ Tadpole 是一个针对三维偏微分方程的基础模型：以自编码器方
 ```mermaid
 xychart-beta
     title "tum-pbs/tadpole 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 31 --> 38
-    line [32, 34, 35, 36, 37, 37]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 31 --> 39
+    line [32, 34, 35, 36, 37, 38]
 ```
 
-2026-11-23 32 → 2026-12-22 37（+5）
+2026-11-24 32 → 2026-12-23 38（+6）
 
 
 ---

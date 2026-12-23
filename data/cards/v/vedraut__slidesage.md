@@ -1,6 +1,6 @@
 # vedraut/slidesage
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/vedraut/slidesage) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/vedraut/slidesage) · 个人维护
 
 **agent 技能：用 LLM 生成叙事化静态 .pptx 演示文稿**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vedraut/slidesage 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

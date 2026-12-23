@@ -45,12 +45,12 @@ MathWorks 官方示例仓库，演示通过 Python 协同执行（co-execution�
 ```mermaid
 xychart-beta
     title "matlab-deep-learning/Image-Classification-in-MATLAB-Using-TensorFlow 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-23 55 → 2026-12-22 55（+0）
+2026-11-24 55 → 2026-12-23 55（+0）
 
 
 ---

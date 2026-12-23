@@ -1,6 +1,6 @@
 # andy6804tw/crazyai-ml
 
-⭐ 215 · CSS · 推送 2026-01-19 · [GitHub](https://github.com/andy6804tw/crazyai-ml) · [官网](https://andy6804tw.github.io/crazyai-ml/) · 个人维护 · 中文 README
+⭐ 216 · CSS · 推送 2026-01-19 · [GitHub](https://github.com/andy6804tw/crazyai-ml) · [官网](https://andy6804tw.github.io/crazyai-ml/) · 个人维护 · 中文 README
 
 **面向初学者的中文经典机器学习系列教程与免费电子书**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "andy6804tw/crazyai-ml 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 213 --> 216
-    line [214, 215, 215]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 213 --> 217
+    line [214, 215, 216]
 ```
 
-2026-11-23 214 → 2026-12-22 215（+1）
+2026-11-24 214 → 2026-12-23 216（+2）
 
 
 ---

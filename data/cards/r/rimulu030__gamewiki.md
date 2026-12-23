@@ -1,6 +1,6 @@
 # rimulu030/gamewiki
 
-⭐ 309 · Python · GPL-3.0 · 推送 2026-03-03 · [GitHub](https://github.com/rimulu030/gamewiki) · [官网](https://www.gamewiki.app) · 个人维护 · 中文 README
+⭐ 310 · Python · GPL-3.0 · 推送 2026-03-03 · [GitHub](https://github.com/rimulu030/gamewiki) · [官网](https://www.gamewiki.app) · 个人维护 · 中文 README
 
 **游戏内 Wiki 覆盖层工具：热键呼出 Wiki 与 Gemini 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rimulu030/gamewiki 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-20", "2026-12-23"]
     y-axis "stars" 308 --> 313
-    line [311, 312, 311, 310, 309, 309]
+    line [311, 312, 311, 310, 309, 310]
 ```
 
-2026-11-23 311 → 2026-12-22 309（-2）
+2026-11-24 311 → 2026-12-23 310（-1）
 
 
 ---

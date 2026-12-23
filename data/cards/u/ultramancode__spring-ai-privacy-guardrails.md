@@ -1,6 +1,6 @@
 # ultramancode/spring-ai-privacy-guardrails
 
-⭐ 26 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ultramancode/spring-ai-privacy-guardrails) · [官网](https://ultramancode.github.io/spring-ai-privacy-guardrails/) · 个人维护
+⭐ 26 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ultramancode/spring-ai-privacy-guardrails) · [官网](https://ultramancode.github.io/spring-ai-privacy-guardrails/) · 个人维护
 
 **为 Spring AI 应用提供 PII 脱敏、工具鉴权与内容检查的防护库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ultramancode/spring-ai-privacy-guardrails 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-23"]
     y-axis "stars" 23 --> 27
     line [24, 25, 26, 26]
 ```
 
-2026-11-23 24 → 2026-12-22 26（+2）
+2026-11-24 24 → 2026-12-23 26（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # YunyueLi/greenroom
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
 
 **面试准备 agent 技能包：7 个技能+163 条岗位知识+Markdown 工作台格式**
 
@@ -46,12 +46,12 @@ greenroom core 是面向求职者面试准备的开放层，运行于用户自�
 ```mermaid
 xychart-beta
     title "YunyueLi/greenroom 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

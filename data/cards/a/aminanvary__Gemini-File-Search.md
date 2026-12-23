@@ -1,6 +1,6 @@
 # aminanvary/Gemini-File-Search
 
-⭐ 31 · TypeScript · MIT · 推送 2025-12-26 · [GitHub](https://github.com/aminanvary/Gemini-File-Search) · [官网](https://ai.google.dev/gemini-api/docs/file-search) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给普通用户的 Gemini File Search 可视化界面：管理文件库并对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

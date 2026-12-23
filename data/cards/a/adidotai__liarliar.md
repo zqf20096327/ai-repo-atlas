@@ -1,6 +1,6 @@
 # adidotai/liarliar
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/adidotai/liarliar) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/adidotai/liarliar) · 个人维护
 
 **让编码 Agent 用运行回执证明「已完成」的 Claude Code 钩子**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adidotai/liarliar 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

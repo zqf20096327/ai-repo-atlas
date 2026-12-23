@@ -1,6 +1,6 @@
 # praneybehl/llm-wiki-plugin
 
-⭐ 136 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/praneybehl/llm-wiki-plugin) · [官网](https://praneybehl.github.io/llm-wiki-plugin/) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/praneybehl/llm-wiki-plugin) · [官网](https://praneybehl.github.io/llm-wiki-plugin/) · 个人维护
 
 **给 AI Agent 搭建可搜索、可引用、自维护的 Markdown 知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "praneybehl/llm-wiki-plugin 星数(近 9 点)"
-    x-axis ["2026-11-15", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 123 --> 137
-    line [124, 125, 126, 127, 130, 134, 135, 136, 136]
+    x-axis ["2026-11-16", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 123 --> 138
+    line [124, 125, 126, 127, 130, 134, 135, 136, 137]
 ```
 
-2026-11-15 124 → 2026-12-22 136（+12）
+2026-11-16 124 → 2026-12-23 137（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # DaizeDong/moe-routing-predictability
 
-⭐ 4 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DaizeDong/moe-routing-predictability) · [官网](https://daizedong.github.io/posts/2026/12/moe-routing-predictability/) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DaizeDong/moe-routing-predictability) · [官网](https://daizedong.github.io/posts/2026/12/moe-routing-predictability/) · 组织维护
 
 **测量 18 个 MoE 模型专家路由可预测性的研究代码与预测器集合**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaizeDong/moe-routing-predictability 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-18 3 → 2026-12-22 4（+1）
+2026-12-18 3 → 2026-12-23 5（+2）
 
 
 ---

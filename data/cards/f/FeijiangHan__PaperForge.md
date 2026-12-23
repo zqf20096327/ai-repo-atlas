@@ -1,6 +1,6 @@
 # FeijiangHan/PaperForge
 
-⭐ 934 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
+⭐ 940 · 推送 2026-12-20 · [GitHub](https://github.com/FeijiangHan/PaperForge) · 个人维护 · 中文 README
 
 **面向 LLM 用户的论文深度阅读 Prompt 与 Agent 技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FeijiangHan/PaperForge 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 931 --> 935
-    line [932, 934]
+    title "FeijiangHan/PaperForge 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 931 --> 941
+    line [932, 934, 940]
 ```
 
-2026-12-21 932 → 2026-12-22 934（+2）
+2026-12-21 932 → 2026-12-23 940（+8）
 
 
 ---

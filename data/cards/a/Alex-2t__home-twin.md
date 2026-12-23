@@ -1,6 +1,6 @@
 # Alex-2t/home-twin
 
-⭐ 44 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
+⭐ 47 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
 **Home Assistant 的实时 3D 户型图集成，无需建模与 YAML**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Alex-2t/home-twin 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 26 --> 45
-    line [27, 33, 40, 41, 43, 44]
+    title "Alex-2t/home-twin 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 25 --> 49
+    line [27, 33, 40, 41, 43, 44, 47]
 ```
 
-2026-12-17 27 → 2026-12-22 44（+17）
+2026-12-17 27 → 2026-12-23 47（+20）
 
 
 ---

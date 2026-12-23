@@ -1,6 +1,6 @@
 # shan-eda/eda-flow-agent
 
-⭐ 9 · Python · 推送 2026-12-13 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
+⭐ 10 · Python · 推送 2026-12-13 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
 
 **让 AI 客户端直连嘉立创EDA CLI 完成画板全流程的 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shan-eda/eda-flow-agent 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 10
-    line [3, 5, 7, 9, 9]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 11
+    line [3, 5, 7, 9, 10]
 ```
 
-2026-12-13 3 → 2026-12-22 9（+6）
+2026-12-13 3 → 2026-12-23 10（+7）
 
 
 ---

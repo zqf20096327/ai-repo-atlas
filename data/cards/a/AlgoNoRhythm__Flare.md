@@ -1,6 +1,6 @@
 # AlgoNoRhythm/Flare
 
-⭐ 312 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/AlgoNoRhythm/Flare) · 个人维护
+⭐ 313 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/AlgoNoRhythm/Flare) · 个人维护
 
 **给开发者的图结构 agentic 编程 IDE，多 agent 协作看板与沟通频道**
 
@@ -46,12 +46,12 @@ Flare 是以代码依赖图为主界面的桌面/浏览器 IDE：每个文件为
 ```mermaid
 xychart-beta
     title "AlgoNoRhythm/Flare 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 311 --> 313
-    line [312, 312]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 311 --> 314
+    line [312, 313]
 ```
 
-2026-11-23 312 → 2026-12-22 312（+0）
+2026-11-24 312 → 2026-12-23 313（+1）
 
 
 ---

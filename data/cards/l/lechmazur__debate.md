@@ -1,6 +1,6 @@
 # lechmazur/debate
 
-⭐ 40 · 推送 2026-12-13 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
+⭐ 40 · 推送 2026-12-22 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
 
 **LLM 对抗式多轮辩论基准与 Bradley-Terry 排行榜**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lechmazur/debate 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 38 --> 41
     line [39, 40, 40]
 ```
 
-2026-11-23 39 → 2026-12-22 40（+1）
+2026-11-24 39 → 2026-12-23 40（+1）
 
 
 ---

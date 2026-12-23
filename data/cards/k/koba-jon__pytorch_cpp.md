@@ -1,6 +1,6 @@
 # koba-jon/pytorch_cpp
 
-⭐ 315 · C++ · MIT · 推送 2026-01-22 · [GitHub](https://github.com/koba-jon/pytorch_cpp) · 个人维护
+⭐ 316 · C++ · MIT · 推送 2026-01-22 · [GitHub](https://github.com/koba-jon/pytorch_cpp) · 个人维护
 
 **用 C++/LibTorch 实现深度学习模型的开源示例代码集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "koba-jon/pytorch_cpp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 313 --> 316
-    line [314, 315, 315]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 313 --> 317
+    line [314, 315, 316]
 ```
 
-2026-11-23 314 → 2026-12-22 315（+1）
+2026-11-24 314 → 2026-12-23 316（+2）
 
 
 ---

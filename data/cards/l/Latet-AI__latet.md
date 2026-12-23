@@ -1,6 +1,6 @@
 # Latet-AI/latet
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Latet-AI/latet) · [官网](https://latet.ai) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Latet-AI/latet) · [官网](https://latet.ai) · 组织维护
 
 **本地隐私防火墙：AI agent 请求出站前掩码敏感数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Latet-AI/latet 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-12", "2026-12-23"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-23 15 → 2026-12-22 17（+2）
+2026-11-24 15 → 2026-12-23 17（+2）
 
 
 ---

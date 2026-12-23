@@ -1,6 +1,6 @@
 # zackruce/fxckmcp
 
-⭐ 85 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
+⭐ 89 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zackruce/fxckmcp) · 个人维护
 
 **让浏览器端 AI 经 MCP 安全访问本机文件与终端的本地服务器**
 
@@ -46,13 +46,13 @@ FxckMcp 是一个零 npm 依赖的 Node.js MCP 服务器，提供 36 个本机�
 
 ```mermaid
 xychart-beta
-    title "zackruce/fxckmcp 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 36 --> 89
-    line [40, 62, 68, 74, 78, 85]
+    title "zackruce/fxckmcp 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 36 --> 93
+    line [40, 62, 68, 74, 78, 85, 89]
 ```
 
-2026-12-17 40 → 2026-12-22 85（+45）
+2026-12-17 40 → 2026-12-23 89（+49）
 
 
 ---

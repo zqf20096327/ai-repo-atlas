@@ -1,6 +1,6 @@
 # Nsttt/lmsafe
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Nsttt/lmsafe) · [官网](https://lmsafe.nstlopez.com) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nsttt/lmsafe) · [官网](https://lmsafe.nstlopez.com) · 个人维护
 
 **自托管 Hugging Face 模型与数据集归档仓库：浏览、下载、校验并保持更新**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nsttt/lmsafe 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-21 6 → 2026-12-22 6（+0）
+2026-12-21 6 → 2026-12-23 7（+1）
 
 
 ---

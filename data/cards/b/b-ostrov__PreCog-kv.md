@@ -1,6 +1,6 @@
 # b-ostrov/PreCog-kv
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/b-ostrov/PreCog-kv) · [官网](https://github.com/b-ostrov/PreCog-kv/blob/main/CHANGELOG.md) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/b-ostrov/PreCog-kv) · [官网](https://github.com/b-ostrov/PreCog-kv/blob/main/CHANGELOG.md) · 个人维护
 
 **给小型 sender 模型注入 KV-cache 引导大模型行为与预填充**
 
@@ -46,12 +46,12 @@ PreCogKV 提供 KV-cache 潜空间引导与映射预填充：sender 模型向 re
 ```mermaid
 xychart-beta
     title "b-ostrov/PreCog-kv 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pedrofariasx/qwenproxy
 
-⭐ 186 · TypeScript · ISC · 推送 2026-11-13 · [GitHub](https://github.com/pedrofariasx/qwenproxy) · [官网](https://buymeacoffee.com/pedrofariasx) · 个人维护
+⭐ 187 · TypeScript · ISC · 推送 2026-11-13 · [GitHub](https://github.com/pedrofariasx/qwenproxy) · [官网](https://buymeacoffee.com/pedrofariasx) · 个人维护
 
 **将 Qwen 网页版封装为 OpenAI 兼容 API 的本地代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pedrofariasx/qwenproxy 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-23"]
     y-axis "stars" 185 --> 188
-    line [187, 186, 187, 186, 186]
+    line [187, 186, 187, 186, 187]
 ```
 
-2026-11-23 187 → 2026-12-22 186（-1）
+2026-11-24 187 → 2026-12-23 187（+0）
 
 
 ---

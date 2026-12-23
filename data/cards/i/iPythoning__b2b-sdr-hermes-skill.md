@@ -1,6 +1,6 @@
 # iPythoning/b2b-sdr-hermes-skill
 
-⭐ 48 · MIT · 推送 2026-08-20 · [GitHub](https://github.com/iPythoning/b2b-sdr-hermes-skill) · [官网](https://pulseagent.io) · 个人维护
+⭐ 48 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/iPythoning/b2b-sdr-hermes-skill) · [官网](https://pulseagent.io) · 个人维护
 
 **Hermes Agent 的 B2B 外贸 AI 销售 SDR 技能：找客户、跟单、发触达**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iPythoning/b2b-sdr-hermes-skill 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-23"]
     y-axis "stars" 45 --> 49
     line [46, 47, 48, 48]
 ```
 
-2026-11-23 46 → 2026-12-22 48（+2）
+2026-11-24 46 → 2026-12-23 48（+2）
 
 
 ---

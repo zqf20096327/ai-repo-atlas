@@ -1,6 +1,6 @@
 # ml4t/models
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ml4t/models) · [官网](https://www.ml4trading.io/docs/models/) · 个人维护
 
 **面向量化交易的金融资产定价与组合学习模型库**
 
@@ -45,12 +45,12 @@ ML4T 六库生态中的建模环节库，封装实证资产定价与组合学习
 ```mermaid
 xychart-beta
     title "ml4t/models 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-23"]
     y-axis "stars" 21 --> 28
     line [22, 24, 26, 27, 27]
 ```
 
-2026-11-23 22 → 2026-12-22 27（+5）
+2026-11-24 22 → 2026-12-23 27（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # jiru-labs/proofkey
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jiru-labs/proofkey) · [官网](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jiru-labs/proofkey) · [官网](https://chromewebstore.google.com/detail/loibjoemoahkajjnfioajcibcamhdafc) · 组织维护
 
 **Chrome 写作助手扩展：语法纠错走你自选的 LLM 与 API key**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jiru-labs/proofkey 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-22 10（+0）
+2026-12-09 10 → 2026-12-23 10（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Perforce/BlazeMeter 官方发布的 MCP 服务器，把 AI 工具（VS Code、Cl
 ```mermaid
 xychart-beta
     title "Blazemeter/bzm-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-23 27 → 2026-12-22 27（+0）
+2026-11-24 27 → 2026-12-23 27（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # that-sky-project/that-sky-companionAI
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 个人维护 · 中文 README
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 个人维护 · 中文 README
 
 **光遇桌面陪伴客户端：小光对话、协议通信与地图导航**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "that-sky-project/that-sky-companionAI 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-18", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-18 19 → 2026-12-22 19（+0）
+2026-12-18 19 → 2026-12-23 20（+1）
 
 
 ---

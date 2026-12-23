@@ -46,12 +46,12 @@ VidGround 是论文《Watch Before You Answer: Learning from Visually Grounded P
 ```mermaid
 xychart-beta
     title "reacher-z/vidground 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-20", "2026-12-23"]
     y-axis "stars" 50 --> 59
     line [58, 54, 51, 51]
 ```
 
-2026-11-23 58 → 2026-12-22 51（-7）
+2026-11-24 58 → 2026-12-23 51（-7）
 
 
 ---

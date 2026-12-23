@@ -1,6 +1,6 @@
 # nuxt/nuxt-evals
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
 
 **测试 AI 模型 Nuxt 编码能力的评测仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nuxt/nuxt-evals 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-23"]
     y-axis "stars" 51 --> 56
     line [52, 54, 55, 55]
 ```
 
-2026-11-23 52 → 2026-12-22 55（+3）
+2026-11-24 52 → 2026-12-23 55（+3）
 
 
 ---

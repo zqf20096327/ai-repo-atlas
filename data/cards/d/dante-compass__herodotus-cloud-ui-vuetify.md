@@ -1,6 +1,6 @@
 # dante-compass/herodotus-cloud-ui-vuetify
 
-⭐ 12 · Vue · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dante-compass/herodotus-cloud-ui-vuetify) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
+⭐ 12 · Vue · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dante-compass/herodotus-cloud-ui-vuetify) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
 
 **Dante Cloud 微服务基座的新版前端管理界面（Vuetify 版）**
 
@@ -45,12 +45,12 @@ Herodotus Cloud UI Vuetify 是 Dante Cloud 4.4.X 微服务/单体基座的前端
 ```mermaid
 xychart-beta
     title "dante-compass/herodotus-cloud-ui-vuetify 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # janosh/matbench-discovery
 
-⭐ 269 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
+⭐ 270 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/janosh/matbench-discovery) · [官网](https://matbench-discovery.materialsproject.org) · 组织维护
 
 **评估 ML 模型高通量材料发现能力的交互式排行榜**
 
@@ -45,12 +45,12 @@ Matbench Discovery 是一个针对 ML interatomic potentials 的交互式基准�
 ```mermaid
 xychart-beta
     title "janosh/matbench-discovery 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 258 --> 270
-    line [259, 260, 261, 262, 263, 264, 266, 268, 269, 269]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 258 --> 271
+    line [259, 260, 261, 262, 263, 264, 266, 268, 269, 270]
 ```
 
-2026-11-23 259 → 2026-12-22 269（+10）
+2026-11-24 259 → 2026-12-23 270（+11）
 
 
 ---

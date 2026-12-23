@@ -1,6 +1,6 @@
 # zencefilefendi/Korkut_Terminal
 
-⭐ 3 · Rust · 推送 2026-11-06 · [GitHub](https://github.com/zencefilefendi/Korkut_Terminal) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 macOS Apple Silicon 用户的沙箱保护 AI 编码终端**
 

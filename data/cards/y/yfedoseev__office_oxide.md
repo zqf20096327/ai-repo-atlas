@@ -1,6 +1,6 @@
 # yfedoseev/office_oxide
 
-⭐ 185 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yfedoseev/office_oxide) · [官网](https://office.oxide.fyi) · 个人维护
+⭐ 186 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yfedoseev/office_oxide) · [官网](https://office.oxide.fyi) · 个人维护
 
 **多语言 Office 文档文本提取库：DOCX/XLSX/PPTX 及旧格式读取转换**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yfedoseev/office_oxide 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 175 --> 186
-    line [176, 178, 180, 181, 182, 181, 184, 185, 184, 185]
+    title "yfedoseev/office_oxide 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 175 --> 187
+    line [176, 178, 180, 181, 182, 181, 184, 185, 184, 185, 186]
 ```
 
-2026-11-23 176 → 2026-12-22 185（+9）
+2026-11-24 176 → 2026-12-23 186（+10）
 
 
 ---

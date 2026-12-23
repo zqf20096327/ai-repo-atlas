@@ -1,6 +1,6 @@
 # PerryLink/dsh-observe
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 OTLP/Langfuse 可观测性导出插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-observe 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-10", "2026-12-23"]
     y-axis "stars" 16 --> 22
     line [17, 18, 19, 21, 21]
 ```
 
-2026-11-23 17 → 2026-12-22 21（+4）
+2026-11-24 17 → 2026-12-23 21（+4）
 
 
 ---

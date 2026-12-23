@@ -1,6 +1,6 @@
 # SASUKE40/pi-daemon
 
-⭐ 35 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/SASUKE40/pi-daemon) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/SASUKE40/pi-daemon) · 个人维护
 
 **把 Pi 编码 agent 跑成持久会话，手机 PWA 远程访问**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SASUKE40/pi-daemon 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 36（+2）
 
 
 ---

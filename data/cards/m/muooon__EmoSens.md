@@ -1,6 +1,6 @@
 # muooon/EmoSens
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/muooon/EmoSens) · 个人维护
 
 **情绪机制驱动的深度学习优化器与 LR 调度器**
 
@@ -45,12 +45,12 @@ emoPulse 是从 EmoSens 优化器家族中抽离的独立动态调度模块，�
 ```mermaid
 xychart-beta
     title "muooon/EmoSens 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-23 21 → 2026-12-22 22（+1）
+2026-11-24 21 → 2026-12-23 22（+1）
 
 
 ---

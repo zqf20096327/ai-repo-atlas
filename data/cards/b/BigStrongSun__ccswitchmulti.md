@@ -1,6 +1,6 @@
 # BigStrongSun/ccswitchmulti
 
-⭐ 136 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/BigStrongSun/ccswitchmulti) · 个人维护 · 中文 README
+⭐ 136 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BigStrongSun/ccswitchmulti) · 个人维护 · 中文 README
 
 **桌面工具：为 Codex 等八类 Agent 工具做多模型 Provider 管理与本地路由**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BigStrongSun/ccswitchmulti 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-23"]
     y-axis "stars" 132 --> 137
     line [133, 134, 135, 136, 136]
 ```
 
-2026-11-23 133 → 2026-12-22 136（+3）
+2026-11-24 133 → 2026-12-23 136（+3）
 
 
 ---

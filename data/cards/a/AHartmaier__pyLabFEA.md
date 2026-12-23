@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AHartmaier/pyLabFEA 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "AHartmaier/pyLabFEA 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 69 --> 72
-    line [70, 71]
+    line [70, 71, 71]
 ```
 
-2026-11-23 70 → 2026-12-22 71（+1）
+2026-11-24 70 → 2026-12-23 71（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # YeonwooSung/llm-architecture-from-scratch
 
-⭐ 737 · Python · BSD-3-Clause · 推送 2026-12-01 · [GitHub](https://github.com/YeonwooSung/llm-architecture-from-scratch) · 个人维护
+⭐ 737 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/YeonwooSung/llm-architecture-from-scratch) · 个人维护
 
 **用 PyTorch 从零实现主流 LLM 架构的教学仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YeonwooSung/llm-architecture-from-scratch 星数(近 13 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 736 --> 750
     line [749, 747, 748, 746, 745, 743, 742, 741, 740, 739, 738, 737, 737]
 ```
 
-2026-11-23 749 → 2026-12-22 737（-12）
+2026-11-24 749 → 2026-12-23 737（-12）
 
 
 ---

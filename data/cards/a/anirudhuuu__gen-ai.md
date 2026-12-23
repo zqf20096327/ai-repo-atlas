@@ -1,6 +1,6 @@
 # anirudhuuu/gen-ai
 
-⭐ 90 · Python · 推送 2025-12-26 · [GitHub](https://github.com/anirudhuuu/gen-ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **生成式 AI 从概念到实战项目的学习仓库**
 

@@ -1,6 +1,6 @@
 # JonasKruegerCode/SecondBrain
 
-⭐ 14 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/JonasKruegerCode/SecondBrain) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JonasKruegerCode/SecondBrain) · 个人维护
 
 **面向 MCP 智能体的持久记忆服务器：跨会话存取知识**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JonasKruegerCode/SecondBrain 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

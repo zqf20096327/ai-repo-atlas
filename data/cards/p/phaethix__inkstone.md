@@ -1,6 +1,6 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
 
 **面向创作者的 小说转漫画 生产 Agent，无需 GPU**
 
@@ -47,12 +47,12 @@ Inkstone 接收本地 txt 小说与免费 Agnes API key，以模型驱动的 Age
 ```mermaid
 xychart-beta
     title "phaethix/inkstone 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-23 18 → 2026-12-22 19（+1）
+2026-11-24 18 → 2026-12-23 19（+1）
 
 
 ---

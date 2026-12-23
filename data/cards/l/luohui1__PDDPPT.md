@@ -1,6 +1,6 @@
 # luohui1/PDDPPT
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/luohui1/PDDPPT) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/luohui1/PDDPPT) · 个人维护 · 中文 README
 
 **面向学术/路演场景的原生可编辑 PPTX 生成引擎与 Agent 技能**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "luohui1/PDDPPT 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-18 3 → 2026-12-22 5（+2）
+2026-12-18 3 → 2026-12-23 6（+3）
 
 
 ---

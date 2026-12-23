@@ -1,6 +1,6 @@
 # aiproxer/aiproxer
 
-⭐ 24 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 组织维护
+⭐ 24 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aiproxer/aiproxer) · [官网](https://github.com/aiproxer/aiproxer) · 组织维护
 
 **AI agent 与多家模型服务之间的 API 代理网关**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "aiproxer/aiproxer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 24（+0）
 
 
 ---

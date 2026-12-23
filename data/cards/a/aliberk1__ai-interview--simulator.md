@@ -1,6 +1,6 @@
 # aliberk1/ai-interview--simulator
 
-⭐ 3 · Python · 推送 2026-12-17 · [GitHub](https://github.com/aliberk1/ai-interview--simulator) · 个人维护
+⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/aliberk1/ai-interview--simulator) · 个人维护
 
 **面向求职者的实时可打断 AI 技术面试模拟器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aliberk1/ai-interview--simulator 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-22 3（+0）
+2026-12-19 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # phenobarbital/ai-parrot
 
-⭐ 35 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/phenobarbital/ai-parrot) · [官网](https://phenobarbital.github.io/ai-parrot/) · 个人维护
 
 **给开发者的多厂商 Agent/Chatbot 编排框架，统一接入各家 LLM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "phenobarbital/ai-parrot 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-05", "2026-12-23"]
     y-axis "stars" 32 --> 36
     line [34, 33, 34, 35, 35]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 35（+1）
 
 
 ---

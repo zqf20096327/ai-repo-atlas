@@ -1,6 +1,6 @@
 # microsoft/Generative-AI-for-beginners-java
 
-⭐ 609 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Generative-AI-for-beginners-java) · 组织维护
+⭐ 610 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Generative-AI-for-beginners-java) · 组织维护
 
 **面向 Java 开发者的生成式 AI 入门课程（5 章，微软维护）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/Generative-AI-for-beginners-java 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 593 --> 610
-    line [594, 596, 597, 598, 599, 600, 602, 603, 604, 605, 606, 609]
+    title "microsoft/Generative-AI-for-beginners-java 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 593 --> 611
+    line [594, 596, 597, 598, 599, 600, 602, 603, 604, 605, 606, 609, 610]
 ```
 
-2026-11-23 594 → 2026-12-22 609（+15）
+2026-11-24 594 → 2026-12-23 610（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # georgeguimaraes/awesome-ml-gen-ai-elixir
 
-⭐ 297 · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir) · 个人维护
+⭐ 297 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/georgeguimaraes/awesome-ml-gen-ai-elixir) · 个人维护
 
 **Elixir 机器学习与生成式 AI 库的策展清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/awesome-ml-gen-ai-elixir 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-18", "2026-12-23"]
     y-axis "stars" 296 --> 300
     line [299, 298, 297, 297]
 ```
 
-2026-11-23 299 → 2026-12-22 297（-2）
+2026-11-24 299 → 2026-12-23 297（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # hasferrr/mitsuko-client
 
-⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/hasferrr/mitsuko-client) · [官网](https://www.mitsuko.app) · 个人维护
+⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-11-12 · [GitHub](https://github.com/hasferrr/mitsuko-client) · [官网](https://www.mitsuko.app) · 个人维护
 
 **面向视频本地化者的 AI 字幕翻译与音频转录前端**
 
@@ -47,12 +47,12 @@ Mitsuko 的前端客户端（另有独立后端仓库），与后端配合提供
 ```mermaid
 xychart-beta
     title "hasferrr/mitsuko-client 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-16", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-16 10 → 2026-12-22 10（+0）
+2026-12-16 10 → 2026-12-23 11（+1）
 
 
 ---

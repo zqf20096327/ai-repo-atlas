@@ -1,6 +1,6 @@
 # 0H4S/My-Prompt
 
-⭐ 41 · CSS · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/0H4S/My-Prompt) · [官网](https://greasyfork.org/scripts/549921) · 个人维护
+⭐ 42 · CSS · NOASSERTION · 推送 2026-09-22 · [GitHub](https://github.com/0H4S/My-Prompt) · [官网](https://greasyfork.org/scripts/549921) · 个人维护
 
 **管理 AI 对话提示词的浏览器用户脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0H4S/My-Prompt 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    x-axis ["2026-11-24", "2026-12-15", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 38 --> 43
+    line [39, 40, 41, 42]
 ```
 
-2026-11-23 39 → 2026-12-22 41（+2）
+2026-11-24 39 → 2026-12-23 42（+3）
 
 
 ---

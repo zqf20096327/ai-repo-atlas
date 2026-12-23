@@ -1,6 +1,6 @@
 # priyanshu-73/kairo
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/priyanshu-73/kairo) · [官网](https://kairo.grindos.in/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/priyanshu-73/kairo) · [官网](https://kairo.grindos.in/) · 个人维护
 
 **桌面 AI agent：看屏幕并代操作鼠标键盘，Linux+Windows**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "priyanshu-73/kairo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-22 5（+0）
+2026-12-21 5 → 2026-12-23 5（+0）
 
 
 ---

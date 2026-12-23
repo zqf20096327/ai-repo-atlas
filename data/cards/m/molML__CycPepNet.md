@@ -1,6 +1,6 @@
 # molML/CycPepNet
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/molML/CycPepNet) · [官网](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15011871/v1) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向科研人员的环肽性质预测基准框架，比较分子表征与ML模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

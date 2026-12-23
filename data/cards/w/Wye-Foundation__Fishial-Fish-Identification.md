@@ -1,6 +1,6 @@
 # Wye-Foundation/Fishial-Fish-Identification
 
-⭐ 131 · Jupyter Notebook · MIT · 推送 2026-04-09 · [GitHub](https://github.com/Wye-Foundation/Fishial-Fish-Identification) · [官网](https://www.fishial.ai) · 组织维护
+⭐ 132 · Jupyter Notebook · MIT · 推送 2026-04-09 · [GitHub](https://github.com/Wye-Foundation/Fishial-Fish-Identification) · [官网](https://www.fishial.ai) · 组织维护
 
 **鱼类识别平台官方训练脚本与预训练模型：分割/检测/分类**
 
@@ -44,13 +44,13 @@ Fishial.ai 鱼类识别平台的官方仓库，提供基于 Detectron2 的分割
 
 ```mermaid
 xychart-beta
-    title "Wye-Foundation/Fishial-Fish-Identification 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-22"]
+    title "Wye-Foundation/Fishial-Fish-Identification 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-23"]
     y-axis "stars" 129 --> 133
-    line [132, 131, 130, 131, 132, 131]
+    line [132, 131, 130, 131, 132, 131, 132]
 ```
 
-2026-11-23 132 → 2026-12-22 131（-1）
+2026-11-24 132 → 2026-12-23 132（+0）
 
 
 ---

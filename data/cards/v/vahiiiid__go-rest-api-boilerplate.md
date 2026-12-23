@@ -46,12 +46,12 @@ Go 语言 REST API 项目模板（GRAB），提供 Clean Architecture 分层、J
 ```mermaid
 xychart-beta
     title "vahiiiid/go-rest-api-boilerplate 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-12", "2026-12-23"]
     y-axis "stars" 72 --> 76
     line [73, 74, 75, 75]
 ```
 
-2026-11-23 73 → 2026-12-22 75（+2）
+2026-11-24 73 → 2026-12-23 75（+2）
 
 
 ---

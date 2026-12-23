@@ -1,6 +1,6 @@
 # scarletkc/agents
 
-⭐ 234 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
+⭐ 235 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/scarletkc/agents) · 个人维护
 
 **面向 Claude Code/Codex CLI 等 coding agent 的可复用技能集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "scarletkc/agents 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-15", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 228 --> 235
-    line [229, 230, 232, 233, 234, 234]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-15", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 228 --> 236
+    line [229, 230, 232, 233, 234, 235]
 ```
 
-2026-11-23 229 → 2026-12-22 234（+5）
+2026-11-24 229 → 2026-12-23 235（+6）
 
 
 ---

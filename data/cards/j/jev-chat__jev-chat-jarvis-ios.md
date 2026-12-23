@@ -1,6 +1,6 @@
 # jev-chat/jev-chat-jarvis-ios
 
-⭐ 68 · Swift · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jev-chat/jev-chat-jarvis-ios) · 个人维护 · 中文 README
+⭐ 70 · Swift · MIT · 推送 2026-11-01 · [GitHub](https://github.com/jev-chat/jev-chat-jarvis-ios) · 个人维护 · 中文 README
 
 **iOS 自定义键盘：在聊天 App 内分析消息意图/风险并生成候选回复**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jev-chat/jev-chat-jarvis-ios 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 63 --> 69
-    line [64, 65, 66, 67, 68]
+    title "jev-chat/jev-chat-jarvis-ios 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 63 --> 71
+    line [64, 65, 66, 67, 68, 70]
 ```
 
-2026-11-23 64 → 2026-12-22 68（+4）
+2026-11-24 64 → 2026-12-23 70（+6）
 
 
 ---

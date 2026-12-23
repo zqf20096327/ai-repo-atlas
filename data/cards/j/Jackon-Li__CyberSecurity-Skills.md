@@ -1,6 +1,6 @@
 # Jackon-Li/CyberSecurity-Skills
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/Jackon-Li/CyberSecurity-Skills) · 个人维护 · 中文 README
 
 **面向 AI 助手的 820 技能网络安全技能库（转载整理）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jackon-Li/CyberSecurity-Skills 星数(近 4 点)"
-    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-12-02"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    title "Jackon-Li/CyberSecurity-Skills 星数(近 5 点)"
+    x-axis ["2026-11-10", "2026-11-19", "2026-11-28", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 6, 10]
 ```
 
-2026-11-10 3 → 2026-12-02 6（+3）
+2026-11-10 3 → 2026-12-23 10（+7）
 
 
 ---

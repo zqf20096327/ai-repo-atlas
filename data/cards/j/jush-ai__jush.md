@@ -1,6 +1,6 @@
 # jush-ai/jush
 
-⭐ 34 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
+⭐ 34 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
 
 **自托管网页 AI agent：多设备共用同一对话与执行环境**
 
@@ -46,13 +46,13 @@ Jush 是部署在自己服务器上的网页 AI agent，服务器集中保存所
 
 ```mermaid
 xychart-beta
-    title "jush-ai/jush 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    title "jush-ai/jush 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 31 --> 35
-    line [32, 33, 34]
+    line [32, 33, 34, 34]
 ```
 
-2026-11-23 32 → 2026-12-22 34（+2）
+2026-11-24 32 → 2026-12-23 34（+2）
 
 
 ---

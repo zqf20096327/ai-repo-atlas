@@ -1,6 +1,6 @@
 # Trusted-AI/AIX360
 
-⭐ 1,814 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/Trusted-AI/AIX360) · [官网](https://aix360.res.ibm.com/) · 组织维护
+⭐ 1,815 · Python · Apache-2.0 · 推送 2026-09-05 · [GitHub](https://github.com/Trusted-AI/AIX360) · [官网](https://aix360.res.ibm.com/) · 组织维护
 
 **IBM 的机器学习模型与数据可解释性算法工具库**
 
@@ -45,12 +45,12 @@ AI Explainability 360 是 IBM Research 开源的可解释性/可解释度 Python
 ```mermaid
 xychart-beta
     title "Trusted-AI/AIX360 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 1809 --> 1815
-    line [1810, 1811, 1812, 1813, 1814, 1814]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 1809 --> 1816
+    line [1810, 1811, 1812, 1813, 1814, 1815]
 ```
 
-2026-11-23 1,810 → 2026-12-22 1,814（+4）
+2026-11-24 1,810 → 2026-12-23 1,815（+5）
 
 
 ---

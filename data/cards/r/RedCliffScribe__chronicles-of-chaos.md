@@ -1,6 +1,6 @@
 # RedCliffScribe/chronicles-of-chaos
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/RedCliffScribe/chronicles-of-chaos) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/RedCliffScribe/chronicles-of-chaos) · 个人维护 · 中文 README
 
 **LLM 驱动的三国乱世本地互动叙事 RPG**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "RedCliffScribe/chronicles-of-chaos 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

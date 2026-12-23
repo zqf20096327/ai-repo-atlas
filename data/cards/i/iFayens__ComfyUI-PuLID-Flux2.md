@@ -45,13 +45,13 @@ PuLID 方法在 FLUX.2（Klein 4B/9B 与 Dev）上的 ComfyUI 自定义节点实
 
 ```mermaid
 xychart-beta
-    title "iFayens/ComfyUI-PuLID-Flux2 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "iFayens/ComfyUI-PuLID-Flux2 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 128 --> 131
-    line [129, 130]
+    line [129, 130, 130]
 ```
 
-2026-11-23 129 → 2026-12-22 130（+1）
+2026-11-24 129 → 2026-12-23 130（+1）
 
 
 ---

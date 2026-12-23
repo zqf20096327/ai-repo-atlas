@@ -1,6 +1,6 @@
 # CodeCat04/LoreCraft
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/CodeCat04/LoreCraft) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的世界观 wiki 与小说写作应用，AI 助手通读你的设定**
 
@@ -11,7 +11,7 @@ LoreCraft 是一个桌面端创作工具：用 Wikipedia 式的 wiki 管理虚�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

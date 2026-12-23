@@ -1,6 +1,6 @@
 # elevenlabs/elevenlabs-js
 
-⭐ 456 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
+⭐ 456 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/elevenlabs/elevenlabs-js) · [官网](https://elevenlabs.io) · 组织维护
 
 **Node 开发者接入 ElevenLabs 语音 API 的官方 SDK**
 
@@ -45,12 +45,12 @@ ElevenLabs 官方 Node.js SDK：封装文本转语音、语音转文本（Scribe
 ```mermaid
 xychart-beta
     title "elevenlabs/elevenlabs-js 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-18", "2026-12-23"]
     y-axis "stars" 455 --> 458
     line [456, 457, 456, 456]
 ```
 
-2026-11-23 456 → 2026-12-22 456（+0）
+2026-11-24 456 → 2026-12-23 456（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThorstenDoherr/searchengine
 
-⭐ 15 · xBase · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ThorstenDoherr/searchengine) · 个人维护
+⭐ 15 · xBase · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ThorstenDoherr/searchengine) · 个人维护
 
 **Windows 下的数据库模糊匹配工具：按地址等模糊准则匹配大型数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThorstenDoherr/searchengine 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 15（+1）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

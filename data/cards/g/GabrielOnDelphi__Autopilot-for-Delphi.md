@@ -1,6 +1,6 @@
 # GabrielOnDelphi/Autopilot-for-Delphi
 
-⭐ 64 · Pascal · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/GabrielOnDelphi/Autopilot-for-Delphi) · [官网](https://www.gabrielmoraru.com/autopilot) · 个人维护
+⭐ 65 · Pascal · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/GabrielOnDelphi/Autopilot-for-Delphi) · [官网](https://www.gabrielmoraru.com/autopilot) · 个人维护
 
 **让 AI 操控运行中 Delphi 应用界面的 MCP 测试库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GabrielOnDelphi/Autopilot-for-Delphi 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 48 --> 65
-    line [49, 52, 53, 54, 55, 56, 57, 59, 61, 62, 64, 64]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 48 --> 66
+    line [49, 52, 53, 54, 55, 56, 57, 59, 61, 62, 64, 65]
 ```
 
-2026-11-23 49 → 2026-12-22 64（+15）
+2026-11-24 49 → 2026-12-23 65（+16）
 
 
 ---

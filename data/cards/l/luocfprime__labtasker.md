@@ -1,6 +1,6 @@
 # luocfprime/labtasker
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/luocfprime/labtasker) · [官网](https://luocfprime.github.io/labtasker/dev) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/luocfprime/labtasker) · [官网](https://luocfprime.github.io/labtasker/dev) · 个人维护
 
 **面向 ML 实验/推理/评测任务的 Python 分布式任务队列**
 
@@ -47,12 +47,12 @@ Python 原生的小型任务队列：将独立的 ML 推理、评测、消融实
 ```mermaid
 xychart-beta
     title "luocfprime/labtasker 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-23"]
     y-axis "stars" 38 --> 44
     line [39, 40, 41, 42, 43, 43]
 ```
 
-2026-11-23 39 → 2026-12-22 43（+4）
+2026-11-24 39 → 2026-12-23 43（+4）
 
 
 ---

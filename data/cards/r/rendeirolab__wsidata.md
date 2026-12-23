@@ -1,6 +1,6 @@
 # rendeirolab/wsidata
 
-⭐ 36 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rendeirolab/wsidata) · [官网](https://wsidata.rtfd.io/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rendeirolab/wsidata) · [官网](https://wsidata.rtfd.io/) · 组织维护
 
 **全切片病理图像分析的高效数据结构与 IO 库**
 
@@ -43,12 +43,12 @@ wsidata 为全切片图像（WSI）分析提供高效数据结构与输入输出
 ```mermaid
 xychart-beta
     title "rendeirolab/wsidata 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-23 36 → 2026-12-22 36（+0）
+2026-11-24 36 → 2026-12-23 36（+0）
 
 
 ---

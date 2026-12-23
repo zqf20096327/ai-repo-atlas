@@ -45,13 +45,13 @@ Acemcp 的 Node.js/TypeScript 实现，作为 MCP 服务器向 Claude、GPT 等 
 
 ```mermaid
 xychart-beta
-    title "yeuxuan/Ace-Mcp-Node 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "yeuxuan/Ace-Mcp-Node 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 358 --> 361
-    line [360, 359]
+    line [360, 359, 359]
 ```
 
-2026-11-23 360 → 2026-12-22 359（-1）
+2026-11-24 360 → 2026-12-23 359（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # JatCool/AI-Sprite-Animation
 
-⭐ 12 · C# · MIT · 推送 2026-10-15 · [GitHub](https://github.com/JatCool/AI-Sprite-Animation) · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-10-15 · [GitHub](https://github.com/JatCool/AI-Sprite-Animation) · 个人维护
 
 **Unity 插件：从单张像素图生成精灵动画帧与 AnimationClip**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JatCool/AI-Sprite-Animation 星数(近 5 点)"
-    x-axis ["2026-11-08", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 5 --> 13
-    line [6, 10, 11, 12, 12]
+    x-axis ["2026-11-10", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 5 --> 14
+    line [6, 10, 11, 12, 13]
 ```
 
-2026-11-08 6 → 2026-12-22 12（+6）
+2026-11-10 6 → 2026-12-23 13（+7）
 
 
 ---

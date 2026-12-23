@@ -1,6 +1,6 @@
 # bimproxy/bimproxy-mcp
 
-⭐ 98 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/bimproxy/bimproxy-mcp) · [官网](https://bimproxy.com) · 组织维护
+⭐ 98 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bimproxy/bimproxy-mcp) · [官网](https://bimproxy.com) · 组织维护
 
 **把 Claude 等 AI 助手安全接入 Revit 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bimproxy/bimproxy-mcp 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 94 --> 99
     line [95, 97, 98, 98]
 ```
 
-2026-12-16 95 → 2026-12-22 98（+3）
+2026-12-16 95 → 2026-12-23 98（+3）
 
 
 ---

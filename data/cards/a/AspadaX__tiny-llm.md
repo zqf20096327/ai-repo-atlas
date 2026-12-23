@@ -1,6 +1,6 @@
 # AspadaX/tiny-llm
 
-⭐ 46 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/AspadaX/tiny-llm) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/AspadaX/tiny-llm) · 个人维护
 
 **Rust 手写 MiniCPM5-1B 极简推理引擎，附 TUI 可视化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AspadaX/tiny-llm 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 42 --> 47
-    line [43, 45, 46, 46]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 42 --> 48
+    line [43, 45, 46, 47]
 ```
 
-2026-11-23 43 → 2026-12-22 46（+3）
+2026-11-24 43 → 2026-12-23 47（+4）
 
 
 ---

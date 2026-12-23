@@ -1,6 +1,6 @@
 # ParsaBordbar/ctx3
 
-⭐ 24 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ParsaBordbar/ctx3) · 个人维护
+⭐ 25 · Go · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ParsaBordbar/ctx3) · 个人维护
 
 **为开发者和 LLM 生成代码库结构化分析的 Go CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ParsaBordbar/ctx3 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
-    y-axis "stars" 21 --> 25
-    line [22, 24, 24]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    y-axis "stars" 21 --> 26
+    line [22, 24, 25]
 ```
 
-2026-11-23 22 → 2026-12-22 24（+2）
+2026-11-24 22 → 2026-12-23 25（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # neuml/txtai.go
 
-⭐ 81 · Go · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.go) · 组织维护
+⭐ 81 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.go) · 组织维护
 
 **txtai 的 Go 客户端：通过 API 访问语义搜索与 LLM 工作流**
 
@@ -43,12 +43,12 @@ txtai 是提供语义搜索、LLM 编排与语言模型工作流的 AI 框架；
 ```mermaid
 xychart-beta
     title "neuml/txtai.go 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-23 81 → 2026-12-22 81（+0）
+2026-11-24 81 → 2026-12-23 81（+0）
 
 
 ---

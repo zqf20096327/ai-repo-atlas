@@ -1,6 +1,6 @@
 # game-difficulty/2048EndgameTablebase
 
-⭐ 166 · C++ · GPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/game-difficulty/2048EndgameTablebase) · [官网](https://2048tables.online/) · 个人维护 · 中文 README
+⭐ 167 · C++ · GPL-3.0 · 推送 2026-10-17 · [GitHub](https://github.com/game-difficulty/2048EndgameTablebase) · [官网](https://2048tables.online/) · 个人维护 · 中文 README
 
 **2048 残局表库 AI 引擎与表生成器，供玩家训练与自动对弈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "game-difficulty/2048EndgameTablebase 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 163 --> 167
-    line [165, 164, 166, 166]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 163 --> 168
+    line [165, 164, 166, 167]
 ```
 
-2026-11-23 165 → 2026-12-22 166（+1）
+2026-11-24 165 → 2026-12-23 167（+2）
 
 
 ---

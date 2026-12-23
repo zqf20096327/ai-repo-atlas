@@ -1,6 +1,6 @@
 # ananthanarayanan431/llm-engineering-course
 
-⭐ 128 · Python · Unlicense · 推送 2026-12-21 · [GitHub](https://github.com/ananthanarayanan431/llm-engineering-course) · 个人维护
+⭐ 129 · Python · Unlicense · 推送 2026-12-21 · [GitHub](https://github.com/ananthanarayanan431/llm-engineering-course) · 个人维护
 
 **面向学习者的 LLM 应用开发分阶段实战课程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ananthanarayanan431/llm-engineering-course 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 127 --> 129
-    line [128, 128]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 127 --> 130
+    line [128, 129]
 ```
 
-2026-12-21 128 → 2026-12-22 128（+0）
+2026-12-21 128 → 2026-12-23 129（+1）
 
 
 ---

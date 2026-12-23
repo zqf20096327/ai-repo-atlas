@@ -1,6 +1,6 @@
 # cyanheads/repo-map
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/cyanheads/repo-map) · [官网](https://pypi.org/project/repo-map/) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cyanheads/repo-map) · [官网](https://pypi.org/project/repo-map/) · 个人维护
 
 **用 LLM 为仓库每个文件生成注释并输出 Markdown 树的 CLI**
 
@@ -45,12 +45,12 @@ Python 命令行工具：遍历仓库，将符合条件的文件发送到 OpenRo
 ```mermaid
 xychart-beta
     title "cyanheads/repo-map 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 65 --> 68
     line [67, 66, 66]
 ```
 
-2026-11-23 67 → 2026-12-22 66（-1）
+2026-11-24 67 → 2026-12-23 66（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AxisCommunications/axis-model-zoo
 
-⭐ 39 · C · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/AxisCommunications/axis-model-zoo) · 组织维护
+⭐ 39 · C · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AxisCommunications/axis-model-zoo) · 组织维护
 
 **Axis 网络摄像头可用的机器学习模型集合清单**
 
@@ -45,12 +45,12 @@ Axis Communications 维护的模型集合，收录可在 Axis 网络摄像头（
 ```mermaid
 xychart-beta
     title "AxisCommunications/axis-model-zoo 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-23 39 → 2026-12-22 39（+0）
+2026-11-24 39 → 2026-12-23 39（+0）
 
 
 ---

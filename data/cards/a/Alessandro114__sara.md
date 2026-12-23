@@ -1,6 +1,6 @@
 # Alessandro114/sara
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Alessandro114/sara) · [官网](https://get-scala.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Alessandro114/sara) · [官网](https://get-scala.com) · 个人维护
 
 **面向企业的自托管 WhatsApp AI 客服 agent，含 20 行业垂直配置**
 
@@ -46,12 +46,12 @@ SARA 是可自托管的 WhatsApp AI agent，通过 WAHA 连接 WhatsApp，提供
 ```mermaid
 xychart-beta
     title "Alessandro114/sara 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

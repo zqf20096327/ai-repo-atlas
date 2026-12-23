@@ -1,6 +1,6 @@
 # open-retina/open-retina
 
-⭐ 27 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/open-retina/open-retina) · [官网](https://open-retina.org) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/open-retina/open-retina) · [官网](https://open-retina.org) · 组织维护
 
 **面向科研人员的视网膜神经网络建模开源库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-retina/open-retina 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-21", "2026-12-23"]
     y-axis "stars" 25 --> 28
     line [27, 26, 27, 27]
 ```
 
-2026-11-23 27 → 2026-12-22 27（+0）
+2026-11-24 27 → 2026-12-23 27（+0）
 
 
 ---

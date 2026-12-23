@@ -45,12 +45,12 @@ Python 库，直接嵌入 sklearn.pipeline.Pipeline，覆盖非营利与学术�
 ```mermaid
 xychart-beta
     title "PhilanthroPy-Project/PhilanthroPy 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-20", "2026-12-23"]
     y-axis "stars" 12 --> 17
     line [13, 15, 16, 16]
 ```
 
-2026-11-23 13 → 2026-12-22 16（+3）
+2026-11-24 13 → 2026-12-23 16（+3）
 
 
 ---

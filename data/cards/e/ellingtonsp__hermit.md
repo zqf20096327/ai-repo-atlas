@@ -1,6 +1,6 @@
 # ellingtonsp/hermit
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellingtonsp/hermit) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ellingtonsp/hermit) · 个人维护
 
 **Hermes Agent 的 iPhone/iPad/Mac 原生客户端**
 
@@ -46,12 +46,12 @@ Hermit 是 Hermes Agent 的原生客户端，覆盖 iPhone、iPad 与 Mac（Mac 
 ```mermaid
 xychart-beta
     title "ellingtonsp/hermit 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 5 --> 11
     line [6, 9, 10, 10]
 ```
 
-2026-12-16 6 → 2026-12-22 10（+4）
+2026-12-16 6 → 2026-12-23 10（+4）
 
 
 ---

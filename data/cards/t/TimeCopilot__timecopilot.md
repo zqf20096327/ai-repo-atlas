@@ -1,6 +1,6 @@
 # TimeCopilot/timecopilot
 
-⭐ 648 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TimeCopilot/timecopilot) · [官网](https://docs.timecopilot.dev/timecopilot) · 组织维护
+⭐ 649 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TimeCopilot/timecopilot) · [官网](https://docs.timecopilot.dev/timecopilot) · 组织维护
 
 **自然语言时间序列预测 agent：LLM 组合时序基础模型出预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TimeCopilot/timecopilot 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 641 --> 649
-    line [643, 642, 643, 642, 643, 644, 645, 647, 648, 648]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 641 --> 650
+    line [643, 642, 643, 642, 643, 644, 645, 647, 648, 649]
 ```
 
-2026-11-23 643 → 2026-12-22 648（+5）
+2026-11-24 643 → 2026-12-23 649（+6）
 
 
 ---

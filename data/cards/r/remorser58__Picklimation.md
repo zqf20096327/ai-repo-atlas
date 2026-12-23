@@ -1,6 +1,6 @@
 # remorser58/Picklimation
 
-⭐ 17 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/remorser58/Picklimation) · [官网](https://github.com/remorser58/Picklimation) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/remorser58/Picklimation) · [官网](https://github.com/remorser58/Picklimation) · 个人维护
 
 **把 Pickle 接入本地 OpenAI 兼容 API、CLI 与 MCP 服务器的桥接工具**
 
@@ -45,12 +45,12 @@ Picklimation 将 Pickle 应用连接为本地 OpenAI 兼容 API（Chat Completio
 ```mermaid
 xychart-beta
     title "remorser58/Picklimation 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-12-17 14 → 2026-12-22 17（+3）
+2026-12-17 14 → 2026-12-23 18（+4）
 
 
 ---

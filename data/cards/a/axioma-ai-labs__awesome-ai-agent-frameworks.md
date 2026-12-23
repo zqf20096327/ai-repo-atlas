@@ -1,6 +1,6 @@
 # axioma-ai-labs/awesome-ai-agent-frameworks
 
-⭐ 37 · 推送 2026-12-11 · [GitHub](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks) · 组织维护
+⭐ 38 · 推送 2026-12-11 · [GitHub](https://github.com/axioma-ai-labs/awesome-ai-agent-frameworks) · 组织维护
 
 **面向开发者的 AI Agent 框架策展清单（按生产经验排序）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "axioma-ai-labs/awesome-ai-agent-frameworks 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-22"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-30", "2026-12-23"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-30 37 → 2026-12-22 37（+0）
+2026-11-30 37 → 2026-12-23 38（+1）
 
 
 ---

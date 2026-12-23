@@ -45,12 +45,12 @@ FortOS 是一个构建于 .NET 10 之上的 Linux NAS 操作系统，可经 Debi
 ```mermaid
 xychart-beta
     title "GeneralLibrary/fortOS 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

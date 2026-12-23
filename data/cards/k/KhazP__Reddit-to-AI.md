@@ -1,6 +1,6 @@
 # KhazP/Reddit-to-AI
 
-⭐ 11 · JavaScript · MPL-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/KhazP/Reddit-to-AI) · [官网](https://chromewebstore.google.com/detail/reddit-to-ai/bicbjlpilomgienlbifkjbmkenecelcn) · 个人维护
+⭐ 10 · JavaScript · MPL-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/KhazP/Reddit-to-AI) · [官网](https://chromewebstore.google.com/detail/reddit-to-ai/bicbjlpilomgienlbifkjbmkenecelcn) · 个人维护
 
 **浏览器扩展：抓取 Reddit 帖子并送入 AI 聊天界面分析**
 
@@ -46,12 +46,12 @@ Manifest V3 浏览器扩展（Chrome 与 Firefox 121+），抓取 Reddit 帖子�
 ```mermaid
 xychart-beta
     title "KhazP/Reddit-to-AI 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 9 --> 13
-    line [12, 11, 10, 11, 11]
+    line [12, 11, 10, 11, 10]
 ```
 
-2026-11-23 12 → 2026-12-22 11（-1）
+2026-11-24 12 → 2026-12-23 10（-2）
 
 
 ---

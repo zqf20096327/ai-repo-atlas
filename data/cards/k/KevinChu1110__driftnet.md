@@ -1,6 +1,6 @@
 # KevinChu1110/driftnet
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
 
 **把群聊里分享的链接抓取、摘要并归档为本地可搜索知识库**
 
@@ -46,12 +46,12 @@ driftnet 是一个本地优先的链接收集与整理工具：用户在群聊�
 ```mermaid
 xychart-beta
     title "KevinChu1110/driftnet 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-23 27 → 2026-12-22 27（+0）
+2026-11-24 27 → 2026-12-23 27（+0）
 
 
 ---

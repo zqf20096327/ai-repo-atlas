@@ -1,6 +1,6 @@
 # ysskrishna/ai-ppt-slide-generator
 
-⭐ 20 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ysskrishna/ai-ppt-slide-generator) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ysskrishna/ai-ppt-slide-generator) · 个人维护
 
 **开发者可程序化生成 PPTX 的 FastAPI 后端，用 Gemini 产出幻灯片内容**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ysskrishna/ai-ppt-slide-generator 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 20（+0）
 
 
 ---

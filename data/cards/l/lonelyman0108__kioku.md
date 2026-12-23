@@ -1,6 +1,6 @@
 # lonelyman0108/kioku
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lonelyman0108/kioku) · 个人维护 · 中文 README
 
 **为编程 agent 与个人助手提供自托管长期记忆与托管凭据服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lonelyman0108/kioku 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-23"]
     y-axis "stars" 14 --> 19
     line [15, 17, 18, 18]
 ```
 
-2026-12-13 15 → 2026-12-22 18（+3）
+2026-12-13 15 → 2026-12-23 18（+3）
 
 
 ---

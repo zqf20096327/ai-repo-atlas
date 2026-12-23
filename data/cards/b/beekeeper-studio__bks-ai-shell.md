@@ -1,6 +1,6 @@
 # beekeeper-studio/bks-ai-shell
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/beekeeper-studio/bks-ai-shell) · 组织维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/beekeeper-studio/bks-ai-shell) · 组织维护
 
 **Beekeeper Studio 插件：用 AI 分析数据库并生成 SQL 查询**
 
@@ -43,12 +43,12 @@ Beekeeper Studio 5.3+ 的插件，提供对话式界面，让用户向 AI 提问
 ```mermaid
 xychart-beta
     title "beekeeper-studio/bks-ai-shell 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 0x7067/claude-jev
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/0x7067/claude-jev) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/0x7067/claude-jev) · 个人维护
 
 **Claude Code 插件：用 Jev 做规则检查、逐行压缩与提示路由**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0x7067/claude-jev 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-23 27 → 2026-12-22 28（+1）
+2026-11-24 27 → 2026-12-23 29（+2）
 
 
 ---

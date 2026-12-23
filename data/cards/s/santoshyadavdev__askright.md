@@ -1,6 +1,6 @@
 # santoshyadavdev/askright
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/santoshyadavdev/askright) · [官网](https://askright.dev/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/santoshyadavdev/askright) · [官网](https://askright.dev/) · 个人维护
 
 **本地提示词教练：分析你给 AI 编码代理的提问并改进**
 
@@ -45,12 +45,12 @@ askright 是一个本地运行的 CLI 工具，读取 Claude Code、Copilot CLI�
 ```mermaid
 xychart-beta
     title "santoshyadavdev/askright 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 11（+1）
 
 
 ---

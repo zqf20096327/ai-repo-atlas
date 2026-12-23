@@ -1,6 +1,6 @@
 # aomi-labs/aomi
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aomi-labs/aomi) · [官网](https://aomi.dev/) · 组织维护
 
 **面向链上 agentic AI 的开发套件：聊天组件、运行时、SDK 与 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aomi-labs/aomi 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

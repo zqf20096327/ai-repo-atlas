@@ -1,6 +1,6 @@
 # JuankCadavid/akili-specs
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JuankCadavid/akili-specs) · [官网](https://akili.com.co/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JuankCadavid/akili-specs) · [官网](https://akili.com.co/) · 个人维护
 
 **为 AI 编码助手添加规格驱动开发流程的命令与技能包**
 
@@ -46,12 +46,12 @@ AKILI 通过 npm 包向 AI 编码助手安装 slash 命令与技能文件：先�
 ```mermaid
 xychart-beta
     title "JuankCadavid/akili-specs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

@@ -44,13 +44,13 @@ GitHub Copilot CLI 的技能（插件）：将用户问题分派给五个模型�
 
 ```mermaid
 xychart-beta
-    title "thevgavini/ghcp-llm-council 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "thevgavini/ghcp-llm-council 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 16]
 ```
 
-2026-11-23 17 → 2026-12-22 16（-1）
+2026-11-24 17 → 2026-12-23 16（-1）
 
 
 ---

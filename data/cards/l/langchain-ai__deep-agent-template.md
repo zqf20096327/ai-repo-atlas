@@ -1,6 +1,6 @@
 # langchain-ai/deep-agent-template
 
-⭐ 22 · Python · 推送 2026-11-21 · [GitHub](https://github.com/langchain-ai/deep-agent-template) · 组织维护
+⭐ 22 · Python · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/deep-agent-template) · 组织维护
 
 **开发者部署 deep agent 的 LangGraph 项目模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/deep-agent-template 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 22（+0）
 
 
 ---

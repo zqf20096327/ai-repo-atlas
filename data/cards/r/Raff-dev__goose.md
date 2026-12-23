@@ -1,6 +1,6 @@
 # Raff-dev/goose
 
-⭐ 16 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Raff-dev/goose) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Raff-dev/goose) · 个人维护
 
 **LLM agent 测试调试库：会话场景测试+追踪+实时聊天**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Raff-dev/goose 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

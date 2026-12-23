@@ -1,6 +1,6 @@
 # photonixapp/photonix
 
-⭐ 1,952 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/photonixapp/photonix) · [官网](https://photonix.org/) · 组织维护
+⭐ 1,952 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/photonixapp/photonix) · [官网](https://photonix.org/) · 组织维护
 
 **自托管网络相册服务器：靠图像识别帮你找到照片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "photonixapp/photonix 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-23"]
     y-axis "stars" 1951 --> 1954
     line [1953, 1952, 1953, 1952, 1952]
 ```
 
-2026-11-23 1,953 → 2026-12-22 1,952（-1）
+2026-11-24 1,953 → 2026-12-23 1,952（-1）
 
 
 ---

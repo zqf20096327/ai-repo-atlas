@@ -1,6 +1,6 @@
 # sznnnnn/taught-master-applications-skill
 
-⭐ 21 · HTML · 推送 2026-06-03 · [GitHub](https://github.com/sznnnnn/taught-master-applications-skill) · 个人维护 · 中文 README
+⭐ 22 · HTML · 推送 2026-06-03 · [GitHub](https://github.com/sznnnnn/taught-master-applications-skill) · 个人维护 · 中文 README
 
 **留学申请工作流 Agent Skill：选校分流、证据地图、文书与时间线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sznnnnn/taught-master-applications-skill 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-23 21 → 2026-12-22 21（+0）
+2026-11-24 21 → 2026-12-23 22（+1）
 
 
 ---

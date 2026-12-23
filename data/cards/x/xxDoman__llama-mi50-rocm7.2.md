@@ -1,6 +1,6 @@
 # xxDoman/llama-mi50-rocm7.2
 
-⭐ 4 · Shell · 推送 2026-12-08 · [GitHub](https://github.com/xxDoman/llama-mi50-rocm7.2) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 MI50/MI60/Radeon VII (gfx906) 预构建的 llama.cpp Docker 镜像**
 

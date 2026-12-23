@@ -1,6 +1,6 @@
 # dextermiguel/brood
 
-⭐ 18 · Elixir · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
+⭐ 18 · Elixir · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dextermiguel/brood) · [官网](https://broodagent.com) · 个人维护
 
 **单守护进程管理多编码 agent 协作的开源 harness**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dextermiguel/brood 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-23"]
     y-axis "stars" 4 --> 19
     line [5, 13, 15, 16, 18, 18]
 ```
 
-2026-12-09 5 → 2026-12-22 18（+13）
+2026-12-09 5 → 2026-12-23 18（+13）
 
 
 ---

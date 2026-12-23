@@ -45,12 +45,12 @@ Cazandra Aporbo 维护的开源机器学习教学仓库：覆盖线性回归梯�
 ```mermaid
 xychart-beta
     title "Cazzy-Aporbo/PearlMind-ML-Journey 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

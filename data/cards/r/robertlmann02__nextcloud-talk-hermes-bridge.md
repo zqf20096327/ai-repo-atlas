@@ -1,6 +1,6 @@
 # robertlmann02/nextcloud-talk-hermes-bridge
 
-⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
 
 **把 Hermes Agent 助手接入 Nextcloud Talk 的自托管桥接器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "robertlmann02/nextcloud-talk-hermes-bridge 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-13", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-12-13 19 → 2026-12-22 19（+0）
+2026-12-13 19 → 2026-12-23 20（+1）
 
 
 ---

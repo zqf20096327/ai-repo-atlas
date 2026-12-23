@@ -47,12 +47,12 @@ Rust 编写的 Linux 工具，将 Codex 与 Claude 的用量限额显示在 GNOM
 ```mermaid
 xychart-beta
     title "cantona/tokensonar 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-22 3（+0）
+2026-12-14 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zjunlp/LabVLA
 
-⭐ 113 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/zjunlp/LabVLA) · [官网](https://zjunlp.github.io/LabVLA/) · 组织维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-09-10 · [GitHub](https://github.com/zjunlp/LabVLA) · [官网](https://zjunlp.github.io/LabVLA/) · 组织维护 · 中文 README
 
 **面向科学实验室的视觉-语言-动作机器人基础模型**
 
@@ -45,12 +45,12 @@ LabVLA 基于 Qwen3-VL-4B-Instruct 视觉语言骨干，通过 DiT 流匹配动�
 ```mermaid
 xychart-beta
     title "zjunlp/LabVLA 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 109 --> 114
-    line [110, 111, 112, 113, 113]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 109 --> 115
+    line [110, 111, 112, 113, 114]
 ```
 
-2026-11-23 110 → 2026-12-22 113（+3）
+2026-11-24 110 → 2026-12-23 114（+4）
 
 
 ---

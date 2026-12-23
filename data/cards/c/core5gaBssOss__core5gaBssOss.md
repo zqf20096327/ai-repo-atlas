@@ -1,6 +1,6 @@
 # core5gaBssOss/core5gaBssOss
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/core5gaBssOss/core5gaBssOss) · 个人维护
+⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/core5gaBssOss/core5gaBssOss) · 个人维护
 
 **给电信开发者的 3GPP R19 5G 核心网/计费/BSS 开源 C++ 参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "core5gaBssOss/core5gaBssOss 星数(近 3 点)"
-    x-axis ["2026-10-26", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-10-26", "2026-12-10", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [4, 3, 3]
 ```
 
-2026-10-26 4 → 2026-12-22 3（-1）
+2026-10-26 4 → 2026-12-23 3（-1）
 
 
 ---

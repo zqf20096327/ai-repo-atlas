@@ -1,6 +1,6 @@
 # Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative) · [官网](https://faceplugin.com/face-recognition-sdk/) · 组织维护
 
 **React Native 端侧人脸识别与活体检测 SDK，数据不出设备**
 
@@ -46,12 +46,12 @@ FacePlugin 提供的 React Native 插件，在设备本地运行人脸检测、1
 ```mermaid
 xychart-beta
     title "Faceplugin-ltd/FaceRecognition-LivenessDetection-ReactNative 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-23"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-25 23 → 2026-12-22 25（+2）
+2026-11-25 23 → 2026-12-23 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # z-Zihan/Evir
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/z-Zihan/Evir) · 个人维护 · 中文 README
 
 **本地优先 BYOM 桌面项目 Agent：自带模型读改运行验证代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "z-Zihan/Evir 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nurburgring-Zhang/ComfyUI-DirectorMaster
 
-⭐ 22 · Python · 推送 2026-09-04 · [GitHub](https://github.com/Nurburgring-Zhang/ComfyUI-DirectorMaster) · 个人维护 · 中文 README
+⭐ 23 · Python · 推送 2026-09-04 · [GitHub](https://github.com/Nurburgring-Zhang/ComfyUI-DirectorMaster) · 个人维护 · 中文 README
 
 **给影视创作者的 ComfyUI 节点包：创意到分镜与视频提示词**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点包，将一句话创意经剧本（46 模式）、分镜
 ```mermaid
 xychart-beta
     title "Nurburgring-Zhang/ComfyUI-DirectorMaster 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 13 --> 23
-    line [14, 15, 16, 18, 19, 20, 21, 22, 22]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 13 --> 24
+    line [14, 15, 16, 18, 19, 20, 21, 22, 23]
 ```
 
-2026-11-23 14 → 2026-12-22 22（+8）
+2026-11-24 14 → 2026-12-23 23（+9）
 
 
 ---

@@ -1,10 +1,10 @@
 # tensorflow/tfx
 
-⭐ 2,190 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
+⭐ 2,191 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tensorflow/tfx) · [官网](https://tensorflow.github.io/tfx/) · 组织维护
 
-**给 ML 工程师：基于 TensorFlow 的生产级端到端 ML 流水线平台**
+**基于 TensorFlow 的生产级 ML 流水线部署平台**
 
-Google 出品的基于 TensorFlow 的生产级机器学习平台 TFX：提供配置框架来表达由 TFX 组件构成的 ML 流水线，可用 Apache Airflow 和 Kubeflow Pipelines 编排，组件与编排系统集成均可扩展。组件通过 ML Metadata 后端记录运行、输入输出 artifact 与运行时配置，支持实验追踪与从历史运行预热/恢复模型。以 PyPI Python 包分发，README 给出各版本与 Python、apache-beam、tensorflow 等依赖的兼容矩阵及教程资源。
+TFX 是 Google 生产规模机器学习平台，提供配置框架以表达由 TFX 组件构成的 ML 流水线，可经 Apache Airflow 或 Kubeflow Pipelines 编排，组件与编排集成均可扩展。组件通过 ML Metadata 后端记录运行、输入输出工件与运行时配置，从而支持实验跟踪和从先前运行热启动/恢复模型。README 提供用户指南、示例（Chicago Taxi）、版本兼容矩阵与教程资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Google 出品的基于 TensorFlow 的生产级机器学习平台 TFX：提供配
 
 ## 能力要点
 
-- 配置化框架表达由组件构成的 ML 流水线
-- 支持 Apache Airflow 与 Kubeflow Pipelines 编排，且可扩展
-- ML Metadata 后端记录组件运行与 artifact，支持实验追踪与 warm start
-- 提供版本级依赖兼容矩阵与 Chicago Taxi 示例
+- 以配置框架表达由 TFX 组件构成的 ML 流水线
+- 支持 Apache Airflow 与 Kubeflow Pipelines 两种编排方式
+- ML Metadata 后端记录运行与工件，支持实验跟踪与热启动
+- 提供各版本与 Python/TensorFlow/apache-beam 等依赖的兼容矩阵
 
 ## 适用场景
 
-- 在生产环境搭建与部署 ML 训练流水线
-- 用 Airflow/Kubeflow 编排 ML 组件并追踪实验元数据
-- 从历史流水线运行恢复或预热模型
+- 将训练好的 ML 模型部署为生产流水线
+- 在团队中做实验跟踪与从上次运行恢复模型训练
+- 通过 Airflow 或 Kubeflow 编排端到端 ML 工作流
 
 ## 场景标签
 
@@ -38,20 +38,22 @@ Google 出品的基于 TensorFlow 的生产级机器学习平台 TFX：提供配
 ## 证据(README 行号)
 
 > L7: TensorFlow Extended (TFX) is a
+> L8: Google-production-scale machine learning platform based on TensorFlow. It
 > L9: provides a configuration framework to express ML pipelines consisting of TFX
+> L10: components. TFX pipelines can be orchestrated using
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tensorflow/tfx 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 2187 --> 2191
-    line [2190, 2189, 2188, 2189, 2190, 2190]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 2187 --> 2192
+    line [2190, 2189, 2188, 2189, 2190, 2191]
 ```
 
-2026-11-23 2,190 → 2026-12-22 2,190（+0）
+2026-11-24 2,190 → 2026-12-23 2,191（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `e56748b1d395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8aab79022d3a` · [字段定义](../../DATASET.md)*

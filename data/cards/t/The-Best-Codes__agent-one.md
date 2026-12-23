@@ -1,6 +1,6 @@
 # The-Best-Codes/agent-one
 
-⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/The-Best-Codes/agent-one) · [官网](https://www.agent-one.dev) · 个人维护
+⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/The-Best-Codes/agent-one) · [官网](https://www.agent-one.dev) · 个人维护
 
 **免费开源 AI agent 桌面应用：整合 MCP 扩展与 230+ 模型服务商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Best-Codes/agent-one 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-23"]
     y-axis "stars" 65 --> 74
     line [66, 67, 68, 69, 71, 72, 73, 73]
 ```
 
-2026-11-23 66 → 2026-12-22 73（+7）
+2026-11-24 66 → 2026-12-23 73（+7）
 
 
 ---

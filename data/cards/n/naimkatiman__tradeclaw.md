@@ -1,6 +1,6 @@
 # naimkatiman/tradeclaw
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
 
 **自托管交易信号研究终端：公开成本调整后的信号台账**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "naimkatiman/tradeclaw 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-20", "2026-12-23"]
     y-axis "stars" 43 --> 47
     line [44, 45, 46, 46]
 ```
 
-2026-11-23 44 → 2026-12-22 46（+2）
+2026-11-24 44 → 2026-12-23 46（+2）
 
 
 ---

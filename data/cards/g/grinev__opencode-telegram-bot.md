@@ -1,10 +1,10 @@
 # grinev/opencode-telegram-bot
 
-⭐ 1,407 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
+⭐ 1,408 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
 
-**OpenCode 的 Telegram 移动客户端：手机远程运行与监控本地 AI 编码任务**
+**OpenCode 的 Telegram 移动客户端：手机上运行并监控本地 AI 编码任务**
 
-运行于本机的 Telegram bot，作为 OpenCode CLI 的远程客户端：从手机发送提示、接收含代码文件的结果，支持会话/项目/worktree 管理、实时状态与子代理进度展示、模型切换、Plan/Build 模式、定时任务与消息队列，语音消息经 Whisper 兼容 API 转写后作为提示发送。通信仅经本地 OpenCode API 与 Telegram Bot API，不开放端口，带用户 ID 白名单。需 Node.js 22.14+ 与本机运行的 OpenCode，V1/V2 均支持，UI 多语言本地化。
+运行在本地机器上的 Telegram Bot，作为 OpenCode CLI 的远程客户端：用户从手机发送提示词、查看实时状态、切换模型、管理会话与 git worktree、审批权限交互、转录语音消息并通过 Whisper 兼容 API 提交。支持 OpenCode V1/V2，提供用户 ID 白名单、定时任务、消息队列与文件收发。安装方式为 npx 直接运行或 npm 全局安装，亦提供 Docker 容器部署（OpenCode 留在宿主机）。不开放端口，仅连接本地 OpenCode 服务与 Telegram Bot API。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 通过 Telegram 远程发送提示并接收代码文件结果，不开放端口
-- 会话/项目/worktree 管理、模型切换、Plan/Build 模式、子代理进度
-- 语音消息经 Whisper 兼容 API 转写为提示，支持定时任务与消息队列
-- 用户 ID 白名单与多语言本地化（14 种语言）
+- 远程发送编码任务并以文件形式接收完整结果
+- 实时状态：项目/worktree、模型、上下文用量与变更文件列表
+- 语音消息转录（Whisper 兼容 API）与交互式权限审批按钮
+- 定时任务、消息队列与多语言界面（含简体中文）
 
 ## 适用场景
 
-- 离开电脑时用手机向本地 OpenCode 发起并跟进编码任务
-- 通过 Telegram 审批代理的提问与权限请求
-- 为耗时编码任务设置定时或周期执行并接收通知
+- 离开电脑时用手机监控和推进 AI 编码任务
+- 远程回答 agent 提问并批准权限请求
+- 管理多个 OpenCode 项目、会话与 worktree 的切换
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `语音识别` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: OpenCode Telegram Bot is a secure Telegram client for OpenCode CLI that runs on your local machine.
 > L13: Run AI coding tasks, monitor progress, switch models, and manage sessions from your phone.
+> L36: - **Model switching** — pick models from OpenCode favorites and recent history directly in the chat (favorites are 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "grinev/opencode-telegram-bot 星数(近 22 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 1367 --> 1412
-    line [1370, 1373, 1375, 1379, 1381, 1382, 1384, 1386, 1389, 1391, 1392, 1394, 1396, 1399, 1400, 1404, 1405, 1407, 1409, 1408, 1407, 1407]
+    line [1370, 1373, 1375, 1379, 1381, 1382, 1384, 1386, 1389, 1391, 1392, 1394, 1396, 1399, 1400, 1404, 1405, 1407, 1409, 1408, 1407, 1408]
 ```
 
-2026-11-23 1,370 → 2026-12-22 1,407（+37）
+2026-11-24 1,370 → 2026-12-23 1,408（+38）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0674125ff043` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bd070ab5c26c` · [字段定义](../../DATASET.md)*

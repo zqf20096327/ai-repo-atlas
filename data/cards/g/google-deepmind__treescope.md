@@ -1,6 +1,6 @@
 # google-deepmind/treescope
 
-⭐ 486 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/google-deepmind/treescope) · [官网](https://treescope.readthedocs.io/) · 组织维护
+⭐ 486 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/treescope) · [官网](https://treescope.readthedocs.io/) · 组织维护
 
 **面向 ML 研究的交互式 HTML 渲染与张量可视化工具**
 
@@ -46,12 +46,12 @@ IPython notebook 中的交互式 HTML pretty-printer 与 N 维数组（张量）
 ```mermaid
 xychart-beta
     title "google-deepmind/treescope 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23"]
     y-axis "stars" 479 --> 487
     line [480, 481, 482, 483, 484, 485, 486, 486]
 ```
 
-2026-11-23 480 → 2026-12-22 486（+6）
+2026-11-24 480 → 2026-12-23 486（+6）
 
 
 ---

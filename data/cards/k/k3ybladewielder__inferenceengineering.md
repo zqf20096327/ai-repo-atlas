@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "k3ybladewielder/inferenceengineering 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-14 7 → 2026-12-22 7（+0）
+2026-12-14 7 → 2026-12-23 7（+0）
 
 
 ---

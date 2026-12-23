@@ -1,6 +1,6 @@
 # ruvnet/agentdb
 
-⭐ 112 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentdb) · [官网](https://ruv.io) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/ruvnet/agentdb) · [官网](https://ruv.io) · 个人维护
 
 **面向 agent 的自学习向量记忆库：单文件存储+HNSW+MCP**
 
@@ -46,12 +46,12 @@ AgentDB 是一个面向 AI agent 的向量记忆与检索库，将向量、索�
 ```mermaid
 xychart-beta
     title "ruvnet/agentdb 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-10", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 108 --> 113
-    line [109, 110, 111, 112, 112]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 108 --> 114
+    line [109, 110, 111, 112, 113]
 ```
 
-2026-11-23 109 → 2026-12-22 112（+3）
+2026-11-24 109 → 2026-12-23 113（+4）
 
 
 ---

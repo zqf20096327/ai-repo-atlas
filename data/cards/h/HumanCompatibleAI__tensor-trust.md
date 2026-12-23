@@ -46,12 +46,12 @@ Tensor Trust 网页游戏的源代码与数据清洗流水线：玩家在游戏�
 ```mermaid
 xychart-beta
     title "HumanCompatibleAI/tensor-trust 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-23"]
     y-axis "stars" 84 --> 86
     line [85, 85]
 ```
 
-2026-12-09 85 → 2026-12-22 85（+0）
+2026-12-09 85 → 2026-12-23 85（+0）
 
 
 ---

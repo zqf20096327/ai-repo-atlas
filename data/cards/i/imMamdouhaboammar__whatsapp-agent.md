@@ -1,6 +1,6 @@
 # imMamdouhaboammar/whatsapp-agent
 
-⭐ 3 · TypeScript · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/imMamdouhaboammar/whatsapp-agent) · [官网](https://immamdouhaboammar.github.io/whatsapp-agent/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **无浏览器 WhatsApp AI 客服代理与 CRM，支持自动驾驶/副驾驶/人工三模式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MPL-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

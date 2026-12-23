@@ -1,6 +1,6 @@
 # inite-ai/inite-brain-service
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护 · 中文 README
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/inite-ai/inite-brain-service) · [官网](https://brain.inite.ai) · 组织维护 · 中文 README
 
 **给 AI agent 提供双时态知识图谱长期记忆的服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "inite-ai/inite-brain-service 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-23"]
     y-axis "stars" 42 --> 46
     line [43, 44, 45, 45]
 ```
 
-2026-11-23 43 → 2026-12-22 45（+2）
+2026-11-24 43 → 2026-12-23 45（+2）
 
 
 ---

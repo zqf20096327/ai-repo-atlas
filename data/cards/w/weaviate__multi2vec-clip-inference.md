@@ -1,6 +1,6 @@
 # weaviate/multi2vec-clip-inference
 
-⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/multi2vec-clip-inference) · 组织维护
+⭐ 10 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/weaviate/multi2vec-clip-inference) · 组织维护
 
 **为 Weaviate multi2vec-clip 模块提供 CLIP 多模态向量的推理容器**
 
@@ -44,12 +44,12 @@ Weaviate multi2vec-clip 模块对应的推理服务代码：通过 Docker 构建
 ```mermaid
 xychart-beta
     title "weaviate/multi2vec-clip-inference 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

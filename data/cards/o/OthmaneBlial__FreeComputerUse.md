@@ -1,6 +1,6 @@
 # OthmaneBlial/FreeComputerUse
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
 
 **浏览器自动化 agent：任务教一次，回放零模型调用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OthmaneBlial/FreeComputerUse 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    title "OthmaneBlial/FreeComputerUse 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 5 --> 79
-    line [11, 43, 69, 70, 72, 73, 72]
+    line [11, 43, 69, 70, 72, 73, 72, 72]
 ```
 
-2026-11-23 11 → 2026-12-22 72（+61）
+2026-11-24 11 → 2026-12-23 72（+61）
 
 
 ---

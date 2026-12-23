@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MacPaw/ComposablePipelines 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    title "MacPaw/ComposablePipelines 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 28 --> 33
-    line [29, 30, 32]
+    line [29, 30, 32, 32]
 ```
 
-2026-11-23 29 → 2026-12-22 32（+3）
+2026-11-24 29 → 2026-12-23 32（+3）
 
 
 ---

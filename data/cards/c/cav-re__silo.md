@@ -1,6 +1,6 @@
 # cav-re/silo
 
-⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/cav-re/silo) · 组织维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cav-re/silo) · 组织维护
 
 **自有硬件上运行不可信代码的零信任 microVM 沙箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cav-re/silo 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-19 19 → 2026-12-22 19（+0）
+2026-12-19 19 → 2026-12-23 19（+0）
 
 
 ---

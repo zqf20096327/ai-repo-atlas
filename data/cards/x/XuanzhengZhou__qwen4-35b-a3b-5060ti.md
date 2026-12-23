@@ -1,6 +1,6 @@
 # XuanzhengZhou/qwen4-35b-a3b-5060ti
 
-⭐ 5 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/XuanzhengZhou/qwen4-35b-a3b-5060ti) · 个人维护 · 中文 README
+⭐ 6 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/XuanzhengZhou/qwen4-35b-a3b-5060ti) · 个人维护 · 中文 README
 
 **在 RTX 5060 Ti 16GB 上一键本地部署 Qwen4-35B 并提供 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XuanzhengZhou/qwen4-35b-a3b-5060ti 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-18", "2026-12-23"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-18 5 → 2026-12-22 5（+0）
+2026-12-18 5 → 2026-12-23 6（+1）
 
 
 ---

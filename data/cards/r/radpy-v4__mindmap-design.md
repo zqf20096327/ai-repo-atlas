@@ -1,6 +1,6 @@
 # radpy-v4/mindmap-design
 
-⭐ 15 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/radpy-v4/mindmap-design) · [官网](https://radpy-v4.github.io/mindmap-design/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/radpy-v4/mindmap-design) · [官网](https://radpy-v4.github.io/mindmap-design/) · 个人维护
 
 **把代码库或 Markdown 大纲生成离线交互式 HTML 思维导图的 CLI + MCP 工具**
 
@@ -47,12 +47,12 @@ Python CLI 与 MCP 服务器：扫描 Python/JS/TS/Go/Java 等代码库，生成
 ```mermaid
 xychart-beta
     title "radpy-v4/mindmap-design 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
 ```
 
-2026-12-21 15 → 2026-12-22 15（+0）
+2026-12-21 15 → 2026-12-23 17（+2）
 
 
 ---

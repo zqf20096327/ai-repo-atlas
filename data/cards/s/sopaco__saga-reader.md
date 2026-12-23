@@ -1,6 +1,6 @@
 # sopaco/saga-reader
 
-⭐ 513 · Rust · MIT · 推送 2026-07-11 · [GitHub](https://github.com/sopaco/saga-reader) · [官网](https://aiqino.netlify.app/) · 个人维护 · 中文 README
+⭐ 514 · Rust · MIT · 推送 2026-07-11 · [GitHub](https://github.com/sopaco/saga-reader) · [官网](https://aiqino.netlify.app/) · 个人维护 · 中文 README
 
 **AI 驱动的智库式互联网阅读器桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sopaco/saga-reader 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-23"]
     y-axis "stars" 512 --> 519
-    line [518, 515, 514, 513, 513]
+    line [518, 515, 514, 513, 514]
 ```
 
-2026-11-23 518 → 2026-12-22 513（-5）
+2026-11-24 518 → 2026-12-23 514（-4）
 
 
 ---

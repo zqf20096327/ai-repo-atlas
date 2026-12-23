@@ -1,6 +1,6 @@
 # techgptoffical/ITACHI
 
-⭐ 18 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/techgptoffical/ITACHI) · 个人维护
+⭐ 46 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/techgptoffical/ITACHI) · 个人维护
 
 **Windows 10/11 个人的语音/文字 AI 助手，自带密钥或离线模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "techgptoffical/ITACHI 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 16 --> 48
+    line [18, 46]
 ```
 
-2026-12-21 18 → 2026-12-22 18（+0）
+2026-12-21 18 → 2026-12-23 46（+28）
 
 
 ---

@@ -1,6 +1,6 @@
 # eye-wave/spotify-ai-blocklist
 
-⭐ 15 · JavaScript · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/eye-wave/spotify-ai-blocklist) · 个人维护
+⭐ 16 · JavaScript · GPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/eye-wave/spotify-ai-blocklist) · 个人维护
 
 **Spotify 上 AI 生成音乐账号的封锁清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "eye-wave/spotify-ai-blocklist 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

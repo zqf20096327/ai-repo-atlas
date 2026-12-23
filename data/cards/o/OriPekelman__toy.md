@@ -1,6 +1,6 @@
 # OriPekelman/toy
 
-⭐ 12 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OriPekelman/toy) · 个人维护
+⭐ 11 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/OriPekelman/toy) · 个人维护
 
 **Ruby 编写的可读 Transformer LM 框架，编译为原生二进制**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OriPekelman/toy 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 11（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sparelay/sparelay
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sparelay/sparelay) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管搜索网关：为 OpenWebUI、LLM agent 与 RAG 聚合搜索 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

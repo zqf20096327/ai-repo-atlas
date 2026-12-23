@@ -1,6 +1,6 @@
 # scientist42-lab/rooflab
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
 
 **GPU/CPU 推理工作负载的 roofline 测量与 A/B 基准 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "scientist42-lab/rooflab 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-09", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-09 3 → 2026-12-22 3（+0）
+2026-12-09 3 → 2026-12-23 6（+3）
 
 
 ---

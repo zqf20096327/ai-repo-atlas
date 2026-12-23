@@ -1,6 +1,6 @@
 # js-lee-AI/awesome-llm-agent-papers
 
-⭐ 125 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
+⭐ 125 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
 
 **LLM agent 研究论文策展清单：按功能分类的阅读列表**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "js-lee-AI/awesome-llm-agent-papers 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-19", "2026-12-20", "2026-12-22"]
+    title "js-lee-AI/awesome-llm-agent-papers 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 114 --> 126
-    line [115, 117, 119, 122, 123, 124, 125]
+    line [115, 117, 119, 122, 123, 124, 125, 125]
 ```
 
-2026-11-23 115 → 2026-12-22 125（+10）
+2026-11-24 115 → 2026-12-23 125（+10）
 
 
 ---

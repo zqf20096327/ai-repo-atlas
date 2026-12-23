@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhengbrody/multimodal-rag-system 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "zhengbrody/multimodal-rag-system 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 40 --> 43
-    line [41, 42]
+    line [41, 42, 42]
 ```
 
-2026-11-23 41 → 2026-12-22 42（+1）
+2026-11-24 41 → 2026-12-23 42（+1）
 
 
 ---

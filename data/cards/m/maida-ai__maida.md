@@ -1,6 +1,6 @@
 # maida-ai/maida
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/maida-ai/maida) · [官网](https://maida.ai) · 组织维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/maida-ai/maida) · [官网](https://maida.ai) · 组织维护
 
 **AI agent 行为回归门禁：合并前检查 agent 变更是否破坏行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "maida-ai/maida 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-23 32 → 2026-12-22 32（+0）
+2026-11-24 32 → 2026-12-23 32（+0）
 
 
 ---

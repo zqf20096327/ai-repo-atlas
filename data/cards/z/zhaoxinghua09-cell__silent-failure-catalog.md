@@ -1,6 +1,6 @@
 # zhaoxinghua09-cell/silent-failure-catalog
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/zhaoxinghua09-cell/silent-failure-catalog) · [官网](https://zhaoxinghua09-cell.github.io/silent-failure-catalog/) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/zhaoxinghua09-cell/silent-failure-catalog) · [官网](https://zhaoxinghua09-cell.github.io/silent-failure-catalog/) · 个人维护 · 中文 README
 
 **面向 CI/测试/数据管道/Agent 的静默失效模式编目与检测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhaoxinghua09-cell/silent-failure-catalog 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-10-27", "2026-11-02", "2026-11-06", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 4, 7, 5, 10, 10]
+    x-axis ["2026-10-18", "2026-10-24", "2026-10-27", "2026-11-02", "2026-11-06", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 4, 7, 5, 10, 11]
 ```
 
-2026-10-18 4 → 2026-12-22 10（+6）
+2026-10-18 4 → 2026-12-23 11（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # 47thtechcorner/RayCodes_NvidiaDory
 
-⭐ 3 · HTML · 推送 2026-11-06 · [GitHub](https://github.com/47thtechcorner/RayCodes_NvidiaDory) · [官网](https://youtu.be/7QJz4u0cjsE) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 NVIDIA Dory 4B 模型的本地代码审计/抽取生产流水线**
 

@@ -1,6 +1,6 @@
 # localstack-ai/locira
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/localstack-ai/locira) · 组织维护
+⭐ 9 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/localstack-ai/locira) · 组织维护
 
 **给 AI agent 提供本地 CPU 运行的认知记忆引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "localstack-ai/locira 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 3 --> 10
+    line [4, 9]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # tinker495/JAxtar
 
-⭐ 52 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tinker495/JAxtar) · 个人维护
 
 **面向神经启发式搜索研究的纯 JAX GPU 批量 A* & Q* 求解器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tinker495/JAxtar 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-23 52 → 2026-12-22 52（+0）
+2026-11-24 52 → 2026-12-23 52（+0）
 
 
 ---

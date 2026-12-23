@@ -1,6 +1,6 @@
 # hoangsonww/AI-News-Briefing
 
-⭐ 45 · Shell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/hoangsonww/AI-News-Briefing) · [官网](https://hoangsonww.github.io/AI-News-Briefing/) · 个人维护
+⭐ 45 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hoangsonww/AI-News-Briefing) · [官网](https://hoangsonww.github.io/AI-News-Briefing/) · 个人维护
 
 **每日自动搜集 AI 新闻并生成简报投递到 Notion/Slack 的流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/AI-News-Briefing 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-23 45 → 2026-12-22 45（+0）
+2026-11-24 45 → 2026-12-23 45（+0）
 
 
 ---

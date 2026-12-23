@@ -1,6 +1,6 @@
 # OpenVanguard/remma-o1
 
-⭐ 35 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OpenVanguard/remma-o1) · [官网](https://remma-o1-landing-page.vercel.app/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-05-25 · [GitHub](https://github.com/OpenVanguard/remma-o1) · [官网](https://remma-o1-landing-page.vercel.app/) · 组织维护
 
 **1.17B 参数开源小语言模型（从零用 PyTorch 构建）**
 
@@ -45,12 +45,12 @@ OpenVanguard 发起的开源小语言模型项目，参数量 1177.79M，用 PyT
 ```mermaid
 xychart-beta
     title "OpenVanguard/remma-o1 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-23 35 → 2026-12-22 35（+0）
+2026-11-24 35 → 2026-12-23 36（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Beovulfo/herd-sdlc
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Beovulfo/herd-sdlc) · [官网](https://github.com/Beovulfo/herd-sdlc/wiki/Quickstart) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Beovulfo/herd-sdlc) · [官网](https://github.com/Beovulfo/herd-sdlc/wiki/Quickstart) · 个人维护
 
 **给 Claude Code/Codex 装的 SDLC 插件：给目标，返回代码加可运行验证证据**
 
@@ -45,12 +45,12 @@ Herd 是面向 Claude Code 与 Codex 的插件，把软件开发流程交给 age
 ```mermaid
 xychart-beta
     title "Beovulfo/herd-sdlc 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-22 3（+0）
+2026-12-12 3 → 2026-12-23 3（+0）
 
 
 ---

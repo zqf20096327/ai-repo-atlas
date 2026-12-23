@@ -1,6 +1,6 @@
 # czg1225/PEAR-Go
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
+⭐ 78 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
 
 **面向机器人操作研究者的低成本强化学习 robot-use agent 训练框架**
 
@@ -44,13 +44,13 @@ PEAR-Go 是一个直接控制机械臂的 robot-use agent 训练与评测框架�
 
 ```mermaid
 xychart-beta
-    title "czg1225/PEAR-Go 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 50 --> 78
-    line [52, 58, 65, 76]
+    title "czg1225/PEAR-Go 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 50 --> 80
+    line [52, 58, 65, 76, 78]
 ```
 
-2026-12-19 52 → 2026-12-22 76（+24）
+2026-12-19 52 → 2026-12-23 78（+26）
 
 
 ---

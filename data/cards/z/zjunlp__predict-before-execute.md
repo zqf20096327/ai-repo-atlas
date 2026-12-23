@@ -1,6 +1,6 @@
 # zjunlp/predict-before-execute
 
-⭐ 28 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/zjunlp/predict-before-execute) · 组织维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-07-07 · [GitHub](https://github.com/zjunlp/predict-before-execute) · 组织维护 · 中文 README
 
 **论文官方实现：用 LLM 预测 ML 代理方案性能，免物理执行**
 
@@ -46,12 +46,12 @@ ACL 2026 论文的官方代码与数据仓库：提出 Data-centric Solution Pre
 ```mermaid
 xychart-beta
     title "zjunlp/predict-before-execute 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 24 --> 29
-    line [26, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 24 --> 31
+    line [26, 25, 26, 27, 28, 30]
 ```
 
-2026-11-23 26 → 2026-12-22 28（+2）
+2026-11-24 26 → 2026-12-23 30（+4）
 
 
 ---

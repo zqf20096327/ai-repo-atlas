@@ -1,6 +1,6 @@
 # ayushcmd/cargo-vision-ai
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/cargo-vision-ai) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/ayushcmd/cargo-vision-ai) · 个人维护
 
 **铁路货车视频的本地视觉检测平台：识别车号与缺陷**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ayushcmd/cargo-vision-ai 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 40, 40]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 38 --> 42
+    line [40, 39, 40, 41]
 ```
 
-2026-11-23 40 → 2026-12-22 40（+0）
+2026-11-24 40 → 2026-12-23 41（+1）
 
 
 ---

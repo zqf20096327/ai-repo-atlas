@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-extension
 
-⭐ 250 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
+⭐ 250 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
 
 **连接 AnythingLLM 的浏览器伴侣扩展：与任意页面对话**
 
@@ -46,12 +46,12 @@ AnythingLLM 的浏览器伴侣扩展，将当前标签页内容一键作为上�
 ```mermaid
 xychart-beta
     title "Mintplex-Labs/anythingllm-extension 星数(近 13 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-23"]
     y-axis "stars" 239 --> 251
     line [240, 242, 243, 242, 243, 244, 243, 244, 246, 248, 249, 250, 250]
 ```
 
-2026-11-23 240 → 2026-12-22 250（+10）
+2026-11-24 240 → 2026-12-23 250（+10）
 
 
 ---

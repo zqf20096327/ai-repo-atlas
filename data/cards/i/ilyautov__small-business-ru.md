@@ -1,6 +1,6 @@
 # ilyautov/small-business-ru
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ilyautov/small-business-ru) · [官网](https://small-business-ru.aifrontier.tech/) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ilyautov/small-business-ru) · [官网](https://small-business-ru.aifrontier.tech/) · 个人维护
 
 **面向俄罗斯小微企业经营者的 34 个 AI agent 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ilyautov/small-business-ru 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-22"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-05", "2026-12-23"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 41, 42, 43]
 ```
 
-2026-11-23 39 → 2026-12-22 42（+3）
+2026-11-24 39 → 2026-12-23 43（+4）
 
 
 ---

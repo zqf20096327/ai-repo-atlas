@@ -1,6 +1,6 @@
 # IBM/unitxt
 
-⭐ 215 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/IBM/unitxt) · [官网](https://www.unitxt.ai) · 组织维护
+⭐ 216 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/IBM/unitxt) · [官网](https://www.unitxt.ai) · 组织维护
 
 **企业级 AI 评测 Python 库：统一评测文本/表格/视觉/语音/代码**
 
@@ -45,12 +45,12 @@ IBM 维护的 Python 评测库，提供命令行评测工具、Python API（eval
 ```mermaid
 xychart-beta
     title "IBM/unitxt 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 214 --> 216
-    line [215, 215]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 214 --> 217
+    line [215, 216]
 ```
 
-2026-11-23 215 → 2026-12-22 215（+0）
+2026-11-24 215 → 2026-12-23 216（+1）
 
 
 ---

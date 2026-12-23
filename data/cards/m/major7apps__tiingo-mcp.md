@@ -1,6 +1,6 @@
 # major7apps/tiingo-mcp
 
-⭐ 13 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/major7apps/tiingo-mcp) · [官网](https://crates.io/crates/tiingo-mcp) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/major7apps/tiingo-mcp) · [官网](https://crates.io/crates/tiingo-mcp) · 组织维护
 
 **Rust 编写的 Tiingo 金融数据 MCP 服务器（38 个工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "major7apps/tiingo-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

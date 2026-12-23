@@ -1,6 +1,6 @@
 # chavaliadi/devlog
 
-⭐ 13 · TypeScript · 推送 2026-09-10 · [GitHub](https://github.com/chavaliadi/devlog) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-09-10 · [GitHub](https://github.com/chavaliadi/devlog) · 个人维护
 
 **把开发者 commit 历史编译成日志、技能画像与简历条目的平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chavaliadi/devlog 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-16", "2026-12-23"]
+    y-axis "stars" 12 --> 22
+    line [13, 21]
 ```
 
-2026-12-16 13 → 2026-12-22 13（+0）
+2026-12-16 13 → 2026-12-23 21（+8）
 
 
 ---

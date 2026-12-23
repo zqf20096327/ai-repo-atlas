@@ -1,6 +1,6 @@
 # youichi-uda/blender-mcp-pro
 
-⭐ 35 · Python · 推送 2026-12-16 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
+⭐ 35 · Python · 推送 2026-12-22 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
 
 **让 Claude/Cursor/Windsurf 经 MCP 自然语言操作 Blender 的付费服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "youichi-uda/blender-mcp-pro 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 35（+1）
 
 
 ---

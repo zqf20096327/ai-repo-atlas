@@ -1,6 +1,6 @@
 # vladsh18/claude-freehand
 
-⭐ 7 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/vladsh18/claude-freehand) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vladsh18/claude-freehand) · 个人维护
 
 **以单个 bash 工具运行 Claude Code 的极简 shell 封装**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vladsh18/claude-freehand 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-23"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-14 6 → 2026-12-22 7（+1）
+2026-12-14 6 → 2026-12-23 7（+1）
 
 
 ---

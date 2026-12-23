@@ -1,6 +1,6 @@
 # Aiden-ML/Vector-RAG
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Aiden-ML/Vector-RAG) · [官网](https://vector.z-space.online/) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Aiden-ML/Vector-RAG) · [官网](https://vector.z-space.online/) · 个人维护 · 中文 README
 
 **可自托管的企业知识库与数据问答工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aiden-ML/Vector-RAG 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1 --> 32
-    line [3, 6, 11, 17, 23, 26, 30]
+    title "Aiden-ML/Vector-RAG 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 38
+    line [3, 6, 11, 17, 23, 26, 30, 35]
 ```
 
-2026-12-16 3 → 2026-12-22 30（+27）
+2026-12-16 3 → 2026-12-23 35（+32）
 
 
 ---

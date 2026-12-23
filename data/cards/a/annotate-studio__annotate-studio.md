@@ -1,6 +1,6 @@
 # annotate-studio/annotate-studio
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/annotate-studio/annotate-studio) · 个人维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/annotate-studio/annotate-studio) · 个人维护
 
 **本地优先的桌面学习工作台：阅读、笔记、闪卡与可选 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "annotate-studio/annotate-studio 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 25（+1）
 
 
 ---

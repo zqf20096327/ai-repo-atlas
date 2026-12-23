@@ -1,6 +1,6 @@
 # EpistasisLab/ASAREE
 
-⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/EpistasisLab/ASAREE) · 组织维护
+⭐ 11 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/EpistasisLab/ASAREE) · 组织维护
 
 **以实验设计方法运行 LLM agent 团队的可视化实验平台**
 
@@ -46,12 +46,12 @@ ASAREE 是一个在可视化协议画布上搭建 agent 流水线并按析因实
 ```mermaid
 xychart-beta
     title "EpistasisLab/ASAREE 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-16", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-10 10 → 2026-12-22 11（+1）
+2026-12-10 10 → 2026-12-23 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Gabson0x/offsec-browser
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gabson0x/offsec-browser) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gabson0x/offsec-browser) · 个人维护
 
 **面向 AI agent 的渗透测试 Chrome MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gabson0x/offsec-browser 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 25 --> 44
+    line [26, 43]
 ```
 
-2026-12-21 26 → 2026-12-22 26（+0）
+2026-12-21 26 → 2026-12-23 43（+17）
 
 
 ---

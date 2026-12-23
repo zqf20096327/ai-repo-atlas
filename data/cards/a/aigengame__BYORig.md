@@ -1,6 +1,6 @@
 # aigengame/BYORig
 
-⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aigengame/BYORig) · [官网](https://aigengame.xyz/byorig/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aigengame/BYORig) · [官网](https://aigengame.xyz/byorig/) · 个人维护 · 中文 README
 
 **多视角 2D 图转游戏可用 3D 资产与绑定流水线**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aigengame/BYORig 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 2 --> 15
-    line [3, 4, 9, 14]
+    title "aigengame/BYORig 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 16
+    line [3, 4, 9, 14, 15]
 ```
 
-2026-12-12 3 → 2026-12-22 14（+11）
+2026-12-12 3 → 2026-12-23 15（+12）
 
 
 ---

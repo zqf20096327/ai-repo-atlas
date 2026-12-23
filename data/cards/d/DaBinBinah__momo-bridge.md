@@ -1,6 +1,6 @@
 # DaBinBinah/momo-bridge
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DaBinBinah/momo-bridge) · [官网](https://x.com/yedabinbinah) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DaBinBinah/momo-bridge) · [官网](https://x.com/yedabinbinah) · 个人维护 · 中文 README
 
 **把 Momo 私人助手转成 OpenAI 兼容接口的反代插件**
 
@@ -46,12 +46,12 @@ hey-momo 的非官方反代插件，通过 Momo 网页端接口把用户的 Momo
 ```mermaid
 xychart-beta
     title "DaBinBinah/momo-bridge 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 5（+2）
 
 
 ---

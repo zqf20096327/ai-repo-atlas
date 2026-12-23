@@ -1,6 +1,6 @@
 # JaJum/agentic-rag-ecommerce
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JaJum/agentic-rag-ecommerce) · 个人维护 · 中文 README
 
 **电商智能客服 Agent 原型：工具编排 RAG 问答与轨迹回放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JaJum/agentic-rag-ecommerce 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [4, 3, 4, 4]
 ```
 
-2026-12-09 4 → 2026-12-22 4（+0）
+2026-12-09 4 → 2026-12-23 4（+0）
 
 
 ---

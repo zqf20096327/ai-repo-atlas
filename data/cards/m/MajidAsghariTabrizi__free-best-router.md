@@ -1,6 +1,6 @@
 # MajidAsghariTabrizi/free-best-router
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/MajidAsghariTabrizi/free-best-router) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MajidAsghariTabrizi/free-best-router) · 个人维护
 
 **自托管路由网关：自动发现并路由请求到最佳免费 AI 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MajidAsghariTabrizi/free-best-router 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-10-18", "2026-12-14", "2026-12-23"]
     y-axis "stars" 2 --> 11
     line [3, 10, 10]
 ```
 
-2026-10-18 3 → 2026-12-22 10（+7）
+2026-10-18 3 → 2026-12-23 10（+7）
 
 
 ---

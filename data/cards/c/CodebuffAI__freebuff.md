@@ -1,6 +1,6 @@
 # CodebuffAI/freebuff
 
-⭐ 15,016 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/CodebuffAI/freebuff) · [官网](https://freebuff.com) · 组织维护
+⭐ 15,055 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CodebuffAI/freebuff) · [官网](https://freebuff.com) · 组织维护
 
 **广告支持的免费 AI 编码 Agent：桌面/CLI/浏览器多端使用**
 
@@ -45,13 +45,13 @@ Freebuff 提供多个入口使用 AI 编码 Agent：桌面应用（macOS/Windows
 
 ```mermaid
 xychart-beta
-    title "CodebuffAI/freebuff 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 14689 --> 15045
-    line [14718, 14743, 14809, 14858, 14911, 14955, 15016]
+    title "CodebuffAI/freebuff 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 14685 --> 15088
+    line [14718, 14743, 14809, 14858, 14911, 14955, 15016, 15055]
 ```
 
-2026-12-16 14,718 → 2026-12-22 15,016（+298）
+2026-12-16 14,718 → 2026-12-23 15,055（+337）
 
 
 ---

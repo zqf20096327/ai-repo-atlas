@@ -46,12 +46,12 @@ Conformal Tights 是一个 Python 包，导出两个组件：scikit-learn 元估
 ```mermaid
 xychart-beta
     title "superlinear-ai/conformal-tights 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
     y-axis "stars" 118 --> 121
     line [119, 120, 120]
 ```
 
-2026-11-23 119 → 2026-12-22 120（+1）
+2026-11-24 119 → 2026-12-23 120（+1）
 
 
 ---

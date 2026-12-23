@@ -1,6 +1,6 @@
 # zorost/AI-Engineering-Lab
 
-⭐ 286 · Jupyter Notebook · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zorost/AI-Engineering-Lab) · [官网](https://zorost.com/ai-engineering-lab) · 组织维护
+⭐ 283 · Jupyter Notebook · MIT · 推送 2026-08-17 · [GitHub](https://github.com/zorost/AI-Engineering-Lab) · [官网](https://zorost.com/ai-engineering-lab) · 组织维护
 
 **24 周 AI 工程自学课程：从 Python 到 LLM、Agent 与云平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zorost/AI-Engineering-Lab 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 282 --> 323
-    line [320, 314, 315, 316, 317, 318, 319, 320, 288, 285, 286, 286]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 280 --> 323
+    line [320, 314, 315, 316, 317, 318, 319, 320, 288, 285, 286, 283]
 ```
 
-2026-11-23 320 → 2026-12-22 286（-34）
+2026-11-24 320 → 2026-12-23 283（-37）
 
 
 ---

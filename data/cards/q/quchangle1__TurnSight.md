@@ -1,6 +1,6 @@
 # quchangle1/TurnSight
 
-⭐ 11 · Python · 推送 2026-08-05 · [GitHub](https://github.com/quchangle1/TurnSight) · 个人维护
+⭐ 11 · Python · 推送 2026-12-22 · [GitHub](https://github.com/quchangle1/TurnSight) · 个人维护
 
 **工具集成推理训练方法的论文官方实现与模型发布**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "quchangle1/TurnSight 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # trustabl/agent-reliability-analyzer
 
-⭐ 94 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/trustabl/agent-reliability-analyzer) · [官网](https://www.trustabl.ai/products/) · 组织维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/trustabl/agent-reliability-analyzer) · [官网](https://www.trustabl.ai/products/) · 组织维护
 
 **AI agent 代码可靠性扫描器：生产前发现并修复 agent 缺陷**
 
@@ -47,12 +47,12 @@ Trustabl 出品的开源确定性静态分析工具，扫描 agent 仓库中导�
 ```mermaid
 xychart-beta
     title "trustabl/agent-reliability-analyzer 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-23"]
     y-axis "stars" 89 --> 96
     line [90, 95, 94, 94]
 ```
 
-2026-11-23 90 → 2026-12-22 94（+4）
+2026-11-24 90 → 2026-12-23 94（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # PerryLink/dsh-lsp-actions
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供 8 个 LSP 读写工具的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-lsp-actions 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23"]
     y-axis "stars" 41 --> 46
     line [42, 43, 44, 43, 44, 45, 44, 44]
 ```
 
-2026-11-23 42 → 2026-12-22 44（+2）
+2026-11-24 42 → 2026-12-23 44（+2）
 
 
 ---

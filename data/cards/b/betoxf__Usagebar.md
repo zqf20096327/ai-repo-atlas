@@ -1,6 +1,6 @@
 # betoxf/Usagebar
 
-⭐ 23 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
+⭐ 23 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/betoxf/Usagebar) · [官网](https://bullfighterstudio.com/usagebar) · 个人维护
 
 **macOS 菜单栏应用：集中显示 AI 编码工具的用量额度与重置时间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "betoxf/Usagebar 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 15 --> 24
     line [16, 19, 21, 22, 23, 23]
 ```
 
-2026-11-23 16 → 2026-12-22 23（+7）
+2026-11-24 16 → 2026-12-23 23（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIStoryBuilders/AIStoryBuilders
 
-⭐ 73 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
+⭐ 73 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
 
 **小说写作应用：用自备 LLM 密钥改写、续写并管理故事**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIStoryBuilders/AIStoryBuilders 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-23 73 → 2026-12-22 73（+0）
+2026-11-24 73 → 2026-12-23 73（+0）
 
 
 ---

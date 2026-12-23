@@ -1,6 +1,6 @@
 # render-examples/hermes-render
 
-⭐ 10 · MIT · 推送 2026-05-27 · [GitHub](https://github.com/render-examples/hermes-render) · 组织维护
+⭐ 10 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/render-examples/hermes-render) · 组织维护
 
 **一键在 Render 上部署 Hermes Agent 的 Docker 模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "render-examples/hermes-render 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 10（+0）
+2026-11-24 10 → 2026-12-23 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction
 
-⭐ 640 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction) · 个人维护
+⭐ 641 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction) · 个人维护
 
 **为个人用户将银行账单 PDF 自动化抽取入库并做财务分析与问答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 634 --> 641
-    line [635, 636, 637, 638, 639, 640, 640]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 634 --> 642
+    line [635, 636, 637, 638, 639, 640, 641]
 ```
 
-2026-11-23 635 → 2026-12-22 640（+5）
+2026-11-24 635 → 2026-12-23 641（+6）
 
 
 ---

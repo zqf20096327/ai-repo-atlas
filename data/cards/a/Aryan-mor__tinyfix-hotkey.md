@@ -1,6 +1,6 @@
 # Aryan-mor/tinyfix-hotkey
 
-⭐ 7 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Aryan-mor/tinyfix-hotkey) · [官网](https://aryanmoradi.com/work/tinyfix) · 个人维护
+⭐ 8 · C# · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Aryan-mor/tinyfix-hotkey) · [官网](https://aryanmoradi.com/work/tinyfix) · 个人维护
 
 **给终端用户一键修正/翻译/改写所选文本的系统托盘工具**
 
@@ -46,12 +46,12 @@ C#/Avalonia 编写的桌面工具：在任何应用中选中文字后按快捷�
 ```mermaid
 xychart-beta
     title "Aryan-mor/tinyfix-hotkey 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7, 7]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 7, 8]
 ```
 
-2026-11-26 3 → 2026-12-22 7（+4）
+2026-11-26 3 → 2026-12-23 8（+5）
 
 
 ---

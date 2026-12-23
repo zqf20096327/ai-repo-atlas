@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation
 
-⭐ 128 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation) · 组织维护
+⭐ 128 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation) · 组织维护
 
 **为 ROS 2 开发者提供 GPU 加速的语义图像分割推理包**
 
@@ -45,12 +45,12 @@ Isaac ROS Image Segmentation 提供 ROS 2 软件包，对输入图像逐像素�
 ```mermaid
 xychart-beta
     title "NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 127 --> 129
     line [128, 128]
 ```
 
-2026-11-23 128 → 2026-12-22 128（+0）
+2026-11-24 128 → 2026-12-23 128（+0）
 
 
 ---

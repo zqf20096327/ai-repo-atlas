@@ -1,6 +1,6 @@
 # drobins25/craft
 
-⭐ 86 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
+⭐ 86 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
 **面向 Claude Code 用户的插件：先问产品问题再规划、构建并测试功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "drobins25/craft 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-23"]
     y-axis "stars" 73 --> 87
     line [74, 81, 85, 86, 86]
 ```
 
-2026-11-23 74 → 2026-12-22 86（+12）
+2026-11-24 74 → 2026-12-23 86（+12）
 
 
 ---

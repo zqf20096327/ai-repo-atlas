@@ -1,6 +1,6 @@
 # test-bit-sys/darja-nlp-kit
 
-⭐ 7 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/test-bit-sys/darja-nlp-kit) · [官网](https://test-bit-sys.github.io/darja-nlp-kit/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/test-bit-sys/darja-nlp-kit) · [官网](https://test-bit-sys.github.io/darja-nlp-kit/) · 个人维护
 
 **面向阿尔及利亚开发者的确定性达里贾语 NLP 引擎与知识库工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "test-bit-sys/darja-nlp-kit 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 4 --> 13
+    line [5, 6, 7, 12]
 ```
 
-2026-12-18 5 → 2026-12-22 7（+2）
+2026-12-18 5 → 2026-12-23 12（+7）
 
 
 ---

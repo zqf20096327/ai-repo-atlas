@@ -1,6 +1,6 @@
 # milvus-io/milvus-proto
 
-⭐ 50 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/milvus-io/milvus-proto) · 组织维护
+⭐ 50 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/milvus-io/milvus-proto) · 组织维护
 
 **Milvus 各 SDK 间共享 protobuf 接口定义的仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-proto 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 48 --> 51
     line [49, 50, 50]
 ```
 
-2026-11-23 49 → 2026-12-22 50（+1）
+2026-11-24 49 → 2026-12-23 50（+1）
 
 
 ---

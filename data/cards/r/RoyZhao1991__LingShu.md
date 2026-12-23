@@ -46,12 +46,12 @@ Apache-2.0 的 macOS 原生执行 agent，位于 Codex / Claude Code 类别：�
 ```mermaid
 xychart-beta
     title "RoyZhao1991/LingShu 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

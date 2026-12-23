@@ -1,6 +1,6 @@
 # mikjee/warpdrv
 
-⭐ 141 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/mikjee/warpdrv) · 个人维护
+⭐ 142 · TypeScript · NOASSERTION · 推送 2026-11-02 · [GitHub](https://github.com/mikjee/warpdrv) · 个人维护
 
 **本地 LLM 服务器管理与聊天工具箱：管理 llama.cpp 后端并对话**
 
@@ -46,12 +46,12 @@ Tauri 桌面应用（Rust 壳 + Node.js 服务端 + React 前端），用于启�
 ```mermaid
 xychart-beta
     title "mikjee/warpdrv 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 139 --> 142
-    line [140, 141, 141]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 139 --> 143
+    line [140, 141, 142]
 ```
 
-2026-11-23 140 → 2026-12-22 141（+1）
+2026-11-24 140 → 2026-12-23 142（+2）
 
 
 ---

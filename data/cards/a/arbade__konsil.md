@@ -1,6 +1,6 @@
 # arbade/konsil
 
-⭐ 19 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/arbade/konsil) · 个人维护
+⭐ 20 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/arbade/konsil) · 个人维护
 
 **给患者与临床者的 AI 多专科会诊板：产出带引证、保留异议的病例讨论纪要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "arbade/konsil 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-25 17 → 2026-12-22 19（+2）
+2026-11-25 17 → 2026-12-23 20（+3）
 
 
 ---

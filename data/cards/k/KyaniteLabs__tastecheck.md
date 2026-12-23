@@ -45,13 +45,13 @@ TasteCheck 以 Markdown 形式的 20 个技能（skills）供编码 agent 读取
 
 ```mermaid
 xychart-beta
-    title "KyaniteLabs/tastecheck 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-21", "2026-12-22"]
+    title "KyaniteLabs/tastecheck 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15]
+    line [12, 13, 14, 15, 15]
 ```
 
-2026-11-23 12 → 2026-12-22 15（+3）
+2026-11-24 12 → 2026-12-23 15（+3）
 
 
 ---

@@ -45,12 +45,12 @@ Google A2UI 规范的 Ruby/Rails 移植，基于 DSPy.rb 与 Turbo Streams 实�
 ```mermaid
 xychart-beta
     title "vicentereig/a2ui-rails 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-23 13 → 2026-12-22 14（+1）
+2026-11-24 13 → 2026-12-23 14（+1）
 
 
 ---

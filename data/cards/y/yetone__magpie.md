@@ -1,10 +1,10 @@
 # yetone/magpie
 
-⭐ 51,038 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护 · 中文 README
+⭐ 51,317 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yetone/magpie) · [官网](https://usemagpie.ai) · 个人维护
 
-**把多个订阅计划汇聚为本地网关，供任意 agent 共用**
+**把多个付费订阅池化为本地网关，供任意 AI agent 使用**
 
-magpie 是一个本地应用与本地网关：将用户已付费的 Claude、ChatGPT、GitHub Copilot、GLM Coding Plan、Kimi Code 等订阅与 API key 汇聚到 127.0.0.1:3425 的网关，网关支持 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议并相互转换（含流式、工具调用、推理）。它改写 agent 自身配置中的 key/base URL，使其可选用任一模型；配额用尽时按路由组在账户/模型间故障转移。提供可选的本地隐私掩码（默认关闭），在请求离开本机前遮蔽密钥与邮箱。支持 CLI、TUI、菜单栏、web UI、Docker 与 Termux 运行。
+magpie 是一个本地网关应用：将用户付费的 Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等订阅计划聚合到 127.0.0.1:3425 端口，供 Claude Code、Codex、Claude Desktop 等约百个 agent 调用。核心机制包括：一个账号配额耗尽后自动切换到下一个账号或模型的故障转移、smart/order/rotate/usage/pace 五种路由分组模式、可选的本地隐私脱敏（默认关闭）、订阅账号自动发现。支持 macOS/Windows/Linux/Docker/Termux，提供 GUI、TUI、CLI 多形态。适合同时使用多个 agent 和多个付费计划的用户。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ magpie 是一个本地应用与本地网关：将用户已付费的 Claude、Cha
 
 ## 能力要点
 
-- 本地网关在 OpenAI/Anthropic/Gemini 协议间翻译（含流式、工具调用、推理）
-- 多账户故障转移与 smart/order/rotate/usage/pace 五种路由组模式
-- 本地隐私掩码：密钥、邮箱等在请求发出前被占位符替换并在回复中还原
-- 列表式改写 agent 配置文件，保留原有注释、顺序与格式
+- 本地网关支持 OpenAI Chat/Responses、Anthropic Messages 和 Gemini 协议互译
+- 路由分组提供 smart/order/rotate/usage/pace 五种配额切换模式
+- 可选本地隐私脱敏：密钥、密码、邮箱在本机替换后发出、回复中还原
+- 提供 GUI、菜单栏、TUI、web UI 和 CLI 多种运行形态
 
 ## 适用场景
 
-- 在 Claude Code 上使用 ChatGPT Pro 订阅的模型
-- 某个订阅配额耗尽时自动切换到下一个账户或模型
-- 阻止 prompt 中的密钥与邮箱发送到厂商服务器
-- 用一套配置在多个 agent 间统一切换模型
+- 在 Claude Code 里使用 ChatGPT Pro 或 GLM Coding Plan 的额度
+- 一个账号或模型配额用完后自动切换到下一个
+- 把提示词中的密钥和敏感信息在本机脱敏后再发给厂商
+- 为多个 agent 统一管理和切换模型配置
 
 ## 场景标签
 
@@ -44,22 +44,22 @@ magpie 是一个本地应用与本地网关：将用户已付费的 Claude、Cha
 
 ## 证据(README 行号)
 
-> L27: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
-> L77: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L36: Runs on macOS, Windows and Linux (menu bar app, window, TUI, web UI and CLI), in Docker, and on Termux.
+> L28: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
+> L78: The gateway at `127.0.0.1:3425` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
+> L80:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:3425, which routes them thr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "yetone/magpie 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 38912 --> 52140
-    line [40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723, 45983, 46204, 46660, 47322, 47730, 47981, 48182, 48493, 48997, 49261, 49870, 50212, 50458, 50700, 51038]
+    title "yetone/magpie 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 38884 --> 52447
+    line [40014, 40485, 41464, 42006, 42510, 42860, 43214, 43855, 44739, 45268, 45723, 45983, 46204, 46660, 47322, 47730, 47981, 48182, 48493, 48997, 49261, 49870, 50212, 50458, 50700, 51038, 51317]
 ```
 
-2026-11-23 40,014 → 2026-12-22 51,038（+11,024）
+2026-11-24 40,014 → 2026-12-23 51,317（+11,303）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `31245acd414f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a8386a867a26` · [字段定义](../../DATASET.md)*

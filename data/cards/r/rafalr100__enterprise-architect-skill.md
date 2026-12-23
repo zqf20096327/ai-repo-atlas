@@ -1,6 +1,6 @@
 # rafalr100/enterprise-architect-skill
 
-⭐ 12 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
+⭐ 13 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
 
 **让 Claude 以企业架构师身份产出架构文档的 Claude Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rafalr100/enterprise-architect-skill 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-09 10 → 2026-12-22 12（+2）
+2026-12-09 10 → 2026-12-23 13（+3）
 
 
 ---

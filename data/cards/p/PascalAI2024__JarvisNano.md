@@ -1,6 +1,6 @@
 # PascalAI2024/JarvisNano
 
-⭐ 11 · C · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/PascalAI2024/JarvisNano) · [官网](https://pascalai2024.github.io/JarvisNano/) · 个人维护
+⭐ 11 · C · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PascalAI2024/JarvisNano) · [官网](https://pascalai2024.github.io/JarvisNano/) · 个人维护
 
 **面向 Waveshare ESP32-S3 AMOLED 开发板的语音优先桌面 AI 伴侣固件**
 
@@ -45,12 +45,12 @@ JarvisNano 将 Waveshare ESP32-S3-Touch-AMOLED-1.75C 开发板固化为独立运
 ```mermaid
 xychart-beta
     title "PascalAI2024/JarvisNano 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-22 11（+1）
+2026-11-26 10 → 2026-12-23 11（+1）
 
 
 ---

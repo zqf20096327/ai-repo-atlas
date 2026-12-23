@@ -1,6 +1,6 @@
 # XvHaoR/paper-translation-master
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/XvHaoR/paper-translation-master) · 个人维护 · 中文 README
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/XvHaoR/paper-translation-master) · 个人维护 · 中文 README
 
 **Zotero 论文阅读插件：OCR 识别与大模型翻译段落对照**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XvHaoR/paper-translation-master 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 4 --> 14
-    line [5, 6, 7, 8, 9, 10, 12, 13, 13]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 4 --> 15
+    line [5, 6, 7, 8, 9, 10, 12, 13, 14]
 ```
 
-2026-11-23 5 → 2026-12-22 13（+8）
+2026-11-24 5 → 2026-12-23 14（+9）
 
 
 ---

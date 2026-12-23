@@ -1,6 +1,6 @@
 # SoftwareLogico/sot-cli
 
-⭐ 40 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SoftwareLogico/sot-cli) · [官网](https://www.linkedin.com/in/ramsesisaid) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SoftwareLogico/sot-cli) · [官网](https://www.linkedin.com/in/ramsesisaid) · 个人维护
 
 **给开发者的单文件 Python 终端 AI Agent CLI，通过 SoT 方法降低 token 成本**
 
@@ -47,12 +47,12 @@ sot-cli 是一个本地运行的 Python 终端 AI Agent。核心机制为 Source
 ```mermaid
 xychart-beta
     title "SoftwareLogico/sot-cli 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-23 40 → 2026-12-22 40（+0）
+2026-11-24 40 → 2026-12-23 40（+0）
 
 
 ---

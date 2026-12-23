@@ -1,6 +1,6 @@
 # kanze1/kanzei-OSU-autobeatmap
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/kanze1/kanzei-OSU-autobeatmap) · 个人维护 · 中文 README
+⭐ 13 · Python · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/kanze1/kanzei-OSU-autobeatmap) · 个人维护 · 中文 README
 
 **把任意歌曲自动生成可游玩的 osu! 谱面的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kanze1/kanzei-OSU-autobeatmap 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

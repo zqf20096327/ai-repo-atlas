@@ -1,6 +1,6 @@
 # Techopolis/awesome-ios-ai
 
-⭐ 112 · Shell · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/Techopolis/awesome-ios-ai) · 组织维护
+⭐ 113 · Shell · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/Techopolis/awesome-ios-ai) · 组织维护
 
 **iOS/Swift 开发的 AI agent 技能与 MCP 工具策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Techopolis/awesome-ios-ai 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 107 --> 113
-    line [108, 109, 110, 111, 112, 112]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 107 --> 114
+    line [108, 109, 110, 111, 112, 113]
 ```
 
-2026-11-23 108 → 2026-12-22 112（+4）
+2026-11-24 108 → 2026-12-23 113（+5）
 
 
 ---

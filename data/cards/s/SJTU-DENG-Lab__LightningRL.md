@@ -1,6 +1,6 @@
 # SJTU-DENG-Lab/LightningRL
 
-⭐ 33 · Python · MIT · 推送 2026-04-25 · [GitHub](https://github.com/SJTU-DENG-Lab/LightningRL) · [官网](https://sjtu-deng-lab.github.io/LightningRL/) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SJTU-DENG-Lab/LightningRL) · [官网](https://sjtu-deng-lab.github.io/LightningRL/) · 组织维护 · 中文 README
 
 **用强化学习后训练突破分块 dLLM 速度-质量权衡的训练框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SJTU-DENG-Lab/LightningRL 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

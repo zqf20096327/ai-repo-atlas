@@ -1,6 +1,6 @@
 # Be-a-Stone/steplens
 
-⭐ 5 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Be-a-Stone/steplens) · [官网](https://lyq.homes/) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Be-a-Stone/steplens) · [官网](https://lyq.homes/) · 个人维护 · 中文 README
 
 **录制真实操作自动生成分步图文教程的本地优先工具**
 
@@ -47,12 +47,12 @@ StepLens 在用户正常操作软件时记录点击、快捷键与滚动，依�
 ```mermaid
 xychart-beta
     title "Be-a-Stone/steplens 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-22 5（+0）
+2026-12-21 5 → 2026-12-23 5（+0）
 
 
 ---

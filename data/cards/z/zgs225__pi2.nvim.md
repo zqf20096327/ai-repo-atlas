@@ -1,6 +1,6 @@
 # zgs225/pi2.nvim
 
-⭐ 26 · Lua · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
+⭐ 26 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
 
 **Neovim 编码 agent 插件：聊天、diff 审查、会话与子 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zgs225/pi2.nvim 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 26（+1）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

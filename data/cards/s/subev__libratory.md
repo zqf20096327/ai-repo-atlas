@@ -1,6 +1,6 @@
 # subev/libratory
 
-⭐ 154 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
+⭐ 155 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/subev/libratory) · [官网](https://libratory.dev) · 个人维护
 
 **把自有 PDF 制作为带章节标记的有声书与双语书的本机工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "subev/libratory 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 146 --> 155
-    line [147, 148, 149, 150, 151, 152, 153, 154]
+    title "subev/libratory 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 146 --> 156
+    line [147, 148, 149, 150, 151, 152, 153, 154, 155]
 ```
 
-2026-11-23 147 → 2026-12-22 154（+7）
+2026-11-24 147 → 2026-12-23 155（+8）
 
 
 ---

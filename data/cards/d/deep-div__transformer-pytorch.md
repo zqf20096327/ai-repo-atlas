@@ -1,6 +1,6 @@
 # deep-div/transformer-pytorch
 
-⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/deep-div/transformer-pytorch) · 个人维护
+⭐ 18 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/deep-div/transformer-pytorch) · 个人维护
 
 **用 PyTorch 从零实现 Transformer 架构并逐图讲解其机制**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "deep-div/transformer-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

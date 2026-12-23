@@ -1,6 +1,6 @@
 # ToucanDB/ToucanDB
 
-⭐ 16 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ToucanDB/ToucanDB) · [官网](https://PierreHenry.Dev) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ToucanDB/ToucanDB) · [官网](https://PierreHenry.Dev) · 个人维护
 
 **嵌入式本地向量数据库引擎，面向 RAG 与语义搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ToucanDB/ToucanDB 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

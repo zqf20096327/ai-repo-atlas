@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AvilaCarlosDev/polaris-local-ai 星数(近 5 点)"
-    x-axis ["2026-10-22", "2026-10-23", "2026-11-08", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 7, 10, 10]
+    title "AvilaCarlosDev/polaris-local-ai 星数(近 4 点)"
+    x-axis ["2026-10-23", "2026-11-08", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 10, 10]
 ```
 
-2026-10-22 5 → 2026-12-22 10（+5）
+2026-10-23 6 → 2026-12-23 10（+4）
 
 
 ---

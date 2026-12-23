@@ -1,6 +1,6 @@
 # Mechres/ocak
 
-⭐ 122 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
+⭐ 125 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mechres/ocak) · 个人维护
 
 **Rust 从零实现的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务器**
 
@@ -45,13 +45,13 @@ Ocak 是用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自�
 
 ```mermaid
 xychart-beta
-    title "Mechres/ocak 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 0 --> 133
-    line [4, 16, 48, 102, 110, 122]
+    title "Mechres/ocak 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 137
+    line [4, 16, 48, 102, 110, 122, 125]
 ```
 
-2026-12-14 4 → 2026-12-22 122（+118）
+2026-12-14 4 → 2026-12-23 125（+121）
 
 
 ---

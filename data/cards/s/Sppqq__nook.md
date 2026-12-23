@@ -1,6 +1,6 @@
 # Sppqq/nook
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Sppqq/nook) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 Telegram 服务器管理 AI 助手，可通过对话自我扩展**
 
@@ -11,7 +11,7 @@ Nook 是一个自托管的 Telegram 助手，运行于 Linux 服务器上，用�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

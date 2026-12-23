@@ -1,6 +1,6 @@
 # kuhumcst/DanNet
 
-⭐ 30 · Clojure · MIT · 推送 2026-12-15 · [GitHub](https://github.com/kuhumcst/DanNet) · [官网](https://wordnet.dk) · 组织维护
+⭐ 30 · Clojure · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kuhumcst/DanNet) · [官网](https://wordnet.dk) · 组织维护
 
 **丹麦语 WordNet 数据集，含 Web 浏览与 MCP 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kuhumcst/DanNet 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-23 29 → 2026-12-22 30（+1）
+2026-11-24 29 → 2026-12-23 30（+1）
 
 
 ---

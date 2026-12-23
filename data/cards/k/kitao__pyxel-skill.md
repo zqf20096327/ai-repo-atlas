@@ -1,6 +1,6 @@
 # kitao/pyxel-skill
 
-⭐ 16 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kitao/pyxel-skill) · [官网](https://github.com/kitao/pyxel-mcp) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kitao/pyxel-skill) · [官网](https://github.com/kitao/pyxel-mcp) · 个人维护
 
 **指导 agent 开发与验证 Pyxel 复古游戏的 Claude 技能插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kitao/pyxel-skill 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-23 15 → 2026-12-22 16（+1）
+2026-11-24 15 → 2026-12-23 16（+1）
 
 
 ---

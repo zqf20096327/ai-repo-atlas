@@ -1,10 +1,10 @@
 # modelscope/evalscope
 
-⭐ 3,842 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
+⭐ 3,845 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/modelscope/evalscope) · [官网](https://modelscope.github.io/evalscope/) · 组织维护 · 中文 README
 
-**ModelScope 出品的大模型评测与压测框架**
+**面向开发者的 LLM/VLM/AIGC 评测与性能压测框架**
 
-ModelScope 开源的模型评测与负载测试框架，支持语言/多模态模型、Agent、嵌入与重排模型及图像生成器。内置覆盖知识、推理、编码、多模态的基准（MMLU、GPQA、AIME、HumanEval、MMMU 等），支持本地检查点与 OpenAI 兼容服务接入、自定义数据与裁判模型、Docker/E2B 沙箱中的 Agent 评测、多轮对话压测、Arena 对战排名，以及 React+Vite 的 WebUI 结果分析。
+EvalScope 是 ModelScope 开源的模型评测与负载测试框架，支持语言模型、多模态模型、Agent、嵌入模型、重排序模型与图像生成模型。提供基准测试（MMLU、GPQA、AIME、HumanEval、MMMU 等）、自定义评测（自有数据、提示、答案抽取规则与指标，可用裁判模型）、Agent 评测（Docker/E2B 沙箱运行代码、记录工具调用轨迹）、压测（时延/吞吐/并发）与 Arena 对比（胜率与 Elo）。通过 OpenAI 兼容服务或本地 checkpoint 接入模型，另提供 React WebUI 与 OpenCompass/VLMEvalKit/RAGEval 后端集成。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ModelScope 开源的模型评测与负载测试框架，支持语言/多模态�
 
 ## 能力要点
 
-- 覆盖 LLM/VLM/AIGC 及嵌入、重排模型的评测基准集
-- Agent 评测：Claude Code/Codex CLI 桥接、工具调用回放、Docker/E2B 沙箱
-- 负载测试测延迟吞吐并自动寻找满足服务目标的并发数
-- Arena 模式报告胜率与 Elo 排名，WebUI 可视化对比
+- 覆盖知识/推理/代码/多模态基准，含 SWE-bench、τ²-bench 等 Agent 基准
+- Agent 评测模式：多轮 AgentLoop、Docker/E2B 沙箱、工具调用轨迹记录与回放
+- 负载测试：多轮对话时延吞吐测量与 SLA 并发自调
+- Arena 基线对比输出胜率与 Elo 排名；支持 OpenTelemetry trace 导入
 
 ## 适用场景
 
-- 发布前对模型跑一套标准化基准并对比基线
-- 对模型服务做多轮对话压测找并发上限
-- 在沙箱中评测 Agent 的工具调用与代码能力
-- 用裁判模型评估开放式问答并诊断失败案例
+- 上线前对 LLM/VLM 做多基准评测并生成可视化报告
+- 对模型 API 服务做多轮对话压测找并发上限
+- 评测 Claude Code、Codex 等现成 Agent 的工具调用能力
+- 用 Arena 与基线模型做同题胜率对比
 
 ## 场景标签
 
@@ -39,21 +39,21 @@ ModelScope 开源的模型评测与负载测试框架，支持语言/多模态�
 ## 证据(README 行号)
 
 > L18: **EvalScope** is an open-source framework from ModelScope for model evaluation and load testing. It supports langua
-> L27: - **🧩 Model access** supports local checkpoints and OpenAI-compatible services, as well as embedding, reranker and 
+> L29: - **📝 Custom evaluations** let you supply your own data, prompts, answer extraction rules and metrics. Use a judge 
 > L30: - **⚡ Load testing** measures latency and throughput for multi-turn conversations or replayed traffic and finds con
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "modelscope/evalscope 星数(近 25 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 3706 --> 3854
-    line [3718, 3727, 3739, 3740, 3743, 3746, 3748, 3753, 3763, 3769, 3774, 3775, 3777, 3785, 3797, 3800, 3804, 3809, 3813, 3821, 3824, 3829, 3833, 3839, 3842]
+    title "modelscope/evalscope 星数(近 26 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3706 --> 3857
+    line [3718, 3727, 3739, 3740, 3743, 3746, 3748, 3753, 3763, 3769, 3774, 3775, 3777, 3785, 3797, 3800, 3804, 3809, 3813, 3821, 3824, 3829, 3833, 3839, 3842, 3845]
 ```
 
-2026-11-23 3,718 → 2026-12-22 3,842（+124）
+2026-11-24 3,718 → 2026-12-23 3,845（+127）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `621420583bde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0c5b61bf1130` · [字段定义](../../DATASET.md)*

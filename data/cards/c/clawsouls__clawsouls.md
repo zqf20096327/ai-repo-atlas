@@ -1,6 +1,6 @@
 # clawsouls/clawsouls
 
-⭐ 23 · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/clawsouls/clawsouls) · 组织维护
+⭐ 24 · Apache-2.0 · 推送 2026-09-02 · [GitHub](https://github.com/clawsouls/clawsouls) · 组织维护
 
 **AI agent 人格（soul）分享平台：80+ 人格一键安装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clawsouls/clawsouls 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-23 23 → 2026-12-22 23（+0）
+2026-11-24 23 → 2026-12-23 24（+1）
 
 
 ---

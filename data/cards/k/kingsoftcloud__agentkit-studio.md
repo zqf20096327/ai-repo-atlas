@@ -1,6 +1,6 @@
 # kingsoftcloud/agentkit-studio
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kingsoftcloud/agentkit-studio) · [官网](https://kingsoftcloud.github.io/agentkit-studio/) · 组织维护 · 中文 README
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kingsoftcloud/agentkit-studio) · [官网](https://kingsoftcloud.github.io/agentkit-studio/) · 组织维护 · 中文 README
 
 **面向开发者的 DeepSeek Harness Agent 编排与部署工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kingsoftcloud/agentkit-studio 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-23"]
     y-axis "stars" 3 --> 16
     line [4, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-23 4 → 2026-12-22 15（+11）
+2026-11-24 4 → 2026-12-23 15（+11）
 
 
 ---

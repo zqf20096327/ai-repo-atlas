@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Prime-Y01/AstrBot_plugin_companion 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    title "Prime-Y01/AstrBot_plugin_companion 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-22", "2026-12-23"]
     y-axis "stars" 7 --> 12
-    line [8, 9, 11]
+    line [8, 9, 11, 11]
 ```
 
-2026-11-23 8 → 2026-12-22 11（+3）
+2026-11-24 8 → 2026-12-23 11（+3）
 
 
 ---

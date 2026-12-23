@@ -1,6 +1,6 @@
 # xuanlinAI/overmind
 
-⭐ 86 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/xuanlinAI/overmind) · 个人维护 · 中文 README
+⭐ 87 · JavaScript · MIT · 推送 2026-06-05 · [GitHub](https://github.com/xuanlinAI/overmind) · 个人维护 · 中文 README
 
 **Claude Code 的外挂认知引擎：跨会话记忆与多 Agent 共享大脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xuanlinAI/overmind 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
+    y-axis "stars" 84 --> 88
+    line [85, 86, 87]
 ```
 
-2026-11-23 85 → 2026-12-22 86（+1）
+2026-11-24 85 → 2026-12-23 87（+2）
 
 
 ---

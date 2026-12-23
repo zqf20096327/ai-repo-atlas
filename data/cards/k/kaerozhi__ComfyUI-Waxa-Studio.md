@@ -1,6 +1,6 @@
 # kaerozhi/ComfyUI-Waxa-Studio
 
-⭐ 8 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Studio) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kaerozhi/ComfyUI-Waxa-Studio) · 个人维护 · 中文 README
 
 **ComfyUI 资产管理插件：检索打标、多版本与一键发布**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kaerozhi/ComfyUI-Waxa-Studio 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-23"]
     y-axis "stars" 4 --> 9
     line [5, 8, 8]
 ```
 
-2026-12-16 5 → 2026-12-22 8（+3）
+2026-12-16 5 → 2026-12-23 8（+3）
 
 
 ---

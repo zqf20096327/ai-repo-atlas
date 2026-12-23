@@ -1,6 +1,6 @@
 # tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide
 
-⭐ 116 · 推送 2026-11-19 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 105 · 推送 2026-11-19 · [GitHub](https://github.com/tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向订阅海外 AI 工具的用户：CoreGold 虚拟卡开卡与绑卡指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tamim2vv-creator/coregold-usdt-vcc-amd-world-labs-spatial-ai-payment-guide 星数(近 15 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 7 --> 135
-    line [17, 40, 67, 81, 95, 111, 114, 117, 122, 125, 122, 121, 117, 116, 116]
+    line [17, 40, 67, 81, 95, 111, 114, 117, 122, 125, 122, 121, 117, 116, 105]
 ```
 
-2026-11-23 17 → 2026-12-22 116（+99）
+2026-11-24 17 → 2026-12-23 105（+88）
 
 
 ---

@@ -1,6 +1,6 @@
 # supernovae/model-lab
 
-⭐ 75 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/supernovae/model-lab) · [官网](https://kybern.dev) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/supernovae/model-lab) · [官网](https://kybern.dev) · 个人维护
 
 **给研究者的 YAML 声明式语言模型训练与实验平台**
 
@@ -46,13 +46,13 @@ Kybern Model Lab（klab）是一个开源语言模型工程与实验平台：用
 
 ```mermaid
 xychart-beta
-    title "supernovae/model-lab 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 36 --> 78
-    line [39, 75]
+    title "supernovae/model-lab 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 35 --> 88
+    line [39, 75, 84]
 ```
 
-2026-12-21 39 → 2026-12-22 75（+36）
+2026-12-21 39 → 2026-12-23 84（+45）
 
 
 ---

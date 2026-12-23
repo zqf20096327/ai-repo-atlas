@@ -1,6 +1,6 @@
 # THIYANESH113/calcite-ai
 
-⭐ 3 · HTML · MIT · 推送 2026-12-08 · [GitHub](https://github.com/THIYANESH113/calcite-ai) · [官网](https://calcite-ai.site) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/THIYANESH113/calcite-ai) · [官网](https://calcite-ai.site) · 个人维护
 
 **给本地开发者的 11B 编码模型，经 Ollama 一行安装离线运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "THIYANESH113/calcite-ai 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-22"]
+    x-axis ["2026-12-10", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-22 3（+0）
+2026-12-10 3 → 2026-12-23 3（+0）
 
 
 ---

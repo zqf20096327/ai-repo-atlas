@@ -1,6 +1,6 @@
 # lucapersichini/carillon
 
-⭐ 24 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lucapersichini/carillon) · 个人维护
+⭐ 24 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucapersichini/carillon) · 个人维护
 
 **把 MoE 大模型拆到普通 CPU 电脑环形网络运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucapersichini/carillon 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 6 --> 25
     line [7, 15, 17, 21, 22, 23, 24, 24]
 ```
 
-2026-12-14 7 → 2026-12-22 24（+17）
+2026-12-14 7 → 2026-12-23 24（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # sparkyideainc/openlolo
 
-⭐ 53 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/sparkyideainc/openlolo) · [官网](https://openlolo.com) · 组织维护
+⭐ 53 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sparkyideainc/openlolo) · [官网](https://openlolo.com) · 组织维护
 
 **让 Claude/ChatGPT 通过 MCP 安全操控 iPhone 的口袋 Linux 盒子**
 
@@ -45,12 +45,12 @@ OpenLolo 运行在名为 LoloBox 的口袋尺寸计算机上，与一台 iPhone 
 ```mermaid
 xychart-beta
     title "sparkyideainc/openlolo 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-16", "2026-12-23"]
     y-axis "stars" 48 --> 54
     line [49, 50, 51, 52, 53, 53]
 ```
 
-2026-11-23 49 → 2026-12-22 53（+4）
+2026-11-24 49 → 2026-12-23 53（+4）
 
 
 ---

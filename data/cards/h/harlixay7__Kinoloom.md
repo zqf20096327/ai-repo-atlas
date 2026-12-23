@@ -1,6 +1,6 @@
 # harlixay7/Kinoloom
 
-⭐ 27 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harlixay7/Kinoloom) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/harlixay7/Kinoloom) · 个人维护
 
 **单卡 8GB Windows PC 上的本地 AI 电影工作室，生成短片并无缝接长镜头**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "harlixay7/Kinoloom 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-15", "2026-12-22"]
-    y-axis "stars" 24 --> 28
-    line [25, 26, 27, 27]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-15", "2026-12-23"]
+    y-axis "stars" 24 --> 29
+    line [25, 26, 27, 28]
 ```
 
-2026-11-23 25 → 2026-12-22 27（+2）
+2026-11-24 25 → 2026-12-23 28（+3）
 
 
 ---

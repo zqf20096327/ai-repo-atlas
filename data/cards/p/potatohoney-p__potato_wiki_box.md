@@ -1,6 +1,6 @@
 # potatohoney-p/potato_wiki_box
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-10-21 · [GitHub](https://github.com/potatohoney-p/potato_wiki_box) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的本地优先 AI 工作区：把资料转为可审阅的 Markdown 知识库**
 
@@ -11,7 +11,7 @@ potato box 是一个本地优先的桌面 AI 工作区（Tauri 2 + React + Rust�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # lucidrains/dreamer4
 
-⭐ 223 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/dreamer4) · 个人维护
+⭐ 223 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/dreamer4) · 个人维护
 
 **面向研究者的 Dreamer 系列世界模型 PyTorch 实现**
 
@@ -45,12 +45,12 @@ Danijar Hafner Dreamer 系列工作最新迭代的 PyTorch 实现，提供 Video
 ```mermaid
 xychart-beta
     title "lucidrains/dreamer4 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-12", "2026-12-23"]
     y-axis "stars" 220 --> 224
     line [221, 222, 223, 223]
 ```
 
-2026-11-23 221 → 2026-12-22 223（+2）
+2026-11-24 221 → 2026-12-23 223（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # mlwithme/MachineLearningWithMe
 
-⭐ 283 · Jupyter Notebook · 推送 2026-07-11 · [GitHub](https://github.com/mlwithme/MachineLearningWithMe) · 组织维护 · 中文 README
+⭐ 282 · Jupyter Notebook · 推送 2026-07-11 · [GitHub](https://github.com/mlwithme/MachineLearningWithMe) · 组织维护 · 中文 README
 
 **机器学习算法原理与从零实现的教程仓库（配书/视频）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mlwithme/MachineLearningWithMe 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 282 --> 285
-    line [284, 283, 283]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 281 --> 285
+    line [284, 283, 282]
 ```
 
-2026-11-23 284 → 2026-12-22 283（-1）
+2026-11-24 284 → 2026-12-23 282（-2）
 
 
 ---

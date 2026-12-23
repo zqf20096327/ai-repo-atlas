@@ -1,6 +1,6 @@
 # victoria-lpt/umbra
 
-⭐ 20 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/victoria-lpt/umbra) · [官网](https://huggingface.co/spaces/victoria-lpt/ttv-companion-finder) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/victoria-lpt/umbra) · [官网](https://huggingface.co/spaces/victoria-lpt/ttv-companion-finder) · 个人维护
 
 **从凌星时间变化中推断不可见伴星系外行星的研究工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "victoria-lpt/umbra 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-21 20 → 2026-12-22 20（+0）
+2026-12-21 20 → 2026-12-23 20（+0）
 
 
 ---

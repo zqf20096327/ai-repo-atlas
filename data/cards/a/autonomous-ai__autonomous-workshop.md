@@ -46,13 +46,13 @@ Autonomous Workshop 提供一套 CLI（create/start/daydream/fix/wish/publish/st
 
 ```mermaid
 xychart-beta
-    title "autonomous-ai/autonomous-workshop 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-07", "2026-12-22"]
+    title "autonomous-ai/autonomous-workshop 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-07", "2026-12-22", "2026-12-23"]
     y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27]
+    line [24, 25, 26, 27, 27]
 ```
 
-2026-11-23 24 → 2026-12-22 27（+3）
+2026-11-24 24 → 2026-12-23 27（+3）
 
 
 ---

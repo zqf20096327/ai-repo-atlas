@@ -1,6 +1,6 @@
 # intel/agentsysperf
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/agentsysperf) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/intel/agentsysperf) · 组织维护
 
 **面向端到端 Agentic AI 系统栈的可插拔基准测试套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "intel/agentsysperf 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-27 10 → 2026-12-22 11（+1）
+2026-11-27 10 → 2026-12-23 11（+1）
 
 
 ---

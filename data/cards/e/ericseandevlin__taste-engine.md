@@ -1,6 +1,6 @@
 # ericseandevlin/taste-engine
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ericseandevlin/taste-engine) · [官网](https://ericdevlin.co) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ericseandevlin/taste-engine) · [官网](https://ericdevlin.co) · 个人维护
 
 **从参考图板学习创作品味并生成自检海报的本地工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ericseandevlin/taste-engine 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-23 10 → 2026-12-22 11（+1）
+2026-11-24 10 → 2026-12-23 11（+1）
 
 
 ---

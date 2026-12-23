@@ -1,6 +1,6 @@
 # shalom-lab/easy-prompt
 
-⭐ 11 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/shalom-lab/easy-prompt) · [官网](https://shalom-lab.github.io/easy-prompt/) · 组织维护 · 中文 README
+⭐ 11 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/shalom-lab/easy-prompt) · [官网](https://shalom-lab.github.io/easy-prompt/) · 组织维护 · 中文 README
 
 **浏览器扩展：保存 AI 提示词并在多平台快捷插入复用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shalom-lab/easy-prompt 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-14 11 → 2026-12-22 11（+0）
+2026-12-14 11 → 2026-12-23 11（+0）
 
 
 ---

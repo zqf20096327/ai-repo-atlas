@@ -1,6 +1,6 @@
 # omarfarouk228/togolm
 
-⭐ 41 · Python · 推送 2026-12-21 · [GitHub](https://github.com/omarfarouk228/togolm) · [官网](https://togolm.com) · 个人维护
+⭐ 41 · Python · 推送 2026-12-22 · [GitHub](https://github.com/omarfarouk228/togolm) · [官网](https://togolm.com) · 个人维护
 
 **为多哥及法语西非开发者提供本地语料 RAG API 与微调 LLM 的知识层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omarfarouk228/togolm 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-23 41 → 2026-12-22 41（+0）
+2026-11-24 41 → 2026-12-23 41（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xFalzz/MoveiHub
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xFalzz/MoveiHub) · [官网](https://moveihub.vercel.app) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xFalzz/MoveiHub) · [官网](https://moveihub.vercel.app) · 个人维护 · 中文 README
 
 **双语全球电影流媒体平台：合法片源放映厅+推荐+AI 影片管家**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xFalzz/MoveiHub 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-21 26 → 2026-12-22 26（+0）
+2026-12-21 26 → 2026-12-23 26（+0）
 
 
 ---

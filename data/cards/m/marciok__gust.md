@@ -1,6 +1,6 @@
 # marciok/gust
 
-⭐ 394 · Elixir · MIT · 推送 2026-12-21 · [GitHub](https://github.com/marciok/gust) · 个人维护
+⭐ 394 · Elixir · MIT · 推送 2026-12-22 · [GitHub](https://github.com/marciok/gust) · 个人维护
 
 **基于 Erlang VM 的 DAG 工作流编排引擎，支持 agent 接入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "marciok/gust 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-23"]
     y-axis "stars" 391 --> 395
     line [392, 393, 394, 394]
 ```
 
-2026-11-23 392 → 2026-12-22 394（+2）
+2026-11-24 392 → 2026-12-23 394（+2）
 
 
 ---

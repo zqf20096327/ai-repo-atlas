@@ -1,6 +1,6 @@
 # matthewdeanmartin/whats_that_code
 
-⭐ 26 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/matthewdeanmartin/whats_that_code) · [官网](https://whats-that-code.readthedocs.io/en/latest/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/matthewdeanmartin/whats_that_code) · [官网](https://whats-that-code.readthedocs.io/en/latest/) · 个人维护
 
 **纯 Python 源代码编程语言检测库**
 
@@ -45,12 +45,12 @@ Python 编程语言检测库：对源代码用分类器集合（文件扩展名�
 ```mermaid
 xychart-beta
     title "matthewdeanmartin/whats_that_code 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-23 25 → 2026-12-22 26（+1）
+2026-11-24 25 → 2026-12-23 26（+1）
 
 
 ---

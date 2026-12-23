@@ -1,6 +1,6 @@
 # AIScientists-Dev/Caliper
 
-⭐ 198 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AIScientists-Dev/Caliper) · [官网](https://caliper.morphmind.ai/open/) · 组织维护 · 中文 README
+⭐ 199 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AIScientists-Dev/Caliper) · [官网](https://caliper.morphmind.ai/open/) · 组织维护 · 中文 README
 
 **为编程 AI agent 提供监督分级：告诉你哪些任务需要人工检查**
 
@@ -46,12 +46,12 @@ Caliper 本身不是 agent，而是安装在本地、旁路读取 Claude Code �
 ```mermaid
 xychart-beta
     title "AIScientists-Dev/Caliper 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
-    y-axis "stars" 197 --> 199
-    line [198, 198]
+    x-axis ["2026-12-19", "2026-12-23"]
+    y-axis "stars" 197 --> 200
+    line [198, 199]
 ```
 
-2026-12-19 198 → 2026-12-22 198（+0）
+2026-12-19 198 → 2026-12-23 199（+1）
 
 
 ---

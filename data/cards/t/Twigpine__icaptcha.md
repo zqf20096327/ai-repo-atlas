@@ -1,6 +1,6 @@
 # Twigpine/icaptcha
 
-⭐ 20 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Twigpine/icaptcha) · [官网](https://icaptcha.gitlawb.com) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Twigpine/icaptcha) · [官网](https://icaptcha.gitlawb.com) · 组织维护
 
 **给服务端开发者的反机器人门：验证请求者是智能体而非脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Twigpine/icaptcha 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-23 20 → 2026-12-22 20（+0）
+2026-11-24 20 → 2026-12-23 21（+1）
 
 
 ---

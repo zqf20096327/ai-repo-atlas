@@ -1,6 +1,6 @@
 # Dark-Kernel/tuisic
 
-⭐ 76 · C++ · GPL-3.0 · 推送 2026-09-16 · [GitHub](https://github.com/Dark-Kernel/tuisic) · [官网](https://dark-kernel.github.io/tuisic/) · 个人维护
+⭐ 76 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Dark-Kernel/tuisic) · [官网](https://dark-kernel.github.io/tuisic/) · 个人维护
 
 **带 Vim 键位与 MCP 集成的 C++ 终端在线音乐播放器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Dark-Kernel/tuisic 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-23 76 → 2026-12-22 76（+0）
+2026-11-24 76 → 2026-12-23 76（+0）
 
 
 ---

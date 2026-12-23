@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yifeistarwang-coder/quietsea 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    title "yifeistarwang-coder/quietsea 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-20 10 → 2026-12-22 12（+2）
+2026-12-20 10 → 2026-12-23 12（+2）
 
 
 ---

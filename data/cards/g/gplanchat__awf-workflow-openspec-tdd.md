@@ -1,6 +1,6 @@
 # gplanchat/awf-workflow-openspec-tdd
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/gplanchat/awf-workflow-openspec-tdd) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/gplanchat/awf-workflow-openspec-tdd) · 个人维护
 
 **给开发者提供 OpenSpec 测试先行的 agent 工作流包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gplanchat/awf-workflow-openspec-tdd 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-23 3 → 2026-12-22 3（+0）
+2026-11-24 3 → 2026-12-23 3（+0）
 
 
 ---

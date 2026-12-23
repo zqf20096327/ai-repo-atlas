@@ -1,6 +1,6 @@
 # hoangsonww/EstateWise-Chapel-Hill-Chatbot
 
-⭐ 42 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/hoangsonww/EstateWise-Chapel-Hill-Chatbot) · [官网](https://estatewise.vercel.app) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hoangsonww/EstateWise-Chapel-Hill-Chatbot) · [官网](https://estatewise.vercel.app) · 个人维护
 
 **北卡教堂山地区房产 AI 聊天助手与数据分析全栈应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hoangsonww/EstateWise-Chapel-Hill-Chatbot 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-23 41 → 2026-12-22 42（+1）
+2026-11-24 41 → 2026-12-23 42（+1）
 
 
 ---

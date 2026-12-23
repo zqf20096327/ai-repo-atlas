@@ -1,6 +1,6 @@
 # X-isdoingreat/canvas-pilot
 
-⭐ 125 · Python · AGPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/X-isdoingreat/canvas-pilot) · [官网](https://canvas-pilot-rho.vercel.app/install) · 个人维护
+⭐ 126 · Python · AGPL-3.0 · 推送 2026-07-31 · [GitHub](https://github.com/X-isdoingreat/canvas-pilot) · [官网](https://canvas-pilot-rho.vercel.app/install) · 个人维护
 
 **面向 Canvas LMS 学生的本地作业流程 AI 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "X-isdoingreat/canvas-pilot 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-11-23 125 → 2026-12-22 125（+0）
+2026-11-24 125 → 2026-12-23 126（+1）
 
 
 ---

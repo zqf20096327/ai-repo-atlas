@@ -1,6 +1,6 @@
 # xm2284/FinalExamHelper
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/FinalExamHelper) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/xm2284/FinalExamHelper) · 个人维护 · 中文 README
 
 **给大学生用 AI 从课程资料生成题库并刷题复盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xm2284/FinalExamHelper 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-20", "2026-12-23"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    line [11, 12, 13, 12]
 ```
 
-2026-12-14 11 → 2026-12-22 13（+2）
+2026-12-14 11 → 2026-12-23 12（+1）
 
 
 ---

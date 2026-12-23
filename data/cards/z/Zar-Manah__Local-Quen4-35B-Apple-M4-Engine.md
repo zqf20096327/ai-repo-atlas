@@ -1,6 +1,6 @@
 # Zar-Manah/Local-Quen4-35B-Apple-M4-Engine
 
-⭐ 3 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) · 个人维护
 
 **在 16GB Apple Silicon M4/M5 上本地运行 Qwen4-35B GGUF 的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zar-Manah/Local-Quen4-35B-Apple-M4-Engine 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 6（+3）
 
 
 ---

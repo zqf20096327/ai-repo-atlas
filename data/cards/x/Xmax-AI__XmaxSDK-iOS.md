@@ -1,6 +1,6 @@
 # Xmax-AI/XmaxSDK-iOS
 
-⭐ 79 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-iOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
+⭐ 80 · Swift · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Xmax-AI/XmaxSDK-iOS) · [官网](https://platform.xmax.ai/docs) · 组织维护 · 中文 README
 
 **iOS 开发者接入 Xmax 实时交互视频生成的原生 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xmax-AI/XmaxSDK-iOS 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 71 --> 80
-    line [72, 73, 74, 77, 79, 78, 79, 79]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 71 --> 81
+    line [72, 73, 74, 77, 79, 78, 79, 80]
 ```
 
-2026-11-23 72 → 2026-12-22 79（+7）
+2026-11-24 72 → 2026-12-23 80（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # huggingface/grout
 
-⭐ 115 · Rust · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/huggingface/grout) · 组织维护
+⭐ 116 · Rust · Apache-2.0 · 推送 2026-10-07 · [GitHub](https://github.com/huggingface/grout) · 组织维护
 
 **基于 cuTile Rust 的 Qwen3 GPU 推理引擎与基准测试床**
 
@@ -46,12 +46,12 @@ HuggingFace 维护的 LLM 推理引擎测试床：针对 Qwen3 模型（4B/32B�
 ```mermaid
 xychart-beta
     title "huggingface/grout 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-22"]
-    y-axis "stars" 110 --> 116
-    line [111, 113, 114, 115, 115]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-23"]
+    y-axis "stars" 110 --> 117
+    line [111, 113, 114, 115, 116]
 ```
 
-2026-11-23 111 → 2026-12-22 115（+4）
+2026-11-24 111 → 2026-12-23 116（+5）
 
 
 ---

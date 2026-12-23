@@ -1,6 +1,6 @@
 # ISON-format/isongraph
 
-⭐ 19 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ISON-format/isongraph) · [官网](https://graph.ison.dev) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ISON-format/isongraph) · [官网](https://graph.ison.dev) · 组织维护
 
 **面向 LLM 应用的多语言属图库，用 ISON 格式节省上下文 token**
 
@@ -46,12 +46,12 @@ ISONGraph 提供 Python、TypeScript、Rust、C++、C# 五种语言的属性图�
 ```mermaid
 xychart-beta
     title "ISON-format/isongraph 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

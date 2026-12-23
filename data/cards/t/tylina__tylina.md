@@ -1,6 +1,6 @@
 # tylina/tylina
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/tylina/tylina) · [官网](https://tylina.github.io/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tylina/tylina) · [官网](https://tylina.github.io/) · 个人维护 · 中文 README
 
 **面向 Typst 用户的开源所见即所得文档编辑器，含 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tylina/tylina 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-21 12 → 2026-12-22 12（+0）
+2026-12-21 12 → 2026-12-23 13（+1）
 
 
 ---

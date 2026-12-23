@@ -1,6 +1,6 @@
 # Buger2008/SuperTextToolBox
 
-⭐ 58 · C# · LGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Buger2008/SuperTextToolBox) · 个人维护 · 中文 README
+⭐ 57 · C# · LGPL-3.0 · 推送 2026-07-29 · [GitHub](https://github.com/Buger2008/SuperTextToolBox) · 个人维护 · 中文 README
 
 **Windows 免费文字处理工具箱：OCR、转语音、词云、翻译等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Buger2008/SuperTextToolBox 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 56 --> 59
+    line [58, 57]
 ```
 
-2026-11-23 58 → 2026-12-22 58（+0）
+2026-11-24 58 → 2026-12-23 57（-1）
 
 
 ---

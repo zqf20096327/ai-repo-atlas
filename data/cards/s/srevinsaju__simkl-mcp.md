@@ -1,6 +1,6 @@
 # srevinsaju/simkl-mcp
 
-⭐ 10 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/srevinsaju/simkl-mcp) · [官网](https://mcp.simkl.srev.in) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/srevinsaju/simkl-mcp) · [官网](https://mcp.simkl.srev.in) · 个人维护
 
 **给 Claude 等客户端接入 Simkl 追剧数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "srevinsaju/simkl-mcp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-22 10（+0）
+2026-12-04 10 → 2026-12-23 10（+0）
 
 
 ---

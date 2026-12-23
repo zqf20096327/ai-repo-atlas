@@ -1,6 +1,6 @@
 # Govcraft/emergent
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Govcraft/emergent) · [官网](https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing) · 组织维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Govcraft/emergent) · [官网](https://www.rodriguez.today/articles/how-do-you-know-your-ai-agent-did-the-right-thing) · 组织维护
 
 **面向 AI Agent 与其调用工具的事件驱动运行时，用策略决定动作**
 
@@ -47,12 +47,12 @@ Emergent 是一个事件驱动运行时：Agent 将拟执行的动作作为事�
 ```mermaid
 xychart-beta
     title "Govcraft/emergent 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 23 --> 27
-    line [24, 26, 26]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 23 --> 28
+    line [24, 26, 27]
 ```
 
-2026-12-18 24 → 2026-12-22 26（+2）
+2026-12-18 24 → 2026-12-23 27（+3）
 
 
 ---

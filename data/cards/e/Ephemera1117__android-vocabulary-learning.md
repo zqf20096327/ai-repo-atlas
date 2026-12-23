@@ -1,6 +1,6 @@
 # Ephemera1117/android-vocabulary-learning
 
-⭐ 11 · Kotlin · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/Ephemera1117/android-vocabulary-learning) · 个人维护 · 中文 README
+⭐ 10 · Kotlin · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/Ephemera1117/android-vocabulary-learning) · 个人维护 · 中文 README
 
 **Android 背单词模块集成方案：给 AI 聊天前端加间隔重复学习功能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ephemera1117/android-vocabulary-learning 星数(近 3 点)"
-    x-axis ["2026-10-19", "2026-12-10", "2026-12-22"]
+    title "Ephemera1117/android-vocabulary-learning 星数(近 4 点)"
+    x-axis ["2026-10-20", "2026-12-10", "2026-12-22", "2026-12-23"]
     y-axis "stars" 6 --> 12
-    line [7, 10, 11]
+    line [7, 10, 11, 10]
 ```
 
-2026-10-19 7 → 2026-12-22 11（+4）
+2026-10-20 7 → 2026-12-23 10（+3）
 
 
 ---

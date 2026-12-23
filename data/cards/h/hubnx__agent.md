@@ -1,6 +1,6 @@
 # hubnx/agent
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/hubnx/agent) · [官网](https://agent.hubnx.com) · 个人维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hubnx/agent) · [官网](https://agent.hubnx.com) · 个人维护
 
 **本地优先的个人 AI 助手，执行发送/花钱等操作前先征得确认**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hubnx/agent 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 3（+0）
 
 
 ---

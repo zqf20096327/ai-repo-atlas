@@ -1,6 +1,6 @@
 # Djoe-Denne/wav2vec2-rs
 
-⭐ 15 · Rust · 推送 2026-04-26 · [GitHub](https://github.com/Djoe-Denne/wav2vec2-rs) · 个人维护
+⭐ 15 · Rust · 推送 2026-12-22 · [GitHub](https://github.com/Djoe-Denne/wav2vec2-rs) · 个人维护
 
 **Rust 实现的 CTC 强制对齐库：输出毫秒级词级时间戳**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Djoe-Denne/wav2vec2-rs 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 15（+1）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

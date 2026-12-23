@@ -1,6 +1,6 @@
 # shun-shobon/luna-chat
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shun-shobon/luna-chat) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shun-shobon/luna-chat) · 个人维护
 
 **Discord 常驻的个人自律 AI agent：会话、记忆、定时任务一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shun-shobon/luna-chat 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-10", "2026-12-23"]
     y-axis "stars" 31 --> 34
     line [33, 32, 33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

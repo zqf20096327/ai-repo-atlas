@@ -1,6 +1,6 @@
 # ecnu-sea/SEA
 
-⭐ 92 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/ecnu-sea/SEA) · [官网](https://ecnu-sea.github.io/) · 组织维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-01-18 · [GitHub](https://github.com/ecnu-sea/SEA) · [官网](https://ecnu-sea.github.io/) · 组织维护
 
 **面向科研作者的自动化论文评审框架（EMNLP 2024）**
 
@@ -43,12 +43,12 @@ ECNU 团队开发的自动化论文评审框架，含 Standardization、Evaluati
 ```mermaid
 xychart-beta
     title "ecnu-sea/SEA 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
     y-axis "stars" 90 --> 93
-    line [91, 92, 92]
+    line [91, 92, 91]
 ```
 
-2026-11-23 91 → 2026-12-22 92（+1）
+2026-11-24 91 → 2026-12-23 91（+0）
 
 
 ---

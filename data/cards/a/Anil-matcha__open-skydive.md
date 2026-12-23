@@ -1,6 +1,6 @@
 # Anil-matcha/open-skydive
 
-⭐ 4,601 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
+⭐ 4,691 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
 
 **语音+屏幕驱动的桌面操作 agent，用语音让电脑执行任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/open-skydive 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 3839 --> 4670
-    line [3908, 4101, 4229, 4439, 4601]
+    title "Anil-matcha/open-skydive 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 3830 --> 4769
+    line [3908, 4101, 4229, 4439, 4601, 4691]
 ```
 
-2026-12-18 3,908 → 2026-12-22 4,601（+693）
+2026-12-18 3,908 → 2026-12-23 4,691（+783）
 
 
 ---

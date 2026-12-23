@@ -1,6 +1,6 @@
 # agencyenterprise/GlossoGen
 
-⭐ 32 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/agencyenterprise/GlossoGen) · [官网](https://agencyenterprise.github.io/GlossoGen/) · 组织维护
 
 **面向研究者的 LLM 多智能体受控实验平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agencyenterprise/GlossoGen 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-19", "2026-12-22"]
+    title "agencyenterprise/GlossoGen 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 27 --> 33
-    line [28, 30, 31, 32]
+    line [28, 30, 31, 32, 32]
 ```
 
-2026-11-23 28 → 2026-12-22 32（+4）
+2026-11-24 28 → 2026-12-23 32（+4）
 
 
 ---

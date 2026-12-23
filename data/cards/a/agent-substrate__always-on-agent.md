@@ -1,6 +1,6 @@
 # agent-substrate/always-on-agent
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agent-substrate/always-on-agent) · [官网](https://www.youtube.com/watch?v=D5a9tyPkaPY) · 组织维护
+⭐ 45 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/agent-substrate/always-on-agent) · [官网](https://www.youtube.com/watch?v=D5a9tyPkaPY) · 组织维护
 
 **在 Agent Substrate 上运行常驻消息型 agent 的参考实现**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "agent-substrate/always-on-agent 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 35 --> 45
-    line [36, 38, 39, 40, 41, 42, 43, 44]
+    title "agent-substrate/always-on-agent 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 35 --> 46
+    line [36, 38, 39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-11-23 36 → 2026-12-22 44（+8）
+2026-11-24 36 → 2026-12-23 45（+9）
 
 
 ---

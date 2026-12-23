@@ -1,6 +1,6 @@
 # joanby/r-course
 
-⭐ 150 · Java · MIT · 推送 2026-10-14 · [GitHub](https://github.com/joanby/r-course) · [官网](https://www.udemy.com/r-data-science/?couponCode=GIT_JB) · 个人维护
+⭐ 150 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joanby/r-course) · [官网](https://www.udemy.com/r-data-science/?couponCode=GIT_JB) · 个人维护
 
 **R 数据分析入门到进阶的课程配套代码仓库（西语）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joanby/r-course 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
     y-axis "stars" 148 --> 151
     line [149, 150, 150]
 ```
 
-2026-11-23 149 → 2026-12-22 150（+1）
+2026-11-24 149 → 2026-12-23 150（+1）
 
 
 ---

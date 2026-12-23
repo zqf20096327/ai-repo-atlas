@@ -1,6 +1,6 @@
 # alanautofin-a11y/open-operator-payment-proxy
 
-⭐ 122 · 推送 2026-11-02 · [GitHub](https://github.com/alanautofin-a11y/open-operator-payment-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 109 · 推送 2026-11-02 · [GitHub](https://github.com/alanautofin-a11y/open-operator-payment-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI Agent 支付场景的 CoreGold 虚拟卡介绍文档**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "alanautofin-a11y/open-operator-payment-proxy 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 73 --> 137
-    line [78, 94, 119, 120, 126, 132, 129, 127, 123, 122, 122]
+    line [78, 94, 119, 120, 126, 132, 129, 127, 123, 122, 109]
 ```
 
-2026-11-23 78 → 2026-12-22 122（+44）
+2026-11-24 78 → 2026-12-23 109（+31）
 
 
 ---

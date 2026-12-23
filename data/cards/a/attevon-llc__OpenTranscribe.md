@@ -1,6 +1,6 @@
 # attevon-llc/OpenTranscribe
 
-⭐ 124 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/attevon-llc/OpenTranscribe) · [官网](https://docs.opentranscribe.app) · 组织维护
+⭐ 124 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/attevon-llc/OpenTranscribe) · [官网](https://docs.opentranscribe.app) · 组织维护
 
 **自托管音视频转写平台，提供说话人分离、检索与协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "attevon-llc/OpenTranscribe 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 115 --> 125
     line [116, 117, 118, 120, 121, 122, 123, 124, 124]
 ```
 
-2026-11-23 116 → 2026-12-22 124（+8）
+2026-11-24 116 → 2026-12-23 124（+8）
 
 
 ---

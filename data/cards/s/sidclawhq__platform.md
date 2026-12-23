@@ -1,6 +1,6 @@
 # sidclawhq/platform
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/sidclawhq/platform) · [官网](https://sidclaw.com) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sidclawhq/platform) · [官网](https://sidclaw.com) · 组织维护
 
 **AI agent 治理层：拦截工具调用，按策略审批并留痕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sidclawhq/platform 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

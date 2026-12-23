@@ -1,6 +1,6 @@
 # sonisoft-cnanda/now-sdk-ext-mcp
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/sonisoft-cnanda/now-sdk-ext-mcp) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sonisoft-cnanda/now-sdk-ext-mcp) · 组织维护
 
 **让 AI 助手直接操作 ServiceNow 实例的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sonisoft-cnanda/now-sdk-ext-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-23 16 → 2026-12-22 16（+0）
+2026-11-24 16 → 2026-12-23 16（+0）
 
 
 ---

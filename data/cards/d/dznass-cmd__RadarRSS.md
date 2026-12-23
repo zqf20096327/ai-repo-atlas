@@ -1,6 +1,6 @@
 # dznass-cmd/RadarRSS
 
-⭐ 69 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/dznass-cmd/RadarRSS) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dznass-cmd/RadarRSS) · 个人维护
 
 **跨平台 RSS 阅读器：Gemini AI 策展、摘要与聚合新闻**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "dznass-cmd/RadarRSS 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-23 69 → 2026-12-22 69（+0）
+2026-11-24 69 → 2026-12-23 69（+0）
 
 
 ---

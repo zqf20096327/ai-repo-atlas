@@ -46,12 +46,12 @@ MDMA（Markdown Document with Mounted Applications）用 fenced mdma 代码块�
 ```mermaid
 xychart-beta
     title "MobileReality/mdma 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-23 77 → 2026-12-22 77（+0）
+2026-11-24 77 → 2026-12-23 77（+0）
 
 
 ---

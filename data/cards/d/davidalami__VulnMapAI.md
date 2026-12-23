@@ -1,6 +1,6 @@
 # davidalami/VulnMapAI
 
-⭐ 34 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
 **将 nmap 扫描与 LLM 结合生成漏洞报告的安全工具**
 
@@ -46,12 +46,12 @@ VulnMapAI 通过 nmap 自动发现与扫描目标系统，将 OpenAI 兼容端�
 ```mermaid
 xychart-beta
     title "davidalami/VulnMapAI 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-23 34 → 2026-12-22 34（+0）
+2026-11-24 34 → 2026-12-23 34（+0）
 
 
 ---

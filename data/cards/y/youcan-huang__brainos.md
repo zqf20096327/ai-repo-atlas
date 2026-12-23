@@ -1,6 +1,6 @@
 # youcan-huang/brainos
 
-⭐ 46 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/youcan-huang/brainos) · [官网](https://ip.lhbl.com.cn/alliance/) · 组织维护 · 中文 README
+⭐ 50 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/youcan-huang/brainos) · [官网](https://ip.lhbl.com.cn/alliance/) · 组织维护 · 中文 README
 
 **本地 Markdown 第二大脑基座：给 AI 工具提供统一个人上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "youcan-huang/brainos 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 10 --> 49
-    line [13, 35, 40, 45, 46]
+    title "youcan-huang/brainos 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 10 --> 53
+    line [13, 35, 40, 45, 46, 50]
 ```
 
-2026-12-17 13 → 2026-12-22 46（+33）
+2026-12-17 13 → 2026-12-23 50（+37）
 
 
 ---

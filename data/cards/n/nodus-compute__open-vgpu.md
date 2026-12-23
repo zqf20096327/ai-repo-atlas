@@ -1,6 +1,6 @@
 # nodus-compute/open-vgpu
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nodus-compute/open-vgpu) · [官网](https://nodus-compute.ai) · 组织维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nodus-compute/open-vgpu) · [官网](https://nodus-compute.ai) · 组织维护
 
 **为 GPU 所有者提供本地 GPU 虚拟化切片与 AI 训练推理编排**
 
@@ -47,12 +47,12 @@ Nodus Compute 开源的 GPU 虚拟化与本地 AI 编排工具，以 CLI 形式�
 ```mermaid
 xychart-beta
     title "nodus-compute/open-vgpu 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
     y-axis "stars" 2 --> 7
     line [3, 4, 3, 4, 5, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-22 6（+3）
+2026-12-12 3 → 2026-12-23 6（+3）
 
 
 ---

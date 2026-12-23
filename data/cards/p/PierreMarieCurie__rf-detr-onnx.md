@@ -1,6 +1,6 @@
 # PierreMarieCurie/rf-detr-onnx
 
-⭐ 106 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/PierreMarieCurie/rf-detr-onnx) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-01-31 · [GitHub](https://github.com/PierreMarieCurie/rf-detr-onnx) · 个人维护
 
 **RF-DETR 目标检测模型的 ONNX 转换与推理工具集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PierreMarieCurie/rf-detr-onnx 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 104 --> 107
-    line [105, 106, 106]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 104 --> 108
+    line [105, 106, 107]
 ```
 
-2026-11-23 105 → 2026-12-22 106（+1）
+2026-11-24 105 → 2026-12-23 107（+2）
 
 
 ---

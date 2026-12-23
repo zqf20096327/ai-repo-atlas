@@ -1,6 +1,6 @@
 # vanvalenlab/deepcell-spots
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-06-04 · [GitHub](https://github.com/vanvalenlab/deepcell-spots) · [官网](https://deepcell-spots.readthedocs.io/) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vanvalenlab/deepcell-spots) · [官网](https://deepcell-spots.readthedocs.io/) · 组织维护
 
 **空间转录组荧光点检测的深度学习 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vanvalenlab/deepcell-spots 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-23 24 → 2026-12-22 25（+1）
+2026-11-24 24 → 2026-12-23 25（+1）
 
 
 ---

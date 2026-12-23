@@ -1,6 +1,6 @@
 # FutureisinPast/mcp-agent-switchboard
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/FutureisinPast/mcp-agent-switchboard) · 个人维护
+⭐ 20 · Python · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/FutureisinPast/mcp-agent-switchboard) · 个人维护
 
 **本地 MCP 中枢：让 Codex/Claude Code/Gemini 等编程助手互相协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FutureisinPast/mcp-agent-switchboard 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-20", "2026-12-23"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    line [19, 20, 21, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 21（+2）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

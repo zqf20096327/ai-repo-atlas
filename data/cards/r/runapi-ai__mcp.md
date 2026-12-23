@@ -1,6 +1,6 @@
 # runapi-ai/mcp
 
-⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
+⭐ 58 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/runapi-ai/mcp) · [官网](https://runapi.ai) · 组织维护
 
 **让 MCP 编码工具接入 RunAPI 目录、定价与媒体任务创建的 server**
 
@@ -47,12 +47,12 @@ RunAPI MCP Server 将 MCP 兼容的编码工具连接到 RunAPI：助手可浏�
 ```mermaid
 xychart-beta
     title "runapi-ai/mcp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 55 --> 59
     line [56, 58, 58]
 ```
 
-2026-11-23 56 → 2026-12-22 58（+2）
+2026-11-24 56 → 2026-12-23 58（+2）
 
 
 ---

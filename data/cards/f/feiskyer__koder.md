@@ -1,6 +1,6 @@
 # feiskyer/koder
 
-⭐ 98 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
+⭐ 99 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/feiskyer/koder) · 个人维护
 
 **面向开发者的终端 AI 编码助手（Python TUI 运行时）**
 
@@ -46,13 +46,13 @@ Koder 是一个实验性的开源终端 AI 编码助手：提供流式 TUI、SQL
 
 ```mermaid
 xychart-beta
-    title "feiskyer/koder 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 94 --> 99
-    line [95, 96, 97, 98]
+    title "feiskyer/koder 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-13", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 94 --> 100
+    line [95, 96, 97, 98, 99]
 ```
 
-2026-11-23 95 → 2026-12-22 98（+3）
+2026-11-24 95 → 2026-12-23 99（+4）
 
 
 ---

@@ -45,12 +45,12 @@ Custodian Labs Python SDK 的官方示例仓库：开发者以少量代码描述
 ```mermaid
 xychart-beta
     title "Custodian-Labs/custodian-labs-python-examples 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

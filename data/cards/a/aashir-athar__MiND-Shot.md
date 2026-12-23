@@ -1,6 +1,6 @@
 # aashir-athar/MiND-Shot
 
-⭐ 13 · Python · 推送 2026-12-21 · [GitHub](https://github.com/aashir-athar/MiND-Shot) · [官网](https://aashir-athar.github.io/MiND-Shot/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-22 · [GitHub](https://github.com/aashir-athar/MiND-Shot) · [官网](https://aashir-athar.github.io/MiND-Shot/) · 个人维护
 
 **跑在 GitHub Actions 上的 BTC/ETH 加密货币交易信号引擎，推送 Telegram 提醒**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aashir-athar/MiND-Shot 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-23"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-23 10 → 2026-12-22 13（+3）
+2026-11-24 10 → 2026-12-23 13（+3）
 
 
 ---

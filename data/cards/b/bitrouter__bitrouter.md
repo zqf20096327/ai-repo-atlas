@@ -1,6 +1,6 @@
 # bitrouter/bitrouter
 
-⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
+⭐ 245 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
 **面向开发者的 OpenAI/Anthropic 兼容推理网关与路由器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bitrouter/bitrouter 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-22"]
+    title "bitrouter/bitrouter 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-22", "2026-12-23"]
     y-axis "stars" 238 --> 247
-    line [239, 240, 242, 243, 244, 246]
+    line [239, 240, 242, 243, 244, 246, 245]
 ```
 
-2026-11-23 239 → 2026-12-22 246（+7）
+2026-11-24 239 → 2026-12-23 245（+6）
 
 
 ---

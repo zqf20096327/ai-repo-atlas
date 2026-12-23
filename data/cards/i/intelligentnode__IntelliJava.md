@@ -45,12 +45,12 @@ IntelliJava 是一个 Java 库，提供 RemoteLanguageModel、RemoteImageModel�
 ```mermaid
 xychart-beta
     title "intelligentnode/IntelliJava 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-12-21 64 → 2026-12-22 64（+0）
+2026-12-21 64 → 2026-12-23 64（+0）
 
 
 ---

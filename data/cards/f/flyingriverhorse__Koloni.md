@@ -1,6 +1,6 @@
 # flyingriverhorse/Koloni
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/flyingriverhorse/Koloni) · [官网](https://koloni.skyulf.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让多个 AI 编码 CLI 以团队协作的本地工作台**
 
@@ -11,7 +11,7 @@ KOLONİ 在本机将 Claude Code、Codex、GitHub Copilot CLI、agy 及本地 ll
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Francis1998/agentic-career-search
 
-⭐ 102 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Francis1998/agentic-career-search) · [官网](https://github.com/Francis1998/agentic-career-search#why-this-exists) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者用的可解释职位发现与申请追踪后端**
 

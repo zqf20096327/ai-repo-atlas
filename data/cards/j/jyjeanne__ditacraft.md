@@ -1,6 +1,6 @@
 # jyjeanne/ditacraft
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/jyjeanne/ditacraft) · [官网](https://marketplace.visualstudio.com/items?itemName=JeremyJeanne.ditacraft) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jyjeanne/ditacraft) · [官网](https://marketplace.visualstudio.com/items?itemName=JeremyJeanne.ditacraft) · 个人维护
 
 **给技术文档作者的 VS Code DITA 编辑与发布扩展，含 AI 辅助**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jyjeanne/ditacraft 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

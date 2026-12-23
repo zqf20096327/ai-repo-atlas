@@ -1,6 +1,6 @@
 # KacemMathlouthi/animus
 
-⭐ 23 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/KacemMathlouthi/animus) · [官网](https://tryanimus.app) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-09-20 · [GitHub](https://github.com/KacemMathlouthi/animus) · [官网](https://tryanimus.app) · 个人维护
 
 **对话式 agent 生成有解说的研究型解释视频（Manim）**
 
@@ -46,12 +46,12 @@ animus 是一个面向终端用户的交互式编码 agent：用户描述主题�
 ```mermaid
 xychart-beta
     title "KacemMathlouthi/animus 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 23, 24]
 ```
 
-2026-11-23 21 → 2026-12-22 23（+2）
+2026-11-24 21 → 2026-12-23 24（+3）
 
 
 ---

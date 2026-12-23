@@ -1,6 +1,6 @@
 # vsymbol/onebis
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/vsymbol/onebis) · 组织维护 · 中文 README
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vsymbol/onebis) · 组织维护 · 中文 README
 
 **给创作者/运营团队的多平台稿件管理与营销工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vsymbol/onebis 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-21 9 → 2026-12-22 9（+0）
+2026-12-21 9 → 2026-12-23 9（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ariannamethod/nanollama
 
-⭐ 56 · Python · GPL-3.0 · 推送 2026-05-04 · [GitHub](https://github.com/ariannamethod/nanollama) · 个人维护
+⭐ 56 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ariannamethod/nanollama) · 个人维护
 
 **从零训练 Llama 3 架构模型的全流程框架，含 Go 推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ariannamethod/nanollama 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-16", "2026-12-23"]
     y-axis "stars" 53 --> 57
     line [54, 55, 56, 56]
 ```
 
-2026-11-23 54 → 2026-12-22 56（+2）
+2026-11-24 54 → 2026-12-23 56（+2）
 
 
 ---

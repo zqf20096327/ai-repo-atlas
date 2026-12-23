@@ -1,6 +1,6 @@
 # chaserbisoninterface/Batch-AI-Image-Upscale-Prep
 
-⭐ 20 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chaserbisoninterface/Batch-AI-Image-Upscale-Prep) · 个人维护
+⭐ 19 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chaserbisoninterface/Batch-AI-Image-Upscale-Prep) · 个人维护
 
 **为本地放大器与 LoRA 训练批量裁剪缩放图片的 Windows 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chaserbisoninterface/Batch-AI-Image-Upscale-Prep 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-14", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-12-14 20 → 2026-12-22 20（+0）
+2026-12-14 20 → 2026-12-23 19（-1）
 
 
 ---

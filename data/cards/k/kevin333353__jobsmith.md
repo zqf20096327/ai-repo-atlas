@@ -1,6 +1,6 @@
 # kevin333353/jobsmith
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/kevin333353/jobsmith) · [官网](https://github.com/kevin333353/jobsmith/releases/latest) · 个人维护 · 中文 README
+⭐ 163 · Python · Apache-2.0 · 推送 2026-07-31 · [GitHub](https://github.com/kevin333353/jobsmith) · [官网](https://github.com/kevin333353/jobsmith/releases/latest) · 个人维护 · 中文 README
 
 **台湾求职者的多代理 AI 求职副驾驶：找职缺、健检履历、生成投递包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kevin333353/jobsmith 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 160 --> 163
-    line [161, 162, 162]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 160 --> 164
+    line [161, 162, 163]
 ```
 
-2026-11-23 161 → 2026-12-22 162（+1）
+2026-11-24 161 → 2026-12-23 163（+2）
 
 
 ---

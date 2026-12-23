@@ -1,6 +1,6 @@
 # ealcobaca/pymfe
 
-⭐ 148 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ealcobaca/pymfe) · [官网](https://pymfe.readthedocs.io) · 组织维护
+⭐ 147 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/ealcobaca/pymfe) · [官网](https://pymfe.readthedocs.io) · 组织维护
 
 **为机器学习研究者提供数据集元特征提取的 Python 库**
 
@@ -46,12 +46,12 @@ pymfe 是一个 Python 元特征提取库，按 General、Statistical、Informat
 ```mermaid
 xychart-beta
     title "ealcobaca/pymfe 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
     y-axis "stars" 146 --> 149
-    line [147, 148, 148]
+    line [147, 148, 147]
 ```
 
-2026-11-23 147 → 2026-12-22 148（+1）
+2026-11-24 147 → 2026-12-23 147（+0）
 
 
 ---

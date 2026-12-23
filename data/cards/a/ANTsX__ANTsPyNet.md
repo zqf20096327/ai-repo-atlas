@@ -1,6 +1,6 @@
 # ANTsX/ANTsPyNet
 
-⭐ 262 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/ANTsX/ANTsPyNet) · [官网](https://antspynet.readthedocs.io) · 组织维护
+⭐ 263 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/ANTsX/ANTsPyNet) · [官网](https://antspynet.readthedocs.io) · 组织维护
 
 **医学影像深度学习库：预训练模型+网络架构+训练工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ANTsX/ANTsPyNet 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 261 --> 263
-    line [262, 262]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 261 --> 264
+    line [262, 263]
 ```
 
-2026-11-23 262 → 2026-12-22 262（+0）
+2026-11-24 262 → 2026-12-23 263（+1）
 
 
 ---

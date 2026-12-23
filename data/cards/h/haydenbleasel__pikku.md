@@ -1,6 +1,6 @@
 # haydenbleasel/pikku
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/haydenbleasel/pikku) · [官网](https://pikku.world/) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/haydenbleasel/pikku) · [官网](https://pikku.world/) · 个人维护
 
 **面向旁观者的常驻自主 AI 水豚模拟世界**
 
@@ -45,12 +45,12 @@ Pikku 是一个运行在模拟小岛上的自主 AI 生物项目：世界为确�
 ```mermaid
 xychart-beta
     title "haydenbleasel/pikku 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 3 --> 14
-    line [4, 11, 12, 13, 13]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 3 --> 15
+    line [4, 11, 12, 13, 14]
 ```
 
-2026-12-09 4 → 2026-12-22 13（+9）
+2026-12-09 4 → 2026-12-23 14（+10）
 
 
 ---

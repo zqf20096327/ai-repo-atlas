@@ -1,6 +1,6 @@
 # MerlinStacks/overseek
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MerlinStacks/overseek) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MerlinStacks/overseek) · 组织维护
 
 **WooCommerce 店铺自托管一体化运营仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MerlinStacks/overseek 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

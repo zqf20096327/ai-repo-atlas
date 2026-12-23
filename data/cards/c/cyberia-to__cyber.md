@@ -1,6 +1,6 @@
 # cyberia-to/cyber
 
-⭐ 54 · Nushell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cyberia-to/cyber) · [官网](https://cyber.page) · 组织维护
+⭐ 54 · Nushell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/cyberia-to/cyber) · [官网](https://cyber.page) · 组织维护
 
 **面向开发者的去中心化"超级智能"协议节点软件**
 
@@ -46,12 +46,12 @@ Cyber 是一个基于 Cosmos SDK/CosmWasm 技术栈的区块链协议节点（Ru
 ```mermaid
 xychart-beta
     title "cyberia-to/cyber 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-23 54 → 2026-12-22 54（+0）
+2026-11-24 54 → 2026-12-23 54（+0）
 
 
 ---

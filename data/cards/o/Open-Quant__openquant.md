@@ -45,12 +45,12 @@ OpenQuant 用 Rust 实现《Advances in Financial Machine Learning》书中的�
 ```mermaid
 xychart-beta
     title "Open-Quant/openquant 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-18", "2026-12-23"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-23 56 → 2026-12-22 58（+2）
+2026-11-24 56 → 2026-12-23 58（+2）
 
 
 ---

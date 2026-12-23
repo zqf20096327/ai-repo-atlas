@@ -1,6 +1,6 @@
 # krishna3163/awesome-android-app-repositories
 
-⭐ 28 · Python · 推送 2026-12-14 · [GitHub](https://github.com/krishna3163/awesome-android-app-repositories) · [官网](https://github.com/krishna3163/awesome-android-app-repositories#readme) · 个人维护
+⭐ 29 · Python · 推送 2026-12-14 · [GitHub](https://github.com/krishna3163/awesome-android-app-repositories) · [官网](https://github.com/krishna3163/awesome-android-app-repositories#readme) · 个人维护
 
 **从 Telegram 自动同步的开源 Android 应用与工具策展目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krishna3163/awesome-android-app-repositories 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 21 --> 29
-    line [22, 23, 25, 26, 27, 28]
+    title "krishna3163/awesome-android-app-repositories 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-05", "2026-12-12", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 21 --> 30
+    line [22, 23, 25, 26, 27, 28, 29]
 ```
 
-2026-11-23 22 → 2026-12-22 28（+6）
+2026-11-24 22 → 2026-12-23 29（+7）
 
 
 ---

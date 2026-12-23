@@ -1,6 +1,6 @@
 # carbon-design-system/Carbon-Monitor
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/carbon-design-system/Carbon-Monitor) · 组织维护
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/carbon-design-system/Carbon-Monitor) · 组织维护
 
 **IBM Carbon 仓库的 agentic AI PR 审查与 agent 调度框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "carbon-design-system/Carbon-Monitor 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-23 34 → 2026-12-22 35（+1）
+2026-11-24 34 → 2026-12-23 35（+1）
 
 
 ---

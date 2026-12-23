@@ -1,6 +1,6 @@
 # rodnye/codepicker
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rodnye/codepicker) · [官网](http://rodny.is-a.dev/codepicker/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rodnye/codepicker) · [官网](http://rodny.is-a.dev/codepicker/) · 个人维护
 
 **把代码库转 Markdown 供 LLM 使用、并逆向写回的 CLI**
 
@@ -46,12 +46,12 @@ Node.js 命令行工具 codepicker，双向转换代码与 Markdown：pick 命�
 ```mermaid
 xychart-beta
     title "rodnye/codepicker 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-23 15 → 2026-12-22 16（+1）
+2026-11-24 15 → 2026-12-23 17（+2）
 
 
 ---

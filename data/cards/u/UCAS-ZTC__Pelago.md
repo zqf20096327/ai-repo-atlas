@@ -1,6 +1,6 @@
 # UCAS-ZTC/Pelago
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
 
 **给多 agent 团队组织化管理的本地优先桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "UCAS-ZTC/Pelago 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 44
     line [5, 13, 19, 31, 35, 41, 41]
 ```
 
-2026-12-13 5 → 2026-12-22 41（+36）
+2026-12-13 5 → 2026-12-23 41（+36）
 
 
 ---

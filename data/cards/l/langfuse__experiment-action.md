@@ -1,6 +1,6 @@
 # langfuse/experiment-action
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/langfuse/experiment-action) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langfuse/experiment-action) · 组织维护
 
 **在 GitHub Actions 中运行 Langfuse 实验的 CI 组件**
 
@@ -44,13 +44,13 @@ Langfuse 官方维护的 GitHub Action：在 CI 流水线中加载用户的实�
 
 ```mermaid
 xychart-beta
-    title "langfuse/experiment-action 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "langfuse/experiment-action 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 18（+1）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

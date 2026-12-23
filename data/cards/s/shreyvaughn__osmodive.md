@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 73 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 95 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音控制的电脑操作 Agent，免费开源替代 Skydive**
 
@@ -45,13 +45,13 @@ OsmoDive 是面向 macOS 的语音控制 computer-use agent：按住快捷键（
 
 ```mermaid
 xychart-beta
-    title "shreyvaughn/osmodive 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 15 --> 78
-    line [20, 46, 73]
+    title "shreyvaughn/osmodive 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 13 --> 102
+    line [20, 46, 73, 95]
 ```
 
-2026-12-20 20 → 2026-12-22 73（+53）
+2026-12-20 20 → 2026-12-23 95（+75）
 
 
 ---

@@ -1,6 +1,6 @@
 # yak1234/toska
 
-⭐ 11 · C++ · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/yak1234/toska) · 个人维护
+⭐ 12 · C++ · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/yak1234/toska) · 个人维护
 
 **给画师的内置 AI Agent 绘画工具（Krita 分支）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yak1234/toska 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 12（+1）
 
 
 ---

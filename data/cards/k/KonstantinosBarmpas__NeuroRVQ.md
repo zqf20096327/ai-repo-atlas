@@ -1,6 +1,6 @@
 # KonstantinosBarmpas/NeuroRVQ
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/KonstantinosBarmpas/NeuroRVQ) · [官网](https://neurorvq.github.io) · 组织维护
 
 **生物信号分词器与基础模型实现，面向 BCI 科研**
 
@@ -45,13 +45,13 @@ NeurIPS 2026 论文 NeuroRVQ 的官方实现：一套模态自适应的生物信
 
 ```mermaid
 xychart-beta
-    title "KonstantinosBarmpas/NeuroRVQ 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 57 --> 66
-    line [58, 59, 61, 62, 63, 64, 65]
+    title "KonstantinosBarmpas/NeuroRVQ 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 57 --> 67
+    line [58, 59, 61, 62, 63, 64, 65, 66]
 ```
 
-2026-11-23 58 → 2026-12-22 65（+7）
+2026-11-24 58 → 2026-12-23 66（+8）
 
 
 ---

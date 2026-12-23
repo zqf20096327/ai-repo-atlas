@@ -1,6 +1,6 @@
 # oliver-zehentleitner/maity
 
-⭐ 79 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
+⭐ 80 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/oliver-zehentleitner/maity) · [官网](https://maity.dev) · 个人维护
 
 **多 AI 编码 agent 协作中枢：人机同板协作开发**
 
@@ -45,13 +45,13 @@ Maity 是一个开源 hub，让开发者把来自不同厂商的编码 agent 接
 
 ```mermaid
 xychart-beta
-    title "oliver-zehentleitner/maity 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 62 --> 80
-    line [63, 65, 66, 67, 69, 72, 71, 72, 73, 74, 76, 79]
+    title "oliver-zehentleitner/maity 星数(近 13 点)"
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 62 --> 81
+    line [63, 65, 66, 67, 69, 72, 71, 72, 73, 74, 76, 79, 80]
 ```
 
-2026-11-23 63 → 2026-12-22 79（+16）
+2026-11-24 63 → 2026-12-23 80（+17）
 
 
 ---

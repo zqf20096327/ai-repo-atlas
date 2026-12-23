@@ -1,6 +1,6 @@
 # Enclave-Labs-Inc/Ontos
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Enclave-Labs-Inc/Ontos) · [官网](https://getenclave.ai) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Enclave-Labs-Inc/Ontos) · [官网](https://getenclave.ai) · 组织维护
 
 **企业级知识图谱运行时：VPC 内溯源图谱供 agent 查询**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Enclave-Labs-Inc/Ontos 星数(近 5 点)"
-    x-axis ["2026-11-06", "2026-11-08", "2026-11-26", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 7 --> 17
-    line [8, 9, 10, 12, 16]
+    title "Enclave-Labs-Inc/Ontos 星数(近 6 点)"
+    x-axis ["2026-11-07", "2026-11-08", "2026-11-26", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 7 --> 20
+    line [8, 9, 10, 12, 16, 19]
 ```
 
-2026-11-06 8 → 2026-12-22 16（+8）
+2026-11-07 8 → 2026-12-23 19（+11）
 
 
 ---

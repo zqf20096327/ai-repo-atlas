@@ -1,6 +1,6 @@
 # KeyArgo/hermes-omniscience
 
-⭐ 11 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-omniscience) · [官网](https://keyargo.github.io/hermes-suite/omniscience.html) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/KeyArgo/hermes-omniscience) · [官网](https://keyargo.github.io/hermes-suite/omniscience.html) · 组织维护
 
 **给 Hermes agent 的本地只读运行可视化与回放插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "KeyArgo/hermes-omniscience 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 7, 8, 9, 11, 11]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 7, 8, 9, 11, 12]
 ```
 
-2026-11-26 7 → 2026-12-22 11（+4）
+2026-11-26 7 → 2026-12-23 12（+5）
 
 
 ---

@@ -47,12 +47,12 @@ Python CLI 工具，内置量化 0.8B Qwen3.5（GGUF，约 500 MB）经 llama.cp
 ```mermaid
 xychart-beta
     title "kouhxp/fftext 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

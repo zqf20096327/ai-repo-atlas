@@ -1,6 +1,6 @@
 # genged/capshelf
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/genged/capshelf) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/genged/capshelf) · 个人维护
 
 **跨仓库共享与版本锁定 Claude Code 技能配置的 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "genged/capshelf 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-23 22 → 2026-12-22 22（+0）
+2026-11-24 22 → 2026-12-23 22（+0）
 
 
 ---

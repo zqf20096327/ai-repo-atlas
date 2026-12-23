@@ -1,6 +1,6 @@
 # jlee-ax/docpin
 
-⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/jlee-ax/docpin) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/jlee-ax/docpin) · 个人维护 · 中文 README
 
 **面向研究者的 PDF 论文问答 agent，答案可溯源到原文段落**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jlee-ax/docpin 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23"]
     y-axis "stars" 4 --> 11
     line [5, 6, 8, 10, 10]
 ```
 
-2026-12-14 5 → 2026-12-22 10（+5）
+2026-12-14 5 → 2026-12-23 10（+5）
 
 
 ---

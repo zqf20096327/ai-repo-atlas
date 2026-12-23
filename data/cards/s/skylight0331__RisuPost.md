@@ -46,13 +46,13 @@ RisuAI에서 갈라진 PocketRisu v1.17.0의 비공식 포크로, Tauri/Svelte/R
 
 ```mermaid
 xychart-beta
-    title "skylight0331/RisuPost 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    title "skylight0331/RisuPost 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-21 3 → 2026-12-22 5（+2）
+2026-12-21 3 → 2026-12-23 5（+2）
 
 
 ---

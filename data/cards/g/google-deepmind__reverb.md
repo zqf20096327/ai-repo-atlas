@@ -1,6 +1,6 @@
 # google-deepmind/reverb
 
-⭐ 799 · C++ · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/google-deepmind/reverb) · 组织维护
+⭐ 799 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/reverb) · 组织维护
 
 **面向机器学习研究的数据存储与传输系统，主要作分布式 RL 经验回放**
 
@@ -46,12 +46,12 @@ DeepMind 开源的 C++ 实现数据存储与传输系统，主要用作分布式
 ```mermaid
 xychart-beta
     title "google-deepmind/reverb 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-09", "2026-12-20", "2026-12-23"]
     y-axis "stars" 795 --> 800
     line [796, 797, 798, 799, 799]
 ```
 
-2026-11-23 796 → 2026-12-22 799（+3）
+2026-11-24 796 → 2026-12-23 799（+3）
 
 
 ---

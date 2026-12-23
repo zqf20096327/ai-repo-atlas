@@ -1,6 +1,6 @@
 # vicotrbb/cubebot
 
-⭐ 175 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/vicotrbb/cubebot) · [官网](https://cubebot.io) · 个人维护
+⭐ 175 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vicotrbb/cubebot) · [官网](https://cubebot.io) · 个人维护
 
 **自托管持久 AI Agent 平台：每个 Agent 配独立记忆、工作区与虚拟机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vicotrbb/cubebot 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-19", "2026-12-23"]
     y-axis "stars" 173 --> 176
     line [174, 175, 175]
 ```
 
-2026-12-12 174 → 2026-12-22 175（+1）
+2026-12-12 174 → 2026-12-23 175（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Nikhil0311-cod/Thodar-releases
 
-⭐ 3 · 推送 2026-12-21 · [GitHub](https://github.com/Nikhil0311-cod/Thodar-releases) · 个人维护
+⭐ 3 · 推送 2026-12-22 · [GitHub](https://github.com/Nikhil0311-cod/Thodar-releases) · 个人维护
 
 **Android 端 Liquid Glass 风格 RSS 阅读器，带本地摘要与朗读**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil0311-cod/Thodar-releases 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # snad-space/coniferest
 
-⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/snad-space/coniferest) · [官网](https://coniferest.snad.space) · 组织维护
 
 **天文学家做主动异常检测的隔离森林 Python 包**
 
@@ -45,12 +45,12 @@ SNAD 合作组维护的主动异常检测 Python 包，包含三个模型：基�
 ```mermaid
 xychart-beta
     title "snad-space/coniferest 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

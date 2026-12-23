@@ -1,6 +1,6 @@
 # jolovicdev/shandu
 
-⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://shandu.app) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jolovicdev/shandu) · [官网](https://shandu.app) · 个人维护
 
 **本地运行的深度研究 agent：多源检索并审计每条引用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jolovicdev/shandu 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-23"]
     y-axis "stars" 12 --> 28
     line [13, 15, 22, 26, 27, 27]
 ```
 
-2026-11-23 13 → 2026-12-22 27（+14）
+2026-11-24 13 → 2026-12-23 27（+14）
 
 
 ---

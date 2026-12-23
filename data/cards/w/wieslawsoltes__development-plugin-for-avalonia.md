@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wieslawsoltes/development-plugin-for-avalonia 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
+    title "wieslawsoltes/development-plugin-for-avalonia 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 91 --> 95
-    line [92, 93, 94]
+    line [92, 93, 94, 94]
 ```
 
-2026-11-23 92 → 2026-12-22 94（+2）
+2026-11-24 92 → 2026-12-23 94（+2）
 
 
 ---

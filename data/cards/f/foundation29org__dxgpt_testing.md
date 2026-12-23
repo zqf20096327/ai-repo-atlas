@@ -1,6 +1,6 @@
 # foundation29org/dxgpt_testing
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/foundation29org/dxgpt_testing) · 组织维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/foundation29org/dxgpt_testing) · 组织维护
 
 **针对常见与罕见疾病的 DxGPT 多模型诊断评测集**
 
@@ -46,12 +46,12 @@ Foundation29 维护的 DxGPT 评测仓库：用合成与真实数据集评估多
 ```mermaid
 xychart-beta
     title "foundation29org/dxgpt_testing 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-21 12 → 2026-12-22 12（+0）
+2026-12-21 12 → 2026-12-23 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zrnge/LogLens
 
-⭐ 12 · HTML · MIT · 推送 2026-04-11 · [GitHub](https://github.com/zrnge/LogLens) · [官网](https://zrnge.github.io/LogLens/) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-04-11 · [GitHub](https://github.com/zrnge/LogLens) · [官网](https://zrnge.github.io/LogLens/) · 个人维护
 
 **浏览器内运行的本地日志探索器，配 Ollama AI 分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zrnge/LogLens 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-23 11 → 2026-12-22 12（+1）
+2026-11-24 11 → 2026-12-23 13（+2）
 
 
 ---

@@ -47,12 +47,12 @@ Python 编写的长篇小说生成系统，通过 story tick 循环逐场景推�
 ```mermaid
 xychart-beta
     title "EdwardAThomson/StoryDaemon 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-23 44 → 2026-12-22 44（+0）
+2026-11-24 44 → 2026-12-23 44（+0）
 
 
 ---

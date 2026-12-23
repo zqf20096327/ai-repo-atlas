@@ -44,13 +44,13 @@ FaceLookup 是一个托管在 facelookup.online 的反向人脸搜索网站：�
 
 ```mermaid
 xychart-beta
-    title "pretty021/FaceLookup.online 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-22"]
+    title "pretty021/FaceLookup.online 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
     y-axis "stars" 26 --> 42
-    line [27, 32, 41]
+    line [27, 32, 41, 41]
 ```
 
-2026-12-16 27 → 2026-12-22 41（+14）
+2026-12-16 27 → 2026-12-23 41（+14）
 
 
 ---

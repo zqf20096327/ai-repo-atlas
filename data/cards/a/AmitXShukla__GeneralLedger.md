@@ -1,6 +1,6 @@
 # AmitXShukla/GeneralLedger
 
-⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/AmitXShukla/GeneralLedger) · [官网](https://amitxshukla.github.io/GeneralLedger/) · 个人维护
+⭐ 14 · Python · 推送 2026-12-22 · [GitHub](https://github.com/AmitXShukla/GeneralLedger) · [官网](https://amitxshukla.github.io/GeneralLedger/) · 个人维护
 
 **面向开发者的 Python 总账/ERP 数据科学教程书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AmitXShukla/GeneralLedger 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-21 14 → 2026-12-22 14（+0）
+2026-12-21 14 → 2026-12-23 14（+0）
 
 
 ---

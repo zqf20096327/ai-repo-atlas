@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DivitMittal/CARLA-Autonomous-Driving 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-20", "2026-12-22"]
+    title "DivitMittal/CARLA-Autonomous-Driving 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 30 --> 35
-    line [31, 32, 33, 34]
+    line [31, 32, 33, 34, 34]
 ```
 
-2026-11-23 31 → 2026-12-22 34（+3）
+2026-11-24 31 → 2026-12-23 34（+3）
 
 
 ---

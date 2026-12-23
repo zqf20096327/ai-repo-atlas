@@ -1,6 +1,6 @@
 # SH11235/tatara
 
-⭐ 10 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SH11235/tatara) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SH11235/tatara) · 个人维护
 
 **面向将棋开发者的 Rust NNUE 评估网络 GPU 训练器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SH11235/tatara 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-22 10（+0）
+2026-12-12 10 → 2026-12-23 10（+0）
 
 
 ---

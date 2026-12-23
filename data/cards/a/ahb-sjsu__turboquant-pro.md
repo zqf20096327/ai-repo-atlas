@@ -1,6 +1,6 @@
 # ahb-sjsu/turboquant-pro
 
-⭐ 28 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 个人维护
 
 **面向嵌入索引与 LLM KV 缓存的按消费方度量压缩库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahb-sjsu/turboquant-pro 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-23"]
     y-axis "stars" 26 --> 29
     line [28, 27, 28, 28]
 ```
 
-2026-11-23 28 → 2026-12-22 28（+0）
+2026-11-24 28 → 2026-12-23 28（+0）
 
 
 ---

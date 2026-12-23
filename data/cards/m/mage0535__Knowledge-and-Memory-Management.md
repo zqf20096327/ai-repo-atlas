@@ -1,6 +1,6 @@
 # mage0535/Knowledge-and-Memory-Management
 
-⭐ 11 · Python · 推送 2026-06-30 · [GitHub](https://github.com/mage0535/Knowledge-and-Memory-Management) · [官网](https://github.com/mage0535/hermes-memory-installer) · 个人维护 · 中文 README
+⭐ 11 · Python · 推送 2026-12-22 · [GitHub](https://github.com/mage0535/Knowledge-and-Memory-Management) · [官网](https://github.com/mage0535/hermes-memory-installer) · 个人维护 · 中文 README
 
 **为 AI Agent 提供知识采集、笔记生成、检索与云盘同步的插件**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "mage0535/Knowledge-and-Memory-Management 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-16 11 → 2026-12-22 11（+0）
+2026-12-16 11 → 2026-12-23 11（+0）
 
 
 ---

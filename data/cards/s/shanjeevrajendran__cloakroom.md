@@ -1,6 +1,6 @@
 # shanjeevrajendran/cloakroom
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
 
 **在 AI 编码代理读取前掩蔽本机密钥与个人数据的钩子工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shanjeevrajendran/cloakroom 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 13 --> 19
-    line [14, 15, 17, 18, 18]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 13 --> 20
+    line [14, 15, 17, 18, 19]
 ```
 
-2026-11-23 14 → 2026-12-22 18（+4）
+2026-11-24 14 → 2026-12-23 19（+5）
 
 
 ---

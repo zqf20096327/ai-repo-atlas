@@ -1,6 +1,6 @@
 # miskibin/tygodnik-sejmowy
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/miskibin/tygodnik-sejmowy) · [官网](http://tygodniksejmowy.pl/) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/miskibin/tygodnik-sejmowy) · [官网](http://tygodniksejmowy.pl/) · 个人维护
 
 **波兰议会周报应用：LLM 增强的议会活动数据管道与网页/移动端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "miskibin/tygodnik-sejmowy 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-23 18 → 2026-12-22 18（+0）
+2026-11-24 18 → 2026-12-23 18（+0）
 
 
 ---

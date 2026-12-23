@@ -1,6 +1,6 @@
 # KochC/opencode-llm-proxy
 
-⭐ 98 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/KochC/opencode-llm-proxy) · [官网](https://www.npmjs.com/package/opencode-llm-proxy) · 个人维护
 
 **本地 LLM 网关插件：让任意 API 格式的工具复用 OpenCode 已配置的模型**
 
@@ -46,12 +46,12 @@ OpenCode 插件，启动本地 HTTP 服务（默认 127.0.0.1:4010），在工�
 ```mermaid
 xychart-beta
     title "KochC/opencode-llm-proxy 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 90 --> 99
-    line [91, 92, 91, 92, 93, 95, 96, 97, 98, 98]
+    line [91, 92, 91, 92, 93, 95, 96, 97, 98, 97]
 ```
 
-2026-11-23 91 → 2026-12-22 98（+7）
+2026-11-24 91 → 2026-12-23 97（+6）
 
 
 ---

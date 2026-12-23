@@ -1,6 +1,6 @@
 # taishikato/supadocs
 
-⭐ 29 · TypeScript · 推送 2025-12-26 · [GitHub](https://github.com/taishikato/supadocs) · [官网](https://supadocs-ai.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的 AI 文档站模板：内置 RAG 搜索与聊天**
 

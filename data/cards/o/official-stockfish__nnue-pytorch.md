@@ -1,6 +1,6 @@
 # official-stockfish/nnue-pytorch
 
-⭐ 517 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/official-stockfish/nnue-pytorch) · 组织维护
+⭐ 518 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/official-stockfish/nnue-pytorch) · 组织维护
 
 **Stockfish NNUE 国际象棋评估网络的 PyTorch 训练器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "official-stockfish/nnue-pytorch 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 509 --> 518
-    line [510, 511, 512, 513, 512, 513, 514, 515, 516, 517]
+    title "official-stockfish/nnue-pytorch 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 509 --> 519
+    line [510, 511, 512, 513, 512, 513, 514, 515, 516, 517, 518]
 ```
 
-2026-11-23 510 → 2026-12-22 517（+7）
+2026-11-24 510 → 2026-12-23 518（+8）
 
 
 ---

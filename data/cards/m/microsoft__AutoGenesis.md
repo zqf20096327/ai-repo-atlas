@@ -1,6 +1,6 @@
 # microsoft/AutoGenesis
 
-⭐ 141 · TypeScript · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/microsoft/AutoGenesis) · 组织维护 · 中文 README
+⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/AutoGenesis) · 组织维护 · 中文 README
 
 **微软的 MCP 自动化测试框架，覆盖桌面与移动应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/AutoGenesis 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-10", "2026-12-23"]
     y-axis "stars" 137 --> 142
     line [139, 138, 139, 141, 141]
 ```
 
-2026-11-23 139 → 2026-12-22 141（+2）
+2026-11-24 139 → 2026-12-23 141（+2）
 
 
 ---

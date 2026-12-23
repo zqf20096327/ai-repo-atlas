@@ -1,6 +1,6 @@
 # DrawOffer/drawoffer
 
-⭐ 7 · Swift · 推送 2026-12-01 · [GitHub](https://github.com/DrawOffer/drawoffer) · [官网](https://www.drawoffer.com) · 组织维护 · 中文 README
+⭐ 7 · Swift · 推送 2026-12-22 · [GitHub](https://github.com/DrawOffer/drawoffer) · [官网](https://www.drawoffer.com) · 组织维护 · 中文 README
 
 **面向应届生和求职者的 AI 求职桌面客户端**
 
@@ -46,13 +46,13 @@ DrawOffer 的 macOS / Windows 原生桌面客户端，与网页版、微信小�
 
 ```mermaid
 xychart-beta
-    title "DrawOffer/drawoffer 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-09", "2026-12-22"]
+    title "DrawOffer/drawoffer 星数(近 4 点)"
+    x-axis ["2026-12-03", "2026-12-09", "2026-12-22", "2026-12-23"]
     y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    line [4, 6, 7, 7]
 ```
 
-2026-12-03 4 → 2026-12-22 7（+3）
+2026-12-03 4 → 2026-12-23 7（+3）
 
 
 ---

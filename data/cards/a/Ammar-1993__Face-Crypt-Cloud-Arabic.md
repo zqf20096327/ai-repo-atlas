@@ -1,6 +1,6 @@
 # Ammar-1993/Face-Crypt-Cloud-Arabic
 
-⭐ 14 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ammar-1993/Face-Crypt-Cloud-Arabic) · [官网](https://face-crypt-cloud-184918603595.us-central1.run.app) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Ammar-1993/Face-Crypt-Cloud-Arabic) · [官网](https://face-crypt-cloud-184918603595.us-central1.run.app) · 个人维护
 
 **基于人脸识别的无密码云端身份认证系统（阿拉伯语/英语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ammar-1993/Face-Crypt-Cloud-Arabic 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

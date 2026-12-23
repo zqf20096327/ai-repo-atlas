@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hmishra2250/Botnet-Detection-using-Machine-Learning 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 180 --> 182
     line [181, 181]
 ```
 
-2026-12-21 181 → 2026-12-22 181（+0）
+2026-12-21 181 → 2026-12-23 181（+0）
 
 
 ---

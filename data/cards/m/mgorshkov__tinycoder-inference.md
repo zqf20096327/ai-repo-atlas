@@ -1,6 +1,6 @@
 # mgorshkov/tinycoder-inference
 
-⭐ 67 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
+⭐ 67 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
 **面向 NVIDIA GPU 的本地 AI 推理引擎（C++/CUDA）**
 
@@ -46,12 +46,12 @@ TinyCoder AI VS Code 扩展与 OpenAI API 背后的本地推理引擎，本仓�
 ```mermaid
 xychart-beta
     title "mgorshkov/tinycoder-inference 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-23"]
     y-axis "stars" 60 --> 68
     line [61, 62, 64, 66, 67, 67]
 ```
 
-2026-12-07 61 → 2026-12-22 67（+6）
+2026-12-07 61 → 2026-12-23 67（+6）
 
 
 ---

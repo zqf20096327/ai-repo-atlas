@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-blender-studio 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22"]
+    title "STARDUSTLC666/dsh-blender-studio 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-12-16 3 → 2026-12-22 3（+0）
+2026-12-16 3 → 2026-12-23 3（+0）
 
 
 ---

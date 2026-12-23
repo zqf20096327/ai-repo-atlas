@@ -1,6 +1,6 @@
 # Zain-ul-din/whatsapp-agents
 
-⭐ 251 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/Zain-ul-din/whatsapp-agents) · [官网](https://wa-ai-seven.vercel.app/) · 个人维护
+⭐ 251 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Zain-ul-din/whatsapp-agents) · [官网](https://wa-ai-seven.vercel.app/) · 个人维护
 
 **把 AI agent 接入 WhatsApp 自动回复消息的机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Zain-ul-din/whatsapp-agents 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
     y-axis "stars" 249 --> 252
     line [250, 251, 251]
 ```
 
-2026-11-23 250 → 2026-12-22 251（+1）
+2026-11-24 250 → 2026-12-23 251（+1）
 
 
 ---

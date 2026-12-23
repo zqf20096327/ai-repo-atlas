@@ -1,6 +1,6 @@
 # xcota/pos
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/xcota/pos) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 Claude Code 加持久记忆的本地 Markdown 文件夹，记住用户与决策**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

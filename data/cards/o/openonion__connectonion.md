@@ -1,10 +1,10 @@
 # openonion/connectonion
 
-⭐ 1,574 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
+⭐ 1,575 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
 
-**给 AI agent 的 CLI 工具集：用一条 `co` 命令接入邮件、浏览器与聊天工具**
+**给 AI agent 一个统一命令行 co，接入邮件/浏览器/聊天等工具**
 
-ConnectOnion 提供单一命令行工具 `co`，让 AI agent 通过 shell 命令读写 Gmail、Outlook、浏览器、文件、聊天应用、任务系统等外部工具，agent 通过 `--help` 按需发现命令，无需 MCP server 或插件；上下文以本地 Markdown 页面保存（co rem），支持每日调度摘要与夜间自动任务（调度目前仅 macOS）。安装脚本基于 uv，另提供 Python 框架供自建 agent，凭据保留在本机。
+ConnectOnion 提供单一命令行工具 co，将 Gmail、Outlook、已登录浏览器、文件、聊天应用、issue 追踪器等工具暴露给 AI agent 使用；agent 通过 --help 按需发现命令，凭据保存在本机，敏感写入需预览确认。附带 co rem 功能：将邮件与编码会话的上下文整理为本机 Markdown 笔记页并保持更新。支持从 Claude Code、Codex、Cursor 等 agent 调用，并提供 Python 框架用于构建自有 agent。co rem 的每日调度目前仅支持 macOS。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ ConnectOnion 提供单一命令行工具 `co`，让 AI agent 通过 shell 命令
 
 ## 能力要点
 
-- 一条 `co` 命令统一接入邮件、日历、聊天、浏览器与文件工具
-- agent 经 `--help` 按需发现命令，帮助页含操作影响与示例
-- co rem 将邮件与编码会话上下文整理为本地关联 Markdown 页面
-- co audit 对 CLI 帮助页按 agent 阅读方式评分，可接入 CI
+- 单命令行 co 聚合邮件、日历、浏览器、聊天、issue 等多类工具
+- agent 通过 --help 按需发现命令，帮助页即提示词
+- co rem 将邮件与编码会话上下文整理为本机链接 Markdown 页
+- 提供 co audit 对 CLI 帮助页做 agent 适配性评分
 
 ## 适用场景
 
-- 让编码 agent 用命令行查收邮件、日历与聊天消息
-- 把邮件和项目上下文整理成可追溯的本地笔记
-- 夜间让 agent 自动起草回复并执行已批准的任务
+- 让 Claude Code/Codex 等 agent 直接读写我的邮箱、日历和 Slack
+- 在本地维护项目与联系人上下文供后续任务复用
+- 把 MCP 服务器的工具包装成命令行供 agent 调用
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`浏览器自动化` `知识库管理` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -46,13 +46,13 @@ ConnectOnion 提供单一命令行工具 `co`，让 AI agent 通过 shell 命令
 ```mermaid
 xychart-beta
     title "openonion/connectonion 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 1565 --> 1575
-    line [1567, 1566, 1567, 1568, 1569, 1568, 1573, 1574, 1574]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 1565 --> 1576
+    line [1567, 1566, 1567, 1568, 1569, 1568, 1573, 1574, 1575]
 ```
 
-2026-11-23 1,567 → 2026-12-22 1,574（+7）
+2026-11-24 1,567 → 2026-12-23 1,575（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e9c1e9b1836c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `682698d912b6` · [字段定义](../../DATASET.md)*

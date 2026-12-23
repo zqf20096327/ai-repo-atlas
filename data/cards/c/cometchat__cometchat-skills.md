@@ -1,6 +1,6 @@
 # cometchat/cometchat-skills
 
-⭐ 190 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/cometchat/cometchat-skills) · [官网](https://www.cometchat.com) · 组织维护
+⭐ 191 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/cometchat/cometchat-skills) · [官网](https://www.cometchat.com) · 组织维护
 
 **让 AI 编码代理为应用接入 CometChat 聊天与通话的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cometchat/cometchat-skills 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 179 --> 191
-    line [180, 181, 182, 183, 184, 185, 187, 189, 190, 190]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 179 --> 192
+    line [180, 181, 182, 183, 184, 185, 187, 189, 190, 191]
 ```
 
-2026-11-23 180 → 2026-12-22 190（+10）
+2026-11-24 180 → 2026-12-23 191（+11）
 
 
 ---

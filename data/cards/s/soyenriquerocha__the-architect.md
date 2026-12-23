@@ -1,6 +1,6 @@
 # soyenriquerocha/the-architect
 
-⭐ 605 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/the-architect) · [官网](https://tododeia.com) · 个人维护
+⭐ 606 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/the-architect) · [官网](https://tododeia.com) · 个人维护
 
 **Claude Code 插件：访谈式设计软件架构并生成可构建蓝图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/the-architect 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 599 --> 606
-    line [600, 601, 603, 604, 605, 605]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 599 --> 607
+    line [600, 601, 603, 604, 605, 606]
 ```
 
-2026-12-12 600 → 2026-12-22 605（+5）
+2026-12-12 600 → 2026-12-23 606（+6）
 
 
 ---

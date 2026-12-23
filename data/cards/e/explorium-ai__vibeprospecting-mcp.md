@@ -1,6 +1,6 @@
 # explorium-ai/vibeprospecting-mcp
 
-⭐ 297 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/explorium-ai/vibeprospecting-mcp) · [官网](https://vibeprospecting.ai) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **接入 AI 助手的 B2B 数据 MCP 服务器：建线索名单、查企业、丰富联系人**
 
@@ -11,7 +11,7 @@ Explorium 提供的远程 MCP 服务器，通过单一 URL 与浏览器 OAuth �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

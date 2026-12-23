@@ -1,6 +1,6 @@
 # walidboulanouar/freefall
 
-⭐ 38,434 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
+⭐ 40,056 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
 **macOS/Win/Linux 语音+屏幕操作 agent，任意模型驱动**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "walidboulanouar/freefall 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 0 --> 42119
-    line [1577, 10540, 24865, 29952, 33274, 35725, 38434]
+    title "walidboulanouar/freefall 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 0 --> 43903
+    line [1577, 10540, 24865, 29952, 33274, 35725, 38434, 40056]
 ```
 
-2026-12-16 1,577 → 2026-12-22 38,434（+36,857）
+2026-12-16 1,577 → 2026-12-23 40,056（+38,479）
 
 
 ---

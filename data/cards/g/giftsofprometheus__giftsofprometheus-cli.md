@@ -1,6 +1,6 @@
 # giftsofprometheus/giftsofprometheus-cli
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/giftsofprometheus/giftsofprometheus-cli) · [官网](https://giftsofprometheus.com/?utm_source=github&utm_medium=repo&utm_campaign=cli) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/giftsofprometheus/giftsofprometheus-cli) · [官网](https://giftsofprometheus.com/?utm_source=github&utm_medium=repo&utm_campaign=cli) · 组织维护
 
 **俄语 AI 知识目录 CLI：供开发者与其 AI 代理检索大会演讲转录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "giftsofprometheus/giftsofprometheus-cli 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-23"]
     y-axis "stars" 7 --> 15
     line [8, 9, 11, 12, 14, 14]
 ```
 
-2026-11-23 8 → 2026-12-22 14（+6）
+2026-11-24 8 → 2026-12-23 14（+6）
 
 
 ---

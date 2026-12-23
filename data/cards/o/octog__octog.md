@@ -1,6 +1,6 @@
 # octog/octog
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/octog/octog) · 组织维护 · 中文 README
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/octog/octog) · 组织维护 · 中文 README
 
 **Rust 个人 Agent 运行时：管理执行生命周期、审批与崩溃恢复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "octog/octog 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-22 4（+0）
+2026-12-21 4 → 2026-12-23 4（+0）
 
 
 ---

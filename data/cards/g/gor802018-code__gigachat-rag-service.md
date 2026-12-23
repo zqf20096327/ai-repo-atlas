@@ -1,6 +1,6 @@
 # gor802018-code/gigachat-rag-service
 
-⭐ 3 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/gor802018-code/gigachat-rag-service) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于自有文档的 RAG 问答服务：带引用、JWT、Docker 部署**
 
@@ -11,7 +11,7 @@ FastAPI 后端 + Streamlit 前端的检索增强问答服务：上传 PDF/DOCX/T
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

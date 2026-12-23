@@ -1,6 +1,6 @@
 # heng1234/claude-web
 
-⭐ 96 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
+⭐ 95 · HTML · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/heng1234/claude-web) · 个人维护 · 中文 README
 
 **为 Claude Code CLI 提供本地 Web 可视化界面的工作台**
 
@@ -45,12 +45,12 @@ CCW Desk（原 Claude Code Web）为 Claude Code 提供本地 Web 界面：Code 
 ```mermaid
 xychart-beta
     title "heng1234/claude-web 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 96, 96]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 94 --> 98
+    line [96, 97, 96, 95]
 ```
 
-2026-11-23 96 → 2026-12-22 96（+0）
+2026-11-24 96 → 2026-12-23 95（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CHANPAJN/chrome-live-for-antigravity
 
-⭐ 31 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
+⭐ 32 · JavaScript · GPL-3.0 · 推送 2026-11-28 · [GitHub](https://github.com/CHANPAJN/chrome-live-for-antigravity) · 个人维护 · 中文 README
 
 **让 Antigravity 操作日常已登录 Chrome/Edge 的 MCP 桥接工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CHANPAJN/chrome-live-for-antigravity 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 17 --> 32
-    line [18, 25, 27, 29, 31, 31]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 17 --> 33
+    line [18, 25, 27, 29, 31, 32]
 ```
 
-2026-11-28 18 → 2026-12-22 31（+13）
+2026-11-28 18 → 2026-12-23 32（+14）
 
 
 ---

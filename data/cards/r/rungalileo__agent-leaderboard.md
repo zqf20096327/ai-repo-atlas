@@ -46,12 +46,12 @@ Galileo 维护的 agent 评测框架与公开排行榜：v1 基于 BFCL、τ-ben
 ```mermaid
 xychart-beta
     title "rungalileo/agent-leaderboard 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 223 --> 225
     line [224, 224]
 ```
 
-2026-11-23 224 → 2026-12-22 224（+0）
+2026-11-24 224 → 2026-12-23 224（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hayyanjpg/SQL_Analysis
 
-⭐ 4 · JavaScript · 推送 2026-12-04 · [GitHub](https://github.com/hayyanjpg/SQL_Analysis) · [官网](https://sql-analysis.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自然语言查询 PostgreSQL 的 text-to-SQL 数据分析台**
 

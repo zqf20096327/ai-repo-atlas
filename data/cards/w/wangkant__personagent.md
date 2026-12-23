@@ -1,6 +1,6 @@
 # wangkant/personagent
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/wangkant/personagent) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/wangkant/personagent) · 个人维护 · 中文 README
 
 **个人化聊天 agent，接入 22 个聊天平台扮演真人角色**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wangkant/personagent 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-18", "2026-12-19", "2026-12-22"]
+    title "wangkant/personagent 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
     y-axis "stars" 22 --> 28
-    line [23, 24, 25, 26, 27]
+    line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-23 23 → 2026-12-22 27（+4）
+2026-11-24 23 → 2026-12-23 27（+4）
 
 
 ---

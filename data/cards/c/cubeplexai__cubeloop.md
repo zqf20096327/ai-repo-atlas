@@ -1,6 +1,6 @@
 # cubeplexai/cubeloop
 
-⭐ 110 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cubeplexai/cubeloop) · [官网](https://cubeloop.dev) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cubeplexai/cubeloop) · [官网](https://cubeloop.dev) · 组织维护
 
 **异步原生 Python agent 框架：以 while 循环建模 agent 逻辑**
 
@@ -45,12 +45,12 @@ Python 编写的 async 原生 agent 框架，将 agent 逻辑建模为线性 whi
 ```mermaid
 xychart-beta
     title "cubeplexai/cubeloop 星数(近 9 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-23"]
     y-axis "stars" 101 --> 111
     line [102, 103, 106, 107, 108, 109, 108, 110, 110]
 ```
 
-2026-11-23 102 → 2026-12-22 110（+8）
+2026-11-24 102 → 2026-12-23 110（+8）
 
 
 ---

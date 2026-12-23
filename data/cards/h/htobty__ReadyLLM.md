@@ -1,6 +1,6 @@
 # htobty/ReadyLLM
 
-⭐ 102 · Python · MIT · 推送 2026-11-06 · [GitHub](https://github.com/htobty/ReadyLLM) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/htobty/ReadyLLM) · 个人维护 · 中文 README
 
 **给本地 LLM 用户做参数调优与部署监控的可视化平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "htobty/ReadyLLM 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-23 102 → 2026-12-22 102（+0）
+2026-11-24 102 → 2026-12-23 102（+0）
 
 
 ---

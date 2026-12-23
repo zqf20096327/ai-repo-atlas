@@ -1,6 +1,6 @@
 # wasintoh/line-oa-mcp-ultimate
 
-⭐ 102 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/wasintoh/line-oa-mcp-ultimate) · [官网](https://www.npmjs.com/package/line-oa-mcp-ultimate) · 个人维护 · 中文 README
+⭐ 103 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/wasintoh/line-oa-mcp-ultimate) · [官网](https://www.npmjs.com/package/line-oa-mcp-ultimate) · 个人维护 · 中文 README
 
 **用自然语言操作 LINE 官方账号的 MCP 服务器（51 工具）**
 
@@ -46,12 +46,12 @@ Model Context Protocol 服务器，让 AI agent 通过自然语言驱动 LINE �
 ```mermaid
 xychart-beta
     title "wasintoh/line-oa-mcp-ultimate 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 101 --> 103
-    line [102, 102]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 101 --> 104
+    line [102, 103]
 ```
 
-2026-11-23 102 → 2026-12-22 102（+0）
+2026-11-24 102 → 2026-12-23 103（+1）
 
 
 ---

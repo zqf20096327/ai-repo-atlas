@@ -1,6 +1,6 @@
 # car-mrazomor/nanocode-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/car-mrazomor/nanocode-agent) · [官网](https://car-mrazomor.github.io/nanocode-agent/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/car-mrazomor/nanocode-agent) · [官网](https://car-mrazomor.github.io/nanocode-agent/) · 个人维护
 
 **单文件可读可改的终端编程 Agent，接 Claude 订阅、OpenRouter 或 Ollama 本地模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "car-mrazomor/nanocode-agent 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-12-22 4（+1）
+2026-11-24 3 → 2026-12-23 4（+1）
 
 
 ---

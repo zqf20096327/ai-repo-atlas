@@ -1,6 +1,6 @@
 # weiserlab/TinyLLM
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/weiserlab/TinyLLM) · [官网](http://tinyllm.org) · 组织维护
+⭐ 72 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/weiserlab/TinyLLM) · [官网](http://tinyllm.org) · 组织维护
 
 **在资源受限设备上训练/微调/部署小规模 LLM 的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weiserlab/TinyLLM 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    line [72, 73, 72]
 ```
 
-2026-11-23 72 → 2026-12-22 73（+1）
+2026-11-24 72 → 2026-12-23 72（+0）
 
 
 ---

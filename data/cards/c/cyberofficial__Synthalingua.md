@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyberofficial/Synthalingua 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "cyberofficial/Synthalingua 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 422 --> 425
-    line [423, 424]
+    line [423, 424, 424]
 ```
 
-2026-11-23 423 → 2026-12-22 424（+1）
+2026-11-24 423 → 2026-12-23 424（+1）
 
 
 ---

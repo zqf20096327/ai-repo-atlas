@@ -1,6 +1,6 @@
 # axisvela/praxo-core-objc
 
-⭐ 4 · Objective-C · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axisvela/praxo-core-objc) · [官网](https://axisvela.github.io/praxo-core/languages/objc/) · 组织维护
+⭐ 4 · Objective-C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axisvela/praxo-core-objc) · [官网](https://axisvela.github.io/praxo-core/languages/objc/) · 组织维护
 
 **Objective-C 可嵌入 AI agent 框架，提供策略/工具/事件/检查点**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的 Objective-C 实现源码镜像仓库（源标签 objc/v0.7.0）�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-objc 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-23 3 → 2026-12-22 4（+1）
+2026-11-24 3 → 2026-12-23 4（+1）
 
 
 ---

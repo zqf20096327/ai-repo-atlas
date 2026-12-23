@@ -1,6 +1,6 @@
 # proflead/copilot-agent-library
 
-⭐ 23 · Shell · MIT · 推送 2026-06-18 · [GitHub](https://github.com/proflead/copilot-agent-library) · 个人维护
+⭐ 24 · Shell · MIT · 推送 2026-06-18 · [GitHub](https://github.com/proflead/copilot-agent-library) · 个人维护
 
 **36 个 GitHub Copilot 自定义 agent 定义文件集合，即取即用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "proflead/copilot-agent-library 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-23 22 → 2026-12-22 23（+1）
+2026-11-24 22 → 2026-12-23 24（+2）
 
 
 ---

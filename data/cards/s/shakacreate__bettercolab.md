@@ -1,6 +1,6 @@
 # shakacreate/bettercolab
 
-⭐ 4 · Python · 推送 2026-12-19 · [GitHub](https://github.com/shakacreate/bettercolab) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-22 · [GitHub](https://github.com/shakacreate/bettercolab) · 个人维护 · 中文 README
 
 **本地桌面控制 Google Colab GPU 的多模态 AI 创作工作台**
 
@@ -45,13 +45,13 @@ Windows 独立 .exe 桌面软件，通过 Google Cloud CLI（ADC）授权与 SSH
 
 ```mermaid
 xychart-beta
-    title "shakacreate/bettercolab 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-22"]
+    title "shakacreate/bettercolab 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-20 3 → 2026-12-22 4（+1）
+2026-12-20 3 → 2026-12-23 4（+1）
 
 
 ---

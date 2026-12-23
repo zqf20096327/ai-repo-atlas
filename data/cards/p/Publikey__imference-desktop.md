@@ -1,6 +1,6 @@
 # Publikey/imference-desktop
 
-⭐ 17 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Publikey/imference-desktop) · [官网](https://imference.com/desktop) · 组织维护 · 中文 README
+⭐ 17 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Publikey/imference-desktop) · [官网](https://imference.com/desktop) · 组织维护 · 中文 README
 
 **本地 GPU 或云端生成 AI 图像/视频的一键桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Publikey/imference-desktop 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-17", "2026-12-23"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-23 15 → 2026-12-22 17（+2）
+2026-11-24 15 → 2026-12-23 17（+2）
 
 
 ---

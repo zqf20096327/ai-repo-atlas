@@ -1,6 +1,6 @@
 # hossebmarup-wq/-coregold-ecommerce-pay
 
-⭐ 122 · 推送 2026-10-30 · [GitHub](https://github.com/hossebmarup-wq/-coregold-ecommerce-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 109 · 推送 2026-10-30 · [GitHub](https://github.com/hossebmarup-wq/-coregold-ecommerce-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **跨境卖家海外虚拟卡服务的推广页，非软件项目**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "hossebmarup-wq/-coregold-ecommerce-pay 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 91 --> 135
-    line [94, 119, 120, 121, 127, 132, 130, 128, 123, 122, 122]
+    line [94, 119, 120, 121, 127, 132, 130, 128, 123, 122, 109]
 ```
 
-2026-11-23 94 → 2026-12-22 122（+28）
+2026-11-24 94 → 2026-12-23 109（+15）
 
 
 ---

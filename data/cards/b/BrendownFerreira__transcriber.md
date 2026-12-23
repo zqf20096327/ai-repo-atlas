@@ -1,6 +1,6 @@
 # BrendownFerreira/transcriber
 
-⭐ 160 · Python · 推送 2026-03-18 · [GitHub](https://github.com/BrendownFerreira/transcriber) · 个人维护
+⭐ 160 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BrendownFerreira/transcriber) · 个人维护
 
 **自托管 Whisper 语音转文字 Web 应用，本地转录音视频与 YouTube**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BrendownFerreira/transcriber 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-23"]
     y-axis "stars" 156 --> 161
     line [157, 158, 159, 160, 159, 160, 160]
 ```
 
-2026-11-23 157 → 2026-12-22 160（+3）
+2026-11-24 157 → 2026-12-23 160（+3）
 
 
 ---

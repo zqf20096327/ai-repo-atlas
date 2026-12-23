@@ -1,6 +1,6 @@
 # google-deepmind/gdm_robotics
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/google-deepmind/gdm_robotics) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google-deepmind/gdm_robotics) · 组织维护
 
 **面向 Python 强化学习环境与策略的接口定义库**
 
@@ -45,12 +45,12 @@ Google DeepMind Robotics 发布的 Python 包，定义强化学习环境与策�
 ```mermaid
 xychart-beta
     title "google-deepmind/gdm_robotics 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-12", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-12 10 → 2026-12-22 10（+0）
+2026-12-12 10 → 2026-12-23 11（+1）
 
 
 ---

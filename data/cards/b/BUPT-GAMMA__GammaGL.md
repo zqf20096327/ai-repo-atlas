@@ -1,6 +1,6 @@
 # BUPT-GAMMA/GammaGL
 
-⭐ 262 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/BUPT-GAMMA/GammaGL) · 组织维护 · 中文 README
+⭐ 263 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/BUPT-GAMMA/GammaGL) · 组织维护 · 中文 README
 
 **多后端图神经网络库：一套代码跑四种深度学习框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BUPT-GAMMA/GammaGL 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-18", "2026-12-23"]
     y-axis "stars" 260 --> 264
-    line [261, 262, 263, 262, 262]
+    line [261, 262, 263, 262, 263]
 ```
 
-2026-11-23 261 → 2026-12-22 262（+1）
+2026-11-24 261 → 2026-12-23 263（+2）
 
 
 ---

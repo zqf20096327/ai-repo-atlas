@@ -1,6 +1,6 @@
 # digitranslab/allama
 
-⭐ 204 · Python · AGPL-3.0 · 推送 2026-02-11 · [GitHub](https://github.com/digitranslab/allama) · 组织维护
+⭐ 205 · Python · AGPL-3.0 · 推送 2026-02-11 · [GitHub](https://github.com/digitranslab/allama) · 组织维护
 
 **面向 SOC 团队的开源自托管 AI 安全自动化（SOAR）平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "digitranslab/allama 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 203 --> 206
-    line [205, 204, 204]
+    line [205, 204, 205]
 ```
 
-2026-11-23 205 → 2026-12-22 204（-1）
+2026-11-24 205 → 2026-12-23 205（+0）
 
 
 ---

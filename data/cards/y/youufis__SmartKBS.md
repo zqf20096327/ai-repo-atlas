@@ -1,6 +1,6 @@
 # youufis/SmartKBS
 
-⭐ 139 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
+⭐ 141 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/youufis/SmartKBS) · [官网](http://youufis.oicp.net:5200) · 个人维护 · 中文 README
 
 **面向小初高中的学科 AI 教学平台：题库组卷批改课堂分析一体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "youufis/SmartKBS 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 137 --> 140
-    line [138, 139]
+    title "youufis/SmartKBS 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 137 --> 142
+    line [138, 139, 141]
 ```
 
-2026-12-21 138 → 2026-12-22 139（+1）
+2026-12-21 138 → 2026-12-23 141（+3）
 
 
 ---

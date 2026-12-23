@@ -1,6 +1,6 @@
 # PolyU-VCLab/CodeasAgent
 
-⭐ 8 · 推送 2026-12-03 · [GitHub](https://github.com/PolyU-VCLab/CodeasAgent) · 组织维护
+⭐ 9 · 推送 2026-12-03 · [GitHub](https://github.com/PolyU-VCLab/CodeasAgent) · 组织维护
 
 **论文仓库：元智能体自动演化文生图 agent 为可执行程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PolyU-VCLab/CodeasAgent 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-22"]
-    y-axis "stars" 6 --> 9
-    line [7, 8, 8]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-23"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9]
 ```
 
-2026-12-04 7 → 2026-12-22 8（+1）
+2026-12-04 7 → 2026-12-23 9（+2）
 
 
 ---

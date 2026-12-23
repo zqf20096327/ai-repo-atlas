@@ -1,6 +1,6 @@
 # bernardopg/AiOverviewControl
 
-⭐ 41 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
+⭐ 42 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
 
 **Dux Shell 插件：本机聚合 50+ AI 服务商的用量与余额**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bernardopg/AiOverviewControl 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 36 --> 42
-    line [37, 39, 40, 41, 41]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-17", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 36 --> 43
+    line [37, 39, 40, 41, 42]
 ```
 
-2026-11-23 37 → 2026-12-22 41（+4）
+2026-11-24 37 → 2026-12-23 42（+5）
 
 
 ---

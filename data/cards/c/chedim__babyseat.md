@@ -1,6 +1,6 @@
 # chedim/babyseat
 
-⭐ 22 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
 **模型可编程图记忆的本地聊天座位：记忆由模型读写实体图谱**
 
@@ -46,12 +46,12 @@ babyseat 是一个本地优先的 AI 聊天应用：核心为 Rust 编写的 `cl
 ```mermaid
 xychart-beta
     title "chedim/babyseat 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-23 23 → 2026-12-22 22（-1）
+2026-11-24 23 → 2026-12-23 22（-1）
 
 
 ---

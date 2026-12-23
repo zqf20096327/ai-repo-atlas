@@ -1,6 +1,6 @@
 # federicoarenasl/sdg-engine
 
-⭐ 76 · Jupyter Notebook · 推送 2025-12-26 · [GitHub](https://github.com/federicoarenasl/sdg-engine) · [官网](https://federicoarenas.io/projects/fine-tune-detr-1) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Blender 场景的计算机视觉合成数据生成引擎**
 

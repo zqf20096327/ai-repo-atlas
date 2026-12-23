@@ -1,6 +1,6 @@
 # HySonLab/ML4Insects
 
-⭐ 15 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HySonLab/ML4Insects) · [官网](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319484) · 组织维护
+⭐ 15 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HySonLab/ML4Insects) · [官网](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0319484) · 组织维护
 
 **蚜虫取食行为 EPG 信号自动分割与分析的 Python 库**
 
@@ -45,12 +45,12 @@ DiscoEPG 是面向刺吸式昆虫取食行为研究的开源 Python 库，兼容
 ```mermaid
 xychart-beta
     title "HySonLab/ML4Insects 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

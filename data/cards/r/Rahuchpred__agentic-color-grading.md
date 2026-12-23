@@ -1,6 +1,6 @@
 # Rahuchpred/agentic-color-grading
 
-⭐ 29 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Rahuchpred/agentic-color-grading) · 个人维护
+⭐ 30 · Python · 推送 2026-11-30 · [GitHub](https://github.com/Rahuchpred/agentic-color-grading) · 个人维护
 
 **AI Agent 在 DaVinci Resolve 中为你的素材自动调色**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rahuchpred/agentic-color-grading 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 14 --> 30
-    line [15, 20, 21, 22, 23, 26, 27, 28, 29, 29]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 14 --> 31
+    line [15, 20, 21, 22, 23, 26, 27, 28, 29, 30]
 ```
 
-2026-12-02 15 → 2026-12-22 29（+14）
+2026-12-02 15 → 2026-12-23 30（+15）
 
 
 ---

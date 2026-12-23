@@ -46,12 +46,12 @@ MoonshotAI 维护的 Rust 工作区，实现 Kimi Code CLI 的 Wire 模式兼容
 ```mermaid
 xychart-beta
     title "MoonshotAI/kimi-agent-rs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-23 77 → 2026-12-22 77（+0）
+2026-11-24 77 → 2026-12-23 77（+0）
 
 
 ---

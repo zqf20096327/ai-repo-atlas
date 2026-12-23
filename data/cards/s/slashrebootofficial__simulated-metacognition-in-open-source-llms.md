@@ -1,6 +1,6 @@
 # slashrebootofficial/simulated-metacognition-in-open-source-llms
 
-⭐ 12 · Python · CC-BY-4.0 · 推送 2026-04-29 · [GitHub](https://github.com/slashrebootofficial/simulated-metacognition-in-open-source-llms) · [官网](https://slashreboot.com) · 个人维护
+⭐ 13 · Python · CC-BY-4.0 · 推送 2026-04-29 · [GitHub](https://github.com/slashrebootofficial/simulated-metacognition-in-open-source-llms) · [官网](https://slashreboot.com) · 个人维护
 
 **开源 LLM 模拟元认知研究的提示词与实验产物存档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "slashrebootofficial/simulated-metacognition-in-open-source-llms 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

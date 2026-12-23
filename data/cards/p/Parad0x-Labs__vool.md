@@ -1,6 +1,6 @@
 # Parad0x-Labs/vool
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Parad0x-Labs/vool) · [官网](https://vool.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地优先的个人 agent 运行时：本地模型执行任务并留存记忆**
 
@@ -11,7 +11,7 @@ Parad0x Labs 开发的桌面端个人 agent 应用：连接本地 LLM（通过 O
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

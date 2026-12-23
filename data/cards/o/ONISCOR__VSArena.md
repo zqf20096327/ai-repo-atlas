@@ -1,6 +1,6 @@
 # ONISCOR/VSArena
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-09 · [GitHub](https://github.com/ONISCOR/VSArena) · [官网](https://vsarena.app) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ONISCOR/VSArena) · [官网](https://vsarena.app) · 个人维护
 
 **VLA 具身策略的公开抓取堆叠评测基准与 ELO 排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ONISCOR/VSArena 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

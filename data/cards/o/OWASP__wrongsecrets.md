@@ -1,6 +1,6 @@
 # OWASP/wrongsecrets
 
-⭐ 1,486 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
+⭐ 1,487 · HTML · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
 
 **密钥管理错误用法的教学挑战游戏，供开发者练习发现泄露的 secrets**
 
@@ -45,13 +45,13 @@ OWASP 旗下的安全练习应用：仓库内置故意不安全配置的代码�
 
 ```mermaid
 xychart-beta
-    title "OWASP/wrongsecrets 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 1479 --> 1487
-    line [1480, 1482, 1483, 1484, 1485, 1484, 1485, 1486]
+    title "OWASP/wrongsecrets 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 1479 --> 1488
+    line [1480, 1482, 1483, 1484, 1485, 1484, 1485, 1486, 1487]
 ```
 
-2026-11-23 1,480 → 2026-12-22 1,486（+6）
+2026-11-24 1,480 → 2026-12-23 1,487（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # epam/statgpt-backend
 
-⭐ 26 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/epam/statgpt-backend) · [官网](https://statgpt.dialx.ai) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/epam/statgpt-backend) · [官网](https://statgpt.dialx.ai) · 组织维护
 
 **StatGPT 应用的后端：基于 LLM 回答 SDMX 统计数据问题**
 
@@ -46,12 +46,12 @@ StatGPT 应用的后端实现，提供 API 与主逻辑。主应用使用 LLM �
 ```mermaid
 xychart-beta
     title "epam/statgpt-backend 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

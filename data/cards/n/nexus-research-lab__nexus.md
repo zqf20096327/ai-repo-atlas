@@ -1,6 +1,6 @@
 # nexus-research-lab/nexus
 
-⭐ 170 · Go · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
+⭐ 170 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nexus-research-lab/nexus) · [官网](https://www.nexusos.cn) · 组织维护 · 中文 README
 
 **面向个人与研究团队的多 Agent 协作工作台平台**
 
@@ -46,12 +46,12 @@ Nexus 是开源 Agent 工作空间，将个人助理、目录级项目绑定、�
 ```mermaid
 xychart-beta
     title "nexus-research-lab/nexus 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-20", "2026-12-23"]
     y-axis "stars" 163 --> 171
     line [164, 165, 166, 167, 168, 169, 170, 170]
 ```
 
-2026-11-23 164 → 2026-12-22 170（+6）
+2026-11-24 164 → 2026-12-23 170（+6）
 
 
 ---

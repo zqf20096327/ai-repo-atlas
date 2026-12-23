@@ -1,6 +1,6 @@
 # TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
 
-⭐ 4,040 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
+⭐ 4,041 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) · [官网](https://synapsa.realai.eu) · 组织维护
 
 **面向学习者的免费 AI 实操课程集，笔记本可在云端与本地运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials 星数(近 12 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 4026 --> 4041
-    line [4027, 4028, 4027, 4029, 4031, 4033, 4037, 4036, 4038, 4039, 4040, 4040]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 4026 --> 4042
+    line [4027, 4028, 4027, 4029, 4031, 4033, 4037, 4036, 4038, 4039, 4040, 4041]
 ```
 
-2026-11-23 4,027 → 2026-12-22 4,040（+13）
+2026-11-24 4,027 → 2026-12-23 4,041（+14）
 
 
 ---

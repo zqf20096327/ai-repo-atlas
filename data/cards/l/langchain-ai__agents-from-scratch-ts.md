@@ -1,6 +1,6 @@
 # langchain-ai/agents-from-scratch-ts
 
-⭐ 52 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
+⭐ 53 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/langchain-ai/agents-from-scratch-ts) · 组织维护
 
 **用 LangGraph.js 从零构建邮件助手的教程 notebooks**
 
@@ -45,12 +45,12 @@ langchain-ai 维护的教学仓库：以邮件助手为例，用 LangGraph.js �
 ```mermaid
 xychart-beta
     title "langchain-ai/agents-from-scratch-ts 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-11-23 52 → 2026-12-22 52（+0）
+2026-11-24 52 → 2026-12-23 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ThomasRochefortB/open-agentinstruct
 
-⭐ 30 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ThomasRochefortB/open-agentinstruct) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ThomasRochefortB/open-agentinstruct) · 个人维护
 
 **为微调生成合成数据的 AgentInstruct 工作流复刻**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThomasRochefortB/open-agentinstruct 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-23 29 → 2026-12-22 30（+1）
+2026-11-24 29 → 2026-12-23 30（+1）
 
 
 ---

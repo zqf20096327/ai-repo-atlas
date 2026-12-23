@@ -1,6 +1,6 @@
 # erfnzdeh/Divar-AI-Contest
 
-⭐ 144 · Python · 推送 2026-08-08 · [GitHub](https://github.com/erfnzdeh/Divar-AI-Contest) · [官网](https://quera.org/events/divar-0404) · 个人维护 · 中文 README
+⭐ 145 · Python · 推送 2026-08-08 · [GitHub](https://github.com/erfnzdeh/Divar-AI-Contest) · [官网](https://quera.org/events/divar-0404) · 个人维护 · 中文 README
 
 **Divar AI 竞赛冠军 LLM Agent 解题方案合集（CTF 形式）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "erfnzdeh/Divar-AI-Contest 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 142 --> 145
-    line [144, 143, 144, 144]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 142 --> 146
+    line [144, 143, 144, 145]
 ```
 
-2026-11-23 144 → 2026-12-22 144（+0）
+2026-11-24 144 → 2026-12-23 145（+1）
 
 
 ---

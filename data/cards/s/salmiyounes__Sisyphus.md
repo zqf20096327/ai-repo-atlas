@@ -1,6 +1,6 @@
 # salmiyounes/Sisyphus
 
-⭐ 23 · C · MIT · 推送 2026-12-15 · [GitHub](https://github.com/salmiyounes/Sisyphus) · [官网](https://lichess.org/@/Sisyphus-engine) · 个人维护
+⭐ 23 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/salmiyounes/Sisyphus) · [官网](https://lichess.org/@/Sisyphus-engine) · 个人维护
 
 **给棋类开发者与爱好者的 C 后端 Python 国际象棋引擎与库**
 
@@ -45,12 +45,12 @@ Sisyphus 是一个 C 后端、Python 接口的国际象棋引擎与库，实现 
 ```mermaid
 xychart-beta
     title "salmiyounes/Sisyphus 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-23 23 → 2026-12-22 23（+0）
+2026-11-24 23 → 2026-12-23 23（+0）
 
 
 ---

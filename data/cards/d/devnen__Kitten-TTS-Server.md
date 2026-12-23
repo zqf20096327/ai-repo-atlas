@@ -1,6 +1,6 @@
 # devnen/Kitten-TTS-Server
 
-⭐ 283 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/devnen/Kitten-TTS-Server) · 个人维护
+⭐ 284 · Python · MIT · 推送 2026-03-28 · [GitHub](https://github.com/devnen/Kitten-TTS-Server) · 个人维护
 
 **自托管 KittenTTS 模型的 API 服务器，带 Web UI 与 GPU 加速**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "devnen/Kitten-TTS-Server 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 280 --> 284
-    line [281, 282, 283, 283]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 280 --> 285
+    line [281, 282, 283, 284]
 ```
 
-2026-11-23 281 → 2026-12-22 283（+2）
+2026-11-24 281 → 2026-12-23 284（+3）
 
 
 ---

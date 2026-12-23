@@ -1,6 +1,6 @@
 # phy17/RoboSky
 
-⭐ 57 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/phy17/RoboSky) · 个人维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/phy17/RoboSky) · 个人维护
 
 **让视觉语言模型实时操控机械臂的屏幕-键盘代理框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "phy17/RoboSky 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 28 --> 59
-    line [30, 33, 37, 48, 57]
+    title "phy17/RoboSky 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 27 --> 68
+    line [30, 33, 37, 48, 57, 65]
 ```
 
-2026-12-18 30 → 2026-12-22 57（+27）
+2026-12-18 30 → 2026-12-23 65（+35）
 
 
 ---

@@ -1,6 +1,6 @@
 # maranasgroup/CatPred
 
-⭐ 100 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/maranasgroup/CatPred) · [官网](https://www.catpred.com) · 组织维护
+⭐ 101 · Python · MIT · 推送 2026-06-15 · [GitHub](https://github.com/maranasgroup/CatPred) · [官网](https://www.catpred.com) · 组织维护
 
 **深度学习预测体外酶动力学参数（kcat/Km/Ki）的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maranasgroup/CatPred 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-22"]
-    y-axis "stars" 97 --> 101
-    line [98, 100, 100]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    y-axis "stars" 97 --> 102
+    line [98, 100, 101]
 ```
 
-2026-11-23 98 → 2026-12-22 100（+2）
+2026-11-24 98 → 2026-12-23 101（+3）
 
 
 ---

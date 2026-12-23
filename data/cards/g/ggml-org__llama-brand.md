@@ -1,6 +1,6 @@
 # ggml-org/llama-brand
 
-⭐ 14 · Svelte · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/ggml-org/llama-brand) · [官网](https://ggml-org-llama-brand-storybook.static.hf.space) · 组织维护
+⭐ 14 · Svelte · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ggml-org/llama-brand) · [官网](https://ggml-org-llama-brand-storybook.static.hf.space) · 组织维护
 
 **Llama 与 llama.cpp 的官方品牌素材库：logo、字体与配色**
 
@@ -45,12 +45,12 @@ ggml-org 发布的品牌资产仓库，收录 Llama.app 与 llama.cpp 的 logo�
 ```mermaid
 xychart-beta
     title "ggml-org/llama-brand 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-23"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-23 11 → 2026-12-22 14（+3）
+2026-11-24 11 → 2026-12-23 14（+3）
 
 
 ---

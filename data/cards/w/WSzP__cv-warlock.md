@@ -1,6 +1,6 @@
 # WSzP/cv-warlock
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/WSzP/cv-warlock) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/WSzP/cv-warlock) · 个人维护
 
 **按职位定制简历并模拟 ATS 评分的 LLM 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WSzP/cv-warlock 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

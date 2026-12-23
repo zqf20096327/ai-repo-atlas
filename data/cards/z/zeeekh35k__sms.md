@@ -1,6 +1,6 @@
 # zeeekh35k/sms
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/zeeekh35k/sms) · [官网](https://zeeekh35k.github.io/sms/) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/zeeekh35k/sms) · [官网](https://zeeekh35k.github.io/sms/) · 个人维护
 
 **面向开发者的 SMS CSV 解析 CLI：提取 OTP、垃圾短信评分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zeeekh35k/sms 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

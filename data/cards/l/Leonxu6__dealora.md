@@ -1,6 +1,6 @@
 # Leonxu6/dealora
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Leonxu6/dealora) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Leonxu6/dealora) · 个人维护 · 中文 README
 
 **全天候自主开展 B2B 外拓销售的数字员工应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Leonxu6/dealora 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10]
+    title "Leonxu6/dealora 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 6 --> 14
+    line [7, 8, 9, 10, 13]
 ```
 
-2026-12-18 7 → 2026-12-22 10（+3）
+2026-12-18 7 → 2026-12-23 13（+6）
 
 
 ---

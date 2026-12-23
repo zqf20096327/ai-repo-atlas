@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 153 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
+⭐ 155 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
 **给多个编码 Agent 提供共享记忆与危险命令拦截的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "saksham10arora-dotcom/ecx 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 152 --> 154
-    line [153, 153]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 152 --> 156
+    line [153, 155]
 ```
 
-2026-12-21 153 → 2026-12-22 153（+0）
+2026-12-21 153 → 2026-12-23 155（+2）
 
 
 ---

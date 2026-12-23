@@ -1,6 +1,6 @@
 # OpenQML-org/OpenQML
 
-⭐ 122 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
 
 **量子态 AI 与量子-经典混合模型训练的 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenQML-org/OpenQML 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 121 --> 123
-    line [122, 122]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 121 --> 132
+    line [122, 131]
 ```
 
-2026-12-21 122 → 2026-12-22 122（+0）
+2026-12-21 122 → 2026-12-23 131（+9）
 
 
 ---

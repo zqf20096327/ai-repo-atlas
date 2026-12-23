@@ -46,12 +46,12 @@ Discord 机器人：按消息在 OpenAI 兼容聊天后端（默认 Ollama Cloud
 ```mermaid
 xychart-beta
     title "johndotpub/DiscordianAI 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # tanjeffreyz/auto-maple
 
-⭐ 740 · Python · 推送 2025-12-26 · [GitHub](https://github.com/tanjeffreyz/auto-maple) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用 CV 与机器学习自动玩冒险岛（MapleStory）的 Python AI 程序**
 

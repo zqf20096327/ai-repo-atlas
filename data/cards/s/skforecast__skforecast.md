@@ -1,6 +1,6 @@
 # skforecast/skforecast
 
-⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护
+⭐ 1,556 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/skforecast/skforecast) · [官网](https://skforecast.org) · 组织维护
 
 **时间序列预测 Python 库：统一 API 使用 ML/统计/基础模型**
 
@@ -46,12 +46,12 @@ skforecast 是一个 Python 时间序列预测库，支持任意兼容 scikit-le
 ```mermaid
 xychart-beta
     title "skforecast/skforecast 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-23"]
     y-axis "stars" 1550 --> 1557
     line [1551, 1552, 1554, 1556, 1555, 1556, 1556]
 ```
 
-2026-11-23 1,551 → 2026-12-22 1,556（+5）
+2026-11-24 1,551 → 2026-12-23 1,556（+5）
 
 
 ---

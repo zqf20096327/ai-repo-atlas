@@ -1,6 +1,6 @@
 # ailia-ai/ailia-sdk
 
-⭐ 42 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/ailia-ai/ailia-sdk) · 组织维护
+⭐ 42 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/ailia-ai/ailia-sdk) · 组织维护
 
 **跨平台 ONNX 推理引擎 SDK，含模型库与多语言绑定**
 
@@ -45,12 +45,12 @@ ailia SDK 是支持跨平台运行的推理引擎：读取 ONNX 模型，经 Met
 ```mermaid
 xychart-beta
     title "ailia-ai/ailia-sdk 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-23 41 → 2026-12-22 42（+1）
+2026-11-24 41 → 2026-12-23 42（+1）
 
 
 ---

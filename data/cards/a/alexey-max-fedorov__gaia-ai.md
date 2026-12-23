@@ -1,6 +1,6 @@
 # alexey-max-fedorov/gaia-ai
 
-⭐ 53 · Markdown · 推送 2026-12-19 · [GitHub](https://github.com/alexey-max-fedorov/gaia-ai) · [官网](https://gaiacode.pro) · 个人维护
+⭐ 53 · Markdown · 推送 2026-12-22 · [GitHub](https://github.com/alexey-max-fedorov/gaia-ai) · [官网](https://gaiacode.pro) · 个人维护
 
 **运行在 Perplexity Spaces 上的 Claude Code 式 agent 提示词系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexey-max-fedorov/gaia-ai 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-14", "2026-12-23"]
     y-axis "stars" 51 --> 54
     line [53, 52, 53, 53]
 ```
 
-2026-11-23 53 → 2026-12-22 53（+0）
+2026-11-24 53 → 2026-12-23 53（+0）
 
 
 ---

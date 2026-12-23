@@ -1,6 +1,6 @@
 # LispMachineLab/lispm-agent
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 82 · Emacs Lisp · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/LispMachineLab/lispm-agent) · [官网](https://lispm.ai/agent/) · 组织维护
 
 **在 GNU Emacs 内运行 AI agent 的 agent harness**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LispMachineLab/lispm-agent 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-11-27"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-25", "2026-12-23"]
+    y-axis "stars" 0 --> 89
+    line [5, 82]
 ```
 
-2026-11-25 5 → 2026-11-27 5（+0）
+2026-11-25 5 → 2026-12-23 82（+77）
 
 
 ---

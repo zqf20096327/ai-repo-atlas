@@ -1,6 +1,6 @@
 # xlnfinance/xln
 
-⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
+⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
 
 **面向 EVM 与 CBDC 辖区的链下净额结算账户 L2 支付协议**
 
@@ -45,12 +45,12 @@ xln（Cross-Local Network）是一个支付/清算层协议：两方通过签署
 ```mermaid
 xychart-beta
     title "xlnfinance/xln 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
     y-axis "stars" 100 --> 103
     line [102, 101, 101]
 ```
 
-2026-11-23 102 → 2026-12-22 101（-1）
+2026-11-24 102 → 2026-12-23 101（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # queryeye/assay
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/queryeye/assay) · [官网](https://queryeye.jp/en/assay.html) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/queryeye/assay) · [官网](https://queryeye.jp/en/assay.html) · 个人维护
 
 **派生 LLM 权重的入货检查工具：不加载模型即可核对改动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "queryeye/assay 星数(近 5 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-23"]
     y-axis "stars" 5 --> 11
     line [6, 8, 9, 10, 10]
 ```
 
-2026-12-12 6 → 2026-12-22 10（+4）
+2026-12-12 6 → 2026-12-23 10（+4）
 
 
 ---

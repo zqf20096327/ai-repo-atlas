@@ -1,6 +1,6 @@
 # regaan/basilisk
 
-⭐ 93 · Python · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/regaan/basilisk) · [官网](https://basilisk.rothackers.com) · 个人维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/regaan/basilisk) · [官网](https://basilisk.rothackers.com) · 个人维护
 
 **AI 红队测试框架：用遗传算法演化对抗提示词评估 LLM 安全性**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "regaan/basilisk 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 87 --> 94
-    line [88, 89, 90, 91, 92, 93]
+    title "regaan/basilisk 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 87 --> 95
+    line [88, 89, 90, 91, 92, 93, 94]
 ```
 
-2026-11-23 88 → 2026-12-22 93（+5）
+2026-11-24 88 → 2026-12-23 94（+6）
 
 
 ---

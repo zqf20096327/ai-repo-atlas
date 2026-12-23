@@ -1,6 +1,6 @@
 # baicaizhale/FancyHelper
 
-⭐ 61 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
+⭐ 60 · Java · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/baicaizhale/FancyHelper) · [官网](https://modrinth.com/plugin/fancyhelper) · 个人维护 · 中文 README
 
 **Minecraft 服务器游戏内 AI 对话管理插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "baicaizhale/FancyHelper 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-23"]
     y-axis "stars" 59 --> 66
-    line [65, 62, 61, 60, 61, 61]
+    line [65, 62, 61, 60, 61, 60]
 ```
 
-2026-11-23 65 → 2026-12-22 61（-4）
+2026-11-24 65 → 2026-12-23 60（-5）
 
 
 ---

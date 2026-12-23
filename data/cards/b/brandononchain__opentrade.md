@@ -1,6 +1,6 @@
 # brandononchain/opentrade
 
-⭐ 48 · JavaScript · 推送 2026-05-17 · [GitHub](https://github.com/brandononchain/opentrade) · [官网](https://github.com/brandononchain/opentrade#readme) · 个人维护
+⭐ 49 · JavaScript · 推送 2026-05-17 · [GitHub](https://github.com/brandononchain/opentrade) · [官网](https://github.com/brandononchain/opentrade#readme) · 个人维护
 
 **对话式 TradingView AI 代理：读写图表、生成回测 Pine 策略**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brandononchain/opentrade 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 47 --> 49
-    line [48, 48]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 47 --> 50
+    line [48, 49]
 ```
 
-2026-11-23 48 → 2026-12-22 48（+0）
+2026-11-24 48 → 2026-12-23 49（+1）
 
 
 ---

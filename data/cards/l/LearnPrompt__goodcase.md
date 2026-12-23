@@ -1,6 +1,6 @@
 # LearnPrompt/goodcase
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LearnPrompt/goodcase) · [官网](https://goodcase.ai/?utm_source=goodcase-repo&utm_medium=github&utm_campaign=repo-home) · 组织维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LearnPrompt/goodcase) · [官网](https://goodcase.ai/?utm_source=goodcase-repo&utm_medium=github&utm_campaign=repo-home) · 组织维护 · 中文 README
 
 **AI 案例站点 goodcase.ai 的开源版：clone 即跑同款 UI**
 
@@ -46,12 +46,12 @@ goodcase.ai 的开源站点部分，提供完整前台 UI（首页、案例库�
 ```mermaid
 xychart-beta
     title "LearnPrompt/goodcase 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-23 13 → 2026-12-22 18（+5）
+2026-11-24 13 → 2026-12-23 19（+6）
 
 
 ---

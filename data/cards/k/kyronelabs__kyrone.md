@@ -1,6 +1,6 @@
 # kyronelabs/kyrone
 
-⭐ 52 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kyronelabs/kyrone) · [官网](https://kyrone.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **核验第三方 AI API 背后模型真伪的链上验证平台**
 
@@ -11,7 +11,7 @@ Kyrone 通过探针法核验第三方 AI API 提供的模型是否与宣称一�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

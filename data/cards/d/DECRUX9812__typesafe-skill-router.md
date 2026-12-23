@@ -1,6 +1,6 @@
 # DECRUX9812/typesafe-skill-router
 
-⭐ 24 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/DECRUX9812/typesafe-skill-router) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DECRUX9812/typesafe-skill-router) · 个人维护
 
 **Hermes Agent 插件：调用前用 TypeSafe 挑出唯一值得加载的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DECRUX9812/typesafe-skill-router 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-17", "2026-12-23"]
     y-axis "stars" 14 --> 25
     line [15, 18, 21, 22, 23, 24, 24]
 ```
 
-2026-11-23 15 → 2026-12-22 24（+9）
+2026-11-24 15 → 2026-12-23 24（+9）
 
 
 ---

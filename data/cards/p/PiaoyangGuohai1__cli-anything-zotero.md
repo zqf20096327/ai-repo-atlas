@@ -1,6 +1,6 @@
 # PiaoyangGuohai1/cli-anything-zotero
 
-⭐ 144 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/PiaoyangGuohai1/cli-anything-zotero) · [官网](https://pypi.org/project/cli-anything-zotero/) · 个人维护 · 中文 README
+⭐ 145 · Python · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/PiaoyangGuohai1/cli-anything-zotero) · [官网](https://pypi.org/project/cli-anything-zotero/) · 个人维护 · 中文 README
 
 **让 AI 助手通过 CLI 管理本地 Zotero 文献库的工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PiaoyangGuohai1/cli-anything-zotero 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-22"]
-    y-axis "stars" 142 --> 145
-    line [143, 144, 143, 144, 144]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-23"]
+    y-axis "stars" 142 --> 146
+    line [143, 144, 143, 144, 145]
 ```
 
-2026-11-23 143 → 2026-12-22 144（+1）
+2026-11-24 143 → 2026-12-23 145（+2）
 
 
 ---

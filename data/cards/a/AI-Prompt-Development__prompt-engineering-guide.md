@@ -1,6 +1,6 @@
 # AI-Prompt-Development/prompt-engineering-guide
 
-⭐ 23 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/prompt-engineering-guide) · [官网](https://AI-Prompt-Development.github.io/prompt-engineering-guide) · 组织维护
+⭐ 24 · 推送 2026-12-02 · [GitHub](https://github.com/AI-Prompt-Development/prompt-engineering-guide) · [官网](https://AI-Prompt-Development.github.io/prompt-engineering-guide) · 组织维护
 
 **面向 LLM 使用者的提示工程技术指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Prompt-Development/prompt-engineering-guide 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 10 --> 24
-    line [11, 12, 13, 15, 23, 23]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 10 --> 25
+    line [11, 12, 13, 15, 23, 24]
 ```
 
-2026-12-04 11 → 2026-12-22 23（+12）
+2026-12-04 11 → 2026-12-23 24（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # nokodo-labs/os1
 
-⭐ 201 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/nokodo-labs/os1) · [官网](https://nokodo.dev) · 组织维护
+⭐ 201 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/nokodo-labs/os1) · [官网](https://nokodo.dev) · 组织维护
 
 **可自托管的自主 agent 与协作 AI 平台（alpha 阶段）**
 
@@ -45,12 +45,12 @@ nokodo/OS1 是开源的可自托管 AI 工作区：自主多轮 agent（可派�
 ```mermaid
 xychart-beta
     title "nokodo-labs/os1 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 200 --> 202
     line [201, 201]
 ```
 
-2026-11-23 201 → 2026-12-22 201（+0）
+2026-11-24 201 → 2026-12-23 201（+0）
 
 
 ---

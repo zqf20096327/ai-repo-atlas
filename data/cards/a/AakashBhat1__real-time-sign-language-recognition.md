@@ -1,6 +1,6 @@
 # AakashBhat1/real-time-sign-language-recognition
 
-⭐ 10 · Python · 推送 2025-12-26 · [GitHub](https://github.com/AakashBhat1/real-time-sign-language-recognition) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为听障沟通场景做实时手语手势识别的 ML 系统**
 

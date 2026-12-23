@@ -1,6 +1,6 @@
 # zdt1013/ai-git-commiter
 
-⭐ 56 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/zdt1013/ai-git-commiter) · [官网](https://github.com/zdt1013/ai-git-commit) · 个人维护 · 中文 README
+⭐ 57 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/zdt1013/ai-git-commiter) · [官网](https://github.com/zdt1013/ai-git-commit) · 个人维护 · 中文 README
 
 **AI 生成 Git Commit 消息的 VSCode 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zdt1013/ai-git-commiter 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 55 --> 57
-    line [56, 56]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 55 --> 58
+    line [56, 57]
 ```
 
-2026-11-23 56 → 2026-12-22 56（+0）
+2026-11-24 56 → 2026-12-23 57（+1）
 
 
 ---

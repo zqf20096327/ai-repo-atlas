@@ -1,6 +1,6 @@
 # Lumonote/lumo-trade
 
-⭐ 55 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Lumonote/lumo-trade) · 个人维护 · 中文 README
+⭐ 55 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lumonote/lumo-trade) · 个人维护 · 中文 README
 
 **面向 A 股投资者的本地优先智能投研工作站**
 
@@ -46,12 +46,12 @@ Tauri 2 + Python(Robyn) + SQLite 构建的桌面/本地 Web 应用，覆盖行�
 ```mermaid
 xychart-beta
     title "Lumonote/lumo-trade 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-23"]
     y-axis "stars" 41 --> 56
     line [42, 45, 46, 52, 54, 55, 55]
 ```
 
-2026-11-23 42 → 2026-12-22 55（+13）
+2026-11-24 42 → 2026-12-23 55（+13）
 
 
 ---

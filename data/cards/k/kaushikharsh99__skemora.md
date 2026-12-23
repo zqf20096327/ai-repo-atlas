@@ -1,6 +1,6 @@
 # kaushikharsh99/skemora
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
 
 **面向开发者/研究者的神经网络架构交互可视化与逐层前向讲解工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kaushikharsh99/skemora 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-23"]
     y-axis "stars" 24 --> 28
     line [25, 27, 27]
 ```
 
-2026-12-20 25 → 2026-12-22 27（+2）
+2026-12-20 25 → 2026-12-23 27（+2）
 
 
 ---

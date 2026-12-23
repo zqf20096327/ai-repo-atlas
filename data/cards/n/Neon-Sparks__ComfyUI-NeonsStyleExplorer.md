@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Neon-Sparks/ComfyUI-NeonsStyleExplorer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "Neon-Sparks/ComfyUI-NeonsStyleExplorer 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 21 --> 24
-    line [23, 22]
+    line [23, 22, 22]
 ```
 
-2026-11-23 23 → 2026-12-22 22（-1）
+2026-11-24 23 → 2026-12-23 22（-1）
 
 
 ---

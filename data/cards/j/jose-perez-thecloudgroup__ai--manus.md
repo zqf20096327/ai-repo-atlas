@@ -1,6 +1,6 @@
 # jose-perez-thecloudgroup/ai--manus
 
-⭐ 138 · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/jose-perez-thecloudgroup/ai--manus) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向日常任务的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -11,7 +11,7 @@ README 描述的通用型自主 AI Agent，面向学生、远程工作者与轻�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

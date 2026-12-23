@@ -1,6 +1,6 @@
 # Project-AgML/AgML
 
-⭐ 356 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Project-AgML/AgML) · [官网](https://project-agml.github.io) · 组织维护
+⭐ 357 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/Project-AgML/AgML) · [官网](https://project-agml.github.io) · 组织维护
 
 **面向农业机器学习研究者/开发者的数据集与基准框架**
 
@@ -46,12 +46,12 @@ AgML 是一个农业机器学习库，核心是提供公开农业深度学习数
 ```mermaid
 xychart-beta
     title "Project-AgML/AgML 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-02", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-20", "2026-12-23"]
     y-axis "stars" 354 --> 358
-    line [355, 356, 357, 356, 356]
+    line [355, 356, 357, 356, 357]
 ```
 
-2026-11-23 355 → 2026-12-22 356（+1）
+2026-11-24 355 → 2026-12-23 357（+2）
 
 
 ---

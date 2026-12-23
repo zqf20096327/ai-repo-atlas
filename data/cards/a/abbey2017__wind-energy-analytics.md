@@ -1,6 +1,6 @@
 # abbey2017/wind-energy-analytics
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-01-07 · [GitHub](https://github.com/abbey2017/wind-energy-analytics) · 个人维护
+⭐ 29 · Python · BSD-3-Clause · 推送 2026-01-07 · [GitHub](https://github.com/abbey2017/wind-energy-analytics) · 个人维护
 
 **风机 SCADA 数据分析库：功率曲线滤波与期望功率估计**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "abbey2017/wind-energy-analytics 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-23 28 → 2026-12-22 28（+0）
+2026-11-24 28 → 2026-12-23 29（+1）
 
 
 ---

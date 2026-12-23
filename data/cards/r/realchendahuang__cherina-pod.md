@@ -1,6 +1,6 @@
 # realchendahuang/cherina-pod
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/realchendahuang/cherina-pod) · [官网](https://github.com/realchendahuang/cherina-pod#readme) · 个人维护 · 中文 README
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/realchendahuang/cherina-pod) · [官网](https://github.com/realchendahuang/cherina-pod#readme) · 个人维护 · 中文 README
 
 **把播客自动做成英语精听课：逐词高亮网页、双语讲义、难点笔记**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "realchendahuang/cherina-pod 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-23 19 → 2026-12-22 20（+1）
+2026-11-24 19 → 2026-12-23 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aaurelions/combicode
 
-⭐ 35 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/aaurelions/combicode) · 个人维护
+⭐ 35 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aaurelions/combicode) · 个人维护
 
 **把项目代码库打包成单个文本文件供 LLM 使用的 CLI 工具**
 
@@ -45,12 +45,12 @@ Rust 编写的单二进制 CLI 工具 Combicode：将项目目录打包为一个
 ```mermaid
 xychart-beta
     title "aaurelions/combicode 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-23 35 → 2026-12-22 35（+0）
+2026-11-24 35 → 2026-12-23 35（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sammwyy/clay
 
-⭐ 24 · C · 推送 2026-08-25 · [GitHub](https://github.com/sammwyy/clay) · 个人维护
+⭐ 23 · C · 推送 2026-08-25 · [GitHub](https://github.com/sammwyy/clay) · 个人维护
 
 **终端里的紧凑 AI 编码代理外壳，自带多模型接入**
 
@@ -46,12 +46,12 @@ Clay 是一个面向偏好终端工作流的编码代理 harness：以单个自�
 ```mermaid
 xychart-beta
     title "sammwyy/clay 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 23（-1）
 
 
 ---

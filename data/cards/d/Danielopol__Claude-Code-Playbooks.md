@@ -1,6 +1,6 @@
 # Danielopol/Claude-Code-Playbooks
 
-⭐ 72 · MDX · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Danielopol/Claude-Code-Playbooks) · [官网](https://www.claudecodehq.com) · 个人维护
+⭐ 72 · MDX · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Danielopol/Claude-Code-Playbooks) · [官网](https://www.claudecodehq.com) · 个人维护
 
 **1,179+ 个 CLAUDE.md 模板库：即复制即用配置 Claude Code**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Danielopol/Claude-Code-Playbooks 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-10", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-10", "2026-12-23"]
     y-axis "stars" 69 --> 73
     line [70, 71, 72, 72]
 ```
 
-2026-11-23 70 → 2026-12-22 72（+2）
+2026-11-24 70 → 2026-12-23 72（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # artokun/comfyui-mcp-panel
 
-⭐ 153 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/artokun/comfyui-mcp-panel) · [官网](https://comfyui-mcp.artokun.io/docs/panel) · 个人维护 · 中文 README
+⭐ 153 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/artokun/comfyui-mcp-panel) · [官网](https://comfyui-mcp.artokun.io/docs/panel) · 个人维护 · 中文 README
 
 **ComfyUI 侧边栏 AI Agent：自然语言驱动画布编辑与工作流搭建**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "artokun/comfyui-mcp-panel 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22"]
+    title "artokun/comfyui-mcp-panel 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-23"]
     y-axis "stars" 141 --> 154
-    line [142, 143, 144, 145, 146, 147, 148, 149, 151, 153]
+    line [142, 143, 144, 145, 146, 147, 148, 149, 151, 153, 153]
 ```
 
-2026-11-23 142 → 2026-12-22 153（+11）
+2026-11-24 142 → 2026-12-23 153（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fro116/RecommenderSystem
 
-⭐ 11 · Julia · MIT · 推送 2026-11-08 · [GitHub](https://github.com/Fro116/RecommenderSystem) · 个人维护
+⭐ 11 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Fro116/RecommenderSystem) · 个人维护
 
 **基于观看历史与评分的动漫/漫画推荐系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fro116/RecommenderSystem 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

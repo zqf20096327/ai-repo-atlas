@@ -1,6 +1,6 @@
 # nitrictech/sugabots
 
-⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
+⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
 **自托管的人机协作工作区：创建 bots 与团队共同工作**
 
@@ -44,13 +44,13 @@ Sugabots 是一个自托管工作区，成员与 bots 在项目中协作：聊�
 
 ```mermaid
 xychart-beta
-    title "nitrictech/sugabots 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-22"]
+    title "nitrictech/sugabots 星数(近 11 点)"
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-23"]
     y-axis "stars" 93 --> 106
-    line [94, 95, 97, 98, 99, 100, 101, 102, 103, 105]
+    line [94, 95, 97, 98, 99, 100, 101, 102, 103, 105, 105]
 ```
 
-2026-11-23 94 → 2026-12-22 105（+11）
+2026-11-24 94 → 2026-12-23 105（+11）
 
 
 ---

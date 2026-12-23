@@ -1,6 +1,6 @@
 # TilelliLab/atome-lm
 
-⭐ 155 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/TilelliLab/atome-lm) · [官网](https://atomelm.com) · 组织维护 · 中文 README
+⭐ 156 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/TilelliLab/atome-lm) · [官网](https://atomelm.com) · 组织维护 · 中文 README
 
 **微控制器级三值微型语言模型：训练到 C99 部署的完整工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TilelliLab/atome-lm 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-22"]
-    y-axis "stars" 153 --> 156
-    line [154, 155, 155]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    y-axis "stars" 153 --> 157
+    line [154, 155, 156]
 ```
 
-2026-11-23 154 → 2026-12-22 155（+1）
+2026-11-24 154 → 2026-12-23 156（+2）
 
 
 ---

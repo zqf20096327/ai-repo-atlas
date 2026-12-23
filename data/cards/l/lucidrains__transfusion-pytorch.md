@@ -1,6 +1,6 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
 **MetaAI Transfusion 多模态模型的 PyTorch 复现实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/transfusion-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-12", "2026-12-23"]
     y-axis "stars" 1411 --> 1415
     line [1412, 1413, 1414, 1414]
 ```
 
-2026-11-23 1,412 → 2026-12-22 1,414（+2）
+2026-11-24 1,412 → 2026-12-23 1,414（+2）
 
 
 ---

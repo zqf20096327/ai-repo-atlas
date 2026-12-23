@@ -1,6 +1,6 @@
 # LeoAlecksey/opsdeck
 
-⭐ 230 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
+⭐ 231 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LeoAlecksey/opsdeck) · [官网](https://leoalecksey.github.io/opsdeck/) · 个人维护
 
 **DevOps 工程师一体化工作台：终端、K8s、SSH、AI 集于一个应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeoAlecksey/opsdeck 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 222 --> 231
-    line [223, 225, 224, 225, 226, 228, 229, 230]
+    title "LeoAlecksey/opsdeck 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 222 --> 232
+    line [223, 225, 224, 225, 226, 228, 229, 230, 231]
 ```
 
-2026-11-23 223 → 2026-12-22 230（+7）
+2026-11-24 223 → 2026-12-23 231（+8）
 
 
 ---

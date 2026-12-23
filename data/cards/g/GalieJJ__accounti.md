@@ -1,6 +1,6 @@
 # GalieJJ/accounti
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GalieJJ/accounti) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GalieJJ/accounti) · 个人维护
 
 **面向德国中小企业的自托管开源会计记账自动化系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GalieJJ/accounti 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 14（+0）
 
 
 ---

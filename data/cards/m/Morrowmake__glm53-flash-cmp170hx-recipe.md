@@ -1,6 +1,6 @@
 # Morrowmake/glm53-flash-cmp170hx-recipe
 
-⭐ 96 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Morrowmake/glm53-flash-cmp170hx-recipe) · 个人维护
+⭐ 98 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Morrowmake/glm53-flash-cmp170hx-recipe) · 个人维护
 
 **在4张CMP 170HX显卡上以vLLM部署GLM-5.3-Flash的容器化方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Morrowmake/glm53-flash-cmp170hx-recipe 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-07", "2026-12-22"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96, 96]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-07", "2026-12-23"]
+    y-axis "stars" 93 --> 99
+    line [94, 95, 96, 98]
 ```
 
-2026-11-23 94 → 2026-12-22 96（+2）
+2026-11-24 94 → 2026-12-23 98（+4）
 
 
 ---

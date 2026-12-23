@@ -1,6 +1,6 @@
 # EiSiMo/howmany
 
-⭐ 28 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EiSiMo/howmany) · [官网](https://play.google.com/store/apps/details?id=run.moritz.howmany) · 个人维护
+⭐ 29 · Kotlin · MIT · 推送 2026-12-17 · [GitHub](https://github.com/EiSiMo/howmany) · [官网](https://play.google.com/store/apps/details?id=run.moritz.howmany) · 个人维护
 
 **Android 离线照片物体计数应用：拍照框选即数**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EiSiMo/howmany 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-22"]
-    y-axis "stars" 22 --> 29
-    line [23, 24, 25, 27, 28, 28]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-23"]
+    y-axis "stars" 22 --> 30
+    line [23, 24, 25, 27, 28, 29]
 ```
 
-2026-11-23 23 → 2026-12-22 28（+5）
+2026-11-24 23 → 2026-12-23 29（+6）
 
 
 ---

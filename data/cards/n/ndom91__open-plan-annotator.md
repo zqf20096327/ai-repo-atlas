@@ -1,6 +1,6 @@
 # ndom91/open-plan-annotator
 
-⭐ 101 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/ndom91/open-plan-annotator) · 个人维护
+⭐ 102 · TypeScript · MIT · 推送 2026-10-17 · [GitHub](https://github.com/ndom91/open-plan-annotator) · 个人维护
 
 **本地优先的编码 agent 计划标注插件：拦截计划模式并在浏览器中批注**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ndom91/open-plan-annotator 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 102]
 ```
 
-2026-11-23 100 → 2026-12-22 101（+1）
+2026-11-24 100 → 2026-12-23 102（+2）
 
 
 ---

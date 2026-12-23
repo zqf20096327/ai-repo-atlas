@@ -1,6 +1,6 @@
 # briwilcox/todoist-llm-assistant
 
-⭐ 21 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/briwilcox/todoist-llm-assistant) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/briwilcox/todoist-llm-assistant) · 个人维护
 
 **为 Todoist 任务生成 LLM 可行建议的命令行助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "briwilcox/todoist-llm-assistant 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-23 21 → 2026-12-22 21（+0）
+2026-11-24 21 → 2026-12-23 21（+0）
 
 
 ---

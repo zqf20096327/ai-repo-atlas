@@ -1,6 +1,6 @@
 # axisvela/praxo-core-octave
 
-⭐ 3 · MATLAB · MIT · 推送 2026-12-21 · [GitHub](https://github.com/axisvela/praxo-core-octave) · [官网](https://axisvela.github.io/praxo-core/languages/octave/) · 组织维护
+⭐ 3 · MATLAB · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axisvela/praxo-core-octave) · [官网](https://axisvela.github.io/praxo-core/languages/octave/) · 组织维护
 
 **GNU Octave 的可嵌入 AI agent 框架：策略、工具、事件与检查点**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的 GNU Octave 实现版本（源码版本 0.17.0），以 MIT 许可
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-octave 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

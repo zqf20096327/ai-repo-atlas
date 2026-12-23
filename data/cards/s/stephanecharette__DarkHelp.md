@@ -1,6 +1,6 @@
 # stephanecharette/DarkHelp
 
-⭐ 184 · C++ · MIT · 推送 2026-02-25 · [GitHub](https://github.com/stephanecharette/DarkHelp) · [官网](https://www.ccoderun.ca/darkhelp/api/Summary.html) · 个人维护
+⭐ 185 · C++ · MIT · 推送 2026-02-25 · [GitHub](https://github.com/stephanecharette/DarkHelp) · [官网](https://www.ccoderun.ca/darkhelp/api/Summary.html) · 个人维护
 
 **封装 Darknet 的 C++ 库：加载 YOLO 网络并做图像推理**
 
@@ -46,12 +46,12 @@ C++ 包装库，封装 Darknet 的 C 功能（libdarknet.so）：加载 .cfg/.na
 ```mermaid
 xychart-beta
     title "stephanecharette/DarkHelp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 183 --> 185
-    line [184, 184]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 183 --> 186
+    line [184, 185]
 ```
 
-2026-11-23 184 → 2026-12-22 184（+0）
+2026-11-24 184 → 2026-12-23 185（+1）
 
 
 ---

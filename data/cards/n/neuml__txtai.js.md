@@ -1,6 +1,6 @@
 # neuml/txtai.js
 
-⭐ 159 · JavaScript · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/neuml/txtai.js) · 组织维护
+⭐ 159 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neuml/txtai.js) · 组织维护
 
 **txtai 的 JavaScript 客户端：连接 txtai API 实例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "neuml/txtai.js 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 158 --> 160
     line [159, 159]
 ```
 
-2026-11-23 159 → 2026-12-22 159（+0）
+2026-11-24 159 → 2026-12-23 159（+0）
 
 
 ---

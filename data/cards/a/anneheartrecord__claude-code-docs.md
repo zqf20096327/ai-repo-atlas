@@ -1,6 +1,6 @@
 # anneheartrecord/claude-code-docs
 
-⭐ 180 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/anneheartrecord/claude-code-docs) · [官网](https://www.charles-cheng.com/projects) · 个人维护 · 中文 README
+⭐ 179 · Python · MIT · 推送 2026-08-11 · [GitHub](https://github.com/anneheartrecord/claude-code-docs) · [官网](https://www.charles-cheng.com/projects) · 个人维护 · 中文 README
 
 **Claude Code 泄露源码的逐模块技术分析文档集（13 章，中英双语）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anneheartrecord/claude-code-docs 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
     y-axis "stars" 178 --> 181
-    line [179, 180, 180]
+    line [179, 180, 179]
 ```
 
-2026-11-23 179 → 2026-12-22 180（+1）
+2026-11-24 179 → 2026-12-23 179（+0）
 
 
 ---

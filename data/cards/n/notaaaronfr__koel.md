@@ -45,13 +45,13 @@ Koel 是一个可复现的分析流水线，用 CIViC、ClinVar、MaveDB 等开�
 
 ```mermaid
 xychart-beta
-    title "notaaaronfr/koel 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    title "notaaaronfr/koel 星数(近 3 点)"
+    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
     y-axis "stars" 6 --> 9
-    line [7, 8]
+    line [7, 8, 8]
 ```
 
-2026-11-23 7 → 2026-12-22 8（+1）
+2026-11-24 7 → 2026-12-23 8（+1）
 
 
 ---

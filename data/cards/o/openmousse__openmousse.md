@@ -1,6 +1,6 @@
 # openmousse/openmousse
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/openmousse/openmousse) · [官网](https://openmousse.ai) · 组织维护 · 中文 README
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/openmousse/openmousse) · [官网](https://openmousse.ai) · 组织维护 · 中文 README
 
 **自托管的个人 AI 代理工作区，支持与其他人的代理跨服务器协作**
 
@@ -46,12 +46,12 @@ OpenMousse 是一个可部署在自己机器或云服务器的开源个人 AI �
 ```mermaid
 xychart-beta
     title "openmousse/openmousse 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 11（+1）
 
 
 ---

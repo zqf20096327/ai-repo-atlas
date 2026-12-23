@@ -1,10 +1,10 @@
 # volcengine/OpenViking
 
-⭐ 43,936 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
+⭐ 43,967 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
 
-**给 AI Agent 统一管理记忆、知识与技能的上下文数据库**
+**为 AI Agent 提供统一知识/记忆/技能的上下文数据库**
 
-OpenViking 以虚拟文件系统（viking:// URI）的形式组织 Agent 的知识、记忆与技能，支持 ls/read/write/grep 式浏览与目录级语义检索，目录带 L0/L1 摘要供 Agent 先判断相关性再读取全文；会话提交后抽取为可编辑的 Markdown 记忆。以 uv 安装的服务器形式提供，附 ov CLI、Python/Go/TypeScript SDK、HTTP API、桌面应用及面向 Claude Code、Cursor 等编码 Agent 的插件安装器。开源版采用 AGPLv3，另有火山引擎/BytePlus 托管版与 BYOC 商业版。
+开源的 Agent 上下文数据库，把知识、记忆与技能统一组织为 viking:// 虚拟文件系统，Agent 通过 ls/read/write/grep 等方式浏览与检索；目录带 L0/L1/L2 三级摘要分层，支持按子树范围的语义检索与会话归档提取记忆。提供 uv 安装的服务端、ov CLI、Python/Go/TypeScript SDK 与 HTTP API，并为 Claude Code、Cursor 等约 20 个编码 Agent 提供插件安装器；另提供桌面应用、Docker 镜像与 VikingBot 框架。开源版 AGPLv3，另有托管 SaaS 与自托管商业版。
 
 ## 筛选速览
 
@@ -26,39 +26,40 @@ OpenViking 以虚拟文件系统（viking:// URI）的形式组织 Agent 的知�
 
 ## 能力要点
 
-- 以 viking:// 虚拟文件系统统一知识、记忆与技能
-- L0/L1/L2 三层上下文加载，先读摘要再读全文
-- 提供 ov CLI、Python/Go/TS SDK、HTTP API 与桌面应用
-- 插件安装器覆盖 Claude Code、Cursor 等多款编码 Agent
+- 知识/记忆/技能统一为 viking:// 虚拟文件系统，可 ls/read/grep 浏览编辑
+- L0 摘要/L1 概览/L2 原文三层上下文加载
+- 覆盖 Claude Code、Codex、Cursor 等编码 Agent 的插件安装器
+- 提供 Python/Go/TypeScript SDK、HTTP API 与 ov CLI
 
 ## 适用场景
 
-- 给编码 Agent 增加跨会话的长期记忆
-- 把项目文档、代码库导入为可语义检索的知识库
-- 自托管部署为团队共享的 Agent 上下文服务
+- 给编码 Agent 提供跨会话的持久记忆与上下文召回
+- 统一管理项目文档、网页等资源的语义检索
+- 把 Agent 会话归档为可检查、可编辑的 Markdown 记忆
+- 自托管 Agent 记忆服务并做多用户隔离
 
 ## 场景标签
 
-`Agent 记忆` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `语义搜索` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: OpenViking is an open-source context database for AI agents — one filesystem for everything an agent knows: knowled
-> L91: Set up an OpenViking server first; if you already have one, skip to Use it with your agent. Deploying your own need
+> L45: - **One filesystem for knowledge, memory, and skills.** Resources hold documents and code; memories retain user pre
 > L139: Connect your coding agent to OpenViking for cross-session context. The OpenViking plugin installer covers Claude C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "volcengine/OpenViking 星数(近 26 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 42477 --> 44068
-    line [42609, 42663, 42772, 42873, 42940, 42974, 43013, 43078, 43137, 43179, 43217, 43237, 43270, 43338, 43449, 43524, 43568, 43594, 43630, 43679, 43723, 43800, 43839, 43859, 43888, 43936]
+    title "volcengine/OpenViking 星数(近 27 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 42474 --> 44102
+    line [42609, 42663, 42772, 42873, 42940, 42974, 43013, 43078, 43137, 43179, 43217, 43237, 43270, 43338, 43449, 43524, 43568, 43594, 43630, 43679, 43723, 43800, 43839, 43859, 43888, 43936, 43967]
 ```
 
-2026-11-23 42,609 → 2026-12-22 43,936（+1,327）
+2026-11-24 42,609 → 2026-12-23 43,967（+1,358）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `60425a68e374` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f096ad00aa57` · [字段定义](../../DATASET.md)*

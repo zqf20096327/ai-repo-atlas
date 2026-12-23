@@ -1,6 +1,6 @@
 # Lanerra/saga
 
-⭐ 146 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
+⭐ 149 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
 
 **用本地模型写小说的桌面/CLI 工具：计划、逐章审阅、图谱记忆**
 
@@ -45,13 +45,13 @@ Semantic And Graph-enhanced Authoring 是面向虚构写作的桌面与命令行
 
 ```mermaid
 xychart-beta
-    title "Lanerra/saga 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 112 --> 149
-    line [115, 116, 137, 146]
+    title "Lanerra/saga 星数(近 5 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 112 --> 152
+    line [115, 116, 137, 146, 149]
 ```
 
-2026-11-23 115 → 2026-12-22 146（+31）
+2026-11-24 115 → 2026-12-23 149（+34）
 
 
 ---

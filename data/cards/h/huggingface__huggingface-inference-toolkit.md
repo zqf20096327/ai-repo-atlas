@@ -1,6 +1,6 @@
 # huggingface/huggingface-inference-toolkit
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/huggingface/huggingface-inference-toolkit) · [官网](https://ui.endpoints.huggingface.co/) · 组织维护
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/huggingface-inference-toolkit) · [官网](https://ui.endpoints.huggingface.co/) · 组织维护
 
 **面向开发者、以容器形式部署 Transformers 模型的推理服务工具包**
 
@@ -44,12 +44,12 @@ Hugging Face 官方的模型服务工具包：将 Transformers、Sentence Transf
 ```mermaid
 xychart-beta
     title "huggingface/huggingface-inference-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-02", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-23"]
     y-axis "stars" 97 --> 101
     line [98, 99, 100, 100]
 ```
 
-2026-11-23 98 → 2026-12-22 100（+2）
+2026-11-24 98 → 2026-12-23 100（+2）
 
 
 ---

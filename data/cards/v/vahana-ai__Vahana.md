@@ -1,6 +1,6 @@
 # vahana-ai/Vahana
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vahana-ai/Vahana) · [官网](https://pypi.org/project/vahana/) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/vahana-ai/Vahana) · [官网](https://pypi.org/project/vahana/) · 组织维护
 
 **小显存 GPU 上运行超显存 MoE 大模型并可逐位验证结果的推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vahana-ai/Vahana 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-03", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-03 3 → 2026-12-22 4（+1）
+2026-12-03 3 → 2026-12-23 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # itsfutsy/OmegaStar
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
 
 **给个人用户的 Claude Code 加上 AI 员工组织与调度层**
 
@@ -46,12 +46,12 @@ Tauri 桌面应用，在用户已安装的 Claude Code（或 Codex）CLI 之上�
 ```mermaid
 xychart-beta
     title "itsfutsy/OmegaStar 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-23"]
     y-axis "stars" 14 --> 22
     line [15, 16, 19, 21, 21]
 ```
 
-2026-11-23 15 → 2026-12-22 21（+6）
+2026-11-24 15 → 2026-12-23 21（+6）
 
 
 ---

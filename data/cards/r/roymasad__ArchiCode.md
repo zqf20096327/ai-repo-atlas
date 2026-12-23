@@ -1,6 +1,6 @@
 # roymasad/ArchiCode
 
-⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/roymasad/ArchiCode) · [官网](https://archicode.pixel-hat.com) · 个人维护
+⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-08-23 · [GitHub](https://github.com/roymasad/ArchiCode) · [官网](https://archicode.pixel-hat.com) · 个人维护
 
 **图优先的本地 AI 编码工作台：架构图作为人与 agent 的共享真相**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "roymasad/ArchiCode 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-23 23 → 2026-12-22 24（+1）
+2026-11-24 23 → 2026-12-23 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # caiopizzol/brand.md
 
-⭐ 42 · HTML · MIT · 推送 2026-11-10 · [GitHub](https://github.com/caiopizzol/brand.md) · [官网](https://thebrand.md) · 个人维护
+⭐ 43 · HTML · MIT · 推送 2026-11-10 · [GitHub](https://github.com/caiopizzol/brand.md) · [官网](https://thebrand.md) · 个人维护
 
 **面向 AI 工具的品牌身份文件开放标准与 Claude Code 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "caiopizzol/brand.md 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43]
 ```
 
-2026-11-23 41 → 2026-12-22 42（+1）
+2026-11-24 41 → 2026-12-23 43（+2）
 
 
 ---

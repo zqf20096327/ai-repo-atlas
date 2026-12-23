@@ -1,6 +1,6 @@
 # silirim/VodMax
 
-⭐ 89 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/silirim/VodMax) · [官网](https://vodmax.silirim.com) · 个人维护
+⭐ 89 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/silirim/VodMax) · [官网](https://vodmax.silirim.com) · 个人维护
 
 **自托管媒体中心：IPTV 直播、EPG、DVR 与影视剧集管理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "silirim/VodMax 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-22"]
+    title "silirim/VodMax 星数(近 8 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23"]
     y-axis "stars" 81 --> 90
-    line [82, 83, 84, 85, 86, 87, 89]
+    line [82, 83, 84, 85, 86, 87, 89, 89]
 ```
 
-2026-11-23 82 → 2026-12-22 89（+7）
+2026-11-24 82 → 2026-12-23 89（+7）
 
 
 ---

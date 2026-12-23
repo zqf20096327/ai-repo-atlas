@@ -1,6 +1,6 @@
 # kekzl/PromptMill
 
-⭐ 11 · Python · 推送 2026-12-15 · [GitHub](https://github.com/kekzl/PromptMill) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kekzl/PromptMill) · 个人维护
 
 **面向创作者的本地化 AI 提示词生成器，覆盖视频/图像/音频/3D**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kekzl/PromptMill 星数(近 3 点)"
-    x-axis ["2026-11-19", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-20", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-19 10 → 2026-12-22 11（+1）
+2026-11-20 10 → 2026-12-23 12（+2）
 
 
 ---

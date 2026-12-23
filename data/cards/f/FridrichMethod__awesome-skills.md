@@ -1,6 +1,6 @@
 # FridrichMethod/awesome-skills
 
-⭐ 20 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/FridrichMethod/awesome-skills) · [官网](https://github.com/FridrichMethod/awesome-skills/blob/main/docs/catalog.md) · 个人维护 · 中文 README
+⭐ 20 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/FridrichMethod/awesome-skills) · [官网](https://github.com/FridrichMethod/awesome-skills/blob/main/docs/catalog.md) · 个人维护 · 中文 README
 
 **面向 Codex 与 Claude Code 的可检索科研技能库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FridrichMethod/awesome-skills 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-18", "2026-12-23"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-18 20 → 2026-12-22 20（+0）
+2026-12-18 20 → 2026-12-23 20（+0）
 
 
 ---

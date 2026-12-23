@@ -1,6 +1,6 @@
 # Shreyas-29/aether
 
-⭐ 29 · TypeScript · 推送 2025-12-26 · [GitHub](https://github.com/Shreyas-29/aether) · [官网](https://aether-ai-chatbot.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 Gemini 的生产力 AI 聊天助手 Web 应用**
 

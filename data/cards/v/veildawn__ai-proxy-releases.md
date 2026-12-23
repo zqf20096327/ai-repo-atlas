@@ -1,6 +1,6 @@
 # veildawn/ai-proxy-releases
 
-⭐ 13 · Ruby · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/veildawn/ai-proxy-releases) · [官网](https://github.com/veildawn/ai-proxy-releases/releases/latest) · 个人维护 · 中文 README
+⭐ 13 · Ruby · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/veildawn/ai-proxy-releases) · [官网](https://github.com/veildawn/ai-proxy-releases/releases/latest) · 个人维护 · 中文 README
 
 **自托管 AI 网关：把多上游账号汇成团队共享端点**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "veildawn/ai-proxy-releases 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

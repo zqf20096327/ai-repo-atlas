@@ -1,6 +1,6 @@
 # YanivZalach/IceGraph
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/YanivZalach/IceGraph) · [官网](https://yanivzalach.github.io/IceGraph-Site/) · 个人维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/YanivZalach/IceGraph) · [官网](https://yanivzalach.github.io/IceGraph-Site/) · 个人维护
 
 **Apache Iceberg 表的交互式元数据图可视化调试平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "YanivZalach/IceGraph 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 27（+1）
 
 
 ---

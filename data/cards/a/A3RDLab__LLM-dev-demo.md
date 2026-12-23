@@ -1,6 +1,6 @@
 # A3RDLab/LLM-dev-demo
 
-⭐ 43 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/A3RDLab/LLM-dev-demo) · 组织维护 · 中文 README
+⭐ 43 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/A3RDLab/LLM-dev-demo) · 组织维护 · 中文 README
 
 **面向开发者的 LLM 应用开发实战示例教程集**
 
@@ -46,12 +46,12 @@ A³ R&D Lab 维护的系列示例仓库，覆盖从基础调用到 Agent 编排�
 ```mermaid
 xychart-beta
     title "A3RDLab/LLM-dev-demo 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-23 43 → 2026-12-22 43（+0）
+2026-11-24 43 → 2026-12-23 43（+0）
 
 
 ---

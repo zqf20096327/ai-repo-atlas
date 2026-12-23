@@ -1,6 +1,6 @@
 # dirmacs/daedra
 
-⭐ 21 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/dirmacs/daedra) · [官网](https://dirmacs.github.io/daedra/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-11-04 · [GitHub](https://github.com/dirmacs/daedra) · [官网](https://dirmacs.github.io/daedra/) · 个人维护
 
 **给 AI agent 用的 Rust 网页搜索 MCP 服务器，14 个免钥后端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dirmacs/daedra 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22]
 ```
 
-2026-11-23 19 → 2026-12-22 21（+2）
+2026-11-24 19 → 2026-12-23 22（+3）
 
 
 ---

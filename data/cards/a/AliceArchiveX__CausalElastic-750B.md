@@ -1,6 +1,6 @@
 # AliceArchiveX/CausalElastic-750B
 
-⭐ 42 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护
 
 **在消费级 Windows 电脑上本地运行 DeepSeek-V4.1-Flash 748B 官方权重的推理引擎**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AliceArchiveX/CausalElastic-750B 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 7 --> 45
-    line [10, 42]
+    title "AliceArchiveX/CausalElastic-750B 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 6 --> 57
+    line [10, 42, 53]
 ```
 
-2026-12-21 10 → 2026-12-22 42（+32）
+2026-12-21 10 → 2026-12-23 53（+43）
 
 
 ---

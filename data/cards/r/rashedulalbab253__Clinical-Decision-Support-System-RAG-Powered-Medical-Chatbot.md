@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rashedulalbab253/Clinical-Decision-Support-System-RAG-Powered-Medical-Chatbot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-22 10（+0）
+2026-12-21 10 → 2026-12-23 10（+0）
 
 
 ---

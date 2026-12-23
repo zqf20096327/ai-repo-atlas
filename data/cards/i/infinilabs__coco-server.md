@@ -46,13 +46,13 @@ Coco AI 项目（coco.rs）的服务端核心组件，定位为连接与协作�
 
 ```mermaid
 xychart-beta
-    title "infinilabs/coco-server 星数(近 3 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-12-22"]
-    y-axis "stars" 149 --> 152
-    line [150, 151, 151]
+    title "infinilabs/coco-server 星数(近 2 点)"
+    x-axis ["2026-11-16", "2026-12-23"]
+    y-axis "stars" 150 --> 152
+    line [151, 151]
 ```
 
-2026-11-15 150 → 2026-12-22 151（+1）
+2026-11-16 151 → 2026-12-23 151（+0）
 
 
 ---

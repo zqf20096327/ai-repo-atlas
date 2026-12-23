@@ -1,6 +1,6 @@
 # dustalov/evalica
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
 **模型成对比较评估工具库：排名、排行榜与一致性测量**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dustalov/evalica 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-20", "2026-12-23"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-11-23 67 → 2026-12-22 69（+2）
+2026-11-24 67 → 2026-12-23 69（+2）
 
 
 ---

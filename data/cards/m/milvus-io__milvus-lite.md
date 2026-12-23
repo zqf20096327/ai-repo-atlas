@@ -1,6 +1,6 @@
 # milvus-io/milvus-lite
 
-⭐ 470 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/milvus-io/milvus-lite) · 组织维护
+⭐ 471 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/milvus-io/milvus-lite) · 组织维护
 
 **Milvus 的轻量本地版：本地开发与测试用向量数据库**
 
@@ -46,12 +46,12 @@ Milvus 的轻量版本，面向本地开发、notebook、测试和小规模 AI �
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-lite 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 465 --> 471
-    line [466, 467, 468, 469, 470, 470]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 465 --> 472
+    line [466, 467, 468, 469, 470, 471]
 ```
 
-2026-11-23 466 → 2026-12-22 470（+4）
+2026-11-24 466 → 2026-12-23 471（+5）
 
 
 ---

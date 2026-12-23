@@ -1,6 +1,6 @@
 # AuroraBot-Dev/AuroraBot
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/AuroraBot-Dev/AuroraBot) · [官网](https://aurorabot-dev.github.io/AuroraBot/) · 组织维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AuroraBot-Dev/AuroraBot) · [官网](https://aurorabot-dev.github.io/AuroraBot/) · 组织维护 · 中文 README
 
 **给开发者的持续存在型自主决策 Bot 框架**
 
@@ -45,12 +45,12 @@ AuroraBot 是一个 Python 编写的 Bot/Agent 框架，为 Agent 提供可持�
 ```mermaid
 xychart-beta
     title "AuroraBot-Dev/AuroraBot 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hackycy/easyink
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/hackycy/easyink) · [官网](https://hackycy.github.io/easyink/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/hackycy/easyink) · [官网](https://hackycy.github.io/easyink/) · 个人维护 · 中文 README
 
 **基于 Vue 3 的打印模板设计与预览工具包生态**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "hackycy/easyink 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 14（+0）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

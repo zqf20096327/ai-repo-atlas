@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "albirrkarim/react-speech-highlight-demo 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-22"]
+    title "albirrkarim/react-speech-highlight-demo 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-22", "2026-12-23"]
     y-axis "stars" 188 --> 192
-    line [189, 190, 191]
+    line [189, 190, 191, 191]
 ```
 
-2026-11-23 189 → 2026-12-22 191（+2）
+2026-11-24 189 → 2026-12-23 191（+2）
 
 
 ---

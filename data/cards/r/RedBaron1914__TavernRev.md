@@ -1,6 +1,6 @@
 # RedBaron1914/TavernRev
 
-⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-05 · [GitHub](https://github.com/RedBaron1914/TavernRev) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/RedBaron1914/TavernRev) · 个人维护 · 中文 README
 
 **Android/Windows 原生角色扮演聊天客户端，接多种 AI 后端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RedBaron1914/TavernRev 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

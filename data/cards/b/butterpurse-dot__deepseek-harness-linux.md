@@ -1,6 +1,6 @@
 # butterpurse-dot/deepseek-harness-linux
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/butterpurse-dot/deepseek-harness-linux) · [官网](https://butterpurse-dot.github.io/deepseek-harness-linux/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/butterpurse-dot/deepseek-harness-linux) · [官网](https://butterpurse-dot.github.io/deepseek-harness-linux/) · 个人维护
 
 **官方 DeepSeek Harness 桌面应用的社区 Linux 打包仓库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "butterpurse-dot/deepseek-harness-linux 星数(近 14 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 5 --> 21
-    line [6, 7, 9, 10, 11, 12, 13, 12, 14, 15, 16, 18, 19, 20]
+    title "butterpurse-dot/deepseek-harness-linux 星数(近 15 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 23
+    line [6, 7, 9, 10, 11, 12, 13, 12, 14, 15, 16, 18, 19, 20, 22]
 ```
 
-2026-11-23 6 → 2026-12-22 20（+14）
+2026-11-24 6 → 2026-12-23 22（+16）
 
 
 ---

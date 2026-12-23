@@ -1,6 +1,6 @@
 # phongptn93/vi-humanizer
 
-⭐ 6 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/phongptn93/vi-humanizer) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/phongptn93/vi-humanizer) · 个人维护
 
 **给 AI agent 与写作者用的越南语文风检查与改写工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "phongptn93/vi-humanizer 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-07", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6, 6]
+    x-axis ["2026-12-03", "2026-12-07", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 3 --> 9
+    line [4, 5, 6, 8]
 ```
 
-2026-12-03 4 → 2026-12-22 6（+2）
+2026-12-03 4 → 2026-12-23 8（+4）
 
 
 ---

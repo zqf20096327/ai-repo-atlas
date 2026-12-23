@@ -1,6 +1,6 @@
 # telekom/wurzel
 
-⭐ 28 · Python · CC0-1.0 · 推送 2026-12-17 · [GitHub](https://github.com/telekom/wurzel) · [官网](https://telekom.github.io/wurzel/) · 组织维护
+⭐ 28 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/telekom/wurzel) · [官网](https://telekom.github.io/wurzel/) · 组织维护
 
 **面向 RAG 系统的 Python ETL 管道框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "telekom/wurzel 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-23 28 → 2026-12-22 28（+0）
+2026-11-24 28 → 2026-12-23 28（+0）
 
 
 ---

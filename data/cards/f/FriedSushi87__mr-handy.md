@@ -1,6 +1,6 @@
 # FriedSushi87/mr-handy
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/FriedSushi87/mr-handy) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面 AI 语音/视觉管家：语音对话、PC 控制与后台 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

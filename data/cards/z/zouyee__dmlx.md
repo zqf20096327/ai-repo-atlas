@@ -1,6 +1,6 @@
 # zouyee/dmlx
 
-⭐ 63 · Zig · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
+⭐ 63 · Zig · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zouyee/dmlx) · 个人维护
 
 **Apple Silicon 上的本地 LLM 推理运行时，供 agent 接入**
 
@@ -46,12 +46,12 @@ dmlx 是用 Zig 编写的 Apple Silicon 本地推理运行时，底层基于 App
 ```mermaid
 xychart-beta
     title "zouyee/dmlx 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-23"]
     y-axis "stars" 60 --> 64
     line [61, 62, 61, 62, 63, 63]
 ```
 
-2026-11-23 61 → 2026-12-22 63（+2）
+2026-11-24 61 → 2026-12-23 63（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # bartosl/aultrai
 
-⭐ 3 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/bartosl/aultrai) · [官网](https://forcecode.sk) · 组织维护
+⭐ 3 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bartosl/aultrai) · [官网](https://forcecode.sk) · 组织维护
 
 **单文件 Vulkan LLM 运行时：让 35B 级模型在集成显卡上运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bartosl/aultrai 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 3（+0）
 
 
 ---

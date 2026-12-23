@@ -1,6 +1,6 @@
 # AI4SIM/model-collection
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/AI4SIM/model-collection) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AI4SIM/model-collection) · 组织维护
 
 **物理过程代理模型的 PyTorch Lightning 训练管线集合**
 
@@ -45,12 +45,12 @@ Atos AI4SIM 团队与 CERFACS、ECMWF 等伙伴合作维护的深度学习模型
 ```mermaid
 xychart-beta
     title "AI4SIM/model-collection 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 17（+0）
 
 
 ---

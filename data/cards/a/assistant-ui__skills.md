@@ -1,6 +1,6 @@
 # assistant-ui/skills
 
-⭐ 33 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
+⭐ 34 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
 
 **assistant-ui 框架的 Agent 技能包：指导构建 AI 聊天界面**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "assistant-ui/skills 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33, 33]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 28 --> 35
+    line [29, 30, 31, 32, 33, 34]
 ```
 
-2026-11-23 29 → 2026-12-22 33（+4）
+2026-11-24 29 → 2026-12-23 34（+5）
 
 
 ---

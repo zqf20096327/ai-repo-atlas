@@ -1,6 +1,6 @@
 # aws-neuron/aws-neuron-samples
 
-⭐ 163 · Jupyter Notebook · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/aws-neuron/aws-neuron-samples) · 组织维护
+⭐ 163 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aws-neuron/aws-neuron-samples) · 组织维护
 
 **面向 AWS Neuron SDK 开发者的推理/训练示例代码集合**
 
@@ -45,12 +45,12 @@ AWS Neuron 团队维护的示例代码仓库：Neuron SDK 用于在 AWS 自研�
 ```mermaid
 xychart-beta
     title "aws-neuron/aws-neuron-samples 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 162 --> 164
     line [163, 163]
 ```
 
-2026-11-23 163 → 2026-12-22 163（+0）
+2026-11-24 163 → 2026-12-23 163（+0）
 
 
 ---

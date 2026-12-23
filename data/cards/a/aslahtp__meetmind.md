@@ -1,6 +1,6 @@
 # aslahtp/meetmind
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/aslahtp/meetmind) · [官网](https://aslahtp.github.io/meetmind/) · 个人维护
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/aslahtp/meetmind) · [官网](https://aslahtp.github.io/meetmind/) · 个人维护
 
 **开源桌面会议笔记应用：录音转写并用自有 AI key 生成纪要**
 
@@ -47,12 +47,12 @@ Electron 桌面应用（Windows/macOS/Linux），录系统声音与麦克风，�
 ```mermaid
 xychart-beta
     title "aslahtp/meetmind 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-28", "2026-12-20", "2026-12-23"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-22 11（+1）
+2026-11-28 10 → 2026-12-23 11（+1）
 
 
 ---

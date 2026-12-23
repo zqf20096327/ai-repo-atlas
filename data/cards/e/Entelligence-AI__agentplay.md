@@ -1,6 +1,6 @@
 # Entelligence-AI/agentplay
 
-⭐ 382 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Entelligence-AI/agentplay) · [官网](https://entelligence.ai/agentplay) · 组织维护
+⭐ 383 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Entelligence-AI/agentplay) · [官网](https://entelligence.ai/agentplay) · 组织维护
 
 **把编码 agent 会话回放为地图与时间线的本地查看工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Entelligence-AI/agentplay 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 372 --> 383
-    line [373, 375, 376, 380, 379, 380, 381, 382]
+    title "Entelligence-AI/agentplay 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 372 --> 384
+    line [373, 375, 376, 380, 379, 380, 381, 382, 383]
 ```
 
-2026-11-23 373 → 2026-12-22 382（+9）
+2026-11-24 373 → 2026-12-23 383（+10）
 
 
 ---

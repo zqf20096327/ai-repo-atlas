@@ -46,12 +46,12 @@ TinyDoc 是开源 Python SDK 与 CLI，将收据和发票图像转换为 schema 
 ```mermaid
 xychart-beta
     title "eulogik/TinyDoc-VLM 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

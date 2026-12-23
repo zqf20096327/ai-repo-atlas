@@ -1,6 +1,6 @@
 # srothgan/claude-code-rust
 
-⭐ 290 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/srothgan/claude-code-rust) · [官网](https://srothgan.github.io/claude-code-rust/) · 个人维护
+⭐ 292 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/srothgan/claude-code-rust) · [官网](https://srothgan.github.io/claude-code-rust/) · 个人维护
 
 **为 Claude Code 提供原生 Rust 终端界面的前端客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "srothgan/claude-code-rust 星数(近 10 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 279 --> 291
-    line [280, 281, 282, 284, 286, 287, 288, 289, 290, 290]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23"]
+    y-axis "stars" 279 --> 293
+    line [280, 281, 282, 284, 286, 287, 288, 289, 290, 292]
 ```
 
-2026-11-23 280 → 2026-12-22 290（+10）
+2026-11-24 280 → 2026-12-23 292（+12）
 
 
 ---

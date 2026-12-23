@@ -1,6 +1,6 @@
 # MockingbirdSqueeze/LLM-VRAM-Quant-Calculator
 
-⭐ 20 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MockingbirdSqueeze/LLM-VRAM-Quant-Calculator) · 个人维护
+⭐ 19 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MockingbirdSqueeze/LLM-VRAM-Quant-Calculator) · 个人维护
 
 **Windows 本地 LLM 显存与上下文长度计算工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MockingbirdSqueeze/LLM-VRAM-Quant-Calculator 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-14", "2026-12-23"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-12-14 20 → 2026-12-22 20（+0）
+2026-12-14 20 → 2026-12-23 19（-1）
 
 
 ---

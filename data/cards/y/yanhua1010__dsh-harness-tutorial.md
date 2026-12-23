@@ -1,6 +1,6 @@
 # yanhua1010/dsh-harness-tutorial
 
-⭐ 96 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/yanhua1010/dsh-harness-tutorial) · 个人维护 · 中文 README
+⭐ 97 · TypeScript · MIT · 推送 2026-08-13 · [GitHub](https://github.com/yanhua1010/dsh-harness-tutorial) · 个人维护 · 中文 README
 
 **DeepSeek Harness 中文教程站：原理讲解 + 8 个 Demo + mini-harness 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yanhua1010/dsh-harness-tutorial 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-17", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 92 --> 97
-    line [93, 94, 95, 96, 96]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-17", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 92 --> 98
+    line [93, 94, 95, 96, 97]
 ```
 
-2026-11-23 93 → 2026-12-22 96（+3）
+2026-11-24 93 → 2026-12-23 97（+4）
 
 
 ---

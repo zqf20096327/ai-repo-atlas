@@ -1,6 +1,6 @@
 # cobusgreyling/NVIDIA-Nemotron-3-Super
 
-⭐ 29 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/cobusgreyling/NVIDIA-Nemotron-3-Super) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-04-02 · [GitHub](https://github.com/cobusgreyling/NVIDIA-Nemotron-3-Super) · 个人维护
 
 **Nemotron 3 Super 可控推理演示集：chat UI、CLI、API 服务器与路由实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cobusgreyling/NVIDIA-Nemotron-3-Super 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 30（+1）
 
 
 ---

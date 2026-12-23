@@ -1,6 +1,6 @@
 # suoten/EdgeLiteGateway
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
+⭐ 67 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/suoten/EdgeLiteGateway) · 个人维护 · 中文 README
 
 **面向工业物联网的边缘 AI 网关：协议采集+本地推理**
 
@@ -47,12 +47,12 @@ Python 编写的开源边缘 AI 网关，覆盖 Modbus TCP/RTU、西门子 S7、
 ```mermaid
 xychart-beta
     title "suoten/EdgeLiteGateway 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 63 --> 67
-    line [64, 66, 66]
+    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 63 --> 68
+    line [64, 66, 67]
 ```
 
-2026-11-23 64 → 2026-12-22 66（+2）
+2026-11-24 64 → 2026-12-23 67（+3）
 
 
 ---

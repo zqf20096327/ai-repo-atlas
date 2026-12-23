@@ -1,17 +1,17 @@
 # openai/openai-cs-agents-demo
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 6,643 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-cs-agents-demo) · 组织维护
 
-**OpenAI Agents SDK 客服智能体示例：航班客服多 Agent 编排**
+**基于 OpenAI Agents SDK 的客服多智能体演示应用**
 
-OpenAI 官方演示项目：基于 Agents SDK 实现航空公司客服场景，由 Python 后端（uvicorn 运行的 agent 编排逻辑）与 Next.js 前端（ChatKit 聊天界面）组成。包含 6 个专职 Agent（分诊、航班信息、预订取消、座位特殊服务、FAQ、退款补偿），由 Triage Agent 路由；内置相关性与越狱两类护栏，使用模拟航班数据演示改签、补偿等流程。需设置 OPENAI_API_KEY，按 README 提供命令安装依赖并运行。
+由 OpenAI 维护的客服场景演示项目，分两部分：Python 后端用 Agents SDK 实现多智能体编排，Next.js 前端用 ChatKit 提供聊天界面与编排过程可视化。内置分流、航班信息、改签退票、选座、FAQ、行李、赔偿七个专用智能体，演示改座、取消、误机改签与补偿等流程，并带输入护栏（相关性检查与越狱防护）。需自备 OpenAI API key，后端无用户账号与生产鉴权，仅限私有部署使用示例数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,38 +20,39 @@ OpenAI 官方演示项目：基于 Agents SDK 实现航空公司客服场景，�
 
 ## 能力要点
 
-- 6 个专职 Agent 由 Triage Agent 分诊路由
-- Relevance 与 Jailbreak 护栏约束对话范围
-- 模拟航变场景演示自动改签与补偿发放
-- Python 后端 + Next.js/ChatKit 前端可视化编排过程
+- 七个客服专用智能体：分流、航班、改签退票、选座、FAQ、行李、赔偿
+- ChatKit 聊天界面与 Runner Output 编排过程可视化
+- 输入护栏：相关性检查与越狱/提示注入防护
+- 会话存于后端内存，可配置 SQLite 跨 worker 共享
 
 ## 适用场景
 
-- 学习 Agents SDK 的多 Agent 编排与交接实现
-- 作为客服智能体应用的起点进行改造扩展
-- 演示护栏拦截无关请求与越狱尝试的效果
+- 学习 OpenAI Agents SDK 的多智能体交接（handoff）编排方式
+- 参考客服场景的智能体工具与护栏实现
+- 在私有环境演示基于真实 API 的客服对话流程
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: This repository contains a demo of a Customer Service interface built on top of the OpenAI Agents SDK.
-> L11: 1. A python backend that handles the agent orchestration logic, implementing the Agents SDK customer service exampl
+> L11: 1. A Python backend that handles the agent orchestration logic, implementing the Agents SDK customer service exampl
+> L13: 2. A Next.js UI allowing the visualization of the agent orchestration process and providing a chat interface. It us
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-cs-agents-demo 星数(近 20 点)"
-    x-axis ["2026-11-15", "2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14"]
-    y-axis "stars" 6613 --> 6642
-    line [6615, 6616, 6615, 6617, 6618, 6620, 6619, 6617, 6620, 6621, 6622, 6626, 6627, 6628, 6630, 6632, 6635, 6636, 6639, 6640]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-19", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 6613 --> 6645
+    line [6616, 6615, 6617, 6618, 6620, 6619, 6617, 6620, 6621, 6622, 6626, 6627, 6628, 6630, 6632, 6635, 6636, 6639, 6640, 6643]
 ```
 
-2026-11-15 6,615 → 2026-12-14 6,640（+25）
+2026-11-16 6,616 → 2026-12-23 6,643（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `d9afeb05194e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `0a8059d8d8d5` · [字段定义](../../DATASET.md)*

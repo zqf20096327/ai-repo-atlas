@@ -1,6 +1,6 @@
 # makolabs-ai/mako-code
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/makolabs-ai/mako-code) · 组织维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/makolabs-ai/mako-code) · 组织维护
 
 **给开发者的 Rust 原生代码编辑器与终端编码 Agent**
 
@@ -47,12 +47,12 @@ Mako Labs 出品的 Rust 原生代码编辑器与终端编码 Agent，前身为 
 ```mermaid
 xychart-beta
     title "makolabs-ai/mako-code 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-21 15 → 2026-12-22 15（+0）
+2026-12-21 15 → 2026-12-23 15（+0）
 
 
 ---

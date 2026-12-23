@@ -1,6 +1,6 @@
 # SAP/generative-ai-toolkit-for-sap-hana-cloud
 
-⭐ 31 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/SAP/generative-ai-toolkit-for-sap-hana-cloud) · 组织维护
+⭐ 31 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/SAP/generative-ai-toolkit-for-sap-hana-cloud) · 组织维护
 
 **SAP HANA Cloud 的 GenAI Python 客户端扩展库**
 
@@ -45,12 +45,12 @@ HANA ML Python 客户端库的扩展，面向 GenAI 场景，提供与 HANA ML�
 ```mermaid
 xychart-beta
     title "SAP/generative-ai-toolkit-for-sap-hana-cloud 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-23 31 → 2026-12-22 31（+0）
+2026-11-24 31 → 2026-12-23 31（+0）
 
 
 ---

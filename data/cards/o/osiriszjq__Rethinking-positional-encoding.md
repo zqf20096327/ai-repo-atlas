@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "osiriszjq/Rethinking-positional-encoding 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-22"]
+    x-axis ["2026-12-13", "2026-12-23"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-12-13 88 → 2026-12-22 88（+0）
+2026-12-13 88 → 2026-12-23 88（+0）
 
 
 ---

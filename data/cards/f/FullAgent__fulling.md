@@ -1,6 +1,6 @@
 # FullAgent/fulling
 
-⭐ 2,446 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 组织维护
+⭐ 2,447 · TypeScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FullAgent/fulling) · [官网](https://fulling.ai) · 组织维护
 
 **AI 工作区平台基础：管理用户身份与 Kubernetes 凭据边界**
 
@@ -46,12 +46,12 @@ Fulling 定位为提供持久化 AI 工作区（技能、文件、记忆、脚�
 ```mermaid
 xychart-beta
     title "FullAgent/fulling 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-23"]
     y-axis "stars" 2444 --> 2448
-    line [2447, 2446, 2445, 2446, 2446]
+    line [2447, 2446, 2445, 2446, 2447]
 ```
 
-2026-11-23 2,447 → 2026-12-22 2,446（-1）
+2026-11-24 2,447 → 2026-12-23 2,447（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aiden-ML/EVALS-Studio
 
-⭐ 14 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Aiden-ML/EVALS-Studio) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Aiden-ML/EVALS-Studio) · 个人维护 · 中文 README
 
 **本地优先的后端与 AI Agent/RAG 评测编排与人机协同工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Aiden-ML/EVALS-Studio 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 15
-    line [3, 5, 9, 13, 14]
+    title "Aiden-ML/EVALS-Studio 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 19
+    line [3, 5, 9, 13, 14, 18]
 ```
 
-2026-12-18 3 → 2026-12-22 14（+11）
+2026-12-18 3 → 2026-12-23 18（+15）
 
 
 ---

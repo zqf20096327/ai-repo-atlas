@@ -1,6 +1,6 @@
 # yubozhao/isoform
 
-⭐ 31 · Go · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/yubozhao/isoform) · [官网](https://www.isoform.ai) · 个人维护 · 中文 README
+⭐ 32 · Go · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/yubozhao/isoform) · [官网](https://www.isoform.ai) · 个人维护 · 中文 README
 
 **本地优先的主动式个人 AI 助手：观察电脑使用并生成简报与任务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yubozhao/isoform 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 30 --> 32
-    line [31, 31]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
 ```
 
-2026-11-23 31 → 2026-12-22 31（+0）
+2026-11-24 31 → 2026-12-23 32（+1）
 
 
 ---

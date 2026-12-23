@@ -1,6 +1,6 @@
 # oluiscabral/studorama
 
-⭐ 112 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/oluiscabral/studorama) · [官网](https://studorama.vercel.app) · 个人维护
+⭐ 113 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/oluiscabral/studorama) · [官网](https://studorama.vercel.app) · 个人维护
 
 **面向学习者的多 AI 提供商学习平台：生成题目并按间隔重复法复习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oluiscabral/studorama 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 112]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 110 --> 114
+    line [111, 112, 113]
 ```
 
-2026-11-23 111 → 2026-12-22 112（+1）
+2026-11-24 111 → 2026-12-23 113（+2）
 
 
 ---

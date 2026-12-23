@@ -45,12 +45,12 @@ TypeScript/Node.js 编写的命令行工具，用于在 MiniMax、Kimi、Z.AI GL
 ```mermaid
 xychart-beta
     title "nicremo/ccs 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # saubakirov/KZ-IT-telegram-list
 
-⭐ 149 · Python · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/saubakirov/KZ-IT-telegram-list) · [官网](https://saubakirov.github.io/KZ-IT-telegram-list/) · 个人维护
+⭐ 148 · Python · NOASSERTION · 推送 2026-08-29 · [GitHub](https://github.com/saubakirov/KZ-IT-telegram-list) · [官网](https://saubakirov.github.io/KZ-IT-telegram-list/) · 个人维护
 
 **哈萨克斯坦 IT 与创业 Telegram 社区名录（42群·36频道·4机器人）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "saubakirov/KZ-IT-telegram-list 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-19", "2026-12-23"]
     y-axis "stars" 146 --> 150
-    line [147, 148, 149, 149]
+    line [147, 148, 149, 148]
 ```
 
-2026-11-23 147 → 2026-12-22 149（+2）
+2026-11-24 147 → 2026-12-23 148（+1）
 
 
 ---

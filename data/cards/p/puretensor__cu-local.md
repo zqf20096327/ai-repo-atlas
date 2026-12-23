@@ -1,6 +1,6 @@
 # puretensor/cu-local
 
-⭐ 3 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/puretensor/cu-local) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/puretensor/cu-local) · 组织维护
 
 **让 ChatGPT Computer Use 插件调用自托管本地模型运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "puretensor/cu-local 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-22 3（+0）
+2026-12-04 3 → 2026-12-23 3（+0）
 
 
 ---

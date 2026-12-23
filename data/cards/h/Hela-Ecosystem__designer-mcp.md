@@ -1,6 +1,6 @@
 # Hela-Ecosystem/designer-mcp
 
-⭐ 19 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Hela-Ecosystem/designer-mcp) · [官网](http://demo-designer.glassgallery.my.id/) · 组织维护
+⭐ 19 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Hela-Ecosystem/designer-mcp) · [官网](http://demo-designer.glassgallery.my.id/) · 组织维护
 
 **面向生产级 UI/品牌设计的 MCP server：46 个设计工具与质量门**
 
@@ -45,13 +45,13 @@ TypeScript 实现的 Model Context Protocol（MCP）服务器，属于 HeLa MCP 
 
 ```mermaid
 xychart-beta
-    title "Hela-Ecosystem/designer-mcp 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-22"]
+    title "Hela-Ecosystem/designer-mcp 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-22", "2026-12-23"]
     y-axis "stars" 16 --> 20
-    line [17, 18, 19]
+    line [17, 18, 19, 19]
 ```
 
-2026-11-23 17 → 2026-12-22 19（+2）
+2026-11-24 17 → 2026-12-23 19（+2）
 
 
 ---

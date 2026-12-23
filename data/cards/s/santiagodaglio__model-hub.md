@@ -1,6 +1,6 @@
 # santiagodaglio/model-hub
 
-⭐ 19 · 推送 2026-12-21 · [GitHub](https://github.com/santiagodaglio/model-hub) · 组织维护
+⭐ 33 · 推送 2026-12-21 · [GitHub](https://github.com/santiagodaglio/model-hub) · 组织维护
 
 **去审查语言模型的托管中心，经 OpenAI 兼容 API 提供推理**
 
@@ -46,12 +46,12 @@ Abitmodels 是一个 abliterated 语言模型的聚合与服务平台：收录�
 ```mermaid
 xychart-beta
     title "santiagodaglio/model-hub 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 18 --> 34
+    line [19, 33]
 ```
 
-2026-12-21 19 → 2026-12-22 19（+0）
+2026-12-21 19 → 2026-12-23 33（+14）
 
 
 ---

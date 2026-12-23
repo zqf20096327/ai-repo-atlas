@@ -46,12 +46,12 @@ Austral Electronics 出品的 Xplorer CM5 系列硬件产品配套软件指南�
 ```mermaid
 xychart-beta
     title "austral-electronics/Xplorer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 13（+0）
 
 
 ---

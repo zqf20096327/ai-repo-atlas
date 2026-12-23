@@ -1,6 +1,6 @@
 # itsthecsguy/loopy
 
-⭐ 70 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
+⭐ 71 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
 **自托管 LLM 推理引擎，在 Apple Silicon/NVIDIA GPU 上本地运行 GGUF 模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "itsthecsguy/loopy 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 20 --> 74
-    line [24, 38, 40, 41, 42, 68, 70]
+    title "itsthecsguy/loopy 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 20 --> 75
+    line [24, 38, 40, 41, 42, 68, 70, 71]
 ```
 
-2026-12-16 24 → 2026-12-22 70（+46）
+2026-12-16 24 → 2026-12-23 71（+47）
 
 
 ---

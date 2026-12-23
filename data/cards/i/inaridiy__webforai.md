@@ -1,6 +1,6 @@
 # inaridiy/webforai
 
-⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inaridiy/webforai) · [官网](https://webforai.dev) · 个人维护
+⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/inaridiy/webforai) · [官网](https://webforai.dev) · 个人维护
 
 **HTML 转 Markdown 的 TypeScript 库/CLI/API，服务人类与 AI agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inaridiy/webforai 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    y-axis "stars" 81 --> 85
+    line [82, 83, 84]
 ```
 
-2026-11-23 82 → 2026-12-22 83（+1）
+2026-11-24 82 → 2026-12-23 84（+2）
 
 
 ---

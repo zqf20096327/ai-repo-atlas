@@ -1,6 +1,6 @@
 # intel/ScalableVectorSearch
 
-⭐ 246 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/ScalableVectorSearch) · [官网](https://intel.github.io/ScalableVectorSearch/) · 组织维护
+⭐ 246 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/intel/ScalableVectorSearch) · [官网](https://intel.github.io/ScalableVectorSearch/) · 组织维护
 
 **面向十亿级高维向量的相似度检索性能库**
 
@@ -46,12 +46,12 @@ Intel 维护的 C++ 向量相似度检索库，提供 Python API，支持欧氏�
 ```mermaid
 xychart-beta
     title "intel/ScalableVectorSearch 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23"]
     y-axis "stars" 241 --> 247
     line [242, 243, 245, 246, 246]
 ```
 
-2026-11-23 242 → 2026-12-22 246（+4）
+2026-11-24 242 → 2026-12-23 246（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # purppii/nsfw-llm
 
-⭐ 19 · 推送 2026-12-21 · [GitHub](https://github.com/purppii/nsfw-llm) · 组织维护
+⭐ 30 · 推送 2026-12-21 · [GitHub](https://github.com/purppii/nsfw-llm) · 组织维护
 
 **为开发者提供去审查化语言模型的 API 平台**
 
@@ -45,12 +45,12 @@ Abitmodels 是一个托管 abliterated 语言模型的 API 平台：这类开源
 ```mermaid
 xychart-beta
     title "purppii/nsfw-llm 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 18 --> 31
+    line [19, 30]
 ```
 
-2026-12-21 19 → 2026-12-22 19（+0）
+2026-12-21 19 → 2026-12-23 30（+11）
 
 
 ---

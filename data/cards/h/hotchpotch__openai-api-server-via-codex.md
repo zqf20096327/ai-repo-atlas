@@ -1,6 +1,6 @@
 # hotchpotch/openai-api-server-via-codex
 
-⭐ 104 · Go · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/hotchpotch/openai-api-server-via-codex) · [官网]( ) · 个人维护
+⭐ 106 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hotchpotch/openai-api-server-via-codex) · [官网]( ) · 个人维护
 
 **把 ChatGPT 订阅内的 Codex 额度暴露为 OpenAI 兼容 API 的本地代理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hotchpotch/openai-api-server-via-codex 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 97 --> 105
-    line [98, 99, 100, 101, 103, 104, 104]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 97 --> 107
+    line [98, 99, 100, 101, 103, 104, 106]
 ```
 
-2026-11-23 98 → 2026-12-22 104（+6）
+2026-11-24 98 → 2026-12-23 106（+8）
 
 
 ---

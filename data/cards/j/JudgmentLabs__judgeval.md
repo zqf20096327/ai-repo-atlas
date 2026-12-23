@@ -1,10 +1,10 @@
 # JudgmentLabs/judgeval
 
-⭐ 1,071 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
+⭐ 1,072 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
 
-**为 LLM agent 用户提供追踪与评估的开源 SDK**
+**Agent 改进的 Python SDK：追踪与评测 LLM 应用**
 
-Judgeval 是 Judgment Labs 维护的开源 Python SDK，面向构建 LLM agent 应用的开发者。核心机制包括：基于 OpenTelemetry 的函数级追踪（自动捕获输入、输出与 token 用量）、可定义的 prompt 评分器（Agent judges）对 trace 打标签、服务端在线监控并对回归配置 Slack 告警。支持 MCP server 插桩与只读 SQL 查询遥测数据。使用需配置 JUDGMENT_API_KEY 与 ORG_ID 凭据，依赖 Judgment 平台服务端。
+Judgeval 是面向 agent 改进的开源 Python SDK，提供基于 OpenTelemetry 的追踪（@Tracer.observe() 装饰器自动捕获输入、输出与 token 用量）与 prompt-based 的 agent judge 评测：judge 对 trace 打标签并累积为可检索记录，可在生产流量上在线打分或回放历史 trace 验证修复。提供 CLI 管理 agent、trace、judge 与评测，支持 MCP 服务器插桩与只读 SQL 查询虚拟 schema。使用需配置 JUDGMENT_API_KEY 与 ORG_ID，由 Judgment Labs 维护。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Judgeval 是 Judgment Labs 维护的开源 Python SDK，面向构建 LLM agent �
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 OpenTelemetry 的追踪，@Tracer.observe() 自动捕获输入输出与 token 用量
-- prompt-based Agent judges 可对生产流量实时打标或回放历史 trace 验证修复
-- MCP server 插桩，工具调用生成子 span，支持会话分组
-- 提供 CLI 与 MCP Server 接口，可在终端或 AI 助手中查询 trace 与运行评估
+- 基于 OpenTelemetry 的函数级追踪，自动捕获输入/输出/token 用量
+- prompt-based agent judge 对 trace 打标签并支持在线监控与 Slack 告警
+- MCP 服务器插桩：工具调用转为标准 trace，工具内部捕获为子 span
+- CLI 与 MCP Server 接口：查询 trace、部署 judge、运行评测
 
 ## 适用场景
 
-- 监控生产环境 agent 的失败案例并配置告警
-- 用 Agent judges 大规模评估 agent trace 质量
-- 追踪 MCP server 的工具调用并排查故障
-- 通过只读 SQL 查询遥测数据做历史分析
+- 检测生产环境 agent 的失败并定位根因
+- 上线前用历史 trace 回放验证修复效果
+- 在 IDE 或 AI 助手中直接查询 agent trace 与失败
+- 对 MCP 服务器做工具调用追踪与对话分组
 
 ## 场景标签
 
@@ -47,13 +47,13 @@ Judgeval 是 Judgment Labs 维护的开源 Python SDK，面向构建 LLM agent �
 ```mermaid
 xychart-beta
     title "JudgmentLabs/judgeval 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-20", "2026-12-23"]
     y-axis "stars" 1070 --> 1075
-    line [1073, 1074, 1073, 1074, 1073, 1072, 1071, 1071]
+    line [1073, 1074, 1073, 1074, 1073, 1072, 1071, 1072]
 ```
 
-2026-11-23 1,073 → 2026-12-22 1,071（-2）
+2026-11-24 1,073 → 2026-12-23 1,072（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `310b60ee55f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `95f0296408c2` · [字段定义](../../DATASET.md)*

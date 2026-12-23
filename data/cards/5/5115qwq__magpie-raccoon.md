@@ -1,6 +1,6 @@
 # 5115qwq/magpie-raccoon
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/5115qwq/magpie-raccoon) · [官网](https://5115qwq.github.io/) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/5115qwq/magpie-raccoon) · [官网](https://5115qwq.github.io/) · 个人维护 · 中文 README
 
 **把商汤小浣熊接入 Magpie/OpenCode 的插件：登录、聊天转发与积分管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "5115qwq/magpie-raccoon 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-22"]
+    x-axis ["2026-12-19", "2026-12-23"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-19 4 → 2026-12-22 4（+0）
+2026-12-19 4 → 2026-12-23 4（+0）
 
 
 ---

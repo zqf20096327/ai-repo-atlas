@@ -1,6 +1,6 @@
 # cuipengdba/agentsql
 
-⭐ 29 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cuipengdba/agentsql) · [官网](https://agentsql.cn) · 个人维护 · 中文 README
+⭐ 30 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/cuipengdba/agentsql) · [官网](https://agentsql.cn) · 个人维护 · 中文 README
 
 **自托管 AI 问数与 MCP 数据库安全网关：带权限、脱敏与审计**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cuipengdba/agentsql 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 21 --> 30
-    line [22, 23, 24, 26, 27, 29, 29]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 21 --> 31
+    line [22, 23, 24, 26, 27, 29, 30]
 ```
 
-2026-11-23 22 → 2026-12-22 29（+7）
+2026-11-24 22 → 2026-12-23 30（+8）
 
 
 ---

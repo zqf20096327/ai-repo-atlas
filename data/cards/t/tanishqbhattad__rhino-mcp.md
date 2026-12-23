@@ -1,6 +1,6 @@
 # tanishqbhattad/rhino-mcp
 
-⭐ 42 · C# · MIT · 推送 2026-10-12 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
+⭐ 42 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
 
 **给建筑师的 MCP 服务器：让 AI 客户端直接控制 Rhino 8 建模**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanishqbhattad/rhino-mcp 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-23"]
     y-axis "stars" 35 --> 43
     line [36, 38, 40, 41, 42, 42]
 ```
 
-2026-11-23 36 → 2026-12-22 42（+6）
+2026-11-24 36 → 2026-12-23 42（+6）
 
 
 ---

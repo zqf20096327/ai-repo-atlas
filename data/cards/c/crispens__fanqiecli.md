@@ -1,6 +1,6 @@
 # crispens/fanqiecli
 
-⭐ 611 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
+⭐ 688 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
 
 **番茄小说网页阅读器与单文件 CLI，可挂载给 AI Agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "crispens/fanqiecli 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 34 --> 663
-    line [86, 271, 135, 371, 462, 521, 583, 611]
+    title "crispens/fanqiecli 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 26 --> 748
+    line [86, 271, 135, 371, 462, 521, 583, 611, 688]
 ```
 
-2026-12-14 86 → 2026-12-22 611（+525）
+2026-12-14 86 → 2026-12-23 688（+602）
 
 
 ---

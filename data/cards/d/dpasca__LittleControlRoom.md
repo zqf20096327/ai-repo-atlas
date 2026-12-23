@@ -1,6 +1,6 @@
 # dpasca/LittleControlRoom
 
-⭐ 12 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dpasca/LittleControlRoom) · 个人维护
+⭐ 12 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dpasca/LittleControlRoom) · 个人维护
 
 **统一管理多个仓库中编码 agent 会话的终端仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dpasca/LittleControlRoom 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

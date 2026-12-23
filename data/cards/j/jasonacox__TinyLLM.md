@@ -1,6 +1,6 @@
 # jasonacox/TinyLLM
 
-⭐ 359 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
+⭐ 358 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jasonacox/TinyLLM) · 个人维护
 
 **在消费级硬件上搭建本地 LLM 与聊天机器人网页界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jasonacox/TinyLLM 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-28", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-23"]
     y-axis "stars" 356 --> 360
-    line [357, 358, 359, 359]
+    line [357, 358, 359, 358]
 ```
 
-2026-11-23 357 → 2026-12-22 359（+2）
+2026-11-24 357 → 2026-12-23 358（+1）
 
 
 ---

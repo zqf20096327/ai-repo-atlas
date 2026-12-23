@@ -1,6 +1,6 @@
 # thecoderbuddy/agile-team-skill
 
-⭐ 10 · Shell · 推送 2026-09-01 · [GitHub](https://github.com/thecoderbuddy/agile-team-skill) · 个人维护
+⭐ 11 · Shell · 推送 2026-09-01 · [GitHub](https://github.com/thecoderbuddy/agile-team-skill) · 个人维护
 
 **为独立开发者提供 AI 敏捷团队的多 agent 工作流插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thecoderbuddy/agile-team-skill 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-22"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-26", "2026-12-23"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-22 10（+0）
+2026-11-26 10 → 2026-12-23 11（+1）
 
 
 ---

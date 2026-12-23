@@ -1,6 +1,6 @@
 # mohoel/home-assistant-voice-display
 
-⭐ 32 · MIT · 推送 2026-11-14 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
+⭐ 33 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
 
 **为 ESP32 圆屏板卡提供带表情显示的 Home Assistant 语音卫星固件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohoel/home-assistant-voice-display 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 32, 32]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 30, 32, 33]
 ```
 
-2026-11-23 28 → 2026-12-22 32（+4）
+2026-11-24 28 → 2026-12-23 33（+5）
 
 
 ---

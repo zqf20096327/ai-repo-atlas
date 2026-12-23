@@ -1,6 +1,6 @@
 # Avarok-Cybersecurity/atlas
 
-⭐ 742 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Avarok-Cybersecurity/atlas) · [官网](https://atlasinference.io) · 组织维护
+⭐ 743 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Avarok-Cybersecurity/atlas) · [官网](https://atlasinference.io) · 组织维护
 
 **纯 Rust 编写的本地 LLM 推理引擎，提供 OpenAI 兼容服务**
 
@@ -45,13 +45,13 @@ Atlas 以纯 Rust 和 CUDA 实现 LLM 推理，从单个约 75 MB 二进制文�
 
 ```mermaid
 xychart-beta
-    title "Avarok-Cybersecurity/atlas 星数(近 11 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 735 --> 743
-    line [737, 736, 737, 738, 739, 740, 741, 740, 741, 740, 742]
+    title "Avarok-Cybersecurity/atlas 星数(近 12 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 735 --> 744
+    line [737, 736, 737, 738, 739, 740, 741, 740, 741, 740, 742, 743]
 ```
 
-2026-11-23 737 → 2026-12-22 742（+5）
+2026-11-24 737 → 2026-12-23 743（+6）
 
 
 ---

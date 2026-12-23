@@ -1,6 +1,6 @@
 # d-run/drun-docs
 
-⭐ 18 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/d-run/drun-docs) · [官网](https://docs.d.run) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **d.run AIGC 平台的官方文档站仓库**
 

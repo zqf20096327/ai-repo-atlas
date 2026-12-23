@@ -1,6 +1,6 @@
 # AlexAnys/openclaw-feishu
 
-⭐ 684 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/AlexAnys/openclaw-feishu) · 个人维护 · 中文 README
+⭐ 683 · TypeScript · MIT · 推送 2026-03-30 · [GitHub](https://github.com/AlexAnys/openclaw-feishu) · 个人维护 · 中文 README
 
 **飞书接入 OpenClaw 的配置指南与社区支持仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlexAnys/openclaw-feishu 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 683 --> 688
-    line [686, 687, 686, 685, 684, 684]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 682 --> 688
+    line [686, 687, 686, 685, 684, 683]
 ```
 
-2026-11-23 686 → 2026-12-22 684（-2）
+2026-11-24 686 → 2026-12-23 683（-3）
 
 
 ---

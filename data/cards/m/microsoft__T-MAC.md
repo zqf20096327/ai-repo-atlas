@@ -1,6 +1,6 @@
 # microsoft/T-MAC
 
-⭐ 1,013 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/T-MAC) · 组织维护
+⭐ 1,014 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/T-MAC) · 组织维护
 
 **CPU/NPU 上的低比特 LLM 推理加速内核库，用查表替代反量化**
 
@@ -46,12 +46,12 @@ T-MAC 是微软发布的矩阵乘法内核库，通过查找表直接支持 int1
 ```mermaid
 xychart-beta
     title "microsoft/T-MAC 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 1011 --> 1014
-    line [1012, 1013, 1013]
+    x-axis ["2026-12-05", "2026-12-20", "2026-12-23"]
+    y-axis "stars" 1011 --> 1015
+    line [1012, 1013, 1014]
 ```
 
-2026-12-05 1,012 → 2026-12-22 1,013（+1）
+2026-12-05 1,012 → 2026-12-23 1,014（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # chuccp/win-sshpass
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/chuccp/win-sshpass) · [官网](https://chuccp.github.io/win-sshpass/) · 个人维护 · 中文 README
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/chuccp/win-sshpass) · [官网](https://chuccp.github.io/win-sshpass/) · 个人维护 · 中文 README
 
 **面向 AI 自动化的跨平台 SSH 客户端，含 MCP 工具与 Web 控制台**
 
@@ -45,13 +45,13 @@ Go 编写的跨平台 SSH 客户端（Windows/Linux/macOS），支持密码、�
 
 ```mermaid
 xychart-beta
-    title "chuccp/win-sshpass 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-14", "2026-12-22"]
+    title "chuccp/win-sshpass 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-14", "2026-12-22", "2026-12-23"]
     y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    line [23, 24, 25, 25]
 ```
 
-2026-11-23 23 → 2026-12-22 25（+2）
+2026-11-24 23 → 2026-12-23 25（+2）
 
 
 ---

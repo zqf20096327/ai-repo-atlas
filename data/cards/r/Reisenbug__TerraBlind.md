@@ -1,6 +1,6 @@
 # Reisenbug/TerraBlind
 
-⭐ 85 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
+⭐ 86 · C# · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Reisenbug/TerraBlind) · 个人维护 · 中文 README
 
 **Terraria 游戏内 AI Agent 框架：理解目标并自主行动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reisenbug/TerraBlind 星数(近 7 点)"
-    x-axis ["2026-11-23", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-22"]
-    y-axis "stars" 80 --> 86
-    line [81, 83, 84, 83, 84, 85, 85]
+    x-axis ["2026-11-24", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-23"]
+    y-axis "stars" 80 --> 87
+    line [81, 83, 84, 83, 84, 85, 86]
 ```
 
-2026-11-23 81 → 2026-12-22 85（+4）
+2026-11-24 81 → 2026-12-23 86（+5）
 
 
 ---

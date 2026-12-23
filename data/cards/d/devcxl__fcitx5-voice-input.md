@@ -1,6 +1,6 @@
 # devcxl/fcitx5-voice-input
 
-⭐ 15 · C++ · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/devcxl/fcitx5-voice-input) · [官网](https://devcxl.github.io/fcitx5-voice-input/) · 个人维护 · 中文 README
+⭐ 15 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/devcxl/fcitx5-voice-input) · [官网](https://devcxl.github.io/fcitx5-voice-input/) · 个人维护 · 中文 README
 
 **Fcitx5 语音输入插件：VAD 分段后经云端 ASR 转文字上屏**
 
@@ -46,12 +46,12 @@ Linux 输入法框架 Fcitx5 的 C++20 插件：通过 PulseAudio/PipeWire 采�
 ```mermaid
 xychart-beta
     title "devcxl/fcitx5-voice-input 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-23 14 → 2026-12-22 15（+1）
+2026-11-24 14 → 2026-12-23 15（+1）
 
 
 ---

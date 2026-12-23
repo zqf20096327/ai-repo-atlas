@@ -46,12 +46,12 @@ Sinan Ozdemir 所著《Applied AI》（O'Reilly/Pearson）的官方代码仓库�
 ```mermaid
 xychart-beta
     title "sinanuozdemir/building-agentic-ai 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-21", "2026-12-23"]
     y-axis "stars" 98 --> 104
     line [99, 101, 103, 103]
 ```
 
-2026-11-23 99 → 2026-12-22 103（+4）
+2026-11-24 99 → 2026-12-23 103（+4）
 
 
 ---

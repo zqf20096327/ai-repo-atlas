@@ -1,6 +1,6 @@
 # frodosik/vram-mux
 
-⭐ 3 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/frodosik/vram-mux) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/frodosik/vram-mux) · 个人维护
 
 **单 GPU 上多路复用多 LLM 引擎并加速 KV 缓存切换的反向代理**
 
@@ -46,12 +46,12 @@ Go 编写的反向代理，在单卡上多路复用多个引擎进程（Strata �
 ```mermaid
 xychart-beta
     title "frodosik/vram-mux 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-23"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-04 3 → 2026-12-22 3（+0）
+2026-12-04 3 → 2026-12-23 3（+0）
 
 
 ---

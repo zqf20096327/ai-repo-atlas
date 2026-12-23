@@ -1,6 +1,6 @@
 # Remove-Background-ai/rembg.js
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Remove-Background-ai/rembg.js) · [官网](https://www.rembg.com) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Remove-Background-ai/rembg.js) · [官网](https://www.rembg.com) · 组织维护
 
 **调用 AI 服务移除图片背景并生成阴影的 Node.js SDK**
 
@@ -46,12 +46,12 @@ Node.js npm 客户端库，向 RemBG 服务的 POST /rmbg 接口发送单次请�
 ```mermaid
 xychart-beta
     title "Remove-Background-ai/rembg.js 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-22"]
+    x-axis ["2026-12-14", "2026-12-23"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-12-14 43 → 2026-12-22 43（+0）
+2026-12-14 43 → 2026-12-23 43（+0）
 
 
 ---

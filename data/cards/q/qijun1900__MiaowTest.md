@@ -1,6 +1,6 @@
 # qijun1900/MiaowTest
 
-⭐ 84 · Vue · MIT · 推送 2026-08-01 · [GitHub](https://github.com/qijun1900/MiaowTest) · [官网](https://github.com/qijun1900/MiaoTest) · 个人维护 · 中文 README
+⭐ 85 · Vue · MIT · 推送 2026-08-01 · [GitHub](https://github.com/qijun1900/MiaowTest) · [官网](https://github.com/qijun1900/MiaoTest) · 个人维护 · 中文 README
 
 **跨平台智能刷题系统：多题型练习+AI 对话与学习工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qijun1900/MiaowTest 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-05", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-23"]
     y-axis "stars" 83 --> 86
-    line [84, 85, 84, 84]
+    line [84, 85, 84, 85]
 ```
 
-2026-11-23 84 → 2026-12-22 84（+0）
+2026-11-24 84 → 2026-12-23 85（+1）
 
 
 ---

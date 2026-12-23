@@ -1,6 +1,6 @@
 # Bencibr/bugx
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Bencibr/bugx) · [官网](https://bugx.dev) · 个人维护 · 中文 README
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/Bencibr/bugx) · [官网](https://bugx.dev) · 个人维护 · 中文 README
 
 **装进 AI 编程助手的代码审计 Agent，输出可复现漏洞账本**
 
@@ -46,13 +46,13 @@ BugX 是通过 MCP 接入 Claude Code、Codex、Cline、OpenCode、ZCode 等宿�
 
 ```mermaid
 xychart-beta
-    title "Bencibr/bugx 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 2 --> 14
-    line [3, 6, 7, 8, 9, 11, 12, 13]
+    title "Bencibr/bugx 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 2 --> 15
+    line [3, 6, 7, 8, 9, 11, 12, 13, 14]
 ```
 
-2026-11-23 3 → 2026-12-22 13（+10）
+2026-11-24 3 → 2026-12-23 14（+11）
 
 
 ---

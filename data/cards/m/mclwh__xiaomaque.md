@@ -1,6 +1,6 @@
 # mclwh/xiaomaque
 
-⭐ 29 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/mclwh/xiaomaque) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/mclwh/xiaomaque) · 个人维护 · 中文 README
 
 **短剧/漫剧 AI 创作平台：剧本生成、分镜编辑与 AI 生图生视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mclwh/xiaomaque 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 27 --> 31
+    line [28, 29, 30]
 ```
 
-2026-11-23 28 → 2026-12-22 29（+1）
+2026-11-24 28 → 2026-12-23 30（+2）
 
 
 ---

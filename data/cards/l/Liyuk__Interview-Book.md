@@ -1,6 +1,6 @@
 # Liyuk/Interview-Book
 
-⭐ 440 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Liyuk/Interview-Book) · [官网](https://liyuk.github.io/Interview-Book/) · 个人维护 · 中文 README
+⭐ 440 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Liyuk/Interview-Book) · [官网](https://liyuk.github.io/Interview-Book/) · 个人维护 · 中文 README
 
 **面向全栈/AI系统/FDE 工程师的开源面试知识手册与可运行机试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Liyuk/Interview-Book 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-22"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-23"]
     y-axis "stars" 438 --> 441
     line [439, 440, 440]
 ```
 
-2026-12-16 439 → 2026-12-22 440（+1）
+2026-12-16 439 → 2026-12-23 440（+1）
 
 
 ---

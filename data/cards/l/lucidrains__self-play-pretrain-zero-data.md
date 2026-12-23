@@ -1,6 +1,6 @@
 # lucidrains/self-play-pretrain-zero-data
 
-⭐ 13 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lucidrains/self-play-pretrain-zero-data) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/lucidrains/self-play-pretrain-zero-data) · 个人维护
 
 **Self-Play Pretraining with Zero Data 论文的 PyTorch 实现库**
 
@@ -46,12 +46,12 @@ lucidrains 维护的论文复现库，实现 Self-Play Pretraining with Zero Dat
 ```mermaid
 xychart-beta
     title "lucidrains/self-play-pretrain-zero-data 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-23 13 → 2026-12-22 13（+0）
+2026-11-24 13 → 2026-12-23 14（+1）
 
 
 ---

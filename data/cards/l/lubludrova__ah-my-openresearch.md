@@ -1,6 +1,6 @@
 # lubludrova/ah-my-openresearch
 
-⭐ 17 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/lubludrova/ah-my-openresearch) · [官网](https://www.npmjs.com/package/ah-my-openresearch) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-06-11 · [GitHub](https://github.com/lubludrova/ah-my-openresearch) · [官网](https://www.npmjs.com/package/ah-my-openresearch) · 个人维护
 
 **把 OpenCode 变成文件化研究实验室的插件层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lubludrova/ah-my-openresearch 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-23 17 → 2026-12-22 17（+0）
+2026-11-24 17 → 2026-12-23 18（+1）
 
 
 ---

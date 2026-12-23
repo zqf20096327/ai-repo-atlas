@@ -1,6 +1,6 @@
 # nethangabrielb/qwen4-ad107-forge
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nethangabrielb/qwen4-ad107-forge) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/nethangabrielb/qwen4-ad107-forge) · 个人维护
 
 **在 6 GB VRAM 笔记本上本地运行 Qwen4-35B-A3B 的推理栈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nethangabrielb/qwen4-ad107-forge 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22"]
-    y-axis "stars" 5 --> 19
-    line [6, 12, 14, 16, 17, 18]
+    title "nethangabrielb/qwen4-ad107-forge 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 20
+    line [6, 12, 14, 16, 17, 18, 19]
 ```
 
-2026-12-14 6 → 2026-12-22 18（+12）
+2026-12-14 6 → 2026-12-23 19（+13）
 
 
 ---

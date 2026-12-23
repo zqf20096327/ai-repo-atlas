@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 50 · JavaScript · MPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 50 · JavaScript · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
 **把动力系统画成图并用 C++ 引擎仿真的桌面/浏览器应用**
 
@@ -46,13 +46,13 @@ Konjugate 将集中式微分方程组拆成节点与关系组成的图，每条�
 
 ```mermaid
 xychart-beta
-    title "zenineasa/Konjugate 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-22"]
+    title "zenineasa/Konjugate 星数(近 7 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-22", "2026-12-23"]
     y-axis "stars" 38 --> 51
-    line [39, 40, 41, 47, 49, 50]
+    line [39, 40, 41, 47, 49, 50, 50]
 ```
 
-2026-11-23 39 → 2026-12-22 50（+11）
+2026-11-24 39 → 2026-12-23 50（+11）
 
 
 ---

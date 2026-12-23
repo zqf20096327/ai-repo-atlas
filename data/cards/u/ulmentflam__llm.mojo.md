@@ -1,6 +1,6 @@
 # ulmentflam/llm.mojo
 
-⭐ 33 · Mojo · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ulmentflam/llm.mojo) · 个人维护
+⭐ 33 · Mojo · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ulmentflam/llm.mojo) · 个人维护
 
 **纯 Mojo 实现的 GPT-2 训练器，含手写 CUDA/Metal GPU 内核**
 
@@ -46,12 +46,12 @@ Karpathy llm.c 的 Mojo 移植，在 NVIDIA GPU 上以手写 CUDA 内核达到 l
 ```mermaid
 xychart-beta
     title "ulmentflam/llm.mojo 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-23 33 → 2026-12-22 33（+0）
+2026-11-24 33 → 2026-12-23 33（+0）
 
 
 ---

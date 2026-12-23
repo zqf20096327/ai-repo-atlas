@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/k8s-aibom
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
+⭐ 77 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
 
 **为 Kubernetes AI 工作负载生成 CycloneDX ML-BOM 清单的控制器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/k8s-aibom 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-23"]
     y-axis "stars" 75 --> 79
     line [76, 77, 78, 77, 77]
 ```
 
-2026-11-23 76 → 2026-12-22 77（+1）
+2026-11-24 76 → 2026-12-23 77（+1）
 
 
 ---

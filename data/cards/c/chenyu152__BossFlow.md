@@ -1,6 +1,6 @@
 # chenyu152/BossFlow
 
-⭐ 33 · Python · 推送 2026-12-21 · [GitHub](https://github.com/chenyu152/BossFlow) · 个人维护 · 中文 README
+⭐ 33 · Python · 推送 2026-12-22 · [GitHub](https://github.com/chenyu152/BossFlow) · 个人维护 · 中文 README
 
 **本地优先的 AI 求职工作台：采集管理 BOSS 直聘岗位、定制简历与面试准备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chenyu152/BossFlow 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 29 --> 34
     line [30, 31, 33, 33]
 ```
 
-2026-11-23 30 → 2026-12-22 33（+3）
+2026-11-24 30 → 2026-12-23 33（+3）
 
 
 ---

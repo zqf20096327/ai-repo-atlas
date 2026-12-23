@@ -1,6 +1,6 @@
 # suhaibbinyounis/github-copilot-api-vscode
 
-⭐ 136 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/suhaibbinyounis/github-copilot-api-vscode) · [官网](https://copilot-api.suhaib.in) · 个人维护
+⭐ 136 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/suhaibbinyounis/github-copilot-api-vscode) · [官网](https://copilot-api.suhaib.in) · 个人维护
 
 **开发者工具：将 GitHub Copilot 等模型封装为本地 OpenAI 兼容 API**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "suhaibbinyounis/github-copilot-api-vscode 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-23"]
     y-axis "stars" 133 --> 138
     line [134, 135, 136, 137, 136, 136]
 ```
 
-2026-11-23 134 → 2026-12-22 136（+2）
+2026-11-24 134 → 2026-12-23 136（+2）
 
 
 ---

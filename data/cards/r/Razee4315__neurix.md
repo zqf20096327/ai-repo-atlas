@@ -1,6 +1,6 @@
 # Razee4315/neurix
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/Razee4315/neurix) · [官网](https://razee4315.github.io/neurix/) · 个人维护
 
 **在 Android 与桌面端本地离线运行大语言模型的聊天应用**
 
@@ -46,12 +46,12 @@ Neurix 是一个基于 Tauri 2 的桌面与 Android 双端应用，通过 llama.
 ```mermaid
 xychart-beta
     title "Razee4315/neurix 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-11-23 19 → 2026-12-22 22（+3）
+2026-11-24 19 → 2026-12-23 23（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # TidyFactor/TidyFactor
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/TidyFactor/TidyFactor) · [官网](https://tidyfactor.com/) · 个人维护
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/TidyFactor/TidyFactor) · [官网](https://tidyfactor.com/) · 个人维护
 
 **面向 AI 辅助软件生产的技能/规则控制平面 CLI**
 
@@ -45,12 +45,12 @@ TidyFactor 是一个以 `tf` CLI 为核心的工具体系，用于在 Cursor、C
 ```mermaid
 xychart-beta
     title "TidyFactor/TidyFactor 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-23 15 → 2026-12-22 15（+0）
+2026-11-24 15 → 2026-12-23 15（+0）
 
 
 ---

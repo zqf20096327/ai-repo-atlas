@@ -1,6 +1,6 @@
 # TeFuirnever/Murmur
 
-⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/TeFuirnever/Murmur) · [官网](https://tefuirnever.github.io/Murmur/) · 个人维护 · 中文 README
+⭐ 29 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/TeFuirnever/Murmur) · [官网](https://tefuirnever.github.io/Murmur/) · 个人维护 · 中文 README
 
 **本地优先的中文 AI 语音输入与转录桌面工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TeFuirnever/Murmur 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

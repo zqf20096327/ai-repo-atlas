@@ -45,12 +45,12 @@ Kotlin Jetpack Compose 构建的 Android 应用，在本地离线运行 MedGemma
 ```mermaid
 xychart-beta
     title "kamalkraj/MedGem 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-07", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-23 12 → 2026-12-22 13（+1）
+2026-11-24 12 → 2026-12-23 13（+1）
 
 
 ---

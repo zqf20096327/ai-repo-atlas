@@ -1,6 +1,6 @@
 # SnowCheetos/AutoMoonBot
 
-⭐ 35 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SnowCheetos/AutoMoonBot) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/SnowCheetos/AutoMoonBot) · 个人维护
 
 **面向量化交易者的异构图+强化学习交易研究代码库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SnowCheetos/AutoMoonBot 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-21", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
     y-axis "stars" 34 --> 37
-    line [36, 35, 35]
+    line [36, 35, 36]
 ```
 
-2026-11-23 36 → 2026-12-22 35（-1）
+2026-11-24 36 → 2026-12-23 36（+0）
 
 
 ---

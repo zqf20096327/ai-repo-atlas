@@ -1,6 +1,6 @@
 # yaoliliu/FreeFuse
 
-⭐ 253 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
+⭐ 254 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
 
 **训练无关的多主体 LoRA 融合推理库：免遮罩生成多主体图像**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaoliliu/FreeFuse 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-22"]
-    y-axis "stars" 250 --> 254
-    line [251, 252, 251, 253, 253]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-23"]
+    y-axis "stars" 250 --> 255
+    line [251, 252, 251, 253, 254]
 ```
 
-2026-11-23 251 → 2026-12-22 253（+2）
+2026-11-24 251 → 2026-12-23 254（+3）
 
 
 ---

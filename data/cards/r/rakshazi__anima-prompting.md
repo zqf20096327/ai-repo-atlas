@@ -1,6 +1,6 @@
 # rakshazi/anima-prompting
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/rakshazi/anima-prompting) · [官网](https://rakshazi.me/blog/anima-prompting-skill/) · 个人维护
 
 **教 agent 写 Anima 提示词并经 ComfyUI 渲染的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rakshazi/anima-prompting 星数(近 7 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-22"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-23"]
     y-axis "stars" 5 --> 15
-    line [6, 9, 12, 13, 14, 13, 13]
+    line [6, 9, 12, 13, 14, 13, 14]
 ```
 
-2026-12-04 6 → 2026-12-22 13（+7）
+2026-12-04 6 → 2026-12-23 14（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # OpenLoaf/OpenSpeech
 
-⭐ 15 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/OpenLoaf/OpenSpeech) · [官网](https://openspeech-website.hexems.com) · 组织维护 · 中文 README
+⭐ 15 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/OpenLoaf/OpenSpeech) · [官网](https://openspeech-website.hexems.com) · 组织维护 · 中文 README
 
 **跨平台 AI 语音输入桌面应用：按键说话即转文字入光标**
 
@@ -47,12 +47,12 @@ OpenSpeech 是一款跨平台桌面端语音输入工具，支持 Windows/macOS/
 ```mermaid
 xychart-beta
     title "OpenLoaf/OpenSpeech 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-09", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-09", "2026-12-23"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-23 13 → 2026-12-22 15（+2）
+2026-11-24 13 → 2026-12-23 15（+2）
 
 
 ---

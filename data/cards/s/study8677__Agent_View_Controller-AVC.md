@@ -1,6 +1,6 @@
 # study8677/Agent_View_Controller-AVC
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/study8677/Agent_View_Controller-AVC) · [官网](https://github.com/study8677/Agent_View_Controller-AVC/releases/latest) · 个人维护 · 中文 README
 
 **给 CLI 编码 Agent 提供可视化人工审核层的管道工具**
 
@@ -46,12 +46,12 @@ AVC 是一个 Go 编写的命令行管道工具：读取 AI Agent 输出的 JSON
 ```mermaid
 xychart-beta
     title "study8677/Agent_View_Controller-AVC 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-23 69 → 2026-12-22 69（+0）
+2026-11-24 69 → 2026-12-23 69（+0）
 
 
 ---

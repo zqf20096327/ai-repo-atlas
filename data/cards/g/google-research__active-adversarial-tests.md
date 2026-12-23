@@ -45,12 +45,12 @@ Zimmermann 等人 2022 年论文 Increasing Confidence in Adversarial Robustness
 ```mermaid
 xychart-beta
     title "google-research/active-adversarial-tests 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
     y-axis "stars" 24 --> 27
     line [26, 25, 25]
 ```
 
-2026-11-23 26 → 2026-12-22 25（-1）
+2026-11-24 26 → 2026-12-23 25（-1）
 
 
 ---

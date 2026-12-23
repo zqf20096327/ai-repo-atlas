@@ -1,6 +1,6 @@
 # Neuraxio/Neuraxle
 
-⭐ 612 · Python · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/Neuraxio/Neuraxle) · [官网](https://www.neuraxle.org/) · 组织维护
+⭐ 613 · Python · Apache-2.0 · 推送 2026-02-20 · [GitHub](https://github.com/Neuraxio/Neuraxle) · [官网](https://www.neuraxle.org/) · 组织维护
 
 **给 ML 开发者的流水线框架：组件化构建与调参生产管线**
 
@@ -45,12 +45,12 @@ Neuraxle 是一个 Python 机器学习库，提供组件化的流水线抽象：
 ```mermaid
 xychart-beta
     title "Neuraxio/Neuraxle 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 611 --> 613
-    line [612, 612]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 611 --> 614
+    line [612, 613]
 ```
 
-2026-11-23 612 → 2026-12-22 612（+0）
+2026-11-24 612 → 2026-12-23 613（+1）
 
 
 ---

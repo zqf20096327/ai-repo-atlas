@@ -1,6 +1,6 @@
 # zimkk/sangi-omp
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/zimkk/sangi-omp) · [官网](https://github.com/zimkk/sangi-omp#readme) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Oh My Pi AI 编码代理提供的 Rust 原生桌面 UI**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

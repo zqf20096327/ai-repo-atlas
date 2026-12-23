@@ -1,6 +1,6 @@
 # FPAwakening/kaelvik
 
-⭐ 8 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/FPAwakening/kaelvik) · [官网](https://github.com/FPAwakening/kaelvik/releases) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/FPAwakening/kaelvik) · [官网](https://github.com/FPAwakening/kaelvik/releases) · 组织维护 · 中文 README
 
 **企业内网私有部署的 AI agent 桌面客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FPAwakening/kaelvik 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
 ```
 
-2026-12-21 8 → 2026-12-22 8（+0）
+2026-12-21 8 → 2026-12-23 10（+2）
 
 
 ---

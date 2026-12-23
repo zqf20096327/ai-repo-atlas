@@ -1,6 +1,6 @@
 # liuyueyi/spring-ai-demo
 
-⭐ 157 · Java · 推送 2026-07-31 · [GitHub](https://github.com/liuyueyi/spring-ai-demo) · [官网](https://ppai.top) · 个人维护 · 中文 README
+⭐ 159 · Java · 推送 2026-07-31 · [GitHub](https://github.com/liuyueyi/spring-ai-demo) · [官网](https://ppai.top) · 个人维护 · 中文 README
 
 **Java 开发者的 SpringAI 大模型应用与 Agent 示例工程集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liuyueyi/spring-ai-demo 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-22"]
-    y-axis "stars" 154 --> 158
-    line [155, 156, 157, 156, 157, 157]
+    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-23"]
+    y-axis "stars" 154 --> 160
+    line [155, 156, 157, 156, 157, 159]
 ```
 
-2026-11-23 155 → 2026-12-22 157（+2）
+2026-11-24 155 → 2026-12-23 159（+4）
 
 
 ---

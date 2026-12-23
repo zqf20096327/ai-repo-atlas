@@ -1,6 +1,6 @@
 # fishmingyu/agent-infra-cookbook
 
-⭐ 50 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fishmingyu/agent-infra-cookbook) · [官网](https://fishmingyu.github.io/agent-infra-cookbook/) · 个人维护
 
 **逐层构建 agent 运行时的交互式教学库与课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fishmingyu/agent-infra-cookbook 星数(近 10 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-22"]
-    y-axis "stars" 17 --> 53
-    line [20, 26, 37, 41, 44, 45, 46, 47, 50, 50]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-23"]
+    y-axis "stars" 17 --> 54
+    line [20, 26, 37, 41, 44, 45, 46, 47, 50, 51]
 ```
 
-2026-12-02 20 → 2026-12-22 50（+30）
+2026-12-02 20 → 2026-12-23 51（+31）
 
 
 ---

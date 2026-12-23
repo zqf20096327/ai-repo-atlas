@@ -1,6 +1,6 @@
 # TheHolyOneZ/ZyntaxAI
 
-⭐ 15 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheHolyOneZ/ZyntaxAI) · [官网](https://zsync.eu/zyntaxai/) · 个人维护
+⭐ 16 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheHolyOneZ/ZyntaxAI) · [官网](https://zsync.eu/zyntaxai/) · 个人维护
 
 **桌面全局热键文本纠错/改写/翻译工具，支持本地离线运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheHolyOneZ/ZyntaxAI 星数(近 7 点)"
-    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 9 --> 16
-    line [10, 11, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 9 --> 17
+    line [10, 11, 12, 13, 14, 15, 16]
 ```
 
-2026-11-27 10 → 2026-12-22 15（+5）
+2026-11-27 10 → 2026-12-23 16（+6）
 
 
 ---

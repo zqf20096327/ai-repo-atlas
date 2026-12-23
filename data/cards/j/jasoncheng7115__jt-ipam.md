@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-ipam
 
-⭐ 142 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
+⭐ 142 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
 **自托管、深度集成的 IPAM，附本地 LLM 自然语言查询**
 
@@ -44,13 +44,13 @@ jt-ipam 是一个自托管的 IP 地址管理（IPAM）系统，操作流程面�
 
 ```mermaid
 xychart-beta
-    title "jasoncheng7115/jt-ipam 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-22"]
+    title "jasoncheng7115/jt-ipam 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-22", "2026-12-23"]
     y-axis "stars" 137 --> 143
-    line [138, 139, 140, 141, 142]
+    line [138, 139, 140, 141, 142, 142]
 ```
 
-2026-11-23 138 → 2026-12-22 142（+4）
+2026-11-24 138 → 2026-12-23 142（+4）
 
 
 ---

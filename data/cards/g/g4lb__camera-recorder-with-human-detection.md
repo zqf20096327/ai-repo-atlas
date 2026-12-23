@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "g4lb/camera-recorder-with-human-detection 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
+    x-axis ["2026-12-21", "2026-12-23"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-21 17 → 2026-12-22 17（+0）
+2026-12-21 17 → 2026-12-23 17（+0）
 
 
 ---

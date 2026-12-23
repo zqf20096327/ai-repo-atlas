@@ -1,6 +1,6 @@
 # MaxHaiCom/VibeGauge
 
-⭐ 19 · Swift · MIT · 推送 2026-12-08 · [GitHub](https://github.com/MaxHaiCom/VibeGauge) · 个人维护 · 中文 README
+⭐ 19 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MaxHaiCom/VibeGauge) · 个人维护 · 中文 README
 
 **macOS 菜单栏仪表盘：监控 AI 编码工具配额与用量**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MaxHaiCom/VibeGauge 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-23 19 → 2026-12-22 19（+0）
+2026-11-24 19 → 2026-12-23 19（+0）
 
 
 ---

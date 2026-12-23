@@ -1,6 +1,6 @@
 # spring-petclinic/spring-petclinic-ai
 
-⭐ 41 · Java · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-ai) · 组织维护
+⭐ 41 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-ai) · 组织维护
 
 **为宠物诊所示例应用加入自然语言对话机器人的分叉**
 
@@ -46,12 +46,12 @@ Spring Petclinic 示例应用的一个分叉，集成基于 Spring AI 的聊天�
 ```mermaid
 xychart-beta
     title "spring-petclinic/spring-petclinic-ai 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-19", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-19", "2026-12-23"]
     y-axis "stars" 38 --> 42
     line [39, 40, 41, 41]
 ```
 
-2026-11-23 39 → 2026-12-22 41（+2）
+2026-11-24 39 → 2026-12-23 41（+2）
 
 
 ---

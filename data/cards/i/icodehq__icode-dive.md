@@ -1,6 +1,6 @@
 # icodehq/icode-dive
 
-⭐ 577 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
+⭐ 602 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
 **语音优先的开源电脑操作编排器，统一调度桌面动作与编码 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "icodehq/icode-dive 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 415 --> 591
-    line [429, 536, 561, 565, 570, 577]
+    title "icodehq/icode-dive 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 412 --> 619
+    line [429, 536, 561, 565, 570, 577, 602]
 ```
 
-2026-12-17 429 → 2026-12-22 577（+148）
+2026-12-17 429 → 2026-12-23 602（+173）
 
 
 ---

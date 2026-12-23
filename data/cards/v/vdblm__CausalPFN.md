@@ -1,6 +1,6 @@
 # vdblm/CausalPFN
 
-⭐ 155 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/vdblm/CausalPFN) · 组织维护
+⭐ 156 · Jupyter Notebook · Apache-2.0 · 推送 2026-09-27 · [GitHub](https://github.com/vdblm/CausalPFN) · 组织维护
 
 **基于 Transformer 上下文学习的因果效应估计库**
 
@@ -46,12 +46,12 @@ Python 库，利用 transformer 架构的 in-context learning 实现摊销式因
 ```mermaid
 xychart-beta
     title "vdblm/CausalPFN 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 144 --> 156
-    line [145, 147, 149, 152, 153, 154, 155, 155]
+    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 144 --> 157
+    line [145, 147, 149, 152, 153, 154, 155, 156]
 ```
 
-2026-11-23 145 → 2026-12-22 155（+10）
+2026-11-24 145 → 2026-12-23 156（+11）
 
 
 ---

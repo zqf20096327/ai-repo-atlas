@@ -1,6 +1,6 @@
 # kanishkamisra/minicons
 
-⭐ 203 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/kanishkamisra/minicons) · [官网](https://kanishka.website/minicons) · 个人维护
+⭐ 203 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kanishkamisra/minicons) · [官网](https://kanishka.website/minicons) · 个人维护
 
 **给NLP研究者提供Transformer语言模型行为与表征分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kanishkamisra/minicons 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-23"]
     y-axis "stars" 200 --> 204
     line [201, 202, 203, 203]
 ```
 
-2026-11-23 201 → 2026-12-22 203（+2）
+2026-11-24 201 → 2026-12-23 203（+2）
 
 
 ---

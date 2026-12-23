@@ -1,6 +1,6 @@
 # eclypse-org/flypse
 
-⭐ 26 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/eclypse-org/flypse) · [官网](https://flypse.readthedocs.io) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/eclypse-org/flypse) · [官网](https://flypse.readthedocs.io) · 组织维护
 
 **云边连续体联邦学习实验仿真库**
 
@@ -46,12 +46,12 @@ FLYPSE 是一个 Python 库，用于在云边连续体上实验联邦学习：�
 ```mermaid
 xychart-beta
     title "eclypse-org/flypse 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-23 26 → 2026-12-22 26（+0）
+2026-11-24 26 → 2026-12-23 26（+0）
 
 
 ---

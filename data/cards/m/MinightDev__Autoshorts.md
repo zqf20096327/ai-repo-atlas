@@ -1,6 +1,6 @@
 # MinightDev/Autoshorts
 
-⭐ 96 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/MinightDev/Autoshorts) · [官网](https://monzed.com/products) · 组织维护
+⭐ 96 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/MinightDev/Autoshorts) · [官网](https://upclips.pro) · 组织维护
 
 **Monzed AI 短视频生成 API 的官方交互式 Playground**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MinightDev/Autoshorts 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-11-23 95 → 2026-12-22 96（+1）
+2026-11-24 95 → 2026-12-23 96（+1）
 
 
 ---

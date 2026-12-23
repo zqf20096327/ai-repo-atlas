@@ -1,6 +1,6 @@
 # Azure/kars
 
-⭐ 50 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Azure/kars) · 组织维护
+⭐ 50 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Azure/kars) · 组织维护
 
 **在 Kubernetes 上安全运行 AI agent 的参考实现栈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Azure/kars 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-23"]
     y-axis "stars" 45 --> 51
     line [46, 47, 49, 50, 50]
 ```
 
-2026-11-23 46 → 2026-12-22 50（+4）
+2026-11-24 46 → 2026-12-23 50（+4）
 
 
 ---

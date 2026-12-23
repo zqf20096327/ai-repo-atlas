@@ -1,6 +1,6 @@
 # hank-ai/darknet
 
-⭐ 866 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hank-ai/darknet) · [官网](https://www.ccoderun.ca/darknet/) · 组织维护
+⭐ 869 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hank-ai/darknet) · [官网](https://www.ccoderun.ca/darknet/) · 组织维护
 
 **C/C++/CUDA 实现的 Darknet/YOLO 目标检测框架**
 
@@ -46,12 +46,12 @@ Darknet 是用 C、C++ 和 CUDA 编写的开源神经网络框架，运行 YOLO 
 ```mermaid
 xychart-beta
     title "hank-ai/darknet 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 862 --> 867
-    line [863, 864, 865, 866, 866]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-23"]
+    y-axis "stars" 862 --> 870
+    line [863, 864, 865, 866, 869]
 ```
 
-2026-11-23 863 → 2026-12-22 866（+3）
+2026-11-24 863 → 2026-12-23 869（+6）
 
 
 ---

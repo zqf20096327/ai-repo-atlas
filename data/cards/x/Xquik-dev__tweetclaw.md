@@ -1,6 +1,6 @@
 # Xquik-dev/tweetclaw
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
 **给 OpenClaw 用的 X (Twitter) 数据与机器人插件**
 
@@ -46,12 +46,12 @@ TweetClaw 将 Xquik 的 X (Twitter) 数据 API 与抓取服务以 OpenClaw 插�
 ```mermaid
 xychart-beta
     title "Xquik-dev/tweetclaw 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-16", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
     y-axis "stars" 96 --> 99
     line [97, 98, 98]
 ```
 
-2026-11-23 97 → 2026-12-22 98（+1）
+2026-11-24 97 → 2026-12-23 98（+1）
 
 
 ---

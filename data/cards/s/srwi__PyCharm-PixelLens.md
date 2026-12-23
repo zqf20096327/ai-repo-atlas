@@ -44,13 +44,13 @@ JetBrains Marketplace 分发的 PyCharm 插件，在调试器中右键将 NumPy�
 
 ```mermaid
 xychart-beta
-    title "srwi/PyCharm-PixelLens 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-03", "2026-12-22"]
+    title "srwi/PyCharm-PixelLens 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-03", "2026-12-22", "2026-12-23"]
     y-axis "stars" 100 --> 104
-    line [102, 103, 101]
+    line [102, 103, 101, 101]
 ```
 
-2026-11-23 102 → 2026-12-22 101（-1）
+2026-11-24 102 → 2026-12-23 101（-1）
 
 
 ---

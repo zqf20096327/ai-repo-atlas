@@ -44,13 +44,13 @@ Senior Fable 是一个 Claude Code 插件，将顶层会话模型设为 tech lea
 
 ```mermaid
 xychart-beta
-    title "AndyShaman/senior-fable 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-10", "2026-12-22"]
+    title "AndyShaman/senior-fable 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-10", "2026-12-22", "2026-12-23"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 29]
+    line [29, 30, 29, 29]
 ```
 
-2026-11-23 29 → 2026-12-22 29（+0）
+2026-11-24 29 → 2026-12-23 29（+0）
 
 
 ---

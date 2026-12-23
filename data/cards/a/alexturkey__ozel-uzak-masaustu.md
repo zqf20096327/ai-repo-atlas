@@ -1,6 +1,6 @@
 # alexturkey/ozel-uzak-masaustu
 
-⭐ 57 · PowerShell · MIT · 推送 2026-11-23 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
+⭐ 57 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
 
 **面向非程序员、由 AI 代理逐步执行的远程桌面搭建教程（Tailscale+RustDesk）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexturkey/ozel-uzak-masaustu 星数(近 5 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-07", "2026-12-20", "2026-12-22"]
+    title "alexturkey/ozel-uzak-masaustu 星数(近 6 点)"
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-07", "2026-12-20", "2026-12-22", "2026-12-23"]
     y-axis "stars" 51 --> 58
-    line [52, 53, 55, 56, 57]
+    line [52, 53, 55, 56, 57, 57]
 ```
 
-2026-11-23 52 → 2026-12-22 57（+5）
+2026-11-24 52 → 2026-12-23 57（+5）
 
 
 ---

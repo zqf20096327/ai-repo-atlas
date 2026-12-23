@@ -1,6 +1,6 @@
 # chenshaorong0118/apple-hid-agent
 
-⭐ 68 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
+⭐ 69 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · 个人维护 · 中文 README
 
 **单 ESP32-S3 硬件方案：无越狱 iPhone/iPad 的 AI 操控代理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenshaorong0118/apple-hid-agent 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 16 --> 72
-    line [20, 62, 64, 65, 68]
+    title "chenshaorong0118/apple-hid-agent 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 16 --> 73
+    line [20, 62, 64, 65, 68, 69]
 ```
 
-2026-12-18 20 → 2026-12-22 68（+48）
+2026-12-18 20 → 2026-12-23 69（+49）
 
 
 ---

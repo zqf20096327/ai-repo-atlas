@@ -1,6 +1,6 @@
 # amazon-science/Spherical_Diffusion_Policy
 
-⭐ 46 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/amazon-science/Spherical_Diffusion_Policy) · 组织维护
+⭐ 46 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/amazon-science/Spherical_Diffusion_Policy) · 组织维护
 
 **科研用 SE(3) 等变机器人操作视觉运动策略的训练实现**
 
@@ -45,12 +45,12 @@ ICML 2025 论文 Spherical Diffusion Policy 的官方实现：一个基于球面
 ```mermaid
 xychart-beta
     title "amazon-science/Spherical_Diffusion_Policy 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-23 46 → 2026-12-22 46（+0）
+2026-11-24 46 → 2026-12-23 46（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # dynaroars/dig
 
-⭐ 60 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/dynaroars/dig) · [官网](https://dig.roars.dev/) · 组织维护
 
 **面向程序验证研究者的数值不变式自动推断工具**
 
@@ -47,12 +47,12 @@ DIG 从程序执行轨迹（CSV）或 C 源代码中推断数值不变式（循�
 ```mermaid
 xychart-beta
     title "dynaroars/dig 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
-    y-axis "stars" 59 --> 61
-    line [60, 60]
+    x-axis ["2026-11-24", "2026-12-23"]
+    y-axis "stars" 59 --> 62
+    line [60, 61]
 ```
 
-2026-11-23 60 → 2026-12-22 60（+0）
+2026-11-24 60 → 2026-12-23 61（+1）
 
 
 ---

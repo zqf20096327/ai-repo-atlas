@@ -1,6 +1,6 @@
 # huggingface/trending-deploy
 
-⭐ 12 · Python · 推送 2026-10-13 · [GitHub](https://github.com/huggingface/trending-deploy) · 组织维护
+⭐ 12 · Python · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/trending-deploy) · 组织维护
 
 **在预算内挑选最优模型子集部署的 0/1 背包优化工具**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的部署决策工具：给定一组带趋势分数（trendin
 ```mermaid
 xychart-beta
     title "huggingface/trending-deploy 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-23 12 → 2026-12-22 12（+0）
+2026-11-24 12 → 2026-12-23 12（+0）
 
 
 ---

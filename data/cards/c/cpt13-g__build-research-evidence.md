@@ -1,6 +1,6 @@
 # cpt13-g/build-research-evidence
 
-⭐ 57 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/cpt13-g/build-research-evidence) · 个人维护 · 中文 README
+⭐ 58 · Python · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/cpt13-g/build-research-evidence) · 个人维护 · 中文 README
 
 **面向 AI/CS 科研的长线实验智能体：把 Idea 转成可追溯证据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cpt13-g/build-research-evidence 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-06", "2026-12-09", "2026-12-22"]
-    y-axis "stars" 53 --> 58
-    line [54, 55, 57, 57]
+    x-axis ["2026-11-24", "2026-12-06", "2026-12-09", "2026-12-23"]
+    y-axis "stars" 53 --> 59
+    line [54, 55, 57, 58]
 ```
 
-2026-11-23 54 → 2026-12-22 57（+3）
+2026-11-24 54 → 2026-12-23 58（+4）
 
 
 ---

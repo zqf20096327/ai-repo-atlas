@@ -1,6 +1,6 @@
 # yixuzang01-design/xuan
 
-⭐ 3 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
+⭐ 4 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
 
 **在 AMD RDNA4 单卡上原生运行 MiniMax-H3 视频生成的 C++20/HIP 推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yixuzang01-design/xuan 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-22 3（+0）
+2026-12-21 3 → 2026-12-23 4（+1）
 
 
 ---

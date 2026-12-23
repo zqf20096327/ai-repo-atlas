@@ -1,6 +1,6 @@
 # IvenKooLab/comfy-agent
 
-⭐ 38 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/IvenKooLab/comfy-agent) · [官网](https://github.com/IvenKooLab/comfy-agent/releases/latest) · 个人维护 · 中文 README
 
 **本地优先桌面 AI 创作台：管理 ComfyUI 做中文生图生视频**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IvenKooLab/comfy-agent 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-20", "2026-12-23"]
     y-axis "stars" 33 --> 39
     line [34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-23 34 → 2026-12-22 38（+4）
+2026-11-24 34 → 2026-12-23 38（+4）
 
 
 ---

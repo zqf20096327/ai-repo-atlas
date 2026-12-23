@@ -1,6 +1,6 @@
 # DsokeyyV/web-vuln-skills
 
-⭐ 78 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DsokeyyV/web-vuln-skills) · 个人维护
+⭐ 79 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DsokeyyV/web-vuln-skills) · 个人维护
 
 **授权 Web 渗透测试参考库：21 类漏洞知识与 AI agent 技能文件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DsokeyyV/web-vuln-skills 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 84
-    line [11, 40, 69, 74, 78]
+    title "DsokeyyV/web-vuln-skills 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 5 --> 85
+    line [11, 40, 69, 74, 78, 79]
 ```
 
-2026-12-18 11 → 2026-12-22 78（+67）
+2026-12-18 11 → 2026-12-23 79（+68）
 
 
 ---

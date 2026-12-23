@@ -1,6 +1,6 @@
 # selimfirat/pysad
 
-⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
+⭐ 328 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/selimfirat/pysad) · [官网](https://pysad.readthedocs.io/en/stable/) · 个人维护 · 中文 README
 
 **Python 流式异常检测库：单遍在线为遥测/日志/交易打分**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "selimfirat/pysad 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-23"]
     y-axis "stars" 320 --> 329
     line [321, 322, 323, 325, 326, 327, 328, 328]
 ```
 
-2026-11-23 321 → 2026-12-22 328（+7）
+2026-11-24 321 → 2026-12-23 328（+7）
 
 
 ---

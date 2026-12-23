@@ -1,6 +1,6 @@
 # TianyuCodings/NanoSkydive
 
-⭐ 182 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TianyuCodings/NanoSkydive) · 个人维护 · 中文 README
+⭐ 195 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TianyuCodings/NanoSkydive) · 个人维护 · 中文 README
 
 **用视觉模型驱动桌面/网页/机械臂的开源 computer-use 小循环**
 
@@ -45,13 +45,13 @@ NanoSkydive 是一个约 900 行 Python 的 computer-use 框架：两个现成�
 
 ```mermaid
 xychart-beta
-    title "TianyuCodings/NanoSkydive 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22"]
-    y-axis "stars" 98 --> 189
-    line [105, 140, 149, 150, 164, 182]
+    title "TianyuCodings/NanoSkydive 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    y-axis "stars" 96 --> 204
+    line [105, 140, 149, 150, 164, 182, 195]
 ```
 
-2026-12-17 105 → 2026-12-22 182（+77）
+2026-12-17 105 → 2026-12-23 195（+90）
 
 
 ---

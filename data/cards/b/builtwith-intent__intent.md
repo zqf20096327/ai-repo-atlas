@@ -1,6 +1,6 @@
 # builtwith-intent/intent
 
-⭐ 27 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/builtwith-intent/intent) · [官网](https://builtwithintent.dev) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/builtwith-intent/intent) · [官网](https://builtwithintent.dev) · 组织维护
 
 **把代码背后的意图记录入库，供团队与编码 Agent 共读的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "builtwith-intent/intent 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-22"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-12-12", "2026-12-23"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-12-12 27 → 2026-12-22 27（+0）
+2026-12-12 27 → 2026-12-23 28（+1）
 
 
 ---

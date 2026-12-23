@@ -1,6 +1,6 @@
 # openai/jillclimb
 
-⭐ 414 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/jillclimb) · [官网](https://jillclimb.openai.chatgpt.site/) · 组织维护
+⭐ 780 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/jillclimb) · [官网](https://jillclimb.openai.chatgpt.site/) · 组织维护
 
 **在进程内安全运行不可信 JavaScript/WASM 的 Rust 运行时**
 
@@ -46,12 +46,12 @@ jillclimb 是 OpenAI 发布的实验性 JavaScript 运行时（含 willclimb Web
 ```mermaid
 xychart-beta
     title "openai/jillclimb 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 413 --> 415
-    line [414, 414]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 378 --> 816
+    line [414, 780]
 ```
 
-2026-12-21 414 → 2026-12-22 414（+0）
+2026-12-21 414 → 2026-12-23 780（+366）
 
 
 ---

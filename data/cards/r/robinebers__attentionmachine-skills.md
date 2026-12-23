@@ -1,6 +1,6 @@
 # robinebers/attentionmachine-skills
 
-⭐ 93 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/robinebers/attentionmachine-skills) · [官网](https://www.attentionmachine.ai) · 个人维护
+⭐ 94 · JavaScript · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/robinebers/attentionmachine-skills) · [官网](https://www.attentionmachine.ai) · 个人维护
 
 **面向个人创作者的 AI 剪辑技能包：录音变成品 Reels**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robinebers/attentionmachine-skills 星数(近 6 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-22"]
-    y-axis "stars" 87 --> 94
-    line [88, 89, 91, 92, 93, 93]
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-23"]
+    y-axis "stars" 87 --> 95
+    line [88, 89, 91, 92, 93, 94]
 ```
 
-2026-11-23 88 → 2026-12-22 93（+5）
+2026-11-24 88 → 2026-12-23 94（+6）
 
 
 ---

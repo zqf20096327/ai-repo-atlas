@@ -1,6 +1,6 @@
 # alloy-ex/alloy
 
-⭐ 95 · Elixir · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alloy-ex/alloy) · [官网](https://alloylabs.dev) · 组织维护
+⭐ 96 · Elixir · MIT · 推送 2026-12-01 · [GitHub](https://github.com/alloy-ex/alloy) · [官网](https://alloylabs.dev) · 组织维护
 
 **Elixir 开发者的极简 OTP 原生 agent 循环库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alloy-ex/alloy 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-12-04", "2026-12-19", "2026-12-22"]
-    y-axis "stars" 92 --> 96
-    line [93, 94, 95, 95]
+    x-axis ["2026-11-24", "2026-12-04", "2026-12-19", "2026-12-23"]
+    y-axis "stars" 92 --> 97
+    line [93, 94, 95, 96]
 ```
 
-2026-11-23 93 → 2026-12-22 95（+2）
+2026-11-24 93 → 2026-12-23 96（+3）
 
 
 ---

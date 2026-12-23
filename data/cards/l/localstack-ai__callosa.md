@@ -1,6 +1,6 @@
 # localstack-ai/callosa
 
-⭐ 6 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/localstack-ai/callosa) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/localstack-ai/callosa) · 个人维护
 
 **给本地 LLM 提供实时内心独白与记忆注入的 CPU 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "localstack-ai/callosa 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-22"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-21", "2026-12-23"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
 ```
 
-2026-12-21 6 → 2026-12-22 6（+0）
+2026-12-21 6 → 2026-12-23 10（+4）
 
 
 ---

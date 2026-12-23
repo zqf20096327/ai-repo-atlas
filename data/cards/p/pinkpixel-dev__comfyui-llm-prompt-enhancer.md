@@ -45,12 +45,12 @@ ComfyUI 自定义节点：接收 CLIP 输入与用户简短提示词，调用 LL
 ```mermaid
 xychart-beta
     title "pinkpixel-dev/comfyui-llm-prompt-enhancer 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-23 24 → 2026-12-22 24（+0）
+2026-11-24 24 → 2026-12-23 24（+0）
 
 
 ---

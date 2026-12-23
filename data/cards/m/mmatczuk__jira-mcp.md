@@ -1,6 +1,6 @@
 # mmatczuk/jira-mcp
 
-⭐ 11 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/mmatczuk/jira-mcp) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mmatczuk/jira-mcp) · 个人维护
 
 **给 AI agent 用的本地 Jira MCP 服务器，仅 4 个工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mmatczuk/jira-mcp 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-12-23"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-23 11 → 2026-12-22 11（+0）
+2026-11-24 11 → 2026-12-23 11（+0）
 
 
 ---
