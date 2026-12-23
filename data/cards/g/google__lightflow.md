@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**AI agent 的本地 DAG 工作流编译执行引擎**
+**面向 AI agent 的本地 DAG 工作流编译与执行引擎**
 
-面向编写 agent skills 的开发者：把散文式 SKILL.md 清单转成可执行的 lightflow.yaml DAG。机械步骤用 python_action，人工/主 agent 签核用 operator_action 检查点（exit 2 暂停进程，print 指令与 resume 命令），长时等待用 polling_policy，隔离子代理用 subagent_action。状态存于本地 passport.json 追加式账本，失败后 resume 仅重跑失败子图。纯 Python 包，无服务端守护进程；声明 pre-1.0 接口可能变动。
+Python 实现的本地优先 DAG 工作流引擎，将 prose 式 SKILL.md 清单转为可执行的 lightflow.yaml 清单：机械步骤为 python_action，人工/主 agent 审批为 operator_action 检查点（exit 2 挂起、CLI resume 续跑），并支持 polling_policy、subagent_action 与有界 repeat_until 循环。状态存于本地 passport.json，支持仅重跑失败子图的恢复。无服务端与守护进程，依赖 PyYAML 与 jsonschema。定位为 agent 技能与 CLI 驱动的工作流基础设施，不含分布式执行与多用户共享状态。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- operator_action 检查点支持人工/主 agent 签核，进程暂停后可跨会话恢复
-- passport.json 追加式状态账本与选择性 resume（不重跑已完成上游阶段）
-- subagent_action 以隔离子代理执行阶段并做 JSON Schema 校验
-- 提供 create_lightflows 技能把既有 SKILL.md 转为清单
+- operator_action 检查点：进程挂起（exit 2）、打印 JSON Schema 与 resume 命令
+- passport.json 追加式状态账本，resume 仅重跑失败子图
+- subagent_action 隔离子代理：可控上下文、toolset 与 JSON Schema 校验
+- repeat_until 循环在编译期静态展开为无环 DAG
 
 ## 适用场景
 
-- 把带副作用的多步骤 agent 流程固化为可恢复的 DAG
-- 在 agent 对话中途插入人工审核检查点
-- 为 SKILL.md 流程加入参数 schema 校验与安全重试
+- 为 agent 技能中多步有副作用的流程定义可执行的 DAG
+- 在关键步骤暂停等待人工审批后再继续执行
+- 失败的 stage 只重跑该子图，避免重复副作用
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7ea587e8c4a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1d1d40cb191e` · [字段定义](../../DATASET.md)*

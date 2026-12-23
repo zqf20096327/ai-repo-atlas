@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Picovoice/falcon) · 组织维护
 
-**端侧说话人分离引擎：本地识别音频中不同说话人及其时段**
+**给开发者本地离线做说话人分离的引擎**
 
-Picovoice 出品的设备端说话人分离（diarization）引擎，将音频切分并标注各说话人的发言时段，语音处理全程本地运行。跨平台提供 SDK：Python（pip）、C、Web（npm/yarn）、iOS（CocoaPods）、Android（Maven Central），覆盖 Linux/macOS/Windows、树莓派与移动/浏览器。使用需从 Picovoice Console 获取 AccessKey，且需联网向 Picovoice 许可服务器验证 AccessKey，账户有用量限制，超出需联系企业销售。
+Picovoice 出品的端侧说话人分离（diarization）引擎，对音频切分出不同说话人的片段并标注各自时段，全部语音处理在本地完成。提供 Python/C/Web/iOS/Android 多端 SDK 与对应 demo，跨 Linux/macOS/Windows/树莓派/移动端/浏览器运行。使用需从 Picovoice Console 获取 AccessKey，并联网向 Picovoice 许可服务器验证；试用后需联系企业销售调整用量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Picovoice 出品的设备端说话人分离（diarization）引擎，将音频�
 
 ## 能力要点
 
-- 说话人分离：识别音频中不同说话人及各自发言区间
-- 全部语音处理本地运行，不上传音频
-- 跨平台 SDK：Python/C/Web/iOS/Android，支持树莓派 3/4/5
-- v2.0.0 支持在 GPU 或多 CPU 核心上运行
+- 端侧说话人分离：切分音频并标识各说话人的时间区间
+- 跨平台：桌面/树莓派/Android/iOS/四大浏览器
+- 提供 Python、C、Web、iOS、Android 五类 SDK 与 demo
+- v2.0.0 起支持 GPU 或多核 CPU 运行
 
 ## 适用场景
 
-- 给会议或访谈录音做多人发言时段标注
-- 作为语音识别前置步骤区分说话人
-- 在无网络上传要求的隐私场景中本地处理音频
+- 对录音文件做多人说话段落的分离与标注
+- 在无云端依赖的本地流程中处理语音数据
+- 在移动端或浏览器应用内集成说话人分离功能
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9beeec23a0a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `641119938329` · [字段定义](../../DATASET.md)*

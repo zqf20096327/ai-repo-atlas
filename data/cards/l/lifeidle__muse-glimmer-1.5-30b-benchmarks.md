@@ -2,9 +2,9 @@
 
 ⭐ 37 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
-**Muse Glimmer 1.5 30B 本地推理基准数据集：83 组量化×硬件×引擎实测**
+**Muse Glimmer 1.5 30B 本地推理基准数据集：量化×硬件×引擎**
 
-以数据集形式收录 Muse Glimmer 1.5 30B（Meta 30B 模型）的本地推理基准：83 组运行数据（75 组社区/第一手、7 组官方/机构），每条带硬件/VRAM、量化、引擎三层标签，覆盖 NVIDIA/Apple/AMD/Intel Arc/Ascend NPU/TPU 等。提供三张图与按显存档位（16GB/24GB/32GB/48GB+/统一内存/服务器）的路由表，含 GGUF 保真度、DFlash-2 投机解码、INT4/NVFP4 QAT、llama.cpp/vLLM/MLX 速度对比；逐条数据在 BENCHMARKS.md 与 data.json 中给出来源与方法。配套在线 4D 选择器。
+收录 88 条（含 80 条社区/一手）本地推理基准数据，每条带硬件/VRAM、量化、引擎三类标签，覆盖 NVIDIA/AMD/Apple/Intel Arc/Ascend NPU/Google TPU/Tenstorrent 等平台与 llama.cpp、vLLM、MLX 等引擎。按 VRAM 档位（16GB/24GB/32GB/48GB+ 等）组织选型路线表，提供量化后估分、硬件查找图与在线 4D 选择器；每条数据注明来源与 SHA-256 一致性等条件，完整逐条数据在 BENCHMARKS.md。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 83 组带三层标签（硬件×量化×引擎）的运行数据，逐条标注来源
-- 按 VRAM 档位整理的推荐路由表（16GB 至 48GB+/服务器）
-- 覆盖 NVIDIA、Apple Silicon、AMD、Intel Arc、Ascend NPU、TPU、Tenstorrent 等平台
-- 聚合吞吐与单流速度分开统计，不混合计入
+- 88 条基准数据，每条带硬件×量化×引擎三元标签与来源
+- 按 VRAM 档位组织的选型路线表（16GB 至 48GB+、Mac 统一内存、服务器）
+- 覆盖 16 种引擎、12 个量化家族，含 GGUF 保真度与 NVFP4 QAT 数据
+- 提供在线 4D 交互选择器与逐条数据文件 BENCHMARKS.md
 
 ## 适用场景
 
-- 选购显卡前查询该模型在目标硬件上的实测速度
-- 按显存档位选择合适的量化等级与推理引擎
-- 查阅量化（GGUF/INT4/NVFP4）对质量与速度影响的逐条数据
+- 按自己的显卡 VRAM 档位查找该模型可用的量化与引擎组合
+- 对比不同硬件平台上该模型的单流解码速度
+- 查阅量化版本相对满血分数的方向性估计与保真度数据
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Muse Glimmer 1.5 30B Benchmark Matrix: Quantization x Hardware x Engine
-> L21: > 83 runs (75 community/first-hand, 7 official/institutional); each carries three tags L1 hardware/VRAM x L2 quanti
+> L21: > 88 runs (80 community/first-hand, 7 official/institutional); each carries three tags L1 hardware/VRAM x L2 quanti
 > L25: > Public "quant x hardware x engine" benchmarks for Muse Glimmer 1.5, using the same method as sister repos `lifeid
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `212146b978dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `522434b65686` · [字段定义](../../DATASET.md)*

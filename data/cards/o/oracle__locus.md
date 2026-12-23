@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · UPL-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
-**Oracle 出的多智能体编排 SDK：每个动作前置准入门**
+**Oracle 出品的多智能体编排 SDK，含动作准入门控**
 
-Python 编写的多智能体编排 SDK，围绕一个 Agent 类提供八种组合形态（管道、编排器、群集、移交、状态图、辩论、路由、A2A），并内置工具、记忆、RAG、护栏、OpenTelemetry 可观测性与 checkpoint 后端。核心机制是 admit() 准入门：所有有副作用的操作须通过 ControlPolicy 后才执行，记录哈希链审计轨迹。原生对接 OCI Generative AI 与 Oracle Database 26ai，其他模型后端均为可选 extra。Python 3.11–3.14，UPL-1.0 许可。
+Python SDK，提供单一 Agent 类与八种多智能体组合形态（流水线、编排器、群集、交接、状态图、辩论、认知路由、A2A），在每次关键动作前执行 admit() 准入门控并记录哈希链审计。工具、记忆、RAG、护栏、OpenTelemetry 可观测性内置于运行时；OCI Generative AI 与 Oracle Database 26ai 为一等集成（向量检索、检查点、长期记忆）。附带终端编码代理 Locus Code，Python 3.11–3.14，UPL-1.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Python 编写的多智能体编排 SDK，围绕一个 Agent 类提供八种组�
 
 ## 能力要点
 
-- admit()/approve() 准入门配合哈希链审计轨迹
-- 八种多智能体形态运行同一 Agent 类与事件流
-- OCI GenAI 模型 id 路由，新模型无需发版（day 0）
-- Oracle 26ai 向量搜索、checkpoint 与长期记忆内置
+- admit()/approve() 准入门控作用于每个关键动作，带哈希链审计记录
+- 八种多智能体形态共用同一 Agent 类与事件流
+- Oracle Database 26ai 原生 VECTOR 列 RAG、检查点与跨线程长期记忆
+- GSAR 接地推理：对每个声明判定 grounded/ungrounded 并按阈值重生成或弃答
 
 ## 适用场景
 
-- 退款、部署、授权等操作需人工审批后才执行
-- 通过一个 OCI 配置调用多家模型，无需逐家管理 key
-- 在 Oracle Database 26ai 上做文档 RAG
-- 对智能体做离线单测与攻击性评估并接入 CI
+- 退款、部署等敏感操作需人工审批后再执行的多智能体工作流
+- 基于自有文档在 Oracle Database 26ai 上构建 RAG 代理
+- 用本地模型（Ollama/vLLM/LM Studio）无 API key 运行代理
+- 将代理部署到 Kubernetes 或 serverless 并接入已有观测面板
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6:  One <code>Agent</code> class, eight ways to combine agents, Oracle Cloud underneath. Around the model, the agentic 
-> L162: |**Guardrails and the admission gate**|Input, output and tool-call guardrails, steering (LLM-as-judge), trace hygi
+> L1: Oracle Generative AI Multi-Agent Reasoning Orchestrator SDK · pip install locus-sdk · Built inside Oracle · github.c
+> L8:  Tools, memory, RAG, observability, guardrails, <code>admit()</code> in front of every consequential action. Pipelin
+> L120: Every shape runs the same `Agent`, emits the same events, and checkpoints to the same backends.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `28a6462a1670` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d37786d599e2` · [字段定义](../../DATASET.md)*

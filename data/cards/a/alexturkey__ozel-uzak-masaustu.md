@@ -2,9 +2,9 @@
 
 ⭐ 57 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alexturkey/ozel-uzak-masaustu) · 个人维护
 
-**面向非程序员、由 AI 代理逐步执行的远程桌面搭建教程（Tailscale+RustDesk）**
+**面向非开发者的 AI agent 引导 Windows 远程桌面搭建教程与脚本**
 
-一份土耳其语图文教程加 PowerShell 辅助脚本集合，教用户在不开放路由器端口、无固定 IP 的情况下，通过 Tailscale 组网并在其上运行 Windows Pro 内置远程桌面或 RustDesk，实现自有设备间的远程访问。写作对象为非软件开发者：用户把 AGENTS.md 交给 AI 代理（Claude Code/Codex/Cursor），代理按步骤执行且修改性操作需用户逐项确认，每步在 DURUM.md 记录证据。附防火墙自动回滚、只读预检查脚本与实测数据。仅覆盖 Windows 10/11。
+一份土耳其语的分步教程仓库：用 Tailscale 组建私有网络（UDP 打洞，不通则加密中继），其上按 Windows 版本选择内置远程桌面（Pro）或 RustDesk（Home），实现不开端口、无固定 IP 的自有设备间远程访问。配套 PowerShell 辅助脚本：只读预检查、连接方式证明、防火墙定时回滚与锁定等，默认 -DryRun，改动需 -Uygula。用户把 AGENTS.md 交给 Claude Code/Codex/Cursor 等 agent，agent 按步骤执行并在 DURUM.md 记录证据，改动操作需用户逐步确认。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AGENTS.md 驱动的分步 AI 代理执行流程，修改性操作需用户确认
-- kontrol.ps1 只读预检查：系统版本、服务、网络状态
-- 防火墙变更自带 N 分钟后自动回滚的安全网脚本
-- RustDesk/RDP 端口限定为仅经 Tailscale 访问的锁定脚本
+- Tailscale + RustDesk/内置 RDP 的免开端口组网方案，Windows 10/11
+- AGENTS.md 规则驱动 AI agent 分步执行，改动操作需用户确认
+- PowerShell 辅助脚本：只读预检、连接直连/中继判定、防火墙定时回滚
+- 两台设备的 agent 可经 Taildrop 互发消息与文件（köprü 桥接）
 
 ## 适用场景
 
-- 无公网 IP、不开端口的情况下从外部访问家中电脑
-- 让 AI 代理代为完成远程桌面组网配置
-- Windows Home 设备用 RustDesk 走 Tailscale 内网直连
+- 非技术用户想安全访问家中 Windows 电脑
+- 没有公网 IP 或不愿开路由器端口的远程办公
+- 让 AI agent 代为执行网络配置并逐步审批
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: **Tailscale + RustDesk ile port açmadan, kendi cihazların arasında özel uzak masaüstü. Yapay zekâ ajanınla adım adım
+> L5: İki Windows bilgisayarı **modemde port açmadan**, sabit IP olmadan, güvenle uzaktan kullanmak için adım adım rehber 
 > L6: Yazılımcı olmayanlar için yazıldı: rehberi kendi yapay zekâ ajanına (Claude Code, Cursor, Codex vb.) verirsin, ajan 
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3ad2e9e7c0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f5cc3ecddf98` · [字段定义](../../DATASET.md)*

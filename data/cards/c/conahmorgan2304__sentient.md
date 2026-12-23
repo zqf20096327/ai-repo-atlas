@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conahmorgan2304/sentient) · 个人维护
 
-**为 Home Assistant 多语音助手提供共享记忆与居家感知的组件**
+**给 Home Assistant 语音助手加共享记忆与家务规则的组件**
 
-Home Assistant 自定义集成，为多个 Assist 语音代理提供共享记忆、居家公告规则与学习功能：记忆可在侧边栏审查编辑，公告按所在房间送达并遵守静音时段与去重，支持 Telegram 与 Companion app 送达，可选学习例程并从设备历史中发现规律。使用用户在 Home Assistant 已配置的 AI provider，无需单独账号或 API key，每个功能独立开关。要求 Home Assistant 2025.10+，语音需兼容的 conversation agent，相机分析需 AI Task entity。
+Home Assistant 自定义集成：为多个 Assist 语音代理提供共享记忆（可查看、编辑、遗忘的家务事实与偏好）、按所在房间播报与静音时段等发言规则，并监视选定传感器读数，从设备历史中识别可采纳的例程建议。使用 Home Assistant 中已配置的 AI 提供商，无需单独账号或 API key；每项功能均有独立开关。需 Home Assistant 2025.10+，语音与摄像头分析需已配置的对话代理与 AI Task 实体。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Home Assistant 自定义集成，为多个 Assist 语音代理提供共享记忆
 
 ## 能力要点
 
-- 跨 Assist 代理共享记忆，可在侧边栏审查、编辑或遗忘
-- 公告按房间送达，遵守静音时段、去重与排队规则
-- 从设备历史学习模式并主动提供例程建议供采纳
-- Mind 页与 What leaves the house 展示学习内容与外发 AI 请求
+- 多个 Assist 代理共享同一份记忆与工具
+- 按房间活动选择播报位置，支持静音时段与去重
+- 从选定设备历史中学习例程并以建议形式供采纳
+- 通过 Marketplace/HACS 安装，含设置向导与 Setup doctor 自检
 
 ## 适用场景
 
-- 多个语音助手共享同一份家庭记忆与规则
-- 让提醒只在你所在的房间播报
-- 用 Telegram 按钮确认 Sentient 的提问
-- 从门、窗、加热等读数中发现异常与例程
+- 让家里所有语音助手共享同一套记忆和家务规则
+- 提醒只在当前所在房间播报而不打扰全屋
+- 从摄像头画面提问并结合 Frigate 事件建立监视
 
 ## 场景标签
 
- · 领域:智能家居
+`语音 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The household brain for Home Assistant: it remembers, speaks in the right room and notices what's going on.**
 > L13: Assist agents with Sentient enabled share the same memories and tools, and automations can use the same speech rule
+> L77: **Requirements.** Home Assistant **2025.10 or newer**. For voice, configure a compatible Home Assistant conversatio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `89a5bed85490` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9ca4db6e24fa` · [字段定义](../../DATASET.md)*

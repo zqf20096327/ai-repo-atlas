@@ -1,10 +1,10 @@
 # Palm1r/llmqore
 
-⭐ 61 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护
+⭐ 61 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护 · 中文 README
 
-**给 Qt/C++ 开发者接入 LLM、MCP 与编码代理的库**
+**给 Qt C++ 开发者的 LLM 接入与 MCP 客户端/服务器库**
 
-LLMQore 是一个 Qt/C++ 库，为云和本地语言模型提供统一的 REST API 客户端：流式回复、图像输入、token 用量跟踪、请求取消，以及把 C++ 函数注册为模型可调用的工具。同时实现 MCP 客户端与服务器（stdio 与 Streamable HTTP），附带独立命令行工具 MCP Bridge，用于在 HTTP 与 stdio 之间转换并合并多个 MCP 服务器的工具；另含 ACP host，可让 Qt 编辑器以独立进程方式连接 Claude Code、Codex 等编码代理。需要 C++20 编译器、CMake 3.21+ 与 Qt 5.15 或 6.5+（Core/Network/Concurrent），通过 CMake FetchContent 引入，MIT 许可。
+Qt/C++ 语言模型接入库，覆盖云端与本地模型调用、MCP 客户端与服务器、ACP 编码代理宿主三种能力，可独立使用。提供统一的 Qt 信号流式回复接口、工具调用（C++ 函数注册、执行前审批）、推理块解析与回放，以及 MCP Bridge 独立命令行工具（多服务器工具聚合、HTTP 与 stdio 互转）。需 C++20 编译器、CMake 3.21+ 与 Qt 5.15/6.5+，通过 FetchContent/Conan/vcpkg 集成；MIT 许可。DeepSeek 与 Qwen 适配已标记废弃且未跑集成测试。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ LLMQore 是一个 Qt/C++ 库，为云和本地语言模型提供统一的 REST A
 
 ## 能力要点
 
-- 统一客户端类覆盖 Anthropic、OpenAI、Google AI、Ollama、Mistral、llama.cpp，含流式、工具调用、图像输入与推理块回放
-- MCP 客户端与服务器双端实现，支持 stdio 与 Streamable HTTP，可导入 Claude Desktop mcpServers 配置
-- 独立命令行工具 MCP Bridge：合并多服务器工具为一个端点，HTTP 与 stdio 互转
-- ACP host：以独立进程托管 Claude Code/Codex 编码代理，处理权限与未保存编辑
+- 8 个 provider 客户端类，流式/工具调用/图像输入/推理解析逐项标注
+- MCP 客户端与服务器双端实现，支持 stdio 与 Streamable HTTP
+- MCP Bridge 独立 CLI：聚合多服务器工具并在 HTTP 与 stdio 间转换
+- ACP 宿主：在 Qt 编辑器中接入 Claude Code、Codex 等编码代理
 
 ## 适用场景
 
-- 在 Qt Widgets/Qt Quick 应用里加聊天面板或工具调用
-- 让 Qt 应用接入现有 MCP 服务器或把自己的工具发布为 MCP 服务器
-- 给自研编辑器接 Claude Code/Codex 等编码代理
-- 用本地 Ollama 模型免 API key 跑示例
+- 在 Qt Widgets/Qt Quick 应用中接入大模型对话与流式回复
+- 让模型调用自有 C++ 工具函数（查文档、查数据库）
+- 把应用发布为 MCP 服务器共享工具、资源和提示词
+- 在自有编辑器中通过 ACP 托管编码代理会话
 
 ## 场景标签
 
-`模型网关` `Agent 框架` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: LLMQore is a Qt/C++ library for cloud and local language models, MCP clients
-> L23: - **Tool calling** — Let a model call your C++ functions to
-> L44: ## Supported providers
+> L21: - **LLM REST API** — Stream replies into a chat panel, send
+> L26:  own tools, resources and prompts through the Model Context Protocol.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `dc506af73d2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d57a1b72ad20` · [字段定义](../../DATASET.md)*

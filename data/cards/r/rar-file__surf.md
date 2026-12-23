@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rar-file/surf) · [官网](https://surf.rar.md) · 个人维护
 
-**自托管 AI 聊天客户端：网页 UI 与终端 CLI，多模型接入**
+**自托管 AI 聊天客户端：浏览器/终端与本地或云端模型对话**
 
-本地优先的自托管 AI 聊天应用，提供 Flask 网页界面与终端 CLI。支持 Ollama、Anthropic、OpenAI、OpenRouter 及 OpenAI 兼容端点，可在对话中切换 provider。内置 DuckDuckGo 免 key 搜索、基于 Playwright 与视觉模型的浏览器自动化 agent、全局/会话两级持久记忆、对话摘要、Markdown 技能扩展系统、分析面板，并可将搜索能力以 MCP Server 形式暴露给 Claude Desktop。浏览器自动化与研究流等高级功能仍标注为演进中；需 Python 3.10+，本地模型依赖 Ollama，搜索与 agent 依赖 Chromium。
+运行在本机上的自托管 AI 聊天客户端，提供 Web UI 与终端 CLI 两种界面，聊天记录以明文文件存于本地 .surf/ 目录。模型侧支持 Ollama 本地运行，或使用 OpenAI/Claude/OpenRouter API key，任何兼容 OpenAI API 的服务均可接入。功能包括回答前联网检索并展示来源页面、自然语言驱动的浏览器自动化 agent、跨会话记忆（可删除）、以及基于 skills/ 目录 SKILL.md 文件的可扩展技能（内置 5 个，共 35 个槽位）。需 Python 3.10+，Mac/Linux 用 bash 脚本启动，Windows 用 bat 脚本启动。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 provider 聊天，支持对话中 /provider 切换
-- DuckDuckGo 搜索无需 API key，Playwright 驱动页面抓取
-- 视觉驱动的浏览器 agent（截图→决策→点击/输入/滚动）
-- Markdown 技能系统与 MCP Server 搜索工具暴露
+- 支持 Ollama 本地模型与 OpenAI/Claude/OpenRouter API，兼容任何 OpenAI API 服务
+- 浏览器自动化 agent：英文自然语言下达任务，真实浏览器操作页面
+- 回答前联网检索并展示来源页面
+- SKILL.md 文件格式自定义技能，聊天/记忆/密钥以本地明文文件存储
 
 ## 适用场景
 
-- 在一个自托管界面里切换试用本地与云端模型
-- 让 agent 打开浏览器自动执行网页操作任务
-- 带持久记忆与引用的联网研究问答
+- 在本机私有环境下与多种模型聊天，聊天记录不出本地
+- 给 agent 一个英文任务让它自动操作浏览器完成
+- 接入已有的 OpenAI 兼容 API 服务作为聊天前端
 
 ## 场景标签
 
-`聊天机器人` `浏览器自动化` `网页抓取` · 领域:效率与自动化
+`聊天机器人` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: **A self-hosted AI chat with a sleek web UI and a rich terminal CLI.**
-> L19: - Multi-provider chat via Ollama, Anthropic, OpenAI, OpenRouter, and compatible endpoints
-> L41: Ollama (local), Anthropic Claude, OpenAI GPT, OpenRouter, or any OpenAI-compatible endpoint. Switch mid-conversatio
+> L3: surf is an AI chat that runs on your own machine. Pick any model and talk to it in your browser or your terminal. Yo
+> L9: - **Any model you like.** Run one on your own machine with Ollama, or bring a key for OpenAI, Claude or OpenRouter. 
+> L11: - **Drives a browser.** Give it a job in plain English. It opens a real browser, looks at the page and works throug
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `30253a1c73c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1f1d34cc5a98` · [字段定义](../../DATASET.md)*

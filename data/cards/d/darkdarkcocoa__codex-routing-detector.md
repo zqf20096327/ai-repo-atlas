@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkdarkcocoa/codex-routing-detector) · [官网](https://github.com/darkdarkcocoa/codex-routing-detector/releases/latest) · 个人维护
 
-**检测 Codex 请求实际由哪个模型响应的 Windows 工具**
+**检测 Codex 请求实际由哪个模型应答的 Windows/CLI 工具**
 
-面向使用 OpenAI Codex（CLI 或 Desktop）的用户：向服务器发起探测请求，读取服务端响应中的 model 字段，判断实际服务模型与请求模型是否一致，输出 ok/rerouted/unsupported/error 等判定。提供单次 Check（约 30 秒）、基于本地代理的实时监听（逐条显示会话回复的模型名）、以及 mitmproxy 抓包的 Wire mode；支持命令行参数（模型、重复次数、JSON 输出）与退出码用于自动化。数据仅保存在本地临时目录，依赖已登录 ChatGPT 的 Codex CLI。
+面向 Codex CLI/Desktop 用户的模型路由检测工具：向服务器发送探针请求，读取响应对象中的 model 字段，对比请求模型与实际应答模型，输出 REROUTED/ok/UNSUPPORTED 等判定；提供单次 Check、实时监控自身 Codex 会话的 Live monitor、以及基于 mitmproxy 的 Wire mode 三种方式。支持重复探测、控制模型对照、JSON 报告与退出码供脚本使用。需要已用 ChatGPT 账号登录的 Codex，数据仅保留在本机。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 读取服务端 response.model 字段判定实际服务模型（rerouted/ok/unsupported 等六种判定）
-- 实时监听：内置本地 CONNECT 代理逐条展示会话回复的模型名
-- Wire mode 通过 mitmproxy 与临时证书在包层面取证
-- 支持命令行探针、重复运行、JSON 报告与退出码
+- 读取服务器响应中的 response.model 字段判断实际应答模型
+- Live monitor 通过本地代理逐条监听 Codex CLI 会话
+- 支持重复探测、控制模型对照与 JSON/文本证据导出
+- 提供 Windows exe 与 Python 3.8+ 两种运行方式
 
 ## 适用场景
 
-- 核查自己调用的 Codex 模型是否被静默替换
-- 会话过程中持续监听每条回复实际来自哪个模型
-- 生成包含响应 ID 与时间戳的报告用于提交问题
+- 怀疑请求的模型被静默替换时进行验证
+- 长期监控自己的 Codex 会话中的模型路由
+- 生成可上报的路由异常报告（含响应 id 与时间）
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/监控
 
 ## 证据(README 行号)
 
 > L21: Codex always *says* it's using the model you picked. This app asks the **server** instead, and
-> L31: - 👀 **Live monitor**: watches your own Codex CLI session as you work, reply by reply, at no extra cost.
 > L159: **Check** runs the real `codex exec` with
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `5f0379dcc06b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `531cdf1c4350` · [字段定义](../../DATASET.md)*

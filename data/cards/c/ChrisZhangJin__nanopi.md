@@ -2,15 +2,15 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ChrisZhangJin/nanopi) · 个人维护 · 中文 README
 
-**面向老旧/低配 Linux 的静态 Rust 编码 agent CLI**
+**给老旧/低配 Linux 机器用的 ~4 MB 静态编译 agent CLI**
 
-nanopi 是从 Pi 移植的 Rust 编码 agent CLI，打包为约 4 MB 静态二进制（UPX 后 1.6 MB），无 Node/Python 运行时依赖，覆盖 glibc 2.12+（CentOS 6）与 musl 静态构建（Alpine 等）。提供 OpenAI 兼容端点与原生 Anthropic 接入、流式工具调用（read/write/edit/bash）、JSONL 会话、ratatui TUI、Agent Skills、hooks 协议、-p 非交互模式，预编译目标含 linux-x86_64、aarch64、Android、macOS、Windows 及 wasm 插件变体。
+从 Pi 移植的 Rust 编码 agent 命令行工具，以单个约 4 MB 的静态二进制分发，面向没有 Node/Python 运行时的旧服务器与低资源设备（Alpine、CentOS 6 等）。提供流式工具调用（read/write/edit/bash）、ratatui TUI、JSONL 会话存储与按天/按容量修剪、SKILL.md 格式的 Agent Skills、Claude Code 协议风格的 hooks、-p 非交互模式及后台会话管理。通过 OpenAI 兼容端点或原生 Anthropic 接入模型，支持预编译二进制或从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ nanopi 是从 Pi 移植的 Rust 编码 agent CLI，打包为约 4 MB 静态二�
 
 ## 能力要点
 
-- 单文件静态二进制，无 Node/Python/包管理器依赖
-- OpenAI 兼容端点（DeepSeek、ollama、vLLM 等）加原生 Anthropic，config.toml 显式选择
-- 流式工具调用 read/write/edit/bash，ratatui TUI 实时渲染
-- JSONL 会话、Claude Code 协议 hooks、SKILL.md 技能发现
+- 单文件静态 musl 二进制（~4 MB，UPX 后 1.6 MB），无运行时依赖
+- 任意 OpenAI 兼容端点 + 原生 Anthropic，config.toml 中显式指定 provider/api_kind
+- JSONL 追加式会话文件，按 keep_days 与 max_total_mb 自动修剪
+- SKILL.md 发现与 /skill:name 展开，Claude Code 协议 hooks，-wasm 插件变体
 
 ## 适用场景
 
-- 在 CentOS 6 老服务器或 Alpine 容器里跑编码 agent
-- 用 scp 部署到无法 npm install 的机器
-- 在树莓派或 Android Termux 上进行终端编码会话
+- 在 CentOS 6/Alpine 等无现代运行时的服务器上跑编码 agent
+- 在树莓派或 Android (Termux) 等低资源设备上使用 CLI agent
+- 需要无需 npm install 的单文件分发编码工具
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ nanopi 是从 Pi 移植的 Rust 编码 agent CLI，打包为约 4 MB 静态二�
 
 > L5: A coding-agent CLI you can `scp` onto a box that has no runtime —
 > L35: - 🔌 **Multi-provider** — any OpenAI-compatible endpoint (DeepSeek, ollama, vLLM, …) plus native Anthropic; `provide
+> L36: - 🛠 **Streaming tool calls** — `read` / `write` / `edit` / `bash`, rendered live in a ratatui TUI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `eff6d5448365` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `50ccdb6be6f7` · [字段定义](../../DATASET.md)*

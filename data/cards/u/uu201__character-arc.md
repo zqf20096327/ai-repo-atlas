@@ -2,9 +2,9 @@
 
 ⭐ 623 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/uu201/character-arc) · 个人维护 · 中文 README
 
-**面向小说创作者的 AI 写作桌面应用，管理设定与章节**
+**给小说创作者的本地优先 AI 写作桌面工作台**
 
-CharacterArc（弧光）是基于 Electron + Vue 3 的桌面写作工作台，围绕小说项目组织设定、角色关系、剧情大纲与章节正文。数据保存在本机 SQLite，本地优先、项目隔离。AI 部分提供章节润色、续写、初稿流程、伏笔识别、长篇检索核对等能力，按任务匹配内置/项目级 Skill 包（共 30 个），并支持 Agent Loop 循环调度。通过 Codex CLI、OpenAI 兼容接口或 Anthropic 协议接入多个模型服务，需 Node.js 18+ 与 pnpm 从源码构建运行。
+基于 Electron + Vue 3 的小说创作桌面应用，围绕项目组织设定资产（世界观/角色/组织/关系图谱）、剧情大纲、章节写作与 AI 协作。数据存本机 SQLite，本地优先；AI 侧按任务匹配内置/项目级 Skill 包（内置 3 组共 30 个），支持 Agent Loop 调度、章节初稿流程、推理字段隔离与流式生成，另提供封面 Prompt 与图像生成预览。安装需 Node.js 18+ 与 pnpm，支持 Windows/macOS 打包。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ CharacterArc（弧光）是基于 Electron + Vue 3 的桌面写作工作台，�
 
 ## 能力要点
 
-- 30 个内置 Skill 覆盖长短篇写作、拆文、润色、去 AI 味等任务
-- 章节初稿流程：备忘→初稿→审计→自动修复，按步骤可配置
-- 支持 Codex CLI 免 API Key 接入，及 OpenAI/Anthropic 双协议多厂商接口
-- 长篇检索与核对：按章节范围追踪人物/道具出现、核对时间线与伏笔
+- 项目隔离与本地 SQLite 存储，数据不上传第三方
+- 内置 30 个 Skill，按任务自动匹配并支持 Agent Loop 调度
+- 多厂商接入：Codex CLI、OpenAI 兼容接口与 Anthropic 协议
+- 章节向量索引支持的语义检索与长篇一致性核对
 
 ## 适用场景
 
-- 网文作者在桌面端集中管理多部小说的设定与章节
-- 按大纲生成章节初稿并逐步润色去 AI 味
-- 为番茄、起点等平台生成封面 Prompt 与预览图
-- 导入参考作品拆解风格并沉淀到知识库
+- 长篇小说项目集中管理设定、伏笔与章节进度
+- 按大纲节点生成并润色章节初稿
+- 生成番茄、起点等平台的封面 Prompt 并预览图像
 
 ## 场景标签
 
-`AI 写作` `知识库管理` · 领域:内容生成
+`AI 写作` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L28: CharacterArc（弧光）不是"只会对话的 AI 壳子"，而是一套围绕小说项目组织、章节写作与 AI 协作搭起来的桌面工作台。
-> L40:  AI 调用可按任务自动匹配内置 / 项目级 Skill 包，并支持 Agent Loop 调度。
 > L43:  支持 Codex CLI、OpenAI 兼容接口（DeepSeek、通义千问、智谱、Kimi、SiliconFlow、Ollama 等）和 Anthropic 协议（官方及中转站）。
+> L28: CharacterArc（弧光）不是"只会对话的 AI 壳子"，而是一套围绕小说项目组织、章节写作与 AI 协作搭起来的桌面工作台。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a581a483de5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `702bf0b085de` · [字段定义](../../DATASET.md)*

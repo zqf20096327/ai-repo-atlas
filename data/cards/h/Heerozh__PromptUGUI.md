@@ -1,16 +1,16 @@
 # Heerozh/PromptUGUI
 
-⭐ 96 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Heerozh/PromptUGUI) · 个人维护 · 中文 README
+⭐ 96 · C# · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Heerozh/PromptUGUI) · 个人维护
 
-**面向 Code Agent 的 Unity uGUI 框架：用文本描述直接生成界面**
+**让 Code Agent 直接生成 Unity uGUI 界面的 UI 框架**
 
-一个面向 Code Agent / LLM 的 Unity UI 框架，支持 Unity 2022.3+ / Unity 6+。核心机制：提供极简 XML 描述语言 .ui.xml 与像素图风格 Sprite 描述语言 .pxl，由运行时解析器转译为 uGUI 层级与 Sprite 图像，目标是免去人工切图流程；无需生图模型即可由 Agent 从文字描述绘制 UI 素材。附带热重载、响应式布局、手柄导航、自动 i18n（调用 OpenAI 兼容模型翻译）、Addressables 热更、Router 深链等。通过 UPM git URL 或 Claude Code 提示词安装，手动安装需 DotNet SDK 10、NuGetForUnity、R3、LitMotion 等前置依赖。
+面向 Unity 2022.3+/Unity 6+ 的 uGUI 框架，通过自研的 .ui.xml 与 .pxl 文本描述语言和运行时解析器，将描述翻译为 uGUI 层级与 Sprite 图像，目标是免除人工切图、由 Code Agent 直接产出最终视觉效果。框架提供热重载、响应式布局、XSD 语法校验 CLI、手柄/键盘导航、Addressables 热更、模态对话框与 Router 等功能；i18n 模块自动提取文本并交由 OpenAI 兼容模型翻译。安装走 Unity UPM git URL，并需配置 .NET SDK 等前置依赖及 Agent Skills 文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- .ui.xml / .pxl 文本描述语言由运行时解析为 uGUI 层级 + Sprite 图像
-- 无需生图模型，Code Agent 可从文字描述直接产出 UI 素材并调整风格
-- 自动 i18n：提取文本发送至 OpenAI 兼容模型翻译，支持人工注释回传上下文
-- 附带面向 Claude Code / Codex 等 Agent Skills 规范的技能文件
+- .ui.xml/.pxl 描述语言 + 运行时解析器翻译为 uGUI 结构
+- 自动 XSD Schema 校验 + 内置语法检查 CLI，支持热重载
+- 自动提取 UI 文本并调用 OpenAI 兼容模型完成翻译
+- 支持 Addressables 按需下载/热更与手柄键盘导航
 
 ## 适用场景
 
-- 让 Code Agent 按 Figma 或截图直接生成 Unity 界面，跳过切图流程
-- 通过热重载与 UI Preview 快速迭代 UI 布局
-- 为游戏做多语言界面并按语言按需下载资源
+- 让 Claude Code/Codex 等 Agent 按描述直接生成 Unity 游戏界面
+- 无需生图模型，用文本描述让 Agent 绘制像素风 UI 图像
+- 游戏 UI 的多语言一键翻译与热更下发
 
 ## 场景标签
 
- · 领域:游戏开发/UI 框架
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: A UI Framework friendly to Code Agents, aiming to bypassing manual asset slicing by generate final visual results di
-> L7: It provides an extremely concise UI description language `.ui.xml` & `.pxl` , and a runtime parser that translates i
-> L26:  - No image-generation model required — a Code Agent can draw UI art and adjust its style straight from text descri
+> L45:  - Sends the strings (with surrounding context) to any OpenAI-compatible model for translation; source text may fre
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `526910afb48d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `78d32430b6fb` · [字段定义](../../DATASET.md)*

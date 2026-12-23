@@ -2,45 +2,45 @@
 
 ⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
-**自托管的本地优先多租户 RAG 服务器，为文档提供检索与答案**
+**自托管 RAG 服务器：为文档检索与引用回答提供多集合管理后端**
 
-以服务器形式运行的自托管检索增强生成后端：上传或读取本地文件夹中的文档（TXT/PDF/DOCX 等十余种格式，可选 OCR），内置 EmbeddingGemma 嵌入模型、可选重排序器与混合检索，通过 REST API、MCP 协议向应用、脚本或 AI 助手返回带来源的片段；可选接入任意 OpenAI 兼容聊天模型生成基于文档的答案。面向企业团队、开发者与个人用户，提供 Web 管理面板、用户角色、访问密钥与审计日志，向量可存于 Chroma、PostgreSQL、Qdrant 或 Weaviate，Apache-2.0 许可。
+LLM 无关的自托管检索服务器：上传或就地读取本地文件夹中的文档（TXT/PDF/DOCX/PPTX/EPUB/图片 OCR 等），建立向量索引，供应用、脚本或 AI 助手通过 REST API 或 MCP 检索最相关片段。内置 EmbeddingGemma 嵌入模型、可选重排序器与混合检索；可接任意 OpenAI 兼容聊天 API 生成基于文档的答案（可选）。支持多集合、用户角色、审计日志，向量库可选 Chroma/PostgreSQL/Qdrant/Weaviate，docker compose 一条命令启动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 collection 管理，每个 collection 可配独立嵌入模型与访问密钥
-- 内置 EmbeddingGemma 嵌入模型与可选多语言重排序器，CPU 上运行
-- 支持 OCR（Tesseract）读取扫描 PDF 与图片，最多五种语言
-- 通过 REST API 与 MCP 协议接入应用和 AI 助手
+- 多集合管理，每集合独立文档、索引与嵌入模型
+- 内置 EmbeddingGemma CPU 嵌入，可选 Tesseract OCR（最多五语言）
+- MCP 工具接口供 Claude Code、Cursor 等助手检索集合
+- REST API + OpenAPI 文档 + 网页聊天组件与访问密钥
 
 ## 适用场景
 
-- 在企业服务器上对手册、政策、产品文档做检索问答
+- 在自家服务器上为手册、政策、支持文档建立检索与问答
 - 为聊天机器人或内部工具提供文档检索后端
-- 让 AI 助手或 agent 通过 MCP 检索本地文档库
-- 个人在本地电脑搜索自己的文档收藏
+- 在本地电脑检索个人文档库
+- 把文档接入 AI 助手或 agent 作为检索工具
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `文档问答` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L1: RAGStation: a self-hosted, LLM-agnostic RAG server with easy multi-collection management and a web admin panel
 > L5: An LLM-agnostic retrieval server that finds the evidence in your documents. Run it on your own computer or server an
-> L25: - **Written answers, grounded in your documents (Optional).** Connect any OpenAI-compatible chat model; answers use
-> L35: - **Users and roles.** Sign-in with viewer, operator and admin roles, a one-time setup code for the first admin, pr
+> L32: - **Search from AI assistants (MCP).** Assistants that speak the Model Context Protocol — Claude Code, Cursor, VS C
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2ec57589dedb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `577d35197f08` · [字段定义](../../DATASET.md)*

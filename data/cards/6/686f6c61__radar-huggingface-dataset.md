@@ -1,10 +1,10 @@
 # 686f6c61/radar-huggingface-dataset
 
-⭐ 28 · Python · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护
+⭐ 28 · Python · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护 · 中文 README
 
-**西班牙语编目的 HuggingFace 模型开放数据集，含指标与下架档案**
+**面向数据分析者的 HuggingFace 模型开源数据集：元数据、许可分类与中文档案**
 
-作为给谁解决什么的补充：面向数据科学与模型生态研究者，解决 Hugging Face API 只能查'当下状态'、无法回溯历史与下架记录的问题。
+由 HF//RADAR 自动生成的版本化数据仓库，每日更新三次，覆盖 250,626 个 Hugging Face 模型：规范化元数据、三组分类的许可、每日点赞/下载时间序列、被移除模型（tombstones）与改名记录，并为每个模型生成西班牙语技术档案（92% 有英语翻译）。提供 Parquet 六表、按模型的 JSON/MD 文件、bulk JSONL 与 manifest（含 SHA-256）四种消费方式。限制：档案由语言模型撰写可能含错，指标序列最长 180 天窗口，非全 hub 镜像。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 244,279 个模型的元数据与 license_family 三类许可证分类
-- 560 万点每日指标序列（likes/30天下载/趋势分）
-- tombstones 与 renames 表保留 hub 下架与改名记录
-- 每个模型的西语技术卡片，92% 有英文版，数据每日三次增量更新
+- 六张 Parquet 表含 580 万+ 指标点的时间序列
+- 保留 21,284 个已从 hub 移除的模型记录及其移除模式
+- 每个模型附西班牙语技术档案，字段含 parameters、context_length
+- 每日三次增量更新，版本化 release 可复现分析
 
 ## 适用场景
 
-- 用 DuckDB 分析 Hugging Face 上 GGUF 模型的下载趋势
-- 追踪某个模型被从 hub 移除或改名的历史
-- 按 license_family 过滤开源许可证模型做统计研究
-- 用 pandas 批量读取模型元数据与参数量
+- 用 pandas/DuckDB 分析 Hugging Face 模型生态的许可与规模分布
+- 追踪某个模型被移除或改名的历史
+- 筛选最近 7 天下载增长最多的 GGUF 模型
 
 ## 场景标签
 
- · 领域:AI 生态/开放数据
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10: Dataset abierto y versionado sobre los modelos que se publican en Hugging
-> L16: Lo genera **HF//RADAR**, un radar
-> L65: |**Tablas Parquet**|Hugging Face y release `latest`|Análisis con pandas, DuckDB, Polars o `datasets`. Lo recomendad
+> L48: La API de Hugging Face responde cómo está un modelo hoy. Este dataset permite
+> L196: - **Fichas.** Las redacta un modelo de lenguaje a partir de la model card y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `467d0681ec29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `16ab61eba855` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # cresohq/cresoedit
 
-⭐ 44 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
+⭐ 44 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护 · 中文 README
 
-**macOS/Linux 原生代码编辑器，内置多个 AI 编码 agent**
+**内嵌多个 AI 编码代理的跨平台原生代码编辑器**
 
-用 Rust 与 GPUI 编写、GPU 渲染的代码编辑器，非 Electron 且非 VS Code fork。除常规编辑能力（Quick Open、多光标、Git、终端、SSH 远程项目、19 套主题）外，内置统一的聊天界面接入九个 agent CLI（Codex、Claude Code、Cursor Agent、OpenCode、Copilot、Qwen Code、Pi、Grok 等），可在对话中切换 provider 与账号；Creso Pilot 按 `agent:ready` 标签逐个处理 GitHub issue 并产出 PR，支持 provider 回退、定时任务、离线 Whisper 语音输入与手机端 Remote Companion。无遥测，GPL-3.0。
+以 Rust/GPUI 编写、GPU 渲染的代码编辑器，提供 Linux/macOS/Windows 安装包。核心机制是通过 ACP/CLI 接入九个编码代理（Codex、Claude Code、Cursor、OpenCode、Copilot、Qwen Code、Grok 等），在统一聊天 UI 中切换提供方与账户；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并生成 PR，含提供方回退、PR 审查/合并、CI 查看与手机端远程控制。无遥测，GPL-3.0。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个聊天 UI 接入九个 agent CLI，对话中可切换 provider 与账号
-- Creso Pilot：按标签队列处理 GitHub issue，结束产出 PR，支持 provider 回退
-- 离线 Whisper 语音输入（可下载至 Large Turbo 模型）与定时消息
-- Remote Companion：QR 配对手机远程控制，默认关闭、不开端口
+- 一个聊天 UI 接入九个代理 CLI，可中途切换提供方或账户
+- Creso Pilot：自动处理 agent:ready issue 并产出 PR，含提供方回退
+- Remote Companion：手机端查看/控制代理会话，默认关闭、一次性配对码
+- Rust/GPUI 原生实现，无 Electron，后台执行文件 I/O、索引与 Git
 
 ## 适用场景
 
-- 在同一个窗口里并排使用 Claude Code 和 Codex 处理代码任务
-- 给 issue 打上 agent:ready 标签让 Pilot 自动逐个完成并开 PR
-- 在手机上查看 agent 对话、审批工具权限并控制 Pilot
-- 需要非 Electron 的原生编辑器并保留 Git/SSH/终端工作流
+- 在同一编辑器中使用多个 AI 编码代理并对比其改动
+- 把带标签的 GitHub issue 批量交给代理实现为 PR
+- 通过手机远程批准代理的工具权限与计划
 
 ## 场景标签
 
-`编码 Agent` `语音识别` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  Run Claude Code and Codex side by side in a native code editor for Linux and macOS.
-> L41: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
-> L42: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
+> L5:  One editor. Multiple AI agents.
+> L7:  Run Claude Code and Codex side by side in a native code editor for Linux, macOS, and Windows.
+> L43: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
+> L44: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `073c32c9c160` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1183c1ef9c5b` · [字段定义](../../DATASET.md)*

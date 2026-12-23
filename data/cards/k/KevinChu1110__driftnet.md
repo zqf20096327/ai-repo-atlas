@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KevinChu1110/driftnet) · [官网](https://kevinchu1110.github.io/driftnet/) · 个人维护 · 中文 README
 
-**把群聊里分享的链接抓取、摘要并归档为本地可搜索知识库**
+**群聊链接的本地收纳与摘要工具：抓取、归档、可搜索**
 
-driftnet 是一个本地优先的链接收集与整理工具：用户在群聊（LINE/Slack/Discord/Telegram）、浏览器、命令行或通过 agent 丢入链接，工具追踪到链接真正指向的项目，生成用户语言的一句话摘要并按用户文件夹结构归档，存入本地 SQLite 目录，支持全文检索（含中文）。不配置模型时链接仍保存为未分类状态，agent 可经 MCP 读取并改写笔记。要求 Node.js 22.13+，支持 npx 单命令、源码、Docker 运行，并有桌面应用与 PWA 形态。
+driftnet 是一个本地运行的链接收藏与整理工具：从群聊机器人（LINE/Slack/Discord/Telegram）、Chrome 扩展、命令行或书签导入中捕获链接，追踪到其真正指向的项目，生成分语言摘要卡片，存入带全文检索（含中文）的本地 SQLite 目录。无模型时链接仍保存（归入 Other），由 AI agent 经 MCP 补写摘要。本地优先，MIT 许可，提供 web、桌面应用与移动 PWA 形态。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ driftnet 是一个本地优先的链接收集与整理工具：用户在群聊�
 
 ## 能力要点
 
-- 多入口抓取：Chrome 扩展、聊天机器人、PWA Share Target、CLI、HTTP 调用
-- 本地 SQLite 目录与全文搜索（含中文），数据留在本机，可导出 Markdown/Obsidian/Notion
-- MCP 提供 15 个工具，agent 可读写同一目录；兼容 Claude Code 插件、Gemini CLI 扩展
-- 任意模型或无模型均可运行；来源声誉学习与 prompt injection 防护
+- 多入口捕获：聊天机器人、Chrome 扩展、PWA 分享、CLI、HTTP
+- MCP/OpenAPI/webhook 让 agent 读写同一目录
+- 本地 SQLite 存储，UI 与机器人回复支持 6 种语言
+- 支持无模型运行，可选 Ollama 本地模型保持处理在本地
 
 ## 适用场景
 
-- 把群里随手转发的文章和仓库沉淀成可搜索的本地收藏夹
-- 团队/家庭群聊用机器人自动归档每日分享的链接
-- 让 Claude Code 等 agent 通过 MCP 检索和保存共享链接记忆
+- 把群聊里转发的工具和文章自动归档成可检索卡片
+- 迁移 Pocket/Omnivore/Raindrop 的旧书签并整理
+- 让 AI agent 通过 MCP 搜索和写入同一份链接库
 
 ## 场景标签
 
-`聊天机器人` `知识库管理` · 领域:对话与助手
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L24: **driftnet is the net you leave in that current.** Drop links in a group chat (LINE, Slack, Discord,
+> L29: and works with any model, or none.
 > L164: - 🧩 **Any model or none, and it stays yours.** A free local model through Ollama, a Claude or Gemini subscription 
-> L47: Your browser opens **http://localhost:8787** (*localhost* means "this machine"; nobody else can see it). Go to **⚙ 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `571d760e9cb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ee901a8736ec` · [字段定义](../../DATASET.md)*

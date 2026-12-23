@@ -1,10 +1,10 @@
 # The-Flash-7/open-note
 
-⭐ 63 · Dart · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/The-Flash-7/open-note) · [官网](https://opennote.zsdn.net) · 个人维护 · 中文 README
+⭐ 63 · Dart · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/The-Flash-7/open-note) · [官网](https://opennote.zsdn.net) · 组织维护 · 中文 README
 
-**给个人用户的本地优先智能笔记应用：笔记管理+可溯源问答+能动手的 Agent**
+**本地优先的智能笔记 Agent 应用：检索引用、多Agent、音视频转笔记**
 
-基于 Flutter 的跨平台（macOS/Windows/Linux）笔记应用，支持 Markdown/纯文本/代码三种格式、分类标签、全文搜索与 PDF 导出。核心机制包括：问答模式只读访问本地知识库、逐段标注来源；Agent 模式提供原生工具调用、需求契约、上下文压缩与多 Agent 委派，高风险操作默认需确认；知识库采用 FTS5 中文二元组、本地 ONNX 向量与 RRF 融合，引擎缺失时自动降级为全文检索；另支持音视频转录（内置 whisper.cpp）、实时语音转文字、任务自动化与 MCP 双向连接。数据以 SQLite 本地存储，API Key 经 AES-GCM 加密。无 AI 配置时部分功能回退为本地处理。
+基于 Flutter 构建的跨平台桌面笔记应用，覆盖 Markdown/纯文本/代码三种格式与分类、标签、全文检索、PDF 导出。AI 部分包括：只读 Ask 模式（逐段引用来源、无依据时明示缺口）、可执行 Agent 模式（原生工具调用、需求契约、上下文压缩、多Agent委派、高风险操作人工确认）、FTS5 中文二元分词+本地向量+RRF 融合的本地知识库、SKILL.md 技能包与插件/MCP 双向支持、whisper.cpp 本地音视频转录与 macOS 菜单栏实时语音转文字。无 AI 提供商时回退到本地分段与摘要。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 问答模式只读、先检索再回答、逐段标注 [S#] 来源
-- Agent Harness：原生工具调用、需求契约、多 Agent 委派、高风险操作人工确认
-- 本地知识库 FTS5 中文二元组 + ONNX 向量 + RRF 融合，引擎不可用时降级全文检索
-- CLI 与 MCP Server（16 个工具）共享同一 SQLite schema v3
+- Ask 模式只读且逐段引用 [S#] 来源，无可靠依据时明示缺口
+- Agent Harness：原生工具调用流式组装、需求契约、上下文压缩、多Agent委派
+- 本地知识库：FTS5 中文二元分词+向量+RRF 融合，引擎不可用时回退全文检索
+- whisper.cpp 本地转录音视频/链接，音频不出本机；支持 SKILL.md 技能与 MCP 双向
 
 ## 适用场景
 
-- 在本地管理 Markdown 笔记并做语义检索与溯源问答
-- 让 Agent 整理笔记、生成待办与日历提醒
-- 把音视频/播客转成结构化笔记
-- 通过 MCP 或 CLI 把笔记数据接入其他工具与脚本
+- 把会议录音或播客链接转成结构化笔记并继续追问
+- 在本地笔记上做带引用来源的复习问答与学习
+- 通过技能包与插件自定义 Agent 工作流
+- 让 Agent 从笔记中提取待办并接入日历提醒
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L39: |**桌面优先**|macOS / Windows / Linux 原生编译|
-> L149: - **没有 AI 也能用**：未配置服务商时，正文回退到本地分段，摘要使用本地提取，不会因为
-> L242: RAG 的向量、文档解析与重排由 `engine/` 提供。没有引擎时，App 会自动降级为 FTS5 全文检索，
+> L31: |**Notes workspace**|Markdown, plain text, and code formats; categories, tags, favorites, trash, full-text search, 
+> L122: - **Works without AI**: If no provider is configured, the body falls back to local paragraph splitting and the sum
+> L73: - **Native tool calls**: OpenAI-compatible providers, Anthropic, and Ollama each use their own `tools` protocol; to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23000ae98564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `db9c94a4efaf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 82 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
-**在 DGX Spark（GB10）上运行 Qwen 模型的推理引擎**
+**在 DGX Spark (GB10) 上运行 Qwen 模型的单 GPU 推理引擎**
 
-从零编写的 C++20/CUDA 单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存）调优，基于 Infernix 与 NInfer。提供 OpenAI 与 Anthropic 兼容的 HTTP 服务端点、多模态视觉编码、推测解码（MTP/DFlash2/n-gram）、运行时 Hugging Face PEFT LoRA 加载、混合前缀缓存与 7 种 KV 量化格式。支持 Qwen3.5–Qwen4 系列 .infernix 工件，也可在单卡 RTX 5090 构建运行。仅支持单设备，需源码编译，Dockerfile 标注未测试。
+从零编写的 C++20/CUDA 单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存，aarch64 Linux）重调内核；提供 OpenAI/Anthropic 风格 HTTP 服务、视觉多模态、投机解码、LoRA 运行时加载、混合前缀缓存与 7 种 KV 量化格式。面向在 DGX Spark 或 RTX 5090 上本地部署 Qwen 系列模型的用户。需在 Ubuntu 24.04 aarch64 + CUDA 13.0 下从源码编译，仅支持单设备运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 HTTP 服务端点，支持流式、工具调用恢复与约束解码（JSON Schema/regex/GBNF）
-- 推测解码：MTP、DFlash2 伴随草稿模型、n-gram 复制草稿
-- 运行时加载 Hugging Face PEFT LoRA 并可调节强度（--lora-scale）
-- 内容寻址前缀缓存与 7 种 KV 缓存量化格式（bf16/fp8/int8/nvfp4 等）
+- OpenAI/Anthropic HTTP 服务（chat/completions、responses、messages 端点）带流式与受限解码
+- 投机解码：MTP、DFlash2 草稿模型、n-gram 拷贝草稿
+- 运行时加载 Hugging Face PEFT LoRA 适配器（--lora/--lora-scale）
+- 内容寻址 64-token 前缀缓存 + 7 种 KV cache 格式（bf16/fp8/int8/nvfp4 等）
 
 ## 适用场景
 
-- 在 DGX Spark 上本地部署并服务 Qwen 系列模型
-- 为本地推理暴露 OpenAI 兼容 API 给应用调用
-- 在单卡 RTX 5090 上运行 Qwen4-35B-A3B
-- 加载 LoRA 修复 Qwen4-35B-A3B 的多语言汉字泄漏
+- 在 DGX Spark 上本地部署并服务 Qwen3.8/Qwen4 模型
+- 通过兼容 OpenAI 的 HTTP API 为应用提供本地推理
+- 加载 LoRA 适配器修复多语言输出问题
+- 在单张 RTX 5090 上构建运行同一引擎
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L3: A from-scratch C++20/CUDA single-GPU inference engine retuned for the **NVIDIA DGX Spark** (`NVIDIA GB10`, `sm_121a`
 > L8: - **OpenAI & Anthropic HTTP Server**: `/v1/chat/completions`, `/v1/responses`, `/v1/messages`, and `/v1/decide` with
-> L44: ninja -C build-native -j "$(nproc)" infernix-serve infernix_bench
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `f4e252c0fe9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `672a0a0c8bcb` · [字段定义](../../DATASET.md)*

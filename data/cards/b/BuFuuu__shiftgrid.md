@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BuFuuu/shiftgrid) · [官网](https://blog.shiftgrid.net/) · 个人维护
 
-**渗透测试 agent 的任务编排 harness，人可全程监督**
+**带人工监督的 agentic 渗透测试 harness，供 agent 按清单测试**
 
-一个面向渗透测试场景的开源 agent harness（MIT，Python 3.10+，无数据库无外部服务）：本地起两个端口，Web UI 给人类操作者、API 给 agent；agent 按 workflow.json 定义的阶段与检查清单工作，通过 focus/claim 机制避免重复劳动，每次提交携带观察记录、命令日志与 notes 更新，支持多 agent 并行与 planner/worker 角色分工。用户可随时切换 agent 或自己接手继续测试。
+一个开源的 agentic 渗透测试 harness：用户将 agent 指向 shiftGRID 的本地 API，agent 据此获知测试范围、按 workflow.json 定义的阶段与清单逐项执行。工作循环包括步骤认领（focused 状态防止重复）、观察记录（≤200 词）、带时间戳的命令日志供操作者审计。提供人类用的 Web UI 与 agent 用的 API 两个端口，支持多 agent 并行与 planner/worker 角色分工， observations 与 notes 页作为项目级长期记忆。纯 Python 应用，无数据库与外部服务，MIT 许可。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- Web UI（人）+ API（agent）同后端，agent 从 /api/v1/help 入手
-- workflow.json 定义阶段/步骤，检查清单防止漏测
-- observations、命令日志与 findings 提供全程可追溯性
-- 可选 planner/worker 角色与三个现成 skill
+- 面向 agent 的 API 与面向人类的 Web UI 共用同一后端
+- workflow.json 驱动的阶段化工作流与全局清单，清单项含 passed/vulnerable/warning 等结果状态
+- planner/worker 角色分工：planner 决策不运行工具，worker 单项测试并回报
+- observations、notes.md 与 findings 列表提供过程可追溯性
 
 ## 适用场景
 
-- 让多个 agent 按专业流程执行授权渗透测试项目
-- 在测试过程中随时审计 agent 执行过的命令
-- 团队协作中由 planner 规划、多个 worker 并行验证检查项
+- 让 agent 在指定范围内按专业渗透测试清单执行测试
+- 多 agent 并行测试同一项目且互不重复认领
+- 需要审计 agent 每条命令的测试过程留痕
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1b883e44a6ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6e91d32f3d2b` · [字段定义](../../DATASET.md)*

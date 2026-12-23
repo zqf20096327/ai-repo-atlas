@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/incredible404-rgb/Colab-yoga) · 个人维护 · 中文 README
 
-**给 Colab 付费 GPU 用户的管理台：唤醒、保活、自动释放大模型实例**
+**给个人用户的 Colab 付费 GPU 常驻管理台：唤醒/释放大模型实例**
 
-常驻系统托盘/菜单栏的桌面管理台，管理运行在 Google Colab 付费 GPU 上的大模型实例：唤醒与释放实例、加载与切换模型、续时、显示余额与计费速率、监控网页/API/MCP 入口连通性，并按闲置时间自动关停计费实例。模型服务由 llama-server 在 Colab VM 上提供，对话流量经 Tailscale 直达、不经过本工具；模型清单与部署脚本来自外部 colab-gpu-llm-service 项目，不装它也能唤醒和保活实例但没有模型可加载。提供 Windows/macOS 免安装包与源码安装两种方式。
+运行于 Windows/macOS 系统托盘的桌面程序，管理 Google Colab 付费 GPU 上的大模型实例：唤醒、加载与切换模型、续时、释放，附余额与计费速率显示、保活进程和闲置自动关停。通过 Tailscale 把 Colab VM 上 llama-server 的 :8081 端口提供给网页对话、API 与本机 MCP 桥；对话流量不经本工具，它只负责实例与状态管理。模型清单来自姊妹项目 colab-gpu-llm-service 的导出文件；MCP 与 Magpie 为可选功能。提供免安装包与源码安装两种方式。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键唤醒/释放 Colab 付费 GPU 实例，独立 keeper 进程保活与闲置自动关停（默认 30 分钟）
-- 显示余额、计费速率、显存与推理槽位，托盘图标提示计费状态
-- 本机 MCP 桥自动启动/恢复/安全关闭，仅监听本机地址
-- 提供面向 Claude Code、Codex 等 agent 的 SKILL.md 技能
+- 一键唤醒/释放 Colab 付费 GPU 实例，独立 keeper 进程保活与闲置自动关停
+- 查看余额、计费速率、显存与各入口（网页/API/Magpie/MCP）连通状态
+- 贴 Hugging Face 链接添加模型，标注 G4 显存放得下与否并推荐 GGUF 版本
+- 提供 SKILL.md 技能供 Claude Code、Codex 等 agent 调用唤醒/释放/查余额
 
 ## 适用场景
 
-- 在 Colab 付费 GPU 上跑自己的大模型并控制成本
-- 担心忘记关实例被持续计费，需要闲置自动释放
-- 通过 Tailscale 在网页、API 和 MCP 中使用同一模型实例
+- 在 Colab 付费 GPU 上跑自己的大模型并从本机访问
+- 防止忘关 Colab 实例持续计费，闲置自动释放
+- 通过 agent 技能让 AI 助手代管 GPU 实例的启停
 
 ## 场景标签
 
- · 领域:GPU/LLM 基础设施管理
+ · 领域:LLM 基础设施/云 GPU 管理
 
 ## 证据(README 行号)
 
+> L7: 常驻系统托盘的 Colab GPU 管理台：一键唤醒、释放 Google Colab 付费 GPU 上的大模型实例，随时查看余额和各入口是否连通，没人用时自动关停。
 > L9: 在 Google Colab 付费 GPU（默认 G4 · RTX PRO 6000 96 GB）上跑自己的大模型，并通过 Tailscale 把 llama-server :8081 提供给网页对话、Magpie 和本机 MCP 
-> L114: skills/colab-yoga/SKILL.md 是给 Claude Code、Codex 等 agent 的技能：安装、绑定账号、唤醒 / 释放、查余额与模型、切换模型，花钱的动作会先向你确认。把 `skills/cola
+> L116: skills/colab-yoga/SKILL.md 是给 Claude Code、Codex 等 agent 的技能：安装、绑定账号、唤醒 / 释放、查余额与模型、切换模型，花钱的动作会先向你确认。把 `skills/cola
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `a595b23ae91b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f687eb23d03c` · [字段定义](../../DATASET.md)*

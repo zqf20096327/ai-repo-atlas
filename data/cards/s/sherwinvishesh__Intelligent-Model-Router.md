@@ -2,9 +2,9 @@
 
 ⭐ 1,110 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
-**本地给提示词打分，自动路由到最便宜的可用模型以省费**
+**本地为每个 prompt 打分的 LLM 路由器，帮 Claude 用户省钱**
 
-imr 是一个开源 LLM 路由工具：在本机运行的小模型（IMR-MODEL，840 MB 下载）对每条提示词给出 0-1 难度分数与 24 种任务类型，再按用户选定的 profile 把请求分发到 Haiku/Sonnet/Opus/Fable 等 Claude 模型或任何 OpenAI 风格 API 后的模型。关键机制包括任务内不换模型、prompt cache 决定何时降档、规则固定路由、shadow mode 试运行、模型不可用时自动降级。评分默认本地执行、无遥测；路由失败时请求原样放行。限制：仅支持英文，长提示词只读首尾 512 token。
+imr 是在用户机器上运行的提示词路由器：内置的小模型（IMR-MODEL，840 MB 下载）对每个 prompt 读取难度分数（0-1）与 24 种工作类型，按可配置的 profile 将其发送到最低够用的模型档位。默认面向 Anthropic 的四个档位模型，也适配 OpenAI Codex 与 Google Antigravity；支持任务内不换模型、prompt 缓存触发降档、规则钉死、shadow 模式预演与团队级配置文件。要求 Python 3.11+，打分可跑 CPU。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ imr 是一个开源 LLM 路由工具：在本机运行的小模型（IMR-MODEL�
 
 ## 能力要点
 
-- 本地小模型评分，0.1 秒级出分且提示词不出本机
-- 24 种任务类型分类与 0-1 难度分数双信号路由
-- 任务保持模型不变、按 prompt cache 收益决定降档
-- 支持 pin/规则/每项目配置文件与 profile 导入分享
+- 本地模型打分（难度分 + 24 类工作类型），默认无遥测、prompt 不出机
+- imr claude/codex 命令包装编码工具会话，status bar 显示路由去向
+- profile 分层（balanced/save-money/max-savings 等）与按类型、正则的规则
+- 长会话机制：任务不中途换模型、按 prompt 缓存收益决定降档
 
 ## 适用场景
 
-- 用 Claude Code 编码时自动把简单请求分流到便宜模型
-- 团队仓库统一配置安全类提示词始终路由到指定模型
-- 在 max-savings 档位下压低每日 API 账单
+- 日常用 Claude Code 写码时自动把简单 prompt 降档以减少费用
+- 团队通过仓库配置文件统一某些类型 prompt 的模型下限
+- 用 shadow 模式先记录路由决策再决定是否启用
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`提示工程` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: `imr` is a free, open-source router. A small model on your computer reads each prompt you send, works
-> L13: the model changes. It works with Claude Code, with tools that speak the OpenAI API, with any command
-> L104: You need Python 3.11 or newer on macOS, Linux or Windows. An NVIDIA GPU or a Mac GPU makes scoring
+> L10: out what kind of work it is and how hard it is, and sends it to the cheapest model that will do it
+> L13: the model changes. It works with Claude Code, with OpenAI Codex (GPT models) and Google Antigravity (Gemini
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `f1984ce20951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4a0cab7fbc26` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 449 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hardisgroupcom/sfdx-hardis) · [官网](https://sfdx-hardis.cloudity.com) · 组织维护
 
-**Salesforce DevOps 工具箱：CI/CD、备份监控与 AI 文档生成**
+**Salesforce DevOps CLI 与 VS Code 工具集，含 CI/CD、备份监控与 AI 文档**
 
-Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，提供交互式向导封装基础命令。核心功能：完整 CI/CD 流水线（支持 GitHub/GitLab/Azure/Bitbucket）、每日元数据备份与 org 监控（Grafana）、AI 生成的项目文档，以及省时的日常管理与开发命令。原生兼容多数 Git 平台、消息工具、工单系统与 AI 提供商。安装方式三选一：VS Code 扩展、Salesforce CLI 插件（需 Node.js 与 Salesforce CLI）、CI/CD 用 Docker 镜像（含标准与预装编码 agent CLI 两种）。
+Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件：编排 Salesforce 基础命令与交互式向导，支持 CI/CD 流水线搭建（GitHub/GitLab/Azure/Bitbucket）、每日元数据备份与组织监控（配 Grafana）、AI 生成项目文档，以及基于 AI coding agent 的自动修复。提供三种安装方式：VS Code 扩展（带图形菜单）、Salesforce CLI 插件（sf plugins install）、CI/CD 用的 Docker 镜像（标准版与预装 coding agent CLI 版）。依赖 Node.js、Git 与 Salesforce CLI。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Cloudity 出品的 Salesforce CLI 插件与 VS Code 扩展套件，提供交互�
 
 ## 能力要点
 
-- CI/CD 流水线与每日元数据备份、org 监控（Grafana）
-- AI 生成项目文档；with-agents 镜像预装 Claude Code/Codex/Gemini CLI/GitHub Copilot 用于 AI 自动修复
-- VS Code 扩展提供菜单式交互，无需输入命令
-- 免费实操课程与可分享徽章
+- CI/CD 流水线搭建，原生兼容多 Git 平台
+- 每日元数据备份与 Grafana 组织监控
+- AI 生成项目文档，AI coding agent 自动修复
+- 提供标准版与 with-agents 版 Docker 镜像
 
 ## 适用场景
 
 - 为 Salesforce 项目搭建完整 CI/CD 流水线
-- 定期备份 org 元数据并监控变更
+- 定期备份 Salesforce 元数据并监控组织
 - 用 AI 自动生成项目文档
-- 部署报错时用编码 agent 自动修复
+- 部署出错时用 AI coding agent 自动修复
 
 ## 场景标签
 
- · 领域:开发者工具/DevOps
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `950ae17a4a98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9772df32bcee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 489 · Ruby · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-ruby) · 组织维护
 
-**OpenAI 官方 Ruby SDK：在 Ruby 应用中接入 OpenAI REST API**
+**面向 Ruby 开发者的 OpenAI REST API 官方 SDK**
 
-OpenAI 官方维护的 Ruby 客户端库，供 Ruby 3.3.0+ 应用访问 OpenAI REST API。提供 Responses API、流式 SSE、函数调用、Realtime/Responses WebSocket 会话、自动分页、文件上传与轮询、向量化存储批量摄取、自定义 HTTP 客户端与 mTLS 等能力。附带 YARD 文档、RBS 与 RBI 类型定义，通过 Bundler/Gemfile 安装。部分功能（Agents 会话、mTLS）处于 beta，WebSocket 需可选安装 async-websocket gem。
+OpenAI 官方 Ruby 库，供 Ruby 3.3.0+ 应用访问 OpenAI REST API。提供 Responses API 调用、SSE 流式响应、function calling、Realtime/Responses WebSocket 会话、自动分页、文件上传与轮询、向量存储批量摄取等封装；含 YARD 文档、RBS 签名与 Sorbet RBI 定义，默认以标准库 net/http 作为传输层并支持自定义 HTTP 客户端与 mTLS。通过 Bundler 以 gem 形式安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ OpenAI 官方维护的 Ruby 客户端库，供 Ruby 3.3.0+ 应用访问 OpenAI R
 
 ## 能力要点
 
-- 支持 SSE 流式响应与函数调用（Responses API）
-- 提供 Realtime 与 Responses 的块级作用域 WebSocket 会话
-- 文件上传、处理轮询与向量存储批量摄取助手
-- 可注入自定义 HTTP 客户端，支持 mTLS 与连接池
+- 官方 OpenAI REST API 的 Ruby 封装，含类型签名与 YARD 文档
+- 支持 SSE 流式响应、function calling 与 Agents 结构化输出解析
+- Realtime/Responses WebSocket 会话与 WebRTC/SIP 旁路控制
+- 自动分页、文件轮询、批量上传与自定义 HTTP 客户端/mTLS
 
 ## 适用场景
 
-- 在 Ruby/Rails 应用中调用 OpenAI 模型生成文本
-- 构建基于 WebSocket 的实时语音或转录交互
-- 批量上传文件并摄取到向量存储
-- 在企业环境中通过 mTLS 接入 OpenAI API
+- 在 Ruby 应用中调用 OpenAI 模型与 Responses API
+- 构建带 function calling 或结构化输出的 Agent 工作流
+- 服务端接入 Realtime 语音与转写会话
+- 批量上传文件并等待处理、摄取向量存储
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `da1fc407be30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ac0a09662792` · [字段定义](../../DATASET.md)*

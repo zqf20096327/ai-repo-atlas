@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/asf0/libstrix) · [官网](https://asf0.dev/libstrix/) · 个人维护
 
-**为 AMD Strix Halo APU 加速 vLLM 推理的插件与 Docker 方案**
+**面向 AMD Strix Halo 的 vLLM 提速插件与 Docker 部署方案**
 
-libstrix 是面向 AMD Strix Halo（gfx1151）APU 的 vLLM 推理加速插件：通过 vLLM general_plugins 机制替换 HIP 内核并提供可选 XDNA2 NPU prefill 路径，无需修改 vLLM 源码。以 Docker Compose 一条命令启动 Qwen、gemma、LFM 等模型，暴露 OpenAI 兼容 API。主机需一次性配置 GTT 内存上限与 BIOS，一次运行一个模型；也支持从源码构建（需 ROCm/hipcc、匹配 vLLM 的 PyTorch ROCm、CMake、Ninja）。GPL-3.0-only 许可。
+libstrix 通过 vLLM 的 general_plugins 机制为 gfx1151（AMD Strix Halo）替换 HIP 内核，并提供可选的 XDNA2 NPU prefill 路径，无需修改 vLLM 源码；内核仅匹配编译时的几何形状，未覆盖的形状回落 vLLM 原生路径。README 给出单条 docker compose 命令在 OpenAI 兼容 API 后部署十余个模型，附基准表、宿主机内核参数/BIOS 设置、从源码构建步骤（需 ROCm hipcc、CMake 等）与测试基准脚本。仅限 gfx1151 APU 环境使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ libstrix 是面向 AMD Strix Halo（gfx1151）APU 的 vLLM 推理加速插件：
 
 ## 能力要点
 
-- 通过 vLLM general_plugins 插件机制替换 gfx1151 HIP 内核，无需改动 vLLM 源码
-- 可选 XDNA2 NPU prefill 路径，覆盖 5 个 NPU 家族的 18 个配方
-- Docker Compose 一条命令启动模型，暴露 OpenAI 兼容 API
-- 未覆盖的形状自动回落到 vLLM 自带路径，支持 STRIX_ENABLE/DISABLE 做内核 A/B 测试
+- 通过 vLLM 插件入口替换 HIP 内核，无需修改 vLLM 源码
+- 可选 XDNA2 NPU prefill 路径，降低长提示 TTFT
+- 一条 docker compose 命令部署多模型，暴露 OpenAI 兼容 API
+- 附内核级基准、KLD/GSM8K 一致性检查与 A/B 切换开关
 
 ## 适用场景
 
-- 在 AMD Strix Halo 设备上本地部署大模型推理服务
-- 长上下文场景下减少 prefill 等待时间
-- 为 vLLM 推理做内核级 A/B 性能对比
+- 在 Strix Halo 设备上本地跑量化 LLM 推理服务
+- 长上下文场景下用 NPU prefill 缩短首 token 延迟
+- 按内核开关做 A/B 基准测试
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ libstrix 是面向 AMD Strix Halo（gfx1151）APU 的 vLLM 推理加速插件：
 
 ## 证据(README 行号)
 
-> L18: Under the hood, libstrix swaps gfx1151 HIP kernels and an optional **XDNA2 NPU**
-> L100: Installing registers the `strix` `vllm.general_plugins` entry point (active only
 > L3: **Fast vLLM on AMD Strix Halo** (Ryzen AI Max, Radeon 8060S, gfx1151).
+> L19: prefill path into vLLM through a plugin with no vLLM source edits. Each kernel
+> L100: Installing registers the `strix` `vllm.general_plugins` entry point (active only
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b9978f634ee9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b308c0b75a46` · [字段定义](../../DATASET.md)*

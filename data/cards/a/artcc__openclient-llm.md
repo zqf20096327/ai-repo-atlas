@@ -2,9 +2,9 @@
 
 ⭐ 46 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
-**iOS/iPadOS/macOS 原生 AI 聊天客户端：本地离线或连自建服务器**
+**苹果平台原生 AI 聊天客户端：本地离线或自建服务器运行 LLM**
 
-用 SwiftUI 构建的 Apple 平台原生 LLM 聊天客户端。可离线使用 Apple Intelligence 或下载的 MLX 模型在设备上对话，也可连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器。功能包括流式 Markdown、多模态附件（图片/PDF）、语音输入输出、图像生成、function calling 与 MCP 工具、iCloud 同步、快捷指令与桌面小组件。需 Xcode 26+ 构建，离线对话需支持 Apple silicon 的设备。
+用 SwiftUI 编写的 iOS/iPadOS/macOS 原生 AI 聊天客户端，无需账号或订阅。支持两条路径：在 Apple silicon 设备上通过 Apple Intelligence 或下载的 MLX 模型离线对话；或连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器。功能覆盖流式 Markdown 输出、图片/PDF 多模态附件、语音输入输出、图像生成、function calling 与 MCP 工具、记忆与提示词模板、iCloud 同步、Shortcuts/小组件集成。采用 GNU AGPL v3.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 设备端离线对话：Apple Intelligence 或 MLX 本地模型
-- 连接 LiteLLM/Ollama/LM Studio 等 OpenAI 兼容服务器
-- MCP 工具接入与 agentic function-calling 循环
-- iCloud 同步、Shortcuts、小组件与 macOS 菜单栏入口
+- 通过 Apple Intelligence 或 MLX 模型在设备上离线对话
+- 连接 LiteLLM、Ollama、LM Studio 等 OpenAI 兼容服务器
+- MCP 工具接入 GitHub、文件系统、数据库等外部服务
+- 流式输出、多模态附件、语音、图像生成与 agentic 工具调用循环
 
 ## 适用场景
 
-- 在 iPhone/iPad/Mac 上不联网使用本地模型聊天
-- 通过自建 LiteLLM 代理统一接入本地与云端模型
-- 在聊天中调用 MCP 服务器连接 GitHub、文件系统等外部服务
+- 在 iPhone/iPad/Mac 上离线使用本地模型聊天
+- 通过自建 LiteLLM/Ollama 服务器接入自有模型
+- 在聊天中调用 MCP 工具审查 GitHub PR 或查询数据库
+- 按 BYOK 方式自选后端并跟踪 token 用量与成本
 
 ## 场景标签
 
-`聊天机器人` `图像生成` `多模态` · 领域:对话与助手
+`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L2:  OpenClient — Your AI, Your Way. Native AI chat for LiteLLM, Ollama and OpenAI-compatible servers.
-> L41: |**On Device**|Chat offline with Apple Intelligence or a downloaded MLX model on a compatible iPhone, iPad, or Mac.
-> L42: |**Your server**|Connect to LiteLLM, Ollama, or another server that implements the OpenAI-compatible endpoints you 
+> L10: OpenClient lets you chat offline on a compatible device or connect directly to your AI server. No OpenClient accoun
+> L47: |**Your server**|Connect to LiteLLM, Ollama, or another server that implements the OpenAI-compatible endpoints you 
+> L110: |MLX Swift LM|Local inference with downloadable models|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d67a8abe255e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `93a8153d373d` · [字段定义](../../DATASET.md)*

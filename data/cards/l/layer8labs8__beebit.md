@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
 
-**给本地/离线用户：单文件零依赖的纯 Rust GGUF LLM 推理引擎**
+**给本地跑 GGUF 模型的开发者的单文件 Rust 推理引擎**
 
-以纯 Rust 标准库实现的 GGUF 推理引擎，无外部 crate，发布约 1.8 MB 单二进制（Windows/Linux/macOS）。内置桌面应用、TUI、CLI、OpenAI/Ollama 兼容 HTTP API、MCP server 与 C 共享库。支持 0.5B–8B 模型、Q4–Q8 量化与 BitNet 1.58-bit（I2_S）、MoE 模型及超 RAM 时的磁盘 expert 流式读取，提供 KV 8-bit、可变上下文长度、embeddings、tool calling。基准对比 llama.cpp/Ollama/bitnet.cpp 并附可复现报告；macOS 目前仅 CPU。
+单个约 2.6 MB 可执行文件、0 外部 crate 的纯 Rust GGUF 推理引擎，在 CPU 上运行 0.6B 到 35B MoE 模型，支持 1.58-bit 到 8-bit 量化格式。提供桌面应用、TUI、CLI、OpenAI 兼容 HTTP API、MCP Server 与 C 共享库多种接口；内存不足时可将 MoE 专家按需从磁盘读取，附 SHA-256 校验的模型目录与 HuggingFace 仓库浏览。默认上下文 2048 token，CPU-only（另有 OpenCL 卸载开关）。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ~1.8 MB 单二进制、0 外部 crate、无运行时安装
-- 内置桌面应用、TUI、OpenAI/Ollama 兼容 API、MCP server、C DLL 五种接口
-- 原生支持 BitNet I2_S 1.58-bit 量化与 Qwen3/Qwen2-MoE 模型
-- 模型超出 RAM 时自动磁盘流式加载 expert（附缓存）
+- 单文件约 2.6 MB、零外部依赖的纯 Rust 实现
+- 支持 1.58-bit（BitNet）至 8-bit GGUF 量化格式原比特运行
+- 提供桌面应用、TUI、OpenAI 兼容 HTTP API、MCP Server、C DLL 五种接口
+- RAM 不足时自动将 MoE 专家保留在磁盘按需读取
 
 ## 适用场景
 
-- 在笔记本 CPU 上完全离线运行 0.5B–8B 的 GGUF 模型
-- 给已有工具提供 OpenAI/Ollama 兼容的本地推理 API
-- 通过 MCP server 将本地模型接入 agent 工作流
-- 在 C/C++ 项目里通过共享库嵌入本地推理
+- 在没有 GPU 的普通 CPU 笔记本上离线运行本地大模型
+- 给本地模型提供 OpenAI 兼容 HTTP API 供程序调用
+- 用 MCP Server 把本地模型接入 agent 工作流
+- 通过 C DLL 把推理能力嵌入自有程序
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **A ~1.8 MB single-file, zero-dependency GGUF LLM inference engine in pure Rust.**
-> L7: Run local LLMs (0.5B–8B & BitNet 1.58-bit) with a built-in **Desktop App**, **Terminal UI**, **OpenAI/Ollama HTTP AP
-> L29: |**Built-in interfaces**|**Desktop App** (`beebit app` or double-click `.exe`), **TUI** (`beebit tui`), **CLI**, **
+> L5: **A single-file (~2.6 MB), zero-dependency GGUF LLM inference engine in pure Rust.**
+> L7: Run local LLMs on a plain CPU, from 0.6B up to 35B mixture-of-experts models, 1.58-bit to 8-bit, with a built-in **D
+> L31: |**Interfaces**|**Desktop App** (`beebit app` or double-click the `.exe`), **TUI** (`beebit tui`), **CLI**, **HTTP 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b538fa028c29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e5f750a733a4` · [字段定义](../../DATASET.md)*

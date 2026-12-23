@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
 
-**OpenRouter 的 LLM 基准评测工具：可复现跑分与评估**
+**给开发者和评测者：可复现运行 LLM 基准测试的 harness**
 
-OpenRouter 内部使用的基准评测工具外部化版本，用于在基础设施上规模化运行基准测试并快速迭代。通过 bun 安装运行，命令行指定基准（如 gpqa_diamond）、模型与 limit 参数执行评测；支持通过 --cost-tier 选择路由成本档位（low/medium/high），配合 Jev 路由插件及 openrouter/auto、openrouter/auto-beta 使用。运行需配置 OPENROUTER_API_KEY，改进提案需参照 CONTRIBUTING.md，安全问题按 SECURITY.md 私下报告。
+OpenRouter 内部基准测试 harness 的对外开源版本，用 TypeScript 编写、以 Bun 运行，支持按 ID 运行 MMLU-Pro、GPQA Diamond、MMMU-Pro Vision、ProfBench、Tau 套件、工具调用与搜索套件等基准。机制上提供每请求的本地路由策略（definePolicy/runBenchmarkById）、可替换 solver、状态持久化与 token/成本/时延回执记录，结果写入本地文件与 Parquet。安全限制包括：回调为无沙箱的可信宿主代码、不支持通过 job JSON 加载代码。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@ OpenRouter 内部使用的基准评测工具外部化版本，用于在基础设
 
 ## 能力要点
 
-- 支持指定基准、模型与 limit 的命令行评测运行
-- 路由成本档位（low/medium/high）选择并下发对应插件参数
-- 成本档位与 reasoning effort 为相互独立的设置
+- 按 benchmark ID 可复现运行多个内置基准（GPQA、MMLU-Pro、Tau 等）
+- 每请求路由策略：决策只改模型，prompt 构造与评分独立
+- solver 可整体替换且仍由原 scorer 评分
+- 回执记录成本、token 明细、缓存命中、HTTP 状态与时延
 
 ## 适用场景
 
-- 在 OpenRouter 基础设施上规模化复现 LLM 基准测试
-- 对比不同成本档位下路由模型的评测结果
-- 对当前 live 路由策略或指定实验配置进行基准评估
+- 在自己的基础设施上规模化运行 LLM 基准
+- 对比不同模型路由策略在基准上的表现
+- 替换默认 solver 评测外部 agent 的基准成绩
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ed2dd9c06d4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1ebc0203b54a` · [字段定义](../../DATASET.md)*

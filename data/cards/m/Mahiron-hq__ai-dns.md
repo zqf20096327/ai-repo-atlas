@@ -1,10 +1,10 @@
 # Mahiron-hq/ai-dns
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 组织维护
 
-**为 ChatGPT/Claude/Gemini 用户自动挑选可用 smart DNS 并精确回滚的 Windows/Linux 工具**
+**为 Windows/Linux 用户自动挑选并切换可用 smart DNS 以访问 ChatGPT/Claude/Gemini**
 
-用 Rust 编写的桌面与命令行工具：并行检测数十个已知 smart DNS 服务器，逐个验证其代理能否真正打开 ChatGPT、Claude、Gemini 等服务（检查区域、API 响应、证书、TLS 重置），启用其中最优者并设备用服务器。仅接管被检服务的域名路由，其余流量走原 DNS；所有系统改动先记录后应用，关闭时精确还原自身改动。支持 zapret/GoodbyeDPI/VPN 共存的审慎模式、ISP 端口 53 劫持时改用 DNS-over-HTTPS、定时自动复检，提供 GUI 与 CLI（enable/update/disable/status/report）。
+用 Rust 编写的桌面与命令行工具，扫描已知 smart DNS 服务器列表，逐个通过服务器代理实际打开目标服务并检查区域、API 响应、证书、TLS 重置等，选出能打开全部必选服务的最佳服务器并应用，备用服务器单独路由。默认只路由 AI 服务域名，其余流量走原 DNS。所有更改先记录，关闭时精确回滚。支持定时自动检查、DNS-over-HTTPS 抗拦截、系统托盘、GUI 与 CLI（enable/check/status 等），检测到 zapret/GoodbyeDPI/VPN 时进入兼容模式并警告冲突。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 并行检测数十个 smart DNS 服务器并逐服务实测代理可用性
-- 每次系统改动先记录，关闭时精确回滚自身改动
-- 检测到 ISP 劫持端口 53 时自动改用 DNS-over-HTTPS
-- GUI（俄/英双语、系统托盘）与 CLI 两套操作方式
+- 并行检查所有已知服务器，逐服务实测区域、API、证书与断流
+- 记录每次更改，关闭时精确回滚，不动用户或其他程序的设置
+- 仅路由目标服务域名，其余流量走用户原 DNS
+- 检测 zapret/GoodbyeDPI/WARP 等并自动进入兼容模式，端口 53 被劫持时用 DoH
 
 ## 适用场景
 
-- 访问 ChatGPT/Claude/Gemini 时提示区域不可用，需要换 DNS 出口
-- 希望退出程序后系统 DNS 设置精确还原、不影响其他软件
-- 已在运行 zapret/GoodbyeDPI/VPN，需要与之共存的 DNS 方案
-- 用脚本定时执行 ai-dns enable/status 维护服务可用性
+- 所在区域无法直接访问 ChatGPT/Claude/Gemini 时自动挑选可用 DNS
+- 希望一键开启、关闭后系统 DNS 设置原样还原
+- 同时使用 VPN 或 zapret 等工具，需要避免 DNS 配置冲突
 
 ## 场景标签
 
- · 领域:网络工具/访问性
+ · 领域:网络工具/DNS
 
 ## 证据(README 行号)
 
-> L3:  Подбор рабочего smart DNS для ChatGPT, Claude, Gemini и других AI-сервисов с точным откатом
 > L19: Smart DNS отвечает на запросы к сервисам с региональными ограничениями адресом своего прокси, и
 > L38: - Одна кнопка «Включить»: поиск, проверка и включение лучшего сервера с запасным.
+> L50: - Окно и командная строка, русский и английский язык.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `19bb47f38d99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `601347346e07` · [字段定义](../../DATASET.md)*

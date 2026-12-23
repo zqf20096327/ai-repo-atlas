@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev) · 个人维护
 
-**本地优先桌面 AI 代理：语音/手势/注视控制电脑**
+**本地优先的桌面 AI 代理：听你说并代你操作电脑**
 
-MIT 许可的本地优先桌面代理，运行于 Windows/macOS/Linux 之上（非操作系统内核）。将文字或语音请求转换为经过校验的计划，经五级权限门控后路由到 21 个专家执行器（声明 162 种动作类型），本地执行并通过独立后置条件检查验证结果。支持连续语音（Faster-Whisper）、30+ 手势映射与注视融合，91 条内置命令由代码直接处理无需模型；本地模型可与 Ollama 配合使用。Python 3.11+，Windows 为主要开发平台。
+MIT 许可的本地优先桌面代理，覆盖 Windows、macOS、Linux。将键入或语音请求翻译为带权限层级与风险评分的执行计划，经三个审查器检查后通过专家提供者路由执行，并对变更动作做独立后置校验。支持 162 种动作类型、逐步撤销、签名任务回执、语音/手势/注视等多输入通道。模型可用 OpenAI/Gemini/Claude/OpenRouter/Meta 密钥、Codex 或 Claude 订阅，或经 Ollama/内置 llama.cpp 运行本地模型；语音识别与合成在本机运行。安装包未做代码签名/公证，首次运行需手动放行。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ MIT 许可的本地优先桌面代理，运行于 Windows/macOS/Linux 之上（�
 
 ## 能力要点
 
-- 五级权限分层、不可逆标记与逐动作审批的执行安全门控
-- 语音、手势、注视、屏幕上下文共享优先级控制输入路径
-- 106 个改变状态的动作中 85 个有独立后置条件检查
-- 91 条内置命令在代码中处理，零模型调用
+- 计划先于执行：每步含权限层级与风险评分，危险步骤需人工批准
+- 三个审查器（第二模型核对、安全审查、可选本地 Gnomon 模型）可拦截计划
+- 每步标注可否撤销，任务级撤销可恢复文件、剪贴板、环境变量等
+- 162 种动作类型，其中 85 项变更动作有独立后置校验
 
 ## 适用场景
 
-- 语音或免手操作方式控制桌面应用与浏览器
-- 为无障碍场景提供替代输入路径
-- 在有审批边界的前提下运行持久化自主工作流
+- 用自然语言或语音让代理替我完成浏览器、文件、进程等桌面操作
+- 高风险或不可逆操作前强制人工审批并保留可回退路径
+- 在本机离线运行模型与语音，控制数据外发范围
+- 任务执行后核验签名回执，留存审计证据
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` `多模态` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `多模态` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L23: Heliox OS is an MIT-licensed, local-first desktop agent for Windows, macOS, and Linux. It translates typed or spoke
-> L114: |Continuous voice|Faster-Whisper/OpenAI Whisper recognition, adaptive-noise VAD with pre-roll, wake-word and follo
+> L69: Heliox controls your computer with natural language, voice, and opt-in gestures: it plans supported work, applies p
+> L71: Heliox OS is an MIT-licensed, local-first desktop agent for Windows, macOS, and Linux. It translates typed or spoke
+> L24:  existing Codex or Claude subscription, or a local model through Ollama or the built-in llama.cpp runner. Speech
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `ae682957d887` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `aaf922dc9fd6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 69 · HCL · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langfuse/langfuse-terraform-aws) · 组织维护
 
-**在 AWS 上部署 Langfuse LLM 观测平台的 Terraform 模块**
+**在 AWS 上以 Terraform 模块形式部署 Langfuse 可观测平台**
 
-Langfuse 官方维护的 Terraform 模块，在 AWS 上部署开源 LLM 可观测平台 Langfuse：创建 EKS（Fargate）、VPC、Route53 DNS 与 ACM 证书，支持复用既有 VPC；可选启用 AI Gateway、基于代码的 eval Lambda 执行器（隔离 VPC）、AI 功能所需的模型接入（Bedrock/Anthropic/OpenAI）及 Agent 沙箱 MicroVM。README 记录了首次安装的 CoreDNS 与 ClickHouse PVC 竞态问题及修复命令；不构建 MicroVM 镜像。
+面向需要在自有 AWS 账号中自托管 Langfuse 的团队：该 Terraform 模块在 EKS（Fargate）上部署开源 LLM 可观测平台 Langfuse，使用托管服务（Route53、ACM、EFS、Lambda 等）组成生产级部署。支持复用已有 VPC、可选启用 AI 网关、代码评测 Lambda 执行器、AI 功能（agent 与 Ask AI 所需的实例级模型）以及 Lambda MicroVM agent 沙箱。文档说明了首装时 CoreDNS 与 ClickHouse PVC 的调度竞态问题及处理命令。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Langfuse 官方维护的 Terraform 模块，在 AWS 上部署开源 LLM 可观�
 
 ## 能力要点
 
-- 一条 module 调用在 AWS 上创建 Langfuse 完整部署栈（EKS Fargate/VPC/DNS/证书）
-- 可选启用代码 eval Lambda 执行器，运行在无互联网出口的隔离 VPC 中
-- 支持 Bedrock/Anthropic/OpenAI 作为 AI 功能模型提供方，密钥存于 Kubernetes secret
-- 可选 Agent 沙箱基于 Lambda MicroVM 运行不可信代码
+- 一键 Terraform 模块在 EKS Fargate 上部署 Langfuse 全栈
+- 支持复用已有 VPC 与子网，并自动打 Kubernetes 所需子网标签
+- 可选启用 AI 网关、代码评测执行器与 Lambda MicroVM agent 沙箱
+- AI 功能支持 Bedrock、Anthropic、OpenAI 等模型来源配置
 
 ## 适用场景
 
-- 在自有 AWS 账号中自托管 Langfuse 生产环境
-- 在已有 VPC 中部署 Langfuse 并保持高可用
-- 为 Langfuse 的 AI 功能（Agent、Ask AI）配置模型接入与沙箱
+- 在企业自有 AWS 账号中自托管 Langfuse 可观测平台
+- 复用既有 VPC 与子网部署 Langfuse
+- 为 Langfuse 的 agent 与代码评测功能配置隔离执行环境
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/部署运维
 
 ## 证据(README 行号)
 
-> L3: # AWS Langfuse Terraform module
 > L5: This repository contains a Terraform module for deploying Langfuse - the open-source LLM observability platform - on
 > L96: When `enable_ai_gateway = true`, the module also deploys the Langfuse AI gateway in EKS Fargate behind a dedicated 
+> L147: Langfuse's AI features — the in-app agent and Ask AI in the filter search bar — need one
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `655d8cef7c85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ab8948e22bba` · [字段定义](../../DATASET.md)*

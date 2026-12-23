@@ -2,9 +2,9 @@
 
 ⭐ 311 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**为 Claude 开发者提供 1494+ 条 MCP/技能/规则等资源的策展目录**
+**面向 Claude 生态开发者的资源目录与安装分发站**
 
-HeyClaude 是一个面向 Claude 与 AI 工作流资源的策展式注册目录，收录 1494+ 条带来源链接、安装说明与安全注释的条目，按 Agents、MCP Servers、Tools、Skills、Rules、Commands、Hooks、Guides 等类别组织。提供终端安装命令（npx @heyclaude/mcp），支持将条目安装到 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 等编码代理，并发布 npm MCP 包、Raycast 扩展、静态数据导出与只读 API。收录准则要求条目具备可验证的维护者、可复现的工作流，拒绝联盟链接与薄封装。
+HeyClaude 是一个关于 Claude 相关资源的策展目录：收录 MCP 服务器、技能、代理、命令、钩子、规则、指南等 1622+ 条带来源链接与安全说明的条目，按类别组织，并提供终端安装器（npx 包）、插件、Raycast 扩展、注册表 API 与静态数据导出。收录政策声明了公开的评审标准，拒绝联盟链接与薄封装。使用对象为使用 Claude 及其他编码代理（Codex/Cursor/Windsurf/Gemini CLI）的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HeyClaude 是一个面向 Claude 与 AI 工作流资源的策展式注册目录�
 
 ## 能力要点
 
-- 收录 1494+ 条带来源链接与安全注释的条目，分 11 个类别（MCP 服务器 554、技能 203、工具 210 等）
-- npx @heyclaude/mcp 一条命令安装条目，支持 --write 预览
-- 支持 Claude Code、Codex、Cursor、Windsurf、Gemini CLI 作为安装目标
-- 收录准则公开：拒绝联盟/推荐链接、薄封装与无法验证的声明
+- 1622+ 文件式条目，覆盖 MCP 服务器、技能、代理、钩子等 11 类
+- npx 一条命令安装任意目录条目，支持多种编码代理客户端
+- 提供插件、Raycast 扩展、只读 MCP 服务器与注册表 API
+- 公开收录评审标准，声明赞助不影响收录与排序
 
 ## 适用场景
 
-- 查找可安装到 Claude Code 的 MCP 服务器与技能包
-- 按类别浏览 Claude agent 提示词与项目规则
-- 为自己的 Claude 工作流项目提交目录收录
+- 为 Claude Code 项目查找并一键安装 MCP 服务器或技能
+- 浏览收录的代理提示词模板用于安全审查或 DevOps 工作流
+- 向目录提交自己的开源工具并了解评审要求
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ HeyClaude 是一个面向 Claude 与 AI 工作流资源的策展式注册目录�
 ## 证据(README 行号)
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
-> L13:  🤖 Agents
-> L125: 1. Direct content PRs should add or update exactly one `content/<category>/<slug>.mdx` file.
+> L59: The HeyClaude plugin finds tools for your project, sets them up with your approval, and checks the setup you alread
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `59b4fcf78984` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8d19516c934b` · [字段定义](../../DATASET.md)*

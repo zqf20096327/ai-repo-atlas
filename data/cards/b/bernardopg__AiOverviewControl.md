@@ -1,10 +1,10 @@
 # bernardopg/AiOverviewControl
 
-⭐ 42 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
+⭐ 42 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护 · 中文 README
 
-**Dux Shell 插件：本机聚合 50+ AI 服务商的用量与余额**
+**Dux Shell 插件：本地汇总 50+ AI 提供商的配额与用量**
 
-面向 Dux Shell（原 DankMaterialShell）用户的桌面状态栏插件：在单台机器上本地读取各 AI 服务商的配额、余额、认证状态与本地遥测，汇总到一个面板与状态栏 pill。机制包括扫描本机已有的工具、登录与 API key 一键纳入跟踪、读取磁盘上 Claude/Codex 等工具的本地数据生成 token/成本/七天图表、按阈值桌面通知。限制：要求 Dux Shell 2.0+（DMS 1.6 需停留在 1.22.0），认证类服务商只显示凭据状态而无用量数字，凭据仅发送到对应服务商官方 API。
+面向 Dux Shell（DankMaterialShell）桌面用户的 AI 用量监控插件：读取本机已有凭据与本地数据，汇总各 AI 提供商的配额、余额、认证状态与 token/成本分析，在状态栏 pill 与仪表盘中统一展示，无需外部服务。通过 Bash 命令从 Dux Shell 插件商店安装；需 Dux Shell 2.0+，DMS 1.6 用户需停留在 1.22.0。凭据仅发送到对应提供商官方 API，密钥可存于桌面 keyring，支持 75/85/95% 桌面通知与五种界面语言。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单个面板聚合 50+ AI 服务商的配额、余额、遥测与认证状态
-- Detect providers 扫描本机已有的工具、登录与 API key 一键跟踪
-- 本地遥测：从磁盘读取 token、成本、模型与七天用量图表
-- 支持五种界面语言（含简体中文）与 75/85/95% 阈值通知
+- 50+ 提供商的配额、余额、认证状态统一仪表盘与状态栏 pill
+- 一键探测本机已有工具、登录与 API key 并纳入追踪
+- 从本地磁盘读取 token、成本与模型分析的七天图表
+- 凭据只发送到对应提供商官方 API，密钥可留在桌面 keyring
 
 ## 适用场景
 
-- 在一个状态栏里同时查看多个付费 AI 服务的配额与余额
-- 管理同一服务商的多个账号或多个 API key 的用量
-- 在用量接近上限时收到桌面提醒并定位到对应服务商卡片
+- 在桌面上集中查看多个已付费 AI 服务的剩余配额与重置时间
+- 为 Claude/Codex 等本地 agent 的 token 与成本做七天用量分析
+- 在配额用到 75/85/95% 时收到桌面通知
+- 管理本机多个 Claude 账户或 Google 账户的用量卡片
 
 ## 场景标签
 
- · 领域:开发者工具/AI 用量监控
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: A Dux Shell (formerly DankMaterialShell) plugin that tracks
-> L36: different dashboard, CLI, or API. AiOverviewControl reads every provider
+> L8: quota, billing, authentication, and local usage for 50+ AI providers — locally, honestly,
+> L45: **📊 One dashboard, 50+ providers**
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7a4b2dbdc34a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3cfcb969847a` · [字段定义](../../DATASET.md)*

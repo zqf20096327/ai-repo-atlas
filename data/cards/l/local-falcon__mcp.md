@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
 
-**给 MCP 客户端接入 Local Falcon 本地 SEO 与 AI 可见性平台的连接器**
+**将 Local Falcon 本地SEO/AI可见度平台接入 MCP 客户端的服务器**
 
-以 TypeScript 和官方 MCP SDK 实现的 MCP server，远程端点为 https://mcp.localfalcon.com，共提供 63 个工具，覆盖地理网格排名扫描、活动管理、评论分析、Falcon Guard 监控、趋势/关键词/竞争对手报告，以及已连接 Google Business Profile 的读取与管理。支持 OAuth 2.1（PKCE、动态客户端注册）或 API key 作为 Bearer Token 认证；提供带 geo-grid 热力图的 MCP Apps 交互组件；可用 mcp-remote、SSE（已标注 legacy）或 STDIO 方式运行，STDIO 提供 .mcpb 一键安装包。工具依赖 Local Falcon 账户套餐与额度。
+Local Falcon 平台的 MCP 服务器，向 MCP 客户端开放其扫描、追踪与报告能力及已连接的 Google Business Profile。提供 63 个工具，覆盖地理网格排名扫描、活动管理、评论分析、Falcon Guard 监控、趋势/位置/关键词/竞争对手报告与 GBP 管理。推荐使用托管服务器（OAuth 2.1 认证），也可通过 npm 包在本地以 STDIO 运行（需 Node.js 20+）。使用需 Local Falcon 账户与套餐额度；ChatGPT 会话不提供三个 On-Demand 工具。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具，覆盖扫描、活动、报告与 GBP 管理
-- OAuth 2.1 + PKCE + 动态客户端注册，或 API key Bearer Token
-- MCP Apps 交互式 geo-grid 热力图组件（Google Maps 渲染）
-- 支持 mcp-remote / SSE / STDIO 三种接入方式，提供 .mcpb 安装包
+- 63 个 MCP 工具：扫描、活动、评论分析、监控、GBP 管理
+- OAuth 2.1（PKCE、动态客户端注册）或 API key Bearer token 认证
+- MCP Apps 交互式地理网格热力图组件（Google Maps + 排名图钉）
+- 托管端点免安装，本地运行支持 Claude Desktop .mcpb 包
 
 ## 适用场景
 
-- 在 Claude 或 ChatGPT 中直接查询门店在各 AI 搜索与地图平台的排名
-- 为多个门店位置创建定时扫描的排名追踪活动
-- 查看并管理连接的 Google Business Profile 信息与帖文
+- 在 Claude/ChatGPT 中运行地理网格排名扫描并读取报告
+- 定时批量追踪多家门店在 Maps 与 AI 搜索平台的可见度
+- 通过对话读取和管理 Google Business Profile 信息
 
 ## 场景标签
 
- · 领域:营销/本地搜索分析
+ · 领域:本地 SEO / AI 搜索可见度
 
 ## 证据(README 行号)
 
 > L5:  An MCP (Model Context Protocol) server for the Local Falcon AI visibility and local search intelligence platform
-> L16: Local Falcon is an AI visibility and local search intelligence platform that tracks business visibility across AI s
-> L20: - **MCP tools** for scanning, reporting, campaign management, competitor analysis, reviews, Falcon Guard monitoring
+> L17: - **MCP tools** for scanning, reporting, campaign management, competitor analysis, reviews, Falcon Guard monitoring
+> L26: Most people should use the hosted server at `https://mcp.localfalcon.com`. There is nothing to install: you need a 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4667d09c5285` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8dc69e71add3` · [字段定义](../../DATASET.md)*

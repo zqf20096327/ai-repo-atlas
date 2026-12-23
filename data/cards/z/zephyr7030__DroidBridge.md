@@ -2,9 +2,9 @@
 
 ⭐ 56 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**Android 上的 MCP 服务器：让 AI 代理直接操作手机并运行定时自动化**
+**让 AI agent 操作 Android 手机的设备端 MCP 服务器**
 
-运行在 Android 手机上的 MCP 服务器，通过 Accessibility/Shizuku 或 root 两种版本，让 Claude、Gemini、ChatGPT 等代理读取屏幕、点击输入、管理文件、执行命令与诊断网络；代理创建的自动化任务保存在手机上按时独立运行。远程连接经内置 Tailscale、Cloudflare Tunnel（root 版）或 OpenAI 官方隧道，配对码一次性使用且可随时撤销。支持 Android 13–17，无 PC 与 ADB 依赖。
+运行在 Android 手机上的 MCP 服务器，使 Claude、Gemini、ChatGPT 等 agent 能通过自然语言操作手机：屏幕视觉操作、应用启动、通知读写、文件管理与命令执行等，并以 8 类工具暴露能力。提供普通 App 版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch 模块）两种形态，无需 PC 或 ADB。远程连接支持内置 Tailscale、root 版 Cloudflare Tunnel 与 OpenAI 官方安全隧道；自动化任务保存于手机本地定时或由通知触发执行，不依赖 agent。
 
 ## 筛选速览
 
@@ -13,32 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 visual/android/filesystem/command/network 等 8 类 MCP 工具，代理可直接操作手机
-- 自动化任务保存在手机本地，无代理参与下按时运行
-- 支持内置 Tailscale、Cloudflare Tunnel 与 ChatGPT 官方隧道三种远程连接方式
-- 代理逐一配对审批、令牌仅存哈希、更新带签名校验
+- 设备端 MCP 服务器，支持本地与远程（Tailscale/Cloudflare Tunnel/OpenAI 隧道）连接
+- 8 类工具：视觉操作、应用/通知、文件系统、命令、网络、自动化等，每类标注只读或可变更
+- 自动化任务离线运行：定时、日历规则或通知触发，root 版重启后仍持续
+- 远程 agent 逐一配对审批，6 位配对码一次性使用，可随时撤销
 
 ## 适用场景
 
-- 用自然语言让代理在手机上设置闹钟、清理文件、排查网络
-- 设定每天定时执行的手机自动化任务
-- 在外通过网页版 ChatGPT 或 Claude Code 远程操作手机
+- 用自然语言让 agent 帮我设置闹钟、回复短信、清理下载目录
+- 把重复的手机操作交给 agent 固化为定时自动化任务
+- 远程从电脑或网页端 agent 控制家中的手机
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  An MCP server that runs on your Android phone, so Claude, Gemini, ChatGPT and other agents can use it.
-> L44: ## Install
+> L174: The endpoint speaks MCP 2026-07-28 and also serves clients that begin with `initialize` (2025-03-26, 2025-06-18 an
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4f0233905e79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cbd3f34ba61b` · [字段定义](../../DATASET.md)*

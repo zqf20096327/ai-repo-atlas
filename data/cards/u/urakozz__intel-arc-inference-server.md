@@ -2,9 +2,9 @@
 
 ⭐ 68 · C++ · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**面向 Intel Arc Pro B70 显卡的 LLM 推理服务器**
+**为 Intel Arc Pro B70 显卡从零编写的 LLM 推理服务器**
 
-从零编写的 LLM 推理服务器，针对 Intel Arc Pro B70（Battlemage）显卡，模型内核为手写 Level Zero 实现，不依赖 PyTorch 或 vLLM。对外提供 OpenAI 兼容 API 与 Anthropic Messages API，支持 MTP/DFlash 2 等草稿加速、int8 KV 缓存扩长上下文、多请求并发与视觉输入。仅支持带 xe 驱动的 Linux，经 Docker 镜像、离线 tar 包或源码构建分发；AGPL-3.0 许可并提供商业许可选项。
+针对 Intel Arc Pro B70/B65 显卡的 LLM 推理服务器，手写 Level Zero 内核实现，不依赖 PyTorch 或 vLLM。对外提供 OpenAI 兼容 API 及 Anthropic Messages API，面向长编码 agent 会话场景。内置 MTP/DFlash 2 等 drafter 投机解码、前缀缓存、int8 预填充、KV cache 量化、多卡张量并行与副本部署，支持 `--max-num-seqs` 并发配置。安装通过 Docker 镜像、tarball 或源码构建；仅支持 Linux 且需 xe 内核驱动与指定版本 GuC 固件；引擎不下载模型，需预先从 Hugging Face 缓存获取。许可为 AGPL-3.0-only 并提供商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手写 Level Zero 内核，无 PyTorch/vLLM 底层
-- OpenAI 兼容 API 及 Anthropic Messages API
-- 支持 MTP/DFlash 2 草稿器与 int8 KV 缓存扩展上下文
-- 镜像经 cosign 签名并附 SBOM 与构建来源
+- 手写 Level Zero 内核，无 PyTorch/vLLM 底层依赖
+- OpenAI 兼容 API 与 Anthropic Messages API，面向编码 agent 会话
+- MTP/DFlash 2/DSpark/DSpine drafter 投机解码与前缀缓存默认开启
+- 支持多卡 tp/replica 部署、int8 KV cache、多请求并发共享
 
 ## 适用场景
 
-- 在 Arc Pro B70 卡上本地运行 Qwen 系列 MoE 模型
-- 为编码 agent 会话提供长上下文推理服务
-- 在离线机器上通过 U 盘部署推理服务
+- 在 Intel Arc Pro B70 上本地运行 Qwen 系列模型
+- 为编码 agent 及其子 agent 提供本地推理服务
+- 离线环境通过 USB 部署推理服务器与模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: **A fast LLM server for Intel Arc Pro B70 cards, written from scratch.**
 > L5: Hand-written Level Zero kernels for every model it runs, no PyTorch or vLLM underneath, and an OpenAI-compatible
-> L208: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for Claude Code
+> L215: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `88d123566f95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e596407ba2ec` · [字段定义](../../DATASET.md)*

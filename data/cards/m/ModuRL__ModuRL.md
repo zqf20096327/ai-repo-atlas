@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ModuRL/ModuRL) · [官网](https://modurl.dev) · 个人维护
 
-**Rust 深度强化学习训练框架：算法、环境、模型一体化**
+**Rust 深度强化学习框架：训练算法与环境集成库**
 
-面向 Rust 开发者的深度强化学习框架，提供 PPO、A2C、SAC、DDPG、TD3、DQN 等训练算法，配套环境接口（经典控制、Box2D、MuJoCo、Atari）、策略分布、经验存储、参数调度与日志组件。基于 burn 张量库，张量形状、设备与优化器配置保持显式，通过类型化 builder 在调用点组装可替换组件。README 声明项目处于早期开发阶段，公共 API 可能随版本变更。含 Atari PPO/DQN 跨框架吞吐基准套件。
+面向 Rust 的深度强化学习框架，提供 PPO、A2C、SAC、DDPG、TD3、DQN 等训练算法，以及环境接口、模型、策略分布、replay buffer、参数调度与日志组件。通过类型化 builder 让张量形状、设备、网络与优化器配置保持显式，各部件可替换。基于 burn 张量库构建，crate 发布于 crates.io，文档在 docs.rs。README 声明项目处于早期开发阶段，公共 API 可能变动；MuJoCo 与 Atari 集成依赖原生库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 PPO、A2C、SAC、DDPG、TD3、DQN、Double DQN 训练算法
-- 环境支持单环境与向量化接口，含经典控制、Box2D、MuJoCo、Atari 集成
-- 类型化 builder 设计，组件（环境/网络/分布/日志器）均可替换
-- 工作区拆分为多个 crates，核心 modurl 默认特性下为纯 Rust
+- 提供 7 种训练算法（PPO/A2C/SAC/DDPG/TD3/DQN/Double DQN）
+- 类型化 builder 在编译期要求各算法组件并校验配置
+- 环境覆盖 classic control、Box2D、MuJoCo、Atari，含向量化与多线程接口
+- 内置与 Stable-Baselines3、CleanRL 的端到端训练吞吐基准套件
 
 ## 适用场景
 
-- 在 Rust 中训练 CartPole、Atari 等环境的强化学习智能体
-- 按需替换 actor-critic 网络结构、策略分布与回放设备
-- 对比不同框架的 Atari 训练吞吐表现
+- 在 Rust 项目中训练强化学习智能体（如 CartPole、Atari）
+- 需要显式控制设备、网络拓扑与训练状态的场景
+- 替换环境、策略分布或日志组件做定制化 RL 实验
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `9b77c429ba62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e48cece07dbd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/dcc123456/cogflo) · [官网](https://dcc123456.github.io/cogflo/) · 个人维护 · 中文 README
 
-**给浏览器操作者的自然语言 AI 自动化扩展（Chrome/Firefox）**
+**给浏览器用户的 AI 自动化扩展：自然语言驱动网页操作**
 
-面向 Chrome/Firefox 的 AI 浏览器自动化扩展（前身 Browser Copilot），在用户真实浏览器与登录会话中运行：侧边栏自然语言 Agent 可读取页面并执行点击、填表、滚动、切标签等操作；另有 56 种 block 的可视化工作流编辑器、定时任务、技能、工作流市场和面向编码 Agent 的 MCP 桥接。模型接入采用 OpenAI 兼容端点预设计，要求所选模型支持 function calling。数据保存在本机，提供四档自主级别（Chat/只读/半自动/全自动）控制危险动作确认。安装为浏览器扩展加载方式，不经过应用商店签名。
+面向 Chrome/Firefox 的浏览器自动化扩展（前身为 browser-copilot）：侧边栏 agent 读取当前页面并执行点击、填表、滚动、切换标签等操作；提供 56 种 block 的可视化工作流编辑器、定时任务（once/daily/weekly/cron）、技能、工作流市场、飞书/Lark 推送，以及让 Claude Code 等 coding agent 通过 MCP 驱动本地 Chrome。支持任意 OpenAI 兼容端点，数据保存在本地；模型需支持 function calling 才能操作页面。安装需 Chrome 116+，源码构建需 Node.js 20+ 与 pnpm。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言侧边栏 Agent 在真实浏览器中执行点击/填表/滚动/切标签
-- 56 种 block 的可视化工作流编辑器与定时任务（once/daily/weekly/cron）
-- 支持任意 OpenAI 兼容端点，内置 DeepSeek/Ollama/硅基流动等预设
-- 四档自主级别与本地密码填充（get_secret 不暴露给模型）
+- 自然语言侧边栏 agent，可在真实登录会话中走完整个流程（如 checkout）
+- 56 种 block 的可视化工作流编辑器，支持录制、AI 生成与定时 cron 运行
+- MCP 本地接入，允许 coding agent 驱动真实 Chrome
+- 四档自主级别（Chat/只读/半自动/全自动），密码经 get_secret 本地填充、不传给模型
 
 ## 适用场景
 
-- 用自然语言让 Agent 代为完成整页结账或配置流程
-- 把重复操作录制/生成为工作流并定时运行
-- 让 Claude Code 等编码 Agent 通过 MCP 驱动真实 Chrome
-- 将结果推送到飞书/Lark 群或远程指令执行任务
+- 用自然语言让浏览器代填表单、走完下单或配置流程
+- 把重复操作录成工作流并定时执行
+- 通过飞书/Lark 群机器人远程触发任务
+- 让 Claude Code 等 coding agent 操作本地浏览器
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L16: **Cogflo is an AI browser-automation extension for Chrome and Firefox.**
-> L194: > The model must support **function calling** (tool use). Without it the
-> L205: - 💬 **Chat** — pure conversation; no reading or acting on the page (cheapest).
+> L22: Open the side panel, ask in plain language, and Cogflo reads the page
+> L41: |Integration|MCP local access|Let coding agents such as Claude Code drive your real Chrome|Settings → Local agent a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `65b0348143c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `20f7c766ae54` · [字段定义](../../DATASET.md)*

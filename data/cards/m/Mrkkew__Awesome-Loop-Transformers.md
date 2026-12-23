@@ -2,9 +2,9 @@
 
 ⭐ 59 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Mrkkew/Awesome-Loop-Transformers) · [官网](https://github.com/Mrkkew/Awesome-Loop-Transformers/blob/main/README.md) · 个人维护 · 中文 README
 
-**循环/递归 Transformer 与潜空间推理的双语论文导读与教程**
+**循环/递归 Transformer 与潜空间推理的双语论文导读清单**
 
-以 awesome-list 形式整理循环 Transformer、latent reasoning 与 test-time compute 领域的论文资源：收录 8 篇精选入门论文与 393 篇全目录（2024 年起 388 篇，核心 342 篇、广义 latent reasoning 46 篇），按 10 个主题分类，每条附原文链接与双语摘要。配套七章节 CPU 可运行教程笔记本（中英文，可在 Colab 运行），用共享块的 Transformer 演示额外循环次数对效果的影响。数据以 JSON 目录形式提供，许可 CC BY 4.0。
+围绕循环 Transformer、潜在推理与测试时计算的双语论文合集：从 394 篇论文中选出 8 篇核心入口，按 10 个主题组织 388 篇 2024 年后的工作，每条附原文链接与摘要；随附七章 CPU 可运行的教学 notebook，用共享块训练小型模型并测量额外循环轮次对准确率的影响。内容以 CC BY 4.0 发布，提供 JSON 目录，网页版更新可能滞后于清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 393 篇论文目录，按 10 主题分类，附原文与作者代码链接
-- 双语（英文/简体中文）论文摘要与教程
-- 七章节 CPU 教程笔记本，可在 Colab 直接运行
-- JSON 目录数据与配套 survey/PDF/BibTeX
+- 394 篇论文收录、按 10 个主题分类的双语导读
+- 8 篇核心论文作为入门路径（Universal Transformers 到 TRM）
+- 七章 CPU 教程：训练共享块模型并测量循环深度效应
+- 提供 JSON 目录与 2026-12-16 更新时间戳
 
 ## 适用场景
 
-- 快速了解循环 Transformer 与 latent reasoning 的代表性论文
-- 按主题查找权重共享深度、自适应计算等方向的研究工作
-- 在 CPU 上动手复现循环深度模型的基础实验
+- 系统学习循环 Transformer 与潜在推理的相关论文
+- 为研究方向查找权重共享/自适应计算/latent CoT 的文献
+- 在 CPU 上动手复现循环深度的基础实验
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Awesome Loop Transformers
 > L7:  Explore how Transformers reuse layers and how related models reason in latent space. Find original papers, bilingua
-> L61: ## Complete catalog
+> L11:  8 key papers · All 394 papers · Tutorial
+> L27: Train a Transformer with one shared block and measure when extra passes help or hurt. The seven-chapter tutorial us
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63148d6872e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `aacf48d11ceb` · [字段定义](../../DATASET.md)*

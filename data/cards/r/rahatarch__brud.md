@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
-**构建 agent 原生软件的可嵌入运行时/内核框架**
+**AI 代理软件的嵌入式内核运行时，供开发者组合代理系统**
 
-BrudOS 是嵌入 Node.js 应用或以本地守护进程运行的内核，用内核、Participants（提供 API 的独立组件）、Compositions 组装 agent 系统；内置 Brud 语法的工具调用解析与路由、事件订阅、拦截器扩展、身份与调用链追踪，七个硬核服务由内容哈希固定且不可移除；非官方 Participant 运行于 WASM Cage 沙箱（内存/燃料受限）。当前为 beta，需 Node.js 22+，仅本地执行（v0.2 计划集中部署），Apache 2.0 许可。
+BrudOS 为 Node.js 应用提供可嵌入的内核运行时，用于组合称为 Participant 的独立软件组件，内置内置工具调用解析（Brud 语法）、内核管理的 API 路由、事件订阅、拦截点、身份与调用链追踪，以及七项不可移除的 hardcore 基础服务。非官方 Participant 运行在 WASM Cage 中做隔离。可嵌入应用或作为本地守护进程运行，当前为 beta 状态，要求 Node.js 22+。面向构建代理引擎或 AI 兼容应用的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ BrudOS 是嵌入 Node.js 应用或以本地守护进程运行的内核，用内�
 
 ## 能力要点
 
-- 内核+Participants+Compositions 的组件组装模型
-- 内置 Brud 语法的工具调用解析与路由引擎
-- WASM Cage 沙箱隔离非官方 Participant（内存/燃料限制）
-- 身份签发与调用链追踪、事件与拦截器扩展机制
+- 内置 Brud 语法的工具调用解析与操作路由引擎
+- 七项以内容哈希固定的 hardcore 内核服务
+- WASM Cage 隔离非官方 Participant（内存与 fuel 限制）
+- npm 嵌入内核或以 npx 运行本地守护进程两种集成方式
 
 ## 适用场景
 
-- 为应用快速搭建 agent 引擎而无需自建工具调用与路由机制
-- 构建 coding-agent 引擎（文件、终端、代码索引、历史等服务组合）
-- 将现有应用能力以 Participant 形式暴露给 AI agent 调用
+- 为编码代理组合文件系统、终端执行、代码索引等服务
+- 将现有应用能力以 Participant 形式暴露给 AI 代理
+- 以本地优先方式部署不依赖中心化托管引擎的代理系统
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  An embeddable runtime for building agent-native software.
 > L13: BrudOS gives your application a kernel for composing independent software components called **Participants**.
-> L73: **Kinds** define the operations Participants provide. **Brud syntax** gives AI models a readable and writable way t
+> L15: Embed it directly into your Node.js application or run it as a local daemon. Then assemble agent systems from reusa
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2838cd8ef7e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1e502c546e1a` · [字段定义](../../DATASET.md)*

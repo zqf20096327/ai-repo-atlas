@@ -2,9 +2,9 @@
 
 ⭐ 63 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/HaseebKhalid1507/SynapsCLI) · 个人维护
 
-**给开发者的终端 AI agent 运行时：并行编排与自主监督**
+**终端内的多 Agent 运行时：并行编排与自治监督**
 
-用 Rust 编写的终端原生 AI agent 运行时，单个约 32 MB 的二进制。后台 daemon 托管会话，会话可在重启后恢复，多终端可附加到同一会话并中途接手；支持多个命名 subagent 并行工作，可在运行中调整方向。凭据存放在 broker 中，agent 仅获得短期的、有作用域限制的 token；支持对轮数、工具调用、时间、token 和成本设置上限。通过扩展、MCP 服务器、JSON-RPC 或 daemon socket 进行构建。明确指出无沙箱，工具以用户身份运行；README 自述项目尚属早期且更新较快。
+以 Rust 编写的单二进制（约 32 MB）终端 Agent 运行时，通过共享后台 daemon 管理会话：会话可跨窗口存续、多个终端可附加同一会话协同操控、命名子 Agent 并行运行。支持订阅 OAuth、API key、云端路由与本地模型等多种接入方式，凭据由 broker 管理、Agent 只获得短期作用域令牌。提供扩展（任意语言 JSON-RPC）、MCP、TUI/管道/JSON-RPC 三种使用形态；README 自述无沙箱，工具以当前用户权限运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 后台 daemon 托管会话，多个终端可附加并中途接手
-- 命名 subagent 并行运行，可在运行中调整
-- 凭据 broker：agent 仅获得短期有范围 token
-- 扩展进程隔离 + 权限清单 + 生命周期 hooks
+- 后台 daemon 管理会话，多终端附加同一会话并可中途接管
+- 命名子 Agent 并行编排，可对单个 Agent 中途转向
+- 支持订阅 OAuth/API key/云路由/本地模型，凭据由 broker 发放短期令牌
+- 任意语言扩展进程隔离运行，MCP 与 JSON-RPC/daemon socket 嵌入
 
 ## 适用场景
 
-- 在终端中并行运行多个 AI agent 处理开发任务
-- 通过脚本或 CI 用 `synaps chat` / `synaps send` 驱动 agent
-- 使用本地模型端点离线运行 agent
-- 以 JSON-RPC 将 agent 引擎嵌入其他软件
+- 在终端中以多 Agent 并行方式完成编码与运维任务
+- 脚本或 CI 中通过 synaps chat/rpc 调用 Agent 引擎
+- 接入本地 Ollama 等模型运行不依赖云端的 Agent 会话
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10:  Run a crew of AI agents in your terminal, on any model, from one ~32 MB binary.
-> L113: - **Agents are programs, not chat.** They happen to use language models. Run them like services.
+> L76: - **Any model.** Claude, Codex, Grok, Copilot, Gemini, Kimi, Meta Muse, Azure, Bedrock, Vertex, any OpenAI-compatib
+> L133: |`synaps rpc`|JSON-RPC over stdio, to embed the engine in other software|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `97f3df18efcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `631286372314` · [字段定义](../../DATASET.md)*

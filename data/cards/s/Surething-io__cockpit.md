@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Surething-io/cockpit) · [官网](https://opencockpit.dev) · 组织维护 · 中文 README
 
-**自托管 AI 编码驾驶舱：一界面运行多模型并审查 agent 改动**
+**自托管开源 AI 编码驾驶舱，统一接入多种模型管理项目**
 
-基于 Claude Agent SDK 与 Pi coding agent 的自托管 Web 工作台，通过 npm 全局安装后在本地启动服务。每个标签页接入一个模型引擎（Claude、Codex、Grok Build、Antigravity、DeepSeek、GLM、Kimi、Ark、Bailian、本地 Ollama），agent 可操作登录态 Chrome、PostgreSQL/MySQL/Redis/Neo4j 及代码图（CodeGraph/Code Map）。每次工具调用生成快照与 diff，提供 /cr、/ar 等审查命令与自定义 SKILL.md 技能；支持桌面应用、手机 UI 与 Tailscale/LAN 远程访问，本地运行无遥测。Windows 为实验性支持。
+OpenCockpit 是一个开源、可自托管的 AI 编码驾驶舱，以 Web 服务形式在本地运行（npm 全局安装，默认端口 3457），通过标签页并排打开多个模型会话。每个标签页选择一个引擎（API key 或 coding-plan key 即用，无需逐家装 CLI），内置 Pi coding agent 可操作文件、Git、LSP、代码图谱、已登录的 Chrome 标签页（经浏览器扩展）与 PostgreSQL/MySQL/Redis/Neo4j 数据库；每次工具调用生成快照与 diff 供审查，7 天本地历史。支持子代理（Bots）、定时任务、手机 UI 与 Tailscale/LAN 远程访问。Windows 为实验性支持；默认引擎需安装 Claude Code。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每标签页一个引擎，支持 9 类模型，API key 或 coding-plan key 即接入，Ollama 无需配置
-- agent 驱动登录态 Chrome 标签、PostgreSQL/MySQL/Redis/Neo4j 与代码图
-- 每次工具调用（含 Bash）快照，7 天本地历史，逐调用或逐轮 diff 审查
-- 桌面端（macOS/Windows）、手机 UI、LAN/Tailscale 远程访问与 token 认证
+- 9 种引擎原生接入：粘贴 API key 或 coding-plan key 即用，无需逐家安装 CLI
+- agent 可操作已登录 Chrome、四种数据库与代码图谱（CodeGraph/Code Map）
+- 每次工具调用（含 Bash）生成快照与 diff，含 7 天本地历史
+- 桌面应用、手机 UI 与 Tailscale/LAN 远程访问，密钥留在本机
 
 ## 适用场景
 
-- 在本地托管一个界面并行运行多家模型做编码会话
-- 让 agent 操作浏览器与数据库后逐条审查其改动
-- 内网/手机远程访问自己机器上的编码 agent
+- 在同一界面并排运行多个模型的编码会话并对比回答
+- 让 agent 查数据库、操作浏览器并逐变更审查其改动
+- 通过手机或远程网络接入本机的编码会话
+- 用 /task、Bots 与定时任务把重复工作流固化
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: > **OpenCockpit is an open-source, self-hosted AI coding Cockpit.** Run any model — Claude, Codex, Grok Build, Gemi
 > L40: **Claude** (default, official Agent SDK), **Codex**, **Grok Build**, **Antigravity** (Gemini, via Google's `agy` CL
-> L92: **Requirements:** macOS, Linux or Windows (experimental) · Node.js ≥ 22.19 · Git · Claude Code for the default engi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3a4452d5f752` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7473af7527d1` · [字段定义](../../DATASET.md)*

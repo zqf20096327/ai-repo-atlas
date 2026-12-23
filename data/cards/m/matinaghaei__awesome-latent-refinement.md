@@ -2,9 +2,9 @@
 
 ⭐ 44 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
-**潜在空间迭代推理与规划研究论文清单**
+**面向研究者的潜空间迭代推理与规划论文清单**
 
-按研究类别组织的论文目录：聚焦通过反复更新潜在状态进行推理的模型与智能体。条目分为推理模型（专用递归推理架构、循环语言模型）与交互智能体（视觉-语言-动作模型、无模型规划、强化学习中的内部计算）两大板块，按年份排列，部分条目附 arXiv、代码、HuggingFace、网站等链接。仓库明确列出收录与排除标准，排除纯文本自精炼与显式树搜索类工作。
+一份 awesome 型研究论文聚合清单，主题是用迭代潜状态计算进行推理与规划的模型和 agent。条目按推理模型（专用 reasoner、循环语言模型）与交互 agent（视觉-语言-动作模型、无模型规划、强化学习内计算）组织，按年份排列，部分条目附代码、HuggingFace 资源与网站链接；清单明确列出排除标准（纯文本自我精炼、文本空间搜索等）。使用者为机器学习研究者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录循环/递归潜在推理架构与循环语言模型两类论文，按年份组织
-- 覆盖 VLA 智能体、无模型规划与强化学习内部计算研究
-- 部分条目附代码、checkpoint 与 HuggingFace 链接
-- 提供明确的收录/排除标准以界定范围
+- 按推理模型与交互 agent 两大类组织论文条目，按年份排列
+- 部分条目附带代码、HuggingFace 资源与项目网站链接
+- 列出明确的收录排除标准（如纯文本 self-refinement 不收录）
+- 提供贡献指南与 LICENSE 文件
 
 ## 适用场景
 
-- 调研潜在空间推理与 test-time compute 相关论文
-- 查找带开源实现的递归推理模型研究
-- 了解 VLA 与 RL 智能体中迭代潜在计算的进展
+- 调研潜空间推理与循环深度方向的研究进展
+- 查找带开源实现的 latent refinement 相关论文
+- 了解强化学习中内部计算与规划的研究脉络
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L19: ## 🧠 Overview
 > L29: The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and
 > L31: ## 🧬 Reasoning Models
-> L245: ## 🔒 Inclusion Criteria
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3e2d740c9534` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8c633eb521eb` · [字段定义](../../DATASET.md)*

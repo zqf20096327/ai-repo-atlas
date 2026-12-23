@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
 
-**本地桌面应用：在个人电脑上离线问答自己的文档**
+**本地运行的桌面 AI 文档问答应用：对本地文件提问并给出引用**
 
-基于 Tauri/Rust/Svelte 的跨平台桌面应用（Mac/Windows/Linux），在本机运行 AI 对本地文档做问答。核心机制：把文件夹链接为 Shelf，由 Chat 检索并回答，每条答案带指向源文件片段的引用；首次启动按机器内存推荐并下载 AI 模型，之后离线生成。附加功能：可复用提示（Recipes）、全局指令（House rules）、语音转录（whisper.cpp，465MB 模型）、文件生成（Word/Markdown/HTML/CSV 等）与 Shelf 文件整理。MIT 许可、免账号。联网仅用于下载模型与检查更新。
+面向 Mac、Windows 与 Linux 的桌面应用（MIT 许可、无需账号），在本机运行下载好的 AI 模型，对用户文件夹（Shelf）中的文档进行检索问答，答案附带可溯源的文件引用。核心机制：Shelf 索引文件夹内容（默认上限 1,000 个文件）、Recipe 复用提示词、House rules 全局指令、默认关闭的联网查询开关。语音输入与录音转写由 whisper.cpp 在本地完成。文档不上传，网络仅用于下载模型与检查更新。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地检索问答，答案逐条引用来源文件与片段
-- 首次启动按机器内存推荐可运行的 AI 模型
-- whisper.cpp 本地语音转录（录音与麦克风输入，465MB 模型）
-- 支持 PDF/Office/EPUB/邮件/网页等文档格式及音频转录
+- 本地模型生成回答，每个答案引用所依据的源文件
+- Shelf 机制将文件夹链接为可检索知识库，支持 PDF/Word/Excel/EPUB 等格式
+- whisper.cpp 本地语音转写，支持录音时间点引用与会议纪要草稿
+- Chat 可生成 Word/Markdown/HTML/CSV 等文件并整理文件夹（操作需确认）
 
 ## 适用场景
 
-- 在不上传文件的前提下向自己的文档提问
-- 团队每人本地安装，指向共享文件夹问答
-- 会议录音转录并生成纪要
-- 把每周重复的请求存为 Recipe 一键复用
+- 对本地文档库提问并获得带文件出处的回答
+- 团队每人独立安装，共享文件夹各自索引，不经中间服务器
+- 离线环境（无联网）下处理录音转写与文档检索
+- 用 Recipe 与 House rules 固化重复性问答流程
 
 ## 场景标签
 
-`文档问答` `语音识别` `AI 写作` · 领域:内容生成
+`文档问答` `语音识别` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Rebost is a desktop application for Mac, Windows, and Linux. It runs an AI on the machine where it is installed and 
 > L9: Documents reach the AI through a Shelf, a folder on the same machine that a conversation can be pointed at. Chat sea
-> L73: With voice on, the microphone button in the composer (⌘⇧D on a Mac, Ctrl+Shift+D on Windows and Linux) writes what 
+> L11: The first launch offers an AI sized for the machine's memory and downloads it. That file stays on disk, and every l
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `097487b8206a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `22736a65bcf7` · [字段定义](../../DATASET.md)*

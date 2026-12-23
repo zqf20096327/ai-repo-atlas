@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tylerjrbuell/reactive-agents-ts) · [官网](https://docs.reactiveagents.dev) · 个人维护
 
-**TypeScript agent 框架：可审计、可控制地构建 agent**
+**TypeScript agent 框架：可控可审计地在本地或云端模型上运行 agent**
 
-开源 TypeScript agent 框架，基于 Effect-TS 构建，提供可控、可观测的运行框架。同一代码可在本地模型（Ollama）与托管 API（Anthropic/OpenAI/Gemini 等 9 家 provider）之间切换，只改模型一行。每次运行生成包含工具调用与交付物的运行回执，可 Ed25519 签名；每次运行写 trace，失败可用 rax CLI 诊断原因；支持 12 个生命周期阶段钩子、trace 回放、可选的崩溃恢复（checkpoint）。Cortex 为本地 studio 用于实时查看运行与检查 trace。安装依赖 Bun 或 Node.js 22.5+，pre-1.0 阶段，小版本可能存在破坏性变更。
+基于 Effect-TS 与 Bun 的开源 TypeScript agent 构建框架。核心机制包括：同一份代码切换本地模型与云端 API、每次运行产出带证据判定且可选 Ed25519 签名的运行回执（Receipt）、12 个生命周期阶段的 hook 与失败原因诊断命令、可崩溃恢复的持久化运行、默认无遥测。内置 Cortex 本地可视化 Studio 用于实时查看运行、检查 trace 与构建 agent。面向需要在本地模型与托管模型间可靠迁移、并对运行过程做审计的开发者。pre-1.0 阶段，minor 版本可能破坏兼容。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 9 家 LLM provider 支持，含 Ollama 本地模型与 LiteLLM 桥接
-- 每次运行生成回执（receipt），可选 Ed25519 签名
-- trace 诊断与回放：rax diagnose 定位失败原因，12 个生命周期钩子
-- Cortex 本地 studio 实时查看与调试运行
+- 同一份代码在 4B 本地 Ollama 模型与 Claude/GPT/Gemini 间切换，仅改模型行
+- 每次运行生成工具调用、交付物与结束原因的回执记录，可选 Ed25519 签名
+- 12 个生命周期阶段 hook、失败原因诊断（rax diagnose）与固定工具结果的 trace 重放
+- 支持 ReAct、Plan-Execute、Tree-of-Thought 等 8 种推理策略
 
 ## 适用场景
 
-- 同一 agent 代码在本地小模型与云端前沿模型间切换运行
-- 需要每次运行留有可审计证据链的 agent 应用
-- agent 生产运行中需要崩溃恢复与失败根因诊断
+- 用 TypeScript 搭建可对接本地小模型或云端大模型的 agent 应用
+- 生产环境中审计每次 agent 运行使用了什么工具、如何结束
+- agent 运行失败时诊断具体原因并复现 trace
+- 本地机器上实时检查 agent 运行的上下文与熵轨迹
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L7: An open-source TypeScript framework for building agents, built on a controllable, observable harness that runs relia
 > L31: |**9 LLM providers**|Anthropic, OpenAI, Gemini, Groq, xAI, Amazon Bedrock (Claude), Ollama (local), LiteLLM (40+ mo
+> L24: - **Failed runs explain themselves.** Every run writes a trace, and `rax diagnose cause <runId>` names why it faile
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `755fc35baf82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d2a04f7c62ec` · [字段定义](../../DATASET.md)*

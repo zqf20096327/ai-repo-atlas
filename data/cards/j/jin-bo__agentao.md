@@ -2,9 +2,9 @@
 
 ⭐ 318 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
-**Python 可嵌入的本地优先治理型 agent 运行时**
+**本地优先的可治理 AI agent 运行时，供 Python 应用嵌入**
 
-面向 Python 宿主的 agent 运行时：可嵌入应用、作为 CLI REPL 或 ACP 服务器运行。内置工具确认与四种权限模式（read-only/workspace-write/full-access/plan）、macOS sandbox-exec、MCP（stdio/Streamable HTTP/SSE）与 ACP 协议、SQLite 持久记忆（含中文分词）、JSONL 会话回放与 LLM 日志。要求 Python 3.10+，启动需配置 OPENAI_API_KEY/BASE_URL/MODEL 三个环境变量，可通过 env 切换多家 provider。
+面向 Python 宿主的嵌入式 agent 运行时，也可作为 CLI 或 ACP 服务器运行。内置工具确认与四种权限模式、macOS sandbox-exec 沙箱、MCP（stdio/HTTP/SSE）与 ACP 协议、Markdown 长期记忆、技能自动发现与 GitHub 安装、会话保存恢复及 JSONL 回放。安装仅需 pip，无数据库与云依赖；需配置环境变量指定模型提供商方可启动。文档提供双语开发者手册与站点 agentao.cn。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种权限模式 + 工具确认 + macOS sandbox-exec 的约束机制
-- MCP（stdio/Streamable HTTP/SSE）与 ACP（全 agent JSON-RPC）双协议
-- SQLite 持久记忆（用户/项目双作用域，rjieba 中文分词）
-- JSONL 会话录制与 /sessions 恢复、克隆、/export 导出 Markdown
+- 工具确认、四种权限模式与 macOS 沙箱的治理机制
+- MCP（stdio/Streamable HTTP/SSE）与 ACP（JSON-RPC）协议支持
+- Markdown 长期记忆、跨会话摘要与 JSONL 会话回放
+- skills/ 自动发现，可通过 agentao skill install 从 GitHub 安装
 
 ## 适用场景
 
-- 在自己的 Python 应用中嵌入带权限控制的 agent
-- 终端里通过 REPL 驱动 agent 处理本地项目任务
-- 给 coding agent（Claude Code/Codex）提供嵌入集成手册
-- 需要对 agent 会话做审计与回放的团队环境
+- 在 Python 应用中嵌入带权限控制与审计的 agent 能力
+- 在终端以 CLI/REPL 方式驱动 agent 执行任务
+- 通过 MCP 接入外部工具、以 ACP 暴露完整 agent
+- 需要会话记录与回放以审查 agent 行为的场景
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: > **Agentao** is a **Governed Agent Runtime** — a local-first, private-first, embeddable agent harness for Python h
-> L86: |**Connectivity** (连接)|Agents must reach the world beyond training|MCP (stdio / Streamable HTTP / SSE) · ACP (full-
-> L103: |**Embedding**|`Agentao(...)` constructor · `events()` stream · `active_permissions()` · capability injection · AC
+> L83: The name encodes the design: *Agent* (capability) + *Tao* (governance). Three pillars of a governed runtime:
+> L88: |**Connectivity** (连接)|Agents must reach the world beyond training|MCP (stdio / Streamable HTTP / SSE) · ACP (full-
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `72eb1c2616a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `c77e054cf650` · [字段定义](../../DATASET.md)*

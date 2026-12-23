@@ -2,9 +2,9 @@
 
 ⭐ 73 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
 
-**小说写作应用：用自备 LLM 密钥改写、续写并管理故事**
+**AI 小说写作应用：Windows 桌面与浏览器双端**
 
-基于 .NET 11 的小说写作工具，提供 Windows MAUI 桌面版与无服务器 Blazor WebAssembly 浏览器版，共享一套 Razor UI。核心是段落编辑器与结构化故事数据（时间线、地点、角色、章节），可选 Knowledge Base 与写作声音（词法指纹）。AI 功能包括改写段落、Story Chat、分镜图片、有声书与视频生成，均需用户自备 Google AI、OpenAI 或 ElevenLabs 密钥。提供本地 MCP 服务器与 WebMCP 供 AI agent 操作全部功能；模型接入前须通过能力探测。嵌入模型本地运行（ONNX all-MiniLM-L6-v2）。
+基于 .NET 11 的小说写作应用，提供 Windows MAUI 桌面版与 Blazor WebAssembly 浏览器版。核心是段落编辑器，AI 可改写选中文本；支持时间线、地点、角色、章节的结构化故事数据，可选知识库与写作声音（词汇指纹）。5.0 新增配图、参考表、有声书与视频生成，需用户自备 Google AI、OpenAI 或 ElevenLabs key。嵌入模型本地运行（ONNX）。提供 MCP/WebMCP 让 AI agent 操作全部功能。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Windows MAUI 与浏览器 WASM 双端应用，共享同一 Razor 类库
-- AI 改写段落、Story Chat、图片/有声书/视频生成，使用用户自备密钥
-- 本地 MCP 服务器与 WebMCP 让 agent 操作全部功能，花钱或删除前需确认
-- 模型接入前执行能力探测（工具调用与 JSON 解析检查），嵌入模型本地 ONNX 运行
+- 段落编辑器中 AI 改写选中文本，配 Story Chat 与知识库
+- 故事数据含时间线/地点/角色/章节结构，V1 与 V2 文件互通
+- MCP（桌面本地）与 WebMCP（浏览器）开放全部功能给 AI agent，花费前需确认
+- 5.0 支持插图、有声书、视频生成，使用用户自己的 API key
 
 ## 适用场景
 
-- 用 AI 改写和续写小说章节并维护角色/时间线一致性
-- 为故事生成配图、有声书与视频
-- 从浏览器直接写作，故事保存在 localStorage 并可导出
-- 让 AI agent 通过 MCP 代为操作写作应用的各项功能
+- 用结构化时间线与角色资料辅助写长篇小说
+- 让 AI agent 通过 MCP 代为操作写作应用功能
+- 为章节生成配音有声书或插图
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Write your next novel faster and easier.
-> L35: All of it is optional and uses your own Google AI, OpenAI or ElevenLabs key. Without a key, none of it appears.
-> L146: Both apps let an AI agent use every feature. It is off until you turn it on in **Settings**, and the app asks befo
+> L7: The V2 story workspace: the paragraph editor showing a section the AI rewrote
+> L16: A two-minute tour of 4.0: connect an AI provider, create a story, write with AI, Story Chat, the Knowledge Base and
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `76089c727d1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `abb9a6a80156` · [字段定义](../../DATASET.md)*

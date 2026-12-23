@@ -1,10 +1,10 @@
 # PlutoKeating/dsh-lark-bot
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 组织维护 · 中文 README
 
-**把 DeepSeek Harness 本机 coding agent 接入飞书/Lark 的桥接插件**
+**把 DeepSeek Harness 接入飞书的扫码即用桥接 bot**
 
-面向使用 DeepSeek Harness（dsh）的开发者的飞书/Lark 桥接插件：走飞书 WebSocket 出站长连接，无需公网 IP 或内网穿透，扫码 30 秒绑定后可在手机私聊/群聊/话题中指挥本机 coding agent。功能包括流式卡片、每会话隔离 git worktree 工作区、并行多任务、多角色 Agent、对话内模型/密钥管理、跨会话通知、`/upgrade` 飞书内自更新，以及 dsh 崩溃后仍可回复与自愈的安全网守护。以 npx 一键安装进 dsh profile，需 Node.js ≥ 22.19 与已配置密钥的 dsh；AGPL-3.0，商用需另行授权。
+以 dsh 插件形式提供的飞书/Lark 桥接工具：走飞书 WebSocket 出站长连接，免公网 IP、域名、服务器与内网穿透，支持 Linux/macOS/Windows。用户扫码绑定后在手机、群聊、话题里指挥本机 coding agent，功能覆盖流式过程卡片、并行多任务与 git worktree 会话隔离、多角色 Agent、跨会话通知、对话内模型/密钥管理，以及 dsh 崩溃后仍可回复的安全网守护。需本机已装 dsh 并配置 DEEPSEEK_API_KEY，Node.js 24/26 运行时。AGPL-3.0，商用/SaaS/闭源二开需另行授权。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 飞书 WebSocket 出站长连接，无需公网 IP/域名/内网穿透
-- dsh 崩溃后飞书仍可回复，`/safemode` 自愈并自动恢复排队任务
-- 每会话自动创建隔离 git worktree 项目工作区
-- 多角色 Agent（`/role`）与对话内模型/密钥管理卡片
+- 飞书 WebSocket 长连接接入，免公网 IP/域名/服务器
+- 安全网守护：dsh 崩溃后飞书仍可回复并可 /safemode 自愈
+- 并行多任务、每会话隔离 git worktree 工作区
+- 对话内 /config 卡片切换供应商与热更新密钥
 
 ## 适用场景
 
-- 在手机飞书里远程指挥本机 coding agent 执行任务
-- 同一群聊并行跑多个任务并保持会话隔离
-- 任务完成后跨会话推送到其他群并 @ 相关人
+- 在手机飞书里远程指挥本机 coding agent 写代码
+- 同一群聊并行跑多个隔离的开发任务
+- 跨群/私聊推送任务完成与审批通知
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L19: 让 DeepSeek Harness 成为你飞书里的一员，在手机、群聊、话题里直接指挥本机 coding agent。
-> L104: - **DeepSeek Harness（`dsh`）**：已验证 **0.1.0-rc.8**（2026-08-25），经官方 `@deepseek-ai/dsh-sdk-client` / `dsh-acp` 接入；锁定版本
+> L21: 让 DeepSeek Harness 成为你飞书里的一员，在手机、群聊、话题里直接指挥本机 coding agent。
+> L113: - **DeepSeek Harness（`dsh`）**：已验证 **0.3.0-rc.4**（2026-12-22），经官方 `@deepseek-ai/dsh-sdk-client` 接入；锁定版本与升级政策见 `docs
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8b27944e2127` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `64d7fb9f24c2` · [字段定义](../../DATASET.md)*

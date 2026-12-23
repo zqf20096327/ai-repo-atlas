@@ -2,9 +2,9 @@
 
 ⭐ 60 · C++ · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/DreamDonghao/insoulforge) · 个人维护 · 中文 README
 
-**给 QQ 群主/开发者：基于 Agent 架构的智能群聊机器人后端**
+**QQ 群聊 AI 机器人后端：自主对话、长期记忆与人格定制**
 
-基于 C++23 与 Agent 架构的 QQ 群聊机器人后端，遵循 OneBot 协议标准，本身不含聊天平台协议实现，需配合 NapCat/SnowLuma 等 OneBot 实现使用。核心机制为 Jev 结构化决策模型与 Router LLM 分层判定是否回复，Executor 负责生成回复并调用工具；支持长期记忆提取、好感度评分、可选 Embedding 语义召回、Lua 自定义工具、HTTP MCP 服务接入及 Vue3 Web 管理后台。统一使用 Docker Compose 部署。
+基于 OneBot 协议的 AI 聊天机器人后端，通过 agent 处理群聊与私聊：可配置回复时机（自主加入或@触发）、多条消息发送、引用与表情包。支持按提示词设定人格、按群组添加指令与角色图；记录昵称、偏好与近期互动，可接入嵌入模型做长期记忆检索。回复决策、响应生成与记忆维护可分别选择模型并配置备用模型。工具扩展支持 Lua 脚本、HTTP MCP 服务与独立运行的 Activity 服务。部署依赖 Docker Compose、已有 OneBot 服务与模型提供方凭证。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Jev 决策模型快速判定回复，低置信度由 Router LLM 兜底
-- 自动提取群友喜好与重要事件，可选 Embedding 语义召回长期记忆
-- Lua 脚本与异步 HTTP 自定义工具，支持接入 HTTP MCP 服务
-- Web 管理后台可视化配置模型预设、提示词与工具
+- 回复决策、响应生成、记忆维护三类模型分别可选并支持备用模型
+- Lua 脚本与 HTTP MCP 服务双通道工具扩展
+- 可接入嵌入模型按当前话题召回长期记忆
+- Web 面板管理人格、群组回复规则与模型配置
 
 ## 适用场景
 
-- 给 QQ 群搭建带记忆与人设的智能回复机器人
-- 通过 Lua 脚本扩展机器人的自定义能力
-- 用 Web 后台统一管理多个群聊会话与模型配置
-- 让机器人识别群内语音和图片并生成图片
+- 给 QQ 群部署一个能自主判断何时发言的聊天机器人
+- 为机器人配置专属人格并按群组定制指令
+- 让机器人记住群成员的昵称偏好并生成图片/语音内容
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: 一个基于 Agent 架构的智能 QQ 群聊机器人后端。
-> L14: - **Jev 决策与智能回复** - 可选用 Jev 专用结构化决策模型快速判断是否回复，减少高频判断对聊天模型的依赖；低置信度或请求失败时由 Router LLM 兜底，再由 Executor 生成回复与调用工具
-> L29: 统一使用 **Docker Compose** 部署，完整步骤见 **部署教程**。
+> L5: **InSoulForge is an open-source AI chatbot backend built on the OneBot protocol.**
+> L7: InSoulForge uses an agent to handle group and private conversations through a OneBot service.
+> L29: You’ll need Docker Compose, an existing OneBot service, and credentials for a model provider. Follow the deployment
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `67ff2c021fa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1fb885257369` · [字段定义](../../DATASET.md)*

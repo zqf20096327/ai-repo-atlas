@@ -2,44 +2,43 @@
 
 ⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Dicklesworthstone/chat_shared_conversation_to_file) · 个人维护
 
-**把 AI 聊天分享链接转为 Markdown/HTML 转录的 CLI 工具**
+**把 ChatGPT/Gemini/Grok/Claude 分享链接导出为 Markdown+HTML 的 CLI**
 
-单文件 Bun 实现的命令行工具：接收 ChatGPT、Gemini、Grok、Claude 的公开分享链接，用 Playwright 无头 Chromium 抓取页面（Claude 因 Cloudflare 防护改用本机 Chrome 会话 cookie + DevTools 协议），按各家选择器抽取用户/助手消息，生成保留代码围栏语言的 Markdown 与零 JS 的静态 HTML 双文件，文件名 slug 化并自动去重。可选一条命令发布到 GitHub Pages 生成索引微站。面向需要归档、引用或托管 AI 对话的用户，需安装脚本安装，Claude 路径要求本机已装 Chrome 并登录。
+单文件 Bun CLI：接收四家 AI 助手的公开分享链接，用无头浏览器抓取页面，按各平台选择器与回退链提取对话内容，经 Turndown 转换生成保留代码围栏与语言标注的 Markdown，并附带零 JS 的静态 HTML 副本（含 TOC、highlight.js）。文件名由标题 slug 化并自动避让冲突。可选通过 GitHub CLI 一键发布到 GitHub Pages 微站；Claude.ai 因 Cloudflare 防护需复制本机 Chrome 会话 cookies 经 DevTools 协议提取，故要求已安装并登录 Chrome。首次运行需下载 Playwright Chromium。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 ChatGPT/Gemini/Grok/Claude 四家公开分享链接，URL 自动识别提供商
-- Claude 路径通过复制 Chrome 会话 cookie + CDP 绕过 Cloudflare 防护
-- 确定性 slug 文件名 + 冲突自动后缀，temp+rename 原子写入
-- 可选 --publish-to-gh-pages 一键发布为带索引的静态微站
+- 四平台公开分享链接统一导出为 Markdown 与静态 HTML 双格式
+- 保留代码围栏语言标注、去除引用标签、确定性文件名防覆盖
+- 可选一键发布到 GitHub Pages（默认仓库 my_shared_conversations）
+- Claude.ai 经复制 Chrome 会话 cookies 的 CDP 方式绕过自动化拦截
 
 ## 适用场景
 
-- 把 AI 聊天分享链接转成干净的 Markdown 归档或引用
-- 生成零 JS 的静态 HTML 转录页用于托管或打印
-- 一条命令把多个 AI 对话发布成 GitHub Pages 微站
+- 把与 AI 助手的长对话存档为本地 Markdown 文件
+- 为分享的对话生成静态网页便于托管与检索
+- 在 CI 中静默抓取分享链接为纯 Markdown
 
 ## 场景标签
 
- · 领域:开发工具/文档转换
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: Single-file Bun-native CLI that turns public ChatGPT, Gemini, Grok, and Claude share links into clean Markdown + HTM
-> L34: - Selector strategy: provider-specific selectors with fallback chains—ChatGPT uses `article [data-message-author-ro
-> L43: **For ChatGPT, Gemini, and Grok:**
+> L20: - **Multi-provider**: Works with public shares from ChatGPT (`chatgpt.com/share`), Gemini (`gemini.google.com/share
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `ebdd3dcd324b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b08db18e666e` · [字段定义](../../DATASET.md)*

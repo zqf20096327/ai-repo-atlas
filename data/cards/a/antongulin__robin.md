@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/antongulin/robin) · [官网](https://www.robinreview.dev) · 个人维护
 
-**以 GitHub Action 形式为 PR 提供免费 AI 代码评审的机器人**
+**给个人开发者的免费 AI PR 代码审查 GitHub Action**
 
-以可复用 GitHub Workflow 形式运行的代码评审机器人：PR 打开或评论 /robin 时触发，调用用户自备的 LLM API key，在 PR 上发布摘要与行内评论，可附一键修复建议。默认 agent 模式下模型可通过工具读取调用者、类型与测试，快照经 GitHub API 获取、不执行 PR 代码，工具失败时回退到 diff-only。支持 OpenRouter 免费模型及 OpenAI、Groq、Ollama 等 provider，可运行在 GitHub 托管或自托管 runner，输出 LLM 用量报告。
+以 GitHub Action 形式运行的代码审查机器人：PR 打开或评论 /robin 时触发，输出摘要与行内评论，可带一键修复建议；默认启用仓库工具读取（callers/types/tests），可显式关闭为 diff-only。采用 BYOK 模式——在仓库内运行并调用用户自配的 LLM 端点，无订阅与按席费用；通过 npx 安装器生成 workflow 文件并为本地编码 agent 安装 companion skill，提供 token 用量报告与自托管 runner 支持。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- PR 打开或评论 /robin 触发评审，附行内评论与一键修复建议
-- BYOK 接入任意 OpenAI 兼容端点，OpenRouter free 路由 $0
-- agent 模式读取仓库上下文，工具失败自动回退 diff-only
-- npx robin-review 或 curl 脚本一键安装，幂等可重复运行
+- PR 触发的行内评论审查与 /robin 手动重审
+- BYOK：workflow 调用用户自配的 LLM URL，无独立服务注册
+- 默认 agent-mode 可读取仓库文件，agent-mode: off 保持 diff-only
+- LLM 用量报告以 JSON 输出供下游 job 读取
 
 ## 适用场景
 
-- 给开源或私有仓库的每个 PR 自动跑 AI 代码评审
-- 不想为 SaaS 评审机器人按席位付费、自带 API key 自建
-- 在自托管 runner（Mac mini/家庭服务器）上运行评审流程
+- 个人项目每个 PR 自动获得 AI 代码审查
+- 用 OpenRouter 免费档零模型费用跑审查
+- 自托管 runner 上离线执行审查流程
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: Free AI code reviews for every pull request. You bring an API key; Robin reviews show up like a teammate left commen
-> L31: - Reviews with repository tools by default, so tool-capable models can check callers, types and tests; explicit `ag
-> L36: You are **not** signing up for a separate review bot service. The workflow runs in your repo and calls the AI URL y
+> L5: Working on your own? Robin gives you a second pair of eyes on the code you or your coding assistant want to merge. W
+> L24: You are **not** signing up for a separate review bot service. The workflow runs in your repo and calls the AI URL y
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `067728d203d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `c0fd41fd6a91` · [字段定义](../../DATASET.md)*

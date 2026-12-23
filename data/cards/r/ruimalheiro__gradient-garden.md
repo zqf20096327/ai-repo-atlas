@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ruimalheiro/gradient-garden) · 个人维护
 
-**面向研究的模型训练/评测一体化实验代码库**
+**面向 ML 研究者的模型训练与实验代码库**
 
-个人维护的开源研究代码库，把模型架构、训练目标、优化器、数据准备、分布式执行、检查点、推理与评测放在同一代码库中，便于检视与修改。支持预训练、SFT、DPO、LoRA、知识蒸馏；包含自研 Tendril/TendrilMoE 架构与 Hugging Face 模型包装器；执行支持单机 CPU 调试到多机 DDP/FSDP2。实验以 recipe（YAML）描述配置与数据，数据准备支持数据集 revision 固定、加权混合与按源 token 预算、可断点续跑。评测覆盖 HellaSwag/WinoGrande/ARC/IFEval 等。当前聚焦 CUDA 语言模型训练。
+把模型设计、数据准备、训练与评估整合在单一代码库中的机器学习研究项目，面向希望通过受控实验验证架构或训练目标的研究者。通过 YAML recipe 组织预训练、SFT 与 DPO 三个阶段，共享引擎处理梯度累积、分布式执行、精度与 checkpointing；支持 DDP/FSDP2 多卡多节点训练，提供数据准备、评估对比与文本生成脚本。要求 Python 3.11+，安装方式为源码 venv 加 requirements.txt。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 预训练/SFT/DPO/LoRA/蒸馏训练工作流，支持 DDP/FSDP2 多机多卡
-- recipe 机制将实验配置与数据定义绑定在一起
-- 可复现数据准备：数据集 revision 固定、确定性混合、断点续跑
-- 自研 Tendril/TendrilMoE 架构（GQA/RoPE/MoE）与 Hugging Face 模型包装器
+- 统一 recipe 驱动预训练、SFT 与 DPO 三个训练阶段
+- DDP/FSDP2 分布式训练，torchrun 单机四卡示例
+- 支持 CUDA GPU BF16 与 CPU fp32 调试路径
+- checkpoint 对比评估输出 loss 与 perplexity JSON
 
 ## 适用场景
 
-- 研究者在同一代码库里做训练方法与架构实验
-- 做带精确 token 预算与数据混合配方的预训练实验
-- 在标准基准（HellaSwag/IFEval 等）上评测自训模型
+- 用自有 recipe 做语言模型预训练或微调实验
+- 对比不同 checkpoint 的验证损失与困惑度
+- 在多 GPU 节点上做分布式训练
 
 ## 场景标签
 
-`模型训练` `微调` `模型评测` `强化学习` · 领域:评测与运维
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: Gradient Garden is an open research codebase for experimenting with machine learning models, training methods, data,
-> L5: The goal is to keep the important parts of the research stack easy to inspect and modify: model architectures, train
-> L7: The project currently focuses on CUDA-based language-model training, but it is not intended to be limited to languag
+> L3: Gradient Garden is an open source project for machine learning research. It brings together model design, data prepa
+> L26: Each task would specify how to prepare data, build loaders and measure batch size. The shared engine would handle g
+> L93: To resume training, pass the original recipe and a saved checkpoint. To train on four GPUs on one node with DDP, ru
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `9532ed88b375` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `45179e3dd641` · [字段定义](../../DATASET.md)*

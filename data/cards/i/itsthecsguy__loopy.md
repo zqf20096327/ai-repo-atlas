@@ -2,9 +2,9 @@
 
 ⭐ 71 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
-**自托管 LLM 推理引擎，在 Apple Silicon/NVIDIA GPU 上本地运行 GGUF 模型**
+**在 Apple Silicon 和 NVIDIA GPU 上本地运行 GGUF 模型的推理引擎**
 
-用 Rust 编写的自托管 LLM 推理引擎，支持 CUDA 与 Metal 后端，在 Apple Silicon Mac 或带 NVIDIA GPU 的 Linux 机器上本地运行 GGUF 语言模型。提供终端聊天（loopy run --chat）、Web UI 聊天界面、OpenAI 与 Anthropic 兼容的 HTTP API（/v1/chat/completions），并支持连续批处理的多用户并行服务。内置模型目录经 loopy pull 下载，也可直接传入本地 GGUF 路径。Linux 运行需 NVIDIA 驱动与 CUDA Toolkit 12.8+。
+用 Rust 编写的自托管 LLM 推理引擎，支持 Metal（Apple Silicon）与 CUDA（Linux + NVIDIA GPU）后端，读取 GGUF 格式模型。提供终端聊天（loopy run）与服务器模式（loopy serve，带 Web UI），暴露 OpenAI 和 Anthropic 兼容的 HTTP API，内置若干模型的快捷下载名，并支持直接传入本地 GGUF 路径。安装方式为 GitHub Releases 压缩包或从源码 cargo build；源码编译需 Rust 1.88+，Linux 需 NVIDIA 驱动与 CUDA Toolkit 12.8+。README 内含与 llama.cpp、Ollama 的吞吐对比基准及逐项脚注说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 CUDA 与 Metal 两种 GPU 后端，运行 GGUF 模型
-- 提供 OpenAI 与 Anthropic 兼容的 HTTP API 与 Web UI
-- 支持连续批处理多用户并行服务（--parallel）
-- 终端聊天无需启动服务器，可直接运行
+- Metal 与 CUDA 双后端，运行 GGUF 模型
+- 内置 OpenAI 与 Anthropic 兼容 API 端点
+- 支持 DFlash/MTP 等 drafter 加速路径与连续批处理（loopy serve --parallel）
+- 提供终端聊天、Web UI 与 loopy bench 基准工具
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行 GGUF 模型对话
-- 用 OpenAI/Anthropic 客户端接入自托管推理服务
-- 多用户并行场景下的批量推理服务
+- 在 Apple Silicon Mac 或 NVIDIA GPU 机器上本地运行 GGUF 模型
+- 将本地模型接入 OpenAI/Anthropic 兼容客户端
+- 对同一 GGUF 文件在不同运行时间做吞吐基准对比
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L8: Run GGUF language models locally on Apple Silicon Macs or Linux machines with NVIDIA GPUs. Chat in a terminal or bro
-> L43: Download the archive for Apple Silicon or Linux CUDA from GitHub Releases. Extract it and put `loopy` on your `PATH
+> L47: Install Rust 1.88 or newer. On Apple Silicon, install Xcode Command Line Tools. On Linux, install the NVIDIA driver
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a0b535da71b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `07a396fcb07f` · [字段定义](../../DATASET.md)*

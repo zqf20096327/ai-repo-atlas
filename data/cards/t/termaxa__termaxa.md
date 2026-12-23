@@ -1,10 +1,10 @@
 # termaxa/termaxa
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护 · 中文 README
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
 
-**AI 编码 agent 执行破坏性命令前的拦截、备份与回滚网关**
+**拦截 AI 编码代理破坏性 shell 命令的 Rust 安全钩子**
 
-一个 Rust 单二进制工具，嵌入 Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent 等 agent 的 hook 路径，在 shell 命令执行前按仓库内策略文件判定 allow/ask/deny，预览命令后果（删除文件、丢失提交、DROP 行数），执行前做可回滚备份，并对反复尝试破坏性命令的 agent 触发熔断；每条判定记入哈希链式追加日志。无模型、无服务、无账号，支持 observe 观察模式与 enforce 强制模式，提供 doctor/replay/report 等子命令，不做沙箱。
+以单一 Rust 二进制形式运行在 coding agent 的 hook 路径上，在命令执行前按仓库内策略文件判定 allow/ask/deny，展示删除将影响的文件、force push 将丢失的提交、DROP 将移除的行数等后果，并先行备份以便 rollback 撤销；带跨拼写计数的熔断器与哈希链审计日志，无模型、无服务、无账号。支持 Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent 等接线，提供 observe 模式与 doctor/report/replay 工具。适合无人值守运行 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 执行前后果预览+可回滚备份（rollback/pin ref/表导出）
-- 跨拼写与 shell 的破坏性意图熔断器（阈值 2，跨会话生效）
-- 追加式哈希链审计日志，supervised 模式下 agent 不可触达
-- 5 种 harness 的 hook 接入（init --claude-code/--codex/--cursor/--copilot/--hermes）
+- 命令执行前预览后果（删除文件、丢失提交、DROP 行数）并先备份可回滚
+- 熔断器跨拼写与 shell 计数破坏性意图，第三次变体直接拒绝
+- 哈希链 append-only 审计日志，记录每次判定
+- replay 可回放本机 agent 历史命令并逐条判定
 
 ## 适用场景
 
-- 无人值守运行 Claude Code/Codex 时拦截 rm -rf、git reset --hard、DROP TABLE 等破坏性命令
-- 用 observe 模式评估 agent 历史命令风险后再启用强制策略
-- 误删后用 termaxa rollback 恢复文件、ref 或数据库行
+- 无人值守运行 AI 编码代理前设置命令防护门
+- 观察模式统计 agent 会触发多少询问再决定启用强制模式
+- 事后回放 agent 历史命令，评估采用前的影响面
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:开发者工具/agent 安全
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `264f1ed8ebdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4bf3a22fad16` · [字段定义](../../DATASET.md)*

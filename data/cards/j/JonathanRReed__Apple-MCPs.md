@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
 
-**让 AI 客户端通过 MCP 访问 macOS 十款应用的服务器**
+**让 AI 客户端操作 macOS 应用（邮件/日历/提醒等）的 MCP 服务器**
 
-为 MCP 客户端提供对 macOS 原生应用的本地访问：覆盖邮件、日历、提醒事项、信息、通讯录、备忘录、快捷指令、文件、系统与地图，提供统一服务器与按应用拆分的独立服务器两种形态。通过 uvx 运行，支持 stdio 与仅绑定回环地址并要求 bearer token 的 Streamable HTTP；内置各应用安全模式、文件夹/日历白名单、权限检查与撤销工具，状态文件支持审计与 undo。要求 Python 3.11+ 与 macOS。
+提供十个 MCP 服务器：统一版 Apple-Tools-MCP 与 Mail、Calendar、Reminders、Messages、Contacts、Notes、Shortcuts、Files、System、Maps 的独立单应用服务器，通过 AppleScript/自动化权限让 AI 客户端创建提醒、发送消息、查日历、搜邮件、管文件、取路线。提供每应用权限指南与健康检查工具、安全模式与目录/日历白名单、undo 与操作审计文件。stdio 默认，Streamable HTTP 需回环绑定与 bearer token。需 Python 3.11+ 与 macOS，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一服务器合并十款应用工具，另提供单应用独立服务器
-- HTTP 传输默认强制 bearer token、仅限回环绑定并校验 Host/Origin
-- 每应用提供 health/permission_guide/permission_recheck 权限自检工具
-- 提供 Python 工具目录与 wrapper 生成物支持 code-mode 调用
+- 统一服务器 + 十个可单独暴露给客户端的单应用服务器
+- 每应用权限指南与健康检查工具（如 mail_permission_guide、calendar_health）
+- HTTP 传输强制回环绑定与 bearer token，防 DNS rebinding
+- 操作记录于 actions.json 支持审计与 undo，提供 Python 工具目录与包装器
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 代理创建提醒、发消息、查日历
-- 通过 MCP 工具搜索邮件与管理本地文件
-- 在回环 HTTP 上以 token 鉴权方式接入自建 MCP 客户端
+- 让 Claude Code/Codex 等客户端代我创建提醒、发消息、查日历
+- 生成每日/每周简报或自动分拣通信
+- 只向客户端暴露单个应用的独立服务器
+- 通过 Claude Desktop 的 .mcpb 扩展一键安装
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 工具接入
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: MCP servers that let an AI client use Apple apps and macOS tools. Create reminders, send messages, check calendars, 
 > L11: Requires Python 3.11+ and macOS. Uses MCP specification `2026-07-28` and Python SDK 2.x, with support for older cli
-> L20: claude mcp add --transport stdio --scope user apple-tools -- uvx apple-tools-mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5a25156a033d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5115da853249` · [字段定义](../../DATASET.md)*

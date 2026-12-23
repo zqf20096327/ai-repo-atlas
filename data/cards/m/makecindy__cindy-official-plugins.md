@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/makecindy/cindy-official-plugins) · 组织维护 · 中文 README
 
-**Cindy 客户端官方插件（Ghost）源码仓与插件市场投稿入口**
+**Cindy 插件市场的官方插件源码仓，接受外部贡献**
 
-收录 Cindy 插件市场的全部官方插件（Ghost）源码：涵盖 GitHub/GitLab/Gitea 工作流、多邮箱 IMAP/SMTP 收发、Google 全家桶、Slack/企业微信、图像与短视频生成、模型评测（Evaluation Lab）与模型探测等约 35 个插件。外部贡献者可提交插件：PR 合入 main 即自动提交到 Global Plugin Platform，审批通过后上架；README 定义了三级评审流程（L1 例行/L2 边界变更/L3 仓库治理）、四条安全设计原则与四语言本地化要求。普通用户无需本仓，直接在 Cindy 客户端一键安装插件。
+存放 Cindy 插件市场全部官方插件（Ghost）的源码仓库：收录约 35 个插件，覆盖邮件（Gmail/163/QQ/Outlook 等）、办公协作（Notion/GitHub/Slack/钉钉/企微）、模型评测与探针、图像生成、地图搜索等能力。插件经 PR 提交，合入 main 后自动提交至 Global Plugin Platform，审核通过才对用户可见。审核分 L1/L2/L3 三级，配套 CI 校验、Greptile 与 Codex 自动审查、四语言本地化与 DCO 签署要求；普通用户通过 Cindy 客户端一键安装，无需使用本仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 约 35 个官方插件源码，覆盖代码托管、邮件、网盘、消息与设计工具
-- PR 合入 main 自动提交市场，审批后上架（CN 渠道已移除）
-- 三级评审流程与四条安全设计原则（沙箱、密钥归属、工具契约、错误可读）
-- ghost.json 清单声明最小能力，CI 校验清单、本地化与打包
+- 合入 main 即自动提交上架，审核通过后可见
+- 三级审核（L1 快速通道/L2 边界变更/L3 仓库治理）与安全四原则
+- 插件覆盖邮件、办公、评测、通知等多类能力，多数为 opt-in
+- 四语言 locale（zh-CN/en/ja/ko）与 DCO 签署为提交要求
 
 ## 适用场景
 
-- 在 Cindy 客户端一键安装官方插件扩展能力
-- 为 Cindy 提交自建插件并进入插件市场
-- 按评审标准与安全原则开发合规的 Ghost 插件
+- 为 Cindy 客户端查找并一键安装官方插件
+- 向插件市场提交自己开发的插件
+- 参考 ghost.json 与安全规范编写插件
 
 ## 场景标签
 
-`工作流自动化` `视频生成` `模型评测` · 领域:效率与自动化
+ · 领域:AI 客户端插件生态
 
 ## 证据(README 行号)
 
 > L14: This is the source for every official plugin (Ghost) in the
-> L15: Cindy plugin marketplace.
-> L21: - **Want to build a plugin?** This repository accepts external contributions.
+> L22:  CN package submission has been removed. Merging to `main` automatically submits
+> L73: ||AgentCompass|`agentcompass`|Hands independent work to the model that fits it: a model profiles the task through C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `296c08b693c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `939255fdc63c` · [字段定义](../../DATASET.md)*

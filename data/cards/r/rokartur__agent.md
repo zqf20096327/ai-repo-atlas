@@ -2,15 +2,15 @@
 
 ⭐ 27 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/rokartur/agent) · [官网](https://agent.rokartur.com) · 个人维护
 
-**单二进制 Rust 编码 agent：多账号轮换与可回滚的代码助手**
+**单二进制 Rust 编码 agent：多账号轮换与变更回退**
 
-以单个 Rust 二进制分发的命令行编码 agent，通过用户已有的 Claude/ChatGPT/Copilot/Grok 订阅登录，账号达到限额后自动切换下一账号；提供终端 UI、一次性输出与 JSONL headless 三种运行方式。关键机制包括跨会话持久记忆（MEMORY.md 索引）、Esc 两次回滚提示词与文件、按行锚点的失效拒绝编辑、语言服务器自检、并行子代理与 git worktree 会话，兼容 Claude Code 的指令文件与技能目录。安装脚本会检查 Git、Bash 等工具，缺失时会尝试补装。
+以单个 Rust 二进制分发的编码 agent CLI，提供终端 TUI、一次性执行与 headless JSONL 三种运行方式。登录用户已订阅的 Claude/ChatGPT/Copilot/Grok 账号，账号达限后自动切换下一账号；支持 API key 与 OpenRouter。核心机制包括文件级变更回退、行锚点编辑防过期、编辑后语言服务器自检、跨会话持久记忆（MEMORY.md），并兼容读取 Claude Code 的指令与技能文件。安装脚本会检查 Git/Bash/ripgrep 等工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多账号与多密钥限额后自动切换，支持 usagefleet 池化堆叠限额
-- Rewind：回到早前提示词时文件一并回退
-- 兼容读取 CLAUDE.md/AGENTS.md、.claude/skills 与 MCP 服务器
-- 支持任意 OpenAI/Anthropic 兼容服务器及 Ollama、LM Studio
+- 单 Rust 二进制，支持 TUI、one-shot 与 headless JSONL 运行
+- 多账号/多 key 池化，达限自动切换，含 usagefleet 聚合
+- Esc 两次回退到 earlier prompt 且文件状态一并回退
+- 持久记忆与 Claude Code 的 CLAUDE.md/skills 文件兼容
 
 ## 适用场景
 
-- 在终端里让 AI 直接修 bug、写解释器、修 lint
-- 多个订阅账号轮换使用以应对单账号限额
-- 在 CI 中以 --headless JSONL 方式运行编码任务
+- 用已有订阅账号在终端驱动模型修改代码
+- 在 CI 脚本中以 headless JSONL 方式运行编码任务
+- 多设备间通过远端会话接续编码任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A coding agent in one Rust binary. It signs in with the subscription you already pay for, moves to your next account
+> L29: agent                              # terminal UI; /login to pick Claude, ChatGPT, GitHub Copilot or Grok
 > L48: - **Any model.** Any OpenAI- or Anthropic-compatible server, Ollama and LM Studio included.
-> L55: - **Extensible.** Plugins in any language, MCP servers, skills, prompts and saved workflows, all in `~/.agents`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `779b9eb4b0a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b4e1a614b299` · [字段定义](../../DATASET.md)*

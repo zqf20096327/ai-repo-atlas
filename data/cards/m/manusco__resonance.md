@@ -1,10 +1,10 @@
 # manusco/resonance
 
-⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/manusco/resonance) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/manusco/resonance) · 组织维护
 
-**跨工具 AI agent 技能库：为编码 agent 提供 73 技能与 38 命令**
+**面向编码 Agent 的跨工具技能库与斜杠命令系统**
 
-面向开发者的 AI agent 技能库：收录 73 个覆盖策略、设计、工程、营销、销售、运营等 12 个领域的结构化技能（含前提、步骤算法、Recovery 路径与 Definition of Done），以及 38 个斜杠命令（如 /plan、/grill、/build、/ship）。一份源码经 Forge 编译为 Claude Code、Cursor、Codex、opencode、Antigravity 各自的原生命令格式，并附带会话级项目记忆（.resonance/）。安装方式为 git clone 后直接在工具中打开，无需插件。
+Resonance 是一套可放入任意项目的 AI agent 技能库，将通用编码 agent 转化为遵循统一协议的专家流程集合。包含 73 个跨 12 个领域（战略、工程、设计、营销、销售、运营等）的技能与 38 个斜杠命令（/plan、/build、/ship 等），单源通过 Forge 编译为 Claude Code、Cursor、Codex、opencode、Antigravity 的原生格式，并提供 .resonance/ 项目记忆在会话间持久化架构与决策。克隆后即可使用，无需额外安装步骤。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 73 个领域技能 + 38 个斜杠命令，单一源码多工具编译
-- Forge 生成各工具命令 shim 与上下文桥接（CLAUDE.md/AGENTS.md）
-- 会话加载并回写的项目记忆 .resonance/
-- 共享操作标准只在 AGENTS.md 声明一次以控制上下文开销
+- 73 个技能，每个为含前置条件、步骤算法、Recovery 路径与完成定义的结构化协议
+- 38 个斜杠命令覆盖规划、构建、验证、交付全流程
+- 单源编译到 Claude Code/Cursor/Codex/opencode/Antigravity 原生格式
+- .resonance/ 项目记忆随会话加载并由 agent 回写
 
 ## 适用场景
 
-- 让编码 agent 按固定专家协议执行规划、构建、审计、发布流程
-- 在不同 agent 工具间复用同一套技能与命令
-- 为项目建立跨会话的架构与决策记忆
+- 用统一的斜杠命令驱动编码 agent 完成规划、TDD 构建与发布
+- 让 agent 在多个工具间共享同一套操作标准与项目记忆
+- 为团队沉淀战略、营销、销售等非编码领域的 agent 流程
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L17: Resonance is an AI agent skill library you drop into any project. It turns a general coding agent into a roster of 
 > L23: - **Cross-tool by design.** One source compiles to the native format of every major agent tool. The `SKILL.md` / `A
-> L39: The command shims are generated from one source (`.forge/commands.json`) by the Forge, which also emits the per-too
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `874c116ecc45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `565ae6ce47bb` · [字段定义](../../DATASET.md)*

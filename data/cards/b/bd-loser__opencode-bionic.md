@@ -2,9 +2,9 @@
 
 ⭐ 62 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
-**为 Android/Termux 提供原生 Bionic aarch64 版 opencode 编码代理**
+**在 Android/Termux 上原生运行 opencode AI 编程 agent 的打包仓库**
 
-将开源终端 AI 编码代理 opencode 移植到 Android（Termux）的发行项目：上游只提供 glibc 二进制，Android 的 Bionic 链接器无法加载，该项目通过为 Bionic 修补 Bun 运行时、以 @androidtui/* 包重建 opentui，产出单个自包含 .deb，经签名 APT 仓库发布 stable/v1/dev 三条渠道，每小时自动跟随上游发版。自带 Rune Web UI（PWA），无需 root、proot 或 glibc。最低要求 Android 10、仅支持 aarch64。
+将开源终端 AI 编程 agent opencode 移植到 Android Bionic (aarch64) 的分发项目：因上游仅提供 glibc 二进制，此仓库通过修补 Bun 运行时、重编 opentui 为 android-arm64 .so，组装成单个自包含 .deb，经签名 apt 仓库安装，无需 root/proot/chroot。提供 stable/v1/dev 三条渠道，每小时自动跟进上游发布；stable 与 v1 内嵌 Rune Web UI，可离线通过浏览器（PWA）访问。最低要求 Android 10，仅支持 arm64-v8a。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单文件自包含 .deb，经签名 APT 仓库一条命令安装，支持 stable/v1/dev 三渠道
-- 每小时自动跟随上游发版（stable 与 dev 各自触发构建）
-- 内嵌 Rune Web UI（PWA），opencode serve 离线可用
-- bun-pty 为 Bionic 重建，终端 PTY 会话可用
+- Bionic 原生单文件 .deb，无需 root/proot/chroot/glibc
+- stable/v1/dev 三渠道，每小时自动跟进上游发布
+- 内嵌 Rune Web UI（PWA），可离线使用
+- Bun 运行时与 opentui 针对 Bionic/16KiB 页重编
 
 ## 适用场景
 
-- 在 Android 手机 Termux 中直接运行终端 AI 编码代理
-- 在无 root、无 proot 的环境下获得原生 Bionic 构建
-- 通过浏览器 PWA 在手机上使用 Web UI 与 TUI 并行
+- 在 Android 手机 Termux 上运行终端 AI 编程 agent
+- 无桌面环境下通过浏览器 Web UI 使用 opencode
+- 需要 1.x 旧版或 dev 分支的 Android 用户
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > opencode, the open-source AI coding agent, running
 > L137: An open-source, terminal-based AI coding agent — MIT-licensed and
-> L146: opencode's TUI runs on opentui, a native Zig library.
+> L141: binaries for macOS, Linux, and Windows — **but none for Android**. This repo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9c10d733b9ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6f9fbef43b2e` · [字段定义](../../DATASET.md)*

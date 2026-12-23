@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
 
-**开源模拟赛车遥测与圈速分析工具，含 AI 教练**
+**开源赛车模拟遥测分析应用：圈速对比与可选 AI 驾驶指导**
 
-本地运行的模拟赛车遥测应用：从 iRacing、ACC、LMU 等游戏中捕获遥测数据，提供实时仪表盘、圈速记录（本地 SQLite 存储）、圈速对比与弯角分析、3D 回放、调校目录与社区设定范围对比。AI 教练为可选功能，通过设置面板添加 API key 直连多家提供商，也支持本地 AI。以 Windows 安装包分发，界面支持 16 种语言，无需云账号。Alpha 阶段，作者声明 AI 分析精度仍在调整。
+读取 iRacing、LMU、ACC 等赛车模拟游戏的遥测数据，提供实时仪表盘、圈速记录到本地数据库、圈速分析与对比、3D 回放、调校目录与社区设置范围比较，数据全部存储在本机 SQLite。AI 教练与 AI 分析为可选功能：在设置中填入 API key，直连提供商；也可参照指南配置本地 AI。Windows 安装包分发，控制台游戏需配合 Windows 主机经有线网络转发 UDP。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 实时遥测仪表盘：速度、输入、轮胎、悬挂、G 力、ERS/DRS 与 3D 车辆可视化
-- 圈速对比与弯角检测、遥测轨迹、sector 地图分析
-- 可选 AI 教练与对话，支持多提供商及本地 AI 运行
-- 支持 MoTeC 日志导入与 OBS/Streamlabs 直播浏览器源挂件
+- 支持 7 款赛车游戏的遥测捕获（自动检测或 UDP 配置）
+- 圈速对比、弯角检测、遥测轨迹与 3D 回放
+- 可选 AI 教练：API key 直连提供商或本地 AI，不经中间服务器
+- MoTeC 日志导入、OBS/Streamlabs 浏览器源 overlay、16 种界面语言
 
 ## 适用场景
 
-- 回放圈速找出 3 号弯损失时间的原因
-- 对比两圈遥测与最快 sector 定位差距
-- 浏览社区快调校并对比设定范围
-- 直播时叠加输入与计时挂件
+- 分析自己在第 3 弯为什么比他人慢并对比圈速差异
+- 浏览社区快速调校并比较设置范围
+- 直播时通过 overlay 显示遥测与计时信息
+- 全程本地存储、无云账号的圈速数据管理
 
 ## 场景标签
 
-`数据分析` `AI 助手` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L20: It captures telemetry from your racing games, provides a live dashboard, records every lap to a local database, and
-> L111: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
+> L5:  Free, open-source sim racing telemetry app: real-time dashboard, lap analysis and iterative experiments for car set
+> L30: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
+> L112: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b810d23c045d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `11a2c8130cac` · [字段定义](../../DATASET.md)*

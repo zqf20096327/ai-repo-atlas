@@ -2,9 +2,9 @@
 
 ⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
-**面向 Elixir 开发者的持久化本地代码智能守护进程，为 AI 助手提供上下文**
+**为 AI 编码助手提供持久化 Elixir 代码情报的本地守护进程**
 
-以 Elixir/OTP 编写的常驻后台守护进程，对 Phoenix/OTP 代码库做 AST 级静态分析、构建属性图、通过分布式 Erlang 做运行时 BEAM 内省，并提供语义搜索；所有结果经 80+ 个 REST 端点与 MCP 服务器（75 个工具）暴露给 LLM 客户端。自身不调用 LLM、不编辑源码、不自主运行，仅提供结构化数据。状态经 CubDB 持久化实现重启免重扫，并为单用户、单主机设计，无团队认证。预 1.0 阶段，API 可能跨版本变动。
+以 Elixir/OTP 构建的常驻后台进程：通过 Sourceror AST 解析构建代码图谱（模块、依赖、耦合、死代码），经分布式 Erlang 接入运行中的 BEAM 节点做运行时内省，并提供语义搜索；结果以 REST API（82 个端点、8 类）与 MCP（75 个工具）暴露给任意 LLM 客户端。自身不调用 LLM、不编辑源码、不自主运行，仅提供结构化数据。CubDB 持久化支持跨会话热恢复，ArcadeDB 存储跨构建历史。当前为 pre-1.0，API 在次版本间可能变更；单用户单主机，无团队认证。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- AST 级代码智能与属性图查询（依赖图、影响面、耦合度、死代码检测）
-- 经分布式 Erlang 连接运行中 BEAM 节点做运行时内省
-- REST API（82 端点）与 MCP 集成（75 个工具）两种接入方式
-- CubDB 持久化与增量重扫，重启无需重建索引
+- AST 级代码情报 + Property Graph，查询预计算缓存
+- 分布式 Erlang 运行时内省并与静态分析融合
+- REST API 82 端点与 MCP 75 工具双通道暴露
+- CubDB 热启动 + Merkle 树完整性校验，增量重扫
 
 ## 适用场景
 
-- 让 AI 编码助手跨会话保留 50k+ 行 Elixir 项目的上下文
-- 为 LLM 客户端提供代码库的依赖图与影响面分析工具
-- 在 Phoenix/OTP 项目中做耦合度、死代码与 OTP 进程风险分析
-- 通过 Phoenix LiveView 监控面板查看项目图与运行时状态
+- 让 AI 助手在多次会话间保持 Elixir 项目上下文
+- 对 50k+ 行的 Phoenix/OTP 代码库做依赖与影响面分析
+- 把 Credo/Dialyzer 等工具发现聚合到函数级图谱
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f4a3c11a476c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `782aca51b449` · [字段定义](../../DATASET.md)*

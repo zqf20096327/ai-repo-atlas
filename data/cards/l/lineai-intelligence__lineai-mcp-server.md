@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lineai-intelligence/lineai-mcp-server) · [官网](https://codelogic.com/) · 组织维护
 
-**把 Lineai 软件依赖数据接入 AI 编程助手的 MCP 服务器**
+**向 AI 编程助手暴露 Lineai 依赖数据的 MCP 服务器**
 
-实现八个 MCP 工具的服务器：两个影响分析工具（方法影响、代码-数据库实体影响）加六个基于 Lineai 图 HTTP API 的图工具（节点搜索、依赖半径遍历、路径解释、变更范围校验、负责人解析、能力发现）。影响分析为有界上游遍历（默认深度 3、上限 10），结果带 ok/partial 状态标注。通过 uvx 运行，提供 VS Code（Copilot agent 模式）、Claude Desktop、Windsurf、Cursor 四种客户端的配置说明与助手指令模板；需配置 Lineai 服务器地址与账号凭据，仅支持 Java、JavaScript、TypeScript 与 C#/.NET 代码库。
+以 MCP 服务器形式运行，为 AI 编程助手提供八个工具：两个影响分析工具（方法影响、代码-数据库实体影响）与六个基于 Lineai 图 HTTP API 的工具（能力发现、节点搜索、有界依赖遍历、路径解释、变更范围核验、所有者解析）。服务器通过会话认证访问 Lineai 的 `/api/...` 端点，带 token 与结果缓存 TTL 配置，结果可为 partial 状态并附说明。运行依赖 Astral UV，需配置 Lineai 服务器地址与账号凭据。支持 Java、JavaScript、TypeScript 与 C# .NET 代码库。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 八个 MCP 工具：代码/数据库影响分析 + 六个图 API 工具
-- 影响分析为有界遍历，输出 ok/partial 完整性标注与截断标记
-- 提供 VS Code、Claude Desktop、Windsurf、Cursor 四种 IDE 的配置说明
-- 多级缓存 TTL、请求/连接超时可经环境变量调优
+- 八个 MCP 工具：影响分析 + 图查询（搜索/遍历/路径/所有者）
+- 有界图遍历（depth 默认 3，最大 10），partial 结果明确标注
+- token 与多级结果缓存，TTL 可经环境变量调节
+- 提供 VS Code / Claude Desktop / Windsurf / Cursor 四种客户端配置指引
 
 ## 适用场景
 
-- 修改既有方法前查询其上游影响范围
-- 分析代码变更与数据库实体间的影响关系
-- 在 IDE 中按节点搜索依赖图并解释两节点间路径
+- 在 IDE 的 AI 助手中查询改代码的上游/下游影响范围
+- 分析代码方法与数据库表/列之间的相互影响
+- 用图搜索定位类的归属与最短依赖路径
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: An MCP Server to utilize Lineai's rich software dependency data in your AI programming assistant.
 > L18: The server implements **eight** tools: two impact tools plus six **graph** tools backed by the Lineai graph HTTP AP
-> L31: These call `POST` / `GET` endpoints under `/api/ai-retrieval/graph/` on the same host as `LINEAI_SERVER_HOST`, usin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `309db0b71c63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7bcc1a5dee43` · [字段定义](../../DATASET.md)*

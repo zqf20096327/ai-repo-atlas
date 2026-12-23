@@ -1,10 +1,10 @@
 # Arcadi4/balatro-agent
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Arcadi4/balatro-agent) · [官网](https://www.nexusmods.com/balatro/mods/927) · 个人维护 · 中文 README
 
-**让 AI agent 通过 MCP 玩 Balatro 的模组服务器**
+**让 AI agent 通过 MCP 玩 Balatro 的 mod 与服务器**
 
-由 Balatro 模组与 MCP 服务器组成：mod 装入游戏（基于 Lovely Injector 与 Steamodded），MCP 服务器将游戏状态暴露给任意 MCP 兼容客户端，agent 通过文本工具调用读取实时状态、选择盲注、出牌弃牌、购买小丑牌等，无需屏幕捕捉或视觉模型。支持 Claude Code、Cursor 等客户端，并提供面向代码型客户端的 --no-auto-context 模式。游戏状态与 Balatro Wiki 以 MCP resources 形式提供。
+由一个 Balatro mod（基于 SMODS/Lovely）加 MCP 服务器组成：将任意 MCP 兼容 AI 客户端接入正在运行的 Balatro 游戏，agent 可读取实时对局状态、选择盲注、出牌弃牌、购买小丑牌等，覆盖人类玩家的全部操作。通过文本工具调用工作，无需屏幕截图或视觉模型。提供 npx 启动的 MCP 服务器、Streamable HTTP 模式与 CLI，附带牌局手册与 Balatro Wiki 实时查询。需要 Steam 版游戏及 Node.js 20+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 任意 MCP 兼容客户端可连接运行中的游戏，无需屏幕捕捉或视觉模型
-- 覆盖选盲注、出弃牌、商店购买、用牌卖牌、开局续局重开等玩家全部操作
-- 附带玩法手册、参考数据与 Balatro Wiki 实时查询
-- 面向代码型客户端提供 --no-auto-context 模式减少冗余读取
+- MCP 服务器以文本工具调用驱动游戏，无需视觉模型
+- 覆盖选盲注、出牌、商店购买、重开对局等全部玩家操作
+- 支持 stdio 与 Streamable HTTP 两种传输，--allow-origin 控制跨域
+- 提供 play handbook、参考数据与 Balatro Wiki 实时查询
 
 ## 适用场景
 
-- 让 AI agent 用任意牌组自动打一局 Balatro
-- 在 Claude Code/Cursor 中以自然语言指挥 agent 玩游戏
-- 开发 MCP 游戏工具集时参考其资源与工具设计
+- 让 Claude Code / Cursor 等 MCP 客户端代打 Balatro 对局
+- 本地网页或 ChatGPT 页面在服务器运行时读取对局分析
+- 用 code-mode 客户端在单个程序内链式调用游戏操作
 
 ## 场景标签
 
- · 领域:游戏/AI 工具
+ · 领域:游戏/游戏工具
 
 ## 证据(README 行号)
 
 > L7: Let an AI agent play Balatro. Balatro Agent connects any MCP-compatible AI client to a running game. The agent can r
-> L48: Add the server to your MCP client configuration (Claude Code, Cursor, etc.), check the corresponding tutorials/docs
+> L46: ### 3. Connect your Agent
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1c4229d25393` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b5d18f6c5fbb` · [字段定义](../../DATASET.md)*

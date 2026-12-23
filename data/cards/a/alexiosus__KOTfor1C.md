@@ -1,10 +1,10 @@
 # alexiosus/KOTfor1C
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexiosus/KOTfor1C) · [官网](https://marketplace.visualstudio.com/items?itemName=AlexeyEremeev.kot-test-toolkit) · 个人维护
 
-**在 VS Code 中编写、运行和维护 1С 测试的测试工作台扩展**
+**1С 测试工程师的 VS Code 工作台：编写、运行与维护 1С 自动化测试**
 
-面向 1С 自动化测试人员的 VS Code 扩展：帮助编写 СППР 与 Vanessa Automation 测试场景，提供步骤与参数的 IntelliSense 补全、步骤库检索（本地语义搜索，无 AI 服务）、F12 跳转、YAML/feature 源码编辑、编译与执行管理、测试管理器、信息库配置与错误诊断。通过 MCP 会话控制运行中的 Vanessa，并提供 MCP 接入供 AI 代理（Codex、Claude Code 等）执行测试创建、失败排查与修复。编译与执行测试需 Windows 及 1С 平台；macOS/Linux 本地 1С 操作尚非受支持场景。MIT 许可。
+面向 1С 平台自动化测试的 VS Code 扩展：帮助编写 СППР 与 Vanessa Automation 场景，提供步骤与参数的 IntelliSense 补全、步骤库与语义搜索（本地实现，不依赖 AI 服务）、feature 编辑、测试管理器、编译与运行、通过 MCP 接口控制运行中的 Vanessa 会话、表单元素参数提示与错误诊断。完整编译与执行测试需要 Windows、1С 平台及测试库环境；阅读和编辑场景无需安装 1С。通过 AI 向导可接入 MCP 客户端执行测试相关任务。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 步骤/参数/变量的 IntelliSense 与本地步骤库搜索（无 AI 服务）
-- 通过 MCP 连接并管理运行中的 Vanessa 会话
-- MCP 接入支持 AI 代理创建、运行、修复测试
-- 测试管理器、信息库配置与错误诊断一体化的工作空间
+- Vanessa/СППР 步骤、参数与变量的 IntelliSense 补全与本地语义搜索
+- 通过 MCP 连接并控制运行中的 Vanessa 会话，含断点与单步执行
+- 测试管理器、信息库管理、编译报告与错误诊断面板
+- MCP 向导支持接入本地 AI 客户端进行测试创建、修复与审查
 
 ## 适用场景
 
-- 在 VS Code 中编写和维护 СППР/Vanessa 自动化测试
-- 为已有 СППР 测试项目接入编辑与编译工作流
-- 让 AI 代理通过 MCP 排查测试失败并修改测试
+- 为 1С 配置编写和维护 Vanessa Automation 自动化测试
+- 在 VS Code 中组织、批量执行并诊断 1С 测试集
+- 让本地 AI 客户端通过 MCP 排查测试失败并生成测试
 
 ## 场景标签
 
- · 领域:开发工具/自动化测试
+ · 领域:开发工具/测试自动化
 
 ## 证据(README 行号)
 
 > L13: KOT помогает писать сценарии СППР и Vanessa Automation: подсказывает шаги и параметры, открывает вложенные вызовы, 
+> L39: |Использовать ИИ агентов|Подключение MCP, расследование падений, создание, запуск и исправление тестов и конфигурац
 > L89: Исходник СППР проходит компиляцию. Самостоятельная feature Vanessa запускается без этого этапа. Дальше Vanessa упра
-> L129: |Использовать ИИ|Codex, Claude Code или другой локальный MCP-клиент; мастер **Подключить ИИ** готовит подключение 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad16382d909c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f79722d3c4e1` · [字段定义](../../DATASET.md)*

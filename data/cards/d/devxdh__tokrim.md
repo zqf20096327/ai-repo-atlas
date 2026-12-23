@@ -2,9 +2,9 @@
 
 ⭐ 57 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
-**为编码 agent 压缩终端输出、降低 LLM token 消耗的本地 CLI 代理**
+**给编码 agent 精简 CLI 输出的本地 Rust 工具，降低 token 消耗**
 
-用 Rust 编写的本地命令行代理（单二进制约 545 KB），置于 40 个常用命令（cargo、git、gh、kubectl、pytest 等）之前，在编码 agent 读取输出前剔除冗余内容，保留错误、行号、代码、diff 与合法 JSON。每份被截短输出在本地保存 .raw 备份（24 小时后删除）以便回查。通过 tkr init 为 Claude Code、Cursor、Codex CLI 等配置钩子自动接管命令。无代理服务器、无额外 AI 调用、无遥测。提供基准报告目录与复现脚本。
+tkr 是一个 Rust 编写的本地命令行工具，置于 40 个常用 CLI（git、cargo、pytest、kubectl、curl 等）之前，在 agent 读取输出前剔除冗余内容，保留错误、行号、代码、diff 与合法 JSON；被裁剪的原文以 .raw 文件本地备份 24 小时可回读。通过 tkr init 为 Claude Code、Cursor、Codex、Antigravity、OpenCode、Windsurf 等安装 hook 自动改写，提供 tkr stats 统计本机节省量。单二进制、无账号、无代理服务器、无遥测，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 40 个常用命令的输出裁剪，错误与代码保持完整，合法 JSON 保持可解析
-- tkr init --hook 为 Antigravity、Claude Code、Cursor、Codex、OpenCode 等安装自动重写钩子
-- 每次截短保存本地 .raw 备份（0600 权限），agent 可读取完整原文
-- tkr stats 统计本地节省的输出量与 token 估算
+- tkr init --hook 为 Antigravity/Claude/Cursor/Codex/OpenCode 等自动安装改写 hook
+- 覆盖 40 个常用工具，保留错误与代码，JSON 压缩后保持可解析
+- 被裁剪输出本地备份（0600 权限，24 小时保留）可完整回读
+- tkr stats 按工具统计本机裁剪量与 token/费用估算
 
 ## 适用场景
 
-- 让编码 agent 会话消耗更少 token、上下文更持久
-- 保持测试与编译输出对 agent 可读的同时压缩体积
-- 在 SSH、devcontainer、远程 agent 环境中统一接管命令输出
+- 让编码 agent 在运行 cargo test / git log 时少消耗 token
+- 长会话中避免重复编译错误与原始网页挤占上下文
+- SSH 远程或 devcontainer 环境中接入远程 agent
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L5:  A small local tool that trims long terminal output so your AI sessions last longer and cost less.
 > L21: Coding agents waste your token limit on passing tests, repeated compiler errors, bot comments, and raw web pages. *
 > L70: tkr init --hook   # also installs auto-rewrite hooks/plugins (Antigravity, Claude, Cursor, Codex, OpenCode)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d1d317b39c41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cf6736e5d6de` · [字段定义](../../DATASET.md)*

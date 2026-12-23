@@ -2,15 +2,15 @@
 
 ⭐ 65 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
-**自托管 LinkedIn 销售线索开发与自动触达工作区**
+**自托管 LinkedIn 自动化与 AI 销售助手，可接入聊天代理**
 
-开源的 LinkedIn 触达与自动化工具，定位为 HeyReach 和 Gojiberry 的替代品：寻找合格线索、用 AI 撰写情境化触达消息、按人工节奏运行营销活动并处理回复。同一份代码支持托管云版本与自托管，通过 RUN_LOCALLY 切换关闭托管专属的认证、计费等模块。自托管需外部托管服务：Firebase/Firestore、生产环境下的 sticky 住宅代理、Gemini 或 Vertex AI 密钥、Typesafe 密钥（缺则跳过所有发现的线索），Anthropic 密钥用于消息撰写、评分与分类。Docker 为受支持路径，镜像内置 Chromium。
+开源的 LinkedIn 外联与自动化工作台，定位为 HeyReach、Gojiberry 的自托管替代：查找合格线索、生成语境化外联消息、以拟人节奏运行活动并处理回复。部署依赖外部托管服务：Firebase/Firestore、生产环境住宅代理、Gemini API key（网络搜索）与 Typesafe API key（线索评分，缺则跳过全部线索）。Claude 负责写消息、评分与分类，本地模式缺 Anthropic key 拒绝启动。提供 MCP 端点与 Agent API 供聊天代理和脚本调用，支持 Docker 与 Bun 两种运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP 端点与 REST Agent API 从 Claude、ChatGPT、Grok、Cursor 等应用接入，无需分享 LinkedIn 密码
-- 内置自有 LinkedIn 客户端，不再依赖 Unipile
-- Docker 镜像支持 amd64 与 arm64，内置 Chromium 用于 LinkedIn 登录
-- 内置调度器、dry-run 输出与自动化紧急停止开关
+- 提供 MCP 端点与 Bearer token REST API，供 Claude/ChatGPT/Cursor 等代理连接
+- Steal Customers 代理：输入竞品公司 URL 发现线索
+- 本地单工作区登录含密码、Origin 校验、暴力破解限速与 Cookie 加固
+- Docker 镜像内置 Chromium，支持 amd64/arm64
 
 ## 适用场景
 
-- 自托管管理 LinkedIn 潜在客户开发与触达活动
-- 让聊天或编码 agent 通过 MCP 调用线索查找与触达工具
-- 通过 Steal Customers agent 输入竞品公司 URL 挖掘客户
+- 自托管管理 LinkedIn 外联活动而不把密码交给第三方
+- 在聊天代理中通过 MCP 工具创建和管理线索发现代理
+- 销售团队批量发现线索并自动起草语境化外联消息
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`工作流自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: It's an AI sales workspace for finding qualified LinkedIn prospects, drafting contextual outreach, running human-pac
+> L5: Omentir is an open-source alternative to LinkedIn outreach and automation tools like HeyReach and Gojiberry.
 > L133: 4. Create an Anthropic API key at `platform.claude.com` and set `CLAUDE_MODEL` (for example `claude-haiku-5-5`). C
+> L7: It's an AI sales workspace for finding qualified LinkedIn prospects, drafting contextual outreach, running human-pac
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3f4587f0200f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3f8f19bdbef7` · [字段定义](../../DATASET.md)*

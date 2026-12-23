@@ -2,9 +2,9 @@
 
 ⭐ 58 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bitllm-org/bitllm) · [官网](https://bitllm.org) · 组织维护 · 中文 README
 
-**p2p 分享本地模型的 OpenAI/Anthropic 兼容网关节点**
+**把本地开源模型经 P2P 网络共享的兼容端点节点**
 
-单二进制 Go 程序：在本机运行后提供 `127.0.0.1:7778` 的 OpenAI 与 Anthropic 兼容端点，请求经 Kademlia DHT 与 gossip 找到网络中运行该模型的对等节点并转发。用户可将自有 vLLM/SGLang/llama.cpp/Ollama 等服务器接入共享，服务换取积分凭据，可通过 pool 以 USDC/ETH 结算。支持 TEE 密封模型、NAT 中继与打洞、点对点审计。Beta 阶段，MIT 许可，README 明确列出隐私与信任限制。
+单二进制（Go 编写，无 C 依赖）运行后在本机 127.0.0.1:7778 提供 OpenAI 与 Anthropic 兼容 API 网关，请求由 P2P 网络中提供该模型的节点应答。节点间通过 Kademlia DHT 与 gossip 发现，NAT 后经 relay 与 hole punching 连接；用户可将自有 vLLM/SGLang/llama.cpp/Ollama 等服务器的模型共享给网络，共享按签名收据记入积分，可通过池出售 token。提供 TEE 加密模型（tee/ 前缀）、节点审计选项，及 Claude Code、Cline 等现有客户端的直接接入。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 单二进制提供 OpenAI 与 Anthropic 兼容端点（/v1/chat/completions、/v1/messages）
-- Kademlia DHT + gossip 对等发现，relay 与 hole punching 穿越 NAT
-- 分享模型赚取签名凭据，可通过 pool 以 USDC/ETH 出售（仅开放权重模型）
-- tee/ 模型在 TEE 上密封，中继机器无法读取提示词
+- 本地 OpenAI (/v1/chat/completions) 与 Anthropic (/v1/messages) 兼容网关
+- Kademlia DHT + gossip 的 P2P 发现，NAT 场景经 relay 与 hole punching 连接
+- 共享自有模型服务器（vLLM/SGLang/llama.cpp/Ollama/LM Studio/MLX）赚积分
+- tee/ 前缀模型在 TEE 中密封运行，中继节点无法读取提示词
 
 ## 适用场景
 
-- 让 Claude Code/Cline 等 agent 直接使用网络中的开放模型
-- 把闲置 GPU 上的模型服务器共享给网络并获取积分
-- 无账号、无需端口转发的本地 LLM 接入
+- 在 Claude Code 等现有 agent 客户端中直接使用网络上的开源模型
+- 把自己 GPU 机器上的模型服务器共享给网络并获取积分
+- 无需账号即可通过本地网关调用社区共享的开源模型
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: BitLLM connects people who run open models on their own machines. Run one binary and you get an
-> L21: serves the model you ask for. Point it at your own vLLM, SGLang, llama.cpp, Ollama, LM Studio or MLX
 > L78: The gateway speaks OpenAI (`/v1/chat/completions`, `/v1/completions`) and Anthropic
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b04aa846584c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `600420a362b3` · [字段定义](../../DATASET.md)*

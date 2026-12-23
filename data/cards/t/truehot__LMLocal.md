@@ -2,9 +2,9 @@
 
 ⭐ 38 · C# · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/truehot/LMLocal) · [官网](https://marketplace.visualstudio.com/items?itemName=7gsocvrdqco5wtvsp3nuym3pxrwnwxxr7yuow4ymkl5of6epygaa.LMLocal) · 个人维护
 
-**给 VS 2022/2026 用户的本地优先 AI 编码助手扩展**
+**面向 VS 2022/2026 开发者的 AI 编码助手扩展**
 
-一个 Visual Studio 2022/2026 扩展（VSIX/Marketplace 安装），在 IDE 内提供聊天与 agentic 能力：默认只读、写操作需在设置中显式开启且全部改动可在 Changes 面板一键回滚。支持 LM Studio/Ollama/Jan/Llama.cpp/Unsloth 本地引擎与 Anthropic/OpenAI 及任意 OpenAI 兼容 API。含代码搜索/构建测试/审查等专用 subagent、本地 FIM 模型行内补全、C# 脚本工具（默认关闭）与 MCP 扩展。需用户自备已运行的模型后端。
+以 Visual Studio 扩展（VSIX/Marketplace）形式分发的 AI 编码助手：在 IDE 内提供聊天窗格，可读写文件、运行构建与测试，变更记录在 Changes 面板并支持一键回滚；默认只读，写工具需在设置中显式开启。支持本地引擎（LM Studio、Ollama、Jan、Llama.cpp、Unsloth 本地服务器端口）与云 API（Anthropic Messages、OpenAI Responses、任意 OpenAI 兼容端点），另含子代理、本地 FIM 行内补全与 MCP 工具扩展。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 默认只读安全模式，写入工具显式开启并带一键回滚
-- 支持 5 种本地引擎与云 API（含 Anthropic Messages API、OpenAI Responses API）
-- 专用 subagent 各自独立模型，减少主模型 token 消耗
-- 本地 FIM 模型提供最多 10 行行内补全；MCP（stdio/http）扩展外部工具
+- 多轮对话中编辑文件、运行构建/测试，变更面板一键回滚
+- 本地引擎与云 API 双通道接入，模型/提供商热切换
+- 专用子代理分别负责代码搜索、构建测试、架构与评审，主模型收到压缩结果以减少 token
+- 本地 FIM 模型驱动的行内 ghost-text 补全与 MCP (stdio/http) 工具扩展
 
 ## 适用场景
 
-- 在不切换应用的情况下在 VS 内与本地 LLM 聊天并修改代码
-- 让 AI 读取报错列表或断点信息并解释原因
-- 用本地 FIM 模型获得行内多行代码补全
-- 通过 MCP 接入自定义外部工具
+- 在 Visual Studio 里不切窗口地与 LLM 对话改代码
+- 让 AI 跑构建/测试并自动应用修改，事后可回滚
+- 用本地模型（LM Studio/Ollama 等）做离线代码补全与问答
+- 通过 MCP 接入外部工具扩展助手能力
 
 ## 场景标签
 
-`代码生成` `编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **LM Local** is an AI coding assistant for Visual Studio 2022/2026 with agentic capabilities. It works with local en
-> L27: - **💬 Chat & Agentic Actions** – In‑IDE chat that can edit files, build and run tests; every change is shown in the
+> L28: - **🌐 Local & Cloud LLMs** – Works with LM Studio, Ollama, Jan, Llama.cpp, Unsloth and cloud providers (Anthropic, 
 > L41: - [x] **An AI Backend / Provider** (choose one):
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `cc3239f353bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ba58925881b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
 
-**为陪伴式 AI 长期记忆微调的中文端侧离线 embedding 与重排模型集**
+**为陪伴式 AI 长期记忆微调的中文端侧 embedding 与精排 ONNX 模型**
 
-提供一组 ONNX 格式中文模型：22.9 MB 双小型粗排（v1/v1.1）、98–194 MB 主力粗排（v1 与 V1.5 陪伴增强版）与 23.2 MB 交叉编码器迷你精排，面向手机 CPU 离线运行，配套 3B-Sent 句级切分、SQ8 向量压缩与 Margin-Gated Skip 等工程方案。README 附 20,000+ 样本评测数据与 JSON 原始报告，提供 GitHub Releases、魔搭与 HuggingFace 下载。运行仅依赖 onnxruntime 与 numpy，无需 PyTorch。V1.5 起改为个人非商用许可并含排除条款。
+提供一组中文嵌入（22.9 MB 小型双编码器、98–194 MB 主力双编码器，含 V1.5 陪伴增强版）与 23 MB 交叉编码器精排模型，均为 ONNX INT8/FP16 格式，面向手机 CPU 离线推理场景，用于陪伴式 AI 的长期记忆检索与多轮对话联想。附 20,000+ 样本的基准数据、SQ8 向量压缩与 Margin-Gated Skip 等配套工程方案。V1.x 为 Apache-2.0，V1.5 起改为个人非商用许可并提供商业授权入口；升级 V1.5 需重建向量索引。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 粗排（Bi-Encoder）+ 精排（Cross-Encoder）两阶段记忆检索模型组合，全 ONNX INT8/FP16 格式
-- 模型体积 22.9–194.3 MB，README 称 4 线程 CPU 单句延迟 1.85–31.93 ms
-- 配套工程方案：3B-Sent 句级切分、SQ8 向量压缩（4 倍省内存）、Margin-Gated Skip 跳过精排
-- 内置与 HuggingFace BertTokenizer 逐 token 一致的纯 Python 分词器，零 PyTorch 依赖
+- ONNX INT8/FP16 格式，零 PyTorch 依赖，CPU 离线推理
+- 粗排（bi-encoder）+ 精排（cross-encoder）两阶段记忆检索架构
+- 针对表情/语气词串台的对抗式训练数据构造
+- SQ8 向量压缩与 Margin-Gated Skip 跳过精排的工程方案
 
 ## 适用场景
 
-- 给本地/端侧陪伴 AI 搭建离线的长期记忆检索库
-- 在手机 CPU 上做多轮对话历史召回与上下文追问
-- 对旧聊天记录做语义检索并拦截无关记忆串台
+- 给本地陪伴 AI 搭建手机端离线长期记忆库
+- 私人日记/聊天助手的历史对话语义检索
+- 无网环境下的中文向量召回与候选精排
 
 ## 场景标签
 
-`Agent 记忆` `语义搜索` · 领域:Agent 开发
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: > **彻底摆脱云端向量库依赖，直接转为手机 CPU 本地硬跑**——这是一套专为**陪伴式 AI 长期记忆与历史对话联想**微调的中文端侧轻量模型系列（`22.9 MB` 极速/强化双小粗排 + `98–111.5 MB` INT
-> L7: *English TL;DR: Offline Chinese Bi-Encoder (`22.9 MB` small-v1/v1.1 · `98–111.5 MB` INT8 / `194.3 MB` FP16 base `v1`
 > L87: - **精排模型（交叉编码器：`reranker-tiny`）=「火眼金睛终审官」**
+> L101: |**`kurolace-embed-base-zh-v1.5` (INT8)**|**🆕 v1.5.0 · 陪伴聊天专项强化**（768d，需重建索引）|`111.5 MB INT8` `96.5 MB ZIP`|**`9.5
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `032a259d2630` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ff95bf52eed1` · [字段定义](../../DATASET.md)*

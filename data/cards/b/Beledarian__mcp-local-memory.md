@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Beledarian/mcp-local-memory) · 个人维护
 
-**给 AI agent 提供本地持久记忆的 MCP 服务器**
+**为 AI agent 提供本地持久化记忆的 MCP 服务器**
 
-以 SQLite 为存储的本地优先 MCP 服务器，为多个 AI agent（Codex、Claude、IDE 集成、自定义客户端）提供共享记忆。检索采用混合方式：sqlite-vec 本地嵌入（默认 all-MiniLM-L6-v2）与 FTS5 关键词合并，支持自然语言时间过滤与重要性衰减排序；同时维护实体/关系知识图谱，可通过 NLP 本地抽取或 Ollama 端点自动提取。记忆可强化、标记过时、恢复或遗忘。需 Node.js 22；better-sqlite3 无预编译时需 Python 与 C++ 构建工具；支持 stdio、HTTP/SSE 及 Docker 部署。
+本地优先的 MCP 服务器，用单一 SQLite 数据库为多个 agent（Codex、Claude、IDE 集成、自定义客户端）提供共享持久记忆。混合检索合并本地嵌入向量与 FTS5 关键词，支持自然语言时间过滤与时间衰减排名；实体、关系、对话、任务与 todo 以结构化方式存储在知识图谱中，可自动抽取并维护。记忆可被强化、标记过时、恢复或遗忘。可选 LLM 功能默认指向本地 Ollama，也可配置 OpenAI 兼容端点。支持 stdio、HTTP/SSE 传输与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 混合检索：本地嵌入（all-MiniLM-L6-v2）与 SQLite FTS5 关键词合并
-- 实体/关系知识图谱，支持 NLP 本地或 Ollama 端点自动抽取
-- 自然语言时间查询（last week / in 2025）与重要性时间衰减排序
-- 记忆生命周期可审计：强化、标记过时/错误、恢复、导出、遗忘
+- 混合召回：sqlite-vec 语义向量与 SQLite FTS5 关键词合并排序
+- 知识图谱：实体/关系自动抽取、模糊匹配、聚类与图探索
+- 可审计生命周期：reinforce/outdated/incorrect/restore/forget
+- stdio/HTTP/SSE 多传输，支持 Bearer 鉴权与 Docker 部署
 
 ## 适用场景
 
-- 让多个 coding agent 共享同一份代码库理解记忆
-- 持久保存用户偏好并在后续会话中召回
-- 在本地维护项目相关的实体关系知识图谱
+- 让多个 coding agent 共享对代码库的持久理解
+- 为 AI 助手保存和管理用户偏好与项目事实
+- 团队通过远程 SSE 服务器集中共享记忆库
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A local-first MCP server that gives AI agents shared, durable memory through
 > L11: - **Shared across agents:** one SQLite database can serve Codex, Claude,
+> L108: |`LLM_PROVIDER`|`ollama`|LLM API used by the `llm` archivist, consolidation and cluster labels: `ollama` (Ollama `
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `8ff336567045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7d396c6b1d06` · [字段定义](../../DATASET.md)*

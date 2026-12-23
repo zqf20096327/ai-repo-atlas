@@ -1,1 +1,84 @@
-{"fn": "Crokily/pi-durable-bot", "sha": "a827c8ec7d46", "source": "readme", "identity": {"one_liner": "在聊天应用内运行的本地个人 agent，接你已有的订阅", "review": "基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，通过 Slack、Discord、Telegram、Feishu/Lark、微信、邮件等渠道收发消息，跨渠道共享一份本地 SQLite 记忆。支持订阅登录（pots login）、40+ 提供商 API key、OpenAI 兼容端点或本地模型。采用 code mode：agent 拿到通用工具（read/write/edit/bash/screen 等）自己写脚本完成任务，长任务交后台子 agent，崩溃后可从断点恢复；含 judge 分类器控制群聊唤醒。需要 Node 24+。", "highlights": ["一个 bot 同时驻留多个聊天应用，共享本地 SQLite 记忆与消息日志", "code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具，在沙箱执行", "三种唤醒机制：被 @、自主判断（可设 judge 分类器）、定时自检与例程", "崩溃断点恢复、消息不重发，长任务交后台 children agent 处理"], "use_cases": ["在 Telegram/Slack 上让 agent 帮我找货比价、装软件、跟进待办", "群聊里放一个只在该说话时说话的同事 bot（dev/marketing 分工）", "用本地模型让 agent 在自己电脑上跑，数据不出机器", "让 bot 定时盯价格、盯网页变化并发提醒"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "library", "model_dep": "local-ok", "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["个人agent", "聊天机器人", "多渠道接入", "自主任务执行"], "domain": "个人 AI agent / 消息渠道自动化", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["xai", "anthropic", "ollama", "vllm"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L9: The full personal agent, right inside the chat apps you already use,", "L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi supp", "L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `screen`) pl"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-23", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "Crokily/pi-durable-bot",
+ "sha": "a827c8ec7d46",
+ "source": "readme",
+ "identity": {
+  "one_liner": "在聊天应用内运行的本地个人 agent，接你已有的订阅",
+  "review": "基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，通过 Slack、Discord、Telegram、Feishu/Lark、微信、邮件等渠道收发消息，跨渠道共享一份本地 SQLite 记忆。支持订阅登录（pots login）、40+ 提供商 API key、OpenAI 兼容端点或本地模型。采用 code mode：agent 拿到通用工具（read/write/edit/bash/screen 等）自己写脚本完成任务，长任务交后台子 agent，崩溃后可从断点恢复；含 judge 分类器控制群聊唤醒。需要 Node 24+。",
+  "highlights": [
+   "一个 bot 同时驻留多个聊天应用，共享本地 SQLite 记忆与消息日志",
+   "code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具，在沙箱执行",
+   "三种唤醒机制：被 @、自主判断（可设 judge 分类器）、定时自检与例程",
+   "崩溃断点恢复、消息不重发，长任务交后台 children agent 处理"
+  ],
+  "use_cases": [
+   "在 Telegram/Slack 上让 agent 帮我找货比价、装软件、跟进待办",
+   "群聊里放一个只在该说话时说话的同事 bot（dev/marketing 分工）",
+   "用本地模型让 agent 在自己电脑上跑，数据不出机器",
+   "让 bot 定时盯价格、盯网页变化并发提醒"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "library",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "个人agent",
+   "聊天机器人",
+   "多渠道接入",
+   "自主任务执行"
+  ],
+  "domain": "对话与助手",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "xai",
+   "anthropic",
+   "ollama",
+   "vllm"
+  ],
+  "scenario_tags_v2": [
+   "ai-assistant",
+   "chatbot"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L9: The full personal agent, right inside the chat apps you already use,",
+   "L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi supp",
+   "L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `screen`) pl"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-23",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

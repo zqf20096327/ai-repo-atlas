@@ -1,10 +1,10 @@
 # QwenLM/qwen-code-action
 
-⭐ 45 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-action) · 组织维护 · 中文 README
+⭐ 45 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/QwenLM/qwen-code-action) · 组织维护
 
-**将 Qwen Code 集成进 GitHub 工作流的 GitHub Action**
+**在 GitHub 仓库中集成 Qwen Code 的自动化开发工作流 Action**
 
-由 QwenLM 团队维护的 GitHub Action，把 Qwen Code CLI 引入 GitHub 仓库工作流：既可作为自主 agent 处理例行编码任务，也可通过在 issue 或 PR 评论中 @qwencoder 按需委派工作（代码审查、issue 分诊、代码分析与修改、写测试等）。提供事件与定时触发的预置工作流、中央调度器，用 QWEN.md 注入项目上下文，凭 DashScope API key 认证，支持 npm 或 pnpm 安装 CLI。
+一个 GitHub Action，将 Qwen Code CLI 接入仓库的 GitHub Actions 工作流。提供预构建工作流：PR 自动评审、Issue 自动分诊、可在 issue/PR 评论中 @qwencoder 调用的对话式通用助手。通过 DashScope API key 认证，支持事件触发与定时触发，可调用 gh 等外部 CLI 工具，支持 QWEN.md 项目级指令、扩展安装、Docker 隔离运行不可信输入及多种安全配置项。需 GitHub 仓库与 Qwen API key 方可使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 在 issue/PR 评论中以 @qwencoder 对话式触发任务（/review、/triage 等）
-- 预置工作流：PR 审查、issue 分诊、通用助手、事件/定时调度
-- QWEN.md 提供项目级指令与上下文定制
-- 支持自定义 GitHub App 认证与扩展机制
+- 预构建工作流：PR 评审、Issue 分诊、对话式 AI 助手（@qwencoder 命令触发）
+- 支持 QWEN.md 提供项目级上下文与指令自定义
+- 工具调用扩展：可联动 GitHub CLI（gh）等外部工具
+- 不可信输入可在 Docker 私有网络隔离运行，支持 OpenTelemetry 监控
 
 ## 适用场景
 
-- 在 PR 上自动或手动触发 AI 代码审查
-- 自动分诊和处理新开的 GitHub issue
-- 在 issue 评论中委派 Qwen 写单元测试、调试或解释代码
+- 让 PR 提交后自动触发代码评审
+- Issue 打开后自动分诊归类
+- 在 issue/PR 评论里让 AI 解释代码改动、写单元测试、调试报错
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: `qwen-code-action` is a GitHub Action that integrates [Qwen Code] into your development workflow. It acts both as an
-> L7: Use it to perform GitHub pull request reviews, triage issues, perform code analysis and modification, and more using
+> L13: - **Automation**: Trigger workflows based on events (e.g. issue opening) or schedules (e.g. nightly).
+> L98: This workflow acts as a central dispatcher for Qwen Code, routing requests to
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `ad78b7c1debd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f06bfc2bbb3f` · [字段定义](../../DATASET.md)*

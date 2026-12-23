@@ -1,10 +1,10 @@
 # PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge
 
-⭐ 77 · 推送 2026-12-22 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 组织维护
+⭐ 77 · 推送 2026-12-22 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 个人维护
 
-**爬取网站文本生成知识文件，供自定义 GPT 使用**
+**抓取网站文本生成知识文件，供上传至自定义 GPT**
 
-一个 Node.js 爬虫工具，按配置的起始 URL、链接匹配模式与 CSS 选择器抓取一个或多个网站的文本内容，生成 JSON 格式的知识文件。输出文件可上传到 ChatGPT 的自定义 GPT（Knowledge 区）或通过 OpenAI Assistants 页面上传到 API 访问的助手。提供本地运行、Docker 容器执行与 Express API（/crawl 端点、Swagger 文档）三种方式，并支持按文件大小或 token 上限拆分输出。
+一个 Node.js 爬虫工具，按起始 URL、链接匹配模式与 CSS 选择器抓取一个或多个网站的内容，汇总为 output.json 知识文件，用于上传到 ChatGPT 自定义 GPT 或 OpenAI Assistants。支持配置页面数量、文件大小与 token 上限；提供 Docker 容器运行方式与 Express API 服务（默认端口 3000，含 Swagger 文档）。需要 Node.js 16 或更高版本；上传到自定义 GPT 可能需要付费 ChatGPT 计划。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 URL/match/selector 配置爬取范围与采集内容
-- 生成 output.json 知识文件，支持 maxFileSize/maxTokens 拆分
-- 提供 Express API（POST /crawl）与 Swagger 文档
-- 支持 Docker 容器执行
+- 按 URL 模式与选择器抓取站点文本并生成 output.json
+- 支持 maxFileSize/maxTokens 拆分或压缩输出以符合上传限制
+- 提供 Docker 容器与 Express API（/crawl 接口、Swagger 文档）两种运行方式
+- 支持 sitemap 替代起始 URL 下载页面
 
 ## 适用场景
 
-- 把产品文档爬取后做成基于文档答疑的自定义 GPT
-- 为 OpenAI 助手准备 API 可上传的知识文件
-- 通过 API 服务把爬取流程集成到自动化流程中
+- 把产品文档抓取为知识文件供自定义 GPT 使用
+- 为 API 接入的 OpenAI Assistant 准备知识库上传文件
+- 批量收集指定站点内容并控制输出文件大小
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: GPT Crawler collects content from one or more website URLs into knowledge files. Use it to prepare website documenta
-> L83: - POST a configuration JSON body to `/crawl` to run a crawl.
+> L95: 3. Under **Knowledge**, upload the generated file.
+> L104: For API access, open the OpenAI Assistants page, select **+ Create**, and upload the generated file. Consult the O
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `712475cd7767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `93d2ced8cb34` · [字段定义](../../DATASET.md)*

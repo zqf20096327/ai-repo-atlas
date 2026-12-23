@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
-**让编码代理构建与优化面向你 GPU 的 LLM 推理引擎的工具包**
+**给开发者的 agentic 工具包：配合编码代理构建与优化定制 LLM 推理引擎**
 
-crit 为编码代理（如 Claude Code）提供构建推理引擎所需的运行时基础、插件化推理技术、按 GPU/模型调优的内核模板和基于物理极限的评测套件。代理以候选序列组装引擎：每个候选由各插槽（attention、KV cache、drafter 等）的插件构成，经冒烟检查、消融实验与 Eval 测量后迭代。CLI 记录每步：候选按哈希冻结源码、测量指向具体包、成本从代理 transcript 统计。
+crit 为编码代理（coding agent）提供构建推理引擎所需的运行时基础、推理策略插件、可在用户 GPU 上就地调优的内核模板，以及基于硬件物理极限的评测工具 crit-eval。工作流为：代理读取模型规格与硬件配置，逐个组装候选引擎（attention、KV cache、drafter 等插槽由插件填充），经 smoke check、消融与 Eval 测量后迭代。限制方面：引擎构建依赖代理自行完成，crit 不提供预编译产物，内核需在本地构建与调优。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ crit 为编码代理（如 Claude Code）提供构建推理引擎所需的运行
 
 ## 能力要点
 
-- 运行时基础：请求调度、内存预算、tokenizer、safetensors/GGUF 读取、结构化输出与引擎 C ABI
-- 推理策略以插件形式复用，消融实验量化每个插件的贡献
-- 内核以模板发布并在本机调优（crit kernels sweep），对照 FP64 参考与库基准校验
-- crit-eval 测量硬件带宽与矩阵乘极限，给出引擎性能上限对比
+- 以插件插槽（attention、KV cache、drafter 等）组织推理策略，含消融开关测量每项贡献
+- GPU 内核以模板形式分发，crit kernels sweep 在用户机器上按模型形状调优并对照 FP64 参考
+- crit-eval 测量硬件带宽与矩阵乘速率，给出引擎性能对照物理极限的评估
+- 内置成品模型插件（llama-qwen3-model、deepseek-v3-model 等）并支持代理为新架构自建
 
 ## 适用场景
 
-- 为自己的 GPU 和目标 LLM 让编码代理生成定制推理引擎
-- 优化已有自研推理引擎的吞吐与首 token 延迟
-- 用统一的物理极限评测公平比较多个推理引擎
+- 让编码代理针对我的 GPU 和指定模型构建一个优化推理引擎
+- 在我的现有推理引擎上按瓶颈应用已验证的加速策略
+- 用统一基准对比自建引擎与既有引擎的速度和质量
 
 ## 场景标签
 
-`推理引擎` `模型评测` · 领域:评测与运维
+`模型评测` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L4: ### Agentic toolkit for building and optimizing high-performance inference engines tailored to your GPU and desired 
-> L14: **Your coding agent builds the engine; `crit` gives it the runtime, the techniques, the kernels and the measurement
-> L62: A candidate is assembled from plugins, one per slot (attention, KV cache, drafter, ...).
+> L25: Give one of these prompts to your coding agent and specify your target LLM or target engine:
+> L80: **Inference is the engine itself: a core every engine runs on, and a curated collection of high-performance
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bd921081f95d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f8b5ad2cee6c` · [字段定义](../../DATASET.md)*

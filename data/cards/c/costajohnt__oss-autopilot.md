@@ -2,45 +2,45 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
 
-**面向开源贡献者的 PR/issue 管理 autopilot：Claude Code 插件+MCP+CLI**
+**帮开源贡献者追踪 PR、发现可合并 issue 的 Claude Code 插件**
 
-为开源项目外部贡献者提供三形态工具：Claude Code 插件、MCP 服务器（39 工具/6 资源/4 prompts，可接 Cursor、Claude Desktop 等 MCP 客户端）和独立 CLI。功能包括按历史合并率、维护者活跃度与 review 速度对 issue 打分筛选，对打开的 PR 按失败 CI、待回复评论、冲突等分类，agent 起草回复/修复但须经用户批准才推送，另有本地 dashboard、overnight 模式与 per-repo 贡献偏好学习。要求 Node.js 22+、gh CLI 或 GITHUB_TOKEN；跳过声明不接受 AI 辅助贡献的仓库。
+面向开源贡献者的自动化工具，提供 Claude Code 插件、MCP 服务器和独立 CLI 三种形态。功能包括：按维护者活跃度、review 速度、合并率等打分筛选容易被合并的 issue；每日检查开放 PR 并按待办状态分类；agent 起草回复，须经用户批准后才推送或发布；PR 合并后将 review 反馈沉淀为按仓库的贡献指南。要求 Node.js 22+ 与 GitHub CLI 或 GITHUB_TOKEN，Windows 未测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- issue 搜索按用户历史、维护者活跃度、review 速度与合并率打分
-- 39 个 MCP 工具 + 9 个 slash 命令 + 9 个专职 agent
+- issue 搜索按合并概率打分，过滤已被认领或有关联 PR 的条目
+- 每日检查将开放 PR 分类为需自己处理或等待他人
 - agent 起草回复/修复，用户批准后才推送或发布
-- overnight 无人值守模式带命令 deny list 与威胁模型说明
+- 从 PR review 反馈中提取按仓库的贡献指南
 
 ## 适用场景
 
-- 跟踪自己在多个开源仓库的 open PR 并及时回复维护者
-- 筛选最有可能被合并的 issue 作为下一个贡献目标
-- 无人值守时段本地准备 fix 分支并生成晨报
-- 无 Claude Code 时用 CLI/MCP 客户端完成同样的检查流程
+- 在外部贡献时挑选更可能被合并的 issue
+- 每日快速整理自己所有开放 PR 的待办
+- 夜间无人值守准备修复分支并生成晨间报告
+- 在本地仪表盘查看 PR 状态与贡献图表
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  Find issues likely to get merged, keep your open PRs moving, and learn what each maintainer wants. A Claude Code pl
-> L67: The MCP server exposes 39 tools, 6 resources, and 4 prompts. `@latest` means you get new releases automatically; pi
-> L102: 4. Pick one. An agent reads the thread and the diff, then drafts a reply or prepares a fix.
+> L12: Getting a PR merged as an outside contributor depends on more than the code: picking an issue the maintainers actua
+> L140: Agents exist only in the Claude Code plugin. MCP and CLI users get the same underlying data through tools and comm
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `4f2f140379b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4279f307d927` · [字段定义](../../DATASET.md)*

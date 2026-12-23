@@ -1,36 +1,36 @@
 # NiceEval/NiceEval
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 个人维护 · 中文 README
+⭐ 166 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 组织维护 · 中文 README
 
-**给 agent 开发者写单元测试式评测并用其对比实验**
+**面向 agent 开发者的 TypeScript 评测框架：像写单测一样写评测**
 
-TypeScript 编写的 agent 评测框架：用 defineEval/defineJudge 以单元测试风格描述“什么算正确”，通过 Adapter 连接被测系统，重复运行并记录每轮对话、工具调用、文件改动、耗时与成本。评测用例与被测对象（Experiment）分离，可用同一组用例对比不同模型或提示词版本；编码类 agent 在 Docker 或云沙箱中运行并用项目自身测试打分。全部在本地或 CI 运行，无需注册账号；提供 pnpm CLI 与浏览器结果查看。
+NiceEval 是一个 TypeScript 评测框架，用户以单元测试风格定义“什么算正确”，通过 Adapter 连接被测系统（agent、LLM 应用），重复运行并打分，保留每次运行的对话、工具调用、文件改动、耗时与成本供比较。评测用例与被测对象（模型/提示词/Skill）分离，同一批用例可做对比实验；支持在 CI 中按阈值阻断变更。可在 Docker 或云沙箱中运行 Claude Code 等 coding agent 并用项目自身测试打分。本地运行，无需账号。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 评测用例与被测对象分离，同一用例可直接对比模型/提示词/扩展
-- 对过程断言：多轮对话、工具调用、文件改动，无需先备好黄金数据集
-- 编码类 agent 在 Docker/云沙箱运行，用项目自身测试与文件改动打分
-- 可接入 CI，得分低于阈值即阻断变更
+- TypeScript 定义评测，断言对话轮次、工具调用、文件改动等过程事实
+- 评测用例与实验配置分离，可直接对比两个模型或提示词版本
+- coding agent 在 Docker/云沙箱中以真实仓库任务运行，用项目测试评分
+- 支持 CLI 查看结果与浏览器中浏览对话记录
 
 ## 适用场景
 
-- 改完提示词或换模型后回归验证通过率是否下降
-- 判断给 Claude Code 写的 Skill/Plugin 是否真的有效
-- 评测 LLM 游戏或 AI 社交应用的发帖、回复与世界状态一致性
-- 把真实使用中的失败案例沉淀为新评测用例
+- 改提示词或换模型后重跑评测，检查通过率是否下降
+- 在 CI 中当分数低于阈值时阻断合并
+- 评估给 coding agent 添加的 Skill/Plugin 是否有效
+- 为 LLM 游戏/社交应用评测发帖、回复等操作行为
 
 ## 场景标签
 
@@ -38,8 +38,9 @@ TypeScript 编写的 agent 评测框架：用 defineEval/defineJudge 以单元�
 
 ## 证据(README 行号)
 
-> L16: NiceEval replaces guesswork with evidence. Its main focus is agents, but it can evaluate any LLM-powered applicatio
-> L57: **Your own AI applications.** Whether built with AI SDK, LangGraph, Pi, or your own agent loop, and regardless of i
+> L18: NiceEval replaces guesswork with evidence. Its main focus is agents, but it can evaluate any LLM-powered applicatio
+> L74: ## Why not just use DeepEval, LangFuse, or Braintrust?
+> L104: - Coding agents: Claude Code, Codex, Bub, OpenCode, Hermes Agent, OpenClaw; Alma is planned
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `71c3f691c7f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ff840350bd66` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nyxtron/paperless-aissist) · [官网](https://nyxtron.github.io/paperless-aissist/) · 个人维护
 
-**为 Paperless-ngx 提供可控的 LLM 文档元数据处理与视觉 OCR**
+**为 Paperless-ngx 提供 LLM 文档元数据生成与视觉 OCR 的自托管服务**
 
-以 Docker 容器运行的自托管服务，围绕 Paperless-ngx 提供逐步可控的 AI 文档处理：通过标签触发完整流水线或单步操作（标题生成、通讯人/类型/标签分类、自定义字段抽取、视觉 OCR、日期检测、文档对话）。文本与视觉模型分开配置，所有设置在 Web UI 中编辑并存于 SQLite，无需环境变量；带 Automation API 供 cron/Home Assistant 调用，处理失败的文档标记 ai-failed 后不再重试，Provider 宕机时保留触发标签待下次运行。
+以 Docker 服务形式部署，通过 Paperless-ngx 标签（如 ai-process、ai-title、ai-ocr）触发文档处理：从文本生成标题、往来方、文档类型、标签、日期与自定义字段，并对扫描件执行视觉 OCR 及可选纠错。文本模型与视觉模型可分开配置，如本地 Ollama 处理元数据、付费模型仅处理打了 OCR 标签的扫描件。提供决策模式（不确定结果进入人工复核）、可编辑提示词、Web UI、调度器、REST API 与 MCP server，界面支持英德双语与暗色模式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 模块化标签工作流：ai-process 全流程或 ai-title/ai-ocr/ai-fields 单步触发
-- 文本与视觉模型分别配置，可本地 Ollama 元数据 + 付费视觉模型组合
-- Decision mode 按概率选择元数据，不确定时留空并标记待审
-- Automation API 带 bearer token，支持从 cron、Home Assistant 触发
+- 标签触发式处理：ai-process 等标签可组合，处理后替换为 ai-processed/ai-failed
+- 文本与视觉模型分离配置，元数据与 OCR 可用不同提供商
+- 决策模式输出概率并在不确定时转人工复核
+- 内置调度器、REST API 与 MCP server，Web UI 英德双语
 
 ## 适用场景
 
-- 自托管 Paperless-ngx 后自动生成文档标题与分类元数据
-- 扫描件用视觉模型重新识别文字（Vision OCR）
-- 通过 Home Assistant 自动化处理新归档文档
-- 对任意文档进行对话式问答
+- 自托管 Paperless-ngx 时用本地 LLM 自动补全文档元数据
+- 扫描件通过视觉模型做 OCR 并自动纠错
+- 按文档类型定制提示词生成自定义字段
+- 通过 Home Assistant 或 cron 接入自动化流程
 
 ## 场景标签
 
-`OCR` `文档问答` · 领域:知识与检索
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Paperless-AIssist lets you decide exactly what runs on each document: tag it with `ai-process` for the full pipeline
-> L92: ## LLM Providers
+> L3: AI document processing for Paperless-ngx that you control with tags. Tag a document with `ai-process` to give it a t
+> L5: Text and vision models are set separately, so metadata can run on a local Ollama while a paid model reads only the s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f3267eeb68e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `55e0f0656c14` · [字段定义](../../DATASET.md)*

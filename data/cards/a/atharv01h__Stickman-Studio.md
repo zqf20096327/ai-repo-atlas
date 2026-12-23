@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/atharv01h/Stickman-Studio) · [官网](https://stickmanstudio.netlify.app/) · 个人维护
 
-**本地离线 AI 动画工作室：文本生成火柴人解说短视频**
+**离线本地运行的火柴人讲解短视频生成编辑器**
 
-面向 Windows 的本地生成式 AI 动画与自然语言视频编辑工作室：将主题或脚本转为带配音的火柴人动画或插画风格短片，用户可在 13 轨时间线上检查、擦洗和用英文自然语言（Scene Copilot）编辑场景。内嵌 llama-cpp-python 运行量化 GGUF 模型（Qwen3 1.7B/Qwen2.5 0.5B/Qwen3 4B），无模型权重时回退到本地语义规划；配音用 Kokoro-82M/Piper/SAPI，渲染走 CPU 或 NVENC。无需云 API 与账号，数据全部留在本地。
+面向 Windows 的开源视频编辑器：从文本脚本生成分镜与火柴人动画，支持角色调度、13 轨时间线、旁白配音（Kokoro 本地 TTS 或 SAPI 语音）、字幕高亮、水印 Brand Kit、批量渲染，导出 720p/1080p H.264 MP4。内置场景规划器可从主题起草脚本；本地 AI 部分通过内嵌 llama.cpp 运行时加载 GGUF 模型（Qwen2.5/Qwen3）实现场景指导与 Copilot 编辑。安装器自带 Python 运行时，安装后可完全离线使用，无需账号与 API key。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内嵌 llama.cpp GGUF 运行时，可从 Settings 下载量化模型，4 GB VRAM 内自动分配 GPU 层
-- Scene Copilot 支持 16 种声明式编辑操作、代词消解与撤销/重做
-- Kokoro-82M ONNX/Piper/SAPI 本地 TTS 配合 RMS 口型同步
-- 11 维结构指纹加渲染帧感知哈希的去重复场景检查与 SQLite 视觉记忆
+- 文本→分镜→火柴人动画→MP4 的完整离线流程，无需 API key
+- 内嵌 llama.cpp 运行时加载 Qwen GGUF 模型做场景指导与 Copilot 编辑
+- 三种安装配置档：Kokoro INT8/FP16 TTS、MiniLM、Piper 语音可选
+- NVIDIA NVENC 硬件编码，失败时自动回退 CPU libx264
 
 ## 适用场景
 
-- 从文本脚本离线生成解说类 Shorts/Reels 短视频
-- 用自然语言指令直接修改场景与镜头
-- 无网络或注重隐私的环境下批量渲染视频
+- 把脚本做成 faceless 频道的 Shorts/Reels 竖版视频
+- 离线制作带旁白与字幕的讲解动画
+- 批量排队渲染多个视频项目
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: > An autonomous, **100% local, free, offline generative AI animation & natural-language video editing studio** for 
-> L44: Stickman Studio 3.0 transforms the platform from a fixed-template video generator into a complete offline AI animat
-> L46: - 🤖 **Embedded In-Process `llama.cpp` GGUF Runtime (llm_manager.py)**:
+> L5:  Stickman Studio is a free, open-source video editor for Windows.
+> L25: **Your projects stay on your PC.** Setup needs an internet connection to download components. Once installed, you c
+> L105: For model-assisted scene direction and Copilot edits, open **Settings → AI Model** and download a GGUF model. The 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c48747f0316d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a3a600cb4f0d` · [字段定义](../../DATASET.md)*

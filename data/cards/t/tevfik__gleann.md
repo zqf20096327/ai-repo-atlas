@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tevfik/gleann) · 个人维护
 
-**本地 RAG 索引与持久记忆工具，供 AI 编码代理接入检索上下文**
+**给 AI 编码 agent 与终端用户的本地 RAG 工作区与记忆引擎**
 
-单个 Go 二进制（约 70 MB，内嵌 UI）的本地 AI 工作区：构建代码库与文档索引（含 SQLite 向量/全文检索、AST 调用图），提供语义搜索、RAG 问答与跨会话分层长期记忆；通过 MCP/REST/A2A 暴露给 AI 编辑器与代理，`gleann install` 自动配置 17+ 平台。零 Python 环境与 Docker 依赖，全部本地运行。lite 变体纯 Go 无依赖，full 变体含 FAISS 与 Tree-sitter。A2A、多模态、Web UI 标记为实验性。
+以单一 Go 二进制分发的本地 AI 工作区：为代码库与文档建立向量+FTS5 混合索引，提供语义搜索、终端 RAG 问答、交互式聊天，以及跨会话分层长期记忆（自动注入 prompt）。核心机制包括 AST 代码图（调用者/依赖/影响面追踪）、增量 chunk 复用同步与零重嵌入压缩、表格感知文档切分（PDF/扫描件/Office）。通过 `gleann install` 一键向 17+ AI 编辑器注册 MCP 服务器，全部数据本地存储，无需 Docker 或 Python 环境。lite 变体纯 Go 零依赖，bitllm 变体内嵌 GGUF 嵌入与重排序，FAISS 后端需源码编译。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单一 Go 二进制，零 Python 环境与 Docker 依赖，本地运行
-- AST 调用图与文档双向链接（callers/blast radius/explain）
-- 分层长期记忆并自动注入提示
-- 自动注册 MCP 到 Claude Code、Cursor、Windsurf 等 17+ 平台
+- 单二进制本地运行，向量+AST 调用图混合检索与影响面分析
+- 跨会话分层记忆并自动注入 prompt
+- 一键为 17+ AI 编辑器配置 MCP 服务器
+- 增量同步仅重嵌入被修改 chunk，压缩零嵌入调用
 
 ## 适用场景
 
-- 让 AI 编辑器语义搜索代码库并引用文档章节
-- 给 AI 编码助手挂持久架构决策记忆
-- 终端内对代码库/文档做多索引 RAG 问答
-- 离线/无守护进程环境用本地 GGUF 模型做检索
+- 让 Cursor/Claude Code 等编辑器经 MCP 检索我的代码库与文档
+- 在终端对代码库做语义搜索和 RAG 问答
+- 给 AI 编码助手建立跨会话的项目记忆
+- 追踪函数调用的上下游影响面并关联解释文档
 
 ## 场景标签
 
-`RAG` `Agent 记忆` `语义搜索` `向量数据库` · 领域:Agent 开发
+`Agent 记忆` `聊天机器人` `RAG` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L94: - **1-Click Setup**: Run `gleann install` to automatically register the Model Context Protocol (MCP) server across 
-> L190: gleann mcp                     # Launch stdio MCP server
+> L9: **High-performance local AI workspace, codebase intelligence, and persistent cross-session memory for AI coding agen
+> L93: ### 🤖 1. Supercharge Your AI Agent / Editor (MCP & A2A)
+> L95: - **1-Click Setup**: Run `gleann install` to automatically register the Model Context Protocol (MCP) server across 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ba54570f0b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `664d30a3e63b` · [字段定义](../../DATASET.md)*

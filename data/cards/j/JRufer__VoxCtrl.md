@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
-**Linux 语音输入网关：本地语音转写并路由到任意应用/命令/LLM**
+**Linux/Windows 桌面语音输入网关：把语音转写并路由到任意目标**
 
-Rust + Tauri 2 + Svelte 5 构建的桌面语音输入工具，支持 whisper.cpp、Moonshine、Cohere Transcribe、Parakeet 四个本地 STT 引擎与 OpenAI 兼容远程端点，全程可离线运行。转写文本经可编程路由器分发到 12 种输出目标（窗口注入、剪贴板、shell、webhook、MCP、LLM 对话等），支持语音指令与多目标广播；附 9 个离线 TTS 引擎、S1-mini 文本清理 sidecar、MCP server、HUD 覆盖层与加密听写历史。
+用 Rust/Tauri 2/Svelte 5 构建的本地语音转文字听写与可编程语音输入路由工具，强调零遥测、默认完全离线。内置 whisper.cpp、Moonshine、Parakeet TDT、Cohere Transcribe 四种 STT 引擎与远程 OpenAI 兼容转写端点，支持 Vulkan/CUDA/WebGPU 加速；通过 targets.toml 将转写结果按 12 种投递类型（注入窗口、剪贴板、shell、socket、HTTP、webhook、MCP 等）分发，可绑定全局热键与语音指令；另含 9 个离线 TTS 引擎、S1-mini 听写文本清理、内置 MCP 服务器与加密的听写历史。提供 AppImage 二进制与源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust + Tauri 2 + Svelte 5 构建的桌面语音输入工具，支持 whisper.cpp
 
 ## 能力要点
 
-- 四个本地 STT 引擎加远程 OpenAI 兼容转写端点，每引擎独立 GPU 开关与 Speed test 基准
-- 12 种输出路由类型（inject/clipboard/exec/pipe/socket/file/dbus/http/webhook/mcp/speak/chat）
-- 9 个离线 TTS 引擎，含语音克隆与空闲内存自动卸载
-- 内置 MCP server，向 Claude Desktop、Cursor 等 AI 客户端暴露语音工具
+- 四种本地 STT 引擎 + 远程 OpenAI 兼容转写端点，逐引擎 GPU 加速开关与 Speed test 测速
+- 12 种输出投递类型，支持多目标广播与语音指令动态分发
+- 9 个离线神经 TTS 引擎（含 Qwen3-TTS、Piper 等）与空闲自动卸载显存
+- 内置 MCP 服务器，向 Claude Desktop、Cursor 等 AI 客户端暴露转写与语音工具
 
 ## 适用场景
 
-- 在编辑器或终端中用热键语音听写代替打字
-- 语音触发 shell 命令或 webhook 实现智能家居自动化
-- 给本地 AI 助手提供语音输入与语音播报通道
-- 会议/日志场景把口述追加到带时间戳的 markdown 文件
+- 在任意编辑器或终端里用热键语音听写输入文本
+- 把语音转写同时广播到剪贴板、文件日志和 webhook 等多个目标
+- 用语音命令触发 shell 命令或智能家居自动化
+- 作为本地语音助手接入 Claude Desktop、Cursor 等 MCP 客户端
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Rust + Tauri 2 + Svelte 5 构建的桌面语音输入工具，支持 whisper.cpp
 ## 证据(README 行号)
 
 > L5: A high-performance, private, on-device voice-to-text dictation application and programmable **voice input broker** b
-> L23: * **High-Performance Offline Speech Recognition**:
+> L9: VoxCtrl acts as an intelligent desktop voice gateway, routing speech to any destination—typing directly into focused
 > L37:  * Route dictation to focused windows (`inject`), system clipboard (`clipboard`), shell commands (`exec`), FIFO pip
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `b489ca710921` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `83ce3ea6f51f` · [字段定义](../../DATASET.md)*

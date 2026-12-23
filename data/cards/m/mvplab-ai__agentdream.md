@@ -1,10 +1,10 @@
 # mvplab-ai/agentdream
 
-⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mvplab-ai/agentdream) · [官网](https://agentdream.dev) · 个人维护
 
-**给 AI agent 做“睡眠期”记忆整理的 CLI/库/MCP 服务**
+**为 AI agent 做睡眠期记忆整理的 CLI/库/MCP 服务**
 
-读取 agent 现有记忆存储（markdown/JSON/SQLite）与近期会话记录，生成一份重新组织的新存储与报告：合并重复条目、以 transcript 引证修正过期或错误笔记、提炼跨会话规律。默认用确定性规则无需模型，可选 Ollama/LM Studio/vLLM 本地模型或 Anthropic/OpenAI API 后端。输入存储只读，报告经人工审阅后选择性接受或回滚。以 Python 包提供 CLI/库/MCP server 及 Claude Code 插件。
+读取 agent 现有记忆库（markdown 目录、JSON/JSONL、SQLite 等）与会话转录，经 load→redact→consolidate→verify→insights 流水线生成重组后的新库与报告：合并重复、替换过期值、引用转录行修正错误笔记、归纳新洞见；输入库只读，需用户审查后选择性接受，接受前自动备份。默认确定性规则引擎可离线运行，也可配 Anthropic/OpenAI/Ollama/lmstudio/vllm/claude-cli 后端，模型不可用时回退规则引擎。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 确定性规则后端离线可用，LLM 不可达时自动回退
-- 每处修改带 transcript 文件行引证，可选择性接受/部分接受/撤销
-- 读取 Claude Code 会话、OpenAI 风格 JSON 等多种 transcript 格式
-- 提供 Claude Code 插件与 /dream skill 集成
+- 记忆库只读、暂存新库+报告、dry-run 默认并支持部分接受/恢复
+- 修正笔记附带转录 file:line 引文，操作有稳定 id 可选择性接受
+- 确定性规则引擎零依赖离线运行，LLM 失败时自动回退
+- 以 CLI/库/MCP server 三种形态提供，支持 Claude Code 插件
 
 ## 适用场景
 
-- 清理长期运行 agent 记忆中的重复与过期笔记
-- 用会话证据核对 agent 记忆中的错误事实
-- 从历史会话中提炼用户偏好与工作流模式
+- 清理 Claude Code 等 agent 中累积的重复与过期记忆笔记
+- 把记忆整理作为 CI 步骤自动检测 drifted 笔记
+- 本地离线（无模型）或用本地/云端模型批量整理记忆库
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **Sleep-time memory consolidation ("dreaming") for any agent and any model — local-first, reviewable, zero dependenc
-> L170: |**agentdream**|Sleep-time consolidation CLI / library / MCP server|Your machine (stdlib-only; optional local or A
-> L202: |OpenAI-compatible|`openai`, `ollama`, `lmstudio`, `vllm`|`OPENAI_API_KEY` for api.openai.com; nothing for local s
+> L180: |**agentdream**|Sleep-time consolidation CLI / library / MCP server|Your machine (stdlib-only; optional local or A
+> L210: |Deterministic heuristics|`deterministic` (default)|nothing|Offline, free, reproducible. Rule-based duplicate / co
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `06a9cf67d2e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7151baf785c1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 182 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/surya-koritala/Glyd) · [官网](https://surya-koritala.github.io/Glyd/guide/) · 个人维护
 
-**本地/多卡服务器上跑开源 LLM 的 Rust 推理引擎，带无损压缩**
+**本地 LLM 推理引擎：无损压缩权重并在 GPU 规划运行**
 
-用 Rust 编写、自带 CUDA kernel 的开源 LLM 推理引擎：对模型权重做无损或可选有损压缩，按本机 GPU/RAM/磁盘规划模型放置，并以 OpenAI、Anthropic、Ollama 兼容 API 提供服务。单二进制程序、无 Python 依赖。支持 30 余个模型家族（按 config.json 识别家族，任意尺寸/微调可用），可从 GGUF 及 AWQ/GPTQ 等多种量化 checkpoint 加载。Linux x86_64/aarch64 走安装脚本，Windows 为预览版；CPU 后端可用但速度慢。
+Rust 编写的开源 LLM 推理引擎，自带 CUDA kernel，无 Python 依赖。核心机制：对模型权重做无损或有损压缩（penguin/kestrel/linnet/wren/hummingbird 五档），按本机 GPU、内存与磁盘情况规划模型分布，并以 OpenAI/Anthropic/Ollama 兼容 API 提供服务；支持多 GPU、集群（实验性）、后台服务与 Prometheus/OpenTelemetry 监控。安装需 NVIDIA GPU 与 R535+ 驱动，AMD 为开发构建，macOS 与 CPU 后端为预览/慢速路径。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- penguin 级无损压缩（约 10.8 bits/weight，逐位保持原权重）
-- 单程序提供 OpenAI/Anthropic/Ollama 三种兼容 API，无 Python 依赖
-- planner 按本机 GPU/RAM/磁盘自动选择压缩级别并分配模型部件
-- 多 GPU 分层、多机 Starlings 集群（Beta），另附独立文件无损压缩器
+- 五档压缩级别，penguin 档无损、hummingbird 针对 MoE 层
+- 按机器硬件自动规划模型在 GPU/RAM/NVMe 上的分布
+- 提供 OpenAI、Anthropic、Ollama 三种兼容 API
+- 支持 GGUF 及 AWQ/GPTQ/NVFP4/MLX 等 checkpoint 格式解码
 
 ## 适用场景
 
-- 在笔记本 GPU 上以压缩级别跑进超出显存的开源模型
-- 为 LangChain/Continue/Claude Code 等工具提供本地 OpenAI 兼容 API
-- 多 GPU 服务器上切分部署大参数 MoE 模型（专家放 RAM/NVMe）
+- 在本地笔记本 GPU 或多卡服务器上运行开源模型
+- 为 Open WebUI、Continue、Claude Code 等工具提供本地 API
+- 单机放不下的大模型经压缩后在本机运行
+- 对象存储文件的通用无损压缩（glyd compress）
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b856c940e4a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `88c77b0308b5` · [字段定义](../../DATASET.md)*

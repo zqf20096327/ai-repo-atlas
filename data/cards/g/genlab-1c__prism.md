@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/genlab-1c/prism) · [官网](http://prism.genlab-1c.ru/) · 组织维护
 
-**1C:Enterprise (BSL) 代码生成的开源可执行 LLM 评测基准**
+**评测 LLM 生成 1C:Enterprise (BSL) 代码的开源基准**
 
-面向 1C:Enterprise 8 的可执行代码生成基准：从 OpenRouter/GigaChat/YandexGPT 等适配通道获取模型生成的 BSL 代码，按 SMOP 四轴（语法/语义/优化/平台）评估，通过 BSL Language Server 编译检查、隐藏测试执行以及针对合成数据库的 headless-1C 运行来进行验证。包含 35 个任务、174 个测试用例，当前排行榜收录 65 个模型。需要 Docker、Python 3.10+、make 环境运行；支持 --mock 无密钥试运行、成本预算限制、断点恢复以及按模型标签进行技能切片。评估协议为自动评估（L1），专家评估（L2）仍在计划中。
+可执行基准测试，通过生成、编译、隐藏测试以及针对合成配置的执行来评估 BSL 代码生成。使用 SMOP 方法论从四个维度（语法、语义、优化、平台）进行评分，而非简单的 pass/fail。通过 OpenRouter、GigaChat、YandexGPT、1S:Naparnik 以及兼容 OpenAI 的 API 提供模型适配器。包含算法 (A) 和平台 (B) 任务；平台任务在 Docker 中的无头 1C 环境下运行。提供 CLI，具备模拟运行、成本跟踪、检查点/恢复以及结果提交命令。发布了一个排行榜，包含 65 个模型和 HuggingFace 上的数据集。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- SMOP 四轴评估：语法、语义、优化、平台
-- 真实执行验证：OneScript 容器与 headless-1C 对抗合成数据库
-- 65 模型排行榜与“任务 × 模型”矩阵，结果可在 prism.genlab-1c.ru 交互浏览
-- --mock 无密钥试运行、--max-cost 预算限制、--resume 断点续跑
+- SMOP 四维评分（S/M/O/P），基于实际代码执行
+- OpenRouter、GigaChat、YandexGPT 和兼容 OpenAI 的本地运行时的适配器
+- 带有模拟运行 (--mock) 和成本限制 (--max-cost) 的 CLI
+- 发布排行榜，包含 65 个模型以及一个 HuggingFace 数据集
 
 ## 适用场景
 
-- 评估各 LLM 生成 1C 代码的能力再决定选型
-- 按标签切片查看模型在查询/日期/元数据等技能上的短板
-- 复现基准跑分并将结果提交共享（prism submit）
+- 寻找在 1C 中编写代码较优的 LLM
+- 运行可重现的代码生成评估
+- 按任务类别（日期、查询、元数据）检查模型优势/劣势
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `19bdc16cdf5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `806ba54acefa` · [字段定义](../../DATASET.md)*

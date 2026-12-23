@@ -2,9 +2,9 @@
 
 ⭐ 28 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
 
-**让 AI 代理与 CI 流水线开发测试部署 TwinCAT 3 工程的 MCP 服务器与 VS 扩展**
+**让 AI agent 编写、构建、测试并部署 TwinCAT 3 PLC 项目的 MCP server 与 VS 扩展**
 
-以 MCP 服务器和 Visual Studio 扩展形式提供，为 AI 代理与 CI 流水线提供覆盖 TwinCAT 3 全流程的工具集：阅读/写入 PLC 代码与 SFC、ST 纯文本导入导出、编译与 TcUnit 测试、I/O 链接与 EtherCAT 扫描、运行时激活与 ADS 读写、Scope 测量与 HMI 页面等。工作流在 plan/build/deploy 设检查点，未经确认与干净构建不触碰 PLC；Advisor 组件只读建议、不改动工程。依赖 TwinCAT 3.1、Visual Studio 2022 与 XAE Shell。
+以 MCP server 和 Visual Studio 2022 扩展两种形态提供，向 Claude Code、GitHub Copilot、Gemini、ChatGPT/Codex 等 agent 开放约上百个 TwinCAT 3 工具：读写 PLC 代码、SFC 步链、I/O 链接、构建、TcUnit 测试、静态分析、激活部署。工作流按七步推进，在 plan/build/deploy 处设检查点，未经干净构建与用户确认不触达 PLC。附带 Advisor 组件随项目读取与建议但不改动项目。另有本地运行的 ST 内联补全与离线 Whisper 语音输入，默认关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供 60 余个 MCP 工具，覆盖理解/计划/实现/构建/测试/评审/部署七步
-- 工作流检查点机制：确认规格、0 错误构建、指定目标后才可激活
-- Advisor 只读诊断组件覆盖开发、调试与运维阶段
-- ST 纯文本双向转换支持 Git diff、评审与 CI 门禁
+- MCP server 提供 TwinCAT 全流程工具：代码读写、构建、TcUnit 测试、I/O 配置、部署激活
+- 工作流检查点机制：未经干净构建、允许目标与用户确认不写入 PLC
+- Advisor 组件覆盖开发/调试/运行三阶段，只读取与建议、不改动项目
+- 本地运行的 ST 内联补全与离线 Whisper 语音输入，代码不出本机
 
 ## 适用场景
 
-- 用 Claude Code 等代理在 TwinCAT IDE 里按规格写 PLC 代码并跑 TcUnit
-- 夜间流水线自动评审提交变更并定位故障原因
-- CI 中做 ST 导出、SBOM 生成与库版本锁定检查
+- 用对话式 agent 在 TwinCAT IDE 中按规范编写并测试 PLC 代码
+- 在 CI 管线中无 AI 运行相同的构建、测试与部署步骤
+- 调试期让 Advisor 读取运行数据解释工位卡停原因
+- 对 PLC 项目导出 ST 文本做 Git 审查与批量编辑
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5:  From the idea to the running machine. Claude, GitHub Copilot, Gemini or ChatGPT/Codex work inside your running Twin
 > L12: MCP
-> L20: TcAgent does not stop at generating code. The agent works through the whole job in your IDE, and TcAgent holds it t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `aba8a0fc6c95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af2213d4adbd` · [字段定义](../../DATASET.md)*

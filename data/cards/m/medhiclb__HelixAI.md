@@ -1,10 +1,10 @@
 # medhiclb/HelixAI
 
-⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 组织维护
 
-**自托管的本地 AI 工作台：聊天、知识库、代理与微调**
+**面向团队的自托管本地 AI 工作台：文档问答、Agent、编码与微调**
 
-一个开源自托管桌面应用（AGPL-3.0），将本地模型聊天、RAG 知识库、常驻代理、编码代理（Helix Code）、文档编辑、深度研究与微调集成在一起。默认通过 LM Studio 引擎在本机运行模型，无云密钥时数据不出本机；接入云 API key 后可用云模型。提供 macOS/Windows/Linux 安装包与 Docker 服务器部署，面向需要在本地保存文档与对话的团队和组织，内置账户、分组、双因素认证与审计日志。
+开源（AGPL-3.0）桌面应用，可在 macOS/Windows/Linux 单机运行，也可通过 Docker 部署到组织服务器供团队浏览器访问。核心机制：默认通过 LM Studio 引擎在本地运行模型，仅在用户自行填入 API key 后才接入云模型；内置 RAG 知识库、可定时运行的 Agent（带审批门）、编码 Agent Helix Code、本地 Whisper 听写与图像/视频生成、Apple Silicon 上的 MLX 微调，以及面向八类业务与二十类职业的现成工具包。提供账号、分组、双因素认证与审计日志。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 默认本地运行：自动安装 LM Studio 引擎并按机器内存匹配模型
-- 知识库 RAG 在本机索引文档，回答附引用出处
-- 常驻代理支持定时任务，变更操作需人工批准
-- 应用内微调：用问答示例训练小模型（MLX，Apple Silicon）
+- 本地优先：模型经 LM Studio 引擎在本机运行，无 key 不出网
+- 知识库 RAG 答案引用原文段落，按组共享并做权限隔离
+- 带审批门的常驻 Agent、业务工具包与编码 Agent Helix Code（含 VS Code 扩展与 CLI）
+- 应用内 MLX 微调小模型并对比原模型
 
 ## 适用场景
 
-- 团队在服务器上自建不外流的 AI 问答与知识库
-- 用代理定时执行业务任务并生成运行报告
-- 在本地对文档提问并获得带引用的回答
-- 用企业问答示例微调专属小模型
+- 在组织内网部署一个团队共享的 AI 问答与知识库实例
+- 让 Agent 定时执行任务并生成报告，改动需人工批准
+- 用公司问答示例微调小模型并在聊天中使用
+- 在项目文件夹上运行编码助手并查看任务/文件编辑面板
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `RAG` `微调` · 领域:编码与开发
+`编码 Agent` `AI 助手` `文档问答` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  Your own AI workspace, on your own machines.
 > L6:  Chat, agents, coding, knowledge bases and fine-tuning in one open-source desktop app,
 > L43: - **Local by default.** Models run on your machine or on your organisation's server, through
-> L155: - **Chat** with local models **picked for each machine**: Helix AI installs the best-rated open
+> L190: - **Knowledge bases (RAG)**: gather documents, the instance indexes them on the machine, and
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f5645d09f346` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `13531d466382` · [字段定义](../../DATASET.md)*

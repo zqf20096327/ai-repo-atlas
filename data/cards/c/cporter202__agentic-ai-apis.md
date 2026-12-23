@@ -2,9 +2,9 @@
 
 ⭐ 872 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
 
-**面向 agent 构建者的 API 目录：三类接口清单**
+**构建自主 AI agent 的 API 目录：按 Agents/AI Models/MCP 三类组织**
 
-以目录形式组织的 API 清单仓库，按 Agents、AI Models、MCP Servers 三个类别收录条目，每类指向单独的子目录 README，条目链接到提供方页面获取实现细节、定价与文档。仓库通过 GitHub Actions 每日同步 Apify 目录，仅在上游数据变化时提交；API 链接保留上游的联盟跟踪参数。README 中计数表显示 Total APIs 为 0，范围限定于上述三类，类别外内容已从跟踪结构中移除。
+面向构建自主 AI 系统、copilot、工具型助手和 MCP 工作流的 API 聚合目录，收录 API 并按 Agents（执行/编排/自主任务）、AI Models（推理/生成/抽取）、MCP Servers（工具接入）三个类别组织，每类附子目录 README 并链接到 provider 页面查看实现细节、定价与文档。数据由 GitHub Actions 每日从 Apify 目录同步，仅在数据变更时提交；API 链接保留上游的 affiliate 跟踪参数。README 中的计数统计当前显示为 0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Agents、AI Models、MCP Servers 三类组织的 API 目录结构
-- GitHub Actions 工作流每日同步 Apify 目录并按变更提交
-- 条目链接到提供方页面含实现细节、定价与文档
-- 范围保证：仅保留三类类别，其余已移除
+- 按 Agents / AI Models / MCP Servers 三层组织 API 目录
+- GitHub Actions 每日同步 Apify 目录，数据变更才提交
+- API 链接指向 provider 页面（实现细节、定价、文档）
+- 范围限定三类目录，其他类别已从仓库结构移除
 
 ## 适用场景
 
-- 为自主 agent 或 copilot 项目快速挑选执行/编排类 API
-- 为需要工具调用的助手查找 MCP Server 集成
-- 按类别建立候选 API shortlist 再深入provider文档
+- 为自主 agent 或 copilot 项目筛选可用的 API 服务
+- 查找把助手接入外部工具的 MCP Server
+- 快速建立 AI 基础设施选型 shortlist
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L22: This repository is designed to feel like a launchpad, not a junk drawer. It is tightly scoped around the API layers
-> L48: 1. Pick the layer you need first: `Agents`, `AI Models`, or `MCP Servers`.
+> L20: > The ultimate collection of APIs for building autonomous AI agents - **0 production-ready APIs** across **Agents**
+> L111: - **Agents** for execution, orchestration, planning, and autonomous workflows
 > L121: - A GitHub Actions workflow now syncs the Apify catalog daily and commits only when upstream data actually changes
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dba7e4ea728c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eb17cf9b09e0` · [字段定义](../../DATASET.md)*

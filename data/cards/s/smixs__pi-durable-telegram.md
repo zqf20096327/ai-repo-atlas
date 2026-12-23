@@ -1,10 +1,10 @@
 # smixs/pi-durable-telegram
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/smixs/pi-durable-telegram) · [官网](https://github.com/smixs/pi-durable-telegram#readme) · 个人维护 · 中文 README
 
-**让个人 pi agent 常驻服务器，通过 Telegram 对话交互**
+**在服务器上常驻运行的 pi agent，通过 Telegram 与之对话**
 
-基于 pi 编码代理与其 pi-durable 持久化引擎的 Telegram 网关：把运行在自有 Linux 服务器上的 agent 接入 Telegram 机器人，会话、入站队列与投递检查点存入 SQLite，崩溃或重启后在重试上限内恢复任务。用户可发送文本、图片、PDF、语音并接收带表格和按钮的回答；支持 /new、/stop、/compact、/status 等命令，插件机制提供搜索、MCP、技能、审批等扩展，未经允许的 Telegram 账号消息被忽略。
+基于开源编码 agent pi 与 pi-durable 持久化引擎的 Telegram 网关：对话、队列与任务检查点存入 SQLite，进程崩溃或服务器重启后在有限重试策略内恢复中断的模型请求。用户在 Telegram 中发文本、照片、PDF、语音，服务器上的 agent 调用工具后回帖，无需开放公网端口；支持话题分隔、消息队列、/new //stop //compact //status 等命令及可开关的搜索、MCP、技能、后台 helpers、定时任务、审批等插件。需 Linux 服务器与 AI 订阅或 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 崩溃/重启后凭 SQLite 检查点恢复会话与队列，按重试上限续跑模型请求
-- 支持文本、图片、PDF、语音输入，回答可含表格、清单与可点击按钮
-- 内置插件机制：Web 搜索、MCP、Skills、Helpers、定时任务、风险步骤审批
-- 仅应答白名单 Telegram 账号，其余消息不读取、不保存、不传给 AI
+- 持久化执行：崩溃/重启后按有限重试策略恢复中断的模型请求
+- Telegram 即入口：文本/图片/语音/文件交互，无需域名或 Web 服务器
+- 话题（Threaded Mode）各自独立历史与队列，互不阻塞
+- 插件机制：Web 搜索、MCP、Skills、Helpers、任务提醒、审批按钮
 
 ## 适用场景
 
-- 外出时用手机 Telegram 查看和操作自己服务器上的 agent
-- 丢给 agent 一张报错截图或 PDF 让它读取并回答
-- 长任务跑着时离开电脑，回来在聊天里取结果
+- 在手机上随时让服务器上的 agent 排查站点故障或磁盘占用
+- 服务器重启后回到对话仍能拿到此前任务的答案
+- 用话题并行推进多个长任务
+- 给 agent 配置定时任务与风险步骤审批
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `2203375d4e5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e459897320af` · [字段定义](../../DATASET.md)*

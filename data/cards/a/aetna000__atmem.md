@@ -1,10 +1,10 @@
 # aetna000/atmem
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
 
-**AI agent 团队的共享记忆库：检索、隔离污染记忆、权限审计**
+**为多 agent 团队提供本地加密共享记忆与投毒记忆处置**
 
-面向多 agent 团队的共享记忆系统，提供三项功能：为 agent 提供任务所需记忆（自报 DolphinBench 79.8% 任务成功率）；通过 incident 命令追溯并隔离被投毒的记忆及其副本，配合写入冻结防止回写；为每个 agent 分配独立密钥、访问规则并记录 Context Receipts。提供 MCP 服务器、CLI 与 Python 接口，兼容 Mem0 的调用方式，支持 Pydantic AI/LangGraph 等框架适配器（可选安装）。Apache 2.0 许可。
+以 Python 包、CLI 与 MCP 服务器形式提供的 agent 共享记忆层：将编码 agent 的会话历史索引为可检索记忆，内置本地 nomic-embed-text 模型做语义检索（无需 API key），每次读取签发 Context Receipt 以支持按记录追踪所有接触过某条记忆的 agent；提供 incident 命令对投毒记忆执行 hold/freeze/release，支持每 agent 密钥与访问规则。默认数据存于本机 SQLCipher 加密 SQLite，另提供 Postgres/pgvector/Qdrant 后端与可选 AtMem.ai 账户。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 Context Receipts 追溯每条记忆被哪些 agent 读取
-- incident 命令定位、隔离污染记忆并冻结写入，可 release 恢复
-- 每 agent 独立密钥、作用域与访问请求管理
-- 兼容 Mem0 接口，可本地运行无需向量数据库
+- 内置本地嵌入模型（nomic-embed-text v1.5，ONNX Runtime），检索无需 API key
+- Context Receipt 记录每次读取，支持投毒记忆的追踪、hold 与 freeze
+- 只读接入 Claude Code/Codex/Gemini CLI/Copilot/Cursor 等会话文件并做密钥脱敏
+- 提供 MCP 服务器、CLI、与 Mem0 兼容的 Python API
 
 ## 适用场景
 
-- 为多 agent 团队搭建共享记忆并按 agent 管控访问权限
-- 发现被投毒记忆后追溯传播链并统一隔离
-- 审计每个 agent 曾读取过哪些记忆内容
+- 多个编码 agent 共享并检索过去会话中的决策与错误
+- 发现并隔离在 agent 间传播的投毒记忆
+- 审计每个 agent 被展示过哪些记忆
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L6: **Shared memory for AI agent teams. Better recall. Poison stopped. Every agent under control.**
-> L85: |`atmem setup` / `atmem connect`|Give an agent its own key, scopes and MCP configuration|
-> L86: |`atmem mcp`|Run the memory MCP server|
+> L7:  AtMem gives Claude Code, Codex, Gemini CLI, Copilot, Cursor and your own agents one memory: better recall than Mem0
+> L197: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0bc274da0b27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e4b2f4f450a4` · [字段定义](../../DATASET.md)*

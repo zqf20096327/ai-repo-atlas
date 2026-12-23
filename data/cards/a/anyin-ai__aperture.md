@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
 
-**品牌 AI 可见性监控与分析的自托管平台（尚无代码）**
+**给品牌方监测自身在 AI 系统中的可见性**
 
-面向品牌方探测 AI 系统对品牌的表述、度量 AI 爬虫与 AI 引荐在站点上的行为，并检查站点为这些系统提供的内容；目标是将探测结果转化为 brief、草稿、告警与 agent 会话。架构为 Bazel 多语言 monorepo：Java core-api（唯一公共 API 与 Postgres 写入方）、Python Temporal 探测与 agent 服务、Kafka/ClickHouse 分析、Rust collector 与 CLI、Go crawler/notifier、TypeScript mcp-server、Next.js 前端。当前仓库不含可运行代码，仅含决策、架构与前三份 spec，Docker Compose 单机为声明支持安装方式。
+自托管的 AI 可见性监测与分析系统：探测各 AI 系统对品牌的描述，测量 AI 爬虫与 AI 引荐在站点上的行为，并检查站点向它们提供了什么；结果转化为 briefs、草稿、告警与 agent 会话。架构为 Bazel 多语言单仓（Java/Rust/Python/Go/TypeScript 八个服务），使用 Temporal、Kafka、ClickHouse、Ory；支持 Docker Compose 单机部署，模型 key 由使用者自备（BYOK）。README 标明项目处于早期阶段（boot shipped，八项验收用例未完成），由一人维护。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 探测 ChatGPT、Perplexity、Google AI Overviews 等系统中的品牌可见性
-- BYOK 自托管：模型 key 归运行者所有
-- 八服务五语言的 Bazel monorepo，Temporal 工作流 + Kafka/ClickHouse 流
-- 当前仓库仅含规格文档，代码自 spec 000 起步
+- 探测 AI 系统对品牌的描述并测量 AI 爬虫与引荐流量
+- BYOK：模型 key 归运行者所有，自托管部署
+- 每个数字标注来源 surface 的获取方式（proxy 说明）
+- 八个服务五种语言的单仓架构，事件做数据、工作流做任务
 
 ## 适用场景
 
-- 监控品牌在各类 AI 回答中的呈现并生成改进行动项
-- 度量站点收到的 AI 爬虫流量与 AI 引荐来源
-- 自托管地用自有模型 key 运行品牌可见性分析
+- 追踪品牌在 ChatGPT、Perplexity、Google AI Overviews 中的呈现
+- 分析站点获得的 AI 爬虫与 AI 引荐流量
+- 将 AI 可见性结果转成内容简报与告警
 
 ## 场景标签
 
-`网页抓取` `数据分析` · 领域:效率与自动化
+ · 领域:AI 可见性/品牌分析
 
 ## 证据(README 行号)
 
-> L5: Aperture probes what AI systems say about a brand, measures what AI crawlers and AI referrals do on its site, and ch
-> L9: Nothing in this repository runs yet. It holds the decisions, the architecture, the delivery rules and the first thre
-> L21: - **Self-hosted and open.** One machine with Docker Compose is a supported install. Model keys belong to whoever ru
+> L3: **AI visibility infrastructure.** How visible is a brand inside AI systems like ChatGPT, Google AI Overviews and Per
+> L21: - **Answer three questions for a brand:** what do AI systems say about it, what do AI crawlers and AI referrals do 
+> L23: - **Self-hosted and open.** One machine with Docker Compose is a supported install. Model keys belong to whoever ru
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `19c8f6ff79fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `7c5bed7f7abf` · [字段定义](../../DATASET.md)*

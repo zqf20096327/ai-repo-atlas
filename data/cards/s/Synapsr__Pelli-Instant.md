@@ -1,10 +1,10 @@
 # Synapsr/Pelli-Instant
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Synapsr/Pelli-Instant) · [官网](https://instant.pelli.io) · 组织维护
 
-**面向摄影师的本地 AI 照片筛选桌面应用**
+**给摄影师的本地 AI 选片工具：自动筛糊片闭眼并导出 Lightroom 评分**
 
-基于 Tauri 2 的 Mac/Windows 桌面应用：拖入 RAW/JPEG 拍摄文件夹后，本地 ONNX Runtime 模型检测模糊、运动模糊、闭眼、曝光偏差与重复/连拍，分组为 Selected/To review/Rejected，人工可用键盘复核并覆盖 AI 判定。导出 .xmp 星级与色标供 Lightroom/Capture One/Bridge/darktable 使用，或复制选片、归档废片。100% 本地运行、离线可用，免费无限量；Plus 一次性付费提供更高精度模型、AI 搜索与 AI 顾问。
+面向 Mac 与 Windows 摄影师的本地照片选片桌面应用：拖入 RAW/JPEG 文件夹后自动标记失焦、运动模糊、闭眼、曝光偏差与重复/连拍照片，将照片分为 Selected、To review、Rejected 三组；用户可键盘复核改判，导出星标与色标到 Lightroom/Capture One/Bridge 的 .xmp，或复制选片、归档废片。AI 模型经 ONNX Runtime 在本机运行（Apple Silicon 用 CPU、Windows 用 DirectML），离线可用、无需账号。基础功能免费；Plus 一次性付费提供最大精度、AI 搜索与 AI 顾问等。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 本地 ONNX Runtime 模型检测模糊、闭眼、曝光与重复并保留连拍最佳帧
-- 导出 .xmp 星级/色标/Pick 标记，兼容 Lightroom Classic、Capture One、Bridge、darktable
-- 支持 Canon CR2/CR3、Nikon NEF、Sony ARW 等 RAW 格式与 JPEG/PNG/TIFF
-- MIT 开源；Plus 提供 1GB 高精度 AI 包与 3.4GB 本地视觉模型的 AI 顾问
+- 本地 ONNX Runtime 推理：检测模糊、运动模糊、闭眼、曝光与重复，不上传照片、可离线
+- RAW 格式覆盖 Canon/Nikon/Sony/Fujifilm 等多品牌，读取机内嵌预览而不解码 RAW
+- 导出星标/色标/Pick 标志到 .xmp，兼容 Lightroom、Capture One、Bridge、darktable
+- 连拍分组保留最佳一张，三档灵敏度即时重排
 
 ## 适用场景
 
-- 婚礼/活动拍摄后快速筛掉废片、保留每组连拍最佳照片
-- 把星级和色标直接写入 Lightroom 工作流
-- 离线环境下筛选不想上传云端的客户照片
-- 多语言界面（20 种语言）下的照片初选与人工复核
+- 婚礼或活动拍摄后快速筛掉糊片、闭眼与重复照片
+- 选片结果直接写入 Lightroom 的星标与色标工作流
+- 客户交付前按文件夹整理 RAW 与 JPEG 混合素材
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`目标检测` `图像视频处理` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **Free AI photo culling for Mac and Windows. Unlimited, no account, 100 % on your computer.**
 > L28: - **100 % local.** The AI models run on your computer with ONNX Runtime, on the processor of Apple Silicon Macs (th
-> L31: Pelli Instant is made by the team behind Pelli, the platform where photographers deliver and sell their work. The a
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `922dd95d3057` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `dfae0022b3a0` · [字段定义](../../DATASET.md)*

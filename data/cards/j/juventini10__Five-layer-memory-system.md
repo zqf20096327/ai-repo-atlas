@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/juventini10/Five-layer-memory-system) · [官网](https://github.com/juventini10/Five-layer-memory-system) · 个人维护 · 中文 README
 
-**让个人 AI 工具持续记住用户偏好的五层记忆系统**
+**给 13 个 AI 工具装上五层个人记忆系统的安装包**
 
-通过 33 道问答收集用户的价值观、决策方式、行为节奏等信息，由各 AI 客户端据此建立五层记忆结构（核心/认知/行为/情境/潜意识），按年/季/月等频率更新。以 Markdown 规则文件与事件钩子形式分发到 13 个客户端（WorkBuddy、Trae CN、豆包办公、千问办公等），含 10 个联动 Skill、月度/周度校准与数字分身组件。安装依赖各端 AI 读取安装包自动执行，TeleAgent 为规划占位。
+通过 33 道结构化问题采集用户的价值观、决策方式、行为节奏等回答，由所使用的 AI 工具据此建立 L1-L5 五层记忆文件，并按不同更新频率维护。以 Markdown 系统文件、事件钩子和 10 个相互联动的 Skill 形式分发，适配 README 列出的 13 个客户端平台，逐端能力不同。安装前需做 sha256/verify.sh 校验，安装入口为 INSTALL.md 由 AI 读取执行，MIT 协议。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 五层记忆结构按更新频率分层（年/季/月/触发式）
-- 适配 13 个 AI 客户端，逐端通过 capability.yaml 声明能力
-- 10 个联动 Skill（日志、对话、晨规划、知识包等）
-- TSL 验证树脚本对每端做 L0-L7 机械自检
+- 33 道题驱动生成 L1-L5 五层记忆结构，各层按年/季/月/触发式更新
+- 适配 13 端，每端以 capability.yaml 声明能力并自动分流安装
+- 10 个 Skill 相互联动（系统日志、唤醒记忆、每日伙伴等）
+- 含 TSL 验证树机械自检与数字分身（童灵）组件
 
 ## 适用场景
 
-- 让 AI 客户端跨会话记住我的工作习惯和偏好
-- 用 33 道题生成个人底层洞察报告
-- 在豆包办公/千问办公等中文客户端里维护长期记忆
+- 让常用 AI 助手记住我的长期偏好和当前目标
+- 通过周期性校准保持个人记忆档案不过期
+- 在豆包、千问办公等多个客户端之间延续同一套记忆
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`AI 助手` `知识库管理` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: > 适配 **13 端**（包内 13 个 `capability.yaml`；TeleAgent 为规划占位，不计入支持数）——WorkBuddy / Qoder CN / Qoder Desktop / Trae CN / Mi
 > L46: 不是"喂一堆资料"，是让你答33道精心设计的题——关于你的取舍、你的盲点、你的行为模式。你手上的 AI（按 Step -0.5 判定的端能力装载）根据你的真实回答，自动建立起五层记忆结构：
+> L63: - **一份底层洞察报告**：全彩HTML，分析你的核心驱动力、思维模式、AI协作契约
+> L6: > 适配 **13 端**（包内 13 个 `capability.yaml`；TeleAgent 为规划占位，不计入支持数）——WorkBuddy / Qoder CN / Qoder Desktop / Trae CN / Mi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `749e8502a177` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `647461a9aa72` · [字段定义](../../DATASET.md)*

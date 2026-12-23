@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/barredterra/pretty_release_notes) · 个人维护
 
-**把 GitHub 自动生成的发布说明改写为可读句子的 CLI/库/API 工具**
+**开源发布者工具：把 GitHub 自动发布说明改写成用户可读句子**
 
-读取 GitHub 自动生成的 release notes，用 LLM 将技术性 PR 标题改写为面向用户的句子，并结合 PR 描述、关联 issue 与代码 diff 生成摘要。内置过滤（排除 chore/ci/refactor 等非用户可见变更）、同版本内 revert 检测、backport 复用原 PR 摘要、摘要缓存避免重复 API 调用、按提交类型或产品区域分组、贡献者署名（排除 bot）。支持 CLI、Python 库、REST API 三种形态，并可经 cron 轮询新发布自动生成。默认提示词面向 ERPNext/Frappe 项目，其他项目需自设 prompt_path。
+读取仓库的 GitHub 自动生成 release notes，调用 LLM 将技术性 PR 标题改写为面向用户的句子，并自动排除 chore/ci/refactor 等非用户可见变更、同版本内被 revert 的 PR 以及机器人作者。提供 CLI、Python 库与 GitHub Action 三种使用方式；摘要缓存于 SQLite 以避免重复 API 调用；每个仓库可通过 .github/pretty-release-notes.toml 自定义 prompt、过滤规则与分组标题。需要 LLM 提供商的 API key 与 GitHub token。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用 LLM 将 PR 标题改写为用户可读句子，融合 PR 描述/issue/diff 上下文
-- 过滤非用户可见变更、检测 revert、backport 复用原摘要
-- CLI / Python 库 / REST API 三种使用形态，带缓存降低 API 调用
-- 支持轮询新发布自动生成并可为 PR 添加发布标签与评论
+- LLM 将 PR 标题转为用户友好句子，缓存避免重复调用
+- 自动过滤非用户可见变更、被 revert 的 PR 与 bot 作者
+- CLI、Python 库、GitHub Action 三种使用模式
+- 仓库内 TOML 文件定义 prompt、过滤器与分组标题
 
 ## 适用场景
 
-- 为开源项目发布生成用户可读的更新说明
-- 定时监控多个仓库的新 release 并自动改写说明
-- 按产品区域或变更类型组织大型版本的发布说明
+- 为开源项目发布版本时生成用户可读的变更说明
+- 在 GitHub Actions 中发布 release 时自动改写说明
+- 用 preview 命令对单个 PR 调试 prompt 与模型
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: - **AI-Powered Summaries** - Converts technical PR titles into clear, user-friendly sentences
 > L1: Turn GitHub's auto-generated release notes into human-readable sentences.
-> L69: The configuration file uses TOML format with sections for GitHub credentials, LLM settings, database caching, and f
+> L13: - **AI-Powered Summaries** - Converts technical PR titles into clear, user-friendly sentences
+> L21: - **Multi-Mode Architecture** - Use as CLI tool or Python library
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6a05213fc71d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af48f237aa28` · [字段定义](../../DATASET.md)*

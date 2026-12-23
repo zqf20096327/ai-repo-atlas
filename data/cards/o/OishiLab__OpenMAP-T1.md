@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护
 
-**对 T1 脑 MRI 做全脑分割与 280 区域分区的研究工具**
+**神经影像研究者：用深度学习对 3D T1 脑 MRI 做全脑 280 区分割**
 
-基于多个卷积神经网络、分六个阶段（预处理、裁剪、颅骨剥离、分区、半球分割、合并）将 T1 加权脑 MRI 分区为覆盖全脑的 280 个解剖结构的深度学习管线，另含针对脑沟周围 CSF 的 OpenMAP-T1c 变体，可自动检测运行模式。提供 uv/pip/Docker 三种安装途径及 HuggingFace 在线应用，支持 CPU 与 GPU（CUDA AMP）。每例约 50 秒（GPU），预训练模型需另行申请下载。
+一个基于 CNN 的脑 MRI 分割工具，将 T1 加权全脑 MRI 分为预处理、裁剪、颅骨剥离、分区、半球分割与合并六个阶段，输出覆盖全脑的 280 个解剖结构标注（基于 JHU-atlas），含灰质与白质细节结构。另含 OpenMAP-T1c 变体，针对皮层沟槽脑脊液等区域，目前处于同行评审阶段、权重可能变化。提供 uv、pip 与 Docker 三种安装方式，支持 CPU 与 GPU 运行，GPU 上单例约 50 秒。需申请下载预训练模型放置于 MODEL_FOLDER。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 六个阶段的深度学习管线，输出 280 个解剖区域的分区图
-- 自动检测 T1/T1c 两种权重模式（--mode auto）
-- 支持 uv、pip、Docker 三种安装方式与 CPU/GPU 运行
-- 输出支持 native/conform 1mm 两种体素网格及 NIfTI 格式选择
+- 六个阶段的 CNN 流水线，输出 280 个解剖区域的 NIfTI 分割图
+- 支持 --mode auto/t1/t1c、--output-space native/conform/both 等输出选项
+- 提供 uv、pip、Docker 三种安装方式，支持 Linux/macOS/Windows
+- 配套 Hugging Face 在线应用与 Colab 入口
 
 ## 适用场景
 
-- 对 T1 加权脑 MRI 批量做全脑 280 区域分区
-- 处理临床来源、扫描条件多样的 MRI 数据
-- 在 Colab 或本地服务器上运行脑分割管线
+- 对 T1 加权脑 MRI 做全脑 280 区域自动分区
+- 处理临床场景下磁场强度、扫描条件各异的 MRI 数据
+- 以 1mm 网格输出 conform 或 native 空间的分割结果
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+ · 领域:生命科学/神经影像
 
 ## 证据(README 行号)
 
+> L22: **OpenMAP-T1: A Rapid Deep-Learning Approach to Parcellate 280 Anatomical Regions to Cover the Whole Brain**
 > L29: **Abstract**: *This study introduces OpenMAP-T1, a deep learning-based method for rapid and accurate whole brain pa
 > L36: OpenMAP is a family of deep-learning models that parcellate the whole brain into 280 anatomical regions.
-> L168: Using OpenMAP-T1 is straightforward. You can use it in a terminal on Linux, macOS, or Windows. We provide CPU as w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `022917c4ba82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eca2d258b30d` · [字段定义](../../DATASET.md)*

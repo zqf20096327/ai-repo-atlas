@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · 推送 2026-12-22 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
-**Qwen4 未发布档位的发布线索追踪与本地部署台账（双语）**
+**追踪未发布 Qwen4-27B/Flash/Air 发布线索与规格的情报清单**
 
-追踪未发布的 Qwen4-27B / Flash / Air 三个档位公开线索的观察型仓库：以信息时间线组织新闻，按🟢第一方/🟡线索/🔴传闻/⚫空白四级标注证据，不为未发布档位做数值外推；聚合 HF、ModelScope、Model Studio 等来源的模型 ID 与权重上线状态，并维护本地部署台账与同档开源对标模型（Muse Glimmer 1.5-30B / Mistral 5 Nano 95B）的量化与显存数据。权重落地后切换为实测结果。提供 GitHub Pages 站点。
+以 GitHub Pages 发布的追踪型清单：按证据分级（🟢 一方 / 🟡 线索 / 🔴 传闻 / ⚫ 空白）汇总未发布的 Qwen4-27B、Flash、Air 三个层级的新闻时间线、预期规格、家族定位与本地部署台账，标注来源与发布状态复核渠道（HF/ModelScope/Model Studio 等）。明确不做数字外推，权重落地后切换为实测结果，面向关注本地部署的 LLM 用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 证据分级体系（第一方/线索/传闻/空白），不做数值外推
-- 盯源清单：HF、ModelScope、Model Studio、Qwen Code 等 5 个来源
-- 同档开源对标模型的量化×显存×引擎数据（peers 页）
-- 历史 5090 实测基准存档与权重落地后重算计划
+- 新闻时间线按证据分级标注（🟢/🟡/🔴/⚫），不做数字外推
+- 部署台账记录 24GB VRAM 设备的量化与内存实测配置
+- 发布复核渠道清单：HF、ModelScope、Model Studio、Qwen Code 等
+- 提供同档开源替代模型（Muse Glimmer 1.5-30B / Mistral 5 Nano 95B）参考数据
 
 ## 适用场景
 
-- 等待 Qwen4 Flash/27B 开源时跟踪权重上线动态
-- 为 24GB 显卡查找同档可本地运行的开源替代模型
-- 查阅低激活 MoE 模型的本地量化部署数据
+- 等待 Qwen4 各层级权重发布时跟踪官方与泄露线索
+- 规划 24GB 显存设备上的本地量化部署方案
+- 寻找可先行上手的同档开源模型及其实测数据
 
 ## 场景标签
 
- · 领域:LLM 生态/信息追踪
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: > Tracking the latest public leads on the unreleased **Qwen4-27B / Flash / Air** tiers · switches to measured result
 > L14: > Both repos' `archive/` trees are preserved: Flash / Air at the repo root, 27B under `qwen4-27b/archive/`. Evidenc
-> L25: > Want a runnable stand-in while waiting? See "Open-model peers" below (Muse Glimmer 1.5-30B / Mistral 5 Nano 95B).
+> L100: ## 🎯 Watch sources (real IDs and weights only appear here)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c2f0acdd42b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5c8ad7be5373` · [字段定义](../../DATASET.md)*

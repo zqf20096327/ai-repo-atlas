@@ -2,9 +2,9 @@
 
 ⭐ 39 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
 
-**把 Paperless-ngx 文档库接入 AI 助手的 MCP server**
+**把 Paperless-ngx 文档管理接入 AI agent 的 MCP 服务器**
 
-以 Model Context Protocol server 形式将 Paperless-ngx REST API 暴露为 135 个工具，让 Claude 等 MCP 客户端执行文档检索、上传、打标、批量编辑、邮件规则与分享链接等操作。默认关闭的语义检索可用 OpenAI 或 Ollama 嵌入并本地存于 sqlite-vec。1.10 版由 TypeScript 重写为 Rust 原生二进制，启动 4 ms、常驻约 9 MB 内存。提供 stdio 与多用户 HTTP 两种传输，REST API 版本被固定以兼容 Paperless-ngx 2.x/3.x。
+将 Paperless-ngx 的 REST API 封装为 135 个 MCP 工具，使 Claude Code、Claude Desktop 等 MCP 客户端能搜索、上传、打标签和整理文档；可选开启基于 OpenAI 或 Ollama 嵌入的本地语义搜索（sqlite-vec 存储）。1.10 起由 TypeScript 重写为 Rust 单二进制，支持 npx、cargo install、预编译二进制与 Docker HTTP sidecar 四种部署方式，单用户走 stdio，多用户走 HTTP 并按用户 token 隔离文档可见性。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 将 Paperless-ngx REST API 暴露为 135 个 MCP 工具
-- 可选语义检索：OpenAI/Ollama 嵌入 + 本地 sqlite-vec，无外部向量库
-- Rust 原生二进制，启动 4 ms、常驻约 9 MB 内存
-- 支持 stdio 单用户与 HTTP 多用户（各用自有 token 鉴权）
+- 将 Paperless-ngx REST API 暴露为 135 个 MCP 工具，覆盖搜索/上传/批量编辑/标签/邮件等
+- 可选本地语义搜索：OpenAI 或 Ollama 嵌入 + sqlite-vec，无需外部向量数据库
+- Rust 单二进制：README 给出启动 4 ms、内存约 9 MB 的对比数据
+- 多用户 HTTP 传输按各自 Paperless token 认证并隔离文档
 
 ## 适用场景
 
-- 让 Claude 按内容检索发票/合同并自动打标归档
-- 让 AI 处理收件箱中缺少 correspondent 或类型的文档
-- 自托管 Paperless-ngx 的个人或团队接入 AI 助手
-- 对整个文档库做无需关键词匹配的语义搜索
+- 让 Claude 按自然语言查找发票并自动打标签、归档
+- 让 agent 检查收件箱中缺少对应人或文档类型的文档
+- 对整个文档库做无关键词匹配的语义检索
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L9: Connect AI agents to Paperless-ngx. This Model Context Protocol server exposes the Paperless-ngx REST API as 135 too
 > L11: Works with any MCP client: Claude Code, Claude Desktop, Ontheia, or your own agent.
+> L16: - **Semantic search (optional)** — vector similarity search with OpenAI or Ollama embeddings, stored locally in sql
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `df9c211dfefc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5e934ba0de17` · [字段定义](../../DATASET.md)*

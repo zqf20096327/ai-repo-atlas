@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/open-tts-leaderboard) · 组织维护
 
-**TTS 模型评测脚本集：为 Open TTS 排行榜提供可复现评测**
+**TTS 模型评测脚本集：驱动 Open TTS Leaderboard 的可复现评测流程**
 
-Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在 H200 等 GPU 上按流水线自动评测 TTS 模型——合成音频（generate）、ASR 转录（Qwen3-ASR/Whisper-large-v3）、说话人相似度（WavLM）、MOS 预测（UTMOS/KOMOS），再在本地计算 WER/CER、RTFx、SIM、UTMOS 等客观指标。覆盖 Seed TTS Eval、CV3、MiniMax、ZTTS2-Eval Mini 等 6 个数据集与多语种。使用前需 HF 账号、WRITE token、存储桶，并为 Seed TTS/CV3 自建私有数据集副本（许可不允许再分发）。
+Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在服务器上以固定流程评测 TTS 模型，覆盖 Seed TTS Eval、CV3、MiniMax、Neyshekar、ZTTS2-Eval Mini、Gradium 等数据集与多语言切分。指标包括 WER/CER（Qwen3-ASR/Whisper-large-v3 转写后计算）、H200 上的 RTFx 与流式时延、WavLM 说话人相似度、UTMOS/KOMOS 预测 MOS。评测按模型家族分目录提交作业，结果写入用户自己的 Storage Bucket；Seed TTS 与 CV3 因许可限制需自行构建私有副本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在 H20
 
 ## 能力要点
 
-- 基于 HF Jobs 的可复现评测：每个模型家族一个文件夹提交评测作业
-- 四阶段流水线：生成→转录→相似度→UTMOS，随后本地打分
-- 客观指标覆盖可懂度（WER/CER）、速度（RTFx/TTFA）、音色相似度与自然度
-- 数据集与语种在统一注册表中定义，支持 DRY_RUN 预演与阶段子集重跑
+- 六个评测数据集、多语言切分，覆盖 zero-shot 与 TTS 配置
+- 四阶段流水线：生成、ASR 转写、说话人相似度、UTMOS 打分
+- 通过 HF Jobs 提交作业，同一 flavor（H200）统一测量 RTFx
+- 支持环境变量控制数据集、语言、采样数与阶段子集
 
 ## 适用场景
 
-- 把新 TTS 模型提交到 Open TTS 排行榜的评测流程
-- 在自己的 HF 账号下复现 TTS 模型的多数据集评测
-- 为评测管线新增数据集或语种
+- 为 TTS 模型在多语言基准上复现排行榜评测
+- 用客观指标（WER/RTFx/SIM/UTMOS）补充人工偏好投票
+- 自建私有数据集副本后跑个人评测并写入自己的 bucket
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Hugging Face Open TTS Leaderboard 的评测代码仓库：通过 HF Jobs 在 H20
 
 > L3: This repository contains the code for the Open TTS Leaderboard. The leaderboard is a Gradio Space that allows users 
 > L5: Hugging Face Jobs are used to launch evaluations in a reproducible manner. Each model family contains its own model 
-> L17: 1. **Intelligibility**: word/character error rate (WER and CER) between the target text and the generated audio's t
+> L15: While human preference is the ultimate decider, **arenas cannot scale to keep up with the pace of TTS releases**. T
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `3b135edc7a1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e069cf007bd7` · [字段定义](../../DATASET.md)*

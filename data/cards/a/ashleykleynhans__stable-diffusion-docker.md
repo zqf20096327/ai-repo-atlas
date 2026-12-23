@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
-**预装 A1111/Kohya/ComfyUI/InvokeAI 的 Stable Diffusion Docker 镜像**
+**预装 Stable Diffusion 多款 WebUI 与训练工具的 Docker 镜像**
 
-提供打包了 Stable Diffusion 常用工具链的 Docker 镜像：内置 A1111 Web UI 1.10.1（含 ControlNet、After Detailer、Deforum、ReActor 等 12 个扩展）、Kohya_ss 训练工具、ComfyUI 与 InvokeAI，并附 Jupyter Lab、code-server 与 rclone 等辅助工具。镜像针对 RunPod 平台提供部署模板，也可通过 docker run 在本地 NVIDIA GPU 环境运行；构建镜像自缓存 SDXL 模型时需至少 32GB 系统内存。镜像基于 Ubuntu 22.04，CUDA 12.8，需 R570 以上 NVIDIA 驱动。
+一个将 Stable Diffusion 相关工具打包为 Docker 镜像的项目，镜像内预装 A1111 WebUI、ComfyUI、Kohya_ss、InvokeAI 及 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展，基于 Ubuntu 22.04 与 CUDA 12.8。各应用通过不同端口提供服务，支持环境变量配置、日志文件查看，并针对 RunPod 平台提供部署模板；也可本地通过 docker run 运行，构建镜像需自行 git clone 源码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个镜像集成 A1111 WebUI、Kohya_ss、ComfyUI、InvokeAI 四套应用，分别以独立端口暴露
-- 预装 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等多个扩展
-- 提供 RunPod 部署模板，并内置 runpodctl、文件上传等配套工具
-- 支持 SDXL，各应用日志以文件形式可通过 tail 查看
+- 镜像内预装 A1111、ComfyUI、Kohya_ss、InvokeAI 四套应用及多个扩展
+- 支持 SDXL，模型从 Hugging Face 下载
+- 提供 RunPod 部署模板与 runpodctl 等配套工具
+- 各应用分端口运行并提供日志文件
 
 ## 适用场景
 
-- 在 RunPod 或本地 GPU 上一键启动 Stable Diffusion WebUI 与 ComfyUI
-- 使用 Kohya_ss 进行模型训练而不自行配置 Python 环境
-- 快速搭建含 ControlNet 与人脸修复扩展的图像生成环境
+- 在 RunPod GPU 实例上一键启动预配置的 Stable Diffusion 环境
+- 本地 Docker 运行多个 SD WebUI 与训练工具
+- 快速搭建包含 ControlNet、Dreambooth 等扩展的图像生成环境
 
 ## 场景标签
 
@@ -38,8 +38,10 @@
 ## 证据(README 行号)
 
 > L1: # Docker image for A1111 Stable Diffusion Web UI, Kohya_ss, ComfyUI and InvokeAI
-> L71: This image is designed to work on RunPod.
-> L116: docker run -d \
+> L12: ## Installs
+> L20: * [Automatic1111 Stable Diffusion Web UI](
+> L37: * Kohya_ss v28.2.0
+> L38: * ComfyUI v0.49.0
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5bcd0f2773d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cac97257dafb` · [字段定义](../../DATASET.md)*

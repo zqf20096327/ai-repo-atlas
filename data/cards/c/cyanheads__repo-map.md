@@ -2,15 +2,15 @@
 
 ⭐ 66 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cyanheads/repo-map) · [官网](https://pypi.org/project/repo-map/) · 个人维护
 
-**用 LLM 为仓库每个文件生成注释并输出 Markdown 树的 CLI**
+**CLI 工具：为仓库生成带 LLM 文件注释的 Markdown 树**
 
-Python 命令行工具：遍历仓库，将符合条件的文件发送到 OpenRouter 模型，为每个文件生成描述、易错点提示、维护标记、架构角色、关键依赖与重构/安全建议，并以树形结构写入 Markdown 报告。分析结果缓存于 SQLite，按文件 SHA-256、模型与分析契约判断缓存有效性，变更文件才重发。默认跳过凭据类路径并遵循目标仓库 gitignore 规则，发送前确认文件数量与体积，支持 --dry-run 预览。需 Python 3.12+ 与 OpenRouter API key。
+以 Python CLI 形式发布的开发者工具：遍历仓库，将符合条件的文件文本发送至 OpenRouter 模型，为每个文件生成描述、易错点、维护标记、架构角色、关键依赖与重构/安全建议，并输出为 Markdown 树报告。分析结果缓存于 SQLite，按 SHA-256、模型与分析契约版本判定复用，增量运行仅重发变更文件。运行前需确认上传范围，默认跳过私钥、二进制与凭证类配置文件。需要 Python 3.12+ 与 OpenRouter API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,25 @@ Python 命令行工具：遍历仓库，将符合条件的文件发送到 OpenRo
 
 ## 能力要点
 
-- 逐文件 LLM 分析并生成树形 Markdown 报告
-- SQLite 缓存增量分析，仅重发变更文件
-- gitignore 规则与默认排除清单过滤发送内容
-- --dry-run 无 key 预览将发送的文件清单
+- 每个文件生成六类 LLM 注释（描述/易错点/维护标记/架构角色/依赖/重构建议）
+- SQLite 缓存按文件哈希与模型复用分析，增量只重发变更文件
+- 发送前确认与 --dry-run 列表，默认排除私钥与凭证文件
+- uvx 免安装运行，尊重 Gitignore 规则链
 
 ## 适用场景
 
-- 为新接手的开源仓库生成逐文件导读文档
-- 代码评审前了解各文件的架构角色与易错点
-- 排查仓库中的重构机会与安全隐患
+- 接手陌生开源仓库时快速生成带注释的代码结构图
+- 重构前为每个文件标注维护风险与依赖关系
+- 代码评审前排查贡献者易踩坑的文件
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/代码文档生成
 
 ## 证据(README 行号)
 
 > L6: repo-map walks a repository, sends each eligible file to an OpenRouter model, and writes the results as a tree to `<
-> L19: Set an OpenRouter API key, then run repo-map with uv, no install step needed:
+> L96: |`src/repo_map/`|The package: CLI, scanner, parsers, OpenRouter client, cache, and report writer|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `8db6e3f999c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e1a2e1bf0211` · [字段定义](../../DATASET.md)*

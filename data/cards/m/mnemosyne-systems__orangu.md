@@ -2,15 +2,15 @@
 
 ⭐ 60 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mnemosyne-systems/orangu) · [官网](https://mnemosyne-systems.github.io/orangu/) · 组织维护
 
-**面向开发者的本地离线终端 AI 编码全栈（Rust 实现）**
+**本地离线的终端 AI 编码环境：终端里完成编码、审查与推理**
 
-一套用 Rust 端到端实现的本地 AI 编码环境，包含终端编码界面、按需模型代理（coordinator）和纯 Rust GGUF 推理引擎三层，层间以 OpenAI 兼容 API 通信。功能覆盖交互式与 LLM 驱动的代码评审、补丁生成、MCP 工具集成、子代理、Git 自动化、Tree-sitter 代码知识图谱与语义检索，并支持文本、图像、视频、语音模型的本地服务。下载模型后无需联网、零遥测，面向希望在本地硬件上运行编码助手的开发者。
+用 Rust 端到端实现的三层本地 AI 编码栈：终端编码环境（orangu）、模型管理与服务器代理（orangu-coordinator）、纯 Rust GGUF 推理引擎（orangu-server）。支持交互式与 LLM 驱动的代码审查、补丁生成、Git 自动化、MCP 工具接入、子代理、Tree-sitter 知识图谱与语义检索；模型下载后可完全离线运行。通过脚本安装到 Linux/macOS/Windows，服务器层支持多种 GPU 后端加速。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 三层全 Rust 栈：终端 CLI、coordinator 代理、GGUF 推理引擎，无 Python/C++ 运行时
-- 支持 CPU、Vulkan、Metal、CUDA、ROCm、Rockchip NPU 等硬件加速后端
-- 交互式双栏评审 /review 与置信度评分的 LLM 自动评审 /auto_review，/create_patch 生成补丁
-- MCP 客户端、子代理/自定义代理（兼容 Claude Code 格式）、跨会话 AGENTS.md 记忆
+- 纯 Rust 三层栈：CLI、协调器与自研 GGUF 推理引擎
+- 本地运行，零遥测，模型下载后无需联网
+- /review、/auto_review、/create_patch 代码审查闭环
+- 推理服务器提供 OpenAI 与 Anthropic 兼容 API，支持文本/图像/视频/语音模型
 
 ## 适用场景
 
-- 在终端中对合并基线做交互式与自动化代码评审
-- 完全离线环境下让 AI 助手读写本地代码仓库
-- 在多台机器上分发运行单个超大模型
-- 本地提供 OpenAI/Anthropic 兼容 API 供其他客户端调用
+- 在终端中对本地模型进行编码辅助与代码审查
+- 无网络环境下私有化运行 AI 编码工作流
+- 在多台机器间分发大模型的推理负载
+- 对接 MCP 服务器扩展工具能力
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `推理引擎` · 领域:编码与开发
+`代码审查` `推理引擎` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **orangu** is a local, workspace-aware, tool-driven coding environment for your terminal.
-> L7: **A complete, self-contained AI coding stack:** It ships all three layers, written end-to-end in Rust:
 > L10: 3. **`orangu-server`** - Native, pure-Rust GGUF inference engine (**no llama.cpp, no ggml, no Python**).
+> L22: - **Subagents & Custom Agents** - Delegate exploration, tests, docs, web research and SSH file transfers to subagen
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e03dc6749bf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3bed11fd2c3a` · [字段定义](../../DATASET.md)*

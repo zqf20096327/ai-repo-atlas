@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/devoidfury/hotdog) · 个人维护
 
-**零依赖的本地模型 agent harness，面向个人硬件运行**
+**面向本地开源模型的零依赖 agent 运行框架（需 Bun）**
 
-面向本地开源权重模型的 agent harness（coding agent）：通过 Bun 直接从源码运行，零依赖、无构建步骤，也可经 npm 安装同名包。接入 llama.cpp、llama-swap、vllm 或任意 OpenAI 兼容端点，在自有硬件上跑完整 agent 栈。提供工具调用、扩展架构、profiles、skills、上下文压缩、MCP 客户端、子代理与工作流图、工具调用审批、JSONL 机器接口，以及 one-shot/交互式 CLI/Web UI 多种模式。安全方面默认进程外执行工具，Linux/macOS 可启用 bwrap/seatbelt 沙箱围栏；Windows 未测试。
+以纯 TypeScript 源码形态提供的 agent harness，面向本地/open-weight 模型：接入 llama.cpp、llama-swap、vllm 或任意 OpenAI 兼容端点，在自有硬件上运行 agent 栈。运行时依赖为空，仅需 Bun（>=1.4.3），可从源码 git clone 运行或经 npm 安装同名包。提供 one-shot CLI、交互式 CLI、Web UI 与 stdio JSONL 四种界面，内置工具调用、扩展架构、profiles、MCP 客户端、子代理/工作流、定时任务与工具审批门控；工具默认在进程外执行器中运行，Linux/macOS 可加沙箱围栏。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 零依赖：仅要求 Bun ≥1.4.3，从源码直接运行，无 npm install 与构建步骤
-- 接入 llama.cpp/llama-swap/vllm 等本地后端及任意 OpenAI 兼容端点
-- 扩展架构、profiles、MCP 客户端、子代理与工作流图
-- 工具进程外执行，Linux/macOS 支持 bwrap/seatbelt 围栏，默认 userGate 审批
+- 零运行时依赖，整仓 TypeScript 源码即运行时，仅需 Bun
+- 支持 llama.cpp/llama-swap/vllm 等本地后端与任意 chat-completions 兼容端点
+- 四种界面：one-shot CLI、交互式 CLI、Web UI、stdio JSONL 机器接口
+- MCP 客户端、子代理/工作流、profiles、扩展机制与 userGate 工具审批
 
 ## 适用场景
 
-- 在自己的硬件上用本地开源模型跑 coding agent，不经云服务
-- 通过 profiles 和扩展组合出定制的 agent 工具集与行为
-- 以 JSONL over stdio 机器接口将 agent 集成到其他程序
-- 对供应链敏感的场景：从可读源码运行、锁定 git tag、npm provenance 验证
+- 在自有硬件上用本地模型跑编码/文件操作 agent
+- 为自建推理服务（llama.cpp/vllm）搭建带工具调用与沙箱的 agent 运行时
+- 通过扩展与 profiles 定制专属 agent 并以 JSONL 接口做程序化集成
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **agent harness built for local, open-weight models.** Point it at llama.cpp, llama-swap, vllm, or any OpenAI-compat
-> L5: **Zero dependencies** - bring your own Bun and hotdog will run from source code. No `npm install`, no `node_modules`
-> L178: |llama.cpp / llama-swap|daily-driven, supported|
+> L65: - **Local first.** Built and tested daily against local backends (llama-swap, llama.cpp, vllm, ds4).
+> L83: - **MCP client** -- Connect to Model Context Protocol servers (HTTP + stdio)
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a0bdb3f2018b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5a3d163f7f79` · [字段定义](../../DATASET.md)*

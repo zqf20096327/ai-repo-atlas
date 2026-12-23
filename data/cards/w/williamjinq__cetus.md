@@ -2,9 +2,9 @@
 
 ⭐ 151 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
 
-**macOS 桌面客户端：集中管理与审查多个 AI 编码代理的工作**
+**macOS 桌面客户端：统一管理与审批多个 coding agent 的工作**
 
-面向运行多个编码代理 CLI（Claude Code、Codex、DeepSeek Harness、OpenCode 等）的用户，提供统一的桌面端入口：复用已安装 CLI 的登录与工具、按卡片展示权限请求与问题、以看板管理会话审查状态。关键机制包括每会话独立 git worktree 实现并行编辑不冲突、定时自动化任务、长目标 Owner 模式（以文件记录记忆）、快捷键唤起的代理启动器、iPhone 远程审批（端到端加密配对）。限制：仅支持 macOS 13+ 且 Apple Silicon，处于早期开发阶段。
+Cetus 是面向 macOS 的桌面客户端，用于审阅和管理多个 agent 运行时（Claude Code、Codex、DeepSeek Harness、OpenCode、Grok Build、Kimi CLI、Antigravity 及内置运行时）的工作产出。核心机制：权限提示与问题以卡片形式集中呈现、In progress/Needs review/Done 审阅看板、按会话的 git worktree 实现并行运行互不冲突、定时任务（cron/at/every/daily）落回同一看板、全局热键唤起的 Quick Launcher 附带屏幕上下文（Apple Vision 本地 OCR）。要求 Apple Silicon 与 macOS 13+，以 dmg 安装包分发，复用用户已登录的 CLI 账号。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多运行时统一客户端：复用已安装 CLI 的登录与工具
-- 每会话独立 git worktree 支持多代理并行编辑同一仓库
-- 定时任务与长目标 Owner 模式，以纯文件（GOAL.md 等）持久化记忆
-- 屏幕上下文 OCR、本地会议转写、iPhone 远程审批
+- 一个窗口接入多种 agent 运行时，复用已安装 CLI 的登录与工具
+- 按会话 git worktree 支持多 agent 并行编辑同一仓库
+- 定时/重复任务与长周期目标（Owners）自动排程并产出周报
+- iPhone 伴侣应用经端到端加密配对，锁屏可审批
 
 ## 适用场景
 
-- 同时使用多个编码代理 CLI 时统一处理权限请求与审查产出
-- 把重复性提示词设置为定时任务并集中审查结果
-- 在外出时通过 iPhone 审批代理的推送通知
-- 给代理设定长期目标让其按计划自主运行并写周报
+- 同时使用多个 coding agent 时统一处理权限提示与审阅
+- 把常用提示词设为定时任务并集中查看结果
+- 让 agent 长期推进一个目标并按周审查进展
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L5:  Cetus is a desktop client for reviewing and managing the work of every agent you run — Claude Code, Codex, DeepSeek
 > L36: - **Every runtime in one window.** Use the CLI you already have installed and signed in to. Cetus reuses its login,
-> L88: - **30+ model providers** for the built-in runtime, including Anthropic, OpenAI, Google, Bedrock, Ollama, LM Studio
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7bc57f38a74f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5d0f84a1c3fb` · [字段定义](../../DATASET.md)*

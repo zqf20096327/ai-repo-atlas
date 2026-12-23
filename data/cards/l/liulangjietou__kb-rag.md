@@ -2,9 +2,9 @@
 
 ⭐ 27 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/liulangjietou/kb-rag) · 个人维护 · 中文 README
 
-**给企业自建知识库的 RAG 系统：解析、混合检索与有据问答**
+**可自托管企业知识库/RAG系统：文档检索问答与评测发布**
 
-可自托管的企业知识库与 RAG 系统，覆盖文档入库（文件/网页/S3/OSS/Confluence）、父子切分与多模态索引、BM25+向量混合检索、多库路由与重排、引用返回，并提供应用版本、评测门禁与快照发布回滚。工程由 Java 17/Spring Boot 主服务、Java 与 Python 两套可选解析服务、React 管理台和 Compose 部署模板组成，含 REST/MCP 对外接口、多租户/RBAC、Agent 长期记忆。零 Key 下仍可用 BM25 检索。
+面向企业的自托管知识库与 RAG 系统，由 Java Spring Boot 主服务、Java/Python 双解析服务、React 管理台与部署模板组成。文档来源覆盖文件、聊天记录、网页、S3/OSS/Confluence，经清洗脱敏与父子切分后入 MySQL/MinIO/ES/Qdrant/Neo4j；检索采用 BM25 + 向量混合（可选图路），支持引用标注、评测门禁、快照发布回滚，并提供 REST/MCP 接入与 Agent 长期记忆、多租户/RBAC/文档 ACL。零 Key 模式下仅 BM25 可用，生成回答须配置对话模型。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- BM25+向量混合检索，无嵌入 Key 时可降级为纯 BM25
-- Java/Python 两套解析实现共用 HTTP 契约，二选一部署
-- 评测门禁、发布快照与回滚的质量回归机制
-- REST 与 MCP 对外接入，含多租户/RBAC/文档 ACL
+- BM25 + 向量混合检索，零 Key 时仍可 BM25 检索
+- 评测门禁、快照发布与回滚的质量回归闭环
+- REST / MCP 对外接入与 Agent 长期记忆
+- 多租户 / RBAC / 文档 ACL / SSO / Token 配额
 
 ## 适用场景
 
-- 自托管企业内部知识库问答
-- 对回答质量做评测门禁与发布回归管理
-- 通过 REST/MCP 把知识库接入外部系统
-- 为员工应用配置长期记忆与画像
+- 企业内部搭建可自托管的文档问答知识库
+- 为员工应用做答案评测门禁与版本快照发布
+- 外部系统通过 REST/MCP 调用企业知识检索与问答
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` `模型评测` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b7b584dcab30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6fb90776b993` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/GrinZero/super-looi) · 组织维护 · 中文 README
 
-**把手机变成可对话、可执行任务的 AI 桌面伴侣应用**
+**把手机变成可对话、执行任务、控制家居的 AI 桌面伴侣应用**
 
-运行在 iOS/Android 手机上的个人 AI agent 应用：72 种声明式表情的桌面伴侣界面，支持“Hey LOOI”唤醒与实时语音，文字/语音任务由手机端 agent 运行时执行，可读写文件、运行 shell 命令、控制智能家居设备，并通过蓝牙连接 LOOI 底座控制转头、俯仰与灯光。内置 Debian 13.8 Linux 环境（PRoot/iSH）。模型与语音使用用户自己的云端账户；提供 Android APK 与未签名 iOS IPA，也可从源码构建（Node.js、Rust、Xcode/Android SDK）。
+Super-LOOI 是运行在 iOS/Android 手机上的个人 AI agent 应用：通过唤醒词与实时语音对话，以文本/语音下达任务，agent 在手机本地读写文件、运行 shell 命令；内嵌 Debian 13.8 Linux（Android 经 PRoot、iOS 经 iSH），可直连小米家居或 Home Assistant，并支持经蓝牙连接 LOOI 底座控制转动、点头与灯光。模型与语音使用用户自己的云端账号，提供 v0.2.15 预编译包，也可从源码构建（需 Node.js/Rust 等工具链）。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 72 种表情状态机与前台本地唤醒词检测
-- 实时语音可选 Doubao Duplex V3、MOSS-Live、OpenAI Realtime 或本地级联方案
-- provider 插件接入多家模型，按 main/subagent/small 分层绑定与回退
-- 内置 Debian Linux 环境，预装 python3/pip/jq/curl
+- 本地唤醒词 "Hey LOOI" 与四种实时语音通道（Doubao Duplex V3/MOSS-Live/OpenAI Realtime/本地级联）
+- on-device agent：读写工作区文件、运行 shell 命令，模型按 main/subagent/small 三层绑定与回退
+- 内嵌 Debian 13.8 Linux 环境（预装 python3/pip/jq/curl）
+- 蓝牙连接 LOOI 底座，agent 可语音/文本操控底座动作与灯光
 
 ## 适用场景
 
-- 把闲置手机摆在桌面做语音对话伴侣
-- 让 agent 读写文件、跑脚本、整理笔记
-- 连接小米/Home Assistant 控制家中设备
-- 蓝牙连接 LOOI 底座远程操控头部与灯光
+- 在桌面用语音与手机上的 AI 伴侣对话并委派任务
+- 让 agent 整理手机工作区文件、运行 Python 脚本生成报告
+- 统一控制小米家居或 Home Assistant 的灯光与开关
+- 通过 LOOI 底座给桌面伴侣增加转头与灯光动作
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L10: Super-LOOI is a personal AI agent that runs on your phone. Warm, expressive eyes keep you company on your desk; say
 > L23: |🎙️ **Wake word and live voice**|Local “Hey LOOI” detection while the app is in the foreground, with in-app switchi
-> L24: |🧠 **Bring your own model**|Clean install starts with custom compatible APIs; install optional provider plugins (`a
+> L25: |🛠️ **Get work done on your phone**|The agent reads and writes workspace files, runs shell commands, and asks you q
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `4e41c172812f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5d778358e36e` · [字段定义](../../DATASET.md)*

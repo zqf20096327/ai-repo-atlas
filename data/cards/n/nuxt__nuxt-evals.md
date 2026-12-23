@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
 
-**测试 AI 模型 Nuxt 编码能力的评测仓库**
+**测试 AI 编码模型 Nuxt 能力的评测套件**
 
-基于 @vercel/agent-eval 构建的评测仓库，用一组自包含的 Nuxt 项目（提供带缺陷的起始代码）让编码 agent 修复，再以隐藏的 vitest 断言判定结果；结果按指纹记忆化，导出为带平均成本的 agent-results.json。部署在 Vercel 上的 agent 通过 issue 面板按需执行 sweep、登记新模型与发布结果。模型调用经 vercel-labs AI Gateway，evals 花费由维护者付费，非维护者无法运行。
+基于 @vercel/agent-eval 构建的 Nuxt 编码任务 agent 评测仓库。每个评测是 evals/ 目录下独立 Nuxt 项目：agent 拿到只描述症状的 PROMPT.md 与有缺陷的起始代码，修复后运行被隐匿的 EVAL.ts（vitest 断言）判定。结果按指纹去重重跑，导出时统计每次运行的平均成本（token 用量×目录价），并检测 agent 是否读取本仓库评测以作废结果。附带部署在 Vercel 上的自动化 agent：维护看板 issue、探测并注册新模型、向 nuxt.com 发布结果。运行需 OIDC token 或 AI Gateway key，评测产生费用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每个 eval 是自包含 Nuxt 项目：症状式提示词 + 隐藏的 vitest 断言
-- 结果按指纹记忆化并检测 sandbox 内读答案的作弊行为（valid: false）
-- 导出含 token 统计与 MODEL_PRICING 定价的 avgCostUsd 成本
-- 部署在 Vercel 的 agent 按调度更新面板、登记新模型并发布结果
+- 每个评测为独立 Nuxt 项目：症状式提示+隐匿的 vitest 断言
+- 按指纹记忆化结果，仅配置变更时重跑
+- 导出含逐实验平均成本统计与目录价格校验
+- 部署自动化 agent 维护看板、注册新模型并发布结果
 
 ## 适用场景
 
-- 衡量各编码模型在 Nuxt 任务上的表现
-- 为 Nuxt 社区提交新的评测用例
-- 通过 PR 按清单登记新模型参与评测
+- 衡量编码 agent 完成 Nuxt 修复任务的表现
+- 为新模型注册并纳入评测看板
+- 向 evals/ 添加自定义 Nuxt 任务评测
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Agent evaluations for Nuxt coding tasks, powered by `@vercel/agent-eval`.
-> L148: Mirrors nextjs.org/evals. The published board has two tiers:
+> L118: Each eval is a self-contained Nuxt project in `evals/`. Most evals provide broken or suboptimal starter code that 
+> L145: Follow the checklist in AGENTS.md: the experiment config, its display name, harness name and list price, a row in 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cc87a18d1832` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `820c658a4df0` · [字段定义](../../DATASET.md)*

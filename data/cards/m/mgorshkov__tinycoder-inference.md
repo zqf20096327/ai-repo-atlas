@@ -2,9 +2,9 @@
 
 ⭐ 67 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
-**面向 NVIDIA GPU 的本地 AI 推理引擎（C++/CUDA）**
+**NVIDIA GPU 上的本地 C++/CUDA 推理引擎，从 GGUF/EXL3 运行 Qwen 等模型**
 
-TinyCoder AI VS Code 扩展与 OpenAI API 背后的本地推理引擎，本仓库仅含引擎本体：C++/CUDA 核心、头文件、测试与基准。支持从 GGUF 与 EXL3 检查点加载 Qwen、Gemma、GigaChat3.1 等多个模型家族并生成推理结果，提供混合量化、AMX/AVX-512/AVX2 CPU 加速与 CUDA GPU offload，支持混合部分卸载与 MoE 专家流式加载以适配显存不足场景。通过 build.sh 或 CMake 从源码构建，也可经 FetchContent 作为静态库嵌入。
+完全从零实现的 C++/CUDA 推理引擎，不链接 llama.cpp、ggml、PyTorch 等任何推理运行时；从 GGUF 或 EXL3 检查点加载 Qwen、Gemma 4、GigaChat3.1 等模型家族，支持混合量化、AMX/AVX-512/AVX2 CPU 加速（运行时 SIMD 分派）和 CUDA GPU offload，覆盖 Turing 到 Blackwell 及数据中心 GPU。以静态库形式供 TinyCoder VS Code 扩展经 FetchContent 嵌入，也可独立构建运行与基准测试。构建目标为 Linux x86-64/aarch64，不支持 MSVC。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TinyCoder AI VS Code 扩展与 OpenAI API 背后的本地推理引擎，本仓�
 
 ## 能力要点
 
-- 从零实现的 C++/CUDA 内核，不链接 llama.cpp/ggml/PyTorch 等推理运行时
-- 支持 GGUF 与 EXL3 检查点加载及混合量化
-- 运行时 SIMD 调度（AMX/AVX-512/AVX2/标量回退）与 CUDA GPU offload
-- 超显存模型的混合部分卸载与 MoE 专家流式加载
+- 从零实现的 C++/CUDA 内核，无推理库依赖
+- GGUF 与 EXL3 检查点加载，支持混合量化（如 1.60 bpw）
+- CUDA GPU offload：全模型/混合部分 offload、CUDA graph 捕获、int8 KV 存储
+- AMX/AVX-512/AVX2 运行时 SIMD 分派与 OpenMP CPU 并行
 
 ## 适用场景
 
-- 在 NVIDIA RTX/数据中心 GPU 上本地运行 Qwen、Gemma 等 GGUF/EXL3 模型
-- 将推理引擎以静态库形式嵌入自己的应用
-- 在 8 GB 显存级别设备上通过部分卸载运行超显存模型
+- 在本地 NVIDIA GPU 上运行 GGUF/EXL3 量化模型
+- 为 TinyCoder VS Code 扩展提供推理后端
+- 在 RTX 2080 Ti 到 H100/RTX 5090 等卡上做推理基准测试
+- 在 Jetson Orin 等 aarch64 设备上做 GPU 推理
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ TinyCoder AI VS Code 扩展与 OpenAI API 背后的本地推理引擎，本仓�
 
 ## 证据(README 行号)
 
-> L1: # ⚡ TinyCoder Inference Engine for NVIDIA GPUs (Turing / Ampere / Ada / Hopper / Blackwell)
 > L3: **High-performant local inference engine** behind the TinyCoder AI VS Code extension and the TinyCoder OpenAI API. T
 > L5: The engine runs the **Qwen2.5** (`qwen2`), **Qwen3.5**, **Qwen3.6** and **Qwen3.8** (`qwen35` dense, `qwen35moe` mix
+> L17: **GPU support.** The CUDA engine runs natively on **Turing, Ampere, Ada, Hopper
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `b7f6437cbbf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `10532eb9bff6` · [字段定义](../../DATASET.md)*

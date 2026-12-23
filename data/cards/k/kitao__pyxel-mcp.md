@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kitao/pyxel-mcp) · [官网](https://github.com/kitao/pyxel) · 个人维护
 
-**让 AI agent 以 MCP 工具运行、观察、测量 Pyxel 复古游戏的 MCP 服务器**
+**让 AI agent 无头运行并观测 Pyxel 复古游戏的 MCP 服务器**
 
-pyxel-mcp 是一个 MCP 服务器：无头运行 Pyxel 脚本，按帧调度输入，在满足条件时停止，返回截图、像素网格、游戏状态、资产、音频与帧差等事实数据。提供 9 个带输入输出 schema 的工具，包括 API 查询、静态校验、运行观察、调色板/图像/瓦片地图/音频读取与帧差比较；支持 Pyxel 3 的 Cube 3D 程序观察。目标用户是使用 Claude Code、Codex、Gemini CLI、Cursor 等 MCP 客户端进行复古游戏开发与验证的开发者。限制：Python 3.11+，脚本工具不做不可信代码沙箱。
+pyxel-mcp 是一个 MCP 服务器：以无头模式运行 Pyxel 脚本，按帧调度输入，在满足条件时停止，并返回截图、像素网格、游戏状态、素材、音频与帧差异等数据。提供 9 个工具，覆盖 API 查询、静态校验、带快照的运行、调色板/图像/瓦片/音频读取与帧对比；结果带输入输出 schema 与结构化错误。支持 Claude Code、Codex、Gemini、Cursor 等客户端注册，需 Python 3.11+，脚本工具不沙箱不受信代码。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ pyxel-mcp 是一个 MCP 服务器：无头运行 Pyxel 脚本，按帧调度输�
 
 ## 能力要点
 
-- 9 个 MCP 工具：运行、校验、API 查询与资产读取
-- 按帧调度输入并以状态/截图/行追踪作为返回结果
-- 读取调色板、图像库、瓦片地图与 WAV 音频（最长 60 秒）
-- random_seed 支持可复现回放比较
+- 9 个 MCP 工具：run、validate、lookup_api、四类素材读取器与帧差异比较
+- 无头运行支持调度输入、停止条件、行级 trace 与状态快照
+- 同一种子可复现重放，支持 screen_image/video/changes 多种快照
+- 可读取 .pyxres 素材文件及 Pyxel/Cube 内置示例源码
 
 ## 适用场景
 
-- 让 agent 玩 Pyxel 游戏并截图验证行为
-- agent 检查 .pyxres 编辑器资产再开发游戏
-- 定位崩溃或重置前的代码行与变量状态
-- 用同一随机种子比较不同修改的回放结果
+- 让 AI agent 自动试玩 Pyxel 游戏并截图分析
+- AI 辅助调试：定位碰撞触发 game_over 的具体行与变量值
+- 在校验游戏存在前检查编辑器素材与 API 用法
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ pyxel-mcp 是一个 MCP 服务器：无头运行 Pyxel 脚本，按帧调度输�
 ## 证据(README 行号)
 
 > L3: **Let AI agents play, watch, and measure Pyxel games.** pyxel-mcp is an MCP server that runs a Pyxel script headless
-> L66: Python 3.11+ is required, and Pyxel >= 3.0.3 is installed as a dependency. Script tools execute local Python in sub
+> L29: Register the stdio server with your client:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d60135bdb7a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d82f1d52a7d7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Speicherstadt/abgeholt) · [官网](https://speicherstadt.org/abgeholt/) · 组织维护
 
-**自托管发票自动抓取器：从各在线门户取发票并转发**
+**自托管工具：自动从各在线门户抓取发票并转发到记账或归档应用**
 
-自托管的开源工具，从 Amazon、eBay、GitHub、Google、Cloudflare 等在线门户自动抓取发票，经文件 webhook 转发到 Belegt、Haben、Lexware Office 或任何支持上传的应用。抓取由「recipe」驱动：API recipe 走门户接口，浏览器 recipe 用 Playwright 无头回放固定路径，运行时不调用 AI。AI 仅用于编写和修复 recipe：通过 MCP server（/api/mcp）接入 Claude Code/Claude Desktop 等 agent，由 agent 探索门户并生成、测试、修复 recipe。提供 Linux/Windows/macOS 单文件应用与 REST/OpenAPI，凭证加密存储于本地数据文件夹，仅监听 127.0.0.1。状态为 Beta，门户改版会导致 recipe 失效。
+从 Amazon、eBay、GitHub、Google、Tesla 等在线门户自动抓取发票 PDF/XML，经文件 webhook 转发到 Belegt、Haben、Lexware Office 或任何支持上传的应用。抓取路径以 recipe 形式固定回放，运行时不用 AI；AI agent 仅用于编写和修复 recipe（经 MCP server 接入 Claude Code/Claude Desktop）。内置 REST API、OpenAPI 规范与 MCP server，数据加密存于本地数据文件夹，仅监听 127.0.0.1。状态为 Beta，门户改版会导致 recipe 失效。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- API 与 Playwright 浏览器两类 recipe，运行时无 AI、无 token 消耗
-- MCP server 供 Claude Code/Claude Desktop 查询抓取或协作开发 recipe
-- 文件 webhook 转发，内置 Belegt/Haben/Lexware Office 模板，带重试机制
-- 单文件应用覆盖 Linux/Windows/macOS，凭证 AES-256-GCM 加密本地存储
+- API recipe 与 Playwright headless 浏览器 recipe 两种抓取方式
+- 运行时无 AI：recipe 固定回放，AI 仅辅助编写与修复
+- MCP server 支持从 Claude Code/Claude Desktop 触发抓取
+- 文件 webhook 转发，内置 Belegt/Haben/Lexware Office 模板与重试
 
 ## 适用场景
 
-- 月底不用逐个登录二十个门户手动下载发票
-- 把发票自动归档到 Paperless-ngx 等文档管理系统
-- 门户缺失时让本地 agent 协作编写并测试新 recipe
-- 在无屏幕服务器上无头定时抓取发票
+- 每月自动汇总分布在多个门户的发票
+- 把发票直接投递到 Paperless-ngx 等文档归档
+- 让 agent 为缺失的门户现场编写抓取 recipe
+- 本地管理多个个人/企业门户账号的账单下载
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Abgeholt fetches your invoices from online portals, from Amazon to your mobile provider, and hands them on,
 > L46: - **No AI at runtime**: a recipe plays back a fixed path, step by step. That is fast,
 > L63: |🤖 **AI assistants**|MCP server at `/api/mcp`: “Fetch all new invoices” from Claude Code or Claude Desktop, with AP
+> L147: **What makes Abgeholt special: an AI agent writes the recipes, but a program runs them.** The agent
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1b7908109ef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4eda81948c5b` · [字段定义](../../DATASET.md)*

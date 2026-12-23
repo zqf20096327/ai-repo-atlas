@@ -2,15 +2,15 @@
 
 ⭐ 41 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护 · 中文 README
 
-**面向 LLM 编写代码的静态类型语言，错误即给修复**
+**为 LLM 编写与修改代码而设计的静态类型编程语言**
 
-Almide 是为 AI 编写和编辑的代码设计的静态类型编程语言：编译器在编写时指出错误并给出具体修复（如 E010 非穷尽 match 诊断），同一份源码编译为原生二进制（经 Rust）与 WebAssembly，输出字节一致。提供 `almide verify` 校验 wasm 模块的 witness 并绑定 SHA-256，发布资产带 Sigstore 证明。预 1.0 状态，LLM 相关表层通过 dialect epoch 变更并附迁移诊断。
+Almide 是一门静态类型编程语言，面向 AI agent 编写和修改代码的场景。一份源码可编译到 WebAssembly，或经 Rust 编译为原生二进制，两种构建在契约行为上输出相同字节。核心机制是编译期诊断：模型写错时，编译器在编写时指出错误并给出具体修复（如 E010 非穷尽 match 错误直接给出补全代码）。附带 almid e verify 校验、内置 test/fmt/check 工具链、Perceus 风格所有权推断（无 GC）。当前为 pre-1.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Almide 是为 AI 编写和编辑的代码设计的静态类型编程语言：编
 
 ## 能力要点
 
-- 诊断信息直接给出具体修复代码
-- 单源码编译原生二进制与 WebAssembly，字节一致输出
-- Perceus 风格所有权推断，无 GC 无生命周期标注
-- 内置 test/fmt/check 工具与 effect 显式传播
+- 编译器错误信息携带位置、上下文与具体修复代码
+- 一份源码编译到原生二进制与 WebAssembly，输出字节一致
+- Perceus 风格所有权推断，无 GC、无生命周期标注
+- 内置 test/fmt/check 工具与 SHA-256/Sigstore 发布校验
 
 ## 适用场景
 
-- 让 LLM 生成或修改 Almide 代码并在编译期捕获错误
-- 同一程序发布原生与 wasm 双目标产物
-- 对发布产物做签名与校验和验证
+- 让 AI agent 编写和修改代码，并在编写时捕获类型与分支遗漏错误
+- 同一程序需要原生二进制与 WebAssembly 两种部署目标
+- 需要无 GC 内存安全且无生命周期标注的语言环境
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Almide 是为 AI 编写和编辑的代码设计的静态类型编程语言：编
 
 ## 证据(README 行号)
 
-> L21: Almide is a statically-typed language for code that AI writes and edits. The claim is not that the model gets it ri
-> L97: - What is measured — LLM writability, byte identity, memory safety, size and speed, each dated and gated · benchmar
+> L21: Almide is a statically typed programming language for code that AI agents write and edit. One source compiles direc
+> L85: - **Diagnostics that name the fix** — every error carries its location and its context, and a concrete repair where
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `ed7b047378f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c28c6f0df68e` · [字段定义](../../DATASET.md)*

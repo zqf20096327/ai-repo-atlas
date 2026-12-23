@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rohansx/cloakpipe) · [官网](https://cloakpipe.co) · 个人维护
 
-**AI agent 工具调用的自托管策略执行网关与审计层**
+**AI agent MCP 工具调用的自托管策略执行网关**
 
-以单个 Rust 二进制运行的 MCP 代理，置于 agent 与 MCP 工具服务器之间，依据用户预先声明的 manifest（可配 Cedar 策略文件）检查每个 tools/call：默认关闭、未声明即拒绝，支持参数绑定任务上下文、人工审批流、副作用去重与幂等键。每个决策写入签名哈希链账本，可离线导出验证。支持 stdio 与 Streamable HTTP 两种传输，可同时前置多个上游服务器，状态存于本地 SQLite，无需账号或网络服务，另提供 PII 假名化选项。
+一个 Rust 二进制，插在 agent 与其 MCP 工具服务器之间，对每个 tools/call 按 manifest 声明与可选 Cedar 策略逐层检查：未声明工具/参数默认拒绝、参数绑定到任务上下文、超限操作挂起等待人工签收审批、副作用调用记录幂等键防重复执行；每次决策写入签名哈希链账本，可离线验证。支持 stdio 与 Streamable HTTP 两种传输，可前置多个 MCP 服务器，状态存本地 SQLite，无需账号或网络服务；另提供影子模式生成 manifest、PII 伪名化转换。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- manifest 声明式契约：未声明的工具/参数默认拒绝
-- Cedar 策略文件支持速率限制等按参数契约无法表达的规则
-- 签名哈希链账本，cloakpipe verify 离线审计
-- shadow 模式采集实际调用自动推断 manifest 草稿
+- manifest 默认关闭：未声明工具与参数一律拒绝，one_of_context 将参数绑定任务上下文
+- Cedar 策略文件支持持久计数器限流、时间窗与 @approval 审批规则
+- 签名哈希链账本可由审计员离线一条命令验证
+- shadow 模式录制流量并用 cloakpipe infer 自动起草 manifest
 
 ## 适用场景
 
-- 为生产环境的 AI agent 工具调用加策略门禁
-- 对高风险操作（如退款）要求人工签收审批
-- 为合规审计导出并离线核验 agent 决策记录
-- CI 中用 infer --diff 检查新流量是否符合契约
+- 为生产 agent 的 MCP 工具调用加策略门禁，拦截提示注入引发的越权操作
+- 高风险操作（如退款）强制人工签收审批后放行
+- 输出可离线核验的决策账本供合规审计
+- 用 PII 伪名化转换隐藏调用参数中的个人数据
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 治理
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: A self-hosted policy-enforcement gate for AI agent tool calls.
-> L15: decision. CloakPipe sits between the agent and its MCP tool servers and
-> L28: It is one Rust binary that wraps any MCP server (stdio or Streamable HTTP,
+> L16: decision. CloakPipe sits between the agent and its MCP tool servers and
+> L168: `cloakpipe mcp-proxy --upstream "<server command>" --manifest <file>` runs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `dbdb43dc6412` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5474a4ca9d02` · [字段定义](../../DATASET.md)*

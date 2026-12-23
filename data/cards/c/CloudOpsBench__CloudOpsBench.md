@@ -2,34 +2,34 @@
 
 ⭐ 98 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CloudOpsBench/CloudOpsBench) · [官网](https://cloudopsbench.ai) · 组织维护
 
-**面向 AI agent 的云端运维任务基准：45 个 AWS 任务评测**
+**评测 AI agent 云运维能力的 45 个 AWS 任务基准**
 
-包含 45 个真实云运维任务的评测套件，覆盖资源下线、迁移、配置变更与故障修复；每个任务附 setup 脚本、agent 指令、自动化检查（grader）与参考解法。任务可在 AWS 模拟器（如 Vera）或真实 AWS 账户上运行，任务逻辑与检查在两种环境下保持一致。仓库提供任务与校验脚本，执行 harness（运行 setup、agent 与评分）由使用者自备；奖励输出为 grader 通过=1、失败=0。部分任务依赖 Terraform，42 个新增任务尚未完成端到端验证。
+面向云运维场景的 AI agent 评测基准，收录 45 个 AWS 任务，覆盖下线退役、迁移整合、配置变更与故障修复四类操作。每个任务附带 setup 脚本、agent 指令、自动评分器与参考解法；任务可在 AWS 模拟器（如 Vera）或真实 AWS 账户上运行，逻辑与检查保持一致。仓库仅提供任务本体，执行 harness 由使用者自备。README 声明 42 个新任务尚未通过 oracle 与负控验证，Docker/Harbor 生命周期执行仍属发布门控。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 45 个 AWS 运维任务，各带 setup 脚本、grader 与参考解法
-- 同一套任务与检查可在模拟器或真实 AWS 上运行
-- 提供任务结构校验脚本（validate.py）
-- 二值奖励输出：grader 通过=1、失败=0
+- 45 个真实云运维任务，含 setup 脚本、评分器与参考解法
+- 同一套任务可在模拟器或真实 AWS 上运行
+- 奖励定义：评分器通过为 1，显式失败为 0
+- 提供任务结构校验脚本与生命周期契约
 
 ## 适用场景
 
-- 评测 AI agent 完成云资源下线与清理任务的能力
-- 检验 agent 在不破坏其他工作负载的前提下修复故障服务
-- 在隔离测试账户中评估 agent 的配置与权限变更操作
+- 评测 agent 处理 AWS 资源下线与清理任务的能力
+- 在隔离测试账户中检验 agent 的故障修复与配置变更水平
+- 作为云运维 agent 研究的对比基准
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: CloudOpsBench tests whether AI agents can handle cloud operations: fix broken services,
-> L31: using the same setup scripts and checks. This repository provides the tasks; you supply
+> L10: The suite includes 45 AWS tasks. Each comes with a setup script, instructions for the
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7080664519c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `82530158e0cb` · [字段定义](../../DATASET.md)*

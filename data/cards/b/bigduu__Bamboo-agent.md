@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**本地优先的 Rust agent 运行时：会话、工具、MCP 与子代理编排**
+**本地优先的 Rust agent 运行时：让模型在终端或应用中操作文件与工具**
 
-用 Rust 编写的本地优先 agent 框架与运行时，提供会话管理、工具调用、技能、MCP、子代理、工作流、定时任务与上下文组装，可通过 CLI、HTTP/SSE/WebSocket 服务或 Rust/Python/JS/TS/Go/Java SDK 接入。Supervisor 可将目标拆解为多个隔离会话并跟踪结果与审批。模型通过设置向导选择并填入 API key，支持 OpenAI 兼容（含本地）端点、Anthropic 与 Gemini。提供预编译可执行文件、Cargo 安装及 Bodhi 桌面应用；本地记忆依赖可选的 Jiandu/Nova 插件（npm 自动安装，默认禁用）。
+Bamboo 是用 Rust 编写的本地优先 agent 运行时：启动会话后由模型读取文件、执行命令、调用 MCP 工具，会话数据保存在本机并流式输出进度。核心机制包括多会话 Supervisor 调度子 agent、HTTP/SSE/WebSocket 服务接口、Rust 与多语言 SDK、本地记忆检索（Jiandu，可选 MiniLM 语义匹配）以及桌面应用 Bodhi。安装以各平台预编译可执行文件为主，也提供 Cargo 安装；README 含 Terminal-Bench 子集等基准结果。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- CLI、HTTP/SSE/WebSocket 服务与多语言 SDK 多种接入方式
-- Supervisor 多会话编排与隔离 worktree 的子代理执行
-- 本地优先：会话保留在本机，本地记忆服务默认禁用
-- 支持 MCP 工具与 OpenAI 兼容（含本地）模型端点
+- 本地会话与 MCP 工具运行时，支持 HTTP/SSE/WebSocket 服务化
+- Supervisor 跨会话派发子 agent，任务提交仍需人工审阅
+- 多语言 SDK（Python/JS/TS/Go/Java）与 Rust SDK 嵌入
+- 本地记忆检索 Jiandu，附 LongMemEval/LoCoMo 检索基准
 
 ## 适用场景
 
-- 在终端或浏览器里给 agent 派发编码与文件处理任务
-- 用 Supervisor 同时跟踪多个会话并审批结果
-- 通过 HTTP/SDK 将 agent 能力嵌入自有应用
+- 在终端让 agent 读取项目并返回测试命令
+- 通过 bamboo serve 把 agent 以 HTTP 接口提供给应用
+- 跨多个会话拆解目标并用 Supervisor 审阅各会话证据
+- 本地存储与检索历史会话中的项目决策记忆
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Our goal is to build the most advanced open-source agent harness with a fast Rust runtime. Run it from your terminal
-> L57:     Client["CLI · HTTP · Rust SDK"] <-->|Prompt / reply and events| Bamboo["Bamboo agent loop · local sessions"]
-> L59:     Router <-->|Request and reply| Provider["LLM APIs · OpenAI-compatible (incl. local) · Anthropic · Gemini"]
+> L5: **Run an AI agent from your terminal or embed it in your application.** Bamboo is a Rust runtime that connects your 
+> L65: |Serve an agent over HTTP|Start `bamboo serve`. Follow the curl example or API reference.|
+> L67: |Embed the runtime in a Rust process|Start with the Rust SDK example.|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d4a4d6e16177` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bd73d3537359` · [字段定义](../../DATASET.md)*

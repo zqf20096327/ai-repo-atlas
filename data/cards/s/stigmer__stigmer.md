@@ -2,9 +2,9 @@
 
 ⭐ 150 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/stigmer/stigmer) · [官网](https://stigmer.ai) · 组织维护
 
-**给产品内嵌 AI agent 提供的开源后端，支持自托管**
+**给产品内嵌 AI agent 的自托管后端**
 
-作为应用后端运行：每个终端客户获得一个带有独立沙盒计算机的 agent，可长时间执行任务并在行动前请求批准，客户数据相互隔离。Agent 任务以 YAML 定义，支持多租户隔离（Vaults/组织/角色），并提供 Go/TypeScript/Python/Java/React/Ink 六种 SDK 与 MCP server。提供 brew、shell 脚本、Docker、Kubernetes 等安装方式；开源版支持单组织，Enterprise 版需年度许可，Cloud 版为托管平台。所有版本均使用用户自己的模型 provider key，项目自身不运行模型。
+Stigmer 以数据库式的部署形态运行在应用之后，为每个终端客户提供一个独立计算机环境中的 agent，可长时间执行任务、行动前请求确认，并做多租户数据隔离。核心概念包括 YAML 定义的 Agent、Environment、Session、Vault 密钥管理与多渠道接入；自带执行沙箱与 MCP server，可安装 Claude Code、Cursor、Codex 插件复用既有能力。提供 Go/TypeScript/Python/Java/React/Ink 六种 SDK，CLI 用 brew/脚本安装，支持 Docker Compose 与 Kubernetes，当前处于 Beta 阶段。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 每个客户独立沙盒计算机与数据隔离的多租户 agent 运行
-- YAML 定义 agent 任务，附带 MCP server 暴露资源给 AI IDE
-- 6 种 SDK（含 React AgentChat 组件）与 gRPC 后端接口
-- brew/Docker Compose/Kubernetes operator 多种部署路径
+- 每个客户独立 agent 计算机环境，多租户数据隔离
+- 自带执行沙箱与 MCP server，支持安装 Claude Code/Cursor/Codex 插件
+- Go/TypeScript/Python/Java/React/Ink 六种 SDK，React 提供 AgentChat 组件
+- 所有版本均使用用户自己的模型 provider key，不自研模型
 
 ## 适用场景
 
-- 在自己的 SaaS 产品中为每个客户嵌入一个可执行任务的 agent
-- 自托管运行 agent 后端并保留完整数据所有权
-- 复用团队已有的 Claude Code/Cursor 插件与 MCP 服务器
-- 用 React SDK 快速给应用加上 agent 聊天与审批界面
+- 在自己的应用中为每个客户提供长时间运行的 agent 任务能力
+- 自托管部署 agent 后端并保留数据所有权
+- 复用团队已有的 agent 插件、skills 与 MCP server 接入业务系统
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `150f5cdaf16e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e8bf6faa8b28` · [字段定义](../../DATASET.md)*

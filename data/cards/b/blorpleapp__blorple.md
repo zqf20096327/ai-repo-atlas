@@ -2,9 +2,9 @@
 
 ⭐ 61 · Dart · MIT · 推送 2026-12-22 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 个人维护
 
-**Android 离线 AI 聊天应用：本地运行 GGUF 模型并可连自建服务器**
+**Android 本地离线 AI 聊天应用，无需账号**
 
-Flutter 编写的 Android（arm64-v8a/x86_64/armeabi-v7a）本地优先 AI 聊天应用与本地 LLM 运行器：设备端通过 llama.cpp 运行 .gguf 量化模型、通过 LiteRT-LM 运行 .litertlm 包，也可连接 Ollama、LM Studio、vLLM 及任意 OpenAI 兼容端点。功能覆盖本地 PDF 问答（BM25+向量混合检索与出处引用）、59 语言离线翻译、设备端 Whisper 语音听写与转录、设备端 Stable Diffusion 文生图、工具调用与 MCP 服务器接入；聊天与文档留在应用沙箱，无账号、无广告、无分析 SDK，MIT 许可。提供带 SHA256 校验的 APK 安装包，无 Play 商店上架。
+基于 Flutter 的 Android 离线聊天应用与本地 LLM 运行器：支持在设备上通过 llama.cpp 运行 GGUF 模型、LiteRT-LM 运行 .litertlm 包，也可连接 Ollama、LM Studio、vLLM 等 OpenAI 兼容服务器。提供 PDF/文本导入与混合检索、离线 59 语言翻译、语音听写与 Whisper 转录、Stable Diffusion 文生图、MCP 工具接入及本地 OpenAI 兼容 API 服务。聊天与文档留在应用沙箱，无账号、无广告、无分析 SDK。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Flutter 编写的 Android（arm64-v8a/x86_64/armeabi-v7a）本地优先 AI 聊�
 
 ## 能力要点
 
-- 设备端 llama.cpp/GGUF 与 LiteRT-LM 推理，支持 Hugging Face 搜索与哈希校验下载
-- Fit check 按 GGUF 头与手机 RAM/芯片判断模型能否运行，内存压力下自动卸载
-- 混合检索（BM25+向量）PDF 问答、本地记忆、AES-256-GCM 加密备份
-- 工具调用与远程 MCP 服务器接入，配合单一网络策略网关与 Strict Offline Mode
+- 设备端运行 GGUF（llama.cpp/llamadart）与 LiteRT-LM 模型
+- 本地 PDF/TXT/Markdown/CSV 检索（BM25+向量）并附来源引用
+- 工具系统含 MCP 服务器接入与每轮意图检查
+- 本地 OpenAI 兼容服务器（/v1/chat/completions 等）
 
 ## 适用场景
 
-- 在无网络环境下用手机离线对话与翻译
-- 用本地 PDF 构建带出处引用的私人知识库问答
-- 通过局域网 Ollama 或 OpenAI 兼容服务器驱动手机聊天
-- 依赖 Whisper 与本地模型的语音听写与音频转写
+- 在手机上无网络离线使用本地大模型对话
+- 导入本地 PDF 等文档做带引用的知识问答
+- 连接自建 Ollama/vLLM 服务器在手机上使用
+- 接入远程 MCP 工具服务器扩展聊天能力
 
 ## 场景标签
 
-`图像生成` `文档问答` `RAG` `语音识别` · 领域:内容生成
+`图像生成` `RAG` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `acf69e243bdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `282e5d58f283` · [字段定义](../../DATASET.md)*

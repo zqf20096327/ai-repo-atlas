@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Prestical/BreadPilot) · 个人维护
 
-**3D 面包板电子实验室：描述想法，一步步学习搭建电路**
+**3D 面包板电子实验室：描述想法，分步学会搭电路**
 
-面向 Raspberry Pi Pico 2 W 与 Arduino Uno R3 的桌面 3D 电子实验室，含三种模式：Build（AI 生成电路与接线步骤）、Learn（白板课程与练习桌）和 Playground（手动接线，Beta）。AI 生成的电路经校验器检查短路、缺电阻等问题，代码在 3D 板上模拟运行后再输出为 .uf2 文件或经 USB 上传。本地 AI 通过 Ollama 提供，OpenAI 为可选项；课程与 Playground 离线且无需 AI。提供 macOS/Windows/Linux 安装包，源码运行需 Node.js 22。
+面向 Raspberry Pi Pico 2 W 与 Arduino Uno R3 的桌面 3D 电子实验室，含三种模式：Build（输入想法后生成经校验的电路、编号接线步骤与代码）、Learn（Pico 11 课、Uno 9 课，含纠错页）、Playground（Beta，手动摆件布线并运行代码）。代码经接线交叉校验并在模拟电路上运行测试后再烧录。运行于 macOS/Windows/Linux，AI 通过 Ollama 本地模型实现，OpenAI 为可选项；课程与 Playground 无需 AI，项目数据本地加密存储。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Build 模式将想法转为经校验的电路、编号接线步骤与代码（MicroPython/Arduino C++）
-- 代码在 3D 模拟电路（MicroPython 1.29 / ATmega328P 仿真）上运行验证后再烧录
-- 本地 AI 通过 Ollama 运行，项目数据加密存储在本地
-- 内置 8+8 节课程与手动接线的 Playground 模式，离线可用
+- Build 模式：想法 → 计划 → 布线 → 代码，接线经短路/缺电阻/GPIO 5V 等校验
+- 代码在模拟电路（MicroPython 1.29 / ATmega328P 模拟）上运行测试后生成 .uf2 或经 USB 上传
+- Ollama 本地模型运行，含按内存大小的本地模型选择器；OpenAI 可选
+- 20 个基础/传感器元件与 I2C 模块清单，支持 3D 交互运行
 
 ## 适用场景
 
-- 初学者在 3D 面包板上从 LED 点亮学到小型气象站
-- 描述项目想法，按编号步骤接线并生成代码
-- 在 Playground 手动布线并运行自己的代码
+- 零基础学习在面包板上搭 Pico/Arduino 电路
+- 描述一个硬件项目想法，按分步指引搭建并烧录
+- 离线在 Playground 手动练习布线与写代码
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L20: BreadPilot is a 3D electronics lab for the **Raspberry Pi Pico 2 W** and the **Arduino Uno R3**.
 > L26: own computer with a local AI model; the lessons and the Playground need no AI at all.
-> L43: |**Local first**|A desktop app for macOS, Windows and Linux, with a local AI model through Ollama. Your projects ar
+> L51: |**Local first**|A desktop app for macOS, Windows and Linux, with a local AI model through Ollama. Your projects ar
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d04bdb6fa506` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `adcc0a552bd5` · [字段定义](../../DATASET.md)*

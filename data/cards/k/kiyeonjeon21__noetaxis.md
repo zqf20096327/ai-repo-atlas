@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kiyeonjeon21/noetaxis) · [官网](https://noetaxis.dev) · 个人维护
 
-**面向 agent 的本地优先数据工作区：理解数据并跨设备续接分析**
+**面向 agent 与分析者的本地优先数据理解工作区**
 
-Rust 构建的本地优先数据工作区，解决人与 agent 不理解数据结构的问题：通过 schema、query、profile、discover、model 等命令提供数据源发现、只读查询、列画像、关系发现与语义模型，并把学习结果持久化为可人工审批的 Data Context Graph。支持 SQLite、DuckDB、CSV/Parquet/JSON 与 PostgreSQL 源，所有查询强制只读。Phase 4/5 提供持久守护进程 noetaxisd 与 MCP 服务器，agent 可经 MCP 发现数据、执行受策略约束的只读查询、提出需人工批准的语义修正，并支持跨设备会话续接。
+Rust 编写的本地优先数据工作区，包含 CLI（55 个子命令）与持久化守护进程 noetaxisd。核心机制：以只读方式连接 SQLite、DuckDB、CSV/Parquet/JSON 与 PostgreSQL，提供列剖析、关系发现、语义模型与术语表等数据智能功能，并把学习结果存入可版本化、需人工审批的 Data Context Graph。通过 MCP server 让外部 agent 发现数据、执行只读查询并提交语义修正建议，支持跨设备会话恢复。当前为 pre-1.0，提供 macOS Apple silicon 与 Linux 构建或源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Rust 构建的本地优先数据工作区，解决人与 agent 不理解数据�
 
 ## 能力要点
 
-- MCP 服务器提供 9 个只读发现工具与 execute_query/inspect_artifact 两个查询工具
-- 所有源强制只读，语义修正提案需人工批准才写入图谱
-- 守护进程跨设备会话续接，重启后未完成查询标记为 interrupted
-- 查询策略限制行数、字节、超时与允许的数据源集合
+- 只读查询路由：SQLite/PostgreSQL 原生执行，数据文件走内嵌 DuckDB
+- MCP server 提供九个只读发现工具与 execute_query/inspect_artifact
+- Data Context Graph 记录推断与人工审批，关系过期时标记 stale
+- 守护进程支持断线续接、崩溃后中断查询标记与 TLS 设备注册
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 通过 MCP 安全地探索和查询数据库
-- 为团队维护带人工审批流程的数据语义图谱
-- 在一台设备上开始数据分析，换设备后续接会话
+- 让 Claude Code 等 agent 通过 MCP 安全地探索数据库并执行只读查询
+- 理解陌生数据集的表结构、字段含义与正确的连接关系
+- 在多台设备间延续同一个数据分析会话
+- 以审批制维护团队共享的数据语义模型与术语表
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Rust 构建的本地优先数据工作区，解决人与 agent 不理解数据�
 
 ## 证据(README 行号)
 
-> L8: The unsolved problem is that **people and agents don't understand their data**: which tables exist, what each field 
-> L78: Phase 5 adds `noetaxis mcp`, a Model Context Protocol server over stdio that an external agent launches as a child 
+> L14: The macOS, iOS and iPadOS clients are planned, and the agent and terminal integration is delivered, with an MCP ser
+> L17: Agent and terminal integration (Phase 5) is delivered: `noetaxis mcp` serves an agent read-only discovery tools, a 
+> L44: `noetaxis profile`, `discover`, `model`, `resolve`, `metric` and `eval engine` are the data intelligence of Phase 3
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4a9e2b760126` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `717b918725d0` · [字段定义](../../DATASET.md)*

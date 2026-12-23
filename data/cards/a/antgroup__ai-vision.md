@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/antgroup/ai-vision) · [官网](https://antgroup.github.io/ai-vision/) · 组织维护 · 中文 README
 
-**自托管 AI agent 观测与诊断平台：追踪会话、模型用量与记忆**
+**自托管的 AI agent 观测与诊断平台**
 
-蚂蚁集团与 OceanBase 联合开发的开源自托管平台，基于 OpenTelemetry 采集 agent 运行痕迹，支持按会话检索 trace、检查工具调用与记忆检索、对比两次运行的差异，并提供规则检查、计划诊断与 Quality Board 来发现反复出现的问题和验证修复。兼容 Langfuse SDK，提供 Codex、Claude Code、OpenClaw 等应用的采集插件，隐私模式可在本机过滤提示词与响应。个人部署为单容器 All-in-One，团队部署用 Docker/Kubernetes 与 OceanBase CE。
+蚂蚁集团开源的 agent 观测平台：通过 OpenTelemetry 与 Langfuse 兼容 SDK 收集 trace，支持按 agent/时长/token 过滤与调用树展开、会话逐轮回放、MCP/Skill/记忆/决策视图、token 用量与成本估算，并可调度规则检查追踪 BadCase、验证修复。个人版 All-in-One 单容器部署，团队版用 Docker/Kubernetes 配 OceanBase CE。提供内置 demo，无需配置模型即可试用。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于 OpenTelemetry 追踪 agent 会话、工具调用、记忆与决策
-- Langfuse SDK 兼容，可复用现有接入
-- 规则检查与计划诊断（含可选 OpenShell 沙箱运行 pytest）
-- 隐私采集模式在本机过滤提示词、响应与工具输入输出
+- Langfuse SDK 兼容，已埋点应用可直接接入
+- trace 对比、调用树、会话逐轮定位等诊断视图
+- 可调度的规则检查与 Quality Board 追踪 BadCase
+- Privacy 收集模式过滤提示词与工具输入输出
 
 ## 适用场景
 
-- 排查 agent 运行为何变慢或失败，对比多次运行的差异
-- 监控 agent 的 token 用量与成本
-- 对 agent 的失败工具调用做定期诊断并验证修复
+- 排查 agent 运行变慢、重试或 token 消耗上涨的原因
+- 对比两次同任务运行的 trace 找出行为差异
+- 团队共享 agent 观测数据并做诊断与修复验证
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Ant AI Vision is an open-source, self-hosted platform for agent observability and diagnostics.
-> L39: - **See the run**. Find the trace you need, narrow down long runs, and check token usage and cost.
-> L77: 1. **Try a rule, then schedule it.** Run built-in checks on a few traces to spot failed tool calls, repeated calls,
+> L13:  Langfuse SDK compatibility
+> L92: - **Work out why an agent took an extra step.** Both support MCP and Skill tracing. Ant AI Vision’s behavior views 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7f9931fea779` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5739c0c66947` · [字段定义](../../DATASET.md)*

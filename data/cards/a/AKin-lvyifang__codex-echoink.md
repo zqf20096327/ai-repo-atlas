@@ -1,10 +1,10 @@
 # AKin-lvyifang/codex-echoink
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 个人维护 · 中文 README
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
 
-**Obsidian 笔记 AI agent 插件：对话笔记、整理知识并保留可编辑记忆**
+**Obsidian 笔记 AI 代理插件：与笔记对话并维护长期记忆**
 
-以 Obsidian 插件形式安装（社区插件商店或 Releases 手动安装，需 Obsidian 1.11.4+），提供笔记问答（回答引用实际使用的来源）、知识库组织与健康检查、可浏览/修正/遗忘的长期记忆，以及多 agent 团队（助手规划分派、角色 agent 执行、用户确认）。另有日志、待办、财务、英文日记等生活模块。笔记默认留在本地 vault；模型接入方式为自带 API key 或登录使用内置模型（xiaoecho，AI credits 计费）。采用 Free/PRO/Max 分级功能，PRO 需账号。
+作为 Obsidian 插件运行：对 vault 内笔记做问答并给出引用出处，把新资料整理进知识库并提供健康检查与预览修复，维护可浏览、可更正、可遗忘的长期记忆，另含日志、待办、记账模块与多 Agent 协作流程。模型接入方式为自带 API key 或登录账号使用内置模型与 AI 点数；笔记默认留在本地 vault，云端同步为可选。提供 Free/PRO/Max 分层，移动端为 Beta。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 笔记问答引用实际使用的来源，知识库组织含健康检查与预览修复
-- 长期记忆可浏览、修正、固定、遗忘与恢复
-- 多 agent 团队：助手规划分派，角色 agent 执行，用户确认
-- EchoInk MCP server 可与本地其他 AI 助手共享授权知识与记忆
+- 笔记问答附带实际引用的来源出处
+- 可读可编辑的长期记忆（浏览/更正/置顶/遗忘）
+- 多 Agent 分工协作，用户确认后执行
+- 知识库健康检查与预览修复
 
 ## 适用场景
 
-- 在 Obsidian 中直接向自己的笔记提问并获得带来源的回答
-- 把新资料增量整理成知识库并做一致性检查
-- 让 agent 团队代为执行任务并在确认后写回笔记
-- 跨多个 AI 助手共享记忆与偏好设置
+- 在 Obsidian 里直接向自己的笔记提问并核对引用
+- 把 PDF、网页等资料整理成结构化知识库
+- 用一行文字记录任务与开销并在日历中查看
+- 让 Agent 团队按角色代为完成整理与写作任务
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` `多智能体` `文档问答` · 领域:Agent 开发
+`知识库管理` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  An AI agent plugin for Obsidian. Chat with your notes, get answers with sources, keep your knowledge base organized
+> L26: |💬 **Chat with your notes**|Ask anything about your vault. Answers cite the notes they actually used.|
 > L34: Your notes stay in your vault. Bring your own model API key, or use the built-in models with AI credits.
-> L45: 1. **Install.** Open EchoInk in Obsidian, or search `EchoInk` in Community plugins. Requires Obsidian 1.11.4+.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7677d9a4cf61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b0b10d6816e8` · [字段定义](../../DATASET.md)*

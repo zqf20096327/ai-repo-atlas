@@ -1,16 +1,16 @@
 # naimkatiman/tradeclaw
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护 · 中文 README
 
-**自托管交易信号研究终端：公开成本调整后的信号台账**
+**自托管交易信号研究终端：公开可审计的信号账本**
 
-自托管的交易研究终端：用 RSI/MACD/EMA/布林带等多指标 TA 引擎生成 BUY/SELL 信号，写入可查的 PostgreSQL 信号台账并公开成本调整后的净结果（README 公布的平均净期望为负）。附带信号审计工具，可回放任意 Telegram 频道或 CSV 呼叫在真实价格下的 follower 实际表现；含回测 UI、预注册研究存档、可选默认关闭的 paper/testnet 执行与 Telegram 告警。面向自托管部署的研究者与交易者，Next.js + PostgreSQL monorepo，MIT 许可。
+自托管的交易信号研究终端：多时间框架 TA 引擎（RSI/MACD/EMA/BB/Stoch/ADX）生成 BUY/SELL 信号并记录进可检查的 PostgreSQL 账本，账本按建模手续费与滑点做成本调整后公开每条结果，公开统计显示净期望为负。附带信号审计 CLI（对 Telegram 频道或 CSV 呼叫在真实价格上重放、标记缺失止损/事后编辑/删帖）、回测 UI、可选的默认关闭的模拟/测试网执行、Telegram/Discord 提醒。Next.js + PostgreSQL monorepo，MIT 许可，提供托管站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 公开成本调整后的信号台账，含 CSV/JSON 导出
-- signal-audit 工具回放 Telegram 频道呼叫，识别缺失止损、延迟入场、事后编辑等
-- TA 引擎支持 RSI/MACD/EMA/BB/Stoch/ADX/Volume 与 HMM regime 等策略预设
-- 执行默认关闭（EXECUTION_MODE=disabled），广播受 90 天成本证据门控
+- 公开信号账本带 CSV/JSON 导出，成本调整后逐行公开（含亏损结果）
+- signal-audit CLI 重放任意 Telegram 频道或 CSV 呼叫，无需密钥、支持 --demo
+- TA 引擎覆盖 RSI/MACD/EMA/BB/Stoch/ADX/Volume，多种策略预设
+- 可选执行默认禁用（fail-closed），需 90 天成本调整证据门
 
 ## 适用场景
 
-- 付费订阅信号频道前先审计其历史呼叫的真实成本后表现
-- 自托管一套可查证的交易信号研究与记录系统
-- 在回测 UI 中比较多种策略预设的表现
+- 付费前审计某个 Telegram 信号频道的真实表现
+- 自托管运行交易信号研究终端并查看公开记录
+- 对预注册策略做回测与成本建模研究
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L19: TradeClaw is a self-hostable research terminal for BUY/SELL signals, an inspectable PostgreSQL ledger, and the publ
-> L183: API request → getTrackedSignals() → generateSignalsFromTA()
-> L189: Signals are generated as a side effect of API requests unless you schedule `/api/cron/*`. The TA engine runs insid
+> L65: - A Next.js + PostgreSQL monorepo you can inspect or self-host
+> L184:   → ta-engine.ts (RSI, MACD, EMA, BB, Stoch, ADX, Volume)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eda046953ffa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f6ac48beb04e` · [字段定义](../../DATASET.md)*

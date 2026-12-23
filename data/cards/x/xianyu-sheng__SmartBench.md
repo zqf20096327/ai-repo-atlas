@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
-**给代码审计者的证据约束诊断工具：LLM 假设须绑定源码事实**
+**证据约束的代码 bug 诊断工作台：LLM 提假设、静态证据定裁决**
 
-以确定性静态分析为核心工作台：分析器产出源码事实，LLM 仅在证据门控流程（Proposer→Critique→Judge）中提出假设，resolver/validator 决定假设能否绑定回真实操作与控制流，未绑定则保持 unknown/abstained。支持 Python/Go 深度语义分析、JS/TS 部分支持，输出 JSON/SARIF 报告，提供 25 案例前后快照回归语料，并附真实项目 bug 报告的复现链路。面向评估该架构或执行人工复核审计的用户。
+面向代码缺陷审计的 Python 工作台：确定性分析器（规则、类型证据、CFG/ICFG）持有源码事实，LLM 仅能提出假设，须经 resolver/validator 绑定回真实操作与控制流才能成为 finding，无法绑定的结论保留 unknown/abstained 状态。提供 unified（无 LLM 确定性分析，输出 JSON/SARIF）与 quick（证据门控 LLM 评审）两条路径，以及 25 案例的前后快照回归语料。README 声明其为 public beta，未建立未知 bug 的精确率/召回率，普通流程为只读、不改仓库。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 证据门控：LLM 假设须绑定事实 ID 才能成为 finding，否则保持 unknown/abstained
-- 确定性 unified 分析无需 LLM，输出 JSON/SARIF 与退出码门控
-- 25 案例/50 快照回归语料与 6 个真实项目 bug 报告链路
-- check-branches 对比活跃分支避免重复提交已修复问题
+- 证据门控流水线：Proposer→Critique→Judge，未绑定事实的结论保持 unknown/abstained
+- 确定性 unified 分析无需 LLM，输出 JSON 与 SARIF，默认退出码 0
+- 25 案例前后快照回归（50/50）与 6 个真实上游 bug 报告（含已合并修复）
+- Python 3.10+ 库与 CLI 双形式，报告遵循 smartbench.report/v1 版本化 Schema
 
 ## 适用场景
 
-- 对仓库做只读、需人工复核的受控代码审计
-- 在 CI 中按阈值门控确定性规则发现结果
-- 复现已知并发与资源生命周期缺陷的前后快照验证
-- 提交上游 issue 前检查活跃分支是否已修复
+- 对仓库做人工复核的受控缺陷审计
+- 在 CI 中按阈值门控规则性 finding
+- 复现已知并发与资源生命周期缺陷的对照实验
+- 提交上游前检查 finding 是否已在其他分支被修复
 
 ## 场景标签
 
-`多智能体` `代码审查` `网络安全` · 领域:Agent 开发
+`多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **Evidence-constrained code diagnosis.** Deterministic analyzers own the source facts; an LLM may only *propose* hy
-> L141: `quick` runs the fused pipeline: `AnalysisSession` → deterministic rules → ProjectReader hypotheses → evidence res
-> L166: |`smartbench unified run`|None by default; deterministic rules only|
+> L17: > The trust boundary is the product: **a model can be wrong, but it cannot turn a wrong claim into a finding.**
+> L71: |Evidence-gated LLM review|defects outside the built-ins (panic paths, branch-specific leaks, concurrency call site
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `203cc5e676b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `abffcf72047f` · [字段定义](../../DATASET.md)*

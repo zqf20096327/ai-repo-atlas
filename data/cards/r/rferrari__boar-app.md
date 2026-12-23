@@ -2,9 +2,9 @@
 
 ⭐ 48 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
-**手机端离线 AI 研究助手，答案附来源引用**
+**手机离线运行的开源 AI 研究助手，回答附来源引文**
 
-运行在 Android 手机上的开源离线研究助手：内置语言模型（基于 llama.cpp，Kotlin 原生实现）与本地知识库，可在无网络状态下回答问题，每条答案附带可点开的来源引用（Wikipedia、知识包、本地文档）。无需账号、服务器或 Google Play Services，数据不出手机。安装方式为下载 APK 或从源码构建；支持插件扩展（计算器、PDF 生成、事实核对等），另有 iOS/macOS 独立仓库。
+BOAR 是一个在手机本地运行的开源研究助手：内置语言模型（llama.cpp 推理）与可选的 Wikipedia 知识库（344 MB 至 13.1 GB），在无网络环境下回答问题，并为每条答案标注可点开的来源段落（Wikipedia、知识包、用户自己的 PDF）。无账号、无服务器、不依赖 Google Play Services，问题不离开手机。Android 版以 Kotlin 原生实现，MIT 许可；iOS/macOS 版在独立仓库。支持插件扩展（计算器、PDF 生成、事实核查等）与 USB 离线装机流程。
 
 ## 筛选速览
 
@@ -20,25 +20,28 @@
 
 ## 能力要点
 
-- 离线运行：语言模型与知识库均在手机本地，飞行模式下可回答
-- 每条答案附来源引用，可点开查看原文段落
-- 知识包可选：英语/葡萄牙语 Wikipedia，344 MB 至 13.1 GB 多种规模，含主题包
-- 插件系统：内置计算器、Designer（手机端绘图）、Guard（数字自检）等可开关工具
+- 完全离线运行：模型与知识库下载后无需任何连接
+- 每条回答附来源引文，可点开原文段落核对
+- 支持添加用户自己的 PDF/文档并在本地检索
+- 插件系统（计算器、Designer 画图、Press 转 PDF、Guard 核查矛盾等）
 
 ## 适用场景
 
-- 无网络环境（航班、野外、断电）下查阅资料并提问
-- 在手机上对自己的 PDF 和文档做本地问答
-- 需要答案可溯源核验的离线研究场景
+- 飞行、野外、断网等无网络环境下查询资料
+- 在不联网的手机上阅读和检索 Wikipedia 与自己的文档
+- 需要可核对出处的本地问答
+- 为从未联网的手机通过 USB 完成离线安装
 
 ## 场景标签
 
-`科研工具` `文档问答` · 领域:知识与检索
+`文档问答` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11:  AI that works when the internet doesn't.
-> L22: Ask anything, anywhere: on a plane, deep in the backcountry, in a blackout. BOAR puts a
+> L12:  An open-source research assistant that runs on your phone and shows where every answer came from.
+> L23: language model and a whole library on your phone, answers in airplane mode, and shows you the
+> L26: - **Private by design.** No account, no server, no Google Play Services. Your questions never
 > L35: - **Open source.** Native Kotlin on llama.cpp, MIT
 
 ## 星数曲线
@@ -55,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0a93ee0ad1ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `58ac6f83a7bf` · [字段定义](../../DATASET.md)*

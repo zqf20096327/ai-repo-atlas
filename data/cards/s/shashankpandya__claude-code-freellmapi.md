@@ -2,9 +2,9 @@
 
 ⭐ 40 · PowerShell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · [官网](https://shashankpandya.github.io/claude-code-freellmapi/) · 个人维护
 
-**让 Claude Code 经 FreeLLMAPI+LiteLLM 运行的配置指南仓库**
+**用免费 LLM 提供商运行 Claude Code 的安装配置指南**
 
-文档型仓库：记录如何在 Windows 上搭建 Claude Code → LiteLLM → FreeLLMAPI 的桥接架构。Claude Code 需要 Anthropic 风格请求语义，而 FreeLLMAPI 是 OpenAI 兼容网关，LiteLLM 作为翻译层完成格式转换，请求最终转发到本地/远程模型池。提供 PowerShell 启动脚本、测试提示词、安装/验证/故障排查指南。仓库本身为文档与脚本集合，需另行安装 Python、Node.js 及各组件依赖。
+独立的环境搭建指南与脚本集，非可安装软件包：通过 FreeLLMAPI 本地端点（支持 Docker 一行命令、Compose 或源码安装）聚合多家 LLM 提供商的免费额度，提供路由与故障转移，并以 Anthropic /v1/messages 格式让 Claude Code 直连；文档覆盖 Windows/macOS/Linux 三平台安装步骤、doctor 健康检查脚本、模型路由映射、常见错误排查。README 明确声明与 FreeLLMAPI、LiteLLM、Anthropic 无隶属关系，LiteLLM 为可选前置。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Claude Code→LiteLLM→FreeLLMAPI 三层网关架构文档
-- 提供 combined-startup.ps1 等一键启动脚本与测试提示词
-- 覆盖 Windows 安装、验证与故障排查指南
+- FreeLLMAPI 将多家免费额度聚合到单一本地端点（:3001），带路由与故障转移
+- 以 Anthropic /v1/messages 格式使 Claude Code 直接连接
+- doctor 脚本逐跳检测链路并输出修复提示（PowerShell 与 Shell 两版）
+- 支持 Opus/Sonnet/Haiku 到后端模型的映射路由
 
 ## 适用场景
 
-- 在 Windows 上复现 Claude Code + FreeLLMAPI + LiteLLM 的完整桥接
-- 验证网关转发链路是否正常工作
-- 排查 Anthropic 与 OpenAI 兼容格式之间的转换问题
+- 在 Windows/macOS/Linux 上把 Claude Code 接到免费 LLM 提供商
+- 排查 Claude Code 到本地网关链路的连接报错
+- 为免费模型配置限速与用量预算并选择可用模型
 
 ## 场景标签
 
- · 领域:LLM 基础设施/兼容性桥接
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: LiteLLM acts as the translation layer between the Anthropic-style client and the OpenAI-compatible gateway.
-> L24: This repository provides a complete guide for setting up Claude Code with FreeLLMAPI and LiteLLM as a compatibility
-> L43: 2. **LiteLLM**: Acts as a compatibility bridge, translating requests from Claude Code to a format that FreeLLMAPI c
+> L16: FreeLLMAPI stacks the free tiers of many LLM providers behind one local endpoint, with routing and failover. It als
+> L25: This repo is an independent **setup guide with scripts**: it is not an installable package or a Claude "skill" zip,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `6e6a8f48cb9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `497a19c40aca` · [字段定义](../../DATASET.md)*

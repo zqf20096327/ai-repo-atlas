@@ -1,10 +1,10 @@
 # samouraiworld/awesome-mistral
 
-⭐ 51 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 组织维护
+⭐ 51 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/samouraiworld/awesome-mistral) · 个人维护
 
-**Mistral AI 生态资源目录：模型、工具与项目的社区清单**
+**面向 AI 工程师与开发者的 Mistral 生态资源策展清单**
 
-面向 AI 工程师、研究者和开发者的 Mistral 生态社区维护清单，收录官方资源、模型家族、开发者工具与社区项目。条目按官方/社区/实验性标注，记录模型许可证（Apache 2.0、Modified MIT、Ecosystem Open-Weight License 等）、上下文长度、API 价格与退役日期，并定期编辑审查（目标每周，最长不超过 31 天），附维护流程与安全政策。清单声明收录不构成 Mistral AI 官方背书，且注明部分仓库已归档。
+独立社区维护的 Mistral AI 生态目录，收录官方与社区资源：模型家族（API 与开源权重）、开发工具、文档与产品更新。按官方/社区/实验性三类标注条目，标注 star 数快照与发布日期；提供模型许可证说明（Apache 2.0、Modified MIT、Ecosystem Open-Weight License 及其收入门槛条款）、退役时间表与定期审校机制（目标每周，最长间隔 31 天），并附审计、维护流程与安全政策文档。收录不构成 Mistral AI 背书。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按官方/社区/实验性三类组织条目的目录
-- 记录各模型许可证、上下文长度与 API 价格
-- 追踪模型退役日期与许可条款变化
-- 定期编辑审查并附维护流程与安全政策
+- 覆盖模型目录、API 定价、许可证类型与退役日期的结构化快照
+- 区分开源权重可本地部署与托管 API 服务两类可用性
+- 标注 Modified MIT / Ecosystem Open-Weight License 的收入门槛与 MaaS 商业授权要求
+- 定期审校机制：目标每周更新，最长不超过 31 天
 
 ## 适用场景
 
-- 查找接入 Mistral 模型的官方与社区工具
-- 对比 Mistral 各模型的许可证与部署选项
-- 了解模型退役日期与迁移去向
+- 为项目选型 Mistral 模型时查询许可证与退役时间表
+- 查找 Mistral 官方与社区的开发工具和示例资源
+- 评估模型本地部署所需的 GPU 配置与推理路径
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: > A curated list of awesome resources, tools, libraries, and projects for the Mistral AI ecosystem.
-> L5: An independent community directory of Mistral AI models, developer tools, research and product updates. Mistral publ
 > L7: Curated for AI engineers, researchers and developers. Inclusion does not imply endorsement by Mistral AI or compatib
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `0a670aaaada2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d6b6a9dbe709` · [字段定义](../../DATASET.md)*

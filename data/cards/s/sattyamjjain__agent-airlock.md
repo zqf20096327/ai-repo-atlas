@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://airlock.sattyamjjain.in) · 个人维护
 
-**给 AI agent 工具调用加参数校验与安全防护的 Python 库**
+**AI agent 工具调用的进程内校验防护层**
 
-以装饰器形式在进程内检查 AI agent 的每次工具调用：Pydantic V2 严格模式校验参数、剥离未声明的幽灵参数，拒绝时返回带 fix_hints 的结构化错误供模型重试。内置 RBAC、速率限制、文件路径校验、网络出口控制、PII 掩蔽、审计日志及 MCP 相关 CVE 防护等层级，另有不可逆动作审批（人工确认、审批台账、EffectGuard 防重复执行）。支持 19 个框架的适配器模块，Python 3.11+，Apache 2.0 许可。
+以单个 Python 装饰器形式拦截 LLM agent 的工具调用：Pydantic V2 严格模式参数校验、剥离签名外参数（ghost args）、结构化错误携带 fix_hints 供模型重试。后续门控层涵盖 RBAC/限速/成本预算的授权、文件路径与网络出口隔离（E2B/Docker/Modal 沙箱）、PII 与密钥脱敏及 JSONL 审计日志，并为 stdio 注入、SSRF 等 MCP CVE 提供专用守卫。面向为 Python 工具与 MCP 服务器、编码 agent 接入防护的开发者，需 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个装饰器接入：严格模式校验、幽灵参数剥离、带 fix_hints 的自愈重试
-- 分层防护：验证/授权/隔离/脱敏/MCP CVE 防护
-- 沙箱执行支持 E2B、Docker、Modal 与本地后端
-- 为 19 个框架提供 23 个适配器模块（LangChain、OpenAI Agents SDK、Anthropic 等）
+- 单装饰器集成：严格校验、幽灵参数剥离、自愈式 fix_hints 重试
+- Validate/Authorize/Isolate/Sanitize/MCP guards 五层门控链
+- 23 个适配器模块覆盖 LangChain、OpenAI Agents SDK、Anthropic 等 19 个框架
+- 不可逆动作控制：审批升级、审批账本（内存/SQLite）与 EffectGuard 幂等保护
 
 ## 适用场景
 
-- 拦截模型发送的错误类型或伪造参数的工具调用
-- 为 MCP server 防护 shell/安装器参数注入与已知 CVE
-- 对高风险工具调用加入人工审批与防重复执行保障
-- 对工具输出做 PII/密钥掩蔽并留存审计日志
+- 拦截模型发送的错误类型或编造参数的工具调用
+- 为 MCP 服务器加防护，阻止 shell/安装器注入类 CVE 攻击路径
+- agent 执行敏感工具前引入人工审批与幂等保护
+- 对工具输出做 PII/密钥脱敏并保留审计日志
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: ### An in-process contract layer for AI agent tool calls
-> L44: @Airlock()
-> L198: **Adapter-shipped (23)** modules for 19 frameworks: LangChain (`integrations/langchain.py`),
+> L170: The decorator is **in-process**: not a proxy, a gateway or a sidecar. It runs inside the
+> L194: ## Framework support
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `e4629d868258` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `987b619150bc` · [字段定义](../../DATASET.md)*

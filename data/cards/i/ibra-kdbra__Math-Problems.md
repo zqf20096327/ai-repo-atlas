@@ -2,9 +2,9 @@
 
 ⭐ 54 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
 
-**33 个计算数学可视化的多语言项目合集**
+**36 个计算数学可视化项目合集：混沌、分形、加密与优化算法实现**
 
-一个结构化的计算数学探索仓库：33 个项目分布在混沌与动力系统、分形几何、人工生命、数值线性代数、数论、密码学、优化、离散数学等主题，使用 C/C++/Python/JavaScript/Java/Go 实现。每个项目带 project.yaml 清单，索引自清单生成；提供 mp.py 任务脚手架统一列出、查依赖、构建测试与运行项目。Release 附 Windows/macOS/Linux 可执行包，docs 站点提供浏览器内运行的 explorer。
+收录 36 个用 C/C++/Python/JavaScript/Java/Go 实现的计算数学项目，按动力系统与混沌、分形几何、复杂系统与人工生命、数值方法、数论、密码学、优化搜索等主题组织；每个项目带 project.yaml 清单，索引由清单生成。提供发布页预编译包（Windows/macOS/Linux）、docs 站浏览器内 explorer、以及 mp.py 任务脚本统一执行 list/deps/ci/run。部分项目需 CMake/Make 构建，浏览器类项目无依赖。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 33 个项目覆盖混沌、分形、人工生命、密码学、优化等 10 个数学主题
-- mp.py 脚手架统一执行 list/deps/ci/run 工作流
-- 每个项目提供多平台 release 可执行包与浏览器内 explorer
-- 项目索引自 project.yaml 清单自动生成
+- 36 个项目覆盖混沌、分形、人工生命、密码学、元启发优化等主题
+- mp.py 脚本统一列出、装依赖、构建测试和运行各项目
+- release 附 Windows/macOS/Linux 预编译包，docs 站提供浏览器内运行页面
+- 项目含 AES/SHA-256/RSA 的 C11 实现与后量子 KEM 基准对比
 
 ## 适用场景
 
-- 学习洛伦兹系统、Mandelbrot 集等动力系统与分形的数值实现
-- 浏览混沌游戏、Particle Life、Lenia 等人工生命模拟
-- 参考 AES、RSA、后量子密码基准等密码学算法实现
-- 获取萤火虫算法、多目标蝙蝠搜索等元启发式优化器代码
+- 学习洛伦兹系统、Mandelbrot 集等混沌与分形系统的可视化实现
+- 查看 AES、RSA、后量子密码的参考实现与性能基准
+- 跑元启发优化算法（萤火虫、花授粉、多目标蝙蝠）做实验
+- 按清单逐个构建和冒烟测试各数学项目
 
 ## 场景标签
 
- · 领域:科学计算/数学可视化
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25: This repository is a structured exploration of computational mathematics: 33 projects in C, C++, Python,
-> L26: JavaScript, Java and Go, grouped below by the area of mathematics they explore. Every project has a
-> L41: python3 scripts/mp.py list                    # every project, its status and build system
+> L25: This repository is a structured exploration of computational mathematics: 36 projects in C, C++, Python,
+> L43: python3 scripts/mp.py ci lorenz-attractor     # build, test and smoke-run it
+> L54: |**Chaos Equations** `Math_Chaos/Chaos-Equations`|Iterates random two-dimensional quadratic maps whose coefficients
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `97a7bd2a609b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `667073a71863` · [字段定义](../../DATASET.md)*

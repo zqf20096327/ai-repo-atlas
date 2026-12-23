@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/forge-town/ordine) · [官网](https://ordine.ai) · 组织维护 · 中文 README
 
-**AI Agent 优先的工作编排框架：定义 DAG 流水线由 agent 执行**
+**多智能体工作流编排框架：DAG 流水线+任意 agent 执行器**
 
-TypeScript 编写的开源 AI Agent 编排框架：将操作定义为带类型的原子任务，组合成 DAG 流水线，可选择任意 AI agent（Claude、GPT、Gemini 或自建 agent）或脚本执行器运行；内置代码质量自动化插件，支持后台任务跟踪（进度与 traces）及通过插件扩展对象类型与领域工作流。以 monorepo 源码形式提供，通过 bun 安装依赖并运行 app 与 API server。当前处于 Preview 阶段，API 与数据模型在 beta 前可能变更。
+TypeScript 编写的 AI Agent 优先工作编排框架：将类型化操作组合成 DAG 流水线，由 Claude、GPT、Gemini 或自研 agent 或脚本执行器运行，内置后台任务追踪（实时进度与 trace）、插件扩展机制与代码质量内置插件。提供 npm 一键安装（需 Docker 运行 PostgreSQL）、源码开发（bun）两种路径，并自带 stdio MCP 服务器与 Codex CLI/Claude Code/OpenCode 安装器，默认安全策略区分读/可逆写/不可逆删除。当前处于 Preview 阶段，API 可能变动。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ TypeScript 编写的开源 AI Agent 编排框架：将操作定义为带类型�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@ TypeScript 编写的开源 AI Agent 编排框架：将操作定义为带类型�
 
 ## 能力要点
 
-- 操作组合为 DAG 流水线，agent 作为主要运行时
-- 执行器可插拔：Claude/GPT/Gemini/自建 agent 或脚本
-- Jobs 跟踪后台执行进度与 traces
+- 类型化操作组合成 DAG 流水线，agent 作为主要运行时
 - 插件机制扩展对象类型、操作与领域工作流
+- 内置 stdio MCP 服务器，支持 Codex/Claude Code/OpenCode 一键接入
+- 后台任务实时进度与 trace 追踪
 
 ## 适用场景
 
-- 把代码质量检查等重复流程定义为可复用的流水线
-- 让任意 AI agent 按编排好的 DAG 工作流自动执行任务
-- 以插件形式接入自有业务领域的操作类型
+- 把分散的自动化脚本编排成多步骤流水线
+- 让编码 agent 通过 MCP 操作编排任务
+- 代码质量或数据处理的自动化流程搭建
 
 ## 场景标签
 
-`工作流自动化` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: The open-source AI Agent first work orchestration framework.
 > L21: Ordine is an **AI Agent first work Orchestration framework** that lets you define typed operations, compose them in
-> L23: No more scattered scripts. No more babysitting agent runs. Define your workflow once as a pipeline — then let Claud
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2a80d837a9e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8819858d1e71` · [字段定义](../../DATASET.md)*

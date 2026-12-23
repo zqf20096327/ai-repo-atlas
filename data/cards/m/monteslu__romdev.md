@@ -2,15 +2,15 @@
 
 ⭐ 58 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/monteslu/romdev) · [官网](https://romdev.org) · 个人维护
 
-**让编码代理构建、运行、调试复古游戏 ROM 的 MCP 工具服务器**
+**让编码 Agent 构建、运行、调试复古主机游戏工具的 MCP 服务器**
 
-romdev 是一个工具服务器，通过 MCP 和普通 HTTP 暴露 38 个工具，供编码代理或人工使用：用 WebAssembly 编译的各平台工具链（cc65、SDCC、RGBDS、SGDK 等）构建复古主机游戏，用 libretro WASM 模拟器核心运行、截图、读写内存，并提供逆向工程（断点、反汇编）、静态/匹配反编译（Rizin/Ghidra WASM 版）与性能测量。覆盖 28 个平台。所有组件经 npm 分发，无需额外安装。工具也可由人工或脚本直接调用。
+以 MCP 与普通 HTTP 暴露 38 个工具的服务器，供编码 Agent（或人工/脚本）构建、运行、调试、逆向与重编译复古主机游戏，覆盖 PICO-8 在内的 29 个平台及 wasmcart、jsgame 运行时。所有编译器（cc65、SDCC、RGBDS、SGDK 等）、libretro 模拟器核心、Rizin/Ghidra 分析引擎均以 WebAssembly 形式随 npm 分发，无其他安装项；npx 一条命令启动，需 Node 24+，跨 Linux/Windows/macOS 运行。部分平台（DOS、PSP、PS2 等）以按需插件下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ romdev 是一个工具服务器，通过 MCP 和普通 HTTP 暴露 38 个工具�
 
 ## 能力要点
 
-- 38 个 MCP/HTTP 工具覆盖构建、运行、逆向、反编译、测量
-- 各平台编译器与模拟器核心以 WebAssembly 经 npm 分发
-- 支持 28 个平台，含按需插件（DOS/PSP/PS2/NDS/Saturn 等）
-- 字节级可重建反汇编与逐帧验证的静态反编译
+- 通过 MCP/HTTP 暴露 38 个工具：构建、资源编码、模拟器步进截图、内存读写、断点与反汇编
+- 编译器与 libretro 核心、Rizin/Ghidra 全部以 WebAssembly 经 npm 分发，无额外安装
+- 静态重编译 NES/SNES/GB/GBA/Genesis 等 ROM 为 wasmcart，并逐帧校验与参考核心的差异
+- 支持 splat 式 N64/PS1 匹配反编译工作流（m2c、permuter、全 ROM 字节校验）
 
 ## 适用场景
 
-- 让编码代理帮我从零开发 Game Boy 或 NES 家brew游戏
-- 修改现有 ROM 并重新注入压缩资源
-- 对老游戏做反编译与逐帧差异定位
-- 在终端上用 SDL 窗口试玩代理正在构建的游戏
+- 让编码 Agent 帮我为一台复古主机写并调试 homebrew 游戏
+- 修改现有 ROM（romhack），做内存搜索、断点与字节精确重建反汇编
+- 对 N64/PS1 游戏做匹配反编译，逐条指令比对原编译器输出
+- 以脚本或人工方式直接调用工具做模拟器步进、截图与逆向分析
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:游戏开发/复古游戏工具链
 
 ## 证据(README 行号)
 
 > L5: romdev is a tool server that lets a coding agent (or you) build, run, debug, reverse-engineer and recompile retro co
-> L41: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
-> L61: The tools work just as well called by hand or from scripts.
+> L43: romdev exposes 38 tools over MCP and plain HTTP. Each tool is a verb with an operation axis, such as `memory({op:'s
+> L64: The tools work just as well called by hand or from scripts.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c93dd6351efc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f4478bd3fe58` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · JavaScript · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rmellis/open-publisher) · [官网](https://openpublisher.app) · 个人维护
 
-**免费的桌面排版应用，替代 Microsoft Publisher 做印刷设计**
+**面向设计者的免费开源桌面排版软件，替代 Microsoft Publisher**
 
-WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的免费替代品，覆盖 300 DPI 打印引擎、小册子拼版、名片多联排印裁切线等印刷输出工具。内置 280+ 可编辑多图层模板、129 个可变字体、200+ SVG 形状、3403 张剪贴画，并支持导入编辑 PDF 与 .pub/.doc/.docx 文件。v5 新增 AI Studio：提示生成页面版式与 SVG 矢量、FLUX.1 光栅图像生成，无需注册或 API key。分发覆盖 Windows/macOS/Linux/FreeBSD 安装包与浏览器版；桌面版为混合架构，启动需联网，离线使用需克隆仓库本地运行。
+基于 NW.js/Electron 的 WYSIWYG 桌面出版应用，支持从零创建或导入编辑 Microsoft Publisher (.pub 1995-2021)、PDF、Word (.docx) 文件，提供 280+ 多层模板、700+ 背景主题、129 个可变字体、文字环绕与多栏排版引擎，可导出 384 DPI 印刷 PDF 或矢量文本 PDF。内置 AI Studio 支持自然语言生成布局、FLUX.1 位图与 SVG 矢量图，无需注册或 API key。提供 Windows/macOS/Linux/FreeBSD 安装包及浏览器 PWA 版本；桌面版采用混合架构，启动时需联网加载工作区，完全离线需克隆仓库本地运行。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@ WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的免费替代品，
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 300 DPI 打印引擎与多联排印、小册子拼版、裁切线
-- 导入并编辑 PDF 与 .pub/.doc/.docx 文件
-- AI Studio 提示生成版式与 SVG，FLUX.1 图像生成，无需注册或 API key
-- 280+ 多图层模板、129 个可变字体、3403 张剪贴画
+- 导入并编辑 .pub/.pubx（1995-2021）、PDF（本地处理）、.docx/.xlsx 文件
+- 内置 AI Studio：自然语言布局生成、FLUX.1 图像与 SVG 矢量，无需 API key
+- 280+ 多层可编辑模板、129 可变字体、214 WordArt 样式、13 种界面语言含阿拉伯语 RTL
+- 384 DPI 印刷导出、 booklet 拼版、多联卡片裁切标记、矢量文本与可点击链接 PDF
 
 ## 适用场景
 
-- 设计宣传单、小册子、名片、海报等印刷材料
-- 打开并继续编辑旧版 Microsoft Publisher 的 .pub 文件
-- 需要 300 DPI 精确打印输出与裁切线的印刷场景
+- 设计传单、手册、名片、海报并直接印刷输出
+- 恢复和编辑旧的 Microsoft Publisher .pub 文件
+- 在浏览器或平板（iPad/Android）上做排版设计
+- 生成课堂练习册、字谜、宾果卡等活动物料
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ WYSIWYG 桌面出版应用，定位为 Microsoft Publisher 的免费替代品，
 
 ## 证据(README 行号)
 
-> L25: Open Publisher is a WYSIWYG (What You See Is What You Get) desktop publishing application built as a free alternati
-> L119: |**AI Studio & Assistant**|Prompt-driven page layouts and scalable SVG vectors via a 7-node AI cluster, FLUX.1 ras
+> L33: Open Publisher is a free, open-source (GNU GPL v2) WYSIWYG desktop publishing application built as a modern alterna
+> L133: |**Free AI Studio & Tablet Touch**|Built-in **AI Studio** (natural-language layouts, FLUX.1 raster images, and SVG
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ad55fbee0151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9ccaafafee09` · [字段定义](../../DATASET.md)*

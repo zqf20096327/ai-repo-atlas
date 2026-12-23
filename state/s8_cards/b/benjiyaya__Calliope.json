@@ -1,1 +1,82 @@
-{"fn": "benjiyaya/Calliope", "sha": "246bbe9034b0", "source": "readme", "identity": {"one_liner": "本地优先的故事转视频工作室：连接自建 ComfyUI 生成影片", "review": "Calliope 是一个本地运行的故事转视频工作室：用户输入故事想法，系统生成含节拍、角色、地点的故事线，撰写逐场景剧本并拆分为镜头片段，通过驱动用户自己的 ComfyUI 安装逐片段生成视频，最后用 ffmpeg 拼接、交叉淡入与响度归一化导出成片。项目数据存于 SQLite、媒体存于本地文件夹。依赖 Python 3.11+、Node.js、运行中的 ComfyUI 与 OpenAI 兼容 LLM 端点。提供时间线剪辑器、3D 分镜预览，以及通过工具操作全流程的对话式生产 Agent。", "highlights": ["从故事线、剧本、镜头拆分到逐片段视频生成的四阶段流水线", "通过 Comfy SDK 驱动用户自装的 ComfyUI，任务队列可配置并发/轮询/重试", "时间线剪辑器支持裁剪、变速、转场、配音/BGM/字幕并经 ffmpeg 渲染导出", "对话式 Agent 按角色分配 LLM，经沙盒工作区与数据库校验操作项目"], "use_cases": ["把一个故事想法本地生成为带转场和字幕的成片", "在时间线上对自动拼接的剪辑做修剪、调色和配乐后再导出", "用自建 ComfyUI 工作流为角色和场景批量生成参考图", "通过对话让生产 Agent 代为执行创建项目、写剧本、排队渲染等操作"]}, "filters": {"ai_role": "ai-native", "license_risk": "permissive", "deploy": "desktop", "model_dep": "local-ok", "hardware": null, "install_friction": "medium", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": "https://youtu.be/JcGqt3DYn6c", "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["AI视频生成", "ComfyUI", "本地优先", "视频编辑", "Agent"], "domain": "AI 视频/内容创作工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": ["ollama"]}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L3: Calliope is a local-first story-to-video studio. You type a story idea; Calliope drafts a storyline with beats, characte", "L26: - An OpenAI-compatible LLM endpoint — local (LM Studio, Ollama, etc.) or hosted", "L95: - **Video:** each clip gets rendered by a **Generate** pass that queues a job on ComfyUI with the right prompt and refer"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-23", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "benjiyaya/Calliope",
+ "sha": "246bbe9034b0",
+ "source": "readme",
+ "identity": {
+  "one_liner": "本地优先的故事转视频工作室：连接自建 ComfyUI 生成影片",
+  "review": "Calliope 是一个本地运行的故事转视频工作室：用户输入故事想法，系统生成含节拍、角色、地点的故事线，撰写逐场景剧本并拆分为镜头片段，通过驱动用户自己的 ComfyUI 安装逐片段生成视频，最后用 ffmpeg 拼接、交叉淡入与响度归一化导出成片。项目数据存于 SQLite、媒体存于本地文件夹。依赖 Python 3.11+、Node.js、运行中的 ComfyUI 与 OpenAI 兼容 LLM 端点。提供时间线剪辑器、3D 分镜预览，以及通过工具操作全流程的对话式生产 Agent。",
+  "highlights": [
+   "从故事线、剧本、镜头拆分到逐片段视频生成的四阶段流水线",
+   "通过 Comfy SDK 驱动用户自装的 ComfyUI，任务队列可配置并发/轮询/重试",
+   "时间线剪辑器支持裁剪、变速、转场、配音/BGM/字幕并经 ffmpeg 渲染导出",
+   "对话式 Agent 按角色分配 LLM，经沙盒工作区与数据库校验操作项目"
+  ],
+  "use_cases": [
+   "把一个故事想法本地生成为带转场和字幕的成片",
+   "在时间线上对自动拼接的剪辑做修剪、调色和配乐后再导出",
+   "用自建 ComfyUI 工作流为角色和场景批量生成参考图",
+   "通过对话让生产 Agent 代为执行创建项目、写剧本、排队渲染等操作"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-native",
+  "license_risk": "permissive",
+  "deploy": "desktop",
+  "model_dep": "local-ok",
+  "hardware": null,
+  "install_friction": "medium",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": "https://youtu.be/JcGqt3DYn6c",
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "AI视频生成",
+   "ComfyUI",
+   "本地优先",
+   "视频编辑",
+   "Agent"
+  ],
+  "domain": "内容生成",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [
+   "ollama"
+  ],
+  "scenario_tags_v2": [
+   "video-generation",
+   "image-generation"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3: Calliope is a local-first story-to-video studio. You type a story idea; Calliope drafts a storyline with beats, characte",
+   "L26: - An OpenAI-compatible LLM endpoint — local (LM Studio, Ollama, etc.) or hosted",
+   "L95: - **Video:** each clip gets rendered by a **Generate** pass that queues a job on ComfyUI with the right prompt and refer"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-23",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

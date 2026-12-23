@@ -2,9 +2,9 @@
 
 ⭐ 51 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hardenedlinux/SonicBoom) · [官网](https://hardenedvault.com/sonicboom/) · 组织维护
 
-**C++/CUDA 编写的本地 LLM 推理编译器与 OpenAI 兼容服务器**
+**C++/CUDA 编写的本地 LLM 推理与训练运行时，提供 OpenAI 兼容服务**
 
-以 C++ 与 CUDA 从头实现的推理栈，经稳定 C ABI 暴露，以 GNU Guile 为一等语言，推理过程不涉及 Python 解释器或 pip/wheel。加载 GGUF 模型，支持投机解码、LoRA 微调、词表裁剪与量化，通过 GNU Artanis 提供 OpenAI 兼容 API 服务器；支持将专家权重从宿主内存流式加载以在 8 GB 显卡上运行 35B 参数模型。声明投机解码开关输出位级一致，并附基准测试复现脚本。
+以 C++ 与 CUDA 从零编写、通过稳定 C ABI 暴露、以 GNU Guile 为一等语言的 AI 编译器与运行时，编译为单一 .so。支持读取 GGUF 模型进行文本生成、投机解码、图像/视频/TTS 多模态生成，以及 LoRA/全量微调到 GGUF 量化的训练管线；boom serve 提供 OpenAI 兼容 API。面向希望在本地 NVIDIA GPU 上运行与训练模型的开发者。限制：仅支持 Linux x86-64，需自备 CUDA 13.0 运行时、Guile 3.0.9+ 与 guile-json，批量执行尚未覆盖。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- C++/CUDA 实现并以稳定 C ABI 暴露，Guile 为一等语言，无 Python 依赖
-- 加载 GGUF 模型，覆盖 LoRA 微调、合并、词表裁剪、量化到评估的完整流水线
-- 内置 OpenAI 兼容 API 服务器（GNU Artanis），共享前缀自动复用
-- 专家权重可从宿主内存流式加载，在 8 GB 卡上运行 35B-A3B 模型
+- 单一 libsonicboom.so 覆盖推理、多模态生成与确定性训练
+- 投机解码开启与否输出逐位一致，支持种子采样可复现
+- boom serve 提供 OpenAI 兼容 API，自动复用共享前缀
+- VRAM 自适应分层驻留，8 GB 卡上流式运行 35B 参数专家模型
 
 ## 适用场景
 
-- 在消费级 NVIDIA GPU 上本地运行 GGUF 量化 LLM
-- 为使用 OpenAI API 的写作工具提供本地推理后端
-- 复现与上报跨引擎基准测试数据
+- 在本地 NVIDIA GPU 上运行 GGUF 模型做对话与代码编辑
+- 通过 OpenAI 兼容接口把本地模型接入现有客户端
+- 在消费级显卡上生成图像与视频并控制显存占用
+- 对 ChatML 数据做 LoRA 微调并量化为 GGUF
 
 ## 场景标签
 
-`推理引擎` `模型量化` `微调` `模型评测` · 领域:评测与运维
+`推理引擎` `模型量化` `微调` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L17: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
-> L21:  SonicBoom: fast, exact and lean. The stack runs from Guile, C or an OpenAI-compatible server through one libsonicb
+> L6: **An optimized AI compiler. No Python. One `.so`.**
+> L16: SonicBoom is written from the ground up in C++ and CUDA, exposed through a
+> L240: ### Serve an OpenAI-compatible API
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2a18334209d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `89ef6e015eac` · [字段定义](../../DATASET.md)*

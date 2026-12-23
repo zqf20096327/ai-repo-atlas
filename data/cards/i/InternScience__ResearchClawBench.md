@@ -2,9 +2,9 @@
 
 ⭐ 290 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/InternScience/ResearchClawBench) · [官网](https://internscience.github.io/ResearchClawBench-Home/) · 组织维护
 
-**评测 AI agent 独立完成科研任务的基准（40 任务）**
+**评测 AI agent 独立完成科研任务能力的基准**
 
-ResearchClawBench 是一个衡量 AI coding agent 能否独立完成科学研究的基准：agent 在给定数据与任务说明的沙箱工作区中自主写代码、绘图并产出研究报告，随后由 LLM 评审按专家标注的加权 rubric（含文本与图像判据）对照原论文逐项打分。覆盖 10 个学科 40 个真实任务，内置 Claude Code、Codex CLI、OpenClaw 等多种 agent 支持，并提供 Flask + 原生 JS 的实时流式界面与排行榜。前端依赖较轻。
+ResearchClawBench 是一个面向自动化科研的 agent 基准：给定由已发表论文整理出的科学工作区与任务指令，评测 AI coding agent 能否独立完成从数据探索、编写分析代码到产出研究报告的完整科研流程，再由 LLM 依据专家标注的加权 rubric（checklist）对照原论文评分。内置支持 Claude Code、Codex CLI、OpenClaw、ResearchClaw 等 agent，允许一行配置接入自定义 agent；提供实时流式 Web UI 与 rcb-eval 命令行评测工作流，结果发布在排行榜，任务通过 Hugging Face 提交。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ResearchClawBench 是一个衡量 AI coding agent 能否独立完成科学研究
 
 ## 能力要点
 
-- 两阶段流水线：自主科研 + 同行评审式 LLM 评分
-- 40 个来自已发表论文的真实任务，专家标注 rubric 与数据集
-- 内置支持 Claude Code、Codex CLI、OpenClaw、ResearchClaw 等多种 agent
-- 50 分=复现论文，70 分以上=超越论文
+- 40 个真实科研任务，覆盖 10 个学科，数据集来自已发表论文并由领域专家标注
+- 两阶段流程：自主研究 + 同行评审式评分，50 分表示复现原论文、70+ 表示超越
+- Agent 无关设计：内置 Claude Code、Codex CLI、OpenClaw 等，自定义 agent 一行接入
+- 轻量依赖：Flask + 原生 JS 的实时流式 UI
 
 ## 适用场景
 
-- 测评自己的 agent 在真实科研任务上的自主研究能力
-- 为实验室筛选适合自动化科研的 agent 与 LLM 组合
-- 向社区提交任务与结果参与排行榜
+- 衡量 AI agent 在真实科研任务上的独立研究能力
+- 为自研科研 agent 提交结果并与其他 agent 对比
+- 按学科与 rubric 细项分析 agent 产出的研究报告
 
 ## 场景标签
 
-`编码 Agent` `模型评测` `科研工具` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L18: ResearchClawBench is a benchmark that measures whether AI coding agents can **independently conduct scientific rese
 > L47: - **Agent-agnostic.** Ships with built-in support for Claude Code, Codex CLI, ARIS Codex, OpenClaw, Nanobot, EvoSci
-> L114: ResearchClawBench operates in two distinct stages:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d47e3272521f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5b49184c758f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 78 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
-**把故事文本变成分镜、静帧与 AI 视频片段的本地桌面应用**
+**把故事转成分镜、静帧和 AI 视频片段的本地应用**
 
-基于 Flask 的本地应用，在浏览器中使用，把一个故事拆分为场景（beats）、生成对白（默认印地语，每段约 10 秒）、用 Qwen-Image 2.1/P-H3/Ideogram 生成静帧，再经 ComfyUI 的 MiniMax H3 工作流或 fal.ai 云服务生成视频片段并拼接成片。内置选角照片一致性、服装计划、180 度轴线规则与镜头规划，导出 SRT 字幕和 DaVinci Resolve EDL。写作模型可选 Ollama（离线）、Gemini 或 OpenAI 兼容 API；图形渲染可在本机 ComfyUI 或云端之间混搭，无强显卡时可用云方案。作者仅在 Windows 上测试过。
+一个运行在自己电脑上、通过浏览器使用的 Flask 应用：读取故事后由 LLM 写手切分场景、撰写对白（默认印地语）、生成图像提示词，再用 ComfyUI 本地工作流或 fal.ai/Ideogram 云服务生成静帧与 MiniMax H3 视频片段，最后拼接成片并导出 EDL/.srt 供 DaVinci Resolve 使用。支持角色一致性（照片参考、服装计划、180 度轴线规则）、草稿预渲染与风险提示。提供 Windows 安装包、便携 zip 与源码运行；Mac/Linux 仅作者自测过 Windows。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 故事→beats→对白→静帧→视频片段→成片的完整流水线
-- 写作模型支持 Ollama 离线、Gemini 或 NVIDIA/OpenAI 兼容 API
-- 本机 ComfyUI（MiniMax H3 工作流）或云端 fal.ai 渲染可选
-- 角色照片与服装计划保持跨场景一致性，导出 EDL 供 DaVinci Resolve
+- 写手 LLM 可选 Ollama（离线）、Gemini 或 NVIDIA/OpenAI 兼容服务
+- 视频片段通过 ComfyUI 本地 MiniMax H3 工作流或 fal.ai 云端生成
+- 角色/服装/机位/构图一致性机制与镜头连续性检查
+- 导出剪辑包（片段、EDL、镜头表）至 DaVinci Resolve
 
 ## 适用场景
 
-- 在自己的电脑上把小说或剧本转成 AI 分镜短片
-- 没有强显卡时用云服务生成视频片段和静帧
-- 为角色生成风格一致、服装固定的连环画面
-- 导出片段与镜头清单交给剪辑软件继续制作
+- 把一个故事完整制作成短片
+- 无高性能显卡时用云端方案试做影片
+- 离线环境下用 Ollama + ComfyUI 生成分镜与视频
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L5: Your story -> beats -> dialogue -> stills -> MiniMax H3 clips (ComfyUI or fal.ai) -> one finished film.
 > L21: Clapboard itself is a small app that runs on your computer and opens in your browser. The writer can be Ollama (off
-> L14: - **Makes the video clips** with a MiniMax H3 workflow in ComfyUI, then joins them into one film.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3d11d38fba25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6bf4a59ba4bd` · [字段定义](../../DATASET.md)*

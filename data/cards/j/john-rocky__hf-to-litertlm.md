@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/john-rocky/hf-to-litertlm) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**把 Hugging Face 开源 LLM/VLM 转换为端侧 LiteRT-LM 文件的转换器**
+**把 Hugging Face 开源模型转换为 LiteRT-LM 端侧格式**
 
-将开放权重的 Hugging Face 大模型与视觉语言模型转换为可在 Android/iOS/macOS/Windows/Linux 上由 LiteRT-LM 运行时加载的 .litertlm 文件。除通用转换路径外，还覆盖说话人分离、语音合成（Kokoro）、OCR 检测识别等模型的路由；支持 LoRA/PEFT 微调自动合并、int8/int4 量化、GPU retrofit 复合包，并对每个转换执行八题问答或文本续写校验，输出 lock 文件可复现校验。已发布 123 个转换，附手机与 Mac 上的实测解码速度表。
+一个开源权重转换工具：将 Hugging Face 上的 LLM/VLM checkpoint 转为可在 Google LiteRT-LM 运行时上加载的 .litertlm 文件，目标平台覆盖 Android、iOS、macOS、Windows、Linux。README 发布了 124 个已完成的转换及实测速度数据，支持聊天、推理、视觉、OCR、语音转写与翻译等任务的模型。转换后自动做质量校验（对比生成结果）、提供 lock 文件字节级复核，并可通过 PyPI 的 uvx 命令一行完成转换；gated、remote-code 和预量化仓库会被拒绝并说明原因。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条命令完成 HF 模型到 .litertlm 的转换（uvx hf-to-litertlm）
-- 支持 LoRA/PEFT 自动合并与 float32/int8/int4 量化配方
-- 内置质量门：8 题问答校验、lock 文件字节级复现校验
-- 已发布 123 个转换，附手机/Mac 各后端的解码速度实测表
+- uvx hf-to-litertlm <org>/<model> 一行命令从 PyPI 运行转换
+- 已发布 124 个转换，附手机与 Mac 上的 decode 速度实测数据
+- 转换后自动对比 8 个测试问题/续写结果做质量校验，lock 文件可字节级复核
+- 支持 int8/int4 量化及 GPU composite bundle 输出
 
 ## 适用场景
 
-- 把开源模型部署到 Android 或 iOS 应用中做端侧推理
-- 将微调后的 LoRA 权重转成可在手机上运行的包
-- 为端侧选型查询各模型在手机 GPU/NPU 上的实测速度
+- 为 Android/iOS 应用寻找或请求已转换的端侧模型文件
+- 把自己微调的模型转成手机可运行的 .litertlm 格式
+- 查看各开源模型在手机 CPU/GPU/NPU 上的实测推理速度
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: Convert open-weight Hugging Face LLMs and VLMs into `.litertlm` files for Google's LiteRT-LM runtime (Android, iOS, 
 > L51: uvx hf-to-litertlm <org>/<model>
-> L71: `convert.py` handles finetunes of Qwen3.5, LFM2.5, MiniCPM5, granite-4.0-h, Falcon-H1 and Nemotron-H, and every den
+> L79: ## Converted models
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `860beb572e2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2157b8016d5d` · [字段定义](../../DATASET.md)*

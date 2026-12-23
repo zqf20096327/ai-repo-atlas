@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
-**面向 Ascend NPU 的 megakernel 编程框架，供模型开发者使用**
+**昇腾 NPU 上的 MegaKernel 编程框架，加速 MoE 训练**
 
-HyperMulticore 是华为 Ascend NPU 上的 megakernel 开发框架，将多个计算与通信操作组织到同一次 kernel 执行中：设备侧管理任务依赖、减少独立 kernel 启动、提供计算与通信重叠的细粒度调度。开发者通过计算图或任务组装描述执行过程，也可经 PyTorch 接口接入已有组件。当前组件含 MegaMoE（专家并行前向/反向）、MegaGate（文本与视觉 token 专家路由）、MegaMHC（四路残差流混合归一化）及时间线、张量快照诊断工具。运行要求 Linux、Ascend NPU、Python ≥3.10 与 Torch/torch-npu、CANN 及驱动，Apache 2.0 许可。
+面向 Ascend NPU 的 MegaKernel 编程框架，将计算与通信合并到单次 kernel 启动中，使不同核心可并发处理不同数据块。提供 PyTorch 组件（MegaGate、MegaMoE、MegaMHC）覆盖专家路由、专家计算与残差流混合，核心机制包括算子的计算与调度分离、融合后的逐位一致（bitwise）校验、可替换激活算子等组件，以及通过复制繁忙专家实现负载均衡的 HotReplica。从 PyPI 安装，需 Linux、Ascend NPU、CANN 与 torch-npu 环境；文档多为中文。
 
 ## 筛选速览
 
@@ -13,32 +13,34 @@ HyperMulticore 是华为 Ascend NPU 上的 megakernel 开发框架，将多个�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MegaMoE 支持专家并行的分发、计算、汇合的前向与反向
-- 设备侧任务依赖管理与计算通信重叠调度
-- PyTorch 接口接入已有模型组件
-- 任务时间线与张量快照诊断工具
+- 单次 kernel 启动内合并计算与通信，跨核心调度与同步
+- 提供 MegaGate/MegaMoE/MegaMHC 等 PyTorch 组件，替换 native_experts 即可接入
+- BF16 MegaMoE 与 NativeExperts 逐位一致（八卡 BF16 测试）
+- HotReplica 通过在空闲 NPU 上复制繁忙专家动态均衡负载
 
 ## 适用场景
 
-- 在 Ascend NPU 上开发 MoE 模型的 megakernel 实现
-- 将已有 PyTorch 组件接入融合的 kernel 执行流程
-- 采集任务时间线与张量快照排查性能与精度问题
+- 在昇腾 SuperPoD 上做 MoE 大模型低精度训练加速
+- 用 PyTorch 组件替换现有 MoE 层的专家计算部分
+- 开发新的 MegaKernel 时复用算子并自动处理跨核调度
+- 排查多核执行问题（时间线与张量值诊断）
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L5: HyperMulticore 是面向 Ascend NPU 的 megakernel 编程框架，用于将多个计算与通信操作组织到同一次
-> L8: 开发者可以通过计算图或任务组装描述执行过程，也可以通过 PyTorch 接口将已有组件接入模型。
+> L13: HyperMultiCore is a MegaKernel programming framework for Ascend NPUs. It combines computation and communication
+> L17: while other tokens are still in transit. HyperMultiCore provides PyTorch components for
+> L25: - ⚡ **Faster MegaKernel development.** Build a new MegaKernel by composing compute and communication tasks,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `75df9ff72c4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1b15df70443d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · 推送 2026-12-22 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
 
-**LLM 对抗式多轮辩论基准与 Bradley-Terry 排行榜**
+**面向研究者的 LLM 辩论质量对抗式多轮基准与排行榜**
 
-该仓库提供一个 LLM 辩论质量评测基准：同一辩题双方换边各辩一次，由三个不同模型家族组成的评审团判定胜负与分差，并用 Bradley-Terry 方法汇总为排行榜。当前快照包含 78 个模型版本、5,824 场对阵、11,648 场辩论。附价格-性能对比、评审一致性统计（评审对平均一致率 64.5%）以及参赛模型自评与独立评审团差异的自审研究。面向研究者与选型者提供排名与成本数据。
+该仓库提供一项测量大语言模型在对抗性多轮辩论中表现的基准：每场对阵中两个模型就同一动议正反方各辩一次（换边对抗），由三个独立评审模型判定胜负与分差，使用 Bradley-Terry 评分汇总为排行榜。内容覆盖 76 个模型版本、5,969 场对阵、683 个话题，附价格-性能对比、评审一致性分析与模型自评偏差研究。README 以结果展示与评测方法说明为主，未见安装运行说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同辩题换边对阵设计，缓解立场偏差
-- 三模型评审团判分，Bradley-Terry 相对评分排行
-- 包含每场辩论平均成本的价格-性能分析
-- 参赛模型匿名自评与独立评审团的偏差对比研究
+- 换边对抗机制：同一动议双方各辩一次，削弱立场偏差
+- 三评审独立打分，Bradley-Terry 评分生成排行榜
+- 评审一致性分析与模型自评（self-judging）偏差研究
+- 辩论成本-性能对比表（每场辩论平均费用）
 
 ## 适用场景
 
-- 查看各模型在对抗式辩论任务上的相对排名
-- 按价格-性能比选择适合辩论/论证场景的模型
-- 了解模型自评与第三方评审的偏差程度
+- 查看各模型在辩论任务上的评分排名
+- 了解评审模型之间的一致性差异
+- 比较不同模型单场辩论的成本与表现
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # LLM Debate Benchmark: Adversarial Multi-Turn Argument Under Opposition
 > L3: This benchmark measures how well large language models perform in adversarial, multi-turn debates across a wide rang
-> L5: Each matchup runs twice on the **same motion with sides swapped**. A three-model judge panel decides each debate's w
+> L5: In each matchup, two models debate the **same motion twice, switching sides**. Three judges independently pick a win
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ffe95c226079` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2698105e1dad` · [字段定义](../../DATASET.md)*

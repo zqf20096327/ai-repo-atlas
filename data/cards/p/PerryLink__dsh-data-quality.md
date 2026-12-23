@@ -2,9 +2,9 @@
 
 ⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-data-quality) · [官网](https://www.npmjs.com/package/dsh-data-quality) · 个人维护 · 中文 README
 
-**DeepSeek Harness 数据质量插件：为 agent 提供确定性画像/清洗/核查**
+**面向 DeepSeek Harness 用户的数据质量插件：画像、清洗、核查与报告**
 
-面向 DeepSeek Harness 的社区插件，注册 data_profile/data_clean/data_verify/data_report 四个确定性工具，读取工作区 CSV/TSV/JSON/JSONL（含 .gz 与可选 Office 格式），计算行列统计、缺失/重复、DAMA 六维计分卡，并按声明式规则执行清洗与核查。每次运行把报告持久化到 data_quality 存储域并返回 reportKey 供回查引用数字。所有计算为 harness 进程内纯 TypeScript，零网络、零凭据、零模型调用；安装需通过 dsh plugin 命令，可选消费 ctx.dataQuality 服务。
+为 DeepSeek Harness 提供确定性数据质量能力的社区插件：4 个专用工具（data_profile/data_clean/data_verify/data_report）、/data-quality 斜杠命令、data-quality-workflow 技能与 ctx.dataQuality 服务接口。所有统计、去重、schema 契约核查与六维 DAMA 计分在宿主进程内以纯 TypeScript 完成，异常问题附带原始行证据，支持导出离线 HTML 报告。原生读取 CSV/TSV/JSON/JSONL 及 .gz，文件规模受 maxRows 与 maxFileSizeMB 上限约束；accuracy 维度在无 schema 契约时保持未判定。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四个确定性工具：数据画像、声明式清洗、核查规则与指标期望、报告回读
-- 可追溯报告：reportKey 回查每个数字，verifyCitations 校验引用一致性
-- 零网络、零凭据、零模型调用、零原生编译的进程内纯 TypeScript 计算
-- 支持 schema/行业预设契约、gzip 输入输出与可选 OfficeKit 桥
+- 六维 DAMA 计分卡（完整性/唯一性/有效性/一致性/时效性/准确性）纯 TypeScript 确定性计算
+- 多格式数据接入：CSV、TSV、JSON、JSONL 及 .gz，可经 ctx.officeKit 读取 Office 工作簿
+- verifyCitations/compareReports 服务：核验文本引用数字、追踪清洗前后质量变化
+- 带证据行样本的离线 HTML 报告与 Web UI 结构化工具卡片
 
 ## 适用场景
 
-- 在 agent 会话中对工作区 CSV 数据做画像与质量评分
-- 按声明式规则清洗脏数据并保留逐规则审计日志
-- 核查模型报告中引用的数字是否与数据集快照一致
-- 渲染离线 HTML 质量报告供交付存档
+- 对工作区 CSV/JSON 数据生成画像与 DAMA 质量评分
+- 按 schema 契约核查数据合规性并执行规则化清洗
+- 在研报输出前核验正文统计数字与底层数据一致
+- 对比清洗前后的数据质量指标变化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: 面向 DeepSeek Harness 的确定性数据质量插件：四个工具（画像/清洗/核查/报告）、schema 契约与质量门禁、可追溯报告、离线 HTML、命令与可选 Web 卡片，全部围绕 harness 进程内的纯 TypeS
-> L98: |外联与供应链|零网络、零凭据、零模型调用、零遥测；零原生 C++ 编译依赖|
+> L23: `dsh-data-quality` 是面向 DeepSeek Harness 的确定性数据质量插件。所有统计、去重、schema 契约核查与六维 DAMA 计分均在宿主进程内以纯 TypeScript 完成，避免模型心算表格数据
+> L82: DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.22.3 || >=26.13.1` · 协议 `harness-profile` · 许可证 `Apache-2.0`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `5d6f42aa0e9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e54e0685a720` · [字段定义](../../DATASET.md)*

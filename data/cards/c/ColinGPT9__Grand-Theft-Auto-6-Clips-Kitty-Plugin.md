@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ColinGPT9/Grand-Theft-Auto-6-Clips-Kitty-Plugin) · 个人维护
 
-**GTA 直播流高光片段检测插件，供 Clips Kitty 生成竖屏剪辑**
+**GTA 直播流高光片段检测的 Clips Kitty 插件**
 
-Clips Kitty 桌面应用的插件（版本 0.5.3，MIT 许可），作为 Gaming 检测器替换内置高光查找：读取 Clips Kitty 生成的直播转录文本，结合画面与声音变化，识别追逐、碰撞、特技、任务完成、角色扮演场景与对话笑点，并排除流水账与致谢内容。通过 Clips Kitty Marketplace 安装，或从 GitHub 仓库手动安装；经 Ollama 调用宿主已有的本地模型复核挑选结果并建议台词，无本地模型时回退到内置规则。插件只读取视频与转录，无网络访问；渲染与发布由 Clips Kitty 完成。GTA VI 实机画面未经测试。
+面向 Clips Kitty 桌面应用的 GTA V/VI 直播高光检测插件：读取主播转录文本并结合画面与声音变化，挑选追逐、事故、任务胜利、角色扮演等时刻，生成带前情与反应的垂直片段，并用本地 AI 模型复核挑选结果和建议对话。通过 Clips Kitty Marketplace 安装，仅支持 Gaming/Reaction 模式，无网络访问，渲染与发布由主应用完成。GTA VI 实机玩法未经测试。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Clips Kitty 桌面应用的插件（版本 0.5.3，MIT 许可），作为 Gaming
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 基于直播转录文本与画面/声音变化的高光片段挑选，保留前后语境不截断句子
-- 通过 Ollama 使用宿主已有本地模型复核挑选并建议台词，可配置指定模型名
-- 无本地模型时回退到内置规则运行，无需额外下载模型
-- 可调参数：分数阈值、片段数上限、启用类别、角色扮演开关等
+- 基于转录文本与画面/声音变化检测 GTA 高光时刻（追逐、事故、任务、角色扮演等）
+- 复用 Clips Kitty 内经 Ollama 的本地模型复核挑选并建议对话，无本地模型时退回内置规则
+- 插件仅读取视频与转录，无网络访问；渲染、导出与发布由 Clips Kitty 完成
+- 提供 min_score、lead_in、enabled_categories 等可调参数及挑选报告
 
 ## 适用场景
 
-- 把 GTA 直播 VOD 自动切出高光竖屏片段
-- 给直播录像中的追逐、任务、角色扮演场景配台词建议
-- 开发者通过 Clips Kitty SDK 本地测试自定义检测插件
+- 从 GTA 直播 VOD 自动生成短视频高光片段
+- 发布到 Twitch、YouTube Shorts、TikTok、Instagram Reels 的素材筛选
+- 为直播录像附加字幕、布局与剪辑流程
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Clips Kitty 桌面应用的插件（版本 0.5.3，MIT 许可），作为 Gaming
 
 > L3: **Finds the best moments in your GTA 6 (and GTA 5) streams and turns them into
 > L53: - **AI model:** nothing extra. The plugin uses the local AI model you already
+> L72: The plugin reads what you say on stream (the transcript Clips Kitty makes) and
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `269dba164f60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bfb7f05f5a79` · [字段定义](../../DATASET.md)*

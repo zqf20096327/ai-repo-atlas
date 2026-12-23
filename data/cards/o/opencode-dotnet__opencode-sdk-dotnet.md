@@ -2,9 +2,9 @@
 
 ⭐ 48 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
 
-**.NET 开发者访问 opencode 服务器的类型化 HTTP SDK**
+**.NET 开发者接入 opencode HTTP API 的类型化 SDK**
 
-非官方的 opencode HTTP API 类型化 .NET 客户端，封协议版本为 OpenCode 2.x。功能包括启动或连接 opencode 服务器、向会话发送 prompt、流式读取回复、响应 agent 权限请求、查看回合的文件变更。覆盖全部 HTTP API 与 5 条 WebSocket 中的 3 条，提供依赖注入扩展包、类型化请求/响应与异常、System.Text.Json 源生成（无反射，声明 AOT 兼容）。限制：事件流无重放、实验性 API 需显式 opt-in、仅支持 NuGet 最新版本。
+非官方的类型化 .NET 客户端，面向 opencode 服务器的 HTTP API（OpenCode 2.x）——即 TUI、桌面、Web UI 等前端共用的接口。支持启动私有服务器进程或连接已有服务器，向会话发送提示、流式读取模型回复、回应 agent 的权限请求，并查看一轮变更。通过 NuGet 分发两个包（核心 SDK 与依赖注入扩展包），含四个可运行示例程序；覆盖除一个已弃用操作和三条 WebSocket 连接外的全部 API。版本号跟随上游 opencode 的 pin 发布节奏，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 pin 版本的完整 opencode HTTP API 及 3 条 WebSocket 连接
-- 四种连接模式：私有服务器/已有服务器/后台服务/CLI 共享服务
-- 类型化响应与异常，JSON 走 System.Text.Json 源生成，net10.0/net11.0 声明 AOT 兼容
-- playground 含 QuickStart、Blazor 仪表盘、Generic Host Worker、Native AOT CLI 四个示例应用
+- 类型化请求/响应与类型化异常，默认抛错或 NoThrow 返回声明性 API 错误
+- 四种连接模式：私有服务器、已有服务器、CLI 共享的后台服务、CLI 所选服务器
+- System.Text.Json 源生成、无反射，声明 IsAotCompatible
+- 四个可运行示例：QuickStart、HQ 仪表盘、Worker 守护服务、Native AOT CLI
 
 ## 适用场景
 
-- 在 C# 程序中向 opencode 会话发送 prompt 并流式读取回复
-- 构建本地仪表盘监控会话并响应 agent 的权限请求
-- 把 prompt 调用接入 CI 步骤或托管服务
+- 在 C# 程序中向 opencode 会话发送提示并流式读取回复
+- 为 opencode 构建本地仪表盘以监控会话和处理权限请求
+- 把 opencode 调用嵌入 CI 步骤（按退出码判定）
 
 ## 场景标签
 
- · 领域:开发工具/SDK
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A typed .NET client for the opencode server: the HTTP API
+> L8: that every opencode front-end (TUI, desktop, web UI, plugins) uses. From C#, you start a server or
 > L10: agent's permission requests, and see what a turn changed. The SDK speaks the OpenCode 2.x API.
-> L95: The SDK covers the whole opencode HTTP API at the pinned version, and three of its five WebSocket
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `097a28dc171d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `91e7d5b6321d` · [字段定义](../../DATASET.md)*

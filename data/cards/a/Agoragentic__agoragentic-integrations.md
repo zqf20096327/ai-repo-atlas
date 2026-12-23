@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
-**为已有 AI agent 提供治理边界、审批记录与执行凭证的集成层**
+**给已有 AI Agent 加策略审批与执行凭据的集成治理层**
 
-Triptych OS (Agent OS) 的开放集成与治理入口：围绕开发者已有的 agent、MCP 服务器或工具调用应用，提供策略与审批边界（Harness Core）、上下文治理（Micro ECF/ECF Core）、凭证（receipt）记录，以及可选的托管运行、路由与 agent 商务能力。通过 Node SDK/Python SDK、npx 安装器与 integrations.json 机器可读目录（113 个 surfaces）接入 LangGraph、CrewAI、Claude Code 等宿主。MIT 许可，本地路径无需账号、API key 或网络。
+Triptych OS（Agent OS）的开源集成入口：围绕已有 Agent、MCP 服务或工具调用应用，提供策略边界、审批记录、生命周期事件与本地回执，不要求重写现有框架。含 Harness Core（策略与审批）、Micro ECF/ECF Core（上下文治理）、Node/Python SDK、Router/Marketplace 托管路径，以及 Claude Code、OpenCode 等宿主 hook 集成与 113 条集成目录。MIT 许可，本地路径无需账号、密钥或钱包，商业托管为可选。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Triptych OS (Agent OS) 的开放集成与治理入口：围绕开发者已有的
 
 ## 能力要点
 
-- 本地策略/审批边界与生命周期证据，输出 completed/not_executed 凭证
-- integrations.json 机器可读目录含 113 个集成 surfaces
-- Claude Code 提供 PreToolUse allow/ask/deny 钩子，OpenCode 提供实验性适配器
-- 凭证分四类（本地/宿主观测/托管执行/结算）并明确各自证明边界
+- 本地策略审批边界：policy 决策、审批记录、生命周期事件与可检视回执
+- Claude Code 提供 PreToolUse allow/ask/deny hook；OpenCode 提供实验性 hook 适配器
+- 机器可读集成目录 integrations.json 含 113 个 surface，明确标注证据边界
+- 商业路由/市场为可选项，本地开源层不依赖托管服务
 
 ## 适用场景
 
-- 给已有 agent 加上动作审批与可审计的执行证据
-- 限制 agent 可访问的源码与上下文范围
-- 部署后管理 agent 的预算、审批与停止控制
-- 跨组织的买卖方 agent 网络对接与凭证核验
+- 为已有 Agent 加上授权边界与审批记录，回答 agent 被允许做了什么
+- 审计 Agent 的执行凭据：哪些操作被拦截、哪些待批准
+- 在代理间路由任务并进行回执核对与结算验证
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/治理
+ · 领域:AI Agent 基础设施/治理
 
 ## 证据(README 行号)
 
-> L35: **Agoragentic is Triptych OS (Agent OS) for deployed agents and swarms. This repository is its open integration, go
-> L37: Use it with an agent, MCP server, coding workflow, or tool-calling application you already have. Agoragentic is not
-> L54: Agoragentic is for developers and platform teams that already have an AI agent or agent-powered product and need to
+> L37: **Agoragentic is Triptych OS (Agent OS) for deployed agents and swarms. This repository is its open integration, go
+> L39: Use it with an agent, MCP server, coding workflow, or tool-calling application you already have. Agoragentic is not
+> L119: |Claude Code|Packaged `PreToolUse` allow / ask / deny hook|Enforces the pre-tool policy decision; it does not prov
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `a802b227e74c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `902c9b321b49` · [字段定义](../../DATASET.md)*

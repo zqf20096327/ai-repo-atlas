@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
-**为 Claude Code 与 Codex 用户提供的多会话管理桌面应用**
+**为多会话运行 Claude Code/Codex 代理的跨设备桌面协调端**
 
-面向同时运行多个 Claude Code 与 Codex 会话的开发者的开源桌面应用，支持 Mac 与 Windows。提供 Map 视图展示各 Space 内会话状态（工作中/等待回复/空闲），Spaces 按根文件夹组织会话与独立账号，Wall 支持最多 12 个会话并排。AJournal 按项目保存笔记供用户与 agent 共同读取；Proactive 层提示被遗忘或未完成的工作，需用户确认后才发送。手机可通过浏览器访问同一会话，端到端加密。需要已安装并登录 Claude Code。
+Real 是面向 Mac 与 Windows 的开源应用，供同时运行多个 Claude Code 与 Codex 会话的开发者使用。它将所有会话集中在一个窗口：Map 视图按 Space/项目/会话展示谁在工作、谁等待回复；聊天保持原生会话，终端与 VS Code 可打开同一会话；iPhone 端经端到端加密访问同一会话。Space 支持独立账号（含 Anthropic 兼容 API 接入 DeepSeek、Kimi、GLM、Qwen 等）；AJournal 提供代理可读的按项目笔记，Proactive 层默认关闭、经用户确认后才发送。限制：Claude Code 与 Codex 为已验证代理，Mac 源码构建需未开源的 ctx。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Map 视图展示各会话状态，Wall 支持 12 个会话并排显示实时终端
-- Spaces 为每个工作目录提供独立的 Claude Code 与 Codex 账号
-- AJournal 语音笔记自动转录并拆分 attaching 到项目
-- Proactive 层提示未完成工作，发送前需用户 Yes 确认
+- Map/Wall 视图集中管理多个代理会话，最多 12 个聊天并排
+- 同一会话跨 Mac 终端、VS Code、iPhone 浏览器访问，端到端加密中继
+- Space 支持独立账号与 Anthropic 兼容 API（DeepSeek/Kimi/GLM/Qwen）
+- AJournal 项目笔记与语音转写；Proactive 默认关闭需用户确认
 
 ## 适用场景
 
-- 同时管理数十个 Claude Code 与 Codex 会话
-- 通过手机回复 agent 提出的问题
-- 用笔记与白板向 agent 传达任务背景
+- 同时运行多个 Claude Code/Codex 会话并跟踪各自状态
+- 在手机上回复代理提出的问题
+- 为不同客户/项目隔离独立的代理账号与工作目录
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **Real** is a free, open-source app for Mac and Windows, for people who run many Claude Code and Codex sessions at
-> L34: You need Claude Code installed and signed in, and
-> L97: Real is a Node server (four dependencies, no framework), a React UI and a Swift shell. CONTRIBUTING.md
+> L59: also run on another provider with an Anthropic-compatible API, such as DeepSeek, Kimi, GLM or Qwen: add it with its
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dacf50d97f47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e5e0eae5e49d` · [字段定义](../../DATASET.md)*

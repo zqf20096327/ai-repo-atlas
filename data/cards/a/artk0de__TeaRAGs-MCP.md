@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/artk0de/TeaRAGs-MCP) · [官网](https://artk0de.github.io/TeaRAGs-MCP/) · 个人维护
 
-**为 AI 编码代理提供代码库语义索引与图导航的 MCP 服务**
+**为 AI 编码 agent 提供代码库语义索引与图导航的 MCP 服务**
 
-以 MCP 服务器形式向编码代理提供五层索引：语义索引、代码调用图、Git 轨迹、架构检测与命名词汇分析。代理可从自然语言问题出发定位实现，追查调用关系、影响范围、共同变更与作者归属信号，并用 review_changes 检查命名与架构边界。默认全本地运行，嵌入模型经 Ollama 提供，云嵌入为可选项；Qdrant 首次使用时自动下载启动。npm 全局安装，需 Node.js 24+。
+TeaRAGs 以 MCP 接口向编码 agent 提供代码库情报层：语义索引按任务描述定位实现，代码图追踪调用关系与传递影响，Git 历史提供修复占比、共变与所有权信号，另有架构检测器与项目词汇分析。默认全本地运行，Qdrant 首次使用自动下载启动，云嵌入为可选项。经 npm 全局安装，需 Node.js 24+ 与 Ollama 拉取本地代码嵌入模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 语义检索与代码调用图索引组合：先按含义找代码，再按关系导航
-- Git 轨迹信号：提交历史、bug 修复占比、影响范围、作者归属与共同变更检测
-- 架构检测与项目词汇分析，输出命名/边界评审结果
-- 经 MCP 服务于 Claude Code、Codex、Cursor 等客户端，默认全本地
+- 语义索引 + 代码图 + Git 轨迹五层能力，统一 MCP 接口
+- 默认全本地运行，云嵌入可选，Qdrant 自动下载启动
+- 传递影响分析、共变检测、reviewer 候选识别等仓库情报工具
+- 提供 Claude Code、Codex、Cursor 等 MCP 客户端的接入说明
 
 ## 适用场景
 
-- 让编码代理按任务描述直接定位可复用的实现
-- 改动前核查调用方与传递性影响范围以制定验证计划
-- 评审变更时检查命名是否符合项目既有词汇与架构边界
-- 为受影响代码自动推荐熟悉该区域的评审人
+- 让编码 agent 按自然语言找到可复用的实现及其调用方
+- 改代码前评估影响的传递范围并生成验证计划
+- 自动识别熟悉相关代码的 reviewer 候选
+- 检测代码库中的结构性问题与命名不一致
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Codebase Intelligence layer for AI coding agents
-> L8:  Trajectory Enrichment-Aware RAG · served over MCP · local by default
-> L26: changes for review. Fully local by default; cloud embeddings are optional.
+> L23: **🔬 TeaRAGs is a microscope for your codebase.** It gives coding agents
+> L40: Connect your agent: setup instructions for Claude Code, Codex,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fa4fea1135dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b9e195bd3bfc` · [字段定义](../../DATASET.md)*

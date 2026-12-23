@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jefkine/zeta-learn) · [官网](https://zeta-learn.com/) · 个人维护
 
-**给研究者与学生的 numpy 极简机器学习原型库**
+**基于 numpy 的极简 Python 机器学习库，面向研究者与学生**
 
-基于 numpy 与 matplotlib 构建的 Python 机器学习库，提供 Keras 风格 Sequential API，覆盖 PCA、K-Means、CNN、RNN/GRU/LSTM、自编码器、GAN、回归等模型，附可运行示例目录。2.1 版加入 MultiHeadAttention、TransformerBlock 及 GPT（decoder-only 文本生成）与 encoder-decoder Transformer 模型。梯度支持手写 backward 与 tape 自动微分两种模式（ZTLEARN_DIFF 切换），权重可存取 .npz 文件。torch 仅作为可选 CPU 后端。定位面向研究者与学生理解机器学习算法。
+zeta-learn 是构建在 numpy 与 matplotlib 之上的 Python 机器学习库，目标是让模型原型搭建快速直观，作为研究者与学生的学习资源。提供 Keras 风格的 Sequential API，支持密集、卷积、池化、循环（RNN/GRU/LSTM）、注意力与 Transformer 层，包含 GPT 与编码器-解码器 Transformer 模型；梯度来自手写 backward 或自动微分（manual/auto 两种模式，环境变量或代码切换）；numpy 为默认后端，PyTorch（仅 CPU）为可选第二后端；附带示例目录、基准脚本与模型权重保存/加载（.npz）。要求 Python 3.9+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Keras 风格 Sequential API，含 Parameter/layer 机制与参数命名规则
-- 手写 backward 与 reverse-mode tape 两种微分引擎可切换
-- 支持 GPT 文本生成与 encoder-decoder Transformer（seq2seq 翻译）
-- 权重与优化器状态可存取 .npz 文件，支持续训
+- Keras 风格 Sequential API 与多种层类型（卷积/循环/注意力/Transformer）
+- 手写 backward 与 tape 式自动微分两种求导模式
+- numpy 默认后端，PyTorch（CPU）可选第二后端
+- 示例目录、单元/集成/回归测试套件与基准脚本
 
 ## 适用场景
 
-- 学习机器学习算法的内部实现细节
-- 快速搭建小型神经网络原型
-- 运行手写数字识别、回归、聚类等示例
-- 逐层手写方式构建 Transformer/GPT 模型
+- 为机器学习课程与算法学习实现和运行模型示例
+- 快速原型化小型神经网络并查看逐 epoch 损失与图表
+- 对比 manual 与 auto 微分模式或 numpy 与 torch 后端的训练表现
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:机器学习/深度学习库
 
 ## 证据(README 行号)
 
 > L2: zeta-learn is a minimalistic python machine learning library designed to deliver
-> L19:  - Keras like Sequential API for building models.
+> L5: zeta-learn aims to provide an extensive understanding of machine learning through
+> L23:  - Dense, convolution, pooling, recurrent (RNN, GRU, LSTM), normalisation, attention and transformer layers.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b21fa2ab6da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6398062dd2f0` · [字段定义](../../DATASET.md)*

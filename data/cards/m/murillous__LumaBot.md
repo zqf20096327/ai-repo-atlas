@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/murillous/LumaBot) · 个人维护
 
-**带个性化 AI 助手的 WhatsApp 机器人：贴纸、转录、摘要与提醒**
+**基于 Bridger 的 WhatsApp 机器人：多模型 AI 助手 Luma 伴聊天与贴图**
 
-基于 Bridger 框架（@usebridger/*）和 Baileys 传输构建的 WhatsApp 机器人，以 TypeScript/pnpm 组织，附带 Vite+React 仪表盘。功能包括：AI 对话（Gemini/OpenAI/Claude/DeepSeek 多模型链带 fallback 与 tool calling）、贴纸制作与编辑、音频转录、聊天摘要、提醒、yt-dlp 链接下载、PDF 合并等。核心机制是插件体系：ai provider 各占一个插件，密钥经仪表盘加密存入 SQLite；运行时需 Node 24+、pnpm、PATH 中的 FFmpeg 与 yt-dlp，首启用 QR 或配对码连接。
+TypeScript 编写的 WhatsApp 机器人，构建于 Bridger 框架之上，本仓库提供 transport（Baileys）、SQLite 存储与 Luma 插件。功能包括多模型 AI 对话（模型链与 fallback）、贴图制作与 AI 编辑、音频转录、聊天摘要、提醒、链接下载（yt-dlp）、PDF 处理。提供 React/Vite 仪表盘管理插件、密钥、日志、审计与 AI 用量指标；用户/角色/邀请机制，审计日志保留 1 年，联系人标识以假名存储。运行需 Node 24+、pnpm，WhatsApp 经 QR/配对码连接。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- ai 插件提供多 provider 模型链，支持 fallback、tool calling 与原生搜索
-- 贴纸制作/编辑、语音转录、聊天摘要、提醒、链接下载等命令集
-- Vite+React 仪表盘管理模型链、密钥、插件开关、日志与审计
-- Bridger 内核负责插件与传输，本仓库仅组合 bot 组件
+- AI 模型链带 fallback、tool calling 与原生搜索，支持 Gemini/OpenAI/Claude/DeepSeek
+- 贴图制作与 AI 编辑（!sticker/!editar），含音贴与链接转贴图
+- 仪表盘集中管理模型链、插件热加载、日志、审计与 AI 成本指标
+- 对话上下文插件：转录、预算摘要、长期记忆与读取工具
 
 ## 适用场景
 
-- 在 WhatsApp 个人号上部署带人格的 AI 对话助手
-- 群聊中通过指令生成贴纸、转录语音、总结消息
-- 为聊天机器人配置多模型 fallback 与用量成本监控
+- 给 WhatsApp 群聊配置一个可对话、可做贴图的 AI 助手
+- 自动转录语音消息并摘要最近聊天内容
+- 从链接下载视频并转为带声音的贴图
+- 集中管理 AI 密钥、模型 fallback 与用量成本
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `图像视频处理` · 领域:对话与助手
+`聊天机器人` `图像视频处理` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L10: Bot de WhatsApp com a **Luma**, assistente virtual com personalidade: conversa por IA (Gemini,
 > L222: |`ai`|Cadeia de modelos com fallback entre providers, tool calling e busca nativa. Oferece o serviço `ai` e os pon
-> L223: |`ai-google`, `ai-openai`, `ai-anthropic`, `ai-deepseek`|Um provider de IA cada (Gemini, OpenAI, Claude, DeepSeek)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0fa867aebccc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6c6a5931bb51` · [字段定义](../../DATASET.md)*

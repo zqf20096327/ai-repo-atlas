@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bhanuprassad/lifefetch) · [官网](https://bhanupilleti.dev/#projects) · 个人维护
 
-**Rust CLI：估算硬件年龄、游戏与本地 AI 模型运行能力**
+**Rust CLI：估算硬件年龄与可运行的本地 AI 模型**
 
-以 neofetch 风格输出硬件信息的 Rust CLI：读取 Linux/macOS 系统探测数据，按内置 CPU 世代表与 BIOS 日期交叉核对估算硬件出生日期，结合机箱类型的寿命基线与电池实测磨损给出生命周期阶段；`--caps` 模式按 GPU 分项打游戏分辨率档位，并按选定上下文长度估算各模型在 Q4_K_M/Q8 量化下的显存/内存占用与适配判定（GPU/Hybrid/CPU/No Fit）。支持 JSON 输出、多 GPU 同厂商显存池化估算。提供预编译二进制与多种包管理安装方式。
+以 neofetch 风格呈现硬件信息的 Rust CLI：读取 CPU/内存/GPU/电池等硬件数据，对照内置的 CPU 发布日期表与寿命基线（台式 9 年、笔记本 6 年等）估算硬件年代与物理损耗；`--caps` 模式给出游戏分辨率/FPS 档位评分，并按 Q4_K_M/Q8 量化与上下文长度估算本地 LLM 的显存/内存适配判定与带宽估算。支持 Linux 与 macOS，无外部 Rust crate，输出 HUD 或 JSON。模型目录来自内嵌 models.json，可自定义或更新。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 读取 DMI/SMBIOS、sysctl 等系统数据生成硬件时代与磨损报告
-- --caps 按上下文长度估算本地 LLM 量化模型的显存/内存适配判定
-- 同厂商离散 GPU 显存池化估算，含跨卡开销模型
-- 支持 JSON 输出与 Apple Silicon 统一内存预算参数
+- `--caps` 按 Q4_K_M/Q8 与上下文长度输出 LLM 显存适配判定（GPU/Hybrid/CPU/No Fit）
+- 读取 DMI/SMBIOS、sysctl、ioreg 等系统接口，无 sudo、零外部 crate
+- 硬件年代与物理磨损分离估算，含电池健康度与循环数
+- JSON 输出完整 13 档模型目录，目录可自定义或在线更新
 
 ## 适用场景
 
-- 装机或购买前评估本机能否在本地跑某个量化模型
-- 查看老设备的电池磨损与剩余生命周期估算
-- 以 neofetch 风格展示硬件规格与游戏能力档位
+- 买卡/装机前查这套硬件大概能跑哪些本地大模型
+- 看老机器的硬件年代、损耗和还能干什么活
+- 给 llm 选型估算不同上下文长度下的显存/内存占用
 
 ## 场景标签
 
- · 领域:系统工具/硬件评估
+ · 领域:系统工具/硬件信息
 
 ## 证据(README 行号)
 
 > L5: A tiny Rust CLI that reveals your hardware's era, gaming potential and which local AI models it can run. Built for L
-> L106: - **Gaming & Local AI/LLM Capabilities (`--caps`, `--context`)**: Scores gaming resolution/FPS tier and computes p
+> L107: - **Gaming & Local AI/LLM Capabilities (`--caps`, `--context`)**: Scores gaming resolution/FPS tier and computes p
+> L100:  - **Linux**: Reads DMI/SMBIOS (`sys_vendor`, `product_name`, `bios_date`), CPU (`/proc/cpuinfo`), Memory (`/proc/
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4b39fe9d0694` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1dde9b3c1c90` · [字段定义](../../DATASET.md)*

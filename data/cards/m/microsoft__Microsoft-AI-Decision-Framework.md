@@ -2,9 +2,9 @@
 
 ⭐ 112 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/Microsoft-AI-Decision-Framework) · 组织维护
 
-**帮企业选对微软 AI 技术的决策指南框架**
+**帮架构师按业务需求选对微软 AI 技术的决策指南**
 
-基于微软 Cloud Adoption Framework 的决策指南网站，面向需要在设计评审中为技术选型辩护的架构师、技术决策者与工程团队。核心机制包括：三类 AI 需求分桶（员工生产力/产品功能/代码库）、四类商业价值象限、八个渐进式学习模块（能力模型→决策方法→场景→评估→实现模式→技术规格→对比矩阵），并覆盖数据边界、代理身份与权限、治理路径等企业级问题。属于阅读型指南，无需安装运行。
+以网站形式发布的结构化决策指南，面向需要在设计评审中为技术选型辩护的架构师、技术决策者与工程团队。内容将“我们要用 AI”拆为三类对话（员工提效、产品功能、代码交付），提出四类业务价值入口与八个学习模块，覆盖能力模型、九个关键问题、十种需求场景、评估标准与实现模式，并列出微软 AI 产品组合的生命周期阶段、迁移期限与治理路径。阅读路径以分钟计，支持按需跳读。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三类 AI 需求分桶与四类价值象限的选型方法
-- 8 个模块的渐进式学习路径并标注阅读时长
-- 10 种需求场景的推荐技术栈与失效模式
-- 微软 AI 产品组合的对比矩阵与技术规格页
+- 三类 AI 对话（AI for You / AI as a Product / AI for Your Codebase）分桶定位
+- 四类业务价值入口（Four Doors）先行论证预算合理性
+- 八个渐进学习模块，含九个关键问题与十种场景推荐技术栈
+- 明确何时不需要 agent 或不需要 AI 的判定检查点
 
 ## 适用场景
 
-- 为企业 AI 项目选择 M365 Copilot、Copilot Studio 或 Azure AI Foundry
-- 在方案评审前论证自建代理还是采购平台
--  workshop 中引导团队做 AI 技术选型讨论
+- 在立项前判断该选 M365 Copilot 还是 Copilot Studio 还是 Azure 级平台
+- 为设计评审准备技术取舍的论证材料
+- 组织选型工作坊时用可视化框架引导讨论
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4: description: "Comprehensive guide to navigating Microsoft's AI technology portfolio and making informed technology d
-> L79: Choosing a technology is one decision inside a longer loop. Microsoft's Cloud Adoption Framework for AI connects st
+> L27: **This guide exists to prevent false starts.** It gives you a repeatable way of thinking (outcomes, then behaviors,
 > L81: It's written for people who have to defend a choice: **architects, technical decision makers, engineering teams, an
+> L100: |Step|Module|What You'll Learn|Time Investment|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `f95506d6ab73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `71b696abac9c` · [字段定义](../../DATASET.md)*

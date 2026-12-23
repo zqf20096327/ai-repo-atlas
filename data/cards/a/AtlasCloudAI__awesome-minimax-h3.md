@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AtlasCloudAI/awesome-minimax-h3) · 组织维护 · 中文 README
 
-**围绕 MiniMax H3 视频模型的生态资源清单**
+**围绕 MiniMax H3 视频模型的资源清单：权重、量化、LoRA 与工作流**
 
-收录基于 MiniMax H3 开放权重视频模型的资源：官方权重与 API、ComfyUI 节点与工作流模板、vLLM/SGLang/diffusers 服务配方、本地跨平台运行方案、量化版本、Turbo LoRA 加速、缓存与注意力优化、LoRA 训练工具及社区技巧。范围仅限 H3，排除 MiniMax 其他产品线；每条链接经核验并标注日期；维护方自述运营托管 H3 API 服务（已声明利益关联）。
+收录基于 MiniMax H3 开源权重视频模型的生态资源：官方权重与文档、ComfyUI 教程与节点包、vLLM/SGLang/diffusers 服务配方、本地与跨平台推理移植、针对特定 GPU 的优化项目、量化版本（GGUF/NVFP4）、加速 LoRA 与缓存方案、LoRA 训练工具及社区技巧。范围声明仅限 H3、仅收 SFW 内容，每条链接经核验并标注日期；维护方同时运营一家托管 H3 API 的云服务并在清单中披露。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 按官方资源、本地运行、量化、加速、训练等类别组织的链接清单
-- 收录 42.5GB 桌面级打包版与多种 GGUF/NVFP4 量化版本
-- Turbo LoRA 将采样步数从 20 步降至 4–8 步的资源索引
-- 每条链接经活体 API 核验并标注日期
+- 收录官方权重、文档与 API 入口，并跟踪官方社区精选页
+- 覆盖量化版本（GGUF/NVFP4/INT4/INT8）与拆分组件下载
+- 收录 Turbo LoRA 加速、缓存与注意力核优化项目
+- 含 LoRA 训练路径（fal 托管训练器、DiffSynth-Studio、ai-toolkit 等）
 
 ## 适用场景
 
-- 查找 H3 模型的权重、量化版本与下载入口
-- 按自己的 GPU 条件选择合适的本地运行方案
-- 寻找 H3 的 ComfyUI 节点与工作流模板
-- 了解 H3 LoRA 训练的可用工具与参数参考
+- 想在本地 GPU 上跑通 H3 首个视频生成
+- 为低显存显卡挑选合适的量化与打包版本
+- 为 H3 训练自己的风格或能力 LoRA
+- 查找特定硬件（Mac/ROCm/RTX 5090）上的优化方案
 
 ## 场景标签
 
-`视频生成` `精选清单` · 领域:内容生成
+`视频生成` `精选清单` `微调` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # Awesome MiniMax H3
 > L5: > Everything built on top of MiniMax H3 — the open-weight omni-modal video model that generates picture and native a
 > L9: **Scope: H3 only.** MiniMax ships plenty besides H3 — the M-series LLMs, Music, an agent stack with more stars than 
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1478f8ef723b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `690e7d2c67dc` · [字段定义](../../DATASET.md)*

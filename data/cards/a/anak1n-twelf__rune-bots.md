@@ -2,9 +2,9 @@
 
 ⭐ 40 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anak1n-twelf/rune-bots) · 个人维护
 
-**OpenCode Rune 插件：把 agent 变成带记忆与例程的持久化队友**
+**为 OpenCode Rune 提供持久化机器人：连续聊天、记忆与定时任务**
 
-一个 OpenCode Rune 插件，将已有 agent 封装为持久化 bot：为其提供独立会话、持续聊天视图、侧边栏头像（23 个动画形象）、静默记忆和基于 OpenCode Automations 的定时例程。采用薄层设计，不引入第二套运行时、调度器或数据库，配置写入 agent 文件由 Rune 重新加载。支持上下文压缩、任务清单与交接文件。通过复制插件文件夹安装，要求 Windows 或 Linux、Rune 1.22+ 与 Side tabs 布局。
+一个 OpenCode Rune 插件，将 OpenCode agent 封装为持久化 teammate：每个 bot 仍是原生 agent（独立会话、技能与权限），插件为其添加名称、动画头像、单一连续聊天、侧边栏入口、记忆文件与定时例程。设计上不加第二个运行时、调度器或数据库——例程复用 OpenCode Automations，聊天即会话。支持自动压缩上下文、任务清单、handoff 文件，机器人互访工具与可选远程服务器。要求 Windows/Linux 与 OpenCode Rune 1.22+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- bot 即 OpenCode agent：复用其会话、技能与权限，无第二运行时
-- 静默记忆：bot 从对话中学习，隐藏标记不出现在聊天视图
-- 定时例程基于 OpenCode Automations，支持 cron 与 subagent 运行
-- 自动上下文压缩（约 65% 时触发）与 handoff 交接文件
+- 以插件形式为 agent 添加持久记忆与连续聊天，不引入第二运行时或数据库
+- 定时例程复用 OpenCode Automations，支持 cron/周期表达式与 subagent 模式
+- 上下文管理：约 65% 自动压缩、20 项 Open work 清单、handoff 文件交接
+- 两族 MIT 开源动画头像（23 种形状、Plush/Bloub，视线跟随指针）
 
 ## 适用场景
 
-- 给 OpenCode agent 配一个持久头像和连续聊天入口
-- 让 bot 按计划定时执行提示词任务
-- 长任务中自动压缩上下文并交接到新会话
+- 让一个 agent 长期保留上下文与记忆，持续协作
+- 定时向 bot 发送提示词执行例行任务
+- 为团队成员配置带头像和权限的专属 AI 协作伙伴
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Bots turns OpenCode agents into persistent teammates. Each bot is still an OpenCode agent, with its own session,
 > L18: - **No second runtime.** Bots are agents, chats are sessions, routines are OpenCode Automations.
+> L58: Routines are OpenCode Automations created from the panel: **daily**, **weekdays**, **weekly**, **every N hours**,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `16faa44fe0b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0044ba4da11e` · [字段定义](../../DATASET.md)*

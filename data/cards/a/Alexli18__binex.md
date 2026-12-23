@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Alexli18/binex) · [官网](https://alexli18.github.io/binex) · 个人维护
 
-**面向开发者的可调试 AI agent 工作流运行时**
+**本地运行的 AI agent 工作流可调试编排运行时**
 
-Binex 是完全本地运行的 AI agent 工作流编排与调试运行时，提供可视化拖拽编辑器与 CLI 两套操作界面。工作流以 DAG 组织，6 种节点类型（LLM Agent、本地脚本、人工输入/审批/输出、A2A Agent）和 9 种 agentic 模式节点。核心能力集中在“运行之后”的环节：trace 时间线、逐节点成本统计、两次运行的 diff 与 bisect、单节点 replay，以及基于 eval 套件与 golden run 的回归门禁。通过 LiteLLM 接入 40+ 模型提供商，支持 LangChain/CrewAI/AutoGen 适配器与 MCP 服务器，需 Python 3.11+。
+Binex 是一个本地优先的 AI agent 工作流运行时，通过 Web 可视化编辑器（拖拽节点、Visual↔YAML 同步）和 CLI 构建、运行、调试多 agent DAG 流水线。关键机制包括：trace 时间线、运行间 diff 与 bisect、任意节点 replay/resume、artifact lineage 图、YAML 评测套件（含 LLM judge 校准）与成本预算控制。运行记录与产物仅存本地，无遥测；模型经 LiteLLM 接入 40+ 供应商。需 Python 3.11+，提供 pip 与 Docker 两种安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Binex 是完全本地运行的 AI agent 工作流编排与调试运行时，提�
 
 ## 能力要点
 
-- DAG 工作流 + trace/diff/bisect/replay 全链路调试，逐节点成本可见
-- 9 种 agentic 模式节点（critic/debate/reflexion/plan_execute 等）展开为子 DAG
-- eval 套件 + golden-run diff 的回归门禁，可接入 CI
-- 经 MCP server 暴露 10 个工具供 Claude Code/Cursor 等编码 agent 调用
+- 可拖拽的可视化工作流编辑器与 CLI 并存，支持 Visual↔YAML 双向同步
+- trace/diff/bisect/replay 调试链路，支持从任意节点换模型重放
+- YAML 评测套件：trials 通过率、LLM judge 与人工标注校准、CI 集成
+- 本地优先：运行、提示词与输出仅存本机，无遥测，MIT 许可
 
 ## 适用场景
 
-- 本地可视化搭建和调试多 agent 流水线
-- agent 工作流的回归测试与 CI 门禁
-- 对既有 CrewAI/LangGraph 运行做事后 debug 而不迁移代码
-- 按节点预算管控 LLM 调用成本
+- 在本地构建和调试多 agent 流水线，追踪每个节点的输入输出与成本
+- 为 agent 工作流建立回归测试基线，在 CI 中拦截质量退化
+- 比较两次运行的差异并定位首个分歧节点
+- 通过 MCP 将工作流暴露给 Claude Code、Cursor 等编码 agent 调用
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `模型评测` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L44: Binex is an **open-source, fully local** runtime for AI agent workflows. No cloud. No telemetry. No vendor lock-in.
-> L63: LangGraph, CrewAI, and AutoGen are frameworks for **building** agents. Binex is a
-> L240: |`llm://`|LLM via LiteLLM (40+ providers)|
+> L45: Binex is an **open-source, local-first** runtime for AI agent workflows. No Binex cloud, no telemetry, no vendor lo
+> L65: LangGraph, CrewAI, and AutoGen are frameworks for **building** agents. Binex is a
+> L282: |`llm://`|LLM via LiteLLM (40+ providers)|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c174b7ca95a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e631ee9b43d6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qa-aman/claude-skills) · 个人维护
 
-**面向 PM/QA/工程/设计等 19 个职业角色的 Claude Code 技能合集（187 个）**
+**按职位组织的 187 个 Claude Code 技能插件集合**
 
-按职业角色组织的 Claude Code 技能合集，共 187 个技能覆盖 19 个角色（PM、QA、工程师、设计师、DevOps、领导力、销售、市场等），每个技能打包成基于某本书籍或方法论的工作流，可通过 /skill-name 命令触发或由 Claude 自动调用。以 Claude Code 插件形式分发（/plugin marketplace add 一条命令安装，更新经 /plugin update），也可用 install.sh 脚本将单个角色的技能以普通 skills 形式复制到 .claude/skills/，支持全局与项目两种安装范围。
+将 187 个技能按 19 种职位（PM、QA、工程师、设计师、DevOps、领导力等）打包为 Claude Code 插件，每个技能基于某本方法论书籍或框架（如 Shape Up、TDD、SRE），通过 `/role-skills:<skill-name>` 命令触发或由 Claude 自动调用。提供两种安装方式：插件市场一条命令安装并随 `/plugin update` 更新，或脚本将技能复制到 `.claude/skills/` 目录，支持全局与项目两种作用域，按角色选择性安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 187 个技能覆盖 19 个职业角色，每个技能注明所依据的方法论来源
-- 以 Claude Code 插件分发，安装一次后经 /plugin update 获取更新
-- install.sh 脚本支持按角色安装，全局（~/.claude/skills/）与项目两种范围
-- 技能以 /role-skills:<skill-name> 命名空间方式调用
+- 187 个技能覆盖 19 种职位角色，按 `--role` 选择安装
+- 技能以方法论书籍/框架为底本（Shape Up、TDD、SRE、Radical Candor 等）
+- 插件市场一键安装，通过 /plugin update 获取更新
+- 支持全局（~/.claude/skills/）与项目级（./.claude/skills/）两种安装作用域
 
 ## 适用场景
 
-- 给 Claude Code 安装按职业角色的技能，用于写 PRD、测试策略、代码评审等工作流
-- 团队统一安装同一组技能以遵循项目工作约定
-- 按方法论书籍（Shape Up、TDD、SRE 等）查找对应的结构化工作流
+- 给产品团队安装 write-prd、prioritization 等 PM 技能辅助日常文档撰写
+- 为工程团队配置 code-review、write-tests 等 TDD 风格技能
+- 按项目统一团队技能配置，让成员共享同一套工作流
 
 ## 场景标签
 
-`提示工程` `代码审查` · 领域:Agent 开发
+`提示工程` `代码审查` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `43dbc4ee425e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cc9a560e7a25` · [字段定义](../../DATASET.md)*

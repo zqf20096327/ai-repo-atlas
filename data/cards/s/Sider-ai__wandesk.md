@@ -2,9 +2,9 @@
 
 ⭐ 73 · JavaScript · ISC · 推送 2026-12-22 · [GitHub](https://github.com/Sider-ai/wandesk) · [官网](https://wandesk.ai) · 组织维护 · 中文 README
 
-**本地优先的 AI 桌面环境：内置 agent 可为用户编写应用**
+**本地优先的 AI 桌面：内置 Agent 可代写应用**
 
-基于 Electron、React 和 Node.js 内核（node:sqlite）构建的本地桌面，无需账号启动，文件、应用数据、对话与模型设置均存于本机。核心机制：每个应用是一个 Worker 站点，用户可通过 Codex 或 Claude Code 打开应用源码目录，或让内置助手使用 app_source 工具编辑应用，重建后刷新窗口。包含视觉任务流、窗口助手、活动管理器、20 个前端应用和十种界面语言。模型接入采用 BYOK 方式，API key 以明文存于本地 SQLite。
+基于 Electron + Node 22 的本地优先 AI 桌面环境，所有文件、per-app `node:sqlite` 数据与对话保存在本机 `~/.wandesk/`，不依赖云账户。核心机制：单运行时本地内核提供 HTTP/WebSocket API 与按应用隔离的 `<app_id>.localhost` origin；预装 16 个可编辑源码应用，每个应用同时提供 `web/` 产物与 `src/` 源码，可通过内置助手或外部工具修改并热重载重建。模型配置为 BYOK，API key 本地存储。macOS 提供 Apple Silicon 安装包，也可从源码运行。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | ISC |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个应用是 Worker 站点，内置 agent 可通过 app_source 工具为用户编写应用
-- BYOK 方式接入模型端点，key 存储于本地 SQLite
-- 本地优先：无需账号启动，数据保留在本机
-- 视觉任务流、窗口助手、活动管理器与十种界面语言
+- 16 个内置应用均附带可编辑源码，支持修改后热重载重建
+- Electron 原生视觉操作：capturePage + sendInputEvent 驱动桌面，无需屏幕录制/辅助功能权限
+- 任意语言本地应用后端：app.json 声明 server 进程，自动端口分配与反向代理
+- 纯 BYOK 模型配置，预设 OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Ollama
 
 ## 适用场景
 
-- 让内置 AI 助手按需求改写或生成桌面应用
-- 本地管理对话、文件与应用数据而不上传云端
-- 在 Codex/Claude Code 中编辑应用源码后一键重建
+- 让内置 Agent 直接生成或修改桌面应用源码
+- 本地保存文件与对话、不使用云账户的桌面工作环境
+- 用 Python/Go/Rust 等任意语言为应用编写本地后端
+- 通过 Aurora Capsule 让 AI 操控表格等已有应用界面
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: A local desktop built with Electron, React and a Node.js kernel using `node:sqlite`. It starts without an account. F
-> L22: The first launch copies missing app directories to `~/.wandesk/apps/`. An existing directory is left untouched, inc
+> L3: **Open-source, local-first AI desktop OS — Electron + Node 22 + `node:sqlite`, 16 editable apps, and native visual d
+> L17: - **Electron Native Vision Operator**: Pixel-accurate `capturePage` + trusted `sendInputEvent` control with the flo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b7cf554e6dc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `169ab3def5f5` · [字段定义](../../DATASET.md)*

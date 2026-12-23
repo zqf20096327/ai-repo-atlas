@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mrtinkz/ai-charter) · [官网](https://mrtinkz.github.io/ai-charter/) · 个人维护
 
-**通用 AI 宪章与模型认证登记公开站点**
+**通用 AI 治理章程与模型认证公开登记站点**
 
-发布 Universal AI Charter 的公开网站：宪章以披露而非放缓为核心原则，分为 Access & Equity、Governance & Disclosure 等六组条款。提供认证流程——公司通过表单填写训练来源、风险类别、代理决策、意外后果等生成认证 JSON，经 PR 合入仓库后进入可搜索的认证登记表。另含按严重度色彩编码的 hazard placard 类别、博客与 FAQ。基于 React/TypeScript/Vite 构建，通过 PR 贡献认证与新增类别。
+展示 Universal AI Charter 的静态站点：章程按 Access & Equity、Governance & Disclosure、Accountability & Safety 等分节呈现，主张以可验证披露代替放缓 AI 开发。提供 /certify 表单生成模型认证 JSON 文件（含公司、版本、训练来源、代理决策、危害类别等字段），认证文件经 pull request 汇入 src/data/certifications/ 后进入可搜索筛选的 /registry 列表；另含按严重度着色的危害 placard 分类（可经 PR 扩充）、博客与 FAQ。技术栈为 React/TypeScript/Vite。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 六组条款的通用 AI 治理宪章（活文档，随治理需求修订）
-- 表单生成模型认证 JSON 并经 PR 合入可搜索登记表
-- 按严重度色彩编码、开放新增的 hazard placard 类别体系
+- 认证表单生成含训练来源与危害类别的 JSON 认证文件
+- 可搜索、可筛选的认证模型公开登记列表
+- 危害 placard 分类按严重度着色，开放 PR 提案扩充
+- AI 系统提供机器可读的自我披露机制
 
 ## 适用场景
 
-- 为公司模型生成并提交宪章认证
-- 查阅已认证模型的训练来源与风险披露
-- 了解基于披露原则的 AI 治理主张
+- 为公司模型生成并提交认证文件到公开登记处
+- 查询已认证模型的披露信息
+- 为新的危害类别提案补充 placard 分类
 
 ## 场景标签
 
- · 领域:AI 治理/认证
+ · 领域:AI 治理/知识聚合
 
 ## 证据(README 行号)
 
-> L5: A public site for the Universal AI Charter: a governance charter built on disclosure instead of a development
+> L5: A public site for the Universal AI Charter: a global governance charter built on speeding AI development up,
 > L16: - **Certify** (`/certify`) — a form for companies to generate a certification file for a model (company, version,
+> L20: - **Registry** (`/registry`) — a searchable, filterable list of certified models, sourced from JSON files under
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `fe17bdaf7055` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2794919ef46b` · [字段定义](../../DATASET.md)*

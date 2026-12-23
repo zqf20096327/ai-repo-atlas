@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
 
-**110 万+ 经分类的公开网页 Word 文档语料库**
+**给开发者的 110 万+公开分类 docx 语料数据集**
 
-从公开网络采集的 110 万+ 真实 Word 文档数据集，按类型与语言分类组织，通过 API manifest 列出文件清单后下载；元数据、API 与 Hugging Face 数据集开放，无 key 时文件下载限制为每 IPv4/IPv6 /64 每日 100 次请求。语料被 48 个项目用于 DOCX 转 PDF 对比、文档生成评分、基础模型数据管线与 agent 任务数据源。数据处理管线源码以 TypeScript 编写，需 Bun 运行校验流程，并提供下架请求渠道。
+由 SuperDoc 发布的开放语料：110 万+来自公共网页的真实 Word 文档，已分类。通过带密钥的 API 获取 manifest 后用 curl/wget 下载，元数据、API 与 Hugging Face 数据集开放；无密钥时下载限每天 100 次请求，免费密钥 30 天内可取 10 万文件。流水线源码以 MIT 许可开放，需 Bun 运行校验，另有下架请求机制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 1.1M+ 真实公开网页 Word 文档，分类后开放
-- API manifest 按类型/语言筛选后下载文件
-- 元数据与 Hugging Face 数据集开放，MIT 代码 + ODC-BY 1.0 数据双许可
-- 提供文档下架请求与删除流程
+- 1.1M+ 来自公共网页的真实 docx 文档，已分类
+- 通过 API manifest + curl/wget 下载，Hugging Face 数据集开放
+- 数据许可 ODC-BY 1.0，流水线源码 MIT
+- 提供文档下架（takedown）机制
 
 ## 适用场景
 
-- 为文档处理工具（转 PDF/分页/比较）做基准评分
-- 向基础模型训练数据管线添加真实 Word 文本
-- 为文档类 agent 任务选取数据源
+- 为文档处理工具的输出质量做基准评测
+- 为 NLP/机器学习训练获取真实 Word 文档数据
+- 构建基于公开文档的研究或数据处理流水线
 
 ## 场景标签
 
- · 领域:数据集/NLP 语料
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5:  1.1M+ real Word documents from the public web, classified and open.
-> L28: - Marin: adds English text from the corpus to its open foundation-model data pipeline.
+> L17: curl -H "Authorization: Bearer $DOCXCORPUS_KEY" "https://api.docxcorp.us/manifest?type=legal&lang=en" -o manifest.t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `d4ffe53a59ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eac0e399ad6a` · [字段定义](../../DATASET.md)*

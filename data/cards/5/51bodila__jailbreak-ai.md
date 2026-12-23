@@ -2,9 +2,9 @@
 
 ⭐ 377 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/51bodila/jailbreak-ai) · 个人维护
 
-**一条命令对开源权重模型做定向消融并生成 Ollama 模型**
+**一条命令对开源权重模型做去拒绝/去谄媚消融并生成 Ollama 模型**
 
-基于 Heretic/Oathburn/mlx-heretic 的本地工具：自动检测硬件（CUDA/MLX/Colab），对 Hugging Face 或本地权重的开源模型运行 Optuna 优化的定向消融，去除拒绝行为、AI 套话或谄媚表达，输出 GGUF 并在 Ollama 中构建模型。生成修改前后对比的 HTML 报告，含拒绝计数、IQ 检查与 KL 散度。要求 Python 3.9+、git 与 Ollama；仅作用于可下载权重的模型，不接触云端模型。
+基于 Heretic/Oathburn/mlx-heretic 的本地模型权重修改工具：运行方向性消融（directional ablation）移除开源权重模型的拒绝行为、AI 陈词或谄媚表达，全程无训练、本地执行。自动检测硬件（NVIDIA CUDA / Apple Silicon MLX / Colab），用 llama.cpp 转 GGUF 并在 Ollama 中创建模型，输出前后对比 HTML 报告（拒绝数、IQ 检查、KL 散度）。内置 5 种行为预设，支持 Optuna 超参试验与早停。依赖 Python 3.9+、git、Ollama；仅作用于可下载权重的模型，不触碰云端模型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一条命令完成消融、GGUF 转换与 Ollama 模型构建
-- 自动硬件检测：NVIDIA CUDA、Apple Silicon MLX 或免费 Colab 路径
-- 内置 5 种行为预设（uncensor/no-slop/no-syco/terse/no-humor）与自定义预设 JSON
-- 修改前后对比报告：20 题拒绝测试、10 题 IQ 检查、5 题工具调用检查
+- 一条命令完成消融、GGUF 转换、Ollama 模型创建与 HTML 对比报告
+- 硬件自动检测：CUDA 全精度/4-bit、Apple Silicon 原生 MLX、无 GPU 走免费 Colab
+- 5 种行为预设：uncensor/no-slop/no-syco/terse/no-humor
+- 运行前后一致性检查：20 题拒绝测试、10 题 IQ sanity check、5 项工具调用检查
 
 ## 适用场景
 
-- 对本地开源模型做拒绝行为削减并生成对比报告
-- 去除生成文本中的套话或过度赞同表达
-- 无独立显卡时通过免费 Colab T4 完成消融并导出 GGUF
+- 在本地对 Qwen/Llama/Gemma 等开源权重模型做去拒绝消融
+- 移除模型输出中的套话、填充短语与过度赞同
+- 无独立显卡时用免费 Colab T4 完成消融并下载 .gguf 导入 Ollama
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9:  One command modifies the weights of any open-weight model locally with no training, builds an Ollama model, and gen
 > L13: Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + an
-> L32: Open-weight models only: models whose weights you can download, such as Qwen, Llama, Gemma, or Mistral. Nothing her
+> L40: Needs Python 3.9 or newer, `git`, and Ollama.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a247d97b56e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `50ba8f6c0a0d` · [字段定义](../../DATASET.md)*

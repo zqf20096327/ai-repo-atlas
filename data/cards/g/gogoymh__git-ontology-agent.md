@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
 
-**面向 agent 开发者的任务管理库：每请求一分支，本体决定重做与合并**
+**以 git 分支与本体管理 agent 任务的中断请求与合并**
 
-以 git 分支承载 agent 的多请求并发工作流：每个请求对应 req/<n> 分支，工作状态以带类型与依赖关系的 claims（yaml）记录；决策模型判定新请求与进行中任务的关系（supplement/correction/independent/cancel/progress），本体按类型规则做 claim 级三方合并并只重做受依赖影响的步骤。LLM 依据 claim 状态措辞生成中间与最终答案，保证未定事项不被表述为事实。Python 3.9+，零依赖，MIT 许可。
+一个 Python 编写的 agent 任务编排框架（Python 3.9+，零依赖，MIT 许可）：把每条用户请求开为 git 分支 `req/<n>`，工作状态以类型化 claim 存储；由决策模型判定新请求与进行中任务的关系（补充/更正/独立/取消/进度），仅重做受依赖影响的部分，并按类型规则做 claim 级三方合并。提供中间回答与最终回答两种输出，中间回答依据 claim 状态措辞，不把未定工作说成事实。提交仅用 git plumbing，避免影响工作树。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每请求一个 git 分支，commit 仅用 git plumbing 完成（无 checkout/工作树）
-- typed claims + depends_on 依赖图决定只重做受影响的步骤
-- 按 claim 类型规则（Constraint 叠加/Assumption 后者胜等）做 claim 级合并
-- 支持中间答案（branch 视角）与最终答案（merge 视角）两种输出
+- 每条请求一个 git 分支，claim 级三方合并与类型规则冲突裁决
+- 决策模型判定请求关系（k1–k5），置信度低于阈值时改为向用户追问
+- 依赖图驱动的最小重做：仅受变更影响 claim 被重做
+- 中间/最终两阶段回答，按 claim 状态决定措辞
 
 ## 适用场景
 
-- agent 任务执行中用户追加预算/修正约束，只重算受影响步骤
-- 独立问题与进行中任务并行处理、互不干扰
-- 需要追溯每个结果来自哪个请求的溯源场景
+- agent 执行长任务时用户新增约束或更正，只重做受影响步骤
+- 在不打断进行中任务的情况下并行处理无关请求
+- 追溯最终答案中每部分来自哪条请求
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L19: **Why use Git and an ontology for an agent?**
 > L21: Git lets the agent keep working on one branch while it handles a separate request on another. The ontology tracks d
-> L49: |Relation|How a new request relates to the one in progress, judged by a decision model: supplement, correction, ind
-> L147: |2|Relation|decision model|supplement, correction, independent, cancel or progress (below)|
+> L149: |4|Process|LLM + ontology|one claim commit per step, any working style (ReAct or other); only dependents of a chan
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2b2965021c6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e28879b19d15` · [字段定义](../../DATASET.md)*

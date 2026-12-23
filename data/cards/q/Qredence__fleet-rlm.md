@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
-**面向开发者的递归语言模型运行工作区**
+**在沙箱中递归运行语言模型处理文件与代码的工作台**
 
-Fleet-RLM 是运行递归语言模型的开源工作区：agent 在隔离的 Daytona 沙箱中编写并执行 Python，将任务部分委派给子 agent 并将其活动流式回传工作区。支持上传最大 100 MiB 的表格/CSV/Parquet/PDF/代码文件，进行数据检查与转换，生成图表、报告等可下载产物；会话可复开回看并续接；支持以 @skill 形式固定复用流程，用 Postgres 存储会话与记忆。执行基于 DSPy 的 dspy.RLM，部署依赖 Neon Postgres 与对象存储。
+面向开发者的开源工作区，用于在自有文件、研究与代码上运行递归语言模型（RLM）。Agent 在 Daytona 隔离沙箱中编写并运行 Python，将任务分派给子代理，并实时流式展示每一步。基于 Recursive Language Models 与 DSPy 的 dspy.RLM 构建。支持上传至 100 MiB 的表格、PDF、Office 文档与代码，通过项目在线程间共享来源与结果，可固定内置技能（如 @xlsx）或安装自定义技能，并用 DSPy 审阅记忆与调优提示词。需 Python 3.13/3.14、Node.js、Neon Postgres 及 Daytona 与 LLM API key。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Fleet-RLM 是运行递归语言模型的开源工作区：agent 在隔离的 Day
 
 ## 能力要点
 
-- 在 Daytona 隔离沙箱中执行 Python，并将任务委派给子 agent 流式回传
-- 上传表格/CSV/Parquet/PDF 等文件（≤100 MiB）进行检查、转换并产出图表与报告
-- 基于 DSPy 的 dspy.RLM 执行，会话与记忆由 Postgres 存储，产物存于对象存储
-- 技能（如 @xlsx、@report-writing）可固定复用或从生成的 SKILL.md 安装
+- 在 Daytona 隔离沙箱中编写并执行 Python，实时流式展示过程
+- 将任务分派给子代理的递归语言模型运行机制
+- 上传 100 MiB 以内的表格/PDF/Office/代码并下载图表与报告
+- 固定或安装技能，并用 DSPy 审阅记忆与调优提示词
 
 ## 适用场景
 
-- 上传数据文件后让 agent 检查缺失数据、绘制趋势并导出清洗结果
-- 将长任务拆分给子 agent 并回看执行过程
-- 沉淀可复用的技能与流程记忆供后续会话使用
+- 上传表格让 AI 检查缺失数据、绘制趋势图并导出清洗结果
+- 处理超出单模型上下文窗口的超大文件集
+- 在项目内跨线程共享文件、结果与知识
+- 对 RLM 的记忆和提示词做审阅与优化
 
 ## 场景标签
 
-`数据分析` `多智能体` · 领域:Agent 开发
+`编码 Agent` `数据分析` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Fleet-RLM is an open-source workspace for running recursive language models on files, research, and code. The agent 
-> L11: Fleet uses DSPy’s `dspy.RLM` for execution. Postgres stores sessions and memories, and private object storage keeps
+> L3:  An open-source workspace for running recursive language models on your files, research, and code.
+> L17: The agent writes and runs Python in an isolated Daytona sandbox, hands parts of a task to subagents, and streams ev
+> L79: A React workspace talks to a FastAPI backend, which runs `dspy.RLM` against a Daytona sandbox. Postgres and object 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `de23d7a616b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a53395e8b07b` · [字段定义](../../DATASET.md)*

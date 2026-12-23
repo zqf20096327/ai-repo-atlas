@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/nitzanpap/auto-tab-groups) · [官网](https://addons.mozilla.org/en-US/firefox/addon/auto-tab-groups/) · 个人维护
 
-**按域名/规则自动分组浏览器标签页的跨浏览器扩展，含端侧 AI 建议**
+**按域名与自定义规则自动分组浏览器标签页的扩展**
 
-基于 WXT 与 TypeScript 的单一代码库扩展，同时支持 Chrome 与 Firefox（Manifest V3，Tab Groups API）。核心功能为按域名/子域名自动分组标签页，支持 ccSLD（如 co.uk）、IP/localhost 特殊处理，可创建将多域名合并为命名组的自定义规则并以 JSON 导入导出，另含组颜色管理、Focus Mode、侧边栏等。AI 部分通过 WebLLM/WebGPU 在设备端运行：分析打开的标签页给出主题分组建议、按自然语言描述生成规则，可选 6 个模型（360MB–3.8GB），要求具备 WebGPU 能力的浏览器与足够 VRAM 的 GPU。面向普通浏览器用户，从应用商店安装，开发者可用 bun 构建。
+面向 Chrome 与 Firefox 用户的标签页管理扩展：基于 Manifest V3 的 Tab Groups API，按根域名实时自动分组，处理 ccSLD 二级域名、IP、localhost 等边界情况；支持命名规则组合多域名、规则 JSON 导入导出、颜色持久化、折叠/展开、Focus Mode 及侧边栏。另含可选的端侧 AI 功能：经 WebLLM/WebGPU 在本机分析标签页并建议主题分组、由自然语言描述生成规则，数据不出浏览器。开发基于 WXT + TypeScript，用 bun 构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一代码库同时支持 Chrome 与 Firefox（Manifest V3，Tab Groups API）
-- 按域名/子域名自动分组，支持 ccSLD、IP、localhost 等特殊处理
-- 自定义规则将多域名合并为命名组，支持 JSON 导出导入
-- WebLLM/WebGPU 端侧 AI：主题分组建议与自然语言规则生成，6 个可选模型
+- 按域名/subdomain 实时自动分组，支持 ccSLD 多国域名处理
+- 自定义命名规则、优先级回退与 JSON 导入导出
+- 端侧 AI：WebLLM 建议主题分组、自然语言生成规则，数据不出浏览器
+- 6 个可选模型（360MB–3.8GB），需 WebGPU 浏览器与 GPU
 
 ## 适用场景
 
-- 自动整理大量打开的标签页，按网站域名归类
-- 把常用的多个网站（如社交、通讯、开发工具站）合并成自定义组
-- 用自然语言描述让 AI 生成分组规则或获得主题分组建议
+- 把日常打开的标签按站点自动整理成组
+- 用规则把多个相关站点归入同一命名分组
+- 让本机 AI 根据打开的标签页给出主题式分组建议
 
 ## 场景标签
 
- · 领域:浏览器效率工具
+ · 领域:浏览器/效率工具
 
 ## 证据(README 行号)
 
 > L5: A lightweight cross-browser extension that automatically groups open tabs by domain, with intelligent domain name ha
 > L37: - ✅ **AI-powered features** - On-device AI via WebLLM (privacy-first, no data leaves your browser)
-> L90: ### 🤖 AI-Powered Features (On-Device, Privacy-First)
+> L92: All AI features run **entirely on your device** using WebLLM and WebGPU. No tab data ever leaves your browser.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `3413148aaf65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0c82f14a2f87` · [字段定义](../../DATASET.md)*

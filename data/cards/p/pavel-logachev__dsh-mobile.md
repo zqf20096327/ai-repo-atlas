@@ -2,9 +2,9 @@
 
 ⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
 
-**Android 客户端：通过手机向桌面 DeepSeek Harness agent 派任务**
+**用 Android 手机远程控制桌面 DeepSeek Harness agent 的客户端**
 
-非官方的 DeepSeek Harness 配套 Android 应用：agent 与模型留在电脑上运行，手机端通过 Wi-Fi 或 Tailscale 与电脑上的配套插件通信，可发送文字或离线语音任务、附照片与文件、实时阅读语法高亮回复、回答 agent 提问、追加消息进行 steer、停止运行并接收本地通知。语音识别使用打包在 APK 内的 tinyasr 模型与 Silero VAD，完全在本机 CPU 运行、不上传云端。应用本身无云服务器；功能可用性取决于宿主上报的 capability，需与插件同版本升级。许可证由 MIT 改为 GPL-3.0。
+非官方 Android 客户端，配套桌面插件（Node.js）将本机 DeepSeek Harness agent 暴露为受控 API：手机端可按项目查看会话、以文本或离线语音下达任务、上传照片与文件、实时阅读带语法高亮的回复、在 agent 运行中插入消息（steer）、回答 agent 提问并接收任务结果通知。模型与订阅留在电脑侧，应用本身无云服务器；连接走 Wi-Fi、Tailscale 或自建 relay。支持 Android 8.0+，通过 RuStore 或签名 APK 安装，需与插件同版本升级。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 打包 tinyasr（en-ru-uk）离线语音听写与 Silero VAD，零云端上传
-- QR 码配对，经 Wi-Fi 或 Tailscale 连接电脑上的插件
-- Markdown/代码块语法高亮回复、图片查看与文件收发（单条最多 20 个附件/200 MiB）
-- Steer、agent 提问应答、任务队列与完成/失败/待回答本地通知
+- 内置 tinyasr 离线语音输入（en-ru-uk）与 Silero VAD，全程本地运行
+- 支持 steer：agent 运行中在下一步插入消息而无需中断当前轮
+- 二维码配对，经 Wi-Fi/Tailscale 或自建 relay 连接，无云端服务
+- agent 提问卡片、任务结果通知与队列管理
 
 ## 适用场景
 
-- 离开电脑时用手机给桌面 coding agent 派活并跟进结果
-- 无网或隐私敏感环境下用离线语音输入任务
-- 在 agent 运行中追加指令或回答其提问
+- 在手机上给家里/工位的编程 agent 派任务并跟踪进度
+- 无网络上传环境下用离线语音口述任务
+- agent 运行中通过 steer 临时纠偏或补充指令
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ba6195582c27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `692aacbf314b` · [字段定义](../../DATASET.md)*

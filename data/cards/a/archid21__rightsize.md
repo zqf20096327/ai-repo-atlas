@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/archid21/rightsize) · [官网](https://aivalue.blog/rightsize) · 个人维护
 
-**为 Claude Code 做模型路由与用量成本控制的插件**
+**Claude Code 插件：按提示词自动选模型与投入档位以控制成本**
 
-以 Claude Code 插件形式安装，按提示词类型把请求发送到更便宜的模型或更低 effort：例行任务交给 Haiku/Sonnet 子代理，代码审查类任务切换到 Opus 一轮后再切回；turn 中出现失败循环或测试不通过时才提升 effort。它记录每次选择与成本，按 👍/👎 反馈暂停频繁失误的路由，管理缓存保温与上下文压缩时机，并提供 /rightsize report 等命令查看节省与开销。需要 Claude Code 2.1.287+ 与订阅或 API key，compact 文本还需 python3。
+以 Claude Code 插件形式安装，用 hook 在每次提交前由 Sonnet 低投入评级，据结果保留原模型、调整 effort、单轮切换到 Opus 评审或把例行任务交给更便宜的 Haiku/Sonnet 子代理；每轮结束后记录返工、失败测试与用户反馈并对路由打分，持续失手的路由会被暂停。同时管理缓存保温与上下文压缩，提供 /rightsize report、optimize 等命令。需要 Claude Code 2.1.287+ 与订阅或 API key；Python3 仅影响 handoff 文本生成。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按任务类型自动路由到 Haiku/Sonnet/Opus 并调节 effort
-- 基于失败与反馈的路由评分，频繁失误的路由被暂停
-- 缓存保温与上下文压缩提示，支持 Save Handoff 交接文本
-- through /rightsize report/optimize 提供成本报告与设置建议
+- Sonnet 低投入评级 + 路由决策（保留/调 effort/单轮 Opus/子代理交接）
+- 按 👍/👎、返工与失败测试对路由打分并暂停失手路由
+- 缓存保温与上下文压缩提醒，报告计入自身评级调用成本
+- watch-only 模式可先只评分不改行为
 
 ## 适用场景
 
-- 在 Claude Code 中减少 Opus 用量消耗、延长订阅额度
-- 让代码审查自动使用更强模型、例行编辑用更便宜模型
-- 跟踪 AI 编程会话的每项成本并按数据调整设置
+- 从 Opus 起步、希望例行任务走更便宜模型降低用量消耗
+- 希望代码评审自动用更强模型跑一轮
+- 接近 Pro/Max 的 5 小时或每周用量窗口时更省地使用额度
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L7: Claude Code
 > L9: rightsize is a Claude Code plugin. It sends each prompt to the cheapest model and effort that does the job, raises e
-> L55: 1. **Rate.** When you send a prompt, a hook asks Sonnet at low effort what kind of work it is and which models woul
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `994b4757a9c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d9cf32349429` · [字段定义](../../DATASET.md)*

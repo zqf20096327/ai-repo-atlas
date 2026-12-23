@@ -2,34 +2,34 @@
 
 ⭐ 51 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/JadeHuang/RealPLC-Agent) · [官网](https://www.realplc.com) · 组织维护 · 中文 README
 
-**给 PLC 工程师的本地组件：让 AI 程序在 CODESYS/TIA 完成验证闭环**
+**让 RealPLC AI 生成的 PLC 程序在本地 CODESYS/TIA 中闭环验证**
 
-运行于 Windows 本地的连接组件，负责把 RealPLC AI 生成的 PLC Structured Text 程序接入本机 CODESYS 与 TIA Portal 工程，执行导入、原生编译、诊断回读与修复再编译，形成 Generate→Validate→Diagnose→Fix→Validate Again 流程。云端 AI 与本地工程环境分离，验证在工程副本或 Target Project 中进行；安装包未签名，作者建议先在测试工程上使用，完整 V18 通道回读与编译现场验收仍在进行中。
+运行于 Windows 本地的工业软件连接组件，负责在 RealPLC AI 与本机 PLC 开发环境（CODESYS、Siemens TIA Portal）之间建立连接，实现 Generate → Validate → Diagnose → Fix → Validate Again 闭环：AI 生成 ST/SCL 程序后导入真实工程编译，读取块级诊断并支持修复后复验。云端 AI 与本地工程环境分离，验证在本机执行，支持 Target Project / 工程副本避免改动原始工程。以 Windows x64 安装包分发，需本机已装 CODESYS V3.5 SP15+ 或对应版本 TIA Portal。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Generate→Validate→Diagnose→Fix→Validate Again 闭环验证流程
-- 连接本机 CODESYS V3.5 SP15+ 与 TIA Portal（含 V21+ 模块化 Openness）
-- TIA Target Project / 工作副本验证，避免修改用户原始工程
-- 提供安装包与 SHA-256 校验方式
+- 连接 RealPLC AI 与本地 CODESYS / TIA Portal 完成编译验证与诊断回传
+- 支持 TIA Target Project、工程副本与工作副本写回审批
+- CODESYS Scripting 缺失时可从 Agent 内直接安装或修复
+- 本地任务日志、30 天记录与 SHA-256 校验发布包
 
 ## 适用场景
 
-- AI 生成的 ST 程序导入 CODESYS 工程做编译验证与诊断回读
-- 在 TIA Portal 工作副本中做 SCL Validation 与 Compile
-- 让 AI 根据编译诊断继续修复候选程序并复验
+- 让 AI 生成的 PLC 程序在真实 IDE 中编译验证后再交给工程师
+- 在工程副本或 Target Project 中做多轮生成-诊断-修复循环
+- 在 TIA Portal 中导入带中文注释的 SCL 源文件并读取块级诊断
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L16: **RealPLC Agent** 是运行在 Windows 本地的工业软件连接组件。
 > L18: 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
-> L50: - 🤖 AI 生成 PLC Structured Text 程序
 > L111: **Generate → Validate → Diagnose → Fix → Validate Again**
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fa339888b2cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e2e96bd930c2` · [字段定义](../../DATASET.md)*

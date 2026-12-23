@@ -2,9 +2,9 @@
 
 ⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/upzare/Waffy) · [官网](https://waffy.io) · 个人维护
 
-**Chrome 浏览器 AI 助手扩展：网页总结、写作与自动化**
+**开源 Chrome AI 浏览器助手：总结、写作与自动化**
 
-面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展：提供网页摘要与多标签页研究、页面内文本起草与改写、浏览器自动化（基于截图定位元素执行点击/输入/切标签）、可复用 Agent Skills（导入 SKILL.md）以及 MCP 服务器工具调用。安装时内置一个本地 ARM64 Debian 虚拟机（/computer 模式），可运行命令、共享文件夹。模型来源支持浏览器内置 AI、本地服务器（Ollama/LM Studio）或自备 API key 的云服务商；聊天、计划、执行等阶段可分别配置模型。隐私部分声明密钥与记忆本地存储，默认开启匿名使用统计。
+Waffy 是面向 Chrome 及兼容 Chromium 浏览器的开源 AI 助手扩展，提供网页总结、跨标签页研究、页面内起草改写文本、浏览器自动化以及本地 ARM64 Debian 虚拟机（Waffy's Computer）执行任务。支持登录账号或手动配置模型来源（内置浏览器 AI、Ollama/LM Studio 本地服务、自带 API key 的云服务商），可接入 MCP 服务器工具、导入 SKILL.md 格式的可复用 Agent Skills，并带跨会话记忆功能。可从 Chrome 商店安装或用 Bun 从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 支持 Chat/Automate/Computer 三种模式（/chat、/automate、/computer 切换）
-- 内置 MCP 客户端，可接入 Streamable HTTP 端点并调用其工具
-- 自动化按阶段（Chat/Planning/Execution/Output 等）分别配置模型
-- 内置本地 ARM64 Debian 虚拟机与离线记忆嵌入模型 all-MiniLM-L6-v2
+- 六阶段模型配置：Chat/Computer/Planning/Execution/Output/Step 各自选模型
+- 内置 MCP 客户端，可发现并调用 Model Context Protocol 服务器工具
+- 内置本地 ARM64 Debian 虚拟机，支持 /computer 执行任务与文件夹共享
+- 支持 Ollama、LM Studio 等 OpenAI 兼容本地端点及多种云服务商
 
 ## 适用场景
 
-- 总结当前页面或跨多个打开的标签页做资料研究
-- 在页面输入框中直接让 AI 起草或改写回复
-- 让 AI 自动填写表单、走完多步网页流程
-- 在浏览器内的虚拟机里让 AI 克隆仓库、装依赖、跑测试
+- 在网页上直接总结内容、草拟回复、修正语法或调整语气
+- 让助手自动填写表单、点击流程、跨标签页完成重复操作
+- 在本地虚拟机中克隆仓库、安装依赖、跑测试并预览 Web 应用
+- 导入 SKILL.md 技能以复用比价、审页、研究笔记等流程
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L8: **Waffy** is a free, open-source AI browser assistant for Chrome and compatible Chromium browsers. Use it to summari
-> L91: ## Supported providers
-> L60: Waffy plans the task and uses screenshots to locate page elements. It can click, type, drag, scroll, choose dropdow
+> L10: Choose **Sign in to Waffy** to continue with Google or Microsoft, or **Configure Manually** to use built-in browser
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `cb91acf8c423` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8d44736f0fda` · [字段定义](../../DATASET.md)*

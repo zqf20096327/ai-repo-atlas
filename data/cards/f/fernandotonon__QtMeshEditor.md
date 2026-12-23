@@ -2,9 +2,9 @@
 
 ⭐ 76 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fernandotonon/QtMeshEditor) · [官网](http://editor.qtmesh.dev/) · 个人维护
 
-**独立游戏开发者的 3D 资产编辑器：合并动画、转换 40+ 格式、AI 辅助材质**
+**为独立游戏开发者提供 3D 资产生成、编辑与导出的桌面工具**
 
-集三个工作区于一体的桌面 3D 资产工具：Editor 提供模型查看、蒙皮权重编辑、动画预览；Canvas 构建带骨骼动画的 GLB 角色；Studio 生成多语言解说视频。核心能力包括 Mixamo 动画合并、40+ 格式转换、顶点/纹理绘制与烘焙、LOD 生成、动作捕捉与音频驱动口型。AI 部分含本地 LLM 任务规划 Agent、部位分割、文本生成动作（Llama 3 编码器 + Kimodo）、Audio2Face 口型，并通过 MCP 暴露 57+ 工具供外部 agent 调用。CI 集成通过 GitHub Actions 与 Docker 镜像提供。
+MIT 许可的本地优先桌面平台，含三个工作区：Editor 提供网格/材质/PBR 纹理/骨骼/蒙皮权重/动画剪辑编辑及 40+ 格式（FBX、glTF/GLB、OBJ、STL、Ogre Mesh 等）导入导出；Canvas 以可视化工作流连接 AI 模型与网格操作；Studio 支持分镜、渲染、本地化旁白与 MP4 导出。AI 模型本地运行为默认，云服务为可选且需用户自有凭据；AI 工作流可能需单独下载模型并要求兼容硬件。另提供 CLI、REST API、MCP 工具与 Docker 分发。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 40+ 3D 格式转换与 Mixamo 动画合并导出
-- 顶点/纹理绘制、PBR 通道绘制与一键烘焙
-- 本地 LLM Agent 按工具规划编辑任务，MCP 暴露 57+ 工具
-- 文本生成动作、AI 部位分割、音频驱动口型（本地 ONNX 运行）
+- 支持 40+ 3D 格式导入导出，含动画合并、重定向、LOD 生成与烘焙
+- Canvas 可视化工作流连接图像生成 3D、绑骨、动作生成等模型
+- 支持文本生成动作、表演捕捉与音频驱动唇形同步
+- 提供 CLI、REST API、MCP 工具、Docker 与 GitHub Actions 自动化
 
 ## 适用场景
 
-- 把 Mixamo 下载的多个动画合并进一个角色文件
-- 为游戏引擎准备 LOD 与重采样后的动画
-- 用照片投影或笔刷给模型绘制 PBR 材质
-- 通过自然语言让 AI agent 执行建模编辑任务
+- 把图片生成并绑骨的动画角色导出到游戏引擎
+- 编辑和修复 FBX/GLB 资产并批量转换格式
+- 为 3D 资产生成分镜和本地化解说视频
 
 ## 场景标签
 
- · 领域:游戏开发/3D 资产工具
+ · 领域:游戏开发/3D 内容工具
 
 ## 证据(README 行号)
 
-> L1: # QtMesh Platform
-> L3: **QtMesh 4.0** combines three workspaces in one application. Edit and animate 3D assets in **Editor**, build reusabl
-> L213: - **AI agent** — describe a task in natural language; a local LLM plans it over the editor's tools, runs it step b
+> L16: QtMesh is a free, MIT-licensed, local-first creative platform for game developers, 3D artists and AI creators. Gene
+> L18: Use AI when you want it and traditional editing tools when you need precise control. Supported local models run on 
+> L24: |**Editor**|Inspect, edit, texture, rig, animate, optimize and validate 3D assets.|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4d4618627981` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `930b00aafe2a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 303 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 2.5 视频提示词库+可安装的提示词优化/视频生成 Agent Skill**
+**Seedance 2.5 提示词库与可安装的视频生成 Agent Skill**
 
-包含两部分：一是 150 条按 33 类组织的 Seedance 视频生成提示词库，保留类别、来源、作者、参考输入与预览视频等溯源信息；二是可安装的 Seedance 2.5 Skill，将创意简报或已有提示词转为生产级提示词、按需生成 Seedream 5.0 Pro 分镜、经 Atlas Cloud 通道提交视频生成并轮询审查结果。配套 Universal Video Prompt Skill 支持跨模型提示词规格。视频默认经 Seedance 2.0 执行，模型可用性需运行时验证。
+仓库包含两部分：一是 150 条按 33 类组织的 Seedance 2.5 视频提示词精选，每条保留分类、来源、作者、输入引用与预览视频（共 50 个预览）；二是可安装的 Agent Skill，将创意简报或已有提示词转为生产级提示词，按需用 Seedream 5.0 Pro 生成并审查分镜，再通过 Atlas Cloud 通道提交、轮询视频生成任务。安装方式为 npx skills add，含 Seedance 专用 Skill 与可独立使用的跨模型 Universal Video Prompt Skill。Seedance 2.5 尚未上线，默认执行模型为 Seedance 2.0。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 150 条提示词、33 个类别、50 个真实预览视频，保留来源与作者溯源
-- 可安装 Agent Skill：提示词改写、分镜规划与自动质量审查、提交生成并轮询
-- Universal Video Prompt Skill 提供模型无关的提示词规格，跨模型编译并报告降级
-- 支持 npx skills 命令安装，工作流层与执行适配层分离
+- 150 条提示词、33 个分类、50 个真实预览视频，保留来源与作者信息
+- Agent Skill 提供提示词优化、分镜规划与自动质量审查流程
+- Universal Video Prompt Skill 支持同一简报跨视频模型编译
+- 支持 Skill、MCP、CLI/REST 三种执行通道，异步任务统一轮询防重复付费
 
 ## 适用场景
 
-- 查找和复用带真实预览的 Seedance 视频提示词
-- 让 Agent Skill 把创意简报改写为生产级视频提示词并直接生成视频
-- 同一简报需要在多个视频模型间切换或对比时使用跨模型提示词规格
+- 查找并复用带预览效果的 Seedance 视频提示词
+- 在 Agent 对话中从创意简报生成视频成片
+- 同一份提示词规格在不同视频模型间迁移对比
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
-> L58: - **Improve prompts:** turn an idea, an existing prompt, or reference assets into a clearer production-ready Seedan
+> L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
 > L60: - **Generate and review video:** use the best available Seedance model, submit through the selected Atlas Cloud cha
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `efc7a4a90a6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `db2dd97a040b` · [字段定义](../../DATASET.md)*

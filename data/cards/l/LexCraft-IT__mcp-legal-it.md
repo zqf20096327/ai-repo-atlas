@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
 
-**面向意大利律师的 MCP 服务器：在 Claude 中直接查法条、算利息、做 GDPR 合规**
+**面向意大利法律从业者的 MCP 服务器，提供 233 个法律工具接入 Claude**
 
-为意大利法律场景构建的 Model Context Protocol 服务器，附带 Claude 插件。向 Claude 提供 228 个工具，覆盖 34 个模块：从 Normattiva、EUR-Lex、Italgiure、CeRDEF 等官方来源读取现行法规与判例，生成利息、ISTAN 重估、律师费、继承税、IRPEF 等法律计算，产出 GDPR 隐私声明、DPIA 等合规文书，并通过 Legal Grounding Protocol 钩子校验每条引用法条是否经 cite_law() 核实。安装依赖 uv（自动管理 Python 3.12），服务器本地运行（stdio），Claude Desktop 的 Cowork 云代理不受支持，claude.ai 网页/移动端暂无连接器。
+一个 Model Context Protocol 服务器与 Claude 插件，为使用 Claude 的意大利律师提供 233 个工具，覆盖法律计算（利息、ISTAN 重估、IRPEF、诉讼期限）、法规查询（Normattiva/EUR-Lex）、最高法院判例检索（Italgiure）、税务与行政判例、GDPR 合规文档生成等 37 个模块。数据源为官方数据库，注明地区性法律未覆盖。本地 stdio 运行，需 uv 作为唯一前置条件；支持 Claude Desktop（.mcpb）、Claude Code 插件、Docker HTTP 及任意 MCP 客户端，并提供面向 Codex CLI/ChatGPT 的 42 个技能 bundle。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 228 个法律工具，覆盖法规检索、判例搜索、法律计算与 GDPR 合规
-- 法条来源为 Normattiva、EUR-Lex、Italgiure、CeRDEF 等官方数据库
-- Legal Grounding Protocol 钩子核验每条引用法条的支持状态
-- 23 个引导式 skill 工作流与 6 个 agent（如结构化法律意见书）
+- 233 个工具覆盖 37 个模块：法规查询、判例检索、法律计算、GDPR 合规
+- 数据取自官方来源（Normattiva、Italgiure、CeRDEF、CONSOB、ANAC 等）
+- Legal Grounding Protocol：hook 验证引用的法条均有 cite_law() 支持
+- 支持 Claude Desktop (.mcpb)、Claude Code 插件、Docker HTTP 端点及任意 MCP 客户端
 
 ## 适用场景
 
-- 在 Claude 中直接检索意大利现行法条与最高法院判例
-- 计算法定利息、诉讼期限、律师费、遗产税等专业金额
-- 生成隐私声明、DPIA、数据泄露评估等 GDPR 合规文书
-- 批量生成催收诉讼文书 DOCX 模板
+- 在 Claude 中查询意大利现行法规与最高法院判例全文
+- 计算法定利息、诉讼期限、重估金额等法律数值
+- 生成 GDPR 隐私声明、DPIA、数据泄露评估等合规文档
+- 在 Codex CLI/ChatGPT 中通过技能 bundle 使用法律工作流
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`文档问答` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L15: Un avvocato che usa Claude non dovrebbe cercare manualmente testi di legge, ricalcolare interessi o compilare infor
-> L24: - **GDPR compliance** — informative, DPIA, DPA, registro trattamenti, data breach, sanzioni
-> L43: ### Claude Desktop — file `.mcpb` (consigliato)
+> L43: > **Claude Desktop "Cowork" (l'agente cloud) non è supportato.** Da giugno 2026 Cowork esegue i plugin in una VM cl
+> L145: Il server MCP funziona anche fuori da Claude — ma Codex CLI e ChatGPT non
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8ee26baac572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d76f531173b0` · [字段定义](../../DATASET.md)*

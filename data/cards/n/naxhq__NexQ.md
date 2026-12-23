@@ -2,9 +2,9 @@
 
 ⭐ 232 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/naxhq/NexQ) · [官网](https://getnexq.com) · 组织维护
 
-**开源 AI 会议助手：实时转写通话双方并基于你的笔记作答**
+**面向会议/面试场景的本地优先 AI 会议助手：实时转录双方并基于笔记作答**
 
-基于 Tauri 2 的桌面应用（MIT 许可，无账号、无用量上限），在通话中分别采集麦克风与系统音频，为两侧提供独立的语音引擎、语言与静音设置，实时生成带说话人标签的转写；提问被检测到后可一键或自动流式生成基于用户笔记、幻灯片等文件的回答。3.0 引入工作区：按客户/课程/项目隔离会议、文件、记忆与谈话要点，工作区聊天带来源引用。支持 13 种语音转写引擎与 11 家 LLM 提供商，可完全离线运行，也可使用已有的 Claude 或 ChatGPT 订阅。Windows 提供安装包，macOS 与 Linux 为 beta。
+基于 Tauri 2 的桌面应用，将麦克风与通话系统音频分成两条独立流分别转录，各自可设置引擎、语言与静音；提问被检测到后按键或开启 Auto-Answer 即可基于用户笔记、幻灯片等文件流式生成答案。3.0 版以工作区为核心组织会议、文件、记忆与要点，支持跨文件提问并附来源引用（SQLite FTS+嵌入的本地 RAG）。提供 13 种语音识别引擎、11 个 LLM 提供商与 5 个翻译提供商，可全离线运行或使用自有订阅；Windows 提供安装包，macOS/Linux 为 beta。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 麦克风与系统音频双流分别转写，各侧独立引擎与语言
-- 13 种语音转写引擎、11 家 LLM 提供商，支持全本地离线运行
-- 工作区隔离 + 本地 RAG（SQLite FTS + embeddings，支持 PDF/DOCX/TXT/MD）
-- 回答带来源引用，可回跳到会议对应时刻
+- 麦克风与系统音频双流独立转录，各自可配引擎与语言
+- 支持本地 Parakeet 语音模型与 Ollama 自动发现，默认全本地运行
+- 工作区隔离设计：会议、文件、记忆互不泄漏，回答附来源引用
+- 从屏幕共享中隐藏的私密浮层（默认关闭）
 
 ## 适用场景
 
-- 面试、课堂、口头考试练习中实时获得基于自己笔记的回答
-- 为客户或项目建立独立工作区管理会议记录与资料
-- 会后搜索、总结并导出带说话人标签的转写记录
-- 离线环境下对通话进行实时转写与翻译
+- 面试时实时获得基于自己简历和笔记的回答要点
+- 上课或听讲座时生成实时笔记与摘要
+- 客户会议按工作区隔离管理会议记录与文件
+- 离线环境下本地转录会议且数据不出本机
 
 ## 场景标签
 
-`语音识别` `文档问答` `知识库管理` · 领域:知识与检索
+`知识库管理` `语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8: It transcribes both sides of a call live and answers from your own notes, with local models or the AI you already us
-> L42: - **Bring your own models.** 13 speech-to-text engines and 11 LLM providers, including your existing Claude or Chat
-> L133: - 13 speech-to-text engines, 11 LLM providers and 5 translation providers. Run everything on your PC, or use your 
+> L44: - **Bring your own models.** 13 speech-to-text engines and 11 LLM providers, including your existing Claude or Chat
+> L93: 1. **Set up speech-to-text.** In Settings → STT Providers, download the Parakeet model (local, free) or add a Deepg
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `c80ce4440da2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `219a277dc89d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/iammrduncan/fxbot) · [官网](https://fxbot.sh) · 个人维护
 
-**自托管的个人 AI 助手平台：多个 bot 各自记忆并定时执行任务**
+**自托管个人 AI 助手平台：任意模型、浏览器或手机访问**
 
-fxbot 是一个开源自托管平台，用户可在自己机器上运行多个 AI 助手 bot：每个 bot 具备聊天、持久记忆、独立沙盒电脑与定时任务（routines）能力。模型侧支持账号登录（ChatGPT、Grok、OpenRouter 等）、API key 接入约 30 个服务，或经 Ollama/LM Studio 使用本地模型。架构为 Node 服务器加 Postgres（含 pgvector），浏览器与手机 PWA 作为 UI，核心功能小而插件化（MCP 工具、子代理、聊天室、插件目录等）。
+开源的自托管 AI 助手系统：每个机器人具备聊天、记忆、独立计算机（容器内 Linux）与定时任务能力。架构为 Node 服务器 + Postgres（含 pgvector），浏览器/手机 PWA 作为界面；libfx 将每个会话路由到其模型提供方。核心保持最小，其余能力（聊天室、子代理、例程、页面、权限、herdr 编码代理集成等）以插件形式添加；支持 MCP 服务器、技能与插件目录，Web 配对实现免 VPN 远程访问。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ fxbot 是一个开源自托管平台，用户可在自己机器上运行多个 A
 
 ## 能力要点
 
-- 多 bot 架构：每个 bot 可绑定不同模型，具备记忆、历史搜索与定时任务
-- 支持账号登录与 API key 两种方式接入约 30 个服务商，或本地模型（Ollama/LM Studio）
-- 插件系统：MCP 服务器、Agent 电脑、子代理、聊天室、Mermaid 图等按需添加
-- 手机端通过 PWA 与 WebRTC Web pairing 访问，无需 VPN
+- 任意模型接入：ChatGPT/Grok/OpenRouter 登录、约 30 家 API key、Ollama/LM Studio 本地模型
+- 插件体系：bot 独立计算机、聊天室、子代理、定时例程、记忆（pgvector 语义搜索）
+- 支持远程 MCP 服务器与 OAuth、技能（skills）机制
+- Web 配对从手机直连本机，仅 STUN 握手经 fxbot.sh
 
 ## 适用场景
 
-- 在自己机器上搭建多个不同模型的个人 AI 助手
-- 让 bot 按计划定时执行任务并汇报到聊天
-- 通过 MCP 服务器与插件扩展 bot 的工具能力
-- 在手机上远程访问家中的 fxbot
+- 在自己的机器上运行个人 AI 助手并管理对话记忆
+- 给机器人安排定时任务并让它操作独立计算机
+- 多个机器人协作（聊天室、跨机器人消息）
+- 接入 herdr 查看和派发编码代理任务
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: fxbot is AI assistants that do real work, built your way. Each one chats, remembers, works on a computer of its own,
-> L7: - **Any model.** Sign in with ChatGPT, Grok, or OpenRouter, add a key for Claude, Gemini, or about 30 others, or run
-> L28: Records live in Postgres, and so do libfx's sessions, each chat's. No Next.js, and no Vercel AI SDK. The packages r
+> L11: Under the hood, one Node server and Postgres run on your machine, and the browser is the UI on desktop and mobile. 
+> L42: - [x] Containers (core): podman or docker, one compose file for fxbot and its database with pgvector, and updates t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d2565c7f759b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `31ea864805ab` · [字段定义](../../DATASET.md)*

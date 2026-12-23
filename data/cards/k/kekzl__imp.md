@@ -2,9 +2,9 @@
 
 ⭐ 80 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
-**在 NVIDIA Blackwell 显卡上本地私有运行 AI 聊天模型**
+**在 NVIDIA Blackwell 显卡上私有运行大语言模型的推理引擎**
 
-imp 是一个 LLM 推理服务器：在单张 NVIDIA GeForce RTX 50 或 RTX PRO Blackwell 显卡上本地运行聊天模型，提供 OpenAI 与 Anthropic 兼容 API 和内置网页聊天，数据不离开本机。通过一个 docker run 容器启动，无需 CUDA toolkit 或 Python；模型需为 SafeTensors 格式（NVFP4 或 FP8）。仅支持 Blackwell 一代显卡，不支持多 GPU、CPU、AMD；由单个维护者开发，在一台 RTX 5090 上测试。
+一个仅面向 NVIDIA GeForce RTX 50 与 RTX PRO Blackwell 系列显卡的本地聊天模型推理引擎：以单个 Docker 容器交付，提供 OpenAI 与 Anthropic 兼容 API 及内置网页聊天，数据不出本机。支持 NVFP4/FP8 格式的 SafeTensors 模型，可将 MoE 专家权重放入主机内存以运行超出显存容量的模型。仅支持单卡、不支持多 GPU/CPU/AMD；维护者声明仅在一块 RTX 5090 上测试，所有代码由 AI coding agent 编写并保留审计记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ imp 是一个 LLM 推理服务器：在单张 NVIDIA GeForce RTX 50 或 RTX PRO 
 
 ## 能力要点
 
-- 提供 OpenAI 与 Anthropic 兼容 API，ChatGPT/Claude 类应用可直接接入
-- 单容器 docker run 部署，无需 CUDA toolkit 与 Python
-- 支持大于显存的模型：专家权重驻留主机内存（如 123.6 GiB 模型在 32 GB 卡上运行）
-- 支持工具调用、JSON 输出、思维模型、流式输出与图像输入
+- OpenAI 与 Anthropic 兼容 API，指向 http://localhost:8080/v1 即可接入应用与 coding agent
+- MoE 专家权重驻留主机内存，可运行超出显存的模型（123.6 GiB 模型跑在 32 GB 卡上）
+- 单 docker run 启动，无需 CUDA toolkit 与 Python
+- 提供内置聊天网页界面与推理速度显示
 
 ## 适用场景
 
-- 在没有云端的本机运行大模型聊天
-- 让 Claude Code、Codex 等编程 agent 指向本地 API 使用
-- 单张 RTX 50/RTX PRO 显卡上为多个用户同时提供推理服务
+- 在自己的 RTX 50/RTX PRO 显卡上离线私有运行聊天模型
+- 为 Claude Code、Codex 等本地 coding agent 提供兼容 API 后端
+- 在浏览器中与本地部署的模型对话
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `d72842e948eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `be53e4bde626` · [字段定义](../../DATASET.md)*

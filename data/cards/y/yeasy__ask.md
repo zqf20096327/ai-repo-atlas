@@ -1,10 +1,10 @@
 # yeasy/ask
 
-⭐ 28 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yeasy/ask) · 组织维护
+⭐ 28 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yeasy/ask) · 个人维护
 
-**为多 agent 用户提供技能包的搜索、安装与安全审计 CLI**
+**为多 AI agent 统一发现、扫描与安装技能的包管理器**
 
-一个用 Go 编写的 agent skills 包管理器：在项目中搜索、安装、卸载 skills 并自动同步到 Claude、Cursor、Codex 等 19 个 agent；通过 ask.lock 记录 commit 与内容哈希实现可复现安装；内置 61 条规则的安全扫描器、A-F 信任评分门控与 CI 集成，并提供 ask serve Web UI 与 Wails 桌面应用。面向使用多个 AI agent 的开发者，解决跨 agent 共享与审计第三方 skills 的问题。
+用 Go 编写的 CLI 工具，解决多个 agent（Claude Code、Cursor、Codex、Copilot 等 19 个）之间技能不通用的问题：一条命令安装技能并自动链接到各 agent，`ask.lock` 记录 commit 与内容哈希以复现安装。内置 69 条规则的安全扫描器（密钥、反弹 shell、提示注入等），安装前对文件评分 A–F，F 级默认拦截。支持 Web UI（`ask serve`）与 Wails 桌面应用、私有仓库、GitHub Enterprise 与 CI 门禁。除 git 外无运行时依赖。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 一次安装自动同步到 19 个 agent，无厂商锁定
-- ask.lock 锁定 commit 与内容哈希，支持类似 npm ci 的可复现安装
-- 61 条安全规则扫描 secrets、reverse shell、prompt injection 等，SARIF/JSON/HTML 报告
-- 提供 Web UI、桌面应用与 GitHub Actions CI 门控
+- 一条命令将技能同步到 19 个 agent，跨 agent 共享本地文件
+- 69 条安全规则扫描，安装前信任评分 A–F，F 级阻断
+- `ask.lock` 锁定 commit 与内容哈希，支持 `lock-install` 复现安装
+- 提供 Web 服务器与 Wails 桌面应用两种图形界面
 
 ## 适用场景
 
-- 在团队中跨 Claude Code 与 Cursor 共享同一套 skills
-- 安装第三方 skill 前做安全扫描与信任评分
-- 在 CI 中对 PR 里的 skills 变更做自动安全门禁
+- 在同一项目中让 Claude Code 与 Cursor 共用一套技能
+- 安装第三方技能前做安全扫描与来源审计
+- CI 流水线中对技能变更做安全门禁
+- 离线或企业内网环境管理私有技能源
 
 ## 场景标签
 
- · 领域:AI 开发工具/包管理
+ · 领域:AI agent 生态/开发工具
 
 ## 证据(README 行号)
 
-> L47: |**🤖 19 Agents, One CLI**|Install once, auto-sync to Claude, Cursor, Codex, Copilot, Windsurf, Gemini CLI, OpenClaw
-> L48: |**📦 Reproducible Installs**|`ask.lock` pins the exact commit and a content hash of every skill. `ask lock-install`
+> L5:  One command. Every agent.
+> L49: |**🤖 19 Agents, One CLI**|Install once, auto-sync to Claude, Cursor, Codex, Copilot, Windsurf, Gemini CLI, OpenClaw
+> L51: |**🛡️ Security Scanner**|69 documented rules for secrets, reverse shells, `curl \|sh`, exfiltration, prompt injecti
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e5cb6ac711ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `362a4dd3cca8` · [字段定义](../../DATASET.md)*

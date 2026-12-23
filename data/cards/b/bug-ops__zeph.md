@@ -2,9 +2,9 @@
 
 ⭐ 73 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
 
-**面向长期工作的记忆优先 AI agent，单 Rust 二进制可本地/云端运行**
+**面向长时任务的本地/云端记忆优先 AI agent，单 Rust 二进制**
 
-Zeph 是一个以记忆为核心的 CLI AI agent，单文件 Rust 二进制（约 12 MB），无 Python/Node/数据库依赖。围绕四层记忆（工作上下文、情景、语义、类型化知识图谱）组织长期工作，支持语义召回、会话摘要与目标感知压缩。提供商在 TOML 中统一声明后按五种策略路由到成本最低的可用模型；技能为 SKILL.md 文件，失败时由 LLM 重新生成并按 Wilson 分数排名。安全上提供 age 加密密钥库、OS 级沙箱、提示注入检测、SSRF 防护与每日成本上限。支持 CLI、TUI 仪表盘、Telegram/Discord/Slack 机器人与 MCP 工具接入。
+以记忆为核心的终端 AI agent：分层记忆栈（工作上下文、情景、语义、类型化知识图谱）跨会话保留决策依据，SQLite 持久化，多层机制控制写入质量与遗忘。支持多模型路由（按延迟/成本/复杂度分派，自动降级）、技能热加载与失败后自我改进、age 加密密钥库与沙箱工具执行。部署形态覆盖 CLI、TUI 面板、聊天机器人（Telegram/Discord/Slack）与 HTTP 网关，支持 ACP/MCP/A2A 协议。单二进制约 12 MB，无 Python/Node/数据库服务器依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Zeph 是一个以记忆为核心的 CLI AI agent，单文件 Rust 二进制（�
 
 ## 能力要点
 
-- 四层记忆栈：SQLite 持久化、图记忆、信念边与双时态审计（A-MAC/MAGMA/BeliefMem/APEX-MEM）
-- 八种提供商开箱即用（Ollama/Claude/OpenAI/Gemini/OpenAI 兼容端点/Candle/Gonka/Cocoon），五种路由策略
-- 技能自学习：SKILL.md 热重载、7 语言失败检测、Wilson 分数自动升降级与回滚
-- 安全纵深：age 加密密钥库、Landlock/Seatbelt 沙箱、17 模式提示注入检测、5 层 SSRF 防护
+- 四层记忆栈与类型化知识图谱（MAGMA 边、多跳召回、双时间线边）
+- 五种路由策略（EMA/Thompson Sampling/Cascade/LinUCB 等）+ 声誉层
+- SKILL.md 技能热加载，失败检测后自动重生成并 Wilson 分数排序
+- 安全纵深：加密 vault、Landlock/Seatbelt 沙箱、注入检测、SSRF 五层防护
 
 ## 适用场景
 
-- 在本地用 Ollama 离线运行一个不丢失上下文的编码/研究助手
-- 接入团队 Telegram/Discord/Slack 作为带权限与审计的机器人助手
-- 运行跨天、多工具调用的长任务（RAG、定时任务、多步计划、子 agent）
-- 用图记忆回答"当初为什么做这个技术决策"类问题
+- 让 agent 跨天、跨会话维护代码项目的上下文与决策记录
+- 全离线运行，本地模型处理文档问答与研究任务
+- 接入团队聊天工具作为带权限控制的助手机器人
+- 多 provider 场景下按任务难度自动选择模型控制成本
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`模型网关` `多智能体` `聊天机器人` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  **A memory-first AI agent for long-running work — local, cloud, or decentralized.**
-> L43: |**Code with it**|Point Zeph at a repo. It reads files, runs commands, searches code, and answers with full project
+> L17: Point it at your code, your documents, or your team chat, and it keeps working across days and sessions — recalling
+> L44: |**Put it in your team chat**|Deploy as a Telegram, Discord, or Slack bot with streaming replies, user allowlists, 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `7f89716e104e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `99995f125e86` · [字段定义](../../DATASET.md)*

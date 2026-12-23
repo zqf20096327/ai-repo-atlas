@@ -2,9 +2,9 @@
 
 ⭐ 35 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
 
-**终端内调用 ImagineArt 生成图像、视频与音乐的 CLI，并一键配置 MCP**
+**面向开发者的终端 AI 图像/视频/音乐生成 CLI 及 MCP 接入工具**
 
-ImagineArt 官方命令行工具，提供两类功能：在终端通过 image/video/music/ad/fashion 等命令将提示词渲染为图像、视频、音乐并下载输出；以及把 ImagineArt MCP 服务器自动写入本机 AI 应用（Claude Code、Cursor、Codex 等 10 余种）的配置，支持 remote/bridge/manual 三种接入模式。需 Node 20+，npm/Homebrew/安装脚本安装，登录 ImagineArt 账号按 credits 计费；CLI 源码未公开，MIT 仅覆盖发布的 npm 包。
+ImagineArt 官方命令行工具，提供两个功能：从终端直接调用图像、视频、音乐生成（队列、进度显示、下载、输出路径打印）；以及把 ImagineArt MCP 服务器写入本机 AI 应用（Claude Code、Cursor、Codex 等）的配置，使其可代为生成。登录一次 ImagineArt 账号即用，渲染消耗账号 credits，支持 --model 选模型、参考图、广告/时装工作室命令与 agent/CI 合同输出。依赖 Node 20+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ImagineArt 官方命令行工具，提供两类功能：在终端通过 image/vi
 
 ## 能力要点
 
-- image/video/music/ad/fashion 命令行生成，队列、进度、下载、路径输出一条龙
-- imagine install 自动检测本机 AI 应用并写入 MCP 配置，支持 remote/bridge/manual 模式
-- imagine agent 输出供 AI agent 或 CI 使用的调用契约与 setup 提示词
-- 支持 --model 选择图像/视频模型，--dry-run 预估调用不消耗 credits
+- 终端直接生成图像/视频/音乐，支持 -n 批量、--model、参考图（上限 6MB）
+- 一条命令将 MCP 服务器写入 10+ AI 应用配置（remote/bridge/manual 三种模式）
+- imagine agent 输出面向 AI agent/CI 的合同与自装提示词
+- imagine doctor/status 检查服务器、登录状态与 credits 余额
 
 ## 适用场景
 
-- 在终端或脚本/CI 中批量生成图像与视频素材
-- 为 Claude Code、Cursor 等 AI 应用接入 ImagineArt 的 MCP 生成能力
-- 通过 AI agent 自动化完成图片、广告、视频制作流程
+- 在终端或脚本中批量生成图片、视频和音乐
+- 让 Claude Code/Cursor 等 AI 应用直接调用 ImagineArt 生成素材
+- 在 CI 或无头环境用 IMAGINE_MCP_TOKEN 调用生成 API
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ ImagineArt 官方命令行工具，提供两类功能：在终端通过 image/vi
 ## 证据(README 行号)
 
 > L20: ImagineArt CLI is the command-line tool for ImagineArt. It does two jobs. It renders images, videos and music strai
-> L3: The ImagineArt CLI turning a prompt into an image: imagine image queues the render, shows progress, saves the PNG an
-> L155: `imagine install` detects the AI apps on your machine and adds the ImagineArt MCP server to each. Name apps to pic
+> L189: |`image "<prompt>"`|Text-to-image: queue, wait, download. `-n`, `--ratio`, `--model`, `--resolution`, `--quality`,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bfd3459f1449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `56cd8631cfea` · [字段定义](../../DATASET.md)*

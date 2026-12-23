@@ -1,16 +1,16 @@
 # ahb-sjsu/turboquant-pro
 
-⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
 
-**面向嵌入索引与 LLM KV 缓存的按消费方度量压缩库**
+**面向嵌入索引与 LLM KV cache 的消费端感知压缩库**
 
-提供嵌入索引与 LLM KV 缓存的量化压缩工具：PCA-Matryoshka 截断、频谱位宽分配、残差编码 IVF、非对称 K/V 量化（per-channel keys + PolarQuant values），并配套压缩域搜索、大于内存的分片/内存映射索引、rank 证书与漂移监控。核心原则是按下游消费方实际使用的度量（recall、perplexity、rank 证书）而非重建余弦来压缩与验收。以 PyPI 包提供，含 tqp CLI、vLLM KV connector、agent 工具接口；connectors/ 下的 API 在 2.0.0 前可能变动。
+TurboQuant Pro 提供 PCA-Matryoshka 与 TurboQuant 两类量化工具，按下游消费端实际使用的度量（召回率、attention/生成质量）来压缩嵌入索引与 KV cache，而非仅以重建 cosine 为准。核心机制包括压缩域直接检索、per-channel key + PolarQuant value 的非对称 K/V 量化、rank certificate 无分布假设认证、CLAIMS.md 可复现台账与 tqp replay/一键复现命令，并提供 vLLM connector 与 pgvector/FAISS/LangChain 等集成。以 PyPI 包与 tqp CLI 形式分发；2.0.0 尚为 pre-release，connectors/ 下 API 在 2.0.0 前可能变动，部分实测配置与发布实现不一致（#365、#372）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按消费方度量压缩：recall/perplexity/rank 证书，而非重建余弦
-- PCA-Matryoshka + 频谱位宽分配 + 残差编码 IVF 索引
-- 非对称 KV 缓存量化：per-channel keys + PolarQuant values，支持从模型名自动配置
-- CLAIMS.md 可重放声明与 tqp certify/verify 证书工具链
+- consumer-aware 压缩：按消费端度量（recall/perplexity/rank certificate）验收而非重建 cosine
+- KV cache 非对称量化：per-channel keys + PolarQuant values，并记录重建指标与困惑度背离的案例
+- CLAIMS.md 台账 + tqp replay：每个头条数字带复现状态、数据集与硬件，CI 门控
+- rank certificate / tqp certify / verify：无分布假设的排序下界与第三方复核
 
 ## 适用场景
 
-- 压缩向量库索引后直接在压缩码上做检索
-- 为 LLM 推理压缩 KV 缓存并控制 perplexity 回退
-- 对压缩部署生成可第三方复验的 rank 证书
-- 管理超出内存规模的分片索引
+- 压缩向量索引并在低字节预算下直接检索
+- 为 LLM 推理压缩 KV cache 并保持生成质量
+- 为向量库/LLM 部署生成排序证书并做第三方复核
+- 从 agent（LangChain/DSPy/MCP）驱动压缩与认证流程
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **Consumer-aware compression for embedding indexes and LLM KV caches.** TurboQuant Pro compresses each vector by th
-> L82: |Integrate (pgvector, FAISS, NATS, vLLM, …)|Integrations|
+> L23: - **At scale & in production:** compressed-domain search, persisted / **larger-than-RAM** sharded + memory-mapped i
+> L90: |Integrate (pgvector, FAISS, NATS, vLLM, …)|Integrations|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d837b8adf9e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6de24f3eb053` · [字段定义](../../DATASET.md)*

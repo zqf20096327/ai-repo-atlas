@@ -1,10 +1,10 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护 · 中文 README
 
-**本地运行的短视频自动剪辑工具：为主播生成可发布的 Shorts**
+**游戏主播的本地视频剪辑器：自动出可直接发布的 Shorts**
 
-面向 Kick/Twitch/YouTube 主播的桌面应用：拖入视频或粘贴直播链接后，自动定位精彩片段、裁剪为 9:16、生成字幕与标题、对脏话消音，并支持一键上传 YouTube、半自动填充 TikTok/Instagram 上传页。语音识别、标题生成与视频剪辑均在本地运行，视频不上传；可选连接第三方 Zernio 服务实现 TikTok/Instagram 自动发布。提供游戏事件识别（英雄联盟等）、长视频自动剪辑、评分解释与 12 种语言界面。Windows 提供安装包，macOS 经脚本安装，Linux 需从源码运行。
+SharkyClips 是面向 Kick/Twitch/YouTube 内容创作者的本地桌面应用：拖入视频或粘贴直播回放链接，自动识别精彩时刻、切成 9:16 加字幕、消音脏话、生成标题，并支持一键上传 YouTube、预填 TikTok/Instagram。语音识别、标题生成与视频处理均在本地运行，视频不上传；支持从游戏内数据（如 League of Legends 击杀事件）定位剪辑点。提供 Windows 安装包、macOS 脚本安装，Linux 仅可源码运行；不接受代码贡献（PR）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地完成语音识别、精彩片段检测、标题生成与消音，视频不出本机
-- 粘贴 Kick/Twitch/YouTube 链接自动下载并利用聊天回放定位高能时刻
-- 英雄联盟对局数据从本机游戏事件读取，剪辑点对齐击杀/大小龙等真实事件
-- 12 种语言的界面、字幕、标题与脏话词表
+- 自动找精彩时刻、切 9:16 加字幕、消音脏话并生成标题
+- YouTube 一键上传，TikTok/Instagram 预填上传页（可选经 Zernio 自动发布）
+- 读取 League of Legends/Delta Force 游戏内事件定位剪辑起点，支持 12 种语言
+- 长视频自动剪成 10-14 分钟带章节的 YouTube 视频
 
 ## 适用场景
 
-- 把长直播录像批量切成可发布的竖屏 Shorts
-- 直播后自动从 OBS 录像文件夹或频道生成剪辑
-- 为英雄联盟等游戏录像按击杀事件自动定位剪辑点
-- 一键上传 YouTube 并半自动发布 TikTok/Instagram
+- 把直播录像自动剪成可发布的短视频
+- 根据游戏内击杀事件快速定位高光片段
+- 本地处理视频、不希望素材上传到云端
 
 ## 场景标签
 
-`图像视频处理` `工作流自动化` · 领域:效率与自动化
+`语音识别` `图像视频处理` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
-> L18:  Drop a video, get ready-to-post Shorts. Free, local, no subscriptions.
+> L128: 3. SharkyClips opens in its own window. It asks for your language, checks your PC and downloads the
+> L158: |Graphics card|Not needed: it also runs on the processor, more slowly|NVIDIA GeForce RTX with 6 GB or more|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `386dcdd74eb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a7ba4e65b410` · [字段定义](../../DATASET.md)*

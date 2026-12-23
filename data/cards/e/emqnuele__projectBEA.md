@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**面向个人用户的跨平台常驻 AI 人格引擎，可陪聊、玩 Minecraft 并持久记忆**
+**跨 Discord/Telegram/Twitch/Minecraft 的常驻 AI 人格引擎**
 
-以单个长驻进程运行一个角色（默认 Bea），将 Twitch、Discord 文本与语音、Telegram、Minecraft 事件和捐赠等统一为一条感知总线；注意力门按优先级分批调用模型，记忆用本地嵌入的日记、人物卡与夜间固化的自我设定存于单个 SQLite 文件。输出通过工具调用形式产生语音、消息与游戏动作。安装器自动获取 uv，默认 Companion 模式仅需一个 API key；更新走备份后合并流程以保留用户改写的人格文件。
+以常驻进程运行一个角色（默认 Bea），通过一个循环读取 Discord、Telegram、Twitch、Minecraft 等多个表面的输入，统一为感知总线并按优先级批量调用模型，输出语音、消息与游戏动作工具调用。记忆由本地嵌入的日记、人物卡与夜间自生成的 self-lore 组成，存于单个 SQLite 文件。提供 FastAPI 后端加 React 仪表盘（端口 8000），技能以插件形式由所有者运行时开关。安装器自动获取 uv 并运行设置向导，更新时对人格文件做合并备份。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 多平台单一记忆：Discord/Telegram/Twitch/Minecraft 共享一个上下文窗口（默认 150k tokens）
-- 本地嵌入记忆与夜间 Dream 固化，召回不消耗 API 调用
-- Minecraft 通过 BeaCraft 客户端模组以普通玩家身份在原版服务器游玩，无需服务端改动
-- 可插拔组件接口：LLM/TTS/STT/Avatar/Caption 各自支持多种实现
+- 单一循环与单一记忆跨多平台（Discord/Telegram/Twitch/Minecraft）
+- 感知批量处理：每批调用一次模型并按优先级门控
+- 本地嵌入日记回忆、人物卡与夜间 consolidation 记忆机制
+- LLM/TTS/STT/Avatar 均位于抽象接口后，可换实现
 
 ## 适用场景
 
-- 在 Discord/Telegram 上有一个记得我的长期 AI 伙伴
-- 让 AI 角色加入我的 Minecraft 服务器和其他玩家互动
-- 直播时驱动带表情与口型的虚拟形象
-- 本地部署一个不依赖云端的语音 AI 伴侣
+- 在 Discord/Telegram 与朋友长期聊天的陪伴角色
+- 虚拟主播在 Twitch 直播中互动（PNG/VRM/VTube Studio 头像）
+- 在原版 Minecraft 服务器上与其他玩家一起游玩的 AI 玩家
 
 ## 场景标签
 
-`聊天机器人` `语音 Agent` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7088e99cd6c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5c62a402ffe0` · [字段定义](../../DATASET.md)*

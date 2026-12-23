@@ -4,7 +4,7 @@
 
 **面向 SRE 团队的自托管 AI 事件管理平台**
 
-自托管的 AIOps 平台：接收 Alertmanager、PagerDuty、Grafana、Datadog、Zabbix 等 webhook 及 Slack 频道的告警，启动 LLM agent 会话，通过网关工具（SSH、Kubernetes、Grafana、VictoriaMetrics 等）查询基础设施，并结合 runbook 与跨事件记忆检索生成根因结论；高风险修复操作转为提案，经 UI 或 Slack 审批后执行。多 LLM 供应商可选，含预合并代码审查、Git 仓库只读镜像、Google Drive 读取、Cron 定时调查等连接器，数据不出自建环境。提供 Web 仪表盘与 Docker Compose/Helm 部署。
+自托管的 AIOps 平台：从 Alertmanager、PagerDuty、Grafana、Datadog、Zabbix webhook 或 Slack 频道接入告警，为每起事件启动 LLM agent 会话，通过网关工具（SSH、Kubernetes、Grafana、VictoriaMetrics 等）查询基础设施并结合 runbook 与跨事件记忆进行调查；风险操作需在 UI 或 Slack 中审批后才执行。支持多 LLM 提供商与 OpenAI 兼容本地端点，SSH 默认只读并可按命令允许/拒绝，结果回写仪表盘与 Slack。安装方式为 GHCR 预构建镜像的 Docker Compose 或 Helm chart。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多源告警接入（Alertmanager/PagerDuty/Grafana/Datadog/Zabbix webhook、Slack 频道监控）
-- LLM agent 通过 SSH/Kubernetes/监控网关工具调查事件，产出根因分析
-- 审批门控的修复执行与受控 SSH（默认只读、可按命令白/黑名单）
 - 多 LLM 支持：OpenAI、Anthropic、Google、OpenRouter 及任意 OpenAI 兼容本地端点
+- 审批门控的修复执行：风险操作以提案形式待用户确认
+- SSH 默认只读，可按连接器配置允许/拒绝的具体命令
+- Cron 定时任务可调度周期性 agent 调查
 
 ## 适用场景
 
-- 为自托管监控栈自动调查告警根因
-- 在审批门控下执行基础设施修复动作
-- 将 agent 调查结果回流到 Slack 与仪表盘
-- 定时运行 agent 巡检并把结果发布到频道
+- 告警触发后自动调查根因并回传到仪表盘和 Slack
+- 让 agent 在合并前审查基础设施变更（Puppet/Hiera、告警规则）
+- 数据不离开自有基础设施的事件管理部署
+- 定时对指定渠道执行周期性 agent 检查
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`AI 助手` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **Self-hosted, AI-powered AIOps platform for SRE teams.**
-> L5: Ingests alerts from your monitoring stack, investigates them with LLM agents that reach your
 > L25: 2. **An agent investigates** — a full LLM agent session queries your infrastructure through gateway tools (SSH, Kub
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `805d86b4b0ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `dae310341db6` · [字段定义](../../DATASET.md)*

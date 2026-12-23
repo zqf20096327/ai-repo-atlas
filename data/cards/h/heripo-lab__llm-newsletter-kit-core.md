@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/heripo-lab/llm-newsletter-kit-core) · 组织维护
 
-**给开发者的 LLM 通讯自动化框架：抓取→分析→生成全流程**
+**给开发者的 LLM 新闻邮件自动化编排框架**
 
-TypeScript/ESM 的 type-first 工具包，编排爬取、LLM 分析、内容生成、保存四个阶段，各阶段通过支持依赖注入的 Provider 接口替换（爬虫/LLM/数据库/邮件/日志）。内置重试、结构化日志、爬取部分失败处理与预览邮件；持久化、调度与订阅者投递由使用方应用提供。源自韩国文化遗产通讯服务 Research Radar（参考实现），核心包经 npm 分发，需 Node.js 特定版本，模型提供方需另行安装 AI SDK 适配器。
+源自韩国文化遗产通讯服务 Research Radar 的 TypeScript 框架，编排 Crawling → Analysis → Content Generation → Save 四阶段流水线，各阶段通过可依赖注入的 Provider 接口替换（爬虫/LLM/数据库/邮件/日志）。内置重试、结构化日志、部分爬取失败处理与预览邮件；持久化、调度与订阅者投递由使用方应用实现。以 ESM-only npm 包发布，需 Node.js 特定版本范围，模型接入需另装 AI SDK 兼容 provider。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ TypeScript/ESM 的 type-first 工具包，编排爬取、LLM 分析、内容生�
 
 ## 能力要点
 
-- Crawling→Analysis→Generation→Save 四阶段可编排，各阶段 Provider 可替换
-- 每阶段可配置独立模型与提示词，支持结构化输出分析（标签、图片上下文、1–10 重要性评分）
-- 内置重试、链式选项、预览邮件、爬取部分失败处理
-- 发布条件判定：候选数量或重要性分数阈值触发生成
+- 四个阶段的 DI Provider 接口均可替换，无厂商锁定
+- 每阶段可配置独立模型与 prompt，输出 token 上限与重试可调
+- 内置重试、结构化日志与预览邮件等运维功能
+- 附带 Research Radar 参考实现与真实生成样例
 
 ## 适用场景
 
-- 自动生成领域专家通讯，按重要性评分筛选候选文章
-- 为学术/行业趋势追踪搭建 AI 驱动的内容流水线
-- 在不被供应商锁定的情况下替换爬虫、LLM、数据库与邮件组件
+- 为特定领域自动生成周期性研究动态邮件
+- 在代码层自定义爬取、评分与生成逻辑，避免 no-code 限制
+- 复用参考实现搭建自己的 AI 内容流水线
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` `AI 写作` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: A type‑first, extensible toolkit that automates LLM‑based newsletter creation end‑to‑end. It orchestrates Crawling 
-> L44: - **Core (This Repository):** A domain-agnostic, type-safe engine. It orchestrates the full lifecycle (Crawling → A
 > L76: - The core uses AI SDK 7 and Zod 4. Install an AI SDK-compatible model provider separately; provider adapters are d
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `619e2452bf88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a23f40d7a93d` · [字段定义](../../DATASET.md)*

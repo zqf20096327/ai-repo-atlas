@@ -2,15 +2,15 @@
 
 ⭐ 67 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
-**面向 AI/Agent 日志的压缩、分类与检索工具包**
+**AI agent 日志的压缩、分类与检索工具库**
 
-针对 agent 运行产生的大规模日志，提供三个能力模块：压缩（基于语言模型的无损压缩，支持 NVIDIA GPU、Apple 芯片 GPU 与 CPU 三种运行方式，输出字节级可还原归档）、分类（训练阶段用 LLM 嵌入拟合 n-gram 线性模型，推理阶段仅做 CPU 字典查表，覆盖越狱、提示注入、钓鱼等 9 类安全标签）以及规划中的检索。以 pip 包发布，需 Python 3.11+ 与 C 编译器。项目自述处于早期阶段，检索模块尚未完成。
+面向 AI agent 日志的处理工具包，分三步：第一步用语言模型加速日志的无损压缩（压缩比 12.7x，`--long` 达 14.6x），归档字节级可还原并带 CRC32 校验；第二步训练期使用 LLM、运行期为字典查找的快速文本分类器，预训练 9 个安全类别（钓鱼、提示注入等），支持自定义类别训练；第三步搜索功能标注为即将推出。需要 Python 3.11+ 与 C 编译器，支持 NVIDIA GPU、Apple Silicon GPU 或 CPU。项目自述仍处早期阶段。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于语言模型的无损日志压缩，归档跨 GPU/CPU 字节级一致
-- 分类器推理阶段无需 LLM，仅为 CPU 上的 n-gram 查表
-- 覆盖越狱、提示注入、钓鱼等 9 类安全标签分类
-- 提供 Python API 与 CLI（compress/decompress/verify/doctor）
+- 无损压缩：GPU/Apple Silicon/CPU 产出字节相同的归档，--verify 与 --doctor 提供校验
+- 运行时为字典查找的分类器：单 CPU 核约 100 MB/秒/类别
+- 预训练 9 个安全类别分类器（约 30 MB/个），可训练自定义分类并保存为 safetensors
+- 内置研究子项目：congruent decoding、Hutter Prize、FM-index 语料检索
 
 ## 适用场景
 
-- 压缩与归档 agent 运行产生的大规模日志
-- 对日志批量筛查越狱、提示注入等安全事件
-- 科研场景下研究基于语言模型的文本压缩与分类
+- 压缩大量 agent trace 日志并跨机器还原
+- 对消息文本批量标记钓鱼、提示注入等安全风险行
+- 训练自定义类别的快速文本分类器
 
 ## 场景标签
 
-`LLM 可观测性` `科研工具` · 领域:评测与运维
+ · 领域:AI 基础设施/日志处理
 
 ## 证据(README 行号)
 
-> L10: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something
-> L47: Flagging logs (ex. for jailbreaks or prompt injection) needs a classifier cheap enough to run over every byte. ilog
+> L9: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something 
+> L17: Needs Python 3.11+ and a C compiler, on Linux or macOS. Runs on an NVIDIA GPU (about 12 GB free), an Apple-silicon 
+> L44: # Step 2: Classification
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ce6668dbc8d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9ba1f635568a` · [字段定义](../../DATASET.md)*

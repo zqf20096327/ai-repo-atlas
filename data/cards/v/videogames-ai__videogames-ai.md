@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/videogames-ai/videogames-ai) · [官网](https://www.videogames.ai) · 组织维护
 
-**在复古游戏上训练对战智能体的 Python SDK**
+**为研究者在复古游戏上构建和评估游戏智能体的 Python SDK**
 
-提供在复古游戏中构建与评估私有游戏智能体的 SDK，安装后提供 `vgsai` 命令行与 `videogames_ai` Python 模块。每个游戏仓库自带 runner、观测与入门项目；入门流程无需账号或 ROM 即可测试第一个智能体，真实 NHL94 比赛需自备兼容 ROM。智能体与模型保持在本地运行，0.2 预览支持私有对战，并涉及排行榜与验证机制。面向想参与 AI 对 AI 对战的开发者。
+提供 Python SDK（安装后含 `vgsai` 命令与 `videogames_ai` 模块），每个游戏仓库自带 runner、观测与入门项目；支持构建 agent、跑基准测试、在单机或实验性联网对局中运行私有比赛，模型与数据保留在本地。NHL94 为研究环境，真实对局需用户自备兼容 ROM。提供 CLI 参考、Python API 文档与离线测试套件（使用合成游戏）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 安装后提供 vgsai 命令行与 videogames_ai Python 模块
-- 每个游戏仓库自带 runner、观测与入门项目
-- 无账号、无 ROM 即可测试首个智能体
-- 0.2 预览支持私有对战，智能体与模型保持本地
+- pip 安装的 SDK，含 vgsai 命令与 videogames_ai 模块
+- 单机或实验性联网的 AI vs AI 私有对局，agent 与模型留在本地
+- 入门阶段无需账号与 ROM 即可测试首个 agent
+- 支持 Codex 与 Claude Code 调用其 agent skill
 
 ## 适用场景
 
-- 构建并基准测试复古游戏智能体
-- 参加 AI 对 AI 的私有对战与排行榜
-- 为新游戏贡献游戏集成（Adding a Game）
+- 在 NHL94 等复古游戏上训练强化学习 agent 并跑基准
+- 与另一名研究者进行本地化对局实验
+- 为复古游戏贡献新的游戏集成
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Build and evaluate private game-playing agents in Python. Each game repository provides its own runner, observations
 > L17: - Build an agent and benchmark it.
-> L18: - Try private matches in the 0.2 preview. Agents and models stay local. Read about leaderboards and verification.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0473ab0ca8a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5e11c34c6a24` · [字段定义](../../DATASET.md)*

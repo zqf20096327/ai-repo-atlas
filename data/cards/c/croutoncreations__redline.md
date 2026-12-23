@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 组织维护
 
-**排队调度 agent 任务，在订阅配额过期前用 Codex/Claude Code 跑完**
+**调度器：在订阅配额过期前排队并执行 coding agent 任务**
 
-用 Go 编写的本地调度器（macOS 菜单栏应用 + 无头服务 + CLI + 仪表盘），监视 Codex 与 Claude 订阅的 5 小时/每周配额窗口，把排队任务（测试补齐、重构、依赖升级等）在剩余配额充足或临近重置时派发给所选编码 agent CLI。机制包括预留配额（reserve）、RUN/WAIT/UNKNOWN 决策记录、firesale 加速与过期 API 额度消耗；任务在 Git worktree 或 DevX 会话中隔离运行，默认自动派发关闭。仅本地运行：loopback 服务 + SQLite，无云端与遥测。
+面向付费使用 Codex 或 Claude 订阅的开发者：监控 5 小时/每周配额窗口，在配额将闲置或临近重置时按策略（RUN/WAIT/UNKNOWN，附解释）派发排队任务到 Codex CLI、Claude Code、Pi、Hermes 等命令行 harness。任务在 Git worktree 或 DevX 会话中隔离运行，保留结果、工件与日志；默认不开启自动派发，保留可配置的预留额度。本机运行（SQLite + 回环服务），无云端与遥测，提供 macOS 菜单栏应用与跨平台 CLI/服务、HTTP API 与 MCP server。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 监视 5 小时/每周配额窗口，按 pace gap 策略决定 RUN/WAIT/UNKNOWN 并记录理由
-- 支持 Codex CLI、Claude Code、Pi、Hermes 或任意命令作为执行 harness
-- 内置 MCP server，agent 可查询配额、检查队列、添加任务
-- 预留配额、tier 解锁、过期 API 额度消耗与 opt-in redemption 机制
+- 监控 5 小时/每周配额窗口，按 pace gap 策略决定 RUN/WAIT 并记录每条决策理由
+- 任务在 Git worktree/DevX 会话隔离运行，保留结果、工件与日志
+- Firesale 临近重置加速执行，可选兑换即将过期的 banked resets 与月度 API credits
+- 内置 MCP server 与 Claude Code 本地插件，agent 可查询配额、入队、询问调度原因
 
 ## 适用场景
 
-- 订阅配额临近重置时自动跑积压的重构和依赖升级任务
-- 无人值守夜间在 Linux 服务器上派发排队任务
-- 订阅附赠的月度 API 额度过期前消耗掉
-- 让 Claude Code 通过 MCP 查询调度器为何在等待
+- 在订阅配额被浪费前排队跑测试补齐、重构、依赖升级、文档整理
+- 夜间让 Linux 服务器无头派发积压的 agent 任务
+- 通过 MCP 在与 coding agent 对话中直接查询配额与队列
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L5: Redline watches your Codex and Claude allowances and dispatches queued agent jobs when there's
 > L43: - **Works with your agents.** Codex CLI, Claude Code, Pi, Hermes, or any command. Redline does
-> L44:  not replace your harness; it decides when to launch it.
-> L186: Redline ships an MCP server so Codex, Claude Code, or Pi can check allowance, inspect the queue,
+> L147: 1. **Monitor.** Redline reads the same 5-hour and weekly windows your CLIs see, reusing a local
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4fe32c6d2687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4c5982e9ec74` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/davidalmeida90/glassbench) · [官网](https://davidariasfinance.com/glassbench/) · 个人维护
 
-**连接并基准评测金融 agent 系统的开源平台，附模拟交易**
+**金融 agent 系统的统一接入与基准测试平台**
 
-Glassbench 将金融 agent 系统（官方 TradingAgents、AI Hedge Fund、Vibe-Trading 及自建系统，经适配器接入且不修改引擎）接到同一平台，在同一股票与日期上运行并记录每个 agent 的读取、推理与决策。提供逐 agent 实时/回放前端、SQLite 运行数据库（含 token、成本、工具调用等字段，可筛选导出 CSV）、模型与框架基准、周度回测网格，以及将结果转为 Interactive Brokers 模拟账户 bracket order 的连接。README 明确其为研究与教育工具，订单只发往模拟账户，不构成投资建议。
+将 TradingAgents、AI Hedge Fund、Vibe-Trading 及自定义系统通过适配器接入同一平台，在同一股票与日期上运行并逐条记录 agent 的读取内容、推理流与决策，存入 SQLite 运行数据库（含模型、成本、工具调用等字段，可过滤导出 CSV）。提供每 agent 的实时/回放前端、模型与框架基准、周度网格回测（对照买入持有与随机安慰剂），并可通过 trade.py 把一次运行转为 Interactive Brokers 纸账户的 bracket 订单。声明为研究与教育工具，仅限 paper 交易。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Glassbench 将金融 agent 系统（官方 TradingAgents、AI Hedge Fund、Vibe-
 
 ## 能力要点
 
-- 三个金融 agent 引擎经单一适配器原样接入，可观测每个 LLM 调用与工具调用
-- SQLite 记录每次运行并附带作者 117 次运行数据库，支持全文搜索与 CSV 导出
-- 支持任意 provider 与模型 id，可并排对比同股同日的两个模型/框架及其成本
-- 回测对照 buy-and-hold、均线规则与打乱评级安慰剂
+- 每 agent 一张卡片的前端，展开可见每次 LLM 调用与工具调用结果，运行可逐步回放
+- SQLite 运行数据库记录框架版本、模型、成本、评级等字段，附作者 117 次运行数据
+- 基准测试可指定任意 provider/model id，DeepSeek 为默认，支持本地 Ollama 与 llama.cpp 模型
+- trade.py 将运行结果转为 Interactive Brokers 纸账户 bracket 订单
 
 ## 适用场景
 
-- 在同一股票与日期上对比不同金融 agent 框架的决策方法
-- 记录并回放 agent 运行的完整推理与工具调用轨迹
-- 将完成的运行转为 Interactive Brokers 模拟账户订单
-- 用本地模型零 API 成本运行金融 agent 并与商业模型对比
+- 在同一股票和日期上对比多个金融 agent 框架的表现与成本
+- 回放并审查每次 agent 运行的推理过程与工具调用
+- 对金融 agent 策略做周度网格回测并对照基准规则
+- 把一次分析结果落地为纸账户交易订单进行演练
 
 ## 场景标签
 
-`金融量化` `模型评测` `LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型评测` `金融量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: Glassbench: connect and benchmark finance agent systems in one platform, then trade on them. Frameworks TradingAgent
 > L15: Glassbench connects finance agent systems to one platform, runs them on the same stock and date, and records what t
+> L19: - **Benchmark models and frameworks.** Pick the provider and type any model id; DeepSeek is the default, and OpenAI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `8ffe8d9f5f12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b72d3b5c462d` · [字段定义](../../DATASET.md)*

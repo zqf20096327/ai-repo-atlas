@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · 个人维护
 
-**ComfyUI 角色生成节点包：从下拉选项产出连贯可复现的角色提示词**
+**ComfyUI 角色提示词生成节点：下拉选属性生成一致可复现的角色描述**
 
-一组 ComfyUI 自定义节点，将下拉菜单选择转换为自然语言角色描述（prompt_text/prompt_json），供图像模型渲染。约束引擎自动避免特征冲突（如胡须配寸头），每个字段可随机/锁定/省略，结果由种子驱动可复现。包含人物、原型（knight/astronaut 等）、Cosplay（手写正装描述）、生物化角色等节点，以及转面/表情/服装/场景/年龄表等表单生成节点。克隆到 custom_nodes 即用，无 Python 依赖。
+一组 ComfyUI 自定义节点，通过可锁定/可随机的下拉选项构建角色的年龄、种族、面部、发型、身材、服装、姿势、光照等属性，由约束引擎消除互相矛盾的描述，输出自然语言提示词文本与 JSON，供图像模型渲染。包含随机人物、原型（骑士/宇航员等）、Cosplay（带手写服装描述的角色名录）、生物变形等节点，以及 Turnaround/Expression/Outfit/Scene/Age Progression 等参考表节点；种子驱动可复现，跨版本种子会漂移，可用 Vault 保存角色。安装需 clone 到 custom_nodes，无 Python 依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 下拉选择生成自然语言角色提示词，约束引擎自动消解特征冲突
-- 种子驱动可复现，字段可锁定/随机/省略
-- Cosplay 角色带手写正装描述，包含跨性别适配与命名生物节点
-- Turnaround/Expression/Outfit/Scene/Age 等表单节点与 Vault 预设保存
+- 下拉选择或随机生成角色属性，约束引擎自动处理属性冲突（如短发配胡须）
+- Cosplay 节点为每个角色提供手写、核对原作的服装描述，可在不认识该角色的 checkpoint 上渲染
+- 种子驱动的可复现生成；Vault Save/Load 保存并跨版本复用角色
+- Turnaround/Expression/Outfit/Scene/Age Progression 节点从同一 prompt_json 生成多视角/表情/服装/场景/年龄列表
 
 ## 适用场景
 
-- 不写提示词工程，直接生成完整角色描述供文生图模型渲染
-- 批量生成同一角色的多角度/表情/服装/场景参考图
-- 在节点内浏览和搜索各 IP 的 Cosplay 角色库并逐个排队渲染
+- 不写提示词工程，通过菜单生成一致的角色图像描述
+- 为虚构角色生成准确的 Cosplay 服装描述提示词
+- 为同一角色批量生成多角度参考图或表情表
+- 保存喜欢的角色并在后续工作流中复用
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L96: |**Identity Forge**|Lockable dropdowns in collapsible groups + the constraint engine → `prompt_text` (prose), `prom
+> L1: # ComfyUI Identity Forge
 > L110: Clone into `custom_nodes` and restart ComfyUI (no Python dependencies):
+> L121: 1. Add **Identity Forge**, connect `prompt_text` → **CLIP Text Encode**.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b1b4389823d6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `38d582862e11` · [字段定义](../../DATASET.md)*

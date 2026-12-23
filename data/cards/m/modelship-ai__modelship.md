@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/modelship-ai/modelship) · [官网](https://docs.model-ship.ai/) · 组织维护
 
-**自托管 OpenAI 兼容推理网关：多模型共享 GPU 统一服务**
+**自托管 OpenAI 兼容推理网关：多模型共享 GPU 一站服务**
 
-基于 Ray Serve 的自托管推理网关，以 OpenAI 兼容的 /v1 端点提供推理、工具调用、嵌入、语音转写、TTS 与图像生成，服务端管理会话状态并可代为调用 MCP 服务器。每个模型作为独立 Ray Serve 部署运行，可按比例分配 GPU 显存或在 CPU 上运行；模型集合支持增量变更与逐模型蓝绿切换，网关可水平扩展而无需分片用户。通过独立 Open Responses 合规套件测试 /v1/responses，README 报告 17/17 通过。
+基于 Ray Serve 的自托管推理网关，提供 OpenAI 兼容的 /v1/responses、chat completions、embeddings、realtime 语音与图像生成端点。多模型可共享一块或多块 GPU（按模型分配 GPU 显存比例），后端支持 vLLM、llama.cpp、Diffusers、whisper.cpp、sherpa-onnx、stable-diffusion.cpp 共存部署；内置服务端 MCP 工具执行、跨副本共享的会话状态存储、模型集增量更新与蓝绿切换。提供 CUDA/Vulkan/Metal/CPU 多种镜像与 uv 安装途径，附带 Prometheus/Grafana 可观测性配置。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 统一提供 chat、嵌入、STT、TTS 与图像生成端点
-- 六种推理后端（vLLM、llama.cpp、stable-diffusion.cpp、Diffusers、whisper.cpp、sherpa-onnx）在同一部署共存
-- 每模型独立部署与 GPU 显存比例分配，支持 CPU-only 与 NVIDIA/AMD/Intel GPU、Apple Silicon
-- 服务端 MCP 工具执行、会话状态存储与 Prometheus/OpenTelemetry 可观测性
+- OpenAI 兼容 /v1 端点覆盖文本、嵌入、转录、语音、图像生成
+- 多后端（vLLM/llama.cpp/whisper.cpp 等 6 种）单集群共存，按模型分配 GPU 份额
+- 服务端 MCP 工具调用与 require_approval 审批流
+- 17/17 通过独立 Open Responses 合规测试套件
 
 ## 适用场景
 
-- 让现有 OpenAI 兼容 agent 只改 base URL 即可运行在自有硬件上
-- 在同一套 GPU 集群上同时服务 LLM、嵌入、语音与图像模型
-- 为实时语音应用自建 STT+LLM+TTS 流水线
-- 需要服务端工具调用与会话状态的自托管 agent 后端
+- 为已有 OpenAI SDK 的 Agent 应用换成自有硬件后端
+- 在自有 GPU 上跑实时语音助手（STT+LLM+TTS 流水线）
+- 在同一网关上同时服务 RAG 嵌入、对话与图像生成模型
+- 需要多模型蓝绿切换与零停机更新的推理集群
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `图像生成` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: **Your agents already speak OpenAI. Give them a backend you own: `/v1/responses` for text, `/v1/realtime` for voice
 > L13: Modelship serves the whole agentic surface — reasoning, tool calling, server-side conversation state, and MCP serve
-> L129: Each model runs as an isolated Ray Serve deployment with its own lifecycle, health checks, and resource budget. Si
+> L21: - **A stack that fits the hardware you have.** Allocate GPU fractions per model (70% for the LLM, 5% for TTS), or r
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6a5e28d7bb62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `147506a2cf7e` · [字段定义](../../DATASET.md)*

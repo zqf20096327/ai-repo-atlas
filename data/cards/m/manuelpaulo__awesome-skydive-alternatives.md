@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/manuelpaulo/awesome-skydive-alternatives) · 个人维护
 
-**开源 Skydive 替代项目的索引对比清单（257 个仓库）**
+**OpenAI Skydive 开源替代品的策展对比清单**
 
-收录 OpenAI Skydive 公布后出现的开源桌面语音+屏幕 agent 替代项目：按话题与名称搜索去重后索引 257 个仓库，并对其中 29 个从平台、模型、本地/离线支持、安装方式、安全控制与成熟度等维度做表格对比，附快速推荐与选择指南。面向正在挑选桌面 agent 的用户和决定贡献方向的开发者。列表声明独立、与 OpenAI 无关联，star 数有核查日期，速度数字为开发者自测而非独立基准。
+对 OpenAI Skydive（2026 年 12 月发布的 macOS 实时 computer-use 界面）出现后的开源替代项目进行索引与对比的清单页面：索引 536 个项目，对 34 个项目按平台、模型、本地/离线支持、安装方式、安全控制与成熟度做表格化对比，并提供快速选型推荐与截图演示。声明独立维护、与 OpenAI 无关联；标注星标数与性能数字为开发者自述、非独立基准。面向正在选择桌面语音-agent 的用户与决定贡献方向的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 索引 257 个仓库，对 29 个项目做多维度表格对比
-- 对比维度覆盖平台、模型、本地/离线、安装方式与安全控制
-- 提供快速推荐分类（跨平台、全本地、最轻量等）与选择指南
-- 声明 star 数核查日期，并注明速度数字为开发者自测
+- 索引 536 个项目，34 个入选表格对比
+- 对比维度含本地/离线支持、安装路线、安全控制与成熟度
+- 快速选型板块按跨平台、全本地、最小体积等场景给出条目
+- 声明性能数字为开发者自述、非独立基准测试
 
 ## 适用场景
 
-- 挑选适合 Windows/Linux 的开源桌面语音 agent
-- 寻找完全本地运行、数据不出机器的方案
-- 选一个开源项目参与贡献
+- 在选桌面语音-agent 前浏览开源替代方案列表
+- 查找支持全本地/离线运行的 computer-use 项目
+- 为 Windows/Linux 平台寻找 Skydive 类工具的候选
+- 开发者挑选想参与贡献的同类项目
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **Every open-source alternative to OpenAI Skydive, compared in one place.**
-> L7: Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 257 of them a
+> L7: Within 48 hours, dozens of open-source alternatives appeared — and they kept coming. This page indexes 536 of them a
 > L19: **Who it is for.** Anyone choosing a voice-and-screen desktop agent today, and developers deciding which project to
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `37a45ce88973` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `425fb331e4eb` · [字段定义](../../DATASET.md)*

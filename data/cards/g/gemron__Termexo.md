@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**为编码 agent 提供本地终端工作台，可从手机重连**
+**给编程 agent 用户提供的本地终端工作台，集中管理多个 agent 会话**
 
-基于 Tauri 2 与 Angular 22 的本地优先终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 等编码 agent 各提供一个终端标签页，支持会话恢复、handoff 交接、浮动 HUD 提醒、任务板与模型/账户配置。通过本地 MCP 服务器让 AI 操作其他 agent 终端；另提供 Fleet 伴生应用做多机任务路由，以及经自建 relay 或可信 LAN/VPN 的手机远程访问。不含模型订阅，agent CLI 需自行安装配置。
+基于 Tauri 2 与 Angular 的本地终端工作台，为每个编程 agent 提供独立终端：支持会话交接（handoff）、原生会话恢复、浮动状态 HUD、任务看板，以及通过 MCP 让一个 agent 控制另一个 agent 的终端。可通过自建 relay 或受信 LAN/VPN 从手机重连同一终端，配套 Fleet 应用做多机任务路由。桌面安装包覆盖三大系统，也可经 npx 运行；不含模型订阅，需自行安装 agent CLI 与模型访问。
 
 ## 筛选速览
 
@@ -13,28 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每个编码 agent 一个终端，支持恢复原生会话与跨 agent handoff
-- 本地 MCP 服务器让 AI 查看和操作其他 agent 终端（默认关闭，仅限本机）
-- 经自建 relay / 可信 LAN / VPN 从手机重连同一终端，AES-256-GCM 加密
-- Termexo Fleet 按任务难度在多机节点间路由任务
+- 支持 8 种 agent CLI 自动连接 MCP（Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI）
+- 本地 MCP 服务器让 AI 列出/操作工作区终端并创建任务，默认关闭且仅限本机
+- 自建 HTTPS relay 从手机重连终端，会话帧使用 AES-256-GCM 加密
+- Termexo Fleet 伴随应用做多机任务路由、子代理隔离 Git worktree 与限流转移
 
 ## 适用场景
 
-- 同时运行多个编码 agent，分别负责实现、测试与代码审查
-- 离开电脑后用手机查看 agent 进度并回复审批请求
-- 把一个 agent 的对话连同上下文交给另一个 agent 继续
-- 在多台机器间按账号和模型分配任务并跟踪执行
+- 在同一界面并排运行实现与代码审查等多个 agent 终端
+- 把进行中的会话交接给另一个 agent 并保留上下文
+- 开发机长时间跑任务时用手机回复审批和指令
+- 按任务难度把工作路由到不同机器与模型账户
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `332941283fd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `583b5a621bed` · [字段定义](../../DATASET.md)*

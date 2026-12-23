@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
 
-**开源自托管客服平台：工单、帮助中心、聊天挂件与知识库问答**
+**自托管客服平台：工单/帮助中心/聊天挂件/知识库AI，多品牌单部署**
 
-一个多品牌（multi-tenant）客户支持平台，单次 Docker Compose 部署即可提供工单系统（SLA、自动化规则、宏）、多语言帮助中心、实时聊天挂件与基于自有知识库的 AI 回答。AI 回答仅引用品牌知识库（文章、PDF/DOCX、爬取网页、Notion、Google Drive）并标注来源，置信度不足时转人工；支持坐席辅助、AI 工单分派与语音转写。英语/阿拉伯语双语，含 RTL 布局。定位为 Zendesk/Freshdesk/Zoho Desk 的自托管替代，AGPL-3.0 许可，要求 2 vCPU/4GB 的 Linux 主机与 S3 存储桶。
+自托管的开源客户支持平台，把工单系统（SLA、自动化规则、宏）、帮助中心（中英阿三语、RTL 布局）、聊天挂件与基于知识库的 AI 答案整合进一次 Docker Compose 部署，通过 Postgres 行级安全支持多品牌隔离。渠道覆盖 Email/Telegram/WhatsApp/Messenger/Instagram/Web 表单/REST API。面向需要将客服数据留在自有服务器、且服务于多品牌/多语言的团队。AI 功能默认关闭，需品牌管理员开启，且仅在自有知识库内作答并引用来源。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- AI 回答仅限品牌知识库并引用来源，无答案时转人工
-- Email/Telegram/WhatsApp/Messenger/Instagram/挂件/Web 表单/REST API 多渠道汇入同一工单池
-- 每品牌独立收件箱、域名、帮助中心与 AI 知识，Postgres 行级安全隔离
-- 提供 Zendesk/Freshdesk/Zoho Desk 导入器与人工 CSV 映射
+- 多品牌单部署，Postgres 行级安全实现租户隔离
+- AI 仅从品牌知识库作答并引用来源，无法回答时转人工
+- 渠道统一进同一工单流：Email、Telegram、WhatsApp、Meta 系、挂件、REST API
+- 英/阿双语界面与 RTL 布局，附 Zendesk/Freshdesk/Zoho Desk 导入器
 
 ## 适用场景
 
-- 企业自托管多品牌客服工单系统
-- 基于自有帮助中心文档给访客提供有出处的 AI 问答
+- 把多品牌客服工单、帮助中心与聊天挂件部署在自己的服务器上
+- 让 AI 客服仅基于公司知识库回答并自动引用来源
 - 从 Zendesk/Freshdesk 迁移历史工单数据
-- 搭建英阿双语的帮助中心与聊天挂件
+- 同时服务英语与阿拉伯语客户
 
 ## 场景标签
 
-`文档问答` `RAG` `聊天机器人` · 领域:对话与助手
+`RAG` `文档问答` `聊天机器人` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **Self-hosted customer support: ticketing, a help center, a live chat widget and grounded AI, in one deploy that ser
 > L32: - **AI that stays inside your knowledge.** The assistant answers only from the brand's knowledge base, cites its so
-> L120: You need a Linux server with Docker Engine and the Compose v2 plugin, 2 vCPU and 4 GB of memory, two DNS names poi
+> L76: - Any provider pi-ai supports, by API key or subscription, or any OpenAI-compatible server such as Ollama or vLLM. 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `db2f26f1177b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `7e5eb41eedbb` · [字段定义](../../DATASET.md)*

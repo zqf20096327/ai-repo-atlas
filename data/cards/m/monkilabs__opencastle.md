@@ -1,10 +1,10 @@
 # monkilabs/opencastle
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 组织维护
+⭐ 84 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 个人维护
 
-**团队级 AI 编码助手配置与记忆共享的编译管理工具**
+**团队共享 AI 编码助手指令/技能/记忆的仓库层工具**
 
-OpenCastle 把 AI 编码助手的指令、技能、Agent 定义与项目事实存入仓库，编译为各助手（Claude Code、VS Code/Copilot、Cursor、Windsurf、OpenCode、Codex、Antigravity）的原生格式。Agent 停止时经钩子把项目相关记忆转为 lesson，随 PR 评审、全员加载；组织基线为 npm 包形式可跨仓库继承，并带 MCP 服务器策略收紧与 lock 文件漂移检查。自身不运行 agent，不需服务器与账号，依赖 Node.js 22.5+、git 与至少一个助手。含实验性 Convoy 多任务并行引擎。
+OpenCastle 将 AI 编码助手的指令、技能、agent 定义与策略放入代码仓库，编译为各助手（Claude Code、Copilot、Cursor、Windsurf、OpenCode、Codex CLI、Antigravity）的原生格式；agent 停止时通过 hook 将项目相关记忆沉淀为 lesson，随 PR 评审并在队友任务前自动加载。自身不运行 agent 或基础设施，需要 Node.js 22.5+、一个仓库、git 和至少一个助手。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@ OpenCastle 把 AI 编码助手的指令、技能、Agent 定义与项目事实�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 将仓库内的指令/技能/Agent 编译为 7 种助手的原生配置格式
-- Agent 停止钩子把项目记忆转为 lesson，随 PR 评审并全员自动加载
-- 组织基线作为 npm 包/Agent Plugin 跨仓库扩展，策略只可收紧
-- sync --check 与 lock.json 支持在 CI 中检测配置漂移
+- 把助手记忆编译为 7 种助手的原生格式并生成 lock 文件供 CI 校验漂移
+- Claude Code/VS Code hook 在 agent 停止时把项目知识沉淀为 lesson 随 PR 评审
+- 13 个角色 agent 定义、18 个领域技能、33 个工具集成按需加载
+- Convoy 引擎在 git worktree 中并行执行多步任务（实验性）
 
 ## 适用场景
 
-- 新成员克隆仓库后助手即继承团队既有经验
-- 统一管理多仓库的组织级助手标准与 MCP 策略
-- 在 CI 中校验助手配置未漂移
+- 新成员克隆仓库后助手指令、技能开箱即用
+- 团队把编码约定与踩坑经验作为 lesson 随 PR 共享
+- CI 中用 sync --check 检测助手配置漂移
+- 多仓库统一组织的 baseline 与策略管理
 
 ## 场景标签
 
-`提示工程` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L26: OpenCastle makes it the team's. Instructions, skills and agents live in the
 > L37: **With the tools you have, or on its own.** OpenCastle runs no agent, no
-> L118: |**Claude Code**|`CLAUDE.md`, `.claude/agents/`, commands in `.claude/commands/oc/`|`.claude/skills/`|`.mcp.json`|
+> L38: infrastructure and no search; it is the team's layer under the ones you already
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `75da422a8a5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b27f558417ec` · [字段定义](../../DATASET.md)*

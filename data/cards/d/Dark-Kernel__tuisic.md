@@ -2,9 +2,9 @@
 
 ⭐ 76 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Dark-Kernel/tuisic) · [官网](https://dark-kernel.github.io/tuisic/) · 个人维护
 
-**带 Vim 键位与 MCP 集成的 C++ 终端在线音乐播放器**
+**终端里的在线音乐播放器，支持 MCP AI 接入**
 
-用 C++ 与 FTXUI 编写的终端 UI 音乐流媒体应用，支持从 JioSaavn、SoundCloud、LastFM、YouTube 等平台搜索、播放、下载歌曲，另支持本地音乐库播放。功能包括 Vim 键位、播放列表、收藏、歌词（BETA）、MPRIS DBus、Cava 可视化、Discord Rich Presence 与守护模式。通过 tuisic --mcp-server 可作为 MCP 服务器接入 AI 客户端（BETA），实现 AI 集成。提供 AUR 包，Debian/Arch/macOS 需从源码编译安装。
+基于 C++ 与 FTXUI 的终端音乐流媒体应用，从 JioSaavn、SoundCloud、LastFM、YouTube 等平台搜索并播放歌曲，通过 mpv 播放、yt-dlp 下载。功能含 Vim 按键、播放列表、收藏、歌词、Cava 可视化、MPRIS/Discord Rich Presence、后台守护模式与本地音乐库播放。AI 相关：内置 MCP 服务器（BETA），可在 opencode 等 AI 客户端中配置以控制播放。安装途径包括 releases、AUR 包与各平台源码编译。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 多平台在线音源搜索、播放与下载（JioSaavn/SoundCloud/YouTube 等）
-- Vim 键位操作与本地音乐库播放（默认扫描 ~/Music，经 mpv 播放）
-- MCP 服务器模式（BETA），可接入 opencode 等 AI 客户端
-- MPRIS DBus、Cava 可视化、Discord Rich Presence 支持
+- TUI 内搜索并播放多个在线音源（JioSaavn/SoundCloud/YouTube 等）
+- MCP 服务器模式（--mcp-server）供 AI 客户端接入（BETA）
+- Vim motions、播放列表、歌词、Cava 可视化与 MPRIS/Discord 集成
+- 后台守护模式与本地音乐库播放
 
 ## 适用场景
 
-- 在终端里搜索并播放在线歌曲，不用浏览器
-- 通过 AI 客户端以 MCP 方式控制音乐播放
-- 用 Vim 键位管理播放列表、收藏与下载
+- 不想开浏览器、在终端里搜歌听歌
+- 通过 MCP 让 AI 客户端代为搜索和控制播放
+- 在 Linux/macOS 桌面集成媒体键与 Now Playing 控件
 
 ## 场景标签
 
- · 领域:音乐/桌面终端应用
+ · 领域:多媒体/桌面工具
 
 ## 证据(README 行号)
 
 > L3: TUI Online Music Streaming application with MCP support
 > L21: - Support for AI Integration via MCP (BETA)
-> L171: Use `tuisic --mcp-server` command in your ai client config.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `db963b1dc60f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1449ed21cca2` · [字段定义](../../DATASET.md)*

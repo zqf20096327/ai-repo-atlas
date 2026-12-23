@@ -2,9 +2,9 @@
 
 ⭐ 731 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 个人维护
 
-**面向 3D 打印用户的对话式 CAD 建模桌面应用**
+**面向3D打印用户的对话式AI CAD工具，生成可打印部件**
 
-桌面应用让用户用自然语言描述要打印的零件，由用户自有的 AI agent（Claude Code、Codex、Cursor 等，运行在用户自己的订阅上）生成 Python 参数化模型，本地 OCCT 内核构建 B-rep 实体并在实时查看器中展示。内置 15 条可打印性规则检查、参数滑块、装配与运动检查、多色与文字零件、3MF 导出嵌入打印设置，支持 27 个打印机配置档案。零件数据保存在本地、无需账号，但对话设计需联网；Mac/Windows/Linux 提供安装包，Windows 与 Linux 处于 beta。
+桌面应用，用户以自然语言描述想要的部件，接入的 AI agent 编写 Python 函数建模，生成 B-rep 实体并在实时查看器中呈现。内置 15 条可打印性检查规则、装配体碰撞检测、实测尺寸记录机制（拒绝 AI 猜测关键尺寸）、27 个打印机配置文件；导出 3MF/STL/STEP 并嵌入打印参数。建模、检查、导出全部本地运行，无账号；AI 对话在云端运行，需要联网。提供 Mac/Windows/Linux 安装包与 iOS/Android 配套应用。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自然语言生成参数化 Python 零件，实时查看器逐次更新
-- 15 条可打印性规则作用于精确 B-rep 实体，定位到具体面
-- 导出 3MF 嵌入打印设置，可直连 Bambu Studio/OrcaSlicer 等
-- 27 个打印机配置档案（Bambu Lab/Prusa/Voron/Creality/Anycubic）
+- AI 写 Python 函数生成 B-rep 实体（OCCT 内核），实时查看器随对话更新
+- 15 条可打印性规则检查精确实体，结论定位到具体面
+- 关键尺寸必须标记实测来源，AI 猜测会被拦截；支持照片/PDF/3MF 作为参照输入
+- 长时打印前自动生成小尺寸配合测试件，回填结果指导 AI 修改
 
 ## 适用场景
 
-- 用对话生成并调参一个适配自家设备的转接件
-- 长时打印前先打印小试装件验证配合尺寸
-- 批量排布同一零件铺满打印板并导出 3MF
+- 用自然语言让 AI 生成适配件并直接导出 3MF 打印
+- 打印前检查悬垂、薄壁、翘边等可打印性问题
+- 管理多部件装配项目并排布打印板
+- 通过分享链接把部件发布给他人浏览和下载
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L3: Tell your AI what you need printed. Watch the part take shape live. Print it.
 > L5: nurb turns the AI you already pay for into a CAD partner for 3D printing. You describe the part in plain words, the 
-> L102: You never have to read this, but for the curious: a part is a small Python function the AI writes, and its keyword
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `56b5977622aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `49ed626137ed` · [字段定义](../../DATASET.md)*

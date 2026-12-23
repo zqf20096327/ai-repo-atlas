@@ -4,7 +4,7 @@
 
 **用 YAML 状态机编排 AI agent 工作流的 Go CLI**
 
-以状态机方式编排 AI agent 的命令行工具：工作流用 YAML 定义，按退出码、命令输出或表达式做条件转移；通过 CLI 工具或 HTTP 直连方式调用 Claude、Codex、Gemini、GitHub Copilot、Mistral Vibe、OpenCode 等 agent，以及 OpenAI 兼容 API（Ollama、vLLM、Groq）。提供技能与角色注入、多轮会话、MCP 代理审计、并行/循环/子工作流、重试与超时、JSONL 审计日志、OTel 分布式追踪、gRPC 插件系统、TUI 与 REST API 服务。通过安装脚本、go install 或源码构建安装。README 附带安全声明：默认无沙箱，命令以用户权限执行。
+以 Go 编写的 CLI 工具，将 AI agent 调用编排为 YAML 定义的状态机工作流，支持基于退出码、命令输出或表达式的条件转移。可通过 CLI 工具（Claude、Codex、Gemini、GitHub Copilot、Mistral Vibe、OpenCode）或 HTTP（OpenAI 兼容 API、Ollama、vLLM、Groq）调用 agent，提供会话恢复、token 追踪、MCP 代理审计、gRPC 插件系统、OpenTelemetry 追踪、JSONL 审计日志与 TUI 面板。README 含安全免责声明：工作流直接执行 shell 命令且默认无沙箱，不应运行来自不受信来源的 YAML。安装支持安装脚本、go install 与源码构建。
 
 ## 筛选速览
 
@@ -21,20 +21,20 @@
 ## 能力要点
 
 - YAML 状态机工作流：条件转移、并行、循环、子工作流、重试与超时
-- 多 provider 接入：CLI 方式（Claude/Codex/Gemini 等 6 种）与 OpenAI 兼容 HTTP 直连
-- MCP 代理拦截与审计 agent 工具调用，OTel 追踪与 JSONL 审计日志
-- gRPC 插件系统与工作流包分发（GitHub Releases + 校验和验证）
+- 多 agent 接入：CLI 工具与 OpenAI 兼容 HTTP 双通道，带 prompt 模板与 token 追踪
+- MCP 代理拦截并审计 agent 工具调用，含 OTel span 与结构化日志
+- gRPC 插件系统、GitHub Releases 分发的 workflow packs、JSONL 审计与交换记录
 
 ## 适用场景
 
-- 把多步 AI agent 任务写成可复现的 YAML 工作流来运行
-- 需要对 agent 工具调用做审计与追踪的自动化流水线
-- 用本地推理后端（Ollama/vLLM）以 OpenAI 兼容接口驱动工作流
-- 在编辑器（Zed、acp.nvim）中通过 ACP 协议调用工作流 agent
+- 把多步 AI agent 任务定义成可复现、可审计的工作流
+- 统一编排多个 agent CLI 工具与自建模型服务
+- 需要对 agent 工具调用做拦截审计与分布式追踪的自动化流水线
+- 在 Zed 等 ACP 兼容编辑器中以 agent 形式调用工作流
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `096aeceeb98e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2c94bf6bc341` · [字段定义](../../DATASET.md)*

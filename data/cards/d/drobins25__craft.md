@@ -2,9 +2,9 @@
 
 ⭐ 86 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
-**面向 Claude Code 用户的插件：先问产品问题再规划、构建并测试功能**
+**Claude Code 插件：以产品问题驱动功能的规划、构建与测试**
 
-以 Claude Code 插件形式安装的编码工作流工具：先向用户提出产品层面的问题并自行处理技术细节，将功能规划为 story 后构建与测试；在用户批准前，代码库保持只读，Claude 的 Write/Edit 工具被门控，Shell 命令不受门控。提供 /craft:annotate 在运行中的页面上打点修改、/craft:mockup 三选一的 mockup 流程、决策记忆、设计 token 化的 taste engine、自动记录 bug 的 QA，以及跨会话的 notebook 项目记忆。通过 plugin marketplace 安装。
+一个 Claude Code 插件：先提出产品层面的问题再推导技术方案，将功能按故事规划、构建并测试。核心机制包括写入门（在未开通道前 Claude 的 Write/Edit 文件工具被拦截，代码保持只读）、决策卡与设计令牌记忆、Taste Engine（把批准的样式沉淀为 design tokens 并在后续构建中校验）、QA 自动归档缺陷、Notebook 跨会话项目记忆。通过 Claude Code 插件市场安装，仅作用于已用 craft 初始化的项目。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Write Gate：用户批准前代码库只读，Claude 文件编辑工具被门控
-- /craft:annotate 在打开的页面上打点评论并实时生效
-- Decision Memory 与 Taste Engine：决策与设计 token 沉淀到后续构建
-- Notebook：ideas/todos/notes 三类跨会话项目记忆
+- Write Gate：批准前代码库只读，Claude 的文件编辑工具被拦截
+- Taste Engine：将批准的设计沉淀为 design tokens，每次构建前自动校验
+- Mockup Funnel 与 Annotate：在运行中的页面上打点评论并实时看到改动
+- Notebook：想法/待办/笔记三类带日期的项目记忆，跨会话保留
 
 ## 适用场景
 
-- 在浏览器中直接指着页面提出界面修改意见
-- 让功能按先规划、后构建、再测试的流程推进
-- 沉淀设计决策与偏好供后续功能复用
-- QA 结果自动归档为 bug 记录
+- 在不放手写权限的前提下让 AI 规划并实现新功能
+- 在浏览器里对运行中的页面打点评论并迭代视觉效果
+- 把设计决策与偏好积累为团队可复用的设计令牌
+- 跨会话记录想法与待办并自动关联到相关任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e4484f6e34c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5ca64c5402c1` · [字段定义](../../DATASET.md)*

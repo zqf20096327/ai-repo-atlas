@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SchBenedikt/face) · [官网](https://dev.to/techtech/face-recognition-system-that-actually-works-453e) · 个人维护
 
-**本地人脸检测与识别应用：在自己照片集中查找特定人物**
+**本地照片库人脸检索应用：在本机回答某人出现在哪些照片**
 
-基于 Python/Streamlit 的本地照片人脸索引与搜索工具：导入照片后用 Buffalo_L 嵌入（SCRFD/RetinaFace 检测）建立本地索引，以余弦相似度排名回答"这个人出现在哪些照片"；含双人互 kNN 分组、人工审核命名、备份迁移与隐私删除控制。提供 Docker 镜像、setup 脚本与 PyPI 包（smart-face-recognition）三种安装途径，PyPI 包可作 Python 库、HTTP 服务或 Immich ML 后端嵌入。首启需联网下载模型权重，之后全程本地运行。
+基于 Python/Streamlit 的本地人脸索引与检索应用：导入经授权的照片后检测人脸、生成 Buffalo_L 嵌入并本地建索引，支持按查询图检索、mutual-kNN 分组建议、人工命名确认、备份导出与隐私删除控制；默认仅绑定 127.0.0.1，不搜索公网。同时发布 PyPI 包 smart-face-recognition，以库、HTTP REST 服务、Immich 兼容 ML 端点三种形式复用同一流水线。首次启动需联网下载模型权重，之后完全本地运行；README 强调分数仅为排序信号、不能作为身份证明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Buffalo_L 嵌入 + 余弦排名的本地人脸搜索，阈值可调（默认 0.40）
-- 互 kNN 两级分组算法生成待审核人脸组，不自动赋名
-- PyPI 包提供 Python 库、HTTP REST 服务与 Immich 兼容 ML 端点
-- 默认仅绑定 127.0.0.1，支持令牌鉴权与本地数据永久删除
+- Buffalo_L 嵌入 + SCRFD/RetinaFace 检测，5 万张起切换确定性 IVF-Flat 索引
+- 两级 mutual-kNN 分组算法，人工审核后才命名，可逆合并与检查点
+- PyPI 包提供 Python 库、HTTP REST 服务与 Immich 兼容 /predict 端点
+- 默认仅绑定回环地址，支持 OIDC + 邮箱白名单的共享服务器部署
 
 ## 适用场景
 
-- 在个人照片库中查找某个人物出现的照片
-- 为 Immich 相册提供本地人脸识别 ML 后端
-- 通过 REST 服务为 Nextcloud 应用接入人脸搜索
-- 对自己有权处理的照片做人脸聚类并人工命名归档
+- 在自己照片库里查找某个人物出现的全部照片
+- 将 Immich 的人脸识别机器学习后端替换为本地服务
+- 从 PHP/JS/Go 应用通过 REST API 调用人脸索引与搜索
+- 整理照片库：分组未命名人脸、去重、备份迁移
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L20: > **What is this?** You import photos you are authorized to process. The app
-> L96: - **Face search** with Buffalo_L embeddings (SCRFD when its local ONNX
-> L152: - **Immich-compatible ML endpoints** – `GET /ping`, `GET /`, and `POST /predict`
+> L103: - **Face search** with Buffalo_L embeddings (SCRFD when its local ONNX
+> L164: - **Immich-compatible ML endpoints** – `GET /ping`, `GET /`, and `POST /predict`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0171d4257532` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `97d237d4cba2` · [字段定义](../../DATASET.md)*

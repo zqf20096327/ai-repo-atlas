@@ -1,10 +1,10 @@
 # sehoon787/my-codex
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sehoon787/my-codex) · [官网](https://sehoon787.github.io/my-codex/) · 个人维护
+⭐ 32 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sehoon787/my-codex) · [官网](https://sehoon787.github.io/my-codex/) · 个人维护 · 中文 README
 
-**为 Codex CLI 装配多代理编排、技能与 MCP 服务器的 harness**
+**Codex CLI 的多 agent 编排套件：一个安装器配齐 20 个 agent 与技能库**
 
-面向 OpenAI Codex CLI 的一键安装代理装配器（harness）：安装脚本部署 Boss 元编排器、19 个核心代理（另有 17 个可选 AI 专家代理包）与 110 条技能条目（默认 core 配置仅向 Codex 暴露 30 条，可按 lane/profile 扩展），并注册 3 类 MCP 服务器（Serena、Headroom、托管型 context7/exa/grep.app）。Boss 在会话启动时通过 hook 构建能力注册表，经意图分类→能力匹配→spawn_agent 委派→独立验证四阶段路由任务。通过 curl 安装脚本或 git clone 安装，提供 AI 代理自行安装的指引文档。
+面向 OpenAI Codex CLI 的 agent harness：安装后提供 Boss 元编排器（经 spawn_agent 将任务路由给 17 个核心 agent 与可选专家 agent）、123 个精选技能（按 core/web 等档案控制暴露面，因 Codex 对技能描述有截断预算）和 3 个 MCP 服务器。安装器以子模块/vendor 方式整合 16 个上游开源项目，并在会话启动时由 hook 构建能力注册表，使 Boss 能发现机器上已安装的全部 agent 与技能，无需配置文件。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- Boss 元编排器：发现→意图分类→能力匹配→spawn_agent 委派→失败重试验证
-- 会话启动时自动构建能力注册表（含本仓库未安装的代理与技能）
-- 123 技能按 profile/lane 管理，默认 core 仅暴露 30 条以规避 Codex 技能描述截断
-- 可选安装 Serena、Headroom、codeburn 三个伴生工具，Windows 下修补 npm shim
+- Boss 元编排器：意图分类→能力匹配→spawn_agent 委派→独立验证，失败最多重试 3 次
+- 会话启动时自动构建能力注册表，覆盖机器上所有已装 agent/技能/MCP 工具
+- 123 个技能按档案（core/web/full-skills）控制暴露面，规避 Codex 技能描述截断
+- 一个 curl 安装脚本完成安装，含 Serena、Headroom、codeburn 三款伴随工具的可选勾选
 
 ## 适用场景
 
-- 为 Codex CLI 快速装配一套多代理编排与专家代理
-- 让主会话按任务类型自动委派给 executor/planner/security-reviewer 等专家
-- 用 MCP 集成符号级代码检索、上下文压缩与文档/网页检索
+- 为 Codex CLI 一键配置多 agent 协作与技能工作流
+- 让编排器自动把编码任务委派给 planner/debugger/security-reviewer 等专家 agent
+- 通过 MCP 接入符号级代码检索、上下文压缩与联网文档查询
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `网络安全` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: **All-in-one agent harness for Codex CLI.**
-> L16: Boss discovers every agent, skill, and MCP tool at runtime,
 > L92: Boss is the meta-orchestrator at the core of my-codex. It never writes code — it discovers, classifies, matches, de
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `f1ea871ed912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `17700f871f2f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
-**为 Hermes Agent 接入 X (Twitter) 数据 API 的插件**
+**为 Hermes Agent 接入 Xquik X(Twitter) 数据 API 的插件**
 
-Hermes Agent 的 Twitter 插件，将 Xquik 的 X (Twitter) 数据 REST API 暴露给 agent：搜索与抓取推文、读取资料与趋势、监控账号、导出粉丝、发布推文与回复。提供 182 个 OpenAPI 生成的端点，分为 tweet_explore（本地目录检索）、tweet_read（读取）、tweet_action（写入/私有端点，默认关闭且需逐次批准）三个工具，并附带 2 个斜杠命令与 Hermes Skill。需注册 Xquik 并配置 API key，无 key 时仅暴露目录检索工具。
+Hermes Agent 的 X (Twitter) 插件，底层调用 Xquik 的 X 数据 API：提供搜索推文、读取时间线/回复/资料、查看趋势、导出关注者、创建账号监控与发布推文等能力，封装为 tweet_explore / tweet_read / tweet_action 三个工具及 /xstatus、/xtrends 两个斜杠命令。读取走 Xquik 自有基础设施，无需 X 账号或开发者账号；写操作默认关闭，需设置环境变量开启且每个动作前请求用户批准。按交付的唯去重结果计费，无免费层。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Hermes Agent 的 Twitter 插件，将 Xquik 的 X (Twitter) 数据 REST API 暴�
 
 ## 能力要点
 
-- tweet_explore/tweet_read/tweet_action 三工具分层，写入默认关闭并要求批准
-- 凭据不作为工具参数传入，运行时注入 XQUIK_API_KEY，敏感路由在目录中隐藏
-- 支持 PyPI 包、插件命令安装与本地路径安装，唯一依赖 httpx 由 Hermes core 提供
-- 提供远程 MCP 端点与 Guest Wallet / HTTP 402 直付等无账号访问方式
+- 182 个 OpenAPI 生成的端点封装为三个 Hermes 工具（explore/read/action）
+- 写操作默认关闭并逐动作请求批准，凭据在请求时注入
+- 无 X 账号读取、预付 Guest Wallet 与 HTTP 402 按次付费三种接入路径
+- 附带从 TwitterAPI.io 迁移的路由映射表
 
 ## 适用场景
 
-- 让 Hermes agent 按关键词或日期搜索并汇总推文
-- 监控指定账号的新发帖并推送通知
-- 批量导出指定账号的粉丝列表
-- 经批准流程自动发布推文或回复
+- 让 Hermes Agent 按日期/关键词搜索并汇总推文
+- 监控指定账号的新帖并通过 webhook 接收事件
+- 批量导出某账号的关注者列表
+- 通过 Agent 以批准流程发布推文与回复
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Hermes Agent 的 Twitter 插件，将 Xquik 的 X (Twitter) 数据 REST API 暴�
 
 ## 证据(README 行号)
 
-> L6: Hermes Tweet brings the Xquik X (Twitter) data API to Hermes agents.
-> L8: Use this Hermes Agent Twitter plugin by Xquik for Twitter search & monitoring.
-> L101: The plugin bundles a Hermes Skill and 2 slash commands.
+> L6: Hermes Tweet brings the Xquik X (Twitter) data API to Hermes agents, documented at docs.xquik.com.
+> L107: |`tweet_explore`|Search the bundled catalog. Makes no API call.|
+> L167: - `tweet_action` requires `HERMES_TWEET_ENABLE_ACTIONS=true`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b8725266d9b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9e3dc2bbd797` · [字段定义](../../DATASET.md)*

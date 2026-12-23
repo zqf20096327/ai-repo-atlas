@@ -2,9 +2,9 @@
 
 ⭐ 28 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yhm080315-sudo/dsh-android) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness 打包成免 root 的独立 Android 应用**
+**把 DeepSeek Harness 打包成免 Termux 的独立 Android 应用**
 
-将 DeepSeek Harness（DSH）连同 Node、bash、ripgrep、coreutils 等 Termux bionic 运行时整体内嵌进一个 APK，装包即用，无需 Termux、proot、root 或电脑。WebView 直接运行同源 DSH Web 界面，并内置截屏/点按/输入/OCR 等设备控制接口，按无障碍+投屏、Shizuku、root 三级提权通道选择。限制：targetSdk 须为 28 无法上架 Google Play，APK 约 130–180 MB，原生 npm 模块不支持，负载需持续打十几处补丁维护。构建需 Linux 构建机、JDK 21、Android SDK 工具链与 D8，不用 Gradle。
+将 DSH（DeepSeek Harness）连同 Node、bash、ripgrep、coreutils 等运行时整体内嵌进一个 APK，用户装一个包即可在 Android 上运行该 agent，无需 Termux/proot/root。设备操控（截屏/点按/输入）通过无障碍+投屏、Shizuku、su 三级通道按需选择。因解包执行二进制，targetSdk 限定 28 而无法上架 Google Play；APK 约 310 MB，解压后约 1.3 GB，且为 bionic 维护十几处补丁，上游更新需重打补丁。构建需 Linux 机器上的 JDK 21 与 Android 构建工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 整个 Node 运行时与 DSH 内嵌进单 APK，免 Termux/proot/root
-- 设备控制按操作类型在无障碍+投屏 / Shizuku / root 三条通道间路由
-- WebView 运行同源 DSH Web 界面，桌面端插件/皮肤/agent 一致
-- 附带 Android 平台适配坑清单（seccomp、W^X、link() 等）
+- Node/bash/ripgrep/coreutils 全部内嵌 APK，安装即用
+- 设备操控按零安装（无障碍+投屏）、Shizuku、root 三级通道路由
+- 发布 APK 提供签名证书 SHA-256 供校验真伪
+- 维护完整的 Android 平台坑清单（seccomp、W^X、硬链接等）
 
 ## 适用场景
 
-- 在 Android 手机上直接使用 DeepSeek Harness 而不装 Termux
-- 让 agent 通过截屏/点按/输入操控本机设备
-- 参考其 bionic 适配与打包方案移植其他 Node 应用到 Android
+- 想在手机上直接运行 DSH agent 而不装 Termux
+- 无 root 设备上实现截屏、点按等自动化操控
+- 需要自签 APK 长期自行构建使用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L4: 把 DeepSeek Harness（下称 DSH）打包成**独立 Android 应用**。
-> L6: 装一个 APK 就能用：**不需要 Termux、不需要 proot、不需要电脑**。运行时（Node、bash、ripgrep、coreutils）全部内嵌在 APK 里。
-> L16: - 额外内置一块**设备控制接口**（截屏 / 点按 / 滑动 / 输入 / OCR / 启动应用），走 `su` 通道
+> L116: 4. 启动 `node dsh/lib/bin.js web --port 3220`
+> L18: - 额外内置一块**设备控制接口**（截屏 / 点按 / 滑动 / 输入 / OCR / 启动应用），走 `su` 通道
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `3cfcc6c10de7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `acbd4942b74f` · [字段定义](../../DATASET.md)*

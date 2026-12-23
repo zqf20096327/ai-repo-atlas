@@ -2,15 +2,15 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**跨平台 computer-use MCP 服务器，让 AI 代理控制桌面**
+**让 AI agent 操作桌面应用的 Rust MCP 服务器**
 
-用 Rust 编写的 MCP 服务器，通过 MCP 协议向代理暴露桌面控制能力：截图、OCR（Apple Vision / Windows OCR）、指针与键盘输入、剪贴板、窗口管理和无障碍（AX/UIA）操作，覆盖 macOS、Windows 与 Linux（X11/Wayland）。附带 nova live 浮动助手、nova agent 工具代理和模型中心，支持 OpenAI 兼容 API、本地 Ollama/LM Studio 预设与本地模型下载校验。交互动作采用预览-确认机制，本地模型不提供 agent 工具规划。
+跨平台（macOS/Windows/Linux）Rust 编写的 computer-use MCP 服务器：通过 AX/UIA 读取与操作窗口控件，配合截图、OCR、指针键盘输入、剪贴板，经 stdio 或 HTTP 暴露给 MCP 客户端。自带 Nova Live 悬浮助手与 nova agent 工具规划，动作执行前需用户确认，快照单次有效并在执行后复核窗口与控件。支持 OpenAI 兼容 API、本地 Ollama/LM Studio 预设与本地模型（含 SHA-256 校验），本地模型不提供工具规划。需 Node.js 18+，Linux 需 X11/Wayland 桌面包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP 提供截图、OCR、输入、剪贴板、窗口与 AX/UIA 无障碍操作
-- AX-first 读取/激活带陈旧快照拒绝与 64 步批量操作上限
-- 模型中心支持 OpenAI 兼容 API、本地 Ollama/LM Studio 预设与本地模型 SHA-256 校验下载
-- 执行前预览并逐项确认，支持语音输入与设备端语音识别
+- 通过 MCP（stdio/HTTP）向 Cursor、Claude Desktop 等客户端暴露桌面控制工具
+- AX/UIA 控件读取与激活，快照单次使用并在激活前复核窗口与控件
+- 本地模型支持：Qwen/Dexter/VLX 下载、SHA-256 校验与本地推理，Ollama/LM Studio 预设
+- 动作执行需确认，--local-only 支持离线窗口操作，语音输入音频留在设备
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端代理操作 macOS/Windows 桌面应用
-- 通过浮动助手用自然语言执行打开应用、点击按钮等桌面任务
-- 接入本地模型在离线环境下完成窗口控件定位与匹配
+- 让 MCP 客户端代理读取窗口控件并执行点击、输入操作
+- 本地预览自然语言桌面任务后再批准执行
+- 用悬浮助手以语音或文字发起桌面操作
+- 在离线环境下用本地模型做窗口定位与目标检查
 
 ## 场景标签
 
-`GUI 自动化` `OCR` `语音识别` `推理引擎` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **Control macOS, Windows and Linux desktops through MCP.** Nova provides
-> L20: - **Accessibility-first control (v0.3.0):** AX-first `ax_read` / `ax_activate`
-> L36: After installing Nova 0.3.8, run `nova live` to open the floating
+> L5: Nova gives AI agents access to the apps on your desktop. Ask **Nova Live** to find a button, confirm the click, and 
+> L42: For Cursor or Claude Desktop, add this entry to the client's MCP configuration. Connect only trusted clients. Direc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `236fd4a734a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `311796c618ce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-defend) · [官网](https://www.npmjs.com/package/dsh-defend) · 组织维护 · 中文 README
 
-**DeepSeek Harness 的提示注入/越狱/密钥泄露防护插件**
+**为 DeepSeek Harness 提供提示注入/越狱/密钥泄露检测防护插件**
 
-以 DSH 插件形式为 DeepSeek Harness 提供内容风险检测：72 条确定性规则（Aho-Corasick 匹配）覆盖提示注入、越狱模式与 22 条密钥语法，在 agent/pre-step、tools/pre-execute、tools/post-execute 等官方 seam 上按 allow/ask/block 三档裁决，每次裁决写入脱敏审计事件。另含危险递归删除门禁。检测发生在内容到达模型之前，绝不调用模型；执行权保留给官方 sandbox 与审批系统。通过 dsh plugin 命令安装，支持 Node ^22.19 || >=24.9。
+面向 DeepSeek Harness 的安全插件：在消息、工具参数与工具结果等宿主接缝上以 72 条确定性规则（Aho-Corasick 与密钥语法）扫描提示注入、越狱与密钥泄露，按 allow/ask/block 三档裁决并写入脱敏审计事件，另含递归删除门禁。检测在内容到达模型前完成，不调用模型、无网络请求。通过 dsh plugin 命令安装，需 Node ^22.19.0 或 >=24.9.0。维护状态曾于 2026-10-05 冻结，2026-12-16 起恢复功能开发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 72 条确定性规则：25 条注入、25 条越狱、22 条密钥语法
-- allow/ask/block 三档裁决与脱敏审计事件
-- 危险递归删除门禁（rm -rfv / Remove-Item -Recurse 等）
-- 无网络请求、无子进程、匹配文本不入日志
+- 72 条确定性规则：25 条注入 payload、25 条越狱模式、22 条密钥语法
+- allow/ask/block 三档裁决，每次裁决生成脱敏审计事件
+- 递归删除门禁要求显式绝对路径且不触碰受保护前缀
+- 扫描前做 NFKC 归一化、零宽字符清理与形近字符折叠
 
 ## 适用场景
 
-- 给 DeepSeek Harness agent 会话加提示注入与越狱拦截
-- 防止工具参数或结果中的 API 密钥被泄露
-- 阻止 agent 执行危险的递归删除命令
+- 为 DeepSeek Harness agent 会话拦截提示注入与越狱输入
+- 在工具参数与结果中检测并阻断密钥/凭证外泄
+- 防止 agent 执行危险的递归删除命令
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L36: DeepSeek Harness 的提示注入、越狱与密钥泄露防护。
-> L74: 2. **检测层** —— 72 条确定性规则：25 条 Prompt-Injection-Payloads 规则、25 条 Jailbreak-Detector 模式（纯 TypeScript Aho-Corasick）、来自 
+> L8: **DeepSeek Harness 的提示注入、越狱与密钥泄露防护。**
+> L44: DeepSeek Harness 的官方 sandbox 与审批系统负责执行层面的删除拦截；本包不替代它，也不接管执行权。本包的检测层负责官方 sandbox 不覆盖的内容风险：**提示注入/越狱**在进入模型前识别，**密钥/凭
+> L76: 2. **检测层** —— 72 条确定性规则：25 条 Prompt-Injection-Payloads 规则、25 条 Jailbreak-Detector 模式（纯 TypeScript Aho-Corasick）、来自 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2b078a7f8457` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `685b8b1fef45` · [字段定义](../../DATASET.md)*

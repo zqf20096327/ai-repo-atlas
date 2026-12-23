@@ -2,9 +2,9 @@
 
 ⭐ 86 · Swift · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-cli) · [官网](https://desertant.com) · 组织维护
 
-**本地运行 LLM 与音频/视觉/文本模型的终端 CLI**
+**给终端用户在本地运行 LLM 与音视频/视觉模型的 CLI**
 
-以 `da` 命令行工具在本地设备运行开放权重语言模型与音频、文本、视觉专用模型：提供终端聊天、离线 Web 聊天（带文件夹编辑、diff 审阅与审批机制）、兼容 OpenAI/Anthropic 的本地 API 服务器、MCP 服务器、基准测试面板，以及转写、切片、图片打分、脱敏等专用模型命令。安装脚本会检测硬件并推荐匹配模型；权重下载后数据不离开设备。支持 Apple silicon、Linux x86_64/arm64 与 Windows x64。
+以 CLI 形式在 macOS/Linux/Windows 本地运行开放权重语言模型及音频、文本、视觉专用模型，权重下载一次、数据不出设备。提供终端聊天、离线网页聊天（含文件夹编辑、diff 审批与备份）、本地 API 服务器（OpenAI/Anthropic 路由）、MCP 服务器、基准测试视图，以及转录、剪辑、图片打分、脱敏等专用模型命令；支持 Metal/CUDA/Vulkan/CPU 后端，通过安装脚本、Homebrew、mise、Scoop 安装。生产环境使用其托管模型需 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 本地 API 服务器兼容 OpenAI 与 Anthropic 协议
-- MCP 服务器将本地专用模型暴露给 Claude Code、Pi、Cursor、Codex 等编码 agent
-- 终端聊天与离线 Web 聊天带文件夹编辑、diff 预览、备份快照与逐项审批
-- 专用模型命令：Voz 转写、Clips 切片、Eye 图片打分标注、Redact 脱敏
+- 本地运行 9 个精选开放权重模型，支持 Metal/CUDA/Vulkan/CPU 内核
+- MCP 服务器将本地专用模型（voz/redact/emo/eye 等）暴露给编码 agent
+- 离线网页聊天带分栏 diff 审查、行锁定与自动备份
+- 专用模型流水线：一条命令串联降噪、转录、剪辑等多步骤
 
 ## 适用场景
 
-- 在没有云 API 的离线环境下用终端或网页聊天
-- 让编码 agent 通过 MCP 调用本地转写/脱敏/视觉模型
-- 批量转写音频并把精彩片段切成带字幕的视频
-- 对比本地模型在自己硬件上的基准成绩
+- 在终端或浏览器离线与本地模型对话并编辑文件夹内文档
+- 把本地转录、脱敏、图片打分等模型作为 MCP 工具接入 Claude Code/Cursor
+- 在无网络或隐私要求场景下转录音频、剪出字幕片段
+- 对本地硬件跑模型基准测试并导出成绩卡片
 
 ## 场景标签
 
-`模型网关` `模型评测` `语音识别` `图像视频处理` · 领域:Agent 开发
+`推理引擎` `模型评测` `图像视频处理` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: Run open-weight language models and specialized models for audio, text, and vision from the terminal with Desert Ant
+> L179: `da mcp` runs a local Model Context Protocol server over stdio so Claude Code, Pi, Cursor, and Codex can call ever
 > L201: desertant runs nine curated open-weight models on device with Metal, CUDA, Vulkan, and CPU kernels: `qwen4-35b-a3b
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ed9a841d089b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1a2b22c9d04a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 86 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/use-agent-os/agent-os) · [官网](https://useagentos.dev) · 组织维护
 
-**本地优先的开源 AI 交易代理：链上兑换、跨桥、定投与止损**
+**本地运行的 AI 交易代理：链上兑换/跨链/DCA/止损**
 
-一个开源、本地优先的 AI 交易代理：持有本地加密保险库中的 EVM 钱包，通过 AgentOS DEX 在 Base 与 Robinhood Chain 上执行兑换、跨链、DCA 定投、价格触发与止盈止损，密钥本地签名、网关强制执行订单限额（单笔 100 美元、每日 1000 美元默认上限），大额订单需人工批准。底层是通用 agent：Pilot Router 按消息分四档选模型，默认本地小模型，支持 20+ 模型供应商与 50+ 技能、MCP 服务端、Markdown 本地记忆与沙箱工具执行。提供 macOS 安装包、Windows 便携版、uv 安装与源码构建。
+开源的本地优先加密货币交易代理：持有本地加密保管的 EVM 钱包，通过内置 AgentOS DEX 在 Base 与 Robinhood Chain 上执行兑换、跨链、DCA 定投、价格触发与止盈止损，并经 0x 与 Uniswap 报价；网关层强制执行单笔阈值、每日上限、价格影响等护栏，签名在本地完成。同时是通用 agent：内置 Pilot Router 分层路由消息、支持 20+ 模型提供商、50+ 技能与 MCP、本地记忆与沙箱，可通过桌面应用、CLI、Telegram 等多入口使用。提供 macOS dmg、Windows 便携包、uv 安装与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 本地加密保险库保管密钥，网关强制执行订单限额与人工批准
-- Pilot Router 按消息复杂度分四档选模型，默认离线本地小模型
-- 支持 20+ LLM 供应商与 50+ 技能，可作为 stdio MCP 服务器被其他客户端调用
-- 提供 DCA、价格触发、止盈止损等定时执行的交易指令与钱包成本/PnL 账本
+- 本地加密保管钱包，签名在本地完成，服务端不持钥
+- 网关强制护栏：单笔 100 USD 阈值、每日 1,000 USD 上限、5% 价格影响审查
+- Pilot Router 本地小模型分层路由，支持 20+ 模型提供商与降级回退
+- 可作为 stdio MCP server 供其他 MCP 客户端调用，并提供 OpenClaw/Hermes 迁移命令
 
 ## 适用场景
 
-- 用自然语言让 AI 代理在 Base 链上执行代币兑换与跨链
-- 设置每周定投和跌破即卖的价格触发策略
-- 在桌面端或 CLI 中自己下达并审批交易订单
+- 让 AI 代理在 Base 链上按指令自动执行兑换与跨链
+- 设置每周定投与跌破卖出触发，无需盯盘
+- 以本地优先方式管理自己的交易私钥与风险上限
+- 把 AgentOS 接入自己的 MCP 客户端复用其会话工作流
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L3:  AgentOS — The AI agent that trades for you. Your machine, your keys.
+> L25: AgentOS is an open-source AI agent that holds its own EVM wallets and
 > L101: |**20+ LLM providers**|OpenRouter (default), the Bankr LLM Gateway, OpenCAP, Surplus Intelligence, OpenAI, Anthrop
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3f2c3445f032` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `efc985869107` · [字段定义](../../DATASET.md)*

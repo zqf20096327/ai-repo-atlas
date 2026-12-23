@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
 
-**让 AI 操作真实应用并核验结果的 UI 自动化测试工具**
+**让 AI 操作真实应用并回放验证结果的自动化测试工具**
 
-FSQ 由微软（FSQ Lab）发布的开源 Agent Harness：用户描述目标与预期结果，由 AI 在 Web、Android、Windows、macOS 上操作真实应用，产出截图、动作时间线与运行报告作为证据供事后核查。提供 Coding Agent（Skill）与 FSQ UI 两条等价路径，Case 可发布并回放重测。需要 Python 3.11+、已配置的 Provider 与显式选定模型。当前为 Alpha 状态，接口可能在 1.0 前变动。
+FSQ 提供基于证据的 AI UI 自动化测试：用户描述目标与预期，AI 在真实应用（Web、Android、Windows、macOS）上执行操作并核验结果，生成含截图、动作时间线与报告的可回放证据。提供 Coding Agent（Skill 接入）与 FSQ UI 两种等价使用路径，Cases 保存为项目内 fsq-tests/ 文件，支持 fsq case test 重放。需要 Python 3.11+、已配置的 Provider 与显式选定模型。当前为 Alpha 状态，证据留存本地且可能包含隐私数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FSQ 由微软（FSQ Lab）发布的开源 Agent Harness：用户描述目标与�
 
 ## 能力要点
 
-- AI 操作真实应用并输出可核查的执行证据（截图/动作/报告）
-- AndroidWorld 基准 95.69%（111/116, pass@1，含披露的任务契约修正与 mode B 条件）
-- Case 可发布保存并以 fsq case test 回放复测
-- 提供 Coding Agent Skill 与本地 FSQ UI 两种使用路径，凭据仅存本地 Settings
+- AI 操作真实应用并以截图、动作与报告形式留存证据
+- Coding Agent 与 FSQ UI 两条等价使用路径
+- Case 以文件形式保存，可用 fsq case test 对文件或目录重放
+- AndroidWorld 基准测试 95.69%（111/116, pass@1）
 
 ## 适用场景
 
-- 对 Web 页面流程写目标式端到端测试并回放复测
-- 在 Android/桌面应用上用自然语言描述目标做自动化验证
-- 在 CI 或本地留存失败/不确定结果的证据报告以便排查
+- 对 Web、Android 或桌面应用编写自然语言描述的自动化验收测试
+- 重放已保存的 Case 并检查截图与报告证据
+- 在 CI 或本地工作流中验证应用行为是否符合预期
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ FSQ 由微软（FSQ Lab）发布的开源 Agent Harness：用户描述目标与�
 
 ## 证据(README 行号)
 
+> L3:  Describe a goal. Test the real app.
 > L5:  Describe what to do and what should happen. Let AI operate the real app and verify the outcome. Inspect screenshots
-> L33: **95.69% (111/116, pass@1)** on AndroidWorld · **Single Model · Strict Budget · 0 App Skills**.
 > L50: Choose **Coding Agent** or **FSQ UI**—equal paths to one test and evidence review. You need **Python 3.11+**,
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `07a8b43c05f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bb1211e0c068` · [字段定义](../../DATASET.md)*

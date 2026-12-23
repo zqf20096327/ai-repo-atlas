@@ -1,10 +1,10 @@
 # coddy-project/coddy-agent
 
-⭐ 228 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护 · 中文 README
+⭐ 228 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护
 
-**单静态 Go 二进制的通用 Agent，多入口接入模型**
+**单静态 Go 二进制的通用 agent 运行时，多端接入同一会话**
 
-Coddy 是一个以静态 Go 二进制分发的通用 Agent harness：同一 agent 核心通过桌面应用、终端 TUI、ACP 编辑器接口、OpenAI 兼容 HTTP API 与内嵌 Web UI、Telegram/Pachca 网关、cron 调度器、swarm 中继和远程模式访问，共享 ~/.coddy 下的会话。机制上提供 ReAct 循环、文件系统与 shell 工具、MCP、rules/skills/subagents/hooks、后台任务、长期记忆与上下文压缩；可在 scratch/distroless 镜像中以只读根文件系统运行，无需额外运行时。模型侧需配置 OpenAI 兼容 provider 或 API key。
+以一个静态 Go 二进制提供通用 agent harness：ReAct 循环、文件系统与 shell 工具、MCP、规则、技能、子代理、hooks、后台任务、长期记忆与上下文压缩。同一 agent 核心可通过桌面应用、终端 TUI、ACP 编辑器接入、OpenAI 兼容 HTTP API 与内嵌 Web UI、Telegram/Pachca 网关、cron 调度器、swarm 中继和远程模式访问，全部共享 ~/.coddy 下的会话。运行于 scratch/distroless 镜像与只读根文件系统，无需额外运行时。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Coddy 是一个以静态 Go 二进制分发的通用 Agent harness：同一 agen
 
 ## 能力要点
 
-- 单静态二进制多入口：桌面、TUI、ACP 编辑器、HTTP API、Telegram、cron、swarm、远程模式
-- ReAct 循环 + MCP、rules、skills、subagents、hooks、后台任务、长期记忆与上下文压缩
-- 支持 scratch/distroless 只读根文件系统运行，无需运行时依赖
-- 内置文档搜索与自配置（staged config_* 工具，需人工批准）
+- 单静态二进制，多种接入面（桌面/TUI/ACP/Web API/Telegram/调度器/swarm）共享同一会话
+- 支持 MCP、技能（SKILL.md 斜杠命令）、子代理与 hooks 机制
+- 会话目标模式下由第二模型与只读验证器判定目标完成
+- 上下文压缩、长期记忆子代理与跨平台会话导出
 
 ## 适用场景
 
-- 在终端或编辑器里通过一个 Agent 完成代码任务的规划与执行
-- 用 Telegram 或 cron 远程驱动同一套会话的 Agent
-- 在容器集群中批量部署 Agent 节点并用 swarm 中继统一管理
+- 在终端、编辑器和浏览器中继续同一场 agent 对话
+- 以 cron 定时任务驱动 agent 自动运行会话
+- 通过 swarm 中继管理多台节点上的 Coddy 实例
+- 让 agent 操作浏览器标签页并审批每次站点访问
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9:  A general-purpose agent in one static Go binary.
 > L19: Coddy is a **harness**: the same agent core is reachable from the desktop app with `coddy desktop`, from a terminal
+> L48: `coddy -t` checks the file and `coddy --dry-run` probes what it points at. Anthropic, NeuralDeep, ChatGPT sign-in t
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `041b4592ce05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cd9a9837a89f` · [字段定义](../../DATASET.md)*

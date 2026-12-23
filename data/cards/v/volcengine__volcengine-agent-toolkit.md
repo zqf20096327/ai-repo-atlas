@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/volcengine/volcengine-agent-toolkit) · 组织维护 · 中文 README
 
-**给 AI coding agent 用的火山引擎技能市场：管云资源、查文档**
+**给 AI coding agent 用的火山引擎技能市场：管理云资源**
 
-火山引擎团队维护的 skill marketplace，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认仅安装核心插件（账单、CLI、故障排查、文档检索、技能发现、反馈），其余按火山引擎产品域（存储、数据库、网络、安全等 10 个 plugin）拆分为可选 skill，由 volcengine-find-skills 按需安装。通过 `ve` CLI 转发产品命令，Agent 调用需注入调用方标识环境变量；另内置两个远程 MCP 服务（API 调用沙箱、方舟图片视频生成），支持 tiny/read/confirm/full 四档调用策略。
+火山引擎团队维护的 skill marketplace，面向 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等 AI coding agent。默认只装核心插件（计费、ve CLI、故障诊断、文档检索、find-skills、反馈），其余按产品域拆为存储、数据库、网络、安全等可选插件，由 volcengine-find-skills 通过统一 catalog 按需安装单个 skill。提供两个远程 MCP 服务：API 检索调用与沙箱脚本，以及方舟图片视频生成，支持 tiny/read/confirm/full 四档调用策略，安装脚本支持 GitHub 与 CDN 双源并校验 SHA-256。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 44 个 skill 按 10 个火山引擎产品域组织，核心插件默认安装
-- volcengine-find-skills 内置完整 catalog，按需安装单个 skill 并校验结果
-- 内置 volcengine 远程 MCP：API 检索/调用、沙箱脚本编排、文档检索，带 confirm/read 等调用策略
-- 支持 macOS/Linux/WSL/Git Bash/Windows 一条命令安装，GitHub 不通自动走 CDN
+- 核心插件默认安装，40+ 可选 skill 按火山引擎产品域拆分、按需安装
+- 内置两个远程 MCP 服务：API 调用/沙箱脚本与方舟图片视频生成
+- 调用方标识规则（VE_CALLER_TYPE/NAME、VE_SKILL_NAME）自动注入
+- 安装脚本自动探测 GitHub，不通时走 CDN 并校验 SHA-256
 
 ## 适用场景
 
-- 在 Claude Code/Codex 里用自然语言管理火山引擎云资源
-- 排查火山引擎 ECS、网络、数据库的故障与配额问题
-- 检索火山引擎官方文档并生成多语言 SDK 示例
+- 用 Claude Code/Codex 等对话式管理火山引擎云资源
+- 排查火山引擎 ECS、网络、数据库等故障
 - 通过方舟 MCP 生成图片和视频
+- 检索火山引擎官方文档与 API 规格
 
 ## 场景标签
 
-`编码 Agent` `视频生成` `图像生成` · 领域:编码与开发
+`视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: 火山引擎团队维护的 skill marketplace，面向 Claude Code / Codex / OpenCode / Cursor / Gemini CLI
-> L50: |`volcengine-find-skills`|`volcengine-core`|列出全部火山引擎技能，供 Agent 选择并安装当前缺失的能力。|
-> L7: `volcengine-find-skills` 统一发现和安装。
+> L48: |`volcengine-cli`|`volcengine-core`|使用 ve 管理火山引擎资源；TOS、方舟、TLS 任务引导到对应产品技能，并通过 ve tosutil、ve arkcli、ve volclog 执行。|
+> L145: 提供 API 检索与调用（`search_api`、`get_api_parameters`、`call_api`）、托管沙箱脚本编排（`run_script`）和公开文档检索（`search_docs`、`fetch_docs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b18e00811b93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a1054d57e629` · [字段定义](../../DATASET.md)*

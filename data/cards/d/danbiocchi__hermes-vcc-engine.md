@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/danbiocchi/hermes-vcc-engine) · [官网](https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine) · 个人维护
 
-**Hermes Agent 插件：无 LLM 调用的毫秒级上下文压缩**
+**Hermes Agent 的毫秒级上下文压缩插件，无 LLM 调用**
 
-面向 Hermes Agent 的上下文压缩插件：当会话填满上下文窗口时，用固定规则替代 Hermes 默认的 LLM 摘要步骤，从已记录消息中摘录命令、退出码、错误与文件，每条附 [#N] 链接回原消息，摘要可复现且零模型调用。基于 VCC 论文，仅用 Python 标准库、无依赖，运行时不做网络调用。需 Hermes 0.21.7+；作者给出的实测数据来自单一用户的本地模型会话，摘要仅摘录不做推理，各列表有条数上限。
+面向 Hermes Agent 的上下文压缩引擎插件：当对话填满上下文窗口时，用固定规则从已记录消息中直接拼装摘要（复制而非生成），保留命令、退出码、错误与文件，并以 [#N] 链接回原始消息，供 agent 通过 session_search 追溯。压缩耗时约 0.05 秒、零模型调用，同一输入输出确定。要求 Hermes 0.21.7+，无任何依赖，支持本地/托管模型分流、LLM 兜底与 /vcc 开关。局限：只引用不推理，不含决策类内容。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 固定规则生成摘要，0 次 LLM 调用，同一输入结果确定
-- 命令、退出码、错误、文件逐条保留并链接回原始消息
-- 多次压缩时摘要增量合并，原消息可经 session_search 完整打开
-- 支持 only_local_models 等配置，与 Hermes 自带摘要共存
+- 规则拼装摘要，无 LLM 调用，中位耗时 0.055 秒
+- 每条摘要行带 [#N] 链接回原始消息，可全文检索
+- 同一输入产生相同摘要，且与已存消息零矛盾（2,589 条声明核查）
+- 支持仅本地模型启用、LLM 兜底与 /vcc 会话内开关
 
 ## 适用场景
 
-- 本地或慢速模型上长会话因上下文压缩卡住数分钟时提速
-- 需要压缩后仍保留哪条命令失败、改过哪些文件等事实细节
-- 云端快模型场景下仅对本地模型启用该引擎
+- 本地慢模型跑 Hermes 长会话时消除数分钟的压缩等待
+- 跨压缩保留命令失败、报错与文件改动等事实细节
+- 托管模型与本地模型混用时按模型类型分流压缩策略
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+ · 领域:LLM 基础设施/Agent 工具链
 
 ## 证据(README 行号)
 
 > L14: When a Hermes Agent conversation fills its context window, Hermes stops and asks your model to summarize everything
 > L21: hermes plugins install danbiocchi/hermes-vcc-engine --enable
+> L39: Hermes compacts by keeping the start and the recent end of the conversation and replacing the middle with a summary
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a0118f4cc559` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `1df25cf694b6` · [字段定义](../../DATASET.md)*

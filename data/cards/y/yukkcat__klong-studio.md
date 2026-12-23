@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yukkcat/klong-studio) · [官网](https://studio.klong.lat) · 个人维护 · 中文 README
 
-**面向创作者与开发者的多智能体+AI 生图/视频+提示词一体化工作台**
+**面向创作者与开发者的多智能体对话与图像视频生成一体化工作台**
 
-基于 Vue 3.5 与 Python 3.10+ 的开源创作工作台：多智能体对话台可本地桥接本机 Codex、Claude Code/Claude Desktop、Google Antigravity 并同步模型与思考档位；图像台支持 GPT Image 系、Seedream、Grok Imagine、Nano Banana/Gemini 等生图与精修；视频台以统一异步任务流通调 11 款视频模型；另内置 1,700+ 提示词画廊与可挂载的 Agent Skill（klong-image）。部署提供 Docker 镜像、本机 Python 模式与交互式安装脚本，本机模式解锁本地 CLI 桥接与共享图库。
+基于 Vue 3.5 与 Python 3.10+ 的开源创作工作台，内置联网「小恐龙 Agent」，本机模式自动发现并桥接 Codex、Claude Code、Google Antigravity 等本地 CLI 并同步模型与思考档位；图像生成台支持 GPT Image、Seedream、Grok Imagine、Nano Banana/Gemini 等模型及 GIF/SVG/蒙版精修；视频台以统一异步任务流通调 19 款模型；另含 1,700+ 提示词画廊，仓库内置 klong-image Skill 可挂载给 AI 助手直调生图生视频。MIT 协议，提供 Docker 镜像与交互式安装脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地自动发现并桥接 Codex / Claude Code / Antigravity，同步模型与思考档位
-- 统一异步任务流通调 11 款视频模型（Seedance、Grok Video、Wan、MAGI-2 等）
-- GPT Image 系生图支持 GIF 多帧、SVG、蒙版局部重绘与 -exact 精确像素
-- 内置 skills/klong-image 可挂载给 Codex / Claude Code / Antigravity 直接生图
+- 本地模式自动发现并桥接本机 Codex / Claude Code / Antigravity，同步模型与思考档位
+- 19 款视频模型经一套标准异步任务流通调（Seedance、Kling、PixVerse、Gemini 等）
+- 内置 1,700+ 多来源提示词卡片，支持检索、筛选与一键带入创作
+- 仓库内置 skills/klong-image，可挂载为 Agent Skill 供 AI 助手直接生图生视频
 
 ## 适用场景
 
-- 在一个工作台里切换多个 AI 编程/创作智能体进行对话创作
-- 用一套界面调用多种图像与视频生成模型做内容生产
-- 把生图/视频能力作为 Skill 挂给 Claude Code 等 AI 助手
-- 自托管部署私有 AI 创作台并配置反代使用
+- 在一个界面里切换多个本地 AI 编程助手进行对话创作
+- 用统一接口调用多家图像与视频生成模型出图出片
+- 从提示词画廊检索模板并一键带入生图台或 Agent 对话
+- 把生图/生视频能力以 Skill 形式挂给 Codex 或 Claude Code
 
 ## 场景标签
 
-`多智能体` `图像生成` `视频生成` `提示工程` · 领域:Agent 开发
+`多智能体` `提示工程` `AI 助手` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  面向创作者与开发者的开源 AI 多智能体 + 全系图像生成 + 全系视频生成 + 提示词库一体化工作台 &amp; Agent Skills。
 > L22: |🤖|多智能体工作台|内置联网「小恐龙 Agent」，本地模式自动发现并桥接本机 **Codex**、**Claude Code / Claude Desktop**、**Google Antigravity**，同步模型与思考档
-> L24: |🎬|11 款视频模型|一套标准异步任务流通调 **Seedance 2.5 / 2.0 全系**（生成/编辑/续拍延长/首尾帧/图+视频+音频多模态参考）、**Grok Video 1.5**（1-15s + 14 图参考 + 
+> L24: |🎬|19 款视频模型|一套标准异步任务流通调 **Seedance 2.6 / 2.6 Flash / 2.5 / 2.0 全系**（全档位编辑/续拍延长/首尾帧/图+视+音参考）、**Kling 4.5**（45s 直出 &a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3de46c422672` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c30b33fe4636` · [字段定义](../../DATASET.md)*

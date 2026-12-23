@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机端网页控制台：监控并操控本地 coding agent**
+**手机端管理本地 AI 编码 agent 的 Web 界面**
 
-Herdr 的手机友好 Web 界面，运行在本机、通过私有 HTTPS（如 Tailscale Serve）从手机查看与控制本地工作区、终端与 agent。提供 agent 状态查看、终端输出读取与按键发送、向运行中的 agent 发送文件、双向工单（回答 agent 提问、下发任务）、浏览器通知、passkey 免账号登录。需 Herdr 0.9.0+ 本地运行，通知为尽力而为且无历史记录，macOS 构建未签名。
+Shepherdr 是 Herdr 的配套 Web 界面，运行在本机私有 HTTPS 地址上，用户可用手机查看 agent 状态（working/blocked/done 等）、读取并向终端发送按键与快捷键、接收通知、预览与下载 agent 共享的文件，以及通过双向工单回答 agent 的提问或下发任务。依赖本机运行的 Herdr 0.9.0+ 或 Herdr app；认证采用 passkey 信任设备机制；提供 Linux/macOS 二进制包、go install 与源码构建三种安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Herdr 的手机友好 Web 界面，运行在本机、通过私有 HTTPS（如 Ta
 
 ## 能力要点
 
-- agent 状态监控（working/blocked/idle/done/error）与终端直接控制
-- 支持 Claude Code、Codex、Gemini 等多个 agent 的快捷键/斜杠命令与自定义固定项
-- 双向工单：agent 请求决策，用户回答并注入 agent 终端
-- passkey 信任设备登录，默认仅回环监听不暴露公网
+- 手机端查看 agent 状态并直接操作终端（读输出、发文本/快捷键）
+- 双向工单系统：agent 请求决策，用户回复并注入 agent 终端
+- agent 可运行 shepherdr share 共享文件供预览/下载
+- passkey 信任设备登录，默认仅监听 loopback
 
 ## 适用场景
 
-- 出门在外用手机查看并接管本地 coding agent
-- agent 被阻塞或完成时收到浏览器通知并一键打开终端
-- agent 在沙箱内通过 shepherdr share 发送产出文件供预览下载
+- 离开电脑时用手机监控并干预正在运行的编码 agent
+- agent 被阻塞或需要决策时通过推送通知及时响应
+- 在手机上查看 agent 生成的截图或文件
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Herdr 的手机友好 Web 界面，运行在本机、通过私有 HTTPS（如 Ta
 ## 证据(README 行号)
 
 > L19: Shepherdr lets you check and control your local Herdr workspaces, terminals, and agents from your phone. It runs on
-> L22: - **Direct terminal control** — Read output, send text or shortcuts, and give a running agent files as local paths.
+> L21: - **Agent status** — See working, blocked, idle, done, unknown, or error (Herdr app), and spot agents that need you
 > L26: - **Two-way tickets** — Answer agent questions, give agents tasks, and group tickets into projects (`shepherdr tick
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9168cca8334a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `247153b73680` · [字段定义](../../DATASET.md)*

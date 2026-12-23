@@ -2,9 +2,9 @@
 
 ⭐ 240 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
-**浏览器 agent CLI/SDK：驱动真实 Chrome 完成网页任务并逐句引用页面出处**
+**给开发者的浏览器 agent：LLM 按页面控件操作并逐句引用出处**
 
-以 CLI、Python 库与 Node/Go SDK 形式提供的浏览器 agent：将页面索引为编号控件清单交由 LLM 选择动作，无需维护选择器；完成的答案中每条声明附页面原文引用与跳转链接。提交、支付、删除等不可逆操作默认被代码拦截，需 --authorize 放行；密钥仅按声明的 origin 输入且模型只见名称。驱动与决策两个模型均可自选，支持云端托管 API（fastbrowse Cloud）或本地自托管运行。
+fastbrowse 是一个浏览器自动化 agent：将页面索引为带编号的控件列表，由驱动 LLM 按编号选择动作执行任务，无需维护选择器；完成答案中每个声明引用页面原文并附跳转链接。提交、支付、删除等不可逆动作由代码门控（--authorize），密钥只按声明 origin 输入且模型仅见名称。双模型架构：驱动 LLM 加判定代码门控问题的决策模型（默认 Jev），两者均可换为本地模型。提供 CLI、Python 库、Node/Go SDK、MCP server，可本地自托管或用托管 API。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 页面控件索引驱动动作，答案逐句附页面引用
-- 不可逆操作、密钥与花费上限由代码管控
-- 驱动/决策模型可分离配置，支持 Ollama/vLLM 等本地端点
-- CLI、Python、Node/Go SDK、MCP server 多种接口
+- 页面控件索引驱动，无可维护选择器
+- 答案逐句引用页面原文并附跳转链接
+- 不可逆动作与密钥输入由代码门控
+- CLI/Python 库/Node/Go SDK/MCP server 多接口
 
 ## 适用场景
 
-- 让 agent 在我已登录的 Chrome 里完成搜索、下单等网页任务
-- 抓取页面数据并要求每条结论都能跳回原文核验
-- 在内网本地模型上运行浏览器自动化，页面数据不出网
+- 用一句自然语言驱动浏览器完成查询并获得带出处的答案
+- 在授权控制下自动化含登录、下单等步骤的网页流程
+- 通过 MCP server 或 skill 把浏览器能力接入 coding agent
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L5: A browser agent that picks from the controls a page has, cites the page for every claim, and keeps
 > L15: - **It acts on what the page has.** Each page is indexed into the controls it has, and an LLM is shown them by numb
-> L19: - **Your models.** Both are yours to pick: any LLM from a hosted provider, a local server or any OpenAI-compatible
 > L31: - **One agent, every interface.** A CLI, a Python library, Node and Go SDKs that need no Python, an MCP
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7c9725c67014` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `581539feeef5` · [字段定义](../../DATASET.md)*

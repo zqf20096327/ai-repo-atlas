@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
 
-**自托管 AI 员工平台：先请示后行动的企业角色智能体**
+**自托管 AI 员工平台核心引擎：动作前需审批的企业代理系统**
 
-MIT 许可的自托管平台核心引擎，提供 50 个按角色划分的 AI 员工（9 个通用角色、37 个垂直角色、引用来源的研究员及三角色评审面板），从自有文档回答问题并在审批门控下执行发邮件、更新 CRM、建日历事件、运行沙箱工具等动作，支持 off/semi/full 三档自主模式。附 /office 仪表盘管理审批、任务与审计日志。脚本一键安装依赖 Docker；含 RAG、记忆、安全、语音、运维等 Python/Java/npm 子包，Ollama 可全本地运行。
+RagLeap Core 是自托管 AI 员工平台的开源引擎，MIT 许可、无许可键、不依赖厂商云。提供 50 个角色化 AI 员工（9 个通用角色+37 个垂直角色+研究角色+三人评审小组），默认审批门控，支持 off/semi/full 三种自治模式；文档问答基于自有服务器，审批后可执行发邮件、更新 CRM、建日历事件、沙箱运行工具等动作。提供 RAG/Graph RAG、记忆、语音、追踪等 Python/Java/npm 库，支持 Ollama 全本地运行或 20 家命名供应商及任意 OpenAI 兼容端点。一条 curl 脚本安装，需 Docker。维护者声明 Windows 安装器仅在两台机器上验证过，macOS/Linux 桌面未验证。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ MIT 许可的自托管平台核心引擎，提供 50 个按角色划分的 AI �
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 50 个角色化 AI 员工与三档自主模式（默认 off）
-- 审批门控动作执行：邮件/Slack/webhook/CRM/日历/沙箱工具
-- Graph RAG（Neo4j 知识图谱检索）与 outcome-weighted 记忆
-- 可全本地运行（Ollama 对话与嵌入）或接 20 家具名供应商
+- 50 个角色化 AI 员工，默认审批门控，三档自治模式
+- 文档问答+审批后动作：邮件/Slack/HubSpot/日历/沙箱工具/MCP 客户端
+- 多语言库矩阵：RAG、Graph RAG、向量后端、记忆、语音、追踪、K8s 运维（Python/Java/npm）
+- 可用 Ollama 实现全本地无 API key 运行
 
 ## 适用场景
 
-- 在自有服务器上部署基于内部文档回答并代执行操作的 AI 员工
-- 给敏感业务动作加人工审批门控
-- 用 MCP 客户端白名单接入远程工具
-- 本地无 API key 环境跑通完整问答流程
+- 在企业内网自托管基于自有文档问答的 AI 员工
+- 需要人工审批每个动作的业务自动化（邮件、CRM、日程）
+- 用 Graph RAG 与知识图谱做文档检索
+- 本地无 API key 环境下用 Ollama 运行完整栈
 
 ## 场景标签
 
-`RAG` `文档问答` `知识图谱` · 领域:知识与检索
+`工作流自动化` `文档问答` `RAG` `知识图谱` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L63: RagLeap Core is the open-source engine behind RagLeap — a self-hosted AI employee platform: AI employees that ask b
-> L65: **50 role-based AI Employees:** 9 core generalist roles (AI Manager, Secretary, CEO, Sales, Support, HR, Finance, M
-> L73: - Safe tools, all opt-in: Python and shell in a network-less sandbox, read-only page fetch, an MCP client with an a
+> L75: - Can run fully local with Ollama for chat and embeddings (small models on a CPU are slower and less accurate than 
+> L105: pip install ragleap-rag
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `44dce74d81c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a4d7d663a6d1` · [字段定义](../../DATASET.md)*

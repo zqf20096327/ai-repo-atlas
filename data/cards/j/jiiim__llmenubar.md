@@ -2,9 +2,9 @@
 
 ⭐ 31 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
 
-**在菜单栏管理本地推理引擎 Splash 的 macOS 应用**
+**管理本地 Splash 推理引擎的 macOS 菜单栏应用**
 
-LLMenuBar 是原生 macOS 菜单栏应用，用于启动、停止和配置单独安装的本地推理引擎，当前支持 Splash 引擎（运行 `splash serve`）。它不内置聊天/终端/日志窗口，而是打开浏览器聊天页并跳转 Console.app 查看日志；自称开启和关闭窗口并服务模型后内存峰值 65 MB。提供全部 `splash serve` 选项（草稿模型、视觉投影器、LoRA、loop adapter、离线模式等）、OpenAI/Anthropic 端点与 API key 一键复制、密钥存入 Keychain、模型显存适配提示与内存建议表。要求 Apple silicon 与 macOS 26+，引擎需另行安装。
+轻量的原生 macOS 菜单栏应用，用于启动、停止和配置用户另行安装的本地推理引擎（当前支持 Splash），运行 `splash serve` 而非 Splash 桌面应用。暴露全部 splash serve 选项（草稿模型、视觉投影器、LoRA/loop adapter、离线模式等），菜单可常显生成速度、一键复制 OpenAI/Anthropic 端点与 API key，密钥存入 macOS Keychain，无遥测。要求 Apple silicon 与 macOS 26+，引擎与模型需另行获取。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ LLMenuBar 是原生 macOS 菜单栏应用，用于启动、停止和配置单独
 
 ## 能力要点
 
-- 启动/停止/配置 Splash 引擎，暴露全部 `splash serve` 选项（含 draft model、vision projector、LoRA、loop adapter）
-- 一键复制 OpenAI/Anthropic 端点、API key 与模型名，密钥存入 macOS Keychain
-- 菜单栏零点击显示生成/预填速度，Suggestions 列表按 Mac 内存提示各量化版本是否装得下
-- 无遥测、无更新检查，仅访问 huggingface.co 做模型/token 校验，支持离线模式
+- 菜单栏启停并配置本地 Splash 推理引擎，暴露全部 splash serve 选项
+- 常显 prefill/generation 速度，无 Dock 图标，内存占用低
+- API key 与 Hugging Face token 存于 macOS Keychain，无遥测与更新检查
+- 支持 Hugging Face 模型下载状态与按 Mac GPU 内存上限匹配量化版本
 
 ## 适用场景
 
-- 在菜单栏管理本地 LLM 推理服务
-- 为本地模型提供 OpenAI/Anthropic 兼容端点给自己的客户端/agent
-- 在 Apple silicon Mac 上挑选能装进显存预算的 Hugging Face 量化模型
+- 在 Mac 上用菜单栏管理本地 Splash 引擎服务
+- 搭配浏览器聊天页或自己的 agent/终端应用使用本地模型
+- 为私有/受限 Hugging Face 模型配置下载与访问 token
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 基础设施/本地推理
 
 ## 证据(README 行号)
 
 > L7: LLMenuBar is a lightweight, native macOS menu bar app that starts, stops, and configures a local inference engine th
-> L15: Splash has its own desktop app. LLMenuBar is a menu bar app that runs `splash serve` instead.
-> L35: - macOS 26 or later on an Apple silicon Mac.
+> L26: - **Your own Splash.** Use Homebrew's `splash`, a source checkout, or Splash.app's runtime. The desktop app does no
+> L36: - Splash, installed or built separately: the Splash desktop app, the `splash` command installed with `brew install 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6019b6cbc632` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c9f252c5ec4b` · [字段定义](../../DATASET.md)*

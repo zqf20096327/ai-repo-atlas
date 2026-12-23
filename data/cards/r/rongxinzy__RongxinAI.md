@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/rongxinzy/RongxinAI) · [官网](https://www.rongxzyai.com) · 组织维护 · 中文 README
 
-**给个人用户的桌面 AI 智能体：内置免费模型并支持本地 GGUF 运行**
+**本地优先的桌面 AI Agent：聊天工具派任务、可跑本地 GGUF 模型**
 
-基于 Electron 的开源桌面 AI 智能体（AGPL-3.0），内置无需 API key 的免费模型，并通过 llama.cpp 运行时从模型市场安装本地 GGUF 模型，可调上下文长度、GPU 分配与线程数。Agent 具备读写文件、执行命令、经 Playwright 操作浏览器的能力，可产出 PPT/Word/PDF/Excel；通过微信、企业微信、钉钉、飞书、QQ 及邮件接收任务；支持 Experts/Skills/MCP 扩展与定时任务，会话与配置本地存储，工具执行有审批模式。
+基于 Electron 的桌面 AI Agent（中文名知远，英文发行名 Seriya），采用 BYOK 模式接入 DeepSeek、OpenAI、Anthropic、OpenRouter 等 OpenAI 兼容端点，密钥存于系统钥匙串；内置 llama.cpp 运行时（仅 Windows x64 CUDA 安装包，需 NVIDIA GPU、无 CPU 回退）或连接 Ollama 等本地服务器。Agent 可读写文件、执行命令、经 Playwright 操作浏览器，生成 PPT/Word/PDF/Excel；任务可从微信、企业微信、钉钉、飞书、QQ 与邮件派发。提供工具执行审批模式，会话与配置本地存储。
 
 ## 筛选速览
 
@@ -20,28 +20,26 @@
 
 ## 能力要点
 
-- 内置免费模型，无需第三方 API key 即可开始
-- llama.cpp 运行时加载 GGUF 模型，可调上下文/GPU/线程
-- 文件读写、命令执行与 Playwright 浏览器操作工具
-- 微信/企业微信/钉钉/飞书/QQ/邮件渠道派发任务
+- BYOK 接入多家云端 API，密钥本地加密存储
+- 内置 llama.cpp 本地推理（模型市场选 GGUF 与量化，可调上下文/GPU/线程）
+- 读写文件、执行命令、Playwright 浏览器操作，输出 PPT/Word/PDF/Excel
+- 从微信/飞书/钉钉等聊天应用派发任务，支持定时重复任务与 MCP 扩展
 
 ## 适用场景
 
-- 没有 API key 时用内置免费模型跑桌面 agent 任务
-- 在自己电脑上用本地 GGUF 模型处理文件与浏览器操作
-- 在微信/飞书/钉钉里直接给 agent 派活
-- 配置定时循环任务并扩展 Skills/MCP 工具
+- 在聊天工具里给桌面 Agent 派活并审批其操作
+- 用本地 GGUF 模型在不依赖云端的情况下执行 Agent 任务
+- 自然语言生成演示文稿、文档或表格文件
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  The open-source, local-first desktop AI agent — start free with a built-in model, run GGUF models locally, and assi
+> L5:  The open-source, local-first desktop AI agent — bring your own API key (BYOK), run GGUF models locally on Windows C
+> L29: - 🔑 **Bring Your Own API Key (BYOK)** — connect DeepSeek, OpenAI, Anthropic, OpenRouter, or any OpenAI-compatible A
 > L30: - 💻 **Runs local models** — browse a model marketplace, pick a GGUF model & quantization, tune context / GPU / thre
-> L31: - 🛠️ **Actually does the work** — reads & writes files, runs commands, operates a browser through the Playwright co
-> L32: - 💬 **Lives in your chat apps** — WeChat, WeCom, DingTalk, Feishu/Lark, QQ; plus an email (IMAP/SMTP) skill.
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `87e927cbf778` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `564e04090121` · [字段定义](../../DATASET.md)*

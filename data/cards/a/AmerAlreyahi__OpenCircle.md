@@ -2,9 +2,9 @@
 
 ⭐ 82 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**Windows/Linux 圈选搜索与整屏翻译的桌面工具**
+**给 Windows/Linux 用户的屏幕圈选搜索、翻译与截图标注工具**
 
-用 Rust（iced UI）编写的屏幕圈选工具：圈选屏幕任意区域后可浏览器搜索、复制文字、翻译或向 AI 提问；支持整屏原位翻译（一次性下载模型后离线运行、51 个语言直接对）、截图标注、长截图拼接、录屏与步骤导出为 GIF/MP4/WebM。默认路径无需账号与 API key，密钥存于系统 keyring，无遥测。提供 Windows 安装包与 Linux AppImage/deb/rpm，macOS 列为后续计划。
+Rust 编写的桌面工具，用户圈选屏幕任意区域后可执行网页搜索、复制文字、整屏就地翻译（离线模型，51 组直接语言对，针对游戏界面按按钮尺寸渲染译文）、向 AI 提问或截图标注录屏。本地离线运行，无账号、无遥测，图片与密钥留在本机；仅当用户选择动作时才发送。通过 Store/Releases 安装包分发，亦可 cargo 源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 圈选任意屏幕区域后选择搜索/复制/翻译/问 AI/截图
-- 整屏原位离线翻译，含按游戏维护的术语表
-- Ask AI 支持自带 key 接入 11 家服务或无 key 的浏览器 Google AI Mode
-- 原生 Rust 单程序，无内嵌浏览器引擎，签名自动更新
+- 圈选屏幕任意区域后搜索/复制/翻译/AI 提问
+- 整屏就地离线翻译，51 组直接语言对，含游戏专用词表
+- 截图标注、长截图拼接、Steps 导出 GIF/MP4/WebM
+- Rust 原生程序，内置 iced UI，无浏览器引擎
 
 ## 适用场景
 
-- 玩外文游戏时整屏原位翻译 UI 文本
-- 从图片、视频、PDF 中圈选并复制文字
-- 圈选屏幕内容直接向 AI 提问
-- 截图标注并导出操作步骤指南
+- 玩游戏时整屏实时翻译外文界面
+- 圈选屏幕上的图片或视频文字直接复制
+- 截图标注并导出操作指南 GIF/视频
+- 圈选屏幕内容向 AI 提问
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L6:  Circle to Search for Windows and Linux. Free and open source.
+> L7:  Circle anything on your screen to search it, read it, translate it in place or ask AI.
+> L20:  Translate the whole screen right where it is. Translate in place. Offline, on your PC.
 > L46: **Ask AI** (`Ctrl+Shift+E`)
-> L51: **Snip** (`Alt+A`)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cccf85d080e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6dc334edb526` · [字段定义](../../DATASET.md)*

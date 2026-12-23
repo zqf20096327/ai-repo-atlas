@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
 
-**与 AI agent 共享的可协作画布：收集证据并整理为 agent 上下文**
+**与 AI agent 共享的画板：整理证据与上下文供 agent 使用**
 
-一个本地运行的无限画布应用，用户与 agent 在同一块板上添加和编辑笔记、文件、网页、图表、代码 diff 等材料；通过钉选卡片选择喂给 agent 的上下文，agent 把结果作为新卡片放回板上，结论与来源相互链接。通过 MCP（以及遵循 Agent Plugins 1.0 标准的插件）接入 Claude Code、Codex、GitHub Copilot、Amp 等客户端。板子自动保存到项目文件夹的 SQLite 文件，可导出为自包含 HTML。无内置多用户账户。
+一个本地运行的无限画布应用，用户与一个或多个 AI agent 在同一板面上实时添加和编辑笔记、文件、网页、图表、代码 diff 等材料；通过钉选卡片筛选喂给 agent 的上下文，将结论与来源链接，agent 可将发现以新卡片形式放回板面。板面保存在项目文件夹的 SQLite 数据库中，支持快照、备份、导出为自包含 HTML。通过 MCP 协议与 Claude Code、Codex、GitHub Copilot、Amp 等 agent 连接；本地使用无需登录，托管板面支持 Box/Bun/Docker 主机与 OIDC 登录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用户与 agent 实时共同编辑同一画布，钉选卡片即 agent 上下文
-- 通过 MCP 接入 Claude Code/Codex/GitHub Copilot/Amp 等客户端
-- 结论链接到来源，源变化时提示需检查的依赖卡片
-- 板子保存为本地 .pmx-canvas/canvas.db，可导出自包含 HTML
+- 用户与多个 agent 在同一画布实时共同编辑
+- 钉选卡片与来源链接机制用于为 agent 策展上下文
+- 通过 MCP 与 Claude Code、Codex、Copilot、Amp 等连接
+- 板面本地保存于 .pmx-canvas/canvas.db，可导出为自包含 HTML
 
 ## 适用场景
 
-- 把散落在聊天和文件中的研究材料汇到一块板上供 agent 使用
-- 让 agent 把调研发现整理成板上的卡片供人审查
-- 维护带来源链接的知识板并跨会话积累
+- 把分散在聊天与文件里的研究材料汇到一块板面上供 agent 使用
+- 让 agent 把工作结果放回板面以便审阅和继续推进
+- 向 agent 展示项目概览、决策与待办并请求继续工作
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: PMX Canvas is a shared board where you and your AI agents collect and present
 > L93: PMX Canvas works with Claude Code, Codex, GitHub Copilot, Amp, and other agents
-> L94: through MCP, the protocol agents use to call tools. If your agent handled setup
+> L177: PMX Canvas runs locally and has no built-in multi-user accounts. Connected
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `da70db58e6f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5558f0127519` · [字段定义](../../DATASET.md)*

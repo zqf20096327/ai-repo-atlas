@@ -2,9 +2,9 @@
 
 ⭐ 30 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
-**在 AMD RDNA4 GPU 上本地运行 Qwen4 等 LLM 的配方集**
+**在 AMD RDNA4 GPU 上本地运行指定 LLM 的配置配方**
 
-面向 AMD RX 9070 XT（gfx1201）等 RDNA4 显卡的本地 LLM 运行配方：基于打过 6 个 RDNA4 补丁的 ExLlamaV3 与 TabbyAPI，提供 Docker/Podman 容器、Windows 11 WSL2 和 Linux host 三种安装路径，启动 OpenAI 兼容 API 与 web chat。支持 Qwen4、Muse-Glimmer-1.5、Qwen3.8、Inkling 2 Mini 等模型预设，含 DFlash2 推测解码、视觉与工具调用，README 附单卡性能测量表与故障排查文档。
+针对 16 GB AMD RX 9070 XT 的本地推理部署配方集：通过修补版 ExLlamaV3 与 TabbyAPI 提供 OpenAI 兼容 API 与 Web 聊天，覆盖 NemoChonk-Nano-95B、Qwen4、Muse-Glimmer-1.5、Qwen3.8、Inkling 等模型，含 1M 上下文、DFlash2/MTP 投机解码、视觉与工具调用。安装路径含 Docker/Podman 容器、Windows 11 WSL2 脚本与 Linux 主机源码构建（需 ROCm 7.x），另提供交给编码代理执行的一键提示词。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三种安装路径：Docker/Podman 容器、Windows WSL2 脚本、Linux host 源码构建
-- 内置模型预设切换（glimmer/qwen38/inkling 等）与 16 GB RAM 机型的低内存选项
-- 6 个 RDNA4 GPU 内核补丁：gfx12 WMMA GEMV、graphed GatedMLP、split-decode attention 等
-- 启动 OpenAI 兼容 API（127.0.0.1:8096/v1）与 web chat 界面
+- 容器方式无需宿主机 ROCm 或 Python，启动 OpenAI 兼容 API 与 /ui/ 网页聊天
+- Docker/Podman、Windows 11 WSL2 脚本、Linux 主机构建三种安装路径
+- 28-commit RDNA4/Zen5 补丁栈：gfx12 WMMA GEMV 内核与 AVX-512 CPU MoE
+- 附各模型在 RX 9070 XT 上的吞吐与预填充速度实测表
 
 ## 适用场景
 
-- 在 AMD RX 9070 XT 显卡上本地部署并推理开源大模型
-- 通过 OpenAI 兼容 API 把本地模型接入应用或 web chat
-- 在 16 GB 内存机器上选择可运行的小型模型配置
-- 让编码 agent 按提示词自动完成整套环境搭建
+- 在 RX 9070 XT 上按预设一键跑起 Qwen4 或 Muse-Glimmer-1.5
+- 需要 1M 上下文或投机解码的本地 LLM 推理服务
+- Windows 11 用户通过 WSL2 部署本地模型 API
+- 用编码代理自动完成整套部署流程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # exl3-rdna4-recipes
-> L93: Built on patched ExLlamaV3 (`7c6c5b1f`, `v1.7.4` + dev) and unmodified TabbyAPI (`993867f`).
-> L14: Linux with Docker or Podman — no host ROCm or Python needed. Starts an OpenAI-compatible API at `http://127.0.0.1:8
+> L5: Native **1M context**, **DFlash2** & adaptive **MTP** speculative decoding, vision, and tool calling — up to **4.82×
+> L93: Built on patched ExLlamaV3 (`v1.7.5`, `603c31c4`) and unmodified TabbyAPI (`d6c644d`).
+> L126: Independent project, not affiliated with ExLlamaV3, TabbyAPI, DFlash2, Mistral AI, Qwen, Thinking Machines, Meta, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ac1a6d03c465` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b46ec828825` · [字段定义](../../DATASET.md)*

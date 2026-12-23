@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SJTU-DENG-Lab/LightningRL) · [官网](https://sjtu-deng-lab.github.io/LightningRL/) · 组织维护 · 中文 README
 
-**用强化学习后训练突破分块 dLLM 速度-质量权衡的训练框架**
+**用强化学习提升块状扩散 LLM 并行解码速度与质量的训练框架**
 
-面向分块扩散大语言模型（block-wise dLLMs）的强化学习后训练框架：基于 GRPO 引入逐奖励解耦归一化、token 级 NLL 正则与 TPF 感知过滤三项修改，同时优化生成速度与质量。应用于 SDAR-8B 时报告在 GSM8K/MATH500/MBPP/HumanEval 等基准上的 TPF/AUP/准确率数字，README 称在单张 H100 上以 SGLang 部署时达到 336.03 TPS。安装采用 git clone 源码加 uv sync，训练与评测通过 scripts 脚本执行，模型路径需在 YAML 配置中以绝对路径指定。由上海交通大学团队以 ICML 论文配套代码形式发布。
+面向块状扩散大语言模型（dLLM）的后训练框架，基于 GRPO 提出三项改造：逐奖励解耦归一化、token 级 NLL 正则、TPF 感知过滤，同时优化生成速度与质量。论文为 ICML 2026，代码以 git clone + uv 安装，提供 SDAR-8B-b32 的 RL 训练与评测脚本、数据下载脚本及 YAML 配置说明。基准涵盖 GSM8K、MATH、MBPP、HumanEval。仅描述了对 SDAR 的后训练流程，其他基座模型的支持未在 README 中说明。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 对 GRPO 的三项修改：逐奖励解耦归一化、token 级 NLL 正则、TPF 感知过滤
-- 提供 RL 训练脚本（train_rl.sh）与评测脚本（eval.sh）
-- 数据集通过 download_data.py 按需下载（MATH500、MATH_train 等）
-- 价值模型为可选组件，当前不参与训练
+- 三项 GRPO 改造：逐奖励解耦归一化、token 级 NLL 正则、TPF 感知过滤
+- 在 SDAR-8B（块大小 32）上达到平均 7.32 TPF、437.8 AUP、71.1% 平均准确率
+- 单张 H100 上 GSM8K 达 336.0 TPS
+- 提供训练/评测/数据下载脚本与 YAML 配置指引
 
 ## 适用场景
 
-- 对 SDAR 类分块 dLLM 做速度-质量联合优化的 RL 后训练
-- 复现论文中数学与代码基准上的评测结果
-- 研究多目标 RL 训练中奖励归一化与轨迹过滤方法
+- 对块状扩散 LLM 做速度-质量联合优化的 RL 后训练
+- 在数学与代码基准上评测并行解码策略
+- 复现论文中的 TPF/AUP/准确率对比实验
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L28: We propose **LightningRL**, a reinforcement learning framework that breaks the accuracy–parallelism trade-off of bl
 > L39: We advocate a post-training approach for pre-trained block-wise dLLMs that directly optimizes the speed–quality fro
+> L69: ### Installation
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `2afac9eddd9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2a6934073c79` · [字段定义](../../DATASET.md)*

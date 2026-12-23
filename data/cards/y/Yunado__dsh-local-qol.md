@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Yunado/dsh-local-qol) · 个人维护
 
-**DeepSeek Harness 插件：管理本地 Qwen3.8 等模型的 thinking 预算与压缩**
+**DSH 本地 LLM 插件：管理 thinking 预算与多引擎适配**
 
-面向 DeepSeek Harness（DSH）宿主的质量插件：为本地或远程 OpenAI 兼容 LLM 服务器提供统一适配器，按 llama-server、NInfer、TabbyAPI、oMLX 四种线路方言逐请求发送 thinking 预算与 effort 字段；提供 off/low/medium/high/max 档位阶梯与分档预算（默认 2048/4096/8192/16384）、压缩后端使 thinking 不占输出帽、auto-review 的输出上限与 effort 控制、模型族自动映射加手动覆盖，以及设置页的具名服务器配置编辑。通过 dsh plugin 命令安装，需 DSH 0.3.0-alpha.1 及以上与 Node ^24.22.3/>=26.13.1。
+面向 DeepSeek Harness（DSH）的插件，用于运行本地或远程 OpenAI 兼容 LLM 服务器（Qwen3.8/MiniMax/DeepSeek/GLM 等）。提供单一适配器下的四种 wire 方言（llama.cpp/NInfer/TabbyAPI/oMLX）、逐请求 thinking 预算与 effort 阶梯（off/low/medium/high/max）、压缩后端、自动 effort 映射与手动覆盖、命名服务器配置列表编辑器与设置 tab。通过 dsh plugin 命令安装，需 DSH 0.3.0-alpha.1 以上与特定 Node 版本，按主机版本提供不同插件 tag。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一个 OpenAI 兼容适配器覆盖四种线路方言，逐方言路由 effort/budget 字段
-- off/low/medium/high/max 档位阶梯与分档 thinking 预算（默认 2048/4096/8192/16384）
-- auto-review 专用输出上限与 reasoning effort 控制（默认 4096，可关闭）
-- 按模型族提示与 /v1/models 元数据自动映射，支持手动逐档覆盖
+- 单一 OpenAI 兼容适配器覆盖 llama.cpp/NInfer/TabbyAPI/oMLX 四种 wire 方言
+- effort 阶梯 off/low/medium/high/max，逐档 thinking 预算（默认 2048/4096/8192/16384）
+- 自动 effort 映射：基于模型族提示、/v1/models 元数据与 HTTP 400 校验错误解析
+- v0.3.x→v0.4.x 迁移脚本：会话预设 id 归一化、时间戳备份、幂等回写
 
 ## 适用场景
 
-- 在 DSH 中用 llama-server 等本地服务器跑 Qwen3.8 并控制 thinking 开销
-- 为不同本地/远程模型配置逐档推理预算与映射
-- 管理多套本地模型服务器 profile 并做会话迁移
+- 在 DSH 中接入本地 llama-server 等 OpenAI 兼容后端
+- 控制逐请求 reasoning 预算，避免输出帽被 thinking 占满
+- 在多个本地模型配置间切换并保留旧会话兼容
 
 ## 场景标签
 
- · 领域:LLM 基础设施/本地推理
+ · 领域:LLM 基础设施/推理接入
 
 ## 证据(README 行号)
 
 > L9: A quality-of-life plugin for DeepSeek Harness (DSH) for running **local or remote OpenAI-compatible LLM servers** (Q
 > L12: - **Serving engines**: any OpenAI-compatible `/v1` server, with dedicated wire dialects for llama.cpp `llama-server
+> L90: - **One OpenAI-compatible adapter with four wire dialects.** `llamacpp` covers standard llama-server-compatible sta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7e131102ecb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `779b60b921fe` · [字段定义](../../DATASET.md)*

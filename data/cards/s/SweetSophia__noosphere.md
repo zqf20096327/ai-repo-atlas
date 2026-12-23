@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/SweetSophia/noosphere) · [官网](https://noosphere-memory.com) · 个人维护
 
-**为 AI agent 与人共用的自托管记忆/知识层**
+**给 AI agent 与人类共享的自托管记忆与知识层**
 
-自托管的知识与记忆层，agent 用于召回、保存和整理项目级持久知识，人通过同一份数据获得可浏览的 Markdown wiki（主题、修订历史、范围访问、Obsidian 导入导出）。数据层基于 PostgreSQL（默认全文检索，可选 pgvector 混合检索）加 Redis。提供五类集成面：OpenClaw、Codex CLI/MCP、Hermes Agent、OpenCode、Kilo Code 及任意 REST 客户端；agent 保存默认为草稿记忆候选，经人工策展后进入 wiki 文章。安装依赖 Docker Compose v2 与 Node.js 22+，通过打包启动器或源码安装。
+自托管的知识与记忆基础设施：agent 通过 MCP 工具、Hermes MemoryProvider、npm 集成包或 REST API 完成记忆召回、草稿保存与策展；人类通过同一数据的 Markdown wiki 浏览、编辑、审阅与版本恢复。核心机制包括草稿→策展的分级存储、scoped API key 权限隔离、PostgreSQL 全文检索（默认）与可选 pgvector 混合检索、Obsidian 导入导出。依赖 Docker Compose、Node.js 22+，数据持久化于 PostgreSQL 并用 Redis 加速召回。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- agent 与人共享同一记忆数据，支持多 agent 系统同时接入
-- 草稿保存→策展工作流：自动记忆可审查后晋升为 wiki 文章
-- 作用域 API key 限制 agent/用户可读写的内容
+- agent 与人类共享同一记忆数据，支持 OpenClaw/Codex CLI/Hermes/OpenCode/Kilo Code/REST 多入口
+- 草稿→策展三级存储、置信度评分与状态生命周期（draft→reviewed→published）
+- scoped API key 限制 agent 或用户可读写的内容范围
 - 可选 pgvector 混合检索，支持 llama.cpp 本地 embeddings
 
 ## 适用场景
 
-- 让编码 agent 跨会话召回项目上下文与已确认事实
-- 把 agent 自动捕获的记忆策展成团队可维护的 wiki
-- 多 agent 工具（Codex CLI、OpenCode 等）共用一个知识实例
-- 通过 Obsidian 工作流同步 Markdown 知识库
+- 让编码 agent 跨会话保存与召回项目知识
+- 团队把 agent 记忆沉淀为可审阅的 Markdown wiki
+- 多 agent 环境下按 scope 隔离知识访问权限
 
 ## 场景标签
 
-`RAG` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4: Noosphere is a self-hosted knowledge and memory layer for AI agents and humans.
 > L19: - **Integration-first design**: OpenClaw, Codex CLI, Hermes Agent, OpenCode,
-> L186: The memory layer normalizes results from providers, ranks them, deduplicates
+> L152: |OpenClaw|Explicit tools, optional prompt-time auto-recall, memory corpus supplement, CLI helpers|openclaw-noosphe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f72d2ff06946` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2ca84c8e7373` · [字段定义](../../DATASET.md)*

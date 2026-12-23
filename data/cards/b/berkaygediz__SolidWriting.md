@@ -2,42 +2,43 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/berkaygediz/SolidWriting) · 个人维护
 
-**带离线 AI 助手的跨平台文字处理器**
+**面向写作者的跨平台 .docx 文字处理器，集成 AI 功能**
 
-基于 Python/PySide6 的跨平台（Windows，macOS/Linux 实验性）文字处理器，支持创建、编辑与保存 SWDOC/SWDOC64 及 DOCX（部分）文件，提供文本格式化、查找替换、PDF 导出、表格、超链接、多语言界面（14 种语言）等功能。AI 部分为内置离线聊天助手，用于内容生成与问答，依赖 llama-cpp-python 与 torch 实现本地运行。安装方式为克隆源码并 pip 安装依赖，可经 pyinstaller 打包。macOS/Linux 支持标注为实验性。
+用 Python 与 PySide6 构建的桌面文字处理器，可打开、编辑并导出 .docx 文档，在 Qt 画布上渲染页面。支持样式、表格、图片、公式与修订内容的导入导出，另支持 ODT、RTF、HTML、Markdown、PDF 格式。提供 30 个内置模板、7 个工作区主题、13 种界面语言、命令面板、自动恢复保存、打印预览与 MCP 工具集成，桌面与 Android 通过原生打包提供同一编辑模型。AI 集成是其中一项功能，README 中未展开说明细节。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 许可风险 | `permissive` | Apache-2.0 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 离线 AI 助手：内容生成与问答，本地运行（llama-cpp-python/torch）
-- 自研 SWDOC/SWDOC64 格式与 DOCX（部分）支持
-- 14 种界面语言与 PDF 导出、表格、超链接等编辑功能
+- 原生 .docx 导入导出，含样式、表格、图片、公式与修订内容
+- 支持 ODT、RTF、HTML、Markdown、PDF 多格式导入导出
+- 30 个内置模板带实时预览，13 种界面语言
+- 可恢复自动保存、打印预览与 MCP 工具集成
 
 ## 适用场景
 
-- 日常文档撰写并使用离线 AI 辅助生成内容与答疑
-- 不依赖云端服务的本地文档编辑
-- 跨平台（Windows/macOS/Linux）办公文档处理
+- 在桌面端编辑并导出 .docx 文档
+- 需要多语言界面的办公写作场景
+- 将文档导出为 PDF 或 Markdown 等其他格式
 
 ## 场景标签
 
-`AI 助手` `AI 写作` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L15: SolidWriting offers an intuitive interface and powerful features for creating and editing documents. Easily open, e
-> L35: - [x] **Offline AI Chat**: Built-in AI assistant (offline mode) for content generation & Q&A, with automatic langua
+> L3: SolidWriting is a native desktop word processor built with Python and PySide6. It
+> L15: - Recoverable autosave, print preview, PDF export, and MCP tool integration.
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `bbaac2dddd92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `90853ecebee5` · [字段定义](../../DATASET.md)*

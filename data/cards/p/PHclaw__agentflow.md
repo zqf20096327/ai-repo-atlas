@@ -2,9 +2,9 @@
 
 ⭐ 42 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PHclaw/agentflow) · [官网](http://159.75.21.251:3000) · 个人维护 · 中文 README
 
-**企业/开发者自托管的零代码 AI Agent 编排平台**
+**自托管零代码 AI Agent 平台：拖拽工作流+知识库 RAG**
 
-开源零代码 AI Agent 平台，提供拖拽式工作流编辑器（ReactFlow 六类节点）、多模型热切换、知识库 RAG（上传分块入库、向量检索召回）、Skill 广场（内置 28 个技能，SKILL.md 格式扩展）与模板市场。多 Agent 群聊支持接力协作、自动补人与引用/@ 等交互；Agent 分快速回答与可读写文件的工作模式两种执行方式。默认 SQLite 单机运行，PostgreSQL/pgvector 与 Redis 可选，Docker Compose 一条命令部署，数据自托管。Apache-2.0，第三方技能许可各不相同需自行核对。
+基于 React 18 + FastAPI 的自托管 Agent 编排平台，提供拖拽式工作流编辑器（六类节点）、知识库 RAG（向量模型独立配置）、28 个内置技能（SKILL.md 目录式扩展）、多 Agent 群聊（协作接力/自动补人/防乒乓）与模板市场。默认 SQLite 单机运行，docker compose 一条命令部署；多模型经 OpenAI 兼容端点热切换。用户体系含 JWT 认证、邮箱验证码注册与套餐额度。适用对象为无开发团队的 AI 客服/助手搭建者、产品经理与低代码编排开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 拖拽式工作流编辑器，触发器/LLM/知识库/工具/条件分支/回复六类节点
-- 任意 OpenAI 兼容端点多模型热切换，改完不用重启
-- 多 Agent 群聊：任务自动路由、协作接力、自动补人
-- 知识库 RAG 向量模型与对话模型分开配置
+- ReactFlow 拖拽工作流：触发器/LLM/知识库/工具/条件分支/回复六类节点
+- 多 Agent 群聊：HANDOFF/NEXT/NEED_MEMBER 交接语义与自动补人（默认 3 个）
+- 知识库 RAG 向量检索召回，向量与对话模型分开配置
+- 28 个内置技能以 SKILL.md 目录形式加载与扩展
 
 ## 适用场景
 
-- 没有开发团队的企业自托管搭建 AI 客服/销售助手
-- 产品经理快速验证 Agent 场景
-- 开发者用低代码方式编排 LLM 工作流
-- 上传文档做团队知识库问答
+- 搭建自托管的 AI 客服/销售助手
+- 上传文档建知识库做带出处的问答
+- 把一个任务分给多个 Agent 接力协作完成
+- 低代码编排 LLM 工作流验证场景
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `多智能体` `文档问答` · 领域:Agent 开发
+`工作流自动化` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L20: 开源零代码 AI Agent 平台：拖拽式工作流编辑器 + 多模型热切换 + 知识库 RAG + Skill 广场 + 一键部署。
-> L151: - **🎨 拖拽式工作流编辑** — ReactFlow 画布，触发器 / LLM / 知识库 / 工具 / 条件分支 / 回复 六类节点自由组合，改完即生效
-> L253: |部署|Docker Compose（FastAPI + nginx）· 本地 venv / npm|
+> L153: - **🎨 拖拽式工作流编辑** — ReactFlow 画布，触发器 / LLM / 知识库 / 工具 / 条件分支 / 回复 六类节点自由组合，改完即生效
+> L255: |部署|Docker Compose（FastAPI + nginx）· 本地 venv / npm|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1413435cccec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b88fdf0e37b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aaurelions/combicode) · 个人维护
 
-**把项目代码库打包成单个文本文件供 LLM 使用的 CLI 工具**
+**把整个项目代码打包成单文件的 CLI 工具，供 LLM 使用**
 
-Rust 编写的单二进制 CLI 工具 Combicode：将项目目录打包为一个文本文件，内含提示词、代码地图（目录树+每文件的类/函数大纲及精确行号）与完整源码，供输入给 LLM。支持 include/exclude 模式过滤、遵循 gitignore、内置 code/docs 提示词，并可将输出文件 restore 还原为原文件（含路径安全校验）。大纲用启发式而非完整解析器识别，覆盖 Python/JS/TS/Rust/Go/C 系等多语言。通过 npm/PyPI 分发同一预编译二进制，也支持 cargo、Homebrew 安装。
+用 Rust 编写的命令行工具，将项目目录打包为一个文本文件，包含提示、带类/函数及精确行号的代码地图和完整代码三部分。遵循 .gitignore 与自定义忽略规则，支持 include/exclude/omit-content 过滤、内置与自定义提示，输出文件可经 restore 命令逐字节还原为原文件，还原时拒绝不安全路径。提供 npm、PyPI、Homebrew、Cargo 及 GitHub 预编译二进制安装，无需用户安装 Rust/Node/Python 运行时。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Rust 编写的单二进制 CLI 工具 Combicode：将项目目录打包为一个
 
 ## 能力要点
 
-- 打包结果含提示词、带精确行号的代码地图与完整源码三部分
-- combicode restore 可将输出文件还原回原文件，含路径安全校验
-- gitignore 语法过滤与内置 code/docs 提示词
-- 单原生二进制，npm/PyPI/brew/cargo 均分发预编译版本
+- 代码地图含目录树与每文件的类/函数轮廓，行号精确可定位
+- 打包文件可用 combicode restore 逐字节还原为原文件
+- 遵循 .gitignore/.ignore/.combicodeignore 并自动跳过 node_modules 等非源文件
+- 单二进制发行，支持 Linux/macOS/Windows 的 x64 与 ARM64
 
 ## 适用场景
 
-- 把整个代码库交给 LLM 做分析或问答前生成上下文文件
-- 生成带函数大纲和行数统计的增强版 tree 视图
-- 在 LLM 输出文件与真实文件之间往返同步
+- 把代码库打包喂给 LLM 作为上下文
+- 用 --only-map 生成的代码轮廓浏览项目结构
+- 用单文件形式在工具间传输整个项目代码
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 上下文
+ · 领域:开发者工具/LLM 辅助
 
 ## 证据(README 行号)
 
-> L8: Combicode packs a project into one text file that you can give to an LLM. The file contains:
-> L16: Combicode is a single native binary written in Rust. The npm and PyPI packages contain the same binary, so you do n
+> L8: **Give an LLM your whole project in one file, with a map it can navigate by.**
+> L12: Combicode packs a project into one text file. The file contains:
+> L33: Combicode is a single native binary written in Rust. The npm and PyPI packages contain the same binary, so you do n
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `3d61bcdb43a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3b55befc4549` · [字段定义](../../DATASET.md)*

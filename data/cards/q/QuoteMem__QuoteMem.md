@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
 
-**AI agent 的本地长期记忆 MCP 服务器：每条记忆可溯源**
+**为 AI agent 提供可溯源引用的本地长期记忆 MCP 服务器**
 
-以本地 MCP 服务器形式运行的长期记忆服务：连接的工具共享一份本地记忆，每条记忆保存其来源原文的字节区间引用；更新时旧记忆保留为 past 并与新记忆链接，遗忘按用户指名的范围执行并保留墓碑记录、后续消息对其复查。处理流程为：保存消息原文→模型提出带引用的事实→程序校验引用与日期→按向量相似度和 BM25 选取对比记忆→judge 模型复核（替换类变更需两次一致）→写入。提供 npm 安装与 Windows/Mac 桌面应用，嵌入模型可选本地运行。
+以本地 MCP 服务器形式为 Claude Code、Cursor 等多个 AI 工具提供共享长期记忆：每条记忆保留来源原文的字节区间引用，事实更新保留旧版本历史，遗忘采用墓碑机制并可预览删除计划。默认预设使用 DeepSeek 与 Qwen 模型，也支持任意 OpenAI 兼容服务，嵌入可本地运行。需 Node.js 20.3+ 与 uv；另提供 Windows/macOS 桌面应用与 Python HTTP 服务方式。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条记忆链接到源消息的字节区间引用
-- 更新保留旧版本（past 标记），遗忘写入墓碑并复查后续消息
-- 对比检索同时使用向量相似度与 BM25
-- 支持 CLI 与 Windows/Mac 桌面应用，嵌入可选本地模型
+- 每条记忆保留来源原话的精确引用（byte-range quote）
+- 记忆带版本历史，更新后旧记忆保留并关联新条目
+- 遗忘操作先展示计划，可跨工具同步
+- 数据本地存储，默认掩码密钥、邮箱、电话后再发送
 
 ## 适用场景
 
-- 为 Claude Code、Cursor 等 MCP 客户端提供共享的本地长期记忆
-- 需要每条 AI 记忆都能回溯到原始话语的审计场景
-- 对 AI 助手执行精细的遗忘并核验结果完整性
+- 让多个 AI 编码工具共享同一份个人长期记忆
+- 要求 AI 记忆每条事实可回查原始出处
+- 需要对被记住的内容执行可控遗忘
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: QuoteMem is a long-term memory service for AI agents that keeps the exact
-> L92: QuoteMem runs one local service. By default, connected tools share one
-> L96: from runs of `quotemem serve` with its defaults: the `agent` Add mode and
+> L14:  One local, long-term memory for Claude Code, Codex, Cursor and your other AI tools.
+> L84:  Conversation, extraction with a byte-range quote, review against the nearby memories, memory with versions, then r
+> L116: Claude Code · Codex CLI · Cursor · Gemini CLI · Cline · goose · OpenCode ·
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6c4b05c8790a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `de41a5d1d922` · [字段定义](../../DATASET.md)*

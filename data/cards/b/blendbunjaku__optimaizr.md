@@ -2,9 +2,9 @@
 
 ⭐ 272 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/blendbunjaku/optimaizr) · [官网](https://optimaizr.com) · 个人维护
 
-**本地 CLI：为 AI 编码代理找出并省下浪费的 token 开销**
+**本地 CLI：为 Claude Code 等 agent 会话找出并节省浪费的 token 开销**
 
-读取 Claude Code、Codex、opencode 已保留的本地日志（~/.claude、~/.codex、opencode 数据库），统计 token 与费用去向，识别冷缓存重写等浪费场景；提供缓存倒计时状态行、发送前拦截高价消息的 guard、实时监控 live、会话成本排行 sessions、一键应用修复（如 200K 压缩）及前后对比 results。全部本地运行，不上传数据；要求 Node 20.11+（读 opencode 历史需 22.13+）。通过 npx 运行，另提供 VS Code 扩展与 Claude Code 插件形式。
+以 Node/CLI 形式运行的本地工具，读取 Claude Code、Codex、opencode 已有的会话日志（~/.claude、~/.codex、opencode.db），统计每次调用的 token 与缓存写入成本，展示缓存倒计时、最贵会话与冷缓存回写；guard 可在缓存过期时暂扣消息并显示代价，apply/results 对上下文压缩等改法做前后对比与验证。默认只读 token 计数，数据留在 ~/.optimaizr/。另有 VS Code 扩展与 Claude Code 插件形态。需要 Node 20.11+，opencode 1.x 历史读取需 Node 22.13+，opencode 2.0 历史尚不支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 读取 Claude Code/Codex/opencode 本地日志，无需改代理本身
-- guard 在消息发出前拦截缓存过期的高价调用
-- results 在自身用量上对比修改前后成本
-- 支持 VS Code 扩展与 Claude Code 插件（/plugin 安装）
+- 读取 agent 本地日志统计 token 与缓存成本，数据不出本机
+- guard 在缓存过期时暂扣消息并显示重写代价
+- apply/results/verify 对省钱改法做前后对比与请求重放
+- 提供 CLI、VS Code 扩展与 Claude Code 插件三种形态
 
 ## 适用场景
 
-- 长会话编码代理使用后定位最贵的对话与缓存浪费
-- 缓存过期前收到提醒，避免整段对话重写
-- 应用压缩等修复后验证是否真的省钱
+- 统计并压缩 Claude Code 长会话的重复缓存写入开销
+- 在 5 小时限额用尽前收到预警并调整节奏
+- 衡量自己做的省钱改动（如改 CLAUDE.md）是否有效
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: telemetry. It reads the logs your agents already keep (`~/.claude`, `~/.codex`,
-> L180: |`optimaizr`|Where your tokens go, and what to fix first|
+> L18: shows where your tokens go, holds the expensive message before it is paid, and
+> L196: Claude Code, Codex and opencode 1.x with no setup. opencode history is read
+> L261: Everything runs on your machine and stays in `~/.optimaizr/`. To spot repeated
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ca2caf536bf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `65c31c075d47` · [字段定义](../../DATASET.md)*

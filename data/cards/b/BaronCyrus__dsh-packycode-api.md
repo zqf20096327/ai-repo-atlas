@@ -2,9 +2,9 @@
 
 ⭐ 31 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
 
-**让 DSH 用户用 PackyCode Key 做模型路由、Key 轮换与余额显示**
+**DSH 插件：用 PackyCode Key 做模型路由、多 Key 轮换与余额显示**
 
-面向 DeepSeek Harness（DSH）的插件：安装后自带 PackyCode 模型分组，无需配置 provider；按添加顺序轮换多个 API Key，额度用尽或被拒绝时切换下一个；设置页展示每个 Key 的分组、可用模型与余额。特定分组下会话由本机 Claude Code、Codex、Antigravity 等 CLI 执行，其余走插件内 HTTP；另提供网页搜索接管、图片生成与自动审查换模型。凭据仅存于本机 DSH 凭据文件。
+面向 DeepSeek Harness（DSH）的第三方插件：安装后在模型选择器中生成 PackyCode 分组，无需手写 provider 配置。核心机制包括按添加顺序的多 API Key 轮换（额度用尽或 401 时切换）、按网关分组匹配 Key 与模型的通道路由、设置页逐 Key 展示剩余/已用/额度/重置周期。Claude 的 cc 分组走本机官方 Claude Code CLI，GPT 的 codex 分组启动官方 Codex app-server，其余走插件内 HTTP。Key 仅存于本机凭据文件。安装需通过 DSH 插件页填带版本号的 npm 包名。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多 Key 按顺序轮换，额度用尽或被拒绝时自动切换
-- 按 Key 分组选择通道：cc 组走本机 Claude Code CLI，其余走插件内 HTTP
-- 设置页展示每个 Key 的剩余/已用/额度/重置周期，输入框显示预计余额
-- 网页搜索可改走 PackyCode，后端在 DeepSeek 与 GPT 间切换
+- 安装后自带 PackyCode 模型分组，无需改 YAML 或配置 provider
+- 多 Key 按顺序轮换：额度用尽或 Key 被拒时自动切到下一个可用 Key
+- 设置页显示每个 Key 的剩余、已用、额度、重置周期与用量条
+- cc 分组的 Claude 由本机官方 Claude Code CLI 执行，插件内 HTTP 通道支持其他分组
 
 ## 适用场景
 
-- 在 DSH 中同时管理多个 PackyCode Key 并自动轮换
-- 查看每个 Key 的余额与分组可用模型
-- 让网页搜索请求经由 PackyCode 计费执行
-- 通过不同分组选择 Claude/GPT/DeepSeek 模型通道
+- 在 DSH 中用 PackyCode 的多个 API Key 管理模型接入与轮换
+- 按 Key 所在分组自动匹配可用的 Claude/GPT/DeepSeek 通道
+- 在对话界面直接查看各 Key 余额与用量
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **用 PackyCode 的 API Key，在 DSH 里选模型、轮换 Key、看余额。**
-> L9: 安装后自带 `PackyCode` 模型分组，不用改 YAML，也不用另配 provider。
 > L23: |**自带模型路由**|安装后模型选择器出现 `PackyCode` 分组，不需要配置 provider，也不用改 `cordis.patch.yml`|
+> L28: |**Claude 按分组选通道**|`cc` 分组只接受官方客户端，这些 Key 的 Claude 会话由本机 Claude Code 自己完成：它用自己的系统提示词和工具做事，DSH 显示每次工具调用，并负责授权、计划审阅和提
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `78028c0795eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4b6cb334b1f6` · [字段定义](../../DATASET.md)*

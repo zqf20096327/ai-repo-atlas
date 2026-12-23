@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/mirichard/pm-tools-templates) · [官网](https://mirichard.github.io/pm-tools-templates) · 个人维护
 
-**项目经理的模板与指南库：139 个模板覆盖六域**
+**项目经理的开源工具与模板库：规划、交付与汇报**
 
-面向项目与项目群管理者的开源资源库，收录 139 个模板、示例与指南，按干系人、团队、交付、规划、不确定性、度量六个领域组织，并附带场景包、角色工具箱与方法论选择指南。使用者通过模板浏览器或仓库 ZIP 获取 Markdown 等格式文件，复制后自行适配；仓库整体无需安装。附带可选的模板生成 CLI、需求结构化 CLI 与项目健康仪表盘 demo，各自独立安装；AI insights 组件已撤回待可靠性工作。MIT 许可，由一名 PMP 维护。
+面向传统、敏捷与混合方法论的项目/项目集经理，提供覆盖六个工作域的 150 个模板，并按领域（干系人、团队、交付、规划、不确定性、度量）、场景包、角色工具包、行业集合与指南组织。使用方式为浏览模板库、预览下载、复制修改，无需安装仓库即可使用单个模板；另提供模板生成 CLI、需求结构化 CLI、项目健康仪表盘等可选工具，其中 AI insights 功能因可靠性工作处于撤下状态。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 139 个模板、示例与指南，覆盖六个项目管理领域
-- 提供新手入门指南、首次做 PM 起步包与模板选择指南
-- 附模板生成 CLI 与需求结构化 CLI 等可选工具
-- MIT 许可，模板可自由使用与改编
+- 150 个模板覆盖六个工作域（干系人/团队/交付/规划/不确定性/度量）
+- 按场景包、角色工具包、行业集合、方法论指南多种组织方式
+- 提供模板浏览器检索与过滤，单个模板无需安装即可使用
+- 附模板生成与需求结构化等可选 CLI 工具
 
 ## 适用场景
 
-- 第一次带项目时套用简化的起步模板
-- 按方法论（传统/敏捷/混合）挑选合适的规划文档结构
-- 为风险登记册、干系人分析等场景下载可改编的模板
+- 初次带项目时找入门模板与简化的 starter kit
+- 按行业或角色查找干系人分析、风险管理等文档模板
+- 为进行中的项目做评估与进度看板搭建
 
 ## 场景标签
 
- · 领域:项目管理/知识聚合
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Templates, examples, and guides for project and program managers working with traditional, Agile, and hybrid approac
 > L36: A **template** gives you a structure to adapt; an **example** illustrates how it can be filled in; a **guide** expl
+> L51: - AI insights is withdrawn pending reliability work; see the development preservation record.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `10b393df2110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0958415958c6` · [字段定义](../../DATASET.md)*

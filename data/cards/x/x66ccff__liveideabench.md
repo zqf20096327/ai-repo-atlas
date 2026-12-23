@@ -2,15 +2,15 @@
 
 ⭐ 43 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/x66ccff/liveideabench) · [官网](https://liveideabench.com/) · 组织维护
 
-**评测 LLM 科学创造力与观点生成能力的基准框架**
+**LLM 科学创意与想法生成能力的评测基准**
 
-LiveIdeaBench 是以极简上下文（关键词）评测 LLM 科学发散思维与观点生成的基准：通过 run.py 调用指定模型生成科学观点，经多维度评分（v2 新增 Clarity 维度与拒绝处理机制），并计算 Fluency、Flexibility、CO2 足迹等指标，支持数据库导出与分析。v2 覆盖 41 个模型（含 deepseek-r1、gemini-2.0-flash-thinking 等），数据集托管于 Hugging Face，附在线排行榜。论文已被 Nature Communications 接收。使用需配置至少一个 API key。
+评估大模型在最少上下文下进行科学创意与想法生成能力的基准框架：给定关键词让指定模型生成科学想法并打分，指标包括 Fluency（生成想法的多样性与唯一性）与 Flexibility（跨学科覆盖度）。流程为 pip 安装依赖、初始化数据库、配置 OpenRouter 等至少一个 API key，通过 run.py 运行生成与评估，再经数据库导出脚本与分析 notebook 计算指标并绘图。v2 数据集（含 Clarity 维度）覆盖 41 个模型并发布于 Hugging Face，另有 CO2 排放估算 notebook。论文发表于 Nature Communications。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@ LiveIdeaBench 是以极简上下文（关键词）评测 LLM 科学发散思维�
 
 ## 能力要点
 
-- 关键词极简上下文驱动的科学观点生成与评分流水线
-- v2 含 41 个模型结果，新增 Clarity 维度与拒绝处理机制
-- Fluency/Flexibility 计算与可视化、CO2 排放估算
-- 数据集托管 Hugging Face，附在线排行榜
+- 最少上下文下的科学想法生成与评估流程（生成、打分、入库、导出）
+- Fluency/Flexibility 指标计算脚本与可视化 notebook
+- v2 数据集覆盖 41 个模型，发布于 Hugging Face，新增 Clarity 维度
+- 附带 CO2 排放估算 notebook
 
 ## 适用场景
 
-- 评测和比较不同 LLM 的科学创造力
-- 复现论文中的基准实验与数据分析
-- 查看 41 个模型的观点生成排行榜
+- 测评不同 LLM 的科学发散思维能力
+- 对比模型在跨学科想法生成上的覆盖度
+- 作为 AI4Science 想法生成研究的评测管线复现
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ LiveIdeaBench 是以极简上下文（关键词）评测 LLM 科学发散思维�
 
 ## 证据(README 行号)
 
-> L26: This v2 version of the benchmark incorporates the latest models, including: `claude-3.7-sonnet:thinking`, `o3-mini-
-> L69: Generate and evaluate ideas using a specified model:
-> L102: Fluency measures the diversity and uniqueness of the generated ideas. This script calculates the Fluency score bas
+> L16: ### 🧠✨🎉 News (2026/2/22): Our paper has been accepted by Nature Communications!
+> L41: pip install -r requirements.txt
+> L73: python run.py --idea_model "openai/gpt-4o-mini"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `18f374225d73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c9c70800b8e2` · [字段定义](../../DATASET.md)*

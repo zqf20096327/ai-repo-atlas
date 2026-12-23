@@ -2,16 +2,16 @@
 
 ⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/gojodennis/OpenKombai) · [官网](https://openkombai.vercel.app) · 个人维护
 
-**本地 LLM 将截图/设计稿转为 React+Tailwind 代码的工具**
+**本地优先的桌面 AI 编码与设计转代码应用**
 
-开源的设计转代码工具：通过 Ollama 运行本地模型（Llama 3.2 Vision、Qwen 2.5 Coder），把截图与设计文件生成为 React + Tailwind CSS + Lucide Icons 代码。设计文件不上传，无需 API key。后端为 Python FastAPI + Pillow，前端为 React + Vite + Shadcn UI，提供拖放截图并预览代码的 Studio 界面。Ollama 需另行安装并拉取模型，要求 Python 3.10+ 与 Node.js 18+。
+基于 Electron 的桌面应用：打开项目文件夹即可就代码提问、编辑文件并运行命令，另有 Design 画布可将草图、截图或 Figma 帧生成 HTML 页面并导出。模型来源支持本地 Ollama（可离线无 API key）、Anthropic 等 API key 或 Claude Code/Codex 命令行工具。内置浏览器扩展、定时任务与项目级指令配置；数据保存在本地 ~/.openkombai 目录。安装需 Git 与 Node.js 22.12+，从源码 git clone 后 npm 安装运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 Ollama 的本地 LLM（Llama 3.2 Vision、Qwen 2.5 Coder）生成代码
-- 无需 API key，设计文件不上传机器
-- 生成 React + Tailwind CSS + Lucide Icons
-- React 拖放式 Studio 界面用于上传截图与预览代码
+- 草图/截图/Figma 帧生成 HTML 并支持审计与导出
+- 本地 Ollama 模型可离线聊天，无需 API key
+- MCP 相关的浏览器扩展与外部 AI 工具连接
+- 内置工具默认可编辑文件与运行命令，可关闭自动批准
 
 ## 适用场景
 
-- 把 UI 截图或设计稿快速转成 React + Tailwind 代码
-- 在不连接云端 API 的前提下做前端原型生成
-- 希望设计数据留在本地的开发流程
+- 在项目文件夹里向 AI 提问并让其修改代码
+- 把设计稿或截图快速转成 HTML 页面
+- 无 API key 的离线编码助手场景
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: > **Free, Local, Open Source AI Frontend Generator.** (Alternative to Kombai)
-> L5: OpenKombai is an open-source tool that turns **Screenshots** and **Design Files** into production-ready **React + Ta
-> L9: - **Zero Cost**: Built on top of local LLMs (Llama 3.2 Vision, Qwen 2.5 Coder) via Ollama.
+> L5: OpenKombai is a free, source-available desktop app that helps you write code and build web pages with AI. Open a pro
+> L48: Click **Generate screen** to see the result. Use **Audit** to check for common problems, then **Export HTML** to sa
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `688539803e16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6fe53f3a7753` · [字段定义](../../DATASET.md)*

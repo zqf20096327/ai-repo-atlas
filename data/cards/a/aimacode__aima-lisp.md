@@ -2,9 +2,9 @@
 
 ⭐ 445 · Common Lisp · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aimacode/aima-lisp) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
-**AIMA 教材算法的 Common Lisp 实现代码库**
+**AIMA 教材算法的 Common Lisp 实现，供学习配套使用**
 
-Russell 与 Norvig《人工智能：一种现代方法》教材的官方配套代码，是该书的原始代码库（1995 年，最后版本 2002 年），第 4 版算法已补充在原代码旁。安装方式为将仓库放入 ASDF 系统路径或手工注册 aima.asd 后加载系统，支持 SBCL 下一键运行测试；也可不用 ASDF 直接加载 aima.lisp。README 提供按教材章节排列的算法索引表，覆盖智能体、搜索、博弈、CSP、逻辑、规划、不确定推理与多智能体等章节，并链接 aima-pseudocode 中的对应伪代码。
+Russell 与 Norvig《人工智能：一种现代方法》一书的 Common Lisp 代码实现，曾是该书的原始配套代码（1995 年编写，2002 年最后更新），后续补入第 4 版算法。README 提供基于 ASDF/SBCL 的加载与测试流程，以及按书中章节顺序组织的算法索引表，每行给出图号、函数名、实现代码与对应测试文件，覆盖搜索、逻辑、规划、不确定性、博弈论等主题。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Russell 与 Norvig《人工智能：一种现代方法》教材的官方配套�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖教材 2-18 章算法的 Common Lisp 实现，每行含图号、函数与测试文件
-- ASDF 系统加载，SBCL 一条命令运行全部测试
-- 算法索引表与 aima-pseudocode 伪代码仓库相互链接
-- 支持不带 ASDF 的直接加载与按子系统加载（如 aima-load 'search）
+- 按第 4 版章节顺序组织的算法索引表，链接 aima-pseudocode 伪代码
+- 覆盖搜索、CSP、逻辑、规划、概率推理、MDP、博弈论等多主题实现
+- 支持 ASDF 系统加载或直接 load aima.lisp 两种方式
+- 每个算法配有对应测试文件
 
 ## 适用场景
 
-- 阅读教材时运行对应章节的算法实现与测试示例
-- 查找某个书中算法（如 A*、WALKSAT、GraphPlan）的 Lisp 代码
-- 在 SBCL 环境中加载子系统做教学演示
+- 阅读 AIMA 教材时对照运行书中算法的代码
+- 在 Common Lisp 环境中运行教材算法测试
+- 查找某算法对应书中图号与章节
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Russell 与 Norvig《人工智能：一种现代方法》教材的官方配套�
 
 > L3: Common Lisp code for the book *Artificial Intelligence: A Modern Approach*.
 > L5: This was the original code base of the book (1995), written for its earlier editions (the last version is from 2002)
-> L24: The table has one row per algorithm, in the order of the book, and the same rows in all the aimacode repositories. 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `ab2a439b35b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `da209dfb73aa` · [字段定义](../../DATASET.md)*

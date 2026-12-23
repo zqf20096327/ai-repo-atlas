@@ -2,9 +2,9 @@
 
 ⭐ 159 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/shawn-tangsc/MacroBay) · 个人维护 · 中文 README
 
-**多智能体加密投资情报台，带数据溯源与截止时间**
+**多智能体投资情报桌面应用：AI 角色分析加密行情并溯源**
 
-Electron 桌面应用，本地优先运行，不捆绑行情数据与 API key。内部由二十二个角色分工：十二个市场台（行情、日历、情绪、宏观、新闻、资金费率、持仓等）、六名写手与四个按需调用的辅助角色，另有调度与对外渠道角色。聚合十余个金融数据源，原始读数先落地本机存储并冻结为快照，再交由 AI 角色解读；每条结论分离事实、假设、条件、缺口与时间边界，数字可回溯到来源记录。通知可推送 Telegram、Slack、Discord、QQ、Lark。构建未签名，首发需手动确认打开。
+面向投资场景的多智能体协作应用，首先覆盖加密市场。由 22 个角色分工：12 个市场台、6 个写手、4 个临时助手，另有调度与外发两个角色。集成十余个金融数据源，原始数据先落本地存储并冻结快照后再交给 AI 角色分析；每条结论携带来源记录与截止时间，无法计算的内容报告为缺口。通过 Telegram/Slack/Discord/QQ/飞书推送通知。Electron 桌面应用，本地优先，无内置行情数据与 API key。alpha 状态，构建未签名。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Electron 桌面应用，本地优先运行，不捆绑行情数据与 API key。
 
 ## 能力要点
 
-- 22 个角色分工的多智能体协作（12 市场台 + 6 写手 + 4 辅助）
-- 每条数字绑定来源记录与 asOf 截止时间，缺口单独报告
-- 数据先落地本机、冻结快照后再分析
-- 分析结果可推送 Telegram/Slack/Discord/QQ/Lark 多渠道
+- 22 个分工角色协作：12 个市场台、6 个写手、4 个临时助手
+- 每条数字溯源到来源记录与读取截止时间，缺口如实报告
+- 数据先落本地存储、冻结快照后再交 AI 分析
+- 通知支持 Telegram、Slack、Discord、QQ、飞书多通道
 
 ## 适用场景
 
-- 加密交易者在一屏汇总行情、资金费率与宏观日历
-- 追踪每个市场结论的来源与观察时间以便复核
-- 市场新通过带出处的解读理解价格变动逻辑
-- 将情报信号自动推送到自己的 IM 频道
+- 一屏跟踪加密市场的资金费率、ETF 流向与宏观日历
+- 要求每个结论都能回答出处和时效的投资研究
+- 通过通知渠道接收带来源的情报信号与事件提醒
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Electron 桌面应用，本地优先运行，不捆绑行情数据与 API key。
 ## 证据(README 行号)
 
 > L28: MacroBay is a **multi-agent collaboration app for multiple investing verticals**. It starts with crypto,
-> L31: What you see on the desk is not one model answering — it is twenty-two roles dividing the work: **twelve market
-> L43: machine, and only then handed to an AI role to read. What cannot be computed or read is reported as a gap — so
+> L41: The analysis is computed locally rather than restating someone else's conclusion: rate expectations, option skew,
+> L47: does another kind of thing — it watches for the **changes that would move a call**, and it uses AI to say what the
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `09bdd5931f8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `dfedba211a30` · [字段定义](../../DATASET.md)*

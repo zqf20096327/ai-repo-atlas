@@ -2,44 +2,45 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/metiutek/editorvideo-ai) · [官网](https://pypi.org/project/vedit-mcp/) · 个人维护
 
-**AI 可代替你操作的非线性视频编辑器，本地 ffmpeg 运行**
+**让 AI 通过对话操作时间线的本地非线性视频编辑器**
 
-一个常规的非线性视频编辑器（时间线、轨道、剪切、转场、调色），特点是按钮与 AI 调用同一套操作：agent 通过 MCP 提供 130 个工具执行剪切、分割、变速、关键帧、渲染等。agent 可读取真实渲染帧与接触表预览自身工作，music_beats 返回 BPM 与节拍信息用于卡点剪辑，plan_edit 对长镜头分段打分选 take。项目以 JSON 文档保存，可 diff 与版本控制；渲染确定性，本地运行，MIT 许可，无上传与水印。语音旁白支持系统语音及 OpenAI、ElevenLabs、Piper 等可选后端。
+一个本地运行的非线性视频编辑器（时间线、轨道、剪切、转场），所有鼠标可执行的操作都以 MCP 工具形式暴露给 AI agent（83/130 个工具），AI 修改的与按钮调用的是同一套操作，结果实时显示在时间线上并可 Ctrl+Z 撤销。基于确定性 ffmpeg 渲染引擎，项目文件为 JSON 可版本控制。通过 uv/pipx 安装，界面在浏览器打开；支持 Claude Code、Cursor、Codex 等客户端接入，配音支持系统语音及 OpenAI/ElevenLabs/Piper。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 130 个 MCP 工具与 UI 按钮调用同一套编辑操作
-- preview_frame/preview_grid 返回真实渲染帧供 agent 自检
-- music_beats 提供节拍数据、plan_edit 对镜头分段打分选 take
-- 项目即 JSON 文档，可生成、diff 与版本控制
+- 83/130 个 MCP 工具与 UI 按钮调用同一套操作，AI 与人工编辑无差别
+- preview_frame/preview_grid 返回真实渲染帧，agent 可自查编辑结果
+- music_beats 提供 BPM 与节拍偏移，剪辑可落在音乐节拍上
+- 项目为 JSON 文档，可生成、diff 与版本控制
 
 ## 适用场景
 
-- 口播/教程/游戏视频的剪辑：去静默、卡点、加字幕
-- 让 Claude Code/Cursor/Codex 等编码 agent 顺带剪视频
-- 在脚本或流水线中以 JSON 方式批量生成与渲染视频项目
+- 口播/教程/游戏视频去静音、卡点剪切等重复性剪辑
+- 已有 Claude Code/Cursor/Codex 的用户让编码 agent 兼职剪视频
+- 开发者在脚本或流水线中通过 JSON 项目文件做视频剪辑
+- 本地处理素材，不上传、无水印导出并发布到 YouTube/TikTok
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L90: vedit is a video editor. The ordinary kind: a timeline, video and audio tracks, clips you
+> L5:  A normal video editor — timeline, clips, cuts, transitions — except an AI can use it for you.
 > L93: The difference is that **everything you can do with the mouse, an AI can also do on command** —
-> L94: because the buttons and the AI call the exact same operations. Nothing is AI-only, nothing
+> L134: |**An agent can actually edit**|130 MCP tools that are the *same* operations as the buttons: cut, split, speed, ke
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `822f20fbe1bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6a7ea8cc96a2` · [字段定义](../../DATASET.md)*

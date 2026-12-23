@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru) · 组织维护
 
-**Koda AI 助手的 Agent 技能集合仓库（俄语）**
+**为 Koda AI 助手提供技能（skills）的集合仓库**
 
-为 KodaCode AI 助手（JetBrains/VSCode 插件与 koda-cli）提供的技能集合：技能为 SKILL.md 格式的可复用指令集，任务匹配描述时由模型加载对应工具与完整说明。README 给出技能目录约定（插件/CLI/.agents 三种路径）、全局与项目级安装方式、npx skills 安装命令，以及 SKILL.md 的 YAML frontmatter 规范、标签规则和 metadata.json 自动生成流程（GitHub Actions + Makefile）。仓库内容以 MIT 许可发布。
+面向 Koda AI 助手的可复用技能集合：每个技能是一个含 YAML frontmatter 的 SKILL.md 指令包，任务匹配时由模型加载对应指令与工具。仓库说明三种安装路径（VSCode/JetBrains 插件、CLI、通用 .agents 目录），支持全局/本地安装与 npx skills 安装器，并通过 GitHub Actions workflow 自动生成 metadata.json（含 sha256、size、revision 等完整性字段），遵循 Agent Skills 规范，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SKILL.md 技能格式：YAML frontmatter 元数据、名称命名规则、必含 SKILL.md 的目录约定
-- 插件/CLI/.agents 三种安装路径，支持全局与项目级安装
-- npx skills add 命令安装，支持单技能与交互式安装
-- metadata.json 由 GitHub Actions 自动生成并校验，含 sha256/size/revision 完整性信息
+- SKILL.md 格式技能，含 frontmatter 元数据与命名规范
+- npx skills 命令安装，支持全局/本地与单个技能安装
+- GitHub Actions 自动生成 metadata.json 并做 schema 校验
+- 技能标签（tags）支持目录过滤与检索
 
 ## 适用场景
 
-- 为 Koda 插件或 koda-cli 添加可复用的 agent 技能
-- 按标签在技能目录中筛选与检索技能
-- 参照其规范编写和发布自定义 SKILL.md 技能
+- 给 Koda 助手安装业务领域技能（如商务邮件处理）
+- 为 Koda 编写并提交符合规范的技能
+- 通过 metadata.json 检索与过滤技能目录
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: Коллекция навыков (skills) для AI-ассистента Koda.
 > L13: **Навыки** — это переиспользуемые наборы инструкций для агента, которые помогает сфокусироваться на конкретных знан
-> L108: Теги описывают тему, язык, бренд или стек навыка и позволяют фильтровать каталог маркетплейса.
+> L113: Теги описывают тему, язык, бренд или стек навыка и позволяют фильтровать каталог маркетплейса.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `730ea5c74b65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f9d59b3dc916` · [字段定义](../../DATASET.md)*

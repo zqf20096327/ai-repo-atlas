@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
-**面向受监管环境的自托管 LLM 治理持续监测工具**
+**给受监管环境的 LLM 应用提供自托管持续治理监控**
 
-自托管的 LLM 治理监测平台：以本地 LLM-as-a-judge 对模型输出按可配置治理档案持续打分，指标对齐 EU AI Act、GDPR、ANSSI 等框架（作者声明为指标而非合规证明）。按治理标准自动为各用例选型并动态路由；数据不出本地基础设施。由 FastAPI 微服务构成，通过 Docker Compose 启动，配 Grafana/Prometheus/Langfuse 观测，附 49 例标注语料与 arXiv 预印本，个人项目，EUPL-1.2 许可。
+自托管的 LLM 治理监控平台：通过本地 LLM-as-a-judge 对每条模型输出按可配置的治理画像（profiles）持续评分，标准映射 EU AI Act、GDPR、ANSSI、OWASP LLM Top 10 等框架；依据治理指标自动路由到最佳模型，数据不出本地基础设施。由 FastAPI 微服务组成，经 docker compose 部署，配套 Langfuse、Grafana、Prometheus 可观测栈。内置 6 个画像、24 条标准（默认启用 8 条）；仅部分标准有 49 例人工标注语料验证，其余为探索性。附带 arXiv 预印本与标注语料，明确声明是指标而非合规证明。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 本地 LLM-as-a-judge 持续打分，24 项准则映射 EU AI Act/GDPR/ANSSI/OWASP
-- 6 个内置治理档案，运行时切换准则与权重无需重启服务
-- 按治理标准自动选型与动态路由，Grafana/Prometheus/Langfuse 观测
-- 本地模型经 Ollama 运行，数据不出本地基础设施
+- 本地 LLM-as-a-judge 持续评分，标准映射 EU AI Act / GDPR / ANSSI / OWASP LLM Top 10
+- 运行时可切换治理画像， Criteria 与权重不重启服务即可生效
+- 6 个内置画像、24 条标准，全部可从 UI 配置
+- 基于治理标准的动态模型路由与 Grafana/Prometheus 可观测性
 
 ## 适用场景
 
-- 法国公共部门等受监管环境部署 LLM 前的持续治理监测
-- 按 EU AI Act/GDPR 指标对比各模型在本机构用例上的表现
-- 追踪 prompt injection、数据泄漏等安全准则的输出合规状况
+- 法国公共部门部署 LLM 后持续监控输出合规性指标
+- 上线半年后回溯论证当时模型选型的依据
+- 在不外发数据的前提下对比多个本地模型在治理标准上的表现
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` · 领域:评测与运维
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8ef7e91e0d18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `377ec9da7844` · [字段定义](../../DATASET.md)*

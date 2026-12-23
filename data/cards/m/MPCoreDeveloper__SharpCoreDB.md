@@ -2,9 +2,9 @@
 
 ⭐ 46 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
-**面向 .NET 团队的嵌入式加密数据库，含 gRPC 服务器模式**
+**.NET 内嵌加密 SQL 数据库，支持单文件存储与服务器模式**
 
-为 .NET 开发者提供的 MIT 许可数据库引擎，可在嵌入式模式（类 SQLite 的单文件使用方式）与 gRPC 服务器模式（HTTP/2 + HTTP/3）下运行。提供 AES-256-GCM 加密、ACID 事务、向量搜索（HNSW 索引持久化）、分析查询、图算法与 GraphRAG 能力，SQL 方言采用 SQLite 风格并支持 EF Core、LINQ to DB、ADO.NET、REST 接入。要求 .NET 11 运行时；发布说明集中于版本历史、缺陷修复与测试套件数据，安装与使用细节在可见范围外。
+面向 .NET 11 / C# 15 的嵌入式 SQL 数据库：单文件 .scdb 存储、页级 AES-256-GCM 加密（托管代码实现，不依赖 SQLCipher 原生库）、ACID 事务与 WAL。SQL 表面兼容 SQLite，支持参数化查询、CTE、窗口函数、触发器等；同一引擎提供内嵌与服务器两种模式，可选 gRPC 与 PostgreSQL-wire 端点。向量索引、GraphRAG、分析等能力以独立可选包提供；基准测试工具与方法论随仓库发布，可自行复现。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 嵌入式引擎与 gRPC 服务器两种运行形态
-- AES-256-GCM 加密与 ACID 事务保证
-- 内置向量搜索、图算法与 GraphRAG 能力
-- 通过 gRPC、REST、ADO.NET、EF Core 等多接口访问
+- 单文件 .scdb 加密存储，AES-256-GCM 页级加密，无 SQLCipher 原生依赖
+- 同一引擎支持内嵌与服务器模式，可选 gRPC 与 PostgreSQL-wire 端点
+- SQLite 兼容 SQL 表面，含 CTE、窗口函数、触发器、向量索引
+- 提供 ADO.NET、EF Core、linq2db、Dapper 等可选集成包
 
 ## 适用场景
 
-- 为 .NET 应用嵌入带加密的本地数据库
-- 通过 gRPC 部署为网络数据库服务
-- 在数据库内做向量搜索与图算法分析
+- 需要静态加密数据且不希望携带平台原生加密库的 .NET 应用
+- 同一数据文件需从内嵌部署平滑迁移到网络/服务器部署
+- 在加密数据库内做向量检索与图分析
 
 ## 场景标签
 
-`数据分析` `RAG` `向量数据库` · 领域:效率与自动化
+ · 领域:数据库/存储
 
 ## 证据(README 行号)
 
-> L17: SharpCoreDB is for .NET teams that want **SQLite-like simplicity**, **enterprise-grade security**, and **server-sca
-> L22: - Built-in **vector search**, **advanced analytics**, and **GraphRAG/graph algorithms**
-> L21: - A secure network database via **gRPC (HTTP/2 + HTTP/3)**
+> L5: SharpCoreDB is an embedded SQL database for .NET 11 / C# 15. It keeps an SQLite-like single-file workflow, protects 
+> L19: - **Both embedded and server modes** on the same engine, with optional ADO.NET, EF Core, linq2db, Dapper, gRPC, and
+> L85: |Analytics and search|`SharpCoreDB.Analytics`, `SharpCoreDB.Search`, `SharpCoreDB.VectorSearch`, `SharpCoreDB.Hybri
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ca6d15fd217c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bdf28f83ed22` · [字段定义](../../DATASET.md)*

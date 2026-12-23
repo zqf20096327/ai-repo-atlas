@@ -2,9 +2,9 @@
 
 ⭐ 40,056 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
-**macOS/Win/Linux 语音+屏幕操作 agent，任意模型驱动**
+**macOS/Windows/Linux 语音+屏幕操作 agent，支持任意模型**
 
-一个语音与屏幕 agent 桌面应用：流式采集屏幕画面与语音，规划模型逐行生成点击/输入/滚动等命令，边说话边执行；快速问题交给轻量决策模型，规划走大模型。命令经安全门与执行器落地，Esc 两次全停，接触键鼠即暂停。支持 OpenAI/Anthropic/Gemini/OpenRouter 或本地模型，适配器为纯 HTTP 客户端无 SDK 依赖。提供原生 App、Python CLI、MCP server 与本地 WebSocket brain。Mac 需 Apple silicon，Intel 不支持；Windows/Linux 处于 preview。
+桌面 agent 应用：用户语音说出需求，应用流式截取屏幕变化帧与语音，交给规划模型生成逐条命令（click/type/scroll 等），经安全门后在本机执行；快速判断交由小模型处理。通过 `vendor:model` 字符串接入 OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLM 或任何 OpenAI 兼容服务器，适配层为轻量 HTTP 客户端。提供菜单栏应用（⌃Space 按住说话）、Python CLI、本地 WebSocket brain 服务和 MCP server。含 dry-run 模式、本地 Whisper 语音转写、离线 Demo 模型。默认行为仅在前发/删除/付款前询问。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 语音+屏幕双输入，规划模型逐行输出命令并即时执行
-- 本地命令语法约 1ms 执行，无需模型调用与 key
-- 支持本地 Whisper 转写，语音可不出本机
-- 提供 MCP server 供 Claude Code/Codex/Cursor 等代理调用
+- 语音+屏幕流输入，规划模型逐行生成命令并随流执行
+- 支持 OpenAI/Anthropic/Gemini/OpenRouter/Ollama/LM Studio/vLLM 及 OpenAI 兼容服务器
+- 本地能力：本地 Whisper 语音转写、无网络的语音回复、fake:demo 离线模型
+- 提供 MCP server 与本地 WebSocket brain server
 
 ## 适用场景
 
-- 用说话的方式让电脑帮忙点击、输入、打开应用
-- 本地运行 Ollama 等模型，避免屏幕画面上传云端
-- 让 Claude Code 等编码代理通过 MCP 观察屏幕并发起任务
+- 语音指挥 agent 在桌面上完成点击、输入、滚动等操作
+- 接入本地 Ollama/LM Studio 模型实现不联网的屏幕操作
+- 通过 MCP 让 Claude Code/Cursor 等 agent 控制屏幕执行任务
+- dry-run 模式下预览 agent 将执行的步骤而不实际点击
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L13: Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any 
-> L120: - **Native macOS app.** A menu-bar app with push to talk (hold the talk shortcut, ⌃Space by default), an on-screen
-> L122: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM St
+> L124: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM St
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9ea3c7b37f30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7f50a7238fb8` · [字段定义](../../DATASET.md)*

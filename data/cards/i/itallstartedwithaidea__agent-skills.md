@@ -2,9 +2,9 @@
 
 ⭐ 46 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护
 
-**面向 Google Ads 管理的 87 个 AI agent 技能库**
+**面向 Google Ads 管理 AI Agent 的开源技能库（87 个技能，10 类）**
 
-收录 87 个 SKILL.md 格式的 agent 技能，按 Google Ads、AI Agent 工程、提示词工程、软件开发、科研等 10 个类别组织。每个技能为自包含的 Markdown 文件，含 YAML frontmatter 与固定章节（Use When、Implementation 等），遵循 Agent Skills 规范。这些技能同时驱动 googleadsagent.ai 上的 Buddy Agent。安装方式包括 Claude Code 插件市场、npx skills 命令、直接读取文件与 git clone，支持 12+ AI 编码 agent，附验证与统计脚本。MIT 许可。
+以 SKILL.md 文件形式组织 Agent 技能集合，遵循 Agent Skills 规范，覆盖 Google Ads 审计、关键词、出价、GAQL 报告等 26 个广告技能及 AI Agent 工程、提示词工程、软件开发、科研等共 10 类 87 个技能。支持通过 Claude Code 插件市场、Cursor 工作区、npx skills 或 git clone 安装，提供校验与分类统计脚本。这些技能同时支撑托管产品 Buddy Agent（ahmeego.com），后者通过 API 管理真实 Google Ads 账户。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 87 个技能覆盖 Google Ads 审计、出价、素材、转化等 26 项任务
-- 遵循 Agent Skills 规范的 SKILL.md 格式（YAML frontmatter + 固定章节）
-- 支持 Claude Code 插件市场与 npx skills 两种安装途径
-- 附技能验证脚本 validate-skills.sh 与分类统计脚本
+- 87 个 SKILL.md 技能，按 10 个类别组织，其中 Google Ads 类 26 个
+- 遵循 Agent Skills 规范，每个技能为自包含的 SKILL.md 文件
+- 支持 Claude Code 插件市场、Cursor、npx skills、git clone 多种安装方式
+- 附带技能校验与分类计数脚本
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等编码 agent 安装 Google Ads 运营技能
-- 按类别批量加载广告审计、关键词研究、广告文案等技能
-- 参考 SKILL.md 格式编写自己的 agent 技能
+- 为 Claude Code / Cursor 等 AI 编程工具安装 Google Ads 管理技能
+- 为自建广告管理 Agent 提供关键词研究与出价策略知识
+- 复用提示词工程与 Agent 工程类技能开发其他 Agent
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Agent Skills — 87 production-ready skills for AI-powered Google Ads management
 > L16: Every skill is a `SKILL.md` file with YAML frontmatter per the Agent Skills spec. Here is a real skill from this re
 > L95: 87 skills across 10 categories:
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `63f71aea7244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a1e90e863247` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**为 AI agent 提供 FEM/CAE 结果治理规则的文本化技能包**
+**给工程师与 AI agent 的 FEM/CAE 治理技能包**
 
-以 SKILL.md + 参考文档 + 无依赖 Python 计算器构成的 Agent Skill，将 AI 编码 agent 约束为有纪律的有限元分析流程：强制 5 条工程硬规则、GCI 网格无关性计算、V&V 与 ASME/NAFEMS 方法层，并把运行状态区分为 DIAGNOSTIC 与 VERIFIED 两态；同时定义 headless 自动化与人工 GUI 操作的边界契约及 fail-closed 求解器 MCP 约束。本体是治理/决策层而非求解器驱动，需与 PyMAPDL、MCP server 等执行器搭配。面向使用 Claude Code/Codex 类 agent 做结构、热、CFD、电磁仿真的工程师。
+以 SKILL.md 为路由的文本可移植 Agent Skill，指导 agent 完成材料分配、边界条件、建模选择与结果核验。按新装配体/修改模型/审查结果三种入口走五步流程：前置材料与 BC 表、烟囱测试与可视化检查点、5 项依赖结果前的检查、运行笔记与独立复审、DIAGNOSTIC/QUALIFIED 两态声明。附带 6 个零依赖 Python 标准库计算器（GCI 网格无关性等）、30 个领域参考文件、23 个冻结评测用例。自身不运行求解器，需配合外部 CLI/API/MCP。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- GCI 网格无关性计算器（scripts/gci.py）与 DIAGNOSTIC/VERIFIED 两态声明模型
-- headless-vs-human 契约：明确 agent 可无人执行与必须由人完成的操作
-- 无依赖 Python 3.10+ 标准库计算器（y+、单位、雨流、MAC/COMAC 等）
-- 文本可移植：SKILL.md 可前置到任意可读 Markdown 的 agent 上下文
+- 6 个 stdlib 计算器（gci/yplus/units_check/rainflow/mac/hourglass_check），82 个测试函数 CI 覆盖
+- 30 个按需加载的领域与求解器 field-note 参考文件
+- GCI 计算器四态退出码：PASS=0 / INCONCLUSIVE=1 / REJECT=2 / WARN=3
+- SKILL.md 为纯 Markdown，兼容多类 agent host，仅 live_eval.py 需外部 SDK
 
 ## 适用场景
 
-- 让 Claude Code 类 agent 执行网格无关性研究时不引用未收敛的单网格结果
-- 团队为 FEA 仿真声明建立统一的可信度审查与溯源流程
-- 为 Ansys/Abaqus/OpenFOAM 等多求解器的自动化流程添加执行模式门禁
+- 仿真结果的网格无关性与 V&V 核验
+- 让 AI agent 按流程做 FEM 模型设置与边界条件检查
+- 对求解器计算声明做 DIAGNOSTIC/QUALIFIED 分级管理
+- 无求解器环境下直接运行 GCI 计算器
 
 ## 场景标签
 
- · 领域:工程仿真/CAE 治理
+ · 领域:工程仿真/CAE 知识与流程治理
 
 ## 证据(README 行号)
 
-> L8: > It is a **governance / decision layer, not a solver driver**. The entrypoint `SKILL.md` is plain instruction text 
-> L22: An open **Agent Skill** (`SKILL.md` + `references/` + `scripts/`) that turns an AI coding agent into a disciplined
-> L38: **How it fits.** femis is the *methodology / decision layer*, not a solver driver. Pair it with an executor (PyMAPD
+> L1: # FEMis — A practical CAE playbook for engineers and AI coding agents
+> L5: > Start with a STEP assembly, a solver model, or existing results. **FEMis** (*FEM* + *Themis*, Θέμις)
+> L116: |`scripts/`|**6** stdlib engineering calculators (`gci.py`, `yplus.py`, `units_check.py`, `rainflow.py`, `mac.py`,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4a721e6a8e66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c30c12dac1a9` · [字段定义](../../DATASET.md)*

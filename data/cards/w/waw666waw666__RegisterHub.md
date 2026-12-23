@@ -2,9 +2,9 @@
 
 ⭐ 549 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
-**面向开发者的账号自动化注册框架，内置 AI Agent 写适配器**
+**给自动化开发者的账号注册流程框架，内置 AI Agent 写适配器**
 
-纯 Python 标准库驱动的账号生命周期自动化框架，零 Docker、零 Node.js。核心由三部分组成：Web Studio 工作台（仪表盘、Token 消耗看板、邮箱池/代理池管理）、可自主探测新站并写入适配器的流式 AI Agent（29 项工具、四协议 SSE 多模态、AST 校验与检查点回滚）、以及 Playwright/OpenCV 驱动的确定性自动化执行层（滑块求解、混合取票、混合取票判据与批次体检）。基于 Apache 2.0 开源，另提供商业版 AutoRegister Pro 提供多并发调度、定时补货与商业打码 API 桥接。
+基于 Playwright/纯 Python 标准库的账号生命周期自动化框架，定位为授权环境下的流程测试工具。核心机制：内置流式 AI Agent 通过 29 项工具（URL 探测、HAR 录制、AST 校验写适配器、试跑自愈）自动为不同站点生成注册适配器；配套 SQLite 加密邮箱池（Outlook OAuth2/IMAP/iCloud）、代理池测活打分、OpenCV 滑块求解与混合取票。零 Docker 零 Node.js，Apache 2.0 开源社区版之外另有 AutoRegister Pro 商业版提供多并发与定时补货。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 内置流式 AI Agent：29 项工具、单轮工具 DAG 并发、步级检查点回滚
-- 支持 OpenAI/Anthropic/Gemini 原生 REST 四协议与多模态识图
-- 内置加密邮箱池（Outlook OAuth2/iCloud/IMAP）与代理池（出口 IP 纯净度打分）
-- 真机过盾混合取票：Turnstile/reCAPTCHA/Cloudflare 5 秒盾检测与取票
+- 内置流式 AI Agent，29 项工具自动探测站点并生成/试跑适配器
+- 零 Docker 零 Node.js，纯 Python 标准库驱动的 Web 工作台
+- 内置加密邮箱池（Outlook/iCloud/IMAP）与代理池测活、IP 纯净度打分
+- OpenCV 离线滑块求解 + Turnstile/reCAPTCHA 混合取票机制
 
 ## 适用场景
 
-- 在授权环境下对目标站点做注册流程自动化测试
-- 用 AI Agent 自动探测新站并生成 sites/*.py 适配器
-- 统一管理邮箱池与住宅代理池并做收码验活
-- 统计每批注册的成号率、p95 耗时与失败分布
+- 在授权测试环境里为新站点快速生成注册流程适配器
+- 统一管理注册用的邮箱池与代理池并测活
+- 用 AI 对话方式让 Agent 自动写码、试跑并核验账号
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L39: 传统自动化脚本往往只有命令行黑框、硬绑死单个网站、或者强依赖一整套 Docker / 第三方收费打码接码平台。**RegisterHub 开源社区版** 把整套生产级工作台做成**零 Docker、零 Node.js、纯 Pyth
+> L3:  零依赖可视化 Web 工作台 · 全自主流式 AI Agent · 工业级账号自动化注册框架
 > L46: - **真能自主跑通新站的内置流式 AI Agent**：
 > L162: 开源社区版已完整开放零依赖 Web 工作台、全自主流式 AI Agent、内置加密双池与全部核心引擎，**个人学习研究与单路开发 100% 免费够用**。若你需要多并发批跑、无人值守补货与团队级网关纳管，可选择 **AutoRe
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2ff83ee6ec65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e0508a784d33` · [字段定义](../../DATASET.md)*

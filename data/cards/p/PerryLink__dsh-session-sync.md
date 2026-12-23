@@ -2,44 +2,44 @@
 
 ⭐ 52 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
-**跨设备同步 DeepSeek Harness 会话的 git 镜像插件**
+**面向 DeepSeek Harness 用户的跨设备会话 git 同步插件**
 
-面向 DeepSeek Harness（DSH）的主机端社区插件：把 $DSH_HOME/sessions 会话文件按不透明字节镜像进专用 git 工作树并推送到用户自己的远端，无云服务与第三方存储。冲突采用 append-only 三方合并，分歧时两边都保留，远端版本存为 fork 文件，绝不强推或静默覆盖。提供 /sync 命令（status/diff/log/pull/push/prune）与 sync_status/sync_pull/sync_push 工具，0 模型调用；写操作走确认门，可选 age 加密后端，需自备私有 git 远端。
+dsh-session-sync 是 DeepSeek Harness 的主机端插件，将本地会话目录按字节镜像到用户自有的私有 git 远端，实现跨设备同步；冲突采用 append-only 三方合并，本地保留原路径、远端版本另存为 fork 文件，不执行 force-push。提供 /sync 命令与 sync_* 模型可调用工具，所有写入操作经确认门；支持可选 age 远端加密与跨平台 cwdMap 路径投影。要求 DSH 0.3.0-rc.4 至 0.4.0 与 Node 24.9+，声明为社区插件、与 DeepSeek 官方无关。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 会话文件按不透明字节镜像到用户自控 git 远端，0 模型调用
-- append-only 三方合并：分歧两边都保留，fork 文件永不删除或覆盖
-- 可选 age 加密后端，缺失密钥时显式告警降级明文
-- /sync 命令与 sync_* 工具双入口，写操作走确认门、无应答 fail-closed
+- 会话目录按不透明字节镜像到自有 git 远端，不解析内容、无模型调用开销
+- append-only 三方合并保留分歧双方版本（fork 文件），绝不静默覆盖
+- 可选 age 端到端远端加密，密钥缺失时显式告警并降级为明文
+- cwdMap 跨平台路径投影与每轮结束自动推送、定时拉取
 
 ## 适用场景
 
-- 在两台设备间同步 DeepSeek Harness 的会话记录
-- 担心会话被云服务上传时用私有 git 远端自托管同步
-- 需要可选加密地备份会话日志并保证冲突不丢数据
+- 在多台设备间同步我的 DSH agent 会话记录
+- 避免双端同时改动同一会话时丢失历史轮次
+- 用私有 git 仓库加 age 加密托管会话数据，不依赖第三方云服务
 
 ## 场景标签
 
- · 领域:开发者工具/会话管理
+ · 领域:开发者工具/会话数据同步
 
 ## 证据(README 行号)
 
-> L1: dsh-session-sync：两台设备把 $DSH_HOME/sessions 按不透明字节镜像进 git 工作树并提交，推送到你自己的远端；拉取时逐文件三方合并，分歧两边都留（远端版本存为 fork 文件），绝不 force-
-> L9: 面向 DeepSeek Harness 的纯主机端同步插件：会话文件按不透明字节复制，append-only 三方合并，远端由你选（默认明文 git，可选 age 加密），无云服务、无第三方存储。
-> L93: |**挂载组件**|`/sync` 命令（`status`/`diff`/`log`/`pull`/`push`/`help`）与 3 个工具（`sync_status`、`sync_pull`、`sync_push`），纯主机侧
+> L23: `dsh-session-sync` 是面向 DeepSeek Harness 的纯主机端跨设备会话同步插件。它将 `$DSH_HOME/sessions` 按不透明字节镜像到专用 git 工作树并同步至你自己控制的私有 git 
+> L64: |`sync_status`|是|否|模型可调用的镜像状态查询工具|
+> L91: DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · 协议 `harness-profile` · 许可证 `Apache-2.0`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ab700f3d05fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6a2c7d618967` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-click) · [官网](https://www.npmjs.com/package/dsh-click) · 个人维护 · 中文 README
 
-**DeepSeek Harness 插件：让模型观察并操作 Windows 桌面，带审批与审计**
+**DeepSeek Harness 的 Windows 桌面控制插件：审批门禁的点击输入**
 
-DeepSeek Harness 社区插件（与官方无关），为模型提供 Windows 原生桌面控制：screen_read 读无障碍树、screen_shot 截图，click/type/scroll/key 按元素 id 或坐标操作窗口。变更动作须引用新鲜观察、过审批门禁并前后校验进程身份；默认不抢前台焦点，写入脱敏审计事件。纯文本模型完整可用；仅实现 Windows 后端，macOS/Linux 失败关闭。
+面向 DeepSeek Harness 的 Windows 原生桌面控制插件，社区维护、与官方无关。通过 Windows UI Automation 无障碍树与窗口截图让模型观察桌面，提供 screen_shot/screen_read/screen_find/app_list 四个只读工具和 click/type/scroll/key/app_launch 五个写入工具。安全机制包括 basedOn 观察新鲜度门禁、进程身份双校验（PROCESS_CHANGED）、默认不抢前台与写入动作强制审批，并将观察与动作写入会话审计事件。仅支持 win32，需 Node >=24.9，DSH 0.3.0-rc.4 至 0.4 之前版本。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ DeepSeek Harness 社区插件（与官方无关），为模型提供 Windows 原
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ DeepSeek Harness 社区插件（与官方无关），为模型提供 Windows 原
 
 ## 能力要点
 
-- screen_read 读无障碍树 + screen_shot 截图，纯文本模型无需视觉模型即可使用
-- click/type/scroll/key 窗口级操作：UIA invoke 优先、post 消息回退，默认不抢前台焦点
-- 安全边界：basedOn 新鲜度校验 + ctx.approval 审批 + 进程身份前后复验 + 脱敏审计事件
-- screen_find 为无障碍树缺失的应用提供可选 OCR（tesseract）/视觉 grounding 定位
+- 9 个桌面观察与操作工具，基于 Windows UIA 无障碍树与截图双通道
+- basedOn 新鲜度门禁：窗口变化后动作被拒绝并要求重新观察
+- 进程身份双校验与默认不抢前台（focusFallback: never）
+- 写入动作默认强制审批并写入审计事件
 
 ## 适用场景
 
-- 让 AI agent 在 Windows 上代为操作桌面应用（打开程序、点击按钮、输入文本）
-- 为纯文本模型提供屏幕观察与窗口操作能力
-- 在需要审批控制与审计留痕的场景下自动化桌面操作
+- 让 AI 模型代为操作 Windows 桌面应用完成表单录入
+- 自动化测试中对特定窗口放行免审批操作
+- 结合审计日志复盘模型的桌面自动化轨迹
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ DeepSeek Harness 社区插件（与官方无关），为模型提供 Windows 原
 
 ## 证据(README 行号)
 
-> L9: 面向 DeepSeek Harness 的原生桌面控制插件（Windows 优先）：无障碍树与像素提示让纯文本模型也能“看”，窗口级点击与输入让模型“动”，审批、新鲜度与进程身份校验守在中间。
-> L34: > **与官方 Computer Use（CUA）的关系**：官方 Computer Use 现为内置 `ui-cua` 设置（0.3.0-rc.3 起在 macOS 与 Windows 上默认开启，不再随 CLI 安装单独 bu
-> L42: `dsh-click` 给模型一条完整的「观察 → 行动」通道：先用 `screen_read` 读窗口的无障碍树（元素 id、类型、名称、矩形、支持的模式）与像素位置提示，或用 `screen_shot` 截一张图；再用 `cl
+> L19: `dsh-click` 是面向 DeepSeek Harness 的 Windows 原生桌面控制插件。它通过 Windows UI Automation（UIA）无障碍树与窗口截图让模型看见桌面状态，再通过受审批保护的点击、输入
+> L21: > 与官方内置 Computer Use（`ui-cua`）的关系：自 DSH `0.3.0-rc.3` 起官方内置 `ui-cua` 在 Windows 与 macOS 上默认开启。`dsh-click` 保留三条差异化安全约束
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `93ece71d00fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cd73841cf3b8` · [字段定义](../../DATASET.md)*

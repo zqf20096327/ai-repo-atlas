@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
-**为 Claude Code 提供跨终端 agent 树状视图与管控的侧边栏插件**
+**Claude Code 的终端侧边栏：跨终端实时呈现代理树并管理会话**
 
-Claude Code 的终端侧边栏插件：将当前会话及其子 agent 以实时树状图展示，并跨所有打开的终端汇总。提供报告、文件、日志、费用与终端五个标签页，显示每个 agent 的 token 与费用。支持停止/写入子 agent、切换主会话与新子 agent 的模型与 effort 等级、查看用量上限。可选将简单任务交由本地模型（Ollama、LM Studio）执行以节省 token。安装要求 Claude Code 2.1.292 以上版本。
+以 Claude Code 插件形式安装的终端侧边栏：将各终端会话中的代理渲染为实时树状视图（最多同时显示 64 个代理），支持停止/重定向子代理、切换主会话与新子代理的模型与 effort 级别、一键压缩上下文，并提供报告、文件、日志、成本与终端五个标签页。还维护提示缓存到期倒计时，提示在缓存过期前发送消息或压缩以节省 token。依赖 Claude Code 2.1.326+；可选配置将简单任务交给本地模型执行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Claude Code 的终端侧边栏插件：将当前会话及其子 agent 以实时�
 
 ## 能力要点
 
-- 实时树状视图展示会话与子 agent，跨多个终端汇总
-- 按 agent 显示 token 与费用，含报告/文件/日志/费用/终端标签页
-- 可停止子 agent、切换模型与 effort、查看用量上限
-- 可选把简单任务交给本地模型（Ollama、LM Studio）节省 token
+- 跨所有打开终端的实时代理树视图（最多 64 个）
+- 提示缓存到期倒计时与一键压缩上下文
+- 子代理的停止、重定向与模型/effort 切换
+- 可选将简单任务交给本地模型（Ollama、LM Studio）
 
 ## 适用场景
 
-- 并行运行多个 Claude Code 子 agent 时统一监控与管控
-- 追踪各 agent 的 token 消耗与费用
-- 把简单子任务分流到本地模型降低成本
+- 并行运行多个 Claude Code 子代理时统一查看和管控
+- 订阅套餐下利用提示缓存窗口安排回话时机
+- 关注 token 成本与上下文余量的日常编码工作流
+- 把简单子任务分流到本地模型以节省配额
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `LLM 可观测性` · 领域:Agent 开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  A side pane for Claude Code that shows a session's agents as a live tree.
-> L24: Stop and correct running sub-agents, switch model and effort for them and the main session, toggle the advisor, cha
-> L28: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
+> L26: Stop and correct running sub-agents, switch model and effort for them and the main session, change the look, watch 
+> L36: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ce7e543d64ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a8988529e820` · [字段定义](../../DATASET.md)*

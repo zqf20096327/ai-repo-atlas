@@ -2,9 +2,9 @@
 
 ⭐ 291 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/nvalchemi-toolkit) · [官网](https://nvidia.github.io/nvalchemi-toolkit/) · 组织维护
 
-**面向化学/材料研究者的 GPU 原子模拟训练推理框架**
+**化学/材料科学 AI 原子模拟的 GPU Python 框架**
 
-NVIDIA 出品的 GPU-first Python 框架，用于 AI 原子模拟：支持批量分子动力学（MD）与几何弛豫、机器学习原子间势（MLIP）的训练/微调/蒸馏，可使用 MACE、AIMNet2、UMA 等模型或通过 BaseModelMixin 封装自有模型；提供生成式结构生成、晶体结构预测原语、NEB 能量景观探索与空间域分解多 GPU 扩展。基于 nvalchemi-toolkit-ops 的 GPU 优化邻居列表与交互核，目前处于公开 beta 阶段，API 可能变更。
+NVIDIA 出品的 GPU-first Python 框架，用于 AI 原子模拟：支持批量分子动力学（MD）与几何弛豫、机器学习原子间势（MLIP）的训练/微调/蒸馏，以及模型无关的批量结构生成工作流。内置 NEB 能量景观探索、晶体结构预测原语、多 GPU 域分解与 Zarr 数据存储；可接入 MACE、AIMNet2、UMA 等模型，并通过 agent skill 教导编码助手使用其 API。当前为公开 beta 阶段，API 可能变动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ NVIDIA 出品的 GPU-first Python 框架，用于 AI 原子模拟：支持批量
 
 ## 能力要点
 
-- 批量 GPU 模拟：一次模型前向运行多个 MD/弛豫任务，inflight batching 保持 GPU 占用
-- 支持 MACE/AIMNet2/UMA 及自定义 MLIP 封装，计算能量、力、应力与 Hessian
-- 训练/微调/LoRA 适配与蒸馏，含分布式数据并行与可重启 checkpoint
-- Agent-ready：提供 agent skill 与 AGENTS.md 指导编码代理使用 API
+- 批量 GPU 模拟：单次模型前向运行多个 MD/弛豫任务，inflight batching
+- 支持 MACE、AIMNet2、UMA 及自定义 MLIP 封装（BaseModelMixin）
+- LoRA 微调与蒸馏、分布式数据并行训练、可重启 checkpoint
+- 多 GPU 域分解与 NEB/伞形采样/元动力学等能量景观工具
 
 ## 适用场景
 
-- 在 NVIDIA GPU 上批量运行动力学模拟与几何优化
+- 在 NVIDIA GPU 上高通量批量运行分子动力学与结构弛豫
 - 训练或微调机器学习原子间势（MLIP）模型
-- 生成候选材料结构并进行晶体结构预测与去重
-- 让编码代理自动编写 nvalchemi 代码
+- 批量生成候选晶体/分子结构并去重比较
+- 通过 NEB 等方法探索反应能量路径
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+`微调` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: NVIDIA ALCHEMI Toolkit is a GPU-first Python framework for AI atomic simulations.
 > L11: Run batched molecular dynamics (MD) and relaxation, train or fine-tune
-> L23: - **Training, fine-tuning and distillation**: combine energy, force and stress objectives
+> L131: Create a virtual environment with `uv venv`, then choose an install command
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `2b698ea3041a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `19aa68c922cf` · [字段定义](../../DATASET.md)*

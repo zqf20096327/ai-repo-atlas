@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SoftwareLogico/sot-cli) · [官网](https://www.linkedin.com/in/ramsesisaid) · 个人维护
 
-**给开发者的单文件 Python 终端 AI Agent CLI，通过 SoT 方法降低 token 成本**
+**面向开发者的本地多提供商终端 AI 编码代理 CLI**
 
-sot-cli 是一个本地运行的 Python 终端 AI Agent。核心机制为 Source of Truth (SoT) 方法：将对话永久历史与文件瞬时状态分离，模型每轮从磁盘读取最新文件内容，配合前缀匹配提示缓存降低长对话的 API 成本。提供 31 个内置工具（含 shell、正则代码搜索、多文件批量编辑、15 个浏览器自动化工具），支持 MCP 扩展；支持 Boss-Worker 模式的异步子 Agent 委托与单轮多工具批量调用。README 明确不内置 rules 文件、Skills、上下文压缩与斜杠命令。需 git clone 源码并以 Python 3.11+ pip 安装，通过 TOML 文件配置 provider 与 API key。
+sot-cli 是一个本地运行的 Python CLI 终端 AI 助手，围绕 Source of Truth (SoT) 架构组织：将持久对话历史与临时文件状态分离，模型每轮从磁盘读取最新文件，README 称以此降低 token 成本与迭代次数。提供 31 个内置工具（含 shell、正则代码搜索、批量文件编辑、15 个浏览器自动化工具，基于 browser-use），支持 MCP 扩展、JIT 异步子代理的 Boss-Worker 编排，以及针对前缀匹配的原生提示缓存。通过 TOML 文件配置 OpenAI 兼容的 API 端点与密钥；不含框架性的规则文件、技能或上下文压缩机制。需 git clone 后用 pip 安装运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ sot-cli 是一个本地运行的 Python 终端 AI Agent。核心机制为 Source
 
 ## 能力要点
 
-- SoT 方法：永久历史与瞬时文件状态分离，上下文线性增长
-- 31 个内置工具 + MCP 扩展，含 15 个浏览器自动化工具
-- Boss-Worker 异步子 Agent 委托与单轮多工具批量编排
-- 兼容任意 OpenAI 兼容 API，支持运行时切换多个 provider
+- SoT 方法：每轮从磁盘刷新文件状态，历史仅存元数据
+- 31 个内置工具（含 15 个 browser-use 浏览器自动化工具）+ MCP 扩展
+- JIT 异步子代理的 Boss-Worker 多代理编排与 IPC 汇报
+- 兼容任何 OpenAI 兼容 API，支持运行时切换提供商
 
 ## 适用场景
 
-- 在终端里让 AI 直接读写文件、执行 shell 命令完成编码任务
-- 用本地模型（LM Studio/Ollama）运行不受审查的离线 Agent
-- 让主 Agent 把试错性工作委托给空上下文的子 Agent 执行
-- 用真实浏览器 profile 让 Agent 完成网页自动化操作
+- 在终端中让 AI 代理直接读写和编辑本地项目代码
+- 通过子代理在后台执行多步骤试错类任务以控制上下文成本
+- 用真实浏览器配置文件驱动网页自动化操作
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ sot-cli 是一个本地运行的 Python 终端 AI Agent。核心机制为 Source
 
 > L15: **A pragmatic, limitless, multi-provider terminal assistant built for developers who hate bloated frameworks.**
 > L17: `sot-cli` is a limitlessly local Python CLI designed to unleash the true reasoning power of modern LLMs on your pro
-> L26: - **🔧 Full Tools**: 31 built-in (incl. unrestricted shell, regex code search, batched multi-file surgical edits, 15
+> L130: sot-cli is compatible with any OpenAI‑compatible (OpenAI‑like) API. The following providers have been tested and v
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b6aa8738d4dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b7b167b58034` · [字段定义](../../DATASET.md)*

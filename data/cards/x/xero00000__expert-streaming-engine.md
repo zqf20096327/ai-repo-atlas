@@ -2,9 +2,9 @@
 
 ⭐ 33 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
-**消费级 PC 上运行大型本地 MoE 模型的推理引擎与桌面应用**
+**让消费级 PC/安卓手机本地运行更大 MoE 模型的推理引擎与桌面应用**
 
-基于 ik_llama.cpp 与 llama.cpp 构建的本地推理引擎及桌面应用 ESE Studio，将 NVIDIA GPU、系统内存与 NVMe SSD 组织为统一的层级存储，用 CUDA Graph 内的专家流式执行在消费级硬件上运行 26B–95B 级 MoE 模型并支持最高 1M token 上下文。提供 Windows/Linux 桌面版与 Android 版（Tauri v2），含模型发现、聊天界面、OpenAI 兼容 API 服务器（AI Hotspot）与 Mission Control 监控 HUD；也提供 CPU-only 包。
+ESE 是基于 ik_llama.cpp 与 llama.cpp 构建的本地推理引擎和桌面应用（ESE Studio），将 NVIDIA GPU、系统内存与 NVMe SSD 组织为统一的多级显存层次（VRAM/固定内存/io_uring NVMe 三级专家流式执行），支持 26B–56 GiB MoE 模型与最高 1M token 上下文；提供 TurboKV KV 压缩、推测解码 2.0、CUDA Graph 执行路径、多 GPU 协同（--auto-vram）与 NVMe 专家缓存（.ese-expert-store）；另有 Tauri v2 的 Android 端移动版与 OpenAI 兼容 /v1/chat/completions 服务器；提供 CPU-only 软件包与 MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 跨 VRAM/内存/NVMe 三层专家流式执行，支持 26B–95B MoE 模型与最高 1M token 上下文
-- 桌面（Windows/Linux）与 Android 原生应用，含模型发现、聊天与 OpenAI 兼容 LAN API 服务器
-- 提供 --auto-vram 多 GPU 显存管理与 CPU-only 运行包
-- 附带 Mission Control HUD 监控与每模型配置档案
+- 三级专家流式执行：VRAM→固定内存→io_uring O_DIRECT NVMe
+- TurboKV 压缩支持 1M token 上下文（4.06 GiB KV）
+- 桌面与 Android（Tauri v2）双端应用，Android 端提供 LAN 可连的 OpenAI 兼容服务器
+- 多 GPU 弹性 VRAM 分配（--auto-vram）与 CPU-only 软件包
 
 ## 适用场景
 
-- 在现有消费级 GPU 与 SSD 上本地运行大参数 MoE 模型
-- 需要长上下文（128K–1M）本地推理的场景
-- 在 Android 旗舰手机上本地运行量化 GGUF 模型
-- 通过 LAN 内 OpenAI 兼容端点为其他应用提供本地推理
+- 在只有 10–16 GB 显存的消费级显卡上运行大型 MoE 模型
+- 在 Android 旗舰手机上本地运行并流式加载 GGUF 模型
+- 通过 ESE Studio 管理模型档案并进行本地对话
+- 在多 GPU 工作站上分配超大模型权重与 KV 缓存
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L1: ESE — Bigger AI. The PC you already own. Put your SSD, RAM and GPU to work together.
 > L7: Expert Streaming Engine (ESE) is a local inference engine and desktop app built on `ik_llama.cpp` and `llama.cpp`. I
 > L47: ESE Studio runs natively on Android (Tauri v2) with responsive mobile layouts, **Saved Per-Model Profiles** (1-tap 
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ff1f49eb58ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f89d6c8555a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/spcaeo/skald) · [官网](https://skaldanalytics.com) · 组织维护
 
-**自托管网站访问日志分析工具：统计真人、AI 助手与爬虫流量**
+**自托管网站分析：从服务器访问日志统计真人、AI 助手与爬虫流量**
 
-读取 web 服务器访问日志的自托管分析工具，将每个请求归入真人、AI 助手、搜索引擎、爬虫/扫描器、自有流量五组，覆盖 JavaScript 统计脚本看不到的 AI 助手抓取与爬虫访问；对爬虫身份做 DNS/发布地址核验，每个数字由独立审计重算，不一致则当天数据不予展示。无 cookie、无第三方脚本。带线索/收入归因、安全扫描分析、JSON API 与 MCP server。Python 3.11+、Elastic License 2.0，另有 hosted beta 商业服务。
+读取 Web 服务器访问日志的网站分析工具，将每个请求归入真人、AI 助手、搜索引擎、爬虫/扫描器、自有流量五组，五组相加等于日志；AI 助手按用途细分（训练/实时回答/引用点击），并用爬虫所有者公布的地址或 DNS 校验身份。另一独立解析器对每个数字重复计数，不一致即扣留该日。提供线索与收入归因、实时面板、安全扫描分析、JSON API 与 MCP 服务器。Python 3.11+，Elastic License 2.0，可自托管或使用 beta 托管版。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 将访问日志请求五分类，AI 助手按训练/问答/点击引用细分
-- 爬虫身份对 Google/OpenAI/Perplexity 等官方地址或 DNS 核验，伪造单独标记
-- 每个数字由独立解析器重算审计，不一致则当天数据不展示
-- 提供 JSON API 与面向 AI agent 的 MCP server
+- 从访问日志统计 JavaScript 统计工具看不到的 AI 助手与爬虫流量
+- 独立解析器对每个数字重复计数，不一致时扣留数据
+- 用所有者公布地址/DNS 校验爬虫身份，假冒爬虫单独归类
+- 提供 JSON API 与面向 AI agent 的 MCP 服务器
 
 ## 适用场景
 
-- 统计 AI 助手（GPTBot、ClaudeBot 等）抓取本站页面的频率与成本
-- 识别混入 Direct 来源的 AI 回答引流点击
-- 从访问日志发现针对 .env、AI 凭据的扫描探测
-- 无 cookie 条件下做线索与收入归因分析
+- 统计 AI 助手（GPTBot、ClaudeBot 等）抓取我网站的流量与成本
+- 识别混入 Direct 来源的 AI 引流点击
+- 从访问日志排查针对 AI 凭据与 .env 文件的扫描行为
+- 无 cookie、无第三方脚本的自托管网站分析
 
 ## 场景标签
 
- · 领域:网站分析/日志分析
+ · 领域:Web 分析/日志分析
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `064e6b4e172a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ac33249e57b6` · [字段定义](../../DATASET.md)*

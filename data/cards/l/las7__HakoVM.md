@@ -2,9 +2,9 @@
 
 ⭐ 29 · Swift · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/las7/HakoVM) · 个人维护
 
-**macOS 上面向 AI agent 的 microVM 沙箱：一次性隔离执行不可信程序**
+**macOS 上的 microVM 沙箱：为 AI agent 提供一次性隔离运行环境**
 
-基于 Apple Containerization 框架的 Swift 单二进制运行时，在 macOS 上以约 300 ms 从任意 OCI 镜像启动硬件隔离的 Linux microVM，单条命令执行约 10 ms 后销毁；无守护进程、无需 root，默认无网卡离线。提供 CLI、MCP server、Claude Code hook 与 Python 客户端四种接入方式，支持 commit 层叠快照与 virtiofs 只读挂载。要求 Apple Silicon 与 macOS 26+。
+基于 Apple Containerization 框架构建的 Swift 运行时，从任意 OCI 镜像在约 300 ms 启动硬件隔离的 Linux microVM，单条命令约 10 ms 执行后销毁；无守护进程、无需 root，默认无网卡。提供 CLI、MCP server、Python 客户端三种接入方式，支持 commit 分层镜像快照、virtiofs 只读挂载，并内置防逃逸守卫（清除指向挂载区外的链接、恢复 git hooks 等配置）。仅支持 Apple Silicon 与 macOS 26+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 约 300 ms 启动一次性 microVM，单命令执行约 10 ms
-- guest 默认无网络卡，可 --network 临时安装后 commit 成离线快照
-- MCP、Claude Code hook、Python Gymnasium 环境、CLI 四种接入方式
-- 对挂载目录做防护：运行后清除逃逸链接并恢复 git hooks/agent 设置等文件
+- 从 OCI 镜像约 300 ms 启动一次性 microVM，单命令约 10 ms
+- MCP server、Claude Code hook、Python 客户端三种 agent 集成方式
+- commit 分层镜像：离线复用已装依赖，写时复制克隆
+- 挂载区守卫：清除 guest 写入的逃逸链接并恢复 git 配置/hooks
 
 ## 适用场景
 
-- 给 coding agent 一个隔离 shell，让它跑 Bash 而不碰我的 Mac
-- RL 训练中每个 episode 用全新 VM，防止策略改测试或伪造输出
-- 打开不可信文件或运行网上的安装脚本，事后销毁
+- 给 coding agent 一个不碰本机的隔离 shell
+- RL 环境与评测：每个 episode 从镜像克隆全新 VM，防作弊判分
+- 打开不可信文件或运行来历不明的安装脚本
 
 ## 场景标签
 
- · 领域:安全隔离/agent 基础设施
+`模型评测` `网络安全` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  Firecracker-class microVMs for macOS. Built for AI agents.
-> L43: HakoVM is a thin Swift runtime on Apple's open-source
 > L61: Give the agent a shell that is not your Mac. Three integrations, all in
+> L65: # MCP: any MCP client gets hako_run plus persistent sandbox tools
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7709306ad065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `63bff322472e` · [字段定义](../../DATASET.md)*

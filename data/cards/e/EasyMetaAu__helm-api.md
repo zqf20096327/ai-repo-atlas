@@ -1,10 +1,10 @@
 # EasyMetaAu/helm-api
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
 
-**自托管 LLM 路由网关：用配置而非代码管理流量**
+**自托管 LLM 网关：按配置路由多模型流量并记录每次请求**
 
-开源（MIT）自托管 LLM 路由网关，用 Hono/TypeScript 构建，管理面板为 SvelteKit。应用以 OpenAI/Anthropic/Gemini 协议发送请求，仅需改 base_url 与 key；网关分类请求、按 lane（economy/balanced/premium 及 coding/json/vision 等任务 lane）选择模型与账户，上游故障时按有序链回退，必要时翻译协议，并记录完整决策轨迹。支持 OAuth 订阅（Claude Pro/Max、ChatGPT Codex、GitHub Copilot 等）作为后端池、按 key 的限额与预算、内存中间件、请求级审计与重放。提供浏览器引导安装向导与管理台。
+以 Node/TypeScript + Hono 构建的自托管网关，把多个订阅账号、API 密钥与中继聚合到一个端点。请求经鉴权、分类、车道（lane）选择后按有序回退链执行，上游失败自动切换下一模型；支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议进出互转，含流式与工具调用。每次请求保留完整路由记录、成本与延迟；按密钥提供限额、预算与项目级记忆。通过 Docker Compose 或 Node ≥22 + pnpm 10 从源码构建运行。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多协议文本与图像路由：OpenAI Chat/Responses、Anthropic Messages、Gemini，支持流式与故障转移
-- 三层请求分类：确定性规则（默认开启）→ 可选小模型评估 → default_lane 兜底
-- OAuth 订阅账号池作为后端：Claude Pro/Max、ChatGPT Codex、GitHub Copilot、实验性 SuperGrok
-- 每请求红acted 决策记录、payload 检查器与 Retry 重放；七语言管理台与自助门户
+- 多种订阅（Claude/ChatGPT Codex/Copilot/SuperGrok）与密钥池化共享，含配额窗口与冷却机制
+- 车道+有序回退链，客户端仅改 base_url 即接入
+- 协议互转：OpenAI Chat/Responses、Anthropic Messages、Gemini 输入，任意上游输出
+- 每请求完整决策记录，附管理控制台与密钥持有者门户
 
 ## 适用场景
 
-- 多个 LLM 应用统一接入网关，改配置切换模型而客户端不动
-- 把订阅账号池化为后端并按 key 限额与预算控制成本
-- 排查为什么某请求被路由到某上游并重放调试
+- 在多个 Agent/客户端间共用同一批模型账号与配额
+- 某个模型限流或故障时自动回退到备用模型
+- 给团队成员分发带限额与预算的 API 密钥
+- 审计每个请求走了哪条链路、花了多少钱
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: Helm API puts that work in one place: an open-source, self-hosted **LLM routing gateway** — *nginx for the LLM worl
-> L95: |🛣️|**Lanes + policies**|Requests route through lanes (`economy`, `balanced`, `premium`, plus task lanes like `codi
-> L98: |🔐|**OAuth subscriptions**|Route Claude Pro/Max, ChatGPT Codex, GitHub Copilot, and experimental xAI/SuperGrok subs
+> L25: Every tool keeps its own model list, its own keys and its own fallback habits. A subscription works in one app and 
+> L29: - **Use any client.** OpenAI Chat, Anthropic Messages, OpenAI Responses and Google Gemini in, any upstream out, str
+> L75: Architecture: your apps send OpenAI, Anthropic, Responses or Gemini requests to the Helm gateway. A request passes 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `71cdc13f9aaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9a2b975a385b` · [字段定义](../../DATASET.md)*

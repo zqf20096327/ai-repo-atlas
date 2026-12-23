@@ -1,16 +1,16 @@
 # PerryLink/dsh-plugin-guide
 
-⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 组织维护 · 中文 README
 
-**面向 DSH 插件开发者的质量检查指南与 agent 技能包**
+**DSH 插件质量的社区指南与按需 Agent 技能**
 
-dsh-plugin-guide 是 DSH（DeepSeek Harness）插件的指南层包，安装后向宿主注册一个按需加载的 agent 技能（SKILL.md + docs）。内容为 ENTRY/FLOW/BOOST 三层问题地图、检查路由与证据规则，自身不判定、不打分、不排名，将一致性检查路由到 dsh-standards。不调用模型，无构建步骤，权限仅声明 filesystem:read。0.3.x 旧版本线已标记 deprecated，构建/脚手架能力迁至 dsh-primer。
+面向 DeepSeek Harness 插件作者的指南层包：梳理 ENTRY（识别与启动）、FLOW（用户旅程）、BOOST（最佳实践）三层问题地图，含宿主版本差异与证据纪律文档；实际一致性检查路由至 dsh-standards。以按需加载的 SKILL.md 技能注册，不占常驻系统提示词，仅 fs:read 权限、零网络请求。声明非官方认证或排名，也不打分。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ dsh-plugin-guide 是 DSH（DeepSeek Harness）插件的指南层包，安装后�
 
 ## 能力要点
 
-- ENTRY/FLOW/BOOST 三层问题地图与检查路由
-- 注册按需加载的 agent 技能，不占常驻上下文
-- 证据规则区分 static/runtime/not-run 与 pass
-- 无构建步骤，权限仅 filesystem:read，不发网络请求
+- ENTRY/FLOW/BOOST 三层质量地图与检查路由
+- 按需加载 SKILL.md 技能，不占常驻系统提示词
+- 仅 fs:read 权限，零网络请求、零外部命令执行
+- 零构建直出，卸载经 Cordis effect 彻底撤回
 
 ## 适用场景
 
-- 为 DSH 插件开发自查 ENTRY/FLOW/BOOST 三层质量问题
-- 让 agent 按指南对插件目录给出 ENTRY 结论
-- 查阅宿主版本差异与插件扩展形态文档
+- 开发 DSH 插件前先问清三层质量要求
+- 审阅目标插件的 ENTRY/FLOW/BOOST 完成情况
+- 插件发布前按自查清单核对
 
 ## 场景标签
 
- · 领域:开发者工具/插件生态
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L33: `dsh-plugin-guide` 是 DSH 插件的**指南层**：它解释要检查什么、为什么重要，以及判定应该由哪个工具负责。安装后它向宿主注册一个按需加载的 agent 技能，技能正文就是 `SKILL.md`，其中的相对引
-> L97: - **检查路由** —— 本包只解释与分流：一致性检查交给 `dsh-standards`，规则文本查 `dsh-plugin-spec`，要搭新插件去找 `dsh-primer`（旧的 `dsh-plugin-dev` CLI
-> L219: |模型|不调用模型：技能文本由宿主注入上下文，无额外模型能力要求|
+> L15: `dsh-plugin-guide` 是 DeepSeek Harness 插件与扩展质量的社区指南层及按需 Agent 技能：系统梳理 `ENTRY`（识别与启动）、`FLOW`（安装/配置/使用/升级/卸载用户旅程）与 `BO
+> L41: - **按需加载技能**：通过 `index.js` 读取 `SKILL.md` 并以目录型 `resourceBase` 注册 `dsh-plugin-guide` 技能，不占用常驻系统提示词。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `fd8c9c0b6e7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `30e09dabb19e` · [字段定义](../../DATASET.md)*

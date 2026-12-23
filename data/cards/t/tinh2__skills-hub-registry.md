@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-12-22 · [GitHub](https://github.com/tinh2/skills-hub-registry) · [官网](https://skills-hub.ai) · 组织维护
 
-**skills-hub.ai 的社区 AI 编码技能注册表（554 个 SKILL.md）**
+**AI 编码技能注册库：554 个 SKILL.md，一条命令安装到多种 agent 工具**
 
-skills-hub.ai 的官方技能集合仓库：收录 554 个社区贡献的 SKILL.md 编码技能，按 analysis、build、test、security、ux 等 15 个类别组织，覆盖软件开发全生命周期与 40 个行业方向。多数类别采用主技能+子技能的编排模式（如 /devops 路由到 docker、k8s、terraform 等子技能），每个技能页面提供评分、安装量与一键安装；每日同步至 skills-hub.ai 平台。
+skills-hub.ai 的官方技能集合仓库，收录社区贡献的 AI 编码技能（SKILL.md 文件），共 554 个技能，按 analysis/build/deploy/docs/security/test/ux 等 16 个类别组织，覆盖软件开发生命周期、行业垂直与游戏/移动开发。技能采用主技能+子技能编排模式（如 /integrate、/devops 路由到专属子技能），版本 v2.0.0+ 附带自校验与遥测。通过 npx @skills-hub-ai/cli install 一条命令安装，兼容 Claude Code、Cursor、Codex CLI、Windsurf、Copilot 及 MCP 兼容工具，站点每日同步并提供评分、安装数与相关技能页面。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ skills-hub.ai 的官方技能集合仓库：收录 554 个社区贡献的 SKILL.
 
 ## 能力要点
 
-- 554 个 SKILL.md 技能按 15 个类别组织，每日同步至 skills-hub.ai
-- 主技能+子技能编排模式（如 /integrate、/devops、/secure）
-- 跨 Claude Code、Cursor、Codex CLI、Copilot 等 MCP 兼容工具一键安装
-- v2.0.0+ 技能内置自愈校验与自演化遥测
+- 554 个技能按 16 类组织，覆盖开发生命周期
+- 主技能+子技能编排模式（/devops、/test-suite 等路由）
+- npx CLI 一条命令安装技能
+- 兼容 Claude Code、Cursor、Codex CLI、Windsurf、Copilot 及 MCP 兼容工具
 
 ## 适用场景
 
 - 为 Claude Code 等 AI 编码工具查找并安装现成技能
-- 按类别浏览软件开发各环节的社区技能目录
-- 用 /build、/qa 等编排技能运行完整流水线
+- 按类别浏览软件开发各环节可用的 agent 技能
+- 在 skills-hub.ai 上按评分与安装量挑选技能
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ skills-hub.ai 的官方技能集合仓库：收录 554 个社区贡献的 SKILL.
 
 > L3: The official skill collection for skills-hub.ai -- a marketplace for Claude Code skills.
 > L5: 430 production-tested skills organized into 15 categories covering the complete software development lifecycle, 40 i
+> L33: npx @skills-hub-ai/cli install skills-hub-projects
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `802e70d1a9d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fd079d06f07e` · [字段定义](../../DATASET.md)*

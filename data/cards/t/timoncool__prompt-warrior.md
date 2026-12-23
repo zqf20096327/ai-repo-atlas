@@ -2,15 +2,15 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
-**读取 AI 编码会话日志生成游戏化角色卡的 agent 技能**
+**将 AI 编码会话日志转化为游戏化角色卡的 Claude Code 技能**
 
-以 Claude Code 技能形式分发：scripts/analyze.py 只读解析 ~/.claude/projects 的 JSONL 日志（Claude Code 开箱即用，Codex CLI、OpenCode、Gemini CLI、Copilot 经文档化日志格式支持），去重消息后计算固定公式指标，生成含 74 个成就、六项量表、标题/等级/职业的角色卡；Claude 仅负责撰写编年史与优劣势文本，render.py 负责渲染卡片。纯 stdlib Python，零依赖、无网络调用、无 API key，100% 本地运行，输出 RU/EN 双语。
+以 agent skill 形式安装到 Claude Code（或作为插件），读取本地会话日志（Claude Code 开箱即用，Codex CLI/OpenCode/Gemini CLI/Copilot 按文档化日志格式支持），计算 74 项成就、六项固定刻度指标、令牌经济与战斗习惯等数据；编年史与优劣势由 Claude 生成，指标计算由 stdlib Python 脚本离线完成，渲染为内嵌小组件与自包含 HTML 卡片。仅 stdlib Python，零依赖、无网络调用、无 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 读取本地会话日志（Claude Code 开箱，其余 harness 有文档化格式），只读不修改
-- 74 个成就与冻结公式的固定量表，附引用研究的优劣势建议（sources.md）
-- LLM 仅撰写编年史与优劣势文本，指标计算与 HTML 渲染由脚本完成
-- 100% 本地：stdlib-only Python，零依赖、无网络、无 API key；RU/EN 双语
+- 读取 ~/.claude/projects JSONL 日志（只读），脚本 analyze.py 计算指标并输出 profile.json
+- 74 项成就、固定刻度公式（SCALE）、稀有度卡片展示
+- 编年史与优劣势由 Claude 撰写，HTML 渲染由脚本完成
+- 支持 RU/EN 双语，可通过 /plugin marketplace 安装
 
 ## 适用场景
 
-- 把自己的 Claude Code 使用记录生成可分享的角色卡 HTML
-- 按周/日期范围/单项目查看自己的 prompt 使用习惯统计
-- 对比固定量表指标与朋友互相比较使用风格
+- 生成自己 AI 编码会话的游戏化个人档案卡片
+- 查看一周或指定项目范围内的指标变化与新解锁成就
+- 基于自带引用来源的指标建议改进提示词习惯
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Prompt Warrior is an agent skill that reads your local session logs — Claude Code out
-> L20: you've been grinding for months without knowing it. Runs 100% locally on stdlib Python —
-> L136: deduplicates your messages, computes metrics and writes `profile.json`; Claude authors
+> L105:    git clone https://github.com/timoncool/prompt-warrior ~/.claude/skills/prompt-warrior
+> L135: Under the hood: `scripts/analyze.py` reads `~/.claude/projects` JSONL logs (read-only),
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `592fdb9d0ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `affc0e48ccce` · [字段定义](../../DATASET.md)*

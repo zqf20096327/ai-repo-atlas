@@ -1,10 +1,10 @@
 # milvus-io/milvus-storage
 
-⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护 · 中文 README
+⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护
 
-**面向向量数据库的 Apache Arrow 列式存储引擎**
+**面向向量数据库的列式存储引擎（基于 Apache Arrow）**
 
-基于 Apache Arrow 构建的列式存储引擎，提供列组存储、ACID 风格事务（manifest 版本与冲突解决）、静态加密与压缩，主格式为 Parquet 并支持 Vortex 写入及 Lance/Iceberg/Paimon/Delta Lake 只读访问。核心以 C++ 实现，通过 FFI/JNI 提供 Python、Java/Scala、Rust、C++ 多语言 SDK；内置 AWS S3、GCS、Azure Blob、阿里云 OSS 等云存储接入，并可经 Talon 共享块缓存路由远程读。需从源码构建。
+基于 Apache Arrow 构建的列式存储引擎，面向向量数据库与分析型负载。核心机制包括列组存储、以 Parquet 为主的多格式读写（另支持只读访问 Lance/Iceberg/Paimon/Delta Lake 外部表）、基于 manifest 版本化的类 ACID 事务语义、静态密钥/IAM/凭据代理三种云认证方式，以及经共享块缓存路由远程读取的 Talon 组件。提供 Python、Java/Scala FFI/JNI 绑定，C++ 为主实现，需从源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 多格式支持：Parquet（主）、Vortex 写入，Lance/Iceberg/Paimon/Delta Lake 只读
-- 内置多云存储支持（S3/GCS/Azure/OSS/COS/OBS/TOS 及 S3 兼容服务）
-- Python/Java/Scala/Rust/C++ 多语言 SDK 绑定
-- Talon 共享块缓存路由远程读，支持失败回源重试
+- 列组存储组织以优化 I/O 与压缩
+- 多格式外部表只读支持：Lance、Iceberg、Paimon、Delta Lake
+- manifest 版本化与冲突解决的类 ACID 事务
+- Python/Java/Rust/C++ 多语言 SDK 绑定
 
 ## 适用场景
 
-- 为向量数据库提供列式底层存储
-- 就地读取已有的 Iceberg/Paimon/Delta Lake 表数据
-- 多云环境下统一管理远程对象存储读写
+- 为向量数据库提供底层列式存储
+- 在原位读取 Parquet/Iceberg 等已有表格式数据
+- 对云对象存储上的数据做加密与压缩管理
 
 ## 场景标签
 
- · 领域:数据存储/数据库基础设施
+ · 领域:数据基础设施/存储
 
 ## 证据(README 行号)
 
 > L3: A high-performance columnar storage engine built on Apache Arrow, designed for vector databases and analytical workl
-> L19: - **Column Group Storage** - Organize columns into groups for optimal I/O and compression
+> L22: - **Cloud Native** - Built-in support for major cloud storage providers
+> L66: - CMake >= 3.20.0
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `5cef02ee0ec2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `63c62af87c7d` · [字段定义](../../DATASET.md)*

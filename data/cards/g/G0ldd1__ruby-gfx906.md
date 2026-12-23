@@ -2,34 +2,34 @@
 
 ⭐ 74 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
-**面向 AMD gfx906 GPU 的 LLM 推理引擎**
+**面向 AMD gfx906 GPU 的本地 LLM 推理引擎**
 
-针对 AMD MI50、MI60、Radeon VII 与 Radeon Pro VII（gfx906）的 LLM 推理引擎，以 Docker 镜像发行，自带 GPU 内核（原生量化 matvec、int8 prefill GEMM、MTP 投机解码），加载时无损重排权重。运行 GGUF 模型文件，提供 OpenAI 兼容服务器与 Anthropic 端点，支持流式输出、工具调用、结构化输出、嵌入与重排序；上下文最高 262K，Qwen4-35B-A3B 在 KV 缓存放主机内存时可达 1M。README 给出与 llama.cpp 同卡同文件的逐量化测速与 KLD 质量校验。
+针对 MI50、MI60、Radeon VII 等 gfx906 卡的 GGUF 推理引擎，自带 GPU 内核（原生量化矩阵乘、int8 prefill GEMM、MTP 投机解码），加载时无损重排权重，提供 OpenAI 兼容 API 与 Anthropic 端点，以单一 Docker 镜像分发，另含终端用 Ruby-Harness。支持图像/视频输入（可选 GPU 视觉编码器）、最多 8 并发槽位、双卡行/张量切分，上下文可至 1M tokens（KV cache 放主存）。README 以在 MI50 32GB 上与 llama.cpp 的同卡同文件测速为主要内容，MIT 许可，注明在 MI50 32GB 与 ROCm 7.14 下测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对 gfx906 卡的自有 GPU 内核与 MTP 无损投机解码
-- 提供 OpenAI、Ollama 和 Anthropic 兼容 API 服务器
-- 支持一到两块 gfx906 卡（文档含多卡方案）
-- 单卡最多 8 个并发槽位，KV 缓存可放主机 RAM
+- 自有 GPU 内核与 MTP 投机解码，加载时无损重排权重
+- OpenAI 兼容服务器与 Anthropic 端点，单一 Docker 镜像
+- 支持图像/视频输入与可选 GPU 视觉编码器
+- 单卡最多 8 并发槽位，双卡行/张量切分，上下文至 1M tokens
 
 ## 适用场景
 
-- 让退役的 AMD MI50/MI60 卡跑本地 GGUF 大模型
-- 在本地起 OpenAI 兼容 API 供工具调用与流式对话
-- 用 MTP 投机解码提高同卡同文件下的解码速度
+- 在 MI50/MI60 等 gfx906 显卡上本地运行 GGUF 大模型
+- 为本地模型提供 OpenAI 兼容 API 服务
+- 单卡低显存下多用户并发推理
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L17: **Ruby 2.2.0** runs Qwen and Inkling GGUF files and adds experimental Flint and Clef support on AMD gfx906 cards. I
-> L207: - **Server:** OpenAI, Ollama and Anthropic APIs, streaming, tool calls, thinking, structured output, embeddings,
+> L3:  Ruby: an LLM inference engine for AMD MI50, MI60, Radeon VII and Radeon Pro VII (gfx906)
+> L17: **Ruby 2.2.1** runs Qwen and Inkling GGUF files and includes experimental Flint and Clef support on AMD gfx906 card
 > L24: Ruby runs GGUF models on gfx906 with its own GPU kernels: native-quant matvecs, int8 prefill GEMMs, fused Gated
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `13f1dc9d47de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e19ca5df4ffd` · [字段定义](../../DATASET.md)*

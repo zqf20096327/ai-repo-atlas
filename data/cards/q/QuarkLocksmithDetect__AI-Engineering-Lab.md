@@ -2,9 +2,9 @@
 
 ⭐ 81 · 推送 2026-12-22 · [GitHub](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab) · 组织维护
 
-**面向 LLM/RAG/AI agent 学习者的教程与示例项目合集**
+**面向初学者与研究者的 LLM/RAG/Agent 教程与示例项目合集**
 
-收集 93+ 个分三级（入门/进阶/高级）的教学项目，覆盖 OCR、本地聊天、RAG、语音多模态、MCP、微调与生产部署等主题；每个项目目录内有独立说明，并按难度给出学习路径建议（Python 起步到生产 AI）。仓库以 MIT 许可发布，另提供打包下载（附压缩包密码）。面向初学者、从业者和研究者，属于教程/示例集性质，README 不含本合集自身的运行命令。
+收录 90 余个 AI 工程学习项目的教程合集，按初级/中级/高级三级难度组织：初级涵盖 OCR、基础 RAG 与聊天界面，中级涉及多组件 Agent 工作流、语音与多模态 RAG、MCP 集成及评测，高级包括微调、推理模型实现、多 Agent 系统与生产部署。每个项目目录内含各自的说明与依赖要求，另附学习路线图与配套 Newsletter。
 
 ## 筛选速览
 
@@ -13,26 +13,27 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 93+ 个教程项目按入门/进阶/高级三级组织
-- 覆盖 RAG、agent、MCP、微调与生产部署主题
-- 提供从 Python 到生产 AI 的学习路线图
+- 90+ 项目按三级难度（Beginner/Intermediate/Advanced）分类组织
+- 提供从 Python 到生产级 AI 的学习路线图
+- 覆盖 OCR、RAG、Agent、MCP、微调、评测与生产部署等主题
+- 示例使用 Llama、DeepSeek、Qwen、CrewAI、LlamaIndex 等多种模型与框架
 
 ## 适用场景
 
-- 按学习路径从零开始学习 LLM 应用开发
-- 查找本地 RAG 或 agent 的示例工程参考
-- 了解 MCP 集成与 RAG 评估等进阶实践
+- 按难度递进学习构建 LLM、RAG 与 AI Agent 应用
+- 寻找本地 OCR、文档聊天等可复现的入门示例项目
+- 参考 MCP 客户端、多 Agent 研究系统等中级到高级项目实现
 
 ## 场景标签
 
-`教程课程` `精选清单` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `45acbc6eee67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b4649c5d48fe` · [字段定义](../../DATASET.md)*
