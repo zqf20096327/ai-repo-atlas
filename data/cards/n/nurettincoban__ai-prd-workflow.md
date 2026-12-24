@@ -2,9 +2,9 @@
 
 ⭐ 321 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nurettincoban/ai-prd-workflow) · [官网](https://nurettincoban.github.io/ai-prd-workflow/) · 个人维护 · 中文 README
 
-**为 AI 编码代理提供 PRD→RFC 流程规范的工作流技能集**
+**为 AI 编码代理提供需求漂移检查与 PRD 工作流提示**
 
-一组以提示形式安装到 AI 编码工具的 Agent Skills，把想法或既有代码库推进为经校验的 PRD、带 ID 的特性清单、项目规则、按依赖排序的 RFC，再逐条实现并审查。每步产出 markdown 文件供下一步读取，脚本检查跨文档一致性与 ID 引用。以 Claude Code 插件或 install.sh 脚本安装，命令即普通提示，无 CLI、无框架依赖。
+仓库包含两部分：一个仅用标准库实现的 Python 脚本 trace-check.py 与 GitHub Action，通过提交 trace-lock.json 锁定每条需求的措辞，当需求被改写后 CI 会列出依赖它的规则、RFC 与测试并要求逐项重新确认；另有 11 个纯 markdown 提示词，安装为 Claude Code、Codex、Copilot、Cursor、Gemini CLI、OpenCode、Devin 的技能，从想法或现有代码生成 PRD、功能、规则、RFC 与评审。脚本本身不需要模型或 API key。README 自述不读 Spec Kit 的 specs/ 目录格式。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- /verify-prd 在写代码前发现规格中的缺口与矛盾
-- 特性/规则/RFC 通过永久 ID 互相引用，trace-check.py 脚本校验引用一致性
-- 支持 Claude Code、Codex、Copilot、Cursor、Gemini CLI、OpenCode、Devin 等工具
-- /implement-rfc 先出计划等用户批准再写码，/review-rfc 在独立上下文审查
+- trace-check.py 检测需求改写并追踪受影响的规则、RFC 与打标签测试
+- 标准库实现，运行无需模型、token 或 API key
+- 11 个 markdown 提示词安装为 7 类编码代理的技能
+- 提供 GitHub Action 集成，在 pull request 上运行检查
 
 ## 适用场景
 
-- 用 AI 编码代理开发多周规模项目时管理需求与决策记录
-- 为既有代码库补齐文档后增量添加功能
-- 在多会话、多模型、多工具之间保持项目决策不丢失
+- 需求文档被修改后，让 CI 检出哪些代码和测试需要重读
+- 用提示词从想法或现有代码库生成带稳定 ID 的 PRD 与 RFC
+- 保护分支上防止规格文档被静默改动
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: AI coding agents write code well. They are worse at deciding what to build, remembering yesterday's decisions, and 
-> L19: Every step writes a markdown file that the next step reads, so decisions outlive the chat session. A script checks 
+> L5: **A lockfile for your spec. One Python script fails CI when a requirement is reworded after something was built on i
+> L43: - **One script and a GitHub Action.** `trace-check.py` checks that the planning documents agree with each other, an
+> L44: - **Eleven plain-markdown prompts**, installed as skills for Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenC
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `5012665ff63b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d0ddd608f0a8` · [字段定义](../../DATASET.md)*

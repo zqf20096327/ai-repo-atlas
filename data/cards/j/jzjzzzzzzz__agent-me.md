@@ -2,9 +2,9 @@
 
 ⭐ 614 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jzjzzzzzzz/agent-me) · [官网](https://jz-ai-chat.com) · 个人维护 · 中文 README
 
-**把个人知识沉淀为可审计的开源 AI 分身系统**
+**把你的知识与记忆蒸馏成可审查的开源 AI Agent 孪生**
 
-以 FastAPI + React 实现的个人 AI Agent Twin 工程：知识底座为版本受控 Markdown，经确定性检索与 Planner/Researcher/Critic/Writer（可选 Verifier）多角色串行流水线生成带引用的回答；证据不足时拒绝合成。提供公开执行轨迹、版本化评测 fixture 与确定性评测器，默认本地抽取模式无需 API key；可选接入 OpenAI 兼容 provider 处理聊天端点。当前实现为早期受限版本，语义推断与外部工具集成列为未来工作。
+基于 FastAPI + React 的个人 AI 孪生实现：以版本受控的 Markdown 作为可审查记忆基底，经确定性本地检索、Planner/Researcher/Critic/Writer（可选 Verifier）多阶段流水线生成带引用的回答，证据不足时拒绝合成。执行轨迹、指标与验证结果公开可查，配套版本化测试样本与确定性评估。默认本地模式无需 API key，可选接入 OpenAI 兼容 provider；真实身份数据保存在独立私有工作区。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Planner→Researcher→Critic→Writer（可选 Verifier）五阶段流水线，typed Python 契约衔接
-- 证据充分性门控：证据不足时固定返回 insufficient-evidence 响应
-- 公开执行轨迹与版本化 fixture 的确定性评测（COLLABORATION_EVAL）
-- 默认本地模式无需 API key，可选 OpenAI 兼容 provider
+- 版本受控 Markdown 记忆基底 + 确定性本地检索
+- Planner/Researcher/Critic/Writer/Verifier 多阶段角色与类型化契约
+- 证据不足时拒绝合成并返回固定回复，验证引用路径
+- 版本化 fixtures 的确定性评估与公开执行轨迹
 
 ## 适用场景
 
-- 构建一份可审检的个人知识型 AI 分身
-- 学习多智能体编排与证据校验的工程实现
-- 按双语课程从零重建整个系统
+- 构建一个基于自己知识库、可审查其回答依据的个人 AI 孪生
+- 学习检索、证据、多智能体编排与验证的工程实现
+- 为个人知识问答配置确定性的评估与回归测试
 
 ## 场景标签
 
-`多智能体` `RAG` `模型评测` · 领域:Agent 开发
+`多智能体` `RAG` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Feed it your knowledge, memories, projects, preferences, experiences, and decisions. Agent-Me turns them into an AI 
-> L120: The baseline policy executes Planner → Researcher → Critic → Writer. The verified policy adds Verifier as a fifth 
-> L182: The default configuration uses local extractive and collaboration modes, so no API key is required. The web contai
+> L56: Today, the repository provides a runnable FastAPI + React implementation over reviewable Markdown knowledge, with d
+> L106: |RAG|Finds relevant personal evidence before answering|Bounded deterministic local retriever|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2d823631efdb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9045b783baa7` · [字段定义](../../DATASET.md)*

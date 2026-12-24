@@ -1,10 +1,10 @@
 # mirabase/mirabase
 
-⭐ 1,290 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护
+⭐ 1,290 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mirabase/mirabase) · [官网](https://mirabase.io) · 组织维护 · 中文 README
 
-**给 AI agent 提供版本化文件、知识与记忆的上下文系统**
+**给 AI agent 提供精确上下文的检索与记忆系统**
 
-开源的 agent 上下文系统：Context Compiler 将版本化文件、可搜索知识库与长期记忆编译为每个任务一份带引用、受 token 预算约束的 context pack。文件每次变更生成不可变版本，记忆在后台随文件更新并引用来源版本与句子；Claude Code、Codex、Cursor 等 MCP 客户端共享同一 Space，应用经 REST API 或 TypeScript/Python/Go SDK 访问。可自托管（Docker）或使用 Mirabase Cloud，Apache-2.0 许可。
+开源（Apache-2.0）的 AI agent 上下文系统：一个引擎在相同数据上维护版本化文件系统、可搜索知识库与长期记忆，Context Compiler 按任务在 token 预算内返回带引用的上下文包。文件变更后后台更新记忆，每条记忆标注来源版本与句子；Claude Code、Codex、Cursor 等 MCP 客户端共享同一 Space，应用经 REST API 或 TS/Python/Go SDK 接入。可 Docker 自托管，也提供同引擎的 Mirabase Cloud 托管服务与从 Mem0、Zep、Letta 等迁移数据的工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Context Compiler 按任务输出带引用、受 token 预算约束的 context pack
-- 文件系统、知识库与长期记忆建在同一数据上，文件变更时记忆后台更新
-- MCP 服务器、CLI 与 TS/Python/Go SDK，各具独立权限
-- 提供从 Mem0、Zep、Letta、Hindsight 等系统迁移数据的 @mirabase/migrate 工具
+- Context Compiler 按任务生成带引用、受 token 预算约束的上下文包
+- 版本化文件系统支持 diff/revert，记忆随文件变更后台更新并引用来源
+- 经 MCP、CLI、SDK 与多类 agent 工具及框架集成
+- 提供 @mirabase/migrate 从 Mem0/Zep/Letta 等导入记忆与文档
 
 ## 适用场景
 
-- 让团队多个 agent 共享同一份文件、知识与记忆，交接时上下文不丢失
-- 为 agent 检索带引用的上下文以降低 token 消耗
-- 将 Obsidian 笔记库导入为版本化文件供 agent 搜索
-- 从其他记忆系统迁移已有的记忆与会话数据
+- 让多个 coding agent 共享同一份文件、知识与记忆上下文
+- 减少传给 LLM 的输入 token 同时保持回答准确率
+- 将 Obsidian 笔记库导入为可被 agent 搜索的版本化文件
+- 把其他记忆系统的数据迁移到统一上下文层
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Mirabase is an open-source context system for AI agents: everything you need to give your agents better context.**
 > L94: Mirabase is an open-source context system for AI agents, licensed under Apache-2.0: one engine keeps a versioned fi
+> L100: - **File system.** Every change creates an immutable version that agents can diff and revert, on main or on a bran
 > L103: - **Context Compiler.** One call returns the cited passages and memories a task needs within its token budget: on 
 
 ## 星数曲线
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cdb6adca8ff2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `930056ef463b` · [字段定义](../../DATASET.md)*

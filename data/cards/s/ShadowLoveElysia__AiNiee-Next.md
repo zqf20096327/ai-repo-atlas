@@ -2,9 +2,9 @@
 
 ⭐ 270 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ShadowLoveElysia/AiNiee-Next) · 个人维护 · 中文 README
 
-**基于大语言模型的批量翻译工具，处理小说/字幕/游戏文本**
+**面向译者与本地化者的 LLM 批量翻译工具**
 
-AiNiee-Next 是一个基于大语言模型的批量翻译工具，覆盖文本、电子书、文档、字幕、游戏文本、漫画与实时音视频字幕。核心运行在 CLI/TUI，另提供网页控制台、桌面 GUI（Tauri 2 + WebUI，Windows/macOS/Linux 均有安装包）以及 MCP/Skills 外部接入接口。机制上支持术语表按需注入、角色召回、翻译记忆参考、行数校验与缺失补译、断点续传缓存恢复；可配置 OpenAI 兼容接口、Anthropic、Google、DeepSeek 及本地模型接口。实时同传与视频翻译需额外安装语音模型环境，旧版内置漫画引擎已退役。
+基于大语言模型的批量翻译工具，覆盖小说、电子书、文档、字幕、游戏文本与实时音视频字幕，提供桌面 GUI、WebUI、CLI/TUI 多种交互方式。通过 API 模式接入 OpenAI 兼容接口、Anthropic、Google、DeepSeek 及本地模型接口，支持术语表注入、角色召回、翻译记忆、断点续传与补译校验；漫画翻译以独立扩展形式提供本地识别、清字嵌字与 CBZ 导出；支持 MCP Server 与 Skills 供外部 AI 客户端接入。依赖 Python 3.12 与 uv。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AiNiee-Next 是一个基于大语言模型的批量翻译工具，覆盖文本�
 
 ## 能力要点
 
-- CLI/TUI/网页控制台/桌面 GUI 多形态运行，MCP 与 Skills 接口供外部 AI 客户端调用
-- 断点续传缓存恢复、漏译行单独补译、术语与角色设定按需注入
-- 漫画翻译工作台含本地识别、清字排版、多档运行预设（内存 4–24 GiB 分级）
-- 支持 EPUB/docx/srt/ass/Ren'Py/i18next JSON 等多种格式提取与回写
+- 支持文本、EPUB、DOCX/PPTX、字幕、Ren'Py/Translator++ 等多格式批量翻译
+- 术语/禁翻词按需注入、角色召回、翻译记忆与剧情摘要记忆等一致性机制
+- 漫画翻译扩展：本地 OCR、清字嵌字、HighRes 版面检测、CBZ 导出
+- MCP Server（stdio/streamable-http/SSE）与 Skills HTTP/CLI 服务
 
 ## 适用场景
 
-- 批量翻译长篇小说或系列电子书并保持译名一致
-- 翻译游戏文本与字幕文件并保留时间轴、占位符
-- 实时同传直播或会议字幕，离线为视频生成翻译软字幕
-- 漫画整卷自动化翻译与人工精修校对
+- 批量翻译小说和 EPUB 电子书并保持译名一致
+- 给游戏文本做本地化并回写工程文件
+- 漫画嵌字翻译与对照原图校对
+- 直播或视频的实时/离线字幕翻译
 
 ## 场景标签
 
- · 领域:翻译/本地化工具
+ · 领域:翻译与本地化工具
 
 ## 证据(README 行号)
 
 > L5: AiNiee-Next 是一个基于大语言模型的批量翻译工具，支持小说、电子书、文档、字幕、游戏文本以及实时音视频字幕的处理。
-> L7: 程序核心运行在命令行与终端交互菜单（CLI/TUI）中，同时提供网页控制台，以及供外部 AI 客户端调用的 MCP 和 Skills 接口，既可以拿来快速翻单本文件，也适合长篇系列和批量任务的长期处理。
-> L48:  - **API 模式（最常用）**：在接口管理里选择平台（支持 OpenAI 兼容接口、Anthropic、Google、DeepSeek 以及 Sakura / LocalLLM 等本地模型接口），填写接口地址、API Key
+> L74:  - **API 模式（最常用）**：在接口管理里选择平台（支持 OpenAI 兼容接口、Anthropic、Google、DeepSeek 以及 Sakura / LocalLLM 等本地模型接口），填写接口地址、API Key
+> L188: - **MCP / Skills / Docker**：支持启动 MCP Server（stdio / streamable-http / SSE）与 Skills HTTP/CLI 服务，可将翻译推理交给外部 AI 客户端，由
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `aa9611675963` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4b4d5a5a589f` · [字段定义](../../DATASET.md)*

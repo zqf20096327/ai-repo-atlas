@@ -2,9 +2,9 @@
 
 ⭐ 194 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wemux-ai/wemux) · [官网](https://wemux.ai) · 组织维护 · 中文 README
 
-**给团队用的自托管 AI agent 编排与交付平台**
+**自托管的 AI agent 编排协作平台：人定目标，agent 在本地 worker 执行**
 
-开源的 agent 协作平台：控制面负责规划、路由与审查，编码任务在用户自有机器的 worker 守护进程中于隔离 Git worktree 执行，模型密钥留在 worker 侧（BYOK），结果以 diff 形式回到人工审查。社区版包含 web 控制台、kanban 任务、agent 角色配置、飞书/Slack 等 IM 渠道接入、多节点 mesh（easytier）及 Electron/React Native 客户端；托管模型网关、计费、云节点池为独立商业服务，不含在本仓库。需要 Node.js 20+、pnpm 10+、Docker（Postgres）。
+开源（Apache-2.0）的 agent 协作平台社区版：控制面负责规划、路由与评审，代码任务由用户自有的 worker 机器在隔离 Git worktree 中执行，每个变更回传人工评审并全程可追溯。主 agent 理解需求并调度专家 agent（Delivery Lead、前端/后端/QA 等角色），提供看板任务、实时协作会话、Drive 文件共享、IM 渠道接入（飞书/Slack/钉钉/企微等）与多节点 mesh。模型走 BYOK，密钥留在 worker 侧；托管网关、计费等为独立商业服务，不在本仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- worker-first 架构：任务在自有机器的隔离 worktree 执行，代码不出本机
-- 主 agent 理解需求并路由、派发、验证，人工保留最终审查与合并权
-- IM 渠道接入：飞书、Slack、钉钉、企业微信、微信、WhatsApp
-- 支持 Electron 桌面端与 React Native 移动端（Android/iOS）客户端
+- worker-first 执行：任务在隔离 worktree/分支运行，控制面不执行代码
+- BYOK 模型配置，API 密钥不离开 worker 机器
+- IM 入站渠道：飞书、Slack、DingTalk、WeCom、WeChat、WhatsApp
+- Electron 桌面端与 React Native 移动端客户端
 
 ## 适用场景
 
-- 团队自托管一套平台，让 AI agent 在本地 worktree 中完成编码任务
-- 通过飞书/Slack 等 IM 通道直接向 agent 下达任务
-- 多台自有机器组 mesh，按能力路由 worker 执行任务
+- 团队用一个控制台管理多个 AI 编码 agent 的任务分发与评审
+- 在自有机器/凭据上运行 agent，代码不出本地
+- 通过飞书/Slack 等聊天工具直接向 agent 派发任务
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: Wemux is an open-source agent collaboration platform. It orchestrates AI agents that execute real coding work on **
-> L49: - **Worker-first execution** — code tasks run on worker daemons in isolated worktrees/branches; the control plane n
 > L56: - **BYOK model config** — agents run on your own model keys via OpenCode/Claude Code/Codex runtimes on the worker.
+> L87: 2. **Plan** — a main agent turns your words into a structured task, picks an agent and a workspace, and routes it t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `825cd39c8c35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fb27bbbf811e` · [字段定义](../../DATASET.md)*

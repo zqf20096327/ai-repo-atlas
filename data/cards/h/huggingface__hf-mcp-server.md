@@ -2,9 +2,9 @@
 
 ⭐ 332 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
-**把 LLM 客户端连接到 Hugging Face Hub 与 Gradio 应用的 MCP 服务器**
+**将 LLM 客户端接入 Hugging Face Hub 的官方 MCP 服务器**
 
-Hugging Face 官方 MCP 服务器，让 Claude Desktop/claude.ai、Claude Code、Gemini CLI、VSCode、Cursor 等客户端通过 MCP 协议访问 Hub API、搜索端点及数千个 Gradio 应用。工具按 token 权限自动启用：匿名只读发现，认证后开放写入、仓库创建与 Jobs/Sandbox；支持 STDIO 与 StreamableHTTP 两种传输，提供 ?bouquet 参数选择工具集（含 53 个类型化函数的 PTC 工具集），并自带 /metrics 管理页面查看状态与调用指标。本地可通过 npx 或 docker 运行。
+Hugging Face 官方 MCP Server，让 Claude Desktop/Code、Gemini CLI、VSCode、Cursor 等 MCP 客户端连接 Hugging Face Hub 与 Gradio 应用。支持 STDIO 与 StreamableHTTP 两种传输，工具按 token 权限自动启用（匿名只读，认证 token 可写、建仓、运行 Jobs/Sandbox）；提供 bouquet 工具集配置（如 53 个类型化函数的 PTC 档），本地可用 npx 或 docker 运行，附带管理 Web 界面展示服务器状态、Skills/Events 活动指标，支持环境变量配置超时、主机白名单等。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hugging Face 官方 MCP 服务器，让 Claude Desktop/claude.ai、Claude Code�
 
 ## 能力要点
 
-- STDIO 与 StreamableHTTP（Stateless JSON 模式）两种传输
-- 工具按 token scopes 动态启用，匿名只读、认证可写
-- ?bouquet=ptc 提供 53 个类型化函数、hf:// URI 关联结果
-- 自带管理 Web 界面：Skills/Events 活动、PTC 用量统计
+- 官方支持 Claude Desktop、Claude Code、Gemini CLI、VSCode、Cursor 接入
+- STDIO 与 StreamableHTTP（Stateless JSON）双传输，默认端口 3000
+- 工具按 token 权限与作用域自动启用，?bouquet=ptc 提供 53 个类型化函数
+- 管理界面提供 /metrics 状态与 MCP 方法指标、MCP Events（SEP-3415）轮询接口
 
 ## 适用场景
 
-- 在 Claude Desktop 或 Cursor 中检索和操作 Hugging Face 仓库与数据集
-- 让编码类 LLM 客户端调用 HF Jobs 与 Sandbox 工具
-- 自托管 MCP 服务器并按 bouquet 定制暴露的工具集
+- 在 Claude Code 或 Cursor 中搜索和读取 Hugging Face Hub 上的模型与数据集
+- 通过认证 token 在对话中创建仓库、部署 Space、管理 Jobs
+- 本地 docker 部署 MCP 服务器供团队 HTTP 客户端接入
 
 ## 场景标签
 
-`模型网关` `AI 助手` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Welcome to the official Hugging Face MCP Server 🤗. Connect your LLM to the Hugging Face Hub and thousands of Gradio 
-> L80:  - (`/mcp`) MCP Implementations of Hub API and Search endpoints for integration with MCP Servers.
-> L87: - STDIO
+> L69: Once installed, built-in tools are automatically enabled based on your token's permissions and scopes (anonymous ca
+> L85: The following transports are supported:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `643c799fdb4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3c82222fe0ec` · [字段定义](../../DATASET.md)*

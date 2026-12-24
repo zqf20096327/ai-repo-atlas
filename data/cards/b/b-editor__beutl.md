@@ -2,9 +2,9 @@
 
 ⭐ 1,264 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护
 
-**人机共用同一时间线的开源视频合成软件**
+**人类与 AI agent 共同编辑同一时间线的视频合成软件**
 
-面向 Windows/macOS/Linux 的免费开源视频编辑与合成软件，提供分层时间线、节点图、关键帧缓动、效果/着色器/脚本、音频混合与可视化器、GPU 渲染与多格式导出。其 AI 机制：AI agent 在打开的项目中直接在时间线上生成普通图层、关键帧与效果，与人共享同一撤销历史；通过设置启用 MCP server 并注册 beutl-agent 后，支持 MCP 的客户端可发现内置 skills。支持扩展商店与 Git 版本控制。
+开源的动态图形与视频合成软件，支持 Windows/macOS/Linux：分层时间线、节点图、关键帧缓动、SKSL/GLSL 着色器与 C# 脚本、音频混音与可视化器、文字排版、3D 场景。AI 部分：AI agent 可在已打开的项目中构建剪辑，产物落为普通图层、关键帧与效果，与人工编辑共享同一撤销历史；通过 MCP 注册 `beutl-agent` 到外部客户端，支持 Skills 发现。还提供扩展商店与基于 Git 的版本控制，导出支持 MP4/MOV/MKV/WebM。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- AI agent 与人共用同一时间线与撤销历史，产物为普通图层/关键帧/效果
-- MCP server 集成，支持 Skills 的客户端可发现内置技能
-- Vulkan GPU 渲染（macOS 走 MoltenVK，无 GPU 有软件回退），导出 MP4/MOV/MKV/WebM
-- 节点图过程化构图与 SKSL/GLSL 着色器、C# 脚本自定义效果
+- AI agent 与人工编辑共享同一时间线与撤销历史
+- 节点图程序化视觉与关键帧缓动（Back/Bounce/Elastic/样条曲线）
+- Vulkan GPU 渲染（macOS 经 MoltenVK，含软件回退）与超采样导出
+- 通过 MCP Skills 连接外部 agent 客户端，注册 beutl-agent
 
 ## 适用场景
 
-- 让 AI agent 搭建剪辑草稿后人工继续精修
-- 用节点图与关键帧制作动态图形动画
-- 通过扩展商店增补效果、编解码器与界面功能
+- 制作动态图形动画并用关键帧精细调整
+- 让 AI agent 先搭出剪辑骨架，再人工接手细化
+- 通过节点图与着色器构建程序化视觉效果
+- 用 Git 追踪项目编辑历史并回滚到早期版本
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L10: Beutl (pronounced /bjútəl/) is free and open source video editing and compositing software for **Windows, macOS, an
 > L62: An AI agent can build an edit in the project you have open while you watch. Everything it makes lands on the timeli
-> L68: To use an agent outside the Agent tab, select your client in **Settings → AI Agents**, enable **MCP server**, and c
+> L68: To use an agent outside the Agent tab, choose **Install** beside your client in **Settings → AI Agents → External a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `23015eb64ad8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b8edcd32e0b7` · [字段定义](../../DATASET.md)*

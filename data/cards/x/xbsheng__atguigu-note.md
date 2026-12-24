@@ -1,10 +1,10 @@
 # xbsheng/atguigu-note
 
-⭐ 649 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://ai-note.quarkcode.cn/) · 组织维护 · 中文 README
+⭐ 649 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/xbsheng/atguigu-note) · [官网](https://ai-note.quarkcode.cn/) · 个人维护 · 中文 README
 
-**面向学习者的 AI 课程配套课件与代码笔记站**
+**面向课程学员的 LangChain/LangGraph/AI Coding 课程笔记站点**
 
-尚硅谷 AI 课程（Python / LangChain / LangGraph / AI Coding / Agent Skills）的配套课件与代码整理仓库，基于 VitePress 构建在线文档站点，站点直接复用各课程目录下的课件 Markdown，无需复制文件。每个课程附 B 站在线视频链接与课程 README，LangChain / LangGraph 课程提供可在浏览器打开的配套 Notebook，AI Coding 与 Agent Skills 课程含实战项目代码路径。仓库声明仅供学习交流使用。
+Python、LangChain、LangGraph、AI Coding、Agent Skills 五门课程（B 站在线视频）的配套课件、代码与笔记仓库，以 VitePress 构建在线站点，提供本地预览命令；LangChain/LangGraph 配套 Notebook 可在浏览器中跟练，AI Coding 与 Agent Skills 课程含实战项目代码。站点直接复用各课程下的课件 Markdown。第三方课件资料仅供学习，版权归各自权利人。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 Python、LangChain、LangGraph、AI Coding、Agent Skills 五门课程
-- VitePress 站点直接复用各课程下的课件 Markdown
-- 附 B 站在线视频与浏览器内可打开的配套 Notebook
-- 含 AI Coding 与电商 Agent 实战项目代码
+- 五门课程（Python/LangChain/LangGraph/AI Coding/Agent Skills）课件与代码整理
+- VitePress 在线站点与本地预览，课件直接复用无需复制
+- LangChain/LangGraph 提供 Notebook 在线阅读与跟练
+- AI Coding 与 Agent Skills 课程附实战项目代码
 
 ## 适用场景
 
-- 跟着视频课程配套课件复习 AI 开发知识
-- 在浏览器中打开 Notebook 跟练 LangChain / LangGraph
-- 按实战项目代码练习 Vibe Coding 与 Agent Skills 开发
+- 跟看 B 站 AI 课程时对照课件复习笔记
+- 在浏览器中打开 Notebook 跟练 LangChain/LangGraph
+- 按实战项目代码练习 Vibe Coding 与电商 Agent 开发
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: # AI 课程笔记
 > L8: Python / LangChain / LangGraph / AI Coding / Agent Skills 课程配套课件与代码整理
-> L21: ## 课程目录
+> L50: 3. 站点上的「Notebook 在线阅读」页面（LangChain / LangGraph）可直接在浏览器中打开配套 Notebook 跟练
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `01f71b95a7f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a19b3fb6239` · [字段定义](../../DATASET.md)*

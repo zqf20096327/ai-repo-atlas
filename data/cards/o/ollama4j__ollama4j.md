@@ -2,9 +2,9 @@
 
 ⭐ 505 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama4j/ollama4j) · [官网](https://ollama4j.github.io/ollama4j) · 组织维护
 
-**Java 库：封装 Ollama REST API，供 Java 应用调用本地模型**
+**Java 开发者接入 Ollama 服务器的客户端库**
 
-Ollama server 的 Java 包装库，把文本生成、多轮对话、流式输出、工具/函数调用、MCP 外部工具、多模态图像输入、向量嵌入、异步生成与模型管理（拉取/创建/删除）等 Ollama REST 能力封装为 Java API，并提供认证、超时配置、日志钩子与 Prometheus 指标导出（Beta）。面向 Java/JVM 开发者，通过 Maven Central 或 GitHub Packages 以依赖形式引入；运行需要 Java 环境与已运行的 Ollama server，另可对接兼容 Ollama API 的本地模型运行时 llmman。
+面向 Java 开发者的 Ollama 服务器封装库：提供文本生成（含流式）、多轮对话、函数调用与 MCP 工具调用、图像输入、向量嵌入、异步生成、模型管理（拉取/创建/删除）、认证、超时与 Prometheus 指标导出等能力。通过 Maven Central、GitHub Package Repository 或 Gradle 引入依赖，运行时需 Java 环境与一台 Ollama 服务器，也可指向兼容 Ollama API 的本地服务。开发侧提供 make 构建与基于 testcontainers/Docker 的集成测试。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ Ollama server 的 Java 包装库，把文本生成、多轮对话、流式输出
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 封装 Ollama 的生成/对话/嵌入/模型管理等 REST 能力
-- 基于注解的工具/函数调用与 MCP 外部工具调用
-- Prometheus 指标导出（Beta）与请求/响应日志钩子
-- 兼容 Ollama API 的其他本地运行时（如 llmman）可直接接入
+- 文本生成、多轮对话、函数调用与 MCP 工具调用
+- 多模态图像输入与文本向量嵌入
+- 模型生命周期管理（列表/拉取/创建/删除）与 ping/ps 连接工具
+- 内置 Prometheus 指标导出（Beta）
 
 ## 适用场景
 
-- 在 Java/Spring 项目中接入本地 Ollama 模型做对话或生成
-- 构建带工具调用的 Java AI agent
-- 为 Ollama 应用采集请求与模型使用指标
+- 在 Java 应用中调用本地 Ollama 模型做生成与对话
+- 为 Java 项目添加嵌入向量能力以构建检索功能
+- 集中管理 Ollama 服务器上的模型与连接状态
+- 对 Java 应用的 LLM 调用做指标监控
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发库
+ · 领域:LLM 基础设施/客户端库
 
 ## 证据(README 行号)
 
 > L5: A Java library (wrapper/binding) for Ollama server.
 > L24: - **Text generation**: Single-turn `generate` with optional streaming and advanced options
-> L132: llmman is a local model runner that serves the Ollama API (alongside OpenAI- and
+> L56:  Java
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `8409624e3786` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7fc453a045ca` · [字段定义](../../DATASET.md)*

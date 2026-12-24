@@ -2,9 +2,9 @@
 
 ⭐ 1,342 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ranxi2001/zero2Agent) · [官网](https://onefly.top/zero2Agent/) · 个人维护 · 中文 README
 
-**面向程序员的 Agent 工程教程站：从零搭建到大厂面试备战**
+**面向程序员的 Agent 工程教程与大厂面试备战网站**
 
-zero2Agent 是一个 Agent 工程教程仓库与在线站点，面向会写代码但未系统做过 Agent 工程的开发者及求职者。内容为 133 篇文章、13 个模块，覆盖 Agent 核心概念、LangGraph、三大 SDK、13 个框架横向调研、OpenClaw/Claude Code/DeepSeek Harness/Pi/Codex CLI 源码级拆解、训练与应用实战、面试题解析与 Final Project。配套《Agent 面试 800 问》PDF 绿皮书与在线题库（891 题），内容授权采用 MIT 与 CC BY-NC-SA 并存（题库 PDF 部分）。基于 Jekyll 构建，可 git clone 后本地运行。
+zero2Agent 是面向程序员的 Agent 工程教程仓库（GitHub Pages 在线阅读），共 133 篇文章、12 个模块加 1 个进行中模块。内容覆盖 Agent 核心概念、LangGraph、三大 SDK、13 个框架调研、Claude Code/Pi/Codex CLI 等 Coding Agent 拆解、Agent 训练与应用实战，以及大厂面试题拆解。配套《Agent 面试 800 问》PDF 绿皮书（CC BY-NC-SA 4.0）与在线题库（891 题），仓库本体 MIT 许可，基于 Jekyll 构建，可 git clone 后本地运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ zero2Agent 是一个 Agent 工程教程仓库与在线站点，面向会写代�
 
 ## 能力要点
 
-- 133 篇文章、13 个模块，含框架调研与面试题拆解
-- 在线题库 891 道 Agent/AI 题，按公司统计高频考点
-- 多个 Coding Agent（Claude Code/Pi/Codex CLI 等）源码级拆解模块
-- Final Project OfferPilot：手写 Harness 10 层架构的面试诊断 Agent
+- 133 篇文章、12 个完整模块，覆盖概念到部署全流程
+- 面试通关模块含 17 大考察维度，新手答 vs 高手答对比
+- 在线题库 891 道 Agent/AI 题，附 PDF 绿皮书快照
+- Final Project OfferPilot：手写 Harness 10 层架构实战
 
 ## 适用场景
 
-- 系统学习 Agent 工程并从零搭建自己的 Agent 系统
-- 准备大厂 AI Agent 方向技术面试或实习
-- 想理解 Claude Code/Cursor 等工具背后的实现原理
+- 系统学习从零搭建 Agent 系统的工程方法
+- 准备大厂 AI Agent 岗位的技术面试
+- 理解 Claude Code、Codex CLI 等 Coding Agent 的内部实现
+- 横向调研主流 Agent 框架选型
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ zero2Agent 是一个 Agent 工程教程仓库与在线站点，面向会写代�
 
 ## 证据(README 行号)
 
-> L28: **zero2Agent** 是一个面向程序员的 Agent 工程教程仓库，目标是帮助已经会写代码、会用 AI 工具，但还没系统做过 Agent 工程的开发者，真正从零搭出自己的 Agent 系统。同时也适合应届生或转行开发者，作
-> L52: |面试通关|17 篇|✅ 完成|大厂 AI Agent 岗位高频面试题拆解，17 大考察维度，新手答 vs 高手答对比|
-> L55: > **当前进度：133 篇文章，12 个完整模块，1 个模块持续更新**
+> L30: **zero2Agent** 是一个面向程序员的 Agent 工程教程仓库，目标是帮助已经会写代码、会用 AI 工具，但还没系统做过 Agent 工程的开发者，真正从零搭出自己的 Agent 系统。同时也适合应届生或转行开发者，作
+> L9: 在线阅读 · Agent Basic · LangGraph · SDK 框架 · 框架调研 · OpenClaw · Claude Code · DeepSeek Harness · Pi Coding Agent · Codex
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5590c8f211ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e89c35733bb9` · [字段定义](../../DATASET.md)*

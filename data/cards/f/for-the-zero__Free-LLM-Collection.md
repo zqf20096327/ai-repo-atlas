@@ -2,9 +2,9 @@
 
 ⭐ 763 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/for-the-zero/Free-LLM-Collection) · [官网](https://for-the-zero.github.io/Free-LLM-Collection/) · 个人维护 · 中文 README
 
-**开发者可长期免费调用的大模型 API 收录清单**
+**为开发者整理长期免费可用的大模型 API 服务清单**
 
-以 Markdown 与 flc.json 双格式维护的免费 LLM API 目录，收录数十个提供免费额度的 API 端点（如 Google Gemini、Groq、OpenRouter、ModelScope 等），逐条列出 API 地址、速率限制、密钥获取提示与可用模型名称。入选标准为可长期免费使用、非一次性额度、速率限制可刷新。数据通过 GitHub Pages 与 JSDelivr/JSDMirror CDN 分发，条目中英双语标注。
+以列表形式收录多个提供免费额度的大模型 API 服务，按入选规则筛选（长期免费、非一次性额度、速率限制可刷新）。每个条目列出 API 端点、速率限制与可用模型清单，覆盖国内外多家服务商与中转站。发布形式包括 GitHub Pages 在线页面、flc.json 数据文件（可经 JSDeliver 等渠道读取）及 Markdown 文档。收录信息依赖上游服务商政策，部分条目标注速率限制未知。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按统一字段（API/Rate Limits/Models/Tip）编目数十个免费端点
-- 入选规则限定长期免费、可刷新速率限制的来源
-- 提供 flc.json 结构化数据，支持 JSDelivr/JSDMirror/GitHubContent 获取
-- 条目提供 API 端点地址与密钥使用提示
+- 按入选规则（长期免费、非一次性额度、速率限制可刷新）筛选条目
+- 每条记录 API 端点、速率限制与模型清单
+- 提供 flc.json 结构化数据与 GitHub Pages 在线页面
+- 覆盖国内外服务商，含中转渠道分组提示
 
 ## 适用场景
 
-- 为个人项目寻找可长期免费调用的模型 API
-- 对比各平台的免费额度与速率限制后选择接入
-- 通过 flc.json 在程序中消费最新的免费端点列表
+- 为个人项目寻找长期免费的 LLM API 渠道
+- 对比各服务商免费额度的速率限制
+- 通过 JSON 数据文件程序化读取渠道列表
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L1: # Free LLM Collection
 > L5: ## 入选规则 / Rules
-> L24: ### Agens AI
+> L14: ## Online & API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9ce150058bae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e5f23c9499b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 609 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fancyboi999/goofish-cli) · 个人维护 · 中文 README
 
-**为 AI Agent 提供闲鱼自动化操作的 CLI 与 MCP 工具集**
+**为 AI Agent 提供 MCP 接口的闲鱼运营自动化 CLI**
 
-将闲鱼的核心运营流程封装为 17 个结构化命令，覆盖商品发布/下架/查询、图片上传、AI 类目识别、默认地址、IM 收发与会话列表。同一命令注册表同时提供 CLI、MCP server（uvx 启动，接入 Claude Code/Cursor/Codex 等 Agent 客户端）、5 个 Claude Skill 与 OpenClaw bundle 四种入口。内置限流护栏（经营 1 次/分、媒体 9 次/分）与 RGV587 风控自动熔断，输出支持 json/yaml/table/md/csv 多格式；可选 Docker 沙箱模式在容器虚拟桌面中隔离运行。
+把闲鱼卖家核心运营能力（发布/编辑/擦亮/搜索/图片上传/AI 类目识别/IM 收发）封装为结构化 CLI 命令，同一 registry 输出 CLI、MCP server、Claude Skills、OpenClaw bundle 四种入口。内置账号限流与 RGV587 风控熔断护栏，支持 Docker 沙箱模式运行浏览器，输出支持 json/yaml/table/md/csv 多格式。仅限用户自有账号使用，禁止 SaaS 化转售。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 同一 registry 输出 CLI / MCP / Skill / OpenClaw 四种入口
-- 17 个命令覆盖发布、下架、查询、图片上传、IM 收发链路
-- WebSocket 长连 IM，message/read/new_msg 三类事件 JSONL 输出
-- 账号业务桶限流 + RGV587 风控自动熔断
+- 同一命令 registry 同时输出 CLI/MCP/Skill/OpenClaw 四种入口
+- 5 个内置 Claude Skill 覆盖发布、回买家、风控、店铺诊断等分工
+- WebSocket 实时 IM 三类事件 JSONL 输出，断线退避重连
+- 内置风控护栏：经营 1 次/分钟、媒体 9 次/分钟限流与自动熔断
 
 ## 适用场景
 
-- 在 Claude Code 里对话式查询和发布闲鱼商品
-- 用 WebSocket 长连实时接收买家消息与已读回执
-- 发布前用 risk-guard skill 做违禁词与风控扫描
-- 通过 Docker 沙箱隔离运行闲鱼自动化操作
+- 在 Claude Code 里对话式查询商品详情、发布或编辑闲鱼商品
+- 自动化处理买家消息并按议价策略回复
+- 定期擦亮商品、监控店铺曝光变化
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L18: `goofish-cli` 把闲鱼（Xianyu/Goofish）的核心运营能力抽成一套结构化命令，
 > L22: - 🤖 **AI Agent（Claude Code / Cursor / Codex）**：`uvx goofish-cli` → 自动注册成 MCP tool
-> L42: - 🔐 **17 个命令覆盖核心链路**：发布、下架、查询、图片上传、AI 类目识别、默认地址、IM 收发 + 会话列表、skills 安装
 > L47: - ⚡ **一次定义，三种入口**：CLI / MCP / Skill 共享同一 registry
 
 ## 星数曲线
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `85707070328e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `891d92b84a7d` · [字段定义](../../DATASET.md)*

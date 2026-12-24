@@ -2,9 +2,9 @@
 
 ⭐ 405 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
-**Hermes agent 的个人事务插件：填表到最后一键等确认**
+**Hermes agent 的个人助理插件：代填表单停在最后一步等确认**
 
-面向 Hermes 平台的插件（要求 Hermes >= 0.21.1），在 agent 之上叠加一层持久化个人事务能力：跨会话保存行程、承诺、凭证与对账状态，动作具备重放安全与精确授权（exact-action authorization），在真实网站上检索并填写表单，停在最终提交按钮前向用户出示审批包（地点、时间、价格、取消条款及证据）。覆盖日历、收件箱、家务、购物、旅行等领域工作流。README 明确列出未验证能力：尚未完成真实预订、电话为模拟、部分事务仅在实验室环境验证。通过 hermes plugins install 一行命令安装，无需 API key 即可启动。
+面向 Hermes agent 的插件，作为持久的个人事务运营层：在真实网站上代跑差事、填写表单字段，并在最终提交按钮前停下，输出包含地点、时间、价格、取消条款与所读证据的审批包，等待用户逐项确认。提供持久上下文、可重放的安全动作、工作流对账、精确动作授权与可选证据投递；覆盖日历、收件箱、家庭事务、购物与旅行等领域工作流。数据存于 SQLite 账本，电话呼叫为回环模拟，尚未在真实账户上完成过一次实际预订。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 真实站点填表后停在最终按钮，出示含证据的审批包等待确认
-- 精确动作授权：将一次工具调用绑定到完整参数与可信运行时身份
-- SQLite 账本保存动作身份、来源版本、收据与对账状态，跨重启延续
-- 安全默认：安装后不启用任何供应商动作、提醒或 Daily Ops
+- 在真实站点代填表单，提交前输出审批包并停止等待用户确认
+- 精确动作授权：将工具调用绑定到完整参数与可信运行时身份
+- 持久化 SQLite 账本记录行程、动作回执、对账状态与证据
+- 安全默认：安装即不启用任何 provider 动作，可选功能需单独配置
 
 ## 适用场景
 
-- 让 agent 在订餐/订票网站上完成检索与填表，最后人工确认提交
-- 跨会话跟进行程、承诺与未完成事务并提示过期项
-- 为日历、收件箱、购物等日常事务建立持久化工作流
+- 让 agent 在餐厅或服务网站准备好预订，最后一步由本人点击确认
+- 跨会话跟踪未完成的差事、回执与过期的待办
+- 管理日历、收件箱跟进、家庭事务与购物等日常运营流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13: Hermes >= 0.21.1
 > L31: Personal Assistant is a persistent personal-operations layer for Hermes. It helps
-> L141: **Tools.** `pa` (ledger operations), `pa_desk` (commitments and follow-ups), `pa_call` (call cards, an offline bri
+> L33: conversations and workflows without replacing Hermes's provider tools,
+> L56: - **Exact-action authorization:** an explicitly scoped PA workflow can bind one
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bf390eaad333` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7ac38994162f` · [字段定义](../../DATASET.md)*

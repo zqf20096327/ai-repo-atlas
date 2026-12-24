@@ -2,9 +2,9 @@
 
 ⭐ 514 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
-**安卓手机上的 ComfyUI 式节点图，本地生成图像/视频/音乐**
+**安卓端侧图像/视频/音乐生成的节点图应用，跑在骁龙 NPU**
 
-面向 Android 手机的本地生成应用：以 ComfyUI 风格的触控节点图运行文生图、视频与音乐生成，基于 Snapdragon Hexagon NPU（部分芯片 INT8），无服务器、无账户、不上云。内置 CivitAI/Hugging Face 模型下载、inpaint/outpaint、ControlNet、IP-Adapter、LoRA、指令编辑与上行采样等工具；本地 API 兼容 AUTOMATIC1111 的 /sdapi/v1/txt2img。要求 Android 12+ 且搭载 Hexagon NPU 的 Snapdragon 芯片；无 Snapdragon 时可用导入的 SDXL MNN 或 SD 1.5 CPU 模型在 GPU/CPU 运行。模型不打包在 APK 内，按需下载。
+Android 应用，提供 ComfyUI 风格的节点图界面，在手机 Snapdragon Hexagon NPU 上运行文本到图像、视频与音乐生成模型，覆盖 FLUX.2、Z-Image、Qwen Image、SDXL、Wan 2.2 等 50 余个模型，支持 inpaint/outpaint、ControlNet、IP-Adapter、LoRA、ADetailer 修脸与放大等编辑工具。无服务器、无账号、无云端，全部计算离线在本机完成；模型不打包进 APK，按需下载。底层基于 Local Dream 的 NPU 服务器与 stable-diffusion.cpp 分支，附 180 余个补丁；提供 APK 下载，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- ComfyUI 风格节点图与一键 Default 视图，每个结果可还原为生成流程
-- Wan 2.2 14B 双专家从存储流式加载，可在 12 GB 手机上运行
-- 对 stable-diffusion.cpp 与 ggml Hexagon 后端超 180 个补丁，含 INT8 内核
-- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img，可作为其他应用的图像生成器
+- ComfyUI 风格触控节点图，附一键 Default 视图
+- NPU INT8 推理：INT8 下 MOSS-Image、FLUX.2 Klein 等在 8 Gen 3/8 Elite 默认启用
+- 支持 Wan 2.2 14B 视频模型在 12 GB 内存手机上以存储流式加载运行
+- 本地 API 兼容 AUTOMATIC1111 的 /sdapi/v1/txt2img，可供其他应用调用
 
 ## 适用场景
 
-- 在手机上离线生成图像、视频和歌曲
-- 用触控节点图编排多模型生成流程
-- 在 CivitAI 下载的微调模型上直接出图，无需转换
+- 在手机上离线生成图像、视频和音乐，不上传任何数据
+- 用触控节点图编排多个模型与 LoRA/ControlNet 的工作流
+- 把手机作为本地图像生成器，通过本地 API 供其他应用调用
+- 直接导入 CivitAI 上的 .safetensors/GGUF 微调模型使用
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
 > L5: touch. No server, no account, no cloud.
+> L36: - **Offline and private**: nothing is uploaded, and an optional content filter (Settings, Results) holds back
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2279efeef1b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `879723144454` · [字段定义](../../DATASET.md)*

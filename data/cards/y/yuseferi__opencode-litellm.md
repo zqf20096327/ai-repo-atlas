@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
 
-**为 OpenCode 用户自动接入 LiteLLM 代理并动态发现模型的插件**
+**OpenCode CLI/桌面版插件：自动发现 LiteLLM 代理上的模型并注册**
 
-TypeScript 编写的 OpenCode 插件（npm 包 opencode-plugin-litellm），自动探测运行中的 LiteLLM 代理（默认探测 localhost 的 4000/8000/8080 端口），从 /v1/models 拉取模型列表并注册进 OpenCode 的 provider 注册表，免去手写 models 配置。支持 OpenCode V1（1.18.29+）与 V2（2.0.19+）两种入口，提供磁盘缓存与后台刷新（缓存 7 天过期）、模型名格式化、模态过滤、真实计费映射、推理力度变体、Responses API 路由、SSO 登录及 includeModels/excludeModels 目录拆分等配置项。
+面向 OpenCode（CLI v1/v2 与 Desktop）用户的 LiteLLM 提供方插件：启动时探测本地常见端口的 LiteLLM 代理，读取 /v1/models 与 /v1/model/info，将发现的模型注册进 OpenCode 的 provider registry，无需手工维护 models 配置块。机制包括磁盘缓存（stale-while-revalidate、7 天过期）、按 model_info 过滤嵌入/图像/音频模型、映射真实计费字段、推理强度变体展开、/v1/responses 路由、SSO/凭据管理与 glob 模式的模型目录拆分。支持 OpenCode 2 的 Plugin.define 与 1.18.29+ 的 legacy server() 入口。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ TypeScript 编写的 OpenCode 插件（npm 包 opencode-plugin-litellm），自�
 
 ## 能力要点
 
-- 自动探测本地 LiteLLM 代理并从 /v1/models 动态发现模型
-- 磁盘缓存 stale-while-revalidate 机制，缓存 7 天过期
-- 支持推理力度变体展示与 Responses API 自动路由
-- includeModels/excludeModels glob 模式拆分模型目录
+- 自动探测 LiteLLM 代理并从 /v1/models 动态发现注册模型
+- stale-while-revalidate 磁盘缓存，条目 7 天过期
+- 映射 token 单价与缓存读写成本到 OpenCode cost 字段
+- 支持 /v1/responses 路由、推理强度变体与 LiteLLM SSO/OpenID Connect 登录
 
 ## 适用场景
 
-- 让 OpenCode 模型选择器自动跟随 LiteLLM 代理的 model_list 变化
-- 团队通过 LiteLLM 统一网关时免去逐个维护模型配置
-- 需要展示代理真实计费与模型能力标志的接入场景
+- 统一通过 LiteLLM 代理接入多个上游模型而免维护模型清单
+- 代理端新增模型后 OpenCode 选择器自动同步
+- 按命名前缀将一个代理目录拆成多个 OpenCode provider
+- 团队经网关（如 Cloudflare Access）访问模型并配置自定义请求头
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/开发工具插件
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `336255b91ef5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b52c4bdec78f` · [字段定义](../../DATASET.md)*

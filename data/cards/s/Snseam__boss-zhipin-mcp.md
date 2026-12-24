@@ -2,34 +2,34 @@
 
 ⭐ 185 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Snseam/boss-zhipin-mcp) · 个人维护 · 中文 README
 
-**BOSS直聘招聘者端 MCP Server：让 AI 客户端自动化招聘流程**
+**面向招聘者的 BOSS 直聘 MCP Server：17 个工具自动化招聘流程**
 
-基于 Model Context Protocol 的 BOSS 直聘招聘者端自动化工具，通过 Playwright 经 CDP 连接已登录的 Chrome，在招聘后台 SPA 页面内执行搜索、查看简历、提取分享链接、打招呼等操作。提供 16 个 MCP 工具：多关键词批量搜索（12+ 关键词轮询去重）、Canvas 简历截图与 QR 解码、YAML 条件筛选评分、本地 JSON 数据库持久化与中断恢复、Markdown 报告导出。需 Chrome 与招聘者账号，配置后由 MCP 桌面客户端调用。
+以 MCP Server 形式接入 Claude Code、Codex 等客户端的工具服务，提供 17 个工具用于查询本地招聘进度、核对候选人变化、起草跟进消息；附招聘者 Skill 指引帮助 Agent 选择最小必要操作。提供无账号 Demo（只读工具、临时目录数据、重启重置），正式接入使用本地真实数据，安装器只打印客户端配置而不代为授权。默认只起草不发送消息，遇登录、验证、限流时要求停止，需 Python 3.12+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 16 个 MCP 工具覆盖搜索、看简历、打招呼、筛选评分、导出报告全流程
-- 多关键词批量搜索：12+ 关键词轮询、跨关键词去重、自动获取 zpurl.cn 分享链接
-- Canvas 渲染简历通过截图 + QR 码解码绕过文字提取限制
-- JSON 数据库原子写入，任意步骤中断后可查看进度并恢复
+- 提供 17 个 MCP 工具，含进度查询、增量核对与消息起草
+- 无账号 Demo 仅提供只读工具，数据存临时目录
+- 招聘者 Skill 指引约束 Agent 选择最小必要操作
+- 安装器生成 Claude Code/Codex 等客户端配置片段
 
 ## 适用场景
 
-- 批量搜索并筛选北京 AI 产品经理等岗位候选人
-- 让 Claude 对话式地查看简历、评估并标记候选人
-- 一键导出含跟进表的 Markdown 候选人报告
+- 在 AI 客户端里查询本地招聘进度与候选人变化
+- 让 Agent 起草面谈邀请消息但不自动发送
+- 接入正式服务后批量核对与筛选候选人
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: **BOSS 直聘 (zhipin.com)** 招聘者端自动化工具，基于 Model Context Protocol (MCP)，让 Claude Code、Claude Desktop、WorkBuddy、Cursor、VS 
-> L29: boss-zhipin-mcp (FastMCP Server)
+> L3: # BOSS 直聘 MCP Server 与招聘者 Skill
+> L5: 在 Claude Code、Codex 等 AI 客户端里查询本地招聘进度，核对候选人变化，起草跟进消息。**非官方项目，仅面向招聘者。**
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `a7091b18e600` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f374f12fad38` · [字段定义](../../DATASET.md)*

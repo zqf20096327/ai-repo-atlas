@@ -2,9 +2,9 @@
 
 ⭐ 296 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/open_asr_leaderboard) · 组织维护
 
-**ASR 模型排行榜：对比模型在多数据集上的识别准确率**
+**面向研究者的 ASR 模型多基准评测排行榜代码库**
 
-Hugging Face 官方的语音识别（ASR）排行榜及其评测代码仓库。排行榜以 Gradio Space 形式托管，允许用户对比各 ASR 模型在英语短/长音频、多语言（含中文 FLEURS/AISHELL-1，按 CER 计分）及实体恢复基准上的 WER 表现。评测通过 Hugging Face Jobs 在固定硬件（Nvidia H200）与 Docker 镜像中运行以保证可复现；各模型家族有独立 run_eval.py 与依赖文件，支持本地评测与基准拟合（过拟合检测）脚本。提交模型需通过 PR 并含清单流程，维护者还会在私有数据集上追加评估。
+托管于 hf-audio/open_asr_leaderboard Gradio Space 的评测代码库，用于在多数据集上比较 ASR 模型准确率（WER/CER 与 CTEM 实体恢复分）。评测覆盖英文短音频 9 个数据集、长音频（Earnings21/22、CORAAL）、多语言基准（FLEURS、MCV、MLS、AISHELL-1 等）与私有测试集。评测通过 Hugging Face Jobs 在固定硬件的 Docker 镜像中运行以保证可复现，每个模型家族使用独立镜像，本地可用 Docker 拉取镜像或按家族 requirements 运行。提交模型通过 PR 流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Hugging Face 官方的语音识别（ASR）排行榜及其评测代码仓库。�
 
 ## 能力要点
 
-- 覆盖英语短/长音频、多语言与 CTEM 实体恢复等多类基准
-- 通过 HF Jobs 在统一硬件与 Docker 镜像中运行以保证可复现
-- 每个模型家族提供 run_eval.py 入口与本地评测依赖文件
-- 提供 benchmark_fitting 脚本检测模型对测试集参考文本的过拟合
+- 多基准评测：英文短/长音频、多语言、CTEM 实体恢复与私有测试集
+- 基于 Hugging Face Jobs 的可复现评测（固定硬件 Docker 镜像，每模型家族独立镜像）
+- 长音频按 Silero VAD 切块并做会话级拼接打分
+- benchmark_fitting 工具检测模型对测试集转写的过拟合
 
 ## 适用场景
 
-- 为语音识别任务挑选在特定语言/领域数据集上表现合适的模型
-- 复现或贡献 ASR 模型的基准评测结果
-- 检测候选模型是否在测试集参考文本上过拟合
+- 提交自己的 ASR 模型参与公开基准评测
+- 对比不同模型在多语言/长音频场景的 WER 表现
+- 本地复现或扩展某个模型家族的评测流程
 
 ## 场景标签
 
-`模型评测` `语音识别` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `8b2b00367c47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c54af8b15bc4` · [字段定义](../../DATASET.md)*

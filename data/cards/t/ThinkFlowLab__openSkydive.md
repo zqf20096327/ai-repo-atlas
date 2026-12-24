@@ -2,9 +2,9 @@
 
 ⭐ 277 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
-**开源桌面代理：用语音/文字/MCP 让任意模型操控桌面应用**
+**开源桌面代理：语音/文本/MCP 控制桌面操作，支持任意模型**
 
-Apache-2.0 许可的免费桌面 agent，覆盖 macOS、Windows、Linux。用户说或输入任务，代理通过点击和键入操作本机应用完成；读取应用的无障碍树与截图，一次模型调用可执行多步。支持任意模型（OpenRouter、Anthropic、OpenAI、Google、DeepSeek、Ollama、LM Studio 或 OpenAI 兼容服务器），本地模型无需 API key。提供 MCP server 供 Claude Code 等客户端驱动；发送/删除/支付等操作前询问，鼠标触碰暂停，Esc Esc 停止。提供安装包，也可源码运行。
+跨 macOS、Windows、Linux 的桌面代理：用户说出或输入任务后，代理在应用中代为点击和输入。提供安装包，含 SHA256 校验、--doctor 自检命令、Demo 模式与快捷键唤起。模型可接 OpenRouter、OpenAI 或经 Ollama/LM Studio 的本地模型；Claude Code、Codex、Cursor 等 MCP 客户端可通过其 MCP server 驱动。安全机制包括付款/删除等操作前询问、触碰鼠标暂停、Esc 两次停止。Mac 构建未经公证，Windows 安装包未签名。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ Apache-2.0 许可的免费桌面 agent，覆盖 macOS、Windows、Linux。用户
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持任意模型，含 Ollama/LM Studio 本地模型且无需 API key
-- MCP server 使 Claude Code、Codex、Cursor 等客户端可驱动桌面任务
-- 读取应用无障碍树与截图，单次模型调用执行多步
-- 危险操作前询问、Dry run 预览、鼠标触碰暂停
+- 语音、文本或 MCP 三种方式下达桌面任务
+- 支持 OpenRouter/OpenAI 云模型与 Ollama/LM Studio 本地模型
+- 提供 --doctor 配置自检与 SHA256 下载校验
+- 敏感操作前询问、鼠标触碰暂停、Esc×2 停止
 
 ## 适用场景
 
-- 说一句话让代理填表单、归档邮件、提交报销申请
-- 通过 Claude Code 等 MCP 客户端发起桌面自动化任务
-- 用本地模型在本机运行桌面代理而不上云
+- 让代理代我填写和提交表单、归档邮件
+- 用本地模型驱动桌面自动化，避免屏幕内容上传云端
+- 通过 Claude Code 等 MCP 客户端远程下达桌面任务
+- 口述指令边干别的事，代理完成前会先问我
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9bceefa3be0c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `01c29e7e22dd` · [字段定义](../../DATASET.md)*

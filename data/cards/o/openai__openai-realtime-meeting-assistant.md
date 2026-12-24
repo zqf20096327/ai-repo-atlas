@@ -2,9 +2,9 @@
 
 ⭐ 280 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
 
-**用语音操作共享 Kanban 看板的 OpenAI Realtime API 演示应用**
+**OpenAI Realtime API 语音看板助手示例应用**
 
-OpenAI 官方示例：基于 Go 与 Pion WebRTC 的多人站会应用，多名用户加入同一 WebRTC 房间，服务器混音各参与者音频发送给 OpenAI Realtime 对端，通过函数调用驱动共享 Kanban 看板更新（建卡、移动、打标签、改标题/备注、删卡）。面向想了解 Realtime + WebRTC 集成与函数调用的开发者，初始卡片、指令、工具与模型（默认 gpt-realtime-2）均可在源码中自定义。注意：演示不含身份认证，环境变量需手动 export，不自动加载 .env。
+官方 Go 示例：用 OpenAI Realtime API + WebRTC 构建会议助手，多人进入同一 WebRTC 房间，服务端用 Pion 混合参会者音频发给 Realtime 对端，通过 function calling 触发看板卡片增删、移动、加标签等更新。需 Go 1.26+ 与 Opus 库（pkg-config），需设置 OPENAI_API_KEY；无鉴权与访问控制，同一 URL 任何人可加入房间；跨网会议需自行配置 STUN/TURN。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenAI 官方示例：基于 Go 与 Pion WebRTC 的多人站会应用，多名�
 
 ## 能力要点
 
-- 多人 WebRTC 房间音频混音后发送给 Realtime 对端
-- 函数调用驱动看板操作（建/移/标签/改/删）
-- 默认使用 gpt-realtime-2，可用 OPENAI_REALTIME_MODEL 更换
-- 初始卡片、模型指令与工具集在 kanban.go 中可自定义
+- Realtime API 语音驱动看板：建卡/移动/加标签/改备注/删卡
+- Pion WebRTC 多人同房间，服务端混音后送 Realtime 对端
+- function calling 触发看板更新，工具与指令可在 kanban.go 定制
+- 会话过期自动重连助手，无需重启会议
 
 ## 适用场景
 
-- 站会时用自然语音更新共享 Kanban 看板
-- 学习 Realtime API 与 WebRTC、函数调用的集成方式
-- 作为模板定制自己的语音会议助手
+- 站会中用语音直接更新共享看板
+- 学习 Realtime API + WebRTC + function calling 的集成方式
+- 基于示例定制自己的语音操作应用
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `工作流自动化` `教程课程` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: This demo showcases how to use the OpenAI Realtime API to interact through voice with a Kanban board during a standu
 > L10: It is implemented as a Go application using Pion WebRTC, Gorilla WebSocket, Opus audio encoding/decoding, and the R
-> L94: - Create tickets from explicit requests or concrete standup updates.
+> L111: The assistant is configured as a voice-operated Kanban board operator. It can:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `415c6b8e783f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `270ce2f3651b` · [字段定义](../../DATASET.md)*

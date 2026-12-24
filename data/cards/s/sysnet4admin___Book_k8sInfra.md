@@ -1,10 +1,10 @@
 # sysnet4admin/_Book_k8sInfra
 
-⭐ 535 · Shell · 推送 2026-12-23 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 个人维护
+⭐ 535 · Shell · 推送 2026-12-23 · [GitHub](https://github.com/sysnet4admin/_Book_k8sInfra) · [官网](https://product.kyobobook.co.kr/detail/S000221973541) · 个人维护 · 中文 README
 
-**Kubernetes/Docker 图书的配套实践代码仓库**
+**韩文 Kubernetes/Docker 图书配套实验代码仓库**
 
-《面向当下开发者的 Kubernetes/Docker》一书配套的实践代码仓库：提供各章节练习所用文件，通过 Vagrant 创建虚拟机并搭建 Kubernetes 集群，涵盖 Docker/Harbor 镜像构建、Jenkins 持续集成、Prometheus/Grafana 监控，以及第 7 章的 Operator 模式、OpenTelemetry、Argo CD/Rollouts 和小型 LLM 实践。除代码下载外，还提供 Vagrant 之外的 OVA 镜像方案、勘误表及补充视频与文档。适用于购买该书的读者及希望按照章节流程搭建容器基础设施实验环境的人群。
+韩国出版图书《最近开发者眼中的 Kubernetes/Docker》（Gilbut 出版，ISBN 979-11-407-2135-1）的配套代码库，提供按章节组织的实验文件：使用 Vagrant 与 VirtualBox 构建四节点 Kubernetes 集群，内容涵盖 Docker/Harbor 镜像构建、Jenkins CI/CD 与 GitOps、Prometheus/Grafana 监控体系，以及 Operator、OpenTelemetry、Argo CD/Rollouts、Cilium 与小型 LLM 实践。提供 OVA 镜像下载作为 Vagrant 之外的环境搭建途径，并在 Releases 中维护勘误表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供按章节组织的 Vagrantfile、部署脚本及实践文件
-- 提供包含 4 台虚拟机并已预先配置好的 OVA 镜像（支持 arm64/x86 架构）
-- 提供 GitOps、Cilium 网络策略及小型 LLM 实验内容
-- 提供勘误表和补充说明视频/文档
+- 按章节组织实验代码，覆盖从集群搭建到 GitOps 与可观测性
+- 提供 OVA 镜像替代 Vagrant 搭建四节点集群，含 SHA256 校验
+- 第 7 章含小型 LLM 与 Argo CD/Rollouts、Cilium 实验文件
+- 提供附录 kubespray 多控制面集群构建方案与参考文档
 
 ## 适用场景
 
-- 跟随书籍章节学习搭建 Kubernetes 集群
-- 使用 Harbor/Jenkins 搭建 CI/CD 与镜像仓库环境
-- 通过 Argo CD/Rollouts 实践 GitOps 及蓝绿部署
+- 跟着图书章节搭建 Kubernetes 实验环境
+- 练习 Docker 镜像构建、Harbor 仓库与 Jenkins CI/CD
+- 练习 Argo CD/Rollouts 与监控组件部署
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # 요즘 개발자를 위한 쿠버네티스/도커
-> L23: 이 저장소는 요즘 개발자를 위한 쿠버네티스/도커 책의 실습을 위한 코드를 제공합니다.
-> L25: 베이그런트로 만든 가상 머신 위에 쿠버네티스 클러스터를 직접 구성하고, 도커와 하버, 젠킨스, 프로메테우스와 그라파나 제품군을 실습합니다. 7장에서는 오퍼레이터 패턴, 오픈텔레메트리, 아르고 CD와 아르고 
+> L25: 이 저장소는 요즘 개발자를 위한 쿠버네티스/도커 책의 실습을 위한 코드를 제공합니다.
+> L27: 베이그런트로 만든 가상 머신 위에 쿠버네티스 클러스터를 직접 구성하고, 도커와 하버, 젠킨스, 프로메테우스와 그라파나 제품군을 실습합니다. 7장에서는 오퍼레이터 패턴, 오픈텔레메트리, 아르고 CD와 아르고 
+> L31: |경로|장|실습 내용|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6b39622f6619` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eb731de85d2e` · [字段定义](../../DATASET.md)*

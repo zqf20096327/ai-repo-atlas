@@ -2,9 +2,9 @@
 
 ⭐ 1,213 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/motion-anything) · [官网](https://open-design.ai/studio/motion) · 组织维护 · 中文 README
 
-**对话式动效引擎：一句话让 AI 生成并逐组件编辑网页动画**
+**面向前端/动效开发者的对话式网页动效生成与编辑引擎**
 
-本地优先、聊天驱动的动效引擎：用户用一句话描述动效意图，由 8 个编码代理 CLI 或自有 API key（BYOK）生成动画页面与发布视频；在运行中的页面上逐组件编辑动效，支持 4 种触发器、13 种动效动词、spring 缓动与 6 轨关键帧编辑器。内置 403 条动效配方（含 intent_keywords、avoid_when、restraint 字段），可导出 JSON/CSS/React/Lottie/MP4/GIF/SKILL.md。零 npm 依赖，需 Node 18+ 与至少一个代理引擎。
+本地优先、聊天驱动的动效引擎：一句话生成动画页面与发布视频，并在运行中的页面上按组件编辑动效，支持 4 种触发器、13 种动效动词、弹簧缓动与 6 轨关键帧编辑器。由 8 个编码代理 CLI 或 BYOK 直连 API 驱动，密钥留在本机；内置 403 条动效配方（含 avoid_when 与克制预算字段），可导出 JSON/CSS/React/Lottie/MP4/GIF 及可移植 SKILL.md。零 npm 依赖，需 Node 18+ 与至少一个代理引擎。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 在运行页面逐组件编辑动效并回写文件
-- 8 个编码代理 CLI 自动检测 + BYOK 直连 API，密钥不出本机
-- 403 条配方带 avoid_when 与 restraint 预算，尊重 prefers-reduced-motion
-- 导出 JSON/CSS/React/Lottie/MP4/GIF 及可移植 SKILL.md
+- 在运行页面按组件编辑动效并写回文件，含关键帧编辑器与触发器
+- 403 条配方库，每条带 intent_keywords、avoid_when、restraint 字段
+- 8 个编码代理 CLI 自动检测，BYOK 直连 Anthropic/OpenAI/Google API
+- 导出 JSON/CSS/React/Lottie/MP4/GIF 与可移植 SKILL.md，零 npm 依赖
 
 ## 适用场景
 
-- 一句话生成带动效的落地页
-- 在页面上给某个组件添加悬停/点击动效
-- 用浏览器内 WebCodecs 导出无水印发布视频
-- 把动效配方导出为技能供其他代理复用
+- 一句话生成带动效的落地页并逐组件微调动画
+- 制作产品发布视频并在浏览器内导出 MP4/GIF
+- 把动效配方导出为 SKILL.md 供代理复用
 
 ## 场景标签
 
-`代码生成` `视频生成` · 领域:编码与开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: > **Describe the feeling — your AI ships the animation.** The agentic motion layer: a local-first, chat-native motio
-> L105: Engines — 8 coding-agent CLIs plus BYOK
-> L145: That is the whole install. **No npm install — the project has zero dependencies.** You need Node 18+ and at least 
+> L109:  Engines — bring the agent you already pay for. 8 CLIs auto-detected on your PATH, plus BYOK for direct Anthropic 
+> L118: 1. **AI-generated pages are dead ends** — you can generate a landing page, but tweaking its motion means re-rollin
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `d603e9e7c5ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `841dd4e19d4f` · [字段定义](../../DATASET.md)*

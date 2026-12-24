@@ -2,9 +2,9 @@
 
 ⭐ 363 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Generated-Computers/GCPU) · [官网](https://generatedcomputers.com) · 组织维护
 
-**把 AI agent 的运行时整个搬进 GPU 的系统**
+**为 AI agent 提供全 GPU 内运行的代码沙盒与推理环境**
 
-GCPU 将调度器、agent 内存、文件系统、shell 与工具全部构建在 GPU 内，以一个持续运行的 CUDA graph 执行 agent 的 schedule-think-act-resume 循环；CPU 完成启动后即被停止。支持加密模式下数据仅在 GPU 内存解密、agent 工作区以 copy-on-write 方式微秒级 fork、K 路分支并行验证后保留通过者。可通过 MCP 接入 Claude Code/Cursor 等客户端，也可配 Python SDK 或内置 Chat API 独立运行模型与 agent。构建需 Linux x86-64、NVIDIA GPU、CUDA 12.8 与 g++。
+GCPU 将调度器、agent 记忆、文件系统、shell 与工具全部重建在 GPU 内存中，用单个持续运行的 CUDA graph 循环执行每个 agent 回合，CPU 完成启动后即停止。提供三类能力：低首 token 延迟的推理服务、GPU 内微秒级 fork 的代码沙盒（bash/git/python3/sqlite3），以及数据仅解密于 GPU 内的加密模式。可通过 MCP 接入 Claude Code、Cursor，或经 Python SDK/HTTP 使用；需要 Linux x86-64、NVIDIA GPU 与 CUDA 12.8 工具链。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ GCPU 将调度器、agent 内存、文件系统、shell 与工具全部构建在
 
 ## 能力要点
 
-- 单一 CUDA graph 循环执行 agent 的调度、思考、行动、恢复
-- GPU 内存工作区 fork 约 15µs，支持每步检查点与 128 分支并行验证
-- 加密模式下明文不出 GPU，红队测试 72/72 拦截
-- 提供 MCP 服务器与 Python SDK 两种接入方式
+- 单个 CUDA graph 驱动 agent 回合循环（调度/思考/行动/恢复），CPU 启动后休眠
+- GPU 内存中的工作区支持 ~15µs 的写时复制 fork 与回滚
+- 加密模式下提示词、文件与代码仅在 GPU 内解密，主机内存只存密文
+- 通过 MCP 服务器接入 Claude Code/Cursor/Antigravity，或用 Python SDK 调用
 
 ## 适用场景
 
-- 让 coding agent 每条命令前存检查点、失败即回滚
-- 一次在单 GPU 上并行测试数十个候选补丁
-- 在密封隔离环境中处理受监管数据
-- 单机多租户共享 GPU 并做配额与计费管理
+- 给 coding agent 提供 GPU 内沙盒，每步前存检查点、微秒级回滚
+- 在同一 GPU 上并行测试数十个候选补丁，保留通过的那个
+- 在受监管数据的场景中运行密封加密的私有 agent
+- 多租户共享单 GPU 搭建带配额与计费的 agent 服务
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L41: GCPU rebuilds the computer inside the GPU. The scheduler, the agent's memory, its files, its shell and its tools al
-> L50: Clients send requests to the GPU. Inside the GPU, one CUDA graph runs every agent turn as a loop: schedule, think, 
 > L140: GCPU works without its own model. Put it behind Claude, GPT or vLLM, and your agent's tools run on the GPU.
+> L149: **Python SDK** (start the server first: `python3 sandbox/py/frontend/gcpu_sandbox_serve.py --gpu 0 --port 8820 --a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `73165af12d5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6f177df34667` · [字段定义](../../DATASET.md)*

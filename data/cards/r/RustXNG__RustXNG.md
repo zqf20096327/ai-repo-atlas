@@ -1,10 +1,10 @@
 # RustXNG/RustXNG
 
-⭐ 1,651 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
+⭐ 1,651 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 组织维护
 
-**面向 AI agent 的自托管元搜索与网页抽取服务器**
+**给 AI agent 的自托管 Rust 元搜索与网页抽取服务器**
 
-用 Rust 实现的单二进制自托管元搜索与网页抓取服务器，提供 HTTP API、Web UI 与 MCP。/search 合并多源结果（JSON/CSV/RSS/HTML），/scrape 输出 Markdown 与链接，/research 进行多阶段检索并流式返回证据。默认 35 个免密钥来源加本地索引，无需外部 API key；clean 档完全本地不外发搜索请求。MCP 暴露 4 个只读工具，含 token 预算与 robots.txt 校验。基于 SearXNG 的设计与引擎行为，AGPL-3.0 许可。
+用 Rust 实现的单二进制自托管元搜索服务器，提供 HTTP API、Web UI 与 MCP 三种访问方式，无需 API key 或外部索引即可运行。支持 JSON/CSV/RSS/HTML 格式的合并搜索、单页/批量网页抽取（Markdown/链接/记录/元数据）、有界爬取、站点地图映射，以及带证据的多阶段 research 端点（SSE/NDJSON 流式输出）。通过三种 profile 选择来源集合：standard（39 个免密钥条目+本地索引）、clean（仅本地爬取与 Wikipedia dump 索引，不发起外部搜索）、full（额外 HTML 提供方及可选 Exa）。抓取校验目标与非公网 IP 重定向并遵循 robots.txt。提供 Python/TypeScript/Rust SDK。AGPL-3.0-or-later 许可，基于 SearXNG 的设计与引擎行为。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- search/scrape/research 三类 API，支持 SSE/NDJSON 流式与 PDF 文本抽取
-- MCP 提供搜索、读页、抓取、research 四个只读工具，支持 token 预算
-- 三档 profile：standard（35 个免密钥源）、clean（纯本地索引）、full（含付费 Exa）
-- 单二进制运行，无需 API key；提供 Rust/Python/TypeScript SDK
+- 单二进制提供 HTTP API、Web UI 与 MCP（stdio 和 Streamable HTTP 两种传输）
+- 三种 profile 切换来源集合，clean 模式仅用本地索引、不发起外部搜索请求
+- /scrape、/crawl、/map、/extract 等网页抽取端点，支持 Markdown 与记录格式
+- 提供 Python/TypeScript/Rust 客户端 SDK 与 OpenAPI 规范
 
 ## 适用场景
 
-- 为本地 AI agent 提供自托管搜索与网页读取工具
-- RAG 流水线获取带指纹与元数据的页面文本
-- 隐私要求下用 clean 档仅查本地索引与 Wikipedia dump
+- 给 AI agent 提供 MCP 工具形式的搜索与网页读取（search/read_page/scrape_page/research 四个只读工具）
+- 自托管搜索后端，无需向外部搜索服务提供 API key
+- 为 RAG 流程抓取并抽取网页文本与结构化记录
+- 离线环境下用本地爬取与 Wikipedia dump 索引做检索
 
 ## 场景标签
 
-`网页抓取` `RAG` `语义搜索` · 领域:效率与自动化
+`RAG` `网页抓取` `语义搜索` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Self-hosted metasearch and web extraction server in Rust. HTTP API, web UI, and MCP in one binary.
 > L99: ## MCP
-> L167: |`standard`|`rustxng`|35 keyless entries with documented API, RSS, or JSON endpoints, plus local indexes.|Yes|
+> L14: No API keys or external index are required. Binds to `http://127.0.0.1:29483/` by default; see Install for release 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `efa5b6a7f311` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5bc9e4b1c442` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 356 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
 
-**给开源权重 LLM 做评测与推理性能基准的工具套件**
+**开源 LLM/VLM 的性能与能力基准测试套件**
 
-gBench 是面向开放权重 LLM 与 VLM 的基准测试与评测套件：通过 OpenAI 兼容 /v1 端点（--remote-endpoint，经 vLLM 和 Ollama 验证）或自启动本地 vLLM 服务器，测量所在硬件上的推理服务性能。能力评测分三层：143 个内置学术/领域评测套件（9 大支柱）、49 项 Golden Set 确定性冒烟检查、基于 GemmaClaw 的 agentic 质量套件；另含 GPU 选型建议、可重复性统计（CV 校验）、开环压力扫描与投机解码基准。以 CLI 为主，附带本地 Web UI 与 Cloud Run 部署。
+gBench 是面向开源大模型和视觉语言模型的基准测试与评测套件，测量所在硬件上的推理服务性能，并按三层评估模型能力：143 个学术/领域评测套件、49 项 Golden Set 确定性冒烟检查、以及基于 GemmaClaw QA 场景的 agentic 质量套件。通过 --remote-endpoint 对接任意 OpenAI 兼容 /v1 端点，或自行启动/停止本地 vLLM 服务器；提供开环压力扫描、推理重复性检查、投机解码/MTP 基准、GPU 档位推荐，输出 P50/P95/P99 等统计。支持 CLI、本地 Web UI 与 Cloud Run 部署。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ gBench 是面向开放权重 LLM 与 VLM 的基准测试与评测套件：通过
 
 ## 能力要点
 
-- 143 个内置评测套件，覆盖 9 大能力支柱（含 audio/safety 元目标）
-- 开环压力扫描：Poisson 负载逐步加倍直到失败点，按 P99 SLO 认证极限
-- 投机解码/MTP 基准：接受长度 tau、逐位置衰减、配对加速比
-- 模型发现与 GPU 分层检查：从 HuggingFace config.json 读取参数量与拓扑
+- 143 个内置评测套件覆盖 9 个能力支柱，支持自定义 JSONL 数据集与插件
+- 开环压力扫描按 Poisson 调度递增速率并给出认证吞吐极限
+- 投机解码/MTP 基准：接受长度 tau、逐位衰减与配对加速比
+- 基准选择技能供 Codex/OpenCode/Claude Code 读取推荐运行方案
 
 ## 适用场景
 
-- 上线前测一下模型在自家 GPU 上的吞吐与延迟极限
-- 按 9 大支柱跑学术评测套件对比模型能力
-- 用 Golden Set 冒烟检查服务的 API 合同与聊天模板是否正常
-- 测投机解码（eagle/mtp/ngram 等）的实际加速效果
+- 上线前测量模型在自有 GPU 硬件上的服务性能与吞吐极限
+- 按 49 项确定性检查冒烟验证模型能力与服务端 API 契约
+- 对比不同模型/不同版本在学术评测套件上的得分
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ gBench 是面向开放权重 LLM 与 VLM 的基准测试与评测套件：通过
 
 > L5: gBench is an open-source benchmarking and evaluation suite for open large language models (LLMs) and vision-language
 > L7: It works with any OpenAI-compatible `/v1` server through `--remote-endpoint` (validated on vLLM and Ollama; on Cloud
-> L13: - OpenAI API compatibility: measure any OpenAI-compatible `/v1` endpoint with `--remote-endpoint <URL>/v1` (validat
+> L43: - Benchmark selection skill for choosing what to run. It checks suite IDs, scoring, prerequisites and comparability
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e8c8c4fd886b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b652316a829c` · [字段定义](../../DATASET.md)*

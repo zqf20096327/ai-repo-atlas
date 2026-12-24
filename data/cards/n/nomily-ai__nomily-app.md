@@ -2,9 +2,9 @@
 
 ⭐ 1,024 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
 
-**BYOK 录音伴侣应用：录音转写、说话人分离与 AI 摘要**
+**BYOK 的手机端语音第二大脑：录音转写、总结并接入 AI Agent**
 
-面向 iOS/Apple Watch 与 Android 的原生录音伴侣客户端（可运行客户端在 nomily-ios/nomily-android 仓库），本仓库为项目入口并含可选自托管网关。工作流：从 Vobot V05E BLE 录音笔、Apple Watch 或 iPhone 导入获取录音，经用户配置的 Azure Speech 或本地 faster-whisper 兼容 ASR 端点转写（Azure 支持最多 10 说话人分离），再用用户配置的 LLM 生成摘要、标题与翻译。用户自带 API key，无订阅费，第三方服务费用另付。
+面向 iPhone/Apple Watch/Android 与 BLE 录音设备的语音记录应用：内置 SenseVoice 离线转写，或接入用户自备的 Azure/OpenAI/Anthropic/Gemini/Ollama 密钥生成摘要、思维导图、待办与问答。可选 Node+Fastify+Postgres 自托管服务器提供跨设备同步、HTTP 音频流、52 个 MCP 工具与 HMAC webhook，供 Claude Desktop/Cursor 等 agent 读取录音记忆。移动端应用可独立运行、无需服务器与账号；许可为 10 人以下团队免费。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 支持 Azure Speech 与本地 faster-whisper 兼容 ASR 端点（WebSocket 12300 / HTTP 12301）
-- 摘要/标题/翻译可接 OpenAI、Anthropic、Gemini、OpenRouter、Ollama 或自定义 OpenAI 兼容端点
-- 提供 iOS/Apple Watch 与 Android 原生实现及可选 Docker 自托管网关
-- 可选 iCloud Drive/NAS/Nextcloud 存储录音与转写
+- SenseVoice 端侧离线 ASR，无密钥无服务器可独立使用
+- 52 个 MCP 工具（POST /v1/mcp）+ 作用域 API key 将录音记忆接入 agent
+- 可选 Docker 自托管服务器（2 vCPU/2GB 规格即可），支持 Caddy+MinIO 或 nginx 两种 compose 栈
+- BLE 直连 Vobot V05E 录音与 Apple Watch 录制
 
 ## 适用场景
 
-- 会议/访谈录音自动转写并生成摘要与思维导图
-- 不依赖云服务商，在局域网内用本地 Whisper 与 Ollama 完成转写和摘要
-- 配合 Vobot V05E 录音笔在 iPhone/Apple Watch 上管理录音库
+- 会议/通话录音离线转写并生成结构化纪要与思维导图
+- 把个人录音库作为上下文供 Claude Desktop/Cursor 查询
+- 在内网用 faster-whisper+Ollama 搭建完全本地的转写与摘要链路
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L21: **BYOK voice-recording companion for Vobot V05E, Apple Watch, and audio imported on iPhone —
-> L104: - Transcribes live or recorded audio through Azure Speech or a user-operated
-> L107: - Generates summaries, titles, and translations with a configured LLM provider:
+> L20: **Nomily AI** is a native, zero-subscription voice second brain for iPhone, Apple Watch, Android, and BLE voice rec
+> L80: - **On-Device Offline Transcription**: built-in **SenseVoice** on-device ASR runs offline on your phone at \$0 cost
+> L82: - **BYOK AI Summaries, Mind Maps & Q&A**: connect **OpenAI, Anthropic, Gemini, OpenRouter, Ollama**, or any OpenAI-
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6e873e9caa9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3f1063b49970` · [字段定义](../../DATASET.md)*

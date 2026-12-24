@@ -2,9 +2,9 @@
 
 ⭐ 146 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
 
-**开源桌面 AI 代理：语音/文本控制 Win/Mac/Linux 应用**
+**开源桌面 agent：语音/文本控制 Windows/macOS/Linux 应用**
 
-面向 Windows、macOS 与 Linux 的免费开源桌面代理，可读取窗口、点击控件、切换应用并输入文字，跨已安装应用执行任务。内置本地命令无需调用模型即可执行；复杂任务通过 ChatGPT（Codex）、Gemini Live、OpenRouter 或本地 Ollama/Whisper 完成。提供 Dry run 预览、Background 后台窗口、Drive 前台控制、Guide 视觉辅助四种模式，每次桌面操作需用户审批，内置本地 MCP server 供编码代理接入。Windows 提供 Microsoft Store 与安装包，macOS/Linux 有安装包与源码构建路径。
+跨 Windows、macOS 与 Linux 的开源桌面 agent，可读取窗口、点击控件、切换应用并输入文字。提供 Dry run 预览、Background 单窗口、Drive 前台控制与 Guide 四种模式；简单命令本地直接执行，长任务可接 ChatGPT（经 Codex，可订阅账号免 API key）、Gemini Live、OpenRouter 或本地 Ollama/Whisper。每次屏幕图像与桌面操作需单独批准，带会话历史记录。可从 Microsoft Store 获取安装包或从源码构建（Node.js 24）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 四种工作模式：Dry run 预览、Background 单窗口、Drive 前台控制、Guide 视觉辅助
-- 内置本地命令（如 open Firefox、scroll down）无需调用模型即可执行
-- 本地 MCP server（stdio）可接入编码代理，屏幕图像与操作需单独审批
-- 支持云端（ChatGPT/Gemini Live/OpenRouter）与本地（Ollama+Whisper）两种运行路径
+- 语音或文本驱动桌面操作，内置命令无需调用模型即可执行
+- 四种模式：Dry run 预览 / Background 单窗口 / Drive 前台 / Guide 视觉辅助
+- 支持 ChatGPT（Codex 订阅接入）、Gemini Live、OpenRouter 及本地 Ollama+Whisper
+- 本地 MCP server（stdio）供编码 agent 连接桌面
 
 ## 适用场景
 
-- 不动手操作键盘鼠标，用语音完成跨应用的桌面任务
-- 让编码代理通过 MCP 操控桌面执行测试或操作流程
-- 离线环境下用本地模型+Whisper 处理屏幕相关请求
-- 对高风险桌面操作先预览再批准执行
+- 用语音把 Google Sheets 数据整理成 Excalidraw 流程图
+- 让 agent 跨应用完成过滤订单、起草报告等桌面任务
+- 本地离线运行视觉模型和语音识别处理屏幕内容
+- 把编码助手通过 MCP 接入桌面执行操作
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: # OpenDive · AI desktop control by voice or text
 > L7: OpenDive is a free, open-source desktop agent for **Windows, macOS and Linux**. Ask it to work across the apps you a
 > L39: The desktop companion has four modes. Choose **Dry run** to preview actions, **Background** to target one window, *
+> L117: ## OpenDive vs. OpenAI Skydive
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7808422a397b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dd284a72b401` · [字段定义](../../DATASET.md)*

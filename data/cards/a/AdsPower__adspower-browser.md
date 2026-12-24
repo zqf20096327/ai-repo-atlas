@@ -2,9 +2,9 @@
 
 ⭐ 171 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AdsPower/adspower-browser) · [官网](https://www.adspower.com/) · 组织维护 · 中文 README
 
-**AdsPower 反指纹浏览器的 Skill/MCP/CLI 接入工具包**
+**让 AI agent 通过 Skill/MCP/CLI 操作 AdsPower Local API**
 
-AdsPower 官方为 Local API 提供的三件套接入工具：Skill 包（可装入 Claude Code/Codex/Cursor/OpenCode/OpenClaw/Hermes 等 agent 客户端）、MCP 服务器（local-api-mcp-typescript，通过端口与 API key 连接 AdsPower Local API，默认端口 50325）、以及独立运行的 CLI（不与 AdsPower 客户端共享缓存/内核，支持 headless 模式）。要求本机安装 AdsPower 客户端与 Node 18+，部分 API 依赖客户端版本，未升级可能返回 Not found。提供 Docker 方式运行 CLI。
+AdsPower 官方提供的 Skill、MCP 服务器与 CLI 三种接入形式，用于调用 AdsPower Local API 管理浏览器环境。CLI 与 AdsPower 客户端相互隔离、独立运行、不共享本地缓存与内核，并支持 headless 模式操作客户端。README 给出 Claude Code、Codex、Cursor、OpenCode、Gemini、OpenClaw、Hermes 等多个 agent 平台的安装与 MCP 注册命令，配置通过命令行参数、环境变量或默认值三层优先级指定端口与 API key。运行要求本机装有 AdsPower 客户端与 Node 18+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AdsPower 官方为 Local API 提供的三件套接入工具：Skill 包（可装
 
 ## 能力要点
 
-- Skill 包支持 Claude Code/Codex/Cursor/OpenCode/OpenClaw/Hermes 等多种 agent 客户端
-- MCP 服务器经端口与 API key 连接 AdsPower Local API，端口可由参数/环境变量覆盖
-- CLI 与 AdsPower 客户端隔离运行，支持客户端 headless 模式
-- 提供 docker-compose 运行 CLI
+- 提供 Skill、MCP 服务器与 CLI 三种接入形式
+- CLI 与 AdsPower 客户端隔离运行，支持 headless 模式
+- 覆盖 Claude Code/Codex/Cursor/OpenCode 等多平台的 MCP 注册方式
+- 端口配置支持 CLI 参数 > 环境变量 > 默认值三层优先级
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 agent 通过 MCP 操作 AdsPower 浏览器
-- 在脚本中用 CLI 自动化管理 AdsPower 浏览器配置
-- 服务器上以 headless 模式运行 AdsPower 客户端
+- 让 Claude Code/Cursor 等 agent 通过 MCP 调用 AdsPower Local API
+- 用 npm 全局安装的 CLI 独立启动 AdsPower 服务
+- 以 headless 模式在服务器环境操作 AdsPower 客户端
+- Docker 容器内运行 AdsPower CLI
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ AdsPower 官方为 Local API 提供的三件套接入工具：Skill 包（可装
 
 ## 证据(README 行号)
 
-> L40: ### AdsPower MCP
-> L44: claude mcp add adspower-local-api -e PORT="50325" -e API_KEY="your_api_key" -- npx -y local-api-mcp-typescript
+> L1: # AdsPower Skill & MCP & CLI
+> L21: ## AdsPower CLI
 > L23: The AdsPower CLI is completely isolated from the AdsPower client, runs independently, and does not share local cach
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ea8c462b1d23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fed817c9fdd6` · [字段定义](../../DATASET.md)*

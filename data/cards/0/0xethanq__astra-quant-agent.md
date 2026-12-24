@@ -4,13 +4,13 @@
 
 **自托管 OKX 永续合约 AI 量化决策与执行终端**
 
-面向 OKX V5 USDT 永续合约的自托管算法交易系统，由 FastAPI 后端与 Vue 3 前端组成。核心机制包括确定性微观结构分析、62 道 fail-closed 风控闸门、V3 多 playbook 路由、可选 LLM 推理（Model Council 多席位审议）、Key-Value Diff 提案与一键回滚、回测工作台（Deflated Sharpe、CSCV PBO 等防过拟合评估）及实时 Shadow Runner。提供只读公共看板供零配置浏览，自托管经 Docker Compose 部署，LLM 与交易所凭据可选配置。许可证为 AGPL-3.0 加 Commons Clause，非 OSI 开源。
+面向 OKX USDT 本位永续合约的自托管算法交易与运维系统：确定性 Python 微观结构分析、62 个 fail-closed 风控门、V3 多剧本路由与可选 LLM 推理结合，提供只读公开工作站（K线叠加、AI 决策时间线、CoT 审计、净 PnL 账本）与管理控制面（AI 助手只读诊断、KV Diff 提案与一键回滚、6 标签策略配置、模型议会、回测工作台与 Shadow Runner）。单交易所隔离设计，另有 Gate/Binance 版本仓库；部署需 Docker Compose 与主机 Python，LLM 与 OKX 凭据可选配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 62 道 fail-closed 物理风控闸门与风险预设（conservative/balanced/aggressive）
-- AI Assistant 只读诊断 + Key-Value Diff 提案 + 预应用快照与一键回滚
-- 回测工作台含 Deflated Sharpe、CSCV PBO、weekly block bootstrap 95% CI
-- Model Council 多席位模型审议与自动回退主模型
+- 62 个 fail-closed 风控门与混合订单路由（limit/market/smart）
+- AI 助手只读诊断 + KV Diff 提案、预应用快照与一键回滚
+- 回测工作台：Deflated Sharpe、CSCV PBO、块 bootstrap、实时 Shadow Runner
+- 多席位模型议会 deliberation 与 Zero-LLM 跟随者共享信号总线
 
 ## 适用场景
 
-- 自托管运行 OKX 永续合约的量化策略回测与实盘执行
-- 通过 AI 助手只读检查持仓、风控冲突与决策链路
-- 在 Claude Code/Cursor 等 agent 环境配合 TradeSkill 技能查询行情
-- 只读浏览公共看板研究策略复盘与回放指标
+- 自托管运行 OKX 永续合约量化策略与风控
+- 回测与复盘策略并做反过拟合评估
+- 通过对话式 AI 助手只读诊断仓位、日志与决策链路
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L19: **AstraQuant** is a self-hosted algorithmic trading and operations system built natively for **OKX USDT-Margined Pe
-> L37:  - **Strategy Workbench**: New drafts default to `candidate_portfolio_v3`. Upgraded instances retain the `llm_portf
+> L35: 1. **Conversational AI Assistant (`/admin/agent`)**: Inspects live positions, 48-cycle order-funnel drop-offs, risk
 > L95: |LLM credentials|OpenAI-compatible `LLM_API_KEY` (wizard presets: DeepSeek / OpenRouter / OpenAI / SiliconFlow / Cu
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c97ead66c2d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `58751277d83f` · [字段定义](../../DATASET.md)*

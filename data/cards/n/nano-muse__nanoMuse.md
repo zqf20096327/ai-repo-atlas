@@ -2,9 +2,9 @@
 
 ⭐ 4,885 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 个人维护 · 中文 README
 
-**跨手机、桌面、浏览器的开源个人 agent，替你执行任务**
+**开源个人 agent：在手机/桌面/浏览器上代你执行任务**
 
-面向个人用户的开源 agent：每台设备运行自己的 agent（手机 APK 内置 Alpine/proot 沙箱，桌面端为 DeepSeek Harness 插件），通过自托管或社区 relay 同步账号与对话。执行手段包括 Linux shell、浏览器、MCP 服务器，以及通过截屏操作无 API 的手机/桌面应用；删除、支付等不可撤销操作先征求确认，登录与验证码交还用户。记忆与人格以可编辑的 Markdown 文件存储；支持定时任务与关应用后继续运行的例程；模型可走社区免费额度、31 家服务商的自己的 key，或已付费的订阅。GPL-3.0-or-later，提供多语言 README 与 arXiv 论文。
+开源个人 agent，覆盖 Android、iOS、Windows/macOS/Linux 与浏览器，围绕一个账号在多设备间共享会话。各设备运行本地 agent（Linux shell、浏览器、MCP 服务器与技能；开启 Hands 后通过屏幕操作手机应用与桌面窗口），删除/发送/支付等不可撤销操作前须用户确认。记忆为可读可编辑的 Markdown 文件，定时任务与例程在应用关闭后继续运行。模型通过社区 relay 免费额度、31 个 provider 的自有 key 或自建 relay 提供；代码 GPL-3.0-or-later，iOS 无屏幕操作能力。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 手机/桌面/网页多端同一账号，任务可跨设备下发（@Mac 语法）
-- 截屏操作无 API 的应用，登录与 CAPTCHA 交还用户接管
-- 记忆、人格与唤醒规则为可编辑的 Markdown 文件
-- 删除/发送/支付前停下确认，支持 once/本会话/always 粒度
+- 多设备一套账号：手机/桌面/网页共享会话，任务可跨设备指派（@Mac）
+- 屏幕即操作手段：无 API 的手机应用与桌面窗口可被操作，登录/验证码交还用户
+- 不可撤销操作前置确认，记忆与唤醒规则为可编辑 Markdown
+- 可自建 relay 与自托管（Docker/self-host 脚本）
 
 ## 适用场景
 
-- 在手机上说一句话，让电脑上的 agent 执行任务
-- 让 agent 定时检查目标并在应用关闭时继续跑例程
-- 让 agent 操作没有 API 的手机或桌面应用
-- 自托管 relay，让数据不出家门
+- 在手机上吩咐 agent，让它在电脑上代为执行任务
+- 让 agent 定时检查目标、关闭应用后继续跑例程
+- 自托管 relay，保持数据不出本机
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L34: **nanoMuse is an open-source personal agent for every device you own.** One agent with a name and a look of its own
 > L77:  Does things. A Linux shell, a browser, MCP servers and skills, and, with Hands on, the apps on your phone and the 
-> L91: Each device runs its own agent: the phone inside the APK (Alpine Linux under proot, a shell, a browser, MCP), the c
+> L87:  Any model. The relay's allowance, your own key at one of thirty-one providers (Bailian, OpenRouter, OpenAI, Gemini
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `338f2a2b840d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `689f9e527478` · [字段定义](../../DATASET.md)*

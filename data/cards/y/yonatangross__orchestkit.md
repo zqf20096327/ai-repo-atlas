@@ -2,9 +2,9 @@
 
 ⭐ 324 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yonatangross/orchestkit) · [官网](https://orchestkit.dev) · 个人维护
 
-**为 Claude Code 等编程 agent 提供技能、agent 与 hook 的开源插件集**
+**为 Claude Code 等编码 agent 提供技能、agent 与 hook 的开源插件集**
 
-以 `ork` 插件形式发布的免费开源（MIT）工具集：35 个技能（FastAPI、React 19、测试、安全、数据库设计等工作流）、30 个专用 agent 角色（backend-architect、security-auditor 等）和 10 个 hook（密钥防护、破坏性命令拦截、输出脱敏等）。面向使用 Claude Code、Cursor、Codex 等编程 agent 的开发者，为其提供对项目技术栈的持久化知识。README 给出各 host 的实测支持矩阵（skills/agents/hooks 覆盖度），Claude Code 为完整插件，其他 host 通过 skills.sh 或各平台插件方式安装；Context7 MCP 服务器是 25 个 agent 工具授权的前置条件，但由用户自行配置。
+OrchestKit 是一个 MIT 许可的开源插件（`ork`），为 Claude Code 提供 35 个 skills、30 个 agents 和 10 个 hooks，内容覆盖 FastAPI、React 19、测试、安全、数据库设计等工作流，并打包适配 Cursor、Codex 等 8 个编码 agent 宿主（各宿主能力不同，README 给出实测矩阵）。Hooks 仅做防误操作（密钥、破坏性命令、输出脱敏），本地运行、无网络调用；推荐但捆绑 Context7 等 MCP 服务器。通过 Claude Code 插件市场或 skills.sh 安装。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 35 技能、30 agent、10 hook 的单一插件，MIT 许可无需账号
-- 8 个编程 host 的实测支持矩阵与安装路径（Claude Code 全量，其他按 host 裁剪）
-- 10 个 hook 仅做事故防护：密钥拦截、破坏性命令、网络防护、输出脱敏，无遥测无网络调用
-- `/ork:setup` 向导扫描仓库、推荐技能并写入 MCP 配置
+- 35 skills / 30 agents / 10 hooks，单插件单市场分发
+- 支持矩阵实测 9 个宿主（Claude Code、Cursor、Codex、Devin、OpenCode 等）
+- 10 个 hook 做防误操作：密钥拒绝、破坏性命令拦截、输出脱敏
+- hooks 本地运行，无网络调用、无遥测
 
 ## 适用场景
 
-- 在 Claude Code 中免于每次会话重复解释技术栈与规范
-- 为 Cursor/Codex/OpenCode 等 host 按需安装技能子集
-- 为团队编码工作流添加密钥泄露与破坏性命令的防护层
+- 让 Claude Code 会话保留项目的栈与编码模式，无需每次重述
+- 在编码 agent 中拦截密钥写入与破坏性 shell 命令
+- 用 /ork:setup 向导扫描仓库并推荐技能与 MCP 配置
+- 通过 review-pr / fix-issue / commit 技能组织交付流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `13f5ccc08021` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ee9bea28de65` · [字段定义](../../DATASET.md)*

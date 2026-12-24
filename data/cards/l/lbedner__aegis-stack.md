@@ -2,9 +2,9 @@
 
 ⭐ 152 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
 
-**生成带 AI 服务与控制平面的 FastAPI 全栈应用的脚手架**
+**生成带控制平面的 FastAPI 全栈应用的项目脚手架**
 
-基于 Copier 模板的 Python 项目生成器：一条 `uvx aegis-stack init` 命令产出完整运行的 FastAPI 应用，可按需组合数据库、worker、调度器、缓存、认证、支付等组件与服务，其中 AI 服务提供对话 agent、RAG、TTS/STT（PydanticAI/LangChain，7 家模型提供商），推理组件支持 Ollama/llama.cpp 本地模型。附带 Overseer 控制面板展示系统实时状态，支持部署到自有 Hetzner/DigitalOcean 账户的 VPS，组件增删采用合并而非覆盖的演进机制，面向 Python 开发者。
+基于 Copier 模板的 Python 全栈项目生成器：一条命令生成完整 FastAPI 应用，组件（数据库、worker、调度器、缓存、存储等）与服务（AI、认证、支付等）可后续增删且改动以合并方式处理。附带 Twin 控制平面：从代码与运行状态建模应用，Overseer 仪表盘实时展示，MCP 面向 agent 暴露同一数据，CI 校验变更是否符合规则。支持 Docker Compose 部署到自有 VPS，CLI 支持 9 种语言。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一条命令生成可运行的全栈 FastAPI 应用，组件可后续增删并自动合并改动
-- 可选 AI 服务：对话 agent、RAG、模型目录、TTS/STT，跨 7 家提供商
-- Inference 组件支持 Ollama、llama.cpp 等本地模型运行
-- 内置 Overseer 控制面板与 MCP 接口，应用工具可暴露给 Claude Desktop/Claude Code
+- uvx 一条命令生成交互式引导的 FastAPI 应用
+- 组件/服务可后续以合并方式增删
+- Twin 控制平面：Overseer 仪表盘 + MCP 暴露 + CI 规则校验
+- AI 服务支持 PydanticAI / LangChain 跨 7 个 provider
 
 ## 适用场景
 
-- 快速生成带认证与计费的 SaaS MVP 项目骨架
-- 搭建接入本地 Ollama 模型的 AI 应用
-- 生成带 MCP server 的应用并把工具暴露给 agent 使用
-- 生成后部署到自己的 Hetzner/DigitalOcean VPS
+- 快速生成带认证与支付的 SaaS MVP
+- 生成含 MCP server 或本地推理的应用骨架
+- 在自有 Hetzner/DigitalOcean 账户上一键部署并保留数据控制权
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L28: Aegis Stack gives you a complete FastAPI app, wired and running: API, workers, scheduler, database, auth and AI, wi
 > L103: **Components** are infrastructure pieces (database, workers, scheduler, cache). **Services** are business capabili
-> L126: |**Inference**|Local AI models via Ollama, llama.cpp or Splash, speech via Kokoro, hearing via speaches, embedding
 > L144: |**AI**|Conversational agents, RAG, model catalog, TTS and STT (PydanticAI / LangChain across 7 providers)|Optiona
 
 ## 星数曲线
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `2c258a817dc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c3e67d49cccd` · [字段定义](../../DATASET.md)*

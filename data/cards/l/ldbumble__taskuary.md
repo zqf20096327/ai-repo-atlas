@@ -1,16 +1,16 @@
 # ldbumble/taskuary
 
-⭐ 159 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
+⭐ 159 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
 
-**本地运行的 AI 任务工作台：邮件/聊天/工单整合成待审任务列表**
+**本地运行的邮件/聊天/工单任务收件箱，由 AI 代理起草、人来审批**
 
-Taskuary 将邮件、聊天消息与工单合并为一个任务列表，AI agent 可调研请求、收集文件并起草回复，所有发送需用户审批（human-in-the-loop）。内置路由规则决定消息去向：加入既有任务、交由 agent 自动处理、留给人工或归入 FYI；未知发件人或疑似操纵 AI 的消息会暂停自动处理等待审查。支持 GitHub issues 与编码 agent 的自动启动配置，提供内置演示（无需账号或 AI key）。Windows 提供安装包，也可通过 pip 安装，agent 运行于 Windows/macOS，Linux 仅支持收件箱与报告。
+Taskuary 将邮件、聊天与工单合并为按规则排序的任务列表，AI 代理可调查请求、汇集文件并起草回复，所有外发内容需用户审批后才能发送。路由机制按消息来源、发件人、上下文与用户规则合并跟进消息或归入 FYI；支持 GitHub issue 驱动的编码代理与自动启动权限控制。数据本地运行，MIT 许可，支持 Windows 安装包或 Python 3.10+ 通过 PyPI 安装；代理运行仅限 Windows/macOS，v1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@ Taskuary 将邮件、聊天消息与工单合并为一个任务列表，AI agent
 
 ## 能力要点
 
-- 邮件/聊天/工单合并为任务列表，发送前需用户逐条审批
-- 基于来源、发件人、对话与自定义规则的消息路由，可查看分派原因
-- 可选择 Claude Code、Codex、Gemini、API 提供商或本地模型运行 agent
-- 本地优先，内置含预置 agent 会话的虚构数据演示
+- 邮件/聊天/工单合并为单一有序任务列表，外发前需人工审批
+- 代理可调查请求、汇集文件、起草并跟进回复（如催要缺失的运单号）
+- 工作区可选 Claude Code、Codex、Gemini、API 提供商或本地模型
+- 提供 18 秒引导演示与虚拟办公室 Game 视图（Agent Floor/Meeting Room/Memory Archive）
 
 ## 适用场景
 
-- 把供应商邮件自动整理成任务并起草回复待审
-- 让编码 agent 复现 bug、修复并跑测试后再决定是否开 PR
-- 在本地运行、不依赖云端账号地试用 AI 工作流
+- 把供应商往来邮件交给代理做成本分析并起草回复，我审批后再发送
+- 审计场景下将多封邮件合并为一个任务，由代理汇集文件并解释账目差异
+- 在 GitHub 仓库中让编码代理复现并修复导入错误，我再决定是否开 PR
+- 本地运行、无需云端，处理关注隐私的工作邮件
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Taskuary 将邮件、聊天消息与工单合并为一个任务列表，AI agent
 
 ## 证据(README 行号)
 
-> L10: **Taskuary turns email, chats and tickets into one task list.** AI agents can research a request, gather files and 
-> L79: Choose **Claude Code, Codex, Gemini**, an API provider or a local model. Agents run on Windows and macOS. Linux sup
+> L10: **Taskuary brings email, chats and tickets into one task list.** AI agents can investigate requests, gather files a
+> L51: |An agent can handle the request|Choose **Send to agent** or let eligible tasks start automatically. You can set th
+> L101: 1. Choose **Claude Code**, **Codex**, **Gemini**, an API provider or a local model. Your provider may charge for u
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e2eb0471e740` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8aa37f357f64` · [字段定义](../../DATASET.md)*

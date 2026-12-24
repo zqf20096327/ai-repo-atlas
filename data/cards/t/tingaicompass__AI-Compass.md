@@ -1,10 +1,10 @@
 # tingaicompass/AI-Compass
 
-⭐ 1,019 · Python · 推送 2026-12-23 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://blog.csdn.net/sinat_39620217?spm=1011.2124.3001.5343) · 个人维护 · 中文 README
+⭐ 1,019 · Python · 推送 2026-12-23 · [GitHub](https://github.com/tingaicompass/AI-Compass) · [官网](https://blog.csdn.net/sinat_39620217?spm=1011.2124.3001.5343) · 组织维护 · 中文 README
 
-**中文 AI 全栈技术导航清单：助开发者系统性找 AI 资料与选型**
+**面向 AI 学习者与开发者的中文全栈技术导航与知识库**
 
-持续周更的 AI 学习与工程实践导航仓库，以三层知识架构组织：每周前沿速览（已至第 71 期）、长期沉淀专题（覆盖大模型、多模态、Agent、RAG、训推基建等 3,900+ 条精选条目）与原创专栏及实战代码。除人工浏览外，仓库可按 SKILL.md 格式挂载为 Coding Agent 的本地知识库，通过 install.sh 创建软链接并支持 git pull 同步更新。面向初学者、开发者、产品经理、研究人员与企业团队。
+以三层结构持续维护的中文 AI 知识导航仓库：周度前沿速览（71 期，每期约百条收录）、覆盖大模型、多模态、Agent、RAG、训推基建等方向的长期专题（3,900+ 条目）以及原创专栏与实战代码。可通过 git clone 后执行 install.sh 创建软链接，挂载为支持 SKILL.md 的 Coding Agent 本地知识库，并以 git pull --ff-only 周更同步。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 3,900+ 条精选条目，覆盖大模型、多模态、Agent、RAG、训推基建等领域
-- 每周发布前沿速览（Weekly Issue 已至第 71 期）
-- 支持以 SKILL.md 格式一键挂载为 Claude Code、Codex 等 Coding Agent 本地知识库
-- 提供 Gitee 镜像同步与多平台内容分发
+- 71 期周度前沿速览，每期收录约百条 AI 领域动态
+- 3,900+ 条长期专题条目，覆盖大模型/Agent/RAG/训推基建等方向
+- 可一键挂载为 Coding Agent 本地知识库（软链接方式，不复制整仓）
+- 提供原创技术专栏与可运行实战代码
 
 ## 适用场景
 
-- 按学习路径系统了解 AI 核心概念与主流技术
-- 让 Coding Agent 基于本地知识库检索开源框架与产品选型
-- 每周追踪大模型与 Agent 领域前沿进展
-- 为面试与求职准备算法精讲与 LLM 原理专题
+- 每周追踪大模型与开源项目的最新进展
+- 让 Coding Agent 检索本地知识库做开源选型对比
+- 规划 AI 方向的阶段性学习与面试路线
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L19: **全栈 AI 技术导航与知识生态系统 · 可一键接入 Coding Agent 本地知识库**
 > L21: **AI-Compass** 不只是零散的链接合集，而是一个经过系统策划、持续周更的 AI 学习与工程实践生态。无论你是刚踏入 AI 世界的初学者，还是在生产一线做选型与架构落地的开发者，都能在这里找到从基础认知到商业落地的清晰路
-> L40: 如果你正在使用国际主流（**Claude Code、Codex、Antigravity、Gemini CLI、Grok Build、Devin、OpenCode、OpenClaw**）、国产主流（**DeepSeek Harnes
-> L51: 2. **按场景找开源与产品选型**：「假设我要搭建一个【企业知识库 / AI 视频创作 / 自动化工作流】应用，请检索 AI-Compass 中最值得关注的开源框架与成熟产品，对比各自的适用场景与优缺点并附上原始链接。」
+> L36: ## ⚡ AI-Native 接入：一键挂载为 Coding Agent 本地知识库
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5dbe9e96e10e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6f7685d79dd2` · [字段定义](../../DATASET.md)*

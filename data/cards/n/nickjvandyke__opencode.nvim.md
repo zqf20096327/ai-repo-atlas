@@ -2,9 +2,9 @@
 
 ⭐ 3,956 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
 
-**Neovim 插件：将 OpenCode 终端代理接入编辑器工作流**
+**Neovim 插件：在编辑器中向 OpenCode 发送位置并回收编辑**
 
-连接 Neovim 与 OpenCode 的插件：通过 mention 操作把 Neovim 中的文件/行范围送入 OpenCode 提示词；OpenCode 编辑文件后未修改缓冲区自动重载，并为每轮可审查的编辑生成带时间戳的 quickfix 列表，供用户用 diff 插件逐 hunk 审查。另提供 statusline 会话状态展示与 OpenCode Server-Sent-Events 转发为 autocmd。依赖 Neovim 0.12+、opencode v2+ 与 curl。本体不复制 OpenCode 的输入框或 diff 视图，仅补充编辑器原语。
+桥接 Neovim 与 OpenCode 的插件：通过 mention 操作把 Neovim 中的文件/行位置发送到 OpenCode 提示词，OpenCode 编辑文件后未修改缓冲区自动重载，可审阅的编辑以 quickfix 列表呈现（每 hunk 一条，支持 :colder/:cnewer 浏览历史轮次）；还提供 statusline 连接/会话状态接口，并将 OpenCode 的 Server-Sent-Events 转发为 Neovim autocmd。定位为补充 OpenCode TUI 而非在编辑器内复制其输入/命令/diff 视图。要求 Neovim 0.12+、opencode v2+ 与 curl。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- g o 键位/操作符将文件或行范围 mention 进 OpenCode 提示词
+- g o {motion} 等 keymap 将文件/行范围 mention 到 OpenCode 提示词
 - OpenCode 编辑后未修改缓冲区自动重载（依赖 autoread）
-- 每轮编辑生成 quickfix 列表，支持 :colder/:chistory 浏览历史轮次
-- OpenCode SSE 事件转发为 OpencodeEvent autocmd，可按类型过滤
+- 每轮编辑生成 quickfix 列表并支持历史轮次导航
+- OpenCode SSE 事件转发为 OpencodeEvent autocmd，可按事件类型过滤
 
 ## 适用场景
 
-- 在 Neovim 中选定代码位置发给 OpenCode 处理
-- 用 quickfix 配合 diff 插件逐条审查 agent 的代码修改
-- 在 statusline 中展示 OpenCode 连接与会话状态
+- 在 Neovim 中精确定位代码位置交给 OpenCode agent 处理
+- 用 quickfix 与自带 diff 插件审阅 OpenCode 的编辑
+- 在 statusline 展示 OpenCode 连接与会话状态
+- 基于 autocmd 编写自定义的事件响应脚本
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: Neovim plugin that bridges Neovim and OpenCode with standard editor primitives.
-> L15: Requires Neovim 0.12+, `opencode` v2+, and `curl`.
+> L7: Many developers now spend most of their time in agentic CLIs like OpenCode, turning to Neovim to explore code, pinpo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b33ee96c3ab9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9cf1155e3cb8` · [字段定义](../../DATASET.md)*

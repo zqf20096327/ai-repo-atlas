@@ -2,9 +2,9 @@
 
 ⭐ 278 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/InftyAI/Awesome-LLMOps) · [官网](https://awesome-llmops.inftyai.com) · 组织维护
 
-**LLMOps 工具策展清单：帮开发者检索推理与运维工具**
+**LLMOps 工具精选清单：按推理/网关/微调等分类收录**
 
-以 awesome list 形式维护的 LLMOps 工具聚合清单，按推理引擎、推理平台、中间件、LLM Router、AI Gateway 等分类组织条目，每条附项目简介与 Stars/Contributors/LastCommit 元数据。面向寻找 LLMOps 工具的开发者与运维人员，支持通过 issue 提交新项目收录。内容为分类链接集合，不包含安装或使用教程。
+由 InftyAI 维护的 LLMOps 工具策展清单（awesome-list 形式），按目录组织条目：推理引擎、推理平台、中间件（KV Cache 类）、LLM Router、AI Gateway 等分类，每条含一句话简介与 Stars/Contributors/LastCommit 元数据徽章，并通过 issue 接受社区补充提交。条目覆盖 llama.cpp、vLLM、LiteLLM、Envoy AI Gateway 等推理运行时与网关项目，面向需要查找 LLMOps 工具的开发者。本仓库本身不提供软件安装方式，属于清单/知识聚合性质。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按 Inference Engine / Platform / Middleware / LLM Router / AI Gateway 等类别组织条目
-- 收录数十个推理与服务框架及多个网关与路由项目
-- 通过 GitHub issue 接受社区提交新条目
+- 按 Inference Engine/Platform、Middleware、LLM Router、AI Gateway 等类别组织条目
+- 每条目附 Stars/Contributors/LastCommit 元数据
+- 通过 issue 接受社区提交新项目
 
 ## 适用场景
 
-- 为 LLM 部署与推理选型检索候选工具
-- 了解 LLMOps 各子类别有哪些开源项目
-- 为自己的项目提交收录到 LLMOps 清单
+- 为部署 LLM 推理服务寻找候选引擎或平台
+- 调研 LLM 网关与路由工具的生态现状
+- 为 Kubernetes 上的模型推理选型做初步梳理
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `76c9c0c23628` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5de76409efd0` · [字段定义](../../DATASET.md)*

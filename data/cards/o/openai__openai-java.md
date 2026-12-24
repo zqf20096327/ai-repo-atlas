@@ -2,9 +2,9 @@
 
 ⭐ 1,587 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
-**Java 应用接入 OpenAI REST API 的官方 SDK**
+**OpenAI API 的官方 Java SDK，供 Java 应用接入调用**
 
-OpenAI 官方 Java SDK，封装 OpenAI REST API：支持 Responses API 生成文本、SSE/JSONL 流式响应、结构化输出（JSON schema 自动映射到 Java 类）、同步与异步客户端。提供 Gradle/Maven 安装途径及仅 Responses 的精简依赖包；支持环境变量/系统属性/手动配置客户端参数，内置工作负载身份认证（Kubernetes、Azure Managed Identity、GCP ID token、X.509 证书）与可选 Amazon Bedrock artifact。要求 Java 8 或更高。
+OpenAI 官方发布的 Java 库，通过 REST API 访问 OpenAI 服务。经 Gradle 或 Maven 依赖引入，要求 Java 8 及以上。主要交互接口为 Responses API，支持文本生成、SSE/JSONL 流式响应、ResponseAccumulator 流累积、JSON schema 结构化输出（可从 Java 类自动派生 schema）、同步与异步客户端、会话历史规范化。客户端支持系统属性与环境变量配置（apiKey/orgId/baseUrl 等），提供 Kubernetes、Azure、GCP 的工作负载身份短令牌认证与 X.509 证书交换，另有可选 artifact 接入 Amazon Bedrock 上的 OpenAI 兼容 API。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ OpenAI 官方 Java SDK，封装 OpenAI REST API：支持 Responses API 生成文
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Responses API 生成文本，含流式与异步客户端
-- 结构化输出：从 Java 类派生 JSON schema 并反序列化
-- 工作负载身份认证（K8s/Azure/GCP/X.509）
-- 可选 openai-java-bedrock artifact 经 AWS 凭证调用 Bedrock
+- 提供 Responses API 客户端，支持流式与非流式文本生成
+- 支持从 Java 类派生 JSON schema 的结构化输出
+- 支持 Kubernetes/Azure/GCP 工作负载身份与 X.509 证书认证
+- 可选 openai-java-bedrock artifact 调用 Amazon Bedrock 上的 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在 Java 服务端应用中调用 OpenAI 模型生成文本
-- 需要流式响应或异步处理的对话/生成功能
-- 云环境（K8s/Azure/GCP）下用短令牌认证接入 API
-- 输出需符合固定 JSON schema 的结构化调用
+- 在 Java 应用中调用 OpenAI 模型生成文本
+- 对模型输出按 JSON schema 做结构化解析
+- 在云环境（K8s/Azure/GCP）用短期令牌而非长期 API key 认证
+- 通过 AWS 凭证调用 Bedrock 上的 OpenAI 兼容模型
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `90cac5a4afcc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `806e7136138b` · [字段定义](../../DATASET.md)*

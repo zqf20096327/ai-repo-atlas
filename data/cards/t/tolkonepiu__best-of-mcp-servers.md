@@ -2,9 +2,9 @@
 
 ⭐ 422 · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/tolkonepiu/best-of-mcp-servers) · 个人维护
 
-**为开发者提供 MCP 服务器的分类排名清单**
+**面向开发者的 MCP 服务器排名清单（740 个，37 类，每周更新）**
 
-按 best-of 系列模板自动生成的 MCP (Model Context Protocol) 服务器编目：收录 690 个项目、共 2.8M stars，分为 37 个类别（Aggregators、Art & Culture、Architecture & Design 等），依据 GitHub stars、贡献者、下载量等指标自动计算项目质量评分排序，并标注活跃度、新增、休眠、归档等状态。维护方式为提交 PR 修改 projects.yaml，每周更新。内容为目录/索引，不包含本产品自身的运行时。
+按 Model Context Protocol 协议组织的策展清单：收录 740 个 MCP 服务器、合计 2.8M stars，划分 37 个类别（聚合器、艺术文化、架构设计等）。每个条目附项目质量评分，评分由脚本自动从 GitHub 与各包管理器采集 star、贡献者、下载量、活跃度等指标计算，并用图标标注新建、失活、归档、许可证风险等状态。通过编辑 projects.yaml 并提交 PR 增补条目，列表每周更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 690 个 MCP 服务器，分 37 个类别
-- 基于 GitHub 与包管理器指标自动计算质量评分排序
-- 标注项目活跃/休眠/死亡/归档/新项目等状态
-- 通过 projects.yaml 与 PR 协作维护，每周更新
+- 收录 740 个 MCP 服务器，按 37 个类别组织
+- 基于 GitHub 与包管理器指标自动计算的项目质量评分排名
+- 图标标注项目状态（新建/失活/死亡/归档/许可证警告）
+- 通过 projects.yaml 提交 PR 增补或更新条目，每周更新
 
 ## 适用场景
 
-- 为 AI agent 项目查找特定领域的 MCP 服务器
-- 按评分与活跃度筛选可靠的 MCP 服务器候选
-- 了解 MCP 生态各领域的覆盖情况
+- 为 AI agent 项目挑选合适领域的 MCP 服务器
+- 按质量评分与活跃度筛选 MCP 生态工具
+- 了解 MCP 服务器在各行业类目的分布
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5:  🏆&nbsp; A ranked list of MCP servers. Updated weekly.
-> L7: This curated list contains 690 awesome MCP (Model Context Protocol) servers with a total of 2.8M stars grouped into 
+> L7: This curated list contains 740 awesome MCP (Model Context Protocol) servers with a total of 2.8M stars grouped into 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `28ba56961c47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `93df5d1cd12e` · [字段定义](../../DATASET.md)*

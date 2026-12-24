@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adenaufal/anti-slop-writing) · 个人维护
 
-**消除 AI 写作风格痕迹的可复用提示词指南**
+**供写作者使用的可复用提示词指南，消除 AI 写作痕迹**
 
-提供一套用于写作与编辑场景的可复用提示词（Full/Lite 两版，印尼语与英语），用于让 AI 写作更贴近作者本人的声音；支持以 .skill 包形式导入支持 skill 的平台（Claude.ai、Gemini、ChatGPT 等），或直接将 Lite 文本粘贴到对话与指令栏。提供 AGENTS.md/GEMINI.md/system-prompt.md 适配器、模型风格模式参考与构建/校验脚本。README 明确说明 v4.2 无新模型生成测试，且不保证通过 AI 检测器。
+一份可复用的提示词/技能包，用于让 AI 写作与编辑更贴近作者本人的文风。提供 Full 与 Lite 两种版本、印尼语与英语两种语言，可导入为 `.skill` 包（Claude.ai、Gemini、ChatGPT 等支持导入的平台），或将 Lite 文本直接粘贴到对话/指令框使用。以 SKILL.md 文件夹形式分发，含 adapter（AGENTS.md/GEMINI.md/system-prompt.md）、references 参考资料与构建脚本；README 明确说明评估范围有限，不保证通过 AI 检测器。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Full 与 Lite 双版本，覆盖印尼语与英语
-- .skill 包可导入 Claude.ai/Gemini/ChatGPT，Lite 文本可粘贴到任意对话
-- 提供 SKILL.md 安装路径与 AGENTS.md/GEMINI.md/system-prompt.md 适配器
-- 附带 build_skills.py 构建与校验脚本及 evaluations 目录
+- 提供 Full/Lite 两档、印尼语/英语两种语言的技能包与文本指南
+- 支持 .skill 包导入（Claude.ai、Gemini、ChatGPT）及 SKILL.md 本地安装（Claude Code）
+- 提供 AGENTS.md、GEMINI.md、system-prompt.md 适配器与 references 参考资料
+- 含构建与校验脚本 scripts/build_skills.py
 
 ## 适用场景
 
-- 写作时让 AI 编辑我的草稿而不破坏事实与语气
-- 在 Claude Code 或 Cursor 项目中作为 skill/规则文件使用
-- 按模型风格模式参考核对文本中的 AI 写作痕迹
+- 把 Lite 版提示词粘贴到聊天中，让 AI 按我的文风编辑草稿
+- 把技能包导入 Claude.ai 或 ChatGPT 后在写作项目中复用
+- 在 Claude Code 中以项目技能形式安装并配合写作任务使用
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L7: anti-slop-writing adalah panduan yang bisa dipakai ulang untuk membantu AI menulis dan menyunting dengan lebih jelas
 > L9: Anda bisa memakai teksnya langsung di percakapan menulis, atau mengimpor paket `.skill` jika platform Anda mendukung
-> L66: ### Pasang sebagai skill
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `aaccf18169c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f3e0ab501342` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**给 AI 编码助手提供上下文压缩与任务记忆的 MCP 服务器**
+**为 MCP 客户端提供上下文压缩与任务记忆的服务器**
 
-以 MCP 服务器形式为 Codex、Claude Code、Cursor、TRAE、WorkBuddy 等客户端提供任务记忆与上下文压缩：从 handed-in 历史与笔记中提取最新事实值（如 framework = Litestar）并附出处行，默认预算保留 80%（10K tokens）至 60%（1M）的历史，改写型更新标记 STATE? 待人工核验。提供 Claude Code 插件、Codex 安装包、源码安装与 Python API，笔记存于本地 sqlite，v0.3.1 为 research preview，论文未公开。
+以 MCP server 形式运行的 Python 工具：对手动提供的历史对话与保存的笔记做任务导向的压缩，保留变更事实的最新值及其来源行，支持 prepare_context 与 recall/remember/forget_memory 等接口，记忆存储在本地 ~/.tomc/memory.sqlite3。安装路径覆盖 Claude Code 插件、Codex 安装器、任意 MCP 客户端源码部署与 Python API。README 明确限制：不压缩客户端自身正在进行的会话，短历史收益有限，基于词匹配而非语义，且部分客户端未在真机验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 服务器形式接入 Claude Code/Codex/Cursor 等客户端
-- 只返回变更事实的最新值并附来源行，可离线复现检查
-- 本地存储 ~/.tomc/memory.sqlite3，支持逐条或全量删除
-- 提供 Python API（prepare_context，无依赖）与 tomc doctor 自检
+- 压缩历史时保留变更事实的最新值并附来源行，存疑值标记 STATE?
+- MCP server 接入 Claude Code、Codex、Cursor、TRAE、WorkBuddy 等客户端
+- 内置离线检查（144 题无模型调用，make reproduce 可复现）
+- 支持清华 PyPI 镜像与 uv 镜像应对大陆网络
 
 ## 适用场景
 
-- 换新会话时不用重复向 AI 助手解释项目背景
-- 长项目历史中让助手拿到决策的最新版本而非旧值
-- 在 Codex 与 Claude Code 之间迁移并保留已存笔记
+- 换新会话时让助手直接读取项目决策的最新版本，无需重复交代背景
+- 长历史对话传给模型前压缩输入以减少 token
+- 在 Codex 与 Claude Code 之间保留并延续任务记忆
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
+> L67: ```python
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8a884f3cc922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b4a86fef0f50` · [字段定义](../../DATASET.md)*

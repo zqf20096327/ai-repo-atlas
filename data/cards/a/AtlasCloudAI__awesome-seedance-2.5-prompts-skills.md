@@ -2,9 +2,9 @@
 
 ⭐ 303 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**Seedance 2.5 提示词库与可安装的视频生成 Agent Skill**
+**为视频创作者提供 Seedance 提示词库与提示词优化 Agent Skill**
 
-仓库包含两部分：一是 150 条按 33 类组织的 Seedance 2.5 视频提示词精选，每条保留分类、来源、作者、输入引用与预览视频（共 50 个预览）；二是可安装的 Agent Skill，将创意简报或已有提示词转为生产级提示词，按需用 Seedream 5.0 Pro 生成并审查分镜，再通过 Atlas Cloud 通道提交、轮询视频生成任务。安装方式为 npx skills add，含 Seedance 专用 Skill 与可独立使用的跨模型 Universal Video Prompt Skill。Seedance 2.5 尚未上线，默认执行模型为 Seedance 2.0。
+仓库包含两部分：一是 150 条按 33 类组织的 Seedance 视频提示词策展库，每条保留类别、来源平台、作者、出处链接与可用预览视频；二是可安装的 Agent Skill，将创意简报或已有提示词转为生产级 Seedance 提示词，按需生成 Seedream 5.0 Pro 分镜并自动审查，经 Atlas Cloud 通道提交生成并以相同 prediction ID 每 2 秒轮询任务。另含跨模型的 Universal Video Prompt Skill，将模型无关的提示词规格编译到实际可调用的视频模型。生成执行需 Atlas Cloud API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 150 条提示词、33 个分类、50 个真实预览视频，保留来源与作者信息
-- Agent Skill 提供提示词优化、分镜规划与自动质量审查流程
-- Universal Video Prompt Skill 支持同一简报跨视频模型编译
-- 支持 Skill、MCP、CLI/REST 三种执行通道，异步任务统一轮询防重复付费
+- 150 条提示词、33 个类别、50 个预览视频，保留出处与作者信息
+- Seedance 2.5 Skill：提示词优化、分镜规划与自动审查、生成执行回路
+- Universal Video Prompt Skill：一份模型无关规格编译到多个视频模型
+- 执行通道含 Atlas Cloud Skill、Atlas MCP 与 Atlas CLI/REST
 
 ## 适用场景
 
-- 查找并复用带预览效果的 Seedance 视频提示词
-- 在 Agent 对话中从创意简报生成视频成片
-- 同一份提示词规格在不同视频模型间迁移对比
+- 查找并复用带真实预览的 Seedance 视频提示词
+- 用 Agent Skill 把创意简报改写为生产级视频提示词
+- 多模型场景下编写可移植的视频提示词规格
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
 > L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
-> L60: - **Generate and review video:** use the best available Seedance model, submit through the selected Atlas Cloud cha
+> L82: **Universal Video Prompt Skill** writes one model-agnostic prompt spec and compiles it to whichever video model you
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `db2dd97a040b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `45f53654557f` · [字段定义](../../DATASET.md)*

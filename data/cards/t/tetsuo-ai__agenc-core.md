@@ -2,15 +2,15 @@
 
 ⭐ 150 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
 
-**终端编码 agent CLI：让任意模型规划、用工具并自检**
+**终端编码 agent 框架：任意模型规划、用工具、自查工作**
 
-AgenC Core 是终端内的编码 agent，也是 `agenc` CLI 的实现仓库。架构为 launcher→daemon→多客户端：交互式 React TUI、headless 单次模式、后台 agent 与多通道网关（Telegram/Discord/Slack/WebChat）都挂在同一 daemon 上。内置 Bash、文件读写编辑、apply_patch、浏览器自动化、MCP 客户端/服务端、子 agent 等工具，带权限模式、可选 OS 沙箱与预算限额执行。支持 17 个内置 provider，默认 grok；持久会话基于 SQLite 与 append-only 日志，可导出轨迹数据。安装用 curl 脚本或 npm；源码构建需 Node.js 与 cc。
+AgenC Core 是实现 `agenc` CLI 的开源框架，定位为终端里的编码 agent，宣称可配合任意模型提供方。进程模型为 launcher → 本地 daemon → 客户端（React TUI、headless 一次性模式、后台 agent、channel gateway）。内置 Bash、文件读写、apply_patch、web fetch、LSP、MCP、浏览器自动化等工具，提供预算限额、权限模式、可选 OS 沙箱与安全审计命令。默认 provider 为 grok，需用户自备 API key 或登录，无 AgenC 账号体系。MIT 许可，当前版本 0.19.38。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ AgenC Core 是终端内的编码 agent，也是 `agenc` CLI 的实现仓库。�
 
 ## 能力要点
 
-- 17 个内置 provider，默认 grok-4.6，支持 Grok OAuth 订阅登录
-- daemon 进程模型：TUI、headless、后台 agent、通道网关为多客户端
-- 内置工具含浏览器自动化（CDP+SSRF 代理）与 MCP 客户端/服务端
-- 预算限额执行、权限模式与可选 OS 沙箱（bubblewrap/Landlock/Seatbelt）
+- 17 个内置 provider，默认 grok，支持 OpenAI/Anthropic/DeepSeek/Ollama 等
+- daemon 进程模型：TUI、headless `agenc -p`、后台 agent、gateway 均为其客户端
+- 内置工具含 Bash、文件编辑、LSP、MCP 客户端/服务端与隔离 Chromium 浏览器工具
+- 预算限额、权限模式、bubblewrap/Landlock/Seatbelt 沙箱与安全审计命令
 
 ## 适用场景
 
-- 在终端里让 agent 定位并修复代码回归，跑测试到通过
-- 在脚本与 CI 中用 headless 模式执行一次性编码任务
-- 通过 Telegram/Discord/Slack 等通道远程跟进后台 agent
-- 用自带预算与权限控制运行长时自动化编码会话
+- 在终端里让 agent 查找并修复仓库中的回归问题并跑测试
+- 在脚本和 CI 中用 `agenc -p` 以 headless 方式执行任务
+- 通过 Telegram/Discord/Slack/WebChat 通道远程跟进后台 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: Our goal is to multiply model capability per dollar of inference. AgenC is an
 > L14: AgenC Core is a coding agent for your terminal. It works with any model
-> L94: - **17 built-in providers** — default provider **grok**; fresh-config session
+> L56: - **Daemon-backed process model** — launcher → daemon (`app-server`) → TUI /
+> L81: - **Built-in tools** — Bash, file read/write/edit, transactional `apply_patch`,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `024136afb4e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `723bdba8a7c3` · [字段定义](../../DATASET.md)*

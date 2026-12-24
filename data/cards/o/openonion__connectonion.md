@@ -2,9 +2,9 @@
 
 ⭐ 1,576 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
 
-**给 AI agent 一个统一命令行 co，接入邮件/浏览器/聊天等工具**
+**为 AI agent 提供统一命令行工具集的 CLI harness**
 
-ConnectOnion 提供单一命令行工具 co，将 Gmail、Outlook、已登录浏览器、文件、聊天应用、issue 追踪器等工具暴露给 AI agent 使用；agent 通过 --help 按需发现命令，凭据保存在本机，敏感写入需预览确认。附带 co rem 功能：将邮件与编码会话的上下文整理为本机 Markdown 笔记页并保持更新。支持从 Claude Code、Codex、Cursor 等 agent 调用，并提供 Python 框架用于构建自有 agent。co rem 的每日调度目前仅支持 macOS。
+ConnectOnion 提供单一命令行 `co`，让 AI agent 通过 shell 访问其运行所需的账号与工具：邮件/日历、聊天应用、浏览器与文件、任务/工单系统、商业服务等，覆盖 Gmail、Slack、Linear 等数十个服务。核心机制是 agent 通过 `--help` 按需发现工具，无需 MCP 服务器或插件；凭证保存在本机，写操作需 `--yes` 确认。附带的 co rem 模块将邮件与编码会话上下文整理为本机 Markdown 页面。安装依赖 uv/Python 3.11+，提供 Claude Code、Codex、Cursor 的使用指南。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ ConnectOnion 提供单一命令行工具 co，将 Gmail、Outlook、已登录浏
 
 ## 能力要点
 
-- 单命令行 co 聚合邮件、日历、浏览器、聊天、issue 等多类工具
-- agent 通过 --help 按需发现命令，帮助页即提示词
-- co rem 将邮件与编码会话上下文整理为本机链接 Markdown 页
-- 提供 co audit 对 CLI 帮助页做 agent 适配性评分
+- 单一命令行 `co` 聚合数十个服务的工具命令
+- agent 通过 `--help` 按需发现工具，帮助页含操作影响说明与示例
+- co rem 将邮件与编码会话上下文整理为本地链接的 Markdown 页面
+- 提供 Python 框架用于构建自己的 agent
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 直接读写我的邮箱、日历和 Slack
-- 在本地维护项目与联系人上下文供后续任务复用
-- 把 MCP 服务器的工具包装成命令行供 agent 调用
+- 让编码 agent（如 Codex/Claude Code）直接操作我的邮箱、日历和 Slack
+- 把邮件和编码会话的上下文沉淀成本地笔记，供后续任务复用
+- 不装 MCP 服务器，用 shell 命令给 agent 接入各种工具
 
 ## 场景标签
 
-`浏览器自动化` `知识库管理` `Agent 框架` · 领域:Agent 开发
+`浏览器自动化` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **The agent CLI harness. CLI is all you need.**
-> L20:  CLI as your harness. No MCP servers, adapters or glue: a CLI
-> L243: - **Every agent already has one.** Claude Code, Codex, Cursor and any agent you
+> L350: ConnectOnion is also a Python framework for building your own agents on the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `682698d912b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `84d8b2b54f2b` · [字段定义](../../DATASET.md)*

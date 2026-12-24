@@ -1,10 +1,10 @@
 # aru-labs/lossless-memory
 
-⭐ 176 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aru-labs/lossless-memory) · [官网](https://note.com/aru_log) · 个人维护
+⭐ 176 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aru-labs/lossless-memory) · [官网](https://note.com/aru_log) · 个人维护 · 中文 README
 
-**个人 AI 的本地无损长期记忆层：全量留痕、全量打时间戳**
+**个人 AI 的无损长期记忆层：不摘要、留全文、全加时间戳**
 
-面向单用户单机的 AI 助手长期记忆层：原始对话以七字段记录逐条写入按日 JSONL，SQLite FTS5 做精确检索、sqlite-vec 做语义兜底。核心机制是以时间为主轴的 Temporal Backbone——查询解析器先识别英文/日文相对时间短语与绝对日期缩小范围，再做词序排序，结果按时间序原样返回；另有 LLL 主题索引每轮注入模型上下文。明确不做摘要、无基准测试；支持两种导入格式（含 claude_code 转录），CPU 可运行，GPU 可选。开发当前暂停。
+本地的、基于文件的 AI 长期记忆层：对话逐轮转换为七字段记录存入每日 JSONL 原始日志，其上构建 SQLite FTS5 精确检索与 sqlite-vec 语义检索索引，全部索引以时间为第一轴（Temporal Backbone），可按"昨晚、关于预算"这类时间+词语组合查询并按时间序返回原文。另含 LLL 当前话题索引，用于每轮注入模型上下文；可导入 Claude Code、Codex 等会话日志。设计为单人单机使用，无服务器无云。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 原始对话全量保存，任何索引可从日志重建
-- 时间短语先缩范围再排序，结果带时间戳按时间序返回
-- LLL 当前话题索引每轮注入，上下文压缩后延续对话
-- SQLite FTS5 精确检索 + sqlite-vec 语义兜底，本地无服务器
+- 原始日志为唯一事实来源，不做任何摘要，索引可随时删除重建
+- 时间优先检索：时间短语先缩小范围，词语在范围内排序
+- SQLite FTS5（日英 bigram 分词）+ sqlite-vec 语义检索
+- 支持导入 Claude Code/Codex 会话为统一格式并回溯原文
 
 ## 适用场景
 
-- 让每日使用的个人 AI 助手记住原话与时间
-- 查询『上周二晚上我们决定了什么』这类带时间的对话
-- 在自有硬件上为长期陪伴型 AI 搭建记忆层
+- 给每天对话的同一个 AI 助手保存可回溯的完整对话历史
+- 按时间与措辞查找过去的对话并核对原文
+- 跨会话保持 AI 的话题与身份上下文（LLL 注入）
+- 本地导入整理 Claude Code/Codex 会话日志
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: - A local, file-based long-term memory layer: JSONL logs + SQLite (FTS5 for exact search, sqlite-vec for semantic s
-> L22: - A "current position" index (LLL) designed to be injected into the model's context on every turn.
+> L146: - A local, file-based long-term memory layer: JSONL logs + SQLite (FTS5 for exact search, sqlite-vec for semantic 
+> L129: **Lossless long-term memory for a personal AI — never summarize, keep every line, and put a timestamp on everythin
+> L43: COREGRAM is the system I use every day at home to bring AI agents from different companies together as a team. This
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `3cf3a4d7d229` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6b752a98264c` · [字段定义](../../DATASET.md)*

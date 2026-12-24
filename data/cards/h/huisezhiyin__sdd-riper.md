@@ -1,17 +1,17 @@
 # huisezhiyin/sdd-riper
 
-⭐ 342 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护 · 中文 README
+⭐ 342 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/huisezhiyin/sdd-riper) · 个人维护
 
-**面向 agentic coding 的轻量控制框架：人掌舵、模型推进、留存证据**
+**为 agentic coding 提供检查点、审批与验证的控制平面**
 
-仓库原生（repo-native）的 AI 编码代理控制框架（harness），以四个可复用技能组织：sdd-riper-one-light 与 sdd-riper-one 控制执行、检查点、验证与反向同步；codemap 为陌生代码生成代理可用的上下文索引；new-chat-ready 生成新会话交接与恢复包。硬性规则包括先复述任务、无规格不写码、无批准不执行、完成须以证据证明，并区分特征规格、项目记忆与系统级默认三层边界，默认不提交记忆与交接文件。适用于 Codex、Claude Code 等 agentic 编码环境，通过提示词引用技能而非独立安装。
+SDD-RIPER 是一个仓库原生的 AI 编码代理 harness，由四个 skill 组成：sdd-riper-one-light/sdd-riper-one 控制执行流程（检查点、最小规格、验证、反向同步），codemap 生成面向 agent 的代码索引，new-chat-ready 生成会话交接包并保护未提交改动。核心机制包括复述任务、无规格不写码、无审批不执行、以证据证明完成。面向使用 Codex、Claude Code 等 agentic 编码环境的开发者。以 MITNC-1.0 许可发布，其中附加 NO CLAUDE 条款。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 四个技能：轻量/严格两种控制协议、代码地形索引、新会话交接
-- 硬性规则：先复述、无规格不码、无批准不执行、完成须以证据证明
-- 规格/项目记忆/系统级默认三层边界划分与隐私提交规则
-- 多仓库工作协议：通过项目注册表分仓加载而非一次性摄取
+- 四条硬规则：复述优先、无规格不写码、无审批不执行、以证据完成
+- 四个 skill：轻量/严格执行控制、codemap 代码索引、new-chat-ready 交接包
+- 三层上下文边界：任务规格、项目知识、系统级默认（AGENTS.md）
+- 多仓库工作协议与项目记忆同步候选的隐私路由规则
 
 ## 适用场景
 
-- 在日常编码和重构中给强模型加检查点与审批控制
-- 接手陌生代码库时先生成 agent 可用的代码索引
-- 长任务跨会话交接与上下文压缩恢复
-- 高风险重构或需要审计痕迹的工作切换到严格协议
+- 日常编码、文档、bugfix 中用轻量 harness 控制 agent 行为
+- 高风险多文件重构时切换到带 RIPER 门的严格协议
+- 接手陌生代码库时先建 codemap 地形索引再改码
+- 长停顿或换会话前生成交接包并保护脏工作区
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: SDD-RIPER is a small, repo-native harness for that control problem. It is not a magic prompt and it is not heavywei
-> L69: For Codex, Claude Code, and other agentic coding environments, the smallest useful repo layout is:
-> L90: read context -> restate goal and risk -> checkpoint -> execute -> validate -> reverse sync
+> L13: SDD-RIPER is a small, repo-native harness for that control problem. It is not a magic prompt and it is not heavywei
+> L25: - `sdd-riper-one-light` and `sdd-riper-one` control execution, checkpoints, validation, and reverse sync.
+> L71: For Codex, Claude Code, and other agentic coding environments, the smallest useful repo layout is:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d2fb044a5604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `baa95514a056` · [字段定义](../../DATASET.md)*

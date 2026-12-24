@@ -2,9 +2,9 @@
 
 ⭐ 1,493 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/coollabsio/jean) · [官网](https://jean.build) · 个人维护
 
-**AI agent 的开发环境：多 CLI 并行各占 git worktree**
+**给 AI agent 提供并行开发环境：git worktree 隔离多任务**
 
-Jean 将多个 agent CLI（Claude Code、Codex、Cursor、OpenCode 等）整合进统一工作区：每个任务分配独立 git worktree，agent 可并行运行，git 操作、代码评审、终端与 GitHub/Linear/Sentry 集成在同一流程内完成。它复用用户已安装的 CLI 与订阅，在用户自控的机器上运行。提供 macOS/Windows/Linux 桌面应用、无头 Linux 服务器模式、浏览器/手机 Web 访问与 iOS 应用；Linux 需 WebKitGTK 4.1，Windows 需 WebView2 Runtime。
+Jean 是一个面向 AI agent 的开发环境：为每个任务分配独立的 git worktree，使多个 agent CLI（Claude、Codex、Cursor、OpenCode 等）在用户自有机器上并行运行，并将 git、代码评审、终端与 GitHub/Linear/Sentry 集成整合进同一工作流。它复用用户已安装的 agent CLI 与订阅，提供桌面应用（macOS/Windows/Linux）、Linux 无头服务器、Docker 镜像、iOS 应用与浏览器/手机 Web 访问；远程访问建议配合 Tailscale，不暴露公网。核心维护者为个人。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Jean 将多个 agent CLI（Claude Code、Codex、Cursor、OpenCode 等）整合�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@ Jean 将多个 agent CLI（Claude Code、Codex、Cursor、OpenCode 等）整合�
 
 ## 能力要点
 
-- 多个 AI agent 并行运行，各占独立 git worktree
-- Magic commands：代码评审、commit 信息、PR、冲突解决、issue 调查
-- 桌面应用 + 无头 Linux 服务器 + 浏览器/手机 Web 访问 + iOS 应用
-- GitHub、Linear、Sentry、CodeRabbit 集成
+- 每个任务一个 git worktree，多个 agent CLI 并行运行
+- 集成 GitHub、Linear、Sentry、CodeRabbit，含 diff 行内评论评审
+- 桌面应用 + 无头 Linux 服务器 + Docker 镜像 + iOS 应用多种形态
+- Magic commands：代码评审、提交信息、PR、冲突解决
 
 ## 适用场景
 
-- 同时开多个 agent 会话并行处理不同任务
-- 从一个 GitHub issue/PR 或 Linear/Sentry 条目发起 agent 会话
-- 在自有 Linux 服务器上跑 agent，从手机或浏览器远程访问
+- 同时让多个 AI agent 在不同 worktree 里并行处理多个任务
+- 在 Linux 服务器上跑无头 agent 环境，从手机或浏览器接入
+- 从 GitHub issue 或 PR 直接启动 agent 会话并跟踪评审
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Jean 将多个 agent CLI（Claude Code、Codex、Cursor、OpenCode 等）整合�
 
 > L5: A dev environment for AI agents. Run Claude, Codex, Cursor, OpenCode, Pi, Command Code, Grok, Kimi Code, and more in
 > L11: Jean is an opinionated AI agent workspace: every task gets its own git worktree, agents run in parallel, and git, r
-> L33: - Run many AI agents in parallel, each in its own git worktree
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a64735d968a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2157fbc1e60d` · [字段定义](../../DATASET.md)*

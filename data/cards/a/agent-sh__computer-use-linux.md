@@ -2,9 +2,9 @@
 
 ⭐ 1,138 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agent-sh/computer-use-linux) · 组织维护
 
-**给 Linux 上的 AI agent 提供桌面控制的 MCP 服务器与 CLI**
+**让 AI Agent 通过 MCP/CLI 结构化控制 Linux 桌面的工具**
 
-Rust 编写的 MCP 服务器与 CLI，使 AI agent 获得对本地 Linux 桌面的结构化控制：读取语义 AT-SPI 无障碍树、截屏、按合成器感知方式定位窗口、合成 Wayland/X11 输入，并在操作后单轮返回验证截图与树。支持 GNOME、KDE Plasma、Hyprland、niri、COSMIC、i3、Sway、labwc 等 wlroots 合成器及 X11/EWMH。提供 doctor 就绪报告与 setup 命令，经 npm、cargo、源码脚本及 Claude Code/Codex/Pi 等插件通道安装。
+Rust 编写的 MCP 服务器与 CLI，为 AI Agent 提供本地 Linux 桌面的结构化控制：语义 AT-SPI 无障碍树、受限截图、按合成器适配的窗口定位、Wayland/X11 输入合成，以及单次往返的动作后校验。支持 GNOME、KDE Plasma、Hyprland、niri、COSMIC、i3、Sway、labwc 等 wlroots 合成器与 X11。提供诊断 doctor 命令输出 JSON 就绪报告；预编译 x86_64/aarch64 二进制，要求 glibc 2.28 以上。该 crate 从 codex-desktop-linux 提取而来。
 
 ## 筛选速览
 
@@ -13,31 +13,30 @@ Rust 编写的 MCP 服务器与 CLI，使 AI agent 获得对本地 Linux 桌面�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 以 MCP 服务器/CLI 形式提供桌面观察与输入合成工具（截图、点击、拖拽、滚动、键入、语义动作）
-- compositor 感知的窗口定位：按序尝试 GNOME Shell 扩展、KWin DBus、hyprctl、niri IPC、i3 IPC、EWMH 等多个后端
-- 语义选择器（role/name/text/states）优先，像素坐标作为备选；变更类工具同轮返回操作后截图
-- doctor 输出结构化 JSON 就绪报告，含平台、portal、无障碍、窗口、输入与阻塞项
+- 语义选择器（role/name/text/states）优先的点击与操作，像素坐标兜底
+- compositor 感知窗口定位：GNOME 扩展、KWin DBus、hyprctl、niri IPC、i3 IPC 等多后端
+- 点击穿透的活动指示层，截图时自动隐藏
+- doctor 命令输出结构化 JSON 就绪报告与阻塞项
 
 ## 适用场景
 
-- 让 MCP 客户端（Claude Code、Codex CLI、Pi 等）操作 Linux 桌面应用
-- 在 Wayland 合成器上为 agent 提供可用的输入与截屏通道
-- 通过语义无障碍树让 agent 点击控件而非依赖坐标猜测
+- 让 Claude Code/Codex 等 Agent 通过 MCP 操作本地 Linux 桌面
+- 在 Wayland 会话中为 Agent 提供窗口定位与输入能力
+- 在隔离桌面环境中运行 Agent 自动化任务
 
 ## 场景标签
 
-`GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L2:  Native Linux desktop control for AI agents over MCP, Pi native tools, and CLI.
 > L15: `computer-use-linux` gives AI agents real, structured control of a local Linux desktop: semantic AT-SPI accessibili
 > L47: `computer-use-linux` is a Rust MCP server and CLI for Linux desktop control. It ships three binaries: the main `com
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ddf8b8a40b91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `383d070a236d` · [字段定义](../../DATASET.md)*

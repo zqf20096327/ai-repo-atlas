@@ -2,9 +2,9 @@
 
 ⭐ 178 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mlx-node/mlx-node) · [官网](https://portato.si) · 组织维护
 
-**从 Node.js 运行本地 MLX 模型的引擎：CLI、HTTP 服务器与 TypeScript 包**
+**在 Apple Silicon 上用 Node.js 运行本地 MLX 模型的引擎**
 
-mlx-node 是在 Node.js 中运行 MLX 模型的原生引擎与库集合：提供 `mlx` CLI（下载/转换/服务/训练）、HTTP 服务器（OpenAI Responses 与 Anthropic Messages API）及 10 个 @mlx-node 包，覆盖对话、OCR、语音识别、语音合成、重排序、PII 掩码与 GRPO/SFT 训练。原生层为 Rust/C++，运行时无需 Python。主要面向 Apple Silicon + Metal；Linux/Windows ARM64 的 CUDA 推理为预览。版本 0.0.x，API 可能在版本间变化。
+mlx-node 提供在 Node.js 中运行 MLX 模型的能力，包含 CLI、HTTP 服务器与十个 TypeScript 包，原生层为 Rust/C++，运行时不需要 Python。主要面向 Apple Silicon + Metal，NVIDIA CUDA（Linux/Windows ARM64）为推理预览。服务器兼容 OpenAI Responses API 与 Anthropic Messages API；覆盖聊天、OCR、语音识别、语音合成、重排、PII 脱敏与 GRPO/SFT 训练。版本 0.0.x，API 可能在版本间变更。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ mlx-node 是在 Node.js 中运行 MLX 模型的原生引擎与库集合：提供
 
 ## 能力要点
 
-- CLI + HTTP 服务器 + 10 个 TypeScript 包共用一个原生引擎，运行时无需 Python
-- 服务器提供 OpenAI Responses 与 Anthropic Messages 两种 API 及重排序、音频路由
-- 支持 GGUF 直接加载、推测解码与多会话并发批处理、重启后磁盘缓存恢复
-- 附 GRPO/SFT 训练包 @mlx-node/trl（Apple Silicon）
+- CLI、HTTP 服务器与十个 @mlx-node TypeScript 包共用一个原生引擎
+- 服务器兼容 OpenAI Responses API 与 Anthropic Messages API
+- 支持 OCR（PaddleOCR-VL）、ASR/TTS（Qwen3-ASR/TTS）、重排与 GRPO/SFT 训练
+- Portato 桌面应用捆绑引擎，含聊天、编码 agent、浏览器操作与 iPhone 配套端
 
 ## 适用场景
 
-- 在 Mac 上本地跑模型做聊天、OCR、语音与重排序
-- 本地 HTTP 服务器给应用提供 OpenAI/Anthropic 兼容接口
-- 在 Apple Silicon 上对 Qwen3 系列做 GRPO/SFT 训练
-- 用 Portato 桌面端进行本地模型的聊天与编码代理工作
+- 在 Mac 本地运行聊天模型并提供 API 服务
+- 在 Node.js 应用中集成本地模型的对话、工具调用与嵌入
+- 在 Apple Silicon 上做 GRPO/SFT 微调训练
+- 本地处理 OCR、语音转写、语音合成与 PII 脱敏
 
 ## 场景标签
 
-`语音合成` `语音识别` `OCR` `强化学习` · 领域:内容生成
+`推理引擎` `语音识别` `语音合成` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L13:  Run MLX models from Node.js: a CLI, an HTTP server and TypeScript packages on one native engine.
 > L15: The public APIs are TypeScript. The native layer is Rust and C++ on top of MLX, and nothing needs Python at runtime
-> L80: `mlx serve` starts the same server. It speaks the OpenAI Responses API (`POST /v1/responses`) and the Anthropic Mes
+> L6:  built on mlx-node, the open source engine and libraries in this repository.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8e9b3c043324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ad87d59963cb` · [字段定义](../../DATASET.md)*

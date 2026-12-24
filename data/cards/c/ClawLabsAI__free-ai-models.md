@@ -2,9 +2,9 @@
 
 ⭐ 330 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**每日更新的免费 LLM API 清单：按质量评分排名并标注数据用途**
+**每日更新的免费 LLM API 排名清单，附 OpenRouter 数据字段**
 
-收录当前可用的免费 AI 模型（免费 LLM API），每日由仓库内的评分脚本重新排名；评分基于公开 benchmark 指数与 LM Arena 评分的混合公式（55/45），无测量数据时按模型家族或参数规模折算。每行标注服务方是否可能用用户 prompt 训练、保留时长、上下文窗口、是否支持工具调用及当日可用状态。数据以 models.json 输出并保留每日快照，可用 curl/jq/Python 读取。附各免费服务商的 base URL、限额与条款对照表。
+以仓库形式维护的免费 AI 模型清单：每日重新生成 data/models.json 与历史快照，对 15 个免费聊天模型按公开评分排序（Artificial Analysis 指数与 LM Arena 评分按 55/45 混合，缺失时按家族/规模估算并封顶）。每行标注服务方是否可能用用户提示词训练及其保留时长、上下文窗口、工具调用、模态与退役日期，另附 Groq、Google AI Studio、Cloudflare、Cerebras 等免费额度表。评分方法为可读可重跑的 score.js，无 key 即可读取，仅采集官方公开 API。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- models.json 每日再生，含评分输入与每日快照，可直接以 JSON 读取
-- 标注每个免费端点的服务方数据政策（是否用 prompt 训练、保留时长）
-- 评分方法为可读可重跑的纯函数脚本，权重可自行修改后提交
-- 附 OpenRouter/Groq/Google AI Studio 等服务商的限额与条款对照表
+- 每日重生成 data/models.json，含每日快照与评分全部输入
+- 标注每个免费端点服务方的训练/保留政策与退役日期
+- 评分方法为无网络、无时钟的 score.js，可改权重重跑并提 PR
+- id 采用 OpenRouter id，可直接用于 OpenAI SDK、LiteLLM 等工具
 
 ## 适用场景
 
-- 为项目挑选当前可用的免费 LLM API 并比较限额与数据政策
-- 以 JSON 数据方式在脚本中自动选取当日最佳免费模型
-- 避免把客户数据发给会用 prompt 训练的服务方
+- 查找当前可用的免费 LLM API 及其额度限制
+- 发送客户数据前核对服务方是否会用提示词训练
+- 基于 models.json 编程筛选支持工具且不训练的模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L10: **A daily-updated list of every free AI model (free LLM API) available right now,
 > L26: - **It is data, not just a page.** `data/models.json` is
-> L34: > Last updated: **Tue, 22 Dec 2026 11:08:26 UTC** · 15 free chat models · ranked by the open score in this repo · f
+> L34: > Last updated: **Wed, 23 Dec 2026 11:15:15 UTC** · 15 free chat models · ranked by the open score in this repo · f
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4441a1784ee7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc025017e476` · [字段定义](../../DATASET.md)*

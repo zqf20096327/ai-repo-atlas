@@ -1,10 +1,10 @@
 # PyModel/antigravity-mcp
 
-⭐ 170 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 组织维护
+⭐ 170 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PyModel/antigravity-mcp) · [官网](https://github.com/PyModel/antigravity-mcp#install) · 个人维护
 
-**MCP 桥接：让编码 agent 通过 Antigravity CLI 委派任务给 Gemini 模型**
+**把 Pi/OpenCode/Codex/Claude Code 等编码代理接入 Antigravity 模型的 MCP 桥**
 
-一个 MCP stdio 服务器，将 Pi、OpenCode、Codex、Claude Code 等本地宿主连接到 Antigravity CLI（agy），把研究、代码审查、实现类任务委派给账户库存中的 Gemini 4 系列等模型。机制包括：模型 ID 针对实时 `agy models` 清单解析、会话保持与 follow_up 续聊、用量上报与部分失败诊断、输出字符上限。要求 macOS/Linux（Windows 实验性）、Node.js 20+、已认证的 agy 1.5.22+。为独立维护的 Antigravity 集成，模型可用性与计费随 Google 账户计划而定。
+一个 MCP stdio 服务器，让支持本地 MCP 的编码代理客户端通过已认证的 Antigravity CLI（agy）调用 Gemini 4 Neon 等模型执行研究、代码评审与实现任务。机制包括：模型 ID 解析到账号实时库存、会话保持与 follow_up 续聊、用量与部分失败上报、AGY_MAX_OUTPUT_CHARS 截断输出、AGY_DEFAULT_MODEL 自动选择或 set_model 固定。要求 macOS/Linux、Node.js 20+ 与已认证的 agy（建议 1.5.22+），Windows 为实验性。独立维护的集成，非 Google 官方。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP stdio 将四个编码 agent 宿主接入 Antigravity 模型
-- 模型路由：Gemini 4 优先、legacy 回退链，或 set_model 固定变体
-- 会话保持与 follow_up 续聊，返回用量与未完成结果诊断
-- 提供 Claude Code 原生插件与 /agy 实时监视面板
+- 通过 agy CLI 将四个编码代理客户端桥接到 Antigravity 模型
+- 模型 ID 实时解析、可保存的 set_model 固定与 Gemini 4 优先的自动路由链
+- 可恢复会话（follow_up）与用量/部分失败诊断上报
+- Claude Code 原生插件一键安装并带 /agy 实时监控面板
 
 ## 适用场景
 
-- 在 Claude Code / Codex 等宿主中把子任务委派给 Gemini 模型
-- 利用订阅计划内的 Antigravity 模型库存执行代码审查与研究
-- 需要跨多次对话保留上下文的长任务委派
+- 在 Claude Code/Codex 等代理中把部分任务委派给 Gemini 模型
+- 按订阅计划与实时库存选择可用的 Antigravity 模型档位
+- 在多个客户端间保持可续接的委派会话
 
 ## 场景标签
 
-`模型网关` `代码审查` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: **Connect your coding agent to Antigravity models for research, code review, and implementation.** Use Pi, OpenCode
-> L18: Choose Gemini 4 Neon or another model in your account's live inventory. The bridge resolves model IDs, preserves co
-> L112: 2. Antigravity MCP resolves the selected model against `agy models` and runs the task in an AGY conversation.
+> L109:  Pi, OpenCode, Codex, or Claude Code connects through Antigravity MCP to an available AGY model such as Gemini 4 N
+> L141: - macOS or Linux, with a coding-agent host that supports local MCP stdio (serves **MCP `2026-07-28`** with `server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `78ba0ff27a8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `64e42778749f` · [字段定义](../../DATASET.md)*

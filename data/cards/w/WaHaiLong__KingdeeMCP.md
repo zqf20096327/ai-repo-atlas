@@ -2,9 +2,9 @@
 
 ⭐ 174 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/WaHaiLong/KingdeeMCP) · [官网](https://wahailong.github.io/KingdeeMCP/) · 个人维护 · 中文 README
 
-**金蝶云星空 ERP 的 MCP 服务端，AI 助手自然语言操作 ERP**
+**让 Claude/Cursor 等 AI 助手自然语言操作金蝶云星空 ERP 的 MCP 服务端**
 
-面向金蝶云星空 ERP 的 MCP 服务端，通过账号密码（ValidateUser）认证连接公有云或私有云，提供 101 个工具覆盖 17 个业务域（采购、销售、库存、生产、成本、固定资产、审计、附件、财务报表等），支持元数据动态查询与本地缓存、可选的 SQL Server 表结构探查，以及基于 FastMCP 的自定义工具扩展。供使用 Claude Desktop、Cursor、Windsurf、Cline 等 MCP 兼容客户端的企业实施人员、业务人员和开发者接入。支持 stdio/SSE/Streamable HTTP 三种传输方式与 Docker 部署。
+Kingdee MCP Server 是金蝶云星空 ERP 的 MCP 服务端，提供 102 个工具覆盖生产、成本、资产、采购、销售、库存、财务、附件等 17 个业务域，供 Claude、Cursor、Windsurf、Cline 等 MCP 客户端通过自然语言调用金蝶 WebAPI 完成查询与单据写操作。认证采用账号密码（ValidateUser）登录，兼容公有云与私有云，支持 AD 域账号；默认 stdio 运行，可切 SSE/Streamable HTTP 远程部署，提供 Docker 镜像与 compose 配置。注意 0.2.0 起废弃旧 AppID/AppSecret 登录方式；SQL Server 探查工具为可选项，容器内需另装 msodbcsql18 驱动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 101 个工具覆盖 17 个业务域的单据查询、新建、提交、审核、下推等操作
-- 支持 Claude Desktop、Cursor、Windsurf、Cline、OpenClaw 等 MCP 客户端
-- 提供 stdio/SSE/Streamable HTTP 三种传输模式与 Docker 部署
-- 元数据动态查询与本地缓存，附带 4 个 SQL Server 探查工具（可选配置）
+- 102 个 MCP 工具覆盖采购/销售/库存/财务等 17 大业务域
+- 账号密码（ValidateUser）认证，兼容公有云与私有云，支持 AD 域账号
+- 支持 stdio/SSE/Streamable HTTP 三种传输模式与 Docker 部署
+- 元数据动态查询与本地缓存，基于 FastMCP 框架可扩展自定义工具
 
 ## 适用场景
 
-- 实施阶段用自然语言快速查询和核查金蝶单据数据
-- 业务人员在聊天客户端里自助查询库存、订单、收款单
-- 通过微信/WhatsApp/Telegram 借助 OpenClaw 操作金蝶
-- 批量提交、审核单据，替代重复手工操作
+- 业务人员用自然语言自助查询采购订单、库存与财务报表
+- 批量提交、审核、下推单据，替代重复手工操作
+- 实施阶段快速核查配置数据与客户演示
+- 通过微信/WhatsApp/Telegram 经 OpenClaw 操作金蝶 ERP
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L11: **Kingdee MCP Server** 是金蝶云星空（Kingdee Cloud Star）ERP 的 MCP（Model Context Protocol） 服务端，让 Claude、Cursor、Windsurf、Cli
-> L58: - **101 个工具**：覆盖生产、成本、资产、审计、采购、销售、库存、单据附件、财务、委外加工、财务报表等 17 大业务域
-> L66: - **易于扩展**：基于 FastMCP 框架，轻松添加自定义工具
+> L58: - **102 个工具**：覆盖生产、成本、资产、审计、采购、销售、库存、单据附件、财务、委外加工、财务报表等 17 大业务域
+> L64: - **安全认证**：采用金蝶官方 WebAPI 认证，账号密码(ValidateUser)登录，兼容公有云和私有云，无第三方应用授权
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `cbb4982af8c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `904ca25af567` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # SeekStorm/SeekStorm
 
-⭐ 1,945 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 组织维护
+⭐ 1,945 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SeekStorm/SeekStorm) · [官网](https://seekstorm.com) · 个人维护
 
-**Rust 实现的向量与词法混合搜索库及多租户搜索服务器**
+**Rust 混合搜索引擎：词法+向量检索的库/多租户服务器**
 
-用 Rust 编写的进程内搜索库与多租户搜索服务器，提供词法（BM25F）、向量（IVF ANN）与混合搜索（RRF 融合），支持过滤、分面、地理搜索、纠错与实时索引。可嵌入应用作为库、以 REST API 服务器运行，或通过内置 MCP server 供 AI agent 与 RAG 检索。支持 CSV/JSON/NDJSON/PDF 数据摄入，附带内嵌 Web UI 与多语言客户端 SDK，Apache 2.0 许可，2020 年起用于生产。
+用 Rust 实现的搜索引擎，以三种形态提供：进程内库、多租户 REST 服务器、面向 AI agent 的 MCP 服务器。检索侧包含倒排索引（BM25F 排名、6 种分词器、39 种语言词干化）与 IVF 向量索引（多向量、量化、RRF 融合），两者可按查询选择或混合。文档索引后立即可搜索，支持字段过滤、分面、地理邻近、容错补全。服务器提供内嵌 Web UI、CSV/JSON/NDJSON/PDF 摄取与多种语言 SDK，Docker 镜像可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 双引擎架构：倒排索引与 IVF ANN 索引，支持逐查询选择词法/向量/混合模式（RRF 融合）
-- 真实时索引：文档在 commit 前后即可被搜索，无 segment 合并
-- 内置 MCP server，向 AI agent 暴露搜索、索引与文档摄入工具
-- 6 种分词器含中文分词，39 种语言词干化，SIMD 加速（AVX2/NEON）
+- 词法、向量、混合三种查询模式，RRF 融合，过滤与分面在向量搜索期间生效
+- 内嵌 Model2Vec 推理生成嵌入，或导入外部嵌入；F32/I8 与量化
+- 内置 MCP 服务器，将词法/向量/混合搜索作为 agent 工具暴露
+- 同一二进制索引在库、服务器、云端通用，无需重建索引
 
 ## 适用场景
 
-- 为应用或网站搭建支持分面、纠错与即时搜索的站内搜索
-- 为 RAG 与 agent 提供经 MCP 的混合检索
-- 对本地 JSON/CSV/NDJSON/PDF 数据建索引并搜索
-- 以库形式嵌入应用，无需运行独立服务器
+- 为应用或网站搭建带分面、容错、即时搜索的产品/站点搜索
+- 通过 MCP 为 RAG 与 agent 提供检索工具
+- 对自有 JSON/CSV/NDJSON/PDF 数据建搜索
+- 以库形式嵌入应用内部，无需独立服务器进程
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4: Embed as a library, run as a multi-tenant server, or give your agents search via MCP.
+> L3: Sub-millisecond lexical, vector &amp; hybrid search in Rust.
 > L48: |🤖 **Agent-ready**|Built-in MCP server for RAG and agentic search.|
-> L95: * MCP server for agentic search
+> L204: * **RAG and agent retrieval**: hybrid search over MCP, searchable the moment a document is indexed.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `fb5b0cc506c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ae3563178b1b` · [字段定义](../../DATASET.md)*

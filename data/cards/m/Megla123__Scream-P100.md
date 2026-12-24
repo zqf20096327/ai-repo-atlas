@@ -2,9 +2,9 @@
 
 ⭐ 162 · Cuda · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两张旧 Tesla P100 上运行大模型的推理引擎集合**
+**在两块旧 Tesla P100 上本地运行大型 MoE/稠密模型的推理引擎集合**
 
-Scream P100 是一组为 Tesla P100 16 GB 编写的 LLM 推理引擎集合：六个引擎中五个从零编写（q4e、ink2、mg、m5n、engine-hy4），另一个是 Strata 分层引擎的 P100 移植版，用于运行 Qwen4-35B-A3B、Inkling 2 Mini、Muse Glimmer 1.5、Mistral 5 Nano 等 MoE 与稠密模型，并提供 OpenAI 兼容 API、多路并发会话、最长 1M 上下文。面向用旧数据中心 GPU 做本地推理的用户，依赖 CUDA 12，提供 build.sh/setup.sh/run.sh 一键脚本与调优/基准工具。MIT 许可。
+针对两块 Tesla P100 16 GB GPU 的本地 LLM 推理项目，包含七个推理引擎（六个自研，如 q4e、ink2、mg、m5n、ds4），分别运行 Qwen4-35B-A3B、Inkling 2 Mini、Muse Glimmer 1.5、Mistral 5 Nano、DeepSeek V4 Flash 等模型。提供 OpenAI 兼容 API、图片与工具调用支持、最高约 78 万-100 万 token 上下文、最多四路并发对话，附 build.sh/setup.sh/run.sh 一键部署脚本及调优/基准测试工具。README 中的速度数据均标注 KL 散度对照值（多与 llama.cpp 对照）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Scream P100 是一组为 Tesla P100 16 GB 编写的 LLM 推理引擎集合：六
 
 ## 能力要点
 
-- 六个引擎，其中五个为 P100 从零编写，strata-split-2 为 Strata 引擎移植
-- 提供 OpenAI 兼容 API，支持图片输入、工具调用与最多四路并发会话
-- 可选功率开关（Q4E_READ_POWER 等），默认不更改显卡功率限制
-- 附 tune/check.py、tune/tune.py、bench/bench.py 调优与基准测试工具
+- 七个推理引擎，其中六个从零编写，面向 P100 (sm_60) 等 Maxwell/Pascal 架构卡
+- OpenAI 兼容 API，支持图片、工具调用与最多四路并发对话
+- 提供 tune/check.py、tune/tune.py、bench/bench.py 调优与基准测试工具
+- 默认无损优化，所有有损开关默认关闭，功耗提升为显式 opt-in
 
 ## 适用场景
 
-- 用两张旧 Tesla P100 本地运行 30B-145B 级别的 MoE 与稠密模型
-- 通过 OpenAI 兼容 API 在本机同时服务多个聊天会话
-- 在其他 Maxwell/Pascal/Kepler 老卡（M40/P40/P5000/K6000）上寻找可用推理构建
+- 在退役的 Tesla P100/M40/P40 等老卡上本地运行大参数 MoE 模型
+- 通过 OpenAI 兼容 API 在本地部署多路并发对话服务
+- 针对自己的 GPU 配置测量并调优推理开关参数
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: **Big MoE and dense models on two retired Tesla P100s. Loud fans, fast tokens.**
-> L20:  - Five of the six engines are written from scratch:
-> L40:  - an OpenAI-compatible API, pictures and tool calls;
+> L12: API: OpenAI-compatible
+> L44:  - an OpenAI-compatible API, pictures and tool calls;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0cbe5d5a0651` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `69e99245b431` · [字段定义](../../DATASET.md)*

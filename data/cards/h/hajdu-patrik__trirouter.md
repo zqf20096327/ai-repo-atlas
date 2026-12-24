@@ -2,9 +2,9 @@
 
 ⭐ 126 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hajdu-patrik/trirouter) · [官网](https://trirouter.vercel.app) · 个人维护
 
-**为 Claude Code、Codex、Antigravity 提供逐请求提示路由与多智能体编排**
+**为 Claude Code/Codex/Antigravity 提供提示词路由与代理编排的 Python 工具**
 
-一个运行在每次提示发出之前的路由层：对单个请求决定使用哪个模型与推理档位、允许多少个并行辅助智能体（严格 token 预算）、匹配哪个技能（三方共享的 ~/.skills 目录）、回答语言，并在请求不可逆时要求先确认，同时保护进行中的工作不被中断。模型与档位通过生成的 worker agent 强制执行而非建议。决策可由 JEV（配置 TypeSafe token 或 OpenRouter key）驱动，无 key 时回退到内置本地分类器开箱即用。纯 Python 标准库实现，提供 CLI 与 pytest 评测套件。
+trirouter 以 hook/MCP 方式嵌入 Claude Code、OpenAI Codex 与 Google Antigravity 三个工具，在每条提示词发送前决定所用模型与推理档位、并行代理数量（严格令牌预算）、匹配的共享技能（~/.skills）、是否需确认不可逆操作及回答语言；保护进行中的工作不被后续提示打断。路由决策来自 JEV（TypeSafe）云服务，无 key 时回退到内置本地分类器。因 hook 无法切换运行中模型，工具为每个（模型，档位）组合生成 worker 代理并由路由器分派。仅依赖 Python 标准库，需 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 对每个请求路由模型、推理档位、并行智能体数与回答语言
-- 通过 hooks 与 MCP 工具接入 Claude Code、Codex、Antigravity 的 CLI/桌面/远程表面
-- ~/.skills 共享技能目录，SkillSpector 扫描第三方技能并隔离可疑项
-- 无 JEV key 时内置本地分类器，开箱即用
+- 在三个工具（CLI/桌面/远程）中统一拦截并路由每条提示词
+- JEV 云路由或内置本地分类器双后端，开箱即用
+- 为每个（模型，档位）生成 worker 代理以强制执行模型选择
+- SkillSpector 扫描第三方技能并支持隔离区管理
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Antigravity 三个工具间统一控制模型选择与成本
-- 限制并行智能体数量以守住 token 预算
-- 在多个工具间共享同一份技能目录
-- 从脚本获取单个提示的路由决策（trirouter route --json）
+- 在 Claude Code、Codex、Antigravity 间统一管理模型选择与成本
+- 限制每条提示词的并行代理数量以控制令牌预算
+- 在多个工具间共享同一技能文件夹
+- 通过手机远程控制本机的编码会话
 
 ## 场景标签
 
-`多智能体` `模型网关` · 领域:Agent 开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: **trirouter** runs before every prompt you send to Claude Code, OpenAI Codex or Google Antigravity –
-> L21: TypeSafe token or an OpenRouter key; without one a built-in local classifier decides, so everything works out
 > L78: **Model and effort are enforced, not suggested.** No tool lets a hook switch the running model, so trirouter
+> L96: **Skills.** `~/.skills` is the one skill folder: Claude Code and Codex see it through per-skill links, Antigravity
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `47ec56d22cf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4f360a549207` · [字段定义](../../DATASET.md)*

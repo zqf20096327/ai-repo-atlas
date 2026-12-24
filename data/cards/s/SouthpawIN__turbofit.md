@@ -2,9 +2,9 @@
 
 ⭐ 141 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SouthpawIN/turbofit) · 个人维护
 
-**Hermes Agent 的本地推理插件：按硬件自动选型并驻留模型**
+**为 Hermes Agent 提供本地推理的自适应模型供给插件**
 
-TurboFit 是 Hermes Agent 的本地推理 provider：扫描机器硬件，从目录中挑选能放下的模型下载并驻留，在游戏、渲染等程序需要 GPU 时按 context→模型类→整模型的顺序逐级让出，压力消失后自动恢复。本体是多引擎协调层，实际服务可落在 llama.cpp、vLLM、Strata 等运行时；支持自定义 fallback chain 文件、通过 Tailscale Serve 向 tailnet 发布端点，并提供三表盘仪表盘与 shell/会话命令。含 4 GB 到 48 GB 及纯 RAM 各档实测数据。
+TurboFit 是 Hermes Agent 的本地推理 provider：扫描本机硬件，按"适配梯"自动选择并下载能装下的模型，常驻运行并在 GPU 压力出现时逐级让出（上下文→模型档位→整模型），压力消失后自动恢复。核心机制包括多引擎协调（llama.cpp/vLLM/Strata 等运行时）、fallback chain 可由用户自定义、Tailscale Serve 默认发布节点端点、以及按实测吞吐排布的上下文阶梯（64K 至 1M）。以 Hermes 插件形式安装，也支持源码方式。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@ TurboFit 是 Hermes Agent 的本地推理 provider：扫描机器硬件，从目
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 扫描硬件自动挑选、下载并驻留本地模型，GPU 被占用时分级让出
-- 多引擎协调：llama.cpp / vLLM / Strata / MLX / ROCm 平台映射
-- fallback chain 可自定义文件，支持指向其他 TurboFit 节点 endpoint
-- 经 Tailscale Serve 默认向 tailnet 发布，可 publish_tailnet: false 关闭
+- 扫描硬件自动选型并常驻，压力出现时逐级退避、空闲时自动恢复
+- 多引擎协调：llama.cpp、vLLM、Strata、媒体运行时，非单一 wrapper
+- fallback chain 支持 JSON 自定义，可指向本机模型或其它 TurboFit 节点
+- 上下文阶梯按实测样本排布，冷启动吞吐单独记录为 cold_tps
 
 ## 适用场景
 
-- 在本地硬件上为 Hermes Agent 自动配置可运行的模型推理
-- 多台机器通过 tailnet 共享彼此的本地模型端点
-- 按显存/内存档位选择模型与上下文窗口档（64K–1M 阶梯）
+- 在 Hermes Agent 中接入本地模型推理而无需手动调参
+- 让本地 LLM 与游戏/渲染等 GPU 任务共存并自动切换
+- 组建多机共享模型服务的 tailnet 节点
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `c9e07f09e8bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `1e96f0bfb28a` · [字段定义](../../DATASET.md)*

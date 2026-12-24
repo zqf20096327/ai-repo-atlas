@@ -2,9 +2,9 @@
 
 ⭐ 1,566 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
 
-**面向 macOS 用户的隐私优先剪贴板管理器**
+**macOS 隐私优先剪贴板管理器，内置 AI 与加密同步**
 
-macOS 14+ 原生剪贴板管理器，用 Swift 5.9+ 开发，记录文本、图片、文件、链接等多种剪贴板内容，支持关键词/正则/基于 NLEmbedding 的端侧语义搜索。AI 相关功能包括 Vision 框架多语言 OCR、光标处的上下文剪贴板建议助手、智能文本识别。本地优先存储，配 Touch ID/Face ID 解锁、敏感数据过滤与 LAN AES-GCM 加密同步。通过 Homebrew 或 .dmg 安装，源码以 source-available 的 Deck License 提供，且明确排除 Anthropic 相关方使用。
+面向 macOS 用户的剪贴板管理工具，记录文本、图片、文件、链接等复制历史，支持关键词/正则/设备端语义混合搜索、代码高亮与后台 OCR。内置 AI 聊天助手可搜索整理剪贴板历史并读取附件文件，支持接入用户已有的 ChatGPT/Claude/Gemini 订阅、API key 或本地模型服务；另提供 Rust 编写的 deckclip CLI 与 MCP Server。同步走 iCloud、局域网或蓝牙并端到端加密，默认本地存储、零遥测，支持 Touch ID 与 AES-256 数据库加密。需 macOS 14+，提供 DMG 与 Homebrew 安装。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ macOS 14+ 原生剪贴板管理器，用 Swift 5.9+ 开发，记录文本、图�
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 端侧 NLEmbedding 语义搜索与正则/类型过滤
-- Vision 框架后台多语言 OCR 提取图片文字
-- 光标助手：三击 Shift 提供上下文剪贴板建议
-- 敏感信息过滤、LAN AES-GCM 加密共享与队列粘贴
+- 内置 AI 聊天助手，可读取文件/PDF/Word 并整理剪贴板历史
+- deckclip CLI 与 MCP Server，支持管道脚本与一键接入 MCP 客户端
+- 端到端加密同步（iCloud/局域网/蓝牙）与后量子混合加密协议
+- 本地优先、零遥测、Touch ID 与 AES-256 磁盘加密
 
 ## 适用场景
 
-- 在 macOS 上管理并搜索剪贴板历史
-- 局域网多设备间加密同步剪贴板内容
-- 复制截图后自动提取其中的文字
-- 用模板和智能规则自动化重复粘贴流程
+- 集中管理并快速搜索、粘贴 macOS 剪贴板历史
+- 通过 AI 助手对剪贴板内容和附件提问、总结
+- 在多台 Mac 与 iPhone 间加密同步剪贴板
+- 用 CLI 脚本管道把剪贴板内容交给模型处理
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+ · 领域:效率工具/桌面应用
 
 ## 证据(README 行号)
 
-> L2:  The modern, native, privacy-first clipboard manager for macOS.
-> L27: - Search by keyword, regex, or type — with on-device **semantic search** powered by NLEmbedding.
-> L36: - **OCR** — automatically extracts text from images in the background (Vision framework, multi-language).
+> L2:  Deck — The modern, native, privacy-first clipboard manager for macOS.
+> L43: - **AI Chat** — Floating assistant ( ⌥ ⇧ Space ) that searches and organizes your clipboard history, reads attached
+> L44: - **Bring your own model** — Connect existing ChatGPT, Claude, Cursor, or Gemini subscriptions, API keys (OpenAI, A
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `85829b19560c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `05680e9c4de1` · [字段定义](../../DATASET.md)*

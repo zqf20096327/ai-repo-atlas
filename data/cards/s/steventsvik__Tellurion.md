@@ -2,9 +2,9 @@
 
 ⭐ 152 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
-**macOS 终端：集中监控与操控多个 AI 编码 agent**
+**为开发者集中监视和管控多个 AI 编码代理的 macOS 终端**
 
-基于 Ghostty 的 macOS 终端分支（非官方 fork，遵循 MIT），面向同时运行多个 AI 编码 agent 的开发者。它实时显示每个 agent 正在读写的文件、在项目中的位置与状态；提供侧边栏、Mission Control、跟随 agent 编辑的代码编辑器、逐回合快照撤销、手机端远程审批、review 收件箱、Orchestrator 编排、本地模型聊天等功能。要求 Apple silicon 与 macOS 13+，通过 curl 安装脚本分发，Ghostty 原有配置可直接沿用。
+基于 Ghostty 的 macOS 终端分支，面向同时运行多个 AI 编码代理的开发者：侧边栏实时显示各代理状态，内置代码编辑器跟随代理读写文件，每轮变更留快照可一键撤销，权限审批可通过手机应答。九个代理报告实时状态，另有常驻代理、定时任务、代理间协作、GitHub/Linear 收件箱、ARTEX 安全测试、本地模型聊天（Ollama）等功能。要求 Apple silicon 与 macOS 13+，MIT 许可，脚本安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 九个 agent 实时状态上报（Claude Code、Codex、Gemini CLI、Copilot CLI 等），另有八个被识别名称与标志
-- 每回合项目快照，一键撤销该回合的更改
-- Orchestrator 由一个 lead agent 分派与回收项目任务，支持先出计划再执行、崩溃后继续
-- 本地模型聊天与 Model lab：在 Mac 上用自有样本训练开源模型
+- 代理实时状态：读取/编辑/思考/等待审批均可视化，支持逐轮撤销
+- 手机远程应答代理的权限请求与通知
+- 与本地 Ollama 模型聊天，ARTEX 安全测试可用本地模型
+- 常驻代理、定时任务、代理互相交接与评审循环
 
 ## 适用场景
 
-- 同时跑多个 agent 处理多个项目，在一个界面监控与审批
-- 在手机上查看终端并回答 agent 的权限请求
-- 让多个 agent 做同一任务并保留最好结果
-- 用预算上限与冲突雷达控制多 agent 并行改动
+- 同时开多个 Claude Code/Codex 会话并集中监视进度
+- 在手机上审批代理的敏感操作
+- 定时或按 GitHub 事件自动启动代理任务
+- 用本地模型对自己的应用做安全测试
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `微调` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L36: **Tellurion is a macOS terminal for developers who run several AI coding agents,
-> L38: Ghostty, the fast native terminal, that shows what every agent is
-> L44: Everything Ghostty does still works, and your Ghostty config works as-is. This fork tracks
+> L33: **Tellurion is a macOS terminal for developers who run several AI coding agents,
+> L42: Everything Ghostty does still works, and your Ghostty config works as-is. This fork tracks
+> L96:  Agent sidebar Live status for every agent in every tab
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `a50a8a46172d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `1d1ac1904b4e` · [字段定义](../../DATASET.md)*

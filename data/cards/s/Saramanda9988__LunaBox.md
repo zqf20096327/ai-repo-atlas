@@ -2,9 +2,9 @@
 
 ⭐ 417 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Saramanda9988/LunaBox) · [官网](https://box.lunarain.top) · 个人维护 · 中文 README
 
-**给视觉小说玩家的库管理与游戏时长统计工具，带 AI 报告**
+**面向视觉小说玩家的游戏库管理与游玩统计工具**
 
-基于 Go 与 MyGo 原生渲染的视觉小说/Galgame 管理工具，提供游戏分类、启动时自动记录会话时长、按日/周/月/年的多维度统计并可导出分享海报。支持从 Playnite、PotatoVN、Vnite、Steam 等导入数据，提供本地备份与 S3/WebDAV/OneDrive 多端同步（beta）、CLI 管理模式；AI 部分为基于游玩数据生成个性化报告，并以 MCP 暴露与 CLI skill 形式支持更多数据使用场景。Windows/macOS/Linux 安装包分发，数据本地存储，AGPL v3 许可。
+基于 Go 与 MyGo 原生渲染的视觉小说（Galgame）管理工具，覆盖 Windows/macOS/Linux。功能包括自定义分类整理游戏库、启动游戏时自动记录会话时长、按日/周/月/年的多维统计并可导出分享海报卡片；支持从 Playnite、PotatoVN、Vnite、Steam 等来源导入数据与文件夹批量导入；提供本地备份与 S3 兼容存储、OneDrive、WebDAV 的云同步，以及管理/启动/备份游戏的 CLI 模式。AI 部分为基于游玩数据生成个性化报告，并通过 MCP 暴露与 CLI 技能支持数据使用场景。安装通过 Releases 下载安装包，数据本地存储。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自动跟踪游戏会话时长并按日/周/月/年统计，可导出分享海报
-- AI 分析游玩数据生成个性化报告，支持 MCP 暴露与 CLI skill
-- 从 Playnite、PotatoVN、Vnite、ReinaManager、YukiHub、Steam 导入，支持文件夹批量导入与拖放
-- 本地备份与多设备同步（S3 兼容存储、OneDrive、WebDAV）
+- 启动游戏时自动追踪会话时长，按日/周/月/年统计并可导出海报卡片
+- AI 分析游玩数据生成个性化报告，支持 MCP 暴露与 CLI 技能
+- 从 Playnite、PotatoVN、Vnite、ReinaManager、Steam 等导入数据
+- 本地备份与 S3/OneDrive/WebDAV 多端云同步
 
 ## 适用场景
 
-- 统一管理我的 Galgame 库并自动记录游玩时长
-- 生成年度/月度游玩统计海报分享
-- 多设备间同步游戏库数据与备份
-- 用 AI 分析我的游玩数据生成报告
+- 整理我的 galgame 游戏库并按自定义分类管理
+- 统计我每月玩了哪些视觉小说、时长多少
+- 把游玩数据导入并跨设备同步备份
+- 用 CLI 命令行管理、启动和备份游戏
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:游戏/桌面工具
 
 ## 证据(README 行号)
 
+> L17: - **Native rendering** - The UI is drawn natively by MyGo, lightweight and smooth, on Windows, macOS, and Linux
 > L18: - **Game categories and playtime tracking** - Organize your library with custom categories and automatically track 
 > L20: - **AI insights** - Analyze gameplay data to generate personalized, playful reports, with MCP exposure and CLI skil
-> L17: - **Native rendering** - The UI is drawn natively by MyGo, lightweight and smooth, on Windows, macOS, and Linux
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d4a4796010fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2b5f3e8d5b13` · [字段定义](../../DATASET.md)*

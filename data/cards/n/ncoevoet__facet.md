@@ -1,17 +1,17 @@
 # ncoevoet/facet
 
-⭐ 465 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 组织维护
+⭐ 465 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 个人维护
 
-**本地照片评分与精选工具：人脸识别、语义搜索、无需云端**
+**本地照片评分与选片工具：打分、整理并以人脸/语义搜索浏览图库**
 
-Facet 是一个本地运行的照片分析与精选（culling）引擎：对每张照片在 9 个维度上评分（美学质量、人脸清晰度、曝光等），检测连拍、闭眼、相似与重复照片，并通过 Web 图库浏览、筛选与整理库。支持人脸识别分组、自然语言语义搜索、AI 标签与 VLM 评价。全部在本地运行，无云端、无账号、无 API key；GPU 可选，CPU 亦可运行大部分功能，VLM 功能可指向远程 Ollama/OpenAI 兼容服务器。首次加载模型会连接 Hugging Face 等主机下载。
+Facet 是运行在本机的照片分析与选片引擎：对每张照片按美学质量、构图、人脸清晰度等 9 个维度打分，自动识别连拍、闭眼、重复与相似组，并以 Web 图库提供筛选、语义搜索、时间线、地图、人物聚类与相册整理。支持 JPEG、HEIF/HEIC、10 种 RAW、JPEG XL 等格式。全部在本地运行，无云端、账号或 API key；需注意 README 声明其会下载模型并保留 ONNX Runtime 在 Windows 上的部分启动事件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-24g` | |
@@ -20,27 +20,27 @@ Facet 是一个本地运行的照片分析与精选（culling）引擎：对每�
 
 ## 能力要点
 
-- 9 维度评分（美学、构图、人脸质量、锐度、曝光等）+ 30+ 内容类别加权
-- 连拍检测、闭眼检测、相似分组、感知哈希去重与一键 auto-cull
-- 人脸识别分组、自然语言语义搜索、零样本场景标签
-- CPU 可运行；NVIDIA GPU（12/16/24GB 档位）解锁 TOPIQ、SigLIP 2、VLM 标注与 AI captions
+- 9 维度照片评分与 30+ 内容类别的分类加权打分
+- 连拍检测、闭眼检测、相似分组与一键 Auto-cull（含干跑预览）
+- 人脸识别聚类与自然语言语义搜索（基于嵌入）
+- MCP 端点允许助手以可撤销令牌搜索/整理图库
 
 ## 适用场景
 
-- 拍摄后批量精选照片，剔除闭眼、重复和废片
-- 在本地图库中用自然语言搜索照片（如"海滩日落"）
-- 人脸聚类管理与智能相册整理
-- 通过共享链接向客户发送选片样片
+- 拍摄后批量选片，自动剔除闭眼、模糊与重复照片
+- 本地整理大容量照片库并按人物、场景、地点检索
+- 无需云服务地为客户生成选片校样链接
+- 通过 MCP 让 AI 助手代为搜索和整理照片库
 
 ## 场景标签
 
-`语义搜索` `人脸识别` · 领域:知识与检索
+`语义搜索` `人脸识别` `图像视频处理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Facet is a local photo-analysis and culling engine. It scores each image across 9 dimensions — from aesthetic qualit
+> L29: Each photo is scored across 9 dimensions: aesthetic quality, composition, face quality, eye sharpness, technical sh
 > L148: - **An NVIDIA GPU** on the `12gb`/`16gb`/`24gb` profiles unlocks the strongest models: TOPIQ, SigLIP 2, VLM taggin
-> L149: - **No GPU?** Point VLM tagging, captions and critique at a remote **Ollama** or **OpenAI-compatible** server with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5586390f5497` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `71cc3353ce8e` · [字段定义](../../DATASET.md)*

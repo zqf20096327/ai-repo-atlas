@@ -2,9 +2,9 @@
 
 ⭐ 250 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
 
-**OpenCode 插件：从 OpenAI 兼容 provider 动态发现模型并注入**
+**OpenCode 插件：自动发现 OpenAI 兼容供应商的模型并注入**
 
-一个 OpenCode 插件，查询 provider 的模型列表端点（默认 /v1/models），应用可选过滤器后把发现的模型注入 OpenCode 配置。支持 v2 的 /connect 凭据管理、宿主存储、刷新命令与模型控制台，并保留 v1 旧版适配器；提供 provider 级开关、端点覆盖、超时与模型过滤，可选从 15 种格式（含 ollama、vllm、openrouter、litellm 等）做元数据增强。以 npm 包分发，需 OpenCode 插件支持及至少一个 OpenAI 兼容 provider。
+一个 OpenCode 插件，向供应商的模型列表端点（默认 /v1/models）发起查询，应用可选过滤器后把发现的模型注入 OpenCode 配置。支持 OpenCode v2 为主集成路径，另保留 v1 适配器；提供 provider 级开关、端点覆盖、超时、模型过滤、可选元数据增强（支持 aiproxy/litellm/ollama/vllm/models.dev 等格式）、缓存与刷新/控制台命令。要求宿主支持插件且至少存在一个 OpenAI 兼容供应商；非 OpenCode 官方构建。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,24 +21,25 @@
 ## 能力要点
 
 - 从 /v1/models 或自定义端点动态发现模型并注入 OpenCode
-- provider 级启用、端点覆盖、超时与模型过滤配置
-- 可选元数据增强支持 15 种格式（aiproxy、litellm、ollama、vllm 等）
-- 同时提供 OpenCode v2 主线集成与 v1 旧版适配
+- 支持 v2 /connect 凭证管理，凭证不写入配置、缓存或日志
+- 可选元数据增强支持 16 种格式（models.dev、litellm、ollama、vllm 等）
+- 提供刷新/控制台命令与 agent 工具（models_discovery_refresh/status）
 
 ## 适用场景
 
-- 让 OpenCode 自动发现自托管 LLM 网关上的可用模型
-- 本地 LLM 环境（LM Studio、Ollama 等）批量接入 OpenCode
-- 为发现的模型补充限额、推理、工具调用等元数据
+- 本地运行多个自托管 LLM 网关时自动同步可用模型列表
+- 接入 OpenAI 兼容供应商后免去手写模型配置
+- 为 OpenCode 中的模型补全上下文长度、工具调用等元数据
 
 ## 场景标签
 
- · 领域:LLM 基础设施/接入工具
+ · 领域:LLM 基础设施/模型接入
 
 ## 证据(README 行号)
 
 > L10: > Discover models from OpenAI-compatible providers and add them to OpenCode automatically.
 > L12: This plugin queries a provider's model endpoint, applies optional filters, and injects the discovered models into O
+> L135: - OpenCode with plugin support
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6f858dd379e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0f3c8e5169da` · [字段定义](../../DATASET.md)*

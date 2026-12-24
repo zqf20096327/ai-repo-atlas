@@ -2,9 +2,9 @@
 
 ⭐ 173 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
 
-**Physical AI 模型低延迟推理引擎：云端服务与端侧部署**
+**面向机器人开发者的 Physical AI 模型低延迟推理引擎**
 
-面向 Physical AI 的低延迟优先推理引擎，运行策略/动作模型等时延敏感负载，覆盖 VLA（π0、π0.5、GR00T N1.7、MiniCPM-Robot 等）、WAM 与基础模型三类。机制上支持 DP/TP/CFG 并行扩展到 GPU 集群、Jetson 边缘设备运行、kernel policy YAML 控制的 PTQ 量化（INT4/FP8 等），并通过 phyai-gateway 实现多主机服务与 LeRobot 客户端接入。源码或 nightly 包安装，MIT 许可。
+PhyAI 是面向 Physical AI 的延迟优先推理服务引擎，针对策略/动作模型等交互式低延迟负载设计，支持 VLA、WAM 及基础生成模型，覆盖 π0/π0.5、GR00T N1.7、MiniCPM-Robot 等模型。机制上提供 DP/TP/CFG 并行、FlashInfer 与 Humming 内核、加载时 PTQ 量化（kernel policy YAML 控制），支持 NVIDIA Jetson 边缘设备与 GPU 集群，并通过 phyai-gateway 实现多主机服务与 LeRobot 客户端接入。安装需从源码或 nightly 包获取，多款国产 GPU 支持为实验性。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 VLA、WAM、基础模型三类 Physical AI 模型推理
-- 支持 DP/TP/CFG 并行与多主机 gateway 服务，兼容 LeRobot 客户端
-- kernel policy YAML 控制逐层量化精度与执行内核（INT4/INT8/FP8/MXFP4/NVFP4）
-- 支持 NVIDIA Jetson 边缘设备及 AMD/Hygon/MetaX/Iluvatar 等国产与替代硬件（实验性）
+- 低延迟推理服务，支持策略/动作模型闭环运行
+- DP/TP/CFG 并行与 INT4/INT8/FP8/MXFP4/NVFP4 量化
+- phyai-gateway 多主机服务，HTTP/gRPC 客户端接入
+- 支持 Jetson 边缘设备及 AMD/Hygon/MetaX/Iluvatar 等多款 GPU（实验性）
 
 ## 适用场景
 
-- 部署机器人策略模型到 Jetson 边缘设备做闭环控制
-- 在 GPU 集群上多主机并行服务 VLA 模型
-- 对未量化 checkpoint 做 PTQ 量化以降低推理延迟
-- LIBERO 等环境的 RL rollout 推理后端
+- 为机器人 VLA 策略模型部署低延迟推理服务
+- 在 Jetson 边缘设备上运行动作模型
+- 用网关在多台机器上扩展模型服务副本
+- 对未量化 checkpoint 做加载时 PTQ 量化推理
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L10: **PhyAI** (pronounced "phi") is a **latency-first serving engine for Physical AI**.
-> L42: - 🚀 Runs on NVIDIA Jetson edge devices
-> L175: PhyAI is a latency-first, open-source serving engine for Physical AI. It is being adopted by companies working acr
+> L11: It is designed first for latency critical workloads, such as policy and action
+> L33: - [2026/10] Support PhyAI gateway for multi-host serving and LeRobot clients.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `938fb0597a55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8d7cb1e6b1f8` · [字段定义](../../DATASET.md)*

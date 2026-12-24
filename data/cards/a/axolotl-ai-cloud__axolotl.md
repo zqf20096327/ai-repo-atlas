@@ -2,9 +2,9 @@
 
 ⭐ 12,821 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/axolotl-ai-cloud/axolotl) · [官网](https://docs.axolotl.ai) · 组织维护
 
-**开源 LLM 微调/后训练框架：配置化完成训练全流程**
+**给开发者的开源 LLM 微调与后训练框架**
 
-面向需要训练大模型的研究者与工程师，覆盖数据预处理、训练、评估、量化与推理的单一 YAML 配置流水线。支持全量微调、LoRA/QLoRA、偏好优化（DPO/IPO/KTO/ORPO）、RL（GRPO/GDPO）、奖励建模，以及多模态与扩散语言模型训练。分布式方面提供 FSDP2、DeepSpeed、Torchrun/Ray 多节点并行。提供 PyPI 包与 Docker 镜像，附面向 AI 编码代理的内置文档（axolotl agent-docs）。
+Axolotl 是一个免费开源的 LLM 后训练与微调工具，支持全量微调、LoRA、QLoRA、量化感知训练、偏好调优（DPO/IPO/KTO/ORPO）、RL（GRPO）与奖励建模等方法，覆盖文本与多模态（视觉/音频）模型。通过单一 YAML 配置文件贯穿数据预处理、训练、评估、量化与推理全流程，提供 FSDP2/DeepSpeed 多卡与多机训练、多种注意力与显存优化，附带 Docker 镜像与 PyPI 包。要求 NVIDIA（Ampere 及更新）或 AMD GPU 与 Python ≥3.12。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一 YAML 配置贯穿数据预处理、训练、评估、量化、推理
-- 训练方法覆盖 LoRA/QLoRA、DPO/IPO/KTO/ORPO、GRPO/GDPO、QAT 与 FP8/NVFP4
-- 支持 VLM 与音频模型的多模态微调，及 FSDP2/DeepSpeed/Torchrun/Ray 分布式训练
-- 内置面向 AI 编码代理的文档（axolotl agent-docs），随 pip 包分发
+- 单一 YAML 配置覆盖预处理、训练、评估、量化、推理
+- 训练方法涵盖全量微调、LoRA/QLoRA、QAT、DPO/GRPO/RM
+- 支持多模态（VLM 与音频模型）与多卡/多机分布式训练
+- 内置面向 AI 编码代理的文档（axolotl agent-docs）
 
 ## 适用场景
 
-- 对 Hugging Face Hub 上的开源 LLM 做全量或 LoRA 微调
-- 在单机多卡或多节点集群上做分布式后训练
-- 训练后导出量化模型供 llama.cpp/Ollama 部署
-- 微调视觉-语言或多模态模型
+- 在自有 GPU 上微调 Hugging Face Hub 上的开源 LLM
+- 用 LoRA/QLoRA 在单卡或多卡环境做后训练
+- 微调视觉语言或音频多模态模型
+- 将微调后模型导出 GGUF 并量化用于 llama.cpp/Ollama 部署
 
 ## 场景标签
 
-`微调` `强化学习` `模型量化` · 领域:训练与推理
+`微调` `模型量化` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3:  A Free and Open Source LLM Fine-tuning Framework
 > L86: Axolotl is a free and open-source tool designed to streamline post-training and fine-tuning for the latest large la
-> L93: - **Easy Configuration**: Re-use a single YAML configuration file across the full fine-tuning pipeline: dataset pre
+> L92: - **Training Methods**: Full fine-tuning, LoRA, QLoRA, GPTQ, QAT (int8/int4/FP8/NVFP4/MXFP4), FP8 mixed-precision t
+> L102: - NVIDIA GPU (Ampere or newer for `bf16` and Flash Attention) or AMD GPU
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `2c8ad0070cf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d72976445cd8` · [字段定义](../../DATASET.md)*

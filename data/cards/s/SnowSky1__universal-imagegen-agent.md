@@ -2,9 +2,9 @@
 
 ⭐ 233 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SnowSky1/universal-imagegen-agent) · [官网](https://snowsky1.github.io/open-source/#imagegen) · 个人维护 · 中文 README
 
-**给任意智能体的生图 CLI/skill：复用 Codex 提示词工作流**
+**把图像生成/编辑/批处理接入命令行智能体的 CLI 与技能包**
 
-从 OpenAI Codex imagegen skill 改造的独立项目：把任务决策流程、提示词工程、用例分类、编辑不变量与提示词范例库抽离为通用能力，供具备 shell 或 Python 调用能力的智能体复用。提供 imagegen-agent CLI、Node.js/Python 接口、一键安装到 Codex 或兼容智能体的 skill，支持生成、编辑、多图输入、遮罩、JSONL 批处理与 --json 输出。内置 OpenAI-compatible Images API 适配层，可配置 base_url/模型接入第三方或 Qwen-Image 部署（本地 Diffusers/ComfyUI/SGLang 需经兼容网关或新增 adapter）。Apache 2.0。
+提供 Node.js CLI、Python 客户端和可安装到智能体技能目录的 universal-imagegen 技能三种形态。核心机制是先生成 dry-run 预览（提示词、尺寸、张数、输出路径）再实际调用兼容 OpenAI Images API 的服务，支持单图生成、带参考图编辑、--mask 局部编辑和 JSONL 批处理（含重名冲突预检）。密钥通过环境变量或 .env 提供而不写入命令行；默认服务为 OpenAI Image API，自托管模型需自备兼容网关。源自 OpenAI Codex 的 imagegen 技能改造，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- CLI + Node.js/Python 接口 + 可安装 skill 三种接入形态
-- 继承 Codex imagegen 的 use-case 分类、提示词范例与编辑不变量
-- OpenAI-compatible Images API 适配层，base_url/模型/请求头可配置
-- dry-run、--json 机器可读输出、稳定退出码、敏感配置脱敏
+- dry-run 预检机制：不调用生图服务即可预览命令与输出路径
+- 支持生成、带参考图编辑、--mask 局部编辑与 JSONL 批处理
+- Node.js CLI、Python 客户端与 agent 技能三种接入形态
+- 机器可读 JSON 输出与退出码约定，便于程序集成
 
 ## 适用场景
 
-- 让任意智能体通过统一 CLI 生成或编辑图片
-- 把同一套生图工作流切换到 Qwen-Image 等开放模型后端
-- 用 JSONL 批量生成图片资源
+- 让能运行命令的智能体（如 Codex）调用图像生成与编辑
+- 批量生成多组不同提示词的图片并预先校验输出路径
+- 通过 Python/Node 客户端在程序中接入图像生成服务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L17: 这是一个从 OpenAI Codex `imagegen` skill 改造而来的、面向通用智能体的独立项目。它把 Codex 生图能力中已经沉淀下来的任务决策流程、提示词工程、用例分类、编辑不变量和提示词范例库抽离出来，使任意具
-> L25: - 可由任意具备 shell 能力的智能体调用的 `imagegen-agent` CLI；
+> L3: 把图像生成和编辑接入能运行命令的智能体。用一条命令检查提示词、画幅、张数和输出路径，再决定是否调用模型。可选 Node.js CLI、Python 客户端，或安装随附的 `universal-imagegen` 技能。
+> L84: - 自托管 Qwen-Image 等模型需要提供兼容接口的网关，或另写适配器。当前未内置原生 Diffusers、ComfyUI 或 SGLang 推理。
+> L173: 从 OpenAI Codex 的 `imagegen` 技能独立改造，保留其工作流、提示词范例和编辑约束。未修改的原始快照在 upstream/imagegen，改造记录见 NOTICE，许可证为 Apache 2.0。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `90399bc78b6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `55b25913f56a` · [字段定义](../../DATASET.md)*

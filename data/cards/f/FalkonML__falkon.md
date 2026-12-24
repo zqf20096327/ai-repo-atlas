@@ -2,9 +2,9 @@
 
 ⭐ 205 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/FalkonML/falkon) · [官网](https://falkonml.github.io/falkon/) · 组织维护
 
-**面向千万级数据的核岭回归求解库（PyTorch）**
+**面向大规模数据集的核岭回归近似求解 Python 库**
 
-Falkon 算法的 Python 实现，用于大规模近似核岭回归，针对数千万点以上的数据集做扩展优化；通过 Nyström 近似避免显式计算完整核矩阵，用预条件共轭梯度在少数迭代内收敛，仅需 3 个超参数（中心数 M、惩罚项、核函数）。API 风格与 sklearn 相似，含 hopt 模块做基于梯度的超参数调优。安装依赖 PyTorch，旧版本（0.10.0 前）需额外编译步骤。
+Falkon 算法的 Python 实现，基于 Nyström 近似求解核岭回归，支持数千万级以上数据点；核矩阵从不显式计算以避免内存溢出，用预条件共轭梯度优化减少迭代次数，仅需三个超参数（中心数、惩罚项、核函数）。API 仿照 sklearn 风格以便集成，v0.11.0 加入 BLOKS 算法以高效学习更大模型，falkon.hopt 模块支持基于梯度的超参数优化。安装前需先装 PyTorch，可选 KeOps 加速需 cmake 与 C++ 编译器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Falkon 算法的 Python 实现，用于大规模近似核岭回归，针对数�
 
 ## 能力要点
 
-- Nyström 近似核岭回归，避免显式计算完整核矩阵
-- 支持千万级以上数据点，多 GPU（CUDA extras）
-- falkon.hopt 提供基于梯度的超参数优化
-- sklearn 风格 API
+- Nyström 近似核岭回归，仅需三个超参数
+- 面向数千万级以上数据点的可扩展求解
+- 可选 Nvidia GPU（cu12/cu13 extras）与 KeOps 加速
+- falkon.hopt 提供梯度式超参数优化
 
 ## 适用场景
 
-- 在数千万样本上训练核岭回归模型
-- 对核方法模型做自动超参数调优
-- 接入现有 sklearn 流水线做大规模核方法建模
+- 在数千万级样本上做核岭回归训练与预测
+- 接入现有 sklearn 风格代码进行核方法建模
+- 自动调节核方法模型的超参数
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Falkon 算法的 Python 实现，用于大规模近似核岭回归，针对数�
 
 ## 证据(README 行号)
 
-> L3: Python implementation of the Falkon algorithm for large-scale, approximate kernel ridge regression.
-> L5: The code is optimized for scalability to large datasets with tens of millions of points and beyond.
-> L31:  - Please install PyTorch first.
+> L6: Python implementation of the Falkon algorithm for large-scale, approximate kernel ridge regression.
+> L8: The code is optimized for scalability to large datasets with tens of millions of points and beyond.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6d50d016f047` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3d6170b60f14` · [字段定义](../../DATASET.md)*

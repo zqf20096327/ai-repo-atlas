@@ -2,9 +2,9 @@
 
 ⭐ 220 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
-**用 BitTorrent P2P 从 swarm 下载 Hugging Face 模型的 CLI**
+**开发者用 BitTorrent P2P 下载/做种 HF 模型的 CLI**
 
-pirateface_cli 是一个 Python CLI 工具，通过 BitTorrent 从 Pirate Face 种子网络下载 Hugging Face 模型。安装后可挂接 transformers、diffusers 与 hf download，使 HF 下载从 swarm 拉取；文件经 HF SHA-256 校验，模型不在 swarm 或 peer 停滞时回退到 HF 官方源。提供下载、做种（smart-seed）、后台构建任务（pf work）、JSON 事件监控、断点续传、离线磁力索引，以及基于 BEP 44 的 DHT 指针发布（pf keep），使模型在离开 HF 后仍可被发现。需 Python 3.12/3.13，使用 uv 安装。
+pirateface_cli 是一个 Python CLI，通过 BitTorrent 网络从 Pirate Face 种子下载 Hugging Face 模型到 HF 缓存目录，也可下载任意 magnet/infohash 目标。安装钩子后，transformers、diffusers 与 hf download 的请求改为从 P2P 网络拉取，文件先经 HF SHA-256 校验，网络失败时回退到 HF 官方下载。提供 pf work 任务队列（断点续传、租约、哈希检查点）、pf seed/smart-seed 做种（磁盘预算、并发哈希线程）与 JSON 状态监控。需要 Python 3.12 或 3.13。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ pirateface_cli 是一个 Python CLI 工具，通过 BitTorrent 从 Pirate Face �
 
 ## 能力要点
 
-- 挂接 transformers/diffusers/hf download，使 HF 下载走 P2P swarm
-- HF SHA-256 校验与回退机制，模型缺失时从 Hugging Face 正常下载
-- pf work/seed 支持队列构建、断点续传、预算控制与 JSON 状态监控
-- pf keep 通过 DHT（BEP 44）发布模型指针，模型下架后仍可解析
+- 通过 HF hook 使 transformers/diffusers/hf download 从 P2P 网络拉取模型
+- 文件经 HF SHA-256 校验，失败回退 HF 官方下载（PF_HF_FIRST 可反转顺序）
+- pf work 支持租约、检查点续传与 1–256 并发哈希线程
+- JSON 状态/事件流监控 worker 阶段、字节进度与错误码
 
 ## 适用场景
 
-- 在 P2P 网络中下载 Hugging Face 模型并保留 HF 缓存格式
-- 为模型 swarm 做种，设置磁盘预算与做种目录
-- 在 Pirate Face 站点不可达时用本地镜像索引继续下载
-- 为可能从 HF 消失的模型在 DHT 上保留可发现性
+- 用 P2P 方式下载 Hugging Face 模型而不直接走官方下载
+- 为模型分发网络持续做种并管理磁盘预算
+- 在受限网络环境下利用 BT 网络获取模型文件
 
 ## 场景标签
 
- · 领域:机器学习基础设施/模型分发
+ · 领域:LLM 基础设施/模型分发
 
 ## 证据(README 行号)
 
 > L3: Downloads HF models over BitTorrent from Pirate Face seeders.
-> L29: For the Hugging Face hook (transformers, diffusers, `hf download` pulling from the swarm), install into the environ
+> L37: Anything that downloads through HF (transformers, diffusers, `hf download`) now pulls from the swarm. Files are che
+> L42: pf download org/model      # download into the Hugging Face cache (--local-dir DIR for a folder)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af5c387e76f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `45a768e78546` · [字段定义](../../DATASET.md)*

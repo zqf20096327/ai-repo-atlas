@@ -2,9 +2,9 @@
 
 ⭐ 147 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
-**本地优先的浏览器 AI 摘要扩展：网页/视频/PDF/文档离线总结**
+**本地优先的浏览器 AI 摘要扩展：为阅读内容生成离线摘要**
 
-浏览器扩展，默认本地运行：文章、YouTube/Bilibili 视频、PDF、DOCX 及粘贴文本的摘要与问答。浏览器内推理用 WebGPU（Chromium）或 WebAssembly（Firefox 默认），也可通过 127.0.0.1 回环连接自建的 Ollama 或 llama.cpp 服务器；远程生成（OpenRouter/OpenCode）需单独授权并使用用户自己的密钥。支持 37 种输出语言翻译、摘要要点到原文的定位高亮、仅提取文本的 Copy text 功能。无账号、无遥测、本地生成无需 API key。
+面向 Chrome/Firefox 用户的浏览器扩展，对文章、视频、PDF、DOCX 及粘贴文本做摘要与问答。默认在浏览器内本地推理：Chromium 走 WebGPU（GPU），Firefox 默认走 WebAssembly（CPU）；高级用户可连接本机 127.0.0.1 上的 Ollama 或 llama-server。首次运行下载模型后可完全离线。远程生成（OpenRouter/OpenCode）需单独授权且默认关闭。无遥测、无后端，本地生成无需账号或 API key。许可为 source-available 的 MITNC-1.0（非 OSI 认证）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 浏览器内本地推理：WebGPU/WebAssembly，离线可用，无需 API key 与后端
-- 支持本地 Ollama 与 llama.cpp（仅限 127.0.0.1 回环连接）
-- 覆盖文章、视频时间线、PDF/DOCX/网页摘要与本地检索问答
-- 摘要要点点击定位原文段落（Grounded Passage Highlighting）
+- 支持文章、YouTube/Bilibili 视频、PDF、DOCX、社交帖与粘贴文本的本地摘要
+- WebGPU/WebAssembly 浏览器内推理，或本机回环连接 Ollama/llama.cpp
+- 摘要要点点击可滚动到原文出处句（Grounding 高亮）
+- 37 种输出语言翻译（默认 Helsinki-NLP Opus-MT 引擎）
 
 ## 适用场景
 
-- 在浏览器里离线总结网页文章、PDF 和 DOCX 文件
-- 为 YouTube/Bilibili 视频生成分段时间线并跳转关键节点
-- 对 Reddit、Hacker News 等讨论帖做结构化摘要
-- 不联网不上传的前提下对长文档提问
+- 在浏览器中离线总结长文章、论文 PDF 和文档
+- 为 YouTube/Bilibili 视频生成交互式时间戳摘要
+- 对 Reddit/Hacker News 等讨论帖提取结构化 Markdown
+- 对长文档做本地问答检索
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L5: A local-by-default AI summarizer in your browser for articles, videos, PDFs, DOCX files, and pasted text. It runs on
-> L19: Apogee is an AI browser assistant for articles, videos, emails, and more. In-browser generation uses your GPU with 
 > L25: > Apogee summarizes pages, videos, PDFs, DOCX files, and pasted text locally by default. Local generation needs no 
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64cfbceac75f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fde5173f0d80` · [字段定义](../../DATASET.md)*

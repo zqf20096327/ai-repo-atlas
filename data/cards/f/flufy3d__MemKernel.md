@@ -2,9 +2,9 @@
 
 ⭐ 207 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
 
-**为 LLM 智能体提供定长字节预算的记忆管理内核**
+**给 AI Agent 的 128 KB 固定大小记忆库，大幅降低输入 Token**
 
-以 C++ 原生库实现的智能体记忆内核，将记忆类比为操作系统 MMU：固定的 5 区字节布局（默认 128 KB，可配置到 4 MB），每次状态转移校验 8 个物理不变量并提供快照/回滚。内置 Log-Det 粗检索、次模覆盖门控、Ring-0 信任分级（用户规则不被工具输出覆盖），使用 Qwen3-Embedding/Reranker-0.6B 做推理，零 PyTorch、零第三方运行库。README 给出 LoCoMo、LongMemEval、SWE-Bench-CL 基准数据，支持 Windows/Linux，可通过纯 C11 ABI 嵌入 C/C++/Python/Rust 宿主。
+用 C++ 实现的 Agent 长期记忆内核：以固定字节预算（32 KB–4 MB，默认 128 KB）的语义分页存储替代不断增长的聊天历史，通过 Log-Det 检索、子模态覆盖门控与信任环（U>T>A）隔离机制，在保持回答分数的同时将提示 Token 降低约 95–98.6%。无需数据库和 PyTorch，以 memkernel.dll / libmemkernel.so 与 C11 ABI 头文件形式嵌入宿主程序，内置 OpenAI 兼容 HTTP/SSE 客户端与 Qwen3-0.6B 嵌入/重排推理。README 未给出安装命令细节， benchmarks 为作者自测结果。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 固定字节预算的记忆存储（32 KB–4 MB 可配置），快照/回滚机制
-- 硬件级信任隔离：用户规则（U）不可被工具/子智能体输出（T/A）覆盖
-- 原生 C++ 内核，零 PyTorch/数据库/第三方 DLL，llama.cpp 推理
-- 提供 LoCoMo（77-78%）、LongMemEval（67.8%）与 SWE-Bench-CL 实测数据
+- 固定字节预算记忆存储，32 KB 至 4 MB 可配置
+- 信任环隔离：用户规则不可被工具输出覆盖
+- 纯 C++ 实现，零 PyTorch、零第三方运行时 DLL 依赖
+- LoCoMo / LongMemEval-S / SWE-Bench-CL 自测基准结果公开
 
 ## 适用场景
 
-- 为长时间运行的编码智能体控制上下文成本与记忆衰减
-- 在固定内存预算下保持对话中的精确事实（端口、路径、偏好）
-- 防御智能体工具输出中的提示注入
+- 为长期对话 Agent 提供跨会话记忆
+- 降低长对话场景下的 LLM 输入 Token 开销
+- 在 C++/Python/Rust 宿主程序中嵌入 Agent 记忆能力
+- 防止提示注入与工具输出污染用户规则
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Memory as an operating system.** Fixed-byte memory for frontier LLM agents.
-> L21: **So we stopped patching the model — and gave it an operating system.** **MemKernel** treats agent memory like an *
-> L28: - **Native Windows + Linux First-Class C++ Core (`memkernel.dll` / `libmemkernel.so`) + `llama.cpp` Inference**:
+> L29: It is written in C++, needs no database and no PyTorch, and runs on Windows and Linux, on CPU or an NVIDIA GPU. It 
+> L47: `memkernel serve` and the plugin in `integrations/dsh` give DeepSeek Harness (`dsh`) a long-term memory per project
+> L61: **So we stopped patching the model — and gave it an operating system.** **MemKernel** treats agent memory like an *
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a98ffb436812` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e0b8d2243bc3` · [字段定义](../../DATASET.md)*

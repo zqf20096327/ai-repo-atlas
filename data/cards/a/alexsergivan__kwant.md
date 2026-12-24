@@ -2,9 +2,9 @@
 
 ⭐ 742 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的多 AI bot 团队应用：协作、交接与审批**
+**自托管的多 AI bot 团队二进制：协作、审批与定时任务**
 
-以单个 Rust 二进制（内嵌 React 网页应用）提供的自托管 AI bot 团队：多个 bot 各有角色、声音与模型，通过 @mention 互相交接工作，任务只有在本体验证检查通过后才标记 Verified 并保留凭据。支持 spaces 隔离、定时例程、审批卡（支付类命令始终询问）、IMAP/GitHub 只读线索整理、MCP 工具服务器与共享浏览器。面向想在自有设备上运行 AI bot 团队的个人用户。限制：Linux 桌面版与 Windows 版为 beta，部分功能在 Windows 不可用。
+以单个约 40 MB Rust 二进制（内嵌 React Web 应用）运行的多 bot 协作系统：每个 bot 有独立角色与模型，通过 @mention 互相交接任务，任务以卡片形式呈现在 Mission board 上，仅在 kwant 自身运行检查通过后标记为 Verified。支持多个 space 隔离场景、按风险触发的审批卡（支付类操作始终询问）、定时 routines、IMAP/GitHub 只读的未完成事项发现。运行依赖已有的 Claude/Codex/Grok CLI 账号或 Anthropic/OpenAI/xAI API key。提供 macOS/Linux/Windows 桌面应用与服务器二进制，AGPL-3.0 许可，无遥测。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 ~40 MB Rust 二进制，无遥测、无需注册，AGPL-3.0
-- bot @mention 交接与 @fit 路由，任务验证通过才标记 Verified
-- 审批机制：git push、网络调用、支付类命令显示审批卡
-- 多账户/多引擎配置：Claude/Codex/Grok CLI 登录或 API key，含默认与优先级回退
+- 单二进制自托管，含桌面端（macOS/Linux .deb/AppImage/Windows beta）
+- 任务仅在 kwant 自行运行检查后标记 Verified 并保留凭证
+- 风险步骤审批卡机制，支付命令在所有模式下始终询问
+- 每引擎多账号与优先级排序，额度用尽自动切换
 
 ## 适用场景
 
-- 在个人电脑或 VPS 上自托管一组分工协作的 AI bot
-- 为家庭与工作分别建立隔离的 bot 空间与账户
-- 夜间定时运行巡检例程并通过 Inbox 查看结果
-- 让 bot 写代码但对 push/部署等生产操作保留人工审批
+- 在本地或服务器托管自己的多 bot 协作团队
+- 让 bot 自动执行任务但高风险命令需人工审批
+- 把工作和个人事务分成独立 space 分别配置 bot 与账号
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
-> L45: - **"Done" means checked.** The Mission board turns work into cards, one per hand-off. A card turns **Verified** on
 > L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6791b5502aa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `1c67e90f3d1b` · [字段定义](../../DATASET.md)*

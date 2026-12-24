@@ -2,9 +2,9 @@
 
 ⭐ 893 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
 
-**AI 代理的运行时安全旁路：屏蔽敏感数据并拦截破坏性命令**
+**给 AI agent 加 sidecar 代理：运行时脱敏并拦截危险命令**
 
-开源 sidecar（单二进制、单配置文件、MIT），部署在 AI 代理与数据库/API 之间，代理只需改连接端口即可接入，无需 SDK 或提示词修改。提供四项控制：响应内数据脱敏（含可选 ONNX 模型识别 PII）、破坏性语句 deny 列表、由 agent 评分会话风险的 Session Analyzer、高风险操作人工审批。支持 postgres/mysql/mongodb/grpc/mcp 等多种协议。限制：PII 检测基于模式、无事务上下文、端到端 TLS 不可检查。免费版限一条 guardrail 和一条 masking 规则。
+以单个二进制 sidecar 形式部署在 agent 与数据库/API 之间：agent 只需把连接指向本地端口即可生效，无需改 SDK 或提示词。四大控制：响应内存中改写敏感字段的数据脱敏（可选 ONNX 模型识别姓名/机构）、拦截破坏性语句的 guardrail 拒绝列表、执行前由 agent 评估动作风险的 Session Analyzer、需人工一次性审批的 Reviews。支持 postgres/mysql/http/grpc/mcp 等协议，可经 Helm 部署到 Kubernetes，可选控制面管理 sidecar 集群。无许可时限制为一条 guardrail 与一条脱敏规则。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 响应内存内脱敏，请求不改写；含可选 ONNX PII 识别模型
-- 破坏性语句拦截并返回可配置的 pgwire 错误，代理可读到拒绝原因
-- 支持 12 种线路协议，WASM 插件可扩展自定义协议
-- Helm chart 支持 Kubernetes 部署，控制平面可管理 sidecar 舰队
+- 改一行端口接入：请求不改动，响应在内存中脱敏
+- 破坏性语句在到达数据库前被拦截并返回自定义错误
+- 本地规则优先的风险评估 Session Analyzer，减少模型调用
+- 支持 12 种协议，WASM 插件可扩展新协议
 
 ## 适用场景
 
-- 让 AI 代理安全访问生产数据库，屏蔽客户敏感字段
-- 拦截代理生成的破坏性 SQL 等危险操作
+- 让 AI agent 查询生产数据库时自动隐藏敏感字段
+- 阻止 agent 执行 DELETE/DROP 等破坏性 SQL
 - 对高风险操作引入人工审批流程
-- 在代理与数据之间建立协议级审计与风险评分
+- 在 Kubernetes 中按上游资源统一部署防护 sidecar
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: Runtime control for agents
-> L77: - **Sidecar.** One binary (`hoop start sidecar`) next to each resource. Each listener decodes one wire protocol and
-> L100: **Session Analyzer.** An agent scores every action's intent and syntax for risk before it executes. Local rules ru
+> L75: - **Sidecar.** One binary (`hoop start sidecar`) next to each resource. Each listener decodes one wire protocol and
+> L98: **Session Analyzer.** An agent scores every action's intent and syntax for risk before it executes. Local rules run
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `41e11056f7f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7e75c0a77126` · [字段定义](../../DATASET.md)*

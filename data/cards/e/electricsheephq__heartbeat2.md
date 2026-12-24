@@ -2,9 +2,9 @@
 
 ⭐ 426 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 组织维护
 
-**为 Hermes 代理提供消息间隙自主唤醒、监视与角色的插件**
+**给 Hermes 代理增加主动唤醒、监视与角色机制的消息插件**
 
-HeartBeat 2.0 是 Hermes 代理的插件，让代理在消息之间持续工作：一次性提醒、周期性跟进、确定性文件/进程/URL/事件监视器，以及带章程和笔记的常设角色。关键机制：无任务时不调用模型，监视器条件判定零模型开销；调度与声明持久化在 SQLite 中；按日设置模型轮次、消息与支出上限，支持静默时段与未回复静音。需 Hermes ≥ 0.21.6 及消息网关或 Desktop/TUI 会话，Python ≥ 3.11，无需额外 API key。
+HeartBeat 2.0 是 Hermes 代理平台的插件，为代理提供消息之间的持续工作能力：定时唤醒、对文件/进程/URL/命令/事件的确定性 watcher，以及带章程与节奏的长期角色。调度状态存于 SQLite，含每日消息条数、每日轮次、花费上限与静默时段等预算控制；watcher 条件满足前不调用模型。需 Hermes ≥ 0.21.6 及消息网关（Telegram/Discord/Slack/WhatsApp 等）或 0.23+ 的 Desktop/TUI，Python ≥ 3.11。基准套件以 34 个确定性场景对比朴素 heartbeat 实现。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ HeartBeat 2.0 是 Hermes 代理的插件，让代理在消息之间持续工作�
 
 ## 能力要点
 
-- 确定性监视器（文件/进程/URL/命令/事件）在条件满足前零模型调用
-- SQLite 持久化调度，重启/休眠后错过触发合并为一次
-- 角色（roles）与自主时间机制，代理自行安排工作节奏
-- 日轮次/消息/支出预算与静默时段护栏
+- 定时唤醒、follow-up、复现检查与确定性 watcher（文件/进程/URL/只读命令/Hermes 事件）
+- 带章程、笔记本与自设节奏的长期角色（roles）机制
+- SQLite 持久化调度与 durable compare-and-set claim 防重复投递
+- 每日消息/轮次/花费预算、静默时段与 no-op 退避暂停
 
 ## 适用场景
 
-- 让代理盯测试日志，失败时主动报错
-- 给代理分派发布说明等常设职责
-- 在 Telegram/Discord 等聊天中设置自然语言提醒
+- 让代理监视构建日志或 nightly run，失败时主动在聊天里报告
+- 给代理指派持续职责（如维护 release notes）并按节奏自动推进
+- 设置定时提醒，代理在到达时间主动发起消息
 
 ## 场景标签
 
- · 领域:AI 代理基础设施/插件
+ · 领域:AI 代理框架/插件
 
 ## 证据(README 行号)
 
 > L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
 > L16: hermes plugins install electricsheephq/heartbeat2 --enable
 > L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
+> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9e4670fd564b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `65fd89aec616` · [字段定义](../../DATASET.md)*

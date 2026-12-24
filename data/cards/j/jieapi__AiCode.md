@@ -2,9 +2,9 @@
 
 ⭐ 550 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jieapi/AiCode) · [官网](https://aicode.murk.top) · 个人维护 · 中文 README
 
-**在 Android 手机上运行的 AI 编程 Agent，内置 Linux 环境**
+**Android 上的 AI 编程 Agent：手机内完成编码、运行与调试**
 
-AiCode 是安装于 Android 的 AI Coding Agent 应用：内置基于 Termux 与 PRoot 的 Alpine Linux 容器和终端，AI 可读写文件、执行 Shell 命令、运行构建工具，也支持远程 SSH 或 Shizuku 作为执行后端。应用不内置模型、不绑定供应商，通过 OpenAI/Anthropic/Gemini 三类协议接入自配的模型与密钥。附带代码编辑器、Git 可视化、MCP 工具扩展、插件系统、检查点回滚与多 Key 轮换等功能。需 Android 8.0+（arm64/x86_64），从 GitHub Releases 下载安装包使用。
+AiCode 是运行在 Android 上的通用 AI 编程助手，内置基于 Termux/PRoot 的 Alpine Linux 容器与终端，无需电脑即可在手机上读写代码、运行命令、调试和构建；也可连接远程 SSH 服务器作为执行后端。模型不内置、不绑定供应商，需自行配置 OpenAI/Anthropic/Gemini 协议的 API Key 与端点。支持 MCP 协议（stdio/HTTP）、插件系统、子代理并行、三种运行模式与检查点回滚。提供 ARM64/x86_64/universal APK 安装包，要求 Android 8.0+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AiCode 是安装于 Android 的 AI Coding Agent 应用：内置基于 Termux 与
 
 ## 能力要点
 
-- 内置 Alpine Linux 容器与多标签终端，代码编写到构建在手机本地完成
-- 模型无关：兼容 OpenAI/Anthropic/Gemini 协议，供应商与密钥自配，支持多 Key 轮换
-- 支持 MCP 协议（stdio/HTTP）动态扩展工具，并提供插件系统与 TypeScript SDK
-- BUILD/PLAN/AUTO 三种权限模式与改码前自动快照的一键回滚
+- 内置 Alpine Linux 容器（Termux/PRoot）与多标签终端，支持导入自定义 rootfs
+- 兼容 OpenAI/Anthropic/Gemini 协议，支持自定义端点、多 Key 轮询与 Token 费用统计
+- 支持 MCP 协议（本地 stdio 与远程 HTTP）、插件系统与自定义 Skills
+- 编码 Agent 具备文件读写、Shell 执行、子代理并行、检查点撤销与 PLAN 只读模式
 
 ## 适用场景
 
-- 没有电脑时在手机上完成写代码、调试与构建
-- 通过 SSH 把手机当作远程服务器的移动开发终端
-- 接入自定义供应商或本地网关的模型进行 AI 辅助编程
-- 用 MCP 服务器和插件扩展 Agent 的工具能力
+- 在手机上完成代码编写、命令执行与项目构建，无需电脑
+- 连接远程 SSH 服务器，把手机当作随身开发工作站
+- 通过 MCP 与插件扩展定制移动端 AI 编程工作流
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ AiCode 是安装于 Android 的 AI Coding Agent 应用：内置基于 Termux 与
 
 ## 证据(README 行号)
 
-> L31: AiCode 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机：内置 Alpine Linux 容器与终端，AI Agent 能读写文件、执行 Shell 命令、运行构
-> L33: 上手无需任何准备：装上 App、在「AI 供应商」配好模型即可直接开发，不用电脑，也不用自己搭建环境。AiCode 不内置模型、不绑定供应商，支持 OpenAI / Anthropic / Gemini 三类协议与自定义供应商，模
+> L52: AiCode 是一款运行在 Android 上的通用 AI 编程助手。它内置开箱即用的 Linux 容器与终端，让你无需电脑也能在手机上完成读写代码、运行命令、调试和构建；同时支持连接远程 SSH 服务器，把手机变成随身开发工作站
+> L55: - **模型自选**：不内置模型、不绑定供应商，兼容 OpenAI / Anthropic / Gemini 协议与自定义端点。
+> L72: - **编码 Agent** — 读写编辑文件、执行 Shell / 后台终端、搜索代码与网页、图片识别与待办清单；支持流式输出、Markdown 渲染与长对话自动压缩。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e6beee273f14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `db844c00cbec` · [字段定义](../../DATASET.md)*

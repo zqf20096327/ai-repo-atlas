@@ -2,9 +2,9 @@
 
 ⭐ 748 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
 
-**为 AI 编码助手装配项目级技能、知识与规则的工具**
+**给 AI 编码助手统一装上项目知识与技能的脚手架工具**
 
-通过 npm 安装的 CLI，为已有编码助手（如 Claude Code、Codex 等 19 个目标）装配项目级 harness：读取项目内证据、询问目标后生成安装计划，用户接受前不写入任何内容。组件包括 273 个技能的渐进式加载、`02-DOCS/` 项目知识库（可作 Obsidian vault，兼容 Open Knowledge Format）、`01-TOOLS/` 工具连接约定与 provider 专属 hooks；可选接入自托管的 rsc-brain MCP 知识服务器做多仓库/多人共享。所有内容保存在项目本地，MIT 许可。
+npm 包 @ericrisco/rsc，为 Claude Code、Codex 等 19 个助手目标安装统一的 harness：项目知识写入仓库内 02-DOCS/ wiki（可用 Obsidian 打开、兼容 Open Knowledge Format），技能从 273 个目录中按需渐进加载并经 symlink 共享，工具连接记录在 01-TOOLS/。安装流程先读项目证据、生成可审阅计划，用户接受后落盘，支持 rsc reassess 重估需求。可选接入自托管 rsc-brain MCP 知识服务器做跨仓库共享与同步；文档与 Brain 目前互不自动同步。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 先审阅后安装：计划含 selected/deferred/excluded 处置与理由，变更时返回 RSC_PLAN_CHANGED 且不写入
-- 273 个可用技能，渐进式加载，各助手通过 symlink 共享 `.rsc/skills/` 基底
-- `02-DOCS/` 项目知识随代码版本化，可连接 rsc-brain 服务器同步团队知识
-- 支持 19 个助手目标，非交互式 onboarding 支持 --accept-plan 参数
+- 先审阅计划后安装：Selected/Deferred/Excluded 三态处置与 SHA-256 计划 ID 确认
+- 273 个技能渐进加载，各助手经 symlink 共享同一 .rsc/skills 基座
+- 02-DOCS/ wiki 随代码版本化，兼容 Obsidian vault 与 Open Knowledge Format
+- 可选连接自托管 rsc-brain 服务器（MCP），含字节级校验同步与冲突合并
 
 ## 适用场景
 
-- 为新项目一站式配置编码助手的知识、技能与工作规则
-- 团队希望项目决策与证据沉淀在仓库内并随 PR 走评审
-- 跨多个仓库共享个人或团队约定时接入自托管知识服务器
-- 只想给现有 rsc 项目安装单个技能而非整套工作流
+- 让多个 AI 编码助手共享同一套项目决策、规则与技能
+- 新会话无需重建上下文，agent 从 02-DOCS/ 读取项目知识
+- 团队把跨仓库通用的约定存入自托管 Brain 服务器
+- 按项目目标审阅并控制 harness 组件的安装范围
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Keep your project knowledge, skills and working rules together across the assistants you already use.
 > L38: |**rsc** (this repo)|The harness: skills and working methods for your assistants, plus each project's knowledge in 
+> L67: rsc-harness makes that choice explicit. It reads evidence within your project root, asks about your goal
 > L93: |**Skills**|A selection from 273 available skills, loaded progressively when relevant.|
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `336a7a8dd601` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `94455c54abf6` · [字段定义](../../DATASET.md)*

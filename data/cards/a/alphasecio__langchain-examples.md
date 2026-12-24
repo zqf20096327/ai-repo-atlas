@@ -2,9 +2,9 @@
 
 ⭐ 553 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alphasecio/langchain-examples) · [官网](https://go.alphasec.io/langchain-examples) · 个人维护
 
-**四合一 LangChain Streamlit 示例应用：联网调研/摘要/新闻速递/文档问答**
+**四合一 LangChain Streamlit 应用：网页研究、摘要、新闻摘要、文档问答**
 
-单个 Streamlit 应用集成四个 LangChain 工具：联网搜索并带引用作答的 Web Research agent、支持文本/网页/PDF 多种摘要形态的 Summarize、按主题生成单段速递的 News Digest，以及把 PDF/文本/Markdown 存入向量库并按页引用作答的 Chat with Docs。向量库默认 Postgres+pgvector，可选 Pinecone；支持 Railway 一键模板或任意 VPS 用 Docker 部署，也可本地 pip 安装运行。需配置 OpenAI key 与至少一个搜索 API key，未设 APP_PASSWORD 时服务器端 key 有被滥用风险（README 明确警示）。
+单个 Streamlit 应用集成四个 LangChain 工具：带引用来源的网页研究 agent、文本/网页/PDF 摘要、主题新闻摘要、以及基于向量库的文档问答（页面级引用）。向量存储默认用 Postgres+pgvector，可切换 Pinecone；网页搜索支持 Tavily、Exa、Firecrawl 等多个服务商，API key 可由服务端环境变量或浏览器侧边栏提供。提供 Railway 一键部署模板，也可在任意 VPS 用 Docker 运行；服务器端存放 key 时需设置 APP_PASSWORD 保护。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 四个工具：Web Research agent、Summarize、News Digest、Chat with Docs
-- 文档问答输出页级引用，Web Research 输出来源引用
-- 向量库可选 pgvector（默认）或 Pinecone，经环境变量切换
-- 支持 8 个搜索 API 供应商可选（Tavily/Exa/Firecrawl/Perplexity/Serper 等）
+- 四个工具：Web Research、Summarize、News Digest、Chat with Docs
+- 向量库可选项：Postgres+pgvector（默认）或 Pinecone
+- 支持 8 个网页搜索服务商，key 可服务端或会话侧栏两种方式提供
+- Railway 部署模板 + Docker 本地运行路径
 
 ## 适用场景
 
-- 部署一个可联网检索并给出引用来源的问答应用
-- 对粘贴文本、网页或 PDF 生成不同粒度的摘要
-- 把本地 PDF/Markdown 文档入库后按页引用追问
-- 按主题自动汇总新闻生成每日速递
+- 部署一个带来源引用的网络研究问答助手
+- 搭建个人 PDF/Markdown 文档库并对话提问
+- 生成任意主题的新闻摘要简报
 
 ## 场景标签
 
-`文档问答` `AI 写作` · 领域:内容生成
+`文档问答` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `b5e5fa824279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6abbb5504475` · [字段定义](../../DATASET.md)*

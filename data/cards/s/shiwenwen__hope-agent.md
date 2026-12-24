@@ -2,9 +2,9 @@
 
 ⭐ 1,878 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shiwenwen/hope-agent) · 个人维护 · 中文 README
 
-**跨设备桌面个人 AI agent：记忆、自主目标与动态工作流**
+**跨设备桌面 AI 助手：记忆、目标推进、多 Agent 编排，可常驻 NAS/云端**
 
-基于 Rust/Tauri/React 的本地优先桌面 AI 助手，macOS 完整支持，Linux/Windows 为实验性，也可在 NAS/云端以服务化方式常驻运行。核心机制：Goal 定义目标、Workflow 动态编排（含多 Agent、并行、验证）、Loop 定时或事件驱动推进、跨会话分层记忆与闲置时整理；提供 Design Space 生成 10+ 类产物、Knowledge Space 共同读写 Markdown 笔记、MCP 客户端与 Hooks、计算机/浏览器控制（需授权）、Docker 沙箱，会话可在桌面/浏览器/IM（Telegram、Discord、Slack、飞书等）之间交接；支持 Ollama 一键本地模型。
+本地优先的桌面个人 AI Agent，也可作为服务常驻 NAS 或云端。提供原生 GUI（Rust/Tauri/React 构建），核心机制包括：Goal 定义目标并持续分解执行、Workflow 动态编排多 Agent 与工具、Loop 按定时或事件推进、跨会话持久记忆与向量检索、Knowledge Space 以 Markdown 共写作为第二大脑、Design Space 生成网页/原型/演示等交付物。支持授予权限后控制桌面与浏览器、执行命令、调用 MCP 工具，并可经 Telegram/Discord/Slack/飞书等 IM 通道跨设备交接会话。macOS 提供完整体验，Linux/Windows 为实验性支持。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Goal/Workflow/Loop/Task/Mode 组合实现后台持续推进的长期任务
-- 跨会话持久记忆（Global/Project/Agent 三层）与闲置时整理、Dream Diary
-- 会话在桌面、浏览器与 IM 渠道间交接，单实例保持记忆与任务状态
-- 一键安装 Ollama 本地模型（含本地 embedding），无需账号或终端
+- Goal/Workflow/Loop/Task 组合的长期自主任务推进机制
+- 跨会话持久记忆，按 Global/Project/Agent 作用域组织，全文+向量检索
+- Design Space 从提示或参考图生成网页/原型/演示等 10+ 交付物并导出代码
+- 内置 MCP 客户端与 Hooks，可经 IM 通道跨设备会话交接
 
 ## 适用场景
 
-- 在桌面工作区讨论、检视仓库、改文件并运行检查
-- 在 NAS 上常驻一个实例，通过浏览器或 IM 随时接入继续任务
-- 把资料组织进 Knowledge Space，让 AI 基于笔记持续产出草稿
+- 在桌面端启动任务，经 IM 在手机上继续，回桌面查看产出
+- 让 Agent 持续推进带完成标准的长期目标，可暂停/恢复/调整
+- 把分散资料组织进知识空间，跨会话召回上下文并产出草稿
+- NAS/自托管用户部署一个常驻实例，经浏览器或 IM 访问
 
 ## 场景标签
 
-`AI 助手` `多智能体` `工作流自动化` `知识库管理` · 领域:Agent 开发
+`多智能体` `AI 助手` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L36: **Hope Agent** is a local-first, desktop-first personal AI agent that can also run continuously as a service. It op
-> L86:  🎯 Goal · keep pursuing the outcome Give Hope Agent an outcome and completion criteria, and it keeps decomposing, e
-> L117:  🖥️ Native GUI and model setup macOS provides the complete desktop experience, while Linux and Windows support is 
+> L61:  🧭 Completes work, not just replies Goal defines the outcome, Workflow dynamically organizes execution, and Loop de
+> L118:  🦙 One-click local models No account, API key, or terminal required. Pick a model that fits your hardware and Hope
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `604cb4079b8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `70fda04f4379` · [字段定义](../../DATASET.md)*

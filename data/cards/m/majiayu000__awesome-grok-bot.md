@@ -2,9 +2,9 @@
 
 ⭐ 230 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 分享页的双语可检索目录（8,857 条）**
+**Grok Bot 公开分享页的可检索目录：查找并添加 AI 队友模板**
 
-社区维护的非官方双语目录，索引 x.ai/bot 的公开 live share 页面：按 Coding、Research、Content、Personal admin 等工作类别组织 8,857 条条目，提供 catalog.json 中的 shelf 编辑导航（featured 等）与可过滤检索站点。每条 share 是复制名称、技能、流程记忆的配方模板，不含个人数据、密钥与第三方插件，添加后需自行重连。另有真实使用案例集与 verified 维护者标记机制，条目通过每日 HTTP 200 检查更新。
+社区维护的非官方目录，索引 x.ai/bot 上的公开 live share 页面（截至快照 8909 条、0 条 verified），用户可在配套网站上按类别与 shelf 过滤检索，打开分享后在 x.ai 上点击 Add 导入。share 是配方而非克隆：复制名称、技能、例程与工作流记忆，不含文件、登录凭据、自定义 MCP/API key。条目按 8 类工作分组，附真实使用案例与安全提示。需要 Grok Bot 订阅（Paid Cursor/SuperGrok 包含）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 索引 8,857 条公开 live share 页面，按 8 个工作类别分组
-- 提供 catalog.json 检索目录与可过滤的 GitHub Pages 站点
-- share 模板机制说明：不含个人/内部数据、登录凭据与密钥
-- 收录真实使用案例（field cases 与多套多 Bot roster 配置）
+- 索引 8909 条公开 Grok Bot live share，按 8 类工作分组
+- 双语目录，配套可检索网站支持按类别与 shelf 过滤
+- share 导入机制说明：配方式复制，不含凭据与个人记忆
+- 附社区真实使用案例与机器人编队（roster）实例
 
 ## 适用场景
 
-- 为 Grok Bot 查找并一键添加现成的 Bot 模板
-- 按工作类别浏览他人搭建的多 Bot 团队配置
-- 了解 share 模板包含与不包含的内容后再导入
+- 为 Grok Bot 查找特定工作场景的现成机器人模板
+- 参考他人的多机器人编队方案搭建自己的 roster
+- 导入前按类别浏览并筛选公开分享页
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L15: Catalog snapshot · 2026-12-23 · **0 verified / 8857 listed**
+> L15: Catalog snapshot · 2026-12-23 · **0 verified / 8909 listed**
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L74: The full list is below, grouped by job. Field cases and gotchas sit above the wall of links.
+> L21: > Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ba577871a4a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bddd8f88e289` · [字段定义](../../DATASET.md)*

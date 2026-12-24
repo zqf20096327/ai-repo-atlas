@@ -2,9 +2,9 @@
 
 ⭐ 402 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
 
-**在 Kubernetes 上部署和管理 OpenClaw AI agent 实例的 operator**
+**在 Kubernetes 上部署管理 OpenClaw AI agent 实例的 operator**
 
-用 Go 编写的 Kubernetes operator，将 OpenClaw AI agent 平台部署到自托管集群：单个 OpenClawInstance CRD 声明式编排 StatefulSet、Service、RBAC、NetworkPolicy、PVC、Ingress 等 9+ 资源，提供非 root 加固、Prometheus 指标、HPA 自动扩缩、S3 备份、自动更新与回滚、实例挂起等生命周期管理。支持 agent 通过 K8s API 自主安装技能/修改配置（allowlist 校验）。通过 Helm 或 Kustomize 安装。OpenClaw 本体另有托管服务，此项目面向自托管用户。
+Go 编写的 Kubernetes operator，通过 OpenClawInstance 自定义资源将 OpenClaw agent 部署调和为 StatefulSet、Service、RBAC、NetworkPolicy、PVC 等资源栈，覆盖安全加固（非 root、只读文件系统、default-deny 网络策略）、Prometheus 指标、HPA 自动扩缩、S3 备份恢复与自动回滚。支持 agent 通过 K8s API 自装技能并经允许列表校验。需 Kubernetes 1.28+ 与 Helm 3，以 Helm chart 或 Kustomize 安装，面向自托管 OpenClaw 的基础设施运维者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单个 CRD 定义完整栈（StatefulSet/RBAC/NetworkPolicy/PVC/Ingress 等）
-- agent 自配置：经 K8s API 自主安装技能、修改配置，allowlist 策略校验
-- S3 备份/恢复、OCI registry 轮询自动更新与健康检查失败自动回滚
-- provider 无关配置，可接任意 AI provider；sidecar 支持 Chromium/Ollama/Tailscale
+- 单个 CRD 声明完整部署栈：StatefulSet、Service、RBAC、NetworkPolicy、PVC、PDB、Ingress 等
+- agent 自配置机制：运行时安装技能、修改配置，每次请求经允许列表校验
+- S3 备份快照、自动更新失败回滚与 5 分钟漂移检测
+- 可选 Ollama/Chromium/Tailscale sidecar
 
 ## 适用场景
 
-- 在自建 Kubernetes 集群上自托管 OpenClaw agent
-- 为多团队提供带网络隔离与命名空间 RBAC 的 agent 部署
-- 需要 agent 实例的监控、备份与自动更新运维能力
+- 在自己的 Kubernetes 集群自托管 OpenClaw agent 而非使用托管服务
+- 为团队按命名空间隔离部署多个 agent 实例
+- 需要对 agent 工作区做定时备份与灾后恢复的运维场景
 
 ## 场景标签
 
- · 领域:AI agent 基础设施/云原生运维
+ · 领域:云原生/基础设施
 
 ## 证据(README 行号)
 
 > L11: **Self-host OpenClaw AI agents on Kubernetes with production-grade security, observability, and lifecycle managemen
-> L26: The operator reconciles this into a fully managed stack of 9+ Kubernetes resources: secured, monitored, and self-he
+> L17: Deploying AI agents to Kubernetes involves more than a Deployment and a Service. You need network isolation, secret
 > L59: |**Flexible**|Provider-agnostic config|Use any AI provider (Anthropic, OpenAI, or others) via environment variables
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `bd356d643959` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `40007ecc3cd8` · [字段定义](../../DATASET.md)*

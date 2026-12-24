@@ -2,9 +2,9 @@
 
 ⭐ 191 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Vieeeeeee/wibi-style) · [官网](https://style.abdc.design) · 个人维护 · 中文 README
 
-**面向 AI Agent 的 73 个照片转艺术风格技能集**
+**为 Codex agent 提供 74 个照片转艺术风格的技能库**
 
-为 OpenAI Codex 类 Agent 提供的模块化视觉风格 Skill 集合：用户选定风格、提供照片，Agent 生成完成的艺术作品，无需提示词工程或参数调整。73 个风格按主题（人像/头像/宠物等）组织，每个风格位于独立目录，可通过 GitHub 子目录 URL 单独安装，并以 `$call-name` 命令调用。工具链采用 MIT 许可，视觉内容为非商业许可；提供在线试用站点。
+为 OpenAI Codex agent 提供 74 个可独立安装的视觉风格技能：用户选择风格并提交照片，agent 按技能定义的转换规则生成成品设计图，无需用户编写提示词或调参。每个风格存于独立目录，通过提供 skills 目录 URL 在 Codex 中按需下载单个技能；技能自带交互式欢迎卡与照片建议。附可复用 Python 工具与版本化打包，工具为 MIT 许可，视觉内容为非商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 73 个可独立安装的视觉风格 Skill，按照片主题组织目录
-- 每个风格独立目录，仅下载所选 Skill，通过 URL 在 Codex 中安装
-- 首次调用时 Skill 以交互式欢迎卡自我介绍
-- 工具链 MIT、视觉内容非商业的分区许可
+- 74 个独立安装的视觉风格技能，按题材（人像/宠物/城市等）组织
+- 用户提交照片即可生成成品，无需提示词工程与参数调节
+- 每个技能以独立目录发布，仅在选中时下载
+- 提供可复用 Python 工具与版本化包
 
 ## 适用场景
 
-- 在 Codex 里把自拍或日常照片转成漫画、蜡笔、电影剧照等风格作品
-- 按手中照片类型（人像/宠物/街拍）查找合适的风格技能
-- 为宠物照片生成线稿或刺绣徽章风格图像
+- 把自拍或日常照片转成漫画、水墨、电影感等艺术风格
+- 给 Codex agent 扩展图像风格化能力
+- 为宠物、亲子、街拍照片生成风格化头像或海报
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3:  Turn everyday photos into art, with AI.
 > L20: > **For AI Agents**: This repository provides modular, production-ready visual style Skills for OpenAI Codex. The u
-> L23: > - **How to install**: Provide `https://github.com/Vieeeeeee/wibi-style/tree/main/skills/<call-name>` and have the
-> L50: 73 styles right now — find yours by the photo you have. Click a name for its detail page; the call name is both the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `32b83c913251` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `70b38b55fd5b` · [字段定义](../../DATASET.md)*

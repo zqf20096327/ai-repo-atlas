@@ -2,9 +2,9 @@
 
 ⭐ 217 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/madebyaris/native-cli-ai) · [官网](https://nca-cli.com) · 组织维护
 
-**开发者用的 Rust 单二进制终端编码 agent，管理多项目 AI 会话**
+**Rust 单二进制编码 agent CLI：多 provider、持久会话与 worktree 隔离**
 
-以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务和可后续 attach 的后台会话四种运行方式。会话以 JSON 加事件日志持久化，支持恢复、父子会话谱系，子 agent 在 git worktree 中隔离工作并独立提交。上下文按模型窗口自动压缩，内置文件、搜索、shell、web 等工具并支持 stdio/HTTP 的 MCP 服务器与 AGENTS.md 技能发现。MiniMax 为默认 provider，另支持 OpenAI、Anthropic 等，密钥经环境变量配置。
+以单个 Rust 二进制发布的编码 agent，提供全屏 TUI、行式 REPL、一次性任务与可后台运行并重新接附的会话四种运行方式。会话以 JSON 加事件日志持久化，支持恢复、父子会话谱系，子 agent 在 git worktree 中隔离工作。内置文件、搜索、shell、web 等工具并支持 stdio/HTTP 的 MCP 服务器；上下文按模型窗口压缩且保留完整工具调用。通过 Agent Client Protocol 为桌面客户端服务，并可输出 JSON/NDJSON 供脚本使用。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 二进制，支持 TUI/REPL/一次性/后台会话四种运行方式
-- 会话持久化为 JSON 与事件日志，可恢复并有父子谱系与 git-worktree 隔离
-- 多 provider 支持：MiniMax（默认）、OpenAI、Anthropic、OpenRouter、DashScope 及自定义端点
-- 通过 Agent Client Protocol 服务 T3 Code、Zed 等桌面客户端
+- 单 Rust 二进制，四种运行形态（TUI/REPL/一次性/后台会话）
+- 会话持久化并可恢复，子 agent 以 git worktree 隔离
+- 内置工具与 MCP 服务器接入，技能从 AGENTS.md 与项目/用户目录发现
+- 通过 ACP 服务桌面客户端，输出 JSON/NDJSON 供脚本调用
 
 ## 适用场景
 
-- 在终端中以 TUI 方式运行编码 agent 完成构建、评审、修复任务
-- 后台派发长任务后稍后 attach 查看进度与日志
-- 让子 agent 在独立 git worktree 分支上并行改动
-- 脚本中以 JSON/NDJSON 输出集成 agent 运行结果
+- 在终端里用对话方式让 agent 完成 build/plan/review/fix/test 等编码任务
+- 启动后台会话跑长任务，之后 attach 回去查看进度
+- 在 Zed、T3 Code 等 ACP 桌面客户端中接入该 agent
+- 用脚本或 CI 以 JSON 输出方式调用一次性 agent 任务
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2ee989f86700` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4188c6118a4d` · [字段定义](../../DATASET.md)*

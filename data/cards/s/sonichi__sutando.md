@@ -2,9 +2,9 @@
 
 ⭐ 413 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sonichi/sutando) · [官网](https://sutando.ai) · 个人维护
 
-**Mac 上的个人 AI 助手：语音操控、代接会议电话、自主写码**
+**自托管的个人 Mac AI 助手：语音/会议/来电代办与自主构建**
 
-运行于 macOS 的个人 AI agent，提供语音对话、屏幕读写、日历与联系人读取、Zoom/Google Meet 代会、电话拨打、多渠道触达（Telegram/Discord/邮件等）与跨 Mac 迁移。核心机制是通过用户已登录的 Claude Code 或 Codex CLI 会话执行任务，无需另购 API key；空闲时运行 15 分钟一次的自主循环，监控健康、学习用户模式并生成缺失能力。项目处于 Alpha 阶段，30 项功能已验证可用，电话/Telegram/Discord 需外部服务配置。
+运行在用户自己的 Mac 上的开源个人 AI 代理，通过 Claude Code 或 Codex CLI 会话驱动，无需按 token 计费的核心 API key。提供实时语音（Gemini Live）、屏幕读取与改写、代接 Zoom/Google Meet 会议、代打电话（Twilio）、多渠道触达（Telegram/Discord/邮件/电话）等能力；空闲时运行每 15 分钟一次的自主循环，监控自身健康、学习用户模式并构建缺失功能，多数代码由其自行编写。当前为 Alpha 阶段，30 项能力已验证、3 项需外部配置。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 语音实时交互（Gemini Live WebSocket）与电话/会议代接
-- 核心 agent 复用用户已登录的 Claude Code 或 Codex CLI 会话，无按 token 计费的核心 API key
-- 自主循环每 15 分钟处理 tasks/ 队列、执行健康检查并构建新能力
-- 双 Mac 协同：原 agent 通过 Discord 通道自行完成新机配置与服务迁移
+- 通过所选的 Claude Code 或 Codex CLI 会话运行，核心无需 pay-per-token API key
+- 语音代理与会话服务器基于 Gemini Live，浏览器与电话双通道实时交互
+- 自主构建循环（cron 每 15 分钟）自检健康、发现技能并编写缺失能力
+- 多 Mac 协同：两代理通过 Discord 自行协调服务迁移与 24/7 接听
 
 ## 适用场景
 
-- 工作间隙用语音让它改文档、修文件、查屏幕内容
-- 让 agent 代我参加 Zoom/Google Meet 会议并产出纪要
-- 外出时用手机语音远程操控家里的 Mac 干活
-- 空闲时段让 agent 自主学习我的模式并补齐缺失功能
+- 工作时语音指令让 AI 直接改写屏幕上的文档内容
+- 让 AI 代替自己加入会议并生成纪要
+- 通过手机语音远程指挥 Mac 完成任务
+- 空闲时段让代理自动学习个人工作模式并补齐功能
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `编码 Agent` · 领域:编码与开发
+`AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: Voice, vision, screen, meetings, calls when I'm engaged. Learns my patterns, ships its own code when I'm not. Runs a
+> L5: **My AI Stand — Realtime by Day, Rewriting Itself by Night.**
 > L94: - **Core agent** (Claude Code or Codex CLI) — executes tasks with full system access. The persistent CLI session pr
-> L61: **Get better on its own.** When you're not giving it tasks, Sutando runs an autonomous build loop — it monitors its
+> L101: - Claude Code or Codex CLI — whichever you select
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `607ce991e313` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b4d41896e16e` · [字段定义](../../DATASET.md)*

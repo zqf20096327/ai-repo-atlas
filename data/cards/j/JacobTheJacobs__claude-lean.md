@@ -2,9 +2,9 @@
 
 ⭐ 506 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JacobTheJacobs/claude-lean) · [官网](https://www.npmjs.com/package/claude-lean) · 个人维护
 
-**为 Claude Code 用户降低 token 与编码成本的优化插件**
+**为 Claude Code 用户降低 token 消耗与编码成本的优化器**
 
-Claude Code 的优化插件：通过关闭 next-prompt 建议、自动会话标题、idle recap 等后台请求，移除低频工具条目、缩短重复的 skill 描述并避免 prompt-cache 失效，降低 token 消耗。不改行为指令，安装时备份现有配置，支持一键卸载，并附 doctor 检查与基于本地日志的费用报告。附 SWE-bench/THOL 基准数据，作者注明结果随工作负载与版本变化。
+一个针对 Claude Code 的开源 token/成本优化工具：通过减少后台请求（下一条提示建议、自动会话标题、空闲回顾）、移除极少使用的工具条目、缩短重复的 skill 描述、避免 prompt 缓存失效来降低开销，不改变行为指令。安装时备份现有配置，可一键卸载回滚；基于本地日志生成用量成本报告（完整版/卡片版）。README 附带 SWE-bench 等基准的测量结果，并注明结果随工作量、模型与 Claude Code 版本而异。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Claude Code 的优化插件：通过关闭 next-prompt 建议、自动会话标�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条 npx 命令安装，可逆卸载，安装时备份配置
-- 减少后台请求与重复 prompt 开销，避免缓存失效
-- doctor 检查与基于本地日志的用量费用报告
-- 附带 SWE-bench（33 任务）与 THOL 基准测量数据
+- 一条命令安装，可逆卸载，安装时备份现有配置
+- 基于本地日志生成成本报告与卡片式摘要
+- 附带 SWE-bench Verified（33 任务）与 THOL 基准的测量数据
+- 无可遥测声明，MIT 许可
 
 ## 适用场景
 
-- 降低 Claude Code 日常编码的 token 账单
-- 排查 Claude Code 隐藏后台请求的开销来源
-- 在不改变编码工作流的前提下压缩上下文占用
+- 降低 Claude Code 的 API 用量成本
+- 排查 token 被后台功能消耗的原因
+- 在保持现有编码工作流的前提下精简提示上下文
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/LLM 用量优化
 
 ## 证据(README 行号)
 
-> L9: **Claude Lean is a free, open-source Claude Code optimizer** that helps reduce this hidden overhead while keeping yo
-> L25: Claude Lean reduces background requests, removes a rarely used tool entry, shortens repeated skill descriptions, an
+> L1: # Claude Lean — Claude Code Token & Cost Optimizer
+> L11: **Claude Lean is a free, open-source Claude Code optimizer** that helps reduce this hidden overhead while keeping y
+> L27: Claude Lean reduces background requests, removes a rarely used tool entry, shortens repeated skill descriptions, an
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `2a805e69b71a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f2b308ea3f67` · [字段定义](../../DATASET.md)*

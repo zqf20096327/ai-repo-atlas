@@ -2,9 +2,9 @@
 
 ⭐ 124 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/opencoredev/sandbox-sdk) · [官网](https://sandbox-sdk.app) · 组织维护
 
-**给服务端 TypeScript 与 agent 提供统一沙箱代码执行 API**
+**为服务端 TypeScript 提供统一沙箱 API，适配多提供商**
 
-面向服务端 TypeScript 开发者与 AI agent 开发者的沙箱 SDK：用一个 API 在 21 个云沙箱提供商（E2B、Daytona、Vercel Sandbox、Upstash Box、Railway 等）、本地 Docker 或进程内 agentOS 上创建沙箱、运行命令、读写文件并暴露预览 URL，切换提供商只需更改一处 import。提供 sandboxTools 将沙箱转化为 agent 可调用工具，支持 Vercel AI SDK、OpenAI Agents SDK、Mastra 及 MCP；自带 CLI 与测试用内存沙箱。要求 Node.js 22+ 或 Bun 1.3+，不支持 edge 运行时。
+为服务端 TypeScript 应用提供创建沙箱、运行命令、编辑文件、暴露预览端口的单一 API；同一代码可切换 21 家云提供商（E2B、Daytona、Vercel Sandbox、Upstash Box 等）、本地 Docker 或进程内 agentOS，切换提供商只需改一处 import。提供 sandboxTools 将沙箱转为 agent 可调用的工具，适配 AI SDK、Mastra、OpenAI Agents SDK 及零依赖 MCP；附带 CLI 用于环境检查、命令执行与 MCP stdio 暴露。MIT 许可，npm 安装，需 Node.js 22+ 或 Bun 1.3+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 同一代码可在 21 个云提供商、本地 Docker 或进程内 agentOS 运行，切换只需改一处 import
-- sandboxTools 将沙箱暴露为 agent 工具，注册的密钥不会传给模型
-- 支持 MCP 暴露沙箱，内置 doctor/providers/run/mcp CLI
-- 支持沙箱暂停、恢复、快照、按 key 复用与生命周期事件
+- 统一 API 覆盖 21 个沙箱提供商，切换只需改一处 import
+- sandboxTools 将沙箱转为 agent 工具（run/读写文件/后台进程）
+- 支持 pause/resume/snapshot 与按 key 复用沙箱
+- 内置 CLI 与 MCP stdio，零额外包暴露沙箱
 
 ## 适用场景
 
-- 为 AI agent 提供可运行命令与编辑文件的隔离沙箱
-- 在多个沙箱云服务商之间切换而不改业务代码
-- 本地 Docker 中运行不受信代码并保留迁移到云的路径
-- 通过 MCP 将沙箱能力暴露给支持 MCP 的客户端
+- 给 AI agent 一个执行命令和编辑文件的隔离环境
+- 为每个用户或会话分配独立沙箱并跨请求复用
+- 在多个云沙箱提供商之间切换而改动代码最小
+- 在本地 Docker 中运行不受信代码后再迁移到云提供商
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `a1595106894c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ba053556bad6` · [字段定义](../../DATASET.md)*

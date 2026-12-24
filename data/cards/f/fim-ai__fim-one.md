@@ -2,9 +2,9 @@
 
 ⭐ 1,594 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
 
-**面向全球×中国企业的一体化自托管 Agent 编排平台**
+**面向全球化×中国企业的自托管 agent 平台，统一连接各类系统**
 
-自托管（source-available）的企业级 agent 平台，将已有系统（全球 SaaS 与中国栈：飞书、企业微信、钉钉、达梦、人大金仓等）通过统一 agent core 接入。提供 Standalone 助手、嵌入式 Copilot、Hub 集中编排三种模式；核心机制包括 LLM 生成的动态 DAG 规划、ReAct 循环、LLM 环路外运行的 Hook 审批系统、RAG 管线、市场与多租户管理。Docker 快速启动，支持任意 OpenAI 兼容 LLM 提供商；云托管版为 Early access。
+将企业已有的系统（ERP/CRM/数据库、全球 SaaS 与中国栈如飞书/企业微信/钉钉/达梦/人大金仓）接入同一 agent 核心的平台。提供三种交付形态：独立助手、嵌入宿主系统的 Copilot、中央 Hub。核心机制包括 LLM 运行时生成 DAG 执行计划、ReAct 推理循环、Hook 系统在 LLM 循环外做敏感工具调用的人工审批、三层内容护栏、RAG 管线、市场与多租户管理。Docker 部署或本地开发运行，通过 OpenAI 兼容接口配置任意 LLM。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 三种交付模式：Standalone 助手、嵌入式 Copilot、Hub 集中编排
-- 运行时动态 DAG 规划与 ReAct 推理循环，自动重规划
-- LLM 环路外的 Hook 系统实现敏感工具调用的人工审批
-- 接入中国数据库（达梦、KingbaseES、瀚高）与飞书审批卡片
+- 三种交付形态（Standalone/Copilot/Hub）共用同一 agent 核心
+- 运行时 LLM 生成 DAG 计划，asyncio 并发执行并自动重规划
+- Hook 系统实现敏感工具调用的人工审批卡（聊天内或飞书群）
+- 数据库连接器覆盖达梦、KingbaseES、瀚高等中国国产数据库
 
 ## 适用场景
 
-- 把 ERP/CRM/IM 等分散系统统一接到一个 agent 平台编排
-- 需要自托管并对数据驻留有要求的企业部署 AI 助手
-- 为敏感工具调用配置群内人工审批流程
-- 用测试集对 agent 做并行评测（评测中心）
+- 让企业内分散的 ERP/CRM/IM 系统通过一个 agent 统一调度
+- 部署需人工审批敏感操作的企业级 agent
+- 搭建跨全球 SaaS 与中国办公栈的自动化工作流
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` `模型网关` `RAG` · 领域:Agent 开发
+`工作流自动化` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L13: **All-in-One Agent Platform for Global × China Enterprises.**
 > L26: Global enterprises run a sprawl of systems that don't talk to each other — ERP, CRM, OA, HR, finance, databases, IM
-> L32: |**Hub**|Central AI orchestration across all connected systems|Portal / API|
-> L109: - **Any system, one pattern** — Connect APIs, databases, MCP servers. Actions auto-register as agent tools with au
+> L166: FIM One works with **any OpenAI-compatible provider**:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3bb6e3b8d19a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dc3c40ab7fb9` · [字段定义](../../DATASET.md)*

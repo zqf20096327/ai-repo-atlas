@@ -2,9 +2,9 @@
 
 ⭐ 489 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
-**开源 agent 框架：用 Python 程序编写并运行 AI 代理**
+**Agent 即 Python 程序的开源 agent 运行框架与工作台**
 
-开源 agent harness，核心抽象是把 agent 写成 Python 程序：模型调用以 self(...) 形式嵌入代码，分支/重试/校验为普通代码逻辑，每次模型与函数调用构成可检查、分支与回放的图节点。agent 可向自身类写入新方法作为下一轮可调用工具。提供桌面 App（含聊天、文件、终端、内置浏览器与后台计算机操作）、CLI、Web UI 与 TUI；支持 300+ 模型提供方与本地模型，以及定时任务、Telegram/Discord/Slack/WeChat 接入。AGPL-3.0 许可，附论文引用。
+开源 agent harness，将 agent 表示为 Python 程序：分支、重试与校验是普通代码，self(...) 是一次模型调用；agent 可向自身类写入新方法作为下一轮可调用的工具，每次模型/函数调用记录为可检查、分支与重放的图节点。提供桌面 App（macOS/Windows/Linux 安装包）、CLI、Web 与终端 UI 四种形态，内置浏览器与后台 computer use，支持计划任务与 Telegram/Discord/Slack/WeChat 接入。AGPL-3.0 许可，附论文引用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- agent 即 Python 程序：self(...) 为模型调用，代码保证步骤执行
-- agent 可向自身写入新方法作为下一轮工具
-- 每次调用的图节点可检查、分支与回放，子代理在独立分支运行
-- 桌面 App/CLI/Web/TUI 多形态工作区，300+ 提供方与本地模型
+- agent 即 Python 程序：分支、重试、校验以代码表达，模型决策由代码保证执行
+- agent 可自我编程：写入自身类的新方法在下一轮成为可调用工具
+- 图结构执行记录：每个节点可检查、分支与重放，子 agent 在独立分支工作
+- 桌面 App、CLI、Web、TUI 多形态，支持计划任务与聊天平台常驻接入
 
 ## 适用场景
 
-- 用 Python 编写带分支重试校验的 AI 工作流
-- 在桌面工作区里让 agent 操作浏览器与终端完成任务
-- 通过 Telegram/Discord 等与常驻 agent 保持对话
+- 用 Python 编写带分支与校验的 agent 工作流
+- 在本地工作台中让 agent 操作浏览器与桌面应用
+- 为自研系统构建基于 SDK 的 agent 应用
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` · 领域:Agent 开发
+`Agent 框架` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Agents program anything. Workflows, apps with AI inside, and the agents themselves. An open-source agent harness wh
-> L59:  Agents are Python programs Branches, retries and checks are ordinary code; <code>self(...)</code> is a model call.
-> L66:  Any model 300+ providers and local models; several keys per provider, switched automatically at a limit.
+> L57:  Agents are Python programs Branches, retries and checks are ordinary code; <code>self(...)</code> is a model call.
+> L64:  Any model 300+ providers and local models; several keys per provider, switched automatically at a limit.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9b7b2f632b67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `65b772211f44` · [字段定义](../../DATASET.md)*

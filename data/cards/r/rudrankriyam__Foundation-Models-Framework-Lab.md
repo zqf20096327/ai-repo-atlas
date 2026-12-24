@@ -1,10 +1,10 @@
 # rudrankriyam/Foundation-Models-Framework-Lab
 
-⭐ 1,194 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护
+⭐ 1,194 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护 · 中文 README
 
-**测试 Apple 基础模型框架的 iOS/macOS 实验工作台**
+**iOS/macOS 工作台：学习和测试 Apple Foundation Models 框架**
 
-原生 iOS 与 macOS 应用，围绕 Apple Foundation Models 框架组织学习与实验流程：包含 18 个可编辑配方、14 个引导实验、工作区与 Playground，可编辑提示词与指令、配置运行时与工具、流式输出、持久化运行历史并导出 Swift 代码与可复现证据。内置九个工具配方（天气、搜索、HealthKit 等），支持结构化输出、多语言会话、RAG 检索，另附适配器训练工具与独立 CLI 仓库。需 Apple Silicon 设备并启用 Apple Intelligence 才能实机运行模型。
+面向 Apple Foundation Models 框架的原生 iOS/macOS 实验应用，将提示词、配置、工具、会话记录与运行证据集中管理。含 18 个可编辑配方、5 个引导实验室、3 个工作坊；Playground 支持流式多轮对话、语音输入、实验保存与 Swift 导出；Runs 页持久化运行状态、工具调用与 token 用量。需 Apple Silicon、Apple Intelligence 与 Xcode 27.2+；真实模型运行需物理设备，模拟器仅用于编译与界面验证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Library/Playground/Runs 三区结构：配方运行、提示编辑、运行证据检查
-- 九个内置工具配方与可组合的工具界面
-- 结构化输出（@Generable/@Guide）、多语言会话与 RAG 检索
-- macOS 适配器对比工作区与 fmas 训练导出 CLI
+- 18 个可编辑配方、5 个引导实验室、3 个工作坊，覆盖框架各 API
+- Playground 流式对话、语音输入/合成与实验配置保存导出
+- 9 个内置工具配方（天气、搜索、HealthKit、Apple Music 等）
+- RAG 文档索引与语义检索（LumoKit/VecturaKit）及多语言会话
 
 ## 适用场景
 
-- 为 Apple Foundation Models 框架的各 API 逐项跑通示例
-- 对比适配器前后同一提示词的输出与耗时
-- 构建基于 HealthKit 授权数据的本地模型应用原型
-- 导出 Playground 配置为 Swift 代码用于自建应用
+- 逐一修改配方参数，即时运行观察 Foundation Models API 行为
+- 组合内置工具构建带工具调用的提示并导出 Swift 代码
+- 检查每次运行的 transcript、工具调用、耗时与 token 用量
+- 基于授权 HealthKit 数据构建问答与仪表盘
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `b45285605b88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b1711c1ae63e` · [字段定义](../../DATASET.md)*

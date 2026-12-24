@@ -1,16 +1,16 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 1,047 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护
+⭐ 1,047 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
-**把 Gemini 网页版/AI Studio 订阅接入本地 MCP 工具的 Chrome 扩展**
+**把 Gemini 网页/AI Studio 订阅变成本地编码 agent 的 Chrome 扩展**
 
-基于 MCP SuperAssistant v0.7.3 的社区增强分支 Chrome 扩展：将 Google AI Studio 与 Gemini 网页对话连接到本地项目与 MCP 服务器，读取/编辑本地文件、运行 shell 命令并自动执行多轮工具调用循环。内置 Compact 指令控制上下文、可选 RTK 压缩终端输出，提供 WebCodex 集成与 Windows/macOS/Linux 启动脚本。零构建 .zip 安装，无 Git/pnpm；使用 npx 代理时需 Node.js。
+基于 MCP SuperAssistant v0.7.3 的社区增强分支，以 Chrome 扩展 + 本地代理形式将 Gemini Web 与 Google AI Studio 聊天接入本地项目与 MCP 服务器，复用现有订阅额度而不产生额外 API 账单。机制上支持批量与并发工具调用（含 >60s 长调用）、阻断历史消息重放、Compact 指令与可选 RTK 输出压缩、工具卡片图片附件、简中/英文界面切换。预构建 .zip 无需 Git/pnpm 即可加载；源码构建需另行参考指南。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多轮工具调用循环：批量并发与超过 60 秒的调用、阻止历史回放与陈旧结果
-- WebCodex 集成：本地项目文件夹以 MCP 工具形式暴露（读文件、搜代码、跑命令）
-- RTK 可选压缩裁剪搜索/测试/构建等冗长 CLI 输出
-- 简体中文与英文 UI，跨站点 Custom Instructions 持久化与导入导出
+- 复用 Gemini Web / AI Studio 订阅与免费额度，零额外 API 账单
+- 多轮自动工具调用循环：批量并发、阻断历史重放、编辑时中止自动提交
+- 零构建 .zip 安装，兼容任意标准 MCP 服务器，提供 Windows/macOS/Linux 启动脚本接入 WebCodex
+- 工具结果图片自动附件（PNG/JPEG/WebP，≤4 MiB/图）与 RTK 终端输出压缩
 
 ## 适用场景
 
-- 复用 Gemini 订阅/AI Studio 免费额度驱动本地编码代理，不付额外 API 账单
-- 在浏览器聊天界面中自动读写本地代码并运行构建与测试
-- 接入任意标准 MCP 服务器扩展聊天页面的工具能力
+- 用现有 Gemini 订阅让 AI 直接读写本地代码、跑构建和测试
+- 在 AI Studio Build/Apps 工作区中使用自动多轮工具循环
+- 通过 WebCodex 把本地项目文件夹暴露为 MCP 工具供网页聊天调用
+- 需要中英双语界面的 MCP 浏览器接入方案
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L7:  Turn your Google AI Studio and Gemini Web subscription into a hands-free local AI coding agent with zero API-billin
 > L23: **MCP SuperAssistant G** is a community-enhanced Chrome extension (based on MCP SuperAssistant v0.7.3) that plugs a
-> L27: 3. **Zero-build `.zip` install that works with any MCP server.** Extract the `.zip` and load it in Chrome with no G
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ca928325d1b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f416660964c6` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # proxysoul/Empryo
 
-⭐ 1,697 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 组织维护
+⭐ 1,697 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 个人维护
 
-**给开发者的 AI 编码代理：基于仓库地图与 AST/LSP 编辑代码**
+**面向开发者与普通用户的多平台 AI 编码 agent**
 
-一个 AI coding harness，覆盖桌面、终端与无头 CI 三种形态：先构建仓库的代码地图并自动安装所需语言服务器，再按函数/类符号精确替换编辑代码，同一回合内运行类型检查、lint 与测试并自我修复。按项目记录决策与历史 bug。支持接入任意模型或已有订阅的 plan。安装走 curl/irm 脚本，桌面安装包仅从官网下载。注意：本仓库仅含 SoulForge 许可下的 v2 核心与引擎代码，v3 起的完整产品为闭源专有软件。
+Empryo 提供桌面、终端与手机三端的编码 agent：先为项目建立代码地图，按函数/类名称精确编辑，并在同一回合内运行 typecheck、lint 和测试自查；按项目记录决策与历史缺陷。Mito 功能可同时管理多个单任务 agent，执行推送/发布前需用户确认。通过 /login 支持用已有订阅（ChatGPT、Copilot、Grok、Kimi）登录，也接受 API key 或本地模型。注意：仓库声明非开源，且当前版本私有开发，页面 release 不可安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 先读代码地图再编辑：按函数/类符号精确替换
-- 同一回合内自动运行 typecheck/lint/测试并修复
-- 后台自动安装语言服务器并检测测试/lint/类型检查命令
-- 同一 agent 与记忆在桌面、终端、无头 CI 通用
+- 基于代码地图先读后改，按函数/类名精确编辑
+- 同一回合内自查 typecheck、lint 与测试并修复
+- Mito 可并行管理多个单任务 agent，推送/发布需确认
+- 手机扫码 /remote 远程查看与控制电脑上的 agent
 
 ## 适用场景
 
-- 让 AI 代理在本地仓库执行带验证的代码修改
-- 在 CI 中无头运行编码代理完成自动化改动
-- 希望代理理解跨文件引用关系后再动手编辑
+- 在桌面和终端用 AI agent 修改与重构代码
+- 让多个 agent 并行处理跨项目的编码任务
+- 在手机上远程查看并批准 agent 的执行步骤
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: Then connect a model and prompt. Code intelligence works out of the box: Empryo maps your code, installs the langua
-> L56: This repository contains the public SoulForge v2 core and engine code under its existing SoulForge license. It is n
+> L41: Run `/login` and sign in with a subscription you have, like ChatGPT, Copilot, Grok or Kimi. An API key or a local m
+> L77: Same agent, same map, same memory. Run it in the terminal, without a screen in scripts and CI, or in any editor tha
+> L87: Issues, translations and morphs for Empryo. The source code you see here is SoulForge v2, the version before Empryo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `42ff5c4094cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `673b26a7fcd3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 140,407 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ggml-org/llama.cpp) · [官网](https://llama.app) · 组织维护
 
-**在本地与云端多硬件上以 C/C++ 运行 LLM 推理的工具**
+**C/C++ 实现的本地 LLM 推理运行时与工具集**
 
-基于 ggml 库构建的 LLM 与多模态模型推理引擎，目标是以最小配置在广泛的硬件上实现本地与云端推理。提供 cli、server、completion、TTS、GBNF 语法等工具，llama-server 暴露 OpenAI 兼容的 REST API。安装途径包括 curl/PowerShell 脚本、官网安装器、Docker、预编译二进制与源码构建；模型可直接从 Hugging Face 拉取 GGUF 运行。README 未给出具体硬件配置要求。
+基于 ggml 库构建的 LLM 与多模态模型推理项目，目标是在本地与云端的广泛硬件上以最小配置运行推理。提供 cli、completion、server 等工具，llama serve 启动 OpenAI 兼容 REST API；支持从 Hugging Face 直接下载并运行 GGUF 模型，内置聊天应用。安装方式包括脚本、安装包、Docker、预编译二进制与源码构建，另有多 GPU、Android 构建、TTS、GBNF 语法等文档。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 提供 OpenAI 兼容的 REST API 服务器（llama-server）
-- 支持从 Hugging Face 直接下载并运行 GGUF 模型
-- 覆盖本地与云端、广泛硬件的推理支持，含 Multi-GPU 与 Android 构建文档
-- 工具链包括 CLI、completion、server、TTS 与 GBNF 语法
+- 基于 ggml 的 C/C++ LLM 推理实现
+- llama serve 提供 OpenAI 兼容 REST API
+- llama cli 支持从 Hugging Face 直接下载运行 GGUF 模型
+- 多 GPU、Docker、Android 等多种运行与构建路径
 
 ## 适用场景
 
-- 在本地机器上无 GPU 集群地运行大语言模型推理
-- 通过 llama-server 向应用提供 OpenAI 兼容的推理接口
-- 在 Android 或多 GPU 环境下部署推理
+- 在本地机器上运行 GGUF 格式的 LLM
+- 启动 OpenAI 兼容 API 供应用接入
+- 为应用生成补全与 TTS 输出
 
 ## 场景标签
 
@@ -45,7 +45,7 @@
 ## 证据(README 行号)
 
 > L18: The main goal of `llama.cpp` is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performa
-> L20: The `llama.cpp` project is built on top of the ggml library.
+> L45: # Launch OpenAI-compatible API server
 > L46: llama serve -hf ggml-org/Qwen3.5-0.8B-GGUF
 
 ## 星数曲线
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e1454951c11f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a062bf224553` · [字段定义](../../DATASET.md)*

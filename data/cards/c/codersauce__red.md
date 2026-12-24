@@ -1,10 +1,10 @@
 # codersauce/red
 
-⭐ 322 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
+⭐ 322 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 组织维护
 
-**给开发者用的 Vim 风格终端编辑器，内置 AI agent 编辑协作**
+**Rust 编写的 Vim 风格终端编辑器，内置编辑器上下文的 AI agent 集成**
 
-Rust 编写的终端模式编辑器，零配置打开文件即可编辑，提供 Vim 动作兼容、可选 Helix 编辑模式、tree-sitter 语法高亮、内置 LSP 默认配置与 Husk 语言服务器。AI 部分：通过 Codex 或 Claude Code CLI 接入 agent 工作区，支持带编辑器上下文的提问、内联辅助、原生编辑的审查/撤销（:AgentHistory）与 Codex 生成的提交信息。安装提供 Homebrew/Nix/Scoop/DEB/RPM/安装脚本与 Windows PowerShell 安装器，另有桌面窗口封装 Revide。
+以 Rust 编写的 Vim 风格终端编辑器，开箱即用无需配置，提供多种模式、tree-sitter 语法高亮、内置 LSP 默认配置、原生 Git 工作区与 Lua 插件运行时（13 个内置插件）。编辑模型可在 Vim 与 Helix 之间切换（默认关闭 Helix）。AI 集成部分：通过 Codex 或 Claude Code CLI 提供 agent 工作区、内联辅助与 Codex 生成的 commit message，支持 Alt-f 观看编辑、AgentHistory 回看或回滚修改，内联功能与 commit message 仅支持 Codex。提供 Homebrew/Nix/Scoop、安装脚本、DEB/RPM、PowerShell 安装包及 Revide 桌面预览版。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的终端模式编辑器，零配置打开文件即可编辑，提供
 
 ## 能力要点
 
-- 接入 Codex 或 Claude Code 的持久 agent 工作区，带历史与可撤销的本地编辑审查
-- Vim 六模式兼容与可选 Helix 编辑模型（默认关闭，config.toml 开启）
-- 内置 Git gutter、hunk 操作与全屏 Git 工作区，支持 Codex 生成提交信息
-- 内嵌 Lua 运行时，13 个内置插件，作者 SDK 与 plugin CLI
+- 与 Codex/Claude Code CLI 集成，提供持久 Agent 工作区与内联辅助
+- tree-sitter 高亮 16+ 语言并内置多语言 LSP 默认配置
+- 原生 Git 操作工作区与 Codex 生成的 commit message
+- 嵌入式 Lua 5.5 运行时与 13 个内置插件
 
 ## 适用场景
 
-- 在终端里用 Vim 键位零配置编辑代码
-- 配合 Codex/Claude Code 在编辑器内查看、审查并撤销 AI 修改
-- 一站式管理 Git 暂存、提交、分支、rebase
-- 用 Lua 编写和安装自定义插件与主题
+- 在终端中无需配置即可使用 Vim 按键编辑文件
+- 让 agent 基于编辑器上下文修改代码并逐行回看回滚
+- 在编辑器内完成 Git 暂存、提交、rebase 等操作
+- 为编辑器编写 Lua 插件并本地测试
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Rust 编写的终端模式编辑器，零配置打开文件即可编辑，提供
 
 > L10: Red is a Vim-style terminal editor. Open a file and start editing without
 > L146: |`Space A`|Ask the agent with editor context|
-> L194: - a persistent full Agent workspace and bounded inline assistance with
+> L168: **Set up the Agent** with `codex login` or Claude Code.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5838fa567831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `956204c06d67` · [字段定义](../../DATASET.md)*

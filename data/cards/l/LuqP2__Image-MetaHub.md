@@ -2,9 +2,9 @@
 
 ⭐ 345 · TypeScript · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/LuqP2/Image-MetaHub) · [官网](https://imagemetahub.com) · 个人维护
 
-**本地优先的 AI 生成图库管理器：按提示词/模型/相似度检索**
+**本地优先的 AI 生图整理库：按提示词/模型/相似度检索**
 
-本地运行的桌面媒体库应用，将 ComfyUI、Automatic1111、InvokeAI 等生成工具的输出文件夹索引为可搜索库：按提示词、模型、LoRA、采样器、标签等元数据过滤，另提供本地视觉相似搜索（需单独下载模型，支持 GPU 加速）。支持图片、视频、音频与 3D 格式浏览，展示生成参数与血缘链，管理提示词与本地模型文件，并可在应用内连接运行中的 ComfyUI 或 Automatic1111。核心功能免费，Pro 订阅解锁模型管理、生成与批量工具。
+把本地生成输出文件夹变成可检索的桌面媒体库：读取 ComfyUI、Automatic1111、InvokeAI 等工具写入的生成元数据，支持按提示词、checkpoint、LoRA、采样器、标签过滤，并提供本地运行的视觉相似搜索（需单独下载模型，索引可暂停、可选 GPU 加速）。文件不移動、无上传、无账户。Windows 提供安装包/便携版，macOS 提供 DMG，也可从源码用 npm 运行。核心免费，生成工作流与模型管理等 Pro 功能需付费或试用。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 按提示词、checkpoint、LoRA、采样器、ComfyUI 节点等元数据组合过滤检索
-- 本地视觉相似搜索与文生图视觉查询，支持离线运行
-- 读取 ComfyUI/A1111/InvokeAI 等十余种工具的生成元数据，展示血缘链与来源
-- Pro 内置 ComfyUI Workspace 与 Automatic1111 API 集成，可生成与下发参数
+- 按提示词、模型、LoRA、元数据检索本地生成图片
+- 本地视觉相似搜索与文生图查询（实验性）
+- 读取 ComfyUI/A1111/InvokeAI/Forge 等 13+ 工具的生成元数据
+- 谱系追踪（img2img/inpaint/outpaint 链）与影子元数据编辑
 
 ## 适用场景
 
-- 在海量出图文件夹里按提示词或 LoRA 找回某张生成图
-- 整理、打标并收藏本地扩散模型的输出媒体
-- 在应用内直接查看图片生成参数并回传 ComfyUI 继续出图
-- 统一管理本地 checkpoints、LoRA 等模型文件并跟踪更新
+- 在海量 ComfyUI 输出文件夹里找回某张图用的提示词和参数
+- 按视觉相似度整理没有元数据的图片文件
+- 本地管理 checkpoints 和 LoRA 并跟踪 Civitai/Hugging Face 更新
 
 ## 场景标签
 
-`语义搜索` `图像视频处理` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Image MetaHub turns your output folders into a searchable desktop library. Find an image by its prompt, model, LoRA,
 > L33: **Find Similar** searches for visually related images, including files with no generation metadata. It runs locally
-> L106: ## Free and Pro
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `020f82aaa39b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bbaceb5ef255` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 6,116 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · [官网](https://dazziapp.com) · 组织维护 · 中文 README
 
-**本地索引文件/邮件/聊天，供 AI agent 检索引用**
+**本地自适配 RAG：为个人文件、邮件与聊天提供可进化的检索**
 
-提供 MCP 服务器、CLI 与 TypeScript SDK 的本地检索引擎：将 PDF/Office/音视频/Gmail/Slack/Discord/编码会话等来源预解析为本地镜像，增量索引后以 SPLADE 稀疏检索、本地向量、重排序与镜像 grep 组合返回带引用的答案。无需 Docker 与云端上传，可经一条提示词接入 Claude Code、Cursor、Gemini CLI 等 MCP 客户端，也可独立运行；另提供 Dazzi 桌面应用与 legacy Python AutoRAG（RAG AutoML）。要求 Node>=24 或 Bun>=1.2、8GB 内存。
+本地运行的检索增强工具，索引 PDF、Office/HWP、音视频、邮件、Slack/Discord 等聊天与编码会话，无需 Docker 与云端上传。核心机制是把日常搜索记录写入本地 SQLite，在本机训练 WASM XGBoost Learning-to-Rank 排序器与零重嵌入 Query-LoRA 适配器，使检索随使用逐步适配个人语料。可通过 MCP server 接入各类编码代理客户端，也可在终端独立运行，另提供 macOS/Windows 桌面应用 Dazzi。旧版 Python RAG AutoML 工具移至 legacy/ 目录维护。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一条提示词安装并注册 AutoRAG Lite MCP 服务器，接入任意 MCP 客户端
-- 覆盖文档、电子表格、音视频、邮件、云盘、聊天与编码会话等来源（见 L41-47 格式表）
-- SPLADE+本地 EmbeddingGemma 2 向量+重排序+镜像 grep 的混合检索
-- macOS/Linux/Windows 三平台 OS 级只读沙箱运行，默认禁写
+- 基于本地 SQLite 搜索日志在机训练 LTR 排序器与 Query-LoRA 适配器
+- SPLADE 稀疏检索、本地 EmbeddingGemma 2 向量与重排序的混合检索
+- 支持 PDF/Office/HWP/音视频/邮件/Slack/Discord/Notion 等多源原地索引
+- 以 MCP server 形式接入 Claude Code、Cursor、Gemini CLI 等客户端
 
 ## 适用场景
 
-- 让编码 agent 直接检索本地 PDF/Office/邮件/聊天内容
-- 跨本地幻灯片、Gmail 与 Slack 联合检索并给出引用出处
-- 在音视频中按时间戳定位讨论片段
-- 为个人或企业语料构建离线本地 RAG 检索
+- 在本机对个人文档、邮件和聊天记录做语义搜索
+- 给编码代理客户端接入本地文件检索能力
+- 对含韩文 HWP 文档的本地资料库建立索引
+- 用 Telegram/Discord/WhatsApp 远程查询本机文件
 
 ## 场景标签
 
-`RAG` `语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9:  Works standalone or connects to almost any AI agent — Claude Code, Claude Duet, OpenCode, Codex, Cursor, Gemini CLI
-> L136: |**MCP Server**|Give Claude Code, Claude Duet, OpenCode, Codex, Cursor, Gemini CLI &amp; Hermes eyes on your files
-> L53: Works on **macOS, Linux, and Windows** (`>= 8 GB RAM`, Node `>= 24` or Bun `>= 1.2`). **No Docker. No cloud upload.
+> L8:  Local RAG that overfits to your files, emails &amp; chats via on-device small-model fine-tuning.
+> L91: Works on **macOS, Linux, and Windows** (`>= 8 GB RAM`, Node `>= 24` or Bun `>= 1.2`). **No Docker. No cloud upload.
+> L95: Works with **Claude Code, Claude Duet, OpenCode, Codex, Cursor, Gemini CLI, Hermes**, and any MCP-compatible client
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5abbb0c196d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a432130305e3` · [字段定义](../../DATASET.md)*

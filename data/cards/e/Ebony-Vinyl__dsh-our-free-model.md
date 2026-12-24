@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 101,253 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 101,253 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 组织维护 · 中文 README
 
-**本地 AI 网关+客户端：让多工具共用免费模型与已有账号额度**
+**本地 AI 网关插件：聚合免费模型额度供多工具共用**
 
-以 DSH 插件、桌面安装包与独立本地服务三种形态提供的模型接入网关：复用各家账号登录态或免费车道接入模型额度，对外统一暴露 OpenAI Chat Completions/Responses 与 Anthropic Messages 接口，供 Codex、Gemini CLI、Claude Code 等开发工具配置使用；提供多账号路由、签到、限流与用量/速度/首字延迟报表。README 明确其定位为客户端，不托管、不过滤上游输出；免费车道可能限流且可能记录提示词，凭据仅存本机。
+以 DSH 插件或独立本地服务形式运行的网关与客户端：复用已有账号登录态接入多个模型渠道，本地网关统一提供 OpenAI Chat Completions、Responses 和 Anthropic Messages 三种接口，供多个开发工具共用一套配置；提供多账号路由、签到、余额与用量报表（用量、速度、首字延迟）、自动降级与省 Token 配置。免费车道与 Kilo 免费池无需账号或 Key，但上游可能限流或记录提示词，README 提醒勿传敏感信息。面向需要集中管理多模型额度的开发者与团队。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 本地网关统一 OpenAI / Responses / Anthropic Messages 三种接口
-- 免费车道与 Kilo 免费池无需账号或 Key 即可接入
-- 多账号合并管理，含签到、限流与用量/首字延迟看板
-- Windows x64 安装包、macOS Apple Silicon 社区构建与 DSH 插件三种分发
+- 本地网关统一 OpenAI Chat Completions、Responses、Anthropic Messages 接口
+- 免费车道与 Kilo 免费池无需账号或 API Key
+- 多账号路由、签到、余额与用量/速度/首字延迟报表
+- 提供 Windows 安装包、macOS 社区构建与 DSH 插件市场安装
 
 ## 适用场景
 
-- 让本地多个 AI 开发工具共用一套模型配置与账号额度
-- 无需自备 API Key 试用免费模型通道
-- 统一查看各账号余额、签到与请求用量报表
+- 让多个开发工具共用一套模型配置和 Key
+- 集中管理多个账号的签到、余额与用量
+- 在本地部署一个统一接口的模型网关
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `02de39fbb378` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a0b8bcc6d819` · [字段定义](../../DATASET.md)*

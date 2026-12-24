@@ -2,9 +2,9 @@
 
 ⭐ 1,049 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
 
-**PyTorch 张量组容器库：像单张量一样批量操作多张量**
+**为 PyTorch 开发者提供的批量张量容器与类型化数据类**
 
-面向 PyTorch 开发者的数据容器库：TensorDict 将共享批维度的多张量（如图像/标签/嵌套文本）作为单一对象索引、重塑、堆叠与迁移设备；TensorClass 提供类型化、可批处理且兼容 torch.compile 的 dataclass。支持磁盘存储与按样本读取、命名条目模型接口、torch.vmap 模型集成、导出 numpy/pandas/h5/zarr。纯 Python，依赖 PyTorch 与 NumPy，API 尚处 pre-1.0 阶段。
+TensorDict 将一组共享 batch 维度的张量（如训练批次、粒子系统、图数据）作为一个对象持有，索引、reshape、stack、.to(device)、保存等操作一次性作用于全部条目，并兼容 torch.compile；TensorClass 提供类型化、可编译的批量 dataclass。纯 Python 实现，依赖 PyTorch、NumPy、cloudpickle 等，被物理、气象、机器人、强化学习（TorchRL）与 LLM 后训练（verl）等领域使用，由 PyTorch 组织维护，MIT 许可。
 
 ## 筛选速览
 
@@ -16,29 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多张量共享批维度，索引/堆叠/.to(device) 一次作用于全体
-- 兼容 torch.compile、torch.func（vmap/grad）与 torch.export
-- 支持数据集落盘后按样本读取，及 numpy/pandas/h5/zarr 导出
-- 被 TorchRL、verl、MuJoCo Playground 等项目使用
+- 共享 batch 维度的一组张量可整体索引/reshape/stack/搬运设备
+- 兼容 torch.compile、torch.func（vmap/grad）与 torch.export（pytree 实现）
+- TensorClass：类型化 dataclass，方法可在单条目或任意批次形状上运行
+- 支持 to_dict/numpy/pandas/h5/zarr 导出与数据集落盘按样本读取
 
 ## 适用场景
 
-- 强化学习训练批的统一存储与操作
-- 按样本读取大规模数据集而无需整体加载
-- 用命名条目构建读写张量的模型模块
+- 管理强化学习或 LLM 后训练中的训练批次数据
+- 处理物理、气象、基因组等成组张量数据结构
+- 为带命名条目的模型构建输入输出容器
+- 无 padding 地堆叠不同长度的样本
 
 ## 场景标签
 
- · 领域:深度学习工具/数据结构库
+ · 领域:深度学习基础库/数据结构
 
 ## 证据(README 行号)
 
-> L3: **A `dict[str, torch.Tensor]` that behaves like one tensor.**
-> L128: |Does it work with `torch.compile`?|Yes, and with `torch.func` (`vmap`, `grad`) and `torch.export`, because Tensor
+> L9: PyTorch code that handles groups of tensors, such as a training batch, a
+> L44: ProtoMotions), reinforcement learning
+> L45: (TorchRL), and LLM post-training
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4d7e6c5c03b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3921b978136a` · [字段定义](../../DATASET.md)*

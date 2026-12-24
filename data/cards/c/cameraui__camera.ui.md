@@ -2,9 +2,9 @@
 
 ⭐ 1,184 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cameraui/camera.ui) · [官网](https://cameraui.com) · 个人维护
 
-**本地优先的摄像头与 NVR 平台：自有硬件统一管理所有 IP 摄像头**
+**自托管 IP 摄像头与 NVR 平台：统一管理摄像头、录像与检测**
 
-camera.ui 将 IP 摄像头整合到自托管系统：支持 RTSP/ONVIF/HTTP 协议接入及 Reolink、Eufy、Ring 品牌插件，提供自排布布局的实时查看、24 小时或事件触发录像（时间轴回放与 MP4 导出）。在自有硬件上运行物体、人脸与声音检测，支持区域、隐私遮罩与越线检测。服务器可运行于 macOS/Windows/Linux、Docker、Proxmox 或 Home Assistant，客户端覆盖桌面应用、浏览器、手机与 Apple TV。部分功能（ Episodes、自然语言搜索、视频推送通知等）标注为需要 camera.ui Pro。
+本地优先的摄像头与 NVR 平台，将已有 IP 摄像头整合为一套自托管系统：通过 RTSP/ONVIF/HTTP 接入，提供实时查看、物体/人脸/声音检测、事件与全天候录像、时间轴回放与 MP4 导出。部分功能（AI 事件描述、自然语言搜索、推送通知等）需 Pro 版本。服务器运行于 macOS/Windows/Linux，支持 Docker、Proxmox 与 Home Assistant 应用；客户端覆盖桌面应用、浏览器、手机与 Apple TV。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ camera.ui 将 IP 摄像头整合到自托管系统：支持 RTSP/ONVIF/HTTP 协�
 
 ## 能力要点
 
-- RTSP/ONVIF/HTTP 接入与网络自动发现，支持品牌插件
-- 自有硬件上运行物体、人脸与声音检测，支持区域与隐私遮罩
-- 在 Apple Silicon、Intel、NVIDIA、AMD、Coral、Hailo 上自动选择硬件加速
-- 与 HomeKit、Home Assistant、MQTT 集成的智能家居能力
+- 接入 RTSP、ONVIF、HTTP 协议摄像头，支持 Reolink/Eufy/Ring 插件与网络自动发现
+- 本地硬件上的物体、人脸与声音检测，支持区域、隐私遮罩与越线判定
+- HomeKit、Home Assistant、MQTT 智能家居集成与图形化自动化编排
+- Apple Silicon/Intel/NVIDIA/AMD/Coral/Hailo 硬件加速自动选择
 
 ## 适用场景
 
-- 把家里多品牌 IP 摄像头统一接入一个自托管 NVR
-- 在本地硬件上做移动物体与人脸检测告警
-- 不用端口转发实现远程查看摄像头
-- 通过 HomeKit 或 Home Assistant 联动摄像头事件
+- 把自己已有的多品牌 IP 摄像头统一接入一个自托管系统
+- 在本地硬件上做物体与人脸检测并按事件录像
+- 通过 HomeKit 或 Home Assistant 把摄像头纳入智能家居自动化
+- 在手机、桌面和 Apple TV 上远程查看家里摄像头
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ camera.ui 将 IP 摄像头整合到自托管系统：支持 RTSP/ONVIF/HTTP 协�
 
 > L19: camera.ui is the local-first camera and NVR platform. It turns your IP cameras into one system on your own hardware
 > L25: - **Detection on your own hardware** for objects, faces and sounds, with zones, privacy masks and line crossing.
-> L30: - **Smart home** with HomeKit, Home Assistant and MQTT.
+> L35:  \* Requires camera.ui Pro.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `7a81c228b9c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `21175df84958` · [字段定义](../../DATASET.md)*

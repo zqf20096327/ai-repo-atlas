@@ -2,9 +2,9 @@
 
 ⭐ 152 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/edmozley/freeitsm) · [官网](https://freeitsm.co.uk) · 个人维护
 
-**自托管免费开源 ITSM 平台，含工单、资产、CMDB 与内置 AI 功能**
+**自托管免费开源 ITSM 平台：24 个模块含 AI 功能**
 
-基于 PHP + MySQL 的自托管 IT 服务管理平台，含 24 个模块：工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS、自助服务门户等。AI 功能包括回复清理、知识问答、表单生成、课程编写、RCA 草拟，均为自带密钥或本地模型服务器（无云回退）。提供 AI 活动审计日志（CSV 导出、SIEM 对接）与面向审计的 Trust Center。通过 Docker compose 或 WAMP/XAMPP/LAMP 手动安装，后台任务由单一定时任务驱动。
+基于 PHP + MySQL 的自托管 IT 服务管理平台，包含 24 个集成模块：工单、资产、知识库、变更、问题、任务、CMDB、工作流、LMS、自助服务门户等。AI 功能按自带密钥方式接入云服务商，或连接本地模型服务器，无云端回退；提供 AI 调用审计记录（含 CSV 导出）与 Trust Center 审计信息页。多渠道（邮件、WhatsApp、Telegram、Slack 等）可转工单。提供 Docker 部署与 WAMP/XAMPP/LAMP 手动安装路径。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 24 个集成模块覆盖工单、资产、CMDB、知识库、工作流、LMS 等
-- AI 功能自带密钥（Anthropic/OpenAI/OpenRouter/Azure）或接本地模型服务器，无云回退
-- AI 活动审计：记录每次调用的模型、tokens 与结果，支持 CSV 导出与 SIEM
-- 全渠道转工单：邮件、WhatsApp、Telegram、Slack、Teams、网页聊天组件
+- 24 个集成 ITSM 模块与自助服务门户
+- AI 功能全部 bring-your-own-key，支持 Anthropic/OpenAI/OpenRouter/Azure 或本地模型端点
+- AI 调用全量记录与 Trust Center 审计页面，可导出 PDF
+- 邮件、WhatsApp、Telegram、Slack、Teams、Mattermost、网页聊天等多渠道转工单
 
 ## 适用场景
 
-- 中小企业自托管 IT 服务台，管理工单与 SLA
-- IT 资产与配置项（CMDB）登记管理
-- 搭建面向最终员工的自助服务门户与知识库问答
-- 需要 AI 调用审计记录以满足合规审查的 IT 团队
+- 企业内部搭建免费的 IT 服务台与工单系统
+- 管理 IT 资产与 CMDB 配置项
+- 搭建面向终端用户的知识库与自助服务门户
 
 ## 场景标签
 
-`工作流自动化` `文档问答` · 领域:效率与自动化
+`工作流自动化` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `23d73ec06a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5d728952be5f` · [字段定义](../../DATASET.md)*

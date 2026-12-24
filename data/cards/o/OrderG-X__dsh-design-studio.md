@@ -2,9 +2,9 @@
 
 ⭐ 380 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OrderG-X/dsh-design-studio) · [官网](https://orderg-x.github.io) · 个人维护 · 中文 README
 
-**DSH 里的 AI 设计工作台：出三版设计稿并转代码**
+**DSH 插件形式的 AI 设计工作台：出三版设计稿并转代码**
 
-以 DSH（DeepSeek Harness）插件形式安装的设计工作台：输入需求后生成三个设计方向，用户在画布上点选、画笔标注或手动调参修改，选定后生成其余页面，并可转成 React/Vue/Flutter/uni-app/LVGL 等 9 种代码目标，用 compare_design 做设计稿与实现的像素比对。内置 155 套模板、168 个组件、1,506 个图标与设计规范管理；支持导出 PNG/PDF/PPT/离线 HTML。需在 DSH 桌面版或网页版中运行，部分预览功能依赖 Chrome/Edge。
+作为 DeepSeek Harness（DSH）侧栏插件运行的设计工作台：用户用一句话让模型生成三个设计方向，点选其一后继续生成其余页面；支持在画布上点选、画笔标注修改，手动调参不消耗 Token。提供模板、风格卡、组件、图标与字体素材库，可将设计稿转换为 React、Vue、Flutter、uni-app、LVGL 等 9 种代码目标，并用 compare_design 逐像素比对实现与设计稿。支持 macOS/Windows 桌面版与网页版 DSH。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一句话生成三个设计方向，点选后套用到其余页面
-- 9 种代码目标（React/Vue/Next.js/HTML/Flutter/uni-app/微信原生/LVGL/Qt Quick），逐屏像素比对
-- 素材库含 155 模板、168 组件、1,506 图标、18 款字体、64 张 AI 占位图
-- 手动调参消耗 0 Token，支持本地修改写回文件
+- 一句话生成三个设计方向，点选编辑后自动转代码
+- 9 种代码目标（React/Vue/Next.js/HTML/Flutter/uni-app/微信原生/LVGL/Qt Quick）
+- 素材库含 155 套模板、168 个组件、1,506 个图标，部分离线内置
+- compare_design 逐像素比对设计稿与代码实现
 
 ## 适用场景
 
-- 快速为一个 App 生成多屏可编辑设计稿
-- 把设计稿转成前端代码并检查实现差异
-- 制作海报、简历、数据大屏等非界面类内容
-- 从现有 HTML 项目继续做设计迭代
+- 从一句话需求快速生成多屏 App 设计稿
+- 把设计稿交付为多平台前端代码并逐屏验收
+- 离线环境下使用本地模板、风格卡与组件做设计
+- 数据大屏、简历、单据证书等内容载体的一键出稿
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **DeepSeek Harness 右侧栏里的 AI 设计工作台** 一句话看三个方向，选中一版做全套。在画布上改细节，转成代码后逐屏比对。
-> L40: 1. 在 DSH 打开 **插件 → 添加插件**，输入 `dsh-design-studio`，安装后点 **立即启用**。
+> L15:  描述需求 → 三选一 → 点选、画笔标注或零 Token 调参 → 自动体检、转代码并逐像素比对
 > L67: 在 **转成代码** 里选目标、目录和页面。模型按 `HANDOFF.md` 逐屏实现，用 `compare_design` 标出设计稿和实现之间的像素差异。
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f81bb951e1a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0f4f17f79ace` · [字段定义](../../DATASET.md)*

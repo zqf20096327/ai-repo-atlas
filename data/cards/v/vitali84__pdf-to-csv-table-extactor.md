@@ -2,9 +2,9 @@
 
 ⭐ 150 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vitali84/pdf-to-csv-table-extactor) · [官网](https://tablecsv.com) · 个人维护
 
-**本地运行的 Python PDF/图片表格提取工具，输出 CSV/JSON/Markdown**
+**本地运行的 Python PDF/图片表格提取库，输出 CSV/JSON/Markdown**
 
-以 Python 库和 CLI 形式提供的本地表格提取工具：数字 PDF 走 pypdfium2 文本层快速路径；扫描件、图片、无框线表格走 ONNX 方向分类与版面检测模型加 OpenCV 网格与 RapidOCR。支持跨页同 schema 表格合并、51 种语言 OCR、欧洲数字规范化与 CWE-1236 公式转义导出，模型缓存后可完全离线运行。要求 Python 3.11–3.14，不依赖 PyTorch、Java、Ghostscript、Poppler 或 Tesseract。
+纯本地运行的 Python 库与 CLI，将数字 PDF、扫描 PDF 与图片中的表格提取为 CSV、JSON、Markdown 或 DataFrame。数字页经 pypdfium2 直接读取文本层词框；扫描页与图片走 ONNX 方向分类与版面检测，配合 OpenCV 网格与 RapidOCR 识别。支持跨页同 schema 表格合并、51 种语言 OCR、欧洲数字规范化、CWE-1236 公式转义与 --strict 校验。模型可预下载实现完全离线运行；无 PyTorch、Java、Poppler 等外部依赖。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 数字 PDF 走 pypdfium2 文本层，扫描/图片走 ONNX 版面检测 + RapidOCR
-- 跨页同 schema 表格自动合并为单个 CSV，无关表格分文件输出
-- 内置 51 种语言 OCR 包（含 4 种 RTL 脚本），模型可预装离线运行
-- 输出 CSV/ZIP/JSON/Markdown/DataFrame，支持 --strict 校验与逐格置信度
+- 数字 PDF 文本层快速路径与扫描页 ONNX 版面检测+RapidOCR 双通道
+- 跨页匹配表格按 schema 自动合并为单一 CSV
+- 内置 51 种语言 OCR 包（含 4 种 RTL 脚本），可完全离线运行
+- 导出支持分隔符配置、欧洲数字规范化与公式注入防护
 
 ## 适用场景
 
-- 把扫描版报表和图片中的表格批量转成结构化 CSV
-- 为 RAG 流程把 PDF 文档表格转为 Markdown/JSON
-- 无外网环境下本地提取多语言（含阿拉伯语/波斯语）表格
-- 将多页同结构表格合并成单一数据集
+- 把扫描件或 PDF 报告中的表格批量转成 CSV 供数据分析
+- 离线环境下批量提取多语言（含阿拉伯语等 RTL）文档表格
+- 为 RAG 流程将 PDF 表格转为 Markdown/JSON 结构化数据
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L8: Lightweight, local Python library and CLI for extracting tables from digital PDFs, scanned PDFs, and images into CSV
 > L10: Digital pages read word boxes directly from the PDF text layer via `pypdfium2` with `0 ms` ML overhead on clean bor
-> L57: - `--layout auto` (default) skips visual ONNX models (`0 ms` overhead) on clean pure-digital bordered PDF pages and
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `80aa9fa945b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f51fd01bef5` · [字段定义](../../DATASET.md)*

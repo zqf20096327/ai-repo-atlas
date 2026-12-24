@@ -2,9 +2,9 @@
 
 ⭐ 31,518 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-agents-python) · [官网](https://openai.github.io/openai-agents-python/) · 组织维护
 
-**为开发者提供构建多 Agent 工作流的 Python SDK**
+**供开发者构建多 agent 工作流的 Python SDK**
 
-OpenAI 官方的 Python Agents SDK，用于构建多 Agent 工作流。核心概念包括配置了指令、工具、护栏与交接的 Agent，函数/MCP/托管工具调用，输入输出校验护栏，人在环路机制，会话历史管理，以及内置的运行追踪（Tracing）用于查看和调试工作流。支持四种运行方式：文本 Agent、沙箱 Agent（容器内长时任务）、Realtime Agent（WebSocket 语音）与语音管线（语音转文字→Agent→文字转语音）。要求 Python 3.10+，需设置 OPENAI_API_KEY 运行示例。
+OpenAI 官方的 Python SDK，用于构建多 agent 工作流，宣称 provider-agnostic，支持 OpenAI Responses 与 Chat Completions API 及 100+ 其他 LLM。核心概念包括 Agent（配置指令、工具、护栏、handoff）、沙箱 agent（容器内长时间任务）、实时 agent（WebSocket 语音）、语音管线（STT→agent→TTS）、guardrails、human-in-the-loop、会话历史管理与内置 tracing。Python 3.10+，pip/uv 安装，voice 与 redis 为可选依赖组。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ OpenAI 官方的 Python Agents SDK，用于构建多 Agent 工作流。核心概
 
 ## 能力要点
 
-- 多 Agent 委派：Agents as tools 与 Handoffs 机制
-- 内置护栏、人在环路与会话历史管理
-- 内置 Tracing 追踪 Agent 运行以调试工作流
-- 语音管线：speech-to-text、Agent 工作流与 text-to-speech 组合
+- Agents-as-tools 与 handoff 的 agent 间委托机制
+- 沙箱 agent：文件检查、命令执行、补丁应用、跨任务状态保留（本地 Unix 或 Docker/托管沙箱客户端）
+- RealtimeAgent 基于 WebSocket 的低延迟语音/多模态体验
+- 内置 tracing 追踪 agent 运行以查看、调试与优化工作流
 
 ## 适用场景
 
-- 构建需要多个 Agent 协作交接的任务流
-- 搭建带输入输出校验和人工审核的 Agent 应用
-- 构建低延迟实时语音 Agent 或语音管线
-- 在沙箱容器中运行需要操作文件和执行命令的长时任务
+- 构建多 agent 协作工作流并做任务 handoff
+- 搭建语音 agent 管线（语音转文本→agent→语音合成）
+- 需要输入输出校验与人工介入环节的 agent 应用
+- 需要追踪调试 agent 运行链路的开发场景
 
 ## 场景标签
 
@@ -47,7 +47,6 @@ OpenAI 官方的 Python Agents SDK，用于构建多 Agent 工作流。核心概
 
 > L3: The OpenAI Agents SDK is a lightweight yet powerful framework for building multi-agent workflows. It is provider-agn
 > L12: 1. **Agents**: LLMs configured with instructions, tools, guardrails, and handoffs
-> L21: 1. **Tracing**: Built-in tracking of agent runs, allowing you to view, debug and optimize your workflows
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a1b2ecd572fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3cd8b96354da` · [字段定义](../../DATASET.md)*

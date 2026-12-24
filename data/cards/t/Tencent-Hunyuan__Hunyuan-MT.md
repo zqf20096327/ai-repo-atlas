@@ -2,9 +2,9 @@
 
 ⭐ 726 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan-MT) · 组织维护 · 中文 README
 
-**腾讯混元开源翻译模型：7B 翻译模型与集成模型，33 语言互译**
+**腾讯混元 7B 开源翻译模型：33 种语言互译与翻译集成**
 
-腾讯混元开源的机器翻译模型系列，包含 Hunyuan-MT-7B 翻译模型与 Hunyuan-MT-Chimera 集成模型，后者将多个翻译输出融合为单一结果；支持 33 种语言互译，含中国五种少数民族语言。模型权重发布于 Hugging Face 与 ModelScope，提供 fp8 量化版本。README 给出 transformers 推理、vLLM/TensorRT-LLM/SGLang 部署命令与 LLaMA-Factory 训练流程，附技术报告（arXiv:2509.05209）。
+Hunyuan-MT 包含翻译模型 Hunyuan-MT-7B 与集成模型 Hunyuan-MT-Chimera，前者将源文本翻译为目标语言，后者对多个翻译输出进行集成生成最终译文，支持包括中国五种少数民族语言在内的 33 种语言互译。README 提供 transformers 推理示例、中/英翻译 prompt 模板、基于 LLaMA-Factory 的微调数据格式与训练命令，以及 vLLM、TensorRT-LLM、SGLang 的部署方式与量化模型（fp8/int8/int4）部署说明。新版本 HY-MT1.5 已迁移至新仓库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Hunyuan-MT-7B 翻译模型 + Hunyuan-MT-Chimera 多译文集成模型
-- 33 种语言互译，含中国五种少数民族语言
-- 提供 fp8/Int4 量化版本与 vLLM/TensorRT-LLM/SGLang 部署命令
-- 附 LLaMA-Factory 训练流程（CPT→SFT→翻译 RL→集成 RL）
+- Hunyuan-MT-7B 翻译模型与 Hunyuan-MT-Chimera 集成模型
+- 支持含中国五种少数民族语言在内的 33 种语言互译
+- 提供 transformers 推理、LLaMA-Factory 微调、vLLM/TRT-LLM/SGLang 部署
+- 提供 fp8/int8/int4 量化模型的部署流程
 
 ## 适用场景
 
-- 我需要一个可本地部署的多语种翻译模型
-- 在 WMT25 类翻译任务中集成多个译文产出更优结果
-- 用自己的平行语料对翻译模型做继续微调
+- 需要中英及多语言之间的文本互译
+- 用自有平行语料微调定制翻译模型
+- 通过 OpenAI 兼容 API 服务部署翻译模型
+- 对多个候选译文做集成精修
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`AI 写作` `微调` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L14: The Hunyuan-MT comprises a translation model, Hunyuan-MT-7B, and an ensemble model, Hunyuan-MT-Chimera. The transla
-> L18: - In the WMT25 competition, the model achieved first place in 30 out of the 31 language categories it participated 
+> L78: ### Use with transformers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `0e6051864249` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `61ec3e5cee21` · [字段定义](../../DATASET.md)*

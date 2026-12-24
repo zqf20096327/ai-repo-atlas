@@ -2,9 +2,9 @@
 
 ⭐ 294 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**AI 与人共用 144 个工具共同建模的开源 CAD-BIM 编辑器**
+**面向建筑师工程师的开源 CAD-BIM 编辑器，AI 与人共用同一套建模工具**
 
-以 Rust 编写、自带几何内核与文件读取器的 CAD-BIM 编辑器，提供桌面、浏览器（WebAssembly）与 CLI 三种形态。内置助手、MCP agent 与 `ddc` 命令行共用同一 144 工具目录，AI 修改以预览呈现、按 Apply 后才落盘，每步修改可撤销并记录作者；支持手动建模，可不使用 AI。项目为单个 SQLite 文件并保存完整变更历史，可导入导出 IFC2X3/4/4.3、DWG/DXF 等，并通过 `ddc publish` 与 OpenConstructionERP 双向连接生成估价。README 声明其为早期软件（v1.x），格式与接口可能变动，且未做代码签名。
+用 Rust 编写、自带几何内核的开源 CAD-BIM 编辑器，支持 Windows/macOS/Linux 安装包、浏览器 WebAssembly 版与 ddc 命令行工具。人手绘制与 AI 描述走同一套 144 个工具：AI 修改以预览形式呈现，按 Apply 才写入模型，单步撤销。提供 IFC 导入导出、PDF 图纸、XLSX 估算表、碰撞与规则检查、Lua/Python/MCP 接口，并可链接 OpenConstructionERP。内置生成器可在无 AI 情况下从 brief 生成初稿；macOS 与 Linux ARM 版为 CI 构建且未经实测，下载未签名。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 助手、MCP agent 与 CLI 共用同一 144 工具目录，修改需 Apply 确认
-- IFC2X3/IFC4/IFC4.3 双向读写，DWG/DXF 导入，XLSX 估价簿导出
-- MCP 服务器仅监听 127.0.0.1:47621，带令牌签发与撤销
-- 项目为单个 SQLite 文件，含完整变更历史与版本比较
+- AI 与用户共用 144 个工具，AI 修改以预览+Apply 流程写入模型
+- IFC 导入导出、PDF 图纸、XLSX 估算表输出
+- ddc 命令行、Lua 脚本、Python 包与 MCP 服务器（本地端口+令牌）四种接入方式
+- 内置无 AI 的 brief 生成器与碰撞/规则检查
 
 ## 适用场景
 
-- 用自然语言描述建筑需求生成模型草稿，检查预览后应用
-- 通过 MCP 让外部 agent 操作同一 CAD-BIM 模型
-- 将模型发布到 OpenConstructionERP 生成估价与采购
-- 在离线无账号环境下进行 CAD-BIM 设计
+- 建筑师从一个模型生成平面、剖面、图纸与 3D 视图
+- 工程师做结构、机电建模与模型检查后复核
+- 造价人员导出工程量与 XLSX 估算表
+- 通过 MCP 让 agent 在无窗口模式下批量建模并导出 IFC
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:建筑工程/CAD-BIM
 
 ## 证据(README 行号)
 
-> L26: readers. Ask the built-in assistant, connect an agent over MCP or script it from the command line:
-> L61:  bedrooms"*, using your own provider or a local model, or draw walls, floors and roofs by hand
-> L72: |**AI design and edit**|Describe a building or a change in plain words. The assistant, an MCP agent and `ddc tool` 
+> L5:  A free, open-source CAD-BIM editor that you and your AI use with the same tools.
+> L87: Draw by hand, or describe what you need. An AI change arrives as a preview, and your model stays as
+> L160: **Developers and agent authors.** A command line, Lua, Python and MCP on the same tools.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9cd824493b5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cbced5391f2f` · [字段定义](../../DATASET.md)*

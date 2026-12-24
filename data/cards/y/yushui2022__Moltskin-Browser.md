@@ -2,9 +2,9 @@
 
 ⭐ 309 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
-**基于魔改 Chromium 的反检测指纹浏览器，隔离环境供 AI 代理使用**
+**面向多账号与 AI Agent 的开源反检测指纹浏览器**
 
-Moltskin 是在 Chromium 159 上施加 10 个 C++ 补丁构建的开源反检测指纹浏览器（MIT）。每个配置文件在物理隔离环境中运行，拥有独立硬件/Canvas/WebGL/WebRTC 指纹、独立 cookie 与代理，内置 11,474 条相干硬件指纹池与 300+ 系统字体模拟。可作为桌面多账号浏览器使用，也可通过内置 64 工具 MCP 服务器、moltskin-browser CLI 或 3 行 CDP 接入，供 Claude Code、Codex、Cursor、Playwright、browser-use 等代理调用。提供 macOS/Windows/Linux 桌面安装包，支持 Excel/CSV/JSON/AdsPower/BitBrowser 批量迁移。项目自述处于 Beta 阶段，尚未经第三方安全审计。
+基于 10 个 C++ 补丁修改的 Chromium 159 内核构建的反检测浏览器：每个配置文件拥有独立硬件/Canvas/WebGL/WebRTC 指纹、独立 Cookie 与专属代理，内置 11,474 条一致性硬件指纹池与 300+ 系统字体模拟。既可作为桌面多账号浏览器使用，也可通过内置 64 工具 MCP Server、moltskin-browser CLI 或 3 行 CDP 代码接入 Claude Code、Codex、Cursor、Playwright、browser-use 等 Agent 与自动化工具。提供 macOS/Windows/Linux 安装包，数据本地存储（SQLite + OS Keychain/DPAPI），MIT 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Moltskin 是在 Chromium 159 上施加 10 个 C++ 补丁构建的开源反检测
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 Chromium 159 的 10 个 C++ 内核级反检测补丁
-- 每配置文件独立指纹、cookie 与代理的物理隔离
-- 内置零 Runtime.enable 的 64 工具 MCP 服务器与 CDP 接入
-- 11,474 条双系统相干硬件指纹池（无放回采样）
+- 10 个 C++ 补丁的 Chromium 159 内核，通过 BrowserScan/CreepJS/Sannysoft 等检测
+- 11,474 条跨 macOS/Windows 一致性硬件指纹池，批量创建零碰撞
+- 内置 64 工具零 Runtime.enable 的 MCP Server 与 moltskin-browser CLI
+- 多模态 Side Agent（图像对话 + screenshot_page 视觉）与 fast/human 双模式控制
 
 ## 适用场景
 
-- 多账号/多区域店铺管理与代理客户工作区隔离
-- 让 Claude Code 等 AI 代理通过隔离浏览器执行自动化任务
-- 本地化 QA 与隐私隔离测试
-- 从 AdsPower/BitBrowser 批量迁移账号配置
+- 多区域店铺/品牌运营与代理商客户账号隔离
+- 让 Claude Code、Codex 等 Agent 驱动隔离浏览器窗口执行任务
+- 本地化 QA 与隐私隔离浏览
+- 从 AdsPower/BitBrowser 等表格批量迁移配置文件
 
 ## 场景标签
 
@@ -38,9 +38,8 @@ Moltskin 是在 Chromium 159 上施加 10 个 C++ 补丁构建的开源反检测
 
 ## 证据(README 行号)
 
-> L25: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
-> L58: > **Project Stage, Intended Use & Built-In Safeguards (`Beta`)**: Moltskin is designed for **authorized multi-regio
-> L60: ## MCP & CDP for AI Agents & Developers
+> L19: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
+> L129: Drive isolated Moltskin windows from **Google Antigravity**, **Claude Code**, **OpenAI Codex (GPT)**, **Cursor**, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1e8f10ec2a5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b8a494ca2ff7` · [字段定义](../../DATASET.md)*

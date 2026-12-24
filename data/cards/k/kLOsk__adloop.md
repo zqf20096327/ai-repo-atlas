@@ -2,9 +2,9 @@
 
 ⭐ 319 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 组织维护
 
-**开源广告投放 MCP server：让 Claude/ChatGPT 管理广告，变更先预览再批准**
+**让 Claude/ChatGPT/Cursor 通过 MCP 管理广告账户的工具服务器**
 
-以 MCP server 形式接入 Claude、ChatGPT、Cursor 等 AI 客户端，提供 Google Ads、Microsoft Advertising、Reddit Ads 的读取与写入工具，并支持 GA4、Search Console、Tag Manager 报告。所有变更默认先生成预览与测试运行，需用户点击批准卡片才生效，新建广告与广告系列默认暂停，预算设上限且全部操作留日志。提供托管云版（免费计划）与自托管（pip 安装、MIT 许可）两种方式。
+开源的 Google Ads MCP 服务器，同时支持 Microsoft Advertising、Reddit Ads，并可读取 LinkedIn Ads、GA4、Search Console、Tag Manager。提供诊断、只读报表（广告系列、关键词、搜索词、受众、PMax、Shopping 等）与变更工具（广告、关键词、预算），所有变更默认先预览、测试运行并经用户批准，新广告默认暂停，预算有上限且操作留日志。提供托管云版（免费计划）与自托管两种形态，自托管需自有 Google Cloud 项目，Python 3.11+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 所有变更先预览、测试运行、用户批准后才生效
-- 跨 Google Ads、GA4 与代码库事件的关联诊断（GDPR 同意缺口 vs 跟踪损坏）
-- 支持 Google/Microsoft/Reddit 广告管理与 LinkedIn 报告
-- 云托管版与自托管版工具集与安全模型相同
+- 每次变更先预览并默认测试运行，仅在用户点击批准卡后生效
+- 跨平台数据关联诊断：Ads 点击 × GA4 会话 × 代码库跟踪事件
+- 感知 GDPR 同意拒绝，避免将正常同意缺口误判为跟踪故障
+- 云版与自托管版提供同一套工具与安全模型
 
 ## 适用场景
 
-- 在 IDE 对话中排查转化率下降原因
-- 通过自然语言撰写并投放搜索广告
-- 审计代码库事件与 GA4/GTM 标记的一致性
-- 跨广告平台生成并排报告
+- 在 IDE 对话中查找并排除浪费预算的无效搜索词
+- 排查转化率下降是 GDPR 同意、跟踪故障还是落地页问题
+- 用自然语言起草响应式搜索广告并创建默认暂停的系列
+- 三方审计 GTM 容器、代码库事件与 GA4 事件的一致性
 
 ## 场景标签
 
-`数据分析` `工作流自动化` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **The free, open-source Google Ads MCP server. Let your AI run your ads; you approve every change.**
-> L25: **Nothing changes without you.** Every change is a preview first, a test run by default, then your approval; in Cla
+> L43: |**Works with**|claude.ai, ChatGPT, Claude Code, Cursor, Gemini|Claude Code, Cursor, Claude Desktop, any local MCP 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `af8673c2f10c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9100f90f0db8` · [字段定义](../../DATASET.md)*

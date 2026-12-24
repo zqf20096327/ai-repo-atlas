@@ -2,9 +2,9 @@
 
 ⭐ 123 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/BedtimeNewsStudio/BedtimeNews-Agent) · [官网](https://bedtime.blog) · 组织维护 · 中文 README
 
-**睡前消息节目文稿知识库：RAG 问答与站内阅读网站**
+**睡前消息节目文稿知识库，提供 RAG 问答与站内阅读**
 
-面向睡前消息（马前卒工作室）节目文稿的知识库项目，分文稿库与本仓库两部分：本仓库索引 BedtimeNews-Transcripts 中的文稿，运行同时提供聊天问答与站内文稿阅读的网站。基于 LangGraph、任意 OpenAI-compatible 对话/嵌入端点（默认模板用 DeepSeek 对话与 SiliconFlow Qwen3 embedding）以及 PostgreSQL + pgvector 构建，含自动查询路由、语义搜索、LLM 相关性评分、Markdown 引用修复，快照以不可变版本发布、原子切换，支持蓝绿零停机升级。部署依赖 Docker Compose 2.24.6+，仅提供纯 HTTP 8080 端口，TLS 需外部处理。
+为「睡前消息」视频节目文稿构建的知识库系统：Indexer 对文稿做 embedding 并以不可变快照发布到 PostgreSQL+pgvector，Agent 基于 LangGraph 的智能 RAG 流水线回答提问——含自动查询路由、语义搜索、LLM 相关性评分与 Markdown 引用。附带静态网页界面，可聊天也可浏览站内全部文稿，引用跳转到应用内阅读器。部署依赖 Docker Compose 与任意 OpenAI-compatible 的对话/嵌入端点 API 密钥；仅提供 HTTP 8080，不做 TLS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 自动查询路由、语义搜索与 LLM 文档相关性评分的 Agentic RAG 流水线
-- 回答附带标准化引用并跳转应用内文稿阅读器
-- 知识库以不可变快照发布，原子、可回滚，Agent 15 秒内切换
-- 多架构镜像发布至 GHCR，应用层支持蓝绿部署与优雅停止
+- 自动查询路由、语义搜索与基于 LLM 的文档相关性评分
+- 不可变快照发布机制：原子、可回滚，Agent 无需重启切换
+- 检索文稿作为上下文并生成带引用修复的 Markdown 引用
+- 蓝绿部署与零停机升级方案（GHCR 多架构镜像）
 
 ## 适用场景
 
-- 检索和提问睡前消息历年节目内容并获得带引用的回答
-- 站内浏览与阅读全部节目文稿原文
-- 自托管一套带增量索引与零停机升级的 RAG 问答服务
+- 向智能体提问并获取带文稿引用的回答
+- 站内浏览和检索睡前消息全部节目文稿
+- 自托管部署一个基于自己文稿库的 RAG 问答站点
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: 睡前消息知识库网站：既能向智能体提问，也能在站内浏览与阅读全部节目文稿。
-> L13: 问答由智能 RAG（检索增强生成）系统提供——自动路由、语义搜索、检索文稿
 > L23: 睡前消息文稿库（BedtimeNews-Transcripts）中维护；本仓库（BedtimeNews-Agent）索引这些文稿，并运行同时提供聊天问答与站内文稿阅读的网站——索引到的文稿直接作为站内内容供浏览，回答中的引用也跳转
+> L43: - **Agent**：基于 LangGraph 的智能 RAG 服务
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `94733d5be438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d9cb3ca35c92` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35,181 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护 · 中文 README
 
-**面向开发者的 PyTorch 扩散模型工具箱，生成图像/音频/分子结构**
+**给开发者的扩散模型工具箱：图像/音频/分子生成的推理与训练**
 
-Hugging Face 维护的 PyTorch 扩散模型库，提供三大核心组件：少量代码即可推理的 diffusion pipelines、可互换的噪声调度器、以及可作为构建块的预训练模型，同时支持推理与自行训练。设计取向为易用性与可定制性。可从 Hub 加载 30,000+ checkpoints，文档覆盖加载、优化与训练指南。支持 pip/conda 安装，提供 Apple Silicon 使用指南，设备可选 cuda/mps/xpu/cpu。
+面向 PyTorch 的预训练扩散模型库，提供三大组件：少量代码即可推理的 diffusion pipelines、可互换的噪声调度器（不同速度与输出质量）、可作为构建块的预训练模型。同时支持简单推理与自定义训练，强调可用性与可定制性。通过 PyPI/Conda 安装，示例覆盖文本生成图像、自建扩散系统；文档含加载、模块化构建、推理优化与训练指南。README 列出 14 个基于它的项目库，并给出 Apple Silicon 使用指南。
 
 ## 筛选速览
 
@@ -26,20 +26,20 @@ Hugging Face 维护的 PyTorch 扩散模型库，提供三大核心组件：少�
 
 ## 能力要点
 
-- 三大组件：pipelines、可互换噪声调度器、预训练模型构建块
-- from_pretrained 加载 Hub 上 30,000+ 预训练 checkpoints
-- 同时覆盖推理与训练，文档含优化与训练指南
-- 为 AI agent 贡献者提供 .ai/ 项目约定与 skills 机制
+- pipelines 几行代码即可完成扩散模型推理
+- 可互换噪声调度器与预训练模型构建块，支持自建扩散系统
+- Hub 提供 30,000+ 可加载 checkpoint
+- 支持推理优化与多任务训练指南
 
 ## 适用场景
 
-- 几行代码跑通文本生成图像的扩散模型推理
-- 组合模型与调度器搭建自定义扩散系统
-- 按任务（超分/修复/图生图）查找对应 pipeline 与预训练权重
+- 用预训练模型做文本生成图像、图像修复、超分辨率等推理
+- 组合模型与调度器搭建自己的扩散系统
+- 训练针对不同任务的扩散模型
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `模型训练` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `724faacfccf5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `43e94c664bf3` · [字段定义](../../DATASET.md)*

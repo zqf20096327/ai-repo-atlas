@@ -2,9 +2,9 @@
 
 ⭐ 186 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lab-emi/OpenDPD) · [官网](https://www.tudemi.com) · 组织维护
 
-**PyTorch 功放建模与数字预失真训练框架**
+**面向射频工程师的功放建模与数字预失真 PyTorch 框架**
 
-TU Delft EMI Lab 开发的 PyTorch 框架，用于功率放大器行为建模与数字预失真：覆盖信号生成/数据集构建、PA 行为模型训练、DPD 训练与导出预失真 I/Q 信号的四步流程。提供浏览器版与本地版 Studio 图形界面、Headless CLI 和 Python API 三种使用方式，共用同一训练核心；内置 DPD Arena 基准（固定 PA 模型下扫描 250–2,000 参数配置并比较 EVM/ACLR/复杂度）。README 强调经 PA 模型评估的 DPD 结果属仿真，需物理测量验证。欢迎贡献骨干网络、预训练模型与实测数据集。
+TU Delft EMI 实验室开发的端到端框架，用于功率放大器（PA）行为建模与数字预失真（DPD）训练，基于 PyTorch 构建。提供三种使用方式：浏览器版或本地版 OpenDPD Studio 图形界面（含信号生成器、虚拟 PA、四步工作流、DPD Arena 基准），Headless CLI，以及 Python API。训练核心用实测 PA 数据；结果导出预失真 I/Q 信号，但基于 PA 模型的评估属仿真，实测线性化性能需另行物理测量验证。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ TU Delft EMI Lab 开发的 PyTorch 框架，用于功率放大器行为建模与
 
 ## 能力要点
 
-- Studio（Web/本地）、CLI、Python API 三种入口共用同一训练核心
-- 四步 PA→DPD 工作流：数据构建、PA 建模、DPD 训练、导出预失真 I/Q
-- DPD Arena 基准：统一冻结 PA 模型下按 EVM/ACLR/复杂度 FoM 比较配置
-- 支持导入用户自己的 I/Q 实测数据
+- PA 建模 → DPD 训练 → 测试导出四步工作流
+- Studio/CLI/Python API 三种接口共用同一训练核心
+- DPD Arena 基准：基于 APA_200MHz_b 数据的参数量-性能扫描与 Pareto 图
+- 支持导入用户自有实测 I/Q 数据集
 
 ## 适用场景
 
-- 为射频功放训练行为模型并做数字预失真设计
-- 在统一基准上比较不同 DPD 网络骨干的精度与复杂度
-- 通过 Python API 或 CLI 批量自动化 PA/DPD 实验
-- 复现论文中的 DPD 训练结果
+- 对功率放大器训练行为模型与数字预失真器
+- 在 DPD Arena 基准上对比不同 DPD 配置的复杂度与线性化指标
+- 导入自有实测 I/Q 数据复现论文或评估自定义 backbone
+- 导出预失真 I/Q 信号用于后续台架测量实验
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:射频/无线通信 DSP
 
 ## 证据(README 行号)
 
 > L19: OpenDPD is a PyTorch framework for power amplifier (PA) modeling and digital predistortion (DPD), developed by the 
-> L57: PyTorch, Studio and pywebview install together; no Node.js is needed. uv selects a PyTorch backend for the detected
 > L61: Studio 2.3 adds **DPD Arena** with Rank, Submit and Rules pages. The benchmark uses only **APA_200MHz_b**. Compare 
+> L77: |2. Model the PA|Train a behavioral model, then test it on held-out data.|How closely it predicts the dataset respo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `089a7b351de2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3e7fbc743011` · [字段定义](../../DATASET.md)*

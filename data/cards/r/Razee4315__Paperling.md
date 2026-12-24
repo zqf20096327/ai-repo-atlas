@@ -2,9 +2,9 @@
 
 ⭐ 613 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Razee4315/Paperling) · [官网](https://razee4315.github.io/Paperling/) · 个人维护
 
-**面向开发者与写作者的免配置 Markdown 编辑器，附可选 AI 编辑**
+**给想直接读写 Markdown 的人提供免配置编辑器与可选 AI 修订**
 
-基于 Tauri/React/TypeScript 的桌面端 Markdown 阅读与编辑器，打开任意 .md 文件即可渲染，支持阅读/代码/分栏视图、GFM、KaTeX 数学、mhchem 化学、Mermaid 图表、命令面板、多光标、文件历史（本地保留 30 天）等。AI 为可选功能：侧边聊天面板支持提问模式与 Agent 模式，编辑以行内 diff 呈现、由用户逐条接受或拒绝；通过任意 OpenAI 兼容端点接入模型，API key 存于系统钥匙串。Windows/macOS/Linux/Android 提供安装包，未代码签名。
+基于 Tauri、React 和 TypeScript 构建的 Markdown 阅读与编辑器，打开任意 .md 文件即可渲染阅读或分屏实时编辑，支持 KaTeX 数学、mhchem 化学式、Mermaid 图表渲染。提供 AI 侧边栏（Ask/Agent 模式），Agent 模式以行内 diff 提出编辑建议，用户逐条接受或拒绝；选中文本可改写、翻译等。面向只想打开文件即写、不需要 vault 和插件体系的用户。提供 Windows/macOS/Linux/Android 安装包及 Scoop、Nix 安装方式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- AI Agent 模式以行内 diff 提议编辑，用户逐条接受或拒绝
-- Bring your own model：OpenAI/Gemini/Ollama/llama.cpp 等 OpenAI 兼容端点
-- 实时渲染数学（KaTeX）、化学（mhchem）与 Mermaid 图表
-- 跨平台安装包覆盖 Windows、macOS、Linux 与 Android
+- 分屏实时预览：KaTeX 数学、mhchem 化学、Mermaid 图表随输入渲染
+- AI Agent 模式以行内 diff 提出编辑，用户接受或拒绝后才写入
+- Bring your own model：兼容任意 OpenAI 兼容端点，API key 存于系统钥匙串
+- 跨平台安装包覆盖 Windows（x64/arm64/便携版）、macOS、Linux、Android
 
 ## 适用场景
 
-- 快速打开和阅读项目中的 .md 文档而不想搭建 vault
-- 写含数学公式与图表的笔记并实时预览
-- 用自然语言让 AI 批量改写文档并逐条审阅改动
-- 选中文本就地改写、缩写或翻译成 8 种语言之一
+- 打开和编辑项目 README、文档、笔记而不想装重型应用
+- 用 AI 对文档段落做改写、翻译、总结并逐条审核
+- 写作时实时渲染数学公式、化学式和图表
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6:  A no-setup Markdown reader and editor. Open any <code>.md</code> file and read it beautifully, edit with live previ
-> L99: - **Agent mode** — describe a change in plain language and the AI proposes edits. They appear as an **inline diff i
-> L101: - **Bring your own model** — works with any OpenAI-compatible endpoint: OpenAI, Google Gemini (OpenAI-compat), Oll
+> L100: - **Bring your own model** — works with any OpenAI-compatible endpoint: OpenAI, Google Gemini (OpenAI-compat), Oll
+> L133: - **Native performance** — built with Tauri
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `15d395457c4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0a95c2c203c5` · [字段定义](../../DATASET.md)*

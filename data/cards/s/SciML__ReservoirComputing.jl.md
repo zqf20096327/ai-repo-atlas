@@ -2,9 +2,9 @@
 
 ⭐ 234 · Julia · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SciML/ReservoirComputing.jl) · [官网](https://docs.sciml.ai/ReservoirComputing/stable/) · 组织维护
 
-**Julia 储备计算库：构建与训练 ESN 等模型**
+**面向科研用户的储层计算模型 Julia 库：构建与训练 ESN 等模型**
 
-SciML 组织维护的 Julia 储备计算（Reservoir Computing）工具库，提供回声状态网络（ESN）及其十余种变体（DelayESN、DeepESN、HybridESN、ES2N 等）、液态状态机、Conceptors、NGRC、元胞自动机储备等完整模型，以及 20+ 储备层初始化器、多种读出与训练算法（Ridge/SVM/MLJLinearModels）。支持稀疏矩阵计算与连续时间储备（对接 SciMLProblem），面向科学机器学习场景的时间序列预测与动力系统学习。通过 Julia Pkg 安装，附 arXiv 论文可引用。
+提供 Echo State Networks、liquid state machines、conceptors、NGRC 等储层计算模型实现的 Julia 库，面向科学机器学习场景。提供基础层、低层构建块（ESNCell、LinearReadout、SVMReadout 等）、10 余种 ESN 变体与完整模型，含 20+ 储层初始化器和多种训练算法（岭回归默认 QRFactorization，另支持 LIBSVM、MLJLinearModels 路径）。通过 Julia Pkg 安装，稀疏矩阵计算依赖 SparseArrays.jl，README 附 Lorenz 系统训练示例与论文引用信息。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ SciML 组织维护的 Julia 储备计算（Reservoir Computing）工具库，提
 
 ## 能力要点
 
-- 十余种 ESN 变体与 LSM、Conceptor、NGRC、RECA 等完整模型
-- 20+ 储备初始化器与多种训练算法（LIBSVM/MLJLinearModels/LinearSolve）
-- 稀疏矩阵计算与 StateSpaceSet 输入输出支持
-- 连续时间储备计算：SciMLProblemReservoir 与 ContinuousESN
+- 提供 10 余种 ESN 变体及 LSM、Conceptor、NGRC、RECA 等模型
+- 20+ 储层初始化器与 5+ 输入层初始化器
+- 多种训练算法：岭回归（QRFactorization 默认）、LIBSVM、MLJLinearModels
+- 通过 SparseArrays.jl 进行稀疏矩阵计算
 
 ## 适用场景
 
-- 用 ESN 学习动力系统（如 Lorenz）的演化并做预测
-- 时间序列预测与序列建模任务的储备计算建模
-- 科研工作中作为可引用的储备计算实验工具
+- 训练 ESN 学习动力系统（如 Lorenz 系统）的时间序列行为
+- 在科学机器学习流程中构建储层计算模型
+- 研究并对比不同储层计算变体的行为
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科研/机器学习库
 
 ## 证据(README 行号)
 
 > L14: ReservoirComputing.jl provides an efficient, modular and easy to use
 > L25: ReservoirComputing.jl provides layers, models, and functions to help build and train
-> L85: how it is possible to train an ESN to learn the dynamics of the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `9dd8a9b27295` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `869f2b782a5f` · [字段定义](../../DATASET.md)*

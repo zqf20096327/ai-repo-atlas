@@ -2,9 +2,9 @@
 
 ⭐ 474 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/stephenhky/PyShortTextCategorization) · [官网](https://pypi.org/project/shorttext/) · 个人维护
 
-**面向开发者的 Python 短文本分类与文本挖掘库**
+**短文本分类与挖掘的 Python 库，提供多种表示与分类算法**
 
-shorttext 是一个 Python 包，支持对短文本做监督与无监督学习。由于短文本词稀疏、信息不足，包提供中间表示（主题模型、词嵌入）后再输入分类算法。功能覆盖文本预处理、预训练词嵌入、gensim 主题模型（LDA/LSI/随机投影）与自编码器、scikit-learn 监督学习、余弦距离分类、神经网络分类（ConvNet、C-LSTM）、最大熵分类、短语差异度量（soft Jaccard、WMD）、字符级 seq2seq 与拼写纠正。运行于 Python 3.11–3.13，基于 Keras 3 需自行安装后端。
+名为 shorttext 的 Python 包，面向短文本的有监督与无监督学习。因短文本词稀疏、信息量少，包内先构建中间表示（主题模型、词嵌入）再输入分类算法。特性包括文本预处理、预训练词嵌入、gensim 主题模型（LDA/LSI/随机投影）与自编码器、余弦距离分类、神经网络分类（ConvNet、C-LSTM）、最大熵分类、短语差异度量（soft Jaccard、WMD）、字符级 seq2seq 与拼写纠正，并附带示例数据。运行于 Python 3.11-3.13，通过 pip 安装，使用 Keras 3 多后端需自行安装 torch/jax/tensorflow 之一。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ shorttext 是一个 Python 包，支持对短文本做监督与无监督学习�
 
 ## 能力要点
 
-- 支持主题模型（LDA/LSI/随机投影）与词嵌入作为短文本中间表示
-- 提供多种分类器：余弦距离、神经网络（ConvNet/C-LSTM）、最大熵
-- 包含 soft Jaccard 与 Word Mover's Distance 等短语差异度量
-- 提供字符级 seq2seq 学习与拼写纠正
+- 主题模型与词嵌入两类中间表示，衔接短文本分类
+- 提供 ConvNet、C-LSTM、最大熵、余弦距离等多种分类器
+- 短语差异度量：soft Jaccard（Damerau-Levenshtein）与 WMD
+- Keras 3 多后端（torch/jax/tensorflow）可配置
 
 ## 适用场景
 
-- 对短文本（如标题、关键词）做分类
-- 为短文本构建主题模型或词嵌入表示
-- 计算短语间相似度与拼写纠正
+- 对短文本（如标题、关键词）做监督分类
+- 用 LDA/LSI 对短文本做主题建模
+- 短文本间的相似度度量与拼写纠正
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ shorttext 是一个 Python 包，支持对短文本做监督与无监督学习�
 ## 证据(README 行号)
 
 > L14: This package `shorttext` is a Python package that facilitates supervised and unsupervised
-> L18: any classification algorithm. In this package, it facilitates various types
-> L30: - neural network classification (including ConvNet, and C-LSTM);
+> L19: of these representations, including topic modeling and word-embedding algorithms.
+> L27: - `gensim` topic models (LDA, LSI, Random Projections) and autoencoder;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f7ab18b3b386` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `126ddef32110` · [字段定义](../../DATASET.md)*

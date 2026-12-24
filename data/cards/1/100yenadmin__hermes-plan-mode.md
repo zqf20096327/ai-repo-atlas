@@ -2,9 +2,9 @@
 
 ⭐ 1,281 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
 
-**Hermes Agent 的计划模式插件：批准前锁定编辑工具**
+**Hermes Agent 的强制计划模式插件：只读探索，批准前锁定编辑工具**
 
-一个为 Hermes Agent 提供强制计划模式的插件：启用后 agent 只能使用只读工具探索代码并撰写 Markdown 计划，文件写入、终端、代码执行、子 agent 与 MCP 工具在 pre_tool_call 钩子处被拦截，直到用户批准计划后才在同一轮内执行。支持批准卡片、逐文件审查、todo 进度跟踪，并在 CLI/TUI/Desktop 及 Telegram、Slack、Discord 等消息平台呈现进度卡。依赖 Hermes ≥0.21.3，无 API key 与额外依赖；其 Codex app-server 运行时与后台侧 agent 不受拦截。
+为 Hermes Agent 提供计划模式的插件：进入计划阶段后仅放行只读工具，文件写入、补丁、终端、代码执行、子代理与 MCP 工具在 pre_tool_call 钩子处被阻止，直到用户批准计划。计划以 Markdown 写入 .hermes/plans，通过审批卡（自动接受编辑/逐文件审查/继续计划）确认，批准后同一回合内按 todo 列表执行，并可在 Telegram/Discord/Slack 等平台显示实时进度卡。需要 Hermes ≥0.21.3，通过 hermes plugins install 安装，无 API key 与额外依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 批准前只放行只读工具，在 pre_tool_call 钩子处拦截写入/终端/子 agent/MCP 调用
-- 计划批准卡片：自动接受编辑、逐文件审查或继续规划，计划变更后需重新批准
-- 在 CLI、TUI、Desktop 与 Telegram、Slack、Discord 等平台展示实时进度卡
-- 默认禁止计划执行期间的 git commit/push，除非用户要求
+- pre_tool_call 钩子处强制锁定非只读工具，计划未批准前编辑被阻止
+- 审批卡支持自动接受、逐文件审查与继续计划三种选择，计划变更需重新批准
+- 同一回合内执行计划并以 todo 列表跟踪进度，多平台实时进度卡
+- 默认阻止 git commit/push，除非用户要求提交
 
 ## 适用场景
 
-- 让 Hermes agent 在改代码前先出计划并经我批准
-- 逐文件审查 agent 的每次写入再放行
-- 在 Telegram/Discord 上跟进 agent 执行计划的进度
+- 让 Hermes Agent 先出计划再动手，避免未经确认的文件改动
+- 在 Telegram/Slack 等消息平台上审批和跟踪代理的代码修改计划
+- 逐文件审查每次 write_file/patch 后再应用
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L40: `/plan` in core Hermes is a prompt, which the model can ignore. Plan Mode turns it into a lock. The lock covers the
-> L46:  at Hermes' `pre_tool_call` hook, including file writes and patches, the terminal, code execution, sub-agents and
-> L157: ## Install
+> L5: Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you appro
+> L45: - **A real lock.** While it plans, Plan Mode lets through only a short read-only list of tools and blocks the rest
+> L66: Compared with other plan modes · Security model ·
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 mid · 依据 README sha `5c04f4f9791f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1dc8ecb767f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26,762 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**把 AI 机器人接入聊天平台的部署运行时，支持多模型与插件**
+**把 AI 助手接入聊天平台的机器人部署运行平台**
 
-自托管的聊天机器人运行时：将 LLM/Agent 接入 Discord、Telegram、Slack、QQ、微信、企业微信、飞书、钉钉等聊天平台，提供 Web 控制台统一管理 Bot、处理器（Chat/Agent/Workflow）与知识库。支持工作流编排（可视化画布或复用 n8n 流程）、多轮上下文、工具调用、流式响应、代码沙箱，并提供异常处理、限流、敏感词过滤、调用日志监控、多用户角色协作与 CSV 导出。部署方式含云服务、桌面应用、一键脚本与 Docker Compose。
+LangBot 是一个自托管或云端使用的开源 AI 机器人平台：将 LLM/Agent 接入 Slack、Discord、Telegram、微信/QQ、飞书、钉钉等聊天应用，用于社区问答、团队文档检索、定时任务工作流和客服应答。提供 Web 仪表盘管理工作流编辑器、处理器（Chat/Agent/Workflow）、知识库与插件/MCP/Skill 市场；内置异常处理、限率、敏感词过滤、调用日志监控与多用户角色协作。部署方式包括云服务、桌面应用（beta）、一键脚本、Docker Compose 及 Zeabur/Railway 等平台。
 
 ## 筛选速览
 
@@ -26,24 +26,25 @@
 
 ## 能力要点
 
-- 9 个官方维护的聊天平台适配（Discord/Telegram/Slack/LINE/QQ/WeChat/WeCom/Lark/DingTalk）
-- 可接入 Dify、Coze、n8n、Langflow 已有应用，支持 MCP 外部工具
-- 可视化 Workflow 画布与 Workspace 助手自动生成流程
-- 内置 MCP Server、lbctl CLI、llms.txt 与 AGENTS.md 供 AI Agent 部署管理
+- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/WeCom/飞书/钉钉 9 个平台适配器
+- 可视化工作流画布，可接入 n8n、Dify、Coze、Langflow 既有应用
+- 内置 MCP Server 与 lbctl CLI，支持让编码 Agent 部署和管理实例
+- 运行时能力：异常处理、限率、访问控制、敏感词过滤、调用日志与监控告警
 
 ## 适用场景
 
-- 在 QQ/Discord 群里做基于社区文档的问答机器人
-- 把团队知识库接入企业微信或公众号做客服应答
-- 定时提醒、报名、告警转发等例行任务的自动化流程
-- 让 Claude Code/Cursor 等 coding agent 自动完成 LangBot 的安装配置
+- 在 QQ/Discord 群里用社区文档回答新人问题
+- 在 Slack/飞书里让同事检索内部文档、总结讨论
+- 把产品 FAQ 放入知识库做企微客服自动应答
+- 用定时和事件触发的工作流做提醒、报名和告警转发
 
 ## 场景标签
 
-`聊天机器人` `工作流自动化` `RAG` · 领域:效率与自动化
+`聊天机器人` `AI 助手` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L7:  AI agents that work in your chats.
 > L8:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
 > L122: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
 > L132: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `03899f6a9e83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `db73c4baead1` · [字段定义](../../DATASET.md)*

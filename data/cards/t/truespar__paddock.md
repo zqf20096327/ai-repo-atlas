@@ -2,9 +2,9 @@
 
 ⭐ 179 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/truespar/paddock) · 组织维护
 
-**Rust 原生推理服务器：NVIDIA/Apple Silicon 上运行开放模型**
+**面向 NVIDIA 与 Apple Silicon 的 Rust 原生开源模型推理服务器**
 
-用 Rust 编写的推理服务器，自带调度器、分页 KV cache、内存管理与 CUDA/Metal 内核，非封装实现。提供 OpenAI 与 Anthropic 兼容 API，覆盖 chat、responses、embeddings、图像生成、音频转录、rerank、对齐、说话人分离及 MCP 接口；支持 GGUF 与 safetensors 权重及 FP8/NVFP4/MXFP4/Q8/Q4 等量化。附带内置 Web Studio 用于下载、运行、并排对比模型。面向在 NVIDIA GPU 上生产运行开放模型的组织，macOS 原生应用为 pre-release。
+用 Rust 编写的模型推理服务器，含调度器、paged KV cache、CUDA/Metal 内核等自有引擎组件（自称非封装）。提供 paddock-runner（运行模型）与 paddock（管理器，捆绑内置 Studio Web UI）两个二进制；API 兼容 OpenAI 与 Anthropic 格式，支持 GGUF 与 safetensors 权重及多种量化格式。面向在 Blackwell 等 GPU 上生产环境运行开源模型的组织，macOS 原生应用为预发布状态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 兼容 API，含 Realtime WebSocket 与 MCP 接口
-- 原生引擎：调度器、paged KV cache、CUDA/Metal 内核均在仓库内
-- 支持 GGUF 与 safetensors，量化覆盖 FP8/NVFP4/MXFP4/Q8_0/Q4 系列
-- 内置 Studio 可将本地模型与 OpenRouter 等云端模型并排对比
+- OpenAI/Anthropic 兼容 API，含 embeddings、图像生成、语音转录、Realtime WebSocket
+- GGUF + safetensors 权重，FP8/NVFP4/MXFP4/Q8/Q4 等 per-tensor 量化分发
+- paged KV cache、continuous batching、radix prefix caching、KV offload 与 MoE 专家流式加载
+- 内置 Studio Web UI：下载/管理/对比模型，含 Reads、Tables、Masks、Embeddings 页面
 
 ## 适用场景
 
-- 在 RTX 5090/RTX PRO 6000/B200 等卡上运行开放模型服务
-- 通过 OpenAI/Anthropic 兼容 API 接入现有应用
-- 在 Studio 中并排对比本地模型与云端模型
-- 多编码 agent 会话共享长上下文前缀的服务场景
+- 在组织的 NVIDIA GPU 上以生产方式运行开源模型
+- 为 coding agent 等长上下文、共享前缀的并发负载做推理服务
+- 通过内置 Studio 下载、测试并与云端模型对比本地模型
+- 在 Apple Silicon Mac 上通过 Metal 后端运行模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L11: AI inference server written in Rust, for NVIDIA GPUs and for Apple Silicon, with an OpenAI and
 > L17: Two binaries, paddock-runner is what runs models and is really the only thing needed but we made
-> L215: **APIs.** OpenAI chat completions, completions, the Responses API, embeddings,
+> L204: **Serving.** Paged KV cache, continuous batching with chunked prefill, radix
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8382c5f65951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `56597ccf118e` · [字段定义](../../DATASET.md)*

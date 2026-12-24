@@ -2,15 +2,15 @@
 
 ⭐ 205 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ferretgeek/prokbot-plus) · 个人维护 · 中文 README
 
-**自托管 Grok Bot 服务端：用自己选的模型跑 Bot**
+**自托管 Grok Bot 服务端：用自己的模型跑 AI 助手**
 
-将 xAI Grok Bot 的服务端通过 Docker 迁移到自己的服务器，并对官方客户端打补丁使其连接自建服务器；Plus 版增加 Windows/Linux/Android/网页版客户端、三种模型接口（Anthropic Messages、OpenAI Responses、OpenAI Chat）以及联网搜索、生图等修复功能和一条命令的部署工具。界面、工具调用、记忆与定时任务沿用原版。需自备支持工具调用的模型 API，仅限非商业使用，客户端版本固定需等适配。
+把 xAI Grok Bot 的服务端通过 Docker 部署到自己的 Linux 服务器，并对官方客户端打补丁使其连接自建服务器。Plus 版新增 Windows/Linux/Android/网页版客户端、Anthropic Messages 与 OpenAI Responses/Chat 三种模型接口（每个 Bot 可设主模型与备用模型），修复联网搜索、生图等功能，提供一条命令的部署工具和 AI 可照做的部署手册。非官方项目，仅限非商业使用，需自备支持工具调用的模型接口与 Node.js 环境生成客户端。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Anthropic / OpenAI Responses / OpenAI Chat 三种模型接口，每个 Bot 可单独配置主模型与备用模型
-- 多客户端支持：Windows/Linux 桌面、自开发 Android App 与网页版（配对码登录）
-- 一条命令完成检查、启动、升级、备份，附带 AI 可照做的部署手册
-- 对话、文件和记忆存于自建服务器，遥测与自动更新关闭
+- Anthropic Messages、OpenAI Responses、OpenAI Chat 三种接口，每个 Bot 可单独选模型和备用模型
+- 多客户端支持：Windows、Linux（x64/ARM64）、自开发 Android App 与网页版，配对码连接
+- Bot 有自己的 Linux 电脑，能跑命令、开浏览器、处理文件，执行命令前弹确认卡片
+- 一条命令的 doctor/init/up/status 部署工具与备份恢复
 
 ## 适用场景
 
-- 不想让 Grok Bot 数据存在官方云端，改为存自己服务器
-- 用 Anthropic 或 OpenAI 兼容模型替代官方云端驱动 Bot
-- 在手机和平板浏览器上访问自己的 Bot 服务
+- 在局域网或自有服务器上自托管 Grok Bot，数据不出本地
+- 给 Bot 换成自己选的 Anthropic 或 OpenAI 兼容模型
+- 在 Windows、Android、平板浏览器等多端访问同一个 Bot
 
 ## 场景标签
 
@@ -37,7 +37,8 @@
 
 ## 证据(README 行号)
 
-> L35: ProkBot 把服务端用 Docker 搬到你自己的服务器上，再给官方客户端打补丁，让它连你的服务器。**ProkBot Plus** 在此基础上增加了：
+> L33: Grok Bot 是 xAI 的 AI 助手应用。它的 Bot 除了聊天，还有自己的一台 Linux 电脑，能跑命令、开浏览器、处理文件，有记忆和定时任务。原版只能连官方云端。
+> L37: - **更多客户端**：Windows 客户端、Linux 桌面客户端（x64 / ARM64）、自开发的 Android App 和网页版（浏览器打开就能用）；
 > L38: - **更多模型接口**：Anthropic Messages、OpenAI Responses、OpenAI Chat 三种格式，可以给每个 Bot 指定主模型、思考强度和备用模型；
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bbd0c33bbf15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4a65dadd35f8` · [字段定义](../../DATASET.md)*

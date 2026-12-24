@@ -2,9 +2,9 @@
 
 ⭐ 1,924 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/thinkwee/AgentsMeetRL) · [官网](https://thinkwee.top/amr/) · 个人维护
 
-**用强化学习训练 LLM Agent 的开源仓库汇总清单**
+**训练 LLM Agent 的强化学习开源仓库清单（467 个项目）**
 
-这是一个 awesome list，汇总使用强化学习训练 LLM Agent 的开源仓库，收录标准为项目须含多轮交互或工具使用（含 TIR 类项目）。条目按 16 类分类组织（基础框架、搜索与 RAG、Web/GUI、工具使用、多智能体等），并跟踪各项目依赖的 RL 框架、算法、奖励与环境的技术细节。收录流程经代码分析加人工复核，更新日志说明排除仅有 README、代码未公开或非智能体类的工作。另打包为 Claude Code Skill，基于 467 个项目的机器可读语料，用于训练、评测与实验设计咨询。
+以 awesome list 形式汇总用于强化学习训练 LLM Agent 的开源仓库，按 16 个类别组织（基础框架、工具调用、代码/SWE、多智能体、安全、环境等），收录标准为项目须具备多轮交互或工具使用。条目附带各项目依赖的 RL 框架、算法、奖励与环境的技术细节；另打包为 Claude Code Skill，基于 467 个项目的机器可读语料提供训练/评测问题解答与工程手册。收录项目需人工核验含真实训练代码，未开源代码的论文被排除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 16 类分类汇总 RL 训练 LLM Agent 的开源仓库
-- 跟踪各项目依赖的 RL 框架、算法、奖励与环境选择
+- 16 个类别的分类法，覆盖从框架、奖励到环境的 agentic RL 全流程
 - 打包为 Claude Code Skill（agents-meet-rl），基于 467 个项目的机器可读语料
-- 收录标准：至少含多轮交互或工具使用之一
+- 条目标注各项目依赖的 RL 框架、算法、奖励与环境的技术细节
+- 每月更新日志记录收录/排除原因，要求项目含真实 RL 训练代码
 
 ## 适用场景
 
-- 查找用 RL 训练某类 Agent（搜索、代码、GUI 等）的开源项目
-- 调研各项目的技术选型（框架、奖励、环境）
-- 通过 Claude Code Skill 查询 agentic RL 训练中的问题与方案选型
+- 调研用于训练 LLM Agent 的强化学习开源项目与技术选型
+- 为多轮/工具使用 Agent 选择 RL 框架、环境与奖励方案
+- 在 Claude Code 中按需查询 agentic RL 训练问题（奖励、KL、长程信用分配等）
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L27: **AgentsMeetRL** is an awesome list that summarizes **open-source repositories** for training LLM Agents using rein
-> L36:  - **Base Framework**: General-purpose RL training frameworks for LLM agents (e.g., veRL, OpenRLHF, trl)
+> L35: Taxonomy:
 > L74: This list is also packaged as a **Claude Code Skill** — `agents-meet-rl` — that turns the corpus into an on-demand 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d2f9de35507e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99ca4b85a6ce` · [字段定义](../../DATASET.md)*

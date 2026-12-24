@@ -2,9 +2,9 @@
 
 ⭐ 440 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Higangssh/homebutler) · [官网](https://homebutler.dev) · 个人维护
 
-**给 homelab 用户报告服务器变化并内置 MCP 供 agent 查询**
+**自托管服务器的变更报告工具：告诉用户上次以来什么变了、是否值得关注**
 
-单个 Go 二进制的服务器变化检测与运维工具：对快照做差分，报告容器增删、端口归属变化、进程重启等八类变化，附带备份恢复演练、doctor 只读体检、应用一键安装与回滚、Proxmox 集群查看。无守护进程、无数据库，被监控机器上不驻留任何东西。所有输出均有 --json 形式，并内置 MCP server，可让 AI agent 通过结构化接口而非 SSH 检查服务器；判断规则为书面规则而非模型。
+单一 Go 二进制的 homelab 运维工具：对服务器做快照并与上次对比，输出按 8 种变更类型（gone/new/replaced/state/port/disk 等）分类的报告与 --json 输出；无守护进程、无数据库，通过 SSH 按需运行且不在被管机器上驻留。附带 backup drill 在隔离容器中验证备份可恢复、doctor 只读体检、一键安装/可回滚更新 Docker 应用、Telegram 机器人（可选接入用户选择的模型）、以及供 AI agent 使用的 MCP server 与结构化接口。判定规则是写死的规则而非模型。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 八类结构化变化报告（gone/new/replaced/port 等），JSON 字段同名
-- backup drill 启动备份副本并通过 HTTP 健康检查验证可恢复性
-- 内置 MCP server，agent 无需 SSH 即可查询；聊天回复可接 Anthropic/OpenAI/Ollama
-- 无守护进程、无数据库，SSH 按需执行
+- 快照对比报告，8 种变更类型分类，JSON 与人类可读输出同构
+- backup drill 启动备份副本并要求 HTTP 健康检查通过才判定备份有效
+- MCP server 与 --json 接口，供 AI agent 在不授予 SSH 的情况下检查服务器
+- homebutler actions 记录自身操作来源（MCP/聊天/CLI/告警规则）
 
 ## 适用场景
 
-- 回答“这次自上次报告后服务器上什么变了”
-- 用 cron 定期验证备份真的能恢复
-- 让 AI 助手受限地检查服务器状态
-- doctor 体检磁盘、证书过期、公开端口等隐患
+- 弄清端口被哪个容器占用、服务为何在凌晨重启
+- 定期用 cron 验证备份真的能恢复
+- 让 AI 助手检查服务器状态而不开放完整 shell
+- 一键安装 Uptime Kuma/Jellyfin 等自托管应用并可回滚更新
 
 ## 场景标签
 
- · 领域:服务器运维/自托管工具
+ · 领域:DevOps/服务器运维
 
 ## 证据(README 行号)
 
 > L90: No daemon required, no database. Run it from a terminal, cron, a web dashboard you start when you want one, or an A
 > L104: - **The judgement is a written rule, not a model.** What earns a line is in docs/report.md, and the same input giv
-> L156: - **Use it anywhere** — CLI, JSON, web dashboard, or MCP for AI agents without giving them SSH (what an agent may 
+> L157: - **Use it anywhere** — CLI, JSON, web dashboard, or MCP for AI agents without giving them SSH (what an agent may 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `16d47c0c7c30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `062b195b4aa0` · [字段定义](../../DATASET.md)*

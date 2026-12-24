@@ -2,9 +2,9 @@
 
 ⭐ 1,850 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/legeling/PromptHub) · [官网](https://prompthub.click) · 个人维护 · 中文 README
 
-**给 AI 编程用户的一站式 Prompt/Skill/Agent 资产管理工作台**
+**给 AI 工具用户的一站式 Prompt/Skill/Agent 资产管理台**
 
-基于 Electron + SQLite 的本地优先桌面应用，把 Prompt、SKILL.md 和项目级 AI 编程资产收进一个工作区：Prompt 提供模板变量、全文搜索与版本历史回滚；Skill 商店支持一键分发到 Claude Code、Cursor 等 15+ 平台（symlink/copy 双模式），并可扫描本地已有 SKILL.md 导入；另含 Rules 管理、MCP/Plugin 工作台、多模型并行测试与 AI 生成/润色。数据默认存本地，可经 WebDAV/S3 同步或自部署 Web 备份快照，并提供独立 CLI。
+本地优先的 Electron 桌面应用，把 Prompt、SKILL.md 与项目级 AI 编程资产集中在一个工作区：Prompt 支持文件夹/标签组织、模板变量、全文搜索与版本回滚；Skill 商店内置 20+ 精选技能并可叠加自定义源，一键分发到 Claude Code、Cursor 等 15+ 平台；另含 MCP/Plugin/Rules 工作区、AI 测试与生成（多模型并行对比）、WebDAV/S3 同步与自部署 Web 备份。数据默认存本地，提供 Windows/macOS/Linux 安装包与独立 CLI。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- Skill 一键安装到 Claude Code、Cursor、Codex 等 15+ 平台，symlink/copy 双模式
-- Prompt/Skill/Rules 版本历史、差异对比与一键回滚
-- 内置 AI 测试：同一 Prompt 多模型并行对比，支持自定义 endpoint
-- 本地优先存储，WebDAV/S3 同步与自部署 Web 不可变备份快照
+- Skill 一键分发到 15+ AI 编程平台，支持 symlink/copy 双模式
+- Prompt 模板变量、FTS5 全文搜索与自动版本历史回滚
+- AI 测试与生成：多模型并行对比，支持 OpenAI/Anthropic/Gemini/Azure 等端点
+- 本地优先，支持 WebDAV/S3 同步与自部署 Web 不可变快照备份
 
 ## 适用场景
 
-- 在多个 AI 编程工具间统一分发和同步我的 SKILL.md
-- 给我的 Prompt 库做版本管理和多模型对比测试
-- 用 NAS 自部署 Web 备份资产快照，不让数据出局域网
-- 用 CLI 批量导入导出和扫描技能资产
+- 集中管理散落在多个 AI 编程工具里的 SKILL.md 和规则文件
+- 给 Prompt 做版本管理与多模型对比测试
+- 在多台设备间同步备份 Prompt 与 Skill 资产库
+- 用 CLI 脚本化批量导入导出与扫描技能
 
 ## 场景标签
 
-`提示工程` `知识库管理` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a484bc2d70f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `63d964709347` · [字段定义](../../DATASET.md)*

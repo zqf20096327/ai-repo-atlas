@@ -2,9 +2,9 @@
 
 ⭐ 526 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/expectedparrot/edsl) · [官网](https://docs.expectedparrot.com) · 组织维护
 
-**用 Python 库与编码 Agent 设计、运行、分析 AI 问卷与模拟实验**
+**科研与企业用 AI 代理模拟调查与实验的 Python DSL 库**
 
-EDSL 是 Expected Parrot 出品的 MIT 许可 Python 库，面向社会科学与市场研究者：用自然语言描述研究，由编码 Agent（Codex、Claude Code、Cursor 等）生成并运行 EDSL 代码。支持问卷逻辑（分支、追问、量表、预算分配）、LLM 模拟人像作答、真人问卷投放（链接/邮件/Prolific 招募）、数据标注与一致性核查，结果可 SQL 查询、导出 pandas/CSV，并缓存模型响应以复现实验。主要推理经 Expected Parrot 托管服务完成，也可自带模型密钥或连接本地模型服务器。
+Expected Parrot 出品的 MIT 许可 Python 库，用于以代码形式设计、运行并分析 AI 驱动的调查与实验：用户用自然语言描述研究，由编码 agent 借助 expectedparrot 技能生成并执行 EDSL 代码，研究设计以代码存在，可检查、修改与重跑。README 主要篇幅是覆盖 Codex、Claude Code、Cursor 等 10 余个编码 agent 的 harness 安装脚本，安装时同时登录 Expected Parrot 服务。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ EDSL 是 Expected Parrot 出品的 MIT 许可 Python 库，面向社会科学与
 
 ## 能力要点
 
-- 一个 Expected Parrot API key 可访问 OpenAI、Anthropic、Google 等多家模型的托管推理
-- AI 模拟人像与真人作答可同表对比分析
-- 支持数据标注、评分卡批量评估、总体预测元问卷等研究设计
-- 实验设计以代码形式存在，可缓存模型响应并分享复现
+- 研究设计以代码形式存在，可检查、修改与重跑
+- 提供覆盖 10 余个编码 agent 的统一安装脚本与 expectedparrot 技能
+- 支持带跳转规则（skip rule）的调查问卷构建
+- 支持 LLM 模拟受访者人格（personas）运行调查
 
 ## 适用场景
 
-- 用 LLM 模拟人像做社会调查与市场研究的先导测试
-- 把同一问卷同时投放给真人受访者与模型并对比结果
-- 对文档、图片或表格批量做编码标注并核查一致性
-- 设计跨措辞、人像与模型变量的控制实验
+- 用大量 AI 代理模拟受访者做社会科学研究
+- 用 LLM 生成模拟样本做市场调研
+- 给学生或团队设计带逻辑跳转的问卷并自动收集回答
 
 ## 场景标签
 
-`数据分析` `科研工具` `模型评测` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: Expected Parrot’s EDSL is an MIT-licensed Python library for surveys and simulations. You describe a study in natura
-> L200: One Expected Parrot E[🦜] API key gives you access to models from OpenAI, Anthropic, and Google through hosted infe
-> L216: |Compare AI models|Ask hundreds of models the same questions with one Expected Parrot key, use your own provider k
+> L11: Run your agent’s install command once in a terminal. After that, every new session in any project can use EDSL: des
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `193781d23756` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5d2d52fa9452` · [字段定义](../../DATASET.md)*

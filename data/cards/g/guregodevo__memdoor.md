@@ -2,15 +2,15 @@
 
 ⭐ 460 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/guregodevo/memdoor) · [官网](https://memdoor.ai) · 个人维护
 
-**为开发者在终端提供编码代理与可复现工作流执行**
+**开发者终端里的开源编码 agent 与工作流运行器，Go 单二进制**
 
-以单个 Go 二进制发布的终端编码代理：Agent 负责读文件、改代码、跑检查；工作流以 YAML 编排，支持并行步骤、审批门、失败恢复、CI 与 cron 触发。内置决策模型按回合过滤工具与读取以减少 token 消耗。可接入 OpenRouter、Anthropic、OpenAI 等多家供应商，或通过 memdoorllm/Ollama 等在本地跑开源权重模型，无需 API key。提供 TUI 窗口、编辑器集成（ACP 协议）、脚本模式与 GitHub Actions 工作流。
+Memdoor 是一个 Go 编写的编码 agent 与工作流运行器：agent 端负责读取文件、编辑代码、运行检查；工作流以 YAML 定义步骤，支持并行执行、审批门、失败恢复、定时任务与 CI 触发。通过 /connect 接入 OpenRouter、厂商 API、OpenAI 兼容端点或本地运行时（memdoorllm/Ollama/llama.cpp/LM Studio/vLLM），无 key 也可用本地模型。附带 ACP 编辑器接入、GitHub Actions 内置工作流、远程手机查看与 MCP 服务器加载。限制：`:free` 模型宿主会用输入数据做训练。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单 Go 二进制的终端编码代理（TUI）
-- YAML 工作流：并行步骤、审批门、失败步恢复、cron 定时
-- 决策模型按回合裁剪工具与读取，实测减少 74% 输入 token（README 数据）
-- 支持本地模型（memdoorllm/Ollama/llama.cpp/LM Studio/vLLM），无需 key
+- YAML 工作流：并行步骤、检查通过才算完成、审批门与失败步恢复
+- /connect 接入多家 provider 及本地运行时，无 key 可用本地模型
+- GitHub Actions 内置 13+ 工作流（pr-review、security-review、team-solve 等）
+- ACP 协议接入 Zed/JetBrains/VS Code，支持 MCP 服务器
 
 ## 适用场景
 
-- 让代理读取、修改代码并通过测试检查
-- 把代码评审、PR 分诊、修测试等流程固化为可复用工作流
-- 在 GitHub Actions 中自动评审 PR 或生成测试
-- 无 API key 时在本地机器跑开源模型完成编码任务
+- 让 agent 读代码、改代码并跑测试直到检查通过
+- 用 YAML 工作流编排可重复的多步开发任务
+- 定时跑 cron 自动处理 open issue 并提 PR
+- 在 GitHub Actions 里做 PR 审查与安全审查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `工作流自动化` `代码审查` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L23: Memdoor is a coding agent and workflow runner. Give the agent a task to read
+> L24: files, edit code and run checks. For repeatable work, a workflow coordinates
 > L85: |`/connect`|Add a provider: OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, Baseten, Groq, xAI, any OpenAI-compati
-> L177: Local: `memdoor connect local` installs memdoorllm,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `ed7bc99a22b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bf3fbec444b0` · [字段定义](../../DATASET.md)*

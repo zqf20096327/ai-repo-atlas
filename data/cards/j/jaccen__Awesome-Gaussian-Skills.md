@@ -2,9 +2,9 @@
 
 ⭐ 249 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
-**面向 3DGS 研究者的方法目录与 AI agent 技能包**
+**面向 AI agent 的 3DGS 研究技能包与论文目录**
 
-3D Gaussian Splatting 研究目录：收录 1356 条 arXiv 核验方法、26 个类别，提供可搜索的交互式方法浏览器、18 个 agent 技能（SKILL.md）、34 工具的 MCP server，以及一本围绕 3DGS 展开的《空间与具身智能》开源电子书。面向 3DGS 研究者与工程师，通过 Claude Code/OpenClaw 插件、DSH 插件或任意 MCP 客户端挂载，让 agent 读取方法库做方法对比、bug 模式检测、实验设计与论文写作辅助。知识库已在上海市数据知识产权登记。
+将 3D Gaussian Splatting 论文目录（1,357 条记录、26 类，含 arXiv ID 校验）封装为 18 个 AI agent 技能，覆盖论文阅读、方法对比、实验规划、训练调试、论文写作与部署等任务；提供 MCP server（默认启用 21 个工具）供 Claude Desktop、Cursor、Cline 等本地渲染环境使用，支持 Claude Code 插件、DeepSeek Harness (dsh) 插件与 OpenClaw 脚本安装；附带中文 13 章电子书与在线 Studio 预览。目录可离线校验并从 data/methods.json 重新生成。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1356 条经 arXiv API 逐条核验的方法条目，26 类组织，每周增量入库
-- 18 个 agent 技能（3 个插件）与 34 工具 MCP server（21 核心 + 13 实验性）
-- 104 个已知 bug 模式检测与按会议定制的实验计划生成
-- 配套开源电子书《Spatial & Embodied Intelligence》13 章，章节锚定库内方法
+- 1,357 条 arXiv 校验的 3DGS 方法目录，26 个类别
+- 18 个 AI agent 技能：论文阅读、方法对比、实验规划、训练调试、写作
+- MCP server 提供 34 个工具（默认启用 21 个，13 个为 stub）
+- 支持 Claude Code 插件、dsh 插件与 OpenClaw 脚本安装
 
 ## 适用场景
 
-- 用 agent 对比 3DGS 各方法的渲染公式与实验设置
-- 投稿前检测代码中的已知 bug 模式
-- 从 NeRF 迁移到 3DGS 时按步骤指南操作
-- 系统了解空间智能与具身智能的技术脉络
+- 让 agent 帮我读 3DGS 论文并选定 baseline
+- 用部署技能规划手机端实时渲染测试
+- 调试 Gaussian Splatting 训练出现的伪影
+- 读书会围绕目录整理的 10 个研究问题做研讨
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L34: Other awesome lists give you paper titles. **We give you paper titles + an AI toolkit that makes you faster.** The 
-> L70: This repo ships as both **AI agent skills** and an **MCP server**, so it works across agent runtimes and MCP client
+> L7: **Explore 1,357 records** in 26 categories　·　**Browse 18 AI skills**　·　**Open 3D Studio**
+> L24: ## Use the skills
+> L93: The 23 December 2026 catalog includes **1,250** records with distinct, metadata-checked arXiv IDs and **107** still
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f2c9bd7a50a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `47ca82397580` · [字段定义](../../DATASET.md)*

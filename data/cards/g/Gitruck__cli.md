@@ -2,15 +2,15 @@
 
 ⭐ 862 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gitruck/cli) · [官网](https://ai-mcn.tv/gtrk) · 组织维护 · 中文 README
 
-**给 AI Agent 用的视频剪辑 CLI：口播素材出可精修工程**
+**把口播素材交给 AI Agent 剪成可精修视频工程的 CLI**
 
-gtrk 是面向支持 Skills 的 AI Agent 的视频创作命令行工具：用户在 Codex、Claude Code、Cursor 等 Agent 中描述需求，Agent 调用 gtrk 完成口播粗剪、长剪短高光、解说配音、配画面、字幕、动效等剪辑装配，输出可编辑工程，可导出剪映、Premiere XML、FCPXML、OTIO。云端分析处理依托同合云，调用需 API Key 与额度，部分操作按次/按量计费。另提供 Windows/macOS 桌面客户端用于预览与精修；CLI 跨 Windows/macOS/Linux 独立运行，音视频处理依赖 FFmpeg。
+面向支持 Skills 的 AI Agent（Claude Code、Codex、Cursor 等）的视频创作命令行工具：用户在 Agent 中用自然语言描述需求，Agent 调用 gtrk 完成口播粗剪、长剪短、解说配音、配画面、字幕与动效装配，产出可编辑工程；可在配套桌面客户端预览精修，并导出到剪映、Premiere、FCPXML、OTIO。依赖 Node.js ≥20.6 与 FFmpeg；CLI 本体 MIT 开源，云端能力（同合云）按积分计费，需 API Key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ gtrk 是面向支持 Skills 的 AI Agent 的视频创作命令行工具：用户
 
 ## 能力要点
 
-- Agent 通过 Skills 调用 CLI 完成剪辑，工程导出剪映/Premiere/FCPXML/OTIO
-- 口播粗剪、长剪短、解说配音、电商投放、AI 情景动画等多条工作流
-- 支持读取 Premiere XML、FCPXML、OTIO、剪映草稿并互转格式
-- 单点工具箱提供抠像、降噪、人声分离、超分、补帧等能力
+- 在 Agent 中对话式完成剪辑，输出可编辑工程
+- 支持导出剪映、Premiere XML、FCPXML、OTIO
+- 含 AI 情景片段流程：人设→分镜稿→分镜图→图生视频
+- 单点工具箱覆盖抠像、降噪、人声分离、超分、补帧
 
 ## 适用场景
 
-- 把口播毛片剪成一版带字卡字幕的成片工程，再去精修
-- 从访谈或直播回放里挑话题剪成多条短片
-- 用旅拍素材生成解说与配音视频
-- 给电商单品批量做投放视频素材
+- 把口播毛片粗剪成一期视频，去掉重复和停顿
+- 从长访谈里挑高光做成多条短片工程
+- 用一组旅拍素材生成解说与配音成片
+- 给电商单品批量生成投放视频
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`视频生成` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: **gtrk 是为 AI Agent 准备的视频创作 CLI。** 在 Codex、Claude Code、Cursor、TRAE 等支持 Skills 的 Agent 里说需求，Agent 调用 gtrk 完成剪辑与装配，你在客
-> L24: 从一条口播、一场访谈、一篇稿子或一组旅拍素材开始。把粗剪、配画面、动态图、配乐和字幕接成工作流，也可以单独调用其中一个工具。**你负责创意和判断，gtrk 负责执行。**
-> L45: 安装器会配置 gtrk、安装配套 Skills，并引导填写 API Key。Key 的获取方式：打开同合云官网，点「注册 / 登录」（登录即开通），进入「仪表盘」复制 API Key；调用云端能力需要账户和可用额度。完成后重新打开
+> L23: **gtrk 是为 AI Agent 准备的视频创作 CLI。** 在 Codex、Claude Code、Cursor、TRAE 等支持 Skills 的 Agent 里说需求，Agent 调用 gtrk 完成剪辑与装配，你在客
+> L136: - **工程留在手里。** 画面、音频、字幕和动效写进可编辑工程。你可以在客户端继续调整，并按支持范围导出到剪映、Premiere。
+> L208: CLI 代码采用 MIT 许可证；同合云能力按对应规则计费，你使用的 Agent 和第三方生成服务也可能单独收费。价格与额度以控制台和计费说明为准。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d027e7080b42` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e3074466b3c4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,092 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mybigday/llama.rn) · 组织维护
 
-**React Native 开发者在移动端运行 llama.cpp 推理的绑定库**
+**React Native 开发者接入 llama.cpp 在设备端运行 LLM 的绑定库**
 
-为 React Native 应用提供 llama.cpp 的原生绑定，使 LLM 推理在 iOS/Android 设备本地运行。API 参照 llama.cpp server.cpp 设计，提供 completion、tokenize、embedding、rerank 等方法；支持 Metal（iOS）与 Hexagon NPU/OpenCL（Android）加速、通过 mmproj 集成的视觉/音频/视频多模态输入、基于 codec.cpp 的端侧 TTS、Jinja 模板工具调用、GBNF/JSON Schema 约束生成、槽位式并行解码，以及 MTP 与 draft-simple 投机解码。默认下载预构建原生库，也可从源码构建；v0.10 起要求 React Native New Architecture。
+llama.cpp 的 React Native 绑定，使 iOS/Android 应用在设备端运行 LLM 推理。API 对齐 llama.cpp server 接口（completion、tokenize、embedding、rerank 等），支持 Metal（iOS）与 Hexagon NPU/OpenCL（Android）加速、多模态（视觉/音频/视频、ASR、实验性 TTS）、基于 Jinja 模板的工具调用、GBNF/JSON Schema 语法约束输出、槽位式并行解码与投机解码。v0.10 起要求 React Native 新架构，预编译产物通过 postinstall 下载并做 SHA-256 校验，亦可选择从源码构建。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- iOS Metal 加速与 Android OpenCL/Hexagon NPU（实验性）端侧推理
-- 视觉/音频/视频多模态支持（mmproj projector 集成）
-- GBNF 与 JSON Schema 约束输出、Jinja 模板通用工具调用
-- 槽位式并行解码与 MTP/draft-simple 投机解码
+- API 设计对齐 llama.cpp server.cpp（completion/tokenize/embedding/rerank）
+- Metal（iOS）、OpenCL 与 Hexagon NPU（Android）设备端加速
+- 多模态支持：图像/音频/视频输入、ASR、实验性 TTS 与参考音频声音克隆
+- GBNF/JSON Schema 语法采样与槽位并行解码、自动队列管理
 
 ## 适用场景
 
-- 在 iOS/Android App 中离线运行 GGUF 格式的 LLM
-- 移动端构建支持图片/音频输入的多模态对话应用
-- 需要模型输出结构化 JSON 的端侧功能开发
-- 端侧 TTS 与参考音频声音克隆
+- 在 React Native 应用中离线运行 GGUF 大语言模型
+- 在移动端实现语音转文字或图像理解功能
+- 需要移动设备端结构化输出与工具调用的本地推理
 
 ## 场景标签
 
-`推理引擎` `多模态` · 领域:感知与多模态
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L7: React Native binding of llama.cpp - LLM inference in C/C++
 > L11: - **GPU/NPU Acceleration**: Metal (iOS), Hexagon NPU (Android, Experimental) for on-device inference
-> L19: > **Starting with v0.10**, `llama.rn` requires React Native's **New Architecture**.
+> L117: The binding's design inspired by server.cpp example in llama.cpp:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6cf4f037d5cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `56e963fce2b0` · [字段定义](../../DATASET.md)*

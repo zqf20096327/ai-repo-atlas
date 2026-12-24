@@ -1,10 +1,10 @@
 # kornia/kornia-rs
 
-⭐ 781 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护 · 中文 README
+⭐ 781 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
 
-**Rust 底层 3D/图像处理库，提供零拷贝对接 ML 推理的图像 I/O 与预处理**
+**Rust 底层 3D/图像处理库，带 Python 绑定与 CUDA 预处理**
 
-面向 Rust 与 Python 的底层计算机视觉库：提供 libjpeg-turbo 解码、SIMD(NEON/AVX2) 内核的图像读写与处理（灰度/缩放/裁剪/旋转等）、V4L2 相机采集、GPU 颜色转换与融合 CUDA 预处理核（NV12/YUYV→归一化 CHW），并经 DLPack 与 CUDA Array Interface 与 PyTorch/TensorRT 零拷贝互操作；另有仿射光束平差求解。Python 侧经 PyO3/Maturin 发布预编译 wheel（Linux amd64/arm64 含 Jetson、macOS、Windows），同一 wheel 无 GPU 时运行 CPU 路径；从 sdist 源码安装需 Rust 工具链、C 编译器、nasm 与 cmake。
+以 Rust 编写的低层计算机视觉库，提供线程安全的图像读取（支持 JPEG/PNG/TIFF/WebP 等 15 种格式）、处理（灰度、缩放、旋转、裁剪等）、相机捕获（V4L2）、光束法平差（bundle adjustment）。同一套 Image API 按 CPU/NVIDIA GPU 自动分发，通过 DLPack 与 CUDA Array Interface 零拷贝对接 PyTorch/TensorRT。通过 PyO3/Maturin 暴露部分 API 为 Python 包 kornia-rs，发布 Linux/macOS/Windows 预编译 wheel；从 sdist 安装需 Rust 工具链、C 编译器、nasm 与 cmake。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单套 Image API 按数据驻留分发 CPU/CUDA，无独立 GPU 类型
-- DLPack/__cuda_array_interface__ 与 PyTorch 零拷贝互传
-- Preprocessor 将 resize+normalize+HWC→CHW 融合为单 CUDA 核
-- V4L2 相机采集与 Jetson wheel 支持
+- 同一 Image API 在 CPU 与 NVIDIA GPU 上按数据所在位置分发
+- DLPack / __cuda_array_interface__ 与 PyTorch 零拷贝互操作
+- Preprocessor 将 resize/normalize/HWC→CHW 融合为单 CUDA kernel
+- 支持 uint16 深度图、AprilTag 检测、FAST 特征检测与仿射光束法平差
 
 ## 适用场景
 
-- 实时相机流水线中 GPU 常驻预处理后直接喂推理引擎
-- Rust 工程中的图像读写与 SIMD 加速处理
-- 深度图等 uint16 科学图像的无损存取
-- 多视点仿射相机的光束平差优化
+- 为机器人/实时相机流水线做 GPU 常驻的推理前预处理
+- 在 Rust 项目中做高性能图像 I/O 与处理
+- 在 Python 中以 numpy/tensor 读写 uint16 深度图与科学图像
+- 多视角相机的仿射光束法平差求解
 
 ## 场景标签
 
@@ -40,8 +40,7 @@
 
 > L13: The `kornia` crate is a low-level computer vision library for Rust 🦀
 > L15: Fast, thread-safe image I/O and processing with a single API that runs on the CPU or an NVIDIA GPU — the same `Imag
-> L44: - ⚡ Fast image I/O and processing: libjpeg-turbo decoding and SIMD (NEON/AVX2) kernels.
-> L47: - 🎥 Real-time ready: V4L2 camera capture and a fused NV12/YUYV → normalized CHW CUDA kernel for inference.
+> L86: pip install kornia-rs
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `271e45d92c22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6829795bd381` · [字段定义](../../DATASET.md)*

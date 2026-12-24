@@ -2,9 +2,9 @@
 
 ⭐ 223 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/directionally-local/autopilot) · [官网](https://directionallylocal.com/autopilot) · 组织维护
 
-**开源终端编程 Agent 与 SDK，自带密钥接入 25+ 模型服务商**
+**BYOK 的开源终端编程 agent 与 SDK，支持 25+ 模型供应商**
 
-运行在终端里的编程 Agent，提供交互式会话与 Headless SDK（createAgentSession API 与 JSONL-over-stdio RPC）两种形态。模型接入方式：GitHub 登录的免费额度、自带 API key（OpenRouter/OpenAI/DeepSeek 等 25+ 服务商）或本地 vLLM/OpenAI 兼容服务器。机制包括 Plan/Edit/Auto 模式、破坏性操作守卫与 /undo 恢复点、凭据文件读取拦截、子 Agent 委派、LSP+MCP、SQLite+embeddings 跨会话记忆、每轮计费成本统计。安装方式有 curl 脚本（dl 安装器）、npm 全局安装、Homebrew 与 npx。
+以 TypeScript 编写的终端编程 agent，可直接使用自有 API key 接入 OpenRouter、Anthropic、OpenAI、DeepSeek、Ollama 等 25+ 供应商，或经 GitHub 登录使用每周免费 token。提供 Plan/Edit/Auto 三种权限模式、破坏性操作护栏与 /undo 恢复点、沙箱化 subagent、LSP+MCP 扩展、SQLite+嵌入的跨会话记忆、按轮次成本统计与 headless SDK（createAgentSession API 与 JSONL RPC）。安装经 curl 脚本、npm、Homebrew 或 npx；更新经 dl 安装器而非 npm。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自带密钥接入 OpenRouter/OpenAI/DeepSeek/Ollama 等 25+ 服务商，支持本地 vLLM
-- Plan/Edit/Auto 三模式与不可逆操作守卫、/undo 恢复点、/audit 风险报告
-- LSP 语义代码智能 + MCP 扩展 + SQLite/embeddings 跨会话记忆
-- Headless SDK 支持长时无人值守任务与检查点续跑
+- 自有 key 模式下模型调用直达所选供应商，不代理不加价
+- Plan/Edit/Auto 模式与凭证读取、内网访问的注入防护
+- 沙箱化 subagent、headless SDK 与无人值守长任务检查点
+- LSP 语义代码智能与 MCP 外部工具扩展
 
 ## 适用场景
 
-- 在终端里用自带 API key 驱动编程 Agent 改代码、修 bug
-- 用自己的 GPU 通过 vLLM 私有运行模型做代码任务
-- 基于 Headless SDK 在其之上构建自动化编程流程
-- 从 Claude Code/Cursor 等工具导入既有配置与命令直接使用
+- 用自己的 API key 在终端跑编程 agent 并按轮次核算成本
+- 用本地 GPU 经 vLLM 跑私有模型驱动编程 agent
+- 从其他编程 agent 导入既有规则与 MCP 配置继续使用
+- 以 SDK 方式在自有工具中嵌入 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13:  The open-source coding agent inside dl. It doesn't ask permission.
-> L14:  Free DeepSeek V4.1 Flash tokens every week with a GitHub sign-in, no credit card, and GPT-6 too once you've used d
+> L11:  Runs on OpenRouter, OpenAI, DeepSeek, Ollama and more
 > L30: On the free tier, model calls go through Directionally Local's free tier service to its model host; it keeps usage 
+> L46: - **Subagents** — By default, the coordinator assesses substantial tasks for independent research and may delegate 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7e602d0d993f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `673f1bce59ee` · [字段定义](../../DATASET.md)*

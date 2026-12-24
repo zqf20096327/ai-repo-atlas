@@ -2,9 +2,9 @@
 
 ⭐ 426 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
-**企业自托管 AI agent 管理服务器：运行、限权、审批与审计**
+**企业自托管 AI agent 管理系统：运行、限权、审批、审计**
 
-EDDI 是部署在自有基础设施上的 agent 管理服务器：agent 以版本化 JSON 配置定义模型、提示词、工具、知识与审批门槛，而非代码。支持 19 个模型提供商（含本地 Ollama）、多智能体群组讨论、RAG、持久记忆、人审门槛与 HMAC 签名的 append-only 审计台账，内置 GDPR/CCPA 删除导出。通过 MCP 服务器/客户端、A2A 与 OpenAI 兼容 /v1 API 接入外部助手。单 Docker 镜像提供 REST API、管理面板与聊天 UI，亦支持 Kubernetes/OpenShift 与 Helm。
+一个部署在自有服务器上的 AI agent 管理服务：agent 以版本化 JSON 配置定义（模型、提示词、工具、知识、审批门槛），单个 Docker 镜像提供 REST API、管理后台与聊天 UI。支持 19 家模型提供商与本地模型、RAG（8 种嵌入、6 种向量库）、跨会话记忆、多 agent 群组讨论；工具调用需经速率限制与成本预算约束，关键步骤可设人工审批，全流程写入 HMAC 签名的只增审计账本。面向需要治理与合规的企业用户，支持 MCP/A2A/OpenAI 兼容协议接入已有助手。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@ EDDI 是部署在自有基础设施上的 agent 管理服务器：agent 以版�
 
 ## 能力要点
 
-- agent 即配置：模型、提示词、工具、知识库均为版本化 JSON，可 diff 与导出 ZIP
-- MCP 服务器（144 工具）与客户端、A2A、OpenAI 兼容 API 三种协议接入
-- 审批门槛覆盖整轮对话、单次工具调用与群组讨论阶段
-- append-only 审计台账、信封加密密钥库与成本预算/配额
+- agent 即配置：模型、提示词、工具、知识均为版本化 JSON，可 diff 与导出 ZIP
+- 19 家模型提供商含本地 Ollama，外加任意 OpenAI 兼容端点
+- 审批门槛（每轮/每工具调用/群组阶段）与 HMAC 签名的只增审计账本
+- RAG：8 种嵌入提供商、6 种向量库、网页爬虫与 SharePoint/Google Shared Drives 接入
 
 ## 适用场景
 
-- 在企业自有服务器上运行受治理约束的 AI agent
-- 关键决策与工具调用前要求人工审批并留存审计记录
-- 通过 Claude、Cursor 等 MCP 客户端远程创建和运维 agent
-- 部署多智能体群组讨论与意图路由的托管会话
+- 在企业自有服务器上托管可治理的 AI agent 团队
+- 为关键操作设置人工审批并保留每步审计记录
+- 通过 MCP 把 ChatGPT/Claude/Cursor 等现有助手接入受治理的 agent
+- 满足 GDPR/CCPA 数据删除导出与 HIPAA/EU AI Act 部署指引需求
 
 ## 场景标签
 
-`多智能体` `聊天机器人` `RAG` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` `RAG` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: **The open-source AI agent management system.** Run teams of AI agents on your own infrastructure, limit what they 
-> L13: EDDI (E.D.D.I, Enhanced Dialog Driven Interface) is a server you run between your users, your LLMs and your busines
 > L21: - **Run.** Agents work alone or as a team, with any of 19 model providers, local models included, on your own serve
-> L29: - **Open protocols.** EDDI is an MCP server (144 tools) and an MCP client, speaks A2A, and can serve deployed agent
+> L29: - **Open protocols.** EDDI is an MCP server (149 tools) and an MCP client, speaks A2A, and can serve deployed agent
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b30b3aaa2b46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a045298b6aa8` · [字段定义](../../DATASET.md)*

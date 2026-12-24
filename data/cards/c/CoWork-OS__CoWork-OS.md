@@ -1,10 +1,10 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 585 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护 · 中文 README
+⭐ 585 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
-**本地运行的桌面 AI agent，Claude Cowork 开源替代**
+**开源桌面 AI agent 应用：在本机用任意模型处理文件、邮件、浏览器任务**
 
-面向 macOS 与 Windows 的开源桌面 AI agent 应用，在本机执行文件处理、文档表格生成、浏览器研究、邮件分拣起草与定时 bot 等任务。模型可自选：粘贴 API key、OpenRouter 登录或经 Ollama/LM Studio 运行本地模型。关键机制包括时间线可视化每步操作、访问档位（默认 Ask for approval）在工作区外动作前请求确认、本地 git 存储的 markdown 记忆、以及从 Hermes/OpenClaw/Claude Code/Cursor 导入既有配置。安装器未经公证或代码签名。
+面向 macOS 与 Windows 的开源桌面 AI agent 应用，作为 Claude Cowork 的替代品，在用户本机执行文件处理、文档生成、邮件分拣草拟、浏览器研究、定时机器人、3D 建模（Meshy）、代码操作等任务。机制上带时间线可视化、审批卡（Ask for approval 等 4 种访问配置）、本地 git 存储的 markdown 记忆、MCP 集成、混合后量子密钥交换与 AES-256 加密。支持从 Hermes/OpenClaw/Claude Code/Cursor 导入配置。提供安装包、npm 全局包、CLI 与 Linux headless 服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 每个动作实时可见，工作区外操作（发送/网络/凭据）先经审批卡确认
-- 多模型接入：OpenRouter 免 key 免费模型、ChatGPT 登录、Ollama/LM Studio 本地模型、各家 API key
-- 支持 Telegram/Slack/Discord/WhatsApp 频道接入的定时 bot
-- 记忆以本地 git 文件夹中的 markdown 存储，可读可改可删
+- 支持 OpenRouter/ChatGPT 登录、本地 Ollama/LM Studio 或多家 API key，可按对话切换模型
+- 审批卡与访问配置：工作区内自主运行，离开工作区的动作等待用户确认
+- 记忆为本地 git 文件夹中的可编辑 markdown，可链接 Obsidian/Git/Notion
+- 支持 Telegram/Slack/Discord/WhatsApp 消息渠道与定时机器人
 
 ## 适用场景
 
-- 把一堆发票文件整理成带汇总的电子表格
-- 让 agent 分拣邮箱并起草回复，发送前逐条批准
-- 在可视浏览器窗口里跑调研并回收带来源的报告
-- 给 bot 排程，每天定时在 Telegram/Slack 发摘要
+- 把文件夹里的发票自动整理成带汇总的电子表格
+- 让 agent 分拣邮件并草拟回复，发送前由我批准
+- 用可见浏览器窗口做研究并拿到带来源的报告
+- 定时让机器人向 Telegram/Slack 推送晨间摘要
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: CoWork OS is a free, open-source alternative to Claude Cowork: an AI agent desktop app for macOS and Windows that d
-> L43: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
-> L95: 2. **Pick a model.** Choose **Continue with OpenRouter** for free models with no API key to copy (from 0.5.61), sig
+> L46: |**See every step, approve the risky ones**|The timeline shows each file read, command and edit as it happens. Acce
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b23924961ba6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `50c02c28a1c2` · [字段定义](../../DATASET.md)*

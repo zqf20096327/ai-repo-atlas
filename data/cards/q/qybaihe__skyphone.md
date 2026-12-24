@@ -2,9 +2,9 @@
 
 ⭐ 969 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
 
-**用语音/文字让 ChatGPT 实时操控 Android 手机的工具**
+**用语音经 ChatGPT Skydive 实时控制 Android 手机的 Rust CLI**
 
-skyphone 提供单二进制 Rust CLI、桌面应用与 Android 独立 APK，通过 WebRTC 将手机屏幕流式传输给 ChatGPT Skydive 实时引擎，实时执行语音或文本指令；也内置 stdio MCP 服务器与 screenshot/tap/swipe 等直接设备工具，可不登录 Skydive 使用。屏幕采集由手机端 scrcpy-server 硬件编码一次，CLI 直接打包 RTP。限制：实时 Skydive 控制需要付费 ChatGPT 订阅，无确认提示与速率限制，仅限自有或授权设备。
+单一二进制的 Rust CLI 与桌面/Android 应用：通过 scrcpy-server 编码手机屏幕，以 WebRTC 零转码推流到 ChatGPT Skydive 实时引擎，执行语音或文本指令；支持 USB/无线 ADB/模拟器连接、本地预览（不消耗配额）与多设备并发。内置 SKILL.md 与 stdio MCP server，可注册到 Codex/Claude Code/Cursor 由 agent 自主诊断和驱动手机。限制：实时 Skydive 控制需付费 ChatGPT 订阅，无确认提示与限速，仅限自有或授权设备。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ skyphone 提供单二进制 Rust CLI、桌面应用与 Android 独立 APK，通�
 
 ## 能力要点
 
-- 单二进制 CLI + 桌面应用（macOS/Windows）+ Android 13+ 独立 APK
-- Zero-Transcode WebRTC：手机 MediaCodec 编码一次，~2% CPU 打包 RTP
-- 内置 stdio MCP 服务器（list_devices/screenshot/tap/swipe 等 9 个工具）
-- 支持 USB/无线 ADB/模拟器与多设备并发会话
+- 零转码 WebRTC：手机硬件 MediaCodec 编码，约 2% CPU、17–24 fps，H.265 回退
+- 内置 MCP 工具集（screenshot/tap/swipe/tap_text/launch_app/nav 等，无需 Skydive 登录）
+- skyphone skill install 一步接入 Codex/Claude Code/Cursor，doctor --json 自诊断与修复
+- Android 13+ 独立 APK 可脱离电脑运行，支持屏幕标注与语音输入
 
 ## 适用场景
 
-- 语音让 AI 帮我操作手机查设置、开应用
-- 让 Codex/Claude Code 自主诊断并驱动我的手机
-- 无需登录云端的本地屏幕预览与设备发现
-- 批量并发控制多台测试手机
+- 用语音让 AI 帮我操作手机上的设置和应用
+- 让编码 agent 自主连接并检查我的手机状态
+- 通过 ADB 预览和调试模拟器屏幕画面
+- 同时驱动多台手机执行自动化任务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ skyphone 提供单二进制 Rust CLI、桌面应用与 Android 独立 APK，通�
 
 > L7: **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive**
 > L24: > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)*
-> L180: ### Bundled MCP Tools (`skyphone mcp`, protocol `2024-11-05`)
+> L175: ## 🤖 Use with AI Agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `55fa3c120a8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `439ebbf1b68c` · [字段定义](../../DATASET.md)*

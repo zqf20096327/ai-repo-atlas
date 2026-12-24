@@ -2,9 +2,9 @@
 
 ⭐ 521 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vime) · 组织维护 · 中文 README
 
-**面向 RL scaling 的 LLM 后训练框架，基于 slime 与 vLLM**
+**基于 vLLM 的 LLM 强化学习后训练框架，面向 RL 扩展**
 
-Vime 是由 vLLM 社区维护的 LLM 强化学习后训练框架，构建于 slime 之上，保留其训练栈与数据生成设计，默认以 vLLM（含 vllm-router）作为 rollout 后端。训练（Megatron）、rollout、数据缓冲与环境反馈共享同一数据流，可在同一训练循环中支持数学、代码、搜索、工具使用与长程 agent 任务。模型支持继承自 slime（Qwen、DeepSeek V3 系列、Llama 3）；文档提供快速入门指南，仓库内含中英文文档。
+Vime 是建立在 slime 之上的 LLM 后训练框架，保留 slime 的训练栈与数据生成设计，默认以 vLLM（含 vllm-router）作为 rollout 后端。核心机制为：Megatron 训练模块从数据缓冲区读取数据并在训练后同步参数到 rollout 模块；训练、rollout、数据缓冲与环境反馈共用一条数据流，同一训练循环内支持数学、代码、搜索、工具调用与长程 agent 工作流。参数面透传 Megatron 与 vLLM 的原生选项；维护者为 vLLM 社区，文档沿用 slime 命名并区分中英文文档目录。README 未给出本产品的具体安装命令，需参考外部快速入门指南。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Vime 是由 vLLM 社区维护的 LLM 强化学习后训练框架，构建于 sli
 
 ## 能力要点
 
-- Megatron 训练与 vLLM rollout 连接的高性能训练路径
-- 通过自定义数据生成接口与 server 引擎实现任意训练数据生成流程
-- 支持多智能体、全异步 rollout、编码 agent RL 等示例
-- 保留 Megatron/vLLM 原生参数面（--vllm-、--router- 前缀透传）
+- Megatron 训练与 vLLM rollout 经 Ray object-store 或共享存储（straw）传输数据
+- 通过自定义生成函数与沙箱接口支持 multi-agent、全异步、编码 agent RL 等工作流
+- 保留 Megatron 与 vLLM 原生参数面，支持 PD 分离、Delta Weight Sync 与外置 rollout 引擎
+- 继承 slime 的模型支持：Qwen 系列、DeepSeek V3 系列、Llama 3
 
 ## 适用场景
 
-- 为 Qwen、DeepSeek 等开源模型搭建 RL 后训练流程
-- 跑通数学、代码、搜索、工具使用类 RL 训练任务
-- 长程 agent 工作流的多轮 rollout 与沙箱交互训练
-- 在 vLLM 生态内寻找 slime 训练范式的落地路径
+- 为数学、代码、搜索类任务搭建 RL 后训练流程
+- 训练长程 agent 与工具调用工作流
+- 在 vLLM 生态内运行 slime 风格的训练范式
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`强化学习` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: **Vime** is an LLM training framework for RL scaling, built on slime. It keeps slime's training stack and data-gener
 > L28: The vLLM community horizontally supports many LLM post-training frameworks, including (in alphabetical order) NeMo 
-> L143: Vime builds on ideas and infrastructure from the open-source RL ecosystem. We especially thank the slime community
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `cc07c2af9a61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9bf6cac6c389` · [字段定义](../../DATASET.md)*

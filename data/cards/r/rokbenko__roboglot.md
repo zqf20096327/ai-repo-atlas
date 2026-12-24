@@ -2,9 +2,9 @@
 
 ⭐ 304 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://pypi.org/project/roboglot/) · 个人维护
 
-**用自然语言指挥机器人、让多机器人协作的通信层**
+**用自然语言经 LLM 驱动并协调多台机器人**
 
-面向机器人爱好者与开发者的开源工具：将用户自然语言目标交给 LLM，由其逐次调用机器人自身技能（verbs）完成任务；支持单机器人、多机器人组队分工（Team mode）与机器人间护照互验机制。通过适配器接入 Microduck、SO-101 臂、ROS 底盘等 8 种机体，MCP 协议可从 Claude 聊天驱动。限制：仅 SO-101 臂在真实硬件上运行，其余 7 个适配器仅在 mock 上验证，团队跨机协作尚未实现。
+作为人与机器人、机器人与机器人之间的通信层：用户从终端或 Claude 给出自然语言目标，LLM 作为「大脑」逐步调用机器人自身的技能（verbs）执行任务，并受允许清单、步数上限、人工确认等契约约束。支持单机与团队模式（各配 LLM 并分工），机器人可携带签名护照互相验证后通信。提供 8 个机器人适配器，仅 SO-101 机械臂在真实硬件上运行过，其余为 mock 后端；支持云端 API 与本地 LLM。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- LLM 逐调用机器人 verbs 的 goal-driven 控制循环，含合同/门控约束
-- 8 个机器人适配器，每个带 mock 内存替身可无硬件试用
-- 多机器人组队分工与 Robot Passport 互信机制
-- 通过 Ollama/vLLM/llama.cpp/LM Studio 运行本地 LLM，无需 API key
+- LLM 逐动词调用机器人技能的 agent 循环，带允许清单与人工确认门控
+- 8 个机器人适配器，每个均提供 mock 后端，无需实体机器人即可运行
+- MCP 服务端可直接从 Claude 对话驱动机器人
+- 本地 LLM 经 Ollama/vLLM/llama.cpp/LM Studio 免 key 运行
 
 ## 适用场景
 
-- 用一句话指挥 SO-101 机械臂完成挥手等动作
-- 给多个机器人下达同一目标让它们自动分工
-- 没有机器人时用 mock 体验完整 agent 循环
-- 通过 Claude 聊天界面以 MCP 方式操控机器人
+- 让 SO-101 机械臂按一句话目标执行动作
+- 没有实体机器人时用 mock 体验 agent 循环
+- 通过 Claude 对话控制机器人
+- 给多台机器人同一目标让它们分工协作
 
 ## 场景标签
 
- · 领域:机器人/具身智能
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L4:  Roboglot is the communication layer between people and robots, and between robots themselves.
-> L6:  Say what you want in your own words, from a terminal or Claude, and an LLM flies the robot, one skill at a time, in
 > L56: - **Talk to one robot.** Give it a goal like *"find the ball and kick it"*. An LLM picks one of the robot's own ski
+> L60: - **Bring any LLM.** Claude, OpenAI, Gemini, Grok, Mistral, DeepSeek, Cohere, Qwen, Kimi, GLM and Meta work over th
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `81142220ef9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `02116eda61c5` · [字段定义](../../DATASET.md)*

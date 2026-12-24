@@ -2,9 +2,9 @@
 
 ⭐ 1,562 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**评测 AI agent 工作流与技能的可复现 CLI，含 CI 集成**
+**给开发者提供 AI agent 工作流评测的 Go CLI 工具**
 
-Go 编写的命令行工具，用于对技能、提示词、agent 工作流与自定义 agent 做评测：编写仓库、CLI 与 MCP 场景，运行带评分器的分级试验并检查证据，支持 CI 回归门禁。提供二进制安装脚本（macOS/Linux/Windows）与源码构建（需 Go、Git LFS、Make、Node.js），也可作为 Azure Developer CLI 扩展安装。含 durable execution、checkpoint、OpenTelemetry 遥测导出等机制；v0.39.0 起的多数新特性依赖特定版本，平台、付费调用等存在限制。
+微软发布的 Go 命令行工具，用于对技能、提示词、agent 工作流与自定义 agent 进行可复现场景评测：编写仓库/CLI/MCP 场景、运行打分试验、检查证据，并接入 CI 回归门禁。提供二进制安装脚本（macOS/Linux/Windows PowerShell）、源码构建与 azd 扩展三种获取途径；内置 runner 执行记录、checkpoint 恢复、OpenTelemetry 遥测导出、Harbor 互操作等机制；后台自动检查版本更新。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Go 编写的命令行工具，用于对技能、提示词、agent 工作流与�
 
 ## 能力要点
 
-- 场景化的分级试验与证据检查，支持 CI 回归门禁
-- 支持 MCP 场景与 AgentV 断言转换
-- durable execution：logical attempts、lineage 与 checkpoint 恢复
-- 生成 OTLP/JSON 遥测并导出到任意 OTLP/HTTP 收集器
+- 可复现场景评测：graders、evidence 与 CI 回归门禁
+- durable execution：逻辑尝试、lineage、checkpoint 创建与恢复
+- OpenTelemetry 遥测导出（OTLP/JSON 或 OTLP/HTTP collector）
+- 支持二进制安装、源码构建与 azd 扩展三种途径
 
 ## 适用场景
 
-- 为 agent 工作流建立可复现的评测与回归门禁
-- 在 CI 中拦截 agent 行为退化
-- 对自定义 agent 与技能运行带评分器的批量试验
-- 导出评测执行的追踪与指标供监控使用
+- 为 agent 工作流建立可重复的评测流程
+- 在 CI 中设置 agent 回归门禁
+- 检视评测运行的证据与遥测数据
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `433cfab58bb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f45b06d1a4b5` · [字段定义](../../DATASET.md)*

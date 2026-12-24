@@ -2,9 +2,9 @@
 
 ⭐ 148 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tom1030507/OpenNotebookLM) · 个人维护
 
-**自托管 NotebookLM 替代品：多源导入+带引用问答**
+**自托管的 NotebookLM 替代品：导入资料并基于出处回答**
 
-自托管的资料问答工作台：导入 PDF、网页、YouTube、音频、Obsidian 仓库等来源，本地 SQLite 存储，混合稠密向量+BM25 检索后生成带行内引用的回答，可点击引用回溯原文段落；不支持引用会被标记待复核。FastAPI 后端加 Next.js 前端，Docker Compose 一键部署；LLM 可选 Claude、任意 OpenAI 兼容服务或本机 Ollama，也支持无 LLM 的纯抽取模式。音频转写、OCR、语音合成均在本地运行。上传默认限 50MB/文件。
+由 FastAPI 后端、Next.js 前端、SQLite 存储组成的自托管知识问答应用：导入 PDF、网页、YouTube 等来源，在本地 SQLite 上做稠密向量加 BM25 的混合检索，生成带行内引用的回答并可核查原文段落。LLM 可选 Claude、任意 OpenAI 兼容服务或本地模型（Ollama），LLM_MODE=none 时退化为纯抽取式返回片段。通过 Docker Compose 部署，首次运行需联网下载模型，支持多用户账户与项目共享权限。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 混合稠密向量+BM25 检索，回答带可回溯原文的行内引用
-- 支持 Claude、OpenAI 兼容 API 与本地 Ollama 三类模型接入
-- Studio 生成双主持人音频概览、思维导图、带引用的报告与幻灯片
-- 本地 Whisper 音频转写与 OCR，数据留在自托管服务器
+- 混合稠密向量 + BM25 检索，回答带行内引用并可跳转原文段落
+- 来源支持文档、图片 OCR、音频本地 Whisper 转写、YouTube、Obsidian、Git 仓库
+- Studio 生成带引用的报告、思维导图、双人音频概述、旁白幻灯片、闪卡与测验
+- LLM 模式可切换 Claude / OpenAI 兼容 / 本地 Ollama / 无 LLM 抽取回退
 
 ## 适用场景
 
-- 自托管管理个人论文与文档，问答时核验引用出处
-- 把 YouTube 视频或网页转成笔记、抽认卡和测验
-- 团队内共享项目并按 viewer/editor 权限协作
+- 私有部署一个可核查出处的资料问答与笔记工具
+- 把论文、网页、视频转写整理成报告、思维导图和幻灯片
+- 生成闪卡和测验做阅读复习
+- 在无 API key 环境下用抽取式检索浏览资料
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`知识库管理` `RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `c34f92a341a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `64eac798eb31` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 145 · JavaScript · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/Drix10/ai-resources) · [官网](https://blogs.drix10.com) · 个人维护
 
-**给开发者的 AI 新闻事实核查简报档案：10 万+条，41 类**
+**给 AI 使用者与 agent 提供事实核查后的 AI 新闻简报档案**
 
-每日流水线读取人工挑选的 X 列表，为强帖生成一条短简报，并经事实门（fact gate）核对数字、版本、名称是否出现在源帖，不匹配即拒绝入库；自 2024 年 11 月起以纯 Markdown 累积 100,000+ 条带日期简报，CC BY 4.0 许可。提供 MCP 服务器与 Agent Skill 接入 Claude Code、Cursor、VS Code、Windsurf、Claude Desktop 等客户端，另可通过 git clone 整库用于 RAG、评测或离线索引，也提供博客阅读、RSS、JSON API、llms.txt 与 Hugging Face 数据集形式。流水线与博客代码在本仓库中，MIT 许可。
+由自动化流水线每日读取人工挑选的 X 列表，为 41 个类别的强帖子各写一篇简报，经事实门控（数字、版本、名称须与原文一致）后以 PR 提交；含 2024 年 11 月以来 100,000+ 篇 Markdown 简报，CC BY 4.0 许可。提供 MCP 服务器（npm 包）、Agent Skill、JSON API、llms.txt、RSS 与 Hugging Face 数据集接入方式；流水线与博客代码在仓库内以 MIT 提供。已知限制：机器生成的简报仍可能有误，2024 至 2026 年中期的旧简报无来源链接，覆盖范围取决于人工挑选的清单。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC-BY-4.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 每日流水线生成简报并经事实门核查数字、版本、名称
-- 10 个 MCP 工具（search_briefings/latest/timeline/trending 等）供 agent 检索
-- 每条结果附源帖链接与 CC BY 4.0 数据声明
-- 41 个分类共 11,973 个 digest，另附 SIGNALS.md 每日信号统计
+- 100,000+ 篇简报分 41 个类别，附原始帖子链接
+- 事实门控：数字、单位、版本或名称缺失即退回草稿
+- MCP 服务器提供 search_briefings/timeline/trending 等 10 个工具
+- 仓库内置流水线与博客代码（MIT），可自建副本
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 的 agent 检索最新 AI 发布与融资简报
-- 整库克隆后用于 RAG、评测或离线索引
-- 通过 RSS 订阅单个主题的简报更新
-- 引用该档案作为研究数据源（附 CITATION.cff）
+- 让 Claude Code/Cursor 等 agent 查询最新 AI 动态并获得可引用来源
+- 为 RAG、评测或离线索引克隆整份档案
+- 按公司或主题追踪模型与产品发布时间线
+- 通过 RSS 订阅单一主题更新
 
 ## 场景标签
 
-`模型评测` `RAG` `精选清单` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0c06286e719a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8dee806efec9` · [字段定义](../../DATASET.md)*

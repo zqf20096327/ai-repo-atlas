@@ -2,9 +2,9 @@
 
 ⭐ 686 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
 
-**将订阅账号接入 DeepSeek Harness 的登录型 LLM 插件**
+**DSH 插件：将多家订阅账号接入为 LLM 提供方**
 
-DeepSeek Harness（DSH）的插件，把用户的 ChatGPT (Codex)、Claude、Grok、GitHub Copilot、Google AI Ultra、Kimi Code、GLM Coding Plan、Qwen 八类订阅转成 DSH 可用的 LLM 接入通道：在 Web UI 中完成 OAuth 登录，无需 API key。提供实时模型目录、多账号池与限流自动切换、内置 web_search/x_search/image_generate/video_generate 工具，以及带 26 周热力图的用量面板。凭据以 0600 权限存于本地并自动刷新。需 DSH >=0.2.0-rc.2。
+面向 DeepSeek Harness 的插件，把 ChatGPT（Codex）、Claude、Grok、GitHub Copilot、Google AI Ultra、Kimi、GLM、Qwen 八种订阅登录为 LLM 提供方，通过 web UI 的 OAuth/设备流授权，无需 API key。提供各提供方故障转移的多账号池、429 等待重试、实时模型目录、用量仪表盘（26 周热力图与配额周期图表），并注册 web_search、x_search、image_generate、video_generate 等内置工具。凭据以 0600 权限存于本地 ~/.dsh。需 DSH >=0.2.0-rc.2。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DeepSeek Harness（DSH）的插件，把用户的 ChatGPT (Codex)、Claude、Gro
 
 ## 能力要点
 
-- 八类订阅通道，OAuth/设备流登录，无需 API key
-- 多账号池、按 provider 自动 failover 与 429 窗口等待
-- 内置 web_search、x_search、image_generate、video_generate 工具
-- 用量面板：26 周 UTC 热力图、token 趋势与配额周期图表
+- 八种订阅路由，浏览器 OAuth/设备流登录，无需 API key
+- 多账号池与按提供方自动故障转移（quota_aware/priority 等策略）
+- 用量仪表盘：26 周 UTC 热力图、token 趋势、配额周期图表
+- 内置 Codex web_search、Grok x_search、GPT/Grok 图像生成与 Grok 视频生成工具
 
 ## 适用场景
 
-- 把已有的 ChatGPT/Claude/Grok 订阅接到 DSH 会话里使用
-- 管理多个订阅账号的配额与自动切换
-- 在对话中生成并内联查看图片与视频
+- 用已有的 ChatGPT/Claude/Grok 订阅驱动 DSH 会话，而非申请 API key
+- 在多个订阅账号间自动切换以规避配额限制
+- 按提供方、账号与时间范围统计 token 用量与配额周期
+- 在 DSH 对话中生成与编辑图像、生成短视频、执行网页/X 搜索
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ DeepSeek Harness（DSH）的插件，把用户的 ChatGPT (Codex)、Claude、Gro
 ## 证据(README 行号)
 
 > L5: Use your **ChatGPT (Codex)**, **Claude**, **Grok (X Premium)**, **GitHub Copilot**, **Google AI Ultra**, **Kimi Code
-> L102: > **DSH compatibility:** Requires DSH `>=0.2.0-rc.2`. Plugin `0.11.0` was tested with DSH `0.3.0-rc.1`. See Develo
+> L100: ## Install
 > L107: dsh plugin --profile web add dsh-plugin-subscriptions
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `21f1ba894369` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f0293c84c16` · [字段定义](../../DATASET.md)*

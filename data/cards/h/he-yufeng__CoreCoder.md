@@ -2,9 +2,9 @@
 
 ⭐ 2,006 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**给学习者的极简 AI 编码 agent：~2400 行引擎可读可改可 fork**
+**约千行 Python 的极简 AI 编码 agent，供学习与 fork**
 
-以教学为目的的最小编码 agent 实现：引擎约 2,451 行（含 CLI/打包共 6,113 行纯 Python），通过 while 循环加 8 个工具（bash/读写文件/编辑/glob/grep/todo/sub-agent）实现读取文件、改代码、运行验证的完整循环。默认走 OpenAI 兼容 API，两个环境变量即可切换 provider；提供计划模式、hooks、三级上下文压缩、模型回退链与本地花费上限。定位为可运行的参考实现供阅读与 fork，README 不主张作为日常生产工具。提供 PyPI 包与可编辑安装两种方式，离线测试套件覆盖 Linux/macOS/Windows。
+受 Claude Code 启发的极简编码 agent，引擎约 2,487 行、全包 6,339 行纯 Python，定位是可通读、可断点修改的参考实现而非日常生产力工具。核心是一个 while 主循环加 8 个工具（bash/读写文件/grep/sub-agent 等），支持 plan mode、hooks、checkpoints、三级上下文压缩、token/费用统计与本地预算上限。默认走 OpenAI 兼容 API，可用 LiteLLM 可选后端接入更多 provider。推荐 git clone 可编辑安装以便边读边改。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 约 2,451 行引擎 + 8 个工具构成完整 agent 循环，全程可断点调试
-- OpenAI 兼容 API 默认接入，环境变量切换 provider，可选 LiteLLM 后端路由百余 provider
-- 三级上下文压缩（修剪工具输出→摘要→紧急收缩）与 ordered fallback 模型回退链
-- 本地花费上限（CORECODER_MAX_COST_USD）与 token/成本逐次报告
+- 引擎约 2,487 行，整个项目可在一个下午通读
+- 8 个核心工具：bash、文件读写编辑、glob、grep、todo、sub-agent
+- 支持 MCP：~/.corecoder/mcp.json 中的服务器作为额外工具接入
+- 费用统计与 CORECODER_MAX_COST_USD 本地支出上限
 
 ## 适用场景
 
-- 想读懂编码 agent 内部机制的开发者
-- 以最小实现为起点 fork 出自己的编码 agent
-- 本地用 Ollama 或 DeepSeek 等 API 跑通一个极简编码 agent 做实验
+- 通读源码理解编码 agent 的内部机制
+- fork 出自己的编码 agent 变体
+- 用 DeepSeek/Kimi 等模型在本地跑通 agent 循环做实验
 
 ## 场景标签
 
-`编码 Agent` `教程课程` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
-> L95: Eight tools: `bash`, `read_file`, `write_file`, `edit_file`, `glob`, `grep`, `todo_write` (a task checklist the age
+> L3: **The nanoGPT of coding agents. A 2.4k-line engine inside 6,339 readable lines of pure Python: understand how a codi
+> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
+> L97: Eight tools: `bash`, `read_file`, `write_file`, `edit_file`, `glob`, `grep`, `todo_write` (a task checklist the age
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d6bebe0e1a0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `46a5f517532b` · [字段定义](../../DATASET.md)*

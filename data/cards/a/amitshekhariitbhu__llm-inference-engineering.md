@@ -2,9 +2,9 @@
 
 ⭐ 580 · Markdown · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**LLM 推理工程系列教程：从 KV cache 到 GPU 优化**
+**按主题组织的 LLM 推理工程系列教程（博客+视频）**
 
-由 Outcome School 创始人 Amit Shekhar 编写的 LLM 推理工程系列博客/视频聚合，按三部分组织：基础知识（自回归模型、Prefill vs Decode、Prefill-Decode 分离）、内存与注意力优化（KV Cache 及其压缩、Paged Attention、Flash Attention、GQA、MLA）、吞吐与延迟（Continuous Batching、Speculative Decoding、Medusa、EAGLE、N-gram 推测、MTP）。作者声明系列会持续增长。仓库本身不包含可安装的软件，仅索引教学内容。
+由 Outcome School 创始人 Amit Shekhar 维护的 LLM 推理工程学习清单，按三部分组织：基础（自回归模型、Prefill/Decode 两阶段、Prefill-Decode 分离部署）、内存与注意力优化（KV Cache 及压缩、GPU 显存计算、Paged Attention、Flash Attention、GQA/MLA）、吞吐与延迟（Continuous Batching、Speculative Decoding、Medusa、EAGLE、N-gram 投机）。每篇以博客形式链接，注明后续会持续新增主题与视频，不包含代码工程或安装步骤。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按初阶→内存/注意力优化→吞吐/延迟的三部分结构组织内容
-- 覆盖 KV Cache 压缩四种方法与 Paged/Flash Attention 等主题
-- 每个主题提供博客与视频两种形式，系列持续更新
+- 覆盖 KV Cache、Paged Attention、Flash Attention、GQA/MLA 等注意力与显存主题
+- 覆盖 Continuous Batching、Speculative Decoding、Medusa、EAGLE、N-gram 投机等吞吐优化主题
+- 系列以博客链接为主，声明会持续扩充新主题与视频
 
 ## 适用场景
 
-- 系统学习 LLM 推理优化原理（KV cache、注意力机制、批处理）
-- 为推理服务上线准备而查阅 TTFT/TPOT 等指标与优化手段
-- 理解 vLLM、SGLang 等推理引擎背后的机制原理
+- 系统学习 LLM 推理优化的核心概念（KV Cache、Prefill/Decode）
+- 在部署推理服务前了解 batching、投机解码等加速技术
+- 查阅 GPU 显存估算方法（如 70B 模型显存计算）
 
 ## 场景标签
 
@@ -36,9 +36,9 @@
 
 ## 证据(README 行号)
 
+> L3: # LLM Inference Engineering
 > L5: **Learn LLM Inference Engineering step by step - from KV cache, PagedAttention, and continuous batching to vLLM, SGL
-> L11: # Part 1: The Basics
-> L84: In this blog, we will learn about KV Cache - where K stands for Key and V stands for Value. We will also see why it
+> L17: In this blog, we will learn about Autoregressive Models, the family of models that generate one piece at a time by 
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `eb8fa1d88788` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eb7f3622358a` · [字段定义](../../DATASET.md)*

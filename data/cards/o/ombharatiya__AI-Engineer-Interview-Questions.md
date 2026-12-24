@@ -2,9 +2,9 @@
 
 ⭐ 392 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ombharatiya/AI-Engineer-Interview-Questions) · [官网](https://aidaddy.tech) · 个人维护
 
-**AI 工程师面试备考题库：1,270 题带答案与学习路线**
+**AI 工程师面试备考题库：1270 题含答案与公司题集**
 
-面向 AI Engineer / LLM Engineer / Applied AI 岗位的备考资料库：收录 1,270 道带参考答案的题目、13 个主题的速成讲义、33 家公司的面试题与 loop 地图、10 份系统设计案例、19 个可运行的 Python 编码挑战（仅依赖 numpy 与标准库），以及 10 个岗位的学习指南。按时间预算提供 75 题清单到 8 周计划的多档学习路径，全部内容来自公开信息。MIT 许可，另有付费模拟面试与一对一辅导服务。
+面向 AI/LLM/Applied AI 岗位面试的开源备考资源：收录 1,270 道带参考答案的题目、13 个主题题库（LLM 基础、RAG、微调与对齐、Agent 与 MCP、评测、推理服务等）、10 个系统设计案例、19 个仅依赖 numpy 与标准库的可运行编码挑战，以及 33 家公司的面试问题与流程地图。另提供 10 个岗位的角色学习指南、按备考时长（数天到数月）分级的复习计划、面试前速查表与模拟面试工具包。内容基于公开信息整理，MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 1,270 道题带可折叠的参考答案，覆盖 13 个主题（RAG、微调、Agent、评测、推理等）
-- 33 家公司面试题与 loop 地图，标注 tier 与来源（基于公开信息）
-- 19 个从零实现的编码挑战，附参考解与测试套件，python3 直接运行
-- AI Engineer 75 高频清单与按时间预算的分层学习计划
+- 1,270 道带可折叠参考答案的主题题库，覆盖 13 个 AI 工程主题
+- 33 家公司面试题集与 loop map，含流程地图与 prep priorities
+- 19 个从零实现的编码挑战（attention、BPE、KV cache、agent loop 等），带测试
+- AI Engineer 75 清单与按备考时长分级的复习计划
 
 ## 适用场景
 
-- 准备 AI/LLM 工程师岗位的面试问答与系统设计环节
-- 软件工程师转岗 AI 时按角色指南制定学习路线
-- 面试前用编码挑战从零实现注意力、KV cache 等核心机制
-- 针对目标公司查阅其面试流程与重点题目
+- 准备 AI Engineer / LLM Engineer 岗位的技术面试
+- 按目标公司查阅其面试题集与考察重点
+- 通过从零实现编码挑战巩固 LLM 基础知识
+- 从后端/数据/DevOps 等岗位转型时对照角色指南学习
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3:  The complete prep resource for AI Engineer, LLM Engineer, and Applied AI interviews. 1,270 questions with worked an
 > L155: Each topic has a crash-course primer (`README.md`) and a full question bank with worked, collapsible answers (`que
-> L192: Nineteen self-contained Python files in 12-coding-challenges, numpy and the standard library only, each with a ref
+> L170: |12|Coding Challenges|19 challenges|Implement attention, BPE, sampling, KV cache, an agent loop, and more, from sc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `280a4541689e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `12e973414070` · [字段定义](../../DATASET.md)*

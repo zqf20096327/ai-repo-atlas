@@ -2,9 +2,9 @@
 
 ⭐ 692 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/leonickson1/Swiftlet) · 个人维护
 
-**在 Apple 设备本地运行大参数 Qwen MoE 模型的 Swift/Metal 运行时**
+**在 Apple 设备本地运行大型 Qwen MoE 模型的 Swift+Metal 流式运行时**
 
-Swiftlet 是面向 Qwen3-Next、Qwen3.5/3.6 与 Qwen4 MoE 混合模型的 Swift + Metal 推理运行时，由 Monish Soundar Raj 开发。机制：仅将密集核心（attention/DeltaNet/routers/embeddings，约 1.3 GB）常驻内存，路由专家权重以固定步长打包为 .qpack 容器，从 SSD 按 pread 按需流式读取并做 LRU 缓存；前向全程用运行时编译的 Metal shader，75% 层用 Gated DeltaNet 线性注意力，无增长 KV cache。提供 Swift 包、CLI、OpenAI 兼容回环服务器与 iPhone 应用四种使用方式。限制：仅支持 Apple Silicon、macOS 14+/iOS 17+，需大容量 SSD 空间，长 prompt prefill 速度慢。
+面向 Qwen3-Next/Qwen3.5/3.6/Qwen4 MoE 混合模型的 Swift + Metal 本地推理运行时：仅将约 1.3 GB 的稠密核心常驻内存，把数万个路由专家打包进 .qpack 容器按需从 SSD 读取，配合 LRU 专家缓存与运行时编译的 Metal 着色器，使 35B/80B 4-bit 模型可在低内存设备（含 iPhone）上解码。提供 Swift 包、CLI、OpenAI 兼容本地服务器与 iPhone 应用四种使用方式；前向传播各层经 mlx-lm 参考实现逐层校验。要求 Apple Silicon、macOS 14+/iOS 17+，权重另 行下载。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Swiftlet 是面向 Qwen3-Next、Qwen3.5/3.6 与 Qwen4 MoE 混合模型的 Swift 
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家权重从 SSD 流式读取，35B/80B 4-bit 模型峰值 RAM 3.5–3.6 GiB
-- swiftlet-server 提供 OpenAI chat-completions 兼容 API
-- 每层前向与 mlx-lm 参考实现逐层验证，Metal kernel 对 CPU 参考输出一致
-- 提供 Swift 包（SwiftletCore）、CLI 与开源 iPhone 应用 localLLM
+- 稠密核心常驻内存、专家权重从 SSD 按需流式读取，35B/80B 峰值 RAM 约 3.5 GiB
+- swiftlet-server 提供 OpenAI chat-completions 兼容的本地回环 API
+- 各层输出与 mlx-lm 参考实现逐层比对验证，专家缓存开关输出逐 token 一致
+- 提供 Swift 包、CLI、服务器与开源 iPhone 应用（localLLM）四种使用方式
 
 ## 适用场景
 
-- 在低内存 Mac 或 iPhone 上本地运行 35B/80B Qwen MoE 模型
-- 在本地 chat UI 中接入 OpenAI 兼容端点使用流式本地模型
-- 在 macOS/iOS 应用中嵌入 SwiftletCore 做本地推理
+- 在内存有限的 Mac 或 iPhone 上本地运行 35B/80B Qwen MoE 模型
+- 为 OpenAI 兼容的聊天前端提供本地流式推理后端
+- 在 iOS 应用中通过 SwiftletCore 嵌入本地大模型对话能力
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Swiftlet 是面向 Qwen3-Next、Qwen3.5/3.6 与 Qwen4 MoE 混合模型的 Swift 
 ## 证据(README 行号)
 
 > L21: Swiftlet is a Swift + Metal runtime for the Qwen3-Next, Qwen3.5/3.6 and Qwen4
-> L167: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
+> L160: Swiftlet is a library first:
+> L169: 3. **The server.** `swiftlet-server` speaks the OpenAI chat-completions API
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9208dfb493bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e8fa1541d08a` · [字段定义](../../DATASET.md)*

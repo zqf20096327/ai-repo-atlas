@@ -1,10 +1,10 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 787 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 787 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护
 
-**在 DSH 中一键接入 ModelGo 模型的插件**
+**为 DSH 接入 ModelGo 模型的插件：一个 key 添加多个聊天模型**
 
-DeepSeek Harness (dsh) 的 ModelGo 模型提供方插件：安装后在设置页粘贴 mgk_ 开头的 API key，即可在 DSH 的模型选择器中使用 ModelGo 分组下的聊天模型。功能包括按厂商分组管理模型（开关/搜索/重命名）、自检诊断（版本、网络、key、模型列表、协议）、会话内图像生成（默认关闭、按次计费）、逐轮费用估算与按日/模型/厂商汇总的 Usage 仪表盘（保留 90 天记录）。key 经校验后存于 DSH 凭据存储，无头场景可用环境变量。要求 DSH 0.2.x–0.3.x，0.2.3 起需 Node.js 24.x/26+。
+DeepSeek Harness (DSH) 的模型提供方插件，将 ModelGo 模型加入 DSH 模型选择器：安装后粘贴 API key 即可在对话中选用。插件支持模型分组开关、按用途（编码/日常/长文档/低成本/图像）推荐、逐轮与按日的用量与成本估算、对话内图像生成、自检诊断。密钥保存在 DSH 凭据存储；成本为按官方目录价格的估算值。要求 DSH 0.2.1–0.4.x，不支持 0.5.0。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ DeepSeek Harness (dsh) 的 ModelGo 模型提供方插件：安装后在设置页
 
 ## 能力要点
 
-- 安装后在 DSH 模型选择器新增 ModelGo 分组，一个 key 覆盖多厂商模型
-- Self-check 页逐项检查 DSH 版本、网络、key、模型列表与协议，不调用模型
-- 逐轮显示估算成本，Usage 仪表盘按日/模型/厂商/会话汇总（保留 90 天）
-- 会话内图像生成，生成文件保存本机且不自动删除
+- 一个 key 将 ModelGo 的 100+ 模型加入 DSH 模型选择器
+- 按用途给出 Top score/Balanced/Budget 三档模型推荐
+- 逐轮成本估算：按目录价格缓存 6 小时，含峰值时段与分段计价规则
+- Self-check 自检 DSH 版本、网络、key、模型列表与协议
 
 ## 适用场景
 
-- 在 DSH 对话中通过一个 key 切换使用 ModelGo 托管的多种模型
-- 按折扣与峰时价格对比挑选模型并追踪调用成本
-- 在无头/脚本环境中通过环境变量配置 key 运行
+- 在 DSH 对话中用一个 key 选用多家厂商模型
+- 按编码/日常问答等用途挑选合适模型
+- 跟踪每次调用的估算费用与按日用量统计
 
 ## 场景标签
 
-`模型网关` `图像生成` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: ModelGo model provider for DeepSeek Harness (dsh): adds ModelGo models to the DSH model picker. Install it, paste a
-> L35: Requires DSH `>=0.2.1-rc.1 <0.4.0` (0.2.x and 0.3.x); CI runs the plugin on 0.2.1-rc.2, 0.2.2-rc.1, 0.2.2-rc.5, 0.2
 > L67: |**Use ModelGo models in DSH**|Adds a ModelGo group to the model picker, with the chat models your key may use.|
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `59970f952669` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `41ec8288daf8` · [字段定义](../../DATASET.md)*

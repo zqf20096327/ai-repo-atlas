@@ -2,9 +2,9 @@
 
 ⭐ 1,579 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**面向小企业的本地多 agent 办公室桌面应用**
+**基于已有 Claude Code 订阅的本地多 Agent 办公室桌面应用**
 
-基于 Electron 的桌面应用，在本地运行一组以 Claude Code 为基础的 AI agent 团队：每个成员有独立角色、文件夹与记忆，办公室经理 Michael 负责分派任务与汇总需人工决策的事项。支持按业务类型生成 starter team、为每个成员分配独立邮箱（IMAP/Gmail 等）并设置发送权限（直接发送/审批后发送/仅草稿）、定时任务与后台记忆整理。需已有的 Claude 订阅或 Anthropic API key，仅支持 macOS/Windows 11/Linux。
+面向小企业的本地桌面应用（Electron），在用户已有的 Claude 订阅上运行多个 Claude Code Agent，按部门组织成办公室。每个成员有角色描述、工作风格、独立文件夹与记忆，经理 Agent Michael 负责任务路由与待决事项上报。支持为每个角色绑定独立邮箱（IMAP/Gmail 等），按 Can send/Send on approval/Draft only 控制发信权限，附件不执行、密码本地加密。提供角色雇佣向导、定时任务、可视化办公场景。macOS/Windows/Linux 安装包分发，MIT 许可，状态为早期版本；Outlook/Microsoft 365 暂不支持。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每个 agent 有独立角色描述、工作风格、文件夹与持久记忆（后台自动整理）
-- 按业务类型推荐团队（餐饮/零售/服务/SaaS 等 Office Pack），雇佣向导检测职责重叠
-- 邮箱按成员分配，发送权限分级：直接发送、审批后发送、仅草稿
-- Needs you 看板集中呈现待决策事项，支持批准一次同类型邮件
+- 每个团队成员为带独立文件夹与持久记忆的 Claude Code Agent，后台整理合并记忆
+- 每角色绑定独立邮箱，支持 Can send/Send on approval/Draft only 三级发信权限与同类邮件一次性批准
+- 经理 Agent 独占任务分发，卡住的 Agent 由应用重启而非转交用户
+- 雇佣向导四步建角色，自动检查角色间职责重叠
 
 ## 适用场景
 
-- 让多个分工明确的 AI agent 处理客服、销售、财务类邮件
-- 对 agent 发出的邮件逐封审批或按类型放行
-- 为定时任务（如每小时检查支持邮箱）设置自动化流程
+- 让多个 AI 成员分部门处理客服、销售、财务邮件
+- 需要审批后才发出对外邮件的自动化流程
+- 按业务类型快速配置一组岗位并定时巡检收件箱
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `b4d9da2b8896` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `535ff928dedc` · [字段定义](../../DATASET.md)*

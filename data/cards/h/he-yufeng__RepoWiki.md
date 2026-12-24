@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
 
-**从代码库生成 wiki 文档的开源终端/浏览器工具**
+**为任意代码库生成 wiki 文档的开源命令行工具（DeepWiki 替代）**
 
-以 Python CLI 与 Web UI 形式提供的代码库 wiki 文档生成器：扫描仓库后生成项目概览、模块文档、Mermaid 架构图、符号索引、PageRank 阅读路径与知识卡片，支持 Markdown/JSON/HTML 导出与本地终端问答。依赖外部 LLM API key（DeepSeek/OpenAI/Anthropic 等），同时内置大量零 LLM 调用的确定性静态分析（调用图、数据流、死代码候选、循环导入、受影响测试）。遵守 .gitignore 并默认跳过密钥文件，提供增量重扫与内容键控 SQLite 缓存以复用未变更模块的分析结果。
+从终端或浏览器为任意代码库生成结构化 wiki 文档：项目总览、模块文档、Mermaid 架构图、PageRank 引导阅读路径。扫描时遵守 .gitignore 并默认跳过本地密钥文件。除 LLM 生成内容外，还提供大量确定性静态分析：符号索引、测试映射、死代码/死模块/未用导入候选、静态调用图、循环依赖、耦合度与圈复杂度报告，多数支持 JSON 输出与 CI 的 --check 退出码。通过 pip 安装，需配置 LLM API key，依赖 Python + SQLite，支持 Markdown/JSON/HTML 导出与 Web UI、终端问答。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- LLM 生成结构化 wiki + Mermaid 图 + PageRank 起点阅读路径
-- 确定性静态分析套件：callers/callees/callpath/dataflow/cycles/dead-code 均零 LLM 调用
-- 增量扫描与内容键控缓存，未变更模块不重复消耗 API 调用
-- 导出 Markdown/JSON/HTML，支持本地仓库扫描与 repowiki chat 终端问答
+- pip install 一条命令运行，支持本地仓库扫描，导出 Markdown/JSON/HTML
+- PageRank 引导阅读路径与交叉链接的符号索引
+- 确定性静态分析套件：调用图、测试映射、死代码/耦合度/复杂度，多项带 CI --check
+- 终端问答 repowiki chat 与 Web UI，多份报告通过 API 端点提供
 
 ## 适用场景
 
-- 为新接手的代码库生成入门 wiki 与阅读路径
-- 代码评审前按 PageRank 与爆炸半径排序 diff 文件
-- 用 --check 退出码在 CI 中检查死代码/未用导入/导出违规
-- 通过静态调用图查询某函数的调用者与被调用者
+- 为新接手的代码库生成带阅读路径的 wiki 文档
+- 在 CI 中检查死代码候选与导出一致性
+- 查询某符号的静态调用者/被调用者与调用路径
+- 不 clone 远程仓库直接扫描 URL 生成文档
 
 ## 场景标签
 
- · 领域:开发者工具/代码文档
+`文档问答` `文档解析` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
 > L32: # set your API key (DeepSeek, OpenAI, Anthropic, etc.)
+> L40: - **Structured wiki** — project overview, per-module docs, auto-detected architecture with Mermaid diagrams, and a 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `0f82c749dc2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `083e779cedfd` · [字段定义](../../DATASET.md)*

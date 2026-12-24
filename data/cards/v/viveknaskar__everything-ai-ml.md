@@ -2,9 +2,9 @@
 
 ⭐ 530 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**面向 AI/ML 学习者的精选学习资源清单（325 条，33 个主题）**
+**AI/ML 学习资源策展清单（33 类、327 条）**
 
-面向生成式 AI、机器学习、Agentic AI、RAG、微调与 MLOps 学习者的资源聚合清单：按 33 个主题/26 个子主题收录 325 条资源，其中标注 NEW 的 93 条、GitHub 仓库 60 条，内容托管于网站并提供交互式 cheatsheet 浏览。仓库以 resources.ts 生成 README，经 Next.js 静态构建部署到 GitHub Pages 与 Cloudflare Workers。MIT 许可，声明仅用于教育目的，链接内容归属原作者。
+面向学习生成式 AI、机器学习、Agentic AI、RAG、微调与 MLOps 的资源聚合仓库：以 33 个章节、26 个子章节组织 327 条资源（含 95 条标记 NEW、62 个 GitHub 仓库），覆盖概念、路线图、课程、论文、书籍、工具、博客与面试准备等类别。全部条目托管在网站端，仓库通过 resources.ts 生成 README 并经 GitHub Actions 部署到 GitHub Pages 与 Cloudflare Workers，附访问统计与每日流量任务。MIT 许可，README 声明仅供教育用途。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 33 个主题分类收录 325 条学习资源，含 93 条 NEW 标记与 60 个 GitHub 仓库
-- 主题覆盖 RAG、微调、Agentic AI、MLOps、AI 安全、课程、论文、书籍等
-- resources.ts 生成 README 并驱动 Next.js 静态站点，GitHub Actions 自动部署
-- 提供在线站点与交互式 cheatsheet 浏览入口
+- 33 个章节、327 条资源，含 95 条 NEW 标记
+- 覆盖 Agentic AI（49 条）、框架、MLOps、安全、成本优化等主题
+- resources.ts 生成 README 并自动部署为静态站点
+- 提供在线交互式 cheatsheet 与 Newsletter
 
 ## 适用场景
 
-- 按主题查找生成式 AI/RAG/微调方向的学习资料
-- 备考 AI/ML 面试与认证时检索练习题和资源
-- 关注论文、博客与 YouTube 频道等持续学习入口
+- 系统学习生成式 AI、RAG、微调等方向时查找入门资料
+- 准备 AI/ML 岗位面试与认证时检索练习题与课程
+- 了解 Agentic AI、MLOps 等领域的工具与论文清单
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
-> L28: |Sections|33|
-> L30: |Resources|325|
+> L26: |Included|Count|
 > L36: Every resource lives on the website. Pick a topic to jump to it.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8a7d9f885b28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d77c39172fb1` · [字段定义](../../DATASET.md)*

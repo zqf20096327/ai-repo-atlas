@@ -2,9 +2,9 @@
 
 ⭐ 129 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AlexanderDetkov/droid) · [官网](https://getdroid.app/) · 个人维护
 
-**替用户操作 Android 手机应用的 AI agent**
+**替你操作 Android 应用完成任务的 AI GUI agent**
 
-Droid 是一款 Android 应用：在自己的隐藏屏幕上模拟点击与输入，跨多个应用查找信息并完成任务，用户可同时继续使用手机。AI 侧支持三种接入方式：免账号的免费模型、用户自己的 ChatGPT 账号或 Claude 订阅。无需 root 时通过开启无线调试完成配对；语音模型约 600 MB 在 Wi-Fi 下载；无自有服务器，登录凭据留在手机上。安装通过 APK，另可用 Obtainium 自动更新；源码构建需 JDK 17 与 Android SDK。
+一个运行在 Android 上的 AI agent：通过自有屏幕以模拟点击与输入的方式操作用户手机上几乎任意应用，跨应用查找信息并完成任务，可并行处理多个任务，结果以小型任务应用界面呈现。支持多种 AI 来源（免费无账号模型、用户自己的 ChatGPT 账号或 Claude 订阅），语音输入触发。以 APK 安装包分发，要求 Android 13+，无需 root 但需开启无线调试与 USB 调试；提供 GPL 3.0 源码与构建流程。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Droid 是一款 Android 应用：在自己的隐藏屏幕上模拟点击与输�
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在自己屏幕上模拟点按输入，可操作几乎所有应用并并行执行多个任务
-- 支持免费模型（免账号）、ChatGPT 账号或 Claude 计划三种 AI 接入
-- 长按电源键语音唤起，界面与语音输入支持 15 种语言
-- 发布 APK 带固定密钥签名，支持 SHA-256 证书校验
+- 以模拟点击/输入方式操作任意 Android 应用
+- 可并行执行多任务，同时用户可继续使用手机
+- 支持免费无账号模型、ChatGPT 账号或 Claude 订阅三种 AI 来源
+- 无 Droid 服务器，登录凭据保留在手机本地
 
 ## 适用场景
 
-- 让 AI 代为在多个应用间填写表单、办完一件事
-- 不用 root 在自己的 Android 手机上跑 GUI agent
-- 通过 Obtainium 自动跟进新版本
+- 让 AI 代我在多个应用间填写表单、完成办事流程
+- 不用手动操作，让它在后台替我完成任务
+- 不想依赖特定厂商账号，直接用免费模型跑 agent
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c352a0cdb2ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9a79bfbfa2b2` · [字段定义](../../DATASET.md)*

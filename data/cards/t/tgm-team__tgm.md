@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tgm-team/tgm) · [官网](https://tgm.readthedocs.io/en/latest/) · 组织维护
 
-**时序图机器学习研究库：动态图上高效训练与原型开发**
+**时序图机器学习研究库：统一离散/连续时间图训练**
 
-面向时序图学习的研究库，为离散与连续时间动态图提供统一抽象，支持链接、节点与图级预测任务。采用三层架构：不可变时间排序图存储层、基于 DataLoader 与 HookManager 的执行层、直接在设备上物化批次的 ML 层。已实现 TGN、TGAT、GraphMixer、EdgeBank 等 12 种方法，内置 TGB 等数据集。处于 beta 阶段可能引入破坏性变更；Windows 未在 CI 中直接测试。以 pip 从源码或 PyPI 安装。
+TGM 是面向时序图学习的研究库，为离散与连续时间图提供统一抽象，支持链接、节点和图级预测任务。采用三层架构：数据层提供时间排序的不可变图存储与快速时间切片，执行层通过 DataLoader 与 HookManager 编排邻居采样等数据变换，ML 层支持设备上批量计算。内置 TGB 等数据集与多种已实现方法（TGAT、TGN、GraphMixer 等），提供模块化 hook 框架。当前处于 beta 阶段，可能引入破坏性变更。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 离散与连续时间图的统一 API 与图离散化
-- 已实现 EdgeBank、TGAT、TGN、DygFormer 等 12 种方法
-- 三层架构：数据层/执行层/ML 层，Hook 框架标准化工作流
-- 内置 TGB 等常用数据集与预置示例脚本
+- 统一 Temporal API，支持连续时间与离散时间图及图离散化
+- 模块化 hook 框架，标准化链接/节点/图级任务流程
+- 内置 TGB 等数据集支持，附预打包示例脚本
 
 ## 适用场景
 
-- 在动态图上做链接/节点/图级预测的实验
-- 快速原型验证新的时序图神经网络方法
-- 使用预置脚本复现 TGAT 等基线结果
+- 在动态图上训练链接预测模型
+- 为新方法做快速原型验证并复用统一数据加载流程
+- 在 TGB 基准数据集上跑标准预测任务
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L16: TGM is a research library for temporal graph learning, designed to accelerate training on dynamic graphs while enab
 > L17: It provides a unified abstraction for both discrete and continuous-time graphs, supporting diverse tasks across lin
+> L25: - **Efficiency**: ~7.8× faster training and ~175× faster discretization vs. existing research libraries
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `d5258f97991a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c3563a396e9b` · [字段定义](../../DATASET.md)*

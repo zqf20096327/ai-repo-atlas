@@ -2,9 +2,9 @@
 
 ⭐ 933 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/KitionAI/kition) · [官网](https://kition.ai) · 组织维护
 
-**16 个专业编辑器合一的桌面套件，人与 AI agent 同文件协作**
+**内嵌 AI agent 的开源桌面专业套件：人与 AI 编辑同一批文件**
 
-开源桌面应用，将文档、表格、幻灯片、PDF、分层图像、视频时间线、CAD 与 3D 场景等 16 个编辑器（kit）合入一个应用，文件保存在本地文件夹。内置 AI agent 通过 KHP 协议调用与编辑器相同的命令直接修改打开的文档，支持 Live/Draft 两种编辑模式；Claude Code、Codex、Cursor 等 MCP 客户端也可不经应用通过 CLI 使用这些 kit。Apache-2.0 许可，macOS/Windows 可下载，Linux 构建为实验性，当前为 beta。
+一个免费开源（Apache-2.0）的桌面应用，将 16 个专业编辑器（kit）整合到同一工作区，覆盖文档、表格、幻灯片、PDF、分层图像、视频时间线、CAD 与 3D 场景等格式。内置 agent 在同一编辑器中执行命令并修改打开的文件，用户可撤销或以草稿模式审核其改动。agent 通过开放协议 KHP（observe/act/verify/recover）访问各 kit；也支持外部 MCP 客户端（Claude Code、Codex、Cursor）不经应用直接使用这些编辑器。模型可接入自有 provider 或使用官方托管服务。当前为 beta，Linux 为实验性支持。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 16 个专业编辑器（office/设计/媒体/工程）合入一个桌面应用
-- 内置 agent 以与编辑器相同的命令编辑打开的文档，可撤销或先审后并
-- 开放 KHP 协议，任意 MCP 客户端（Claude Code/Codex/Cursor）可经 CLI 使用全部 kit
-- 模型可选自备 provider 或官方托管服务，本地编辑无需账号
+- 16 个编辑器（office/设计/媒体/工程）合并为一个桌面应用，各 kit 独立仓库
+- agent 与用户通过相同命令编辑同一文件，改动逐步可见、可撤销
+- 开放协议 KHP + KCA + KDM 三层架构，agent 与编辑器解耦
+- npm 包 @kition/cli 可让外部 MCP 客户端直接调用各编辑器
 
 ## 适用场景
 
-- 让 AI agent 直接修改我正在编辑的 .psd/.xlsx/.docx 文件
-- 在 Cursor/Claude Code 里通过 CLI 调用这些编辑器处理文档
-- 本地离线编辑文档、表格、海报、CAD 图且文件留在自己电脑上
+- 让 AI agent 帮我改 .psd 图层、.xlsx 公式或 .docx 样式，我继续人工编辑
+- 不用 Kition 桌面端，用 Cursor/Claude Code 通过命令行直接操作这些文件格式
+- 本地离线编辑各类文档、表格、演示、CAD 图纸，不依赖账号
 
 ## 场景标签
 
- · 领域:办公/创意/工程桌面软件
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L6:  Sixteen professional editors in one free desktop app, used by you and your AI agent on the same files.
+> L30: Kition Desktop brings documents, spreadsheets, slides, PDFs, layered images, video timelines,
 > L155: Kition Desktop has an agent built in: connect your own model provider or use Kition's hosted one.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `48b1d52dc9e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3580c8669ad8` · [字段定义](../../DATASET.md)*

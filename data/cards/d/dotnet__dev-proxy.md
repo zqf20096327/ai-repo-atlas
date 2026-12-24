@@ -2,9 +2,9 @@
 
 ⭐ 861 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dotnet/dev-proxy) · [官网](https://aka.ms/devproxy) · 组织维护
 
-**命令行 API 模拟器：不改代码模拟 API 错误、限流与慢响应**
+**命令行 API 模拟器：不改代码测试应用对错误限流慢响应的处理**
 
-跨平台命令行工具，通过拦截网络请求模拟 API 错误、限流、慢响应与故障，无需修改应用代码，适用于任意语言、框架和 API。内置预设配置（如 GitHub、OpenAI、Anthropic、Microsoft Graph 的限流模拟），可快速搭建 mock API，支持通过 GitHub Actions 在 CI/CD 中自动化韧性测试。AI 相关功能包括：将 OpenAI 兼容请求路由到本地语言模型并模拟 LLM 失败，以及提供 MCP server 供 AI 编码代理用自然语言配置。提供 winget/brew/脚本/npm 等多种安装方式，首次运行需信任其 HTTPS 证书。
+Dev Proxy 是一个命令行 API 模拟器，通过拦截网络请求模拟 API 错误、限流与慢响应，应用无需改动代码，适用于任何语言、框架和 API。内置 Mock API 快速搭建、CI/CD 弹性测试（devproxy run）、GitHub/OpenAI/Anthropic/Microsoft Graph 等预设配置。针对 AI 场景：可将 OpenAI 兼容请求路由到本地语言模型并模拟 LLM 故障；提供 MCP server 供 AI 编码代理用自然语言配置，并通过 gh skill install 向 GitHub Copilot/Claude Code/OpenAI Codex 安装 agent skill。提供 winget/brew/脚本/npm 等多平台安装方式，首次使用需信任证书以拦截 HTTPS。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 拦截网络请求模拟 API 错误、限流与慢响应，不改应用代码
-- 将 OpenAI 兼容请求路由到本地语言模型并模拟 LLM 失败
-- 提供 MCP server，支持 AI 编码代理用自然语言配置
-- 内置 GitHub/OpenAI/Anthropic/Microsoft Graph 等限流模拟预设
+- 拦截网络请求模拟 API 错误、限流、慢响应，不改应用代码
+- 将 OpenAI 兼容请求路由到本地语言模型并模拟 LLM 故障，不消耗 token
+- MCP server 支持用自然语言配置，agent skill 可装给 Copilot/Claude Code/Codex
+- 提供 GitHub、OpenAI、Anthropic、Microsoft Graph 限流预设与 CI/CD 集成
 
 ## 适用场景
 
-- 测试应用对 API 报错、限流、慢响应的处理是否健壮
-- 不写代码快速搭建 mock API 供前端开发使用
-- 在 CI/CD 流水线中自动化故障注入与韧性测试
-- 开发 AI 应用时不消耗 token 地模拟 LLM 失败场景
+- 测试我的应用在 API 报错或被限流时是否丢用户数据
+- 在 CI/CD 流水线里自动做弹性测试
+- 不花 token 地测试我的 AI 应用对 LLM 故障的处理
+- 让编码代理帮我快速配置模拟 API
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d96a5a8652d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e1d6af5ce70` · [字段定义](../../DATASET.md)*

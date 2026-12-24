@@ -4,7 +4,7 @@
 
 **Swift 开发者的统一 AI 模型接入 SDK**
 
-Tachikoma 是一个 Swift 包，为托管与本地 AI 提供商提供类型化、并发安全的统一接口，支持文本生成与流式输出、视觉、工具调用以及实时语音和 agent 工作流。内置 OpenAI、Anthropic、Gemini 等提供商目录，也接受自定义 OpenAI/Anthropic 兼容端点。包按 Core、Agent、Audio、MCP 分为可选模块，按需链接。要求 Swift 6.2，通过 Swift Package Manager 安装，Apple 各平台有部署目标，Linux 由 CI 覆盖。
+Tachikoma 是一个 Swift 软件包，提供文本生成与流式输出、视觉与工具调用、实时语音与 agent 工作流能力，覆盖托管与本地 AI 服务商。面向需要单一类型安全、并发安全接口的 Swift 应用，替代为每家服务商单独写客户端。内置模型目录涵盖多家服务商，并支持自定义 OpenAI 兼容与 Anthropic 兼容端点；凭据可从环境变量或 TKAuthManager 配置读取；包按 Core/Agent/Audio/MCP 模块拆分，按需链接。要求 Swift 6.2，声明 Apple 各平台部署目标，Linux 由 CI 覆盖。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Tachikoma 是一个 Swift 包，为托管与本地 AI 提供商提供类型化�
 
 ## 能力要点
 
-- 一个类型化并发安全接口覆盖多个托管与本地提供商
-- 工具调用执行并回喂结果，支持 maxSteps 多步循环
-- 可选模块：Agent 会话、音频转写/合成、MCP 集成
+- 统一类型安全接口生成与流式输出，覆盖托管与本地服务商
+- 类型化工具调用，支持 maxSteps 多步执行
 - 支持自定义 OpenAI 兼容与 Anthropic 兼容端点
+- 模块化产品：Core/Agent/Audio/MCP 按需链接
 
 ## 适用场景
 
-- 在 Swift 应用中接入多家模型提供商而不写各自客户端
+- 在 Swift 应用中通过一个 SDK 接入多家模型服务商
 - 构建带工具调用的 agent 工作流
-- 开发实时语音或转写功能
-- 通过 LM Studio/Ollama 使用本地模型
+- 集成转录、语音合成与实时语音功能
+- 通过 LM Studio 或 Ollama 使用本地模型
 
 ## 场景标签
 
- · 领域:AI 应用开发基础设施
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ff413a51fd93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a1d51b5181b2` · [字段定义](../../DATASET.md)*

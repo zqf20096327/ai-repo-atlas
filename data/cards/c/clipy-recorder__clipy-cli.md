@@ -2,45 +2,45 @@
 
 ⭐ 801 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
 
-**给终端与 AI agent 读取 Clipy 屏幕录像内容的官方 CLI**
+**Clipy 屏幕录制器的终端客户端：读取/搜索录制转录与摘要**
 
-Clipy（AI 屏幕录制服务）的终端客户端：列出、搜索、读取录像的转录（SRT/VTT）、AI 摘要与关键时刻，下载 MP4 或导出字幕。写命令（record/proof/session/mark/meet join/transcript --replace）需 ingest 权限的 key，读命令只读；--local 模式在本机构建录像、不上传。提供 setup 命令一键为 Claude/Codex/Cursor 等 coding agent 注册 skill 与 MCP server，并可将 YouTube/Loom/X/本地视频导入为 agent 可读的 AREC 格式（本地转录需下载语音模型，帧提取依赖 ffmpeg）。
+Clipy（自称 AI-native 屏幕录制器，覆盖 Mac/Windows/Chrome/iOS/Android 与网页端）的官方命令行客户端。终端内列出、搜索、读取录制的转录（SRT/VTT）、AI 摘要与关键片段，下载 MP4、导出字幕；提供 headless 录制（record）、会话标记、Chrome 扩展诊断读取等功能。可通过 setup claude/codex/cursor 一条命令为编码 agent 注册 skill 与 MCP server；context import 可将 YouTube/Loom/X/本地视频转成 agent 可读的 AREC 捆绑包，本地转录需下载语音模型。读命令只读，写命令需 ingest 权限 key；--local 模式不上传任何数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条命令为 coding agent 完成登录、skill 与 MCP server 配置
-- context import 将 YouTube/Loom/X/本地视频转为 AREC agent 可读格式
-- hybrid 语义+关键词的 memory search 覆盖录像与导入上下文
-- --local 模式本机转录与构建，不上传任何内容
+- list/search/transcript/summary 命令读取录制的转录、摘要与关键片段
+- clipy setup <agent> 一条命令注册 skill 与 MCP server（claude/codex/cursor/windsurf/opencode）
+- context import 将 YouTube/Loom/X/本地视频转为 agent 可读的 AREC 格式捆绑包
+- --local 模式在本机完成转录与帧提取，不上传数据
 
 ## 适用场景
 
-- 在终端中检索与读取自己的屏幕录像转录和摘要
-- 让 Claude Code/Cursor 等 agent 通过 MCP 搜索录像内容
-- 把 YouTube 播放列表或 Loom 链接批量转为 agent 可读上下文
-- 在 SSH/CI 等无浏览器环境中完成授权登录
+- 在终端或 CI 中读取和搜索录制内容的转录与摘要
+- 让 Claude Code/Cursor 等编码 agent 通过 MCP 搜索录制记忆
+- 把 YouTube/Loom/本地视频导入为 agent 可读的上下文材料
+- 无账号地在本地转录视频并导出字幕
 
 ## 场景标签
 
- · 领域:开发者工具/屏幕录制
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7: The Clipy command line. List, search, and read your screen
-> L17: The canonical agent operating contract is
-> L82: Wiring up a coding agent? One command signs you in, installs the Clipy skill, and
+> L11: Clipy is the AI-native screen recorder, with apps for
+> L16: people and their AI tools can both act on what was recorded. This package is its terminal client.
+> L42: recording as text an AI agent reads. `clipy summary <id>` prints the TL;DR, key points
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `97668046c123` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `405ece577df4` · [字段定义](../../DATASET.md)*

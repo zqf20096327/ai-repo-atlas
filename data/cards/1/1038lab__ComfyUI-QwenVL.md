@@ -1,10 +1,10 @@
 # 1038lab/ComfyUI-QwenVL
 
-⭐ 945 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/1038lab/ComfyUI-QwenVL) · 个人维护 · 中文 README
+⭐ 945 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/1038lab/ComfyUI-QwenVL) · 组织维护 · 中文 README
 
-**ComfyUI 节点：接入 Qwen-VL 系列做多模态图像视频理解**
+**ComfyUI 节点：接入 Qwen-VL 系列做多模态生成与分析**
 
-为 ComfyUI 提供 Qwen-VL 系列视觉语言模型的自定义节点集，覆盖 Qwen2.5-VL、Qwen3-VL（2B–32B，Instruct/Thinking）、Qwen3.5/3.6(MoE)/3.8-VL 及文本-only 的 Qwen3 prompt 增强节点。采用双推理引擎：GGUF 走 llama.cpp（llama-cpp-python），HF 模型走 Transformers，并支持 SageAttention/Flash Attention/FP8 与 4/8-bit 量化。节点接收图像或视频帧序列输入，用户经 preset/custom prompt 获得文本输出；模型首次使用时自动从 Hugging Face 下载，也提供手动下载节点与 CLI。
+为 ComfyUI 提供的 custom node 套件，将阿里云 Qwen-VL 系列（Qwen2.5-VL、Qwen3-VL 2B–32B、Qwen3.5-VL、Qwen3.6-VL MoE、Qwen3.8-VL）及 Qwen3 文本模型接入 ComfyUI 工作流。采用双引擎架构：GGUF 经 llama-cpp-python，HF 模型经 Transformers，可选 SageAttention。功能涵盖图像理解、视频帧序列分析（含 token 预算自动缩放）、提示词增强、自动模型下载与量化选择（4-bit/8-bit/FP16）。安装需先克隆到 ComfyUI/custom_nodes 并安装依赖，GGUF 节点需另装支持视觉的 llama-cpp-python wheel。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 双引擎架构：GGUF（llama.cpp）与 PyTorch（Transformers+SageAttention）
-- 支持 4-bit/8-bit/FP16 量化与 FP8 模型的硬件感知回退
-- 视频输入自动缩放与 token 预算估算，防上下文溢出与 OOM
-- HuggingFace 模型自动下载及 hf-mirror.com 国内加速选项
+- 双引擎后端：GGUF（llama.cpp）与 PyTorch（Transformers + SageAttention）
+- 图像与视频帧序列输入，视频按 token 预算自动缩放防止 OOM
+- 首次使用自动从 Hugging Face 下载模型，支持 FP8/8-bit/4-bit 量化
+- 内置提示词增强节点与 HuggingFace 模型下载器工具节点
 
 ## 适用场景
 
-- 在 ComfyUI 工作流里用 Qwen-VL 做图像理解与描述生成
-- 用 GGUF 量化模型在显存受限时运行视觉语言推理
-- 对视频帧序列做长序列分析
-- 用文本模型节点增强图像生成 prompt
+- 在 ComfyUI 工作流中对图像进行理解与描述生成
+- 分析视频帧序列内容
+- 为图像生成工作流增强文本提示词
+- 在显存受限时用 GGUF 量化模型运行多模态推理
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`多模态` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: The ComfyUI-QwenVL suite brings Alibaba Cloud’s next-generation vision-language and reasoning models into ComfyUI. F
-> L64: * **Image & Video Support**: Accepts both single images and video frame sequences as input.
-> L96: - **QwenVL**: Quick vision-language inference (image/video + preset/custom prompts).
+> L14: The ComfyUI-QwenVL suite brings Alibaba Cloud’s next-generation vision-language and reasoning models into ComfyUI. 
+> L76: * **Standard & Advanced Nodes**: Includes a simple QwenVL node for quick use and a QwenVL (Advanced) node with fine
+> L93: ## **🚀 Installation**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d691e7b7ac89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8c6dc7eda372` · [字段定义](../../DATASET.md)*

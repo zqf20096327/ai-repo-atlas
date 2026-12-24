@@ -2,15 +2,15 @@
 
 ⭐ 671 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
 
-**为开发者提供文档解析工具的基准评测：检验 PDF 解析输出对 AI agent 是否可靠**
+**评测文档解析工具能否产出 AI agent 可用结构化输出的基准**
 
-一个评测文档解析工具将 PDF 转为结构化输出质量的基准：ParseBench v1 覆盖约 2,000 页经人工核验的企业文档（保险、金融、政府），分表格、图表、内容忠实性、语义格式、视觉定位五个维度；ParseBench 2 扩展为六个维度共 4,317 个页面级测试用例，并采用严重度感知的评分机制。提供 CLI（parse-bench）一键下载数据集、运行 180+ 个解析 pipeline 并输出分数，附带在线排行榜，也可对自己编写的解析器评分。运行需配置待评测工具的 API key。
+ParseBench 是一个面向 AI agent 场景的文档解析基准：以约 2,000 页人工核验的企业文档（保险、金融、政府）为基础，从表格、图表、内容忠实性、语义格式、视觉定位五个维度（ParseBench 2 扩展为六维、4,317 个测试用例）评分解析工具的输出。提供 parse-bench CLI，可从 PyPI 安装，一条命令下载 HuggingFace 数据集、运行 180+ 预置解析管线并输出各维度分数；也支持为自有解析器按指定目录布局提交结果评分。运行前需在 .env 配置被测解析工具的 API key。维护方为 run-llama（LlamaIndex 团队）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六维度评分：文本、格式、表格、图表、布局定位、表单
-- 严重度感知评分：严重错误无法靠恢复多数内容掩盖
-- 180+ 可运行 pipeline，支持自定义解析器接入评分
-- CLI 一键下载数据集并运行评测
+- 覆盖文本、格式、表格、图表、布局、表单六个能力维度
+- ParseBench 2 采用 severity-aware 评分，检测 140+ 类错误
+- 内置 180+ 条解析管线，含 LlamaParse、OpenAI、Anthropic、Google 等接入
+- 数据集托管于 HuggingFace，运行管线时自动下载
 
 ## 适用场景
 
-- 为 PDF 解析方案选型前跑基准对比分数
-- 评测自研解析器在表格、图表、表单上的表现
-- 复现论文基线或向排行榜提交开源权重模型结果
+- 为团队的文档解析方案在标准基准上跑分对比
+- 用 severity-aware 指标检验解析器是否丢失关键语义（如删除线价格、表头错位）
+- 提交自有解析器的输出，按统一评分规则获得可复现分数
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: **ParseBench** is a benchmark for evaluating how well document parsing tools convert PDFs into structured output th
-> L17: The original benchmark (ParseBench v1) covers ~2,000 human-verified pages from real enterprise documents (insurance
 > L109: A **pipeline** is a document parsing tool or configuration that you want to evaluate. There are 180+ pipelines ava
+> L98: **Prerequisites:** Create a `.env` file with the API key for the parsing tool you want to evaluate (see Configurati
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fa93109f70b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bad1fd9413cc` · [字段定义](../../DATASET.md)*

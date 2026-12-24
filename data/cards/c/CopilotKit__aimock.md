@@ -2,9 +2,9 @@
 
 ⭐ 1,066 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CopilotKit/aimock) · [官网](http://aimock.copilotkit.dev/) · 组织维护
 
-**为 AI 应用测试提供本地确定性 mock 的服务器**
+**AI 应用测试的本地 mock 服务器：模拟 LLM API/MCP/向量库等服务**
 
-面向开发者的 AI 应用测试基础设施：以 npm 包形式提供 LLMock、MCPMock、A2AMock、AGUIMock、VectorMock 及搜索/rerank/moderation 等服务端 mock，全部跑在一个本地端口上，无需真实 API key 与网络。支持 11 个 provider 的 22 个 API 表面（OpenAI、Claude、Gemini、Bedrock、Azure、Vertex、Ollama、Cohere、OpenRouter、BytePlus Ark、ElevenLabs），覆盖流式、多模态与 Realtime 接口；提供录制/回放、混沌注入（错误/断流/限流/延迟）、模型异常行为模拟、请求日志与漂移检测。MIT 许可。
+面向 AI 应用开发者与测试者的 mock 基础设施：将 SDK 指向一个本地端口后，LLM API、图像/语音/视频生成、转录、embeddings、MCP 工具、A2A agent、AG-UI 事件流、向量数据库、搜索、rerank 与 moderation 均按 fixture 确定性应答，无需 API key 与外网。提供录制-回放（含时序与 token 用量还原）、多轮对话匹配、混沌注入（500/429/断流/延迟）、请求日志与 OpenAPI 路由目录。npm 安装，可作为库嵌入或经 CLI 在单端口运行全部服务，也支持挂载到已有 Node HTTP 服务器（该模式下 WebSocket 端点不可用）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 11 个 provider、22 个 API 表面的确定性 mock，单包单端口零依赖
-- 录制真实 API 为 fixture 后离线回放，含 token 用量与计时信息
-- 混沌测试与模型异常行为模拟（schema 违规、429、断流等）
-- MCP 工具 fakes 脚本化、录制与伪造报告
+- 一个包、一个端口、零依赖，模拟 LLM API/MCP/A2A/AG-UI/向量库/搜索等服务
+- 录制-回放：捕获逐帧时间戳与 token 用量/成本，回放确定性并可标记过期 fixture
+- 混沌测试：500 错误、畸形 JSON、中断流、429 限流、延迟注入，可运行时调节
+- MCP 场景伪造与工具磁带（Tool Tapes），按调用顺序离线回放工具应答
 
 ## 适用场景
 
-- 为 AI 应用的单元测试与端到端测试提供无网络的确定性 LLM 响应
-- 录制真实 API 流量后在 CI 中离线回放做漂移测试
-- 模拟限流、超时、畸形响应等故障场景验证客户端健壮性
-- 为 MCP 客户端测试伪造工具应答并校验覆盖情况
+- AI 应用的单元测试与端到端测试中替代真实 LLM/工具服务
+- 从真实 API 录制 fixture 后离线回放，控制测试成本与确定性
+- 注入 429/500/断流等故障，验证应用的容错路径
+- 对 MCP agent 测试中每个工具的伪造应答做使用情况核查
 
 ## 场景标签
 
- · 领域:开发测试工具/LLM 基础设施
+ · 领域:AI 开发/测试基础设施
 
 ## 证据(README 行号)
 
 > L3: **Mock infrastructure for AI application testing — point your SDK at one local port and every provider, protocol, an
-> L50: aimock mocks everything your AI app talks to:
+> L54: |**LLMock**|OpenAI (Chat/Responses/Realtime GA/GPT-Live), Claude, Gemini (REST/Live/Interactions/Embeddings), Bedro
 > L61: Run them all on one port with `npx @copilotkit/aimock --config aimock.json`, or use the programmatic API to compose
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `afdb24b5b03f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `85c293399047` · [字段定义](../../DATASET.md)*

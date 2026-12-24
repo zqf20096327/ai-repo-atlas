@@ -2,9 +2,9 @@
 
 ⭐ 167 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NightFrost42/dsh-compaction-weave) · [官网](https://www.npmjs.com/package/dsh-compaction-weave) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 提供长对话上下文压缩的插件**
+**给 DeepSeek Harness 用的上下文自动压缩插件**
 
-面向 DeepSeek Harness 的上下文压缩插件，在对话接近窗口阈值、闲置超时或手动 /compact 时执行分层压缩：Stage-1 无模型调用折叠旧工具输出，必要时编译 v2 四节检查点并经 A1 确定性审计守住有效约束；被替换的原始消息写入本地 zstd 归档，支持 BM25F 批量检索与时间序回查。通过 npm、插件市场或离线 tgz 安装，要求 DeepSeek Harness 0.2.2-rc.1 以上与 Node.js 24.9+，并声明不可与其他压缩插件混用。
+面向 DeepSeek Harness 的插件：对话快满时自动整理旧上下文，先以无需调用模型的方式折叠旧日志与重复文件，再生成浓缩检查点；近期对话逐字保留，被压缩内容存入本地归档，模型可检索回查。支持断点续压、暂停控制与按需保留关键词。依赖 DeepSeek Harness >=0.2.2-rc.1 与 Node.js 24.9 以上，通过桌面端插件入口或 dsh plugin 命令安装，摘要调用按用户所配供应商计费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 滞回分层压缩：Stage-1 零 LLM 折叠，不足时编译 v2 四节检查点
-- A1 确定性审计拦截遗漏有效要求的摘要，zstd 归档支持 BM25F 与时间序回查
-- 支持 /compact 手动触发、断点续传与 /compact migrate 会话迁移
-- 提供 balanced / cost-control / fast-long 三档热保存体验预设
+- 先免模型调用折叠旧内容，再生成摘要检查点
+- 被压缩原文存本地归档，模型可搜索回查
+- 先存档再替换，中断/重启后可从断点续压
+- /compact 支持点名保留内容与 resume 续压
 
 ## 适用场景
 
-- 长会话 agent 使用中接近上下文窗口时自动压缩腾出输入空间
-- 需要回查早期报错、路径或代码细节时从本地归档精准检索
-- 从 billion-context 等旧压缩方案迁移历史会话到 Weave
+- 长对话快满时自动腾出上下文空间并延续任务
+- 压缩后找回早先的报错、路径或代码原文
+- 控制摘要开销，把摘要换成更便宜的模型
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: 面向 DeepSeek Harness 的上下文压缩插件，让长对话带着明确的目标、有效约束和下一步继续推进。
-> L50: 支持 **DeepSeek Harness `>=0.2.2-rc.1 <1.0.0-0`**（已通过多版本真实宿主兼容与桌面端 RPC 校验，需要 **Node.js 24.9+**）。正式版已发布至 **npm（`latest
+> L5: 给 DeepSeek Harness 用的上下文压缩插件。对话快满时自动整理旧内容，让任务接着往下做。
+> L34: 需要 DeepSeek Harness `>=0.2.2-rc.1 <1.0.0-0` 和 Node.js 24.9 以上。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2d2a81b03923` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8e42b50e2e47` · [字段定义](../../DATASET.md)*

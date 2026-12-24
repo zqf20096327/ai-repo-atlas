@@ -2,9 +2,9 @@
 
 ⭐ 352 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
 
-**自托管音乐发现工具：从听歌记录生成推荐并送入 Lidarr**
+**自托管音乐发现工具：从收听历史找专辑并送入 Lidarr**
 
-面向自建音乐库的音乐发现服务：接入 ListenBrainz/Last.fm/Spotify 等听歌来源，扫描后生成带评分的艺人/专辑推荐，用户预览、批准或拒绝后可发送至 Lidarr、slskd 或导出为播放列表。支持按心情/艺人搜索、定时发现模式、多用户实例与 OIDC/SSO。AI 推荐可配置 Anthropic、OpenAI、Gemini、Ollama 或本地模型，可跳过；不含下载器与完整播放器，Lidarr 为可选。单容器运行，内置 PGlite 数据库。
+单容器运行的自托管音乐发现应用（TypeScript/Bun，内嵌 PGlite 数据库）。从 ListenBrainz、Last.fm、Spotify、媒体服务器等收听历史或情绪关键词出发，生成带评分的艺人/专辑建议，用户试听预览后批准或拒绝，再送入 Lidarr、slskd 或导出为播放列表。AI 推荐可自选 Anthropic/OpenAI/Gemini/Ollama 等提供商或本地模型，也可跳过仅靠收听来源。支持多用户、OIDC/SSO、15 种语言；不含下载器或完整播放器。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 推荐支持云端与本地模型（Ollama、OpenAI 兼容端点）
-- 推荐需人工审核：预览、批准、拒绝或永久屏蔽
-- 多来源扫描：ListenBrainz/Last.fm/Spotify/Plex/Jellyfin/Emby/Subsonic/Discogs
-- 多用户实例：独立队列与偏好，支持 OIDC/SSO 与 15 种语言
+- Release Radar 追新发行、Library Gap-Fill 补缺失专辑等发现模式
+- AI 提供商自选：Anthropic/OpenAI/Gemini/Ollama/OpenAI 兼容端点，可完全跳过
+- 内嵌 PGlite 数据库，单 Docker 容器运行；Lidarr 可选
+- 多用户实例：独立队列、审批策略、OIDC/SSO、15 种语言
 
 ## 适用场景
 
-- 从我的听歌历史里找新艺人和遗漏专辑
-- 把审核过的推荐一键发到 Lidarr 或 slskd
-- 给 Spotify 或 Navidrome 生成并同步播放列表
-- 家庭服务器上自托管、多人共用的发现服务
+- 给 Lidarr 库自动发现并补充新艺人和缺失专辑
+- 用本地模型生成音乐推荐，保持 AI 请求不出本机
+- 从收听历史或情绪关键词生成播放列表并导出到媒体服务器
+- 家庭/小组成员共享一个实例，各自审批自己的建议
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: **Self-hosted music discovery for your library.** Digarr finds artists and albums from your listening history or a 
 > L42: |AI recommendations|Anthropic, OpenAI, Gemini, Ollama, OpenAI-compatible endpoints|
-> L59: You need Docker and access to an AI provider or local model. Digarr includes an embedded PostgreSQL database (PGlit
+> L80: 1. Sign in, then choose Lidarr, Emby, or discovery-only in the setup wizard and configure your AI provider, or skip
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9d91a62d3c5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ca9028e210ad` · [字段定义](../../DATASET.md)*

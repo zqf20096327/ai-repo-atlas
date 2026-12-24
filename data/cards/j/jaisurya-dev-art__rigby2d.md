@@ -1,10 +1,10 @@
 # jaisurya-dev-art/rigby2d
 
-⭐ 683 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaisurya-dev-art/rigby2d) · [官网](https://rigby2d.com) · 个人维护 · 中文 README
+⭐ 683 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaisurya-dev-art/rigby2d) · [官网](https://rigby2d.com) · 个人维护
 
-**给游戏与影视作者的 2D 骨骼动画编辑器，支持 AI 辅助**
+**面向游戏与影视的开源 2D 骨骼动画编辑器**
 
-面向美术师的开源 2D 骨骼动画编辑器：从分层 PSD/SVG/Aseprite 一步生成骨骼、网格与 IK 绑定，提供图编辑器、物理与路径约束、口型同步、影片工作区渲染，导出 skeleton JSON/.skel 供 9 个运行时（Godot/Unity/Defold/Cocos 等）播放。AI 为可选路径：通过独立 MCP 服务器接入用户自选助手操作项目文件；无 AI 时全部功能可手动离线完成。另有本地 Whisper 转写与 MediaPipe 动作捕捉两个小型识别模型。提供浏览器版与 Windows/macOS/Linux 桌面包。
+开源 2D 骨骼动画编辑器：从分层 PSD/SVG/Aseprite 一键生成骨骼、网格与 IK 的绑定（AutoRig），提供曲线编辑器、物理约束、口型同步、4K 影片合成与 GPU 渲染，导出骨架 JSON/.skel 与精灵图。提供 Windows/macOS/Linux 安装包及浏览器版，附 Godot、Unity、Defold 等 9 个运行时。AI 部分为可选：通过独立下载的 MCP server 连接用户自选的 AI 助手操作工程文件，另含本地 Whisper 转写与 MediaPipe 动作捕捉两个可选识别模型，不装则无任何 AI 参与。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AutoRig：分层 PSD/SVG/Aseprite 一步生成骨骼、网格与 IK
-- 9 个开源运行时逐帧对齐编辑器播放（JS/Rust/Godot/Unity/Cocos 等）
-- 可选独立 MCP 服务器接入自选 AI 助手，无 AI 不影响任何功能
-- 本地 Whisper 口型转写与 MediaPipe 视频动作捕捉，音频不上传
+- AutoRig：分层 PSD/SVG/Aseprite 一步生成骨骼、网格与 IK 绑定
+- 9 个开源运行时（Godot/Unity/Defold/Cocos Creator/Phaser 等）逐帧一致播放
+- 4K 影片工作区：时间码、可动画相机、Whisper 本地口型转写、GPU 渲染
+- 可选 MCP server 让自选 AI 助手绑定制与动画，全部功能可离线手动完成
 
 ## 适用场景
 
-- 给游戏角色做骨骼动画并导出到 Godot/Unity 等引擎
-- 用影片工作区渲染带口型同步与镜头的动画短片
-- 让 AI 助手通过 MCP 代做绑定与重复性动画工作
-- 通过 CLI 与 Python 脚本在 CI 中自动导出与渲染
+- 为游戏角色做 2D 骨骼绑定与动画并导出到引擎
+- 用分层 PSD 素材自动生成可编辑的骨骼装配
+- 合成带音轨与镜头的多角色动画短片并渲染视频
+- 通过 MCP 让 AI 助手代做重复性的绑定与动画工作
 
 ## 场景标签
 
- · 领域:游戏/影视动画工具
+ · 领域:游戏/影视内容创作工具
 
 ## 证据(README 行号)
 
 > L5:  Open-source 2D skeletal animation for games and film.
-> L104:  separate **MCP server** opens the same project files to an AI assistant you choose, if you want one
-> L128: Use one, the other or a mix of both. If you never install the MCP server, no AI ever touches your
+> L121: - **By hand.** You draw the art, you rig it and you animate it. Nothing needs AI and everything
+> L143: creative tools. Rigby2D's MCP server is **not part of the editor**. It is a separate, optional
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `650c2fa26c7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2892f83c8630` · [字段定义](../../DATASET.md)*

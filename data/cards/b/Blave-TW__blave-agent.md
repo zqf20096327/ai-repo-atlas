@@ -2,35 +2,34 @@
 
 ⭐ 412 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Blave-TW/blave-agent) · [官网](https://blave.org) · 组织维护 · 中文 README
 
-**给量化交易者的 AI agent 桌面工作台：从想法到回测与实盘**
+**AI agent 量化交易桌面工作台：从策略回测到实盘下单**
 
-面向 macOS 与 Windows 的 Electron 桌面工作台，用户选择 Claude Code、Codex、DeepSeek key 或内置 AI，将交易想法转为策略并进行回测、参数扫描与实盘/模拟交易。内置前瞻检查、MCPT p 值、参数平台与 walk-forward 等统一校验流程；默认计入真实手续费并对手续费为 0 给出警告。对接 Binance、OKX、Bybit 等交易所及台湾指数期货券商，支持无需 key 的 paper trading；每笔订单与交易所核对并写入审计日志，资金分配与恢复交易仅由用户执行。Apache-2.0 许可，另提供付费云托管。
+面向交易者的桌面量化工作台（macOS/Windows 安装包，Electron 构建）：用户选择 Claude Code、Codex、DeepSeek key 或内置 AI 作为 agent，用自然语言描述策略思路，由 agent 生成策略并接入内置的回测、参数扫描、walk-forward 验证、前瞻检查与 MCPT p-value 检验流程；已接入 Binance、OKX、Bybit 等交易所及台湾期货商，支持模拟盘（免 key）与实盘下单，资金分配与恢复交易仅由用户操作。提供付费云端运行方案。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 Claude Code、Codex、DeepSeek key 或内置 AI 生成并回测策略
-- 统一校验流程：前瞻检查、MCPT p 值、参数平台、walk-forward
-- 对接 Binance/OKX/Bybit 等交易所与台湾指数期货，支持 paper trading
-- 订单与交易所核对并记录至 state/audit.jsonl，资金操作仅限用户
+- 自然语言描述策略，agent 生成后进入统一回测/验证流程
+- 接入 Binance、OKX、Bybit 等 9 家加密交易所与台湾期货商
+- 模拟盘交易无需 API key，实盘每笔订单与交易所核对并记录审计日志
+- 多语言 README（英/繁中/简中/日/西/葡/越）
 
 ## 适用场景
 
-- 把 BTC 突破策略描述给 AI，自动完成回测
-- 对新策略统一做前瞻检查与 walk-forward 验证
-- 接入交易所进行模拟盘或实盘自动交易
-- 电脑关机时用付费云托管保持策略运行
+- 把一个交易想法快速转成可回测的策略
+- 管理多个策略的回测、参数扫描与版本
+- 用模拟盘验证后再接入交易所实盘
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **Quant Infrastructure for AI Agents**
-> L24: - **Pick your AI.** Claude Code, Codex, a DeepSeek key, or Blave AI.
+> L4: Use Claude Code, Codex or the built-in AI, with paper trading and live orders ready. Free and open source.
+> L21: - **Auto-trading already wired up.** Binance, OKX, Bybit, BingX, Gate.io, Bitget, StockCoin, Bitunix, Hyperliquid (
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f3cc3bba698d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `258cafac5953` · [字段定义](../../DATASET.md)*

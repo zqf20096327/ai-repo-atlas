@@ -2,9 +2,9 @@
 
 ⭐ 1,347 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
 
-**面向数据工作者的 CSV 方言自动检测与处理库**
+**为开发者处理混乱 CSV 文件的 Python 库：自动检测文件方言**
 
-Python 包，为标准库 csv 模块提供即插即用的替代实现，核心是基于行长度模式与单元格数据类型模式的 CSV 方言自动检测，论文报告在非标准 CSV 上相比标准库有 21% 提升。同时提供 detect/standardize/view/explore/code 等子命令的 CLI，可生成导入代码、规范化为 RFC-4180 格式、在终端查看文件并启动已加载数据的交互式 Python 会话；支持 pre-commit 钩子在提交时自动规范化。安装途径为 PyPI 与 conda-forge。
+Python 包，提供内置 csv 模块的直接替换品，核心是基于行模式与单元格类型模式的方言检测方法，作者报告在混乱 CSV 文件上较标准库有 21% 的提升。附带的命令行工具支持检测方言、标准化为 RFC-4180 格式、生成导入代码、终端查看与交互式探索。提供 Python 库与 CLI 两种形态，可通过 pre-commit 钩子集成到版本控制流程；方言检测方法源自一篇学术论文。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Python 包，为标准库 csv 模块提供即插即用的替代实现，核心�
 
 ## 能力要点
 
-- 基于行长度与数据类型模式的方言检测（论文报告 97% 准确率）
-- 提供内置 csv 模块的 drop-in 替代及 detect_dialect/read_table/read_dataframe 等辅助函数
-- CLI 支持 detect/standardize/view/explore/code 子命令与 Pandas DataFrame 集成
-- 提供 pre-commit 钩子实现提交时 CSV 规范化
+- 基于行长度与单元格类型模式的 CSV 方言自动检测
+- 内置 csv 模块的 drop-in 替换及 detect_dialect/read_table 等辅助函数
+- CLI 支持 detect/standardize/code/explore/view 命令
+- 提供 pre-commit 钩子防止提交非标准 CSV 文件
 
 ## 适用场景
 
-- 读取分隔符/引号不明确的脏 CSV 文件时自动检测方言
-- 将 CSV 文件批量规范化为 RFC-4180 标准格式
-- 为 CSV 文件自动生成含正确方言的 Python 导入代码
-- 在 git 仓库中通过 pre-commit 防止提交非标准 CSV
+- 读取格式不明的混乱 CSV 文件时自动确定分隔符等方言
+- 将 CSV 文件批量标准化为 RFC-4180 格式
+- 生成正确的 CSV 导入代码或直接进入交互式探索
+- 通过 pre-commit 保持仓库中 CSV 文件格式统一
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ Python 包，为标准库 csv 模块提供即插即用的替代实现，核心�
 
 ## 证据(README 行号)
 
+> L75: automatically detects (with high accuracy) the format (*dialect*) of CSV
 > L85: dialect will give you *some* table. In CleverCSV we use a technique based on
 > L87: resulting cells. With our method we achieve 97% accuracy for dialect
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `2e5443f0a171` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `87433fa639ce` · [字段定义](../../DATASET.md)*

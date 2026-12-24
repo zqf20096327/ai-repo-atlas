@@ -2,9 +2,9 @@
 
 ⭐ 6,923 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/steipete/summarize) · [官网](https://summarize.sh) · 个人维护
 
-**面向终端用户从网页/视频/音频提取摘要的 CLI 与浏览器扩展**
+**面向开发者的 URL/视频/音频/文件内容摘要 CLI 与浏览器扩展**
 
-以 Node.js CLI 和 Chrome/Firefox 浏览器扩展两种形态运行，从网页、PDF、图片、YouTube、播客及其他音视频内容提取纯文本并生成摘要。提供 --extract 纯提取模式（无需 API key）、--json 自动化输出、视频幻灯片帧与 OCR；媒体处理优先使用已有字幕，缺失时走本地或云端转写，可选用 ffmpeg/yt-dlp/tesseract 扩展格式支持。摘要由配置的模型提供方或已认证的编码 CLI 生成，默认 auto 模型在多个已配置提供方之间选择。
+从网页、PDF、图片、YouTube、播客及音视频文件提取干净文本并生成摘要，提供 Node.js CLI、npm 库（@steipete/summarize-core）及 Chrome 侧边栏/Firefox 侧栏扩展。摘要由配置的模型提供方生成，默认 auto 模式在已配置 provider 间自动选择，也可调用已登录的编码 CLI。无需 API key 时仍可运行 --extract 做纯文本提取。界面支持 14 种语言；媒体转写优先使用已有字幕，可选安装 ffmpeg/yt-dlp/tesseract 扩展编解码、幻灯片与 OCR 能力，另内置 WebAssembly FFmpeg 路径。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 支持网页、PDF/图片、YouTube、播客与音视频的提取与摘要
-- --extract 模式无需 API key 即可本地提取文本
-- 扩展提供 Side Panel 摘要、内容对话与转写/幻灯片处理
-- 接口本地化覆盖 14 种语言，摘要语言可独立指定
+- 支持网页/PDF/图片/YouTube/播客/音视频的文本提取与摘要
+- 无需 API key 的本地 --extract 提取路径
+- 模型 ID 使用 provider/model 命名，支持 OpenAI 兼容端点与 Ollama 等
+- Chrome/Firefox 扩展可摘要当前标签页、与内容对话并处理视频转写与幻灯片
 
 ## 适用场景
 
-- 快速获取网页或长文的核心内容
-- 为 YouTube 视频和播客提取转写与摘要
-- 通过 --json 输出接入自动化流程
-- 在浏览器侧栏对当前标签页提问和总结
+- 把长网页或 YouTube 视频压缩成短摘要
+- 给播客音频生成带说话人标签的转写文本
+- 通过 --json 输出把摘要嵌入自动化流水线
+- 在浏览器侧边栏中边看网页边提问与摘要
 
 ## 场景标签
 
-`语音识别` `OCR` `文档解析` · 领域:知识与检索
+`语音识别` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L8: Summarize extracts clean text and produces summaries from web pages, files, YouTube videos, podcasts, and other audi
-> L99: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, O
+> L112: Model IDs use `provider/model` names. Summarize works with configured API providers, OpenAI-compatible endpoints, 
+> L81: |Audio and video|Local or cloud transcription, with optional speaker labels|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6d5be12cbc15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a0cc2b2c3461` · [字段定义](../../DATASET.md)*

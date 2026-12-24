@@ -1,10 +1,10 @@
 # JackYFL/awesome-VLLMs
 
-⭐ 223 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · [官网](https://jackyfl.github.io/awesome-VLLMs/) · 组织维护
+⭐ 223 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/JackYFL/awesome-VLLMs) · [官网](https://jackyfl.github.io/awesome-VLLMs/) · 组织维护 · 中文 README
 
-**视觉大语言模型（VLLM）应用论文清单，供研究者查阅**
+**面向研究者的视觉大语言模型论文目录库**
 
-以应用导向组织的视觉大语言模型文献汇总仓库，配套同名综述论文（arXiv:2501.02765）。条目按 Vision-to-text、MLLM surveys、复杂推理、视频理解、自动驾驶、医疗等类别以表格形式列出论文名称、发表场地、日期及代码/项目链接，并附目录索引。仓库以 PR 接受社区贡献，按日期在 News 区追加新条目，自 2024 年 12 月起持续更新。
+配套其团队发表的视觉大语言模型综述的论文集合仓库，收录 570 条条目、覆盖 32 个任务，附 437 个代码链接，按视觉理解、视觉生成、交互与工具使用三大目标组织。提供在线交互库，也可下载仓库后在浏览器打开 index.html 离线使用，支持搜索、过滤、收藏与 CSV 导出。条目按任务分类、研究方向、年份、领域等维度标注，标注覆盖不完整。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按应用方向分类的 VLLM/MLLM 论文表格，含 Venue、日期与代码链接
-- 配套 arXiv 综述论文并提供 BibTeX 引用条目
-- News 区按日期记录每次新增条目
-- 接受社区 PR 贡献条目
+- 570 条论文条目覆盖 32 个任务，含 437 个代码链接
+- 提供离线可用的交互式网页库，支持搜索、过滤与 CSV 导出
+- 按六大综述维度（组成、输入输出、领域、工作流角色等）标注条目
+- 配套 arXiv 综述论文并给出引用信息
 
 ## 适用场景
 
-- 为视觉语言模型方向的文献调研查找论文与代码入口
-- 跟踪 VLLM 复杂推理、视频理解等细分方向的最新论文
-- 撰写相关综述时作为参考条目来源
+- 按任务或目标浏览视觉大语言模型相关论文
+- 检索特定领域（如医学、自动驾驶）的 VLLM 工作
+- 离线整理个人阅读清单并导出 CSV
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: In this repository, we provide a comprehensive summary of the current literature from an application-oriented perspe
-> L13: **If you think our paper is helpful for your research, you can cite through this bib tex entry!**
+> L8:  A companion to our survey of general-purpose and specialized VLLMs.
+> L9:  570 entries · 32 tasks · 437&nbsp;code&nbsp;links
+> L47: - **2024-12-15** · Released the original VLLM applications reading list.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d975c348e14c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d9b2c4cd3530` · [字段定义](../../DATASET.md)*

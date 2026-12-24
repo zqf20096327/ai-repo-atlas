@@ -2,9 +2,9 @@
 
 ⭐ 521 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
-**把 Gemini 网页端接入 MCP 的编码代理网关，省主力模型额度**
+**把 Gemini 网页端变成编码 Agent 的 MCP 网关**
 
-以单个 Rust 二进制提供的 MCP 网关，将个人 Google 账号的 Gemini 网页端变成本地编码代理或宿主代理的异步子代理。通过 ngrok/cloudflared 暴露 HTTPS 端点接入 Gemini Developer Mode，提供最多 8 路并行的 Swarm 模式、DAG 批次、沙箱化补丁与回滚、密钥脱敏与恢复限制。支持以 install-rule 为 Claude Code、Cursor、Codex、Antigravity 配置委派规则。要求公共 HTTPS 隧道与英文美区界面。
+GemLatch 是一个以 Rust 单二进制发布的 MCP 网关：将 Gemini 网页端（Developer Mode）接入本地项目，用户通过 Gemini 聊天对仓库进行读取与编辑，写入操作触发 Gemini 原生 Allow/Deny 卡片。支持以子代理方式被 Claude Code、Cursor、Codex、Antigravity 调用，提供最多 8 路并发的 Swarm 模式、DAG 批处理、allowlist 权限配置与密钥脱敏。使用需个人 Google 账号、英文（美国）界面及 ngrok/cloudflared 公网 HTTPS 隧道，区域可用性取决于 Google。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单 Rust 二进制运行，无浏览器插件
+- 官方 MCP 接入 Gemini Web Developer Mode，单 Rust 二进制、无需浏览器插件
 - 最多 8 路并行 worker 与 DAG 批次的 Swarm 模式
-- 写入触发 Gemini 原生 Allow/Deny 卡片，沙箱化补丁与回滚
-- gemlatch doctor 一条命令自检环境
+- 沙盒化的补丁写入与回滚机制，写入需 Allow/Deny 确认
+- 可作为 Claude Code/Cursor/Codex/Antigravity 的异步子代理
 
 ## 适用场景
 
-- 用 Gemini 网页端额度承担多文件编码任务以节省主力模型额度
-- 在 Claude Code/Cursor/Codex 中把任务委派给异步子代理
-- 本地通过对话让 Gemini 检查或修改仓库代码
+- 用 Gemini 网页端额度完成多文件编码任务，减少主力模型额度消耗
+- 让 Claude Code 等主机 Agent 把子任务委派给 Gemini Web 异步执行
+- 在本地仓库上以聊天方式做代码检查与受控编辑
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Turn Gemini Web into your local coding agent — or an async subagent for **Claude Code**, **Cursor**, **Codex**, and
-> L29:  Set your personal Google account language to **English (United States)**, enable **Gemini Apps Activity / History*
+> L40: All advanced features — **Swarm Mode** (up to 8 concurrent workers & DAG batches), **Web Lead Mode** (`v0.8.0` dual
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9ec972766caa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7d65291d8b1b` · [字段定义](../../DATASET.md)*

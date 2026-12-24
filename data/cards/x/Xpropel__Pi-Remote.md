@@ -1,10 +1,10 @@
 # Xpropel/Pi-Remote
 
-⭐ 345 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 个人维护 · 中文 README
+⭐ 345 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xpropel/Pi-Remote) · 组织维护 · 中文 README
 
-**在手机/浏览器远程查看与控制 pi 编码代理会话的工具**
+**在浏览器/手机上远程查看并控制 pi 编码 agent 会话**
 
-通过 pi 官方扩展 API 附加到本地运行的 pi 编码代理会话，不修改 pi 源码、不接管终端；将输出、思考过程、工具调用与 diff 实时镜像到 Web、Android 或 iOS 端，支持远程回答模型提问、批准工具调用、切换模型、查看引用文件与执行命令。架构含本地同步扩展、attach 守护进程、自托管 WebSocket 中继（端到端加密、5 分钟内存文件缓存）与 React 前端。要求先安装 pi（Node >= 22.18），中继凭据本地与查看端分离。
+Pi-Remote 通过 pi 的官方扩展 API 附加到正在运行的 pi 编码 agent 会话，不修改 pi 源码、不接管终端，将输出、思考、工具调用与 diff 实时镜像到 Web、Android 或 iOS 端。用户可在远端回答模型提问、批准工具调用、切换模型、执行命令与启动会话；流量经自托管 relay 中继并端到端加密，文件预览存于 5 分钟内存缓存。要求本机先安装 pi（Node.js 22.18+），移动端提供 Capacitor 原生应用。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过 pi 官方扩展 API 附加会话，实时镜像输出/diff/工具调用
-- Web/Android/iOS 多端远程输入，支持 ask_user 问答与工具批准
-- 自托管中继，端到端加密，文件缓存仅存内存 5 分钟
-- Android 16 Live Updates 与 iOS Dynamic Island 实时活动
+- 通过 pi 官方扩展 API 附加会话，实时镜像输出、思考与 diff
+- Web/Android/iOS 多端远端输入：回答提问、批准工具、切模型、执行命令
+- 自托管 relay 端到端加密，支持多机多设备接入与 QR 配对
+- 统一云端语音转文字（DashScope/DeepSeek ASR/自定义 provider）与按键说话
 
 ## 适用场景
 
-- 在手机上远程查看和介入家里/公司机器上的 pi 编码会话
-- 出门时用手机回答模型的提问并批准工具调用
-- 多台机器接入一个中继统一管理编码会话
+- 在手机上查看和回应编码 agent 的运行提问
+- 同时管理多台机器上运行的 pi 会话
+- 离开工位时通过浏览器继续批准工具调用与发送指令
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L28: Pi-Remote attaches to a running pi session through pi's official extension API. It never modifies pi's source code 
-> L30: > **Relationship to pi**: Pi-Remote is a companion tool built for pi, Earendil's terminal coding agent, using pi's 
-> L97: |Relay server|`relay/`|Lightweight Node WebSocket relay handling auth, routing, device/session index, and a pure-RA
+> L30: Pi-Remote attaches to a running pi session through pi's official extension API. It never modifies pi's source code 
+> L32: > **Relationship to pi**: Pi-Remote is a companion tool built for pi, Earendil's terminal coding agent, using pi's 
+> L97: |Sync extension|`extension/src/` → `extension/pi-remote-sync.ts`|Runs inside the local `pi` process. Streams sessio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `9cc93ba58304` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `72bf4b9d88c5` · [字段定义](../../DATASET.md)*

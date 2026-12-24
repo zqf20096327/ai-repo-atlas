@@ -2,9 +2,9 @@
 
 ⭐ 797 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DaoyuanLi2816/can-i-finetune-this) · [官网](https://daoyuanli2816.github.io/can-i-finetune-this/) · 个人维护
 
-**单卡 LLM 微调预检工具：估算显存并生成可运行的 LoRA/QLoRA 方案**
+**单卡 LLM 微调预检工具：估算显存预算并生成 LoRA/QLoRA 配方**
 
-面向持有单张消费级 NVIDIA GPU 的开发者：在加载权重前估算 LoRA/QLoRA 训练的显存占用（权重、量化、梯度、优化器状态、激活、logits 等），输出组件级拆解、候选配置与可运行配方；核心估算无需 PyTorch 与模型权重下载。同一配置契约可衔接真实训练，生成 Transformers/PEFT 运行时配方，并度量本地执行峰值与计划对比。限定 Python 3.10–3.14（训练层 3.12），Windows 原生 CPU/CUDA 与 Linux CPU 受验证，分布式训练与预量化基座不在支持范围。
+面向持有单张 NVIDIA GPU（消费级到 A100）想微调开源模型的用户，在加载权重前给出显存分项预算（权重、量化、梯度、优化器状态、激活、logits/loss）、配置建议与可运行配方；核心估算无需 PyTorch 与模型下载。提供本地 demo 页面与实测基准，覆盖四款 GPU 上 0.5B–14B 模型的 LoRA/QLoRA/全参训练。规划结果不保证训练能放下；Flash Attention 与 Liger 尚未合格。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 加载权重前完成显存预算估算，无需 PyTorch 与权重下载
-- 同一配置契约衔接计划与执行，生成 Transformers/PEFT 可运行配方
-- 本地基准度量加载、优化器分配与有限更新并记录证据
-- 提供 127.0.0.1:8765 本地交互式 demo
+- 显存分项估算，核心路径无需 PyTorch 与模型权重下载
+- 生成可运行的 LoRA/QLoRA 配方并记录执行证据
+- 四款 NVIDIA GPU 实测基准，报告 MAPE 与 OOM 边界
+- 本地 demo 服务于 127.0.0.1:8765
 
 ## 适用场景
 
-- 在单张消费级 GPU 上判断某个开源模型能否微调
-- 预算紧张时获取序列长度/批大小/LoRA 秩的候选配置建议
-- 执行真实 QLoRA 快速上手配方并核对实测显存与估算的差异
+- 微调前估算单卡显存预算并选起始配置
+- 预算紧张时按建议调整序列长度/批大小/LoRA rank
+- 在本地实测训练并将结果作为证据贡献
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: `canifinetune` turns those questions into a memory breakdown, configuration
-> L59: logits/loss and overhead. Generated recipes use one Transformers/PEFT runtime,
+> L20: `canifinetune` turns those questions into a memory breakdown, configuration
+> L59: One configuration contract connects the plan to execution. The estimate accounts
+> L109: |Core|`pip install canifinetune`|Python 3.10–3.14; estimate, recommend, recipes, reports and local demo|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `2454b4558566` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1bdb2f859928` · [字段定义](../../DATASET.md)*

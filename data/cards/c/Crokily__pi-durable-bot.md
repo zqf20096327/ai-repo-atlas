@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 488 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护
+⭐ 488 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**在聊天应用内运行的本地个人 agent，接你已有的订阅**
+**跑在聊天应用里的开源个人 Agent，用已有 AI 订阅驱动**
 
-基于 pi-durable 的开源个人 agent（MIT），部署在用户自己的机器上，通过 Slack、Discord、Telegram、Feishu/Lark、微信、邮件等渠道收发消息，跨渠道共享一份本地 SQLite 记忆。支持订阅登录（pots login）、40+ 提供商 API key、OpenAI 兼容端点或本地模型。采用 code mode：agent 拿到通用工具（read/write/edit/bash/screen 等）自己写脚本完成任务，长任务交后台子 agent，崩溃后可从断点恢复；含 judge 分类器控制群聊唤醒。需要 Node 24+。
+基于 pi-durable 构建的开源个人 Agent（Pots），接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，以用户已有的订阅登录、API key 或本地模型驱动，可在用户自己的机器上持续运行任务：主动监听群消息并自行判断是否回应、写并运行自己的脚本操作浏览器与应用、崩溃后从断点恢复、长任务交给后台子 Agent，并在需要人工步骤时发送链接交给用户。需要 Node 24+，支持 macOS、Linux、Windows。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个 bot 同时驻留多个聊天应用，共享本地 SQLite 记忆与消息日志
-- code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具，在沙箱执行
-- 三种唤醒机制：被 @、自主判断（可设 judge 分类器）、定时自检与例程
-- 崩溃断点恢复、消息不重发，长任务交后台 children agent 处理
+- 多渠道接入：Slack、Discord、Telegram、飞书/Lark、微信、邮件，Teams 与 WhatsApp 为预览
+- 模型接入：订阅登录（ChatGPT、Claude、Grok、Kimi 等）、40+ 提供商 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）
+- code mode：Agent 用少量通用工具自行编写并运行脚本操作浏览器、应用与文件
+- 崩溃恢复、跨渠道单一记忆、后台子 Agent 与 judge 唤醒机制
 
 ## 适用场景
 
-- 在 Telegram/Slack 上让 agent 帮我找货比价、装软件、跟进待办
-- 群聊里放一个只在该说话时说话的同事 bot（dev/marketing 分工）
-- 用本地模型让 agent 在自己电脑上跑，数据不出机器
-- 让 bot 定时盯价格、盯网页变化并发提醒
+- 在 Telegram/Slack 里派活给机器人，完成比价、装软件等事务
+- 群聊中放置 Agent 同事，按职责只在相关消息出现时响应
+- 在自己电脑上运行本地模型的隐私优先个人助理
+- 定时巡检网页、监控与表单填写等重复性工作
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: The full personal agent, right inside the chat apps you already use,
-> L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
+> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
 > L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a827c8ec7d46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `07db1897a228` · [字段定义](../../DATASET.md)*

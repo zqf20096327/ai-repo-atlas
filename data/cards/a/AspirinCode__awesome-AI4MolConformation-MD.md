@@ -2,9 +2,9 @@
 
 ⭐ 313 · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AspirinCode/awesome-AI4MolConformation-MD) · 个人维护
 
-**AI 生成分子构象与分子动力学研究资源清单**
+**分子构象与分子动力学的 AI 方法论文/数据集清单**
 
-一份以论文索引为主的 awesome 类清单，覆盖小分子、RNA、肽、蛋白质、酶、抗体与 PPI 的构象生成及分子动力学力场研究。内容按 Reviews、Datasets、Package、分子动力学等栏目组织，并按方法分类（AlphaFold-based、VAE、GAN、Diffusion、Flow Matching、LLM-MD、Agent-based-MD 等）与分子类型分类索引文献。面向计算生物学与计算化学科研人员。仓库标注 GPL 许可，README 标记 Updating，多数条目为论文引用而非工具本体。
+面向计算化学与结构生物学研究者的文献聚合清单：按分子类型（小分子、RNA、肽、蛋白、酶、抗体、PPI）整理使用生成式 AI 与深度学习进行分子构象生成和分子动力学（力场）研究的论文与数据集。目录按方法分类（AlphaFold、VAE、GAN、Flow、Diffusion、GNN、LLM-MD、Agent-based-MD 等）和应用场景组织，收录综述、数据集与少量工具包条目，仍在更新中。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 按生成方法分类索引：VAE/GAN/Diffusion/Flow Matching/LLM-MD/Agent-based-MD 等
-- 覆盖小分子到 PPI 等 10 余类分子构象动力学文献
-- 收录构象数据集条目（PED、DynaRepo、OMol25、mdCATH 等）
-- 含 Neural Network Potentials 与分子力场相关论文栏目
+- 覆盖小分子、RNA、肽、蛋白、酶、抗体、PPI 等多种分子的构象与动力学文献
+- 按生成模型类型分类：AlphaFold/VAE/GAN/Flow/Diffusion/Score/Energy/Bayesian 等
+- 收录 ML 力场（Neural Network Potentials）与 AI4MD 引擎/框架专题条目
+- 数据集部分收录 OMol25、DynaRepo、mdCATH 等基准数据
 
 ## 适用场景
 
-- 查找分子构象生成与 AI4MD 方向的综述和论文
-- 为机器学习势训练寻找公开分子数据集
-- 调研分子动力学与深度学习结合的研究进展
+- 调研分子构象生成与 AI 分子动力学领域的研究进展
+- 查找机器学习原子间势/力场相关的基准数据集
+- 按生成模型方法类型检索分子模拟论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L3: ## awesome-AI4MolConformation-MD
 > L4: List of **molecules ( small molecules, RNA, peptide, protein, enzymes, antibody, and PPIs) conformations** and **mol
-> L10: ## Menu
-> L36: ## Reviews
-> L166: ## Datasets and Package
+> L16: |Reviews|Datasets and Package|Molecular dynamics|Molecular Force Fields|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7772427610ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `89c661577af9` · [字段定义](../../DATASET.md)*

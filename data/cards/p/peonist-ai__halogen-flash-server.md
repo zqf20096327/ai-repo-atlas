@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,676 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
+⭐ 1,676 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 个人维护
 
-**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen 模型的推理服务器**
+**在 AMD Strix Halo 上本地运行 Qwen 系列模型的推理服务**
 
-面向单款 GPU（AMD Ryzen AI Max+ 395 / Strix Halo）的本地 LLM 推理服务器，专门适配 Qwen3.8-Flash-Next、Qwen3.8-27B、Qwen4-35B-A3B 等模型，内核为该 GPU 与模型族手写，不含通用运行时与回退路径。通过同一端口提供 OpenAI 与 Anthropic 两种 API（chat/completions、Messages、Responses），支持长上下文、推测解码、多会话并发、图像输入、LLama.cpp GGUF 直接加载及 NPU 小模型。以容器镜像分发，可用 podman/docker 运行。
+面向 AMD Ryzen AI Max+ 395（Strix Halo）平台的开源推理服务器：以容器镜像分发，针对单一 GPU 与指定模型家族（Qwen3.8-Flash-Next，另支持 Qwen3.8-27B、Qwen4-35B-A3B）编写内核，在同一端口暴露 OpenAI 与 Anthropic 兼容 API。支持投机解码（temperature 0 下输出与串行贪心解码逐字节一致）、prompt lookup、长上下文、多会话并发、llama.cpp GGUF 直接加载、NPU 小模型，以及 Flint 与 Inkling-2-Mini 预览镜像。README 提供基准数字、文档树与 AGENTS.md 部署指南。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 同一端口提供 OpenAI 与 Anthropic 两种 API（含 /v1/responses、Messages API）
-- 直接读取 llama.cpp GGUF 文件，无需转换步骤
-- 支持推测解码并在温度 0 下输出与串行贪心解码逐字节一致
-- 除 Flash-Next 外支持 Qwen3.8-27B、Qwen4-35B-A3B、Flint、Inkling-2-Mini 等检查点
+- 同一端口提供 OpenAI 与 Anthropic 兼容 API
+- 直接读取 llama.cpp GGUF 文件，无需转换
+- 投机解码在 temperature 0 下输出与串行贪心解码逐字节一致
+- 支持多模型检查点（Qwen3.8-Flash-Next / Qwen3.8-27B / Qwen4-35B-A3B / Flint / Inkling-2-Mini）
 
 ## 适用场景
 
-- 在 AMD Strix Halo 机器上本地运行 Qwen 系列大模型
-- 为 coding agent 或 agent harness 提供长上下文本地推理后端
-- 用现有 GGUF 权重直接启动服务，不做格式转换
-- 通过 NPU 运行小模型任务
+- 在 Strix Halo 机器上本地部署 Qwen 系列模型服务
+- 为编码 agent 会话提供长上下文本地推理后端
+- 通过 OpenAI/Anthropic 兼容 API 接入现有客户端（Codex、Claude Code 等）
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: **halogen™ is the fastest way to run Qwen3.8-Flash-Next on AMD Strix Halo,
-> L102: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
-> L115: podman run --rm -p 8731:8731 \
+> L39: OpenAI-compatible API you use. Prefill barely decays with depth: 131,072
+> L103: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8e1cf4536652` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `36c9205e8427` · [字段定义](../../DATASET.md)*

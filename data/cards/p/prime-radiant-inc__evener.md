@@ -2,9 +2,9 @@
 
 ⭐ 251 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/prime-radiant-inc/evener) · 组织维护
 
-**循环读写代码并运行命令的编码 agent，CLI/浏览器/iPhone 可用**
+**读取、编辑、运行命令循环执行任务的编码 agent**
 
-Evener 是运行在用户项目中的编码 agent：给定提示词后，以循环方式读取文件、运行命令、编辑代码并检查结果，通过原生工具调用接入 OpenAI、Anthropic、Google 等模型提供方。核心架构为 hub 服务，连接 CLI、浏览器界面与 iPhone 客户端多种入口，支持会话恢复、delegates、jobs 与 memory 等机制。文档提醒使用前评估沙箱隔离，避免在提示词或源文件中放置凭据。
+Evener 是一个在用户项目中工作的编码 agent：给定目标后循环执行读取文件、编辑代码、运行命令与结果检查。提供三种使用形态：hub 服务（`evener hub`）连接各客户端、CLI 供脚本调用、iPhone 原生客户端远程访问。支持 Git worktree 隔离并行编辑、定时任务（cron）、通过 ACP 接入外部 agent 工具（Claude Code、Codex 等）、沙箱 JavaScript 中的 Code Mode、MCP 服务器与 skills/plugins/hooks 扩展。文档提醒停止会话不会撤销已做的编辑，使用陌生仓库前应审查沙箱设置。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Evener 是运行在用户项目中的编码 agent：给定提示词后，以循�
 
 ## 能力要点
 
-- 读取文件、运行命令、编辑代码并自检的循环式编码 agent
-- hub 服务统一连接 CLI、浏览器与 iPhone 客户端
-- 原生工具调用方式接入 OpenAI/Anthropic/Google 模型
-- 监听地址、客户端目的地与 public_url 分离的可配置部署
+- 循环式编码 agent：读取、编辑、运行命令并检查结果
+- hub 服务统一连接本地/远程客户端、外部 ACP 工具与定时任务
+- Git worktree 隔离并行编辑，支持 cron 定时会话
+- 可扩展 skills、plugins、hooks 与 MCP 服务器（含 OAuth）
 
 ## 适用场景
 
-- 用一段提示词让 agent 自动修复带自测的小程序
-- 从脚本中以 CLI 方式运行编码任务
-- 通过 iPhone 客户端远程查看和引导会话进展
+- 给一句 prompt 让 agent 自主完成代码修复并自验结果
+- 在 CLI 脚本与自动化流程中批量运行编码任务
+- 通过浏览器或 iPhone 远程跟进和调整 agent 的工作
+- 并行开发时用 worktree 隔离多个 agent 的修改
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Evener 是运行在用户项目中的编码 agent：给定提示词后，以循�
 ## 证据(README 行号)
 
 > L3: Evener is a coding agent that works in your project: it reads files, runs commands, edits code, and checks the resul
-> L5: **Get started** to install Evener, connect a model provider, and repair a small program with a check you can run you
+> L38: Evener can send project content to your selected model provider and execute tools on the session's host. Review san
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `0542a963debf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9ca3febf9a09` · [字段定义](../../DATASET.md)*

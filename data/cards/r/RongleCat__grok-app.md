@@ -2,9 +2,9 @@
 
 ⭐ 1,582 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RongleCat/grok-app) · [官网](https://grok-app.com) · 个人维护 · 中文 README
 
-**本地 Grok Build CLI 的开源桌面工作台（GUI）**
+**为本地 Grok Build CLI 提供桌面 GUI 工作台的开源客户端**
 
-基于 Tauri 2 的非官方桌面客户端，为本地 Grok Build CLI（`grok agent stdio`，ACP 协议）提供图形界面：多项目隔离工作区、Agent 实时流式时间线、分级权限控制（Ask/单次/会话/YOLO）、CodeMirror 编辑器与 Git Diff 审查、媒体预览、桌面宠物状态反馈。通过桥接 11+ IM 渠道（飞书、Telegram、Discord、微信、QQ 等）实现远程监控与操控，并提供本地回环 REST API。不捆绑专有模型后端，需安装 Grok CLI（0.2.112+）方可使用完整 Agent 能力。
+基于 Tauri 2 的开源桌面客户端，为本地 Grok Build CLI（`grok agent stdio`，ACP 协议）提供图形界面：会话与多项目工作区管理、agent 流式时间线、细粒度权限模式（Ask/YOLO 等）、内置 CodeMirror 6 编辑器与 Git diff 审阅、媒体预览、MCP/插件管理、定时自动化任务，并可将本地 agent 桥接到 11+ 即时通讯渠道及移动端 Web 镜像。非官方 xAI 产品，不捆绑模型后端，所有推理与工具执行通过用户已安装的 grok CLI 完成。提供 macOS/Windows/Linux 预构建安装包。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 ACP 协议深度集成 `grok agent stdio`，实时流式展示思考、工具执行与回复
-- 11+ IM 渠道桥接（飞书/Telegram/Discord/微信/QQ 等）与移动端 Web 镜像远程操控 Agent
-- 分级权限体系：Ask / Allow Once / Allow for Session / YOLO，支持工作区沙箱
-- 本地回环 REST 会话 API 供脚本、CI 与第三方工具调用
+- 通过 ACP 协议对接 grok agent stdio，提供 Ask/Allow once/YOLO 等权限模式
+- 11+ IM 渠道桥接（飞书/Telegram/Discord/Slack/微信/QQ 等）与 token 门控移动 Web 镜像
+- 内置 CodeMirror 6 编辑器、Git diff 审阅与 Imagine 图像/视频生成
+- 自定义中继预设（OpenRouter、DeepSeek 等）与 15 种 UI 语言
 
 ## 适用场景
 
-- 在图形界面中管理多个项目的 Agent 会话与工作区
-- 通过 IM 软件远程查看和操控家里电脑上的 Agent 任务
-- 用回环 REST API 把 Agent 会话接入脚本或 CI 流程
+- 为本地 grok CLI 提供图形化会话与多项目管理
+- 通过手机 IM 远程监控和操控桌面上的 agent
+- 在桌面端审阅 agent 的代码修改并按文件接受/回退
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L28: > **About Grok App:** Grok App is an open-source desktop client and workbench for the local Grok Build CLI (`grok a
 > L36: - ⚡ **Native Build Sessions** — Deep integration with `grok agent stdio` via the ACP protocol. Granular permission 
-> L39: - 📲 **Omnichannel Remote IM** — Unified bridge connecting your local agent to Feishu/Lark, Telegram, Discord, Slack
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `9d639df58efe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ff03e52a33b9` · [字段定义](../../DATASET.md)*

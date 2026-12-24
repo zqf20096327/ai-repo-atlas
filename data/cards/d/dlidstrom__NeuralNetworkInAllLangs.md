@@ -2,15 +2,15 @@
 
 ⭐ 119 · Assembly · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dlidstrom/NeuralNetworkInAllLangs) · 个人维护
 
-**用主流编程语言实现同一神经网络的入门教程集**
+**多语言实现的入门级全连接神经网络教学仓库**
 
-仓库目标是在所有主流编程语言中实现同一个基础全连接神经网络（单隐层、sigmoid 激活），作为 AI 编程的入门示例。训练采用随机梯度（逐样本更新权重）反向传播，配有两套数据集：逻辑函数真值表与 Semeion 手写数字数据集；并规定统一的随机数生成器，使各语言实现收敛到相同权重以便互相验证。维护 Level 0-4 成熟度模型，标注 11 种语言实现状态。定位为爱好者/业余程序员的学习项目，作者声明不应期待高性能。
+以教学为目的在 12 种编程语言（C#、Rust、F#、C++、C、Go、Java、Zig、Kotlin、COBOL、FORTRAN、x86-64 汇编等）中实现同一个带单隐层的 sigmoid 全连接神经网络，支持反向传播随机学习。面向爱好者与业余程序员，通过逻辑函数真值表与 Semeion 手写数字数据集训练验证，要求各实现学到相同权重。目标是零依赖、可复制粘贴的代码；README 明确说明高级用途需另寻方案，性能不作保证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一网络在 11 种语言的实现（C#/Rust/Go/Java/Zig/COBOL/x86-64 汇编等）
-- 统一随机数生成器保证各实现学习到相同权重，便于交叉验证
-- 逻辑函数真值表作为实现的'石蕊测试'
-- Semeion 手写数字识别，README 报告 99.1% 识别准确率
+- 12 种语言实现同一网络结构，附成熟度分级表（Level 0-4）
+- 统一随机数生成器规范，使各实现学到相同权重
+- 逻辑函数网络可作为实现正确性的试金石（24 权重判定）
+- 零依赖设计，代码可直接复制复用
 
 ## 适用场景
 
-- 学习反向传播与神经网络的最小实现
+- 学习神经网络反向传播的最小实现
 - 对比同一算法在不同编程语言中的写法
-- 给缺少实现的语言补一个版本练手
+- 用 Semeion 数据集复现手写数字识别训练
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L38: This repository aims to implement a vanilla neural network in all major
-> L44: level into ai programming, i.e. for the enthusiast or hobby programmer (you and
-> L235: This is the current status of the implementations available. We follow a maturity model based on these criteria:
+> L42: This repository aims to implement a vanilla neural network in all major
+> L46: network can be used to do hand writing recognition, or other kinds of pattern
+> L288: ## 6. Reference Implementation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0933f63e7ac6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f6e6bc6bc6d8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,386 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 助手：实时视觉指导与可控 computer-use**
+**开源跨平台桌面视觉导师与 AI Computer Use 伴侣（Go 实现）**
 
-以 100% Go 编写的跨平台桌面应用，定位为 OpenAI Skydive 的开源替代：提供实时语音、可点击穿透的屏幕圈注指导（tutor）与受控的 AI Computer Use 执行。模型接入采用 BYOK，实时层支持 Qwen Omni、Gemini Live、OpenAI Realtime、豆包与自定义 API，并内置 5 种本地引擎（llama-server、Ollama、LM Studio、Lemonade、oMLX）。默认只读（M1 Read-Only），写操作需显式批准；支持 MCP 2.0 互操作、操作审计回放与 Ed25519 签名的桌面技能包。
+100% Go 编写的跨平台桌面应用，提供实时屏幕标注、语音交互与可控的 Computer Use 代理，定位为 OpenAI Skydive 的开源替代。支持 macOS 14+/Windows 10/11/Linux（Wayland & X11），采用 BYOK 模式接入 Qwen Omni、Gemini Live、OpenAI Realtime、豆包等实时模型，本地引擎内置 llama-server 并可接 Ollama、LM Studio、Lemonade、oMLX。默认只读（M1），写操作需显式 opt-in 与审批窗口，支持 MCP 2.0 互操作、13 个签名技能包、操作审计回放与预算护栏。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 实时语音输入与点击穿透屏幕圈注指导
-- 4 层角色路由（L1 决策/L2 视觉定位/L3 规划/语音）+ 5 后端本地引擎
-- M1 默认只读，写操作需隔离审批窗口的显式确认
-- MCP 2.0 (stdio + loopback HTTP/SSE) 与 13 个官方签名视觉技能
+- BYOK 接入多厂商实时模型 + 5 后端本地引擎（Ollama/LM Studio/Lemonade/oMLX）
+- M1 只读默认与 S01–S32 安全矩阵，写操作独立审批窗口
+- MCP 2.0（stdio + loopback HTTP/SSE）与 LIFO ActionJournal 撤销
+- 13 个 Ed25519 签名的只读视觉技能包，8 种界面语言
 
 ## 适用场景
 
-- 让我自己带 API key 或本地模型在桌面获得实时操作指导
-- 让 AI 代替我执行桌面操作，但保持只读默认和逐步审批
-- 在离线沙盒里无 key 试用圈注与验证功能
+- 屏幕上实时圈注并语音指导我完成桌面操作
+- 让 AI 代理以只读模式先观察再代我操作电脑
+- 无 API key 时用本地模型零成本体验桌面辅导
+- 通过 MCP 把桌面代理接入其他 agent 工具链
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Open-source, cross-platform Skydive alternative — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; 
-> L34: If you like the live screen-annotation and voice-guided desktop workflow pioneered by **OpenAI Skydive**, but need 
+> L3:  Dive Makeup — Open-source cross-platform Skydive alternative, real-time visual desktop tutor and controllable AI Co
+> L40: |**Models &amp; Pricing**|Locked to ChatGPT Pro / Business Premium|**4-Tier BYOK Model Studio + 5-Backend Local Eng
 > L42: |**Default Permissions**|High-privilege desktop automation|**M1 Read-Only by Default** (zero OS write packages link
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0e8320a6fd05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eed576617484` · [字段定义](../../DATASET.md)*

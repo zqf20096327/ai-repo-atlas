@@ -2,9 +2,9 @@
 
 ⭐ 148 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
-**终端 AI 编程 agent 的 Go 单二进制运行时**
+**Go 单二进制终端 coding agent 运行时：多 agent 协作与会话管理**
 
-用 Go 编写的终端 agent 运行时，单一原生二进制，无需 Node.js 或 Python。提供系统提示词、persona、skills、tools 等机制来塑造 agent 行为，支持子代理并行与跨会话 /group 消息，可配置执行权限并查看模型上下文与工具调用。README 给出 Homebrew、安装脚本、PowerShell、go install 及源码构建五种安装途径，支持交互、一次性、管道打印等运行模式。
+以单个原生 Go 二进制发布的终端 agent harness：模型无关，通过系统提示、persona、skills 与 tools 提供一致的 agent 行为配置接口。支持子 agent 并行、跨会话 /group 消息、san desk 多会话控制台，可配置执行权限并检查模型上下文与工具调用。无需 Node.js/Python，运行 san 后选择模型并填入 API key 即可交互、one-shot、管道输出或恢复历史会话。README 提供与 Claude Code 的资源占用与 harness 上下文开销基准数据。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单一原生 Go 二进制，无 Node.js/Python 依赖
-- 通过 system prompts、personas、skills、tools 定制 agent 行为
-- 子代理并行与跨会话 /group 消息协调
-- 可配置执行权限并检视模型上下文与工具调用
+- 单原生 Go 二进制，无 Node.js/Python 依赖
+- 子 agent、跨会话 /group 消息与 san desk 多会话控制
+- 可配置执行权限，检查模型上下文与工具调用
+- 交互、one-shot、print 管道模式与会话恢复
 
 ## 适用场景
 
-- 在终端里与所选模型进行交互式 agent 会话
-- 通过管道模式（san -p）在脚本中调用 agent
-- 在本地检视并控制 agent 的工具调用与上下文
-- 按 persona/skills 扩展自定义 agent 行为
+- 在终端用 CLI agent 完成代码解释与编码任务
+- 用多会话控制台并行管理多个 agent 会话
+- 在资源受限环境下运行低开销的编码助手
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: - **Small and fast** — A single native Go binary with minimal context overhead. No Node.js or Python required.
 > L25: - **A less opinionated harness** — A model-agnostic runtime with a consistent interface for shaping agent behavior 
-> L91: san                          # interactive
+> L26: - **Multi-agent coordination** — Subagents, cross-session `/group` messaging, and `san desk` for AI-assisted multi-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `64a7f74350fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ef3f9142a1e7` · [字段定义](../../DATASET.md)*

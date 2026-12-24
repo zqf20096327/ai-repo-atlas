@@ -2,9 +2,9 @@
 
 ⭐ 581 · C# · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
 
-**为 .NET 开发者提供嵌入式多范式 ACID NoSQL 存储**
+**面向 .NET 开发者的嵌入式多范式 NoSQL 数据库**
 
-用 C# 编写的嵌入式多范式数据库管理系统，涵盖键值存储、对象存储、全文/多参数搜索、向量相似度搜索与聚类（基于 HNSW 图）。多线程、事务性、ACID 兼容，采用 Liana-Trie 索引，无需整理碎片。运行于 .NET5+/.NET Framework/.NET Core/.NET Standard/Xamarin/UWP/UNITY 等平台，覆盖服务器、桌面、移动与物联网设备，通过 NuGet 分发，文档提供 PDF/HTML 与面向 LLM Agent 的 markdown 版本。
+用 C# 编写的嵌入式数据库管理系统，提供键值存储、对象存储、全文/部分文本检索、多参数检索、向量相似度检索与聚类（基于 HNSW 与 TurboQuant 压缩）。支持 ACID 事务、多线程、增量备份、嵌套表，运行于 .NET5+/.NET Framework/.NET Core/Xamarin/UWP/UNITY 等平台，覆盖服务器、桌面、移动与 IoT 设备。通过 NuGet 分发，DLL 带数字签名与防篡改保护。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 嵌入式 .NET 程序集，不依赖其他库，跨 Linux/Windows/OS X/Android/iOS
-- 集成向量数据库层、相似度搜索引擎与聚类（HNSW + TurboQuant 压缩）
-- 多线程 ACID 事务、增量备份、Raft.NET 高可用
-- 提供 DBreeze_skill.md 供 LLM Agent 使用
+- 嵌入式 .NET 程序集，不依赖其他库
+- ACID 事务、多线程、死锁解决机制
+- 内置向量数据库层/相似度检索/聚类（HNSW + TurboQuant）
+- 提供 LLM Agents 文档（DBreeze_skill.md）
 
 ## 适用场景
 
-- 在 .NET 应用中嵌入键值/对象存储而无需独立数据库服务
-- 需要带向量相似度搜索的本地数据层
-- 移动端（Xamarin/Unity）与物联网设备的本地持久化
+- 在 .NET 应用中嵌入键值/对象数据存储
+- 为应用增加全文检索与向量相似度检索能力
+- 在 Android/iOS/UNITY 等平台做本地数据管理
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L11: DBreeze Database is a professional, open-source, multi-paradigm (embedded Key-Value store, objects, NoSql, text sea
+> L13: .NET5> / .NET Framework 3.5> / Xamarin MONO Android iOS / .NET Core 1.0> / .NET Standard 1.6> / Universal Windows P
 > L60: - Integrated Vector Database Layer / Similarity Search Engine / Clustering, based on HNSW Graphs and TurboQuant vec
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `da203b93181f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a5e5e9640a8f` · [字段定义](../../DATASET.md)*

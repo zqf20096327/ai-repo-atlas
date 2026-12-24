@@ -2,9 +2,9 @@
 
 ⭐ 1,520 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cookiy-ai/user-research-skill) · [官网](https://cookiy.ai) · 组织维护
 
-**给 AI agent 装的用户研究技能：规划访谈/调研并综合报告**
+**让 AI agent 直接开展用户研究的技能：访谈、调研、招募**
 
-以 MIT 许可发布的 agent 技能，安装在 Claude Code/Codex/Cursor 等 AI agent 平台内使用。离线能力包括生成研究计划、筛选问卷、访谈提纲，以及对访谈转录执行五阶段综合管线，产出带 codebook、persona 与优先级结论的报告；连接官方 Cookiy.ai 平台后可运行带真实或合成参与者的 AI 主持访谈、多语言定量问卷并招募受访者。网页端与 CLI 技能账号互通，研究、参与者与结果同步。
+Cookiy Labs 出品的 MIT 开源技能，安装到 Claude Code/Codex/Cursor 等 agent 中运行定性与定量用户研究：检索 1M Voices 公开访谈库（无需账号或 API key）、生成研究计划与访谈提纲、用 AI 人设做试点访谈、招募真实受访者并主持并行访谈、执行多语言分支问卷并输出可对照录音与逐字稿的研究报告。配合 Cookiy 网页端查看与分享同一研究；真实受访者服务需连接 Cookiy 账号。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生成研究计划、筛选问卷与访谈提纲
-- 五阶段综合管线：转录→主题/persona/优先级结论报告
-- 经 Cookiy.ai 运行 AI 主持访谈与定量问卷并招募受访者
-- 1M Voices 真实访谈检索，无需登录或 API key
+- 检索 1M Voices 公开访谈库，无需登录或 API key
+- 从研究计划、筛选问卷到访谈提纲的设计流程
+- AI 主持真实受访者访谈并生成可溯源的研究报告
+- 支持分支逻辑的多语言定量问卷
 
 ## 适用场景
 
-- 让 agent 分析 20 份访谈转录并生成结构化报告
-- 从零设计流失原因研究方案与访谈提纲
-- 经平台招募受访者并跑 200 人问卷调研
+- 理解用户在引导流程后流失的原因
+- 访谈最近切换开发工具的开发者并获取记录
+- 对 200 名用户做功能满意度调查并按题统计
 
 ## 场景标签
 
-`科研工具` `数据分析` · 领域:效率与自动化
+ · 领域:用户研究/市场调研
 
 ## 证据(README 行号)
 
-> L5: **Cookiy AI User Research Skill** is the open-source, MIT-licensed agent skill powered by the world's first agentic 
-> L39: An AI agent skill that enables any AI platform to **plan, run, and synthesize user research** — both qualitative (i
-> L41: Use it for **general-purpose research** (design research plans, interview guides, synthesize reports), or connect t
+> L39: **User Research by Cookiy Labs** is an open-source, MIT-licensed skill for running **qualitative interviews and qua
+> L43: **Need answers from your own audience?** Connect to Cookiy to put that plan into action. Recruit real participants 
+> L5: Search 1M Voices, a public library of interviews with people around the world. Plan a study, recruit participants, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `72d99779d2e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26e290a4cd28` · [字段定义](../../DATASET.md)*

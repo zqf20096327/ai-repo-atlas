@@ -2,9 +2,9 @@
 
 ⭐ 216 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 个人维护
 
-**免费 LLM API 数据集：95 家供应商免套额度逐条核验溯源**
+**面向开发者的免费层 LLM API 持续核验数据集（98 家）**
 
-持续核验的免费层/试用额度 LLM 及相邻 API（图像、语音、嵌入、rerank、OCR）数据集，共 95 家供应商。每条目标注核验日期并溯源到供应商官方文档，未能确认的标记为社区跟踪。数据存于 data/providers.json，机器可读，另有交互式探索器、按需分类集合（免卡、免手机验证、可商用等）与 /best 打分页面，评分由 npm run repo-docs 自动生成。明确声明不隶属任何供应商。
+持续核验的免费 LLM 及相邻模型 API（图像、语音、嵌入、rerank、OCR）数据集：每条目注明核验日期并溯源到服务商官方文档，无法确认的内容被标记；数据存放于 data/providers.json，机器可读，并经 API 端点（curl freellmapihub.com/api/v1/no-card.json）与交互式探索器访问。按需场景组织集合（无信用卡、商用允许、OpenAI 兼容等），并维护'并不免费'清单澄清 OpenAI、Anthropic、xAI 等的真实计费方式。为社区维护，不隶属任何服务商。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 95 家供应商，每条目标注核验日期并链接供应商官方文档
-- 覆盖文本/语音/嵌入/图像/视觉/OCR/rerank 七类模型 API
-- 机器可读的 providers.json 与公开 API 端点（freellmapihub.com）
-- 维护 Notably NOT free 章节，列出 OpenAI/Anthropic 等无免费 API 层的事实
+- 98 家服务商条目，每条注明核验日期并溯源官方文档
+- 机器可读的 data/providers.json 与公开 JSON API 端点
+- 按需场景生成集合：无卡、无手机验证、商用可用、OpenAI 兼容等
+- 'Notably NOT free' 板块记录 OpenAI/Anthropic/xAI 等的真实计费条款
 
 ## 适用场景
 
-- 为副业项目挑一个免信用卡的 LLM API
-- 找 OpenAI 兼容的免费端点直接换 base_url
-- 确认某家 API 当前是否真的还有免费额度
-- 需要欧洲托管或可商用的免费 API 供应商
+- 为副业项目寻找有免费额度且可长期使用的 LLM API
+- 需要 OpenAI 兼容端点的免费替代后端时快速筛选
+- 确认某服务商 API 是否真的免费及其限制条款
+- 查找免费的嵌入、rerank、语音转写等相邻模型 API
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L7: A continuously-verified dataset of free LLM & AI-model APIs.
 > L10: Every entry is dated and sourced to the provider's own docs, and what we could not confirm is marked. Just what's a
-> L49: > Independent, community-maintained dataset — **not affiliated with, endorsed by, or sponsored by any provider belo
+> L69: That's the shortlist. The full dataset — all 98 providers, every ongoing tier and one-time credit, filterable and m
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c37ab0ebbd78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f4dba8e00afe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 214 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
 
-**为在线特征服务与 LLM 上下文/Agent 记忆提供存储的 Rust 引擎**
+**面向 LLM 上下文与在线特征服务的 Rust 存储引擎**
 
-用 Rust 编写的存储引擎，把在线特征服务与 LLM 上下文作为同等的一等工作负载：提供最新值读取、长序列与高基数聚合、WindowReduce 特征、频控计数器、风控状态，以及对话/记忆的上下文摄取、检索、排序与按 token 预算打包。提供 Python SDK、gRPC 与 HTTP 双监听、Feast 原生 provider 与 HTTP 网关、LMCache/vLLM KV cache 共享 L2 缓存集成。Apache-2.0 许可；向量检索钩子与离线 point-in-time 检索未实现。
+用 Rust 编写的开源存储引擎，将特征服务与 LLM 上下文作为两类一等负载：支持最新值服务、长序列与高基数聚合、WindowReduce 特征、频控、控制状态，以及对话/实体/可复用记忆的检索与按 token 预算的上下文组装。通过原生 Feast provider 接入 Feast 工作流，提供 Python SDK 与 Feast HTTP 网关；支持与 LMCache/vLLM 共享 KV cache。提供 gRPC 与 HTTP 双端口，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Feast 原生 provider 与 HTTP 网关，兼容 feast serve 的 API 契约
-- LLM 上下文与 Agent 记忆：检索、排序、token 预算打包
-- 作为 LMCache/vLLM 的共享 L2 KV cache，跨 worker 复用 KV 块
-- 控制状态、配额、频控与风控决策的原子计数器
+- LLM 上下文与 agent 记忆：检索与 token 预算打包
+- vLLM/LMCache 共享 L2 KV cache，跨 worker 复用 KV 块
+- 原生 Feast provider 与 Feast HTTP 网关转发
+- 控制状态、频控、配额与风险决策能力
 
 ## 适用场景
 
-- 推荐/搜索/广告场景的在线特征读取与物化
-- 为 LLM 应用装配对话记忆与按 token 预算的上下文
-- vLLM 多 worker 间共享复用 prompt KV cache
-- 实现每用户/广告位的曝光频控与风控规则
+- 为推荐/搜索/广告提供在线特征与画像查询
+- 为 LLM 应用管理对话历史并按 token 预算组装上下文
+- vLLM 多 worker 间共享复用 KV cache
+- 广告投放中的频次控制与风控状态管理
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `6cbdd2a20e36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5cc523754244` · [字段定义](../../DATASET.md)*

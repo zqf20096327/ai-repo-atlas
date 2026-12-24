@@ -2,9 +2,9 @@
 
 ⭐ 1,362 · 推送 2026-12-23 · [GitHub](https://github.com/valeman/awesome-conformal-prediction) · [官网](https://conformalprediction.com/awesome/) · 个人维护
 
-**共形预测资源策展清单：论文、教程、书籍与开源库**
+**共形预测教程/论文/书籍/开源库的资源清单**
 
-由 Valery Manokhin 维护的共形预测（conformal prediction）资源聚合清单，收录教程、研究论文、书籍、硕博论文、Python/R/Julia 开源库与可运行示例，覆盖预测区间、分类集合、时间序列预测、异常检测与 LLM 不确定性等主题。条目由作者编辑排序，🔥 标记核心参考，🕒 标记时间序列资源；提供带 NumPy 与 scikit-learn 的入门 notebook 示例。仓库已归档，内容永久迁移至 ConformalPrediction.com/awesome 并在那里持续更新。
+由 Valery Manokhin（PhD）维护的共形预测（conformal prediction）资源清单，收录视频、教程、书籍、论文、博士/硕士论文、文章与 Python/R 开源库，按入门指引、近期研究（覆盖诊断、LLM、视觉/医疗/机器人等）、主题目录组织，并附 NumPy+scikit-learn 的可运行入门示例。仓库已归档，清单迁移至 ConformalPrediction.com/awesome 自动更新并提供 BM25 搜索与审计入口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录论文、教程、书籍、论文集与开源库的共形预测专题清单
-- 覆盖预测区间、分类集合、时间序列、异常检测与 LLM 不确定性
-- 提供 NumPy/scikit-learn 可运行的回归与分类入门 notebook
-- 仓库已归档，条目迁移至外部站点并自动更新
+- 覆盖教程、书籍、论文、学位论文与开源库的多类型共形预测资源
+- 按入门路径、近期研究、LLM 应用等主题组织条目
+- 提供回归/分类可运行 notebook 示例（NumPy + scikit-learn）
+- 仓库已归档，清单迁移至外部站点自动更新
 
 ## 适用场景
 
-- 学习共形预测的入门概念与第一个预测区间实现
-- 查找 LLM/视觉/医疗等场景的不确定性校准研究论文
-- 挑选 Python/R/Julia 的共形预测开源库
+- 查找共形预测的入门教程与核心参考文献
+- 为机器学习模型构建预测区间/预测集时选库
+- 跟踪共形预测在 LLM、医疗、时序等方向的最新论文
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
+> L3: > **Notice — This GitHub Repository Is Archived & Will No Longer Be Updated.**
 > L21: A curated guide to **conformal prediction**, also known as conformal inference. Find tutorials, research papers, Py
-> L47: ## Recent conformal prediction research
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `169344a86572` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `59c7158cc6ba` · [字段定义](../../DATASET.md)*

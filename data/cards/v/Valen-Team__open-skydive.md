@@ -2,9 +2,9 @@
 
 ⭐ 670 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
-**用语音/文字指挥桌面操作的跨平台电脑使用助手**
+**开源跨平台桌面 AI 助手：语音/文本操控桌面并逐步审批**
 
-基于 Electron 的桌面自动化工具，用户以语音或文字下达指令，程序通过截图、视觉模型识别目标，用蓝色虚拟指针在真实桌面上执行点击与滚动。本地内置 Sherpa-ONNX 离线语音识别（英文/中文，134 MB），可选 Whisper 多语言语音包；点击执行带多重审批机制（Smart/Dual 模式、独立位置二次校验、Esc 中断、鼠标接管），可选离线练习画布无需 API key。提供 macOS DMG、Windows EXE、Linux DEB 安装包及 Homebrew/脚本安装方式。
+Electron 桌面应用，按口头或输入的指令在多个应用间查找信息、点击按钮、填写表单。支持离线语音识别（含英语/普通话，可选多语言包）、本地视觉模型（Ollama/LM Studio）或托管模型，提供 Single/Dual 模式、逐步点击审批、Esc 中断与接管机制。提供 macOS/Windows/Linux 安装包、shell/PowerShell/Homebrew 安装脚本，可从源码运行（Node.js 22.12+），并通过 stdio MCP 服务器接入 Claude Code、Codex、Cursor、OpenCode。Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 内置 134 MB Sherpa-ONNX 离线语音识别，支持英文与中文，可选 198 MB Whisper 多语言包
-- 点击审批机制：Dual 模式对自动点击做独立位置二次校验，点击判定不授权打字
-- 48 个离线控制数字、全局按键说话、鼠标移动即时接管等人工控制手段
-- 支持本地 Ollama/LM Studio 视觉模型及多家云端模型连接
+- 离线语音识别（英语/普通话，可选孟加拉语/印地语/波兰语等多语言包）
+- 本地视觉模型支持（Ollama 或 LM Studio）
+- 逐步审批与 Esc 中断/双击退出桌面控制机制
+- 零依赖 stdio MCP 服务器接入 Claude Code/Codex/Cursor/OpenCode
 
 ## 适用场景
 
-- 不动键盘鼠标，用语音让助手在浏览器和系统设置里完成操作
-- 让助手起草邮件或消息回复，每一步危险点击自己确认
-- 无网络或不想泄露隐私时用本地模型和本地语音做离线练习
+- 口述指令让助手在邮件与表单间复制信息
+- 比价后自动填写采购决策表并保存草稿
+- 在无网或无 API key 环境用本地命令练习桌面操作
+- 通过 MCP 让编码代理读取桌面状态并执行操作
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  Steer your real desktop by voice or text, with human control at every critical step. Local speech recognition, blue
-> L21: 1. **Speak or type.** The `134 MB` Apache-2.0 Sherpa-ONNX Zipformer pack transcribes English and Mandarin locally (
+> L5:  Open Skydive is an open-source AI desktop assistant that follows spoken or typed instructions to find information, 
+> L111: - **Local vision.** Run a vision model locally in Ollama or LM Studio, choose **Single**, and keep cloud features 
+> L158: Connect **Claude Code**, **Codex**, **Cursor** or **OpenCode** via the zero-dependency stdio MCP server (`desktop/
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d563685f6e54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f2596ded8b6a` · [字段定义](../../DATASET.md)*

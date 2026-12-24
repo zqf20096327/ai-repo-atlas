@@ -2,9 +2,9 @@
 
 ⭐ 1,768 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mithun50/openclaw-termux) · [官网](https://github.com/mithun50/openclawd-termux#readme) · 个人维护
 
-**在 Android 上运行 OpenClaw AI 网关的 Flutter 应用与 Termux CLI**
+**在 Android 上一键运行 OpenClaw AI 网关的 Flutter 应用**
 
-提供两种方式在 Android 设备上运行 OpenClaw AI 网关：独立 Flutter 应用（内置终端、WebView 仪表盘、一键安装 proot Ubuntu + Node.js 22 + OpenClaw）和 Termux CLI 包（openclawx 命令）。支持配置 9 家 AI 提供商（Anthropic/OpenAI/Gemini/OpenRouter/DeepSeek/Ollama 等）的 API key 与模型选择；应用可作为 node 节点把摄像头、位置、传感器等 9 项 Android 硬件能力（21 条命令）经 WebSocket 暴露给 AI。需 Android 10+，首次安装约下载 500MB；可选安装 Go/Homebrew/OpenSSH 并支持 SSH 远程访问。
+通过 proot 搭建 Ubuntu 环境、安装 Node.js 22 与 OpenClaw 网关，并提供原生 Flutter UI 管理：一键安装（下载约 500MB rootfs + Node.js）、内置终端模拟器、网关启停与健康检查、日志查看、WebView 仪表盘、SSH 远程访问，以及可选安装 Go/Homebrew/OpenSSH。另提供 Termux CLI 包（openclawx）。应用可作为 node 通过 WebSocket 向 AI 暴露 9 类 Android 设备能力（相机、定位、传感器等 21 条命令）。要求 Android 10+、约 500MB 存储空间。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Flutter 应用一键安装 proot Ubuntu + Node.js 22 + OpenClaw，无需 root
-- 9 家 AI 提供商的 API key 与模型配置（含 Ollama/DeepSeek/OpenRouter）
-- 作为 node 暴露 9 项 Android 硬件能力（21 条命令）供 AI 调用
-- Termux CLI 提供 openclawx 命令行与一键安装脚本
+- 一键安装 Ubuntu rootfs + Node.js 22 + OpenClaw，无需 root
+- 9 类设备能力/21 条命令通过 WebSocket node 协议暴露给 AI
+- 11 个 AI 提供商的 API key 配置与模型选择
+- 双形态：Flutter 独立应用与 Termux CLI 包
 
 ## 适用场景
 
-- 在 Android 手机上长期运行 OpenClaw AI 网关
-- 让 AI 调用手机摄像头、位置、传感器等设备能力
-- 通过 SSH 从电脑远程管理手机上的网关环境
+- 在 Android 手机上运行 OpenClaw AI 网关而无需电脑
+- 让 AI 助手调用手机相机、定位、传感器等设备能力
+- 通过 SSH 从同网段电脑访问手机上的 Ubuntu proot 环境
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:AI 基础设施/移动端运行时
 
 ## 证据(README 行号)
 
 > L14: > Run **OpenClaw AI Gateway** on Android - standalone Flutter app with built-in terminal, web dashboard, optional d
-> L46: ## What is OpenClaw?
-> L66: - **AI Providers** - Configure API keys and select models for 9 providers (Anthropic, OpenAI, Google Gemini, OpenRo
+> L48: OpenClaw brings the OpenClaw AI gateway to Android. It sets up a full Ubuntu environment via proot, installs Node.j
+> L66: - **AI Providers** - Configure API keys and select models for 11 providers (Anthropic, OpenAI, Google Gemini, OpenR
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `8cedfc88ec07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `74d88fd296d5` · [字段定义](../../DATASET.md)*

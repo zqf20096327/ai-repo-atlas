@@ -2,9 +2,9 @@
 
 ⭐ 129 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Photoroom/datago) · 组织维护
 
-**给 Python 图像 ML 训练管线的 Rust 并行数据加载器**
+**面向图像 ML 训练的 Rust 实现高性能 Python 数据加载器**
 
-以 Python 模块形式使用的 Rust 数据加载器，在 GIL 之外完成逐样本 IO、jpg/png 解反序列化、可选图像对齐处理与序列化。支持本地文件、WebDataset、HTTP 数据栈（dataroom）与 Zarr（本地/S3）四类数据源，经有界队列由多个 Rust worker 并发供样，图像以 PIL 对象或共享 Rust 存储上的只读 NumPy 视图返回。支持宽高比分桶、裁剪缩放、分布式 rank/world-size 读取、磁盘缓存与取消/超时语义；README 未涉及模型训练或推理本身。
+以 Rust 编写、以 Python 模块使用的 dataloader，在 Python GIL 之外处理逐样本 IO、jpg/png 反序列化、可选视觉处理与序列化。支持本地文件、WebDataset、Zarr（alpha）与 DB（HTTP）四类数据源，经有界队列与多 Rust worker 并发供样，图像以 PIL 对象或共享 Rust 存储上的只读 NumPy 视图返回，覆盖 aspect ratio bucketing、crop/resize 等图像 ML 工作负载需求。面向训练图像模型的机器学习开发者，通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Rust 多 worker 有界队列供样，读取在 GIL 之外进行
-- 图像可输出 PIL 对象或只读 NumPy 视图，并提供 torch 配合说明
-- 四类数据源支持有界缓冲、取消、超时与分布式 rank/world-size 设置
-- 提供 cache_dir/cache_max_bytes 的远程读取磁盘缓存（LRU 淘汰）
+- Rust worker 在 GIL 之外完成 IO 与图像解码，多 worker 并发供样
+- 四类数据源（文件/WebDataset/Zarr/DB）均支持有界缓冲、取消与分布式 rank/world-size 设置
+- 图像可输出为 PIL 对象或共享存储上的只读 NumPy 视图
+- 支持种子化洗牌与磁盘缓存远程读取（LRU 淘汰）
 
 ## 适用场景
 
-- 为图像模型训练构建高吞吐 IterableDataset
-- 从 WebDataset/S3 Zarr 等远程源流式读取训练样本
-- 多机分布式训练中按 rank 切分数据读取
+- 为图像模型训练构建高吞吐数据管道
+- 从 S3 上的 Zarr 数组或 WebDataset 分片流式读取训练样本
+- 多 rank 分布式训练中做确定性洗牌与缓存复用
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ace9b8af6052` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bbd9bce40d70` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 218 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iblai/base) · [官网](https://ibl.ai/join) · 组织维护
 
-**ibl.ai 平台的 vibe coding 开发者工具包：技能脚手架生成 AI 应用**
+**开发者工具包：用 AI 编码代理在 ibl.ai 平台上搭建 AI 应用**
 
-ibl.ai 平台的开发者工具包，以 agent 技能形式分发：在 Claude Code、OpenAI Codex、Cursor 等编码代理中用 npx 安装技能集后，通过斜杠命令从应用描述经 GitHub Spec Kit 生成规格、计划与任务，脚手架出带 SSO 登录、AI 聊天、用户/管理员、自定义数据、记忆、分析、计费的 Next.js 应用（@iblai/iblai-js SDK），并支持部署 URL 与 macOS/Windows/iOS/Android 原生构建。运行依赖托管的 iblai.app 环境，自托管平台代码需另行联系获取许可。
+提供一套 Claude Code 格式的技能包，通过 npx 安装到用户已有的编码代理（Claude Code、OpenAI Codex、Cursor 等）中，按 Spec Kit 流程从应用描述生成规格、计划与任务，脚手架出带 SSO 登录、AI agent 对话、用户/管理员体系、记忆、通知、分析与计费的 Next.js 应用。运行依赖 ibl.ai 托管环境 iblai.app；本地或自托管完整平台代码需另行联系获取许可。技能分界面组件（vibe-*）与 REST 无界面（api-*）两族，共 170 余个。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ibl.ai 平台的开发者工具包，以 agent 技能形式分发：在 Claude C
 
 ## 能力要点
 
-- npx skills add 安装技能到已有编码代理（Claude Code/Codex/Cursor 等）
-- GitHub Spec Kit 流程：描述→规格→计划→任务，逐项审批后生成代码
-- vibe-starter 内置 SSO、agent 聊天、用户/管理区、记忆、分析、计费
-- iblai-vibe-*（UI 组件）与 iblai-api-*（REST 无头）两族技能
+- npx skills add 一条命令为多种编码代理安装技能
+- 每个功能提供界面组件与 REST 无界面两种技能形态
+- 脚手架内置 SSO、agent 对话、记忆、分析、计费
+- 支持构建 macOS/Windows/iOS/Android 应用
 
 ## 适用场景
 
-- 从一句描述快速脚手架带 AI agent 聊天的全栈应用
-- 给已有应用逐步添加 ibl.ai 的登录、记忆、计费等技能
-- 构建并部署跨 macOS/Windows/iOS/Android 的应用
+- 用对话式流程生成带后端的 AI 应用起点工程
+- 在已有应用中按需加入 ibl.ai 的记忆或分析能力
+- 为组织搭建用户可登录并对话 agent 的网站与移动应用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ ibl.ai 平台的开发者工具包，以 agent 技能形式分发：在 Claude C
 
 ## 证据(README 行号)
 
-> L5: Ship AI-powered apps fast — and run the platform behind them. Backend included.
+> L22: > **Note:** This toolkit runs against the hosted `iblai.app` environment. If you'd like a license to the full platf
 > L37: **1. Install the skills** in the agent you already use.
-> L40: npx skills add iblai/base --all        # Claude Code, OpenAI Codex, Cursor, OpenCode, Copilot …
+> L101: Two families in one install: **🖥️ `iblai-vibe-*`** mounts a visual component in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `803d409e4332` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9363eeb92402` · [字段定义](../../DATASET.md)*

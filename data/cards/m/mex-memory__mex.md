@@ -1,10 +1,10 @@
 # mex-memory/mex
 
-⭐ 1,820 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护
+⭐ 1,820 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mex-memory/mex) · [官网](https://mexmemory.com) · 组织维护 · 中文 README
 
-**面向工程团队：把评审修正沉淀为编码代理可用的规则**
+**给工程师及其编码 agent 提供共享项目记忆的 CLI 工具**
 
-以 npm 全局 CLI 形式安装，运行于仓库内并通过 Git 分支共享的团队记忆工具。`mex learn` 读取 GitHub 拉取请求评审历史，提取评审者反复提出的修正并写成规则，逐条要求引用原文证据并匹配今日代码；`mex note` 保存团队笔记，每次对照代码校验，代码变更导致笔记失效时予以扣留。通过 hooks 向每个新的 Claude Code 与 Codex 会话注入仍成立的规则与笔记。需要 Node.js >=22.17、GitHub 仓库、`gh` 登录及 Claude Code 或 Codex。
+MEX 以 CLI 形式安装于代码仓库内，通过 Git 共享团队知识：保存个人笔记或从 PR 评审中提取规则（Deep Analysis），将笔记与文件、符号或脚本绑定并校验其是否仍然成立，过期内容会被扣留或指向当前代码。通过 hooks 在 agent 会话启动、收到提示或调用工具时注入相关指导，并在任务结束前做 Stop 检查以发现遗漏步骤。需要 Node.js >=22.17 与 Claude Code 或 Codex 配合；Deep Analysis 复用用户的 agent 计划额度。0.9 版本尚无 mex share 命令，团队共享需经 mex handoff 提交。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从 PR 评审历史学习规则，逐条要求逐字证据并校验当前代码
-- 笔记带代码校验，代码变化使其失效时自动扣留并告知会话
-- 通过 Git 分支共享团队规则与笔记，PR 审阅后生效
-- mex check / recall 只读无模型调用
+- 将笔记绑定到文件/符号/脚本并校验其是否仍成立，过期则扣留（mex check 本地运行不调用模型）
+- Deep Analysis 从 PR 评审提取规则并与当前代码核对，支持 dry-run 预览与人工审核
+- mex graph 构建代码图，支持 TypeScript/JavaScript/Python/Rust/C#
+- 本地仪表盘展示 agent 收到的上下文与规则来源
 
 ## 适用场景
 
-- 把评审者反复口头纠正的问题固化为代理规则
-- 新成员的 Claude Code/Codex 会话自动获得团队约定
-- 代码变更后防止过时笔记误导代理
-- 推送前用 mex check --diff 校验笔记仍成立
+- 让 Claude Code/Codex 会话自动获得团队的命令与规范指导
+- 从 PR 评审沉淀团队约定并随代码变更自动校验
+- 跨文件追踪某函数定义的调用方以评估改动影响
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Your reviewers have already told your coding agent what to do, in pull-request comments it has never read. MEX Deep 
-> L22: > **MEX 0.9.0-beta.2.1** has two halves. **Deep Learn** (`mex learn`) turns the corrections in your team's past pul
-> L29: Needs Node.js 22.17 or later on Windows, macOS or Linux, plus Claude Code or Codex.
+> L3: **Living project memory for coding agents.**
+> L59: 3. **Bring it into a session.** Hooks can supply relevant guidance at startup, on a prompt or when the agent uses a
+> L161: - **Agent usage.** Deep Analysis uses your Claude Code or Codex plan after approval. It can refresh every 7–14 day
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `4048724cff67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `92b290b39981` · [字段定义](../../DATASET.md)*

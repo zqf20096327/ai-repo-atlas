@@ -2,9 +2,9 @@
 
 ⭐ 184 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/yantrikos/yantrikdb-server) · [官网](https://yantrikdb.com) · 个人维护
 
-**面向 AI agent 的认知记忆数据库：去重、矛盾检测与时间衰减**
+**为 AI agent 提供带遗忘、合并与矛盾检测的记忆数据库**
 
-用 Rust 编写的记忆数据库，提供三种使用形态：嵌入式库（Python/Rust）、MCP 服务器（15 个记忆工具）与 HTTP 集群（HA、Prometheus、静态加密）。核心机制包括可配置半衰期的时间衰减、相似记忆合并、基于关系抽取的矛盾检测、实体图、从记忆模式派生的个性化特征与多信号评分。README 记录了基准修正声明与读性能问题仍然开放的说明。
+用 Rust 编写的认知记忆引擎，以嵌入式库（Python/Rust）、MCP server 或 HTTP 集群三种形式提供。记录的记忆带重要度与半衰期做时间衰减，think() 合并相似片段、检测矛盾（按主语键控的声明，属性类默认关闭），并提供实体图、主动触发器、从记忆模式派生的个性与程序性记忆。默认用本地 SQLite 存储，提供 15 个 MCP 工具；服务器版支持 openraft HA 集群、Prometheus 指标与静态加密。README 含基准修正声明与未修复的写负载下读崩溃问题记录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 时间衰减（可配置半衰期）与记忆合并（think() 整合重复片段）
-- 基于关系抽取的矛盾检测（含已声明的两类限制）
-- 15 个 MCP 工具：remember/recall/think/conflict/procedure 等
-- 2-voter + 1-witness openraft HA 集群与内置 Studio 管理台
+- 记忆时间衰减（可配置半衰期）与相似片段合并（think()）
+- 矛盾检测限定在抽取器可识别的关系上，属性声明需显式开启
+- 15 个 MCP 工具：remember/recall/forget/correct/think/graph 等
+- 服务器版提供 2 选举者+1 见证的 openraft HA 集群与内置 /admin 控制台
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等 MCP 客户端加持久记忆层
-- 多机/多租户共享 agent 记忆的集群部署
-- 替代把记忆全量塞入上下文文件的方案
+- 给 Claude Code/Cursor 等 MCP 客户端接入持久化 agent 记忆
+- 多机或多人共享一个记忆集群
+- 替代把全部记忆塞进 CLAUDE.md 的文件式记忆方案
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L15: YantrikDB is different. It's a **cognitive memory engine** — embed it, run it as a server, or connect via MCP. It t
 > L107: ## Get started in 60 seconds — Claude Code / Cursor / Windsurf
-> L146: ### The 15 MCP tools your agent gets
+> L169: Single Rust binary. HTTP + binary wire protocol. 2-voter + 1-witness HA cluster via Docker Compose or Kubernetes. 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `7171fcb3d7e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `2a7871eb12d7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 388 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lhz56/bento) · [官网](https://takeitapart.app) · 个人维护
 
-**面向学习者的 Mac 应用：粘贴 GitHub 仓库生成可运行的代码讲解课**
+**面向学习者的代码拆解应用：粘贴 GitHub 仓库生成可运行课程**
 
-开源 Electron 桌面应用（另有网页版 /try），输入问题或粘贴 GitHub 仓库链接，由已登录的 AI 生成可运行、逐行解释的课程内容，在本地 WebAssembly 沙箱中执行 Python。功能包括拆解 30 个知名开源项目的架构图、pull request 走读、本地 Git 变更审查（Explain my changes / Check my prompt，可离线）、项目 Follow 订阅等。通过驱动本机已登录的官方 AI CLI（claude/codex/gemini/copilot）或本地模型获取输出，无需 API key 与账号。Mac 为签名正式版，Windows/Linux 为未签名的早期构建。
+开源桌面应用（Electron）与网页版：用户提问后由本机已登录的 AI CLI 生成课程，代码在沙盒中运行并逐行解释。支持粘贴 GitHub 链接生成项目蓝图、走查 pull request、审查本地 Git 改动（部分功能可离线）。不使用 API key 与账号，直接调用用户已有订阅的 Claude/ChatGPT/Gemini/Copilot CLI，或指向 Ollama 等本地模型。提供 MCP 地址供 ChatGPT/Claude 等接入查询公开仓库。Mac 安装包已签名公证，Windows/Linux 为早期构建。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 粘贴 GitHub 链接生成项目蓝图，支持 30 个预拆解知名项目
-- 驱动本机已登录的 Claude/ChatGPT/Gemini/Copilot CLI，无需 API key
-- 本地 Git 变更审查与 prompt 校验，可完全离线工作
-- Python 在 WebAssembly 沙箱运行，桌面版无遥测
+- 问题生成可运行课程：代码运行、动态图示、逐行英文解释
+- 拆解 30 个知名项目并核对真实文件路径，附 34 个算法谜题
+- Explain my changes 本地 Git 改动审查，可离线运行
+- 通过 MCP 地址接入 ChatGPT/Claude/Claude Code/Codex/Cursor 查询公开仓库
 
 ## 适用场景
 
-- 学习真实开源项目的内部结构与工程技巧
-- 审查 AI agent 对本地项目做出的代码改动
-- 为课堂或面试准备可交互运行的算法示例
+- 学习真实开源项目（React、SQLite、Redis 等）的内部结构
+- 让 AI 把算法问题变成可运行、可视化的课程
+- 审查 agent 或同事提交的代码改动并预测行为
+- 无需 API key，用已有 AI 订阅驱动代码学习
 
 ## 场景标签
 
-`教程课程` `代码审查` · 领域:编码与开发
+`教程课程` `代码审查` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5:  A free, open-source app that teaches how real software is built, using the Claude, ChatGPT, Gemini or Copilot plan 
 > L39:  A question typed into Bento becomes a lesson that writes itself, runs its code, and explains every line in plain E
 > L51:  How it works: you ask, the AI already signed in on your Mac writes a lesson, Bento runs it in a sandbox. All on yo
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `761af45c3f75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a1a009bbaf06` · [字段定义](../../DATASET.md)*

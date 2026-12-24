@@ -2,9 +2,9 @@
 
 ⭐ 349 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
-**Rust 原生编码代理 harness：CLI/TUI/桌面 + MCP/ACP/多代理**
+**本地优先的 Rust 编码代理 harness：CLI/TUI/桌面统一引擎**
 
-以单一 Rust 工作区构建的编码代理 harness：一个 daemon 维护 append-only SQLite 事件日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器基于同一日志保持同步。文件写入使用 LINE#HASH 锚点并在变更前自动生成检查点；内置 /swarm 编排（orchestrator/planner/critic/git worktree worker）；自动探测本地 Ollama/LM Studio/llama.cpp/vLLM，或通过 /connect 目录接入云端服务商；附 6 个零凭据内置 MCP preset 与外部 MCP 客户端。安装脚本覆盖 Linux/macOS/Windows，另有 brew/scoop/cargo 与桌面安装包。
+以单一 Rust 工作区编译的原生 coding-agent harness：一个常驻 daemon 持有 append-only SQLite 日志，CLI、Ratatui TUI、Tauri v2 桌面应用、ACP 编辑器客户端与 MCP 服务器基于同一日志保持同步。核心机制包括 LINE#HASH 锚点编辑与自动检查点、内置 /swarm 多代理协调（编排器、规划器、跨族批评者、git worktree 工作者）、330+ 提供商接入（含自动探测本地 Ollama/LM Studio/llama.cpp/vLLM）以及 6 个零凭据内置 MCP 预设。支持 Linux/macOS/Windows 安装脚本与 brew/scoop/cargo。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单一 daemon + append-only SQLite 日志驱动多界面同步
-- LINE#HASH 锚点编辑与自动检查点（声称 57,201 edits/s）
-- 内置 /swarm 多代理协调，含 critic veto 与文件锁
-- 330 个服务商目录，自动探测 Ollama/LM Studio/llama.cpp/vLLM 本地服务
+- 单一 daemon + 事件溯源 SQLite 日志，CLI/TUI/桌面/ACP/MCP 状态同步
+- LINE#HASH 锚点编辑与变更前自动检查点
+- 内置 /swarm 多代理协调（编排器/规划者/批评者/worker，文件锁与批评否决）
+- 6 个零凭据内置 MCP 预设 + stdio/HTTP/SSE 外部 MCP 客户端
 
 ## 适用场景
 
-- 在终端或桌面中以 CLI/TUI 运行编码代理
-- 接入本地或云端 LLM 服务商进行代码编辑任务
-- 用多代理 swarm 在 git worktree 上并行开发
-- 通过 MCP/ACP 与编辑器及其他工具集成
+- 在终端或桌面统一界面运行多模型编码代理
+- 多代理并行任务在 git worktree 上协作并带批评否决
+- 通过 MCP/ACP 与编辑器及工具生态集成
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6f1497e3d42e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7c2073e5fa35` · [字段定义](../../DATASET.md)*

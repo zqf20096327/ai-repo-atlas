@@ -1,10 +1,10 @@
 # hanishrao/collective-ai-tools
 
-⭐ 275 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护 · 中文 README
+⭐ 275 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**面向开发者与研究者的 AI 工具与资源策展目录站点**
+**面向开发者与研究者的策展 AI 工具与资源目录**
 
-collectiveai.tools 是一个开源社区维护的 AI 工具聚合目录，按 3D、农业、应用构建、艺术、音频语音、头像、浏览器、商业等类别组织条目，每条附描述与定价标签（#free/#freemium/#paid/#opensource/#mcp），支持通过标签在站内检索筛选。收录对象包括工具、MCP 服务器、提示词等资源，社区通过 Pull Request 与贡献指南协作扩充条目，仓库提供 license、issues、PR 等 GitHub 徽章与 Product Hunt 页面。
+一个 awesome-list 型开源社区项目，收录按类别（3D、农业、应用构建、艺术、音频与语音、头像、浏览器、商业等）组织的 AI 工具条目，每条附一句话说明与定价标签（#free/#freemium/#paid/#opensource），搜索时可用这些标签过滤。收录对象包括工具、MCP 服务器、提示词、技能与热门仓库；社区通过 Pull Request 与贡献指南协作扩充条目。仓库本身不含可安装运行的产品代码，仅以清单形式提供检索与浏览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ collectiveai.tools 是一个开源社区维护的 AI 工具聚合目录，按 3D
 
 ## 能力要点
 
-- 按类别组织的 AI 工具策展清单，含 3D、农业、App Builder、音频语音等分类
-- 以 #free/#freemium/#paid/#opensource/#mcp 等标签支持检索过滤
-- 收录 MCP 服务器条目并标注接入方式
-- 社区通过 PR 与贡献指南协作维护
+- 按类别组织的策展 AI 工具清单，附定价标签（#free/#freemium/#paid/#opensource）
+- 搜索时用标签过滤条目
+- 收录工具、MCP 服务器、提示词、技能与热门仓库
+- 社区通过 Pull Request 与贡献指南协作维护
 
 ## 适用场景
 
-- 按类别和定价标签筛选 AI 工具
-- 查找特定领域的 MCP 服务器
-- 通过提交 PR 向目录添加新工具
+- 按类别和定价筛选可用的 AI 工具
+- 查找特定领域（如音频转写、3D 生成）的 AI 服务
+- 通过 PR 向目录贡献新的 AI 工具条目
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ collectiveai.tools 是一个开源社区维护的 AI 工具聚合目录，按 3D
 ## 证据(README 行号)
 
 > L5: > Explore a curated selection of AI tools and resources.
-> L25: Use these hashtags in search to filter out the tools
-> L33: ## 3D
+> L31: # Table of Contents
+> L35: - 3DFY - Generate high-quality 3D models, automatically, in certain object categories using text-prompts. `#paid`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c8a013ab7dd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b2c07e21fec1` · [字段定义](../../DATASET.md)*

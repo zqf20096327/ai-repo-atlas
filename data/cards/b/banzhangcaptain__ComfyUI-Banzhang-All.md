@@ -2,9 +2,9 @@
 
 ⭐ 275 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
-**ComfyUI 插件：MiniMax H3 视频生成与剪辑增强**
+**面向视频创作者的 MiniMax H3 ComfyUI 视频生成节点包**
 
-面向 ComfyUI 用户的 MiniMax H3 视频生成自定义节点包，中文界面。核心机制是"三采"工作流，声称在 6GB 显存 GPU 上产出高清视频；功能含多段无缝续接、Director Studio、AI Producer Hub、Omni Model Loader、显存预算管理、换脸、超分与 RIFE 插帧。模型权重与专有引擎不随仓库分发，需按各自许可另行获取，缺失时相关节点不生效。安装方式为放入 ComfyUI/custom_nodes 目录后完整重启。
+中文界面的 ComfyUI 自定义节点包，围绕 MiniMax H3 模型的视频生成，核心是"三采"工作流：分三遍采样以在 6GB 显存显卡上输出高清视频。提供多段无缝续接、Director Studio 导演台、音频驱动与多图驱动一键 MV、SAM3 跟踪多角色换脸、超分与 RIFE 插帧等节点，配套显存预算管理与 WebGL2 实时调色。模型权重不随仓库分发，需按 MiniMax H3 Community License 自行获取。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三采工作流面向 6GB 显存 GPU 的高清视频生成
-- 多段无缝续接与音频/多图驱动一键 MV
-- 换脸、超分、RIFE 插帧、深度估计等视频后处理节点
-- Omni Model Loader 单节点加载 UNet/CLIP/双 VAE，支持 LoRA int8/NF4 量化
+- 三采工作流支持 6GB 显存运行高清视频生成
+- SAM3 跟踪的多角色换脸节点，支持音频驱动模式
+- Omni Model Loader 单节点加载 UNet/CLIP/视频与音频 VAE
+- 提供三个即用工作流 JSON（标准三采/Tela/ACE Music 一键）
 
 ## 适用场景
 
-- 在 ComfyUI 中用 MiniMax H3 生成视频并续接多段内容
-- 音频或多图驱动一键制作 MV
-- 低显存环境下跑三采高清视频生成
-- 对生成视频做换脸、超分与插帧处理
+- 在低显存消费级显卡上跑 MiniMax H3 视频生成
+- 制作多段无缝续接的长视频或音乐 MV
+- 对生成视频做换脸、超分与插帧后处理
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model. Built around the "three-
-> L44: - **MiniMax H3 model weights** (MiniMax H3 Community License, with territory and revenue restrictions), **NVIDIA VF
-> L20: 1. Put this repository into `ComfyUI/custom_nodes/ComfyUI-Banzhang-All`.
+> L7: Includes multi-segment continuation, Director Studio, the AI Producer Hub, pin-frame drift control, VRAM management,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eb8fe0f29cfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5923e28f0f8f` · [字段定义](../../DATASET.md)*

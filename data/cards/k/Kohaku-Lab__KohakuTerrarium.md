@@ -2,9 +2,9 @@
 
 ⭐ 567 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
-**构建与运行 agent 及多 agent 团队的 Python 框架与应用**
+**AI agent 构建框架：内置运行时与工具，组装单/多 agent**
 
-面向需要定制 agent 形态的开发者：框架把控制器循环、工具分发、触发器、子 agent、会话持久化等底层机制统一封装，新 agent 形态通过配置文件加少量自定义模块实现。核心抽象为 creature（六模块独立 agent），由 Terrarium 引擎托管，支持多 agent 图组合、MCP 接入、包市场与管道运算符。提供 CLI、TUI、web 仪表盘与桌面应用，默认鉴权关闭。不适用需要低于 50ms 单次延迟的场景。
+Python 编写的通用 agent 框架，核心抽象是 creature（自带控制器、工具、子 agent、触发器、记忆的独立 agent），由 Terrarium 图运行时托管，上层 Studio 负责目录、会话持久化与 Web/桌面/API 管理界面，可选 Laboratory 层跨机部署。提供 CLI、TUI、Web 仪表盘与桌面应用多种运行面，附带 Python API、包系统与市场、MCP 接入、会话检索与后台上下文压缩。安装器自带 Python，亦支持 pip 与源码安装；官方 agent 包为 kt-biome。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- creature 六模块模型：controller/input/output/tools/triggers/sub-agents
-- 会话持久化与恢复，kt resume 与 SessionReader 离线回放
-- MCP 支持（stdio/streamable-HTTP）与四个元工具控制提示体积
-- CLI、TUI、web 仪表盘、原生桌面应用多运行时界面
+- creature 六模块模型：控制器/输入/输出/工具/触发器/子 agent
+- 内置会话持久化、恢复与可搜索的历史索引
+- MCP 支持（stdio / streamable-HTTP）与包系统及市场
+- CLI、TUI、Web 仪表盘、桌面应用多运行面，支持 Docker/systemd 部署
 
 ## 适用场景
 
-- 用 Python 把 agent 嵌入自己的批处理、机器人或流水线
-- 组合多个 agent 成团队协作完成任务
-- 基于官方 kt-biome 包定制自己的编码 agent
+- 快速定制新形态的 agent 而不重写底层运行时
+- 从自己的 Python 代码驱动 agent 做批处理任务、机器人、流水线
+- 组合多 agent 团队并管理会话与拓扑
+- 部署 Web 仪表盘或桌面端管理 agent 会话
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L45: KohakuTerrarium is a framework for building agents, not another agent.
-> L51: The core abstraction is the **creature**: a standalone agent with its own controller, tools, sub-agents, triggers, 
-> L90: - **Multiple runtime surfaces.** CLI, TUI, web dashboard, and native desktop app out of the box.
+> L51: KohakuTerrarium is a framework for building agents, not another agent.
+> L57: The core abstraction is the **creature**: a standalone agent with its own controller, tools, sub-agents, triggers, 
+> L68: |**Agent**|***kt-biome***, Claude Code, Codex, OpenCode, OpenClaw, Hermes Agent…|***KohakuTerrarium***, smolagents|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `557b5a85f90d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b9c72146b23c` · [字段定义](../../DATASET.md)*

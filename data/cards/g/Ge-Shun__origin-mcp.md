@@ -2,9 +2,9 @@
 
 ⭐ 193 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ge-Shun/origin-mcp) · [官网](https://ge-shun.github.io/origin-mcp/) · 个人维护 · 中文 README
 
-**让 AI 助手通过 MCP 自动化控制 Origin/OriginPro**
+**MCP 服务器：让 AI 助手在 Windows 上自动化操作 Origin/OriginPro**
 
-本地 MCP 服务器，让 AI 助手在 Windows 上控制 Origin/OriginPro 进行数据与图像处理。Origin 内运行经过认证的本地桥接程序，使自动化保持在 UI 线程。功能包括导入/编辑/导出工作表、矩阵、图像数据，创建二维/三维/等高线/统计绘图，运行拟合、信号处理、批处理工作流，以及管理项目、模板与分析操作。依赖已授权的 Origin 安装（当前目标 Origin 2026/2026b，使用其内置 Python），需 Python 3.10+。项目仍处测试阶段。
+本地运行的 Model Context Protocol 服务器，使 AI 助手能够控制 Windows 上的 Origin/OriginPro，用于工作表/矩阵/图像数据的导入、编辑、转换与导出，创建 2D/3D/等高线/统计绘图，并执行拟合、信号处理、统计分析与批量工作流。机制上依赖运行在 Origin 内部的经认证本地 bridge，使自动化保持在 Origin UI 线程。前提条件：Windows、持有许可的 Origin/OriginPro 2026 系列安装、Python 3.10+。项目自述仍处于测试阶段。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 工作表/矩阵/图像数据的导入、编辑、转换与导出
-- 2D/3D/等高线/统计/专业绘图创建与调整
-- 拟合、信号处理、统计、Peak Analyzer 与批处理工作流
-- 桥接仅监听 127.0.0.1，带会话令牌认证与文件访问根目录限制
+- 提供 MCP 服务器对接 AI 助手，控制 Origin/OriginPro
+- 覆盖数据导入导出、多种绘图类型与拟合/信号处理/统计分析
+- bridge 仅监听 127.0.0.1，默认使用每会话 token 认证
+- 提供 status/doctor 诊断命令，支持 --json 输出
 
 ## 适用场景
 
-- 通过 Claude 等 AI 客户端用自然语言驱动 Origin 出图与分析
-- 批量自动化 Origin 数据处理与期刊尺寸 PNG 导出
-- 为团队沉淀可复用的 Origin 模板与分析操作
+- 用 AI 助手生成 Nature 风格的 2D/3D/等高线图
+- 通过对话执行拟合与信号处理等批量分析流程
+- 导出 89/183 mm 期刊规格 PNG 图片
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:科研数据可视化/办公自动化
 
 ## 证据(README 行号)
 
-> L13: `origin-mcp` is a local Model Context Protocol (MCP) server that lets AI
-> L14: assistants control Origin/OriginPro on Windows. An authenticated local bridge
+> L14: `origin-mcp` is a local Model Context Protocol (MCP) server that lets AI
+> L29: You need Windows, a licensed Origin/OriginPro installation, and Python 3.10+
+> L30: for the MCP server. Origin 2026/2026b is the current target family; the bridge
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `af2396d601cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e43d7b8ab356` · [字段定义](../../DATASET.md)*

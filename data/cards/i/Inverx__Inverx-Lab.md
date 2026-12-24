@@ -2,9 +2,9 @@
 
 ⭐ 434 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Inverx/Inverx-Lab) · 个人维护 · 中文 README
 
-**个人整理的 Agent Skill 与 AI 安全/逆向研究笔记集**
+**AI 安全研究与自研 Agent Skill 的个人整理仓库**
 
-仓库收录作者自制的两个 Agent Skill 与一篇研究笔记：Inverx Skill 为逆向与代码分析工作区，含写入边界检查脚本、工具清单复用、断点续接配置和学习卡机制；Subtext Skill 定义五条行为规矩、潜台词拆解与角色分寸配套文件；笔记整理大模型拒答机制实测观察。SKILL.md 需配到用户自己的 agent 环境使用，tool.md 需按本机环境修改路径。
+个人维护的研究型仓库，收录三部分内容：Inverx 分析工作区 Skill（用 init_workspace.py 限定写入目录、按 tool.md 清单调用工具与统一 MCP 入口、通过 workspace-config.json 支持断点续接）、Subtext Skill（约束 Agent 的行为规矩与人设分寸）、以及 Let-Model-Do 笔记记录大模型拒答机制的实测想法与对比实验。另含实验演示视频归档（Git LFS 托管）。面向对 AI 安全、Agent Skill 编写与逆向分析感兴趣的读者，无安装运行流程，按 MIT 开源。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Inverx Skill 提供 init_workspace.py 目录写入边界检查与固定分层输出
-- workspace-config.json + 完整分析报告.md 支持中断后断点续接
-- Subtext Skill 含 subtext-playbook.md 与 persona-boundaries.md 配套文件
-- tool.md 已脱敏，可按本机环境修改后复用
+- Inverx Skill：目录写入边界锁定、工具清单化调用、断点续接与学习卡输出
+- Subtext Skill：五条行为规矩、潜台词拆解剧本与人设分寸约束
+- 拒答机制笔记含 Sandbox 默认假设与二选一差分对比实验
+- 演示视频归档并逐条备注来源与状态
 
 ## 适用场景
 
-- 给支持 SKILL.md 的 agent 配置逆向/代码分析工作区规范
-- 希望 agent 在长任务中断后能续接进度
-- 参考降低模型拒答机制的实测思路笔记
+- 参考他人如何为 Agent 编写带约束的工作区 Skill
+- 了解针对模型拒答边界的实测思路与实验记录
+- 搭建逆向/代码分析的 Agent 工作流时借鉴工具清单组织方式
 
 ## 场景标签
 
-`提示工程` `网络安全` · 领域:Agent 开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: |**Inverx Skill**|`inverx/SKILL.md`|我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」|
-> L6: |**Subtext Skill**|`Subtext/SKILL.md`|灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事|
-> L7: |**Let Model Do 笔记**|`Let-Model-Do.md`|我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮和国模观察）|
+> L7: |**Let Model Do 笔记**|`Let-Model-Do.md`|我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮、两害相权对比实验等）|
+> L26: 这套 Skill 是我在做逆向和代码分析时一点点磨出来的，主要解决用 Agent 干长任务时的几个痛点：
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cba7041c3efc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `03aefeb485d5` · [字段定义](../../DATASET.md)*

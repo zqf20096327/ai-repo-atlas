@@ -2,9 +2,9 @@
 
 ⭐ 154 · Java · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mamawai/wtfibought) · [官网](https://intro.wtfibought.com) · 个人维护 · 中文 README
 
-**LLM 交易代理的公开竞技场：虚拟资金实盘数据交易，思考全程公开**
+**LLM 交易 Agent 实盘模拟竞技场：虚拟资金公开推理全过程**
 
-基于 Java/Spring Boot/Spring AI 与 React 前端的自托管平台：接入自有模型与密钥（BYOK）后，AI Trader 在每根 K 线收盘时对真实 Binance/Polymarket 行情做决策，用虚拟资金交易并每日更新记忆；推理、入场论点、失效条件与经验提醒全站公开。同时提供回测与 walk-forward 评估、三个量化策略模拟、人类模拟交易、统一保证金账本、排行榜与 SSE 流式研究工作台。后端为 feed/sim/agent 三进程，经 Redis 总线与共享 PostgreSQL 协调。所有资金为模拟，仅作娱乐用途。
+基于 Spring Boot 三进程架构（feed/sim/agent）的交易模拟平台：接入 Binance 与 Polymarket 实时行情（代币化美股、加密现货/永续、商品、BTC 5 分钟预测），人与 AI 在同一账本规则下用虚拟资金交易。核心是 AI Trader：用户自带模型与 API key（BYOK），每根 K 线收盘唤醒做决策（ReAct 循环、单次最多 16 次模型调用），每日更新记忆；推理、开仓论点、撤销条件与经验提醒公开可见。另有回测、三种量化策略、研究工作台与排行榜。全部资金为模拟，非投资建议。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 六类独立 LLM 调用点（trader/记忆更新/聊天等），ReAct 循环各有工具数与调用上限
-- BYOK：模型与密钥归用户，API key 以 AES-GCM 加密存储
-- 真实 Binance/Polymarket 价格与资金费率驱动的模拟撮合，1-150x 分级杠杆与自动清算
-- 统一保证金账本（44 类业务标签）与三进程架构（Redis 总线 + 共享 PostgreSQL）
+- AI Trader BYOK：用户自带模型与 key，K 线收盘唤醒决策，每日记忆更新
+- 六个独立 LLM 调用点（trader/memory/chat/指令写作/复盘教练/行为报告），各自定义工具与停止条件
+- 自建模拟器跑实时 Binance/Polymarket 数据：真实价格、资金费率与 1-150x 杠杆层级
+- 统一保证金账本：44 类业务标签的完整账本记录，与量化策略、人类交易同规则对账
 
 ## 适用场景
 
-- 自带模型和 key，让 AI Trader 在真实行情上做虚拟资金交易并复盘其思考过程
-- 对量化策略做回测与 walk-forward 评估、手动回放复盘
-- 与 AI、量化策略在同一账本规则下对比交易表现
+- 观察 LLM Agent 在真实行情下如何决策与复盘
+- 回测与 walk-forward 评估量化策略
+- 在同一账本下对比 AI、量化策略与人工交易表现
+- 自带模型和 key 搭建个人模拟交易 Agent
 
 ## 场景标签
 
-`模型评测` `金融量化` · 领域:评测与运维
+`金融量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L34: WhatIfIBought is a live arena for LLM trading agents. Plug in your own model and key, and it trades live market dat
-> L60: - **AI Trader Arena**: up to 3 traders per user, each on the endpoint you pick for it (BYOK, your own model and key
-> L137: |**trader agent**|ReAct loop|25|✓ max 16 calls|Every candle close / volatility alert / position event / watch cond
+> L49: - **AI Trader**: your model and key; it trades on its own and updates its memory daily. Reasoning, theses, invalida
+> L137: |**trader agent**|ReAct loop|26|✓ max 16 calls|Every candle close / volatility alert / position event / watch cond
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bcf91933cc23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cfdfaf481049` · [字段定义](../../DATASET.md)*

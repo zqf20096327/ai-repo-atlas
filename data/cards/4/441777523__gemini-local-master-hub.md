@@ -2,9 +2,9 @@
 
 ⭐ 198 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/441777523/gemini-local-master-hub) · [官网](https://wool.softsky.site/?sort=new) · 个人维护 · 中文 README
 
-**让 Gemini 等云端 AI 通过 MCP 操控本地电脑的服务**
+**让 Gemini 等云端 AI 通过 MCP 操控本地电脑的工具中枢**
 
-一个本地运行的 MCP 服务器，提供 53 个工具（分 9 组）：文件读写与代码修改（改动验证失败自动回滚）、持久中文终端、浏览器调试与操作、桌面软件控制（含离线识字）、外部 AI 派单等。通过远程 MCP 或 stdio 方式接入 Gemini 网页/桌面/手机端，并为多款云端 AI 提供独立接入链接，附带本机控制面板查看执行状态、权限与审计日志。支持 Windows/macOS/Linux。
+一个部署在本机的 MCP 与 OpenAPI 服务：把 53 个本地工具（文件/代码编辑、持久终端、浏览器控制、桌面操控等）通过远程链接提供给 Gemini 网页/桌面/手机端，也可为 Meta Muse、Claude、ChatGPT 等各开独立入口并单独勾选工具。附带本机可视化控制面板、OAuth/PIN 门禁、目录白名单与改动回滚。支持 npx/stdio 本地模式接入 IDE。提供 Windows/macOS/Linux 支持，无需编译本地组件。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 53 个本地工具按 9 组开关，覆盖文件、终端、浏览器、桌面操控
-- 支持 Gemini 及多款云端 AI 各自独立链接接入，可按链接勾选工具
-- 改动验证失败自动回滚，检查点一键还原
-- 本机控制面板提供实时状态、权限管理与审计日志
+- 53 个本地工具按 9 大功能组组织，支持按客户端单独开关
+- 多客户端独立入口，含 OAuth 2.1 + 一次性 PIN 门禁
+- 内置本机 Mission Control 控制面板（127.0.0.1 回环访问）
+- 反向派单：桌面端 AI 可将任务转发给本地 Gemini 应用
 
 ## 适用场景
 
-- 让网页版 Gemini 读写本地项目文件并运行命令
-- 在浏览器里操作需要登录的网页并请人处理验证码
-- 让云端 AI 把批量改代码等任务派给本机其他 AI 工具
+- 让网页版 Gemini 读写本地项目文件并运行终端命令
+- 多个云端 AI 共用一台电脑时按客户端分配工具权限
+- 在控制面板查看各 AI 的实时操作与审计日志
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `编码 Agent` · 领域:Agent 开发
+`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **让 Gemini 网页版 / 桌面端 / 手机端直接操作你的本地电脑 —— 一键拥有「本机 Antigravity（反重力）级」全能开发与自动化能力**
-> L52: **Gemini Local Master Hub（v2.11.6）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
+> L52: **Gemini Local Master Hub（v2.11.8）** 原生支持 **Windows / macOS / Linux**，装在自己电脑上就能把 **53 个本地工具（9 大功能组）** 安全接进 Gemini，同
 > L98: |**本地 IDE / 桌面端（Cursor / Claude Desktop / VS Code / Antigravity）**|标准本地模式（`--stdio`）|一行命令 `npx -y gemini-local-mast
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `afd1c072626f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8c567a76b128` · [字段定义](../../DATASET.md)*

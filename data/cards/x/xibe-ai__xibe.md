@@ -2,15 +2,15 @@
 
 ⭐ 582 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
 
-**终端里的 AI 结对编程代理工具：单二进制、多模型接入**
+**终端里的 AI 编程 agent 运行框架：接任意模型辅助写代码**
 
-用 C++26 编写、以单个静态二进制分发的终端 agent harness：模型决定做什么，工具调用、沙箱执行、上下文管理与界面由 harness 承担。内置 read/edit/shell/git/test 等 19 个工具、系统级沙箱（seccomp/seatbelt/AppContainer）、本地检索引擎与 Smart Mode 分层路由。支持订阅登录（Claude Pro/Max、ChatGPT、GitHub Copilot、Kimi）、十余家 API key 供应商及本地 Ollama，可作 MCP server 或经 ACP 接入 Zed/JetBrains。
+用 C++ 编写、以单个静态二进制分发的终端 agent harness：模型决定做什么，harness 负责工具调用、沙箱执行、上下文管理与模型路由。用户在项目目录运行 xibe，通过已有订阅（Claude Pro/Max、ChatGPT、GitHub Copilot、Kimi）、API key 或本地 Ollama 接入模型，agent 计划、读写代码、运行测试并修改仓库。默认沙箱隔离 shell 命令并屏蔽凭据文件；本地检索引擎减少上下文体积。安装脚本提供预编译二进制，源码构建需 C++26 工具链。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单个静态二进制分发，Linux/macOS/Windows，启动毫秒级、无 Node/Python 依赖
-- 默认沙箱：凭据文件遮蔽、文件工具限制工作区、网络经代理过滤 LAN 与云元数据
-- Smart Mode 由旗舰模型规划、低价模型执行，支持会话间学习仓库
-- 脚本/CI 模式：--json、--read-only --no-network、Claude Code headless 格式兼容输出
+- 单个静态二进制，启动约 47 ms，无需 Node/Python/Electron
+- 接入已有订阅（Claude Pro/Max、ChatGPT、Copilot、Kimi）、十余家 API key 供应商与本地 Ollama
+- 默认沙箱（seccomp/Landlock/cgroups、seatbelt、AppContainer）并屏蔽凭据文件
+- 提供 CLI 工具集（read/edit/apply_patch/grep/repo_map/git/test 等）并可作为 MCP server 运行
 
 ## 适用场景
 
-- 在终端里让 AI 代理阅读代码库、修复失败测试并运行验证
-- 用已有订阅计划（Claude/ChatGPT/Copilot/Kimi）接入编码代理而无需另购 API key
-- 在无外网服务器上经 SSH 中继运行代理会话
-- 在 CI 中以只读无网络模式运行不可信代码修复任务
+- 在终端里让 agent 修复失败测试并复查改动
+- 复用已有的 Claude/ChatGPT/Copilot 订阅做代码助手
+- 在内网无外网的机器上经 SSH 中继运行 agent
+- 在脚本与 CI 中以 `xibe run` 执行单条提示
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **An agent harness for your terminal.** Ready to type in 47 ms, 21 MB of memory while idle.
 > L35: The model decides what to do; the **harness** is everything around it: the tools it can call, the
-> L115: ### A full tool suite
+> L37: you steer it from. xibe is that harness, written in C++26 and shipped as a single static binary.
+> L43:  a local model through Ollama. Switch mid-thread with `^P` and `^/`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `46cfc4865061` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `015c34e4d476` · [字段定义](../../DATASET.md)*

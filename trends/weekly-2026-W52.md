@@ -1,7 +1,7 @@
 # 周趋势 2026-W52
 
 > 数据窗口:最近 2 天快照(星数序列累积中,窗口将逐日放大至 90 天)。
-> A 层卡片 56900 张,其中 593 张带涨星数据。
+> A 层卡片 56918 张,其中 593 张带涨星数据。
 
 ## 涨星 Top 20
 
@@ -9,7 +9,7 @@
 |---|---|---|---|
 | [morluto/rea](https://github.com/morluto/rea) | 508,801 | +25,460 | 让编码 Agent 本地检查应用与二进制的逆向工程工具集 |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 134,646 | +3,065 | 全本地 AI 语音工作室：克隆、配音、转录、有声书 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,253 | +2,787 | 本地 AI 网关+客户端：让多工具共用免费模型与已有账号额度 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,253 | +2,787 | 本地 AI 网关插件：聚合免费模型额度供多工具共用 |
 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | — | +2,054 | 基于 Claude Code 的本地求职申请框架：评估岗位、定制简历、写求职信 |
 | [storytold/artcraft](https://github.com/storytold/artcraft) | 44,200 | +1,822 | 面向艺术家与电影人的 AI 图像视频创作 IDE |
 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 50,505 | +1,794 | Anthropic 官方维护的 Claude Code 插件市场目录 |
@@ -30,18 +30,18 @@
 
 ## 场景标签分布(Top 12)
 
-- `编码 Agent` ×4548
-- `教程课程` ×3911
-- `AI 助手` ×3465
-- `多智能体` ×3213
-- `模型评测` ×2966
-- `Agent 框架` ×2887
-- `RAG` ×2727
-- `科研工具` ×2592
-- `聊天机器人` ×2503
-- `精选清单` ×2216
-- `图像生成` ×2182
-- `Agent 记忆` ×2172
+- `编码 Agent` ×4547
+- `教程课程` ×3913
+- `AI 助手` ×3478
+- `多智能体` ×3215
+- `模型评测` ×2967
+- `Agent 框架` ×2884
+- `RAG` ×2725
+- `科研工具` ×2590
+- `聊天机器人` ×2499
+- `精选清单` ×2215
+- `图像生成` ×2180
+- `Agent 记忆` ×2176
 
 ## 维护健康分布
 

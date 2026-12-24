@@ -2,9 +2,9 @@
 
 ⭐ 148 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
-**给开发者的开源 Go 编码 agent，覆盖桌面、终端与 Android**
+**面向开发者的 Go 语言开源 AI 编码 Agent，含桌面 GUI 与终端工作区**
 
-Go 编写的开源 AI 编码 agent，提供三种形态：原生桌面 GUI、终端工作区（agent+shell+浏览器分 pane）、通过 JNI 运行同一 Go agent 的原生 Android 应用。内置文件编辑、shell、会话、审批门、OS 沙箱与凭据脱敏；Manager 模式可管理多个 worker 并按仓库施加单一写租约。插件生态含飞书/Lark、Word 等官方 MCP 助手与第三方应用。CLI 安装脚本需要 curl，Windows 不支持该脚本。
+用 Go 实现的 AI 编码 Agent，提供三种形态：原生桌面 GUI、终端 `golder workspace`（Agent + shell + 浏览器同屏分栏、按命名会话运行独立 daemon）、以及通过 JNI 共享同一 Go Agent 的原生 Android 应用。内置文件编辑、shell、会话、审批门控、OS 沙箱与凭据脱敏；会话内 `/swarm` 可委托独立子任务给多个 worker 并共享项目树。扩展侧提供 MCP 助手（飞书/Lark、docx）与第三方 golder-extras 应用生态。安装需 Ghostty 终端配合快速上手流程。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Go 编写的开源 AI 编码 agent，提供三种形态：原生桌面 GUI、终
 
 ## 能力要点
 
-- 终端工作区将 agent、shell、浏览器置于同一分 pane 界面，支持命名会话与分离 daemon
-- Manager 模式审查 worker 产出、分配任务并强制每仓库单一写租约
-- 原生 Android 应用经 JNI 进程内运行 Go agent，含 Keystore 凭据与 GitHub Actions APK 构建
-- /extensions 统一管理 CLI 工具、MCP 服务、RPC 插件与 Skills，均经审批门
+- 原生桌面 GUI：项目/会话导航、流式对话、diff 卡片、审批与浏览器面板
+- 终端工作区同屏运行 Agent、shell 与浏览器，命名会话各自 daemon
+- 会话内 Swarm 多 worker 委派与审批式 review
+- Kotlin/Compose Android 原生应用经 JNI 进程内运行同一 Go Agent
 
 ## 适用场景
 
-- 在终端或桌面以 agent 方式修改代码、运行测试、查看 diff
-- 用 Manager 模式协调多个 agent worker 并行处理任务
-- 在 Android 手机上运行编码 agent 并构建/安装 APK
+- 在终端工作区里让 Agent 改代码并同屏查看 shell 与浏览器
+- 用 /swarm 把独立子任务分派给多个 worker 并逐一审查改动
+- 在 Android 手机上运行 Agent 管理项目、构建并安装 APK
+- 通过 golder-extras 在工作区内使用 Bilibili/网易云/飞书等应用
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Go 编写的开源 AI 编码 agent，提供三种形态：原生桌面 GUI、终
 ## 证据(README 行号)
 
 > L13: Golder is an open-source AI coding agent in Go. This page focuses on what other coding agents do not ship together:
-> L121: - **Native desktop workspace, not a terminal wrapper.** Golder GUI brings projects, sessions, streamed conversatio
-> L124: - **Manager mode.** `golder manager` opens a Manager session and TUI over the workspace control plane: it reviews 
+> L123: - **Terminal workspace with agent, shell and browser in one panel.** `golder workspace` keeps the agent, a shell a
+> L122: - **Native Android app.** Kotlin/Compose runs the shared Go Agent in-process over JNI. Projects, file and Git tool
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `31013f18e6df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c69382596545` · [字段定义](../../DATASET.md)*

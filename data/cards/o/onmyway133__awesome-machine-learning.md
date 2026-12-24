@@ -2,9 +2,9 @@
 
 ⭐ 814 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/onmyway133/awesome-machine-learning) · [官网](https://onmyway133.com) · 个人维护
 
-**面向 Swift/iOS 开发者的机器学习资源策展清单（偏 Core ML）**
+**面向 Swift/iOS 开发者的机器学习资源清单（偏 Core ML）**
 
-由个人维护的机器学习资源清单，以 Apple Core ML 与 Swift 为核心，覆盖模型集合、转换与查看工具（coremltools、onnx-coreml、tf-coreml、Netron 等）、教程文章、示例仓库、课程与面试题，并分章节收录 TensorFlow、Keras、Turi Create、Vision、NLP、Metal、GamePlayKit 及其他框架的相关资源。清单不含安装与运行说明，条目以链接和一句描述为主，供读者按需跳转查阅。
+由个人维护的机器学习资源策展清单，主要收录与 Apple Core ML、Vision、ARKit、Swift 相关的内容，按 Core ML（模型/工具/文章/示例仓库）、TensorFlow、Keras、Turi Create、通用机器学习入门、Metal、NLP、课程等章节组织，条目为指向外部模型、转换工具、教程与课程仓库的链接。覆盖少量其他平台内容作为参考。无安装与运行环节，本身为纯目录型文档。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按 Core ML 模型/工具/文章/仓库等类别组织的资源链接清单
-- 收录模型转换工具（onnx-coreml、tf-coreml、torch2coreml 等）
-- 覆盖 TensorFlow、Keras、Turi Create、Vision、Metal 等多章节
-- 含入门学习路径与面试题资源
+- 按 Core ML/TensorFlow/Keras/Turi Create 等分类组织资源链接
+- 收录 Core ML 模型仓库与格式转换工具（coremltools、onnx-coreml、tf-coreml）
+- 包含 iOS 机器学习教程文章与公开课程链接
 
 ## 适用场景
 
-- iOS/Swift 开发者查找 Core ML 预训练模型与工具
-- 入门机器学习时按清单挑选教程与课程
-- 查找模型格式转换（ONNX/TensorFlow/Keras → CoreML）的资料
+- 寻找可用于 iOS 应用的 Core ML 预训练模型
+- 查找模型转 Core ML 格式的工具
+- 机器学习入门学习资料的检索入口
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L1: # awesome-machine-learning Awesome
 > L15: This will curates things mostly related to Core ML, and Swift. There are related things in other platforms if you w
-> L17: ## Table of contents
+> L21: ### Models :rocket:
+> L48: ### Posts
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bd96432165fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a290ae285857` · [字段定义](../../DATASET.md)*

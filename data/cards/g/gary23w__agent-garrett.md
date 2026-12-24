@@ -2,9 +2,9 @@
 
 ⭐ 125 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
-**桌面 AI agent 应用：本地执行工具，托管模型驱动聊天/定时任务/多 agent**
+**连接托管账号的本地 AI agent 桌面应用**
 
-单一 Zig 程序 `garrett`，在本机启动服务器并打开桌面窗口。聊天可执行 shell 命令与 Python、读写工作目录文件、抓取网页；支持定时任务（按计划运行 prompt）、多 agent 协作（swarms，需 Max plan）、可选浏览器扩展驱动后台标签页。桌面聊天默认使用托管推理并计入额度；`garrett private` 可连接用户自备的本地推理服务器并跳过登录与托管回退。分发覆盖 Windows/macOS/Linux/移动 Web 应用，也可用 Zig 0.16 从源码构建。
+一个 Zig 编写的单程序桌面应用：启动本地服务器并承载桌面窗口，提供可执行 shell 命令、读写文件、抓取网页的聊天，以及定时任务、多 agent 协作的 swarm（需 Max 订阅）和浏览器扩展联动。桌面聊天默认走托管推理并计入订阅额度，也可用 garrett private 命令接入用户自建的本地推理服务器并跳过登录。覆盖 Windows/macOS/Linux/移动 Web 端，本地工具执行在桌面端。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 本地运行工具：shell、Python、文件读写、网页抓取
-- 定时任务与多 agent swarms 协作（swarms 需 Max plan）
-- private 模式接入自备本地推理服务器，跳过登录与历史
-- winget/brew/APT/DNF/Flatpak/AppImage 等多平台安装渠道
+- 聊天可执行本地工具：shell、Python、文件读写、网页抓取
+- 定时任务与多 agent swarm 协作（swarm 需 Max plan）
+- garrett private 模式可接入自建本地推理服务器并跳过登录
+- 可选浏览器扩展用用户自身登录态驱动后台标签页
 
 ## 适用场景
 
-- 让桌面 agent 代为执行本机命令与文件操作
-- 按计划定时运行固定 prompt 任务
+- 在本地电脑上运行能操作文件和命令的 AI 聊天助手
+- 给 prompt 设置定时计划自动执行
 - 多个 agent 协作完成同一目标
-- 用本地推理服务器做不经过托管的私密聊天
+- 通过自建本地模型服务器做隐私优先的对话
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: The Agent Garrett desktop app runs tools on your computer. Regular chats, scheduled tasks and
 > L21: - **Chat.** A chat that can act: it runs shell commands and Python, reads and writes files in its
-> L26: - **Swarms.** Several agents working one goal together. Swarms need the Max plan, and only
-> L47: Models: `cyber-general-1` is the default. In **Settings > Models** you can choose the model for coding,
+> L41: - **Desktop chat uses hosted inference.** Requests count against your allowance and credits.
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `f7cedcc7e3e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fa9fddd3966f` · [字段定义](../../DATASET.md)*

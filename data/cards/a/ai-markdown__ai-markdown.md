@@ -4,7 +4,7 @@
 
 **为 AI 应用渲染流式 Markdown 的 React/Vue 组件库**
 
-面向 AI 聊天界面等应用的 Markdown 渲染库：将累积的回答文本传入单个组件，随新文本到达复用已定块并增量更新未完成部分。支持 GFM、KaTeX 数学公式、脚注与中日韩混排，默认启用增量解析；提供共享引擎与核心包，React、Vue、Mantine 集成，Vue 适配仍在开发中。服务端渲染与构建工具要求 Node.js 22.12+，MIT 许可。
+面向 AI 应用的 Markdown 渲染组件库：将逐步到达的模型回复文本传入单个组件，增量解析并复用已完成的块、只更新未完成部分。支持 GFM、KaTeX 数学公式、脚注与中日韩混排排版，可按需启用语法高亮、Mermaid、光标与平滑显示。提供共享 core/engine 及 React、Mantine 集成包，Vue 适配器在开发中；服务端渲染与构建工具需 Node.js 22.12+。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 增量流式渲染：复用已定块、只更新未完成部分
-- 支持 GFM、KaTeX 数学、脚注与混合 CJK 排版
-- React/Vue/Mantine 多框架适配，核心与引擎框架无关
+- 增量解析流式回复：复用已稳定块、仅更新未完成部分
+- 支持 GFM、KaTeX 公式、脚注与 CJK 混排
+- core/engine 与 React/Vue/Mantine 多包架构
 - 跨独立挂载分区共享脚注与引用定义
 
 ## 适用场景
 
-- 在 AI 聊天应用中流式渲染模型回答
-- 渲染含数学公式与中日韩混排的 Markdown 内容
-- 在 React 与 Vue 项目中复用同一渲染方案
+- AI 聊天界面中流式渲染模型回复
+- 在 React 或 Vue 应用中渲染含公式与代码块的 Markdown
+- 处理长回答分区块挂载时的脚注与引用共享
 
 ## 场景标签
 
- · 领域:前端组件库/AI 应用 UI
+ · 领域:AI 应用前端组件库
 
 ## 证据(README 行号)
 
 > L5: Render a growing Markdown response in **React or Vue**. Pass the accumulated text for each answer to one component. 
-> L58: - **Markdown for AI responses.** Render GFM, KaTeX math, footnotes and mixed CJK text. Add syntax highlighting, Mer
+> L89: |`@ai-markdown/engine`|Markdown parsing, preprocessing, incremental updates and AST transforms|
+> L22: pnpm add @ai-markdown/react @ai-markdown/styles react@^19 react-dom@^19 katex
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `587618b2ed96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c93eb24d8a78` · [字段定义](../../DATASET.md)*

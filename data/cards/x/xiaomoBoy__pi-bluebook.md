@@ -2,9 +2,9 @@
 
 ⭐ 359 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiaomoBoy/pi-bluebook) · [官网](https://pi.xiaomovps.com) · 个人维护 · 中文 README
 
-**中文初学者的 Pi Coding Agent 学习手册**
+**Pi Coding Agent 中文学习手册：从安装到 Agent 工作流的教程网站**
 
-面向中文初学者的非官方 Pi Coding Agent 学习网站（VitePress 构建），内容为 2026 开放学习版：导论、五个模块、14 课、1 篇 Agent Loop 原理和 8 个配套案例，覆盖安装、登录、会话与上下文管理、Skill/Extension/Subagent 扩展及长任务工作流。每课按场景→概念→实操→验收展开，动态信息标注核验日期。网站预览只需 Git、Node.js 22 与 npm，不需要 Pi、模型账号或 API Key；含繁体中文同步与翻译检查脚本。仓库声明与 Pi 官方无隶属关系，MIT 许可。
+非官方的 Pi Coding Agent（终端 Coding Harness）中文学习手册，以 VitePress 网站形式发布。内容按
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 14 课 + 8 个案例的完整学习路径，含 Agent Loop 原理串联
-- macOS 与 Windows Git Bash 双路径安装教学
-- 强调独立验收：不把 Agent 自述完成当作完成
-- 繁体中文版本地同步与 CI 翻译一致性检查
+- 按验收导向组织课程：不把 Agent 自述'完成了'当作完成
+- 同时提供 macOS 与 Windows Git Bash 安装路径
+- 含 Pi Family 四产品路标与 Earendil 官方授权的二十篇中文译文
+- 繁体版本同步脚本与双语一致性 CI 检查
 
 ## 适用场景
 
-- 从零开始安装并上手 Pi Coding Agent
-- 系统学习会话、上下文压缩与扩展机制
-- 查找经 Earendil 授权的 Pi 相关文章中文译文
-- 按版本号检索 Pi 官方 Changelog
+- 中文初学者按路线安装并上手 Pi Coding Agent
+- 为团队整理 Agent 会话、上下文与扩展机制的学习材料
+- 查阅 Pi 版本变更记录与插件选型参考
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # Pi 学习蓝皮书｜Pi Coding Agent 中文学习路线
 > L3: 一本面向中文初学者的非官方 Pi Coding Agent（极简终端 Coding Harness）学习手册。从安装、登录和第一个可验收任务开始，逐步掌握 Session、Context、Skill、Extension、Subage
-> L20: 2026 开放学习版的读者对象、阅读顺序、基本主张和内容边界已经确定；网站仍会持续校订错字、失效命令、链接和核验日期。当前导论、序章、五个模块、14 课、1 篇原理串联和 8 个配套案例，已经形成从理解 Pi、完成第一次任务、管理
-> L55: 本仓库使用 VitePress。预览和修改网站不需要安装 Pi，也不需要模型账号或 API Key。
+> L20: 2026 开放学习版的读者对象、阅读顺序、基本主张和内容边界已经确定；网站采用 **Web 优先持续更新**方式校订错字、失效命令、链接与核验日期（当前基线：**Pi 1.11.0**）。全书以 **Pi CLI（Pi Codin
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `99a8454c41a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f9b2ecc710ca` · [字段定义](../../DATASET.md)*

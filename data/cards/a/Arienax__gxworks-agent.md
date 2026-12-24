@@ -1,10 +1,10 @@
 # Arienax/gxworks-agent
 
-⭐ 132 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护
+⭐ 132 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Arienax/gxworks-agent) · 个人维护 · 中文 README
 
-**给三菱PLC工程师用的MCP服务与AI工程工作台**
+**三菱 PLC 工程工具集：通过 MCP 让模型读写/生成/校验 GX Works 工程**
 
-面向三菱PLC的工程工具包：以MCP stdio服务器接入自有模型，或使用捆绑的Web工作台处理GX Works2/3工程。提供工程对象级读写、Ladder/ST/FBD/SFC的离线解析与编辑、编译诊断、Simulator2/3仿真测试，以及CPU感知的知识检索与确定性语义检查。通过request_key机制支持断线后恢复操作状态，发布包自带Python运行时，无需系统Node.js。
+面向三菱 PLC 工程的 MCP 服务器与 Web 工作台：对 GX Works2（.gxw）与 GX Works3（.gx3）工程提供对象级读写、Ladder/ST/FBD/SFC 离线解析与编辑、编译与冷重开检查、Simulator 回归测试与在线监控，并含 CPU 感知知识、版本化工件与 request_key 任务恢复机制。MCP 模式接入用户自有模型（stdio 服务器），Windows 10/11 x64 提供 ZIP 免安装包；GX Works3 原生操作需本机装 GX Works3，且第三方 COM 授权未经确认。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MCP stdio服务器提供local/service/standalone三种运行模式
-- 离线解析与编辑 .gxw/.gx3 工程，兼容Ladder/ST/FBD/SFC四种语言
-- lint工具检查六种工控模式并报告写冲突与扫描顺序问题
-- 覆盖GX Works3的21款非安全CPU，含Simulator3多步场景测试
+- MCP stdio 服务器接入自有模型，支持 Codex/Claude Desktop/DeepSeek Harness 等客户端
+- GXW/GX3 工程离线解析、跨 POU 编辑与语义检查，无需安装 GX Works2
+- GX Works3 覆盖 21 个可编程非安全 CPU 的 LD/ST 编写、编译与 Simulator3 场景
+- lint_gx3_project 检查六类工业控制模式及写冲突、扫描顺序问题
 
 ## 适用场景
 
-- 让AI通过MCP读写和编辑三菱PLC工程并生成梯形图
-- 对已有GXW/GX3工程做离线语义检查与编译验证
-- 用Simulator2/3做版本回归测试与实时监控
+- 让 AI 助手通过 MCP 读取、编辑并校验现有 GX Works2/3 工程
+- 离线生成与修改梯形图/ST/FBD/SFC 源后导出继续下游工作
+- 用 Simulator 回归测试与断言对保存版本做改后复测
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: GXWorks Agent is an engineering toolkit for Mitsubishi PLCs. Connect your own model over MCP, or use the bundled Web
-> L17: |`GXWorks-Agent-MCP-windows-x64.zip`|Connecting MCP clients such as Codex, Claude Desktop, or DeepSeek Harness|`gxw
-> L44: Launch `GXWorks-Agent-Launcher.exe` from the Full package and select a port. Configure a model under **Settings → M
+> L22: Register the full path to `gxworks-agent-mcp.exe` as a stdio server with `--mode local`. The commands below start t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `7faa514de24c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fe5a5beae3a6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 234 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/damianvtran/local-operator) · [官网](https://local-operator.com) · 个人维护
 
-**在自己机器上运行多 agent 组织的本地运行时**
+**在本机托管与调度协作 AI agent 的开源运行时**
 
-Local Operator 是托管、监督并连接 agent 的本地运行时：单个会话可规划任务、调用工具、浏览与记录状态；组建团队后由 manager 向受限工具的 worker 分派工作，会话间通过 hub/send 互发消息并可定时唤醒续跑。提供桌面应用、Textual 终端 UI、npm 安装的图形端与手机 web relay。接入已有订阅账号（ChatGPT、Claude 等）或 API key，也支持 LM Studio/Ollama/vLLM/llama.cpp 本地服务；写入与执行前需用户批准。MIT 许可，移动原生应用仍在开发中、未上架商店。
+Local Operator 是运行于本机的 agent 运行时：托管、监督并连接多个 agent 会话，支持 manager 委派受工具限制的 subagent、跨仓库会话互发消息、定时唤醒与后台任务持久运行。提供桌面应用、终端 UI（Textual）、手机 Web 中继与浏览器扩展四种入口。登录已有的 ChatGPT/Claude/Kimi 等订阅账号或填 API key 即可使用，也支持 LM Studio/Ollama 等本地服务端；MIT 许可。原生移动 App 尚在开发、未上架。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ Local Operator 是托管、监督并连接 agent 的本地运行时：单个会�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- manager-worker 组织：角色即能力边界（reviewer 无编辑工具），限制跨层级继承
-- 跨会话消息 hub/send，送达双方留回执，仅限本机回环
-- 订阅账号轮换池 + 模型 fallback 链，/usage 显示额度与花费
-- 桌面端含可被 agent 驱动的 Chromium 浏览器面板与文件画布
+- 组织化 agent：subagent 并行、角色工具边界、可嵌套团队
+- 跨会话消息（lop send）与多设备 P2P mesh（lop network）
+- 订阅账号登录与账号轮换池、模型 fallback 链
+- 桌面端浏览器面板、文件画布与命令面板
 
 ## 适用场景
 
-- 在本机组建多 agent 团队并行处理编码、评审类任务
-- 用已有 ChatGPT/Claude 订阅驱动本地 agent 而不另购 API
-- 通过手机 web relay 远程查看并干预家中机器上的会话
-- 多台机器组成 mesh，跨设备移动会话
+- 在个人电脑上组成多 agent 团队分工完成编码/评审任务
+- 让 agent 在后台定时跟进任务、关掉终端后继续运行
+- 通过手机中继远程查看和操控家中机器上的 agent 会话
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: **Local Operator** is the runtime that hosts, supervises and connects your
-> L17: runs on your machine, asks before it writes or executes, draws on the ChatGPT,
-> L235: |LM Studio, Ollama, vLLM, llama.cpp, OpenAI-compatible|`/login`, your own server, optional token (guide)|
+> L18: draws on the ChatGPT, Claude, Kimi, Grok, Z.AI and Qwen subscriptions you
+> L68: and local server (LM Studio, Ollama, vLLM, llama.cpp). After sign-in **Aida**,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `cd6846de4ddf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9f0aca848acd` · [字段定义](../../DATASET.md)*

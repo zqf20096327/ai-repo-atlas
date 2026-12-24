@@ -2,9 +2,9 @@
 
 ⭐ 293 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/william-ricchiuti/OpenCode-goal-plugin) · [官网](https://www.npmjs.com/package/opencode-goal-plugin) · 个人维护
 
-**OpenCode 的 /goal 插件：让 agent 持续运行直到证实目标完成**
+**OpenCode 的 /goal 会话插件：无人值守推进目标并留证**
 
-为 OpenCode 提供会话级 /goal 命令的插件：设定目标后 agent 自动持续运行，需通过独立只读子会话审核员（default-deny，仅 read/glob/grep）批准证据性完成声明后归档，否则默认拒绝。支持多目标与有序序列、轮次/时间/令牌/成本限额、fail-closed 持久化（原子写入、追加式生命周期账本、每会话租约）。同时兼容 OpenCode 1 与 2，经 npm 由 OpenCode 自行加载。注意：OpenCode 2.2.1+ 已内置 /goal，本项目仅维护，不再新增功能。
+为 OpenCode 提供的 /goal 命令插件：设定目标后由 agent 持续工作，直到报告完成声明、阻塞或触及设定的轮次/时间/ token /费用上限；可选开启独立校验器，以只读子会话复查完成声明。工程上采用原子写入、追加式生命周期账本与会话租约实现 fail-closed 持久化。注意：项目处于仅维护模式，OpenCode 2.2.1+ 已内置 /goal；插件在 2.2.1+ 上会接管同名命令，可通过改 commandName 并存。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 独立只读验证子会话，完成声明默认拒绝，需 [audit:approved]
-- fail-closed 持久化：原子写入、追加式生命周期账本、每会话租约
-- 支持多目标队列与有序序列，可配置轮次/分钟/令牌/成本限额
-- 94 项命名回归的变异测试契约（npm run test:mutation）
+- fail-closed 持久化：原子写入、append-only 账本、按会话租约防多进程冲突
+- 可选独立校验器（completionAudit）：只读子会话复查完成声明，默认关闭
+- 可配置轮次、时间、token 与费用上限，支持多目标与有序序列
+- 同一核心适配 OpenCode 1 与 2，支持 Linux/macOS/Windows
 
 ## 适用场景
 
-- 让 OpenCode agent 无人值守长时间运行直至目标有证据地完成
-- 修复失败测试套件并验证通过（demo 提供示例）
-- 需要对目标完成做证据门控审核、防止模型虚报完成的场景
-- 多目标按序自动推进的批量任务
+- 让 OpenCode agent 无人值守完成长时间编码任务并要求给出核查证据
+- 为目标执行设置轮次/时间/成本硬上限
+- 需要独立审计 agent 完成声明的自动化流程
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: A `/goal` command for OpenCode: set an objective, walk away, and the plugin keeps the agent working until it proves 
-> L17: - **Independent verifier.** A goal is archived only after a separate child session, default-deny with `read`, `glob
-> L20: - **One core, two hosts.** OpenCode 1 and OpenCode 2 load the same entrypoint; `src/v2-bridge.js` adapts OpenCode 2
+> L7: A `/goal` command for OpenCode: set an objective, walk away, and the plugin keeps the agent working until it says th
+> L10: > **Maintenance only.** OpenCode ships its own `/goal` as of v2.2.1 (2026-10-29, #59437). On 2.2.1 and later, use t
+> L65: OpenCode installs npm plugins itself from your config, so there is nothing to `npm install`. Add the plugin **with 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c517266832ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5b6163d37b17` · [字段定义](../../DATASET.md)*

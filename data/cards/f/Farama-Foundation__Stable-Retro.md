@@ -2,9 +2,9 @@
 
 ⭐ 1,045 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Farama-Foundation/Stable-Retro) · [官网](https://stable-retro.farama.org/) · 组织维护
 
-**将复古游戏转为 Gymnasium 强化学习环境的库**
+**为强化学习研究者将复古游戏转为 Gymnasium 环境的库**
 
-gym-retro 的延续分支，把经典游戏模拟器封装为 Gymnasium 环境，供强化学习训练与研究使用。支持 Atari、NES、SNES、N64、多代 Sega 主机等 15 类模拟系统，集成超过 1000 个游戏的内存变量、奖励函数与存档点配置。ROM 不随库分发，需用户自行获取并通过导入脚本按校验和引入；提供集成工具用于添加新游戏。附带 PPO 训练示例，配合 Stable-Baselines3 在内置的 Airstriker ROM 上运行。
+gym-retro 的维护分支：将经典电子游戏封装为 Gymnasium 强化学习环境，支持 14 类模拟系统（Atari 2600 至 Dreamcast），集成超过 1000 款游戏。每个游戏整合文件定义内存变量位置、基于变量的奖励函数、回合结束条件与存档状态。提供游戏整合工具供用户添加新 ROM，内置导入脚本按校验和导入 ROM；自带 Airstriker ROM 及 Stable-Baselines3 的 PPO 训练示例。ROM 本体不随库分发，需用户自行获取；部分平台需额外提供 BIOS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ gym-retro 的延续分支，把经典游戏模拟器封装为 Gymnasium 环境�
 
 ## 能力要点
 
-- 15 类模拟系统，跨 Linux/Windows/macOS 平台
-- 集成 1000+ 游戏的奖励函数、内存映射与结束条件
-- 提供新游戏集成工具与导入脚本
-- 内置 PPO 训练示例（16 并行环境）
+- 支持 14 类复古游戏系统的模拟，集成超 1000 款游戏
+- 每个整合定义奖励函数、回合结束条件与内存变量映射
+- 提供游戏整合工具与 ROM 导入脚本以添加新游戏
+- 内置 PPO 训练示例，可保存模型并回放观看
 
 ## 适用场景
 
-- 在复古游戏上训练和评测强化学习智能体
-- 为自有 ROM 制作新的 RL 环境集成
-- 作为游戏类 RL 基准用于论文实验
+- 在复古游戏环境上训练强化学习智能体
+- 将自己拥有的 ROM 整合为 RL 训练环境
+- 用训练好的模型在模拟器中回放对局
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ gym-retro 的延续分支，把经典游戏模拟器封装为 Gymnasium 环境�
 ## 证据(README 行号)
 
 > L9: A fork of gym-retro ('lets you turn classic video games into Gymnasium environments for reinforcement learning') wit
-> L40: Currently over 1000 games are integrated including:
-> L78: ## Train a PPO agent on Airstriker
+> L42: Currently over 1000 games are integrated including:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `569b4496f34a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a210ad26ce6` · [字段定义](../../DATASET.md)*

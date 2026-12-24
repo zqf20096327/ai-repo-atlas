@@ -2,9 +2,9 @@
 
 ⭐ 152 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**无需 ChatGPT 登录的 Android 实时语音操控与虚拟屏 GUI 代理 App**
+**免 ChatGPT 登录的 Android 实时语音与虚拟屏 Agent 客户端**
 
-一款 Android（ARM64 APK）为主的应用，通过任意模型 API 实现实时语音指令驱动的跨应用自动化：在 1–4 个隔离的后台虚拟屏中运行多步任务，主屏不受干扰；支持敏感操作保护、即时停止。内置免费试用额度（BYOK 可换 DeepSeek/Claude/Gemini/Qwen/OpenAI/本地模型），APK 内自带可自编译源码与设备端自构建脚本，另有 Dot 云电脑伴侣。iOS（.ipa）与 HarmonyOS 版本暂不支持虚拟屏任务，仅提供多协议编码/推理功能。
+面向 Android 用户的移动 AI Agent 客户端：提供实时语音交互、1–4 个隔离后台虚拟屏（可在主屏不被干扰时执行跨应用任务）、端侧 Codex CLI、Dot 云端伴侣与内置自编译源码（APK 内含可自行检查、修补与重编译的完整源码）。模型接入采用 BYOK：内置免费试用额度，可切换 DeepSeek、Claude、Gemini、Qwen、OpenAI API、OpenRouter、自定义端点或本地模型，也原生支持 ChatGPT 官方登录。iOS/鸿蒙版暂不支持虚拟屏任务，仅保留低延迟多协议编码与推理。Apache-2.0，README 声明与 OpenAI 无关联。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 后台隔离虚拟屏（1–4 个）运行跨应用任务，主屏不受影响
-- BYOK 多模型接入：DeepSeek/Claude/Gemini/Qwen/OpenAI/本地模型，含内置免费试用额度
-- APK 内置可编译源码与设备端自构建脚本（self-build-on-device.sh）
-- Android/iOS/HarmonyOS 多平台分发，Android 10–17 支持完整虚拟屏引擎
+- Android 10–17 上 1–4 个隔离后台虚拟屏，主屏键入与聊天不受干扰
+- BYOK 多模型接入（DeepSeek/Claude/Gemini/Qwen/OpenAI API/OpenRouter/本地模型），无需 ChatGPT 登录
+- APK 内置 codex-go-source，可在设备上修补并重编译预览 APK
+- Dot 云端伴侣可在云电脑上执行异步任务
 
 ## 适用场景
 
-- 用语音指挥手机在后台自动完成多步跨应用操作
-- 无 ChatGPT 订阅账号时用 DeepSeek 等轻量模型驱动实时语音代理
-- 在手机上运行设备端编码代理并自行编译修改应用
+- 在手机主屏聊天的同时用语音让后台虚拟屏打开抖音等应用执行任务
+- 没有 ChatGPT 订阅账号时用自备 API key 或内置试用额度运行 Agent
+- 让手机上的编码 Agent 检查并优化其自身代码后在设备上重新编译
+- iOS/鸿蒙设备上进行多协议低延迟编码与推理对话
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: **Built for everyone — Skydive-grade real-time mobile voice & background virtual screens WITHOUT requiring an offic
-> L20: > - **No Account Lock-In, True Real-Time Piloting**: Speak naturally, interrupt or redirect anytime, and run contin
-> L93: > **Important Platform Scope**: **iOS and HarmonyOS versions do not support virtual-screen tasks yet (`iOS 和鸿蒙版本暂不支
+> L11: ### **Skydive-grade real-time voice & isolated background virtual screens on Android — works with ANY model, zero C
+> L36:  • Works with ANY model : Start immediately with built-in free trial credit (no concurrency limits), or bring DeepS
+> L87:  An AI coding agent that ships its own full compilable source code inside the APK — so <code>codex go</code> can in
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `520e47dedd23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `245d538ee0f3` · [字段定义](../../DATASET.md)*

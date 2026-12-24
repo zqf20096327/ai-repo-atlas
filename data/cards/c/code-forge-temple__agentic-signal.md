@@ -2,9 +2,9 @@
 
 ⭐ 184 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/code-forge-temple/agentic-signal) · [官网](https://agentic-signal.com) · 个人维护
 
-**面向本地 LLM 用户的可视化 AI 工作流自动化平台**
+**本地 LLM 驱动的可视化 AI 工作流自动化平台**
 
-以拖拽方式构建 AI 工作流的平台，基于 React Flow 节点架构，节点涵盖数据源、AI 处理、RAG、API 请求、表单填写、网页转 Markdown、股票分析、定时器等；AI 能力通过 Ollama 本地运行模型，支持工具调用、JSON schema 结构化输出与对话记忆，无需云依赖。提供 Windows/Linux/macOS 桌面应用与 Web App（含 Docker 选项）。许可为双许可：个人与非商业用途适用 AGPL v3，商业用途需商业许可。
+基于 React Flow 的拖拽式工作流平台，通过节点连接数据源、AI 处理器与输出，实时执行。AI 部分依托 Ollama 本地运行模型，支持工具调用、JSON 结构化输出与对话记忆；内置天气、搜索、Google 服务、表单填写、网页转 Markdown、股票分析等节点，RAG 与 Reddit/Slack/SMS 节点为 PRO 功能。提供桌面应用（Windows/Linux/macOS）与含 Docker 选项的 Web 部署。采用 AGPL v3 与商业许可双许可，商业用途需购买许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- React Flow 拖拽式可视化工作流构建，实时执行与数据流展示
-- Ollama 本地模型集成，支持工具调用、结构化输出与对话记忆
-- 节点类型覆盖 RAG、表单填写、网页转 Markdown、股票分析、Google 服务等
-- 桌面应用与 Web App（含 Docker）两种运行方式
+- 拖拽式可视化工作流构建（React Flow 节点架构）
+- Ollama 集成，本地运行模型，无云依赖
+- 工具调用、结构化输出与跨执行会话记忆
+- 桌面应用与 Web（含 Docker）两种部署方式
 
 ## 适用场景
 
-- 零代码搭建包含本地 LLM 的自动化工作流
-- 隐私敏感场景下在本地运行 AI 流程
-- 通过浏览器自动化读取和提交多步网页表单
-- 聚合天气、搜索、股票等多源数据做分析展示
+- 无代码搭建本地 AI 自动化工作流
+- 隐私优先场景下用本地 LLM 处理文本与数据
+- 通过浏览器自动化读取并填写多步网页表单
+- 整合搜索、天气、Google 服务等 API 到流程中
 
 ## 场景标签
 
-`工作流自动化` `浏览器自动化` `RAG` · 领域:效率与自动化
+`工作流自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: **Visual AI Workflow Automation Platform with Local Agent Intelligence**
-> L38: - **Drag & Drop Interface** - Build workflows visually using React Flow
 > L43: - **Ollama Integration** - Run AI models locally with privacy and control
+> L92: - **Ollama LLMs**: Use local language models for text analysis and generation.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `5bd945ac9e26` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6359ca1644d3` · [字段定义](../../DATASET.md)*

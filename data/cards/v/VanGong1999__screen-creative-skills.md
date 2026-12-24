@@ -2,9 +2,9 @@
 
 ⭐ 565 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VanGong1999/screen-creative-skills) · 个人维护 · 中文 README
 
-**面向影视创作者的 31 个影视创作评估 Agent Skills 集合**
+**给影视创作者的 31 个剧本筛选/分析/创作 Agent Skills 集合**
 
-以 Agent Skills 开放格式（SKILL.md + references/）组织的 31 个技能目录，按小说初筛、故事分析、人物分析、评估筛选、创作策划、剧集拉片、工作流编排、结果处理、工具辅助、知识检索十类划分。每个 skill 为提示词与参考文档目录，供 Claude Code、Cursor、Codex 三类 agent 工具加载调用；提供安装脚本将 skills 软链到对应发现路径，并附结构校验脚本。README 未包含模型权重或代码运行时，本体是可复用的提示资产清单。
+以 Agent Skills 开放格式（SKILL.md + references/）组织的 31 个影视创作技能集合，面向影视创作者、策划师与内容评估师，覆盖小说初筛（4 个）、故事分析（8 个）、人物分析（2 个）、评估筛选（4 个）、创作策划（2 个）、剧集拉片（1 个）、工作流编排（2 个）、结果处理（2 个）、工具辅助与知识检索等类别；支持竖屏短剧、中长剧、长剧/电视剧、电影剧本与 IP 改编五种内容类型，按推荐流程组合调用，通过安装脚本软链到 Claude Code/Cursor/Codex 的 skills 目录使用，附结构校验脚本与依赖说明文档。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 31 个 skill 按十类组织，覆盖小说筛选到剧本评估全流程
-- 标准 Agent Skills 开放格式，Claude Code / Cursor / Codex 三端共用
-- install-skills.sh 脚本一键软链到各平台技能目录
-- 附 validate-skills.py 结构校验（frontmatter、链接、命名）
+- 31 个 Skills 按十类组织，覆盖从小说筛选到剧本评估创作的全流程
+- 遵循 Agent Skills 开放格式，Claude Code / Cursor / Codex 三端共用
+- 编排类 skill 定义子 skill 调用链（如 drama-workflow、plot-workflow）
+- 提供一键软链安装脚本与结构校验脚本 validate-skills.py
 
 ## 适用场景
 
-- 在 Claude Code 中调用 skill 评估小说的短剧改编潜力
-- 批量筛选网文 IP 并生成评估报告
-- 拆解已播剧集的拉片与五元素分析
-- 为剧本创作生成大纲和人物小传
+- 网文平台每日批量筛选小说，评估改编潜力
+- 将小说 IP 改编为竖屏短剧或中长剧剧本并生成大纲与人物小传
+- 拆解已播爆款剧集的拉片与五元素分析
+- IP 采购与项目立项前的剧本质量评估报告生成
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: > 31 个专业 AI Skills，涵盖从小说筛选到剧本创作的全流程能力
-> L320: 本仓库每个 skill 都是标准 Agent Skills 目录（`SKILL.md` + 可选 `references/`），三端可共用。用安装脚本一键软链到对应目录即可（推荐，升级仓库后自动生效）。
+> L9: > 兼容：**Claude Code** · **Cursor** · **Codex**（Agent Skills 开放格式）
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5269c52c157d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ccf9cf8480bc` · [字段定义](../../DATASET.md)*

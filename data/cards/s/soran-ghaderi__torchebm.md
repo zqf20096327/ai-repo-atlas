@@ -2,9 +2,9 @@
 
 ⭐ 120 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/soran-ghaderi/torchebm) · [官网](https://soran-ghaderi.github.io/torchebm/) · 个人维护
 
-**科研与开发者用 PyTorch 生成建模库：EBM/扩散/流匹配可组合组件**
+**科研用 PyTorch 生成建模库：训练 EBM/扩散/流匹配并从噪声采样**
 
-面向科研与深度学习开发者的 PyTorch 库，提供能量模型、扩散、流匹配、平衡与能量匹配训练的可组合原语，分为模型、插值、耦合、损失、采样器、积分器六类组件。内置 CD/分数匹配等训练目标、Langevin/HMC 等采样器、Runge-Kutta/Symplectic 等积分器，配套分级示例并在 CI 中测试，通过 PyPI 安装，MIT 许可。
+基于 PyTorch 的生成建模库，以仿真无关（simulation-free）方式训练并从噪声生成样本。将训练流程拆为模型、插值、配对、目标、采样器、积分器六个可组合组件，覆盖能量模型（EBM）、扩散模型、流匹配、Schödinger bridge 及多种一步生成方法；内置 Langevin、HMC、黎曼流形 HMC 等 MCMC 采样器与 Runge-Kutta/Leapfrog 等数值积分器，支持 CUDA 内核与混合精度。通过 pip 安装，附分层示例目录，MIT 许可，面向生成模型研究者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 7 种训练目标（CD、分数匹配、流匹配、平衡/能量匹配等）
-- 6 种采样器（Langevin、HMC、流形 HMC、FlowSampler 等）与多族数值积分器
-- 插值与最优传输耦合（Sinkhorn/ExactOT）组件
-- CUDA kernel 与混合精度支持，示例经 CI 测试
+- 11 种训练目标（CD、各类 score matching、flow/equilibrium/energy matching 等）可跨模型族复用
+- 8 种采样器与 13 种数值积分器（含自适应步长 Dopri5/Dopri8、辛几何 Leapfrog）
+- 插值与最优传输配对组件（Sinkhorn/ExactOT/Unbalanced 配对）
+- DiT 预设、ClassifierFreeGuidance、ReplayBuffer、CUDA 内核与混合精度
 
 ## 适用场景
 
-- 训练能量模型与扩散/流匹配生成模型
-- 用 MCMC 采样器从能量函数生成样本
-- 复现 CD、分数匹配、流匹配等论文方法
-- 研究最优传输耦合对训练的影响
+- 训练能量模型并用 MCMC 采样器从能量景观生成样本
+- 在统一组件体系下对比不同流匹配/扩散训练目标
+- 用 minibatch 最优传输配对改进流匹配训练
+- 复现 CD、score matching、rectified flow 等已发表方法
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L35: A PyTorch library of composable, GPU-first primitives for energy-based models, diffusion, flow matching, and equili
-> L102: pip install torchebm
+> L29:  Scalable generative modeling in PyTorch
+> L38: Train generative models in PyTorch and generate new samples from noise. Train your first flow or compare training o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `884ff8ee9839` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7fc24ff4f455` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 999 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
 
-**无组件目录的生成式 UI 库：模型按 UI SDK 与 DESIGN.md 写界面**
+**开发者框架：LLM 基于设计文档流式生成实时 UI**
 
-面向前端开发者与 agent 产品构建者的生成式 UI 工具包：模型生成 IUI 标记，渲染器把流式输出转为可交互界面；UI SDK 提供 55 个组件（367 个部件）的行为，模型负责布局、SVG 与 CSS 的形态设计。`parseDesign`/`designToCss` 将 DESIGN.md 设计令牌转为 CSS 变量并注入系统提示，切换 DESIGN.md 即切换主题。提供 `checkMarkup`+`repairMessage` 的输出校验与自动修复回路，支持 React/Vue/Svelte/Solid/Web Components 五种渲染器，附脚手架命令。
+面向前述前端/全栈开发者的生成式 UI 框架：模型按系统提示书写 IUI 标记语言，渲染器将流式输出转为实时界面。UI SDK 提供 55 个组件的行为，DESIGN.md 设计令牌转为 CSS 变量并注入提示词；支持 React/Vue/Svelte/Solid/Web Components 五种渲染器，内置 checkMarkup/repairMessage 的输出校验与自动修复循环。运行需 Node 22+ 与 pnpm，无目录式组件注册，模型自由布局但不执行任意 HTML/JS。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型生成 IUI 标记，渲染器流式转为交互界面，无预建组件目录
-- UI SDK 提供 55 个组件行为，DESIGN.md 令牌同时驱动渲染器与系统提示
-- checkMarkup/repairMessage 服务端校验并自动修复模型输出
-- 同一标记五种框架渲染器：React/Vue/Svelte/Solid/Web Components
+- 模型书写 IUI 标记，渲染器流式转为实时界面，无需组件目录
+- DESIGN.md 令牌转 CSS 变量并进系统提示，换文件即换主题
+- checkMarkup + repairMessage 服务端校验与自动修复循环
+- 同一标记输出到 React/Vue/Svelte/Solid/Web Components 五种渲染器
 
 ## 适用场景
 
-- 为 agent 应用生成可交互的数据面板与工作台界面
-- 在自己的产品中接入模型驱动的动态 UI 渲染
-- 通过 DESIGN.md 让模型按指定设计系统产出界面
+- 让 LLM Agent 在聊天中生成可交互的数据看板与工作台
+- 为产品接入流式生成界面并带输出校验与修复
+- 基于自定义 DESIGN.md 生成符合品牌设计的界面
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L5: Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.
 > L9: The model writes MDX-like markup; the renderer turns that stream into a live interface. UI SDK gives the behavior of
-> L76: Scaffold a Vite + React app that already has the prompt, stream, checker and repair loop:
-> L100: There is a renderer for each framework UI SDK supports. Each takes the same props, and each is installed with the 
+> L86: npm install @open-intelligent-ui/react @open-intelligent-ui/core @ui-sdk/react @ui-sdk/core
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `1a0e1b140c7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e743ce8c25e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,317 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Vincentqyw/image-matching-webui) · [官网](https://huggingface.co/spaces/Realcat/image-matching-webui) · 个人维护
 
-**给研究者的多算法图像关键点匹配 WebUI 工具**
+**集成 40+ 图像匹配算法的 Gradio 工作台与 API**
 
-基于 gradio 的图形界面工具，用户选择两张图片（本地或摄像头）与一种匹配算法，即输出两图关键点匹配结果。内置数十种特征提取与匹配算法（LoFTR、SuperGlue、LightGlue、SIFT 等），部分算法以 git submodule 方式接入第三方仓库；支持 pip 安装、源码部署、Docker 部署、命令行调用与 API 服务模式，模型托管于 Huggingface，并提供扩展自定义特征/匹配器的示例。
+提供交互式 Gradio 工作台、Python SDK 及 FastAPI/Ray Serve REST API，运行和对比 40 余种稀疏、半稠密与稠密图像匹配算法（66+ 预设），涵盖 DISK+LightGlue、SuperPoint+LightGlue、RoMa、LoFTR、MASt3R 等。支持 RANSAC 几何验证与单应/基础矩阵估计、GPU/CPU LRU 模型缓存避免 OOM。可通过 pip、源码或 Docker 安装，要求 Python 3.10–3.12，并提供 CLI 与 Hugging Face 在线 Demo。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 集成数十种已发表的特征匹配算法（LoFTR、SuperGlue、LightGlue、RoMa、SIFT 等）
-- gradio WebUI 选择两张图片即可获得匹配结果，支持摄像头输入
-- 提供 pip 包 imcui、Docker 镜像、CLI 与 API 服务多种运行方式
-- 提供添加自定义特征/匹配器的示例与步骤文档
+- 统一界面运行与对比 40+ 稀疏/半稠密/稠密匹配算法（66+ 预设）
+- Python SDK 与 FastAPI/Ray Serve REST API（/v1/match 等端点）
+- OpenCV/poselib 几何验证、单应估计与 GPU/CPU LRU 模型缓存
+- CLI、Docker Compose 与 Hugging Face ZeroGPU 在线 Demo
 
 ## 适用场景
 
-- 为 SfM/SLAM/位姿估计任务获取两幅图像的关键点对应关系
-- 在网页界面上对比不同匹配算法的输出
-- 接入自己的特征提取器并用统一界面测试
+- 为 SLAM/三维重建挑选合适的图像匹配算法
+- 通过 REST API 批量计算两幅图像的特征点匹配
+- 教学中对比经典 SIFT 与深度学习匹配器的效果
 
 ## 场景标签
 
-`图像视频处理` `科研工具` · 领域:学习与行业
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L14: `Image Matching WebUI (IMCUI)` efficiently matches image pairs using multiple famous image matching algorithms. The
-> L25: The tool currently supports various popular image matching algorithms, namely:
+> L21: **Image Matching WebUI (`imcui`)** provides an interactive Gradio workbench, Python SDK, and FastAPI / Ray Serve RE
+> L24: - **Unified Model Zoo**: Compare sparse pipelines (`DISK + LightGlue`, `SuperPoint + LightGlue`, `ALIKED + LightGlu
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `2a28fe4d38ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `217c22a1621e` · [字段定义](../../DATASET.md)*

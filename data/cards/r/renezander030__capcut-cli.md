@@ -1,16 +1,16 @@
 # renezander030/capcut-cli
 
-⭐ 1,421 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
+⭐ 1,421 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护 · 中文 README
 
-**供编辑者与 LLM agent 直接读写剪映/CapCut 草稿的 CLI**
+**驱动 LLM agent 直接编辑剪映/CapCut 草稿的 CLI**
 
-独立的非官方命令行工具，直接读取本地剪映/CapCut 草稿文件（draft_content.json 等）进行编辑：字幕导入导出、剪辑调速、音量、转场、模板、长视频切短视频等，输出仍可在 CapCut/剪映中打开继续编辑。零依赖、无服务器、JSON 进 JSON 出，无需 CapCut API。提供 CLI、Node 库、JSONL 队列运行器三种使用方式，并可把技能安装进 Claude Code、Codex、Cursor 等 agent。翻译需 ANTHROPIC_API_KEY，caption/翻译等功能为实验性。
+非官方命令行工具：直接读写本地 CapCut/剪映草稿 JSON（draft_content.json/draft_info.json），提供字幕（SRT/VTT 导入导出、云端语音识别）、配音、翻译、剪辑动效、模板、长视频切条为短视频等命令；输出保持可编辑轨道而非扁平导出。可通过 CLI、Node 库、JSONL 队列、Wasm 只读工具四种方式使用，并提供可安装到 Claude Code 等编码 agent 的技能与插件。依赖 Node ≥ 18，无 API/服务器需求。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 直接读写本地草稿 JSON，无需 API、MCP 服务器或上传（caption --cloud 例外）
-- 一条命令向 Claude Code/Codex/Cursor 等 agent 安装 capcut-edit 技能
-- 支持 CLI、typed Node 库、stdin JSONL 队列（n8n/Make/Coze）三种驱动方式
-- 实验性 Wasm 只读工具：inspect/diff/lint 供 AI 低权限查看草稿
+- 直接读写本地剪映/CapCut 草稿 JSON，无需 API、MCP 服务器或上传
+- 提供 capcut-edit 技能一键安装到 Claude Code/Codex/Cursor 等 agent
+- 命令覆盖字幕、配音、翻译、模板、长视频切条、智能抠像等
+- 实验性 Wasm 只读工具让 AI 检查草稿且无文件系统/网络等能力
 
 ## 适用场景
 
-- 让 AI agent 自动给视频加字幕并生成可继续编辑的剪映草稿
-- 批量把长视频切成带样式的短视频
-- 把 SRT 字幕、TTS 配音、多语言翻译整合进剪映工程
-- 自动化流水线中检查与修复草稿时间线
+- 让 AI agent 以对话方式自动剪辑视频并生成可继续编辑的草稿
+- 批量给长视频加字幕、配音、翻译并切条成短视频
+- 用 JSONL 队列把草稿生成接入 n8n/Make/Coze 自动化流水线
 
 ## 场景标签
 
- · 领域:视频创作/自动化工具
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L15: Open the result in CapCut with every track still editable. capcut-cli works directly on the local draft store: JSON
-> L94: JSON in, JSON out: every command reads and writes the local draft store directly, with no MCP server or HTTP daemon
-> L105: One command installs the `capcut-edit` skill into Claude Code, Codex, Cursor, OpenCode and the other agents the `s
+> L13: **Create and edit real CapCut / JianYing projects from the terminal — or any LLM agent.**
+> L98: JSON in, JSON out: every command reads and writes the local draft store directly, with no MCP server or HTTP daemon
+> L109: One command installs the `capcut-edit` skill into Claude Code, Codex, Cursor, OpenCode and the other agents the `s
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ad0fe0bcd34d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e092524782a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 156 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ifm-ai/xllm) · [官网](https://ifm.ai/) · 组织维护
 
-**长上下文 LLM 预训练框架：分布式训练与数据处理一体化**
+**面向超长上下文 LLM 预训练的分布式训练框架**
 
-xLLM 是基于 PyTorch 的长上下文语言建模训练框架，将分布式训练、在线数据准备、评估与模型导出集成在一个仓库中。支持 dense、MoE、MoVA 架构，提供 FSDP1/FSDP2、数据/模型/上下文并行，内置自定义 CUDA 内核与 FlashAttention 后端，支持 checkpoint 恢复、困惑度与任务评估、Hugging Face 导出，并通过 xBridges 与 vLLM 集成部署。要求 PyTorch ≥ 2.11 与 CUDA ≥ 12.8，从源码构建安装。
+基于 PyTorch 的长上下文语言建模训练框架，将分布式训练、在线数据准备、评估与模型导出整合在单一仓库中。支持 dense、MoE、MoVA 架构，提供 FSDP1/FSDP2、数据/模型/上下文并行等分布式策略，内置并行分词、异步准备、buffered shuffle 与 bestfit packing 的在线数据管线，并支持检查点续训、困惑度与任务评估、Hugging Face 导出。是 MBZUAI IFM 的 K2 Horizon 六个开源模型背后的训练框架，需 PyTorch 2.11+ 与 CUDA 12.8+，原生扩展需从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ xLLM 是基于 PyTorch 的长上下文语言建模训练框架，将分布式训
 
 ## 能力要点
 
-- 支持 dense、MoE、MoVA 模型架构
-- FSDP1/FSDP2 与数据/模型/上下文并行训练
-- 在线数据管线：并行分词、异步准备、buffered shuffle、bestfit packing
-- 自定义 CUDA 内核与 FlashAttention 2/3/4 后端可选
+- FSDP1/FSDP2 与数据/模型/上下文并行的分布式训练
+- dense、MoE、MoVA 架构支持
+- 在线数据管线：并行分词、异步准备、bestfit packing
+- 自定义 CUDA 内核与 FlashAttention 后端，支持 vLLM 部署集成
 
 ## 适用场景
 
-- 预训练长上下文语言模型
-- 在多 GPU 集群上进行分布式训练
-- 训练后将 checkpoint 导出 Hugging Face 并用 vLLM 部署
+- 从文本数据预训练长上下文 Transformer 语言模型
+- 使用 MoE/MoVA 架构进行多 GPU 分布式训练
+- 训练后将检查点导出为 Hugging Face 格式并用 vLLM 部署
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ xLLM 是基于 PyTorch 的长上下文语言建模训练框架，将分布式训
 ## 证据(README 行号)
 
 > L15: xLLM is a PyTorch-based framework for long-context language modeling, with
-> L27: |**Training to deployment**|Checkpoint/resume, perplexity and task evaluation, Hugging Face export, and vLLM integr
-> L40: ### 1. Install xLLM
+> L19: xLLM is the training framework behind K2 Horizon, the family of six open models from the Institute of Foundation Mo
+> L30: |**Distributed training**|FSDP1/FSDP2, data parallelism, model parallelism, and context parallelism.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1759410927ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c6ba2ea968c8` · [字段定义](../../DATASET.md)*

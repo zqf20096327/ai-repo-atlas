@@ -2,9 +2,9 @@
 
 ⭐ 468 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
-**DeepSeek Harness (DSH) 插件生态的策展清单**
+**DeepSeek Harness 生态插件与工具的策展清单**
 
-面向 DeepSeek Harness（DSH，官方 agent 运行时，理念为 Model + Harness = Agent）的生态资源目录，收录插件、技能、MCP 服务器、规则注入层、编排器与 UI 等 10,201 条条目，按 Profiles、Memory、Visualization、Coding、MCP Servers、UI/Clients、Skills 等 18 个类别组织，中英双语。提供可搜索站点（按类别过滤、全文搜索、EN/中文切换），每周自动聚合新增条目；作者可通过添加 #dsh GitHub topic 并提交 PR 收录。Quick Start 给出 npx 启动 Web UI 与 dsh plugin add 安装插件的命令。
+面向 DeepSeek Harness（DSH，`Model + Harness = Agent` 运行时）的社区策展清单，收录插件、技能、MCP 服务器、补丁/配置层、编排器与 UI 等条目（自述 10,201 条），按 Profiles、Memory、MCP Servers、UI/Clients 等类别以独立文件组织，另有可搜索网站支持按类别过滤和中英文切换。提供 DSH Web UI 启动与 `dsh plugin add` 插件安装示例；条目来源包括 DSH 团队负责人在 X 平台推荐系列及 GitHub `#dsh` 主题标签收录的仓库，贡献通过 PR 进行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 10,201 条 DSH 生态条目，按 18 个类别组织，中英双语
-- 提供可搜索站点 dominic789654.github.io/awesome-deepseek-harness
-- 每周自动聚合新增条目（.scripts 脚本生成）
-- 官方团队负责人推荐条目单独标注（Team pick）
+- 收录 DeepSeek Harness 生态 10,201 条插件/技能/MCP/编排器/UI 条目
+- 按 18 个类别组织（Memory、MCP Servers、UI/Clients、Coding 等）
+- 提供可搜索站点，支持类别过滤与 EN/中文切换
+- 以 GitHub `#dsh` topic 作为插件发现与收录机制
 
 ## 适用场景
 
-- 为 DSH 查找记忆管理、搜索、可视化等类别插件
-- 插件作者按 #dsh topic 规范提交收录
-- 浏览 DSH 生态中 MCP 服务器与 UI 客户端资源
+- 为 DSH 运行时查找合适的社区插件或技能
+- 浏览插件市场并一键安装（dshmarket）
+- 为 DSH 插件开发查找参考与升级指南
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: > A curated list of **plugins, skills, MCP servers, patch/profile layers, orchestrators, aggregators & UIs** for **D
 > L15: This list collects the best of that ecosystem. Contributions welcome — see Contributing.
-> L99: _Each category lives in its own file. Edit the file for your language; the catalog and the site are generated from 
+> L101: _Each category lives in its own file. Edit the file for your language; the catalog and the site are generated from
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `c1c9156ab090` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `33ce3c593fac` · [字段定义](../../DATASET.md)*

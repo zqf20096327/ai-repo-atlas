@@ -2,9 +2,9 @@
 
 ⭐ 127 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Mechres/ocak) · [官网](https://ocak.mechres.dev/) · 个人维护
 
-**给消费级 GPU 用户的本地 LLM 推理引擎与 API 服务器**
+**Rust 从零实现的 LLM 推理引擎与 OpenAI/Anthropic 兼容服务器**
 
-用 Rust 从零实现的 LLM 推理引擎与 API 服务器：通过自研 Vulkan 计算内核（可选 HIP 后端、x86-64 CPU 回退）在 GPU 上运行 GGUF 模型，无需 CUDA/ROCm/llama.cpp。提供 OpenAI 与 Anthropic 兼容 API（chat/completions/embeddings/audio、tool calling、流式输出）、内置 Web UI（聊天、模型下载、GPU 监控）、投机解码、KV 量化与长上下文管理。针对消费级 AMD GPU（RX 6700 XT）开发调优，也在 RDNA3 与 NVIDIA 卡上验证。
+以 Rust 从零编写的 LLM 推理引擎与 API 服务器，通过自研 Vulkan 计算内核（可选 HIP 后端、x86-64 CPU 回退）在消费级 GPU 上运行 GGUF 模型，构建与运行均不依赖 CUDA/ROCm/llama.cpp。提供 OpenAI 与 Anthropic 兼容 API、流式输出、工具调用、JSON 模式、最多 8 请求连续批处理、Prometheus 指标、内置 Web UI（聊天/附件/Hugging Face GGUF 下载页）以及投机解码、KV 量化与 MoE 专家显存预算等机制。在 AMD/Intel/NVIDIA 多款显卡与 Linux/Windows 上有验证记录。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 100+ 自研 GLSL 计算着色器，经 Vulkan 驱动，不依赖 CUDA/ROCm/llama.cpp
-- 提供 OpenAI 与 Anthropic 兼容 API，支持 tool calling、JSON mode、连续批处理
-- 投机解码（原生 MTP、DFlash、prompt-lookup）与多级 KV cache 量化
-- 支持 MoE 专家分层放置于 VRAM/GTT/主机内存，12 GB 卡可运行 30-95B 模型
+- 130+ 自研 GLSL 计算着色器经 Vulkan 运行，无需 CUDA/ROCm 构建
+- 支持 Llama/Qwen/Gemma/DeepSeek/gpt-oss 等 20+ 架构 GGUF 模型与 24 种权重量化格式
+- 投机解码（MTP/DFlash/prompt-lookup）与分页 KV 量化支持 12 GB 卡上 531k token 上下文
+- OpenAI/Anthropic 兼容 API、Web UI、Prometheus 指标与空闲模型自动卸载
 
 ## 适用场景
 
-- 在没有 CUDA 的消费级 AMD 显卡上本地运行 GGUF 大模型
-- 给 OpenAI SDK、Open WebUI、Claude Code 等工具接本地模型后端
-- 在 12 GB 显存上跑超显存的 MoE 模型与 50 万级长上下文
-- 本地部署语音识别（Qwen3-ASR）与图像输入多模态模型
+- 在消费级 AMD/NVIDIA 显卡上本地运行大参数 MoE 模型
+- 用 OpenAI SDK、Open WebUI 或 Claude Code 等工具接入本地模型
+- 小显存显卡上跑长上下文对话与文档问答
+- 为本地模型提供兼容 OpenAI/Anthropic 的 API 服务
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **Ocak** (Turkish: *hearth, forge*) is an LLM inference engine and API server written from
-> L7: Open WebUI or Claude Code can use local models directly.
-> L39: - **API server.** OpenAI chat / completions / embeddings / audio, Anthropic Messages (with prompt-cache usage repor
+> L6: CPU fallback. It serves OpenAI- and Anthropic-compatible APIs, so tools like the OpenAI SDKs,
+> L42:  up to 8 requests, Prometheus metrics, a web dashboard and a terminal monitor.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0da556b860fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4260235194c9` · [字段定义](../../DATASET.md)*

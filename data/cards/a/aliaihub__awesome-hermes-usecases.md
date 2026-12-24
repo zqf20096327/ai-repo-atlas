@@ -2,9 +2,9 @@
 
 ⭐ 335 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aliaihub/awesome-hermes-usecases) · 组织维护
 
-**Hermes Agent 真实用例清单：按目标检索工作流与部署指南**
+**Hermes Agent 真实用例策展清单：按目标分类导航工作流**
 
-面向 Nous Research 的 Hermes Agent 编纂的用例策展清单，以主来源佐证。按七个目标类别组织约 51 个工作流条目（商务、编码、内容、个人效率、研究、家庭设备、基础设施安全），每个条目标注格式类型（本地演示/插件/技能/指南/案例等）与验证边界声明；另设 14 条托管与模型提供方配置、11 条界面集成、16 条编排与记忆、6 条可观测性条目，各页面附需求、设置、提示词与来源。
+为 Nous Research 的 Hermes Agent 收录实际工作流、社区项目与部署指南，每条按"想达成的结果"组织，附使用条件、配置、提示与来源链接。条目区分 Local demo/Plugin/Skill/Guide/Case study 等格式，并声明证据与实际执行验证不同、每页标注验证边界。共分六大用例类别（商务、编码、内容、个人效率、研究、家居与基础设施）及托管与模型接入配置指南。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 约 51 个工作流按 7 个目标类别组织，条目标注格式与验证范围
-- 14 条托管与模型提供方配置指南（本地推理、企业网关、云部署）
-- 格式标签区分本地演示、插件、技能、指南、案例研究等类型
-- 公开证据与执行测试分开声明，各页注明验证限制
+- 63 条按目标分类的用例条目，格式标签区分本地示例/插件/指南/案例
+- 每条目附需求、配置、提示与来源，并声明验证边界
+- 托管与模型接入章节覆盖本地推理、企业网关与自托管部署
 
 ## 适用场景
 
-- 为 Hermes Agent 挑选自动化、编码、内容生产等现成工作流
-- 查找本地推理、企业网关、Kubernetes 等托管部署方案
-- 了解社区在智能家居、语音助手等场景的接入方式
+- 为 Hermes Agent 找一个可直接复用的自动化工作流模板
+- 了解企业聊天助手、SRE 事件响应等场景的落地配置方式
+- 按指南将 Hermes 接入本地推理服务器或云网关
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: # Awesome Hermes Agent Use Cases
-> L11: **Practical workflows, community projects, and deployment guides for Hermes Agent.**
 > L13: Browse by the result you want, then open a page for requirements, setup, prompts, and sources. Public evidence and 
+> L49: **Formats:** **Local demo** includes a starter in this repo; **Plugin**, **Skill**, and **Project** link to an impl
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4984aece31a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `71b320b1a426` · [字段定义](../../DATASET.md)*

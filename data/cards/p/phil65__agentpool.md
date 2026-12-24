@@ -2,9 +2,9 @@
 
 ⭐ 209 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/phil65/agentpool) · [官网](https://phil65.github.io/agentpool/) · 个人维护
 
-**用 YAML 统一配置并编排多类 AI agent 的协议桥**
+**为开发者提供 YAML 统一配置与多协议暴露 AI agent 的编排枢纽**
 
-AgentPool 是一个 agent 编排枢纽：用户在单个 YAML 文件中定义异构 agent（基于 PydanticAI 的原生 agent、Claude Code/Codex 等直接集成、外部 ACP agent、AG-UI agent），随后通过 ACP、MCP、AG-UI、OpenCode 或 OpenAI API 兼容服务对外暴露，支持并行 team、顺序 chain、委托与跨 agent 通信。附带 CLI（run/serve-*/watch/history）与 Python API，提供结构化输出、交互存储分析、文件抽象、触发器与流式 TTS。安装方式为 uv tool install（PyPI 发布）。
+AgentPool 是一个 agent 编排枢纽：用户在单个 YAML 文件中定义异构 agent（PydanticAI 原生 agent、Claude Code/Codex 直接集成、外部 ACP agent 如 Goose、AG-UI agent），随后通过 ACP、MCP、AG-UI、A2A、OpenCode 及 OpenAI 兼容 API 等服务器协议统一暴露。支持 team（并行）与 chain（串行）多 agent 协调、agent 间委托、结构化输出、交互存储与分析、文件触发器与流式 TTS。通过 uv tool install 安装，提供 CLI 与 Python API 两种使用方式。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ AgentPool 是一个 agent 编排枢纽：用户在单个 YAML 文件中定义异
 
 ## 能力要点
 
-- 单一 YAML 配置异构 agent 并通过 ACP/MCP/AG-UI/OpenCode 多协议暴露
-- OpenAI API 兼容 serve-api 可作为 drop-in 替换端点
-- agent 间支持并行 team、顺序 chain 与委托协作
-- 交互存储与按模型分组的统计分析 CLI
+- 单一 YAML 文件配置异构 agent（原生/直接集成/外部 ACP/AG-UI）
+- 六种服务器协议暴露：ACP、OpenCode、MCP、AG-UI、A2A、OpenAI 兼容 API
+- team（并行）与 chain（串行）多 agent 协调及相互委托
+- 触发器、存储分析、远程文件操作与流式 TTS
 
 ## 适用场景
 
-- 在 Zed/Toad 等 IDE 中接入多个不同协议的 agent
-- 让多个 agent 组成流水线互相委托协作
-- 把私有 agent 以 OpenAI API 兼容方式提供调用
+- 在 Zed、Toad 等 IDE 中通过 ACP 协议使用自配的 agent
+- 把 Claude Code、Codex、自定义 agent 纳入同一接口统一调度
+- 通过 MCP 将自己的工具暴露给其他 agent
+- 用文件变更、定时计划等触发器驱动 agent 运行
 
 ## 场景标签
 
-`模型网关` `Agent 框架` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `e27ddd26cd74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d55d8f6a4073` · [字段定义](../../DATASET.md)*

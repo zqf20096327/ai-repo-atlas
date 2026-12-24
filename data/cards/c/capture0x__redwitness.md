@@ -2,9 +2,9 @@
 
 ⭐ 197 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/capture0x/redwitness) · [官网](https://github.com/capture0x/redwitness/releases/latest) · 个人维护
 
-**面向 LLM 应用与 Agent 的 AI 渗透测试平台**
+**LLM 应用的 AI 渗透测试平台：测注入越狱与数据泄露**
 
-针对聊天机器人、RAG 管道和 AI Agent 的安全测试平台，覆盖提示注入、越狱、系统提示泄露、数据外泄、工具滥用、记忆投毒与 MCP 服务器审计等攻击面。内置 146 个测试探针并按 OWASP LLM Top 10 组织；每次运行需签署授权范围（scope），由 Governor 强制预算与目标限制；判定由独立的 judge 模型给出，且须经 k-of-n 重放确认并附逐字引用才标记为 verified。Docker Compose 部署，AGPL-3.0 许可，仅限合法授权使用。
+针对聊天机器人、RAG 管道与 AI agent 的安全测试平台：内置 146 个探针覆盖提示注入、越狱、系统提示泄露、跨用户泄露、工具滥用、向量库暴露、模型供应链与 MCP/A2A 审计等类别。每次扫描在签名授权范围内执行，判定由独立 judge 模型完成并须逐字引用回复，发现经 k-of-n 重放确认后标记 verified。结果映射到 OWASP LLM Top 10、MITRE ATLAS、NIST AI RMF，输出 PDF/Word 报告。Docker Compose 一键自托管，无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 146 个内置探针，覆盖 OWASP LLM Top 10 与 MITRE ATLAS 映射
-- 签名 scope + Governor 强制每条请求的授权、时间窗与预算
-- judge 模型逐字引用验证 + k-of-n 重放确认的可复现证据链
-- 146 探针外支持 TXT/JSON/JSONL/CSV/YAML 自带 payload 与可选攻击模型改写
+- 签名授权范围（scope）与 Governor 对每个请求强制限额
+- judge 判定须逐字引用回复，k-of-n 重放确认后才报 verified
+- 146 个内置探针 + 自带 payload（TXT/JSON/JSONL/CSV/YAML）
+- MCP/A2A server 审计与向量库暴露检测，结果映射多安全框架
 
 ## 适用场景
 
-- 上线前对自有的聊天机器人或 RAG 应用做红队测试
-- 审计 Agent 可调用的 MCP 工具与 A2A 卡片是否存在投毒描述
-- 生成面向客户的 PDF/Word 渗透测试报告与 OWASP 合规矩阵
-- 验证防护栏（guardrail）上线后的实际防御效果
+- 上线前对自有 LLM 应用做提示注入与越狱测试
+- 审计 RAG 文档、工具与 agent 是否存在数据外泄路径
+- 对 MCP server 做只读的投毒工具描述检测
+- 生成客户可交付的合规测试报告（OWASP 矩阵）
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: Find prompt injection, jailbreaks, system prompt leaks, data exfiltration and tool abuse in chatbots, RAG pipelines 
-> L67: RedWitness attacks the application around the model, not only the model: the system prompt, RAG documents, tools, a
+> L3:  AI penetration testing platform for LLM applications
+> L44: 1. **You sign a scope.** It says which chatbot or API you may test, which kinds of attack, for how long and how man
+> L87: **Ready to run:** 146 built-in probes: an OWASP LLM Top 10 starter kit, an extended kit with about ten probes per c
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d7a240dd15f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `caf0a2ff6c35` · [字段定义](../../DATASET.md)*

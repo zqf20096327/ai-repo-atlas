@@ -2,9 +2,9 @@
 
 ⭐ 156 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dcostenco/prism-coder) · [官网](https://synalux.ai/prism-mcp) · 个人维护
 
-**为 AI 编码 agent 提供本地持久会话记忆的 MCP 服务器**
+**为 AI 编码代理提供持久本地会话记忆的 MCP 服务器**
 
-Prism Coder 是一个 MCP 服务器，为 Claude Code、Claude Desktop、Cursor、Gemini CLI、Codex 等已有 agent 添加跨会话的项目记忆：交接笔记、会话账本、知识图谱与搜索，`prism connect` 一条命令完成全部主机配置。推理本地优先：自动从已安装的 Ollama/oMLX 模型中按可用内存与上下文选取，计划允许时才回落云端；本地调用受 Synalux 下发的安全策略约束（哈希校验、离线可用），图像请求留在设备上。`prism savings` 以 token 计量本地节省量。记忆与仪表盘免费、无需账号；托管推理需一次免费 Synalux 登录，Pro/Team 为付费订阅。
+Prism Coder 是一个 MCP 服务器，为 Claude Code、Codex、Cursor 等已有 AI 编码代理接入跨会话持久记忆、知识图谱、技能注入与本地模型路由。`prism connect` 一条命令配置多个代理宿主；本地优先推理优先选择已安装的 Ollama/oMLX 模型，按可用内存与上下文决定路由，云端调用受订阅计划与设置约束；`prism savings` 以 token 计量本地替代的云用量。记忆、仪表盘与直接本地模型调用无需账号，托管本地推理需一次 Synalux 免费登录；云同步与团队功能随 Synalux 订阅提供。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Prism Coder 是一个 MCP 服务器，为 Claude Code、Claude Desktop、Cursor�
 
 ## 能力要点
 
-- 多个 agent 共享同一份跨会话记忆，`prism connect` 一键配置 Claude Code、Cursor、Gemini CLI、Codex
-- 本地优先推理：按已装模型、空闲内存与上下文自动选择 Ollama/oMLX 模型，云端仅按计划与设置回落
-- 可审计的节省计量器 `prism savings`，只报 token 量并内联打印假设与低估项
-- BYOM：可选任意 Ollama 模型以 Prism 自身上下文运行，支持代码、聊天与图像
+- 跨会话持久记忆，多个代理共享同一项目记忆与知识图谱
+- 本地优先推理：自动选择 Ollama/oMLX 模型，按空闲内存与上下文路由
+- `prism savings` 以 token 可审计计量本地服务省下的云用量
+- 一条 `prism connect` 配置 Claude Code、Claude Desktop、Cursor、Gemini CLI、Codex
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一项目的长期会话记忆
-- 优先用本地模型服务 agent 请求并计量节省的云端 token
-- 为 agent 按提示内容动态加载技能与规则注入
+- 让多个 AI 编码代理共享并恢复跨会话的项目记忆
+- 长会话压缩后保持项目与对话上下文不丢失
+- 优先用本地模型承接代理请求并统计省下的云 token
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L71: Prism is an MCP server: it adds memory, local model routing and skills to the
-> L95: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
-> L97: **Memory, the dashboard and direct use of local models need no account and no API keys, and work offline.**
+> L72: Prism is an MCP server: it adds memory, local model routing and skills to the
+> L96: Prism Coder is an MCP server that gives Claude, Cursor, and other AI tools long-term memory that survives across se
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `314fff52745b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a0eb1a172b0d` · [字段定义](../../DATASET.md)*

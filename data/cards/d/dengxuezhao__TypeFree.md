@@ -2,9 +2,9 @@
 
 ⭐ 157 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/dengxuezhao/TypeFree) · [官网](https://typefree.xuezhao.space) · 个人维护 · 中文 README
 
-**本地优先的 Android/桌面端输入法：Rime 打字+离线/BYOK AI 语音**
+**本地优先的 Rime 双引擎输入法，带离线语音听写与 BYOK AI**
 
-基于 Kotlin、Jetpack Compose 与 C++ librime 的开源输入法，GPL-3.0，Android 8.0+ 并提供 Windows/macOS 原生桌面端。打字引擎完全离线，内置智能英文、雾凇全拼、九键 T9 与 6 种双拼，支持导入 Rime 方案与自定义词库。AI 部分提供两条路径：内置 sherpa-onnx 离线语音引擎与 llama.cpp 运行本地 Qwen 0.8B 实现断网听写净写；或填写自有 API Key 直连云端服务商实现 0.3s 流式听写、帮写与划词问 AI。另含悬浮语音胶囊、剪贴板工具、扫码 mTLS 手机-电脑协同与主题工坊。官方完整版含 Pro 一次买断模块，另有纯 GPL 源码编译的 foss-libre 版。
+覆盖 Android、Windows、macOS 的开源输入法：librime 1.17.0 中文引擎加独立智能英文引擎，内置雾凇全拼、九键 T9、6 种双拼，支持一键导入 Rime 方案包与词库。AI 部分：独立 :local_ai 进程运行 8 款 sherpa-onnx 离线语音识别模型与微调 Qwen 0.8B 净写模型，断网可用；也可填 DeepSeek、百炼、豆包、Gemini、OpenAI 或内网 Ollama 的 API Key 获得流式听写、帮写与改写。采用 Open-Core：基础打字与离线语音免费，跨端互联、进阶模型等为 Pro 买断。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- C++ librime 1.17.0 双引擎离线打字：智能英文、雾凇全拼、九键 T9、6 种双拼
-- 8 款 sherpa-onnx 离线语音引擎 + llama.cpp 本地 Qwen 0.8B 离线净写
-- BYOK 直连多服务商实现流式听写、帮写与划词问 AI
-- 扫码 mTLS/蓝牙 BLE 手机-电脑协同：无线语音麦、双向剪贴板、拍图 OCR
+- 原生 librime + 智能英文双引擎，全平台离线打字
+- sherpa-onnx 8 款离线识别模型 + Qwen 0.8B 离线净写，免 Key 断网可用
+- BYOK 直连 DeepSeek/Gemini/OpenAI/内网 Ollama 等，约 0.3s 流式听写
+- 手机与 Windows/macOS 局域网 mTLS 直连：无线麦克风、双向剪贴板、拍图 OCR
 
 ## 适用场景
 
-- 在 Android 手机上使用可离线、可装 Rime 方案和自定义词库的输入法
-- 开会或无网环境下用本地模型做语音听写与文字润色
-- 手机与电脑之间免服务器传语音、剪贴板和截图文字
-- 自定义键盘主题、2D 键位配列并离线分享
+- 断网或飞行模式下免费语音输入并自动去口水词
+- 不想用订阅制云输入法、语音不上传服务器的用户
+- 导入五笔、虎码、小鹤音形等 Rime 方案和自建词库
+- 手机当电脑的无线语音麦克风并跨端同步剪贴板
 
 ## 场景标签
 
-`语音识别` `OCR` `AI 写作` · 领域:内容生成
+`语音识别` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7:  本地优先的原生双引擎输入法：高效打字（智能英文 + C++ librime）× 端侧离线 / BYOK AI 语音与写作
-> L42: - **双引擎流畅打字（完全离线）**：原生 C++ `librime 1.17.0 + librime-lua`，开箱内置 **智能英文 QWERTY（滑行/纠错/预测）**、**雾凇全拼**、**原生九键 T9** 与 **6
-> L43: - **零 Key 端侧离线 AI + BYOK 极速语音**：内置 8 款 `sherpa-onnx` 离线语音引擎 + `llama.cpp` 本地 `Qwen 0.8B` 免费净写（断网可用、零 API 费）；也可填自有 A
+> L7:  本地优先的双引擎输入法 × 端侧离线 / 自有 Key AI 语音与写作（Android · Windows · macOS）
+> L52:  原生 C++ `librime 1.17.0 + Lua` 搭配独立智能英文引擎（滑行输入 / 拼写纠错 / 词组预测）。开箱内置雾凇全拼、原生九键 T9、6 种双拼，集市一键安装五笔 86、虎码、星空键道 6、仓颉等开源方案，
+> L54:  独立 `:local_ai` 进程内置 8 款 `sherpa-onnx` 离线听音模型与微调 `Qwen 0.8B` 离线净写模型（永久免费、零流量）；也可填入 DeepSeek、阿里云百炼、火山豆包、Google Gemin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `57b5fde2e064` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `558ca29710d0` · [字段定义](../../DATASET.md)*

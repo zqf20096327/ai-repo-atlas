@@ -2,9 +2,9 @@
 
 ⭐ 831 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**MCP 服务器策展清单：为 AI 助手接入工具与数据源提供经核验的目录**
+**经核验收录的 MCP 服务器策展清单，供 AI 应用查找工具**
 
-收录 MCP（Model Context Protocol）服务器、工具、框架与资源的策展清单。每条收录标准由 CI 强制执行：真实实现 MCP、声明开源许可、180 天内有推送且未归档、有安装配置文档、每类只出现一次；每月复审下线失效条目。提供 finder skill（npx 安装后由 agent 检索清单）与每小时从 README 重建的网页版（搜索、分类与语言过滤、实时 star）。无托管服务器须标记 Remote 并链接运营方文档。
+一份 Model Context Protocol 服务器的策展清单，按数据、开发工具等类别组织收录条目。收录规则由 CI 强制执行：条目须真实实现 MCP、声明开源许可、180 天内有推送且未归档、文档化安装配置，并通过月度审计清理失效条目。同时提供 npx 安装的 finder skill，供 agent 直接检索此清单，并从 README 每小时重建带搜索与过滤的浏览站点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 全部条目经 CI 核验：真实实现 MCP、开源许可、180 天活跃、可运行文档
-- npx 安装的 finder skill，可在 Claude Code/Codex/Cursor 等加载 skills 的 agent 中检索本清单
-- 网页目录每小时从 README 重建，支持搜索、分类与语言过滤
-- 每月复审所有条目并处理失效仓库
+- 所有条目经核验，CI 强制格式检查并做月度审计清理失效仓库
+- 收录无最低 star 数要求，接受任何开源 MCP 服务器提交
+- 提供 finder skill（npx skills add），供 Claude Code/Codex 等 agent 检索清单
+- 每小时从 README 重建浏览站点，含搜索、类别与语言过滤
 
 ## 适用场景
 
-- 为 Claude、Cursor 等 AI 应用查找可接入的工具与数据源 MCP 服务器
-- 开发者将自己的 MCP 服务器提交收录（无最低 star 门槛）
-- 按类别浏览数据库、开发工具等领域的 MCP 生态条目
+- 为 Claude/Cursor 等 AI 应用查找可接入的 MCP 服务器
+- 发布自己开发的 MCP 服务器并被收录
+- 了解 MCP 服务器生态的分类与热度分布
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome MCP Servers Awesome
 > L5: Awesome MCP Servers: every server checked before it is listed
 > L22: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5bc69402deec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e6f255c36837` · [字段定义](../../DATASET.md)*

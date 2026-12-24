@@ -2,9 +2,9 @@
 
 ⭐ 264 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/TkgJamuKeliling/opencode-hop) · 个人维护
 
-**免费账号池轮换的 opencode 非官方构建，免带 key**
+**自带免费账号轮换服务的非官方 opencode 终端构建**
 
-在 opencode 之上构建的非官方发行版：首次运行自动准备免费账号，从账号池按请求轮换 key，配额耗尽自动跳过；全网被拒时经住宅代理池换新网络重连同一请求。TUI 内附加模型组合轮替（成员失败自动回退）、Caveman/Ponytail 回复与代码风格、RTK shell 输出压缩。依赖 Node.js 20+（账号助手），提供 macOS/Linux/Windows 安装脚本与手动安装包，二进制安装到 ~/.local/bin。
+基于 opencode 的非官方发行版，首次运行自动下载并启动本地密钥服务 Gretong，通过 loopback 的 OpenAI 兼容端点（/v1）提供 @grt/* 模型，用户无需注册或粘贴 API key。在上游 TUI 之上添加回复/代码风格切换、shell 输出 token 压缩（RTK）与 /vibe 导演模式（派发工作流给 worker 会话）。提供 macOS/Linux/Windows 安装脚本与手动安装包，附 doctor 自检命令。作者声明上游 opencode 项目拥有编辑器与 TUI 的全部功劳，本仓库是在其上的构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 免费账号池按请求轮换，配额耗尽自动跳过
-- 被拒时经住宅连接池换网络重发同一请求
-- /combo 模型组合逐成员轮替并自动回退
-- RTK 在模型读取前压缩 shell 输出以省 token
+- 首次运行自动安装并启动本地密钥服务 Gretong，无需自带 key
+- /vibe 导演模式：派发工作流给持久 worker 会话并验证结果
+- RTK token 节省器压缩 shell 输出后再交模型读取
+- doctor 命令检查二进制、端口、服务与模型列表
 
 ## 适用场景
 
-- 不想自带账号/密钥直接使用 opencode TUI
-- 免费配额频繁耗尽时保持会话连续
-- 多个模型间做故障回退的编码会话
+- 不想注册账号或配置 API key 直接使用 opencode TUI
+- 在终端里运行一次性代码/仓库问答任务
+- 用导演模式并行处理多个代码工作流
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: An unofficial opencode build that keeps a free-tier turn
-> L6: combos, reply and code styles, and a token saver for shell output, on top of the usual opencode TUI.
-> L8: All credit for the editor, the TUI and the whole foundation goes to the opencode project —
+> L3: An unofficial opencode build that runs on a local key service
+> L18: - You run `opencode-hop` and get the usual opencode TUI, with your own settings and folders.
+> L24: - It talks to the service over loopback, so there is no key to paste. The service's `/v1/models`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7e0652351c09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e99294ffcdb0` · [字段定义](../../DATASET.md)*

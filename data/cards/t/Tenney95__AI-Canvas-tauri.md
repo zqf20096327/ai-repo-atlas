@@ -2,35 +2,35 @@
 
 ⭐ 505 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
 
-**给短剧创作者的本地优先 AI 画布与视频生产工具**
+**本地优先的AI短剧创作无限画布桌面应用**
 
-基于 Tauri 2 + React 19 + React Flow 12 的桌面应用，将文本、图像、视频、音频、动画、分镜等组织成可连接的画布节点，集成 ComfyUI 工作流执行、对话 Agent 与 MCP 外部控制，覆盖剧本写作、角色/资产管理、分镜生成、图像/视频生成与内置多轨视频剪辑。项目与素材本地存储，凭据独立保存。在线版仅提供画布体验，插件、文件系统、本地模型、3D 导演台等能力依赖桌面环境。当前为 Source-Available 许可，Stars 达 10k 后计划转 MIT。
+基于 Tauri 2 + React 19 + React Flow 12 的桌面画布应用，将文本、图像、视频、音频、分镜、全景等组织为可连接节点，提供剧本写作、角色/场景/道具资产管理、帧动画编辑、内置视频剪辑与剧集分集管理。生成能力通过连接 ComfyUI 多服务器、RunningHub 等云工作流 API 与本地 ONNX 模型实现，并集成对话 Agent 与 MCP 外部控制。当前为 Source-Available 许可，声明 Stars 达 10k 后转 MIT。桌面安装包可下载，源码运行需 Node.js、npm 与 Rust 工具链。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模态节点画布组织文本/图像/视频/音频/分镜等节点
-- 集成 ComfyUI 多服务器、RunningHub、通用工作流 API 与本地 ONNX 模型
-- 对话 Agent 支持多模型团队、Skill 调度与只读子智能体
-- MCP 协议支持外部 AI 工具控制画布、媒体与剪辑项目
+- 多模态节点画布：文本/图像/视频/音频/分镜/全景/3D 导演台
+- 连接 ComfyUI 多服务器、RunningHub 云工作流与本地 ONNX 模型
+- 角色库与素材整剧共享，每集独立画布
+- MCP 接口允许外部 AI 工具控制画布、媒体与剪辑项目
 
 ## 适用场景
 
-- 编写短剧剧本并生成分镜与视频
-- 用无限画布编排 ComfyUI 图像/视频生成链路
+- 编写短剧剧本并生成分镜、图像和视频
 - 统一管理角色、场景、道具等创作资产
-- 在画布内完成视频剪辑与导出
+- 在画布上编排 ComfyUI 工作流并批量生成
+- 剪辑导出 AI 短剧成片
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L15: > 面向 **AI短剧创作、AI资产管理、图像/视频生成与分镜制作** 的本地优先 AI 多模态画布与可视化工作流桌面应用，集成 **ComfyUI、对话 AI Agent 与 MCP**，基于 **Tauri 2 + React
-> L101: |AI 与工作流|连接云端与自定义模型、ImagineArt、CCC、LibAPI 的文本/图片/视频/音频模型、ComfyUI 多服务器、RunningHub、通用工作流 API、Dreamina 和本地 ONNX 模型。|
+> L17: AI Canvas Tauri 将文本、图像、视频、音频、逐帧动画、Markdown、分镜、360° 全景和手绘笔记组织成可连接的画布节点。你可以在同一个项目中编排生成链路、统一管理角色库、人物/场景/道具与本地素材、执行 Com
+> L103: |AI 与工作流|连接云端与自定义模型、ImagineArt、CCC、LibAPI 的文本/图片/视频/音频模型、ComfyUI 多服务器、RunningHub、通用工作流 API、Dreamina 和本地 ONNX 模型。|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b6c193ef0b8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b16600d73f58` · [字段定义](../../DATASET.md)*

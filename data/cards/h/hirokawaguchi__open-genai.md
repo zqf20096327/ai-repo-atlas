@@ -2,44 +2,44 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hirokawaguchi/open-genai) · 个人维护
 
-**让日本数字厅源内（GENAI）在本地 LLM 环境运行的改造项目**
+**本地化运行日本数字厅源内(GENAI)的开源替代后端项目**
 
-非官方 fork，将依赖 AWS/Azure/GCP 云服务的政府 AI「源内」改造为本地闭环：SAML 认证由 Keycloak（IdP）+ FastAPI backend（SP）实现，LLM 调用走 OpenAI 兼容 API（默认 Ollama /v1），聊天记录存 SQLite，RAG 用 Qdrant，转录用 faster-whisper，图像生成用本机 Stable Diffusion。另为自治体/闭网场景新增审计日志、用户 CSV 管理、模型管控、禁语/PII 检测、多租户等治理功能，通过 docker-compose 提供开发/生产 TLS/闭网 HTTP 三套配置。
+将日本数字厅开源的政府 AI「源内（GENAI）」改为完全本地运行的未官方项目：以 Keycloak 替代 Cognito 做 SAML 认证，FastAPI 后端替代 Lambda/云 API，Ollama 等 OpenAI 兼容 API 替代 Bedrock，Qdrant 承担 RAG 向量检索，faster-whisper 提供转录，Stable Diffusion 提供图像生成，聊天历史与团队管理存于 SQLite。面向自治体/封闭网络场景，追加审计日志、模型使用控制、违禁词与个人信息检测、多租户（栋+团队）等治理功能，通过 docker-compose 提供开发/生产 TLS/封闭验证三种部署配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 云服务全量本地替换：Cognito→Keycloak、Bedrock→OpenAI 兼容 API、DynamoDB→SQLite、S3→SeaweedFS
-- LLM 后端可切换：默认 Ollama /v1，支持 vLLM/LM Studio/任意 OpenAI 兼容服务器
-- 面向自治体的治理功能：3 年以上审计日志、模型利用控制、禁止语/个人信息检测、契约终止时完全删除
-- 提供 RAG、Whisper 转录、图像生成、文档生成等多个 AI 应用（exApp）与 MCP 服务
+- 将 Cognito/Lambda/Bedrock/DynamoDB/S3 等云依赖替换为 Keycloak/FastAPI/Ollama/SQLite/SeaweedFS
+- 内置 RAG（Qdrant）、转录（faster-whisper）、图像生成（Stable Diffusion）等 AI 应用
+- 面向自治体封闭网络的治理功能：审计日志（3年以上）、CSV 批量用户管理、模型与输入限制策略
+- 多租户架构（栋+团队）与 Dify 工作流应用代理
 
 ## 适用场景
 
-- 在无外网的政务/闭域环境中部署本地化政府 AI 平台
-- 为自治体提供带审计与权限治理的团队级知识库问答
-- 用本地 LLM 替换云托管的聊天/转录/图像生成服务
+- 在 LGWAN 等封闭网络中本地运行政府型 AI 问答
+- 自治体团队知识库 RAG 检索与行政文书生成
+- 需要审计日志与个人信息检测的本地 LLM 部署
 
 ## 场景标签
 
-`图像生成` `文档问答` `RAG` `语音识别` · 领域:内容生成
+`聊天机器人` `RAG` `图像生成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L10: デジタル庁がオープンソースで公開したガバメント AI「源内（GENAI）」を、
-> L64: 1. **自治体実務を想定した機能** — 監査ログ（3 年以上保持）、利用者 CSV 一括管理、モデル利用制御、禁止語／個人情報検知（添付警告・ナレッジラベル、任意の GiNZA NER）、プロンプトテンプレート、ノートブック（
-> L128: |RAG（ベクトル検索・埋め込み）|OpenSearch / Bedrock Knowledge Base|**Qdrant** ＋ Ollama `mxbai-embed-large`（`rag-app` として）|
+> L11: **完全ローカル環境 × ローカル LLM（OpenAI 互換 API）** で動かすためのプロジェクトです。
+> L31: - LLM 呼び出しを **OpenAI 互換 API** 経由で行う（既定は Ollama の `/v1`。vLLM / LM Studio / OpenAI など任意の OpenAI 互換サーバに切替可）
+> L48: その後、**実際の自治体（閉域・LGWAN 等）で使う**ことを想定し、思想と構成を大きく広げています。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `4b76746ee8e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3536ab66512e` · [字段定义](../../DATASET.md)*

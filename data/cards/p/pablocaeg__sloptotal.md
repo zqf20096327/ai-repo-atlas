@@ -1,10 +1,10 @@
 # pablocaeg/sloptotal
 
-⭐ 309 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护 · 中文 README
+⭐ 309 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pablocaeg/sloptotal) · [官网](https://sloptotal.com) · 个人维护
 
-**自托管 AI 文本检测器：23 个引擎并行检测并给出校准总分**
+**自托管 AI 文本检测器：23 个引擎并行打分出一个校准结论**
 
-自托管的开源 AI 生成文本检测服务：粘贴文本、上传 PDF/Word 或给出 URL，23 个独立检测引擎（神经分类器、统计检验、语言学启发式）并行打分，校准集成输出 0-100 总分与逐引擎结果。所有检测在本机 CPU 上运行，文本不出机器；另提供站点检查识别 Lovable/v0 等 AI 应用构建器指纹，以及 MCP server 供 agent 调用。准确率在自建的 SlopBench 基准上测量并公开数据。要求约 12 GB 内存与 10 GB 磁盘。
+自托管的 AI 生成文本检测服务：粘贴文本、上传 PDF/Word/网页 URL，23 个独立检测引擎（DeBERTa/RoBERTa 分类器、Binoculars、Fast-DetectGPT、GLTR、困惑度与套话启发式）并行评分，经校准集成输出单一报告并逐引擎可查。全部在本地 CPU 运行，扫描内容不出本机，无需 API key。提供 Docker 一键运行、JSON API、MCP 工具及 Python/Node/Go/Ruby 客户端。准确率数据基于自建的 SlopBench 公开基准（1,626 人类文本 + 1,626 AI 文本）发布，支持 10 种语言，并自述不足（非母语写作者误报、80 词以下弱信号、humanizer 逃逸约半数）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 23 个检测引擎并行打分，校准集成输出单一分数与逐引擎报告
-- 文本、URL、PDF/DOCX 上传均可检测，支持逐段落热力图
-- Docker 一条命令自托管，CPU 即可运行，无需 GPU/API key
-- MCP server 集成 Claude Code/Cursor/VS Code，提供 Python/Node/Go/Ruby 示例客户端
+- 23 个检测引擎并行评分，校准集成输出单一分数，逐引擎可查
+- 自建 SlopBench 公开基准（1,626 人类 + 1,626 AI 文本）上测量并发布准确率与失败案例
+- Site check 检测 Lovable/v0/Bolt 等 AI 应用构建器留在部署站点中的指纹
+- 提供 MCP 工具（analyze_text/analyze_url/check_website_builder）供 AI agent 调用
 
 ## 适用场景
 
-- 自托管检测文本是否由 AI 生成，且不出本机
-- 检查某网站是否由 AI 应用构建器生成
-- 为 agent 提供文本检测工具（MCP）
-- 批量分析 URL 或短文本片段的 AI 生成概率
+- 自托管检测文本/文档/网页是否为 AI 生成，数据不出本机
+- 编辑或平台批量检查投稿内容的 AI 生成情况
+- 检查一个网站是否由 AI 应用构建器生成
+- 为 AI agent 接入文本检测工具（MCP/REST API）
 
 ## 场景标签
 
- · 领域:内容安全/检测工具
+ · 领域:内容检测/安全审核
 
 ## 证据(README 行号)
 
 > L16: **VirusTotal for AI-generated text.** Paste text, drop in a PDF or Word file, or
 > L20: engine. It runs on your own CPU, so nothing you scan leaves your machine.
-> L22: It is a free, self-hosted, open-source alternative to hosted AI content
+> L164: on. SlopTotal is measured on SlopBench: 1,626 human
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a0ade91b608b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b31d6600c486` · [字段定义](../../DATASET.md)*

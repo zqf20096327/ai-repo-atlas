@@ -2,9 +2,9 @@
 
 ⭐ 320 · Python · 推送 2026-12-23 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
 
-**自动汇总 arXiv 扩散语言模型论文的月度清单仓库**
+**自动汇总 arXiv 扩散语言模型论文的月度清单**
 
-该仓库按月自动抓取 arXiv 上与扩散模型自然语言处理相关的论文，以表格形式列出日期、标题、类别标签、摘要与 PDF 链接（代码链接多为空）。条目覆盖掩码扩散语言模型、长上下文推理加速、差分隐私推理、离散扩散分词等方向。仓库更新至 2026.12，另提供一个更全面的论文合集仓库 Diffusion-LM-Papers 供进一步检索。
+该仓库按月自动抓取 arXiv 上与扩散模型自然语言处理相关的论文，以表格形式列出日期、标题、标签、摘要、PDF 与代码链接，条目覆盖掩码扩散语言模型、block diffusion、长上下文推理、差分隐私推理、分词等主题。README 说明更完整的策展文章可参考另一仓库 Diffusion-LM-Papers。仓库本身不包含代码或模型，内容为论文索引数据。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 自动获取 arXiv 扩散 NLP 论文并按月更新
-- 表格条目含日期、标题、cs 类别标签、摘要与 PDF 链接
-- 指向更全面的 Diffusion-LM-Papers 合集仓库
+- 按月更新 arXiv 扩散 NLP 论文清单，含标题/标签/摘要/PDF 链接
+- 每条附 arXiv 编号，代码链接列标示有无开源实现
+- 提供指向更完整策展仓库 Diffusion-LM-Papers 的入口
 
 ## 适用场景
 
 - 跟踪扩散语言模型方向的最新论文
-- 调研掩码扩散模型在文本生成与推理加速上的进展
-- 为扩散 NLP 相关研究收集文献线索
+- 查找带开源代码的 diffusion LM 相关研究
+- 调研掩码扩散与自回归模型对比的文献线索
 
 ## 场景标签
 
@@ -36,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L10: Monthly Trend
+> L12: ## diffusion
 > L14: |Date|Title|label|Abstract|PDF|Code|
-> L16: |**2026-12-21**|**SpanBench: When Does Bidirectional Generation Help? Masked Diffusion for Multi-Span Infilling and
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `929a1608c459` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3b0924bd0ba4` · [字段定义](../../DATASET.md)*

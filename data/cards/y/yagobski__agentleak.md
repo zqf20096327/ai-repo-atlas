@@ -2,9 +2,9 @@
 
 ⭐ 414 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
-**LLM Agent 隐私泄漏测试库：审计全执行链路并做 CI 门禁**
+**为 LLM agent 检测数据泄露并生成合规报告的 Python 工具**
 
-Python SDK/CLI/MCP 工具，用于检测 LLM Agent 与多 Agent 系统在 8 个通道（工具调用、共享记忆、Agent 间消息、日志、生成文件等）中的个人数据与密钥泄漏。核心机制：将执行轨迹归一化后按通道逐一扫描，输出闭式、可复现的 AgentRisk 风险指数（0–1，依据 GDPR Art.9 与魁北克 Law 25），报告默认脱敏，并支持 Base64/ROT13/拆分等编码泄漏检测。核心无需模型依赖、本地运行、无遥测。内置 10 个场景与 6 个基准包，提供 GitHub Action、pytest 标记、SARIF 等 CI 门禁，附带本地 Web 平台（SQLite 存储）。
+AgentLeak 以 Python SDK、CLI、pytest 插件与 GitHub Action 形式提供：将 agent 运行轨迹归一化为 8 个通道（工具调用/响应、共享内存、agent 间消息、日志、生成文件、用户输入、最终答案），用 9 类检测器识别 PII、密钥、医疗、金融等信息，计算确定性的 AgentRisk 风险指数（对标 GDPR Art.9 与 Québec Law 25），输出脱敏报告并作为 CI 门禁。核心无模型依赖、本地运行；含 491 个场景、红队插件、运行时代理网关与本地 Web 平台。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Python SDK/CLI/MCP 工具，用于检测 LLM Agent 与多 Agent 系统在 8 个�
 
 ## 能力要点
 
-- 8 通道全链路审计与逐通道 AgentRisk 闭式评分
-- 检测编码/变形泄漏（base64、hex、ROT13、跨消息拆分）
-- 491 个场景：10 内置 + 6 个基准包（AgentLeak Bench、PrivacyLens、AgentDojo 等）
-- watch() 一段代码接入 LangChain/CrewAI/OpenAI Swarm 等，或经 OpenTelemetry span 无侵入采集
+- 逐通道审计完整执行轨迹，含 base64/ROT13/拆分等编码泄露的检测
+- AgentRisk 闭式风险指数，可复现，CI 退出码/SARIF/PR 评论门禁
+- 491 个内置场景与六个场景包，红队 62 个插件 ID 覆盖 46 类攻击
+- agentleak.watch() 接入 LangChain、LangGraph、CrewAI、OpenAI Swarm 等，另提供 MCP 工具与运行时代理网关
 
 ## 适用场景
 
-- 在 CI 中对 Agent 设定隐私风险阈值，防止泄漏进入发布
-- 审计多 Agent 系统内部通道的数据流出路径
-- 让编码 Agent 通过 MCP 自测其产出是否存在泄漏
+- 在 CI 中拦截存在隐私泄露的 agent 发版
+- 审计多 agent 系统中经共享内存与日志外泄的数据
+- 用红队探测评估 agent 面对注入攻击的泄露率
+- 为合规映射生成脱敏的泄露路径证据
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Python SDK/CLI/MCP 工具，用于检测 LLM Agent 与多 Agent 系统在 8 个�
 ## 证据(README 行号)
 
 > L7:  Privacy testing for LLM agents and multi-agent systems
-> L104: |**Runtime gateway**|`agentleak proxy` allows, redacts or blocks a tool call before it is sent, and signs the evid
-> L134: Requires Python 3.10 or newer. The core has no model dependency.
+> L38: AgentLeak audits the **whole execution trace**, channel by channel, and tells you
+> L45: |Where it runs|often a hosted API|on your machine: no LLM, no network, no telemetry in the core|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ba9ee813ae0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f0b56a3e4e27` · [字段定义](../../DATASET.md)*

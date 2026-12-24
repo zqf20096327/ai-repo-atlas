@@ -2,9 +2,9 @@
 
 ⭐ 335 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AleksNeStu/ai-real-estate-assistant) · [官网](https://demo.propvectorai.com) · 个人维护
 
-**自托管房产搜索问答助手：自然语言查询并在地图上匹配房源与官方成交价**
+**自然语言找房助手：语义检索房源并在地图上展示官方成交价**
 
-开源自托管房产搜索应用：自然语言查询经自动过滤提取，在 ChromaDB 上做语义+关键词混合检索与 MMR 重排，匹配房源展示在地图上，并对照波兰公证成交价登记数据提供每平方米中位数与离散度。聊天后端挂载房贷、租购对比、ROI、TCO、估值与多年预测等工具，支持 9 种语言；浏览器端提供 5 个只读 WebMCP 工具。FastAPI + Next.js + Docker Compose 部署，19 个 LLM 提供商带自动回退链，无需 API key 即可启动内置演示模型；房源目录为演示数据而非实时挂牌。
+自托管的开源房产搜索对话应用：自然语言查询经查询复杂度分类路由到 RAG、增强 RAG 或带工具的 agent，基于 ChromaDB 做混合语义+关键词检索与 MMR 重排；聊天背后挂载按揭、租买对比、ROI、TCO 与多年估价预测等工具。前端 Next.js、后端 FastAPI，支持 10 种语言，房源列表为演示目录而非实时房源；助手回答需配置模型 key 或本地模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言查询 → 过滤提取 → 混合 RAG 检索（ChromaDB + MMR 重排）
-- 19 个 LLM 提供商自动回退链，可按请求头/参数逐请求选提供商
-- 聊天后端工具链：房贷、租购对比、ROI、TCO、估值与多年价格预测
-- 官方公证成交价登记的每平方米中位数统计，9 种语言界面
+- 混合 RAG + 向量检索（ChromaDB + MMR 重排），自动从句子抽取过滤条件
+- 19 个 LLM 提供商与自动回退链，含 Ollama 等本地运行时
+- 聊天内置按揭、租买对比、ROI、TCO、估价等工具
+- 波兰公证成交价登记册的城市中位价与离散度展示
 
 ## 适用场景
 
-- 用一句话在地图上找符合条件的二手房并对照官方成交价
-- 自托管一套带房贷与 ROI 计算器的房产问答助手
-- 上传自己的房源表（xlsx/csv）建立语义搜索目录
-- 作为 FastAPI + Next.js + ChromaDB 的 RAG 参考部署栈
+- 用一句话搜房并在地图上看匹配房源与官方价格
+- 查询某城市每平米官方成交中位数
+- 自托管为自有房源目录搭建语义搜索与 AI 问答
+- 通过浏览器内 WebMCP 工具调用搜索与估价能力
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L7: An open-source conversational assistant for property search, financial analysis
 > L88: |**Conversational search**|Natural-language queries with automatic filter extraction; hybrid semantic + keyword ret
-> L97: 1. **Multi-provider LLM routing** — `19` providers with an automatic fallback
-> L115: |LLM providers|OpenAI, Anthropic, Google, Grok, DeepSeek, MiniMax, OpenRouter, Together AI, Fireworks AI, HuggingF
+> L100: 2. **Hybrid RAG + vector search** — a query-complexity classifier routes
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6a93f136ee20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e921848ab97b` · [字段定义](../../DATASET.md)*

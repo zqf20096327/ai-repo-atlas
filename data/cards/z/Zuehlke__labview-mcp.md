@@ -2,15 +2,15 @@
 
 ⭐ 248 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Zuehlke/labview-mcp) · 组织维护
 
-**让 AI 客户端通过 MCP 读取、编写并运行本机 LabVIEW 代码**
+**让 AI 助手读写并运行本机 LabVIEW 代码的 MCP 服务器**
 
-一个把运行中的 LabVIEW（2019+）通过 MCP 暴露给 AI 客户端的服务器：读 VI 为文本、从文本生成/编辑 VI、运行 VI 并回读输出、执行构建规范、检索面板与示例、生成项目文档。文件级读写不依赖 LabVIEW（内置 pylabview），仅运行类操作驱动 ActiveX 接口。Windows x64 专用，自述处于 research-grade，写操作会覆盖布局/图标且依赖未公开文件格式，作者建议在副本上工作并用版本控制兜底。
+通过 MCP 协议把运行中的 LabVIEW（2019 及更新版本）暴露给 AI 客户端：以文本形式读取 VI/项目/库的框图结构，从文本生成、校验并保存 .vi 文件，就地编辑现有框图，运行顶层 VI 并回读输出，执行构建规范，搜索已安装的调色板与示例，并附带可把工程导出为 Word 文档的 agent。读写文件不依赖运行中的 LabVIEW 或 Python 安装（内置 pylabview），运行/渲染等操作才调用 LabVIEW。写操作带 destructiveHint 每次确认。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 通过 MCP 使 AI 可读/写/编辑/运行 LabVIEW VI
-- 文件级读写不依赖 LabVIEW 运行，内置 pylabview 处理 .vi 容器
-- 写操作标记 destructiveHint 需逐次确认，读操作可 allow-list
-- 无 MCP 时提供 CLI 直接调用同一批工具
+- 以文本读取/生成/编辑/运行 .vi，覆盖 LabVIEW 2019+
+- 内置 pylabview，纯文件读写无需运行中的 LabVIEW 与 Python
+- 提供 8 个 LabVIEW agent 与读写分级确认机制（readOnlyHint/destructiveHint）
+- 同一可执行文件提供 CLI 直调工具，绕过 MCP 服务器
 
 ## 适用场景
 
-- 让 Claude Code 等 AI 客户端为本机 LabVIEW 项目生成 VI
-- 让 AI 解释现有 VI 的框图逻辑
-- 让 AI 为库或项目自动生成 Word 文档
+- 让 Claude Code 等客户端为我的 LabVIEW 工程生成带校验的 VI
+- 让助手解读现有 .vi 的框图并补充错误处理
+- 把 LabVIEW 库或项目自动整理成带结构图的文档
 
 ## 场景标签
 
-`代码生成` `文档解析` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4367d5f2d4cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `76c5cc1167e5` · [字段定义](../../DATASET.md)*

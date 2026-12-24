@@ -2,9 +2,9 @@
 
 ⭐ 437 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kozistr/pytorch_optimizer) · [官网](https://pytorch-optimizers.readthedocs.io/en/latest/) · 个人维护
 
-**为 PyTorch 开发者提供 100+ 优化器与调度器的统一库**
+**PyTorch 开发者的 100+ 优化器/调度器/损失函数集合库**
 
-面向 PyTorch 训练场景的优化工具库，收录 100+ 个优化器、10+ 个学习率调度器与 10+ 个损失函数，通过统一的加载 API（按类直接实例化、按名称加载、create_optimizer 工厂）使用。条目附带论文引用与官方实现链接，支持 torch.hub 加载与 compile=True 的优化器步骤编译融合，Muon 系列支持 FSDP2 跨 GPU/节点训练。依赖 Python >=3.10 与 PyTorch >=2.1，经 pip 安装，可选集成 bitsandbytes、q-galore-torch、torchao。
+面向 PyTorch 训练流程的优化工具包，将 100+ 优化器、10+ 学习率调度器与 10+ 损失函数收拢到统一 API 下，覆盖 AdaBelief、SAM、GaLore、LOMO 等研究变体，并逐条给出官方代码与论文链接。提供类直接调用、load_optimizer 按名加载、create_optimizer 构建三种用法，支持 torch.hub 加载与 compile=True 自动融合更新步骤，可选集成 bitsandbytes、q-galore-torch、torchao。要求 Python>=3.10、PyTorch>=2.1。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 100+ 优化器、10+ 学习率调度器、10+ 损失函数的统一 API
-- 三种加载方式：直接类实例化、load_optimizer 按名加载、create_optimizer 工厂
-- 支持 compile=True 让 PyTorch 自动融合优化器更新步骤
-- 可选集成 bitsandbytes、q-galore-torch、torchao；Muon 系支持 FSDP2
+- 100+ 优化器、10+ 调度器、10+ 损失函数的统一 API
+- get_supported_optimizers 支持通配符过滤组件
+- compile=True 自动选择批量更新与算子融合路径
+- Muon/MuonClip/AdaMuon 支持 FSDP2 跨 GPU/节点训练
 
 ## 适用场景
 
-- 训练模型时试用最新研究优化器而无需自己实现
-- 按通配符筛选 adam*、*focal* 等组件做实验对比
-- 大模型低显存微调（GaLore、LOMO、LORA 相关优化器）
+- 训练实验中快速替换尝试不同优化器而不重写样板代码
+- 按论文名查找并复现最新优化算法实现
+- 大模型微调时选用 GaLore/LOMO 等低显存优化方案
 
 ## 场景标签
 
-`微调` `模型训练` · 领域:训练与推理
+ · 领域:机器学习/训练基础设施
 
 ## 证据(README 行号)
 
 > L12: `pytorch-optimizer` is a production-focused optimization toolkit for PyTorch with **100+ optimizers**, **10+ learni
-> L14: Use it when you want fast experimentation with modern training methods without rewriting optimizer boilerplate.
+> L20: - Broad optimizer coverage, including many recent research variants.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6691f4094246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eb659a51534f` · [字段定义](../../DATASET.md)*

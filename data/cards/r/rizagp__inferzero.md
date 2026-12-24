@@ -2,9 +2,9 @@
 
 ⭐ 199 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rizagp/inferzero) · [官网](https://rizagp.github.io/inferzero/) · 个人维护
 
-**Intel 核显上运行本地 LLM 的 C++ 推理引擎**
+**在 Intel 集成显卡上本地运行 LLM 的推理引擎**
 
-以 C++ 基于 Level Zero 编写的推理引擎，面向 Intel 集成显卡（Xe-LPG/Xe2/Xe3）及实验性支持独立 Arc 显卡，直接加载 GGUF 模型文件，提供 OpenAI、Anthropic、Ollama 兼容 API 与 Web UI（含联网搜索、语音对话、PDF/图片 OCR、转写）。通过 MoE 专家流式读取支持超出显存的模型，采用投机解码，并以 f32 参考实现校验精度。Windows/Linux 提供预编译包，无需编译器与 Python。
+用 C++ 基于 Level Zero 编写的面向 Intel 集成 GPU（Xe-LPG/Xe2/Xe3）的 LLM 推理引擎，直接读取 GGUF 文件，提供兼容 OpenAI、Anthropic 和 Ollama 的 API 及 Web UI（含联网搜索与语音对话）。支持 MoE 专家流式加载使模型超出显存运行、投机解码、确定性输出、PDF/图像 OCR、会话缓存等机制。提供 Windows/Linux 预编译包，无需编译器与 Python；离散 Arc 显卡为实验性支持。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 兼容 OpenAI/Anthropic/Ollama API 的服务器与 Web UI（搜索、语音、转写）
-- MoE 专家从 SSD 流式载入，支持大于显存的模型（如 52 GB 专家模型）
-- MTP 与 DFlash2 投机解码，输出与普通解码逐字一致
-- 每个模型对照 f32 CPU 参考实现校验精度，同提示逐位确定
+- 读取 GGUF 文件，提供 OpenAI/Anthropic/Ollama 兼容 API 与 Web UI
+- MoE 专家从 SSD 流式读入 GPU 缓存，可运行超出显存的模型
+- 投机解码（MTP 与 DFlash2 起草器，每步最多 7 token）
+- 语音对话、转写菜单与基于 Xiaomi-OCR-0 的 PDF/图像 OCR
 
 ## 适用场景
 
-- 在带 Intel 核显的笔记本上本地运行 35B 级 LLM
-- 接入 Pi 等编码 agent 做本地推理后端
-- 通过 Web UI 做语音对话与音视频转写摘要
+- 在没有独立显卡的 Intel Core Ultra 笔记本上本地运行大模型
+- 为编码 agent（如 Pi）提供本地推理后端
+- 通过 Web UI 进行带联网搜索与语音的本地对话
+- 转写并总结会议、录音与音视频文件
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `21de0b0a7add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `36d9ef847df3` · [字段定义](../../DATASET.md)*

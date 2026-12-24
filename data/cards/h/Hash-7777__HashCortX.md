@@ -2,9 +2,9 @@
 
 ⭐ 214 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hash-7777/HashCortX) · [官网](https://hashcortx.com/) · 个人维护
 
-**本地优先的多模型 AI 桌面工作台：聊天、编码 agent、多智能体**
+**本地优先的多模型 AI 桌面工作台：聊天、编码 Agent、ERP 与 3D**
 
-基于 Tauri v2 的原生桌面应用，把多供应商聊天、编码 agent（HashCoder）、agent 团队画布、3D CAD 生成、ERP 构建器与本地 RAG 知识库集成在一个应用内，不设后端、无遥测、无需账号，密钥由用户自持。HashCoder 以 harness 机制约束模型行为：读项目、按 diff 编辑、运行测试验证、复审并自我回退；按模型规模分 light/focused/full 三档适配。MIT 许可，提供 macOS（Apple Silicon）与 Windows 10 构建版。限制：大任务拆分功能默认关闭，官方标注尚未在真实运行中充分验证。
+基于 Tauri v2 的桌面应用（macOS/Windows），包含七个工作区：多提供商聊天、编码 Agent HashGentic（读项目、按权限模式编辑、用测试验证、可回退）、Agent 团队画布、3D Forge、ERP 生成器、财务文件读取与恶意代码检查沙箱。本地知识库用内嵌 bge-small-en-v1.5 做检索；提供安装包下载与源码构建路径，源码构建需 Node 18+ 与 Rust。MIT 许可，无后端与遥测，密钥明文存储且未签名。
 
 ## 筛选速览
 
@@ -12,35 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 21 家云供应商加 Ollama 及任意兼容聊天格式的本地模型，用户自持密钥
-- 本地 RAG：bge-small-en-v1.5 嵌入经 ONNX Runtime 内置于应用，索引检索全程本机
-- HashCoder harness：diff 编辑、测试验证、reviewer 复审与自我回退循环
-- 3D Forge 生成 STL/OBJ/3MF/STEP 模型；ERP agent 导出单文件 HTML 应用
+- 22 家云提供商加 Ollama/本地模型，密钥自持
+- HashGentic 编码 Agent：diff 编辑、测试验证、命令沙箱
+- 本地 RAG：PDF/文本在本机索引检索，离线可用
+- 3D Forge 输出 STL/OBJ/3MF/STEP，ERP 可生成含收银台的店铺应用
 
 ## 适用场景
 
-- 在一个桌面应用内对比使用多家云模型与本地模型
-- 在自己的真实项目上让编码 agent 以 diff 与测试验证方式改代码
-- 在断网环境下对本地 PDF 与笔记做语义检索问答
-- 用 agent 团队画布协作完成网站等多文件任务
+- 用一个桌面应用同时使用多家云模型与本地模型
+- 在真实项目中运行带权限控制与测试验证的编码 Agent
+- 离线环境下对本机文档做问答检索
+- 描述业务生成带收银与库存的店铺应用
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `文档问答` · 领域:Agent 开发
+`多智能体` `编码 Agent` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Chat, a coding agent, agent teams, a 3D CAD forge and an ERP builder,
-> L35:  Every model, side by side Twenty-one cloud providers, Ollama, and any local model app that speaks the common chat 
-> L95: HashCortx answers from your own files without sending them anywhere to be indexed. Retrieval-augmented generation (
+> L35:  Every model, side by side Twenty-two cloud providers with your own keys, Ollama, and any local model app that spea
+> L55:  HashGentic A coding agent on your real project: file tree, diffs, terminal, Undo
+> L107: Attach a PDF or a text file in chat with the knowledge base switched on (in Agents), and HashCortx can answer from
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ce0913eb3592` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9ce17e9e7933` · [字段定义](../../DATASET.md)*

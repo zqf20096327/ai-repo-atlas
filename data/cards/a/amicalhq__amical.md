@@ -1,10 +1,10 @@
 # amicalhq/amical
 
-⭐ 1,752 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护 · 中文 README
+⭐ 1,752 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/amicalhq/amical) · [官网](https://amical.ai) · 组织维护
 
-**macOS/Windows 本地语音打字应用：按住说话即转文字**
+**macOS/Windows 离线语音听写工具，按住说话即转文字**
 
-开源听写应用，按住快捷键说话后文字直接出现在任意应用的光标处，支持免提模式和悬浮窗输入。下载一次语音模型后在本机转录，可离线使用，无需账号，支持最多 99 种语言。底层用 whisper.cpp 运行 Whisper 与 Parakeet 模型，通过 Metal（macOS）和 Vulkan（Windows）做 GPU 加速。可接入 Ollama、OpenAI 兼容服务器或 OpenRouter 做按应用场景的文本格式化。本地转录要求 macOS 15 及以上；Windows 提供安装包，源码开发需 Node.js 24.x、pnpm、CMake 及平台工具链。
+基于 Electron 的桌面听写应用：按住快捷键说话，文字插入任意应用的光标处；本地运行 Whisper/Parakeet 模型（经 whisper.cpp 推理，Metal/Vulkan GPU 加速），支持 99 种语言、离线使用、无账号。提供自定义词表、文本替换、snippets 触发短语、Markdown 笔记、历史转录回放。可通过接入自有模型（Ollama/LM Studio/OpenRouter）对转录结果按当前应用做格式化。本地模型需 macOS 15+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地模型转录，可完全离线使用，无需账号
-- Whisper 与 Parakeet 多档模型可选（~78 MB 至 ~3.1 GB）
-- 接入自有语言模型按当前应用格式化文本
-- 自定义词汇表、替换规则与 Snippets 快捷短语
+- 本地 Whisper/Parakeet 转录，离线可用，支持 99 种语言
+- whisper.cpp 推理，Metal（macOS）/Vulkan（Windows）GPU 加速
+- 接入自有语言模型后按活动应用格式化输出
+- 自定义词表、替换规则与 snippets 快捷插入
 
 ## 适用场景
 
-- 在任意应用里按住快捷键语音输入替代打字
-- 离线环境下进行语音听写
-- 让邮件、聊天、笔记中的口述内容自动按场景排版
+- 在任意应用中用语音替代键盘输入
+- 无网络环境下本地离线转录
+- 邮件、聊天、笔记场景按应用格式化听写内容
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `76075a978956` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `17ca5d07d516` · [字段定义](../../DATASET.md)*

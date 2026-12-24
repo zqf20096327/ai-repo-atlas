@@ -1,10 +1,10 @@
 # sepivip/SeekerClaw
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 组织维护
+⭐ 322 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 个人维护
 
 **把 Android 手机变成 24/7 个人 AI agent 的应用**
 
-面向 Android 14+（arm64）手机的个人 AI agent 应用，在后台持续运行，用户通过 Telegram 或 Discord 与其对话。Agent 部分是设备端的 Node.js harness（由 OpenClaw gateway 移植而来，保留其 workspace 文件与技能格式），模型本身以 bring-your-own-model 方式接入五类 provider。能力包括调用手机设备功能、长期记忆、定时任务、网页搜索、22 个内置技能与 MCP 远程工具，可选接入 Solana 钱包在限额内交易与支付。安装方式为 Google Play 或 APK。
+Android 端的常驻 AI agent 应用：在手机上运行一个 on-device agent harness，通过 Telegram 或 Discord 与用户对话，提供设备控制（电池/定位/相机/联系人/应用/剪贴板/语音合成）、长期记忆、定时任务、网页搜索、22 个内置技能与 MCP 远程工具，并可在用户设定限额内执行 Solana 交换、转账与 DCA 订单。模型自选：Claude、OpenAI、xAI Grok、OpenRouter 或任意 OpenAI 兼容端点；模型推理发生在提供方服务器。安装途径为 Google Play、GitHub Releases APK 或 Solana dApp Store。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 设备端 agent harness，支持 Claude/OpenAI/xAI Grok/OpenRouter 及任意 OpenAI 兼容端点，可随时切换模型
-- 可调用手机设备：电池、定位、相机（含图像理解）、通讯录、应用、剪贴板、语音合成
-- 22 个内置技能、第三方伙伴技能、Markdown 自定义技能与 MCP 远程工具
-- 安全模型：owner gate、workspace 路径限制、Android Keystore 加密密钥、burner 钱包限额签名
+- 手机常驻 agent，经 Telegram/Discord 交互，仅处理所有者消息
+- 5 个模型提供方可随时切换，支持 /model 与 /think 命令
+- 设备能力（相机、定位、钱包等）经聊天内确认或限额自动签名
+- 安全机制：Android Keystore 加密密钥、工作区路径约束、shell 命令白名单、MCP 工具定义哈希校验
 
 ## 适用场景
 
-- 在 Telegram/Discord 里让 AI agent 帮我执行定时提醒和日常任务
-- 让手机上的 agent 帮我查资料、读网页、调用相机理解图片
-- 在设定限额内让 agent 自主操作 Solana burn 钱包做交易
+- 在 Telegram/Discord 里让手机上的 agent 帮忙查资料、设提醒、执行定时任务
+- 让 agent 读取相机画面并理解图像内容
+- 在自设单笔与每日限额内让 burner 钱包自动执行 Solana 交易
+- 接入自己的 OpenAI 兼容端点控制数据流向
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `98202f6b7163` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `aff7a1302fcf` · [字段定义](../../DATASET.md)*

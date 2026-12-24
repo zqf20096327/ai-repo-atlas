@@ -2,9 +2,9 @@
 
 ⭐ 312 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JSONbored/awesome-claude) · [官网](https://heyclau.de) · 组织维护
 
-**面向 Claude 生态开发者的资源目录与安装分发站**
+**Claude 生态资源目录：聚合 agent/MCP/技能等 1577+ 条目**
 
-HeyClaude 是一个关于 Claude 相关资源的策展目录：收录 MCP 服务器、技能、代理、命令、钩子、规则、指南等 1622+ 条带来源链接与安全说明的条目，按类别组织，并提供终端安装器（npx 包）、插件、Raycast 扩展、注册表 API 与静态数据导出。收录政策声明了公开的评审标准，拒绝联盟链接与薄封装。使用对象为使用 Claude 及其他编码代理（Codex/Cursor/Windsurf/Gemini CLI）的开发者。
+HeyClaude 是一个面向 Claude 生态的人工维护目录，收录 MCP 服务器、agents、skills、hooks、rules、commands、plugins 等类别的文件化条目，每条附源链接、安装步骤与安全说明。提供 npx 命令行安装器可直接安装任意条目，并有 HeyClaude plugin 在 Claude 应用、Claude Code、ChatGPT、Codex 中查找与配置工具。收录标准要求条目展示真实运行、按文档可安装、披露成本与数据流向；目录收录免费，赞助仅影响标注可见度。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ HeyClaude 是一个关于 Claude 相关资源的策展目录：收录 MCP 服务
 
 ## 能力要点
 
-- 1622+ 文件式条目，覆盖 MCP 服务器、技能、代理、钩子等 11 类
-- npx 一条命令安装任意目录条目，支持多种编码代理客户端
-- 提供插件、Raycast 扩展、只读 MCP 服务器与注册表 API
-- 公开收录评审标准，声明赞助不影响收录与排序
+- 1577+ 条文件化条目，覆盖 11 个类别（MCP 服务器 572、Agents 105、Skills 207 等）
+- npx @heyclaude/mcp 一条命令安装任意 agent/rule/MCP 服务器条目
+- 收录审核要求真实运行证据、可复现安装步骤与成本/数据披露
+- 提供只读 MCP server、Raycast 扩展、registry feed 与静态数据导出
 
 ## 适用场景
 
-- 为 Claude Code 项目查找并一键安装 MCP 服务器或技能
-- 浏览收录的代理提示词模板用于安全审查或 DevOps 工作流
-- 向目录提交自己的开源工具并了解评审要求
+- 为 Claude Code 项目查找并一键安装 MCP 服务器与技能包
+- 查找针对特定仓库或任务的 Claude agent 提示词
+- 提交自己的 Claude 工具进入人工审核目录
+- 通过 registry feed 或 npm 包以编程方式消费目录数据
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ HeyClaude 是一个关于 Claude 相关资源的策展目录：收录 MCP 服务
 ## 证据(README 行号)
 
 > L3: HeyClaude is a curated directory of MCP servers, skills, hooks, and other resources for building with Claude. Explor
-> L59: The HeyClaude plugin finds tools for your project, sets them up with your approval, and checks the setup you alread
+> L13:  🤖 Agents
+> L57: ## Use It In Your Agent
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8d19516c934b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `bea64379415f` · [字段定义](../../DATASET.md)*

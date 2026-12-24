@@ -2,9 +2,9 @@
 
 ⭐ 165 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pyxelr/recommendations-for-engineers) · [官网](https://pawelcislo.com/recommendations/) · 个人维护
 
-**面向工程师的个人学习资源聚合清单：覆盖数据科学到安全**
+**面向成长期工程师的博客/书籍等资源清单**
 
-作者将个人推荐的学习资源集中为一个 awesome 风格清单，主题涵盖数据科学、编程、Python、数学、网络安全、商业与生产力。资源以博客、书籍等分类链接形式组织，部分条目来自波兰语内容（🇵🇱 标注）。清单聚合并扩展作者博客文章中的建议，欢迎通过 pull request 补充或修复失效链接，并附 RSS 订阅阅读器的使用提示。纯链接目录，不含可安装软件。
+个人维护的 awesome 风格资源清单，按博客与书籍两大类组织，主题覆盖数据科学、编程、Python、数学、网络安全、商业与生产力，含 devops/mlops、健康、个人发展等子类；部分条目来自作者的波兰语博客文章，并附 RSS 阅读器收集博客的使用提示。欢迎通过 pull request 补充条目或修复失效链接。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 博客推荐按 business/cybersecurity/data science/devops-mlops/general/math/programming 等类目组织
-- 书籍推荐覆盖传记、商业、网络安全、数据科学、数学、健康、个人发展等分类
-- 含波兰语资源条目（🇵🇱 标注）与 RSS 阅读器整理提示
-- 采用 awesome list 形式，接受社区 pull request 补充
+- 按博客（business/cybersecurity/data science/programming 等类）与书籍（传记/网络安全/数据科学/math 等）分类组织
+- 覆盖数据科学、编程、数学、网络安全、商业、生产力等主领域
+- 聚合并扩展作者博客文章中的推荐，含波兰语条目
+- 接受 pull request 补充或修复失效链接
 
 ## 适用场景
 
-- 按主题查找数据科学与机器学习的入门博客和书籍
-- 扩充网络安全方向的阅读资源清单
-- 整理个人博客订阅源（RSS）
+- 找数据科学/机器学习方向的博客和书籍资源
+- 按主题浏览网络安全与编程学习材料
+- 查找波兰语技术内容来源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Recommendations for Engineers
 > L3: All of my recommendations for aspiring engineers in a single place, coming from various areas of interest. The princ
 > L7: Inspired by the awesome list thing.
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `012cd37b172b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5caf4a4f75e1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 152 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**给自托管团队的零知识 LLM 代理与 AI 网关**
+**自托管 LLM 代理网关：给需要隐私合规的团队做访问控制与用量管理**
 
-以 Go 单二进制运行的自托管 LLM 代理，置于应用与各 LLM 提供商之间：应用走 OpenAI 兼容 API，由代理完成鉴权、RBAC、限流、预算、模型别名解析与负载均衡后路由到 OpenAI/Anthropic/Bedrock/Ollama 等端点。架构上不落盘任何提示词与响应内容，仅记录调用者、模型、token 数与耗时等元数据。提供 Web 管理界面、MCP 网关与 WASM 沙箱的 Code Mode；Pro/Enterprise 付费层增加成本报告、SSO、审计日志等。
+用 Go 编写的自托管 LLM 代理与 AI 网关，部署在应用与各家 LLM 提供商之间，提供 OpenAI 兼容接口、API key 管理、org/team/user RBAC、速率与 token 预算、多部署负载均衡与故障转移、用量追踪。架构上不存储、不记录任何 prompt/响应内容，只记录元数据（调用者、模型、token 数、延迟），内置 PII 匿名化与 MCP 网关，定位为面向 GDPR 合规场景的团队私有部署。单二进制运行，数据库默认 SQLite，可选 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识代理：提示词与响应内容不存储不落盘，仅记录元数据
-- OpenAI 兼容代理及面向 Claude Code、Codex CLI 的原生 API 转发
-- 多提供商路由、负载均衡与自动故障转移
-- MCP 网关：代理外部 MCP 服务器并含 WASM 沙箱 Code Mode
+- 零知识代理架构：prompt/响应内容不落盘，仅追踪元数据
+- OpenAI 兼容代理并提供 Anthropic /v1/messages 与 /v1/responses 原生转发
+- MCP 网关：外部 MCP 服务器代理、访问控制与 Code Mode（WASM 沙箱 JS 编排工具调用）
+- 负载均衡、自动故障转移、熔断器与健康感知路由
 
 ## 适用场景
 
-- 团队需要统一管理多家 LLM 提供商的密钥、用量与预算
-- 合规场景下不希望提示词被代理记录或持久化
-- 自托管 vLLM/Ollama 时需要统一的控制平面与路由
-- 为 Claude Code 等 IDE 客户端集中代理 MCP 工具调用
+- 为团队自托管 LLM 基础设施提供统一的访问控制与用量看板
+- 因隐私或合规要求不能记录 prompt 的组织接入多家 LLM 提供商
+- 多提供商环境下做模型别名、负载均衡与故障转移
+- 通过 MCP 网关对内部 MCP 工具做访问控制与会话管理
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L13: **A privacy-first LLM proxy and AI gateway for teams that take control seriously.**
+> L15: VoidLLM is a self-hosted LLM proxy that sits between your applications and LLM providers - OpenAI, Anthropic, Azure
 > L49: Your apps speak the OpenAI API to VoidLLM. It authenticates the key, applies RBAC, rate limits and budgets, resolve
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `337a1c7e6879` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8e29f3bd8b57` · [字段定义](../../DATASET.md)*

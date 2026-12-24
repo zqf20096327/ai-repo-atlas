@@ -2,9 +2,9 @@
 
 ⭐ 444 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/minikin/cargo-crap) · 个人维护
 
-**为 Rust/TS/JS 函数计算 CRAP 分数，找出复杂且无测试的代码**
+**给 Rust/TS/JS 开发者计算 CRAP 分数找出复杂且未测试的函数**
 
-提供两个命令行工具：cargo-crap 基于 syn 解析 Rust 代码，crapts 基于 oxc 解析 TypeScript/JavaScript 代码，结合 LCOV（或 Istanbul JSON）覆盖率文件按公式计算每个函数的 CRAP 分数，标记复杂且未覆盖的函数。支持基线对比的回归门禁、变更函数门禁、GitHub Action 在 PR 中评论并失败构建、SARIF 上传，以及结构相同的重复函数分组。可选开启 LLM triage（TypeSafe 默认或 OpenAI）对重复函数回答三个分类问题；该功能默认关闭，需配置 API key。
+cargo-crap 与 crapts 依据 CRAP 公式（圈复杂度与行覆盖率的组合）为 Rust 及 TypeScript/JavaScript 代码打分，定位既复杂又缺测试的函数。工具本身不运行测试，读取 cargo-llvm-cov 等生成的 LCOV 或 Istanbul 覆盖率文件；支持 CI 中按阈值或基线阻断 PR、变更函数门禁、重复代码分组检测，可选接入 TypeSafe 或 OpenAI 对重复对做三问分诊。提供终端表格、markdown、pr-comment、JSON/SARIF 等输出，并附带面向编码 agent 的离线指南。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- CRAP 分数公式：复杂度平方乘以未覆盖率，输出可排序的函数表格
-- CI 门禁：回归基线门禁与无需基线的变更函数门禁，GitHub Action 一步接入
-- 重复函数结构分组，可用 TypeSafe/OpenAI 模型做 triage（默认关闭，不改分数与退出码）
-- 六个结构信号（嵌套深度、长度、bumps、条件复杂度、stub、panic 点）及 uncovered 行提示
+- CRAP 公式打分：comp² × (1−cov/100)³ + comp，排序输出最差函数
+- PR 门禁：基线对比、--base 变更函数门禁、回归失败检测
+- 重复代码结构分组与可选 LLM 分诊（TypeSafe/OpenAI），不改分数与退出码
+- GitHub Action 一步集成，复杂度可静态推断时跳过覆盖率运行
 
 ## 适用场景
 
-- 在 PR 中拦截分数超阈值或上升的函数
-- 找出 AI 生成代码中复杂且无测试覆盖的函数
-- 对重复函数分组并判断哪些值得合并
+- 在 CI 中阻断引入复杂且未测试函数的 PR
+- 让编码 agent 按指南找到风险最高的未测试函数并补测试
+- 对 AI 生成代码中的重复函数做分组与分诊
+- 统计 PR 中可跳过覆盖率运行以加速流水线的比例
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L18: cargo-crap and crapts find the functions that are both complex and
 > L22: with `oxc`. Run either locally to see where tests are missing, or in CI to
-> L234: Triage sends both function bodies to the provider you pick, so it stays off
-> L235: until `.cargo-crap.toml` sets `[duplicates.triage] enabled = true` and that
+> L254: triage on, a model from TypeSafe (the default)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f0deb5acd46c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a91aaac16cca` · [字段定义](../../DATASET.md)*

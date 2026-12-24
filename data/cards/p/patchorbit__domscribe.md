@@ -1,10 +1,10 @@
 # patchorbit/domscribe
 
-⭐ 200 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 个人维护
+⭐ 200 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patchorbit/domscribe) · [官网](https://domscribe.com) · 组织维护
 
-**让编码代理看见运行中前端并按元素修改代码的桥接工具**
+**前端开发者的 DOM↔源码桥接工具：让编码 Agent 看见运行中的页面**
 
-面向前端开发的双向桥接工具：构建时经 AST 注入稳定的 data-ds 元素 ID，生成 JSONL 映射清单。编码代理通过 MCP 按源码行查询浏览器实时 DOM 快照、props 与状态；用户在浏览器 overlay 点击元素并以自然语言提交修改请求，代理认领注释后定位到具体文件与行实现更改。支持 React/Vue/Next.js/Nuxt，适配 Vite/Webpack/Turbopack，生产构建剥离全部插桩，注释以 JSON 存于仓库。
+Domscribe 通过构建期在源码中注入稳定的 data-ds ID，建立 DOM 元素与源码位置的确定性映射；开发者点击浏览器中的元素并附自然语言描述生成标注，编码 Agent 通过 MCP 获取源码位置与运行时上下文（props、state、DOM 快照）后实施修改。支持 React 18-19、Vue 3、Next.js 15-16、Nuxt 3+，配合 Vite、Webpack、Turbopack；本地 Fastify 中继经 REST/WebSocket/MCP stdio 连接浏览器与 Agent。生产构建中移除全部插桩，带匿名遥测且可关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Code→UI：代理按源码位置查询运行时 DOM 快照与 props/state
-- UI→Code：浏览器 overlay 点击元素提交修改注释，代理实时响应
-- 经 MCP 暴露 12 个工具与 4 个提示，任意 MCP 客户端可接入
-- 提供与 Stagewise、DevInspector MCP、React Grab、Frontman 的逐项对比表
+- 构建期 AST 注入的稳定 data-ds ID，HMR/快速刷新下不变
+- Agent 可反向按源码行号查询实时 DOM、props 与组件状态
+- 12 个 MCP 工具 + 4 个 prompt，任意 MCP 客户端可接入
+- 提供 Claude Code、Copilot、Gemini CLI、Kiro、Cursor 插件安装方式
 
 ## 适用场景
 
-- 让 Claude Code/Copilot 等代理依据真实浏览器状态修改前端代码
-- 点击页面元素直接向代理下达 UI 修改指令
-- 核对某行源码在浏览器中的实际渲染效果
+- 点击页面元素后让 AI Agent 精确修改对应源码
+- 让编码 Agent 在改样式前查询元素的真实 CSS 类名
+- 多框架前端项目中做 DOM 元素到源码的定位
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L32: Domscribe bridges both directions: click a DOM element to tell your agent what to change, or let your agent query a
-> L184: Domscribe exposes 12 tools and 4 prompts via MCP. Agent plugins bundle the MCP config and a skill file that teache
-> L244: |Feature|Domscribe|Stagewise|DevInspector MCP|React Grab|Frontman|
+> L195: Domscribe exposes 12 tools and 4 prompts via MCP. Agent plugins bundle the MCP config and a skill file that teache
+> L251: **4. Agent.** Your coding agent connects via MCP to **query by source** (see what any line looks like live) or **p
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3421c508e5ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `367b1571ea3c` · [字段定义](../../DATASET.md)*

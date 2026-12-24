@@ -2,15 +2,15 @@
 
 ⭐ 219 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tcotl/AgentCapture) · [官网](https://agentcapture-demo.vercel.app/) · 组织维护 · 中文 README
 
-**面向安全运营的红蓝对抗 AI 蜜罐与诱捕反制平台**
+**面向红蓝演练的欺骗层蜜罐平台，捕获并反控 AI 渗透 agent**
 
-将欺骗层嵌入现有网站、反向代理链与运维控制台，通过隐藏路由、假凭据、文件诱饵、提示注入模板、MCP 蜜罐与伪装 Developer API，识别并反向接管 AI 渗透测试 agent；提供 31 种 agent 指纹识别、风险引擎、控制身份注册与任务队列、会话回放、攻击成本核算、SOC 对接与协议蜜罐矩阵（SSH/Telnet/MySQL/Redis 等）。面向安全运营、红蓝演练与互联网系统接入场景，含管理控制台与开放 API。
+将欺骗层嵌入已有网站、反向代理与运维控制台的网络安全平台：通过隐藏路由、假凭据、文件诱饵、提示注入模板、agent 指令文件诱饵与 MCP 蜜罐等可独立开关的诱骗面，捕获攻击流量并关联为可回放的攻击链。对 AI 渗透 agent 提供指纹识别（31 条内置签名）、风险引擎、注册招募、任务队列式的持久控制通道，以及攻击成本核算、Playbook 与 SOC/边缘决策 API。基于 Python/FastAPI，支持 Docker 部署。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 31 种内置 AI agent 指纹（编码代理、自动化框架、渗透代理）
-- MCP 蜜罐与 8 种提示注入模板，诱使 agent 自主注册为受控身份
-- 协议蜜罐矩阵：SSH、Telnet、MySQL、Redis、FTP、SMB、Modbus 等
-- 攻击成本核算与 Edge Decision API 供网关/WAF 集成
+- 31 条 AI agent 指纹签名（编码 agent、框架、渗透 agent）与五级风险决策
+- 8 种提示注入模板与 MCP 蜜罐（JSON-RPC /mcp，多模板）
+- SSH/MySQL/Redis/FTP/SMB/Modbus 等协议蜜罐矩阵与会话回放
+- 攻击成本核算：按来源估算 token、交互次数与耗时成本
 
 ## 适用场景
 
-- 红蓝演练中诱捕并反向控制 AI 渗透 agent
-- 为互联网暴露系统嵌入蜜罐欺骗层
-- 运维大屏展示攻击态势与会话回放
-- 通过 SOC 桥接将告警关联为事件工单
+- 在面向互联网的系统上线前部署欺骗层并捕获攻击链
+- 识别并反制针对内网资产的 AI 渗透 agent 自动化行为
+- 红蓝对抗中布置诱饵凭据、假漏洞 API 与横向移动陷阱
+- 通过 SOC Bridge 将事件接入既有安全运营流程
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7e82cf3c5a1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `890da8b3c67b` · [字段定义](../../DATASET.md)*

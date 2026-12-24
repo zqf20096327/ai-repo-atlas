@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/radicaltools/radical.tools) · [官网](https://radical.tools) · 组织维护
 
-**给软件团队的单一活模型架构工作室：C4、决策与治理合一**
+**面向工程团队的浏览器端开源架构设计工作室**
 
-开源架构设计工作室，把 C4 模型、领域模型、决策（ADR）、需求（EARS）、适应度函数与场景放在同一模型中，图只是模型视图。提供浏览器版（无需安装与账号）、桌面安装包与 VS Code 扩展；Radical Forge 从系统描述分阶段生成模型，Radical Crucible 随机执行动作检验模型规则，radical check 在 CI 中核对代码与模型的一致性；AI 助手与 Forge 可调用 OpenAI/Anthropic/Gemini/Ollama 生成与修改图。MIT 许可。
+以单一活动模型为中心的开源架构工作室：C4 图、领域模型、状态机、UI 原型、决策记录（ADR）、需求（EARS）与适应度函数存于同一模型，八种视图（结构、流程、矩阵、Wiki 等）均从模型生成。提供浏览器版 Studio（无需注册安装）、桌面安装包与 VS Code 扩展；CLI 支持 setup/check/sense/federation 等子命令，MCP 服务器让编码代理读写模型。AI 助手与 Forge 依赖用户自备的 OpenAI/Anthropic/Gemini/Ollama 模型；模型保存在浏览器本地或用户选择的文件中。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- C4、决策、需求与适应度函数存于同一模型，八种视图从模型读取
-- MCP 服务器让编码代理读写模型，radical check 在 CI 报告代码与模型分歧
-- AI 助手与 Forge 支持 OpenAI/Anthropic/Gemini/Ollama（含本地模型）
-- 提供浏览器版、macOS/Windows/Linux 桌面安装包与 VS Code 扩展
+- C4/领域/决策/需求/适应度函数统一在一个模型，八种视图共享数据
+- AI 助手与 Radical Forge 从文字描述逐阶段生成模型（用户自备 OpenAI/Anthropic/Gemini/Ollama）
+- MCP 服务器使 Claude Code、Codex、Cursor 可读写模型，radical check 在 CI 校验代码与模型一致
+- 浏览器可用、无需账号，模型存于本地存储或可提交的文件
 
 ## 适用场景
 
-- 用 C4 与领域模型为系统建立并维护单一活模型
-- 把治理标准做成 concern pack，让未决事项在模型中显式暴露
-- 让编码代理通过 MCP 读写架构模型，并在 CI 校验代码是否偏离模型
-- 从已有代码仓库提取事实生成初始 C4 模型
+- 用统一模型维护 C4 架构图与架构决策，避免文档过时
+- 让编码代理读取并遵循团队的架构模型
+- 从一段系统描述分阶段生成需求、领域模型与 C4 模型
+- 在 CI 中用 fitness function 检查实现是否偏离架构
 
 ## 场景标签
 
- · 领域:软件工程/架构设计与治理
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **Open-source architecture studio: one living model of your system, for your team and your coding agents.**
-> L29: - **From a paragraph to a model.** Radical Forge turns a system description into requirements, a domain model, fitn
-> L31: - **Your coding agents follow it.** The MCP server lets Claude Code, Codex or Cursor read and edit the model, and `
+> L19: **Connect your coding agent:** `npx @radicaltools/cli setup` connects Claude Code, Claude Desktop, Codex, Cursor or
+> L51: - **AI assistant**: chat with OpenAI / Anthropic / Gemini / Ollama to generate and modify diagrams
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5caabdecf3ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `589e73379b6d` · [字段定义](../../DATASET.md)*

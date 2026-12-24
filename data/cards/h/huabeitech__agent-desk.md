@@ -2,9 +2,9 @@
 
 ⭐ 332 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huabeitech/agent-desk) · [官网](https://agent-desk.huabei.pro) · 组织维护 · 中文 README
 
-**开源 AI 客服系统：AI 首答、知识库问答、人工接管与工单**
+**面向客服团队的开源 AI 智能客服/工单系统**
 
-自托管的 AI Agent 客服系统，提供客户网页聊天、客服坐席工作台、知识库 RAG、工单流转与组织管理。AI Agent 基于检索知识先作答，Answerability Gate 判断检索内容是否足以回答，不足则回退并推荐人工支持，支持显式人工接管确认流程。模型接入采用 OpenAI 兼容协议，可配置 LLM、Embedding 与 Rerank 模型，运行时支持 Skills 与 MCP 扩展；存储支持 SQLite/MySQL 与 Qdrant 向量库。后端 Go，前端 Next.js，通过 Docker Compose 一键启动。
+以 Go + Next.js 构建的自托管 AI 客服系统：AI Agent 基于知识库优先回复（RAG 检索 + Answerability Gate 判定是否足以作答，否则转人工），内置人工接管工作台、会话转工单流程、团队排班与自动分配、知识库文档分块与向量检索质量管理，并提供可嵌入网站的 SDK。支持 SQLite/MySQL 与 Qdrant，模型接入采用 OpenAI 兼容配置，支持 Skills 与 MCP 扩展。Docker Compose 一键部署，本地开发需 Go 1.26+ 与 Node.js 20+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI Agent 首答 + Answerability Gate 判定可答性，不足时回退并转人工
-- 知识库 RAG：文档、FAQ、分块、向量检索、检索日志与质量分析
-- 会话转工单闭环：建单、分类、分派、状态流转与进度记录
-- 支持 OpenAI 兼容模型配置、Skills 与 MCP 扩展
+- RAG + Answerability Gate：检索知识不足时回退并推荐人工
+- AI 优先回复、人工接管、转工单的完整支持闭环
+- 知识库 FAQ/文档/分块/向量检索与检索质量分析
+- Skills、MCP 调试与 OpenAI 兼容模型接入的扩展机制
 
 ## 适用场景
 
 - 网站在线客服与 SaaS 产品支持
-- AI 与人工协作的混合客服
-- 企业内部服务台或售后工单处理
-- 需要知识库问答加人工接管的客服团队
+- AI + 人工混合的客服团队协作
+- 企业内部服务台与售后/投诉处理
+- 知识库问答为主、需人工兜底的客服场景
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: An open-source AI Agent customer support system with knowledge-based answers, human handoff, ticket workflows, and s
-> L41: - **AI-first support**: Let AI Agents handle common questions, standard procedures, and knowledge-base answers firs
-> L54: - **Answerability Gate**: Checks whether retrieved content can support an answer; otherwise returns a fallback and 
+> L53: - **Knowledge-base RAG**: Knowledge bases, documents, FAQs, chunking, vector retrieval, retrieval logs, and quality
+> L167: - AI: OpenAI-compatible LLM / Embedding + RAG + Skills + MCP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `72f99fcdcd9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `615ebdd5be47` · [字段定义](../../DATASET.md)*

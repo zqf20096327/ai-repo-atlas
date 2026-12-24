@@ -2,9 +2,9 @@
 
 ⭐ 1,686 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**为 Claude Code/Codex 用户整理免费 API 额度站点导航清单**
+**免费 Claude Code/Codex API 中转与公益站收录导航**
 
-收录 23 个提供免费注册额度、邀请奖励与每日签到的 Claude Code / Codex / Cursor 中转站与公益站，以表格列出各站首日可得额度、兼容协议与可用模型，并给出站点详情页。附国内直连镜像（Cloudflare Pages 每 6 小时同步）、浏览器自动签到扩展、B 站频道与 Atom 订阅；提供 macOS/Linux 与 Windows 的一键配置脚本，将站点环境变量写入 Claude Code。数据由脚本抓取站点公开接口自动更新。
+以清单形式收录 20 余个提供免费额度的 API 中转站与公益站，按表格列出在线状态、首日可得额度、签到规则、兼容协议与模型，并附各站点详情、注册要求与邀请链接。数据由脚本抓取站点公开接口自动生成，每 6 小时更新。配套提供一键配置脚本（bash/PowerShell）写入环境变量，以及 Claude Code 与 Codex CLI 的接入配置示例。收录需站长发帖并通过会员实测回复后由维护者核对。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 23 个站点注册/邀请/签到额度的结构化对照表，价格每 6 小时自动更新
-- git clone 后运行 quickstart.sh/.ps1 一键写入 Claude Code 环境变量
-- 国内免梯子直连镜像与 Chrome/Edge 自动签到扩展
-- 提供按次 vs 按量折算横评、可用性历史与 Atom 订阅
+- 20+ 站点的额度、签到、兼容协议与模型表格化收录
+- 脚本抓取站点公开接口自动更新在线状态与价格
+- 提供 bash/PowerShell 一键配置脚本与 curl 连通性自测
+- 配套自动签到浏览器扩展与 Tokenhub FREE 论坛评分
 
 ## 适用场景
 
-- 免费获取 Claude Code / Codex 的 API 额度用于 AI 编程
-- 查找支持 Anthropic/OpenAI 兼容协议的中转站并对比额度
-- 配置站点 API Key 接入 Claude Code 或 Codex CLI
+- 我想免费体验 Claude Code / Codex，找有注册赠送额度的站点
+- 对比各公益站的额度构成、倍率与每日签到收益
+- 按站点示例配置环境变量接入编程客户端
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: AI Coding 福利站导航
-> L58: |站点|状态|首日可得|额度构成|之后每天|兼容协议|模型|注册|邀请码|备注|
-> L98: # 交互式写好 Claude Code 的环境变量（macOS / Linux，需要 Node.js）
+> L5:  免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集
+> L82: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-23 17:02 UTC`。
+> L100: git clone --depth 1 https://github.com/panxunying/ai-coding-welfare.git && cd ai-coding-welfare
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `be74591ae670` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d32587c95966` · [字段定义](../../DATASET.md)*

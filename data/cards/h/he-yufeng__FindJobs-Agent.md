@@ -2,9 +2,9 @@
 
 ⭐ 252 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/he-yufeng/FindJobs-Agent) · 个人维护 · 中文 README
 
-**面向求职者的 LLM 求职工具：职位抓取、简历评分与 AI 模拟面试**
+**求职者的 LLM 工具集：爬职位、解析简历、AI 模拟面试**
 
-全栈求职助手，四段流水线串联：爬虫从腾讯、网易、字节、Amazon 等公司招聘站抓取职位，LLM 提取学历/专业要求并给技能标签打分（1–5）、归类到岗位分类体系；简历解析后与职位计算匹配百分比并输出技能缺口排名；任意职位描述可驱动多轮 AI 模拟面试并生成反馈。内置 8 种数据源（含 freehire/Remotive/Greenhouse/Lever 等免 key API）、SQLite 持久化、增量爬取与应用追踪看板（CSV/ICS 导入导出）。设置 FINDJOBS_DEMO=1 可离线以确定性 stub LLM 跑通全流程，无需 API key。
+全栈求职助手，流程为：爬取各大科技公司职位 → LLM 提取要求与技能标签并归入职位分类 → 解析 PDF/Word 简历并计算匹配百分比与技能差距 → 基于职位描述运行多轮 AI 模拟面试并给出实时反馈（支持浏览器语音朗读与识别）。含投递状态看板、CSV/iCal 导出、SQLite 持久化与增量爬取。提供 demo 模式用确定性桩 LLM 离线运行全部流程，无需 API key。安装需 Python 3.10+、Node.js 18+，Selenium 爬虫另需 Chrome。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 爬取→LLM 分析→简历匹配→模拟面试一条流水线，可单阶段运行
-- 8 个可插拔职位源（JobSource 接口），多数走免 key 公开 API
-- FINDJOBS_DEMO=1 离线演示模式，内置 56 条样例职位与样例简历
-- 浏览器原生语音合成/识别的语音面试，无需额外 key 或后端
+- 爬取腾讯、网易、字节、Amazon 等公司职位并做 LLM 技能分析与分类
+- 简历解析与职位匹配百分比计算、top-10 技能差距汇总
+- 基于任意职位描述生成多轮 AI 模拟面试，支持语音朗读与语音输入
+- demo 模式（FINDJOBS_DEMO=1）离线运行，内置 56 条样例职位与确定性桩 LLM
 
 ## 适用场景
 
-- 抓取目标公司职位并生成结构化技能要求与分类
-- 上传简历查看与各职位的匹配度和技能缺口
-- 针对某个职位描述进行多轮 AI 模拟面试并获得反馈
-- 在应用追踪看板中记录投递状态与跟进日期
+- 批量抓取科技公司招聘信息并按技能匹配度排序筛选
+- 上传简历查看与目标职位的匹配度和技能缺口
+- 针对某个职位描述做多轮 AI 模拟面试练习
+- 用看板跟踪投递状态与跟进日期并导出 CSV/日历
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: A full-stack job search assistant that crawls postings from major tech companies, analyzes them with LLMs, parses y
-> L34: Four pieces wired into one flow: a crawler pulls postings from company career sites, an LLM reads each one for requ
 > L41: - **LLM analysis** — extracts education/major requirements, scores skill tags (1–5), and classifies each posting in
+> L45: - **AI mock interview** — generates questions from any job description and runs a multi-turn interview with real-ti
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d4d05406184d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cead3a79c59c` · [字段定义](../../DATASET.md)*

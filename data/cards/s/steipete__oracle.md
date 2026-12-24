@@ -2,9 +2,9 @@
 
 ⭐ 4,080 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/steipete/oracle) · [官网](https://askoracle.sh) · 个人维护
 
-**把提示词与所选文件打包发给 LLM 并保存回答的 CLI/MCP 工具**
+**把提示词与本地文件打包发给大模型并将回答存档的 CLI/MCP 工具**
 
-Oracle 是一个 CLI 与 MCP server：将提示词与用户选择的文件打包，通过 API 或已登录的浏览器会话发送给模型，并把回答保存为可回放的会话。支持 --file 组合文件/目录/glob/排除规则、token 预估、行号可引用的文本 bundle、多模型并行 panel 及逐模型用量与成本记录，后台运行长响应并支持 follow-up 追问。需 Node.js 24+；浏览器模式需安装 Chrome 并完成一次性登录；API 模式需配置对应 provider 的密钥。
+Oracle 是一个 CLI 与 MCP 服务器：将用户提示词与选定的文件（支持目录、glob 与排除规则）打包，经 API 或已登录浏览器发送给大模型，并把回答按会话保存在 ~/.oracle/sessions 下供后台完成与重放。提供 --render/--dry-run 本地预览与 token 估算、生成带稳定行号的文本包以便 path:line 引用、多模型面板记录各模型用量与成本。需 Node.js 24+；浏览器模式需 Chrome 与一次性登录；API 模式需配置对应密钥。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Oracle 是一个 CLI 与 MCP server：将提示词与用户选择的文件打包
 
 ## 能力要点
 
-- --render/--dry-run 可在无凭据、无网络请求下预览 prompt 与文件 bundle
-- API 模式接入 OpenAI、Azure OpenAI、Anthropic、Gemini、xAI、OpenRouter 及兼容端点
-- 会话持久化于 ~/.oracle/sessions，支持后台完成、重放与 --followup 追问
-- --models 一次运行多模型并记录逐模型用量、成本与部分失败
+- CLI 与 MCP 服务器双形态，--file 支持文件/目录/glob/排除组合上下文
+- API 与浏览器双引擎：API 支持多服务商端点，浏览器模式复用已登录 ChatGPT/Gemini 会话
+- 会话持久化于 ~/.oracle/sessions，支持 --followup 追问与多模型面板
+- 生成带稳定行号的 bundle，回答可引用 path:line
 
 ## 适用场景
 
-- 把代码文件打包发给 GPT/Claude 做审查或竞态审计
-- 利用已登录的 ChatGPT/Gemini 浏览器会话免密钥提问
-- 通过 MCP 把模型调用集成进 Claude Code、Cursor 等 agent 客户端
+- 让模型审查本地代码包的发布风险或竞态问题
+- CLI 与 Claude Code、Codex、Cursor 等 MCP 客户端集成
+- 一次运行中对比多个模型的输出、用量与成本
+- 无需密钥先本地渲染并检查发送给模型的上下文
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 客户端
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: Oracle is a CLI and MCP server that bundles a prompt with the files you select, sends the bundle through an API or 
 > L68: API mode supports OpenAI, Azure OpenAI, Anthropic, Gemini, xAI, OpenRouter, and compatible endpoints. The API defau
+> L97: For agent integrations, run the `oracle-mcp` stdio server or install the Oracle skill from this repository. See MCP
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `080f60044bb0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b83bed536519` · [字段定义](../../DATASET.md)*

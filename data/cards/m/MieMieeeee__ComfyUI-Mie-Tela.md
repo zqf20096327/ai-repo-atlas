@@ -2,9 +2,9 @@
 
 ⭐ 245 · Python · 推送 2026-12-23 · [GitHub](https://github.com/MieMieeeee/ComfyUI-Mie-Tela) · 个人维护 · 中文 README
 
-**在 ComfyUI 中调用 Tela 运行时生成带音频的 MiniMax H3 视频/图像**
+**在 ComfyUI 中调用 Tela 运行时生成 MiniMax H3 带音频视频**
 
-一个 ComfyUI 自定义节点插件，通过官方 Tela 运行时生成带音频的视频、编辑图像、替换片段中的主体、放大现有图像与视频。提供 FL2VA、Ref2VA、RefMod 参考管理、加速 LoRA、两阶段 AV Latent 放大等节点与示例工作流，内置 Tela Check Runtime 节点负责运行时的下载、更新、导入与回滚。支持 Windows 与 Linux（x86_64 自动安装，ARM64 需自建运行时），依赖 FFmpeg/FFprobe 与 CUDA 构建（cu128/cu134）。
+ComfyUI 自定义节点插件，在 ComfyUI 内接入官方 Tela 运行时，用于生成带音频的视频、编辑图像、替换片段中的主体、以及对既有图像与视频做升采样。支持 FL2VA、Ref2VA、加速 LoRA、两阶段 AV Latent 升采样、RefMod 引用文件、Model Residency 常驻模型与 VRAM Budget 控制。插件版本 0.25.1，默认搭配 Tela v0.5.25（cu128，可选 cu134），Windows/Linux 提供安装与更新路径，并附带视频教程、示例工作流与 FAQ。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 在 ComfyUI 内通过官方 Tela 运行时生成带音频视频与图像编辑
-- Tela Check Runtime 节点管理运行时下载、更新、归档导入与回滚
-- RefMod 可复用参考文件与两阶段 AV Latent 放大
-- 提供 10+ 示例工作流与多组模型配置
+- 通过官方 Tela 运行时在 ComfyUI 生成带音频视频与图像编辑
+- 支持 FL2VA、Ref2VA、加速 LoRA 与两阶段 AV Latent 升采样
+- RefMod 可复用引用文件与 Model Residency 常驻 H3 worker
+- 支持 Tela v0.5.25/v0.5.26 运行时切换与导入归档更新
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中生成带音轨的视频
-- 替换视频片段中的主体或做参考引导的图像编辑
-- 放大已有的图像与视频
-- 用 RefMod 保存角色与语音引用并跨段续写视频
+- 在 ComfyUI 工作流中生成带音频的 MiniMax H3 视频
+- 对已有图像和视频做升采样与主体替换
+- 在受限显存环境下按 VRAM 预算运行生成任务
+- 保存 latent 后重启 ComfyUI 继续分段生成
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L17: ## What this plugin implements
 > L19: Use the official Tela runtime in ComfyUI to generate videos with audio, edit images, replace a subject in a clip, o
-> L21: **New Windows and Linux installations default to Tela v0.5.25 (cu128), with cu134 also available.** Updating the pl
+> L21: **New installs and regular updates on Windows and Linux still use Tela v0.5.25** (cu128 by default, cu134 available
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `9f40b4ff0f89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c159f54a2815` · [字段定义](../../DATASET.md)*

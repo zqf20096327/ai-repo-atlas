@@ -4,7 +4,7 @@
 
 **AI agent 的对抗性安全测试引擎、SDK 与 CLI**
 
-面向 AI agent 的开源安全测试工具：通过多轮对话对真实端点发起 prompt injection、jailbreak、工具滥用等攻击，由 AI judge 依据安全策略逐条评分，产出 0–100 分与 A–F 等级的安全分、失败会话清单及映射到 OWASP LLM/Agentic AI Top 10 的 findings；findings 可导出为 humanbound-firewall 的防火墙规则。提供 CLI、Python SDK、GitHub Action 与 MCP server，可本地运行或连接 Humanbound Platform 使用托管攻击模型。仅可测试自有或获授权的 agent。
+Humanbound 对 AI agent 做多轮对话式安全测试：向真实端点发起提示注入、越狱、工具滥用与数据泄露类攻击，由 AI judge 按安全策略给每条回复打分，产出 0–100 安全分（A–F 等级）与失败会话清单，发现项映射到 OWASP LLM/Agentic AI Top 10，并可导出为 humanbound-firewall 的防护规则。提供 CLI、Python SDK、GitHub Action 与 MCP server；可本地运行（无需登录），也可接入 Humanbound Platform 获得持续监控与托管攻击模型。企业版提供本地部署、SSO 与 SIEM 集成。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 多轮对话式攻击（prompt injection、jailbreak、工具滥用、数据泄露）并由 AI judge 逐轮评分
-- 0–100 安全分与 A–F 等级，findings 映射 OWASP LLM/Agentic AI Top 10
-- findings 可导出为防火墙策略并加载到 humanbound-firewall
-- 支持 CLI、Python SDK、GitHub Action 与 MCP server 四种使用方式
+- 多轮对话攻击（提示注入/越狱/工具滥用/数据泄露）与 AI judge 逐条评分
+- 0–100 安全分与 A–F 等级，发现项映射 OWASP LLM 与 Agentic AI Top 10
+- 失败发现可导出为 humanbound-firewall 防护规则并复测
+- 提供 CLI、Python SDK、GitHub Action 与 MCP server 四种接入方式
 
 ## 适用场景
 
-- 上线前对自有 agent 做红队测试
-- 在每个 pull request 中检测 prompt/工具/模型变更引入的安全问题
-- 将失败 findings 转为防火墙规则在运行时拦截同类攻击
+- 上线前对 agent 做红队测试
+- 在每次 PR 中检测提示、工具或模型变更是否引入安全漏洞
+- 将测试失败转化为防火墙规则做运行时拦截
+- 通过 MCP 从编码 agent 查询测试结果或让 agent 代跑测试
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`网络安全` `多模态` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L24: Humanbound tests **the agent, not just the prompt**: it holds multi-turn conversations with
+> L3:  Find vulnerabilities in your AI agents before attackers do.
 > L37: - **Fits your workflow** — CLI, Python SDK, GitHub Action and an MCP server for coding agents
 > L48: - **In production** — monitor the agent continuously and catch regressions (Platform)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `60a8ce741ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5b52c8b1c3a3` · [字段定义](../../DATASET.md)*

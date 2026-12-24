@@ -1,10 +1,10 @@
 # gemron/Termexo
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
+⭐ 130 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
-**给编程 agent 用户提供的本地终端工作台，集中管理多个 agent 会话**
+**为多种编码 Agent 提供本地终端工作台的桌面应用**
 
-基于 Tauri 2 与 Angular 的本地终端工作台，为每个编程 agent 提供独立终端：支持会话交接（handoff）、原生会话恢复、浮动状态 HUD、任务看板，以及通过 MCP 让一个 agent 控制另一个 agent 的终端。可通过自建 relay 或受信 LAN/VPN 从手机重连同一终端，配套 Fleet 应用做多机任务路由。桌面安装包覆盖三大系统，也可经 npx 运行；不含模型订阅，需自行安装 agent CLI 与模型访问。
+基于 Tauri 2 与 Angular 22 构建的本地终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八种编码 Agent 提供并列终端、会话恢复与切换管理。支持通过本地 MCP 服务让一个 Agent 控制另一个 Agent 的终端与任务、Handoff 会话交接、浮动 HUD 状态提示，以及经自建 relay/可信 LAN/VPN 从手机重新连接终端。附带的 Fleet 应用可在多机之间按任务难度路由任务。MIT 许可，不含模型订阅。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 8 种 agent CLI 自动连接 MCP（Claude Code、Codex、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI）
-- 本地 MCP 服务器让 AI 列出/操作工作区终端并创建任务，默认关闭且仅限本机
-- 自建 HTTPS relay 从手机重连终端，会话帧使用 AES-256-GCM 加密
-- Termexo Fleet 伴随应用做多机任务路由、子代理隔离 Git worktree 与限流转移
+- 支持八种编码 Agent CLI 的并列终端管理与会话恢复
+- 本地 MCP 服务器支持用自然语言让 AI 控制工作台与终端
+- Handoff 机制可在 Agent 之间传递会话上下文
+- 通过自托管 relay、LAN 或 VPN 从手机重连终端
 
 ## 适用场景
 
-- 在同一界面并排运行实现与代码审查等多个 agent 终端
-- 把进行中的会话交接给另一个 agent 并保留上下文
-- 开发机长时间跑任务时用手机回复审批和指令
-- 按任务难度把工作路由到不同机器与模型账户
+- 在同一工作台并排运行多个编码 Agent 进行实现与审查
+- 从手机查看任务进度并回复 Agent 的审批请求
+- 在多台机器之间按难度分配 Agent 任务
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `583b5a621bed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b02bcafd7ca` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 326 · 推送 2026-12-23 · [GitHub](https://github.com/cssmagic/Awesome-AI) · 个人维护 · 中文 README
 
-**面向开发与创意场景的 AI 模型、工具与学习资料清单**
+**AI 模型、工具与学习资料的策展清单（LLM/编程/绘画等）**
 
-一份人工整理的 AI 资源索引，按大型语言模型、AI 编程、AI 图像/音频/视频、AI 网站与工具四个板块组织，中英双语。LLM 部分收录 OpenAI、Anthropic、Google、DeepSeek、智谱、Moonshot 及多家中国模型厂商的官网、API 文档、定价与网页应用链接，另含成本计算器、模型排行与免费额度目录等第三方工具；AI 编程部分介绍 Codex 与 Claude Code 的使用方式与订阅价格。内容为链接式条目，持续更新，不含本产品自身的安装或运行步骤。
+一份以清单形式组织的 AI 使用与开发指南，分四部分：大型语言模型、AI 编程、AI 绘画/音频/视频、AI 网站与工具。每条目给出官网、Web 应用、API 文档、定价等链接，覆盖 OpenAI、Anthropic、Google、DeepSeek、智谱、Moonshot 及多家中国模型厂商，并收录成本计算器、API 监测与免费额度目录等周边工具。README 提供中英双语版本并声明定期更新，支持 Ctrl+F 页内检索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 中英双语，覆盖 LLM、AI 编码、图像/音频/视频生成等板块
-- LLM 条目附官网、API 文档、定价与网页应用链接
-- 收录模型成本计算器、推理性能对比与免费 API 额度目录等工具
-- 中国模型厂商条目集中列出（DeepSeek/GLM/Kimi/Qwen/文心等）
+- 覆盖 LLM、AI 编程、图像/音频/视频生成与工具网站的分类清单
+- 每条目附带官网、API 文档与定价链接
+- 收录 LLM 成本对比、API 延迟测试、免费额度目录等第三方工具
+- 提供中英双语 README
 
 ## 适用场景
 
-- 查找某家模型厂商的 API 文档与定价入口
-- 了解 AI 编程工具的不同使用方式与订阅档位
-- 浏览可免费试用的模型 API 额度目录
+- 查找各家大模型的 API 文档与定价入口
+- 按场景挑选 AI 编程工具
+- 了解中国厂商模型产品的概况与链接
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: # Awesome AI
 > L5: A curated guide to using and building with AI, covering large language models (LLMs), AI coding, image generation, a
+> L7: > ### Contents
 > L17: ## Large Language Models
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d7106a5aadf2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `df66c6a4f525` · [字段定义](../../DATASET.md)*

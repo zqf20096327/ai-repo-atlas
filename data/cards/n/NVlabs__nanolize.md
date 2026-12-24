@@ -2,9 +2,9 @@
 
 ⭐ 2,060 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
 
-**把仓库重写为紧凑 nano 版本的 agent 技能与 CLI 插件**
+**让编码 Agent 写精简代码并压缩现有仓库的技能/插件**
 
-面向使用编码 agent 的开发者：nano-skill 是安装到 agent skills 目录的常驻技能，让 agent 首轮即写出精简代码，覆盖通用软件与 Code2Video（GLSL/Three.js/Blender/C++）；nanolize CLI/插件把已有仓库重写为保留所选行为的紧凑 nano 仓库，支持交互式能力选择、无人值守全量重写、视频/音频校验模式、Slurm GPU 集群运行，运行产物隔离在 nanolize-runs 目录不触碰原检出。README 给出多语言基准的 token 缩减数据与 1318 项行为冻结检查结果。
+NVIDIA Labs 发布的面向编码 Agent 的工具，含两部分：nano-skill 是常驻技能文件夹（nano-coding 面向通用软件，nano-code2video 面向 GLSL/Three.js/Blender/C++ 等程序化视频），安装到各 Agent 的 skills 目录后按需加载；nanolize 是 CLI 与 Claude/Codex 插件，把现有仓库重写为保留所选行为的紧凑版本，并通过冻结行为检查验证。要求 Python 3.11+、Git，Linux 上需要 bubblewrap。README 报告 9 个 Python 全仓库基准平均减少 45.3% token，1,318 项行为检查全部通过。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- nano-skill 零守护技能文件夹，按需渐进加载（通用软件与 Code2Video 两套）
-- nanolize CLI/插件将现有仓库重写为保留行为的 nano 仓库，支持交互选择与无人值守模式
-- product=video 模式：追踪渲染读取文件，校验视频与音频后原地缩减代码
-- 支持 Claude Code、Codex、Gemini/Antigravity、Cursor 等多个 harness 及 Slurm 集群、--cn 选项
+- nano-skill 技能文件夹可装入 Claude/Codex/Gemini/Cursor 等多种 Agent 的 skills 目录
+- nanolize CLI/插件将现有仓库重写为保留行为的紧凑版本
+- product=video 模式追踪渲染读取文件并校验输出视频与音频
+- 支持 Slurm 集群标志（gpu_partition/gpu_qos）与 --cn 选项
 
 ## 适用场景
 
-- 让编码 agent 从第一轮就写出更省 token 的精简代码
-- 把已有仓库重写为保留功能的紧凑版本以降低上下文消耗
-- 对程序化视频仓库做带渲染校验的代码缩减
-- 在 Slurm GPU 集群上批量运行重写任务
+- 让编码 Agent 从第一遍就写出精简代码
+- 把已有仓库压缩为 token 更少的 nano 版本
+- 对程序化视频仓库做渲染校验后压缩
+- 在 Slurm GPU 集群上批量执行重写任务
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L22: - ***nano-skill*** is an always-on skill that keeps agent-written code lean from the first pass—across **general so
 > L23: - ***nanolize*** rewrites any existing repository into a compact nano repo while preserving every behavior you sele
-> L90: > **Requirements:** Python 3.11+, Git, and `bwrap` (bubblewrap) on Linux (required for Claude Code / Gemini runners
+> L42: Copy the zero-daemon skill folders from `nano-skill/`—**`nano-coding`** (general software) and **`nano-code2video`*
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `88cbec7325e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f9cdc8fa6c4` · [字段定义](../../DATASET.md)*

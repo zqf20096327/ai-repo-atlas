@@ -2,9 +2,9 @@
 
 ⭐ 358 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zhaoyang97/Paper-Notes-en) · [官网](https://en.papernotes.org) · 组织维护 · 中文 README
 
-**AI 顶会论文结构化笔记库：5 分钟读懂一篇顶会论文**
+**面向研究者的顶会 AI 论文结构化笔记合集与阅读站**
 
-收录 NeurIPS、ICML、ICLR、CVPR、ACL、EMNLP、ECCV、AAAI 等会议的 24000+ 篇 AI/LLM/NLP/CV 论文笔记，按 62 个研究方向（LLM Reasoning、VLM、Agent、RLHF、RAG 等）组织目录，并附各会议完整论文清单 Markdown。持续更新并公开版本发布记录与后续会议 Roadmap，提供配套网站在线阅读（含全文搜索与跨会议 Top 100 主题榜单），许可为 CC BY-NC-SA 4.0（非商业）。
+聚合 24000+ 篇 AI/LLM/NLP/CV 顶会论文的结构化笔记，覆盖 NeurIPS、ICLR、CVPR、ACL、ICML、AAAI、EMNLP、ECCV/ICCV 等会议，按 50+ 研究方向（LLM 推理、VLM、Agent、RLHF、RAG、自动驾驶等）组织成目录文件夹，并提供在线站点（全文搜索、各方向跨会议 Top 100 榜单）。持续按会议批次更新，每篇论文附全量论文清单 Markdown。内容以 CC BY-NC-SA 4.0 发布，禁止商用。纯内容仓库，无安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 覆盖 15 个会议届次的论文笔记与完整论文清单
-- 按 62 个研究方向组织目录（llm_reasoning、multimodal_vlm 等）
-- 配套网站支持全文搜索与跨会议 Top 100 主题榜单
-- 持续更新，附后续会议 Roadmap
+- 24000+ 篇顶会论文笔记，覆盖 16 个会议批次
+- 按 50+ 研究方向组织目录，含各方向笔记数统计
+- 在线站点提供全文搜索与跨会议 Top 100 榜单
+- 每批会议附全量论文清单 Markdown 文件
 
 ## 适用场景
 
-- 快速了解某篇顶会论文的核心内容
-- 按研究方向浏览跨会议的高影响论文
-- 跟踪新会议（如 ICLR 2027）论文清单发布
+- 5 分钟快速了解一篇顶会 AI 论文的核心内容
+- 按研究方向（如 LLM Agent、多模态）追踪跨会议进展
+- 检索某个会议（如 ICLR 2026）全部论文的笔记列表
 
 ## 场景标签
 
-`精选清单` `教程课程` `科研工具` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L10: **Read a top-tier AI paper in 5 minutes — one repo to keep up with the latest AI progress.**
 > L12: - 📖 **24000+** AI · LLM · NLP · CV top-venue paper notes
-> L14: - 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics and 62 research areas
+> L14: - 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics · Auto Driving and 50 research areas
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ef3c0a3fc056` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9215fc993b3f` · [字段定义](../../DATASET.md)*
