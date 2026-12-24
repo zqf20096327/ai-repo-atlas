@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/peremartra/optipfair) · [官网](https://peremartra.github.io/optipfair/) · 个人维护
 
-**给开发者压缩 LLM 的结构化剪枝与知识蒸馏库**
+**给开发者做 LLM 结构化剪枝、蒸馏与偏见分析**
 
-Python 库，对 GLU 类 transformer 模型执行结构化剪枝：按层重要性移除整层（depth），或按 PPM 方法削减 MLP 内部神经元（width），再用内置知识蒸馏（cross-entropy + Skew KLD 组合损失）恢复剪枝后模型的性能，无需自建训练循环。另提供偏差分析工具，基于内部激活的三种可视化（PCA、Mean Difference、Layer Heatmap）考察模型对人口统计属性的处理。支持 CUDA/MPS/CPU 设备自动选择，提供 CLI、Colab notebook 及 HF Spaces 在线演示。
+面向 GLU 类 Transformer 模型的结构化剪枝库：按层重要性分析移除整层（深度剪枝）或收缩 MLP 内部维度（宽度剪枝，默认 PPM 方法），并内置知识蒸馏（交叉熵 + Skew KLD 联合损失）在剪枝后恢复性能，支持级联构建 T→M→S 模型家族。另提供基于内部激活的人口属性偏见可视化（PCA、Mean Difference、Layer Heatmap）。通过 pip 安装，运行于 NVIDIA GPU、Apple Silicon 与 CPU，配套 Colab 笔记本、CLI、HF Spaces 在线演示与可部署的 REST API 项目。是 Manning 图书《Rearchitecting LLMs》的官方配套实现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Python 库，对 GLU 类 transformer 模型执行结构化剪枝：按层重要�
 
 ## 能力要点
 
-- 深度剪枝基于校准数据的层重要性分析选择被移除层
-- 内置知识蒸馏 API，组合损失可调（alpha/beta/temperature 等参数）
-- 偏差分析基于内部激活的三种可视化方式
-- 在 Qwen3.5-0.8B 上给出剪枝前后参数量与基准保留率数据
+- 深度剪枝（移除整层）与宽度剪枝（收缩 MLP 维度）可级联使用
+- 内置知识蒸馏恢复性能，无需自定义训练循环
+- 基于内部激活的模型偏见可视化分析工具
+- 支持 Llama、Mistral、Gemma、Qwen 及多模态 VLM
 
 ## 适用场景
 
-- 压缩开源 LLM 以降低部署成本
-- 剪枝后通过蒸馏恢复模型在基准上的表现
-- 可视化检查模型内部对人口统计属性的处理方式
+- 压缩 LLM 参数量以降低推理成本并保留性能
+- 用蒸馏从大模型级联产出一系列小模型
+- 检查模型内部对人口属性的处理是否存在偏见
 
 ## 场景标签
 
-`模型量化` `微调` · 领域:训练与推理
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L16: >**Companion Library:** OptiPFair is the official open-source implementation for the upcoming Manning book **Rearch
-> L31: Heal the pruned model with built-in **knowledge distillation**. No custom training loop needed.
-> L36: Works with Llama, Mistral, Gemma, Qwen and other GLU-based models, on **NVIDIA GPUs, Apple Silicon and CPU**.
+> L21: Big language models are expensive to run. OptiPFair removes the parts of a model that contribute the least, then tr
+> L33: Heal the pruned model with built-in **knowledge distillation**. No custom training loop needed.
+> L158: `opf.distill_model()` trains the pruned model to recover performance using a combined loss (cross-entropy + Skew K
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `89f379311a09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f92032f35c28` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
 
-**零 Python 的本地 LLM 与多模态推理引擎，附带 LLVM 编译语言**
+**零 Python 依赖的本地 LLM 与多模态推理引擎及 LLVM 编译器**
 
-以自研 LLVM 语言（TypeScript 语法）实现的单一原生二进制工具：提供本地 LLM 服务（OpenAI/Anthropic/MCP API 接口与 /monitor 仪表盘）、25+ 多模态模型族（图像/视频/3D/语音/OCR）的进程内 GPU 推理，以及 VokDB 数据库、静态编译器与实时 Web 应用能力。面向需要本地推理与原生开发的开发者；安装为预编译二进制，也可从源码 bootstrap，需 LLVM 15+ 等构建工具链。当前为 Developer Preview 0.y.z，语法与 ABI 仍会变动。
+以自举 LLVM 语言（TypeScript 语法）实现的原生推理与编译平台：单一静态二进制提供 OpenAI/Anthropic/MCP 兼容的本地 LLM 服务与 /monitor 监控面板，另有 @vok/ai-media 运行 25+ 多模态模型家族（图像生成/视频/超分/3D GLB/语音克隆/ASR/OCR）。同仓库包含 Vok 编译器、VokDB（PostgreSQL 16 线协议）、实时 Web 应用框架与多语言 VM。提供 CLI 安装脚本与源码构建；标注为 Developer Preview 0.y.z，语法与 ABI 在 1.0 前仍会变动。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 单二进制提供 OpenAI/Anthropic/MCP API 本地 LLM 服务与 /monitor 仪表盘
-- 25+ 原生多模态模型族：图像生成/编辑、视频、3D GLB/高斯溅射、语音克隆/TTS/ASR/OCR
-- 自托管 LLVM 编译器，TypeScript 语法编译为约 984 KiB 静态原生二进制
-- VokDB 数据库兼容 PostgreSQL 16 wire 协议，含 SIMD 列式分析
+- 单一原生二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 仪表板
+- 25+ 多模态模型家族进程内 GPU 推理（CUDA/ROCm/Metal），零 Python/PyTorch/ComfyUI
+- 自举 LLVM 编译器，984 KiB 静态二进制，支持 TypeScript 与 Vok 源文件
+- VokDB 采用 PostgreSQL 16 线协议与列式分析
 
 ## 适用场景
 
-- 在本地 GPU/CPU 上启动 LLM 服务并通过 OpenAI 兼容 API 调用
-- 生成与处理图像、视频、3D 模型和语音，无需 Python/PyTorch 环境
-- 用 TypeScript 语法编译独立的原生程序与实时 Web 应用
+- 在本地 GPU 上运行 LLM 服务并通过 OpenAI 兼容 API 接入
+- 本地生成图像/视频/3D 资产与语音、转写音频
+- 用 TypeScript 语法编译独立原生程序与实时 Web 应用
+- 自托管带列式 SQL 的 VokDB 数据库
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `视频生成` · 领域:内容生成
+`推理引擎` `多模态` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b5cebc42c037` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b7abf588cd83` · [字段定义](../../DATASET.md)*

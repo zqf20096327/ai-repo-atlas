@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
-**面向 AI 助手的 GitLab MCP 服务器：2 工具覆盖 1651 项 GitLab 操作**
+**给 AI 助手接入 GitLab 的 MCP 服务器，覆盖 1651 个操作**
 
-以单一二进制/容器形式提供的 MCP 服务器，将 GitLab REST 与 GraphQL API 封装为最多 1,651 项动作的目录，默认暴露 2 个动态 find/execute 工具以压低启动上下文 token 占用（可切 minimal 表面），支持逐域或逐动作的工具表面。提供只读、安全预览、写前确认与按名排除等护栏；通过 GitLab personal/project/group token 或 OAuth 鉴权，自动检测 Free/CE 到 Ultimate 的实例层级。发布带签名校验和、SBOM 与构建溯源，MIT 许可。
+一个用 Go 编写的 GitLab MCP 服务器，把 GitLab REST 与 GraphQL API 封装为最多 1,651 个操作的动作目录，通过两个动态发现/执行工具暴露给 Claude、Cursor、VS Code、Codex 等 MCP 客户端。默认两工具模式的启动上下文约 11,425 tokens，可切 minimal 档降至 1,994。提供只读模式、safe 模式（写操作预览）、按名排除工具与破坏性操作确认等护栏；支持 stdio 与 HTTP 两种传输，HTTP 模式支持 OAuth。按 MIT 许可发布，提供签名校验和、SBOM 与构建溯源。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 2 个动态工具覆盖最多 1,651 项 GitLab REST/GraphQL 动作，默认启动上下文 11,425 tokens
-- 只读模式、安全模式（写操作预览）与破坏性操作前确认等护栏
-- stdio 与 HTTP 两种传输，含 OAuth，适配 Claude Desktop、Cursor、VS Code 等 MCP 客户端
-- 发布制品带签名 checksum、SBOM 与构建溯源
+- 两个动态工具覆盖最多 1,651 个 GitLab 操作（Free 到 Ultimate 各版本）
+- 只读模式、safe 模式与破坏性操作前确认等护栏
+- stdio/HTTP 两种传输，HTTP 模式支持 OAuth
+- 分发形式包括 npm/PyPI/NuGet/Homebrew/winget/Docker 与 Claude Desktop 扩展
 
 ## 适用场景
 
-- 让 AI 助手用自然语言审查 merge request 或诊断流水线失败原因
-- 为团队提供共享部署的 GitLab MCP HTTP 服务并隔离各用户凭证
-- 在本地桌面客户端中通过 stdio 接入自托管 GitLab 实例
+- 让 Claude 或 Cursor 用自然语言审查 merge request、分析流水线失败原因
+- 通过对话列出分配给自己的 issue、生成版本发布说明
+- 为团队部署共享的 HTTP MCP 端点并隔离各用户凭证
 
 ## 场景标签
 
- · 领域:开发者工具/API 网关
+ · 领域:开发者工具/AI 编码助手基础设施
 
 ## 证据(README 行号)
 
+> L1: GitLab MCP Server: GitLab for your AI assistant, one action catalog, three MCP tool surfaces
 > L13: **All of GitLab for your AI assistant.** Up to 1,651 actions over GitLab's REST and GraphQL APIs, from Free to Ulti
 > L24: - **Three surfaces, two transports.** Two discovery tools by default, one tool per domain or one per action; stdio 
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `95a13d30a52b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79b1df0284bf` · [字段定义](../../DATASET.md)*

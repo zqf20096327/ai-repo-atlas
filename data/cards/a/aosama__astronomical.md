@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 个人维护
 
-**给 Mac 用户的本地 AI 工作室：内存超限时从 SSD 流式加载专家权重**
+**给 Mac 用户的本地 AI 工作室：内存受限也能跑大模型**
 
-面向 Apple silicon Mac 的开源 AI 应用，用户设定内存上限后运行稀疏 MoE 模型：热专家驻留统一内存（astro_expert_cache），其余专家按需从 SSD 读取且不降低量化精度。提供并排文档画布、打印/PDF 导出、本地 FLUX.2 图像生成、Kokoro/Phonon 朗读与 Whisper 听写。需 macOS 14 以上与 M 系列芯片；模型按需下载，各自携带上游许可证。
+面向 Apple silicon Mac 的本地 AI 应用：用户设定内存上限后，MoE 模型超出部分的热门专家保留在 RAM，其余从 SSD 按需读取，不降低模型精度。功能包括对话、多标签 Document Canvas、Print & PDF 导出、FLUX.2/Qwen-Image 本地生图、Whisper 本地语音输入、Kokoro 语音朗读、YouTube 转录与 PDF/Word 整文件读取。提供 OpenAI 与 Anthropic 兼容的 127.0.0.1:6732 本地 API 与 astronomical CLI，可直接启动 claude/codex 等编码代理。要求 M 系列芯片与 macOS 14+，模型按需下载且各带上游许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 内存超限时 SSD 专家流式加载，不降低模型精度（Apache 2.0）
-- 本地提供 OpenAI 与 Anthropic 兼容 API（127.0.0.1:6732），可对接编程 agent
-- Observatory 面板实时显示逐层 RAM/SSD 分布与内存压力
-- 集成文档画布、PDF 打印、图像生成、TTS 与 Whisper 听写
+- 设定内存上限后 MoE 专家从 SSD 流式读取，8 GB 上限运行 33.2 GB 模型
+- 本地提供 OpenAI 与 Anthropic 兼容 API（含流式、工具、视觉、语音转录）
+- 内置本地生图（FLUX.2 Klein、Qwen-Image）、TTS（Kokoro/Phonon）与 Whisper 听写
+- Observatory 面板实时展示每层 RAM/SSD 分布、token 速度与内存压力
 
 ## 适用场景
 
-- 在内存较小的 Mac 上私下运行 30B+ 级 MoE 模型
-- 把本地模型接入 claude/codex/opencode 等编程 agent
-- 本地完成文档起草、配图与打印导出
-- 在电脑上做语音听写与文档朗读
+- 在小内存 Mac 上本地运行大参数 MoE 模型
+- 把本地模型接入 claude/codex/opencode 等编码代理
+- 本地生成文档、PDF 排版与图像
+- 对 YouTube 视频和 PDF 做本地摘要与简报
 
 ## 场景标签
 
-`图像生成` `语音合成` `语音识别` `AI 助手` · 领域:对话与助手
+`语音合成` `语音识别` `多模态` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: Free, open-source AI studio for Apple silicon Macs. Tell Astronomical how much memory it may use, pick a model, and 
+> L19: A mixture-of-experts model activates only a small subset of experts for each token. When a model is larger than the
 > L81: Astronomical serves both the **OpenAI** and **Anthropic** local APIs at `http://127.0.0.1:6732/`—including chat wit
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `077cc026d404` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a74df37a2627` · [字段定义](../../DATASET.md)*

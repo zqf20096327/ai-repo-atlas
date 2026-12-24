@@ -2,9 +2,9 @@
 
 ⭐ 70 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
 
-**给 TouchDesigner 用户的 MCP 服务器，用自然语言生成节点网络**
+**TouchDesigner 的 MCP 服务器：用自然语言让 AI 搭建节点网络**
 
-tdmcp 是面向 TouchDesigner 的 Model Context Protocol 服务器，由三部分组成：MCP 服务器（Node 程序，提供 514 个工具与内嵌的 629 个 operator、68 个 Python 类的知识库）、运行在 TouchDesigner 内部的 bridge（监听 9980 端口，实际创建/连接/检查/预览节点）以及用户的 AI 助手。工作流程为 create→verify→preview 循环，生成的网络自动排布为左到右布局。安装方式包括 Claude Desktop 的 .mcpb 一键扩展与 git clone 源码构建（Node 22+）。面向艺术家/音乐人与开发者两类读者提供文档。
+面向 TouchDesigner 的 Model Context Protocol 服务器，由三部分组成：AI 助手（Claude Desktop/Claude Code/Codex/Cursor）、Node 编写的 MCP 服务器、运行在 TouchDesigner 内部的 bridge。内嵌 629 个算子与 68 个 Python 类的参考知识库，提供 514 个工具，通过创建→校验→预览循环让 AI 生成音频响应、粒子、生成艺术、反馈、3D 等节点网络并自查错误。支持 OSC/MIDI/DMX/NDI 外部 IO，可选接入 AI 图像/视频/音乐与创意 RAG（默认关闭）。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ tdmcp 是面向 TouchDesigner 的 Model Context Protocol 服务器，由三部�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内嵌 629 个 operator、68 个 Python 类的 TouchDesigner 参考知识库
-- 514 个工具，含 create_feedback_network/create_audio_reactive 等一键生成器
-- bridge 在 TouchDesigner 内真实创建节点并以缩略图预览，create→verify→preview 自检循环
-- 支持 OSC/MIDI/DMX/NDI 外部 IO 与控制面板、预设
+- 内嵌 629 算子、68 Python 类的知识库供 AI 使用真实算子
+- 514 个工具分三层，从一行生成器到原子级节点操作
+- create → verify → preview 循环，AI 自查并预览生成结果
+- 支持 OSC/MIDI/DMX/NDI 外部控制与控制面板预设
 
 ## 适用场景
 
-- 用自然语言让 AI 搭建音频反应、生成艺术、粒子或反馈类节点网络
-- 为视觉演出实时调节控制面板旋钮并映射到 MIDI/DMX 控制器
-- 让 AI 检查并修复 TouchDesigner 网络中的错误
+- 让 Claude/Cursor 用一句话生成音频响应粒子系统等视觉网络
+- 实时视觉演出中通过控制面板和 MIDI 映射调参
+- 为 TouchDesigner 项目批量搭建并自动排布节点
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:创意编程/实时视觉
 
 ## 证据(README 行号)
 
 > L12: **tdmcp is a Model Context Protocol (MCP) server
-> L28: - **Real execution** — a small **bridge** running inside TouchDesigner that
 > L62: 2. **The tdmcp server** — a small Node program that gives the AI a set of
+> L64: 3. **The bridge** — a tiny piece that runs *inside* TouchDesigner so the server
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `09e00fe33523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f23034cefd73` · [字段定义](../../DATASET.md)*

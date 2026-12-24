@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**检验 LLM judge 可信度并校正其评分的 CLI/Python 工具**
+**核验 LLM judge 可信度并修正其评分的评估工具库**
 
-judge-checker 是一个验证 LLM 评审（judge）质量的工具：将 judge 输出与人工标签对齐，计算 kappa、Krippendorff's alpha 等一致性统计量与置信区间，支持二元/序数/名义/A-B-tie 成对四种量表，多标注者时与共识比较；probe 检查位置/长度/自偏好偏差，estimate 命令基于校准集的敏感度/特异度校正测试集通过率（含可靠性与守门阈值，可接入 CI）。输出 JSON/Markdown judge card 与 HTML 报告，结果与种子可复现。面向构建 LLM 评测流水线的开发者。
+judge-checker 是一个 Python 库与 CLI 工具，用于校验 LLM judge 的评分质量：将 judge 已产出的 verdicts 与人工标签对比，输出 kappa、Krippendorff's alpha、95% CI 等一致性统计并生成 judge card（JSON/Markdown/HTML）。支持 pass/fail、有序（如 1-5）、名义类别与 pairwise（A/B/tie）四种量表，多标注者时与共识比较；probe 检查位置/长度/自偏好偏差；correct_pass_rate 按敏感度与特异度修正测试集通过率；reliability 报告 pass@k/pass^k；LLM judge 可经 YAML（LiteLLM 模型名）描述并运行，含 SQLite 缓存。面向运行评测的开发者，人工标签为校准前提。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ judge-checker 是一个验证 LLM 评审（judge）质量的工具：将 judge �
 
 ## 能力要点
 
-- validate 命令对照人工标签计算一致性统计量与 95% 置信区间
-- correct_pass_rate 按敏感度/特异度校正 judge 原始通过率并给出区间
-- probe 检查位置、长度与自偏好偏差；check_consistency 检查跨运行一致性
-- 每次运行产出 judge card（JSON/Markdown），可渲染为 HTML 报告
+- validate 支持四种量表（binary/ordinal/nominal/pairwise）与多标注者共识比较，输出含方法说明的 judge card
+- estimate 一条命令完成 judge 运行、一致性与跨 run 稳定性检查及误差修正后的通过率
+- probe 检查 position/length/self-preference 偏差；--fail-under-kappa 可接入 CI 门禁
+- SQLite 缓存 judge 调用，同输入同种子产出字节一致的卡片
 
 ## 适用场景
 
-- 上线前验证评测流水线中 LLM judge 与人工标注的一致性
-- 在 CI 中设置 kappa 阈值门槛，不达标即构建失败
-- 用校准集人工标签校正 judge 给出的通过率
-- 检测 judge 是否存在位置或长度偏好等偏差
+- 上线评测流水线前核验 LLM judge 与人工标注的一致性
+- 在 CI 中对 judge 质量设置 kappa 门槛自动拦截
+- 用校准集修正 judge 在测试集上的偏差通过率
+- 检查 judge 多次运行下判定结果是否稳定
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ judge-checker 是一个验证 LLM 评审（judge）质量的工具：将 judge �
 
 > L3: **Check whether your LLM judge can be trusted, and correct the scores it produces.**
 > L11: > a YAML file and get agreement, consistency across runs and a pass rate corrected for the
-> L12: > judge's error rate from one command (`judge-checker estimate`). `judge-checker probe` checks
+> L245: Describe the judge in a `judge.yaml`: the model (any LiteLLM model
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9d3cb00f5357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `106cd72d88bd` · [字段定义](../../DATASET.md)*

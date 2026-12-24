@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vibheksoni/UniClaudeProxy) · 个人维护
 
-**让 Claude Code 接入任意 LLM 后端的 Anthropic API 代理**
+**让 Claude Code 接入任意 LLM 后端的 API 转换代理**
 
-基于 FastAPI 的本地 API 代理，运行在 localhost:9223，将 Claude Code 发出的 Anthropic Messages API 请求转换为 OpenAI 兼容 API（含 DeepSeek、GLM、Ollama、vLLM 等）、Google Gemini 原生 API 或 Anthropic 直通格式，并把响应以 Anthropic SSE 事件流回传。支持原生 function calling 与 ReAct XML 回退（面向无原生工具调用的模型）、thinking 块转换、图像三种处理模式、系统提示词替换、config.json 热重载；默认仅接受 localhost 连接。面向希望 Claude Code 使用非 Anthropic 模型的开发者，以 git clone + pip 安装运行。
+基于 FastAPI 的本地代理，将 Anthropic Messages API 请求翻译为 OpenAI 兼容、Google Gemini、DeepSeek、GLM、Ollama 等后端格式，供 Claude Code 直接调用任意模型。支持 SSE 流式、原生函数调用及无原生工具调用模型的 ReAct XML 回退、thinking 块转换、图像三种处理模式、config.json 热重载，默认仅监听 localhost。通过 git clone 源码并 pip 安装依赖运行，模型路由由配置文件按 provider/model 映射完成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Anthropic ↔ OpenAI/Gemini/Claude 直通的双向协议转换与 SSE 流式回传
-- ReAct XML 工具调用回退，支持无原生 function calling 的模型（如本地 Ollama）
-- thinking/reasoning 块提取与 Gemini thoughtSignature 往返转换
-- config.json 热重载、系统提示词替换、默认 localhost-only 安全模式
+- Anthropic Messages API 与 OpenAI/Gemini 协议的双向转换与 SSE 流式回传
+- 对无原生函数调用的模型（如本地 Ollama 模型）注入 ReAct XML 工具描述并解析回 tool_use
+- config.json 文件监听热重载，无需重启
+- 默认 local-only 模式拦截非 localhost 连接
 
 ## 适用场景
 
-- 在 Claude Code 中使用 DeepSeek、GLM、Gemini 或本地 Ollama 模型
-- 把 Claude Code 的 API 流量统一路由到自选的推理后端
-- 让拒绝 Claude 身份提示词的模型通过系统提示词替换正常工作
+- 在 Claude Code 中使用 DeepSeek、GLM、Gemini 等模型替代默认后端
+- 通过 Ollama 或 LM Studio 让 Claude Code 调用本地模型
+- 为不支持原生工具调用的模型补齐 Claude Code 工具调用能力
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L16: **UniClaudeProxy** is a lightweight, high-performance FastAPI proxy that lets Claude Code talk to **any LLM backend
-> L251: Claude Code CLI  -->  UniClaudeProxy (localhost:9223)  -->  Any LLM Provider
-> L252: (Anthropic fmt)       Route + Convert + Stream              (OpenAI/Gemini/etc)
+> L23: Claude Code CLI  -->  UniClaudeProxy (localhost:9223)  -->  Any LLM Provider
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `d62f7ddc8db2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6fa4c5ac5137` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
 
-**本地优先的健康数据 MCP 服务器，供 AI 助手分析个人健康记录**
+**个人健康数据的本地 MCP 服务器：带证据分级的 AI 查询**
 
-本地运行的 Model Context Protocol 服务器，读取 Apple Health、Garmin、Fitbit、Oura、WHOOP、Health Connect 等个人健康导出数据，存入本地 SQLite，提供 20 个工具覆盖原始测量、纵向统计与数据健康检查。每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级（如 suggestive/supported），HRV 的 SDNN 与 RMSSD 统计不混用。通过 pip 安装，可搭配 LM Studio/Ollama 本地推理或 Claude Desktop/Cursor/Windsurf 云端客户端，支持 HEALTH_PRIVATE_FIELDS 字段级脱敏与可选 SQLCipher 加密。
+面向个人健康数据导出（Apple Health、Fitbit、Garmin、Oura 等）的本地优先 MCP 服务器：数据与分析存于本地 SQLite，提供 20 个工具覆盖原始测量、纵向统计与数据健康检查。每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级，防止 AI 将弱数据表述为强结论；HRV 的 SDNN/RMSSD 不混算，混合即拒绝。支持字段级隐私脱敏、可选 SQLCipher 加密，通过 pip 安装并可接入 LM Studio、Ollama 或云端客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级
-- 支持 Apple Health/Garmin/Fitbit/Oura/WHOOP/Health Connect 等多源导入，存入本地 SQLite
-- 0.12 版支持 launchd/systemd 定时自动同步 Oura 拉取与 Apple Health 推送
-- HRV 的 SDNN 与 RMSSD 不做转换，混合统计的范围分析会被拒绝
+- 每个分析结果附带 ClaimEvidence 证据分级与来源溯源
+- 本地 SQLite 存储，服务器无遥测、默认无网络调用
+- HRV 的 SDNN/RMSSD 统计口径不混合，混合区间拒绝计算
+- 字段级脱敏（HEALTH_PRIVATE_FIELDS）与可选 SQLCipher 加密
 
 ## 适用场景
 
-- 把可穿戴设备健康导出接到 Claude Desktop 等客户端做自然语言问答
-- 在纯本地环境用 LM Studio/Ollama 分析健康数据，数据不出本机
-- 对敏感健康指标做字段级脱敏后再交给云端 AI
-- 避免 AI 对稀疏样本的健康趋势做过度解读
+- 让 Claude Desktop 等客户端用自然语言查询自己的健康数据趋势
+- 结合 Apple Watch/Oura 等可穿戴设备数据做长期量化自我分析
+- 在不把健康数据上传云端的前提下接入本地模型推理
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A local-first Model Context Protocol (MCP) server for personal health exports (Apple Health, Health Auto Export, Gar
+> L5: A local-first Model Context Protocol (MCP) server for personal health exports (Apple Health, Health Auto Export, Hea
 > L185: Quantified Self MCP ships with 20 specialized tools spanning raw measurements, longitudinal statistics, and data h
+> L190:                               MCP Protocol
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9218c4ecfc83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6cbc9d0371a` · [字段定义](../../DATASET.md)*

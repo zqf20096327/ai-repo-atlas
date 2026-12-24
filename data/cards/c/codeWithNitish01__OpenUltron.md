@@ -2,9 +2,9 @@
 
 ⭐ 3,462 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
 
-**Windows/Android 免费语音 AI 助手，可代为操作设备**
+**Windows/Android 语音助手：对话并用 Pilot 代为操作设备**
 
-面向个人用户的语音助手，覆盖语音问答、提醒、日历/邮件、摄像头视觉、屏幕解读等功能，并提供 Pilot 模式：读取屏幕按钮与字段后自动点击、滚动和输入，在发帖/发送/购买/删除等操作前先询问确认。支持三种推理方式：链接的 PC、OpenRouter/NVIDIA/Google 免费 key、或手机本地的 Gemma；PC 端可用 Ollama 完全离线。Windows 端需 uv 与 Node.js 22+ 从源码安装，Android 提供 APK 测试版，尚无 Play Store 或 iOS 版本。
+面向 Windows 10/11 与 Android 的开源语音助手，基于 Stanford 的 OpenJarvis 构建。用户可通过语音或文字提问，或启用 Pilot 模式让 AI 控制鼠标/触屏完成应用操作；在发帖、发送、购买、删除等风险动作前需用户确认。支持三种思考方式：链接 PC、OpenRouter/NVIDIA/Google 免费密钥、手机端 Gemma 离线模型；语音唤醒词、语音识别与 Voice ID 离线运行。桌面端通过 uv+Node.js 从源码安装，Android 提供 APK 测试版。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Pilot 模式自动操作 Windows 应用与网页，风险操作前询问
-- 唤醒词与语音识别离线运行，支持 Voice ID 只响应本人
-- 本地 Ollama 或手机 Gemma 可完全离线使用
-- PC 与手机通过 Tailscale QR 码配对，共享聊天历史
+- Pilot 模式代为点击、滚动、输入，风险动作前询问 Yes/No
+- 语音唤醒词、离线语音识别与 Voice ID（仅响应机主声音）
+- 三种运行方式：PC 联动、免费 API 密钥、手机端 Gemma 离线
+- PC 与手机经 Tailscale QR 码链接，共享对话历史
 
 ## 适用场景
 
-- 动口不动手地查询天气、日程、邮件并设置提醒
-- 让 AI 代为操作手机 App 或电脑网页完成发帖等动作
-- 希望语音助手在断网/本地环境下仍可使用
-- 用摄像头翻译菜单或识别物品
+- 语音问天气、日程、邮件，让助手朗读与起草
+- 让 Pilot 代为操作 Windows 应用或 Android 屏幕（如发帖、点赞）
+- 无网络环境下用本地模型维持语音助手功能
+- 用摄像头识别菜单翻译、物品问答或卡路里估算
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`语音 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: ### One free, open-source assistant for Windows and Android. Ask it anything out loud, or switch on **Pilot** and it
-> L55: |**Pilot**: clicks or taps, scrolls and types in your apps|✅|✅ Android 11+|
-> L63: |Works offline|✅ with Ollama|✅ with Google Gemma|
+> L94: - **Three ways to think.** Your PC's brain, free keys from OpenRouter, NVIDIA or Google, or Google's Gemma on the p
+> L116: |Works without internet|Not stated|**The voice assistant does** (local model). Pilot needs a model to plan clicks.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bf6b26415849` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `16a1ac96c7c2` · [字段定义](../../DATASET.md)*

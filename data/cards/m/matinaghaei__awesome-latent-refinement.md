@@ -2,9 +2,9 @@
 
 ⭐ 46 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
-**面向研究者的潜空间迭代推理与规划论文清单**
+**潜空间迭代推理与规划研究论文清单**
 
-一份 awesome 型研究论文聚合清单，主题是用迭代潜状态计算进行推理与规划的模型和 agent。条目按推理模型（专用 reasoner、循环语言模型）与交互 agent（视觉-语言-动作模型、无模型规划、强化学习内计算）组织，按年份排列，部分条目附代码、HuggingFace 资源与网站链接；清单明确列出排除标准（纯文本自我精炼、文本空间搜索等）。使用者为机器学习研究者。
+以 awesome-list 形式整理「在潜空间进行迭代计算以完成推理与规划」的研究文献。收录条目按推理模型（专用推理架构、循环语言模型）与交互智能体（视觉-语言-动作模型、无模型规划、强化学习中的计算分配）等类别组织，按年份排列，并在可用时链接论文、代码、checkpoint 等工件。仓库还声明了收录范围，排除纯文本自细化等非潜空间迭代方法。面向研究人员，供检索与跟踪该方向的论文与开源实现。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按推理模型与交互 agent 两大类组织论文条目，按年份排列
-- 部分条目附带代码、HuggingFace 资源与项目网站链接
-- 列出明确的收录排除标准（如纯文本 self-refinement 不收录）
-- 提供贡献指南与 LICENSE 文件
+- 按推理模型与交互智能体两大类组织论文条目
+- 条目附 arXiv/代码/HuggingFace 链接（可用时）
+- 明示收录标准并排除纯文本自细化类方法
 
 ## 适用场景
 
-- 调研潜空间推理与循环深度方向的研究进展
-- 查找带开源实现的 latent refinement 相关论文
-- 了解强化学习中内部计算与规划的研究脉络
+- 调研潜空间迭代推理（looped/recurrent）方向的论文
+- 查找带开源代码与 checkpoint 的相关研究实现
+- 跟踪该领域按年份更新的新工作
 
 ## 场景标签
 
@@ -37,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L19: ## 🧠 Overview
+> L1: 🧬 Awesome Latent Refinement
 > L29: The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and
-> L31: ## 🧬 Reasoning Models
+> L203: ### 🚫 Excluded (Reasoning Models)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8c633eb521eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2e0be7e01e29` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
 
-**TypeScript 能力路由框架：一次编写，供 agent/编辑器/团队复用**
+**团队协作构建 AI 自动化能力的 TypeScript 路由框架**
 
-以 typed route 形式封装能力的 AI 自动化平台：一条路由从 source（MCP/direct/http/cron）经操作到目的地，同一能力可作为 MCP 工具、HTTP 端点或定时任务被 agent、编辑器与团队调用。agent 本身也是路由，模型调用同样受 .authorize()/.throttle()/.retry()/.timeout()/.circuitBreaker() 约束。全部内置功能（认证、重试、缓存、MCP、ACP、shell 隔离）以插件形式提供，由 craft.config.ts 声明安装。CLI 运行于 Bun（>=1.1.0），Node 用户需编程式嵌入。
+Routecraft 以类型化 TypeScript 路由封装能力：从源经操作到目标的管线，同一能力可作为 MCP 工具、HTTP 端点、定时任务或本地 agent 可调用项运行。agent 本身也是路由，模型调用与普通步骤同样适用授权、限流、重试、超时与熔断。自带 craft-harness 示例 agent（聊天、沙箱 shell、抓取、记忆、审批、调度），CLI 运行于 Bun，Node 用户可编程式嵌入。所有内置功能均以插件形式提供，未安装插件即拒绝执行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 同一能力按 source 决定暴露方式：MCP 工具、HTTP 端点、定时任务
-- craft-harness 示例：由可读可改的普通 route 组成的完整 agent（chat、沙箱 shell、fetch/search、记忆、调度、人工审批）
-- MCP 双向支持：暴露路由为工具，也可在 agent 工具表中调用其他 MCP server 的工具
-- shell() 在隔离层执行命令，含每次命令一个临时 Docker 容器，默认拒绝出网
+- 一份能力代码同时作为 MCP 工具、HTTP 端点、定时任务或本地调用
+- agent 是路由：授权/限流/重试/熔断同样作用于模型调用
+- 内置 craft-harness 完整 agent（聊天、沙箱 shell、记忆、审批、调度）
+- 插件化架构：direct/MCP/agents/ops 等均为插件，按配置声明安装
 
 ## 适用场景
 
-- 为团队沉淀可复用的能力路由，让多个 agent 与编辑器共享调用
-- 在自己的编辑器里通过 ACP/MCP 与本地 agent 对话
-- 把长任务交给后台工具运行并支持断点恢复（defer/resume）
+- 为编辑器里的 Claude Code/Cursor 等 agent 提供团队共享的 MCP 工具
+- 构建带会话、审批与持久化后台任务的自有 agent
+- 将内部能力统一为 HTTP 端点与定时任务，统一授权与安全边界
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` `模型网关` · 领域:Agent 开发
+`Agent 框架` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: Routecraft is the open source AI automation platform your teams build on together. A capability is a route: a typed
-> L70: Everything Routecraft ships beyond the route grammar is a plugin: direct endpoints, retries, caching, authenticatio
-> L113: - `packages/ai` – AI integrations: LLM providers, agents, embeddings, MCP server / client, ACP
+> L79: - **MCP both ways.** Expose routes as tools with `mcp()` and the `mcp` plugin; call other servers' tools as `MCP(se
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `94fe7d7b49e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d1eb9668d081` · [字段定义](../../DATASET.md)*

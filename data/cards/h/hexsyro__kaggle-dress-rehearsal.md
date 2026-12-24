@@ -2,9 +2,9 @@
 
 ⭐ 44 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hexsyro/kaggle-dress-rehearsal) · 个人维护
 
-**Kaggle 验证纪律教学项目：分层CV、三种调参对比与榜上过拟合模拟**
+**Kaggle 验证纪律教学项目：分层CV、三种调参策略与公私榜模拟**
 
-一个模型选择流程的教学实验仓库：在 Telco 客户流失数据集（7,043 条）上运行 KFold 与 StratifiedKFold 对比、GridSearchCV/RandomizedSearchCV/Optuna 三种搜索策略计时对比，以及模拟 public/private leaderboard 划分的榜上过拟合实验。README 记录了本次运行的具体数值结论，并以脚本（src/）与 5 个 Kaggle notebook 两种形式提供，另列出扩展实验方向。项目目的在于练习验证与调参技能，而非交付可复用的软件包。
+以 Telco 客户流失数据集为载体的模型选择实验项目，面向学习 Kaggle 竞赛验证方法的用户。核心机制包括：对比普通 KFold 与 StratifiedKFold 的折间稳定性、在同一搜索空间下对比 GridSearchCV / RandomizedSearchCV / Optuna 三种调参策略的得分与耗时，以及用模拟的 public/private 排行榜切分（各 1,409 行）探测榜单过拟合。代码以 src/ 模块与 5 个 Kaggle notebook 提供，全部指标为 ROC-AUC，固定种子 42。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- KFold vs StratifiedKFold 折间稳定性对比（ churn 占比标准差 0.0072 vs 0.0002）
-- GridSearchCV、RandomizedSearchCV、Optuna 三策略同空间对比并计时
-- public/private leaderboard 划分模拟，10-50 次调参试验的 AUC 跟踪
-- src/ 脚本与 5 个可在 Kaggle 打开的 notebook 双形式提供
+- KFold vs StratifiedKFold 折间稳定性量化对比（分层后正类占比标准差从 0.0072 降至 0.0002）
+- GridSearchCV、RandomizedSearchCV、Optuna 三种搜索策略同空间对比并计时
+- 模拟 public/private 排行榜切分检测 leaderboard overfitting
+- 提供端到端 Kaggle notebook 与可复用 src/ 代码
 
 ## 适用场景
 
-- 练习交叉验证与分层抽样的正确用法
-- 比较不同超参数搜索策略的得分与耗时
-- 模拟 Kaggle 榜上过拟合现象并学习规避方法
+- 练习在类别不平衡数据上选择正确的交叉验证方式
+- 学习比较网格搜索、随机搜索与贝叶斯优化的成本收益
+- 理解对 public 榜反复调参可能带来的私有榜风险
+- 复现或扩展排行榜过拟合实验（更小的 public 切分、更大的搜索空间）
 
 ## 场景标签
 
-`模型评测` `教程课程` · 领域:评测与运维
+`教程课程` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L5: This project runs a full, disciplined model-selection pipeline that mimics exactly what a real Kaggle competition de
-> L79: |Skill|Where|
+> L85: ## 📊 Skills Practiced
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `451261dc309e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `cb247b10ac44` · [字段定义](../../DATASET.md)*

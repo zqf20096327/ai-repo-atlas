@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YYYJH1/auction-night) · [官网](https://yyyjh1.github.io/auction-night/) · 个人维护 · 中文 README
 
-**六个 LLM 在六种拍卖规则下竞拍的回放实验**
+**六个 LLM 与两个规则机器人在六种拍卖规则下竞拍的复放实验项目**
 
-以拍卖为舞台的多模型对抗演示：六个语言模型座位加两个规则机器人，在英式、荷兰式、一价/二价密封、全支付、盲盒六种机制下竞拍十二个标的，随后由主持人与两名评审复盘。每场记录为可逐字节离线回放的静态页面，含排行榜与赛季存档。支持无 key 的模拟场次、本地 vLLM/Ollama 模型场次（人可入座一个座位）与经阿里云百炼 API 的真实模型场次。MIT 许可，需 Python 3.12+ 与 uv。
+用 Python 编排的拍卖实验：六个语言模型座位和两个规则机器人为十二件拍品竞价，分别采用英式、荷兰式、一级/二级密封、全支付、盲盒六种教科书拍卖机制，并由主持人与两位裁判复盘。每晚对局以种子驱动保存为逐字节可复放的录像，发布为静态网页；排行榜与赛季数据随仓库发布。真实模型经阿里云百炼 API 调用，本地开放模型可经 vLLM/Ollama 免费运行，也支持无 key 的模拟对局和人类玩家占座。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 六种教科书拍卖机制与真实模型混编出价
-- 逐字节可复现的离线静态回放页与排行榜
-- 本地开源模型经 vLLM/Ollama 免费跑全场，人类可占一个座位
-- 种子提交与合谋检查等透明性文档
+- 六种教科书拍卖机制（英式、荷兰式、一级/二级密封、全支付、盲盒）
+- 每晚对局保存为逐字节可复放录像并发布为静态网页
+- 支持 vLLM/Ollama 本地模型、无 key 模拟对局与人类玩家占座
+- 提供种子提交、串谋检测等透明度文档
 
 ## 适用场景
 
-- 观察不同 LLM 在拍卖机制下的出价行为
-- 课堂演示拍卖理论与机制设计
-- 本地跑一场零成本的模型拍卖夜
+- 观看并猜测各模型在盲盒拍卖中的出价结果
+- 本地用开放模型组织一晚免费拍卖对局
+- 研究 LLM 在不同拍卖机制下的出价行为与串谋迹象
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  Six language models and two rule-based bots bid for twelve lots under six textbook auction rules. Afterwards a host
 > L18: - Six language models and two rule-based bots bid for twelve lots in one night.
-> L69: A night with real models goes through the API of Alibaba Cloud Model Studio (Bailian). The night in the GIF cost ab
+> L21: - Every night is saved as a recording that replays byte for byte without a network, and it is published as a static
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0308f99a1898` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `27a13d3e06d0` · [字段定义](../../DATASET.md)*

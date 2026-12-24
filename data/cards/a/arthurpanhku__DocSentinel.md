@@ -1,10 +1,10 @@
 # arthurpanhku/DocSentinel
 
-⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
 
-**面向安全团队的 AI SSDLC 平台：自动评估安全文档与合规**
+**面向安全团队的 AI SSDLC 文档评估与合规平台**
 
-基于 React 控制台 + FastAPI 服务 + MCP/A2A 网关的 SSDLC（安全软件开发生命周期）平台，用 LangChain/LangGraph 编排六个阶段专属 AI agent，对安全文档、问卷和报告做多格式解析与自动评估，输出含风险项、合规差距与修复建议的结构化报告。支持上传组织政策与标准构建 RAG 知识库作为评估依据；可接入 OpenAI、Anthropic、Qwen、DeepSeek 或本地 Ollama。评估结果进入人工审核队列，agent 不能自行批准；提供 MCP 工具供 Claude Desktop、Cursor 等编码 agent 调用。
+以证据驱动的 AI SSDLC 控制平面：安全团队提交安全问卷、设计文档或审计报告后，经多格式解析（PDF/Word/Excel/PPT/文本）与 RAG 知识库检索，由六个分阶段 Agent 生成风险分级、合规缺口与整改建议的结构化报告；Agent 输出仅作为提案，经确定性策略校验、审计留痕后须人工审批。架构为 React 控制台 + FastAPI 服务 + MCP/A2A 网关，可接入本地审查流程、CI/CD 与多 Agent 平台。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 覆盖 6 个 SSDLC 阶段的专属 AI agent 与技能（STRIDE/DREAD 威胁建模、SAST/DAST 分诊等）
-- 多 LLM 接入：OpenAI、Anthropic、Qwen、DeepSeek 或本地 Ollama，单一接口切换
-- RAG 知识库按阶段分集合，检索组织政策与标准作为评估依据
-- 威胁证据 Critic：对 STRIDE 威胁给出 supported/contradicted/insufficient_evidence 判定并附来源摘录
+- 六个 SSDLC 阶段 Agent：需求、设计（STRIDE/DREAD 威胁建模）、开发、测试、部署、运营
+- 证据优先策略：AI 摘要不能替代 SARIF、测试报告、SBOM 或来源证明
+- RAG 知识库按阶段分区，基于 Chroma 存储、可选 LightRAG 图工件
+- MCP 与 A2A 1.0 网关对外部 Agent 开放评估能力但不授予审批权
 
 ## 适用场景
 
-- 安全团队批量处理安全问卷与审计报告，生成结构化风险评估
-- 在需求与设计阶段早期做自动威胁建模与合规差距分析
-- 让 Claude Desktop/Cursor 等编码 agent 通过 MCP 调用安全评估能力
-- 用组织政策与标准知识库支撑一致的评估结论
+- 自动化安全问卷与设计文档的首轮评审与差距分析
+- 对 SAST/DAST 报告做分诊、优先级排序并映射到威胁模型
+- 上传企业安全政策与标准，做有据可查的合规评估
+- 在发布前由人工审批 AI 生成的控制证据与放行决策
 
 ## 场景标签
 
-`网络安全` `文档解析` · 领域:知识与检索
+`多智能体` `文档解析` `RAG` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: **DocSentinel** is an AI-powered **SSDLC (Secure Software Development Lifecycle) platform** for security teams. It 
-> L143: Submit security questionnaires, design documents, or audit reports. DocSentinel analyzes them using configured LLM
+> L26: **DocSentinel** is an evidence-driven **AI SSDLC control plane** for security
+> L142: Six dedicated AI agents, each with phase-specific skills, prompts, and knowledge base collections. Run individual 
+> L151: Submit security questionnaires, design documents, or audit reports. DocSentinel analyzes them using configured LLM
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `cf2ba432a44b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `bd880ce776b4` · [字段定义](../../DATASET.md)*

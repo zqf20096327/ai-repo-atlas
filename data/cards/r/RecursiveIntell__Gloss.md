@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/RecursiveIntell/Gloss) · 组织维护
 
-**本地优先的桌面研究笔记本：来源导入、溯源对话与引用**
+**本地优先的源文档研究笔记本：导入资料后基于来源做问答与引用**
 
-基于 Tauri 2 与 Rust 的本地优先桌面笔记本，面向希望从来源导入到模型回答路径可审查的用户。功能覆盖笔记本隔离目录、多格式来源导入（PDF/DOCX/EPUB/URL/YouTube 字幕等）、SQLite FTS5/BM25 与本地 HNSW 稠密检索融合、带引用与回执的对话，以及报告/摘要/闪卡等结构化 Studio 输出。限制：仅以源码分发，无签名安装包与升级流程；交互式模型对话需配置 provider，实时模型覆盖窄且依赖环境。
+以 Tauri 2 + React 19 + Rust 实现的本地桌面笔记本，将导入的源文件、SQLite 状态、对话、笔记与运行回执存于各笔记本隔离目录。检索层提供本地 FTS5/BM25 与 HNSW 稠密检索及倒数排序融合，支持 all/selected/none 三种检索范围；聊天经 provider 适配器连接 Ollama、llama.cpp、OpenAI、Anthropic，产出带引用与回执的回答。Studio 模块生成报告、摘要、测验、思维导图等结构化输出，LLM 不可用时提供确定性回退。当前仅以源码分发，维护目标是 Linux x86_64，未提供 tagged 二进制发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- SQLite FTS5/BM25 + 本地 HNSW 稠密检索与倒数排名融合
-- 来源级 provider 适配器：Ollama、llama.cpp、OpenAI、Anthropic
-- .glosspkg.tar.gz 可移植笔记本归档，逐文件 SHA-256 校验
-- 报告/摘要/闪卡/时间线等结构化输出，LLM 不可用时提供确定性回退
+- 本地 FTS5/BM25 与 HNSW 稠密检索，含倒数排序融合
+- 可回放聊天事件与引用、回退、生成回执
+- Studio 结构化输出（报告/测验/思维导图等）带确定性回退
+- .glosspkg.tar.gz 笔记本打包归档，含 per-file SHA-256 校验
 
 ## 适用场景
 
-- 在本地导入文献与资料，进行带引用的溯源对话
-- 从导入来源生成学习材料：大纲、FAQ、闪卡、测验、学习指南
-- 管理可导出备份且数据完全留在本地的笔记本
+- 把本地文档、URL、音视频导入笔记本后做来源可溯源的问答
+- 在无云服务、数据不出本机的环境下做研究笔记
+- 从导入资料生成学习指南、测验卡、大纲等结构化材料
 
 ## 场景标签
 
-`知识库管理` `RAG` `文档问答` `科研工具` · 领域:知识与检索
+`文档问答` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: > A local-first desktop notebook for source-grounded research and chat.
+> L24: Gloss is for people who want a source-implemented local notebook that makes the intended path from imported source 
 > L130: - Source-level provider adapters exist for Ollama, llama.cpp, OpenAI, and Anthropic. Automated transport contracts
-> L133: - SQLite FTS5/BM25 and local HNSW dense retrieval with reciprocal-rank fusion.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `58446954266e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `09232514cfba` · [字段定义](../../DATASET.md)*

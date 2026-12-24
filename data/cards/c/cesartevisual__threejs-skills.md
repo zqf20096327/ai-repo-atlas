@@ -2,9 +2,9 @@
 
 ⭐ 35 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cesartevisual/threejs-skills) · 个人维护
 
-**面向 Three.js 编码 agent 的 26 项技能包（SKILL.md 集合）**
+**面向编程 agent 的 26 个 Three.js 技能合集**
 
-社区维护的 Three.js AI 技能集合，采用 Agent Skills（SKILL.md）格式，通过 skills CLI 安装到 Claude Code、Cursor、Codex 等编码 agent，也可克隆或手动复制到项目的技能目录，Grok 等聊天助手可直接粘贴 SKILL.md 使用。技能覆盖场景/相机/数学、几何与实例化、材质与纹理、光照阴影、资产加载优化、自定义着色器与 TSL、WebGPU、React Three Fiber、物理、粒子与高斯泼溅、性能、可访问性、测试、部署、版本升级与废弃 API 处理、WebXR、空间音频、BIM/GIS 数据、产品查看器与游戏等。项目独立于 Three.js 官方维护者，MIT 许可。
+社区维护的 Three.js Agent Skills 格式技能合集，包含 26 个技能文件，覆盖场景/相机/几何、材质、光照、资源加载、着色器与 TSL、WebGPU、React Three Fiber、物理、粒子与高斯泼溅、无障碍、性能、测试、部署与版本升级等主题；通过 skills CLI 安装到 Claude Code、Cursor、Codex 等宿主的项目技能目录，也可 clone 或手动拷贝 SKILL.md 使用。项目独立于 Three.js 官方维护者，以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 26 个按 Three.js 主题组织的 SKILL.md 技能
-- 通过 npx skills CLI 支持按 agent 或按技能定向安装
-- 支持 Claude Code、Cursor、Codex 目录约定及聊天助手粘贴方式
-- 包含版本升级（r170→r187）与废弃 API 处理技能
+- 26 个按主题划分的 Three.js 技能（场景、着色器、WebGPU/TSL、R3F、物理等）
+- Agent Skills 格式，通过 npx skills CLI 安装，支持指定 agent 或技能
+- 支持项目级或 --global 个人级安装，Grok 等聊天助手可直接粘贴 SKILL.md
+- 指导 agent 读取项目已安装的 Three.js 版本再使用版本敏感 API
 
 ## 适用场景
 
-- 让编码 agent 按现有技术栈构建响应式 3D 产品查看器
-- 为已有 Three.js 项目加载 GLB 资产或修复模型裁剪问题
-- 将旧版本 Three.js 项目升级并清除废弃警告
-- 用 agent 编写自定义着色器与 WebGPU/TSL 代码
+- 让 Claude Code/Cursor/Codex 在 Web 项目中构建 3D 页面与游戏
+- 加载并优化 GLB 资产、编写自定义着色器
+- 将旧版本 Three.js 项目升级并清理弃用警告
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Community-maintained AI skills for Three.js. Help coding agents build scenes and games, load models, write shaders a
-> L7: Uses the Agent Skills format. Install with the skills CLI for Claude Code, Cursor, Codex, and other supported agents
+> L63: |Skill|Covers|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `0bfcbc8ac859` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `da574a48ac6a` · [字段定义](../../DATASET.md)*

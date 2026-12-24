@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT-0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-solutions-library-samples/global-capacity-orchestrator-on-aws) · [官网](https://aws-solutions-library-samples.github.io/global-capacity-orchestrator-on-aws/) · 组织维护
 
-**在自选 AWS 区域运行 AI 与 HPC GPU 工作负载的开源编排平台**
+**在自选 AWS 区域运行 AI/HPC GPU 工作负载的开源编排平台**
 
-部署在用户自己 AWS 账户中的 AI/HPC 工作负载编排平台：在 EKS Auto Mode 集群上运行 LLM 训练与推理、批处理 ML 和 HPC 任务，通过单一 IAM 认证的 API、CLI 与 MCP 服务器跨一个或多个区域提交作业。提供容量感知的区域选择（读取 spot 分数、价格历史、容量预留）、跨区域推理端点自动故障转移、EFS/FSx 输出持久化，并内置 KEDA、Volcano、Kueue、KubeRay 等生态组件与 Prometheus/Grafana 观测栈。面向需要在多区域调度 GPU 加速器的 ML 工程师与平台团队。
+部署在用户自己 AWS 账户中的开源平台：通过 EKS Auto Mode 集群运行 LLM 训练与推理、批处理 ML 和 HPC 负载，统一经 IAM 认证的 API、CLI 与 MCP server 访问。提供跨区域容量查询（gco capacity）、按容量信号自动选区（--auto-region）、推理端点跨区域部署与自动故障转移；可选接入 AWS PCS（Slurm）与 SageMaker HyperPod 作为额外计算后端。通过 cdk.json 配置调度器、存储与可选服务，仪表盘展示全局集群状态与成本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单命令部署，跨任意数量 AWS 区域的 EKS Auto Mode 集群
-- 容量感知放置：--auto-region 按 spot 分数/价格/容量预留选区域
-- 一键部署 vLLM/SGLang/Triton 推理端点并自动跨区域故障转移
-- 提供 REST API、gco CLI 与 MCP 服务器，可自建调度器
+- 单一 IAM 认证 API/CLI/MCP 入口覆盖一个或多个 AWS 区域
+- gco capacity 读取 spot 放置分数、价格历史与容量预留，--auto-region 按容量排序选区
+- 一条命令部署 vLLM、SGLang 或 Triton 推理端点，商业分区经 Global Accelerator 自动跨区域故障转移
+- gco autopilot 打开 Claude Code、OpenAI Codex 或 OpenCode 并预接 GCO MCP server
 
 ## 适用场景
 
-- 在多个 AWS 区域调度 LLM 训练与批处理 GPU 作业
-- 跨区域部署推理端点并获得自动故障转移
-- 作业必须留在指定区域（数据驻留/容量预留）时保持统一 API
-- 在自有调度器或平台上复用 GCO 的 REST API
+- 跨多个 AWS 区域运行 GPU 训练与批处理作业并自动选择有容量的区域
+- 在指定区域部署推理端点并需要自动跨区域冗余
+- 为蛋白质设计等大规模 AI 实验在多区域调度数百至上千 GPU
+- 用 Slurm/HyperPod 负载挂到统一 API 之下而无需自行管理多套集群
 
 ## 场景标签
 
-`MLOps` `推理引擎` `模型训练` · 领域:训练与推理
+`MLOps` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L33: **Global Capacity Orchestrator (GCO)** is an open-source platform for AI and HPC workloads that you deploy in your 
 > L34: LLM training and inference, batch ML and HPC run on EKS Auto Mode clusters in the AWS Regions you choose, one or ma
-> L111:  The job, queue, template, inference and cost operations are an IAM-authenticated REST API with OpenAPI documents 
+> L109: - **Agent-ready.** `gco autopilot` opens Claude Code, OpenAI Codex or OpenCode on Amazon Bedrock with the GCO MCP 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `332d8406500a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4ce87d70b7da` · [字段定义](../../DATASET.md)*

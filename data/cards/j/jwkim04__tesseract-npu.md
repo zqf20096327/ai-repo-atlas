@@ -2,9 +2,9 @@
 
 ⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jwkim04/tesseract-npu) · 个人维护
 
-**开源全栈 FPGA NPU，加速 LLM 本地推理**
+**面向开发者的开源 LLM 推理 NPU（FPGA 全栈实现）**
 
-面向 LLM 推理的开源 NPU 全栈实现，分三部分：SystemVerilog 编写的 NPU 核（含片上 RISC-V 控制核）、C++20 固件运行时与内核 SDK（Tesseract Basis）、以及含 llama.cpp 与 PyTorch 后端的软件栈。实现在 AMD Alveo U200 FPGA 上运行 GGUF 模型，支持 full/matmul 两种执行模式与多 token 预测；无 FPGA 时可用 bit-exact 模拟器在 x86-64 Linux 上经 quickstart 脚本构建并对话。提供性能基准、性能剖析报告与调试工具链。
+在 AMD Alveo U200 FPGA 上实现的全栈开源 NPU，用于运行 GGUF 大模型：Core 为 SystemVerilog 编写的 NPU 核（含 RISC-V 控制核），Basis 为 C++20 固件、内核库与 SDK，软件层提供 llama.cpp 与 PyTorch 后端、Pivot 图调度器、位精确模拟器与验证工具。通过 llama.cpp 的 -ngl 直接运行 GGUF 模型，支持 MoE、MTP 投机解码与 DFlash-2 drafter；整套栈可在无 FPGA 卡的位精确模拟器上运行（Linux x86-64）。README 给出多款模型的 prefill/decode 吞吐与每瓦数据。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- NPU 核+固件 SDK+软件栈三合一的全栈开源实现
-- 无 FPGA 可用 bit-exact 模拟器运行整个栈并聊天
-- llama.cpp 直接运行 GGUF 模型，支持 MoE 与多 token 预测
-- 提供 tsr-selftest/klcheck/tsr-prof/tsr-top 等验证与调试工具
+- SystemVerilog NPU 核 + C++20 固件/SDK + llama.cpp、PyTorch 双后端的全栈开源实现
+- 位精确模拟器：无需 FPGA 卡即可在 Linux x86-64 上试运行并生成逐 token 剖析报告
+- 支持 MoE 路由算子、multi-token prediction 与独立 drafter 模型投机解码
+- 附 tsr-selftest/klcheck/numcheck/tsr-prof/tsr-top/tsr-dbg 等验证、剖析与调试工具
 
 ## 适用场景
 
-- 在 Alveo U200 FPGA 上本地推理 GGUF 格式 LLM
-- 没有硬件时用模拟器研究和验证 NPU 设计
-- 为芯片开发自定义 C++20 内核并在控制核上运行
-- 分析每个 decode token 的周期分布与设备计数器
+- 在 Alveo U200 上用 llama.cpp 加速运行 GGUF 大模型
+- 没有 FPGA 卡时用模拟器体验 NPU 推理并分析 token 剖析报告
+- 基于内核 SDK 与 PyTorch 后端开发自定义内核或接入自有模型
+- 研究 NPU 微架构、图调度与软硬件协同设计
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `951f43f8fa1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3f8900c5dbef` · [字段定义](../../DATASET.md)*

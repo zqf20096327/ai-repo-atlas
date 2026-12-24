@@ -2,9 +2,9 @@
 
 ⭐ 118 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/GET-Foundation/get_model) · 组织维护
 
-**跨人类细胞类型转录调控基础模型（General Expression Transformer）**
+**跨细胞类型转录调控多模态基础模型框架，供科研训练与推理**
 
-论文配套的官方实现：基于 Transformer 的模块化框架，包含 Region Embedding、Transformer Encoder 与任务专属头（表达预测、ATAC 预测等），支持微调、继续预训练与结果解释；配置管理采用 Hydra，通过 YAML 与命令行覆盖运行实验。面向基因组学/单细胞方向的研究者，提供 pip、conda、Docker/Singularity 三种安装途径与教程数据。因果分析依赖需手动安装的 R 包 pcalg；许可为 CC BY-NC 4.0，商用需联系作者。
+GET（General Expression Transformer）是人类细胞类型转录调控基础模型的官方实现，采用 transformer 架构（Region Embedding、Transformer Encoder、任务头），支持表达预测、Motif→ATAC 预测、微调与解释等任务。以 Python 包 get_model 与分析接口 gcell 提供，用 Hydra 管理 YAML 配置与命令行实验；提供 pip、conda/mamba、Docker/Singularity 三种安装途径，预训练数据与 checkpoint 存于 AWS S3（Requester Pays）。许可为 CC BY-NC 4.0，商用需联系作者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Transformer 架构的转录调控基础模型，含表达/ATAC 等任务头
-- 支持微调、继续预训练与 motif→ATAC 预测教程
-- Hydra 配置管理与命令行训练脚本
-- 提供 pip/conda/Docker/Singularity 多种安装方式
+- transformer 架构基础模型，支持表达与 ATAC 预测等任务头
+- Hydra YAML 分层配置与命令行训练/微调接口
+- 提供 Docker/Singularity 镜像与 Jupyter notebook 运行方式
+- 预训练数据、教程数据与 checkpoint 位于 AWS S3（Requester Pays）
 
 ## 适用场景
 
-- 在我的细胞类型数据上微调并解释转录调控模型
-- 预测 ATAC 信号或基因表达
-- 基于预训练数据继续预训练定制模型
+- 在自有 scATAC/scRNA 数据上微调转录调控模型
+- 运行 Motif→ATAC 预测与模型解释分析
+- 用于跨细胞类型转录调控的因果发现研究
 
 ## 场景标签
 
-`微调` `科研工具` · 领域:学习与行业
+`科研工具` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A foundation model of transcription across human cell types.
-> L120: GET uses a transformer-based architecture with several key components:
-> L121: - Region Embedding
+> L9: A foundation model of transcription across human cell types.
+> L126: GET uses a transformer-based architecture with several key components:
+> L168: A foundation model of transcription across human cell types. Nature (2024). https://doi.org/10.1038/s41586-024-083
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ceb9c7082c65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2334a438b3ff` · [字段定义](../../DATASET.md)*

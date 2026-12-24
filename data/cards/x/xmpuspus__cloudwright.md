@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xmpuspus/cloudwright) · 个人维护
 
-**给云架构开发者：自然语言生成 Terraform、成本与合规报告的 CLI**
+**用自然语言生成云架构规格、成本估算、合规报告与 Terraform**
 
-把一行自然语言描述转成类型化 YAML 规格、区域感知的成本分解、映射到 HIPAA/SOC 2 等控制 ID 的合规报告，以及 Terraform/OpenTofu/Pulumi/CloudFormation 基础设施代码。覆盖 AWS、GCP、Azure 与 Databricks 共 114 个 service key。仅 design/modify/chat/adr 四个命令调用模型，review/compliance/plan 等离线命令无需 API key。提供 Python API 与 MCP server，可通过 integrate 命令接入多款编码 agent。Python 3.12+，MIT 许可。
+CLI 工具：输入一句英文需求，产出可提交 diff 的类型化 YAML 规格、按组件和区域的成本分解、映射到 HIPAA/SOC 2 等控制 ID 的合规报告，以及 Terraform/OpenTofu/Pulumi/CloudFormation 代码。迁移规划以依赖图组织波次并用证据门控关闭。仅 design/modify/chat/adr 四个命令调用模型，review/plan 等无需 API key。提供 MCP server 供 11 种编码 agent 接入，及 Python API 与 Web 画布。要求 Python 3.12+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自然语言生成 typed spec、成本分解、控制映射合规报告与基础设施代码
-- HIPAA/SOC 2/PCI-DSS/FedRAMP/GDPR/ISO 27001/NIST 800-53 控制 ID 映射，部署前检查
-- MCP server 暴露 24 个工具，经 integrate 命令接入 11 款编码 agent
-- 迁移规划基于依赖图分波次执行，阻塞证据缺失时迁移验证返回退出码 2
+- 一句自然语言生成规格、成本、合规报告与基础设施代码
+- 覆盖 AWS/GCP/Azure/Databricks 共 114 个 service keys
+- MCP server 暴露 25 个工具，支持 Claude Code、Cursor 等 11 种编码 agent
+- 导出带安全默认值：S3 公共访问阻止、RDS 加密多 AZ、IMDSv2
 
 ## 适用场景
 
-- 用自然语言起草带成本与合规控制的云架构规格
-- 迁移规划前生成带证据门槛的分波次方案
-- 在编码 agent 内运行同一套设计与合规检查
+- 上线前对架构规格做合规控制映射与评分
+- 用自然语言快速产出多云 Terraform 与成本估算
+- 规划并验证迁移波次，缺失证据时阻止关闭
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L12: cloudwright design "HIPAA healthcare API on AWS with Postgres and Redis"
 > L15: Cloudwright turns one line of English into a typed spec, a cost breakdown, a control-mapped compliance report,
-> L17: and evidence gates. It covers AWS, GCP, Azure and Databricks across 114 service keys. Only `design`, `modify`,
+> L44: Add `--json` before any subcommand for machine-readable output, or `--stream` to watch tokens arrive. Set `ANTHROPI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ca0ad5bd41de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8a9ecb966c86` · [字段定义](../../DATASET.md)*

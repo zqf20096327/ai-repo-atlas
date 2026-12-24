@@ -1,10 +1,10 @@
 # SpaceCoder-Kafka/codex-co2
 
-⭐ 60 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SpaceCoder-Kafka/codex-co2) · [官网](https://spacecoder-kafka.github.io/codex-co2/) · 个人维护 · 中文 README
+⭐ 60 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SpaceCoder-Kafka/codex-co2) · [官网](https://spacecoder-kafka.github.io/codex-co2/) · 组织维护 · 中文 README
 
-**把 Codex 会话共享给团队浏览器协作的桌面工具**
+**为 Codex Desktop 加多人协作：同事浏览器共享同一 AI 会话**
 
-为官方 Codex Desktop 提供多人协作能力的桌面应用：分享者保持 Codex Desktop 运行，Co² 通过现有本地接口或桥接插件接入指定会话，不修补、不替换原程序；协作者经公网 TLS 中继或内网 HTTP 用浏览器加入，向同一 Agent 发消息，无需安装或登录 Codex。支持邀请审批、逐条消息审批、会话级共享范围控制，并可将对话导入 Claude Code、DeepSeek Harness 等其他 Agent 继续执行。macOS/Windows 提供 DMG、Cask 与安装包。
+围绕官方 Codex Desktop 的会话共享工具：分享者保持 Codex Desktop 运行，Co² 通过现有本地接口或桥接插件接入（不修补、不替换），将选中的一条会话经出站 TLS 中继或内网 HTTP 开放给协作者浏览器。协作者无需安装或登录 Codex，可向同一 Agent 发消息，消息可逐条审批，工具审批仍在 Desktop 处理；支持导出问答为 HTML/Markdown 并导入自己的 Codex 继续。预览支持 Claude Code 与 DeepSeek Harness 互通。macOS 用 brew 安装，Windows/DMG 从 Releases 下载（未签名）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 浏览器端多人共享同一 Codex 会话，无需安装与登录
-- 接入现有 Codex Desktop，不重启、修补或替换
-- 邀请审批与逐条消息审批，工具审批保留在 Desktop
-- 支持将会话导入 Claude Code / DeepSeek Harness 作为独立副本继续
+- 协作者通过浏览器加入同一 Codex 会话，无需安装与登录
+- 分享者可逐条审批协作者与 Agent 消息，仅共享选中会话
+- 问答可勾选导出为离线 HTML/Markdown，或导入自己的 Codex 继续
+- 预览支持 Claude Code、DeepSeek Harness 互通
 
 ## 适用场景
 
-- 团队结对编程：同事直接向同一编程 Agent 补充指令
-- 工作交接：用另一台电脑的 Agent 导入对话继续推进
-- 现场代码评审：评审者在浏览器跟进回复与附件
+- 团队多人结对使用同一个 AI 编程 Agent
+- 评审者在浏览器跟进对话并查看引用文件
+- 把有价值的 Codex 对话导出留存或转移
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e48d8a1147b1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `44434071638e` · [字段定义](../../DATASET.md)*

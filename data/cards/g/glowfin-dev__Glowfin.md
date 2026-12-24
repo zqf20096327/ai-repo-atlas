@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
-**本地 RAG 代码库问答工具：逐句给出 file:line 引文并核验**
+**本地代码库问答引擎：逐句引用并核验 file:line 出处**
 
-面向开发者与代码库的本地检索问答引擎：将 checkout 的代码用 tree-sitter 解析为函数/类索引，四路检索（语义、关键词、定义名、精确文本）加本地重排，模型仅依据编号摘录作答，每句附 file:line 引文并由本地检查模型标注 verified/partial/not supported。除一次模型调用外全部本地运行，无需 GPU 或 PyTorch；支持 Ollama 完全离线，并能对比文档与代码漂移、经 GitHub Action 在 PR 中报告。
+面向开发者与编程 agent 的代码库问答引擎：对本地 checkout 建索引（tree-sitter 解析 + 符号表），一次问题经四种检索方式与本地重排后，由语言模型仅从摘录中作答，并对每句引用从磁盘重读核验，标注 verified/partly supported/not supported。提供 ask/chat/guide/tour/drift/check 等命令、MCP 服务器接入 Claude Code/Cursor 等 agent，以及 GitHub Action 在 PR 上检测文档漂移。除模型调用外全部本地运行，无 GPU 与 PyTorch 依赖。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每句回答附 file:line 引文并由本地模型核验支持度
-- 四路检索+本地重排，除模型调用外全部本地 CPU 运行
-- glowfin drift 检测文档漂移，可经 GitHub Action 在 PR 评论
-- 提供 MCP 服务器供 Claude Code、Cursor、VS Code 等调用
+- 每句答案附 file:line 引用并由本地模型核验标注
+- 四种检索方式并行 + 两个本地重排模型，仅 CPU 运行
+- glowfin mcp 将检索与核验暴露给 Claude Code/Cursor 等 MCP 客户端
+- 文档漂移检测可在 PR CI 中运行并导出 SARIF
 
 ## 适用场景
 
-- 接手新代码库时让 AI 给出带引文的导览
-- 在 PR 中自动检查文档与代码是否脱节
-- 让编码 agent 通过 MCP 检索和核验代码事实
-- 用 Ollama 在完全离线环境下做代码问答
+- 接手陌生代码库时获取带出处核验的导览与问答
+- 在 PR 中自动检测文档与代码不一致的地方
+- 通过 MCP 让编程 agent 调用经过核验的代码检索与事实核查
+- 配合 Ollama 在完全离线环境下使用
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: Ask about any repository and get answers taken only from its checked-out code,
-> L34: - **Answers come from your checkout, not from memory.** Glowfin searches the code you have on disk,
-> L97: 3. **Answer.** The language model writes from those numbered excerpts only, citing one for every
+> L35: - **Answers come from your checkout, not from memory.** Glowfin searches the code you have on disk,
+> L38: - **Every sentence is checked.** Each citation is re-read from disk before you see it, and local
+> L88: your checkout ─► index ─► search ─► language model ─► check ─► answer with citations
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `8ab576ace869` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39d5566e5eb9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 77 · CSS · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
-**面向 AI Agent 开发者的跨系统记忆可移植开放协议**
+**面向 AI agent 记忆的可移植互操作开放协议规范**
 
-Open Memory Protocol Initiative 制定 OMP 开放协议，用于在不同 AI 系统之间传输与转换 Agent 记忆，实现共享、可互操作的记忆层。仓库承载工作规范（v0.6）、各方提交的提案（Letta/IBM/Cognee 等）、原型代码与治理文档；协议聚焦统一的记忆对象模型、来源格式与交换格式，存储后端与内部架构留给实现方。目标场景首为 coding-agent harness。目前处于 pre-1.0 阶段，尚无参考实现。
+由 AI Disclosures Project 托管、IBM 与 Mozilla 共同召集的开放协议制定计划，目标是让 AI agent 的记忆可导出导入并在多个 agent 间共享。核心规范为两个文件：SPEC.md 定义记忆对象、元数据、来源与导出导入；RUNTIME.md 定义 remember/recall/forget 等运行时调用。当前为编辑草案 v0.6.1，v1.0 计划于 2026 年底/2027 年初发布，尚无参考实现，首个适配目标是 Claude Code、Codex、goose、Letta Code 等编码 agent harness。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Open Memory Protocol Initiative 制定 OMP 开放协议，用于在不同 AI 系
 
 ## 能力要点
 
-- 在多个 AI 系统间传输与转换 Agent 记忆的开放协议规范
-- 汇集 Letta、IBM、Cognee、Block 等多方提交的提案与原型
-- Python loader/validator 与 Cloudflare gateway 等实验性原型
-- TSG 治理：lazy consensus + DCO 签署
+- SPEC.md 定义记忆对象、来源、版本、遗忘与导出导入格式
+- RUNTIME.md 定义 remember/recall/forget 等共享记忆调用与一致性档位
+- 由 AI Disclosures Project 托管，IBM 与 Mozilla 共同召集，多家公司列为实施伙伴
+- 计划 2027 年底移交 Linux 基金会下的 Agentic AI Foundation
 
 ## 适用场景
 
-- 让有状态 Agent 在不同 coding-agent harness 之间迁移
-- 企业更换记忆提供商时无需重新摄取派生记忆对象
-- 为开源记忆项目提供共享的对象模型与交换格式
+- 把有状态 agent 从一个 harness 迁移到另一个而不丢失记忆历史
+- 企业更换记忆供应商时保留来源与权限信息
+- 多个 agent 工具读写同一份共享记忆
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: The Open Memory Protocol Initiative (OMPI) is building the Open Memory Protocol (OMP), an open protocol to *transpo
-> L26: Pre-1.0, no reference implementation yet. First target: coding-agent harnesses.
-> L67: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement mem
+> L16: The Open Memory Protocol Initiative (OMPI) is building the Open Memory Protocol (OMP), an open protocol for AI-agen
+> L114: The coding-agent harnesses surveyed (Claude Code, Codex, goose, OpenClaw, Letta Code, and others) all implement me
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `81f83c56d308` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cec00e35acd9` · [字段定义](../../DATASET.md)*

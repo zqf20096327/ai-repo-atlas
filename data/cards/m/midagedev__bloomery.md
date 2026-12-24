@@ -1,10 +1,10 @@
 # midagedev/bloomery
 
-⭐ 88 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
+⭐ 88 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护 · 中文 README
 
-**单工作站运行前沿 MoE 大模型的 GPU+CPU 混合推理服务器**
+**本地 MoE 推理服务器：在单工作站/Mac 上运行超显存大小的前沿 LLM**
 
-用 Rust 从 HTTP 层写到 CUDA/Metal 内核的本地推理服务器，作为 llama-server 的 drop-in 替换，暴露 OpenAI 与 Anthropic 兼容 API。核心机制是 MoE 专家在 GPU、主机内存与 NVMe 间自动分层放置，并按热专家动态驻留 GPU，支持加载超出显存的模型；直接读取 GGUF、NVFP4/MXFP4 safetensors 与 MLX 4-bit 目录，无需转换。面向本地运行前沿 LLM 的开发者和编码 agent 用户。
+纯 Rust 编写的推理服务器，提供与 llama-server 兼容的 OpenAI 与 Anthropic API。核心机制是将 MoE 专家自动分层到 GPU、主机内存与 NVMe，并动态把热点专家提升到 GPU；支持 GGUF、NVFP4/MXFP4 safetensors 与 MLX 4-bit 目录直接加载，内置 KV 量化、投机解码与多槽并发服务。可对接 Claude Code、coding agent 与任意 OpenAI 客户端；AMD GPU 暂不支持，贡献与 issue 接受英文或韩文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- MoE 专家跨 GPU/内存/NVMe 自动分层与热专家动态驻留
-- OpenAI 与 Anthropic 兼容 HTTP API，可直接接入 Claude Code 等编码 agent
-- 直接加载 GGUF、NVFP4/MXFP4、MLX 4-bit 目录，自动发现 mmproj 与推测草稿
-- KV 量化（-ctk/-ctv）与 --output-lang 解码期文字脚本控制
+- MoE 专家跨 GPU/内存/NVMe 分层放置与热点专家动态驻留
+- OpenAI/Anthropic 双 API，drop-in 替换 llama-server
+- 直接加载 GGUF、NVFP4/MXFP4 safetensors、MLX 4-bit，无需转换
+- 多槽并发（--parallel auto）与 NVMe 分页、双 NVMe 镜像分片
 
 ## 适用场景
 
-- 在单张显卡的工作站上运行超出显存容量的 MoE 大模型
-- 为 Claude Code 或其他编码 agent 提供本地 API 后端
-- Apple Silicon 上通过 Metal 服务量化大模型
+- 在单张消费级 GPU 的工作站上运行超出显存容量的 MoE 大模型
+- 为 Claude Code 或 coding agent 提供本地 API 后端
+- 在 Apple Silicon Mac 上通过 MLX/Metal 运行 35B 级模型
+- 需要多槽并发提供本地 LLM 服务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3:  Run frontier LLMs on one workstation or a Mac — fast on-GPU, and larger than your VRAM.
 > L4:  Drop-in <code>llama-server</code> (OpenAI &amp; Anthropic API), written in pure Rust from HTTP to CUDA and Metal ke
+> L46: - **Run models larger than your VRAM (and RAM).** Routed MoE experts automatically tier across GPU, host RAM, and N
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bf44ab86864a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c725d082ce19` · [字段定义](../../DATASET.md)*

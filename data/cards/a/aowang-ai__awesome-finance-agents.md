@@ -2,9 +2,9 @@
 
 ⭐ 105 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/aowang-ai/awesome-finance-agents) · [官网](https://finance-agents.dev) · 组织维护 · 中文 README
 
-**开源金融 LLM agent 中英双语策展清单：按金融职能组织选型**
+**面向金融从业者的开源金融 Agent 双语清单**
 
-按金融职能组织的中英双语开源金融 agent 清单，覆盖数据与工具、投研、多智能体决策、交易与组合、量化自动化、会计、风险合规、个人理财、评测与回测/防数据泄漏等 10 章。每章说明所解决的问题、收录的项目与一个避坑提示；以 🇨🇳 标注中国 A 股/中文项目，用 (sim)/(live)/(paper) 标注交易模式。每日维护并每周检查链接有效性，CI 运行 awesome-lint 与链接检查，并给出构建研究/交易/合规 agent 的章节阅读路径。
+按金融职能组织的开源 LLM 金融 Agent 清单，分为数据与工具、投资研究、多 Agent 决策、交易与组合、量化自动化、会计、风险合规、个人理财、评测与回测共 10 章。每章说明解决的问题、收录的开源项目和常见陷阱提示；条目按模拟盘/实盘标记，并标注中国 A 股及各区域数据源。维护者声明每日审核新提交、每周检查链接，CI 运行 awesome-lint。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 10 类金融职能组织的开源项目清单，中英双语
-- 每日收录审核，每周检查条目链接与维护状态
-- 标注地域数据源（🇨🇳/🇹🇷/🇰🇷/🇮🇳）与交易模式 (sim/live/paper)
-- 提供研究/交易/合规 agent 的分章阅读路径与失败模式检查表
+- 10 个金融职能章节组织条目，附核心问题导读
+- 双语（英文/简体中文）呈现
+- 条目标记 (sim)/(live)/(paper) 交易属性与地区数据源
+- 每日审核收录、每周链接检查，CI 运行 awesome-lint
 
 ## 适用场景
 
-- 为金融 agent 项目挑选行情数据、SEC 文件或 MCP 数据源
-- 搭建投研或交易 agent 前按章节路径系统学习相关开源项目
-- 面试或设计评审时用各章避坑提示做失败模式检查
+- 想找用于投研或交易的开源金融 Agent 项目
+- 构建合规、会计方向的 Agent 时寻找参考实现
+- 找面向中国 A 股或特定区域市场的数据工具与 MCP
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome Finance Agents Awesome
 > L3: > Open-source LLM agents for finance, organized by job: research, trading, operations, risk & compliance, personal f
-> L47: This is a shortlist, not a catalog. Links were checked when added; CI runs awesome-lint and a weekly link checker.
+> L7: This list is organized by **financial function**. Trading is one chapter; for a deeper trading-only catalog, see LLM
+> L11: **Daily maintenance.** We review new submissions and look for finance-agent projects worth listing every day; proje
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5d0b281a3199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `82e850d7e648` · [字段定义](../../DATASET.md)*

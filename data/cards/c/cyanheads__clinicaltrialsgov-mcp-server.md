@@ -4,7 +4,7 @@
 
 **面向 MCP 客户端的 ClinicalTrials.gov 试验检索与患者匹配服务器**
 
-以 MCP 协议封装 ClinicalTrials.gov 注册库的服务器：提供 7 个工具（研究检索、按 NCT ID 取完整记录、计数、字段值/定义发现、已发布结果获取、患者资格匹配）、1 个资源、1 个提示模板与 1 个技能文件。支持 STDIO 与 Streamable HTTP 两种传输，提供公共托管端点，无需 API key。分页、字段选择与结果分段均有大小上限与截断披露机制，错误以类型化错误码返回。通过 npm 包、Docker 镜像或源码分发。
+以 MCP 协议（STDIO 或 Streamable HTTP）封装 ClinicalTrials.gov 注册库的访问层：提供 7 个工具覆盖全文与字段级检索、按 NCT ID 获取完整方案记录与已发布结果、字段元数据发现、查询计数，以及按人口学/条件/生物标志物匹配招募中试验的患者筛选工具；另含 1 个资源、1 个分析提示与 1 个使用指南技能。无需 API key，可通过 npm 包或 Docker 镜像部署，并有公共托管实例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 7 个 MCP 工具覆盖检索、记录获取、计数、字段发现、结果与患者匹配
-- 患者按年龄/性别/条件/地理位置（含距离半径）匹配招募中的试验
-- 支持 STDIO 与 Streamable HTTP 传输，并提供公共托管端点
-- 分页、结果分段与字段裁剪带截断披露与类型化错误码
+- 7 个 MCP 工具：检索、记录获取、计数、字段发现、结果读取与患者匹配
+- 字段级过滤/排序/分页/地理半径过滤，与 ClinicalTrials.gov REST 名称别名兼容
+-  Typed errors 体系区分限流、上游超时等失败原因
+- npm 包、Docker 镜像与公共托管实例多种部署方式
 
 ## 适用场景
 
-- 让 Claude Desktop、Codex、Copilot 等 MCP 客户端检索临床试验数据
-- 按患者画像查找正在招募的候选试验及站点联系方式
-- 分析某治疗领域的试验格局与已发布结果
+- 让支持 MCP 的 AI 客户端检索和汇总临床试验数据
+- 按患者画像筛选招募中的候选试验
+- 对试验领域做数据驱动的格局分析
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L2:  Search ClinicalTrials.gov trials, retrieve study details and results, and match patients to candidate trials via MC
+> L3:  7 Tools • 1 Resource • 1 Prompt • 1 Skill
 > L15: Search 600K+ studies on ClinicalTrials.gov, the US National Library of Medicine's trial registry. Fetch full study 
-> L11: **Public Hosted Server:** https://clinicaltrials.caseyjhand.com/mcp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9b4d1b1653ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `503ac4aff3d8` · [字段定义](../../DATASET.md)*

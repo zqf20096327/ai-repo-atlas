@@ -2,9 +2,9 @@
 
 ⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
-**把 ChatGPT/SuperGrok/Claude 登录接入本地与自托管 n8n 的工具**
+**把 ChatGPT/Codex/SuperGrok 登录接入本地 n8n 的凭据编排向导**
 
-Relmio 是一个 Node.js CLI/向导工具，为 ChatGPT、Codex 客户端、SuperGrok 与 Claude 分别提供本地集成，把用户的 AI 订阅登录（OAuth/会话）接到私有本地应用与自托管 n8n，不转换为平台 API key。它以前台向导或后台 dashboard（127.0.0.1 回环）运行，提供安装向导、setup guide、relmio doctor 健康检查与生命周期命令（start/status/open/stop）。要求 Node.js 24/26，VPS 持久令牌存储与条款合规性被声明为未决问题。
+Relmio 以 npm 包与本地向导形式提供，在 127.0.0.1 运行仪表盘，为 ChatGPT、Codex 客户端与 SuperGrok 分别建立本地集成，将 OAuth 登录连接到私有本地应用与自托管 n8n。机制上使用 OpenAI 文档化的 Sign in with ChatGPT 协议，身份、计划权限与模型访问分开校验；提供 relmio doctor 环境检查、sidecar 更新、VPS 设置与无障碍的流式测试控制台。Claude 与本地模型适配为实验性；README 声明 VPS 持久令牌存储及条款合规性未决。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Relmio 是一个 Node.js CLI/向导工具，为 ChatGPT、Codex 客户端、Supe
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 分别管理 ChatGPT、Codex、SuperGrok、Claude 四类本地连接，凭据留在本地
-- 向导式 n8n 连接配置与 dashboard 服务状态刷新
-- relmio doctor 检查 Node.js、Docker 与连接状态
-- 支持本地与 VPS（自托管 n8n）两种部署路径
+- ChatGPT/Codex/SuperGrok 三套独立本地集成，凭据保存在本地
+- relmio doctor 检查 Node.js、Docker 与连接状态并以 JSON 输出
+- npx/npm/Homebrew/托管启动器多途径安装，带设置引导向导
+- Claude 订阅与本地模型（实验性）接入 n8n
 
 ## 适用场景
 
-- 让自托管 n8n 工作流使用 ChatGPT 订阅登录
-- 在本地 dashboard 集中管理多个 AI 连接状态
-- 把 SuperGrok 会话接入远程 n8n
+- 自托管 n8n 时用 ChatGPT 订阅登录调用模型
+- 本地仪表盘统一管理九个连接服务的状态
+- 通过 SuperGrok OAuth 伴随进程为远程 n8n 增加 Chat 能力
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Relmio provides separate local integrations for ChatGPT, Codex clients, and
-> L89: The command opens the foreground wizard on `127.0.0.1` without creating
-> L160: `relmio doctor` checks Node.js, Docker and the Relmio connections on this
+> L90: The command opens the foreground wizard on `127.0.0.1` without creating
+> L161: `relmio doctor` checks Node.js, Docker and the Relmio connections on this
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8113cd655187` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `64cee889ecf7` · [字段定义](../../DATASET.md)*

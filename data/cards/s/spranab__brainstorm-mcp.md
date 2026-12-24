@@ -2,15 +2,15 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/spranab/brainstorm-mcp) · [官网](https://www.npmjs.com/package/brainstorm-mcp) · 个人维护
 
-**让多个大模型在编辑器内多轮辩论并输出结构化综合的 MCP 服务器**
+**让多个 LLM 多轮互相辩论并给出结构化结论的 MCP 服务器**
 
-以 MCP 服务器形式运行的工具：组织 GPT、Gemini、DeepSeek、Claude 及本地 Ollama 等模型进行多轮辩论，各模型互相 critique，最终返回含建议、关键权衡、最大分歧的三点综合结论。支持三种运行方式：托管模式（通过宿主如 Claude Code 的子代理调用模型，无需 API key）、API 模式（直连各家 API）、CLI 模式（调用 PATH 上的 agent CLI，走订阅额度）。还提供快速多模型视角、多模型代码评审工具，及红队/苏格拉底辩论风格。面向在编辑器中使用 AI 辅助决策与代码评审的开发者。
+以 MCP 服务器形式运行，在编辑器/Agent 环境内组织 GPT、Gemini、DeepSeek、Claude 与本地 Ollama 等模型进行多轮辩论，各模型交叉批评对方回答，最终输出三要点综合结论（推荐、关键权衡、最大分歧）。提供三种运行模式：hosted 模式复用宿主环境已有模型、无需 API key；API 模式直连各厂商并行调用；CLI 模式调用 claude/codex 等代理 CLI 走订阅额度。另有 quick 模式、多模型代码评审和红队/苏格拉底辩论风格。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多轮辩论机制：各模型读取并 critique 彼此的回答
-- 三种模式：托管（零 API key）、直连 API、调用本地 agent CLI 走订阅额度
-- 提供 brainstorm/brainstorm_quick/brainstorm_review 等 7 个 MCP 工具
-- 支持注入代码、diff、架构文档作为辩论上下文
+- hosted/API/CLI 三种模式，hosted 模式零 API key
+- 多轮辩论与并行执行，单模型失败不中断
+- 7 个 MCP 工具：brainstorm、brainstorm_quick、brainstorm_review、add_provider 等
+- PATH 上的代理 CLI 启动时自动注册，可用订阅替代 API 计费
 
 ## 适用场景
 
-- 就 GraphQL vs REST 等技术选型让多模型辩论给出权衡
-- 用多个模型交叉评审 diff 并得到带严重级别的结论
-- 无 API key 环境下借助 Claude Code 托管模式直接使用
+- 在设计决策前让多个模型就 GraphQL vs REST 这类问题互相辩论
+- 对一段 git diff 做多模型安全与正确性评审
+- 用已有的 Claude Code/Codex 订阅跑多模型对比，不产生 API 费用
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: brainstorm-mcp runs multi-round debates between GPT, Gemini, DeepSeek, Claude
-> L43: - **Hosted mode** — No API keys needed. Uses models in your environment (Claude Opus/Sonnet/Haiku) via sub-agents
-> L242: |Tool|Description|Annotation|
+> L44: - **API mode** — Direct model API calls with parallel execution across OpenAI, Gemini, DeepSeek, Groq, Ollama
+> L244: |`brainstorm`|Multi-round debate between AI models (API or hosted mode)|readOnly|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `52f96005effa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ac851650f731` · [字段定义](../../DATASET.md)*

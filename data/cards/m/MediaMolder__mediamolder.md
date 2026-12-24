@@ -2,9 +2,9 @@
 
 ⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-23 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
 
-**FFmpeg 的图形化重设计：JSON 图配置的媒体处理引擎**
+**Go 语言实现的 FFmpeg 可视化重构引擎，内置 AI 媒体节点**
 
-以 Go 编写的媒体处理引擎，复用 FFmpeg 的 libav* 库，用 JSON 图文件与浏览器内拖拽 GUI 取代命令行字符串。功能包括：导入/导出 FFmpeg 命令行、运行前静态+探测校验与一键自动修复、逐节点实时指标（Prometheus/OTEL/SSE）、自适应闭环实时控制器（线程/预设/丢帧/缓冲）、多轨时间线视频编辑、码流头分析、Camera-RAW 解码。AI 相关能力以内置节点形式提供：YOLOv8 目标与人脸检测、whisper.cpp 语音转写、Vidi 2.5 场景理解、TwelveLabs 云端视频理解。
+基于 libav* 库（libavcodec/libavformat/libavfilter 等）重构 FFmpeg 的接口与编排层：以 JSON 文件定义处理图，提供浏览器端拖拽式图形编辑器、运行前静态+探测校验与一键自动修复、逐节点性能指标（Prometheus/OTEL/SSE）以及 --realtime 自适应闭环控制器（线程/preset/丢帧/缓冲调节）。支持导入与导出 FFmpeg 命令行。AI 能力以图节点形式内置：whisper.cpp 语音转写、YOLOv8 目标/人脸检测、Vidi 2.5 与 TwelveLabs 视频理解服务接入。安装方式为 brew（窗口外 L296）。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 浏览器内拖拽图编辑器，支持 FFmpeg 命令行双向转换
-- 运行前图校验与一键自动修复（去隔行/HDR 色调映射/硬件边界等）
-- 实时自适应控制器：500ms 闭环调节线程、预设与丢帧
-- AI 节点：YOLOv8 检测、whisper.cpp 转写、Vidi 2.5 与 TwelveLabs 集成
+- JSON 图定义 + 浏览器拖拽式 GUI，支持 FFmpeg 命令行双向导入导出
+- 运行前校验图拓扑/编解码兼容性并一键自动修复
+- --realtime 自适应闭环控制器（线程、preset、丢帧、缓冲）
+- 内置 whisper.cpp 转写、YOLOv8 检测、Vidi 2.5 与 TwelveLabs 节点
 
 ## 适用场景
 
-- 用可视化图编辑方式构建和运行复杂的音视频转码流水线
-- 为直播/HLS 点播等长时任务启用实时自适应码率控制
-- 在媒体处理图中直接加入目标检测、人脸识别或语音转写节点
-- 将现有 FFmpeg 命令导入 GUI 进行查看、校验和修改
+- 用可视化界面构建和校验 FFmpeg 转码/滤镜处理图
+- 为直播、HLS/DASH 播出发送实时自适应编码任务
+- 在媒体处理图中直接嵌入语音转写或目标检测节点
+- 对 H.264/H.265/AV1 码流做 NAL 单元级 trace 分析
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `人脸识别` `语音识别` · 领域:感知与多模态
+`语音识别` `目标检测` `人脸识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L3: **The modern media processing engine that gives you 100% of FFmpeg's power and performance — with a visual editor, b
 > L9: **MediaMolder is a ground-up redesign of FFmpeg’s interface and orchestration layers.** It uses the same battle-test
+> L157: For multimodal scene understanding — captions, temporal grounding, edit plans, QA — the built-in `vidi_analyzer` n
 > L161: For local, offline speech-to-text, the built-in `whisper_stt` node transcribes an audio stream to timestamped subt
-> L159: For cloud-hosted video understanding — index, search, caption, and embed clips via the TwelveLabs Marengo and Pega
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3e3b8ff0e4a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `59cff725456b` · [字段定义](../../DATASET.md)*

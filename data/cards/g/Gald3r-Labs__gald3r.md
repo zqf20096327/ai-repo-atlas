@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Gald3r-Labs/gald3r) · [官网](https://www.gald3r.ai/) · 组织维护
 
-**为多 AI 编码工具提供共享持久项目大脑的 CLI 引擎**
+**给多种 AI 编码工具共享同一任务/约束记忆的开发工具**
 
-gald3r 将项目任务、bug、计划与约束记录存入 PostgreSQL 共享看板，让 Claude Code、Cursor 等多个 AI 编码工具读写同一份项目状态，避免每次会话重新说明上下文。核心包括确定性 CLI 引擎（零 LLM 调用）、22 个保留平台的集成文件安装、GitHub issue 隔离分流、MCP 工具集、升级 dry-run 与备份。分发形式为各平台安装包（MSI/pkg/tar.gz），依赖 PostgreSQL 存储看板数据。
+gald3r 是一个 CLI 工具套件，在项目中建立持久化任务板（PostgreSQL），让多个 AI 编码工具（Claude Code、Cursor 等）读写同一份任务、bug、计划与约束记录，避免每个会话重复交代上下文。提供 Windows MSI/ZIP、macOS pkg、Linux tar.gz 安装包，内置确定性引擎执行非 LLM 部分；可 headless 驱动 Claude Code 与 Cursor，并接入本地或云端模型后端。需本地 PostgreSQL 存储看板。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ gald3r 将项目任务、bug、计划与约束记录存入 PostgreSQL 共享看�
 
 ## 能力要点
 
-- CLI 与 Throne 应用共享 PostgreSQL 任务看板
-- 确定性引擎执行任务/bug 管理且零 LLM 调用
-- 支持 22 个保留平台，一条命令写入各编辑器实际读取的文件
-- 提供 Windows MSI、macOS Apple Silicon pkg、Linux x64 归档及 SHA-256 校验
+- PostgreSQL 共享任务板：多 AI 工具读写同一份 tasks/bugs/plans/constraints
+- 22 个平台覆盖：`gald3r platform install <name>` 写入对应编辑器读取的文件
+- 确定性引擎零 LLM 调用执行任务/bug/升级等流程
+- 支持 headless 驱动 Claude Code/Cursor，接入 Ollama/LM Studio/OpenRouter 等后端
 
 ## 适用场景
 
 - 在 Cursor 与 Claude Code 之间切换而不丢失项目上下文
-- 让多个 AI agent 并行处理同一个协调任务看板
-- 离线时用本地模型驱动自主编码流水线
+- 把任务、bug 与约束持久化供多个 AI agent 共享
+- 用 autopilot 循环从看板领取任务自动实现并评审
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L119: gald3r keeps your project board in PostgreSQL. Every AI coding tool you use reads
-> L168: The 22 retained platforms share a task board and bug tracker. The list also preserves the version 5 guides. For re
-> L219: |**Ollama**|Local model runtime — `gald3r init-providers` auto-discovers every model you've pulled|Provider docs|
+> L117: gald3r keeps your project board in PostgreSQL. Every AI coding tool you use reads
+> L166: The 22 retained platforms share a task board and bug tracker. The list also preserves the version 5 guides. For re
+> L210: gald3r doesn't just live *inside* Claude Code and Cursor — it can drive them headlessly for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b1bbaf93e333` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f3c9f9575c8f` · [字段定义](../../DATASET.md)*

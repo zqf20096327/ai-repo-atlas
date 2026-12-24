@@ -2,9 +2,9 @@
 
 ⭐ 42 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
-**开源桌面 AI agent：接入你已有的 AI 账户处理任务**
+**跨平台桌面 AI agent 应用，可接入已有 AI 账号**
 
-基于 C#/.NET 与 Avalonia 的原生桌面 agent 应用，覆盖 Windows/macOS/Linux，附 Android 与移动 Web 伴侣端。通过 Microsoft Copilot SDK 提供的 agent runtime 执行任务，可操作代码、文件、文档与网页，支持流式回复、工具审批、MCP 连接器、技能/自定义 agent/记忆、后台任务，以及从手机接续桌面会话。需配置 AI 账户或模型端点，用量按所选 provider 计费。MIT 许可，提供安装包与源码构建路径。
+基于 C#/.NET 与 Avalonia 的原生桌面 agent 应用，支持 Windows、macOS、Linux，并提供 Android APK 与移动网页端 companion。用户可接入 GitHub Copilot、ChatGPT 登录、API key（OpenRouter、Microsoft Foundry 等）或本地模型服务器；agent 运行时由 Microsoft Copilot SDK 提供。功能覆盖代码/文件/文档/网页操作、流式工具活动展示、项目与技能组织、MCP 连接器、图像生成、后台任务及跨设备续接对话。桌面安装包为 self-contained，无需 .NET SDK；从源码构建则需 .NET SDK 与 Git。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- GitHub Copilot SDK 提供 agent runtime，支持 GitHub Copilot/ChatGPT 登录/API/本地模型多种接入
-- MCP 连接器与插件、技能、自定义 agent 和记忆机制
-- Android APK 与 PWA 伴侣端，可在手机上接续桌面会话
-- 工具审批与可选 Copilot 本地 OS 沙箱执行命令
+- 支持四种接入路径：GitHub Copilot、ChatGPT 登录、API providers、本地模型（Ollama/LM Studio）
+- Windows/macOS/Linux 原生安装包（self-contained，无需 .NET SDK）
+- Android APK 与移动网页端可配对续接桌面对话与后台任务
+- MCP 连接器、插件、skills 与 custom agents，工具审批与可选 Copilot 本地 OS 沙箱
 
 ## 适用场景
 
-- 在桌面上让 agent 执行代码修改、shell 命令和文件整理
-- 复用已有的 GitHub Copilot 或 ChatGPT 订阅驱动 agent
-- 出门后用手机继续查看和推进桌面上的任务
-- 通过 MCP 把自己的服务接入桌面 agent
+- 在桌面端用已有的 Copilot/ChatGPT 订阅执行代码修改与文件任务
+- 从手机继续桌面端未完成的 agent 任务
+- 接入本地模型服务器运行 agent
+- 通过 MCP 连接器把自有服务接入聊天工作流
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **The open-source agent for your desktop. It works with the AI you already have.**
 > L9: The Microsoft Copilot SDK, formerly the GitHub Copilot SDK, supplies the agent runtime.
-> L141: - **Work on real tasks:** ask for code changes, shell commands, research or files,
+> L154: - **Work on real tasks:** ask for code changes, shell commands, research or files,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a6679d0aa783` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `95ac7b747767` · [字段定义](../../DATASET.md)*

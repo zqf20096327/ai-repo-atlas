@@ -2,9 +2,9 @@
 
 ⭐ 250 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ArgoHA/D-FINE-seg) · [官网](https://dfine-seg.argoai.space) · 组织维护
 
-**实时目标检测/关键点/实例与语义分割一体框架**
+**给开发者的实时检测/关键点/实例与语义分割训练部署框架**
 
-以单一代码库和配置项（task: detect|segment|sem_seg|kpts）覆盖四类视觉任务，提供 N 到 X 五种模型规模与各任务预训练权重。工作流覆盖数据准备（YOLO/COCO 标注、PNG 掩码、多通道 .npy 输入）、训练（DDP、EMA、AMP、知识蒸馏、tiled 训练）到导出（ONNX、TensorRT、OpenVINO、CoreML）与多后端推理，附 C++ 动态库和 ROS 2 节点用于机器人/Jetson 嵌入部署。Apache-2.0，但基于 Cityscapes 权重微调的模型继承其非商用条款。
+单一代码库覆盖四类视觉任务，通过一个配置项切换（detect/segment/sem_seg/kpts），提供 N 到 X 五种模型规模。工作流覆盖数据准备、训练（DDP、EMA、AMP、mosaic）、导出（ONNX、TensorRT、OpenVINO、CoreML）与多后端推理。提供各任务预训练权重（Hugging Face 自动下载）、C++ 核心库（依赖 CUDA 与 TensorRT，面向机器人与 Jetson 嵌入）、ROS 2 节点、ByteTrack 跟踪与 SAM3 自动标注。注意：从 Cityscapes 权重微调的模型继承其非商业条款。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个配置项切换目标检测、实例分割、语义分割、关键点估计四类任务
-- pip 安装并自动从 Hugging Face 下载各任务预训练权重
-- 提供 C++ 核心（libdfine_seg.so）与 ROS 2 节点，TensorRT 部署下 1080p 帧 S 模型低于 1.4ms
-- 多通道输入支持 RGB+热成像/深度/NIR 的 4 通道 .npy 训练
+- 一个配置项切换检测/实例分割/语义分割/关键点四任务，五个模型规模
+- 导出 ONNX/TensorRT/OpenVINO/CoreML 并提供多后端基准推理
+- C++ 核心库 libdfine_seg.so 可嵌入机器人与 Jetson，另提供 ROS 2 节点
+- 支持 RGB+热成像/深度/NIR 多通道输入训练
 
 ## 适用场景
 
-- 在自己的数据集上训练并导出 ONNX/TensorRT 模型做实时检测或分割
-- 在机器人或 Jetson 板上嵌入 C++ 推理库运行四类视觉任务
-- 用 RGB+热成像多通道输入训练工业/户外场景模型
-- 通过 ROS 2 节点接入相机流做多任务推理
+- 训练自定义目标检测、分割或人体关键点模型
+- 导出 TensorRT 引擎部署到边缘设备与 Jetson
+- 用 RGB+热成像多通道数据训练检测模型
+- 在 ROS 2 机器人系统中接入四类视觉任务推理
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L21: D-FINE-seg is a framework for real-time **object detection**, **keypoint estimation**, **instance** and **semantic 
 > L27: - End-to-end workflow - dataset prep -> training (DDP, EMA, AMP, mosaic) -> export (ONNX, TensorRT, OpenVINO, CoreM
+> L44: - **C++ core** - `libdfine_seg.so` for all four tasks: TensorRT plus fused CUDA pre/postprocessing, no dependencies
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7b6b31723ddf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4609b22bbe85` · [字段定义](../../DATASET.md)*

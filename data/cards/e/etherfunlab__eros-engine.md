@@ -2,9 +2,9 @@
 
 ⭐ 81 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
-**Rust 编写的 AI 陪伴引擎：持久记忆、关系状态与结构化用户洞察**
+**为 AI 陪伴产品提供记忆、关系状态与角色一致性的 Rust 引擎**
 
-一个面向 AI 陪伴产品的有状态核心，提供双层记忆（稳定事实+关系叙事/日志）、六维随时间衰减的亲密度模型、角色决策引擎（规则+可选 LLM judge）、结构化用户画像与账本、SSE 流式聊天与语音打断通道、模拟世界/生活事件/约会/最多七人群聊。以四个 crate 拆分领域逻辑、模型访问、持久化与 HTTP 服务，可作 API 服务运行或嵌入 Rust 服务。服务器未发布到 crates.io，通过 Docker 镜像运行；官方 Web 客户端闭源，需自带 UI。AGPL-3.0，商业需另行授权。
+以 Rust 编写的 AI 陪伴引擎，核心是四个 crate：core（领域逻辑）、llm（模型接入）、store（Postgres+pgvector 持久化）与 HTTP 服务端。提供两层记忆、六维好感度演化、角色决策引擎、结构化用户画像、SSE 流式聊天与可打断语音通道、群聊（1 用户+最多 7 角色）、约会与世界模拟。OpenRouter 为默认模型路由，可经 [providers] 接入 OpenAI 兼容端点；需自备 Postgres 与认证源，官方 Web 客户端闭源。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 双层记忆与周年回顾、六维亲密度衰减模型
-- 语音打断（barge-in）专用低延迟通道，掉线轮次可重新生成
-- BYOK/BYOC：终端用户自带端点与密钥、请求携带密封角色卡
-- 全配置化世界模拟，未配置部署零查询零后台任务
+- 两层记忆与周年回顾：稳定事实+关系弧线、日期化事件与日志
+- 六维好感度模型，写入有梯度衰减，影响语气、深度甚至是否回复
+- PDE 决策引擎可选用 LLM judge，生成前选定动作与内在状态
+- BYOK/BYOC：终端用户可自带端点与密钥，角色卡可密封于请求中
 
 ## 适用场景
 
-- 构建需要跨会话记住用户的关系型陪伴应用
-- 为日记、教练、家教类产品提供有状态对话核心
-- 让终端用户使用自己的聊天端点和 API key 运行角色对话
+- 为 AI 陪伴应用构建跨会话的记忆与关系状态后端
+- 搭建需要角色长期人设一致的虚拟角色聊天服务
+- 实现可打断、低延迟的语音陪伴对话通道
+- 将引擎库嵌入自己的 Rust 服务做日志/教练/导师类产品
 
 ## 场景标签
 
-`聊天机器人` `Agent 框架` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **An open-source Rust engine for AI companions that feel real: persistent memory, an evolving relationship model, an
 > L31: This is not a generic agent framework. It is the stateful core for products where one persona gets to know the same
 > L42: Four crates keep domain logic, model access, persistence, and the HTTP service separate. Run `eros-engine-server` a
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `dc5d432428d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `981796507764` · [字段定义](../../DATASET.md)*

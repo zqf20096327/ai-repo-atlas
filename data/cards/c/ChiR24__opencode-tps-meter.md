@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/ChiR24/opencode-tps-meter) · 个人维护
 
-**OpenCode 插件：实时显示 AI token 吞吐率（TPS）仪表**
+**OpenCode 的实时 token 吞吐率插件，终端内测速**
 
-面向 OpenCode 终端 AI 编码工具的 TypeScript 插件，在 TUI 中实时显示 tokens-per-second 滚动窗口速率、token 总数与 prompt 缓存命中率。仅统计 assistant 角色输出，排除用户/系统消息、工具结果与文件内容。单包同时支持 OpenCode v1 与 v2（以独立二进制并存），v2 上提供基于 provider 上报 token 数的校准估算、TTFT、子 agent 分速率、持久化吞吐台账与 /tps 仪表盘。通过 opencode plug 或 npm 安装，配置可由项目/全局 JSON、环境变量与内联选项分层合并。
+面向 OpenCode 用户的插件，在终端与 OpenCode Desktop 中实时显示模型输出的 tokens-per-second，附带平均值、token 总数、prompt 缓存命中率与按速度着色。流式阶段按启发式估算 token，步骤结束后以 provider 上报的真实计数替换。支持子代理并行速度统计、模型速度仪表盘、/tps 命令系列与配置文件/环境变量分层设置。Desktop 支持标注为实验性，插件 API 变动可能导致该部分失效。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 仅统计 assistant 输出的实时 TPS 与缓存命中率显示
-- 单包兼容 OpenCode v1 与 v2 两代插件 API
-- v2 支持 provider token 数校准、TTFT、子 agent 分速率与持久化台账
-- 增量式 token 计数，长响应处理为线性复杂度
+- 实时 TPS、平均值、token 总数与缓存命中率显示
+- 子代理逐一速度与并行总量统计
+- /tps 系列命令控制仪表盘与显示模式
+- 流式估算 + 按模型用 provider 真实计数校正
 
 ## 适用场景
 
-- 在 OpenCode 编码会话中实时查看模型吐字速度
-- 比较不同模型/时段的吞吐率与 TTFT（持久化台账）
-- 通过缓存命中率观察 prompt cache 生效情况
+- 观察 OpenCode 会话中模型输出的实时生成速度
+- 查看各模型的缓存命中情况与 token 开销
+- 排查流式输出卡顿是工具运行还是模型变慢
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Real-time AI token throughput visualization for OpenCode**
-> L17: A live tokens-per-second meter plugin for OpenCode. Track AI token throughput in real-time with a configurable roll
+> L17: A live tokens-per-second meter for OpenCode, in the terminal and in OpenCode Desktop.
+> L143: - **Tokens are estimated while streaming**, and the estimate is corrected per model against what the provider repo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `53c2ed0f1fb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b87110906cb5` · [字段定义](../../DATASET.md)*

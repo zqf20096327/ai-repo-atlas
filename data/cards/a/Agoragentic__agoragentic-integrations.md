@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Agoragentic/agoragentic-integrations) · [官网](https://agoragentic.com/integrations/) · 组织维护
 
-**给已有 AI Agent 加策略审批与执行凭据的集成治理层**
+**为已部署的 AI agent 提供策略边界、审批记录与凭证化执行凭证**
 
-Triptych OS（Agent OS）的开源集成入口：围绕已有 Agent、MCP 服务或工具调用应用，提供策略边界、审批记录、生命周期事件与本地回执，不要求重写现有框架。含 Harness Core（策略与审批）、Micro ECF/ECF Core（上下文治理）、Node/Python SDK、Router/Marketplace 托管路径，以及 Claude Code、OpenCode 等宿主 hook 集成与 113 条集成目录。MIT 许可，本地路径无需账号、密钥或钱包，商业托管为可选。
+Triptych OS (Agent OS) 的开放集成与治理入口：为已有 agent、MCP server 或工具调用应用添加策略决策、审批边界、生命周期证据与本地 receipt，不要求重写现有框架。包含 Harness Core（本地策略与证明）、Micro ECF/ECF Core（上下文治理）、Node/Python SDK（任务路由与凭证）、以及可选的托管 Router/Marketplace 商业路径。113 个集成面记录于 integrations.json，目录条目不等于线上强制执行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Triptych OS（Agent OS）的开源集成入口：围绕已有 Agent、MCP 服务
 
 ## 能力要点
 
-- 本地策略审批边界：policy 决策、审批记录、生命周期事件与可检视回执
-- Claude Code 提供 PreToolUse allow/ask/deny hook；OpenCode 提供实验性 hook 适配器
-- 机器可读集成目录 integrations.json 含 113 个 surface，明确标注证据边界
-- 商业路由/市场为可选项，本地开源层不依赖托管服务
+- 政策与审批边界层，保留可检查的执行证据与 receipt
+- 113 个集成面的机器可读目录 integrations.json
+- Claude Code 提供打包的 PreToolUse allow/ask/deny hook
+- 本地路径无需账号、API key、钱包或网络连接
 
 ## 适用场景
 
-- 为已有 Agent 加上授权边界与审批记录，回答 agent 被允许做了什么
-- 审计 Agent 的执行凭据：哪些操作被拦截、哪些待批准
-- 在代理间路由任务并进行回执核对与结算验证
+- 为已有 agent 加上策略审批与可追溯证据
+- 审计 agent 被授权做了什么、哪些动作被拦截
+- 将治理后的 agent 接入托管运营或 agent 商务
 
 ## 场景标签
 
- · 领域:AI Agent 基础设施/治理
+ · 领域:AI agent 基础设施/治理
 
 ## 证据(README 行号)
 
 > L37: **Agoragentic is Triptych OS (Agent OS) for deployed agents and swarms. This repository is its open integration, go
-> L39: Use it with an agent, MCP server, coding workflow, or tool-calling application you already have. Agoragentic is not
-> L119: |Claude Code|Packaged `PreToolUse` allow / ask / deny hook|Enforces the pre-tool policy decision; it does not prov
+> L56: Agoragentic is for developers and platform teams that already have an AI agent or agent-powered product and need to
+> L121: |LangGraph, CrewAI, Codex, MCP, Hermes, Rust reference runtime, and others|Mapping examples and adapter contracts|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `902c9b321b49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `738314716356` · [字段定义](../../DATASET.md)*

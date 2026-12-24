@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
-**给受监管环境的 LLM 应用提供自托管持续治理监控**
+**面向受监管环境的自托管 LLM 治理持续监测平台**
 
-自托管的 LLM 治理监控平台：通过本地 LLM-as-a-judge 对每条模型输出按可配置的治理画像（profiles）持续评分，标准映射 EU AI Act、GDPR、ANSSI、OWASP LLM Top 10 等框架；依据治理指标自动路由到最佳模型，数据不出本地基础设施。由 FastAPI 微服务组成，经 docker compose 部署，配套 Langfuse、Grafana、Prometheus 可观测栈。内置 6 个画像、24 条标准（默认启用 8 条）；仅部分标准有 49 例人工标注语料验证，其余为探索性。附带 arXiv 预印本与标注语料，明确声明是指标而非合规证明。
+由个人开发者独立维护的自托管平台，对 LLM 输出按可配置治理画像（对齐 EU AI Act、GDPR、ANSSI 等 24 项指标）做持续评分：每条回复由本地 LLM-as-a-judge 评估，并依据治理标准自动路由到表现最好的模型。默认配置下生成与评估均经 Ollama 在本地模型上运行，数据不出用户基础设施；通过 Grafana/Prometheus/Langfuse 观测。附带 PyPI 发布的库形态：校验小型 judge 相对人工标注的可信度，不可信时弃权。README 明确指标仅是指标、不构成合规证明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 本地 LLM-as-a-judge 持续评分，标准映射 EU AI Act / GDPR / ANSSI / OWASP LLM Top 10
-- 运行时可切换治理画像， Criteria 与权重不重启服务即可生效
-- 6 个内置画像、24 条标准，全部可从 UI 配置
-- 基于治理标准的动态模型路由与 Grafana/Prometheus 可观测性
+- 6 个内置治理画像与 24 项可配置评估标准（19 项针对 LLM 输出）
+- 本地 LLM-as-a-judge 评分 + 按治理标准动态路由模型
+- 默认经 Ollama 本地运行，数据留在自有基础设施
+- 带 49 例人工标注语料与 preprint 的 judge 有效性研究
 
 ## 适用场景
 
-- 法国公共部门部署 LLM 后持续监控输出合规性指标
-- 上线半年后回溯论证当时模型选型的依据
-- 在不外发数据的前提下对比多个本地模型在治理标准上的表现
+- 法国公共部门等受监管环境部署 LLM 后做持续合规指标监测
+- 按 EU AI Act/GDPR/ANSSI 相关指标给 LLM 输出打分并留存证据
+- 在自有基础设施上比较多个模型在治理标准下的表现并自动路由
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: Self-hosted LLM governance monitoring for regulated environments. Continuous scoring with indicators aligned with th
-> L25: govllm scores LLM outputs continuously against configurable governance profiles. Each response is evaluated by a lo
-> L86: Three independent FastAPI microservices share a `back/shared/` layer (Pydantic schemas + config).
+> L27: - **The platform**: self-hosted continuous monitoring of LLM outputs (chat gateway, judges, Matrix, routing, Arena,
+> L31: govllm scores LLM outputs continuously against configurable governance profiles. Each response is evaluated by a lo
+> L95: Three independent FastAPI microservices share a `back/shared/` layer (Pydantic schemas + config).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `377ec9da7844` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b2f84deea23` · [字段定义](../../DATASET.md)*

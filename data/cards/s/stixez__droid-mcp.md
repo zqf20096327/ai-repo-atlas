@@ -2,9 +2,9 @@
 
 ⭐ 85 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stixez/droid-mcp) · [官网](https://stixez.github.io/droid-mcp/) · 个人维护
 
-**让 AI 操作 Android 手机的应用与 SDK，含 160+ MCP 工具**
+**Android 应用+SDK：把手机功能变成 170+ 个 MCP 工具供 AI 调用**
 
-将手机的日历、联系人、短信、文件、相机、通知、屏幕控制等封装为 160+ MCP 工具（50+ 模块，各自仅需自身权限），供 Claude Code、Codex、Cursor 或端上本地模型调用。提供三种使用方式：直接安装应用连接桌面客户端（无需代码）、SDK 内嵌本地模型调用工具、SDK 在手机上运行 HTTP 服务器供任意 MCP 客户端经 Wi-Fi 访问。敏感操作（发送/删除/修改）前在手机上弹出审批，支持逐计算机 token 与工具集、调用日志 CSV 导出、HTTPS、只读模式，未上架 Google Play（政策限制），经 GitHub 发布 APK 或 JitPack 集成 SDK。
+提供两种形态：可直接安装的 Android 应用与 Kotlin SDK（经 JitPack 分发）。应用将日历、联系人、短信、文件、相机、通知、屏幕控制等 50+ 模块封装为 170+ 个 MCP 工具，供 Claude Code、Codex、Cursor 或端侧本地模型通过 Wi-Fi/USB/Tailscale 调用。关键机制包括：每次增删改操作前在手机端弹出审批通知、按电脑分配独立 token 与工具集、全部调用留痕并支持 CSV 导出。分发不在 Google Play（政策不允许辅助功能+短信的 AI 控制），仅通过 GitHub Release 提供 APK，要求 Android 9+。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 160+ MCP 工具、50+ 模块，每模块仅要求自身权限
-- 写操作前手机端审批（单次/一小时/永久、可按计算机区分）
-- SDK 支持端上本地模型直接调用与 HTTP 服务器两种接入方式
-- 支持 HTTPS/TLS、只读模式、调用日志与 CSV 导出
+- 170+ 个 MCP 工具覆盖 50+ 模块，每模块只申请自身权限
+- 手机端审批机制：发送/删除/修改前需用户确认，可按时长与电脑细分
+- SDK 支持端侧模型直接调用与 HTTP MCP 服务器两种接入方式
+- 支持 HTTPS/mDNS、密码保护备份迁移，界面含简体中文等 4 种语言
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等客户端读写手机上的日历、短信、文件
-- 在 Android 应用内嵌本地模型直接调用设备能力
-- 通过无障碍服务让 agent 引导用户完成屏幕上的操作步骤
+- 让 Claude Code 查询日历、发短信、操作手机上的应用
+- 在自己的 Android 应用里嵌入端侧模型并通过 SDK 调用手机能力
+- 电脑上的 AI 客户端通过 Wi-Fi 或 USB 远程控制手机
+- 限制 AI 只能调用部分工具并记录所有调用日志
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  Let an AI use your Android phone.
-> L5:  into MCP tools for Claude, Codex, Cursor or an on-device model.
-> L20: There are 160+ tools in 50+ modules, each with only its own permissions. See all tools.
+> L4:  An app and an SDK that turn calendar, contacts, SMS, files, camera, notifications, screen control and more
+> L14: Three ways to use it:
+> L20: There are 170+ tools in 50+ modules, each with only its own permissions. See all tools.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `559b2b35068d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d4e2fe5fd4e8` · [字段定义](../../DATASET.md)*

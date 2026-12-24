@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sidiangongyuan/codex-skills-library) · 个人维护 · 中文 README
 
-**给 Codex 用户的 21 个可安装研究/论文/开发工作流技能库**
+**给 Codex 用户的 17 个可安装研究/开发工作流技能库**
 
-收集 21 个可安装的 Codex 技能，覆盖研究与论文（实验规划、文献阅读、写作、审稿、rebuttal、图表、演讲）、应用开发与发布、通用规划与检索、GitHub/Codex 操作四类。每个技能为类似 SOP 的结构化指令，声明要求、许可证与来源。安装方式为 Codex 内置 $skill-installer 按目录安装，或用仓库自带 Python 安装脚本批量/按需安装到用户级目录；安装脚本仅依赖 Python 标准库，默认跳过已存在目录。社区项目，声明与 OpenAI 无隶属关系。
+收录 17 个面向 OpenAI Codex 的可安装技能（skill），定位为轻量 SOP 而非提示词：规定 Codex 检查什么、经过哪些检查点、留下什么产物、何时停下来交由人决策。覆盖研究与论文（11 个）、应用开发（3 个）、通用方法（2 个）、GitHub 发布（1 个）四类；可单装或经 Python 安装脚本批量安装到用户级目录。为独立社区项目，声明与 OpenAI 无隶属关系；安装后需自行查看各技能的 SKILL.md、LICENSE 与来源记录。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 21 个可安装技能按研究与论文、应用开发、通用方法、GitHub/Codex 操作分类
-- $skill-installer 传入 GitHub 目录 URL 即可安装单个技能
-- 自带 Python 安装脚本，支持 --all/--dry-run/--replace/--target，仅依赖标准库
-- 特色工作流 feishu-paper-reading 产出带回读校验的飞书论文报告
+- 17 个技能按研究与论文、应用开发、通用方法、GitHub 发布四类组织
+- 以检查点与产物契约约束 Codex 输出，支持单技能或组合使用
+- $skill-installer 单技能安装与 Python 标准库实现的批量安装脚本
+- 每个技能目录自带说明、依赖声明、许可证与来源信息
 
 ## 适用场景
 
-- 把深度学习课程项目规划为试点优先的实验矩阵
-- 批量精读近期论文并发布校验过的飞书报告
-- 投稿前独立评估论文的审稿风险并撰写 rebuttal
-- 将论文转成可编辑 PPTX 演讲稿或 Draw.io 幻灯片
+- 把模糊的研究想法整理成试点优先的实验矩阵
+- 让 Codex 深读论文并发布经过核验的飞书报告
+- 从症状与日志出发定位应用故障根因
+- 投稿前对论文草稿做独立审查与修改建议
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: Codex Skills Library collects 21 installable workflows distilled from repeated
-> L18: research, software, and technical operations work. A skill is closer to a
-> L184: The concise table below is generated from `skills.json`.
+> L17: Codex Skills Library collects 17 installable workflows distilled from repeated
+> L26: The 17 skills cover four kinds of work.
+> L36: _Independent community project; not affiliated with or endorsed by OpenAI._
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bd0b333b2cfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `41dd04d1ff8a` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # posecode-dev/posecode
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 组织维护
+⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
 
-**描述人体运动的文本 DSL：解析、校验并用 Three.js 渲染 3D 动作**
+**面向动画工具、LLM 与网页产品的可检视 3D 人体动作文本格式**
 
-Posecode 是一种开源领域特定语言：以小型 .posecode 文本文档描述人体运动（关节、角度、时序、约束），配套解析器、中间表示、活动度（ROM）校验、正向/逆向运动学与 Three.js/WebGL 渲染器，可在浏览器中实时渲染确定性动作。解析、校验与渲染本身不依赖 AI 模型；同时提供 MCP Server 暴露生成、校验、评审工具供 LLM/agent 调用，供动画工具、LLM 与 Web 产品集成。许可分为 Apache-2.0 标准层与 AGPL-3.0 产品层，并有商业许可路径。
+Posecode 提供一种 .posecode 文本 DSL，将人体动作表示为带关节动作、角度、时长与约束的阶段文档，配套解析器、校验器与 Three.js/WebGL 客户端渲染器，并含正/逆运动学、地面锁定与活动范围约束检查。供开发者与动画工具使用；人类可直接编写，工具或 LLM 也可生成文档，但解析、校验与渲染本身不需要 AI 模型。仓库还提供浏览器 Playground、示例文件、MCP 服务器（暴露生成/校验/评审/分享工具）。许可按层划分：规范、解析器等为 Apache-2.0，渲染、嵌入、MCP 等为 AGPL-3.0，并提供商业许可路径。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Posecode 是一种开源领域特定语言：以小型 .posecode 文本文档描
 
 ## 能力要点
 
-- .posecode 文本 DSL 描述关节动作、时序与约束
-- 确定性解析、ROM 校验与 Three.js 客户端渲染
-- MCP Server 暴露生成/校验/评审/分享工具供 LLM 使用
-- Apache-2.0 / AGPL-3.0 分层许可并含商业许可路径
+- .posecode DSL：关节动作、角度、时序与约束显式存储为可读文本
+- 客户端解析与 Three.js/WebGL 渲染，同输入产出确定性结果
+- MCP 服务器暴露生成、校验、评审与分享工具
+- 活动范围（ROM）限制约束编写与 IK 生成的关节角度
 
 ## 适用场景
 
-- 用可读文本编写并渲染 3D 人体动作动画
-- 让 LLM/agent 通过 MCP 工具生成与校验动作文档
-- Web 产品中嵌入可编程、可校验的运动表示
+- 以可编辑文本编写并渲染健身/训练动作动画
+- 在网页产品中嵌入可检视的 3D 动作展示
+- 让 agent 通过 MCP 工具生成与校验动作文档
 
 ## 场景标签
 
- · 领域:动画/运动描述语言
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L35: Posecode keeps those decisions in readable source. A human can write the document, an animation tool can emit it, o
 > L131: - **Agent-friendly:** the MCP server exposes generation, validation, critique, and sharing tools.
-> L153: - a Three.js/WebGL renderer,
+> L171: 3. **Licensing restructure** — split the monorepo into an Apache-2.0 standard layer (spec, parser, share, language
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `99192e7ffccc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d4ef1df8ea9b` · [字段定义](../../DATASET.md)*

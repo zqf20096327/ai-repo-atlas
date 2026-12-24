@@ -2,9 +2,9 @@
 
 ⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**把阅读资料编译成自持 wiki，供个人、团队与 AI 代理共享**
+**把阅读的文档编译成自有 markdown wiki，供个人、团队与 AI agent 共用**
 
-本地优先的桌面应用，读取 PDF/Markdown/文本等来源，由 AI 编译为相互链接的 markdown wiki 页面（摘要、人物、工具、概念页），存储在用户自己的 GitHub 仓库，可在 Obsidian 中阅读。提供三种形态：个人知识库、团队共享 brain、面向 agent 的项目上下文与交接（handoff），支持 Ask 问答（带引用）、3D 关系地图、Health 链接检查，以及通过 MCP 服务器供 agent 读取。按连接的 AI provider 计费，应用本身免费开源；13 个共享 brain 后端文件为 source-available 许可。
+本地优先的桌面应用（Node.js 18+，Mac/Windows 安装包，Linux 手动安装）：投入 PDF、Markdown 或文本后，由 AI 编译生成带实体与概念页的互联 wiki，保存在用户自己的 GitHub 仓库，可在 Obsidian 中阅读。支持 Ask 问答（答案引用页面来源）、3D 地图可视化、团队 Shared Brain 协同，以及通过 MCP 服务器让 agent 跨会话、跨机器接续上下文。费用为 MIT 开源，用户自付所接入 AI 提供商的调用费用；13 个 Shared Brain 后端文件为 source-available 企业许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 来源编译为约 18–20 个相互链接的实体/概念页，而非检索
-- Ask 问答引用来源页面，并在 3D 地图上高亮所读页面
-- agent 跨会话、跨模型、跨机器通过 handoff 与 Tasks 续接工作
-- 数据为自有 GitHub 仓库中的纯 markdown，可用 Obsidian 阅读
+- 源文件编译为互联 wiki（每源约 18–20 个链接页面），非检索式
+- Shared Brain 基于团队自有 GitHub 仓库共享，可控制共享域
+- MCP 服务器让 agent harness 跨会话/模型/机器接续交接
+- Ask 答案引用页面来源，Health 检查坏链与重复页且可撤销
 
 ## 适用场景
 
-- 把长期阅读的论文与文档沉淀为可积累的个人知识库
-- 研究小组共建共享 wiki 并按域选择性同步
-- 让多个 coding agent 在同一项目上通过 handoff 接力工作
-- 通过 Claude/ChatGPT 在手机上只读访问自己的 wiki
+- 把阅读的论文和文档沉淀成个人知识 wiki
+- 研究小组在自有 GitHub 上共建共享知识库
+- 多个 AI agent 在同一项目上跨会话交接任务
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` `文档问答` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: A second brain that compiles what you read into a wiki that compounds, shares it with your team, and gives every AI
-> L36:     S["What you read<br/>PDF · Markdown · text"] -->|"an AI compiles it"| YB
 > L53: - **Add a source and watch the wiki grow.** An AI reads it once and writes a summary plus entity and concept pages,
+> L47: |**Agents' brain** *(the newest)*|Anyone who builds with AI agents|Per **project**: your brief, its foundations (ar
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3de9cc15d72f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `df6587902d68` · [字段定义](../../DATASET.md)*

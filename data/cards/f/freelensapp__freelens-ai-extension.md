@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/freelensapp/freelens-ai-extension) · [官网](https://freelens.app/) · 组织维护
 
-**在 Freelens 中用自然语言管理 Kubernetes 集群的 AI 扩展**
+**Freelens 的 AI 扩展：自然语言操作 Kubernetes 集群**
 
-作为 Freelens 主程序的扩展运行，本身不运行模型，而是将用户提示与集群上下文发送到 OpenAI Chat Completions / Responses API 兼容的端点并渲染响应；agent 逻辑（LangGraph supervisor、集群工具、结构化输出、human-in-the-loop 审批）在扩展主进程内执行。通过工具对任意 Kubernetes 资源执行 list/get/create/update/patch/delete、读取 Pod 日志、就地扩缩容等操作；所有变更经 YAML 审批门并保留变更前备份。需 Freelens >= 2.0.0 与标准 API key，模型列表可在偏好中编辑。
+面向 Freelens 平台的 AI 扩展，将 LLM 客户端嵌入 Kubernetes 管理工作流。扩展本身不运行模型，而是作为模型 API 的客户端，把用户提示与集群上下文发送给 OpenAI Chat Completions/Responses 兼容端点，并在 Freelens 主进程内运行 agent 逻辑（LangGraph supervisor、集群工具、结构化输出、人工审批）。工具覆盖任意 Kubernetes 资源的增删改查、Pod 日志、原地扩容、优雅驱逐等；所有变更需经审批门并附备份。内置仅启用 OpenAI provider，其他 provider 须经 OpenAI 兼容网关或本地端点接入；模型须支持 tool calling。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 通过工具对任意 Kubernetes 资源（含 CRD）执行增删改查与 scale/resize 操作
-- 每个变更经 YAML 渲染审批门，变更前展示当前状态以便回退
-- 支持 OpenAI 兼容端点，可经 LiteLLM 网关或本地 Ollama 接入其他模型
-- 按集群隔离的持久化会话，带 token 计数与成本估算
+- 自然语言读写 Kubernetes 任意资源（含 CRD），经 LangGraph supervisor 驱动工具调用
+- 人工审批门：变更以 YAML 呈现，批准后才应用，且修改前展示可回退的当前状态
+- 支持经 OpenAI 兼容网关（如 LiteLLM）接入 Anthropic/DeepSeek/Qwen 等 provider，也支持本机 Ollama 端点
+- 会话持久化、按集群隔离上下文、token 计数与费用估算
 
 ## 适用场景
 
-- 用自然语言查询、解释并修改集群资源
-- 排查 CrashLoopBackOff 等 Pod 问题并分析告警事件
-- 通过本地 Ollama 模型在离线环境操作集群
-- 经 LiteLLM 网关统一接入多个模型供应商
+- 用对话方式排查 Pod 异常并读取容器日志
+- 让 agent 起草并经审批后修改 Deployment 副本数或资源配额
+- 通过 LiteLLM 网关用公司既有模型账号管理集群
+- 本机 Ollama 运行支持工具调用的模型做离线集群问答
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L78: Freelens AI is a **client of a large language model API**. It does not run a
-> L80: provider and renders the response. The agent logic (the LangGraph supervisor,
-> L9: Freelens AI is an extension for Freelens that brings
+> L80: Freelens AI is a **client of a large language model API**. It does not run a
+> L83: the cluster tools, structured output, and human-in-the-loop approvals) runs
+> L238: Talk to your cluster in natural language. The agent reads, explains, and (with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `e62e984483e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6e3fb53ce2b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tomerglick57/Jevstiller) · [官网](https://jevstiller.pages.dev) · 个人维护
 
-**把重复的分类调用蒸馏成本地小模型的 Jev 兼容代理**
+**将重复的 Jev 分类调用蒸馏为本地模型，在自有硬件上直接回答**
 
-部署在服务与 Jev API 之间的代理/库：先转发全部请求，从 Jev 返回的概率分布中在线训练本地学生模型（冻结句向量编码器 + 分类头），用 Clopper–Pearson 有限样本界校准路由阈值，保证与 Jev 的一致率在用户设定的预算内；不确定输入与 2% 审计流量继续转发 Jev，审计越界则自动回退。以 pip 包与 Docker 镜像提供，带 admin CLI、Prometheus 指标、Kubernetes manifest；README 声明一致率不等于准确率。
+部署在服务与 Jev 分类 API 之间的代理层：先转发所有请求，再从 Jev 返回的完整概率分布中在线训练一个本地小模型，用 Clopper–Pearson 有限样本界在预留校准集上选择路由阈值，保证本地回答与 Jev 的分歧率不超过用户设定的预算（默认 2%），并保留永久随机审计通道，审计失败自动回退到 Jev。本地 CPU 回答约 15-16 ms。提供 pip 库、drop-in Docker 代理、admin CLI、Prometheus 指标与 Kubernetes manifest。README 提醒使用前阅读 TypeSafe 条款，并强调与 Jev 的一致不等于准确。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从 Jev 的完整概率分布在线训练本地学生模型，自动训练/影子测试/晋升
-- Clopper–Pearson 有限样本界校准阈值，2% 永久审计通道，越界自动回退 Jev
-- Drop-in 代理模式：服务不改代码，仅改 TYPESAFE_BASE_URL；本答案延迟约 15–16 ms
-- 未就绪或未理解的请求原样转发（Score 问题、其他端点）
+- 从 Jev 答案的概率分布在线蒸馏，无需预先标注数据
+- 有限样本界（Clopper–Pearson）选择阈值，分歧预算可配置且持续审计
+- drop-in 代理模式：服务不改代码，仅替换 TYPESAFE_BASE_URL
+- 审计显示违约时自动全部回退 Jev
 
 ## 适用场景
 
-- 把重复调用 Jev 的分类工作负载搬到本地硬件，减少 API 调用
-- 无外网出口的内网环境运行分类服务
-- 毫秒级延迟预算的 agent 循环或 classify-then-act 流水线
-- 不想让每次分类依赖单一外部 API 与其速率限制
+- 代理循环中的高频分类调用，降低延迟与费用
+- 无外网出口环境下的分类决策
+- 不希望分类依赖单一外部 API 的服务
 
 ## 场景标签
 
- · 领域:LLM 基础设施/推理优化
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L15: Put Jevstiller in front of a repeated Jev classification call. At first every request still goes to Jev. From Jev's
-> L103: Operations: a TOML config, an admin API and CLI (`jevstiller admin ...`), Prometheus `/metrics`, `/readyz`, JSON l
-> L109: - **stuntd** is the closest project. It is also a local Jev-compatible proxy that learns a head per question (on t
+> L21: You already call Jev. Run Jevstiller next to your service and point the SDK at it; nothing else changes:
+> L109: Operations: a TOML config, an admin API and CLI (`jevstiller admin ...`), Prometheus `/metrics`, `/readyz`, JSON l
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `6cc32f05a776` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `80d04bb95972` · [字段定义](../../DATASET.md)*

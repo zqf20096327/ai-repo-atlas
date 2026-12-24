@@ -1,45 +1,46 @@
 # micooz/ossia
 
-⭐ 51 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 组织维护 · 中文 README
+⭐ 51 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
 
-**面向 AI agent 的乐谱创作记谱软件，对话式制谱**
+**开源乐谱编辑器，通过 MCP 让 AI agent 创建、编辑、转录乐谱**
 
-基于 Rust 与 LilyPond 引擎的开源记谱软件，通过 MCP 与 Skill 让用户在对话中创建、编配、转录与编辑乐谱。支持独奏/合奏谱、简谱、吉他指弹谱，可导入 MusicXML、MIDI、PDF 与乐谱图片（含本地或在线 OMR），将录音转为草稿乐谱，导出 PDF/PNG/SVG/MusicXML/MIDI/WAV。提供 macOS 与 Windows 安装包，乐谱库与版本历史存储在本地。README 提示转录结果需人工核对，安装包未签名。
+面向作曲者、编曲者、教师与记谱用户的 macOS/Windows 乐谱编辑器，本体用 Rust 编写。核心机制是一键连接本地 AI agent（MCP 协议），由 agent 创建、编配、分析、修改乐谱；软件提供乐谱库、播放练习（循环、变速、节拍器）、标注与触屏浏览。乐谱识别（OMR）与音频转录依赖可选的本地或在线模型服务，音频转录为实验功能且多数模型不支持 Intel Mac。安装包未签名，macOS 未公证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键连接多个 AI agent，其他 agent 可通过 MCP 配置手动接入
-- 导入 PDF/图片支持本地 OMR（Audiveris、copista、homr）或在线服务
-- 音频转录为乐谱（实验性），支持多乐器转 MIDI 与节拍检测模型
-- 乐谱库、原始文件与版本历史本地存储，支持局域网共享
+- 通过 MCP 一键连接 Codex、Claude Code 等 agent，$ossia 指令驱动乐谱任务
+- 导入 MusicXML、MIDI、PDF、图片，支持本地或在线 OMR 识别
+- 音频转录为草稿乐谱（MuScriptor、Piano Transcription 等可选服务）
+- 导出 PDF、PNG、SVG、MusicXML、MIDI、WAV，含 LilyPond 引擎
 
 ## 适用场景
 
-- 和 agent 对话创作或编配乐谱，用于教学或专业制谱
-- 把乐谱图片或 PDF 转成可编辑乐谱并校对修正
-- 把录音或 MIDI 转成草稿乐谱再细化节奏与排版
-- 把五线谱转换为简谱或吉他指弹谱
+- 让 agent 按描述创建或编配乐谱并导出 MusicXML
+- 把乐谱图片/PDF 识别为可编辑乐谱并核对修正
+- 把录音转成草稿乐谱再人工校对
+- 循环选段、调节速度配合节拍器练习
 
 ## 场景标签
 
- · 领域:音乐/创作工具
+ · 领域:音乐/记谱工具
 
 ## 证据(README 行号)
 
-> L11: Ossia is AI-native music notation software built for a great experience. It gives AI agents the tools and guidance 
-> L126: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
+> L11: Ossia is open-source AI music notation software. Create, arrange, and practice music with the AI agent you already 
+> L21: Ossia connects to popular AI agents with one click (see Connect an agent for the full list). It also lets you:
+> L133: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `36b698203af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d81cc38a1637` · [字段定义](../../DATASET.md)*

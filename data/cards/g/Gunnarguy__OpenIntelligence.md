@@ -2,9 +2,9 @@
 
 ⭐ 36 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
 
-**iOS/macOS 本地文档问答应用，答案附带出处引用**
+**iOS/macOS 本地文档问答应用：对自有 PDF 生成带引用的回答**
 
-面向 iPhone、iPad 与 Mac 的文档智能应用：导入 PDF、Office 文件、扫描件、录音或纯文本，建立可搜索的本地资料库并对文档提问，答案引用来源段落且注明页码。核心机制是混合检索（Granite 嵌入 + SQLite FTS5/BM25 + Granite 重排序，经 Core ML 在设备上运行）与三档回答模式（Standard/Deep Think/Maximum），回答由 Apple 端侧模型生成，或经用户批准后走 Private Cloud Compute。需要能运行 Apple Intelligence 的设备（iOS/iPadOS/macOS 26+，PCC 需 27），离线可完成导入、搜索与端侧回答；MIT 开源，App Store 免费下载含付费方案，README 承认 QASPER 问答集上表现较弱。
+一款 Apple 原生的 iOS/iPadOS/macOS 应用，面向个人文档问答场景：导入 PDF、Office 文件、扫描件、录音或文本后建立可检索库，回答附来源段落引用，无证据时声明无法回答。检索用 Granite embedding 与 SQLite FTS5 (BM25) 混合再加 Granite reranker，均经 Core ML 在设备上运行；回答由 Apple Foundation Models 的端侧模型生成，Private Cloud Compute 需用户批准且仅限 macOS 27 路径。需能运行 Apple Intelligence 的设备。App Store 分发，MIT 开源，另有付费计划。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 混合检索：Granite 嵌入 + BM25（SQLite FTS5）+ Granite 重排序，经 Core ML 端侧运行
-- 答案带出处引用（页码与得分），无依据时声明无法回答并标注 Unverified
-- 三档回答模式：Standard 九道校验、Deep Think 多轮推理、Maximum 最多 50 次推理会话
-- 完全离线运行，PCC 路径需逐次询问用户且可查看发送内容
+- 答案附来源段落引用，无证据时声明未支持（Unverified 标签）
+- 端侧混合检索：Granite embedding + BM25 + Granite reranker（Core ML）
+- 三种回答模式：Standard、Deep Think、Maximum
+- README 附逐版本基准测量数据与运行记录
 
 ## 适用场景
 
-- 对个人 PDF、扫描件、医疗或法律文档离线提问并核验出处
-- 在多文档资料库中做跨文档的深度问答
-- 通过 Siri/快捷指令/Spotlight 调用文档问答
+- 在 iPhone/Mac 上离线查询自己导入的合同、论文、手册
+- 对 PDF 中的表格数值做定位提取
+- 不希望文档上传第三方服务的本地问答
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: OpenIntelligence is a research librarian for the documents you own. You import PDFs, Office files, scans, code,
-> L24: ranking what it found and checking the answer. It works in airplane mode. Apple's on-device model writes the
-> L52: |**Searches with**|IBM's Granite embedding small English R2 for meaning and SQLite FTS5 (BM25) for exact words, the
+> L23: Everything that makes it work runs on your iPhone, iPad or Mac: reading the files, indexing them, searching them,
+> L51: |**Writes answers with**|Apple's Foundation Models: the on-device model, or Private Cloud Compute when you approve 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `de239e3823b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c90a29cc417d` · [字段定义](../../DATASET.md)*

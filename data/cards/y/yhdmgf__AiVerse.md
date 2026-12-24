@@ -2,9 +2,9 @@
 
 ⭐ 47 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yhdmgf/AiVerse) · [官网](https://aivapp.cn) · 个人维护 · 中文 README
 
-**Android 上的通用 AI Coding Agent：手机内完成开发**
+**安卓上的 AI Coding Agent，内置 Linux 环境写代码**
 
-运行在 Android 上的 AI Coding Agent 应用，内置基于 Termux 与 PRoot 的 Alpine Linux 容器与终端，Agent 可读写文件、执行 Shell 命令、运行构建工具，也可切换远程 SSH 服务器作为执行后端。不内置模型、不绑定供应商，兼容 OpenAI / Anthropic / Gemini 三类协议并支持自定义供应商与多 Key 轮换；提供子代理并行、四种权限运行模式、检查点回滚、MCP 接入与插件系统。要求 Android 8.0+（arm64-v8a / x86_64），通过官网或 GitHub Releases 下载安装包使用。
+运行在 Android 上的通用 AI Coding Agent 应用：内置基于 Termux 与 PRoot 的 Alpine Linux 容器与终端，AI Agent 可读写文件、执行 Shell 命令、运行构建工具，也可改用远程 SSH 服务器作为执行后端。不内置模型、不绑定供应商，需用户自行配置 OpenAI/Anthropic/Gemini 协议的模型与密钥。提供子代理并行、检查点回滚、MCP 扩展、插件系统与 Zip 包安装（或商店安装）。要求 Android 8.0+，提供 arm64/x86_64/universal 三种 APK。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 Alpine Linux 容器与多标签终端，本地完成写码、调试与构建
-- 兼容 OpenAI / Anthropic / Gemini 协议，多 Key 自动轮换
-- 支持远程 SSH 执行后端与 sshExec 等 AI 远程工具
-- 插件系统可扩展 AI 工具、技能、供应商与 MCP 服务器
+- 内置 Alpine Linux 容器（Termux+PRoot）与多标签终端，支持远程 SSH 执行后端
+- AI Agent 工具集：文件读写、Shell 执行、浏览器操作、图片识别、后台子代理并行
+- 兼容 OpenAI/Anthropic/Gemini 三类协议，支持多 Key 轮换与自定义供应商
+- MCP 协议接入与 zip 插件系统，可扩展工具、技能与供应商
 
 ## 适用场景
 
-- 没有电脑时在手机上让 AI Agent 写代码、调试并构建项目
-- 把手机变成远程服务器的移动开发工作站
-- 通过 MCP 与插件扩展定制个人 AI 开发环境
+- 在手机上完成写代码、调试到构建的开发流程
+- 把远程服务器项目当作移动工作站管理
+- 通过插件和 MCP 给 AI 扩展自定义工具
+- 多供应商模型密钥的统一管理与用量统计
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L24: AiVerse 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机：内置 Alpine Linux 容器与终端，AI Agent 能读写文件、执行 Shell 命令、运行
-> L26: 上手无需任何准备：装上 App、在「AI 供应商」配好模型即可直接开发，不用电脑，也不用自己搭建环境。AiVerse 不内置模型、不绑定供应商，支持 OpenAI / Anthropic / Gemini 三类协议与自定义供应商，
-> L44: - **协议兼容** — 兼容 OpenAI / Anthropic / Gemini 三类协议，内置多家官方预设，也支持自定义供应商，模型列表与单价可自定义
+> L30: AiVerse 是运行在 Android 上的通用 AI Coding Agent，把一套完整的 Linux 开发环境装进手机：内置 Alpine Linux 容器与终端，AI Agent 能读写文件、执行 Shell 命令、运行
+> L32: 上手无需任何准备：装上 App、在「AI 供应商」配好模型即可直接开发，不用电脑，也不用自己搭建环境。AiVerse 不内置模型、不绑定供应商，支持 OpenAI / Anthropic / Gemini 三类协议与自定义供应商，
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9d8eb224e2a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `38aabfa9a7a6` · [字段定义](../../DATASET.md)*

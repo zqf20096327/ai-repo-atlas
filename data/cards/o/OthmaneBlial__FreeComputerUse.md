@@ -2,9 +2,9 @@
 
 ⭐ 74 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
 
-**浏览器自动化 agent：任务教一次，回放零模型调用**
+**本地浏览器任务录制回放 agent：重复任务零模型调用**
 
-开源浏览器 agent，在本机通过 Playwright 执行操作。用户可给定目标由所选模型规划，或演示一次任务；步骤保存为可版本管理的 procedure，回放时不调用模型，仅当页面变化时让模型修复个别步骤，发布/支付/删除等敏感操作每次都需人工批准。支持 DeepSeek、Anthropic、OpenAI 等多家 API 与订阅登录路线，提供无模型 key 的本地页面读取策略与 MCP 工具接入。Node.js 22.13+ 环境，npm 或源码运行；teach/replay 功能需从源码使用。
+在本地机器上运行的浏览器自动化 agent：用户以演示、文字描述、保存模型运行等方式录制任务为 procedure（含命名值、成功检查、版本恢复、JSON 导入导出），页面未变化时用 Playwright 以零模型调用回放；页面变化时模型只修复该步骤并保存为新版本。发布、支付等敏感步骤每次运行需人工批准，浏览器数据留在本地。默认无 key 即可教学、回放与读取页面；需要模型计划/修复时才配置 API。可通过 MCP 从 Claude Code、Codex 或 Cursor 调用。仅 macOS+Chrome 经测试，Windows/Linux 未验证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- procedure 一次保存、本地回放，重复执行零模型调用
-- 页面变化时模型仅修复失败步骤，修复保存为新版本
-- 敏感操作每轮人工批准，模型无法执行 shell/任意 JS
-- 支持 MCP host 接入四个本地 stdio 工具
+- 任务保存为 procedure，页面匹配时回放零模型调用
+- 页面变化时模型仅修复失败步骤并保存版本
+- 敏感步骤每次运行等待人工批准，密码不保存
+- 可导出为无密钥的 Playwright 脚本
 
 ## 适用场景
 
-- 把 Google Play 发版等重复流程录制后用不同参数回放
-- 让模型规划跨多页面的开放式调查任务
-- 通过 MCP host 在本地启动/跟踪/停止浏览器任务
+- 重复发布应用、上传安装包并提交审核
+- 定期下载发票等循环文档并校验文件
+- 用新值反复填写同一内部表单
+- 通过 MCP 让编码 agent 执行已录制的浏览器任务
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16: **Teach it once. Replay it without the model.** FreeComputerUse is an open-source browser agent that runs Playwrigh
-> L123: |DeepSeek API|`agent providers set-key deepseek`, or `DEEPSEEK_API_KEY`; default model `deepseek-flash`|Procedure 
+> L3:  A browser agent you teach once. It replays the task on your machine without calling the model.
+> L24: FreeComputerUse saves the task as a **procedure**: readable steps with named values.
+> L51: **3. Replay it.** Playwright runs the steps on your machine, and a check at the end confirms the result.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `8fbed9880c01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `913ee9c617fa` · [字段定义](../../DATASET.md)*

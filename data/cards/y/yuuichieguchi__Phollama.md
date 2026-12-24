@@ -2,9 +2,9 @@
 
 ⭐ 43 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
-**单二进制本地 LLM 服务器：内嵌 Web UI 与 OpenAI/Anthropic API**
+**单二进制 C++20 本地 LLM 服务器，带 Web UI 与 OpenAI/Anthropic API**
 
-以单个 C++20 可执行文件运行本地语言模型，支持浏览器聊天、终端聊天及编码 agent 连接本地 HTTP 服务器，Web UI 内嵌于二进制中，模型就绪后可离线使用。后端包含 llama.cpp（读取 GGUF、Hugging Face SafeTensors 目录、Ollama manifest）与 PHOTON 后端（运行 .phuf/.photon 格式模型）。针对内存受限的 MoE 与长上下文场景，提供流式 MoE/稠密量化、Direct-I/O 权重缓存、跨重启持久化磁盘 Radix KV 缓存等机制。macOS/Linux/Windows 提供脚本安装，另支持 Docker 与源码构建。
+以单个 C++20 可执行文件形式提供本地大模型推理服务：llama.cpp 后端读取 GGUF、Hugging Face SafeTensors 目录与 Ollama 清单，PHOTON 后端运行 .phuf/.photon 格式模型。内置嵌入式 Web UI 与终端聊天，暴露 OpenAI/Anthropic 兼容 HTTP API，可接入编码 agent。面向本地运行模型的开发者与终端用户，提供 MoE 量化、KV 缓存、多 GPU 拆分、MCP 服务器等配置项；模型下载后可离线聊天。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制内嵌 Web UI，模型就绪后可离线聊天
-- llama.cpp 后端读取 GGUF、SafeTensors 目录与 Ollama manifest
-- 提供 OpenAI/Anthropic 兼容 API 与 MCP server、SKILL.md 目录
-- 多 GPU 层/行切分，AMD ROCm/HIP、Intel Arc SYCL、Linux aarch64 CUDA 构建脚本
+- 单二进制运行，Web UI 嵌入可执行文件，支持离线聊天
+- 读取 GGUF、SafeTensors 与 Ollama manifest 三类模型来源
+- 提供 OpenAI 兼容 API（含 /v1/images/generations）与内置 mcp-server
+- 支持 MoE 量化、Radix KV 缓存、多 GPU 层拆分与推测解码
 
 ## 适用场景
 
-- 在本地离线运行并对话大模型
-- 为编码 agent 提供本地 HTTP 推理服务
-- 在 32 GB 内存 Mac 上通过量化与缓存策略运行大体积 MoE 模型
+- 在 Mac 或 Linux 本地起 HTTP 服务给编码 agent 接入
+- 低内存设备上量化运行大参数 MoE 模型
+- 浏览器或终端直接与本地模型对话
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L5: Phollama runs language models locally from a single C++20 executable. Chat in a browser or terminal, or connect a co
 > L7: The llama.cpp backend loads GGUF files, supported Hugging Face SafeTensors directories and Ollama manifests. The PHO
-> L17: - **Multimodal, multi-GPU, sessions & operator workflows**: Optional `libmtmd` vision input (`--mmproj`, `--vision`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8b736f951a2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d89d6b948951` · [字段定义](../../DATASET.md)*

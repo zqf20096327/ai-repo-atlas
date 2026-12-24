@@ -2,9 +2,9 @@
 
 ⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
 
-**为 AI agent 提供带访问控制与脱敏的共享记忆基础设施**
+**为 AI agent 与应用提供私有记忆基础设施与跨 agent 知识共享**
 
-GenesysBrain 为 agent 与人维护跨会话记忆：写入文本先经独立的 masker 服务隐藏姓名与个人值，再由核心生成可检索的段落、模型答案与类型化记录；agent 通过类型化写入与变更流共享记忆，聊天基于记忆进行对话。使用方式包括 CLI `gb`、TypeScript/Python SDK 与两个 MCP server，运行于 Postgres+pgvector，身份采用 OpenID Connect。个人评估可在 Mac 本地安装，组织部署需带 NVIDIA GPU 的 Linux 主机；安装需调用 OpenAI API 或兼容网关，无模型配置时以模拟回答演示流程并拒绝真实回答（answer_unavailable）。
+GenesysBrain 为 agent 和人维护共享记忆：写入方将文本送入项目 Space，内置 masker 服务先遮蔽姓名与个人值为标签，核心从遮蔽后文本构建可检索片段、模型据此生成的回答以及文本陈述的类型化记录；agent 通过类型化写入与变更流共享记忆，聊天功能提供记住说话者内容的会话。访问方式包括 CLI `gb`、TypeScript 与 Python SDK 及两个 MCP 服务器，运行依赖 Postgres 与 pgvector，身份用 OpenID Connect。Mac 本地安装用于个人评估，Linux+NVIDIA GPU 部署面向组织；安装需调用 OpenAI API 或兼容网关，无模型配置时以模拟模型演示流程但拒绝生成回答。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ GenesysBrain 为 agent 与人维护跨会话记忆：写入文本先经独立的
 
 ## 能力要点
 
-- 写入前自动数据脱敏（masker 服务隐藏个人值）
-- 类型化写入与变更流实现多 agent 共享记忆
-- 提供 CLI、TypeScript/Python SDK 与两个 MCP server 接入
-- 运行于 Postgres+pgvector，身份用 OpenID Connect
+- masker 服务在写入前遮蔽姓名与个人值
+- 跨 agent 共享记忆：类型化写入与变更流
+- 提供 CLI、TypeScript/Python SDK 与两个 MCP 服务器
+- 运行于 Postgres+pgvector，使用 OpenID Connect 身份
 
 ## 适用场景
 
-- 为多 agent 系统搭建共享且可溯源的知识记忆
-- 企业场景下对进入记忆的数据做个人值脱敏与细粒度授权
-- 让聊天应用记住用户历史对话内容
+- 多 agent 系统间共享带访问控制的知识
+- 企业内部需要来源可溯与数据脱敏的记忆存储
+- 带记忆的对话应用开发
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `知识图谱` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: GenesysBrain keeps a memory for agents and people. A writer sends a text into a Space of a project: a service of its
-> L12: and a feed of changes; the chat makes it a conversation whose model remembers what its speaker said. It is used fro
+> L11: search finds, the answers a model writes from them, and the typed records the text states. Agents share that memory
 > L13: TypeScript and Python SDKs and two MCP servers, and runs on Postgres with pgvector, with OpenID Connect for identit
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `899b1d63c908` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c5ea13d3c61` · [字段定义](../../DATASET.md)*

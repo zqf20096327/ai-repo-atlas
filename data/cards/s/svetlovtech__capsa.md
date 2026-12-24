@@ -2,9 +2,9 @@
 
 ⭐ 49 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**AI agent 的个人记忆与知识库：自托管 PostgreSQL 上的 OKF Markdown，经 MCP 读写**
+**自托管 PostgreSQL 上的 AI agent 个人记忆与知识库，经 MCP 提供检索**
 
-capa 面向单人或小团队及其 agent，把知识存为带 YAML frontmatter 的 OKF Markdown 概念，全部落在用户自托管的一个 PostgreSQL 数据库中（含向量与词索引），通过 MCP（Streamable HTTP 或 stdio）向 agent 提供按语义与按词检索、整概念读取、带版本检查的写入。检索环节仅一次 embeddings 调用加排序，无 LLM 参与抽取；提供 62 条规则的 linter、写入审计 feed 与结果字节预算。支持 Obsidian 式目录 bundle 的导入与逐字节导出，配套 capsa-setup/resume/checkpoint/curate 技能。
+面向单人或小团队及其 agent 的个人记忆与知识库，数据以 OKF Markdown 形式存于用户自运行的 PostgreSQL 数据库，经 Model Context Protocol（HTTP /mcp 或 stdio）供 agent 按语义与关键词检索、整读概念、在版本检查下写入。检索仅一次 embeddings 调用加排序，无 LLM 参与；概念内容由 agent 自行生成写入。支持 Obsidian vault 整体导入、字节级导出、62 条规则的 linter 与写入审计。提供单二进制、Docker Compose、go install、deb/rpm/apk 及安装脚本多种途径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ capa 面向单人或小团队及其 agent，把知识存为带 YAML frontmatter 
 
 ## 能力要点
 
-- 知识以 OKF Markdown 概念存储，import/export 逐字节往返
-- 检索无模型参与：一次 embeddings 调用加排序，BM25 词检索开箱即用
-- 通过 MCP 服务（HTTP /mcp 与 stdio），带写入审计与结果大小预算
-- 多种安装途径：安装脚本、Docker Compose、go install、deb/rpm/apk 包
+- 语义与关键词双检索，检索路径无模型参与
+- OKF Markdown 捆绑可整体导入导出，字节级一致
+- 内置 Text Embeddings Inference 本地 embeddings profile（BAAI/bge-m3）
+- capsa init 可直接向 Claude Code/opencode/codex 写入客户端配置
 
 ## 适用场景
 
-- 让 coding assistant 跨会话记住项目决策并可溯源
-- 把现有 Obsidian/Markdown 目录整体导入为 agent 可检索的知识库
-- 自托管场景下为个人或小团队的 agent 提供统一记忆存储
+- 让 coding agent 跨会话保存并找回项目决策
+- 把 Obsidian vault 导入为 agent 可检索的知识库
+- 自托管环境下为小团队 agent 提供共享记忆
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ capa 面向单人或小团队及其 agent，把知识存为带 YAML frontmatter 
 ## 证据(README 行号)
 
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
-> L29: - **One binary, one database.** OKF Markdown bundles live in one PostgreSQL database — the concepts, the vectors an
-> L32: An agent's first steps are in the skills under `skills/`. `capsa-setup` installs capsa. `capsa-resume` says where t
+> L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8a0ead640421` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `de990fefa564` · [字段定义](../../DATASET.md)*

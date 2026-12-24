@@ -2,9 +2,9 @@
 
 ⭐ 92 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
 
-**终端里的多模型 CLI 编码 Agent：读写文件与执行命令完成开发任务**
+**面向开发者的终端 CLI 编码 agent，按上下文预算管理工具输出**
 
-Go 编写的终端 AI 编码 agent，开发者在其仓库目录中以对话方式让模型读取/编辑文件、运行 shell 命令、搜索代码。提供 12 个内置工具、hashline 锚点原子编辑、MCP 外部工具接入、技能系统、最多 10 个并行子代理、持久记忆、上下文压缩与权限守卫。上下文默认采用跨回合 TurnMemory 摘要而非完整工具输出，可用 /tool-history full 切换。通过安装脚本或 npm 分发。
+用 Go 编写、发布为单一二进制的终端编码 agent，MIT 许可。核心机制是跨轮次默认丢弃原始工具输出、保留有界的 TurnMemory 摘要，可通过 /tool-history full 恢复完整保留；MCP 服务器按需加载为 skill 形式以避免 schema 常驻提示词。支持多 provider 自带 API key、12 个内置工具、子代理并行委托、技能系统、持久记忆、会话恢复、上下文压缩与权限守卫。README 另记录其开发流程由编码 agent 在人类指导下以 spec-task-review 循环完成。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Go 编写的终端 AI 编码 agent，开发者在其仓库目录中以对话方�
 
 ## 能力要点
 
-- 多 provider 支持，/model 切换（Anthropic/OpenAI/Gemini/DeepSeek/Kimi/GLM 等 11 家）
-- hashline 锚点编辑：N:HASH 行锚校验，多操作原子应用，过期锚点拒绝
-- 子代理并行委派（最多 10 个任务）与对抗性第二模型审查 /adversary
-- MCP 服务器接入并自动生成技能，按需加载工具 schema
+- 跨轮次 TurnMemory 摘要替代原始工具输出，/tool-history 可切换完整保留
+- hashline 编辑：read_file 加 N:HASH 锚点，edit_file 原子校验并拒绝过期锚点
+- 12 个内置工具 + 技能系统 + 子代理（最多 10 个并行任务委托）
+- 可选 Jev 任务分类器按 simple/standard/complex 路由到不同模型
 
 ## 适用场景
 
-- 在终端中让 AI 读取项目代码并直接修改文件、跑命令
-- 接入自有 MCP 工具服务器扩展 agent 能力
-- 为复杂任务配置专属子代理（独立模型与权限）
-- 用 headless 模式在脚本中运行单轮编码任务
+- 在终端里用自带 API key 进行代码编辑、审查与提交
+- 以低 token 成本运行长会话编码任务
+- 通过 MCP 接入外部工具并通过技能按需加载 schema
+- 配置二级模型对主 agent 输出做对抗性审查
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L12: **Keen Code** is a terminal-based AI coding agent like Claude Code or Codex CLI. Written in Go, it is simpler, ligh
-> L26: - **Multi-provider** — Anthropic, OpenAI, Codex (via OAuth), Gemini, DeepSeek, Kimi, GLM, MiniMax, OpenCode Go, Yol
-> L40: - **Headless mode** — Run a non-interactive turn with `keen run "<prompt>"`, with `--format json` output, provider/
+> L12: **Keen Code is the terminal coding agent that treats context as a budget.**
+> L46: - **12 built-in tools** — `read_file`, `write_file`, `edit_file`, `memory_write`, `glob`, `grep`, `bash`, `web_fetc
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `556f81455c20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fec3d794df3a` · [字段定义](../../DATASET.md)*

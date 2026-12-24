@@ -2,9 +2,9 @@
 
 ⭐ 61 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
 
-**给 agent 用户的桌面画布工作台：组织资源与多智能体协作**
+**给 agent 用户的多代理桌面工作台：画布编排资源与任务**
 
-基于 Electron 的桌面 agent 环境：在画布上创建 agent，用有向链接挂载文件夹、笔记、终端、外部服务等资源，只有被链接的内容进入 agent 上下文。支持同会话多 agent 分工与消息传递、跨会话 Mesh 通道、有界子 agent 池，会话历史存于本地 SQLite 并可分支回溯。功能范式通过公开插件 SDK 加载，提供 macOS/Windows/Linux 安装包，无需账号或云端工作区。README 明确链接机制不是权限系统或 OS 沙箱。
+Electron 桌面应用，在画布上创建 agent 并以有向链接关联文件夹、笔记、终端、MCP 服务器等资源；链接决定 agent 可见可用的上下文。同一会话可运行多个独立 agent，支持互相通信、Mesh 跨会话通道与有界子代理池。会话历史以 SQLite 独立存储，可浏览过往轮次并从早期节点分支。内置插件提供文件编辑、PTY 终端、任务调度、Web 搜索与 Telegram/Discord/Slack/QQ 桥接；全部能力经公共 Plugin SDK 加载，数据本地存储，无需账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 画布 + 有向链接决定 agent 可见与可用的资源范围
-- 同会话多 agent 协作、agent 消息传递与子 agent 池
-- 本地 SQLite 会话历史，可从早期回合分支
-- 资源/工具/视图/agent 范式均通过公开 Plugin SDK 加载
+- 画布 + 有向链接决定 agent 上下文边界
+- 多 agent 协作：同会话分工、消息传递、跨会话 Mesh 通道
+- SQLite 分支式历史树，可从早期轮次继续
+- 插件范式：内置插件无私有宿主权限，全经公共 SDK 加载
 
 ## 适用场景
 
-- 在同一画布上组织文件、终端与多个 agent 协作完成一项工作
-- 让多个 agent 共享素材并交接任务，保留可回溯的分支历史
-- 通过插件扩展自定义 agent 角色与技能
-- 本地管理模型用量、token 与成本台账
+- 在画布上编排多个 agent 共享同一批文件与终端协作完成任务
+- 通过链接精确控制每个 agent 能访问的资源
+- 把 Telegram/Discord/Slack/QQ 会话桥接给本地 agent
+- 回溯会话历史并从早期节点分支尝试不同方案
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L5:  A desktop environment for you and your agents.
 > L19: Asterism is a desktop agent environment. Create an agent directly on the canvas and link it to the folders, notes, 
+> L25: - **Objects on one canvas** — A session keeps a piece of ongoing work together. Agents, files, notes, terminals, an
 > L59: After launching, configure a model provider in **Settings** (Anthropic, OpenAI, or compatible relays), start a sess
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f90d5a4cbb88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4ddc3c50d19d` · [字段定义](../../DATASET.md)*

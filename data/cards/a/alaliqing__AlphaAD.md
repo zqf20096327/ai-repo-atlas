@@ -2,9 +2,9 @@
 
 ⭐ 38 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
 
-**自动驾驶 arXiv 论文每日自动编目清单（1392 篇，按主题分类）**
+**自动驾驶 arXiv 论文每日自动策展清单（1406 篇）**
 
-从 arXiv 每日自动收录自动驾驶研究论文的策展清单，README 内保留全部 1392 篇条目，按感知与传感器融合、预测与世界模型、规划决策、控制、建图定位、端到端/VLA、安全验证、系统部署等 10 个主题组织，并附 Dataset/Benchmark/Simulation/VLA 等研究标签；每条含作者、发布日期、标签、arXiv 链接与摘要节选。另提供交互式索引页面支持全文检索、过滤与排序。无安装或运行说明，属纯阅读型资源。
+从 arXiv 自动收集的自动驾驶研究论文清单，每日更新，README 内保留全部 1406 篇条目。每篇论文标注一个主主题，按感知与传感器融合、预测与世界模型、规划与决策、控制、建图定位、端到端与 VLA、安全、系统部署、人因等 10 个主题组织，并可附加数据集、基准、仿真、强化学习等方法/资源标签；提供交互式索引支持全文搜索、过滤与排序，条目含作者、日期、arXiv 链接与摘要节选。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每日自动更新，README 内含 1392 篇论文条目
-- 按 10 个主题（感知/规划/控制/安全等）分类
-- 每篇附研究标签（数据集/仿真/世界模型/VLA 等）
+- 每日自动更新，README 内保留全部 1406 篇论文条目
+- 10 个主题分类 + 方法/资源标签双层组织
 - 交互式索引支持全文搜索、过滤与排序
+- 条目含作者、发表日期、arXiv 与 PDF 链接及摘要节选
 
 ## 适用场景
 
-- 跟踪自动驾驶领域最新 arXiv 论文动态
-- 按研究主题或方法标签查找相关文献
-- 检索数据集与 benchmark 类论文
+- 每天浏览最新的自动驾驶感知、规划论文
+- 按数据集/基准/仿真等标签筛选文献
+- 调研端到端或 VLA 方向的研究进展
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # 🚗 AlphaAD · Autonomous Driving Research
 > L8: **A daily, explainable research signal for autonomous driving.**
-> L17: All 1392 papers remain in this README. For full-text search, filters, and sorting, use the interactive index.
+> L17: All 1406 papers remain in this README. For full-text search, filters, and sorting, use the interactive index.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `46c7ae5735f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2ae33f9fd965` · [字段定义](../../DATASET.md)*

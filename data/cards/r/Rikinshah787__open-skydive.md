@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
-**macOS 实时语音控制计算机的开源 agent，可手机远程使用**
+**开源实时 computer-use agent：语音与屏幕驱动电脑完成任务**
 
-Rust 编写的 macOS（Linux 实验性）computer-use agent：用户通过语音或文字下达指令，程序读取屏幕、移动鼠标、点击与输入，并语音反馈；支持手机浏览器经 Tailscale 远程接入。默认配置为纯本地（Ollama + qwen3-vl），也可接入托管模型；实时通话功能需 Gemini 或 OpenAI API key。安全机制包括发送/支付/删除等操作前的 Approve/Cancel 审批、密码字段输入倒计时、破坏性命令拦截。单二进制架构，基准测试脚本可复现。
+用 Rust 编写的 macOS（Linux 实验、Windows 早期）实时 computer-use agent：读取屏幕视频与语音输入，点击、输入并语音回复，可经 Tailscale 从手机浏览器远程操作 Mac。默认用 Ollama 本地模型全本地运行，也可配置 OpenAI、Claude、OpenRouter、vLLM 等托管模型；支持 Gemini Live/OpenAI Realtime 实时通话、SKILL.md 技能、MCP 服务器、风险操作审批与终端防护。需 macOS 12.3+ 与 Rust 工具链，经 cargo 从源码运行或打包为 app。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Rust 编写的 macOS（Linux 实验性）computer-use agent：用户通过语音
 
 ## 能力要点
 
-- 42 ms 端上 reflex 引擎：模型给定目标后本地感知与点击，不经模型往返
-- 手机浏览器经 Tailscale 远程查看屏幕、语音通话与点击控制
-- 42 ms 内裁决的 Jev 决策模型修正未命名控件的点击（可选，需 TypeSafe key）
-- 支持 SKILL.md 格式技能（内置 12 个）与本地/远程 MCP 服务器工具扩展
+- 语音+屏幕驱动的 computer-use agent，42ms 片上反应引擎（无模型环回）
+- 可从手机浏览器实时通话与控制 Mac，经自有 Tailscale 网络访问
+- 默认 Ollama 全本地运行，屏幕画面不离开本机
+- SKILL.md 技能（内置 12 个）与 MCP 服务器工具扩展
 
 ## 适用场景
 
-- 语音口述让 Mac 自动完成打开浏览器查天气、重命名截图等桌面任务
-- 外出时用手机通过 Tailscale 远程操控家里 Mac 并审批风险操作
-- 配置本地模型实现屏幕画面不出本机的私有自动化
-- 通过 MCP 与自定义技能扩展 agent 可执行的任务范围
+- 用语音指挥 Mac 完成打开应用、重命名文件、查天气等操作
+- 出门在外时从手机远程查看并操作家里的 Mac
+- 配置本地模型让屏幕数据不出本机的自动化
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L1: Open Skydive: tell your computer what to do, watch it happen. The app
-> L3: **An open-source, real-time computer-use agent for macOS (Linux experimental), written in Rust. Run it from anywhere
-> L50: **Run it for real.** The default setup is fully local, using Ollama:
+> L3: **An open-source, real-time computer-use agent for macOS (Linux experimental, Windows early), written in Rust. Run i
+> L53: **Run it for real.** The default setup is fully local, using Ollama:
+> L53: **Run it for real.** The default setup is fully local, using Ollama:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c52369d16044` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `91e80ac98604` · [字段定义](../../DATASET.md)*

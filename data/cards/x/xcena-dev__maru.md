@@ -4,7 +4,7 @@
 
 **面向 LLM 推理的 CXL/RDMA 共享内存 KV 缓存存储引擎**
 
-Maru 是一个构建在共享内存池上的 LLM 推理 KV 缓存存储引擎：一个推理引擎计算 prompt 的 KV 并存入共享池，其他引擎直接加载而非重新计算前缀。支持三种池——CXL 交换机直连映射的共享 CXL 池、单 GPU 节点共享的本地 DRAM/CXL 池、无 CXL 的 GPU 节点经单向 RDMA 访问内存节点的 RDMA 池；MaruServer 仅管理元数据、不中继 KV 载荷。提供 vLLM 原生连接器（MaruKVConnector）及 LMCache/SGLang 存储后端集成，附带 marutop 监控与设备管理工具。要求 Ubuntu 24.04+、Python 3.12+，从源码安装。
+Maru 是构建在共享内存池之上的 KV cache 存储引擎：一个引擎计算 prompt 的 KV 并存入共享池，其他引擎直接加载以避免重算前缀。支持三种池：通过 CXL 交换机直接映射的 CXL 内存池、单 GPU 节点内共享的本地池、以及无 CXL 的 GPU 节点经单向 RDMA 访问的内存节点池；MaruServer 仅维护元数据、不转发 KV 载荷。通过原生连接器接入 vLLM（要求 v0.14+），也可作为 LMCache 与 SGLang 的存储后端。需 Ubuntu 24.04+、Python 3.12+、gcc 13.3+/cmake 3.28.3+，从源码安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Maru 是一个构建在共享内存池上的 LLM 推理 KV 缓存存储引擎：
 
 ## 能力要点
 
-- 三种共享池后端：CXL 直连映射、节点本地 DRAM/CXL、RDMA 远程内存池
-- MaruKVConnector 原生接入 vLLM（需 v0.14+，异步加载需 v0.16+）
-- 同时支持 LMCache 存储后端与 SGLang
-- 插件机制（maru.handler_plugins 入口点）与 marutop 监控工具
+- 共享 KV 缓存：引擎复用公共池中的 KV 而非重算前缀
+- 三种后端：CXL 直接映射、节点本地 DRAM/CXL、RDMA 内存节点池
+- MaruKVConnector 原生接入 vLLM，无需 LMCache
+- marutop 命令行监控工具：池用量、实例占用、时延/吞吐面板
 
 ## 适用场景
 
-- 多个 vLLM 引擎间共享前缀 KV 缓存，避免重复计算
-- GPU 节点无 CXL 时通过 RDMA 共享内存节点的缓存池
-- 部署 LMCache 或 SGLang 时使用共享 CXL 存储后端
-- 监控 DAX 池与各实例的 KV 缓存使用情况
+- 多个 vLLM 引擎间共享前缀 KV 缓存以减少重算
+- 无 CXL 网卡场景下通过 RDMA 共享内存节点的 KV 池
+- CXL 附加节点直接映射共享 CXL 内存部署 LMCache/SGLang
+- 监控与运维 DAX 设备与 KV 池容量
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 推理基础设施/存储
 
 ## 证据(README 行号)
 
 > L8: **Maru** is a KV cache storage engine for LLM inference, built on shared memory pools. One engine computes the KV of
-> L136: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
+> L134: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1d316b1f6454` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5145265a0cd0` · [字段定义](../../DATASET.md)*

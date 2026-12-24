@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 组织维护
 
-**本地运行的 AI 团队桌面应用：经理把目标分派给并行工作的专家 agent**
+**本地运行的 AI 团队桌面应用：管理者分派专家 agent 并行完成任务**
 
-Electron 桌面应用，用户给出目标后由一个 manager agent 将任务分派给多个可并行工作的专家 agent；agent 在获得许可后可浏览网页、打开应用、操作文件，支持定时例程、任务归属展示、聊天干预与实时通话。本地优先，桌面应用暴露一个本地 API 供脚本或自建应用读写聊天、任务与记忆。多平台分发安装包（Windows/macOS/Linux/Android/iPhone），支持 Apache-2.0 开源，另有面向企业的付费 Enterprise 版本计划。
+开源桌面应用（Electron，TypeScript），用户给出目标后由一个管理者 agent 将工作分派给多个专家 agent，可并行研究、起草、审查并汇总结果；经用户许可后 agent 可浏览网页、打开应用和操作本机文件，支持定时任务与实时通话。通过 Codex 使用 ChatGPT 订阅、经 Claude Code 使用 Claude 订阅、自有 API key 或本地模型驱动。提供 Windows 安装包、macOS DMG、Linux AppImage/deb、Android APK 与 iPhone Web 应用，内置公开技能库与本地 API，计划推出付费 Enterprise 版。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Electron 桌面应用，用户给出目标后由一个 manager agent 将任务�
 
 ## 能力要点
 
-- manager 分派任务给并行工作的专家 agent 并汇总结果
-- agent 经许可后可浏览网页、操作应用与文件（computer-use）
-- 开放本地 API：脚本可读取聊天/任务/记忆并启动工作
-- 两种安全模式：Trust AI 全权模式与逐能力开关的 Secure 模式
+- 管理者分派专家 agent 并行工作并汇报结果
+- agent 经许可后可操作本机应用、文件与浏览器
+- 本地 API 暴露聊天、任务与记忆，可脚本调用
+- Trust AI / Secure 两种安全模式，按能力开关控制权限
 
 ## 适用场景
 
-- 在本地把一个目标拆解并交给多个 agent 并行完成
-- 让 agent 在授权范围内代替我操作电脑上的应用和文件
-- 定时安排例程任务让团队在我开机时自动执行
-- 用手机作为配套端连接并查看 PC 上的 AI 团队进展
+- 给一个目标让 AI 团队并行完成研究与起草
+- 让 agent 在本机上代为操作应用和处理文件
+- 设置定时例程让团队在 PC 开机时自动执行
+- 用手机配对远程查看和指挥 PC 上的任务
 
 ## 场景标签
 
-`多智能体` `AI 助手` `GUI 自动化` · 领域:Agent 开发
+`多智能体` `GUI 自动化` `AI 助手` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Give a goal to an AI team on your own PC. Your manager hands work to specialists and reports back in chat.**
-> L9: - **Work in parallel.** Agents can research, draft and review different parts of a job at the same time, then combin
+> L10: - **Hand off real work.** With your permission, agents can browse the web, open apps and work with files on your PC
 > L14: **Free and open source (Apache-2.0).** No Autark subscription. Use your ChatGPT plan through Codex, a paid Claude p
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ced4d7f11091` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5fcfb3a5c2f1` · [字段定义](../../DATASET.md)*

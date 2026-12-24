@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mrviduus/textstack) · [官网](https://textstack.app/) · 个人维护
 
-**面向读者的电子书阅读器，支持选词解释、AI 助手讨论与词汇复习**
+**自带 AI 助手接入的电子书阅读器，帮读懂技术书**
 
-TextStack 是一个支持 EPUB、MOBI、AZW3、FB2、CBZ、PDF 的免费阅读器，提供 Kindle 风格的阅读界面、书签、高亮、阅读统计与 TTS 朗读。查过的词按句子保存并以上间隔重复复习，每周复习量有上限。核心 AI 机制是它同时作为 MCP 服务器：用户已有的助手（Claude、ChatGPT、Cursor）可检索书库、朗读当前章节，并把结论保存回书中的高亮、章节评论与词汇表。提供 Web、Android 与自托管部署；许可证为 AGPL v3。
+面向自有藏书的免费阅读器，支持 EPUB/MOBI/AZW3/FB2/CBZ/PDF 格式，提供主题切换、书签、批注、阅读统计与 Android 离线阅读，多设备同步进度与笔记。内置机制：选中词句获得贴合上下文的解释或翻译，生词随句子保存并按间隔重复复习；产品同时是一个 MCP 服务器，可将已有的 Claude/ChatGPT/Cursor 助手接入书库，按授权章节共享、讨论并把结论、批注、生词写回书中。提供 Web、Google Play 与自托管三种使用方式，AGPL v3 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@ TextStack 是一个支持 EPUB、MOBI、AZW3、FB2、CBZ、PDF 的免费阅读�
 
 ## 能力要点
 
-- 选中短语生成结合书籍上下文的解释或翻译
-- 作为 MCP 服务器，让 Claude/ChatGPT/Cursor 读取并讨论书库
-- 生词按句子保存并以上间隔重复复习
-- 支持离线阅读与跨设备进度同步
+- 选中词句生成贴合书籍上下文的解释与翻译
+- 作为 MCP 服务器接入 Claude/ChatGPT/Cursor 等已有助手
+- 生词随原句保存并按间隔重复复习
+- Android 离线阅读与多设备同步
 
 ## 适用场景
 
-- 阅读技术书籍时选中难懂术语获取上下文解释
-- 用自己已有的 AI 助手讨论章节内容并把结论存回书中
-- 积累生词并做间隔重复复习
-- 自托管个人书库并离线阅读
+- 用 AI 逐章讨论难懂的技术书并保存结论
+- 阅读外文书时随手查词并积累词汇
+- 自托管私有书库并接入自己的助手
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7: Free reader for real books. Look up and explain what you don't understand, discuss it with your own AI assistant, sa
+> L5: A free reader for your own books. Look up what you do not understand, discuss a chapter with your AI assistant, and 
 > L37: TextStack is a Model Context Protocol server, so an assistant you already use (Claude, ChatGPT, Cursor) can work wi
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cbaefab36e8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `666185a16023` · [字段定义](../../DATASET.md)*

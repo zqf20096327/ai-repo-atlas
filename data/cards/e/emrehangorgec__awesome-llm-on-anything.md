@@ -2,9 +2,9 @@
 
 ⭐ 30 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
 
-**收录在老旧/极小硬件上本地运行 LLM 的项目清单**
+**收录在老旧硬件上本地运行语言模型项目的清单**
 
-按设备类别（复古电脑、游戏掌机、微控制器、手机、电子书、手表、FPGA）组织的项目索引，每条记录设备、所用模型与作者报告的推理速度。清单规定推理必须在设备本体上运行，仅模拟器验证的归入 Emulator only，模型在远端运行的归入 Thin clients；速度数字引用原作者报告，未重新测试，不做排名。
+一张 awesome 类清单，收录让语言模型在设备本地推理的项目：覆盖复古电脑、游戏机与掌机、计算器、微控制器、手机、电子书阅读器、可穿戴设备与 FPGA，每条记录设备规格、所用模型与作者报告的速度并附来源链接。清单设有规则：推理必须在设备本体运行，仅模拟器演示的归入 Emulator only，模型在他处运行的归入 Thin clients；条目按设备规格列示，用户可按硬件类别查找对应移植项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按复古电脑/掌机/微控制器/手机/FPGA 等类别组织的项目表
-- 每条含设备规格、模型与作者报告的 tok/s 数并链接来源
-- 以“推理必须在设备本体上运行”为收录规则
-- 区分真实硬件、仅模拟器与瘦客户端三类条目
+- 按复古电脑/游戏机/微控制器/FPGA 等硬件类别组织的项目列表
+- 每条记录设备规格、模型、作者报告速度并链接来源
+- 区分真机运行、仅模拟器运行（Emulator only）与瘦客户端（Thin clients）三类
+- 提供浏览器内并排展示多台设备生成速度的演示页面
 
 ## 适用场景
 
-- 查找某个老设备上跑本地 LLM 的已有移植项目
-- 为嵌入式/复古硬件 LLM 移植寻找参考实现
-- 按作者报告的速度浏览极端硬件案例
+- 给某台老电脑或游戏机找现成的本地 LLM 移植项目
+- 对比不同复古硬件上运行小型模型的已报告速度
+- 为嵌入式设备选型时参考已验证的模型与量化方案
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: > Language models running locally on hardware that has no business running them.
-> L7: Retro PCs, game consoles, handhelds, microcontrollers. If it has a CPU and someone got tokens out of it, it belongs 
+> L1: # Awesome LLM on Anything Awesome
 > L9: **The one rule:** inference must run **on the device itself**, on real hardware. Devices that only talk to a model e
+> L19: ## Contents
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b19c8c90681c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7801065734e6` · [字段定义](../../DATASET.md)*

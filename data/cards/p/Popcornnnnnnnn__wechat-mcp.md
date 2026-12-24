@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Popcornnnnnnnn/wechat-mcp) · 个人维护 · 中文 README
 
-**把微信聊天记录解密并暴露给 AI Agent 的本地 MCP 服务器**
+**本地化微信 4.x 数据 MCP 服务器：解密检索消息并接入 AI 客户端**
 
-面向 macOS（微信 4.0/4.1/4.2）与 Windows 第一阶段的本地优先工具集：纯 Python 解密 SQLCipher 4 数据库，持续增量同步消息、联系人、朋友圈与收藏，提供 SQLite FTS5 加本地向量嵌入的混合检索、REST API（:8300）、48/38 个 FastMCP 工具，以及带白名单、配额与熔断的 iLink 一对一发送桥。多账号隔离运行，密钥与导出全部留本地。安装走 Homebrew/uv/pip，密钥提取在锁定 SIP 的 Mac 上需用 Shadow Bootstrap 或 BYOK 路径。
+本地优先的微信 4.x MCP 服务器与 SQLCipher 4 解密工具，支持 macOS（4.0-4.2）与 Windows Phase 1。提供 48 个 FastMCP 工具（--core-only 为 38 个）、REST API（:8300）与 SSE 推送。功能覆盖聊天/联系人/朋友圈/收藏读取、kqueue 增量同步、FTS5+本地向量混合搜索、防撤回存档、密钥提取、媒体 OCR 与语音转文字、多账号隔离运行，以及默认关闭、带白名单与配额护栏的 iLink 发送。数据全部留在本地，不修改微信客户端。安装支持 Homebrew/uv/pip。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 48 个 FastMCP 工具（--core-only 时 38 个），含 MCP Resources 与 Prompts
-- SQLite FTS5 + 本地回环 Ollama/OpenAI 向量 RRF 混合搜索
-- 双账号并发隔离：独立配置、快照目录、命名 MCP 服务器与守护进程
-- 默认关闭的外发通道：iLink Bot + 草稿暂存，白名单/配额/熔断防护
+- 48 个 FastMCP 工具与 REST API，混合搜索基于 SQLite FTS5 + 本地回环向量 RRF
+- 密钥提取支持 vm/lldb/shadow 扫描与 BYOK 导入
+- 多账号并发隔离：独立配置、快照目录、MCP 服务器与守护进程
+- 出站发送默认关闭，iLink Bot 仅白名单 1:1，含配额、熔断与审批队列
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 通过 MCP 查询与检索本地微信聊天记录
-- 在消息被撤回前留存并在工具内恢复阅读位置
-- 把聊天/朋友圈导出为 Obsidian、HTML、CSV 或 JSONL
-- 同时运行两个微信账号并保持存储与索引隔离
+- 让 Claude Desktop/Cursor 等客户端检索和查询本地微信聊天记录
+- 备份导出微信聊天为 Obsidian/HTML/CSV/JSONL
+- 双开微信账号分别独立同步与查询
+- 对撤回消息做本地存档以便后续读取
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+ · 领域:个人数据管理/AI 客户端工具
 
 ## 证据(README 行号)
 
 > L11: Local-first WeChat 4.x MCP server, pure-Python SQLCipher 4 decryptor, hybrid search engine, REST API (`:8300`), and
 > L36: |**MCP and REST**|48 FastMCP tools (or 38 with `--core-only`), native MCP Resources and Prompts, SSE push (`:8301`)
-> L34: |**Sync, search, and exports**|Continuous `kqueue` incremental sync (`sync --watch`), macOS LaunchAgent (`daemon`),
+> L84: 3. Install with Homebrew (recommended on macOS), `uv`, or `pip`:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1963fd7819f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `266218c9803c` · [字段定义](../../DATASET.md)*

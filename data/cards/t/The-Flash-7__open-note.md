@@ -2,15 +2,15 @@
 
 ⭐ 63 · Dart · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/The-Flash-7/open-note) · [官网](https://opennote.zsdn.net) · 组织维护 · 中文 README
 
-**本地优先的智能笔记 Agent 应用：检索引用、多Agent、音视频转笔记**
+**本地优先的智能笔记 Agent 应用：检索问答、工具执行与音视频转笔记**
 
-基于 Flutter 构建的跨平台桌面笔记应用，覆盖 Markdown/纯文本/代码三种格式与分类、标签、全文检索、PDF 导出。AI 部分包括：只读 Ask 模式（逐段引用来源、无依据时明示缺口）、可执行 Agent 模式（原生工具调用、需求契约、上下文压缩、多Agent委派、高风险操作人工确认）、FTS5 中文二元分词+本地向量+RRF 融合的本地知识库、SKILL.md 技能包与插件/MCP 双向支持、whisper.cpp 本地音视频转录与 macOS 菜单栏实时语音转文字。无 AI 提供商时回退到本地分段与摘要。
+基于 Flutter 与 Python 的跨平台笔记应用（macOS/Windows/Linux），数据存储于本地 SQLite。核心机制：Ask 模式只读访问本地笔记，先检索后回答并逐段标注引用，无依据时明确说明空白；Agent 模式提供原生工具调用、需求契约、上下文压缩与多 Agent 委派，高风险操作需人工确认。知识库采用 FTS5 中文二元分词加本地向量加 RRF 融合，引擎不可用时回退全文检索。音视频转写使用本地 whisper.cpp，音频不出本机；未配置模型提供商时转写结果回退为本地分段处理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Ask 模式只读且逐段引用 [S#] 来源，无可靠依据时明示缺口
-- Agent Harness：原生工具调用流式组装、需求契约、上下文压缩、多Agent委派
-- 本地知识库：FTS5 中文二元分词+向量+RRF 融合，引擎不可用时回退全文检索
-- whisper.cpp 本地转录音视频/链接，音频不出本机；支持 SKILL.md 技能与 MCP 双向
+- Ask 模式逐段引用本地笔记来源，无依据时明确说明而非补足
+- Agent Harness：原生工具调用、需求契约、上下文压缩、多 Agent 委派
+- 本地知识库：FTS5 中文二元分词 + 本地向量 + RRF 融合
+- whisper.cpp 本地转写音视频，兼容 Agent Skills 的 SKILL.md 技能包与 MCP 双向接入
 
 ## 适用场景
 
-- 把会议录音或播客链接转成结构化笔记并继续追问
-- 在本地笔记上做带引用来源的复习问答与学习
-- 通过技能包与插件自定义 Agent 工作流
-- 让 Agent 从笔记中提取待办并接入日历提醒
+- 把会议录音或播客链接转成结构化笔记
+- 基于自己的笔记做逐段可溯源的学习问答
+- 让 Agent 代为整理笔记、建任务并设提醒
+- 通过 SKILL.md 与插件扩展自定义工作流
 
 ## 场景标签
 
-`知识库管理` `语义搜索` `语音识别` `文档问答` · 领域:知识与检索
+`知识库管理` `语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L31: |**Notes workspace**|Markdown, plain text, and code formats; categories, tags, favorites, trash, full-text search, 
-> L122: - **Works without AI**: If no provider is configured, the body falls back to local paragraph splitting and the sum
-> L73: - **Native tool calls**: OpenAI-compatible providers, Anthropic, and Ollama each use their own `tools` protocol; to
+> L25: #### OpenNote 3.3 has a brand-new Agent Harness core that lets Cici retrieve, cite, organize, and execute in a real
+> L32: |**❓ Ask mode**|Read-only access to local notes; retrieval before answering, cited sources in every paragraph, and 
+> L61: - **Retrieve first, then answer**: Relevant source passages are retrieved before answering. Factual paragraphs cite
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `db9c94a4efaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `71ff5891c7df` · [字段定义](../../DATASET.md)*

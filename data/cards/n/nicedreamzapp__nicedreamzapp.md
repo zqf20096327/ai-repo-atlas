@@ -2,15 +2,15 @@
 
 ⭐ 32 · Swift · 推送 2026-12-23 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**开发者个人项目主页：本地/端侧 AI 工具与应用集合**
+**个人开发者主页：本地/端侧 AI 工具与 iOS 应用集锦**
 
-Matt Macosko 的 GitHub 个人主页 README，展示其开源项目集合：围绕 Claude Code 的本地运行与故障转移工具（Claude Code Local、claude-failover）、浏览器 Agent、Apple Silicon 上的 MLX 模型运行时（nemotron-omni-mlx）、iPhone/Android 离线视觉应用 RealTime AI Cam 及数款 App，并自动同步应用下载量统计。项目起源为鸡舍监控的本地视觉模型，延伸至神经科学与农业机器人方向。本仓库本身不提供单一可安装产品，多为各项目的索引入口。
+nicedreamzapp 是开发者 Matt Macosko 的个人 GitHub 主页，围绕'在自有硬件上运行本地 AI'展示多个开源仓库与移动应用：Claude Code 本地回退工具、本地 agent 排行榜、Apple Silicon 上的 MLX 模型运行时、浏览器 agent，以及 RealTime AI Cam 等 5 款离线 iOS/Android 应用。页面还包含下载量统计表、机器人项目规划与求职联系方式。内容以项目清单和自述数据为主，未提供统一安装说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Matt Macosko 的 GitHub 个人主页 README，展示其开源项目集合：围�
 
 ## 能力要点
 
-- Claude Code 本地故障转移工具链（Claude Code Local、claude-failover、Moonstone）
-- nemotron-omni-mlx：为 Nemotron Omni 编写 Mac MLX 运行时，含 23 项对齐测试
-- RealTime AI Cam：离线识别 601 类物体、OCR、LiDAR 测距的移动端视觉应用
-- 自动更新的一体化 App 下载量与评分统计表
+- Claude Code Local：达到用量上限后切换到本地模型继续编码
+- RealTime AI Cam：离线识别 601 类物体、OCR 与 LiDAR 测深
+- nemotron-omni-mlx：为 NVIDIA Nemotron Omni 编写的 Mac 运行时
+- 页面含自动更新的应用下载量统计表
 
 ## 适用场景
 
-- 寻找 Claude 用量耗尽后切换到本地模型继续编码的工具
-- 在 Apple Silicon 上寻找 Nemotron Omni 等 MLX 模型运行时
-- 寻找完全离线的移动端实时物体识别与场景描述应用
+- 了解该开发者在本地/端侧 AI 方向的开源项目
+- 在 Claude 用量耗尽时改用本地模型继续编码
+- 寻找离线运行的相机识别类移动应用
 
 ## 场景标签
 
-`编码 Agent` `目标检测` `OCR` · 领域:编码与开发
+ · 领域:本地 AI 工具/移动应用（个人项目集）
 
 ## 证据(README 行号)
 
-> L1: Matt Macosko. Something was eating my chickens. That is the whole origin story. Local AI on Apple Silicon. Humboldt 
-> L19:  02. The toolbox. Click anything, it&#x27;s all open source
 > L21: **Run AI on your own machine**
+> L36: **Models on Apple Silicon**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `24e5e8b6d951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ba50f0d926b0` · [字段定义](../../DATASET.md)*

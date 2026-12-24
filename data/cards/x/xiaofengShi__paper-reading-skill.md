@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
-**让 coding agent 生成带溯源的论文精读离线 HTML 的技能**
+**给 AI agent 用的论文精读技能：产出单文件 HTML 讲解图谱**
 
-一个供 Codex、Claude Code 等编程 agent 加载的 paper-reading 技能：提供 Brief/Deep 两种阅读模式，agent 按三遍阅读法（Keshav）、概念图方法与来源保真检查流程读论文，产出单一离线 HTML（全篇地图、方法路径、机制特写、实验图谱、综合）及 Markdown 审计源。已发布 83 篇画廊样例，支持中文/英文输出。安装依赖 Node.js 20+，免费，无需单独 API key，但沿用宿主 agent 的模型访问与计费。
+一个安装到 Codex/Claude Code 等 agent 的论文阅读技能：对指定 arXiv 论文生成 Brief（聚焦讲解）或 Deep（全文技术重建）两种深度的离线 HTML，覆盖问题、机制、公式、图表与实验证据，并附 Markdown 审计源文件。方法上采用三遍阅读、概念图与来源忠实性校验三项检查。技能本身免费且无需单独 API key，使用 agent 已有的模型访问与计费。已有 86 篇已发布阅读画廊。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Brief/Deep 两种模式：聚焦讲解或全篇技术重建（含推导与附录）
-- 输出单文件离线 HTML + Markdown 审计源，来源位置可核验
-- 三重保真检查：三遍阅读法、概念图关系标注、对照原文校验图表数字
-- 画廊已发布 83 篇中英文精读，含 LoRA、DPO、ResNet 等
+- Brief/Deep 两种阅读模式，均输出离线 HTML 与 Markdown 审计源
+- 三重检查机制：三遍阅读法、概念图方法、图与公式对源文的忠实性校验
+- 通过 npx skills add 一条命令安装，npm ci 与 doctor 检查环境
+- 包含 86 篇已发布阅读的画廊与重建验证记录
 
 ## 适用场景
 
-- 让 Codex/Claude Code 精读一篇 arXiv 论文并生成可分享的讲解页面
-- 跨学科读者按指定背景获得带公式与实验图谱的论文重建
-- 教研场景中检验讲解与原文证据的对应关系
+- 让 agent 帮我精读一篇 arXiv 论文并生成可离线查阅的讲解
+- 为有领域基础但初次接触某论文的研究者提供机制级解读
+- 需要每条解释都能回溯到论文原文出处时做证据核查
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L2:  Read it. Trace it. Explain it. Choose Brief Reading for a focused explanation or Deep Reading for full technical re
+> L12: npx --yes skills add xiaofengShi/paper-reading-skill --skill paper-reading --agent codex --copy --yes
 > L26: Expect `paper-readings/lora/reading.html` and its Markdown audit source after the agent completes the reading. The 
-> L49: The gallery includes **Brief Reading** and **Deep Reading**, with the mode and language shown on every entry. Start
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cb1e206d74b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e3db53a72ac8` · [字段定义](../../DATASET.md)*

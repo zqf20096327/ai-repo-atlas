@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
 
-**面向课堂学习与面试备考的实时听写总结桌面副驾驶**
+**面向课堂学习与面试备考的实时听写总结桌面助手**
 
-Electron + FastAPI 桌面应用，双轨实时收音后经 Silero VAD 断句与本地 SenseVoice 离线转写，生成逐字听写流与结构化 Markdown 纪要；支持上传 PPT/PDF/DOCX 课件做 BM25 检索并标注出处，面试场景结合 JD、简历与 STAR 闪卡输出应答骨架与追问预警。提供透明悬浮小窗、全局快捷键、录音导入、资料库归档与全文搜索。BYOK 模式，数据与 Key 全部存本机；Windows 一键安装脚本部署，macOS/Linux 可运行基础桌面端。
+Electron + FastAPI 架构的开源桌面应用：本地离线 SenseVoice 逐字听写（sherpa-onnx + Silero VAD 断句），配合 PPT/PDF/Word 课件与简历的 BM25 检索，实时生成结构化课程纪要；面试场景输出第一人称口述骨架与追问预警，附透明悬浮窗、全局快捷键、录音归档与 Markdown/SRT 导出。LLM 通过用户自填 Key 接入，数据与录音仅存本地。Windows 提供安装包，macOS/Linux 可运行基础桌面端。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Electron + FastAPI 桌面应用，双轨实时收音后经 Silero VAD 断句与�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,27 +20,27 @@ Electron + FastAPI 桌面应用，双轨实时收音后经 Silero VAD 断句与�
 
 ## 能力要点
 
-- 本地免费离线 SenseVoice 转写 + Silero VAD 断句，支持中/英/日/韩/粤语
-- 兼容所有 OpenAI 格式接口，内置 DeepSeek/OpenAI/本地 Ollama 预设
-- 课堂/面试双模式：疑问胶囊内嵌解答、模拟面试对练与 STAR 打分
-- Windows WASAPI 双轨内录与液态玻璃透明悬浮窗（DWM 像素级透明）
+- 本地免费离线 SenseVoice 逐字听写 + Silero 神经 VAD 断句
+- 快慢双通道多 Agent 架构：实时应答、疑问胶囊与追问预警
+- 课件/简历 BM25 检索并附页码出处标注
+- 液态玻璃透明悬浮窗与 8 个自定义全局快捷键
 
 ## 适用场景
 
-- 上网课时边听边生成结构化课程纪要并归档资料库
-- 导入课后录音批量转写生成复盘总结
-- 面试备考中让 AI 结合简历与 JD 输出第一人称口述骨架
-- 导出 Markdown 笔记导入 Obsidian / Notion / 飞书
+- 上网课时边听边生成结构化课堂纪要
+- 面试备考：STAR 闪卡、模拟面试对练与实时提词
+- 课后批量导入录音转写并归档复盘
+- 导出 Markdown 笔记到 Obsidian / Notion / 飞书
 
 ## 场景标签
 
-`AI 助手` `语音识别` `知识库管理` · 领域:对话与助手
+`多智能体` `语音识别` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **面向课堂学习与面试备考的开源实时听写、结构化总结与智能应答桌面副驾驶（Desktop Copilot）**
 > L18: 不同于传统「只管录音转文字、不管理解与互动」的听写工具，**EchoMind** 是一个独立可双击启动的桌面应用，采用 **快慢双通道多 Agent 架构**，在本地逐字实时听写的同时，自动完成：
-> L114:  - **本地离线识别（推荐，免费）**：基于 `sherpa-onnx` + `SenseVoiceSmall int8` 模型（启动自动后台预热）与 **Silero 神经 VAD**，纯 CPU 约 100ms 即可完成 
+> L31:  - 支持 **本地免费离线 SenseVoice（`sherpa-onnx`）+ Silero 神经网络 VAD** 精准断句（抗风扇/键盘噪声，自动防声学回声重复）与逐字实时流式预览，自动合并短句成连贯段落，无冗余碎片格子；
+> L110:  - 内置 **DeepSeek**、**OpenAI**、**本地 Ollama** 一键预设，也可填入硅基流动、通义千问、Kimi 等任意兼容 Base URL；
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `1ad9062f7b27` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f7da1f7be2b7` · [字段定义](../../DATASET.md)*

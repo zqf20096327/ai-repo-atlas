@@ -2,15 +2,15 @@
 
 ⭐ 59 · Julia · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SciML/DeepEquilibriumNetworks.jl) · [官网](https://docs.sciml.ai/DeepEquilibriumNetworks/stable/) · 组织维护
 
-**Julia 框架：训练与推理深度平衡网络（无限深神经网络）**
+**Julia 深度平衡网络库：高效训练与推理无限深神经网络**
 
-构建于 DifferentialEquations.jl 与 Lux.jl 之上的 Julia 框架，用于深度平衡网络（DEQ，无限深神经网络）的高效训练与推理，实现 O(1) 反向传播与加速收敛。提供 Pkg 安装方式与快速上手示例，示例中提及可选加载 LuxCUDA/LuxAMDGPU 以获得 GPU 支持。面向使用 Julia 进行神经网络研究开发的科研与工程用户，项目附论文引用信息与贡献指南。
+基于 DifferentialEquations.jl 与 Lux.jl 构建的 Julia 框架，用于 Deep Equilibrium Networks（无限深神经网络）的高效训练与推理，提供 O(1) 反向传播与加速收敛。面向 Julia 生态的机器学习开发者与科研人员，通过 Pkg 安装，README 提供 Quickstart 示例并给出关联学术论文的 BibTeX 引用，GPU 支持需额外安装 LuxCUDA/LuxAMDGPU。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 基于 DifferentialEquations.jl 与 Lux.jl 构建的 DEQ 训练/推理框架
-- O(1) 反向传播与加速收敛机制
-- 支持通过 LuxCUDA/LuxAMDGPU 启用 GPU
+- 基于 DifferentialEquations.jl 与 Lux.jl 的深度平衡网络实现
+- O(1) 反向传播与加速收敛
+- Pkg 一行安装，附 Quickstart 示例
+- GPU 支持（LuxCUDA/LuxAMDGPU，需另装）
 
 ## 适用场景
 
 - 用 Julia 训练深度平衡网络模型
-- 开展隐式深度学习方向的科研实验
-- 复现与引用 Continuous Deep Equilibrium Models 论文工作
+- 科研中复现连续深度平衡模型相关实验
+- 在 Julia 深度学习管线中使用隐式层
 
 ## 场景标签
 
- · 领域:机器学习框架/科学计算
+ · 领域:机器学习/科学计算
 
 ## 证据(README 行号)
 
-> L13: DeepEquilibriumNetworks.jl is a framework built on top of
-> L15: Lux.jl enabling the efficient training and inference for
-> L16: Deep Equilibrium Networks (Infinitely Deep Neural Networks).
+> L12: DeepEquilibriumNetworks.jl is a framework built on top of
+> L14: Lux.jl enabling the efficient training and inference for
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e0c5b819d54f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `737dda0f2c6d` · [字段定义](../../DATASET.md)*

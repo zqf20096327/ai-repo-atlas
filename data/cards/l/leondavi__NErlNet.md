@@ -1,10 +1,10 @@
 # leondavi/NErlNet
 
-⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/leondavi/NErlNet) · 个人维护
+⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/leondavi/NErlNet) · 组织维护
 
-**在 IoT 设备上研究部署分布式机器学习的框架**
+**面向研究者的 IoT/边缘分布式与联邦学习框架**
 
-开源分布式机器学习框架，面向在 IoT 边缘设备上研究、模拟与部署分布式 ML 集群。通信层基于 Erlang 的 Cowboy，边缘侧神经网络基于 OpenNN 与 LibTorch，Flask HTTP 服务器管理集群实体；可在单机或多机上模拟 Source/Router/Client 架构的集群，再以少量修改部署到各类 IoT 设备。提供 Python API 与 Jupyter Notebook 收集消息数、吞吐、损失、预测、模型性能等指标。构建需 CMake、Erlang/OTP、gcc 等环境，通过安装脚本与 shell 脚本运行。
+基于 Erlang/OTP 的分布式机器学习框架：用户以三个 JSON 文件描述集群（设备、数据源、路由器、客户端及所承载的神经网络 worker），框架在单机或多机部署，通过 libtorch 或 ONNX Runtime worker 进行训练与预测，并报告逐 worker/逐链路的 loss、accuracy、吞吐与丢包统计。内置 FedAvg、FedProx、Krum 等联邦策略、差分隐私与压缩更新，支持网络仿真（延迟、抖动、带宽、丢包）。通过 Python API、Jupyter 或 NerlWorld/NerlDesigner 桌面应用驱动；仅支持 Linux 与 macOS。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在单机或多机模拟 Source/Router/Client 分布式 ML 集群并部署到 IoT 设备
-- 边缘神经网络基于 OpenNN 与 LibTorch，通信层基于 Cowboy（Erlang）
-- NerlPlanner 工具生成分布式配置、连接图与实验流程 JSON
-- Python API + Jupyter 收集吞吐、损失、预测等集群指标
+- 以 JSON 声明集群拓扑与联邦策略（FedAvg/FedProx/FedAdam、Krum 等鲁棒聚合）
+- libtorch 与 ONNX Runtime 双推理/训练后端，覆盖 CPU、CUDA、MPS、CoreML
+- 网络仿真为一等实验变量：逐链路延迟/抖动/带宽/丢包与 FP16/bfloat16/int8 量化传输
+- Python ApiServer 与 Jupyter 全程控制，桌面应用 NerlDesigner/NerlWorld 设计与监控
 
 ## 适用场景
 
-- 在 IoT 边缘设备上运行和监控分布式神经网络训练/预测实验
-- 先在单机模拟分布式 ML 集群再迁移到真实设备
-- 收集分布式 ML 网络的通信与模型性能统计
+- 在真实边缘设备上研究联邦学习在网络延迟与丢包条件下的表现
+- 教学场景中让学生先在笔记本单机运行再扩展到教室设备集群
+- 为传感器、摄像头、机器人等设备群原型化端上学习并评估链路规模
 
 ## 场景标签
 
-`模型训练` `MLOps` · 领域:训练与推理
+`模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L11: Nerlnet is an open-source framework designed for researching and deploying distributed machine learning algorithms 
-> L13: By streamlining the setup of distributed clusters composed of multiple edge models, Nerlnet provides full control a
-> L17: • ML on the edge of the distributed cluster is based on OpenNN library, an open-source project of Cpp Neural Networ
+> L24: Nerlnet is an open-source framework for **researching and deploying distributed machine
+> L31: Cowboy), the workers run **libtorch** or **ONNX Runtime**
+> L43: - **Federated learning built in.** Strategies, privacy, compression, topologies and non-IID
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `440a0dadddad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e452485f06f7` · [字段定义](../../DATASET.md)*

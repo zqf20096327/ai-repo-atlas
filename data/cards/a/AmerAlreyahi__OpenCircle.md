@@ -2,9 +2,9 @@
 
 ⭐ 83 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**给 Windows/Linux 用户的屏幕圈选搜索、翻译与截图标注工具**
+**Windows/Linux 屏幕圈选搜索翻译工具，可问 AI、截屏标注**
 
-Rust 编写的桌面工具，用户圈选屏幕任意区域后可执行网页搜索、复制文字、整屏就地翻译（离线模型，51 组直接语言对，针对游戏界面按按钮尺寸渲染译文）、向 AI 提问或截图标注录屏。本地离线运行，无账号、无遥测，图片与密钥留在本机；仅当用户选择动作时才发送。通过 Store/Releases 安装包分发，亦可 cargo 源码构建。
+Rust 编写的桌面工具：圈选屏幕任意区域后可选浏览器搜索、复制文字、整屏原地翻译（离线模型、51 个语言对、针对游戏场景）、在应用内用自有 API key 向多家模型提问，或截屏标注/录制/长图拼接/步骤导出 GIF。MIT 许可，无遥测，密钥存系统 keyring；提供安装包与脚本安装，需 Rust 从源码构建参与开发。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Rust 编写的桌面工具，用户圈选屏幕任意区域后可执行网页搜
 
 ## 能力要点
 
-- 圈选屏幕任意区域后搜索/复制/翻译/AI 提问
-- 整屏就地离线翻译，51 组直接语言对，含游戏专用词表
-- 截图标注、长截图拼接、Steps 导出 GIF/MP4/WebM
-- Rust 原生程序，内置 iced UI，无浏览器引擎
+- 圈选屏幕区域后选择搜索/复制/翻译/问 AI/截屏
+- 整屏原地离线翻译，针对游戏界面按原样式重绘
+- 应用内聊天接入多家服务商，可用本地 Ollama/LM Studio
+- 截屏标注、录制、长截图与步骤导出 GIF/MP4/WebM
 
 ## 适用场景
 
-- 玩游戏时整屏实时翻译外文界面
+- 玩游戏时原地把外文界面翻译成中文
 - 圈选屏幕上的图片或视频文字直接复制
-- 截图标注并导出操作指南 GIF/视频
-- 圈选屏幕内容向 AI 提问
+- 截取区域标注步骤并导出操作指南 GIF
+- 向 AI 询问屏幕上看到的内容
 
 ## 场景标签
 
-`OCR` `AI 助手` · 领域:对话与助手
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L7:  Circle anything on your screen to search it, read it, translate it in place or ask AI.
-> L20:  Translate the whole screen right where it is. Translate in place. Offline, on your PC.
-> L46: **Ask AI** (`Ctrl+Shift+E`)
+> L6:  Circle to Search for Windows and Linux. Free and open source.
+> L47: **Ask AI** (`Ctrl+Shift+E`)
+> L131: One native Rust program, no browser engine inside (iced UI). Issues and pull requests are welcome:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6dc334edb526` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dab92ce84b13` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 103 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
 
-**独立游戏开发者的离线像素角色动画工坊，生成八向序列帧**
+**给独立游戏开发者的离线像素角色八向动画工坊**
 
-面向独立游戏开发者的开源离线桌面工坊（Electron，Windows/Linux），在制作画布上完成角色参考管理、八向走跑与动作生成、抠图、真像素采样、色板后处理与图集导出。生成走双本地引擎（ComfyUI 或原生 CUDA 的 tela，同一套权重），无显卡时可填 key 使用 H3 API；完整 H3 权重约 50.92 GB，低至 6 GB 显存可运行。每项功能对应 rift-frame 命令，附带 Agent Skill 供 AI 代理驱动；桌面版与 CLI 不能同时使用同一份数据。
+面向独立游戏开发者的开源离线优先桌面应用（Windows/Linux，Electron），在可视化画布上完成角色参考管理、八向走跑与动作生成、抠图、像素采样、色板后处理与游戏图集导出。生成依赖双本地推理引擎（ComfyUI 或原生 CUDA tela，共用一套约 50 GB 权重），无 GPU 时可填 key 走 MiniMax/魔搭 H3 API。桌面版每项功能均有对应 CLI 命令，并提供 Agent Skill 供 Claude Code、Codex 等代理驱动；桌面版与 CLI 不能同时操作同一数据。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 双本地推理引擎：ComfyUI 与原生 CUDA tela 复用同一套权重
-- 支持参考视频骨骼提取驱动（SDPose / RT-DETR / FunControlNet）
-- 全部功能有对应 rift-frame 命令并附带 Agent Skill
-- 导出透明 PNG 序列、图集、动态 WebP 与 Godot 友好元数据
+- 双本地推理引擎：ComfyUI 与原生 CUDA tela 复用同一套权重，低至 6 GB 显存可运行
+- 从参考视频提取骨骼（SDPose / RT-DETR / FunControlNet）驱动动作生成
+- 每项功能对应一个 rift-frame 命令，附带 Agent Skill 供 AI 代理操作
+- 导出透明 PNG 序列、图集、WebP、character.json 与 Godot 友好的 metadata
 
 ## 适用场景
 
-- 为独立游戏生成角色八向走跑与待机像素序列帧
-- 把参考视频动作转成游戏可用的精灵图集
-- 通过 Claude Code 等 AI 代理代为完成从参考图到图集的全流程
-- 无 GPU 环境下用内置离线示例体验加工与导出
+- 离线制作八向走跑、待机等游戏就绪像素序列帧
+- 让 Claude Code/Codex 代理从参考图到图集全程代操作
+- 导出图集与 metadata 直接供 Godot 使用
+- 无 GPU 时通过 H3 API 生成角色动画
 
 ## 场景标签
 
-`图像生成` `推理引擎` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d0b7f19f0690` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d01e074c770b` · [字段定义](../../DATASET.md)*

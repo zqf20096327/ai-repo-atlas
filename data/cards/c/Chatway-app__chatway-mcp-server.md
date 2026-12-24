@@ -2,9 +2,9 @@
 
 ⭐ 35 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
 
-**Chatway 客服系统的 MCP 服务器：让 AI 代理管理客服会话**
+**将 AI agent 接入 Chatway 客服会话管理的 MCP 服务器**
 
-Chatway Live Chat 平台的官方 MCP 服务器，通过远程 HTTP 端点（OAuth 2.1 认证，无需安装、托管或管理 API key）把 AI 客户端接入 Chatway 收件箱。AI 代理可检索与汇总会话、回复客户、指派代理、添加备注、搜索知识库、管理联系人及 Help Center 文章；配合 webhooks 或 MCP Events 可在收到新消息时触发代理自动回复。所有计划（含 Free）可用，部分能力需付费计划。
+Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端点（OAuth 2.1 认证）让 AI 客户端读取和管理客服会话、工单与联系人：搜索/总结会话、回复客户、分配客服、添加私密备注、搜索知识库及管理帮助中心文章。无需安装或托管，所有计划（含免费版）可用，部分功能（标签、自定义数据、帮助中心管理）需付费计划。另提供可经 npx 安装的 Agent Skills 工作流包，并支持 webhook 与 MCP Events 实时事件触发。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Chatway Live Chat 平台的官方 MCP 服务器，通过远程 HTTP 端点（OAu
 
 ## 能力要点
 
-- 远程 MCP 服务器：Streamable HTTP + OAuth 2.1，无需安装托管、无 API key
-- 支持会话检索、回复、指派、备注、知识库搜索与 Help Center 管理
-- 提供 8 个 Agent Skills 预置工作流（工单分流、AI 回复草拟、智能路由等）
-- webhooks 与 MCP Events 双通道实时事件通知
+- 远程 MCP 端点，OAuth 2.1 认证，无需安装托管或管理 API key
+- 会话/回复/分配/联系人/知识库/帮助中心管理工具集
+- 8 个预置 Agent Skills（工单分诊、回复草拟、智能路由、实时事件等）
+- webhook 与 MCP Events 双通道实时事件（conversation.created、message.received 等）
 
 ## 适用场景
 
-- 用自然语言让 AI 助手检索、汇总并回复客户支持会话
-- webhook 触发 AI 代理自动应答新到访客消息
-- AI 分析支持对话、发现常见问题与知识库改进机会
-- 通过 AI 助手在网站上安装并验证 Chatway 聊天组件
+- 让 ChatGPT/Claude 等 AI 客户端代为处理客服会话回复与分诊
+- webhook 触发 AI agent 实时自动回复访客消息
+- 通过自然语言批量总结、分配、检索客服会话
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L13: The Chatway MCP server connects AI agents to your Chatway inbox over the
 > L30: |Server URL|`https://mcp.chatway.app/mcp`|
-> L49: 1. Using Claude or Claude Code? Connect the official Chatway connector. Using ChatGPT or Codex? Install the officia
+> L20: **Available on every Chatway plan, including Free.** There is nothing to install or host and no
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1064ad695df3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ddf4fc14ac97` · [字段定义](../../DATASET.md)*

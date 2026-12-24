@@ -1,10 +1,10 @@
 # HatsyRei/maid-native
 
-⭐ 46 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护
+⭐ 46 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
 
-**直连 OpenAI 兼容接口的原生 Android 聊天客户端**
+**连接任意 OpenAI 兼容端点的原生 Android 聊天客户端**
 
-约 2 MB 的原生 Android 聊天客户端，Kotlin/Jetpack Compose 编写，直连任意 OpenAI 兼容接口。功能覆盖流式 Markdown 回复、分支对话、图片/音频附件、可折叠推理与 thinking 档位、上下文压缩、内置工具（网页搜索、URL 抓取、沙箱 JS）、远程 MCP 服务器与工具权限控制。数据本地存储、API key 设备内加密，无遥测。支持 F-Droid/GitHub/Obtainium 安装，或经 Gradle 从源码构建（需 JDK 21 与 Android SDK）。
+Kotlin/Jetpack Compose 编写的 Material 3 原生 Android 应用，APK 约 2.0 MB，无账号、无遥测。通过任意 OpenAI 兼容端点对话（OpenAI、OpenRouter 或本地 llama.cpp），支持流式 Markdown 回复、对话分支、图像/音频附件、推理折叠与 Thinking 档位、内置工具（联网搜索、URL 抓取、沙箱 JS）、远程 MCP 服务器、上下文压缩。API 密钥本机加密，历史记录本地存储并可 JSON 导入导出。提供 F-Droid、GitHub、Obtainium 安装包，也可从源码 Gradle 构建（需 JDK 21 与 Android SDK）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 流式回复、分支对话与逐条 token/速度统计
-- 内置工具与远程 MCP 服务器，带 Off/Ask/Allow 权限控制
-- API key 设备内加密、历史本地离线可读、JSON 导入导出
-- LAN 扫描快速发现本地服务端点
+- 连接任意 OpenAI 兼容端点，支持 LAN 扫描发现本地服务器
+- 流式 Markdown 回复、对话分支与每条回复的 token/速度统计
+- 内置工具（搜索、抓取 URL、沙箱 JS）与远程 MCP 服务器（Streamable HTTP）
+- API 密钥本机加密，历史本地存储，支持 JSON 导入导出
 
 ## 适用场景
 
-- 手机上接入 OpenAI/OpenRouter 或本地 llama.cpp 服务对话
-- 在无遥测的本地客户端管理多端点与多模型
-- 通过 MCP 与内置工具让模型读写本地文件、搜索网页
+- 用自建或本地 llama.cpp 服务端在手机上进行私密对话
+- 需要对话分支、回复预填充等进阶聊天控制的用户
+- 多端点管理：保存预设并在不同模型间快速切换
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A lightweight, Material 3 themed native Android client for OpenAI-compatible
+> L30: - Streaming replies with Markdown rendering
 > L49: - Works with any OpenAI-compatible endpoint
-> L67: Maid Native (`com.hatsyrei.maidnative`) is a standalone Kotlin/Compose
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c578ec61045f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `61f07bdb55b7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
-**数据集批量推理工具：自适应并发、可断点续跑、输出 Parquet**
+**面向数据集的批量推理库：输入行，经 OpenAI 兼容端点，输出可断点续写的 Parquet**
 
-saturate 是面向数据集的批量推理 Python 库：将任意行集合发送到任意 OpenAI 兼容端点（自托管 vLLM/SGLang/llama.cpp/Ollama 或托管 API），用户只需提供 to_request 与 parse 两个函数。并发窗口自动调优，无需手设并发数；输出为可断点续传的 Parquet，崩溃后重跑只处理剩余行且无重复；支持多 Job 分片并行写入同一输出目录，并面向编码 agent 输出结构化 Stats JSON 诊断。当前为 0.x 实验版，API 可能无弃用期变更。
+Python 库，提供对任意 OpenAI 兼容端点的批量推理：自适应并发调节（AdaptiveClient/Auto/AdaptiveLimiter，从吞吐、延迟、线占用与背压中估算并行窗口）、崩溃安全的检查点与按 ID 精确续跑、多种输出 sink（固定 schema 的 ParquetSink、无 schema 的 JsonlSink、逐行文件的 FileSink 或自定义 Sink）。输入支持 Python 可迭代对象、HF Dataset、Parquet 文件与对象存储桶。面向需要在自有脚本或编码 agent 作业中批量标注/转换数据集的开发者；声明为 0.x 实验版，API 可能变更。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ saturate 是面向数据集的批量推理 Python 库：将任意行集合发送
 
 ## 能力要点
 
-- 拥塞感知的自动并发调优，无需手动设定并发数
-- 崩溃安全：kill -9 后重跑跳过已完成 id，零重复
-- 支持 vLLM/SGLang/llama.cpp 等引擎在同一 Job 内启动与健康检查
-- 面向编码 agent 输出一行 Stats JSON，含瓶颈诊断与截断/重试提示
+- 自适应并发调节，无需手工调参
+- 崩溃安全检查点与去重续跑（跨 Job 生效）
+- 多种输出 sink：Parquet/JSONL/逐行文件/自定义 Sink
+- AGENT=1 模式输出单行 JSON 供编码 agent/CI 解析
 
 ## 适用场景
 
-- 对十万至百万行数据集做 OCR、分类、抽取、嵌入或转录批量推理
-- 在 HF Jobs 等平台多 GPU Job 分片并行处理数据集并发布到 Hub
-- 让编码 agent 编写并运行可安全重跑的批量推理脚本
+- 批量给 HF 数据集增列（分类、OCR、嵌入等）
+- 长时间批任务中断后无损续跑
+- 在 HF Jobs GPU 作业中由编码 agent 发起批量推理
+- 多 Job 分片写同一输出目录的规模化批处理
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ saturate 是面向数据集的批量推理 Python 库：将任意行集合发送
 
 ## 证据(README 行号)
 
-> L3: **Data → model → nicer data.** Crash-safe, self-tuning batch inference for any
-> L32: Point `pump()` at any OpenAI-compatible server — vLLM, SGLang, llama.cpp, Ollama, an Inference
-> L139: A coding agent can use the same `pump()` pattern across any bulk inference task and read
+> L3: **Data → model → nicer data.** Crash-safe, self-tuning batch inference for any OpenAI-compatible
+> L33: Point `pump()` at any OpenAI-compatible server (vLLM, SGLang, llama.cpp, Ollama, TEI, or a hosted
+> L48: **On Hugging Face Jobs (or no server running)?** Swap in `dataset_rows` and an `hf://` output,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `b2d7ba0e50e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6335831c62d9` · [字段定义](../../DATASET.md)*

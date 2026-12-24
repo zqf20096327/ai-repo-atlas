@@ -2,9 +2,9 @@
 
 ⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
 
-**本地优先的 BCI/神经反馈桌面应用：接入 EEG 设备做实时分析**
+**面向 BCI 研究者的本地神经反馈与 EXG 分析桌面应用**
 
-基于 Tauri v2（Rust）与 SvelteKit 构建的本地优先桌面应用，面向脑机接口与神经反馈研究：提供实时 EXG 流可视化、GPU 带功率分析与神经嵌入、睡眠分期、UMAP 可视化、标签与相似度检索，并集成本地 LLM 与 TTS。支持 20+ 品牌 EEG/生理设备与任意 LSL 数据源，内置约 28 个 EXG/BCI 基础模型目录。声明仅限研究用途，非 FDA/CE 认证医疗设备；许可证为 GPL-3.0-only。
+用 Rust 编写的本地优先桌面应用，单二进制运行：实时 EXG 流可视化、GPU 频带功率分析、神经嵌入、睡眠分期、UMAP 可视化、标注与相似度检索，并集成本地 LLM 与 TTS、LSL 流与远程手机访问、WebSocket/HTTP API。支持 20 余个厂商的 EEG/生理设备，兼容任意 LSL 数据源，可接入 20 余个 EXG/BCI 基础模型；有 GPU 时用 Metal/CUDA/Vulkan 等后端，无 GPU 回退 CPU。仅限科研用途，非医疗设备。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 支持 20+ 品牌 EEG/生理设备（Emotiv、Muse、OpenBCI、CGX 等）及任意 LSL 数据源
-- 目录内置约 28 个 EXG/BCI 基础模型（LaBraM、EEGPT、Brain-JEPA、SleepFM 等）
-- 本地 LLM + TTS 集成，并支持睡眠分期与 UMAP 可视化
-- 通过 iroh 实现手机远程访问，配对使用一次性码
+- 单二进制 Rust 桌面应用，实时 EXG 流与可视化
+- GPU 频带功率分析、睡眠分期、UMAP 与相似度检索
+- 支持 20 余厂商设备（Muse、Emotiv、OpenBCI 等）及任意 LSL 源
+- 接入 20 余个 EXG/BCI 基础模型（LaBraM、Brain-JEPA、SleepFM 等）
 
 ## 适用场景
 
-- 接入 EEG 头环或放大器做实时神经数据流可视化与带功率分析
-- 对睡眠记录进行分期标注与 UMAP 降维可视化
-- 用本地 LLM/TTS 与自己的神经数据交互
-- 通过手机远程查看正在运行的采集会话
+- 科研场景下采集并可视化多设备 EEG 数据
+- 对睡眠数据进行分期与 UMAP 降维分析
+- 接入 LSL 数据源做本地神经反馈实验
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: NeuroSkill is a local-first desktop neurofeedback + BCI app built with **Tauri v2 (Rust)** and **SvelteKit**.
-> L66: ## Supported EXG/BCI foundation models
+> L12: NeuroSkill is a local-first desktop neurofeedback + BCI app written in Rust: one binary, its window drawn with thre
+> L28: - GPU band-power analysis + neural embeddings
+> L36: Models run on the GPU where there is one: Metal on macOS, CUDA or DirectX 12 on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f438d87ec560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `625ef3e93085` · [字段定义](../../DATASET.md)*

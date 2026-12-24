@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/tokenizers.js) · [官网](https://www.npmjs.com/package/@huggingface/tokenizers) · 组织维护
 
-**为浏览器/Node.js 提供纯 JS/TS 实现的 HF 分词器库**
+**浏览器/Node.js 端运行的 Hugging Face tokenizer 纯 JS 实现**
 
-在浏览器或 Node.js 中运行 Hugging Face Hub 上常用分词器的纯 JS/TS 实现，约 8.3kB gzip、零依赖、无需服务端。读取模型的 tokenizer.json 与 tokenizer_config.json，支持 Normalizers、Pre-tokenizers、Models（BPE/WordPiece/Unigram/Legacy）、Post-processors 与 Decoders 等 HF 分词器组件；内置 Oniguruma 正则到 JS 的结构化翻译层，并给出 Unicode 归一化与字符切分在不同运行时下的兼容性说明。该库也被 🤗 Transformers.js 使用。
+在浏览器与 Node.js 中运行主流 tokenizer 的轻量 JavaScript/TypeScript 库，无重依赖、无需服务器，客户端即可完成分词，兼容 Hugging Face Hub 上数千个模型的 tokenizer 配置。读取模型的 tokenizer.json 与 tokenizer_config.json，支持 BPE、WordPiece、Unigram、Legacy 四类模型及 normalizer、pre-tokenizer、post-processor、decoder 组件；内置 Oniguruma 正则到 JavaScript 的结构化翻译层，并说明 Unicode 规范化在不同运行时间可能出现的差异。该库也被 Transformers.js 使用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 纯 JS/TS 实现，约 8.3kB gzip，零依赖，浏览器与 Node.js 均可运行
-- 支持 HF 分词器全组件：Normalizers、Pre-tokenizers、Models、Post-processors、Decoders
-- 内置 Oniguruma 正则到 JavaScript 的结构化翻译层
-- 从 Hugging Face Hub 直接加载 tokenizer.json 与 tokenizer_config.json
+- 纯 JS/TS 实现，~19kB gzip，零依赖，浏览器与 Node.js 均可运行
+- 支持 BPE/WordPiece/Unigram/Legacy 模型与 normalizer/pre-tokenizer/post-processor/decoder 全组件
+- 内置 Oniguruma 正则模式到 JavaScript 的翻译层
+- 被 Transformers.js 使用
 
 ## 适用场景
 
-- 在浏览器客户端对文本分词，无需部署服务端
-- 为 Transformers.js 前端推理流程准备 token
-- 在 Node.js 中复现 HF 模型的分词行为
+- 在浏览器端对 Hugging Face 模型的输入做分词预处理
+- 在 Node.js 服务中离线运行 tokenizer 而不依赖 Python/Rust
+- 在前端调试模型 tokenizer 配置与词表
 
 ## 场景标签
 
- · 领域:LLM 工具链/分词
+ · 领域:AI 基础设施/前端机器学习工具
 
 ## 证据(README 行号)
 
 > L7: Run today's most used tokenizers directly in your browser or Node.js application. No heavy dependencies, no server r
-> L97: ### Models
+> L67: Tokenizers.js supports Hugging Face tokenizer components:
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `ee25c27c8260` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9f1e071f80e2` · [字段定义](../../DATASET.md)*

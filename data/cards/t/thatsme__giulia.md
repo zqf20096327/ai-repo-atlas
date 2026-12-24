@@ -2,9 +2,9 @@
 
 ⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
-**为 AI 编码助手提供持久化 Elixir 代码情报的本地守护进程**
+**为 Elixir 开发者的 AI 助手提供持久化代码上下文的本地守护进程**
 
-以 Elixir/OTP 构建的常驻后台进程：通过 Sourceror AST 解析构建代码图谱（模块、依赖、耦合、死代码），经分布式 Erlang 接入运行中的 BEAM 节点做运行时内省，并提供语义搜索；结果以 REST API（82 个端点、8 类）与 MCP（75 个工具）暴露给任意 LLM 客户端。自身不调用 LLM、不编辑源码、不自主运行，仅提供结构化数据。CubDB 持久化支持跨会话热恢复，ArcadeDB 存储跨构建历史。当前为 pre-1.0，API 在次版本间可能变更；单用户单主机，无团队认证。
+以 Elixir/OTP 构建的常驻后台守护进程，扫描项目生成 AST 索引、属性图与嵌入，通过 80+ 端点的 REST API 和 MCP 集成对外提供数据；自身不调用 LLM、不编辑代码、不自主运行，推理由外部 LLM 客户端完成。支持多项目隔离、CubDB 持久化免冷启动、分布式 Erlang 运行时内省，以及接入 Credo/Dialyzer/Sobelow/ExCoveralls 等外部工具结果。当前为 pre-1.0，单用户单主机，API 可能在次版本间变更。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AST 级代码情报 + Property Graph，查询预计算缓存
-- 分布式 Erlang 运行时内省并与静态分析融合
-- REST API 82 端点与 MCP 75 工具双通道暴露
-- CubDB 热启动 + Merkle 树完整性校验，增量重扫
+- AST 级代码智能与属性图查询，毫秒级响应
+- MCP 集成使 LLM 客户端可将 82 个端点作为 75 个工具调用
+- CubDB 持久化与 Merkle 树完整性校验，重启免重新扫描
+- Phoenix LiveView 监控界面，含图、运行时、存储与配置页
 
 ## 适用场景
 
-- 让 AI 助手在多次会话间保持 Elixir 项目上下文
-- 对 50k+ 行的 Phoenix/OTP 代码库做依赖与影响面分析
-- 把 Credo/Dialyzer 等工具发现聚合到函数级图谱
+- 让 AI 编程助手跨会话保留 Elixir 项目的代码上下文
+- 分析 Phoenix/OTP 代码库的依赖图、耦合度与死代码
+- 连接运行中的 BEAM 节点做运行时性能观测
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: > **Giulia is the eyes, not the brain.** It analyzes your codebase and serves structured data over REST and MCP. You
 > L9: Giulia is a persistent, local-first code intelligence daemon built in Elixir/OTP. It runs as a long-lived background
-> L82: Set `GIULIA_MCP_KEY` in your env / compose before starting; the MCP server only loads if it's set. Once wired, your
+> L13: Solo Elixir developers and consultants working on real-world Phoenix / OTP codebases who want their AI assistant to
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `782aca51b449` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2e66299ad65d` · [字段定义](../../DATASET.md)*

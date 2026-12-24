@@ -4,7 +4,7 @@
 
 **自托管的 AI agent 观测与诊断平台**
 
-蚂蚁集团开源的 agent 观测平台：通过 OpenTelemetry 与 Langfuse 兼容 SDK 收集 trace，支持按 agent/时长/token 过滤与调用树展开、会话逐轮回放、MCP/Skill/记忆/决策视图、token 用量与成本估算，并可调度规则检查追踪 BadCase、验证修复。个人版 All-in-One 单容器部署，团队版用 Docker/Kubernetes 配 OceanBase CE。提供内置 demo，无需配置模型即可试用。
+开源、自托管的 agent 可观测性平台，基于 OpenTelemetry 追踪 agent 会话、模型调用、工具/MCP 调用、记忆检索与决策路径，提供 trace 检索、token 用量与成本估算、多 trace 对比，以及可调度的规则检查与 Quality Board 诊断流程。个人用 All-in-One 单容器部署（内嵌 seekdb），团队部署用 Docker/Kubernetes 加 OceanBase CE，兼容 Langfuse SDK 并支持导入自托管 Langfuse v3 历史。可选 Privacy 模式在本机过滤提示与响应内容。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Langfuse SDK 兼容，已埋点应用可直接接入
-- trace 对比、调用树、会话逐轮定位等诊断视图
-- 可调度的规则检查与 Quality Board 追踪 BadCase
-- Privacy 收集模式过滤提示词与工具输入输出
+- trace 检索、调用树与子 agent 分支下钻，含 token 用量与成本估算
+- MCP、Skill、记忆与决策的专用视图（beta）
+- 内置规则检查可调度运行，Quality Board 跟踪 BadCase 并回溯到记录步骤
+- 兼容 Langfuse SDK，All-in-One 单容器约 200 MiB 压缩镜像
 
 ## 适用场景
 
-- 排查 agent 运行变慢、重试或 token 消耗上涨的原因
-- 对比两次同任务运行的 trace 找出行为差异
-- 团队共享 agent 观测数据并做诊断与修复验证
+- 对比同一任务两次运行的 trace，定位耗时与 token 增长的原因
+- 排查 agent 失败的工具调用并确认修复是否复现
+- 团队共享空间内按角色管理 agent 观测数据与诊断
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Ant AI Vision is an open-source, self-hosted platform for agent observability and diagnostics.
-> L13:  Langfuse SDK compatibility
-> L92: - **Work out why an agent took an extra step.** Both support MCP and Skill tracing. Ant AI Vision’s behavior views 
+> L88: ## ⚖️ How does it compare with Langfuse?
+> L101: **Already instrumented with Langfuse?** Reuse a supported SDK and send new traces to Ant AI Vision. See the integr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5739c0c66947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `58b2666a679f` · [字段定义](../../DATASET.md)*

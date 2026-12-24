@@ -2,9 +2,9 @@
 
 ⭐ 112 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/antiv/mate) · [官网](https://antonijevic.rs/mate) · 个人维护
 
-**多 Agent 编排引擎：仪表盘管理、配置与治理生产级 Agent**
+**面向开发者的自托管多智能体编排引擎，带控制台治理**
 
-基于 Google ADK（可选 LangGraph）的多 Agent 编排与治理引擎，面向在生产环境运行 Agent 层级的团队。核心机制：Agent 配置存储于数据库，通过可视化画布构建层级、修改提示词/模型并即时生效，无需重新部署；提供按 Agent 的 RBAC、美元计价成本追踪、预算警告/阻断、告警与审计日志；附带评测套件（exact match/相似度/LLM-as-Judge）、Playground 对比、Trace Replay、嵌入聊天组件与 OpenAI 兼容 API，每个 Agent 可作为 MCP server 暴露。默认数据库 SQLite，提供 Docker 镜像与源码安装。
+基于 Google ADK（或 LangGraph）的多智能体编排引擎：通过数据库驱动的配置与可视化画布构建 agent 层级，改动提示词、模型或权限无需改代码或重新部署。提供 RBAC、按美元计费的成本与预算控制、护栏、审计日志、评估套件与回归检测、Trace Replay、OpenAI 兼容 API 及每个 agent 的 MCP 服务暴露。自托管运行，默认 SQLite 数据库，提供 Docker 镜像与源码安装方式，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 数据库驱动的 Agent 配置：画布编辑提示词/模型/层级，改动即时生效并支持一键回滚
-- RBAC、美元成本核算、预算阻断、guardrails 与审计日志等生产治理功能
-- 评测套件（exact match/相似度/LLM-as-Judge）与回归 webhook、Playground 模型对比
-- 50+ LLM 提供商、MCP 协议、OpenAI 兼容 API 与 A2A 接入
+- 拖拽画布构建 agent 层级，配置存数据库、版本化、一键回滚
+- RBAC、美元计费、预算告警/阻断、审计日志等生产治理能力
+- 评估框架支持精确匹配/相似度/LLM-as-Judge 打分与回归 webhook
+- 接入 Slack/Telegram/WhatsApp、嵌入式聊天组件、A2A 与 MCP 服务暴露
 
 ## 适用场景
 
-- 不用改代码就能在生产环境调 prompt、换模型、改 Agent 层级
-- 按 Agent/项目管控 LLM 成本与预算，配置访问权限
-- 上线前跑评测套件，防止 prompt 改动引发回归
-- 自托管管理团队的多 Agent 系统并留下审计日志
+- 在不改代码的情况下调整线上 agent 的提示词或模型
+- 按团队/项目控制 agent 访问权限并追踪美元成本
+- 上线前用评估套件对比模型与提示词变体，拦截回归
+- 把 agent 层级以 MCP 服务或 OpenAI 兼容 API 接入现有系统
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L1: # MATE — The Command Center for AI Agents
+> L4: Self-hosted, on Google ADK or LangGraph, with any of 50+ LLM providers.
 > L59: Without a control layer, every one of those is a code change, a commit, and a redeploy. **MATE is that control laye
-> L72: A drag-and-drop canvas where you create agents, draw parent→child connections, and attach tools without writing JSO
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `9e5d7392c8fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0a15aa85db18` · [字段定义](../../DATASET.md)*

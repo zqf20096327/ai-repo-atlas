@@ -1,10 +1,10 @@
 # Eliot5566/paper-radar
 
-⭐ 50 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护 · 中文 README
+⭐ 50 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
 
-**给研究者把 arXiv 论文流筛成带理由和来源的排序阅读清单**
+**为编码 agent 每日筛读 arXiv 新论文的文献雷达**
 
-面向论文筛选的命令行与 GitHub Actions 工作流：读取 arXiv、bioRxiv、PubMed 及任意 RSS，对每条新论文按用户用自然语言写的兴趣逐条提问，由决策模型返回概率并给出理由与来源，输出 HTML/CSV/JSON/RSS 每日页面，支持 `calibrate` 在自有标注上拟合阈值。可通过 MCP 服务器或 Claude 插件被 Codex、Claude Code 调用，另有可上传的 Skill ZIP；也提供系统综述筛选模式与 Cochrane 基准。需要 fork 仓库与一个模型 API key（Jev/Claude/Gemini/OpenRouter），`demo` 子命令可离线展示页面。
+每日读取 arXiv 全量新论文（约每工作日 1,500 篇），按用户用自然语言写下的兴趣条目逐条向判定模型提问是/否，返回概率并据此筛选，输出每日网页、RSS 与周选。以 MCP server、Claude Code/Codex 技能、CLI 与 GitHub Actions 定时流程提供，另有七个公开雷达免费订阅。判定用数值判断而非生成摘要以控制成本，每次运行的决策与开销记录在 data/ 中作为审计轨迹；自身筛查基准在四个 Cochrane 综述上测得，Claude 后端的概率为自报未校准，README 提示需自行标注校准。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每兴趣一条是/否问题取回概率，而非生成式摘要，单日全量 arXiv 成本约 $0.06
-- 支持 Jev、Claude、Gemini Decision 1、OpenRouter 多后端判分，阈值可自行校准
-- MCP 服务器与 Claude 插件接入 Codex/Claude Code，Skill ZIP 无需单独模型 key
-- 系统综述筛选模式：内置停止规则按排序顺序阅读
+- 逐兴趣条目的数值判定（yes/no 概率）而非生成摘要，全量阅读 arXiv 约 $0.06/天
+- MCP server + Claude Code/Codex 技能，agent 询问无需 API key
+- 七条公开雷达提供免费每日页面、周选与 RSS
+- 支持 Jev/Claude/Gemini 等多后端，附 label 与 calibrate 阈值校准命令
 
 ## 适用场景
 
-- 每天自动筛出自己研究方向的必读论文并订阅 RSS
-- 为读书会从几篇候选链接中挑选汇报论文
-- 系统综述中预筛大量记录并节省阅读量
+- 让编码 agent 每天告诉我今天必读的 agent 论文
+- 为系统综述批量筛选文献记录
+- fork 仓库自建一条自己领域的订阅雷达
+- 用 RSS 把筛选结果接进 Zotero 文献库
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **About 1,500 new papers reach arXiv every weekday. Paper Radar tells you which few to read, and why.**
-> L43: The daily workflow described below uses numeric judgement rather than generated summaries. It asks a model one yes/
-> L57: **Checked against real reviewers, not just claimed:** on four Cochrane reviews it had never seen, screening 19,447 
+> L3: **A daily paper radar for you and your coding agent.** It reads every new arXiv paper (about 1,500 a weekday), keeps
+> L44: The daily workflow described below uses numeric judgement rather than generated summaries. It asks a model one yes/
+> L46: Judgement instead of prose is what makes the arithmetic work. There is nothing to parse and no invented labels, and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `675ce88f6db8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9244b7bd622f` · [字段定义](../../DATASET.md)*

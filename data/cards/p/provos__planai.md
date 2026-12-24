@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/provos/planai) · 个人维护
 
-**面向开发者的图结构 LLM 工作流编排框架**
+**给开发者提供的图式任务自动化框架，融合传统计算与 LLM**
 
-PlanAI 是一个基于图的 Python 任务自动化框架：开发者以 TaskWorker 节点构建工作流，将传统计算（如 API 调用）与 LLMTaskWorker（支持 RAG）混合编排，用 Pydantic 保证输入输出类型安全，并提供类型感知数据路由、任务来源追踪、缓存、结果合并与 LLM 提示自动优化。支持 OpenAI、Ollama 等多种 LLM 提供方。附带可视化编辑器 PlanAIEditor（单独 pip 包）、Web 监控仪表盘及 DeepSearch 深度研究示例（可用 Ollama 本地运行）。框架采用 Apache 2.0 许可，部分示例应用另有许可。
+PlanAI 是一个基于图架构的任务自动化框架：以 TaskWorker 为节点构建动态工作流，将常规计算（如 API 调用）与 LLM 驱动的操作（含 RAG）混合编排，通过 Pydantic 校验保证输入输出类型一致，按类型感知在节点间路由数据，并跟踪每条 Task 的来源谱系以支持调试。附带可视化编辑器 PlanAIEditor（pip 安装的独立包）、实时监控 Dashboard 与缓存、多任务汇合等高级特性，以 Python 3.10+ 库形式发布在 PyPI，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ PlanAI 是一个基于图的 Python 任务自动化框架：开发者以 TaskWor
 
 ## 能力要点
 
-- 图架构工作流，混合传统计算与 LLM 任务节点（LLMTaskWorker）
-- Pydantic 类型安全与类型感知的数据路由
-- 任务来源追踪与 Web 实时监控仪表盘
-- 可视化编辑器 PlanAIEditor 与 DeepSearch 示例
+- 图式架构编排 TaskWorker，混合传统计算与 LLM/RAG 操作
+- Pydantic 类型校验与类型感知数据路由，任务来源谱系追踪
+- 配套可视化编辑器 PlanAIEditor 与实时监控 Dashboard
+- 支持多 LLM 提供商接入与自动 Prompt 优化
 
 ## 适用场景
 
-- 编排包含 LLM 调用与传统计算的多步骤自动化流程
-- 从教材等内容生成问答数据集
-- 在本地用 Ollama 运行深度研究工作流
+- 构建需要传统代码与 LLM 步骤混合的多步工作流
+- 从教材内容批量生成问答对等数据集
+- 用本地 Ollama 运行 Deep Research 类调研流水线
+- 在开发调试中实时监控图执行状态
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ PlanAI 是一个基于图的 Python 任务自动化框架：开发者以 TaskWor
 ## 证据(README 行号)
 
 > L9: **PlanAI** is an innovative system designed for complex task automation through a sophisticated graph-based architec
-> L15: - **Graph-Based Architecture**: Construct dynamic workflows comprising interconnected TaskWorkers for highly custom
+> L16: - **Hybrid TaskWorkers**: Combine conventional computations (e.g., API calls) with powerful LLM-driven operations, 
 > L115: - Integrating with various LLM providers (OpenAI, Ollama, etc.)
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `9b04fefa553d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8d6c92c1b0f4` · [字段定义](../../DATASET.md)*

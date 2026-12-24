@@ -2,9 +2,9 @@
 
 ⭐ 96 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
-**本地 AI API 网关：把多个订阅与密钥池化给各编码 Agent 共用**
+**本地 AI API 网关：聚合多个订阅与密钥供各 agent 共用**
 
-基于 yetone/magpie 分支的桌面应用与本地网关，监听 127.0.0.1:9208，支持 OpenAI Chat、OpenAI Responses、Anthropic Messages 和 Gemini 四种协议并互相转换（含流式、工具调用与推理）。将用户的 API key、订阅账号与本地模型统一池化，通过路由组在配额耗尽时切换账号或模型，并在本机改写各 Agent 的配置文件以切换模型。附带隐私遮蔽功能（默认关闭）、SQLite 计数、插件机制与一键配置 Claude Code/Codex。提供 macOS/Windows/Linux 安装包；Linux 需 GTK 3 与 WebKitGTK 4.1。
+基于 yetone/magpie 的分支，以本地网关（127.0.0.1:9208）形式运行，讲 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 协议并在其间转换（含流式、工具调用与推理）。用户把已付费的订阅与 API key 池化到一个应用中，任意 agent 可通过改写其配置选用任一模型；支持按 smart/order/rotate/usage/pace 模式的路由组故障转移，默认关闭的本机隐私脱敏可在请求发出前掩蔽密钥与个人信息。面向使用多个 agent/供应商/账号的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 本地网关支持 OpenAI Chat / Responses、Anthropic Messages、Gemini 协议互转
-- 订阅账号池化与 failover：多账号/路由组在配额耗尽时自动接管
-- 隐私遮蔽：规则加本机模型识别密钥/邮箱等，请求发出前替换、回复中还原
-- smart/order/rotate/usage/pace 五种路由模式与意图路由
+- 本地网关翻译四种 API 协议（含流式/工具调用/推理）
+- 订阅与 key 池化，配额耗尽自动切换下一账号或模型
+- smart/order/rotate/usage/pace 五种路由组模式
+- 默认关闭的本地隐私脱敏，占位符可逆且仅存内存
 
 ## 适用场景
 
-- 让 Claude Code 使用 ChatGPT 订阅里的模型，或 Codex 使用 Claude 订阅
-- 为多个编码 Agent 统一管理 API key、订阅与本地模型
-- 多个账号/供应商之间做配额轮换与故障转移
-- 在本机对提示中的密钥与个人数据做遮蔽后再发往供应商
+- 在 Claude Code 上使用 ChatGPT Pro 的订阅额度
+- 多账号配额轮换，agent 不再看到限流错误
+- 让多个编码 agent 共用一份密钥池与模型列表
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L43: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L93: The gateway at `127.0.0.1:9208` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L145: ### Routing groups
+> L95:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:9208, which routes them thr
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `bb3bf9a81fe2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2562a38382c9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 64 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) · [官网](https://docs.tinyfish.ai) · 组织维护
 
-**将 TinyFish 网页代理工具接入各类 AI 代理与工作流平台**
+**把 TinyFish 网页工具接入 AI agent 与自动化工作流的集成库**
 
-该仓库汇集 TinyFish 网页工具与各代理/工作流平台的集成包：为 Claude、Grok、Kiro 等助手提供托管 MCP 工具与技能，为 Mastra、LangChain、LlamaIndex、Pydantic AI 等框架提供 npm/PyPI 包，另含 n8n 社区节点与 Dify 插件。提供 Search、Fetch、Web Agent、远程 Browser、Monitoring 五类能力，Web Agent 接收 URL 与目标后自动浏览、点击、填表并返回结果。需绑定 TinyFish 账号（API key 或浏览器登录），Search/Fetch 有每日免费额度，自动化与浏览器会话消耗钱包额度。MIT 许可。
+TinyFish 官方维护的集成仓库：为 Claude、Grok、Kiro、OpenClaw 等 AI 助手/编码 agent 提供 hosted MCP 工具与技能，为 Mastra、LangChain、Pydantic AI、LlamaIndex 等 agent 框架提供 Search/Fetch/Web Agent/Browser 工具包，并为 Dify、n8n、Convex 提供插件节点。底层能力由 TinyFish 托管服务完成：网页搜索、页面内容读取（含 JS 渲染）、给定 URL 和目标的浏览器自动化任务、远程浏览器会话与定时监控。Search/Fetch 每日免费额度内可用，自动化与浏览器会话消耗 TinyFish 账户余额。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五类工具：Search / Fetch / Web Agent / 远程 Browser / 定时 Monitoring
-- 覆盖 MCP 客户端、代理框架、后端与工作流平台的十余种集成包
-- Web Agent 支持同步、异步与流式运行及 run 管理
-- 远程浏览器可通过 Playwright/Puppeteer/CDP 直接控制，支持保存登录态
+- 覆盖 AI 助手、agent 框架、后端与工作流平台四类集成目标
+- 提供 Search、Fetch、Web Agent、远程 Browser、定时监控五类工具
+- MCP 工具支持已登录站点的浏览器 profile 保存
+- n8n/Dify/Convex 可作为工作流节点调用
 
 ## 适用场景
 
-- 在 LangGraph/LangChain 代理中加入网页搜索与页面抓取工具
-- 用 n8n 工作流定时抓取商品价格并写入 Google Sheets
-- 让代理以目标驱动方式操作需登录的网站完成任务
+- 给 agent 框架添加实时网页搜索与页面抓取工具
+- 在 n8n/Dify 工作流中自动采集网页数据并写入表格
+- 用目标描述驱动浏览器完成表单填写等站点任务
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `工作流自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3: Bring TinyFish's web tools into your AI agents and automated workflows.
-> L28: |Mastra|`@tiny-fish/mastra`: Search, Fetch and Web Agent tools for Mastra agents, plus `TinyFishBrowser`, a Mastra 
-> L60: Search and Fetch are free within daily allowances. Automation, browser sessions, and monitor checks draw from your 
+> L5: These integrations let your agents search the web, read pages, and complete tasks in a real browser. TinyFish handle
+> L24: ### Agent frameworks
+> L41: ### Workflow platforms
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5685f40ba156` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b961745dbaad` · [字段定义](../../DATASET.md)*

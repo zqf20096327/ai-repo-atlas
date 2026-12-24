@@ -2,9 +2,9 @@
 
 ⭐ 293 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Echoxiawan/Astra) · 个人维护 · 中文 README
 
-**测试人员用自然语言编写移动端/UI 自动化测试并由 AI 真机执行的平台**
+**用自然语言编写并在真机上执行移动端 UI 测试的 AI 平台**
 
-面向 Android/iOS 真机（含 App+H5 混合 WebView）与 WebUI 的开源自动化测试平台：测试人员用自然语言描述前置条件、操作与断言，平台调用多模态模型读取页面树/DOM 快照与截图来定位元素并执行步骤；移动端走 Appium 2，Web 走独立 Playwright 引擎。提供设备与浏览器槽位调度、用例/套件/计划/报告的测试管理，AI 跑通的单个用例可导出为可独立运行的 pytest + Appium/Playwright 脚本用于无 AI 回归。Docker Compose 部署，Appium 与设备代理为独立的宿主机进程；依赖外部 MySQL、Redis、OpenAI 兼容模型端点及 OSS（或本地磁盘回退）。
+面向 Android/iOS 真机（含 App+H5 混合 WebView）与 WebUI 的开源 UI 自动化测试平台。测试人员以自然语言描述前置条件、操作与断言，平台结合多模态模型与 Appium 2（移动/混合）、Playwright（Web）理解屏幕、定位元素并执行步骤；用例跑通后导出可独立运行的 pytest + Appium / pytest + Playwright 脚本，供后续回归不再调用 AI。平台同时管理设备、浏览器槽位、用例、套件、计划、执行与报告，提供 Feishu 通知与步骤级日志截图。部署依赖 MySQL 8、Redis 6、Appium 2 与 OpenAI 兼容模型端点。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多模态模型读取页面树/DOM 快照与截图，执行自然语言测试步骤
-- AI 跑通后生成可独立运行的 pytest + Appium/Playwright 脚本
-- App+H5 混合自动切换 NATIVE_APP ↔ WEBVIEW 上下文
-- 多设备/浏览器槽位调度与完整测试管理（用例/套件/计划/报告）
+- AI 执行模式捕获成功轨迹，生成独立 pytest + Appium/Playwright 脚本
+- App+H5 混合自动化：NATIVE_APP↔WEBVIEW 上下文自动切换与 Shadow DOM 快照
+- 多设备/浏览器槽位调度，按平台、分组、标签或目标过滤执行
+- Docker Compose 一键部署 web/API/worker/beat/playwright-server
 
 ## 适用场景
 
-- 用自然语言为 Android/iOS 真机编写并执行 UI 自动化用例
-- 把 AI 跑通的用例沉淀成 pytest 脚本做日常批量回归
-- 管理多台真机与 Web 环境的测试调度和执行报告
-- 从 Echobench 导出的 CSV/PY 文件导入用例与脚本
+- 移动 App 的探索性测试与初始自动化脚本生成
+- 已稳定用例的每日批量回归执行（脚本模式不调用 AI）
+- WebUI 桌面端与移动 H5 视口的自动化测试
+- 团队级测试资产管理：用例、套件、计划、执行报告
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `代码生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L19: Astra is an open-source UI automation platform for real **Android / iOS** devices (including **App+H5 hybrid WebVie
-> L46: |AI execution|Yes|New cases, exploration, initial script generation|Generates a script after a manual, non-debug si
 > L51: - **AI execution and script capture** — Multimodal models read the page tree / DOM snapshot and screenshots; succes
+> L70: - An OpenAI-compatible multimodal model endpoint.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `c2562f6f3e45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f2abaa5d1518` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
 
-**单文件 CPU 深度学习实验集：一分钟跑通并理解算法**
+**单文件 CPU 深度学习实验集：一分钟理解算法原理**
 
-以单文件 PyTorch 脚本组织的深度学习教学实验库，覆盖 3D Gaussian splatting、Tiny GPT、TinyVLM、CLIP、U-Net、DQN、MNIST、DDPM/Flow Matching 等主题，每个实验将运行命令、配置与训练循环放在同一文件内。核心卖点是在 CPU 上以秒级到分钟级完成默认训练（如 Xeon 4314 单线程 10–35 秒），便于读者修改参数观察结果差异。官方文档按学习路径组织主题，另提供 Colab playground；多 GPU 通过 torchrun/DDP 运行同一文件。
+以单文件 Python 脚本组织的 PyTorch 实验合集，覆盖 3D Gaussian splatting、TinyVLM、Tiny GPT、CLIP、U-Net、DQN、DDPM/Flow Matching 等主题，多数实验在 1–2 线程 CPU 上一分钟内完成训练与评估，实验同时输出可对照的结果对比（如关闭 replay、打乱图像、零学习率）以展示算法机制。提供 pypi 安装与 Colab playground，另含 torchrun 多 GPU 扩展路径。面向希望理解深度学习算法并测试自己想法的学习者与研究者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 6 个离线 CPU 实验，默认运行 8–35 秒
-- 单文件内含运行命令、设置与训练循环
-- 同一实验文件可经 torchrun 扩展到多 CUDA GPU
-- 浏览器端 Tiny GPT / TinyVLM playground，无需登录安装
+- 24 个单文件实验，6 个核心实验在 CPU 上 8–35 秒完成
+- 同一实验文件支持 CPU 起步与 torchrun 多 GPU 扩展
+- 实验设计内置对照（shuffled/replay/zero-lr）以揭示算法行为
+- 提供 Tiny GPT 与 TinyVLM 浏览器 playground，无需登录安装
 
 ## 适用场景
 
-- 逐文件阅读并修改训练循环以理解算法机制
-- 在教学或自学中快速复现对照实验
-- 在无 GPU 的机器上跑深度学习演示
+- 快速跑通一个深度学习实验来理解算法原理
+- 在教学或自学中做受控对照实验
+- 在无 GPU 的机器上验证自己的研究想法
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  Single-file PyTorch experiments to understand deep learning algorithms and test your own ideas.
-> L40: |Tiny GPT|More context helped across a chapter, but lowered the probability of `e` after `Alic`.|35 s|
+> L31: Open any experiment in the first column. One Python file holds the run commands, settings and training loop. Some e
+> L79: ## Choose a learning path
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d54899efeb31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0334398640c8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitdbg/pgvectorfast) · 组织维护
 
-**为 pgvector 加速向量检索的 PostgreSQL 扩展**
+**为 Postgres 向量搜索提速的 pgvector 增强扩展**
 
-基于 pgvector 的 PostgreSQL 扩展，通过替换共享缓冲管理器为 Calico 缓冲池来加速向量相似度检索与分析查询。保持与 pgvector 全部数据类型（vector/halfvec/bit/sparsevec）、距离算子和索引类型（hnsw/ivfflat）的 SQL 与磁盘兼容，适用于未修改的 PostgreSQL 18/19 服务器。关键机制包括数组式页翻译与前缀缓存、无锁乐观读、HNSW 分组预取（CPU prefetch + PostgreSQL AIO/io_uring 异步读）。要求 Linux x86-64、非 LTO 构建的 PostgreSQL 及调试符号；重启后需重新激活缓冲池。
+基于 pgvector 的 PostgreSQL 扩展，用 Calico 共享缓冲池替换默认缓冲管理器，加速向量相似度搜索与分析查询。兼容未修改的 PostgreSQL 18/19，保留 pgvector 全部数据类型、距离算符与索引类型，可在标准 SQL 下运行 HNSW/IVFFlat 查询。核心机制包括数组式页转换与路径缓存、无锁乐观读、按工作负载的邻居页预取（CPU 预取 + io_uring 异步读）。基准部分给出与 pgvector、Chroma、Qdrant 的吞吐对比，并附论文引用条目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 兼容 pgvector 全部数据类型、距离算子与 hnsw/ivfflat 索引
-- 替换 PostgreSQL 缓冲管理器为 Calico 缓冲池
-- 无锁乐观读与 HNSW 分组预取（CPU prefetch + AIO/io_uring）
+- 与 pgvector 完全兼容：vector/halfvec/bit/sparsevec 类型与 hnsw/ivfflat 索引
+- Calico 缓冲池：数组式页转换、无锁乐观读、邻居页组预取
 - 提供 Docker 镜像、Debian APT 包、PGXN 与源码四种安装方式
+- README 附详细基准结果与 BibTeX 引用条目
 
 ## 适用场景
 
-- 在 PostgreSQL 中加速 RAG 应用的向量相似度检索
-- 对超出内存规模的向量索引执行低延迟 HNSW 查询
-- 提升 PostgreSQL 向量数据上的分析扫描与连接速度
+- 在 PostgreSQL 中为 RAG 应用提供更快的向量相似度检索
+- 对超内存规模的向量索引执行过滤搜索
+- 在保留 pgvector SQL 的前提下提升分析扫描与连接性能
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L2:  pgvectorfast is a high-performance drop-in enhancement for pgvector that accelerates vector similarity search and a
 > L4: Based on pgvector, pgvectorfast is a standard PostgreSQL extension on unmodified PostgreSQL 18 and 19 servers for fa
-> L56: Prebuilt `postgresql-18-pgvectorfast` packages for Linux x86-64 (`amd64`) are published for Debian 12 (`bookworm`) 
+> L26: pgvectorfast replaces PostgreSQL's shared buffer manager with the **Calico** buffer pool (*Making Array-Based Trans
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `482f33cc5f3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `994743d3b872` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # urbanmorph/geodata
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 组织维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/urbanmorph/geodata) · [官网](https://bharatlas.com) · 个人维护
 
-**印度开放地理数据目录：200+ 图层可浏览下载，并附 MCP 服务器**
+**印度开放地理数据目录：浏览下载图层并提供 MCP 服务器**
 
-bharatlas 将印度各级开放地理图层（国界到村级、水务、环境、交通、健康、财政等）集中到一个网站：每层可在 MapLibre 地图上查看、按 schema 过滤切片，并以 Parquet/PMTiles/GeoJSON/KML/Shapefile 整体下载；同一数据经 REST API 与 MCP 服务器暴露给 LLM。读取无需账号和 API key，社区提交的图层经审核后收录，发布版本以 SHA-256 固定并提供 w3id 永久引用地址。MCP 服务器共 20 个工具，其中 11 个有托管版本。
+bharatlas 将印度各级行政边界、水系、环境、基础设施、交通、健康、农业与财政等 200+ 开放地理图层集中在一个站点：每个图层可在 MapLibre 地图上查看、按字段筛选切片，并整体下载为 GeoParquet、PMTiles、GeoJSON 等格式。同一数据通过 REST API 与 stdio/hosted MCP 服务器（bharatlas-mcp，20 个工具）暴露给 LLM 助手，读取无需账号与 API key。社区可在 collect 采集点位并经审核后提交图层。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ bharatlas 将印度各级开放地理图层（国界到村级、水务、环境�
 
 ## 能力要点
 
-- 200+ 开放图层按边界、水务、环境、交通等主题组织，多源备选并标注来源与许可
-- 支持 Parquet/PMTiles/GeoJSON/KML/Shapefile 下载与按过滤条件切片导出
-- MCP 服务器提供 20 个工具（读取、反馈、collect 地图创作），发布于 npm 与 MCP Registry
-- REST API 提供 point-in-polygon 定位、nearby 半径查询、/ground、/surface 等接口
+- 200+ 印度开放地理图层，含社区提交审核机制
+- MCP 服务器提供 20 个工具，hosted 端点无需安装、无需密钥
+- 图层整体下载为 GeoParquet/PMTiles/GeoJSON/KML/Shapefile
+- 发布版本按 SHA-256 固定并配 w3id.org 持久标识
 
 ## 适用场景
 
-- 下载印度行政区划/河流/设施等图层做 GIS 分析
-- 让 AI 助手通过 MCP 查询图层、定位坐标所在选区或 ward
-- 用 collect 表单从手机采集野外点位并提交为社区图层
-- 引用带 SHA-256 与 w3id 永久地址的固定版本数据
+- 在 AI 助手中用自然语言查询印度行政区划与地理图层
+- 下载村庄/选区边界数据到 DuckDB、GeoPandas 或 QGIS 做分析
+- 为 Web 地图获取 PMTiles 格式图层
+- 通过 collect 表单从手机采集野外点位
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4c8c5a4c365b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7aed5d85b9f3` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 31 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/elRadix/daikin_cycle_ml) · 个人维护
 
-**为 Home Assistant 用户提供 Daikin 热泵运行的本地 ML 分析与告警**
+**Home Assistant 本地 ML 热泵循环监测集成**
 
-Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）或 P1/P2 MQTT 桥的数据，对 Daikin Altherma 热泵做循环检测与质量评分、按模式的 COP/SPF 计算、基于 59 份内置数据表的对比、热曲线建议、21 项告警（含 ML 异常检测、周聚类基线）以及运行时长/能耗统计。完全本地运行、无云端。通过 HACS/Marketplace 安装，提供五张原生卡片与多个自动化蓝图，支持英/荷/法/意/德五种语言。
+面向 Daikin Altherma 热泵用户的 Home Assistant 自定义集成：通过 ESPAltherma（ESP32 读 X10A 端口）或 P1/P2 MQTT 桥接读取总线数据，提供循环检测与质量评分、分模式 COP/SPF 计算、与 59 份内置数据表对比、供暖曲线建议、21 种本地告警，以及自适应阈值与周聚类等本地机器学习功能。数据全部本地处理，无云端与账号。通过 HACS Marketplace 或手动复制目录安装，支持六种语言卡片。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Home Assistant 自定义集成，读取 ESPAltherma（ESP32 接 X10A 端口）�
 
 ## 能力要点
 
-- 本地 ML：逐模式行为基线、自适应阈值与周聚类，全部本地运行
-- 59 份内置 Daikin 数据表，按相同室外/水温对比实测 COP
-- 循环检测与 0-100 质量评分，21 项告警支持静音时段与自定义通知实体
-- 五张集成自带的原生卡片与自动化蓝图（LWT 调节、启停、P1/P2 曲线同步等）
+- 本地运行循环检测，按模式对每次压缩机运行 0-100 评分
+- 59 份内置 Daikin 数据表，实测 COP 与同温工况对比
+- 本地机器学习：行为基线、自适应阈值、周聚类与异常告警
+- 五张原生仪表卡片与五类自动化 blueprint
 
 ## 适用场景
 
-- 监控我家 Daikin Altherma 热泵的 COP 和循环质量
-- 在热泵出现摆动、短循环或辅助电加热时收到本地告警
-- 让集成学习我的安装并给出水温（热曲线）调整建议
-- 按周/月/年对比热泵能耗与效率，做度日归一化分析
+- 监测我家 Daikin Altherma 热泵的循环质量与 COP 效率
+- 在 Home Assistant 能源面板记录热泵电耗与产热
+- 通过告警发现频繁启停、辅助加热器使用异常等问题
+- 根据学到的供暖曲线建议调整出水温度
 
 ## 场景标签
 
- · 领域:智能家居/能源监控
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Home Assistant integration that turns your ESPAltherma sensor or P1/P2 MQTT bridge into a **complete heat pump intel
-> L89: - **21 alerts.** Pendulum, short runs, backup heater and defrost use,
+> L11: **Local-only. No cloud. No accounts.** Everything runs inside your Home Assistant box.
 > L93: - **Learns your installation.** A behaviour baseline per mode and outdoor
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cf90762258ff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `34ea02d5abc7` · [字段定义](../../DATASET.md)*

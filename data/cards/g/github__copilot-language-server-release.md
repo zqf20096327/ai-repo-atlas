@@ -2,9 +2,9 @@
 
 ⭐ 298 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/github/copilot-language-server-release) · [官网](https://www.npmjs.com/package/@github/copilot-language-server) · 组织维护
 
-**让任意编辑器经 LSP 接入 GitHub Copilot 的语言服务器**
+**让任意编辑器/IDE 通过 LSP 接入 GitHub Copilot 的语言服务器**
 
-GitHub 官方发布的 Copilot 语言服务器：通过 Language Server Protocol（JSON-RPC 2.0 over stdio 或 Node IPC）使任意编辑器或 IDE 集成 GitHub Copilot，需 GitHub Copilot 账号认证（signIn/signOut 流程）。提供内联补全（textDocument/inlineCompletion）、下一编辑建议（copilotInlineEdit）、统一建议接口（copilotSuggest）、状态通知与配置管理，另支持 Agent Client Protocol（ACP）对接 JetBrains Air、JetBrains AI Assistant、Zed 等客户端。经 npm 分发，含各平台二进制包，也可用 Node.js 20.8+ 运行。README 明确用途是收集反馈（Feedback）。
+GitHub 官方发布的 Copilot Language Server，通过 LSP 协议使任何编辑器或 IDE 集成 GitHub Copilot 代码补全。npm 分发并提供平台专属二进制包，支持 stdio 与 Node IPC 通信；同时支持 Agent Client Protocol，可接入 JetBrains Air、JetBrains AI Assistant、Zed 等 ACP 客户端。README 定义了初始化、配置管理、文档同步、认证（signIn/signOut 设备码流程）、内联补全（ghost text）、Next Edit Suggestions、统一建议（copilotSuggest）等协议细节，含自定义扩展消息与补全接受遥测上报约定。需要 GitHub Copilot 账号认证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ GitHub 官方发布的 Copilot 语言服务器：通过 Language Server Protocol
 
 ## 能力要点
 
-- 通过 LSP（JSON-RPC 2.0）使任意编辑器/IDE 接入 GitHub Copilot
-- 支持内联补全、下一编辑建议与统一建议等自定义 LSP 方法
-- 支持 ACP 模式，对接 JetBrains Air、JetBrains AI Assistant、Zed 等客户端
-- npm 分发并提供各平台预编译二进制包
+- 通过 LSP 协议使任意编辑器/IDE 接入 GitHub Copilot
+- 支持 Agent Client Protocol (ACP)，兼容 JetBrains Air、Zed 等客户端
+- npm 分发 + 平台专属二进制包 + Node.js 20.8+ 运行方式
+- 提供内联补全、Next Edit Suggestions 与统一建议等自定义 LSP 方法
 
 ## 适用场景
 
-- 为自己的编辑器/IDE 集成 GitHub Copilot 补全功能
-- 在支持 ACP 的客户端中注册 Copilot 为自定义 agent
-- 实现 LSP 客户端时对接 Copilot 的补全与建议协议
+- 为自研编辑器或 IDE 集成 Copilot 代码补全
+- 在 ACP 兼容客户端中注册 Copilot 作为自定义 agent
+- 将语言服务器重新打包进其他分发渠道
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `876daa289f6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d4618bbfca7b` · [字段定义](../../DATASET.md)*

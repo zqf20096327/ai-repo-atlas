@@ -2,9 +2,9 @@
 
 ⭐ 75 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mozex/anthropic-laravel) · [官网](https://mozex.dev/docs/anthropic-laravel) · 个人维护
 
-**为 Laravel 开发者提供 Anthropic API 的 Facade 封装 SDK**
+**Laravel 开发者接入 Anthropic Claude API 的集成包**
 
-将 Anthropic API 以 `Anthropic::` Facade 形式接入 Laravel：覆盖 Messages、流式、工具调用、扩展思考、批处理、文件与 token 计数等 API 功能。关键机制包括 `Anthropic::fake()` 测试替身、命名连接与多租户 key、每请求事件、用量台账与按用户 token 预算、队列重试中间件、`anthropic:doctor` 诊断与 `anthropic:install` 安装命令。基于社区维护的 Anthropic PHP SDK 构建，需 PHP 8.2+。
+面向 Laravel 应用的 Anthropic API 集成包：将 Messages、流式、工具调用、批处理、token 计数等 API 能力封装到 `Anthropic::` 门面之后，提供命名连接与租户级 key、事件分发、测试 fake、用量台账与 token 预算限制、队列重试中间件及 artisan 诊断/安装命令。基于社区维护的 Anthropic PHP SDK 构建，与 laravel/ai 并存使用。要求 PHP 8.2+，通过 composer 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Anthropic:: Facade 覆盖全部 Anthropic API 功能
-- Anthropic::fake() 测试替身与请求断言
-- 用量台账、按用户 token 预算与队列重试中间件
-- 命名连接、多租户 key 与批处理队列轮询
+- `Anthropic::` 门面覆盖完整 Anthropic API（消息/流式/工具/批处理/token 计数）
+- `Anthropic::fake()` 测试替身与请求断言
+- 用量台账与按用户/功能的 token 预算强制限制
+- 命名连接、租户 key 与事件分发，可接入 Telescope/Nightwatch
 
 ## 适用场景
 
-- 在 Laravel 应用中接入 Claude 完成对话与流式输出
-- 为多租户 SaaS 按用户配置 key 并限制 token 用量
-- 用测试替身编写覆盖 AI 调用的应用测试
-- 通过批处理接口以半价处理批量请求
+- 在 Laravel 应用中调用 Claude 生成内容并流式输出到浏览器
+- 为多租户 SaaS 配置每租户独立的 API key 与用量预算
+- 在测试中用 fake 替换真实 API 并断言请求内容
+- 用队列批处理大规模 Claude 请求并按半价结算
 
 ## 场景标签
 
- · 领域:LLM 基础设施/客户端 SDK
+ · 领域:LLM 基础设施/API 集成
 
 ## 证据(README 行号)
 
 > L11: The Claude companion for Laravel. It puts the Anthropic API behind an `Anthropic::` facade, the Claude-specific par
-> L58: **Full Anthropic API coverage.** Messages, streaming, tool use, extended thinking, web search, code execution, cita
+> L60: **Full Anthropic API coverage.** Messages, streaming, tool use, extended thinking, web search, code execution, cita
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `857e09d11793` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `96494cd62709` · [字段定义](../../DATASET.md)*

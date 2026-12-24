@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pentoai/ml-ralph) · 组织维护
 
-**给 ML 研究者的自主实验循环工具：自主验证 agent 产出**
+**面向 ML 实验的自主研究循环：验证 agent 每个实验结果**
 
-一个自主 ML 实验循环工具：在后台运行规划、执行、分析、学习提取的循环，并对每轮结果自行打分、审查和门槛判定，只有通过 runner 验证（提交锁定、复现校验、密封 holdout、独立 verifier）才晋升候选。可通过 CLI、MCP server 或 TUI 操作，研究本身由其 spawn 的 Claude Code 会话执行。支持双 worker 并行、Optuna 数值扫参（tune）、结果复现校验（reproduce）、git tag ralph/best 标记晋升。要求 Bun v1.0+、git、Python 及已认证的 Claude Code CLI。
+一个自主 ML 研究循环工具：在后台运行计划、执行、分析、经验提取的实验循环，并对每个结果自行评分、审查与门控。用户通过 CLI、MCP 服务器（可接入 Claude Code 等 MCP 客户端）或 TUI 三种入口操作同一组操作；运行以分离的后台进程持续进行。要求项目中提供 PRD、评估契约（evaluate.py 与 contract.json）与密封 holdout 才能完成一轮运行。研究本体由其派生的独立 Claude Code 会话执行，控制类命令在该会话内被拒绝。依赖 Bun、git、Python 与已认证的 Claude Code CLI。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 后台自主实验循环，runner 独立打分与晋升判定
-- MCP server（TypeScript SDK v2）暴露 15 个 typed 工具、8 类 resources
-- ml-ralph reproduce 在一次性 worktree 中复现 eval 并输出 verdict
-- 双 worker 并行迭代，共享预算与 log，按 seed-noise margin 逐个裁决
+- CLI / MCP 服务器 / TUI 三入口调用同一组操作，含 15 个 typed 工具
+- 后台分离进程运行，状态与晋升记录存于项目外的 run store
+- ml-ralph reproduce 在独立 worktree 中复验已记录评估的指标
+- 支持双 worker 并行迭代、git tag ralph/best 晋升与 Optuna 数值扫参
 
 ## 适用场景
 
-- 让 agent 在我的 ML 项目里自主跑实验并由 runner 验证结果
-- 通过 MCP 让 Claude Code 等客户端代为设置并监控实验
-- 校验某次 eval 的指标是否可在锁定提交上复现
+- 让 agent 自主跑 ML 实验并要求结果可复现后才晋升
+- 为研究项目设置评估契约与 holdout 防止指标作弊
+- 通过 MCP 让自己的 coding agent 代为配置和监控实验运行
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `MLOps` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: An autonomous ML research loop that does not take the agent's word for its results. ml-ralph runs the experiment loo
-> L8: You operate it from the **CLI**, from any **MCP client** (Claude Code, pi, an IDE) or in a small **TUI**. All three 
+> L36: `ml-ralph mcp` is an MCP server on stdio, built on the MCP TypeScript SDK v2 (`@modelcontextprotocol/server`). It s
 > L54: - Claude Code CLI, installed and authenticated (it is the research agent)
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `1dba2e39ea79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `90c930ea96db` · [字段定义](../../DATASET.md)*

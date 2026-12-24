@@ -2,9 +2,9 @@
 
 ⭐ 213 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hollisorg/iv-studio) · [官网](https://infinitevariance.ai/studio) · 组织维护
 
-**本地运行的 AI 短片工作室：角色一致、镜头生成与剪辑**
+**在本地 PC 运行的开源 AI 影片工作室，含角色一致性与剪辑器**
 
-Electron 桌面应用，提供从剧本、选角、分镜到粗剪的短片制作流程：重复角色跨镜头保持同一面孔与声音，视频镜头默认由 MiniMax H3 经用户自己的 ComfyUI 或云端 GPU 渲染，另可接入 MAGI-2、Seedance 2.5、LTX 2.5 等模型及 Comfy/Higgsfield/fal.ai/OpenRouter 账号。内置图片、配音、音乐生成与时间线编辑器，支持导出。250 个 MCP 工具使 Claude Code、Codex 或 Hermes 可在应用内外驱动操作，含本机 Whisper 语音输入与 Ollama 本地聊天代理。macOS 渲染走云端；付费操作需逐次确认。
+基于 Electron 的桌面应用（Windows/macOS/Linux 安装包），用于制作短片：为角色固定人脸与声音，跨镜头保持一致（可为每个图片模型配置 LoRA），生成视频镜头、图片、台词与音乐，并内置剪辑器完成剪切、配乐、字幕与导出。视频生成默认经本机 ComfyUI 运行 MiniMax H3 等 22 个模型；无强显卡可接 RunPod/Modal/Comfy Cloud 按秒计费渲染。提供 254 个 MCP 工具，可由 Claude Code、Codex 或 Hermes 驱动，聊天亦支持 Ollama 本地模型。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Electron 桌面应用，提供从剧本、选角、分镜到粗剪的短片制�
 
 ## 能力要点
 
-- 重复角色：面孔与声音跨镜头保持一致
-- 250 个 MCP 工具，Claude Code/Codex/Hermes 可驱动全部功能
-- 本机 ComfyUI 渲染或自有 RunPod/Modal/Comfy Cloud 云 GPU
-- 内置编辑器：裁剪、配乐对拍、调色、字幕与导出
+- 角色跨镜头保持同一人脸与声音，支持按模型配置 LoRA
+- 22 个模型统一选择器：7 个视频 + 15 个图片，本地或自有云端账户
+- 254 个 MCP 工具，可由 Claude Code/Codex/Hermes 驱动
+- 内置剪辑器与导演/剧组流程，从分镜到成片
 
 ## 适用场景
 
-- 在自己的电脑上制作带固定角色的 AI 短片
-- 从产品网页生成带品牌素材的商业广告片
-- 让 coding agent 通过 MCP 批量生成和剪辑镜头
+- 在本地 PC 上制作角色一致的 AI 短片或音乐视频
+- 从网站宣传页生成带品牌素材的商业广告片
+- 用 AI agent 自动完成生成、剪辑与修复镜头
+- 无强显卡时在自有云 GPU 账户上按秒计费渲染
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Electron 桌面应用，提供从剧本、选角、分镜到粗剪的短片制�
 ## 证据(README 行号)
 
 > L19: **A free, open-source AI film studio that runs on your own PC.** Give an actor a face and a voice, write their
-> L35: - **Your agent can drive it.** 250 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
-> L119: - **Local AI.** Pick Local AI and the chat runs on a model in your own Ollama, free and on your
+> L38: - **Your agent can drive it.** 254 MCP tools, so Claude Code, Codex or Hermes can make, edit and fix things for
+> L41: **Runs on** Windows 10 or 11 (signed installer), Linux and macOS 12 or newer (Macs render in the cloud). Best with 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bf5b4d61dbc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b3c2dba14e45` · [字段定义](../../DATASET.md)*

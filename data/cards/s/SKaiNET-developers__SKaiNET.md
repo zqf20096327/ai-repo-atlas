@@ -2,9 +2,9 @@
 
 ⭐ 60 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SKaiNET-developers/SKaiNET) · [官网](https://skainet-developers.github.io/SKaiNET/) · 组织维护
 
-**Kotlin 多平台 AI 框架：端上构建和运行模型**
+**Kotlin 多平台神经网络引擎：张量、DSL、编译器与本地后端**
 
-SKaiNET 是一个 Kotlin Multiplatform 的 AI 框架核心引擎，提供张量运算、神经网络 DSL、模型编译器与 CPU/native 后端，支持定义一次模型后经编译（StableHLO/MLIR→IREE）或即时执行两种路径运行。支持 GGUF/SafeTensors/ONNX 读取、4-bit/三元等量化权重加载、自动求导训练与量化向量索引。面向 JVM、macOS、JS、WASM 多平台目标，经 Maven Central 分发，并提供 Java 支持与 Phoronix 兼容基准程序。LLM 推理在独立的 SKaiNET-transformers 仓库。
+SKaiNET 核心引擎是一个 Kotlin Multiplatform 库，提供张量运算、神经网络 DSL（sequential/dag）、反向传播 autograd、SGD/Adam 等优化器、模型编译器（StableHLO/MLIR 代码生成，IREE 可编译输出）以及 CPU/native 执行后端。同一代码运行于 JVM、Android、iOS、macOS、Linux、浏览器与 WASI。支持 GGUF/ONNX/SafeTensors 读取、MNIST/CIFAR-10 等内置数据集加载器与训练检查点。LLM 推理不在本仓库，位于独立的 SKaiNET-transformers 仓库。安装通过 Maven Central/Gradle BOM。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ SKaiNET 是一个 Kotlin Multiplatform 的 AI 框架核心引擎，提供张量�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Kotlin DSL 定义模型，编译（StableHLO/MLIR→IREE）或 eager 执行同一图
-- GGUF 完整 ggml 1.0 量化类型覆盖，与 llama.cpp 位级一致
-- Kotlin Multiplatform：JVM、macOS Native、JS、WASM 目标
-- TurboQuant 量化向量索引（2-4 bit 嵌入，与 Rust turbovec 文件兼容）
+- Kotlin DSL 定义一次，eager 执行或编译为 StableHLO/MLIR 两种路径
+- GGUF 全量 ggml 1.0 量化类型读取，与 llama.cpp 位一致
+- ONNX 导入 94 个算子，其中 87 个对照 ONNX Runtime 校验
+- 目标平台覆盖 JVM/Android/iOS/macOS/Linux/JS/WASM/WASI
 
 ## 适用场景
 
-- 在 JVM/Android 等平台用 Kotlin 构建和训练神经网络
-- 在设备端加载并运行本地 GGUF 模型
-- 通过 StableHLO/IREE 把模型导出到 native/edge 目标
-- 用低比特嵌入做向量检索
+- 在 Kotlin 或 Java 项目中构建和训练神经网络
+- 在 Android/iOS 等端侧设备上本地运行模型
+- 将模型导出为 MLIR/IREE 以部署到原生与边缘环境
+- 从 GGUF/ONNX/SafeTensors 文件读取模型权重
 
 ## 场景标签
 
-`向量数据库` `推理引擎` `模型量化` `模型训练` · 领域:知识与检索
+`推理引擎` `模型训练` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L17: SKaiNET is a Kotlin Multiplatform AI framework. New here? Choose the path that
-> L34: > this repository is the engine underneath it (tensors, NN DSL, compiler, CPU/native
-> L152: SKaiNET is built around one path: **a model is defined once in the Kotlin DSL,
+> L17: Build, train and run neural networks in Kotlin and Java. SKaiNET is a Kotlin
+> L96: This repository is the general core: tensors and networks, and nothing about a particular kind of model or data. Wo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ed30d691e0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bf1e741181ce` · [字段定义](../../DATASET.md)*

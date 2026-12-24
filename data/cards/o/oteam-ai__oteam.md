@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/oteam-ai/oteam) · [官网](oteam.ai) · 组织维护 · 中文 README
 
-**团队自托管 AI 工作区：多用户共享 agent、技能与知识库**
+**团队自托管多 Agent 工作台：共享技能、MCP 与知识库**
 
-自托管的团队 AI 工作区，通过 CLI 一键启动 Web 服务，让团队成员与多个 AI agent（pi、codex、opencode）协作。管理员统一配置 OpenAI 兼容模型渠道、API key 保留在服务端；技能与 MCP 服务器可发布给全队，成员按用户隔离会话与文件。按用户/模型记录 token 用量并支持月度配额。知识库上传文档后由 PageIndex 本地索引，回答附引用；agent 工具调用在 bubblewrap/Docker 沙箱中运行，并带权限上限与网络开关。
+oteam 是一个可自托管的多用户多 Agent 工作平台：管理员统一配置 OpenAI 兼容的模型提供商，成员按用户隔离地与 pi、codex、opencode 等 Agent 对话。平台集中管理技能（遵循 Agent Skills 标准，内置技能市场）、MCP 服务器（离线市场加团队共享）、知识库（本地 PageIndex 索引、带引用回答），并记录每用户的 token 用量与月度配额。Agent 工具调用在 bubblewrap 或 Docker 沙箱中执行。安装需 Node.js >= 20，通过 npx 运行或源码构建。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 多用户多 agent：管理员集中配置模型渠道，成员互见 API key
-- 内置技能市场（SkillHub.cn / skills.sh）与离线 MCP 市场，团队共享发布
-- 知识库本地索引（PageIndex），回答附带针对当前问题的引用
-- token 用量记录与月度配额，沙箱隔离执行工具调用
+- 管理员统一配置 OpenAI 兼容模型提供商，API 密钥留在服务端
+- 技能、MCP 服务器与知识库可发布为团队共享，按用户隔离会话与文件
+- 按用户/提供商/模型记录 token 用量并支持月度配额
+- 工具调用在 bubblewrap/Docker 沙箱执行，含环境白名单与权限上限
 
 ## 适用场景
 
-- 团队自托管一套共享配置与知识库的 AI agent 工作区
-- 管理员为成员统一发放模型渠道并设定用量配额
-- 共享团队技能与 MCP 服务器，成员一键安装
+- 团队自托管一套多用户 Agent 工作环境并集中管理模型密钥
+- 为团队成员统一分发技能与 MCP 服务器配置
+- 搭建带引用来源的团队知识库问答
+- 按人头管控 token 用量与配额
 
 ## 场景标签
 
-`聊天机器人` `RAG` `知识库管理` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: oteam is a self-hosted AI workspace where your whole team works alongside AI agents (pi, codex, opencode) — shared c
-> L58: - Admins configure OpenAI-compatible model providers once — API keys stay on the server, and members use the models
+> L9: **Enterprise agents built for teamwork. Multi-user & Multi-agent.**
+> L62: - Admins configure OpenAI-compatible model providers once — API keys stay on the server, and members use the models
+> L57: - Ships with three agents: pi (Pi SDK), codex and opencode (CLI). The `AgentGateway` and `AgentAdapter` contract ma
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `576aaa2db42b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1ab9e75cb362` · [字段定义](../../DATASET.md)*

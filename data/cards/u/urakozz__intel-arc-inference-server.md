@@ -2,9 +2,9 @@
 
 ⭐ 70 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/urakozz/intel-arc-inference-server) · 个人维护
 
-**为 Intel Arc Pro B70 显卡从零编写的 LLM 推理服务器**
+**为 Intel Arc Pro B60/B65/B70/D270 提供 OpenAI 兼容的 LLM 推理服务**
 
-针对 Intel Arc Pro B70/B65 显卡的 LLM 推理服务器，手写 Level Zero 内核实现，不依赖 PyTorch 或 vLLM。对外提供 OpenAI 兼容 API 及 Anthropic Messages API，面向长编码 agent 会话场景。内置 MTP/DFlash 2 等 drafter 投机解码、前缀缓存、int8 预填充、KV cache 量化、多卡张量并行与副本部署，支持 `--max-num-seqs` 并发配置。安装通过 Docker 镜像、tarball 或源码构建；仅支持 Linux 且需 xe 内核驱动与指定版本 GuC 固件；引擎不下载模型，需预先从 Hugging Face 缓存获取。许可为 AGPL-3.0-only 并提供商业许可。
+从零编写的 Intel Arc Pro 显卡 LLM 推理服务器，手写 Level Zero 内核，不依赖 PyTorch 或 vLLM，提供 OpenAI 兼容 API 与 Anthropic Messages API。通过 MTP 头或 DFlash 2/DSpine drafter 做投机解码，支持单卡/双卡张量并行或副本部署、int8 KV 缓存、多请求并发与前缀缓存。限制：仅支持 Linux 与 xe 内核驱动的特定 Arc Pro 卡型；引擎不下载模型，需自行用 hf download 预先拉取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 手写 Level Zero 内核，无 PyTorch/vLLM 底层依赖
-- OpenAI 兼容 API 与 Anthropic Messages API，面向编码 agent 会话
-- MTP/DFlash 2/DSpark/DSpine drafter 投机解码与前缀缓存默认开启
-- 支持多卡 tp/replica 部署、int8 KV cache、多请求并发共享
+- 手写 Level Zero 内核，无 PyTorch/vLLM 依赖
+- MTP/DFlash 2/DSpine 投机解码默认开启
+- 单卡 262k 至双卡 1M 上下文，int8 KV 缓存扩容
+- 镜像带 cosign 签名、SBOM 与构建来源校验
 
 ## 适用场景
 
-- 在 Intel Arc Pro B70 上本地运行 Qwen 系列模型
-- 为编码 agent 及其子 agent 提供本地推理服务
-- 离线环境通过 USB 部署推理服务器与模型
+- 在 Arc Pro B70/B65/B60 上本地跑开源大模型
+- 为编码 agent 提供长上下文、多并发推理后端
+- 通过 Anthropic Messages API 接入 Claude Code
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **A fast LLM server for Intel Arc Pro B70 cards, written from scratch.**
+> L3: **A fast LLM server for Intel Arc Pro B70, B65 and B60 cards, written from scratch.**
 > L5: Hand-written Level Zero kernels for every model it runs, no PyTorch or vLLM underneath, and an OpenAI-compatible
-> L215: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for Claude Code
+> L235: That serves an OpenAI-compatible API on port 8000, and Anthropic's Messages API for
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e596407ba2ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d0773c40b05d` · [字段定义](../../DATASET.md)*

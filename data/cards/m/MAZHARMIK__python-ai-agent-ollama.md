@@ -2,9 +2,9 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MAZHARMIK/python-ai-agent-ollama) · [官网](https://www.youtube.com/watch?v=f0HBW-47wwU&list=PLGSKQmIKK2zQ) · 个人维护
 
-**教学用本地 Python AI agent：对话记忆、系统提示与多步工具调用**
+**本地 AI agent 教学项目：Python 从零实现，接 Ollama 模型**
 
-从零用 Python 编写的本地 AI agent，通过 OpenAI 兼容 API 调用 Ollama 运行的模型，无付费 key、不依赖框架。功能包括对话记忆（每轮保存为 JSON、可恢复）、系统提示、流式输出、带步骤上限的多步工具调用，以及从本地文档检索作答并引用来源的 RAG（nomic-embed-text 嵌入 + 余弦相似度 + JSON 向量存储）。另含三个独立的 FastMCP 服务器示例（尚未接入 agent）。配套 YouTube 教程系列逐步构建。
+用 Python 从零构建的本地 AI agent，通过 OpenAI 兼容 API 连接 Ollama 上运行的模型，不依赖付费 API key 和现成框架。实现对话记忆、聊天落盘续接、系统提示词、流式输出、多步工具调用（本地函数与 FastMCP 服务器混合路由，步数上限 MAX_STEPS=5），并含 Agentic RAG：分块嵌入存入 vector_store.json，仅依据检索结果作答并标注来源。作为 codestorywithMIK「Advanced AI」视频系列的配套项目，随播放列表持续演进，行为在 Mac、Python 3.14、fastmcp 4.2.6 下测试。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 多步工具调用循环，模型只请求工具，代码执行并设 MAX_STEPS=5 上限
-- Agentic RAG：检索由本地 Python 代码完成，答案带来源引用
-- 对话按 JSON 文件持久化，支持 /new、/chats、/resume 命令恢复
-- 三个独立 FastMCP 服务器暴露相同工具
+- 混合工具路由：本地 Python 函数与 MCP 服务器工具统一调度，模型无感知
+- Agentic RAG：分块携带 source/chunk_id 元数据，回答附来源引用
+- 聊天按轮次保存为 JSON 文件，支持断点续聊与临时文件安全写入
+- 流式输出中拼接分块到达的工具调用请求
 
 ## 适用场景
 
-- 跟随教程逐步学习 AI agent 的构建原理
-- 在本地无付费 key 环境运行带记忆和工具调用的 agent
-- 在自有文档上做带引用来源的本地 RAG 问答
+- 跟着视频系列一步步学习 agent 的内部实现原理
+- 在本地无付费 key 环境下跑通带记忆和工具调用的对话 agent
+- 参考其 MCP 客户端与同步/异步桥接的写法
+- 复用其带来源引用的文档问答（RAG）实现
 
 ## 场景标签
 
-`RAG` `教程课程` · 领域:知识与检索
+`RAG` `文档问答` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `0bd28cdb7a35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `86ba2c27bcba` · [字段定义](../../DATASET.md)*

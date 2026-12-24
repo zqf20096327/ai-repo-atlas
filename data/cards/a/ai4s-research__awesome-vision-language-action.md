@@ -2,9 +2,9 @@
 
 ⭐ 31 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
 
-**机器人 VLA 模型的策展清单：汇总模型、基准与数据集**
+**机器人具身智能 VLA 模型的论文与数据集清单**
 
-面向机器人与具身智能领域的 Vision-Language-Action 资源清单，收录 2024–2026 年的综述、基础模型、架构、基准与数据集条目。每条附年份与简要机制描述（如动作 token 化方式、flow-matching 动作头、双系统设计），并标注开源许可与代码/权重发布情况。内容按 Surveys、Generalist & Foundation VLA Models 等目录组织，欢迎社区贡献补充条目，MIT 许可发布。
+以 awesome list 形式收录的 Vision-Language-Action 模型编目，聚焦 2025–2026 年进展。内容组织为综述、通用/基础 VLA 模型等板块，每条列出模型论文、架构要点（VLM 骨干、动作专家、训练数据规模）、开源许可与代码/权重发布情况，并覆盖基准与数据集。面向从事机器人操作与具身控制研究的读者，用于查找论文与开源资源；条目为人工策展并接受社区贡献，本身不提供模型运行能力。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 收录 RT-1/RT-2、OpenVLA、π0 系列、GR00T、Gemini Robotics 等 VLA 基础模型条目
-- 按综述、基础模型、基准与数据集分类组织，聚焦 2025–2026
-- 条目附机制说明与开源代码/权重发布标注
-- MIT 许可，接受社区贡献
+- 收录 2024–2026 年的 VLA 基础模型论文条目（RT 系列、OpenVLA、π0 系列、GR00T、Gemini Robotics 等）
+- 每条标注架构组成、训练数据规模、许可与开源发布情况
+- 按综述、基础模型、基准、数据集等板块组织目录
+- MIT 许可，接受社区贡献补充
 
 ## 适用场景
 
-- 调研 VLA 领域 2025–2026 年的最新模型与综述
-- 为机器人操作研究挑选可用的开源 VLA 模型与数据集
-- 了解跨本体、人形机器人等方向的模型进展
+- 查找特定机器人操作任务可用的开源 VLA 模型
+- 按时间线梳理 VLA 领域的架构演进与代表工作
+- 为具身智能研究选题调研相关数据集与基准
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  A curated list of Vision-Language-Action (VLA) models for robotics and embodied AI: foundation models, architecture
 > L11: **Vision-Language-Action (VLA) models** map pixels and language instructions directly to robot actions, bringing in
-> L13: > Found a great model or paper we missed? Contributions welcome.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2801ce4815f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e597aa20c2c8` · [字段定义](../../DATASET.md)*

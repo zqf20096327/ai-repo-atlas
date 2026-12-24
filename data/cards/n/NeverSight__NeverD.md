@@ -1,36 +1,35 @@
 # NeverSight/NeverD
 
-⭐ 531 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NeverSight/NeverD) · 个人维护
+⭐ 531 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NeverSight/NeverD) · 组织维护
 
-**面向 AI/集成方的二进制分析与反编译引擎（LLVM 构建，WIP）**
+**基于 LLVM 的二进制分析与反编译引擎，面向 AI 集成**
 
-NeverD 基于 1:1 指令级提升构建二进制与智能合约分析反编译引擎：手工编写语义，加载 PE/ELF/Mach-O/EVM 字节码/SBF 程序，输出 LLVM IR、C、Solidity（EVM）、Rust（SBF）或重写后的二进制。CLI、集成方与 agent 共享同一引擎 libneverd，通过纯 C API 提供确定性错误与结构化输出，另提供 C 与 Python SDK。strict 模式默认开启，无法提升的指令抛异常而非跳过；首次构建需本地编译 LLVM fork，耗时约 30-60 分钟；标注为 WIP 项目。
+NeverD 是构建于 LLVM 之上的原生程序与智能合约分析反编译引擎，采用手工编写的语义实现 1:1 指令级提升。加载 PE/ELF/Mach-O、EVM 字节码与 Solana SBF 程序，输出 LLVM IR、C、Solidity、Rust 或重写后的二进制。CLI、集成方与 agent 通过纯 C API 共享 libneverd 引擎；默认严格模式，未实现提升的指令抛出异常而不跳过。首次构建需本地编译 LLVM fork（30–60 分钟），项目标注 WIP。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 一条流水线多个出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
-- libneverd 纯 C API 供 CLI、集成方与 agent 共享，结构化 C/LLVM IR/JSON 输出
-- 支持多架构与实验性目标：x86-64/i386/AArch64/ARM32/MIPS/RISC-V/PowerPC/SPARC/Xtensa/EVM/SBF
-- 可选桌面工作台：反汇编/图/伪代码/IR/hex 视图，11 种 UI 语言
+- 1:1 指令级提升，严格模式下未提升指令抛出 UnliftedInstruction
+- 统一管线多出口：lift→LLVM IR、decompile→C/Solidity/Rust、patch→重写二进制
+- CLI/集成方/agent 共享 libneverd，纯 C API 与结构化 JSON 输出
+- 支持 EVM 全部 150 个操作码与 Solana SBF v0–v4
 
 ## 适用场景
 
-- 将 PE/ELF/Mach-O 二进制提升为 LLVM IR 或反编译为 C
-- 反编译 EVM 合约为 Solidity、SBF 程序为 Rust
-- 为 agent 或集成工具提供二进制分析能力的 C API/SDK
-- 恶意软件与 Claude Code 等安全分析（限合规用途）
+- 将原生二进制或智能合约提升为 LLVM IR / C / Rust 供进一步分析
+- 分析恶意软件样本并生成可读伪代码
+- 通过 C/Python SDK 把反编译能力集成进自动化工具链
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ NeverD 基于 1:1 指令级提升构建二进制与智能合约分析反编译�
 
 ## 证据(README 行号)
 
-> L28: NeverD is a native and smart-contract analysis and decompilation engine built on **1:1 instruction-level lifting**:
+> L7: **The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM**
 > L32: - **Built for AI and integrators** — the CLI, integrators and agents share one engine, **`libneverd`**, through a p
+> L34: - **Guest execution** — bounded processes, Android native libraries and x64 Windows drivers run on Unicorn (x64/ARM
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `a2fbdf829eda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a7905a3c1948` · [字段定义](../../DATASET.md)*

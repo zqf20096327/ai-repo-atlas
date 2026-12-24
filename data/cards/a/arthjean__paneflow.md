@@ -2,9 +2,9 @@
 
 ⭐ 118 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/arthjean/paneflow) · [官网](https://paneflow.dev) · 个人维护
 
-**面向编程 agent 的原生终端多路复用器**
+**面向编码 agent 的原生终端复用器：并行运行并接管 agent 会话**
 
-Paneflow 是用 Rust 与 GPUI 构建的本地终端多路复用器，面向并行运行 CLI 编码 agent 的场景：按项目组织标签页与分屏，支持 Git worktree 隔离任务，提供 Changes（对比 HEAD 的 diff）、Files（集成编辑器）与终端的 dock 面板。会话驻留在独立宿主进程中，可关闭应用后保留。通过 paneflow CLI 支持脚本或 agent 读取、监控、注入文本到面板，并提供 agent 间互读/互写集成与 flow.toml 声明式编排。终端引擎使用 libghostty-vt。
+用 Rust 与 GPUI 构建、基于 libghostty-vt 终端引擎的原生终端复用器，面向编码 agent：以标签页与分格组织项目，在同一界面并行运行多个 CLI agent，关闭应用后由独立宿主进程保持会话存活。提供 Changes 差异视图（对比 HEAD）、带 Git 标记的集成编辑器、活动跟踪与注意力提示，auto-submit 默认关闭且需显式开启。paneflow CLI 支持脚本或 agent 读取、监控、控制任意窗格，并可将 MCP 条目卸载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Paneflow 是用 Rust 与 GPUI 构建的本地终端多路复用器，面向并�
 
 ## 能力要点
 
-- 并行运行多个 CLI agent，关闭应用后会话仍在宿主进程中存活
-- paneflow CLI 供脚本/agent 读取面板、搜索输出、发送消息与提问
-- Changes/Files dock：diff 阅读、逐块回退与带 Git 标记的集成编辑器
-- flow.toml 声明式编排面板生成、依赖排序与就绪等待
+- 并行运行任意 CLI agent，关闭应用后会话由宿主进程保活
+- paneflow CLI：read/search/send/ask/do，agent 可读取与驱动其他窗格
+- Changes 视图对比 HEAD 差异，集成编辑器带 Git 标记与冲突解决
+- integrations install 为 Claude Code/Codex 安装 hooks 与 paneflow-conductor 技能
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并跟踪哪些会话需要关注
-- 让一个 agent 读取另一个 agent 的面板输出，避免手动复制粘贴
-- 用 worktree 为每个任务隔离分支并审查 agent 的代码改动
-- 用脚本编排一组 agent 面板按依赖顺序执行步骤
+- 在多个 worktree 中并行运行多个编码 agent 并跟踪其状态
+- 让一个 agent 读取另一个 agent 窗格输出，避免手动复制滚动缓冲
+- 在原生界面审查 agent 产生的 diff 并按块回退修改
+- 用 flow.toml 声明式编排多窗格工作区任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Paneflow is a native terminal multiplexer for coding agents. Run agents in parallel, keep their sessions running wh
-> L14: Works with any CLI agent - Claude Code, Codex, Gemini, opencode, Pi, Hermes, you name it.
-> L18: Free and open source under GPL-3.0-or-later. Built with Rust and Zed's GPUI, using Ghostty's `libghostty-vt` termin
+> L16: Paneflow runs locally: agents are ordinary CLI processes in ordinary terminals and connect to their own model provi
+> L65: The `paneflow` CLI lets a script or an agent read, monitor, and control the panes you are watching. `send` pre-fill
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `abee6839dc2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4660abaf48b9` · [字段定义](../../DATASET.md)*

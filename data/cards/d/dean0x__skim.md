@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
-**为编码 agent 压缩代码与命令上下文的 Rust CLI 工具**
+**为编码 Agent 优化上下文的 CLI：压缩代码与命令输出**
 
-用 tree-sitter 解析 18 种语言的 AST，将源码从完整实现压缩为结构/签名/类型等 6 档视图（宣称 15-95% 缩减），并提供命令重写（skim init 安装 PreToolUse/PostToolUse 钩子改写 ls/grep/git diff 等命令）、测试/构建/lint/包管理器输出的压缩提取、AST 感知的 git diff 渲染，以及按 token 预算自动选择压缩档位。通过 skim init 为 Claude Code、Codex、Gemini、Copilot、Cursor 等多个编码 agent 写入引导文件。面向使用编码 agent 的开发者。MIT 许可，以 crates.io/npm 分发。
+用 Rust 编写的上下文优化工具：基于 tree-sitter 对 17+ 种语言做 AST 解析，按 6 种模式剥离实现细节、保留结构签名；并对测试、构建、lint、包管理器与 git 输出做压缩，提供 token 预算级联与命令重写。通过 skim init 为 Claude Code、Codex、Cursor 等 Agent 安装 hook 与指导文件。以 crates.io 与 npm 包分发，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 18 种语言的 AST 解析与 6 档代码压缩模式
-- PreToolUse 钩子自动重写 cat/grep/git diff 等命令
-- 测试、构建、lint、git 输出的噪声剥离与要点提取
-- Token 预算级联自动选择压缩档位
+- AST 解析支持 18 种语言，6 种转换模式（0-95% 缩减）
+- skim init 安装 PreToolUse/PostToolUse hook，自动重写与压缩命令输出
+- 测试、构建、lint、包管理器输出压缩，失败时回退为原始输出
+- token 预算级联自动选择适配预算的最激进模式
 
 ## 适用场景
 
-- 把大型代码库压缩后塞进单次 prompt 让 agent 回答架构问题
-- 压缩 cargo test/pytest/eslint 等输出减少 agent 消耗的 token
-- 为 Claude Code/Cursor 等多个 agent 统一配置 skim 使用指引
+- 把大型代码库压缩后放入单次 prompt 让 Agent 理解架构
+- 压缩 cargo test/pytest/tsc 等命令的冗长输出
+- 为 Claude Code/Codex/Cursor 等 Agent 自动配置上下文节省规则
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: # Skim: The Most Intelligent Context Optimization Engine for Coding Agents
-> L3: > **Code skimming. Command rewriting. Test, build, and git output compression. Codebase heatmap. Token budget cascad
-> L76: `skim init` adds instructions for code reads and for when to use `skim search` or `rg`.
+> L5: Other tools filter terminal noise. Skim understands your code. It parses ASTs across 18 languages, strips implementa
+> L53: ### Command Rewriting (`skim init`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bd0ffcf4e69f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bab5cff61667` · [字段定义](../../DATASET.md)*

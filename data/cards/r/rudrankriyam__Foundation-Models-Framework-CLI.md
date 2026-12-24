@@ -2,9 +2,9 @@
 
 ⭐ 67 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · [官网](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · 个人维护
 
-**开发者用终端 CLI，接入 Apple 基础模型框架**
+**终端操作 Apple Foundation Models 框架的开发者 CLI**
 
-面向开发者的 Swift 命令行工具 afm，用于在终端、脚本、本地服务器与 agent 工作流中操作 Apple Foundation Models 框架。功能包括运行时可用性检查、提示词与流式响应、token 计数、结构化输出流程、工具校验、会话转录导出、本地 OpenAI 风格聊天端点服务，以及通过签名的 Foundation Lab 桥接使用 PCC。构建方式为源码编译，需要 macOS 26+ 与 Apple Silicon；无在线模型执行时仍支持文件工作流、schema 检查与请求校验。
+`afm` 是一个 Swift 编写的独立命令行工具，依赖 FoundationModelsKit，让开发者在终端、脚本和 agent 工作流中使用 Apple 的 Foundation Models 框架。功能包括检查运行时与 PCC 配额可用性、发送与流式接收提示、token 计数与预算控制、结构化 schema 输出、文件型工具校验、提示回归测试（YAML 用例、junit 输出）以及跨 macOS 版本的 drift 对比（Fisher 精确检验）。要求 macOS 26+、Swift 6.2+、Apple Silicon 及 Apple Intelligence 才能真机运行；无法真机执行时仍可做 dry run、token 估算等离线操作。`afm serve` 与 `afm bridge` 已在 0.2.0 后移除。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 提供 token 计数、结构化 schema 输出与文件式工具校验
-- afm serve 暴露本地 OpenAI 风格聊天端点与浏览器工作台
-- 通过 Foundation Lab 桥接在 agent 工作流中使用 PCC
-- 管道输出自动切换 JSON，适配脚本与 CI
+- 提示回归测试与 drift 对比：统计 macOS 更新前后的模型行为变化
+- newline-delimited JSON 流式输出，供脚本与 agent 在生成期间消费
+- token 计数含出处标注（精确 tokenizer 计数 vs 估算）与预算退出码控制
+- schema 结构化输出与文件型工具的检查、校验、调用
 
 ## 适用场景
 
-- 在脚本和 CI 中以 JSON 形式调用设备端基础模型
-- 为本地 agent（如 Cursor）提供聊天端点与运行状态面板
-- 发送请求前校验工具与 schema 并估算 token 预算
+- macOS 升级前后对比提示在端侧模型上的表现变化
+- 在 CI 中用 JSON 输出与退出码把提示测试接入流水线
+- 写脚本时先做 token 预算检查再发送请求
+- 为 agent 工作流提供可脚本化的模型调用接口
 
 ## 场景标签
 
- · 领域:开发者工具/AI 接入
+ · 领域:开发者工具/模型接入
 
 ## 证据(README 行号)
 
 > L3: `afm` is a Swift command-line tool for working with Apple's Foundation Models framework from the terminal, scripts, 
 > L5: Use it to check runtime availability, try prompts, stream responses, count tokens, run structured-output flows, vali
+> L9: Apple's native `fm` tool remains the system-owned interface. `afm` complements it with scriptable JSON output, file-
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `10ea5dac0323` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d2f3423e9d98` · [字段定义](../../DATASET.md)*

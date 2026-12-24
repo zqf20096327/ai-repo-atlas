@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kobanium/TamaGo) · 个人维护 · 中文 README
 
-**Python 围棋引擎：MCTS+神经网络走子，支持监督与强化学习**
+**Python 围棋引擎：MCTS+神经网络生成落子**
 
-用 Python 3.11+ 实现的围棋（Weiqi/Baduk）引擎，通过蒙特卡洛树搜索结合训练好的神经网络模型生成着法。提供基于 SGF 文件的监督学习与 Gumbel AlphaZero 方法强化学习两种训练方式；以 GTP（Go Text Protocol）引擎形式运行，可接入支持 GTP 的图形界面，支持 lz-analyze、cgos-analyze 等分析命令及 GoGui/Lizzie/Sabaki。命令行可配置棋盘尺寸、super-ko 规则、每步访问数、思考时间、GPU 使用等；仅用 CPU 也可运行，训练神经网络时建议使用 GPU。以 Apache 2.0 许可发布。
+用 Python 实现的围棋引擎，提供三种能力：基于 SGF 文件的监督学习、Gumbel AlphaZero 方法强化学习、以及用蒙特卡洛树搜索与训练后的神经网络模型生成落子。引擎以 GTP 协议运行，可接入支持 GTP 的 GUI（GoGui、Lizzie、Sabaki），支持 lz-analyze 等分析命令、搜索树可视化与 CGOS 对局测试。需要 Python 3.11 及以上，纯 CPU 可运行，训练时建议有 GPU。训练详情链接到独立文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 监督学习（SGF 文件）与 Gumbel AlphaZero 强化学习
-- MCTS + 神经网络生成着法，GTP 协议接入 GUI
-- 支持 lz-analyze / cgos-analyze 分析命令与 GoGui Policy 可视化
-- 提供 MCTS 搜索树可视化（0.10.0 起）
+- 监督学习（SGF）与 Gumbel AlphaZero 强化学习训练流水线
+- GTP 引擎接口，支持 lz-analyze/lz-genmove_analyze 与 cgos-analyze 命令
+- 纯 CPU 可运行，可选 GPU 加速学习与推理
+- 支持 9×9 至 19×19 棋盘、超级劫规则与 Dirichlet 噪声等选项
 
 ## 适用场景
 
-- 在支持 GTP 的围棋 GUI 中作为引擎对弈
-- 从自己的 SGF 棋谱训练围棋模型并做强化学习
-- 在 CGOS 上测试引擎并查看搜索分析信息
+- 在支持 GTP 的围棋 GUI 中作为对弈与分析引擎
+- 训练自己的围棋神经网络模型
+- 接入 CGOS 服务器进行引擎对局测试
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L4:  - Supervised learning using SGF-format files.
+> L2: TamaGo is a Go (Weiqi, Baduk) engine implemented in Python.
 > L5:  - Reinforcement learning with Gumbel AlphaZero method.
 > L6:  - Move generation using Monte-Carlo tree search and a trained neural network model.
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `b2e44b804fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f4cf2be5c9f9` · [字段定义](../../DATASET.md)*

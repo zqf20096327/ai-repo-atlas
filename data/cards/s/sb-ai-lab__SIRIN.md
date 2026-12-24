@@ -2,9 +2,9 @@
 
 ⭐ 63 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/sb-ai-lab/SIRIN) · [官网](https://hf.co/spaces/parchiev/SIRIN) · 组织维护
 
-**检测 LLM 输出幻觉与问题可答性的 Python 库**
+**检测 LLM 幻觉与问题可答性的 Python 库**
 
-面向科研与工程用户的幻觉检测库：在给定上下文下判定 LLM 输出是否含矛盾或无依据内容，并检测提问能否由上下文回答；支持序列级与 token 级两种粒度，提供 probing、llm-as-a-judge、不确定性量化三类检测器，可读取冻结模型的隐藏状态、注意力等内部特征，后端支持 HuggingFace（白盒）与 OpenAI API（黑盒）。附带 Streamlit UI 与长上下文分段聚合（含 LangChain 分块策略）。以 pip 源码安装方式提供。
+以 Python 库形式提供，针对使用 LLM 的系统检测上下文不一致：一是幻觉检测，判断输出是否与给定上下文矛盾或无支撑；二是问题可答性检测，判断问题能否基于上下文回答（可用于 RAG 前置过滤）。两种任务均支持序列级与 token 级粒度、二/三分类模式，提供 probing、llm-as-a-judge、不确定性量化三类检测范式，配合 Hydra YAML 配置的训练评估流水线；支持 ContextSplitter 长上下文分段聚合与 target approximation 无标签数据自动生成代理标签；附带 Streamlit UI，白盒 HuggingFace 与黑盒 API 双推理后端。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 幻觉检测与查询可答性检测双任务，序列级与 token 级两种粒度
-- probing / llm-as-a-judge / 不确定性量化三类检测器族
-- 多种特征处理器：隐藏状态、注意力统计、Lookback Lens、拓扑散度等
-- ContextSplitter 长上下文分段检测与多模式聚合
+- 幻觉检测与问题可答性检测双任务共用同一套检测基础设施
+- 序列级与 token 级两种粒度，可定位具体幻觉片段
+- 三类检测范式：probing 分类器、judge 微调适配器、不确定性量化
+- ContextSplitter 支持字符/句子/段落/Langchain 分块及 max/min/mean/vote 聚合
 
 ## 适用场景
 
-- 评估 RAG 系统回答是否有上下文依据
-- 定位 LLM 输出中具体幻觉片段
-- 在缺少标注数据时用代理标签自举训练检测器
+- 评估 LLM 输出中与来源材料矛盾或无支撑的内容
+- 在 RAG 系统中过滤不可回答的问题
+- 对无标注或含噪数据自动生成代理标签以训练检测器
+- 在长上下文中分段定位不一致内容
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L11: SIRIN is a Python library for detecting and analyzing contextual inconsistencies in systems that use LLMs. The libr
 > L13: Both tasks are supported at **sequence-level** and **token-level** granularities, enabling researchers and practiti
+> L54: - **Query Answerability Detection** (`DetectionTaskType.QUERY_ANSWERABILITY`): Determines whether a given prompt/qu
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `1949e91cbf8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `39b9f7b42397` · [字段定义](../../DATASET.md)*

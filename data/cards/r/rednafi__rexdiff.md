@@ -2,15 +2,15 @@
 
 ⭐ 95 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rednafi/rexdiff) · 个人维护
 
-**在 Rex 终端内查看 AI 编码代理改动差异的 CLI 工具**
+**在 Rex 旁审查编码 agent 代码改动的 diff 工具**
 
-面向使用 AI 编码代理（如 Claude Code、Codex 类）的开发者的 diff 查看器：在 Rex 终端中开一个窗格展示代理改动，支持 last-turn 范围只看代理最近一轮修改；按 s 键将评审注释粘贴回代理输入框，附文件与行号。安装方式为 brew tap + brew install --cask，随后运行 rexdiff install 完成集成，在代理旁按 Shift+Cmd+R 唤起。提供用户指南、架构文档与测试文档链接，macOS 平台，MIT 许可。
+rexdiff 是一款面向编码 agent 工作流的代码审查工具：在 Rex 的相邻窗格中打开 diff 视图，支持仅显示 agent 最近一轮的改动范围（last-turn scope），用户按 s 键可将带文件与行号的评论粘贴进 agent 输入框，由 agent 修正。通过 Homebrew cask 安装，配合 Shift + Cmd + R 快捷键在 agent 旁边启动。MIT 许可，提供用户指南、架构文档与测试。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- diff 在 Rex 窗格中与代理并排展示，无需切换应用
-- last-turn 范围仅显示代理最近一轮的改动
-- 按键将评审注释连同文件与行号粘贴回代理输入
+- diff 在 Rex 相邻窗格打开，无需切换应用
+- last-turn 范围只显示 agent 最近一轮的改动
+- 按 s 键把评论（含文件与行号）粘贴进 agent 输入框
+- 提供 Homebrew cask 安装方式
 
 ## 适用场景
 
-- 在终端里即时查看编码代理改了哪些代码
-- 只关注代理最近一轮修改的差异
-- 把评审意见直接发回给代理继续迭代
+- 审查编码 agent 修改的文件差异
+- 针对 agent 改动按行写评论并回传给 agent 修正
+- 在单一窗口内完成 agent 交互与代码审查
 
 ## 场景标签
 
@@ -37,7 +38,8 @@
 ## 证据(README 行号)
 
 > L4:  Review what your coding agent changed, without leaving Rex.
-> L28: - The diff opens in a Rex pane beside the agent, so you don't switch apps.
+> L20:  An agent edits a Go file. rexdiff opens beside it, two comments go to the agent, and the agent fixes both.
+> L26: - Press `s` and rexdiff pastes your comments into the agent's input, each with its file
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `ee06bce00341` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9bdcaf766295` · [字段定义](../../DATASET.md)*

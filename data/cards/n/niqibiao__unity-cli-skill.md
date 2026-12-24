@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/niqibiao/unity-cli-skill) · 个人维护 · 中文 README
 
-**供 AI agent 控制 Unity Editor 的零配置技能（CLI+命令契约）**
+**让 AI agent 通过自然语言控制 Unity Editor 的技能包**
 
-面向 Claude Code、Codex 等 skills 兼容 agent 的 Unity 编辑器控制技能：以 62 个包内建命令（56 个创作命令覆盖 editor/scene/objects/assets/prefabs/capture 六域 + 6 个控制面命令）为主通道，无结构化命令可用时回退到基于 unity-csharpconsole 的 Roslyn C# REPL。服务运行于 Unity Editor 内部，无额外 sidecar 进程，支持运行时/IL2CPP（HybridCLR）与远程 player 调试；命令执行带预检与安全上限（5000 节点、深度 128）。限制：服务绑定所有接口且无鉴权，仅适用于可信局域网；需 Unity 2022、Node.js 与 Python 3.10+。
+面向 skills 兼容 agent（如 Claude Code、Codex）的 Unity 技能包：通过 56 个按六个域组织的 authoring 命令与 6 个控制面命令，让 agent 创建对象、操作场景、截图、跑测试与 Profiler；结构化命令不适配时回退到 Roslyn C# REPL。服务运行在 Unity Editor 内，无额外进程；支持 --mode runtime 调试运行中的 player，支持 HybridCLR。安装范围是单个 Unity 项目；Unity 侧服务绑定全部网卡且无鉴权，要求可信内网环境。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 62 个包内建命令覆盖 6 个创作域，带预检与过期契约拒绝
-- 无结构化路由时回退到 Roslyn C# REPL，服务内嵌 Unity Editor 无 sidecar
-- 渐进式契约发现（Domain Index → Route Cards → Contract Bundle）控制 token 占用
-- 支持运行时 player 调试（截图、profiler、cs pull 取回文件）与 HybridCLR/IL2CPP
+- 56 个 authoring 命令分属 editor/scene/objects/assets/prefabs/capture 六域，渐进式按需发现以控制 token 用量
+- 无结构化命令匹配时回退到 Roslyn C# REPL 执行
+- --mode runtime 寻址运行中的 player，支持截图、profiler 记录与 cs pull 取回文件
+- 服务运行于 Unity Editor 进程内，无需 sidecar
 
 ## 适用场景
 
-- 让 AI coding agent 直接在 Unity 项目里创建对象、操作场景与 prefab
-- 通过 agent 运行 Unity 测试、截图与 profiler 录制
-- 团队以自定义命令与代码片段库沉淀可复用 Unity 操作
+- 用自然语言让 agent 在 Unity 场景中批量创建和修改 GameObject
+- 在 Unity 项目内自动化执行测试、截图与 Profiler 录制
+- 调试运行中的 player 构建并从远端机器取回文件
+- 维护项目本地可复用 C# 片段库并做使用审计
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **AI coding agent skill for Unity Editor — works with any skills-compatible agent (Claude Code, Codex, …)**
-> L24: ### ⚡ CLI + Skills
-> L26: CLI commands are exposed through the agent's skill system.
+> L13: Depends on **unity-csharpconsole** — a Roslyn-powered interactive C# REPL for Unity.
+> L63: **Prerequisites:** a skills-compatible agent (for example Claude Code or Codex CLI), Node.js for `npx`, Unity 2022.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `4e4ee77ce774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `45eeeda2ec2f` · [字段定义](../../DATASET.md)*

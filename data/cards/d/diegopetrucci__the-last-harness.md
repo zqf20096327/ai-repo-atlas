@@ -2,15 +2,15 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
 
-**基于 Pi 的 coding agent 编排 CLI：与 architect 讨论后自动完成实现**
+**基于 Pi 的终端 coding-agent 编排工具（tlh）**
 
-TLH 是构建在 Pi 之上的开发工作流 harness，围绕 architect 主 agent 组织：用户与 architect 讨论与规划，规划被拆成 ticket 后由 developer/reviewer 等子 agent 自动执行与预审查。提供 architect、rush、product、bug-hunter 四个主 agent 角色，子 agent 每次启动隔离的子会话并受各角色运行时预算约束。默认流程较慢、token 消耗较高，定位为长时间运行的工具。通过 shell 安装脚本分发，安装时校验 SHA-256。
+`tlh` 是构建在 Pi 之上的终端工具，为软件工程师提供 agent 编排工作流：用户只与 architect 角色交互讨论与规划，规划通过后由 developer/reviewer 等子 agent 自动完成实现与预审查，内置 architect/rush/product/bug-hunter 四种主要工作流角色与 librarian、oracle、contrarian 等子 agent。支持自定义 skills、prompts、extensions 与项目级 per-agent 指令追加，通过 shell 安装脚本分发，官方发布版校验 SHA-256。README 声明其默认偏慢且 token 消耗较高，定位为长时间运行工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@ TLH 是构建在 Pi 之上的开发工作流 harness，围绕 architect 主 agen
 
 ## 能力要点
 
-- architect 工作流：规划-批准-ticket 拆分-自动开发-自动审查
-- oracle/contrarian/reviewer 跨不同 provider 运行以保证独立第二意见
-- 子 agent 首方编排，子会话隔离并按角色设置运行预算
-- 支持用户级与项目级 skills/prompts/extensions 自定义
+- architect-first 工作流：规划讨论后由子 agent 自动接管实现与预审查
+- 四种主要角色（architect/rush/product/bug-hunter）与 oracle/contrarian 独立第二意见子 agent
+- 直接接入 Anthropic、OpenAI Codex、xAI 作为一等模型提供方
+- 支持用户级与项目级自定义 skills/prompts/extensions/子 agent
 
 ## 适用场景
 
-- 把规划好的开发工作以 ticket 形式交给 agent 自动实现
-- 修复 bug 前用只读的 bug-hunter 找根因
-- 通过独立 provider 的 oracle/contrarian 获取第二意见
+- 把规划好的开发任务交给子 agent 编排实现，减少手动调工具与跑命令
+- 在写代码前用 architect 角色 investigation、找问题、拆分工单
+- 通过 oracle/contrarian 子 agent 获取独立的第二意见
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: `tlh` (The Last Harness) is an opinionated harness built on top of Pi.
 > L14: It achieves this via a custom orchestration workflow — you only interface with an architect, whom you engage as a s
+> L80: TLH treats Anthropic, OpenAI Codex, and xAI as first-class direct providers. Bundled per-role model defaults are li
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `740ccaf90306` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6178f59c4528` · [字段定义](../../DATASET.md)*

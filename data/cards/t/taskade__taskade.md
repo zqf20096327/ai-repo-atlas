@@ -2,9 +2,9 @@
 
 ⭐ 74 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
-**AI 工作区平台 Taskade 的公开文档与应用套件仓库**
+**面向企业与开发者的 AI 工作区：一句提示词生成应用、代理与自动化**
 
-该仓库存放 Taskade 平台的公开文档、对比说明和可克隆的 App Kits，明确声明不是产品源码。产品本体 Taskade Genesis 从一个提示生成带数据、AI 代理、自动化和界面的在线应用；Taskade EVE 执行构建；工作区以 Workspace DNA 组织项目、代理与自动化三支柱。面向使用该平台的开发者和 AI 代理，提供 SKILL.md、Claude Code 插件、托管 MCP 服务器和 REST API 文档。
+Taskade 官方文档仓库，本身不包含产品源码，收录公开文档、对比内容和可克隆的 App Kit。产品 Taskade Genesis 从一条提示词生成带数据库、AI 代理、自动化流程和界面的在线应用，通过 Workspace DNA 将项目数据、代理与自动化三者连接；提供 SKILL.md、托管 MCP 服务器、Claude Code 插件和 REST API 供开发者与 AI 代理接入。产品为商业托管服务，提供从 $0/月起的定价档位。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一个提示生成带数据库、代理、自动化的在线应用
-- 托管 MCP 服务器与 SKILL.md 供外部 AI 代理接入
-- App Factory 提供可克隆的成品 App Kits
-- 提供 REST API、Action API 与 100+ 集成文档
+- 一句提示词生成带数据库、AI 代理与自动化的在线应用
+- 提供 SKILL.md、托管 MCP 服务器与 Claude Code 插件供代理接入
+- 支持 100+ 集成（Stripe、Gmail、Slack 等）与内置支付
+- 覆盖 Web、桌面、移动端与浏览器扩展等多平台
 
 ## 适用场景
 
-- 用自然语言生成 CRM、门户、表单等业务应用
-- 让外部 AI 代理通过 MCP 服务器操作 Taskade 工作区
-- 克隆现成 App Kits 快速搭建类似应用
-- 查阅平台 API 与更新说明文档
+- 不写代码为团队搭建客户门户、CRM 或预订页
+- 部署基于自有项目与文件训练的 AI 代理回答业务问题
+- 用触发器和多步流程自动化表单、邮件与支付环节
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### The AI-Native Workspace Platform. Build Apps. Deploy Agents. Automate Workflows. From One Prompt.
-> L15:  This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug repor
 > L84: **Taskade is an AI-native workspace where one prompt builds a running app with its own data, AI agents and automati
+> L95: > **TL;DR:** Taskade Genesis is the only AI app builder that delivers living software with built-in agents, automat
+> L15:  This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug repor
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eb7a0f81b4ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1ac67dc8f430` · [字段定义](../../DATASET.md)*

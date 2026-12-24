@@ -2,9 +2,9 @@
 
 ⭐ 98 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
 
-**基于本地 GPU 模型的自主 agent 工作台与微型 IDE**
+**围绕本地 GPU 构建的零信任本地 AI agent 与微 IDE**
 
-围绕本地 GGUF 模型构建的 agent 工作空间：自动读取模型文件与 GPU 信息，选择上下文长度、GPU offload 与 KV cache 配置；提供文件读写、语法检查、测试运行、Git 操作等编码工具，配合历史压缩与任务状态保存支持长时任务；对不可逆操作设置审批与硬停止规则。界面为静态 HTML/CSS/JS 加单个 Python bridge，数据全部留在本机，无托管账户。Windows 提供安装包，也可源码运行。
+以本地 GGUF 模型为核心的 agent 工作区，读取模型文件与 GPU 配置自动选择上下文大小、GPU offload 与 KV cache 参数，并加载 llama.cpp（Windows 上首运行可自动下载匹配构建）或自研 Maya 引擎。功能涵盖文件读写、符号/引用查找、语法检查、测试运行、Git 操作、长任务状态压缩与恢复、不可逆操作审批闸门、MCP 扩展加载、HTML 实时预览与远程 SSH/Tailscale 操作。提供 Windows 安装包与源码两种方式，核心为静态前端加 Python bridge。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 GGUF 元数据与 GPU 自动调优推理配置
-- 长任务：历史压缩为笔记并保留结构化任务状态
-- 不可逆操作需审批，禁用安全软件/外发密钥等硬停止
-- 加载 MCP 服务器扩展工具，支持 Tailscale/SSH 远程操作
+- 读取 GGUF 元数据与 GPU 信息自动调优上下文、GPU offload 与 KV cache 设置
+- 支持 llama.cpp 与 Maya 引擎，可自动下载更新并在启动失败时回滚
+- 仅对不可撤销且非用户要求的行为请求审批，硬性阻止关闭安全软件、删除备份与外泄密钥
+- 加载 MCP 服务器扩展，支持 Tailscale HTTPS 界面与 SSH 白名单远程执行
 
 ## 适用场景
 
-- 在自己 GPU 上离线运行具备工具调用能力的本地 agent
-- 让模型在选定工作区内编辑代码、跑测试并审查变更
-- 在无云订阅的前提下完成长时自动化任务
-- 在授权范围内开展带证据留痕的红队测试流程
+- 在自己 GPU 上离线运行具备文件、终端与浏览器工具的 agent
+- 让本地模型长时间执行编码任务并保留任务状态与恢复点
+- 在授权范围内执行红队测试的取证与报告流程
+- 在 Windows 上获得常驻通知浮层并审批 agent 请求
 
 ## 场景标签
 
-`推理引擎` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L16: Accuretta is an agent workspace built around a local model on your own GPU. Most agents treat local models as an af
-> L33: |Agent workspace|Reads and edits files, maps projects, finds symbols and references, checks syntax, runs tests, and
+> L31: |Local model runtime|Finds GGUF files, launches llama-server, switches models, watches for crashes, and restores th
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 mid · 依据 README sha `8da210547f0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cd7121addb88` · [字段定义](../../DATASET.md)*

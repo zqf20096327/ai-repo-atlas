@@ -1,10 +1,10 @@
 # olioDuan/CiteDeck
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/olioDuan/CiteDeck) · 个人维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/olioDuan/CiteDeck) · 个人维护 · 中文 README
 
-**本地 RAG 学习助手：PDF 课件问答并逐句标注幻灯片出处**
+**本地 RAG 引擎：对 PDF 幻灯片问答并标注出处页码**
 
-将本地文件夹中的 PDF 课件（讲义、技术演讲、培训材料）索引为逐张幻灯片的 FAISS 向量库，检索后仅依据检索内容作答，每句话附 (deck, slide) 格式引用；另从同一检索上下文生成带引用解析的 A–D 选择题自测。嵌入用 all-MiniLM-L6-v2，LLM 默认 deepseek-r1:8b 经 Ollama 本地运行，无需云端 API key，唯一网络访问是一次性模型下载。含检索前护栏（无关输入不调用 LLM）、Recall@K 评估与 PCA 嵌入可视化，通过 CLI 命令与 Gradio Web UI 使用。
+CiteDeck 对文件夹中的 PDF 幻灯片建立索引（每张幻灯片一个 chunk），用本地 LLM 回答问题，要求每句回答附形如 (Lec 02, Slide 3) 的引用，并校验引用是否在送给模型的片段范围内、展示被引幻灯片。附加机制：基于同一材料生成选择题（可关闭以减半 LLM 调用）、Recall@K 检索评测、嵌入 PCA 二维可视化。全部在本机运行，默认嵌入模型仅支持英文，扫描版幻灯片需先 OCR。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 每句回答附幻灯片级引用（deck, slide 对）
-- 全本地运行：嵌入、FAISS 索引与 LLM 均在本机，无云端 API key
-- 主动回忆自测题：第二次 LLM 调用生成 A–D 题与带引用解析
-- 内置 Recall@K 检索评估与 2D PCA 嵌入空间诊断
+- 幻灯片级引用校验，警示模型引用其未见过的片段
+- 主动回忆式选择题生成，可配置开关
+- citedeck eval 输出 Recall@K 与 MRR 检索评测
+- FAISS 检索 + Ollama 本地推理，幻灯片与问题不出本机
 
 ## 适用场景
 
-- 对课程讲义提问并获得逐句可溯源的回答
-- 根据课件自动生成选择题检验理解程度
-- 评估嵌入/检索配置在标注问题集上的 Recall@K 表现
-- 可视化查看课件嵌入空间的聚类结构
+- 对课程讲义幻灯片提问并核验出处页码
+- 根据幻灯片内容自动生成自测选择题
+- 用标注问题集评估自己幻灯片库的检索质量
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` `模型评测` `文档解析` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L19: CiteDeck turns any folder of PDF slide decks (lectures, technical talks, training material)
-> L26: - **Runs locally.** Embeddings (`all-MiniLM-L6-v2`), the FAISS index and the LLM
-> L71: |`citedeck serve [--host H] [--port P] [--share]`|Launch the Gradio UI (Chat / PCA Maps / Evaluation tabs)|
+> L13: CiteDeck indexes a folder of PDF slides and answers questions about them with a local LLM.
+> L24: Everything runs on your machine: Ollama for the LLM, `all-MiniLM-L6-v2`
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `58c24a5720b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `782588b1027f` · [字段定义](../../DATASET.md)*

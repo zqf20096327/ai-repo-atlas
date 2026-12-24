@@ -2,9 +2,9 @@
 
 ⭐ 58 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/dboudreau00/Countersign) · 个人维护
 
-**自托管 RFP 应答工具：从自有文档生成带引用的投标答复**
+**从自有文档起草带引用的 RFP/RFI 回答的自托管工具**
 
-单文件 Web 应用，面向需要响应 RFP/RFI/RFQ 问卷的团队：解析最多 500 个来源的知识库，从 PDF/DOCX/XLSX/CSV 或粘贴文本中提取问题，生成带逐题引用与覆盖度评分的答案，导出为 DOCX/XLSX/CSV 或回写原始表格。回答引擎为独立 Node 18+ RAG 模块，运行于 Anthropic 或 Gemini API；自带评测套件（检索指标、真实性检查、CI 漂移基线）。支持浏览器直用、Claude artifact 部署或 PHP/Node 团队代理三种运行方式。
+自托管的问卷回答工作台：导入政策、产品文档与历史回答构建知识库，读取 RFP/RFI/RFQ 问卷（表格按列导入、PDF/Word/粘贴文本由 AI 提取），为每个问题起草答案并列出引用段落与文档不支持的表述。覆盖检查与表格导入不调用 AI。支持多人共享知识库的团队模式、token 访问控制与速率限制，回答可回填到发行方原表格并保留格式。整个应用为一个 HTML 文件，可本地打开、Node 服务、Windows/Linux 服务、Docker 或 Claude artifact 运行。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 PDF/DOCX/XLSX/CSV 提取问题并生成带逐题引用的答案
-- 评测套件报告 precision@k/recall@k/MRR 与真实性（groundedness）检查
-- 单文件 index.html 部署，工作区保存在浏览器 localStorage
-- PHP 与 Node 两种团队代理，服务端保管 API key 并强制模型白名单
+- 每个答案附引用段落，标注文档不支持的表述与无法回答的问题
+- 覆盖检查无需 AI 调用，指出缺失主题
+- 回答回填发行方原表格，保留字体、公式、下拉与条件格式
+- 单 HTML 文件，支持本地打开、Node 服务、Docker 与 Claude artifact 运行
 
 ## 适用场景
 
-- 为 SaaS 投标问卷批量起草有出处的答复
-- 团队共享知识库，统一答复口径与覆盖度追踪
-- 通过覆盖度评分发现文档无法回答的问题缺口
+- 安全问卷与 RFP 的批量起草与人工审批
+- 团队共享知识库多人协作回答投标问卷
+- 从旧问卷积累 approved 答案供下次复用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: pasted text), generate grounded answers with per-question citations and coverage
-> L65: |`engine.js`|Standalone RAG answer engine (Node 18+): knowledge base + retrieval + grounded `/answer` API, on Claud
+> L12: Add your policies, product documents and past answers. Load the questionnaire. Countersign
+> L19: Claude, Gemini or any OpenAI-compatible model. There is no account to make.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `567206344d4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b72bf0a51197` · [字段定义](../../DATASET.md)*

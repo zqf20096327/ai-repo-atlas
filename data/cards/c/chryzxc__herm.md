@@ -2,9 +2,9 @@
 
 ⭐ 70 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**Hermes Agent 的原生 macOS 工作区客户端**
+**为 Hermes Agent 提供的 macOS 原生工作台客户端**
 
-Herm 是面向 Hermes Agent 的原生 macOS 应用，从刘海/灵动岛查看会话状态并在需要审批时提醒；支持最多三栏并排会话、群聊与 @ 提及、语音模式（可打断、带字幕）、与 agent 共享 Chromium 浏览器、iOS/Android 模拟器标注回传、GitHub PR/Issue 审阅与分栏 diff、Kanban 任务分配、日历排程与自动化运行记录、用量成本统计。要求 macOS 14+，依赖已安装的 Hermes Agent（hermes 命令）；提供 DMG 安装包与源码构建（Swift 6）。
+Herm 是 macOS 14+ 的原生 Swift 应用，作为 Hermes Agent 的本地工作区：通过刘海/灵动岛查看需审批或已完成的运行，最多三列分栏聊天，检查器展示每步工具调用、子代理、令牌与耗时；内置 Chromium 浏览器共享、iOS/Android 模拟器标注、GitHub PR/Issue 审查与分栏 diff、看板任务、日历定时运行与用量统计。连接本地、远程、SSH 或 Cloud 网关，应用本身无遥测；非官方社区项目。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Herm 是面向 Hermes Agent 的原生 macOS 应用，从刘海/灵动岛查看�
 
 ## 能力要点
 
-- 刘海/灵动岛显示会话审批、运行与未读状态，附 Quota 配额视图
-- 最多三栏并排聊天，检查器含 Talk/Browser/Canvas/Timeline 等标签页
-- 与 agent 共享 Chromium 浏览器、iOS 模拟器/Android 模拟器标注回传
-- Kanban 任务、日历排程、自动化清单与成本/token 用量统计
+- 刘海/灵动岛显示会话审批、运行状态与 provider 配额
+- 分栏聊天加检查器：Timeline 工具调用、子代理、令牌与费用统计
+- 与 agent 共享 Chromium 浏览器，支持 iOS/Android 模拟器截图标注
+- GitHub PR/Issue 审查、看板任务与定时自动化
 
 ## 适用场景
 
-- 在 Mac 上同时跟踪多个 agent 会话并在刘海处集中审批
-- 通过 PR/Issue 界面审阅 agent 产生的代码改动
-- 把任务分配给不同 gateway 上的 bot 并在 Kanban 上跟踪
-- 按日历排程自动化运行并查看运行历史与成本
+- 在一个桌面工作区同时监控和审批多个 agent 运行
+- 通过 split diff 审查 agent 产生的 GitHub 变更
+- 把任务分配给不同网关上的 bot 并用看板和日历跟踪
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: **Herm is a native macOS workspace for Hermes Agent.** Start a conversation from the screen edge, return to your wor
-> L128: Hermes Agent runs the agents and owns sessions, profiles, memory and schedules. Herm keeps local preferences, queu
-> L147: Herm is an unofficial community project, independent of Nous Research and the official Hermes Agent Desktop app. T
+> L130: Hermes Agent runs the agents and owns sessions, profiles, memory and schedules. Herm keeps local preferences, queu
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `647d49829d5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ce3d4955affa` · [字段定义](../../DATASET.md)*

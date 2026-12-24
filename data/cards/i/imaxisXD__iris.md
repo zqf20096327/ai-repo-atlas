@@ -2,9 +2,9 @@
 
 ⭐ 109 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
-**面向 Mac 用户的 100% 离线本地语法检查与语气改写工具**
+**Mac/Windows 菜单栏本地离线语法检查与语气改写工具**
 
-一款常驻 macOS 菜单栏的语法修正与语气改写应用：在任意应用的文本框按快捷键即可调用，文本全部在本地由 MLX 运行的模型处理，无账号、无云端请求（模型首次从 Hugging Face 下载除外）。内置 Fix 模式与 Professional/Friendly/Shorter 等语气，支持自定义语气与个人风格；@提及、链接、代码等元素以占位符保护后再送入模型。限制：面向英语设计，其他语言被翻译为英语而非修正；模型基于 Gemma 训练，需遵守 Gemma 条款。
+Iris 是一款开源桌面应用，通过系统辅助功能读取当前文本框，用本地运行的模型修正语法、拼写并按 Professional/Friendly/Shorter/Clearer 等语气改写，替换前逐处标注差异，支持撤销与 Quick Fix 快捷键。模型完全本地推理（Mac 用 MLX，Windows 用 GGUF），文本不上传服务器；@提及、链接、代码、用户词表等内容在推理前摘出并回填。提供三档模型按内存选择，模型从 Hugging Face 下载一次后可离线使用。限制：仅支持英文（印地语/Hinglish 先翻译），单次约 1000 词。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 任意应用文本框内快捷键调用，文本不离开本机
-- Fix 模式只改语法拼写，保留原句风格；受保护词列表可防止模型改动专有名词
-- Professional/Friendly/Shorter/Clearer 内置语气，支持自定义语气与个人风格
-- 使用 Apple MLX 在 Apple Silicon 上本地推理，典型修正约 0.3 秒
+- 全局热键读取任意文本框，标注差异后确认替换或 Quick Fix 直接改写
+- 本地模型推理（Mac MLX / Windows GGUF），无账号、无云端、可离线运行
+- 受保护词表与 @提及、链接、代码等在模型处理前摘出并回填
+- 三档模型（Best quality/Fast/Tiny）按内存选择，可存放在外部驱动器
 
 ## 适用场景
 
-- 在 Slack/Mail 等应用里写完消息后快速修语法
-- 把草稿改写成专业或更简短的语气再发送
-- 隐私敏感环境下需要完全不联网的写作辅助
-- Hinglish 等混合语言写作用翻译修正为英语
+- 在聊天、邮件、笔记输入框里直接修正语法而不离开原应用
+- 不联网环境下处理敏感文本的语法与语气改写
+- 把印地语或 Hinglish 输入转成英文
+- 为不同应用设置不同默认语气和个人风格规则
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Iris fixes your grammar and changes your tone in any app on your Mac: Slack, Mail, Notes, your browser.** Press ⌃ 
-> L11: - **Private by design.** The model runs on your Mac with Apple's MLX. Your text is never sent anywhere: no account,
-> L126: - Iris's models are trained from Google's Gemma 4, under the Gemma Terms of Use. Read them before rolling Iris out
+> L19: - **Private by design.** The model runs on your computer. Your text is never sent anywhere: no account, no cloud, n
+> L3: **Iris fixes your grammar and changes your tone right where you write: chat, email, notes, your browser.** Press its
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `35972f74641d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b35b94545097` · [字段定义](../../DATASET.md)*

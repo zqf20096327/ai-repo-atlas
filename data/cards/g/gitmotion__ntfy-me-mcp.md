@@ -2,9 +2,9 @@
 
 ⭐ 79 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gitmotion/ntfy-me-mcp) · [官网](https://npmjs.com/package/ntfy-me-mcp) · 个人维护
 
-**让 AI 助手通过 ntfy 收发通知的 MCP 服务器**
+**让 AI agent 通过 ntfy 收发实时通知的 MCP 服务器**
 
-TypeScript 实现的 Model Context Protocol 服务器，供 AI 助手向 ntfy.sh 公共服务或自托管 ntfy 实例发送通知、拉取并过滤缓存消息。支持主题、标题、优先级、emoji 标签、自动 URL 检测生成 view action、markdown 自动识别，以及访问令牌认证（NTFY_TOKEN）与主题/服务器覆盖的白名单控制。提供 npx、npm 全局安装、Docker（DockerHub/GHCR）与源码构建多种运行方式，附 Claude Code、Codex、Copilot CLI、OpenCode、VS Code 等客户端配置示例。需 Node.js 24 或更新版本（Docker 方式仅需 Docker）。
+TypeScript 编写的 Model Context Protocol 服务器，为 AI 助手提供通过 ntfy.sh 或自托管 ntfy 实例发送与获取通知的能力：支持 topic、标题、优先级、emoji 标签、markdown 自动检测、URL 自动生成 view 动作、图片附件、邮件投递与缓存消息过滤。面向使用 MCP 客户端的用户，可在任务完成、报错时推送提醒到手机/桌面。提供 npx、npm 全局安装、源码构建与 Docker 运行方式；npx 方式要求 Node.js 24 及以上。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ TypeScript 实现的 Model Context Protocol 服务器，供 AI 助手向 ntfy.sh
 
 ## 能力要点
 
-- 通过 MCP 向 ntfy.sh 或自托管 ntfy 发送/拉取通知
-- 自动 URL 检测生成 view action 与智能 markdown 识别
-- 访问令牌认证与主题白名单（NTFY_TOPICS_ALLOWLIST）等访问控制
-- npx / npm / Docker / 源码多种安装运行方式，覆盖多种 MCP 客户端配置
+- 发送与获取/过滤 ntfy 缓存消息双能力
+- 自动检测 URL 生成 view 动作与 markdown 格式
+- 支持公共 ntfy.sh 与自托管实例及 token 认证
+- profiles 支持一个服务器条目连接多个 ntfy 服务器
 
 ## 适用场景
 
-- AI 助手完成任务、出错或到达里程碑时给我手机/桌面推送通知
-- 让 agent 在构建、部署等关键节点发 ntfy 告警
-- 从自托管 ntfy 服务器拉取并过滤缓存消息
+- AI agent 完成任务或出错时推送到我的手机
+- 从 ntfy 主题中检索历史通知消息
+- 让多个 AI 客户端共用同一套 ntfy 通知通道
 
 ## 场景标签
 
- · 领域:开发者工具/通知
+ · 领域:开发者工具/通知基础设施
 
 ## 证据(README 行号)
 
 > L13: > A streamlined Model Context Protocol (MCP) server for sending and fetching notifications via the ntfy service (pu
-> L17: ntfy-me-mcp provides AI assistants with the ability to send real-time notifications to your devices through the ntf
+> L43: ntfy-me-mcp provides AI assistants with the ability to send real-time notifications to your devices through the ntf
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d6f7a9953a6e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2d348c05f3f5` · [字段定义](../../DATASET.md)*

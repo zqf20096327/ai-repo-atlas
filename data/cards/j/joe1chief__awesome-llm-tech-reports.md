@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-23 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
 
-**给研究者的 LLM/多模态模型技术报告档案目录与时间线**
+**面向研究者的 LLM/多模态模型发布与技术报告编目档案**
 
-以档案/目录形式收录语言与多模态模型的公开技术报告、系统卡、模型卡与官方技术页面，截至编目含 401 条模型发布记录、111 份存档 PDF。通过 Fast Track 定时（每 8 小时）抓取出版方 feed 与 Hugging Face 组织并重建目录与时间线，Deep Track 对部分全文做证据核验且需 opt-in。提供发布时间线、按出版商/年份浏览的 PDF 归档、按年份折叠的模型索引及基于文档词频的术语云。
+以清单+目录形式维护的语言与生成式多模态模型公开发布记录：收录技术报告、system card、model card 与官方技术页面，截至编目时含 407 条模型发布、111 份存档 PDF。提供发布时间线、按公司组织的 PDF 归档、按年份折叠的模型索引及基于文档词频的技术词云。通过 Fast Track 定时拉取发布者 feed 与 Hugging Face 组织页并重建目录与 README；Deep Track 对部分报告做证据核查，未核查内容不作为确认结论。可运行 make phase5-preview 做离线预览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 401 条模型发布记录，396 条附带来源文档，111 份存档 PDF
-- Fast Track 每 8 小时重建目录与时间线，Deep Track 做证据核验（需 opt-in）
-- 按出版商与年份组织的 PDF 归档及按年份折叠的模型索引
-- 基于文档词频的技术术语云与 make phase5-preview 离线预览
+- 407 条模型发布记录，402 条附来源文档，111 份存档 PDF
+- Fast Track 每 8 小时拉取发布者 feed 与 Hugging Face 组织并重建目录
+- 按公司/年份组织的 PDF 归档与全量发布时间线（414 个事件）
+- 基于 312 份文档词频统计的技术词云
 
 ## 适用场景
 
-- 查找某模型官方技术报告、系统卡或模型卡的原始出处
-- 按时间线浏览模型发布节奏与后续发布阶段
-- 按公司归档浏览历史技术报告 PDF
+- 追踪各厂商最新模型发布及其官方技术文档链接
+- 按年份或公司浏览历史模型的技术报告与 system card
+- 获取模型技术文档的存档 PDF 供引用
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L16: Find public technical reports, system cards, model cards, and official technical pages for language and generative 
 > L20: **Fast Track** checks configured publisher feeds and Hugging Face organizations, then rebuilds the catalog, timelin
-> L30: **401 model releases** · **396 with a source document** · **5 awaiting documentation** · **111 archived PDFs**
+> L30: **407 model releases** · **402 with a source document** · **5 awaiting documentation** · **111 archived PDFs**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `69605204f2be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `860817594414` · [字段定义](../../DATASET.md)*

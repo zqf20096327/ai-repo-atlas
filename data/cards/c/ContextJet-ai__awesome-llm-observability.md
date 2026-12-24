@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ContextJet-ai/awesome-llm-observability) · 组织维护
 
-**LLM 可观测性工具策展清单 + 26 个可安装的 agent 技能**
+**面向 LLM 应用开发者的可观测性工具清单与 agent 技能包**
 
-维护者自述因现有清单过期而自建：收录 100+ LLM 可观测性工具，按 tracing/evals/monitoring/prompt 管理等维度组织，以表格呈现自托管、许可证、OTel 原生等属性；星标数由 CI 每周从 GitHub API 自动刷新。仓库另附 26 个 SKILL.md 格式的 agent 技能，覆盖加追踪、建评测集、降成本、护栏、红队测试等，其中数个附带带单元测试的 Python 脚本，CI 验证触发表现，并提供 skillvitals 工具度量技能触发 F1。安装支持 Claude Code 插件、npx 拷贝或 clone 安装脚本。
+以 awesome list 形式维护的 LLM 可观测性资源库：收录 100+ 个 tracing、evals、监控、guardrails 类工具，按开源状态用图标标注，star 数由 CI 每周自动刷新；另附 26 个 SKILL.md 格式的 agent 技能，其中若干带经 CI 单测验证的 Python 脚本，覆盖接入 tracing、构建评估集、成本估算、幻觉检测、PII 脱敏等任务。安装为 Claude Code 插件或拷贝技能目录。作者自述因现有清单星标陈旧而自行核验条目。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 100+ LLM 可观测性工具条目，星标数由 CI 每周自动刷新
-- 26 个 SKILL.md agent 技能，覆盖追踪、评测、护栏、红队等
-- 附 genai_trace.py：vendor-neutral 的 OpenTelemetry GenAI tracer，含 PII 脱敏钩子
-- skillvitals 工具度量技能触发表现，附复现命令
+- 收录 100+ LLM 可观测性工具，star 数由 CI 每周自动刷新
+- 26 个 SKILL.md agent 技能，部分附带带单测的 Python 脚本
+- 提供 9 个主流平台的自托管/许可/功能对比表
+- 附 vendor-neutral 的 OpenTelemetry GenAI tracer 脚本 genai_trace.py
 
 ## 适用场景
 
-- 为 LLM 应用选型可观测性/追踪平台
-- 给 coding agent 安装观测与评测类技能
-- 按自托管、许可证等约束对比 Langfuse/Phoenix 等平台
+- 为 LLM 应用选型 tracing/evals/监控平台
+- 给 coding agent 安装可观测性相关技能
+- 按自托管、许可等约束比较 Langfuse/Phoenix/LangSmith 等平台
+- 参考指南为金融等受监管行业设计 LLM 观测方案
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3: **A current, hand-checked list of 100+ LLM observability tools, plus 26 agent skills you install in one command.**
 > L35: Most lists stop at links. This one also ships 26 agent skills, the `SKILL.md` kind, so your coding agent knows how 
+> L103: ## Platform Comparison (At a Glance)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `19fd68c9b18d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c418f2d9f3f4` · [字段定义](../../DATASET.md)*

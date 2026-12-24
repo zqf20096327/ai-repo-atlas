@@ -2,9 +2,9 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
 
-**云端自主个人 AI agent：安全地代管邮件、日历与任务**
+**个人云端自主 AI agent：代管邮件日历文件，密钥隔离**
 
-以少量容器运行的 24 小时个人 agent：内核（持久收件箱、会话串行化、单一模型循环）+ 沙箱 shell + 约十个工具，通过 MCP 服务器读写邮件、日历与文件，经 A2A 与其他 agent 协作，支持定时任务、变更监视与重要操作前的审批门。核心机制是凭证桥（bridge）：模型与沙箱均不持有任何密钥，bridge 是唯一出网通道，安全边界以代码而非提示词实现。支持 Anthropic 与任意 OpenAI 兼容自托管端点，含模型别名、重试、冷却与 fallback 链及用量记录。
+面向个人的自主 AI agent，通过 MCP 服务器读写邮件、日历、文件等服务，支持 A2A 与其他 agent 协作、定时任务、变更监视和重要操作的审批门。架构上将模型凭据集中在 bridge 容器，模型生成的代码只在没有外网的 sandbox 容器中运行，安全边界以代码实现。由 kernel、bridge、sandbox 等容器组成，用 Docker Compose 或 Kubernetes 部署，提供 CLI 和 Blazor Web UI 两种客户端。适用于希望 agent 全天候代办事务但不交出密钥的个人用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- bridge 集中持有全部凭证，模型与沙箱零密钥，唯一出网通道
-- 模型写的代码仅在与外网隔离的沙箱容器中运行
-- 模型别名 + 重试/限速/冷却/fallback 链与每日花费上限
-- Docker Compose/Kubernetes 部署，CLI 与 Blazor Web UI 双客户端
+- bridge 集中持有全部密钥，模型本身不接触凭据
+- 模型生成代码仅在无外网的 sandbox 容器中运行
+- 审批门、预算与沙盒以代码形式实现安全边界
+- 支持云端模型（Anthropic）与任意 OpenAI 兼容自托管端点，含模型别名、重试与 fallback 链
 
 ## 适用场景
 
-- 让 agent 全天候处理我的邮件、日历与文件操作
-- 通过 MCP 接入自己的服务并由 agent 执行定时与监视任务
-- 自托管 OpenAI 兼容模型驱动个人 agent，密钥不交给模型
+- 让 agent 全天候读写邮件、日历与文件并执行定时任务
+- 在密钥不出 bridge 的前提下让模型执行真实工作
+- 通过 CLI 或 Web UI 与 agent 对话、审批操作和管理日程
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: RockBot is a personal AI agent that works for you around the clock: it chats with you, reads
-> L16: - **The model never holds a credential.** A bridge holds every key (model providers, MCP
-> L24: The agent itself is small: a kernel (durable inbox, a serializer per session, one model loop), a
+> L14: It is built so that a capable model can do real work without being trusted with your secrets:
+> L26: reads and writes. It runs as a handful of containers with Docker Compose or on Kubernetes, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `bf6f68082921` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e508740b95be` · [字段定义](../../DATASET.md)*

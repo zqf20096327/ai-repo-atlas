@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Fangyuan025/Chaty) · [官网](https://chaty.ca) · 个人维护 · 中文 README
 
-**本地开源模型桌面应用：聊天、编程 agent、图像/音乐/语音一体化**
+**本地运行开源模型的桌面应用：聊天、编码代理、图像与音乐生成**
 
-一款在本地运行开源模型的桌面应用（macOS/Windows/Linux），集成六个功能：聊天、面向小模型的 coding agent、图像生成工作室、音乐生成工作室、本地文档问答与语音对话。模型格式支持 GGUF（llama.cpp，Metal/Vulkan）与 Apple Silicon 上的 MLX，应用内置 Hugging Face 模型商店。无账号、无云端、无遥测，数据全部保存在本地文件夹。编程 agent 支持工具调用格式适配、编辑校验、MCP 服务器扩展与五种权限模式。
+Chaty 是一个本地桌面应用，把磁盘上的开源模型组织成六个功能：聊天、编码代理、图像工作室、音乐工作室、基于自有文档的问答和语音对话。后端调用 llama.cpp（GGUF）与 Apple Silicon 上的 MLX，图像走 stable-diffusion.cpp，音乐走 audio.cpp，均在辅助进程中运行。内置模型商店可搜索 Hugging Face 并按内存提示可用文件。编码代理针对小模型的工具调用格式、编辑校验与错误拦截做了处理，提供五种权限模式与 MCP 扩展。覆盖 macOS、Windows、Linux，无账号、无云端、无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- GGUF（llama.cpp）与 MLX 双引擎原生支持，内置 Hugging Face 模型搜索与下载
-- 面向小模型的 coding agent：按模型训练格式适配工具调用、编辑实时校验、支持 MCP 服务器
-- 本地文档索引与检索问答，支持 PDF/Word/幻灯片等格式并标注引用出处
-- 文本生成图像（stable-diffusion.cpp）与文本生成音乐（audio.cpp）工作室
+- 六合一本地模型桌面应用：聊天、编码代理、图像、音乐、文档问答、语音
+- GGUF（llama.cpp，Metal/Vulkan）与 MLX 双引擎原生支持
+- 编码代理按各模型训练格式处理工具调用，编辑写入时校验，五种权限模式
+- 支持 MCP 服务器与 Markdown 技能扩展，可经 Agent Client Protocol 接入其他应用
 
 ## 适用场景
 
-- 在笔记本上离线运行本地模型完成聊天与文档问答
-- 用本地小模型驱动 coding agent 修改项目代码
-- 本地生成图像和音乐，无云端依赖
-- 通过语音与本地模型免提交互对话
+- 在笔记本上离线运行本地模型进行对话和写作
+- 用小模型在本地项目里执行代码修改与测试
+- 对本地 PDF/Word/幻灯片文档做检索问答与引用溯源
+- 本地生成图片和音乐并保留完整生成参数
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: on open models running entirely on your own Mac or PC. No account, no cloud, no telemetry.
+> L9: Chat, a coding agent, image and music studios, answers from your own documents, and a voice to talk to —
 > L27: - **One app, six jobs.** Chat, a coding agent, an image studio, a music studio, answers from your own documents, an
-> L29: - **GGUF and MLX, both native.** llama.cpp on Metal or Vulkan on every platform, MLX on Apple Silicon, and a model 
+> L50: A coding agent for the model you can actually run. Switch to **Code**, open a folder, describe the task. The agent 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d81a61cdbf94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `564f5964e1c5` · [字段定义](../../DATASET.md)*

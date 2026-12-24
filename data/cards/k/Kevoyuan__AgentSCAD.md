@@ -1,10 +1,10 @@
 # Kevoyuan/AgentSCAD
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
 
-**面向设计者的文本/图纸生成 OpenSCAD 的 AI CAD agent**
+**CAD agent：把自然语言与图纸转为经验证的 OpenSCAD/STEP 工件**
 
-开源 CAD agent：将自然语言描述或本地带尺寸的图纸导入，生成可编辑的 OpenSCAD、STL 网格与 PNG 预览，并支持本地编辑已有 STEP 实体。每次修改后重建几何并运行检查（尺寸、装配验证），失败时可请求自动修复（默认一次）。提供浏览器工作区与 CLI 两种形态，可通过 skills/MCP/SDK 供编码 agent 与 MCP 客户端调用。模型请求发往用户在 Settings 中配置的 provider；简单图元可本地运行，图纸生成与部分编辑需 vision 模型。
+开源 CAD agent，从自然语言描述或本地导入的尺寸图纸生成可编辑的 OpenSCAD 代码、STL 网格与 PNG 预览，并支持本地编辑已有 STEP 实体。核心机制：每次变更后本地重建几何并运行检查，通过 HLR 投影比对（drawing.diff）与双向 Boolean 求差证明验证结果，自动修复默认一次。提供浏览器工作区、CLI、SDK 与 MCP server（modeling/verification/cad-import 等profile），可从 coding agents 通过 skills 调用。运行依赖本地安装 OpenSCAD 与 Bun；托管 demo 不接受图纸/STEP 导入。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 自然语言与带尺寸图纸生成 OpenSCAD、STL 与 PNG，并支持 STEP 本地编辑
-- 几何检查与验证流程：尺寸校验、装配检查、一次自动修复尝试
-- CLI、MCP server（modeling/verification/agent/core 等档位）与 TypeScript SDK 多种接入方式
-- 内置功能装配基准（13 族 126 例）并提交外部 CADGenBench 评测
+- 自然语言/图纸→OpenSCAD→STL+PNG，参数化重编译无需再次调用模型
+- HLR 图纸 diff 与 Boolean 截面证明的几何验证机制
+- CLI、SDK、MCP server 与 coding-agent skills 多种接入方式
+- 离线 STEP 检查与英文编辑（默认关闭视觉回退）
 
 ## 适用场景
 
-- 用文字描述零件（如带孔安装板）直接生成可编辑的 OpenSCAD 模型
-- 导入带尺寸的图纸或 STEP 实体，用英文指令修改孔径、间距等参数
-- 将 CAD 工具通过 MCP/skills 提供给编码 agent 使用
-- 生成后运行几何检查并按报告修复模型
+- 从带尺寸的工程图纸重建可编辑的 STEP 实体
+- 用自然语言修改 STEP 实体的孔径、孔距等特征
+- 让 coding agent 通过 skills/MCP 调用 CAD 工具
+- 3D 打印前对网格做尺寸校验与装配检查
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  An open-source CAD agent that designs, verifies, and iterates.
 > L14: Describe a part or import a dimensioned drawing locally to generate editable OpenSCAD, an STL mesh and a PNG previe
+> L110: - **PNG, JPEG or WebP** — Choose a vision model, add a hint about units or views and select **Build from drawing**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `8c33d91a9b29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `af6aa417aa75` · [字段定义](../../DATASET.md)*

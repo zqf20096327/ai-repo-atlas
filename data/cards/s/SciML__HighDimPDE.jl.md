@@ -2,9 +2,9 @@
 
 ⭐ 90 · Julia · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
 
-**Julia 包：用深度学习（Deep BSDE/Feynman-Kac）解高维非线性 PDE**
+**用深度学习方法求解高维非线性 PDE 的 Julia 包**
 
-SciML 组织维护的 Julia 科学计算包，面向高维非局部、非线性偏微分方程的数值求解，采用 Deep BSDE 与 Feynman-Kac 等深度学习方法，避免维度灾难。用户在 Julia 中通过 Pkg.add 安装，参考文档与 test 目录上手；适用对象为科学计算与科学机器学习方向的研究者和开发者。README 附有 Boussange 等人 2022 年 arXiv 论文作为方法参考。
+HighDimPDE.jl 是一个 Julia 包，用于求解高维非局部、非线性偏微分方程（PDE），采用 Deep BSDE（深度倒向随机微分方程）与 Feynman-Kac 方法，声称避免维数灾难问题。求解对象为形如含积分项、梯度项与 Hessian 项的半线性方程，支持初值与边界条件、维数 d 较大的情形。通过 Julia 的 Pkg 包管理器安装，提供稳定版与开发版在线文档，起步示例见文档与 test 目录，并附 2022 年 arXiv 参考论文。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ SciML 组织维护的 Julia 科学计算包，面向高维非局部、非线性�
 
 ## 能力要点
 
-- 求解形式为非局部非线性积分-微分算子的高维 PDE
-- 提供 Deep BSDE 与 Feynman-Kac 深度学习方法
-- 通过 Julia Pkg 一键安装，自动下载依赖
-- 附 arXiv 方法论文（Boussange et al. 2022）
+- 基于 Deep BSDE 与 Feynman-Kac 方法的高维 PDE 求解
+- 支持非局部、非线性 PDE 及初值/边界条件
+- 通过 Julia Pkg 一行命令安装
+- 提供稳定版与开发版在线文档及参考论文
 
 ## 适用场景
 
-- 数值求解高维非线性 PDE（维度灾难场景）
-- 科学机器学习研究中验证深度 PDE 求解方法
-- 配合 Julia SciML 生态做偏微分方程建模
+- 求解维数较高的非线性 PDE 数值解
+- 基于深度学习逼近方法做微分方程数值实验
+- 配合 SciML 生态做科学机器学习研究
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:科学计算/科学机器学习
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 mid · 依据 README sha `9a09badc3f94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bafb84761f52` · [字段定义](../../DATASET.md)*

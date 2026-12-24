@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
-**自托管的 AI 代理长期记忆库，代理经 MCP 读写笔记**
+**给 AI Agent 的自托管记忆库：Markdown 笔记经 MCP 读写**
 
-Memora 将笔记以纯 Markdown 文件存放在 git 管理的文件夹中，AI 代理通过 MCP 的 89 个工具读写笔记、标签、图遍历、历史与 Kanban，用户在 Web UI 中浏览和治理；单个 Rust 二进制在 8400 端口同时提供 HTTP API、MCP、Web UI 与实时更新，状态存于内嵌 SQLite。内置笔记代理 Mnemo 可使用用户自备的 OpenAI/Anthropic/OpenAI 兼容 API key 进行问答与整理，无网页、shell 或彻底删除权限。每个代理可用作用域 API key 或 OAuth 独立授权与限制。
+自托管的 Agent 记忆库：笔记为纯 Markdown 文件，存放于 git 管理的文件夹，Agent 通过 MCP（89 个工具）读写，用户通过 Web UI 浏览、编辑与治理。单个 Rust 二进制在同端口提供 HTTP API、MCP 端点与 Web UI，状态存于内嵌 SQLite。内置笔记 Agent Mnemo，使用用户自己的 OpenAI/Anthropic/OpenAI 兼容 API key，无网页、shell 或彻底删除权限；每个 Agent 可配独立密钥、范围与隐私规则。通过 npm、Docker 或原生安装脚本部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Memora 将笔记以纯 Markdown 文件存放在 git 管理的文件夹中，AI �
 
 ## 能力要点
 
-- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史与导入导出
-- 笔记为带 [[wikilinks]] 的纯 Markdown，git 提交可 diff 与恢复
-- 内置代理 Mnemo 使用用户自备 API key，步骤可见且权限受限
-- 每代理 API key/OAuth、作用域与隐私规则做细粒度控制
+- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史、看板等
+- 笔记为 Markdown + [[wikilinks]]，git 提交可 diff 与恢复
+- Mnemo 笔记 Agent 支持子 Agent 并行与工具/隐私白名单
+- 单进程单端口承载 API、MCP、UI 与 WebSocket
 
 ## 适用场景
 
-- 让 Claude Code 等代理长期读写个人知识库
-- 自托管管理代理可访问的笔记与权限范围
-- 在浏览器中与笔记对话并查看代理每一步操作
+- 为多个 AI Agent 提供长期记忆与共享知识库
+- 在浏览器中与自己的笔记对话并让 Agent 整理笔记
+- 让 Agent 与人工编辑并存，外部改动可审计与恢复
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4757706a4ccb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b14f69cfe9f3` · [字段定义](../../DATASET.md)*

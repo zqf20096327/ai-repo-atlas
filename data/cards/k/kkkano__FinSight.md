@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
 
-**面向投资者与开发者的证据可溯源 AI 金融研究平台**
+**为投资者与研究者提供证据可溯源的 AI 金融研究工作台**
 
-以证据优先机制组织 AI 金融研究：单一原生 tool-calling 研究运行时协调主研究员与 7 个专家角色，所有引用、财务表格与图表绑定持久化的原始数据记录（RunData）并带整数引用编号；量化计算派发至隔离 Docker Python 容器，正式报告经只读事实校验（限 4 轮/90 秒）并保留版本化修订；另提供公开 US20 五日预测账本。技术栈为 FastAPI、React 19、PostgreSQL 16。明示不做组合管理、选股、回测与自动交易。
+FinSight AI 是一个多智能体金融研究平台：首席研究员 Agent 动态规划步骤，向 7 个专项角色（价格、技术面、基本面、新闻、宏观、风险、深度检索）并行分发任务。每条引用、财务表格与图表绑定原始数据记录并提供可点击引文；量化计算在 Docker 网络隔离沙箱中运行；报告经只读事实校验；预测记录以公开 US20 基准账本呈现。技术栈为 FastAPI、React 19、PostgreSQL 16（pgvector）。明示不支持组合管理、选股、回测与自动交易，输出不构成投资建议。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原生 tool-calling 循环 + 7 个声明式专家角色，支持一级并行委派
-- 图表/表格直接绑定真实数据句柄，量化计算在隔离容器中运行
-- 只读事实校验器与整数内联引用，修订保留版本历史
-- 公开 US20 预测账本按冻结评估协议记录每次预测结果
+- 原生工具调用循环驱动 7 个并行专家 Agent 的自主研究流程
+- 数据绑定 ECharts 图表与静态净化 SVG 示意图，支持 SVG/PNG/CSV 导出
+- 网络隔离 Docker Python 沙箱执行量化脚本
+- 只读事实校验、行内引文与公开 US20 五日预测账本
 
 ## 适用场景
 
-- 查询个股行情、财报与新闻并要求每条结论可溯源
-- 在隔离沙箱中运行确定性金融量化计算
-- 查阅公开预测账本核验历史预测准确度
+- 对个股做带引文溯源的多角度基本面与技术面研究
+- 实时查看行情仪表盘并发起一键 Ask AI 深度研究
+- 查询公开基准与个人预测的留痕记录
+- 自托管部署一套内部投研工具
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L26: **FinSight AI** takes a strict evidence-first approach: a single **native tool-calling research runtime** (`backend
-> L60: - **Native Multi-Role Research Runtime** — One native tool-calling loop (`backend/agent_runtime/loop.py`) shared by
-> L5: **Evidence-Backed AI Financial Research Platform**
+> L26: **FinSight AI** runs on a single **native tool-calling research runtime** where every quote, financial table, chart
+> L63: - **Autonomous Multi-Role Research** — A lead researcher plans steps dynamically and fans out parallel tasks across
+> L112: Requires **Python 3.11+**, **Node.js 24+**, **PostgreSQL 16 (`pgvector`)**, and any OpenAI-compatible LLM API.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `45d7ad37d519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `43fc660fab4e` · [字段定义](../../DATASET.md)*

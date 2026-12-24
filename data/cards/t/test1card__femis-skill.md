@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**给工程师与 AI agent 的 FEM/CAE 治理技能包**
+**面向工程师与 AI agent 的 FEM/CAE 治理技能包**
 
-以 SKILL.md 为路由的文本可移植 Agent Skill，指导 agent 完成材料分配、边界条件、建模选择与结果核验。按新装配体/修改模型/审查结果三种入口走五步流程：前置材料与 BC 表、烟囱测试与可视化检查点、5 项依赖结果前的检查、运行笔记与独立复审、DIAGNOSTIC/QUALIFIED 两态声明。附带 6 个零依赖 Python 标准库计算器（GCI 网格无关性等）、30 个领域参考文件、23 个冻结评测用例。自身不运行求解器，需配合外部 CLI/API/MCP。
+以 SKILL.md 加参考文档与零依赖 Python 脚本形式发布的 Agent Skill，用于在 FEM/CAE 仿真流程中约束 agent 行为：按新建装配、修改模型、审阅结果三类入口路由，执行求解前材料/边界条件核对、网格无关性 GCI 计算、单位与力平衡检查、DIAGNOSTIC/QUALIFIED 两态结论标注等五步验证。本身不运行求解器，需搭配 Ansys、Abaqus、OpenFOAM 等求解器的 CLI、API 或 MCP 服务使用。支持 OpenAI Codex、Claude Code 等多种 agent 宿主。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 6 个 stdlib 计算器（gci/yplus/units_check/rainflow/mac/hourglass_check），82 个测试函数 CI 覆盖
-- 30 个按需加载的领域与求解器 field-note 参考文件
-- GCI 计算器四态退出码：PASS=0 / INCONCLUSIVE=1 / REJECT=2 / WARN=3
-- SKILL.md 为纯 Markdown，兼容多类 agent host，仅 live_eval.py 需外部 SDK
+- 6 个 stdlib 工程计算器（gci.py、yplus.py、units_check.py 等）与 86 个测试函数
+- SKILL.md 按 3 类情境路由，5 步结果可信度检查与两态结论语言
+- 30 个按需加载的领域/求解器参考文档
+- 31 个冻结离线评测用例与中立 JSON 评分器
 
 ## 适用场景
 
-- 仿真结果的网格无关性与 V&V 核验
-- 让 AI agent 按流程做 FEM 模型设置与边界条件检查
-- 对求解器计算声明做 DIAGNOSTIC/QUALIFIED 分级管理
-- 无求解器环境下直接运行 GCI 计算器
+- 为有限元仿真报告做网格无关性 GCI 校验并给出 WARN/PASS 判定
+- 在 Ansys/CalculiX 等 agent 会话中强制执行求解前核对清单
+- 审阅既有仿真结果时区分 DIAGNOSTIC 与 QUALIFIED 结论
 
 ## 场景标签
 
- · 领域:工程仿真/CAE 知识与流程治理
+ · 领域:工程仿真/CAE 治理
 
 ## 证据(README 行号)
 
 > L1: # FEMis — A practical CAE playbook for engineers and AI coding agents
-> L5: > Start with a STEP assembly, a solver model, or existing results. **FEMis** (*FEM* + *Themis*, Θέμις)
-> L116: |`scripts/`|**6** stdlib engineering calculators (`gci.py`, `yplus.py`, `units_check.py`, `rainflow.py`, `mac.py`,
+> L20: `SKILL.md` routes the agent by situation (*new assembly*, *modifying an existing model*, or
+> L128: |`references/` (`references_index.json`)|**30** domain & solver field-note files loaded on demand (structural/nonl
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c30c12dac1a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7492cc5273f2` · [字段定义](../../DATASET.md)*

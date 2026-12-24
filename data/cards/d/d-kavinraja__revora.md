@@ -2,15 +2,15 @@
 
 ⭐ 140 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
-**自托管的 PR AI 代码审查平台：整仓索引后生成并核验评审意见**
+**自托管 AI 代码审查平台：先建全仓库索引再评审 PR**
 
-Revora 是 MIT 许可的开源自托管代码审查平台，面向需要 GitHub PR 自动评审的开发者/团队。核心机制：每次 PR 时克隆仓库，构建含 8 种代码图（import/call/module/file/API/config/DB/test）与 17 种仓库智能检测器的索引，检索 diff 相关文件并按 token 预算压缩成提示词，再调用用户自配的 LLM 生成发现；验证引擎对模型输出逐条对照代码复核，去幻觉、去重、按严重度排序后才发布到 PR。支持 BYOK 多提供商路由、本地 kLLM 推理、AI 聊天工作区与管理控制台。Docker Compose 或 no-Docker 启动器两种运行方式，默认本地 SQLite 存储。
+自托管的拉取请求 AI 审查平台：每次 PR 时克隆仓库、构建包含 8 类代码图与 17 个检测器的全仓库索引，检索与 diff 相关的文件并按 token 预算压缩进提示词后调用 LLM，再由验证引擎将每条发现与实际代码核对、去幻觉、去重、按严重度排序后才发布到 GitHub。采用 bring-your-own-key 模式，支持 Docker Compose 与免 Docker 启动器两种部署路径，数据默认存于本地 SQLite/JSON，PostgreSQL 与 Redis 为可选。另含临时/持久 AI 聊天工作台与 kLLM 本地推理管理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@ Revora 是 MIT 许可的开源自托管代码审查平台，面向需要 GitHub 
 
 ## 能力要点
 
-- 整仓索引：8 种代码图 + 17 类仓库智能分析，检索 diff 相关上下文
-- 验证引擎复核 AI 发现，去幻觉、去重、按严重度排序后发布
-- BYOK 多提供商：Gemini/OpenAI/Claude/DeepSeek/Groq/NVIDIA NIM/OpenRouter/Cohere/Mistral/xAI/Ollama 经 LiteLLM 路由，支持 OpenAI 兼容自定义 base_url
-- kLLM 本地推理为默认路径，kLLM Cloud 为可选中继
+- 全仓库索引：8 类代码图 + 17 个仓库智能检测器
+- 验证引擎在发布前逐条核对 AI 发现，不可解析的响应不产生 APPROVE
+- BYOK 经 LiteLLM 路由接入多家提供商，支持自定义 OpenAI 兼容 base_url
+- kLLM 本地推理与可选的 kLLM Cloud 中继池
 
 ## 适用场景
 
-- 给自己的 GitHub 仓库配置自动化 PR 代码审查
-- 本地模式下审查本地 checkout 的代码而不接入 GitHub
-- 自托管并保留全部数据，使用自己的 API key 与模型配置
+- 为自托管仓库的每个 PR 生成带仓库上下文的审查意见
+- 本地连接代码检出、不经过 GitHub 直接发起审查
+- 通过管理控制台统一管理多家 LLM 的 API 密钥、模型与路由
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Revora 是 MIT 许可的开源自托管代码审查平台，面向需要 GitHub 
 ## 证据(README 行号)
 
 > L3:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
-> L36: Revora is **self-hosted** and **bring-your-own-key**: you run the stack (Docker Compose or the
+> L29: Most AI review bots see only the diff. Revora is built around the idea that useful review
 > L65: - **Bring your own key** across Gemini, OpenAI, Claude, DeepSeek, Groq, NVIDIA NIM, OpenRouter, Cohere, Mistral, xA
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `6c617f41edc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0615df6b4200` · [字段定义](../../DATASET.md)*

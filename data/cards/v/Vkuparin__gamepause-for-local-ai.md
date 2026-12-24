@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Vkuparin/gamepause-for-local-ai) · 个人维护
 
-**Windows 托盘工具：游戏时暂停本地 AI 服务器释放显存**
+**游戏时自动卸载本地 AI 模型、释放显存的 Windows 托盘工具**
 
-面向在游戏 PC 上运行本地 AI 的 Windows 用户：检测到游戏启动时卸载/暂停 LM Studio、Ollama 等本地 AI 服务器的模型以释放 VRAM，游戏结束后恢复。主要启动器游戏自动识别，也可手动添加；提供 CLI 共享 hold 接口，图像生成器、渲染器等程序可请求暂停 AI 并等待显存释放。以 Setup.exe 或 Scoop 安装，本地运行无遥测；会话缓存不保留，暂停状态先写盘、崩溃后可恢复。
+面向在游戏 PC 上运行本地 AI 的 Windows 用户：检测游戏启动后自动让 LM Studio、Ollama 等本地服务器卸载模型以释放 VRAM，游戏结束后恢复加载。对不同服务器采用不同机制——部分通过 API 请求卸载并暂挂新请求，其他（如 llama.cpp、KoboldCpp）通过停止/重启进程实现。提供命名管道的共享 hold 接口，供图像生成器、渲染脚本等程序申请暂停 AI；支持 Scoop 安装，无遥测。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 游戏启动自动卸载模型、退出后自动恢复
-- 支持 LM Studio、Ollama、Hermes、Basalt，及 llama.cpp/KoboldCpp 进程级停启
-- CLI hold 接口供其他程序请求暂停并等待显存释放
-- 本地运行、无遥测，暂停状态写盘支持崩溃后恢复
+- 检测主流启动器游戏并自动暂停/恢复本地 AI 服务器
+- 支持 LM Studio、Ollama、Hermes、Basalt、llama.cpp、KoboldCpp
+- 共享 hold 接口（--hold-acquire/--hold-release）供任意程序释放 GPU
+- 崩溃后可从磁盘保存的状态恢复暂停内容
 
 ## 适用场景
 
-- 游戏 PC 上本地 LLM 与游戏抢显存时自动让位
-- 渲染/图像生成任务前临时腾出 GPU 显存
-- 统一管理多个本地 AI 服务器的暂停与恢复
+- 玩 3A 游戏前自动卸载本地 LLM 释放显存
+- 图像生成或视频渲染脚本在渲染期间临时腾出 GPU
+- 游戏结束后自动恢复 AI 服务器继续使用
 
 ## 场景标签
 
- · 领域:游戏/系统工具
+ · 领域:本地 AI 基础设施/系统工具
 
 ## 证据(README 行号)
 
 > L9: GamePause is a small Windows tray app for people who run local AI on their gaming PC. When a game starts, it unloads
-> L18: - **Basalt** 0.10 or later. GamePause asks the running server to unload and hold new requests, then releases it aft
+> L15: ## Works with
+> L35: Apps can also check whether AI is running or paused. They can only end their own pause, never yours or a game's, an
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a20b393e6af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0c649c4b2f64` · [字段定义](../../DATASET.md)*

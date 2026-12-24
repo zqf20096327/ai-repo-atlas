@@ -2,15 +2,15 @@
 
 ⭐ 104 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YZXBiz/copytrading) · [官网](https://github.com/YZXBiz/copytrading/releases) · 个人维护 · 中文 README
 
-**macOS 应用：将 Discord 交易信号按风控限制跟单到 Alpaca 账户**
+**macOS 跟单应用：将 Discord 交易信号按风控限制转入 Alpaca 账户**
 
-本地运行的 macOS 桌面应用（Electron+React 前端加 Python 引擎），读取 Discord 频道中交易者发布的股票指令，由用户选择的模型解析为具体订单，逐笔检查每账户的日亏损、单笔、单标的与总敞口限制后下单到 Alpaca。每笔买入以 lot 关联原帖可单独卖出，支持多 guru 并行跟多账户、跟进止损单、guru 战绩对比、CLI 与 MCP server 无窗口配置。含不自主下单的助手。开发者预览，未通过实盘验证，建议先用纸面账户。
+本地优先的 macOS 应用：读取 Discord 上交易者发布的股票指令，由所选模型逐条解析为精确订单，在下单前逐项检查单笔/单标的/总敞口/日亏损限制，再通过 Alpaca 账户执行。每笔买入以 lot 记录对应原帖，支持按 lot 卖出、跟随帖中止损、多 guru 对比（胜率/已实现收益）与多个账户并行跟单。桌面端为 Electron+React，监督一个本地 Python 引擎（数据存 SQLite），另提供 CLI、MCP server 与 Docker 化的无界面引擎。开发者预览阶段，建议先用 Alpaca paper 账户。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型解析帖子时要求每个代码、价格、比例均出现在原帖文本中，不得编造数字
-- 每账户独立风控限制，复制买入前逐单检查
-- CLI/MCP server 支持脚本与 agent 读取、暂停应用，交易动作需应用内批准
-- 密钥经 Keychain 加密存于本地，引擎与 broker 崩溃或休眠后对账
+- 模型解析帖文时要求每个代码/价格/份额都出现在原帖中，防止编造数字
+- 下单前的多层限额检查与人工审批对话框
+- 每笔持仓可溯源到原帖（lot 级卖出与同步）
+- CLI/MCP server 供脚本或编码 agent 读取与暂停应用
 
 ## 适用场景
 
-- 用自己的限额跟随 Discord 交易者的股票指令
-- 在多个 Alpaca 纸面/实盘账户并行跟多位交易者
-- 用脚本或 coding agent 通过 CLI 配置与控制跟单进程
+- 在 Alpaca paper 账户上跟随信任的 Discord 交易者并限制风险
+- 同时跟多个 guru，各自进独立账户并比较表现
+- 让编码 agent 通过 MCP 安全地查看与暂停跟单
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: CopyTrading is a macOS app that reads the stock calls traders post on Discord, turns each one into an exact order, 
+> L40: - **Posts become exact orders.** A model you choose reads each post, and every ticker, price, and fraction must app
 > L50: - **An assistant that cannot trade on its own.** ⌘J answers from your real posts and accounts. Anything that could 
-> L99: A desktop app (Electron and React) supervises one local Python engine. The engine owns every decision, keeps it in 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d8b96bea9303` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `20a532abc67a` · [字段定义](../../DATASET.md)*

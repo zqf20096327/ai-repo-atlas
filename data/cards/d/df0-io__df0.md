@@ -2,9 +2,9 @@
 
 ⭐ 119 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/df0-io/df0) · [官网](https://df0.io) · 个人维护
 
-**本地优先的 C++20 数据处理 SDK，供开发者构建可审计数据管道**
+**本地优先的 C++20 数据处理 SDK：解析、OCR、AI 步骤可嵌入管线**
 
-以 C++20 编写的可嵌入 SDK，不是独立服务或解析器：开发者将其编译进自己的应用，用 operator| 组合管道完成摄取、格式检测、解析、OCR、转换（过滤/翻译/分类/实体抽取/嵌入）与导出。默认本地运行，AI 步骤（llama.cpp 本地推理、可选 OpenAI/云 AI）以显式管道步骤集成，不隐式上传数据；DICOM 解析需另购商业库。
+可嵌入 C++20 应用的数据处理 SDK，提供可组合的管线构件：摄取文件/邮箱/归档/HTTP/JSON/XML/CSV，经格式检测、解析器、OCR 与文档元素抽取做结构化，再用过滤器、翻译、分类、实体抽取、情感分析、嵌入等变换，导出为文本/HTML/CSV 或通过 HTTP 输出。默认本地运行，OCR 支持 100+ 语言；本地 AI 通过可选的 llama.cpp 构建特性接入，云 AI（OpenAI）仅在显式添加管线步骤时调用。部分能力（如 DICOM 解析）为商业库，数据库/ERP 连接器在路线图中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 100+ 格式解析：PDF、Office 新旧格式、EML/PST、iWork、DICOM（商业库）、归档等
-- 图像 OCR 支持 100+ 种语言且支持单图多语言
-- 可选 llama.cpp 集成与本地 IBM Granite 4.0 1B 模型（CPU 推理）
-- 依赖注入审计器与 strict/relaxed 安全策略，强调确定性执行
+- operator| 组合管线，编译进宿主 C++20 应用
+- 支持 DOCX/PDF/PST/ZIP/iWork 等多格式解析与 100+ 语言 OCR
+- 本地 AI 经 llama.cpp 可选构建特性接入，云 AI 需显式管线步骤
+- 依赖注入审计器与 strict/relaxed 安全策略
 
 ## 适用场景
 
-- 将 PDF、邮件归档等脏数据规范化为可用于 RAG/嵌入的文档元素
-- 在受监管的本地环境中构建可审计的数据处理管道
-- 对不可信/畸形输入做格式检测与结构化解析而不崩溃宿主进程
+- 在本地离线环境中批量解析文档、邮箱与归档
+- 为 LLM 训练/嵌入/RAG 准备结构化语料
+- 合规审计场景下处理不可信输入并输出审计信息
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: DF-0 is an embeddable software development kit (SDK): a set of reusable C++ building blocks for building data-proces
+> L17: - **Transform** data with filters, translations, summaries, classification, entity extraction, sentiment analysis, 
 > L128: - **Llama.cpp Integration** (optional `local-ai-llama` feature): The SDK integrates seamlessly with llama.cpp, all
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `47c25d2ae594` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `88276e775962` · [字段定义](../../DATASET.md)*

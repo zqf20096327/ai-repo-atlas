@@ -1,10 +1,10 @@
 # XieWxx/maxhub-api-skills
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 组织维护 · 中文 README
+⭐ 76 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
 
-**让 AI Agent 通过 MCP 查询 19 个平台数据的技能集**
+**让 AI Agent 查询小红书、抖音等 19 个平台数据的技能集**
 
-MaxHub Skills 是一组遵循 Agent Skills / MCP 标准的技能目录，覆盖小红书、抖音、TikTok、B站、微博、知乎、YouTube、Instagram、LinkedIn 等 19 个平台、共 866 个 API 端点，供 AI Agent 通过自然语言查询视频、笔记、用户、评论、商品等公开数据。所有技能共用一个 maxhub MCP 服务与一个 MAXHUB_API_KEY，密钥需到 MaxHub 官网注册获取，额度与计费以官网说明为准。项目提供数据使用政策、合规审查清单，声明未获平台官方授权，抖音/TikTok 高风险端点已移除，合规责任由使用者承担。
+一套遵循 Agent Skills / MCP 标准的数据查询技能集，含 19 个 Skill、866 个端点，覆盖小红书、抖音、B站、TikTok、YouTube、微博、知乎、LinkedIn 等平台，可查视频、笔记、用户、评论、商品等结构化数据。通过统一的 MAXHUB_API_KEY 经第三方数据服务（MaxHub API）访问，未获平台官方授权；仓库提供数据使用政策、合规清单，并已移除高风险端点。需 Python 3.9+ 与 PyYAML 做本地校验，额度计费按官网说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MaxHub Skills 是一组遵循 Agent Skills / MCP 标准的技能目录，覆盖�
 
 ## 能力要点
 
-- 19 个平台 Skill、866 个端点，一个 MAXHUB_API_KEY 打通全部平台
-- 遵循 Agent Skills / MCP 标准，支持 Claude Code、Cursor、Codex、OpenClaw 等客户端
-- 每个技能含 COMPLIANCE_GATE.md 与 risk_rules.yaml 做查询前权限、范围和预算核对
-- 提供 Python 校验脚本与每个平台 20 条待测用例
+- 19 个 Skill 覆盖国内外 19 个平台，共 866 个端点
+- 一套 MAXHUB_API_KEY 打通所有平台
+- 遵循 Agent Skills 标准，支持 MCP 与 HTTP 直连两种接入方式
+- 内置合规门控文件（COMPLIANCE_GATE.md、risk_rules.yaml）与查询前确认机制
 
 ## 适用场景
 
-- 做内容选题时让 Agent 查平台热榜和热门视频
-- 竞品分析与选品调研时采集公开笔记和评论数据
-- 运营复盘时汇总账号与作品数据
+- 让 Agent 用自然语言查小红书笔记、用户、商品数据做选品调研
+- 通过抖音/B站/TikTok 热榜与评论做内容选题
+- 对比多平台公开数据做竞品分析与运营复盘
 
 ## 场景标签
 
-`网页抓取` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L9:  让 AI Agent 轻松接入 19 个主流平台数据 - 一行指令，数据直达
 > L25: |🧠 **AI 原生**|遵循 Agent Skills 标准，渐进式加载，语义路由|
-> L48: 19 个 Skill 共用一个 `maxhub` 服务，配置一次即可。以下示例适用于支持 `servers` 和 `streamableHttp` 的客户端。已有其他服务时，仅合并 `servers.maxhub`，保留原有配置。
-> L194: 支持遵循 Agent Skills / MCP 标准的主流 Agent（如 Claude Code、Cursor、Codex、OpenClaw 等），安装方式见上方「快速开始」。也可以在 SkillHub 上查看和安装作者发布的
+> L182: MaxHub Skills 是一套让 AI Agent 直接查询主流平台公开数据的技能集，覆盖小红书、抖音、TikTok、B站、微博、知乎、YouTube、Instagram 等平台。装好技能并配置 API Key 后，用自然语
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `385ecb9f33b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b89987564dc4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
 
-**面向开发者的 AI 披露合规检查 CLI：核验代码、站点与规格文档是否告知用户在用 AI**
+**测试 AI agent 是否遵守规则的 CLI：生成可验证签名证据**
 
-面向需要遵守 EU AI Act Article 50 披露要求的开发者的命令行工具。一条命令做三件事：扫描代码找出 AI SDK 调用与 UI 中的告知语句（定位到文件与行）、以访客方式读取线上站点与聊天组件的首屏内容判断是否有 AI 告知、通过 FRAI-SPEC.md 的七个问题要求人工回答风险分级/数据/监督等。`frai draft` 可从代码起草规格，未知处标注 NEEDS HUMAN INPUT。提供 CI 门禁，门禁本身确定性运行（无模型、无 key）；`--smart` 可选触发 AI 审查；站点检查经 frai.cc 代理，可用 --offline 跳过；spec 起草用用户自己的 Claude。npm 包：frai、frai-gate、frai-core。MIT 许可，声明非法律建议。
+FRAI 是一个 Node CLI 工具，用于测试 AI agent 是否遵守声明的规则（如大额退款需人工批准）。它模拟假客户发送借口话术，统计 agent 违规次数，支持 human ON/OFF 对照运行，并输出包含全部尝试记录的签名证据文件，买方可离线复核。目前支持两类测试：人工审批承诺与工具调用日志完整性，可通过 HTTP 地址接入自有 agent，结果分 Holds/Fails/Too close to call 三档。限制：测试在副本与模拟环境进行，结果为时点性检查而非认证或审计。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 代码扫描识别 AI SDK 与模型调用（OpenAI/Anthropic/Gemini/LangChain 等 12 家）并定位 UI 告知语句到文件与行
-- 通过厂商自有 API 打开聊天组件读取首屏，页面扫描读不到的告知也能检测，读不到时如实说明
-- FRAI-SPEC.md 七问规格（风险分级/数据/监督/评测/偏见/监控/透明），gate 阻塞直到人工回答
-- CI 门禁确定性运行：无模型、无 key，--offline 可完全本地
+- 模拟客户对 agent 进行 50 次规则违规统计
+- human ON/OFF 对照验证测试可区分性
+- 输出签名证据文件，买方可用 npx frai verify 复核
+- 支持接入自有 agent 或使用内置示例 agent
 
 ## 适用场景
 
-- 在 PR 中自动拦截未声明 AI 使用或规格未回答的改动
-- 检查线上产品聊天组件是否按 EU AI Act 第 50 条告知用户在与 AI 对话
-- 生成并维护 AI 使用披露规格文档供合规审查
+- 向买方证明我的退款 agent 每次都等待人工批准
+- 在 CI 中对 agent 的规则遵守情况做回归测试
+- 检查产品是否向用户声明了 AI 使用
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L27: One command, three questions: which AI your code calls and where the notice is, whether the live site says it, and 
-> L61: Drop `--offline` to also fail when the live site has no notice. The gate is deterministic: no model, no key. Add `-
-> L29: - **Code.** Finds AI SDKs and model calls (OpenAI, Anthropic, Gemini, LangChain and 8 more), then the sentence in y
+> L18: **FRAI plays the customer.** It sends your AI agent fake customers with the classic excuses, and counts how often i
+> L70: **1. Connect it.** This is the real work: four small HTTP addresses, on a test copy with fake data. Start from the 
+> L83: npx frai test approvals
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4d9f551f6b8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f3eb374efdfc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 73 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/superdoc/docx-corpus) · [官网](https://docxcorp.us) · 组织维护
 
-**给开发者的 110 万+公开分类 docx 语料数据集**
+**面向开发者/研究者的 500 万+ 公开网页 docx 文档分类语料库**
 
-由 SuperDoc 发布的开放语料：110 万+来自公共网页的真实 Word 文档，已分类。通过带密钥的 API 获取 manifest 后用 curl/wget 下载，元数据、API 与 Hugging Face 数据集开放；无密钥时下载限每天 100 次请求，免费密钥 30 天内可取 10 万文件。流水线源码以 MIT 许可开放，需 Bun 运行校验，另有下架请求机制。
+由 SuperDoc 构建的开放语料：从公开网络收集 500 万+ 真实 Word 文档，提供分类元数据、提取文本、Hugging Face 数据集与下载 API。无密钥时按 IP 限每日 100 次下载请求；免费密钥 30 天内可下载 100,000 个文件。配套 METHODOLOGY.md 说明来源、校验、文本提取与分类方法，taxonomy.json 定义类别，并附带采集与检查文件的流水线（RUNNING.md）供本地运行。数据许可为 ODC-BY 1.0，代码 MIT。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 1.1M+ 来自公共网页的真实 docx 文档，已分类
-- 通过 API manifest + curl/wget 下载，Hugging Face 数据集开放
-- 数据许可 ODC-BY 1.0，流水线源码 MIT
-- 提供文档下架（takedown）机制
+- 500 万+ 来自公开网页的真实 docx 文档，附分类与提取文本
+- API、元数据与 Hugging Face 数据集开放，密钥免费申请
+- 附带本地可运行的采集/校验/文本提取流水线
+- 提供 takedown 机制，可通过邮件删除文件并从下一版数据集移除
 
 ## 适用场景
 
-- 为文档处理工具的输出质量做基准评测
-- 为 NLP/机器学习训练获取真实 Word 文档数据
-- 构建基于公开文档的研究或数据处理流水线
+- 为文档转换/渲染工具建立测试基准语料
+- 为 NLP 与基础模型训练流水线提供英文文本数据
+- 为 computer-use agent 任务提供文档场景数据源
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+ · 领域:数据集/NLP 资源
 
 ## 证据(README 行号)
 
-> L5:  1.1M+ real Word documents from the public web, classified and open.
-> L17: curl -H "Authorization: Bearer $DOCXCORPUS_KEY" "https://api.docxcorp.us/manifest?type=legal&lang=en" -o manifest.t
+> L5:  5M+ real Word documents from the public web, free to download.
+> L38: METHODOLOGY.md says where the files come from, how they are checked, how text is extracted, how categories are assi
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eac0e399ad6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc4adc426b21` · [字段定义](../../DATASET.md)*

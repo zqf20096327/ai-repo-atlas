@@ -1,10 +1,10 @@
 # littlebearapps/outlook-assistant
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 组织维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 个人维护
 
-**Outlook 邮箱/日历/联系人 MCP server，供 AI 助手在会话中管理**
+**连接 AI 助手与 Outlook 邮箱/日历/联系人的 MCP server**
 
-通过 Model Context Protocol 连接 AI 助手与 Microsoft Outlook 账户，提供 22 个工具覆盖邮件搜索读取发送、草稿、日历事件管理、联系人 CRUD、分类、文件夹与收件规则、共享邮箱访问、会议室查找与邮箱设置。安全机制包括每工具 MCP 注解、发送前 dry-run 预览与会话速率限制、收件人白名单、OUTLOOK_READ_ONLY 只读模式，以及将邮件内容视为数据而非指令的服务器指令。支持 Outlook.com 个人账户与 Microsoft 365 工作/学校账户，个人账户的受限搜索使用最多 4 层渐进回退策略。
+通过 Model Context Protocol 将 AI 助手接入 Microsoft Outlook 账户，提供 22 个工具（由 55 个合并而来），覆盖邮件搜索/读取/发送/草稿、日历事件管理、联系人 CRUD、文件夹与收件规则、共享邮箱和会议室查询。安全机制包括工具级 MCP 注解、只读模式、发送限速、收件人白名单与 dry-run 预览。支持个人 Outlook.com 与工作/学校 Microsoft 365 账户，个人账户下 $search 受限时自动回退多种搜索策略。通过 npm 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 22 个 MCP 工具覆盖邮件、日历、联系人、规则、文件夹、设置
-- 发送前 dry-run、邮件提示、速率限制与收件人白名单等安全控制
-- 渐进式搜索：受限账户上最多 4 种策略自动回退并报告元数据
-- DKIM/SPF/DMARC 等原始邮件头取证访问
+- 22 个 MCP 工具覆盖邮件、日历、联系人、规则与设置
+- 安全控制：只读模式、dry-run、会话限速、收件人白名单
+- 渐进式搜索：$search 受限时最多 4 种策略自动回退
+- 邮件取证：DKIM/SPF/DMARC 原始头访问与 delta 增量同步
 
 ## 适用场景
 
-- 在对话中让 AI 助手搜索、总结并代写回复邮件
-- 用 AI 检查邮件头做钓鱼调查与合规审查
-- 通过 delta sync 让 agent 持续监控收件箱变化
-- 批量导出搜索结果为 EML/Markdown/JSON/CSV 等格式
+- 在对话中直接让 AI 助手搜索、总结并起草邮件回复
+- 通过 AI 客户端管理日历会议与联系人
+- 批量导出邮件线程用于归档或合规审查
+- 调查钓鱼邮件的原始投递链路
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
+> L5:  MCP server for Outlook email, calendar, and contacts — let your AI assistant manage your inbox directly from the co
 > L14: Outlook Assistant connects AI assistants to your Microsoft Outlook account through the Model Context Protocol. Ask 
-> L118: **Destructive action safeguards** — Every tool carries MCP annotations (`readOnlyHint`, `destructiveHint`, `idempo
+> L67: **22 tools total** — consolidated from 55 for optimal AI performance. See the Tools Reference for complete paramete
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d9dca71f7e1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c4d79a6fa246` · [字段定义](../../DATASET.md)*

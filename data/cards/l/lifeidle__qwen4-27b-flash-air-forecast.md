@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · 推送 2026-12-23 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
-**追踪未发布 Qwen4-27B/Flash/Air 发布线索与规格的情报清单**
+**追踪未发布 Qwen4-27B/Flash/Air 传闻与本地部署数据的情报页**
 
-以 GitHub Pages 发布的追踪型清单：按证据分级（🟢 一方 / 🟡 线索 / 🔴 传闻 / ⚫ 空白）汇总未发布的 Qwen4-27B、Flash、Air 三个层级的新闻时间线、预期规格、家族定位与本地部署台账，标注来源与发布状态复核渠道（HF/ModelScope/Model Studio 等）。明确不做数字外推，权重落地后切换为实测结果，面向关注本地部署的 LLM 用户。
+面向关注 Qwen4 未发布型号的本地部署用户，聚合公开渠道的发布线索、预期规格与本地部署记录。核心机制为证据分级（🟢一手 / 🟡线索 / 🔴传闻 / ⚫空白），对未发布型号不做数值外推；收录同档位开源对位模型（Muse Glimmer 1.5-30B、Mistral 5 Nano 95B）作为本地参照，并给出 Hugging Face、ModelScope 等监控来源清单。标注权重发布后将切换为实测数据；README 提示勿据预期做硬件采购决策。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 新闻时间线按证据分级标注（🟢/🟡/🔴/⚫），不做数字外推
-- 部署台账记录 24GB VRAM 设备的量化与内存实测配置
-- 发布复核渠道清单：HF、ModelScope、Model Studio、Qwen Code 等
-- 提供同档开源替代模型（Muse Glimmer 1.5-30B / Mistral 5 Nano 95B）参考数据
+- 对传闻按🟢/🟡/🔴/⚫四级标注证据等级
+- 按时间线记录 Qwen4 各档位发布进展与官方空白项
+- 提供 27B/Flash 槽位的开源对位模型及其量化、显存数据
+- 列出 5 个监控来源（HF/ModelScope/Model Studio/Qwen Code/博客）
 
 ## 适用场景
 
-- 等待 Qwen4 各层级权重发布时跟踪官方与泄露线索
-- 规划 24GB 显存设备上的本地量化部署方案
-- 寻找可先行上手的同档开源模型及其实测数据
+- 等 Qwen4 Flash 权重发布前先看开源对位模型跑本地推理
+- 跟踪 Qwen4 未发布档位的一手证据与传闻
+- 评估现有 24GB 显卡部署同档模型的显存需求
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:LLM 生态/信息聚合
 
 ## 证据(README 行号)
 
 > L3: > Tracking the latest public leads on the unreleased **Qwen4-27B / Flash / Air** tiers · switches to measured result
 > L14: > Both repos' `archive/` trees are preserved: Flash / Air at the repo root, 27B under `qwen4-27b/archive/`. Evidenc
-> L100: ## 🎯 Watch sources (real IDs and weights only appear here)
+> L103: ## 🎯 Watch sources (real IDs and weights only appear here)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5c8ad7be5373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c22aaa05907d` · [字段定义](../../DATASET.md)*

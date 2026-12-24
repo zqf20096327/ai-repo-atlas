@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
-**本地优先的 provider 无关编码 Agent 框架，CLI/TUI/IDE 多形态运行**
+**面向开发者的可插拔编码 Agent 框架，支持多模型接入与沙箱执行**
 
-用 Python 实现的编码 Agent 框架，核心是精简执行循环、类型化事件模型、沙箱化工具执行与可插拔传输层。同一 Agent 可通过 CLI、TUI、HTTP/SSE Web API 或嵌入代码运行，并通过 ACP 协议接入 Zed、VS Code 等编辑器。提供商可中途切换（/model），会话持久化为 JSONL，支持上下文压缩、子 Agent、三级自动发现的扩展系统与 MCP 工具接入。需 Python 3.12.2+，未发布到 PyPI，从 GitHub 安装。
+AAR 是一个 provider 无关的编码 Agent 框架，提供细核心循环、类型化事件模型、沙箱化工具执行、可插拔传输层与扩展 API。支持 CLI、TUI、HTTP/SSE web API 与 ACP 编辑器集成（Zed、VSCode）多种运行模式；可在 Anthropic、OpenAI、Gemini、Ollama 或任意 OpenAI 兼容端点间切换并保留会话历史。内置审批门控、路径限制与命令拒绝清单，会话以 JSONL 持久化并支持子 Agent、上下文压缩与成本跟踪。需 Python 3.12.2+，未发布到 PyPI，需从 GitHub 安装。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 提供商无关：Anthropic、OpenAI、Ollama、Gemini 及 OpenAI 兼容端点可切换，会话内 /model 热切换
-- 多运行形态：CLI、TUI、HTTP/SSE Web API、ACP（Zed/VS Code）与代码嵌入
-- 子 Agent 机制：继承父级沙箱与审批回调，能力上限不超过父级
-- 三级自动发现的扩展系统与五个第一方扩展（权限门、路径保护、git 检查点等）
+- CLI/TUI/web API/ACP 四种运行模式，支持 Zed 与 VSCode 集成
+- 运行时可切换 provider（Anthropic/OpenAI/Ollama/Gemini）并保留会话历史
+- 沙箱化工具执行、审批门控与 WSL 隔离沙箱模式
+- 可插拔扩展系统与三级自动发现机制
 
 ## 适用场景
 
-- 在 Zed 或 VS Code 里通过 ACP 接入编码 Agent
-- 用本地 Ollama 模型跑全离线、无遥测的 Agent 会话
-- 在 CI 中用 aar run 执行一次性自动化任务
-- 编写 Python 扩展注册自定义工具与 slash 命令
+- 在终端或编辑器中通过 Agent 执行编码任务
+- 需要本地模型（Ollama）运行且数据不出机器的场景
+- 通过扩展 API 注册自定义工具与 slash 命令
+- 用子 Agent 将大体积独立任务从主对话上下文中剥离
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+ · 领域:开发工具/AI Agent 框架
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d8dfaaa039cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `317752d782d8` · [字段定义](../../DATASET.md)*

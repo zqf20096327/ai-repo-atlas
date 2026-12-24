@@ -1,10 +1,10 @@
 # yw0nam/YUI
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护 · 中文 README
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
-**把已有 AI agent 变成桌面 VRM 伴侣的桌面应用**
+**把已有 LLM agent 变成桌面 VRM 桌宠伴侣的应用**
 
-YUI 本身不含模型，定位为桌面 VRM 形象层：它感知消息、空闲、窗口切换等事件并转发给你已运行的 agent（OpenClaw、Hermes Agent 或任何 Chat Completions 端点），由后者决定说什么，YUI 负责表情、口型、动作与语音呈现。支持最多四个角色共享桌面、插件/技能扩展、TTS 与语音识别配置、主动搭话频率控制。无遥测，本地明文存储密钥；仅支持 Apple Silicon Mac 与 Windows x64，采用 PolyForm Noncommercial 许可。
+YUI 是一款桌面透明叠加层应用，为用户已运行的 agent（OpenClaw、Hermes Agent）或任意 Chat Completions 兼容端点提供 VRM 角色形象：在窗口上行走、跟随光标、以表情/口型/语音呈现 agent 回复，支持主动搭话、最多 4 个角色同台、插件与技能扩展、TTS/STT 语音接线。本体不含模型，需外部 brain；工具调用能力依赖模型质量（README 自述 GPT-OSS-120B/Gemma-4-26B 下部分功能可靠性较低）。支持 macOS（Apple Silicon）与 Windows x64 安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ YUI 本身不含模型，定位为桌面 VRM 形象层：它感知消息、空�
 
 ## 能力要点
 
-- 透明置顶的 VRM 桌面形象：走动、爬窗沿、被抛落时落地
-- 通过 WebSocket 接入 OpenClaw/Hermes Agent，或手填任意 OpenAI 兼容端点
-- 每条回复由 brain 选择表情、手势与语调，口型随语音同步
-- 插件/技能扩展与最多四角色共享一次对话
+- VRM 桌宠行为：窗口边缘行走、跳跃、跌落与物理落地
+- 接入 OpenClaw/Hermes Agent 或任意 OpenAI 兼容端点作为 brain
+- TTS（Irodori/OpenAI/Fish Audio）与 STT（兼容端点/Groq）语音支持
+- 插件/技能系统与多角色同屏对话
 
 ## 适用场景
 
-- 给已在运行的 agent 一个桌面形象与语音交互
-- 同时与多个 VRM 角色对话并让它们互相转达消息
-- 让 agent 主动汇报后台任务进展并配合表情动作
+- 给已有的 coding agent 配一个桌面形象并语音对话
+- 桌面环境里用 VRM 角色接收提醒与主动问候
+- 导入自己的 VRM 模型和 Tavern Card 建立角色
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L22: YUI connects to two kinds of backend: an agent over the `websocket` protocol (OpenClaw or Hermes Agent), or any ser
 > L80: YUI is the body, and the model or agent you connect is the brain. YUI notices what happens, such as a message from 
-> L82: YUI ships no model of its own, so pick the brain by what it can do. Her settings, your Threads, terminals and plugi
+> L88: YUI supports OpenClaw and Hermes Agent today. Another agent can join by implementing the WebSocket contract (every 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `89ab113e2b14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `49c3c790990d` · [字段定义](../../DATASET.md)*

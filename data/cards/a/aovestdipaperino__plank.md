@@ -4,7 +4,7 @@
 
 **面向本地与远程模型的 Rust 终端编码 agent**
 
-基于 ds4_agent 的 C 参考实现逐功能移植的 Rust 编码 agent，提供 Ratatui 全屏 TUI、终端 REPL 和一次性 headless 三种交互形态，内置 shell、文件读写编辑、web 等工具，支持 MCP 与持久会话。v8 仅支持 macOS（Metal），Qwen4、Gemma 4、Flint、Inkling 四个模型家族在自带 Rust 引擎上本地推理，也可接入任意 OpenAI 兼容或 Anthropic 端点。通过 Homebrew 双通道（stable/beta）分发，另提供预编译二进制与源码构建。
+基于 ds4 C 参考实现逐功能移植的交互式编码 agent，提供 Ratatui 全屏 TUI、普通终端 REPL 与一次性 headless 模式，内置 shell、文件读写编辑、web 等工具，支持 MCP 与持久会话。模型侧：Qwen4、Gemma 4、Flint、Inkling 通过自带 Rust 引擎在 Metal 上本地推理，也可接 OpenAI 兼容或 Anthropic 端点。v8 仅支持 macOS，提供 Homebrew 安装与预编译二进制；其他平台从源码构建不被 CI 测试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Ratatui 全屏 TUI：markdown 渲染、语法高亮、可点击底栏、/toks 实时速度图
-- 检查点与 /resume 恢复时跳过重新 prefill（快照引擎 KV）
-- agent 子代理工具与跨引擎子代理定义（~/.plank/agents/*.md）
-- 模型下载可断点续传，引擎菜单按本机 RAM/磁盘标记不可运行项
+- Qwen4/Gemma 4/Flint/Inkling 四个模型家族走自带 Rust 推理引擎（Metal）
+- Ratatui TUI：markdown 渲染、思考时可输入、/toks 速度图、/btw 侧问、检查点与 KV 即时恢复
+- agent 子代理工具，子代理定义可指定引擎且仅含 API key 变量名
+- 内置模型下载管理：可续传、按机器能力置灰不可用引擎、后台下载
 
 ## 适用场景
 
-- 在自有 Mac 硬件上运行本地编码模型进行代码修改
-- 通过 CLI/headless 模式在脚本中运行一次性 agent 任务
-- 接入 OpenAI 兼容或 Anthropic 远程端点做交互式编码
+- 在自己的 Mac 上用本地模型跑终端编码 agent
+- 通过 OpenAI 兼容或 Anthropic 端点使用托管模型编码
+- 在长会话中用检查点/回滚避免重复 prefill
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L13: Plank is an interactive coding agent with a Ratatui TUI, a plain terminal REPL, a one-shot headless mode, and a set
 > L15: > **macOS only in v8.** Qwen4, Gemma 4, Flint and Inkling run on plank's own Rust engines, on Metal; no engine comp
+> L51: - **Every engine is Rust:** the default features build Qwen4 (`crates/qwen4-engine`, whose Metal kernels are vendor
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e687a9a8eb30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c589aaa8d8cf` · [字段定义](../../DATASET.md)*

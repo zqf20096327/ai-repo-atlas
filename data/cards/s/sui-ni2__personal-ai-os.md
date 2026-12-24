@@ -2,9 +2,9 @@
 
 ⭐ 56 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
 
-**隐私优先、供应商中立的个人 AI 工作台（聊天/记忆/工具审计/MCP）**
+**隐私优先、可换模型供应商的本地个人 AI 工作台**
 
-本地优先的个人 AI 工作台：项目、上下文、经审核的记忆、工具与可审计执行归属于工作区而非单一模型供应商，可更换 AI 服务而项目状态留在用户手中。含 Next.js 前端（Chat/Memory/Repository/Projects/Settings）、FastAPI + SQLite 后端、SSE 执行协议、允许清单式 MCP 网关、移动 PWA 与 GPT Live 实时语音（WebRTC，密钥不落浏览器）。社区版本地运行；云账户与计费功能未上线。
+本地优先的 workspace：项目、上下文、经审核的记忆、工具与可审计执行都归属工作区而非单一模型供应商，用户可在不迁移项目状态的情况下更换 AI 服务。技术栈为 Next.js 前端 + FastAPI 后端 + SQLite 持久化，支持 SSE 流式协议、带白名单的 MCP 网关与 stdio/HTTP 连接器、可安装的手机 PWA。社区版本地运行；云端托管账号与计费尚未开放。无供应商配置时应用仍可安全启动并做密钥脱敏，聊天功能需自行配置供应商凭据。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 远程适配器与默认关闭的本地 Ollama 适配器共用一个流式接口
-- 允许清单式 MCP 网关，支持 HTTP 与固定别名 stdio 连接器
-- SSE 执行协议（tool_start/tool_result/audit），执行痕迹可审计且不暴露私密思维链
-- 无 API key 也能安全启动的零成本 Docker Compose 路径
+- OpenAI/Anthropic/Grok/Ollama 统一流式适配器，含超时、取消、限流归一化
+- 带 HTTP 出口白名单的 MCP 网关与固定 argv 的 stdio 连接器
+- SSE 执行协议（tool_start/tool_result 等事件）与重启安全的会话历史
+- 无 API key 的零成本 Docker 启动路径与密钥脱敏验证
 
 ## 适用场景
 
-- 在本地自托管一个不绑定单一供应商的个人 AI 聊天与项目工作区
-- 为项目维护经审核的长期记忆与可审计的工具执行记录
-- 通过 MCP 网关接入自定义工具服务器
-- 在手机上以 PWA 形式安装访问自己的 AI 工作台
+- 在本地自托管一个可审计工具执行的个人 AI 工作台
+- 在多个模型供应商之间切换而不迁移项目状态
+- 通过 Ollama 本地模型做不产生计费调用的离线测试
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `语音 Agent` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L8: **Personal AI OS is a local-first, provider-neutral workspace for long-running AI work.**
-> L22: Follow 5-minute evaluation after installation/startup to create a Project, use **Projects → Control** for Task/Deci
-> L69: - OpenAI, Anthropic, and optional local Ollama adapters behind one streaming interface, with timeout,
+> L69: - OpenAI, Anthropic, Grok (xAI), and optional local Ollama adapters behind one streaming interface, with timeout,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3077fa5bf975` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fef17791b005` · [字段定义](../../DATASET.md)*

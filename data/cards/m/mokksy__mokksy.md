@@ -2,9 +2,9 @@
 
 ⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
-**为开发者提供 LLM/Agent API 的本地 mock 服务器测试方案**
+**面向 LLM 与 agent 客户端测试的本地 mock HTTP 服务器**
 
-Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock HTTP 服务器，用于测试 LLM 与 Agent 客户端。核心是一个独立的 Rust 二进制 mock 引擎，通过 admin API 注册 stub，被测的真实 provider SDK 直接与其对话；提供 Java、Kotlin（多平台）、TypeScript、Python 客户端与 pytest 插件，支持测试隔离 scope、请求日志/请求校验（journal）与 plain HTTP stub。支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP 六类 API；服务器以 jar 内嵌二进制、Homebrew、Releases 归档或 cargo 源码构建等方式分发。
+Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock HTTP 服务器，用于测试调用 LLM 与 agent API 的客户端代码：一个独立的 Rust 二进制提供 mock 端点，Java/Kotlin/TypeScript/Python 薄客户端通过管理 API 注册 stub，被测的真实 provider SDK 直接访问 mock 端点。支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP 的 chat、流式、工具调用与 embeddings 端点，提供请求日志、测试隔离 scope、请求断言与 stub 校验。管理 API 无鉴权，仅限可信网络使用；请求体默认上限 2 MiB。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@ Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock HTTP 服务器，用�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 独立 Rust 二进制 mock 引擎，支持真实 SSE/NDJSON 流式响应
-- Java/Kotlin/TypeScript/Python 四种客户端，Python 含 pytest 插件
-- 支持测试隔离 scope 与请求日志、matchCount/requests 校验
-- 支持 OpenAI、Anthropic、Gemini、Ollama、A2A、MCP
+- 单个 Rust 二进制服务器 + 四语言（Java/Kotlin/TS/Python）客户端注册 stub
+- 支持 OpenAI/Anthropic/Gemini/Ollama/A2A/MCP 六类 API 的流式 mock
+- 请求日志记录每次请求的匹配 stub 与原因，支持 matchCount/requests 断言
+- scope 机制实现测试间 stub 与请求日志隔离
 
 ## 适用场景
 
-- 本地测试 LangChain4j 等客户端的 OpenAI/Gemini 集成
-- 为 LLM/Agent 集成编写含流式输出的单元测试
-- 用 plain HTTP stub 测试非 LLM 的 HTTP 端点
+- 本地测试应用的 OpenAI/Anthropic SDK 集成而不调用真实 API
+- 为 LangChain4j 等 LLM 客户端代码编写流式响应的单元测试
+- mock A2A/MCP 协议端点验证 agent 间交互逻辑
+- 模拟错误响应与截断 JSON 做负向测试
 
 ## 场景标签
 
- · 领域:开发测试工具/LLM 基础设施
+ · 领域:开发者工具/软件测试
 
 ## 证据(README 行号)
 
 > L19: Mokksy is a mock HTTP server with true response streaming and Server-Sent Events (SSE),
 > L20: built for testing LLM and agent clients where WireMock-style mocks fall short. One standalone Rust binary serves
-> L49: The mock engine is a single standalone Rust binary, `mokksy`. Tests in any language
+> L27: ## Supported APIs
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2f6779e69001` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cd113f90a683` · [字段定义](../../DATASET.md)*

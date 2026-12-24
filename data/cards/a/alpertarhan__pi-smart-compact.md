@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
-**Pi Coding Agent 的上下文压缩扩展：跨长会话保留决策与待办**
+**Pi Coding Agent 的有状态上下文压缩扩展：跨长会话追踪决策与未完成工作**
 
-面向 Pi Coding Agent 的扩展包，将长时间编码会话中的决策、已完成的修复与未完成工作压缩为供下一轮使用的工作集，并为条目分配稳定 ID、用代码规则校验模型提议的变更。清理过程本地运行、不调用模型；压缩按上下文占用（默认 80%）与冷却时间触发，渲染时适配目标模型的 token 预算。需要 Pi 1.6.1+ 与 Node.js 22.19+，另提供 Session 导航与 Memory 记忆两个可选包。
+面向 Pi Coding Agent 的扩展包，将长会话中的代码、命令与对话压缩为包含约束、已完成项、未完成项与下一步的工作集；Block 引擎为规则、决策与问题分配跨压缩的稳定 ID，并用代码核对模型提议的证据，仅当引用消息支持时才将声明归入 Done。本地清理以标记替换旧工具输出，可用 smart_context 搜索归档原文。默认在上下文达 80% 且空闲时触发压缩，提供 undo 备份恢复。可选 Session 导航与 Memory 项目记忆包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Block 引擎为决策/规则/问题分配稳定 ID 并对照引用消息校验
-- 本地清理不调用模型，可用 smart_context 搜索归档工具输出并读取原文
-- 自动压缩阈值 80% 上下文占用，10 分钟冷却；支持 undo 备份恢复
-- 提供 Session 锚点导航与 Memory 项目记忆两个独立可选包
+- Block 引擎为决策与问题分配稳定 ID 并核验证据归属
+- 本地清理替换旧工具输出为标记，不调用模型，可搜索归档原文
+- 上下文达 80% 且空闲时自动触发压缩，10 分钟冷却限制
+- undo 备份可在新会话恢复压缩前对话
 
 ## 适用场景
 
-- 长编码会话中让 agent 保留已定决策与未完成事项
-- 压缩后需要检索归档的工具输出原文作为证据
-- 在新会话间进行带上下文的 handoff 交接
+- 长编码会话中保留决策记录与未完成事项，压缩后继续工作
+- 需要回溯压缩前的工具输出证据时按字面搜索归档
+- 多分支会话中通过 anchor/pivot 回到里程碑并交接上下文
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: **The context compiler for Pi Coding Agent.**
+> L29: pi install npm:pi-smart-compact
 > L9: Smart Compact compiles hours of code, commands and conversation into a
-> L28: pi install npm:pi-smart-compact
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fb817be49197` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e0fd118f1fa` · [字段定义](../../DATASET.md)*

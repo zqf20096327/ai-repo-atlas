@@ -2,9 +2,9 @@
 
 ⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
-**自托管的 AI 社媒排程与内容生成工具**
+**自托管 AI 社媒排程器：生成帖子/视频/图片并统一日历发布**
 
-开源社交媒体排程器：在 ChatGPT、Claude 或内置 Postory Agent 中生成帖子、图片、短视频与轮播图，统一日历上排期发布到 TikTok、Instagram、YouTube、X、LinkedIn 等 12 个平台。支持自带 AI（API key、订阅通道或 Ollama 本地模型），通过 MCP、n8n、REST API 与 webhook 接入现有流水线，Docker Compose 一键自托管，亦可选用 Postory Cloud 做发布与存储同步。AGPL-3.0 许可。
+开源社交媒体排程与 AI 内容生成工具：在 ChatGPT、Claude 或 Postory Agent 中生成帖子、图片与短视频，排入统一日历并定时发布到 12 个平台。支持三种接入方式：OpenRouter/Gemini API key、经 Claude Code/Codex/Grok 等订阅使用、本地模型（Ollama）。提供 MCP 端点、REST API、webhooks 与 n8n 集成以便接入流水线。Docker Compose 自托管，AGPL-3.0；自带 Cloud 仅用于发布与存储同步。需在各平台创建开发者应用获取密钥，部分平台要求公网 https 地址。每周发送安装量遥测，可通过环境变量关闭。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 统一日历管理多个 agent 与手动创建的帖子，含发布时段、队列与拖拽排期
-- 支持三种 AI 接入方式：API key（OpenRouter/Gemini）、订阅通道（Claude Code/Codex 等）、Ollama 本地模型
-- 提供 MCP 端点、REST API、webhook 与 n8n 集成
-- 12 个社交平台的官方开发者应用接入指南（含审核状态说明）
+- 统一日历排程发布到 12 个社交平台
+- 三种 AI 接入：API key、订阅（Claude Code/Codex 等）、Ollama 本地模型
+- MCP 端点、REST API、webhooks 与 n8n 集成
+- 生成短视频、产品图与轮播图
 
 ## 适用场景
 
-- 为一个日历统一排期发布多平台社交内容
-- 用自有 AI 订阅或本地模型生成帖子、图片与短视频
-- 通过 n8n/MCP 把社媒发布接入自动化流水线
+- 自托管管理多平台社媒账号的定时发布
+- 用 AI 批量生成帖子、广告视频和轮播图
+- 通过 n8n/MCP 把发帖接入自动化工作流
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`工作流自动化` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0c5a29c520cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `129854e94d1c` · [字段定义](../../DATASET.md)*

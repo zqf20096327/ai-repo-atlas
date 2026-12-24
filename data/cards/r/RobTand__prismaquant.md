@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
-**面向 LLM 的混合精度量化工具：在未分叉 vLLM 上原生服务压缩权重**
+**混合精度 LLM 量化工具链：为模型分配 FP4/FP8/BF16**
 
-PrismaQuant 提供 LLM 混合精度量化流程，以 PACT v2 速率-失真分配在 FP4、FP8 与 BF16 之间为每个 Linear 与 MoE 栈选择格式与码率，替代人工逐层精度启发式。输出 compressed-tensors 容器在未分叉 vLLM 上原生服务，另提供 PQX/UTQ trellis 通道（尚未接入 main 导出注册表）与 Tessera 前代通道。求解由 Rust 引擎 pact-solve-rs 完成，发布前以 held-out 完整词表 vLLM KL 验证。提供 Rust 求解/I/O 引擎与 Bazel/BuildBuddy CI；GGUF 容器已弃用。
+PrismaQuant 提供 LLM 混合精度量化流程，用 PACT v2 速率-失真分配替代逐层手工精度启发式：以生产渲染 KL 敏感度探针、精确线字节与 GPU 常驻内存普查为约束，由 Rust 求解器 pact-solve-rs 做多约束优化，发布前经 held-out vLLM KL 门控。输出 compressed-tensors 容器可在未分叉 vLLM 上原生服务，另含 PQX/UTQ trellis 格式通道。提供 vLLM 插件、Rust 引擎与 Bazel CI，面向需要量化服务大模型的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ PrismaQuant 提供 LLM 混合精度量化流程，以 PACT v2 速率-失真分�
 
 ## 能力要点
 
-- PACT v2 五阶段 fail-closed 流程做全局精度分配（格式/码率/激活契约）
-- 输出 compressed-tensors 容器在未分叉 vLLM 上原生运行 NVFP4/FP8/BF16
-- Rust 求解器 pact-solve-rs 基于精确整数字节数与实时 VRAM 普查求解
-- 25 个已发布模型覆盖 Qwen/LFM/GLM/DeepSeek 等架构 profile
+- PACT v2 五阶段混合精度分配，Rust 求解器 pact-solve-rs 做精确多约束优化
+- compressed-tensors 容器在未分叉 vLLM 上原生服务 NVFP4/FP8/BF16
+- PQX/UTQ trellis 格式经 vllm-pqx 插件支持 CUDA 与 ROCm，14 档速率
+- Hugging Face 已发布 25 个量化模型，含 Qwen/Gemma/DeepSeek 等架构 profile
 
 ## 适用场景
 
-- 将大模型量化为 FP8/NVFP4/BF16 混合精度并在 vLLM 上直接服务
-- 在显存受限环境下为 MoE 模型做逐栈精度预算分配
-- 为支持的模型架构生成可在未分叉 vLLM 加载的量化工件
+- 把自有大模型量化为混合精度后在 vLLM 上部署服务
+- 在显存受限设备上按平台层级选择 W4A4/W8A8/W16A16 格式组合
+- 查找已发布的 Qwen/MoE 等架构量化检查点直接使用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ PrismaQuant 提供 LLM 混合精度量化流程，以 PACT v2 速率-失真分�
 ## 证据(README 行号)
 
 > L3: **Mixed-precision LLM quantization (PQ) with PACT v2 rate-distortion allocation — serving `compressed-tensors` nativ
+> L38: **PQX** (`--quantization pqx`) is PrismaQuant's unrotated trellis wire container (`pqx-1.0`) and out-of-tree vLLM p
 > L60: Mixed-precision quantization has two orthogonal parts: **local rounding** (given a fixed format, how to encode one 
-> L79: |**`compressed-tensors`**|Production (`main`)|Stock unforked vLLM (`--quantization compressed-tensors`)|Native `NVF
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c822a069386c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `083a3ab2a818` · [字段定义](../../DATASET.md)*

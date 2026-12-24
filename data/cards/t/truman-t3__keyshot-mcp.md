@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/truman-t3/keyshot-mcp) · 个人维护 · 中文 README
 
-**让 AI Agent 通过 MCP 无头脚本控制 KeyShot 渲染**
+**让 AI Agent 通过 MCP 控制本地 KeyShot 完成产品渲染**
 
-面向 KeyShot 用户的 MCP 服务器：AI Agent 通过 19 个工具操作本机已保存的场景副本，包括检查场景、调整材质与相机、嵌入 PNG 预览、批量/队列渲染与导入模型，最终输出 PNG 与 .bip。工作流为检查→预览→确认→渲染，原始场景不覆盖。限制：仅处理已保存场景而非实时 GUI 控制；需本机已安装授权版 KeyShot 且无头脚本支持；仅测试 Windows 11 + KeyShot 14.1；KeyShot 软件与许可不含在内。
+一个 TypeScript 编写的 MCP 服务器，通过 KeyShot 无头脚本（keyshot_headless.exe）在本地驱动 KeyShot Studio：提供 28 个工具，覆盖模型导入、材质与 CMF 预设应用、相机与环境调整、场景副本保存、预览渲染、批量渲染与渲染队列。渲染在本机完成，输出目录默认受环境变量约束，文件默认防覆盖。需要 Node.js 20+、一个 MCP 客户端和持有许可证的本地 KeyShot 安装，README 标注在 Windows 11 + KeyShot 14.1 上测试。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 19 个 MCP 工具覆盖材质、相机、环境、导入、保存与渲染
-- 预览先行流程：keyshot_preview_render 返回嵌入 PNG 后再正式出图
-- 批量渲染所有相机与多场景渲染队列
-- 附带 MCP Prompt、Resource 与 Agent Skill 辅助配置与诊断
+- 提供 28 个 MCP 工具，覆盖导入、材质、相机、环境与渲染全流程
+- 渲染在本地 KeyShot 完成，输出目录默认限制且文件默认防覆盖
+- 预览先行工作流：材质/机位改动先出预览，确认后再出图
+- 支持场景指纹同步，保存后同步最新 .bip 并跳过重复渲染
 
 ## 适用场景
 
-- 让 Agent 按描述替换产品材质并先看预览再出图
-- 批量渲染一个场景的所有已保存相机
-- 在 KeyShot 中保存场景后让 Agent 同步最新 .bip 并继续调整
-- 不渲染仅导入模型、摆好相机并保存场景副本
+- 工业设计/产品设计流程中让 Agent 代为调整材质并出渲染图
+- 对同一对象批量对比多种材质与多个机位的成品效果
+- 在 KeyShot 中保存场景后继续让 Agent 同步并预览副本
 
 ## 场景标签
 
- · 领域:设计/3D渲染工具集成
+ · 领域:3D 渲染/设计工具链
 
 ## 证据(README 行号)
 
-> L33: > **Saved scenes, not realtime GUI control.** KeyShot MCP runs headless on the same
-> L99: **Requirements:** Node.js 20+, an MCP-compatible client, and a locally installed,
-> L264: |Diagnose and review / 诊断与检查|`keyshot_status`, `keyshot_inspect_scene`, `keyshot_preview_render`, `keyshot_sync_sa
+> L3:  Product rendering in KeyShot, guided by your AI agent.
+> L15:  28 MCP tools
+> L77: You'll need Node.js 20+, an MCP client and a licensed local installation of KeyShot
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `14de13bc0fc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d6844949293a` · [字段定义](../../DATASET.md)*

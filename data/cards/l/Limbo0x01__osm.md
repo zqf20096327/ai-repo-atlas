@@ -2,9 +2,9 @@
 
 ⭐ 96 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
-**给漏洞赏金/渗透测试/CTF 用户的终端 AI 代理**
+**面向赏金猎人/渗透测试者的终端 AI 安全代理**
 
-纯 Go 编写的终端 AI 安全代理：用户给定授权范围内的目标，代理自主运行 shell 命令、发 HTTP 请求、读写文件、后台跑扫描并读取结果继续推进。每条命令在 bubblewrap 沙箱内运行，越界主机请求被防火墙拦截；flag 只有在命令真实输出中出现才算证明。内置 87 类漏洞 playbook，可从成功经验保存 lesson 供后续运行加载。支持 API 模型与本地模型（llama.cpp/Ollama/LM Studio/vLLM），通过 MCP 接入 Burp、IDA 等工具。仅支持 Linux，需 Go 1.22+ 构建安装。
+运行于终端的自主安全代理：给它授权范围内的目标，它自己执行侦察、Web 测试与 CTF 任务，运行真实 shell 命令、HTTP 请求并读写文件。每条命令在 bubblewrap 沙箱中运行（文件只读、限定写入目录、网络仅限 scope 内主机），按四档权限模式控制执行，flag 只有在命令真实输出中出现才算证明。支持 87 类漏洞 playbook、从成功战果中沉淀 lesson、通过 MCP 接入 Burp/IDA 等工具，并可搭配任意云端或本地模型。仅支持 Linux，需 Go 1.22+ 构建安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每条命令经 bubblewrap 沙箱运行，作用域外主机被拦截
-- flag 仅当命令真实输出包含时才判定为 proven
-- 内置 87 类漏洞/CTF playbook，可从成功运行保存 lessons
-- 通过 MCP 接入 Burp、IDA 等外部工具
+- 每条命令经 bubblewrap 沙箱执行，scope 外主机在运行前被拦截
+- 支持任意模型：Claude/GPT/Gemini/OpenRouter 或本地 llama.cpp/Ollama/vLLM
+- flag 证明机制：只在命令真实输出包含 flag 时计为 proven
+- 内置 87 类漏洞 playbook，并从已证明的战果中学习 lesson
 
 ## 适用场景
 
-- 在漏洞赏金项目授权范围内自动做侦察与 Web 测试
-- 打 CTF 时让代理自动找并证明 flag
-- 用两个测试账号验证 IDOR 等访问控制漏洞
+- 在授权的 bug bounty 范围内自动执行侦察与漏洞测试
+- CTF 练习中让代理自主寻找并证明 flag
+- 搭配本地模型离线跑安全任务
+- 生成基于证据的漏洞报告（/report、/writeup）
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: A security agent for your terminal. Give it a target that's in scope and it does the work itself: recon, web
-> L35: - **Proof, not claims.** A flag counts only when a command's real output contains it: ✓ proven, ✗ not.
-> L97: - **Linux.** The sandbox is bubblewrap, which is Linux-only.
+> L12: sandbox, and it works with any model: Claude, GPT, Gemini, OpenRouter, or one running on your own machine.
+> L104: - **A model that can call tools**: an API key for a hosted model, or a model server on your machine (see below).
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c1dbd62aef67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a64ce6d7ae48` · [字段定义](../../DATASET.md)*

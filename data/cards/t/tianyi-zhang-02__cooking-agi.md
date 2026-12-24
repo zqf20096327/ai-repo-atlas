@@ -1,10 +1,10 @@
 # tianyi-zhang-02/cooking-agi
 
-⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 组织维护 · 中文 README
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tianyi-zhang-02/cooking-agi) · [官网](https://tianyi-zhang-02.github.io/cooking-agi/) · 个人维护 · 中文 README
 
-**面向 ML/LLM 学习者的中英双语免费学习笔记站**
+**双语 ML/LLM 学习笔记站：Core 75 学习路径与图解**
 
-一个关于机器学习与大语言模型的双语学习笔记网站：内容覆盖 Transformer 架构、BERT、CLIP 多模态、训练基础、深度强化学习、post-training、LLM-as-a-Judge、推理、检索、Agents、AI 基础设施与生产级 ML 系统等主题，配有逐步推导图示、手工计算示例与编码练习。免费阅读、无需注册，进度保存在浏览器中。本地以 Python 3.12 构建静态站点运行，另提供 Node.js CLI 将笔记接入 claude/codex 编码助手辅助查阅。
+一个以静态站点形式发布的机器学习与大语言模型双语笔记项目：按 15 个板块组织 75 篇核心笔记，覆盖 Transformer 架构、训练与后训练、推理与检索、Agent 与系统设计等主题，附带逐步图示、代码示例与面试自检问题。阅读免费、无注册，阅读进度存于浏览器并可导出备份。内容采用 CC BY 4.0、代码采用 MIT 许可；社区通过 issue 与 PR 参与，提交前有本地检查脚本。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 中英双语文本，配有逐步图示与手工推导示例
-- 本地检索：node setup.mjs 接入 claude/codex 助手查笔记
-- 社区协作模式：issue 反馈、PR、区域评审与贡献者页面
-- 支持本地构建站点（_site/）与本地服务（--serve）
+- Core 75：15 个板块、75 篇按序编排的核心笔记
+- 英文/中文双语版本，免费阅读无需注册
+- 提供 Transformer 手推、逐 token 图解与代码练习
+- 支持将笔记检索接入 Claude/Codex 等命令行助手
 
 ## 适用场景
 
-- 为算法面试准备：讲解 Q、K、V 并按角色选题自测
-- 从零入门 ML：训练小模型观察权重变化对误差的影响
-- 按学习路线深入某个主题（如 Transformer 架构数学）
-- 编码时通过本地检索在 AI 助手中查笔记出处
+- 按 Core 75 路径系统学习机器学习与大语言模型
+- 准备 ML/LLM 岗位面试的自检与复习
+- 查阅 Transformer、RLHF 等专题的图解讲解
 
 ## 场景标签
 
@@ -38,10 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Bilingual notes on ML and language models.** Work out a gradient by hand or follow a token through a Transformer.
-> L30: - **How models work:** Transformer walkthrough · BERT · CLIP and multimodal learning
-> L34: - **Building and running models:** From formulas to code · An ML system in production · Inside the runtime · System
-> L69: To look things up while you code, clone this repo and run `node services/notes/setup.mjs claude` or `node services/
+> L3: **Bilingual notes on ML and language models.** Read the whole field once with Core 75, or work out a gradient by han
+> L17: |The whole field, in order|Core 75: 75 notes in 15 sections, from a first prediction to the frontier. Your progress
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `14fd2f13fb5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `35384babd76d` · [字段定义](../../DATASET.md)*

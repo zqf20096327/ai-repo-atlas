@@ -2,15 +2,15 @@
 
 ⭐ 50 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sentencizer/sentencizer) · [官网](https://gosbd.pages.dev/) · 组织维护
 
-**Go 语言的规则式句子切分库，服务 RAG 预处理**
+**Go 语言的规则式句子切分库，面向 RAG 构建者**
 
-受 pySBD 与 pragmatic_segmenter 启发的 Go 原生句界消歧库，按规则将文本切分为句子且不改动原文，开箱即用无需模型或外部依赖。提供语言特定标点配置与文本清洗（处理异常换行、目录、URL/HTML 标签、无空格分隔句等，Clean 移植自 pySBD）。定位为 Go 生态下构建 RAG 系统的关键预处理组件，目前支持中文、英文、希伯来语、日语、立陶宛语、俄语，其余语言列入计划，社区贡献中。MIT 许可，附带在线 Playground。
+用 Go 编写的句子边界消歧（sentence splitting）库，思路移植自 pySBD 与 pragmatic_segmenter，采用规则方法、开箱即用，无需外部模型。提供句子切分、无损切分、按语言配置标点规则，以及清理噪声文本的 Clean 功能（处理不规则换行、目录、URL、HTML 标签等）。支持长引号内允许切分的可配置选项。经 go get 安装，MIT 许可；语言支持表中标注中/英/日/俄等 6 种语言已支持，其余为 Planned。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 规则式句界消歧，开箱即用，无需模型或外部依赖
-- 非破坏性切分：保留原文内容不变
-- sentencizer.Clean() 文本清洗（异常换行、目录、URL/HTML、无空格分隔句）
-- 语言特定标点配置，当前支持 zh/en/he/ja/lt/ru 六种语言
+- 规则式句子切分，开箱即用，不依赖外部模型
+- 无损切分：不修改原文内容
+- Text Cleaning：处理换行、目录、URL、HTML 标签等噪声
+- 按语言配置标点规则，支持 6 种语言并寻求社区扩展
 
 ## 适用场景
 
-- Go 项目中为 RAG 管道做句子级切分预处理
-- 清洗带噪声的原始文本后再做检索或切句
-- 为不同语言的标点规则做句子边界消歧
+- 在 Go 中构建 RAG 系统时做文本预处理与句子切分
+- NLP 流水线中的句子边界检测环节
+- 清理含 URL、HTML 标签或不规则换行的噪声文本
 
 ## 场景标签
 
- · 领域:NLP/文本处理工具库
+ · 领域:自然语言处理/文本预处理
 
 ## 证据(README 行号)
 
 > L7: Sentencizer is a library for segmenting text into sentences, designed to make it easier to build Retrieval Augmented
-> L86: Sentence splitting is a crucial step in the preprocessing pipeline of Natural Language Processing (NLP) tasks, espe
-> L88: While libraries like pragmatic_segmenter and pySBD are known for their high accuracy and efficiency in sentence spl
+> L95: Sentence splitting is a crucial step in the preprocessing pipeline of Natural Language Processing (NLP) tasks, espe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `52f86ce133c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `028cc1f8e077` · [字段定义](../../DATASET.md)*

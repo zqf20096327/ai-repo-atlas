@@ -2,9 +2,9 @@
 
 ⭐ 87 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
-**Claude Code 插件：以产品问题驱动功能的规划、构建与测试**
+**面向开发者的 Claude Code 插件：以问答驱动功能规划、构建与测试**
 
-一个 Claude Code 插件：先提出产品层面的问题再推导技术方案，将功能按故事规划、构建并测试。核心机制包括写入门（在未开通道前 Claude 的 Write/Edit 文件工具被拦截，代码保持只读）、决策卡与设计令牌记忆、Taste Engine（把批准的样式沉淀为 design tokens 并在后续构建中校验）、QA 自动归档缺陷、Notebook 跨会话项目记忆。通过 Claude Code 插件市场安装，仅作用于已用 craft 初始化的项目。
+Craft 是一个 Claude Code 插件，通过向用户提问产品层面的问题来整理技术方案，按故事（story）规划、构建并测试功能。代码库默认只读，Claude 的 Write/Edit 工具被门控，需通过计划中的故事、调查的修复、实时微调或已批准的一次性改动打开通道；Shell 命令不受门控。包含写入门控、决策记忆、Taste Engine（设计 token 自动沉淀）、QA 分析、Mockup 漏斗、Annotate 页面标注与跨会话 Notebook 记忆等命令。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Write Gate：批准前代码库只读，Claude 的文件编辑工具被拦截
-- Taste Engine：将批准的设计沉淀为 design tokens，每次构建前自动校验
-- Mockup Funnel 与 Annotate：在运行中的页面上打点评论并实时看到改动
-- Notebook：想法/待办/笔记三类带日期的项目记忆，跨会话保留
+- Write Gate：代码默认只读，Write/Edit 工具需经批准通道才可写入
+- Taste Engine：将用户批准的风格沉淀为设计 token 并在后续构建中自动检查
+- /craft:annotate 在运行页面标注，改动先落在页面上、确认后才写入代码
+- Notebook 跨会话保留想法/待办/事实并按日期追踪
 
 ## 适用场景
 
-- 在不放手写权限的前提下让 AI 规划并实现新功能
-- 在浏览器里对运行中的页面打点评论并迭代视觉效果
-- 把设计决策与偏好积累为团队可复用的设计令牌
-- 跨会话记录想法与待办并自动关联到相关任务
+- 在 Claude Code 中以故事为单位规划和实现新功能
+- 在浏览器中直接标注运行页面并让改动生效后回写代码
+- 让 AI 助手基于项目源码回答使用问题（guide agent）
 
 ## 场景标签
 
@@ -39,6 +38,7 @@
 ## 证据(README 行号)
 
 > L25: Craft is a Claude Code plugin that asks you the product questions and works out the technical ones. Features get pl
+> L29: ### Install in about a minute
 > L34: claude plugin marketplace add drobins25/craft
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5ca64c5402c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2257f76b4c49` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kaiser-data/free-llm-proxy-router) · 个人维护
 
-**把各家免费 LLM 额度聚合成一个 OpenAI 兼容本地端点的 Go 代理**
+**将多个免费 LLM 额度聚合为单一 OpenAI 兼容本地端点的 Go 代理**
 
-单个静态 Go 二进制，本地运行于 localhost:8080/v1，将 Groq、Gemini、Cerebras、OpenRouter、Mistral、NVIDIA 等 15 家官方免费层聚合为一个 OpenAI 兼容端点。通过每周扫描各提供商模型 API 自动发现约 420 个免费模型，按策略（coding/speed/long_context 等）排序后逐个回退；能解读 429/404/401/5xx 等上游错误并按各自语义做冷却、换 key、换模型，客户端始终看到正常 200。二进制约 9 MB、空闲内存约 11 MiB，提供 armv6/armv7/arm64/riscv64 等预编译包，可在 Pi Zero 上运行；全部失败时返回 503 与 Retry-After。
+单个静态 Go 二进制，把用户持有的各家免费 LLM 额度统一暴露为 localhost 上的 OpenAI 兼容端点。启动时扫描各 provider 模型 API 自动发现免费模型（每周重建目录），请求按策略排序后沿回退链调用；针对 429/404/401/5xx 等错误分别执行冷却、换 key、换模型，客户端只见正常 200。仅支持官方免费 API key，不做 OAuth 或会话复用；全部上游失败时返回 503 而非伪造回答。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动发现 15 家提供商约 420 个免费模型，目录每周重建
-- 按错误语义回退：429 等待重置时间、404 冷却一小时、坏 key 换下一个
-- 提供 model:auto、策略路由与 SSE 流式透传
-- 静态单二进制，支持 Pi Zero（armv6）与 RISC-V 等小板
+- 自动扫描 14 家 provider 的模型 API，内置约 390 个免费模型目录，每周重建
+- 按错误类型回退：429 等待重置时间、404 模型冷却一小时、坏 key 自动换下一个 key
+- 单个约 9 MB 静态二进制，无运行时无数据库，空闲内存约 11 MiB
+- 支持 model=auto、策略名（coding/speed/long_context）或指定模型，SSE 流式透传
 
 ## 适用场景
 
-- 让依赖免费 LLM 层的脚本或 coding agent 在限流时自动切换继续工作
-- 在 Pi Zero 等小板旁为本地 agent 提供一个稳定的模型端点
-- GUI 工具（Continue/Cline/Open WebUI 等）通过 OpenAI 兼容接入多免费模型
+- 让依赖单一免费额度的脚本或 agent 在限流后自动切换到其他免费模型
+- 在树莓派等低配板子上为本地 agent 提供统一的模型 API 端点
+- 给 Continue/Cline 等 GUI 工具配置一个聚合多个免费额度的 OpenAI 兼容 provider
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **One Go binary turns every free LLM tier you have into a single OpenAI-compatible endpoint.**
-> L70: 1. **Your tool** sends a normal OpenAI chat request, with `model` set to `auto`, a strategy (`coding`, `speed`, `lo
+> L43: |**Fallback that reads the error**|A `429` waits out the provider's own reset time, a `404` retires the model for a
+> L58: This proxy does that once, locally, for every tool you use.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `921276bb0edf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `82cbbbb41f3f` · [字段定义](../../DATASET.md)*

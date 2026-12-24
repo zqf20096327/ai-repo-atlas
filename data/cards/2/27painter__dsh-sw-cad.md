@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
-**让 AI agent 驱动 AutoCAD/SolidWorks 出图并做交付核验的插件**
+**让 AI agent 驱动 AutoCAD/SolidWorks 出图并做交付校验的 MCP 插件**
 
-一个面向 dsh/Codex/Antigravity 的插件，封装两个 MCP server（AutoCAD 260 工具、SolidWorks 72 工具，均来自上游并固定版本）与两个技能，使 agent 能绘制 ISO 图纸、建模并导出 STEP。自研部分是 `deliver` 交付核验命令：离线读取 DXF/DWG/PDF/STEP 与评审报告，并按公差、材料、表面处理的数值表做半交付校验，不合格则非零退出。仅支持 Windows COM 路径，安装有 npm、插件市场、源码等五条路线。
+面向 dsh、Codex 与 Antigravity 的插件包，通过两个 MCP server（AutoCAD 260 工具、SolidWorks 72 工具）和两个 skill，使 agent 能在 ISO 图纸上绘图、建模零件并导出 STEP。核心机制是 `deliver` 命令：离线读取磁盘上的 DXF/DWG/PDF/STEP 与审查报告，输出可核查的 pass/fail 判定；另有半交付模式将公差、材料、表面处理对照标准表校验。上游 MCP server 以 PyPI 包和固定 commit 克隆方式获取，本仓库不自带上游代码。仅支持 Windows 与 COM。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 两个 MCP server：AutoCAD 260 工具、SolidWorks 72 工具
-- deliver 命令离线核验交付物并输出 pass/fail 判定
-- 半交付模式按公差/材料/Ra 数值表拒绝越界值
-- 五条安装路线，支持任意标准 stdio MCP 客户端接入
+- 两个 MCP server + 两个 skill + `deliver` 交付校验命令的组合
+- deliver 离线读取文件核验，不启动 CAD，凭证据而非报告 status 出判定
+- 提供 Codex、Antigravity、dsh 插件、npm 全局、源码五种安装路线
+- 自建 autocad-mcp-pro skill：图层纪律、ISO 7200 标题栏、真实尺寸实体
 
 ## 适用场景
 
-- 用自然语言让 agent 在 AutoCAD 画图并导出 PDF
-- 在 SolidWorks 中由 agent 建模法兰并导出 STEP
-- 交付前核验图纸与 PDF 是否真实落在磁盘上
-- 按标准数值表核验他人交付的配合与材料标注
+- 让 AI agent 在 AutoCAD 中按描述绘图并导出 PDF
+- 让 agent 在 SolidWorks 中建模法兰并导出 STEP
+- 交付前离线核查图纸/模型文件是否符合标准表数值
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: A dsh / Codex / Antigravity plugin that lets an agent drive **AutoCAD and SolidWorks** for real: draw on an ISO she
-> L33: |Codex plugin shell|`.codex-plugin/plugin.json`, `.mcp.json`, two lazy skills, and a read-only `SessionStart` prefl
 > L152: dsh, Codex, and Antigravity are not required. Both are ordinary stdio MCP servers, so any client that takes an
+> L35: |`deliver` checker & value table|Offline verification for DXF/DWG/PDF/STEP/review reports and the half-delivery val
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `90519be822af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `49405f2e2a49` · [字段定义](../../DATASET.md)*

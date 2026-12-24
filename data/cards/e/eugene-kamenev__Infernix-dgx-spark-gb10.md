@@ -2,9 +2,9 @@
 
 ⭐ 82 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
-**在 DGX Spark (GB10) 上运行 Qwen 模型的单 GPU 推理引擎**
+**在 DGX Spark（GB10）等单 GPU 上本地运行 Qwen 模型的推理引擎**
 
-从零编写的 C++20/CUDA 单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存，aarch64 Linux）重调内核；提供 OpenAI/Anthropic 风格 HTTP 服务、视觉多模态、投机解码、LoRA 运行时加载、混合前缀缓存与 7 种 KV 量化格式。面向在 DGX Spark 或 RTX 5090 上本地部署 Qwen 系列模型的用户。需在 Ubuntu 24.04 aarch64 + CUDA 13.0 下从源码编译，仅支持单设备运行。
+基于 C++20/CUDA 从头实现的单 GPU 推理引擎，针对 NVIDIA DGX Spark（GB10，sm_121a，128 GB 统一内存，aarch64 Linux）调优，源码基于 Infernix 与 NInfer。提供 OpenAI/Anthropic 风格 HTTP 服务端点（含流式、工具调用恢复、JSON Schema/GBNF 约束解码）、多模态视觉输入、投机解码（MTP、DFlash2、n-gram）、运行时 Hugging Face PEFT LoRA 加载、混合前缀缓存与多种量化 KV 格式。仅支持单设备运行；模型工件需从 Hugging Face 仓库获取；文档标注仍在编写中。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic HTTP 服务（chat/completions、responses、messages 端点）带流式与受限解码
-- 投机解码：MTP、DFlash2 草稿模型、n-gram 拷贝草稿
-- 运行时加载 Hugging Face PEFT LoRA 适配器（--lora/--lora-scale）
-- 内容寻址 64-token 前缀缓存 + 7 种 KV cache 格式（bf16/fp8/int8/nvfp4 等）
+- OpenAI/Anthropic 风格 HTTP 服务：流式、工具调用、JSON Schema/regex/GBNF 约束解码
+- 投机解码：MTP、DFlash2 配套草稿模型、n-gram 复制草稿
+- 运行时加载 Hugging Face PEFT LoRA（--lora/--lora-scale）
+- 提供 Qwen3.8-Flash-Next、Qwen4-35B-A3B、NemoChonk-Nano-95B 等预转换工件与启动预设脚本
 
 ## 适用场景
 
-- 在 DGX Spark 上本地部署并服务 Qwen3.8/Qwen4 模型
-- 通过兼容 OpenAI 的 HTTP API 为应用提供本地推理
-- 加载 LoRA 适配器修复多语言输出问题
-- 在单张 RTX 5090 上构建运行同一引擎
+- 在 DGX Spark 上以 OpenAI 兼容 API 本地部署 Qwen 系列模型
+- 单 GPU 环境下运行多模态与 MoE 模型并控制 KV 量化格式
+- 加载 LoRA 适配器修复多语言生成中的汉字泄漏问题
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `672a0a0c8bcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `38aadae5e1f0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/silent-rs/Tiangong) · 个人维护 · 中文 README
 
-**个人 AI Agent 桌面终端：插件化宿主让 Agent 操作你的电脑**
+**面向个人用户的桌面 AI Agent 终端，可操作桌面应用与网页**
 
-基于 Rust 与 Tauri 的个人智能终端，桌面应用为核心形态，另提供 CLI 与 Server 无界面入口。主程序负责会话与 ReAct 循环、模型接入、插件运行时、沙箱与权限，以及 Bot 托管等外部接入。能力以官方插件形式提供：文件/命令/终端、嵌入式浏览器、Computer Use 桌面操控、持久 Subagent 协作、长期记忆、Cron 定时与 Webhook 触发；用户也可在对话中自建 WASM/TypeScript/纯 UI 插件。面向个人日常工作流（资料整理、网页操作、自动化、远程协作），重要数据保存在本地，执行受操作系统级沙箱约束。
+基于 Rust、Tauri 和 silent 构建的个人智能终端，主程序负责 ReAct 循环、模型接入、插件运行时、权限与沙箱，并提供 CLI 与 Server 无界面入口。官方插件覆盖文件读写、命令执行、嵌入式浏览器、桌面操控（Computer Use）、长期记忆、Subagent 多智能体协作、定时触发与插件自建。桌面端通过繁星动态 UI 引擎让插件在宿主允许的任意位置插入或叠加界面；支持飞书、微信、QQ Bot 远程控制与手机 H5 远程访问。Computer Use 在 macOS 与 Windows 完整可用，Linux 仅支持控件树读取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Computer Use 插件让 Agent 通过截图注入与系统级键鼠合成操作原生桌面应用
-- 繁星（Stars）动态 UI 引擎支持插件在宿主允许的任意位置插入、替换或叠加界面
-- 持久 Subagent 多智能体协作：独立身份、记忆与三种 Workspace 写入策略
-- 沙箱按平台实现（macOS Seatbelt/Linux bubblewrap/Windows AppContainer），受保护进程可信启动
+- Computer Use 插件让 Agent 截图观察并用键鼠/无障碍控件树操作原生桌面应用（macOS/Windows）
+- 繁星（Stars）动态 UI 引擎：插件可在宿主允许的任意位置插入、替换或叠加界面
+- 多形态插件系统（纯 UI / TypeScript / Node sidecar / WASM）与独立签名发布
+- 独立 Sandbox Launcher：macOS Seatbelt / Linux bubblewrap / Windows AppContainer 系统级沙箱
 
 ## 适用场景
 
-- 让 Agent 代为操作微信、飞书、系统设置等桌面应用完成任务
-- Agent 与用户共用同一浏览器页面，处理需登录态的后台与表单填写
-- 通过飞书/微信/QQ Bot 在移动端远程控制家中电脑上的天工
-- 用 Cron 定时或 Webhook 触发驱动 Agent 执行周期性任务
+- 让 Agent 代我操作微信、飞书、系统设置等桌面应用
+- 用嵌入式浏览器完成需要登录态的后台操作、表单填写与资料检索
+- 通过定时任务与 Webhook 让 Agent 按计划自动执行并推送结果到 IM
+- 用 Subagent 做资料搜集、代码实现、测试验证等长期协作任务
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: > 以插件为核心的个人 AI Agent 宿主。插件为 Agent 提供工具，也能借助繁星（Stars） 动态扩展你与 Agent 协作的界面。
 > L9: 天工是一个基于 Rust、Tauri 和 silent 构建的个人智能终端，以桌面应用为核心形态，同时提供 CLI 与 Server 等无界面运行方式接入脚本、服务或外部消息通道。主程序负责会话与 ReAct 循环、模型接入、插件运
-> L90: 天工面向的不只是编程，而是资料整理、研究分析、内容创作、网页操作、日常自动化和远程协作等广泛场景。能力通过插件持续扩展，模型可以自由配置，重要数据保存在本地，执行过程由明确的权限和沙箱边界约束。
+> L11: 官方插件覆盖了日常工作所需的主要能力：读写文件、执行命令和终端、操作嵌入式浏览器、唤起并操控桌面应用、长期记忆、持久 Subagent 协作、定时与触发等。插件同时可以向 Agent 声明工具、向用户贡献界面，让人与 Agent 
+> L15: 模型接入由主程序提供：适配 DeepSeek 的上下文缓存机制和 V4 新版接口（`deepseek-v4-pro` / `deepseek-v4-flash`），支持思考模式分档、结构化与文本协议双通道工具调用解析以及流式 KV
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fb0aa714f48c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6c6fef005818` · [字段定义](../../DATASET.md)*

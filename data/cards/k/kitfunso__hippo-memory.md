@@ -2,9 +2,9 @@
 
 ⭐ 809 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kitfunso/hippo-memory) · [官网](https://hippo-memory.com) · 个人维护
 
-**为编码 agent 提供跨工具共享的本地记忆存储**
+**给编码 agent 的本地共享记忆库：一次教训，各 agent 通用**
 
-Hippo 把你教会某个编码 agent 的规则与教训写入项目内的 SQLite 存储（附 markdown 镜像可提交审阅），其他 agent 从同一存储读取，切换工具不丢失经验。捕获经 SessionEnd hook，检索用关键词匹配且默认零模型调用，附带弱化错误记忆、每日 git 学习、本地 dashboard、MCP server（13 工具）。支持 Claude Code、Codex、Cursor、Gemini CLI 等 15+ agent 及任意 MCP 客户端；本地嵌入器约 480 MB，可选跳过。团队版为商业形态（7 天试用）。
+面向使用多个编码 agent 的开发者的记忆存储工具：通过 hook 捕获会话中纠正过的错误并写成规则，存入仓库内 .hippo/ 存储（SQLite + markdown 镜像），各 agent 会话开始时加载同一存储。默认存取路径零模型调用，关键词检索无需网络；可选本地 Transformers.js 嵌入器按语义召回，`hippo sleep` 在配置 API key 时才调用 Anthropic 或自建 OpenAI 兼容端点。MIT 开源，Node.js 22.16+ 运行，另提供团队服务器商业版试用。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Hippo 把你教会某个编码 agent 的规则与教训写入项目内的 SQLite
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多 agent 共享一个记忆存储：Claude Code/Codex/Cursor/Gemini CLI 等 15+ 工具与任意 MCP 客户端
-- 默认路径存储零 LLM 调用，关键词检索无模型无网络
-- SQLite + markdown 镜像，可 grep、commit、PR 审阅
-- 记忆弱化/固化机制：坏结果减权、pinned 不衰减
+- 一次写入、多 agent 共读的本地 .hippo/ 存储（SQLite + markdown 镜像可提交评审）
+- 默认存取零模型调用、关键词检索无网络依赖
+- 支持 Claude Code/Codex/Cursor/Gemini CLI 等及任意 MCP 客户端（13 个 MCP 工具）
+- 预注册基准测试：修正后的错误重复率较内置记忆降低
 
 ## 适用场景
 
-- 切换不同编码 agent 时保留同一份项目记忆
-- 让团队通过 git 审阅和共享 agent 规则
-- 在只能内网/自控机器的环境本地保存 agent 教训
+- 在 Claude Code 与 Cursor 等多个 agent 之间保持相同的经验教训与规则
+- 把 agent 学到的规则作为 markdown 提交到仓库，团队在 PR 中评审
+- 用本地 dashboard 审查、固定或遗忘各项目的记忆
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **One memory for every agent you'll ever use.**
 > L5: Inspired by the human hippocampus, hippo saves what you teach one coding agent in your repo, and your other agents r
-> L60: `hippo init` creates a `.hippo/` store in the project, adds a short block to an existing `CLAUDE.md` or `AGENTS.md`
-> L152: |Agent|What hippo adds|
+> L25: Works with:    Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Pi, OpenClaw, OpenCode,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `933341e3d09b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `21c7a6a9c0b2` · [字段定义](../../DATASET.md)*

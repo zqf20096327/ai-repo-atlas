@@ -1,10 +1,10 @@
 # jmmana/sqlguardllm
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 组织维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
 
-**给 LLM 应用与 agent 做基于语法树的 SQL 防火墙**
+**给 LLM 应用与 Text-to-SQL 用的策略型 SQL 防火墙**
 
-以 Python 包为核心、同时发布 npm 与 NuGet 客户端的 SQL 校验与重写库：用 sqlglot 解析语句后在语法树上判定，强制只读单语句、表/列白名单、按用户的行级过滤与行数上限，覆盖 30+ 方言，无法解析即拒绝。可嵌入代码，也可作为只读 MCP server 供 Claude Desktop、Cursor、VS Code 使用。无模型参与、无网络调用，同输入得同决策；支持 1.2 版核心 API 与 15 个违规码的 semver 承诺。局限包括自由文本列不隐藏、聚合推断、信任策略文件本身。
+位于模型与数据库之间的 SQL 校验与改写层：用 sqlglot 解析生成 SQL，基于语法树而非文本判定，强制单条只读语句、白名单表列、按用户行过滤与行数上限，拒绝不可解析语句，支持 30+ 方言；内置只读 MCP server、代理模式、opt-in 受控写入与审计。提供 Python/npm/.NET 客户端与浏览器 playground；限制包括仅保护具名列、策略本身被信任、不拦截 prompt injection 本身。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 基于 sqlglot 语法树判定，支持 CTE/子查询/UNION 等深度的写操作拦截
-- 行级安全重写与列脱敏（null/redact/hash/partial）、k-匿名、aggregate_only
-- 只读 MCP server，可代理已有数据库 MCP 服务（proxy 模式）
-- 内置 69 攻击/34 合法查询基准与 169 例对抗语料 CI
+- 基于 sqlglot 语法树判定，非关键词黑名单，fails closed
+- 行级安全改写：表替换为带用户值的过滤派生表
+- 只读 MCP server 供 Claude Desktop/Cursor/VS Code 接入
+- 169 例对抗语料 + 模糊测试 + 多引擎一致性测试纳入 CI
 
 ## 适用场景
 
-- 给 text-to-SQL 与数据 agent 加一道执行前的 SQL 守卫
-- 多租户场景按用户身份自动注入行过滤条件
-- 通过 MCP 让桌面客户端以只读方式查询数据库
+- 给 text-to-SQL/data agent 的 SQL 工具加执行前策略校验
+- 通过 MCP 只读查询工具防止 agent 读取隐藏列
+- 多租户场景按用户自动注入行过滤条件
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`数据分析` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: ### The SQL firewall for LLM apps and agents.
 > L31: **The pitch.** Give an AI assistant a SQL tool, and a prompt injection is all it takes to make it read `users.ssn`.
-> L74: > **New: sqlguardllm is now listed in LangChain's integration catalog.** Since December 1, 2026, `langchain-sqlguar
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `e71a3466587d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c5040c090371` · [字段定义](../../DATASET.md)*

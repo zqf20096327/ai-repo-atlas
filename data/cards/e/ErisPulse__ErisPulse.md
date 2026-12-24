@@ -2,15 +2,15 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ErisPulse/ErisPulse) · [官网](https://www.erisdev.com) · 组织维护 · 中文 README
 
-**多平台机器人框架：一次编写，部署到 15+ 聊天平台**
+**多平台机器人框架：业务代码写一次适配 15+ 平台**
 
-基于 OneBot12 标准接口的事件驱动异步机器人框架，业务代码一次编写，由适配器层屏蔽 QQ、Telegram、Kook、Yunhu、微信公众号等平台差异。核心机制包括事件总线与中间件链、五类事件处理器、插件热插拔与热重载、链式发送 DSL（SendDSL）、多轮对话状态管理，以及按平台/Bot/会话三维权限控制。提供安装脚本、Docker 镜像、Dashboard 管理面板、epsdk CLI 脚手架与模块市场。AI 能力体现为自然语言生成模块的 AI Builder 生态模块。
+基于 OneBot12 标准接口的事件驱动异步机器人框架，Python 编写。通过适配器层把 QQ、Telegram、Kook、Yunhu、微信公众号等 15+ 平台的原生协议转为统一事件，业务模块不感知平台差异；提供插件热插拔与热重载、SendDSL 链式发送、多轮对话管理、三维 Scope 权限控制、事件覆写，以及 Dashboard 管理面板、模块市场与 epsdk 脚手架 CLI。AI 相关部分为自然语言生成模块的 AI Builder 及生态中的 QvQChat agent 模块。提供安装脚本、Docker 镜像（amd64/arm64）、pip 与 uv tool 安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 适配器层将各平台原生协议转换为 OneBot12 标准事件，支持 15+ 平台
-- 插件热插拔与保存即生效的热重载
-- SendDSL 链式发送：@、回复、重试、超时、批量一行完成
-- AI Builder：以自然语言描述生成可用模块
+- 适配器层统一 15+ 平台协议为 OneBot12 标准事件，业务代码零改动跨平台
+- 插件热插拔与热重载，改动即时生效
+- SendDSL 链式发送与多轮对话状态管理
+- Scope 三维权限控制与事件覆写，配置层面修改模块行为
 
 ## 适用场景
 
-- 用同一套业务代码接入 QQ、Telegram、Discord 等多个聊天平台
-- 通过 Dashboard 管理面板可视化运维机器人
-- 开发可热插拔的机器人插件模块
-- 在聊天场景中管理服务器（MyServer 模块）
+- 用同一套代码同时接入 QQ、Telegram、Kook 等多个平台跑机器人
+- 通过模块市场和热重载快速增删机器人功能
+- 在 Dashboard 面板里集中管理插件、日志和配置
+- 用 AI Builder 从自然语言需求生成可用模块
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`Agent 框架` `代码生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: A modular, asynchronous bot framework based on the OneBot12 standard interface, event-driven. Business code is writt
-> L56: Describe requirements in natural language, directly generate usable modules
-> L75: - The **Adapter Layer** converts native protocols from each platform into OneBot12 standard events, so business mod
+> L9: An event-driven, modular, asynchronous robot framework based on the OneBot12 standard interface. Business code is wr
+> L52:  AI Assistance
+> L298: |**Adapter**|Adapter management; BaseAdapter base class for unified event conversion and SendDSL sending, supporti
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac7d407ec982` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `df8939c218a2` · [字段定义](../../DATASET.md)*

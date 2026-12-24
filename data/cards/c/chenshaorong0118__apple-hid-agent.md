@@ -2,45 +2,43 @@
 
 ⭐ 73 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
 
-**单 ESP32-S3 硬件方案：无越狱 iPhone/iPad 的 AI 操控代理**
+**让 AI 操作真实 iPhone/iPad：多点触控、输入与语音通话**
 
-基于一块约 $4 的 ESP32-S3，通过自研 BLE HID 报告映射（0x0D 五指绝对触控、0x10 UTF-16LE Unicode 输入）向未越狱的 iPhone/iPad 注入触控与文字，屏幕画面经 UxPlay+GStreamer 回传 Linux 主机做本地帧稳定检测，可选用 Gemini Live 或 OpenAI 视觉后端驱动自动化操作，并暴露 MCP stdio 接口供 Claude Code 等客户端接入；可选 Classic BT HFP 让主机充当免提耳机打电话。手动 Web KVM 与 MCP 设备接口无需模型 API key。目前端到端验证仅限 Linux 主机。
+在 Linux 主机上运行的工具：通过 AirPlay 接收 iOS 屏幕帧，经 ESP32-S3 蓝牙 HID 向真机发送多指触控与 Unicode 键盘输入，无需 iOS 应用、越狱或开发者模式。提供 Web KVM 浏览器手动接管、17 个 MCP 工具供 agent 调用，可选蓝牙 HFP 双向语音通话。要求 Python 3.11+、UxPlay 与 GStreamer，无 GPU 要求；语音通话需主机经典蓝牙音频（BlueZ + PipeWire）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自研 0x0D 五指绝对触控与 0x10 UTF-16LE 中文/Emoji 原生输入，零剪贴板改动
-- 无需 App、越狱或开发者模式，无自动化横幅
-- MCP stdio 接入外部客户端，手动 Web KVM 无需 API key
-- 可选 Classic BT HFP-HF 免提通话，PipeWire 隔离上下行音频
+- 原生 N 指多点触控与直接多语言输入（CJK/emoji，无剪贴板中转）
+- 17 个 MCP 工具 + Web KVM 浏览器实时接管
+- 可选蓝牙 HFP 双向 AI 语音通话
+- 无需 GPU，可运行在 PC/迷你主机/ARM 板
 
 ## 适用场景
 
-- 在电脑上远程查看并操控 iPhone/iPad 屏幕
-- 让 AI 代理代为执行设备上的多步操作（如打开设置页）
-- 多语言与 Emoji 文本直接注入 iOS 备忘录等应用
-- 通过蓝牙免提通道进行 AI 语音通话
+- 让 Claude Code 等 agent 直接操作 iPhone/iPad 上的应用
+- 在浏览器中远程查看并手动控制 iOS 设备
+- 通过语音通话让 AI 代打电话并操作屏幕
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L29: |**Device setup**|Developer pairing, often Developer Mode and a signed test runner|Pair a pointer and configure acc
-> L65: On Linux with Python 3.11+, UxPlay and GStreamer, install the lightweight MCP environment (includes uv setup if nee
-> L99: Open the console on the host. Use loopback-only **Quick Setup** to set API keys and the backend without editing `.e
+> L3:  Real N-finger touch, direct typing and optional voice calls on iPhone &amp; iPad — zero iOS app. Works with Claude 
+> L118: - **Claude Code / Codex / OpenClaw via MCP** — Point your MCP client to `uv run --no-sync hub mcp --transport stdi
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `aaae569bee35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `818e55cc0bea` · [字段定义](../../DATASET.md)*

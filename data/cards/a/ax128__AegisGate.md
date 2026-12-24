@@ -2,9 +2,9 @@
 
 ⭐ 77 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ax128/AegisGate) · [官网](https://github.com/ax128/AegisGate) · 个人维护 · 中文 README
 
-**面向 LLM API 的自托管安全网关：注入检测、PII 脱敏与审计**
+**给 AI agent/应用加安全网关：过滤 LLM 请求与响应**
 
-AegisGate 是自托管的流水线式安全代理，部署在 AI 应用/代理与上游 LLM 服务商之间，对请求与响应双向过滤：多层级提示注入检测（正则、可选语义审查、Unicode/编码攻击）、50+ 类 PII 与密钥脱敏、危险响应（shell 命令、SQL 注入等）的脱敏或阻断、结构化审计日志与风险评分。提供 OpenAI 兼容路由、Anthropic Messages 路由及协议互转、基于 token 的多上游路由与内置 Web 管理控制台。核心过滤本地运行，语义审查为可选外部服务。推荐 Docker Compose 部署，支持 SQLite/Redis/PostgreSQL 后端与 Caddy TLS。
+自托管的管道式安全代理，部署在应用与上游 LLM 之间，对请求和响应双向过滤：多层级提示注入检测（正则、可选语义审查、Unicode/编码攻击）、50+ 类别的 PII/密钥脱敏、危险响应净化（shell/SQL 注入载荷）与结构化审计日志。提供 OpenAI 兼容路由、Anthropic Messages API 及双向协议转换，可作 AI 编码 agent 的 drop-in 代理。通过 Docker Compose 一键部署，默认 SQLite，可选 Redis/PostgreSQL，内置 Web 管理控制台；核心过滤本地运行，语义审查为可选外部服务。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AegisGate 是自托管的流水线式安全代理，部署在 AI 应用/代理�
 
 ## 能力要点
 
-- 请求/响应双向过滤：注入检测、PII 脱敏、危险输出处理
-- OpenAI 兼容路由与 Anthropic↔OpenAI 协议互转
-- 基于 token 的多上游路由与密钥轮换
-- 内置 Web 管理控制台与审计搜索
+- 请求/响应双向过滤：注入检测、PII 脱敏、危险输出净化与风险评分
+- OpenAI 兼容 + Anthropic Messages API，支持两种协议在线转换
+- MCP 与 Agent SKILL 集成，接入 Cursor/Claude Code/Codex 等 agent
+- 内置 Web 管理台：token 管理、安全规则 CRUD、审计检索与配置回滚
 
 ## 适用场景
 
-- 防止敏感数据（PII、API key、内部 URL）泄露给 LLM 服务商
-- 对 AI agent 流量实时检测并阻断提示注入攻击
-- 集中管理安全策略而非在每个应用内重复实现
-- 对 LLM 交互做结构化审计与风险追踪
+- 防止 API 密钥、内部 URL 等敏感数据泄露给 LLM 提供商
+- 为团队的 AI agent 统一拦截提示注入攻击
+- 集中管理安全策略，替代在每个 AI 应用里重复实现
+- 对 LLM 交互做结构化日志审计与风险追踪
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Open-source security gateway for LLM API calls** — sits between your AI agents/apps and upstream LLM providers, en
-> L9: AegisGate is a self-hosted, pipeline-based security proxy designed to protect LLM API traffic. Point your applicatio
-> L16: - **OpenAI-Compatible + Anthropic Messages API** — Drop-in routes for `/v1/chat/completions`, `/v1/responses`, `/v1
+> L13: AegisGate is a self-hosted, pipeline-based security proxy designed to protect LLM API traffic. Point your applicati
+> L22: - **MCP & Agent SKILL Support** — Integrates with Cursor, Claude Code, Codex, Windsurf and other AI coding agents v
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `366f424ad7de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `445c8146e0ff` · [字段定义](../../DATASET.md)*

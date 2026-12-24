@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/approximatelabs/affordance) · [官网](https://affordance.rs) · 组织维护
 
-**用 TSX 编写 agent 应用并渲染为模型精确 token 序列的引擎**
+**用 TSX 编写 agent 应用的模型渲染引擎**
 
-Affordance 是一个用 Rust 实现的模型浏览器/agent 应用引擎：应用以 TSX 子集编写，编译为字节码运行，渲染状态为模型读取的精确 token ID，`<aff>` 标签定义模型可调用的工具。提供 986 个模型的聊天模板一致性检查、多模态占位 token 支持、token 预算布局、确定性重放与日志持久化、单进程多有状态 agent 事件循环。不含 React/Node，无 npm resolver；当前为 v0.2 beta，Linux 为主，macOS 支持较新。
+自称"模型的浏览器"：应用以 TSX 编写，由 Rust 引擎编译执行，将应用状态渲染为模型读取的确切 token 序列（含 chat template 应用，1,058 个模型与官方模板 ID 比对），布局后仍可见的 `<aff>` 元素即模型可调用的工具。提供 token 预算布局、持久化日志与确定性回放、多 agent 事件循环。通过 cargo 安装 CLI，可用 uvx 免安装运行；不依赖 React 或 Node。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Affordance 是一个用 Rust 实现的模型浏览器/agent 应用引擎：应�
 
 ## 能力要点
 
-- TSX 渲染为精确 token ID，986 个模型与官方聊天模板一致并有 check 命令逐例校验
-- token 预算布局：截断历史、省略旧工具结果，保持 prompt 前缀稳定利于服务端缓存
-- 确定性重放与有界持久化：日志化输入、崩溃恢复、逐回合重放
-- 图像/音频/视频占位 token，发送至 SGLang 或聊天端点
+- TSX 渲染输出精确 token ID，并可与官方 chat template 逐例比对
+- 支持图像/音频/视频占位 token 与文件随请求发送
+- 事件日志持久化、确定性回放与崩溃恢复
+- 单个进程内运行多个有状态 agent 实例
 
 ## 适用场景
 
-- 用 TSX 编写带工具调用与持久状态的多 agent 应用
-- 需要精确控制模型所读 token 序列与聊天模板的场景
-- 长时间运行 agent 的崩溃恢复与确定性重放
-- 通过 OpenAI 兼容端点为模型提供超出上下文的记忆
+- 用 TSX 编写可精确控制模型输入 token 的 agent
+- 需要长时间运行且可回放调试的 agent 会话
+- 在 token 预算内维持长会话并保持 prompt 前缀缓存稳定
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L9: state; the next render shows the result. The app owns its loop, its tools and its context policy;
 > L10: Affordance owns rendering, layout, effects and replay.
-> L76: Then write and run a first agent, against a local model server (llama.cpp, Ollama or vLLM) or a
+> L43: Affordance is not React, Node or a prompt builder. TSX is a documented subset compiled to register
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8d8aa57a6466` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99514ed1cf4b` · [字段定义](../../DATASET.md)*

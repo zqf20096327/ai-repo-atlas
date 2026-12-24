@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Vedantgitbot/booth) · [官网](https://pypi.org/project/boothpy/) · 个人维护
 
-**给 LLM 应用加输出可靠性检查点的 Python 库**
+**给 LLM 应用加输出校验检查点的零依赖 Python 库**
 
-零依赖的 Python 库，在 LLM 响应与应用下一步动作之间插入检查点，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED）。提供 check()、check_with_evidence()、acheck() 三个 API：检查解析、歧义、自报置信度与自定义验证器，并可基于应用提供的证据做对比判断；不自行调用 LLM，模型访问由使用方传入。面向构建 LLM 应用的开发者，以 PyPI 包 boothpy 发布，MIT 许可。
+BOOTH 是一个零依赖的 Python 检查点层，插在 LLM 响应与应用下一步动作之间：对模型输出做解析、歧义、置信度与自定义校验，返回结构化 BoothResult（ACCEPTED/REPAIRED/AMBIGUOUS/UNCERTAIN/BLOCKED），默认置信度阈值 0.7，支持同步、异步与基于证据比较的检查三种 API。应用自带模型调用函数，BOOTH 本身不绑定任何客户端。通过 pip 安装，MIT 许可，附多提供商可运行示例与基准记录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 零依赖、provider 无关：由应用提供模型调用函数
-- check_with_evidence() 基于证据比较器校验答案，可拦截与文档矛盾的回答
-- 结构化状态码与诊断字段（method/call_failed/attempts）区分失败原因
-- 支持 parse_fn 适配 provider 原生返回格式与 suffix 自定义输出指令
+- 三种 API：check()/acheck()/check_with_evidence()，返回结构化 BoothResult
+- 五种状态码（含 REPAIRED 重试通过）与诊断字段（method/detail/call_failed/attempts）
+- 证据比对由调用方提供 comparator（示例含关键词匹配与 NLI 模型）
+- 零依赖、provider-agnostic，模型调用函数由应用自行提供
 
 ## 适用场景
 
-- 在生产应用中拦截低置信或无法解析的 LLM 输出
-- RAG 场景下校验答案是否与检索到的政策/文档一致
-- 本地模型（Ollama）输出质量检查与异步执行流接入
+- 在 LLM 应用中拦截低置信、歧义或解析失败的回答
+- 对答案与政策/检索文档做证据一致性校验并阻止矛盾回答
+- RAG 流水线中为模型输出加一道可调校验层
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/可靠性
 
 ## 证据(README 行号)
 
 > L36: BOOTH adds a checkpoint between an LLM response and your application's next action. It returns a structured `BoothR
-> L164: |`booth.check_with_evidence()`|Synchronous|Evaluates a supplied answer against application-provided evidence using
-> L227: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
+> L163: |`booth.check()`|Synchronous|Evaluates model responses for parsing, ambiguity, confidence, and an optional custom 
+> L228: BOOTH has zero dependencies and is provider-agnostic. Your application supplies the model-calling function, so BOO
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `912bd1f48372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `839572e1cdb8` · [字段定义](../../DATASET.md)*

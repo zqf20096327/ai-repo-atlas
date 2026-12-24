@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/LatentPort/latentport) · [官网](https://latentport.com) · 个人维护
 
-**让 LLM 内部状态可编程：快照、迁移、压缩与分叉**
+**将 LLM 内部状态快照化的推理状态管理库**
 
-Python 库与运行时，将模型工作记忆（状态）捕获为可复用快照，支持继续推理、跨模型迁移（LPBridge）、压缩注意力 KV 存储（LPCompact）、上下文合并、分叉与持久化。面向做 LLM 推理与研究的应用场景，需 Python 3.11+ 与 CUDA 环境，快照记录来源模型与运行时。附浏览器 Demo、Cookbook 与 API 文档，vLLM 可服务 LPCompact 压缩后的模型。
+把模型的运行时内部状态（工作记忆）封装为可编程快照：支持捕获上下文生成可复用快照、在不重放源上下文的情况下跨模型转移状态、用学习型选择器压缩注意力 KV 存储、组合与分叉分支、持久化保存/加载。提供 Python 包与 LPCompact/LPBridge 等变换模型，列出已验证的模型配对（Qwen、Gemma 等）及后端格式（BF16/NF4/GGUF）。运行需要 CUDA 环境的 PyTorch，Python 3.11+；vLLM 服务化与部分格式插件标记为实验性。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Python 库与运行时，将模型工作记忆（状态）捕获为可复用快�
 
 ## 能力要点
 
-- 状态操作 API：capture/transfer/compact/combine/append/fork/save-load
-- LPBridge 无需重放源上下文即可将状态迁移到兼容目标模型
-- LPCompact 用学习型选择器压缩 KV，128K 上下文下 8 倍压缩
-- 七个基础模型档案支持 BF16/NF4/GGUF 权重经 vLLM 服务
+- 提供 capture/transfer/compact/combine/fork/save 七类状态操作 API
+- 跨模型状态转移（LPBridge）与 KV 压缩（LPCompact）两条变换路线
+- 支持 BF16、NF4、GGUF 三种权重格式，附各格式限制说明
+- README 附转移与压缩的具体测量数据（4B→27B 转移、128K 上下文 8x 压缩）
 
 ## 适用场景
 
-- 长上下文对话中压缩 KV 缓存以降低显存占用
-- 将小模型的工作记忆迁移给大模型继续推理
-- 对同一状态分叉出多个独立分支做对比实验
-- 持久化会话状态供后续恢复使用
+- 长上下文会话后压缩 KV 显存占用再继续推理
+- 让大模型从另一个模型的工作记忆直接续写而不重放源上下文
+- 把中间状态保存为文件供后续会话恢复或分叉分支
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ Python 库与运行时，将模型工作记忆（状态）捕获为可复用快�
 ## 证据(README 行号)
 
 > L3: **LatentPort makes LLM internal states programmable.**
-> L7: Capture a model's working memory as a reusable snapshot. Use it to continue
-> L53: |Transfer|`bridge.translate(state)`|Translate a snapshot for a compatible target model without replaying the source
+> L13: Website | Get started | State operations | Supported transformations | vLLM | LPTune | Cookbook | API
+> L110: ### Serve LPCompact with vLLM
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9e04cec59dc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `82f4086dbe68` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 87 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/greekr4/rever-browser) · [官网](https://github.com/greekr4/rever-browser/releases/latest) · 个人维护
 
-**供编码 Agent 驱动的逆向浏览器：记录并映射网页背后 API**
+**面向 Web 逆向工程的 agent 浏览器，让编码 agent 读取页面背后的 API**
 
-基于 Rust 与 Servo 引擎的 macOS 桌面浏览器，记录标签页发出的每个请求，提供 API Scan 与 Red Team 两种扫描：前者自动驱动站点并绘制 API 地图（非自有站点上改数据请求只记录不发送），后者对已授权主机做安全检查并输出报告。内置聊天可运行 Claude Code 及任何支持 ACP 的 Agent，外部编码 Agent 通过应用内附带的 revb CLI 驱动浏览器，代理可打开页面、读写流量与 Cookie、重放请求。发布包仅限 Apple Silicon macOS，Windows 需源码构建，扫描依赖 PATH 中的 claude。
+用 Rust 与调优后的 Servo 引擎构建的 macOS 桌面浏览器，记录标签页发出的每个请求并提供两项扫描：API Scan 驱动站点并绘制 API 地图，未拥有站点上改数据的请求只记录不发送；Red Team 检查安全漏洞并输出报告。内置 agent 聊天运行 Claude Code 及任何讲 ACP 的 agent，外部 agent 通过应用内附带的 revb CLI 驱动浏览器；扫描结果可导出为命令行工具。发布版仅支持 macOS（Apple Silicon），Windows 需从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- API Scan 自动驱动站点并生成按主机/路径分组的 API 地图与 HTML 报告
-- Repeater 中可编辑并重发请求，扫描结果可导出为 CLI 命令（api.json + rever 二进制）
-- revb CLI 供外部编码 Agent 驱动浏览器，支持多 Agent 并行且标签互不干扰
-- 安全围栏：改数据请求只记录不发送，登录与文件上传等操作须用户确认
+- API Scan 映射站点触达的全部端点，含点击/输入才触发的调用，并生成 HTML 报告
+- 内置 agent 聊天运行 Claude Code 与任何 ACP 兼容 agent，外部 agent 通过 revb CLI 驱动
+- Repeater 中编辑并发送请求；报告可导出为带逐端点命令的 CLI（api.json + rever 二进制）
+- 安全围栏：未拥有站点上改数据请求仅记录不发送，登录/上传等操作需人工确认
 
 ## 适用场景
 
-- 逆向一个站点的前端实际调用了哪些 API 并生成调用客户端
-- 调试自己网站的接口与集成问题
-- 授权范围内的 API 安全测试并获取 findings 报告
+- 摸清一个网站搜索/翻译等功能实际调用的 API
+- 为站点端点生成可直接调用的 CLI 客户端
+- 对自己拥有或获授权的站点做安全检查
+- 让编码 agent 代为浏览站点并读取请求流量
 
 ## 场景标签
 
-`浏览器自动化` `网络安全` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` `网络安全` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **An agent browser built in Rust, with the Servo engine tuned for reverse engineering web APIs.**
-> L18: Rever is a desktop browser that records every request its tabs make. It has two scans.
 > L25: Rever's own agent chat runs Claude Code, and Codex or any other agent that speaks ACP (Agent Client Protocol). Codi
+> L134: Releases are macOS only (Apple Silicon). On Windows, build it from source.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0aa12410c09f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bdf4efe6b129` · [字段定义](../../DATASET.md)*

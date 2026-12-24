@@ -2,9 +2,9 @@
 
 ⭐ 70 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
-**多编码代理的统一桌面端：并排运行并跟踪成本与 PR**
+**开发者在单应用中并行运行和追踪多个编码 Agent 及成本**
 
-开源桌面应用，把 Claude Code、Codex、OpenCode、Gemini CLI 等编码代理会话汇集到一处：每个代理独立终端标签并支持 git worktree 分屏运行，优先展示等待用户审批的权限请求，可从通知、菜单栏或手机端到端加密批准；按 API 牌价估算每个仓库花费并预警 Claude/Codex 订阅限额；Pipeline 视图跟踪每个 PR 的检查与代理花费，支持一键 Fix CI with agent。本地运行，无账号无遥测，另提供独立 daemon 与浏览器面板、Claude Code 插件、MCP 只读接口及 5 人内免费的 Teams 版。
+本地优先的桌面应用（macOS/Windows/Linux），把 Claude Code、Codex、OpenCode、Gemini CLI 等编码 Agent 的会话集中到一个界面：每个 Agent 占一个终端标签，支持按 git worktree 分屏；显示哪些会话在等待批准，可从应用、通知、菜单栏或手机答复；按 API 牌价估算每个仓库的花费并提示计划额度；Pipeline 视图跟踪每个 PR 的检查结果与 Agent 花费。含 MCP 服务器、Claude Code 插件、会话历史搜索（绕过 30 天清理）、Telegram 集成与 Teams 版（5 人内免费）。Apache-2.0，无账号无遥测。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多代理并排运行：终端标签、分屏、git worktree、多账号共存
-- 按仓库估算成本并预警 Claude/Codex 计划限额
-- PR 全程跟踪：检查状态、代理花费、一键修复 CI
-- 手机/Telegram 远程批准与会话搜索（超过 30 天清理后仍可查）
+- 多编码 Agent 并行运行：终端标签、分屏、git worktree、多账号切换
+- 成本与额度追踪：按 API 牌价估算每仓库花费，接近 Claude/Codex 计划上限前预警
+- PR 级流水线视图：检查失败可一键 Fix CI with agent
+- caprock mcp 只读 MCP 服务器与 Claude Code 插件；会话数据本地存储
 
 ## 适用场景
 
-- 同时运行多个编码代理并统一管理审批与状态
-- 监控各项目代理花费、避免撞到订阅限额
-- 从手机或菜单栏远程批准代理的命令请求
-- 跟踪仓库所有 PR 从代理提交到发布的过程
+- 同时跑多个编码 Agent，集中查看哪些会话在等我批准
+- 按仓库统计 Agent 花费，避免超出订阅计划额度
+- 跟踪每个 PR 从 Agent 到发布的检查与花费
+- 从手机或 Telegram 远程答复 Agent 的权限请求
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L154: > **TL;DR:** Caprock is a free, open-source desktop app that brings Claude Code, Codex, OpenCode and Gemini CLI se
 > L159: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks
-> L7: Works with **Claude Code, Codex, OpenCode, Gemini CLI, Cursor** and more.
+> L245: - **Your agents can ask it.** `caprock mcp` lets Claude Code, Codex or any MCP
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `9ccb9c271d60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `992f4c701b6f` · [字段定义](../../DATASET.md)*

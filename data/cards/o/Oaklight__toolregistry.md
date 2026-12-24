@@ -1,10 +1,10 @@
 # Oaklight/toolregistry
 
-⭐ 67 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
 
-**面向 function-calling LLM 开发者的协议无关工具注册管理库**
+**为函数调用型 LLM 提供跨协议统一的工具注册与执行库**
 
-为 function-calling 应用提供统一的工具管理层：从原生 Python 函数/类、MCP 服务器、OpenAPI 规范或 LangChain 工具注册工具，经 llm-rosetta 生成 OpenAI、Anthropic、Gemini 三种格式的 tool schema，并支持线程/进程池并发执行、按工具的超时与并发控制、基于标签的权限策略（READ_ONLY/DESTRUCTIVE/NETWORK 等）。核心库仅依赖 pydantic 与 llm-rosetta，HTTP 客户端等均为内置 vendored 实现；生态含 toolregistry-server（通过 OpenAPI 与 MCP 暴露工具）与 toolregistry-hub（现成工具集）。有 arXiv 论文佐证。
+一个协议无关的 Python 工具管理库，用于函数调用型 LLM 应用：通过统一接口注册来自原生 Python 函数/类、MCP 服务器、OpenAPI 规范、LangChain 工具的条目，并生成 OpenAI、Anthropic、Gemini 多家格式的工具 schema。提供线程/进程池并发执行、按工具的超时与并发控制、基于标签的权限策略（READ_ONLY/DESTRUCTIVE/NETWORK 等 allow/deny/ask 规则）以及 JSONC/YAML 声明式配置。核心零额外依赖（仅 pydantic 与 llm-rosetta），生态分核心库、server 适配器与即用工具集三个包，并有 arXiv 论文支撑。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接口注册 MCP、OpenAPI、LangChain 与原生 Python 工具
-- 生成 OpenAI/Anthropic/Gemini 三种 provider 的 tool schema
-- 线程/进程池并发执行，带每工具超时与并发控制
-- 基于标签的权限策略（allow/deny/ask）与工具元数据/命名空间
+- 统一接口注册 Python/MCP/OpenAPI/LangChain 四类工具来源
+- 生成 OpenAI、Anthropic、Gemini 多 provider 工具 schema
+- 标签权限系统与线程/进程池并发执行（含超时控制）
+- 核心库仅依赖 pydantic 与 llm-rosetta，HTTP/YAML/JSON Schema 均内置
 
 ## 适用场景
 
-- 为多 provider 的 function-calling 应用统一管理工具定义
-- 把 MCP 服务器或 OpenAPI 规范中的工具接入自有 agent
-- 按权限标签控制 agent 可调用工具的范围
+- 为 agent 应用统一管理来自不同协议的工具
+- 同一套工具定义适配多家 LLM 的函数调用格式
+- 通过权限标签控制工具的只读/网络/破坏性调用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L12: A protocol-agnostic tool management library for function-calling LLMs.
 > L34: - **Protocol-agnostic** — register tools from native Python functions/classes, MCP servers, OpenAPI specs, or LangC
+> L35: - **Multi-provider schemas** — generate tool schemas for OpenAI, Anthropic, and Gemini via llm-rosetta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `07d29e094922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a7258f105cd` · [字段定义](../../DATASET.md)*

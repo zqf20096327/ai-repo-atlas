@@ -2,9 +2,9 @@
 
 ⭐ 41 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
-**跨平台 GPU 加速终端，为开发者整合远程工作区**
+**跨平台 GPU 加速终端与远程工作台，开发者用**
 
-基于 Rust 与 GPUI 构建的跨平台终端应用，核心为 GPU 加速渲染终端，附带 31 个可独立开关的内置插件：SSH/SFTP/Mosh/Serial 等多协议连接、分屏、命令面板、智能补全、片段、会话录制、加密云同步、WASM/Lua 第三方插件等。AI 助手为可选插件且默认关闭，需自带 API key 或本地 Ollama，且不自动执行命令。提供三大平台预编译安装包，也可用 cargo 从源码构建；凭据存于系统原生密钥链。
+用 Rust + GPUI 构建的 GPU 加速终端，覆盖 macOS/Windows/Linux，核心终端之外提供 31 个可热开关的模块化插件：SSH/SFTP/Mosh/Serial/Docker/K8s 连接、分屏、命令面板、IntelliSense 补全、会话录制、主题与加密云同步等。凭据存于系统钥匙串，AI 助手默认关闭、需自带 API key 或本地 Ollama 且不自动执行命令。安装支持 Homebrew/Winget 预编译包，也可从源码 cargo 构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- GPU 加速渲染，31 个内置插件可运行时热开关
-- 多协议统一连接侧栏（SSH/SFTP/Docker/K8s/Mosh/Serial/Telnet/tmux）
-- 可选 BYOK AI 助手，默认关闭，支持本地 Ollama，不自动执行命令
-- 凭据仅存 OS 密钥链（Keychain/Credential Manager/Secret Service）
+- 31 个内置插件可运行时开关，支持 WASM/Lua 第三方插件
+- 多协议连接统一侧栏：SSH、SFTP、Docker/K8s、Mosh、串口、tmux
+- 凭据仅存系统钥匙串（Keychain/Credential Manager/Secret Service）
+- 可选 BYOK AI 助手，默认关闭，支持本地 Ollama
 
 ## 适用场景
 
-- 在 macOS/Windows/Linux 上统一管理 SSH、容器与串口连接
-- 需要分屏、补全、片段与录制回放的日常终端工作
-- 团队通过加密同步共享设置、片段与凭据
-- 偏好默认关闭 AI、自行接入 API 或本地模型的终端用户
+- 在一处管理 SSH 主机、容器与串口连接并用 SFTP 传文件
+- 远程服务器运维时用 PROD/STAGING 标记与危险命令警告防误操作
+- 录制并回放终端会话且自动脱敏
+- 中英文双语界面下自定义主题与字体链
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9a352d42bd54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2d0dfe46f77d` · [字段定义](../../DATASET.md)*

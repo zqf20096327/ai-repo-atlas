@@ -2,9 +2,9 @@
 
 ⭐ 324 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
-**给 EDA 工程师的 KiCad MCP 服务器：AI 代理驱动原理图/PCB 审查**
+**把 AI agent 接入 KiCad 原理图/PCB 流程的 MCP 服务器**
 
-面向 KiCad EDA 工作流的 Model Context Protocol 服务器，暴露工具、资源与提示，覆盖原理图、PCB、ERC/DRC 验证、DFM 检查、BOM 分析与制造导出。默认以含 25 个只读审查工具的 bounded profile 启动，可用 build/release 等模式进行受控编辑与人工门禁交接。ERC/DRC 与导出调用 KiCad 自身引擎；信号完整性等工具为一阶闭式估算（约 5–10% 精度）。经 uv/npx 安装，支持 stdio 与 Streamable HTTP，可选 Cloud 远程接入。
+面向 KiCad EDA 工作流的 Model Context Protocol 服务器，向 MCP 客户端暴露工具、资源与提示，覆盖原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出。默认以 25 个只读工具的 bounded profile 启动，可切换 build/release 等写入与人审模式；ERC/DRC 与导出调用 KiCad 自身引擎，信号完整性等工具为一阶闭式估算（约 5–10% 精度）。经 PyPI/npm 分发，支持 stdio 与 Streamable HTTP 传输及本地浏览器面板。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 默认 25 个只读审查工具的渐进式披露 profile，编辑需显式切换模式
-- ERC/DRC 与导出管线驱动 KiCad 自身引擎，人工门禁的 release 工作流
-- stdio 与 Streamable HTTP 双传输，附浏览器 dashboard 与本地 HTTP 端点
-- kicad_capability_parity() 报告对 KiCad 可编程面的覆盖比例（当前 76.6%）
+- 向 MCP agent 暴露 KiCad 原理图/PCB/DRC/DFM/制造导出工具
+- 渐进式披露 profile：默认 25 个只读工具，写入经人工门控
+- stdio 与 Streamable HTTP 双传输，附带本地浏览器 dashboard
+- ERC/DRC 与导出流水线驱动 KiCad 自身引擎
 
 ## 适用场景
 
-- 让 AI 代理审查 KiCad 工程的 ERC/DRC 与 DFM 问题
-- 生成制造所需的 BOM 与导出文件前做首过检查
-- 通过浏览器 dashboard 本地查看与管理 KiCad 项目
+- 在 Cursor/Claude Desktop 等 MCP 客户端中审查和操作 KiCad 工程
+- 硬件设计评审前跑 ERC/DRC 与 DFM 第一遍检查
+- 导出 Gerber 等制造物料前做 BOM 与可制造性分析
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:EDA 工具/AI agent 基础设施
 
 ## 证据(README 行号)
 
 > L36: KiCad MCP Pro is a Model Context Protocol server for KiCad EDA workflows. It exposes tools, resources, and prompts 
 > L38: The server now starts with the bounded `default` profile: 25 read-only review tools instead of the complete expert 
-> L5:  Drive KiCad schematic, PCB, DRC/ERC, DFM, and manufacturing review from any MCP-capable AI agent.
+> L240: KiCad MCP Pro supports `stdio` and Streamable HTTP. Streamable HTTP is served at
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e5221d24ec4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `93dd0f4b7a5a` · [字段定义](../../DATASET.md)*

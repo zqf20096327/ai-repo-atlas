@@ -2,9 +2,9 @@
 
 ⭐ 64 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
 
-**Java/Kotlin 开发者的 LLM 应用评估框架，可跑在 JUnit 与 CI 中**
+**给 Java/Kotlin 开发者的 LLM 与 agent 评测框架，跑在 JUnit 和 CI 里**
 
-面向 Java 与 Kotlin 的 LLM 应用评估框架：提供幻觉检测、忠实度、上下文相关性、LLM-as-a-judge 等内置评估器，并支持对 agent 的工具调用校验、任务完成度与参数幻觉检查。以参数化测试形式接入 JUnit，可嵌入既有测试套件与 CI/CD 流水线，数据集支持 JSON/CSV/编程定义，实验结果可聚合并导出 JSON/HTML/Markdown/CSV。要求 Java 17+，Embabel 集成要求 Java 21。
+面向 Java 与 Kotlin 的 LLM 应用评测框架：内置幻觉检测、faithfulness、上下文相关性、LLM-as-a-judge 等评估器，支持从 JSON/CSV 或代码定义数据集，批量实验并聚合指标导出为 JSON/HTML/Markdown/CSV。通过 JUnit 参数化测试接入现有测试套件与 CI/CD，提供回归门禁（基线提交后质量下降即失败构建）与多轮对话模拟。可评估 agent 的工具调用、任务完成与参数幻觉，并提供可选的实验跟踪服务器（web UI）。要求 Java 17+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置评估器：幻觉检测、忠实度、上下文相关性、LLM as a judge
-- agent 评估：工具调用校验、任务完成度、参数幻觉检测
-- 从 JSON/CSV/代码加载数据集，随代码做版本管理
-- 可选实验服务器（docker compose 部署）提供 Web UI 跟踪历史结果
+- 内置幻觉检测、faithfulness、上下文相关性、LLM-as-a-judge 等评估器
+- JUnit 参数化测试集成与回归门禁（基线失败即阻断构建）
+- agent 评测：工具调用校验、任务完成、参数幻觉检测
+- 按模块集成 LangChain4j、Spring AI、Google ADK、Koog、Embabel
 
 ## 适用场景
 
-- 在 CI 中把 LLM 回答质量检查作为测试运行，质量下降时使构建失败
-- 对使用工具调用的 AI agent 评估其工具使用行为
-- 跨数据集批量运行实验并聚合通过率指标
-- 跟踪多次运行的成本、token 与延迟数据
+- 把 LLM 回答质量测试纳入现有 JUnit 测试套件和 CI 流水线
+- 评估使用工具调用的 AI agent 行为与可靠性
+- 跟踪多次运行的实验指标并在质量回退时阻断合并
+- 为评测团队搭建带 web UI 的实验跟踪服务
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L17: Dokimos is an evaluation framework for LLM applications in Java and Kotlin. It helps you evaluate responses, track 
 > L19: It integrates with **JUnit**, **LangChain4j**, **Spring AI**, **Spring AI Alibaba**, **Google ADK (Java & Kotlin)**
-> L26: - **Agent evaluation**: Evaluate AI agents with tool call validation, task completion, argument hallucination detec
+> L23: - **JUnit integration**: Run evaluations as parameterized tests in your existing test suite.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `1ae970abc0ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `25352193840f` · [字段定义](../../DATASET.md)*

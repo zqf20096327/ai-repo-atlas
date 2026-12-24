@@ -2,9 +2,9 @@
 
 ⭐ 73 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
-**给编码 agent 精简 CLI 输出的本地 Rust 工具，降低 token 消耗**
+**Rust 本地 CLI 代理：裁剪终端输出以降低 coding agent 的 token 消耗**
 
-tkr 是一个 Rust 编写的本地命令行工具，置于 40 个常用 CLI（git、cargo、pytest、kubectl、curl 等）之前，在 agent 读取输出前剔除冗余内容，保留错误、行号、代码、diff 与合法 JSON；被裁剪的原文以 .raw 文件本地备份 24 小时可回读。通过 tkr init 为 Claude Code、Cursor、Codex、Antigravity、OpenCode、Windsurf 等安装 hook 自动改写，提供 tkr stats 统计本机节省量。单二进制、无账号、无代理服务器、无遥测，MIT 许可。
+以 `tkr` 命令运行的本地工具，置于 40 种常用 CLI 命令（git/cargo/pytest/gh/docker/kubectl 等）之前，在 agent 读取输出前剥离冗余内容，保留错误、行号、代码、diff 与可解析 JSON；每条被裁剪输出另存本地 `.raw` 备份（24 小时后删除），可通过 `tkr stats` 查看节省统计。通过 `tkr init --hook` 为 Claude Code、Cursor、Codex 等 agent 安装自动改写钩子，亦提供 stdio MCP 服务器供无钩子客户端使用。单二进制运行，无账号、无代理服务器、无遥测。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ tkr 是一个 Rust 编写的本地命令行工具，置于 40 个常用 CLI（gi
 
 ## 能力要点
 
-- tkr init --hook 为 Antigravity/Claude/Cursor/Codex/OpenCode 等自动安装改写 hook
-- 覆盖 40 个常用工具，保留错误与代码，JSON 压缩后保持可解析
-- 被裁剪输出本地备份（0600 权限，24 小时保留）可完整回读
-- tkr stats 按工具统计本机裁剪量与 token/费用估算
+- 覆盖 40 种常用 CLI 命令的输出裁剪，支持 stdin 管道自动识别 JSON/HTML/diff/日志
+- `tkr init --hook` 为 Claude Code、Cursor、Codex、Antigravity 等 agent 自动配置钩子
+- 每次裁剪保留 `.raw` 本地备份（0600 权限，24 小时清理），供按需回读原文
+- `tkr mcp` 提供零依赖 stdio JSON-RPC 服务器，暴露 3 个只读工具
 
 ## 适用场景
 
-- 让编码 agent 在运行 cargo test / git log 时少消耗 token
-- 长会话中避免重复编译错误与原始网页挤占上下文
-- SSH 远程或 devcontainer 环境中接入远程 agent
+- coding agent 频繁跑测试与 git 命令时压缩输出、降低 token 费用
+- 让 Claude Code/Cursor 等 agent 自动经由 tkr 清洗命令输出
+- 无 shell 钩子的 MCP 客户端（如 Claude Desktop、Zed）接入紧凑化读取
+- 统计并导出本地 token 节省卡片（PNG/SVG）
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L21: Coding agents waste your token limit on passing tests, repeated compiler errors, bot comments, and raw web pages. *
-> L70: tkr init --hook   # also installs auto-rewrite hooks/plugins (Antigravity, Claude, Cursor, Codex, OpenCode)
+> L70: tkr init --hook   # also installs auto-rewrite hooks/plugins (Antigravity, Claude, Cursor, Codex, OpenCode, Pi)
+> L104: `tkr mcp` is a zero-dependency stdio JSON-RPC 2.0 server exposing 3 read-only tools: `run_compact` (allowlist-only
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cf6736e5d6de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `77cb81bc12d6` · [字段定义](../../DATASET.md)*

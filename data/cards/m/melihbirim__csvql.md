@@ -2,17 +2,17 @@
 
 ⭐ 33 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
-**给 AI agent 提供只读 CSV SQL 查询的 MCP 服务器**
+**面向 AI agent 的就地 SQL 查询 CSV 的只读引擎与 MCP 服务器**
 
-以单个 Zig 二进制分发的只读 CSV 查询引擎与 MCP 服务器：对就地存放的 CSV/TSV/xlsx 运行 SELECT，无需导入或建库。面向让 AI agent 查询本地数据的场景，通过构建实现安全——解析器无写语句、二进制无网络代码，--mcp 模式限定可访问目录并限制输出行数与 JOIN 规模。仅支持内/左连接与有限子查询，不支持 Parquet/JSON 输入。
+单个 Zig 编译的二进制，对 CSV/TSV/.xlsx 首表直接执行 SQL SELECT 查询，无需导入数据库或启动服务。支持简单查询模式、管道输入、JSON/JSONL/Markdown 输出与 schema 查看。只读设计：无写操作 SQL、二进制无网络代码；聚合查询内存平坦。通过 `csvql --mcp` 提供 MCP 服务器，限定单目录访问并限制每调用约 100 行结果。提供 brew/pip/npm 安装途径与 Python/Node/Zig 库 API。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 构建级只读：无写语句、无网络代码、默认目录沙箱（--root）
-- MCP 输出上限约 100 行/12 KB，--deny-columns 屏蔽隐私列，--audit 输出 JSONL 审计记录
-- 聚合使用累加器而非装载数据集，0.7 GB 与 8 GB 文件内存均约 74 MB
-- 单二进制分发，另提供 Python/Node 库（csvql-query）
+- 单二进制就地查询 CSV，无导入、无服务端、只读无网络
+- 内置 MCP 服务器，供 agent 查询并限制目录范围与返回行数
+- brew/pip/npm 三种安装途径及 Python/Node/Zig 库 API
+- SQL 子集设计，不支持的操作报错而非返回错误数据
 
 ## 适用场景
 
-- 让 Claude Code/Claude Desktop 等 agent 用 SQL 查询本地大 CSV 文件
-- 远程服务器数据就地查询，仅 SQL 与小结果走网络
-- 对含敏感列的数据做受控分析，屏蔽指定列
+- 对本地大型 CSV 文件直接跑聚合查询而无需建库导入
+- 让 Claude 等 MCP 客户端以受限方式查询本地数据目录
+- 在脚本或管道中用 SQL 或简单模式过滤提取数据
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: **Give an AI agent SQL over your CSV files, not your computer.** Out of the box it can't write, can't reach the netw
-> L11: csvql (published as `csvql-query` on npm and PyPI, `csvql` on Homebrew) runs `SELECT` on CSV files where they sit: 
-> L58: ## For agents (MCP)
+> L7: **csvql runs SQL `SELECT` on CSV files where they sit.** One binary: no import, no server, no database.
+> L43: - **An MCP server for agents.** `csvql --mcp` gives an agent the same queries, confined to one folder, with results
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `62e5b20e1bb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5aecfc4bf6a6` · [字段定义](../../DATASET.md)*

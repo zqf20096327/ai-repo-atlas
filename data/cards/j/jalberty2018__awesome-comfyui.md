@@ -1,10 +1,10 @@
 # jalberty2018/awesome-comfyui
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
+⭐ 58 · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护 · 中文 README
 
-**ComfyUI 自定义节点每日更新的编目清单**
+**ComfyUI 自定义节点目录：为生成模型用户聚合每日更新清单**
 
-从 Comfy Registry 与 ComfyUI-Manager 抓取数据的 ComfyUI 自定义节点聚合清单，每日更新，按当日新增、趋势、当日推送三个板块列出节点条目，含星数与最近推送时间。覆盖图像/视频生成、音频、3D、人脸、工作流管理、Agent 面板等类别的节点描述。面向使用 ComfyUI 的研究者、爱好者等生成模型使用者，仅作目录聚合，不包含节点本身的安装步骤。
+聚合自 Comfy Registry 与 ComfyUI-Manager 的 ComfyUI 自定义节点清单，按“今日新增/今日热门/今日推送”分区列出条目，附星标数与最近推送时间，数据每日更新。内容覆盖视频生成、图像分割、LoRA 测试、音频处理、提示词管理、超分辨率等节点。README 本身不提供安装命令，仅做目录索引，条目描述由各节点仓库提供。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 数据每日更新，来源为官方 Comfy Registry 与 ComfyUI-Manager
-- 按当日新增、趋势、当日推送三个板块组织条目
-- 条目含星数、推送时间与节点功能描述
+- 数据来源为官方 Comfy Registry 与 ComfyUI-Manager，每日更新
+- 按新增/热门/推送三个分区组织条目，附星标与推送时间
+- 条目覆盖视频、图像、音频、提示词、模型加载等节点类型
 
 ## 适用场景
 
-- 浏览 ComfyUI 生态里有哪些自定义节点可用
-- 发现当天新发布或趋势上升的节点
-- 为工作流查找特定功能的节点（如视频超分、蒙版编辑）
+- 查找适合我工作流的 ComfyUI 自定义节点
+- 了解社区今天新增和热门的节点
+- 为特定任务（分割/上采样/TTS）寻找现成节点包
 
 ## 场景标签
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `07442694a6f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `83d2c526ca1d` · [字段定义](../../DATASET.md)*

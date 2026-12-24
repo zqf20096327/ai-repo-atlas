@@ -2,9 +2,9 @@
 
 ⭐ 329 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](skills.kalarislabs.com) · 组织维护
 
-**面向科研场景的 280+ AI agent 技能库，覆盖文献到投稿全流程**
+**为 AI agent 提供学术研究技能的开源技能集（250+）**
 
-由 Kalaris Labs 维护的开源 agent 技能库（MIT 许可），每个技能为含 SKILL.md、参考材料与脚本的文件夹，agent 按任务按需加载。技能覆盖研究全流程：假设生成、文献综述与 PRISMA、实验设计、数据分析（scanpy/rdkit/astropy 等 150+）、写作与去 AI 痕迹、引用核验（对照 Crossref/OpenAlex/arXiv）、期刊格式与同行评审应答。通过 skills.sh CLI、pip/uv、Claude Code 插件市场等方式安装；自述模型相关基准为小样本试点，不代跑实验。
+Kalaris Labs 维护的 Agent Skills 格式技能集，覆盖科研全流程：文献检索与引用核验、基金/论文写作、统计与假设检验、伦理（IRB）申请、复现包打包等。技能以文件夹形式包含分步指令、参考笔记与可复用的 Python 校验脚本，agent 按任务需要加载。面向非程序员科研人员（学生、博后、PI、科研支撑人员），通过 skills.sh、pip、Claude Code 插件市场、安装脚本等多种方式安装；限制包括：不代跑实验、不代提交，Node.js 18+ 与脚本所需的 Python 3.9+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 280+ 技能按研究阶段组织，agent 按需加载单个技能
-- citation-verification 对每条引用核验 Crossref/OpenAlex/arXiv
-- 提供 Claude Code 插件市场与按学科的字段捆绑包
-- 每个 PR 运行 Cisco skill-scanner、CodeQL 与注入 linter 扫描
+- 250+ 技能覆盖科研全生命周期（选题、文献、统计、写作、投稿、伦理）
+- 引用核验技能在 Crossref/DataCite/OpenAlex/arXiv 中查证每条参考文献并标记撤稿
+- 带校验脚本的防幻觉机制：强制查证、标记 [UNVERIFIED]、验证门与证据输出
+- MIT 许可，兼容读取开放 Agent Skills 格式的任意 agent
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 agent 帮我做文献综述和引用核验
-- 写论文时按目标期刊格式整理投稿材料并回应审稿意见
-- 按学科安装捆绑包辅助数据分析与实验设计
+- 让我使用的 AI 编程工具帮我检索并逐条核验论文引用
+- 让 agent 按 NIH/NSF/ERC 的格式要求起草基金申请
+- 跑 PRISMA 系统综述或元分析并生成可复现的复现包
+- 投稿前让 agent 检查稿件统计与参考文献规范性
 
 ## 场景标签
 
-`科研工具` `数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L49: **Research Agent Skills**, maintained by **Kalaris Labs**, is a free, open-source library of
-> L50: agent skills that gives your AI agent the methods of a careful scientist. Each skill is a folder
-> L7: ** 280+ open-source agent skills that take Claude Code, Codex, Cursor, Gemini CLI, Copilot or any Agent Skills harne
+> L7: **Agent skills that help AI coding agents do real research work: find and verify papers, write grant proposals and p
+> L38: ** 250+ free, open-source agent skills** for Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub
+> L39: Copilot, OpenCode, Windsurf and other tools that read the open Agent Skills format. A skill is a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `940ee2ca8d4b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ebbc89a1cdd5` · [字段定义](../../DATASET.md)*

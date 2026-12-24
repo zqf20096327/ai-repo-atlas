@@ -2,9 +2,9 @@
 
 ⭐ 111 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/velo4705/awesome-free-byok-models) · 个人维护
 
-**面向开发者的免信用卡免费 LLM API 清单**
+**免信用卡的免费 LLM API 清单，供开发者按 BYOK 接入**
 
-Awesome 系列清单，收录提供免注册信用卡、免费额度自动补充的文本生成 LLM API 服务商。按推荐与可补充额度两类组织，每个条目记录免费额度、Base URL、模型上下文长度、延迟与工具调用等能力核验表，数据来自服务商文档及 scripts/verify.py 的实测验证并标注核验日期。范围排除图像生成、试用后付费与需身份验证的服务；设移除政策维护条目有效性。面向开发者，用于将免费 API key 接入编码工具与自建应用。
+一份策展清单，收录当前提供可自动续期的免费额度、注册无需信用卡的文本生成 LLM API 提供商，按配额、上下文长度与延迟制表，标注各模型是否支持工具调用、Schema 与限流安全。收录范围明确排除图像生成、试用后付费、需实名/信用卡验证及逆向接入的服务，并声明移除策略；数据来自提供商文档与 scripts/verify.py 的实测验证，附验证日期。面向开发者，用于接入编码工具或自建项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Awesome 系列清单，收录提供免注册信用卡、免费额度自动补充
 
 ## 能力要点
 
-- 39 家免信用卡、免费额度自动补充的 API 服务商
-- 条目含额度、上下文、延迟、工具调用核验表与核验日期
-- 经 scripts/verify.py 实测验证并标注核验日期
-- 设条目移除政策维护免费额度有效性
+- 按配额、上下文、延迟三维度制表，附提供商免费额度与验证日期
+- 声明收录范围与移除策略（免费层付费化/停更/强制验证即移除）
+- 附 scripts/verify.py 实测配额与首 token 延迟
+- 列出各提供商的免费模型清单及其适用方向（Code/Reasoning/Vision）
 
 ## 适用场景
 
-- 为编程工具挑选免信用卡的免费 LLM API key
-- 额度用尽时在本清单内寻找备用服务商
-- 接入自建应用前核对各服务商配额与限制
+- 为编码工具寻找免信用卡的免费 API 提供商
+- 某提供商触发限流时从此清单切换到备选
+- 接入自建项目前核对当前免费额度与配额
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Awesome 系列清单，收录提供免注册信用卡、免费额度自动补充
 ## 证据(README 行号)
 
 > L9: Text‑generation LLM API models that are currently available as free and self‑replenishing from their API providers, 
-> L11: By using a **Bring Your Own Key (BYOK)** approach, you can plug your free API keys into **coding tools**, **custom 
-> L45: Filtered for coding and general chat capability across 39 Replenishable providers.
+> L19: **Scope:** Text-generation LLM API models with a *currently available, self-replenishing free tier* -- without requ
+> L31: Providers offering the strongest verified free tiers across different trade-offs, tabulated based on quota, context
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d7170ac43f4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f26828b9f75` · [字段定义](../../DATASET.md)*

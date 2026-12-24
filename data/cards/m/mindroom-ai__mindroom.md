@@ -2,9 +2,9 @@
 
 ⭐ 451 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mindroom-ai/mindroom) · [官网](https://mindroom.chat) · 组织维护
 
-**自托管的个人/团队 AI agent 聊天平台，接任意模型**
+**自托管的个人/团队 AI agent 聊天应用，接日历邮件文档等工具**
 
-MindRoom 让用户为日历、笔记、邮件、文档、代码等建立个人与团队 agent，每个 agent 是 Matrix 上的真实用户，可通过 MindRoom Chat、其他 Matrix 客户端或 Slack/Telegram/WhatsApp/Discord 桥接对话。每个 agent 可指定本地或云端模型，支持工具审批、沙箱执行、持久记忆（Mem0+ChromaDB）、知识库索引、定时任务与多 agent 协作。可通过 uvx 运行、macOS 原生应用或 Helm 部署到 Kubernetes。Apache 2.0 开源，可全栈自托管。
+MindRoom 是一个开源（Apache 2.0）的 AI agent 平台：每个 agent 以 Matrix 真实用户形式存在，用户在 MindRoom Chat、其他 Matrix 客户端或经桥接的 Slack/Telegram/WhatsApp/Discord 中与其对话。agent 可接入 100+ 工具（邮件、日历、GitHub、任意 MCP 服务器），具备持久记忆（Mem0+ChromaDB）、知识库 RAG、多 agent 协作路由、定时任务与沙箱执行。支持本地或云端模型按 agent/房间路由，可整栈自托管，macOS 提供 brew 安装的原生应用，部署支持 Python、uvx 与 Kubernetes/Helm。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ MindRoom 让用户为日历、笔记、邮件、文档、代码等建立个人�
 
 ## 能力要点
 
-- agent 以 Matrix 用户身份存在，多客户端与桥接接入
-- 每个 agent 可指定本地或云端模型（含 Ollama 路由）
-- 持久记忆、知识图谱与 Git/文件夹 RAG 索引
-- 工具审批、容器沙箱与 Matrix 端到端加密
+- 每个 agent 是 Matrix 上的真实用户，可经桥接进入 Slack/Telegram/WhatsApp/Discord
+- 持久记忆（Mem0+ChromaDB）、自动知识图谱与知识库 RAG 索引本地文件夹/Git 仓库
+- 按 agent/房间/线程路由模型，本地 Ollama 与云端模型混用
+- 工具调用审批、容器沙箱执行与 Matrix Olm/Megolm 端到端加密
 
 ## 适用场景
 
-- 把日历、待办、邮件和文档接入一个可对话的个人 agent
-- 团队共享 agent 处理邮件分类、周报与跨工具检索
-- 用本地模型在家庭服务器上处理私密数据
-- 让 agent 操作浏览器并在需要时交接控制权
+- 用个人 agent 管理日历、待办、语音转写的提醒和笔记
+- 让团队共享 agent 检索邮件、文档、工单和代码并起草邮件
+- 在家庭实验室/智能家居场景中经审批执行运维操作
+- 通过桥接在 Slack 等现有渠道中使用同一批 agent
 
 ## 场景标签
 
-`多智能体` `知识库管理` `RAG` `AI 助手` · 领域:Agent 开发
+`AI 助手` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L21: MindRoom gives you a personal agent for your calendar, notes, trips, and homelab, and shared agents for your team's
 > L22: Every agent is a real user on Matrix, the open chat standard, so you talk to it in MindRoom Chat, in any other Matr
-> L101: Pick a model per agent: a local one for your most personal data, a frontier one for coding. With local memory and 
+> L97: Personal agents and shared team agents connect to 100+ tools, including email, calendar, Slack, Jira, GitHub, and a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f4a44cd5e211` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6f73079ad284` · [字段定义](../../DATASET.md)*

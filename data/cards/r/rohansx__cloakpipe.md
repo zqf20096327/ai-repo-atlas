@@ -2,9 +2,9 @@
 
 ⭐ 53 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rohansx/cloakpipe) · [官网](https://cloakpipe.co) · 个人维护
 
-**AI agent MCP 工具调用的自托管策略执行网关**
+**给 agent 开发者的自托管工具调用门禁与审计层**
 
-一个 Rust 二进制，插在 agent 与其 MCP 工具服务器之间，对每个 tools/call 按 manifest 声明与可选 Cedar 策略逐层检查：未声明工具/参数默认拒绝、参数绑定到任务上下文、超限操作挂起等待人工签收审批、副作用调用记录幂等键防重复执行；每次决策写入签名哈希链账本，可离线验证。支持 stdio 与 Streamable HTTP 两种传输，可前置多个 MCP 服务器，状态存本地 SQLite，无需账号或网络服务；另提供影子模式生成 manifest、PII 伪名化转换。
+CloakPipe 是一个面向 AI agent 的开源控制平面：位于 agent 与其工具之间，按用户编写的规则检查每一次工具调用，默认关闭；有风险调用挂起等待人工批准，每个决策写入可离线验证的签名账本。以单个 Rust 二进制提供，本地 SQLite 存储，无需账号，允许决策不由模型做出。通过 mcp-proxy 包装任意 MCP 服务器，支持 Claude Code、Cursor、Codex 等接入方式。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- manifest 默认关闭：未声明工具与参数一律拒绝，one_of_context 将参数绑定任务上下文
-- Cedar 策略文件支持持久计数器限流、时间窗与 @approval 审批规则
-- 签名哈希链账本可由审计员离线一条命令验证
-- shadow 模式录制流量并用 cloakpipe infer 自动起草 manifest
+- 按 manifest 清单检查每次工具调用，默认关闭（closed by default）
+- 风险调用挂起，需人工批准该具体调用
+- 每个决策生成签名、哈希链账本，可离线验证
+- 单个 Rust 二进制 + 本地 SQLite，无账号
 
 ## 适用场景
 
-- 为生产 agent 的 MCP 工具调用加策略门禁，拦截提示注入引发的越权操作
-- 高风险操作（如退款）强制人工签收审批后放行
-- 输出可离线核验的决策账本供合规审计
-- 用 PII 伪名化转换隐藏调用参数中的个人数据
+- 拦截被提示注入诱导的越权工具调用
+- 对退款等高风险操作强制人工审批
+- 为 agent 操作生成可离线核验的审计账本
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:AI agent 安全/治理基础设施
 
 ## 证据(README 行号)
 
-> L5: A self-hosted policy-enforcement gate for AI agent tool calls.
-> L16: decision. CloakPipe sits between the agent and its MCP tool servers and
-> L168: `cloakpipe mcp-proxy --upstream "<server command>" --manifest <file>` runs
+> L5: The open-source control plane for AI agents.
+> L16: CloakPipe sits between an agent and its tools and checks every tool call
+> L96: |**Enforce**|`cloakpipe mcp-proxy` wraps any MCP server over stdio or HTTP. Contract, policy, approvals and budgets
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5474a4ca9d02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ff7f0dacb76a` · [字段定义](../../DATASET.md)*

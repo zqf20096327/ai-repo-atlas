@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
 
-**为 Claude Code 等 AI 编码代理提供 18 个工作流插件**
+**面向开发者的 Claude Code 插件集：git 工作流与代码审计**
 
-一组以命令形式运行的 AI 代理插件，覆盖提示词改写、git 工作流（.gitignore 生成、预检、提交与 PR）、代码审计（安全、性能、可访问性、合规、技术债）与发布检查（Swift/iOS）。全部 18 个在 Claude Code 运行，其中 11 个兼容 Codex 与 Cursor，并遵循 Agent Plugins 1.0 标准格式以便其他代理加载。通过各代理的插件市场或 skills.sh CLI 安装；Claude Code 专属插件依赖其 subagents、设置文件、CLAUDE.md 或 T3 Code 工具。
+一组运行于 Claude Code 的插件，覆盖提示词撰写、git 与项目工作流、代码审计与发布检查，包含无障碍审计、合规/许可证检查、性能瓶颈分析、安全审计、SEO 检查、技术债审计等 18 个插件，每个插件以斜杠命令形式提供。其中 11 个插件还可在 Codex 与 Cursor 中运行，遵循 Agent Plugins 1.0 格式；Claude Code 专属插件依赖其 subagents、规则文件、状态栏等机制。通过插件市场命令、Codex CLI、Cursor 团队市场或 skills.sh CLI 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 18 个插件按需安装，各自添加独立的斜杠命令
-- 11 个插件同时兼容 Codex 与 Cursor，遵循 Agent Plugins 1.0 格式
-- 审计类插件接受参数，支持计划任务与无人值守运行
-- 另以 SKILL.md 形式发布在 skills.sh，可单独复制技能文件
+- 18 个插件均可在 Claude Code 运行，11 个兼容 Codex 与 Cursor
+- 审计类插件覆盖安全、性能、合规、无障碍、技术债等类别，支持参数化无人值守运行
+- 遵循 Agent Plugins 1.0 格式，可被其他支持该标准的 agent 加载
+- 提供 marketplace 安装与 skills.sh CLI 两种安装途径
 
 ## 适用场景
 
-- 让 AI 代理执行 git 预检并一键提交创建 PR
-- 对代码库做安全、性能或开源依赖许可证审计
-- 把网站视觉参考转成可复用的设计语言画布
-- 在 CI 流程中无人值守地跑审查与发布前检查
+- 在开发流程中执行代码安全与性能审计
+- 生成并规范化 .gitignore、提交、推送与 PR 创建
+- 对网站做 SEO/AEO/GEO 检查并生成结构化数据
+- 管理团队知识库与 CLAUDE.md 规则文件
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7: Plugins for prompt writing, git and project workflows, code audits and release checks. All 18 run in Claude Code, an
-> L36: The Claude Code-only plugins depend on Claude Code subagents, settings files, rules, the status line, CLAUDE.md or 
+> L11: ## Plugins
 > L92: The plugins that run in Codex and Cursor follow the Agent Plugins 1.0 format, with a `plugin.json` at the root of e
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `fcb4a2fc0988` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c436c61a6f2d` · [字段定义](../../DATASET.md)*

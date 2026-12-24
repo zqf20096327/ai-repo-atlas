@@ -2,15 +2,15 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
 
-**评测数据 agent 的基准：15 领域任务与细粒度技能标签**
+**面向研究者的数据科学 agent 基准评测集**
 
-AgenticDataBench 是一个用于评测基于 LLM 的数据 agent 的基准，覆盖真实世界数据科学工作流的自动化任务。它提供 15 个领域（含 B2B 金融科技场景）的 344 个任务（246 公开 DevSet + 98 私有 TestSet），附真实标注与技能级细粒度评估；任务由真实任务与生成器合成任务组合而成，并附带从大规模任务方案中提取的可复用技能聚类。用户可本地运行官方评测器并提交结果进入排行榜。
+用于评测基于 LLM 的数据 agent 的基准：覆盖 15 个领域的真实任务，提供细粒度 ground-truth 标签，围绕可复用的数据科学技能组织（skill_cluster），并含任务生成器（generator）。用户在本地运行官方 evaluator（v1.2.3）评测自己的 agent，可提交 DevSet（246 公开任务）结果或 TestSet（98 私有任务）代码归档上榜；排行榜已含 Qwen3.5-397B-A17B、Kimi-K2.5、Claude Sonnet 4.6 在 Smolagents、DA-Agent、Claude Code、CodeX 框架上的初始结果。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,15 @@ AgenticDataBench 是一个用于评测基于 LLM 的数据 agent 的基准，覆
 
 ## 能力要点
 
-- 覆盖 15 个领域的数据 agent 评测任务与 ground-truth 标注
-- 技能级细粒度性能评估（skill_cluster）与任务生成器（generator）
-- 支持社区提交：本地评测结果文件或私有测试集代码沙箱执行
-- 排行榜初始结果覆盖多模型与多 agent 框架
+- 15 个领域任务，含细粒度技能级（skill-level）评测指标
+- DevSet 246 个公开任务本地评测 + TestSet 98 个私有任务沙箱评测双通道提交
+- 技能聚类（skill_cluster）与任务生成器（generator）可独立探索
+- 数据集通过 HuggingFace 分发
 
 ## 适用场景
 
-- 评测我自己开发的数据分析 agent 在真实任务上的表现
-- 查看各模型与 agent 框架在数据科学任务上的排行榜结果
-- 复用其技能聚类和任务生成器构建自己的评测任务
+- 为我的数据科学 agent 争取排行榜排名
+- 按技能维度分析 agent 在数据工作流各环节的表现
 
 ## 场景标签
 
@@ -38,7 +37,8 @@ AgenticDataBench 是一个用于评测基于 LLM 的数据 agent 的基准，覆
 ## 证据(README 行号)
 
 > L9: AgenticDataBench is a comprehensive benchmark for evaluating LLM-based data agents that automate real-world data sci
-> L13: AgenticDataBench enables detailed evaluation of data agents, offering both overall accuracy and fine-grained, skill
+> L25: - **DevSet Evaluation (246 public tasks)**: Run your agent locally with the official evaluator (`v1.2.3`) and submi
+> L39: - **Datasets**: Download from HuggingFace → `testbed/datasets/`
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `154871f3740f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f9a13b84a5e5` · [字段定义](../../DATASET.md)*

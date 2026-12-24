@@ -2,9 +2,9 @@
 
 ⭐ 43 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/acoyfellow/my-ax) · 个人维护
 
-**单人自托管的个人 AI Agent 运行环境（部署于 Cloudflare）**
+**自托管在 Cloudflare 上的个人 AI 代理运行环境**
 
-作者自用的个人 AI 操作环境，部署在 Cloudflare（Workers、Durable Objects、D1、KV、R2、Workers AI、Browser Rendering）之上，以 Cloudflare Access 为唯一信任边界。Agent 可在多种表面执行动作：零容器 Spore 单元、常驻 Personal Apps、持久 Linux 沙箱（快照至 R2）、经出站配对的真实机器、Canvas 组件与公共网页浏览。提供 WebRTC 全双工语音、24/7 自主任务（Autonomous Missions）、带预算与验证回执的子 Agent 委派、90 天运行追踪查询（brain_query），以及 SIGKILL 级停止按钮。README 明确声明非通用产品、无 onboarding、无多租户与向后兼容承诺。
+面向单一操作者的个人 AI 代理环境，部署在 Cloudflare Workers/Durable Objects 上，以 Cloudflare Access 单一身份为信任边界，个人机器零入站端口。代理可通过 Spores 零容器单元、永久 Personal Apps（PWA）、持久 Linux 沙箱（快照至 R2）、外联配对机器（machinectl）、浏览器与 Canvas 等表面执行动作；支持 WebRTC 全双工语音与 24/7 自主任务，每次运行留有可查的 receipt，可用 brain_query 检索 90 天的速度、成本、工具与错误数据。README 明确声明这是作者自用环境，不承诺多租户或向后兼容。
 
 ## 筛选速览
 
@@ -21,25 +21,24 @@
 ## 能力要点
 
 - 以 Cloudflare Access 为唯一信任边界，个人机器零入站端口
-- 多种 Agent 执行表面：Spores、Personal Apps、持久沙箱、配对真实机器
-- WebRTC 全双工语音与 24/7 自主 Mission（预算/tick 上限、二值验证门）
-- 每次运行生成回执，brain_query 可查 90 天速度/成本/工具/错误
+- 多表面执行：Spores、Personal Apps、持久沙箱、配对机器、浏览器、Canvas
+- WebRTC 全双工语音（OpenAI Realtime/Gemini Live/Workers AI）与 24/7 自主任务循环
+- 每次运行生成 receipt，brain_query 可查 90 天运行 traces
 
 ## 适用场景
 
-- 自托管一个围绕个人设备与习惯构建的 AI Agent 环境
-- 让 Agent 在沙箱和配对机器上写文件、跑命令并留审计回执
-- 通过语音对话或异步 Mission 让 Agent 自主执行任务后回来查看结果
+- 在自有 Cloudflare 账户上运行一个个人 AI 代理并远程操作配对机器
+- 让代理长期自主执行任务并在完成时推送通知
+- 为代理生成的 UI 与应用保持统一设计语言
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: > My AX is a one-person personal AI operating environment on Cloudflare — built around my own machines, habits, tast
-> L19: - **One identity owns everything.** Cloudflare Access is the sole trust boundary — browser sessions, **Managed OAut
-> L40: - **Frontier + Workers AI catalog.** Routes across Anthropic (`Opus/Sonnet 5.6`, `Opus/Sonnet/Haiku 5.5`, `Fable 5.
+> L21: - **Voice-first or async — never babysitting a spinner.** Talk full-duplex over WebRTC (`GPT Live 1.2`, `GPT Realti
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `345636efacfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a3d412b30495` · [字段定义](../../DATASET.md)*

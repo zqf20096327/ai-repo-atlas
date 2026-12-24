@@ -1,10 +1,10 @@
 # call518/MCP-Airflow-API
 
-⭐ 54 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/call518/MCP-Airflow-API) · [官网](https://deepwiki.com/call518/MCP-Airflow-API) · 个人维护
 
-**让 MCP 客户端用自然语言操作 Apache Airflow 的服务器**
+**给 Airflow 用户的 MCP 服务器：用自然语言查询和操作工作流**
 
-一个 MCP 服务器，将自然语言请求转换为 Apache Airflow REST API 调用，支持 Airflow 2.x（API v1）与 3.x（API v2），通过 AIRFLOW_API_VERSION 切换。可检查 DAG、任务实例、变量、连接等；默认只读，修改类操作需显式开启 ALLOW_MODIFY_OPERATIONS。提供 MCPB 包、PyPI/uvx、源码与 Docker Compose 四种部署方式，支持 stdio 与 Streamable HTTP 传输，另含可选 MCPO OpenAPI 代理。需要可访问的 Airflow 实例及账号凭据。
+将自然语言请求转换为 Apache Airflow REST API 调用的 MCP 服务器，支持 Airflow 2.x（API v1）与 3.x（API v2），通过 AIRFLOW_API_VERSION 切换。提供 DAG、任务实例、池、变量、连接、集群健康等约 43-45 个工具；默认只读，需设置 ALLOW_MODIFY_OPERATIONS=true 才开放触发/暂停等变更操作。支持 stdio 与 Streamable HTTP 传输，可配 Claude Desktop（MCPB 包）、OpenWebUI（Docker Compose）或经 MCPO 兼容 OpenAPI 客户端。要求 Python 3.12+ 与可访问的 Airflow API 账户。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 单一服务器同时支持 Airflow 2.x API v1 与 3.x API v2
-- 默认只读模式，修改操作需 ALLOW_MODIFY_OPERATIONS=true 开启
-- 支持 stdio 与 Streamable HTTP 两种传输方式
-- 提供 Claude Desktop MCPB 包与 Docker Compose 一键部署栈
+- 同时支持 Airflow 2.x API v1 与 3.x API v2
+- 默认只读模式，变更操作需显式开启 ALLOW_MODIFY_OPERATIONS
+- 提供 Claude Desktop MCPB 安装包与 OpenWebUI Docker Compose 部署
+- 可选 MCPO 代理兼容 OpenAPI 客户端
 
 ## 适用场景
 
-- 在对话界面用自然语言查询 DAG 运行状态与失败任务
-- 让 LLM 客户端触发、暂停、恢复 Airflow 工作流
-- 通过 OpenWebUI 为团队搭建 Airflow 运维对话入口
+- 用自然语言查看正在运行的 DAG 和最近失败的任务实例
+- 在 OpenWebUI 聊天界面中管理 Airflow 集群
+- 以只读方式让 LLM 客户端安全巡检调度集群状态
 
 ## 场景标签
 
-`工作流自动化` `MLOps` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: MCP-Airflow-API turns plain-language requests into Apache Airflow REST API
 > L21: - Use local stdio or Streamable HTTP transport.
+> L22: - Run with Claude Desktop, OpenWebUI, any MCP client, or the optional MCPO
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `417bde22ad78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7d9a5b540316` · [字段定义](../../DATASET.md)*

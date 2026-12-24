@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
 
-**AWS 官方教程：用 pgvector 与 Bedrock 构建 Agentic RAG 应用**
+**四小时自学 Workshop：用 pgvector 与 Bedrock 构建多智能体应用**
 
-aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvector 基础语义检索、Agentic RAG、Aurora ML 数据库内调用 Bedrock、PostgreSQL MCP 服务器查询、语义缓存与会话记忆、多 Agent 编排 Capstone。以 Strands Agents 编排、Claude 模型生成、Titan Text Embeddings V2 嵌入。提供 AWS 活动环境、自有账户 CloudFormation 部署与本地开发三种路径，所有依赖版本锁定，另附成本与资源清理指南。
+AWS 官方示例仓库，包含六个实验室（约 4 小时）：pgvector 语义检索、Agentic RAG、Aurora ML 数据库内 AI、PostgreSQL MCP 查询、语义缓存与对话记忆、多智能体编排 Capstone。使用 Strands Agents 框架与 Amazon Bedrock 上的 Claude Sonnet/Haiku 及 Titan Text Embeddings V2，依赖 Aurora PostgreSQL 与 ElastiCache for Valkey。可通过 AWS 活动、自有 AWS 账户（CloudFormation 部署）或本地开发三种方式运行，各版本经锁文件固定。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvec
 
 ## 能力要点
 
-- 六个递进实验覆盖向量检索到多 Agent 编排
-- 通过 PostgreSQL MCP 服务器以只读角色查询实时数据
-- 语义缓存与可跨重启的会话记忆（ElastiCache for Valkey）
-- 每个实验提供环境自检命令与版本锁定机制
+- 六个实验室覆盖向量检索、Agentic RAG、MCP 数据查询与多智能体编排
+- 从 SQL 直接调用 Bedrock 的 Aurora ML 数据库内 AI（Lab 3）
+- 每实验室配备环境自检脚本（uv run python -m workshop_common.check）
+- 所有依赖版本经 pins.py 与 uv.lock 锁定并由 CI 校验
 
 ## 适用场景
 
-- 按教程逐步学习在 Aurora PostgreSQL 上构建 Agentic RAG
-- 为产品目录搭建语义搜索与来源可追溯的问答
-- 在 SQL 中直接调用 Bedrock 做嵌入与摘要
+- 学习 pgvector 的语义检索、混合搜索与 HNSW 索引用法
+- 搭建带溯源的 Agentic RAG 流程
+- 实践基于 MCP 的只读数据查询智能体
+- 了解多智能体编排与对话记忆的实现方式
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvec
 ## 证据(README 行号)
 
 > L1: Workshop cover: Build Agentic AI Applications with pgvector on Amazon Aurora PostgreSQL, a self-paced workshop of si
-> L41: |Lab|Name|What you build|Time|
-> L48: |6|Capstone: Multi-Agent Assistant|An orchestrator that asks three specialist agents, keeps the conversation in Val
+> L5: Which five products would you recommend from a catalog of 10,002? Use pgvector in Aurora
+> L6: PostgreSQL to find them. Then use Strands Agents and Amazon Bedrock to answer questions about
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 mid · 依据 README sha `c485474f43a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cb743521924a` · [字段定义](../../DATASET.md)*

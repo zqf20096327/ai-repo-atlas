@@ -2,15 +2,15 @@
 
 ⭐ 54 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ibra-kdbra/Math-Problems) · [官网](https://docs-math.vercel.app) · 个人维护
 
-**36 个计算数学可视化项目合集：混沌、分形、加密与优化算法实现**
+**计算数学可视化项目集：36 个混沌/分形/算法实现**
 
-收录 36 个用 C/C++/Python/JavaScript/Java/Go 实现的计算数学项目，按动力系统与混沌、分形几何、复杂系统与人工生命、数值方法、数论、密码学、优化搜索等主题组织；每个项目带 project.yaml 清单，索引由清单生成。提供发布页预编译包（Windows/macOS/Linux）、docs 站浏览器内 explorer、以及 mp.py 任务脚本统一执行 list/deps/ci/run。部分项目需 CMake/Make 构建，浏览器类项目无依赖。
+围绕计算数学的项目集合，收录 36 个项目，覆盖混沌动力系统、分形几何、人工生命、数值线性代数、数论、密码学、元启发式优化与布尔最小化等领域，使用 C、C++、Python、JavaScript、Java、Go 实现。每个项目带 project.yaml 清单，索引由清单生成；通过脚本 mp.py 列出、装依赖、构建测试与运行项目；发布页提供 Windows/macOS/Linux 可执行包，部分项目另有浏览器版 explorer。与 AI 模型或推理无直接关联，主题标签中的 ai 未在 README 中对应内容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 36 个项目覆盖混沌、分形、人工生命、密码学、元启发优化等主题
-- mp.py 脚本统一列出、装依赖、构建测试和运行各项目
-- release 附 Windows/macOS/Linux 预编译包，docs 站提供浏览器内运行页面
-- 项目含 AES/SHA-256/RSA 的 C11 实现与后量子 KEM 基准对比
+- 36 个项目横跨 8 个数学领域，6 种语言实现
+- 统一 project.yaml 清单与 mp.py 任务脚本（list/deps/ci/run）
+- release 附 Windows/macOS/Linux 开箱可执行包
+- Lorenz、Mandelbrot、Lenia、Particle Life 等可视化实现含交互控制
 
 ## 适用场景
 
-- 学习洛伦兹系统、Mandelbrot 集等混沌与分形系统的可视化实现
-- 查看 AES、RSA、后量子密码的参考实现与性能基准
-- 跑元启发优化算法（萤火虫、花授粉、多目标蝙蝠）做实验
-- 按清单逐个构建和冒烟测试各数学项目
+- 学习混沌系统与分形几何的可视化实现
+- 参考多语言数值算法与密码学标准实现
+- 下载可执行程序直接运行数学演示
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+ · 领域:科学计算/教育可视化
 
 ## 证据(README 行号)
 
 > L25: This repository is a structured exploration of computational mathematics: 36 projects in C, C++, Python,
-> L43: python3 scripts/mp.py ci lorenz-attractor     # build, test and smoke-run it
-> L54: |**Chaos Equations** `Math_Chaos/Chaos-Equations`|Iterates random two-dimensional quadratic maps whose coefficients
+> L41: python3 scripts/mp.py list                    # every project, its status and build system
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `667073a71863` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6dd7bedc9532` · [字段定义](../../DATASET.md)*

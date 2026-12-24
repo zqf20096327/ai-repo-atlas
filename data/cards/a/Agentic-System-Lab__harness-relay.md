@@ -1,10 +1,10 @@
 # Agentic-System-Lab/harness-relay
 
-⭐ 76 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护
+⭐ 76 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Agentic-System-Lab/harness-relay) · [官网](https://harnessrelay.app/) · 组织维护 · 中文 README
 
-**让多个 AI 编码 CLI 协作组队的本地工作台**
+**本地 AI 团队工作台：编排多款编码 agent CLI 协作**
 
-本地桌面应用（macOS/Windows/Linux），将用户已有的 Claude Code、Codex、Grok、Cursor 等七个官方 CLI 与五个开源编码代理接入同一工作区：lead agent 从模板挑选或设计团队（角色、模型、回合顺序），消息以单一流汇总；支持分支回复、并行 git worktree、回合级权限审批、长期记忆、自动化与技能（/）调用。也可接入自有 OpenAI 兼容服务器（如 vLLM）。可通过 GitHub Codespaces 免安装试用。
+一个本地桌面工作台，把 Claude Code、Codex、Grok、Antigravity、Copilot、Muse Code 等官方 CLI 与 OpenCode、Goose、Cline、OpenHands、Pi 等开源编码 agent 纳入同一界面，由 lead agent 按问题挑选或设计团队并分配角色与轮次。运行使用用户自己的登录与 API key，支持自定义 ACP 兼容 CLI 接入、git worktree 隔离编辑、权限审批、自动化任务、长期记忆与 token/费用统计。提供 macOS/Windows/Linux 桌面应用，也可通过 GitHub Codespaces 免安装试用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一个工作区运行 7 个官方 CLI 与 5 个开源编码代理，可混合组队
-- lead agent 自动挑团队、评审回复并支持长期记忆与自动化建议
-- 每目录 git 仓库化，并行模式各成员独立 worktree，diff 展示改动
-- 自带浏览器/邮件/日历 MCP 工具与共享 Linux 桌面（Cua）
+- 聚合 11 个编码 agent CLI 与自定义 ACP harness 于一个本地工作区
+- lead agent 自动挑选/设计团队，支持轮询、并行、中继对话与 @mentions
+- git worktree 隔离编辑、diff 展示、团队检查与分级权限审批
+- 自带浏览器/邮件/日历 MCP 工具，外发消息经 outbox 审批
 
 ## 适用场景
 
-- 让多个编码 CLI 以团队成员身份协作处理开发任务
-- 把发布拆成多子任务项目并行推进
-- 在自有 vLLM 模型服务器上运行代理做合同审阅等敏感工作
-- 数据诊断、深度研究、营销文案等非代码场景的代理协作
+- 把发布拆成多任务项目并让多个 agent 并行协作
+- 在自建 vLLM 服务器上运行多 agent 做合同审查等工作
+- 对比多个编码 agent 对同一问题的回答并分支追问
+- 为调研、数据分析、营销等非代码场景组建 AI 团队
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Harness Relay in 83 seconds: a local AI team workspace built for AI-native users, powered by the AI CLIs you use. T
-> L13: **Built for AI-native users.** A local workspace where the real **Claude Code, Codex, Grok, Cursor, Antigravity, Co
+> L13: **Built for AI-native users.** A local workspace where the real **Claude Code, Codex, Grok, Antigravity, Copilot an
+> L38: - **Eleven coding agents plus your own ACP harnesses, one local workspace**: the CLIs you already have, with their 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 low · 依据 README sha `a92e1f8833a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5aee303b47fc` · [字段定义](../../DATASET.md)*

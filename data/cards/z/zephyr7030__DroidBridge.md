@@ -2,9 +2,9 @@
 
 ⭐ 58 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**让 AI agent 操作 Android 手机的设备端 MCP 服务器**
+**安卓上的 MCP 服务器，让 AI 代理查看和操作手机**
 
-运行在 Android 手机上的 MCP 服务器，使 Claude、Gemini、ChatGPT 等 agent 能通过自然语言操作手机：屏幕视觉操作、应用启动、通知读写、文件管理与命令执行等，并以 8 类工具暴露能力。提供普通 App 版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch 模块）两种形态，无需 PC 或 ADB。远程连接支持内置 Tailscale、root 版 Cloudflare Tunnel 与 OpenAI 官方安全隧道；自动化任务保存于手机本地定时或由通知触发执行，不依赖 agent。
+运行于 Android 13–17 手机的设备端 MCP 服务器，向 ChatGPT、Gemini、Claude 等 AI 代理暴露屏幕查看、点击输入、文件、命令、通知、网络诊断与自动化等工具。提供普通版 APK（无 root，配合 Shizuku/Accessibility）与 root 版 Magisk/KernelSU/APatch 模块两种形态；远程连接经内置 Tailscale、Cloudflare Tunnel 或自定义隧道，也可走 ChatGPT 官方隧道或本地 MCP。自动化保存在手机上按时或按通知触发，无需代理在场。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 设备端 MCP 服务器，支持本地与远程（Tailscale/Cloudflare Tunnel/OpenAI 隧道）连接
-- 8 类工具：视觉操作、应用/通知、文件系统、命令、网络、自动化等，每类标注只读或可变更
-- 自动化任务离线运行：定时、日历规则或通知触发，root 版重启后仍持续
-- 远程 agent 逐一配对审批，6 位配对码一次性使用，可随时撤销
+- 设备端 MCP 服务器，无需 PC 与 ADB，提供 8 类工具（visual/android/filesystem/command/network/automation/task_control/context）
+- 第二屏机制：代理在独立屏幕工作，用户可随时停止、接管或代为完成一步
+- 自动化保存在手机本地按时/按通知触发，root 版重启后延续
+- 远程代理逐个配对审批，6 位配对码一次性、10 分钟有效，可随时撤销
 
 ## 适用场景
 
-- 用自然语言让 agent 帮我设置闹钟、回复短信、清理下载目录
-- 把重复的手机操作交给 agent 固化为定时自动化任务
-- 远程从电脑或网页端 agent 控制家中的手机
+- 用自然语言让 AI 代理设置闹钟、回复短信、整理下载文件
+- 在第二屏让代理自动操作应用，自己继续用手机
+- 把常用操作保存为定时或通知触发的自动化任务
+- 通过 Tailscale/Cloudflare Tunnel 从网络上的代理远程控制手机
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7:  An MCP server that runs on your Android phone, so Claude, Gemini, ChatGPT and other agents can use it.
-> L174: The endpoint speaks MCP 2026-07-28 and also serves clients that begin with `initialize` (2025-03-26, 2025-06-18 an
+> L7:  An MCP server that runs on your Android phone, so ChatGPT, Gemini, Claude and other agents can use it.
+> L44: - **Ask once, keep it running.** Automations are saved on the phone and run on time, or when a notification arrives
+> L203: |`visual`|See the screen, tap, multi-tap, swipe, drag, pinch, rotate, type and press keys, up to 30 steps at once;
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cbd3f34ba61b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `19e9b0fc16d7` · [字段定义](../../DATASET.md)*

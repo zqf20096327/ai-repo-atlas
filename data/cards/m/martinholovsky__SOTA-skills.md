@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/martinholovsky/SOTA-skills) · [官网](https://probably.group) · 个人维护
 
-**给 AI 编码代理加载工程最佳实践规则的技能库**
+**为 AI 编码助手提供 43 条工程最佳实践规则的技能库**
 
-为 Claude Code、Codex、Gemini CLI 等 AI 编码代理提供 43 个技能（352 个文件）的工程规则库，覆盖安全、架构、API、数据库、测试与运维，含十种语言专属技能。任务经 sota router 自动映射到对应技能并按需加载，支持 BUILD（构建）与 AUDIT（审计）两种模式，规则在每轮提示中重申以在长会话中保持生效。通过 Claude Code 插件市场或脚本安装到本地，作者称加载后最佳实践覆盖率从约 59% 升至约 98%（README 自报数据）。
+面向 Claude Code、Codex、Gemini CLI 等 AI 编码助手的工程规则库，含 43 个技能（352 个文件），覆盖安全、架构、API、数据库、测试与运维及 10 种语言。通过 sota 路由器按任务加载匹配的规则文件，每轮对话重申路由指令，支持 BUILD 与 AUDIT 两种模式。以 Claude Code 插件或 clone 后运行安装脚本两种方式安装，内容许可 CC BY 4.0，代码许可 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 43 个技能覆盖安全/架构/API/数据库/测试/运维与 10 种语言
-- sota router 按任务自动路由，仅加载所需规则文件
-- BUILD 与 AUDIT 双模式及 7 个斜杠命令（含 /sota-deep-audit）
-- 规则每轮重申的提示路由机制，支持多代理目标安装
+- 43 个技能按任务自动路由，仅加载所需规则文件
+- BUILD 与 AUDIT 双模式，可构建新代码或审计现有代码
+- 每轮提示重申路由指令，规则可在长会话中保持生效
+- 除 Claude Code 外可安装到 Codex、Copilot、Cursor、Gemini CLI
 
 ## 适用场景
 
-- 让编码代理按工程规范写新代码
-- 对既有仓库逐项审计代码质量与安全隐患
-- 无人值守的会话式任务续作与收尾归档
+- 让 AI 编码助手在写代码时遵循安全与测试等工程规范
+- 对已有代码库按条目做完整审计并生成修复建议
+- 非托管/夜间无人值守的自动化会话中保持规则约束
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`提示工程` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: a library of engineering rules that your assistant (Claude Code, Codex, Gemini CLI and others)
+> L11: **Make your AI coding assistant build and audit like your most senior engineer.** SOTA-skills is
 > L16: How it works: a plain prompt is routed automatically — the sota router maps the task to skills, only the matching r
 > L30:  Native on Claude Code; other agents get the skills but not the per-turn reminder, and no lift
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `80ed9737227e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1d8efc4a1497` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ilang-ai/Mem-Forever
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ilang-ai/Mem-Forever) · [官网](https://ilang-ai.github.io/Mem-Forever/) · 组织维护 · 中文 README
 
-**给 AI agent 提供 Git 原生持久记忆与凭据管理的引擎**
+**给 AI agent 的 Git 原生持久记忆引擎，跨多个编码工具使用**
 
-基于 iLang v5.0 协议的 Git 原生持久记忆引擎（v3.3）：一个私有 Git 仓库作为跨工具的 agent 大脑，用 Kolmogorov 派生、里程碑交接与确定性消除替代对话堆积，声明启动上下文开销约 400 token 且不随历史增长；凭据采用 plain/encoded/sealed 三态与仓库外机器授权，恢复路径仅依赖 Git 仓库与 Python 3.10+ 标准库。支持无工具网页聊天（粘贴消息）与带 shell 的 agent 两种接入方式，仅要求 git 与 Python，无第三方依赖、无遥测。
+基于 iLang v5.0 协议的 Git 原生持久记忆引擎：一个私有 Git 仓库作为可移植的 agent 记忆库，通过 Kolmogorov 式生成推导（K→T→C）、里程碑交接（handoff/CURRENT.md）与确定性消除（::EXCLUDE）记录工作状态，启动时读取约 400 token 的 BRAIN.md，其余按需加载。凭证采用 plain/encoded/sealed 三态管理与仓库外机器授权（brain.py），恢复路径仅需 Python 3.10+ 标准库。支持无工具的网页聊天、有 shell 的各类编码 agent 及已打开仓库的 agent 三种使用方式。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- K→T→C 生成式派生记忆，声明启动上下文约 400 token 且不随会话数增长
-- 三态凭据（plain/encoded/sealed）与仓库外 .git/config 机器授权机制
-- ::BOUNDARY 来源溯源与写入/读取双重审查，agent 不可篡改边界
-- 单命令零口令恢复（brain.py ledger decode），恢复路径零 LLM 参与
+- 以私有 Git 仓库存储记忆，启动上下文固定约 400 token 并按需懒加载
+- 三态凭证管理（plain/encoded/sealed）与仓库外机器授权防止克隆携带权限
+- 恢复路径仅依赖 Python 3.10+ 标准库，无第三方 CLI 依赖、零遥测
+- 提供 brain.py 工具（init/check/handoff review/ledger/paste 等）与 5 份镜像指令文件
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等编程 agent 跨会话延续工作状态与决策记录
-- 在多个 AI 编程工具间迁移而不丢失项目记忆与凭据访问权限
-- 管理 agent 可访问的服务器、API 与密钥并防提示注入窃取授权
-- 无工具的网页聊天中通过粘贴消息读取/写回记忆块
+- 在 Claude Code/Codex/Cursor 等工具间切换时让新 agent 接续上一步工作
+- 把 README 粘贴进无工具的网页聊天以传递记忆
+- 让 agent 安全地访问服务器凭证而不暴露或外泄密钥
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L49: > **Mem-Forever (v3.3)** is a Git-native persistent memory engine built on the iLang v5.0 protocol. One private Git
-> L64: - **O(1) Startup Tax + Lazy On-Demand Loading**: Every session boots through `BRAIN.md` (**measured at ~400 tokens*
+> L120: Both blocks end in the same place: a private brain on your disk, checked, on branch `main`, ready to push to an em
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `61cb97300b9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6c7db726b1f6` · [字段定义](../../DATASET.md)*

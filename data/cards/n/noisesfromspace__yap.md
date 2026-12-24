@@ -2,15 +2,15 @@
 
 ⭐ 34 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
 
-**以 Neovim 缓冲区为对话载体的 LLM 编码 agent**
+**把 LLM agent 会话放进可编辑 Neovim 缓冲区的编码助手**
 
-将 LLM agent 的对话实现为可编辑的 Neovim Markdown 缓冲区：删除消息即从下轮发送中移除，编辑回复后模型从修改版本继续，支持 undo 回溯与 :YapFork 分叉会话。内置工具可读写文件、运行 bash、抓取 URL 并委派子 agent；支持 MCP 扩展、运行中转向（steer/queue）与模型切换。架构为 Lua 前端加每会话一个 Go 后端。需 Neovim 0.13+、Go 构建后端、ripgrep；Linux 沙箱依赖 bubblewrap（可选）。
+一个以 Neovim 缓冲区为交互界面的 LLM agent：整个对话是一个可编辑的 Markdown 会话文件，用户可以删除消息、修改回复、撤销后用 :YapFork 分叉出新的会话方向。agent 内置读写文件、运行 bash、抓取 URL 与委派子 agent 的工具，支持 MCP 扩展、运行中转向（steer/queue）、中途切换模型、模板与技能、Run/Deny 审批与 Linux bubblewrap 沙箱。前端为 Lua、后端为 Go（yap serve），需 Neovim 0.13+、Go 与 ripgrep，凭据通过环境变量引用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 会话即可编辑的 Markdown 文件，删除/编辑消息改变后续生成
-- 内置文件读写、bash 执行、URL 抓取与子 agent 委派，支持 MCP 服务器
-- 运行中 steer/queue 消息与会话内模型切换
-- 破坏性命令与密钥路径需 Run/Deny 批准，Linux 提供 bubblewrap 沙箱
+- 会话即 Markdown 文件：编辑/删除/撤销直接决定后续对话内容，:YapFork 分叉会话
+- 内置工具：读写文件、运行 bash、抓取 URL、委派带独立会话文件的子 agent，只读调用可并发
+- 运行中转向：# @steer / # @queue 消息、运行中切换模型、winbar 显示任务/模型/花费/上下文用量
+- Run/Deny 审批、密钥路径拦截，Linux 上 bubblewrap 沙箱与可选会话 jail
 
 ## 适用场景
 
-- 在熟悉的 Neovim 编辑流程中与编码 agent 协作改代码
-- 通过编辑对话内容控制 agent 的走向并分叉尝试不同方案
-- 接入 MCP 服务器扩展网页搜索、GitHub 等工具
+- 在 Neovim 中以对话方式让 agent 修改代码与执行命令
+- 以编辑文本的方式回溯、修改并分叉 agent 对话方向
+- 通过 MCP 服务器扩展网页搜索、GitHub、浏览器控制等工具
+- 在 Linux 沙箱/jail 中受限运行 agent 会话
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: An LLM agent whose conversation is an editable Neovim buffer. Yap can edit
-> L74: Built-in tools read and edit files, run bash, fetch URLs, and delegate work
-> L234: Each session has a Lua frontend in Neovim and its own Go backend
+> L100: 2. Configure a provider in `${XDG_CONFIG_HOME:-$HOME/.config}/yap/settings.json`:
+> L128: Native providers include OpenAI, Anthropic, Gemini, and DeepSeek. Other
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e77a0774e0d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f6bf8cae3edb` · [字段定义](../../DATASET.md)*

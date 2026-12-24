@@ -2,9 +2,9 @@
 
 ⭐ 44 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
 
-**本地多模型 LLM 推理引擎：常驻多模型免重载切换**
+**本地多模型推理引擎：多模型常驻加载与切换，带桌面 UI/CLI/API**
 
-基于 llama.cpp 与 stable-diffusion.cpp 的本地推理服务器，支持同时加载并管理多个模型，在模型保持常驻的情况下切换而无需重新加载权重；提供 GPU/CPU 混合分层、KV 缓存持久化（vPID L1/L2 缓存与 HOT/WARM/COLD 三级内存）、OpenAI 兼容 API、React Web UI 与桌面应用。支持文本 LLM、视觉模型（Gemma 3 Vision、Qwen-VL、LLaVA）与 Stable Diffusion 系扩散模型。从源码编译安装（C++17、CMake 3.18+，CUDA 为可选 GPU 加速），提供 Docker Compose 与 Docker Hub CPU/CUDA 镜像。README 明确声明不对端到端延迟做保证，需自行基准测试。
+基于 llama.cpp 与 stable-diffusion.cpp 构建的本地推理引擎，可同时加载多个模型并在已常驻模型间切换而无需重新加载权重；提供 OpenAI 兼容 API、React Web UI 与桌面应用，支持文本 LLM、视觉模型与 Stable Diffusion 系列图像生成，采用 vPID 缓存架构（L1/L2）。需从源码编译（Windows/Linux 脚本），也提供 Docker 镜像；README 明确不对延迟作出保证，需用户自行基准测试。面向需要本地运行多模型的开发者。
 
 ## 筛选速览
 
@@ -14,31 +14,33 @@
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模型常驻与免重载切换（vPID 架构）
-- OpenAI 兼容 API（/v1/chat/completions 等）
-- LLM、视觉模型与 Stable Diffusion 图像生成多模态支持
-- KV 缓存持久化与上下文预计算（contexts/ingest + 索引查询）
+- 多模型常驻管理，模型间切换不重新加载权重
+- OpenAI 兼容 API（/v1/chat/completions 等）与 Web UI/桌面应用
+- 支持 LLM、VLM 视觉与 Stable Diffusion/SDXL/SD3/FLUX 图像生成
+- vPID L2 上下文缓存：预计算 KV cache 与索引查询
 
 ## 适用场景
 
-- 在同一服务中并行挂载多个 GGUF 模型并按需切换
-- 用 OpenAI 兼容接口做本地聊天、视觉分析与文生图
-- 预计算文档 KV 缓存后基于缓存上下文提问
+- 在本地同时运行多个 GGUF 模型并按需切换
+- 用 OpenAI 兼容端点替换现有 OpenAI API 调用
+- 本地图像生成与图像理解（VLM）
+- 预计算长文档上下文后按缓存查询回答
 
 ## 场景标签
 
-`推理引擎` `图像生成` · 领域:内容生成
+`推理引擎` `图像生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L35: SnapLLM is a local inference engine built on llama.cpp and
 > L70: |**OpenAI-Compatible API**|Drop-in replacement for OpenAI API|
+> L73: |**Web UI**|React dashboard served by Vite at `localhost:9780`; the API listens on `localhost:6930`|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `e961fb930dcf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `16f9d1c50c64` · [字段定义](../../DATASET.md)*

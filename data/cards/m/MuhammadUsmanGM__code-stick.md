@@ -2,9 +2,9 @@
 
 ⭐ 66 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MuhammadUsmanGM/code-stick) · [官网](https://www.npmjs.com/package/code-stick) · 个人维护
 
-**把离线 AI 编程代理装进 U 盘，即插即用**
+**USB 即插即用离线 AI 编码代理工具包**
 
-code-stick 是一个打包工具：把 opencode（终端编程代理）与 Ollama（本地模型运行时）预编译后写入 USB，支持 Windows/macOS/Linux 六个架构目标，目标机器零安装，拔出后主机无残留。提供 npx 安装器与 start/start/doctor/prune 等子命令，内置 Qwen2.5-Coder 7B/14B/32B 与 Phi-3 Mini 的选型目录，标明各模型的 U 盘容量与内存需求。限制：USB 2.0 加载大于 7B 的模型需长时间预热；macOS 启动器未公证需手动放行。
+将终端编码代理 opencode 与本地模型运行时 Ollama 预构建打包到 U 盘，覆盖 Windows/macOS/Linux 六个目标架构，宿主机无需安装，拔出后无残留。通过 npx 安装器向 U 盘写入引擎与模型（默认推荐 Qwen2.5-Coder 7B），插入任意支持的笔记本后经启动脚本在本机回环地址运行。面向无网/受限环境与隐私敏感代码。限制：USB 2.0 读取速度对大模型不可用，macOS 启动器未公证会被 Gatekeeper 拦截。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ code-stick 是一个打包工具：把 opencode（终端编程代理）与 Ollam
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- opencode + Ollama 预编译打包至 USB，六个 OS/架构目标，主机零安装
-- 127.0.0.1:11434 本地服务，退出即杀进程、主机无残留
-- 内置模型目录含 Qwen2.5-Coder 7B/14B/32B 与 Phi-3 Mini 及容量/内存对照
-- doctor 子命令实时审计端口、Ollama、opencode 与模型库
+- 预构建 opencode + Ollama，六目标架构，宿主机零安装
+- 内置 Qwen2.5-Coder 7B/14B/32B 与 Phi-3 Mini 模型目录及配套 U 盘/内存规格表
+- 提供 install/start/doctor/add-model 等 11 个子命令管理 U 盘模型库
+- 无遥测、无后台 HTTP，代理进程随退出终止
 
 ## 适用场景
 
-- 在无网络或受限的机器（银行、医院、实验室 VM）上使用 AI 编程代理
-- 借用的公共电脑上运行代理而不在主机留下任何文件
-- 代码涉及 NDA 或隐私时避免云端代理
+- 在银行、医院等无外网的受限机器上使用 AI 编码代理
+- 处理有保密协议的隐私敏感代码，不留宿主机痕迹
+- 在航班、火车等无网络环境下继续编码
+- 在借用或公用电脑上运行自带的离线编码助手
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ code-stick 是一个打包工具：把 opencode（终端编程代理）与 Ollam
 
 ## 证据(README 行号)
 
-> L25: Cloud agents won't work. Installing Ollama + a 5 GB model on every machine you touch won't either. code-stick is th
+> L3: > **Plug in a USB. Get an offline AI coding agent on any laptop.**
 > L27: Under the hood it's opencode (terminal coding agent) talking to Ollama (local model runner), both pre-built for eve
+> L116: v0.4.1 — OpenCode v1.19.6 and Ollama v0.40.25, including Zstandard archives,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c56a689beaa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c03ce57720b4` · [字段定义](../../DATASET.md)*

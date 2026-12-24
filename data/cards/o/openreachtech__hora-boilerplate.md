@@ -2,9 +2,9 @@
 
 ⭐ 64 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openreachtech/hora-boilerplate) · [官网](https://openreach.tech/#hora) · 组织维护
 
-**以规格驱动、由 Claude Code 技能逐特性构建 Web 应用的模板仓库**
+**以规格驱动的 web 应用样板：用 Claude Code 技能逐特性构建**
 
-由 Open Reach Tech 提供的项目模板：外层仓库只持有规格文件（specs/）与 /hora 技能，npm install 后由 @openreachtech/hora 及四个技能包写入 .claude/，再克隆 renchan 后端与 furo-boilerplate-nuxt 前端样板到内层仓库并实现代码。工作按特性推进，每个特性经过规格、后端、前端、验收共十八个检查点；/hora-spec 通过七阶段对话逐节征求用户批准写出规格，/hora 可重入，遇到规格未决事项会停下提问并将问题写入 .hora/questions/。要求 Node >=20.19.0、POSIX shell，Windows 需在 WSL 2 内运行。
+来自 Open Reach Tech 的模板仓库：外层仓库只持有规格与 /hora 技能，不含应用代码；/hora 从 renchan 与 furo-boilerplate-nuxt 克隆后端与前端子仓库，按规格实现应用。关键机制：每个特性经过 18 个检查点（规格→后端→前端→验收）逐个推进；/hora-spec 以七阶段对话逐节征求确认；/hora 可重入，规格悬而未决时停下写入 .hora/questions/。运行需 Claude Code、Node ≥20.19、POSIX shell；Windows 建议在 WSL 2 内使用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- /hora-spec 七阶段对话式写规格，逐节经用户批准后落盘
-- 按特性推进的十八检查点流程（规格→后端→前端→验收）
-- /hora 可重入，运行中断处续接，未决事项写入 .hora/questions/
-- 多仓库嵌套结构：外层持规格，内层克隆后端/前端样板
+- 规格驱动：/hora-spec 七阶段对话逐节确认后写入规格
+- 逐特性推进 18 个检查点，验收通过才进入下一特性
+- /hora 可重入，中断处继续，问题写入 .hora/questions/
+- npm install 后置钩子将技能装配到 .claude/ 并解析技术栈
 
 ## 适用场景
 
-- 从一份需求说明（邮件/工单/要点）出发规格化并实现一个 Web 应用
-- 将 /hora 工具链采用到已有的 renchan / furo 项目上
-- 团队按规格驱动方式让 AI 分特性实施并验收代码
+- 从一份需求出发让 AI 按规格逐特性实现 web 应用
+- 在已有 renchan/furo 项目上反向生成规格并补齐实现
+- 用对话式规格编写替代手工撰写 spec 文档
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: A template repository for building an application from a spec, driven by the `/hora` Claude Code skill.
 > L11: A project built from this template is made of several git repositories, nested inside one another. The outer reposi
-> L82: **Either way, run `npm install` in the new repository before `/hora`. Without it there is no `/hora` to run.** This
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d40123662167` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `875fc0c2ab93` · [字段定义](../../DATASET.md)*

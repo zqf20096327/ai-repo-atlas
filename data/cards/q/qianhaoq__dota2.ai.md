@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/qianhaoq/dota2.ai) · [官网](https://dota2.ai) · 个人维护 · 中文 README
 
-**Dota 2 玩家的赛后复盘教练：解析 .dem 录像出证据**
+**面向 Dota 2 玩家的赛后复盘教练，基于 .dem 录像给出证据化分析**
 
-dota2.ai 是一个面向 Dota 2 玩家的赛后复盘工具（Web、JSON API、CLI 与 MCP 四种使用方式）。它下载并解析玩家的 .dem 录像，调用 23 个查询工具配合版本对应的技能/物品机制数据，在展示结论前对每个时间戳、数字与引用做代码级事实核验，输出本局失误点与改进建议，界面支持英文、简体中文、俄语、西班牙语。仓库内置一场真实比赛的解析结果，可离线演示；同时提供 PvE（Midway of Madness）模式的攻略页与 31 英雄 N5 出装/技能蓝图。
+AI 驱动的 Dota 2 赛后复盘服务：下载并解析 Valve/完美世界的 .dem 录像，调用 23 个查询工具配合版本精确的英雄/物品机制数据，对输出中的每个时间戳、数字与引用在代码层做事实核查，再给出本场问题定位与出装/打法建议，支持英语、简体中文、俄语、西班牙语。交付形态包括 Web 界面、JSON API、CLI 与 MCP；另含针对 PvE 模式的攻略 Agent、N5 战斗速查表、社区论坛与零 PII 使用统计面板。仓库内置一场真实对局（#9100904020）作为示例。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ dota2.ai 是一个面向 Dota 2 玩家的赛后复盘工具（Web、JSON API、C
 
 ## 能力要点
 
-- 解析 .dem 录像并事实核验每条结论（Trace v5/v6 证据链）
-- Web / JSON API / CLI / MCP 四种接入方式
-- 31 英雄 N5 视觉化出装与技能蓝图（25,790+ 场遥测）
-- 界面支持英/简中/俄/西四种语言
+- 解析 .dem 录像并调用 23 个查询工具生成复盘结论
+- 对每条结论的时间戳、数字、引用做代码级事实核查
+- Web / JSON API / CLI / MCP 四种使用方式，四语言输出
+- PvE 攻略 Agent 基于约 25,790 条 N5 遥测生成战斗速查表
 
 ## 适用场景
 
-- 复盘自己的对局，查看团战、死亡与装备时间线的证据
-- 输入 Steam 好友码查看各英雄胜率与教练建议
-- 查询 PvE 模式各英雄的 N5 出装与攻略表
-- 通过 MCP 或 CLI 在本地调用复盘分析
+- 复盘一场输掉或险胜的对局，定位关键转折点
+- 分析某个英雄反复失败的原因并决定下一把选谁
+- 查看 31 个英雄的 N5 胜率与开局推荐
 
 ## 场景标签
 
@@ -38,7 +37,8 @@ dota2.ai 是一个面向 Dota 2 玩家的赛后复盘工具（Web、JSON API、C
 
 ## 证据(README 行号)
 
-> L12: **dota2.ai** is an AI-native Dota 2 replay coach (`v165`). Instead of guessing from end-of-game KDA, it downloads a
+> L12: **dota2.ai** is an AI-native Dota 2 replay coach (`v166`). Instead of guessing from end-of-game KDA, it downloads a
+> L20: - **AI-Native PvE Co-Pilot & Live `.dem` Replay Audit.** A sticky right-hand **AI PvE Co-Pilot** (or full-screen ta
 > L30: - **Focused Homepage, Community Discussions & Live Usage Monitor**: Lightweight landing page (`/`) with an interact
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `842c4ac7a53d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `04637e9b6f05` · [字段定义](../../DATASET.md)*

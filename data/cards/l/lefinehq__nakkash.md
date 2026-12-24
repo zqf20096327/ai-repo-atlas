@@ -2,9 +2,9 @@
 
 ⭐ 97 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
 
-**面向 agent 的可编程动效与视频渲染引擎**
+**面向 AI agent 的可编程动效与视频渲染引擎**
 
-以 JSON 场景文件描述视频，引擎负责逐帧计算、数值化校验并原生渲染输出，无需浏览器与额外运行时。面向 AI agent 设计：一行式修改、以数字回答的检查项，并提供 `nakkash skill install` 安装 agent 技能与写作指南。支持 macOS Apple Silicon 与 Linux x86_64 预编译二进制、Colab 零安装演示及 Rust 源码构建；可导入 `.aep` 工程与 `.mogrt` 模板（兼容性声明）。Linux 需先执行 `nakkash codecs fetch` 启用 H.264。
+以 JSON 场景文件描述视频，引擎负责逐帧计算、数值化检查与原生渲染，无需浏览器或运行时。为 agent 设计：单行修改、以数字返回校验结果，无需逐帧查看；支持 H.264/HEVC/ProRes/AV1 输出，可导入 .aep/.prproj/.fcpxml/.motn 项目及 .mogrt/.moti 模板。提供 macOS Apple Silicon 与 Linux x86_64 预编译二进制、crates.io 安装与 Colab 笔记本；Linux 需执行 nakkash codecs fetch 启用 H.264。原名 motion，2026-11-17 更名。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 场景即数据：JSON 场景文件描述视频，引擎逐帧渲染
-- 为 agent 设计：一行式编辑、数值化自动检查
-- 原生渲染输出 H.264/HEVC/ProRes/AV1，无浏览器依赖
-- 导入 .aep 工程与 .mogrt 模板
+- 场景即数据：少量 JSON 行描述意图，引擎计算每一帧
+- 面向 agent：单行编辑与以数字回答的自动检查
+- 原生渲染：浮点合成、真实运动模糊、H.264/HEVC/ProRes/AV1 直接输出
+- nakkash skill install 安装 agent 技能（场景、模板、渐变背景）
 
 ## 适用场景
 
-- 让 AI agent 通过编辑场景文件生成动效视频
-- 以代码方式批量生成模板视频变体
-- 在 CI 或无 GUI 环境中程序化渲染视频
+- 用场景文件程序化生成动效短片与 9:16 竖版视频
+- 让 agent 按简报生成模板变体
+- 导入 After Effects/Premiere/FCP 项目转为可编辑场景
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **An open-source, AI-native engine for programmable motion graphics and video.**
 > L10: - **Made for agents.** One-line edits, checks that answer in numbers, and no frames to look at.
-> L56: - For agents: install the agent skills with `nakkash skill install` (scenes, templates, and gradient backgrounds), 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e33b1e4bd515` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `439510bd993e` · [字段定义](../../DATASET.md)*

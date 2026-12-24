@@ -2,9 +2,9 @@
 
 ⭐ 35 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
 
-**把任意 CLI Agent 作为 Neovim 原生终端 buffer 运行的插件**
+**把任意 CLI coding agent 作为 Neovim 原生终端 buffer 运行的插件**
 
-轻量 Neovim 插件，核心机制是把 Agent 视为普通终端进程：不提供聊天 UI、diff 审查或 Agent 管理，buffer/window/tab 完全交给 Neovim 原生机制处理。内置 pi/claude/opencode/codex/copilot 五个 profile，按 OS 适配命令（Windows 用 .cmd 规避 E903），提供生命周期命令、行/可视选区发送、智能 <Esc> 对话框识别、profile 深合并扩展与 Lua API。要求 Neovim 0.13+，零外部依赖，MIT 许可，支持 Windows/macOS/Linux。
+一个零依赖的 Neovim 插件（Neovim 0.13+，MIT），将任意 CLI agent 作为普通终端 buffer 运行，buffer/window/tab 管理完全交给 Neovim 原生机制，插件只提供面向 agent 的默认配置、生命周期命令（启动/重启/终止）与扩展点。内置 pi/claude/opencode/codex/copilot 五个 profile，按 OS 适配命令解析（Windows 用 .cmd）；每个 agent 附带内置客户端，可跨 buffer 发送消息实现 agent 间通信；支持编辑器向 agent 发送行/选区、智能 <Esc> 处理对话框、文件变更后自动刷新。提供 YouTube 与 Bilibili 演示视频。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 任意 CLI Agent 均可作为终端 buffer 运行，5 个内置 profile
-- 零外部依赖，仅用 Neovim 内置 API
-- 智能 <Esc>：识别 Agent 内置对话框并按需转发按键
-- 按 Neovim 大版本维护分支（0.13.x 活跃 / 0.12.x 仅修 bug）
+- 任意 CLI agent 以原生终端 buffer 运行，零外部依赖
+- 内置 agent 间消息传递（无需 MCP、无额外进程）
+- 五个内置 profile，按 OS 适配命令，支持会话恢复
+- :checkhealth 自检 profile 可执行性
 
 ## 适用场景
 
-- 在 Neovim 里以原生终端方式运行 Claude Code/Codex 等 CLI Agent
-- 把编辑器中的行或可视选区直接发送给 Agent 处理
-- 同时运行多个 Agent 并用键位组合分别寻址
-- 在 Windows 上原生使用 CLI Agent（.cmd 适配）
+- 在 Neovim 中并排运行多个 CLI coding agent
+- 让一个 agent 把任务转交给另一个 agent（如 review agent 通知编码 agent）
+- 用 Visual 选择把代码行直接发给 agent 处理
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: A lightweight Neovim plugin: **an Agent is just a terminal process running inside a Neovim buffer.**
-> L17: Not tied to any specific Agent, no chat UI, no Agent manager. Buffers, windows, and tabs are left to
-> L79: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`, `co
+> L46: - **Any CLI Agent as a plain terminal buffer** — buffers, windows and tabs stay 100% Neovim (`:ls`, `:split`,
+> L120: **Popular Agent profiles are built in, out of the box** (no hand-writing): `pi`, `claude`, `opencode`, `codex`, `c
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `31ec86ef4cd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `024e4ecd0b98` · [字段定义](../../DATASET.md)*

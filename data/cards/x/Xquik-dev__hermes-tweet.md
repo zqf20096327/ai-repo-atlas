@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xquik-dev/hermes-tweet) · [官网](https://docs.xquik.com/guides/hermes-tweet) · 组织维护
 
-**为 Hermes Agent 接入 Xquik X(Twitter) 数据 API 的插件**
+**为 Hermes Agent 提供 X/Twitter 搜索、监控与导出的插件**
 
-Hermes Agent 的 X (Twitter) 插件，底层调用 Xquik 的 X 数据 API：提供搜索推文、读取时间线/回复/资料、查看趋势、导出关注者、创建账号监控与发布推文等能力，封装为 tweet_explore / tweet_read / tweet_action 三个工具及 /xstatus、/xtrends 两个斜杠命令。读取走 Xquik 自有基础设施，无需 X 账号或开发者账号；写操作默认关闭，需设置环境变量开启且每个动作前请求用户批准。按交付的唯去重结果计费，无免费层。
+Xquik X (Twitter) 数据 API 的 Hermes Agent 插件，暴露 182 个 OpenAPI 端点，工具分为 tweet_explore（本地目录检索）、tweet_read（读端点）与 tweet_action（写/私有端点，默认关闭，需环境变量开启并逐次审批），附带 2 个 slash 命令与打包 Skill。读操作无需 X 账号或开发者账号，基于 Xquik 的按量计费 API key；写操作需绑定 X 账号。插件本体无额外 Python 依赖（复用 Hermes 自带 httpx）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Hermes Agent 的 X (Twitter) 插件，底层调用 Xquik 的 X 数据 API：提�
 
 ## 能力要点
 
-- 182 个 OpenAPI 生成的端点封装为三个 Hermes 工具（explore/read/action）
-- 写操作默认关闭并逐动作请求批准，凭据在请求时注入
-- 无 X 账号读取、预付 Guest Wallet 与 HTTP 402 按次付费三种接入路径
-- 附带从 TwitterAPI.io 迁移的路由映射表
+- 182 个 OpenAPI 端点，读/写分离为 tweet_read 与 tweet_action 两个工具
+- 写操作默认关闭，执行前需用户审批；无 API key 时仅暴露目录检索工具
+- 凭据在请求时注入，工具不接受凭据参数
+- 提供 TwitterAPI.io 的路由迁移映射表
 
 ## 适用场景
 
-- 让 Hermes Agent 按日期/关键词搜索并汇总推文
-- 监控指定账号的新帖并通过 webhook 接收事件
+- 让 Hermes Agent 按自然语言搜索推文、读取趋势
+- 监控指定账号的新帖子并推送给我
 - 批量导出某账号的关注者列表
-- 通过 Agent 以批准流程发布推文与回复
+- 通过已连接的 X 账号经审批后发推或回复
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Hermes Agent 的 X (Twitter) 插件，底层调用 Xquik 的 X 数据 API：提�
 
 ## 证据(README 行号)
 
-> L6: Hermes Tweet brings the Xquik X (Twitter) data API to Hermes agents, documented at docs.xquik.com.
+> L8: Use this Hermes Agent Twitter plugin by Xquik for Twitter search and monitoring.
+> L26: hermes plugins install Xquik-dev/hermes-tweet --enable
 > L107: |`tweet_explore`|Search the bundled catalog. Makes no API call.|
-> L167: - `tweet_action` requires `HERMES_TWEET_ENABLE_ACTIONS=true`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9e3dc2bbd797` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c09c470879eb` · [字段定义](../../DATASET.md)*

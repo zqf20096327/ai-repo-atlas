@@ -1,10 +1,10 @@
 # chenxiachan/textfold
 
-⭐ 1,749 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护 · 中文 README
+⭐ 1,749 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护
 
-**把论文/网页/文件按五级细节折叠阅读的本地工具**
+**把论文/网页/文件折叠成五级细读度的本地阅读工具**
 
-TextFold 把论文、网页、PDF、Office 文档与 AI 回复折叠为五个细节层级：1-2 级保留作者原文，3-5 级由模型生成段落要点、章节主线与主题地图，可逐级缩放回到原文。支持粘贴 arXiv/PMC/bioRxiv 等链接、拖入多种文件格式，提供 macOS/Windows 桌面应用与 Python 包，通过 Claude Code、ChatGPT 套餐、OpenRouter 或各家 API key 连接模型，无账号要求；带划词笔记、逐句翻译、链接分享（14 天过期）与浏览器扩展捕获功能。
+本机运行的阅读应用：粘贴链接（arXiv、PubMed Central、bioRxiv、维基百科、GitHub 等）或拖入 PDF/Office/EPUB 等文件，由模型把每段文字折叠为五级细读度（原文/摘要句/要点/主线/主题地图），逐级缩放并可回到原文；支持段落高亮笔记、逐句翻译、按段落提问、浏览器扩展一键抓取当前页面、链接分享（14 天过期）以及折叠 Claude Code/Pi 的 agent 回复。桌面应用含 Python，或以 Python 包/源码运行；需连接一个已有模型。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ TextFold 把论文、网页、PDF、Office 文档与 AI 回复折叠为五个细
 
 ## 能力要点
 
-- 段落级五层折叠，1-2 级为作者原文逐字保留
-- 读取 arXiv/PMC/bioRxiv/medRxiv 链接与 PDF/Word/EPUB 等多格式文件
-- 复用已有模型：Claude Code/ChatGPT 套餐/OpenRouter/API key/Ollama
-- 浏览器扩展一键捕获页面，支持划词提问与逐句翻译
+- 段落级五层折叠，逐级缩放并回到原文词句
+- 读取 arXiv/PMC/bioRxiv/medRxiv、PDF、Office、EPUB 等多类来源
+- 浏览器扩展（Chrome/Edge/Brave）一键抓取当前页面
+- 复用已有模型：本地 CLI、ChatGPT 计划、OpenRouter 或 API key
 
 ## 适用场景
 
-- 分层阅读长论文，从主题地图缩放到原文
-- 折叠自己 agent 的冗长回复，按键逐级展开
-- 划词向 AI 提问并保留高亮笔记
-- 生成链接把带笔记的文本分享给他人
+- 分层阅读长论文，先看主题地图再逐级深入
+- 把 agent 的长回复按层级快速浏览
+- 逐句翻译外文论文并对照原文 PDF 阅读
 
 ## 场景标签
 
-`科研工具` `文档解析` · 领域:知识与检索
+`科研工具` `文档问答` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5:  Fold it, instead of summarizing it. AI decides what each level leaves out. Every paragraph opens back to the author
-> L29: ||Level|Each paragraph becomes|In whose words|
+> L35: |**5**|**Topic**|a few words; the text becomes a map of section cards|AI|
 > L120: Open `http://localhost:3017`. The first time, connect a model; then paste a link or drop a file, and pick a langua
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `fcd90473b662` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b8179501314f` · [字段定义](../../DATASET.md)*

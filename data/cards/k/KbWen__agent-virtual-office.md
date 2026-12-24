@@ -2,9 +2,9 @@
 
 ⭐ 88 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KbWen/agent-virtual-office) · 个人维护 · 中文 README
 
-**浏览器中的像素办公室：实时可视化 AI 编码 agent 状态**
+**在浏览器中以像素办公室形式实时展示 AI 编码 agent 状态**
 
-Node.js/React 19 构建的浏览器端可视化工具，将 Claude Code、Codex、Gemini CLI 等编码 agent 显示为像素办公室中的角色，状态来自 agent 通过 hooks、HTTP Status API 或文件监听上报的工具事件。提供 Classic/Pixel 两种外观、角色互动（点击/戳/明信片）与活动列表。不托管后端、无数据库或 WebSocket；GitHub dev 启动器无鉴权且默认暴露到 LAN，需用 --no-host 限定本地。
+基于 Node.js 与 React 19 的本地 Web 应用，将 Claude Code、Codex、Gemini CLI 等 agent 的工具报告映射为像素办公室中角色的工作/空闲/阻塞状态，支持 Classic 与 Pixel 两种视觉风格、繁体中文界面与 IDE 侧边栏查看。通过 npx 从 GitHub 仓库直接运行或 clone 后 npm 启动；默认仅监听本机，--host 开放局域网时可用 OFFICE_API_TOKEN 保护 API 写入，读取无鉴权。无托管后端、数据库或 WebSocket。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Node.js/React 19 构建的浏览器端可视化工具，将 Claude Code、Codex�
 
 ## 能力要点
 
-- 通过 Claude Code/Codex/Gemini CLI 生命周期 hooks 自动上报状态
-- 任何工具可经 HTTP POST /api/status 手动上报
-- Antigravity 桌面版只读观察本地 transcript.jsonl（需 Node.js ≥ 22）
-- 支持 npx 直接从 GitHub 仓库运行，无 clone 无安装
+- 通过 setup 命令为 Claude Code/Codex/Gemini CLI 安装项目级生命周期 hooks
+- 任何能发 HTTP 请求的工具都可通过 Status API 上报状态
+- Antigravity 与 Gemini CLI 适配器只读本地 transcript，不发布提示词与文件内容
+- 支持 Docker/远端部署文档、--port/--lang/--host 等 CLI 参数
 
 ## 适用场景
 
-- 编码时在浏览器或 IDE 侧栏看到 agent 的当前状态
-- 为团队部署一个共享的 agent 活动面板
-- 通过 hooks 一条命令接入 Claude Code 项目
+- 在浏览器里实时观察多个编码 agent 的工作状态
+- 在 IDE 侧边栏查看 agent 名单与最近活动
+- 团队部署共享 agent 状态看板
 
 ## 场景标签
 
- · 领域:开发者工具/agent 可视化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L104: ## Connect Your Agent
-> L106: The office reacts to any tool that can send an HTTP request:
-> L115: - **Claude Code** → `npx github:KbWen/agent-virtual-office setup` for lifecycle hooks.
+> L117: The office reacts to any tool that can send an HTTP request:
+> L126: - **Claude Code** → `npx github:KbWen/agent-virtual-office setup` for lifecycle hooks.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0d134e83b696` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `68dc4589acbf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 80 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/everruns/everruns) · [官网](https://everruns.com/) · 个人维护
 
-**给 Rust 开发者的 AI agent 框架与持久化运行时**
+**给开发者的 Rust AI agent 框架与持久化运行时**
 
-用 Rust 构建 AI agent 的开源框架与持久化运行时：定义 agent、挂接模型与类型化工具、运行多轮会话，通过面向应用的 API 观察执行。提供三种运行方式——嵌入自身 Rust 二进制的框架、独立 agentd 守护进程、自托管完整平台（PostgreSQL、Web UI、分布式分片）。支持从工具函数自动派生 schema、MCP/filesystem/shell 等能力边界、事件流与取消、持久化状态；自带威胁模型与安全测试文档。pre-1.0，变动较快。
+Everruns 提供 Rust 语言的 AI agent 框架和持久化运行时：定义 agent、挂接模型与类型化工具、运行多轮会话，并通过统一 API 观察执行。工具 schema 从 Rust 函数推导。三种运行方式：框架嵌入自身二进制、agentd 独立守护进程、自托管平台（含 PostgreSQL、Web UI、Docker Compose、Kubernetes 部署）。平台支持将 agent 发布到 Slack、web chat、A2A、webhooks、语音、MCP，并含组织权限、观测、预算与评估功能。项目为个人维护的非商业 pre-1.0 项目，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 Rust 函数自动派生工具 schema，供模型在回合中调用
-- 三种运行形态：嵌入式框架 / agentd 守护进程 / 自托管平台（Docker Compose、Kubernetes）
-- 平台将 agent 发布到 Slack、web chat、A2A、webhooks、voice、MCP 等通道
-- 内置稳定 ID 跟踪的威胁模型与安全测试文档
+- Rust 框架：类型化工具 schema 自动从函数推导，多轮会话由 Engine 管理
+- 三种运行形态：嵌入框架 / agentd 守护进程 / 自托管平台
+- 平台支持发布到 Slack、web chat、A2A、webhooks、语音、MCP 等渠道
+- 自带威胁模型与安全测试文档，覆盖租户隔离与沙箱
 
 ## 适用场景
 
-- 在 Rust 应用中嵌入多轮 agent 会话与类型化工具调用
-- 自托管多租户 agent 平台，统一管理组织、权限与预算
-- 在 Kubernetes 上运行可分片扩展的持久化 agent 执行
+- 在 Rust 应用中嵌入多轮对话 agent 并挂接自定义工具
+- 自托管持久化 agent 平台并发布到 Slack/网页等渠道
+- 为 agent 配置预算、观测与评估
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: Everruns is an open-source framework and durable runtime for AI agents in Rust.
-> L53: The `everruns` crate keeps the application-facing agent
+> L71: |Framework|`agentd`|Self-hosted platform|
 > L103: The self-hosted Platform adds durable execution, a data plane that
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d5acebaea9be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bb09dc408025` · [字段定义](../../DATASET.md)*

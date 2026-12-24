@@ -2,9 +2,9 @@
 
 ⭐ 35 · Kotlin · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
 
-**Android 本地 AI Agent：看屏幕、调工具、跑 Linux 沙箱完成任务**
+**Android Agent 智能体：拆解任务并调用工具执行命令**
 
-运行在 Android 上的 Agent 应用，用户以自然语言下达任务，它通过无障碍服务操作屏幕、调用文件/命令/SSH/GitHub/浏览器等工具，并内置 proot + Ubuntu rootfs 的 Linux 沙箱执行编译与脚本。支持原生 llama.cpp 本地推理、多角色卡、消息分支、长期记忆、MCP 双向桥接、定时任务，以及米家智能家居、网易云音乐、局域网多设备协作。三种运行权限档位（普通 App/Shizuku/Root），凭据以 Android Keystore 包裹加密落盘。构建需 Android SDK，以 AGPL-3.0 发布。
+面向 Android 设备的 Agent 应用：接收自然语言任务后自行拆步骤、调用工具表，覆盖屏幕操作（无障碍服务）、文件读写、命令执行、内置 proot Linux 沙箱、SSH、GitHub、浏览器等；支持 llama.cpp 本地推理与 OpenAI 兼容多模型配置、MCP 桥接、多角色卡、长期记忆、上下文压缩、定时任务与局域网多设备协作。提供普通 App/Shizuku/Root 三档运行模式。安装方式为 APK 装机即用；源码构建需 JAVA 17 与 Android SDK 37。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 无需电脑陪跑：普通 App 身份即可执行屏幕操作、命令与文件读写
-- 内置 proot + Ubuntu 24.04 沙箱，可 apt 装依赖并编译 C/C++/Rust/Go
-- 原生 llama.cpp 本地推理，支持自定义 gguf 导入与 GPU 加速
-- 标准 MCP 桥，可连接外部 MCP 服务，自身也可作为 MCP 被调用
+- 内置 proot + Ubuntu 24.04 rootfs Linux 沙箱，支持 apt/gcc/node 编译运行
+- llama.cpp 本地推理，支持自定义 gguf 导入与 GPU 加速（部分设备）
+- 无障碍服务屏幕操作与 Shizuku/Root 三档运行通道
+- 标准 MCP 桥，可连外部 MCP 服务或被其他 Agent 作为 MCP 使用
 
 ## 适用场景
 
-- 在手机上让 AI 自动定位报错、写脚本并编译运行
-- 不联网通过本地模型使用 Agent 功能
-- 一句话组合智能家居控制、音乐播放与代码任务
-- 同一 Wi-Fi 下多台 Android 设备组队互传文件与派任务
+- 在无电脑的情况下让 Agent 自动完成写代码、构建、定位报错
+- 用自然语言控制小米智能家居与网易云音乐播放
+- 同一 Wi-Fi 下多台设备组队协作与互传文件
+- 无需联网地在本地运行 AI 助手
 
 ## 场景标签
 
-`Agent 记忆` `推理引擎` `GUI 自动化` `AI 助手` · 领域:Agent 开发
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
-> L17: 1. **Android Agent，无需电脑即可跑**
-> L103: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
+> L19: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
+> L61: 11. **本地推理**
+> L115: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8368fd5e5fb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7518d19942e1` · [字段定义](../../DATASET.md)*

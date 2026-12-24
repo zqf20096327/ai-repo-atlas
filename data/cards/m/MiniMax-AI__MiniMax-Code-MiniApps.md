@@ -2,15 +2,15 @@
 
 ⭐ 108 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Code-MiniApps) · [官网](https://agent.minimax.io/docs/miniapp/overview) · 组织维护 · 中文 README
 
-**MiniMax Code 桌面应用的官方 MiniApp 插件社区目录**
+**MiniMax Code 桌面端的社区 MiniApp 插件合集**
 
-为 MiniMax Code 桌面应用收集社区贡献的 MiniApp 插件包：每个插件以 MiniMax Plugin 形式打包，按 `plugins/<github-username>/<plugin-id>/` 组织，附带源码与使用说明，可下载后手动安装进 MiniMax Code。README 给出 Agent OS 理念（Human-in-the-Loop、专业 IDE 框架）与四层架构说明（Electron 宿主、Chromium 展示层、Node.js 应用层、能力与数据接入），并列出约 28 个插件条目，部分为官方插件且要求 MiniMax Code 3.1.2+。
+为 MiniMax Code 桌面应用提供官方社区插件仓库：MiniApp 以 MiniMax Plugin 形式打包，按 plugins/<github-username>/<plugin-id>/ 组织，任何开发者可通过 PR 贡献，下载后手动安装到 MiniMax Code 中使用，源码可作为二次开发的起点。插件运行于 Electron 宿主的四层架构（宿主管理、Chromium 呈现层、Node.js 应用层、能力与数据访问层），凭证与控制保留在宿主，业务逻辑归插件。收录约 29 个插件，含官方插件与社区贡献。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 社区贡献的插件包按作者目录组织，含源码与使用说明
-- 四层架构：宿主管理、Chromium 展示层、Node.js 应用层、能力与数据接入
-- 插件通过宿主 MCP 客户端与 Agent 通信，凭据保留在宿主侧
-- 部分插件标注为官方插件并要求 MiniMax Code 3.1.2+
+- 约 29 个插件按作者目录组织，PR 方式社区共建
+- 四层架构：宿主管理、Chromium 呈现、Node.js 应用层、Connector/MCP 数据访问
+- Agent 通过宿主 MCP 客户端与插件页面交互，凭证不出宿主
+- 包含 MiniMax Bot、路线规划等官方插件，要求 MiniMax Code 3.1.2+
 
 ## 适用场景
 
-- 为 MiniMax Code 桌面应用查找并安装现成插件
+- 为 MiniMax Code 桌面端安装直播控制、视频剪辑等插件
 - 下载插件源码作为自己开发 MiniApp 的起点
-- 通过 pull request 向社区提交自制插件
+- 用 PR 向社区贡献自己的 MiniApp 插件
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:AI 桌面应用/插件生态
 
 ## 证据(README 行号)
 
+> L5: The official community repository for **MiniApps built for the MiniMax Code desktop app**. Discover useful tools, pl
 > L11: This repository is open to the community: anyone can contribute a MiniApp plugin by opening a pull request. MiniApp
-> L13: Packages are organized by author under `plugins/<github-username>/<plugin-id>/`. You can download an app, install i
 > L43: MiniApps run inside the MiniMax Code desktop host through four cooperating layers:
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `548dd0972d5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `feabfad4729c` · [字段定义](../../DATASET.md)*

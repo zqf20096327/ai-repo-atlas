@@ -2,9 +2,9 @@
 
 ⭐ 73 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/oliver-kriska/scribe) · [官网](https://getscribe.dev/) · 个人维护
 
-**面向开发者的 LLM 自动维护个人知识库 CLI**
+**个人知识库 CLI：自动从代码仓库与编码会话提取知识生成 LLM wiki**
 
-单一二进制 CLI，通过 cron 持续从 git 仓库、ccrider 索引的 coding-agent 会话、iMessage 书签和本地文件中抽取可复用知识，编译为结构化 wiki，并由 qmd 提供语义检索。知识库为纯 markdown 的私有 git 仓库，供 Claude Code/Codex/Amp 在会话前查询。LLM 调用统一走 llm: 配置块，默认 Anthropic Claude，可一行切换为本地 Ollama。安装提供 Homebrew、shell 脚本与源码构建（需 Go 与 C 工具链）。
+单二进制 Go CLI，通过 cron 定时从 git 仓库、ccrider 索引的编码代理会话、iMessage 书签和本地文件提取知识，编译为带 wikilink 的 markdown wiki，由 qmd 提供语义检索。写入 CLAUDE.md/AGENTS.md 使 Claude Code、Codex CLI、Amp 在回答前先查 KB。LLM 步骤经顶层 llm: 块解析，默认 Anthropic Claude，一行 yaml 可切换为本地 Ollama 全离线运行。KB 是纯 markdown git 仓库，支持 Homebrew/shell/源码安装，源码需 Go≥1.26 与 C 工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- cron 全自动维护：抽取、链接、去重、冲突消解、每周 Dream 整合
-- Claude Code/Codex/Amp 三端注入 KB 查询指令，跨项目共享上下文
-- 支持全本地 Ollama 路径（qwen3/gemma4/gemma3），零 API 成本
-- 知识库为纯 markdown git 仓库，Obsidian/ripgrep 等工具可直接使用
+- 从 git 提交、编码会话、iMessage 书签多源自动提取知识
+- 写入 CLAUDE.md/AGENTS.md/amp AGENTS.md 使代理会话跨项目感知上下文
+- 全套 cron 任务：自动提交、会话挖掘、lint、去重、冲突消解、每周 Dream 整理
+- KB 为纯 markdown git 仓库，可切换本地 Ollama 离线运行
 
 ## 适用场景
 
-- 让 coding agent 跨会话记住已评估和已否决的技术选型
-- 跨项目沉淀 bug 修复与代码模式，避免重复踩坑
-- 把发给自己的链接自动归档进可检索的知识库
+- 让 Claude Code/Codex 记住跨会话的决策与已否决的工具
+- 在多个代码仓库间复用已解决的 bug 修复与模式
+- 把发给自己的链接自动归档进可检索知识库
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: `scribe` is a single-binary CLI that creates and maintains a personal, LLM-written knowledge base. It continuously e
-> L13: **1. Claude Code, Codex CLI *and* Amp become *context-aware* across sessions.** `scribe init` writes a block into `
+> L9: Your KB is a private git repo you own. `scribe init` scaffolds it from embedded templates; you pick the KB name, dom
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d396fcca7125` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7d1283966175` · [字段定义](../../DATASET.md)*

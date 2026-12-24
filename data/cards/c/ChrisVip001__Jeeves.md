@@ -2,9 +2,9 @@
 
 ⭐ 112 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
-**本地运行的 Rust agent 工作台：编码、提醒与核验**
+**本地优先的 Rust agent 工作台：编码、提醒与模拟一个内核**
 
-基于 Rust 引擎构建的本地 agent 工作台，提供浏览器、终端 UI 与桌面三种使用方式，共享同一份本地历史。核心是单一内核：环境提供动作，模型可一次请求多个调用，由 host 决定可执行范围与留存证据。三种能力形态：Workbench 编码工作区（运行命令、展示 diff、执行测试）、Commitments 后续跟进提醒、Handoff 交接模拟器。通过连接配置接入模型服务商，支持 MCP 与 skills。0.2.0 为源码发布，需从源码构建。
+基于 Rust 引擎的本地 agent 工作台，含三个能力面：Workbench 编码工作区（模型发出 bash 命令、捕获 diff、运行测试）、Commitments 后续跟进（定时提醒写入本地收件箱）、Handoff 模拟器（回执验证但禁用物理操作）。内核统一处理审批、回执与验证，主机决定可执行内容并保留证据。提供浏览器 UI、终端 TUI、CLI 脚本模式与需本地构建的 Electron 桌面端；历史与跟进数据保存在本地。0.2.0 仅源码发布，需 Rust 与 Node.js 构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个内核支撑三种检查形态：编码工作区、跟进提醒、交接模拟
-- 同一本地历史可在终端、浏览器与桌面端继续使用
-- 本地保存会话历史与跟进结果，重启后补执行 Check later 任务
-- 提供已发布的评测报告，区分通过的测试与成功交付
+- 一个内核承载编码工作台、定时跟进与交接模拟三种验证方式
+- 本地运行时检查跟进任务，重启后补齐错过的结果
+- 支持浏览器、终端 UI、CLI 脚本（--json）与桌面应用多种入口
+- macOS 提供受限的 Isolated shell 会话选项
 
 ## 适用场景
 
-- 在本地工作区让 agent 修改代码并复核 diff 与测试结果
-- 为文件检查设置延后提醒并稍后查看结果
-- 通过脚本以 JSON 输出在命令行运行 agent 任务
+- 在本地工作区让模型改代码并审查 diff 与测试结果
+- 设置定时复查任务，稍后在本地收件箱查看结果
+- 用脚本模式以 JSON 输出批量运行 agent 任务
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: **Jeeves is a local agent workbench built on a Rust engine.** Watch commands run, review the patch beside the conver
-> L47: The kernel accepts a model and an environment. An environment offers zero or one action. A model can request severa
+> L29: 1. Open **Settings → Models → Add connection**. Choose a provider and confirm which connection new conversations us
+> L49: The kernel accepts a model and an environment. An environment offers zero or one action. A model can request severa
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5e15a6ceaa48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `daf8c36ec181` · [字段定义](../../DATASET.md)*

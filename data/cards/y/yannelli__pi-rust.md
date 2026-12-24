@@ -2,9 +2,9 @@
 
 ⭐ 91 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
-**pi 编码 Agent 的 Rust 移植，与上游 1:1 兼容**
+**pi 编码代理 harness 的 Rust 移植版，与上游 1:1 兼容**
 
-用 Rust 重写的 pi 编码 agent harness，目标与 TypeScript 上游逐字节兼容：读取相同的 ~/.pi/agent 配置，会话文件、设置键与 RPC/JSON 事件保持一致，可作为同一套 setup 的替代二进制。单二进制内含多 provider 流式 LLM API、调用工具的 agent 循环和 pi CLI。TypeScript 扩展、skills、提示模板经内嵌 QuickJS 引擎运行，无需 Node.js；也可切换到 Node 22+ 后端。每日执行 Parity 工作流比对并发布差异报告，文档列出与上游的既定差异及 SDK 限制。
+用 Rust 重写的 pi 编码代理 harness，目标是与 TypeScript 版上游 pi 命令行为逐字节一致：读取同一 `~/.pi/agent` 配置，会话文件、设置键、RPC 与 JSON 事件格式兼容。单二进制内含多提供商 LLM 流式 API、工具调用 agent 循环和 `pi` CLI。扩展机制支持原 TypeScript 扩展在嵌入式 QuickJS 引擎上运行（含 Node 内置模块），无需 Node.js；也可切换到 Node 22+ 运行时。每日运行 parity 工作流对比与上游差异并生成报告。安装方式包括 shell 脚本、PowerShell、Homebrew 与源码构建。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 与上游 pi 会话、设置、RPC/JSON 事件逐字节兼容，共享同一 setup
-- 内嵌 QuickJS 引擎运行 TypeScript 扩展，无需 Node.js（可选 Node 22+ 后端）
-- 单二进制包含多 provider 流式 API、agent 工具循环与 CLI
-- 每日 Parity 工作流比对上游并发布差异报告
+- 与上游 pi 逐字节兼容：同一命令、同一配置、可共用一套设置
+- TypeScript 扩展经嵌入式 QuickJS 直接运行，不依赖 Node.js（可切换 Node 运行时）
+- 每日 parity 对比工作流并公开差异报告
+- 单二进制集成多提供商 LLM 流式 API 与工具调用 agent 循环
 
 ## 适用场景
 
-- 不想依赖 Node.js 运行 pi 编码 agent 及其扩展生态
-- 在 Rust 环境下保持与现有 pi 配置、会话和扩展无缝衔接
-- 通过 ACP 模式接入 Zed 等编辑器使用编码 agent
-- 需要自定义 provider 与模型接入的 CLI 编码助手用户
+- 在 Rust 环境中运行与 pi 兼容的编码代理 CLI
+- 复用已有 pi 配置、扩展、技能与提示模板
+- 在无 Node.js 的机器上运行 pi 扩展生态
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: pi-rust is a drop-in Rust port of the pi coding agent harness, built for 1:1 parity with pi. In this file, "upstream
 > L15: - A streaming API for large language models (LLMs) from many providers.
-> L16: - An agent loop that calls tools.
+> L17: - The `pi` coding agent, which has a command-line interface (CLI).
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a27d19147c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e88076c7940` · [字段定义](../../DATASET.md)*

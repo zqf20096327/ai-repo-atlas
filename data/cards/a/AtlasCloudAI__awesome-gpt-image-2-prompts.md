@@ -1,10 +1,10 @@
 # AtlasCloudAI/awesome-gpt-image-2-prompts
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护 · 中文 README
+⭐ 57 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护
 
-**面向 GPT Image 2 用户的创意提示词合集与在线画廊**
+**面向 GPT Image 2 用户的创意提示词合集（1,145 条）**
 
-收录面向 OpenAI GPT Image 2 图像模型的社区提示词合集，统计显示共 1145 条，按用途（头像、社媒贴、电商主图、游戏素材等）、风格（摄影、动漫、像素画等）、主体（人物、产品、食物等）三类目组织，每条附描述、提示词原文与生成图预览，标注作者与来源。部分提示词支持 Raycast Snippets 动态参数语法，可替换参数快速迭代。提示词可通过 Atlas Cloud 的技能包、CLI 或 API key 在线运行，并提供网页画廊浏览。声明仅供教育目的、CC BY 4.0 许可。
+从社区收集的 GPT Image 2 提示词策展清单，共收录 1,145 条提示词，按用途（头像、社媒图文、信息图、商品营销图等）、风格（摄影、动漫、水彩、像素画等）与题材三类组织，每条附提示词全文、作者出处与生成预览图。部分提示词支持 Raycast Snippets 动态参数语法替换变量；README 提供多语言版本，并给出通过 Atlas Cloud 平台运行提示词的 Skill 与 CLI 途径。内容声明仅供教育用途，许可为 CC BY 4.0。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 1145 条 GPT Image 2 提示词，按用途/风格/主体分类组织
-- 每条附生成图预览、作者与来源信息
-- 支持 Raycast Snippets 动态参数语法替换
-- 提供 Atlas Cloud 网页画廊、CLI 与 Claude Code 技能包运行方式
+- 收录 1,145 条社区提示词，附生成预览图与作者来源
+- 按用途/风格/题材三类标签组织，支持分类浏览
+- 部分提示词兼容 Raycast Snippets 动态参数语法
+- 提供网页版画廊，支持全文检索与分类浏览
 
 ## 适用场景
 
-- 找现成提示词生成头像、贴纸、海报等图像
-- 参考社区提示词结构编写自己的图像 prompt
-- 通过动态参数批量替换文案做系列视觉
+- 为商品营销图、社媒帖子查找可复用的文生图提示词
+- 参考提示词结构编写自己的 GPT Image 2 提示词
+- 通过 Raycast 参数替换快速迭代提示词效果
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`图像生成` `精选清单` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: > 🎨 A curated collection of creative prompts for OpenAI's GPT Image 2 — with **real previews generated via Atlas Clo
-> L46: ### 🏷️ Browse by Category
 > L126: |📝 Total Prompts|**1145**|
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6e9dddab44d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39b4822c43ad` · [字段定义](../../DATASET.md)*

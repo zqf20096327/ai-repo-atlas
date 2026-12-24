@@ -2,9 +2,9 @@
 
 ⭐ 102 · TeX · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mikenguyen13/data_analysis) · [官网](https://bookdown.org/mike/data_analysis/) · 个人维护
 
-**面向零基础读者的数据分析/因果推断 R 语言开源教材**
+**面向零基础读者的数据分析/因果推断/计量经济学开源在线书**
 
-以 bookdown 编写的开源在线教材，内容覆盖描述统计、推断、回归、广义线性与混合模型到因果推断（DID、断点回归、合成控制、工具变量、DAG 等），面向无统计背景的读者。印刷版由 Springer Cham 以四卷本出版，仓库托管在线版。支持本地渲染为 HTML/PDF/EPUB，使用 renv 锁定 R 包版本，并记录了 GitHub Pages 与 Posit Connect Cloud 的双主机部署及旧 URL 重定向流程。
+以 bookdown 构建的免费在线书，内容从描述统计、回归到因果推断与结构计量经济学，全书配有可运行的 R 代码，面向无统计背景但希望建立直觉与实践技能的读者，也用于论文与实证研究。印刷版由 Springer Cham 分四卷出版，仓库托管开源在线版。通过 Research Methods Library MCP 服务器接入 Claude、Cursor、VS Code、ChatGPT 等 AI 客户端，回答引用章节并返回 R/Python 代码；本地构建需 bookdown、rmarkdown 与 renv。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从描述统计到现代因果推断估计量的完整内容线（Goodman-Bacon、Callaway-Sant'Anna 等）
-- bookdown 构建可输出 HTML（gitbook/bs4_book）、PDF（LuaLaTeX）、EPUB
-- renv 锁定 R 包环境，`renv::restore()` 可复现构建环境
-- 在线版开放阅读，印刷版由 Springer 四卷出版并提供引用条目
+- 覆盖回归、因果推断（DiD、RDD、合成控制、DML 等）到结构计量经济学的方法体系
+- 全书含可运行 R 代码，使用 renv 固定包版本
+- 经 MCP 服务器供 AI 客户端问答，引用章节并返回可运行代码
+- 支持渲染为 HTML、PDF（LuaLaTeX）与 EPUB
 
 ## 适用场景
 
-- 零基础自学数据分析与因果推断并练习 R 实现
-- 查阅交错 DID、断点回归等现代估计量的讲解与示例
-- 以 bookdown 流程构建和部署自己的在线技术书籍
+- 自学数据分析与因果推断并练习 R 编程
+- 撰写论文时查找实证方法及其假设
+- 在 AI 助手中以对话方式查询书中方法与示例代码
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L16: A book on data analysis, causal inference, and econometrics, written for readers with little to no prior background
-> L22: The online edition runs from descriptive statistics through inference, regression, and causal inference, with a str
-> L29: * **Causal inference**: difference-in-differences with the modern staggered estimators (Goodman-Bacon, Callaway-San
+> L15: A free online book on data analysis, causal inference, and econometrics in R, written for readers with little to no
+> L35: The book is indexed by the Research Methods Library, a free Model Context Protocol (MCP) server. Ask questions abou
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `085b3f96c0af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7fc6e2b85be9` · [字段定义](../../DATASET.md)*

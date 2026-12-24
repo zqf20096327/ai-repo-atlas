@@ -2,9 +2,9 @@
 
 ⭐ 93 · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
 
-**面向开发者的终端原生 AI 编码 agent 运行环境**
+**终端内 AI 编码 agent 运行环境，管理多模型与多会话**
 
-在用户自己的 git 仓库内运行的终端工具：agent 读取与编辑文件、执行 shell 命令、逐步调试并检查结果；用户自行选择模型提供商、模型与权限。提供 24 个提供商家族接入与本地运行时连接、并行会话管理与跨提供商委派（git worktree 隔离）、Mneme 混合 RAG 项目记忆（BGE 嵌入+BM25）、57 语言 tree-sitter 结构化搜索与改写、DAP 调试器集成、无密钥 WebSearch/WebFetch、桌面控制与 Whisper 语音输入。Apache-2.0 开源，个人开发者 Waleed Al Qusous 维护。
+面向开发者自有 git 仓库的终端原生 AI 编码 agent 环境：agent 读取/编辑文件、运行 shell 命令、执行测试与调试器；用户自选模型提供商与模型并设定权限边界。支持 24 个 provider 家族接入与本地权重（Ollama/LM Studio/vLLM/llama.cpp），提供会话管理、并行 git worktree 委派、混合 RAG 项目记忆（内置 BGE 嵌入+BM25）、57 语言 AST 搜索重写、DAP 调试、无密钥 WebSearch/WebFetch、语音输入与调度。通过安装包、brew、npm/bun/mise 分发，需单独安装 git。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 24 个提供商家族接入与 `/localsetup` 连接 Ollama、LM Studio、vLLM、llama.cpp 本地运行时
-- Mneme 混合 RAG 项目记忆：设备端 118 MB BGE 嵌入融合 BM25、引用追踪与会话交接
-- 57 语言 tree-sitter 结构化搜索/改写，DAP 调试 Python、JS/TS、Go、Rust 测试
-- 并行会话与跨提供商 Crewmate 委派，隔离 git worktree 与项目文件租约
+- 24 个 provider 家族同时登录，可在对话中途切换模型
+- /localsetup 连接 Ollama、LM Studio、vLLM、llama.cpp 本地运行时
+- Mneme 混合 RAG 项目记忆：内置 118 MB BGE 嵌入 + BM25 + 引用追踪
+- 57 语言 tree-sitter 搜索/重写与 Python/JS/Go/Rust 的 DAP 调试
 
 ## 适用场景
 
-- 在自己仓库里让 agent 完成编码、重构与调试任务
-- 同时使用多家模型并在对话中途切换模型
-- 用本地 Ollama/vLLM/llama.cpp 运行自己的权重做编码辅助
-- 并行跑多个会话并委派子任务到独立 worktree
+- 在自己的 git 仓库中让 agent 完成编码、调试与测试
+- 并行运行多个 agent 会话并通过 git worktree 委派子任务
+- 接入本地模型权重进行离线/私有环境下的编码协作
 
 ## 场景标签
 
-`编码 Agent` `RAG` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9f77753451b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a44a325fe451` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # LunarWerxs/FastColabCopy
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LunarWerxs/FastColabCopy) · [官网](https://lunarwerx.com) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LunarWerxs/FastColabCopy) · [官网](https://lunarwerx.com) · 组织维护
 
-**Google Colab 内多线程加速 Drive 文件拷贝的 Python 脚本**
+**Colab 中多线程并行拷贝 Google Drive 文件的 Python 脚本**
 
-FastColabCopy 是一个 Python3 脚本，用于在两个位置之间以多线程并行方式拷贝文件，当前面向通过 Google Colab 进行 Google Drive 到 Google Drive 的传输场景，在拷贝大量小文件时声称可实现 10-50 倍速度提升。支持 source/destination 参数及可选的 --delete、--sync、--replace、--thread、--size-limit 等选项，README 提供从 GitHub 下载或从 Google Drive 复制的两种导入方式，以及线程数与文件大小的最佳实践建议。
+单文件 Python 脚本，在 Google Colab 环境中对 Google Drive（含 Shared drives）两个位置之间的大量小文件做多线程并行复制，README 称可较逐个复制快 10-50 倍。无需安装额外包，wget 下载后即可运行；支持自定义线程数、按大小过滤（--size-limit）、--sync 镜像同步与替换/删除参数。维护者为 LunarWerx Studios。适用范围限于 Colab 场景，且 --sync 在之后运行 rsync 会中断，镜像场景需改用 rsync 的 --delete。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ FastColabCopy 是一个 Python3 脚本，用于在两个位置之间以多线程
 
 ## 能力要点
 
-- 多线程并行拷贝，线程数可配置（如 --thread 20）
-- 支持 --sync、--delete、--replace、--size-limit 等选项
-- 提供大量小文件场景下的线程数最佳实践建议
-- 可通过 wget 从 GitHub 或从 Google Drive 导入脚本
+- 单文件脚本，wget 下载即用，无需安装
+- 多线程并行复制，线程数可调（建议 15-40）
+- 支持 --size-limit 跳过大文件与 --sync 镜像文件夹
+- 保留原目录结构
 
 ## 适用场景
 
-- 在 Colab 中快速迁移大量小文件到另一个 Drive 位置
-- 镜像/同步共享 Drive 之间的数据集
-- 整理训练数据集时加速 Drive 内文件拷贝
+- 在 Colab 中批量迁移 Google Drive 共享盘之间的小文件
+- 整理数据集时镜像同步文件夹
+- 按大小过滤，跳过百 MB 级大文件分开处理
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ FastColabCopy 是一个 Python3 脚本，用于在两个位置之间以多线程
 
 ## 证据(README 行号)
 
-> L8:  Python3 script to transfer files in Google Colab 10-50x faster.
-> L20: FastColabCopy is a Python script for parallel (multi-threading) copying of files between two locations. Currently d
+> L5: Copies lots of small files between Google Drive folders in Colab, 10 to 50 times faster than one at a time.
+> L88: FastColabCopy is a Python script for parallel (multi-threading) copying of files between two locations. Currently d
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `9188421c5b1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d0b028ac817b` · [字段定义](../../DATASET.md)*

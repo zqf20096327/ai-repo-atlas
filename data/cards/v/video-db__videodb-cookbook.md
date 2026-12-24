@@ -2,9 +2,9 @@
 
 ⭐ 38 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/video-db/videodb-cookbook) · [官网](https://docs.videodb.io/build-with-videodb-35) · 组织维护
 
-**VideoDB SDK 的示例与教程合集，面向 AI 应用开发者**
+**VideoDB SDK 示例教程集：教开发者构建视频 AI 应用**
 
-该仓库为 VideoDB SDK 提供示例代码与快速教程，覆盖实时流监控、多机位分析、会议 agent、视频 RAG、场景索引与视频编辑（字幕/剪辑/音轨）等任务，多数示例为 Python notebook 并可导入 Colab 运行。使用前需注册 VideoDB 并获取 API key。另提供在 Claude、ChatGPT、Claude Code、Cursor 等 MCP 客户端中接入 VideoDB 远程 MCP 服务器的配置说明。
+VideoDB 官方 Cookbook 仓库，收录针对常见任务的示例代码与快速教程，以 Python 编写的 Colab 笔记本为主，覆盖实时流监控、多摄像头分析、会议记录处理、视频 RAG、场景索引与视频编辑（字幕、裁剪、图层、转场）等类目。另提供 MCP 远程服务器接入方式，使 Claude、ChatGPT、Cursor 等客户端可让 AI 代理观看、检索和剪辑视频。运行示例需注册 VideoDB 账号获取 API key。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 提供 Quickstart、实时流、多机位、会议 agent、编辑器等分类的 notebook 示例
-- 支持在 Claude/ChatGPT 插件目录添加 VideoDB，及 Claude Code/Cursor 的 MCP 接入命令
-- 包含 LLama Index、TwelveLabs 等集成示例
-- 每个示例提供 Colab 入口
+- 数十个可直接在 Colab 打开的教程笔记本
+- 提供远程 MCP 服务器（mcp.videodb.io）供 Claude/ChatGPT/Cursor 等客户端接入
+- 覆盖实时流监控、多机位分析、场景索引、视频编辑等类目
+- 含 Llama Index 与 TwelveLabs 集成示例
 
 ## 适用场景
 
-- 按教程学习用 VideoDB 构建视频搜索与 RAG 应用
-- 搭建实时摄像头监控/检测类工作流
-- 为会议内容生成 CRM、Slack、LinkedIn 等下游产出
-- 用代码批量剪辑、加字幕、配音视频
+- 学习如何用 VideoDB SDK 构建视频搜索与 RAG 应用
+- 搭建摄像头实时监控与检测流程
+- 通过 MCP 让 AI 代理观看、检索和剪辑视频
+- 用代码实现字幕、配音、剪辑等视频后期处理
 
 ## 场景标签
 
-`RAG` `教程课程` `多模态` · 领域:知识与检索
+`教程课程` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L14: ## Videodb Cookbook
 > L15: This repo has example code and quick tutorials for solving common tasks with the VideoDB SDK. To run these examples
-> L19: ## Use VideoDB in your agent
+> L21: VideoDB lets an AI agent watch, search and clip video.
+> L35: |Cookbook|Colab|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `f1a97713427c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5afc682a7f64` · [字段定义](../../DATASET.md)*

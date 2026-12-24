@@ -2,9 +2,9 @@
 
 ⭐ 211 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
 
-**给 AI Agent 外挂持久记忆的 sidecar：归档会话并分层召回**
+**为 AI Agent 提供可安装的外挂长期记忆系统**
 
-以 sidecar 形式部署在 AI Agent 旁的外部记忆系统，不修改 Agent 本体：读取 AGENT_HOME 下的 state.db 与会话文件，归档到 gbrain 与会话搜索索引，按热/温/冷/精选知识四层生成召回上下文注入后续轮次，并通过健康检查、验收检查、OpenMetrics 指标与 Grafana 面板使归档/召回/压缩的失效可见。安装脚本部署 43 个 Python 脚本，支持交互/非交互与中英双语输出。运行依赖 Python 3.9+、PostgreSQL 16+（pgvector）以及独立运行的 Hindsight 与 gbrain 服务。
+Memory Sidecar 是运行在 AI Agent 旁边的外部记忆系统，不修改 Agent 本体：读取 Agent 数据目录、归档会话、构建长期知识，并在后续工作中注入召回上下文。提供 Lite（单文件 SQLite + CJK FTS5，零基础设施）与 Pro（PostgreSQL 16–18 + Hindsight + GBrain + KMM）双模式；通过 stdio/HTTP MCP Server 暴露 recall/remember/entity/forget/health 五个工具，附带安装器、CLI、健康检查、告警与 Grafana/OpenMetrics 可观测组件。面向运行自有 Agent 环境的技术用户。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- agent-agnostic 安装流程，通过 AGENT_HOME 数据边界兼容多种 Agent
-- hot/warm/cold/curated 知识四层召回，精选 markdown 笔记参与检索
-- 无嵌入模型时可经 FTS5 会话搜索、Hindsight、gbrain 关键词检索
-- 43 个脚本含告警队列、webhook 转发（Slack/飞书/钉钉/Telegram）与 SLO 汇总
+- 双模式架构：Lite 零基础设施（SQLite+CJK 2-gram FTS5），Pro 集群（PostgreSQL+Hindsight+GBrain）
+- 零依赖 JSON-RPC 2.0 stdio MCP Server，暴露 5 个统一记忆工具
+- 热/温/冷/策展知识四层召回与跨层 RRF 去重融合
+- 内置健康检查、告警队列、指标仪表盘与 OpenMetrics/SLO 汇总
 
 ## 适用场景
 
-- 让长期运行的 Agent 跨会话保留项目上下文
-- 监控归档、召回、压缩等记忆任务是否静默失效
-- 把项目 playbook/wiki 纳入 Agent 可召回的知识层
-- 为多 Agent 环境搭建统一的外挂记忆与可观测设施
+- 让长期运行的 Agent 跨会话保留和召回上下文
+- 为 Claude Code / Cursor / Hermes 等接入统一 MCP 记忆服务
+- 搭建带告警与仪表盘的记忆运维监控体系
+- 以双语知识笔记参与 Agent 召回检索
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: Memory Sidecar is an external memory system that runs next to an AI agent without patching the agent itself. It rea
-> L24: - agent-agnostic install flow driven by `AGENT_HOME`
-> L76: - Hindsight running and reachable (`HINDSIGHT_URL`, default `http://localhost:8890`)
+> L18: Memory Sidecar is an external memory system that runs next to an AI agent without patching the agent itself. It rea
+> L5: - **Pro Mode (Production Cluster):** Seamless scale-out to **PostgreSQL 16–18 + Hindsight 1.4+ + GBrain 0.60+ + KMM*
+> L88: `scripts/memory_sidecar_mcp.py` is a zero-dependency JSON-RPC 2.0 stdio MCP server exposing 5 unified tools:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2bc30d567781` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b71372934814` · [字段定义](../../DATASET.md)*

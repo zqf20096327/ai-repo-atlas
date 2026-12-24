@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/shekharmaheshwari/intelligent-search-platform) · [官网](https://shekharmaheshwari.github.io/intelligent-search-platform/) · 个人维护
 
-**自托管电商搜索后端：混合检索+意图分类+点击分析**
+**自托管电商搜索后端：混合检索+商品问答，控制 LLM 成本**
 
-自包含的搜索后端，从 REST API、网站（sitemap/链接爬取/单页）、Google Sheets 和 Shopify 店铺抓取内容索引进 Typesense，用可插拔模型生成向量嵌入，对外暴露混合（词法+语义）检索。用 Reciprocal Rank Fusion 融合 BM25 与余弦相似度结果，支持 RRF 后的商品运营加权信号、V8 隔离沙箱中的 JavaScript 扩展管道、搜索管道多索引聚合、基于嵌入模型的 Tab 意图分类，以及基于点击/曝光事件的 popularity 自动加权。自带 Svelte 管理界面与公共 API，默认免登录运行。
+自包含的搜索后端，从 REST API、网站（sitemap/爬取链接）、Google Sheets 和 Shopify 商店索引内容到 Typesense，用可插拔模型生成向量嵌入（默认 Voyage AI，可选 OpenAI/RexBERT 或 OpenAI 兼容端点），暴露混合（词法+语义）搜索。基于 RRF 融合 BM25 与余弦相似度结果，叠加四个编辑位提升信号；带 Svelte 管理 UI、V8 沙箱中的 JavaScript 扩展流水线、意图标签页分类、点击/曝光分析自动提权，以及公开 API 端点。规则式查询理解可在不需要 LLM 时跳过调用。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- RRF 融合 BM25 词法与语义检索（0.7/0.3 权重）
-- 可插拔嵌入模型：默认 Voyage AI，可选 OpenAI/RexBERT 或任意 OpenAI 兼容端点
-- JavaScript 扩展在 PyMiniRacer V8 隔离沙箱中做字段规范化与运营规则
-- 曝光/点击分析自动计算 popularity 加权，无需重建索引
+- BM25 词法与向量语义结果经 Reciprocal Rank Fusion 融合（0.7/0.3 权重）
+- 多种数据源连接器：REST、网站、Google Sheets（服务账号）、Shopify（增量刷新）
+- PyMiniRacer V8 沙箱中链式运行 JavaScript 扩展做字段规范化与运营规则
+- 搜索曝光/点击事件驱动 popularity 自动提升，无需重新嵌入或重建索引
 
 ## 适用场景
 
-- 给 Shopify 店铺或网站内容搭建自托管搜索
-- 商品列表页的多 tab 分类检索与容错自动补全
-- 用点击数据自动提升热销商品的排序
+- 为电商站点搭建自托管的站内商品搜索与筛选页
+- 通过扩展脚本做 SKU 级查询感知的运营提升
+- 用分析数据定位零点击查询并补内容缺口
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: A self-contained search backend that indexes content from REST APIs, websites (sitemap, followed links or a single p
-> L110: ISP fuses BM25 lexical and cosine-similarity semantic results using **Reciprocal Rank Fusion**:
-> L181: Classifies a search query into the most semantically relevant tab using the active embedding model. Reads `intent_
+> L11: A self-contained search backend that indexes content from REST APIs, websites (sitemap, followed links or a single 
+> L112: ISP fuses BM25 lexical and cosine-similarity semantic results using **Reciprocal Rank Fusion**:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d64a6ede939b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ddb9e7a7e74c` · [字段定义](../../DATASET.md)*

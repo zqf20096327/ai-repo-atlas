@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
 
-**让 AI agent 操作邮箱的 CLI/MCP 工具：收发搜索管理邮件**
+**给 AI agent 用的邮件 CLI/MCP：跨账户读写管理邮箱**
 
-面向 AI agent 的邮件命令行工具，统一封装 Gmail、QQ、163、Outlook 及任意 IMAP/SMTP 账户：每条命令输出带 success/error_code 的稳定 JSON，读取带缓存元数据（from_cache/cache_stale），delete/mark/move/send 等破坏性操作默认 dry-run 预览，需 --confirm 才执行。提供 compact 输出与持久 daemon（连接池 + SQLite 后台同步）加速循环调用，另有暴露 16 个工具的 MCP server、Claude Code/Cursor 技能安装与 OpenClaw 集成。邮件分类决策留给调用方 AI。macOS/Linux 提供预编译二进制，curl 一键安装，Windows 未提及。
+面向 AI agent 与开发者的邮件操作命令行工具，支持 Gmail、QQ、163/126、Outlook 及任意 IMAP/SMTP 账户。所有命令返回固定结构的 JSON（含 success 与 error_code）；删除/移动/标记/发送默认返回 dry-run 预览，需 --confirm 才生效。内置常驻 daemon 池化 IMAP 连接并同步到本地 SQLite，自称可把连续调用从 25 秒降到 0.83 秒。提供 MCP server（16 个工具）与 Claude Code/Cursor 等技能安装方式。Gmail 走服务端搜索，QQ/163/Outlook 的 TEXT 搜索降级为主题+发件人匹配。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一 JSON 契约，破坏性操作默认 dry-run 需 --confirm
-- 持久 daemon 池化 IMAP 连接并后台同步 SQLite（5 次 list 从 25s 到 0.83s）
-- MCP server 暴露 16 个工具，支持 Claude Code/Cursor 技能与 OpenClaw 集成
-- 缓存读取携带 from_cache/cache_age/cache_stale 元数据，过期快照拒绝使用
+- 所有破坏性操作默认 dry-run 预览，--confirm 后才执行
+- 固定 JSON 契约：success 字段与固定 error_code 集合
+- 常驻 daemon 池化连接 + SQLite 后台同步，多会话共享一个进程
+- MCP server 暴露 16 个工具，另有 Apple Mail 双向导入导出
 
 ## 适用场景
 
-- 让 AI agent 读取最新验证码或搜索邮件并输出结构化 JSON
-- 通过 MCP 让 Claude/Cursor 等 agent 收发、整理邮箱
-- 在 token 预算内批量扫描和清理邮件（compact 格式 + 分页）
+- 让 agent 代替用户搜索、分类和清理收件箱
+- 多邮箱账户统一从命令行读取与发送邮件
+- 在 Claude Code / Cursor 中以 MCP 或技能形式接入邮件能力
 
 ## 场景标签
 
- · 领域:AI agent 工具/邮件
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: **Email, as something an AI agent can actually operate.** One CLI over Gmail, QQ,
-> L13: Part of the `*-use` family — small tools that each give an agent
-> L35: - **MCP too.** `mail-use mcp config --json` prints a paste-ready entry; the server
+> L16: Part of the `*-use` family — small tools that each give an agent
+> L38: - **MCP too.** `mail-use mcp config --json` prints a paste-ready entry; the server
+> L250: Mail classification belongs to the calling AI. `mail-use cleanup --limit 50 --json`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `73ecb7a23e39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7b6bf004f810` · [字段定义](../../DATASET.md)*

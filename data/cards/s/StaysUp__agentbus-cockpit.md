@@ -2,9 +2,9 @@
 
 ⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/StaysUp/agentbus-cockpit) · [官网](https://agentbus.art) · 组织维护
 
-**AgentBus 的自托管浏览器驾驶舱：查看会话、模型调用与成本**
+**AgentBus 的自托管浏览器驾驶舱：查看会话、轮次、模型调用与成本**
 
-面向 AgentBus 的参考驾驶舱，以 Web 界面展示 agent 会话、每轮对话、每次模型调用及其成本；仅通过公共 AgentBus API 读取数据。核心机制：保存的 agent（harness+模型接入方式+模型名）、会话在沙箱副本上运行并在 turn 应用后才改动原文件夹、Runner 机器审批与多机部署、Settings 集中管理权限/配置/隔离/限制与订阅令牌。该仓库用于开发驾驶舱本身；普通使用由 `agentbus up` 内置提供，无需本仓库。
+为 AgentBus 提供的浏览器界面，展示 agent 会话、每个轮次、每次模型调用及其成本；仅使用公开的 AgentBus API。cockpit 随 AgentBus 发布（agentbus up 直接提供），本仓库面向开发 cockpit 本身：需 Node.js 20.19+/22.12+ 与同版本运行中的 AgentBus，npm ci 启动 Vite dev server，通过复制 token 文件连接。支持 recorded 示例模式、runner 机器审批、订阅与 OpenRouter key 集中配置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 展示每个 turn 的结果、prompt、事件、模型调用及成本
-- agent 抽象为 harness+接入方式+模型的保存配置，支持订阅或 OpenRouter key
-- 会话在文件夹沙箱副本上运行，turn 应用后才改原文件夹
-- Runner 页面管理与审批多台机器，Settings 支持 JSON 策略
+- 展示每个轮次的模型调用、成本、prompt、事件与工具
+- 仅基于公开 AgentBus API，程序可读取同样数据
+- 支持多 harness（Claude Code、Codex、Antigravity）与订阅/OpenRouter 两种接入方式
+- Runner 机器管理与集中式 Settings（权限/隔离/限制）
 
 ## 适用场景
 
-- 查看多个 agent 会话中每次模型调用的成本明细
-- 在对话中让其他 agent 参与同一会话协作
-- 统一管理多台机器上的 agent 运行与权限配置
+- 查看 agent 会话中每次模型调用的明细与成本
+- 在一条对话中让不同 agent 接续处理轮次
+- 管理多台 runner 机器与各机器的执行策略
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L13: It shows your agents' sessions, every turn, every model call and its cost. It uses only the public
 > L21: This repository is for working on the cockpit itself, with its dev server.
-> L67: - **An agent is a saved setup**: a harness (Claude Code, Codex or Antigravity), how it reaches a
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cc0f90ed6665` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dee72c70e16b` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # MikkoParkkola/trvl
 
-⭐ 103 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护
+⭐ 103 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MikkoParkkola/trvl) · [官网](https://mikkoparkkola.github.io/trvl/) · 个人维护 · 中文 README
 
-**为 AI 助手提供真实旅行搜索的 MCP 服务器与 CLI**
+**面向 AI 助手的旅行搜索 MCP 服务器与 CLI：机票酒店火车租车轮渡与降价提醒**
 
-单个 Go 二进制，以 MCP 服务器与独立 CLI（58 条命令，表格/JSON 输出）两种形式运行于本机。合并 Google Flights、Kiwi、Skiplagged 及 23 个欧洲火车/巴士/轮渡源、13 个免密钥酒店源，做拆分航空、错峰日、隐藏城市等 36 类并行检测并给出节省金额。默认搜索无需个人 API key；部分酒店/铁路站点通过复用用户浏览器会话 cookie 绕过反爬（macOS 触发 Keychain 提示），发布版每日发送可关闭的心跳遥测。提供预订链接但不代订。
+单个 Go 二进制，以 MCP 服务器和独立 CLI（58 命令）两种形态运行，为本机上的 AI 客户端提供 `travel` 路由工具：合并去重并优化来自 Google Flights、Kiwi、Skiplagged、13 个免密钥酒店源、22 个地面交通源等的查询结果，含 36 个旅行技巧检测器（hidden-city、error-fare 等）。默认搜索无需个人 API key；部分源通过复用用户浏览器会话绕过 bot 保护，发布版每天发送一次可关闭的遥测心跳。只提供预订链接，不代订。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 1 个自然语言 travel 路由工具（~412 tokens）+66 个旧版兼容能力，tools/list 缩减约 98.8%
-- 跨交通方式全程规划：机票、酒店、火车、巴士、轮渡、租车与换乘分段计价
-- 支持两个 MCP 协议版本（2025-11-25 与 2026-07-28），适配 10 个 AI 客户端
-- trvl mcp install 自动检测并接入 Claude Desktop/Code、Cursor、Windsurf、Codex 等
+- 1 个 MCP 工具 + 66 个旧别名，tools/list 体积缩小约 98.8%
+- 默认搜索无需个人 API key，单一 Go 二进制本地运行
+- 跨交通方式全程行程规划与省钱优化（shift-day、分拆航司、award sweet spots）
+- 支持 10 个 MCP 客户端的自动安装检测
 
 ## 适用场景
 
-- 让 AI 助手按预算与周末时间搜索并优化真实机票和酒店方案
-- 监控特定航线的错误票价并在低于目标价时告警
-- 用 CLI 查询欧洲跨模式交通与轮渡班次
-- 构建需要旅行搜索意图但不想申请付费旅行 API 的应用
+- 让 Claude/Cursor 等 AI 助手直接搜索真实机票酒店报价
+- 设置低价错误票价监控提醒
+- 构建需要旅行意图搜索但不想接付费旅行 API 的应用
 
 ## 场景标签
 
- · 领域:旅行/开发者工具
+ · 领域:旅行/信息检索工具
 
 ## 证据(README 行号)
 
 > L20: **Ask your AI assistant to plan a real trip, and it actually can.** trvl gives Claude, Cursor, Windsurf, Codex, or 
-> L54: |**CLI**|Standalone tool, 58 commands, table/JSON output|CLI.md|
-> L77: trvl mcp install                       # auto-detects your AI client
+> L31: trvl is a single binary that runs on your machine. Your AI client talks to it over MCP; it queries flight, hotel, t
+> L49: |**MCP tools**|1 smart `travel` router — a natural-language tool that advertises a single tool (~412 tokens) instea
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `4677cb6edb1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `143169ce12dc` · [字段定义](../../DATASET.md)*

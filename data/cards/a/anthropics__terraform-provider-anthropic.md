@@ -2,9 +2,9 @@
 
 ⭐ 79 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/terraform-provider-anthropic) · 组织维护
 
-**以代码方式管理 Anthropic 组织与 Claude 托管 Agent 资源的 Terraform 提供商**
+**以代码方式管理 Anthropic 组织与 Claude 托管 Agent 的 Terraform 提供者**
 
-Anthropic 官方的 Terraform provider，用于将 Anthropic 组织与 Claude Managed Agents 资源以声明式配置管理。通过 terraform init 从 Terraform Registry 安装，凭据支持 workload identity federation、ant CLI 登录或 ANTHROPIC_API_KEY 三种方式；要求 Terraform 1.0+（写只读密钥需 1.11+）。当前为公开 beta，README 提示可能存在破坏性变更，采用 Apache 2.0 许可（个别文件除外）。
+Anthropic 官方 Terraform 提供者，将 Anthropic 组织与 Claude Managed Agents 资源以基础设施即代码方式管理，通过 terraform init 从 Terraform Registry 安装。凭据支持三种方式：流水线中的 workload identity federation profile、ant CLI 登录导出 profile、或 Admin API key 环境变量，且 profile 优先于 API key/token。要求 Terraform 1.0+（write-only secrets 需 1.11+），examples 目录提供完整配置；当前为公开 beta，可能出现破坏性变更。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ Anthropic 官方的 Terraform provider，用于将 Anthropic 组织与 Claude Ma
 
 ## 能力要点
 
-- 以代码方式管理 Anthropic 组织与 Claude Managed Agents 资源
-- 通过 Terraform Registry 安装，官方源地址为 anthropics/anthropic
-- 支持三种凭据方式：identity federation、ant CLI profile、API key
-- examples 目录提供完整配置示例
+- 以 HCL 配置管理 Anthropic 组织与 Claude Managed Agents 资源
+- 三种凭据方式：workload identity federation、ant CLI profile、Admin API key
+- 从 Terraform Registry 安装，examples 目录含完整配置示例
 
 ## 适用场景
 
-- 将 Anthropic 组织资源纳入基础设施即代码流程
-- 在 CI/CD 流水线中以托管凭据管理 Claude Agent 资源
-- 团队统一维护 Terraform 配置管理 Anthropic 资源
+- 用 Terraform 管理团队 Anthropic 组织资源
+- 在 CI/CD 流水线中以代码方式配置 Claude 托管 Agent
+- 统一审查基础设施配置变更历史
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9825252212f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c1ef44131e5b` · [字段定义](../../DATASET.md)*

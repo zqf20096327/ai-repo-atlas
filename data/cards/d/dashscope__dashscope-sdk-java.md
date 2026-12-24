@@ -2,9 +2,9 @@
 
 ⭐ 86 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dashscope/dashscope-sdk-java) · [官网](https://dashscope.github.io/dashscope-sdk-java/) · 组织维护 · 中文 README
 
-**接入阿里云百炼（DashScope）模型 API 的 Java SDK**
+**给 Java 开发者调用阿里云百炼（DashScope）模型 API 的官方 SDK**
 
-面向 Java 开发者封装 DashScope（Alibaba Cloud Model Studio）服务的客户端库，3.0 版提供单一 DashScopeClient 入口、类型化资源树、同步 SSE 流式与基于 CompletableFuture/RxJava Flowable 的异步调用。能力覆盖对话、多模态、图像/视频生成、嵌入、重排、语音识别/合成、微调、文件管理及 AgentStudio 等。运行需 Java 8+，经 Maven Central 分发；2.x API 已迁移至 legacy_2x 包并将在 4.0 移除。
+阿里云 Model Studio（DashScope）的 Java SDK，3.0 版本以单一 DashScopeClient 入口提供类型化资源树，覆盖聊天补全、多模态、图像/视频生成、Embedding、Rerank、语音识别/合成、微调、部署、文件、通义听悟、决策模型与 AgentStudio 等接口。支持同步调用、阻塞式 SSE 流式与基于 CompletableFuture/RxJava Flowable 的异步镜像；配置经 builder/JVM 属性/环境变量/TOML 文件链解析。运行需 Java 8+；2.x 旧 API 移入 legacy_2x 包并标注废弃，将在 4.0 移除。
 
 ## 筛选速览
 
@@ -20,27 +20,29 @@
 
 ## 能力要点
 
-- 单一 DashScopeClient 入口，同步/异步/流式三种调用形态
-- 覆盖 chat、多模态、图像/视频生成、嵌入、重排、ASR/TTS、微调、文件等接口
-- 配置链支持环境变量、JVM 属性与 ~/.dashscope/config.toml，含自动重试与超时
+- 单一 DashScopeClient 入口 + 类型化资源树，同步/SSE 流式/异步三种调用模式
+- 覆盖文本、多模态、音频、视频、Agent 等 18 类 API 入口
+- 配置链解析：builder > JVM 属性 > 环境变量 > ~/.dashscope/config.toml
 - TokenizerFactory.qwen() 支持离线本地 BPE 分词，无需 API key
 
 ## 适用场景
 
-- 在 Java 应用中调用通义千问等百炼模型的对话与多模态接口
-- 为业务系统集成图像/视频生成与语音识别合成能力
-- 对服务端模型做微调、部署与文件管理
+- 在 Java 服务中接入通义千问等 DashScope 模型的对话与流式输出
+- 调用图像/视频生成、语音识别与合成等多模态 API
+- 管理微调任务、部署与文件等 Model Studio 资源
+- 将 2.x 旧代码迁移到 3.0 客户端并复用 legacy_2x 包过渡
 
 ## 场景标签
 
- · 领域:AI 服务 SDK/LLM 接入
+`视频生成` `语音识别` `微调` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: The Java SDK for DashScope models (Alibaba Cloud Model Studio).
 > L13: This repository is on the **3.0 generation**: a single `DashScopeClient` entry point with a typed
+> L14: resource tree, blocking SSE streaming, and an async mirror returning `CompletableFuture` /
 > L132: |Chat|`chat().completions().create / createStreaming`|ChatCompletionsCreate|
-> L140: |Speech recognition / synthesis|`audio().asr() / tts() / voices() / realtime()`|audio examples|
+> L147: |AgentStudio|`agentStudio()`: environments / agents / sessions / events|AgentStudioQuickStart|
 
 ## 星数曲线
 
@@ -56,4 +58,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `527263bb1a10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `97d45a0fc8ec` · [字段定义](../../DATASET.md)*

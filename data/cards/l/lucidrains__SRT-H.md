@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
 
-**SRT-H 手术机器人分层策略的模型架构 PyTorch 实现**
+**SRT-H 手术机器人模仿学习模型架构实现**
 
-lucidrains 对斯坦福/约翰霍普金斯 SRT-H 论文模型架构的开源实现：提供 FlowDAgger UI 命令行工具（srt-dagger），可在任意 Gymnasium 环境中运行；内置五个 Nim 模拟手术环境的 toy 模拟器（胆囊切除、阑尾切除、疝气、缝合等）用于层级策略端到端测试；支持从状态到视觉观测的 DAgger 蒸馏运行脚本，并包含基于 MuJoCo Warp 的稀疏奖励双手缝合任务训练流程。面向机器人模仿学习研究者。README 未给出包安装说明。
+Stanford / Johns Hopkins 提出的 SRT-H 分层手术自主框架的模型架构实现（wip）。提供 FlowDAgger UI 命令行入口，可在任意 Gymnasium 环境运行；内置五个模拟手术的玩具 Nim 环境（胆囊切除、阑尾切除、疝气、缝合等）用于端到端策略测试；支持 state-to-vision DAgger 蒸馏与稀疏奖励下的双臂缝合训练（SGS + x-ppo + MuJoCo Warp 物理）。附 9 篇相关论文的 BibTeX 引用。README 未给出安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ lucidrains 对斯坦福/约翰霍普金斯 SRT-H 论文模型架构的开源实�
 
 ## 能力要点
 
+- 实现 SRT-H 分层模仿学习模型架构
 - srt-dagger 命令行支持任意 Gymnasium 环境
-- 五个 CPU 多视角渲染 toy 手术模拟环境
-- 状态到视觉的 DAgger 蒸馏评估脚本
-- 稀疏奖励下的双手缝合技能训练（Success-Guided Sampling + x-ppo）
+- 五个模拟手术玩具环境与多视图 CPU 渲染器
+- 稀疏奖励双臂缝合训练（SGS、x-ppo、MuJoCo Warp）
 
 ## 适用场景
 
-- 复现 SRT-H 手术机器人策略的架构实现
-- 在模拟手术环境中做模仿学习蒸馏实验
-- 研究稀疏奖励下的机器人操作技能链
+- 复现或研究 SRT-H 手术机器人策略架构
+- 在模拟手术环境中做模仿学习/DAgger 蒸馏实验
+- 测试稀疏奖励下的双臂操作技能训练
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `818ac6a03f03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c1f67c5b35b2` · [字段定义](../../DATASET.md)*

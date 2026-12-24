@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/iTroy0/Keyhole) · 个人维护
 
-**在显存不够的 GPU 上高速运行超大 MoE 模型的本地推理引擎**
+**本地 MoE 推理引擎：专家分层放 VRAM/RAM/SSD 超显存运行**
 
-用 Rust 与 Vulkan 从零编写的 MoE 推理引擎，将 GGUF 模型的专家分层放置于 VRAM、锁定内存与 NVMe SSD，配合 CPU（AVX-512/AVX2）与 GPU 并行计算、草稿头投机解码与 Vulkan 手写内核。自带桌面应用：下载模型（SHA-256 校验）、启动引擎、在用户文件夹内读写与执行命令；也可通过 keyhole-cli 以 OpenAI 与 Anthropic 兼容 API 对外服务，供 Claude Code、OpenCode 等客户端接入。Windows 提供约 50 MB 免安装 zip，Linux 为预览版；单请求串行，长上下文降速。
+用 Rust 与 Vulkan 从零编写的 MoE 模型推理引擎，面向超出 GPU 显存的模型：将专家按使用频率分层放置于 VRAM、锁定内存与 NVMe，CPU 与 GPU 并行计算各层专家，配合起草头投机解码与批量长读。自带桌面应用（含聊天、模型下载与 SHA-256 校验、实时预览），并经 OpenAI/Anthropic 兼容 API 或 Claude Code/OpenCode 接入。Windows 提供免安装 zip，Linux 为预览版；限制包括一次一个请求、长上下文降速。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 专家分层放置：VRAM 常用专家、RAM 其余、NVMe 兜底（Flash-Next 102 GB 文件可运行）
-- 宣称门控层与 32-bit 参考输出 KL 约 1e-9 的 exact 模式
-- 自带应用下载模型并在文件夹内执行读写/命令，逐步展示、命令先询问
-- OpenAI 与 Anthropic 兼容 API（流式、工具调用、图片），--lan 可开放局域网
+- 专家分层放置于 VRAM、锁定 RAM 与 NVMe，GPU 与 CPU 同时计算
+- 草稿头投机解码，一次前向保留约 4.2 token
+- 自带桌面应用：模型下载、SHA-256 校验、聊天与实时页面预览
+- 提供 OpenAI 与 Anthropic 兼容 API（含流式、工具调用、图片）
 
 ## 适用场景
 
-- 在 16 GB 显卡 + 32 GB 内存 PC 上本地运行 35B 级 MoE 模型
-- 作为本地 API 服务接入 Claude Code 或 OpenAI/Anthropic 客户端写代码
-- 让模型在指定文件夹内读取、生成文件并执行命令
+- 在 16 GB 显卡上运行参数量超出显存的 MoE 模型
+- 把本地模型接入 Claude Code 或 OpenCode 处理文件夹内的任务
+- 通过本地 API 端点给现有 OpenAI/Anthropic 客户端供模型
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L18: Keyhole is an inference engine, written from scratch in Rust, for mixture-of-experts models bigger than the GPU. On
+> L103: One layer, two compute paths: the Rust host loads the GGUF files and schedules the work; the GPU computes the expe
 > L125: - **OpenAI and Anthropic clients**: `keyhole-cli serve qwen4-35b-iq4xs` serves both APIs at `http://127.0.0.1:8080
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f5f7a4595579` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `30008fce8a21` · [字段定义](../../DATASET.md)*

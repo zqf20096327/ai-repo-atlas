@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
 
-**自动符号回归参数拟合库：为数据寻找带不确定度的闭式函数**
+**为数据分析者自动搜索闭式拟合函数的符号回归库**
 
-面向实验高能物理分析及其他 1D/2D/更高维数据拟合需求的 Python 库：链式组合三步流水线——用 PySR 符号回归搜索函数形式、用 LMFIT 重新优化数值参数并给出协方差不确定度、对每个候选自动评分（chi2/NDF、p 值、RMSE、R2）并绘图。输出六个文件（CSV 参数表与 PDF 图表），无输入不确定度时可做无权重最小二乘拟合。Julia 后端在首次导入 PySR 时自动安装。
+SymbolFit 是一个 Python 库，为 1D/2D 及更高维数据自动搜索闭式参数化模型：PySR 做符号回归探索函数形式，LMFIT 重优化参数并经协方差矩阵提供不确定度估计，再按 chi2/NDF、p 值、RMSE、R2 评分，输出 CSV 候选表与 PDF 拟合图。起源于高能物理实验分析，输出可用于下游假设检验。支持 PyPI/conda 安装，PySR 算子与复杂度可配置，Julia 后端首次导入时自动安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- PySR 符号回归搜索函数形式，无需预定义模板
-- LMFIT 参数重优化与协方差不确定度估计
-- 候选函数自动评分（chi2/NDF、p 值、RMSE、R2）
-- 输出 CSV 表与 PDF 图（含蒙特卡洛不确定度带、相关性矩阵）
+- PySR 符号回归自动发现函数形式，无需预设模板
+- LMFIT 重优化参数并提供协方差矩阵不确定度估计
+- 自动评分（chi2/NDF、p-value、RMSE、R2）并输出 CSV 与 PDF 共 6 种文件
+- 支持 1D/2D/更高维数据与自定义 PySR 算子配置
 
 ## 适用场景
 
-- 为 HEP 分析拟合直方图并做假设检验前的参数建模
-- 任意 1D/2D 数据寻找可解释的闭式参数模型
-- 对比多个候选函数的拟合优度与不确定度
+- 高能物理分析中自动生成可用于假设检验的参数化模型
+- 为实验数据寻找可解释的闭式拟合公式并估计参数不确定度
+- 批量比较候选拟合函数的优度指标后选型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L9: **SymbolFit automatically finds closed-form functions that fit your data with uncertainty estimation, no manual gues
 > L15: 1. **Function search**: PySR (symbolic regression) explores combinations of mathematical operators to discover func
+> L16: 2. **Re-optimization**: LMFIT re-optimizes the numerical parameters in each candidate function and provides uncerta
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `d546c56ebd4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2004f934dd26` · [字段定义](../../DATASET.md)*

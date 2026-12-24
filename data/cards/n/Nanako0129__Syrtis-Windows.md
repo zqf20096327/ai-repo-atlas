@@ -2,44 +2,44 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Nanako0129/Syrtis-Windows) · [官网](https://github.com/Nanako0129/syrtis) · 个人维护 · 中文 README
 
-**Windows 托盘监控工具：追踪 AI 编码代理的令牌用量与配额**
+**监控 AI 编码 Agent 用量的 Windows 托盘工具**
 
-TokenBar 的 Windows 移植版，以 WinUI 3 为外壳、复用同一 Rust 解析核心（tokscale-core）。读取用户已登录的七个 agent CLI 写入本地的凭据，解析用量与配额并在托盘展示；提供 Overview/Quota/Models 等八个视图、七种托盘图标模式、D3D11 渲染的 3D 活动图、Velopack 应用内更新，界面支持英文与繁体中文。安装通过 releases 页安装包（x64/arm64、Full/Lite 四通道）或 Scoop；与 macOS 版尚有功能差异（如 Discord Rich Presence、多账号 Claude）。
+macOS 菜单栏工具 Syrtis（原名 TokenBar）的 Windows 移植版：托盘常驻读取本机各 AI 编码客户端已写入磁盘的登录凭据，解析 token 与配额用量，以八个视图展示概览、配额、模型、月/日/小时统计与 Agent 限额，托盘图标提供七种显示模式，另含 3D 活动图与多设备用量汇总。提供 x64/arm64 安装包与 Scoop 安装；本仓库已并入主仓库，3.0.0 后不再单独发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取七个 agent CLI 的本地登录凭据以获取用量与配额
-- 八个视图与七种托盘图标显示模式
-- Quota 视图含用量归属子系统，判定哪个客户端消耗了哪个窗口
-- 支持 WSL 内 Claude Code 转录目录的扫描配置
+- 读取 Claude、Codex、GitHub Copilot、Cursor、Grok 等 9 个客户端的本地登录凭据统计用量
+- 八个视图（Overview/Quota/Models/Monthly/Daily/Hourly/Stats/Agents）与七种托盘图标显示模式
+- Rust 解析核心 + WinUI 3 外壳，D3D11 渲染 3D 活动图
+- 多设备用量汇总与繁体/简体中文界面
 
 ## 适用场景
 
-- 在同一台机器上使用多个 AI 编码 CLI 时统一查看令牌消耗
-- 监控各订阅配额的剩余窗口与历史趋势
-- WSL 环境下 Claude Code 的用量统计
+- 在 Windows 托盘查看各 AI 编码工具的 token 消耗与配额余量
+- 统计每月/每日 AI 编码用量与花费
+- 在 WSL 中运行 Claude Code 时读取 Linux 侧用量记录
 
 ## 场景标签
 
- · 领域:开发工具/AI 编码辅助监控
+ · 领域:开发者工具/AI 编码用量监控
 
 ## 证据(README 行号)
 
-> L3: Windows port of TokenBar — the
-> L4: menu-bar/tray AI coding-agent token-usage monitor. Same Rust parsing core,
-> L72: The app reads quota for seven agent CLIs, using credentials already written to disk by a login
+> L15: Windows port of Syrtis — the
+> L81: The app reads quota for the providers below, using credentials already written to disk by a login
+> L87: |Claude|OAuth via `CLAUDE_CODE_OAUTH_TOKEN` or the Claude Code login in `~/.claude/.credentials.json`. Claude Deskt
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `625f3b552a1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d5dcfcd9119d` · [字段定义](../../DATASET.md)*

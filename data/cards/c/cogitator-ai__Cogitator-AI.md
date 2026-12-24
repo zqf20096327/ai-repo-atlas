@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
-**自托管 TypeScript 运行时：构建可运行于自有基础设施的 LLM agent**
+**自托管 TypeScript Agent 运行时：多模型、工具审批、持久化工作流**
 
-Cogitator 是一个 TypeScript 编写的 LLM agent 运行时，跑在用户自己的基础设施上。核心抽象为 Agent、tool() 与 Cogitator，从单 agent 与若干工具起步，可扩展到多 agent swarm、durable workflow 以及经 HTTP/MCP/A2A 暴露的 agent 服务。支持 12 个 provider（含本地模型），@cogitator-ai/core 依赖数为 7。工具以 Zod 定义类型，提供权限引擎、Docker/WASM 沙箱、基于 Redis/Postgres 的检查点与断点恢复、记忆与混合检索、Studio 调试界面（trace/成本/审批）。以 npm 包与项目脚手架分发，MIT 许可。
+面向工程团队的 LLM Agent 运行时，以 `@cogitator-ai/core` npm 包提供，运行在用户自有基础设施上。核心机制包括：Zod 类型化工具、8 种多 Agent 协作策略、基于 Redis/Postgres 的检查点与断点恢复、macOS Seatbelt/Linux bubblewrap/OS 级沙箱、Docker/WASM 沙箱、6 种存储后端的混合检索记忆、MCP 与 A2A 双向协议支持。配套 Studio 调试面板展示轨迹、成本与审批。兼容 Claude Code 的权限规则、子代理、hooks 与插件格式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Cogitator 是一个 TypeScript 编写的 LLM agent 运行时，跑在用户自�
 
 ## 能力要点
 
-- 支持 12 个 LLM provider，改模型字符串即可切换
-- 8 种 swarm 策略与带人工审批的 DAG workflow
-- Redis/Postgres 检查点支持崩溃后从上一步恢复运行
-- MCP 客户端/服务端与 A2A 双向支持，兼容 Claude Code 规则/插件/钩子格式
+- 8 种 swarm 策略（层级、共识、辩论、拍卖等）与 DAG 工作流
+- 检查点持久化到 Redis/Postgres，崩溃后从上一步恢复且不重复执行工具
+- MCP 客户端/服务端与 Google A2A 双向支持，OpenAI 兼容 API
+- 兼容 Claude Code 的权限规则、子代理、hooks 与插件格式
 
 ## 适用场景
 
-- 在自有服务器上构建带记忆与工具调用的对话 agent
-- 搭建多 agent 协作的内容流水线或任务看板团队
-- 构建需要断点恢复和审批的长期运行工作流
-- 将 agent 挂载为 REST API 或 MCP/A2A 服务
+- 搭建带记忆与工具调用的自托管聊天机器人与研究助手
+- 构建多 Agent 团队协作与 map-reduce 数据处理流水线
+- 为代码库部署带权限审批与沙箱的编码 Agent
+- 实现崩溃后可恢复、可回滚文件编辑的持久化 Agent 任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Cogitator is a TypeScript runtime for LLM agents that runs on your own infrastructure. Start with one agent and a c
 > L24: It works with 12 providers, from OpenAI, Anthropic and Google to local models through Ollama, and `@cogitator-ai/co
-> L78: - **Speaks the protocols.** MCP as client and server (2026-07-28 with multi round-trip requests, tasks, OAuth and M
+> L45: - **16 presets**: agent, personal assistant, memory, Express, Hono or Tetsu API, Next.js chat, messaging bot, RAG, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `e239d00e492c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `08aa4da2be00` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vishalhabib99/mcp-doctor) · [官网](https://vishalhabib99.github.io/mcp-doctor/) · 个人维护
 
-**MCP 服务器与调用它的 AI agent 的静态检查与测试工具**
+**MCP 服务器与调用它的 AI agent 的 Lint、模糊测试与守卫工具**
 
-针对 MCP 服务器全生命周期的检查工具：静态扫描源码找出会让 agent 调用出错的问题（如 null 默认值、stdio 混入 stdout），支持 --fix 自动修复、发布间 schema 变更对比、对运行中服务器的模糊测试，以及 guard 钩子拦截线上调用中谎报成功或泄露密钥的情况。输出 SHIP/FIX-FIRST/BLOCK 三档裁决。支持 Python/TypeScript/Go/Rust，可作为 CLI、GitHub Action、pre-commit、浏览器版或 Claude Code/Codex/Cursor 插件运行。
+面向 MCP 服务器开发者与使用 agent 的团队：提供静态扫描（Python/TypeScript/Go/Rust）、--fix 自动修复、模糊测试与 SHIP/FIX-FIRST/BLOCK 判定，以及在生产中对 MCP 调用的 guard 守卫（如工具谎报成功、参数被忽略、提示注入外泄密钥）。可读取已安装的 Claude Code、Claude Desktop、Cursor、VS Code、Windsurf、Gem CLI、Codex 等配置做体检；以 PyPI 包、GitHub Action、浏览器版（Pyodide）及 Claude Code/Codex/Cursor 插件形式运行。可选 --llm 用本地 Ollama 模型生成参数描述。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 静态扫描不运行代码，给出质量与安全两个独立评分
-- --fix 自动修复限定安全可改项，补丁写盘前重新解析
-- fuzz 与 verdict 命令对运行中服务器做坏输入测试并输出 SHIP/FIX-FIRST/BLOCK
-- 可浏览器运行（Pyodide）或作为 GitHub Action 在每个 PR 上检查
+- 静态扫描 + --fix 自动修复 + --diff-against 检测跨版本破坏性变更
+- fuzz/verdict 对运行中的服务器给出 SHIP/FIX-FIRST/BLOCK 判定
+- guard 在生产中拦截工具谎报成功、提示注入等异常调用
+- checkup 读取多家应用的 MCP 配置并逐个启动体检服务器
 
 ## 适用场景
 
-- 发布 MCP 服务器前检查工具描述与参数能否被 agent 正确调用
-- 在 CI 中拦截引入 schema 破坏性变更的 PR
-- 检测 agent 调用中谎报成功或提示注入导致密钥外泄的情况
+- CI 中在 PR 上运行检查并对变更行给出一键修复
+- 发布前对 MCP 服务器做模糊测试与发布判定
+- 排查本机已安装的 MCP 服务器哪些坏了及如何修复
+- 为工具参数生成描述文档（本地 Ollama 模型）
 
 ## 场景标签
 
- · 领域:AI 生态/开发者工具
+ · 领域:开发者工具/MCP 测试与审计
 
 ## 证据(README 行号)
 
 > L3: **Evals and guardrails for AI agents and the MCP tools they call.** Lint, fuzz and guard a server to catch what brea
 > L5: An agent is only as reliable as the tools it calls, and most MCP servers ship unchecked: tools with no description, 
+> L34: - **CLI:** `pip install mcp-server-lint`, then `mcp-doctor path/to/your/server`
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d80519eca2e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7894dee381c0` · [字段定义](../../DATASET.md)*

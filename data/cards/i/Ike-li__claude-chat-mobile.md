@@ -2,9 +2,9 @@
 
 ⭐ 57 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ike-li/claude-chat-mobile) · [官网](https://ccm.osolee.cc.cd/) · 个人维护 · 中文 README
 
-**手机端自托管网页，远程驱动本机 Claude Code CLI**
+**手机自托管网页端，远程驱动本机 Claude Code CLI**
 
-自托管的移动端 Web 控制面：通过 Claude Agent SDK 连接本机 claude CLI，沿用同一份 CLAUDE.md、MCP、skills、登录与权限规则，在手机上新建/续接会话、审批工具调用、回答提问、查看文件改动与后台任务，推送锁屏通知。支持第三方网关、API key、Bedrock/Vertex 等任意 claude CLI 配置。需 Node ≥ 20 与本机可用的 claude CLI，单用户设计，无数据库与多租户；同一会话同一时刻仅允许一个驾驶端。
+自托管的移动 Web 聊天界面：通过 Agent SDK 驱动本机 claude CLI，使手机可查看、续接和新建终端里的会话，复用同一份 CLAUDE.md、MCP、skills 与登录配置。手机端提供工具审批卡、AskUserQuestion 选项点选、锁屏推送、斜杠命令、文件浏览、/rewind 回退、用量额度查看等。服务、会话记录、设备信任与审计保存在本机，局域网可独立运行，无需注册账号；公网访问经 Cloudflare Tunnel 或 Tailscale 等隧道。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 经 Agent SDK 驱动本机 claude CLI，复用现有配置与权限规则
-- 手机端工具审批卡、提问应答、锁屏推送（审批/提问/后台任务完成）
-- 会话列表覆盖已连接文件夹内全部历史会话，可搜索、续接、分叉
-- 设备准入审批、AUTH_TOKEN 强制鉴权、WORKDIRS 范围限制
+- 经 Agent SDK 驱动本机 claude CLI，沿用既有 CLAUDE.md/MCP/skills/权限规则
+- 工具审批、提问应答、任务完成推送至锁屏
+- 已连接文件夹内全部历史会话可见可续，含 /rewind 与会话分叉
+- 单用户自托管，AUTH_TOKEN 鉴权 + 新设备审批机制
 
 ## 适用场景
 
-- 离开电脑时在手机上继续推进本机 Claude Code 会话
-- 在外通过手机批准工具调用，避免任务卡在审批处
-- 将中转/第三方网关配置的 claude CLI 接入远程控制
-- 要求会话记录与审计留在本机的自托管场景
+- 出门时用手机接着在电脑上跑的 Claude Code 会话
+- 手机上审批工具调用、回答 agent 提问
+- 使用第三方网关或 API key 且希望记录保存在本机的场景
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L32: * **手机上驱动的就是你电脑上那个 claude。** 通过 Agent SDK 驱动本机的 `claude` CLI，同一份 CLAUDE.md、MCP、skills、登录和权限规则。目标是终端里能做的事，手机上都能做。
-> L104: 手机 PWA / 浏览器 ↕ Socket.io ↕ CCM Server（本机） ↕ Claude Agent SDK ↕ 本机 claude CLI
+> L107: 手机 PWA / 浏览器 ↕ Socket.io ↕ CCM Server（本机） ↕ Claude Agent SDK ↕ 本机 claude CLI
+> L110: 手机提供**远程操作界面**。真正执行代码、读项目、调工具、维护会话的仍然是你电脑上的 Claude Code——没有数据库、没有多租户、没有 SaaS 后端。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `6ffa05d1d291` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `699b0e7ea99d` · [字段定义](../../DATASET.md)*

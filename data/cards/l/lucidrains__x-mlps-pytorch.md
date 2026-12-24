@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/x-mlps-pytorch) · 个人维护
 
-**面向 PyTorch 用户的 MLP 及其变体的复用实现库**
+**为开发者提供 PyTorch MLP 及其变体的实现集合**
 
-收录多种 MLP 及其变体实现的 PyTorch 库，目的在于避免在不同项目（尤其强化学习）中反复重新实现相同结构。以 Python 包形式通过 pip 安装，提供 import 后直接构建 MLP 的用法。README 附带 15 篇论文的 BibTeX 引用，涉及激活函数、归一化、强化学习架构、时间序列预测、视觉 RL 等方向。除安装与用法示例外未给出更多文档。
+收录多种 MLP 及其变体实现的 PyTorch 库，目的是避免在不同项目（尤其是强化学习）中重复实现。以 Python 包形式通过 pip 安装，导入即可使用 MLP 模块。README 未逐一列出已实现的变体清单，但在引文部分给出十余篇论文的 BibTeX（覆盖 Primer、ReLU² 激活函数、nGPT、超球面归一化 RL、CoordConv、RevIN 时序预测、连续学习稀疏微调等方向），提示实现来源。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@
 
 ## 能力要点
 
-- pip 安装的 PyTorch MLP 实现集合
-- 示例展示 import 后直接构建 MLP 的用法
-- 引用 15 篇相关论文（含 RL、激活函数、归一化方向）
+- pip 安装的 PyTorch 库，导入 MLP 即可用
+- 收录多种 MLP 变体实现，避免跨项目重复实现
+- 提供十余篇论文的 BibTeX 引文（RL、激活函数、归一化等方向）
 
 ## 适用场景
 
-- 在强化学习项目中直接复用 MLP 变体实现
-- 避免在不同 PyTorch 项目里重复手写 MLP 结构
-- 查阅与 MLP 相关的论文出处
+- 强化学习项目中直接复用 MLP 及变体实现
+- 不同深度学习项目间统一 MLP 组件避免重写
+- 按论文引文查找对应架构实现的出处
 
 ## 场景标签
 
- · 领域:深度学习/机器学习库
+ · 领域:深度学习/模型实现库
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `74320bc29918` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a712f432dba` · [字段定义](../../DATASET.md)*

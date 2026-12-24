@@ -2,9 +2,9 @@
 
 ⭐ 62 · JavaScript · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jargonsdev/jargons.dev) · [官网](https://jargons.dev) · 组织维护
 
-**面向开发者的技术扫盲与教育平台，含 AI 助手**
+**面向开发者的技术术语词典与学习平台，带 AI 术语助手**
 
-开源的开发者扫盲与教育平台，通过社区创建的学习资源帮助用户理解软件开发、工程与技术，内容包括技术术语词典与教育文章。基于 Astro/React 构建，通过 GitHub API 管理内容；内置 AI 助手 ✨jAI，需先运行种子脚本将词典内容写入向量库，以支持语义搜索与智能问答。本地运行需 Node.js 19+，并通过 dev/setup 脚本创建 GitHub App 与配置环境文件。
+开源、社区驱动的开发者素养与教育平台，通过社区创建的学习资源（技术术语词典、教育文章）帮助人们理解软件开发、工程与技术。技术栈为 Astro + React + Tailwind，内容经由 GitHub 仓库管理。内置 AI 助手 ✨jAI，通过向量存储（需先运行 seed 脚本注入词典内容）提供术语问答与语义搜索；本地运行需 Node.js 19+，并需通过 setup 脚本创建 GitHub App。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 技术术语词典与教育文章等社区学习资源
-- ✨jAI 助手基于向量库提供语义搜索与问答
-- 技术栈含 Astro、React、LangChain、Vercel AI SDK
-- 通过 GitHub App 与内容仓库集成
+- 社区共建的技术术语词典与教育文章内容
+- AI 助手 ✨jAI 基于向量存储提供术语问答与语义搜索
+- 本地运行需创建 GitHub App 并配置内容仓库
+- 基于 Astro/React/Vercel AI SDK/LangChain 构建
 
 ## 适用场景
 
-- 查询和理解软件开发与技术术语的含义
-- 通过 AI 助手交互式探索工程概念
-- 本地部署自托管的学习平台实例
+- 查找和理解软件开发技术术语的定义
+- 阅读社区贡献的工程技术学习文章
+- 向 AI 助手提问以探索工程概念
 
 ## 场景标签
 
-`AI 助手` `RAG` · 领域:对话与助手
+`语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L9: <tt>jargons.dev</tt> is an open source developer literacy and education platform. It helps people understand softwar
-> L73: <tt>jargons.dev</tt> includes **✨jAI** (jargons.dev AI) - an intelligent assistant that helps users explore and und
+> L9: <tt>jargons.dev</tt> is an open source, community-driven developer literacy and education platform. It helps people 
+> L75: <tt>jargons.dev</tt> includes **✨jAI** (jargons.dev AI) - an intelligent assistant that helps users explore and und
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `0d1821fb3597` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `14f52457c769` · [字段定义](../../DATASET.md)*

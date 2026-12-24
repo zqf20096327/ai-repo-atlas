@@ -2,15 +2,15 @@
 
 ⭐ 68 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
-**AI agent 日志的压缩、分类与检索工具库**
+**面向开发者的 AI agent 日志压缩、分类与搜索工具包**
 
-面向 AI agent 日志的处理工具包，分三步：第一步用语言模型加速日志的无损压缩（压缩比 12.7x，`--long` 达 14.6x），归档字节级可还原并带 CRC32 校验；第二步训练期使用 LLM、运行期为字典查找的快速文本分类器，预训练 9 个安全类别（钓鱼、提示注入等），支持自定义类别训练；第三步搜索功能标注为即将推出。需要 Python 3.11+ 与 C 编译器，支持 NVIDIA GPU、Apple Silicon GPU 或 CPU。项目自述仍处早期阶段。
+voyage-ai 开发的 Python 工具包，分三步处理大规模 agent 日志：压缩环节用语言模型加算术编码思路实现更快的压缩（默认约 12.7x，--long 约 14.6x），归档跨机器字节一致并带 CRC32 校验；分类环节在训练期使用 LLM、运行时退化为词典查找，预置 9 个安全类别（钓鱼、提示注入等），支持自定义类别训练；搜索环节仍在早期。需 Python 3.11+ 与 C 编译器，支持 Linux/macOS，模型首次使用时从 Hugging Face 下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 无损压缩：GPU/Apple Silicon/CPU 产出字节相同的归档，--verify 与 --doctor 提供校验
-- 运行时为字典查找的分类器：单 CPU 核约 100 MB/秒/类别
-- 预训练 9 个安全类别分类器（约 30 MB/个），可训练自定义分类并保存为 safetensors
-- 内置研究子项目：congruent decoding、Hutter Prize、FM-index 语料检索
+- LLM 驱动的无损日志压缩，GPU/Apple 芯片/CPU 三种后端产出字节一致的归档
+- 运行时为词典查找的快速文本分类，单核每类约 100 MB/秒，预置 9 个安全类别
+- 支持从文本与标签列表训练自定义分类器并保存为 safetensors
+- 自检工具：--verify 解码校验、--doctor 验证机器复现归档
 
 ## 适用场景
 
-- 压缩大量 agent trace 日志并跨机器还原
-- 对消息文本批量标记钓鱼、提示注入等安全风险行
-- 训练自定义类别的快速文本分类器
+- 安全审计前压缩留存海量 agent 日志
+- 按钓鱼、提示注入等安全类别批量筛查 agent 日志
+- 训练针对自有日志类别的轻量分类器
 
 ## 场景标签
 
- · 领域:AI 基础设施/日志处理
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something 
-> L17: Needs Python 3.11+ and a C compiler, on Linux or macOS. Runs on an NVIDIA GPU (about 12 GB free), an Apple-silicon 
-> L44: # Step 2: Classification
+> L46: Flagging text (ex. phishing or prompt injection) needs a classifier cheap enough to run over every byte. ilogs make
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9ba1f635568a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d1fbd49fe122` · [字段定义](../../DATASET.md)*

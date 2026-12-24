@@ -1,10 +1,10 @@
 # ProjectDMX/BigRabbit
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护
 
-**单消费级 GPU 并行运行多 AI Agent 的本地推理引擎**
+**单消费级 GPU 上并行运行多个 AI Agent 的白盒推理引擎**
 
-BigRabbit 是面向 Linux x86-64 与 NVIDIA GPU 的本地 LLM 推理引擎，支持在单张消费级 GPU 上以动态批处理并行服务多个 agent 会话；内置白盒安全层（SafeServe），实时监测模型内部信号、缓存探针信号并追踪被提议动作的来源，对被标记的工具调用先请求用户批准，并按可写探针与策略拦截注入/越狱尝试。提供安装脚本与源码构建路径，附带 DSH Web 界面与 br monitor 监控吞吐与显存。限制：要求 CUDA 13 与 Ampere 及更新 GPU，支持模型限于列出的若干 MoE 权重格式。
+面向本地运行的 LLM 推理引擎：在单张消费级 NVIDIA GPU 上以动态 right-sized batching 支持多 Agent 并发推理与多路对话，实时展示 Agent 内部推理过程（br monitor 显示吞吐与显存）。内置 SafeServe 安全监控：缓存探针信号、用注意力追踪工具调用来源、对被标记的调用请求用户审批，自称降低攻击成功率并控制误拦截与解码开销。支持 Qwen/GLM 系列 MoE 模型的 BF16/FP8/NVFP4/GGUF 等权重格式与自研量化格式。提供脚本安装与源码构建两条路径，需 Linux x86-64 与 CUDA 13。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ BigRabbit 是面向 Linux x86-64 与 NVIDIA GPU 的本地 LLM 推理引擎，支
 
 ## 能力要点
 
-- 单 GPU 并行服务多 agent，含动态 right-sized batching
-- SafeServe 白盒安全监控：探针信号缓存、注意力溯源、工具调用审批
-- 基于 NoWag-VQ 的自有量化格式（bigrabbit-2bit），与 GGUF 并存
-- 提供 DSH Web 聊天界面与 br monitor 吞吐/显存监控
+- 单消费级 GPU 上多 Agent 并发推理（RTX 5090 上给出并发 tok/s 数据）
+- SafeServe 白盒安全监控：探针信号 + 注意力溯源 + 工具调用审批/回放
+- 支持 BF16、FP8、NVFP4、GGUF 及自研 bigrabbit-2bit 等量化格式
+- 提供 DSH Web 界面用于对话与监控
 
 ## 适用场景
 
-- 在本地单卡上并行跑多个 AI agent 工作流
-- 让个人 agent 执行操作前先经人工审批，降低注入/越狱风险
-- 在消费级 GPU 上对比不同量化格式的吞吐与精度
+- 在本地 GPU 上同时运行多个 AI Agent 处理复杂工作流
+- 对 Agent 的工具调用进行审批与安全监控
+- 在受限显存下运行量化 MoE 模型并实时查看吞吐与显存
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L1: BigRabbit — White-Box Serving for Local AI
 > L23: Linux x86-64 · NVIDIA Ampere or newer · CUDA 13 · Memory guide · Image inputs
 > L44: BigRabbit delivers **SOTA single-request performance** and uses dynamic right-sized batching to **maximize throughp
+> L82: source <(curl -fsSL https://github.com/ProjectDMX/BigRabbit/releases/latest/download/install.sh) --yes
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `2a00ea9f769e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79dace72411d` · [字段定义](../../DATASET.md)*

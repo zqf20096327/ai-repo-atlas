@@ -1,10 +1,10 @@
 # Elwyn921/ConcreteBench
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://concretedataset.org/)
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Elwyn921/ConcreteBench) · [官网](https://concretedataset.org/) · 个人维护 · 中文 README
 
-**混凝土配合比与抗压强度开放数据集及 Python 加载器**
+**面向机器学习的开源混凝土强度数据集及 Python 加载器**
 
-面向机器学习与基准测试构建的混凝土抗压强度数据集：87,918 条记录来自 81 个公开数据仓库，去重为 69,255 条独立试验，每条记录溯源到来源仓库及原始文件（工作表与行号），跨仓库副本相互链接以避免重复计数。提供统一单位的单表（kg/m³ 配比、天龄期、MPa 强度）、按行质量标记与许可分层、防泄漏分组键 load_tests()/cb.GROUP_KEYS，通过 PyPI 安装并含 Hugging Face/Kaggle 数据集入口。许可为 CC BY-NC 4.0，不允许商业使用。
+ConcreteBench 汇集来自 81 个公开数据源的 87,918 条混凝土抗压强度与配合比记录，去重后得 69,255 条独立测试，每条记录可溯源到原始来源文件（工作表与行）。数据覆盖普通、高性能、超高性能、自密实、再生骨料、纤维增强、地聚物混凝土及砂浆。提供 Python 加载器（pip 安装），load_tests() 直接返回独立测试，并附带分组键以防止训练/测试划分时的来源泄漏。许可为 CC BY-NC 4.0，不允许商业用途。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 87,918 条记录去重为 69,255 条独立试验，每行含溯源信息与 MD5 校验
-- 提供防数据泄漏的分组键，保持同一来源在训练/测试集同侧
-- 每行带质量标记列与许可分层（CC BY/MIT、CC BY-NC、仅谱系）
-- Python 加载器经 PyPI 安装，另提供 Hugging Face 与 Kaggle 数据集
+- 87,918 条记录、69,255 条独立测试，逐行溯源到公开来源
+- load_tests() 直接返回去重后的独立测试，附防泄漏分组键
+- 每行带质量标记列、许可层级与归因文本
+- 官方划分与基线模型计划在后续版本提供
 
 ## 适用场景
 
-- 为混凝土强度预测模型准备去重、可溯源的训练数据
-- 按材料族（UHPC/地聚合物/再生骨料等）筛选试验数据
-- 做无泄漏的训练/测试划分并引用数据来源
+- 为混凝土强度预测训练和评估机器学习模型
+- 构建无来源泄漏的训练/测试划分
+- 按材料族（如 UHPC、地聚物）筛选与分析试验数据
+- 核查某条试验记录的原始出处
 
 ## 场景标签
 
- · 领域:土木工程/材料数据集
+ · 领域:材料/土木工程数据集
 
 ## 证据(README 行号)
 
 > L15: ConcreteBench is the largest and most complete open concrete compressive strength dataset, built for machine learni
-> L24: **Evaluate models.** `load_tests()` gives the independent tests directly, one row each with flagged rows dropped, p
+> L16: and benchmarking: 87,918 records from 81 public deposits, de-duplicated into 69,255 independent tests. It covers no
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8e8ca34bfb4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `98b9acecf261` · [字段定义](../../DATASET.md)*

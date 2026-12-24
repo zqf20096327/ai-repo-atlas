@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
-**在 Apple Silicon Mac 上用本地 LLM 经 MCP 驱动 DaVinci Resolve 的工作站脚本**
+**把本地 LLM 接入 DaVinci Resolve 的脚本化后期工作站安装方案**
 
-一套脚本化的后期制作工作站安装与启动工具：通过 brew 安装 Splash 本地 LLM 引擎（默认运行 Qwen 模型，提供 OpenAI/Anthropic 兼容 API），以 OpenCode 作为代理操作者，经由三个 MCP 服务器（社区 davinci-resolve、davinci-resolve-advanced、官方 ResolveMCP）读写 DaVinci Resolve Studio 的时间线、渲染队列与项目数据库；另含 Blender 无头渲染标题管线、whisper.cpp 本地转录、可选 Draw Things 图像生成与视觉插件。数据不出机，编辑路径无需 API key。
+以脚本形式打包的一套后期制作工作站配置：install.sh 与 start/stop 启动器在单台 Apple Silicon Mac 上组装本地 LLM 引擎、OpenCode agent、三个 Resolve MCP 服务器、无头 Blender 标题渲染管线与可观测性仪表盘。编辑路径不依赖云端与 API key，数据默认不出本机（可选 Brave 搜索除外）。要求 Resolve Studio（外部脚本权限）、≥48GB 统一内存，模型需一次性下载数十 GB。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- install.sh 一键装配：本地 LLM 引擎、三个 Resolve MCP 服务器、启动器
-- MCP 服务器合计 74 个工具，含 dry-run/confirm-token/自动归档等防护机制
-- whisper.cpp 本地转录写入字幕轨，Blender 无头渲染透明 EXR 序列
-- splash-dashboard 与 Prometheus/Grafana 提供引擎可观测性
+- install.sh 一键安装并注册三个 Resolve MCP 服务器（合计 74 个工具）
+- OpenCode 通过 MCP 操作 Resolve 时间线，带 dry-run/confirm-token 与 ffprobe 回读校验
+- Splash 本地引擎提供 OpenAI 与 Anthropic 兼容 API，支持持久前缀缓存与 KV 管理
+- 可选组件：Brave 搜索 MCP、Draw Things 本地图像生成、whisper.cpp 转录、视觉检测扩展
 
 ## 适用场景
 
-- 让本地 LLM 代理读取并执行 Resolve 时间线剪辑与渲染
-- 在无云端、无 API key 的环境下搭建 AI 辅助后期工作流
-- 用 Blender 脚本批量生成 3D 标题并导入 Resolve
+- 在一台 Mac 上搭建不联网的 AI 辅助视频后期工作流
+- 让 agent 读取时间线、规划剪辑并通过 MCP 执行与验证
+- 本地生成 3D 标题与图像素材后导入 Resolve 作为序列片段
 
 ## 场景标签
 
-`工作流自动化` `语音识别` `图像生成` `LLM 可观测性` · 领域:效率与自动化
+`工作流自动化` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L11: A complete, scripted post-production workstation: **OpenCode driven by a
-> L12: fully local LLM**, operating **DaVinci Resolve Studio** through three MCP
-> L13: servers, with **Blender rendered headless** for titles and generated content,
 > L84: bash install.sh            # everything below, wired into OpenCode
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `a2197a00526c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6274e3b7ef29` · [字段定义](../../DATASET.md)*

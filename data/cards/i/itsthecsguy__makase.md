@@ -2,15 +2,15 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
-**Omarchy 桌面的自然语言设置工具：输入需求转为白名单内操作**
+**在 Omarchy 桌面上用自然语言改设置并执行白名单命令**
 
-面向 Omarchy 4.5+ 用户的桌面配置工具：按快捷键输入自然语言请求，本地 64 MB 模型将其映射到 62 条 omarchy 命令、214 个菜单项与 61 项设置，展示计划后按 Enter 才执行，支持 undo。模型内嵌于 Rust 二进制、仅 CPU 推理，请求不出本机；解码受白名单语法约束，二进制无网络代码。以 omarchy 插件安装，斜杠命令（/themes 等）无需模型即可使用。
+为 Omarchy（Arch/Hyprland）桌面提供的 omarchy 插件：按快捷键输入自然语言请求，内置的 64 MB 本地模型（SmolLM2-135M 微调、GGUF 格式）将其解析为 62 条 omarchy 命令、214 个菜单项与 61 项设置中的动作，先展示计划、按 Enter 后应用，支持 undo 回退与 /themes 等无需模型的斜杠命令。模型在 CPU 上随二进制运行，请求不出本机。需 Omarchy 4.5+、x86-64（AVX2）或 64 位 ARM；可通过 omarchy plugin add 安装，或从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 343 MB/64 MB 本地模型嵌入二进制，CPU 推理，请求不离开本机
-- 模型只能从 62 条命令、214 个菜单项、61 项设置的白名单解码
-- 先展示计划、Enter 确认后执行，支持 undo 回退
-- 斜杠命令无需模型即可列出与切换主题/字体/设置
+- 64 MB 本地模型随二进制在 CPU 运行，请求不出本机
+- 语法约束解码加二进制复核：回复限定在动作白名单内
+- 计划先览、Enter 确认、undo 回退与变更警示机制
+- 斜杠命令（/themes、/undo 等）无需模型即可列出与切换
 
 ## 适用场景
 
-- 用自然语言调整 Omarchy 的主题、字体、栏位与窗口设置
-- 修改键位、音量、亮度等系统设置并一键撤销
-- 受限白名单机制下安全地自动化桌面变更
+- 用一句话把 Hyprland 栏移到底部或切换主题字体
+- 调整鼠标速度、亮度、音量等系统设置而不用翻菜单
+- 给应用或窗口动作绑定快捷键并支持撤销
 
 ## 场景标签
 
- · 领域:桌面工具/Linux 桌面配置
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L21: A 64 MB model runs on your CPU, inside the `makase` binary. Your requests never leave the machine. The model can on
-> L54: A request that starts with a slash is a command, and needs no model. `/themes`, `/fonts` and `/settings` list what 
 > L80: - The model never writes a shell command. It decodes under a grammar built from the allowlist, so a reply outside t
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b391e2b17677` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `060743660192` · [字段定义](../../DATASET.md)*

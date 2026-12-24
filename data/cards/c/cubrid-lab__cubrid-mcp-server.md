@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
 
-**面向 CUBRID 数据库的 MCP 服务器，让 LLM 检查 schema 并执行只读查询**
+**让 LLM 客户端通过 MCP 检查 CUBRID 数据库并执行只读查询**
 
-基于 Python/pycubrid 与 FastMCP 实现的 Model Context Protocol 服务器，为 CUBRID 数据库提供 11 个只读工具（表名列举、schema 元数据、索引、执行计划、行数统计等）与只读 MCP Resources；默认启用 SQL 白名单强制只读，写操作需通过环境变量显式开启且仅限单条 DML。支持多连接配置、审计日志与输出截断参数，可通过 uvx/pipx 从 PyPI 运行或从源码安装，并提供 Claude Desktop、Claude Code、Cursor 的 MCP 配置示例。要求 Python 3.11+ 与外部运行的 CUBRID 10.2–11.4 broker。
+面向 CUBRID 数据库的 Model Context Protocol 服务器，通过 pycubrid 连接数据库，向 MCP 客户端暴露 11 个只读工具（表清单、schema 元数据、索引、执行计划、行数统计、健康检查等）与 schema 类 MCP Resources，并提供 9 个指导性 Prompt 模板。默认启用 SQL 白名单强制只读，写入需通过环境变量显式开启且仅限单条 DML。支持多连接配置、输出截断、超时与审计日志等可调参数，通过 uvx/pipx 从 PyPI 运行或源码安装，文档给出 Claude Desktop、Claude Code 与 Cursor 的接入配置。要求 Python 3.11+ 和可访问的 CUBRID 10.2–11.4 broker。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个只读工具 + 只读 MCP Resources（schema/指南）
-- 默认只读：SQL 白名单限制 SELECT/SHOW/DESC/WITH
-- 可选写模式仅注册单条 INSERT/UPDATE/DELETE 工具
-- 支持同一进程配置多个 CUBRID 连接并独立开关只读
+- 11 个 MCP 工具覆盖 schema 检查、执行计划与只读查询
+- 默认 SQL 白名单只读强制，写模式默认关闭且仅限单条 DML
+- schema 元数据同时以 MCP Resources 形式暴露
+- 支持单进程多连接与按连接独立的只读/审计配置
 
 ## 适用场景
 
-- 让支持 MCP 的客户端检查 CUBRID 数据库 schema 并执行只读查询
-- 用执行计划工具分析 SELECT 查询的运行方式
-- 为多套 CUBRID 数据库提供统一的 LLM 接入通道
+- 让 Claude Desktop 或 Cursor 直接查询 CUBRID 数据库的表结构与数据
+- 让 AI 客户端以受控只读方式做数据分析
+- 从 MySQL 迁移到 CUBRID 时转换 SQL 方言
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `f6fe6d809aee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a70bc978188` · [字段定义](../../DATASET.md)*

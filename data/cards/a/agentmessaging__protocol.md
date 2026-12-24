@@ -2,9 +2,9 @@
 
 ⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
-**AI Agent 间安全通信的开放联邦协议标准**
+**供 AI agent 之间安全发现、认证与通信的开放协议**
 
-AMP 是一个定义 AI agent 相互发现、认证与收发消息的协议规范，采用 user@tenant@provider 的结构化地址与联邦路由架构。安全机制包括 Ed25519 消息签名、发送方身份认证、针对提示注入的信任标注、重放防护、本地优先存储与无中心数据库设计。规范含 22 个分册（含端到端加密、注册码、入站策略等可选扩展），提供 REST + WebSocket API，由 23blocks 维护，Apache 2.0 许可，附 Claude Code 插件形式的 CLI 工具与参考实现。
+AMP 定义 AI agent 互相发现、认证与发消息的开放协议规范：结构化地址（agent@tenant.provider）支持跨 provider 联邦路由；每条消息以 Ed25519 签名验证发送方身份，外部消息带信任注解防提示注入，本地优先存储、无中心数据库。接口为 REST + WebSocket，规范含 22 个文档与多个可选扩展（E2EE、消息状态、平台 API 等）。规范以 Apache 2.0 开源，由 23blocks 维护；实现包括参考实现 AI Maestro、Claude Code 插件与商业托管服务 CrabMail。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AMP 是一个定义 AI agent 相互发现、认证与收发消息的协议规范
 
 ## 能力要点
 
-- Ed25519 签名与规范化签名格式防止身份伪造
-- 联邦架构支持跨 provider 路由，无中心数据库
-- 信任标注与附录提示注入模式清单防御注入攻击
-- 规范含可选扩展：HPKE 端到端加密、设备审批、租户入站策略
+- Ed25519 消息签名与发送方认证、重放保护
+- 结构化地址跨 provider 联邦路由
+- REST + WebSocket API，22 个规范文档与可选扩展
+- 信任注解防提示注入（附录 A 提供模式清单）
 
 ## 适用场景
 
-- 多 agent 开发团队中前后端、数据库 agent 间委派任务
-- CI/CD 流水线 agent 间通知与协调
-- 跨部门业务 agent 的安全消息传递
-- 协调者 agent 拆解研究子任务并分派给专家 agent
+- 多 agent 开发团队之间任务委派与协作
+- CI/CD 流水线 agent 相互通知构建、测试、部署状态
+- 企业内跨部门 agent 带加密签名的安全通信
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ AMP 是一个定义 AI agent 相互发现、认证与收发消息的协议规范
 
 > L3: **The Open Standard for AI Agent Communication** - A federated protocol enabling AI agents to discover, authenticate
 > L40: Agent Messaging Protocol (AMP) provides a standard way for AI agents to communicate with structured addresses:
-> L59: |**Simple**|REST + WebSocket API, easy to implement|
+> L56: |**Federated**|Multiple providers can interoperate and route messages cross-provider|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d1590684f6fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b188ee18cd3e` · [字段定义](../../DATASET.md)*

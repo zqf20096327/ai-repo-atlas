@@ -2,9 +2,9 @@
 
 ⭐ 101 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
-**为编码 agent 压缩 prompt、降低 API 账单的本地代理**
+**压缩编码 agent 请求以降低 API 账单的本地代理**
 
-以单个 Rust 二进制运行的本地代理，置于编码 agent（Codex、Claude Code、opencode、aider、Cursor）与模型 provider 之间：删除 agent 每轮重复发送的工具输出、维持 prompt cache 以降低账单，或以压缩换取更多上下文空间；README 称在 Terminal-Bench 2.1 上测量账单降幅约 20%+。`wrap` 按会话包装 agent，`setup` 永久配置全部 agent；提供 install.sh、各平台系统包与 Cargo 源码构建，支持 Linux/macOS/Windows/FreeBSD。
+用 Rust 编写的本地代理，部署在编码 agent 与模型提供方之间：移除 agent 每轮重复发送的工具输出，在 Claude Code 上维持提供方的 prompt 缓存，README 称在 Terminal-Bench 2.1 上测得账单下降约 20-22.7%。以单个二进制分发，覆盖 Linux/macOS/Windows/FreeBSD 多种安装包，支持 wrap codex/claude/opencode/aider/cursor 等命令按会话启用，或用 setup 持久化配置；确定性运行、不调用模型。限制：cursor-agent 因协议不可读被拒；Claude Desktop 的 Chat 标签页不适用。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 二进制本地运行，确定性压缩，不含模型
-- 对 Claude Code 维持 prompt cache 并提供 keep-warm 与自适应 TTL 配置
-- wrap 支持 codex/claude/opencode/aider/cursor，setup 可一次性配置所有 agent
-- 为 Claude Desktop Code tab 提供 TLS 拦截代理，并以 MCP server 形式提供 retrieve 工具
+- 单 Rust 二进制、本地确定性运行，无需模型调用
+- wrap 命令按会话代理 codex/claude/opencode/aider 等 agent
+- setup 持久化配置并支持 dry-run 预览与一键还原
+- 对 Claude Desktop 采用本地 CA 的 TLS 拦截方式接入
 
 ## 适用场景
 
-- 降低 Codex/Claude Code 的 API 账单
-- 在订阅额度内为 agent 腾出更多上下文空间
-- 统一配置多台机器上所有编码 agent 走压缩代理
+- 为 Codex/Claude Code 的 API 账单做成本优化
+- 订阅额度下腾出更多可用上下文空间
+- 统一为多台机器上的多个编码 agent 配置压缩代理
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: OptScale Kompressor sits between a coding agent and its model provider. It
-> L26: `wrap` also knows `claude`, `opencode` and `aider`. When the session ends it
-> L137: then points Claude Code, Codex and opencode at it — the CLIs and the desktop
+> L25: That starts the proxy, points Codex at it, runs Codex, and cleans up on exit.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2862d88ba48b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `74207ae7984d` · [字段定义](../../DATASET.md)*

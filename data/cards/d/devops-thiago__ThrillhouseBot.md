@@ -2,9 +2,9 @@
 
 ⭐ 41 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**GitHub App 形式的 AI PR 审查机器人，自托管可接本地模型**
+**自托管 GitHub App，用 AI 审查 PR 并发内联建议**
 
-以 Quarkus 构建并以 GraalVM 原生二进制分发的 GitHub App：把 PR diff 发送到 OpenAI 兼容的 chat API（含 Ollama 本地模型），按 critical/high/medium/low 分级输出发现，生成可一键应用的内联建议；支持大 diff 分批并行审查、第二遍复核发现与描述矛盾句、跟进审查追踪早期发现的修复状态、每 PR 一条持续更新的总结评论，以及 /review、/summary、/improve、/generate-tests、/fix 等评论命令；带 Next.js 实时仪表盘与 OpenTelemetry/Prometheus 指标，支持自托管。
+基于 Quarkus 并以 GraalVM 原生二进制分发的 GitHub App：读取 PR diff 发送到 OpenAI 兼容 chat API（含 Ollama 本地模型），输出带严重级别标注的发现、可一键应用的内联建议，并按 token 预算并行分批审查大 diff。提供二次校验、跟进审查、每轮就地更新的总结评论、评论命令（/review、/improve、/generate-tests 等十余个）与 WebSocket 活动看板。面向需要自托管代码审查机器人的开发团队；模型能力决定可审查的语言。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 发送 diff 到任意 OpenAI 兼容端点，包括 Ollama 本地模型
-- 大 diff 分批并行审查，受 token 预算与最大调用数约束
-- 第二遍复核发现与描述矛盾句，跟进审查追踪修复状态
-- 评论命令：/review、/improve、/generate-tests、/fix（默认关闭）等
+- 兼容任何 OpenAI chat-completions 端点，DeepSeek 为默认 provider，支持 Ollama 本地模型
+- 大 diff 按 token 预算分批并行审查，超预算文件被列出
+- 二轮校验发现与描述句，跟进审查追踪发现修复/驳回状态
+- OpenTelemetry 追踪、成本计数与 Prometheus 指标导出
 
 ## 适用场景
 
-- 给仓库配置自动 PR 审查并按标签/作者/分支控制触发
-- 用本地 Ollama 模型在自托管环境下审查代码
-- 通过 /fix 与 /generate-tests 让机器人生成修复分支与单元测试
+- 在 GitHub 仓库自托管自动化 PR 审查机器人
+- 用本地 Ollama 模型审查代码、控制数据去向
+- 通过 /generate-tests、/improve 让 AI 为改动补测试与建议
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L15: ThrillhouseBot is a GitHub App that reviews pull requests. It is built with
+> L16: Quarkus and distributed as a GraalVM native binary. It sends diffs to an
 > L17: OpenAI-compatible chat API, including local models served by Ollama. The model
-> L33: - Reviews diffs for correctness, security, regressions, stale comments and code quality, and tags every finding `cr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c8b707d248d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a8e88ae3faa9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
 
-**给本地跑 GGUF 模型的开发者的单文件 Rust 推理引擎**
+**单文件零依赖的 Rust GGUF 本地 LLM 推理引擎**
 
-单个约 2.6 MB 可执行文件、0 外部 crate 的纯 Rust GGUF 推理引擎，在 CPU 上运行 0.6B 到 35B MoE 模型，支持 1.58-bit 到 8-bit 量化格式。提供桌面应用、TUI、CLI、OpenAI 兼容 HTTP API、MCP Server 与 C 共享库多种接口；内存不足时可将 MoE 专家按需从磁盘读取，附 SHA-256 校验的模型目录与 HuggingFace 仓库浏览。默认上下文 2048 token，CPU-only（另有 OpenCL 卸载开关）。
+BeeBit 是一个纯 Rust 编写的单文件（约 2.6 MB、0 外部 crate）GGUF 推理引擎，在普通 CPU 上运行 0.6B 至 35B MoE 模型，支持 1.58-bit 到 8-bit 量化格式原位加载。提供桌面应用（beebit app）、终端 TUI、CLI、OpenAI 兼容 HTTP API、MCP Server 与 C 动态库六种接口。内存不足时可将 MoE 专家权重留在磁盘按需读取；内置经 SHA-256 校验的模型目录与 HuggingFace GGUF 仓库拉取，支持二维码手机浏览器聊天、CPU/GPU（OpenCL）切换与笔记本温控模式。不支持视觉模型、分片 GGUF 等格式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单文件约 2.6 MB、零外部依赖的纯 Rust 实现
-- 支持 1.58-bit（BitNet）至 8-bit GGUF 量化格式原比特运行
-- 提供桌面应用、TUI、OpenAI 兼容 HTTP API、MCP Server、C DLL 五种接口
-- RAM 不足时自动将 MoE 专家保留在磁盘按需读取
+- 单文件约 2.6 MB，0 外部 crate，无运行时安装
+- 支持 OpenAI 兼容 HTTP API、MCP Server、TUI、桌面应用与 C DLL
+- MoE 权重磁盘按需读取，16 GB 内存机器可跑 30B 模型
+- 内置 SHA-256 校验模型目录并可浏览 HuggingFace GGUF 仓库
 
 ## 适用场景
 
-- 在没有 GPU 的普通 CPU 笔记本上离线运行本地大模型
-- 给本地模型提供 OpenAI 兼容 HTTP API 供程序调用
-- 用 MCP Server 把本地模型接入 agent 工作流
-- 通过 C DLL 把推理能力嵌入自有程序
+- 在无 GPU 的普通电脑上离线运行本地大模型
+- 通过 OpenAI 兼容 API 或 MCP 把本地模型接入其他工具
+- 用 USB 便携模式携带单文件引擎与模型随处运行
+- 笔记本上通过温控模式长时间推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **A single-file (~2.6 MB), zero-dependency GGUF LLM inference engine in pure Rust.**
 > L7: Run local LLMs on a plain CPU, from 0.6B up to 35B mixture-of-experts models, 1.58-bit to 8-bit, with a built-in **D
-> L31: |**Interfaces**|**Desktop App** (`beebit app` or double-click the `.exe`), **TUI** (`beebit tui`), **CLI**, **HTTP 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e5f750a733a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8bd208ef1b0b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
 
-**研究框架：模拟合成意识的涌现机制**
+**研究合成意识的模拟框架：以情绪稳态驱动 agent 行为**
 
-面向意识研究的开源研究框架，围绕'情绪稳态'驱动的智能体行为生成展开假设验证。架构含多个分层组件：模拟生物顶盖的多感官空间整合层（视觉/听觉/体感）、基于 Kuramoto 振子同步的整合机制、全局工作空间广播瓶颈、以 PAD 变量驱动的情感调节核心，以及 RSSM 世界模型。README 记录各组件的理论来源（Feinberg & Mallatt 神经演化理论、GNW、IIT 等），并如实报告已验证失败与已移除的模块（如 Integrated Information Phi）。提供架构交互图、结果文档与研究文章站点。
+开源研究框架，探究合成意识（synthetic awareness）的产生机制，理论基础为作者提出的 Functionalist Emergentism。架构包含多模态感知层（视觉卷积编码、Gammatone 听觉管线、体感通道）、Kuramoto 振荡绑定（AKOrN/KomplexNet 两种机制）、全局工作空间广播、PAD 情绪核心与 RSSM 世界模型。README 记录了已证实的实现局限（如 Dominance 恒为 0、某训练目标未修复工作记忆），并以实验结果文档的形式公开失败结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多感官整合层：视觉卷积栈、Gammatone 听觉通路、体感通道经 topographic 融合
-- 两种可切换的 Kuramoto 振子绑定机制（AKOrN 默认 / KomplexNet）
-- 全局工作空间（GNW）竞争广播与 CE 2.0 因果涌现测量工具
-- PAD 情感核心以效价场与唤醒信号调节感官竞价
+- 六层生物启发架构：感知、振荡绑定、全局工作空间、情绪核心、世界模型等
+- 听觉管线含 Gamaton 滤波器组、双耳定位线索与 PAD 情绪声学特征提取
+- 两种可选振荡绑定机制（AKOrN 默认 / KomplexNet），训练时切换
+- 提供交互式架构图，节点带 git 校验的源码链接并可导出
 
 ## 适用场景
 
-- 复现或扩展意识涌现相关的模拟实验
-- 研究多感官整合与全局工作空间架构的实现
-- 查看已记录的失败实验结果以指导研究方向
+- 复现或扩展意识理论相关的模拟实验
+- 研究全局工作空间与振荡绑定机制的实现方式
+- 跟踪该项目公开的失败实验与设计决策记录
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L21: **The Consciousness AI** is a research framework investigating the emergence of synthetic awareness. Unlike traditi
-> L63: A multisensory spatial integration layer modeled after the biological optic tectum (superior colliculus). Stacks al
-> L94: * **Global Neuronal Workspace (GNW):** A central information bottleneck where distinct sensory streams compete for 
+> L55: The system is built on a biologically grounded architecture informed by Feinberg & Mallatt's neuroevolutionary theo
+> L65: * **Visual Pathway (Spatial):** A 4-layer strided convolutional stack (`RetinotopicConvStack`) that keeps the retin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9861fb1b7475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4983baa23184` · [字段定义](../../DATASET.md)*

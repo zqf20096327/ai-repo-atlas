@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/plune-ai/cairn) · [官网](https://plune.ai/cairn) · 组织维护
 
-**自主 QA agent：登录探索 Web 应用并生成 UI/API/单元/文档测试**
+**自动巡检 Web 系统并生成 UI/API/单元/文档测试的 QA agent**
 
-基于 Node.js/TypeScript 与 Playwright 的自主 QA agent：使用保存的登录会话进入 Web 应用，通过 ARIA 快照与截图观察页面，验证每个 locator 后按 ISO/IEC/IEEE 29119-4 方法（等价类/边界值/判定表/状态迁移）设计测试用例，生成可运行的 @playwright/test 代码并自我校验与修复；可度量 UI 缺陷检查（axe 规则、文字裁剪、视觉 diff）与双身份 API 越权检测（IDOR/提权，输出 WSTG 编号）也可运行。区分 ATC（生成代码）与 MTC（留给人工）两类用例，提供 design/automate/explore 三种模式、TUI 界面与本地 .webm 回放。需 Node.js 20+ 与 API key；记录/管理/评测由独立的 Plune 层负责。
+面向 Web 应用的自主 QA agent（Node.js/TypeScript CLI + 库）：用保存的登录会话进入应用，基于 ARIA 快照与截图观察页面并验证每个定位器，按 ISO/IEC/IEEE 29119-4 方法（等价类/边界值/决策表/状态迁移）设计测试用例，生成可运行的 @playwright/test 代码并自修复，经由 Langfuse 追踪评分与自我改进。区分 ATC（自动生成代码）与 MTC（留给人）两类用例，提供 design/automate/explore 三种模式，另含双身份 IDOR/越权 API 安全检查、离线回放查看器与交互式 TUI。需 Node.js 20+，浏览器为单独下载。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 探索式生成 UI 测试：ARIA 快照+截图观察，逐 locator 验证后设计 29119-4 用例
-- 生成 @playwright/test 代码并带 keep-best 自修复；ATC/MTC 用例分类，人工项不生成代码
-- 双身份 API 安全检查：跨两个 actor 的 IDOR 与提权检测，输出 WSTG-ATHZ-03/04
-- 录制每场景 .webm 与 trace.zip，本地 view.html 离线回放并按步骤跳转
+- 按 29119-4 方法设计用例并生成 POM 风格 @playwright/test 代码，含 keep-best 自修复
+- ATC/MTC 区分：代码自动生成的用例与留给人工的用例分开
+- 双身份 API 安全检查（WSTG-ATHZ-04 IDOR / WSTG-ATHZ-03 越权）
+- --screencast 录制每场景 .webm 与 trace 时间码，cairn view 离线回放
 
 ## 适用场景
 
-- 为登录后的 Web 应用自动生成并维护 Playwright UI 测试套件
-- 在 CI 前对 staging 环境做 API 越权/IDOR 探测
-- 生成测试录像供人工审查后再批准用例
-- 以库形式嵌入其他 TypeScript 项目做测试生成
+- 为登录后的 Web 应用自动生成并维护 Playwright 测试套件
+- 在 CI 中定期巡检站点，发现 UI 缺陷与可访问性问题
+- 对 staging API 做跨身份的 IDOR/越权检测
+- 在审查新用例前回放 agent 操作录像
 
 ## 场景标签
 
-`浏览器自动化` `代码生成` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: Autonomous QA agent (Node.js / TypeScript) that logs into a web app with a saved session, explores
-> L16: generates runnable `@playwright/test` code, self-validates, self-repairs, and **self-improves** via
 > L17: Langfuse. A portable CLI + library for embedding into other TypeScript projects.
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `2fe37b939add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `47bd657374b2` · [字段定义](../../DATASET.md)*

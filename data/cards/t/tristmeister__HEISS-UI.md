@@ -2,15 +2,15 @@
 
 ⭐ 94 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
 
-**给 ComfyUI 用户的本地图像生成前端，无需节点图**
+**给 ComfyUI 用户的免节点图本地前端，写提示词即可出图**
 
-运行在用户已有 ComfyUI 之上的本地前端，ComfyUI 继续执行任务并管理节点、模型与输出，本产品提供提示框、图库与针对所选模型的设置面板。内置 30 个模型家族的推荐配置，支持导入自己的 ComfyUI 工作流（API 格式最佳）并自动映射常用输入为控件，提供 SeedVR2 一键放大、局部重绘（beta，18 个图像家族）、多设备访问与 Touch ID/Windows Hello 加锁的隐藏相册。发布包内置 Node.js 与依赖，解压后启动脚本即可在浏览器打开。
+运行在既有 ComfyUI 之上的本地前端，提供提示词输入框、画廊和按模型定制的设置面板；ComfyUI 本身继续执行所有任务并保管节点、模型与输出。内置 30 个模型家族的推荐设置，导入的 ComfyUI 工作流会转为简洁控件，支持局部重绘（inpainting）、SeedVR2 一键放大、原生 2K、手机布局、Touch ID/Windows Hello 加锁的隐藏空间及 7 种界面语言。分发形式为 Windows/macOS/Linux zip 包、源码运行和 Docker。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 30 个模型家族开箱即用，附制作者推荐设置
-- 导入 ComfyUI 工作流自动转为控件，图在下方照常运行
-- SeedVR2 一键 2K/4K 放大，含倒计时队列
-- 手机布局与局域网多设备共享同一图库与模型
+- 内置 30 个模型家族（23 图像 + 7 视频）的开箱配置与缺失文件一键下载
+- 导入 ComfyUI 工作流（API 格式最佳）自动映射为常规输入控件
+- 局部重绘支持 21 个图像家族中的 18 个，无需额外节点
+- 跨设备共享同一模型与画廊，PC 渲染、手机/平板查看
 
 ## 适用场景
 
-- 在浏览器里用提示词生成图片而不搭节点图
-- 把已有 ComfyUI 工作流变成简单的表单控件
-- 用手机让家里的 PC 出图并查看同一图库
-- 对生成图的局部做涂抹重绘
+- 不想在节点图里操作，只想写提示词等图出来
+- 把已有的 ComfyUI 工作流交给家人朋友用简单界面跑
+- 在手机上通过局域网访问家里 PC 的出图环境
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L19: HEISS UI sits on top of the ComfyUI you already run. You get a prompt box, a gallery and the settings that matter f
 > L21: The node graph is for building workflows. HEISS UI is for the everyday loop of prompt, wait, look, tweak, and your 
-> L25: - **30 model families, ready to go.** From SD 1.5 and SDXL to Flux.2, Qwen-Image, Krea 2 and Wan 2.2, each with its
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `f36308214e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c962fdf3527` · [字段定义](../../DATASET.md)*

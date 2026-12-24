@@ -1,10 +1,10 @@
 # almide/almide
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护 · 中文 README
+⭐ 41 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 个人维护 · 中文 README
 
-**为 LLM 编写与修改代码而设计的静态类型编程语言**
+**为 LLM 写代码设计的静态类型编程语言，报错即给出修复**
 
-Almide 是一门静态类型编程语言，面向 AI agent 编写和修改代码的场景。一份源码可编译到 WebAssembly，或经 Rust 编译为原生二进制，两种构建在契约行为上输出相同字节。核心机制是编译期诊断：模型写错时，编译器在编写时指出错误并给出具体修复（如 E010 非穷尽 match 错误直接给出补全代码）。附带 almid e verify 校验、内置 test/fmt/check 工具链、Perceus 风格所有权推断（无 GC）。当前为 pre-1.0。
+Almide 是一门静态类型编程语言，面向 AI agent 编写和编辑的代码。单一源码可直接编译到 WebAssembly，也可经 Rust 编译为原生二进制，两种构建输出字节一致。核心机制是作者时编译诊断：类型不匹配、match 缺分支等错误在编译期报出，且诊断信息附带具体修复写法，供模型下一轮直接采用。附带 almidetest/fmt/check 工具、自托管标准库，安装脚本校验 SHA-256 与 Sigstore 证明。项目状态为 pre-1.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Almide 是一门静态类型编程语言，面向 AI agent 编写和修改代码
 
 ## 能力要点
 
-- 编译器错误信息携带位置、上下文与具体修复代码
+- 错误诊断附带具体修复代码，供模型下一轮采用
 - 一份源码编译到原生二进制与 WebAssembly，输出字节一致
-- Perceus 风格所有权推断，无 GC、无生命周期标注
-- 内置 test/fmt/check 工具与 SHA-256/Sigstore 发布校验
+- almide verify 基于 SHA-256 校验 wasm 模块的所属权/越界/能力证明
+- 内置 test/fmt/check 工具与 Perceus 风格所有权推断（无 GC）
 
 ## 适用场景
 
-- 让 AI agent 编写和修改代码，并在编写时捕获类型与分支遗漏错误
-- 同一程序需要原生二进制与 WebAssembly 两种部署目标
-- 需要无 GC 内存安全且无生命周期标注的语言环境
+- 让 AI agent 生成或修改 Almide 代码并在编译期获得可执行的修复提示
+- 需要同时产出原生二进制和 WebAssembly 的程序
+- 以 contracts 与 verify 机制核验发布产物的行为一致性
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Almide 是一门静态类型编程语言，面向 AI agent 编写和修改代码
 ## 证据(README 行号)
 
 > L21: Almide is a statically typed programming language for code that AI agents write and edit. One source compiles direc
-> L85: - **Diagnostics that name the fix** — every error carries its location and its context, and a concrete repair where
+> L3:  When the model is wrong, the compiler names the fix.
+> L83: - **Diagnostics that name the fix** — every error carries its location and its context, and a concrete repair where
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c28c6f0df68e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7a89eb8c46f9` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,45 @@
 
 ⭐ 74 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tobocop2/lilbee) · [官网](https://lilbee.sh) · 个人维护
 
-**单可执行文件的本地模型引擎，搜索自有文件并给引用答案**
+**单可执行文件的本地 AI 栈：本地模型运行加可溯源个人搜索**
 
-lilbee 将本地 AI 栈打包为一个可执行文件：内置基于 llama.cpp 的模型运行器、混合检索+重排+逐行/逐页引用的搜索引擎、网页爬虫（整站存为 markdown 离线搜索）、120+ 文件类型读取器（含 OCR、300+ 语言按函数切分代码）、Wiki 生成器、MCP 服务器与 Anthropic/OpenAI 风格 API。聊天、嵌入、视觉、重排模型可跨多 GPU 协同放置，索引在每个 GPU 上运行嵌入副本。文件、索引与提问留在本机，无遥测；仅在配置 API key 时才联系云服务商。当前为活跃 beta，pip 需 --pre。
+一个可执行文件打包本地 AI 全栈：内置 llama.cpp 模型运行器（Metal/Vulkan/CUDA/ROCm 构建）、跨多 GPU 的 chat/embedding/vision/rerank 调度、混合检索与逐行/逐页引用的回答、网页爬虫、120+ 文件类型读取器与 MCP 服务器（另提供 Anthropic/OpenAI 风格 API）。文件、索引与提问保留在本机，无遥测；仅在设置 API key 时联系云服务商。当前为活跃 beta，pip 安装需 --pre。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单可执行文件集成搜索、模型运行器、爬虫、文档读取、MCP 服务器与 HTTP API
-- 多 GPU 调度：chat/embedding/vision/rerank 跨卡放置，索引负载均衡
-- 每个答案引用到行或页，库里没有的内容会明说
-- 提供 MS MARCO 检索基准（MRR@10 0.365）并支持 Metal/Vulkan/CUDA/ROCm
+- 单可执行文件包含模型运行、RAG 检索、爬虫、MCP 服务器与 HTTP API
+- 多 GPU 舰队调度：chat/embedding/vision/rerank 协同放置，索引在每张卡各跑一个嵌入器
+- 回答带可点击引用，可跳转至源文件行或页码；库中无答案时明确说明
+- 提供 MS MARCO 检索基准数据（MRR@10 0.365）与 100% 测试覆盖声明
 
 ## 适用场景
 
-- 对本地文件、笔记、代码提问并获得带引用的回答
-- 把文档站爬入库中离线检索
-- 在本地模型上启动编码 agent 并通过 MCP 接入搜索
-- 在不联网的机器上使用私有 RAG 问答
+- 在本地 GPU 上给自己的文档、笔记和代码库搭可溯源的问答
+- 用本地模型跑编码 agent，并通过 MCP 接入文件检索
+- 把整个文档站爬进本地库离线搜索
+- 无终端需求的用户通过 Obsidian 插件使用模型管理与搜索
 
 ## 场景标签
 
-`RAG` `语义搜索` `文档问答` `推理引擎` · 领域:知识与检索
+`RAG` `文档问答` `推理引擎` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7:  The whole local AI stack in one executable: it runs and manages the models, and searches everything you own with th
-> L39: lilbee runs your models and puts them to work as a search engine you can talk to. It searches your files, notes, co
 > L59: - **Native speed underneath.** Models run in [llama.cpp] (C and C++). The index, the document reader, the crawler a
+> L94: |**Agent server**|MCP for coding agents, plus an Anthropic- and OpenAI-style API|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `622bdb02dbd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dad942c147b2` · [字段定义](../../DATASET.md)*

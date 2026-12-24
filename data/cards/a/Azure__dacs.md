@@ -2,9 +2,9 @@
 
 ⭐ 46 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Azure/dacs) · 组织维护
 
-**面向 Kubernetes 数据密集型负载的分布式缓存加速系统**
+**为 Kubernetes 数据密集型工作负载提供分布式对象存储缓存的系统**
 
-DACS 在 Kubernetes 上的应用与远程对象存储之间部署高吞吐缓存层，缓存服务器使用节点本地存储减少重复远程读取，提升数据访问吞吐。访问路径包括 CacheClient、Python 客户端与 StorageIntercept；Kubernetes 缓存控制器基于 Cache 自定义资源创建并协调缓存工作负载，调度器将缓存 Pod 放置到合适节点。当前为 pre-release 软件，API 与部署行为可能变动；安全模型假设单一信任域，不支持多租户隔离。
+DACS 是面向 Kubernetes 上数据密集型工作负载的分布式缓存系统，在应用与远程对象存储之间部署高吞吐缓存层，利用节点本地存储减少重复远程读取并提高数据访问吞吐。应用通过 CacheClient、DACS Python 客户端或 StorageIntercept 访问数据；Kubernetes 缓存控制器基于 Cache 自定义资源创建并协调缓存工作负载。当前处于 pre-release 阶段，API 与部署行为可能变动，且假定单一信任域，不支持多租户隔离。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ DACS 在 Kubernetes 上的应用与远程对象存储之间部署高吞吐缓存
 
 ## 能力要点
 
-- 应用与远程对象存储之间的分布式高吞吐缓存层
-- 基于 Kubernetes Cache 自定义资源的控制器与调度器
-- 提供 CacheClient、Python 客户端与 StorageIntercept 三种访问路径
-- OCI charts 与镜像可匿名拉取
+- 在应用与远程对象存储之间提供高吞吐缓存层
+- Kubernetes 缓存控制器基于 Cache 自定义资源协调缓存工作负载
+- 提供 CacheClient、Python 客户端与 StorageIntercept 三种接入方式
+- 发布 OCI charts 与容器镜像，可匿名拉取
 
 ## 适用场景
 
-- 在 AKS 集群上为数据密集型负载加速对象存储读取
-- 用本地 NVMe 存储构建缓存数据面
-- 为缓存数据面或客户端组件做二次开发与测试
+- 在 AKS 集群上加速数据密集型工作负载对远程对象存储的读取
+- 为生产环境部署、扩缩容与运维缓存服务
+- 通过 Python 客户端在应用中接入缓存
 
 ## 场景标签
 
- · 领域:云基础设施/存储
+ · 领域:云基础设施/存储缓存
 
 ## 证据(README 行号)
 
 > L5: Distributed Accelerator for Cloud Storage (DACS) is a distributed caching
-> L6: system for data-intensive workloads on Kubernetes. It places a high-throughput
 > L11: DACS is intended for Kubernetes users who operate data-heavy workloads and for
-> L40: Use the **deployment user guide** to prepare local NVMe/RAID
+> L58: The Kubernetes cache controller creates and reconciles cache workloads from a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 mid · 依据 README sha `ac08c2b5e260` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ed66304482ff` · [字段定义](../../DATASET.md)*

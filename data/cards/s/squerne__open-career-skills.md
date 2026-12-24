@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
 
-**求职者的 Claude Code 技能集：基于真实履历改简历、模拟面试**
+**面向求职者的 8 个 Claude Code 技能：不编造事实的简历与面试工具集**
 
-将 JobMentis 的提示词架构开源为 8 个可安装的 Claude 技能：CV 优化、STAR 故事库、LinkedIn 内容规划、求职信、模拟面试、职位搜索、git 成就挖掘、ATS 侦测，并可组合为 /apply 端到端流程。核心机制是拒绝编造用户事实：缺数据时向用户提问而非估计，评审 subagent 逐条核对草稿中的声明。个人数据以本地 markdown 文件存储并被 git-ignore。支持 Claude Code/Desktop 插件、Cowork zip 上传，SKILL.md 格式亦可在 Codex/Cursor/Gemini CLI 中运行（仅 Claude Code 经端到端测试）。
+JobMentis 开源的 8 个可安装 Claude 技能，覆盖简历优化、STAR 故事库、LinkedIn 内容规划、求职信、模拟面试、职位搜索、git 成就挖掘与 ATS 识别，并组成 /apply 端到端流水线（含独立 reviewer 子代理审计每条声明是否有出处）。核心机制是缺数据时向用户提问而非编造，个人数据通过 git-ignored 文件留在本地。支持 Claude Code 工作区/插件、Cowork zip 上传、其他编码代理（AGENTS.md）及纯聊天粘贴五种安装方式；求职搜索与 /apply 需要文件与网页工具。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 8 个求职技能与 /apply 流水线，含独立的声明评审 subagent
-- 反编造规则：缺数字时提问用户，缺口如实报告
-- 个人档案/故事库本地文件存储并默认 git-ignore
-- SKILL.md 格式兼容 Codex、Cursor、Gemini CLI、Antigravity
+- 8 个技能组成 /apply 端到端流水线，独立 reviewer 子代理审计无出处声明
+- 反编造机制：缺失指标时向用户提问而非估算
+- 个人数据（profile/story-bank/output）git-ignored 设计，留在本地
+- 支持 Claude Code、Cowork、Codex、Cursor、Gemini CLI 等多种运行环境
 
 ## 适用场景
 
-- 针对具体职位描述重写简历并保留真实数据
-- 从 git 历史提取可引用的工作成就
+- 针对具体职位描述重写简历并诚实报告能力差距
+- 从 git 提交历史提取真实工作成就构建面试故事库
+- 识别目标公司使用的 ATS 系统并调整简历规则
 - 模拟面试排练并按结构/具体性/量化维度复盘
-- 探测公司使用的 ATS 系统并给出简历规则
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L1: Open Career Skills: Claude skills for the job hunt that refuse to invent facts about you
 > L5: **The prompt architecture behind JobMentis, open-sourced as installable Claude skills.**
-> L10: Generic AI career advice gets people rejected: polished emptiness, invented metrics, "results-driven professional" 
 > L12: Run them locally in Claude Code or Claude Desktop, on your own subscription, with your data on your machine.
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `0df55ab0ee18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `24fae9bfac79` · [字段定义](../../DATASET.md)*

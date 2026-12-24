@@ -2,9 +2,9 @@
 
 ⭐ 94 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
-**面向社区的 LLM 生成能力盲评案例集与榜单数据源**
+**LLM 测评案例集：同提示词并排对比模型×Harness 的产出**
 
-NAGI STUDIO 维护的 LLM 测评案例集：以固定提示词让「模型 × Harness × 思考配额」组合一次生成可运行产出（HTML/SVG/React 项目），经匿名盲评并按 Bradley-Terry 评分生成社区榜单。本仓库是站点数据源，包含 cases.json 案例定义、models/*.json 组合登记与 outputs 产出文件；贡献者不改代码，只需加产出与登记文件，CI 自动校验并重建站点。站点与投票后端源码在私有仓库。
+NAGI STUDIO 维护的 LLM 测评案例数据仓库，定义六道固定提示词案例（单文件 HTML、SVG、React、3D 等形态），收录上百个「模型 × Harness × 思考配额」组合的一次生成产出。测评单位是 Agent（模型+运行环境），通过在线站点进行匿名盲评投票，按 Bradley-Terry 评分生成社区榜单。贡献者以 JSON 登记加产出文件的方式提交，CI 自动校验数据，本仓库作为站点数据源，站点后端源码私有。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NAGI STUDIO 维护的 LLM 测评案例集：以固定提示词让「模型 × Ha
 
 ## 能力要点
 
-- 六个固定提示词案例，产出为可运行作品（单文件 HTML、SVG、React 项目等）
-- 测评单位为 Agent = 模型 × Harness × 思考配额，Registry 表由脚本自动生成
-- Arena 匿名盲评，Bradley-Terry 评分排名，Turnstile 防刷
-- 贡献无需改代码，bun 脚本本地校验后提 PR
+- 六道固定提示词案例，要求逐字使用、一次生成不许返工
+- 以 Agent（模型×Harness×思考配额）为测评单位，Registry 表由脚本自动生成
+- Arena 匿名盲评 + Bradley-Terry 社区榜单，投票需 Turnstile 防刷
+- 贡献只加数据文件，bun 脚本本地自检后 CI 自动校验
 
 ## 适用场景
 
-- 对比同一提示词下不同模型与运行环境的生成产出
-- 参与社区盲评投票并查看模型榜单
-- 为自己的模型/Harness 组合提交生成案例补充产出
+- 对比同一提示词下不同模型与运行环境的代码生成产出
+- 查看某模型/某 Harness 的生成质量实例并参与盲评投票
+- 按贡献指南提交自己的模型产出进入社区榜单
 
 ## 场景标签
 
-`模型评测` `代码生成` · 领域:编码与开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L6: NAGI STUDIO 的 LLM 测评案例集：把「模型 × Harness × 思考配额」组合放进同一道题，并排对比它们交出的可运行作品，再交给大家匿名盲评。
 > L60: > 完整提示词见 `cases.json`。
-> L233: 站点与投票后端的源码在私有仓库 `nagi-bench-site` 中，部署于 Cloudflare Pages；本仓库是站点的数据源。
+> L223: cases.json                              案例定义：双语标题与提示词（维护者维护）
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9a201cd4c585` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e7f722cdb2f3` · [字段定义](../../DATASET.md)*

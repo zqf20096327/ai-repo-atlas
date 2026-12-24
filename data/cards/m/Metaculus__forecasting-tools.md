@@ -2,15 +2,15 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Metaculus/forecasting-tools) · 组织维护
 
-**为 Metaculus 构建预测 Bot 并辅助人类做预测的 Python 框架**
+**面向 Metaculus 用户的 AI 预测机器人构建框架与预测工具库**
 
-Python + Streamlit 构建的预测与研究工具集：提供可直接接入 Metaculus FutureEval 锦标赛的预测 Bot（内置 MainBot 与 TemplateBot，可继承自定义研究/预测方法而无需重写聚合与 API 代码）、Metaculus API 封装（读取/发布问题与锦标赛）、基于 litellm 的通用 LLM 封装（重试、结构化输出、代码执行、成本追踪）及费用上限管理。用户需自行配置环境变量（Metaculus token 及可选的搜索 API key），包仍处于实验阶段，API 不保证完全稳定。
+基于 Python 与 Streamlit 的预测与研究工具包，核心是与 Metaculus FutureEval 锦标赛对接的 Forecasting Bot（内置 MainBot 与 TemplateBot 两个预制机器人，可继承类并覆写预测/研究方法来定制），并附带 Metaculus API 封装、基于 litellm 的统一 LLM 接口（重试、结构化输出、费用追踪）、MonetaryCostManager 费用上限管理与 Exa/Perplexity 网页搜索支持。机器人流程为研究问题、生成多个独立预测、聚合为最终预测并保存推理记录。安装即 pip，部分功能需额外 extras。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ Python + Streamlit 构建的预测与研究工具集：提供可直接接入 Met
 
 ## 能力要点
 
-- 内置 MainBot/TemplateBot 两个预测 Bot，可继承 TemplateBot 自定义
-- MetaculusClient 封装 Metaculus API，支持多类型问题与锦标赛
-- 基于 litellm 的 GeneralLlm 提供重试、结构化输出与成本追踪
-- MonetaryCostManager 按 max_cost 上限追踪 AI/API 开销
+- 内置 MainBot/TemplateBot 两个预制预测机器人，可继承定制而不重写聚合与 API 代码
+- MetaculusClient 封装官方 API，支持二值、多选、数值、日期类问题的读取与提交
+- GeneralLlm 统一接口（基于 litellm）：重试逻辑、结构化输出验证、代码执行
+- MonetaryCostManager 对 AI/API 开销设置上限并追踪用量
 
 ## 适用场景
 
-- 让 Bot 代表我参加 Metaculus FutureEval 预测锦标赛
-- 对难回答的现实问题批量生成概率预测并保存推理记录
-- 统一封装多家 LLM 并控制 API 花费预算
+- 参加 Metaculus FutureEval 机器人预测锦标赛
+- 对自定义问题生成概率预测并获得推理过程记录
+- 统一接口调用多家 LLM 并追踪 API 成本
 
 ## 场景标签
 
-`模型网关` `科研工具` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: - 🎯 **Forecasting Bot:** General forecaster that integrates with the Metaculus FutureEval bot tournament and provid
-> L23: - **General LLM Wrapper:** A unified interface around litellm with retry logic, the Metaculus proxy, structured out
+> L79: The bot will:
+> L82: 3. Combine these predictions into a final forecast
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `c5d4170b4848` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0d9d9092c6e0` · [字段定义](../../DATASET.md)*

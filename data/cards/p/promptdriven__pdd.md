@@ -2,9 +2,9 @@
 
 ⭐ 1,699 · Markdown · MIT · 推送 2026-12-23 · [GitHub](https://github.com/promptdriven/pdd) · [官网](https://promptdriven.ai) · 组织维护
 
-**面向编码 Agent 的提示驱动开发 CLI：提示为源码先生成代码**
+**面向开发者：提示文件即源码的提示驱动开发 CLI 与 agent 工作流**
 
-PDD 提供一套提示驱动开发工作流与 CLI 工具（pdd-cli）：提示文件作为源头，用户先在 Claude Code、Codex 或 Antigravity 等编码 Agent 中运行和预览提示（应用/CLI/API 预览），调整后再由 Agent 生成代码，并通过自动检查验证代码与提示一致，可开启 PR。安装走 npm（需 Node.js 22.16+）或 PyPI/pip/uv；云端功能（Prompt Interpreter、PDD Cloud）需 GitHub 登录申请访问，pdd lint 等离线检查无需账号；`pdd setup` 自动安装 git、GitHub CLI、技能与 MCP 工具等依赖。
+PDD 提供一套提示驱动开发工具链：以提示文件为源码，在编码 agent 中先运行并预览行为，再由 agent 生成代码并对照提示自动校验、可开 PR。pdd-cli 通过 npm/PyPI 安装，提供 setup/doctor/lint/accounts 等命令；配套 PDD Accounts 做多账号席位调度（到期优先、限额切换、团队共享与审计）。离线命令无需账号，Prompt Interpreter 访问与 PDD Cloud 需申请和登录。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ PDD 提供一套提示驱动开发工作流与 CLI 工具（pdd-cli）：提示�
 
 ## 能力要点
 
-- 提示文件作为源头，Agent 生成代码并自动验证一致性
-- 编码前可从提示生成可点击的实时预览
-- 运行于 Claude Code / Codex / Antigravity，提供 /pdd 技能与 MCP 工具
-- 提供 pdd doctor 自检、Autopilot 自动处理 GitHub issues
+- 提示先于代码：在 agent 中预览行为再生成并校验代码
+- pdd setup 一条命令安装 git、Node.js、GitHub CLI、agent 及 MCP 工具
+- PDD Accounts 多席位调度：到期优先、限额自动切换、共享不泄露登录凭据
+- 支持 Claude Code、Codex、Antigravity 三类编码 agent
 
 ## 适用场景
 
-- 写代码前先通过提示预览验证想法，减少返工
-- 让编码 Agent 按提示生成并通过验证的代码 PR
-- 自动处理 GitHub issues 的开发流程
+- 在写代码前先用提示验证应用/CLI/API 的行为
+- 团队共享编码 agent 席位并优化配额使用
+- 由 agent 按提示生成代码并通过校验后提交 PR
 
 ## 场景标签
 
-`提示工程` `代码生成` · 领域:Agent 开发
+`提示工程` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8:  PDD runs inside Claude Code, Codex, and Antigravity — program and verify behavior in plain English prompts before g
+> L7:  Run your prompts before code exists.
+> L30: - **Runs inside your coding agent:** Keep working in Claude Code, Codex, or Antigravity.
 > L42:  Or run in your terminal: <code>npm install -g @promptdriven/pdd &amp;&amp; pdd setup</code> · Python/PyPI: <code>u
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b1b39a38a405` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c3cffe3e33f8` · [字段定义](../../DATASET.md)*
